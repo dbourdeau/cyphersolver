@@ -79,3 +79,12 @@ An AI agent opened frames 214, 215 and 216 of roll 185 at the National Archives.
 ## Credit
 
 Tarruck Wheeler, with an AI model: the clear texts and the matches (issue #5179).
+
+## Readings on ww1ciphers.com, from George Lasry's requests of 31 December 2026
+
+His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2026-12-31/measure.py`.
+
+- [Station SF to Station AU, 4 April 1916](https://www.ww1ciphers.com/m/8156) (his count: 9 of 11 (deciphered)). George Lasry identifies the four-letter groups as the naval FVB (Funkspruchverkehrsbuch) under a letter substitution. We hold no copy of the FVB or of the substitution, so his groups cannot be replayed here; the identification is credited and the state is kept.
+- [Station OX to Station UX, 4 April 1916](https://www.ww1ciphers.com/m/8161) (his count: 10 of 15). George Lasry identifies the four-letter groups as the naval FVB (Funkspruchverkehrsbuch) under a letter substitution. We hold no copy of the FVB or of the substitution, so his groups cannot be replayed here; the identification is credited and the state is kept.
+- [Station DÄ to Station OL, 4 April 1916](https://www.ww1ciphers.com/m/8164) (his count: 7 of 8 (deciphered)). George Lasry identifies the four-letter groups as the naval FVB (Funkspruchverkehrsbuch) under a letter substitution. We hold no copy of the FVB or of the substitution, so his groups cannot be replayed here; the identification is credited and the state is kept.
+- [Station DÄ to Station OL, 4 April 1916](https://www.ww1ciphers.com/m/8165) (his count: 7 of 12). George Lasry identifies the four-letter groups as the naval FVB (Funkspruchverkehrsbuch) under a letter substitution. We hold no copy of the FVB or of the substitution, so his groups cannot be replayed here; the identification is credited and the state is kept.

@@ -92,3 +92,9 @@ For the three counted readings, AI tools (Codex, Claude, Gemini) were used under
 - Statistical token-key test: recorded as not applicable (transposition; the letters are unchanged). The controls are those in the table above.
 - No crop of the scans is on the page: the reuse terms of the CAW-WBH PDFs are not stated and no copy is held in the repository, so the page links the public archived PDFs and shows the cipher as transcribed text.
 - `replay.py` is this folder's own check script, not a `docs/_replay.py` adapter (no `mechanical()` or `reading()`), so `python docs/_replay.py kopp1920` cannot run it.
+
+## Readings on ww1ciphers.com, from George Lasry's requests of 31 December 2026
+
+His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2026-12-31/measure.py`.
+
+- [Viktor Kopp to Georgy Chicherin, 17 December 1920](https://www.ww1ciphers.com/m/15313) (his count: 53 of 53 (deciphered)). 36% of his words stand without brackets; our key on our transcription gives 36% letter for letter. Under the 60% of sure words that "read in part" needs. State kept (decoded, not read).

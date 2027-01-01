@@ -1,3 +1,11 @@
-# Translation: Polish General Staff (NDWP Division II) to Military Attaché in Brussels, 19 August 1920: Kod St I cipher telegram 36672 (Sz. No. 36672/II) warning of Bolshevik agents from Berlin attempting to block munitions ships for Poland (CAW-WBH I.301.8.640/6 p. 26, catalogue 6552)
+# Catalogue 6552: English translation
+
+## Translation
+
+On 17 August there arrived at […] from Berl[in] […] Bolsheviks with […]polf, Brondt, […] […]n[…]tein at their h[ead]. […] […] have the task of […]ing the ship […] […] […] with munitions for Poland […] prevent[…] transport traffic to Poland. Take appropriate steps immediately.
+
+George Lasry's translation of his full text (https://www.ww1ciphers.com/m/1806). It also renders words that stand in square brackets, as unconfirmed, in the Polish.
+
+## Our earlier translation
 
 On 17 [...] [...] Bolsheviks [...] at [...] from [...], [...] [...]polf, Brond[...], [...] [...]n[...]tein. [...] to [...] a ship [...] with [...] for Poland [...] prevent transport [...] to Poland. Take appropriate steps immediately.

@@ -149,6 +149,12 @@
       "kind": "verification",
       "what": "The Russian four-gram validation passed on all 374 assigned suffixes (-2.938, best of six shuffled refits -3.767). The artificial control scored -3.91 (underdetermined).",
       "result": "worked"
+    },
+    {
+      "date": "2026-12-31",
+      "kind": "literature search",
+      "what": "George Lasry's requests of 31 December 2026 (research/ww1ciphers_lasry_2026-12-31/requests.md): 1 record(s) of this target copied into ww1ciphers_lasry.md with their credit lines and measured against our own decryption where we have one.",
+      "result": "worked"
     }
   ],
   "outcome": {
@@ -191,12 +197,26 @@
         "role": "pointer",
         "source": "https://cyphersolver.com/kopp1921.html",
         "note": "Catalogue entry 9219 and earlier study of the Berlin–Moscow four-figure traffic."
+      },
+      {
+        "who": "lasry",
+        "role": "solution",
+        "date": "2026-12",
+        "covers": "ww1ciphers readings, requests of 31 Dec 2026",
+        "source": "https://www.ww1ciphers.com/m/2821",
+        "note": "First or fuller readings on the WWI Cipher Repository of 1 message(s): Brodovsky, Berlin, CAW-WBH, I.301.8.663/2, p. 15, February 1921 (and 1 further messages) (https://www.ww1ciphers.com/m/2821): \"Modern decryption by George Lasry, December 2026\". Copied into ww1ciphers_lasry.md; our counts are not raised by them unless a document says so."
       }
     ],
     "texts": [
       {
         "doc": "9219",
-        "reading_review": {"grade": "B", "by": "PR review of #4945 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-29", "note": "Read the Russian as Russian: a naval report in connected sentences (destroyers and cruisers from Copenhagen to Reval and Kronstadt, more ships expected, support from Finland), with prepositions left out as in telegrams; 17 strict of 50 words, 40 of 52 outside the fillers without a changed letter, 12 of them with a once-seen cell. George Lasry published a decryption of the same telegram."},
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #4945 (AI agent, for the maintainers); not a person",
+          "reader_kind": "model",
+          "date": "2026-12-29",
+          "note": "Read the Russian as Russian: a naval report in connected sentences (destroyers and cruisers from Copenhagen to Reval and Kronstadt, more ships expected, support from Finland), with prepositions left out as in telegrams; 17 strict of 50 words, 40 of 52 outside the fillers without a changed letter, 12 of them with a once-seen cell. George Lasry published a decryption of the same telegram."
+        },
         "label": "9219 · CAW I.301.8.663/2 pp. 135–136 (cat #9219) · 1921-03-08",
         "language": "ru",
         "state": "read in part",

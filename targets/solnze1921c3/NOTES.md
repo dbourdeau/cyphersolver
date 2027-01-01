@@ -153,3 +153,10 @@ more. *франц* is key-verified, but its cell has a training count of 1, so i
 his 0991 for our 0?01 and is rejected. S13 is now read in part (9/17, grade B from the verification agent, a model).
 fraction_read goes from 102/237 (0.43038) to 111/254 (0.437008): every text is now counted. The class stays read in
 part. 
+
+## Readings on ww1ciphers.com, from George Lasry's requests of 31 December 2026
+
+His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2026-12-31/measure.py`.
+
+- [Brodovsky, Berlin, to Chicherin, Moscow, 15 February 1921](https://www.ww1ciphers.com/m/2824) (his count: deciphered). 81% of his words stand without brackets; our key on our transcription gives 80% letter for letter. This folder counts words in its own words.tsv, where a word on a rare or probable cell is a hole, and its replay holds the profile to that count. State kept.
+- [Brodovsky, Berlin, to Chicherin, Moscow, 18 February 1921](https://www.ww1ciphers.com/m/2822) (his count: deciphered). 83% of his words stand without brackets; our key on our transcription gives 83% letter for letter. This folder counts words in its own words.tsv, where a word on a rare or probable cell is a hole, and its replay holds the profile to that count. State kept.

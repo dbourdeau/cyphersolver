@@ -149,3 +149,10 @@ his reading, is key-verified, but one of its cells has a training count of 1, so
 counted. S09 is now read in part (6/12, grade B from the verification agent, a model). S14 adds nothing: *котор?го*
 rests on his 6481 for our 648?, and *весьма* is an emendation. fraction_read goes from 84/194 (0.43299) to 90/206
 (0.436893). The class stays read in part.
+
+## Readings on ww1ciphers.com, from George Lasry's requests of 31 December 2026
+
+His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2026-12-31/measure.py`.
+
+- [Lutovinov, Berlin, to Chicherin, Moscow, 31 May 1921](https://www.ww1ciphers.com/m/9560) (his count: 77 of 81 (deciphered)). 76% of his words stand without brackets; our key on our transcription gives 65% letter for letter. This folder counts words in its own words.tsv, where a word on a rare or probable cell is a hole, and its replay holds the profile to that count. State kept.
+- [Moscow to Berlin, 11 August 1921](https://www.ww1ciphers.com/m/4400) (his count: deciphered). 67% of his words stand without brackets; our key on our transcription gives 67% letter for letter. This folder counts words in its own words.tsv, where a word on a rare or probable cell is a hole, and its replay holds the profile to that count. State kept.

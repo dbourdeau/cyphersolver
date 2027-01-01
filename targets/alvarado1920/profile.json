@@ -129,7 +129,16 @@
    "what": "Reading review of 5507 by an AI agent for the maintainers: each reading and translation read as sentences and graded B (coherent, raw literal normalised); scans not opened.",
    "result": "worked"
   },
-  {"date": "2026-12-18", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 385 tokens, 25 types, es-modern order 4: reading -2.933 per letter; random keys -7.954 (z 7.8); key annealed onto shuffled ciphertext best -4.44 (mean -4.513, z 26.4); annealer on the real text -3.784. Verdict: pass.", "result": "worked"},
+  {
+   "date": "2026-12-18",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Statistical validation (docs/_validate.py): 385 tokens, 25 types, es-modern order 4: reading -2.933 per letter; random keys -7.954 (z 7.8); key annealed onto shuffled ciphertext best -4.44 (mean -4.513, z 26.4); annealer on the real text -3.784. Verdict: pass.",
+   "result": "worked"
+  },
   {
    "date": "2026-12-17",
    "kind": "verification",
@@ -145,9 +154,45 @@
    "kind": "transcription",
    "what": "Brice Dudout (with AI agents): the scan (UNM 2522, p. 18, the largest size served) re-read at the letters of the repaired words, in two passes. Seven letters corrected where both passes read the same shape and the scan shows it clearly: jwtnb > jwtmb, jocnw > joenw, w?jp > wnjp, obpcp > obpep, w?vkj > wnvkj, cnmyb > enmyb, cotyt > eotyt. declaraciones and George become the exact key output: 26 holes instead of 28, 64.4% read instead of 61.6%. In 14 of the remaining repaired words the scan shows the letter in the transcription, so they look like slips in transmission or typing and the repair stays marked. The reader knew the transcription and the reading before the passes (not blind). The El Colegio de Mexico copy is the same sheet recompressed, not a second copy. Key and controls unchanged; outcome.validation left as recorded on 17 Dec (a local re-run of docs/_validate.py on the regenerated validation.tsv also passes).",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "literature search",
+   "what": "George Lasry's requests of 31 December 2026 (research/ww1ciphers_lasry_2026-12-31/requests.md): 1 record(s) of this target copied into ww1ciphers_lasry.md with their credit lines and measured against our own decryption where we have one.",
+   "result": "worked"
   }
  ],
- "outcome": {"validation": {"date": "2026-12-18", "model": "es-modern", "file": "validation.tsv", "tokens": 385, "types": 25, "tokens_per_type": 15.4, "score": -2.933, "nulls": {"random keys": {"n": 200, "mean": -7.954, "sd": 0.646, "max": -5.936, "z": 7.8, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -4.513, "sd": 0.06, "max": -4.44, "z": 26.4, "p": 0.1429}}, "power": -3.784, "verdict": "pass", "notes": "claimed per-occurrence score -2.933; polyphony 0.0; 1 unread tokens left out; annealer on the real text from random keys reached -3.784"}, 
+ "outcome": {
+  "validation": {
+   "date": "2026-12-18",
+   "model": "es-modern",
+   "file": "validation.tsv",
+   "tokens": 385,
+   "types": 25,
+   "tokens_per_type": 15.4,
+   "score": -2.933,
+   "nulls": {
+    "random keys": {
+     "n": 200,
+     "mean": -7.954,
+     "sd": 0.646,
+     "max": -5.936,
+     "z": 7.8,
+     "p": 0.005
+    },
+    "shuffled refit": {
+     "n": 6,
+     "mean": -4.513,
+     "sd": 0.06,
+     "max": -4.44,
+     "z": 26.4,
+     "p": 0.1429
+    }
+   },
+   "power": -3.784,
+   "verdict": "pass",
+   "notes": "claimed per-occurrence score -2.933; polyphony 0.0; 1 unread tokens left out; annealer on the real text from random keys reached -3.784"
+  },
   "class": "read in part",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
@@ -157,7 +202,11 @@
    "transcription",
    "key recovered"
   ],
-  "verification": ["key confirms", "matched control", "statistical test"],
+  "verification": [
+   "key confirms",
+   "matched control",
+   "statistical test"
+  ],
   "fraction_read": 0.6438,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
@@ -171,6 +220,14 @@
     "note": "Recovered the Palermo key from the ciphertext, matched it to the key card in the fonds, transcribed, decoded, read and translated 5507 (with AI tools).",
     "covers": "5507",
     "source": "https://github.com/dbourdeau/cyphersolver/pull/1893"
+   },
+   {
+    "who": "lasry",
+    "role": "solution",
+    "date": "2026-12",
+    "covers": "ww1ciphers readings, requests of 31 Dec 2026",
+    "source": "https://www.ww1ciphers.com/m/4477",
+    "note": "First or fuller readings on the WWI Cipher Repository of 1 message(s): Salvador Alvarado, Mexico City, to Álvaro Obregón, Ciudad Juárez, 8 October 1920 (https://www.ww1ciphers.com/m/4477): \"Modern decryption by Allen Matheson ([Cyphersolver alvarado1920]), December 2026; reading completed by George Lasry, December 2026\". Copied into ww1ciphers_lasry.md; our counts are not raised by them unless a document says so."
    }
   ],
   "key_file": "keys/palermo.json",

@@ -102,3 +102,9 @@ Checked against key_1908.tsv, telegrams_1904/key_1904.tsv and telegrams_1904/lis
 - Telegram 204 (m/4278): ours 18 of 29, his 27 of 29, verified 23 of 29. Four of his values need a one-letter correction of the code word, of a Morse kind, to meet a key entry: dofman → dolman (j'ai votre lettre du, 1904 key), defire → delire (je me), giques → gigues (questions), clumer → plumer (prendre); ressortir passes in clear in the 1907 lists. goche (préoccupé), cabitals (documents), campanile (détermination) and anemometre (avant l'arrivée de) have no key entry and occur once: plausible, not counted.
 - Catalogue 10773 (m/4242): accoler = acheter rests on the alphabet only (next to acclamer = acheter) and on the sense; plausible, not counted.
 - fraction_read 0.699 -> 0.713 (239 of 335 code words with a value). Class unchanged (not read).
+
+## Readings on ww1ciphers.com, from George Lasry's requests of 31 December 2026
+
+His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2026-12-31/measure.py`.
+
+- [Noetzlin to Limantour, No. 17, 23 July 1908 (CEHM, image 297)](https://www.ww1ciphers.com/m/3226) (his count: 17 of 17 (deciphered)). The French clear text is complete in his reading (18 words, tox5tox5 and George Lasry). It is copied; the class of the target is about its other pieces too and is kept.

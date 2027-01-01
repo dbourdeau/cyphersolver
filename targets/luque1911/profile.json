@@ -206,6 +206,12 @@
    ],
    "what": "Key against three period decipherments: 494 of 518 letters agree. Score of the four telegrams -2.195; best of 2000 shuffled keys -6.104.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "literature search",
+   "what": "George Lasry's requests of 31 December 2026 (research/ww1ciphers_lasry_2026-12-31/requests.md): 1 record(s) of this target copied into ww1ciphers_lasry.md with their credit lines and measured against our own decryption where we have one.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -235,6 +241,14 @@
     "role": "new cipher with solution",
     "note": "Issue #3298: found the telegrams; transcription, key and readings, made with Claude. Zenodo 10.5281/zenodo.25595075, CC BY 4.0.",
     "date": "2026-12-23"
+   },
+   {
+    "who": "montalvo",
+    "role": "solution",
+    "date": "2026-12",
+    "covers": "Luque, Ojinaga, 5 February telegram (PDF pp. 87 and 89)",
+    "source": "https://www.ww1ciphers.com/m/290",
+    "note": "Modern decryption by Bernardo Montalvo ([Cyphersolver pull request 4142]), December 2026"
    }
   ],
   "gaps": [
@@ -260,7 +274,13 @@
     "floor_used": false,
     "cipher_markup": "⟦⟧",
     "summary": "Luque plans a quick sortie against the rebels at El Mulato, but suspects that they want to draw him out so as to threaten Ojinaga, where, he says, everyone sympathizes with them.",
-    "reading_review": {"grade": "A", "by": "PR review of #4142 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Eleven cipher runs that join the clear Spanish on both sides into connected sentences; no hole."}
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4142 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-26",
+     "note": "Eleven cipher runs that join the clear Spanish on both sides into connected sentences; no hole."
+    }
    },
    {
     "doc": "t2",
@@ -277,7 +297,13 @@
     "floor_used": false,
     "cipher_markup": "⟦⟧",
     "summary": "Luque reports a day-long exchange of fire at Ojinaga, with the rebels fifty meters from the outposts that guard the ford, and 2,500 cartridges spent.",
-    "reading_review": {"grade": "A", "by": "PR review of #4142 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Five cipher runs in a clear report; every sentence is complete; no hole."}
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4142 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-26",
+     "note": "Five cipher runs in a clear report; every sentence is complete; no hole."
+    }
    },
    {
     "doc": "t3",
@@ -294,7 +320,13 @@
     "floor_used": false,
     "cipher_markup": "⟦⟧",
     "summary": "Luque passes on a warning from the American captain at Presidio, asks for instructions because the rebels stand in line with the American offices, and asks what to do with the arms of the town if he marches out, since it would fall to Sánchez at once.",
-    "reading_review": {"grade": "A", "by": "PR review of #4142 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Connected Spanish; the opening Qué and seguro are restored and marked. The question '¿Qué hago al marchar' is terse but follows from the next sentence."}
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4142 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-26",
+     "note": "Connected Spanish; the opening Qué and seguro are restored and marked. The question '¿Qué hago al marchar' is terse but follows from the next sentence."
+    }
    },
    {
     "doc": "t4",
@@ -311,7 +343,13 @@
     "floor_used": false,
     "cipher_markup": "⟦⟧",
     "summary": "Luque wants to attack the rebels before help reaches them from Juárez, and has asked the Consul to stay near Presidio.",
-    "reading_review": {"grade": "A", "by": "PR review of #4142 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Connected Spanish; the short runs fit the clear words around them; no hole."}
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4142 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-26",
+     "note": "Connected Spanish; the short runs fit the clear words around them; no hole."
+    }
    }
   ],
   "key_file": "key.tsv",

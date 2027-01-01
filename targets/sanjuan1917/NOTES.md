@@ -61,3 +61,9 @@ No decoded copy is in frames 0428-0520 (0430 and 0450 were not seen), by the con
 ## Provenance
 
 Muthana03 with Claude Opus 5.5, issue #2840, 20 December 2026: key identification, transcription, word table and first reading. The issue gives no licence, so its text is not copied; the table has its values. The seven proposals above, the notes and `decode.py` are by the maintainers' AI agent. Found by Brice Dudout (issue #1519). No person has checked the text.
+
+## Readings on ww1ciphers.com, from George Lasry's requests of 31 December 2026
+
+His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2026-12-31/measure.py`.
+
+- [Martin, U.S. Attorney, San Juan, Porto Rico, to Gregory, Attorney General, Washington, 17 April 1917](https://www.ww1ciphers.com/m/10550) (his count: 59 of 62 (deciphered)). He counts a word as read from its alphabetical slot between two known neighbours. The read bar here counts a slot word only when the value itself is attested, so the state is kept.

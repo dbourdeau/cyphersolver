@@ -105,12 +105,26 @@ def units(doc):
     return first, us
 
 
+def lasry_overlay():
+    """Values of George Lasry (ww1ciphers.com) that a second telegram confirms, applied to their document only.
+    key.tsv and the decryption files are unchanged by them."""
+    if not os.path.exists(os.path.join(HERE, 'lasry_verification.tsv')):
+        return {}
+    out = {}
+    for r in _tsv('lasry_verification.tsv'):
+        if r['verdict'] in ('key', 'consistency'):
+            out.setdefault(r['doc'], {})[r['frame_unit']] = r['his_value']
+    return out
+
+
 def mechanical():
     K = key()
+    over = lasry_overlay()
     out = []
     for doc in DOCS:
         _, us = units(doc)
-        out.append((doc, [[(u, K.get(u))] for _, u in us]))
+        k = dict(K, **over.get(doc, {}))
+        out.append((doc, [[(u, k.get(u))] for _, u in us]))
     return out
 
 

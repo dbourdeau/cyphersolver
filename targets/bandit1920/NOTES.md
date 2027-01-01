@@ -87,3 +87,9 @@ message; pp. 31-32 are other traffic. No print search was made.
 - Issue #2187, https://github.com/dbourdeau/cyphersolver/issues/2187 (transcription, table, additive, reading, translation).
 - Scan: https://web.archive.org/web/20200703143502id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_655_4.pdf#page=29 (and page 30).
 - Not opened: CAW I.301.8.631 part 1, the Polish book of solved keys (p. 35 "Bandit" sheet, p. 80 route).
+
+## Readings on ww1ciphers.com, from George Lasry's requests of 31 December 2026
+
+His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2026-12-31/measure.py`.
+
+- [Deputy chairman of a field commission for combating desertion to chairman of the commission, 29 November 1920](https://www.ww1ciphers.com/m/3932) (his count: 219 of 226 (deciphered)). 70% of his words stand without brackets; our key on our transcription gives 34% letter for letter. The rest depends on corrections or values we do not have from our own copy. State kept (decoded, not read).

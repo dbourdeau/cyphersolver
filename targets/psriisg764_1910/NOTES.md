@@ -61,3 +61,7 @@ One transcription by one AI reader, not checked by a person. The DECODE records 
 `transcription-v009.txt`, `pairs-v017.tsv`, `pairs-v027.tsv`, `key.tsv`; `reading.md`, `decryption.txt`, `translation.md`; `CRITERION.md`, `CRITERION-v2.md`, `FREEZE.sha256`, `FREEZE-v2.sha256` (hashed, kept as written, in French); `measure.py`, `result-v009.txt`, `test_siblings.py`, `result-siblings.txt`, `build_key.py`; `stretch.py` (contrast stretching of a cropped image, used for 3/1).
 
 Check the hashes: `shasum -a 256 -c FREEZE.sha256 FREEZE-v2.sha256` in this folder.
+
+## Credit order (31 December 2026)
+
+Brice Dudout is credited for the two partial keys and the partial reading of image 9 (PR #4793, 28 December 2026), as on ww1ciphers.com (https://www.ww1ciphers.com/m/15759). (request R012 in `research/ww1ciphers_lasry_2026-12-31/`)

@@ -92,3 +92,9 @@ Direct visual inspection of zoomed crops of `I_301_8_660_1.pdf` pp. 127–128 co
 python replay.py /path/to/cyphersolver_repo
 ```
 Verifies absence of Order `004` from `pool.tsv` and `orders.tsv`, all four indicators (`a = b = 004`, `c = e = 650`), counter-proven 8+1 lost-group alignment, byte-for-byte `decryption.txt` match (`275/325` mapped), and external DVP+contact score (`+0.152789`), exiting with status `0`.
+
+## Readings on ww1ciphers.com, from George Lasry's requests of 31 December 2026
+
+His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2026-12-31/measure.py`.
+
+- [Viktor Kopp to Georgy Chicherin, 29 July 1921](https://www.ww1ciphers.com/m/15072) (his count: deciphered). 31% of his words stand without brackets; our key on our transcription gives 24% letter for letter. Under the 60% of sure words that "read in part" needs. State kept (decoded, not read).

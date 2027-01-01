@@ -35,3 +35,9 @@ Status: decoded, not read (`35 / 79 = 44.30%` exact cipher words on `docs/_repla
 - [x] key-rebuild: Kept the published `burja1921` table unchanged without promoting speculative single-context values.
 - [x] retry: Re-checked the 2.0x scan of `I.301.8.658/2` p. 3 for the 4-digit opening fragment `8391` and 2-digit fragment `55.` at group 184, achieving `0.0%` unmarked differences on `docs/_replay.py --check`.
 - [ ] physical: Locating a second wireless reception copy in other CAW-WBH station logs or an outgoing Soviet Naval Staff copy remains unattempted offline.
+
+## Readings on ww1ciphers.com, from George Lasry's requests of 31 December 2026
+
+His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2026-12-31/measure.py`.
+
+- [Station AB to Baku, 9 February 1921](https://www.ww1ciphers.com/m/15901) (his count: partially deciphered). Not held here before. His reading, copied; it is not replayed here, not a document of profile.json and not in our counts.

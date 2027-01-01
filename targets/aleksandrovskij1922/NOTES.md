@@ -56,3 +56,9 @@ The bureau read the first row. `research/hunt_2026-12-23/wbh_x2/held.json` lists
 ## Credit
 
 Tarruck Wheeler (Tarrucks), with Claude (Anthropic), issue #4481, CC BY 4.0: transcription, key and reading. Polish cipher bureau: the first twelve letters. No person has checked the figures or the reading.
+
+## Readings on ww1ciphers.com, from George Lasry's requests of 31 December 2026
+
+His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2026-12-31/measure.py`.
+
+- [CAW-WBH, I.301.8.664/4, p. 123, 1 March 1922](https://www.ww1ciphers.com/m/15204) (his count: 175 of 224 (partially deciphered)). 74% of his words stand without brackets; our key on our transcription gives 53% letter for letter. The rest depends on corrections or values we do not have from our own copy. State kept (decoded, not read).

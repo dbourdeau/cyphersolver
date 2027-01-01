@@ -76,3 +76,9 @@ No reading in print is known to the contributor, who searched this repository an
 ## Credit
 
 Tarruck Wheeler (Tarrucks), with Claude (Anthropic), issues #4455, #4459 and #4470, CC BY 4.0: the find, the transcriptions, the match of the key and the readings. Table: Craig Vander Galien, `targets/kwadrat1921`, from the work of the Polish cipher bureau of 1921. Pencil letters of p. 33, the twelve added values and the two changed groups: review of 27 December 2026 (AI agent). No person has checked the figures or the reading.
+
+## Readings on ww1ciphers.com, from George Lasry's requests of 31 December 2026
+
+His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2026-12-31/measure.py`.
+
+- [Station 3 bv to Station 5 sn, 24 November 1921](https://www.ww1ciphers.com/m/15202) (his count: 87 of 127 (partially deciphered)). 88% of his words stand without brackets; our key on our transcription gives 42% letter for letter. The rest depends on corrections or values we do not have from our own copy. State kept (decoded, not read).

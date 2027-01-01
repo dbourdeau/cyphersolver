@@ -407,6 +407,12 @@
    ],
    "what": "Mechanical replay (docs/_replay.py luque1910 --check) reproduces all nine readings with 0.0% unmarked differences (148/150 words exact = 98.7%, 2 marked ink-slip holes, 0 unmarked; 685/687 units exact = 99.7%). decode.py --check also counts the page-1 mid-word cut [cump-] in Folio 1572 as a hole, giving 147 of 150 cipher words straight from key.tsv (98.0%, 3 holes).",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "literature search",
+   "what": "George Lasry's requests of 31 December 2026 (research/ww1ciphers_lasry_2026-12-31/requests.md): 1 record(s) of this target copied into ww1ciphers_lasry.md with their credit lines and measured against our own decryption where we have one.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -457,12 +463,27 @@
     "role": "prior solution",
     "date": "1910",
     "note": "Contemporary clear office drafts and archival cards in the Archivo Porfirio Díaz reflected in UDLAP SACE online Contenido plaintexts."
+   },
+   {
+    "who": "lasry",
+    "role": "solution",
+    "date": "2026-12",
+    "covers": "ww1ciphers readings, requests of 31 Dec 2026",
+    "source": "https://www.ww1ciphers.com/m/16074",
+    "note": "First or fuller readings on the WWI Cipher Repository of 1 message(s): Colonel Gonzalo Luque to Porfirio Díaz, Valladolid, 11 June 1910 (https://www.ww1ciphers.com/m/16074): \"Modern decryption by George Lasry, December 2026, with the table of Colonel Gonzalo Luque rebuilt by Andrew Beling ([Cyphersolver pull request 5221])\". Copied into ww1ciphers_lasry.md; our counts are not raised by them unless a document says so."
    }
   ],
   "notes": "No image in the repository; scans are linked to UDLAP SACE. Distinct key from targets/luque1911.",
   "texts": [
    {
-    "doc": "1571", "reading_review": {"grade": "A", "by": "PR review of #5221 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-30", "note": "Read the whole decryption as Spanish sentences: 10 of 11 cipher words exact. The text makes whole sentences."},
+    "doc": "1571",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5221 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-30",
+     "note": "Read the whole decryption as Spanish sentences: 10 of 11 cipher words exact. The text makes whole sentences."
+    },
     "label": "9 June 1910: President Porfirio Díaz to Col. Gonzalo Luque (Folio 1571)",
     "state": "read",
     "language": "es",
@@ -478,7 +499,14 @@
     "floor_used": true
    },
    {
-    "doc": "1572", "reading_review": {"grade": "A", "by": "PR review of #5221 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-30", "note": "Read the whole decryption as Spanish sentences: 13 of 14 cipher words exact. The text makes whole sentences."},
+    "doc": "1572",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5221 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-30",
+     "note": "Read the whole decryption as Spanish sentences: 13 of 14 cipher words exact. The text makes whole sentences."
+    },
     "label": "9 June 1910: President Porfirio Díaz to Col. Gonzalo Luque (Folio 1572, page 1)",
     "state": "read",
     "language": "es",
@@ -494,7 +522,14 @@
     "floor_used": true
    },
    {
-    "doc": "1667", "reading_review": {"grade": "A", "by": "PR review of #5221 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-30", "note": "Read the whole decryption as Spanish sentences: 9 of 9 cipher words exact. The text makes whole sentences."},
+    "doc": "1667",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5221 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-30",
+     "note": "Read the whole decryption as Spanish sentences: 9 of 9 cipher words exact. The text makes whole sentences."
+    },
     "label": "11 June 1910: President Porfirio Díaz to Col. Gonzalo Luque (Folio 1667)",
     "state": "read",
     "language": "es",
@@ -510,7 +545,14 @@
     "floor_used": false
    },
    {
-    "doc": "2461", "reading_review": {"grade": "A", "by": "PR review of #5221 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-30", "note": "Read the whole decryption as Spanish sentences: 14 of 14 cipher words exact. The text makes whole sentences."},
+    "doc": "2461",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5221 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-30",
+     "note": "Read the whole decryption as Spanish sentences: 14 of 14 cipher words exact. The text makes whole sentences."
+    },
     "label": "15 July 1910: President Porfirio Díaz to Col. Gonzalo Luque (Folio 2461)",
     "state": "read",
     "language": "es",
@@ -526,7 +568,14 @@
     "floor_used": false
    },
    {
-    "doc": "2565", "reading_review": {"grade": "A", "by": "PR review of #5221 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-30", "note": "Read the whole decryption as Spanish sentences: 5 of 5 cipher words exact. The text makes whole sentences."},
+    "doc": "2565",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5221 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-30",
+     "note": "Read the whole decryption as Spanish sentences: 5 of 5 cipher words exact. The text makes whole sentences."
+    },
     "label": "21 July 1910: Rafael Chousal to Col. Gonzalo Luque (Folio 2565)",
     "state": "read",
     "language": "es",
@@ -542,7 +591,14 @@
     "floor_used": false
    },
    {
-    "doc": "2566", "reading_review": {"grade": "A", "by": "PR review of #5221 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-30", "note": "Read the whole decryption as Spanish sentences: 25 of 25 cipher words exact. The text makes whole sentences."},
+    "doc": "2566",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5221 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-30",
+     "note": "Read the whole decryption as Spanish sentences: 25 of 25 cipher words exact. The text makes whole sentences."
+    },
     "label": "21 July 1910: President Porfirio Díaz to Col. Gonzalo Luque (Folio 2566)",
     "state": "read",
     "language": "es",
@@ -558,7 +614,14 @@
     "floor_used": false
    },
    {
-    "doc": "2568", "reading_review": {"grade": "A", "by": "PR review of #5221 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-30", "note": "Read the whole decryption as Spanish sentences: 25 of 26 cipher words exact. The text makes whole sentences."},
+    "doc": "2568",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5221 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-30",
+     "note": "Read the whole decryption as Spanish sentences: 25 of 26 cipher words exact. The text makes whole sentences."
+    },
     "label": "21 July 1910: President Porfirio Díaz to Col. Gonzalo Luque (Folio 2568, page 1)",
     "state": "read",
     "language": "es",
@@ -574,7 +637,14 @@
     "floor_used": false
    },
    {
-    "doc": "2632", "reading_review": {"grade": "A", "by": "PR review of #5221 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-30", "note": "Read the whole decryption as Spanish sentences: 29 of 29 cipher words exact. The text makes whole sentences."},
+    "doc": "2632",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5221 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-30",
+     "note": "Read the whole decryption as Spanish sentences: 29 of 29 cipher words exact. The text makes whole sentences."
+    },
     "label": "25 July 1910: President Porfirio Díaz to Col. Gonzalo Luque (Folio 2632)",
     "state": "read",
     "language": "es",
@@ -590,7 +660,14 @@
     "floor_used": false
    },
    {
-    "doc": "2669", "reading_review": {"grade": "A", "by": "PR review of #5221 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-30", "note": "Read the whole decryption as Spanish sentences: 17 of 17 cipher words exact. The text makes whole sentences."},
+    "doc": "2669",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5221 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-30",
+     "note": "Read the whole decryption as Spanish sentences: 17 of 17 cipher words exact. The text makes whole sentences."
+    },
     "label": "27 July 1910: President Porfirio Díaz to Col. Gonzalo Luque (Folio 2669)",
     "state": "read",
     "language": "es",

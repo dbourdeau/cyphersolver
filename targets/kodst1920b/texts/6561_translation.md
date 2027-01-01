@@ -1,3 +1,11 @@
-# Translation: Polish General Staff (NDWP Division II) to Military Attaché in Bucharest, 25 August 1920: 5-digit-packed Kod St I cipher telegram 38335 (Sz. No. 37477/II) on the Ukrainian question and existing agreements (CAW-WBH I.301.8.640/6 p. 63, catalogue 6561)
+# Catalogue 6561: English translation
+
+## Translation
+
+On 18 August, under no. […], you are informed: the Ukrainian question is currently being […]; after a fundamental decision on it, the Supreme Command will […]. [So far] no changes in the […] agreement will ensue.
+
+George Lasry's translation of his full text (https://www.ww1ciphers.com/m/1831). It also renders words that stand in square brackets, as unconfirmed, in the Polish.
+
+## Our earlier translation
 
 [...] 18 [...] no. [...], you are informed: the Ukrainian question is currently being [...]; after a fundamental decision on it, the Supreme Command will [...]. [...] no changes in the [...] agreement will ensue.

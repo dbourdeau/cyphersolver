@@ -11,7 +11,10 @@
    "year": 1916,
    "country": "Mexico",
    "route": "Agustín Millán → Álvaro Obregón",
-   "places": {"from": "Mexico City", "to": "Ciudad Juárez"},
+   "places": {
+    "from": "Mexico City",
+    "to": "Ciudad Juárez"
+   },
    "language": "Spanish",
    "pages": 7,
    "cleartext_in_document": "interspersed",
@@ -42,7 +45,10 @@
    "year": 1916,
    "country": "Mexico",
    "route": "Álvaro Obregón → Agustín Millán",
-   "places": {"from": "Ciudad Juárez", "to": "Mexico City"},
+   "places": {
+    "from": "Ciudad Juárez",
+    "to": "Mexico City"
+   },
    "language": "Spanish",
    "pages": 1,
    "cleartext_in_document": "interspersed",
@@ -73,7 +79,10 @@
    "year": 1916,
    "country": "Mexico",
    "route": "Francisco R. Serrano → Jesús M. Garza",
-   "places": {"from": "Ciudad Juárez", "to": "Mexico City"},
+   "places": {
+    "from": "Ciudad Juárez",
+    "to": "Mexico City"
+   },
    "language": "Spanish",
    "pages": 1,
    "cleartext_in_document": "interspersed",
@@ -192,10 +201,63 @@
    "what": "Regrouped the telegrams of PRs #1861 and #1883 by key (one table per folder), as the maintainers asked; classified every bracketed word as a slip, a damaged sign, lost letters or a variant and recorded its blocker; counted cipher words and holes per telegram with replay.py.",
    "result": "worked"
   },
-  {"date": "2026-12-11", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 454 tokens, 75 types, es-modern order 4: reading -2.828 per letter; random keys -7.307 (z 11.5); key annealed onto shuffled ciphertext best -3.603 (mean -3.707, z 14.5); annealer on the real text -3.078. Verdict: pass.", "result": "worked"},
-  {"date": "2026-12-11", "kind": "verification", "technique": ["other"], "what": "Write-up pass: read the University of New Mexico rights record (CC BY-NC-ND 4.0, FAPECFT) and published no crop of the scans, because the licence does not allow adapted copies; built the decipher-reveal from the held-out runs of 5758 ff.21-23 (155 signs) with key.tsv; noted that 5762 and 5763 say in clear that they are in the Serrano-Saenz key and decode with ZFLH, and that the catalogue lists a further related wire (UNM item 506 ff.45, 47-48) not read here.", "result": "worked"}
+  {
+   "date": "2026-12-11",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Statistical validation (docs/_validate.py): 454 tokens, 75 types, es-modern order 4: reading -2.828 per letter; random keys -7.307 (z 11.5); key annealed onto shuffled ciphertext best -3.603 (mean -3.707, z 14.5); annealer on the real text -3.078. Verdict: pass.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "verification",
+   "technique": [
+    "other"
+   ],
+   "what": "Write-up pass: read the University of New Mexico rights record (CC BY-NC-ND 4.0, FAPECFT) and published no crop of the scans, because the licence does not allow adapted copies; built the decipher-reveal from the held-out runs of 5758 ff.21-23 (155 signs) with key.tsv; noted that 5762 and 5763 say in clear that they are in the Serrano-Saenz key and decode with ZFLH, and that the catalogue lists a further related wire (UNM item 506 ff.45, 47-48) not read here.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "literature search",
+   "what": "George Lasry's requests of 31 December 2026 (research/ww1ciphers_lasry_2026-12-31/requests.md): 1 record(s) of this target copied into ww1ciphers_lasry.md with their credit lines and measured against our own decryption where we have one.",
+   "result": "worked"
+  }
  ],
- "outcome": {"validation": {"date": "2026-12-11", "model": "es-modern", "file": "validation.tsv", "tokens": 454, "types": 75, "tokens_per_type": 6.05, "score": -2.828, "nulls": {"random keys": {"n": 200, "mean": -7.307, "sd": 0.389, "max": -5.984, "z": 11.5, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -3.707, "sd": 0.061, "max": -3.603, "z": 14.5, "p": 0.1429}}, "power": -3.078, "verdict": "pass", "notes": "claimed per-occurrence score -2.828; polyphony 0.0; 3 unread tokens left out; annealer on the real text from random keys reached -3.078"}, 
+ "outcome": {
+  "validation": {
+   "date": "2026-12-11",
+   "model": "es-modern",
+   "file": "validation.tsv",
+   "tokens": 454,
+   "types": 75,
+   "tokens_per_type": 6.05,
+   "score": -2.828,
+   "nulls": {
+    "random keys": {
+     "n": 200,
+     "mean": -7.307,
+     "sd": 0.389,
+     "max": -5.984,
+     "z": 11.5,
+     "p": 0.005
+    },
+    "shuffled refit": {
+     "n": 6,
+     "mean": -3.707,
+     "sd": 0.061,
+     "max": -3.603,
+     "z": 14.5,
+     "p": 0.1429
+    }
+   },
+   "power": -3.078,
+   "verdict": "pass",
+   "notes": "claimed per-occurrence score -2.828; polyphony 0.0; 3 unread tokens left out; annealer on the real text from random keys reached -3.078"
+  },
   "class": "read in part",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
@@ -209,7 +271,11 @@
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
   "fraction_read_source": "60 of 85 cipher words read, 25 holes, counted per telegram from the word audits by replay.py (each word once; a bracketed word is a hole). Losses of unknown extent are listed in NOTES.md and not counted.",
-  "verification": ["key confirms", "matched control", "statistical test"],
+  "verification": [
+   "key confirms",
+   "matched control",
+   "statistical test"
+  ],
   "key_evidence": "Fitted to 5758 ff.17–20 and held out on ff.21–23 (155 signs, 0 of 199 shuffles; margin 48.5 nats). The two separate telegrams 5762 and 5763 each returned ZFLH in training-only exhaustive fits (22 and 1 nats ahead of the next row starts) and each reserve scored 0 of 199 shuffles. 00 is the 100th sign.",
   "provenance": "contributed",
   "credits": [
@@ -218,6 +284,14 @@
     "role": "solution",
     "date": "2026-12-11",
     "note": "Craig Vander Galien directed the AI-assisted transcriptions, readings and translations."
+   },
+   {
+    "who": "lasry",
+    "role": "solution",
+    "date": "2026-12",
+    "covers": "ww1ciphers readings, requests of 31 Dec 2026",
+    "source": "https://www.ww1ciphers.com/m/4525",
+    "note": "First or fuller readings on the WWI Cipher Repository of 1 message(s): Agustín Millán, Mexico City, to Álvaro Obregón, Ciudad Juárez, 8 May 1916 (https://www.ww1ciphers.com/m/4525): \"Modern decryption by Craig Vander Galien ([Cyphersolver pull request 1861]), December 2026; reading revised by George Lasry, December 2026\". Copied into ww1ciphers_lasry.md; our counts are not raised by them unless a document says so."
    }
   ],
   "texts": [

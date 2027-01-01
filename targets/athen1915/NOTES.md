@@ -134,3 +134,9 @@ The six telegrams of part 3 are also on The WWI Cipher Repository since 24 Decem
 ## Part 3 Extension (`athen1915-13` through `athen1915-18`)
 
 - **Part 3 files:** `NOTES_part3.md`, `reading_part3.md`, `athen1915_part3_messages.tsv`, `athen1915_part3_key_attested.tsv`, `athen1915_part3_involution_key.tsv`, `athen1915_part3_verified.json`, `replay_athen1915_part3.py`, and `verify_athen1915_part3.py` decode the six remaining Roll 854 Athens Mackensen frames (`ff. 450, 482, 520, 542, 549, 551`; `213/219` = `97.3%` exact ciphered groups: five read in full at `100.0%` and `athen1915-14` read in part at `91.0%`), completing all 18 Roll 854 Athens telegrams (`athen1915-01` through `athen1915-18`).
+
+## Readings on ww1ciphers.com, from George Lasry's requests of 31 December 2026
+
+His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2026-12-31/measure.py`.
+
+- [Nachrichtenoffizier Berlin of the Army High Command to Military attaché, German legation, Athen, 14 January 1916](https://www.ww1ciphers.com/m/8684) (his count: 14 of 14). State raised on this list: see the reading named in profile.json (words our key does not give letter for letter stay in brackets).

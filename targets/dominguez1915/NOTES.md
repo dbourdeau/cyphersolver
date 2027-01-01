@@ -62,3 +62,7 @@ The word, and in brackets what the key gives:
 ## Credit
 
 Tarruck Wheeler, with Claude (Anthropic) (issue #5472): the key, the copy and the reading. Counts and checks: the review (AI agent).
+
+## Credit order (31 December 2026)
+
+Mark Vladimir Prizmic read this telegram first: his paper is on Zenodo since 27 December 2026 (https://zenodo.org/records/25675310), three days before issue #5472. Tarruck Wheeler's work here is a second, independent solution. Vincent Johansson had transcribed the telegram earlier (https://www.ww1ciphers.com/m/3477). (request R001 in `research/ww1ciphers_lasry_2026-12-31/`)

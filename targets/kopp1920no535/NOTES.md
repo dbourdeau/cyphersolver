@@ -31,3 +31,9 @@ GPT-6.3 Astra (high) ran the ciphertext-only key searches, controls and overlap 
 - [x] key-rebuild — ciphertext-only fit: three separate short-group pads select the same width-29 order and the same offsets (0.920–0.929 per position, 955/960 positions agree), against one or two shuffles per pad (RECOVERY.md).
 - [x] retry — two independent image transcriptions, enlarged rereads of the disputed groups, and the fixed order replayed on both transcriptions (see Transcription doubts).
 - [ ] independent witness — a second reception, the Soviet outgoing copy (Archive of Foreign Policy of the Russian Federation) or a GC&CS decrypt (The National Archives, HW 12) would test the layout and the key. Not yet available.
+
+## Readings on ww1ciphers.com, from George Lasry's requests of 31 December 2026
+
+His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2026-12-31/measure.py`.
+
+- [Viktor Kopp to Georgy Chicherin, 22 November 1920](https://www.ww1ciphers.com/m/15314) (his count: 189 of 189 (deciphered)). 55% of his words stand without brackets; our key on our transcription gives 54% letter for letter. Under the 60% of sure words that "read in part" needs. State kept (decoded, not read).

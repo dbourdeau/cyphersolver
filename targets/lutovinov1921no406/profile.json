@@ -64,9 +64,9 @@
   "first_date": "2026-12-30",
   "last_date": "2026-12-30",
   "prior_solution": {
-   "exists": "no",
-   "where": "Not in targets/swet1921, its text index, the catalogue or the open pull requests (review, 30 Dec 2026).",
-   "found": "not found",
+   "exists": "online",
+   "where": "ww1ciphers.com m/15615: David Oranchak and George Lasry, December 2026.",
+   "found": "after reading",
    "used": false
   },
   "inputs": [
@@ -110,6 +110,12 @@
    "kind": "verification",
    "what": "The review wrote the decoding again: every pair as in the issue.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "literature search",
+   "what": "George Lasry's requests of 31 December 2026 (research/ww1ciphers_lasry_2026-12-31/requests.md), R006: David Oranchak and George Lasry read this radiogram first (https://www.ww1ciphers.com/m/15615; 29 December 2026, 13:31 UTC). Vincent Johansson's issue #5205 followed at 21:33 UTC the same day. George Lasry counts 86 of 86 groups read; our measure counts words that come out exactly as sent, 32 of 48, so the state here stays read in part.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -127,6 +133,20 @@
   ],
   "provenance": "contributed",
   "credits": [
+   {
+    "who": "oranchak",
+    "role": "prior solution",
+    "date": "2026-12",
+    "source": "https://www.ww1ciphers.com/m/15615",
+    "note": "Reading of December 2026, as credited on ww1ciphers.com."
+   },
+   {
+    "who": "lasry",
+    "role": "prior solution",
+    "date": "2026-12-29",
+    "source": "https://www.ww1ciphers.com/m/15615",
+    "note": "Reading with the Russian table of Craig Vander Galien and column order 073a, 29 December 2026, 13:31 UTC, before issue #5205 (21:33 UTC); he counts 86 of 86 groups read."
+   },
    {
     "who": "johansson",
     "role": "solution",

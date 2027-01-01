@@ -92,8 +92,9 @@ WHAT IS KNOWN
   Status: Not online (Discovery record read 15 Nov 2026; no image). Three original numerical-cipher letters of the Governor-General of the Indies (Janssens) to the Minister of Marine, Batavia, c. Aug 1811, captured on the Comte Regnaud; no decipherment named. Needs Kew photographs.
   Outcome so far: not yet attempted by the project
   Prior-art check: open as far as checked (15 Nov 2026: known.py and reference grep on shelfmark and correspondents; Discovery text only; no image seen; CSP, Tomokiyo, DECODE, Lasry and the literature not searched for this item)
-  Check first: View ADM 1/1808/193; read targets/batavia1800/NOTES.md on the numeric code and test it on these letters; check whether the Admiralty kept a decipher.
+  Check first: View ADM 1/1808/193; read targets/batavia1800/NOTES.md on the numeric code and test it on these letters; check whether the Admiralty kept a decipher. The code of these letters is probably held: targets/janssens1811/key.tsv (329 numbers from the ministry's decipherments of nos. 2 to 5, Nationaal Archief 2.01.27.05 inv. 12; issue #5766). The three letters may be copies of nos. 1 to 3. Nobody here has seen them: the entry stays open.
   Class C: no key and no deciphered sibling is known, so expect a ciphertext-only attack.
+  Project notes (read these before anything else; they record what was tried and ruled out): https://github.com/dbourdeau/cyphersolver/blob/main/targets/janssens1811/NOTES.md
   Project notes (read these before anything else; they record what was tried and ruled out): https://github.com/dbourdeau/cyphersolver/blob/main/targets/batavia1800/NOTES.md
   Project notes (read these before anything else; they record what was tried and ruled out): https://github.com/dbourdeau/cyphersolver/blob/main/targets/gramont1529/NOTES.md
 
@@ -101,9 +102,9 @@ STEPS
 0. Set up. If you can run a shell, fork and clone the repository and work inside it:
      git clone https://github.com/dbourdeau/cyphersolver.git
    Then read, in this order: CONTRIBUTING.md (how a contribution is sent and credited); README.md, sections
-   "Repository layout" and "Conventions" (how readings are measured and named); targets/batavia1800/NOTES.md (everything
+   "Repository layout" and "Conventions" (how readings are measured and named); targets/janssens1811/NOTES.md (everything
    already tried on this cipher, with the files it used); and lang/README.md (shared language models).
-   Put all your work in targets/batavia1800/: transcription, key, decipherment, scripts. Add your findings to its NOTES.md
+   Put all your work in targets/janssens1811/: transcription, key, decipherment, scripts. Add your findings to its NOTES.md
    under a dated heading, without rewriting what is there. Keep WORKLOG.md there too:
    one dated line per step (transcription, hypothesis, solver run, crib, key found, control), failures included.
    Do not edit docs/ (the site is generated and rebuilt on merge) and do not commit large images: link them.
@@ -144,7 +145,7 @@ STEPS
      - not applicable: Not a cipher (clear text, shorthand, a key sheet, instructions), or the item could not be reached.
 
 REPORT BACK
-With a clone: open a pull request with your targets/batavia1800/ folder. Say in the description how you want to be
+With a clone: open a pull request with your targets/janssens1811/ folder. Say in the description how you want to be
   credited (name, initials or handle, and a link) and include the same points as the issue below.
 Without one: open an issue: https://github.com/dbourdeau/cyphersolver/issues/new?template=solution.yml&amp;title=Solution%3A+catalogue+2784&amp;target=catalogue+2784
 (other kinds of contribution: https://github.com/dbourdeau/cyphersolver/issues/new/choose). Include:
@@ -165,8 +166,8 @@ If you cannot open issues or pull requests, write this report for your human to 
 
 <p><b>Status and prior art.</b> Not online (Discovery record read 15 Nov 2026; no image). Three original numerical-cipher letters of the Governor-General of the Indies (Janssens) to the Minister of Marine, Batavia, c. Aug 1811, captured on the Comte Regnaud; no decipherment named. Needs Kew photographs.</p>
 <p><b>Outcome so far.</b> Not yet attempted by the project. Prior-art check: open as far as checked (15 Nov 2026: known.py and reference grep on shelfmark and correspondents; Discovery text only; no image seen; CSP, Tomokiyo, DECODE, Lasry and the literature not searched for this item).</p>
-<p><b>Check first.</b> View ADM 1/1808/193; read targets/batavia1800/NOTES.md on the numeric code and test it on these letters; check whether the Admiralty kept a decipher.</p>
-<ul><li><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/batavia1800/NOTES.md" rel="noopener">targets/batavia1800/NOTES.md</a>: what was tried and ruled out (<a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/batavia1800" rel="noopener">the folder</a>)</li><li><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/gramont1529/NOTES.md" rel="noopener">targets/gramont1529/NOTES.md</a>: what was tried and ruled out (<a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/gramont1529" rel="noopener">the folder</a>)</li></ul>
+<p><b>Check first.</b> View ADM 1/1808/193; read targets/batavia1800/NOTES.md on the numeric code and test it on these letters; check whether the Admiralty kept a decipher. The code of these letters is probably held: targets/janssens1811/key.tsv (329 numbers from the ministry's decipherments of nos. 2 to 5, Nationaal Archief 2.01.27.05 inv. 12; issue #5766). The three letters may be copies of nos. 1 to 3. Nobody here has seen them: the entry stays open.</p>
+<ul><li><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/janssens1811/NOTES.md" rel="noopener">targets/janssens1811/NOTES.md</a>: what was tried and ruled out (<a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/janssens1811" rel="noopener">the folder</a>)</li><li><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/batavia1800/NOTES.md" rel="noopener">targets/batavia1800/NOTES.md</a>: what was tried and ruled out (<a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/batavia1800" rel="noopener">the folder</a>)</li><li><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/gramont1529/NOTES.md" rel="noopener">targets/gramont1529/NOTES.md</a>: what was tried and ruled out (<a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/gramont1529" rel="noopener">the folder</a>)</li></ul>
 
 
 <h2>Scores</h2>
@@ -189,7 +190,7 @@ If you cannot open issues or pull requests, write this report for your human to 
 </div></footer>
 <script>(function(){var b=document.querySelector('.agentbox .copy'),p=document.getElementById('agent');if(!b||!p)return;
 b.addEventListener('click',function(){var t=p.textContent;(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy';},1600);},function(){var r=document.createRange();r.selectNodeContents(p);var s=getSelection();s.removeAllRanges();s.addRange(r);});});})();</script>
-<script src="catalogue-data.js?v=dc245c5c"></script>
+<script src="catalogue-data.js?v=26680e75"></script>
 <script src="site.js?v=9e65eb37"></script>
 </body>
 </html>

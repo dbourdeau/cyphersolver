@@ -77,3 +77,9 @@ The maintainers list "Luque to Gen. Hernández, 1911", exp. 62 vol. 2, PDF pp. 1
 
 ## Credit
 Bernardo Montalvo (0xmontalvo), issue #3298: found the telegrams, transcription, key and readings, made with Claude (Anthropic). Zenodo, https://doi.org/10.5281/zenodo.25595075, CC BY 4.0.
+
+## Readings on ww1ciphers.com, from George Lasry's requests of 31 December 2026
+
+His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2026-12-31/measure.py`.
+
+- [General Gonzalo Luque, Ojinaga, to General en Jefe de la Zona, Chihuahua, 5 February 1911](https://www.ww1ciphers.com/m/290) (his count: 17 of 17 (deciphered)). Not held here before. His reading, copied; it is not replayed here, not a document of profile.json and not in our counts.

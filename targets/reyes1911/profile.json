@@ -154,6 +154,12 @@
    ],
    "what": "Andrew Beling, with AI agents: identified and transcribed unread sibling telegram Montalvo #041 (12 Jan 1911, XI/481.5/61 t. 2 pp. 353-354) as t2 in beling_t2/. Applying t1's frozen 10-digit polyphonic key unchanged reads 26 of 31 cipher words (83.9%; 5 holes from omitted/slipped digits); 5,000-trial permutation control in beling_t2/control.py passes (1.0000 match on 94 aligned digits across 8 unmarked runs, z = 7.03, 0/5,000 exceedances, p <= 0.0002).",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "literature search",
+   "what": "George Lasry's requests of 31 December 2026 (research/ww1ciphers_lasry_2026-12-31/requests.md), R013: George Lasry read the telegram of 12 January first, on ww1ciphers.com, 29 December 2026, 02:04 UTC, with Feng-Yi Wang's key (https://www.ww1ciphers.com/m/255); Andrew Beling's reading here followed at 08:54 UTC. George Lasry reads all 42 groups; the count here (26 of 31 words) keeps to figures that fit the key as written.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -191,6 +197,14 @@
     "role": "solution",
     "note": "Transcription, 10-digit polyphonic key recovery, replay, control, reading, and translation.",
     "date": "2026-12-28"
+   },
+   {
+    "who": "lasry",
+    "role": "prior solution",
+    "date": "2026-12-29",
+    "covers": "t2",
+    "source": "https://www.ww1ciphers.com/m/255",
+    "note": "Reading of the telegram of 12 January on ww1ciphers.com with Feng-Yi Wang's key, 29 December 2026, 02:04 UTC, before commit e2180fff2f (08:54 UTC)."
    },
    {
     "who": "ajbeling",

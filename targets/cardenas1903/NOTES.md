@@ -54,3 +54,9 @@ No reading found. The archive's card says only *Mensaje en clave al final* (cont
 ## Provenance and licence
 
 Licence: Tarruck Wheeler's transcription, key table, reading and translation are under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), stated in issue #3566. This does not cover the archive's images; none are in this folder. The work was made with Claude (Anthropic, Opus 5.6). No person has checked it.
+
+## Readings on ww1ciphers.com, from George Lasry's requests of 31 December 2026
+
+His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2026-12-31/measure.py`.
+
+- [Bernardo Reyes to Miguel Cárdenas, 9 May 1903](https://www.ww1ciphers.com/m/3950) (his count: deciphered). 97% of his words stand without brackets; our key on our transcription gives 4% letter for letter. The rest depends on corrections or values we do not have from our own copy. State kept (read in part).

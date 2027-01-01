@@ -113,3 +113,9 @@ Superencipherment adds two four-figure numbers in turn without carrying (digitwi
 Craig Vander Galien directed the ciphertext-only recovery, transcription, reading, controls, and packaging. Daniel Bourdeau catalogued the three NARA M316 four-figure radiograms under catalogue 12056. Thanks to NARA for digitising Microfilm Publication M316 and to the editors of *Dokumenty vneshnei politiki SSSR*.
 
 AI disclosure: Claude and Google Gemini assisted with blind transcription, ciphertext-only key recovery, statistical controls, internal review, and packaging. All model checks are internal. No person has checked the reading yet.
+
+## Readings on ww1ciphers.com, from George Lasry's requests of 31 December 2026
+
+His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2026-12-31/measure.py`.
+
+- [Berzin, Moscow, to Polpred, Berlin, 7 October 1921](https://www.ww1ciphers.com/m/9814) (his count: 76 of 76 (deciphered)). 76% of his words stand without brackets; our key on our transcription gives 70% letter for letter. This folder counts words in its own words.tsv, where a word on a rare or probable cell is a hole, and its replay holds the profile to that count. State kept.

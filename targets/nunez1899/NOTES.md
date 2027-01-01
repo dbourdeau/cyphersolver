@@ -278,3 +278,9 @@ applied to 9926 or to the copiadores of 1893.
   .../148392?Tipo=A (9929), .../148416?Tipo=A (9930), .../148360?Tipo=A (9922)
 
 Work by WAINUT with AI language-model agents; transcriptions from the CEHM images.
+
+## Readings on ww1ciphers.com, from George Lasry's requests of 31 December 2026
+
+His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2026-12-31/measure.py`.
+
+- [Camacho, London, to Ministro de Hacienda, Mexico City, 13 February 1900](https://www.ww1ciphers.com/m/3074) (his count: partially deciphered (the code words read are given in bold in the running text; the group rows of the record carry no reading)). Not held here before. His reading, copied; it is not replayed here, not a document of profile.json and not in our counts.

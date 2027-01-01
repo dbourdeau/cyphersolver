@@ -49,3 +49,9 @@ Run `python3 -IB replay.py` for both transcriptions, all three mechanical projec
 The shared masked four-gram trainer and C++17 fitter are the same as in the SALAMBO 671 recovery. To rerun fitting, generate `streams/6908gap.txt` using `replay.py --wire 12` and `streams/6908end.txt` using `replay.py --wire end` in a separate directory. Run the shared fitter with the corresponding job file and held table, then pass the outputs to `replay.py --gap-refits` and `--end-refits`. Exact refit results depend on the C++ standard library. [Offset-12 job](evidence/gap-job.txt) · [End baseline job](evidence/end-job.txt)
 
 [Versioned training inputs and commands for both sets of controls](REPRODUCTION.md). The adapter counts display spans, including separators and gaps. Its 33 exact spans do not measure a percentage of words read.
+
+## Readings on ww1ciphers.com, from George Lasry's requests of 31 December 2026
+
+His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2026-12-31/measure.py`.
+
+- [Viktor Kopp to Georgy Chicherin, 10 December 1920](https://www.ww1ciphers.com/m/15305) (his count: 72 of 72 (deciphered)). 96% of his words stand without brackets; our key on our transcription gives 48% letter for letter. The rest depends on corrections or values we do not have from our own copy. State kept (decoded, not read).

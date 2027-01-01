@@ -75,3 +75,11 @@ The target replay checks Cyrillic spans, gap positions, counts and hashes. The s
 Craig Vander Galien reviewed this reading. Google Gemini transcribed the intercepts, fitted the key and proposed readings. OpenAI Codex checked the scans, tested the key and prepared the edition, replay and submission. All model reviews were internal.
 
 Credit the Polish intercept staff and Cipher Bureau, CAW-WBH, the Internet Archive, the [WBH survey contributors](../../research/sweep_2026-12-08_scans1000_wbh664_4_5/README.md), Grzegorz Nowik, Wikipedia contributors, tttzqw with Gemini 4 Carbon for the Stomoniakov corpus, and the Zara, Rewolucja, NATISK, Karmen, Krasnyj and Konsul contributors for the solver, Russian validation and replay methods. The WBH scans were publicly accessible. No individual reproduction order or agreement applied. Redistribution rights are unverified. No scans are included.
+
+## Readings on ww1ciphers.com, from George Lasry's requests of 31 December 2026
+
+His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2026-12-31/measure.py`.
+
+- [Station 7üa to Station 5rb, 25 September 1920](https://www.ww1ciphers.com/m/2952) (his count: 83 of 90 (deciphered)). 79% of his words stand without brackets; our key on our transcription gives 66% letter for letter. This folder counts words in its own words.tsv, where a word on a rare or probable cell is a hole, and its replay holds the profile to that count. State kept.
+- [Station 7üa to Station 5rb, 26 September 1920](https://www.ww1ciphers.com/m/2946) (his count: 45 of 51 (deciphered)). 78% of his words stand without brackets; our key on our transcription gives 48% letter for letter. The rest depends on corrections or values we do not have from our own copy. State kept (read in part).
+- [Station 7üa to Station 5rb, 27 September 1920](https://www.ww1ciphers.com/m/2945) (his count: 55 of 68 (deciphered)). 80% of his words stand without brackets; our key on our transcription gives 40% letter for letter. The rest depends on corrections or values we do not have from our own copy. State kept (read in part).

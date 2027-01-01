@@ -77,3 +77,10 @@ ours, and his Russian is our `ru.txt` word for word with the same `[?…]` resto
 those as read. The one word he leaves unbracketed, `происходящую`, needs pair 24 = щ, which is not in the key and
 recurs only in U136 where т is expected. Verified: 0 of 24 units. Nothing changes: 10643 stays read in part at 29/54,
 `fraction_read` stays 42/78.
+
+## Readings on ww1ciphers.com, from George Lasry's requests of 31 December 2026
+
+His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2026-12-31/measure.py`.
+
+- [CAW-WBH, I.301.8.657/3, p. 129, 22 December 1920](https://www.ww1ciphers.com/m/15049) (his count: 11 of 11 (deciphered)). 100% of his words stand without brackets; our key on our transcription gives 67% letter for letter. This folder counts words in its own words.tsv, where a word on a rare or probable cell is a hole, and its replay holds the profile to that count. State kept.
+- [CAW-WBH, I.301.8.657/3, p. 126, 19 January 1921](https://www.ww1ciphers.com/m/15047) (his count: 44 of 45 (deciphered)). 90% of his words stand without brackets; our key on our transcription gives 67% letter for letter. This folder counts words in its own words.tsv, where a word on a rare or probable cell is a hole, and its replay holds the profile to that count. State kept.

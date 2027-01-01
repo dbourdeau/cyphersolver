@@ -127,6 +127,12 @@
       "kind": "reading",
       "what": "Produced Russian reading (13/29 = 44.83% exact unbracketed words, 91/100 = 91.0% exact pairs, 0.0% unmarked differences in docs/_replay.py) and English translation.",
       "result": "worked"
+    },
+    {
+      "date": "2026-12-31",
+      "kind": "literature search",
+      "what": "George Lasry's requests of 31 December 2026 (research/ww1ciphers_lasry_2026-12-31/requests.md): 1 record(s) of this target copied into ww1ciphers_lasry.md with their credit lines and measured against our own decryption where we have one.",
+      "result": "worked"
     }
   ],
   "outcome": {
@@ -174,6 +180,14 @@
         "role": "solution",
         "date": "2026-12-25",
         "note": "Sergio Madrigal Bermúdez (https://github.com/smadrigalb), with Antigravity / Gemini: Blindly applied novel 30-column SWET Order 039 (recovered solely from #9062 + #9198) with zero free parameters to held-out #9006 (explicitly marked 'not read' on Oranchak's live SWET table), applied unchanged targets/swet1921/key.tsv, established the reading and historical context, and built replay and 5,000-trial controls (CC BY 4.0; scripts MIT)."
+      },
+      {
+        "who": "lasry",
+        "role": "solution",
+        "date": "2026-12",
+        "covers": "ww1ciphers readings, requests of 31 Dec 2026",
+        "source": "https://www.ww1ciphers.com/m/9655",
+        "note": "First or fuller readings on the WWI Cipher Repository of 1 message(s): Victor Kopp, Berlin, to Chicherin, Moscow, 12 July 1921 (https://www.ww1ciphers.com/m/9655): \"Modern decryption by Sergio Madrigal Bermúdez (transposition order 039) with the SWET table of Craig Vander Galien (Daniel Bourdeau, cyphersolver.com, December 2026); read from this copy by George Lasry, December 2026\". Copied into ww1ciphers_lasry.md; our counts are not raised by them unless a document says so."
       }
     ],
     "gaps": [

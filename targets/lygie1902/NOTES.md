@@ -48,3 +48,7 @@ An AI agent compared every sign with the BnF scan and ran the key by script. Dif
 ## Credit
 
 Bryce Adams, with Antigravity (Gemini): transcription, key, reading and translation (issue #5003, CC BY 4.0). Counts, comparison with the scan and files: the review (AI agent).
+
+## Credit order (31 December 2026)
+
+Mark Vladimir Prizmic read the Lygie notices first: Zenodo, 27 December 2026 (https://zenodo.org/records/25700850; https://www.ww1ciphers.com/m/7118, https://www.ww1ciphers.com/m/7122), before issue #5003 of 29 December. Bryce Adams's solution here is independent. The paper itself was not opened for this check; its date was. (request R007, R008 in `research/ww1ciphers_lasry_2026-12-31/`)

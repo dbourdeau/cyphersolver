@@ -153,3 +153,9 @@ telegrams belong with `../hernandez1911/` and the Clave G.A. ones with `../mccar
   5, 6, 12, 17, 18, 19 and 21. Not checked: entry 111 and the second series of 1795.1, the images of 1420.6-6, 1432.3-4,
   1695.2-2, 1561.10-13, 1648.2-3 and 34.3344.1, and the language-model figures. No person has compared these
   transcriptions with the images.
+
+## Readings on ww1ciphers.com, from George Lasry's requests of 31 December 2026
+
+His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2026-12-31/measure.py`.
+
+- [Elisa, Mexico City, to Federico González Garza, El Paso, 20 May 1911](https://www.ww1ciphers.com/m/3356) (his count: 2 of 2 (deciphered)). Not held here before. His reading, copied; it is not replayed here, not a document of profile.json and not in our counts.

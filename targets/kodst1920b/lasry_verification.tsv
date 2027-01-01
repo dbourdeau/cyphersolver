@@ -1,6 +1,7 @@
 # George Lasry's readings (ww1ciphers m/2145) checked against our transcription and key, 30 Dec 2026.
 # position: code unit after the indicator (1-based). frame_unit: after the sheet digit map 1386954072.
 # verdict key = key.tsv already holds the value; consistency = same value fits at least two places in our corpus.
+# Rows for other documents than 6735: his list of 31 Dec 2026, written by research/ww1ciphers_lasry_2026-12-31/kod_apply.py.
 doc	position	cipher_unit	frame_unit	our_value	his_value	verdict	basis
 6735	6	8959	7252	[no value]	naby	consistency	also 6507 "celem naby-cia"; no other value for 7252
 6735	13	6927	4280	[no value]	publik	plausible	one occurrence only (publik+^6+acji)
@@ -25,3 +26,584 @@ doc	position	cipher_unit	frame_unit	our_value	his_value	verdict	basis
 6735	73	6234	4869	[no value]	twa	consistency	also 6799 and 6810 "Ło-twa" (Łotwą), 6423, 6685
 6735	79	8794	7029	[no value]	rok	consistency	also 6507 "py-rok-sy-li-n" (pyroksylin), 6793 "-ego rok-u"
 6735	82	8847	7790	[no value]	18	consistency	also 6574 "od 18 do 50 lat"
+6498	17	2658	9164	[no value]	nieprzyjaciel	consistency	same value in 6 different telegrams of his list
+6498	25	1087	5342	je	je	key	key.tsv has it at grade C
+6498	38	3754	0267	ia	ia	key	key.tsv has it at grade C
+6498	39	0501	3635	[no value]	rozbi	consistency	same value in 15 different telegrams of his list
+6498	48	6841	1475	[no value]	wziąć	consistency	same value in 22 different telegrams of his list
+6565	5	4157	7852	[no value]	wymian	plausible	one telegram only
+6565	9	0586	9501	[no value]	niemc	consistency	same value in 10 different telegrams of his list
+6565	10	5458	5750	ami	ami	key	key.tsv has it at grade C
+6565	20	7735	2245	[no value]	myśl	consistency	same value in 5 different telegrams of his list
+6565	34	7169	2816	[no value]	idą	consistency	same value in 3 different telegrams of his list
+6565	36	9938	6640	ryga	ryga	key	key.tsv has it at grade C
+6565	42	5446	5771	[no value]	donosić	consistency	same value in 6 different telegrams of his list
+6565	45	0427	9732	telegraficznie	telegraficznie	key	key.tsv has it at grade C
+6565	48	0994	9667	m	m	key	key.tsv has it at grade C
+6565	52	3052	4953	[no value]	jeńc	consistency	same value in 8 different telegrams of his list
+6565	63	2919	3686	[no value]	mundur	consistency	same value in 2 different telegrams of his list
+6565	67	6545	1575	[no value]	kieru	consistency	same value in 2 different telegrams of his list
+6565	70	7739	2246	port	port	key	key.tsv has it at grade C
+6565	75	0973	9624	[no value]	o	plausible	one telegram only
+6565	77	8923	0634	tam	tam	key	key.tsv has it at grade C
+6565	80	7795	2265	szy	szy	key	key.tsv has it at grade C
+6565	84	2257	3352	[no value]	trans	plausible	one telegram only
+6565	86	7739	2246	port	port	key	key.tsv has it at grade C
+6565	88	2648	3170	[no value]	jeniec	consistency	same value in 2 different telegrams of his list
+6734	2	79o5	0634	tam	tam	key	key.tsv has it at grade C
+6734	5	5552	4441	[no value]	7	consistency	same value in 10 different telegrams of his list
+6734	6	88o1	9938	[no value]	28	consistency	same value in 9 different telegrams of his list
+6734	14	6397	7560	zda	zda	key	key.tsv has it at grade C
+6734	17	o847	3920	liczebność	liczebność	key	key.tsv has it at grade C
+6734	20	8619	9786	zrozumiał	zrozumiał	key	key.tsv has it at grade C
+6734	32	1115	8884	:	:	key	key.tsv has it at grade C
+6734	36	8665	9774	[no value]	zapatryw	plausible	one telegram only
+6734	45	5977	4600	[no value]	kwestj	consistency	same value in 3 different telegrams of his list
+6734	62	8288	9199	[no value]	aby	plausible	one telegram only
+6734	66	112o	8813	[no value]	wspólne	consistency	same value in 4 different telegrams of his list
+6734	67	o668	3779	j	j	key	key.tsv has it at grade C
+6734	86	8938	9659	j	j	key	key.tsv has it at grade C
+6734	96	2149	1826	[no value]	siebie	consistency	same value in 3 different telegrams of his list
+6734	99	4931	2658	t	t	key	key.tsv has it at grade C
+6734	103	6146	7827	ch	ch	key	key.tsv has it at grade C
+6734	105	7556	0447	[no value]	ogranicz	consistency	same value in 3 different telegrams of his list
+6734	108	4o7o	2303	dostarcz	dostarcz	key	key.tsv has it at grade C
+6734	112	o919	3686	[no value]	mundur	consistency	same value in 2 different telegrams of his list
+6734	116	2848	1929	[no value]	też	consistency	same value in 2 different telegrams of his list
+6734	129	7796	0067	lu	lu	key	key.tsv has it at grade C
+6734	130	7915	0684	m	m	key	key.tsv has it at grade C
+6734	135	1252	1929	[no value]	też	consistency	same value in 2 different telegrams of his list
+6734	148	6459	3028	[no value]	zasad	consistency	same value in 3 different telegrams of his list
+6734	150	9916	8813	[no value]	wspólne	consistency	same value in 4 different telegrams of his list
+6734	156	9912	8819	[no value]	8	consistency	same value in 13 different telegrams of his list
+6734	170	3844	4600	[no value]	kwestj	consistency	same value in 3 different telegrams of his list
+6734	175	9392	8489	[no value]	lić	consistency	same value in 3 different telegrams of his list
+6734	177	745o	7025	[no value]	placówk	consistency	same value in 3 different telegrams of his list
+6734	179	4148	0106	[no value]	wojskowa	consistency	same value in 5 different telegrams of his list
+6734	184	61o1	3151	[no value]	mandat	consistency	same value in 6 different telegrams of his list
+6734	192	1792	1789	[no value]	korzystn	consistency	same value in 10 different telegrams of his list
+6734	208	5188	2166	[no value]	ek	consistency	same value in 9 different telegrams of his list
+6734	211	2536	9243	ra	ra	key	key.tsv has it at grade C
+6734	225	2669	7559	[no value]	powołać	plausible	one telegram only
+6734	246	2482	7827	ch	ch	key	key.tsv has it at grade C
+6741	5	2oo6	3779	j	j	key	key.tsv has it at grade C
+6741	18	1772	6003	[no value]	zauważ	plausible	one telegram only
+6741	20	4957	1240	[no value]	bardzo	consistency	same value in 9 different telegrams of his list
+6741	36	3479	8102	[no value]	dan	consistency	same value in 2 different telegrams of his list
+6741	48	331o	8867	[no value]	dan	plausible	one telegram only
+6741	51	9772	2003	poselstwo	poselstwo	key	key.tsv has it at grade C
+6741	53	556o	4497	generał	generał	key	key.tsv has it at grade C
+6741	54	8932	5283	par	par	key	key.tsv has it at grade C
+6741	62	7957	0240	jako	jako	key	key.tsv has it at grade C
+6741	64	1159	6642	10	10	key	key.tsv has it at grade C
+6741	70	5146	4619	[no value]	dowódc	consistency	same value in 3 different telegrams of his list
+6741	72	9273	2308	[no value]	5	consistency	same value in 20 different telegrams of his list
+6741	74	8o88	5755	[no value]	dywizja	consistency	same value in 7 different telegrams of his list
+6741	76	4692	1923	znajd	znajd	key	key.tsv has it at grade C
+6741	83	6186	9659	j	j	key	key.tsv has it at grade C
+6741	84	5588	4455	ost	ost	key	key.tsv has it at grade C
+6741	106	2559	2003	poselstwo	poselstwo	key	key.tsv has it at grade C
+6741	117	1398	8739	12	12	key	key.tsv has it at grade C
+6741	119	6366	5755	[no value]	dywizja	consistency	same value in 7 different telegrams of his list
+6741	130	2276	2215	ch	ch	key	key.tsv has it at grade C
+6741	133	1289	8293	[no value]	sprawdzen	consistency	same value in 2 different telegrams of his list
+6741	135	1752	8102	[no value]	dan	consistency	same value in 2 different telegrams of his list
+6741	138	9221	3228	[no value]	co	consistency	same value in 9 different telegrams of his list
+6741	140	591o	0384	[no value]	pułk	consistency	same value in 2 different telegrams of his list
+6727	18	3545	5474	[no value]	liś	consistency	same value in 10 different telegrams of his list
+6727	46	3o57	5143	ński	ński	key	key.tsv has it at grade C
+6727	57	8992	0226	[no value]	który	consistency	same value in 5 different telegrams of his list
+6727	66	8265	0684	m	m	key	key.tsv has it at grade C
+6727	92	7o51	3149	1	1	key	key.tsv has it at grade C
+6727	97	24o2	6716	[no value]	3	consistency	same value in 6 different telegrams of his list
+6727	103	8768	0380	.	.	key	key.tsv has it at grade C
+6727	108	9295	2624	[no value]	.	consistency	same value in 13 different telegrams of his list
+6727	109	559o	4421	[no value]	11	consistency	same value in 9 different telegrams of his list
+6727	119	6471	8739	12	12	key	key.tsv has it at grade C
+6727	129	6o34	8157	przybył	przybył	key	key.tsv has it at grade C
+6727	141	o313	1595	[no value]	kapitan	consistency	same value in 5 different telegrams of his list
+6727	143	9628	2860	[no value]	bogusław	consistency	same value in 3 different telegrams of his list
+6727	148	7616	3898	[no value]	rewel	consistency	same value in 3 different telegrams of his list
+6727	150	8824	0067	lu	lu	key	key.tsv has it at grade C
+6755	1	5313	6202	[no value]	dnia	consistency	same value in 4 different telegrams of his list
+6755	5	5728	6184	[no value]	linja	consistency	same value in 11 different telegrams of his list
+6755	9	6448	3554	[no value]	21	consistency	same value in 6 different telegrams of his list
+6755	14	7452	1568	[no value]	biegn	consistency	same value in 4 different telegrams of his list
+6755	19	9606	7393	[no value]	rzeżyc	consistency	same value in 3 different telegrams of his list
+6755	23	6574	3615	[no value]	ras	consistency	same value in 3 different telegrams of his list
+6755	36	7396	1273	[no value]	dźwin	consistency	same value in 8 different telegrams of his list
+6755	43	4460	5539	[no value]	kar	consistency	same value in 2 different telegrams of his list
+6755	53	6057	3961	[no value]	prypeć	consistency	same value in 3 different telegrams of his list
+6755	56	1782	0148	[no value]	rzeka	consistency	same value in 8 different telegrams of his list
+6755	64	7231	1820	[no value]	,	consistency	same value in 19 different telegrams of his list
+6755	68	8920	4789	[no value]	tycz	consistency	same value in 4 different telegrams of his list
+6755	75	4567	5631	[no value]	;	consistency	same value in 9 different telegrams of his list
+6755	79	5396	6273	[no value]	wołyńsk	consistency	same value in 3 different telegrams of his list
+6755	81	8856	4463	[no value]	;	consistency	same value in 3 different telegrams of his list
+6755	91	1775	0116	[no value]	uszyca	consistency	same value in 4 different telegrams of his list
+6755	105	2159	6184	[no value]	linja	consistency	same value in 11 different telegrams of his list
+6755	111	2232	6606	[no value]	trzeba	consistency	same value in 3 different telegrams of his list
+6755	114	4524	9869	go	go	key	key.tsv has it at grade C
+6755	123	6522	3866	[no value]	witebsk	plausible	one telegram only
+6755	126	3965	0438	[no value]	mohylów	consistency	same value in 4 different telegrams of his list
+6755	145	5007	8227	[no value]	cało	plausible	one telegram only
+6755	149	2159	6184	[no value]	linja	consistency	same value in 11 different telegrams of his list
+6755	152	1406	1923	znajd	znajd	key	key.tsv has it at grade C
+6755	160	0892	2546	[no value]	polskiej	consistency	same value in 5 different telegrams of his list
+6755	162	8770	5772	nr	nr	key	key.tsv has it at grade C
+6755	167	8664	5339	[no value]	ludność	consistency	same value in 6 different telegrams of his list
+6755	178	5498	8945	[no value]	polak	consistency	same value in 5 different telegrams of his list
+6755	190	4632	9306	[no value]	południe	consistency	same value in 8 different telegrams of his list
+6755	192	5498	8945	[no value]	polak	consistency	same value in 5 different telegrams of his list
+6755	195	4994	9449	[no value]	rusin	consistency	same value in 2 different telegrams of his list
+6755	206	3888	0555	m	m	key	key.tsv has it at grade C
+6755	209	6160	3132	[no value]	liczn	consistency	same value in 4 different telegrams of his list
+6755	211	3259	0684	m	m	key	key.tsv has it at grade C
+6755	215	6113	3110	[no value]	procent	consistency	same value in 3 different telegrams of his list
+6755	216	1251	1681	[no value]	nie ma	consistency	same value in 7 different telegrams of his list
+6755	217	4651	9381	[no value]	zupełnie	consistency	same value in 9 different telegrams of his list
+6755	228	4227	9667	m	m	key	key.tsv has it at grade C
+6755	232	3888	0555	m	m	key	key.tsv has it at grade C
+6793	1	5841	2074	[no value]	własna	consistency	same value in 4 different telegrams of his list
+6793	17	7771	8884	:	:	key	key.tsv has it at grade C
+6793	19	483o	7063	[no value]	żo	consistency	same value in 8 different telegrams of his list
+6793	25	2644	1977	[no value]	dubno	consistency	same value in 8 different telegrams of his list
+6793	27	8217	0148	[no value]	rzeka	consistency	same value in 8 different telegrams of his list
+6793	38	5893	2056	[no value]	dryssa	consistency	same value in 2 different telegrams of his list
+6793	40	3271	6184	[no value]	linja	consistency	same value in 11 different telegrams of his list
+6793	46	5529	2215	ch	ch	key	key.tsv has it at grade C
+6793	47	8126	0419	[no value]	osiągnięty	consistency	same value in 5 different telegrams of his list
+6793	54	3321	6614	wypad	wypad	key	key.tsv has it at grade C
+6793	57	5639	2965	[no value]	resz	consistency	same value in 3 different telegrams of his list
+6793	62	9754	5827	[no value]	wschodni	consistency	same value in 6 different telegrams of his list
+6793	67	o916	3549	[no value]	ską	consistency	same value in 6 different telegrams of his list
+6793	68	5623	2916	[no value]	koncentracj	consistency	same value in 2 different telegrams of his list
+6793	74	6662	9991	[no value]	większe	consistency	same value in 3 different telegrams of his list
+6793	75	3321	6614	wypad	wypad	key	key.tsv has it at grade C
+6793	78	8o59	0325	[no value]	stacj	consistency	same value in 3 different telegrams of his list
+6793	79	1998	4550	ę	ę	key	key.tsv has it at grade C
+6793	86	o748	3870	[no value]	chwilow	consistency	same value in 3 different telegrams of his list
+6793	95	3655	6922	[no value]	skrzydł	consistency	same value in 4 different telegrams of his list
+6793	100	1436	4769	ne	ne	key	key.tsv has it at grade C
+6793	103	o389	3605	[no value]	dał	consistency	same value in 5 different telegrams of his list
+6793	112	8999	0555	m	m	key	key.tsv has it at grade C
+6793	124	5321	9603	[no value]	ano	consistency	same value in 5 different telegrams of his list
+6793	130	3396	6642	10	10	key	key.tsv has it at grade C
+6793	134	7514	5937	[no value]	własne	consistency	same value in 10 different telegrams of his list
+6793	156	5373	9656	przejeżdż	przejeżdż	key	key.tsv has it at grade C
+6793	161	4747	7575	[no value]	batalion	consistency	same value in 3 different telegrams of his list
+6793	164	7855	5899	[no value]	przeznaczon	consistency	same value in 2 different telegrams of his list
+6793	174	4256	7092	.	.	key	key.tsv has it at grade C
+6793	177	7284	5087	[no value]	otrzymał	consistency	same value in 7 different telegrams of his list
+6793	181	6555	2999	[no value]	propozycj	consistency	same value in 5 different telegrams of his list
+6793	187	54o7	9715	29	29	key	key.tsv has it at grade C
+6793	190	3549	6974	[no value]	bieżąc	plausible	one telegram only
+6793	192	4265	7029	[no value]	rok	consistency	same value in 4 different telegrams of his list
+6803	13	4556	6771	[no value]	są	consistency	same value in 5 different telegrams of his list
+6803	14	7199	5899	[no value]	przeznaczon	consistency	same value in 2 different telegrams of his list
+6803	20	9149	9869	go	go	key	key.tsv has it at grade C
+6803	29	2ooo	3222	[no value]	uje	consistency	same value in 6 different telegrams of his list
+6803	30	5342	7063	[no value]	żo	consistency	same value in 8 different telegrams of his list
+6803	36	7219	5389	[no value]	puszcza	consistency	same value in 2 different telegrams of his list
+6803	41	7662	5113	[no value]	wskaźnik	consistency	same value in 2 different telegrams of his list
+6803	53	oo25	2237	[no value]	niej	plausible	one telegram only
+6803	63	oo47	2265	szy	szy	key	key.tsv has it at grade C
+6803	64	oo67	2215	ch	ch	key	key.tsv has it at grade C
+6803	65	23o1	3028	[no value]	zasad	consistency	same value in 3 different telegrams of his list
+6848	1	361o	9467	[no value]	dep	consistency	same value in 3 different telegrams of his list
+6848	2	7oo5	1778	[no value]	morski	consistency	same value in 4 different telegrams of his list
+6848	7	3236	9094	[no value]	liwie	consistency	same value in 3 different telegrams of his list
+6848	11	5556	8884	:	:	key	key.tsv has it at grade C
+6848	16	9775	3118	liwe	liwe	key	key.tsv has it at grade C
+6848	19	9143	3659	[no value]	punkt	consistency	same value in 7 different telegrams of his list
+6848	28	4739	5193	[no value]	sojusznic	consistency	same value in 4 different telegrams of his list
+6848	46	2146	0654	[no value]	wisła	consistency	same value in 2 different telegrams of his list
+6848	51	663o	4497	generał	generał	key	key.tsv has it at grade C
+6848	52	o514	7865	[no value]	osobiś	consistency	same value in 5 different telegrams of his list
+6848	54	o875	7218	[no value]	uważ	consistency	same value in 5 different telegrams of his list
+6848	59	1569	6843	[no value]	liwe	plausible	one telegram only
+6848	64	8874	2215	ch	ch	key	key.tsv has it at grade C
+6848	71	311o	9667	m	m	key	key.tsv has it at grade C
+6848	78	5o29	8703	[no value]	wojenne	consistency	same value in 5 different telegrams of his list
+6438	5	5887	9667	m	m	key	key.tsv has it at grade C
+6438	19	2896	0684	m	m	key	key.tsv has it at grade C
+6438	34	7130	7123	[no value]	sposób	consistency	same value in 6 different telegrams of his list
+6438	36	5091	9381	[no value]	zupełnie	consistency	same value in 9 different telegrams of his list
+6438	37	5845	9659	j	j	key	key.tsv has it at grade C
+6438	59	5253	9092	ęcia	ęcia	key	key.tsv has it at grade C
+6438	80	5360	9243	ra	ra	key	key.tsv has it at grade C
+6438	86	7605	4539	wystąpi	wystąpi	key	key.tsv has it at grade C
+6438	93	2837	0684	m	m	key	key.tsv has it at grade C
+6438	94	7315	4819	[no value]	interes	consistency	same value in 5 different telegrams of his list
+6438	101	0378	3846	an	an	key	key.tsv has it at grade C
+6438	103	9280	7063	[no value]	żo	consistency	same value in 8 different telegrams of his list
+6438	105	2593	0978	się	się	key	key.tsv has it at grade C
+6438	108	4448	2226	[no value]	ja	consistency	same value in 8 different telegrams of his list
+6438	112	2988	0766	se	se	key	key.tsv has it at grade C
+6438	114	4179	8621	[no value]	można	consistency	same value in 6 different telegrams of his list
+6438	120	3194	3618	[no value]	że	consistency	same value in 7 different telegrams of his list
+6438	145	7651	2546	[no value]	polskiej	consistency	same value in 5 different telegrams of his list
+6438	152	8463	0853	[no value]	stale	consistency	same value in 7 different telegrams of his list
+6438	155	3123	3693	ować	ować	key	key.tsv has it at grade C
+6438	162	8348	0380	.	.	key	key.tsv has it at grade C
+6438	166	6167	5652	ch	ch	key	key.tsv has it at grade C
+6438	168	7796	2215	ch	ch	key	key.tsv has it at grade C
+7028	2	9265	7045	tamt	tamt	key	key.tsv has it at grade C
+7028	3	3997	3779	j	j	key	key.tsv has it at grade C
+7028	4	8805	2265	szy	szy	key	key.tsv has it at grade C
+7028	9	1289	1027	co do	co do	key	key.tsv has it at grade C
+7028	37	3654	3458	[no value]	oboz	consistency	same value in 2 different telegrams of his list
+7028	47	3073	3693	ować	ować	key	key.tsv has it at grade C
+7028	49	9278	7092	.	.	key	key.tsv has it at grade C
+7028	51	9863	7243	79	79	key	key.tsv has it at grade C
+7028	52	0910	6716	[no value]	3	consistency	same value in 6 different telegrams of his list
+7028	56	3500	3566	ka	ka	key	key.tsv has it at grade C
+7028	57	9203	7063	[no value]	żo	consistency	same value in 8 different telegrams of his list
+7028	62	2036	0634	tam	tam	key	key.tsv has it at grade C
+7059	9	9778	0336	kurjer	kurjer	key	key.tsv has it at grade C
+7059	19	9816	0684	m	m	key	key.tsv has it at grade C
+7059	36	0743	9351	piln	piln	key	key.tsv has it at grade C
+7059	43	0567	9243	ra	ra	key	key.tsv has it at grade C
+7059	56	8018	0380	.	.	key	key.tsv has it at grade C
+7059	63	0829	3094	[no value]	nami	consistency	same value in 4 different telegrams of his list
+7059	67	0482	3109	im	im	key	key.tsv has it at grade C
+7059	83	2485	9107	[no value]	pracow	plausible	one telegram only
+7059	85	1140	8813	[no value]	wspólne	consistency	same value in 4 different telegrams of his list
+7059	86	0552	3779	j	j	key	key.tsv has it at grade C
+7059	91	6691	2248	[no value]	mieć	consistency	same value in 5 different telegrams of his list
+7059	102	9273	4965	[no value]	owane	consistency	same value in 10 different telegrams of his list
+7059	109	8176	0862	[no value]	ego	consistency	same value in 11 different telegrams of his list
+7059	110	8518	0780	ul	ul	key	key.tsv has it at grade C
+7059	114	9864	0853	[no value]	stale	consistency	same value in 7 different telegrams of his list
+7059	117	8183	8489	[no value]	lić	consistency	same value in 3 different telegrams of his list
+7059	126	1573	4769	ne	ne	key	key.tsv has it at grade C
+7059	129	7612	6542	[no value]	jak	consistency	same value in 4 different telegrams of his list
+7059	135	4746	3635	[no value]	rozbi	consistency	same value in 15 different telegrams of his list
+7059	144	0254	1273	[no value]	dźwin	consistency	same value in 8 different telegrams of his list
+7059	146	4370	3961	[no value]	prypeć	consistency	same value in 3 different telegrams of his list
+7059	148	6562	5752	oby	oby	key	key.tsv has it at grade C
+7059	153	2721	2624	[no value]	.	consistency	same value in 13 different telegrams of his list
+7059	158	5932	7092	.	.	key	key.tsv has it at grade C
+7059	166	9666	0555	m	m	key	key.tsv has it at grade C
+7059	167	5153	7479	czas	czas	key	key.tsv has it at grade C
+7059	174	6314	5943	[no value]	decyz	consistency	same value in 7 different telegrams of his list
+7062	7	1273	1273	[no value]	dźwin	consistency	same value in 8 different telegrams of his list
+7062	22	2003	2003	poselstwo	poselstwo	key	key.tsv has it at grade C
+7062	31	0380	0380	.	.	key	key.tsv has it at grade C
+7062	39	3149	3149	1	1	key	key.tsv has it at grade C
+7062	45	0684	0684	m	m	key	key.tsv has it at grade C
+7062	46	4819	4819	[no value]	interes	consistency	same value in 5 different telegrams of his list
+7062	56	4065	4065	[no value]	łączności	consistency	same value in 2 different telegrams of his list
+7062	57	3011	3011	[no value]	obu	consistency	same value in 2 different telegrams of his list
+7062	66	8106	8106	jon	jon	key	key.tsv has it at grade C
+7062	99	7827	7827	ch	ch	key	key.tsv has it at grade C
+7062	106	9306	9306	[no value]	południe	consistency	same value in 8 different telegrams of his list
+7062	108	1273	1273	[no value]	dźwin	consistency	same value in 8 different telegrams of his list
+7062	109	3625	3625	.	.	key	key.tsv has it at grade C
+7062	112	8309	8309	[no value]	czes	consistency	same value in 3 different telegrams of his list
+7062	113	7212	7212	ny	ny	key	key.tsv has it at grade C
+7062	114	0555	0555	m	m	key	key.tsv has it at grade C
+7062	124	9659	9659	j	j	key	key.tsv has it at grade C
+7062	131	9869	9869	go	go	key	key.tsv has it at grade C
+7062	152	2411	3566	ka	ka	key	key.tsv has it at grade C
+7062	159	8298	9329	łączność	łączność	key	key.tsv has it at grade C
+7062	161	2758	3149	1	1	key	key.tsv has it at grade C
+7062	166	4259	5342	je	je	key	key.tsv has it at grade C
+7062	169	3105	0684	m	m	key	key.tsv has it at grade C
+7062	170	9893	2920	[no value]	odcink	consistency	same value in 2 different telegrams of his list
+7062	176	9071	2816	[no value]	idą	consistency	same value in 3 different telegrams of his list
+7062	186	3105	0684	m	m	key	key.tsv has it at grade C
+6586	1	6295	6184	[no value]	linja	consistency	same value in 11 different telegrams of his list
+6586	4	2469	1568	[no value]	biegn	consistency	same value in 4 different telegrams of his list
+6586	7	5695	4684	[no value]	bug	consistency	same value in 4 different telegrams of his list
+6586	30	1891	0780	ul	ul	key	key.tsv has it at grade C
+6586	33	4694	5685	[no value]	stochód	consistency	same value in 5 different telegrams of his list
+6586	54	3668	9667	m	m	key	key.tsv has it at grade C
+6586	62	2901	1820	[no value]	,	consistency	same value in 19 different telegrams of his list
+6586	64	6431	6590	[no value]	koc	consistency	same value in 2 different telegrams of his list
+6586	97	7154	5943	[no value]	decyz	consistency	same value in 7 different telegrams of his list
+6586	98	1389	9612	[no value]	ę	consistency	same value in 6 different telegrams of his list
+6586	128	2930	0267	ia	ia	key	key.tsv has it at grade C
+6586	129	0690	7827	ch	ch	key	key.tsv has it at grade C
+6586	138	7072	5750	ami	ami	key	key.tsv has it at grade C
+6586	141	9987	2215	ch	ch	key	key.tsv has it at grade C
+6586	148	5031	4769	ne	ne	key	key.tsv has it at grade C
+6586	157	3008	6771	[no value]	są	consistency	same value in 5 different telegrams of his list
+6586	159	6463	8386	[no value]	ne	consistency	same value in 8 different telegrams of his list
+6507	2	8571	7086	[no value]	ją	consistency	same value in 3 different telegrams of his list
+6507	4	9765	2830	[no value]	firm	consistency	same value in 3 different telegrams of his list
+6507	12	2527	9098	n	n	key	key.tsv has it at grade C
+6507	26	6066	3533	[no value]	sztokholm	consistency	same value in 4 different telegrams of his list
+6507	39	8909	7252	[no value]	naby	plausible	one telegram only
+6507	47	2712	9869	go	go	key	key.tsv has it at grade C
+6507	53	9657	2308	[no value]	5	consistency	same value in 20 different telegrams of his list
+6507	55	9311	2166	[no value]	ek	consistency	same value in 9 different telegrams of his list
+6507	62	8592	7029	[no value]	rok	consistency	same value in 4 different telegrams of his list
+6507	66	0817	5768	9	9	key	key.tsv has it at grade C
+6507	71	5942	0249	[no value]	12	consistency	same value in 3 different telegrams of his list
+6507	75	6342	3149	1	1	key	key.tsv has it at grade C
+6507	83	3130	1615	[no value]	ten	consistency	same value in 8 different telegrams of his list
+6507	92	8798	7827	ch	ch	key	key.tsv has it at grade C
+6507	97	8352	7109	syjs	syjs	key	key.tsv has it at grade C
+6507	98	0109	5652	ch	ch	key	key.tsv has it at grade C
+6507	104	5992	0229	[no value]	y	consistency	same value in 7 different telegrams of his list
+6507	105	0109	5652	ch	ch	key	key.tsv has it at grade C
+6507	106	6935	3210	ważnym	ważnym	key	key.tsv has it at grade C
+6507	108	5826	0793	[no value]	0	consistency	same value in 6 different telegrams of his list
+6507	110	5229	0992	5	5	key	key.tsv has it at grade C
+6507	112	6342	3149	1	1	key	key.tsv has it at grade C
+6507	116	1149	6642	10	10	key	key.tsv has it at grade C
+6507	117	6335	3110	[no value]	procent	consistency	same value in 3 different telegrams of his list
+6507	130	9107	2658	t	t	key	key.tsv has it at grade C
+6507	132	0109	5652	ch	ch	key	key.tsv has it at grade C
+6507	133	6935	3210	ważnym	ważnym	key	key.tsv has it at grade C
+6507	136	5826	0793	[no value]	0	consistency	same value in 6 different telegrams of his list
+6507	138	6342	3149	1	1	key	key.tsv has it at grade C
+6507	143	2447	9448	[no value]	um	consistency	same value in 8 different telegrams of his list
+6507	145	5586	2241	[no value]	telegraf	consistency	same value in 3 different telegrams of his list
+6507	146	2792	3693	ować	ować	key	key.tsv has it at grade C
+6507	147	6134	1750	jak	jak	key	key.tsv has it at grade C
+6507	158	9742	9603	[no value]	ano	consistency	same value in 5 different telegrams of his list
+6507	161	5101	2787	[no value]	być	consistency	same value in 3 different telegrams of his list
+6507	168	6054	1820	[no value]	,	consistency	same value in 19 different telegrams of his list
+6507	170	4557	0226	[no value]	który	consistency	same value in 5 different telegrams of his list
+6507	175	1461	7017	[no value]	donosi	consistency	same value in 2 different telegrams of his list
+6507	178	3445	5002	niesie	sie	consistency	same value in 8 different telegrams of his list
+6507	179	9125	9732	telegraficznie	telegraficznie	key	key.tsv has it at grade C
+6507	184	8334	4550	ę	ę	key	key.tsv has it at grade C
+6507	191	6716	1671	fi	fi	key	key.tsv has it at grade C
+6507	194	5563	2215	ch	ch	key	key.tsv has it at grade C
+6507	201	2550	3228	[no value]	co	consistency	same value in 9 different telegrams of his list
+6507	208	5563	2215	ch	ch	key	key.tsv has it at grade C
+6507	209	1288	7344	[no value]	sierpnia	consistency	same value in 5 different telegrams of his list
+6513	3	7115	9667	m	m	key	key.tsv has it at grade C
+6513	4	0048	4421	[no value]	11	consistency	same value in 9 different telegrams of his list
+6513	5	4497	2209	[no value]	sierpnia	consistency	same value in 6 different telegrams of his list
+6513	9	4019	2460	[no value]	będę	plausible	one telegram only
+6513	13	9915	0067	lu	lu	key	key.tsv has it at grade C
+6513	16	5300	7344	[no value]	sierpnia	consistency	same value in 5 different telegrams of his list
+6513	22	2668	5881	łatw	łatw	key	key.tsv has it at grade C
+6552	2	0622	7344	[no value]	sierpnia	consistency	same value in 5 different telegrams of his list
+6552	3	8340	8157	przybył	przybył	key	key.tsv has it at grade C
+6552	9	5723	9641	berl	berl	key	key.tsv has it at grade C
+6552	22	9982	0084	tem	tem	key	key.tsv has it at grade C
+6552	24	2511	4922	[no value]	bor	consistency	same value in 4 different telegrams of his list
+6552	36	7395	6109	[no value]	mają	consistency	same value in 2 different telegrams of his list
+6552	38	1581	2982	[no value]	zadanie	consistency	same value in 2 different telegrams of his list
+6552	46	9670	0367	[no value]	amunicj	consistency	same value in 2 different telegrams of his list
+6552	57	3998	1008	[no value]	ruch	consistency	same value in 7 different telegrams of his list
+6561	1	1787	6202	[no value]	dnia	consistency	same value in 4 different telegrams of his list
+6561	3	4966	7344	[no value]	sierpnia	consistency	same value in 5 different telegrams of his list
+6561	6	5447	5772	nr	nr	key	key.tsv has it at grade C
+6561	11	8240	0978	się	się	key	key.tsv has it at grade C
+6561	19	9061	3846	an	an	key	key.tsv has it at grade C
+6561	21	5193	5631	[no value]	;	consistency	same value in 9 different telegrams of his list
+6561	29	6558	4550	ę	ę	key	key.tsv has it at grade C
+6561	33	1038	6810	[no value]	we	consistency	same value in 4 different telegrams of his list
+6561	45	9992	3339	[no value]	dotychczas	consistency	same value in 14 different telegrams of his list
+6561	52	2069	9843	[no value]	22	consistency	same value in 10 different telegrams of his list
+6582	20	7258	0978	się	się	key	key.tsv has it at grade C
+6582	41	8957	8370	iż	iż	key	key.tsv has it at grade C
+6582	44	2237	9940	rozmow	rozmow	key	key.tsv has it at grade C
+6582	48	7703	0064	[no value]	komend	plausible	one telegram only
+6582	52	5865	7827	ch	ch	key	key.tsv has it at grade C
+6582	55	2984	9381	[no value]	zupełnie	consistency	same value in 9 different telegrams of his list
+6582	59	3201	4965	[no value]	owane	consistency	same value in 10 different telegrams of his list
+6582	68	8345	8417	[no value]	emu	consistency	same value in 3 different telegrams of his list
+6582	71	2802	9869	go	go	key	key.tsv has it at grade C
+6582	74	6641	2215	ch	ch	key	key.tsv has it at grade C
+6582	90	7905	0367	[no value]	amunicj	consistency	same value in 2 different telegrams of his list
+6582	106	5705	7827	ch	ch	key	key.tsv has it at grade C
+6582	107	8978	0380	.	.	key	key.tsv has it at grade C
+6582	126	3548	1750	jak	jak	key	key.tsv has it at grade C
+6582	136	2665	9667	m	m	key	key.tsv has it at grade C
+6582	137	5152	7479	czas	czas	key	key.tsv has it at grade C
+6582	142	2661	9664	[no value]	to	consistency	same value in 12 different telegrams of his list
+6582	145	8037	0218	[no value]	eni	consistency	same value in 8 different telegrams of his list
+6582	147	4693	5631	[no value]	;	consistency	same value in 9 different telegrams of his list
+6582	161	5286	7906	[no value]	ście	consistency	same value in 2 different telegrams of his list
+6582	171	9412	3549	[no value]	ską	consistency	same value in 6 different telegrams of his list
+6582	188	5670	4069	[no value]	łu	consistency	same value in 8 different telegrams of his list
+6582	189	3864	8703	[no value]	wojenne	consistency	same value in 5 different telegrams of his list
+6582	195	1838	2787	[no value]	być	consistency	same value in 3 different telegrams of his list
+6582	196	0067	9906	prze	prze	key	key.tsv has it at grade C
+6582	200	1129	2215	ch	ch	key	key.tsv has it at grade C
+6582	201	1715	2624	[no value]	.	consistency	same value in 13 different telegrams of his list
+6582	208	7751	6642	10	10	key	key.tsv has it at grade C
+6582	211	3840	8739	12	12	key	key.tsv has it at grade C
+6582	218	9896	5750	ami	ami	key	key.tsv has it at grade C
+6582	220	4261	3102	6	6	key	key.tsv has it at grade C
+6582	241	6735	0684	m	m	key	key.tsv has it at grade C
+6582	243	6478	0367	[no value]	amunicj	consistency	same value in 2 different telegrams of his list
+6582	248	9949	5535	[no value]	50	consistency	same value in 10 different telegrams of his list
+6582	253	7162	6201	wynik	wynik	key	key.tsv has it at grade C
+6582	257	0056	9940	rozmow	rozmow	key	key.tsv has it at grade C
+6582	259	8628	7017	[no value]	donosi	consistency	same value in 2 different telegrams of his list
+6582	276	1838	2787	[no value]	być	consistency	same value in 3 different telegrams of his list
+6582	280	0764	9603	[no value]	ano	consistency	same value in 5 different telegrams of his list
+6582	281	6735	0684	m	m	key	key.tsv has it at grade C
+6582	290	8050	7949	[no value]	już	consistency	same value in 5 different telegrams of his list
+6582	295	6739	0685	[no value]	liczy	consistency	same value in 2 different telegrams of his list
+6664	1	4998	0119	[no value]	pak	plausible	one telegram only
+6664	22	4332	0336	kurjer	kurjer	key	key.tsv has it at grade C
+6664	29	8557	9448	[no value]	um	consistency	same value in 8 different telegrams of his list
+6664	32	8770	9882	[no value]	adres	consistency	same value in 3 different telegrams of his list
+6664	33	3283	3693	ować	ować	key	key.tsv has it at grade C
+6664	36	3713	3873	[no value]	pod	consistency	same value in 3 different telegrams of his list
+6664	40	9686	1595	[no value]	kapitan	consistency	same value in 5 different telegrams of his list
+6664	41	0724	2860	[no value]	bogusław	consistency	same value in 3 different telegrams of his list
+6664	47	0532	2436	[no value]	otrzymano	consistency	same value in 6 different telegrams of his list
+6664	58	4275	0684	m	m	key	key.tsv has it at grade C
+6664	61	1701	7827	ch	ch	key	key.tsv has it at grade C
+6664	64	6260	5652	ch	ch	key	key.tsv has it at grade C
+6664	69	2897	6918	4	4	key	key.tsv has it at grade C
+6667	2	2736	3197	em	em	key	key.tsv has it at grade C
+6667	5	2108	3826	[no value]	pełnomocnictw	plausible	one telegram only
+6667	11	4041	5258	[no value]	cza	plausible	one telegram only
+6667	12	6592	7403	[no value]	ąc	consistency	same value in 3 different telegrams of his list
+6667	30	0054	2245	[no value]	myśl	consistency	same value in 5 different telegrams of his list
+6667	32	8536	6497	[no value]	ący	consistency	same value in 6 different telegrams of his list
+6667	43	1808	8626	[no value]	wyjechał	consistency	same value in 7 different telegrams of his list
+6667	62	2158	3846	an	an	key	key.tsv has it at grade C
+6667	68	2510	3482	[no value]	jest	consistency	same value in 4 different telegrams of his list
+6667	77	4352	5943	[no value]	decyz	consistency	same value in 7 different telegrams of his list
+6667	82	9728	0136	[no value]	g	consistency	same value in 4 different telegrams of his list
+6667	84	3116	9887	[no value]	musi	consistency	same value in 5 different telegrams of his list
+6667	86	7649	1750	jak	jak	key	key.tsv has it at grade C
+6667	104	4986	5067	[no value]	granica	consistency	same value in 2 different telegrams of his list
+6667	105	6106	7827	ch	ch	key	key.tsv has it at grade C
+6667	106	4106	5827	[no value]	wschodni	consistency	same value in 6 different telegrams of his list
+6667	107	4840	5652	ch	ch	key	key.tsv has it at grade C
+6667	117	8898	6606	[no value]	trzeba	consistency	same value in 3 different telegrams of his list
+6667	118	8153	6849	[no value]	jak	consistency	same value in 2 different telegrams of his list
+6667	123	0051	2248	[no value]	mieć	consistency	same value in 5 different telegrams of his list
+6667	126	2927	3031	[no value]	układ	consistency	same value in 4 different telegrams of his list
+6667	129	7874	1615	[no value]	ten	consistency	same value in 8 different telegrams of his list
+6667	131	6702	7123	[no value]	sposób	consistency	same value in 6 different telegrams of his list
+6667	132	1807	8621	[no value]	można	consistency	same value in 6 different telegrams of his list
+6667	134	4782	5163	[no value]	ostateczn	consistency	same value in 7 different telegrams of his list
+6667	147	9815	0684	m	m	key	key.tsv has it at grade C
+6667	152	0106	5752	oby	oby	key	key.tsv has it at grade C
+6667	156	5769	3826	[no value]	pełnomocnictw	plausible	one telegram only
+6667	159	6630	2215	ch	ch	key	key.tsv has it at grade C
+6667	160	5341	3197	em	em	key	key.tsv has it at grade C
+6667	168	4113	9771	[no value]	rz	consistency	same value in 4 different telegrams of his list
+6667	172	5583	3301	[no value]	by	consistency	same value in 6 different telegrams of his list
+6667	176	0449	5996	[no value]	aby	consistency	same value in 5 different telegrams of his list
+6667	182	3605	1253	[no value]	brać	consistency	same value in 5 different telegrams of his list
+6667	188	6630	2215	ch	ch	key	key.tsv has it at grade C
+6667	191	1424	7949	[no value]	już	consistency	same value in 5 different telegrams of his list
+6667	197	0185	5703	[no value]	cze	consistency	same value in 4 different telegrams of his list
+6667	203	5341	3197	em	em	key	key.tsv has it at grade C
+6667	207	3210	1475	[no value]	wziąć	consistency	same value in 22 different telegrams of his list
+6667	215	0526	5342	je	je	key	key.tsv has it at grade C
+6667	228	8417	0978	się	się	key	key.tsv has it at grade C
+6667	234	8895	0063	[no value]	ywać	plausible	one telegram only
+6667	240	6531	2317	delegac	delegac	key	key.tsv has it at grade C
+6383	3	0786	9843	[no value]	22	consistency	same value in 10 different telegrams of his list
+6383	4	7750	8819	[no value]	8	consistency	same value in 13 different telegrams of his list
+6383	6	9627	2308	[no value]	5	consistency	same value in 20 different telegrams of his list
+6383	7	5254	1016	październik	październik	key	key.tsv has it at grade C
+6383	14	6330	3779	j	j	key	key.tsv has it at grade C
+6383	17	1312	5750	ami	ami	key	key.tsv has it at grade C
+6383	27	8964	4236	ki	ki	key	key.tsv has it at grade C
+6383	28	5475	1681	[no value]	nie ma	consistency	same value in 7 different telegrams of his list
+6383	37	7458	8614	naszego	naszego	key	key.tsv has it at grade C
+6383	45	6297	3028	[no value]	zasad	consistency	same value in 3 different telegrams of his list
+6383	49	4754	6816	[no value]	przyjęt	consistency	same value in 5 different telegrams of his list
+6383	51	4578	6184	[no value]	linja	consistency	same value in 11 different telegrams of his list
+6383	56	2982	0240	jako	jako	key	key.tsv has it at grade C
+6383	67	6529	3102	6	6	key	key.tsv has it at grade C
+6383	68	6491	3625	.	.	key	key.tsv has it at grade C
+6383	74	0390	9729	[no value]	pa	consistency	same value in 6 different telegrams of his list
+6383	77	8964	4236	ki	ki	key	key.tsv has it at grade C
+6256	3	3405	9843	[no value]	22	consistency	same value in 10 different telegrams of his list
+6256	10	2479	7865	[no value]	osobiś	consistency	same value in 5 different telegrams of his list
+6256	13	1138	1190	major	major	key	key.tsv has it at grade C
+6256	23	8672	0267	ia	ia	key	key.tsv has it at grade C
+6256	24	3263	9729	[no value]	pa	consistency	same value in 6 different telegrams of his list
+6256	27	3591	9351	piln	piln	key	key.tsv has it at grade C
+6256	43	3541	9381	[no value]	zupełnie	consistency	same value in 9 different telegrams of his list
+6256	44	3247	9786	zrozumiał	zrozumiał	key	key.tsv has it at grade C
+6256	53	2462	7827	ch	ch	key	key.tsv has it at grade C
+6256	57	2023	7479	czas	czas	key	key.tsv has it at grade C
+6256	62	8324	0978	się	się	key	key.tsv has it at grade C
+6256	65	9796	5652	ch	ch	key	key.tsv has it at grade C
+6256	72	5885	3003	[no value]	ił	consistency	same value in 2 different telegrams of his list
+6256	88	4971	8561	form	form	key	key.tsv has it at grade C
+6256	91	2929	7575	[no value]	batalion	consistency	same value in 3 different telegrams of his list
+6256	114	8783	5750	ami	ami	key	key.tsv has it at grade C
+6256	120	0540	9869	go	go	key	key.tsv has it at grade C
+6256	121	4806	6591	[no value]	miast	consistency	same value in 8 different telegrams of his list
+6256	124	3075	0978	się	się	key	key.tsv has it at grade C
+6256	150	7931	7403	[no value]	ąc	consistency	same value in 3 different telegrams of his list
+6256	162	6797	1747	[no value]	białorusk	consistency	same value in 3 different telegrams of his list
+6256	171	9883	4550	ę	ę	key	key.tsv has it at grade C
+6256	173	2736	2701	[no value]	który	consistency	same value in 3 different telegrams of his list
+6422	1	9519	4864	[no value]	podaje	consistency	same value in 5 different telegrams of his list
+6422	15	1725	6918	4	4	key	key.tsv has it at grade C
+6422	18	7735	9938	[no value]	28	consistency	same value in 9 different telegrams of his list
+6422	20	8990	5447	/	/	key	key.tsv has it at grade C
+6422	25	8145	5608	bm	bm	key	key.tsv has it at grade C
+6422	28	5385	8358	[no value]	rada	consistency	same value in 6 different telegrams of his list
+6422	29	2090	1747	[no value]	białorusk	consistency	same value in 3 different telegrams of his list
+6422	31	1447	6009	[no value]	powiat	plausible	one telegram only
+6422	33	1883	6553	[no value]	słuck	consistency	same value in 3 different telegrams of his list
+6422	38	7625	9218	[no value]	ręc	consistency	same value in 3 different telegrams of his list
+6422	44	7517	9869	go	go	key	key.tsv has it at grade C
+6422	48	9962	4421	[no value]	11	consistency	same value in 9 different telegrams of his list
+6422	49	8088	5755	[no value]	dywizja	consistency	same value in 7 different telegrams of his list
+6422	52	6628	2215	ch	ch	key	key.tsv has it at grade C
+6422	54	2358	1385	[no value]	przeciwko	consistency	same value in 6 different telegrams of his list
+6422	58	1447	6009	[no value]	powiat	plausible	one telegram only
+6422	60	1883	6553	[no value]	słuck	consistency	same value in 3 different telegrams of his list
+6422	65	2184	1650	k	k	key	key.tsv has it at grade C
+6422	70	0741	7906	[no value]	ście	consistency	same value in 2 different telegrams of his list
+6422	73	9017	4769	ne	ne	key	key.tsv has it at grade C
+6422	75	5304	8370	iż	iż	key	key.tsv has it at grade C
+6422	76	5385	8358	[no value]	rada	consistency	same value in 6 different telegrams of his list
+6422	77	5502	8871	[no value]	zmusz	consistency	same value in 7 different telegrams of his list
+6422	79	2499	1044	[no value]	jest	consistency	same value in 7 different telegrams of his list
+6422	83	8337	5339	[no value]	ludność	consistency	same value in 6 different telegrams of his list
+6422	90	4709	0974	[no value]	opor	plausible	one telegram only
+6422	99	1948	6405	[no value]	wysłan	consistency	same value in 3 different telegrams of his list
+6422	102	4888	0555	m	m	key	key.tsv has it at grade C
+6422	104	4159	0684	m	m	key	key.tsv has it at grade C
+6421	7	6460	5750	ami	ami	key	key.tsv has it at grade C
+6421	14	7013	9036	[no value]	krocz	consistency	same value in 2 different telegrams of his list
+6421	18	8109	2308	[no value]	5	consistency	same value in 20 different telegrams of his list
+6421	19	4546	7475	[no value]	grudnia	plausible	one telegram only
+6421	29	0395	0684	m	m	key	key.tsv has it at grade C
+6421	37	0932	0861	[no value]	reszta	consistency	same value in 10 different telegrams of his list
+6421	42	6219	5138	[no value]	łach	consistency	same value in 3 different telegrams of his list
+6421	50	5660	4550	ę	ę	key	key.tsv has it at grade C
+6421	61	8109	2308	[no value]	5	consistency	same value in 20 different telegrams of his list
+6421	71	6008	5002	niesie	sie	consistency	same value in 8 different telegrams of his list
+6421	74	8164	2357	[no value]	icze	consistency	same value in 6 different telegrams of his list
+6421	76	2454	1747	[no value]	białorusk	consistency	same value in 3 different telegrams of his list
+6421	92	4828	7212	ny	ny	key	key.tsv has it at grade C
+6421	96	4546	7475	[no value]	grudnia	plausible	one telegram only
+6421	102	0666	0555	m	m	key	key.tsv has it at grade C
+6421	108	7334	9667	m	m	key	key.tsv has it at grade C
+6421	109	3377	6699	[no value]	szwadron	plausible	one telegram only
+6421	115	2575	1494	[no value]	pociąg	consistency	same value in 2 different telegrams of his list
+6421	119	0395	0684	m	m	key	key.tsv has it at grade C
+6421	122	9442	8771	sa	sa	key	key.tsv has it at grade C
+6421	123	8261	2153	win	win	key	key.tsv has it at grade C
+6421	154	2952	1841	[no value]	cy	consistency	same value in 3 different telegrams of his list
+6421	173	6554	9667	m	m	key	key.tsv has it at grade C
+6421	184	0508	5652	ch	ch	key	key.tsv has it at grade C
+6421	185	1682	1923	znajd	znajd	key	key.tsv has it at grade C
+6421	186	5319	6014	ują	ują	key	key.tsv has it at grade C
+6421	194	5964	6497	[no value]	ący	consistency	same value in 6 different telegrams of his list
+6421	195	1270	1385	[no value]	przeciwko	consistency	same value in 6 different telegrams of his list
+6421	196	7690	8945	[no value]	polak	consistency	same value in 5 different telegrams of his list
+6421	199	0978	5482	[no value]	mor	consistency	same value in 4 different telegrams of his list
+6421	202	0441	5771	[no value]	donosić	consistency	same value in 6 different telegrams of his list
+6421	204	2517	3618	[no value]	że	consistency	same value in 7 different telegrams of his list
+6421	237	0214	5317	grod	grod	key	key.tsv has it at grade C
+6421	242	6325	9036	[no value]	krocz	consistency	same value in 2 different telegrams of his list
+6421	243	7033	8500	en	en	key	key.tsv has it at grade C
+6421	253	3765	0896	oświadcz	oświadcz	key	key.tsv has it at grade C
+6421	255	4960	7495	[no value]	odrzuc	consistency	same value in 4 different telegrams of his list
+6421	260	2138	3102	6	6	key	key.tsv has it at grade C

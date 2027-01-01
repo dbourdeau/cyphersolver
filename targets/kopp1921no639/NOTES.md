@@ -49,3 +49,9 @@ Berlin-to-Moscow SWET Radiogram Nr 639 of 12 July 1921 from Viktor Kopp (relayin
 
 - Contributed by **Sergio Madrigal Bermúdez** (`smadrigalb`, https://github.com/smadrigalb), with AI assistance (Antigravity / Gemini), using Craig Vander Galien's frozen `targets/swet1921/key.tsv` table.
 - Text, transcription, reading, and translation: **CC BY 4.0**. Verification scripts (`replay.py`, `control.py`): **MIT**.
+
+## Readings on ww1ciphers.com, from George Lasry's requests of 31 December 2026
+
+His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2026-12-31/measure.py`.
+
+- [Victor Kopp, Berlin, to Chicherin, Moscow, 12 July 1921](https://www.ww1ciphers.com/m/9655) (his count: deciphered). 72% of his words stand without brackets; our key on our transcription gives 21% letter for letter. The rest depends on corrections or values we do not have from our own copy. State kept (decoded, not read).

@@ -51,3 +51,7 @@ The issue counts 65 of 103 words; the review divides some words otherwise and co
 
 Vincent Johansson, with Google Gemini (issue #5206, MIT licence): transcription, framing, reading and translation. Craig Vander
 Galien: the table and order 015. Daniel Bourdeau: the catalogue entry. No person has checked the reading.
+
+## Credit order (31 December 2026)
+
+David Oranchak read part of this radiogram in December 2026 and George Lasry extended it on 29 December 2026, 17:25 UTC (https://www.ww1ciphers.com/m/15616). Vincent Johansson's issue #5206 followed at 21:33 UTC the same day. (request R005 in `research/ww1ciphers_lasry_2026-12-31/`)

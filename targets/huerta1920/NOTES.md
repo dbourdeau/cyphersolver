@@ -28,3 +28,10 @@ Method and four-row model from the zertuche1920 / villarreal1920 / pesqueira1916
 - [ ] print: no search of printed editions recorded in the folder
 - [ ] key-rebuild: row 4 of E-C-P and a second E-C-P wire not tried
 - [ ] retry: 2522 and 5830 p. 7 not re-run with a settled transcription
+
+## Readings on ww1ciphers.com, from George Lasry's requests of 31 December 2026
+
+His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2026-12-31/measure.py`.
+
+- [Álvaro Obregón, Mexico City, to Adolfo de la Huerta, Hermosillo, 8 May 1920](https://www.ww1ciphers.com/m/4612) (his count: 11 of 11 (deciphered)). State raised on this list: see the reading named in profile.json (words our key does not give letter for letter stay in brackets).
+- [Salvador Alvarado, Hermosillo, to Álvaro Obregón, Mexico City, 19 May 1920](https://www.ww1ciphers.com/m/4476) (his count: 194 of 194 (deciphered)). The table T-G-U-Z gives a garbled text on our transcription; he restores many letters. State kept.

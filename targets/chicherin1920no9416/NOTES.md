@@ -39,3 +39,9 @@ Counting rule as in kopp1920no745: a word counts only when every letter stands i
 ## Credit
 
 Bryce Adams with Antigravity (Gemini): transcription, key 97, reading and translation (issue #4810, CC BY 4.0). Daniel Bourdeau: catalogue 9211. The scans belong to the archive and are not licensed with this folder.
+
+## Readings on ww1ciphers.com, from George Lasry's requests of 31 December 2026
+
+His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2026-12-31/measure.py`.
+
+- [Lezhava to Kopp, Berlin, 24 November 1920](https://www.ww1ciphers.com/m/2769) (his count: 50 of 50 (deciphered)). 32% of his words stand without brackets; our key on our transcription gives 12% letter for letter. Under the 60% of sure words that "read in part" needs. State kept (decoded, not read).
