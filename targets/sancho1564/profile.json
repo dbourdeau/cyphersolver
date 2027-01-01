@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "target": "juanmanuel1564",
- "title": "Gascon / Spanish intelligence dispatch (BNE MSS/20212/61/7, catalogue #1270, Letter 7, June 1564)",
+ "target": "sancho1564",
+ "title": "Gascon / Spanish intelligence dispatch signed Sancho (BNE MSS/20212/61/7, catalogue #1270, Letter 7, probable June 1564)",
  "documents": [
   {
    "id": "f22r",
    "read": "read in part",
    "shelfmark": "Madrid, BNE, MSS/20212/61/7, f. 22r (bdh0000186690)",
-   "date": "June 1564",
+   "date": "June 1564 (probable)",
    "year": 1564,
    "country": "France",
    "route": "Gascony -> Spain",
@@ -35,14 +35,14 @@
     "by": "mixed",
     "source": "BNE Digital 150-dpi JPG scan (bdh0000186690), strictly cropped to x <= 1148 to exclude protruding f. 23r edge; -2.3 deg deskew verified.",
     "image_quality": "fair",
-    "notes": "Show-through bleed and dense cursive ligatures remain on parts of L13-L31; 2 damaged/clipped glyphs (L23 hole, L38 edge) marked '?'."
+    "notes": "Show-through bleed and dense cursive ligatures remain workable on parts of L13-L31; 2 damaged/clipped glyphs (L23 hole, L38 edge) marked '?'."
    }
   },
   {
    "id": "f22v",
    "read": "read in part",
    "shelfmark": "Madrid, BNE, MSS/20212/61/7, f. 22v (bdh0000186690)",
-   "date": "May-June 1564",
+   "date": "May-June 1564 (probable)",
    "year": 1564,
    "country": "France",
    "route": "Gascony -> Spain",
@@ -70,14 +70,14 @@
     "by": "mixed",
     "source": "BNE Digital 150-dpi JPG scan (bdh0000186690), deskewed per line.",
     "image_quality": "fair",
-    "notes": "Complete 38-line folio; 1 dark ink blot on L16 (ela<?>) marked '?'; dense cursive clusters remain partially unread and marked as holes."
+    "notes": "Complete 38-line folio; 1 dark ink blot on L16 (ela<?>) marked '?'; dense cursive clusters remain workable and are marked as holes."
    }
   },
   {
    "id": "f23r",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Madrid, BNE, MSS/20212/61/7, f. 23r (bdh0000186690)",
-   "date": "June 1564",
+   "date": "June 1564 (probable)",
    "year": 1564,
    "country": "France",
    "route": "Gascony -> Spain",
@@ -112,7 +112,7 @@
    "id": "f25r",
    "read": "read",
    "shelfmark": "Madrid, BNE, MSS/20212/61/7, f. 25r (bdh0000186690)",
-   "date": "June 1564",
+   "date": "June 1564 (probable)",
    "year": 1564,
    "country": "France",
    "route": "Bordeaux / Gascony -> Spain",
@@ -168,7 +168,7 @@
   },
   "key_order": "random",
   "word_division": "kept",
-  "notes": "Three recurring 3-letter sequences behave syntactically as embedded codewords without an external key sheet: cro/cra (D rc B / D rc W, 9x across f. 22r/22v/25r: recipient), bre/bro (pl rc Z / pl rc B, 4x on f. 22v: sovereign/authority), and mot (mm B ts, 3x on f. 22r: unresolved). Kept verbatim in decryption_*.txt and provisionally annotated in readings."
+  "notes": "Three recurring 3-letter sequences behave syntactically as embedded codewords without an external key sheet: cro/cra (D rc B / D rc W, 9x across f. 22r/22v/25r: recipient), bre/bro (pl rc Z / pl rc B, 4x on f. 22v: sovereign/authority), and mot (mm B ts, 3x on f. 22r: unresolved). Kept verbatim in decryption_*.txt and marked [?...] as holes in readings."
  },
  "conditions": {
   "prior_solution": {
@@ -185,6 +185,7 @@
    "cipher_diag.py",
    "cipher_crack.py",
    "cipher_verify.py",
+   "shuffle_control.py",
    "build.py"
   ],
   "models": [
@@ -229,7 +230,7 @@
   {
    "date": "2027-01-01",
    "kind": "verification",
-   "what": "Confirmed contemporary faint gray clerk glosses on f. 23v endorsement (d e twice over dj Z, e twice over Z, r over rc in -enbre) and established exact date as June 1564 via four converging historical events (Henri-Robert de La Marck Duc de Bouillon restored to Normandy governorship in June 1564; 1564 marriage of Claude de Saint-Gelais de Lansac to Charles de Luxe; Monluc, Burie [d. 1565], Candale, and Pons in Bordeaux; Antoine I de Gramont in Bearn and Louis I de Conde).",
+   "what": "Confirmed contemporary faint gray clerk glosses on f. 23v endorsement (d e twice over dj Z, e twice over Z, r over rc in -enbre) and assessed probable date as June 1564 via four converging historical events (Henri-Robert de La Marck Duc de Bouillon briefly resumed Normandy governorship in June 1564 per secondary Normandy Wars of Religion historiography; 1564 marriage of Claude de Saint-Gelais de Lansac to Charles de Luxe; Monluc, Burie [d. 1565], Candale, and Pons in Bordeaux; Antoine I de Gramont in Bearn and Louis I de Conde).",
    "result": "worked"
   },
   {
@@ -238,7 +239,7 @@
    "technique": [
     "manual reconstruction"
    ],
-   "what": "Completed clean-slate deskewed 150-dpi paleographic polish of f. 22r (80.2%), f. 22v (73.3%), f. 23r (91.2%), and f. 25r (96.9%), keeping genuinely damaged/dense passages and embedded 3-letter codewords (cro/cra, bre/bro, mot) marked honestly.",
+   "what": "Rewrote all four readings with every letter or word difference from key.tsv enclosed in [ ] or [?...] (verified zero unmarked changes against decryption_f*.txt). Measured sure-word shares via v2_score.py under the 1 Jan 2027 rule (75% read, 40% read in part): f. 22r 67.8% (263/388, read in part), f. 22v 58.4% (216/370, read in part), f. 23r 84.9% (325/383, read), f. 25r 85.0% (221/260, read); combined 73.2% (1,025/1,401).",
    "result": "partial"
   },
   {
@@ -247,7 +248,7 @@
    "technique": [
     "statistical test"
    ],
-   "what": "2,000-trial letters-only permuted-key 4-gram controls (uncapped proportional Spanish corpus): f. 22r z=+18.41, f. 22v z=+16.14, f. 23r z=+18.23, f. 25r z=+18.81, combined all-4 z=+19.54; 0/2,000 exceedances on every test (PASS, p <= 0.0005).",
+   "what": "Added reproducible stdlib-only shuffle_control.py running 2,000-trial letters-only permuted-key 4-gram controls against repo corpora lang/corpora/es-quijote.txt and es-vasto-memorias.txt (2,809,099 chars, seed=20261230): f. 22r z=+21.37, f. 22v z=+18.69, f. 23r z=+21.05, f. 25r z=+22.41, combined all-4 z=+23.51; 0/2,000 exceedances on every test (PASS, p <= 0.0005).",
    "result": "worked"
   }
  ],
@@ -263,10 +264,10 @@
    "sender or date identified",
    "catalogue correction"
   ],
-  "fraction_read": 0.844,
+  "fraction_read": 0.732,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "1,219 of 1,445 complete decoded words matching modern es.json.gz or attested 16th-c. Castilian/proper names (f. 25r: 251/259 = 96.9%, f. 23r: 365/400 = 91.2%, f. 22r: 315/393 = 80.2%, f. 22v: 288/393 = 73.3%); strict modern es.json.gz alone is 1,079/1,445 = 74.7%.",
+  "fraction_read_source": "Strict sure-word count via research/reading_audit/v2_score.py (0 unmarked letter changes vs decryption_f*.txt; every supplied/altered letter, [?word], codeword, and unread cluster counts as a hole): 1,025 of 1,401 words (73.2%): f. 22r 263/388 (67.8%), f. 22v 216/370 (58.4%), f. 23r 325/383 (84.9%), f. 25r 221/260 (85.0%).",
   "verification": [
    "statistical test",
    "historical consistency"
@@ -275,7 +276,7 @@
   "validation": {
    "date": "2027-01-01",
    "verdict": "pass",
-   "notes": "All five 2,000-trial letters-only permuted-key 4-gram controls pass with 0/2,000 exceedances (f. 22r z=+18.41, f. 22v z=+16.14, f. 23r z=+18.23, f. 25r z=+18.81, combined z=+19.54); build.py verifies 2 blind + 5 transcription SHA-256 hashes and decodes 5,624 glyphs with 0 unmapped tokens."
+   "notes": "Reproducible via python3 -I shuffle_control.py (repo Golden Age Spanish corpora es-quijote.txt + es-vasto-memorias.txt, 2,809,099 chars, 2,000 trials, seed=20261230): f. 22r z=+21.37, f. 22v z=+18.69, f. 23r z=+21.05, f. 25r z=+22.41, combined z=+23.51; 0/2,000 exceedances on all five tests. build.py verifies 2 blind + 5 transcription SHA-256 hashes and decodes 5,624 glyphs with 0 unmapped tokens."
   },
   "gaps": [
    {
@@ -284,26 +285,26 @@
     "detail": "Physical paper and seal damage across L02-L06, L20, L23-L24, L26."
    },
    {
-    "item": "Ink blots and burn hole on f. 23r (2), f. 22v (1), f. 22r (1)",
+    "item": "Ink blots, burn hole, and edge clip on f. 23r (2), f. 22v (1), and f. 22r (2)",
     "blocker": "illegible",
-    "detail": "Dark blot/drip on f. 23r L36-L37, dark rectangular blot on f. 22v L16, brown burn hole on f. 22r L23."
+    "detail": "Dark blot/drip on f. 23r L36-L37, dark rectangular blot on f. 22v L16, brown burn hole on f. 22r L23, and right-edge clip on f. 22r L38 (gram[?])."
    },
    {
-    "item": "Dense cursive clusters, show-through bleed, and right-edge clip on f. 22r and f. 22v",
-    "blocker": "needs-physical-access",
-    "detail": "Marked honestly as [...] / [... N] in reading_f22r.md and reading_f22v.md; right-edge clip on f. 22r L38 (gram[?])."
+    "item": "Dense cursive clusters and show-through bleed on f. 22r and f. 22v",
+    "blocker": "workable",
+    "detail": "Online BNE scans exist (bdh0000186690); further careful paleographic passes may resolve additional ligatures currently marked [...] / [... N] or [?...] in reading_f22r.md and reading_f22v.md."
    },
    {
     "item": "Embedded 3-letter codewords (cro/cra 9x, bre/bro 4x, mot 3x) and proper names badere, bubllarir",
     "blocker": "open-codes",
-    "detail": "Provisional contextual senses noted in readings; awaiting surviving key sheet or archival identification."
+    "detail": "Marked [?...] in readings; provisional contextual senses noted in translations and NOTES.md, awaiting surviving key sheet or archival identification."
    }
   ],
   "credits": [
    {
     "who": "smadrigalb",
     "role": "solution",
-    "note": "Sergio Madrigal Bermudez (https://github.com/smadrigalb), with Antigravity / Gemini: virgin key recovery, June 1564 redating from converging French Wars of Religion prosopography, blind and 150-dpi zoomed transcriptions, readings, English translations, and 2,000-shuffle controls (CC BY 4.0 / MIT)."
+    "note": "Sergio Madrigal Bermudez (https://github.com/smadrigalb), with Antigravity / Gemini: virgin key recovery, probable June 1564 redating from converging French Wars of Religion prosopography, blind and 150-dpi zoomed transcriptions, bracketed readings, English translations, and reproducible 2,000-shuffle controls (CC BY 4.0 / MIT)."
    }
   ],
   "texts": [
@@ -316,7 +317,9 @@
     "translation": "translation_f22r.md",
     "language": "es",
     "state": "read in part",
-    "read_share": 0.802,
+    "read_share": 0.678,
+    "cipher_words": 388,
+    "holes": 125,
     "summary": "Personal letter written while confined to bed, citing rivals (emulos), intelligence contacts in Spain, Antoine I de Gramont (Agramont), and withheld trust over his lands."
    },
    {
@@ -328,7 +331,9 @@
     "translation": "translation_f22v.md",
     "language": "es",
     "state": "read in part",
-    "read_share": 0.733,
+    "read_share": 0.584,
+    "cipher_words": 370,
+    "holes": 154,
     "summary": "Reports on 8 May events, Antoine I de Gramont moving through Bearn with companies, Henri-Robert de La Marck (Duc de Bouillon) resuming his Normandy government office ('de lo de la religion'), a count and monsieur going to Paris, Louis I (Prince de Conde), and legal proceedings, using embedded codewords cro/cra and bre/bro."
    },
    {
@@ -339,20 +344,24 @@
     "reading": "reading_f23r.md",
     "translation": "translation_f23r.md",
     "language": "es",
-    "state": "read in part",
-    "read_share": 0.912,
+    "state": "read",
+    "read_share": 0.849,
+    "cipher_words": 383,
+    "holes": 58,
     "summary": "Enclosed/copied dispatch arguing that Diego de Salamanca should carry the message orally to Aguerre and San Jorge for Alonso rather than risking written letters being discovered."
    },
    {
     "doc": "f25r",
-    "label": "Folio 25r (L01-L27, June 1564, signed Sancho)",
+    "label": "Folio 25r (L01-L27, probable June 1564, signed Sancho)",
     "transcription": "transcription_f25r.txt",
     "decryption": "decryption_f25r.txt",
     "reading": "reading_f25r.md",
     "translation": "translation_f25r.md",
     "language": "es",
     "state": "read",
-    "read_share": 0.969,
+    "read_share": 0.85,
+    "cipher_words": 260,
+    "holes": 39,
     "summary": "Reports prisoners held apart, an expected Bordeaux meeting of Candale, Pontz, Monluc, and Burie (barri), a 1564 Lanssac marriage (Claude de Saint-Gelais and Charles de Luxe) with 40,000 livres tournois dowry, and Julian spreading opinions against Sancho."
    }
   ]

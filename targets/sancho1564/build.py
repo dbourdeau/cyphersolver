@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Deterministic verification and decode builder for BNE MSS/20212/61/7 (June 1564).
+"""Deterministic verification and decode builder for BNE MSS/20212/61/7 (probable June 1564).
 
 Checks SHA-256 hashes of frozen blind pass-1 files and all 5 transcription files,
 loads the pure single-letter key.tsv (24 tokens -> 22 Castilian letters), decodes
@@ -104,14 +104,14 @@ def main() -> int:
     key = load_key(ROOT / "key.tsv")
 
     pages = [
-        ("f22r", "f. 22r (L01-L38, strictly x <= 906)", ROOT / "transcription_f22r.txt"),
-        ("f22v", "f. 22v (L01-L38, complete)", ROOT / "transcription_f22v.txt"),
+        ("f22r", "f. 22r (L01-L38, 150 dpi, strictly x <= 1148)", ROOT / "transcription_f22r.txt"),
+        ("f22v", "f. 22v (L01-L38, 150 dpi, complete)", ROOT / "transcription_f22v.txt"),
         ("f23r", "f. 23r (L01-L37, complete)", ROOT / "transcription_f23r.txt"),
-        ("f25r", "f. 25r (L01-L27, polished 5x/7x pass)", ROOT / "transcription_f25r.txt"),
+        ("f25r", "f. 25r (L01-L27, 150 dpi verified)", ROOT / "transcription_f25r.txt"),
     ]
 
     all_lines = [
-        "# BNE MSS/20212/61/7 (Catalogue #1270, Letter 7, June 1564) — Deterministic Decode",
+        "# BNE MSS/20212/61/7 (Catalogue #1270, Letter 7, probable June 1564) — Deterministic Decode",
         "# Unedited mechanical output of key.tsv applied to transcription_f*.txt via build.py",
         "",
     ]
