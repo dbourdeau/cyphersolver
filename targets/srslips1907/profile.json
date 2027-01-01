@@ -1,11 +1,11 @@
 {
  "schema_version": 1,
  "target": "srslips1907",
- "title": "Slips of the Socialist Revolutionary Party, December 1907 (IISG Amsterdam, ARCH01038 inv. 743): letter-swap cipher with nulls, key recovered, decoded, not read",
+ "title": "Slips of the Socialist Revolutionary Party, December 1907 (IISG Amsterdam, ARCH01038 inv. 743): letter-swap cipher with nulls, key recovered, read in part",
  "documents": [
   {
    "id": "inv743-slips",
-   "read": "read",
+   "read": "read in part",
    "shelfmark": "International Institute of Social History (IISG), Amsterdam, Partija Socialistov-Revoljucionerov Archives, ARCH01038, inv. 743, images 92-97, 99-110 and 130-139",
    "date": "December 1907 (some slips dated)",
    "year": 1907,
@@ -71,13 +71,14 @@
   "attack": "ciphertext-only",
   "human_role": "Brice Dudout asked for the work. No person has checked the transcription or the reading.",
   "tools": [
-   "verification/decode.py"
+   "verification/decode.py",
+   "words.py"
   ],
   "models": [
    "Claude Opus 5.6 (claude-opus-5-6), agent run by Brice Dudout"
   ],
   "first_date": "2026-12-22",
-  "last_date": "2026-12-29"
+  "last_date": "2027-01-01"
  },
  "solution": [
   {
@@ -137,10 +138,33 @@
    "what": "George Lasry's requests of 31 December 2026 (research/ww1ciphers_lasry_2026-12-31/requests.md): 1 record(s) of this target copied into ww1ciphers_lasry.md with their credit lines and measured against our own decryption where we have one.",
    "result": "worked"
   },
-  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
+  {
+   "date": "2027-01-01",
+   "kind": "verification",
+   "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "verification",
+   "what": "Word-by-word count with words.py under the strict rule (probable and altered words are not read): 258 of 375 cipher words, 68.8%. Class read -> read in part; the 294 of 380 held 30 words our own reading marks as probable.",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "verification",
+   "what": "Names compared with the strip of images 111-113 (targets/psrfinland1907, another cipher, another solver): the shoemaker, the poste restante name Brand(t), and Kopyusov, Bogensky of the 2nd regiment stand on both. Bears out the letter key and the figure 9 = 2.",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "transcription",
+   "what": "The IISG image server refused every request (403, script and browser), so no doubtful place was looked at again.",
+   "result": "failed"
+  }
  ],
- "outcome": {
-  "class": "read",
+ "outcome": {"validation": {"date": "2027-01-01", "verdict": "not applicable", "notes": "No Russian model in lang/. The held-out test of 22 December 2026 stands in its place: 237 words, -2.916 per trigram against -5.095 for the best of 2,000 permuted keys."}, 
+  "class": "read in part",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
   "contribution": [
@@ -183,15 +207,17 @@
   ],
   "gaps": [
    {
-    "item": "second reading of a sample agrees strictly on 52.0 % of tokens; 8 words sure in both readings differ",
-    "blocker": "workable"
+    "item": "49 probable words, mostly surnames",
+    "blocker": "workable",
+    "detail": "A person who reads Russian hands, on the scans; the clear lists of the folder have not been compared."
    },
    {
-    "item": "49 probable words, mostly surnames with no outside check",
-    "blocker": "workable"
+    "item": "63 words in which the key gives another letter than the sense needs",
+    "blocker": "workable",
+    "detail": "A look at the scan tells a slip of the writer from a misreading."
    },
    {
-    "item": "6 places not read (images 96, 99, 104, 105, 134)",
+    "item": "5 words not read (images 96, 99, 105, 134)",
     "blocker": "workable"
    },
    {
@@ -200,9 +226,13 @@
     "detail": "plain figures for hours, or a misread place"
    },
    {
-    "item": "three lines on image 132 and one figure on image 139, reported by the contributor, not in the transcription",
+    "item": "boat numbers on images 96, 138 and 139, not matched to known boats",
+    "blocker": "workable"
+   },
+   {
+    "item": "three lines on image 132 and one figure on image 139, reported by the contributor of issue #5175, not in the transcription",
     "blocker": "workable",
-    "detail": "the IISG image server did not answer on 29 December 2026"
+    "detail": "the IISG image server refused every request on 1 January 2027"
    }
   ],
   "texts": [
@@ -210,31 +240,32 @@
     "doc": "inv743-slips",
     "label": "Slips with names, addresses, passwords and boat numbers, December 1907",
     "transcription": "transcription.txt",
-    "decryption": "decryption.txt",
+    "decryption": "key_output.txt",
     "language": "ru",
-    "state": "read",
-    "summary": "Names of contacts by regiment, company and ship, lodgings, and passwords with their answers.",
-    "note": "Lists of names, addresses and passwords; an English version follows each image. State and counts of 31 December 2026, after George Lasry's reading (https://www.ww1ciphers.com/m/5305) was compared with our decryption: before, decoded, not read, None; the earlier reading stays in decryption.txt.",
-    "translation": "ww1ciphers_lasry_texts/inv743-slips_translation.md",
-    "reading": "ww1ciphers_lasry_texts/inv743-slips_reading.md",
-    "cipher_words": 380,
-    "holes": 86,
-    "read_share": 0.774,
+    "state": "read in part",
+    "summary": "Contacts of the party by regiment, company and ship, lodgings and letter drops, and passwords with their answers.",
+    "note": "258 of 375 cipher words are read: our reading is sure of them and the key gives every letter (words.tsv). 49 are probable, 63 have a letter supplied, left out or changed, 5 are not read. Our working reading is decryption.txt; George Lasry's reading is in ww1ciphers_lasry_texts/ and at https://www.ww1ciphers.com/m/5305.",
+    "translation": "translation.md",
+    "reading": "reading.md",
+    "cipher_words": 375,
+    "holes": 117,
+    "read_share": 0.688,
     "reading_review": {
      "grade": "B",
      "by": "Claude Opus 5.6 (AI agent, for the maintainers); not a person",
-     "date": "2026-12-31",
+     "date": "2027-01-01",
      "reader_kind": "model",
      "independent": false,
-     "note": "Read as sentences: George Lasry's text with every word that our decryption does not give letter for letter in brackets; 294 of 380 stand. A list of names and addresses, not prose; the entries are whole."
+     "note": "Read as entries, image by image: lists of names and addresses, with short sentences on images 96, 104, 107, 133, 138 and 139. The entries make sense around the marked words."
     }
    }
   ],
   "key_file": "key.tsv",
-  "notes": "Decoded, not read: no fraction read is claimed. Strict agreement of two readings on a sample is 0.520 (64 of 123); the first reader's own count of sure words, 0.856, is not confirmed. decryption.txt has corrections arbitrated after that comparison; no rate was raised. No image in the repository. IISG credit line: Partija Socialistov-Revoljucionerov Archives, International Institute of Social History (Amsterdam).",
-  "fraction_read": 0.774,
+  "notes": "Read in part since 1 January 2027 (strict count). Strict agreement of two readings on a sample, by the same model, was 0.520 (64 of 123 tokens); among the 72 words both called sure, 0.889. No person has checked the transcription. No image in the repository. IISG credit line: Partija Socialistov-Revoljucionerov Archives, International Institute of Social History (Amsterdam).",
+  "fraction_read": 0.688,
   "fraction_read_unit": "words",
   "fraction_read_method": "measured",
-  "fraction_read_source": "294 of 380 words of the slips come out letter for letter in our decryption; a list of names, addresses and passwords, not prose."
+  "fraction_read_source": "258 of 375 cipher words (words.py, words.tsv): sure in our reading and given letter for letter by the key.",
+  "key_evidence": "A held-out test (237 words on slips not opened when the key was frozen: -2.916 per trigram against -5.095 for the best of 2,000 permuted keys), and a strip of the same folder in another cipher (targets/psrfinland1907) that names the same shoemaker, the same poste restante name and men of the same regiment."
  }
 }
