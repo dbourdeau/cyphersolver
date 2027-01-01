@@ -83,11 +83,12 @@
     ],
     "models": [
       "Claude (Anthropic, in Claude Code)",
-      "Gemini 4 Neon (review)"
+      "Gemini 4 Neon (review)",
+      "Google Gemini in Antigravity (independent blind verification, 31 Dec 2026)"
     ],
     "sessions": 1,
     "first_date": "2026-12-11",
-    "last_date": "2026-12-11"
+    "last_date": "2026-12-31"
   },
   "solution": [
     {
@@ -164,6 +165,16 @@
       "kind": "verification",
       "what": "Review round 19 (issue #2924, AI agent review): independent blind transcription of all four lines from the Commons scan by an AI reader for Brice Dudout, decoded with the published key unchanged: 151 of 158 signs and 24 of 30 words agree before re-check (the 158 against 159 is the pair BR.1 + X, 1.07b1-b2 in frozen/transcription.tsv and 1.08-1.09 in the issue, read as one sign); after re-check at x4, 5 of the 7 differences go to the repository, 1 is a coding slip (3.03) and 4.08 stays open. The review confirmed the seven positions in the transcription, the six differing words, and 4.11 (knob, no dot) on the Commons original. No key value, count or class changed.",
       "result": "worked"
+    },
+    {
+      "date": "2026-12-31",
+      "kind": "verification",
+      "technique": [
+        "manual reconstruction",
+        "key matching"
+      ],
+      "what": "Independent blind verification (kubafracek, with Google Gemini in Antigravity) from full-resolution Wikimedia Commons master scans (bildseite.jpg 6556x4150, anschriftseite.jpg 6564x4172). Frozen geometric blind transcription saved prior to opening repo files; 2x native crops confirmed all disputed glyphs (1.07-1.08, 2.01, 2.10, 3.03, 3.10, 3.13, 3.28 outside dot, 3.41, 4.07, 4.08 clear dot in TBR.1, 4.11 no dot, 4.14, 4.17-4.18 Kutt). All 7 FROZEN.sha256 hashes match with LF normalization, all 159 signs and key.tsv counts match exactly, and replay.py exited 0. Strict 21/30 count confirmed.",
+      "result": "worked"
     }
   ],
   "outcome": {
@@ -208,7 +219,8 @@
     ],
     "verification": [
       "matched control",
-      "statistical test"
+      "statistical test",
+      "independent verification"
     ],
     "provenance": "contributed",
     "credits": [
@@ -226,6 +238,12 @@
         "note": "AI reader (Claude Opus 5.5) for Brice Dudout: blind transcription of all four lines from the Commons scan with the published key; 151 of 158 signs agree, 5 of 7 differences resolved to the repository on re-check, 1 coding only, 4.08 left open; no person checked the image.",
         "date": "2026-12-21",
         "source": "https://github.com/dbourdeau/cyphersolver/issues/2924"
+      },
+      {
+        "who": "kubafracek",
+        "role": "verification",
+        "note": "Independent blind verification from full-resolution Wikimedia Commons master scans (6556x4150, 6564x4172) (with Gemini in Antigravity)",
+        "date": "2026-12-31"
       }
     ],
     "texts": [
