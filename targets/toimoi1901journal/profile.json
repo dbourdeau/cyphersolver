@@ -1,0 +1,238 @@
+{
+ "schema_version": 1,
+ "target": "toimoi1901journal",
+ "title": "Toi. / Moi. consonant-shift notices in Le Journal, March-August 1901 (three notices)",
+ "documents": [
+  {
+   "id": "1901-03-02",
+   "read": "read",
+   "shelfmark": "BnF JOD-220, Le Journal (Paris), 2 March 1901, p. 8, Petite Correspondance (bpt6k7628730f)",
+   "date": "2 March 1901",
+   "year": 1901,
+   "country": "France",
+   "language": "French",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 99,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://gallica.bnf.fr/ark:/12148/bpt6k7628730f/f8.item",
+    "image_quality": "good",
+    "notes": "Verified at 2x zoom against the native BnF Gallica IIIF scan (bpt6k7628730f/f8)."
+   }
+  },
+  {
+   "id": "1901-06-20",
+   "read": "read",
+   "shelfmark": "BnF JOD-220, Le Journal (Paris), 20 June 1901, p. 6, Petite Correspondance (bpt6k76288405)",
+   "date": "20 June 1901",
+   "year": 1901,
+   "country": "France",
+   "language": "French",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 98,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://gallica.bnf.fr/ark:/12148/bpt6k76288405/f6.item",
+    "image_quality": "good",
+    "notes": "Verified at 2x zoom against the native BnF Gallica IIIF scan (bpt6k76288405/f6)."
+   }
+  },
+  {
+   "id": "1901-08-14",
+   "read": "read",
+   "shelfmark": "BnF JOD-220, Le Journal (Paris), 14 August 1901, p. 6, Petite Correspondance (bpt6k7624159m)",
+   "date": "14 August 1901",
+   "year": 1901,
+   "country": "France",
+   "language": "French",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 66,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://gallica.bnf.fr/ark:/12148/bpt6k7624159m/f6.item",
+    "image_quality": "good",
+    "notes": "Verified at 2x zoom against the native BnF Gallica IIIF scan (bpt6k7624159m/f6)."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "Systematic non-shift monoalphabetic substitution: vowels (a, e, i, o, u, y) left unchanged, 20 consonants shifted one consonant backward on encryption (one consonant forward on decryption), over telegraphic French with word division kept.",
+  "symbol_kind": "letters",
+  "distinct_symbols": 22,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "partly alphabetical",
+  "word_division": "kept"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "found": "not found",
+   "used": false,
+   "where": "No earlier reading found in this repository, in open GitHub issues/PRs, or on the web. Held as unsolved in research/audit_2026-12-13_french_shifts/review.tsv (original IDs 9893, 9878, 10303)."
+  },
+  "attack": "ciphertext-only",
+  "inputs": [
+   "images",
+   "transcription",
+   "cleartext context"
+  ],
+  "human_role": "João Costa directed the analysis, scan verification, and packaging with Antigravity (Gemini Neon).",
+  "models": [
+   "Antigravity (Gemini Neon)"
+  ],
+  "first_date": "2027-01-01",
+  "last_date": "2027-01-01"
+ },
+ "solution": [
+  {
+   "date": "2027-01-01",
+   "kind": "solver",
+   "what": "Recovered the vowels-fixed / consonants-1 monoalphabetic bijection from ciphertext-only via simulated annealing on fr-modern.o5.sp and verified all three notices at 2x zoom against native BnF Gallica IIIF scans.",
+   "result": "worked",
+   "technique": [
+    "simulated annealing",
+    "language-model scoring"
+   ]
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "verification",
+   "what": "Deterministic replay (check.py, docs/_replay.py --check: 0 unmarked diffs, 262/263 exact units) and statistical controls (control.py: Ctrl 1 z=+10.86, 0/2000; Ctrl 2 z=+37.95, 0/25 on fr-modern.o5.sp).",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "Single vowels-fixed / consonants-1 monoalphabetic bijection across three March-August 1901 notices (263 ciphertext letters, 64 cipher words) decodes 63 of 64 cipher words verbatim (98.4%; 1 printer typo ébqui -> écrui for écris).",
+  "key_file": [
+   "key.json"
+  ],
+  "contribution": [
+   "key recovered",
+   "transcription"
+  ],
+  "fraction_read": 0.9844,
+  "fraction_read_unit": "words",
+  "fraction_read_method": "measured",
+  "fraction_read_source": "63 of 64 cipher words verbatim in reading.md (1 marked printer slip ébqui -> écrui for écris in 20 June 1901; 262/263 exact units, 0 unmarked diffs).",
+  "verification": [
+   "key confirms"
+  ],
+  "validation": {
+   "date": "2027-01-01",
+   "verdict": "pass",
+   "notes": "Joint monoalphabetic rule over 263 ciphertext letters (63/64 exact cipher words, 262/263 exact units, 0 unmarked diffs); Ctrl 1 (2000 random keys) z=+10.86 (0/2000) on fr-modern.o5.sp and z=+8.22 (0/2000) on fr-modern.o4.ns; Ctrl 2 (25 matched gibberish ciphertexts via SA) z=+37.95 (0/25) on fr-modern.o5.sp."
+  },
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "joaocpst-code",
+    "role": "new cipher with solution",
+    "date": "2027-01-01",
+    "source": "https://github.com/joaocpst-code",
+    "note": "João Costa, Independent Researcher, with Antigravity (Gemini Neon): 2x BnF scan verification, ciphertext-only key recovery, readings, translations, and statistical controls; CC BY 4.0 (data/docs) / MIT (scripts)."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "*ébqui* (écrui for écris)",
+    "blocker": "illegible",
+    "detail": "extraneous u printed in ébqui in the 20 June 1901 notice"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "1901-03-02",
+    "label": "2 March 1901",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "state": "read",
+    "language": "fr",
+    "cipher_words": 26,
+    "holes": 0,
+    "read_share": 1.0,
+    "summary": "I have just been ill; try to come out next week between 4 and 9 March and write to fix a rendezvous."
+   },
+   {
+    "doc": "1901-06-20",
+    "label": "20 June 1901",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "state": "read",
+    "language": "fr",
+    "cipher_words": 22,
+    "holes": 1,
+    "read_share": 0.9545,
+    "summary": "Thanks; have moved to 44 rue des Moines; asks what the silence means and says it causes suffering."
+   },
+   {
+    "doc": "1901-08-14",
+    "label": "14 August 1901",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "state": "read",
+    "language": "fr",
+    "cipher_words": 16,
+    "holes": 0,
+    "read_share": 1.0,
+    "summary": "Received letter and card; underwent a foot operation; asks if you can go out or telephone."
+   }
+  ],
+  "first_break": true
+ }
+}
