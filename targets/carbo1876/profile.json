@@ -1,0 +1,201 @@
+{
+ "schema_version": 1,
+ "target": "carbo1876",
+ "title": "General José G. Carbó, Cocula, to General José Ceballos, 25 March 1876",
+ "documents": [
+  {
+   "id": "10831 p. 496",
+   "read": "read in part",
+   "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.4/10831, PDF p. 496",
+   "date": "1876-03-25",
+   "year": 1876,
+   "country": "Mexico",
+   "route": "Cocula -> Guadalajara",
+   "places": {
+    "from": "Cocula",
+    "to": "Guadalajara"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false
+   },
+   "length": {
+    "tokens": 54,
+    "distinct": 17,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_10831.pdf#page=496",
+    "image_quality": "good",
+    "notes": "Copied from the image by the contributor's agent. Not compared with the scan in the review. No person has checked it."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "One letter for one letter.",
+  "symbol_kind": "letters",
+  "distinct_symbols": 17,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "random",
+  "word_division": "none"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "No decipherment was found in the file (contributor). The printed literature and DECODE were not searched further.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "cleartext context"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "tox5tox5 directed the work and posted it; the model found, copied and read the sheets. No person has checked the texts.",
+  "tools": [
+   "decode.py"
+  ],
+  "models": [
+   "Claude (Anthropic), version not stated"
+  ],
+  "first_date": "2026-12-31",
+  "last_date": "2026-12-31"
+ },
+ "solution": [
+  {
+   "date": "2026-12-31",
+   "kind": "crib",
+   "technique": [
+    "repeat/pattern analysis",
+    "crib testing"
+   ],
+   "what": "Contributor: No clear text and no second telegram: the key was made from the 54 signs of this one telegram and the clear words around them.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "verification",
+   "what": "Repeated in the review by script: 5 of 8 cipher words straight from the key, 0 more from clear texts of the time, 3 holes.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Statistical validation (docs/_validate.py): 54 tokens, 17 types, es-modern order 4: reading -3.033 per letter; Verdict: too short.",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "validation": {
+   "date": "2026-12-31",
+   "model": "es-modern",
+   "file": "validation.tsv",
+   "tokens": 54,
+   "types": 17,
+   "tokens_per_type": 3.18,
+   "score": -3.033,
+   "nulls": {},
+   "verdict": "too short",
+   "notes": "claimed per-occurrence score -3.033; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached n/a"
+  },
+  "class": "read in part",
+  "key": "partial",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "No clear text and no second telegram: the key was made from the 54 signs of this one telegram and the clear words around them.",
+  "key_file": "key.tsv",
+  "key_evidence": "The sentence only: \"En hacienda Carmen hay un depósito de armamento\".",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "verification": [
+   "historical consistency"
+  ],
+  "fraction_read": 0.625,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "decode.py --check: 5 of 8 cipher words; 5 straight from the key, 0 more from clear texts of the time, 3 holes.",
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "tox5tox5",
+    "role": "solution",
+    "date": "2026-12-31",
+    "note": "The readings and the key. With Claude (Anthropic); CC BY 4.0.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5719"
+   },
+   {
+    "who": "tox5tox5",
+    "role": "transcription",
+    "date": "2026-12-31",
+    "note": "Copies of the telegrams. With Claude (Anthropic); CC BY 4.0.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5719"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "10831 p. 496",
+    "label": "25 March 1876, Carbó: a hidden store of arms",
+    "state": "read in part",
+    "language": "es",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "reading_section": "## 25 March 1876, Carbó: a hidden store of arms",
+    "cipher_markup": "**",
+    "translation": "translation.md",
+    "summary": "At the hacienda Carmen there is a hidden store of arms; a force from Ahualulco can find it.",
+    "cipher_words": 8,
+    "holes": 3,
+    "read_share": 0.625,
+    "note": "5 of 8 cipher words straight from the key, 3 holes.",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #5719 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-31",
+     "note": "Read in Spanish, clear and cipher together: the sense is clear, with gaps or doubtful words. Not compared with the scan in the review. No person has checked it."
+    }
+   }
+  ],
+  "notes": "No image in the repository; the scans are linked.",
+  "gaps": [
+   {
+    "item": "the key",
+    "blocker": "too-short",
+    "detail": "no second telegram and no clear text to test it on"
+   },
+   {
+    "item": "10831 p. 496: 3 of 8 cipher words",
+    "blocker": "illegible",
+    "detail": "garbled on the only copy known; no clear text of the time was found for them"
+   }
+  ]
+ }
+}

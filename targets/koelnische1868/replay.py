@@ -37,3 +37,18 @@ def mechanical():
 
 def reading():
     return {did: " ".join(_d.reading_cipher_words(did)) for did in _d.DOCS}
+
+# Notices added on 31 December 2026 (issue #5752), read by decode_b.py with their own key files
+_sb = importlib.util.spec_from_file_location("koelnische1868_decode_b", os.path.join(HERE, "decode_b.py"))
+_b = importlib.util.module_from_spec(_sb)
+_sb.loader.exec_module(_b)
+_mechanical, _reading = mechanical, reading
+
+
+def mechanical():
+    return _mechanical() + [(d, [[(t, None if v == "?" else v) for t, v in zip(w, o)] for w, _, o in _b.pairs(d)])
+                            for d in _b.DOCS]
+
+
+def reading():
+    return {**_reading(), **{d: " ".join(_b.reading_words(d)) for d in _b.DOCS}}

@@ -3,6 +3,8 @@
 Status: read. 6 of 7 cipher words; the last sign of *Nava* is not the usual one. The text has fewer than 40 words, so the floor for short texts is used (one hole).
 Key state: 17 signs for 15 letters, all from this telegram; 7 of the 17 occur once.
 
+31 December 2026: 2 more telegrams (issues #5692 and #5726; 2 read), in the section "Two telegrams of Colonel Romano, 1 November 1876, in the same key".
+
 AHSEDENA, Fondo Operaciones Militares, exp. XI/481.4/10831, [PDF pp. 634-635](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_10831.pdf#page=634), Mexico City to Guadalajara, catalogue 12191.
 
 [Transcription](transcription.txt) · [key](key.tsv) · [key output](decryption.txt) · [Spanish](reading.md) · [English](translation.md) · [decode.py](decode.py)
@@ -35,6 +37,32 @@ The other signs are the same in our catalogue transcription, which was made from
 ## Prior work
 
 None found by the catalogue check of 23 December 2026: no clear copy in the volume, and the telegram is not in Narváez (2015).
+
+## Two telegrams of Colonel Romano, 1 November 1876, in the same key (issues #5692 and #5726)
+
+Added on 31 December 2026 from issues #5692 and #5726 (tox5tox5, with Claude, CC BY 4.0). [Reading](reading_5692-5726.md) · [English](translation_5692-5726.md) · [transcription](transcription_5692-5726.txt) · [word by word](words_5692-5726.tsv) · [check](decode_5692-5726.py) · [new signs](key_5692-5726.tsv)
+
+Colonel L. Romano at Tepic writes to General Ceballos with the key of this folder, which Vincent Johansson (OrjanLax345) found (issue #3721). Page 109 of file 10832 has the clear text of the long one; in the short one the same words follow in clear. They give eight more signs (key file of this section) and confirm l = v, vv = u and z = d. The form of the long telegram has "October"; that it is of 1 November is an inference of the contributor, from the answers. The hunt notes of this repository (research/hunt_2026-12-23/mexico/held.json, 23 December 2026) list the pages with their clear text.
+
+| page | from, to | place, date | clear text of the time | signs | cipher words | from the key | from the clear text | holes | state |
+|---|---|---|---|---|---|---|---|---|---|
+| [10832 pp. 106-107](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_10832.pdf#page=106) | Col. L. Romano to Gen. José Ceballos | Tepic, 1 November 1876 | p. 109 | 108 | 23 | 21 | 2 | 0 | read |
+| [11353 p. 379](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11353.pdf#page=379) | Col. L. Romano to Gen. José Ceballos | Tepic, 1 November 1876 (second) | the same words follow in clear | 17 | 3 | 2 | 1 | 0 | read |
+
+Together: 125 signs, 26 cipher words, 23 from the key, 3 more from a clear text of the time, 0 holes (26 of 26, 100.0%).
+
+Words that the signs do not give exactly (in brackets what the key gives):
+
+- 10832 pp. 106-107: *trescientos* (trescyentos), *pues* (pqes)
+- 11353 p. 379: *préstamo* (prescamo)
+
+Checks:
+
+- The key was run over all the signs by script (decode_5692-5726.py --check): the counts are in the table. A word with a wrong, missing or supplied letter is a hole, unless a clear text of the time gives it.
+- The scans were not compared in the review; the transcription is the contributor's.
+- No person has checked the images or the texts. The printed literature and DECODE were not searched for these telegrams.
+
+Credit: tox5tox5, with Claude (Anthropic) (issues #5692 and #5726): the copies, the readings and the translations. Images: AHSEDENA, Memórica México (linked, not copied).
 
 ## Remaining gaps
 

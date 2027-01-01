@@ -1,12 +1,29 @@
-# Four cipher letters from Rome to Francesco Sforza, May-October 1455, read with Prabal Gupta's R5523 key (ASMi cart. 1598; catalogue 2632, family E of catalogue 1311)
+# Five cipher letters from Rome to Francesco Sforza, May to November 1455, in Prabal Gupta's R5523 key (ASMi cart. 1597 and 1598; catalogue 2632, family E of catalogue 1311)
 
-Status: in progress. Read in part, 584 read of 743 cipher words by the strict count (78.6%; words resting on probable or guess values, or with a value-bearing or unvalued sign left out, are holes, `count_words_strict.py`), with Prabal Gupta's R5523 key, tested unchanged on these letters first (Andrew Beling with AI agents, PRs #1621 and #1685). Not written up: under the 80% of the open-avenues tier by 11 words and under the 95% bar; the probable values rest on these four letters only: none of the 208 Sforza key records of ASMi cart. 1591, 1597 and 1598 on DECODE carries this family's alphabet, and the four unsorted letters next to these in cart. 1598 are in other ciphers (planned and stamped tests, 10 Dec 2026, `test/followup_2026-12-10/KEYSHEET_SCREEN.md`).
+Status: **read in part, open avenues** (31 December 2026). 851 of 1023 cipher words (83.2%): 584 of 743 in the four letters below and 267 of 280 (95.4%) in R5424, which is read. No letter is under 74%.
 Key state: recovered (Prabal Gupta's R5523 key; 20 values added or corrected here after the frozen test, graded).
 
 Family E of `targets/sforza1598` (catalogue 2632: R5520, R5523, R5535, R5537, R5541; grouping by Daniel Bourdeau, 14 Nov 2026).
 R5523 stays in `../sforza1598/outside_prabal-rje_2026-11-19/` with Prabal Gupta's key and reading (pull requests 825
 and 929; Daniel Bourdeau's review: two thirds in sentences). This folder adds the other four letters of the family.
 Whether R5523 should move here too (one key, one entry, as for families B and C) is the maintainers' decision.
+
+## R5424, added 31 December 2026
+
+Archivio di Stato di Milano, Carteggio Sforzesco, cart. 1597 no. 124 (DECODE R5424), Rome, 26 November, no year. Until now in catalogue 2401. Transcription, key, reading and translation by Mikael Hammarlind, with an AI agent, issue [#5798](https://github.com/dbourdeau/cyphersolver/issues/5798), CC BY 4.0.
+
+- He found the key from this letter alone: homophonic annealing, 11 of 16 runs with the same key; split in half, 584 of 586 and 557 of 591 signs come out right (his figures). In the review 36 of his signs could be paired with ours by the written shapes, and all 36 have the same value. The pairing was made with the values in view, but 36 of 36 leaves no real doubt. So two people found one key from two letters: Prabal Gupta first, from R5523 (November 2026), and Mikael Hammarlind from R5424.
+- Count: 267 of 280 words. The contributor has 269; *intelligetia* and *uoglinno* are holes here, like his *pricipio*. The margin over 95% is one word. *pratanto, stasendo, potreue* and *possibele* are taken as spellings of the writer.
+- Files: `transcription_R5424.txt`, `key_R5424.tsv`, `decode_R5424.py`, `decryption_R5424.txt`, `reading_R5424.md`, `translation_R5424.md`. `docs/_replay.py` works on this letter only; the other four are counted by `count_words_strict.py`.
+- The writer does not give his name. He calls himself the Duke's subject and for five years secretary at the court of Rome. Catalans in power in Rome fit the time of Calixtus III (1455-1458); the other letters in the key, May to October 1455, speak for 1455. Not proved.
+- Not checked: the DECODE image, the solver runs, Cerioni 1970.
+
+Status then (10 December 2026, four letters): in progress. Read in part, 584 read of 743 cipher words by the strict count (78.6%; words resting on probable or guess values, or with a value-bearing or unvalued sign left out, are holes, `count_words_strict.py`), with Prabal Gupta's R5523 key, tested unchanged on these letters first (Andrew Beling with AI agents, PRs #1621 and #1685). Not written up: under the 80% of the open-avenues tier by 11 words and under the 95% bar; the probable values rest on these four letters only: none of the 208 Sforza key records of ASMi cart. 1591, 1597 and 1598 on DECODE carries this family's alphabet, and the four unsorted letters next to these in cart. 1598 are in other ciphers (planned and stamped tests, 10 Dec 2026, `test/followup_2026-12-10/KEYSHEET_SCREEN.md`).
+
+### Open avenues
+
+- Eight values that were graded after the tests now have a second witness. His list also has h for a ring with its bar to the left, which ours does not part from the ring with its bar to the right; q for f; u for "2 joined to o"; and b for 2, which we graded probable. Nobody has tried these on R5520, R5535, R5537 and R5541. They may turn doubtful words there into sure ones.
+- *theo* or *..eo iohane* (line 2) and *fortolie* (line 3) need a look at the image.
 
 ## Documents
 Archivio di Stato di Milano, Carteggio Visconteo-Sforzesco, cart. 1598, via DECODE (scans of about 1,800 px width;
@@ -141,6 +158,7 @@ correspondence of Calixtus III. A clear copy or chancery decipherment may surviv
 Visconteo-Sforzesco, Potenze Estere, Roma, cart. 41 (1454 - June 1455) and 42 (July - November 1455): not checked.
 
 ## Remaining gaps
+- 13 words of R5424 - blocker: illegible; blots, a hole in the paper, slips and two doubtful words
 - 66 words that rest on values fitted on these four letters and graded probable or guess (2 = b; the second values s = h, u = h, bt = l, q = b, p = o, + = b; p = t, gl = r, a = a, B^ = s, gam/gam^ = t, k^ = g; phi as a null), or that leave out a sign with a letter value or with no value (Leva«ast»nte, mol«8xs»te, biso«o»gno), marked [?word]; the second value dd = p and the null H stand inside no counted word - blocker: open-codes.
   No outside test has been found: none of the 208 Sforza key records of ASMi cart. 1591, 1597 and 1598 on DECODE
   carries this alphabet, and the four unsorted letters next to these in cart. 1598 (nos. 62 and 64-66) are in other
@@ -159,7 +177,7 @@ Visconteo-Sforzesco, Potenze Estere, Roma, cart. 41 (1454 - June 1455) and 42 (J
   records of cart. 1591, 1597, 1598 on DECODE compared with family E's alphabet under a stamped plan (10 Dec 2026):
   none matches; the closest sheet agrees on 2 of the 29 frozen shapes and disagrees on 3, which 10% of 10,000 shuffles
   reach (`test/followup_2026-12-10/KEYSHEET_SCREEN.md`)
-- [ ] print: Pastor, Ungedruckte Akten I and CSP Milan searched (9 Dec); no edition or calendar of the Milanese
+- [x] print: web search for the letter of 26 November 1455 on 31 December 2026, nothing found. Before that: Pastor, Ungedruckte Akten I and CSP Milan searched (9 Dec); no edition or calendar of the Milanese
   despatches from Rome of 1455 found (10 Dec; the Carteggio degli oratori sforzeschi alla corte pontificia reaches
   Nicholas V); Margaroli (1992), Senatore's guide to the Calixtus III correspondence (Revista Borja 2) and Cerioni's
   Sforza ciphers (1970) not read; no online reproduction of ASMi Potenze Estere, Roma, cart. 41-42 found
@@ -170,6 +188,7 @@ Visconteo-Sforzesco, Potenze Estere, Roma, cart. 41 (1454 - June 1455) and 42 (J
 - Open: whether R5523 moves into this folder (one key, one target) is decided at write-up.
 
 ## Transcription doubts
+- R5424: *theo* (line 2), *fortolie* (line 3), *qua* (line 13) - read: holes; checked: image (contributor), decode
 - y (R5535-R5541, 9 tokens) - read: no value, r, u or o supplied by context ({+x}, so holes); checked: image, decode, transcription; probably two or three look-alike shapes the scans do not separate.
 - bt and bx (all letters) - read: as settled (bt = s, bx = l); checked: image, decode, transcription; the closest pair in the sign list; R5537 L02 sign 14 stays doubtful (stem above the cap as on bx; "aut" and "se" read with bt).
 - w and oo (all letters) - read: as settled; checked: image, decode, transcription; both i in the key, so no reading depends on it.

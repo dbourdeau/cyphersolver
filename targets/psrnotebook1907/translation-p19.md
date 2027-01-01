@@ -1,5 +1,7 @@
 # English translation: image 80 (key page 19)
 
+> Note, 31 December 2026: the sign printed here as `пе` is to be read `пс` (посылки, parcels), by the first words of image 65 and Jacob Houtrouw, issue #3611. The translation "correspondence" is wrong there.
+
 From issue #3871 (João Costa / `joaocpst-code` with Antigravity Gemini Carbon, CC BY 4.0). `(?)` = not sure.
 
 ## image 80 — К. пе. (Kiev Military District correspondence)

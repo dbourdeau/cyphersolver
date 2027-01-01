@@ -37,6 +37,78 @@
     "corrections": 9,
     "image_quality": "good"
    }
+  },
+  {
+   "id": "10846 pp. 20-21, 24",
+   "read": "read",
+   "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.4/10846, PDF pp. 20-21, 24",
+   "date": "1870-05-07",
+   "year": 1870,
+   "country": "Mexico",
+   "route": "Tula de Tamaulipas -> Mexico City",
+   "places": {
+    "from": "Tula de Tamaulipas",
+    "to": "Mexico City"
+   },
+   "language": "Spanish",
+   "pages": 3,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "Clear text of the time: pp. 22-23.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 615,
+    "distinct": 29,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription_5685-5735.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_10846.pdf#page=20",
+    "image_quality": "good",
+    "notes": "Copied from the image by the contributor's agent. Not compared with the scan in the review. No person has checked it."
+   }
+  },
+  {
+   "id": "11361 p. 154",
+   "read": "read",
+   "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.4/11361, PDF p. 154",
+   "date": "1876-02-13",
+   "year": 1876,
+   "country": "Mexico",
+   "route": "Morelia -> Mexico City",
+   "places": {
+    "from": "Morelia",
+    "to": "Mexico City"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "Clear text of the time: p. 155.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 55,
+    "distinct": 17,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription_5685-5735.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11361.pdf#page=154",
+    "image_quality": "good",
+    "notes": "Copied from the image by the contributor's agent. Not compared with the scan in the review. No person has checked it."
+   }
   }
  ],
  "system": {
@@ -121,6 +193,12 @@
    ],
    "what": "Verified mechanical replay (872/879 mapped, 861 exact + 3 polyphony = 99.1% on mapped units, 0.0% unmarked diff) and 5,000-trial Spanish trigram permutation control (Z = +8.53, 0/5000).",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "verification",
+   "what": "2 more telegram(s) (issues #5685 and #5735) run through the key by script: 124 of 143 cipher words straight from the key, 19 more from the clear texts of the time, 0 holes.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -169,12 +247,45 @@
     "date": "2026-12-28",
     "source": "PR #4721",
     "note": "Independent collation of all 7 telegrams (870/879 initial agreement), 9 sheet-verified token corrections, Gral Eguiluz reading in T7, and Narváez (2015) key/prior-work references"
+   },
+   {
+    "who": "tox5tox5",
+    "role": "solution",
+    "date": "2026-12-31",
+    "note": "The readings. With Claude (Anthropic); CC BY 4.0.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5685"
+   },
+   {
+    "who": "tox5tox5",
+    "role": "transcription",
+    "date": "2026-12-31",
+    "note": "Copies of the telegrams. With Claude (Anthropic); CC BY 4.0.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5685"
+   },
+   {
+    "who": "tox5tox5",
+    "role": "solution",
+    "date": "2026-12-31",
+    "note": "The readings. With Claude (Anthropic); CC BY 4.0.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5735"
+   },
+   {
+    "who": "tox5tox5",
+    "role": "transcription",
+    "date": "2026-12-31",
+    "note": "Copies of the telegrams. With Claude (Anthropic); CC BY 4.0.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5735"
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "Clear copies and decipherments of the time in the files, for 10846 pp. 20-21, 24; 11361 p. 154."
    }
   ],
-  "fraction_read": 0.8844,
+  "fraction_read": 0.9367,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "153 of 173 cipher words exact with key.tsv; a word with a corrected, supplied or extra letter counts as a hole (20).",
+  "fraction_read_source": "153 of 173 cipher words exact with key.tsv; a word with a corrected, supplied or extra letter counts as a hole (20). | With the telegrams added on 31 December 2026 (decode_5685-5735.py --check: 143 of 143 cipher words): 296 of 316.",
   "verification": [
    "statistical test",
    "historical consistency",
@@ -226,6 +337,54 @@
      "reader_kind": "model",
      "date": "2026-12-28",
      "note": "Decrypted again with key.tsv: 153 of 173 words exact. Continuous Spanish. The scans were compared by Brice Dudout (PR #4721), not again here."
+    }
+   },
+   {
+    "doc": "10846 pp. 20-21, 24",
+    "label": "7 May 1870, Rocha: the revolt in Tamaulipas",
+    "state": "read",
+    "language": "es",
+    "transcription": "transcription_5685-5735.txt",
+    "decryption": "decryption_5685-5735.txt",
+    "reading": "reading_5685-5735.md",
+    "reading_section": "## 7 May 1870, Rocha: the revolt in Tamaulipas",
+    "cipher_markup": "**",
+    "translation": "translation_5685-5735.md",
+    "summary": "Saldaña disbanded the State troops for want of money and part of them joined Martínez; Rocha cannot move until he has funds.",
+    "cipher_words": 131,
+    "holes": 0,
+    "read_share": 1.0,
+    "note": "116 of 131 cipher words straight from the key, 15 more from the clear text of the time, 0 holes.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5685 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-31",
+     "note": "Read in Spanish, clear and cipher together: whole sentences. Not compared with the scan in the review. No person has checked it."
+    }
+   },
+   {
+    "doc": "11361 p. 154",
+    "label": "13 February 1876, Escobedo: General Martínez to León",
+    "state": "read",
+    "language": "es",
+    "transcription": "transcription_5685-5735.txt",
+    "decryption": "decryption_5685-5735.txt",
+    "reading": "reading_5685-5735.md",
+    "reading_section": "## 13 February 1876, Escobedo: General Martínez to León",
+    "cipher_markup": "**",
+    "translation": "translation_5685-5735.md",
+    "summary": "Major Galindo is to relieve General Martínez, who marches to León with 400 foot and 100 horse.",
+    "cipher_words": 12,
+    "holes": 0,
+    "read_share": 1.0,
+    "note": "8 of 12 cipher words straight from the key, 4 more from the clear text of the time, 0 holes.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5735 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-31",
+     "note": "Read in Spanish, clear and cipher together: whole sentences. Not compared with the scan in the review. No person has checked it."
     }
    }
   ],

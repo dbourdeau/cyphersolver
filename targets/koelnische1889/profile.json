@@ -1,0 +1,204 @@
+{
+ "schema_version": 1,
+ "target": "koelnische1889",
+ "title": "Kölnische Zeitung, 13 March 1889: \"Kux\", two ciphers in one notice",
+ "documents": [
+  {
+   "id": "1889-03-13",
+   "read": "read",
+   "shelfmark": "Kölnische Zeitung (Cologne), 13 March 1889, p. 8 (ULB Bonn, zeitpunkt.nrw)",
+   "year": 1889,
+   "date": "13 March 1889",
+   "country": "Germany",
+   "route": "private notice; see NOTES.md",
+   "language": "German",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment printed with the notice, and none found elsewhere (contributor's search, 31 December 2026)."
+   },
+   "length": {
+    "tokens": 45,
+    "distinct": 27,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription_1889-03-13.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://zeitpunkt.nrw/i3f/v21/11343065/4500,6370,570,340/full/0/default.jpg",
+    "image_quality": "good",
+    "notes": "Copied twice by AI agents of the contributor, the second without key or text (issue #5749). The review opened the scan of 13 March 1889: it agrees. The clear notice of 22 March was not opened."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "Letters: each is replaced by the one before it in the alphabet. Numbers: 1 to 13 run through every second letter from a, 14 to 25 through the letters left over.",
+  "symbol_kind": "digits and letters",
+  "distinct_symbols": 51,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "word_division": "separator symbol",
+  "doubled_letters": "written twice"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "The contributor found no reading in this repository, on Klaus Schmeh's blog or by web search (31 December 2026). The review searched the repository and the web briefly and found none.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Jacob Houtrouw set the task and sent the result; AI agents searched, copied, solved and wrote it up. No person has compared the reading with the scan.",
+  "tools": [
+   "search of machine text of newspapers (contributor)",
+   "hill-climbing and ordered-alphabet searches (contributor)",
+   "decode.py (this folder)",
+   "docs/_replay.py"
+  ],
+  "models": [
+   "Claude Opus 5.6 (contributor, as stated in issue #5749)",
+   "AI agent (review for the maintainers)"
+  ],
+  "first_date": "2026-12-31",
+  "last_date": "2026-12-31"
+ },
+ "solution": [
+  {
+   "date": "2026-12-31",
+   "kind": "literature search",
+   "what": "Search of the machine text of newspapers found the notice (contributor, issue #5749).",
+   "result": "worked",
+   "technique": [
+    "exhaustive search"
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "transcription",
+   "what": "Copied twice from the scans by AI agents of the contributor. The review opened the scan of 13 March 1889: it agrees. The clear notice of 22 March was not opened.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "hypothesis",
+   "what": "Key found by the contributor from the cipher text alone (issue #5749, \"How the key was obtained\"; quoted in NOTES.md). The solver runs were not repeated by the review.",
+   "result": "worked",
+   "technique": [
+    "hill climbing"
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "verification",
+   "what": "The key was typed again from the issue and applied by script to every printed sign; decode.py --check and docs/_replay.py: 5 of 6 cipher words exactly as the key gives them, every other word marked.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Statistical validation (docs/_validate.py): 45 tokens, 27 types, de-modern order 4: reading -2.864 per letter; Verdict: too short.",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "class": "read",
+  "first_break": true,
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "Key found from the cipher text alone (contributor).",
+  "key_evidence": "5 of 6 cipher words give German with the key. The numbers are only 20 signs. What supports the reading is the word \"Mode\" and the notice in clear of 22 March 1889 with that heading (contributor).",
+  "key_file": [
+   "key.tsv"
+  ],
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 0.8333,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "5 of 6 cipher words match the key (decode.py --check).",
+  "verification": [
+   "key confirms",
+   "historical consistency"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "houtrouw",
+    "role": "new cipher with solution",
+    "date": "2026-12-31",
+    "note": "Jacob Houtrouw (writing as Jake Tschakka), with Claude Opus 5.6: search, transcription, key, reading and translation (issue #5749).",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5749"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "verbl[ue]ffe[n]: 1 word",
+    "blocker": "needs-physical-access",
+    "detail": "the last letter is printed as \"in\" for \"m\""
+   }
+  ],
+  "texts": [
+   {
+    "doc": "1889-03-13",
+    "label": "Kölnische Zeitung (Cologne), 13 March 1889, p. 8",
+    "transcription": "transcription_1889-03-13.txt",
+    "decryption": "decryption_1889-03-13.txt",
+    "reading": "reading_1889-03-13.md",
+    "translation": "translation_1889-03-13.md",
+    "language": "de",
+    "state": "read",
+    "read_share": 0.8333,
+    "cipher_words": 6,
+    "holes": 1,
+    "floor_used": true,
+    "summary": "Kux. Itzig will perhaps try to deceive you by tricks in the next few days. Do not let yourself be bluffed. I am as you want me to be. Give no news until I call on you under [the word] Mode.",
+    "note": "5 of 6 cipher words exactly as the key gives them.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5749 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-31",
+     "note": "the cipher words complete the clear sentence"
+    }
+   }
+  ],
+  "validation": {
+   "date": "2026-12-31",
+   "model": "de-modern",
+   "file": "validation.tsv",
+   "tokens": 45,
+   "types": 27,
+   "tokens_per_type": 1.67,
+   "score": -2.864,
+   "nulls": {},
+   "verdict": "too short",
+   "notes": "claimed per-occurrence score -2.864; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached n/a"
+  }
+ }
+}

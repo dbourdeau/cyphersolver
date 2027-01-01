@@ -1,0 +1,5 @@
+# Loose leaf without date, between the drafts of April 1724 (images 031 right, 032 left) (BayHStA, Gesandtschaft Wien 148), in English
+
+Working translation by a Claude agent of the lines around the numbers. **Bold** = in cipher. {word} = probable. [word] = supplied or corrected. ‹number› = open. ... = clear text not copied. Y.E.H. = Your Electoral Highness.
+
+... to comply with [the Empress] Amalia: **this {young lady}** is by report **beautiful** and **lively**; **the ‹728›** told me yesterday in confidence that if **she had such a daughter, she, ‹728›, would rather [wring] her neck** than let **her come to the court at Munich**. There is at present here **the Baron of Colmar, from Graz, who is {chamberlain} to His Highness the Electoral Prince**. As **he, the baron**, told me some days ago, **he** offers to bring **his daughter**, who is likewise said to be **beautiful, to Munich as a lady of the court**; but **his wife, from whom he, the baron**, is separated, will by no means consent, because of **the {inclinations} at** the said **court**, and **will not give the money** for it, with which **he, the baron**, by other report **{sense not settled}**.

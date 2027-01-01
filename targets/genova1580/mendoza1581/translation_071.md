@@ -1,0 +1,9 @@
+# Pedro de Mendoza to Philip II, Genoa, 13 June 1581 (AGS, EST,LEG,1414, no. 71): English translation
+
+{clear text}, read loosely or summarised. [word] = a hole in the Spanish, given here by the sense or the clerk's decipherment.
+
+{On the last of last month I wrote to Your Majesty what there was here. Since then there have come to this place} two captains who serve the Duke of Savoy in Piedmont, to warn this Signoria of some dealings they have learned the French have in hand against this Republic. The Doge and four other senators examined them well and [find nothing] to cause concern that there is anyone of account in the city involved in these matters. They say only that the outlaws of this Republic have given the Most Christian King and his ministers [to] understand, and [assured] them, that they can easily take, and have it in their power to take, Savona, Sarzana and the house of San [Giorgio] here with some fire engines they have invented. I think it unlikely that these engines should of themselves produce at one and the same time the [effect] they claim; and besides, without men, and with no understanding with anyone inside those places, I do not know either how they could attempt it or carry it out. Still it is well to be on the watch and to secure the said [places], as I have told and charged them.
+
+{On the galleon carrying the Duke of Medina Sidonia's servants and goods, and quarantine.}
+
+Monsieur de la Valette has been in Turin, and though the occasion was [compliments], one of Anselmo's men, very much in his confidence, tells me that it was for other business, and to see whether they could draw the said Duke into their humours. I believe he will follow in his father's steps, wishing his own good and to meet his obligations as well, and that there [will be] someone to remind him of it and set it before him, since it matters to him so much.

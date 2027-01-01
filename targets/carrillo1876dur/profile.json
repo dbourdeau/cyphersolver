@@ -1,0 +1,345 @@
+{
+ "schema_version": 1,
+ "target": "carrillo1876dur",
+ "title": "General Francisco Carrillo, Durango, to the Minister of War, three telegrams, June and August 1876",
+ "documents": [
+  {
+   "id": "11640 pp. 80-81",
+   "read": "read in part",
+   "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.4/11640, PDF pp. 80-81",
+   "date": "1876-06-06",
+   "year": 1876,
+   "country": "Mexico",
+   "route": "Durango -> Mexico City",
+   "places": {
+    "from": "Durango",
+    "to": "Mexico City"
+   },
+   "language": "Spanish",
+   "pages": 2,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false
+   },
+   "length": {
+    "tokens": 191,
+    "distinct": 24,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11640.pdf#page=80",
+    "image_quality": "good",
+    "notes": "Copied from the image by the contributor's agent. Not compared with the scan in the review. No person has checked it."
+   }
+  },
+  {
+   "id": "11640 pp. 82-83",
+   "read": "read",
+   "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.4/11640, PDF pp. 82-83",
+   "date": "1876-06-10",
+   "year": 1876,
+   "country": "Mexico",
+   "route": "Durango -> Mexico City",
+   "places": {
+    "from": "Durango",
+    "to": "Mexico City"
+   },
+   "language": "Spanish",
+   "pages": 2,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false
+   },
+   "length": {
+    "tokens": 48,
+    "distinct": 16,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11640.pdf#page=82",
+    "image_quality": "good",
+    "notes": "Copied from the image by the contributor's agent. Not compared with the scan in the review. No person has checked it."
+   }
+  },
+  {
+   "id": "11640 pp. 138-139",
+   "read": "read",
+   "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.4/11640, PDF pp. 138-139",
+   "date": "1876-08-22",
+   "year": 1876,
+   "country": "Mexico",
+   "route": "Durango -> Mexico City",
+   "places": {
+    "from": "Durango",
+    "to": "Mexico City"
+   },
+   "language": "Spanish",
+   "pages": 2,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "Clear text of the time: p. 140.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 128,
+    "distinct": 18,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11640.pdf#page=138",
+    "image_quality": "good",
+    "notes": "Copied from the image by the contributor's agent. Not compared with the scan in the review. No person has checked it."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "One number for one letter.",
+  "symbol_kind": "digits",
+  "distinct_symbols": 25,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "random",
+  "word_division": "none"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "where": "Clear copy of the telegram of August. The printed literature and DECODE were not searched further.",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "cleartext context",
+   "known plaintext"
+  ],
+  "attack": "known plaintext",
+  "human_role": "tox5tox5 directed the work and posted it; the model found, copied and read the sheets. No person has checked the texts.",
+  "tools": [
+   "decode.py"
+  ],
+  "models": [
+   "Claude (Anthropic), version not stated"
+  ],
+  "first_date": "2026-12-31",
+  "last_date": "2026-12-31"
+ },
+ "solution": [
+  {
+   "date": "2026-12-31",
+   "kind": "key from source",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Contributor: The telegram of 22 August has a clear copy (11640 p. 140); the key taken from it reads the two of June.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "verification",
+   "what": "Repeated in the review by script: 36 of 51 cipher words straight from the key, 8 more from clear texts of the time, 7 holes.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Statistical validation (docs/_validate.py): 364 tokens, 22 types, es-modern order 4: reading -2.472 per letter; random keys -7.409 (z 7.2); key annealed onto shuffled ciphertext best -4.224 (mean -4.385, z 16.6); annealer on the real text -2.466. Verdict: pass.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "validation": {
+   "date": "2026-12-31",
+   "model": "es-modern",
+   "file": "validation.tsv",
+   "tokens": 364,
+   "types": 22,
+   "tokens_per_type": 16.55,
+   "score": -2.472,
+   "nulls": {
+    "random keys": {
+     "n": 200,
+     "mean": -7.409,
+     "sd": 0.685,
+     "max": -5.475,
+     "z": 7.2,
+     "p": 0.005
+    },
+    "shuffled refit": {
+     "n": 6,
+     "mean": -4.385,
+     "sd": 0.115,
+     "max": -4.224,
+     "z": 16.6,
+     "p": 0.1429
+    }
+   },
+   "power": -2.466,
+   "verdict": "pass",
+   "notes": "claimed per-occurrence score -2.472; polyphony 0.0; 3 unread tokens left out; annealer on the real text from random keys reached -2.466"
+  },
+  "class": "read in part",
+  "key": "partial",
+  "method": "key recovered based on adjacent plaintext",
+  "method_basis": "The telegram of 22 August has a clear copy (11640 p. 140); the key taken from it reads the two of June.",
+  "key_file": "key.tsv",
+  "key_evidence": "The clear copy of the telegram of 22 August. The key then gives 21 of 28 and 6 of 6 words of the two telegrams of June.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "verification": [
+   "contemporary decipherment",
+   "statistical test"
+  ],
+  "fraction_read": 0.8627,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "decode.py --check: 44 of 51 cipher words; 36 straight from the key, 8 more from clear texts of the time, 7 holes.",
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "bourdeau",
+    "role": "pointer",
+    "date": "2026-12-23",
+    "note": "The pages are in the hunt notes (research/hunt_2026-12-23/mexico/held.json)."
+   },
+   {
+    "who": "tox5tox5",
+    "role": "solution",
+    "date": "2026-12-31",
+    "note": "The readings and the key. With Claude (Anthropic); CC BY 4.0.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5694"
+   },
+   {
+    "who": "tox5tox5",
+    "role": "transcription",
+    "date": "2026-12-31",
+    "note": "Copies of the telegrams. With Claude (Anthropic); CC BY 4.0.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5694"
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "Clear copies and decipherments of the time in the files, for 11640 pp. 138-139."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "11640 pp. 80-81",
+    "label": "6 June 1876, Carrillo: the rising in Chihuahua",
+    "state": "read in part",
+    "language": "es",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "reading_section": "## 6 June 1876, Carrillo: the rising in Chihuahua",
+    "cipher_markup": "**",
+    "translation": "translation.md",
+    "summary": "A rising in Chihuahua, the governor a prisoner, artillery taken; Porfirio Díaz may turn that way and reinforcement is needed.",
+    "cipher_words": 28,
+    "holes": 7,
+    "read_share": 0.75,
+    "note": "21 of 28 cipher words straight from the key, 7 holes.",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #5694 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-31",
+     "note": "Read in Spanish, clear and cipher together: the sense is clear, with gaps or doubtful words. Not compared with the scan in the review. No person has checked it."
+    }
+   },
+   {
+    "doc": "11640 pp. 82-83",
+    "label": "10 June 1876, Carrillo: the revolution is isolated so far",
+    "state": "read",
+    "language": "es",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "reading_section": "## 10 June 1876, Carrillo: the revolution is isolated so far",
+    "cipher_markup": "**",
+    "translation": "translation.md",
+    "summary": "The revolution in Chihuahua is isolated so far; the sub-inspector is suspected; 25,000 pesos of federal money are lost.",
+    "cipher_words": 6,
+    "holes": 0,
+    "read_share": 1.0,
+    "note": "6 of 6 cipher words straight from the key, 0 holes.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5694 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-31",
+     "note": "Read in Spanish, clear and cipher together: whole sentences. Not compared with the scan in the review. No person has checked it."
+    }
+   },
+   {
+    "doc": "11640 pp. 138-139",
+    "label": "22 August 1876, Carrillo: the State force is worth little",
+    "state": "read",
+    "language": "es",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "reading_section": "## 22 August 1876, Carrillo: the State force is worth little",
+    "cipher_markup": "**",
+    "translation": "translation.md",
+    "summary": "The force of the State that he left behind is badly organised, untrained and not to be trusted.",
+    "cipher_words": 17,
+    "holes": 0,
+    "read_share": 1.0,
+    "note": "9 of 17 cipher words straight from the key, 8 more from the clear text of the time, 0 holes.",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #5694 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-31",
+     "note": "Read in Spanish, clear and cipher together: the sense is clear, with gaps or doubtful words. Not compared with the scan in the review. No person has checked it."
+    }
+   }
+  ],
+  "notes": "No image in the repository; the scans are linked.",
+  "gaps": [
+   {
+    "item": "11640 pp. 80-81: 7 of 28 cipher words",
+    "blocker": "illegible",
+    "detail": "garbled on the only copy known; no clear text of the time was found for them"
+   }
+  ]
+ }
+}

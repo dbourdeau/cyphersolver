@@ -1,0 +1,9 @@
+# Pedro de Mendoza to Philip II, Genoa, 13 June 1581 (AGS, EST,LEG,1414, no. 71): reading, Spanish
+
+{clear text}, read loosely or summarised, and not counted. [word] = a hole: the key gives something else there (words_071.txt), and the word is the one the sense or the clerk's decipherment wants. The spelling is the cipher's; punctuation, capitals, accents, v, j, ç and ñ are added.
+
+{A último del passado scriví a V. Md. lo que aquí avía. Después han llegado a este lugar} dos capitanes que sirven al Duque de Saboya en el Piamonte a advertir a esta Señoría de unas pláticas que han entendido que franceses traen entre manos contra esta República. Y aviéndolos bien examinado el Dux con otros quatro senadores, [no hallan] cosa que dé cuydado, de que en el lugar aya persona interesada en estas materias que se deve estimar. Sólo dizen que los forajidos desta República an dado [a] entender y [assegurado] al Cristianíssimo y sus ministros que pueden, y es en su mano, tomar con facilidad [a] Saona, Sarzana y la casa aquí de San [Jorge] con unos ingenios de fuego que ellos han inventado; que lo tengo por dificultoso, que en un mismo tienpo hagan los dichos ingenios de suyo el [efecto] que ellos dizen, dexado que sin gente ni inteligencia alguna de los que están dentro de las dichas plaças no sé tanpoco como puedan intentarlo ni ponello por obra. Todavía es bien estar sobre aviso y poner recaudo a las dichas [plaças], como les he dicho y encargado.
+
+{On the galleon carrying the Duke of Medina Sidonia's servants and goods, and quarantine.}
+
+Mos de la Valeta ha estado en Turín, y aunque con occasión de [cunplimientos], dízeme un honbre de los de Anselmo, muy su confidente, que para otros negocios, y por si le pueden interesar al dicho Duque en sus humores. Yo creo que seguyrá las pisadas de su padre, deseando su beneficio y por cunplir assí mismo con sus obligaciones, y que [avrá] quien se lo acuerde y ponga delante, pues le inporta tanto.

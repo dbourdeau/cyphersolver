@@ -1,0 +1,7 @@
+# key replay (docs/_replay.py): every word where the reading is not the key output
+line	cipher	key_output	reading	class
+page1	[BLOT]s	{[BLOT]}s	[i]s	marked
+page1	[BLOT]ll	{[BLOT]}ll	[a]ll	marked
+page1	1r[BLOT]	ar{[BLOT]}	ar[e]	marked
+page2	t:.[BLOT]	th{[BLOT]}	th[e]	marked
+page2	[BLOT]	{[BLOT]}	#	no-value

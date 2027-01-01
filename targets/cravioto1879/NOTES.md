@@ -4,6 +4,8 @@ Status: already solved. The clear copies of the time are in the same files. This
 Found by tox5tox5 (issue #5348, December 2026). Method: key recovered based on adjacent plaintext.
 Catalogue: none.
 
+31 December 2026: 4 more telegrams (issue #5676; 4 read), in the section "Four more telegrams, August 1879".
+
 [Reading](reading.md) · [English](translation.md) · [key](key.tsv) · [word by word](words.tsv) · [check](decode.py) · [replay](replay.py)
 
 ## The telegrams
@@ -63,6 +65,35 @@ The word, and in brackets what the key gives:
 ## Transcription doubts
 
 - none marked by the contributor.
+
+## Four more telegrams, August 1879 (issue #5676)
+
+Added on 31 December 2026 from issue #5676 (tox5tox5, with Claude, CC BY 4.0). [Reading](reading_5676.md) · [English](translation_5676.md) · [transcription](transcription_5676.txt) · [word by word](words_5676.tsv) · [check](decode_5676.py) · [new signs](key_5676.tsv)
+
+On the rising at Tamazunchale; all have clear texts of the time. Four cells of the table occur for the first time: 12 and 62 = j, 63 = h, 87 = v.
+
+| page | from, to | place, date | clear text of the time | signs | cipher words | from the key | from the clear text | holes | state |
+|---|---|---|---|---|---|---|---|---|---|
+| [11652 p. 58](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11652.pdf#page=58) | Gov. Rafael Cravioto to the Minister of War | Pachuca, 1 August 1879 | note on p. 58 | 10 | 1 | 1 | 0 | 0 | read |
+| [11652 p. 39](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11652.pdf#page=39) | Gov. Rafael Cravioto to the Minister of War | Pachuca, 2 August 1879 | p. 40 | 100 | 19 | 18 | 1 | 0 | read |
+| [11652 p. 67](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11652.pdf#page=67) | Gov. Rafael Cravioto to the Minister of War | Pachuca, 3 August 1879 | p. 68 | 91 | 15 | 14 | 1 | 0 | read |
+| [11652 pp. 93-94](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11652.pdf#page=93) | Gov. Rafael Cravioto to the Minister of War | Pachuca, 13 August 1879 | pp. 95-96 | 242 | 36 | 30 | 6 | 0 | read |
+
+Together: 443 signs, 71 cipher words, 63 from the key, 8 more from a clear text of the time, 0 holes (71 of 71, 100.0%).
+
+Words that the signs do not give exactly (in brackets what the key gives):
+
+- 11652 p. 39: *carta* (ccrta); signs left over: 36 (t)
+- 11652 p. 67: *invadiendo* (i?vadiendo)
+- 11652 pp. 93-94: *Tamazunchale* (temazuchale), *San* (sae), *abandonarla* (abando?arla), *reforzar* (reeorzar), *Gobierno* (golierno), *correo* (cnrreo)
+
+Checks:
+
+- The key was run over all the signs by script (decode_5676.py --check): the counts are in the table. A word with a wrong, missing or supplied letter is a hole, unless a clear text of the time gives it.
+- The scans were not compared in the review; the transcription is the contributor's.
+- No person has checked the images or the texts. The printed literature and DECODE were not searched for these telegrams.
+
+Credit: tox5tox5, with Claude (Anthropic) (issue #5676): the copies, the readings and the translations. Images: AHSEDENA, Memórica México (linked, not copied).
 
 ## Remaining gaps
 

@@ -10,7 +10,7 @@ Files: [numbers](transcription.txt), [key](key.tsv), [output](decryption.txt), [
 
 ## What it is
 
-A list of addresses in the army: a town, a unit, one or more surnames, mostly in the dative. Page 1 has Tiflis, Baku and Kutais. "Кз." is the Caucasus. What "пе" and "(1)" in the headings mean is not known.
+A list of addresses in the army: a town, a unit, one or more surnames, mostly in the dative. Page 1 has Tiflis, Baku and Kutais. "Кз." is the Caucasus. "пе (1)" in the headings should be read "пс (1)", parcels, one each: the address book in the same notebook begins "адреса для посылокъ, писемъ и накладныхъ" (addresses for parcels, letters and waybills). By Jacob Houtrouw, issue #3611, 31 December 2026.
 
 ## Cipher and key
 

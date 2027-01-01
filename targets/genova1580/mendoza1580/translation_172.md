@@ -1,0 +1,5 @@
+# Pedro de Mendoza to Philip II, Genoa, 6 November 1580 (AGS, EST,LEG,1413, no. 172): English translation
+
+{clear text}, read loosely or summarised. [word] = a hole in the Spanish, given here by the sense or the clerk's decipherment.
+
+{Since writing the letter that goes with this I have received} from Turin a letter from Juan de [Heredia], in which he tells me how busily the French are negotiating with the Duke of Savoy, and what [else] is new there. I have thought it right to send it to Your Majesty. May Our Lord give us good news of your health, and grant it to you in full for many long years, for with it there is no need to fear the tricks and designs of the French. All the same I have warned this Signoria to [live] with the care that is called for, and to put a stop in time to the insolence of its outlaws, for they are such that they must be taken seriously, so that no disorder follows. {May Our Lord keep and exalt the Sacred Catholic Royal Person of Your Majesty, with increase of more kingdoms and lordships and entire happiness. From Genoa, 6 November 1580.}

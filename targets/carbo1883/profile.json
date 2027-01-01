@@ -1,0 +1,196 @@
+{
+ "schema_version": 1,
+ "target": "carbo1883",
+ "title": "General José G. Carbó, Mazatlán, to the Minister of War, 31 July 1883: the smuggling case of the Adriana",
+ "documents": [
+  {
+   "id": "10893 pp. 59-60",
+   "read": "read",
+   "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.4/10893, PDF pp. 59-60",
+   "date": "1883-07-31",
+   "year": 1883,
+   "country": "Mexico",
+   "route": "Mazatlán -> Mexico City",
+   "places": {
+    "from": "Mazatlán",
+    "to": "Mexico City"
+   },
+   "language": "Spanish",
+   "pages": 2,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "Clear text of the time: pp. 61-62.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 40,
+    "distinct": 30,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_10893.pdf#page=59",
+    "image_quality": "good",
+    "notes": "Copied from the image by the contributor's agent. Not compared with the scan in the review. No person has checked it."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic"
+  ],
+  "summary": "A table of three rows, each used with three tens digits; the last digit gives the letter. Known in part.",
+  "symbol_kind": "digits",
+  "distinct_symbols": 30,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "partly alphabetical",
+  "word_division": "none"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "where": "Clear copy in the file. The printed literature and DECODE were not searched further.",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "cleartext context",
+   "known plaintext"
+  ],
+  "attack": "known plaintext",
+  "human_role": "tox5tox5 directed the work and posted it; the model found, copied and read the sheets. No person has checked the texts.",
+  "tools": [
+   "decode.py"
+  ],
+  "models": [
+   "Claude (Anthropic), version not stated"
+  ],
+  "first_date": "2026-12-31",
+  "last_date": "2026-12-31"
+ },
+ "solution": [
+  {
+   "date": "2026-12-31",
+   "kind": "key from source",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Contributor: Clear copy on pp. 61-62 of the same file.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "verification",
+   "what": "Repeated in the review by script: 4 of 7 cipher words straight from the key, 3 more from clear texts of the time, 0 holes.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Statistical validation (docs/_validate.py): 38 tokens, 28 types, es-modern order 4: reading -1.832 per letter; Verdict: too short.",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "validation": {
+   "date": "2026-12-31",
+   "model": "es-modern",
+   "file": "validation.tsv",
+   "tokens": 38,
+   "types": 28,
+   "tokens_per_type": 1.36,
+   "score": -1.832,
+   "nulls": {},
+   "verdict": "too short",
+   "notes": "claimed per-occurrence score -1.832; polyphony 0.0; 2 unread tokens left out; annealer on the real text from random keys reached n/a"
+  },
+  "class": "already solved",
+  "key": "partial",
+  "method": "key recovered based on adjacent plaintext",
+  "method_basis": "Clear copy on pp. 61-62 of the same file.",
+  "key_file": "key.tsv",
+  "key_evidence": "The clear copy of the time: four of the seven cipher words come straight from the key.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "verification": [
+   "contemporary decipherment"
+  ],
+  "fraction_read": 1.0,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "decode.py --check: 7 of 7 cipher words; 4 straight from the key, 3 more from clear texts of the time, 0 holes.",
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "tox5tox5",
+    "role": "solution",
+    "date": "2026-12-31",
+    "note": "The readings and the key. With Claude (Anthropic); CC BY 4.0.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5688"
+   },
+   {
+    "who": "tox5tox5",
+    "role": "transcription",
+    "date": "2026-12-31",
+    "note": "Copies of the telegrams. With Claude (Anthropic); CC BY 4.0.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5688"
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "Clear copies and decipherments of the time in the files, for 10893 pp. 59-60."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "10893 pp. 59-60",
+    "label": "31 July 1883, Carbó: the smuggling case of the Adriana",
+    "state": "read",
+    "language": "es",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "reading_section": "## 31 July 1883, Carbó: the smuggling case of the Adriana",
+    "cipher_markup": "**",
+    "translation": "translation.md",
+    "summary": "He could not go to Lower California before because of the smuggling case of the Adriana, which the President recommended to him.",
+    "cipher_words": 7,
+    "holes": 0,
+    "read_share": 1.0,
+    "note": "4 of 7 cipher words straight from the key, 3 more from the clear text of the time, 0 holes.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5688 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-31",
+     "note": "Read in Spanish, clear and cipher together: whole sentences. Not compared with the scan in the review. No person has checked it."
+    }
+   }
+  ],
+  "notes": "No image in the repository; the scans are linked.",
+  "gaps": []
+ }
+}

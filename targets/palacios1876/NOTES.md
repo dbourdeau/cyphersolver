@@ -2,6 +2,8 @@
 
 Status: **read in part, open avenues** (114 of 137 cipher words = 83.2% in telegrams T1 to T7; telegram T8, 5 of 9 words, is *decoded, not read* and is left out of the count).
 
+31 December 2026: 5 more telegrams (issues #5688 and #5730; 3 read, 1 decoded, not read, 1 read in part), in the section "Five more telegrams, January to March 1876".
+
 One letter stands for one letter, *ll* is a sign of its own, and `w` stands between the words. 840 signs, of them 702 letters. No sign is unread, but 27 of the 146 words of all eight telegrams have a wrong, missing or extra letter. Trigram control: Z = +19.56, 0 of 5,000. No person has checked the reading.
 
 ## Provenance & Image Conditions
@@ -55,6 +57,38 @@ A word with a corrected letter is a hole, also when the sentence makes it certai
 
 - none: the review compared all eight telegrams with the scans sign by sign and recorded no sign as doubtful; the eight signs that it changed are in the list above.
 
+## Five more telegrams, January to March 1876 (issues #5688 and #5730)
+
+Added on 31 December 2026 from issues #5688 and #5730 (tox5tox5, with Claude, CC BY 4.0). [Reading](reading_5688-5730.md) · [English](translation_5688-5730.md) · [transcription](transcription_5688-5730.txt) · [word by word](words_5688-5730.tsv) · [check](decode_5688-5730.py)
+
+Four of General Palacios at San Luis Potosí and one from Veracruz, by Juan E. de Foster: the key was used there too. [condey1876](../condey1876/NOTES.md) and [tolentino1875b](../tolentino1875b/NOTES.md) are in the same key. Those of 18 January and 13 March have clear copies.
+
+| page | from, to | place, date | clear text of the time | signs | cipher words | from the key | from the clear text | holes | state |
+|---|---|---|---|---|---|---|---|---|---|
+| [11359 p. 8](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11359.pdf#page=8) | Gen. M. Palacios to the Minister of War | San Luis Potosí, 17 January 1876 | none | 29 | 6 | 4 | 0 | 2 | read (floor) |
+| [11359 p. 9](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11359.pdf#page=9) | Gen. M. Palacios to the Minister of War | San Luis Potosí, 18 January 1876 | p. 10 | 136 | 34 | 27 | 7 | 0 | read |
+| [11627 p. 96](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11627.pdf#page=96) | Juan E. de Foster to the Minister of War | Veracruz, 13 March 1876 | p. 97 | 304 | 62 | 52 | 10 | 0 | read |
+| [11359 p. 32](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11359.pdf#page=32) | Gen. M. Palacios to the Minister of War | San Luis Potosí, 15 March 1876 | none | 32 | 7 | 4 | 0 | 3 | decoded, not read |
+| [11359 p. 31](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11359.pdf#page=31) | Gen. M. Palacios to the Minister of War | San Luis Potosí, 15 March 1876 (second) | none | 111 | 20 | 16 | 0 | 4 | read in part |
+
+Together: 612 signs, 129 cipher words, 103 from the key, 17 more from a clear text of the time, 9 holes (120 of 129, 93.0%).
+
+Words that the signs do not give exactly (in brackets what the key gives):
+
+- 11359 p. 8: *Treviño* (trevijo) hole, *haré* (har) hole
+- 11359 p. 9: *Hablé* (harle), *anoche* (anoohe), *Treviño* (treuio), *lo* (ln), *Ciudad* (c), *Escribí* (escribj), *Canales* (canale)
+- 11627 p. 96: *Juárez* (juarer), *García* (garica), *conveniente* (coveniente), *en* (eo), *nombrar* (nombra), *Hernández* (hernx), *Hernández* (hen), *comandante* (xonte), *militar* (mtar), *en* (eo)
+- 11359 p. 32: *salen* (saleo) hole, *haberes* (paberes) hole, *Tula* (eula) hole
+- 11359 p. 31: *Doctor* (dotor) hole, *Ramírez* (ramrez) hole, *Palmillas* (palmllas) hole, *reunirse* (reqnirse) hole
+
+Checks:
+
+- The key was run over all the signs by script (decode_5688-5730.py --check): the counts are in the table. A word with a wrong, missing or supplied letter is a hole, unless a clear text of the time gives it.
+- The scans were not compared in the review; the transcription is the contributor's.
+- No person has checked the images or the texts. The printed literature and DECODE were not searched for these telegrams.
+
+Credit: tox5tox5, with Claude (Anthropic) (issues #5688 and #5730): the copies, the readings and the translations. Images: AHSEDENA, Memórica México (linked, not copied).
+
 ## Remaining gaps
 
 - `AHSEDENA XI/481.4/11282` (PDF pp. 2, 3) - blocker: needs-physical-access; the file gives HTTP 404 on Memórica México (28 December 2026).
@@ -62,6 +96,8 @@ A word with a corrected letter is a hole, also when the sentence makes it certai
 - T7, five words with a wrong letter - blocker: workable; Ramírez's telegram of the same day has the same words. They stay holes, because it is another message in another cipher.
 - 20 words with a wrong, missing or extra letter in T1 to T6 and T8, other than *La[g]os* and `ousio` - blocker: workable; the sentence makes them certain, and the office copy sent from San Luis Potosí could confirm them.
 - T6, *La[g]os* - blocker: workable; it rests on one changed sign. Clear telegrams of February 1876 on the same band could name the place.
+- 11359 p. 32: 3 of 7 cipher words: not sure or not read. Blocker: illegible; garbled on the only copy known; no clear text of the time was found.
+- 11359 p. 31: 4 of 20 cipher words: not sure or not read. Blocker: illegible; garbled on the only copy known; no clear text of the time was found.
 
 ## Escalation
 - [x] siblings: condey1876 and tolentino1875b have the same key; ramirez1876 has the text of T7.
