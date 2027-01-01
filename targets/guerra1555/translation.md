@@ -1,15 +1,15 @@
 # The Council of War's account of the money that came from New Spain in 1555: translation
 
-**Bold** = in cipher in the manuscript. Plain = in clear. `[...]` = one sign without a value; `[?word]` = probable. U = thousand.
+**Bold** = in cipher in the manuscript. Plain = in clear. `[?word]` = probable. U = thousand.
 In the heading, "of it" is "dellos" (of them) in the manuscript, which has nothing to refer to. The heading has no "lo que" before "se ha proveydo": the loose sentence is the writer's.
 
 ## Text
 
-**Of what came for [?His Majesty] in the four ships that arrived from New Spain in the month of June of this year of fifteen hundred and fifty-five, and of what has been taken of it from passengers, private persons and merchants, there has been and is to be provided, by agreement of the Council of War, the following:**
+**Of what came for Your Majesty in the four ships that arrived from New Spain in the month of June of this year of fifteen hundred and fifty-five, and of what has been taken of it from passengers, private persons and merchants, there has been and is to be provided, by agreement of the Council of War, the following:**
 
 [Margin: biscuit for the galleys of Italy, 8 thousand quintals. 14 thousand ducats.] **For the eight thousand quintals of ship's biscuit that had to be made for the galleys of Italy that are to come to these kingdoms, fourteen thousand ducats.**
 
-[Margin: victuals of the thousand men who were added. 3 thousand ducats.] **For the victuals of the thousand men whom [?His Majesty] ordered to be added for Italy, three thousand ducats.**
+[Margin: victuals of the thousand men who were added. 3 thousand ducats.] **For the victuals of the thousand men whom Your Majesty ordered to be added for Italy, three thousand ducats.**
 
 [Margin: bread for Oran and Bugía. 13 thousand ducats.] **For the bread that is usually sent for the supply of Oran and Bugía (Béjaïa), thirteen thousand ducats, although more than eighteen thousand are needed.**
 
@@ -47,7 +47,7 @@ In the heading, "of it" is "dellos" (of them) in the manuscript, which has nothi
 
 [Margin: 12 thousand.] **The first pay of the said six thousand men is provided for, and for the second twelve thousand ducats will be needed, besides what is held in suspense for it at Seville; and it is believed that they cannot be embarked with two pays and that more will be needed.**
 
-[Margin: 4 thousand.] **For the zabras (small fast ships) that Juan Martínez de Recalde is to send on the voyages to Flanders and England, and to pay the freight of thirty-six horses that are to be sent to the most serene King and Prince our lord, four thousand ducats, and it is believed that it will not be enough [...].**
+[Margin: 4 thousand.] **For the zabras (small fast ships) that Juan Martínez de Recalde is to send on the voyages to Flanders and England, and to pay the freight of thirty-six horses that are to be sent to the most serene King and Prince our lord, four thousand ducats, and it is believed that it will not be enough.**
 
 [Margin: works. 6 thousand.] **For the works at Toledo and Madrid of this year, six thousand ducats.**
 

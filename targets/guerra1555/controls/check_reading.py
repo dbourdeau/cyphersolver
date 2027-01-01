@@ -12,12 +12,12 @@ def norm(s):
 
 text = (H / 'reading.md').read_text(encoding='utf-8').split('## Text', 1)[1]
 text = re.sub(r'\[Margin:[^\]]*\]|\[Foot[^\]]*\]|\[On the back[^\]]*\]', ' ', text)
-bold = ' '.join(re.findall(r'\*\*(.+?)\*\*', text, re.S)).replace('[...]', 'HOLE').replace('[?', ' ').replace(']', ' ')
-a = ['' if w.strip('.,:;') == 'HOLE' else norm(w) for w in re.findall(r'[^\s]+', bold)]
+bold = ' '.join(re.findall(r'\*\*(.+?)\*\*', text, re.S)).replace('[?', ' ').replace(']', ' ')
+a = [norm(w) for w in re.findall(r'[^\s]+', bold)]
 b = []
 for l in (H / 'words.tsv').read_text(encoding='utf-8').splitlines()[1:]:
     w = l.split('\t')
-    b += [(w[0], '' if x == '[?]' else norm(x)) for x in w[1].split()]
+    b += [(w[0], norm(x)) for x in w[1].split()]
 for i, (x, (at, y)) in enumerate(zip(a, b)):
     if x != y:
         raise SystemExit(f'difference at word {i}, line {at}: reading {x!r}, words.tsv {y!r}')

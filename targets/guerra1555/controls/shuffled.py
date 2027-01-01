@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """The key against 1000 shuffled keys. Standard library, seeded.   python shuffled.py SPANISH_TEXT ... > SHUFFLED.txt   (from the controls folder)
 The values of the bases are permuted among the bases, those of the five marks among the marks, those of the bare signs among the bare signs.
-The word signs (G, D, X) and h: are left out and break the text. Score = mean over all 4-letter sequences of
+The word signs (G, D, X) and the cancelled h: are left out and break the text. Score = mean over all 4-letter sequences of
 log10((count + 0.01) / (N + 0.01 * 26**4)), the counts from the Spanish texts given (none of them is this account). u = v, i = j = y."""
 import collections, math, random, re, sys, unicodedata
 from pathlib import Path
@@ -27,7 +27,7 @@ for l in (H.parent / 'transcription.txt').read_text(encoding='utf-8').splitlines
 def decode(bare, base, mark):
     out = []
     for t in toks:
-        out.append(' ' if t in K['word'] or t in K['open'] else bare[t] if t in bare else base[t[:-1]] + mark[t[-1]])
+        out.append(' ' if t in K['word'] or t in K['null'] else bare[t] if t in bare else base[t[:-1]] + mark[t[-1]])
     return [norm(p) for p in ''.join(out).split()]
 
 

@@ -1,16 +1,16 @@
 # The Council of War's account of the money that came from New Spain in 1555: reading
 
 AGS, GYM,LEG,19, f. 118 ([PARES 4735509](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/4735509), images 366-369). Three pages and an endorsement on the back; no day, no signature.
-**Bold** = in cipher. Plain = in clear in the manuscript (notes in the margin, figures, one addition above the line). `[...]` = one sign without a value; `[?word]` = probable.
-Spelling of the signs kept, except that a vowel they give once is written twice in "proveer", "cree", "créese" and "de España" (signs: prover, cre, crese, despaña). One sign stands for i, y and the word "y": the choice is ours, and so are accents, capitals, punctuation and the division into items. U = thousand; ds = ducados; qs = quintales.
+**Bold** = in cipher. Plain = in clear in the manuscript (notes in the margin, figures, one addition above the line). `[?word]` = probable.
+Spelling of the signs kept, except that a vowel they give once is written twice in "proveer", "cree", "créese" and "de España" (signs: prover, cre, crese, despaña). One sign stands for i, y and the word "y": the choice is ours, and so are accents, capitals, punctuation and the division into items. The word sign for the king is V. M. in the other letters in this cipher. One cancelled sign after "bastará" is left out. U = thousand; ds = ducados; qs = quintales.
 
 ## Text
 
-**De lo que vino para [?Su Magestad] en las quatro naos que llegaron de la Nueva España en el mes de junio deste año de quinientos y cinquenta y cinco, y de lo que dellos se ha tomado a pasageros y particulares y mercaderes, se ha proveydo y ha de proveer con acuerdo del Consejo de la Guerra, es lo siguiente:**
+**De lo que vino para Vuestra Magestad en las quatro naos que llegaron de la Nueva España en el mes de junio deste año de quinientos y cinquenta y cinco, y de lo que dellos se ha tomado a pasageros y particulares y mercaderes, se ha proveydo y ha de proveer con acuerdo del Consejo de la Guerra, es lo siguiente:**
 
 [Margin: vizcocho para las galeras de Italia, viijº U qs. 14 U ds.] **Para los ocho mil quintales de vizcocho que se huvieron de hazer para las galeras de Italia que han de venir a estos reynos, catorze mil ducados.**
 
-[Margin: vituallas de los U honbres que se acrescentaron. 3 U ds.] **Para las vituallas de los mil honbres que [?Su Magestad] mandó acrecentar para Italia, tres mil ducados.**
+[Margin: vituallas de los U honbres que se acrescentaron. 3 U ds.] **Para las vituallas de los mil honbres que Vuestra Magestad mandó acrecentar para Italia, tres mil ducados.**
 
 [Margin: pan para Orán y Bugía. 13 U ds.] **Para el pan que se suele embiar para la provisión de Orán y Bugía, treze mil ducados, aunque son menester más de diez y ocho mil.**
 
@@ -48,7 +48,7 @@ Spelling of the signs kept, except that a vowel they give once is written twice 
 
 [Margin: 12 U.] **La primera paga de los dichos seys mil honbres está proveýda, y para la segunda serán menester doze mil ducados, demás de lo que está suspendido para ella en Sevilla; y créese que no se podrán embarcar con dos pagas y que será menester más.**
 
-[Margin: 4 U.] **Para las zabras que Juan Martínez de Recalde ha de embiar con los viajes a Flandes e Inglaterra, y para pagar el flete de treynta y seys cavallos que se han de embiar al serenísimo Rey y Príncipe nuestro señor, quatro mil ducados, y se cree que no bastará [...].**
+[Margin: 4 U.] **Para las zabras que Juan Martínez de Recalde ha de embiar con los viajes a Flandes e Inglaterra, y para pagar el flete de treynta y seys cavallos que se han de embiar al serenísimo Rey y Príncipe nuestro señor, quatro mil ducados, y se cree que no bastará.**
 
 [Margin: obras. 6 U.] **Para las obras de Toledo y de Madrid deste año, seys mil ducados.**
 
