@@ -113,10 +113,11 @@
    "Python scoring script"
   ],
   "models": [
-   "Claude Opus 5.6 (claude-opus-5-6), agent run by Brice Dudout"
+   "Claude Opus 5.6 (claude-opus-5-6), agent run by Brice Dudout",
+   "Gemini (Google Antigravity)"
   ],
   "first_date": "2026-12-22",
-  "last_date": "2026-12-22"
+  "last_date": "2027-01-01"
  },
  "solution": [
   {
@@ -144,6 +145,12 @@
    "date": "2026-12-22",
    "kind": "verification",
    "what": "Second transcription from the scans alone by the same model: 111 of 111 groups agree.",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "verification",
+   "what": "Independent blind transcription from the primary AHSEDENA PDF scans (pp. 95-96) by Jakub Frąckiewicz (kubafracek) with Gemini (Google Antigravity), prior to inspecting repository files: 111 of 111 groups agree with transcription.txt (51/51 on p. 95, 60/60 on p. 96; 43 distinct). Confirmed key.tsv matches verification/key_frozen.tsv, the four-band table, and raw decryptions verbatim, and verified all 12 data/verification digests in SHA256SUMS. No human sign check claimed.",
    "result": "worked"
   }
  ],
