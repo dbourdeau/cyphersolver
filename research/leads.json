@@ -94912,6 +94912,67 @@
    "ark": "",
    "access": "archive",
    "scored": "sweep"
+  },
+  {
+   "id": 13194,
+   "counted": true,
+   "title": "Cipher letter written on a linen cloth, Simancas MPD,44,58 (from Estado, legajo 2851)",
+   "year": 1588,
+   "date": "between 1588 and 1621 (archive)",
+   "correspondents": "unknown",
+   "place": "unknown",
+   "language": "unknown",
+   "region": "Spain",
+   "period": "1560-1610",
+   "shelfmark": "Archivo General de Simancas, MPD,44,58",
+   "folio_note": "One cloth, 24.5 x 54.5 cm, 18 lines; from Estado, legajo 2851",
+   "cls": "B",
+   "status": "No decipherment known. A provisional transcription exists; a second copy of six lines agrees with it at 60% of the signs.",
+   "links": [
+    {
+     "label": "CCBAE record",
+     "href": "https://www.mcu.es/ccbae/es/consulta/registro.do?id=183164"
+    },
+    {
+     "label": "CCBAE image",
+     "href": "https://www.mcu.es/ccbae/es/catalogo_imagenes/grupo.do?path=5474"
+    },
+    {
+     "label": "Copies and tests (coforfe)",
+     "href": "https://github.com/coforfe/carta-tela-simancas"
+    }
+   ],
+   "source": "coforfe, issue #5980, 1 January 2027",
+   "decode_ids": [],
+   "vetting": {
+    "date": "2027-01-01",
+    "by": "coforfe with Claude (image, searches); maintainers' review (our files, web)",
+    "seen": {
+     "kind": "scan",
+     "where": "CCBAE image group 5474, one image of 1606 x 1010 px, seen by the contributor; the review got HTTP 429 from the site and did not see it",
+     "extent": "18 lines, about 1,300 signs, on one cloth",
+     "cipher": "Invented signs in groups with gaps (cross, tall f, square, loop, phi and others). The contributor reports no decipherment on the cloth"
+    },
+    "prior_art": {
+     "decode": "Not done yet: public search for Simancas, MPD 44 58, cloth",
+     "tomokiyo": "Not done yet: cryptiana, Spanish cipher pages",
+     "lasry": "Not done yet: GL.htm and papers",
+     "edition": "Shown as document 8.4 of the exhibition Servicios secretos y escritura cifrada en la Monarquia Hispanica; its list names no decipherment (contributor)",
+     "literature": "Two web searches on 1 January 2027 found nothing on this piece. Not done yet: HistoCrypt, Cryptologia, Galende Diaz"
+    },
+    "key_check": "Not done yet: the sign keys held here and the keys of Estado 2851; the contributor tried simple substitution in Spanish, Latin, Italian and Catalan without result",
+    "duplicates": "known.py for MPD,44,58, MPD 44, tela de lino, Estado legajo 2851 and EST,LEG,2851: no hit in targets, catalogue, leads or research (1 January 2027)",
+    "verdict": "open"
+   },
+   "importance": 3,
+   "solvability": 1,
+   "difficulty": 5,
+   "seen": "image",
+   "needs_archive_scan": "no",
+   "access": "online",
+   "why": "A cipher letter on cloth is a rare object; it was shown in the exhibition on secret services and cipher writing in the Spanish Monarchy.",
+   "score_note": "Two copies of six lines agree at only 60% of the signs, so a better image comes first.",
+   "verify": "The searches marked as not done in the vetting block, the key check, and a sharper image."
   }
  ]
 }

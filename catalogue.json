@@ -537960,7 +537960,7 @@
    "date": "29 September 1595",
    "correspondents": "Frédéric Perrenot, lord of Champagney -> Juan Fernández de Velasco, Constable of Castile, duke of Frías",
    "place": "Dole",
-   "language": "French or Spanish (not stated)",
+   "language": "Spanish",
    "region": "France",
    "period": "1589-1598",
    "shelfmark": "Madrid, Biblioteca Nacional de España, Mss/776",
@@ -537969,7 +537969,7 @@
    "importance": 3,
    "solvability": 4,
    "difficulty": 3,
-   "status": "Known only from the printed description, which says: \"58. Carta de F[ederico] Granuelle Ferrenot al Condestable de Castilla, Duque de Frías, parte en cifra, dándole cuenta de que el Conde Varras ha pedido municiones al Señor de Vileneufue. Dola 29 de septiembre 1595 (fol. 138).\". No decipherment is mentioned there. The original was not seen.",
+   "status": "Read in part by Carlos Ortega (issue #5978), targets/champagney1595: 30 of 46 cipher words in three passages, ff. 138r-v. Spanish. Three numbers for names are open, and some words are in the binding. Online: https://bnedigital.bne.es/bd/es/viewer?id=61ef99d1-96a4-44ae-a052-c15e59080d10&page=145",
    "why": "Granvelle's brother reports on the defence of Franche-Comté during Henri IV's invasion of 1595.",
    "score_note": "Scored from the printed description; the length of the cipher is not known unless stated.",
    "verify": "Order fol. 138, and with it fol. 43: cipher letters of Champlitte and the parlement of Dole to the Constable, 3-4 August 1595, which carry a French transcription.",
@@ -538016,7 +538016,8 @@
     ]
    },
    "hunt_lane": "inventories",
-   "repository": "bne"
+   "repository": "bne",
+   "outcome": "solved in part: key recovered from ciphertext-only, 30 of 46 words (targets/champagney1595, 1 Jan 2027)"
   },
   {
    "id": 11982,
@@ -575214,23 +575215,23 @@
    "id": 12917,
    "counted": true,
    "year": 1691,
-   "date": "14 January 1691 (received 17 January)",
-   "title": "Prince of Waldeck to the States General, Maastricht, 14 January 1691: half a page in cipher",
-   "correspondents": "Prince of Waldeck and the States General",
+   "date": "18 January 1691",
+   "title": "States General to Schonenberg in Madrid, 18 January 1691: secret passage in the Battier code",
+   "correspondents": "States General and Schonenberg (in Madrid)",
    "place": "The Hague",
-   "language": "Dutch or French (not settled)",
+   "language": "Dutch",
    "region": "Low Countries",
    "period": "1651-1700",
    "shelfmark": "Nationaal Archief, States General, NL-HaNA 1.01.02 inv. 4048, scan 131",
    "folio_note": "Half a page, about 17 lines. Scans 124-138 opened by the finder; only 131 carries cipher.",
    "cls": "B",
-   "status": "Not attempted. Clear copies of Waldeck letters of 3, 5, 12, 16 and 19 January 1691 are in inv. 11689, scans 4-13; none has been matched to this page.",
-   "why": "A clear text may exist, which would give the key.",
+   "status": "Read: 88 of 94 cipher words, with the code book made for Battier, NA 1.10.29 inv. 1209 (targets/battier1686/schonenberg1691, PR #5976, KubaFracek). The clear draft of the same passage is in the same volume, scans 137-138. First listed as a letter of the Prince of Waldeck of 14 January 1691; that letter is only the minute on the page before.",
+   "why": "The key survives and a clear draft stands in the same volume.",
    "importance": 2,
    "solvability": 3,
    "difficulty": 3,
    "score_note": "Scored by the finder from the views opened; no key tested.",
-   "verify": "Match the page to the clear copies in inv. 11689 first. waldeck1655 is another cipher.",
+   "verify": "The 28 new word values were not checked on the scans of the code book; the letter as sent to Madrid was not looked for. waldeck1655 is another cipher.",
    "links": [
     {
      "label": "Scan 131",
@@ -575265,7 +575266,8 @@
     "duplicates": "known.py on \"Waldeck\" and \"inv. 4048\": the only Waldeck cipher in the catalogue is of 1744, another prince and code",
     "verdict": "open"
    },
-   "repository": "nanl"
+   "repository": "nanl",
+   "outcome": "Read, 1 January 2027: 88 of 94 cipher words (targets/battier1686/schonenberg1691, PR #5976, KubaFracek), after matching with the code book made for Battier, NA 1.10.29 inv. 1209. The clear draft is in the same volume, scans 137-138."
   },
   {
    "id": 12974,
