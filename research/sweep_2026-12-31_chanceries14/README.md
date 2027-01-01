@@ -17,7 +17,7 @@ Work by Claude Code. It continues the vocabulary sweep of the same period, which
 
 | Date | What | Where | State |
 |---|---|---|---|
-| 17 June [1397] | Three cipher alphabets of the Duke of Milan's captains. Sercambi copies a letter from Pisa in each, with the alphabet and, for the first, the plain text ("Copiam propriam cuiusdam particule cuiusdam lictere que dirigebatur de Florentia Ianuam ...") | Giovanni Sercambi, *Le croniche*, ed. Bongi, I (1892), ch. 461, pp. 408-410; archive.org `lechronichedigi01sercgoog` | Key and solution printed. Only the OCR was read: the signs are garbled there and the page image was blocked. Vowels have three signs, then two, then one. Known to amateur writers on the Voynich manuscript; named in `research/oldest/scan_2026-09-23/france_england_mss.md` |
+| 17 June [1397] | Three cipher alphabets of the Duke of Milan's captains. Sercambi copies a letter from Pisa in each, with the alphabet and, for the first, the plain text ("Copiam propriam cuiusdam particule cuiusdam lictere que dirigebatur de Florentia Ianuam ...") | Giovanni Sercambi, *Le croniche*, ed. Bongi, I (1892), ch. 461, pp. 408-410; archive.org `lechronichedigi01sercgoog` | Key and solution printed. The pages were seen on 31 Dec 2026. Vowels have three signs, then two, then one. The second letter was read through here with its alphabet and has the same text as the first; of the third only the first word was checked ("copiam"). Known to amateur writers on the Voynich manuscript; named in `research/oldest/scan_2026-09-23/france_england_mss.md` |
 | placed at 1355 by Voigt | Sign list of the Teutonic Order: "a point with a stroke upwards" for Courland and Livonia, another for the Russians and other heathen | J. Voigt, *Geschichte Preussens* V, p. 111 note 3, from the manuscript book "Rigische Handlung", p. 113 | Two signs quoted, "z. B.", so the book has more. Voigt calls it a "Chifferschrift" for letters about war. The book was compiled later than 1355 and its date was not checked |
 | 1426-28 | Key of Palla Strozzi's embassy to Savoy, for Florence | Florence, Carte Strozziane CXXI, f. 97 ff.; *Giornale storico degli archivi toscani* VII (1863), Savoy documents no. 91 or 92 | Not printed: "segue la chiave per le lettere scritte in cifra" |
 | March 1431 | Cipher of Palla Strozzi with the Ten of War | Carte Strozziane CXXV, f. 49; same article, 19 March 1431 | Not printed |
@@ -77,6 +77,6 @@ Strozziane CXXV f. 31 and Signori, Responsive originali VIII f. 130, 23 April 14
 
 - From here: nothing. The 19 volumes without text in the second round are mostly further copies or off the subject. Two are not:
   *Boletín de la Real Academia de la Historia* 29 and a third copy of the *Scriptores rerum Prussicarum*.
-- From a machine with an open network: Bock 1934, D'Arienzo 2005, Serrano Larráyoz 1998, and the page image of Sercambi I,
-  pp. 408-410, to copy the three alphabets and check the second and third letters against the first.
+- From a machine with an open network: Bock 1934, D'Arienzo 2005, Serrano Larráyoz 1998. (Sercambi I, pp. 409-410, has now been seen. Several signs for one vowel in June 1397 is four
+  years before the Mantua key of 1401 that Kahn describes; whether someone has already pointed this out was not checked.)
 - By request: `archive_requests.md`.

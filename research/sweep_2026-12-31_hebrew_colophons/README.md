@@ -20,9 +20,9 @@ also covers Firkovich books: four rows in `sweep_2026-12-31_geniza_text`.
 | Hébreu 1103 | 1-237, the whole book; the last four, after the binding, would not load | geomancy in Judaeo-Arabic. The dots are the sixteen geomantic figures, not a cipher |
 | Hébreu 1421 | 1-173, the whole book; the last four, after blank leaves, would not load | amulets and recipes in Judaeo-Arabic. Ring-letter signs given as charms to copy (among them views 17, 25-29, 48-51, 77, 96, 100, 113), shrinking words, and squares of number-like signs (views 74, 78, 102, 120). No running text in signs. Not tried |
 | Hébreu 1443 | 1-72, all | a pocket book in cursive: recipes, notes and accounts, all in ordinary letters |
-| Hébreu 1479 | 1-47, all but 30-33 | only its pieces 6 and 7 are online here: rules for a school in Italy, and a printed menorah amulet with the 42-letter name. No signs |
+| Hébreu 1479 | 1-47 (30-33 are photographs of the spine and edges) | only its pieces 6 and 7 are online here: rules for a school in Italy, and a printed menorah amulet with the 42-letter name. No signs |
 
-2,365 images. A name in atbash would look like ordinary Hebrew at this size: the pages were screened for signs and for odd passages, not read.
+2,369 images. A name in atbash would look like ordinary Hebrew at this size: the pages were screened for signs and for odd passages, not read.
 
 **Key table, Hébreu 1456 f. 136r (view 280):** neighbour pairs (א-ב, ג-ד), atbash, albam, az-bu (א-ז, ב-ו), atbah, ayak-bakhar, ahas-beta, ar-bak (א-ר, ב-ק). The writer uses them to derive the 42-letter
 name from the first verses of Genesis and cites Rav Hai Gaon. Three of the eight were not in our scan; they were added to `sweep_2026-12-31_geniza_text/scripts/fastscan.cpp` and run on both text sets.
@@ -58,6 +58,6 @@ Geniza (catalogue 3757 and its family). The full list, with links, is in
 
 ## What is left
 
-1. Four views that would not load after repeated tries: Hébreu 1479 views 30-33.
+1. (Closed: Hébreu 1479 views 30-33. They failed because they were asked for wider than they are. They show the spine and the edges of the book.)
 2. (Closed: Hébreu 1103, 1421, 1443 and 1479 were paged, see the table.)
 3. Colophons of dated books: SfarData or the National Library of Israel's catalogue, by a person.

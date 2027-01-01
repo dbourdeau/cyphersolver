@@ -74,8 +74,8 @@ Two colophons turn a line round syllable by syllable. This is the simplest hidin
 
 - **Check on the second:** the verse right after it, in plain Sanskrit, names the author as Nārāyaṇa, son of Hari, called Lalla, a Chitpavan (चित्तपावनज्ञातिस्थो लल्लाख्यहरिसूनुना नारायणेन). Both names come out of the turned line.
   The words after it, श्रीनमः गुरवे नयस्म्य, are not explained: the last one gives no word either way round. Read from the print, not from the manuscript. One web search found no earlier notice of the line.
-- **Search for more:** the page images of 40 of the 43 scans were read again in Sanskrit (17,430 pages) and searched for common colophon words turned round (`scripts/reversed.py`, then with looser spelling, `--loose`). Only these two came up. The machine misread
-  the first of them (तखिदि), so it was found only with the loose spelling: other cases can have been missed. Volumes I (1916), XVII 2 and XVII 3 could not be downloaded for this and were searched in their English text only.
+- **Search for more:** the page images of all 43 scans were read again in Sanskrit (18,889 pages) and searched for common colophon words turned round (`scripts/reversed.py`, then with looser spelling, `--loose`). Only these two came up. The machine misread
+  the first of them (तखिदि), so it was found only with the loose spelling: other cases can have been missed.
 
 ## Second pass over catalogues
 
@@ -86,6 +86,5 @@ or a story hero. The first series vols. 1-10 are covered but for vol. 6 (read in
 ## Left
 
 - Lines written backwards are easy to search for: the same search on other Sanskrit catalogues that print colophons (Tanjore, Madras, India Office, Nepal) would very likely give more. Trivial to read, so of interest for the custom, not as ciphers.
-- The Sanskrit of Poona volumes I (1916), XVII 2 and XVII 3, for the same search.
 - Not found on archive.org under the words tried: Punyavijaya's *Bhāratīya Jain Śramaṇa Saṃskṛti ane Lekhanakaḷā*, Kapadia, his new Jaisalmer catalogue.
 - Closed or not allowed: cudl.lib.cam.ac.uk (403; its image server still answered), iiif.archive.org (403), jainqq.org, jainpedia.org (Balbir's British Library catalogue), library.oapen.org, jainworld.jainworld.com; degruyterbrill.com answered 405.

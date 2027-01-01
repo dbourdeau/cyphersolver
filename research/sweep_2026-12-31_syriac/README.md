@@ -4,7 +4,7 @@ By Claude Code. One row, from a printed catalogue. No Syriac cipher was read. Ne
 
 ## Row
 
-- **Vatican, Borg. sir. 63**: A. Scher, *Notice sur les manuscrits syriaques du Musée Borgia* (1909), no. 63: "La date est indiquée d'une manière énigmatique", with the Syriac and no solution. The OCR garbles the Syriac, and the page image could not be fetched. Not on digi.vatlib.it under that number (404). Date of the book unknown, so it may be later than 1400.
+- **Vatican, Borg. sir. 63**: A. Scher, *Notice sur les manuscrits syriaques du Musée Borgia* (1909), no. 63: "La date est indiquée d'une manière énigmatique", with the Syriac and no solution. The page (p. 265) was seen later on 31 Dec 2026: see the end of this file. Not on digi.vatlib.it under that number (404). Date of the book unknown, so it may be later than 1400.
 
 ## The two British Library leaves
 
@@ -64,9 +64,21 @@ The Kirkuk catalogue (Arabic) was downloaded and not searched. `NouveauxManuscri
 - Second pass over the dated books in Hatch: the last pages of Vat. sir. 16, 18, 37, 108, 123, 135, 136, 145 and 161 seen on contact sheets: ordinary Syriac, no cipher signs (f. 201r of Vat. sir. 37 is a list with letter numerals).
   Vat. sir. 163 and Borg. sir. 13: the last images are blank leaves, so their text was not seen. No manifest: Vat. sir. 20, 28, 103, 168. Borg. sir. 118 (images 269-273) and 148 (188-192): ordinary Syriac script, with Arabic owner notes on the last image of 148; no cipher.
 - No manifest on digi.vatlib.it (404): Vat. sir. 33, 78, 80, 94, 126; Borg. sir. 1, 63.
-- Also from here: the key page in Vat. sir. 96, and Scher's page for Borg. sir. 63 when the image host opens.
-- Not reachable: vhmml.org, gallica.bnf.fr, iiif.archive.org (closed after 403); British Library leaves (no online images found).
+- Vat. sir. 96, where Assemani found the key: no manifest either (404). Scher's page for Borg. sir. 63 has been seen (below).
+- Not reachable: vhmml.org, gallica.bnf.fr, British Library leaves (no online images found).
 
 ## Bodleian
 
 The image server answers. Its Syriac collection holds seven items: MS. Syr. e. 7 (10th or 11th c.), Pococke 404 (1640-41), Syriac c. 9 (1726), c. 13 (1904), two papyri of about 300, and St John's College 70 (16th c.). The last six pages of Syr. e. 7 were seen: no cipher; f. 190v is too worn to judge. The later books and the papyri were not opened.
+
+## Borg. sir. 63: the riddle as printed
+
+Scher p. 265, page image (archive.org, leaf 9). The type is clear except for a few small signs:
+
+> ܐܬܟܬܒ ܕܝܢ ܒܫܢܬ ܐ̄ ܘ̄ ܚ̄ ܕ̄ ܡ̄ ܝܘ̈ܢܝܐ ܥܠ ܐܝܕ̈ܝ ...
+
+"It was written in the year A W Ḥ D M of the Greeks, by the hands of ...". Two short words follow, each with a single letter after it (ܫ and ܥ) that has a small sign above.
+
+- **A proposal for the date.** The five letters have the values 1, 6, 8, 4 and 40. Read as figures side by side, the first four give 1684 of the Greeks, which is AD 1372/73. The fifth letter is not explained, and as a plain
+  sum the letters give 59, which is no date. So this is a guess that fits four letters out of five, not a solution.
+- The names are not read. No later catalogue was found that dates the book. The last leaf has to be seen.

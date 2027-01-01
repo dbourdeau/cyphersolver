@@ -10,13 +10,28 @@ Aim: Georgian writing hidden by cipher that nobody has read, best before 1400. W
   later in the volume adds one sign. Read from scan text; the signs were not seen.
 - **Danelia and Sarjveladze 1997**, chapter XIV on secret writing, pp. 333-340 (archive.org, `QarTuliPaleografia`). Pages 338-340
   were seen: reversed writing (oldest example Q-657, 1575), mirror writing (over 40 examples) and the bibliography.
-  They call the Jruchi Gospels note of 940 the oldest, read by A. Shanidze. Pages 333-337 were not seen.
+  They call the Jruchi Gospels note of 940 the oldest, read by A. Shanidze. Pages 333-337 have since been seen too: next section.
 - **Skhirtladze and Kldiashvili, Dumbarton Oaks Papers 76**: cryptograms in two manuscripts of the Hromana monastery (11th c.):
   one at f. 221, translated there, and Jerusalem georg. 73, ff. 47r, 58r, 81v, 146v, for which they cite Atanelishvili 1982,
   pp. 39-42 and 181-182. Whether all four of the Jerusalem ones are read was not checked.
 - **Hidden colophons** (J. Gippert 2021): red letters scattered over a page in Iviron georg. 4, 9, 16 and 61. Abstract only.
-- **Anchinuri**: only the title of Kochlamazashvili's article on S-421 was found. No table. A Russian encyclopaedia entry has a
-  similar name, "anjanuri", for a secret script (search result only).
+- **Anchinuri**: only the title of Kochlamazashvili's article on S-421 was found. The table is in the handbook (next section).
+
+## The Georgian systems, from the handbook (pp. 333-337, seen as page images)
+
+Each letter-swap table pairs the letters by their number values. In short:
+
+| System | Rule in the book | Examples it reads |
+|---|---|---|
+| Anchinuri | units swap with thousands, tens with hundreds (a-ch, b-ts, ... i-r, k-s, l-t', n-p') | A-144, f. 97r (10th c.): "amen". A-134, f. 22r (1066): "Christ, have mercy on Teodore, amen ...". Jerusalem 73, f. 84r (11th-12th c.): "Christ, glorify Teodore Kotateli" |
+| Anjanuri | the alphabet folded, 14 pairs (a-j, i-q, l-k', n-u) | rare; S-31 (19th c.). S-174 (17th c.) has the alphabet by Parsadan Gorgijanidze |
+| Anreuli | units swap with hundreds, tens with thousands (a-r, b-s, i-ch, l-dz) | six known in all; H-1671 (1752), H-2295 (19th c.) |
+| Anhoeuri | the alphabet folded with the last letters kept | only the table, in Paris georg. 1; no text in it is known |
+| Numbers | letters given by their values, in words or figures | S-425 (978-988): Mikael Modrekili names himself "forty, ten, six hundred, one, five, thirty", read by P. Karbelashvili. Dotted figures: key in S-4814 (14th c.), texts of the 18th-19th c. |
+
+The authors say the oldest Georgian examples are of the 10th century, and that one book of 1864 (Q-243) is in cipher from end to end.
+Every example they print is read. With these tables a new cryptogram in one of the systems can be read at once.
+Which of the ones collected by Atanelishvili are unread is still not known.
 
 ## Searched
 
@@ -49,5 +64,5 @@ Aim: Georgian writing hidden by cipher that nobody has read, best before 1400. W
 
 1. A person can open the Library of Congress Sinai films: gr. 284, frame 0134 (two cursive lines under f. 131r), and the last
    pages of georg. 15, 20 and 60 (they look like plain dated colophons). See `sweep_2026-12-27_sinai_microfilm`.
-2. A library copy of Atanelishvili 1982 would settle which cryptograms are still unread, and would have the anchinuri table.
-3. From here: pp. 333-337 of the 1997 handbook if the image server opens again; the other 557 images of Vat. iber. 1 (low value).
+2. A library copy of Atanelishvili 1982 would settle which cryptograms are still unread. Web and archive.org searches found no copy.
+3. From here: nothing. The handbook's pages and all 626 images of Vat. iber. 1 have been seen.

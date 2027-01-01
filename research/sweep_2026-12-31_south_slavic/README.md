@@ -10,6 +10,9 @@ By Claude Code. No manuscript was seen: every text below comes from a printed pa
 - Yatsimirskij 1905, the Romanian libraries (`sbornikotdelenijarusskogojazykaislovesno4`): OCR; pp. 313, 404, 406 seen. Two more SORJaS volumes (`...19`, `...26`): OCR.
 - Hilandarski zbornik 1-9 (item `hilandarski_zbornik_1983_no_05`), Starine 00, 02, 03, 06, 09, 11, 12, 14 (`starinenasvietiNNumjegoog`), Zbornik za istoriju 1902, Spomenik 1907, Leonid's description of Hilandar (`istoricheskoeopisanieserbskojtsarskojlav39`): OCR.
 
+- *Glasnik* of the Serbian Learned Society (Društvo srpske slovesnosti, Srpsko učeno društvo): the text of all 38 files on archive.org. Nine of them (`...8-9`, `54-55`, `56-57`, `72-73`, `Knjiga54`,
+  `56`, `73`, `04`, `26`) have no Cyrillic letters in their OCR and were read again here from the page images (tesseract, Serbian). Vol. XXV pp. 24-26 and 59 and vol. XXIX pp. 168-169 and 187-188 seen as page images. Results in "The *Glasnik*" below.
+
 ## Terms and hits
 
 - "тајном буквицом" in Stojanović's notes: about 35 in I, 13 in II, 2 in III, 18 in IV. He prints the solutions; the doubtful ones are IV 6266, 6303, 6493.
@@ -28,9 +31,31 @@ By Claude Code. No manuscript was seen: every text below comes from a printed pa
 - **Sofia NB 613**, binding, `в к д р р а в к н н а а̄ а̄ а̄ а`: Kostić read "драга". Adding neighbouring numerals gives "иса Драга", so "[п]иса Драга" (Draga wrote), if the printed к is в both times. A proposal.
 - **Zograf 101**, cross of ф, с, п, т: perhaps "поп Стеф(ан)". A proposal.
 
+## The *Glasnik*
+
+- **A name riddle that Novaković could not solve** (XXV, 1869, p. 24; collection of 1654-56 from Hilandar, f. 22v): eight letters, five of them consonants, three syllables, sum 980. The answer is **Φίλιππος**
+  (500+10+30+10+80+80+70+200 = 980). It is not new: Vostokov had it, and Speranskij prints it (1929, p. 120). The riddle is the author's own, copied from the *Dioptra* of Philip Monotropos. The same text without
+  a solution is Stojanović III 4304.
+- **Two words "in a secret alphabet"** (XXIX, 1871, p. 168; Chrysostom, Trinity monastery near Pljevlja, 1579), printed without a reading. The usual key gives "еиса : рилуоб"; it is the scribe **Висарион**, and the
+  copy has wrong letters. Also not new: Stojanović I 743 prints the note with the name and cites this page.
+- **The seal of a monastery with unknown letters** (XXIX, p. 188) is **an ancient magical gem**. A snake biting its tail frames three lines; the last, read in mirror writing, is ΒΑΚΑΞΙΧΥΧ, a well-known magic word
+  (Campbell Bonner Magical Gems Database). S. Kosanović saw the stone in Sarajevo with an owner who would not sell. Two web searches found no other notice of it.
+- **Not printed:** in a Karlovci manuscript of Zonaras' chronicle, at the foot of the second leaf, a word that the author of the article takes for secret writing and could not work out (XIV of the scans, `glasniksrbskogu14drugoog`, pp. 336-337;
+  a hand of the 16th century at the latest). It needs a photograph.
+- Another manuscript in the same article has "an irregular date, or in a secret alphabet: SKST" (XXIX, near p. 163): four letters, too short.
+- The rest are read by their editors: in vol. LVI two notes, "Gennadije domestik" and "Miladin ...", and a cipher of number pairs that the editor calls unknown until then and solved; number pairs giving "а сие писа Николица", a note on a Dioptra (Miladin), a Sarajevo manuscript dated 6979, and a scribe Paisij.
+
+## Two name riddles still open
+
+- **Zograf 24 (1544)**, the row below. Exact wording from Stojanović IV 6262 (page image, p. 50): six letters, three consonants, three syllables, and then "едно въ сꙋгоубꙋ, и двоица дващ. петорицею, троица въ двоици т̑ищь. три къ троици,
+  петорица въ ѡсмориц. и шесторица въ петорици". One name fits part of it: **Михаил**, whose three consonants are 600, 40 and 30, if "т̑ищь" makes 3 x 2 into hundreds. Its vowels (8, 1, 10) do not come out of the other
+  products (2, 20, 6 or 9). A check on 1,374 six-letter word forms with three consonants: 30 fit as well on the consonants, among them Авакум and Микола. So it is a guess, not a reading.
+- **Life of Kassian of Uglich** (St Petersburg, Pogodin 1563, 17th c., Russian; Speranskij p. 121): six letters, three consonants, three syllables, sum 643. Speranskij left it open. Tried here: every capitalised word in the
+  Cyrillic texts at hand. No name fits; Рафаил is one short (642).
+
 ## Rows (candidates.json)
 
-Zograf 94 (1653), Ljubljana Lyceum 8 f. 267v (1599), Vienna slav. 127 f. 219 (1604; Yatsimirskij p. 173 proposes "париндиюл (= priest) гкь (?)", which Speranskij doubts), Sofia NB 548 f. 74v, Zograf 24 (1544, riddle), and Berlin slav. 22 (read here, unconfirmed). None is before 1400.
+Zograf 94 (1653), Ljubljana Lyceum 8 f. 267v (1599), Vienna slav. 127 f. 219 (1604; Yatsimirskij p. 173 proposes "париндиюл (= priest) гкь (?)", which Speranskij doubts), Sofia NB 548 f. 74v, Zograf 24 (1544, riddle), Berlin slav. 22 (read here, unconfirmed), and Pogodin 1563 (riddle). None is before 1400.
 
 ## Unread, too short or too doubtful for a row
 
