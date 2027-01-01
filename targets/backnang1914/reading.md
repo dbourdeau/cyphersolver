@@ -1,6 +1,6 @@
 # Catalogue 5463: reading
 
-Postcard, Backnang, 22 October 1914, to Fräulein Pauline Dieterich at Hausen (post office Fornsbach); Museumsstiftung Post und Telekommunikation, inv. 4.2019.869. `decryption.txt` is `replay.py` applied to `transcription.txt`. Punctuation and capitals are editorial; the card has neither. Brackets mark letters supplied where the card has no legible sign; braces mark signs the writer struck out.
+Postcard, Backnang, 22 October 1914, to Fräulein Pauline Dieterich at Hausen (post office Fornsbach); Museumsstiftung Post und Telekommunikation, inv. 4.2019.869. `decryption.txt` is `replay.py` applied to `transcription.txt`. Punctuation is editorial, and so are most capitals; the card has a few (G and K) and no punctuation. Brackets mark letters supplied where the card has no legible sign; braces mark signs the writer struck out.
 
 ## German
 

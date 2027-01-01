@@ -73,7 +73,7 @@
 <dt>How it was deciphered</dt><dd>Clear words beside the cipher runs let 14 cipher words in rows 1 to 8 be guessed from context (for example the answer, the letter, Klara); rows 9 and 10 were kept out. NOTES records that a later ciphertext-only search recovered &ldquo;substantially the same key&rdquo;; no score or file for that search is in the folder.</dd>
 <dt>What it says</dt><dd>The writer hopes for an answer soon, did not know the recipient was also so stubborn, thought only Klara was, asks whether the last letter offended her and asks her not to be cross about this card.</dd>
 <dt>Still open</dt><dd><em>Anders</em>, <em>ich</em> and <em>sein</em> need marked repairs, and a clear word of the first sentence keeps a question mark. The signature is not read.</dd>
-<dt>Credit</dt><dd>Craig Vander Galien, with OpenAI GPT-6.3 Astra, Claude Opus 5.5 and Codex: transcription, key and reading.</dd>
+<dt>Credit</dt><dd>Craig Vander Galien, with OpenAI GPT-6.3 Astra, Claude Opus 5.5 and Codex: transcription, key and reading. Jakub Fr&aogon;ckiewicz, with Google Gemini: check of the photograph and three clear words.</dd>
 </dl>
 </div>
 
@@ -97,7 +97,7 @@
 <ul>
 <li><strong>The key.</strong> Method: key recovered from adjacent plaintext. Clear Kurrent words beside the cipher runs supplied cribs (14 words were used for training). NOTES records that a later ciphertext-only search recovered &ldquo;substantially the same key&rdquo;; no score or file for that search is in the folder, and the validation annealer started from random keys reached only &minus;2.80 (below the reading&rsquo;s &minus;2.31). The key is partial.</li>
 <li><strong>The reserved words.</strong> The last words were kept out of the fitting, and the frozen key then gave 3 of 5 exact lexicon hits (<em>bitte</em>, <em>wegen</em>, <em>dieser</em>). This was a local test with no public registration of the freeze, so the order rests on the contributor&rsquo;s record. Planted-text controls (three German sentences with the same key) gave 7 of 7, 4 of 5 and 6 of 6 words.</li>
-<li><strong>The replay.</strong> <code translate="no">docs/_replay.py</code> applies the key to the transcription: 17 of 21 cipher words are exactly the key&rsquo;s output (81.0%); three are marked repairs (<em>anders</em>: the key gives <em>aededrs</em>, so one sign is read as n and one stroke is set aside; <em>ich</em>: the key gives <em>ilh</em>; <em>sein</em>: the key gives <em>seie</em>) and one, the signature, is unread. By sign, 98 of 104 (94.2%) are the key&rsquo;s output. The three repairs are counted as holes, so the 81% does not depend on them.</li>
+<li><strong>The replay.</strong> <code translate="no">docs/_replay.py</code> applies the key to the transcription: 17 of 21 cipher words are exactly the key&rsquo;s output (81.0%); three are marked repairs (<em>anders</em>: the key gives <em>aededrs</em>, so one sign is read as n and one sign, probably only a blot, is set aside; <em>ich</em>: the key gives <em>ilh</em>; <em>sein</em>: the key gives <em>seie</em>) and one, the signature, is unread. By sign, 98 of 104 (94.2%) are the key&rsquo;s output. The three repairs are counted as holes, so the 81% does not depend on them.</li>
 <li><strong>The letter-model test</strong> (<code translate="no">docs/_validate.py</code>, German model, 104 letters, 21 signs, 4.95 letters per sign, so a small text): the reading scores &minus;2.31 per letter, against &minus;6.25 on average for random keys (z 6.1) and at best &minus;3.09 for a key fitted to shuffled ciphertext (z 3.5; 6 refits). A search that started from random keys on the real text reached only &minus;2.80, below the reading&rsquo;s score, so the search alone does not reproduce this key; the verdict is pass, but weaker than for the Berlin card.</li>
 <li><strong>Review.</strong> A review of the pull request, made by an AI agent for the maintainers and not by a person, read the decryption as German sentences (reading review: grade B) and noted that the transcription and the reading then differed in the clear word after <em>bin</em>. On 1 January 2027 Jakub Fr&aogon;ckiewicz reported a blind copy made with Google Gemini that gives the same key; the copy itself was not submitted. No person has collated the signs against the card.</li>
 <li><strong>No earlier reading found</strong> on Cyphersolver, GitHub or Zenodo, and the listing calls the cipher not solved (12 December 2026). DECODE was not checked, so priority is not established.</li>
@@ -105,9 +105,10 @@
 
 <h2 id="what-remains-open"><span class="num">04</span> What remains open</h2>
 <ul>
-<li><em>Anders</em>. Blocker: needs the physical card or a better photograph; one sign is blotted and one gives e where the word needs n.</li>
+<li><em>Anders</em>. Blocker: needs the physical card or a better photograph; one sign is blotted and one gives e where the word needs n. The blot is probably part of the sign after it, which would leave six signs and one wrong one (PR #5987); the word counts as not read either way.</li>
 <li><em>ich</em> and <em>sein</em>: the loop in <em>ich</em> gives l and the last check in <em>sein</em> gives e under the key. Blocker: illegible; the photograph and the blind copies do not settle the intended signs.</li>
 <li>The sender&rsquo;s name: the twice-repeated angular sign occurs only in the signature. Blocker: too short.</li>
+<li>The address: Jakub Fr&aogon;ckiewicz reads it as &ldquo;Bad-Hofgastein 59&rdquo;, where this page and the catalogue have Bad Gastein. We have not checked it.</li>
 </ul>
 
 <!-- texts:start -->
@@ -157,6 +158,7 @@ am 8. X. 08</pre></details>
 <ul>
 <li>Willhaben listing 1255220151, <a href="https://cache.willhaben.at/mmo/1/125/522/0151_-1597887780.jpg">photograph</a> of the postcard (P. Ledermann, Wien I, 20059). Linked, not reproduced.</li>
 <li>C. Vander Galien, transcription, key, tests and reading, <a href="https://github.com/dbourdeau/cyphersolver/pull/2026">pull request #2026</a>, with OpenAI GPT-6.3 Astra, Claude Opus 5.5 and Codex.</li>
+<li>J. Fr&aogon;ckiewicz, check of the photograph, <a href="https://github.com/dbourdeau/cyphersolver/pull/5987">pull request #5987</a> (January 2027).</li>
 </ul>
 <p class="muted">Transcription, key, test files, replay, reading and notes: <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/badgasteinpostcard1908">targets/badgasteinpostcard1908/</a> in the repository.</p>
 <!-- cite:start -->

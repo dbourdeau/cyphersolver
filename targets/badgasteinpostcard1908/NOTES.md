@@ -26,7 +26,7 @@ OpenAI GPT-6.3 Astra transcribed and recovered the key. Anthropic Claude Opus 5.
 
 - Row 9 arch - read: ö; checked: image, decode, transcription; two upper dots distinguish it from o in Antwort and bekommen.
 - Row 1 clear words - read: der? and wenns (until 1 Jan 2027 sehr?/[hier?] and wenn); checked: image, decode, transcription; der gives a sentence with erste, sehr and hier do not. Not cipher, so not in the count.
-- Row 2 clear word - read: Hoffendlich, with d; checked: image; the writer's spelling.
+- Row 2 clear word - read: Hoffendlich, with d; checked: image, decode (not cipher); the writer's spelling.
 - Row 10 angular sign - read: unknown; checked: image, decode, transcription; confined to the signature.
 
 ## Remaining gaps

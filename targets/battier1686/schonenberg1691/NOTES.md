@@ -36,11 +36,15 @@ After the draft was read, one typing slip in `key.tsv` was put right (10:815 is 
 
 Share of the decoded letters that fall in runs of three or more shared with the draft, spelling levelled: **0.924** (0.930 once L02 is corrected to 741). 500 shuffled keys (letter values permuted among letters, word values among words) give a mean of 0.176 and a best of 0.275.
 
+The 0.930 is the maintainers' own recount; the test with shuffled keys was not repeated.
+
 `corrections.tsv` lists every place where cipher and draft differ in more than spelling. Two are plain slips of the cipher clerk, one figure off: *goedthertigh* 575 for *genoegh* 375, *werkdagh* 568 for *werden* 578. The groups were looked at again at high zoom and do have the wrong figures.
 
 ## Count (`count.py`)
 
 94 words: 88 read from the cipher, 6 corrected from the draft (they are in brackets in `reading.md`). `fraction_read` 0.936 counts the 88 only.
+
+Key replay (`python docs/_replay.py battier1686/schonenberg1691`, adapter `replay.py`, written by the maintainers): 88 of 94 words are exactly what the key gives, 6 differ and are marked, none differs without a mark.
 
 ## What is new, and what is not
 
@@ -48,13 +52,21 @@ New: who the cipher is for and what it is, its key, the reading, and the match w
 
 Searched on 1 January 2027 for earlier work on this page: the catalogue, and the repository's issues and pull requests for "Waldeck", "12917" and "Schonenberg". Nothing found. Printed editions of the resolutions were not searched, nor was the letter as sent to Madrid.
 
-`docs/_validate.py` (file `validation.tsv`, written by `mkval.py`): **underdetermined**. The reading scores -2.505, better than 200 random keys (best -2.880), but a key fitted to shuffled text scores higher (-2.288). With 172 groups of 109 kinds a fitted key can do that on any text. The model is modern Dutch; the project's period Dutch corpus could not be built here. The evidence for the reading is the surviving code book and the clear draft, not this test.
+`docs/_validate.py` (file `validation.tsv`, written by `mkval.py`): **underdetermined**. The reading scores -2.501, better than 200 random keys (best -2.877), but a key fitted to shuffled text scores higher (-2.278). With 172 groups of 109 kinds a fitted key can do that on any text. The model is modern Dutch; the project's period Dutch corpus could not be built here. The evidence for the reading is the surviving code book and the clear draft, not this test.
 
 `docs/_check_reading.py` calls `reading.md` "marginal": 6 of 9 sentences clean, 9.8% of the words not in its Dutch word list. Every word is in the code book or the draft; the spelling is that of 1691.
 
 ## Who
 
 Found by Brice Dudout (catalogue 12917). Key: Nationaal Archief inv. 1209, first used by Feyseel Nur. Transcription, reading and translation by Claude (Anthropic) through Claude Code, directed by Jakub Frackiewicz (KubaFracek). No human palaeographer has checked the transcription, and no Dutch reader the translation.
+
+## Transcription doubts
+
+- 742? (L02) - read: 741 *aldaar*; checked: image, decode; the last figure is the clerk's L-shaped 1 (corrected in review)
+- 696 1/ (L02), marked ? in the blind file - read: 696 1/ *soo verre*; checked: image, decode; the draft has "soo verre"
+- x (L09) - read: x = a; checked: image; "magazijn-an". The sign may be a small r, which is e in the table and would give *magazijn-en*; open, the word is counted as corrected
+- 0 (L17) - read: the letter o = e; checked: image, decode; "en", as in the draft
+- [27]? (L06), struck out by the clerk - read: not used; checked: image
 
 ## Remaining gaps
 

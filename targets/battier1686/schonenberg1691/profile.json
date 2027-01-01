@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "target": "schonenberg1691",
+ "target": "battier1686/schonenberg1691",
  "title": "The States General to Schonenberg in Madrid, 18 January 1691: enciphered passage on the state of the Spanish Netherlands (catalogue 12917, listed as Waldeck)",
  "documents": [
   {
@@ -129,9 +129,10 @@
    "technique": [
     "statistical test"
    ],
-   "what": "Share of decoded letters in runs of 3 or more shared with the draft: 0.924; 500 shuffled keys mean 0.176, best 0.275.",
+   "what": "Share of decoded letters in runs of 3 or more shared with the draft: 0.924 (0.930 once L02 is corrected to 741, maintainers' recount); 500 shuffled keys mean 0.176, best 0.275 (not repeated by the maintainers).",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 172 tokens, 109 types, nl-modern order 4: reading -2.501 per letter; random keys -3.107 (z 8.3); key annealed onto shuffled ciphertext best -2.278 (mean -2.308, z -10.1); annealer on the real text -2.304. Verdict: underdetermined.", "result": "partial"}
  ],
  "outcome": {
   "class": "read",
@@ -147,12 +148,9 @@
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
   "fraction_read_source": "count.py: 88 of 94 words read from the cipher; 6 corrected from the draft are not counted.",
-  "verification": [
-   "independent clear copy",
-   "matched control",
-   "key confirms"
-  ],
+  "verification": ["independent clear copy", "matched control", "key confirms"],
   "provenance": "contributed",
+  "key_file": "key.tsv",
   "credits": [
    {
     "who": "kubafracek",
@@ -194,35 +192,6 @@
     "blocker": "no-key-material"
    }
   ],
-  "validation": {
-   "date": "2027-01-01",
-   "model": "nl-modern",
-   "file": "validation.tsv",
-   "tokens": 172,
-   "types": 109,
-   "tokens_per_type": 1.58,
-   "score": -2.505,
-   "nulls": {
-    "random keys": {
-     "n": 200,
-     "mean": -3.112,
-     "sd": 0.073,
-     "max": -2.88,
-     "z": 8.3,
-     "p": 0.005
-    },
-    "shuffled refit": {
-     "n": 6,
-     "mean": -2.313,
-     "sd": 0.029,
-     "max": -2.288,
-     "z": -6.5,
-     "p": 1.0
-    }
-   },
-   "power": -2.208,
-   "verdict": "underdetermined",
-   "notes": "Too few tokens per type for a letter model, and the model is modern Dutch (the period corpus could not be built here). The evidence is the clear draft, not this test."
-  }
+  "validation": {"date": "2027-01-01", "model": "nl-modern", "file": "validation.tsv", "tokens": 172, "types": 109, "tokens_per_type": 1.58, "score": -2.501, "nulls": {"random keys": {"n": 200, "mean": -3.107, "sd": 0.073, "max": -2.877, "z": 8.3, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -2.308, "sd": 0.019, "max": -2.278, "z": -10.1, "p": 1.0}}, "power": -2.304, "verdict": "underdetermined", "notes": "claimed per-occurrence score -2.501; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -2.304. Too few tokens per type for a letter model, and the model is modern Dutch. The evidence is the clear draft, not this test."}
  }
 }

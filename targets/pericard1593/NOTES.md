@@ -30,6 +30,8 @@ Tomokiyo's page, with the figure values he prints for no. 69, had been read whil
 
 ## How much this proves
 
+- Key replay (`python docs/_replay.py pericard1593`, adapter `replay.py`, written by the maintainers): of the 22 spelled words every one is what the key gives. The first `reading.md` had "trefve" where the signs give *treuue*; it now has "treuve". The four cover names have no value.
+- The maintainers counted again from the files (108 signs, 27 letter signs) and ran 5,000 shuffled keys with their own code: 1.57 words on average, 9 at best, against 17.
 - `docs/_validate.py` (104 letter signs, 27 types): reading -1.965 per letter; random keys -4.80 on average, best -3.38; keys fitted to shuffled text -2.58 on average, best -2.42. Verdict: pass. The same solver started from a random key on the real text reaches -1.945, slightly above the reading, so the letter model alone does not single out every value.
 - `control.py`: 17 of the 22 spelled words are in the project's French word list; 20,000 shuffled keys give 1.55 on average and 8 at best. The word limits are those of the reading, which favours it. The five others are retirees, renouuer, minitres, emmenent, roiaute.
 - Sixteen of the 27 letter signs occur only once or twice. They are fixed by the word they stand in, not by repetition.
@@ -40,24 +42,36 @@ Paris is in turmoil. The League's weak forces have withdrawn to Flanders; Belin 
 
 ## Transcription doubts
 
-- 9? (l. 3, in 12 9? 12) - read: 9; checked: image; faint and broken, the bowl is visible. "se" follows from it.
-- 9? (l. 7, in 9 19 9? 19 14) - read: 9; checked: image; the bowl is open and it could be a 7. "emmenent" is therefore probable.
-- I (l. 5, 6, 9) - read: 1; checked: image; a short stroke barred at both ends, three times, always a.
+- 9? (l. 3, in 12 9? 12) - read: 9; checked: image, decode; faint and broken, the bowl is visible. "se" follows from it.
+- 9? (l. 7, in 9 19 9? 19 14) - read: 9; checked: image, decode; the bowl is open and it could be a 7. "emmenent" is therefore probable.
+- I (l. 5, 6, 9) - read: 1; checked: image, decode; a short stroke barred at both ends, three times, always a.
 - Ciel (l. 3) - read: n; checked: image, decode; one occurrence. "en Flandres" and "de Flandres" both give sense; poudre = e, needed in "minitres de", decides for "en". Probable.
-- minitres (l. 5-6) - read: 7 19 7, line end, Saturne; checked: image; no sign for s is visible at the line end.
-- tuum (l. 8) - read: tuum; checked: image; written like the clear text, not marked as cipher.
-- avec (l. 4, 7, 8) - read: an abbreviation that looks like "aut"; checked: image; the same sign three times, "avec" fits each.
-- beatiffié (l. 9, clear) - read: uncertain; checked: image; the sense is unclear.
-- Two words are blotted out by the writer (l. 5, 6) and were not read.
+- minitres (l. 5-6) - read: 7 19 7, line end, Saturne; checked: image, decode; no sign for s is visible at the line end.
+- tuum (l. 8) - read: tuum; checked: image, decode; written like the clear text, not marked as cipher.
+- avec (l. 4, 7, 8) - read: an abbreviation that looks like "aut"; checked: image, decode; the same sign three times, "avec" fits each.
+- beatiffié (l. 9, clear) - read: uncertain; checked: image, decode; the sense is unclear.
+- two blotted words (l. 5, 6), struck out by the writer - read: not read; checked: image, decode; the sentence is complete without them
+
+"Image" is the contributor's check; the maintainers applied the key again to every sign (`replay.py`) and did not open the scan.
 
 ## Remaining gaps
 
-- The persons behind Adveniat, Regnum, Tuum and Fiat: other letters in this cipher would be needed. None is known to us.
-- The addressee: not named on the slip.
+- The persons behind Adveniat, Regnum, Tuum and Fiat - blocker: no-key-material; one use each; other letters in this cipher would be needed, and none is known to us
+- The addressee - blocker: no-key-material; not named on the slip
+- "en" and "emmenent", probable - blocker: too-short; the sign Ciel occurs once, and one 9 is open and could be a 7
+
+## Escalation
+
+- [x] siblings: no. 69 of the same volume (Pericard to Mercoeur, 11 July 1593) has another key; the maintainers found no other letter in this key in the project
+- [x] clear-pages: views 278-282 seen; no decipherment there
+- [x] known-keys: the sheet for Pericard and St Laurin (fr. 3995 f. 91v) is another cipher; the keys of the other League letters of 1593 in the project are other ciphers
+- [x] print: two web searches by the contributor and one by the maintainers found nothing; the *Mémoires de Nevers* and the *Mémoires de la Ligue* were not paged through
+- [n/a] key-rebuild: every letter sign has a value; the four names cannot be found from one use each
+- [x] retry: the lines were copied again at higher zoom by the contributor; the maintainers did not compare the copy with the scan
 
 ## Files
 
-`transcription.txt`, `key.tsv`, `decode.py` (writes `decryption.txt` and `validation.tsv`; `--check` compares), `control.py`, `reading.md`, `translation.md`, `passes/`.
+`transcription.txt`, `key.tsv`, `decode.py` (writes `decryption.txt` and `validation.tsv`; `--check` compares), `control.py`, `reading.md`, `translation.md`, `passes/`, and `replay.py` with `replay.tsv` and `replay.json` (maintainers).
 
 ## Credit
 

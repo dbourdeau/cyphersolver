@@ -10,7 +10,7 @@ A picture postcard of Backnang, written in pencil on 22 October 1914 to Fräulei
 
 ## How the key was found
 
-The reading lane (Claude Fable 5.2) read the card as signs before decoding, keeping the Kurrent letters g, ch, t and k apart; earlier automatic attempts had merged them and fitted the clear letters as cipher signs. The group k 4 8 8 2 occurs twice and has the pattern of *komme* with k in clear; w 3 g s b 5 9 g after 6 5 d is *wigsburg* after *Lud-*, which fixes 3, 5, 6 and 9; the vowels then fall in order 1–5. The key was complete after two lines and reads the other seven without change. Method: key recovered from ciphertext-only.
+The reading lane (Claude Fable 5.2) read the card as signs before decoding, keeping the Kurrent letters g, ch, t and k apart; earlier automatic attempts had merged them and fitted the clear letters as cipher signs. The group k 4 8 8 2 occurs twice and has the pattern of *komme* with k in clear; w 3 g s b 5 9 g (so copied then; the fourth sign is a 0, corrected on 1 January 2027) after 6 5 d is *wigsburg* after *Lud-*, which fixes 3, 5, 6 and 9; the vowels then fall in order 1–5. The key was complete after two lines and reads the other seven without change. Method: key recovered from ciphertext-only.
 
 ## Verification
 
@@ -25,7 +25,7 @@ Second reader, 14 Dec 2026 (issue 2341): Brice Dudout, a maintainer, with Claude
 ## Transcription doubts
 
 - 7(?) in line 8 - read: 7 (n of nebst); checked: image, decode; the stroke is faint; nebst is certain from the other signs.
-- f(?) in line 9 - read: f (Adolf); checked: image, decode; the last stroke runs into the edge.
+- f(?) in line 9 - read: f (Adolf); checked: image, decode; the last stroke is crowded; first noted as running into the edge, by PR #5996 it runs into the G of line 8 (not looked up in the review).
 - d at the end of line 8 - read: d (und); checked: image, decode; it stands across the printed wavy line and is whole on the full scan (PR #5996, looked up again on 1 Jan 2027). Until then it stood here as cut off, from a crop that ended at the line.
 - {[..]} after Ku in line 9 - read: not legible; checked: image, decode; written over; the word is Kuß.
 - d at the end of line 1 - read: d (Lud|wigsburg); checked: image, decode (a second reader, an AI drafting for Brice Dudout, 14 Dec 2026, issue 2341; not re-checked against the image here); the second reader saw a stroke cut by the wavy line, like a 1; on the full scan the loop of the d runs across the line and is whole (looked up on 1 Jan 2027).

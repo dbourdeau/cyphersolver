@@ -500,6 +500,8 @@
     "class": "read in part",
     "provenance": "contributed",
     "credits": [
+      {"who": "kubafracek", "role": "solution", "note": "PR #5976: the same code book matched with the States General's instruction to Schonenberg, 18 January 1691 (schonenberg1691/), with Claude (Anthropic) through Claude Code; not in the counts of this folder", "date": "2027-01-01", "source": "https://github.com/dbourdeau/cyphersolver/pull/5976"},
+      {"who": "dudout", "role": "new cipher", "note": "Found the page of 18 January 1691, NA 1.01.02 inv. 4048 scan 131 (catalogue 12917)", "date": "2026-12-31"},
       {"who": "feyseel", "role": "new cipher with solution", "note": "PR #22: Battier 1686-88 letters read with the named key NA 1.10.29 inv. 1209 (with Claude and Codex)", "date": "2026-10-04", "source": "https://github.com/dbourdeau/cyphersolver/pull/22"},
       {"who": "contemporary", "role": "key or decipherment used", "note": "contemporary key naming Battier (NA 1.10.29 inv. 1209, DECODE R2794) and the decipherments on scans 28R, 32R, 42R-43R, 101R"},
       {"who": "lccompany", "role": "solution", "note": "PR #65 and #67: folder key applied to passages in seven 1687 letters (1,389 groups); key row 11:718/719 and the 2 Jan 1687 inventory line corrected", "date": "2026-10-21", "source": "https://github.com/dbourdeau/cyphersolver/pull/67"}

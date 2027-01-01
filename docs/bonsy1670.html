@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Is Honduras taken by order? The Bishop of B&eacute;ziers to Colbert, 1670</title>
+<meta name="description" content="Madrid is in a rage: the French are said to have landed in Honduras. In cipher, the Bishop of B&eacute;ziers tells Colbert what the place would be worth to the King.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- site:nav -->
+<section class="hero">
+  <div class="cipherstrip" translate="no">234' 57 90- 91- 104- 18 20 68 79 14 65 20- 17<br>pour ce-la le po-r-t de ho-n-du-ra-s</div>
+  <p class="kicker">Madrid &rarr; Colbert &middot; numbers for letters, syllables and words &middot; 13 August 1670</p>
+  <h1>Is Honduras taken by order? The Bishop of B&eacute;ziers to Colbert, 1670</h1>
+  <p class="sub">A letter from Madrid reports a French landing on the coast of Honduras; eighteen lines in numbers say what it could be worth.</p>
+  <p class="meta">Daniel Bourdeau</p>
+</section>
+<main>
+<div class="callout glance">
+<p class="gl-top"><strong>At a glance</strong><span class="gl-res">Known key applied and extended &middot; 81 of 89 cipher words</span></p>
+<dl>
+<dt>The letter</dt><dd>The Bishop of B&eacute;ziers to Jean-Baptiste Colbert, Madrid, 13 August 1670. Mostly in clear.</dd>
+<dt>Where</dt><dd>Biblioth&egrave;que nationale de France, M&eacute;langes de Colbert 155, ff. 132&ndash;133.</dd>
+<dt>The cipher</dt><dd>244 numbers for letters, syllables and common words. A line or an accent over a number makes it another sign.</dd>
+<dt>How it was deciphered</dt><dd>S. Tomokiyo found the letter and saw that his key for Colbert de Croissy fits. Alex4DB copied the cipher, added twelve values and deciphered the whole passage.</dd>
+<dt>What it says</dt><dd>Whoever holds the port of Honduras is master of the way in and out of Mexico.</dd>
+<dt>Still open</dt><dd>Eight words, among them <i>ordre</i> (&ldquo;order&rdquo;), on which the first sentence turns.</dd>
+<dt>Credit</dt><dd>First S. Tomokiyo, for the find and the key (<a href="https://cryptiana.web.fc2.com/code/louisxiv0.htm" rel="noopener">Cryptiana</a>); then Alex4DB, with Claude Opus 5.6 (<a href="https://github.com/dbourdeau/cyphersolver/issues/5968" rel="noopener">issue #5968</a>).</dd>
+</dl>
+</div>
+
+<h2 id="letter"><span class="num">01</span> News from Havana</h2>
+<p>The clear text tells the story that runs through Madrid; this is the contributor&rsquo;s summary. A courier from Havana brings word of French warships off Panama and Portobelo. Six thousand French soldiers, with many families, have landed on the coast of Honduras and are digging in. The Spaniards are &ldquo;dans la derni&egrave;re rage et dans le dernier d&eacute;sespoir&rdquo;. The bishop does not know if it is true. What he thinks of it, he puts in cipher.</p>
+
+<h2 id="reading"><span class="num">02</span> What he puts in cipher</h2>
+<p>The spelling is that of the cipher. Words with [ ] do not count as read.</p>
+<blockquote lang="fr" translate="no"><p>afin que si l&rsquo;entreprise estoit par [ordre] ou qu&rsquo;elle [fu]t jug&eacute;e digne d&rsquo;estre soustenue comme elle meriteroit si elle estoit telle que l&rsquo;on dit, Sa Majest&eacute; peut prendre les mesures promptes et requises pour cela, le port de Honduras rendant maistre de l&rsquo;entr&eacute;e et sortie du [ro]iaume de Mexico et par consequent du passage des [flotte]s, ce qui peut doner des veues pour faire ce qui peut estre n&rsquo;est que dans [l&rsquo;i]mmagination de ces gens i[c]y; et comme j&rsquo;entens discou[rir] du poste, l&rsquo;entreprise est possible et facile [&agrave;] soutenir.</p></blockquote>
+<blockquote><p>&hellip; so that, if the enterprise was done by [order], or was judged worthy of support, as it would deserve if it were what people say, His Majesty can take the prompt measures needed for it. The port of Honduras makes one master of the way in and out of the [kingdom] of Mexico, and so of the passage of the [fleets]. This may suggest doing what is perhaps only in the [imagination] of the people [here]. And from what I hear [said] about the place, the enterprise is possible and easy to sustain.</p></blockquote>
+<p>Then the letter goes on in clear: some believe that these are French families from Saint-Domingue who want to change their place.</p>
+
+<h2 id="key"><span class="num">03</span> A sister key</h2>
+<p>S. Tomokiyo made the key from letters of Colbert de Croissy, ambassador in London from 1668. He also noted that this letter from Madrid can be deciphered with it, and gave the first words. The syllables and most of the letters are the same. Most of the numbers for words are not: <i>comme</i>, <i>est</i>, <i>estre</i> and <i>pour</i> have other numbers here, and 233, <i>nostre</i> in Croissy&rsquo;s key, cannot be that word here. Alex4DB found these values from the sense, with five more for letters and a syllable:</p>
+<table>
+<tr><th>Number</th><th>Value</th><th>Places</th></tr>
+<tr><td>28</td><td>et</td><td>5</td></tr>
+<tr><td>215'</td><td>est</td><td>3</td></tr>
+<tr><td>214', 209', 234'</td><td>estre, comme, pour</td><td>2 each</td></tr>
+<tr><td>37, 42</td><td>m, s</td><td>2 each</td></tr>
+<tr><td>233', 64', 70</td><td>ordre, flotte, fu</td><td>1 each</td></tr>
+<tr><td>27, 41</td><td>c, r</td><td>1 each</td></tr>
+</table>
+<p>These twelve values stand in 23 of the 244 groups. For <i>ordre</i> there is one more, weak support: 233' comes just before 234', <i>pour</i>, which fits the order of the alphabet. That order is not strict in this key: <i>estre</i> is 214' and <i>est</i> is 215'. The ciphers of Croissy&rsquo;s earlier letters, such as <a href="croissy1666.html">Cleves, 1666</a>, are different keys.</p>
+
+<h2 id="open"><span class="num">04</span> What is open</h2>
+<ul>
+<li><b>Four words on a value found once:</b> <i>ordre</i>, <i>fut</i>, <i>flottes</i>, <i>icy</i>. A second letter in this key could settle them.</li>
+<li><b>Four words with a corrected number:</b> in <i>royaume</i> and <i>discourir</i> the line over a number is missing; <i>l&rsquo;imagination</i> has 97- (<i>ne</i>) where <i>le</i> or <i>li</i> is needed; <i>&agrave;</i> is an 8 struck through.</li>
+</ul>
+
+<h2 id="check"><span class="num">05</span> What was checked</h2>
+<ul>
+<li>For the maintainers an AI agent compared the table with Tomokiyo&rsquo;s chart and applied it to the 244 numbers again. The result is the contributor&rsquo;s text in every line, apart from the struck 8.</li>
+<li>The scan was not opened in the review, so no image is shown here. No person has checked the numbers or the reading.</li>
+<li>The contributor did not find the letter in the editions of Cl&eacute;ment, Depping and Mignet. The review did not repeat that search. The contributor names the bishop as Pierre de Bonsy, French ambassador in Madrid; we did not check this. The ambassador&rsquo;s letters to the King, in the Foreign Ministry archives, were not seen by anyone here.</li>
+</ul>
+
+<h2 id="sources"><span class="num">06</span> Sources</h2>
+<ul>
+<li>Biblioth&egrave;que nationale de France, M&eacute;langes de Colbert 155, ff. 132r&ndash;133v: <a href="https://gallica.bnf.fr/ark:/12148/btv1b100340323" rel="noopener">Gallica</a>, pages 207&ndash;210 of the PDF.</li>
+<li>S. Tomokiyo, Cryptiana, <a href="https://cryptiana.web.fc2.com/code/louisxiv0.htm" rel="noopener">&ldquo;Colbert-Croissy Cipher (1668&ndash;1674)&rdquo;</a>: the key and the note on this letter.</li>
+<li>Transcription, added values, reading and translation: Alex4DB, with Claude Opus 5.6, <a href="https://github.com/dbourdeau/cyphersolver/issues/5968" rel="noopener">issue #5968</a>.</li>
+</ul>
+<p class="muted">Transcription, key, reading, translation and notes: <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/bonsy1670"><code translate="no">bonsy1670</code></a>.</p>
+</main>
+<!-- site:footer -->
+</body>
+</html>
