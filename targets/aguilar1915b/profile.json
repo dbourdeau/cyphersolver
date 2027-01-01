@@ -77,10 +77,11 @@
    "Node.js search over the four starting letters, scored with Spanish quadgrams"
   ],
   "models": [
-   "Claude Fable 5.2, run by Bernardo Montalvo"
+   "Claude Fable 5.2, run by Bernardo Montalvo",
+   "Gemini (Google Antigravity)"
   ],
   "first_date": "2026-12-22",
-  "last_date": "2026-12-23"
+  "last_date": "2027-01-01"
  },
  "solution": [
   {
@@ -103,7 +104,8 @@
    ],
    "what": "Review: search on the first run alone (44 groups) gives the same key; the other 169 groups score -1.677, best of 2000 shuffled keys -4.726.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Independent blind verification (Jakub Frąckiewicz / kubafracek with Gemini, Google Antigravity): blind transcription of all 214 cipher slots from AHSEDENA PDF p. 68 at 300/600 DPI matched transcription.txt 214/214 (213 two-digit groups, 58 distinct, plus 1 overtyped ??); confirmed key.tsv regularity (4 runs R/Z/O/J, 58 used), exact decryption reproduction of texts/t1_decryption.txt, 37/39 sure cipher words, and both source anomalies (overtyped group in enviaré, clear 31 for 36 in sí). No human sign check.", "result": "worked"}
  ],
  "outcome": {
   "class": "read",
