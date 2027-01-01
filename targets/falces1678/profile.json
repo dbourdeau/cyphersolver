@@ -319,9 +319,10 @@
    ],
    "what": "Maintainers' review: key v2 gives the stated output; strict count 459 of 496 words. On the six dispatches the likeness to the text of the time rises from 0.796 to 0.814 for 5 February 1679 and hardly moves for the others.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 1030 tokens, 174 types, es-golden-age order 4: reading -1.981 per letter; random keys -3.475 (z 13.7); key annealed onto shuffled ciphertext best -2.367 (mean -2.397, z 20.5); annealer on the real text -2.32. Verdict: pass.", "result": "worked"}
  ],
- "outcome": {
+ "outcome": {"validation": {"date": "2027-01-01", "model": "es-golden-age", "file": "validation.tsv", "tokens": 1030, "types": 174, "tokens_per_type": 5.92, "score": -1.981, "nulls": {"random keys": {"n": 200, "mean": -3.475, "sd": 0.109, "max": -3.235, "z": 13.7, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -2.397, "sd": 0.02, "max": -2.367, "z": 20.5, "p": 0.1429}}, "power": -2.32, "verdict": "pass", "notes": "claimed per-occurrence score -1.981; polyphony 0.0; 35 unread tokens left out; annealer on the real text from random keys reached -2.32"}, 
   "class": "read in part",
   "key": "partial",
   "method": "key recovered based on adjacent plaintext",
@@ -332,9 +333,7 @@
    "key recovered",
    "key extended or corrected"
   ],
-  "verification": [
-   "contemporary decipherment"
-  ],
+  "verification": ["contemporary decipherment", "statistical test"],
   "texts": [
    {
     "doc": "1677-10-23",

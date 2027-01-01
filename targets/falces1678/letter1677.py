@@ -1,6 +1,7 @@
 """Don Juan Jose de Austria, 23 October 1677: key_v2.tsv applied to the letter, the count, and the same key on the six Vienna dispatches.
     python letter1677.py            write texts/1677-10-23/mechanical.txt, print the count and the comparison
-    python letter1677.py --check    compare with the file"""
+    python letter1677.py --check    compare with the file
+    python letter1677.py --pairs    write validation.tsv, the signs and their values for docs/_validate.py"""
 import csv, difflib, pathlib, re, sys, unicodedata
 H = pathlib.Path(__file__).resolve().parent
 X = H / 'texts/1677-10-23'
@@ -41,6 +42,15 @@ def output():
     return '\n'.join(o) + '\n'
 
 
+def pairs():
+    o=['# model: es-golden-age','# source: texts/1677-10-23/cipher.txt and key_v2.tsv, one cipher number per line (letter1677.py --pairs)','# 1677-10-23']
+    for _, ts in lines():
+        for t in ts:
+            if t[0] in '«~': continue
+            v = value(t); o.append(f"{t.rstrip('?')}\t{'?' if v is None else v or '-'}")
+    return '\n'.join(o) + '\n'
+
+
 def joined():
     """The reading without the clear passages, words that run on joined."""
     j = ''
@@ -76,6 +86,7 @@ def dispatches():
 
 
 if __name__ == '__main__':
+    if '--pairs' in sys.argv: (H / 'validation.tsv').write_text(pairs(), encoding='utf-8', newline='\n'); sys.exit()
     text, f = output(), X / 'mechanical.txt'
     if '--check' in sys.argv:
         same = f.read_text(encoding='utf-8') == text; print('same' if same else 'DIFFERS')

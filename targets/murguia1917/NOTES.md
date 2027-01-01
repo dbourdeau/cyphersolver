@@ -150,7 +150,7 @@ Bernardo Montalvo searched for the starting letters of the four rows on each tel
 - t16: 27 (thirteenth run, group 7) - read: 27, the second figure typed over; checked: image, second reading, decode; it gives the r of *bandolero*
 - t16: 29 (28th run, group 4) - read: 29, the second figure typed over; checked: image, second reading, decode; it gives the t of *dictara*
 - t16: 49 (28th run, group 20) - read: 49, partly in the tear; checked: image, second reading, decode; it gives the n of *con*
-- t16: *vez* and *a* (before and after *verificada la reconcentración*) and *no* (before *es necesario*) - read: not on the sheet; checked: image, clear text of 71, PDF p. 64; put in [ ] in the reading, not counted
+- t16: *vez* and *a* (before and after *verificada la reconcentración*) and *no* (before *es necesario*) - read: not on the sheet; checked: image, decode (no figures stand there to decode), transcription (the clear text of 71, PDF p. 64); put in [ ] in the reading, not counted
 - t16: *cuatro o cinco mil* (eleventh run) - read: as on the sheet; checked: image, second reading, decode; the clear text of 71 has *cuatro a cinco mil*
 - t17: 30 (second run, group 2) - read: 30, clear on the sheet; checked: image, second reading, decode; it gives u where *hablando* wants a; the word is counted as restored
 - t18: 36 (fourth run, group 24) - read: 36, clear; checked: image, second reading, decode; it gives the last a of *orozca*, where t19 has *orozco* (50); counted as restored

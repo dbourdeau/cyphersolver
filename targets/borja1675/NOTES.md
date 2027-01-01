@@ -71,8 +71,8 @@ The method label follows this account for the petition: key recovered from ciphe
 
 - signs at the line ends of the verso pages - read: completed from the sense where possible, marked ~ or ?; checked: image, decode (by the contributor); covered by the binding, open
 - 129 (1675-07-03, f. 309v, catchword) - read: 12 and a covered end; checked: image, decode (by the contributor); open, kept as a hole
-- *muy*, *mas* in the petition (ff. 91v, 92v, 93r) - read: written openly; checked: decode; from the contributor's copy, not from the image
-- crossed letter (petition, f. 93v, line 6) - read: perhaps y; checked: image (by the contributor); open
+- *muy*, *mas* in the petition (ff. 91v, 92v, 93r) - read: written openly; checked: image (by the contributor when copying, not opened in the review), decode; they stand as clear words in the contributor's copy
+- crossed letter (petition, f. 93v, line 6) - read: perhaps y; checked: image (by the contributor, not in the review), decode (not settled by it); open
 
 ## Remaining gaps
 

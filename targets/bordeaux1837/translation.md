@@ -1,6 +1,6 @@
 # Bordeaux, 24 September 1837: English translation
 
-By Carlos Ortega (coforfe) with an AI model (issue #5251, CC BY 4.0). [ ] = doubtful or supplied; [...] = not read; bare numbers = word signs without a value.
+By Carlos Ortega (coforfe) with an AI model (issue #5251, CC BY 4.0). [ ] = doubtful or supplied; [...] = not read; bare numbers = word signs without a value. Words that fit but rest on a doubtful sign are marked in reading.md, not here.
 
 ## 1837-09-24. Images 62 and 63
 

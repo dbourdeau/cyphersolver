@@ -1,5 +1,5 @@
 """Two letters in the Genoa table of 1577 (Cp.30): applies the repository's keys to transcription_238.txt and transcription_77.txt and counts words.
-Usage: python decode.py [--check]   writes words_238.tsv, words_77.tsv and COUNT.txt (--check: compares only). A hole is a word marked [..] in reading_N.md."""
+Usage: python decode.py [--check]   writes words_238.tsv, words_77.tsv, decryption_238.txt, decryption_77.txt and COUNT.txt (--check: compares only). A hole is a word marked [..] in reading_N.md."""
 import difflib,io,re,sys,unicodedata
 from pathlib import Path
 HERE=Path(__file__).resolve().parent;G=HERE.parent
@@ -70,6 +70,14 @@ def compare(n):
         while k<len(a) and len(s)<len(m): s+=norm(a[k][1]);k+=1
         o.append((a[i][0],t,' '.join(x[2] for x in a[i:max(k,i+1)]),'hole' if h else 'sure' if s==m else 'DIFFERS: '+s));i=k
     return o
+def plain(n):
+    """the key over the signs, line by line, nothing corrected"""
+    o=[f'# Output of the key over transcription_{n}.txt, nothing corrected. {{..}} = in clear; (-) = a sign that gives no letter; <..> = no value.']
+    for l in rd(HERE/f'transcription_{n}.txt'):
+        if l and l[0]!='#':
+            a,t=l.split(' ',1)
+            o.append(a+'\t'+' '.join(w if w[0]=='{' or w=='/' else (''.join(dec(g) for g in w.split('·') if g) or '(-)')+('-' if w.endswith('·') else '') for w in re.findall(r'\{[^}]*\}|\S+',t)))
+    return '\n'.join(o)+'\n'
 if __name__=='__main__':
     sys.stdout.reconfigure(encoding='utf8');out=[];same=True
     def put(f,t):
@@ -80,6 +88,7 @@ if __name__=='__main__':
     for n in ('238','77'):
         r=compare(n);h=sum(x[3]!='sure' for x in r);out.append(f'{n}: {len(r)-h} of {len(r)} cipher words ({(len(r)-h)/len(r):.1%}); holes: '+', '.join(x[1] for x in r if x[3]!='sure'))
         put(f'words_{n}.tsv','line\tword\tsigns\tclass\n'+''.join('\t'.join(x)+'\n' for x in r))
+        put(f'decryption_{n}.txt',plain(n))
         for x in r:
             if x[3].startswith('D'):print(x)
     put('COUNT.txt','\n'.join(out)+'\n');print('\n'.join(out))

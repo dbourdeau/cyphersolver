@@ -280,6 +280,9 @@ In `profile.json` the run is entered only as a failed verification step in `solu
 `outcome.validation`, and "statistical test" is not claimed in `outcome.verification`. `--write` was not run: with
 Python 3.9 on our machine it fails inside `write_text` (its `newline` argument needs Python 3.10).
 
+On 1 January 2027 the maintainers ran it again with `--write`: the same figures (reading -2.298, annealer -2.293) and the same
+verdict, **underdetermined**, now recorded in `outcome.validation`. "statistical test" is still not claimed.
+
 ## Tests on 401 cc. 177-178 and 427 c. 38 (29 Nov 2026)
 
 Two comments on #1070, both of 29 Nov 2026 (https://github.com/dbourdeau/cyphersolver/issues/1070). [reports of the

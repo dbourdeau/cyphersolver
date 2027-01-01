@@ -420,9 +420,10 @@
    "technique": [
     "key matching"
    ]
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 3148 tokens, 35 types, it-cinquecento order 4: reading -2.298 per letter; random keys -4.089 (z 3.5); key annealed onto shuffled ciphertext best -2.692 (mean -2.711, z 39.1); annealer on the real text -2.293. Verdict: underdetermined.", "result": "partial"}
  ],
- "outcome": {
+ "outcome": {"validation": {"date": "2027-01-01", "model": "it-cinquecento", "file": "validation.tsv", "tokens": 3148, "types": 35, "tokens_per_type": 89.94, "score": -2.298, "nulls": {"random keys": {"n": 200, "mean": -4.089, "sd": 0.514, "max": -3.097, "z": 3.5, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -2.711, "sd": 0.011, "max": -2.692, "z": 39.1, "p": 0.1429}}, "power": -2.293, "verdict": "underdetermined", "notes": "claimed per-occurrence score -2.321; polyphony 0.014; 54 unread tokens left out; annealer on the real text from random keys reached -2.293"}, 
   "provenance": "contributed",
   "class": "read in part",
   "key": "partial",
@@ -441,10 +442,7 @@
    "total": 21,
    "tokens_open": 37
   },
-  "verification": [
-   "contemporary decipherment",
-   "matched control"
-  ],
+  "verification": ["contemporary decipherment", "matched control"],
   "texts": [
    {
     "doc": "394A-1150",

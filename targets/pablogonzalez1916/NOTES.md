@@ -50,8 +50,8 @@ The originals are in the Fondo Álvaro Obregón of the Fideicomiso Archivos Plut
 
 ## Transcription doubts
 
-- 5757, sign 67 (row 4): 30 rather than 60; the left digit is worn. Both are n, so the reading does not change.
-- 5757, signs 19, 53 and 58 stood as 21, 34 and 22 until 1 Jan 2027; the scan has 24, 54 and 77 (PR #5875). `frozen/` keeps the old signs, because the fit and the controls used them.
+- sign 67 (5757, row 4) - read: 30 rather than 60; checked: image, decode, transcription (the blind copy of PR #5875); the left digit is worn. Both are n, so the reading does not change.
+- signs 19, 53 and 58 (5757) - read: 24, 54 and 77; checked: image, decode, transcription (the blind copy of PR #5875); they stood as 21, 34 and 22 until 1 Jan 2027. `frozen/` keeps the old signs, because the fit and the controls used them.
 
 ## Prior-art search
 

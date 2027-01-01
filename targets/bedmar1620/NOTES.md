@@ -46,7 +46,7 @@ About 300 signs: letters and syllables with several signs each, and numbers and 
 ## Transcription doubts
 
 - 4 (view 152, four places) - read: 4t = l in *los*, *del* and *dificultará*, plain 4 in *en[t]rada*; checked: image, decode. The contributor looked at the photograph again on 28 December 2026 (version 2 of the copy, [figure](https://github.com/coforfe/cartas-gondomar-1620/blob/main/docs/img/vista152_cuatros.jpg)), and the review sees the same on that figure: the crossbar is there three times and is missing in *en[t]rada*. The plain 4 is o in the article and t in the table of Carlos Ortega; the word stays a hole. *di[?]ficultará* also stays one, for the sign before *fi*
-- 8 27 v+ 93 v (line 2) - read: as given; checked: decode; they give *de e de man* and no sense
+- 8 27 v+ 93 v (line 2) - read: as given; checked: image (two copies by the contributor's AI readers, not opened in the review), decode; they give *de e de man* and no sense
 
 ## Remaining gaps
 

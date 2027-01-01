@@ -215,7 +215,7 @@ Read with the known key, by Carlos Ortega (coforfe) with Claude; texts CC BY 4.0
 - **Olivares, 1585.** 81 is probably the copy that 82 speaks of. "Your Serenity" is probably the Grand Duke of Tuscany, and "the Cardinal" his brother (the contributor's inference). Catalogue 753 had 82 as a duplicate of the other items; it is a letter of its own, of 17 May, and 81 is of 10 May.
 - **Sign 9 alone.** `key.tsv` has p. In Mendoza's letter it is c: *dasterlinc*, *hamburc*, *puncto*, *factiones*. In nos. 81 and 82 the key gives *eleptión* and *respepto*, where c is right too. Both values are recorded; the words count, because the choice is between two values of the key's own letter rule.
 - **Sign 6 alone** is g in *yndignados* (1419,5); the key has *en*. Seen once.
-- Counts: `count.py` in each folder. These letters are not in `replay.py`.
+- Counts: `count.py` in each folder. These letters are not in `replay.py`. `mendoza1587/decode.py` writes the key output of nos. 5 and 7 (`decryption_5.txt`, `decryption_7.txt`): ten signs of each have no value, and the rest follows the reading, but for the places in brackets and sign 9 or 6 alone.
 
 ## Signs missing from the key: Brice Dudout's tests after the merge (29 Nov 2026)
 

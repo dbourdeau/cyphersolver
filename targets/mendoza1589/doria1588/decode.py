@@ -1,5 +1,5 @@
 """Letter EST,LEG,1420,213 in Cg.13: applies ../key_cg13_partial.tsv and key_additions.tsv to transcription.txt and counts the words of reading.md.
-Usage: python decode.py [--check]   writes words.tsv (--check: compares only). Words in [..] in reading.md are holes."""
+Usage: python decode.py [--check]   writes words.tsv and decryption.txt, the key over the signs, line by line (--check: compares only). Words in [..] in reading.md are holes."""
 import re,sys
 from pathlib import Path
 HERE=Path(__file__).resolve().parent
@@ -34,8 +34,15 @@ def run():
         while k<len(signs) and len(s)<len(m): s+=norm(value(signs[k]) or '?');k+=1
         out.append((t,' '.join(signs[i:k]),'hole' if h else 'sure' if s==m else 'DIFFERS: '+s));i=k
     return out,len(signs)-i
+def plain():
+    o=['# EST,LEG,1420,213: output of the key over transcription.txt, sign by sign, nothing corrected. [..] = in clear; ? = no value.']
+    for l in (HERE/'transcription.txt').read_text(encoding='utf-8').splitlines():
+        if l and l[0]!='#':
+            a,b=l.split(' ',1);o.append(a+'\t'+' '.join(x if x[0]=='[' else value(x) or '?' for x in re.findall(r'\[[^\]]*\]|\S+',b)))
+    return '\n'.join(o)+'\n'
 if __name__=='__main__':
     sys.stdout.reconfigure(encoding='utf-8');o,left=run();t='word\tsigns\tclass\n'+''.join('\t'.join(x)+'\n' for x in o);p=HERE/'words.tsv'
-    if '--check' in sys.argv: ok=p.read_text(encoding='utf-8')==t;print('same' if ok else 'FILES DIFFER')
-    else: p.write_text(t,encoding='utf-8',newline='\n')
+    d=HERE/'decryption.txt'
+    if '--check' in sys.argv: ok=p.read_text(encoding='utf-8')==t and d.read_text(encoding='utf-8')==plain();print('same' if ok else 'FILES DIFFER')
+    else: p.write_text(t,encoding='utf-8',newline='\n');d.write_text(plain(),encoding='utf-8',newline='\n')
     n=sum(x[2]=='sure' for x in o);print(f'{n} of {len(o)} cipher words ({n/len(o):.1%}); signs left: {left}');print([x for x in o if x[2].startswith('D')])

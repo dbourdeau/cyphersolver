@@ -96,7 +96,7 @@ Folder `doria1588/`. Work of Carlos Ortega (coforfe) with Claude, issue #5938, C
 
 **The letter.** EST,LEG,1420,213 ([PARES 3554365](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3554365)), Juan Andrea Doria to Francisco de Idiáquez, Loano, 31 December 1588. A corsair, Julio de Juan, wants to take Bugia. Doria finds it necessary if the King means to go against Algiers at once; without that, the place could not be held against a fleet from the Levant. It was in the list of catalogue 745.
 
-Count (`doria1588/decode.py`): 33 of 47 cipher words (70.2%). The holes are thirteen code words known only from the sense and from their place in the alphabetical list, and *tengo*, where the signs give *tengu*. The contributor counts 34. They are kept apart from the attested values in the key file (`inferred`).
+Count (`doria1588/decode.py`, which also writes the key output, `decryption.txt`): 33 of 47 cipher words (70.2%). The holes are thirteen code words known only from the sense and from their place in the alphabetical list, and *tengo*, where the signs give *tengu*. The contributor counts 34. They are kept apart from the attested values in the key file (`inferred`).
 
 ## Remaining gaps
 - thirteen code words of EST,LEG,1420,213 (`quen`, `ron`, `ne`, `cas`, `jin`, `lim`, `fu`, `bor`, `vin`, `jon`, `ga`, `xum`, `hen`) - blocker: workable; other letters of Pedro de Mendoza of 1588-89 with a decipherment may have them

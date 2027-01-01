@@ -20,7 +20,7 @@
    },
    "length": {
     "tokens": 865,
-    "distinct": 88,
+    "distinct": 89,
     "unit": "symbols",
     "measured": true,
     "file": "transcription.txt"
@@ -29,7 +29,7 @@
     "by": "llm from images",
     "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/1352752",
     "image_quality": "fair",
-    "notes": "By the contributor in the PARES viewer. The front is a second state, corrected with the reading begun; the copy of the back was not blind. Not compared with the photographs in the review."
+    "notes": "By the contributor in the PARES viewer. Each side was copied twice, the second time blind by an AI subagent; both copies are by AI models. Where the copies of the front differ and the shape does not decide, the sign is marked doubtful. Not compared with the photographs by a person, nor in the review."
    }
   }
  ],
@@ -40,7 +40,7 @@
   ],
   "summary": "25 letters (no j), four signs a letter: 75-99, 101-125, 551-575 in alphabetical order and the alphabet moved five places; an underlined i for i; a few word signs and punctuation signs.",
   "symbol_kind": "digits and letters",
-  "distinct_symbols": 88,
+  "distinct_symbols": 89,
   "homophones": {
    "used": true
   },
@@ -78,7 +78,7 @@
    "Claude"
   ],
   "first_date": "2026-12-30",
-  "last_date": "2026-12-31"
+  "last_date": "2027-01-01"
  },
  "solution": [
   {
@@ -131,6 +131,12 @@
    ],
    "what": "Recount with the word signs of 1837 (issue #5947): 154 of 206 words (74.8%); 146 without them.",
    "result": "worked"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "verification",
+   "what": "Second, blind copy of the front (image 62) by an AI subagent for the contributor (issue #5947). The copies agree on 407 of 496 aligned signs (82.1%) if the second copy's / is the first copy's f, which was decided after the first figure; without that on 385 of 493 (78.1%), under the contributor's own mark of 80%. The contributor's side judged 49 differences in the image by shape alone, knowing the reading: 16 settled, 33 left doubtful. 21 sure words became doubtful, two became holes, one doubtful word became sure. Put into transcription.txt and counted with decode.py: 132 of 206 words (64.1%), 39 on a doubtful sign, 35 other holes; 124 (60.2%) without the word signs of 1837. No person has compared the copies with the photograph.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -145,10 +151,10 @@
    "transcription",
    "key recovered"
   ],
-  "fraction_read": 0.7476,
+  "fraction_read": 0.6408,
   "fraction_read_unit": "words",
   "fraction_read_method": "measured",
-  "fraction_read_source": "154 of 206 cipher words (words.tsv, written by decode.py count); eight of them are word signs known from the decipherment of 1837.",
+  "fraction_read_source": "132 of 206 cipher words (words.tsv, written by decode.py count), after two copies of the front; eight of them are word signs known from the decipherment of 1837 (124 without them).",
   "verification": [
    "key confirms",
    "contemporary decipherment"
@@ -177,14 +183,14 @@
   ],
   "gaps": [
    {
-    "item": "33 words with a wrong or missing letter (images 62 and 63)",
+    "item": "35 words with a wrong or missing letter (images 62 and 63)",
     "blocker": "illegible",
     "detail": "ink shows through, and the writer made slips"
    },
    {
-    "item": "19 words that rest on a doubtful sign",
+    "item": "39 words that rest on a doubtful sign",
     "blocker": "illegible",
-    "detail": "the sign is not clear in the photograph"
+    "detail": "the sign is not clear in the photograph, or the two copies differ on it"
    }
   ],
   "texts": [
@@ -198,15 +204,15 @@
     "state": "read in part",
     "language": "fr",
     "cipher_words": 206,
-    "holes": 52,
-    "read_share": 0.7476,
+    "holes": 74,
+    "read_share": 0.6408,
     "floor_used": false,
     "reading_review": {
      "grade": "B",
      "by": "PR review of #5947 (AI agent, for the maintainers); not a person",
      "reader_kind": "model",
      "date": "2027-01-01",
-     "note": "Whole sentences on the front; the back has gaps. 154 of 206 cipher words. No person has checked it."
+     "note": "Whole sentences on the front, many of their words on a doubtful sign; the back has gaps. 132 of 206 cipher words, after a second copy of the front. Both copies are by AI models; no person has checked them."
     },
     "summary": "The King of Naples advises his sister, the Queen Regent, once more to come to terms with her uncle Don Carlos and to carry out a plan of union that would keep a rank for her daughters and end the war in Spain."
    }
