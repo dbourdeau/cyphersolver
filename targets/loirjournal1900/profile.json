@@ -1,0 +1,270 @@
+{
+ "schema_version": 1,
+ "target": "loirjournal1900",
+ "title": "6., 21., and 14. (Loir / Li) in Le Journal, 9 and 23 June 1900",
+ "documents": [
+  {
+   "id": "1900-06-09",
+   "read": "read",
+   "shelfmark": "BnF, Le Journal (Paris), Saturday 9 June 1900 (Neuvième année, N° 2810), p. 8, Petite Correspondance, headed 6. (bpt6k7625340h)",
+   "date": "9 June 1900",
+   "year": 1900,
+   "country": "France",
+   "language": "French",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 223,
+    "distinct": 22,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://gallica.bnf.fr/ark:/12148/bpt6k7625340h/f8.item",
+    "image_quality": "good",
+    "notes": "Verified letter-by-letter at 4x zoom against the native BnF Gallica scan (bpt6k7625340h f8; exact date Saturday 9 June 1900, N° 2810 verified on f1). Five printed compositor slips preserved verbatim."
+   }
+  },
+  {
+   "id": "1900-06-23a",
+   "read": "read",
+   "shelfmark": "BnF, Le Journal (Paris), Saturday 23 June 1900 (Neuvième année, N° 2823), p. 8, Petite Correspondance, headed 21. (bpt6k7625354j)",
+   "date": "23 June 1900",
+   "year": 1900,
+   "country": "France",
+   "language": "French",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 146,
+    "distinct": 19,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://gallica.bnf.fr/ark:/12148/bpt6k7625354j/f8.item",
+    "image_quality": "good",
+    "notes": "Verified letter-by-letter at 4x zoom against the native BnF Gallica scan (bpt6k7625354j f8; exact date Saturday 23 June 1900, N° 2823 verified on f1). All 32 cipher words (146 letters) are exact."
+   }
+  },
+  {
+   "id": "1900-06-23b",
+   "read": "read",
+   "shelfmark": "BnF, Le Journal (Paris), Saturday 23 June 1900 (Neuvième année, N° 2823), p. 8, Petite Correspondance, headed 14. — (bpt6k7625354j)",
+   "date": "23 June 1900",
+   "year": 1900,
+   "country": "France",
+   "language": "French",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 112,
+    "distinct": 22,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://gallica.bnf.fr/ark:/12148/bpt6k7625354j/f8.item",
+    "image_quality": "good",
+    "notes": "Verified letter-by-letter at 4x zoom against the native BnF Gallica scan (bpt6k7625354j f8). Line break inside yjhxj/zfnxj rejoined; three printed compositor slips preserved verbatim. Printed directly below a cleartext notice headed LOIR."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "25-letter French-alphabet shift (+5 mod 25 over a..v, x..z omitting w; word division kept).",
+  "symbol_kind": "letters",
+  "distinct_symbols": 25,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "word_division": "kept"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "found": "not found",
+   "used": false,
+   "where": "No earlier reading found in this repository, on Didier Müller's Le Figaro list, in open GitHub issues/PRs, or on the web. Previously logged as three unread OCR rows (original_id = 9930, 9714, 9715) in research/audit_2026-12-13_french_shifts/review.tsv."
+  },
+  "attack": "ciphertext-only",
+  "inputs": [
+   "images",
+   "transcription",
+   "cleartext context"
+  ],
+  "human_role": "João Costa directed the scan verification, ciphertext-only key recovery, statistical controls, and packaging with Antigravity.",
+  "models": [
+   "Antigravity"
+  ],
+  "first_date": "2027-01-01",
+  "last_date": "2027-01-01"
+ },
+ "solution": [
+  {
+   "date": "2027-01-01",
+   "kind": "solver",
+   "what": "Recovered the 25-letter French-alphabet shift (+5 mod 25 without w) from ciphertext-only across all three notices and verified every printed character at 4x zoom against the native BnF Gallica scans (bpt6k7625340h f8, bpt6k7625354j f8; dates verified on f1).",
+   "result": "worked",
+   "technique": [
+    "simulated annealing",
+    "language-model scoring"
+   ]
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "verification",
+   "what": "Deterministic replay (check.py, replay.py: 87/95 exact cipher words = 91.6%, 473/481 exact letters = 98.3%, 32/32 exact in 1900-06-23a, 0 silent diffs, 0 unread holes) and statistical controls (control.py: Ctrl 1 z=+8.02 on fr-modern.o4.ns and z=+11.38 on fr-modern.o5.sp, 0/2000 beats; Ctrl 2 z=+39.26, 0/25 beats on fr-modern.o5.sp).",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "Single 25-letter French-alphabet shift (+5 mod 25 omitting w) recovered from ciphertext-only reads 87 of 95 cipher words (473 of 481 ciphertext letters, 98.3%) across three notices by the same correspondent into connected standard French with 0 silent diffs and 0 unread holes.",
+  "key_file": [
+   "key.json"
+  ],
+  "contribution": [
+   "key recovered",
+   "transcription"
+  ],
+  "fraction_read": 0.9158,
+  "fraction_read_unit": "words",
+  "fraction_read_method": "measured",
+  "fraction_read_source": "87 of 95 cipher words exact across three notices (36/41 in 1900-06-09, 32/32 in 1900-06-23a, 19/22 in 1900-06-23b; 473 of 481 letters exact = 98.3%; 8 marked compositor-slip words; 0 silent diffs; 0 unread holes).",
+  "verification": [
+   "statistical test",
+   "matched control",
+   "historical consistency"
+  ],
+  "validation": {
+   "date": "2027-01-01",
+   "model": "fr-modern.o4.ns / fr-modern.o5.sp",
+   "file": "transcription.txt",
+   "tokens": 481,
+   "types": 25,
+   "tokens_per_type": 19.24,
+   "score": -2.1963,
+   "nulls": {
+    "random_key_o4_ns": {
+     "n": 2000,
+     "mean": -8.0991,
+     "sd": 0.7361,
+     "z": 8.02,
+     "p": 0.0
+    },
+    "random_key_o5_sp": {
+     "n": 2000,
+     "mean": -9.383,
+     "sd": 0.6545,
+     "z": 11.38,
+     "p": 0.0
+    },
+    "matched_gibberish_sa_o5_sp": {
+     "n": 25,
+     "mean": -6.299,
+     "sd": 0.1112,
+     "max": -6.0158,
+     "z": 39.26,
+     "p": 0.0
+    }
+   },
+   "verdict": "pass",
+   "notes": "25-letter French-alphabet shift (+5 mod 25 without w) over 481 ciphertext letters across 3 notices (87/95 exact cipher words, 473/481 exact letters = 98.3%, 0 silent diffs); real score o4.ns=-2.1963, o5.sp=-1.9347. Ctrl 1 (2000 random keys): o4.ns z=+8.02 (0/2000), o5.sp z=+11.38 (0/2000). Ctrl 2 (25 matched synthetic gibberish ciphertexts via SA on o5.sp): z=+39.26 (0/25)."
+  },
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "joaocpst-code",
+    "role": "new cipher with solution",
+    "date": "2027-01-01",
+    "source": "https://github.com/joaocpst-code",
+    "note": "4x BnF scan verification, ciphertext-only key recovery, reading, translation, and statistical controls, with Antigravity; CC BY 4.0 (data/docs) / MIT (scripts)."
+   }
+  ],
+  "gaps": [],
+  "texts": [
+   {
+    "doc": "1900-06-09",
+    "label": "9 June 1900 (6.)",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "state": "read",
+    "language": "fr",
+    "cipher_words": 41,
+    "holes": 5,
+    "read_share": 0.878,
+    "clear_markup": "{}",
+    "summary": "The writer asks for the outcome of a Wednesday-evening imprudence after an uncle saw a handkerchief, asks for a Paris address to send a letter to LOIR BR at the Grand Hôtel, confirms letters from Tarbes and Toulouse, and says there is nothing to fear from the secretary."
+   },
+   {
+    "doc": "1900-06-23a",
+    "label": "23 June 1900 (21.)",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "state": "read",
+    "language": "fr",
+    "cipher_words": 32,
+    "holes": 0,
+    "read_share": 1.0,
+    "clear_markup": "{}",
+    "summary": "Desperate not to see her, the writer asks Li to write at length to the secretary telling where he should go to meet her and where to send a thick letter, asking whether she still loves him."
+   },
+   {
+    "doc": "1900-06-23b",
+    "label": "23 June 1900 (14.)",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "state": "read",
+    "language": "fr",
+    "cipher_words": 22,
+    "holes": 3,
+    "read_share": 0.8636,
+    "clear_markup": "{}",
+    "summary": "Printed directly below a cleartext notice headed LOIR., the writer thanks adored Li for her newspaper notice, begs her to write to the secretary when she leaves for Paris, and asks whether he can write to Loir, bureau restant, Grand Hôtel."
+   }
+  ],
+  "first_break": true
+ }
+}
