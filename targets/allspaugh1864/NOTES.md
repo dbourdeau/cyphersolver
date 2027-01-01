@@ -76,6 +76,18 @@ A weaker support: back page 48 has *I hadent any*, every letter given by the sig
 - **Volunteers of the University of Iowa** transcribed the clear text of the diary. Where the cipher stands they mark code or leave it out; none of their pages that we saw gives a reading. The words in clear quoted here from back page 13 are theirs.
 - A web search on 21 December 2026 found no decipherment. The library was not asked.
 
+## Second decipherment, and the purple strokes (31 December 2026)
+
+Contributed by zoomequipd, with AI agents; files and full account in [`zoomequipd/`](zoomequipd/README.md).
+
+- **The key was found again by another route.** A statistical solver (a hidden Markov model) learnt it from the ciphertext alone, with no crib, guessed word or word list, before this entry had been opened. All 22 letters that both keys give are the same. When the computer learnt the key from 48 other lines, without being shown any reading, that key gave 71% of the letters in 17 lines it had not seen (`zoomequipd/check.py`).
+- **The purple strokes cover the text; they do not correct it.** Under a key learnt only on lines without added strokes, the first strokes fit better on 16 of 19 purple signs (about 9 expected if the added strokes were the message). With the purple read in, the lines hold no second message. The grey strokes point the same way but are less certain.
+- **The purple is probably his own.** Back pages 11 to 13 of the 1865 volume are in purple pencil and signed "H. A." on page 12, and the colour on back page 48 matches them. This is not proved.
+- **Ten further lines** are given there in part. 48 are held back, for the reasons this entry gives for its own 37.
+- **What the diary around it shows.** The cipher comes in short asides, often finishing a plain sentence. Several of the lines shown belong to his veteran's furlough of February and March 1864, or look back on it. He later returned to the diary as an editor, with lettered notes at the back and remarks in purple.
+- **The cipher changed.** An entry of 20 February 1863 (page 148014) has three short lines in a different set of signs, not read. From February 1864 into 1865 the key is one and the same: learnt blind on 1864 and applied to 1865, or learnt on the later pages and applied to February to June 1864, it scores above all 200 shuffled copies of the text. The drawing of T and G gets simpler (picture: `zoomequipd/changes.jpg`).
+- *I hadent any* (back page 48): the key the computer learnt from the other lines gives D for the third letter too.
+
 ## Transcription doubts
 
 - H/I (inside the front cover, July 1864, [h]andbills) - read: [h]andbills; checked: image, decode, transcription; altered or covered, stays marked
