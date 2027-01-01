@@ -2,6 +2,8 @@
 
 Status: read in part. 79 of 98 cipher words are sure over the two copies (81 %). The key passed a held-out test. No person has checked the images or the reading.
 
+1 January 2027: 9 more telegrams (issue #5908; 9 read), in the section "Nine more telegrams, May to July 1878". All 16 texts of the folder: 15 read, 1 read in part; 318 of 347 cipher words (91.6%).
+
 AHSEDENA, Fondo Operaciones Militares, exp. XI/481.4/9923, on Memórica México. The scans are linked, not copied. The Memórica record of file 9923 gives the
 licence « Uso educativo no comercial ».
 
@@ -44,6 +46,50 @@ The sweep note says that no decipherment is filed for this telegram of 5 July. T
 - `27` or `37`, line 14 (f1) - read: 27; checked: image, decode, transcription; gives *si[e]ra*
 - `33` or `53`, line 8 (f2) - read: 33, under a tear; checked: image, decode, transcription; the first copy has 33
 - `47` or `57`, line 5 (f2) - read: 47, corrected on the sheet; checked: image, decode, transcription
+
+## Nine more telegrams, May to July 1878 (issue #5908)
+
+Added on 1 January 2027 from issue #5908 (tox5tox5, with Claude, CC BY 4.0). [Reading](reading_5908.md) · [English](translation_5908.md) · [transcription](transcription_5908.txt) · [word by word](words_5908.tsv) · [check](decode_5908.py) · [new signs](key_5908.tsv)
+
+All nine have the Ministry's clear text. That of 4 May was used to make the key. Two numbers are new: 29 = j (*exije*, *José*) and 55 = x (*exije*). 37 = ñ stands once, in a garbled word, and is probable. In the telegram of 6 June *con Guillermo* comes from the key without a slip and is not in the Ministry's copy. In that of 5 July the numbers `41 11 35 35 11 47 39` are not read. The transcription of 5 July agrees in all 109 numbers with the independent one in verification/.
+
+| page | from, to | place, date | clear text of the time | signs | cipher words | from the key | from the clear text | holes | state |
+|---|---|---|---|---|---|---|---|---|---|
+| [9923 pp. 7-8](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_9923.pdf#page=7) | Gen. Hipólito Charles to the Minister of War | Saltillo, 4 May 1878 | p. 6 | 484 | 104 | 85 | 16 | 3 | read |
+| [9923 p. 10](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_9923.pdf#page=10) | Gen. Hipólito Charles to the Minister of War | Saltillo, 6 May 1878 | p. 9 | 61 | 12 | 7 | 4 | 1 | read |
+| [9923 p. 14](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_9923.pdf#page=14) | Gen. Hipólito Charles to the Minister of War | Saltillo, 28 May 1878 | p. 13 | 53 | 9 | 7 | 2 | 0 | read |
+| [9923 p. 17](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_9923.pdf#page=17) | Gen. Hipólito Charles to the Minister of War | Saltillo, 6 June 1878 | p. 16 | 58 | 10 | 8 | 2 | 0 | read |
+| [9923 p. 23](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_9923.pdf#page=23) | Gen. Hipólito Charles to the Minister of War | Saltillo, 18 June 1878 | p. 22 | 33 | 5 | 4 | 1 | 0 | read |
+| [9923 p. 25](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_9923.pdf#page=25) | Gen. Hipólito Charles to the Minister of War | Saltillo, 19 June 1878 | p. 24 | 140 | 21 | 17 | 4 | 0 | read |
+| [9923 p. 28](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_9923.pdf#page=28) | Gen. Hipólito Charles to the Minister of War | Saltillo, 19 June 1878 | p. 27 | 100 | 17 | 11 | 6 | 0 | read |
+| [9923 p. 33](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_9923.pdf#page=33) | Gen. Hipólito Charles to the Minister of War | Saltillo, 5 July 1878 | p. 32 | 109 | 26 | 19 | 5 | 2 | read |
+| [9923 p. 29](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_9923.pdf#page=29) | Gen. Hipólito Charles to the Minister of War | Saltillo, 21 July 1878 | on the sheet | 19 | 3 | 1 | 2 | 0 | read |
+
+Together: 1057 signs, 207 cipher words, 159 from the key, 42 more from a clear text of the time, 6 holes (201 of 207, 97.1%).
+
+Words that the signs do not give exactly (in brackets what the key gives):
+
+- 9923 pp. 7-8: *accion* (acciom), *Martinez* (mar?inez), *Laredo* (lanedo), *descubierta* (descvbierta), *fuerza* (fu?rza), *P* (?) hole, *Negras* (megrat) hole, *mal* (map), *socorro* (soco), *podra* (pldra) hole, *puesto* (puetto), *tengo* (?engo), *poblaciones* (pobpaciones), *cubrir* (cpbir), *respetable* (repetable), *caballeria* (cabaleria), *los* (lo?), *un* (uñ), *oficiales* (oficñales)
+- 9923 p. 10: *esploradores* (sploradores), *comunican* (comunian), *aun* (an) hole, *un* (vn), *punto* (pvnto)
+- 9923 p. 14: *rio* (qio), *fuerza* (fucrla)
+- 9923 p. 17: *insinuaciones* (inuacioner), *peligroso* (peligroro)
+- 9923 p. 23: *esplorador* (erploradtr)
+- 9923 p. 25: *servicios* (rervicios), *constitucional* (contitucional), *despueblan* (destueblan), *Bravo* (brauo)
+- 9923 p. 28: *Jose* (joso), *Martinez* (marsinez), *estaba* (ersaba), *estaba* (dstaba), *batirlo* (bdpirlo), *montaña* (qonsaña)
+- 9923 p. 33: *Escobedo* (escobed), *unread* (pannaso) hole, *ha* (ia), *el* (dl), *la* (pa) hole, *movido* (mouido), *Escobedo* (erobedo)
+- 9923 p. 29: *operaciones* (olenacioneñ), *la* (pa)
+
+Checks:
+
+- The key was run over all the signs by script (decode_5908.py --check): the counts are in the table. A word with a wrong, missing or supplied letter is a hole, unless a clear text of the time gives it.
+- 9923 p. 10: compared with the public scan in the review by an AI agent (the sheet): https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_9923.pdf#page=10
+- 9923 p. 25: compared with the public scan in the review by an AI agent (the sheet): https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_9923.pdf#page=25
+- 9923 p. 33: compared with the public scan in the review by an AI agent (the sheet): https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_9923.pdf#page=33
+- 9923 p. 29: compared with the public scan in the review by an AI agent (the sheet): https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_9923.pdf#page=29
+- The other scans were not compared in the review; the transcription is the contributor's.
+- No person has checked the images or the texts. The printed literature and DECODE were not searched for these telegrams.
+
+Credit: tox5tox5, with Claude (Anthropic) (issue #5908): the copies, the readings and the translations. Images: AHSEDENA, Memórica México (linked, not copied).
 
 ## Remaining gaps
 

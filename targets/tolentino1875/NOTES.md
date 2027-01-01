@@ -1,6 +1,8 @@
-# tolentino1875: General Tolentino, Tepic, to the Minister of War, 6 and 14 September 1875
+# tolentino1875: General Tolentino, Tepic, to the Minister of War, 29 August, 6 and 14 September 1875
 
-Status: decoded, not read (Andrew Beling, with AI agents, 26 Dec 2026): 11 of 33 cipher words from the key (7 of 33 from the image alone); 4 of 14 on 6 September (2 from the image alone), 7 of 19 on 14 September (5). The message of 6 September is known whole from its repeat of 21 September in another key ([tolentino1875b](../tolentino1875b/NOTES.md)); its sentences here are built from that repeat, not from this key. The copies are full of wrong letters. All the other words but one are mended and stay holes; most mends have support from outside the telegram (the repeat for the first telegram, printed reports of the same fight in other words for the second). One place name is open. The folder is offered as a first decoding and as key material: the key, its tests and the evidence for each word are below. No person has checked the images.
+Status: read in part. Three telegrams: 29 August and 14 September 1875 are read with the help of clear texts of the time; 6 September is decoded, not read. Found and first decoded by Andrew Beling, with AI agents, 26 Dec 2026. The key alone gives 11 of 33 cipher words in the two telegrams of September (7 of 33 from the image alone); 4 of 14 on 6 September (2 from the image alone), 7 of 19 on 14 September (5). Since 1 January 2027 the clear text of the repeat of 21 September 1875 (issue #5895) gives ten more words of 14 September: 17 of 19. The message of 6 September is known whole from its repeat of 21 September in another key ([tolentino1875b](../tolentino1875b/NOTES.md)); its sentences here are built from that repeat, not from this key. The copies are full of wrong letters. On 6 September all the other words are mended and stay holes, on 14 September two; most mends have support from outside the telegram (the repeat for the first telegram, printed reports of the same fight in other words for the second). The place name of 14 September is *Ixcatón*, probably Ixcatán. The folder is offered as a first decoding and as key material: the key, its tests and the evidence for each word are below. No person has checked the images.
+
+1 January 2027: 1 more telegram (issue #5895; 1 read), in the section "One more telegram in the mislaid key, 29 August 1875". All 3 texts of the folder: 2 read, 1 decoded, not read; 27 of 29 cipher words (93.1%), the decoded ones left out.
 
 | | reading | English | output of the key | word by word | transcription |
 |---|---|---|---|---|---|
@@ -11,7 +13,7 @@ Status: decoded, not read (Andrew Beling, with AI agents, 26 Dec 2026): 11 of 33
 
 **6 September.** Colonel Yparra asks to be separated from the 23rd, probably the battalion. His letter leaves tomorrow. If the Government says no, it had better summon the colonel to Mexico City by telegraph.
 
-**14 September.** An auxiliary force from the sierra, on its way to join an operation, attacked the federal garrison of Santiago (Ixcuintla) at six in the morning and was beaten. Tolentino asks for troops by way of La Yesca.
+**14 September.** An auxiliary force from Ixcatón in the sierra, on its way to join an operation, attacked the federal garrison of Santiago (Ixcuintla) at six in the morning and was beaten. Tolentino asks for troops by way of La Yesca.
 
 ## The documents
 
@@ -44,6 +46,8 @@ The last four, in italics, rest on mended words only: *fuerza*; *Santiago*, *per
 Example: `h k o o b d l h l` = d-e-r-r-o-t-a-d-a, *derrotada*.
 
 **Cover words.** In the clear part some words do not mean what they say; see below. A pair of numbers stands for a number: *19, 16* is *veintitrés* in the repeat.
+
+**Changed on 1 January 2027** by the clear text of the telegram of 29 August (issue #5895): `j` = f (*formada*, *fuerzas*) and `z` = z go into the key ([key_5895.tsv](key_5895.tsv)); `t` = f above rests on slips only. `n` = g and `u` = m are confirmed. Open: `s` is q in *tranquilidad* but m in *moverlas* and *elementos*; `u` is v in *moverlas*; `x` = z (*Fuerza*) is a doubt.
 
 ## How it was found, and could it be an accident?
 
@@ -80,6 +84,21 @@ So 13 of the 14 words of 6 September are given whole by one telegram or the othe
 
 ## The mended words of 14 September
 
+*Recount of 1 January 2027.* The telegram of 21 September 1875 in the key of [tolentino1875b](../tolentino1875b/NOTES.md) (11134 pp. 94-95) repeats this message and has a clear text of the time (p. 96). Of the twelve words below it gives ten: *Fuerza*, *Ixcatón*, *Santiago* (twice), *persiguen*, *tranquilidad*, *evitar*, *ramificación*, *Yesca* and *secciones*. Two stay holes, because the repeat is garbled there: the first *sierra*, and *pueblos* (repeat: *pues*). What it settles of the points that were open here:
+
+| open here | the repeat of 21 September |
+|---|---|
+| place name `axmbdle` | *Ixcatón*, in cipher and in the clear copy; probably Ixcatán |
+| *felices* | *muertos* (dead) |
+| *suerte* | *prisionero* (prisoner) |
+| *mgos y ruido* | *armas y caballos* (arms and horses) |
+| *cuidado* | *combinación* (combined operation) |
+| *víctimas* | probably *batallón*; the repeat has `colofje`, garbled |
+| 20, 14 and 19, 15 | 14 and 25 |
+| the date | the repeat calls it the telegram "of the thirteenth" |
+
+Colonel *Yparra* of 6 September is probably Colonel Juan N. Ibarra, who signs in the same file (contributor). The table below is the state before the recount.
+
 | word | cipher | the key gives | what is wrong | support |
 |---|---|---|---|---|
 | Fuerza | Ti8oxl | fu?rxa | 8 for k; x for z | "viniendo con fuerza que se le pidió" in print |
@@ -102,7 +121,7 @@ So 13 of the 14 words of 6 September are given whole by one telegram or the othe
 
 We found no rule, so no mended word is counted. A rule would not change that: a mended word stays a hole in the count.
 
-**The place name `axmbdle`** (the key gives *pxcotan*) is open. The force came "from" it and it belonged to the sierra. [place.py](place.py) enciphers place names of the region with this key and counts the changes needed. Its list comes from a search of the capitalised words in Nathaniel Morris's thesis, "'The World Created Anew': Land, Religion and Revolution in the Gran Nayar Region of Mexico" (DPhil, Oxford, 2015), which ran on a copy that is not in this repository, and from names added by hand. *Ixcatán* (San Pedro Ixcatán), *Ocotán* and *Peyotán* (San Juan Peyotán) each need two changes, and so does *Jocotán*. Nothing decides among them.
+**The place name `axmbdle`** (the key gives *pxcotan*) was open until 1 January 2027: it is *Ixcatón* in the repeat of 21 September. The force came "from" it and it belonged to the sierra. [place.py](place.py) enciphers place names of the region with this key and counts the changes needed. Its list comes from a search of the capitalised words in Nathaniel Morris's thesis, "'The World Created Anew': Land, Religion and Revolution in the Gran Nayar Region of Mexico" (DPhil, Oxford, 2015), which ran on a copy that is not in this repository, and from names added by hand. *Ixcatán* (San Pedro Ixcatán), *Ocotán* and *Peyotán* (San Juan Peyotán) each need two changes, and so does *Jocotán*. Nothing decides among them.
 
 ## What was happening
 
@@ -133,21 +152,44 @@ The telegram of 6 September is counted at 14 words: *algl* is two words, *a* and
 ## Transcription doubts
 
 - 6 September, every letter given as g - read: g; q equally possible: in this hand g and q have the same straight tail, as the q of the clear *que* just before `glrk` on the same line and in the line above, and the g of the clear *telégrafo* (line 8), show; the second copy has q. g gives *sale*, *solicita* and *esa*. The value g = s is fixed independently of these words by *restos*, *secciones* and *sierra* of 14 September, and only s gives sense here. Under the rule for doubtful signs (few shapes on the image, a key fixed elsewhere, one sensible reading) *sale* and *solicita* are counted; checked: image, decode, independent transcription. The count from the image alone leaves them out.
-- 6 September, the o's that are the 3rd letter of line 3 (the 3rd of `mbobekr`) and the 10th letter of line 4 (the 5th of `gkelolmfbe`) - read: o, with a small cross above and to the right of each; the letter itself is not in doubt and gives r as wanted; the mark is not explained. Neither transcription recorded it at first; both are noted now.
-- 6 September, clear word *expreso* (line 1) - read: expreso, as the first copy had it; the transcription had *espreso*, which is the spelling of the repeat of 21 September. Not counted.
-- 14 September, 1st word `Ti8oxl`, fifth letter - read: x; a possible (the first copy has a, the second x or a); the word is a hole in any case; checked: image, independent transcription.
+- 6 September, the o's that are the 3rd letter of line 3 (the 3rd of `mbobekr`) and the 10th letter of line 4 (the 5th of `gkelolmfbe`) - read: o, with a small cross above and to the right of each; the letter itself is not in doubt and gives r as wanted; the mark is not explained; checked: image, decode, independent transcription. Neither transcription recorded it at first; both are noted now.
+- 6 September, clear word *expreso* (line 1) - read: expreso, as the first copy had it; the transcription had *espreso*, which is the spelling of the repeat of 21 September; checked: image, independent transcription, decode does not apply (a clear word). Not counted.
+- 14 September, 1st word `Ti8oxl`, fifth letter - read: x; a possible (the first copy has a, the second x or a); the repeat of 21 September gives the word, *fuerza*; checked: image, decode (neither letter gives its *z*), independent transcription.
 - 14 September, 2nd word, third letter - read: x; s possible; x gives *auxiliar*; checked: image, decode, independent transcription.
 - 14 September, *gkmmfbekg*, seventh letter - read: e; c possible; e gives *secciones*; checked: image, decode, independent transcription.
-- 14 September, *axmbdle*, last letter - read: e; c, s or o possible; the word is open in any case; checked: image, decode, independent transcription.
+- 14 September, *axmbdle*, last letter - read: e; c, s or o possible; the word is *Ixcatón* in the repeat; checked: image, decode, independent transcription.
 - 14 September, *glcdslnd*, *dolesinctclh* and *olcfffmbmbcfbe*, the letters given as c - read: c; e possible in the first and the last; the words are holes in any case; checked: image, decode, independent transcription.
 - 14 September, *fkgnil* - read: n and a dotted i; m is wanted; checked: image, decode, independent transcription. The word is a hole.
 - 14 September, clear word *mgos* - read: mgos; migas or mgas possible; not a cipher word; checked: image, decode, independent transcription.
 
+## One more telegram in the mislaid key, 29 August 1875 (issue #5895)
+
+Added on 1 January 2027 from issue #5895 (tox5tox5, with Claude, CC BY 4.0). [Reading](reading_5895.md) · [English](translation_5895.md) · [transcription](transcription_5895.txt) · [word by word](words_5895.tsv) · [check](decode_5895.py) · [new signs](key_5895.tsv)
+
+It is the earliest known in this key and has a clear text of the time. It confirms `n` = g and `u` = m, and gives `j` = f and `z` = z. Four of its ten words come straight from the key and six from the clear text. Cover words here: *movimiento* for *recursos*, *espigas* for *gavillas*, *viento* for *telégrafo*. Open: whether `s` is m (*moverlas*, *elementos*) or q (*tranquilidad*), and whether `u` is also v (*moverlas*).
+
+| page | from, to | place, date | clear text of the time | signs | cipher words | from the key | from the clear text | holes | state |
+|---|---|---|---|---|---|---|---|---|---|
+| [11134 p. 87](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11134.pdf#page=87) | Gen. Francisco Tolentino to the Minister of War | Tepic, 29 August 1875 | p. 86 | 65 | 10 | 4 | 6 | 0 | read |
+
+Together: 65 signs, 10 cipher words, 4 from the key, 6 more from a clear text of the time, 0 holes (10 of 10, 100.0%).
+
+Words that the signs do not give exactly (in brackets what the key gives):
+
+- 11134 p. 87: *fuerzas* (fuerzazn), *auxiliares* (autil?res), *listas* (lisoas), *moverlas* (qomerlas), *elementos* (leqentos), *por* (fuor)
+
+Checks:
+
+- The key was run over all the signs by script (decode_5895.py --check): the counts are in the table. A word with a wrong, missing or supplied letter is a hole, unless a clear text of the time gives it.
+- The scan was not compared in the review; the transcription is the contributor's.
+- No person has checked the images or the texts. The printed literature and DECODE were not searched for these telegrams.
+
+Credit: tox5tox5, with Claude (Anthropic) (issue #5895): the copies, the readings and the translations. Images: AHSEDENA, Memórica México (linked, not copied).
+
 ## Remaining gaps
 
-- **21 mended words** (10 of 6 September, 11 of 14 September) - blocker: needs-physical-access; the wrong letters stand plainly on the only known copies. Tolentino's own drafts or the Tepic telegraph office's copies would settle them. We know of none online. Searched: exp. 10844 (all 63 pages) and 10846 (39 pages), and the AHSEDENA files on Memórica that we looked through for the Tepic and Lozada campaigns (10903, 10904, 10905, 10944, 10973, 10982, 11723, 11724, 11725, 11730; all of 1873-1874) and most of the neighbouring files 10840-10854 (10841 and 10842 only in part); none holds Tepic traffic of 1875 besides 10844. Not looked through: 10830 and 10833 (telegrams of Jalisco, 1869-1881), 11875 (orders to General Bernardo Reyes) and 11216 (military lines, 1875).
-- **The place name `axmbdle`** - blocker: needs-physical-access; the same drafts, or a list of the auxiliaries that Tolentino had called up in September 1875.
-- **The cover words *cuidado*, *víctimas*, *mgos*, *ruido* and the pairs 20, 14 and 19, 15** - blocker: no-key-material; another telegram in Tolentino's key of 1875, or the key itself. They stand in the clear part and are not in the count.
+- **12 mended words** (10 of 6 September; *sierra* and *pueblos* of 14 September) - blocker: needs-physical-access; the wrong letters stand plainly on the only known copies. Tolentino's own drafts or the Tepic telegraph office's copies would settle them. We know of none online. Searched: exp. 10844 (all 63 pages) and 10846 (39 pages), and the AHSEDENA files on Memórica that we looked through for the Tepic and Lozada campaigns (10903, 10904, 10905, 10944, 10973, 10982, 11723, 11724, 11725, 11730; all of 1873-1874) and most of the neighbouring files 10840-10854 (10841 and 10842 only in part); none holds Tepic traffic of 1875 besides 10844. Not looked through: 10830 and 10833 (telegrams of Jalisco, 1869-1881), 11875 (orders to General Bernardo Reyes) and 11216 (military lines, 1875).
+- **The cover word *víctimas*** - blocker: no-key-material; probably *batallón*. The other cover words and the number pairs are closed. They stand in the clear part and are not in the count.
 
 ## Escalation
 
@@ -156,4 +198,4 @@ The telegram of 6 September is counted at 14 words: *algl* is two words, *a* and
 - [x] known-keys: the 1877 word code of ogazon1877 is of another kind. The other Tolentino items in the catalogue are codes of 1877 and 1878 (11497, 11498, 11482) and a telegram of 3 June 1879 (11503) that ends in the letter groups *joksgs, pljlxge, Gsgav*; this key gives *?reqsq ?a?axsn sqsp?* for them, so it is not that key ([control.py](control.py)). The other cipher telegrams in exp. 10844 (pp. 18-19, 44-58) are number ciphers of 1871-1872, of another kind.
 - [x] print: the newspapers of the Hemeroteca Nacional Digital de México were searched for Tolentino, Tepic, Santiago Ixcuintla, Yesca, Ixcatán, Parra and Iparra, 1875-1876. The search depends on machine-read text, so a print can have been missed. Web searches gave nothing. Not reached: the UNAM theses on Tepic in these years.
 - [x] key-rebuild: free search and shuffled controls (control.py).
-- [x] retry: every mended word was tried again from the image and the key before this was written.
+- [x] retry: on 1 January 2027 with the clear text of the repeat; before, every mended word was tried again from the image and the key before this was written.

@@ -563,6 +563,41 @@
     "image_quality": "good",
     "notes": "Copied from the image by the contributor's agent. Not compared with the scan in the review. No person has checked it."
    }
+  },
+  {
+   "id": "11288 p. 209",
+   "read": "read",
+   "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.4/11288, PDF p. 209",
+   "date": "1876-09-04",
+   "year": 1876,
+   "country": "Mexico",
+   "route": "San Luis Potosí -> Mexico City",
+   "places": {
+    "from": "San Luis Potosí",
+    "to": "Mexico City"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false
+   },
+   "length": {
+    "tokens": 19,
+    "distinct": 10,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription_5892.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11288.pdf#page=209",
+    "image_quality": "good",
+    "notes": "Copied from the image by the contributor's agent. Not compared with the scan in the review. No person has checked it."
+   }
   }
  ],
  "system": {
@@ -609,7 +644,7 @@
    "claude-opus-5-5"
   ],
   "first_date": "2026-12-26",
-  "last_date": "2026-12-27"
+  "last_date": "2027-01-01"
  },
  "solution": [
   {
@@ -747,7 +782,18 @@
    "what": "7 more telegram(s) (issues #5683 and #5730) run through the key by script: 102 of 148 cipher words straight from the key, 2 more from the clear texts of the time, 44 holes.",
    "result": "worked"
   },
-  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 4 texts now read; class stays read in part. No word was read or counted again.", "result": "partial"}
+  {
+   "date": "2027-01-01",
+   "kind": "verification",
+   "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 4 texts now read; class stays read in part. No word was read or counted again.",
+   "result": "partial"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "verification",
+   "what": "1 more telegram(s) (issue #5892) run through the key by script: 4 of 4 cipher words straight from the key, 0 more from the clear texts of the time, 0 holes.",
+   "result": "worked"
+  }
  ],
  "outcome": {
   "validation": {
@@ -769,10 +815,10 @@
    "transcription",
    "key recovered"
   ],
-  "fraction_read": 0.7778,
+  "fraction_read": 0.7808,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "Image alone 116 of 161 (72.0%); with 16 signs settled by context (listed in NOTES.md) 132 of 161 (82.0%): 121 from the key and 11 given by the clear copies of the time (s0930 9, s0919 2); 27 holes and 2 unread words. docs/_replay.py: 124 exact, 35 marked (adjacent bracketed words merged), 2 unread, 0 unmarked. | With the telegrams added on 31 December 2026 (decode_5683-5730.py --check: 92 of 127 cipher words): 224 of 288. Left out: 1 decoded, not read (12 of 21).",
+  "fraction_read_source": "Image alone 116 of 161 (72.0%); with 16 signs settled by context (listed in NOTES.md) 132 of 161 (82.0%): 121 from the key and 11 given by the clear copies of the time (s0930 9, s0919 2); 27 holes and 2 unread words. docs/_replay.py: 124 exact, 35 marked (adjacent bracketed words merged), 2 unread, 0 unmarked. | With the telegrams added on 31 December 2026 (decode_5683-5730.py --check: 92 of 127 cipher words): 224 of 288. Left out: 1 decoded, not read (12 of 21). | With the telegrams added on 1 January 2027 (decode_5892.py --check: 4 of 4 cipher words): 228 of 292.",
   "verification": [
    "contemporary decipherment",
    "key confirms",
@@ -831,6 +877,20 @@
     "who": "contemporary",
     "role": "key or decipherment used",
     "note": "Clear copies and decipherments of the time in the files, for 11364 p. 73."
+   },
+   {
+    "who": "tox5tox5",
+    "role": "solution",
+    "date": "2027-01-01",
+    "note": "The readings. With Claude (Anthropic); CC BY 4.0.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5892"
+   },
+   {
+    "who": "tox5tox5",
+    "role": "transcription",
+    "date": "2027-01-01",
+    "note": "Copies of the telegrams. With Claude (Anthropic); CC BY 4.0.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5892"
    }
   ],
   "gaps": [
@@ -1232,6 +1292,30 @@
      "reader_kind": "model",
      "date": "2026-12-31",
      "note": "Read in Spanish, clear and cipher together: the sense is clear, with gaps or doubtful words. Not compared with the scan in the review. No person has checked it."
+    }
+   },
+   {
+    "doc": "11288 p. 209",
+    "label": "4 September 1876, Hernández: the prisoners from here",
+    "state": "read",
+    "language": "es",
+    "transcription": "transcription_5892.txt",
+    "decryption": "decryption_5892.txt",
+    "reading": "reading_5892.md",
+    "reading_section": "## 4 September 1876, Hernández: the prisoners from here",
+    "cipher_markup": "**",
+    "translation": "translation_5892.md",
+    "summary": "He asks to send the prisoners held at San Luis to the capital.",
+    "cipher_words": 4,
+    "holes": 0,
+    "read_share": 1.0,
+    "note": "4 of 4 cipher words straight from the key, 0 holes.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5892 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2027-01-01",
+     "note": "Read in Spanish, clear and cipher together: whole sentences. Not compared with the scan in the review. No person has checked it."
     }
    }
   ]

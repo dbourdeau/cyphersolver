@@ -108,6 +108,78 @@
     "image_quality": "good",
     "notes": "Copied from the image by the contributor's agent. Not compared with the scan in the review. No person has checked it."
    }
+  },
+  {
+   "id": "11151 p. 11",
+   "read": "read",
+   "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.4/11151, PDF p. 11",
+   "date": "1875-09-18",
+   "year": 1875,
+   "country": "Mexico",
+   "route": "Durango -> Mexico City",
+   "places": {
+    "from": "Durango",
+    "to": "Mexico City"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "interlinear"
+    ],
+    "source": "Clear text of the time: on the sheet.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 55,
+    "distinct": 18,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription_5892.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11151.pdf#page=11",
+    "image_quality": "good",
+    "notes": "Copied from the image by the contributor's agent. Not compared with the scan in the review. No person has checked it."
+   }
+  },
+  {
+   "id": "11151 pp. 14-15",
+   "read": "read",
+   "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.4/11151, PDF pp. 14-15",
+   "date": "1875-09-18",
+   "year": 1875,
+   "country": "Mexico",
+   "route": "Durango -> Mexico City",
+   "places": {
+    "from": "Durango",
+    "to": "Mexico City"
+   },
+   "language": "Spanish",
+   "pages": 2,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "Clear text of the time: pp. 15 and 26.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 115,
+    "distinct": 21,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription_5892.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11151.pdf#page=14",
+    "image_quality": "good",
+    "notes": "Copied from the image by the contributor's agent. Not compared with the scan in the review. No person has checked it."
+   }
   }
  ],
  "system": {
@@ -153,7 +225,7 @@
    "Claude (Anthropic), version not stated"
   ],
   "first_date": "2026-12-31",
-  "last_date": "2026-12-31"
+  "last_date": "2027-01-01"
  },
  "solution": [
   {
@@ -181,7 +253,18 @@
    "what": "Statistical validation (docs/_validate.py): 364 tokens, 22 types, es-modern order 4: reading -2.472 per letter; random keys -7.409 (z 7.2); key annealed onto shuffled ciphertext best -4.224 (mean -4.385, z 16.6); annealer on the real text -2.466. Verdict: pass.",
    "result": "worked"
   },
-  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
+  {
+   "date": "2027-01-01",
+   "kind": "verification",
+   "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "verification",
+   "what": "2 more telegram(s) (issue #5892) run through the key by script: 24 of 28 cipher words straight from the key, 4 more from the clear texts of the time, 0 holes.",
+   "result": "worked"
+  }
  ],
  "outcome": {
   "validation": {
@@ -218,7 +301,10 @@
   "key": "partial",
   "method": "key recovered based on adjacent plaintext",
   "method_basis": "The telegram of 22 August has a clear copy (11640 p. 140); the key taken from it reads the two of June.",
-  "key_file": "key.tsv",
+  "key_file": [
+   "key.tsv",
+   "key_5892.tsv"
+  ],
   "key_evidence": "The clear copy of the telegram of 22 August. The key then gives 21 of 28 and 6 of 6 words of the two telegrams of June.",
   "contribution": [
    "transcription",
@@ -228,10 +314,10 @@
    "contemporary decipherment",
    "statistical test"
   ],
-  "fraction_read": 0.8627,
+  "fraction_read": 0.9114,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "decode.py --check: 44 of 51 cipher words; 36 straight from the key, 8 more from clear texts of the time, 7 holes.",
+  "fraction_read_source": "decode.py --check: 44 of 51 cipher words; 36 straight from the key, 8 more from clear texts of the time, 7 holes. | With the telegrams added on 1 January 2027 (decode_5892.py --check: 28 of 28 cipher words): 72 of 79.",
   "provenance": "contributed",
   "credits": [
    {
@@ -258,6 +344,25 @@
     "who": "contemporary",
     "role": "key or decipherment used",
     "note": "Clear copies and decipherments of the time in the files, for 11640 pp. 138-139."
+   },
+   {
+    "who": "tox5tox5",
+    "role": "solution",
+    "date": "2027-01-01",
+    "note": "The readings. With Claude (Anthropic); CC BY 4.0.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5892"
+   },
+   {
+    "who": "tox5tox5",
+    "role": "transcription",
+    "date": "2027-01-01",
+    "note": "Copies of the telegrams. With Claude (Anthropic); CC BY 4.0.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5892"
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "Clear copies and decipherments of the time in the files, for 11151 p. 11; 11151 pp. 14-15."
    }
   ],
   "texts": [
@@ -331,6 +436,54 @@
      "reader_kind": "model",
      "date": "2026-12-31",
      "note": "Read in Spanish, clear and cipher together: the sense is clear, with gaps or doubtful words. Not compared with the scan in the review. No person has checked it."
+    }
+   },
+   {
+    "doc": "11151 p. 11",
+    "label": "18 September 1875, Carrillo: a local revolution is announced",
+    "state": "read",
+    "language": "es",
+    "transcription": "transcription_5892.txt",
+    "decryption": "decryption_5892.txt",
+    "reading": "reading_5892.md",
+    "reading_section": "## 18 September 1875, Carrillo: a local revolution is announced",
+    "cipher_markup": "**",
+    "translation": "translation_5892.md",
+    "summary": "A local revolution is announced; he has a force out at Cuencamé. The date on the sheet may be the 16th.",
+    "cipher_words": 8,
+    "holes": 0,
+    "read_share": 1.0,
+    "note": "7 of 8 cipher words straight from the key, 1 more from the clear text of the time, 0 holes.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5892 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2027-01-01",
+     "note": "Read in Spanish, clear and cipher together: whole sentences. Not compared with the scan in the review. No person has checked it."
+    }
+   },
+   {
+    "doc": "11151 pp. 14-15",
+    "label": "18 September 1875, Carrillo: a rising at Nazas",
+    "state": "read",
+    "language": "es",
+    "transcription": "transcription_5892.txt",
+    "decryption": "decryption_5892.txt",
+    "reading": "reading_5892.md",
+    "reading_section": "## 18 September 1875, Carrillo: a rising at Nazas",
+    "cipher_markup": "**",
+    "translation": "translation_5892.md",
+    "summary": "A rising at Nazas against the governor and legislature, led by the former colonel Susano Ortiz; he asks for orders.",
+    "cipher_words": 20,
+    "holes": 0,
+    "read_share": 1.0,
+    "note": "17 of 20 cipher words straight from the key, 3 more from the clear text of the time, 0 holes.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5892 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2027-01-01",
+     "note": "Read in Spanish, clear and cipher together: whole sentences. Not compared with the scan in the review. No person has checked it."
     }
    }
   ],

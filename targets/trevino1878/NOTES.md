@@ -2,6 +2,8 @@
 
 Status: read in part. 111 of 134 cipher words are sure (83 %) in the first four telegrams; nine more were added later (issues #5240, #5525 and #5676, below). The key passed a held-out test. No person has checked the images or the readings.
 
+1 January 2027: 13 more telegrams (issue #5906; 13 read), in the section "Thirteen more telegrams, April and May 1878". All 26 texts of the folder: 23 read, 2 read in part, 1 decoded, not read; 990 of 1037 cipher words (95.5%), the decoded ones left out.
+
 31 December 2026: 1 more telegram (issue #5676; 1 read), in the section "One more telegram, January 1879".
 
 Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, on Memórica México. The scans are linked,
@@ -120,13 +122,61 @@ Checks:
 
 Credit: tox5tox5, with Claude (Anthropic) (issue #5676): the copies, the readings and the translations. Images: AHSEDENA, Memórica México (linked, not copied).
 
+## Thirteen more telegrams, April and May 1878 (issue #5906)
+
+Added on 1 January 2027 from issue #5906 (tox5tox5, with Claude, CC BY 4.0). [Reading](reading_5906.md) · [English](translation_5906.md) · [transcription](transcription_5906.txt) · [word by word](words_5906.tsv) · [check](decode_5906.py) · [new signs](key_5906.tsv)
+
+Twelve of them have the Ministry's clear text beside them. Some of these were used to make the key and three were the held-out test above, so this count is no new test of it. The transcriptions of the three test sheets (984 numbers) were made independently; they differ from these in four places. 47 = rr (*parras* twice, *machorro*, *sierra*) is probable. The cipher corrects the Ministry in three places without a slip: *remitieron* (6 May), *hoy emprendo marcha*, and *destacar las de Linares reforzándolas* (4 May). On 24 May a name comes out as *craeenas*; the Ministry left a blank. *Cárdenas* is probable only, with two slips, and is a hole. The hunt notes of this repository (research/hunt_2026-12-23/mexico and mexico2) list the pages, with most of the clear copies.
+
+| page | from, to | place, date | clear text of the time | signs | cipher words | from the key | from the clear text | holes | state |
+|---|---|---|---|---|---|---|---|---|---|
+| [9919 pp. 4-5](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_9919.pdf#page=4) | Gen. Francisco Naranjo to the Minister of War | Monterrey, 3 April 1878 | pp. 2-3 | 461 | 85 | 73 | 9 | 3 | read |
+| [9922 pp. 3-4](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_9922.pdf#page=3) | Gen. Gerónimo Treviño to the Minister of War | Parras, 8 April 1878 | p. 2 | 288 | 56 | 44 | 11 | 1 | read |
+| [9919 p. 9](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_9919.pdf#page=9) | Gen. Francisco Naranjo to the Minister of War | Monterrey, 30 April 1878 | p. 11 | 108 | 19 | 17 | 2 | 0 | read |
+| [9922 pp. 19-20](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_9922.pdf#page=19) | Gen. Gerónimo Treviño to the Minister of War | Villa Matamoros, 3 May 1878 | p. 18 | 266 | 56 | 53 | 3 | 0 | read |
+| [9919 pp. 21-22](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_9919.pdf#page=21) | Gen. Francisco Naranjo to the Minister of War | Monterrey, 4 May 1878 | p. 23 | 502 | 94 | 85 | 9 | 0 | read |
+| [9919 p. 18](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_9919.pdf#page=18) | Gen. Francisco Naranjo to the Minister of War | Monterrey, 6 May 1878 | p. 16 | 237 | 45 | 36 | 9 | 0 | read |
+| [9919 pp. 32-33](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_9919.pdf#page=32) | Gen. Francisco Naranjo to the Minister of War | Monterrey, 9 May 1878 | p. 31 | 170 | 31 | 24 | 6 | 1 | read |
+| [9922 pp. 28-29](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_9922.pdf#page=28) | Gen. Gerónimo Treviño to the Minister of War | Monterrey, 18 May 1878 | pp. 26-27 | 291 | 54 | 40 | 13 | 1 | read |
+| [9922 p. 31](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_9922.pdf#page=31) | Gen. Gerónimo Treviño to the Minister of War | Monterrey, 19 May 1878 | p. 30 | 97 | 17 | 13 | 4 | 0 | read |
+| [9922 pp. 35-36](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_9922.pdf#page=35) | Gen. Gerónimo Treviño to the Minister of War | Monterrey, 22 May 1878 | pp. 33-34 | 345 | 66 | 52 | 13 | 1 | read |
+| [9922 p. 37](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_9922.pdf#page=37) | Gen. Gerónimo Treviño to the Minister of War | Monterrey, 24 May 1878 | none | 26 | 6 | 5 | 0 | 1 | read |
+| [9922 pp. 42-43](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_9922.pdf#page=42) | Gen. Gerónimo Treviño to the Minister of War | Monterrey, 28 May 1878 | pp. 40-41 | 407 | 79 | 64 | 15 | 0 | read |
+| [9922 pp. 48-49](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_9922.pdf#page=48) | Gen. Gerónimo Treviño to the Minister of War | Monterrey, 29 May 1878 | p. 47 | 340 | 72 | 50 | 20 | 2 | read |
+
+Together: 3538 signs, 680 cipher words, 556 from the key, 114 more from a clear text of the time, 10 holes (670 of 680, 98.5%).
+
+Words that the signs do not give exactly (in brackets what the key gives):
+
+- 9919 pp. 4-5: *rancho* (rchacho), *Lampazos* (lampaoaol), *rancheros* (rancherom), *rindieron* (rinderon), *algo* (ahgo) hole, *que* (qae), *ha* (la), *atencion* (atencog), *oriente* (oriehti), *falta* (llta) hole, *pone* (poie) hole, *condiciones* (dondiciones)
+- 9922 pp. 3-4: *igual* (iguall), *al* (ael), *sr* (sor), *aqui* (acti), *motivos* (sotivos), *espreso* (esprere) hole, *por* (po?), *correo* (coseo), *resultado* (vesultado), *persecucion* (persecucilla), *favorable* (favoraoale), *monterey* (moniierey)
+- 9919 p. 9: *Mendez* (ioendez), *fuerza* (fuehza)
+- 9922 pp. 19-20: *direccion* (doreccion), *detalles* (det?lles), *y* (z)
+- 9919 pp. 21-22: *Piedras* (oiedras), *es* (ps), *retraso* (reqraso), *este* (esve), *resto* (crosto), *atencion* (atenc?n), *Linares* (linires), *recibe* (reeibe), *puntualidad* (puntuanidad)
+- 9919 p. 18: *Martinez* (martin), *conducta* (conoucta), *viene* (v?one), *ayer* (oyer), *revoltosos* (revolltosos), *sentir* (sentit), *internado* (onternado), *de* (da), *mil* (nil)
+- 9919 pp. 32-33: *revoltosos* (r??oltosos), *sentir* (sentji), *Linares* (ainares), *sierra* (siea) hole, *compromisos* (cepromiqoj), *gobierno* (gobieino), *vez* (ve?)
+- 9922 pp. 28-29: *mando* (mandu), *Rodriguez* (rodriguei), *ya* (a), *marchado* (marfado), *acaudillados* (acaudilladorr), *Amador* (amadar), *movimiento* (movimieato), *revolucionario* (revorrucionario), *enemiga* (enmiga), *ninguno* (ningino), *parte* (prte), *Nuncio* (nunc?), *Negras* (fegras), *unread* (vrainado) hole
+- 9922 p. 31: *Feliciano* (aieliano), *mando* (mano), *veintidos* (veinridos), *teniente* (geniellte)
+- 9922 pp. 35-36: *a* (i) hole, *pasturas* (?asturarr), *siempre* (sierpte), *general* (genenal), *enemigo* (eaemigo), *cientoochenta* (cientbchensa), *hombres* (hombrcs), *enemigo* (enemego), *con* (com), *direccion* (direccmn), *general* (genenal), *Cuellar* (cuallar), *hagan* (hacan), *perseguirlos* (?erseguiialos)
+- 9922 p. 37: *Escobedo* (dscobedo) hole
+- 9922 pp. 42-43: *noticia* (oticia), *charco* (chareo), *escondido* (cscondijo), *buscar* (bujcar), *viene* (vifne), *este* (es?e), *mes* (ges), *dicho* (fo), *cuyo* (cuooo), *usted* (usteu), *cuidado* (cuidido), *Escobedo* (escscobedo), *Piedras* (piedrai), *ayudara* (a?udara), *noticias* (no?icias)
+- 9922 pp. 48-49: *Nuncio* (nunceo), *un* (?n), *Cardenas* (craeenas) hole, *conozco* (cono?co) hole, *ofertas* (oaier?as), *asegurandole* (asegurandcle), *gral* (graz), *el* (cl), *quitar* (qditar), *yugo* (yago), *impuesto* (ithuesto), *cierto* (ciertu), *falto* (galto), *patriotismo* (hatriotismo), *esas* (eas), *especies* (especiei), *perdida* (perdadp), *columnas* (columjas), *espedicionando* (espedocionando), *batir* (natir), *que* (qae), *preten* (preteh)
+
+Checks:
+
+- The key was run over all the signs by script (decode_5906.py --check): the counts are in the table. A word with a wrong, missing or supplied letter is a hole, unless a clear text of the time gives it.
+- The scans were not compared in the review; the transcription is the contributor's.
+- No person has checked the images or the texts. The printed literature and DECODE were not searched for these telegrams.
+
+Credit: tox5tox5, with Claude (Anthropic) (issue #5906): the copies, the readings and the translations. Images: AHSEDENA, Memórica México (linked, not copied).
+
 ## Remaining gaps
 
 - 23 words, 22 with a slip and one (que, 16 May) resting on a value learned later - blocker: no-key-material; the numbers on the forms do not give the word and the senders' drafts are not in the files
 
 ## Escalation
 
-- [x] siblings: files 9919, 9920 and 9922. Opened in the review of #3327: 9922 p. 37 (Treviño, 24 May 1878) reads with the key, *relativo* `dscobedo y los que lo acompañan` (Escobedo and those with him; not counted above). 9922 p. 75 (Treviño, Saltillo, 20 July 1878, 21 numbers) does not read with it; the Ministry noted on the sheet that not one word could be understood
+- [x] siblings: files 9919, 9920 and 9922. Opened in the review of #3327: 9922 p. 37 (Treviño, 24 May 1878) reads with the key, *relativo* `dscobedo y los que lo acompañan` (Escobedo and those with him; not counted above). 9922 p. 75 (Treviño, Saltillo, 20 July 1878, 21 numbers) does not read with it, but reads with the key of [trevino1879](../trevino1879/NOTES.md) (section there, 1 January 2027); the Ministry noted on the sheet that not one word could be understood
 - [x] clear-pages: the Ministry's drafts and answers in the three files; no clear text of these four telegrams in the pages opened
 - [x] known-keys: this key passed the held-out test; the keys compared are under Prior work
 - [x] print: Archivo del General Porfirio Díaz, vol. XXIX, May and 1-13 June 1878, searched by word in the UNAM text (review of #3327): none of these telegrams; p. 74 prints the order "A Treviño en clave", 15 May 1878, that the telegram of 16 May answers. HCPortal's register: no record

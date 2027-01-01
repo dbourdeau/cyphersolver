@@ -2,6 +2,8 @@
 
 Status: already solved. Both telegrams were read at the time, and their clear texts survive in Corona's own file at Guadalajara (11731): his clear draft of 5 July and the clear telegram of Ceballos that he forwarded on 19 July. This folder adds no new text. What it adds (Andrew Beling, with AI agents, 26 Dec 2026):
 
+1 January 2027: 4 more telegrams (issues #5893 and #5894; 4 read), in the section "Four more telegrams in the "clave Santacilia", January to October 1873". All 6 texts of the folder: 6 read; 48 of 50 cipher words (96.0%).
+
 - **the key.** The letter table of the cipher the file calls "clave Santacilia", rebuilt by script from eight telegrams (nine sheets) whose clear text survives from the time. The cipher is not otherwise in the repository; [corona1871](../corona1871/NOTES.md) is a different table.
 - **its tests.** Each key telegram read with a key made from the others: 735 of 773 letters agree. And a test reading of the two telegrams of 5 and 19 July, made with the key before the clear texts were found. That order rests on the contributor's record; it was not frozen, so it is not a held-out test.
 - **the transcriptions** of the two telegrams (twice, the second time blind) and of the key sheets.
@@ -123,6 +125,35 @@ The two passages were copied from the images by one AI agent and again by anothe
 - 24 26 in *sierra* (11730 p. 14) - read: 24 26; both plain, though the word wants two numbers for r; the same in Corona's cipher copy; checked: image, decode, independent transcription, sender's copy.
 
 Both stand in the two words already counted as holes, so the count from certain signs alone is the same: 6 of 8.
+
+## Four more telegrams in the "clave Santacilia", January to October 1873 (issues #5893 and #5894)
+
+Added on 1 January 2027 from issues #5893 and #5894 (tox5tox5, with Claude, CC BY 4.0). [Reading](reading_5893-5894.md) · [English](translation_5893-5894.md) · [transcription](transcription_5893-5894.txt) · [word by word](words_5893-5894.tsv) · [check](decode_5893-5894.py) · [new signs](key_5893-5894.tsv)
+
+All four have a clear text of the time. They give 1 = u, 273 = *un*, 91 = *gavilla* and 158 = *jefe político*, and they confirm 38 = m. 278 is *sexto* here and *seis* in the older telegram: it stands for the number six in both. The telegram of 8 August exists twice, as the sender's copy at Guadalajara and as received; it is counted once. For 8 October the letters are written over the numbers in file 11102, p. 104. His telegram of 12 August is in another key: [corona1873aug](../corona1873aug/NOTES.md).
+
+| page | from, to | place, date | clear text of the time | signs | cipher words | from the key | from the clear text | holes | state |
+|---|---|---|---|---|---|---|---|---|---|
+| [10912 p. 6](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_10912.pdf#page=6) | E. Benítez, for Gen. Ramón Corona to the Minister of War | Mexico City, 4 January 1873 | p. 4 | 29 | 5 | 4 | 1 | 0 | read |
+| [11082 p. 31](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11082.pdf#page=31) | Gen. Ramón Corona to the Minister of War | Guadalajara, 8 August 1873 | p. 33 | 114 | 16 | 15 | 1 | 0 | read |
+| [11082 p. 40](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11082.pdf#page=40) | the Minister of War, Ignacio Mejía to Gen. Ramón Corona | Mexico City, 11 August 1873 | p. 41 | 92 | 16 | 14 | 2 | 0 | read |
+| [11084 p. 9](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11084.pdf#page=9) | Gen. Ramón Corona to the Minister of War | Guadalajara, 8 October 1873 | over the cipher, in 11102 p. 104 | 37 | 5 | 5 | 0 | 0 | read |
+
+Together: 272 signs, 42 cipher words, 38 from the key, 4 more from a clear text of the time, 0 holes (42 of 42, 100.0%).
+
+Words that the signs do not give exactly (in brackets what the key gives):
+
+- 10912 p. 6: *batallón* (batalon)
+- 11082 p. 31: *no* (qo)
+- 11082 p. 40: *indultos* (indul?os), *causas* (ceusas)
+
+Checks:
+
+- The key was run over all the signs by script (decode_5893-5894.py --check): the counts are in the table. A word with a wrong, missing or supplied letter is a hole, unless a clear text of the time gives it.
+- The scans were not compared in the review; the transcription is the contributor's.
+- No person has checked the images or the texts. The printed literature and DECODE were not searched for these telegrams.
+
+Credit: tox5tox5, with Claude (Anthropic) (issues #5893 and #5894): the copies, the readings and the translations. Images: AHSEDENA, Memórica México (linked, not copied).
 
 ## Remaining gaps
 

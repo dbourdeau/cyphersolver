@@ -72,13 +72,13 @@
 <div class="callout glance">
 <p class="gl-top"><strong>At a glance</strong><span class="gl-res">Key from external plaintext &middot; complete (60% of cipher words sure, not the sign count)</span></p>
 <dl>
-  <dt>The telegram</dt><dd>In Spanish, from General Carlos Fuero at Monterrey to the Minister of War, Ignacio Mej&iacute;a. Most of it is in clear. One passage has 32 numbers.</dd>
+  <dt>The telegram</dt><dd>In Spanish, from General Carlos Fuero at Monterrey to the Minister of War, Ignacio Mej&iacute;a. Most of it is in clear. One passage has 32 numbers. Two telegrams added on 1 January 2027 are <a href="#more0101">below</a>.</dd>
   <dt>Where</dt><dd>Archivo Hist&oacute;rico de la Secretar&iacute;a de la Defensa Nacional, Operaciones Militares, <a href="https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11632.pdf#page=24" rel="noopener">exp. XI/481.4/11632, PDF p. 24</a> (f. 21), via Mem&oacute;rica M&eacute;xico. Formerly our catalogue entry 11500.</dd>
   <dt>The cipher</dt><dd>One number for each letter, without word breaks. 33 stands for ll.</dd>
   <dt>How it was deciphered</dt><dd>With the values of three other telegrams of Fuero, which can be set against their clear text.</dd>
   <dt>What it says</dt><dd>Yesterday Porfirio [D&iacute;az] and [Manuel] Gonz&aacute;lez arrived at Brownsville.</dd>
   <dt>Still open</dt><dd>Two of the five cipher words have a slip: <i>Broasvill</i>, and the last letter of <i>Gonz&aacute;lez</i>.</dd>
-  <dt>Credit</dt><dd>Feng-Yi (Hamilton) Wang, with Gemini: transcription, key, reading and translation (<a href="https://github.com/dbourdeau/cyphersolver/pull/3582" rel="noopener">PR #3582</a>). Daniel Bourdeau: catalogue entry, the list of sibling telegrams, and a first reading in the search of 23 December 2026, which the catalogue did not yet show. The two readings agree. Brice Dudout pointed this out.</dd>
+  <dt>Credit</dt><dd>Feng-Yi (Hamilton) Wang, with Gemini: transcription, key, reading and translation (<a href="https://github.com/dbourdeau/cyphersolver/pull/3582" rel="noopener">PR #3582</a>). Daniel Bourdeau: catalogue entry, the list of sibling telegrams, and a first reading in the search of 23 December 2026, which the catalogue did not yet show. The two readings agree. Brice Dudout pointed this out. The telegrams added on 1 January 2027: tox5tox5, with Claude (<a href="https://github.com/dbourdeau/cyphersolver/issues/5892" rel="noopener">#5892</a>, CC BY 4.0).</dd>
 </dl>
 </div>
 
@@ -107,6 +107,21 @@
 <li>So 3 of 5 cipher words are exact. By our rule for very short texts, a text with no more than two gaps still counts as read.</li>
 <li>The value 33 for ll rests on the telegram of 20 February alone.</li>
 </ul>
+
+<h2 id="more0101">The arrest of General Cortina, June and July 1875 (1 January 2027)</h2>
+<p>tox5tox5 found that Fuero used the same key half a year earlier (<a href="https://github.com/dbourdeau/cyphersolver/issues/5892" rel="noopener">#5892</a>). The two telegrams are about the arrest of General Juan N. Cortina. Neither has a clear text. On 22 June 1875:</p>
+<blockquote><p>By stage-coach, with an aide, I send to Matamoros orders and all the instructions needed for the success of your telegram of the 18th, which I received today. I think it right to let you know that there will be some difficulties in seizing Cortina: more than ten days ago he left his ranch, and he has armed men, so that I believe it will end in his death; the same if, once he is seized, his people should raise a riot, which is very likely. It may also happen that Parras [?] with another difficulty, which is that he cannot move without the knowledge of Cristo; in case Cortina does not go to Matamoros, I shall see how I can settle this.</p></blockquote>
+<p>Six words of this one have a slip. <i>Parras</i> and <i>Cristo</i> stand in the cipher as names; we do not know who or what they are. On 1 July Cortina is in prison:</p>
+<blockquote><p>General Cortina has been put in prison. They are trying to raise the people. I have ordered that, if it comes to that, he be shot, to avoid greater evils, and that the rioters be attacked if that measure does not hold them back. The schooner "Juárez" has not yet reached Bagdad.</p></blockquote>
+<div class="tablewrap"><table>
+<thead><tr><th>Date</th><th>Sender</th><th>What it says</th><th>Page</th><th>Cipher words</th><th>From the key</th><th>Clear copy</th><th>Open</th></tr></thead>
+<tbody>
+<tr><td>22 June 1875</td><td>Gen. Carlos Fuero</td><td>He sends orders to Matamoros to seize Cortina, who has armed men; it may end in his death.</td><td><a href="https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11156.pdf#page=27" rel="noopener">11156 pp. 27&ndash;28</a></td><td>24</td><td>18</td><td>0</td><td>6</td></tr>
+<tr><td>1 July 1875</td><td>Gen. Carlos Fuero</td><td>Cortina is in prison; he has ordered that he be shot if the people rise.</td><td><a href="https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11156.pdf#page=35" rel="noopener">11156 p. 35</a></td><td>5</td><td>5</td><td>0</td><td>0</td></tr>
+<tr><td><b>All</b></td><td></td><td></td><td></td><td><b>29</b></td><td><b>23</b></td><td><b>0</b></td><td><b>6</b></td></tr>
+</tbody></table></div>
+<p>By script, the key gives 23 of the 29 cipher words, and 6 stay open. With the older telegrams that makes 26 of 34 words. We did not compare the signs with the scans, and no person has checked them or the readings (<a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/fuero1876/NOTES.md">notes</a>).</p>
+<p>The figures in the older sections above are for the older telegrams only.</p>
 
 <!-- texts:start -->
 <h2 id="texts">Full texts</h2>

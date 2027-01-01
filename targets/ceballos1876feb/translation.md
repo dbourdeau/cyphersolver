@@ -8,18 +8,16 @@ I received your cipher telegram of today. There is no doubt that this is a movem
 
 ## 16 June 1876, Cañedo: senators, and a marriage to prevent
 
-Read in part: 3 of 16 cipher words are not sure.
-
-The absent senators have been called to make up a quorum next Monday. All [is going] well. I shall be grateful to you if you do not grant the request to marry [23] against the wish of the parents; [22 37] the daughter, a minor, of Germán Barba, my friend.
+The absent senators have been called to make up a quorum next Monday. All [is going] well. I shall be grateful to you if you do not grant the request to marry against the wish of the parents; [22 37] the daughter, a minor, of Germán Barba, my friend.
 
 ## 9 July 1876, Cañedo: no popular demonstrations
 
-Decoded, not read: a draft, not a reading.
+Read in part: 6 of 16 cipher words are not sure.
 
-It would not be fitting that [23 22 76 8] popular demonstrations should be held in favour of the decision of [29].
+It would not be fitting that popular demonstrations should be held [22: in] the State in favour of the decision of [29].
 
 ## 8 August 1876, Lerdo: a doctor and an accountant of the customs
 
 Decoded, not read: a draft, not a reading.
 
-The matter of your message having been duly considered, [...]. The difficulty of [13] has been weighed, for want of [...], and because it would prejudge [...] revolution [...]. The advisability of moving [97 104] can be foreseen, and with that in mind it seemed fitting to name Doctor N. Pérez [86], and at the same time Alfaro accountant of the custom house. I have already written to [92 88], awaiting your opinion on [75] moving [97 104].
+The matter of your message having been duly considered, [...] Tepic. The difficulty of [13] has been weighed, for want of a law, and because it would prejudge [...] revolution [...]. The advisability of moving [97 104] can be foreseen, and with that in mind it seemed fitting to name Doctor N. Pérez [86], and at the same time Alfaro accountant of the custom house. I have already written by [88], awaiting your opinion on [75] moving [97 104].

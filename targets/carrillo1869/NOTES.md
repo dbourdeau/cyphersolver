@@ -2,6 +2,8 @@
 
 Status: read in part, open avenues
 
+1 January 2027: 3 more telegrams (issue #5896; 3 read), in the section "Three more telegrams, January 1870". All 4 texts of the folder: 4 read; 185 of 214 cipher words (86.4%).
+
 Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
 
 - **Strict word-level replay:** `173/202` cipher words exact (`85.6%`), `29` marked words (`holes: 29`), `0.0%` unmarked differences (`docs/_replay.py carrillo1869 --check`). Because strict word-level agreement is below the 95% read bar, this folder is classified as **`read in part`** (see below for the breakdown of the 29 marked words into 23 single-token one-digit slips vs 6 other errors, against Narváez's printed table).
@@ -68,6 +70,32 @@ Under the strict replay count (`29` holes, `173/202 = 85.6%`), the state is **`r
 
 - `49` (`10846` p. 10, line 5, first number) - read: 49; checked: image, decode, transcription; the first figure is overwritten, 1 or 4; the key needs 19 = *m*. Left open.
 - the six numbers where Brice Dudout's copy differed at first - read: as in transcription.txt; checked: image, decode, transcription; settled on the page scans (PR #4734).
+
+## Three more telegrams, January 1870 (issue #5896)
+
+Added on 1 January 2027 from issue #5896 (tox5tox5, with Claude, CC BY 4.0). [Reading](reading_5896.md) · [English](translation_5896.md) · [transcription](transcription_5896.txt) · [word by word](words_5896.tsv) · [check](decode_5896.py)
+
+All cipher words come from the key without a slip. Two senders are new in this key: A. Lancaster Jones and General Donato Guerra, both at Guadalajara. The initial of Carrillo in the first is J. or F. None has a clear text.
+
+| page | from, to | place, date | clear text of the time | signs | cipher words | from the key | from the clear text | holes | state |
+|---|---|---|---|---|---|---|---|---|---|
+| [9871 p. 13](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_9871.pdf#page=13) | J. Carrillo to the Minister of War | Guadalajara, 15 January 1870 | none | 22 | 3 | 3 | 0 | 0 | read |
+| [9871 pp. 41-42](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_9871.pdf#page=41) | A. Lancaster Jones to the Minister of War | Guadalajara, 19 January 1870 | none | 28 | 5 | 5 | 0 | 0 | read |
+| [9871 p. 99](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_9871.pdf#page=99) | Gen. Donato Guerra to the Minister of War | Guadalajara, 23 January 1870 | none | 27 | 4 | 4 | 0 | 0 | read |
+
+Together: 77 signs, 12 cipher words, 12 from the key, 0 more from a clear text of the time, 0 holes (12 of 12, 100.0%).
+
+Words that the signs do not give exactly (in brackets what the key gives):
+
+- none
+
+Checks:
+
+- The key was run over all the signs by script (decode_5896.py --check): the counts are in the table. A word with a wrong, missing or supplied letter is a hole, unless a clear text of the time gives it.
+- The scans were not compared in the review; the transcription is the contributor's.
+- No person has checked the images or the texts. The printed literature and DECODE were not searched for these telegrams.
+
+Credit: tox5tox5, with Claude (Anthropic) (issue #5896): the copies, the readings and the translations. Images: AHSEDENA, Memórica México (linked, not copied).
 
 ## Remaining gaps
 - **29 bracket-marked words across the 8 telegrams (`173/202 = 85.6%` exact, blocker: workable):** Every cipher span is read in full in sense, but 29 words contain telegraph-transmission or clerk slips on the fair copies (23 single-token one-digit slips + 6 multi-digit/transposition/omission/garble errors, listed above). No further cipher tokens remain undeciphered; all 29 spots have been verified on zoomed crops of the Memórica scans and independently collated against Brice Dudout's transcription.

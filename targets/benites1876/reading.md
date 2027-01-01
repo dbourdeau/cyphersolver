@@ -7,7 +7,7 @@
 # @L01: fuerza
 # @L02: s federales en esta
 # @L03: plaza e[n] número sufi
-# @L04: cie[n]te para aca[b]a
+# @L04: cie[n]te para acaba
 # @L05: r la [r]e[v]oluc[i]ón pero
 # @L06: no se muev[en] p[or] [fal]
 # @L07: [t]a de recu[r]s[o]s pues
@@ -39,7 +39,7 @@
 
 ## Continuous Spanish reading
 
-Fuerzas federales en esta plaza e[n] número suficie[n]te para aca[b]ar la [r]e[v]oluc[i]ón, pero no se muev[en] p[or] [falt]a de recu[r]s[o]s, pues hace mucho t[i]em[po] qu[e] el comerc[io] [b]usca prestado el [d]iari[o] [se ..] [adeuda] gruesa sum[a] no p[a]gada. Es[t]e elemento e[s]tá agotado; [g.. ..as] mer[o]dean hasta San [F]r[an]cisco de Apodaca; r[e]volución se rehará si n[o] se com[b]ate [e]n estos momentos que s[o]n preciosos. — ¿No podr[á] [us]ted mandar situar violentamente fondos para mover fuerzas? La situación es desespera[n]te; el Estado no puede más; la c[a]pital está dando má[s] de cien pesos diarios en forrajes para [f]uerzas federal[e]s. — [S]írvase [f]ijarse mucho en es[t]as indicaciones.
+Fuerzas federales en esta plaza e[n] número suficie[n]te para acabar la [r]e[v]oluc[i]ón, pero no se muev[en] p[or] [falt]a de recu[r]s[o]s, pues hace mucho t[i]em[po] qu[e] el comerc[io] [b]usca prestado el [d]iari[o] [se ..] [adeuda] gruesa sum[a] no p[a]gada. Es[t]e elemento e[s]tá agotado; [g.. ..as] mer[o]dean hasta San [F]r[an]cisco de Apodaca; r[e]volución se rehará si n[o] se com[b]ate [e]n estos momentos que s[o]n preciosos. — ¿No podr[á] [us]ted mandar situar violentamente fondos para mover fuerzas? La situación es desespera[n]te; el Estado no puede más; la c[a]pital está dando má[s] de cien pesos diarios en forrajes para [f]uerzas federal[e]s. — [S]írvase [f]ijarse mucho en es[t]as indicaciones.
 
 **Signatures (clear, p. 26):** CC. Jesús Ma. Benítes y Pinillos, Narciso Dávila.
 

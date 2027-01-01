@@ -2,6 +2,8 @@
 
 Status: **read in part, open avenues** (114 of 137 cipher words = 83.2% in telegrams T1 to T7; telegram T8, 5 of 9 words, is *decoded, not read* and is left out of the count).
 
+1 January 2027: 2 more telegrams (issue #5882; 2 read), in the section "Two more telegrams, February and March 1876". All 15 texts of the folder: 12 read, 1 read in part, 2 decoded, not read; 339 of 381 cipher words (89.0%), the decoded ones left out.
+
 31 December 2026: 5 more telegrams (issues #5688 and #5730; 3 read, 1 decoded, not read, 1 read in part), in the section "Five more telegrams, January to March 1876".
 
 One letter stands for one letter, *ll* is a sign of its own, and `w` stands between the words. 840 signs, of them 702 letters. No sign is unread, but 27 of the 146 words of all eight telegrams have a wrong, missing or extra letter. Trigram control: Z = +19.56, 0 of 5,000. No person has checked the reading.
@@ -88,6 +90,32 @@ Checks:
 - No person has checked the images or the texts. The printed literature and DECODE were not searched for these telegrams.
 
 Credit: tox5tox5, with Claude (Anthropic) (issues #5688 and #5730): the copies, the readings and the translations. Images: AHSEDENA, Memórica México (linked, not copied).
+
+## Two more telegrams, February and March 1876 (issue #5882)
+
+Added on 1 January 2027 from issue #5882 (tox5tox5, with Claude, CC BY 4.0). [Reading](reading_5882.md) · [English](translation_5882.md) · [transcription](transcription_5882.txt) · [word by word](words_5882.tsv) · [check](decode_5882.py)
+
+That of 26 February has a clear copy. One of its words, `v s d p l g`, is not settled; the word *libre* after it stands on the sheet in plain letters and is not counted. That of 3 March has no clear text: 12 of its 68 words have a wrong letter, and the text runs on from end to end all the same. The hunt notes of this repository (research/hunt_2026-12-23/mexico/held.json) list both pages.
+
+| page | from, to | place, date | clear text of the time | signs | cipher words | from the key | from the clear text | holes | state |
+|---|---|---|---|---|---|---|---|---|---|
+| [11565 pp. 4-5](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11565.pdf#page=4) | Gen. M. Palacios to the Minister of War | San Luis Potosí, 26 February 1876 | p. 3 | 309 | 54 | 45 | 8 | 1 | read |
+| [11565 pp. 6-7](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11565.pdf#page=6) | Gen. M. Palacios to the Minister of War | San Luis Potosí, 3 March 1876 | none | 385 | 68 | 56 | 0 | 12 | read |
+
+Together: 694 signs, 122 cipher words, 101 from the key, 8 more from a clear text of the time, 13 holes (109 of 122, 89.3%).
+
+Words that the signs do not give exactly (in brackets what the key gives):
+
+- 11565 pp. 4-5: *Rocha* (roch), *inmediatas* (indediatas), *caballería* (caialleria), *[?]* (vsdplg) hole, *tengo* (teno), *gasto* (grs), *sublevados* (surletados), *impunemente* (impunemete), *plaza* (plaxa)
+- 11565 pp. 6-7: *caballería* (caralleria) hole, *contra* (conqra) hole, *tengo* (teno) hole, *venido* (vanido) hole, *importancia* (imporvancia) hole, *abandono* (lbandono) hole, *su* (sr) hole, *más* (may) hole, *tarde* (varde) hole, *alguna* (alquna) hole, *órdenes* (nrdeoes) hole, *revoltosos* (revolv) hole; signs left over: e i e i (osos)
+
+Checks:
+
+- The key was run over all the signs by script (decode_5882.py --check): the counts are in the table. A word with a wrong, missing or supplied letter is a hole, unless a clear text of the time gives it.
+- The scans were not compared in the review; the transcription is the contributor's.
+- No person has checked the images or the texts. The printed literature and DECODE were not searched for these telegrams.
+
+Credit: tox5tox5, with Claude (Anthropic) (issue #5882): the copies, the readings and the translations. Images: AHSEDENA, Memórica México (linked, not copied).
 
 ## Remaining gaps
 

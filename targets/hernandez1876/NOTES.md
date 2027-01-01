@@ -2,6 +2,8 @@
 
 Status: **read in part · 116 of 161 cipher words from the image alone (72.0%); 132 of 161 (82.0%) with 16 signs settled by context.** Nine telegrams. 11 of the 132 are given by the clear copies of the time of s0930 and s0919 where the form has a fault; 121 come from the key, 16 of them on a sign whose shape the hand leaves open (g/q, j/f, or one doubtful sign), settled by the key and the sentence under the project's context rule (Andrew, 26 Dec 2026). 27 holes and 2 words we cannot read. By telegram: s1031, s0930, s0919, s0907 and s0905 are read (s1031, s0907 and s0905 under the floor for short texts); s1025 (38 of 43), s0927 (21 of 28), s0918 (9 of 18) and s0831 (14 of 17) are read in part.
 
+1 January 2027: 1 more telegram (issue #5892; 1 read), in the section "One more telegram, 4 September 1876". All 17 texts of the folder: 13 read, 3 read in part, 1 decoded, not read; 228 of 292 cipher words (78.1%), the decoded ones left out.
+
 31 December 2026: 7 more telegrams (issues #5683 and #5730; 1 decoded, not read, 3 read in part, 3 read), in the section "Seven more telegrams, September and October 1876".
 
 The key was taken from s0930 and its clear copy; one pair (ch/v) was added from s0919 and its clear copy; the seven telegrams without a clear copy were read with it unchanged. These are all the telegrams in this key that the hunt of 23 Dec 2026 lists, with s0905 besides.
@@ -191,6 +193,30 @@ Checks:
 - No person has checked the images or the texts. The printed literature and DECODE were not searched for these telegrams.
 
 Credit: tox5tox5, with Claude (Anthropic) (issues #5683 and #5730): the copies, the readings and the translations. Images: AHSEDENA, Memórica México (linked, not copied).
+
+## One more telegram, 4 September 1876 (issue #5892)
+
+Added on 1 January 2027 from issue #5892 (tox5tox5, with Claude, CC BY 4.0). [Reading](reading_5892.md) · [English](translation_5892.md) · [transcription](transcription_5892.txt) · [word by word](words_5892.tsv) · [check](decode_5892.py)
+
+Its four cipher words come from the key without a slip.
+
+| page | from, to | place, date | clear text of the time | signs | cipher words | from the key | from the clear text | holes | state |
+|---|---|---|---|---|---|---|---|---|---|
+| [11288 p. 209](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11288.pdf#page=209) | Governor Pascual M. Hernández to the Minister of War | San Luis Potosí, 4 September 1876 | none | 19 | 4 | 4 | 0 | 0 | read |
+
+Together: 19 signs, 4 cipher words, 4 from the key, 0 more from a clear text of the time, 0 holes (4 of 4, 100.0%).
+
+Words that the signs do not give exactly (in brackets what the key gives):
+
+- none
+
+Checks:
+
+- The key was run over all the signs by script (decode_5892.py --check): the counts are in the table. A word with a wrong, missing or supplied letter is a hole, unless a clear text of the time gives it.
+- The scan was not compared in the review; the transcription is the contributor's.
+- No person has checked the images or the texts. The printed literature and DECODE were not searched for these telegrams.
+
+Credit: tox5tox5, with Claude (Anthropic) (issue #5892): the copies, the readings and the translations. Images: AHSEDENA, Memórica México (linked, not copied).
 
 ## Remaining gaps
 

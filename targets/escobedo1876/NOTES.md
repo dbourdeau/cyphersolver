@@ -1,6 +1,8 @@
 # General Mariano Escobedo and the Minister of War, twenty-one telegrams and letters in letter pairs, March to July 1876 (catalogue 11474)
 
-Status: read in part: 367 of 405 cipher words (90.6%) in 21 texts; 15 of them are read, 4 read in part, 2 decoded only. The telegram of 15 April is read (5 cipher words in all: 3 read directly from the transmitted stream and 2 — *reparar* and *Tampico* — containing a letter restored from the 1-character telegraph slip; `floor_used: true`, `cipher_words: 5`, `holes: 2`).
+Status: read in part: 410 of 461 cipher words (88.9%) in 26 texts; 21 of them are read, 2 read in part, 3 decoded only. The telegram of 15 April is read (5 cipher words in all: 3 read directly from the transmitted stream and 2 — *reparar* and *Tampico* — containing a letter restored from the 1-character telegraph slip; `floor_used: true`, `cipher_words: 5`, `holes: 2`).
+
+1 January 2027: 5 more telegrams (issues #5882 and #5892; 4 read, 1 decoded, not read), in the section "Five more telegrams, March to August 1876". All 26 texts of the folder: 21 read, 2 read in part, 3 decoded, not read; 410 of 461 cipher words (88.9%).
 
 31 December 2026: 20 more telegrams (issues #5688, #5694, #5732 and #5735; 14 read, 4 read in part, 2 decoded, not read), in the section "Twenty more telegrams and letters, March to July 1876".
 
@@ -109,6 +111,37 @@ Checks:
 
 Credit: tox5tox5, with Claude (Anthropic) (issues #5688, #5694, #5732 and #5735): the copies, the readings and the translations. Images: AHSEDENA, Memórica México (linked, not copied).
 
+## Five more telegrams, March to August 1876 (issues #5882 and #5892)
+
+Added on 1 January 2027 from issues #5882 and #5892 (tox5tox5, with Claude, CC BY 4.0). [Reading](reading_5882-5892.md) · [English](translation_5882-5892.md) · [transcription](transcription_5882-5892.txt) · [word by word](words_5882-5892.tsv) · [check](decode_5882-5892.py)
+
+Four of them have letters of 1876 written over the groups; that of 10 April only in its first half. That of 3 July has no clear text, and only one of its eleven words comes out without a wrong letter. Its sense is plain (*gobierno del Estado*, *medida urgente*), but by the count it is decoded, not read. In the telegram of 20 March the name *Buzo* is doubtful (contributor). The hunt notes of this repository (research/hunt_2026-12-23/mexico/held.json) list the first four. No cell had to be added to the square that Roberto Narváez printed in 2015.
+
+| page | from, to | place, date | clear text of the time | signs | cipher words | from the key | from the clear text | holes | state |
+|---|---|---|---|---|---|---|---|---|---|
+| [11522 p. 10](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11522.pdf#page=10) | Gen. Mariano Escobedo to the Minister of War | Guanajuato, 18 March 1876 | over the groups | 52 | 10 | 9 | 1 | 0 | read |
+| [11565 p. 8](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11565.pdf#page=8) | Gen. Mariano Escobedo to the Minister of War | Celaya, 20 March 1876 | over the groups | 31 | 6 | 2 | 3 | 1 | read |
+| [11522 pp. 40-41](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11522.pdf#page=40) | Gen. Mariano Escobedo to the Minister of War | San Luis Potosí, 10 April 1876 | over the groups, first half only | 130 | 21 | 17 | 2 | 2 | read |
+| [11288 p. 75](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11288.pdf#page=75) | Gen. Mariano Escobedo to the Minister of War | Monterrey, 3 July 1876 | none | 74 | 11 | 1 | 0 | 10 | decoded, not read |
+| [11522 p. 113](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11522.pdf#page=113) | Gen. Mariano Escobedo to the Minister of War | San Luis Potosí, 17 August 1876 | over the groups | 32 | 8 | 8 | 0 | 0 | read |
+
+Together: 319 signs, 56 cipher words, 37 from the key, 6 more from a clear text of the time, 13 holes (43 of 56, 76.8%).
+
+Words that the signs do not give exactly (in brackets what the key gives):
+
+- 11522 p. 10: *cabe* (abe)
+- 11565 p. 8: *Rocha* (cocha), *Buzo* (buz?) hole, *están* (esta?), *Salado* (dalado)
+- 11522 pp. 40-41: *precisos* (precisod), *remplazos* (remplaazos), *fuerza* (fuarza) hole, *lejos* (lefos) hole
+- 11288 p. 75: *del* (sel) hole, *Estado* (pftado) hole, *ha* (he) hole, *concentrado* (concentra) hole, *distritos* (distritsy) hole, *denunciado* (denuncipdo) hole, *pronunciarse* (prsnunciarse) hole, *con* (non) hole, *medida* (medidp) hole, *urgente* (rgente) hole
+
+Checks:
+
+- The key was run over all the signs by script (decode_5882-5892.py --check): the counts are in the table. A word with a wrong, missing or supplied letter is a hole, unless a clear text of the time gives it.
+- The scans were not compared in the review; the transcription is the contributor's.
+- No person has checked the images or the texts. The printed literature and DECODE were not searched for these telegrams.
+
+Credit: tox5tox5, with Claude (Anthropic) (issues #5882 and #5892): the copies, the readings and the translations. Images: AHSEDENA, Memórica México (linked, not copied).
+
 ## Remaining gaps
 
 - `reparar` (Run 1, word 1) and `Tampico` (Run 1, word 4) - blocker: illegible; each word contains one letter lost in 1876 telegraph transmission (dropped `z` at character 2 of Run 1 and trailing `y` absorbed into clear `y`); 3 of 5 cipher words decode without restoration and all 5 read cleanly after restoring the single dropped `z` and merged `y`.
@@ -118,6 +151,7 @@ Credit: tox5tox5, with Claude (Anthropic) (issues #5688, #5694, #5732 and #5735)
 - 11358-1 pp. 102-103: 12 of 41 cipher words: not sure or not read. Blocker: illegible; garbled on the only copy known; no clear text of the time was found.
 - 11358-1 pp. 112-113: 4 of 32 cipher words: not sure or not read. Blocker: illegible; garbled on the only copy known; no clear text of the time was found.
 - 11358-1 pp. 208-209: 6 of 22 cipher words: not sure or not read. Blocker: illegible; garbled on the only copy known; no clear text of the time was found.
+- 11288 p. 75: 10 of 11 cipher words: not sure or not read. Blocker: illegible; garbled on the only copy known; no clear text of the time was found for them.
 
 ## Escalation
 

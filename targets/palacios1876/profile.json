@@ -451,6 +451,77 @@
     "image_quality": "good",
     "notes": "Copied from the image by the contributor's agent. Not compared with the scan in the review. No person has checked it."
    }
+  },
+  {
+   "id": "11565 pp. 4-5",
+   "read": "read",
+   "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.4/11565, PDF pp. 4-5",
+   "date": "1876-02-26",
+   "year": 1876,
+   "country": "Mexico",
+   "route": "San Luis Potosí -> Mexico City",
+   "places": {
+    "from": "San Luis Potosí",
+    "to": "Mexico City"
+   },
+   "language": "Spanish",
+   "pages": 2,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "Clear text of the time: p. 3.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 309,
+    "distinct": 24,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription_5882.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11565.pdf#page=4",
+    "image_quality": "good",
+    "notes": "Copied from the image by the contributor's agent. Not compared with the scan in the review. No person has checked it."
+   }
+  },
+  {
+   "id": "11565 pp. 6-7",
+   "read": "read",
+   "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.4/11565, PDF pp. 6-7",
+   "date": "1876-03-03",
+   "year": 1876,
+   "country": "Mexico",
+   "route": "San Luis Potosí -> Mexico City",
+   "places": {
+    "from": "San Luis Potosí",
+    "to": "Mexico City"
+   },
+   "language": "Spanish",
+   "pages": 2,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false
+   },
+   "length": {
+    "tokens": 385,
+    "distinct": 24,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription_5882.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11565.pdf#page=6",
+    "image_quality": "good",
+    "notes": "Copied from the image by the contributor's agent. Not compared with the scan in the review. No person has checked it."
+   }
   }
  ],
  "system": {
@@ -498,7 +569,7 @@
   ],
   "sessions": 2,
   "first_date": "2026-12-28",
-  "last_date": "2026-12-28"
+  "last_date": "2027-01-01"
  },
  "solution": [
   {
@@ -553,7 +624,18 @@
    "what": "5 more telegram(s) (issues #5688 and #5730) run through the key by script: 103 of 129 cipher words straight from the key, 17 more from the clear texts of the time, 9 holes.",
    "result": "worked"
   },
-  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 4 texts now read; class stays read in part. No word was read or counted again.", "result": "partial"}
+  {
+   "date": "2027-01-01",
+   "kind": "verification",
+   "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 4 texts now read; class stays read in part. No word was read or counted again.",
+   "result": "partial"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "verification",
+   "what": "2 more telegram(s) (issue #5882) run through the key by script: 101 of 122 cipher words straight from the key, 8 more from the clear texts of the time, 13 holes.",
+   "result": "worked"
+  }
  ],
  "outcome": {
   "class": "read in part",
@@ -617,12 +699,31 @@
     "who": "contemporary",
     "role": "key or decipherment used",
     "note": "Clear copies and decipherments of the time in the files, for 11359 p. 9; 11627 p. 96."
+   },
+   {
+    "who": "tox5tox5",
+    "role": "solution",
+    "date": "2027-01-01",
+    "note": "The readings. With Claude (Anthropic); CC BY 4.0.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5882"
+   },
+   {
+    "who": "tox5tox5",
+    "role": "transcription",
+    "date": "2027-01-01",
+    "note": "Copies of the telegrams. With Claude (Anthropic); CC BY 4.0.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5882"
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "Clear copies and decipherments of the time in the files, for 11565 pp. 4-5."
    }
   ],
-  "fraction_read": 0.888,
+  "fraction_read": 0.8898,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "114 of 137 whole cipher words of the seven counted telegrams T1 to T7 are the output of the key; a word with a corrected letter is a hole. T8 (5 of 9 words, under 60%) is decoded, not read, and is left out. All eight: 119 of 146 (81.5%). docs/_replay.py gives 120 of 146, because it takes u and v as one letter (gavillas in T7). | With the telegrams added on 31 December 2026 (decode_5688-5730.py --check: 116 of 122 cipher words): 230 of 259. Left out: 1 decoded, not read (4 of 7).",
+  "fraction_read_source": "114 of 137 whole cipher words of the seven counted telegrams T1 to T7 are the output of the key; a word with a corrected letter is a hole. T8 (5 of 9 words, under 60%) is decoded, not read, and is left out. All eight: 119 of 146 (81.5%). docs/_replay.py gives 120 of 146, because it takes u and v as one letter (gavillas in T7). | With the telegrams added on 31 December 2026 (decode_5688-5730.py --check: 116 of 122 cipher words): 230 of 259. Left out: 1 decoded, not read (4 of 7). | With the telegrams added on 1 January 2027 (decode_5882.py --check: 109 of 122 cipher words): 339 of 381.",
   "verification": [
    "key confirms",
    "statistical test",
@@ -989,6 +1090,54 @@
      "reader_kind": "model",
      "date": "2026-12-31",
      "note": "Read in Spanish, clear and cipher together: whole sentences. Not compared with the scan in the review. No person has checked it."
+    }
+   },
+   {
+    "doc": "11565 pp. 4-5",
+    "label": "26 February 1876, Palacios: no cavalry to catch Rocha",
+    "state": "read",
+    "language": "es",
+    "transcription": "transcription_5882.txt",
+    "decryption": "decryption_5882.txt",
+    "reading": "reading_5882.md",
+    "reading_section": "## 26 February 1876, Palacios: no cavalry to catch Rocha",
+    "cipher_markup": "**",
+    "translation": "translation_5882.md",
+    "summary": "Rocha has been at San Luis and got away; he wants his men mounted and a squadron sent.",
+    "cipher_words": 54,
+    "holes": 1,
+    "read_share": 0.981,
+    "note": "45 of 54 cipher words straight from the key, 8 more from the clear text of the time, 1 holes.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5882 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2027-01-01",
+     "note": "Read in Spanish, clear and cipher together: whole sentences. Not compared with the scan in the review. No person has checked it."
+    }
+   },
+   {
+    "doc": "11565 pp. 6-7",
+    "label": "3 March 1876, Palacios: without cavalry he can do nothing against Rocha",
+    "state": "read",
+    "language": "es",
+    "transcription": "transcription_5882.txt",
+    "decryption": "decryption_5882.txt",
+    "reading": "reading_5882.md",
+    "reading_section": "## 3 March 1876, Palacios: without cavalry he can do nothing against Rocha",
+    "cipher_markup": "**",
+    "translation": "translation_5882.md",
+    "summary": "Reports of horsemen near Pinos; the mounts he was promised have not come, and rebels may invade a town of the State.",
+    "cipher_words": 68,
+    "holes": 12,
+    "read_share": 0.824,
+    "note": "56 of 68 cipher words straight from the key, 12 holes.",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #5882 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2027-01-01",
+     "note": "Read in Spanish, clear and cipher together: the sense is clear, with gaps or doubtful words. Not compared with the scan in the review. No person has checked it."
     }
    }
   ]

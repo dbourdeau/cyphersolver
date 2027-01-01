@@ -1,0 +1,190 @@
+{
+ "schema_version": 1,
+ "target": "altamirano1873",
+ "title": "J. Altamirano, Mexico City, to General Ramón Corona, Tepic, 21 April 1873",
+ "documents": [
+  {
+   "id": "11076 p. 113",
+   "read": "not read",
+   "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.4/11076, PDF p. 113",
+   "date": "1873-04-21",
+   "year": 1873,
+   "country": "Mexico",
+   "route": "Mexico City -> Tepic",
+   "places": {
+    "from": "Mexico City",
+    "to": "Tepic"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false
+   },
+   "length": {
+    "tokens": 50,
+    "distinct": 24,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11076.pdf#page=113",
+    "image_quality": "good",
+    "notes": "Copied from the image by the contributor's agent. Not compared with the scan in the review. No person has checked it."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic",
+   "nomenclator"
+  ],
+  "summary": "Two-digit numbers for letters (u has two: 14 and 18), and three-digit numbers for whole words.",
+  "symbol_kind": "digits",
+  "distinct_symbols": 24,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "unknown",
+  "word_division": "none"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "No decipherment was found in the file (contributor). The printed literature and DECODE were not searched.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "cleartext context"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "tox5tox5 directed the work and posted it; the model found, copied and read the sheets. No person has checked the texts.",
+  "tools": [
+   "decode.py"
+  ],
+  "models": [
+   "Claude (Anthropic), version not stated"
+  ],
+  "first_date": "2027-01-01",
+  "last_date": "2027-01-01"
+ },
+ "solution": [
+  {
+   "date": "2027-01-01",
+   "kind": "crib",
+   "technique": [
+    "repeat/pattern analysis",
+    "crib testing"
+   ],
+   "what": "Contributor: No clear text: the letters were worked out from this one telegram. The way in was the repeated 81 89 and the clear \"Usted\" before *seguirá mandando*.",
+   "result": "partial"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "verification",
+   "what": "Repeated in the review by script: 7 of 16 cipher words straight from the key, 0 more from clear texts of the time, 9 holes.",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Statistical validation (docs/_validate.py): 42 tokens, 16 types, es-modern order 4: reading -1.84 per letter; Verdict: too short.",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "validation": {
+   "date": "2027-01-01",
+   "model": "es-modern",
+   "file": "validation.tsv",
+   "tokens": 42,
+   "types": 16,
+   "tokens_per_type": 2.62,
+   "score": -1.84,
+   "nulls": {},
+   "verdict": "too short",
+   "notes": "claimed per-occurrence score -1.84; polyphony 0.0; 8 unread tokens left out; annealer on the real text from random keys reached n/a"
+  },
+  "class": "not read",
+  "key": "partial",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "No clear text: the letters were worked out from this one telegram. The way in was the repeated 81 89 and the clear \"Usted\" before *seguirá mandando*.",
+  "key_file": "key.tsv",
+  "key_evidence": "The words *de acuerdo*, *jefe*, *sujeto*, *seguirá mandando*, each in a fitting clear frame. No clear text and no second telegram.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "verification": [
+   "historical consistency"
+  ],
+  "fraction_read": 0.4375,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "decode.py --check: 7 of 16 cipher words; 7 straight from the key, 0 more from clear texts of the time, 9 holes.",
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "tox5tox5",
+    "role": "solution",
+    "date": "2027-01-01",
+    "note": "The readings and the key. With Claude (Anthropic); CC BY 4.0.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5894"
+   },
+   {
+    "who": "tox5tox5",
+    "role": "transcription",
+    "date": "2027-01-01",
+    "note": "Copies of the telegrams. With Claude (Anthropic); CC BY 4.0.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5894"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "11076 p. 113",
+    "label": "21 April 1873, Altamirano: you will remain in command",
+    "state": "decoded, not read",
+    "language": "es",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "reading_section": "## 21 April 1873, Altamirano: you will remain in command",
+    "cipher_markup": "**",
+    "translation": "translation.md",
+    "summary": "Corona will remain in command. Decoded only: eight word numbers have no value.",
+    "cipher_words": 16,
+    "holes": 9,
+    "read_share": 0.438,
+    "note": "7 of 16 cipher words straight from the key, 9 holes."
+   }
+  ],
+  "notes": "No image in the repository; the scans are linked.",
+  "gaps": [
+   {
+    "item": "word numbers 100, 121, 123, 124, 125, 133, 136 and 149",
+    "blocker": "open-codes",
+    "detail": "each stands once; no word list was found"
+   }
+  ]
+ }
+}

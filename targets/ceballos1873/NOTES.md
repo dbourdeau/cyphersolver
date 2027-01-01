@@ -3,6 +3,8 @@
 Status: already solved. Each telegram has a clear text of the time in the same files. This folder adds the key and the copies.
 Found by tox5tox5 (issue #4381, 26 December 2026). Method: key recovered based on adjacent plaintext.
 
+1 January 2027: 1 more telegram (issue #5894; 1 read), in the section "One more telegram, 7 October 1873". All 5 texts of the folder: 5 read; 162 of 163 cipher words (99.4%).
+
 [Reading](reading.md) · [English](translation.md) · [key](key.tsv) · [word by word](words.tsv)
 
 ## The telegrams
@@ -39,6 +41,30 @@ Three more telegrams of the issue (11725 p. 166, 11731 pp. 12 and 117) are in th
 ## Transcription doubts
 
 - signs after *con* (11731 p. 47) - read: n 9 8 (n98); checked: image, decode, the clear copy of the time; on the scan n9 and a scribbled figure, where the clear copy has 120. Unresolved: the number is taken from the clear copy.
+
+## One more telegram, 7 October 1873 (issue #5894)
+
+Added on 1 January 2027 from issue #5894 (tox5tox5, with Claude, CC BY 4.0). [Reading](reading_5894.md) · [English](translation_5894.md) · [transcription](transcription_5894.txt) · [word by word](words_5894.tsv) · [check](decode_5894.py) · [new signs](key_5894.tsv)
+
+With a clear copy of the time. Two word numbers are new: 15 = *gavilla* and 35 = *sierra*. The name in it differs from source to source: the cipher gives *Lucian-* and *Mesa*, the clear copy *Donaciano Mesa*, and a clear telegram of 4 August *Luciano Mena* (contributor). The first name is counted as a hole. The key of [corona1873aug](../corona1873aug/NOTES.md) has largely the letter pairs of this table, turned round.
+
+| page | from, to | place, date | clear text of the time | signs | cipher words | from the key | from the clear text | holes | state |
+|---|---|---|---|---|---|---|---|---|---|
+| [11084 pp. 6-7](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11084.pdf#page=6) | Gen. José Ceballos to Gen. Ramón Corona | Tepic, 7 October 1873 | p. 8 | 297 | 58 | 47 | 10 | 1 | read |
+
+Together: 297 signs, 58 cipher words, 47 from the key, 10 more from a clear text of the time, 1 holes (57 of 58, 98.3%).
+
+Words that the signs do not give exactly (in brackets what the key gives):
+
+- 11084 pp. 6-7: *María* (jaria), *levantamiento* (levantamieno), *de* (dn), *hecho* (hocho), *restablecer* (restablnor), *aprehender* (alrehender), *culpables* (culpabes), *los* (lohs), *Luciano* (lucianz) hole, *últimamente* (azltimamente), *sometidos* (somhtidos)
+
+Checks:
+
+- The key was run over all the signs by script (decode_5894.py --check): the counts are in the table. A word with a wrong, missing or supplied letter is a hole, unless a clear text of the time gives it.
+- The scan was not compared in the review; the transcription is the contributor's.
+- No person has checked the images or the texts. The printed literature and DECODE were not searched for these telegrams.
+
+Credit: tox5tox5, with Claude (Anthropic) (issue #5894): the copies, the readings and the translations. Images: AHSEDENA, Memórica México (linked, not copied).
 
 ## Remaining gaps
 

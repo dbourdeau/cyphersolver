@@ -15,4 +15,5 @@ def mechanical():
 
 
 def reading():
-    return {d.strip('_') or '0921': decode.plain(d) for d in decode.DOCS}
+    # word° = given by a clear text of the time, not by the letters: marked, like [ ]
+    return {d.strip('_') or '0921': re.sub(r'([^\W\d_]+)°', r'[\1]', decode.plain(d)) for d in decode.DOCS}

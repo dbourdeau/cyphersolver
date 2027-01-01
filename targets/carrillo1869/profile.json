@@ -36,6 +36,111 @@
     "source": "Transcribed from high-resolution renders of Memórica México scans of AHSEDENA XI/481.4/9288 (pp. 9-10, 19, 21) and XI/481.4/10846 (pp. 5, 8-11, 18-19), collated against Brice Dudout's independent Claude transcription (1,091/1,097 initial agreement + 6 sheet-verified corrections).",
     "image_quality": "good"
    }
+  },
+  {
+   "id": "9871 p. 13",
+   "read": "read",
+   "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.4/9871, PDF p. 13",
+   "date": "1870-01-15",
+   "year": 1870,
+   "country": "Mexico",
+   "route": "Guadalajara -> Mexico City",
+   "places": {
+    "from": "Guadalajara",
+    "to": "Mexico City"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false
+   },
+   "length": {
+    "tokens": 22,
+    "distinct": 12,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription_5896.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_9871.pdf#page=13",
+    "image_quality": "good",
+    "notes": "Copied from the image by the contributor's agent. Not compared with the scan in the review. No person has checked it."
+   }
+  },
+  {
+   "id": "9871 pp. 41-42",
+   "read": "read",
+   "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.4/9871, PDF pp. 41-42",
+   "date": "1870-01-19",
+   "year": 1870,
+   "country": "Mexico",
+   "route": "Guadalajara -> Mexico City",
+   "places": {
+    "from": "Guadalajara",
+    "to": "Mexico City"
+   },
+   "language": "Spanish",
+   "pages": 2,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false
+   },
+   "length": {
+    "tokens": 28,
+    "distinct": 15,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription_5896.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_9871.pdf#page=41",
+    "image_quality": "good",
+    "notes": "Copied from the image by the contributor's agent. Not compared with the scan in the review. No person has checked it."
+   }
+  },
+  {
+   "id": "9871 p. 99",
+   "read": "read",
+   "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.4/9871, PDF p. 99",
+   "date": "1870-01-23",
+   "year": 1870,
+   "country": "Mexico",
+   "route": "Guadalajara -> Mexico City",
+   "places": {
+    "from": "Guadalajara",
+    "to": "Mexico City"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false
+   },
+   "length": {
+    "tokens": 27,
+    "distinct": 12,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription_5896.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_9871.pdf#page=99",
+    "image_quality": "good",
+    "notes": "Copied from the image by the contributor's agent. Not compared with the scan in the review. No person has checked it."
+   }
   }
  ],
  "system": {
@@ -82,7 +187,7 @@
   ],
   "sessions": 2,
   "first_date": "2026-12-28",
-  "last_date": "2026-12-29"
+  "last_date": "2027-01-01"
  },
  "solution": [
   {
@@ -110,7 +215,18 @@
    "what": "Collated transcription against Brice Dudout's independent copy (1,091/1,097 initial agreement + 6 sheet-verified updates), verified mechanical replay (1,082/1,097 mapped, 1,064 exact, 0.0% unmarked diff), and ran 5,000-trial Spanish trigram permutation control (Z = +9.22, 0/5000).",
    "result": "worked"
   },
-  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
+  {
+   "date": "2027-01-01",
+   "kind": "verification",
+   "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "verification",
+   "what": "3 more telegram(s) (issue #5896) run through the key by script: 12 of 12 cipher words straight from the key, 0 more from the clear texts of the time, 0 holes.",
+   "result": "worked"
+  }
  ],
  "outcome": {
   "class": "read",
@@ -149,12 +265,26 @@
     "role": "verification",
     "date": "2026-12-28",
     "note": "Independent collation of all 8 telegrams with Claude agents (1,091/1,097 initial token agreement), 6 sheet-verified transcription updates, clear-text notes (F. Carrillo, G. Cuervo, esto), and Narváez (2015) table/SEDENA submission citation"
+   },
+   {
+    "who": "tox5tox5",
+    "role": "solution",
+    "date": "2027-01-01",
+    "note": "The readings. With Claude (Anthropic); CC BY 4.0.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5896"
+   },
+   {
+    "who": "tox5tox5",
+    "role": "transcription",
+    "date": "2027-01-01",
+    "note": "Copies of the telegrams. With Claude (Anthropic); CC BY 4.0.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5896"
    }
   ],
-  "fraction_read": 0.8564,
+  "fraction_read": 0.8645,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "173 of 202 cipher words exact in docs/_replay.py (85.6%; 29 bracket-marked words: 23 single-token one-digit slips seen on the image, against Narváez's printed table + 6 other clerical/telegraph errors; 1,082/1,097 cipher tokens mapped, 1,064 exact).",
+  "fraction_read_source": "173 of 202 cipher words exact in docs/_replay.py (85.6%; 29 bracket-marked words: 23 single-token one-digit slips seen on the image, against Narváez's printed table + 6 other clerical/telegraph errors; 1,082/1,097 cipher tokens mapped, 1,064 exact). | With the telegrams added on 1 January 2027 (decode_5896.py --check: 12 of 12 cipher words): 185 of 214.",
   "verification": [
    "statistical test",
    "historical consistency"
@@ -204,6 +334,78 @@
      "reader_kind": "model",
      "date": "2026-12-28",
      "note": "Decrypted again with key.tsv: 173 of 202 words exact. Continuous Spanish. The scans were compared by Brice Dudout (PR #4734), not again here."
+    }
+   },
+   {
+    "doc": "9871 p. 13",
+    "label": "15 January 1870, Carrillo: who is Colonel Manuel Rodríguez",
+    "state": "read",
+    "language": "es",
+    "transcription": "transcription_5896.txt",
+    "decryption": "decryption_5896.txt",
+    "reading": "reading_5896.md",
+    "reading_section": "## 15 January 1870, Carrillo: who is Colonel Manuel Rodríguez",
+    "cipher_markup": "**",
+    "translation": "translation_5896.md",
+    "summary": "He asks for funds, and what the Ministry knows of Lieutenant Colonel Manuel M. A. Rodríguez.",
+    "cipher_words": 3,
+    "holes": 0,
+    "read_share": 1.0,
+    "note": "3 of 3 cipher words straight from the key, 0 holes.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5896 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2027-01-01",
+     "note": "Read in Spanish, clear and cipher together: whole sentences. Not compared with the scan in the review. No person has checked it."
+    }
+   },
+   {
+    "doc": "9871 pp. 41-42",
+    "label": "19 January 1870, Lancaster Jones: news for the editor Urbano Gómez",
+    "state": "read",
+    "language": "es",
+    "transcription": "transcription_5896.txt",
+    "decryption": "decryption_5896.txt",
+    "reading": "reading_5896.md",
+    "reading_section": "## 19 January 1870, Lancaster Jones: news for the editor Urbano Gómez",
+    "cipher_markup": "**",
+    "translation": "translation_5896.md",
+    "summary": "The editor Urbano Gómez has a telegram from Sayula: gendarmes of the State have joined the revolt.",
+    "cipher_words": 5,
+    "holes": 0,
+    "read_share": 1.0,
+    "note": "5 of 5 cipher words straight from the key, 0 holes.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5896 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2027-01-01",
+     "note": "Read in Spanish, clear and cipher together: whole sentences. Not compared with the scan in the review. No person has checked it."
+    }
+   },
+   {
+    "doc": "9871 p. 99",
+    "label": "23 January 1870, Guerra: march to headquarters",
+    "state": "read",
+    "language": "es",
+    "transcription": "transcription_5896.txt",
+    "decryption": "decryption_5896.txt",
+    "reading": "reading_5896.md",
+    "reading_section": "## 23 January 1870, Guerra: march to headquarters",
+    "cipher_markup": "**",
+    "translation": "translation_5896.md",
+    "summary": "He notes the order to march to headquarters.",
+    "cipher_words": 4,
+    "holes": 0,
+    "read_share": 1.0,
+    "note": "4 of 4 cipher words straight from the key, 0 holes.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5896 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2027-01-01",
+     "note": "Read in Spanish, clear and cipher together: whole sentences. Not compared with the scan in the review. No person has checked it."
     }
    }
   ],

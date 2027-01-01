@@ -146,6 +146,42 @@
     "image_quality": "good",
     "notes": "Copied once from the image by the contributor's agent. In the review an AI agent compared the numbers with the page: no difference. No person has checked it."
    }
+  },
+  {
+   "id": "11084 pp. 6-7",
+   "read": "read",
+   "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.4/11084, PDF pp. 6-7",
+   "date": "1873-10-07",
+   "year": 1873,
+   "country": "Mexico",
+   "route": "Tepic -> Guadalajara",
+   "places": {
+    "from": "Tepic",
+    "to": "Guadalajara"
+   },
+   "language": "Spanish",
+   "pages": 2,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "Clear text of the time: p. 8.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 297,
+    "distinct": 25,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription_5894.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11084.pdf#page=6",
+    "image_quality": "good",
+    "notes": "Copied from the image by the contributor's agent. Not compared with the scan in the review. No person has checked it."
+   }
   }
  ],
  "system": {
@@ -196,7 +232,7 @@
    "claude-opus-5-6"
   ],
   "first_date": "2026-12-26",
-  "last_date": "2026-12-26"
+  "last_date": "2027-01-01"
  },
  "solution": [
   {
@@ -219,6 +255,12 @@
    "kind": "verification",
    "what": "Review: decoded again by script; every departure from the clear copies is listed in words.tsv. Compared with every key of the repository: none fits.",
    "result": "worked"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "verification",
+   "what": "1 more telegram(s) (issue #5894) run through the key by script: 47 of 58 cipher words straight from the key, 10 more from the clear texts of the time, 1 holes.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -226,7 +268,10 @@
   "key": "recovered",
   "method": "key recovered based on adjacent plaintext",
   "method_basis": "Clear copies of the time of all four telegrams, in the same files.",
-  "key_file": "key.tsv",
+  "key_file": [
+   "key.tsv",
+   "key_5894.tsv"
+  ],
   "key_evidence": "The key of one telegram fits 336 of 350 signs it has in the three others.",
   "contribution": [
    "transcription",
@@ -240,10 +285,10 @@
    "verdict": "too short",
    "notes": "Every text has a clear copy of the time."
   },
-  "fraction_read": 1.0,
+  "fraction_read": 0.9939,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "decode.py --check: 105 of 105 cipher words; 84 of them straight from the key, 21 with a slip or an unexplained sign from the clear copies.",
+  "fraction_read_source": "decode.py --check: 105 of 105 cipher words; 84 of them straight from the key, 21 with a slip or an unexplained sign from the clear copies. | With the telegrams added on 1 January 2027 (decode_5894.py --check: 57 of 58 cipher words): 162 of 163.",
   "provenance": "contributed",
   "credits": [
    {
@@ -265,6 +310,25 @@
     "role": "key or decipherment used",
     "note": "Clear copies of all four telegrams.",
     "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11731.pdf#page=49"
+   },
+   {
+    "who": "tox5tox5",
+    "role": "solution",
+    "date": "2027-01-01",
+    "note": "The readings. With Claude (Anthropic); CC BY 4.0.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5894"
+   },
+   {
+    "who": "tox5tox5",
+    "role": "transcription",
+    "date": "2027-01-01",
+    "note": "Copies of the telegrams. With Claude (Anthropic); CC BY 4.0.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5894"
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "Clear copies and decipherments of the time in the files, for 11084 pp. 6-7."
    }
   ],
   "texts": [
@@ -355,8 +419,33 @@
      "date": "2026-12-26",
      "note": "Read in Spanish: connected text, clear and cipher together, the wording of the clear text of the time. Words with a slip are marked in words.tsv. Compared with the scan. No person has checked it."
     }
+   },
+   {
+    "doc": "11084 pp. 6-7",
+    "label": "7 October 1873, Ceballos: a conspiracy round Tepic",
+    "state": "read",
+    "language": "es",
+    "transcription": "transcription_5894.txt",
+    "decryption": "decryption_5894.txt",
+    "reading": "reading_5894.md",
+    "reading_section": "## 7 October 1873, Ceballos: a conspiracy round Tepic",
+    "cipher_markup": "**",
+    "translation": "translation_5894.md",
+    "summary": "A band of Vallejano and Huerta, and a conspiracy for a rising of four villages round Tepic.",
+    "cipher_words": 58,
+    "holes": 1,
+    "read_share": 0.983,
+    "note": "47 of 58 cipher words straight from the key, 10 more from the clear text of the time, 1 holes.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5894 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2027-01-01",
+     "note": "Read in Spanish, clear and cipher together: whole sentences. Not compared with the scan in the review. No person has checked it."
+    }
    }
   ],
-  "notes": "No first reading is claimed: all four were deciphered at the time."
+  "notes": "No first reading is claimed: all four were deciphered at the time.",
+  "gaps": []
  }
 }
