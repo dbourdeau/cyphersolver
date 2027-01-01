@@ -1,6 +1,6 @@
 # mendoza1581: Pedro de Mendoza to Philip II, Genoa, forty-four letters of 1581
 
-Part of `targets/genova1580` (same key); the profile is there. This page has the notes on the letters of 1581.
+Part of `targets/genova1580` (same key); the profile is there. This page has the notes on the letters of 1581, and on one of 23 December 1580, no. 177, whose third copy is in the volume of 1581.
 
 Status: **read** (12,230 of 12,615 cipher words, 96.9%)
 Key state: known (Cp.30), with codes for words added
@@ -50,7 +50,7 @@ Nineteen of the letters are wholly in cipher and are items of catalogue 754 (19 
 | 167 | 22 November 1581 | [3551419](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3551419) | 312 | 174 | 161 (92.5%) | deciphered at the time (no. 166, between the lines) |
 | 168 | 2 December 1581 | [3551430](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3551430) | 348 | 199 | 189 (95.0%) | none found |
 | 176 | 16 December 1581 | [3546378](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3546378) | 630 | 379 | 369 (97.4%) | deciphered at the time (no. 175) |
-| 177 | 23 December 1581 | [3551520](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3551520) | 377 | 190 | 187 (98.4%) | same letter as no. 237 of Estado 1413, dated 23 December 1580 there, deciphered at the time (Estado 1413, no. 192) |
+| 177 | 23 December 1580 (1581 on this copy, a slip) | [3551520](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3551520) | 377 | 190 | 187 (98.4%) | third copy of no. 192 of Estado 1413, where it was deciphered at the time; no. 237 there is the second |
 | 240 | 29 December 1581 | [3552199](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3552199) | 230 | 131 | 123 (93.9%) | none found |
 | 242 | 31 December 1581 | [3552221](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3552221) | 874 | 490 | 469 (95.7%) | deciphered at the time (no. 179) |
 
@@ -101,7 +101,7 @@ Nos. 89, 115, 167, 168 and 240 were read with the others and left out at first, 
 - **No. 167.** An outlaw writes that Mayenne has 3,500 foot and some horse for an attack on Genoa, with three galleys from Marseille; Mendoza warns the Doge.
 - **No. 168.** Genoa watches strangers and the galleys at Marseille; Marco Antonio Sauli hints that the embassy to Rome is meant for more than the business given out.
 - **No. 176.** Assereto has reached England with three ships from Terceira; his kinsman writes to win him over.
-- **No. 177.** The filling of the seminary, from which offices are drawn; Mendoza gets a captain of the Grand Duke of Tuscany out of prison. It is another copy, enciphered separately, of no. 237 of Estado 1413 (`../mendoza1580/`), which is dated 23 December 1580. One of the two years is wrong, probably 1581; the dates were not checked on the images.
+- **No. 177.** The filling of the seminary, from which offices are drawn; Mendoza gets a captain of the Grand Duke of Tuscany out of prison. It is another copy, enciphered separately, of no. 237 of Estado 1413 (`../mendoza1580/`), and the letter is of 23 December 1580. This copy, marked as the triplicate, is dated 1581 by a slip: the original (Estado 1413, no. 192) and the duplicate (no. 237) say 1580, and the clerks noted that they were received at Elvas in January and in February 1581.
 - **No. 240.** A brother of Biagio Assereto is to look for him and persuade him to leave Dom António and tell Tassis all he knows.
 - **No. 242.** The King of France urges Navarre towards Flanders and Portugal; the Duke of Savoy buys his way to Oneglia.
 

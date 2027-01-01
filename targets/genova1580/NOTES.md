@@ -106,7 +106,7 @@ Frozen protocols, rule files and older research notes in this repository still n
 | 22 November 1581 | Pedro de Mendoza, Genoa, to Philip II | Estado 1414,167 | 161 of 174 | 92.5% | the key | Andrew Aymeloglu, PR #6041 | `mendoza1581` |
 | 2 December 1581 | Pedro de Mendoza, Genoa, to Philip II | Estado 1414,168 | 189 of 199 | 95.0% | the key | Andrew Aymeloglu, PR #6041 | `mendoza1581` |
 | 16 December 1581 | Pedro de Mendoza, Genoa, to Philip II | Estado 1414,176 | 369 of 379 | 97.4% | the key | Andrew Aymeloglu, PR #5570 | `mendoza1581` |
-| 23 December 1581 | Pedro de Mendoza, Genoa, to Philip II | Estado 1414,177 | 187 of 190 | 98.4% | the key | Andrew Aymeloglu, PR #5570 | `mendoza1581` |
+| 23 December 1580 (1581 on this copy, a slip) | Pedro de Mendoza, Genoa, to Philip II | Estado 1414,177 | 187 of 190 | 98.4% | the key | Andrew Aymeloglu, PR #5570 | `mendoza1581` |
 | 29 December 1581 | Pedro de Mendoza, Genoa, to Philip II | Estado 1414,240 | 123 of 131 | 93.9% | the key | Andrew Aymeloglu, PR #6041 | `mendoza1581` |
 | 31 December 1581 | Pedro de Mendoza, Genoa, to Philip II | Estado 1414,242 | 469 of 490 | 95.7% | the key | Andrew Aymeloglu, PR #5570 | `mendoza1581` |
 | 14 Aug 1581 | Baron Sfondrato, Turin, to Sancho de Padilla | Estado 1414,101 | 531 of 556 | 95.5% | the key | Carlos Ortega, issue #5492 | `idiaquez1577/sfondrato1581` |
@@ -145,7 +145,7 @@ Don John's letter of 7 August and the letter of Alcañices rest on decipherments
 Until 1 January 2027, before the two letters of `doria1578_1581`, these figures were 23,439 of 24,228, 22,227 of 22,974 and 23,936 of 24,746; with those two letters, and before the twenty-three letters of Mendoza of PR #6041 (3,807 of 4,098), 24,483 of 25,283, 23,271 of 24,029 and 24,980 of 25,801.
 Two letters of Doria, of 1 and 5 August 1581 (Estado 1415, 43 and 44; `idiaquez1577/doria1581`, Brice Dudout, PR #5695), are not in the table: they were deciphered at the time, and the folder tests a table on them but gives no reading of its own.
 
-**1414,177 and 1413,237.** The same letter: the words agree but for a few small ones, the signs were chosen separately. It is dated 23 December 1581 in one volume and 23 December 1580 in the other (dates as given in the two folders). One of the two years is wrong, probably 1581, because its decipherment, 1413,192, is in the volume of 1580 as well. The dates were not checked on the images.
+**1414,177 and 1413,237.** The same letter: the words agree but for a few small ones, the signs were chosen separately. The images settle the year: 1580. 1413,192, the original, and 1413,237, marked as the duplicate, are both dated 23 December 1580, and the clerks noted on the back that they were received at Elvas in January and in February 1581. 1414,177, marked as the triplicate, has 1581 in the same place. That is a slip, since the letter had arrived by then; the copy was perhaps written out in January. 1413,192 has the decipherment; its text agrees with both copies in sense throughout.
 
 Decipherments of the time exist for all but four of Mendoza's letters, for which none was found: nos. 235 and 239 of 23 and 25 December 1580 and nos. 168 and 240 of 2 and 29 December 1581. For nos. 5 and 8 of 1582 there is only a clerk's summary. No. 177 of Estado 1414 is the same letter as no. 237 of Estado 1413. They exist too for the two letters of Don John, for Alcañices and, by its endorsement, for Farnese (not found). For the others none was found.
 
@@ -296,7 +296,7 @@ The tests of the other letters are in their folders: `mendoza1580/NOTES.md`, `me
 1. Look at the sign 8 and at the marks of the eight probable words of Pérez on the images of the RAH, with Cp.30 at hand.
 2. Test the marks of 1410,115 on a third pair of cipher and decipherment (1410,72-73), or on the letters of 1581, where many places have the same marks.
 3. Transcribe 1410,77 and its decipherment 1410,111.
-4. Look at `ful` (4.13, 5.02), `zol`, `quum` and 70 crossed on the images of Farnese's letter, at 72 crossed on f. 36-39 of BNE MSS/18181, and at the year on 1414,177 and 1413,237.
+4. Look at `ful` (4.13, 5.02), `zol`, `quum` and 70 crossed on the images of Farnese's letter and at 72 crossed on f. 36-39 of BNE MSS/18181.
 5. The weakest of Mendoza's letters, 1413,125 (blotted) and 1413,136 and 164: a sharper image may fill holes.
 6. Try Cp.30 on the other letters of catalogue 745 and 754 of about 1577 to June 1582.
 
