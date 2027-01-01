@@ -1,7 +1,7 @@
-# genova1580: Philip II's cipher Cp.30, eighty-three letters of 1577-1582 to and from Genoa, Turin, Milan, Namur, Rome, Mons and Madrid
+# genova1580: Philip II's cipher Cp.30, 106 letters of 1577-1582 to and from Genoa, Turin, Milan, Namur, Rome, Mons and Madrid
 
-Status: **read**, with open avenues. 23,271 of 24,029 cipher words (96.8 %) in eighty letters read with the key, each counted once; the lowest are Pérez (88.6 %) and 1410,115 (92.5 %).
-The folder holds 89 cipher letters; six of them are second copies of a letter that is here too. With all copies the count is 24,483 of 25,283 (96.8 %).
+Status: **read**, with open avenues. 27,078 of 28,127 cipher words (96.3 %) in 103 letters read with the key, each counted once; the lowest are Mendoza’s 1413,125 (86.6 %), Pérez and 1413,164 (88.6 %).
+The folder holds 112 cipher letters; six of them are second copies of a letter that is here too. With all copies the count is 28,290 of 29,381 (96.3 %).
 Method: read with known key; for the letter of Alcañices, key recovered based on adjacent plaintext (`outcome.parts`).
 
 Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
@@ -10,9 +10,9 @@ One key, one entry. Since 31 December 2026 this folder holds the others, each a 
 
 | folder | formerly | notes |
 |---|---|---|
-| `mendoza1580/`: eighteen letters of 1580 | new (PR #5817) | [notes](mendoza1580/NOTES.md) |
-| `mendoza1581/`: thirty-nine letters of 1581 | came as a folder of its own (PR #5570) | [notes](mendoza1581/NOTES.md) |
-| `mendoza1582/`: eighteen letters of 1582 | new (PR #5770) | [notes](mendoza1582/NOTES.md) |
+| `mendoza1580/`: twenty-eight letters of 1580 | new (PR #5817; ten more in PR #6041) | [notes](mendoza1580/NOTES.md) |
+| `mendoza1581/`: forty-four letters of 1581 | came as a folder of its own (PR #5570; five more in PR #6041) | [notes](mendoza1581/NOTES.md) |
+| `mendoza1582/`: twenty-six letters of 1582 | new (PR #5770; eight more in PR #6041) | [notes](mendoza1582/NOTES.md) |
 | `idiaquez1577/` (with `donjuan/`, `sfondrato1581/`, `doria1577/`, `doria1581/`) | `targets/idiaquez1577` | [notes](idiaquez1577/NOTES.md) |
 | `perez1578/` | `targets/perez1578` | [notes](perez1578/NOTES.md) |
 | `farnese1580/` | `targets/farnese1580` | [notes](farnese1580/NOTES.md) |
@@ -34,18 +34,28 @@ Frozen protocols, rule files and older research notes in this repository still n
 | 24 Nov 1577 | Juan de Idiáquez and Pedro de Mendoza, Genoa, to Philip II | Estado 1410,115 | 650 of 703 | 92.5% | the key | WAINUT, PR #510 (images 1-2); Brice Dudout, PRs #3286 and #4559 (images 3-6, two sign rules) | `idiaquez1577` |
 | 19 Aug 1578 | Antonio Pérez, Madrid, to Don John | RAH 2/Ms Caja 8 no. 4 | 62 of 70 | 88.6% | the key; eight more words are probable | Brice Dudout, PR #3242 | `perez1578` |
 | 12 Jan 1578 | Philip II, Madrid, to Juan Andrea Doria | Estado 1411,238 | 332 of 333 | 99.7% | the key; the clear draft is Estado 1411,237, not compared | Carlos Ortega, issue #5930 | `doria1578_1581` |
+| 11 January 1580 | Pedro de Mendoza, Genoa, to Philip II | Estado 1413,108 | 278 of 295 | 94.2% | the key | Andrew Aymeloglu, PR #6041 | `mendoza1580` |
+| 17 January 1580 | Pedro de Mendoza, Genoa, to Philip II | Estado 1413,110 | 163 of 173 | 94.2% | the key | Andrew Aymeloglu, PR #6041 | `mendoza1580` |
 | 9 February 1580 | Pedro de Mendoza, Genoa, to Philip II | Estado 1413,117 | 142 of 149 | 95.3% | the key | Andrew Aymeloglu, PR #5817 | `mendoza1580` |
+| 19 February 1580 | Pedro de Mendoza, Genoa, to Philip II | Estado 1413,119 | 166 of 176 | 94.3% | the key | Andrew Aymeloglu, PR #6041 | `mendoza1580` |
 | 5 March 1580 | Pedro de Mendoza, Genoa, to Philip II | Estado 1413,123 | 153 of 158 | 96.8% | the key | Andrew Aymeloglu, PR #5817 | `mendoza1580` |
+| 8 March 1580 | Pedro de Mendoza, Genoa, to Philip II | Estado 1413,125 | 342 of 395 | 86.6% | the key | Andrew Aymeloglu, PR #6041 | `mendoza1580` |
 | 18 March 1580 | Pedro de Mendoza, Genoa, to Philip II | Estado 1413,127 | 197 of 205 | 96.1% | the key | Andrew Aymeloglu, PR #5817 | `mendoza1580` |
 | 28 March 1580 | Pedro de Mendoza, Genoa, to Philip II | Estado 1413,129 | 240 of 252 | 95.2% | the key | Andrew Aymeloglu, PR #5817 | `mendoza1580` |
 | 2 April 1580 | Pedro de Mendoza, Genoa, to Philip II | Estado 1413,131 | 189 of 197 | 95.9% | the key | Andrew Aymeloglu, PR #5817 | `mendoza1580` |
+| 19 April 1580 | Pedro de Mendoza, Genoa, to Philip II | Estado 1413,134 | 53 of 56 | 94.6% | the key | Andrew Aymeloglu, PR #6041 | `mendoza1580` |
+| 23 April 1580 | Pedro de Mendoza, Genoa, to Philip II | Estado 1413,136 | 154 of 172 | 89.5% | the key | Andrew Aymeloglu, PR #6041 | `mendoza1580` |
 | 9 May 1580 | Pedro de Mendoza, Genoa, to Philip II | Estado 1413,138 | 319 of 333 | 95.8% | the key | Andrew Aymeloglu, PR #5817 | `mendoza1580` |
+| 20 May 1580 | Pedro de Mendoza, Genoa, to Philip II | Estado 1413,140 | 248 of 263 | 94.3% | the key | Andrew Aymeloglu, PR #6041 | `mendoza1580` |
+| 27 May 1580 | Pedro de Mendoza, Genoa, to Philip II | Estado 1413,141 | 79 of 84 | 94.0% | the key | Andrew Aymeloglu, PR #6041 | `mendoza1580` |
 | 7 June 1580 | Alexander Farnese, Mons, to Philip II | Estado 1416,225 | 860 of 898 | 95.8% | the key | Carlos Ortega, issue #5445 | `farnese1580` |
 | 12 June 1580 | Pedro de Mendoza, Genoa, to Philip II | Estado 1413,144 | 252 of 264 | 95.5% | the key | Andrew Aymeloglu, PR #5817 | `mendoza1580` |
+| 3 August 1580 | Pedro de Mendoza, Genoa, to Philip II | Estado 1413,150 | 84 of 90 | 93.3% | the key | Andrew Aymeloglu, PR #6041 | `mendoza1580` |
 | 27 September 1580 | Pedro de Mendoza, Genoa, to Philip II | Estado 1413,157 | 366 of 383 | 95.6% | the key | Andrew Aymeloglu, PR #5817 | `mendoza1580` |
 | 29 September 1580 | Pedro de Mendoza, Genoa, to Philip II | Estado 1413,159 | 149 of 152 | 98.0% | the key | Andrew Aymeloglu, PR #5817 | `mendoza1580` |
 | 3 Oct 1580 | the Marquis of Alcañices, Rome, to Philip II | BNE MSS/18181, ff. 36-39 | 402 of 408 | 98.5% | the decipherment of the time, ff. 37r-37v; the key rebuilt from it gives 298 by itself | Carlos Ortega, issue #4779 | `alcanices1580` |
 | 17 October 1580 | Pedro de Mendoza, Genoa, to Philip II | Estado 1413,162 | 71 of 73 | 97.3% | the key | Andrew Aymeloglu, PR #5817 | `mendoza1580` |
+| 21 October 1580 | Pedro de Mendoza, Genoa, to Philip II | Estado 1413,164 | 39 of 44 | 88.6% | the key | Andrew Aymeloglu, PR #6041 | `mendoza1580` |
 | 6 November 1580 | Pedro de Mendoza, Genoa, to Philip II | Estado 1413,171 | 282 of 292 | 96.6% | the key | Andrew Aymeloglu, PR #5817 | `mendoza1580` |
 | 6 November 1580 | Pedro de Mendoza, Genoa, to Philip II | Estado 1413,172 | 105 of 108 | 97.2% | the key | Andrew Aymeloglu, PR #5817 | `mendoza1580` |
 | 6 November 1580 | Pedro de Mendoza, Genoa, to Philip II | Estado 1413,173 | 85 of 88 | 96.6% | the key; second copy of 1413,172 | Andrew Aymeloglu, PR #5817 | `mendoza1580` |
@@ -77,12 +87,14 @@ Frozen protocols, rule files and older research notes in this repository still n
 | 15 July 1581 | Pedro de Mendoza, Genoa, to Philip II | Estado 1414,76 | 201 of 210 | 95.7% | the key | Andrew Aymeloglu, PR #5570 | `mendoza1581` |
 | 15 July 1581 | Pedro de Mendoza, Genoa, to Philip II | Estado 1414,78 | 71 of 74 | 95.9% | the key | Andrew Aymeloglu, PR #5570 | `mendoza1581` |
 | 28 July 1581 | Pedro de Mendoza, Genoa, to Philip II | Estado 1414,85 | 380 of 397 | 95.7% | the key | Andrew Aymeloglu, PR #5570 | `mendoza1581` |
+| 29 July 1581 | Pedro de Mendoza, Genoa, to Philip II | Estado 1414,89 | 80 of 85 | 94.1% | the key | Andrew Aymeloglu, PR #6041 | `mendoza1581` |
 | 4 August 1581 | Pedro de Mendoza, Genoa, to Philip II | Estado 1414,93 | 878 of 907 | 96.8% | the key | Andrew Aymeloglu, PR #5570 | `mendoza1581` |
 | 6 August 1581 | Pedro de Mendoza, Genoa, to Philip II | Estado 1414,95 | 242 of 248 | 97.6% | the key | Andrew Aymeloglu, PR #5570 | `mendoza1581` |
 | 6 August 1581 | Pedro de Mendoza, Genoa, to Philip II | Estado 1414,99 | 131 of 135 | 97.0% | the key | Andrew Aymeloglu, PR #5570 | `mendoza1581` |
 | 12 August 1581 | Pedro de Mendoza, Genoa, to Philip II | Estado 1414,107 | 538 of 547 | 98.4% | the key | Andrew Aymeloglu, PR #5570 | `mendoza1581` |
 | 22 August 1581 | Pedro de Mendoza, Genoa, to Philip II | Estado 1414,109 | 236 of 244 | 96.7% | the key | Andrew Aymeloglu, PR #5570 | `mendoza1581` |
 | 22 August 1581 | Pedro de Mendoza, Genoa, to Philip II | Estado 1414,111 | 195 of 201 | 97.0% | the key | Andrew Aymeloglu, PR #5570 | `mendoza1581` |
+| 27 August 1581 | Pedro de Mendoza, Genoa, to Philip II | Estado 1414,115 | 102 of 108 | 94.4% | the key | Andrew Aymeloglu, PR #6041 | `mendoza1581` |
 | 29 August 1581 | Pedro de Mendoza, Genoa, to Philip II | Estado 1414,117 | 179 of 183 | 97.8% | the key | Andrew Aymeloglu, PR #5570 | `mendoza1581` |
 | 18 September 1581 | Pedro de Mendoza, Genoa, to Philip II | Estado 1414,123 | 439 of 452 | 97.1% | the key | Andrew Aymeloglu, PR #5570 | `mendoza1581` |
 | 28 October 1581 | Pedro de Mendoza, Genoa, to Philip II | Estado 1414,146 | 381 of 392 | 97.2% | the key | Andrew Aymeloglu, PR #5570 | `mendoza1581` |
@@ -91,12 +103,20 @@ Frozen protocols, rule files and older research notes in this repository still n
 | 12 November 1581 | Pedro de Mendoza, Genoa, to Philip II | Estado 1414,161 | 395 of 402 | 98.3% | the key | Andrew Aymeloglu, PR #5570 | `mendoza1581` |
 | 14 November 1581 | Pedro de Mendoza, Genoa, to Philip II | Estado 1414,163 | 258 of 268 | 96.3% | the key | Andrew Aymeloglu, PR #5570 | `mendoza1581` |
 | 18 November 1581 | Pedro de Mendoza, Genoa, to Philip II | Estado 1414,165 | 301 of 313 | 96.2% | the key | Andrew Aymeloglu, PR #5570 | `mendoza1581` |
+| 22 November 1581 | Pedro de Mendoza, Genoa, to Philip II | Estado 1414,167 | 161 of 174 | 92.5% | the key | Andrew Aymeloglu, PR #6041 | `mendoza1581` |
+| 2 December 1581 | Pedro de Mendoza, Genoa, to Philip II | Estado 1414,168 | 189 of 199 | 95.0% | the key | Andrew Aymeloglu, PR #6041 | `mendoza1581` |
 | 16 December 1581 | Pedro de Mendoza, Genoa, to Philip II | Estado 1414,176 | 369 of 379 | 97.4% | the key | Andrew Aymeloglu, PR #5570 | `mendoza1581` |
 | 23 December 1581 | Pedro de Mendoza, Genoa, to Philip II | Estado 1414,177 | 187 of 190 | 98.4% | the key | Andrew Aymeloglu, PR #5570 | `mendoza1581` |
+| 29 December 1581 | Pedro de Mendoza, Genoa, to Philip II | Estado 1414,240 | 123 of 131 | 93.9% | the key | Andrew Aymeloglu, PR #6041 | `mendoza1581` |
 | 31 December 1581 | Pedro de Mendoza, Genoa, to Philip II | Estado 1414,242 | 469 of 490 | 95.7% | the key | Andrew Aymeloglu, PR #5570 | `mendoza1581` |
 | 14 Aug 1581 | Baron Sfondrato, Turin, to Sancho de Padilla | Estado 1414,101 | 531 of 556 | 95.5% | the key | Carlos Ortega, issue #5492 | `idiaquez1577/sfondrato1581` |
 | Aug 1581 | Sancho de Padilla, Milan, reply | Estado 1414,101 | 375 of 391 | 95.9% | the key | the same | the same |
 | 6 Oct 1581 | Juan Andrea Doria, Genoa, to Philip II | Estado 1415,77 | 712 of 722 | 98.6% | the key; the decipherment of the time is Estado 1415,75 | Carlos Ortega, issue #5936 | `doria1578_1581` |
+| 4 January 1582 | Pedro de Mendoza, Genoa, to Philip II | Estado 1416,2 | 178 of 188 | 94.7% | the key | Andrew Aymeloglu, PR #6041 | `mendoza1582` |
+| 12 January 1582 | Pedro de Mendoza, Genoa, to Philip II | Estado 1416,5 | 213 of 235 | 90.6% | the key | Andrew Aymeloglu, PR #6041 | `mendoza1582` |
+| 22 January 1582 | Pedro de Mendoza, Genoa, to Philip II | Estado 1416,8 | 195 of 208 | 93.8% | the key | Andrew Aymeloglu, PR #6041 | `mendoza1582` |
+| 26 January 1582 | Pedro de Mendoza, Genoa, to Philip II | Estado 1416,11 | 202 of 218 | 92.7% | the key | Andrew Aymeloglu, PR #6041 | `mendoza1582` |
+| 28 January 1582 | Pedro de Mendoza, Genoa, to Philip II | Estado 1416,13 | 205 of 219 | 93.6% | the key | Andrew Aymeloglu, PR #6041 | `mendoza1582` |
 | 30 January 1582 | Pedro de Mendoza, Genoa, to Philip II | Estado 1416,15 | 125 of 125 | 100.0% | the key | Andrew Aymeloglu, PR #5770 | `mendoza1582` |
 | 30 January 1582 | Pedro de Mendoza, Genoa, to Philip II | Estado 1416,17 | 312 of 325 | 96.0% | the key | Andrew Aymeloglu, PR #5770 | `mendoza1582` |
 | 30 January 1582 | Pedro de Mendoza, Genoa, to Philip II | Estado 1416,18 | 308 of 320 | 96.3% | the key; second copy of 1416,17 | Andrew Aymeloglu, PR #5770 | `mendoza1582` |
@@ -104,27 +124,30 @@ Frozen protocols, rule files and older research notes in this repository still n
 | 24 March 1582 | Pedro de Mendoza, Genoa, to Philip II | Estado 1416,37 | 286 of 301 | 95.0% | the key | Andrew Aymeloglu, PR #5770 | `mendoza1582` |
 | 31 March 1582 | Pedro de Mendoza, Genoa, to Philip II | Estado 1416,43 | 170 of 176 | 96.6% | the key | Andrew Aymeloglu, PR #5770 | `mendoza1582` |
 | 1 April 1582 | Pedro de Mendoza, Genoa, to Philip II | Estado 1416,45 | 130 of 131 | 99.2% | the key | Andrew Aymeloglu, PR #5770 | `mendoza1582` |
+| 7 April 1582 | Pedro de Mendoza, Genoa, to Philip II | Estado 1416,49 | 337 of 356 | 94.7% | the key | Andrew Aymeloglu, PR #6041 | `mendoza1582` |
 | 22 April 1582 | Pedro de Mendoza, Genoa, to Philip II | Estado 1416,53 | 258 of 265 | 97.4% | the key | Andrew Aymeloglu, PR #5770 | `mendoza1582` |
 | 24 April 1582 | Pedro de Mendoza, Genoa, to Philip II | Estado 1416,58 | 568 of 592 | 95.9% | the key | Andrew Aymeloglu, PR #5770 | `mendoza1582` |
 | 4 May 1582 | Pedro de Mendoza, Genoa, to Philip II | Estado 1416,62 | 313 of 328 | 95.4% | the key | Andrew Aymeloglu, PR #5770 | `mendoza1582` |
 | 6 May 1582 | Pedro de Mendoza, Genoa, to Philip II | Estado 1416,68 | 41 of 43 | 95.3% | the key | Andrew Aymeloglu, PR #5770 | `mendoza1582` |
+| 18 May 1582 | Pedro de Mendoza, Genoa, to Philip II | Estado 1416,71 | 126 of 134 | 94.0% | the key | Andrew Aymeloglu, PR #6041 | `mendoza1582` |
 | 18 May 1582 | Pedro de Mendoza, Genoa, to Philip II | Estado 1416,73 | 168 of 173 | 97.1% | the key | Andrew Aymeloglu, PR #5770 | `mendoza1582` |
 | 2 June 1582 | Pedro de Mendoza, Genoa, to Philip II | Estado 1416,79 | 401 of 417 | 96.2% | the key | Andrew Aymeloglu, PR #5770 | `mendoza1582` |
 | 2 June 1582 | Pedro de Mendoza, Genoa, to Philip II | Estado 1416,80 | 399 of 413 | 96.6% | the key; second copy of 1416,79 | Andrew Aymeloglu, PR #5770 | `mendoza1582` |
 | 2 June 1582 | Pedro de Mendoza, Genoa, to Philip II | Estado 1416,81 | 322 of 328 | 98.2% | the key | Andrew Aymeloglu, PR #5770 | `mendoza1582` |
 | 2 June 1582 | Pedro de Mendoza, Genoa, to Philip II | Estado 1416,84 | 38 of 39 | 97.4% | the key; second copy of 1416,81 | Andrew Aymeloglu, PR #5770 | `mendoza1582` |
+| 2 June 1582 | Pedro de Mendoza, Genoa, to Philip II | Estado 1416,86 | 90 of 95 | 94.7% | the key | Andrew Aymeloglu, PR #6041 | `mendoza1582` |
 | 6 June 1582 | Pedro de Mendoza, Genoa, to Philip II | Estado 1416,88 | 11 of 11 | 100.0% | the key | Andrew Aymeloglu, PR #5770 | `mendoza1582` |
 | 17 June 1582 | Pedro de Mendoza, Genoa, to Philip II | Estado 1416,91 | 256 of 262 | 97.7% | the key | Andrew Aymeloglu, PR #5770 | `mendoza1582` |
 
-Sums, all copies: Mendoza 20,248 of 20,888 (1580 no. 183 382 of 389, `mendoza1580` 3,917 of 4,050, `mendoza1581` 11,575 of 11,918, `mendoza1582` 4,374 of 4,531); `idiaquez1577` 2,269 of 2,372 (without Don John); Pérez 62 of 70; Farnese 860 of 898; `doria1578_1581` 1,044 of 1,055; together **24,483 of 25,283**.
-**Each letter counted once.** Six of Mendoza's letters are here in two copies, enciphered separately: 1416,17 and 18; 1416,79 and 80; 1416,81 and 84 (only the end of 84 is in cipher); 1413,172 and 173; 1413,185 and 187; 1414,177 and 1413,237. Without the second copy of each (1,212 of 1,254 words) the figure is **23,271 of 24,029**, 96.8 % as well.
-Don John's letter of 7 August and the letter of Alcañices rest on decipherments of the time and are left out of these figures; with them and with all copies `outcome.texts` adds up to 24,980 of 25,801.
-Until 1 January 2027, before the two letters of `doria1578_1581`, these figures were 23,439 of 24,228, 22,227 of 22,974 and 23,936 of 24,746.
+Sums, all copies: Mendoza 24,055 of 24,986 (1580 no. 183 382 of 389, `mendoza1580` 5,523 of 5,798, `mendoza1581` 12,230 of 12,615, `mendoza1582` 5,920 of 6,184); `idiaquez1577` 2,269 of 2,372 (without Don John); Pérez 62 of 70; Farnese 860 of 898; `doria1578_1581` 1,044 of 1,055; together **28,290 of 29,381**.
+**Each letter counted once.** Six of Mendoza's letters are here in two copies, enciphered separately: 1416,17 and 18; 1416,79 and 80; 1416,81 and 84 (only the end of 84 is in cipher); 1413,172 and 173; 1413,185 and 187; 1414,177 and 1413,237. Without the second copy of each (1,212 of 1,254 words) the figure is **27,078 of 28,127**, 96.3 % as well.
+Don John's letter of 7 August and the letter of Alcañices rest on decipherments of the time and are left out of these figures; with them and with all copies `outcome.texts` adds up to 28,787 of 29,899.
+Until 1 January 2027, before the two letters of `doria1578_1581`, these figures were 23,439 of 24,228, 22,227 of 22,974 and 23,936 of 24,746; with those two letters, and before the twenty-three letters of Mendoza of PR #6041 (3,807 of 4,098), 24,483 of 25,283, 23,271 of 24,029 and 24,980 of 25,801.
 Two letters of Doria, of 1 and 5 August 1581 (Estado 1415, 43 and 44; `idiaquez1577/doria1581`, Brice Dudout, PR #5695), are not in the table: they were deciphered at the time, and the folder tests a table on them but gives no reading of its own.
 
 **1414,177 and 1413,237.** The same letter: the words agree but for a few small ones, the signs were chosen separately. It is dated 23 December 1581 in one volume and 23 December 1580 in the other (dates as given in the two folders). One of the two years is wrong, probably 1581, because its decipherment, 1413,192, is in the volume of 1580 as well. The dates were not checked on the images.
 
-Decipherments of the time exist for all but two of Mendoza's letters, for which none was found: nos. 235 and 239 of 23 and 25 December 1580. No. 177 of Estado 1414 is the same letter as no. 237 of Estado 1413. They exist too for the two letters of Don John, for Alcañices and, by its endorsement, for Farnese (not found). For the others none was found.
+Decipherments of the time exist for all but four of Mendoza's letters, for which none was found: nos. 235 and 239 of 23 and 25 December 1580 and nos. 168 and 240 of 2 and 29 December 1581. For nos. 5 and 8 of 1582 there is only a clerk's summary. No. 177 of Estado 1414 is the same letter as no. 237 of Estado 1413. They exist too for the two letters of Don John, for Alcañices and, by its endorsement, for Farnese (not found). For the others none was found.
 
 ## Two letters of 1578 and 1581
 
@@ -144,7 +167,7 @@ How it works: a number or a letter is a consonant; a mark after it is the vowel 
 `key.tsv` adds the written forms `145_*`, `48U_` and `V^os` (the last two are plain figures and the escudo sign, not cipher).
 
 **Added from the letters of 1581** (`mendoza1581/key-additions.tsv`): `.7` ch, underlined 30 bl, crossed numbers for words, and syllable codes for words in alphabetical order. The values of `key.tsv` are used there unchanged.
-**Added from the letters of 1582** (`mendoza1582/key-additions.tsv`): 44 more signs. Many are sure, because no. 18 spells out words that no. 17, the same letter, writes with codes: 59 *armada*, 69 *bastimento*, 23 crossed *portugués*, `cul` *empresa*, `pum` with a bar *municiones*, `yim` *orden*. The eighteen other letters of 1580 added nothing.
+**Added from the letters of 1582** (`mendoza1582/key-additions.tsv`): 44 more signs. Many are sure, because no. 18 spells out words that no. 17, the same letter, writes with codes: 59 *armada*, 69 *bastimento*, 23 crossed *portugués*, `cul` *empresa*, `pum` with a bar *municiones*, `yim` *orden*. The twenty-eight other letters of 1580 added nothing. **Added on 1 January 2027**: twenty values from nos. 89, 115, 167, 168 and 240 of 1581, in `mendoza1581/key-additions.tsv`.
 **The end of the key.** In no. 73, of 18 May 1582, Mendoza writes that he has the new general cipher. No. 91, of 17 June, is still in Cp.30; no. 98, of 30 June, is in another cipher (Andrew Aymeloglu, `mendoza1582/NOTES.md`).
 
 Where the parts of the key are: `key.tsv`, `mendoza1581/key-additions.tsv` and `mendoza1582/key-additions.tsv` (letters of Mendoza); `idiaquez1577/key.tsv`, frozen as `key_frozen.tsv`, and `idiaquez1577/doria1577/key.tsv` (the same Genoa table, completed); `idiaquez1577/sfondrato1581/key.tsv`; `perez1578/key.tsv` (K_P2, the Genoa table with the values of Pérez); `farnese1580/key.tsv` and `alcanices1580/key.tsv` (whole written forms). `idiaquez1577/doria1581/` has code words from two letters of Doria of 1581, some in no other table. They were not joined in one file: each is the key its count was made with.
@@ -170,7 +193,7 @@ The review of PR #5570 had counted 57 of 57 consonant and vowel signs and 28 cod
 
 ## Code words that differ: what the letters of 1580 to 1582 show
 
-Checked on 31 December 2026 by script over all transcriptions of this folder. The codes run in alphabetical order, crossed numbers in one series, syllables in series by their ending. No count was changed.
+Checked on 31 December 2026 by script over all transcriptions of this folder. The codes run in alphabetical order, crossed numbers in one series, syllables in series by their ending. No count was changed. The twenty-three letters added on 1 January 2027 have none of the codes 22, 66, 70, 72, 133 and 143 crossed or `ful`; 23 crossed stands in 1414,89, where the clerk has *portugués* too, and 88 crossed in eleven of them.
 
 | word | what was open | what the new letters show | now |
 |---|---|---|---|
@@ -178,7 +201,7 @@ Checked on 31 December 2026 by script over all transcriptions of this folder. Th
 | *rey* | 70 crossed once for Farnese, 66 crossed for Mendoza and Sfondrato | 66 crossed five times (1414,242; 1416,58 four times), between *respeto* (63) and *reyna* (67) | 66 is right. 70 stays alone in Farnese's letter, where it is a hole already |
 | *verdad*, *voluntad* | 133 crossed is *verdad* for Farnese and in the Genoa table; 143 crossed once in 1414,161, *verdad* for the clerk | neither code occurs in the letters of 1580 or 1582 or in the twenty added of 1581. But 130 crossed is *valor* (1414,176) and 137 crossed *virrey*, so 133 fits *verdad* and 143 fits *voluntad*, as in Sfondrato's table | favours *voluntad* for 143, against the clerk; stays a hole |
 | `ful` | *francés* twice for Farnese (4.13, 5.02), but `pal` is *francés* everywhere else | `ful` does not occur. Its neighbours are now known: `cul` *empresa* (1416,17, spelled out in no. 18; Doria 1415,44), `fol` *España* (Doria 1415,43), `gil` *estado* (Doria 1415,43; the clerk of 1416,37). Between *España* and *estado* comes *español*; *francés* does not fit there | by the order *español* is more probable. The sense does not decide: at 4.13 both would do, and at 5.02 Kervyn's French captain speaks for *francés*. `fol` and `gil` rest on one or two places each |
-| 88 crossed | open in no. 183 of 1580 | *señoría* in 37 of the other letters; 87 crossed is *señor* (1416,37) | *señoría*; still a hole in the count of no. 183 |
+| 88 crossed | open in no. 183 of 1580 | *señoría* in 48 of the other letters; 87 crossed is *señor* (1416,37) | *señoría*; still a hole in the count of no. 183 |
 
 - Not settled. If `ful` is *español*, the two words in `farnese1580/reading.md` are wrong and must count as holes: 858 of 898 (95.5 %), still read. The files of Farnese's letter are unchanged; the image and the contributor should be asked first.
 - Two of Farnese's open codes may be explained in the same way. `zol` stands between *hombre* (`xul`) and *información* (`zul`), next to *infantes* (`zil`): *infantería* fits, "quedando nosotros sin [infantería]". `quum`, "tracta con ... Oranges [quum] estrechamente", may be `quam`, *muy*, miscopied. `pum` with a bar is *municiones* in 1416,18. Not counted.
@@ -212,7 +235,7 @@ Repeat it from the repository root: `python3 -I -B targets/genova1580/scripts/me
 
 The tests of the other letters are in their folders: `mendoza1580/NOTES.md`, `mendoza1581/NOTES.md` and `mendoza1582/NOTES.md` (blind copies, clerks' decipherments), `idiaquez1577/doria1581/README.md` (a table made from 26 lines, tested twice: 0.834 and 0.749 of the characters, both under the bar of 0.85), `idiaquez1577/NOTES.md` (held-out test, rule tests on 1410,65-66 and 1410,69-70), `idiaquez1577/doria1577/NOTES.md` (shuffled tables), `perez1578/NOTES.md` (fresh pair 1410,65-66: 81.3 % of words, 200 controls at most 16.5 %), `farnese1580/NOTES.md`, `alcanices1580/NOTES.md`.
 
-`replay.py` replays the letters of `mendoza1580`, `mendoza1581` and `mendoza1582`, Sfondrato, Padilla, Doria (1577) and Farnese together: 22,774 words, 22,105 exact, 669 marked, none unmarked, which is the sum of the replays of the five folders.
+`replay.py` replays the letters of `mendoza1580`, `mendoza1581` and `mendoza1582`, Sfondrato, Padilla, Doria (1577), Farnese and the two letters of `doria1578_1581` together: 27,861 words, 26,910 exact, 951 marked, none unmarked, which is the sum of the replays of the six folders.
 
 ## Transcription doubts
 - p1_01 `24+` (*desbaratado*) - read: ta; the cross has an ink-filled loop and could be 24@ (ti); checked: image (enlarged, a blind reader saw both marks), decode; left doubtful.
@@ -221,9 +244,9 @@ The tests of the other letters are in their folders: `mendoza1580/NOTES.md`, `me
 - p2_04-05 *occasion* - read: occabion (8@); s supplied; checked: image (enlarged), decode.
 - p2_22 `v+` (*va*) - read: va; could be `12+` (*ha*); checked: image (copyist B and a blind shape test differ), decode; left doubtful.
 - p4_03 *segura* - read: segura; the third sign is cramped, 22, r or 12; checked: image, decode; left doubtful.
-- letters of 1581, 453 signs where the blind readers differ - read: the sign two readers share, else the first reader's; checked: image, decode; listed sign by sign in `mendoza1581/doubts_NNN.tsv`, the special cases in `mendoza1581/NOTES.md`.
-- letters of 1582, 204 signs where the blind readers differ - read: by the same rule; checked: image, decode; listed sign by sign in `mendoza1582/doubts_NNN.tsv`, the special cases in `mendoza1582/NOTES.md`.
-- eighteen other letters of 1580, 161 signs where the blind readers differ - read: by the same rule; checked: image, decode; listed sign by sign in `mendoza1580/doubts_NNN.tsv`, the special cases in `mendoza1580/NOTES.md`.
+- letters of 1581, 490 signs where the blind readers differ - read: the sign two readers share, else the first reader's; checked: image, decode; listed sign by sign in `mendoza1581/doubts_NNN.tsv`, the special cases in `mendoza1581/NOTES.md`.
+- letters of 1582, 302 signs where the blind readers differ - read: by the same rule; checked: image, decode; listed sign by sign in `mendoza1582/doubts_NNN.tsv`, the special cases in `mendoza1582/NOTES.md`.
+- twenty-eight other letters of 1580, 302 signs where the blind readers differ - read: by the same rule; checked: image, decode; listed sign by sign in `mendoza1580/doubts_NNN.tsv`, the special cases in `mendoza1580/NOTES.md`.
 - p4_05, a second `20e` lost at the join of two half-images - read: restored; checked: image (a blind reader confirms two), decode.
 - Pérez 1578, the sign 8 in *estragar* and three other places - read: g; checked: image (contributor, and the published picture of one passage), decode; Cp.30 has b; open.
 - Pérez 1578, 149 signs read again by two blind readers - read: as in `perez1578/transcription.txt`; checked: image, decode, transcription; each agrees on 141, seven of the eight differences are in words that are holes (`perez1578/second_reading_2212/`).
@@ -232,15 +255,15 @@ The tests of the other letters are in their folders: `mendoza1580/NOTES.md`, `me
 - Alcañices 1580, 28 groups with ? - read: as given; checked: image, decode (contributor); `alcanices1580/NOTES.md`.
 
 ## Remaining gaps
-- Mendoza 1580, no. 183: Code 88 with a cross above (p2_05) - blocker: no-key-material; The letters of 1580, 1581 and 1582 have the same code in 37 letters, where it is señoría, which fits here too, after 87 crossed, señor. The word still counts as a hole; the decipherment at Estado 1413, 181-182 would settle it.
+- Mendoza 1580, no. 183: Code 88 with a cross above (p2_05) - blocker: no-key-material; The letters of 1580, 1581 and 1582 have the same code in 48 letters, where it is señoría, which fits here too, after 87 crossed, señor. The word still counts as a hole; the decipherment at Estado 1413, 181-182 would settle it.
 - Mendoza 1580, no. 183: Six words with a slip of the clerk or a doubtful sign - blocker: needs-physical-access; The decipherment of the time, or a sharper image.
-- Mendoza 1581: 61 words that read only with the sign of another blind reader - blocker: needs-physical-access; A sharper image would settle the shapes.
-- Mendoza 1581: 271 words where the signs give another letter than the word needs, or have no value - blocker: illegible; Slips of the encipherer or of the copy; the clerks’ copies or the sentence give the word.
-- Mendoza 1581: 11 words whose code was understood only from a clerk’s decipherment - blocker: open-codes; The words are known; 143 crossed is verdad for the clerk and would be voluntad by the alphabetical order; verdad is 133 in two other tables of this cipher. The syllable xal (nos. 165 and 176) is hermano for one clerk and hombre for another.
-- Mendoza 1582: 4 words that read only with the sign of another blind reader - blocker: needs-physical-access; All in no. 58: the code read as Ja (Constantinopla) stands where the sense and the clerk have duque, which is Ta. A sharper image would settle the shapes.
-- Mendoza 1582: 147 words where the signs give another letter than the word needs, or have no value - blocker: illegible; Slips of the encipherer or of the copy; the clerks’ copies or the sentence give the word.
-- Mendoza 1582: 6 words whose sign was understood only from a clerk’s decipherment - blocker: open-codes; No. 37: 154 crossed (V.Md.), Pa (diseño), gil (estado). Nos. 58, 79 and 80: the abbreviation for escudos.
-- Mendoza 1580, eighteen letters: 133 words where the signs give another letter than the word needs, or have no value - blocker: illegible; Slips of the encipherer or of the copy; the clerks’ texts or the sentence give the word.
+- Mendoza 1581: 66 words that read only with the sign of another blind reader - blocker: needs-physical-access; A sharper image would settle the shapes.
+- Mendoza 1581: 302 words where the signs give another letter than the word needs, or have no value - blocker: illegible; Slips of the encipherer or of the copy; the clerks’ copies or the sentence give the word.
+- Mendoza 1581: 17 words whose code was understood only from a clerk’s decipherment - blocker: open-codes; The words are known; 143 crossed is verdad for the clerk and would be voluntad by the alphabetical order; verdad is 133 in two other tables of this cipher. The syllable xal (nos. 165, 176 and 240) is hermano for one clerk and hombre for another.
+- Mendoza 1582: 5 words that read only with the sign of another blind reader - blocker: needs-physical-access; Four in no. 58: the code read as Ja (Constantinopla) stands where the sense and the clerk have duque, which is Ta. The fifth is hermano in no. 11. A sharper image would settle the shapes.
+- Mendoza 1582: 248 words where the signs give another letter than the word needs, or have no value - blocker: illegible; Slips of the encipherer or of the copy; the clerks’ copies or the sentence give the word.
+- Mendoza 1582: 11 words whose sign was understood only from a clerk’s decipherment - blocker: open-codes; No. 37: 154 crossed (V.Md.), Pa (diseño), gil (estado). Nos. 58, 79 and 80: the abbreviation for escudos. No. 2: sum (novedad), Zim with a bar (Papas). No. 5: the first letters of Ormea, 60 with m (60 mil). No. 49: qual with a bar (galeras).
+- Mendoza 1580, twenty-eight letters: 275 words where the signs give another letter than the word needs, or have no value - blocker: illegible; Slips of the encipherer or of the copy; the clerks’ texts or the sentence give the word.
 - Images 3-6 of 1410,115: 31 words that need a sign rule not yet secure, 8 probable, 2 holes (code group 80, a crossed 4) - blocker: workable; two rules passed on 1410,69-70 and are counted (idiaquez1577/dudout/rule_test_1410_69/); tilde, underline, 2 = f and two dots = ll need a third glossed letter, such as 1410,72-73
 - 1410,115: Marks not in K_P2: tilde over 33, underline, small 2 above, dot after vowel 2, code 30. underlined - blocker: open-codes; Small 2 = cancelled passed on 1410,65-66 and 1410,69-70. Tilde = final r and underline = l passed on the first and missed the bar on the second; 2 with a vowel mark = f missed it. None is added to the key.
 - 1410,115: Guesses: Fiesco (signs fiesbo), inferiores (signs jn?riores), mucho (signs meco) - blocker: workable; Next: decide on the shape-plate proposal (idiaquez1577/dudout/PROPOSAL.md).
@@ -262,7 +285,7 @@ The tests of the other letters are in their folders: `mendoza1580/NOTES.md`, `me
 - Alcañices 1580: six words of the decipherment of the time - blocker: illegible
 
 ## Escalation
-- [x] siblings: eighty-one letters in this key are joined here. Read by Andrew Aymeloglu but left out, because they are under 95 %: five of legajo 1414 (nos. 89, 115, 167, 168, 240), eight of legajo 1416 (nos. 2, 5, 8, 11, 13, 49, 71, 86) and ten of legajo 1413 (nos. 108, 110, 119, 125, 134, 136, 140, 141, 150, 164). Not tried: the duplicate 1413,184; most other items of catalogue 745 and 754, for which Cp.30 is the first key to try up to June 1582.
+- [x] siblings: the letters in this key are joined here, among them the twenty-three of Mendoza that had been left out because they were under 95 % (PR #6041). Not tried: the duplicate 1413,184; most other items of catalogue 745 and 754, for which Cp.30 is the first key to try up to June 1582.
 - [x] clear-pages: the decipherments of 1410,110 and of BNE MSS/18181 ff. 37r-37v are transcribed; the clerks' copies of 1580, 1581 and 1582 were opened after the transcriptions were frozen and are not transcribed; Doria's 1415,38 and part of 41 are, in `idiaquez1577/doria1581`. Not seen: 1413, 181-182; the decipherment of Farnese's letter; the originals of 1410,137 and 138.
 - [x] known-keys: Cp.30 settles every letter.
 - [x] print: no edition of any letter found. Not seen: Marañón, *Antonio Pérez* (1947); Vargas-Hidalgo (2002) for Doria; Carnicer and Marcos, *Espías de Felipe II* (2005), seen in extracts only; for the letter of 1580 nothing was searched beyond the repository and Cryptiana.
@@ -274,7 +297,7 @@ The tests of the other letters are in their folders: `mendoza1580/NOTES.md`, `me
 2. Test the marks of 1410,115 on a third pair of cipher and decipherment (1410,72-73), or on the letters of 1581, where many places have the same marks.
 3. Transcribe 1410,77 and its decipherment 1410,111.
 4. Look at `ful` (4.13, 5.02), `zol`, `quum` and 70 crossed on the images of Farnese's letter, at 72 crossed on f. 36-39 of BNE MSS/18181, and at the year on 1414,177 and 1413,237.
-5. The twenty-three letters of Mendoza left out under 95 %: a sharper image or a third reader may lift them.
+5. The weakest of Mendoza's letters, 1413,125 (blotted) and 1413,136 and 164: a sharper image may fill holes.
 6. Try Cp.30 on the other letters of catalogue 745 and 754 of about 1577 to June 1582.
 
 ## Letter of 27 November 1580: people and places
@@ -283,7 +306,7 @@ As the letter names them; identifications not checked against other sources: Cou
 ## Sources and credits
 - S. Tomokiyo, https://cryptiana.web.fc2.com/code/spanish3.htm (Cp.30, after Devos, and the cipher with Juan de Borgia, 1579).
 - Brice Dudout, with Claude agents: the Genoa table of 1577 and K_P2; Mendoza 1580 (PR #3986); Pérez (29 October 2026, PR #3242); Don John (PR #593); images 3-6 of 1410,115 and the rule tests (PRs #3286, #4559); Doria (PR #5544); test of five code words (PR #5655); Doria 1581, two letters compared with their decipherments (PR #5695).
-- Andrew Aymeloglu, with Claude: thirty-nine letters of 1581 (PR #5570), eighteen of 1582 (PR #5770) and eighteen of 1580 (PR #5817); CC0.
+- Andrew Aymeloglu, with Claude: thirty-nine letters of 1581 (PR #5570), eighteen of 1582 (PR #5770), eighteen of 1580 (PR #5817) and twenty-three more of the three years (PR #6041); CC0.
 - Carlos Ortega (coforfe), with Claude: Alcañices (issue #4779), Farnese (issue #5445), Sfondrato and Padilla (issue #5492), code words corrected (issue #5632); CC BY 4.0.
 - WAINUT (lccompany), with AI agents: images 1-2 of 1410,115 (PR #510).
 - No person has checked the transcriptions or the readings.

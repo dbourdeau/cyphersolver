@@ -11,7 +11,7 @@ dec = importlib.util.module_from_spec(_s)
 _s.loader.exec_module(dec)
 DIVIDED = False
 POLYPHONY = {}
-SPLIT = {'144': ('cuy__',)}
+SPLIT = {'125': ('_mil', 'o_breca'), '136': ('_quel', '_dinario', '_uicio'), '144': ('cuy__',)}
 SOURCES = {'key': '../mendoza1581/key.tsv, ../mendoza1581/key-additions.tsv, ../mendoza1582/key-additions.tsv', 'transcription': 'transcription_NNN.txt', 'reading': 'reading_NNN.md'}
 
 

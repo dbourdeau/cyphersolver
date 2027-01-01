@@ -1,0 +1,7 @@
+# Pedro de Mendoza to Philip II, Genoa, 23 April 1580 (AGS, EST,LEG,1413, no. 136): reading, Spanish
+
+{clear text}, read loosely or summarised, and not counted. [word] = a hole: the key gives something else there (words_136.txt), and the word is the one the sense or the clerk's decipherment wants. The spelling is the cipher's; punctuation, capitals, accents, v, j, ç and ñ are added.
+
+{De Milán me avisan por cartas de 20 deste la muerte del Marqués de Ayamonte, que es en mala coyuntura,} [y hará] [gran] falta al servicio de V. Md. en esta occasión, y más si han [de] buscar dineros, no quiriendo dar, según dizen, el Gran [Duque] el que se le ha pedido para [socorrer] la gente que viene [de] Flandes; y porque entiendo que viene algo desenbuelta y [que] hallará no muy contenta la que está de ordinario en [aquel] estado por dever se le [16] o [20] pagas, es de temer no succeda alguna desorden si de ay no se remedia, o no [se] dan buena maña en darles satisfación y en tener la [repartida] por sus alojamientos, hasta que se aya de enbarcar; pues [sin general] perderán el respecto que suelen tener de [ordinario], de que resultaría gran daño a aquel pobre estado, que está tan alcançado y en necesidad.
+
+Escriven [assí] mismo que el Gran Duque no ofresce sino quatro [galeras], de las quales tiene dos en Sicilia; que si la [gente] las ha de aguardar, tardará su enbarcación, con poco [servicio] de V. Md. y menos provecho del estado.
