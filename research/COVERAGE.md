@@ -702,6 +702,8 @@ Thirty-five folders over about eight hours, oldest material first. Library books
 
 - **Done:** all 7 files searched by script for vowel, shift, mirror and backwards ciphers; every ranked odd line read, all odd runs before 1200, the best 11,200 from 1200 on. Cipher in 21 manuscripts, 5 more possible; 0 leads. Written up: latin3719, latin6943, bnfvowels.
 - **Left:** 41,137 lower-ranked odd runs from 1200 on; text the machine reader skipped; IRHT-hosted images; several printed editions.
+- **Deeper search (1 Jan 2027, `comma_deep_2027-01-01`, in progress):** all 32,763 books searched again by line, by word, for acrostics, digits for vowels, and against plain copies. Ten more cipher places, four with no earlier reading found (Saint-Omer 248 bis, Arras 890, Troyes 1182, Le Puy 4). Fake ciphers planted in page images: passages in the vowel cipher are found, single coded words and backwards writing are not.
+- **Left there:** single coded words and backwards words (needs a second machine reading of the page images); 427,144 gaps of skipped writing; syllable reversal and number ciphers; the 41,137 odd runs above.
 
 ## Cipher traditions before 1400, nine sweeps (31 Dec 2026, `sweep_2026-12-31_*`)
 

@@ -43,7 +43,7 @@ Possible, not established:
 | Manuscript | Date | Where | Text | Image seen | Note |
 |---|---|---|---|---|---|
 | Troyes, BM, 1380 | s. XII | margin lines 740-741 | `dbnt sibubes q nel nf celfut pl / druf q nbfut uftbfnt` = dant ...; not read | no | machine text only (IRHT) |
-| Paris, BnF, NAL 241 | s. X-XI | margin line 1750 | `plxgfntb` = plugenta (?) | no | one word beside Prudentius; page not located |
+| Paris, BnF, NAL 241 | s. X-XI | Gallica view 191 | `plxgfntb` = plugenta, gloss to *uernantes* | yes | known: printed with the solution in Steinmeyer and Sievers II (1882) |
 | Troyes, BM, 1182 | c. 1250-1300 | margin lines 751-752 | `nxmfrp ... spfcbe` = numero ... specie (?) | no | machine text only (IRHT); may be misread Latin |
 | Le Puy-en-Velay, BM, 4 | s. XV | text line 36817 | `Nphb̃nfs df pfrfrhp` = [i]ohannes de pere... (a name) | no | machine text only (IRHT) |
 | Paris, BnF, Latin 15105 | s. XV | last lines, 13598-13601 | `efmplxm dp libulisslrmf / Asc mbpbt of nbsxm pecxlpo pp / obiede fghilel muopqr setuxy` = not read; the third line is an alphabet | no | machine text only (IRHT) |

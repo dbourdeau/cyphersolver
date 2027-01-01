@@ -1,0 +1,84 @@
+# CoMMA, deeper search (started 1 January 2027)
+
+Status: in progress. Follows `research/comma_pilot_2026-12-28/`. Data: `comma-project/deep-jsonl` on Hugging Face (CC-BY 4.0),
+machine text of 32,763 manuscripts, kept outside the repo in `C:\Users\dbour\comma_data\`.
+
+## Finds so far
+
+`finds.json` holds five places that were not on our list, all in the vowel-to-next-consonant cipher, and a sixth entry that is a
+string of single letters in a printed Sidonius (Troyes 2471), in print since 1856 and with no explanation found. Of the five, four were checked on the
+page image; Le Mans 157 was seen in machine text only. Francais 344 had already been read by others. Latin 8307 was known as
+a gloss manuscript. Latin 10600 and Latin 16505: no earlier mention found, but the studies most likely to hold one have not
+been seen, so neither is called new.
+
+## Steps
+
+| Step | State |
+|---|---|
+| 1 Skipped writing | 427,144 gaps listed for the 27,763 further books, not reviewed |
+| 2 Odd lines in clean surroundings | all books ranked. Known finds: about 9 of 26 never reach the book ranking, so it misses many |
+| 3 Invented signs | top 170 of 10,053 runs looked at: scribbles, upside-down pages, misread Greek. A weak test: the reader turns unknown signs into letters |
+| 4 Second reader | not run on the collection. In the recall test two readers differ on 77% of coded words and 10% of untouched ones, so disagreement is a usable signal |
+| 5 Colophons, flyleaves, margins | done as part of the ranking (place codes) |
+| 6 Plain twins | finished: 2,861 of 6,000 odd lines have a plain twin. `twin_sub.py` tests for letter substitution (score 6 or more: 50 real, 0 in mismatched controls), and the 50 are spelling variants and misreadings. The 110 highest-ranked lines that differ most from their twin were read, the rest skimmed: Greek, capitals, lunar letters, damaged lines, and the Troyes 2471 letter string. No cipher in a twin |
+| 7 Strings of single letters | 685 rows in 156 books sampled: alphabets, organ and geometry letters, Bible quotations cut to first letters. Only Troyes 2471 stands out |
+| 7 Dots, acrostics | top 60 dotted rows are music, calendars, alphabets. Acrostics: 79 real rows hold a common name or word against 65 in shuffled controls; the clear ones are author or dedication acrostics, not ciphers |
+| 7 Single coded words | `wordscan.py` finished on all 33 files: nothing new. The longer vowel+1 words and every page with 3 or more coded words were looked at in machine text. They are books already on our list (Latin 7299A, 7497, 13090, 14167, 7161, Phill. 1689, Troyes 1182) or misreadings and Roman numerals. The other keys give about as many pages as the wrong control keys, or read as plain Latin and French with misread vowels |
+| 7 Syllable reversal, number ciphers | not written |
+| Recall test with planted ciphers | run on page images, see below. Not run in text alone |
+
+Real keys do not beat the wrong control keys overall (books with an excess of 2 or more: real 133, control 288). The finds came
+from reading lines picked by letter profile (many b f k p x, almost no vowels), not from the score.
+
+## Sources that needed Chrome
+
+Gallica single images; `archivesetmanuscrits.bnf.fr`; IRHT single pages (its robots.txt refuses bots: no bulk fetch).
+Persee pages are images inside a script-loaded page. BStK Online was down on 1 January 2027.
+
+## Leads outside CoMMA, from Steinmeyer and Sievers IV
+
+- Vienna, ONB 311, f. 103v (s. XII part): recipes for telling the sex of an unborn child, "mit geheimschrift". Prior art not searched.
+- Munich, Clm 3860a, f. 7r: a gloss over *obsecrationem* in a script Steinmeyer could not read. Closed: BStK 470 (search extract only)
+  lists two glosses in neume secret writing.
+
+BStK Online and the Augsburg gloss wiki did not answer on 1 January 2027, from here or by a separate fetch.
+
+## Recall test on page images
+
+Fake ciphers were planted in images of real pages, and the whole page was read again from the start.
+
+**Whole pages** (`scripts/recall_page.py`, `recall_score.py`, `recall_runs.py`): 25 Gallica pages from 25 books (s. IX-XV) at the size CoMMA used.
+The coded words are built from letters cut from the same page (k borrowed from another page where the page has none). Each page is put back
+into its book and scored with the sweep's own code. Passages found among the first 1,000 of each ranking:
+
+| Planted | n | old ranking (`rank_lines.py`) | new ranking (`rank_runs.py`) |
+|---|---|---|---|
+| one coded word in a line, vowels moved on | 50 | 0% | 0% |
+| a whole line, vowels moved on | 50 | 84% | 74% |
+| three lines running, vowels moved on | 25 | 40% | 100% |
+| words written backwards, any length | 125 | 0% | 0% |
+| the same letters pasted in again, or nothing changed (controls) | 250 | 0% | 0% |
+
+`rank_runs.py` was written after seeing 11 of the pages; on the 14 others it finds 75% of lines and 100% of three-line passages. The raw line
+scan flags 100% of whole coded lines and 36% of single coded words. The word scan finds the right key for 4% of single words (backwards: 12%).
+
+**Single words** (`scripts/recall_img.py`, lines read one by one, 25 pages, 509 words): read exactly 6% coded, 32% when the same letters are
+pasted in again. Where that paste came back perfect (162 words): 8% of the coded twins (4-13% over pages). A first run on images at 60% of
+the size gave the same 6%. Two readers (CATMuS 1.6.0 and 1.5.0) differ on 77% of coded words, 44% of pastes, 10% of untouched words.
+
+Limits: pasting damages words by itself (15% of letters wrong in a pasted line, 2% in an untouched one); two cipher types only; the quality
+grade of the new lines is assumed to be "Good". Our reading differs from the CoMMA text by 4% of letters (median); for one page (NAL 1436) by about
+65%, probably a different page of the book.
+
+## What the new ranking found
+
+`rank_runs.py` over all 3,520,691 flagged lines: 14,575 runs. The top 700 were looked through as machine text, the rest only for long words that
+decipher. Known cases stand at the top (Latin 7299A, 7497, 6943, 16505, 15105, Francais 571). Five more, checked on the image, are in
+`finds.json`: Saint-Omer 248 bis (a note on 4 August 1413), Arras 890, Troyes 1182, Le Puy 4, and Berlin Phill. 1689 (solved by Rose in 1893).
+No earlier reading of the first four was found; the specialist literature on them has not been seen.
+
+Digits for vowels (1,577 rows): 1-5 read as a e i o u gives 16 common words, wrong orders 17 on average; nothing. The 18 acrostic pages: the
+clear ones are names or titles in plain letters.
+
+Printed coded glosses as a second test: 4,533 candidate words from Steinmeyer and Sievers (OCR of volumes II, IV and two scans not
+identified by volume) looked up in all books dated to 1300 gave two real hits, NAL 241 and St Gallen 552 (both known). Too few for a rate.
