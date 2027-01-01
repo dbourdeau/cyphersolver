@@ -37,6 +37,24 @@ the sender or any earlier reading.
 The person corrects lines 1-6 in CTTS for at most 20 minutes a document. Who, and the minutes, go in `log.tsv`.
 A second round of corrections (on lines 7-9, scored on 10-12) is run only if C beats D.
 
+**Changed on 1 Jan 2027, before arms A, C and D were run: this round was corrected by a model, not a person.** At Daniel
+Bourdeau's request Claude Opus 5.6 made the corrections, working in the CTTS window by computer use. This round therefore
+tests a careful second review in CTTS. It does not test Lasry's point, which is about a person's corrections. The corrector
+had earlier seen decipherments or readings of parts of all five documents, and the first lines of Lasry's Sabran
+transcription; it judged by shape, but was not blind.
+
+| | boxes changed | signs changed in lines 1-6 | of signs |
+|---|---|---|---|
+| Saint-Luc | 13 | 9 | 194 |
+| Espagnol 318 | 10 | 1 | 240 |
+| Sabran | 1 | 1 (a name only, `b` to `6`) | 198 |
+| Mercoeur | 1 | 1 | 215 |
+| Visconti | 12 | 7 | 263 |
+
+The other box changes confirm a doubtful label (`?x` to `x`) or redraw a box. Lines 7-12 are unchanged. With one sign changed in
+each of three documents, arms C and D get almost the same input there, so a difference between them in four of five documents
+would be mostly chance: this round has little power to meet the decision rule.
+
 ## Measures
 
 1. **Sign error rate** on lines 7-12: (wrong + missing + extra signs) / signs in the reference, by `score.py`. The notations
@@ -62,5 +80,6 @@ effect, not a small one.
 ## Files
 
 `FIRST_PASS.md` prompt for arm B · `CORRECTING.md` what the person does · `score.py` the scorer, `test_score.py` its test ·
-`build.sh` how the boxes were made · `make_project.py` labels to CTTS project · `project_lines.py` CTTS project to lines · `refs.py` Lasry's lines · `log.tsv` who did what, when. Images and CTTS projects are in
+`build.sh` how the boxes were made · `make_project.py` labels to CTTS project · `project_lines.py` CTTS project to lines · `review_sheet.py` sheets for the corrector ·
+`changes.py` what was changed, and that lines 7-12 were not · `corrected/` the changes and the corrected lines · `refs.py` Lasry's lines · `log.tsv` who did what, when. Images and CTTS projects are in
 `research/ctts/projects/pilot_*` (git-ignored); the labels are copied here under `labels/`.
