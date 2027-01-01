@@ -164,9 +164,9 @@ def decode_7068():
 
 def state_of(counts):
     strict_merged = counts["cipher_words"] - counts["holes"]
-    if strict_merged * 5 < counts["cipher_words"] * 3:
+    if strict_merged * 5 < counts["cipher_words"] * 2:
         return "decoded, not read"
-    if counts["read_share"] >= 0.95:
+    if counts["read_share"] >= 0.75:
         return "read"
     return "read in part"
 

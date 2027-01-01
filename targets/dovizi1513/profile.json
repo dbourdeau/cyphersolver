@@ -1,0 +1,172 @@
+{
+ "schema_version": 1,
+ "target": "dovizi1513",
+ "title": "Piero Dovizi da Bibbiena to Niccolò Michelozzi, Venice, 23 May 1513: one line in cipher, \"huomo di soldo\" (BNCF, Ginori Conti 29.105.b, c. 27r)",
+ "documents": [
+  {
+   "id": "27r",
+   "read": "read",
+   "shelfmark": "Florence, Biblioteca Nazionale Centrale, Ginori Conti 29.105.b, c. 27r",
+   "year": 1513,
+   "date": "23 May 1513",
+   "country": "Venice",
+   "route": "Venice; Piero Dovizi da Bibbiena to Niccolò Michelozzi",
+   "places": {
+    "from": "Venice",
+    "to": "unknown"
+   },
+   "language": "Italian",
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment with the text."
+   },
+   "length": {
+    "tokens": 13,
+    "distinct": 9,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription_27r.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://teca.bncf.firenze.sbn.it/ImageViewer/servlet/ImageViewer?idr=BNCF0003826447&azione=showImg&sequence=54&reduce=2&mode=3",
+    "image_quality": "good",
+    "notes": "Copied from the image by the contributor (issue #5837). The leaf writes 10 as \"x\". The review looked at the image: the twelve numbers are as he gives them, each underlined; the raised 18 over a sign like an o stands before \"vuol essere\", not underlined."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "A number for each letter: its place in an alphabet of 21 letters, plus one (a = 2).",
+  "symbol_kind": "digits",
+  "distinct_symbols": 22,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "word_division": "none"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "The contributor knows of no reading in print (see NOTES.md).",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "The contributor sent the result; AI agents copied, decrypted and wrote it up. No person is known to have checked it.",
+  "tools": [
+   "Python scripts (contributor)",
+   "decode.py (this folder)",
+   "docs/_replay.py"
+  ],
+  "models": [
+   "Claude (contributor, as stated in issue #5837)",
+   "AI agent (review for the maintainers)"
+  ],
+  "first_date": "2026-12-31",
+  "last_date": "2027-01-01"
+ },
+ "solution": [
+  {
+   "date": "2027-01-01",
+   "kind": "transcription",
+   "what": "Twelve numbers copied from the image by the contributor. The review compared them with the image: no difference.",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "hypothesis",
+   "what": "A number is the place of the letter in the alphabet plus one. Of 178 shift rules tried only one other gives a string of word pieces, and that is no phrase (contributor; not repeated).",
+   "result": "worked",
+   "technique": [
+    "exhaustive search"
+   ]
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "verification",
+   "what": "The review applied the key by script to every sign; decode.py --check and docs/_replay.py: 3 of 4 cipher words as the key gives them, every other word marked.",
+   "result": "worked"
+  },
+  {"date": "2027-01-01", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 12 tokens, 8 types, it-cinquecento order 4: reading -1.812 per letter; Verdict: too short.", "result": "partial"}
+ ],
+ "outcome": {"validation": {"date": "2027-01-01", "model": "it-cinquecento", "file": "validation.tsv", "tokens": 12, "types": 8, "tokens_per_type": 1.5, "score": -1.812, "nulls": {}, "verdict": "too short", "notes": "claimed per-occurrence score -1.812; polyphony 0.0; 1 unread tokens left out; annealer on the real text from random keys reached n/a"}, 
+  "class": "read",
+  "first_break": true,
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "One rule with one parameter, found from the twelve numbers (contributor).",
+  "key_evidence": "One rule explains all twelve numbers and gives a phrase that fits the clear sentence. The text is short, so the proof is the fit with the sentence.",
+  "key_file": [
+   "key.tsv"
+  ],
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 0.75,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "3 of 4 cipher words (decode.py --check).",
+  "verification": ["key confirms"],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "ennaimi",
+    "role": "solution",
+    "date": "2027-01-01",
+    "note": "Yassin En Naimi (GitHub: yakinopilsindaco), with Claude: rule, reading and translation (issue #5837, CC BY 4.0).",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5837"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "the sign 18 over o before \"vuol essere\"",
+    "blocker": "too-short",
+    "detail": "it stands alone and is not underlined; by the rule 18 is s, nothing confirms that"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "27r",
+    "label": "Piero Dovizi da Bibbiena to Niccolò Michelozzi, Venice, 23 May 1513, c. 27r",
+    "transcription": "transcription_27r.txt",
+    "decryption": "decryption_27r.txt",
+    "reading": "reading_27r.md",
+    "translation": "translation_27r.md",
+    "language": "it",
+    "state": "read",
+    "read_share": 0.75,
+    "cipher_words": 4,
+    "holes": 1,
+    "summary": "Dovizi has heard that somebody wants to be \"a man on pay\", a soldier for money, and confesses that he himself is of the old-fashioned kind.",
+    "note": "3 of 4 cipher words as the key gives them.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5837 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2027-01-01",
+     "note": "A plain Italian phrase that fits the clear sentence exactly."
+    }
+   }
+  ]
+ }
+}

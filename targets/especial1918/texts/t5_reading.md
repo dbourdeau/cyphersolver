@@ -1,0 +1,5 @@
+# 23 January 1917, no. 193, XI/481.5/183, PDF p. 49
+
+⟦ ⟧ cipher, { } word restored by sense, ⟨ ⟩ word completed from a clear text of the time, [..] not read, […] clear text of the sheet that the contributor did not copy. Accents, capitals and punctuation added; spelling as sent.
+
+Sírvase ⟦mandar⟧ ⟨de⟩ ⟦las fuerzas⟧ de ⟦su⟧ ⟨digno⟩ mando ⟦cien hombres⟧ de ⟦caballería y⟧ ⟨cien⟩ ⟦hombres⟧ de ⟦infantería⟧, para que ⟦en⟧ ⟨combinación⟩ ⟦con fuerzas que⟧ se ⟨enviarán⟩ ⟦por⟧ ⟨las⟩ ⟨trincheras⟩ y la ⟨calzada⟩, ⟦batan⟧ al ⟦enemigo⟧ que se encuentra ⟦en la barranca de San Pedro⟧, debiendo estar ⟦sin⟧ ⟨falta⟩ ⟦dichas fuerzas⟧ a las ⟨cinco⟩ de la ⟦mañana de mañana en contacto con⟧ el ⟦enemigo⟧, llevando como ⟦contraseña especial RANCHO⟧, para que les ⟦reconozca⟧ la demás ⟦fuerza que⟧ ⟨va⟩ a ⟦hacer⟧ dicho ⟨movimiento⟩, ⟦y usará⟧ para todos los demás ⟦movimientos la seña y contraseña⟧ que se tiene ⟨convenida⟩, sirviéndose contestar de enterado para ⟦dar las⟧ ⟨órdenes⟩ que sean necesarias. Salúdolo afectuosamente.

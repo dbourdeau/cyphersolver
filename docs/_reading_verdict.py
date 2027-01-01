@@ -134,6 +134,8 @@ def alternatives(value):
         return alts or None
     if not isinstance(value, str):
         return None
+    if value.strip().lower() == '(open)':                             # a sign listed in the key without a value
+        return None
     v = re.sub(r'\s*\([^)]*\)', '', value).strip().rstrip('?')       # '(170)', '(col. 1)': annotations
     if re.fullmatch(r'\[[^\]]*\]', v):
         v = v[1:-1]                                                  # '[ser.mo Re]': a bracketed code value

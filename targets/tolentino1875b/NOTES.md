@@ -2,6 +2,8 @@
 
 Status: read in part (Andrew Beling, with AI agents, 26 Dec 2026). 9 of 13 cipher words come straight from the key, from the image alone too. The other four have one wrong letter each and are certain in context; they stay holes. That is two holes more than the two that a text of this length may have. No person has checked the image.
 
+1 January 2027: 3 more telegrams (issue #5895; 3 read), in the section "Three more telegrams, September 1875". All 4 texts of the folder: 3 read, 1 read in part; 78 of 90 cipher words (86.7%).
+
 [Reading](reading.md) · [English](translation.md) · [output of the key](decryption.txt) · [key](key.tsv) · [word by word](words.tsv) · [letters](transcription.txt) · [second copy](transcription_second.txt)
 
 > Impuesto hoy del telégrama del 14, repito el del seis. Por razones que espreso **por carta** que **sale mañana**, **[coronel]** y **[Parra]** solicita **[separación] del [veintitrés]**. Si gobierno no accedía su pretencion conviene **se llame a esa** por telégrafo. Tambien remito instancia del mismo. Todo lo demas marcha bien.
@@ -64,6 +66,34 @@ The two telegrams are set side by side, word by word, in [tolentino1875](../tole
 ## What was checked
 
 Models: the first copy, the key, the tests, the reading and this folder were made by Claude Opus 5.6 (Anthropic) on 26 Dec 2026; a second agent, also Claude Opus 5.6, copied the telegram from the image before it saw the first copy, the key or the reading ([transcription_second.txt](transcription_second.txt)). Another agent, Claude Opus 5.5, reviewed the folder cold and made the fixes that followed (*coronel* corrected to the letter as written, the control rerun with equal effort). A third agent, also Claude Opus 5.5, then checked the doubtful places on its own enlargements before it saw ours, and reran the control; its points were applied (the weakness of the free search stated, *estraviado* restored). These are AI checks; no person has checked the image.
+
+## Three more telegrams, September 1875 (issue #5895)
+
+Added on 1 January 2027 from issue #5895 (tox5tox5, with Claude, CC BY 4.0). [Reading](reading_5895.md) · [English](translation_5895.md) · [transcription](transcription_5895.txt) · [word by word](words_5895.tsv) · [check](decode_5895.py) · [new signs](key_5895.tsv)
+
+The Ministry had a clear text of each. 30 of the 77 words come from these clear texts and not from the key. `g` and `q` have one shape in this hand; where the word needs *b* the sign is taken as `q`. The telegram of 21 September repeats that of 14 September in the mislaid key ([tolentino1875](../tolentino1875/NOTES.md)). The Ministry's copy of it has *evacuó Santiago*; the cipher has *atacó*, as the telegram of the 14th does. The same copy is wrong for *sierra*, *en*, *pueblos*, *yo*, *no*, *podré* and *batallón*, so these seven stay holes. *Ixcatón* stands in the cipher and in the copy; that Ixcatán is meant is an inference of the contributor. The table of [palacios1876](../palacios1876/NOTES.md) gives the nine letters that were missing here.
+
+| page | from, to | place, date | clear text of the time | signs | cipher words | from the key | from the clear text | holes | state |
+|---|---|---|---|---|---|---|---|---|---|
+| [11134 pp. 94-95](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11134.pdf#page=94) | Gen. Francisco Tolentino to the Minister of War | Tepic, 21 September 1875 | p. 96, with errors | 232 | 34 | 18 | 9 | 7 | read |
+| [11134 p. 101](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11134.pdf#page=101) | Gen. Francisco Tolentino to the Minister of War | Tepic, 24 September 1875 | on the sheet | 154 | 22 | 14 | 8 | 0 | read |
+| [11134 p. 100](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11134.pdf#page=100) | unsigned, for Gen. Francisco Tolentino to the Minister of War | León, 29 September 1875 | on the sheet | 154 | 21 | 7 | 13 | 1 | read |
+
+Together: 540 signs, 77 cipher words, 39 from the key, 30 more from a clear text of the time, 8 holes (69 of 77, 89.6%).
+
+Words that the signs do not give exactly (in brackets what the key gives):
+
+- 11134 pp. 94-95: *sierra* (scera) hole, *combinación* (continacion), *en* (ec) hole, *derrotado* (doerrotada), *Santiago* (yantiago), *tranquilidad* (traciquclidad), *pueblos* (puei) hole, *interior* (intircor), *yo* (in) hole, *no* (co) hole, *podré* (padre) hole, *veinticinco* (veintinco), *batallón* (navaquo) hole, *jefe* (cefe), *combinación* (conbinacion), *secciones* (yecciones)
+- 11134 p. 101: *Rebelión* (remelion), *urgente* (qqcgente), *Estado* (octavo), *Rosario* (rcario), *por* (uxae), *Norte* (nbre), *sublevada* (yrlevadc), *proclama* (proclaman)
+- 11134 p. 100: *Correo* (coruec), *venido* (venidc), *sierra* (yierra), *Méndez* (moeodes), *Rafael* (iearfel), *sofocar* (nfscar), *rebelión* (rlevelion), *consecuencias* (consecueocias), *mandando* (vogldalda), *Urge* (srge) hole, *también* (tanbien), *remita* (reaeof), *también* (tanbien), *recursos* (recursns)
+
+Checks:
+
+- The key was run over all the signs by script (decode_5895.py --check): the counts are in the table. A word with a wrong, missing or supplied letter is a hole, unless a clear text of the time gives it.
+- The scans were not compared in the review; the transcription is the contributor's.
+- No person has checked the images or the texts. The printed literature and DECODE were not searched for these telegrams.
+
+Credit: tox5tox5, with Claude (Anthropic) (issue #5895): the copies, the readings and the translations. Images: AHSEDENA, Memórica México (linked, not copied).
 
 ## Remaining gaps
 

@@ -1,0 +1,349 @@
+{
+ "schema_version": 1,
+ "target": "altamirano1876",
+ "title": "General Jesús Altamirano, Puebla, to the Minister of War, three telegrams, 28 and 29 October 1876",
+ "documents": [
+  {
+   "id": "11505 p. 123",
+   "read": "read",
+   "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.4/11505, PDF p. 123",
+   "date": "1876-10-28",
+   "year": 1876,
+   "country": "Mexico",
+   "route": "Puebla -> Mexico City",
+   "places": {
+    "from": "Puebla",
+    "to": "Mexico City"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "Clear text of the time: three words.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 55,
+    "distinct": 18,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11505.pdf#page=123",
+    "image_quality": "good",
+    "notes": "Copied from the image by the contributor's agent. Not compared with the scan in the review. No person has checked it."
+   }
+  },
+  {
+   "id": "11505 p. 130",
+   "read": "read in part",
+   "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.4/11505, PDF p. 130",
+   "date": "1876-10-29",
+   "year": 1876,
+   "country": "Mexico",
+   "route": "Puebla -> Mexico City",
+   "places": {
+    "from": "Puebla",
+    "to": "Mexico City"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false
+   },
+   "length": {
+    "tokens": 47,
+    "distinct": 15,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11505.pdf#page=130",
+    "image_quality": "good",
+    "notes": "Copied from the image by the contributor's agent. Not compared with the scan in the review. No person has checked it."
+   }
+  },
+  {
+   "id": "11505 p. 135",
+   "read": "read",
+   "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.4/11505, PDF p. 135",
+   "date": "1876-10-29",
+   "year": 1876,
+   "country": "Mexico",
+   "route": "Puebla -> Mexico City",
+   "places": {
+    "from": "Puebla",
+    "to": "Mexico City"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false
+   },
+   "length": {
+    "tokens": 17,
+    "distinct": 13,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11505.pdf#page=135",
+    "image_quality": "good",
+    "notes": "Copied from the image by the contributor's agent. Not compared with the scan in the review. No person has checked it."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "One letter for one letter; *ll* is a sign of its own.",
+  "symbol_kind": "letters",
+  "distinct_symbols": 22,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "random",
+  "word_division": "none"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "where": "The office wrote the clear letters under one run of the first telegram; the rest has no decipherment in the file (contributor). The printed literature and DECODE were not searched.",
+   "found": "before attempt",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "cleartext context"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "tox5tox5 directed the work and posted it; the model found, copied and read the sheets. No person has checked the texts.",
+  "tools": [
+   "decode.py"
+  ],
+  "models": [
+   "Claude (Anthropic), version not stated"
+  ],
+  "first_date": "2027-01-01",
+  "last_date": "2027-01-01"
+ },
+ "solution": [
+  {
+   "date": "2027-01-01",
+   "kind": "crib",
+   "technique": [
+    "repeat/pattern analysis",
+    "crib testing"
+   ],
+   "what": "Contributor: tox5tox5 worked the key out from the telegrams themselves and the clear words around the cipher. Under a few words of the first the office wrote the clear letters; they agree.",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "verification",
+   "what": "Repeated in the review by script: 17 of 25 cipher words straight from the key, 1 more from clear texts of the time, 7 holes.",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Statistical validation (docs/_validate.py): 113 tokens, 20 types, es-modern order 4: reading -2.79 per letter; random keys -7.088 (z 5.7); key annealed onto shuffled ciphertext best -3.127 (mean -3.494, z 3.5); annealer on the real text -2.722. Verdict: pass.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "validation": {
+   "date": "2027-01-01",
+   "model": "es-modern",
+   "file": "validation.tsv",
+   "tokens": 113,
+   "types": 20,
+   "tokens_per_type": 5.65,
+   "score": -2.79,
+   "nulls": {
+    "random keys": {
+     "n": 200,
+     "mean": -7.088,
+     "sd": 0.75,
+     "max": -4.73,
+     "z": 5.7,
+     "p": 0.005
+    },
+    "shuffled refit": {
+     "n": 6,
+     "mean": -3.494,
+     "sd": 0.203,
+     "max": -3.127,
+     "z": 3.5,
+     "p": 0.1429
+    }
+   },
+   "power": -2.722,
+   "verdict": "pass",
+   "notes": "claimed per-occurrence score -2.79; polyphony 0.0; 6 unread tokens left out; annealer on the real text from random keys reached -2.722"
+  },
+  "class": "read in part",
+  "key": "partial",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "tox5tox5 worked the key out from the telegrams themselves and the clear words around the cipher. Under a few words of the first the office wrote the clear letters; they agree.",
+  "key_file": "key.tsv",
+  "key_evidence": "From outside: under `p b u p b t f y j ll u q b ll` the office of 1876 wrote *[a]lcalde y Nicoli* (11505 p. 123), and a clear order of General Escobedo of 29 October announces the arrival of Manuel Aspe, whom the last telegram names (p. 129). The governor's telegram of the same day in another key ([romerovargas1876](../romerovargas1876/NOTES.md)) has the same Nicoli, Tepeaca and Alatorre.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "verification": [
+   "contemporary decipherment",
+   "statistical test"
+  ],
+  "fraction_read": 0.72,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "decode.py --check: 18 of 25 cipher words; 17 straight from the key, 1 more from clear texts of the time, 7 holes.",
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "tox5tox5",
+    "role": "solution",
+    "date": "2027-01-01",
+    "note": "The readings and the key. With Claude (Anthropic); CC BY 4.0.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5888"
+   },
+   {
+    "who": "tox5tox5",
+    "role": "transcription",
+    "date": "2027-01-01",
+    "note": "Copies of the telegrams. With Claude (Anthropic); CC BY 4.0.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5888"
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "Clear copies and decipherments of the time in the files, for 11505 p. 123."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "11505 p. 123",
+    "label": "28 October 1876, Altamirano: the deputies Alcalde and Nicoli arrive",
+    "state": "read",
+    "language": "es",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "reading_section": "## 28 October 1876, Altamirano: the deputies Alcalde and Nicoli arrive",
+    "cipher_markup": "**",
+    "translation": "translation.md",
+    "summary": "The deputies Alcalde and Nicoli have arrived, he supposes with a political purpose, and he watches them.",
+    "cipher_words": 12,
+    "holes": 3,
+    "read_share": 0.75,
+    "note": "8 of 12 cipher words straight from the key, 1 more from the clear text of the time, 3 holes.",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #5888 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2027-01-01",
+     "note": "Read in Spanish, clear and cipher together: the sense is clear, with gaps or doubtful words. Not compared with the scan in the review. No person has checked it."
+    }
+   },
+   {
+    "doc": "11505 p. 130",
+    "label": "29 October 1876, Altamirano: a messenger to General Alatorre",
+    "state": "read in part",
+    "language": "es",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "reading_section": "## 29 October 1876, Altamirano: a messenger to General Alatorre",
+    "cipher_markup": "**",
+    "translation": "translation.md",
+    "summary": "Alcalde and Nicoli have left for Tepeaca; he has warned General Alatorre, and his officers are without pay.",
+    "cipher_words": 9,
+    "holes": 3,
+    "read_share": 0.667,
+    "note": "6 of 9 cipher words straight from the key, 3 holes.",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #5888 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2027-01-01",
+     "note": "Read in Spanish, clear and cipher together: the sense is clear, with gaps or doubtful words. Not compared with the scan in the review. No person has checked it."
+    }
+   },
+   {
+    "doc": "11505 p. 135",
+    "label": "29 October 1876, Altamirano: Aspe has arrived",
+    "state": "read",
+    "language": "es",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "reading_section": "## 29 October 1876, Altamirano: Aspe has arrived",
+    "cipher_markup": "**",
+    "translation": "translation.md",
+    "summary": "Aspe has arrived and leaves tomorrow.",
+    "cipher_words": 4,
+    "holes": 1,
+    "read_share": 0.75,
+    "note": "3 of 4 cipher words straight from the key, 1 holes.",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #5888 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2027-01-01",
+     "note": "Read in Spanish, clear and cipher together: the sense is clear, with gaps or doubtful words. Not compared with the scan in the review. No person has checked it."
+    }
+   }
+  ],
+  "notes": "No image in the repository; the scans are linked.",
+  "gaps": [
+   {
+    "item": "11505 p. 123: 3 of 12 cipher words",
+    "blocker": "workable",
+    "detail": "one wrong letter in each; a second look at the sheets (file 11505, 116 MB, not opened in the review) may settle them"
+   },
+   {
+    "item": "11505 p. 130: 3 of 9 cipher words",
+    "blocker": "workable",
+    "detail": "one wrong letter in each; a second look at the sheets (file 11505, 116 MB, not opened in the review) may settle them"
+   },
+   {
+    "item": "11505 p. 135: 1 of 4 cipher words",
+    "blocker": "workable",
+    "detail": "one wrong letter in each; a second look at the sheets (file 11505, 116 MB, not opened in the review) may settle them"
+   }
+  ]
+ }
+}

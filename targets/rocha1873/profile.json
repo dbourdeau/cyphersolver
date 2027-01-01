@@ -37,6 +37,77 @@
     "image_quality": "good",
     "notes": "The copy received at Veracruz was copied by one AI agent; Benítez's draft on p. 3 was copied by that agent and again by another that had neither key nor first copy; a third compared the received copy with the draft on the images. All numbers agree."
    }
+  },
+  {
+   "id": "10907 pp. 6-7",
+   "read": "read",
+   "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.4/10907, PDF pp. 6-7",
+   "date": "1872-12-31",
+   "year": 1872,
+   "country": "Mexico",
+   "route": "Durango -> Mexico City",
+   "places": {
+    "from": "Durango",
+    "to": "Mexico City"
+   },
+   "language": "Spanish",
+   "pages": 2,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "Clear text of the time: pp. 8-11.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 369,
+    "distinct": 64,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription_5893.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_10907.pdf#page=6",
+    "image_quality": "good",
+    "notes": "Copied from the image by the contributor's agent. Not compared with the scan in the review. No person has checked it."
+   }
+  },
+  {
+   "id": "10907 pp. 23-29",
+   "read": "read in part",
+   "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.4/10907, PDF pp. 23-29",
+   "date": "1873-01-07",
+   "year": 1873,
+   "country": "Mexico",
+   "route": "Durango -> Mexico City",
+   "places": {
+    "from": "Durango",
+    "to": "Mexico City"
+   },
+   "language": "Spanish",
+   "pages": 2,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false
+   },
+   "length": {
+    "tokens": 413,
+    "distinct": 52,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription_5893.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_10907.pdf#page=23",
+    "image_quality": "good",
+    "notes": "Copied from the image by the contributor's agent. Not compared with the scan in the review. No person has checked it."
+   }
   }
  ],
  "system": {
@@ -91,7 +162,7 @@
    "claude-opus-5-5"
   ],
   "first_date": "2026-12-26",
-  "last_date": "2026-12-26"
+  "last_date": "2027-01-01"
  },
  "solution": [
   {
@@ -118,27 +189,58 @@
    "what": "5,000 random keys: none as good as the real one.",
    "result": "worked"
   },
-  {"date": "2026-12-26", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 22 tokens, 15 types, es-modern order 4: reading -1.769 per letter; Verdict: too short.", "result": "partial"}
+  {
+   "date": "2026-12-26",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Statistical validation (docs/_validate.py): 22 tokens, 15 types, es-modern order 4: reading -1.769 per letter; Verdict: too short.",
+   "result": "partial"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "verification",
+   "what": "2 more telegram(s) (issue #5893) run through the key by script: 181 of 240 cipher words straight from the key, 18 more from the clear texts of the time, 41 holes.",
+   "result": "worked"
+  }
  ],
- "outcome": {"validation": {"date": "2026-12-26", "model": "es-modern", "file": "validation.tsv", "tokens": 22, "types": 15, "tokens_per_type": 1.47, "score": -1.769, "nulls": {}, "verdict": "too short", "notes": "claimed per-occurrence score -1.769; polyphony 0.0; 1 unread tokens left out; annealer on the real text from random keys reached n/a"}, 
-  "class": "read",
+ "outcome": {
+  "validation": {
+   "date": "2026-12-26",
+   "model": "es-modern",
+   "file": "validation.tsv",
+   "tokens": 22,
+   "types": 15,
+   "tokens_per_type": 1.47,
+   "score": -1.769,
+   "nulls": {},
+   "verdict": "too short",
+   "notes": "claimed per-occurrence score -1.769; polyphony 0.0; 1 unread tokens left out; annealer on the real text from random keys reached n/a"
+  },
+  "class": "read in part",
   "key": "partial",
   "first_break": true,
   "method": "key recovered based on plaintext from external sources",
   "method_basis": "Key rebuilt from General Sóstenes Rocha's telegram of 28 March 1874 with the ministry's own clear copy (AHSEDENA 11019 pp. 3-5).",
   "key_file": [
-   "key_rocha.tsv"
+   "key_rocha.tsv",
+   "key_5893.tsv"
   ],
   "key_evidence": "The governor's own version of the same text (targets/garcia1873), decoded with an unrelated key from another telegram, gives the same four words. 253 = se is glossed by a clerk on 11019 p. 3.",
   "contribution": [
    "transcription",
    "key recovered"
   ],
-  "fraction_read": 0.8,
+  "fraction_read": 0.8327,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "decode.py --check: 4 of 5 cipher words from the key; the fifth, the code number 121, has no independent value.",
-  "verification": ["key confirms", "historical consistency"],
+  "fraction_read_source": "decode.py --check: 5 of 5 cipher words, since 121 = fuerza is proved. | With the telegrams added on 1 January 2027 (decode_5893.py --check: 199 of 240 cipher words): 204 of 245.",
+  "verification": [
+   "key confirms",
+   "historical consistency"
+  ],
   "provenance": "contributed",
   "credits": [
    {
@@ -153,19 +255,44 @@
     "date": "1874",
     "note": "The Ministry of War's clear copy of General Rocha's telegram of 28 March 1874 (AHSEDENA 11019 p. 5), from which the key is rebuilt.",
     "published": false
+   },
+   {
+    "who": "tox5tox5",
+    "role": "solution",
+    "date": "2027-01-01",
+    "note": "The readings. With Claude (Anthropic); CC BY 4.0.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5893"
+   },
+   {
+    "who": "tox5tox5",
+    "role": "transcription",
+    "date": "2027-01-01",
+    "note": "Copies of the telegrams. With Claude (Anthropic); CC BY 4.0.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5893"
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "Clear copies and decipherments of the time in the files, for 10907 pp. 6-7."
    }
   ],
   "gaps": [
    {
-    "item": "121, a whole-word number",
-    "blocker": "no-key-material",
-    "detail": "Met only here; the word list of Rocha's cipher, or another telegram that uses 121, would fix it."
+    "item": "10907 pp. 23-29: 38 of 107 cipher words",
+    "blocker": "open-codes",
+    "detail": "word numbers that only this sentence supports, and words with a slip; no clear text of the time was found"
    }
   ],
   "texts": [
    {
     "doc": "10908 p. 4",
-    "reading_review": {"grade": "A", "by": "PR review of #4340 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Read in Spanish: the same two sentences as targets/garcia1873. 4 of 5 cipher words from the key; the code 121 is marked. All 23 numbers compared with the ministry's draft on p. 3 of the scan. No person has checked it."},
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4340 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-26",
+     "note": "Read in Spanish: the same two sentences as targets/garcia1873. 4 of 5 cipher words from the key; the code 121 is marked. All 23 numbers compared with the ministry's draft on p. 3 of the scan. No person has checked it."
+    },
     "label": "The same text as sent on to the minister at Veracruz, Rocha's cipher",
     "state": "read",
     "language": "es",
@@ -175,10 +302,57 @@
     "translation": "translation_rocha.md",
     "summary": "The ministry's chief clerk sends the governor's message on to the minister at Veracruz in another cipher.",
     "cipher_words": 5,
-    "holes": 1,
-    "read_share": 0.8,
-    "floor_used": true,
-    "note": "Read under the floor for short texts (README Conventions, 19 Nov 2026): fewer than 40 cipher words, at most 2 holes. The hole is 121, read as fuerza from the governor's own version."
+    "holes": 0,
+    "read_share": 1.0,
+    "note": "5 of 5 cipher words from the key; 121 = fuerza is proved by the telegram of 31 December 1872."
+   },
+   {
+    "doc": "10907 pp. 6-7",
+    "label": "31 December 1872, Rocha: no winter march without money",
+    "state": "read",
+    "language": "es",
+    "transcription": "transcription_5893.txt",
+    "decryption": "decryption_5893.txt",
+    "reading": "reading_5893.md",
+    "reading_section": "## 31 December 1872, Rocha: no winter march without money",
+    "cipher_markup": "**",
+    "translation": "translation_5893.md",
+    "summary": "The troops have no blankets and the sierra is under snow; he asks for money before he marches and declines the responsibility.",
+    "cipher_words": 133,
+    "holes": 3,
+    "read_share": 0.977,
+    "note": "112 of 133 cipher words straight from the key, 18 more from the clear text of the time, 3 holes.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5893 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2027-01-01",
+     "note": "Read in Spanish, clear and cipher together: whole sentences. Not compared with the scan in the review. No person has checked it."
+    }
+   },
+   {
+    "doc": "10907 pp. 23-29",
+    "label": "7 January 1873, Rocha: the troops are in misery",
+    "state": "read in part",
+    "language": "es",
+    "transcription": "transcription_5893.txt",
+    "decryption": "decryption_5893.txt",
+    "reading": "reading_5893.md",
+    "reading_section": "## 7 January 1873, Rocha: the troops are in misery",
+    "cipher_markup": "**",
+    "translation": "translation_5893.md",
+    "summary": "He complains to the President that his unpaid troops are in misery, and warns that a new revolution is near.",
+    "cipher_words": 107,
+    "holes": 38,
+    "read_share": 0.645,
+    "note": "69 of 107 cipher words straight from the key, 38 holes.",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #5893 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2027-01-01",
+     "note": "Read in Spanish, clear and cipher together: the sense is clear, with gaps or doubtful words. Not compared with the scan in the review. No person has checked it."
+    }
    }
   ]
  }

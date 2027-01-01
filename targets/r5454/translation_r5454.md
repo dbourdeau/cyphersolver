@@ -1,0 +1,5 @@
+# English of Report from France, no date
+
+Working translation by the contributor (Mikael Hammarlind, issue #5873). [ ] = not read or not certain; the syntax is uncertain throughout.
+
+This ambassador of Portugal is going, in order to draw our king to the wishes of the opposing side, from whom good intention has been given him. Whether he means that, [he can still ...], but he [...] a good deal, that there has been a kinship made [...]. It is the King of Portugal; there is also a negotiation [...]. It is held that the Duke of Orleans is allying himself [...] the [...] of the Dauphin. The [...] are going on all the while [...] in great doubt, and are dangerous to understand [...]. I was waiting for Mons. d'Argentum (probably Philippe de Commynes, lord of Argenton); he has spoken [...] and has answered that he first wants to see that Frenchman [...], but nothing will come of it. Here there is no one but Mons. Argentum among those for the peace, and he is ill regarded by the [...], who used to be so [...] his. [...] Of the peace no more is believed [...]; one awaits the last of his acts.

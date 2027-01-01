@@ -1,8 +1,8 @@
-# diaz1911: President Porfirio Díaz and General Juan A. Hernández, Chihuahua, twenty-three telegrams, December 1910 to March 1911
+# diaz1911: President Porfirio Díaz and General Juan A. Hernández, Chihuahua, twenty-six telegrams, December 1910 to March 1911
 
 Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.5/59, 60, 61, 62 and 63. Not catalogue entries. The scans are linked, not copied.
 
-**Read.** 677 of 691 cipher words are sure (98.0 %), in twenty-three telegrams with one key. Each telegram passes the bar by itself.
+**Read in part.** 744 of 760 cipher words are sure (97.9 %), in twenty-six telegrams with one key. Twenty-five are read, each by itself. One, t25, is held at "read in part" although 18 of its 20 words are sure, because the contributor chose some of its faint figures with the help of the key; by the house rule the folder takes the state of its lowest text.
 
 | | Telegram | Groups | Cipher words | Sure | Restored | Texts |
 |---|---|---|---|---|---|---|
@@ -29,6 +29,9 @@ Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Op
 | t21 | 3 February 1911, Díaz to Hernández, no. 114 (?), XI/481.5/62, part 1, PDF p. 284 | 84 | 23 | 23 | 0 | [reading](texts/t21_reading.md), [English](texts/t21_translation.md), [scan](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_5_62_1.pdf#page=284) |
 | t22 | 5 February 1911, Díaz to Hernández, no. 27, urgent, XI/481.5/62, part 2, PDF p. 78 | 34 | 7 | 7 | 0 | [reading](texts/t22_reading.md), [English](texts/t22_translation.md), [scan](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_5_62_2.pdf#page=78) |
 | t23 | 5 February 1911, Díaz to Hernández, no. 131, very urgent, XI/481.5/62, part 2, PDF pp. 122 and 123 | 129 | 32 | 31 | 1 | [reading](texts/t23_reading.md), [English](texts/t23_translation.md), [scan](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_5_62_2.pdf#page=122) |
+| t24 | 19 December 1910, no. 841 (draft), Gen. Juan A. Hernández, Chihuahua, to President Porfirio Díaz, XI/481.5/60, part 3, PDF p. 92 | 138 | 26 | 26 | 0 | [reading](texts/t24_reading.md), [English](texts/t24_translation.md), [scan](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_5_60_3.pdf#page=92) |
+| t25 | 19 December 1910, no. 831 bis, Gen. Juan A. Hernández, Chihuahua, to President Porfirio Díaz, XI/481.5/60, part 3, PDF p. 79 | 140 | 20 | 18 | 2 | [reading](texts/t25_reading.md), [English](texts/t25_translation.md), [scan](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_5_60_3.pdf#page=79) |
+| t26 | 19 December 1910, no. 837, Gen. Juan A. Hernández, Chihuahua, to President Porfirio Díaz, XI/481.5/60, part 3, PDF p. 86 | 122 | 23 | 23 | 0 | [reading](texts/t26_reading.md), [English](texts/t26_translation.md), [scan](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_5_60_3.pdf#page=86) |
 
 Part of a word that the form completes in clear (*con*fianza, *ca*saco*lorada*, *vol*ver) counts as a word. t4 (22 cipher words) and t19 (17) have 2 holes each, so the short-text floor of the README is used for them. It is also used for t20 (12 words, 1 hole).
 
@@ -131,11 +134,30 @@ In the others:
 - t23: 32 (third run, group 7) - read: 32, clear; checked: image, blind second reading, decode; it gives k where *le* needs l (33); left as written
 - t23: clear word *choy* - read: choy; checked: image, blind second reading, decode; the Zenodo record and the blind second reading have *ehay*; the shape of the first letter admits both, and the sense wants *choy* (*he di|cho y*)
 
+## Added on 1 January 2027 (issue #5913)
+
+A report of General Hernández to President Díaz, read with the key of this folder by tox5tox5; the draft of the time gives the same text.
+
+**t24.** XI/481.5/60, part 3, PDF p. 92. General Navarro’s situation is desperate after Guzmán’s retreat; a strong column should go to his aid. The handwritten draft in clear stands on PDF pp. 93-94. No open word.
+
+The numbers, the readings and the English are tox5tox5’s, made with an AI model. Here the key was applied again by program, every word was counted again (`verification/words_5913.tsv`) and accents, capitals and punctuation were added to the Spanish. A word is *sure* when every number gives its letter with the key, or when a clear text of the time of the same message gives the word. No person has checked these texts.
+
+## Added on 1 January 2027 (issue #5914)
+
+Two more of his telegrams of the same day. t26 is the list of wounded officers that t13 of [guerra1911](../guerra1911/NOTES.md) gives to the Secretary of War in the other key. t25 is held at "read in part": see below.
+
+**t25.** XI/481.5/60, part 3, PDF p. 79. He asks for engine drivers, firemen, conductors, brakemen and four engines for the North Western Railway. First read by Bernardo Montalvo (Zenodo 10.5281/zenodo.25734115, no. 010, in part). A faint carbon copy. The contributor chose some figures with the help of the key, so the count is not independent, and the text is held at "read in part", one state lower than its 90%. Open: trenes, nacionalidad.
+
+**t26.** XI/481.5/60, part 3, PDF p. 86. The list of the officers wounded at Mal Paso, as sent to the Secretary of War in the other key. Guzmán’s own telegram stands in clear on PDF pp. 87-88; it gives "en cedal torax". No open word.
+
+The numbers, the readings and the English are tox5tox5’s, made with an AI model. Here the key was applied again by program, every word was counted again (`verification/words_5914.tsv`) and accents, capitals and punctuation were added to the Spanish. A word is *sure* when every number gives its letter with the key, or when a clear text of the time of the same message gives the word. No person has checked these texts.
+
 ## Limits
 - The groups were read from the scans and compared with them by AI models. The author compared every group of t1, t2, t7, t8 with the scans and changed none; this was not a blind reading (the sheet showed the transcription beside the image). He looked over t3, t4, t5, t6, t9 beside the scans and they seemed right to him; that was not a comparison of every group. No other person has checked the transcriptions or the readings. The author made a partial visual review of t10 to t19 against the scans, covering about half of the material; it was not a group-by-group collation. The group-by-group comparison was made by AI models. On 24 Dec 2026 another agent of the same family of models read the 1408 groups of t10 to t19 again from the scans alone, without the transcription, the key or the reading. It differed in two: the first group of the eighth run of t14 (59 for 39) and the group under the punch hole of t19, which it gave as 44 with a doubt.
 - t20 to t23: no person has compared them with the scans. t20 was read again from the scan alone by another agent of the same family of models, without the transcription, the key or the reading; its 54 groups are the same. t21, t22 and t23 were first compared with the scans by an AI model that had the transcription and the reading at hand; on 26 Dec 2026 another agent of the same family read their 247 groups again from the scans alone, and all are the same. Models of one family can share an error. Some digits of p. 122 (t23) are smudged or written over: 23, 83 (twice), 36, 41, 64.
 - t9 and other sheets were not compared with the telegrams of the War Ministry of the same days on the same matters, which use another key.
 - The message of General Hernández "of today" that Díaz acknowledges was not looked for.
+- t24 to t26 (added 1 January 2027): the numbers were copied by the contributor with an AI model and no person has checked them. They were not compared with the scans here, except that p. 79 (t25) was opened and is faint.
 
 ## Remaining gaps
 - mandada (t20), le (t23) - blocker: no-key-material; one letter each; the figures on the forms do not give it
@@ -143,6 +165,7 @@ In the others:
 - tan (t19) - blocker: illegible; one group under the punch hole
 - interés, Guerrero, debilitar, infantes (one letter each, t3, t4, t7) - blocker: no-key-material; the figures on the forms do not give the letter
 - conviene (two letters, t1) - blocker: no-key-material; the figures on the form do not give the letters
+- trenes, nacionalidad (t25) - blocker: no-key-material; the numbers as copied do not give the word
 
 ## Escalation
 - [x] siblings - the same table reads other cipher telegrams between Díaz and Hernández of December 1910 to February 1911 in XI/481.5/60, 61 and 62 (31 with this key in version 4 of the Zenodo record; twenty-three are here. Others were edited and stay out because they do not reach 95 %: 62 part 3 pp. 262-263, 16 February 1911, on an attack on Guadalupe (69 of 75 words); 62 part 2 pp. 56-61, 4 February (about 92 %; it has a clear copy in 83 part 1 p. 87); 62 part 1 pp. 4-5, 1 February (clear copy in 83 part 1 p. 81); 64 part 1 pp. 42-43, 1 April (18 of 22). 62 part 3 p. 374, 18 February, has 47 of 49 words if a group half lost in a punch hole is taken as 22, and 46 if it is not, so it is also left out. The rest are shorter than 30 groups or illegible in part)
@@ -157,3 +180,7 @@ Not found on 23 Dec 2026 in this repository as cloned that day (every targets/*/
 
 ## Credit
 Bernardo Montalvo (0xmontalvo), issue #3298: found the telegrams, transcription, key and reading, made with Claude (Anthropic). Zenodo, https://doi.org/10.5281/zenodo.25546103 (t1) and https://doi.org/10.5281/zenodo.25595075 (t2 to t23), CC BY 4.0.
+
+t24: tox5tox5, [issue #5913](https://github.com/dbourdeau/cyphersolver/issues/5913), with Claude (Anthropic), CC BY 4.0: transcription, readings and translations. The handwritten draft of the time has the same text in clear.
+
+t25, t26: tox5tox5, [issue #5914](https://github.com/dbourdeau/cyphersolver/issues/5914), with Claude (Anthropic), CC BY 4.0: transcription, readings and translations. Bernardo Montalvo read t25 first, in part (Zenodo, https://doi.org/10.5281/zenodo.25734115, no. 010), and the key is his.

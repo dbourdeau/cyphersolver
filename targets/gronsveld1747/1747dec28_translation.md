@@ -1,0 +1,18 @@
+# Bertram Philip Sigismund Albrecht graaf van Gronsveld to Griffier Hendrik Fagel, Berlin, 28 December 1747: English translation
+# Translated from 1747dec28_reading.md. Bracketed [Vienna] corresponds to the single unvalued code (291) supplied from the contemporary clear copy.
+
+Three armies are being formed: one near Berlin, which will properly be a cantonment and consist of thirty battalions, with cavalry in proportion; the second in Prussia of about twenty to twenty-five thousand men; the third near Neisse of forty thousand men.
+
+In the said fortress [Neisse] there is more artillery and war materiel than is required for the siege of Vienna. They mean to surprise Olmütz, bring Brünn to capitulate, and so advance on [Vienna], the plan of which city Schmettau handed over with his remarks from the year 1741. After this expedition they intend to await the Russian troops, if they still come, and threaten with the Swedes.
+
+Keith has given the King of Prussia the map of the frontiers in Finland and pointed out the weak spot of Russia, of which they hope to make use.
+
+In Prussia the soldiers on leave have been ordered to return to their regiments, and the same is about to happen here. Every district (*balluagie*) has already had to accumulate a large store of flour in secret for more than a year, and forage is also being collected without arousing much attention. The bread wagons and other army wagons are already in readiness with the regiments. To the commanders of the regiments only a general order (which can cause no particular notice here) has as yet been given, to put themselves in a complete state of readiness.
+
+A plan of Maastricht formerly made by Walrave has been sent to France, and the French army is about to undertake an enterprise against the said fortress, in order by such means or by the conquest of Zeeland to force the State to submit. They expect to take Maastricht without much difficulty, because our inferiority prevents us from remaining master of both banks of the Meuse both above and below the city; moreover, the works of Maastricht are not judged sufficient to hold up a large army unless a large garrison were placed in it and the governors (of whom—both Chanclos and Aylva—the King of Prussia has no great opinion) spared no men in repelling the besieger by frequent and well-executed sorties.
+
+Schwerin will have command of one army, the Prince of Anhalt of the second, and the King of Prussia of the third.
+
+Keyserling has now warned his court and proposed that, in order to make the King of Prussia reflect, the Russian troops destined to stand on the frontiers should be reinforced and supplied in such a way that at the first hostile move (*eerste hostile demarche*) by His Royal Majesty against the Empress or against Russia, not only can the marching troops thereby be supported, but Prussia itself (which cannot make a strong defence) can be occupied. The aforementioned Russian minister nevertheless considers it necessary, in order to prevent further intrigues, that Golowkin repeatedly represent to his court how great an interest Russia—and namely its commerce—has in the preservation of the Republic, and furthermore that nothing be neglected on the side of the Maritime Powers to make the aforementioned troops on the frontiers active.
+
+Bernes likewise writes to his court that the Imperial troops in the Empire of Austria, whose establishment amounts to forty thousand men, ought to be brought up to full strength, and under the pretext of forming an army near Pilsen join with the approaching Russian troops in order to be able to confront the Prussian troops.

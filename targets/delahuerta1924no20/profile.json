@@ -1,0 +1,200 @@
+{
+  "schema_version": 1,
+  "target": "delahuerta1924no20",
+  "title": "Adolfo de la Huerta (Frontera) to Gen. Manuel Garcia Vigil (Oaxaca), radio cipher no. 20, 28 Feb 1924 (catalogue 11464)",
+  "documents": [
+    {
+      "id": "11464",
+      "read": "not read",
+      "shelfmark": "FAPECFT Archivo Plutarco Elias Calles (Colmex) MX CM_CFCE_0020_0810, PDF p. 45",
+      "date": "28 Feb 1924",
+      "year": 1924,
+      "country": "Mexico",
+      "route": "Frontera, Tabasco -> Oaxaca, Oaxaca",
+      "places": {
+        "from": "Frontera",
+        "to": "Oaxaca"
+      },
+      "language": "es",
+      "pages": 1,
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "Full page-by-page sweeps of CM_CFCE_0020_0810 (78 pp.) and CM_CFCE_0020_1739 (39 pp.), plus contact-sheet screening (no 01..98 cipher runs visible at contact-sheet scale; flagged pages rendered at high resolution) of 21 supplementary Colmex CM_CFCE_0020 folders (577 pp., 694 pp. total across 23 folders), paginated Colmex catalog (661 records), and archive.org Memorias de Don Adolfo De La Huerta (713 KB OCR) found no decipherment or key sheet for no. 20. UNM Digital Repository returned HTTP 403 Cloudflare challenge (halted without bypass)."
+      },
+      "length": {
+        "tokens": 157,
+        "distinct": 70,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "Colmex 0810 PDF p. 45 rendered at 3.0x (1512x1680 px) via pypdfium2; dual-pass pixel check with 3x-5x nearest-neighbor strips",
+        "corrections": 1,
+        "image_quality": "good",
+        "notes": "157 dot-separated two-digit groups (01..98) in three cipher segments (77, 53, 27) interrupted by clear 'aunque creo' and 'ya ha salido'. Line 2 token 9 ('83') confirmed closed '8' at 5x; line 10 token 6 typed lowercase 'o' ('9o') transcribed as 90; line 6 ends on '51' without trailing dot."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "homophonic",
+      "undetermined"
+    ],
+    "summary": "Two-digit dot-separated numerical cipher spanning 01..98 (p. 45: 157 tokens, 70 distinct, IC 0.01249; jointly with k=65/66 aligned sibling p. 46: 262 tokens, 86 distinct, IC 0.01363, 0/257 self-repeats). Unresolved by exact mod-M 4-row shifts (Model A), two-half/pair folds (Model B), flexible/unconstrained homophonic SA (Models C1/C2), periodic mod-98 (Model D), constrained two-column mixed letter+syllable SA (Model E), or realistic Half-1-skewed 98-slot planted controls (Model F: real -2.7630 vs null -2.7851 +/- 0.0421, z=+0.52, mean planted char acc 8.05%, max 20.23%).",
+    "symbol_kind": "digits",
+    "digit_groups": {
+      "width": "2",
+      "separation": "dots"
+    },
+    "distinct_symbols": 70,
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": true
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "random",
+    "word_division": "none",
+    "doubled_letters": "none observed (0/257 adjacent repeats across p. 45 and k=65/66 aligned p. 46; likely avoided via homophone choice)",
+    "sibling_key": "Same-day, same-recipient PDF p. 46 (catalogue 11465, no. 223, corrected 92607, Part 2 ditto 08572 removed, L3->L4 ditto 55314 removed at k=65/66 -> 105 clean codes) shares 8 repeated joint bigrams, beats k=104 by +0.0794 under homo3, and opens with 44/45 codes in 05..49 (a 38-code run, emp p = 0.0004). Different keys from delahuerta1924no134 (0810 p. 28, 3x10), delahuerta1924no407 (PR #4309, 1739 pp. 23-24, 4-row BTXZ, collapsed IC 0.07221), garciavigil1924 (PR #4451, 0858 pp. 8-9, 14-16, random 01..99 homophonic), and Federal Clave Calles (2939 pp. 21-29, 4-row O-Y-Y-Y [14,24,24,24], IC 0.04007 on catalogue 11464+11465); and vazquez1923no937 (7107 pp. 13-15, 3x10 shared-col [1,5,7,3,9,2,0,6,4,8], only 48/262 = 18.3% token overlap).",
+    "notes": "Two clear Spanish phrases appear inside p. 45 ('aunque creo', 'ya ha salido'); p. 46 contains 'punto' and 'a que haya lugar'. No 00 or 99 occurs across all 262 joint tokens."
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "no",
+      "where": "Checked CM_CFCE_0020_0810 (78 pp.) and CM_CFCE_0020_1739 (39 pp.) page-by-page plus 21 supplementary Colmex CM_CFCE_0020 folders (577 pp.) via contact sheets (no cipher runs visible at contact-sheet scale outside flagged pages), paginated Colmex catalog (661 records), archive.org Memorias de Don Adolfo De La Huerta (713 KB OCR), cyphersolver repo/catalogue, and GitHub issues/PRs (issue #3492 lists 11464 and 11465 as not read; PR #4309 and PR #4451 cover no. 407/477 and 0858). UNM Digital Repository blocked by HTTP 403 Cloudflare challenge (not bypassed).",
+      "found": "not found",
+      "used": false
+    },
+    "inputs": [
+      "images",
+      "transcription",
+      "cleartext context"
+    ],
+    "attack": "ciphertext-only",
+    "human_role": "Supplied catalogue target specification and audit feedback on p. 46 k=65/66 realignment, expanded Colmex sweeps, upstream solver benchmarking, and maintainer pre-submission polish; all fetching, transcription, and tests performed automatically.",
+    "tools": [
+      "reproduce_controls.py (pure-stdlib structural diagnostics, k=65/66 alignment, Num 407 BTXZ reproduction, and Models A-F controls)",
+      "verify_delahuerta1924no20.py (bundle checksum, LF, auto-link, and numeric parity verifier)"
+    ],
+    "models": [
+      "Gemini"
+    ],
+    "sessions": 6,
+    "first_date": "2026-12-31",
+    "last_date": "2027-01-01"
+  },
+  "solution": [
+    {
+      "date": "2026-12-31",
+      "kind": "access",
+      "what": "Audited 32 local Mexican 1910-1926 targets, checked live GitHub PRs (PR #4309 delahuerta1924no407/no477 and PR #4451 garciavigil1924), swept CM_CFCE_0020_0810 (78 pp.) and 1739 (39 pp.) page-by-page plus 21 supplementary Colmex CM_CFCE_0020 folders (577 pp.) at contact-sheet scale (no cipher runs visible at contact-sheet scale outside flagged pages in 0858, 2939, 7107, and 2340), and searched archive.org Memorias de Don Adolfo De La Huerta (713 KB OCR). UNM Digital Repository returned HTTP 403 Cloudflare (stopped without bypass).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-31",
+      "kind": "transcription",
+      "what": "Dual-pass 3x-6x pixel verification of PDF p. 45 (catalogue 11464: 157 codes 01..98, V=70) and PDF p. 46 (catalogue 11465, no. 223: 29x5+2085=149 before punto, 13x5+92=67 raw after punto, 42 total; 92607; Part 2 ditto 08572 removed -> 31 codes; L3->L4 ditto 55314 removed at k=65/66 -> 74 Part 1 codes, 105 clean p. 46 codes, 262 joint; secondary k=104 logged).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-31",
+      "kind": "sibling key",
+      "technique": [
+        "exhaustive search",
+        "key-structure hypothesis",
+        "language-model scoring"
+      ],
+      "what": "Independently confirmed merged PR #4309 (delahuerta1924no407, 1739 pp. 23-24, 4-row BTXZ, 100/100 key match, collapsed IC 0.07221, 08=i), tested merged PR #4451 (garciavigil1924, 0858 pp. 8-9, 14-16) key.tsv directly plus cyclic/reversed/digit-swap/4,000 affine transforms, and checked CM_CFCE_0020_2939 Clave Calles (garrido1923, O-Y-Y-Y/O-Y-Y-A, IC 0.04007 on joint corpus) and CM_CFCE_0020_7107 pp. 13-15 (vazquez1923no937, 3x10, 48/262 = 18.3% token overlap). None fit.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-31",
+      "kind": "statistics",
+      "technique": [
+        "statistical test",
+        "frequency analysis",
+        "repeat/pattern analysis"
+      ],
+      "what": "Joint 45+46 (k=65/66, N=262, V=86, IC 0.01363, 0/257 self-repeats, P(0) = 0.0294, 8 repeated bigrams): p. 46 opens with 44/45 codes in 05..49 and a 38-code run (emp p = 0.0004); Half-1 N=158 (V=44/49), Half-2 N=104 (V=42/49).",
+      "result": "worked"
+    },
+    {
+      "date": "2027-01-01",
+      "kind": "solver",
+      "technique": [
+        "exhaustive search",
+        "simulated annealing",
+        "key-structure hypothesis",
+        "language-model scoring"
+      ],
+      "what": "Bundled pure-stdlib reproduce_controls.py --full (Models A-F, n=20 for A-E, n=10 for F, 0 disk writes): Model A max 4-row IC 0.05382 (M=24) to 0.04747 (M=27) vs Num 407 0.07221; Model B two-half SA real -3.2470 vs null -3.1354 (z=-1.10); Model C1 flex98 real -2.9309 vs null -3.0415 (z=+1.91); Model C2 unconstrained real -3.0311 vs null -3.0857 (z=+0.68); Model D periodic mod-98 flat; Model E two-column mixed real -2.6900 vs null -2.7368 (z=+1.03); Model F realistic Half-1-skewed 98-slot plant real -2.7630 vs null -2.7851 (z=+0.52), planted char acc mean 8.05% (max 20.23%). No coherent Spanish prose recovered.",
+      "result": "failed"
+    },
+    {
+      "date": "2027-01-01",
+      "kind": "control",
+      "technique": [
+        "statistical test",
+        "simulated annealing",
+        "language-model scoring"
+      ],
+      "what": "Verified all structural stats, k=65/66 primary & k=104 secondary p. 46 alignments, Num 407 BTXZ (08=i), and equal-effort controls for all six models A-F in standalone pure-stdlib reproduce_controls.py --full (0 disk writes, LF/CRLF parity).",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "class": "not read",
+    "key": "none",
+    "method": "not solved",
+    "method_basis": "No decipherment or key sheet exists in CM_CFCE_0020_0810 (78 pp.), CM_CFCE_0020_1739 (39 pp.), 21 contact-sheet-screened supplementary Colmex folders (577 pp.), or archive.org Memorias, and pure-stdlib reproduce_controls.py --full (Models A-F) does not break N=262, V=86 (Model F realistic Half-1-skewed planted controls: real -2.7630 vs null -2.7851 +/- 0.0421, z=+0.52, planted char acc mean 8.05%, max 20.23%).",
+    "contribution": [
+      "transcription",
+      "catalogue correction"
+    ],
+    "fraction_read": 0,
+    "fraction_read_method": "measured",
+    "fraction_read_source": "transcription.txt: 0 of 157 enciphered two-digit groups deciphered",
+    "verification": [
+      "matched control"
+    ],
+    "provenance": "mixed",
+    "credits": [
+      {
+        "who": "impossiblebearclaw",
+        "role": "transcription",
+        "note": "dual-pass p. 45 (157 codes) and k=65/66 p. 46 (105 codes) transcriptions and pixel audits",
+        "date": "2027-01-01"
+      },
+      {
+        "who": "impossiblebearclaw",
+        "role": "identification",
+        "note": "23-folder Colmex sweep, PR #4309 / PR #4451 and companion key cross-checks, and bundled Models A-F controls",
+        "date": "2027-01-01"
+      }
+    ],
+    "gaps": [
+      {
+        "item": "Full ciphertext of PDF p. 45 (157 codes) and k=65/66 aligned sibling p. 46 (105 codes)",
+        "blocker": "no-key-material",
+        "detail": "Under bundled pure-stdlib Models A-F at N = 262, V = 86, no key structure collapses cleanly and realistic Half-1-skewed planted Spanish controls (Model F) recover only 8.05% mean (20.23% max) of letters without the February 1924 De la Huerta / Garcia Vigil key table or further intercepts."
+      },
+      {
+        "item": "Individual full-resolution inspection of 21 supplementary Colmex folders, physical archival search, and gated UNM FAPECFT holdings",
+        "blocker": "needs-physical-access",
+        "detail": "The 21 supplementary Colmex folders outside 0810 and 1739 (577 pp.) had no OCR layer and were screened at contact-sheet scale (no cipher runs visible at contact-sheet scale; a few isolated enciphered lines inside long prose letters cannot be ruled out). UNM Digital Repository returned HTTP 403 Cloudflare challenge; unscanned holdings in FAPECFT, SEDENA, and Colmex Fondo Adolfo de la Huerta may hold the 01..98 key sheet or further Garcia Vigil dispatches."
+      }
+    ]
+  }
+}

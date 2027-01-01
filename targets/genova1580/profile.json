@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "target": "genova1580",
- "title": "Philip II’s cipher Cp.30: eighty-one letters of 1577-1582 to and from Genoa, Turin, Milan, Namur, Rome, Mons and Madrid (AGS Estado 1410, 1413, 1414 and 1416; RAH 2/Ms Caja 8 no. 4; BNE MSS/18181)",
+ "title": "Philip II’s cipher Cp.30: eighty-three letters of 1577-1582 to and from Genoa, Turin, Milan, Namur, Rome, Mons and Madrid (AGS Estado 1410, 1411 and 1413 to 1416; RAH 2/Ms Caja 8 no. 4; BNE MSS/18181)",
  "documents": [
   {
    "id": "ags_est_1410_115",
@@ -3025,6 +3025,76 @@
     "corrections": 0,
     "notes": "Two blind AI readers, and a third where they differed; merged by a fixed rule and frozen. mendoza1582/doubts_091.tsv lists every sign on which they differ. No person has compared it with the images."
    }
+  },
+  {
+   "id": "1411-238",
+   "read": "read",
+   "shelfmark": "Simancas, Archivo General, EST,LEG,1411, no. 238 (PARES 3583832)",
+   "date": "12 January 1578",
+   "year": 1578,
+   "country": "Spain",
+   "route": "Madrid -> Genoa",
+   "places": {
+    "from": "Madrid",
+    "to": "Genoa"
+   },
+   "language": "Spanish",
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "The clear draft, AGS Estado 1411,237 (PARES 3583817), named in our vetting note of 9 Nov 2026; not compared."
+   },
+   "length": {
+    "tokens": 653,
+    "distinct": 207,
+    "unit": "code groups",
+    "measured": true,
+    "file": "doria1578_1581/transcription_238.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3583832",
+    "image_quality": "good",
+    "corrections": 0,
+    "notes": "One AI reader (Claude, for the contributor) who knew the table; cancelled signs are not counted. No person has compared it with the image."
+   }
+  },
+  {
+   "id": "1415-077",
+   "read": "read",
+   "shelfmark": "Simancas, Archivo General, EST,LEG,1415, no. 77 (PARES 3644398)",
+   "date": "6 October 1581",
+   "year": 1581,
+   "country": "Italy",
+   "route": "Genoa -> Spain",
+   "places": {
+    "from": "Genoa",
+    "to": "Spain"
+   },
+   "language": "Spanish",
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "The decipherment of the time, AGS Estado 1415,75 (PARES 3644391), copied in doria1578_1581/clear_1415_75.txt after the reading was closed."
+   },
+   "length": {
+    "tokens": 1356,
+    "distinct": 312,
+    "unit": "code groups",
+    "measured": true,
+    "file": "doria1578_1581/transcription_77.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3644398",
+    "image_quality": "good",
+    "corrections": 0,
+    "notes": "One AI reader (Claude, for the contributor) who knew the table; cancelled signs are not counted. No person has compared it with the image."
+   }
   }
  ],
  "system": {
@@ -3686,7 +3756,21 @@
    "what": "The 56 letters of PRs #5570 (twenty), #5770 and #5817 and the comparison of PR #5695 were joined to this entry. No transcription or reading was changed. Sums before and after: 10,893 of 11,259 words, then 23,439 of 24,228; with each letter counted once 22,227 of 22,974.",
    "result": "worked"
   },
-  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 4 texts now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
+  {
+   "date": "2027-01-01",
+   "kind": "verification",
+   "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 4 texts now read; class read in part -> read. No word was read or counted again.",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "sibling key",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Two letters by Carlos Ortega with the Genoa table: EST,LEG,1411,238 (issue #5930, 332 of 333 words) and EST,LEG,1415,77 (issue #5936, 712 of 722). Our own script gives the same text. Both have a plain text of the time.",
+   "result": "worked"
+  }
  ],
  "outcome": {
   "class": "read",
@@ -3698,10 +3782,10 @@
    "key extended or corrected",
    "key recovered"
   ],
-  "fraction_read": 0.9675,
+  "fraction_read": 0.9685,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "22,227 of 22,974 cipher words, clear words not counted and each letter counted once. All cipher copies: 23,439 of 24,228, of which six second copies (1413, nos. 173, 187 and 237; 1416, nos. 18, 80 and 84) have 1,212 of 1,254. Mendoza 20,248 of 20,888: 382 of 389 in no. 183 of 1580 (scripts/build.py), 3,917 of 4,050 in eighteen other letters of 1580, 11,575 of 11,918 in thirty-nine of 1581 and 4,374 of 4,531 in eighteen of 1582 (decode.py count in each folder). idiaquez1577 2,269 of 2,372 (1410,115: 650 of 703; Sfondrato and Padilla 906 of 947; Doria 713 of 722); Pérez 62 of 70; Farnese 860 of 898. Two texts that rest on a decipherment of the time are left out of this figure: Don John, 7 August 1577 (95 of 110 by the key) and Alcañices (402 of 408 words legible in the old decipherment; 298 by the key alone). With them outcome.texts adds up to 23,936 of 24,746. The class stays \"read in part\", because 1410,115 (92.5%) and Pérez (88.6%) are under 95%.",
+  "fraction_read_source": "23,271 of 24,029 cipher words, clear words not counted and each letter counted once. All cipher copies: 24,483 of 25,283, of which six second copies (1413, nos. 173, 187 and 237; 1416, nos. 18, 80 and 84) have 1,212 of 1,254. Mendoza 20,248 of 20,888: 382 of 389 in no. 183 of 1580 (scripts/build.py), 3,917 of 4,050 in eighteen other letters of 1580, 11,575 of 11,918 in thirty-nine of 1581 and 4,374 of 4,531 in eighteen of 1582 (decode.py count in each folder). idiaquez1577 2,269 of 2,372 (1410,115: 650 of 703; Sfondrato and Padilla 906 of 947; Doria 713 of 722); Pérez 62 of 70; Farnese 860 of 898; doria1578_1581 1,044 of 1,055 (decode.py). Two texts that rest on a decipherment of the time are left out of this figure: Don John, 7 August 1577 (95 of 110 by the key) and Alcañices (402 of 408 words legible in the old decipherment; 298 by the key alone). With them outcome.texts adds up to 24,980 of 25,801.",
   "verification": [
    "matched control",
    "contemporary decipherment",
@@ -3721,9 +3805,10 @@
    "idiaquez1577/doria1577/key.tsv",
    "perez1578/key.tsv",
    "farnese1580/key.tsv",
-   "alcanices1580/key.tsv"
+   "alcanices1580/key.tsv",
+   "doria1578_1581/key_additions.tsv"
   ],
-  "key_evidence": "heldout_result.txt: above 400 shuffled keys on 30 lines not used to choose the key. Letters of 1581: clerks’ decipherments of 38 of the 39 letters, opened after the readings, agree with them. Letters of 1582: clerks’ decipherments of all eighteen, opened after the readings, agree with them. Eighteen other letters of 1580: clerks’ decipherments of sixteen, read after the transcriptions had been frozen, agree with them. Genoa table of 1577: The key was made on other letters of 1577 (cipher and period decipherment pairs of AGS Estado 1410) and frozen before this letter was decrypted. On the fresh pair 1410,135 / 1410,110 the Genoa table, with additions made on 1410,77 (idiaquez1577/donjuan/key_frozen.json), gives 80.2% of 106 words and 89.2% of 437 characters, against at most 18.9% and 47.8% for 200 controls. Pérez: the table with his values gives 81.3% of the words of a fresh pair (1410,65-66), against at most 16.5% for 200 controls. Farnese: The frozen Cp.30 table of genova1580 gives the syllables unchanged; the plot is told in the same way in print from other letters. Alcañices: A key from three paragraphs gives 0.595 of the letters of the fourth, shuffled parts 0.165 (contributor). 19 of 175 groups have no value.",
+  "key_evidence": "heldout_result.txt: above 400 shuffled keys on 30 lines not used to choose the key. Letters of 1581: clerks’ decipherments of 38 of the 39 letters, opened after the readings, agree with them. Letters of 1582: clerks’ decipherments of all eighteen, opened after the readings, agree with them. Eighteen other letters of 1580: clerks’ decipherments of sixteen, read after the transcriptions had been frozen, agree with them. Genoa table of 1577: The key was made on other letters of 1577 (cipher and period decipherment pairs of AGS Estado 1410) and frozen before this letter was decrypted. On the fresh pair 1410,135 / 1410,110 the Genoa table, with additions made on 1410,77 (idiaquez1577/donjuan/key_frozen.json), gives 80.2% of 106 words and 89.2% of 437 characters, against at most 18.9% and 47.8% for 200 controls. Pérez: the table with his values gives 81.3% of the words of a fresh pair (1410,65-66), against at most 16.5% for 200 controls. Farnese: The frozen Cp.30 table of genova1580 gives the syllables unchanged; the plot is told in the same way in print from other letters. Alcañices: A key from three paragraphs gives 0.595 of the letters of the fourth, shuffled parts 0.165 (contributor). 19 of 175 groups have no value. Doria 1581 (1415,77): 693 of 722 words agree with the decipherment of the time, opened after the reading (contributor). Philip II 1578 (1411,238): the repository's key gives the text with one word open.",
   "gaps": [
    {
     "item": "Mendoza 1580, no. 183: Code 88 with a cross above (p2_05)",
@@ -3862,6 +3947,11 @@
    {
     "item": "Alcañices 1580: six words of the decipherment of the time",
     "blocker": "illegible"
+   },
+   {
+    "item": "Doria 1578_1581: eleven words (vos in 1411,238; ten in 1415,77) with a doubtful sign or a slip",
+    "blocker": "needs-physical-access",
+    "detail": "The draft 1411,237 and the original 1415,76 would settle most of them."
    }
   ],
   "credits": [
@@ -4043,6 +4133,21 @@
     "source": "https://github.com/dbourdeau/cyphersolver/pull/5695",
     "note": "two letters of Juan Andrea Doria, 1 and 5 August 1581, with their decipherments of the time: a table made from one of them, two tests under their bar, and about fifteen code words not found in the other tables",
     "covers": "code words of the table (Doria 1581)"
+   },
+   {
+    "who": "coforfe",
+    "role": "solution",
+    "date": "2027-01-01",
+    "note": "Carlos Ortega, with Claude: copies, use of the known key, readings and translations of 1411,238 (issue #5930) and 1415,77 (issue #5936); the value 51 año.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5930",
+    "covers": "Philip II to Doria 1578; Doria 1581"
+   },
+   {
+    "who": "contemporary",
+    "role": "prior solution",
+    "date": "1581",
+    "note": "Decipherment of Doria's letter of 6 October 1581, AGS Estado 1415,75; clear draft of the King's letter of 12 January 1578, 1411,237.",
+    "covers": "Philip II to Doria 1578; Doria 1581"
    }
   ],
   "texts": [
@@ -6057,6 +6162,50 @@
     "cipher_words": 262,
     "holes": 6,
     "read_share": 0.9771
+   },
+   {
+    "doc": "1411-238",
+    "label": "Philip II to Juan Andrea Doria, Madrid, 12 January 1578 (EST,LEG,1411,238)",
+    "transcription": "doria1578_1581/transcription_238.txt",
+    "decryption": "doria1578_1581/decryption_238.txt",
+    "reading": "doria1578_1581/reading_238.md",
+    "translation": "doria1578_1581/translation_238.md",
+    "language": "es",
+    "state": "read",
+    "summary": "The King has written to the new Doge; he wants the plotters of Genoa punished and no ambassadors of other princes there, asks Doria to winter at Savona and be ready early, and sends money for Don John in a galley from Catalonia.",
+    "note": "Holes: vos (1.20). The clear draft 1411,237 was not compared.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5930 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2027-01-01",
+     "note": "The repository's key gives the same continuous Spanish; one word is open."
+    },
+    "cipher_words": 333,
+    "holes": 1,
+    "read_share": 0.997
+   },
+   {
+    "doc": "1415-077",
+    "label": "Juan Andrea Doria to Philip II, Genoa, 6 October 1581 (EST,LEG,1415,77)",
+    "transcription": "doria1578_1581/transcription_77.txt",
+    "decryption": "doria1578_1581/decryption_77.txt",
+    "reading": "doria1578_1581/reading_77.md",
+    "translation": "doria1578_1581/translation_77.md",
+    "language": "es",
+    "state": "read",
+    "summary": "A Frenchman offers that Condé and Navarre will make war on the King of France for 20,000 ducats a month. Doria does not close the door, gives the man a cipher, and advises no money before deeds. News from Marseille.",
+    "note": "Holes: ten words where the key gives something else than the word needs. 693 of 722 words agree with the decipherment of the time.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5936 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2027-01-01",
+     "note": "The repository's key gives the same text, and it follows the decipherment of the time."
+    },
+    "cipher_words": 722,
+    "holes": 10,
+    "read_share": 0.9861
    }
   ],
   "parts": [

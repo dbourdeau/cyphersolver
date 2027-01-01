@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "carta134",
-   "read": "not read",
+   "read": "read in part",
    "shelfmark": "Torre do Tombo, Manuscritos da Livraria 638, PT/TT/MSLIV/0638, images m0275-m0276 (Carta 134)",
    "date": "22 December 1713",
    "year": 1713,
@@ -127,7 +127,7 @@
  ],
  "outcome": {
   "validation": {"date": "2026-12-31", "verdict": "not applicable", "notes": "passage of 15 words (70 signs): too short for the language-model test"},
-  "class": "not read",
+  "class": "read in part",
   "key": "recovered",
   "method": "key recovered based on plaintext from external sources",
   "method_basis": "The appendix of the same volume gives cipher and decipherment of other letters in the same key; the key rebuilt from them reads this passage.",
@@ -175,7 +175,8 @@
     "reading": "reading.md",
     "translation": "translation.md",
     "language": "pt",
-    "state": "decoded, not read",
+    "state": "read in part",
+    "reading_review": {"grade": "B", "by": "maintainers (Claude)", "date": "2027-01-01", "note": "11 of 15 words. The passage builds two connected sentences that fit the writer's other letters; ceder, do, seu and tallento need a second value or a correction and are marked as holes."},
     "read_share": 0.733,
     "cipher_words": 15,
     "holes": 4,

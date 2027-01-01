@@ -1,6 +1,6 @@
 # doria1572: Juan Andrea Doria to Philip II, Genoa, 3 January 1572
 
-Status: **read in part** (110 of 116 cipher words, 94.8%, strict count)
+Status: **read** (111 of 116 cipher words, 95.7%, strict count)
 Key state: recovered; one word sign open
 
 Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
@@ -21,7 +21,7 @@ EST,LEG,1401,106, [PARES 3551445](https://pares.cultura.gob.es/ParesBusquedas20/
 
 ## Count
 
-110 of 116 cipher words are sure (94.8%). Holes: *los* and *demostrándole* (a doubtful sign), *platicar* (q, from the sense), *Señoría* (the key gives sezoria), *servimos* (the key gives sertrimos), and 75. `python decode.py count` prints the count and writes words.tsv.
+111 of 116 cipher words are sure (95.7%; 110 until 1 January 2027). Holes: *demostrándole* (a doubtful sign), *platicar* (q, from the sense), *Señoría* (the key gives sezoria), *servimos* (the key gives sertrimos), and 75. `python decode.py count` prints the count and writes words.tsv.
 
 ## Checked in the review (30 December 2026)
 
@@ -36,7 +36,7 @@ Juan Andrea Doria (Giovanni Andrea Doria), admiral in the service of Spain. The 
 
 ## Transcription doubts
 
-- 1.03 `11'?` (*los*) - read: 11 with a stroke above; checked: image (contributor), decode
+- 1.03 `11'` (*los*) - read: 11 with a stroke above; checked: image, decode; settled by the contributor, who looked again and measured the ink (issue #5947): the stroke above is as dark as the other marks (130 against 117 to 122), what is below is pale (169 and 201). The reader knew the text; the review could not open the image
 - 1.07 `11*?` (*demostrándole*) - read: 11 with a dot above; checked: image (contributor), decode
 - 1.04 `E'` (*Señoría*) - read: E, zo; checked: image (contributor), decode; ño is needed
 - 1.11 `S.` (*servimos*) - read: S, tri; checked: image (contributor), decode; vi is needed
@@ -44,7 +44,7 @@ Juan Andrea Doria (Giovanni Andrea Doria), admiral in the service of Spain. The 
 ## Remaining gaps
 
 - the word sign 75, perhaps rey de Francia - blocker: no-key-material; it stands once; the decipherment of 1571 does not have it
-- 5 words with a slip or a doubtful sign: los, Señoría, demostrándole, platicar, servimos - blocker: needs-physical-access; a sharper image, or the decipherment of 1572 that the back mentions, would settle them
+- 4 words with a slip or a doubtful sign: Señoría, demostrándole, platicar, servimos - blocker: needs-physical-access; a sharper image, or the decipherment of 1572 that the back mentions, would settle them
 
 ## Escalation
 

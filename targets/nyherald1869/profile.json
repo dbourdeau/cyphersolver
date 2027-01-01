@@ -1,0 +1,171 @@
+{
+ "schema_version": 1,
+ "target": "nyherald1869",
+ "title": "New York Herald, 24 February 1869: \"Read this\", a ball at Central Park Garden, every word written backwards",
+ "documents": [
+  {
+   "id": "1869-02-24",
+   "read": "read",
+   "shelfmark": "The New York Herald, 24 February 1869, p. 11 (Library of Congress, Chronicling America, LCCN sn83030313)",
+   "year": 1869,
+   "date": "24 February 1869",
+   "country": "United States",
+   "route": "advertisement, to the readers of the paper",
+   "language": "English",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment with the text."
+   },
+   "length": {
+    "tokens": 48,
+    "distinct": 25,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription_1869-02-24.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://tile.loc.gov/image-services/iiif/service:ndnp:dlc:batch_dlc_fairymoss_ver01:data:sn83030313:00271743658:1869022401:0639/2700,5650,1150,420/full/0/default.jpg",
+    "image_quality": "good",
+    "notes": "Copied from the scan by the contributor (issue #5855), twice; the two copies agree in all 56 letters. The review compared it with the scan: no difference."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "transposition"
+  ],
+  "summary": "Every word is written backwards; the words stand in their order.",
+  "symbol_kind": "letters",
+  "distinct_symbols": 26,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "not applicable",
+  "word_division": "kept"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "The contributor knows of no solution in print, and a web search found none (31 December 2026).",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Jacob Houtrouw set the task and sent the result; AI agents searched, copied, solved and wrote it up. No person has compared the reading with the scan.",
+  "tools": [
+   "search of machine text of newspapers (contributor)",
+   "test of 104 simple alphabets (contributor)",
+   "decode.py (this folder)",
+   "docs/_replay.py"
+  ],
+  "models": [
+   "Claude Opus 5.6 (contributor, as stated in issue #5855)",
+   "AI agent (review for the maintainers)"
+  ],
+  "first_date": "2026-12-31",
+  "last_date": "2027-01-01"
+ },
+ "solution": [
+  {
+   "date": "2026-12-31",
+   "kind": "literature search",
+   "what": "Found by a search of the machine text of the Library of Congress's newspapers (2,657 files) for lines whose words are dictionary words only when read backwards (contributor, issue #5855).",
+   "result": "worked",
+   "technique": [
+    "exhaustive search"
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "transcription",
+   "what": "Copied twice from the scan by AI agents of the contributor. The review compared it: no difference.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "hypothesis",
+   "what": "Of 104 simple ways of writing this one gives 12 dictionary words out of 12, the next best 5 (contributor; the review turned the words round by script).",
+   "result": "worked",
+   "technique": [
+    "exhaustive search"
+   ]
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "verification",
+   "what": "The review applied the key by script to every sign; decode.py --check and docs/_replay.py: 12 of 12 cipher words as the key gives them, every other word marked.",
+   "result": "worked"
+  },
+  {"date": "2027-01-01", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 48 tokens, 25 types, en-modern order 4: reading -2.29 per letter; Verdict: too short.", "result": "partial"}
+ ],
+ "outcome": {"validation": {"date": "2027-01-01", "model": "en-modern", "file": "validation.tsv", "tokens": 48, "types": 25, "tokens_per_type": 1.92, "score": -2.29, "nulls": {}, "verdict": "too short", "notes": "claimed per-occurrence score -2.29; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached n/a"}, 
+  "class": "read",
+  "first_break": true,
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "The rule was found from the letters alone (contributor).",
+  "key_evidence": "All 12 words are English. The same page advertises a masked ball at Central Park Garden for that evening (contributor).",
+  "key_file": [
+   "key.tsv"
+  ],
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 1.0,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "12 of 12 cipher words (decode.py --check).",
+  "verification": ["key confirms"],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "houtrouw",
+    "role": "new cipher with solution",
+    "date": "2026-12-31",
+    "note": "Jacob Houtrouw (writing as Jake Tschakka), with Claude Opus 5.6: search, transcription, key, reading and translation (issue #5855).",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5855"
+   }
+  ],
+  "gaps": [],
+  "texts": [
+   {
+    "doc": "1869-02-24",
+    "label": "New York Herald, 24 February 1869, p. 11",
+    "transcription": "transcription_1869-02-24.txt",
+    "decryption": "decryption_1869-02-24.txt",
+    "reading": "reading_1869-02-24.md",
+    "language": "en",
+    "state": "read",
+    "read_share": 1.0,
+    "cipher_words": 12,
+    "holes": 0,
+    "summary": "\"Plenty of fun to-night at Central Park Garden\": an advertisement for a masked ball, signed \"One who knows\".",
+    "note": "12 of 12 cipher words as the key gives them.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5855 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2027-01-01",
+     "note": "One complete sentence, every letter as printed."
+    }
+   }
+  ]
+ }
+}

@@ -1,0 +1,192 @@
+code	value	category	grade	count	notes
+5	<SHIFT=1>	shift_indicator	A	1	sets Caesar shift k=1 mod 24 on ALPH=abcdefghiklmnopqrstuwxyz
+10	<SHIFT=2>	shift_indicator	A	0	sets Caesar shift k=2 mod 24 on ALPH=abcdefghiklmnopqrstuwxyz
+15	<SHIFT=3>	shift_indicator	A	1	sets Caesar shift k=3 mod 24 on ALPH=abcdefghiklmnopqrstuwxyz
+20	<SHIFT=4>	shift_indicator	A	0	sets Caesar shift k=4 mod 24 on ALPH=abcdefghiklmnopqrstuwxyz
+25	<SHIFT=5>	shift_indicator	A	1	sets Caesar shift k=5 mod 24 on ALPH=abcdefghiklmnopqrstuwxyz
+30	<SHIFT=6>	shift_indicator	A	1	sets Caesar shift k=6 mod 24 on ALPH=abcdefghiklmnopqrstuwxyz
+35	<SHIFT=7>	shift_indicator	A	0	sets Caesar shift k=7 mod 24 on ALPH=abcdefghiklmnopqrstuwxyz
+40	<SHIFT=8>	shift_indicator	A	0	sets Caesar shift k=8 mod 24 on ALPH=abcdefghiklmnopqrstuwxyz
+45	<SHIFT=9>	shift_indicator	A	2	sets Caesar shift k=9 mod 24 on ALPH=abcdefghiklmnopqrstuwxyz
+50	<SHIFT=10>	shift_indicator	A	2	sets Caesar shift k=10 mod 24 on ALPH=abcdefghiklmnopqrstuwxyz
+55	<SHIFT=11>	shift_indicator	A	2	sets Caesar shift k=11 mod 24 on ALPH=abcdefghiklmnopqrstuwxyz
+60	<SHIFT=12>	shift_indicator	A	1	sets Caesar shift k=12 mod 24 on ALPH=abcdefghiklmnopqrstuwxyz
+65	<SHIFT=13>	shift_indicator	A	1	sets Caesar shift k=13 mod 24 on ALPH=abcdefghiklmnopqrstuwxyz
+70	<SHIFT=14>	shift_indicator	A	1	sets Caesar shift k=14 mod 24 on ALPH=abcdefghiklmnopqrstuwxyz
+75	<SHIFT=15>	shift_indicator	A	1	sets Caesar shift k=15 mod 24 on ALPH=abcdefghiklmnopqrstuwxyz
+80	<SHIFT=16>	shift_indicator	A	1	sets Caesar shift k=16 mod 24 on ALPH=abcdefghiklmnopqrstuwxyz
+85	<SHIFT=17>	shift_indicator	A	1	sets Caesar shift k=17 mod 24 on ALPH=abcdefghiklmnopqrstuwxyz
+90	<SHIFT=18>	shift_indicator	A	1	sets Caesar shift k=18 mod 24 on ALPH=abcdefghiklmnopqrstuwxyz
+95	<SHIFT=19>	shift_indicator	A	1	sets Caesar shift k=19 mod 24 on ALPH=abcdefghiklmnopqrstuwxyz
+100	<SHIFT=20>	shift_indicator	A	1	sets Caesar shift k=20 mod 24 on ALPH=abcdefghiklmnopqrstuwxyz
+105	<SHIFT=21>	shift_indicator	A	1	sets Caesar shift k=21 mod 24 on ALPH=abcdefghiklmnopqrstuwxyz
+110	<SHIFT=22>	shift_indicator	A	1	sets Caesar shift k=22 mod 24 on ALPH=abcdefghiklmnopqrstuwxyz
+115	<SHIFT=23>	shift_indicator	A	1	sets Caesar shift k=23 mod 24 on ALPH=abcdefghiklmnopqrstuwxyz
+120	<SHIFT=24>	shift_indicator	A	1	sets Caesar shift k=24 mod 24 on ALPH=abcdefghiklmnopqrstuwxyz
+1	BASE=12	letter_base	A	4	ALPH[(BASE+k) mod 24]; base=n
+2	BASE=23	letter_base	A	5	ALPH[(BASE+k) mod 24]; base=z
+3	BASE=12	letter_base	A	2	ALPH[(BASE+k) mod 24]; base=n
+4	BASE=23	letter_base	A	3	ALPH[(BASE+k) mod 24]; base=z
+6	BASE=23	letter_base	A	5	ALPH[(BASE+k) mod 24]; base=z
+7	BASE=13	letter_base	A	7	ALPH[(BASE+k) mod 24]; base=o
+8	BASE=0	letter_base	A	3	ALPH[(BASE+k) mod 24]; base=a
+9	BASE=13	letter_base	A	3	ALPH[(BASE+k) mod 24]; base=o
+11	BASE=13	letter_base	A	1	ALPH[(BASE+k) mod 24]; base=o
+12	BASE=0	letter_base	A	2	ALPH[(BASE+k) mod 24]; base=a
+13	BASE=14	letter_base	A	6	ALPH[(BASE+k) mod 24]; base=p
+14	BASE=0	letter_base	A	5	ALPH[(BASE+k) mod 24]; base=a
+16	BASE=1	letter_base	A	6	ALPH[(BASE+k) mod 24]; base=b
+17	BASE=14	letter_base	A	1	ALPH[(BASE+k) mod 24]; base=p
+18	BASE=1	letter_base	A	1	ALPH[(BASE+k) mod 24]; base=b
+19	BASE=14	letter_base	A	3	ALPH[(BASE+k) mod 24]; base=p
+21	BASE=15	letter_base	A	3	ALPH[(BASE+k) mod 24]; base=q
+22	BASE=1	letter_base	A	2	ALPH[(BASE+k) mod 24]; base=b
+23	BASE=15	letter_base	A	3	ALPH[(BASE+k) mod 24]; base=q
+24	BASE=2	letter_base	A	5	ALPH[(BASE+k) mod 24]; base=c
+26	BASE=2	letter_base	A	1	ALPH[(BASE+k) mod 24]; base=c
+27	BASE=15	letter_base	A	3	ALPH[(BASE+k) mod 24]; base=q
+28	BASE=2	letter_base	A	3	ALPH[(BASE+k) mod 24]; base=c
+29	BASE=15	letter_base	A	1	ALPH[(BASE+k) mod 24]; base=q
+31	BASE=16	letter_base	A	4	ALPH[(BASE+k) mod 24]; base=r
+32	BASE=3	letter_base	A	5	ALPH[(BASE+k) mod 24]; base=d
+33	BASE=16	letter_base	A	2	ALPH[(BASE+k) mod 24]; base=r
+34	BASE=3	letter_base	A	1	ALPH[(BASE+k) mod 24]; base=d
+36	BASE=3	letter_base	A	1	ALPH[(BASE+k) mod 24]; base=d
+37	BASE=17	letter_base	A	8	ALPH[(BASE+k) mod 24]; base=s
+38	BASE=4	letter_base	A	1	ALPH[(BASE+k) mod 24]; base=e
+39	BASE=17	letter_base	A	2	ALPH[(BASE+k) mod 24]; base=s
+41	BASE=17	letter_base	A	2	ALPH[(BASE+k) mod 24]; base=s
+42	BASE=4	letter_base	A	0	ALPH[(BASE+k) mod 24]; base=e
+43	BASE=18	letter_base	A	7	ALPH[(BASE+k) mod 24]; base=t
+44	BASE=4	letter_base	A	3	ALPH[(BASE+k) mod 24]; base=e
+46	BASE=5	letter_base	A	5	ALPH[(BASE+k) mod 24]; base=f
+47	BASE=18	letter_base	A	7	ALPH[(BASE+k) mod 24]; base=t
+48	BASE=5	letter_base	A	1	ALPH[(BASE+k) mod 24]; base=f
+49	BASE=18	letter_base	A	2	ALPH[(BASE+k) mod 24]; base=t
+51	BASE=19	letter_base	A	5	ALPH[(BASE+k) mod 24]; base=u
+52	BASE=5	letter_base	A	3	ALPH[(BASE+k) mod 24]; base=f
+53	BASE=19	letter_base	A	3	ALPH[(BASE+k) mod 24]; base=u
+54	BASE=6	letter_base	A	6	ALPH[(BASE+k) mod 24]; base=g
+56	BASE=6	letter_base	A	0	ALPH[(BASE+k) mod 24]; base=g
+57	BASE=19	letter_base	A	5	ALPH[(BASE+k) mod 24]; base=u
+58	BASE=6	letter_base	A	2	ALPH[(BASE+k) mod 24]; base=g
+59	BASE=20	letter_base	A	4	ALPH[(BASE+k) mod 24]; base=w
+61	BASE=20	letter_base	A	6	ALPH[(BASE+k) mod 24]; base=w
+62	BASE=7	letter_base	A	6	ALPH[(BASE+k) mod 24]; base=h
+63	BASE=20	letter_base	A	2	ALPH[(BASE+k) mod 24]; base=w
+64	BASE=7	letter_base	A	4	ALPH[(BASE+k) mod 24]; base=h
+66	BASE=7	letter_base	A	4	ALPH[(BASE+k) mod 24]; base=h
+67	BASE=21	letter_base	A	3	ALPH[(BASE+k) mod 24]; base=x
+68	BASE=8	letter_base	A	4	ALPH[(BASE+k) mod 24]; base=i
+69	BASE=21	letter_base	A	0	ALPH[(BASE+k) mod 24]; base=x
+71	BASE=21	letter_base	A	1	ALPH[(BASE+k) mod 24]; base=x
+72	BASE=8	letter_base	A	3	ALPH[(BASE+k) mod 24]; base=i
+73	BASE=22	letter_base	A	4	ALPH[(BASE+k) mod 24]; base=y
+74	BASE=8	letter_base	A	4	ALPH[(BASE+k) mod 24]; base=i
+76	BASE=9	letter_base	A	2	ALPH[(BASE+k) mod 24]; base=k
+77	BASE=22	letter_base	A	7	ALPH[(BASE+k) mod 24]; base=y
+78	BASE=9	letter_base	A	3	ALPH[(BASE+k) mod 24]; base=k
+79	BASE=22	letter_base	A	3	ALPH[(BASE+k) mod 24]; base=y
+81	BASE=23	letter_base	A	3	ALPH[(BASE+k) mod 24]; base=z
+82	BASE=9	letter_base	A	5	ALPH[(BASE+k) mod 24]; base=k
+83	BASE=0	letter_base	A	1	ALPH[(BASE+k) mod 24]; base=a
+84	BASE=10	letter_base	A	5	ALPH[(BASE+k) mod 24]; base=l
+86	BASE=10	letter_base	A	2	ALPH[(BASE+k) mod 24]; base=l
+87	BASE=1	letter_base	A	2	ALPH[(BASE+k) mod 24]; base=b
+88	BASE=10	letter_base	A	5	ALPH[(BASE+k) mod 24]; base=l
+89	BASE=2	letter_base	A	1	ALPH[(BASE+k) mod 24]; base=c
+91	BASE=3	letter_base	A	3	ALPH[(BASE+k) mod 24]; base=d
+92	BASE=11	letter_base	A	5	ALPH[(BASE+k) mod 24]; base=m
+93	BASE=4	letter_base	A	1	ALPH[(BASE+k) mod 24]; base=e
+94	BASE=11	letter_base	A	1	ALPH[(BASE+k) mod 24]; base=m
+96	BASE=11	letter_base	A	1	ALPH[(BASE+k) mod 24]; base=m
+97	BASE=5	letter_base	A	3	ALPH[(BASE+k) mod 24]; base=f
+98	BASE=12	letter_base	A	3	ALPH[(BASE+k) mod 24]; base=n
+99	BASE=6	letter_base	A	3	ALPH[(BASE+k) mod 24]; base=g
+101	BASE=7	letter_base	A	1	ALPH[(BASE+k) mod 24]; base=h
+102	BASE=8	letter_base	A	1	ALPH[(BASE+k) mod 24]; base=i
+104	BASE=10	letter_base	A	2	ALPH[(BASE+k) mod 24]; base=l
+108	BASE=13	letter_base	A	4	ALPH[(BASE+k) mod 24]; base=o
+109	BASE=10	letter_base	A	1	ALPH[(BASE+k) mod 24]; base=l
+111	BASE=16	letter_base	A	2	ALPH[(BASE+k) mod 24]; base=r
+112	BASE=17	letter_base	A	2	ALPH[(BASE+k) mod 24]; base=s
+113	BASE=17	letter_base	A	4	ALPH[(BASE+k) mod 24]; base=s
+114	BASE=18	letter_base	A	3	ALPH[(BASE+k) mod 24]; base=t
+116	BASE=19	letter_base	A	2	ALPH[(BASE+k) mod 24]; base=u
+117	BASE=20	letter_base	A	3	ALPH[(BASE+k) mod 24]; base=w
+118	BASE=21	letter_base	A	1	ALPH[(BASE+k) mod 24]; base=x; verified on scan 396R (L27, men)
+119	BASE=22	letter_base	A	1	ALPH[(BASE+k) mod 24]; base=y
+5b	aen	overbar_word	A	1	overbar word list
+15b	alle	overbar_word	A	1	overbar word list; alphabetical anomaly (15b alle before 18b aldaer, verified vz6_15_18.png)
+18b	aldaer	overbar_word	A	1	overbar word list
+21b	alliantie	overbar_word	A	1	overbar word list
+27b	alomme	overbar_word	A	1	overbar word list
+39b	anderen	overbar_word	A	1	overbar word list
+68b	bij	overbar_word	A	2	overbar word list
+97b	daer	overbar_word	A	1	overbar word list
+98b	daer	overbar_word	A	1	overbar word list
+104b	dat	overbar_word	A	2	overbar word list
+105b	dat	overbar_word	A	2	overbar word list
+106b	dat	overbar_word	A	2	overbar word list
+107b	de	overbar_word	A	1	overbar word list
+108b	de	overbar_word	A	1	overbar word list
+111b	den	overbar_word	A	1	overbar word list
+118b	dese	overbar_word	A	1	overbar word list
+138b	doen	overbar_word	A	1	overbar word list
+149b	een	overbar_word	A	2	overbar word list
+150b	eenige	overbar_word	A	1	overbar word list
+158b	ende	overbar_word	A	1	overbar word list
+162b	en	overbar_word	A	2	overbar word list
+163b	en	overbar_word	A	1	overbar word list
+164b	en	overbar_word	A	2	overbar word list
+165b	en	overbar_word	A	1	overbar word list
+166b	en	overbar_word	A	1	overbar word list
+177b	gaen	overbar_word	A	1	overbar word list
+210b	hebben	overbar_word	A	1	overbar word list
+220b	hem	overbar_word	A	2	overbar word list
+224b	het	overbar_word	A	1	overbar word list
+228b	hier	overbar_word	A	1	overbar word list; verified on scan 396R (L33, hem hierin)
+233b	Portugael	overbar_word	N	1	overbar word list; flat overbar drawn on L5 for Portugael (same code as 233t on L8)
+237b	haerHoMo	overbar_word	A	1	overbar word list; formula haer Ho: Mo: (clear copy: haer Ho: Mo:)
+238b	aenhaerHoMo	overbar_word	A	1	overbar word list; formula aen haer Ho: Mo: (clear copy: aen haer Hoogh Mog:)
+242b	hij	overbar_word	A	3	overbar word list
+246b	in	overbar_word	A	2	overbar word list; used for in (dagger, L6) and hierin (L33 after 228b hier)
+247b	in	overbar_word	A	1	overbar word list
+285b	met	overbar_word	A	1	overbar word list
+295b	mogen	overbar_word	A	2	overbar word list
+312b	oft	overbar_word	A	1	overbar word list
+318b	om	overbar_word	A	1	overbar word list
+319b	omniets	overbar_word	A	1	overbar word list; clear copy reads om niets
+322b	onder	overbar_word	A	1	overbar word list
+327b	oorlogh	overbar_word	A	1	overbar word list
+349b	Resident	overbar_word	A	1	overbar word list
+354b	sake	overbar_word	A	1	overbar word list
+355b	sal	overbar_word	A	1	overbar word list
+356b	sal	overbar_word	A	2	overbar word list
+357b	schepen	overbar_word	A	1	overbar word list
+360b	sijn	overbar_word	A	2	overbar word list; clear copy inv. 4610 scan 219R reads wesen (synonym sijn)
+361b	sijn	overbar_word	A	1	overbar word list; clear copy inv. 4610 scan 219R reads wesen (synonym sijn)
+367b	soo	overbar_word	A	1	overbar word list
+372b	soude	overbar_word	A	5	overbar word list
+373b	souden	overbar_word	A	1	overbar word list
+378b	te	overbar_word	A	1	overbar word list
+379b	te	overbar_word	A	2	overbar word list
+380b	te	overbar_word	A	1	overbar word list
+383b	tegen	overbar_word	A	2	overbar word list
+392b	Tractaten	overbar_word	A	1	overbar word list
+395b	tusschen	overbar_word	A	1	overbar word list
+397b	van	overbar_word	A	2	overbar word list
+398b	van	overbar_word	A	2	overbar word list
+1t	vanden	tilde_word	A	1	double-mark/tilde; common words sub-list (1t-39t)
+7t	veel	tilde_word	A	1	double-mark/tilde; common words sub-list (1t-39t)
+16t	voorde	tilde_word	A	2	double-mark/tilde; common words sub-list (1t-39t)
+27t	uijt	tilde_word	A	1	double-mark/tilde; common words sub-list (1t-39t)
+33t	wat	tilde_word	A	2	double-mark/tilde; common words sub-list (1t-39t)
+39t	wert	tilde_word	A	1	double-mark/tilde; common words sub-list (1t-39t)
+135t	Vranckrijck	tilde_word	N	1	double-mark/tilde; proper names/places sub-list (135t-234t)
+136t	Vranckrijck	tilde_word	N	1	double-mark/tilde; proper names/places sub-list (135t-234t)
+172t	Engelandt	tilde_word	N	1	double-mark/tilde; proper names/places sub-list (135t-234t)
+205t	Spaignen	tilde_word	N	1	double-mark/tilde; proper names/places sub-list (135t-234t)
+233t	Portugael	tilde_word	N	1	double-mark/tilde; proper names/places sub-list (135t-234t); same number as 233b on L5
+234t	denConinghvanPortugael	tilde_word	N	1	double-mark/tilde; proper names/places sub-list (135t-234t)
+201		scribe_typo	U	1	verbatim on L31; verified visually at 5x zoom as clerk slip 201 for 101 (t in engagementen)

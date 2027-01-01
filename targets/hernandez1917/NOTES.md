@@ -1,8 +1,8 @@
-# hernandez1917: five messages for General Eduardo Hernández, Chihuahua, February 1917
+# hernandez1917: twelve messages for General Eduardo Hernández, Chihuahua, February 1917 to March 1918
 
-Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.5/76. Not catalogue entries. The scans are linked, not copied.
+Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.5/76 and 77. Not catalogue entries. The scans are linked, not copied.
 
-**Read.** 369 of 378 cipher words are sure (97.6 %), in five telegrams with one key. Each telegram passes the bar by itself.
+**Read.** 673 of 691 cipher words are sure (97.4 %), in twelve telegrams with one key; t7 and t12 have another fourth row (see the section on the additions). Each telegram passes the bar by itself.
 
 | | Telegram | Groups | Cipher words | Sure | Restored or not read | Texts |
 |---|---|---|---|---|---|---|
@@ -11,6 +11,13 @@ Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Op
 | t3 | 19 February 1917, "El Gral. J. de la G." (the General commanding the garrison, no name), Chihuahua, to Gen. Eduardo Hernández, La Joya, Chihuahua, very urgent; it passes on a message of Gen. Francisco Murguía, XI/481.5/76, part 2, PDF p. 178 | 368 | 70 | 69 | 1 | [reading](texts/t3_reading.md), [English](texts/t3_translation.md), [scan](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_5_76_2.pdf#page=178) |
 | t4 | 20 February 1917, "El Mayor, S. P." (no name), Chihuahua, to Gen. Eduardo Hernández, La Joya, Chihuahua; it passes on a message of the General commanding military operations (Murguía), XI/481.5/76, part 2, PDF p. 183 | 368 | 74 | 73 | 1 | [reading](texts/t4_reading.md), [English](texts/t4_translation.md), [scan](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_5_76_2.pdf#page=183) |
 | t5 | 23 February 1917, "El Mayor, S. P." (no name), Chihuahua, to Gen. Eduardo Hernández, in his camp at Guadalupe; it passes on a message of the General commanding military operations (Murguía), XI/481.5/76, part 2, PDF p. 233 | 247 | 52 | 51 | 1 | [reading](texts/t5_reading.md), [English](texts/t5_translation.md), [scan](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_5_76_2.pdf#page=233) |
+| t6 | 17 June 1917, Chihuahua (no name given), to Gen. Eduardo Hernández, Ciudad Juárez, XI/481.5/76, part 4, PDF p. 74 | 91 | 13 | 12 | 1 | [reading](texts/t6_reading.md), [English](texts/t6_translation.md), [scan](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_5_76_4.pdf#page=74) |
+| t7 | 5 February 1917, La Cruz, by order of Gen. F. Murguía, to Gen. Eduardo Hernández, XI/481.5/76, part 6, PDF p. 53 | 330 | 70 | 67 | 3 | [reading](texts/t7_reading.md), [English](texts/t7_translation.md), [scan](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_5_76_6.pdf#page=53) |
+| t8 | 9 March 1918, no. 813, Gen. F. Murguía, Chihuahua, to Gen. Eduardo Hernández, XI/481.5/77, part 1, PDF p. 68 | 124 | 25 | 22 | 3 | [reading](texts/t8_reading.md), [English](texts/t8_translation.md), [scan](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_5_77_1.pdf#page=68) |
+| t9 | 9 March 1918, no. 814, Gen. F. Murguía, Chihuahua, to Gen. Eduardo Hernández, XI/481.5/77, part 1, PDF p. 69 | 135 | 24 | 23 | 1 | [reading](texts/t9_reading.md), [English](texts/t9_translation.md), [scan](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_5_77_1.pdf#page=69) |
+| t10 | 9 March 1918, no. 804, Gen. F. Murguía, Chihuahua, to Gen. Eduardo Hernández, XI/481.5/77, part 1, PDF p. 70 | 303 | 61 | 60 | 1 | [reading](texts/t10_reading.md), [English](texts/t10_translation.md), [scan](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_5_77_1.pdf#page=70) |
+| t11 | 11 March 1918, no. 844, Gen. F. Murguía, Chihuahua, to Gen. Eduardo Hernández, XI/481.5/77, part 1, PDF p. 71 | 355 | 71 | 71 | 0 | [reading](texts/t11_reading.md), [English](texts/t11_translation.md), [scan](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_5_77_1.pdf#page=71) |
+| t12 | 11 March 1918, no. 861, Gen. F. Murguía, Chihuahua, to Gen. Eduardo Hernández, XI/481.5/77, part 1, PDF p. 72 | 268 | 49 | 49 | 0 | [reading](texts/t12_reading.md), [English](texts/t12_translation.md), [scan](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_5_77_1.pdf#page=72) |
 
 A word is *sure* when every group in it gives the word with the letter in key.tsv. Words are counted as sent, with the spelling of the sender (*dirije*, *heliodoro*).
 
@@ -66,14 +73,40 @@ Bernardo Montalvo searched for the starting letters of the four rows on each mes
 - t5: 38 (sixth run, group 19) and 25 (seventh run, group 16) - read: as given, crossed by a pencil stroke, could be 39 and 35; checked: image, blind second reading, decode; they give the l of *lugares* and the r of *Durango*
 - t5: 41 (ninth run, group 7) - read: 41; checked: image, blind second reading, decode; it gives *genorales* for *generales*, counted as restored
 
+## Added on 1 January 2027 (issue #5911)
+
+Seven telegrams read with the key of this folder by tox5tox5. t7 (5 February 1917) and t12 (11 March 1918) use the same first three rows with a fourth row that starts at B: [key_TAVB.tsv](key_TAVB.tsv), first found by Bernardo Montalvo for t7. It is a second form of this key, not another key. The five of March 1918 are orders of General Murguía about deserters, a drunken telegraphist and the local Defensas.
+
+**t6.** XI/481.5/76, part 4, PDF p. 74. Two hundred Villistas attacked the post at Ortiz station and were driven off. First read by Bernardo Montalvo (Zenodo 10.5281/zenodo.25734115, N0978). Open: aquéllos.
+
+**t7.** XI/481.5/76, part 6, PDF p. 53. He is to return at once to Chihuahua, in case Villa goes round Murguía’s advance and makes for the city. First read by Bernardo Montalvo (Zenodo 10.5281/zenodo.25734115, N1035). Four numbers of the contributor are changed after the scan: 24 for 34 in ataque, 29 for 20 in cincuenta and in posiciones, as Bernardo Montalvo has them; in satevo the number is struck over (20 or 26) and the word is a hole. Open: prevención, se, Satevó.
+
+**t8.** XI/481.5/77, part 1, PDF p. 68. Wait for General Martínez, who leaves tonight, and prevent desertions. Open: ésa, General, Eugenio.
+
+**t9.** XI/481.5/77, part 1, PDF p. 69. His telegraphist is in no state to send or receive a message: replace him and keep him under arrest. Open: esté.
+
+**t10.** XI/481.5/77, part 1, PDF p. 70. The local Defensas are to march overland to Rosario; those who refuse are to be disarmed and struck off. Open: Rosario.
+
+**t11.** XI/481.5/77, part 1, PDF p. 71. He is to meet the members of every Defensa of the region: they serve without conditions or are disarmed. No open word.
+
+**t12.** XI/481.5/77, part 1, PDF p. 72. He is to form the willing members of the Defensas into rural corps under the direct orders of the command. No open word.
+
+The numbers, the readings and the English are tox5tox5’s, made with an AI model. Here the key was applied again by program, every word was counted again (`verification/words_5911.tsv`) and accents, capitals and punctuation were added to the Spanish. A word is *sure* when every number gives its letter with the key, or when a clear text of the time of the same message gives the word. No person has checked these texts.
+
 ## Limits
 - The groups were read from the scans by an AI model. Another agent then read the sheets from the scans alone and differed in one group of 1904 (t1, sixth run, group 13), where it was followed. Both are models of the same family, so they can share an error. The author made a partial visual review of the five messages against the scans, covering about half of the material; it was not a group-by-group collation. No other person has checked the transcriptions or the readings.
 - The numbers and letters of Murguía's telegrams (pp. 176-177, 179, 224-225) were read once, by one agent, with the letters over the numbers in view.
 - t2 to t5 are office copies without a name or signature.
 - The persons and places are as the texts give them, and were not looked up. What t2 says about the hiding place of Villa is the report of an informer.
+- t6 to t12 (added 1 January 2027): the numbers were copied by the contributor with an AI model and no person has checked them. Of t7 four numbers were compared with the scan and three of the contributor’s changed (see its reading); the others were not compared.
 
 ## Remaining gaps
 - Gral., del, Chihuahua (t1); municionados, sábese, vayan (t2); sirva (t3); cincuenta (t4); generales (t5) - blocker: no-key-material; one or two letters each; the figures on the sheets do not give the word. The sheets of Murguía have *cincuenta* and *grales*
+- aquéllos (t6) - blocker: no-key-material; the numbers as copied do not give the word
+- prevención, se, Satevó (t7) - blocker: no-key-material; the numbers as copied do not give the word
+- ésa, General, Eugenio (t8) - blocker: no-key-material; the numbers as copied do not give the word
+- esté (t9) - blocker: no-key-material; the numbers as copied do not give the word
+- Rosario (t10) - blocker: no-key-material; the numbers as copied do not give the word
 
 ## Escalation
 - [x] siblings - one more message in this key, from General Hernández to Murguía, 12 April 1917 (76 part 3, PDF pp. 142-143), has 59 of 64 words sure and stays out so that the folder is "read"; it can follow if the maintainers want it
@@ -88,3 +121,5 @@ Searched on 24 Dec 2026 in this repository: the shelfmarks in targets/ and resea
 
 ## Credit
 Bernardo Montalvo (0xmontalvo), issue #3298: found the telegrams, transcription, key and readings, made with Claude (Anthropic). Zenodo, https://doi.org/10.5281/zenodo.25595075, CC BY 4.0.
+
+t6, t7, t8, t9, t10, t11, t12: tox5tox5, [issue #5911](https://github.com/dbourdeau/cyphersolver/issues/5911), with Claude (Anthropic), CC BY 4.0: transcription, readings and translations. Bernardo Montalvo read t6 and t7 first (Zenodo, https://doi.org/10.5281/zenodo.25734115, N0978 and N1035); the key and the row B are his. The telegrams were on the sweep list of Daniel Bourdeau.

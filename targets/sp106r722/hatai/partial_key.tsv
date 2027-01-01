@@ -1,0 +1,78 @@
+# Partial key table for sp106r722 (TNA SP 106/10, DECODE R722 + companion letter phi)
+# Grades:
+#   C = confirmed by clear-text junction AND contemporary worksheet (R701 p.3 / R667 pp.1,3)
+#   H = written on contemporary codebreaker worksheet (R701 p.3 / R667 pp.1,3), statistically consistent
+#   P = proposed by constrained Parallel Tempering (solver_v7, 12 chains) and/or Italian lexicon CSP (unconfirmed)
+#   X = codebreaker trial value refuted by corpus evidence / contradictions
+code	value	grade	grid_cnt	source_and_evidence
+209	va	C	1	R701 p.3, R667 p.1; block 209-213 confirmed by phi l.15 (211 210 244 <il> = vivera il)
+210	ve	C	2	R701 p.3, R667 p.1; phi l.15 (211 210 244 <il> = vivera il)
+211	vi	C	2	R701 p.3, R667 p.1; phi l.15 (211 210 244 <il> = vivera il)
+212	vo	C	2	R701 p.3, R667 p.1; block 209-213 va-vu
+213	vu	H	1	R701 p.3, R667 p.1; block 209-213 va-vu
+231	sa	H	0	R701 p.3, R667 p.1; block 231-235 sa-su (rank 2/24 leave-one-out)
+232	se	C	12	R701 p.3, R667 p.1; L46 (<intendere> 334 232 = che se), L12 (232 <gia>), L25 (525 232)
+233	si	H	0	R701 p.3, R667 p.1; block 231-235 sa-su (depleted; probable homophone elsewhere)
+234	so	H	0	R701 p.3, R667 p.1; block 231-235 sa-su (depleted; probable homophone elsewhere)
+235	su	H	4	R701 p.3, R667 p.1; block 231-235 sa-su
+244	ra	C	15	R701 p.3, R667 p.3; phi l.15 (211 210 244 <il> = vivera il); rank 4/24 leave-one-out
+245	re	C	12	R701 p.3, R667 p.3; L24 (<che> 525 245 = che il Re), L08/L09 (245 510 = resta)
+246	ri	H	3	R667 p.3; block 244-248 ra-ru
+247	ro	H	9	R667 p.3; block 244-248 ra-ru (note R662 earlier tried vo-le-va on L39 247 367 244)
+248	ru	H	1	R667 p.3; block 244-248 ra-ru
+249	ma	H	1	R667 p.3 (aligned directly after 248 ru)
+250	me	H	3	R667 p.3 (block 249-253 ma-mu)
+254	que	P	3	9/12 PT chains in solver_v7; phi l.5 & l.11 (254 513 = que-sto); R722 L33 (<procurasse> 254_)
+283	to	C	8	R722 L01-L02 (<una di questi matine> 510 | 283 = sta-to); rank 1/66 in serr_n4
+293	co	P	17	CSP + best solver_v7 chain: L40 (293 536 378 444 = condota), phi l.1 (367 293 247 = le coro-), phi l.3/24 (526 293 536 = in con-)
+313	con	H	7	R701 p.3 (written con/cin); R722 L12 (<gia> 313); rank 4/66 in serr_n4
+314	non	H	8	R701 p.3, R667 p.1 (written non over earlier O)
+322	pra	H	0	R701 p.3 (322-326 pr- run; note 323/324 crossed out on R701 p.3 and phi has 325 323 513)
+323	pre	H	5	R701 p.3 (crossed out; uncertain)
+324	pri	H	0	R701 p.3 (crossed out; uncertain)
+325	pro	H	3	R701 p.3
+326	pru	H	1	R701 p.3
+333	cha	H	2	R701 p.3, R667 p.1; block 333-337 cha-chu
+334	che	C	9	R701 p.3, R667 p.1; clear junctions L28 (<io so> 334), L31 (334 <sin hora>), L46 (<intendere> 334 232)
+335	chi	H	3	R701 p.3, R667 p.1; block 333-337 cha-chu
+336	cho	H	0	R701 p.3, R667 p.1; block 333-337 cha-chu
+337	chu	H	0	R667 p.1; block 333-337 cha-chu
+366	la	H	5	R701 p.3, R667 p.3; block 366-370 la-lu (rank 9/24 leave-one-out)
+367	le	H	8	R701 p.3, R667 p.3; block 366-370 la-lu
+368	li	H	2	R701 p.3, R667 p.3; block 366-370 la-lu
+369	lo	H	5	R701 p.3, R667 p.3; block 366-370 la-lu
+370	lu	H	2	R701 p.3, R667 p.3; block 366-370 la-lu
+375	da	H	1	R701 p.3, R667 p.3; block 375-379 da-du (rank 5/24 leave-one-out)
+376	de	H	0	R701 p.3, R667 p.3; R703 p.2 lists 8 occurrences in phi (0 in R722)
+377	di	H	19	R701 p.3, R667 p.3, R662 ("most frequent ... di")
+378	do	H	5	R701 p.3, R684 p.2; block 375-379 da-du
+404	e	H	12	R667 p.1 (written E), R722 L05/L09 gloss E; rank 6/66 in serr_n4
+444	ta	H	14	R667 p.3 (444-447 Ta, te, ti, to aligned with 244 ra & 544 tra; beats R701 444=ti by +23.0 PT pts)
+445	te	H	1	R667 p.3 (444-447 ta-to; R701 p.3 earlier had 444=ti, 445=to)
+446	ti	H	3	R667 p.3 (444-447 ta-to)
+447	to	H	0	R667 p.3 (444-447 ta-to)
+504	i	H	6	R667 p.1 (written I; lower confidence in serr_n4)
+510	sta	C	4	R701 p.3, R667 p.1; L01-02 (510 283 = stato), L08/L09 (245 510 = resta); rank 1/24 leave-one-out
+511	ste	H	6	R701 p.3, R667 p.1; block 510-514 sta-stu
+512	sti	H	0	R701 p.3, R667 p.1; block 510-514 sta-stu
+513	sto	H	2	R701 p.3, R667 p.1; block 510-514 sta-stu; phi l.5/11 (254 513 = que-sto)
+514	stu	H	0	R667 p.1; block 510-514 sta-stu
+515	stra	H	5	R667 p.1 (block 515-519 stra-stru directly below 510-514 sta-stu)
+516	stre	H	0	R667 p.1 (block 515-519 stra-stru)
+517	stri	H	0	R667 p.1 (block 515-519 stra-stru)
+518	stro	H	0	R667 p.1 (block 515-519 stra-stru)
+519	stru	H	0	R667 p.1 (block 515-519 stra-stru)
+520	sca	H	0	R667 p.1 (520-524 sc-/scia- run below 515-519)
+525	il	C	9	R667 p.1 (written il); R722 L24 (<che> 525 245 = che il Re), L25 (525 232)
+526	in	H	9	R667 p.1 (written in); phi l.3/24 (526 293 536 = in con-)
+536	n	P	5	CSP + best solver_v7 chain (L40: 293 536 378 444 = condota; phi l.3/24: 526 293 536 = in con-); note R667 p.1 guessed 'a'
+544	tra	H	1	R667 p.3 (544-547 Tra, Tre, Tri, Tro aligned with 244 ra & 444 ta)
+545	tre	H	2	R667 p.3 (block 544-548 tra-tru)
+546	tri	H	0	R667 p.3 (block 544-548 tra-tru)
+547	tro	H	0	R667 p.3 (block 544-548 tra-tru)
+207	a	P	18	8/12 PT chains in solver_v7 (v7_joint_csp); R667 p.1 had trial 'in?/R?'
+459	pe/pa	P	4	8/12 PT chains in solver_v7 (pe=5, pa=3); phi l.13 (459 245 244 = pe-re-ra / pa-re-ra)
+541	dal	X	8	REFUTED: R667 p.3 wrote dal/del/dil on 541-543, but L27 has adjacent 541 542, L17/18 have 350 541 513 207, L24 has che il Re 541 449 lo haveva, and serr_n4 ranks dal 56/66 (codebreaker crossed it out for 'quel' on L24; solver_v7 favors e/si)
+542	del	X	5	REFUTED alongside 541 (adjacent 541 542 in L27)
+543	dil	X	1	REFUTED alongside 541-542
+302	A	X	0	REFUTED: R667 p.1/p.2 trial alphabet 302-320 = A..Z (and 414-417 = S..Z) has zero count across almost all slots (302-312 all 0 in 631-token grid)

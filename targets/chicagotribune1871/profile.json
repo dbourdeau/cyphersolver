@@ -1,0 +1,228 @@
+{
+ "schema_version": 1,
+ "target": "chicagotribune1871",
+ "title": "Chicago Tribune, 30 April and 7 May 1871: two personals signed \"Prince Dog\"",
+ "documents": [
+  {
+   "id": "1871-04-30",
+   "read": "read in part",
+   "shelfmark": "The Chicago Tribune, 30 April 1871, pp. 4 and 6 (Library of Congress, Chronicling America, LCCN sn82014064)",
+   "year": 1871,
+   "date": "30 April 1871",
+   "country": "United States",
+   "route": "private notice; \"Prince Dog\" to an unnamed person",
+   "language": "English",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment with the text."
+   },
+   "length": {
+    "tokens": 90,
+    "distinct": 20,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription_1871-04-30.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://tile.loc.gov/image-services/iiif/service:ndnp:dlc:batch_dlc_clark_ver03:data:sn82014064:no_reel:1871043001:0004/1700,6075,560,120/full/0/default.jpg and https://tile.loc.gov/image-services/iiif/service:ndnp:dlc:batch_dlc_clark_ver03:data:sn82014064:no_reel:1871043001:0006/1665,5805,560,120/full/0/default.jpg",
+    "image_quality": "poor",
+    "notes": "Copied from the two scans by the contributor (issue #5858), twice; the copies differ in 8 of 101 letters on p. 4 and 9 of 101 on p. 6. The review looked at the scans, enlarged: too coarse to confirm each letter; nothing against the copy."
+   }
+  },
+  {
+   "id": "1871-05-07",
+   "read": "read in part",
+   "shelfmark": "The Chicago Tribune, 7 May 1871, p. 1 (Library of Congress, Chronicling America, LCCN sn82014064)",
+   "year": 1871,
+   "date": "7 May 1871",
+   "country": "United States",
+   "route": "private notice; \"Prince Dog\" to an unnamed person",
+   "language": "English",
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment with the text."
+   },
+   "length": {
+    "tokens": 9,
+    "distinct": 9,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription_1871-05-07.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://tile.loc.gov/image-services/iiif/service:ndnp:dlc:batch_dlc_clark_ver03:data:sn82014064:no_reel:1871050701:0001/623,3217,640,480/full/0/default.jpg",
+    "image_quality": "poor",
+    "notes": "Copied from the scan by the contributor (issue #5858), twice; the copies differ in 4 of 62 letters. The review looked at the scan, enlarged: too coarse to confirm each letter; nothing against the copy."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "Each letter stands for the one before it: b = a, c = b, and so on to a = z.",
+  "symbol_kind": "letters",
+  "distinct_symbols": 26,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "word_division": "kept"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "The contributor knows of no solution in print, and a web search found none (31 December 2026).",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Jacob Houtrouw set the task and sent the result; AI agents searched, copied, solved and wrote it up. No person has compared the reading with the scan.",
+  "tools": [
+   "search of machine text of newspapers (contributor)",
+   "test of 104 simple alphabets (contributor)",
+   "decode.py (this folder)",
+   "docs/_replay.py"
+  ],
+  "models": [
+   "Claude Opus 5.6 (contributor, as stated in issue #5858)",
+   "AI agent (review for the maintainers)"
+  ],
+  "first_date": "2026-12-31",
+  "last_date": "2027-01-01"
+ },
+ "solution": [
+  {
+   "date": "2026-12-31",
+   "kind": "literature search",
+   "what": "Found by a search of the machine text of the Library of Congress's newspapers (2,657 files) for lines whose words are dictionary words only in one of the simplest alphabets; the second notice came from reading the personals of the following weeks (contributor, issue #5858).",
+   "result": "worked",
+   "technique": [
+    "exhaustive search"
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "transcription",
+   "what": "Copied twice from the scans by AI agents of the contributor. The review looked at all three printings: too coarse to confirm each letter.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "hypothesis",
+   "what": "Of 104 simple ways of writing this one gives 17 dictionary words out of 23, the next best 7 (contributor; the review applied the shift by script and got the same output).",
+   "result": "worked",
+   "technique": [
+    "exhaustive search"
+   ]
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "verification",
+   "what": "The review applied the key by script to every sign; decode.py --check and docs/_replay.py: 16 of 25 cipher words as the key gives them, every other word marked.",
+   "result": "worked"
+  },
+  {"date": "2027-01-01", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 99 tokens, 21 types, en-modern order 4: reading -3.076 per letter; random keys -7.094 (z 7.3); key annealed onto shuffled ciphertext best -3.761 (mean -3.957, z 4.7); annealer on the real text -3.807. Verdict: pass.", "result": "worked"}
+ ],
+ "outcome": {"validation": {"date": "2027-01-01", "model": "en-modern", "file": "validation.tsv", "tokens": 99, "types": 21, "tokens_per_type": 4.71, "score": -3.076, "nulls": {"random keys": {"n": 200, "mean": -7.094, "sd": 0.553, "max": -5.773, "z": 7.3, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -3.957, "sd": 0.189, "max": -3.761, "z": 4.7, "p": 0.1429}}, "power": -3.807, "verdict": "pass", "notes": "claimed per-occurrence score -3.076; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -3.807"}, 
+  "class": "read in part",
+  "first_break": true,
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "The rule was found from the letters alone (contributor).",
+  "key_evidence": "The signature is the same in both notices, and the number 653 stands in both. A shift by one place gives 17 dictionary words out of 23, the best other simple rule 7 (contributor).",
+  "key_file": [
+   "key.tsv"
+  ],
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 0.64,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "16 of 25 cipher words (decode.py --check).",
+  "verification": ["key confirms", "statistical test"],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "houtrouw",
+    "role": "new cipher with solution",
+    "date": "2026-12-31",
+    "note": "Jacob Houtrouw (writing as Jake Tschakka), with Claude Opus 5.6: search, transcription, key, reading and translation (issue #5858).",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5858"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "nine words with a doubtful, wrong or missing letter",
+    "blocker": "illegible",
+    "detail": "the scans are coarse and the print has mistakes; a better scan or the paper itself could settle some of them"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "1871-04-30",
+    "label": "Chicago Tribune, 30 April 1871, pp. 4 and 6",
+    "transcription": "transcription_1871-04-30.txt",
+    "decryption": "decryption_1871-04-30.txt",
+    "reading": "reading_1871-04-30.md",
+    "language": "en",
+    "state": "read in part",
+    "read_share": 0.6522,
+    "cipher_words": 23,
+    "holes": 8,
+    "summary": "\"Prince Dog\" asks whether the other one wants clothes, and for money when it can be spared. Box 653.",
+    "note": "15 of 23 cipher words as the key gives them.",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #5858 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2027-01-01",
+     "note": "The sense is clear, but eight words are mended and the scan is coarse. 15 of 23 words."
+    }
+   },
+   {
+    "doc": "1871-05-07",
+    "label": "Chicago Tribune, 7 May 1871, p. 1",
+    "transcription": "transcription_1871-05-07.txt",
+    "decryption": "decryption_1871-05-07.txt",
+    "reading": "reading_1871-05-07.md",
+    "language": "en",
+    "state": "read in part",
+    "read_share": 0.5,
+    "cipher_words": 2,
+    "holes": 1,
+    "summary": "\"Write to 653, as there will be no change.\" Only the signature, Prince Dog, is in cipher.",
+    "note": "1 of 2 cipher words as the key gives them. One sure word of two is too little for \"read\" by the floor for short texts, so it is held at read in part.",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #5858 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2027-01-01",
+     "note": "Only a signature; \"Dog\" is sure and \"Prince\" has one wrong letter."
+    }
+   }
+  ]
+ }
+}

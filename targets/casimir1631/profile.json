@@ -121,7 +121,7 @@
     },
     {
       "id": "5349",
-      "read": "read in part",
+      "read": "read",
       "shelfmark": "Stockholm, Riksarkivet, Skrivelser till Gustav II Adolf, SE/RA/1133/1133.07/27 (image series R0002222), image 173R (fol. 171r)",
       "date": "Stockholm, 12 Mar 1632",
       "year": 1632,
@@ -263,7 +263,7 @@
       "Claude Opus 5.5 agents run by Brice Dudout (9 Dec 2026)"
     ],
     "first_date": "2026-12-09",
-    "last_date": "2026-12-20"
+    "last_date": "2027-01-01"
   },
   "solution": [
     {
@@ -404,13 +404,27 @@
         "key matching"
       ],
       "result": "worked"
+    },
+    {
+      "date": "2027-01-01",
+      "kind": "verification",
+      "technique": [
+        "key matching"
+      ],
+      "what": "Issue #5841 (Magnus Friberg): the sender's clear copies of four letters stand in the same volume. Checked on three Riksarkivet images (109R top, 110R, start of 105R) and by our own test with K6: 102 of 148 runs of five or more numbers fit the clear copy of the same letter at every number; best of 200 shuffled keys 5; against another letter 22. 393 = Dennemarck and 842 = Krieg confirmed; 5349 is 13 of 13 words.",
+      "result": "worked"
     }
   ],
-  "outcome": {"validation": {"date": "2026-12-21", "verdict": "not applicable", "notes": "Polyphonic two-digit key: the pre-registered held-out test of frozen Key K5 (verification/MESURE-K5-0104-0107.out) is the validation and ended OVERALL VERDICT: FAIL (combined S_seg 0.792 vs 0.85 bar; 17th-c LM Viterbi passed both languages and 0104R French passed S_seg 0.917). Six of seven dispatches remain decoded, not read; only catalogue 5349 (12/13 cipher words, Rosetta-attested) is read in part."}, 
+  "outcome": {
+    "validation": {
+      "date": "2026-12-21",
+      "verdict": "not applicable",
+      "notes": "Polyphonic two-digit key: the pre-registered held-out test of frozen Key K5 (verification/MESURE-K5-0104-0107.out) is the validation and ended OVERALL VERDICT: FAIL (combined S_seg 0.792 vs 0.85 bar; 17th-c LM Viterbi passed both languages and 0104R French passed S_seg 0.917). Six of seven dispatches remain decoded, not read; only catalogue 5349 (12/13 cipher words, Rosetta-attested) is read in part."
+    },
     "class": "not read",
     "key": "partial",
     "method": "key recovered based on adjacent plaintext",
-    "method_basis": "Polyphonic 24-code letter table and 64 nomenclator codes recovered from two contemporary glossed Doublets in R0002222 (5 March 1632 German, Dudout; 20 February 1632 French, Kvant). Catalogue 5349 is strictly read in part (12/13 = 92.3% cipher words from Rosetta-attested values; 1 open code 393). Pre-registered blind held-out test of frozen Key K5 on fresh 0104R+0107R passed both 17th-c LM Viterbi tests (z=+5.1 Fr, z=+5.0 De) and French 0104R S_seg=0.917, but failed the combined 0.85 S_seg bar at 0.792; the six longer dispatches stay decoded, not read.",
+    "method_basis": "Polyphonic 24-code letter table and 64 nomenclator codes recovered from two contemporary glossed Doublets in R0002222 (5 March 1632 German, Dudout; 20 February 1632 French, Kvant). Catalogue 5349 is read (13/13 cipher words). On 1 Jan 2027 Magnus Friberg found Casimir's own clear copies of 5436, 5437, 0104R and 453 in the same volume, which confirm the key. Pre-registered blind held-out test of frozen Key K5 on fresh 0104R+0107R passed both 17th-c LM Viterbi tests (z=+5.1 Fr, z=+5.0 De) and French 0104R S_seg=0.917, but failed the combined 0.85 S_seg bar at 0.792; the six longer dispatches stay decoded, not read.",
     "first_break": false,
     "contribution": [
       "transcription",
@@ -424,15 +438,10 @@
     ],
     "key_evidence": "Two contemporary glossed Doublets in R0002222 (5 March 1632 German 0163-0164 vs 0166-0168, Dudout; 20 February 1632 French 0158 vs 0159R-0160L, Kvant) attest all 12 read words of 5349 (including 364=Bischoff, 842=Königs, 52=w); Dudout K4 held-out test scored 9/9=1.000 on 5349; pre-registered K5 held-out test on fresh 0104R+0107R passed both 17th-c LM Viterbi tests (z=+5.1 Fr, z=+5.0 De) and French 0104R S_seg=0.917.",
     "provenance": "mixed",
-    "fraction_read": 0.022,
+    "fraction_read": 0.024,
     "fraction_read_method": "measured",
     "fraction_read_unit": "words",
-    "fraction_read_source": "12 of 541 cipher words read across all seven documents (2.2%), strictly from Rosetta-attested values (post-diagnostic K6 excluded from all counts): catalogue 5349 = 12/13 (92.3%, word_ledger_5349.tsv; 1 open code 393), while the six longer dispatches remain decoded, not read (5436: 0/74, 5437: 0/182, 5392: 0/56, 5348: 0/101, 0104R: 0/52, 453/0107R: 0/63).",
-    "codes_open": {
-      "open": 1,
-      "total": 13,
-      "tokens_open": 1
-    },
+    "fraction_read_source": "13 of 541 cipher words read across all seven documents (2.4%), strictly from Rosetta-attested values (post-diagnostic K6 excluded from all counts): catalogue 5349 = 13/13 (word_ledger_5349.tsv; 393 and 842 from the clear copies, issue #5841), while the six longer dispatches remain decoded, not read (5436: 0/74, 5437: 0/182, 5392: 0/56, 5348: 0/101, 0104R: 0/52, 453/0107R: 0/63).",
     "credits": [
       {
         "who": "kvant",
@@ -459,23 +468,25 @@
         "note": "the cipher of the two glossed Doublets identified as the Swedish chancery table of fegraeus1632, with a Claude agent",
         "date": "2026-12-28",
         "source": "https://github.com/dbourdeau/cyphersolver/issues/4576"
+      },
+      {
+        "who": "mandgie",
+        "role": "solution",
+        "date": "2027-01-01",
+        "note": "Magnus Friberg, with AI agents (Claude): Casimir's own clear copies of 5436, 5437, 0104R and 453 found in R0002222 (109R-111L, 105R-107L); 393 = Dennemarck, 842 = Krieg and other codes; 5349 completed (issue #5841)",
+        "source": "https://github.com/dbourdeau/cyphersolver/issues/5841"
       }
     ],
     "gaps": [
       {
-        "item": "six longer dispatches (5436, 5437, 5392, 5348, 0104R, 0107R): decoded with K6, not read",
+        "item": "5436, 5437, 0104R, 453: the sender's clear copies are found; a marked reading, line by line, is not built and not counted",
         "blocker": "workable",
-        "detail": "pre-registered K5 held-out test passed both LM Viterbi tests and 0104R French S_seg=0.917, but missed combined 0.85 S_seg bar at 0.792; 12-30% of cipher words are unattested 3-4 digit nomenclator codes"
+        "detail": "clear copies on 109R-111L and 105R-107L; the first cipher run of 5437 on 98R is not in them"
       },
       {
-        "item": "catalogue 5349: single open nomenclator code 393",
-        "blocker": "no-key-material",
-        "detail": "393 does not occur in either glossed Doublet in R0002222 (contextually Denmark / Christian IV)"
-      },
-      {
-        "item": "unidentified nomenclator groups across the six non-read letters (503, 393, 451, 843, 887, 1086, 1221, 1554, 1607 and others; 64 codes attested in nomenclator_attested.tsv)",
+        "item": "5392 and 5348: several word codes are likely or guessed",
         "blocker": "workable",
-        "detail": "chancery key in Riksarkivet Kanslichiffer (SE/RA/202/1) or glossed copies outside R0002222 remain unchecked"
+        "detail": "285, 436, 464, 639, 1256, 1414 have no value; others are marked likely by the contributor. SE/RA/202/1 was not checked"
       }
     ],
     "texts": [
@@ -522,16 +533,19 @@
         "decryption": "reading_5349.md",
         "translation": "translation_5349.md",
         "language": "de",
-        "state": "read in part",
+        "state": "read",
         "cipher_words": 13,
-        "holes": 1,
-        "summary": "Three-line cipher postscript warning Gustav II Adolf that [393] is rumored to be taking possession of the Archbishopric of Bremen (12/13 cipher words = 92.3% strictly read from 0305 + 0220 Rosetta-attested values; 1 open code 393).",
+        "holes": 0,
+        "summary": "Casimir writes of a rumour that Denmark means to seize the bishopric of Bremen. If war should come of it, he asks how to act.",
         "reading_review": {
           "grade": "B",
-          "by": "PR review of #2909 (AI agent, for the maintainers); not a person",
-          "date": "2026-12-21",
-          "note": "13 cipher words of the 12 March 1632 postscript; each value attested in the glossed pairs of 5 March and 20 February 1632 (word_ledger_5349.tsv), 364 and 842 from the Rosetta nomenclator, 393 open. The German is loose but builds the sentence. Polyphonic table: short text, read in part only; the target stays in progress (K5 held-out test FAIL). verify_replay passes."
-        }
+          "by": "PR review of #5841 (AI agent, for the maintainers); not a person",
+          "reader_kind": "model",
+          "date": "2027-01-01",
+          "note": "One sentence, now complete: 393 Dennemarck and 842 Krieg confirmed at a second place against the clear copies. The German is loose."
+        },
+        "read_share": 1.0,
+        "reading": "reading_5349.md"
       },
       {
         "doc": "0104R",

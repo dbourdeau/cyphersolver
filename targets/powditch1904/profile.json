@@ -71,8 +71,10 @@
     "models": [
       "OpenAI GPT-6.3 Astra",
       "Anthropic Claude Opus 5.5",
-      "OpenAI Codex"
-    ]
+      "OpenAI Codex",
+      "Gemini (Google Antigravity)"
+    ],
+    "last_date": "2027-01-01"
   },
   "solution": [
     {
@@ -109,7 +111,17 @@
       "what": "Statistical validation (docs/_validate.py): 79 tokens, 21 types, en-modern order 4: reading -2.609 per letter; Verdict: too short.",
       "result": "partial"
     },
-    {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
+    {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"},
+    {
+      "date": "2027-01-01",
+      "kind": "verification",
+      "technique": [
+        "manual reconstruction",
+        "key matching"
+      ],
+      "what": "Independent blind verification from the 1785x1175 HCPortal master JPEG (SHA-256 matched) and picture side: all seven lines frozen blind before reading repository files, then reconciled token-by-token against transcription.txt (80 signs, 22 types). Notable visual checks: watermark pi between L5#6 and L5#7 excluded, second 7 in L4#14 confirmed under printed text, tight L2#4 figure-8 confirmed, L2#2 Zr noted with plain stem, L6#5 v crossed by faint strokes, and L6#8 (Lo[v]e) noted with a second lower curved bar unlike the five plain r hooks. Reran replay.py (80 signs, 21/24 words, 3 holes), docs/_replay.py --check (reproduces; 0 unmarked), and docs/_validate.py (en-modern, -2.609, too short). AI-assisted (Gemini, Google Antigravity); no human sign check claimed.",
+      "result": "worked"
+    }
   ],
   "outcome": {
     "validation": {
@@ -129,7 +141,8 @@
     "method_basis": "We saw Tomáš Pavuk’s guesses Dear Linda and Sid? after copying the card and before fitting the key. We kept his five values + = d, x = e, - = a, 2 = r and ÷ = i. Sid? also suggested r = s, which fits thanks and is. From repetitions and English word patterns we found A = h, W = l, v = n, 7 and N = t, 1 = s, % = f, ∞ = p, o = c, T = y, B = u, Bj = w, | = b, Zf = k and Zr = o. The bare peak remains open. The cribs were guesses from this card. No clear copy or known key was available.",
     "key": "partial",
     "verification": [
-      "historical consistency"
+      "historical consistency",
+      "independent verification"
     ],
     "provenance": "contributed",
     "credits": [
@@ -143,6 +156,11 @@
         "role": "pointer",
         "note": "30 October 2026. Proposed Dear Linda and Sid? and correctly identified d, e, a, r and i. These guesses were seen before fitting the table.",
         "source": "https://github.com/JOPPA5/hcsolve/blob/48e850e25723f701fed87fd7fec1f8c95861aee6/ciphers/hcp-1482/NOTES.md"
+      },
+      {
+        "who": "kubafracek",
+        "role": "verification",
+        "note": "1 January 2027. Independent blind transcription and token-by-token image verification against the 1785x1175 HCPortal master JPEG, plus replay and validation reruns, with Gemini (Google Antigravity); no human sign check claimed."
       }
     ],
     "key_file": "key.json",

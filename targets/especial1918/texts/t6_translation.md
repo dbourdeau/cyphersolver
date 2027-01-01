@@ -1,0 +1,3 @@
+# 19 December 1916, XI/481.5/162, PDF pp. 251 to 252
+
+[In clear: as ordered, he went to General Juan Lechuga and Colonel Huanaco to come to terms with them, but Lechuga has not reached Amecameca; he has asked him by telegraph for a copy of his key] so that we may help each other, and has not received it. Today he had the telegram ordering him to send forces to protect Cuautla and the other advanced points [..] the enemy. [In clear: the points La Herradura, Nepantla, El Fuerte and this town have been relieved; the 500 men of Generals Mariel and Azuara are free, and can be ordered to Cuautla at once] to reinforce Colonel Huanaco. [In clear: he himself will help if he can, but has very few men] to protect any of the detachments attacked by the enemy.

@@ -1,0 +1,217 @@
+{
+ "schema_version": 1,
+ "target": "famars1701",
+ "title": "Dutch States General secret resolution on Resident Famars (23 April 1701): NL-HaNA 1.01.02 inv. 4105 scan 396R, solved from clear copy inv. 4610 scan 219R",
+ "documents": [
+  {
+   "id": "famars1701",
+   "read": "read",
+   "shelfmark": "NL-HaNA, 1.01.02 (Staten-Generaal), inv. 4105, scan 396R (incl. dagger insertion on 396L)",
+   "date": "23 Apr 1701",
+   "year": 1701,
+   "country": "Dutch Republic",
+   "route": "States General, The Hague -> Resident Famars, Lisbon",
+   "places": {
+    "from": "The Hague",
+    "to": "Lisbon"
+   },
+   "language": "Dutch",
+   "pages": 1,
+   "cleartext_in_document": "none",
+   "length": {
+    "tokens": 405,
+    "distinct": 184,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription/famars1701.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Nationaal Archief NL-HaNA 1.01.02 inv. 4105 scan 396 (5000 px wide source), read from narrow horizontal strips with zoomed verification crops",
+    "corrections": 6,
+    "image_quality": "good",
+    "notes": "Readings verified on zoomed crops including 118 (L27, men), 228b (L33, hier in hem hierin), and 201 (L31, verified at 5x zoom as curved-top flat-footed 2, clerk slip for 101 -> t in engagementen; cf. straight-vertical 1 in genuine 101 on L5). Previous 6 crop corrections: 158b, 233b, 81, 44, 59, 53."
+   },
+   "plaintext": {
+    "location": [
+     "separate collection"
+    ],
+    "source": "NL-HaNA, 1.01.02 (Staten-Generaal), inv. 4610 (Secreet Register van Resoluties), scan 219R (session of Sabbathi den 23 Aprill 1701)",
+    "partial": false
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "polyalphabetic",
+   "nomenclator"
+  ],
+  "summary": "24-letter Dutch polyalphabetic shifted table (plain 1-120 non-5k) with multiples-of-5 shift indicators (5-120, k=1..24), an overbar word list (5b-398b), and a double-mark/tilde list for common words (1t-39t) and proper names (135t-234t).",
+  "symbol_kind": "digits",
+  "digit_groups": {
+   "width": "1-3",
+   "separation": "commas"
+  },
+  "distinct_symbols": 188,
+  "diacritics": {
+   "used": true,
+   "note": "Flat overbar (b) selects the alphabetical Dutch word list (5b-398b); double-tick/wavy mark (t) selects common words (1t-39t) and proper names/places (135t-234t)."
+  },
+  "homophones": {
+   "used": true,
+   "max_per_vowel": 4,
+   "max_per_consonant": 4
+  },
+  "nomenclator": {
+   "present": true,
+   "entries": 73,
+   "kinds": [
+    "common words",
+    "names",
+    "places",
+    "phrases"
+   ],
+   "unread_groups": 0
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "word_division": "none",
+  "doubled_letters": "written twice",
+  "notes": "distinct_symbols = 24 shift indicators + 91 observed plain letter numbers (3 unobserved slots 103, 106, 107 in 1..120; 118 verified on L27) + 61 overbar word codes (incl. 228b hier) + 12 double-mark/tilde codes = 188 key entries (plus 1 clerk typo 201 for 101 in the text). Evens 2-98 give 3 numbers per letter descending from z(23) to l(11) plus 98=n(12); odds 1-79 give n(12) to y(22); odds 81-101 give 1 each wrapping around."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "where": "Contemporary clear register entry in NL-HaNA 1.01.02 inv. 4610 scan 219R (session of 23 April 1701).",
+   "found": "during attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "known plaintext"
+  ],
+  "attack": "known plaintext",
+  "human_role": "Brice Dudout brought in catalogue #12916. Archival matching to inv. 4610 scan 219R, strip-by-strip transcription, key recovery, reading, translation, and non-circular control script were executed by AI agent.",
+  "tools": [
+   "control.py",
+   "replay.py"
+  ],
+  "models": [
+   "gemini-opus-family"
+  ],
+  "sessions": 2,
+  "first_date": "2026-12-31",
+  "last_date": "2026-12-31"
+ },
+ "solution": [
+  {
+   "date": "2026-12-31",
+   "kind": "access",
+   "what": "Downloaded NL-HaNA 1.01.02 inv. 4105 scans 394-399 and surveyed inv. 4610 secret resolutions; located the matching clear register entry on inv. 4610 scan 219R (session header Sabbathi den 23 Aprill 1701 on 216R).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "transcription",
+   "what": "Transcribed all 405 cipher tokens on 4105_0396R (plus marginal dagger insertion on 396L) and the clear Dutch text on 4610_219R from narrow horizontal strips.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "crib",
+   "technique": [
+    "plaintext matching",
+    "key-structure hypothesis"
+   ],
+   "what": "Aligned cipher tokens against clear register text 4610_219R; discovered multiples of 5 (5..120) are shift indicators k=1..24 over a 24-letter table ALPH[(BASE[x]+k) mod 24], with overbar (b) and double-mark/tilde (t) selecting alphabetical Dutch word and proper-name lists.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "verification",
+   "what": "Zoom-verified readings (158b, 233b, 81, 44, 59, 53, plus review checks 118 on L27, 228b on L33, 238b on L32, and 201 vs 101 on L31/L5) and confirmed the session date Sabbathi den 23 Aprill 1701 on 4610_216R.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Ran non-circular Dutch unigram+bigram control (control.py, seed 12916, 2,000 permutations each of the 24-letter alphabet mapping and 24 shift indicators) on the 283 valid plain-letter tokens.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {"validation": {"date": "2027-01-01", "verdict": "not applicable", "notes": "shifting alphabets: a number has no fixed letter, so a token-by-token key cannot be tested; the clear copy in the register is the check"}, 
+  "class": "read",
+  "key": "partial",
+  "method": "key recovered based on plaintext from external sources",
+  "method_basis": "Aligned the 405 cipher tokens of NL-HaNA 1.01.02 inv. 4105 scan 396R against the independent clear register entry in inv. 4610 scan 219R (23 April 1701).",
+  "key_evidence": "Recovered 24-letter shifted table reproduces 274/284 plain letters verbatim (remaining 10 are documented clerk slips incl. 201 for 101); overbar and double-mark word codes align in strict alphabetical order; independent phrasing variants (sijn vs wesen, rescriberen vs overschrijven) confirm separate composition.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "verification": [
+   "independent clear copy",
+   "matched control",
+   "historical consistency"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "agp1p7",
+    "role": "solution",
+    "date": "2026-12-31",
+    "note": "archival match to inv. 4610 scan 219R, transcription, full polyalphabetic + nomenclator key recovery, reading, translation, and non-circular statistical control"
+   },
+   {
+    "who": "dudout",
+    "role": "new cipher",
+    "date": "2026-12-31",
+    "note": "Catalogue 12916; brought in NL-HaNA 1.01.02 inv. 4105 scan 396"
+   },
+   {
+    "who": "contemporary",
+    "role": "prior solution",
+    "date": "1701",
+    "note": "contemporary clear register entry in NL-HaNA 1.01.02 inv. 4610 scan 219R (23 April 1701)"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "three unobserved plain letter numbers (103, 106, 107)",
+    "blocker": "no-key-material",
+    "detail": "These three non-5k slots in 1..120 do not occur in inv. 4105 scan 396R (118 is observed on L27 = BASE 21)."
+   },
+   {
+    "item": "unseen entries of the overbar (b) and double-mark/tilde (t) word lists",
+    "blocker": "no-key-material",
+    "detail": "Only the 61 overbar codes and 12 double-mark/tilde codes occurring in this single resolution are recovered."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "famars1701", "reading_review": {"grade": "A", "by": "PR review of #5801 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2027-01-01", "note": "Read whole: connected Dutch, 146 of 146 words, each given by the key or by the clear copy of the same resolution."},
+    "label": "Secret resolution of the States General on Resident Famars, 23 April 1701",
+    "transcription": "transcription/famars1701.txt",
+    "decryption": "decryption/famars1701.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "nl",
+    "state": "read",
+    "summary": "Instructs Resident Famars in Lisbon to investigate rumors of a French-Spanish-Portuguese alliance closing Portuguese ports to English and Dutch shipping, maintain King Peter II's goodwill, and sound out defensive engagements with the States General.",
+    "read_share": 1.0,
+    "cipher_words": 146,
+    "holes": 0
+   }
+  ],
+  "key_file": "key.tsv",
+  "fraction_read": 1.0,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "146/146 words read (138/146 = 94.5% exact mechanical replay; 8 marked clerk slips restored from the matching clear register copy inv. 4610 scan 219R, including 201 for 101; 372/381 = 97.6% exact units, 0.0% unmarked). Per maintainer rule, a clerk slip counts as read where the clear copy of the same letter gives the word."
+ }
+}

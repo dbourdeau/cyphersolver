@@ -139,3 +139,27 @@ Read share: m0003 25 of 25 groups, m0001 29 of 29 (28 of 29 if "causa" for "cous
 ## Provenance and licence
 The key, the reading of m0001 and its translation come from joaocpst-code, issue #3314, CC BY 4.0, made with Antigravity
 (Gemini Neon); the English was lightly edited here.
+
+## Independent verification (31 December 2026)
+
+(Maintainers' note, 1 Jan 2027: this section is the contributor's account. The blind copy itself was not submitted, so the comparison cannot be repeated from the folder. The reading and the transcription were made by an AI model. In the review the scripts gave the figures below; the scans were not opened.)
+
+Performed a true-blind independent verification (kubafracek, with Google Gemini in Antigravity) against all four original DigitArq scans of ANTT PT/TT/CAM/M15 (`70a181c91c944a74bed573252735928b`), fetched via the public DigitArq API (`/api/rdigital/dissemination`):
+
+- `PT-TT-CAM-M15_m0001.jpg` (`77220803`, `889,432` bytes, `3063x2331`, SHA-256 `ed0c63fa9f5b9519cdcc22673def9b4ebfd28f3335dcb01dbe9d0534962359fe`)
+- `PT-TT-CAM-M15_m0002.jpg` (`77220813`, `654,124` bytes, SHA-256 `8effda3280b4e62103d740bd4e1c89a182bd14968756a3fd4a769ce631ccb973`)
+- `PT-TT-CAM-M15_m0003.jpg` (`77220824`, `541,353` bytes, `2968x1789`, SHA-256 `59498a20f741fcc541b16e18d39d3c68f7a048824ebfcc66df6224bd0a3a080c`)
+- `PT-TT-CAM-M15_m0004.jpg` (`77220833`, `393,455` bytes, `2980x1782`, SHA-256 `0307114c7a466fa9ec456872c913752e7dddf37c52bdf9b7c2002c199bb9b880`)
+
+- **Blind transcription freeze & collation:** Transcribed all printed telegraph strips on `m0001` and `m0003` and the handwritten contemporary decode on `m0003`–`m0004` before opening any transcription, key, or reading file (`blind_transcription.txt` SHA-256 `a837fd16911c848b82100a885ca55254fa394c195909c75785e0f61bd41232a5`). Comparison confirmed **29/29 groups on `m0001` and 25/25 groups on `m0003` (54/54, 100.0%)** verbatim. No change to transcription, key, or reading.
+- **Palaeographic observations on the full-resolution scans:**
+  - `m0001` L1 prints a colon (`:`) after `VOSSA MAGESTADE` (`VOSSA MAGESTADE : NO`), where `m0001_transcription.txt` writes a period.
+  - `m0001` L2 `60134` carries a thin vertical stray stroke/splice mark before `10972`; `m0001` L3 `56840` crosses a glued tape splice between `4` and `0`; `m0001` L4 `53251` has the `5` retouched in black ink, `55354` shows slight double-printing on the initial `55`, and there is no printed comma between `42414` and `5249` (only a faint diagonal strip edge/crease where `m0001_transcription.txt` writes `,`).
+  - `m0003` L1 starts directly with `1378` (no printed `=` visible before `1378`). Most groups on `m0003` carry short pencil tick marks underneath, plus a faint pencil caret above `6` in `49641`.
+  - Marginal dark-ink `63276` (overlined) on `m0003`: note `632 % 3 == 2` (`!= 1`), confirming it cannot be a valid group under the `Diccionario Cryptographico` page rule (`label % 3 == 1`).
+  - Contemporary decode on `m0003`–`m0004` matches `m0003_contemporary.txt` word for word (`divorciado`, `Livorno`, `contestar`).
+- **Script & rule replay (`python -B`):**
+  - `book.py --check`: `54 of 54 groups have an entry; 50 different groups; rule broken: never` (exit 0).
+  - `code.py`: telegraph word counts confirmed (`m0001: 12 + 63 = 75`, header `75`; `m0003: 9 + 37 = 46`, header `46`; `601341` would give `76`).
+  - `verify_dudout_20261114.py`: word counts `75` and `46`, page model `A` `rho 0.957` (`21/24`), `B` `rho 0.969` (`23/24`), `C` (excluding Livorno) `rho 1.000` (`23/23`), `500` shuffles max `0.697` (`0` exceedances). Two reported diffs against `code_values.tsv` (`3707`, `49641`) reflect the 23 Dec 2026 correction confirmed by the printed book.
+  - External Google Books facsimile of the 1890 *Diccionario Cryptographico* (`books.google.com/books?id=zNuWr_gIfCoC`) was not re-fetched here; this verification confirms all 54 scans/groups, the contemporary decode, the page-rule math, and internal consistency across `book_values.tsv`, `m0001_decryption.txt`/`reading.md`, and `m0003_decryption.txt`/`reading.md`.

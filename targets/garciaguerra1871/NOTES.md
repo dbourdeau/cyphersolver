@@ -1,6 +1,10 @@
-# garciaguerra1871: G. García, Zacatecas, and Gen. Donato Guerra, Durango, to the Minister of War, March and June 1871: two telegrams in one simple substitution (catalogue 11477) [decoded, not read; held-out test failed, key proposed, not validated]
+# garciaguerra1871: G. García, Zacatecas, and Gen. Donato Guerra, May 1870 to June 1871: four telegrams in one simple substitution (catalogue 11477)
 
-**State: decoded, not read; held-out test failed, key proposed, not validated.** There is no reading_review. 29 of 33 cipher words come from the key without a slip (88%); counting words with one wrong number, as the table does, gives 31 of 33, 2 probable. The held-out test **did not meet** its criterion (0.514; best of 200 shuffled keys 0.432). No person has checked the images or the reading.
+Status: read. Four telegrams. Since 1 January 2027 the key rests on a clear text of the time: the telegram of 8 May 1870 has one in its margin (issue #5896). It corrects two values (16 = f, 76 = b), and with them the two telegrams of 1871 were counted again: 23 of 27 cipher words on 6 June and 4 of 6 on 17-18 March 1871 (floor for short texts). [Reading](reading_1871.md) · [English](translation_1871.md) · [word by word](words_1871.tsv) · [check](decode_1871.py). No person has checked the images or the reading.
+
+1 January 2027: 2 more telegrams (issue #5896; 2 read), in the section "Two more telegrams in this key, May 1870: a clear copy". All 4 texts of the folder: 4 read; 62 of 68 cipher words (91.2%).
+
+The state until then (22 December 2026), kept for the record: decoded, not read; held-out test failed, key proposed, not validated. There is no reading_review. 29 of 33 cipher words come from the key without a slip (88%); counting words with one wrong number, as the table does, gives 31 of 33, 2 probable. The held-out test **did not meet** its criterion (0.514; best of 200 shuffled keys 0.432). No person has checked the images or the reading. The files in `texts/` and the tables below are of that state.
 
 ## The documents
 
@@ -17,7 +21,7 @@ Memórica serves the PDF without an account. We did not find the reuse licence o
 
 ## The system and the key
 
-**Proposed, not validated.** Simple substitution: one number for each letter, with a second number for a few (l 22/84?, c 25, r 47/97, s 65/165, a 18/16), numbers 12-165, no order found.
+Simple substitution: one number for each letter, with a second number for a few (r 47/97, s 65/165). Until 1 January 2027 the key was proposed, not validated, and had 16 = a and 76 = v; the clear copy of 8 May 1870 gives 16 = f and 76 = b (76 stands for *v* in *van* and *sublevó*), numbers 12-165, no order found.
 
 Values and their source are in `key.tsv`; `?` marks a number without a value.
 
@@ -60,17 +64,53 @@ Corella's (catalogue 11476, `corella1872`) is another again.
 
 ## Transcription doubts
 
-- "fehacientes" is spelled *aeacientes* (16 18 ...); a second reader proposed *suficientes*: probable word
-- "necesito" is spelled *naacasito*: probable word
-- "Zacatecas" is spelled *zacatecatecas* (four numbers written twice, struck on the sheet); "creer" *crer*; "sublevó" *suvlevó*; "de Sinaloa" *desinalea*
-- the head of Guerra's cipher, `165`: read s, met once
-- date of García: the form reads "Recibido ... el 6"; the catalogue says 5 June
+- "fehacientes" (García) - read: *feacientes* (16 12 18 ...), with 16 = f; checked: image (two blind copies), decode; the word is certain since 1 January 2027; before, with 16 = a, it read *aeacientes*
+- 16 in *van* and *insurreccionada* - read: 16, where the word wants 18 (a); checked: image (two blind copies), decode; both words are holes
+- "ha alterado" - read: one *a* only; checked: image (two blind copies), decode; *alterado* is a hole
+- "necesito" - read: *naacasito*; checked: image (two blind copies), decode; the word is probable and counts as a hole
+- "Zacatecas" - read: *zacatecatecas* (four numbers written twice, struck on the sheet); checked: image (two blind copies), decode; "creer" *crer*; "sublevó" *suvlevó*; "de Sinaloa" *desinalea*
+- the head of Guerra's cipher, `165` - read: 165, s; met once; checked: image (two blind copies), decode
+- date of García - read: "Recibido ... el 6"; checked: image (two blind copies), decode does not apply; the catalogue says 5 June
+
+## Two more telegrams in this key, May 1870: a clear copy (issue #5896)
+
+Added on 1 January 2027 from issue #5896 (tox5tox5, with Claude, CC BY 4.0). [Reading](reading_5896.md) · [English](translation_5896.md) · [transcription](transcription_5896.txt) · [word by word](words_5896.tsv) · [check](decode_5896.py) · [new signs](key_5896.tsv)
+
+General Donato Guerra at Zacatecas wrote the second of them, and the clear text stands in the margin. So the key has evidence from outside. 17 of its letters agree. It changes two values: 16 is *f*, not *a*, and 76 is *b* (*v* in one place), and it adds 74 = m and 96 = ñ. The clear text differs a little from the cipher ("me mande").
+
+| page | from, to | place, date | clear text of the time | signs | cipher words | from the key | from the clear text | holes | state |
+|---|---|---|---|---|---|---|---|---|---|
+| [9875 p. 25](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_9875.pdf#page=25) | Gen. Donato Guerra to the Minister of War | San Luis Potosí, 2 May 1870 | none | 9 | 1 | 1 | 0 | 0 | read |
+| [9875 p. 50](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_9875.pdf#page=50) | Gen. Donato Guerra to the Minister of War | Zacatecas, 8 May 1870 | in the margin | 151 | 34 | 24 | 10 | 0 | read |
+
+Together: 160 signs, 35 cipher words, 25 from the key, 10 more from a clear text of the time, 0 holes (35 of 35, 100.0%).
+
+Words that the signs do not give exactly (in brackets what the key gives):
+
+- 9875 p. 50: *inferiores* (?nferiords), *a* (f), *del* (lel), *que* (qde), *dificultad* (lific?ltah), *que* (q?e), *Escobedo* (eslo?edo), *me* (?e), *dragones* (dra?ones), *general* (gral)
+
+Checks:
+
+- The key was run over all the signs by script (decode_5896.py --check): the counts are in the table. A word with a wrong, missing or supplied letter is a hole, unless a clear text of the time gives it.
+- The scans were not compared in the review; the transcription is the contributor's.
+- No person has checked the images or the texts. The printed literature and DECODE were not searched for these telegrams.
+
+Credit: tox5tox5, with Claude (Anthropic) (issue #5896): the copies, the readings and the translations. Images: AHSEDENA, Memórica México (linked, not copied).
 
 ## Remaining gaps
 
-- aeacientes, naacasito (García) - blocker: no-key-material; Slips of the clerk; the sense gives fehacientes or suficientes, and necesito.
-- 16, 97, 165 (once or twice each) - blocker: too-short; Values from one word each.
+- *alterado*, *van*, *Zacatecas*, *necesito* (6 June 1871) and *insurreccionada*, *Sinaloa* (March 1871) - blocker: illegible; slips on the only copy known.
+- 97, 165 (once each) - blocker: too-short; values from one word each.
+
+## Escalation
+
+- [x] siblings: two telegrams of May 1870 in the key (issue #5896); [garcia1873](../garcia1873/NOTES.md) is in the same key and has 16 = f too.
+- [x] clear-pages: the clear text in the margin of 9875 p. 50.
+- [x] known-keys: compared with the other keys of the archive (verification/key_comparison.txt).
+- [x] print: Narváez 2015 reads other telegrams; see Prior art for what was not searched.
+- [x] key-rebuild: done on 1 January 2027 from the clear copy.
+- [x] retry: both telegrams of 1871 run again with the corrected key.
 
 ## Credit
 
-Catalogue entry by Daniel Bourdeau's vetting pass. dudout (Brice Dudout, with Claude agents): transcription; the key and the reading are proposals, not validated.
+Catalogue entry by Daniel Bourdeau's vetting pass. dudout (Brice Dudout, with Claude agents): transcription; the key, from the cipher alone, and the first reading. tox5tox5, with Claude (Anthropic) (issue #5896): the telegrams of May 1870, the clear copy and the corrected values.

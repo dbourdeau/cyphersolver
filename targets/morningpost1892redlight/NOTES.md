@@ -22,7 +22,7 @@ A worked opening line:
 - **The paper.** *The Morning Post* (London), Tuesday 15 March 1892 (no. 37,364), page 1, column 2, printed at the top of the personal column immediately beneath the issue number and above `SILVER SIXPENCE` (native `4008 x 4788 px` scan archived locally; URL and SHA-256 hash in `sources.tsv`).
 - **The message** (`reading_1892-03-15.md`): *"RED LIGHT.—All this week have longed—do write—if do not see you monday shall be same place tuesday you know my feelings."* (with `place` printed as two tokens `awl np` -> `[pla] [ce]`).
 - **Context.** A concise Victorian personal-column rendezvous note printed on a Tuesday, expressing longing over the preceding week, urging the recipient to write, and setting a fallback appointment for Tuesday at the usual meeting place if they do not meet on Monday.
-- **Prior-art search.** Searches of this repository's targets, open pull requests, and issues, local lead registers, and web searches on both distinctive cipher tokens (`hctep`, `dslww`, `efpdolj`) and decoded phrases (`"All this week have longed"`, `"you know my feelings" "REDLIGHT"`) found no prior reading; we welcome corrections if an earlier reading is known.
+- **Prior-art search.** Searches of this repository's targets, open pull requests, and issues, local lead registers, and web searches on both distinctive cipher tokens (`hctep`, `dslww`, `efpdolj`) and decoded phrases (`"All this week have longed"`, `"you know my feelings" "REDLIGHT"`) found no prior reading. Jean Palmer's *The Agony Column Codes & Ciphers* (2005) was not consulted (we did not have direct access to it yet and plan to request it via interlibrary loan to check and follow up); we welcome corrections if an earlier reading is known.
 
 ## Key recovery and verification
 

@@ -24,6 +24,24 @@ The keyed reading uses A, later additions B and local readings C in [the table](
 
 [Validation input](validation.tsv) uses the whole of 505r–v, including the last row on the back. It uses A alone and the ordinary prefix rule, independent of the selected word cuts. The Italian model is the upstream it-cinquecento model at order four without spaces. It uses the Gutenberg Renaissance texts and the Internet Archive Nuntiaturberichte through the standard remote recipes. A pass concerns the language of the whole stream.
 
+## MdP 426, c. 122r-v: a way into Siena (Yassin En Naimi, issue #5840, 1 January 2027)
+
+A leaf of 44 lines of figures, 1,370 signs, with no clear word, no date and no name: [recto](https://archiviodistatofirenze.cultura.gov.it/iipsrv/iipsrv.fcgi?IIIF=/data/iip-data/asfi/mdp_carteggio_universale/426/0250_C_0122_R.ptif/full/2000,/0/default.jpg), [verso](https://archiviodistatofirenze.cultura.gov.it/iipsrv/iipsrv.fcgi?IIIF=/data/iip-data/asfi/mdp_carteggio_universale/426/0251_C_0122_V.ptif/full/2000,/0/default.jpg). Read: **281 of 338 cipher words (83.1%)**. An agent from Siena tells of an iron grating near the monastery at la Giustizia, a single sentry, and Porta Romana. Files: `mdp426_122/`. Contributed with Claude, [issue #5840](https://github.com/dbourdeau/cyphersolver/issues/5840), CC BY 4.0.
+
+**Same key.** The contributor used DECODE record R6073 ("Cifra Anonimo, 1551-1554") and says that R6054, headed for the bishop of Pavia, has the same letters. Every letter value is that of `key.tsv`. Three word codes differ. Ours come from decipherments of the time and read better here, so they are used:
+
+| Code | R6073, as the contributor gives it | `key.tsv` | Where |
+|---|---|---|---|
+| 37 | benche | perche | r02, r22 |
+| 52 | lui | qui | v05 "qui ci sono molti arrabbiati", v09 |
+| 53 | sua | qua | r02-r03 "nocere assai di qua" |
+
+**Where it belongs.** It very probably goes with c. 121, a clear letter of the bishop from Rome of 7 May 1554: the inventory says that the cipher text seems to refer to the leaf before it, and c. 121 speaks of the soldiers of il Stabbia and of Porta Romana (contributor). That is not proved.
+
+**The count.** The contributor counts 289 of 339. The review also marks the places where his reading changes the signs without saying so, among them r03 *l'altr di*, r11 a second *si*, which is not in the signs and is left out here, r13 *dice che*, which the signs do give, r17 *ebbe* (the signs give *ehebbe*), r18 *miser*, r19 *eccellentissimo*, r20 *auanti* and v06 *stupisce*.
+
+Not checked: the leaf, the DECODE records, the note of the inventory. From line 7 of the verso the text breaks up. "ueduto drieto Tornaboni per fedele" (r27-r28) can be divided in two ways.
+
 ## Reading conventions
 
 The figures files have three tab-separated fields for the line, continuous figures and cut. A question mark represents an uncertain or missing position. Under a blot or at a fold it need not be the only lost mark. In decode.txt a braced unit has no assigned value. Each positions.txt separates the individual figures for measurement.
@@ -55,6 +73,7 @@ The row-by-row apparatus is in each witnesses.tsv. The primary is Carbon, except
 - 399 c. 643r - blocker: illegible. The overwritten digit in the pencil reference leaves a residual doubt between 58 and 38.
 - Historical key - blocker: needs-physical-access. Only 200 × 266 pixel previews were available for nos. 58 and 59, even after sign-in. The figures and names cannot be checked at that scale.
 - Nomenclator - blocker: open-codes. The unresolved 31 and 49 and tentative 39 and 60 lack decisive parallel uses. The proposed 78 needs confirmation.
+- MdP 426 c. 122: 57 words - blocker: illegible; wrong or unclear signs and a fold at the edge; the verso breaks up from line 7.
 
 ## Escalation
 

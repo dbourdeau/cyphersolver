@@ -1,0 +1,210 @@
+{
+ "schema_version": 1,
+ "target": "r5419",
+ "title": "Michael from Genoa to the Duke of Milan, 29 August, no year: the fortresses of Torriglia and Montoggio (ASMi, cart. 1597 no. 119; DECODE R5419)",
+ "documents": [
+  {
+   "id": "r5419",
+   "read": "read",
+   "shelfmark": "Archivio di Stato di Milano, Carteggio Visconteo-Sforzesco, cart. 1597 no. 119 (pencil 107); DECODE R5419",
+   "year": 1478,
+   "date": "29 August, no year; 1478 suggested",
+   "country": "Genoa",
+   "route": "Genoa -> Milan (from a fragment of the address)",
+   "places": {
+    "from": "Genoa",
+    "to": "Milan"
+   },
+   "language": "Italian",
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment with the text."
+   },
+   "length": {
+    "tokens": 968,
+    "distinct": 36,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription_r5419.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://de-crypt.org/decrypt-web/RecordsView/5419",
+    "image_quality": "fair",
+    "notes": "Copied from the DECODE image by the contributor (issue #5891) after he had seen an earlier decode, so not blind. He had a second, blind copy made and compared the two. The review did not see the image (login)."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic",
+   "nomenclator"
+  ],
+  "summary": "One sign for each letter, signs for some double letters, for et and che, and letters with a small raised letter for persons.",
+  "symbol_kind": "symbols",
+  "distinct_symbols": 36,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": true,
+   "kinds": [
+    "names",
+    "common words"
+   ]
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "unknown",
+  "word_division": "kept"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "unpublished",
+   "where": "prabal-rje found the key from the ciphertext alone and decoded the page in this repository (pull request #825); it stood as decoded, not read, under catalogue 2402.",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "published key"
+  ],
+  "attack": "sibling key",
+  "human_role": "Mikael Hammarlind set the task and sent the result; AI agents copied, solved and translated. No person is known to have compared the signs with the image.",
+  "tools": [
+   "alignment of two copies by script (contributor)",
+   "decode.py (this folder)",
+   "docs/_replay.py"
+  ],
+  "models": [
+   "AI agents of the contributor (see issue #5891)",
+   "AI agent (review for the maintainers)"
+  ],
+  "first_date": "2026-10-01",
+  "last_date": "2027-01-01"
+ },
+ "solution": [
+  {
+   "date": "2026-10-27",
+   "kind": "solver",
+   "what": "prabal-rje recovered the key from the ciphertext alone and decoded the page (pull request #825): decoded, not read.",
+   "result": "worked",
+   "technique": [
+    "key-structure hypothesis"
+   ]
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "transcription",
+   "what": "New copy from the image with word division (issue #5891). It tells apart signs that the first copy had merged: t and s by their dots, e and u, g, h, f and s.",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "hypothesis",
+   "what": "Signs for double letters, for et and for che; reading in sentences (contributor).",
+   "result": "worked",
+   "technique": [
+    "contextual inference"
+   ]
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "control",
+   "what": "A blind copy by another AI tool of the contributor: 711 of 962 aligned signs have the same label; with shuffled signs 22.1% at best. It uses one label for e and o, so that distinction rests on the first copy alone (contributor).",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "verification",
+   "what": "The review applied the key by script to every sign; decode.py --check and docs/_replay.py: 204 of 223 cipher words as the key gives them, every other word marked. The similarity of the output with the earlier decode of prabal-rje is 0.719; the best of 60 shuffled keys gives 0.236.",
+   "result": "worked"
+  },
+  {"date": "2027-01-01", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 953 tokens, 29 types, it-cinquecento order 4: reading -2.138 per letter; random keys -5.458 (z 6.6); key annealed onto shuffled ciphertext best -3.365 (mean -3.396, z 58.9); annealer on the real text -2.138. Verdict: pass.", "result": "worked"}
+ ],
+ "outcome": {"validation": {"date": "2027-01-01", "model": "it-cinquecento", "file": "validation.tsv", "tokens": 953, "types": 29, "tokens_per_type": 32.86, "score": -2.138, "nulls": {"random keys": {"n": 200, "mean": -5.458, "sd": 0.503, "max": -4.371, "z": 6.6, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -3.396, "sd": 0.021, "max": -3.365, "z": 58.9, "p": 0.1429}}, "power": -2.138, "verdict": "pass", "notes": "claimed per-occurrence score -2.138; polyphony 0.0; 15 unread tokens left out; annealer on the real text from random keys reached -2.138"}, 
+  "class": "read",
+  "first_break": false,
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "prabal-rje found the key from the ciphertext alone (pull request #825). The contributor corrected and extended it from the image.",
+  "key_evidence": "Connected Italian in 22 lines. Two copies and two keys made in different ways agree far above chance. No key sheet has been found.",
+  "key_file": [
+   "key.tsv"
+  ],
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 0.9148,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "204 of 223 cipher words (decode.py --check).",
+  "verification": ["key confirms", "statistical test"],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "prabal",
+    "role": "solution",
+    "date": "2026-10-27",
+    "note": "prabal-rje: the key from the ciphertext alone and the first decode (pull request #825).",
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/825"
+   },
+   {
+    "who": "hammarlind",
+    "role": "solution",
+    "date": "2027-01-01",
+    "note": "Mikael Hammarlind: new copy from the image, corrections of the key, word division, reading and translation (issue #5891).",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5891"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "seven name codes, 15 places",
+    "blocker": "no-key-material",
+    "detail": "D^e, D^a, O, O^e, O^a, O^o, I^a: persons; no key sheet with them is known"
+   },
+   {
+    "item": "four words: ellendo, melli, domenida, andhora",
+    "blocker": "illegible",
+    "detail": "slips of the writer, or signs that look alike; nothing outside the letter can settle them"
+   }
+  ],
+  "codes_open": {
+   "open": 7,
+   "total": 9,
+   "tokens_open": 15
+  },
+  "texts": [
+   {
+    "doc": "r5419",
+    "label": "Michael to the Duke of Milan, Genoa, 29 August, no year",
+    "transcription": "transcription_r5419.txt",
+    "decryption": "decryption_r5419.txt",
+    "reading": "reading_r5419.md",
+    "translation": "translation_r5419.md",
+    "language": "it",
+    "state": "read",
+    "read_share": 0.9148,
+    "cipher_words": 223,
+    "holes": 19,
+    "summary": "Michael tells of his journey to Torriglia and Montoggio. The castellan of Torriglia has already given up the fortress, and a large army lies at Montoggio. He still has the countersigns for both castles in his hands.",
+    "note": "204 of 223 cipher words as the key gives them.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5891 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2027-01-01",
+     "note": "Connected Italian; only seven name codes and four slips are open."
+    }
+   }
+  ]
+ }
+}

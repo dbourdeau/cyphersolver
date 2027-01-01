@@ -2,6 +2,8 @@
 
 Status: **read in part, open avenues** (153 of 173 cipher words = 88.4% exact; 20 words have a corrected, supplied or extra letter (`replay.json` counts 17, without `ca[f]ballos`, `rest[h]stablecer` and the stray `[teue]`); 872 of 879 cipher tokens have a value; 5,000-trial Spanish trigram permutation control: `Z = +8.53`, `0/5000`).
 
+1 January 2027: 5 more telegrams (issues #5896, #5903 and #5905; 5 read), in the section "Five more telegrams in this key, 1867 to 1871". All 8 texts of the folder: 8 read; 461 of 481 cipher words (95.8%).
+
 Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
 
 31 December 2026: 2 more telegrams (issues #5685 and #5735; 2 read), in the section "Two more telegrams in this key, 1870 and 1876".
@@ -55,6 +57,36 @@ Checks:
 - No person has checked the images or the texts. The printed literature and DECODE were not searched for these telegrams.
 
 Credit: tox5tox5, with Claude (Anthropic) (issues #5685 and #5735): the copies, the readings and the translations. Images: AHSEDENA, Memórica México (linked, not copied).
+
+## Five more telegrams in this key, 1867 to 1871 (issues #5896, #5903 and #5905)
+
+Added on 1 January 2027 from issues #5896, #5903 and #5905 (tox5tox5, with Claude, CC BY 4.0). [Reading](reading_5896-5905.md) · [English](translation_5896-5905.md) · [transcription](transcription_5896-5905.txt) · [word by word](words_5896-5905.tsv) · [check](decode_5896-5905.py)
+
+All five have clear texts of the time. That of 5 August 1867 is the earliest known use of the key; it is dated San Luis Potosí and was passed on from Querétaro. In it 93 stands once for *z*: a slip or a second number, not added to the key. Colonel Montesinos and the Minister used the key in May 1868, and Governor Hernández y Hernández in June 1871; the hunt notes of this repository (research/hunt_2026-12-23/mexico/held.json) list the last. No new value is needed. The same key: [monroy1869](../monroy1869/NOTES.md).
+
+| page | from, to | place, date | clear text of the time | signs | cipher words | from the key | from the clear text | holes | state |
+|---|---|---|---|---|---|---|---|---|---|
+| [9824 pp. 218-219](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_9824.pdf#page=218) | Gen. Mariano Escobedo to the Minister of War | San Luis Potosí, 5 August 1867 | p. 220 | 186 | 39 | 32 | 7 | 0 | read |
+| [9867 pp. 248-249](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_9867.pdf#page=248) | Col. José Montesinos to the Minister of War | San Luis Potosí, 12 May 1868 | p. 247 | 135 | 24 | 24 | 0 | 0 | read |
+| [9867 pp. 134-136](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_9867.pdf#page=134) | Col. José Montesinos to the Minister of War | San Luis Potosí, 12 May 1868 | p. 168 | 326 | 56 | 53 | 3 | 0 | read |
+| [9867 p. 166](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_9867.pdf#page=166) | the Minister of War, Ignacio Mejía to Col. José Montesinos | Mexico City, 13 May 1868 | p. 165 | 84 | 16 | 16 | 0 | 0 | read |
+| [9884 p. 201](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_9884.pdf#page=201) | Governor Francisco Hernández y Hernández to the Minister of War | Orizaba, 7 June 1871 | p. 202 | 143 | 30 | 26 | 4 | 0 | read |
+
+Together: 874 signs, 165 cipher words, 151 from the key, 14 more from a clear text of the time, 0 holes (165 of 165, 100.0%).
+
+Words that the signs do not give exactly (in brackets what the key gives):
+
+- 9824 pp. 218-219: *Tamaulipas* (tamaulimas), *fuerza* (fuer?a), *Linares* (lfares), *Monterey* (monteree), *salido* (salid?), *Linares* (lina?es), *y* (e)
+- 9867 pp. 134-136: *general* (generas), *fuerza* (huerza), *campanas* (campana)
+- 9884 p. 201: *suplico* (euplico), *con* (co?), *Legislatura* (legistura), *solo* (s?lo)
+
+Checks:
+
+- The key was run over all the signs by script (decode_5896-5905.py --check): the counts are in the table. A word with a wrong, missing or supplied letter is a hole, unless a clear text of the time gives it.
+- The scans were not compared in the review; the transcription is the contributor's.
+- No person has checked the images or the texts. The printed literature and DECODE were not searched for these telegrams.
+
+Credit: tox5tox5, with Claude (Anthropic) (issues #5896, #5903 and #5905): the copies, the readings and the translations. Images: AHSEDENA, Memórica México (linked, not copied).
 
 ## Remaining gaps
 - 20 words with a telegraphist's slip - blocker: workable; listed under Transcription doubts; a second copy could settle them

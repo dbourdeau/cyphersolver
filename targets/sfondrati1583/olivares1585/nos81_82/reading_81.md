@@ -1,0 +1,8 @@
+# Copy of a letter of the Count of Olivares to "Your Serenity", Rome, 10 May 1585 (EST,LEG,1418,81)
+
+Read by Carlos Ortega (coforfe) with Claude (issue #5948, CC BY 4.0). No person has checked it. *Italics* = in clear. [..] = a hole: `him` [S.M.] and `som` [V.m.] have no published value, other words have a doubtful sign or supplied letters, [¿?] is not understood.
+*eleptión* and *respepto* are as the key prints them; sign 9 alone is c there (see NOTES.md), so the words are *electión* and *respecto*.
+
+Con un correo que me a despachado [S.M.] e rrescibido para Serenidad la carta suya, que será con ésta; y Dios lo a hecho también de a subcedido como [S.M.] lo deseaua, assí [quanto] a la breuedad como a la [buena] eleptión, en que a sido tanta parte como Vuestra Serenidad. Ha [¿?] entendido el Cardenal, y a tenido el respepto y cuenta con el seruicio de [S.M.] que yo dél [esperaua]; y a [S.M.] e escripto, y lo mismo a hecho el Cardenal Madruzzo por su parte.
+
+Mándame [S.M.] afirme de su parte a Vuestra [Serenidad] que en el no [usar] de la persona del Cardenal en esta ocasión para juntar los botos en el [conclaue] no [huuo] ninguna falta de [confianza], porque [S.M.] la tiene grandíssima del Cardenal, sino porque la emulación que tiene con otros [Cardenales], que hiziera diffidente a algunos, que por este respepto pudiera ser no acudir [bien]; no obstante que, fuera desto, sean aficionados a [S.M.]. Como en la misma ocasión diré al Cardenal, y agora me manda [S.M.] lo diga a Vuestra [Serenidad]; y por [de] de lo demás que aquí ay terná tan buenos autores, no diré más de [que]. *[¿Y.o?] Roma 10 Mayo 1585.*

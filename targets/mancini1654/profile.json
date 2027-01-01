@@ -56,7 +56,7 @@
     "by": "llm from images",
     "source": "https://digi.vatlib.it/view/MSS_Barb.lat.9848/0301",
     "image_quality": "good",
-    "notes": "Contributor's agent; sample lines compared with the scan of f. 149r; f. 151r not opened by us (AI agent). No person has checked it."
+    "notes": "Contributor's agent; sample lines compared with the scan of f. 149r; duplicate f. 151r checked on line 1 (125) and the reprentare slip (AI agent). No person has checked it."
    }
   }
  ],
@@ -66,9 +66,9 @@
    "syllabic",
    "nomenclator"
   ],
-  "summary": "Two figures stand for a letter, a syllable or a small word (di, che, con); common letters have two or three numbers. Three figures stand for names and longer words: 227 is Vostra Eminenza, 773 is Don Luis (de Haro). The figures 4 and 8 mean nothing; they stand around the three-figure numbers.",
+  "summary": "Two figures stand for a letter, a syllable or a small word (di, che, con); common letters have two or three numbers. Three figures stand for names and longer words in alphabetical blocks (105-227, 602-655, 660-799): 125 is Marchese, 227 is Vostra Eminenza, 660 is Abbate, 725 is S. Camilli, 773 is Don Luis (de Haro). The figures 4 and 8 mean nothing; they stand around the three-figure numbers.",
   "symbol_kind": "digits",
-  "distinct_symbols": 113,
+  "distinct_symbols": 117,
   "diacritics": {
    "used": false
   },
@@ -108,7 +108,7 @@
    "Gemini (Google), through Antigravity"
   ],
   "first_date": "2026-12-30",
-  "last_date": "2026-12-30"
+  "last_date": "2026-12-31"
  },
  "solution": [
   {
@@ -126,13 +126,19 @@
    "what": "Key run by script and words counted again in the review; 354 of 372 words. Page images: 7 November 1654: all lines compared with the scan of f. 143r; 11 November 1654: sample lines compared with the scan of f. 149r; f. 151r not opened by us. The first lines of the cipher and the old decipherment on f. 155r were opened too.",
    "result": "worked"
   },
-  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"},
+  {
+   "date": "2026-12-31",
+   "kind": "verification",
+   "what": "Integrated all five open codes: incorporated Bryce Adams's #5386 addendum attestations (issuecomment-8216848402: 652 quanto and 725 S.r Camilli on Barb. lat. 9849 ff. 76r/74r, corroborated on ff. 63r/64r and 70r/74r); resolved the three codes left open in both #5504 and the addendum (125 Marchese on Barb. lat. 9848 ff. 179r/171r, 630 onde on Barb. lat. 9849 ff. 166r/165r, 660 Abbate on Barb. lat. 9849 ff. 130r/129r); verified reprentare slip on duplicate f. 151r. Count rises to 362 of 372 words (97.3%).",
+   "result": "worked"
+  }
  ],
  "outcome": {
   "class": "read",
   "key": "recovered",
   "method": "key recovered based on adjacent plaintext",
-  "method_basis": "Key built by the contributor from letters of the same volume that have a decipherment of the time (cipher on ff. 139r, 155r, 163r, 179r, 201r).",
+  "method_basis": "Key built by the contributor from letters of Barb. lat. 9848 with contemporary decipherments (ff. 139r, 155r, 163r, 179r, 201r) and extended for all five remaining open codes from contemporary decipherments in Barb. lat. 9848 (ff. 171r/179r) and Barb. lat. 9849 (ff. 63r/64r, 70r/74r/76r, 129r/130r, 165r/166r), incorporating Bryce Adams's #5386 addendum for 652 and 725 and resolving 125, 630, and 660.",
   "key_file": [
    "key.json"
   ],
@@ -140,18 +146,18 @@
    "key recovered",
    "transcription"
   ],
-  "fraction_read": 0.9516,
+  "fraction_read": 0.9731,
   "fraction_read_unit": "words",
   "fraction_read_method": "measured",
-  "fraction_read_source": "354 of 372 cipher words (reading.md, holes in square brackets).",
+  "fraction_read_source": "362 of 372 cipher words (reading.md, holes in square brackets).",
   "verification": [
    "contemporary decipherment",
    "historical consistency"
   ],
   "validation": {
-   "date": "2026-12-30",
+   "date": "2026-12-31",
    "verdict": "not applicable",
-   "notes": "The key was built from other letters in the volume that have a decipherment of the time. We tested it on the first lines of f. 155r: the numbers give il Sig.r Ricci hauea gia comprato le mule, as the old decipherment below them says."
+   "notes": "The key was built and extended from other letters in Barb. lat. 9848 and 9849 that have contemporary Roman decipherments (verified directly on f. 155r, ff. 171r/179r, and Barb. lat. 9849 ff. 63r/64r, 70r/74r/76r, 129r/130r, 165r/166r)."
   },
   "provenance": "contributed",
   "credits": [
@@ -168,28 +174,26 @@
     "date": "1654",
     "published": false,
     "note": "Decipherments made in Rome in 1654, bound in the same volume; the key was built from them."
+   },
+   {
+    "who": "bryceadams",
+    "role": "key corrected",
+    "date": "2026-12-30",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5386#issuecomment-8216848402",
+    "note": "First attested 652 (quanto, Barb. lat. 9849 f. 76r L4 / f. 74r L2) and 725 (S.r Camilli, f. 76r L7 / f. 74r L5) in the #5386 addendum (not merged in #5504)."
+   },
+   {
+    "who": "ajbeling",
+    "role": "key corrected",
+    "date": "2026-12-31",
+    "note": "Resolved the three codes left open in both #5504 and the #5386 addendum (125 Marchese via Barb. lat. 9848 ff. 179r/171r, 630 onde via Barb. lat. 9849 ff. 166r/165r, 660 Abbate via Barb. lat. 9849 ff. 130r/129r), corroborated 652 (ff. 63r/64r) and 725 (ff. 70r/74r), verified duplicate f. 151r, and integrated all five codes."
    }
   ],
   "gaps": [
    {
-    "item": "725, four times: a person who helps in Madrid",
-    "blocker": "open-codes",
-    "detail": "perhaps Father Camilli, who is named in clear on f. 147r (by the contributor)"
-   },
-   {
-    "item": "660, twice: a title of the head of the convent",
-    "blocker": "open-codes",
-    "detail": "perhaps Abbate"
-   },
-   {
-    "item": "125, 630 and 652",
-    "blocker": "open-codes",
-    "detail": "a title before Serra, and perhaps onde and quanto; other letters of the series may give them"
-   },
-   {
-    "item": "Ricci, conseruarle, mobili, riportato, rappresentare, and four numbers with an extra 0",
+    "item": "Ricci, conseruarle, mobili, riportato, rappresentare, and four numbers with an extra 0 (6016 twice, 6060, 6039, 2027)",
     "blocker": "illegible",
-    "detail": "slips of the clerk; the page has no second copy for 7 November, and both copies of 11 November have the same slip"
+    "detail": "slips of the clerk; the page has no second copy for 7 November, and both copies of 11 November (ff. 149r and 151r) have the same slip (reprentare)"
    }
   ],
   "texts": [
@@ -203,8 +207,8 @@
     "state": "read",
     "language": "it",
     "cipher_words": 141,
-    "holes": 10,
-    "read_share": 0.9291,
+    "holes": 9,
+    "read_share": 0.9362,
     "summary": "The money has come; rooms are sought in a convent; Nicolò Ricci looks for a coach and waits for news of the Pope’s health.",
     "reading_review": {
      "grade": "A",
@@ -224,8 +228,8 @@
     "state": "read",
     "language": "it",
     "cipher_words": 231,
-    "holes": 8,
-    "read_share": 0.9654,
+    "holes": 1,
+    "read_share": 0.9957,
     "summary": "The Pope is well, so Mancini gets leave from Don Luis de Haro for Nicolò Ricci to begin; rooms are ready in the convent of San Martino.",
     "reading_review": {
      "grade": "A",

@@ -1,0 +1,5 @@
+# 5 October 1917, no. 65, XI/481.5/76, part 4, PDF pp. 241 to 242
+
+⟦ ⟧ cipher, { } word restored by sense, ⟨ ⟩ word completed from a clear text of the time, [..] not read, […] clear text of the sheet that the contributor did not copy. Accents, capitals and punctuation added; spelling as sent.
+
+que a partir del 31 de mayo último ⟦dependan directamente de esa Secretaría⟧ en lo administrativo y económico; y como hasta la fecha no he ⟦recibido de usted ningunas⟧ {instrucciones} a este respecto, le agradecería me diga ⟦si cesa mi responsabilidad⟧ en lo económico y administrativo de ⟦todas las fuersas que dependen de esta Jefatura⟧ de Operaciones, para dar las órdenes en ese sentido; permitiéndome indicar a Ud. que ⟦no he dado parte de haber concluido la organización⟧ de dichas fuerzas, por estar en vías de terminarse. Creo que tal disposición ⟦hará difícil una buena administración desde esa capital hasta esta zona⟧ en campaña, por los diferentes ⟦movimientos que debe⟧ efectuar con determinado objetivo, pudiéndose diferenciar perfectamente ⟦las fuerzas a mi mando⟧ con las que están de guarnición en las diversas plazas ⟦casi tranquilas⟧.

@@ -2,6 +2,8 @@
 
 Status: **read** under the short-text floor (3 of 5 cipher words exact, 2 holes: Broasvill for Brownsville and the final 26 of Gonzalez; 31/32 cipher tokens = 96.9% decoded mechanically from an independently derived key with zero leakage from the target; 5,000-trial Monte Carlo permutation control: `0/5000` random keys match or beat the real key).
 
+1 January 2027: 2 more telegrams (issue #5892; 2 read), in the section "Two more telegrams, June and July 1875". All 3 texts of the folder: 3 read; 26 of 34 cipher words (76.5%).
+
 ## Provenance & Image Conditions
 - **Archive:** Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, `exp. XI/481.4/11632`, PDF p. 24 (folio 21), via Memórica México.
 - **Image conditions:** Scans are linked by URL and SHA-256 in `sources.tsv`, not copied into this repository (`Uso educativo no comercial`).
@@ -25,6 +27,31 @@ Status: **read** under the short-text floor (3 of 5 cipher words exact, 2 holes:
 ## Transcription doubts
 - **Token 12, `28`** (`a` in `broasvill`) - read: 28; checked: image, decode; clearly written on p. 24; probably a 1-digit tens-place telegraph/clerk slip for `98` (`n`, *Bronsvill* / *Brownsville*).
 - **Token 32, `26`** (`[z]` in `gonzale[z]`) - read: 26; checked: image, decode; clearly written on p. 24; absent from the independent sibling clear-text pairs and left unmapped in `key.tsv` (1-digit clerk slip for `20`=`s` or `10`=`z`).
+
+## Two more telegrams, June and July 1875 (issue #5892)
+
+Added on 1 January 2027 from issue #5892 (tox5tox5, with Claude, CC BY 4.0). [Reading](reading_5892.md) · [English](translation_5892.md) · [transcription](transcription_5892.txt) · [word by word](words_5892.tsv) · [check](decode_5892.py)
+
+General Fuero used the key half a year before the telegram of 1876. Neither telegram has a clear text. In the first, six words have a slip, and the names *Parras* and *Cristo* are not identified.
+
+| page | from, to | place, date | clear text of the time | signs | cipher words | from the key | from the clear text | holes | state |
+|---|---|---|---|---|---|---|---|---|---|
+| [11156 pp. 27-28](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11156.pdf#page=27) | Gen. Carlos Fuero to the Minister of War | Monterrey, 22 June 1875 | none | 149 | 24 | 18 | 0 | 6 | read |
+| [11156 p. 35](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11156.pdf#page=35) | Gen. Carlos Fuero to the Minister of War | Monterrey, 1 July 1875 | none | 20 | 5 | 5 | 0 | 0 | read |
+
+Together: 169 signs, 29 cipher words, 23 from the key, 0 more from a clear text of the time, 6 holes (23 of 29, 79.3%).
+
+Words that the signs do not give exactly (in brackets what the key gives):
+
+- 11156 pp. 27-28: *diligencia* (diligenci?) hole, *salió* (salñc) hole, *gente* (ge?ite) hole, *dificultad* (dificu?tad) hole, *Cortina* (cortida) hole, *Matamoros* (matamororos) hole
+
+Checks:
+
+- The key was run over all the signs by script (decode_5892.py --check): the counts are in the table. A word with a wrong, missing or supplied letter is a hole, unless a clear text of the time gives it.
+- The scans were not compared in the review; the transcription is the contributor's.
+- No person has checked the images or the texts. The printed literature and DECODE were not searched for these telegrams.
+
+Credit: tox5tox5, with Claude (Anthropic) (issue #5892): the copies, the readings and the translations. Images: AHSEDENA, Memórica México (linked, not copied).
 
 ## Remaining gaps
 - Two holes in five cipher words, both slips on the only copy (blocker: illegible): token 12 (28 = a, Broasvill for Brownsville) and token 32 (26, no value in the sibling telegrams; final z or s of Gonzalez). The text is read under the short-text floor.

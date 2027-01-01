@@ -1,5 +1,7 @@
 # trevino1879: General Gerónimo Treviño, Monterrey, to the Minister of War, corrected telegram of 11 June 1879: decoded, not read; test failed
 
+1 January 2027: 1 more telegram (issue #5906; 1 read), in the section "One more telegram, 20 July 1878".
+
 31 December 2026: 2 more telegrams (issue #5676; 2 read), in the section "Two more telegrams, January and May 1879".
 
 Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.4/9924 (catalogue 11502). The scans are linked, not copied.
@@ -215,3 +217,27 @@ Checks:
 - No person has checked the images or the texts. The printed literature and DECODE were not searched for these telegrams.
 
 Credit: tox5tox5, with Claude (Anthropic) (issue #5676): the copies, the readings and the translations. Images: AHSEDENA, Memórica México (linked, not copied).
+
+## One more telegram, 20 July 1878 (issue #5906)
+
+Added on 1 January 2027 from issue #5906 (tox5tox5, with Claude, CC BY 4.0). [Reading](reading_5906.md) · [English](translation_5906.md) · [transcription](transcription_5906.txt) · [word by word](words_5906.tsv) · [check](decode_5906.py)
+
+It is earlier than the others here. The hunt notes of this repository read it with this key on 23 December 2026. The notes of [trevino1878](../trevino1878/NOTES.md) said that it does not read with the key there: it reads with this one. It has four cipher words and no clear text, one of them with a slip. It does not change the test of the telegram of June 1879.
+
+| page | from, to | place, date | clear text of the time | signs | cipher words | from the key | from the clear text | holes | state |
+|---|---|---|---|---|---|---|---|---|---|
+| [9922 p. 75](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_9922.pdf#page=75) | Gen. Gerónimo Treviño to the Minister of War | Saltillo, 20 July 1878 | none | 21 | 4 | 3 | 0 | 1 | read |
+
+Together: 21 signs, 4 cipher words, 3 from the key, 0 more from a clear text of the time, 1 holes (3 of 4, 75.0%).
+
+Words that the signs do not give exactly (in brackets what the key gives):
+
+- 9922 p. 75: *clave* (clav) hole
+
+Checks:
+
+- The key was run over all the signs by script (decode_5906.py --check): the counts are in the table. A word with a wrong, missing or supplied letter is a hole, unless a clear text of the time gives it.
+- The scan was not compared in the review; the transcription is the contributor's.
+- No person has checked the images or the texts. The printed literature and DECODE were not searched for these telegrams.
+
+Credit: tox5tox5, with Claude (Anthropic) (issue #5906): the copies, the readings and the translations. Images: AHSEDENA, Memórica México (linked, not copied).

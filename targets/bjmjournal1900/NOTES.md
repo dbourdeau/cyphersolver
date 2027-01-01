@@ -47,3 +47,7 @@ The notice was compared with the BnF scan by an AI agent. The heading is *Le 12 
 ## Credit
 
 Bryce Adams (https://bryce.se), with Antigravity (Gemini): copy, key, readings and translations (issue #4972, CC BY 4.0). Counts, comparison with the scans, corrections and files: the review (AI agent).
+
+## Same key
+
+Some notices here use the key of `targets/lili1899` (chikchikchak, PR #5953, 1 January 2027), which has the full list of notices in that key; see its NOTES.md.

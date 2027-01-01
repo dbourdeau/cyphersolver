@@ -122,7 +122,7 @@
   ],
   "sessions": 1,
   "first_date": "2026-09-21",
-  "last_date": "2026-09-21"
+  "last_date": "2027-01-01"
  },
  "solution": [
   {
@@ -218,39 +218,80 @@
    "kind": "literature search",
    "what": "Re-read b34: looked for a text of R9660. DECODE: the seven RAH 9/27 records (R9660-R9666, harvest batch_3.json) and the neighbouring records R9656-R9659, R9667-R9669 fetched; none holds a decipherment. f. 141r is marked 'Dup.da' (the duplicate). CSP Spain 2 (archive.org OCR) grepped for February 1523: no Sessa letter of 20 Feb.",
    "result": "failed",
-   "technique": ["other"]
+   "technique": [
+    "other"
+   ]
   },
   {
    "date": "2026-10-23",
    "kind": "key from source",
    "what": "Applied the sessa1524 key values of passes 16, 17 and b23 to R9660's decode (research/reading_audit/b34_sessa_apply.py -> reading_r9660_b34.txt): 64 occurrences of 32 groups; net, len, boz, var, pof, Jam, nah, leg, bun, lin, hut read in every R9660 context; cas, rac, sir, le, nuf, foh do not (left open for R9660). Hole rate 0.28 -> 0.21 (b34_sessa_holes.py).",
    "result": "partial",
-   "technique": ["key matching", "contextual inference"]
+   "technique": [
+    "key matching",
+    "contextual inference"
+   ]
   },
   {
    "date": "2026-10-23",
    "kind": "reading",
    "what": "Re-checked the first cipher paragraph of f. 141r on a full-resolution crop and built it into sentences (R9660_reading.md, R9660_en.md): 0.273 plain, 0.727 explicit holes on 11 sentences. The rest of the letter has a hole about every fifth word; R9660 kept decoded, not read.",
    "result": "partial",
-   "technique": ["manual reconstruction", "language-model scoring"]
+   "technique": [
+    "manual reconstruction",
+    "language-model scoring"
+   ]
   },
   {
    "date": "2026-10-23",
    "kind": "verification",
    "what": "Consistency pass (cl): 'read in part' not justified because R9660 ff. 141v-146v still need the sign-by-sign re-transcription (not-attempted kept); NOTES Status changed from read in part to in progress.",
    "result": "partial",
-   "technique": ["statistical test"]
+   "technique": [
+    "statistical test"
+   ]
   },
-  {"date": "2026-11-12", "kind": "verification", "technique": ["manual reconstruction", "language-model scoring", "statistical test"], "what": "Brice Dudout (Claude Opus 5.5): R9660 ff. 141v-146v re-read sign by sign on DECODE R9660 at full size against b34 (a). Part 1's single sign written ꝍ is two signs (6 with a bar = r; z-hook over o = s), the flat-topped g is d, reversed c is q, the angle sign is ñ, part 2's 'ges' is qes (es) and its Ɉ resolved per occurrence; 124 lines changed, transcription and 25 doubtful signs frozen by SHA-256 before decoding. One pre-registered measure on those lines (one fixed key from b34's own values, 400 controls): -2.423 vs -2.453 per character for b34 (a), every control below (re-run with a quote-tracking bug fixed: -2.507 vs -2.518, controls below). 95% rule, ff. 141v-146v: sure only 69.7% -> 73.4% of tokens (the contributor's sure + probable, with context-only values, 72.0% -> 78.7%); still under the bar (dudout/README.md). The quote-bug fix was made after the first result.", "result": "partial"},
- {
+  {
    "date": "2026-11-12",
    "kind": "verification",
-   "technique": ["statistical test"],
+   "technique": [
+    "manual reconstruction",
+    "language-model scoring",
+    "statistical test"
+   ],
+   "what": "Brice Dudout (Claude Opus 5.5): R9660 ff. 141v-146v re-read sign by sign on DECODE R9660 at full size against b34 (a). Part 1's single sign written ꝍ is two signs (6 with a bar = r; z-hook over o = s), the flat-topped g is d, reversed c is q, the angle sign is ñ, part 2's 'ges' is qes (es) and its Ɉ resolved per occurrence; 124 lines changed, transcription and 25 doubtful signs frozen by SHA-256 before decoding. One pre-registered measure on those lines (one fixed key from b34's own values, 400 controls): -2.423 vs -2.453 per character for b34 (a), every control below (re-run with a quote-tracking bug fixed: -2.507 vs -2.518, controls below). 95% rule, ff. 141v-146v: sure only 69.7% -> 73.4% of tokens (the contributor's sure + probable, with context-only values, 72.0% -> 78.7%); still under the bar (dudout/README.md). The quote-bug fix was made after the first result.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-11-12",
+   "kind": "verification",
+   "technique": [
+    "statistical test"
+   ],
    "what": "Integration check of PR #480: both measure runs re-run unchanged (-2.4227 vs -2.4533; fixed run -2.5066 vs -2.5181; controls below), frozen hash prefixes match; count95 on the shipped reading file gives 2,656 sure + 190 probable of 3,587 (the committed count files say 2,634 + 188). Strict share (sure only, context-only values are holes) 69.7% -> 73.4%; the quote-bug fix was made after the first result. Images not re-fetched (login).",
    "result": "worked"
- },
-  {"date": "2026-11-16", "kind": "verification", "what": "Read share recounted over cipher words only (README Conventions, 16 Nov 2026). R9665 (entry R9661-R9666): the three ⟦ ⟧ cipher runs of R9665_reading.md, clear words left out: 16 of 17 words, [?los] doubtful: 0.96 (whole excerpt) -> 0.941; R9665 moves from read to read in part. R9660 stays decoded, not read. Target class read in part unchanged; no document of the seven now meets the read bar (four are calendared from the court's decipherments, one is clear).", "result": "worked"},
-  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class stays read in part. No word was read or counted again.", "result": "partial"}
+  },
+  {
+   "date": "2026-11-16",
+   "kind": "verification",
+   "what": "Read share recounted over cipher words only (README Conventions, 16 Nov 2026). R9665 (entry R9661-R9666): the three ⟦ ⟧ cipher runs of R9665_reading.md, clear words left out: 16 of 17 words, [?los] doubtful: 0.96 (whole excerpt) -> 0.941; R9665 moves from read to read in part. R9660 stays decoded, not read. Target class read in part unchanged; no document of the seven now meets the read bar (four are calendared from the court's decipherments, one is clear).",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "verification",
+   "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class stays read in part. No word was read or counted again.",
+   "result": "partial"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "key from source",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Values for about 50 code groups taken by Mikael Hammarlind from three decipherments of the time on other letters of Sessa (R9787, R9836, R9841) and put into R9660 (issue #5898; gloss_values_5898.tsv). The places were looked up in Dudout's transcription. R9660 was not counted again and stays decoded, not read.",
+   "result": "partial"
+  }
  ],
  "outcome": {
   "validation": {
@@ -303,7 +344,7 @@
    {
     "item": "R9660 code groups (about 100 distinct, 472 occurrences after b34)",
     "blocker": "no-key-material",
-    "detail": "unattested in any deciphered Sessa page; the code is not alphabetical; pass 16/17/b23 values applied 23 Oct 2026"
+    "detail": "unattested in any deciphered Sessa page; the code is not alphabetical; pass 16/17/b23 values applied 23 Oct 2026; on 1 Jan 2027 about 25 of them got a value from three other deciphered letters (gloss_values_5898.tsv), not yet counted in"
    },
    {
     "item": "R9660 decipherment of this duplicate or of the first copy",
@@ -345,6 +386,14 @@
     "role": "verification",
     "note": "R9660 ff. 141v-146v re-read sign by sign on the DECODE images against b34 (two signs under ꝍ separated, d, q, ñ and qes signs named, transcription frozen before decoding, one pre-registered measure) and the changed words re-read: sure only 69.7% -> 73.4% of tokens by the README rule (72.0% -> 78.7% in the contributor's sure + probable count) (dudout/)",
     "date": "2026-11-12"
+   },
+   {
+    "who": "hammarlind",
+    "role": "key corrected",
+    "date": "2027-01-01",
+    "note": "values for about 50 code groups from the decipherments of the time on R9787, R9836 and R9841; R9775, R9835 and R9840 recognised as second copies of letters read at the time",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5898",
+    "covers": "R9660"
    }
   ],
   "texts": [
@@ -361,7 +410,12 @@
     "summary": "The Duke of Sessa, imperial ambassador in Rome, to Charles V, from his duchy: no contemporary decipherment and not calendared by Bergenroth. Transcribed in full and deciphered in part (about 57%) with the 1524 Sessa key; the file gives each cipher line (a) with its reading (b), open groups in [ ]; it opens on letters sent 'por via de Francia' and 'la letra al duque de Bari'.",
     "language": "es",
     "state": "decoded, not read",
-    "reading_review": {"grade": "B", "by": "Brice Dudout (Claude Opus 5.5)", "date": "2026-11-12", "note": "12 Nov 2026, Brice Dudout (Claude Opus 5.5): ff. 141v-146v re-read sign by sign; phrases now build on many lines (pensar, Pascua, el restante, empresa, suspende, les dio tiempo, cardenal Petru[cci], asiento que, suspicion, pedir, engañados, sin au[d]oridad, conquistar, sin duda, restitucion, el auditor, es estrecho, escusa, escriva pidiendo, podra, sucediere, despedir), but about a fifth of the tokens are still open groups or letters without sense: 73.4% of tokens sure by the README rule (78.7% with the probable words that use context-only values, the contributor's count) (dudout/r9660_141v-146v_reading_reread.txt)"},
+    "reading_review": {
+     "grade": "B",
+     "by": "Brice Dudout (Claude Opus 5.5)",
+     "date": "2026-11-12",
+     "note": "12 Nov 2026, Brice Dudout (Claude Opus 5.5): ff. 141v-146v re-read sign by sign; phrases now build on many lines (pensar, Pascua, el restante, empresa, suspende, les dio tiempo, cardenal Petru[cci], asiento que, suspicion, pedir, engañados, sin au[d]oridad, conquistar, sin duda, restitucion, el auditor, es estrecho, escusa, escriva pidiendo, podra, sucediere, despedir), but about a fifth of the tokens are still open groups or letters without sense: 73.4% of tokens sure by the README rule (78.7% with the probable words that use context-only values, the contributor's count) (dudout/r9660_141v-146v_reading_reread.txt)"
+    },
     "note": "Re-read 23 Oct 2026 (b34, R9660_reread_log.md): no decipherment, copy or print reachable (seven DECODE records in RAH 9/27, none with a decipherment; f. 141r is marked 'Dup.da', the first copy not imaged; not in CSP Spain 2). The sessa1524 key values of passes 16, 17 and b23 applied (reading_r9660_b34.txt): hole rate of the decode 0.28 -> 0.21 (472 open groups or queried letters in 2,225 words). Only the first cipher paragraph of f. 141r builds sentences (R9660_reading.md, partial reading: 0.273 plain, 0.727 explicit holes). Blockers: about 100 unattested code groups (no-key-material); the court's decipherment leaves in the RAH volume (needs-physical-access); garbled spelled runs on ff. 141v-146v (not-attempted, a sign-by-sign re-transcription)."
    },
    {

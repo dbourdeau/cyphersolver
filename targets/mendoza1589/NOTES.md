@@ -1,5 +1,8 @@
 # Philip II to Bernardino de Mendoza, San Lorenzo, 7 September 1589 — the two letters of BnF Français 3641 (catalogue item 32) — **resolved 2026-09-17**
 
+Status: **read** for the two letters of 1589 (from the decipherments of 1589); **read in part** for the letter of Juan Andrea Doria of 1588 (33 of 47 cipher words, 70.2%), added on 1 January 2027
+Key state: partial (Cg.13)
+
 **Result.** Catalogue item 32 ("second letter of 7 Sep 1589, no. 6, only the first has a decipherment") is not an
 undeciphered letter. Français 3641 holds the two letters Philip II sent Mendoza that day, each twice: the sent
 original in the Spanish general cipher Cg.13 (Devos 1950; Tomokiyo "Cg.13 (1587)") and the 1589 decipherer's fair
@@ -82,6 +85,38 @@ way to absent himself without a new order, but attend to *los negocios con el cu
 *[designios\*]* and plots, since the route of their *[armada\*]*'s return is known well enough from prisoners; Mendoza
 is to keep up his *[lo]* and send word often, *y de creer es que entre ellos y el de Bearne se deven andar urdiendo
 malas cosas en [bem] de la [par]; todo importa entenderlo, y en particular sus armaçones.*
+
+## A letter of 1588, and four pairs from Simancas (1 January 2027)
+
+Folder `doria1588/`. Work of Carlos Ortega (coforfe) with Claude, issue #5938, CC BY 4.0; read in the PARES viewer. We did not open the scans.
+
+**The pairs.** Letters of Pedro de Mendoza, ambassador in Genoa, to Philip II, in Cg.13, with their decipherment of the time: Simancas, EST,LEG,1420,110-111 ([PARES 3552778](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3552778)), 1420,112 (3552952), 1421,45 (3552355) and 1421,78 (3552705); 41 lines, 677 signs (`pairs.tsv`, `pairs_decoded.txt`). Single words also from 1420,28, 1420,57 and 1421,4, where the cipher is struck through. By the contributor's measure the values printed before give 86.3% of the letters, the whole table 99.2%, and shuffled syllables 40.4% at best (200 tries); we did not repeat this. The pairs were copied with the decipherment in view. One sign, `ges` (armas), stays open in them.
+
+**New values** (`doria1588/key_additions.tsv`): 27 code words attested by a decipherment, of which `dun` *Inglaterra*, `tum` *fundamento* and `cor` *plática* had been proposals or open here; about twenty more signs for syllables. So in letter A the King writes *ponerlo en plática* and *el fundamento que esto puede tener*, and `dun` is England, as we had inferred. The 27 words keep the alphabetical order of the list in all their 351 pairs (contributor's count, not repeated).
+
+**The letter.** EST,LEG,1420,213 ([PARES 3554365](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3554365)), Juan Andrea Doria to Francisco de Idiáquez, Loano, 31 December 1588. A corsair, Julio de Juan, wants to take Bugia. Doria finds it necessary if the King means to go against Algiers at once; without that, the place could not be held against a fleet from the Levant. It was in the list of catalogue 745.
+
+Count (`doria1588/decode.py`, which also writes the key output, `decryption.txt`): 33 of 47 cipher words (70.2%). The holes are thirteen code words known only from the sense and from their place in the alphabetical list, and *tengo*, where the signs give *tengu*. The contributor counts 34. They are kept apart from the attested values in the key file (`inferred`).
+
+## Remaining gaps
+- thirteen code words of EST,LEG,1420,213 (`quen`, `ron`, `ne`, `cas`, `jin`, `lim`, `fu`, `bor`, `vin`, `jon`, `ga`, `xum`, `hen`) - blocker: workable; other letters of Pedro de Mendoza of 1588-89 with a decipherment may have them
+- *tengu* for *tengo* - blocker: illegible (a slip, or 79 for 78)
+- letters A and B: `fru`, `hon`, `gu`, `bu`, `com`, `Jam`, `lo`, `bem`, `par` - blocker: no-key-material (the Simancas table in Devos 1950 was not seen)
+
+## Escalation
+- [x] siblings: four pairs of 1588-89 in Simancas copied; single words from three more
+- [x] clear-pages: no decipherment of 1420,213 was found by the contributor
+- [x] known-keys: the partial table of this folder and Tomokiyo's fragment
+- [ ] print: Devos (1950) prints the whole table; not seen
+- [x] key-rebuild: 27 code words and about twenty signs added
+- [ ] retry: the thirteen words in other letters of 1588-89
+
+## Open avenues
+1. Look for the thirteen words in other letters of Pedro de Mendoza of 1588-89 with a decipherment.
+2. Devos, *Les chiffres de Philippe II* (1950), for the Simancas table.
+
+## Transcription doubts
+- 2 `79` (*tengo*) - read: gu, where the word needs go (78); checked: decode; left as it is.
 
 ## Sources and route
 

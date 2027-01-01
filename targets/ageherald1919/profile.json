@@ -1,0 +1,177 @@
+{
+ "schema_version": 1,
+ "target": "ageherald1919",
+ "title": "The Birmingham Age-Herald, 18 May 1919: Boy Scout Troop 50 prints its news in code",
+ "documents": [
+  {
+   "id": "1919-05-18",
+   "read": "read",
+   "shelfmark": "The Birmingham Age-Herald (Birmingham, Alabama), 18 May 1919, p. 9 (Library of Congress, Chronicling America, LCCN sn85038485)",
+   "year": 1919,
+   "date": "18 May 1919",
+   "country": "United States",
+   "route": "Boy Scout Troop 50 to the other troops of Birmingham, Alabama",
+   "language": "English",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment with the text."
+   },
+   "length": {
+    "tokens": 268,
+    "distinct": 23,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription_1919-05-18.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://tile.loc.gov/image-services/iiif/service:ndnp:au:batch_au_carver_ver01:data:sn85038485:00340582913:1919051801:0349/4040,940,740,600/full/0/default.jpg",
+    "image_quality": "good",
+    "notes": "Copied from the scan by the contributor (issue #5854), twice; the two copies agree in all 275 signs. The review compared it line by line: no difference; the four misprints are in the paper."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "A shift by thirteen places (what is now called ROT13), so the same alphabet serves for writing and for reading.",
+  "symbol_kind": "letters",
+  "distinct_symbols": 26,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "word_division": "kept"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "The contributor knows of no solution in print, and a web search found none (31 December 2026).",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Jacob Houtrouw set the task and sent the result; AI agents searched, copied, solved and wrote it up. No person has compared the reading with the scan.",
+  "tools": [
+   "search of machine text of newspapers (contributor)",
+   "test of 104 simple alphabets (contributor)",
+   "decode.py (this folder)",
+   "docs/_replay.py"
+  ],
+  "models": [
+   "Claude Opus 5.6 (contributor, as stated in issue #5854)",
+   "AI agent (review for the maintainers)"
+  ],
+  "first_date": "2026-12-31",
+  "last_date": "2027-01-01"
+ },
+ "solution": [
+  {
+   "date": "2026-12-31",
+   "kind": "literature search",
+   "what": "Found by a search of the machine text of the Library of Congress's newspapers (2,657 files) for lines whose words are dictionary words only in one of the simplest alphabets (contributor, issue #5854).",
+   "result": "worked",
+   "technique": [
+    "exhaustive search"
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "transcription",
+   "what": "Copied twice from the scan by AI agents of the contributor. The review compared it line by line: no difference.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "hypothesis",
+   "what": "Of 104 simple ways of writing this one gives 48 dictionary words out of 59, the next best 13 (contributor; the review applied the shift by script and got the same output).",
+   "result": "worked",
+   "technique": [
+    "exhaustive search"
+   ]
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "verification",
+   "what": "The review applied the key by script to every sign; decode.py --check and docs/_replay.py: 55 of 59 cipher words as the key gives them, every other word marked.",
+   "result": "worked"
+  },
+  {"date": "2027-01-01", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 268 tokens, 23 types, en-modern order 4: reading -2.674 per letter; random keys -7.442 (z 8.2); key annealed onto shuffled ciphertext best -4.439 (mean -4.531, z 21.5); annealer on the real text -2.674. Verdict: pass.", "result": "worked"}
+ ],
+ "outcome": {"validation": {"date": "2027-01-01", "model": "en-modern", "file": "validation.tsv", "tokens": 268, "types": 23, "tokens_per_type": 11.65, "score": -2.674, "nulls": {"random keys": {"n": 200, "mean": -7.442, "sd": 0.583, "max": -6.089, "z": 8.2, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -4.531, "sd": 0.086, "max": -4.439, "z": 21.5, "p": 0.1429}}, "power": -2.674, "verdict": "pass", "notes": "claimed per-occurrence score -2.674; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -2.674"}, 
+  "class": "read",
+  "first_break": true,
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "The rule was found from the letters alone (contributor).",
+  "key_evidence": "A shift by 13 places gives 55 of 59 words exactly; of 103 other simple rules the best gives 13 dictionary words (contributor).",
+  "key_file": [
+   "key.tsv"
+  ],
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 0.9322,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "55 of 59 cipher words (decode.py --check).",
+  "verification": ["key confirms", "statistical test"],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "houtrouw",
+    "role": "new cipher with solution",
+    "date": "2026-12-31",
+    "note": "Jacob Houtrouw (writing as Jake Tschakka), with Claude Opus 5.6: search, transcription, key, reading and translation (issue #5854).",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5854"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "four misprinted words",
+    "blocker": "illegible",
+    "detail": "canrles, cwas, leades, ratrol: the misprints are in the paper; no second printing is known"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "1919-05-18",
+    "label": "The Birmingham Age-Herald, 18 May 1919, p. 9",
+    "transcription": "transcription_1919-05-18.txt",
+    "decryption": "decryption_1919-05-18.txt",
+    "reading": "reading_1919-05-18.md",
+    "language": "en",
+    "state": "read",
+    "read_share": 0.9322,
+    "cipher_words": 59,
+    "holes": 4,
+    "summary": "Troop 50 reports its elections, its patrols and a tinfoil contest, and promises a prize to the scout who finds out the code.",
+    "note": "55 of 59 cipher words as the key gives them.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5854 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2027-01-01",
+     "note": "Plain news in full sentences; four misprints, two words left out by the paper. 55 of 59 words."
+    }
+   }
+  ]
+ }
+}

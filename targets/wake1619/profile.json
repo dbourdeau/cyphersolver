@@ -1,0 +1,174 @@
+{
+ "schema_version": 1,
+ "target": "wake1619",
+ "title": "Sir Isaac Wake to the Secretary of State, Turin, 27 September 1619: nine words left in figures in Cabala",
+ "documents": [
+  {
+   "id": "1619-09-27",
+   "read": "read",
+   "shelfmark": "Cabala, sive Scrinia Sacra (1654), pp. 180-182",
+   "year": 1619,
+   "date": "27 September 1619",
+   "country": "Savoy",
+   "route": "Turin; Sir Isaac Wake to the Secretary of State",
+   "places": {
+    "from": "Turin",
+    "to": "London"
+   },
+   "language": "English",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "printed edition"
+    ],
+    "source": "No decipherment with the text."
+   },
+   "length": {
+    "tokens": 57,
+    "distinct": 34,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription_1619-09-27.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://archive.org/details/cabalasivescrini00londiala",
+    "image_quality": "good",
+    "notes": "The nine words that the editor leaves in figures, as the contributor gives them from the page images (issue #5957). The review compared them with the machine text of the scan only: the page images did not open (two tries)."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic",
+   "nomenclator"
+  ],
+  "summary": "Two to five numbers in a row for each letter, in the order of the alphabet, and a number with a letter for persons and places.",
+  "symbol_kind": "digits and letters",
+  "distinct_symbols": 39,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "kinds": [
+    "names",
+    "places",
+    "titles"
+   ]
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "word_division": "kept"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "partial",
+   "where": "S. Tomokiyo has published Wake's alphabet of August 1619. The editor of Cabala explains the codes for persons and places in the margin and leaves the spelled words in figures; the editions of 1663 and 1691 do so too (contributor).",
+   "found": "during attempt",
+   "used": true
+  },
+  "inputs": [
+   "transcription",
+   "cleartext context",
+   "published key"
+  ],
+  "attack": "sibling key",
+  "human_role": "The contributor sent the result; AI agents copied, decrypted and wrote it up. No person is known to have checked it.",
+  "tools": [
+   "Python scripts (contributor)",
+   "decode.py (this folder)",
+   "docs/_replay.py"
+  ],
+  "models": [
+   "Claude Opus 5.6 (contributor, as stated in issue #5957)",
+   "AI agent (review for the maintainers)"
+  ],
+  "first_date": "2026-12-31",
+  "last_date": "2027-01-01"
+ },
+ "solution": [
+  {
+   "date": "2027-01-01",
+   "kind": "sibling key",
+   "what": "All nine words with S. Tomokiyo's table for Wake, August 1619. The contributor says that he had worked out the same values from the nine words before he found the table.",
+   "result": "worked",
+   "technique": [
+    "key matching"
+   ]
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "verification",
+   "what": "The review applied the key by script to every sign; decode.py --check and docs/_replay.py: 9 of 9 cipher words as the key gives them, every other word marked.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read",
+  "first_break": false,
+  "key": "recovered",
+  "method": "read with known key",
+  "method_basis": "Wake's alphabet is in print (Tomokiyo, Cryptiana).",
+  "key_evidence": "A table made from other letters gives all nine words without exception.",
+  "key_file": [
+   "key.tsv"
+  ],
+  "contribution": [
+   "transcription"
+  ],
+  "fraction_read": 1.0,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "9 of 9 cipher words (decode.py --check).",
+  "verification": [
+   "key confirms"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "alex4db",
+    "role": "new cipher with solution",
+    "date": "2027-01-01",
+    "note": "Alex4DB, with Claude Opus 5.6: the nine words (issue #5957).",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5957"
+   },
+   {
+    "who": "tomokiyo",
+    "role": "key or decipherment used",
+    "date": "2027-01-01",
+    "note": "S. Tomokiyo, Cryptiana: Isaac Wake's numerical cipher, 1619.",
+    "source": "https://cryptiana.web.fc2.com/code/strafford.htm"
+   }
+  ],
+  "gaps": [],
+  "texts": [
+   {
+    "doc": "1619-09-27",
+    "label": "Sir Isaac Wake to the Secretary of State, Turin, 27 September 1619",
+    "transcription": "transcription_1619-09-27.txt",
+    "decryption": "decryption_1619-09-27.txt",
+    "reading": "reading_1619-09-27.md",
+    "language": "en",
+    "state": "read",
+    "read_share": 1.0,
+    "cipher_words": 9,
+    "holes": 0,
+    "summary": "The Duke of Savoy has secretly sent Count Mansfeld 3,000 pistols in part payment and tried hard to hide it from the English agent, who is Wake himself.",
+    "note": "9 of 9 cipher words as the key gives them.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5957 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2027-01-01",
+     "note": "Both sentences are clear English and fit the affairs of 1619."
+    }
+   }
+  ]
+ }
+}

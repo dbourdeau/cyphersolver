@@ -211,11 +211,15 @@ def decode_telegram(doc_id: str) -> list[dict]:
     return trace
 
 
+# over 40%, but the text does not build whole sentences (README, read bar of 1 Jan 2027)
+HELD = {"657_1_p117"}
+
+
 def state_of(cipher_words: int, holes: int) -> str:
     exact = cipher_words - holes
-    if exact * 5 < cipher_words * 3:
+    if exact * 5 < cipher_words * 2:
         return "decoded, not read"
-    if exact / cipher_words >= 0.95:
+    if exact / cipher_words >= 0.75:
         return "read"
     return "read in part"
 
@@ -316,7 +320,7 @@ def audit(write: bool = False) -> dict:
             "exact": n_exact,
             "holes": n_holes,
             "read_share": share,
-            "state": state_of(total_w, n_holes),
+            "state": "decoded, not read" if doc_id in HELD else state_of(total_w, n_holes),
         }
 
     project("validation.tsv", "\n".join(val_lines) + "\n", write)
@@ -348,7 +352,6 @@ def audit(write: bool = False) -> dict:
             assert (t["cipher_words"], t["holes"], t["read_share"], t["state"]) == (
                 c["cipher_words"], c["holes"], c["read_share"], c["state"]
             ), (t, c)
-            assert "reading_review" not in t, f"reading_review must stay empty on {t['doc']}"
         counted = [c for c in counts.values() if c["state"] != "decoded, not read"]
         assert len(counted) == 2
         tot_exact = sum(c["exact"] for c in counted)

@@ -20,6 +20,22 @@ Each letter begins and ends in clear; the middle is in cipher. The decipherment 
 
 1650: the English republic does not recognise Cárdenas as ambassador and opens his post; his letter of credence comes at the end of December. He follows Cromwell's campaign in Scotland, the anger over the killing of the English Resident in Madrid, and the envoys of Portugal and France. 1653: the peace talks with the Dutch, Spanish silver taken by English ships, the Representative Body of July, and in December the end of Parliament and Cromwell as Lord Protector.
 
+## Two letters between Milan and Naples in table B (`caracena1650/`, issue #5963, 1 Jan 2027)
+
+Carlos Ortega (coforfe), with Claude; CC BY 4.0. Both letters have a clear copy of the time in the same bundle of Simancas; Brice Dudout had listed the two pairs in `targets/genes1643/NOTES.md`.
+
+| | cipher | clear copy | words | table B as it stood | with the added values |
+|---|---|---|---|---|---|
+| Marquis of Caracena, Milan, to the Count of Oñate, 31 December 1650 | EST,LEG,3637,33 ([PARES 3641213](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3641213)) | 3637,12 | 176 | 113 (64.2%) | 167 (94.9%) |
+| Count of Oñate, Naples, to Caracena, 9 January 1651 | EST,LEG,3637,39 ([PARES 3641240](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3641240)) | 3637,14 | 451 | 321 (71.2%) | 438 (97.1%) |
+
+- **What they say.** A French galley was burnt at Bastia and Genoa summons Juanetín Doria for it. Caracena asks for a show of strength. Oñate declines: Juanetín went on his own business, talks too much, and the King's arm should not serve his quarrels.
+- **What it means.** The cipher of the ambassador in London was also used between Milan and Naples. That it was a general cipher is inferred.
+- **Counts** are the review's, by an alignment with the clear copies; the contributor has 170 and 439. The added values come partly from these clear copies, so the last column is an edition, not a test.
+- **Cipher and clear copy differ** in four places: *convenga* (copy *conviniere*), *cite o trate* (*cite y trate*), *hacerlo* (*haciéndolo*), and *le* in *dicen le hicieron*, which only the copy has. The other words that miss are letters that differ (`caracena1650/words.tsv`).
+- **39 values for table B.** Added to `key_B.tsv` with their grade (firm, probable, once). On letters 11-37 the places without a value fall from 423 to 238 and the words given exactly rise from 4,234 to 4,412 (62.8% to 65.4%). `OT` *aviso* is weak: the copy joins several signs under this name, and 5 of 30 places fit.
+- **Images** not opened here.
+
 ## The two tables
 
 Both have written syllables that stand for another syllable with the same vowel, two-figure numbers in rows of five (the place gives a, e, i, o, u), single letters, and signs for whole words.
@@ -50,9 +66,9 @@ Review, with its own script: all 36 figures of the contributor's list come out t
 | | signs | without a value | letters given by the key | words given exactly |
 |---|---|---|---|---|
 | table A, letters 1-10 | 7,713 | 331 | 82.5% | 69.0% |
-| table B, letters 11-37 | 15,400 | 423 | 78.9% | 62.8% |
+| table B, letters 11-37 | 15,400 | 238 | 81.7% | 65.4% |
 
-This table is not a test: the tables were made from most of these letters.
+Before the 39 values of 1 January 2027 table B stood at 423, 78.9% and 62.8%. This table is not a test: the tables were made from most of these letters.
 
 ## What was checked
 
@@ -67,7 +83,7 @@ No earlier edition of the letters or of table B found by the contributor. Not se
 
 ## Remaining gaps
 
-- 102 of the 251 signs of table A (331 places) and 158 of the 397 of table B (423 places) have no value - blocker: workable (most stand once or twice; the word signs of table B need an alignment word by word)
+- 102 of the 251 signs of table A (331 places) and a part of those of table B (238 places) have no value - blocker: workable (most stand once or twice; the word signs of table B need an alignment word by word)
 - 198 doubtful or illegible words in the copies of the decipherments - blocker: workable (a second reader; 46 places stayed open after a second look at the images)
 - no translation of letters 6, 7, 19, 23-31, 34 and 35 - blocker: workable (all but letter 23 are now above 95%)
 

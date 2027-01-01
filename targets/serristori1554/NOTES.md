@@ -47,6 +47,14 @@ On c. 193v Serristori relays a report about ladders and bridges in Castro and a 
 
 On c. 193r ([reading_193r.md](reading_193r.md), [translation_193r.md](translation_193r.md)), Serristori outlines the plan to intercept French funds passing near Montefiascone, Porcena (on the border of [?Rome]) and Baccano (territory of Signor Paolo Giordano), involving Captain Francioso, the Cardinal and Signor [?Paolo] Santa Fiore, and Signor Alberto da [?Sipicciano]. The strict recto edition uses table B without modifying `key_B.txt`, applying 96 = *lo*, the existing table B polyphone 17 = *da* at L14 (*Giordano*) and L18 (*da*), the blind-confirmed figure 85 (*n*) for earlier 81 on L21 (*tanta*), and the checked dot mark 9^ = *su* on L11 (*in sul confino*). On L20, *[efetuassi]* stays bracketed because blind image inspection placed the dot on the preceding 6 rather than 10; *[ocasione]* (01 = *o*, L6) and *[burle]* (22 = *bu*, L15) stay bracketed because neither singleton table-B entry has another counted witness. In three places (c. 192v L3 with a dot over 0, c. 193r L11 and c. 193r L17), the figure group 706 appears in the phrase *di/a [?Roma]*; it remains bracketed without an external key. On c. 192v, c. 194r and c. 195r ([reading_short.md](reading_short.md), [translation_short.md](translation_short.md)), the three shorter passages amid clear text audit cleanly against table B directly: Cardinal Paris telling Carpi that Cardinal Ferrara will leave [?Rome] (192v, 25/29), Bernardo and […] de Serragli (194r, 21/27), and *l'Orso di Venetia* (195r, 4/4).
 
+## A further leaf in this key: MdP 418, c. 433r (1 January 2027)
+
+Archivio di Stato di Firenze, Mediceo del Principato 418, [c. 433r](https://archiviodistatofirenze.cultura.gov.it/iipsrv/iipsrv.fcgi?IIIF=/data/iip-data/asfi/mdp_carteggio_universale/418/0876_C_433_R.ptif/full/2000,/0/default.jpg), Bernardo Giusti to Duke Cosimo I, Rome, 30 January 1554. Two lines of figures end a clear sentence: "ma non si può er[r]are a cred[e]re parcamente", one cannot go wrong in believing them sparingly. Read: **6 of 8 cipher words (75.0%)**. The writer left out one letter in each of two words. Files: `c418_433r/`.
+
+Contributed by Yassin En Naimi (GitHub: yakinopilsindaco), with Claude: [issue #5836](https://github.com/dbourdeau/cyphersolver/issues/5836), CC BY 4.0. He read it with DECODE record R6065, a table of 1865 by P. D. Gabbrielli. The review found that it is the key of this folder: all 17 signs on the leaf have the same letters in `key_A.txt` and `key_B.txt`, which Craig Vander Galien had rebuilt from the gloss of 1552. So R6065 is most likely the full table of this cipher. Its syllables and word signs have not been compared with `key_B.txt`; that could close some of the 156 holes.
+
+Doubt: the contributor chose three figures between look-alike shapes, both 35 and the 30 in *parcamente*. If the shapes do not decide, *può* and *parcamente* are holes too, and the leaf has 4 of 8, read in part. Not checked: the leaf, the DECODE record and the contributor's shuffle test. The leaf was on a list of this project (`research/sweep_2026-11_asf_florence_2`), marked too short.
+
 ## Remaining gaps
 
 - Unsettled digits and dots on cc. 193r–v, including the blotted digit in the proposed Marta - blocker: illegible. The available images and transcriptions leave the disputed strokes unresolved.
@@ -55,6 +63,7 @@ On c. 193r ([reading_193r.md](reading_193r.md), [translation_193r.md](translatio
 - The name before de Serragli at c. 193v L10 and c. 194r L2 - blocker: no-key-material. The 511 and dotted 501 may be whole signs, and neither is explained by the reply.
 - Title or name at c. 195r - blocker: too-short. This isolated cipher phrase is insufficient to establish the Venetian referent.
 - Chancery decipherment of the original, MdP 3273 - blocker: needs-physical-access. The legation volumes are outside the digitized series.
+- MdP 418 c. 433r: two words in which the writer left out a letter (er[r]are, cred[e]re) - blocker: illegible; slips on the leaf.
 
 ## Escalation
 

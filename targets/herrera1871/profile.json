@@ -1,0 +1,196 @@
+{
+ "schema_version": 1,
+ "target": "herrera1871",
+ "title": "Governor Francisco Hernández y Hernández, Veracruz, to the Minister of War, 19 December 1871: \"Clave diputado Herrera\"",
+ "documents": [
+  {
+   "id": "9846 p. 156",
+   "read": "read",
+   "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.4/9846, PDF p. 156",
+   "date": "1871-12-19",
+   "year": 1871,
+   "country": "Mexico",
+   "route": "Veracruz -> Mexico City",
+   "places": {
+    "from": "Veracruz",
+    "to": "Mexico City"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "Clear text of the time: p. 268.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 58,
+    "distinct": 17,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_9846.pdf#page=156",
+    "image_quality": "good",
+    "notes": "Copied from the image by the contributor's agent. Not compared with the scan in the review. No person has checked it."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "Every letter but i is replaced by its neighbour in the Spanish alphabet: a, c, d, e and q to y by the next one, j to p by the one before; i becomes a.",
+  "symbol_kind": "letters",
+  "distinct_symbols": 17,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "word_division": "none"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "where": "Clear note of the time in the same file. The printed literature and DECODE were not searched.",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "cleartext context",
+   "known plaintext"
+  ],
+  "attack": "known plaintext",
+  "human_role": "tox5tox5 directed the work and posted it; the model found, copied and read the sheets. No person has checked the texts.",
+  "tools": [
+   "decode.py"
+  ],
+  "models": [
+   "Claude (Anthropic), version not stated"
+  ],
+  "first_date": "2027-01-01",
+  "last_date": "2027-01-01"
+ },
+ "solution": [
+  {
+   "date": "2027-01-01",
+   "kind": "key from source",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Contributor: An undated clear note with the same sentence is in the same file (9846 p. 268).",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "verification",
+   "what": "Repeated in the review by script: 13 of 14 cipher words straight from the key, 1 more from clear texts of the time, 0 holes.",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Statistical validation (docs/_validate.py): 58 tokens, 17 types, es-modern order 4: reading -2.45 per letter; Verdict: too short.",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "validation": {
+   "date": "2027-01-01",
+   "model": "es-modern",
+   "file": "validation.tsv",
+   "tokens": 58,
+   "types": 17,
+   "tokens_per_type": 3.41,
+   "score": -2.45,
+   "nulls": {},
+   "verdict": "too short",
+   "notes": "claimed per-occurrence score -2.45; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached n/a"
+  },
+  "class": "already solved",
+  "key": "partial",
+  "method": "key recovered based on adjacent plaintext",
+  "method_basis": "An undated clear note with the same sentence is in the same file (9846 p. 268).",
+  "key_file": "key.tsv",
+  "key_evidence": "The clear note on p. 268: the same sentence word for word. It is undated and lies far from the telegram.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "verification": [
+   "contemporary decipherment"
+  ],
+  "fraction_read": 1.0,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "decode.py --check: 14 of 14 cipher words; 13 straight from the key, 1 more from clear texts of the time, 0 holes.",
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "tox5tox5",
+    "role": "solution",
+    "date": "2027-01-01",
+    "note": "The readings and the key. With Claude (Anthropic); CC BY 4.0.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5904"
+   },
+   {
+    "who": "tox5tox5",
+    "role": "transcription",
+    "date": "2027-01-01",
+    "note": "Copies of the telegrams. With Claude (Anthropic); CC BY 4.0.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5904"
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "Clear copies and decipherments of the time in the files, for 9846 p. 156."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "9846 p. 156",
+    "label": "19 December 1871, Hernández y Hernández: the author of the rising at Tlapacoyan",
+    "state": "read",
+    "language": "es",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "reading_section": "## 19 December 1871, Hernández y Hernández: the author of the rising at Tlapacoyan",
+    "cipher_markup": "**",
+    "translation": "translation.md",
+    "summary": "José María Mata, he says, is without doubt the author of the rising at Tlapacoyan.",
+    "cipher_words": 14,
+    "holes": 0,
+    "read_share": 1.0,
+    "note": "13 of 14 cipher words straight from the key, 1 more from the clear text of the time, 0 holes.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5904 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2027-01-01",
+     "note": "Read in Spanish, clear and cipher together: whole sentences. Not compared with the scan in the review. No person has checked it."
+    }
+   }
+  ],
+  "notes": "No image in the repository; the scans are linked.",
+  "gaps": []
+ }
+}

@@ -111,7 +111,8 @@ def main():
 
     prof = json.loads((HERE / "profile.json").read_text(encoding="utf-8"))
     out = prof["outcome"]
-    assert out["fraction_read"] == round(folder_new / key_total, 3), out["fraction_read"]
+    # The folder share also holds turin1633/ (59 of 59 words, read from the decipherment of the time; turin1633/count.py).
+    assert out["fraction_read"] == round((folder_new + 59) / (key_total + 59), 3), out["fraction_read"]
     assert "620" in out["fraction_read_source"], "profile.json fraction_read_source must retain key-alone count"
     texts = {t["doc"]: t for t in out["texts"]}
     d118_t = texts["santa-cruz-c51-d118"]

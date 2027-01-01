@@ -112,10 +112,11 @@
   ],
   "models": [
    "Google Gemini (transcription, first decryptions)",
-   "Anthropic Claude (image check, four-row structure, exhaustive search, write-up)"
+   "Anthropic Claude (image check, four-row structure, exhaustive search, write-up)",
+   "Google Gemini in Antigravity (independent blind verification, 1 Jan 2027)"
   ],
   "first_date": "2026-12-15",
-  "last_date": "2026-12-16"
+  "last_date": "2027-01-01"
  },
  "solution": [
   {
@@ -193,6 +194,15 @@
    ],
    "what": "Structure-constrained control in recover.py: 20 shuffles of each text's groups (stretch lengths kept), each searched over all 456,976 four-row keys. Real best keys stand 7.9 and 8.7 sd above the shuffled best keys and above every one of them. docs/_validate.py (free value swaps among 73 types): underdetermined, recorded in outcome.validation.",
    "result": "worked"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "verification",
+   "technique": [
+    "manual reconstruction"
+   ],
+   "what": "Independent blind verification from all three native CEHM scans (posada p1/p2 and agosto p1): 155/156 primary exact (posada 90/90, agosto 65/66; 156/156 within blind alternatives). 3x zooms confirmed agosto L3.6 uncrossed 01 vs L6.7 crossed 07 and posada 41/25. Verified 73/73 cyclic four-row key entries (0 mismatches; noting 01-04 sit in row 1 and 00 in row 4) and clean replay.py / docs/_replay.py runs (exit 0).",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -240,7 +250,8 @@
   "fraction_read_source": "replay.py counts the words inside ⟦⟧. A word with a supplied letter is a hole; so is a word whose start lies on the missing form, and a word using a table row that the cipher alone cannot fix.",
   "verification": [
    "statistical test",
-   "historical consistency"
+   "historical consistency",
+   "independent verification"
   ],
   "key_evidence": "Both keys follow the same four-row structure, recovered here and not assumed in the readings; for Posada the exhaustive search over all four-row keys returns the table as its unique maximum. The 1918 Clave Atoyac (targets/atoyac1918) has the same build: a cyclic alphabet on 01-26 with extra rows. Structure-constrained control (recover.py): the same groups shuffled 20 times and searched over all four-row keys give a best score per window of -4.82 ± 0.30 (Posada; max -4.12) and -4.93 ± 0.33 (8 August; max -4.48), against -2.44 and -2.07 for the real texts (z 7.9 and 8.7). The generic docs/_validate.py test, which lets any two of 73 types swap values, is underdetermined on 156 tokens.",
   "provenance": "contributed",
@@ -267,6 +278,12 @@
     "role": "solution",
     "date": "2026-12-16",
     "note": "William Williams, with Google Gemini and Anthropic Claude. Blind check by the contributor (reader 1)."
+   },
+   {
+    "who": "kubafracek",
+    "role": "verification",
+    "date": "2027-01-01",
+    "note": "Independent blind verification of all three CEHM scans (posada 90/90, agosto 65/66 exact and 66/66 incl. blind alts), 3x 01/07 zoom check, 73/73 four-row key formula check, and replay re-runs (with Gemini in Antigravity)."
    }
   ],
   "texts": [

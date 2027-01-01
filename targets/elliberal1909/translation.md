@@ -16,7 +16,7 @@ From 7.30 to 8.30 [plagran]: that is not where you go. If you were as you [ought
 
 ## 1909-09-30. El Liberal, p. 6
 
-It does not [surprise] me: no 2nd, and visits. But since the [balconies] were closed, I [adore] you, [furious] love, my lovely.
+It does not [surprise] me: no 2nd, and visits. But since the [balconies] were closed, I [adore] you, furious love, my lovely.
 
 ## 1909-10-04. El Liberal, p. 6
 
@@ -76,11 +76,11 @@ On the 28th I would have seen you [if] you put the signal *do* that early, the s
 
 ## 1909-12-31. El Liberal, p. 4
 
-Grandma!! Were it not for the grief that goes with the circumstances, I would tell you many things. You do not know how glad I am, and I wish the baby may be happier than his step-grandfather is. Sunday, first and at 9, in case L can go to [mass], that is, S. Ever yours with [all] my soul.
+Grandma!! Were it not for the grief that goes with the circumstances, I would tell you many things. You do not know how glad I am, and I wish the baby may be happier than his step-grandfather is. Sunday, first and at 9, in case L can go to mass, that is, S. Ever yours with all my soul.
 
 ## 1910-04-03. El Liberal, p. 4
 
-I take a moment after lunch to write you this, telling you once more how immense my love is, [queen] of my soul.
+I take a moment after lunch to write you this, telling you once more how immense my love is, queen of my soul.
 
 ## 1910-04-17. El Liberal, p. 4
 
@@ -108,7 +108,7 @@ Good day! Is this going to last [long]? You are [showing yourself] too much.
 
 ## 1910-05-07. El Liberal, p. 4
 
-8th, on the upper tram, because the other one, with its windows open, is far too exposed. H is unwell, and with as much despair in [the] soul as love in the heart. Do not [...] in a good [manner].
+8th, on the upper tram, because the other one, with its windows open, is far too exposed. H is unwell, and with as much despair in [the] soul as love in the heart. Do not [...] in a good manner.
 
 ## 1910-05-08. El Liberal, p. 4
 
@@ -145,3 +145,19 @@ As 2nd signal, street; I was there until 9; I left upset, because I supposed tha
 ## 1910-09-16. El Liberal, p. 4
 
 Roca keeps on [visiting], so that you see [things] as in the last days. [...] a little better. I adore you madly, my life; I send you a thousand kisses.
+
+## 1910-10-03. El Liberal, p. 4
+
+Two [nights] without seeing you; [is] that all right now? Do you forget me? Or I wait for [you], S; yours with [delirium]. (The sense of *ese* is not sure.)
+
+## 1910-10-04. El Liberal, p. 4
+
+Just when I [most] long to see you, luck [makes sport] of me; last night I longed for it, to know what you did.
+
+## 1910-10-19. El Liberal, p. 4
+
+This morning they are laying the mats [in] S; I warn you so that you do not go; in the afternoon S is free. I adore you.
+
+## 1910-10-27. El Liberal, p. 4
+
+Another day your absence would not have mattered to me as much as yesterday, for several reasons. As [wretched] as ever.

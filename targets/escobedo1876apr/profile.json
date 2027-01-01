@@ -36,6 +36,41 @@
     "source": "Transcribed from 220 DPI render and high-resolution crop of Memórica México scan of AHSEDENA XI/481.4/10833, PDF p. 631.",
     "image_quality": "good"
    }
+  },
+  {
+   "id": "11288 p. 232",
+   "read": "read in part",
+   "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.4/11288, PDF p. 232",
+   "date": "1876-09-05",
+   "year": 1876,
+   "country": "Mexico",
+   "route": "Zacatecas -> Mexico City",
+   "places": {
+    "from": "Zacatecas",
+    "to": "Mexico City"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false
+   },
+   "length": {
+    "tokens": 81,
+    "distinct": 18,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription_5892.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11288.pdf#page=232",
+    "image_quality": "good",
+    "notes": "Copied from the image by the contributor's agent. Not compared with the scan in the review. No person has checked it."
+   }
   }
  ],
  "system": {
@@ -81,7 +116,7 @@
   ],
   "sessions": 1,
   "first_date": "2026-12-28",
-  "last_date": "2026-12-28"
+  "last_date": "2027-01-01"
  },
  "solution": [
   {
@@ -108,6 +143,12 @@
    ],
    "what": "Verified mechanical replay (64/66 mapped, 2 unmapped clerk slips 'o' and 'z', 0.0% unmarked diff) and 5,000-trial Spanish trigram permutation control (Z = +4.95, 1/5000).",
    "result": "worked"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "verification",
+   "what": "1 more telegram(s) (issue #5892) run through the key by script: 10 of 15 cipher words straight from the key, 0 more from the clear texts of the time, 5 holes.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -116,7 +157,10 @@
   "first_break": false,
   "method": "key recovered from ciphertext-only",
   "method_basis": "All 16 attested entries of 'Clave gral. Martínez' were recovered from the 66-token ciphertext and its clear Spanish frame, yielding coherent Spanish reporting Porfirio Díaz's 2 April 1876 capture of Matamoros and orders to march via Juchipila to Zacatecas (Z = +4.95, 1/5000).",
-  "key_file": "key.tsv",
+  "key_file": [
+   "key.tsv",
+   "key_5892.tsv"
+  ],
   "contribution": [
    "transcription",
    "key recovered"
@@ -140,12 +184,26 @@
     "date": "2026-12-23",
     "source": "research/hunt_2026-12-23/mexico/held.json",
     "note": "Recovered the key from the ciphertext and noted a draft reading on 23 December 2026."
+   },
+   {
+    "who": "tox5tox5",
+    "role": "solution",
+    "date": "2027-01-01",
+    "note": "The readings. With Claude (Anthropic); CC BY 4.0.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5892"
+   },
+   {
+    "who": "tox5tox5",
+    "role": "transcription",
+    "date": "2027-01-01",
+    "note": "Copies of the telegrams. With Claude (Anthropic); CC BY 4.0.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5892"
    }
   ],
-  "fraction_read": 0.7143,
+  "fraction_read": 0.6897,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "10 of 14 cipher words exact with key.tsv; a word with a corrected or supplied letter counts as a hole.",
+  "fraction_read_source": "10 of 14 cipher words exact with key.tsv; a word with a corrected or supplied letter counts as a hole. | With the telegrams added on 1 January 2027 (decode_5892.py --check: 10 of 15 cipher words): 20 of 29.",
   "verification": [
    "statistical test",
    "historical consistency"
@@ -196,13 +254,42 @@
      "date": "2026-12-28",
      "note": "Decrypted again with key.tsv: 10 of 14 words exact, 4 corrected. Not compared with the scan (file of 400 MB)."
     }
+   },
+   {
+    "doc": "11288 p. 232",
+    "label": "5 September 1876, Cabrera: a state of siege is needed",
+    "state": "read in part",
+    "language": "es",
+    "transcription": "transcription_5892.txt",
+    "decryption": "decryption_5892.txt",
+    "reading": "reading_5892.md",
+    "reading_section": "## 5 September 1876, Cabrera: a state of siege is needed",
+    "cipher_markup": "**",
+    "translation": "translation_5892.md",
+    "summary": "Even the authorities make or protect the revolution; he wants a state of siege.",
+    "cipher_words": 15,
+    "holes": 5,
+    "read_share": 0.667,
+    "note": "10 of 15 cipher words straight from the key, 5 holes.",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #5892 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2027-01-01",
+     "note": "Read in Spanish, clear and cipher together: the sense is clear, with gaps or doubtful words. Not compared with the scan in the review. No person has checked it."
+    }
    }
   ],
   "gaps": [
    {
     "item": "four words with a corrected sign ([fue], o[c]upado, [q]ue, Juc[h]ipila)",
-    "blocker": "workable",
-    "detail": "the four signs need a second look on the scan, noted down before the key is used"
+    "blocker": "illegible",
+    "detail": "The wrong signs stand on the only copy known (scan looked at again on 29 December 2026); no clear text of the time was found."
+   },
+   {
+    "item": "11288 p. 232: 5 of 15 cipher words",
+    "blocker": "illegible",
+    "detail": "garbled on the only copy known; no clear text of the time was found for them"
    }
   ]
  }

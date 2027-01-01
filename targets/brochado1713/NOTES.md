@@ -1,6 +1,6 @@
 # brochado1713: José da Cunha Brochado to D. Luís da Cunha, London, 22 December 1713 (Carta 134)
 
-Status: decoded, not read. 11 of 15 enciphered words come straight from the key's first values (73%); four words need
+Status: read in part, with open avenues (bar of 40% of 1 Jan 2027). 11 of 15 enciphered words come straight from the key's first values (73%); four words need
 a second value of a sign or a correction (*ceder*, *do*, *seu*, *tallento*). Recounted after review (31 Dec 2026): the
 first count (14 of 15) took second values as read, which the README does not allow.
 Method: key recovered based on plaintext from external sources (the "Decifrada" pairs in the same volume's appendix
@@ -13,7 +13,7 @@ Torre do Tombo, Manuscritos da Livraria 638, PT/TT/MSLIV/0638,
 [DigitArq](https://digitarq.arquivos.pt/documentDetails/7049343e7af44ba7b4ec18e74e1b2cd7): an 18th-century copy of
 Brochado's letters from London (1712-1713) to D. Luís da Cunha, plenipotentiary at Utrecht. Cipher passages stand in the
 text as dotted groups of numbers and letters. The appendix (images m0279-m0296, "Cartas em cifra ... decifradas")
-gives cipher and "Decifrada" for 34 passages of 28 letters; Carta 134 (images m0275-m0277, signed "Londres 22 de
+gives cipher and "Decifrada" for 38 passages of 27 letters (`appendix_pairs.tsv`), and the clear text of Carta 123; Carta 134 (images m0275-m0277, signed "Londres 22 de
 Dezembro 1713") is not among them. The scans are linked, not copied.
 
 [Transcription](transcription.txt) · [key](key.tsv) · [values](decryption.txt) · [Portuguese](reading.md) ·
@@ -89,3 +89,15 @@ this passage deciphered is not known.
 2. Compare BL Add MS 20819 or the Academia copy: another copy would show whether the copyist slipped in `5.z.x.d.12`.
 3. Every other cipher passage of this volume has its Decifrada (Gemini's full sweep, 30 Dec 2026); the four manuscript
    volumes of Brochado's letters at the Biblioteca Pública Municipal do Porto may hold more Key 2 passages.
+
+## Appendix pairs (added 31 Dec 2026, as asked in the review of #5645)
+
+`appendix_pairs.tsv` lists the 38 cipher passages of the appendix (m0280–m0294) with the clerk's "Decifrada" under each: Carta, image,
+cipher as written, Decifrada as written, and who checked it. All 38 were checked on the full-width scans (31 Dec 2026); m0295–m0296 are clear text only.
+- A first copy by another model (Gemini) was corrected in about 25 places, mostly "f" written for "ff" and single numbers (Carta 13 sign 2 is 4;
+  Carta 70 has 310; Carta 79 has 55.24). The page reads Carta 30 and Carta 58 where the first copy had 36 and 52.
+- Carta 74: single f and the long ff-like stroke are hard to tell apart; marked in the table.
+- Use: known plaintext for key.tsv, and a test of it. Run over the 22 pairs of m0287–m0294, the key gives most of each Decifrada. It differs where a sign has no
+  value yet, where the clerk changed the wording, and in some single letters. The pairs suggest values for 28 (di), 107/108 (Rainha), 552 (Thesoureiro), 596 (Enviado), 521 (Hollanda). These are not yet in key.tsv.
+- The pairs give no second case of 20 = d (only Carta 79) and none of the double-crossed tt as a single l (its one case is *intelligencia*, ll),
+  so the count of 11 of 15 words stays (review, 1 Jan 2027; the scans were not opened).

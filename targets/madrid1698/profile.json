@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "target": "madrid1698",
- "title": "Madrid to the Bavarian envoy in Vienna, 9 May and 5 June 1698 (BayHStA Gesandtschaft Wien 115): letters already known in clear, homophonic key rebuilt from the decipherment of the time and tested on pages kept out and on the second letter",
+ "title": "The Bavarian court's number cipher, 1698 and 1702: two letters from Madrid (BayHStA Gesandtschaft Wien 115) and the Elector Max Emanuel to Count Monasterol, 8 November 1702 (Nationaal Archief, The Hague)",
  "documents": [
   {
    "id": "letter",
@@ -74,6 +74,41 @@
     "image_quality": "good",
     "notes": "Numbers copied by one Claude agent, the letters above them by another, neither with the key or the other copy. ? marks a doubtful number or letter."
    }
+  },
+  {
+   "id": "1702nov",
+   "read": "read",
+   "shelfmark": "Nationaal Archief, The Hague, States General, 1.01.02 inv. 6586, scans 102-103 (a sheet printed in 1703)",
+   "date": "8 November 1702",
+   "year": 1702,
+   "country": "Bavaria",
+   "route": "Ehingen -> Paris; Max Emanuel, Elector of Bavaria, to Count Monasterol",
+   "places": {
+    "from": "Ehingen",
+    "to": "Paris"
+   },
+   "language": "French",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "printed edition"
+    ],
+    "source": "A clear copy in Munich was printed in 1888 (Vogüé, Villars d'après sa correspondance, vol. 2, Appendice no. 29, pp. 238-240); found by the contributor after the reading.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 1378,
+    "distinct": 67,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription/1702nov.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://service.archief.nl/iip/iipsrv?IIIF=e4/4b/47/4b/ad/c0/44/d9/94/60/dc/a0/73/ac/d1/77/803f7d4d-0ba7-4d98-b6db-6bfb09857f9e.jp2/full/2800,/0/default.jpg and https://service.archief.nl/iip/iipsrv?IIIF=e4/4b/47/4b/ad/c0/44/d9/94/60/dc/a0/73/ac/d1/77/c6cd95a9-45fd-44e5-bb17-af6d55e8791b.jp2/full/2800,/0/default.jpg",
+    "image_quality": "good",
+    "notes": "Copied by the contributor (issue #5845). The review compared the top 27 lines of scan 102 right: no difference. The rest was not compared."
+   }
   }
  ],
  "system": {
@@ -122,7 +157,8 @@
    "verification/tools/final_key.py",
    "verification/tools/check_reading.py",
    "verification/june/tools/test_june.py",
-   "verification/june/tools/build_june.py"
+   "verification/june/tools/build_june.py",
+   "replay.py"
   ],
   "models": [
    "claude-opus-5-6",
@@ -130,7 +166,7 @@
   ],
   "sessions": 1,
   "first_date": "2026-12-24",
-  "last_date": "2026-12-24"
+  "last_date": "2027-01-01"
  },
  "solution": [
   {
@@ -182,15 +218,33 @@
    "kind": "reading",
    "what": "June letter divided into words, 314 enciphered words checked against the key by program; 68 f and 78 q added after the test.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "solver",
+   "technique": [
+    "automated search (unspecified)"
+   ],
+   "what": "Letter of 8 November 1702: key found by the contributor from the numbers alone, without knowledge of this folder (issue #5845). The clear copy printed in 1888 was found after the reading was sealed; seal and solver runs not checked.",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "The table for 1702 compared by program with every key file here: 57 of 57 letter numbers in common with key_june.tsv are equal. The key applied by script to 1,378 numbers gives the contributor's output; 244 of 269 words as the key gives them. The text in Vogüé (1888), no. 29, agrees sentence by sentence.",
+   "result": "worked"
   }
  ],
  "outcome": {
   "class": "already solved",
   "key": "recovered",
   "method": "key recovered based on adjacent plaintext",
-  "method_basis": "Each value is the letter most often written above the number at the time.",
+  "method_basis": "1698: each value is the letter most often written above the number at the time. 1702: the same key was found again from the numbers alone by Jacob Houtrouw, who did not know of this folder (see parts).",
   "first_break": false,
-  "key_evidence": "verification/key_tested.tsv on three pages kept out: 750 of 753 numbers (0.996), best of 200 shuffled keys 0.248. The copyist saw the letters above. The values also follow a regular alphabetical plan that the program was not told. Freeze local only. The same key, unchanged, on the letter of 5 June 1698: 1,576 of 1,625 (0.970), best shuffled 0.390, numbers and letters copied by two agents.",
+  "key_evidence": "verification/key_tested.tsv on three pages kept out: 750 of 753 numbers (0.996), best of 200 shuffled keys 0.248. The copyist saw the letters above. The values also follow a regular alphabetical plan that the program was not told. Freeze local only. The same key, unchanged, on the letter of 5 June 1698: 1,576 of 1,625 (0.970), best shuffled 0.390, numbers and letters copied by two agents. The letter of 1702, solved from its numbers alone without knowledge of this folder, gave the same table: 57 of 57 letter numbers that both tables have are equal.",
   "contribution": [
    "transcription",
    "key recovered"
@@ -212,6 +266,20 @@
     "role": "key or decipherment used",
     "date": "1698",
     "note": "letters above the numbers; the key was taken from them"
+   },
+   {
+    "who": "houtrouw",
+    "role": "new cipher with solution",
+    "date": "2026-12-31",
+    "note": "Jacob Houtrouw (writing as Jake Tschakka), with Claude Opus 5.6: the letter of 8 November 1702 found, copied, its key found from the numbers alone, read and translated (issue #5845).",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5845"
+   },
+   {
+    "who": "vogue",
+    "role": "prior solution",
+    "date": "1888",
+    "note": "Melchior de Vogüé printed the letter in clear in 1888 from a copy in Munich (Villars d'après sa correspondance, vol. 2, no. 29), without a word about the cipher.",
+    "source": "https://archive.org/details/villarsdaprssa02vog"
    }
   ],
   "gaps": [
@@ -229,6 +297,11 @@
     "item": "writer and recipient by name",
     "blocker": "workable",
     "detail": "no signature or address on these images"
+   },
+   {
+    "item": "1702: 25 words with a wrong or missing number in the sheet of 1703",
+    "blocker": "needs-physical-access",
+    "detail": "the intercepted letter itself; the copy printed in 1888 gives every one of these words"
    }
   ],
   "texts": [
@@ -238,7 +311,13 @@
     "transcription": "transcription/letter.txt",
     "decryption": "decryption/letter.txt",
     "contemporary": "reading/letter.md",
-    "reading_review": {"grade": "A", "by": "PR review of #3614 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-24", "note": "Connected French throughout, letter and six notes, with the slips of the writer marked. It is the text written above the numbers in 1698; the key gives the same letters. check_reading.py and the key test rerun, same results. Not compared with the scan."},
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #3614 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-24",
+     "note": "Connected French throughout, letter and six notes, with the slips of the writer marked. It is the text written above the numbers in 1698; the key gives the same letters. check_reading.py and the key test rerun, same results. Not compared with the scan."
+    },
     "language": "fr",
     "reading": "reading/letter.md",
     "translation": "reading/letter_en.md",
@@ -252,15 +331,59 @@
     "transcription": "transcription/june.txt",
     "decryption": "decryption/june.txt",
     "contemporary": "reading/june.md",
-    "reading_review": {"grade": "A", "by": "PR review of #3614 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-24", "note": "Connected French throughout, with the slips of the writer marked. It is the text written above the numbers in 1698; the May key, unchanged, gives 1,576 of 1,625 numbers in our rerun. One word of the clear stays open. Not compared with the scan."},
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #3614 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-24",
+     "note": "Connected French throughout, with the slips of the writer marked. It is the text written above the numbers in 1698; the May key, unchanged, gives 1,576 of 1,625 numbers in our rerun. One word of the clear stays open. Not compared with the scan."
+    },
     "language": "fr",
     "reading": "reading/june.md",
     "translation": "reading/june_en.md",
     "state": "read",
     "summary": "The same agent on the divided court of Madrid, the right of the Electoral Prince to the Spanish succession, the French offer of help for Ceuta, declined, and Harrach's dealings. Deciphered at the time.",
     "note": "The text is that of 1698, written above the numbers; word division and marks are ours."
+   },
+   {
+    "doc": "1702nov",
+    "label": "Max Emanuel, Elector of Bavaria, to Count Monasterol in Paris, Ehingen, 8 November 1702",
+    "transcription": "transcription/1702nov.txt",
+    "decryption": "decryption/1702nov.txt",
+    "reading": "reading/1702nov.md",
+    "translation": "reading/1702nov_en.md",
+    "language": "fr",
+    "state": "read",
+    "read_share": 0.9071,
+    "cipher_words": 269,
+    "holes": 25,
+    "summary": "Villars has not crossed the Black Forest, and Paris suspects the Elector. He blames the envoy Ricous and asks for troops, or for a large sum in coin by way of Switzerland: otherwise he will lose his troops, his states, his liberty or his life. In print in clear since 1888.",
+    "note": "244 of 269 cipher words as the key gives them; the other 25 stand in the copy printed in 1888, but that is not counted here.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5845 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2027-01-01",
+     "note": "Connected French; the mended words and the order of the leaves agree with the copy printed in 1888."
+    }
    }
   ],
-  "key_file": "key.tsv"
+  "key_file": [
+   "key.tsv",
+   "key_june.tsv",
+   "key_1702.tsv"
+  ],
+  "parts": [
+   {
+    "label": "two letters from Madrid, 9 May and 5 June 1698",
+    "method": "key recovered based on adjacent plaintext",
+    "extent": "complete"
+   },
+   {
+    "label": "Max Emanuel to Monasterol, 8 November 1702",
+    "method": "key recovered from ciphertext-only",
+    "extent": "complete"
+   }
+  ]
  }
 }

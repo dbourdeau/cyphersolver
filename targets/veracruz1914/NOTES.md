@@ -1,6 +1,6 @@
 # One report from the Veracruz front in two tables, 28 April 1914 (CEHM DLXXIII.2.41.1-41 and 2.41.19-41; catalogue 1468)
 
-Status: read in part (17 Dec 2026). Cipher words, sure words only (strict count of the read bar): Clave nº 99 16 of 19,
+Status: read (bar of 75% of 1 January 2027; before that read in part). Cipher words, sure words only (strict count of the read bar): Clave nº 99 16 of 19,
 the presidential table 26 of 32; 42 of 51 in all (0.824). Each text is under 40 cipher words but has more than two
 holes, so the floor for short texts does not apply. Key recovered based on plaintext from external sources (each
 table from the other telegram's clear words); key state: partial (6 groups with no value).
@@ -87,7 +87,7 @@ supplied letter is a hole).
   *da*, where 153 *ba* is wanted); m[u]ertos (102-48-75-140, u left out); [..]pla[..]; colu[m]na (129-18-141-27, m left
   out); the group 79 before *Maass*. 26 of 32 (0.8125).
 
-Both texts are under 40 cipher words; the floor allows 2 holes, and they have 3 and 6, so both are read in part. The PR
+Both texts are under 40 cipher words; the floor allows 2 holes, and they have 3 and 6, so both were read in part until 1 January 2027, when the bar became 75%. The PR
 and its review counted 2 holes each: the review did not count d[o]s and colu[m]na as holes, and the two p.1 figures
 were transcribed as the sense wants (141, 153), not as written. *Fuerzas enemigo* (2.41.19-41 p.2) is the key's output,
 the writer's agreement, and is read as written.
@@ -105,7 +105,7 @@ and 2.41.19-41 p.2. No independent person's transcription exists; the PR's (`pr2
 - 128 struck (2.41.19-41 p.2, 48-51-~~128~~-113, *rechazada*) - read: {struck}; checked: image, decode, transcription (PR omits it); the writer began re-c and corrected to re-ch (113).
 - blot (2.41.19-41 p.3, before 98-3-140, *dos*) - read: {blot}; checked: image, decode, transcription (PR omits it); an inked-out group.
 - 98 (2.41.19-41 p.3, *dos*) - read: 98; checked: image, decode, transcription (PR: 98); next to the blot; the second figure could be 6 (96 = a), but 98 = d gives *dos*, the only *d* of the table, and the parallel has *dos mil*.
-- 141 (2.41.19-41 p.2, Fuerzas 51-141-51-117-56) - read: 141; checked: image, decode, transcription (PR: 141); the first 1 may run into the dash (it could be read 41, *ri*); the decode settles 141.
+- 141 (2.41.19-41 p.2, Fuerzas 51-141-51-117-56) - read: 141; checked: image, decode, transcription (PR: 141); the first 1 may run into the dash (it could be read 41, *ri*); the decode settles 141. A second AI reader (1 Jan 2027) had the same doubt. If the doubt is counted, *enemigo* is a hole and the folder has 41 of 51 words (80.4%) instead of 42 (82.4%); the state does not change.
 - 58 (2.41.19-41 p.2, 33-111-31-27-58) - read: 58; checked: image, decode (no value either way), transcription (PR: 58); the last figure could be 6 (56 = *go*); no value either way, the word is a hole.
 - 127 (2.41.19-41 p.1, *hoy*) - read: 127; checked: image, decode, transcription (PR: 127); the 7 is written over another figure (4?).
 - 96 (2.41.19-41 p.1, 27-141-60-71-96, *Antigua*) - read: 96; checked: image, decode, transcription (PR: 96); could be 26; both are *a*.
@@ -143,3 +143,25 @@ cd targets/veracruz1914/pr2592 && python scripts/verify_rosetta.py   # the contr
 agp1p7 (Feng-Yi (Hamilton) Wang), with an AI model: the pairing, both tables, both transcriptions and decryptions
 (PR #2592). Maintainers' review and intake (AI agents, Anthropic Claude Opus 5.5): checks of the scans, the counts, the
 sibling test and this write-up. No person has checked the scans.
+
+## Independent verification (1 January 2027)
+
+(Maintainers' note, 1 Jan 2027: this section is the contributor's account. The blind copy itself was not submitted, so the comparison cannot be repeated from the folder. The reading and the transcription were made by an AI model. In the review the scripts gave the figures below; the scans were not opened.)
+
+Performed an independent blind verification directly from all six native CEHM-Carso scans (`1503×2056` each):
+- `DLXXIII.2.41.1-41` (`clave99`): p. 1 (`1cce76121bb20fcd3799625ec4de5080cb50bdc7d532d7266efe10118003f53e`), p. 2 (`d8cee43be0d41e936a2415fdb3d1f95654e47648588670ea2bc52b2eb1c8f46b`), p. 3 (`7024a4cc467df8ab427d711c71e806e13d165bbec9881df365aea3485b63eaf2`)
+- `DLXXIII.2.41.19-41` (`huerta`): p. 1 (`05183c4c7492b11d328720f91a22007b070d7fffbb4e21c02ec9bca4bf455d47`), p. 2 (`3597e1178dd9bff50eb4325c7300bdb0e87a7ea85f4d1801a4a7c102b6a53800`), p. 3 (`0da49a58856f44e536d34fd1561000c5cda8ae3e7ecc74b63c504c2952d683ee`)
+
+Generated contrast-enhanced pencil crops of all six pages, froze `blind_transcription.txt` before opening any repository transcription, key, or reading file, and left all existing contributor files untouched.
+
+- **Cipher transcription (`235/237` primary exact; `236/237` within blind alternatives):**
+  - **`clave99` (`2.41.1-41`, 3 pages):** **`82/82` exact match (`100.0%`)**, `0` discrepancies.
+  - **`huerta` (`2.41.19-41`, 3 pages):** **`153/155` primary exact (`98.7%`)**, `154/155` within blind alternatives (`99.4%`). Only two differences:
+    - `p1 L2.3` (`Veracruz`): repo **`74`** vs. blind `14[74]` — 3× zoom confirms **`74`** (short horizontal top bar + downstroke).
+    - `p2 L7.2` (`Fuerzas 51-141-51-117-56`): repo **`141`** vs. blind **`41`** — **flagged palaeographic finding:** at 3× contrast-enhanced zoom, the sheet visibly shows `-51-41-51-117-56` with **no distinct leading `1` stroke** after the horizontal dash (the second `51` is also overwritten). While context and the parallel text clearly intend `141` (`n` in `enemigo`), the written figure reads `41` (apparent dropped `1` slip by the writer, analogous to `151` and `154` on p. 1).
+- **Intake corrections independently confirmed:** My blind reading independently read **`151`** (`huerta` p. 1, `tuviero[n]`) and **`154`** (`huerta` p. 1, `ca[ba]llería`), and 3× zooms confirmed both clearly, validating the intake's correction of PR #2592 (`141`/`153`). All three struck/blotted groups (`{struck}` on p. 1 after `102-48`, struck `128` on p. 2 before `113`, `{blot}` on p. 3 before `98`) are visually confirmed.
+- **Replay & Rosetta script re-runs (`python -B`):**
+  - `targets/veracruz1914/replay.py`: exit `0` — `clave99 82 groups, 16 of 19 cipher words, holes = 3 ['[..]pla[..]', 'd[o]s', '[..]']`; `huerta 155 groups, 26 of 32 cipher words, holes = 6 ['tuviero[n]', 'ca[ba]llería', 'm[u]ertos', '[..]pla[..]', 'colu[m]na', '[..]']`; `42/51 sure`.
+  - `docs/_replay.py veracruz1914`: exit `0` — `49` words: `44` exact (`89.8%`), `5` marked, `0` unmarked, `6` open codes; `231` units: `228` exact (`98.7%`), `3` marked, `0` unmarked, `6` open codes; `result: reproduces (every difference marked)` (`replay.json` / `replay.tsv` restored after running).
+  - `targets/veracruz1914/pr2592/scripts/verify_rosetta.py`: exit `0` — `Clave nº 99 key entries: 39 | 79/82 (96.3%) | open=[8, 95, 106]`; `Huerta 1914 key entries: 46 | 152/155 (98.1%) | open=[33, 58, 79]`.
+- **Verdict:** **Independently verified.** Both parallel telegrams, `clave99` (`82/82`), `huerta` (`153/155` primary exact, `154/155` incl. blind alts; flagging p. 2 `41` vs `141` as a likely dropped-`1` slip), intake corrections `151`/`154`, all struck/blotted groups, `replay.py`, `docs/_replay.py`, and `verify_rosetta.py` check out cleanly.

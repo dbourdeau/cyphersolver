@@ -1,11 +1,11 @@
 {
  "schema_version": 1,
  "target": "garciaguerra1871",
- "title": "G. García, Zacatecas, and Gen. Donato Guerra, Durango, to the Minister of War, March and June 1871: two telegrams in one simple substitution (catalogue 11477) [decoded, not read; held-out test failed, key proposed, not validated]",
+ "title": "G. García, Zacatecas, and Gen. Donato Guerra, to the Minister of War, May 1870 to June 1871: four telegrams in one simple substitution (catalogue 11477)",
  "documents": [
   {
    "id": "9288-20",
-   "read": "not read",
+   "read": "read",
    "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.4/9288, PDF p. 20",
    "date": "6 Jun 1871",
    "year": 1871,
@@ -29,7 +29,7 @@
     "distinct": 25,
     "unit": "code groups",
     "measured": true,
-    "file": "transcription_garcia.txt"
+    "file": "transcription_1871.txt"
    },
    "transcription": {
     "by": "llm from images",
@@ -40,7 +40,7 @@
   },
   {
    "id": "10846-27",
-   "read": "not read",
+   "read": "read",
    "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.4/10846, PDF p. 27",
    "date": "17-18 Mar 1871",
    "year": 1871,
@@ -64,7 +64,7 @@
     "distinct": 15,
     "unit": "code groups",
     "measured": true,
-    "file": "transcription_guerra.txt"
+    "file": "transcription_1871.txt"
    },
    "transcription": {
     "by": "llm from images",
@@ -72,13 +72,84 @@
     "image_quality": "good",
     "notes": "Transcribed by a Claude agent (Opus 5.6) from the Memórica PDF (150 dpi images); then a second, blind transcription by another Claude agent that saw only the images. The two agree except where NOTES.md says so. No person has checked it."
    }
+  },
+  {
+   "id": "9875 p. 25",
+   "read": "read",
+   "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.4/9875, PDF p. 25",
+   "date": "1870-05-02",
+   "year": 1870,
+   "country": "Mexico",
+   "route": "San Luis Potosí -> Mexico City",
+   "places": {
+    "from": "San Luis Potosí",
+    "to": "Mexico City"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false
+   },
+   "length": {
+    "tokens": 9,
+    "distinct": 7,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription_5896.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_9875.pdf#page=25",
+    "image_quality": "good",
+    "notes": "Copied from the image by the contributor's agent. Not compared with the scan in the review. No person has checked it."
+   }
+  },
+  {
+   "id": "9875 p. 50",
+   "read": "read",
+   "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.4/9875, PDF p. 50",
+   "date": "1870-05-08",
+   "year": 1870,
+   "country": "Mexico",
+   "route": "Zacatecas -> Mexico City",
+   "places": {
+    "from": "Zacatecas",
+    "to": "Mexico City"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "Clear text of the time: in the margin.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 151,
+    "distinct": 27,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription_5896.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_9875.pdf#page=50",
+    "image_quality": "good",
+    "notes": "Copied from the image by the contributor's agent. Not compared with the scan in the review. No person has checked it."
+   }
   }
  ],
  "system": {
   "types": [
    "homophonic"
   ],
-  "summary": "Simple substitution: one number for each letter, with a second number for a few (l 22/84?, c 25, r 47/97, s 65/165, a 18/16), numbers 12-165, no order found.",
+  "summary": "Simple substitution: one number for each letter, with a second number for a few (r 47/97, s 65/165), numbers 12-165, no order found.",
   "symbol_kind": "digits",
   "distinct_symbols": 27,
   "diacritics": {
@@ -116,7 +187,7 @@
    "claude-opus-5-6"
   ],
   "first_date": "2026-12-22",
-  "last_date": "2026-12-22"
+  "last_date": "2027-01-01"
  },
  "solution": [
   {
@@ -152,10 +223,25 @@
    ],
    "what": "Reading made by the working agent; a second Claude agent, given only the raw decodes, divided and graded the words without seeing the first reading: 31 of 33 cipher words sure, 2 probable, 0 open.",
    "result": "partial"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "verification",
+   "what": "2 more telegram(s) (issue #5896) run through the key by script: 25 of 35 cipher words straight from the key, 10 more from the clear texts of the time, 0 holes.",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "crib",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Contributor: the clear text in the margin of 9875 p. 50 set against the cipher. 17 letters agree with the key; 16 = f and 76 = b correct it; 74 = m and 96 = ñ are new. The two telegrams of 1871 run again: 27 of 33 cipher words.",
+   "result": "worked"
   }
  ],
  "outcome": {
-  "class": "not read",
+  "class": "read",
   "validation": {
    "date": "2026-12-22",
    "verdict": "fail",
@@ -163,13 +249,15 @@
   },
   "verification": [
    "statistical test",
-   "historical consistency"
+   "historical consistency",
+   "contemporary decipherment"
   ],
   "method": "key recovered from ciphertext-only",
   "key": "partial",
-  "method_basis": "1. Simulated annealing on García's telegram alone gave verification/11477/key_machine.tsv. 2. The key was then corrected by hand to key.tsv. 3. Breach of our protocol. While correcting the key by hand, the agent looked at the decode of Guerra's telegram, the held-out text, before the freeze. The hand key is therefore not a blind key. The single measurement was made with the machine key only.",
+  "method_basis": "1. Simulated annealing on García's telegram alone gave verification/11477/key_machine.tsv. 2. The key was then corrected by hand to key.tsv. 3. Breach of our protocol. While correcting the key by hand, the agent looked at the decode of Guerra's telegram, the held-out text, before the freeze. The hand key is therefore not a blind key. The single measurement was made with the machine key only. On 1 January 2027 the clear copy of a telegram of 8 May 1870 (issue #5896) confirmed the key and corrected two values.",
   "contribution": [
-   "transcription"
+   "transcription",
+   "key extended or corrected"
   ],
   "provenance": "contributed",
   "credits": [
@@ -184,49 +272,147 @@
     "role": "transcription",
     "note": "Transcription, proposed (not validated) key, test and reading made with Claude agents (Opus 5.6).",
     "date": "2026-12-22"
+   },
+   {
+    "who": "tox5tox5",
+    "role": "solution",
+    "date": "2027-01-01",
+    "note": "The readings. With Claude (Anthropic); CC BY 4.0.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5896"
+   },
+   {
+    "who": "tox5tox5",
+    "role": "transcription",
+    "date": "2027-01-01",
+    "note": "Copies of the telegrams. With Claude (Anthropic); CC BY 4.0.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5896"
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "Clear copies and decipherments of the time in the files, for 9875 p. 50."
    }
   ],
   "gaps": [
    {
-    "item": "aeacientes, naacasito (García)",
-    "blocker": "no-key-material",
-    "detail": "Slips of the clerk; the sense gives fehacientes or suficientes, and necesito."
+    "item": "alterado, van, Zacatecas, necesito, insurreccionada, Sinaloa (1871)",
+    "blocker": "illegible",
+    "detail": "slips on the only copy known"
    },
    {
-    "item": "16, 97, 165 (once or twice each)",
+    "item": "97, 165 (once each)",
     "blocker": "too-short",
     "detail": "Values from one word each."
    }
   ],
-  "notes": "Test failed. Key proposed, not validated. Decoded, not read: no reading_review. Our count: 29 of 33 cipher words without a slip (31 of 33 when words with one wrong number are counted), 2 probable, 0 open.",
-  "fraction_read": 0.879,
+  "notes": "The held-out test of 22 December 2026 failed; the key is confirmed since by a clear text of the time. The two telegrams of 1871: 27 of 33 cipher words, six holes.",
+  "fraction_read": 0.9118,
   "fraction_read_unit": "words",
   "fraction_read_method": "measured",
-  "fraction_read_source": "Strict count of the PR review: words that the key gives with no wrong number, 29 of 33 (García 24 of 27, Guerra 5 of 6).",
-  "key_file": "key.tsv",
+  "fraction_read_source": "The two telegrams of 1871 counted again on 1 January 2027 with the corrected key (decode_1871.py --check): 27 of 33. | With the telegrams added on 1 January 2027 (decode_5896.py --check: 35 of 35 cipher words): 62 of 68.",
+  "key_file": [
+   "key.tsv",
+   "key_5896.tsv"
+  ],
   "texts": [
    {
-    "doc": "9288-20",
-    "label": "6 June 1871, Zacatecas: disorder at Huanusco",
-    "transcription": "transcription_garcia.txt",
-    "decryption": "texts/decryption_9288-20.txt",
-    "reading": "texts/reading_9288-20.md",
+    "doc": "10846-27",
+    "label": "17-18 March 1871, Guerra: the Eleventh has risen",
+    "state": "read",
     "language": "es",
-    "summary": "Order disturbed at Huanusco; García de la Cadena and Lozada are expected to rise in Jalisco and Zacatecas; cavalry needed. 24 of 27 words without a slip.",
-    "translation": "texts/translation_9288-20.md",
-    "state": "decoded, not read"
+    "transcription": "transcription_1871.txt",
+    "decryption": "decryption_1871.txt",
+    "reading": "reading_1871.md",
+    "reading_section": "## 17-18 March 1871, Guerra: the Eleventh has risen",
+    "cipher_markup": "**",
+    "translation": "translation_1871.md",
+    "summary": "The Eleventh (a battalion) has risen; the eastern part of Sinaloa is in insurrection.",
+    "cipher_words": 6,
+    "holes": 2,
+    "read_share": 0.667,
+    "floor_used": true,
+    "note": "4 of 6 cipher words straight from the key, 2 holes. Read by the floor for short texts.",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #5896 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2027-01-01",
+     "note": "Read in Spanish after the recount with the corrected key. Not compared with the scan in the review. No person has checked it."
+    }
    },
    {
-    "doc": "10846-27",
-    "label": "17-18 March 1871, Durango: the Eleventh has risen",
-    "transcription": "transcription_guerra.txt",
-    "decryption": "texts/decryption_10846-27.txt",
-    "reading": "texts/reading_10846-27.md",
+    "doc": "9288-20",
+    "label": "6 June 1871, García: disorder at Huanusco",
+    "state": "read",
     "language": "es",
-    "summary": "The Eleventh (a battalion) has risen; the eastern part of the State of Sinaloa is in insurrection. 5 of 6 cipher words without a slip.",
-    "translation": "texts/translation_10846-27.md",
-    "state": "decoded, not read"
+    "transcription": "transcription_1871.txt",
+    "decryption": "decryption_1871.txt",
+    "reading": "reading_1871.md",
+    "reading_section": "## 6 June 1871, García: disorder at Huanusco",
+    "cipher_markup": "**",
+    "translation": "translation_1871.md",
+    "summary": "Order disturbed at Huanusco; García de la Cadena and Lozada are expected to rise in Jalisco and Zacatecas; cavalry needed.",
+    "cipher_words": 27,
+    "holes": 4,
+    "read_share": 0.852,
+    "note": "23 of 27 cipher words straight from the key, 4 holes.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5896 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2027-01-01",
+     "note": "Read in Spanish after the recount with the corrected key. Not compared with the scan in the review. No person has checked it."
+    }
+   },
+   {
+    "doc": "9875 p. 25",
+    "label": "2 May 1870, Guerra: above all cavalry",
+    "state": "read",
+    "language": "es",
+    "transcription": "transcription_5896.txt",
+    "decryption": "decryption_5896.txt",
+    "reading": "reading_5896.md",
+    "reading_section": "## 2 May 1870, Guerra: above all cavalry",
+    "cipher_markup": "**",
+    "translation": "translation_5896.md",
+    "summary": "If General Loaeza's force goes, he needs cavalry above all.",
+    "cipher_words": 1,
+    "holes": 0,
+    "read_share": 1.0,
+    "note": "1 of 1 cipher words straight from the key, 0 holes.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5896 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2027-01-01",
+     "note": "Read in Spanish, clear and cipher together: whole sentences. Not compared with the scan in the review. No person has checked it."
+    }
+   },
+   {
+    "doc": "9875 p. 50",
+    "label": "8 May 1870, Guerra: the campaign in the South",
+    "state": "read",
+    "language": "es",
+    "transcription": "transcription_5896.txt",
+    "decryption": "decryption_5896.txt",
+    "reading": "reading_5896.md",
+    "reading_section": "## 8 May 1870, Guerra: the campaign in the South",
+    "cipher_markup": "**",
+    "translation": "translation_5896.md",
+    "summary": "He sets out for the South; his cavalry is weaker than the enemy's, and he asks for a hundred dragoons.",
+    "cipher_words": 34,
+    "holes": 0,
+    "read_share": 1.0,
+    "note": "24 of 34 cipher words straight from the key, 10 more from the clear text of the time, 0 holes.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5896 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2027-01-01",
+     "note": "Read in Spanish, clear and cipher together: whole sentences. Not compared with the scan in the review. No person has checked it."
+    }
    }
-  ]
+  ],
+  "key_evidence": "A clear text of the time in the margin of the telegram of 8 May 1870 (9875 p. 50), which was not known when the key was made: 17 letters agree and two are corrected (16, 76)."
  }
 }

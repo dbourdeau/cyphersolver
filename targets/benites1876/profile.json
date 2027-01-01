@@ -36,6 +36,78 @@
     "source": "Directly transcribed letter-by-letter at 350 DPI from Memorica Mexico scan of AHSEDENA XI/481.4/11632, PDF pp. 25-26, preserving all receiving-sheet slips.",
     "image_quality": "good"
    }
+  },
+  {
+   "id": "11510 pp. 147-148",
+   "read": "read",
+   "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.4/11510, PDF pp. 147-148",
+   "date": "1876-10-11",
+   "year": 1876,
+   "country": "Mexico",
+   "route": "Monterrey -> Mexico City",
+   "places": {
+    "from": "Monterrey",
+    "to": "Mexico City"
+   },
+   "language": "Spanish",
+   "pages": 2,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "Clear text of the time: p. 161, shortened.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 258,
+    "distinct": 26,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription_5882.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11510.pdf#page=147",
+    "image_quality": "good",
+    "notes": "Copied from the image by the contributor's agent. Not compared with the scan in the review. No person has checked it."
+   }
+  },
+  {
+   "id": "11510 p. 159",
+   "read": "read",
+   "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.4/11510, PDF p. 159",
+   "date": "1876-10-15",
+   "year": 1876,
+   "country": "Mexico",
+   "route": "Monterrey -> Mexico City",
+   "places": {
+    "from": "Monterrey",
+    "to": "Mexico City"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "Clear text of the time: p. 160.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 219,
+    "distinct": 20,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription_5882.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11510.pdf#page=159",
+    "image_quality": "good",
+    "notes": "Copied from the image by the contributor's agent. Not compared with the scan in the review. No person has checked it."
+   }
   }
  ],
  "system": {
@@ -83,7 +155,7 @@
   ],
   "sessions": 2,
   "first_date": "2026-12-28",
-  "last_date": "2026-12-28"
+  "last_date": "2027-01-01"
  },
  "solution": [
   {
@@ -122,6 +194,12 @@
    "kind": "transcription",
    "what": "Review (AI agent, for the maintainers): compared both pages with the scan: 2 differences in 519 signs corrected (L08); count unchanged at 87/124 words, control Z = +20.57.",
    "result": "worked"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "verification",
+   "what": "2 more telegram(s) (issue #5882) run through the key by script: 69 of 97 cipher words straight from the key, 28 more from the clear texts of the time, 0 holes.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -130,7 +208,10 @@
   "first_break": false,
   "method": "key recovered from ciphertext-only",
   "method_basis": "All 22 symbols of the Clave del Sr. Presidente recovered from the 2-sheet ciphertext (519 tokens, 498 mapped); 5,000-trial Spanish trigram permutation control Z = +20.57 (0/5000); receiving-sheet slips leave 87/124 cipher words exact (70.2%).",
-  "key_file": "key.tsv",
+  "key_file": [
+   "key.tsv",
+   "key_5882.tsv"
+  ],
   "contribution": [
    "transcription",
    "key recovered"
@@ -153,12 +234,31 @@
     "role": "solution",
     "date": "2026-12-28",
     "note": "Independent re-solution, letter-by-letter 32-line transcription of AHSEDENA XI/481.4/11632 pp. 25-26, 22-entry key table, bracketed Spanish reading, English translation, mechanical replay, and 5,000-trial control, with Gemini"
+   },
+   {
+    "who": "tox5tox5",
+    "role": "solution",
+    "date": "2027-01-01",
+    "note": "The readings. With Claude (Anthropic); CC BY 4.0.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5882"
+   },
+   {
+    "who": "tox5tox5",
+    "role": "transcription",
+    "date": "2027-01-01",
+    "note": "Copies of the telegrams. With Claude (Anthropic); CC BY 4.0.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5882"
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "Clear copies and decipherments of the time in the files, for 11510 pp. 147-148; 11510 p. 159."
    }
   ],
-  "fraction_read": 0.702,
+  "fraction_read": 0.8371,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "87 of 124 cipher words match the key output verbatim (70.2%), 37 marked, 0 unmarked, 0 unread (docs/_replay.py); 460/498 mapped units exact (92.4%).",
+  "fraction_read_source": "3 October 1876: 88 of 124 cipher words (87 before n = b was known; docs/_replay.py). | With the telegrams added on 1 January 2027 (decode_5882.py --check: 97 of 97 cipher words): 185 of 221.",
   "verification": [
    "key confirms",
    "statistical test",
@@ -205,8 +305,8 @@
     "reading": "reading.md",
     "translation": "translation.md",
     "cipher_words": 124,
-    "holes": 37,
-    "read_share": 0.702,
+    "holes": 36,
+    "read_share": 0.71,
     "reading_review": {
      "grade": "B",
      "by": "PR review of #4691 (AI agent, for the maintainers); not a person",
@@ -215,6 +315,54 @@
      "note": "Connected Spanish with two garbled clauses (L11-L12, L14-L15). Both pages compared with the scan: 2 differences in 519 signs, both in L08, corrected."
     },
     "summary": "Jesus Ma. Benites y Pinillos and Narciso Davila warn the Minister of War from Monterrey on 3 October 1876 that federal forces cannot move for lack of money, rebel bands are marauding up to San Francisco de Apodaca, and the capital is paying over 100 pesos daily in forage."
+   },
+   {
+    "doc": "11510 pp. 147-148",
+    "label": "11 October 1876, Benítez and Dávila: let Palacios stay and Fuero march",
+    "state": "read",
+    "language": "es",
+    "transcription": "transcription_5882.txt",
+    "decryption": "decryption_5882.txt",
+    "reading": "reading_5882.md",
+    "reading_section": "## 11 October 1876, Benítez and Dávila: let Palacios stay and Fuero march",
+    "cipher_markup": "**",
+    "translation": "translation_5882.md",
+    "summary": "They fear to lose the troops of Palacios on the frontier and propose that Fuero go to San Luis instead.",
+    "cipher_words": 52,
+    "holes": 0,
+    "read_share": 1.0,
+    "note": "34 of 52 cipher words straight from the key, 18 more from the clear text of the time, 0 holes.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5882 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2027-01-01",
+     "note": "Read in Spanish, clear and cipher together: whole sentences. Not compared with the scan in the review. No person has checked it."
+    }
+   },
+   {
+    "doc": "11510 p. 159",
+    "label": "15 October 1876, Benítez and Dávila: the revolution will soon end here",
+    "state": "read",
+    "language": "es",
+    "transcription": "transcription_5882.txt",
+    "decryption": "decryption_5882.txt",
+    "reading": "reading_5882.md",
+    "reading_section": "## 15 October 1876, Benítez and Dávila: the revolution will soon end here",
+    "cipher_markup": "**",
+    "translation": "translation_5882.md",
+    "summary": "The revolution will end soon if it is pursued with vigour; General Palacios should stay.",
+    "cipher_words": 45,
+    "holes": 0,
+    "read_share": 1.0,
+    "note": "35 of 45 cipher words straight from the key, 10 more from the clear text of the time, 0 holes.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5882 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2027-01-01",
+     "note": "Read in Spanish, clear and cipher together: whole sentences. Not compared with the scan in the review. No person has checked it."
+    }
    }
   ]
  }

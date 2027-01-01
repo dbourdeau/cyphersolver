@@ -1,0 +1,7 @@
+# Copy of a letter of the Count of Olivares to "Your Serenity", Rome, 10 May 1585 (EST,LEG,1418,81): English translation
+
+By Carlos Ortega (coforfe) with Claude (issue #5948, CC BY 4.0). No person has checked it. *Italics* = in clear; [..] = a hole in the reading.
+
+By a courier whom [His Majesty] has dispatched to me I have received, for [Your] Serenity, his letter, which will come with this one. And God has done it so well, [that] it has turned out as [His Majesty] wished, both [as to] the speed and as to the [good] election, in which Your Serenity has had so great a part. The Cardinal has [?] understood, and has shown the regard and attention to the service of [His Majesty] that I [expected] of him; and I have written to [His Majesty], and Cardinal Madruzzo has done the same on his part.
+
+[His Majesty] orders me to affirm on his behalf to Your [Serenity] that, in not [making use] of the person of the Cardinal on this occasion to gather the votes in the [conclave], there [was] no lack of [trust], for [His Majesty] has the very greatest trust in the Cardinal; but because the rivalry he has with other [Cardinals] would have made some distrustful, so that for this reason they might not have come in [well], even though, apart from this, they are well disposed to [His Majesty]. As I shall tell the Cardinal on the same occasion, and now [His Majesty] orders me to tell Your [Serenity]. And since of the rest that there is here [you] will have such good informants, I shall say no more than [that]. *[?] Rome, 10 May 1585.*

@@ -1,0 +1,3 @@
+# 19 December 1910, no. 837, XI/481.5/60, part 3, PDF p. 86
+
+The same list of wounded and dead of Mal Paso that he sent to the Secretary of War in the other key ([issue 5913](https://github.com/dbourdeau/cyphersolver/issues/5913), 60 vol. 3 p. 105). Guzmán's own telegram is in clear on [pp. 88](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_5_60_3.pdf#page=88) and 87, with the words to be enciphered underlined. It explains the word left open there: Major Alessio Robles was hit *en cedal* (sedal), that is, by a shot that passed under the skin of the chest without going into it.

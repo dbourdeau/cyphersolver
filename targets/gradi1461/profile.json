@@ -263,7 +263,7 @@
   ],
   "sessions": "unknown",
   "first_date": "2026-11-06",
-  "last_date": "2026-12-17"
+  "last_date": "2027-01-01"
  },
  "solution": [
   {
@@ -350,6 +350,15 @@
    "technique": [
     "simulated annealing"
    ]
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "sibling key",
+   "technique": [
+    "key matching"
+   ],
+   "what": "R5524 and R5529 (ASMi, cart. 1598 nos. 50 and 55) matched with the key of this folder by Mikael Hammarlind (issue #5806). Checked with our key file: the same output row by row; similarity with the earlier ciphertext-only decodes of prabal-rje 0.682 and 0.599, best of 200 shuffled keys 0.236 and 0.249. The lines do not join into sentences: decoded, not read, outside the count.",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -486,6 +495,22 @@
     "source": "https://github.com/dbourdeau/cyphersolver/issues/5411",
     "published": true,
     "covers": "R5414"
+   },
+   {
+    "who": "hammarlind",
+    "role": "identification",
+    "date": "2027-01-01",
+    "note": "R5524 and R5529 matched with the key of Blasio de Gradi, new transcriptions and decode; verification by another AI tool of his",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5806",
+    "covers": "R5524, R5529"
+   },
+   {
+    "who": "prabal",
+    "role": "key or decipherment used",
+    "date": "2026-11-20",
+    "note": "first decode of R5524 and R5529, from the ciphertext alone (PR #825, #929)",
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/825",
+    "covers": "R5524, R5529"
    }
   ],
   "texts": [

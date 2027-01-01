@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "target": "tolentino1875",
- "title": "General Francisco Tolentino, Tepic, to the Minister of War, telegrams of 6 and 14 September 1875",
+ "title": "General Francisco Tolentino, Tepic, to the Minister of War, telegrams of 29 August, 6 and 14 September 1875",
  "documents": [
   {
    "id": "6 September 1875",
@@ -40,7 +40,7 @@
   },
   {
    "id": "14 September 1875",
-   "read": "not read",
+   "read": "read",
    "shelfmark": "AHSEDENA, exp. XI/481.4/10844, PDF pp. 28-29",
    "date": "1875-09-14",
    "year": 1875,
@@ -71,6 +71,42 @@
     "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_10844.pdf",
     "image_quality": "good",
     "notes": "Copied by an AI agent, then by another that had not seen the first copy; every difference looked at again on an enlargement."
+   }
+  },
+  {
+   "id": "11134 p. 87",
+   "read": "read",
+   "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.4/11134, PDF p. 87",
+   "date": "1875-08-29",
+   "year": 1875,
+   "country": "Mexico",
+   "route": "Tepic -> Mexico City",
+   "places": {
+    "from": "Tepic",
+    "to": "Mexico City"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "Clear text of the time: p. 86.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 65,
+    "distinct": 18,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription_5895.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11134.pdf#page=87",
+    "image_quality": "good",
+    "notes": "Copied from the image by the contributor's agent. Not compared with the scan in the review. No person has checked it."
    }
   }
  ],
@@ -123,7 +159,7 @@
    "Claude Opus 5.5 (Anthropic), 26 Dec 2026: a cold check of the doubtful places on its own enlargements, with its readings written down before it saw the package; the text fixes that followed"
   ],
   "first_date": "2026-12-26",
-  "last_date": "2026-12-26"
+  "last_date": "2027-01-01"
  },
  "solution": [
   {
@@ -194,6 +230,18 @@
    ],
    "what": "Known keys: this key applied to the letter groups of Tolentino's telegram of 3 June 1879 (catalogue 11503) gives ?reqsq ?a?axsn sqsp?: not this key (control.py).",
    "result": "failed"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "verification",
+   "what": "1 more telegram(s) (issue #5895) run through the key by script: 4 of 10 cipher words straight from the key, 6 more from the clear texts of the time, 0 holes.",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "verification",
+   "what": "14 September 1875 counted again with the clear text of its repeat of 21 September 1875 (issue #5895): 7 of 19 words from the key, 10 more from that text, 2 holes.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -227,25 +275,29 @@
    "verdict": "pass",
    "notes": "claimed per-occurrence score -2.992; polyphony 0.0; 7 unread tokens left out; annealer on the real text from random keys reached -2.948"
   },
-  "class": "not read",
+  "class": "read in part",
   "key": "partial",
   "first_break": true,
   "method": "key recovered from ciphertext-only",
   "method_basis": "A solver on the ciphertext alone, then the sense. The parallel texts were used afterwards, as tests, and to suggest meanings for cover words. The sentences of the 6 September reading come from its repeat of 21 September (tolentino1875b), not from this key.",
-  "key_file": "key.tsv",
+  "key_file": [
+   "key.tsv",
+   "key_5895.tsv"
+  ],
   "key_evidence": "Independent of the reading: the free search on shuffled letters stays far below the real text (control.py); the four clear words of the repeat of 21 September fit one single key (29 of 34 letters, 17 at most when shuffled); three words of the printed clear telegram of 13 September fit it (25 of 27, 17 at most); docs/_validate.py passes. The second key's output fits it too (56 of 70), but that key is itself tested against this one, so the two support each other and are not independent. Four of the 18 values rest on mended words only and are marked in key.tsv.",
   "contribution": [
    "transcription",
    "key recovered"
   ],
-  "fraction_read": 0.3333,
+  "fraction_read": 0.931,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "decode.py --check: 11 of 33 cipher words with every letter from the key (4 of 14 and 7 of 19); a mended or open word is a hole. 7 of 33 without the words that hold a letter of doubtful shape.",
+  "fraction_read_source": "14 September 1875 counted again on 1 January 2027 with the clear text of its repeat (decode.py --check): 17 of 19, 7 of them straight from the key. | With the telegrams added on 1 January 2027 (decode_5895.py --check: 10 of 10 cipher words): 27 of 29. The telegram of 6 September (4 of 14) is decoded, not read, and is left out.",
   "verification": [
    "key confirms",
    "historical consistency",
-   "statistical test"
+   "statistical test",
+   "contemporary decipherment"
   ],
   "provenance": "contributed",
   "credits": [
@@ -254,23 +306,37 @@
     "role": "new cipher with solution",
     "date": "2026-12-26",
     "note": "Andrew Beling, with AI agents: transcription, key, tests, reading, translation and history."
+   },
+   {
+    "who": "tox5tox5",
+    "role": "solution",
+    "date": "2027-01-01",
+    "note": "The readings. With Claude (Anthropic); CC BY 4.0.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5895"
+   },
+   {
+    "who": "tox5tox5",
+    "role": "transcription",
+    "date": "2027-01-01",
+    "note": "Copies of the telegrams. With Claude (Anthropic); CC BY 4.0.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5895"
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "Clear copies and decipherments of the time in the files, for 11134 p. 87."
    }
   ],
   "gaps": [
    {
-    "item": "21 mended words",
+    "item": "12 mended words (10 of 6 September, 2 of 14 September)",
     "blocker": "needs-physical-access",
     "detail": "The wrong letters stand on the only known copies; the sender's drafts would settle them."
    },
    {
-    "item": "The place name axmbdle",
-    "blocker": "needs-physical-access",
-    "detail": "Ixcatán, Ocotán, Peyotán and Jocotán fit equally well."
-   },
-   {
-    "item": "Cover words cuidado, víctimas, mgos, ruido; number pairs 20, 14 and 19, 15",
+    "item": "Cover word víctimas",
     "blocker": "no-key-material",
-    "detail": "In the clear part; another telegram in the key, or the key, would explain them."
+    "detail": "Probably batallón; in the clear part, not in the count."
    }
   ],
   "texts": [
@@ -292,17 +358,48 @@
    {
     "doc": "14 September 1875",
     "label": "14 September 1875: the attack on Santiago",
-    "state": "decoded, not read",
+    "state": "read",
     "language": "es",
     "transcription": "transcription_0914.txt",
     "decryption": "decryption_0914.txt",
     "reading": "reading_0914.md",
     "translation": "translation_0914.md",
-    "summary": "An auxiliary force from the sierra attacked the garrison of Santiago and was beaten; Tolentino asks for troops by way of La Yesca.",
+    "summary": "An auxiliary force from Ixcatón in the sierra attacked the garrison of Santiago and was beaten; Tolentino asks for a battalion by way of La Yesca.",
     "cipher_words": 19,
-    "holes": 12,
-    "read_share": 0.368421,
-    "note": "5 of 19 without the words that hold a letter of doubtful shape."
+    "holes": 2,
+    "read_share": 0.895,
+    "note": "7 of 19 cipher words straight from the key, 10 more from the clear text of the repeat of 21 September 1875, 2 holes.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5895 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2027-01-01",
+     "note": "Read in Spanish after the recount: whole sentences, and the repeat of 21 September 1875 tells the same. Not compared with the scan in the review. No person has checked it."
+    }
+   },
+   {
+    "doc": "11134 p. 87",
+    "label": "29 August 1875, Tolentino: auxiliary forces are ready",
+    "state": "read",
+    "language": "es",
+    "transcription": "transcription_5895.txt",
+    "decryption": "decryption_5895.txt",
+    "reading": "reading_5895.md",
+    "reading_section": "## 29 August 1875, Tolentino: auxiliary forces are ready",
+    "cipher_markup": "**",
+    "translation": "translation_5895.md",
+    "summary": "Auxiliary forces are ready for the 1st; he needs money to move them.",
+    "cipher_words": 10,
+    "holes": 0,
+    "read_share": 1.0,
+    "note": "4 of 10 cipher words straight from the key, 6 more from the clear text of the time, 0 holes.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5895 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2027-01-01",
+     "note": "Read in Spanish, clear and cipher together: whole sentences. Not compared with the scan in the review. No person has checked it."
+    }
    }
   ]
  }

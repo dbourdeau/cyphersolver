@@ -1,0 +1,197 @@
+{
+ "schema_version": 1,
+ "target": "r5438",
+ "title": "News from Girolamo Frescobaldi: talks by way of the Prince of Orange, no date (ASMi, cart. 1597 no. 138; DECODE R5438)",
+ "documents": [
+  {
+   "id": "r5438",
+   "read": "read",
+   "shelfmark": "Archivio di Stato di Milano, Carteggio Visconteo-Sforzesco, cart. 1597 no. 138 (pencil 129); DECODE R5438",
+   "year": 1480,
+   "date": "no date; late 15th century",
+   "country": "unknown",
+   "route": "no names of writer or reader",
+   "language": "Italian",
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment with the text."
+   },
+   "length": {
+    "tokens": 221,
+    "distinct": 54,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription_r5438.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://de-crypt.org/decrypt-web/RecordsView/5438",
+    "image_quality": "fair",
+    "notes": "Copied from the DECODE image by the contributor (issue #5877): first blind, then divided into words after the solving had begun. A second AI tool of the contributor compared the first copy with the image: 221 of 224 signs agree, 3 cannot be decided. The review did not see the image (login)."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic",
+   "nomenclator"
+  ],
+  "summary": "One to five signs for each letter, some made of two strokes or figures, and clear Latin words that stand for other words.",
+  "symbol_kind": "symbols",
+  "distinct_symbols": 47,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "kinds": [
+    "common words",
+    "names"
+   ]
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "unknown",
+  "word_division": "none"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "The contributor searched the web and this repository and found no reading.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Mikael Hammarlind set the task and sent the result; AI agents copied, solved and translated. No person is known to have compared the signs with the image.",
+  "tools": [
+   "annealing solver in C++ (contributor; not run by the review)",
+   "decode.py (this folder)",
+   "docs/_replay.py"
+  ],
+  "models": [
+   "AI agents of the contributor (see issue #5877)",
+   "AI agent (review for the maintainers)"
+  ],
+  "first_date": "2026-12-31",
+  "last_date": "2027-01-01"
+ },
+ "solution": [
+  {
+   "date": "2026-12-31",
+   "kind": "transcription",
+   "what": "Blind copy, hashed before any solving (contributor).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "solver",
+   "what": "Solver for homophonic ciphers on the blind copy: best of 16 runs -524.4, shuffled texts -597.2 at best (contributor; not repeated).",
+   "result": "worked",
+   "technique": [
+    "simulated annealing"
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "hypothesis",
+   "what": "Neighbouring signs joined into composite signs, and words divided, after the solving had begun (contributor).",
+   "result": "worked",
+   "technique": [
+    "contextual inference"
+   ]
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "verification",
+   "what": "The review applied the key by script to every sign; decode.py --check and docs/_replay.py: 42 of 52 cipher words as the key gives them, every other word marked. The contributor's replay script gives the same figures here: real key -7.348 a group of three letters, best of 1,000 shuffled keys -8.405.",
+   "result": "worked"
+  },
+  {"date": "2027-01-01", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 212 tokens, 47 types, it-cinquecento order 4: reading -2.026 per letter; random keys -4.115 (z 7.2); key annealed onto shuffled ciphertext best -2.447 (mean -2.513, z 8.6); annealer on the real text -2.384. Verdict: pass.", "result": "worked"}
+ ],
+ "outcome": {"validation": {"date": "2027-01-01", "model": "it-cinquecento", "file": "validation.tsv", "tokens": 212, "types": 47, "tokens_per_type": 4.51, "score": -2.026, "nulls": {"random keys": {"n": 200, "mean": -4.115, "sd": 0.289, "max": -3.385, "z": 7.2, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -2.513, "sd": 0.056, "max": -2.447, "z": 8.6, "p": 0.1429}}, "power": -2.384, "verdict": "pass", "notes": "claimed per-occurrence score -2.026; polyphony 0.0; 9 unread tokens left out; annealer on the real text from random keys reached -2.384"}, 
+  "class": "read",
+  "first_break": true,
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "Solved from the signs of this one sheet, without a key sheet (contributor).",
+  "key_evidence": "Full Italian sentences, and the name of a known banker that was not put in. 17 of the 47 signs occur once and take their value from one word.",
+  "key_file": [
+   "key.tsv"
+  ],
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 0.8077,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "42 of 52 cipher words (decode.py --check).",
+  "verification": ["key confirms", "statistical test"],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "hammarlind",
+    "role": "new cipher with solution",
+    "date": "2027-01-01",
+    "note": "Mikael Hammarlind: transcription, key, reading and translation (issue #5877).",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5877"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "eight Latin code words (quando, malum, frendit twice, orum twice, dolus, qui)",
+    "blocker": "no-key-material",
+    "detail": "their meaning stands only on a key sheet, and none is known"
+   },
+   {
+    "item": "one damaged word after \"gouernatori de\"",
+    "blocker": "illegible",
+    "detail": "a hole in the paper"
+   },
+   {
+    "item": "quali",
+    "blocker": "illegible",
+    "detail": "the writer has c-a-u-l-i"
+   }
+  ],
+  "codes_open": {
+   "open": 6,
+   "total": 8,
+   "tokens_open": 8
+  },
+  "texts": [
+   {
+    "doc": "r5438",
+    "label": "News from Girolamo Frescobaldi, no date",
+    "transcription": "transcription_r5438.txt",
+    "decryption": "decryption_r5438.txt",
+    "reading": "reading_r5438.md",
+    "translation": "translation_r5438.md",
+    "language": "it",
+    "state": "read",
+    "read_share": 0.8077,
+    "cipher_words": 52,
+    "holes": 10,
+    "summary": "By Girolamo Frescobaldi's news, somebody hidden under a code word has opened talks by way of the Prince of Orange and asks for a yearly pension. Governors who feared a loss wanted to forestall it.",
+    "note": "42 of 52 cipher words as the key gives them.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5877 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2027-01-01",
+     "note": "Coherent Italian with scattered holes; eight Latin code words and one damaged place are open."
+    }
+   }
+  ]
+ }
+}

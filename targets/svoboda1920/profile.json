@@ -1,0 +1,190 @@
+{
+ "schema_version": 1,
+ "target": "svoboda1920",
+ "title": "Krauklis to the Soviet liaison delegates, 22 December 1920: a copy of the cipher Svoboda has disappeared (CAW-WBH, I.301.8.657, part 3, PDF p. 129)",
+ "documents": [
+  {
+   "id": "1920-12-22",
+   "read": "read in part",
+   "shelfmark": "Warsaw, CAW-WBH, NDWP Division II, I.301.8.657, part 3, PDF p. 129 (no. 136/g), first part",
+   "year": 1920,
+   "date": "22 December 1920 (the year is not on the sheet)",
+   "country": "Soviet Russia",
+   "route": "Krauklis to the liaison delegate of the 7th Soviet Division with the Polish 13th Division; copy to the delegate of the 60th with the Polish 12th",
+   "language": "Russian",
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment with the text."
+   },
+   "length": {
+    "tokens": 126,
+    "distinct": 27,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription_1920-12-22.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://wbh-wyszukiwarka.wp.mil.pl/c/pages/atts/2020/6/I_301_8_657_3.pdf#page=129",
+    "image_quality": "good",
+    "notes": "Copied from the scan of the typed sheet by the contributor (issue #5843). [zpt], [tock], [tok] = comma and stop, in clear. The review did not see the sheet: the archive's site did not answer."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "Two figures for each letter, three pairs to a group of six figures; 00 fills up.",
+  "symbol_kind": "digits",
+  "distinct_symbols": 27,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": true
+  },
+  "key_order": "unknown",
+  "word_division": "none"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "The contributor knows of no reading in print (see NOTES.md).",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "No person is known to have checked the reading.",
+  "tools": [
+   "hill climbing on groups of four letters (contributor)",
+   "decode.py (this folder)",
+   "docs/_replay.py"
+  ],
+  "models": [
+   "Claude Opus 5.6 (contributor, as stated in issue #5843)",
+   "AI agent (review for the maintainers)"
+  ],
+  "first_date": "2026-12-31",
+  "last_date": "2027-01-01"
+ },
+ "solution": [
+  {
+   "date": "2026-12-31",
+   "kind": "transcription",
+   "what": "42 groups of six figures copied from the scan; seven wrong figures checked on the scan by the contributor. Not compared by the review.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "solver",
+   "what": "Hill climbing with four-letter counts from Russian texts of 1919 to 1921: three of four runs end in the same text; runs on shuffled pairs stay far below (contributor; not repeated).",
+   "result": "worked",
+   "technique": [
+    "hill climbing"
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "hypothesis",
+   "what": "The solver left з, ш, ф and м wrong; the contributor set them from the words.",
+   "result": "worked",
+   "technique": [
+    "contextual inference"
+   ]
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "verification",
+   "what": "The review applied the key by script to every sign; decode.py --check and docs/_replay.py: 15 of 21 cipher words as the key gives them, every other word marked.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {"validation": {"date": "2027-01-01", "verdict": "not applicable", "notes": "not run: lang/ has no registered Russian model; 126 cipher signs (1 Jan 2027)"}, 
+  "class": "read in part",
+  "first_break": true,
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "Solved from the pairs of this one telegram (contributor).",
+  "key_evidence": "Full Russian sentences; 117 of 124 letters come straight from the table. The values ф and м rest on one place each.",
+  "key_file": [
+   "key.tsv"
+  ],
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 0.7143,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "15 of 21 cipher words (decode.py --check).",
+  "verification": [
+   "key confirms"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "tarruckwheeler",
+    "role": "new cipher with solution",
+    "date": "2026-12-31",
+    "note": "Tarruck Wheeler, with Claude Opus 5.6: transcription, key, reading and translation (issue #5843).",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5843"
+   },
+   {
+    "who": "vandergalien",
+    "role": "pointer",
+    "date": "2026-12-31",
+    "note": "Craig Vander Galien: the last eleven groups of the same sheet, in the Delegat key (text U136 of delegat1920)."
+   },
+   {
+    "who": "lasry",
+    "role": "pointer",
+    "date": "2026-12-31",
+    "note": "George Lasry: the same eleven groups in his WWI Cipher Repository (ww1ciphers m/15049)."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "six words with a wrong figure on the typed sheet",
+    "blocker": "illegible",
+    "detail": "one typed copy is known; the sender's own text or another intercept would be needed"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "1920-12-22",
+    "label": "Krauklis to the liaison delegates with the Polish 13th and 12th Divisions, 22 December 1920, first part",
+    "transcription": "transcription_1920-12-22.txt",
+    "decryption": "decryption_1920-12-22.txt",
+    "reading": "reading_1920-12-22.md",
+    "translation": "translation_1920-12-22.md",
+    "language": "ru",
+    "state": "read in part",
+    "read_share": 0.7143,
+    "cipher_words": 21,
+    "holes": 6,
+    "summary": "One copy of the cipher \"Svoboda\" has disappeared and may have fallen into somebody's hands. The arrangement stays in force.",
+    "note": "15 of 21 cipher words as the key gives them.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5843 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2027-01-01",
+     "note": "Two complete sentences; in every hole but one a single letter is wrong."
+    }
+   }
+  ]
+ }
+}

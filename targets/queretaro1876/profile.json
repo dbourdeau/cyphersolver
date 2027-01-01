@@ -1,0 +1,279 @@
+{
+ "schema_version": 1,
+ "target": "queretaro1876",
+ "title": "Ferán [?] and Juan N. Leal, Querétaro, to the Minister of War, two telegrams, 31 October and 1 November 1876",
+ "documents": [
+  {
+   "id": "11485 p. 6",
+   "read": "read in part",
+   "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.4/11485, PDF p. 6",
+   "date": "1876-10-31",
+   "year": 1876,
+   "country": "Mexico",
+   "route": "Querétaro -> Mexico City",
+   "places": {
+    "from": "Querétaro",
+    "to": "Mexico City"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false
+   },
+   "length": {
+    "tokens": 64,
+    "distinct": 18,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11485.pdf#page=6",
+    "image_quality": "good",
+    "notes": "Copied from the image by the contributor's agent. Compared with the public scan in the review by an AI agent: the sheet. No person has checked it."
+   }
+  },
+  {
+   "id": "11485 p. 9",
+   "read": "read",
+   "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.4/11485, PDF p. 9",
+   "date": "1876-11-01",
+   "year": 1876,
+   "country": "Mexico",
+   "route": "Querétaro -> Mexico City",
+   "places": {
+    "from": "Querétaro",
+    "to": "Mexico City"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false
+   },
+   "length": {
+    "tokens": 101,
+    "distinct": 21,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11485.pdf#page=9",
+    "image_quality": "good",
+    "notes": "Copied from the image by the contributor's agent. Compared with the public scan in the review by an AI agent: the sheet. No person has checked it."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "The Spanish alphabet of 25 letters (with ñ, without k and w) moved by 12 places: a = n, b = ñ, c = o. Two word numbers, 234 and 90.",
+  "symbol_kind": "letters",
+  "distinct_symbols": 23,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": true
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "word_division": "none"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "No decipherment was found in the file (contributor). The printed literature and DECODE were not searched.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "cleartext context"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "tox5tox5 directed the work and posted it; the model found, copied and read the sheets. No person has checked the texts.",
+  "tools": [
+   "decode.py"
+  ],
+  "models": [
+   "Claude (Anthropic), version not stated"
+  ],
+  "first_date": "2027-01-01",
+  "last_date": "2027-01-01"
+ },
+ "solution": [
+  {
+   "date": "2027-01-01",
+   "kind": "crib",
+   "technique": [
+    "repeat/pattern analysis",
+    "crib testing"
+   ],
+   "what": "Contributor: No clear text. tox5tox5 worked the letters out one by one, and then they showed a regular shift: the alphabet of 25 letters moved by 12 places.",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "verification",
+   "what": "Repeated in the review by script: 27 of 39 cipher words straight from the key, 0 more from clear texts of the time, 12 holes.",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Statistical validation (docs/_validate.py): 163 tokens, 21 types, es-modern order 4: reading -2.88 per letter; random keys -7.395 (z 5.9); key annealed onto shuffled ciphertext best -3.624 (mean -3.813, z 6.0); annealer on the real text -2.885. Verdict: pass.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "validation": {
+   "date": "2027-01-01",
+   "model": "es-modern",
+   "file": "validation.tsv",
+   "tokens": 163,
+   "types": 21,
+   "tokens_per_type": 7.76,
+   "score": -2.88,
+   "nulls": {
+    "random keys": {
+     "n": 200,
+     "mean": -7.395,
+     "sd": 0.761,
+     "max": -5.702,
+     "z": 5.9,
+     "p": 0.005
+    },
+    "shuffled refit": {
+     "n": 6,
+     "mean": -3.813,
+     "sd": 0.154,
+     "max": -3.624,
+     "z": 6.0,
+     "p": 0.1429
+    }
+   },
+   "power": -2.885,
+   "verdict": "pass",
+   "notes": "claimed per-occurrence score -2.88; polyphony 0.0; 2 unread tokens left out; annealer on the real text from random keys reached -2.885"
+  },
+  "class": "read in part",
+  "key": "partial",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "No clear text. tox5tox5 worked the letters out one by one, and then they showed a regular shift: the alphabet of 25 letters moved by 12 places.",
+  "key_file": "key.tsv",
+  "key_evidence": "The key is one regular shift, so every letter supports every other; it fits both telegrams, by two senders.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "verification": [
+   "historical consistency",
+   "statistical test"
+  ],
+  "fraction_read": 0.6923,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "decode.py --check: 27 of 39 cipher words; 27 straight from the key, 0 more from clear texts of the time, 12 holes.",
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "tox5tox5",
+    "role": "solution",
+    "date": "2027-01-01",
+    "note": "The readings and the key. With Claude (Anthropic); CC BY 4.0.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5887"
+   },
+   {
+    "who": "tox5tox5",
+    "role": "transcription",
+    "date": "2027-01-01",
+    "note": "Copies of the telegrams. With Claude (Anthropic); CC BY 4.0.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5887"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "11485 p. 6",
+    "label": "31 October 1876, Ferán [?]: we lack a friend of full trust",
+    "state": "read in part",
+    "language": "es",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "reading_section": "## 31 October 1876, Ferán [?]: we lack a friend of full trust",
+    "cipher_markup": "**",
+    "translation": "translation.md",
+    "summary": "At this moment they lack a friend of full trust to help them in every way.",
+    "cipher_words": 15,
+    "holes": 6,
+    "read_share": 0.6,
+    "note": "9 of 15 cipher words straight from the key, 6 holes.",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #5887 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2027-01-01",
+     "note": "Read in Spanish, clear and cipher together: the sense is clear, with gaps or doubtful words. Compared with the public scan in the review by an AI agent: the sheet. No person has checked it."
+    }
+   },
+   {
+    "doc": "11485 p. 9",
+    "label": "1 November 1876, Leal: the inner circle would follow Guanajuato",
+    "state": "read",
+    "language": "es",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "reading_section": "## 1 November 1876, Leal: the inner circle would follow Guanajuato",
+    "cipher_markup": "**",
+    "translation": "translation.md",
+    "summary": "In an inner circle the opinion prevails of following Guanajuato if a state of siege is declared.",
+    "cipher_words": 24,
+    "holes": 6,
+    "read_share": 0.75,
+    "note": "18 of 24 cipher words straight from the key, 6 holes.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5887 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2027-01-01",
+     "note": "Read in Spanish, clear and cipher together: whole sentences. Compared with the public scan in the review by an AI agent: the sheet. No person has checked it."
+    }
+   }
+  ],
+  "notes": "No image in the repository; the scans are linked.",
+  "gaps": [
+   {
+    "item": "word numbers 234 and 90",
+    "blocker": "open-codes",
+    "detail": "each stands once; no word list was found"
+   },
+   {
+    "item": "11485 p. 6: 6 of 15 cipher words",
+    "blocker": "illegible",
+    "detail": "letters left out on the only copy known (scan compared); no clear text of the time was found"
+   }
+  ]
+ }
+}

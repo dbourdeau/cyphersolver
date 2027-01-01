@@ -108,10 +108,11 @@
       "Python (decode.py)"
     ],
     "models": [
-      "Google Gemini (visual transcription, 300 DPI gloss verification on pp. 100/109/114, homophonic key reconstruction)"
+      "Google Gemini (visual transcription, 300 DPI gloss verification on pp. 100/109/114, homophonic key reconstruction)",
+      "Google Gemini in Antigravity (independent blind verification, 31 Dec 2026)"
     ],
     "first_date": "2026-12-22",
-    "last_date": "2026-12-23"
+    "last_date": "2026-12-31"
   },
   "solution": [
     {
@@ -139,7 +140,17 @@
       "what": "Re-inspected 300 DPI renders of p. 114 and p. 100 (f. 98, 13 Jul 1908 Sapién telegram with 1908 pencil glosses 'tardesal' + 'tresparti'). Corrected p. 114 to 27/57 in Palomas and 51 in no (giving 57=m, 51=n, removing spurious 54, and showing T1 'tenemos' has zero slip). Added p. 100 as key evidence (adding 15=t and 24=s and independently confirming 12 existing codes including 6=r, 8=r, 31=d from unglossed T1). Verified deterministically via decode.py (64/65 exact Spanish letters on T1+T2 = 98.46%; 17/17 on p. 100).",
       "result": "worked"
     },
-    {"date": "2026-12-23", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 64 tokens, 30 types, es-modern order 4: reading -1.84 per letter; Verdict: too short.", "result": "partial"}
+    {"date": "2026-12-23", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 64 tokens, 30 types, es-modern order 4: reading -1.84 per letter; Verdict: too short.", "result": "partial"},
+    {
+      "date": "2026-12-31",
+      "kind": "verification",
+      "technique": [
+        "plaintext matching",
+        "key matching"
+      ],
+      "what": "Independent blind verification (kubafracek, with Google Gemini in Antigravity) from 300 DPI MemoriaMexico PDF renders of pp. 109 (T1), 114 (T2), and 100 (key evidence). Blind pass matched 64/65 tokens directly (T1 47/47 exact, T2 17/18 exact including 27 and 57 in Palomas); 3x comparison confirmed T2 L4 'no' is a ligatured 51 (top bar of 5 touching uncrossed slanted 1, pencil gloss 'n'), all 17 p. 100 glossed groups, and T1 '20-125.'. decode.py exited 0 (64/65 target mapped, 17/17 p. 100).",
+      "result": "worked"
+    }
    ],
   "outcome": {"validation": {"date": "2026-12-23", "model": "es-modern", "file": "validation.tsv", "tokens": 64, "types": 30, "tokens_per_type": 2.13, "score": -1.84, "nulls": {}, "verdict": "too short", "notes": "claimed per-occurrence score -1.84; polyphony 0.0; 1 unread tokens left out; annealer on the real text from random keys reached n/a"}, 
     "class": "read",
@@ -151,7 +162,7 @@
       "key recovered",
       "key extended or corrected"
     ],
-    "verification": ["contemporary decipherment", "historical consistency"],
+    "verification": ["contemporary decipherment", "historical consistency", "independent verification"],
     "provenance": "contributed",
     "first_break": true,
     "fraction_read": 0.9846,
@@ -217,6 +228,12 @@
         "role": "key or decipherment used",
         "date": "1908",
         "note": "Contemporary 1908 interlinear pencil glosses on PDF p. 100 (f. 98) and p. 114 (f. 111) in AHSEDENA exp. XI/481.4/14710."
+      },
+      {
+        "who": "kubafracek",
+        "role": "verification",
+        "date": "2026-12-31",
+        "note": "Independent blind verification from 300 DPI MemoriaMexico PDF renders of pp. 100, 109, and 114 (with Gemini in Antigravity)"
       }
     ],
     "gaps": [

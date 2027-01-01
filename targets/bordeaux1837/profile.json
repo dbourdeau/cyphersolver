@@ -20,7 +20,7 @@
    },
    "length": {
     "tokens": 865,
-    "distinct": 88,
+    "distinct": 89,
     "unit": "symbols",
     "measured": true,
     "file": "transcription.txt"
@@ -29,7 +29,7 @@
     "by": "llm from images",
     "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/1352752",
     "image_quality": "fair",
-    "notes": "By the contributor in the PARES viewer. The front is a second state, corrected with the reading begun; the copy of the back was not blind. Not compared with the photographs in the review."
+    "notes": "By the contributor in the PARES viewer. Each side was copied twice, the second time blind by an AI subagent; both copies are by AI models. Where the copies of the front differ and the shape does not decide, the sign is marked doubtful. Not compared with the photographs by a person, nor in the review."
    }
   }
  ],
@@ -40,7 +40,7 @@
   ],
   "summary": "25 letters (no j), four signs a letter: 75-99, 101-125, 551-575 in alphabetical order and the alphabet moved five places; an underlined i for i; a few word signs and punctuation signs.",
   "symbol_kind": "digits and letters",
-  "distinct_symbols": 88,
+  "distinct_symbols": 89,
   "homophones": {
    "used": true
   },
@@ -62,10 +62,10 @@
  },
  "conditions": {
   "prior_solution": {
-   "exists": "no",
-   "found": "not found",
+   "exists": "in archive",
+   "found": "after reading",
    "used": false,
-   "where": "The contributor made a short search and found nothing. Books and theses were not searched."
+   "where": "A decipherment of 1837 in the same file (images 49-50), found by the contributor on 31 December 2026 after the table was closed and the reading published; afterwards it gave eight word signs."
   },
   "attack": "known plaintext",
   "inputs": [
@@ -78,7 +78,7 @@
    "Claude"
   ],
   "first_date": "2026-12-30",
-  "last_date": "2026-12-30"
+  "last_date": "2027-01-01"
  },
  "solution": [
   {
@@ -113,6 +113,30 @@
    "kind": "verification",
    "what": "Review: the rule was applied to all signs by our own script. It gives 145 of 207 cipher words whole with no doubtful sign (70.0%), 163 (78.7%) with the doubtful signs accepted. On the Toulouse letter it gives 146 of the 158 letters written above at the time; the others are nine plain i signs and the spelling Reyna Cristina.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "verification",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "A decipherment of 1837 found in the same file (images 49-50), after the reading. It confirms 87.3% of the letters (contributor's count), gives eight word signs and corrects one sentence (issue #5947).",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Recount with the word signs of 1837 (issue #5947): 154 of 206 words (74.8%); 146 without them.",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "verification",
+   "what": "Second, blind copy of the front (image 62) by an AI subagent for the contributor (issue #5947). The copies agree on 407 of 496 aligned signs (82.1%) if the second copy's / is the first copy's f, which was decided after the first figure; without that on 385 of 493 (78.1%), under the contributor's own mark of 80%. The contributor's side judged 49 differences in the image by shape alone, knowing the reading: 16 settled, 33 left doubtful. 21 sure words became doubtful, two became holes, one doubtful word became sure. Put into transcription.txt and counted with decode.py: 132 of 206 words (64.1%), 39 on a doubtful sign, 35 other holes; 124 (60.2%) without the word signs of 1837. No person has compared the copies with the photograph.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -127,14 +151,15 @@
    "transcription",
    "key recovered"
   ],
-  "fraction_read": 0.7005,
+  "fraction_read": 0.6408,
   "fraction_read_unit": "words",
   "fraction_read_method": "measured",
-  "fraction_read_source": "145 of 207 cipher words (words.tsv, written by decode.py count).",
+  "fraction_read_source": "132 of 206 cipher words (words.tsv, written by decode.py count), after two copies of the front; eight of them are word signs known from the decipherment of 1837 (124 without them).",
   "verification": [
-   "key confirms"
+   "key confirms",
+   "contemporary decipherment"
   ],
-  "key_evidence": "The letters written at the time above the Toulouse letter agree with the rule in 146 of 158 places.",
+  "key_evidence": "The letters written at the time above the Toulouse letter agree with the rule in 146 of 158 places. A decipherment of this letter made in 1837, found afterwards in the same file, confirms 87.3% of its letters (contributor's count).",
   "validation": {
    "date": "2026-12-30",
    "verdict": "not applicable",
@@ -148,23 +173,24 @@
     "date": "2026-12-30",
     "source": "https://github.com/dbourdeau/cyphersolver/issues/5251",
     "note": "Find, copy, key, reading and translation, with Claude."
+   },
+   {
+    "who": "contemporary",
+    "role": "prior solution",
+    "date": "1837",
+    "note": "Decipherment in the same file, images 49-50."
    }
   ],
   "gaps": [
    {
-    "item": "44 words with a wrong, missing or unread letter (images 62 and 63)",
+    "item": "35 words with a wrong or missing letter (images 62 and 63)",
     "blocker": "illegible",
-    "detail": "ink shows through from the other side, and the writer made slips; the contributor looked at both pages twice"
+    "detail": "ink shows through, and the writer made slips"
    },
    {
-    "item": "18 words that rest on a doubtful sign",
+    "item": "39 words that rest on a doubtful sign",
     "blocker": "illegible",
-    "detail": "the sign is not clear in the photograph"
-   },
-   {
-    "item": "word signs 18, 28, 53 and 183",
-    "blocker": "open-codes",
-    "detail": "each stands once in this letter; 28 is probably Don Carlos, from the sense"
+    "detail": "the sign is not clear in the photograph, or the two copies differ on it"
    }
   ],
   "texts": [
@@ -177,18 +203,18 @@
     "translation": "translation.md",
     "state": "read in part",
     "language": "fr",
-    "cipher_words": 207,
-    "holes": 62,
-    "read_share": 0.7005,
+    "cipher_words": 206,
+    "holes": 74,
+    "read_share": 0.6408,
     "floor_used": false,
     "reading_review": {
      "grade": "B",
-     "by": "PR review of #5251 (AI agent, for the maintainers); not a person",
+     "by": "PR review of #5947 (AI agent, for the maintainers); not a person",
      "reader_kind": "model",
-     "date": "2026-12-30",
-     "note": "Whole sentences on the front; the middle of the back has gaps. 145 of 207 cipher words with no doubt. No person has checked it."
+     "date": "2027-01-01",
+     "note": "Whole sentences on the front, many of their words on a doubtful sign; the back has gaps. 132 of 206 cipher words, after a second copy of the front. Both copies are by AI models; no person has checked them."
     },
-    "summary": "The brother of the Queen Regent, the King of Naples, advises her once more to come to terms with her uncle and to carry out a plan of union that would keep a rank for her daughters."
+    "summary": "The King of Naples advises his sister, the Queen Regent, once more to come to terms with her uncle Don Carlos and to carry out a plan of union that would keep a rank for her daughters and end the war in Spain."
    }
   ],
   "first_break": true

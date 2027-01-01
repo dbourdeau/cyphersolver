@@ -7664,11 +7664,11 @@ Pay no attention to this telegram.
 
 **Running text (Russian)**
 
-Предлагаю настоять на обмене в первую очередь учительницы […] Днепровского стрелполка Хараказ Валентины, попавшей в плен на реке Уборте, участке Перга–Юров[о].
+Предлагаю настоять на обмене в первую очередь учительницы […] Днепровского стрелполка Х. В., попавшей в плен на реке Уборте, участке Перга–Юров[о].
 
 **English translation**
 
-I propose to insist on the exchange, first of all, of the teacher […] of the Dnieper Rifle Regiment, Valentina Kharakaz, who was taken prisoner on the river Ubort, sector Perga–Yurovo.
+I propose to insist on the exchange, first of all, of the teacher […] of the Dnieper Rifle Regiment, V. Kh., who was taken prisoner on the river Ubort, sector Perga–Yurovo.
 
 **Notes on the record**
 
