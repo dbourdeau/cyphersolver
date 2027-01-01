@@ -10,10 +10,10 @@
   const link = (href, text) => { const a = el('a', '', text); a.href = href; return a; };
   const plural = (n, word, many) => n.toLocaleString('en') + ' ' + (n === 1 ? word : many);
   const get = (url, opts) => fetch(url, opts).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); });
-  // The API's copy is about a minute old at most, but it answers 60 requests an hour per visitor; after that, or if it
-  // fails, the raw file, which may be five minutes old
+  // no-cache: the browser would keep the API's answer for a minute. The API answers 60 requests an hour per visitor;
+  // after that, or if it fails, the raw file, which may be five minutes old
   const getList = () => SAMPLE ? get('board-sample.json')
-    : get('https://api.github.com/repos/' + REPO + '/contents/board.json?ref=board-data', { headers: { Accept: 'application/vnd.github.raw+json' } })
+    : get('https://api.github.com/repos/' + REPO + '/contents/board.json?ref=board-data', { cache: 'no-cache', headers: { Accept: 'application/vnd.github.raw+json' } })
       .catch(() => get('https://raw.githubusercontent.com/' + REPO + '/board-data/board.json', { cache: 'no-cache' }));
   const theme = () => location.protocol === 'https:'
     ? new URL('giscus-' + (document.documentElement.dataset.theme === 'light' ? 'light' : 'dark') + '.css', document.baseURI).href
@@ -135,9 +135,25 @@
     f.onsubmit = () => {      // a plain GET form into a new tab: GitHub shows the topic filled in, the writer posts it
       const c = $('dcipher').value.trim();
       $('dbody').value = (c ? 'Cipher: ' + c + '\n\n' : '') + $('dtext').value.trim();
-      dlg.close();
+      dlg.close(); posting = true;
     };
   }
+
+  /* Back on this tab: read the list again. After the form, a new topic needs 20 to 40 seconds to reach it, so look every
+     10 seconds until one appears, for a minute and a half at most. */
+  let posting = false, looked = Date.now(), timer = 0;
+  function refresh(tries) {
+    clearTimeout(timer); looked = Date.now();
+    getList().catch(() => null).then(b => {
+      if (b && b.enabled && b.updated > board.updated) {      // the raw file can be older than what is shown
+        const had = new Set(board.topics.map(t => t.n));
+        if (b.topics.some(t => !had.has(t.n))) posting = false;
+        board = b; chips(); if (!$('dlist').hidden) list();
+      }
+      if (posting && tries > 1 && !document.hidden) timer = setTimeout(refresh, 10000, tries - 1);
+    });
+  }
+  const back = () => { if (!document.hidden && (posting || Date.now() - looked > 60000)) refresh(posting ? 9 : 1); };
 
   const notOpen = () => say('The board is not open yet. Until it is, questions are welcome by', 'contribute.html#email', 'email');
 
@@ -147,6 +163,6 @@
     if (!b.enabled || !b.categories.some(c => mine(c.slug))) { notOpen(); return; }
     chips(); form(); $('dtools').hidden = false;
     $('dq').oninput = list; $('dsort').onchange = list;
-    addEventListener('hashchange', route); route();
+    addEventListener('hashchange', route); document.addEventListener('visibilitychange', back); route();
   }).catch(e => e.message === '404' ? notOpen() : say('The list of topics could not be loaded.', GH, 'See the discussions on GitHub'));
 })();
