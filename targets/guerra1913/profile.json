@@ -72,7 +72,8 @@
     "attack": "ciphertext-only",
     "human_role": "Feng-Yi (Hamilton) Wang (agp1p7) launched Batch-4 parallel cryptanalysis; AI agent downloaded DLXXIII.1.32.21-41, noticed the missing units digit 8, ran an exhaustive 3-row unit-partition C++17 SA solver to recover the exact 3x9 grid, and verified with a 5,000-trial control.",
     "models": [
-      "Gemini"
+      "Gemini",
+      "Google Gemini in Antigravity (independent blind verification of both CEHM scans and script audit, 1 Jan 2027)"
     ],
     "tools": [
       "C++17 3x9 partition SA solver",
@@ -81,7 +82,7 @@
     ],
     "sessions": 1,
     "first_date": "2026-12-19",
-    "last_date": "2026-12-19"
+    "last_date": "2027-01-01"
   },
   "solution": [
     {
@@ -109,7 +110,17 @@
       "what": "5,000-trial key-permutation Spanish trigram control yields z = 13.73 (0/5,000 exceedances).",
       "result": "worked"
     },
-    {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
+    {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"},
+    {
+      "date": "2027-01-01",
+      "kind": "verification",
+      "technique": [
+        "manual reconstruction",
+        "statistical test"
+      ],
+      "what": "Independent blind verification by kubafracek (with Gemini in Antigravity) against fresh downloads of both CEHM scans (DLXXIII.1.32.21-41.0001.jpg and 0002.jpg): confirmed all 165/165 two-digit groups verbatim (86 on p. 1, 79 on p. 2), clear framing, signature Coronel J Guerra, figure 65, overwritten 36, and the scribbled-out group before Vill[a]; reproduced control.py (z = 13.73, 0/5,000) and docs/_replay.py (165/165 units) cleanly.",
+      "result": "worked"
+    }
   ],
   "outcome": {
     "class": "read",
@@ -129,7 +140,8 @@
     "verification": [
       "key confirms",
       "statistical test",
-      "historical consistency"
+      "historical consistency",
+      "independent verification"
     ],
     "validation": {
       "date": "2026-12-19",
@@ -189,7 +201,8 @@
         "role": "new cipher",
         "note": "Catalogued entry 1468."
       },
-      {"who": "dudout", "role": "verification", "date": "2026-12-22", "source": "https://github.com/dbourdeau/cyphersolver/issues/3094"}
+      {"who": "dudout", "role": "verification", "date": "2026-12-22", "source": "https://github.com/dbourdeau/cyphersolver/issues/3094"},
+      {"who": "kubafracek", "role": "verification", "date": "2027-01-01", "note": "independent blind verification of both CEHM scans (165/165 groups) and reproduction of control.py and docs/_replay.py (with Gemini in Antigravity)"}
     ],
     "gaps": [
       {
