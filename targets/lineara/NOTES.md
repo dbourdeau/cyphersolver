@@ -643,7 +643,7 @@ Refuted: I5.
 Sources: Theo Nash, [9 Dec 2026](https://tmsnash.substack.com/p/has-ai-helped-decipher-linear-a) and
 [23 Dec 2026](https://tmsnash.substack.com/p/how-not-to-decipher-linear-a); Tom di Mino's
 [reply, 15 Dec 2026](https://tomdimino.substack.com/p/what-i-learned-deciphering-linear); repository
-[plasma-ai/kaphtor](https://github.com/plasma-ai/kaphtor) at commit 214153fa (30 Dec 2026). The *Ya Diktu* preprint was not read.
+[plasma-ai/kaphtor](https://github.com/plasma-ai/kaphtor) at commit 214153fa (30 Dec 2026). The *Ya Diktu* preprint is covered in the last subsection.
 Scripts and outputs: `reading/kaphtor_audit/` (each takes the path of a kaphtor clone; `corpus_checks.py` uses our corpus).
 
 Verdict: Linear A is not shown to be Semitic. Semitic is not ruled out either; our own test has no power to do that.
@@ -684,6 +684,42 @@ only clarified. The listed support for `*301` = NA is mostly the formula word al
 PK Za 8 ]-NU beside PK Za 11 *301 (Davis, cited there), for an n- sound.
 
 Not checked: Tests A-C, E-I and K-M were read in summary only, not rerun; kaphtor's corpus and its KU-RO arithmetic were not audited.
+
+### The *Ya Diktu* preprint (v2.7, December 2026, 60 pp.; read in full 1 January 2027)
+
+Source: [Ya Diktu: Grammar of the Minoan Peak Sanctuary Libation Formula](https://www.minoanmystery.org/linear-a/ya-diktu-grammar-tom-di-mino.pdf?v=2.7).
+Checks: `preprint_checks.py` (kaphtor clone, then our `data/corpus.json`). The verdict above stands. The finer Semitic grammar was not
+judged by a Semitist.
+
+**Sound.** The formula texts and tablet figures compared with our corpus mostly match (HT 104 does sum to 95). Uncertain signs, breaks
+and rival readings are often flagged, and Appendix C says the word-shape and Kober-trio tests do not survive permutation. KU-RO
+"total" and several vessel names are Gordon's or others', and could be loanwords.
+
+**Not sound.**
+- `*301` = NA is circular (§4.1): a Semitic verb is assumed, roots in -w-y are searched, and the one that suits a prayer is kept.
+  kaphtor's root file has 30 such records with 18 different first consonants ("bow down", "be", "collect" among them).
+- The spelling rules vary by word. TE is a silent-vowel /t/ in SI-RU-TE *šīrūt* and a full *ṣē* in the next word,
+  TA-NA-RA-TE-U-TI-NU. JA is "O!", a root consonant or a verb prefix. U-NA-KA-NA-SI is "my gathering", but U-NA-RU-KA-NA-TI is "may
+  you gather", with an unwritten *s* supplied.
+- SA-RU is "king" in Appendix C.1, which counts all six tablet faces; the kaphtor lexicon reads it "barley" on four of them (HT 86a,
+  86b, 95a, 95b) and "king" on two (HT 94b, 123+124a).
+- HT 95a and 95b list six words in a row with like amounts. The preprint and lexicon read them as a temple due, "amount", barley,
+  emmer, "nobles" and parched grain; parallel recipients are likelier.
+- Semitic matches are cheap. With part of his spelling freedoms (our approximation), words of 3+ signs match a root in his file this often:
+
+| Words | Real | Signs shuffled | p |
+|---|---:|---:|---:|
+| Linear A (464) | 0.886 | 0.830 | 0.005 |
+| Linear B (642, sampled) | 0.783 | 0.741 | 0.007 |
+
+  Linear A beats chance by a little, and so does Greek, so the excess says nothing about the language.
+- The p = 0.0001 of Appendix C is the semantic-anchor test (Test D above), which hand-picked Greek words match.
+- By the author's own account the last verb carries a second-person ending extended from another conjugation (§6.1), and PI-NA "presence"
+  needs a Cretan innovation, since PA-NI is the expected form (§5.2).
+- About 60 of the 100 "diagnostic" words of Appendix C are CANDIDATE or SPECULATIVE in the kaphtor lexicon. The etymologies of Athena,
+  Artemis, the Sea Peoples and others rest on the same readings.
+
+What would change the verdict: sign values and spelling rules fixed in advance that then predict words in newly found inscriptions.
 
 ## Remaining gaps
 - Salgarella 2025 check for HT 34 - blocker: needs-physical-access; closed-access Cambridge Element, library copy needed

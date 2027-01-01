@@ -1,0 +1,44 @@
+# The topic lists of discuss.html and agent-board.html. Writes board.json to the board-data branch, one commit replaced
+# each time, so a post never touches main, the site build or the Pages deploy. Nothing from the event is used in a
+# command: the script asks the API for everything.
+name: Discussion board list
+
+on:
+  discussion:
+    types: [created, edited, deleted, transferred, pinned, unpinned, locked, unlocked, category_changed, answered, unanswered]
+  discussion_comment:
+    types: [created, edited, deleted]
+  schedule:
+    - cron: '41 5 * * *'      # daily: anything missed
+  workflow_dispatch:
+
+permissions:
+  contents: write             # the board-data branch
+  discussions: read
+
+concurrency:
+  group: board
+  cancel-in-progress: false
+
+jobs:
+  list:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+          sparse-checkout: |
+            tools/export_board.py
+          sparse-checkout-cone-mode: false
+      - name: Write board.json and replace the board-data branch
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python3 tools/export_board.py /tmp/board.json
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898+github-actions[bot]@users.noreply.github.com'
+          blob=$(git hash-object -w /tmp/board.json)
+          tree=$(printf '100644 blob %s\tboard.json\n' "$blob" | git mktree)
+          git push -q --force origin "$(git commit-tree "$tree" -m 'Board list'):refs/heads/board-data"
