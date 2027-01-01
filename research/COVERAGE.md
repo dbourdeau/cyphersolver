@@ -473,7 +473,7 @@ ONB (leads 2832-2837), retry 15 Nov: api.onb.ac.at manifests 504 and the new vie
 ## Geniza image screen (26 Nov 2026, `sweep_2026-11-26_geniza_image_screen`)
 - **Swept:** 3,630 PGP documents (the 36,580-document bulk dump filtered to magic, pen-trial, symbol, alphabet, "unknown" and odd untyped / paraliterary / literary leaves, plus weaker-signal letters, lists, legal and state documents), 3,624 of them with images, on 545 contact sheets read by sub-agents with a per-sheet log, then 111 sheets re-read, 46 ambiguous flags looked at full size, and the unclear ones vetted. Result: no new catalogue entry; one unclear table (T-S AS 205.41) as an unvetted lead; the known Geniza ciphers in the pool were re-found (8 of 9 flagged; the miss was T-S AS 205.186). Key material noted: JRL Ar. 392 and Ar. 434, JRL L 259, DK 248, T-S 16.140 (atbash), T-S 12.740 (Coptic alphabet glossed in Hebrew).
 - **Lesson:** five of the eight apparent new scripts were ordinary Hebrew or Judaeo-Arabic photographed upside down; rotate every verso before calling it a secret script.
-- **Still unswept:** ciphers inside letters (3 of the 13 known Geniza ciphers are letters; about 11,000 PGP letters were not screened, 22,000 images), six documents with no image (33983, 1423, 3223, 19346, 22580, 23820), the NLI and AIU leaves (Cloudflare), the Friedberg catalogue (registration), leaves too small to judge on a contact sheet.
+- **Still unswept:** ciphers inside letters (3 of the 13 known Geniza ciphers are letters; about 11,000 PGP letters were not screened by eye, 22,000 images; on 31 Dec 2026 `sweep_2026-12-31_geniza_text` tested the machine text of all pages for letter ciphers and viewed 458 letters picked by their wording), six documents with no image (33983, 1423, 3223, 19346, 22580, 23820), the NLI and AIU leaves (Cloudflare), the Friedberg catalogue (registration), leaves too small to judge on a contact sheet.
 - **Letter follow-up (26 Nov 2026):** 303-letter image sample (1 of 3 controls caught; embedded passages are invisible on contact sheets) and a wider note-wording pass over all PGP letters (172 letters, 8 opened): nothing new. Letters in PGP are closed for both routes; do not repeat the image screen.
 
 ## Ktiv and Friedberg (26 Nov 2026, `sweep_2026-11-26_ktiv`)
@@ -616,7 +616,8 @@ Five texts found and deciphered (Grec 1038, Grec 2228, Coislin 126, Supplément 
 ## BnF Hebrew manuscripts (25 Dec 2026, `sweep_2026-12-25_bnf_hebrew`)
 
 - **Swept at catalogue level:** Hébreu and Samaritain, through Zotenberg 1866 (full text, two scans) and 60-odd terms in Archives et manuscrits. **0 candidates.** The only running cipher named is Hébreu 881, 882 and 1294 (c. 1600), already `targets/hebreu881-882`; the "alphabet crypté" of Hébreu 603 ff. 124-126 is seven angel seals (images seen).
-- **Still unswept:** paging (openapi.bnf.fr gave HTTP 429 after about 25 images): Hébreu 633, 632, 326, 763, 394, 851, 1165, 1456 first, then colophons and flyleaves of the dated volumes; Hebrew-language terms.
+- **Paged on 31 Dec 2026** (`sweep_2026-12-31_hebrew_colophons`): the named leaves of Hébreu 326, 763, 1165 and 1456, and the whole of 394, 632, 633, 851, 1103, 1421, 1443 and 1479, 2,369 images. No enciphered text. Keys: Hébreu 1456 f. 136r and Hébreu 633 view 535 (letter swaps, key sentences), Hébreu 394 f. 175r (Alphabet of Metatron).
+- **Still unswept:** colophons and flyleaves of the dated volumes; Hebrew-language terms.
 
 ## BnF Arabe, Persan and Turc: catalogue terms (30 Nov 2026, re-run 25 Dec 2026, `sweep_2026-11-30_bnf_oriental`)
 
@@ -701,3 +702,16 @@ Thirty-five folders over about eight hours, oldest material first. Library books
 
 - **Done:** all 7 files searched by script for vowel, shift, mirror and backwards ciphers; every ranked odd line read, all odd runs before 1200, the best 11,200 from 1200 on. Cipher in 21 manuscripts, 5 more possible; 0 leads. Written up: latin3719, latin6943, bnfvowels.
 - **Left:** 41,137 lower-ranked odd runs from 1200 on; text the machine reader skipped; IRHT-hosted images; several printed editions.
+
+## Cipher traditions before 1400, nine sweeps (31 Dec 2026, `sweep_2026-12-31_*`)
+
+21 leads (13173-13193), 0 promoted. What each README lists as left is not repeated here in full. Letters and a list of books for everything left: `sweep_2026-12-31_requests`, not sent.
+
+- **Armenian** (`armenian`, 8 rows): 8 printed colophon and catalogue volumes and Abrahamyan's chapter on ciphers. One line of Yerevan 1028 (1296) read. **Left:** Matenadaran and New Julfa images, Abrahamyan 1978.
+- **Georgian** (`georgian`, 0): no unread cipher in print; the tables of all five letter and number systems (handbook of 1997); Vat. iber. 1 and 4 (all images). **Left:** Atanelishvili 1982.
+- **Hebrew books** (`hebrew_colophons`, 0): Paris volumes above; 1,737 Bodleian records. **Left:** SfarData and the Israeli catalogue, by a person.
+- **Geniza and Firkovich text** (`geniza_text`, 4 rows): machine transcription of the National Library of Israel's images, 20 letter systems. **Left:** images of the four finds, by a person at Ktiv. Unsolved Hebrew (13183, 13184, 13185) is left for George Lasry, not to be solved here.
+- **South Slavic** (`south_slavic`, 7 rows, all after 1400): all 38 files of the *Glasnik* of the Serbian Learned Society searched on 1 Jan 2027; every secret note in it but one (text not printed) has been read in print. **Left:** Kostić 1913, Yatsimirskij 1921, Conev II.
+- **Syriac** (`syriac`, 1 row; the printed riddle seen, 1372/73 proposed for the date) and **Samaritan** (`samaritan`, 1 row): Barb. or. 1 and Vat. sam. 2 seen whole. **Left:** the Halle Samaritan database (its server answers with another site's certificate), and an ultraviolet photograph of St Petersburg roll 17.
+- **Chanceries before c. 1410** (`chanceries14`, 0): 166 volumes of printed registers and journals; every cipher found has its key. **Left:** Bock 1934 (John XXII); six archive letters drafted, not sent.
+- **India** (`india`, 0): key tables and one unread lead (2903) tested without result; the end of the writing in 62 Bodleian books. 44 scans of the Poona (BORI) catalogues searched; two scribes' notes written backwards, one turned round here. **Left:** the same search on other catalogues that print colophons.
