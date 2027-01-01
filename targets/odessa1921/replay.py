@@ -136,9 +136,9 @@ def decode_telegram(doc_id):
 
 def state_of(counts):
     strict = counts["cipher_words"] - counts["holes"]
-    if strict * 5 < counts["cipher_words"] * 3:
+    if strict * 5 < counts["cipher_words"] * 2:
         return "decoded, not read"
-    if counts["read_share"] >= 0.95:
+    if counts["read_share"] >= 0.75:
         return "read"
     return "read in part"
 
