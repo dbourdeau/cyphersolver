@@ -7,14 +7,14 @@ zero target-specific words or cover names):
   - lang/lexicons/nl.json.gz (17,918 external Dutch words with early-modern u/v, i/j folding)
   - lang/corpora.py `nl-gutenberg` (external Dutch word-bigram distribution: 248,061 words)
 
-Tests across all six letters (1,508 cipher tokens):
-  1. Layer 1 spelling alphabet (377 tokens, 44 signs): 5,000 random permutations of the
+Tests across all six letters:
+  1. Layer 1 spelling alphabet: 5,000 random permutations of the
      same letter multiset scored by both `nl-modern` (order-4, spaces=True) and exact
      Dutch word-hit rate against `lang/lexicons/nl.json.gz`.
   2. Layer 2 Marin / Zeydelaar 1787 Vol. II book cipher: deterministic integrity check
-     across all 341 distinct book codes plus external Dutch lexicon coverage.
-  3. Layer 4 grammar/function symbols (543 occurrences, 29 signs): 5,000 random
-     permutations of the 29 sign values scored by external Dutch word-bigram log-likelihood
+     across all distinct book codes plus external Dutch lexicon coverage.
+  3. Layer 4 grammar/function symbols: 5,000 random permutations of the
+     sign values scored by external Dutch word-bigram log-likelihood
      and attested Dutch word-bigram hit count from `nl-gutenberg` across all adjacent word
      pairs touching a Layer 4 token.
 """
@@ -177,7 +177,7 @@ def main():
                 k, c = m.group(1), m.group(2)
                 if k == "S":
                     spell_tokens.append(c)
-                elif k == "B":
+                elif k == "B" and c not in KEY["number_slips"]:
                     marin_used.add(c)
                 elif k == "G":
                     grammar_occ += 1
@@ -240,7 +240,7 @@ def main():
     beats_gh = sum(1 for x in null_ghits if x >= real_ghits)
 
     p_bound = 1.0 / (N_TRIALS + 1)
-    print("=== Breukelman 1796 External Non-Circular Control (6 letters, 1,508 cipher tokens) ===")
+    print("=== Breukelman 1796 External Non-Circular Control (6 letters) ===")
     print(f"External resources: lang/lm.py nl-modern (o4, spaces=True), lang/lexicons/nl.json.gz ({len(lex):,} words), nl-gutenberg ({n_words:,} words, {len(w2):,} bigrams)")
     print(f"Layer 1 Spelling ({len(spell_tokens)} tokens, {len(s_keys)} signs, {N_TRIALS:,} permutations):")
     print(f"  nl-modern o4 char LM = {real_lm:+.4f} | null = {mean_lm:+.4f} (sd = {sd_lm:.4f}) | z = {z_lm:+.2f} | null >= real: {beats_lm}/{N_TRIALS}")

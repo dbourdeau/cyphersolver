@@ -64,26 +64,11 @@ def _line_to_words(body: str):
     return words
 
 
-# Four lines where a cipher word ending in '-n' immediately precedes secondary [G:♆] (naar -> [zal]).
-# Splitting at that word boundary prevents character-level edit distance from matching the preceding
-# word's final '-n' to the initial 'n-' of 'naar' across the word boundary.
-SPLIT_BEFORE_ZAL = {"N03_05", "N03_24", "N04_18", "N06_40"}
-
-
 def mechanical():
     out = []
     for tfile in TFILES:
         for lbl, body in dec.parse_lines(tfile):
             if not dec.TOKEN_RE.search(body):
-                continue
-            if lbl in SPLIT_BEFORE_ZAL and "[G:♆]" in body:
-                left, right = body.split("[G:♆]", 1)
-                w1 = _line_to_words(left)
-                w2 = _line_to_words("[G:♆]" + right)
-                if w1:
-                    out.append((lbl + "a", w1))
-                if w2:
-                    out.append((lbl + "b", w2))
                 continue
             words = _line_to_words(body)
             if words:
@@ -93,13 +78,5 @@ def mechanical():
 
 def reading():
     raw = _extract_reading_lines()
-    out = {}
-    for k, v in raw.items():
-        if k in SPLIT_BEFORE_ZAL and "[zal]" in v:
-            left, right = v.split("[zal]", 1)
-            out[k + "a"] = left.strip()
-            out[k + "b"] = "[zal]" + right
-        else:
-            out[k] = v
     mech_labels = {lbl for lbl, _ in mechanical()}
-    return {k: v for k, v in out.items() if k in mech_labels}
+    return {k: v for k, v in raw.items() if k in mech_labels}

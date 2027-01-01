@@ -2,7 +2,7 @@
 
 ## Enciphered passage
 
-Dresden 1 November 96. Laat de geheele brief warme[n]. Vanprooijen kan zich oover geen lange rijs beklaagen, want in 48 uuren is hij op de wal van Curacao aangekoomen. De Vismarkt heeft aan a. 40 millioen Erwten tot voortzett[in]g des oorlog doen aanbieden. De zending van den Kees naar Egipten wordt in Dresden als eene nieuwe intrigue van Z. beschouwt; men denkt aan geen vrede.
+Dresden 1 November 96. Laat de geheele brief warme[n]. Vanprooijen kan zich oover geen lange rijs beklaagen, want in 48 uuren is hij aan de wal van Curacao aangekoomen. De Vismarkt heeft aan a. 40 millioen Erwten tot voortzett[in]g des oorlog doen aanbieden. De zending van den Kees naar Egipten wordt in Dresden als eene nieuwe intrigue van Z. beschouwt; hij denkt aan geen vrede.
 
 ## Sympathetic-ink clear passage
 

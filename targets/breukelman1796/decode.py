@@ -59,6 +59,8 @@ def decode_token(kind: str, code: str):
         return (txt if ok else None), ok
     if kind == "B":
         val = KEY["marin1787"].get(code)
+        if val is None and code in KEY["number_slips"]:
+            val = KEY["number_slips"][code]["value"]  # bracketed in the reading, so a hole in the strict count
         return val, (val is not None)
     if kind == "D":
         txt, ok = decode_digits(code)
@@ -102,6 +104,24 @@ def decode_line(body: str):
     return decoded, total, holes
 
 
+def strict_counts():
+    """Count holes per letter from the aligned reading: '#' (open code) or a bracketed word."""
+    reading = dict(parse_lines("reading_lines.txt"))
+    out = []
+    for fn in DEFAULT_FILES:
+        words = opened = marked = 0
+        for lbl, body in parse_lines(fn):
+            _, t, h = decode_line(body)
+            words += t
+            opened += h
+            if t:
+                line = reading.get(lbl, "")
+                marked += sum(1 for w in line.split() if "[" in w)
+                assert line.count("#") == h, f"{lbl}: {line.count('#')} '#' in the reading, {h} open codes"
+        out.append((fn, words, opened, marked))
+    return out
+
+
 def main():
     args = [a for a in sys.argv[1:] if a != "--check"]
     check_mode = "--check" in sys.argv[1:]
@@ -128,6 +148,13 @@ def main():
         print(f"TOTAL: {grand_total - grand_holes}/{grand_total} cipher tokens resolved mechanically ({gpct:.2f}%, {grand_holes} open)")
     if check_mode:
         assert grand_total > 1000, f"Expected > 1000 cipher tokens, got {grand_total}"
+        tw = th = 0
+        for fn, words, opened, marked in strict_counts():
+            holes = opened + marked
+            tw += words
+            th += holes
+            print(f"strict {fn}: {words - holes}/{words} ({100.0 * (words - holes) / words:.1f}%; {opened} open, {marked} marked)")
+        print(f"strict TOTAL: {tw - th}/{tw} ({100.0 * (tw - th) / tw:.1f}%)")
         print("decode.py --check: OK")
 
 
