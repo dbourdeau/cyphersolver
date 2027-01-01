@@ -126,6 +126,17 @@ No person has checked the images, the reading or the translation.
 - [x] key-rebuild: from the repeats and the clear words around the cipher.
 - [x] retry: all signs of the open words looked at again on the enlarged image.
 
+## Independent verification (1 January 2027)
+Checked by Jakub Frąckiewicz (`kubafracek`) with Gemini (Google Antigravity). This is an AI-assisted check; no human sign check was performed.
+
+- **Blind visual transcription (primary scan):** All 77 book-cipher groups on image 6 of CEHM-Carso IX-1.2-8.142.1 (`IX-1.2-8.142.1.0006.jpg`) were cropped into line strips and transcribed blind before opening any repository transcription, key, reading, or notes file. Token-for-token comparison against `transcription_1864-07-26.txt` and `decryption_1864-07-26.tsv` gave 77/77 exact token matches and 17/17 exact word-grouping matches (0 discrepancies).
+- **Zoomed inspection of overwritten figures:** 3x-5x enlargements confirm the three transcription doubts: `7/3` (last group of *cruces*, `3` overwritten darkly over another figure), `1/2` (sixth group of *emperador*, `1/2` heavily overwritten over `7/4`), and `2/4` (final open group, darkened `2`). Surrounding clear text on image 6 (including `á los ministros &.` and overwritten `de` before `5/7 5/11 5/14`) also matches the scan.
+- **Key and counts audit:** Independent recount of `key.tsv` confirms 41 distinct groups across 77 occurrences with zero conflicts and zero polyphony: 15 repeated groups covering 51 occurrences (each in two or more deciphered words), 21 single-occurrence groups covering 21 occurrences, and 5 open groups covering 5 occurrences (`5/7`, `5/11`, `5/14`, `7/12`, `2/4`).
+- **Replay and statistical validation:**
+  - `targets/arrangoiz1864/replay.py`: `ok` (77 signs, 41 different; 17 cipher words, 3 holes, share 0.8235; table matches transcription, key, and reading).
+  - `docs/_replay.py arrangoiz1864 --check`: reproduces with 0 unmarked differences (14/15 counted cipher words exact, 1 marked hole `*[l]a*`, 2 open-code holes; 72/72 decoded units exact; 0 polyphony).
+  - `docs/_validate.py arrangoiz1864`: 72 decoded tokens (5 unread), 36 types, 2.0 tokens/type, `es-modern` score -2.286, polyphony 0.0, verdict `too short` (matching `profile.json`).
+
 ## Credit
 - The papers: Centro de Estudios de Historia de México (CEHM-Carso), Fundación Carlos Slim.
 - Roberto Narváez (2019) prints Arrangoiz's explanation of the book cipher.
