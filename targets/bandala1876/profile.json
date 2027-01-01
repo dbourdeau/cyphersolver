@@ -30,6 +30,111 @@
     "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11355.pdf#page=293",
     "notes": "48 signs; the 19th of line 2 is written here as (aj). Compared with the enlarged image in the review."
    }
+  },
+  {
+   "id": "11288 pp. 149-150",
+   "read": "read",
+   "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.4/11288, PDF pp. 149-150",
+   "date": "1876-08-26",
+   "year": 1876,
+   "country": "Mexico",
+   "route": "San Luis Potosí -> Mexico City",
+   "places": {
+    "from": "San Luis Potosí",
+    "to": "Mexico City"
+   },
+   "language": "Spanish",
+   "pages": 2,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false
+   },
+   "length": {
+    "tokens": 216,
+    "distinct": 21,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription_5892.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11288.pdf#page=149",
+    "image_quality": "good",
+    "notes": "Copied from the image by the contributor's agent. Not compared with the scan in the review. No person has checked it."
+   }
+  },
+  {
+   "id": "11288 p. 148",
+   "read": "read",
+   "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.4/11288, PDF p. 148",
+   "date": "1876-08-26",
+   "year": 1876,
+   "country": "Mexico",
+   "route": "San Luis Potosí -> Mexico City",
+   "places": {
+    "from": "San Luis Potosí",
+    "to": "Mexico City"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false
+   },
+   "length": {
+    "tokens": 105,
+    "distinct": 21,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription_5892.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11288.pdf#page=148",
+    "image_quality": "good",
+    "notes": "Copied from the image by the contributor's agent. Not compared with the scan in the review. No person has checked it."
+   }
+  },
+  {
+   "id": "11266 p. 79",
+   "read": "read",
+   "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.4/11266, PDF p. 79",
+   "date": "1876-09-19",
+   "year": 1876,
+   "country": "Mexico",
+   "route": "San Luis Potosí -> Mexico City",
+   "places": {
+    "from": "San Luis Potosí",
+    "to": "Mexico City"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false
+   },
+   "length": {
+    "tokens": 141,
+    "distinct": 22,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription_5892.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11266.pdf#page=79",
+    "image_quality": "good",
+    "notes": "Copied from the image by the contributor's agent. Not compared with the scan in the review. No person has checked it."
+   }
   }
  ],
  "system": {
@@ -74,7 +179,7 @@
    "Anthropic Claude Opus 5.6 (review, this folder)"
   ],
   "first_date": "2026-12-25",
-  "last_date": "2026-12-26"
+  "last_date": "2027-01-01"
  },
  "solution": [
   {
@@ -90,6 +195,12 @@
    "date": "2026-12-26",
    "kind": "verification",
    "what": "Review: image compared, text decoded by script, solver for paired alphabets run on the text and on ten shuffles.",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "verification",
+   "what": "3 more telegram(s) (issue #5892) run through the key by script: 88 of 96 cipher words straight from the key, 0 more from the clear texts of the time, 8 holes.",
    "result": "worked"
   }
  ],
@@ -119,17 +230,34 @@
     "date": "2026-12-25",
     "note": "warrofua, with Anthropic Claude: key recovered from the ciphertext and reading (issue #4021).",
     "source": "https://github.com/dbourdeau/cyphersolver/issues/4021"
+   },
+   {
+    "who": "tox5tox5",
+    "role": "solution",
+    "date": "2027-01-01",
+    "note": "The readings. With Claude (Anthropic); CC BY 4.0.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5892"
+   },
+   {
+    "who": "tox5tox5",
+    "role": "transcription",
+    "date": "2027-01-01",
+    "note": "Copies of the telegrams. With Claude (Anthropic); CC BY 4.0.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5892"
    }
   ],
   "contribution": [
    "transcription",
    "key recovered"
   ],
-  "key_file": "key.tsv",
-  "fraction_read": 0.778,
+  "key_file": [
+   "key.tsv",
+   "key_5892.tsv"
+  ],
+  "fraction_read": 0.9048,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "7 of 9 words whole; holes: habló (one doubtful sign), sigue (written sige). Floor for short texts used.",
+  "fraction_read_source": "7 of 9 words whole; holes: habló (one doubtful sign), sigue (written sige). Floor for short texts used. | With the telegrams added on 1 January 2027 (decode_5892.py --check: 88 of 96 cipher words): 95 of 105.",
   "gaps": [
    {
     "item": "habló, line 2",
@@ -164,6 +292,78 @@
      "reader_kind": "model",
      "date": "2026-12-26",
      "note": "Short plain Spanish sentences; one word doubtful. The image was compared."
+    }
+   },
+   {
+    "doc": "11288 pp. 149-150",
+    "label": "26 August 1876, Condey: the garrison of Zacatecas is captured",
+    "state": "read",
+    "language": "es",
+    "transcription": "transcription_5892.txt",
+    "decryption": "decryption_5892.txt",
+    "reading": "reading_5892.md",
+    "reading_section": "## 26 August 1876, Condey: the garrison of Zacatecas is captured",
+    "cipher_markup": "**",
+    "translation": "translation_5892.md",
+    "summary": "The forces at Zacatecas are prisoners; Colonel Cabrera escaped alone through a window of the citadel. 12.45 p.m.",
+    "cipher_words": 43,
+    "holes": 4,
+    "read_share": 0.907,
+    "note": "39 of 43 cipher words straight from the key, 4 holes.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5892 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2027-01-01",
+     "note": "Read in Spanish, clear and cipher together: whole sentences. Not compared with the scan in the review. No person has checked it."
+    }
+   },
+   {
+    "doc": "11288 p. 148",
+    "label": "26 August 1876, Condey: García Cadena took the town",
+    "state": "read",
+    "language": "es",
+    "transcription": "transcription_5892.txt",
+    "decryption": "decryption_5892.txt",
+    "reading": "reading_5892.md",
+    "reading_section": "## 26 August 1876, Condey: García Cadena took the town",
+    "cipher_markup": "**",
+    "translation": "translation_5892.md",
+    "summary": "The coachman says that García Cadena took the town of Zacatecas, seized two guns and left. 11.15 a.m.",
+    "cipher_words": 23,
+    "holes": 0,
+    "read_share": 1.0,
+    "note": "23 of 23 cipher words straight from the key, 0 holes.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5892 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2027-01-01",
+     "note": "Read in Spanish, clear and cipher together: whole sentences. Not compared with the scan in the review. No person has checked it."
+    }
+   },
+   {
+    "doc": "11266 p. 79",
+    "label": "19 September 1876, Condey: eighteen men go over",
+    "state": "read",
+    "language": "es",
+    "transcription": "transcription_5892.txt",
+    "decryption": "decryption_5892.txt",
+    "reading": "reading_5892.md",
+    "reading_section": "## 19 September 1876, Condey: eighteen men go over",
+    "cipher_markup": "**",
+    "translation": "translation_5892.md",
+    "summary": "Men of the 22nd fell on the guard, and eighteen went off; none could be found.",
+    "cipher_words": 30,
+    "holes": 4,
+    "read_share": 0.867,
+    "note": "26 of 30 cipher words straight from the key, 4 holes.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5892 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2027-01-01",
+     "note": "Read in Spanish, clear and cipher together: whole sentences. Not compared with the scan in the review. No person has checked it."
     }
    }
   ]

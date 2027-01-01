@@ -183,6 +183,18 @@ Craig Vander Galien (issue #2379, 14 Dec 2026; Gemini and OpenAI Codex as tools 
 
 - [elias_dec1915_beling/](elias_dec1915_beling/NOTES.md): CEHM-Carso XXI.63.7007.1 (20 December 1915): 5 of 5 cipher words in the "lunes" table, read, not in the counts above. First read in research/hunt_2026-12-23/cehm5/held.json (Daniel Bourdeau). By Andrew Beling, with AI agents (PR #5045).
 
+## Added on 1 January 2027 (issue #5913)
+
+A cable of F. S. Elías from Washington in the letter pairs called "lunes". 1 January 1915 was a Friday, so *lunes* is the name of the table, not the day. 40 of 49 cipher words (81.6 %): read. It is not in the fraction_read of the profile, which is the contributor’s count for the ten telegrams of Fondo CDLXXX.
+
+| Telegram | Signs | Cipher words | Sure | Open | Texts |
+|---|---|---|---|---|---|
+| 1 January 1915, F. S. Elías, Washington, to Venustiano Carranza, Veracruz, XI/481.5/97, part 1, PDF p. 22 | 266 | 49 | 40 | 9 | [signs](transcription_elias_1915-01-01.txt), [reading](reading_elias_1915-01-01.md), [English](translation_elias_1915-01-01.md), [scan](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_5_97_1.pdf#page=22) |
+
+**1 January 1915.** Contracts for eleven and a half million cartridges, with dates of delivery and prices. Open: siete, millón, o, medio, semanarias, Millón, contratado, dollars, mil.
+
+Transcription, readings and English: tox5tox5, [issue #5913](https://github.com/dbourdeau/cyphersolver/issues/5913), with Claude (Anthropic), CC BY 4.0. The table is Prabal Gupta’s. Here the key was applied again by program, every word was counted again (`verification/words_5913.tsv`), and accents, capitals and punctuation were added to the Spanish. The sheet was not opened here. No person has checked these texts.
+
 ## Remaining gaps
 
 - The name of the general in 1.42.1, "[Cosío Rovelo?]", the contributor's guess from the letters ICLNEO GENERAL CIOCIOROVEOO - blocker: illegible; the sheet carries no other occurrence and the typed letters do not fix it
@@ -194,6 +206,7 @@ Craig Vander Galien (issue #2379, 14 Dec 2026; Gemini and OpenAI Codex as tools 
 - Narváez (2019), Ángel and Morales-Luna (2008), the CEHM fondo XXI key sheets and Obregón (1917) for the same tables - blocker: needs-physical-access; not checked by the contributor and not available to the project
 - Ricaut, 9 January 1915: four words with a mended letter (mill[ó]n, urgent[e], re[c]hasados, entrad[a]s) - blocker: needs-physical-access; slips of the sender or the telegraphist on the only copy known; only the sender's own draft, if it survives, could mend them. The office sheet gives three of the four words
 - Obregón, 23 and 30 April 1915: three and eight cipher words with a wrong or illegible number - blocker: needs-physical-access; on the only copies known; the sheets themselves could settle the digits the scan leaves open, and only the sender's draft could mend the slips. The office sheets give all the words
+- siete, millón, o, medio, semanarias, Millón, contratado, dollars, mil (1 January 1915) - blocker: no-key-material; the signs as copied do not give the word
 
 ## Escalation
 

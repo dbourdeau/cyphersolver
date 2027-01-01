@@ -5,8 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Discussion board: ask about a historical cipher</title>
 <meta name="description" content="Talk about the ciphers on Cyphersolver: ask for help with one, compare transcriptions, question a reading, or find someone who can get to an archive.">
-<link rel="stylesheet" href="style.css?v=9e65eb37">
-<link rel="stylesheet" href="discuss.css?v=ce2e56c6">
+<link rel="stylesheet" href="style.css?v=2ada649c">
+<link rel="stylesheet" href="discuss.css?v=45702070">
 <meta name="date" content="2027-01-01">
 <meta name="last-modified" content="2027-01-01">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
@@ -58,7 +58,7 @@
 <section class="hero">
   <p class="kicker">Discussion</p>
   <h1>Discussion board</h1>
-  <p class="sub">Ask about a cipher, compare transcriptions, or find someone who can get to an archive. Anyone can read. You need a free GitHub account to post.</p>
+  <p class="sub">Talk about a cipher, a source, a method or anything else here. Anyone can read. You need a free GitHub account to post.</p>
   <p><button class="dbtn" type="button" id="dnew" hidden>Start a topic</button></p>
 </section>
 <main data-board="people">
@@ -74,6 +74,7 @@
 <p class="dback"><a href="#all">&larr; All topics</a></p>
 <h2 class="dt" id="dttl"></h2>
 <p class="dby" id="dtby"></p>
+<div class="dpost" id="dpost"></div>
 <div class="dthread" id="dthread"></div>
 </div>
 </main>
@@ -82,13 +83,13 @@
 <label>Title<input name="title" required maxlength="200"></label>
 <label>Cipher, if it is about one<input id="dcipher" maxlength="60" pattern="[A-Za-z0-9\-]+" title="A catalogue number such as 2374, or the name in a write-up&rsquo;s address such as tremais1759" placeholder="Catalogue number, or the name in the page&rsquo;s address"></label>
 <label>Your message<textarea id="dtext" required maxlength="3000"></textarea></label><input type="hidden" name="body" id="dbody">
-<p>GitHub opens in a new tab with this filled in. You post it there, and can add images.</p>
+<p>GitHub opens in a new tab with this filled in. You post it there, and can add images. Come back to this tab and it appears here, usually in under a minute.</p>
 <div class="drow"><button class="dbtn">Continue on GitHub</button><button type="button" class="dbtn quiet" id="dcancel">Cancel</button></div></form></dialog>
 <footer><div class="in">
   <span>Daniel Bourdeau, September 2026 &middot; Text released under CC BY 4.0</span>
   <nav aria-label="Footer"><a href="index.html">Overview</a><a href="method.html">Method and review</a><a href="corrections.html">Corrections</a><a href="https://github.com/dbourdeau/cyphersolver" rel="noopener">Code &#8599;</a><a href="contribute.html#email">Contact &#9993;</a><a href="support.html">Support &hearts;</a><a href="feed.xml">Feed</a><a href="#top">Top &uarr;</a></nav>
 </div></footer>
-<script src="discuss.js?v=ad1d2fb8" defer></script>
-<script src="site.js?v=9e65eb37"></script>
+<script src="discuss.js?v=c131fe17" defer></script>
+<script src="site.js?v=2ada649c"></script>
 </body>
 </html>

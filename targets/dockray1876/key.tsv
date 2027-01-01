@@ -1,0 +1,27 @@
+# dockray1876 monoalphabetic substitution key (22 of 26 pairs attested; 4 pairs k->x, m->z, s->f, x->q unattested)
+# Structure: four-block split-alphabet bijection on the 26-letter English alphabet:
+#   cipher a..f -> plain h..m | cipher g..m -> plain t..z | cipher n..t -> plain a..g | cipher u..z -> plain n..s
+# Only the 22 attested pairs are listed below; counts sum to 94 cipher letters across pp. 60, 71, 72.
+cipher	plain	count	basis
+a	h	5	p.60: gvubtag=tonight; p.71: anir=have; p.71: ovga=both; p.72: gang=that; p.72: jbga=with
+b	i	5	p.60: jbee=will; p.60: gvubtag=tonight; p.71: bffrqbngrel=immediately; p.72: jbga=with
+c	j	1	p.71: Chqtrz=judges
+d	k	1	p.72: Frrd=meek
+e	l	5	p.60: jbee=will; p.71: bffrqbngrel=immediately; p.72: gree=tell
+f	m	5	p.71: Zhwyrfr=supreme; p.71: pvfr=come; p.71: bffrqbngrel=immediately; p.72: Frrd=meek
+g	t	11	p.60: yrghyu=return; p.60: gvubtag=tonight; p.71: ovga=both; p.71: Pvhyg=court; p.71: bffrqbngrel=immediately; p.72: gree=tell; p.72: gang=that; p.72: jbga=with; p.72: gv=to
+h	u	4	p.60: yrghyu=return; p.71: Chqtrz=judges; p.71: Zhwyrfr=supreme; p.71: Pvhyg=court
+i	v	1	p.71: anir=have
+j	w	3	p.60: jbee=will; p.71: Nuzjry=answer; p.72: jbga=with
+l	y	3	p.71: znlz=says; p.71: bffrqbngrel=immediately; p.72: znlz=says
+n	a	6	p.71: znlz=says; p.71: anir=have; p.71: bffrqbngrel=immediately; p.71: Nuzjry=answer; p.72: gang=that; p.72: znlz=says
+o	b	1	p.71: ovga=both
+p	c	2	p.71: Pvhyg=court; p.71: pvfr=come
+q	d	3	p.71: Chqtrz=judges; p.71: bffrqbngrel=immediately; p.72: zruq=send
+r	e	13	p.60: yrghyu=return; p.71: anir=have; p.71: Chqtrz=judges; p.71: Zhwyrfr=supreme; p.71: pvfr=come; p.71: bffrqbngrel=immediately; p.71: Nuzjry=answer; p.72: gree=tell; p.72: zruq=send; p.72: Frrd=meek
+t	g	2	p.60: gvubtag=tonight; p.71: Chqtrz=judges
+u	n	4	p.60: yrghyu=return; p.60: gvubtag=tonight; p.71: Nuzjry=answer; p.72: zruq=send
+v	o	5	p.60: gvubtag=tonight; p.71: ovga=both; p.71: Pvhyg=court; p.71: pvfr=come; p.72: gv=to
+w	p	1	p.71: Zhwyrfr=supreme
+y	r	5	p.60: yrghyu=return; p.71: Zhwyrfr=supreme; p.71: Pvhyg=court; p.71: Nuzjry=answer
+z	s	8	p.71: znlz=says; p.71: Chqtrz=judges; p.71: Zhwyrfr=supreme; p.71: Nuzjry=answer; p.72: znlz=says; p.72: zruq=send

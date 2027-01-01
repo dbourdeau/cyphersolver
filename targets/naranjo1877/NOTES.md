@@ -2,6 +2,8 @@
 
 Status: read in part. A third telegram, of 9 November 1877, was added on 28 Dec 2026 and is read (section below). The first two: 40 of 53 cipher words sure (75.5%). Seven more were added on 30 and 31 December 2026 (last two sections). All ten: 454 of 481 cipher words (94.4%). Every hole is a wrong, extra or missing number on the form; no letter of the key is open. No person has checked the images or the texts.
 
+1 January 2027: 1 more telegram (issue #5906; 1 read), in the section "One more telegram, 23 March 1878". All 11 texts of the folder: 10 read, 1 read in part; 475 of 502 cipher words (94.6%).
+
 From issue #4238 by Joshua Farrow (warrofua) with Anthropic Claude, 26 Dec 2026, CC BY 4.0.
 
 ## The documents
@@ -68,6 +70,30 @@ It belongs in a folder of its own with the telegram of exp. 11826 p. 277.
 ## Transcription doubts
 
 - `7. / 7 4.1.` (11685-85, line 7) - read: 4 and 1 as two numbers, because the form has a dot between them; checked: image (again for the write-up, 26 December 2026), decode. Read as 41 (s) the line gives *saldra a situarse* with nothing over. The word stays a hole, because the dot is a slip of the form.
+
+## One more telegram, 23 March 1878 (issue #5906)
+
+Added on 1 January 2027 from issue #5906 (tox5tox5, with Claude, CC BY 4.0). [Reading](reading_5906.md) · [English](translation_5906.md) · [transcription](transcription_5906.txt) · [word by word](words_5906.tsv) · [check](decode_5906.py)
+
+It has a clear copy on the page before. It is the last known use of this key: from April 1878 the two generals used that of [trevino1878](../trevino1878/NOTES.md).
+
+| page | from, to | place, date | clear text of the time | signs | cipher words | from the key | from the clear text | holes | state |
+|---|---|---|---|---|---|---|---|---|---|
+| [9922 p. 6](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_9922.pdf#page=6) | Gen. Gerónimo Treviño to the Minister of War | Monterrey, 23 March 1878 | p. 5 | 110 | 21 | 18 | 3 | 0 | read |
+
+Together: 110 signs, 21 cipher words, 18 from the key, 3 more from a clear text of the time, 0 holes (21 of 21, 100.0%).
+
+Words that the signs do not give exactly (in brackets what the key gives):
+
+- 9922 p. 6: *general* (genenel), *Mier* (miez), *Brownville* (bronvville)
+
+Checks:
+
+- The key was run over all the signs by script (decode_5906.py --check): the counts are in the table. A word with a wrong, missing or supplied letter is a hole, unless a clear text of the time gives it.
+- The scan was not compared in the review; the transcription is the contributor's.
+- No person has checked the images or the texts. The printed literature and DECODE were not searched for these telegrams.
+
+Credit: tox5tox5, with Claude (Anthropic) (issue #5906): the copies, the readings and the translations. Images: AHSEDENA, Memórica México (linked, not copied).
 
 ## Remaining gaps
 

@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "target": "falces1678",
- "title": "The Marqués de Falces to the Marqués de Villagarcía, Vienna, 1678–79 (BNE MSS/7942)",
+ "title": "Don Juan José de Austria's office cipher, 1677-79: a letter to Flanders and six dispatches of Falces from Vienna",
  "documents": [
   {
    "id": "1678-06-05",
@@ -176,6 +176,37 @@
     "image_quality": "fair",
     "notes": "Coded passages only. Count active groups after dropping line labels and struck tokens. Include uncertain signs. See doubts.tsv."
    }
+  },
+  {
+   "id": "1677-10-23",
+   "read": "read",
+   "shelfmark": "Madrid, Biblioteca Nacional de España, Mss/2415, ff. 73r-74v",
+   "date": "23 October 1677",
+   "year": 1677,
+   "country": "Spain",
+   "route": "San Lorenzo de El Escorial -> Brussels",
+   "language": "Spanish",
+   "pages": 4,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false
+   },
+   "length": {
+    "tokens": 1036,
+    "distinct": 180,
+    "unit": "code groups",
+    "measured": true,
+    "file": "texts/1677-10-23/cipher.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://bnedigital.bne.es/bd/es/viewer?id=b3e43518-b2b7-46ed-8731-eb9fb1fcf117&page=78",
+    "image_quality": "good",
+    "notes": "Copied once by a model from the library's viewer (contributor). The binding hides line ends of the verso pages."
+   }
   }
  ],
  "system": {
@@ -258,22 +289,74 @@
    ],
    "what": "Compared February with its office insert, then checked two model transcriptions. The original transcription alone was used for the shuffle in checks.py.",
    "result": "partial"
-  }
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "reading",
+   "technique": [
+    "key matching",
+    "contextual inference"
+   ],
+   "what": "Don Juan José de Austria, 23 October 1677 (Mss/2415 ff. 73r-74v), copied and read with the key of this folder; 49 values added from the letter, 5 from decipherments of the time in the same volume (contributor).",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "control",
+   "technique": [
+    "plaintext matching",
+    "statistical test"
+   ],
+   "what": "Key v2 on five lines set aside of the letter of 10 March 1678: 95% of the letters of the decipherment of the time; best of 200 shuffled tables 37% (contributor's record, not run again).",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "verification",
+   "technique": [
+    "key matching",
+    "plaintext matching"
+   ],
+   "what": "Maintainers' review: key v2 gives the stated output; strict count 459 of 496 words. On the six dispatches the likeness to the text of the time rises from 0.796 to 0.814 for 5 February 1679 and hardly moves for the others.",
+   "result": "worked"
+  },
+  {"date": "2027-01-01", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 1030 tokens, 174 types, es-golden-age order 4: reading -1.981 per letter; random keys -3.475 (z 13.7); key annealed onto shuffled ciphertext best -2.367 (mean -2.397, z 20.5); annealer on the real text -2.32. Verdict: pass.", "result": "worked"}
  ],
- "outcome": {
-  "class": "not read",
+ "outcome": {"validation": {"date": "2027-01-01", "model": "es-golden-age", "file": "validation.tsv", "tokens": 1030, "types": 174, "tokens_per_type": 5.92, "score": -1.981, "nulls": {"random keys": {"n": 200, "mean": -3.475, "sd": 0.109, "max": -3.235, "z": 13.7, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -2.397, "sd": 0.02, "max": -2.367, "z": 20.5, "p": 0.1429}}, "power": -2.32, "verdict": "pass", "notes": "claimed per-occurrence score -1.981; polyphony 0.0; 35 unread tokens left out; annealer on the real text from random keys reached -2.32"}, 
+  "class": "read in part",
   "key": "partial",
   "method": "key recovered based on adjacent plaintext",
-  "method_basis": "The contemporary Spanish office inserts supply the plaintexts for all six dispatches. The contribution is a partial numeric table reconstructed by comparing the five 1678 ciphers with their inserts.",
-  "key_evidence": "The original February comparison assigned 237/259 groups with 65.80% character agreement. After the audit, the same table assigns 237/258 with 66.12%. The first saved result includes the table and score together. Both comparisons are retrospective.",
+  "method_basis": "The contemporary Spanish office inserts supply the plaintexts for the six dispatches, and the table was made by comparing five of them. The letter of 1677 has no text of the time: it was read after matching with this key, and 49 values were added from it.",
+  "key_evidence": "The table comes from five dispatches with a decipherment of the time. It opened the letter of 1677, which was not used to make it. Five later values come from other letters of Don Juan with a decipherment of the time; on five lines set aside key v2 gives 95% of the letters (contributor's record).",
   "contribution": [
    "transcription",
-   "key recovered"
+   "key recovered",
+   "key extended or corrected"
   ],
-  "verification": [
-   "contemporary decipherment"
-  ],
+  "verification": ["contemporary decipherment", "statistical test"],
   "texts": [
+   {
+    "doc": "1677-10-23",
+    "label": "Don Juan José de Austria to the Duke of Villahermosa, 23 October 1677",
+    "transcription": "texts/1677-10-23/cipher.txt",
+    "decryption": "texts/1677-10-23/mechanical.txt",
+    "reading": "texts/1677-10-23/reading.txt",
+    "translation": "texts/1677-10-23/translation.md",
+    "language": "es",
+    "state": "read",
+    "read_share": 0.925,
+    "cipher_words": 496,
+    "holes": 37,
+    "floor_used": false,
+    "summary": "The first minister of Charles II on the governor's leave, the new general of cavalry, and winter quarters on this side of the Rhine for the troops of the Emperor and of Lorraine. He sends a hundred thousand reales of eight for it. The addressee and the writer are inferred from the volume and the flourish.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5923 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2027-01-01",
+     "note": "Whole sentences, with scattered holes at the covered line ends."
+    }
+   },
    {
     "doc": "1678-06-05",
     "label": "Vienna, 1678-06-05",
@@ -341,8 +424,11 @@
     "note": "Revised after comparing independent model readings. Both barred 8s counted as cancellations. See february-original.txt for the earlier pass."
    }
   ],
-  "key_file": "key.tsv",
-  "notes": "Partial reconstruction from existing period decipherments. No new complete reading or registered held-out result claimed.",
+  "key_file": [
+   "key.tsv",
+   "key_v2.tsv"
+  ],
+  "notes": "Six dispatches: partial reconstruction from existing period decipherments. Letter of 1677: contributor's repository https://github.com/coforfe/carta-juan-jose-austria-1677",
   "provenance": "contributed",
   "credits": [
    {
@@ -360,6 +446,21 @@
     "who": "fauxnatty",
     "role": "transcription",
     "note": "With Google Gemini and OpenAI Codex, transcribed the six pairs, proposed a partial table from five and compared it with February 1679."
+   },
+   {
+    "who": "coforfe",
+    "role": "new cipher with solution",
+    "note": "Found, copied and read the letter of 23 October 1677; 54 new values, with Claude; CC BY 4.0.",
+    "date": "2027-01-01",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5923",
+    "covers": "the letter of 23 October 1677"
+   },
+   {
+    "who": "dudout",
+    "role": "pointer",
+    "note": "Found the Villahermosa correspondence (lead 2253, issue #254).",
+    "date": "2026-11-04",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/254"
    }
   ],
   "gaps": [
@@ -382,7 +483,25 @@
     "item": "Provisional values and group boundaries",
     "blocker": "workable",
     "detail": "Check the 55 single-dispatch proposals in evidence.tsv, nine count exclusions, possible cancellations and disputed digits. Revisit 166r L02.13, 269r L01.4 and 269v L18.2."
+   },
+   {
+    "item": "letter of 1677: words at line ends in the binding",
+    "blocker": "needs-physical-access",
+    "detail": "23 words"
+   },
+   {
+    "item": "letter of 1677: numbers 60, 149, 191, 354, 451, 454",
+    "blocker": "open-codes",
+    "detail": "once each"
    }
-  ]
+  ],
+  "fraction_read": 0.925,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "459 of 496 cipher words of the letter of 23 October 1677; the six dispatches are decoded, not read, and not counted.",
+  "codes_open": {
+   "open": 6,
+   "total": 240
+  }
  }
 }

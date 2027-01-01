@@ -1,0 +1,170 @@
+{
+ "schema_version": 1,
+ "target": "mazzini1844lamberti",
+ "title": "Giuseppe Mazzini to Giuseppe Lamberti, London, 3 January 1844: the place names of a plan for a rising in Italy, key Ariosto, Orlando furioso XIX, 1",
+ "documents": [
+  {
+   "id": "1844-01-03",
+   "read": "read",
+   "shelfmark": "D. Giuriati, Duecento lettere inedite di Giuseppe Mazzini (1887), pp. XXXI-XL; Scritti editi ed inediti (Edizione Nazionale) XXV, p. 302 ff.",
+   "year": 1844,
+   "date": "3 January 1844",
+   "country": "Great Britain",
+   "route": "London; Giuseppe Mazzini to Giuseppe Lamberti",
+   "language": "Italian",
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "printed edition"
+    ],
+    "source": "No decipherment with the text."
+   },
+   "length": {
+    "tokens": 167,
+    "distinct": 80,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription_1844-01-03.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://archive.org/details/duecentolettere00giurgoog",
+    "image_quality": "good",
+    "notes": "The groups are those of Giuriati (1887), as the contributor gives them (issue #5915), with the repeated names added by the review. The review compared one page (p. XXXV) with the page image and the rest with the machine text of both editions. The manuscript was not seen."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic"
+  ],
+  "summary": "A stanza of Ariosto is the key. The Roman number is the verse, the Arabic numbers are letters counted in that verse without the spaces.",
+  "symbol_kind": "digits and letters",
+  "distinct_symbols": 231,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "not applicable",
+  "word_division": "kept"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "partial",
+   "where": "The Edizione Nazionale (Scritti XXV, p. 302 ff.) prints most of the names in brackets, two with a question mark and one wrongly (Romagna for Sicilia). No statement of the key was found in either edition.",
+   "found": "during attempt",
+   "used": true
+  },
+  "inputs": [
+   "transcription",
+   "cleartext context",
+   "published reading"
+  ],
+  "attack": "known plaintext",
+  "human_role": "The contributor sent the result; AI agents copied, decrypted and wrote it up. No person is known to have checked it.",
+  "tools": [
+   "Python scripts (contributor)",
+   "decode.py (this folder)",
+   "docs/_replay.py"
+  ],
+  "models": [
+   "Claude Opus 5.6 (contributor, as stated in issue #5915)",
+   "AI agent (review for the maintainers)"
+  ],
+  "first_date": "2026-12-31",
+  "last_date": "2027-01-01"
+ },
+ "solution": [
+  {
+   "date": "2027-01-01",
+   "kind": "hypothesis",
+   "what": "Stanzas of poems tried as the key against the names that the editors had supplied: Ariosto, Orlando furioso XIX, 1 gives 141 of 145 letters of the contributor's table.",
+   "result": "worked",
+   "technique": [
+    "key matching"
+   ]
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "verification",
+   "what": "The review applied the key by script to every sign; decode.py --check and docs/_replay.py: 20 of 24 cipher words as the key gives them, every other word marked.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read",
+  "first_break": true,
+  "key": "recovered",
+  "method": "read after matching with key from external sources",
+  "method_basis": "The key is a printed poem. The names supplied by the editors served to recognise it (contributor).",
+  "key_evidence": "One stanza gives the letters of every name; Sicilia comes out twice, seven letters of seven, where the editors had guessed Romagna.",
+  "key_file": [
+   "key.tsv"
+  ],
+  "contribution": [
+   "key recovered"
+  ],
+  "fraction_read": 0.8333,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "20 of 24 cipher words (decode.py --check).",
+  "verification": [
+   "key confirms"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "alex4db",
+    "role": "new cipher with solution",
+    "date": "2027-01-01",
+    "note": "Alex4DB, with Claude Opus 5.6: key and decryption (issue #5915).",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5915"
+   },
+   {
+    "who": "mazzini-ed-naz",
+    "role": "prior solution",
+    "date": "2027-01-01",
+    "note": "Editors of the Edizione Nazionale, Scritti XXV: most of the names, in brackets."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "four words: Abruzzi, the second Corsi, Montevideo, Garibaldi",
+    "blocker": "needs-physical-access",
+    "detail": "each has one or more wrong numbers, by the writer or the printer; only the manuscript can settle them"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "1844-01-03",
+    "label": "Mazzini to Lamberti, London, 3 January 1844: plan for a rising in Italy",
+    "transcription": "transcription_1844-01-03.txt",
+    "decryption": "decryption_1844-01-03.txt",
+    "reading": "reading_1844-01-03.md",
+    "translation": "translation_1844-01-03.md",
+    "language": "it",
+    "state": "read",
+    "read_share": 0.8333,
+    "cipher_words": 24,
+    "holes": 4,
+    "summary": "Plan for a rising of all Italy: it starts in Sicily and the Papal States, and landings from Corsica and from Montevideo, under Garibaldi, help it.",
+    "note": "20 of 24 cipher words as the key gives them.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5915 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2027-01-01",
+     "note": "All names stand in clear sentences and agree with the editors, except Sicilia, where they guessed Romagna; the key settles that."
+    }
+   }
+  ]
+ }
+}

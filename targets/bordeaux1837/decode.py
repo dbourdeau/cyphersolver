@@ -3,7 +3,8 @@ python decode.py          writes decryption.txt: key.tsv over transcription.txt,
 python decode.py count    also sets every cipher word of reading.md against that output, writes words.tsv and prints the strict count
 transcription.txt: line, tab, signs; {clear text}; ? after a sign = doubtful.
 reading.md: {clear text}; [word] = a wrong, missing or unread letter; [word*] = every letter fits, but a sign is doubtful;
-[+word] = left out by the writer. All of these are holes. A word outside the marks must be given whole by the key. i and j count as one letter."""
+[+word] = left out by the writer. All of these are holes. A word outside the marks must be given whole by the key. i and j count as one letter.
+Words joined by _ are one sign of the cipher and count as one word."""
 import re
 import sys
 import unicodedata
@@ -50,7 +51,7 @@ def norm(t):
 def words(section):
     s = re.sub(r'\{[^}]*\}', ' ', section)
     out = []
-    for m in re.finditer(r'\[([^\]]*)\]|([^\W\d_]+)', s):
+    for m in re.finditer(r'\[([^\]]*)\]|([^\W\d_]+(?:_[^\W\d_]+)*)', s):
         w = m[1] if m[2] is None else m[2]
         out.append((w, '') if m[2] else (w[1:], '+') if w[:1] == '+' else (w[:-1], '*') if w[-1:] == '*' else (w, 'x'))
     return out

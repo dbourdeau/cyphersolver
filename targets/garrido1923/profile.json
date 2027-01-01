@@ -1,0 +1,215 @@
+{
+  "schema_version": 1,
+  "target": "garrido1923",
+  "title": "Gen. Plutarco Elias Calles (Mexico D.F.) to Lic. Tomas Garrido Canabal (Villahermosa), 13 Dec 1923 (CM_CFCE_0020_2939 p. 5, Clave Calles)",
+  "documents": [
+    {
+      "id": "p5",
+      "read": "read in part",
+      "shelfmark": "FAPECFT Archivo Plutarco Elias Calles (Colmex) MX CM_CFCE_0020_2939, PDF p. 5 (stamp 292)",
+      "date": "13 Dec 1923",
+      "year": 1923,
+      "country": "Mexico",
+      "route": "Mexico City -> Villahermosa, Tabasco",
+      "places": {
+        "from": "Mexico City",
+        "to": "Villahermosa"
+      },
+      "language": "es",
+      "pages": 1,
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "No decipherment on file for p. 5. Sibling dispatch pp. 21-24 (22 Dec 1923) in the same folder carries a typed DESCIFRADO on p. 29 confirming the O-Y-Y-Y / O-Y-Y-A Clave Calles 4-row table."
+      },
+      "length": {
+        "tokens": 101,
+        "distinct": 50,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "Colmex 2939 PDF p. 5 rendered at 2.0x with 2x nearest-neighbor cipher-block zoom",
+        "corrections": 0,
+        "image_quality": "good",
+        "notes": "101 hyphen-separated two-digit groups (01..99) in two cipher segments (60 and 41) separated by clear 'pues'."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "homophonic"
+    ],
+    "summary": "Four-row shifted 26-letter substitution table (Clave Calles: 01-26 shift +14 O, 27-52 shift +24 Y, 53-78 shift +24 Y; 79-100 shifts in 3 steps on p. 5: +24 Y on S1[3..12], +25 Z on S1[18..22], and +0 A on S1[37]..S2[39]; sibling pp. 21-24 uses fixed O-Y-Y-Y [14,24,24,24]).",
+    "symbol_kind": "digits",
+    "digit_groups": {
+      "width": "2",
+      "separation": "mixed"
+    },
+    "distinct_symbols": 50,
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": true,
+      "max_per_vowel": 4,
+      "max_per_consonant": 4
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "partly alphabetical",
+    "word_division": "none",
+    "doubled_letters": "written twice where present (d in guaddlupe is a single-cell slip for a)",
+    "sibling_key": "Same Clave Calles 4-row family as CM_CFCE_0020_2939 pp. 21-24 (22 Dec 1923, typed DESCIFRADO p. 29, O-Y-Y-Y [14,24,24,24], bundled in sibling_pp21_24_alignment.tsv). Separate from delahuerta1924no20 (0810 p. 45; IC 0.04007 on catalogue 11464+11465) and vazquez1923no937 (7107 pp. 13-15, 3x10).",
+    "notes": "Under fixed O-Y-Y-A [14,24,24,0], replay aligns 94 of 101 units (93 of 101 positional) and 9 of 15 cipher words exact (0.600). Row-4 codes on p. 5 step Y(+24) on S1[3..12] (84=d, 81=a, 98=r), Z(+25) on S1[18..22] (99=t, 83=d, 88=i), and A(+0) on S1[37]..S2[39] (10/10 exact), with two 1-code slips outside Row 4 (28=z for 29=a in qued[a]ra; 58=d for 55=a in guad[a]lupe)."
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "partial",
+      "where": "No decipherment for p. 5; sibling dispatch pp. 21-24 (22 Dec 1923) has a typed DESCIFRADO on p. 29 confirming the O-Y-Y-Y Clave Calles table.",
+      "found": "before attempt",
+      "used": true
+    },
+    "inputs": [
+      "images",
+      "transcription",
+      "cleartext context",
+      "sibling key"
+    ],
+    "attack": "sibling key",
+    "human_role": "Requested collision gate and audit/packaging of CM_CFCE_0020_2939 Clave Calles.",
+    "tools": [
+      "4-row M=26 shift sweep",
+      "docs/_replay.py",
+      "docs/_validate.py"
+    ],
+    "models": [
+      "Gemini"
+    ],
+    "sessions": 1,
+    "first_date": "2027-01-01",
+    "last_date": "2027-01-01"
+  },
+  "solution": [
+    {
+      "date": "2027-01-01",
+      "kind": "access",
+      "what": "Audited Colmex CM_CFCE_0020_2939 (71 pp.) and ran local + live GitHub collision gate: unclaimed (issue #3388 covers folder 2938, not 2939). Logged cipher pages p. 5, pp. 21-24, duplicate pp. 25-28, DESCIFRADO p. 29, and p. 70 (Nov 1924 letter cipher).",
+      "result": "worked"
+    },
+    {
+      "date": "2027-01-01",
+      "kind": "sibling key",
+      "technique": [
+        "exhaustive search",
+        "key-structure hypothesis"
+      ],
+      "what": "Recovered Clave Calles O-Y-Y-Y [14,24,24,24] from sibling pp. 21-24 / p. 29 DESCIFRADO (bundled in sibling_pp21_24_alignment.tsv) and applied it to p. 5 (13 Dec 1923, no decipherment on file), finding Rows 1-3 identical (O-Y-Y) and Row 4 stepping Y (+24, S1[3..12]) -> Z (+25, S1[18..22]) -> A (+0, S1[37]..S2[39]); 9/15 cipher words exact (0.600) and 94/101 replay units aligned (93/101 positional) under fixed O-Y-Y-A.",
+      "result": "partial"
+    },
+    {
+      "date": "2027-01-01",
+      "kind": "verification",
+      "what": "Verified mechanical replay via docs/_replay.py --check (0 unmarked, 0 dropped), statistical validation via docs/_validate.py, and readability via docs/_check_reading.py.",
+      "result": "worked"
+    },
+    {
+      "date": "2027-01-01",
+      "kind": "verification",
+      "technique": [
+        "statistical test",
+        "language-model scoring"
+      ],
+      "what": "Statistical validation (docs/_validate.py): 101 tokens, 50 types, es-modern order 4: reading -3.109 per letter; random keys -6.478 (z 7.2); key annealed onto shuffled ciphertext best -2.441 (mean -2.589, z -4.2, p 1.0); annealer on the real text -2.493. Verdict: underdetermined (key confirmed by sibling pp. 21-24 / p. 29 DESCIFRADO, not by letter stats).",
+      "result": "partial"
+    }
+  ],
+  "outcome": {
+    "validation": {
+      "date": "2027-01-01",
+      "model": "es-modern",
+      "file": "validation.tsv",
+      "tokens": 101,
+      "types": 50,
+      "tokens_per_type": 2.02,
+      "score": -3.109,
+      "nulls": {
+        "random keys": {
+          "n": 200,
+          "mean": -6.478,
+          "sd": 0.467,
+          "max": -5.014,
+          "z": 7.2,
+          "p": 0.005
+        },
+        "shuffled refit": {
+          "n": 6,
+          "mean": -2.589,
+          "sd": 0.124,
+          "max": -2.441,
+          "z": -4.2,
+          "p": 1.0
+        }
+      },
+      "power": -2.493,
+      "verdict": "underdetermined",
+      "notes": "claimed per-occurrence score -3.109; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -2.493"
+    },
+    "class": "read in part",
+    "key": "recovered",
+    "method": "key recovered based on adjacent plaintext",
+    "first_break": "unpublished prior",
+    "method_basis": "Clave Calles 4-row table reconstructed from sibling pp. 21-24 / p. 29 DESCIFRADO in the same folder (bundled in sibling_pp21_24_alignment.tsv) and applied to p. 5 (13 Dec 1923, no decipherment on file; 9 of 15 cipher words exact under fixed O-Y-Y-A, 94 of 101 replay units aligned, 93 of 101 positional).",
+    "contribution": [
+      "transcription",
+      "key recovered",
+      "sender or date identified"
+    ],
+    "fraction_read": 0.6,
+    "fraction_read_method": "measured",
+    "fraction_read_source": "replay.py: 9 of 15 cipher words exact (0.600); 94 of 101 units aligned by replay (93 of 101 positional)",
+    "verification": [
+      "contemporary decipherment",
+      "key confirms"
+    ],
+    "provenance": "contributed",
+    "credits": [
+      {
+        "who": "impossiblebearclaw",
+        "role": "new cipher with solution",
+        "note": "unclaimed CM_CFCE_0020_2939 audit, p. 5 transcription, and Clave Calles O-Y-Y-A/O-Y-Y-Y key",
+        "date": "2027-01-01"
+      }
+    ],
+    "key_file": "key.tsv",
+    "gaps": [
+      {
+        "item": "6 emended words in p. 5 (pue[d]o, asegur[ar]le, den[t]ro, [di]ez, qued[a]ra, guad[a]lupe)",
+        "blocker": "needs-physical-access",
+        "detail": "Row 4 steps through three shifts on p. 5: S1[3..12] Y (+24; 84=d, 81=a, 98=r), S1[18..22] Z (+25; 99=t, 83=d, 88=i), and S1[37]..S2[39] A (+0; 10/10 exact), plus two 1-code slips outside Row 4 (28=z for 29=a in qued[a]ra; 58=d for 55=a in guad[a]lupe). The original draft or key sheet in FAPECFT or Tabasco archives is needed to confirm the mid-message shift progression."
+      }
+    ],
+    "texts": [
+      {
+        "doc": "p5", "reading_review": {"grade": "B", "by": "PR review of #5950 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2027-01-01", "note": "Read the whole decryption: the message is plain, 9 of 15 cipher words exact, 6 need one or two letters changed."},
+        "label": "13 December 1923: Calles to Garrido Canabal (p. 5)",
+        "transcription": "transcription.txt",
+        "decryption": "decryption.txt",
+        "reading": "reading.md",
+        "translation": "translation.md",
+        "state": "read in part",
+        "language": "es",
+        "clear_markup": "{}"
+      }
+    ],
+    "fraction_read_unit": "words"
+  }
+}

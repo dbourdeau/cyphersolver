@@ -4,7 +4,8 @@
     python decode.py --check   makes it again, compares, and checks the word table and the reading against it
 
 "?" = a sign without a value in the key. In the reading a word with [ ] departs from the key or is open: it counts as
-a hole. { } = in clear on the page, not counted. The letter for i also stands for y."""
+a hole. word° (status clear copy, 14 September only) = the letters do not give the word exactly, but the telegram of
+21 September 1875 (targets/tolentino1875b) repeats the message and has a clear text of the time; no hole. { } = in clear on the page, not counted. The letter for i also stands for y."""
 import csv, pathlib, re, sys, unicodedata
 H = pathlib.Path(__file__).resolve().parent
 DOCS = ('_0906', '_0914')
@@ -47,11 +48,12 @@ if __name__ == '__main__':
         K, W = key(), words(d)
         assert text(f'decryption{d}.txt') == output(d), 'decryption differs'
         assert [u for w in W for u in units(w['cipher'])] == units(body(d)), 'the word table does not cover the transcription'
-        R = re.findall(r'\[[^\]]*\]|[^\W\d_]+', plain(d))
+        R = re.findall(r'\[[^\]]*\]|[^\W\d_]+°?', plain(d))
         assert len(R) == len(W), (len(R), len(W))
         for w, r in zip(W, R):
             out = ''.join(K.get(u, '?') for u in units(w['cipher']))
             assert out == w['key output'] and fold(r) == fold(w['reading']), (w, r)
-            assert (fold(out) == fold(r) and '?' not in out) == (w['status'] == 'read') == ('[' not in r), (r, out, w['status'])
-        n = sum(w['status'] == 'read' for w in W); c = sum(w['status'] == 'read' and not w['letters doubtful on the image'] for w in W)
-        print(f"{d.strip('_') or '0921'}: {len(units(body(d)))} signs; {n} of {len(W)} cipher words straight from the key ({n / len(W):.3f}), {len(W) - n} holes; without words that hold a doubtful letter {c} of {len(W)}")
+            assert (fold(out) == fold(r) and '?' not in out) == (w['status'] == 'read') == ('[' not in r and '°' not in r), (r, out, w['status'])
+            assert (w['status'] == 'clear copy') == ('°' in r), (r, w['status'])
+        n = sum(w['status'] == 'read' for w in W); k = sum(w['status'] == 'clear copy' for w in W); c = sum(w['status'] == 'read' and not w['letters doubtful on the image'] for w in W)
+        print(f"{d.strip('_') or '0921'}: {len(units(body(d)))} signs; {n} of {len(W)} cipher words straight from the key ({n / len(W):.3f}), {k} from the clear text of the time, {len(W) - n - k} holes; without words that hold a doubtful letter {c} of {len(W)}")

@@ -1,0 +1,10 @@
+{
+  "system": "Reciprocal monoalphabetic substitution (involution): omit X and Z from the 26-letter alphabet, arrange the remaining 24 letters in four rows of six (A-F / G-L and M-R / S-W,Y), and swap pairs vertically; X and Z map to themselves.",
+  "cipher_to_plain": {
+    "a": "g", "b": "h", "c": "i", "d": "j", "e": "k", "f": "l",
+    "g": "a", "h": "b", "i": "c", "j": "d", "k": "e", "l": "f",
+    "m": "s", "n": "t", "o": "u", "p": "v", "q": "w", "r": "y",
+    "s": "m", "t": "n", "u": "o", "v": "p", "w": "q", "x": "x",
+    "y": "r", "z": "z"
+  }
+}

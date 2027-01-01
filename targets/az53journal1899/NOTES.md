@@ -50,3 +50,7 @@ The notice of 25 May 1901 was compared with the BnF scan by an AI agent. The oth
 ## Credit
 
 Bryce Adams (https://bryce.se), with Antigravity (Gemini): copy, key, readings and translations (issue #4972, CC BY 4.0). Counts, comparison with the scans and files: the review (AI agent). The first key: this project's review of 13 December 2026 (PR #2206).
+
+## Same key
+
+Some notices here use the key of `targets/lili1899` (chikchikchak, PR #5953, 1 January 2027), which has the full list of notices in that key; see its NOTES.md.

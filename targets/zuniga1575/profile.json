@@ -37,6 +37,40 @@
     "image_quality": "good",
     "notes": "One reader (a model), rechecked with the key known. The inner margin hides signs at many line ends."
    }
+  },
+  {
+   "id": "ags_est_1405_119",
+   "read": "read",
+   "shelfmark": "Simancas, Archivo General, EST,LEG,1405,119 (PARES 3661947)",
+   "date": "20 September 1575",
+   "year": 1575,
+   "country": "Italy",
+   "route": "Genoa -> Paris",
+   "places": {
+    "from": "Genoa",
+    "to": "Paris"
+   },
+   "language": "Spanish",
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment was found by the contributor."
+   },
+   "length": {
+    "tokens": 664,
+    "distinct": 143,
+    "unit": "code groups",
+    "measured": true,
+    "file": "idiaquez1575/transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3661947",
+    "image_quality": "fair",
+    "notes": "A copy of the time. The reader knew the key; six signs corrected on the image. One AI reader (Claude, for the contributor), in the PARES viewer. No person has compared it with the image."
+   }
   }
  ],
  "system": {
@@ -136,7 +170,21 @@
    "what": "Maintainers' review: key applied to all 36 lines, 825 groups, gives the contributor's text; lines 2-5 of f. 597r compared with a published crop of the scan.",
    "result": "worked"
   },
-  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
+  {
+   "date": "2027-01-01",
+   "kind": "verification",
+   "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "sibling key",
+   "technique": [
+    "key matching"
+   ],
+   "what": "EST,LEG,1405,119 (issue #5959) with the key of this folder: 260 of 325 words by our count (265 of 324 by the contributor). Control margin small: -2.843 against -2.875 for the best of 200 shuffled keys.",
+   "result": "worked"
+  }
  ],
  "outcome": {
   "class": "read",
@@ -147,10 +195,10 @@
    "transcription",
    "key recovered"
   ],
-  "fraction_read": 0.899,
+  "fraction_read": 0.8579,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "410 of 456 words of the cipher; letters lost in the margin, words from the sense and slips are holes.",
+  "fraction_read_source": "670 of 781 cipher words: the letter of 2 October 1575, 410 of 456 (letters lost in the margin, words from the sense and slips are holes); that of 20 September, 260 of 325 (idiaquez1575/count.py).",
   "verification": [
    "matched control",
    "key confirms",
@@ -175,6 +223,14 @@
     "note": "Transcription, key, reading and translation, with Claude Code; CC BY 4.0.",
     "date": "2026-12-25",
     "source": "https://github.com/dbourdeau/cyphersolver/issues/3978"
+   },
+   {
+    "who": "coforfe",
+    "role": "solution",
+    "date": "2027-01-01",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5959",
+    "note": "Carlos Ortega, with Claude: the letter of Juan de Idiáquez of 20 September 1575, with the key of this folder.",
+    "covers": "the letter of 20 September 1575"
    }
   ],
   "gaps": [
@@ -187,6 +243,15 @@
     "item": "[57^], 25, 49+, [57], [89o], uf, M+- and other values from the sense",
     "blocker": "no-key-material",
     "detail": "one or two uses each"
+   },
+   {
+    "item": "idiaquez1575: 27 words not read, most of them barred numbers without a value",
+    "blocker": "open-codes"
+   },
+   {
+    "item": "idiaquez1575: V.m. and about 30 words with a doubtful sign or another letter",
+    "blocker": "workable",
+    "detail": "v alone, o-' after 8+ and pb need a passage that supports them."
    }
   ],
   "texts": [
@@ -211,6 +276,28 @@
      "date": "2026-12-26",
      "note": "Whole Spanish sentences with known people and events of autumn 1575. Many line ends are supplied and marked."
     }
+   },
+   {
+    "doc": "ags_est_1405_119",
+    "label": "Juan de Idiáquez to Diego de Zúñiga, Genoa, 20 September 1575 (EST,LEG,1405,119)",
+    "transcription": "idiaquez1575/transcription.txt",
+    "reading": "idiaquez1575/reading.md",
+    "translation": "idiaquez1575/translation.md",
+    "language": "es",
+    "state": "read",
+    "summary": "The nobles outside Genoa have taken La Spezia and Portovenere while a compromise was being talked of. Envoys are named to ask for help everywhere; of France nothing is said in public. Zúñiga is asked to send news.",
+    "note": "Holes: 27 words not read, V.m., slips and doubtful signs.",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #5959 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2027-01-01",
+     "note": "Long stretches are Spanish, but one word in five is open; the margin of the contributor's control test is small (-2.843 against -2.875)."
+    },
+    "cipher_words": 325,
+    "holes": 65,
+    "read_share": 0.8,
+    "decryption": "idiaquez1575/decryption.txt"
    }
   ],
   "key_file": "key.tsv",

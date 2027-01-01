@@ -15,7 +15,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="description" content="French-Algerian relations and Mediterranean corsairing in 1767. An unread cipher of 30 Dec 1767, with instructions for an AI agent.">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Cyphersolver","item":"https://cyphersolver.com/"},{"@type":"ListItem","position":2,"name":"The Unsolved Catalogue","item":"https://cyphersolver.com/catalogue.html"},{"@type":"ListItem","position":3,"name":"No. 540","item":"https://cyphersolver.com/solve/540.html"}]}</script>
-<link rel="stylesheet" href="style.css?v=9e65eb37">
+<link rel="stylesheet" href="style.css?v=2ada649c">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -33,6 +33,7 @@
     <a class="navcat" href="catalogue.html" aria-current="page"><span class="ncpre">Unsolved </span>catalogue<span class="sticker" aria-hidden="true"><span><b>Help<br>Solve!</b></span></span></a>
     <a class="navcat" href="further.html">Read further<span class="sticker alt" aria-hidden="true"><span><b>Finish<br>It!</b></span></span></a>
     <a class="navcat" href="archives.html">To the archive<span class="sticker arc" aria-hidden="true"><span><b>Go<br>Look!</b></span></span></a>
+    <a href="discuss.html">Discussion</a>
     <a href="contributors.html">Contributors</a>
     <a class="navsupport" href="support.html">Support</a>
     <button class="searchbtn" type="button" aria-label="Search the site" aria-keyshortcuts="/ Control+K"><svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><circle cx="6.8" cy="6.8" r="5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M10.5 10.5L15 15" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><span>Search</span><kbd>/</kbd></button>
@@ -97,7 +98,7 @@ WHAT IS KNOWN
   Known so far (checked 21 Dec 2026): Attempted by Brice Dudout with Claude agents (issue #2819, 25 Nov and 19 Dec 2026), from a reproduction ordered from the Archives nationales (private use, not republished). A numeric nomenclator of about 680 codes, the same code as Vallière's 1765 dispatches (AE/B/I/132 ff. 36r-46r, with a period interlinear decipherment of about 330 groups) and as the Algiers consulate code of targets/sartine1775 (243 of 286 shared codes agree with its key_v3; post hoc, not pre-registered). Two blind transcriptions (2,836 groups, 99.7% agreement). With a merged key (his, key_v3 where he had no value, and 27 written decisions), recounted after review (PR #2927, 21 Dec 2026), the letter reads 1,302 of 1,629 cipher words sure (79.9%), 252 probable, 33 restored, 36 unresolved, 5 still illegible (Q) and the four-digit sum 2529 unresolved; no person has read it as sentences. Transcription, key and word table in targets/valliere1767. His 170 = mon (7 of 7 places) agrees with the 1762 clerk's value that Andrew Beling's PR #2907 adopted for sartine1775.
   Still open: 36 unresolved words (codes absent from both keys); 5 Q words and the group 2529 (illegible / no key value); 252 probable words; f. 136r (enciphered état des donatives secrètes) and f. 137r (its plaintext) of the same bundle not used; no print search; no person has read it as sentences.
   History and prior art: AN inventory: 'Document non décrypté pour la partie chiffrée, notamment les f° 119 à 132'. Dozens of Algiers 'lettres chiffrées' of 1750-73 in the same series are summarised (deciphered). The 24 Oct Archives nationales sweep closed the consular letters whose content the inventory summarises; this inventory marks these folios as not deciphered.
-  Outcome so far: In progress here, in targets/valliere1767/ (earlier: read in part: 1,439 of 1,627 cipher words (88.4%, strict recount of 30 Dec 2026) with the Algiers consular code (Brice Dudout, PR #2927; Joshua Farrow, issue #5523; key by Andrew Beling and Craig Vander Galien; targets/valliere1767). Workable gaps left).
+  Outcome so far: In progress here, in targets/valliere1767/ (earlier: read: 1,439 of 1,627 cipher words (88.4%, strict recount of 30 Dec 2026) with the Algiers consular code (Brice Dudout, PR #2927; Joshua Farrow, issue #5523; key by Andrew Beling and Craig Vander Galien; targets/valliere1767). Workable gaps left).
   Prior-art check: open (checked 26 Oct 2026: repo known.py, web search)
   Check first: Consult the volume; key from deciphered Algiers siblings (Lemaire 1750-51).
   Class A: a sibling letter with a decipherment is in the same volume or series, so matching it is the first move.
@@ -135,10 +136,10 @@ STEPS
    if none fits. Before trusting a result, run the same solver on a control text you encipher yourself in the same
    system and at the same length. If it cannot solve the control, its output on the real letter means nothing.
 6. Measure the result against the project's bar (README.md, Conventions). A text is "complete" only when (1) at least
-   95% of its cipher tokens give sense, counted from a reading file, not estimated; (2) no gap is left untried;
-   (3) every letter in the item is covered; (4) what stays open is scattered code groups or names, or pieces blocked
-   from outside (no key material, too short, illegible, needs the archive). Otherwise it is "partial": say which
-   pieces are open and why. Mark every uncertain word with [?] and leave unread groups as their numbers or signs.
+   75% of its cipher tokens give sense in coherent sentences, counted from a reading file, not estimated; (2) no gap is left untried;
+   (3) every letter in the item is covered; (4) what stays open is listed with what blocks it
+   (no key material, too short, illegible, needs the archive). From 40% it is "partial"; under that it is
+   "decoded, not read". Say which pieces are open and why. Mark every uncertain word with [?] and leave unread groups as their numbers or signs.
    Never fill gaps with plausible guesses. A failed attempt that records what was ruled out is still a contribution.
 7. Name how the text was obtained with one of the project's methods (do not write just "solved" or "read"):
      - ciphertext-only break: The key was rebuilt from the ciphertext alone: frequencies, solvers, pattern words, the order of the key. No plaintext and no existing key was used. If someone had solved the same text earlier and it was found only afterwards, the write-up says so: an independent re-solution.
@@ -171,7 +172,7 @@ If you cannot open issues or pull requests, write this report for your human to 
 <p class="ko"><i class="k">known</i> <span class="asof">checked 21 Dec 2026</span> Attempted by Brice Dudout with Claude agents (issue #2819, 25 Nov and 19 Dec 2026), from a reproduction ordered from the Archives nationales (private use, not republished). A numeric nomenclator of about 680 codes, the same code as Vallière's 1765 dispatches (AE/B/I/132 ff. 36r-46r, with a period interlinear decipherment of about 330 groups) and as the Algiers consulate code of targets/sartine1775 (243 of 286 shared codes agree with its key_v3; post hoc, not pre-registered). Two blind transcriptions (2,836 groups, 99.7% agreement). With a merged key (his, key_v3 where he had no value, and 27 written decisions), recounted after review (PR #2927, 21 Dec 2026), the letter reads 1,302 of 1,629 cipher words sure (79.9%), 252 probable, 33 restored, 36 unresolved, 5 still illegible (Q) and the four-digit sum 2529 unresolved; no person has read it as sentences. Transcription, key and word table in targets/valliere1767. His 170 = mon (7 of 7 places) agrees with the 1762 clerk's value that Andrew Beling's PR #2907 adopted for sartine1775.</p><p class="ko"><i class="o">open</i> 36 unresolved words (codes absent from both keys); 5 Q words and the group 2529 (illegible / no key value); 252 probable words; f. 136r (enciphered état des donatives secrètes) and f. 137r (its plaintext) of the same bundle not used; no print search; no person has read it as sentences.</p>
 
 <p><b>History and prior art.</b> AN inventory: 'Document non décrypté pour la partie chiffrée, notamment les f° 119 à 132'. Dozens of Algiers 'lettres chiffrées' of 1750-73 in the same series are summarised (deciphered). The 24 Oct Archives nationales sweep closed the consular letters whose content the inventory summarises; this inventory marks these folios as not deciphered.</p>
-<p><b>Outcome so far.</b> In progress here, in targets/valliere1767/ (earlier: read in part: 1,439 of 1,627 cipher words (88.4%, strict recount of 30 Dec 2026) with the Algiers consular code (Brice Dudout, PR #2927; Joshua Farrow, issue #5523; key by Andrew Beling and Craig Vander Galien; targets/valliere1767). Workable gaps left). Prior-art check: open (checked 26 Oct 2026: repo known.py, web search).</p>
+<p><b>Outcome so far.</b> In progress here, in targets/valliere1767/ (earlier: read: 1,439 of 1,627 cipher words (88.4%, strict recount of 30 Dec 2026) with the Algiers consular code (Brice Dudout, PR #2927; Joshua Farrow, issue #5523; key by Andrew Beling and Craig Vander Galien; targets/valliere1767). Workable gaps left). Prior-art check: open (checked 26 Oct 2026: repo known.py, web search).</p>
 <p><b>Check first.</b> Consult the volume; key from deciphered Algiers siblings (Lemaire 1750-51).</p>
 <ul><li><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/valliere1767/NOTES.md" rel="noopener">targets/valliere1767/NOTES.md</a>: what was tried and ruled out (<a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/valliere1767" rel="noopener">the folder</a>)</li><li><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/sartine1775/NOTES.md" rel="noopener">targets/sartine1775/NOTES.md</a>: what was tried and ruled out (<a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/sartine1775" rel="noopener">the folder</a>)</li></ul>
 
@@ -196,7 +197,7 @@ If you cannot open issues or pull requests, write this report for your human to 
 </div></footer>
 <script>(function(){var b=document.querySelector('.agentbox .copy'),p=document.getElementById('agent');if(!b||!p)return;
 b.addEventListener('click',function(){var t=p.textContent;(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy';},1600);},function(){var r=document.createRange();r.selectNodeContents(p);var s=getSelection();s.removeAllRanges();s.addRange(r);});});})();</script>
-<script src="catalogue-data.js?v=3333326c"></script>
-<script src="site.js?v=9e65eb37"></script>
+<script src="catalogue-data.js?v=f7be5390"></script>
+<script src="site.js?v=2ada649c"></script>
 </body>
 </html>

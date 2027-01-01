@@ -1,0 +1,197 @@
+{
+ "schema_version": 1,
+ "target": "pagni1543",
+ "title": "Lorenzo Pagni to Duke Cosimo I, 9 June 1543: Captain Fabiano leaves Bologna with 300 foot (ASF, Mediceo del Principato 361, c. 10r)",
+ "documents": [
+  {
+   "id": "361-10r",
+   "read": "read",
+   "shelfmark": "Archivio di Stato di Firenze, Mediceo del Principato 361, c. 10r",
+   "year": 1543,
+   "date": "9 June 1543",
+   "country": "Florence",
+   "route": "Lorenzo Pagni to Duke Cosimo I",
+   "language": "Italian",
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment with the text."
+   },
+   "length": {
+    "tokens": 53,
+    "distinct": 22,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription_361-10r.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://archiviodistatofirenze.cultura.gov.it/iipsrv/iipsrv.fcgi?IIIF=/data/iip-data/asfi/mdp_carteggio_universale/361/0088_C_010_R.ptif/full/2000,/0/default.jpg",
+    "image_quality": "good",
+    "notes": "Copied from the image by the contributor (issue #5834). \"~\" is a stroke over the number. The review did not see the leaf: the project does not fetch images from this archive by script."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic",
+   "nomenclator"
+  ],
+  "summary": "One or two numbers for each letter, and single numbers for words such as et and Cardinale.",
+  "symbol_kind": "digits",
+  "distinct_symbols": 22,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "kinds": [
+    "common words",
+    "titles"
+   ]
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "unknown",
+  "word_division": "none"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "The contributor knows of no reading in print (see NOTES.md).",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "key from archive"
+  ],
+  "attack": "sibling key",
+  "human_role": "The contributor sent the result; AI agents copied, decrypted and wrote it up. No person is known to have checked it.",
+  "tools": [
+   "Python scripts (contributor)",
+   "decode.py (this folder)",
+   "docs/_replay.py"
+  ],
+  "models": [
+   "Claude (contributor, as stated in issue #5834)",
+   "AI agent (review for the maintainers)"
+  ],
+  "first_date": "2026-12-31",
+  "last_date": "2027-01-01"
+ },
+ "solution": [
+  {
+   "date": "2027-01-01",
+   "kind": "transcription",
+   "what": "Three lines of numbers copied from the image by the contributor; not compared by the review.",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "sibling key",
+   "what": "DECODE R6021, \"Cifra Pagni Lorenzo\", 1541-1543, which names filza 361 itself: 12 of 13 cipher words (contributor).",
+   "result": "worked",
+   "technique": [
+    "key matching"
+   ]
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "hypothesis",
+   "what": "Code 95, which the key does not have: \"Sua Santita\" from a clear report on c. 1r of the same volume. It is not a copy of this letter, so the code stays a hole.",
+   "result": "worked",
+   "technique": [
+    "contextual inference"
+   ]
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "verification",
+   "what": "The review applied the key by script to every sign; decode.py --check and docs/_replay.py: 12 of 13 cipher words as the key gives them, every other word marked.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read",
+  "first_break": true,
+  "key": "recovered",
+  "method": "read with known key",
+  "method_basis": "The key of Lorenzo Pagni is known: DECODE R6021, a table drawn up by P. D. Gabbrielli in 1865, which names this filza.",
+  "key_evidence": "A table for this writer and this filza, made from other letters. By the contributor, a letter of 1541 (MdP 354, c. 63r) has a decipherment of the time between the lines that agrees with it.",
+  "key_file": [
+   "key.tsv"
+  ],
+  "contribution": [
+   "transcription"
+  ],
+  "fraction_read": 0.9231,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "12 of 13 cipher words (decode.py --check).",
+  "verification": [
+   "key confirms"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "ennaimi",
+    "role": "new cipher with solution",
+    "date": "2027-01-01",
+    "note": "Yassin En Naimi (GitHub: yakinopilsindaco), with Claude: transcription, key found in DECODE, reading and translation (issue #5834, CC BY 4.0).",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5834"
+   },
+   {
+    "who": "gabbrielli",
+    "role": "key or decipherment used",
+    "date": "1865",
+    "note": "Pietro Domenico Gabbrielli: table of the cipher of Lorenzo Pagni, 1865, DECODE R6021 (as the contributor gives it).",
+    "source": "https://de-crypt.org/decrypt-web/RecordsView/6021"
+   },
+   {
+    "who": "decode",
+    "role": "key or decipherment used",
+    "date": "2027-01-01",
+    "note": "DECODE database, record R6021.",
+    "source": "https://de-crypt.org"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "code 95",
+    "blocker": "no-key-material",
+    "detail": "most likely \"Sua Santita\", by a clear report on the same event (c. 1r); no copy of this letter in clear is known"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "361-10r",
+    "label": "Lorenzo Pagni to Duke Cosimo I, 9 June 1543, MdP 361, c. 10r",
+    "transcription": "transcription_361-10r.txt",
+    "decryption": "decryption_361-10r.txt",
+    "reading": "reading_361-10r.md",
+    "translation": "translation_361-10r.md",
+    "language": "it",
+    "state": "read",
+    "read_share": 0.9231,
+    "cipher_words": 13,
+    "holes": 1,
+    "summary": "Captain Fabiano left Bologna with 300 foot soldiers; Cardinal di Monte knew of it, and somebody in high place gave tacit leave, most likely the Pope.",
+    "note": "12 of 13 cipher words as the key gives them.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5834 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2027-01-01",
+     "note": "One complete clause that continues the clear sentence and agrees with a clear report in the same volume."
+    }
+   }
+  ]
+ }
+}

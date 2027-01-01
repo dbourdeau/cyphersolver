@@ -72,6 +72,9 @@ Every `replay.py` ran without an error. We did not see the images (they need a r
 | `taiwan_zhanmi_variant` | #5820 | 戰密: 014 85/105, 015 194/237, 017 111/159 |
 | `taiwan_chen_mingshu` | #5821 | 師密 144/214, 149/205 |
 | `taiwan_he_11` | #5822 | 戰密: 006 93/115 and 93/114, 007 109/150, 009 42/62 |
+| `taiwan_junmi` | #5825 | 新軍密, one key: -021 91/101, -022 79/91, -027 143/200, -030 102/127, -032 134/144; -027 and -030 are weak copies, not another key |
+| `taiwan_zhanmi_pool` | #5826 | 戰密, 17 telegrams already counted above, taken together: no shared variant found |
+| `taiwan_niu_yongjian` | #5828 | 會密 (the table of #5795): 00003-007 87/108 and 73/99, 00003-003 12/20 |
 
 Older folders of the same archive: `taiwan_0046_009`, `taiwan_0048_014`, `taiwan_kong_xiangxi_1927`.
 

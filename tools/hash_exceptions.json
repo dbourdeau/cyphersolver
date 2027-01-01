@@ -5096,6 +5096,22 @@
    "kind": "edited-after-hashing",
    "matches_commit": "fbda2c79694",
    "reason": "maintainers' relabel to the read bar of 1 Jan 2027 (75% read, 40% read in part; commit 4f409b95b3b); no word, count or key changed"
+  },
+  {
+   "manifest": "targets/taulet1866/frozen/SHA256SUMS",
+   "file": "lang/lexicons/es.json.gz",
+   "sha256": "0c49f0d49d93f8531fef0ea5f32419e302a3a1fecb196735f108588c3d1368df",
+   "kind": "edited-after",
+   "matches_commit": "021b4de9f5c5",
+   "reason": "deliberate later edit: the Spanish word list of the reading check was built anew from letters and reports of 1480-1650 (Andrew Aymeloglu, PR #5909, 1 Jan 2027); the old list is kept in lang/lexicons/borrowed/es.json.gz, and the recorded hash matches the file at 021b4de9f5c5"
+  },
+  {
+   "manifest": "targets/taulet1866/retest/SHA256SUMS",
+   "file": "lang/lexicons/es.json.gz",
+   "sha256": "0c49f0d49d93f8531fef0ea5f32419e302a3a1fecb196735f108588c3d1368df",
+   "kind": "edited-after",
+   "matches_commit": "021b4de9f5c5",
+   "reason": "deliberate later edit: the Spanish word list of the reading check was built anew from letters and reports of 1480-1650 (Andrew Aymeloglu, PR #5909, 1 Jan 2027); the old list is kept in lang/lexicons/borrowed/es.json.gz, and the recorded hash matches the file at 021b4de9f5c5"
   }
  ]
 }

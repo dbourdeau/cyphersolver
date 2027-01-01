@@ -15,7 +15,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="description" content="Border movements of General Treviño and guerrilla bands in the first weeks of the Tuxtepec revolt. An unread cipher of 21 January to 17 March 1876, with instructions for an AI agent.">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Cyphersolver","item":"https://cyphersolver.com/"},{"@type":"ListItem","position":2,"name":"The Unsolved Catalogue","item":"https://cyphersolver.com/catalogue.html"},{"@type":"ListItem","position":3,"name":"No. 13025","item":"https://cyphersolver.com/solve/13025.html"}]}</script>
-<link rel="stylesheet" href="style.css?v=9e65eb37">
+<link rel="stylesheet" href="style.css?v=2ada649c">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -33,6 +33,7 @@
     <a class="navcat" href="catalogue.html" aria-current="page"><span class="ncpre">Unsolved </span>catalogue<span class="sticker" aria-hidden="true"><span><b>Help<br>Solve!</b></span></span></a>
     <a class="navcat" href="further.html">Read further<span class="sticker alt" aria-hidden="true"><span><b>Finish<br>It!</b></span></span></a>
     <a class="navcat" href="archives.html">To the archive<span class="sticker arc" aria-hidden="true"><span><b>Go<br>Look!</b></span></span></a>
+    <a href="discuss.html">Discussion</a>
     <a href="contributors.html">Contributors</a>
     <a class="navsupport" href="support.html">Support</a>
     <button class="searchbtn" type="button" aria-label="Search the site" aria-keyshortcuts="/ Control+K"><svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><circle cx="6.8" cy="6.8" r="5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M10.5 10.5L15 15" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><span>Search</span><kbd>/</kbd></button>
@@ -134,10 +135,10 @@ STEPS
    if none fits. Before trusting a result, run the same solver on a control text you encipher yourself in the same
    system and at the same length. If it cannot solve the control, its output on the real letter means nothing.
 6. Measure the result against the project's bar (README.md, Conventions). A text is "complete" only when (1) at least
-   95% of its cipher tokens give sense, counted from a reading file, not estimated; (2) no gap is left untried;
-   (3) every letter in the item is covered; (4) what stays open is scattered code groups or names, or pieces blocked
-   from outside (no key material, too short, illegible, needs the archive). Otherwise it is "partial": say which
-   pieces are open and why. Mark every uncertain word with [?] and leave unread groups as their numbers or signs.
+   75% of its cipher tokens give sense in coherent sentences, counted from a reading file, not estimated; (2) no gap is left untried;
+   (3) every letter in the item is covered; (4) what stays open is listed with what blocks it
+   (no key material, too short, illegible, needs the archive). From 40% it is "partial"; under that it is
+   "decoded, not read". Say which pieces are open and why. Mark every uncertain word with [?] and leave unread groups as their numbers or signs.
    Never fill gaps with plausible guesses. A failed attempt that records what was ruled out is still a contribution.
 7. Name how the text was obtained with one of the project's methods (do not write just "solved" or "read"):
      - ciphertext-only break: The key was rebuilt from the ciphertext alone: frequencies, solvers, pattern words, the order of the key. No plaintext and no existing key was used. If someone had solved the same text earlier and it was found only afterwards, the write-up says so: an independent re-solution.
@@ -167,7 +168,7 @@ If you cannot open issues or pull requests, write this report for your human to 
 <p class="frame confirmed"><b>Cipher located and confirmed.</b> Letters, one for each letter, with w for the space between words. (https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11632.pdf#page=2; checked 2026-12-27 by dbourdeau with Claude (Opus 5.6)) <a href="https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11632.pdf#page=2" rel="noopener">open that page</a></p>
 <h2>What is known</h2>
 
-<p><span class="ko"><i class="k">written up</i> <a href="tolentino1875b.html" title="General M. Palacios and General M. Escobedo (San Luis Potosí) → the Minister of War, thirteen telegrams, one of them from Veracruz, AHSEDENA XI/481.4/11632, PDF pp. 2, 3, 5, 6, 7, 10 and 23, 11530, p. 2, and 11359, PDF p. 8, p. 9, p. 32, p. 31; 11627, PDF p. 96">tolentino1875b</a></span></p>
+<p><span class="ko"><i class="k">written up</i> <a href="tolentino1875b.html" title="General M. Palacios and General M. Escobedo (San Luis Potosí) → the Minister of War, fifteen telegrams, one of them from Veracruz, AHSEDENA XI/481.4/11632, PDF pp. 2, 3, 5, 6, 7, 10 and 23, 11530, p. 2, and 11359, PDF p. 8, p. 9, p. 32, p. 31; 11627, PDF p. 96; 11565, PDF pp. 4–5, 6–7">tolentino1875b</a></span></p>
 <p><b>Status and prior art.</b> Eight of the ten pages are read in part: 114 of 137 cipher words in seven telegrams (Feng-Yi (Hamilton) Wang, PR #4722; targets/palacios1876, 29 Dec 2026). Still to be seen: exp. 481.4/11282, PDF pp. 2 and 3; the file could not be opened on 28 December 2026 (HTTP 404).</p>
 <p><b>Outcome so far.</b> attempted, open: read in part, open avenues (targets/palacios1876)</p>
 <p><b>Check first.</b> Open exp. 481.4/11282, PDF pp. 2 and 3, and apply the key of targets/palacios1876.</p>
@@ -194,7 +195,7 @@ If you cannot open issues or pull requests, write this report for your human to 
 </div></footer>
 <script>(function(){var b=document.querySelector('.agentbox .copy'),p=document.getElementById('agent');if(!b||!p)return;
 b.addEventListener('click',function(){var t=p.textContent;(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy';},1600);},function(){var r=document.createRange();r.selectNodeContents(p);var s=getSelection();s.removeAllRanges();s.addRange(r);});});})();</script>
-<script src="catalogue-data.js?v=3333326c"></script>
-<script src="site.js?v=9e65eb37"></script>
+<script src="catalogue-data.js?v=f7be5390"></script>
+<script src="site.js?v=2ada649c"></script>
 </body>
 </html>

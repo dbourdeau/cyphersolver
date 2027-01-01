@@ -36,6 +36,76 @@
     "source": "Directly transcribed at 400 DPI from Memorica Mexico scan of AHSEDENA XI/481.4/11632, PDF p. 24.",
     "image_quality": "good"
    }
+  },
+  {
+   "id": "11156 pp. 27-28",
+   "read": "read",
+   "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.4/11156, PDF pp. 27-28",
+   "date": "1875-06-22",
+   "year": 1875,
+   "country": "Mexico",
+   "route": "Monterrey -> Mexico City",
+   "places": {
+    "from": "Monterrey",
+    "to": "Mexico City"
+   },
+   "language": "Spanish",
+   "pages": 2,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false
+   },
+   "length": {
+    "tokens": 149,
+    "distinct": 22,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription_5892.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11156.pdf#page=27",
+    "image_quality": "good",
+    "notes": "Copied from the image by the contributor's agent. Not compared with the scan in the review. No person has checked it."
+   }
+  },
+  {
+   "id": "11156 p. 35",
+   "read": "read",
+   "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.4/11156, PDF p. 35",
+   "date": "1875-07-01",
+   "year": 1875,
+   "country": "Mexico",
+   "route": "Monterrey -> Mexico City",
+   "places": {
+    "from": "Monterrey",
+    "to": "Mexico City"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false
+   },
+   "length": {
+    "tokens": 20,
+    "distinct": 9,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription_5892.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11156.pdf#page=35",
+    "image_quality": "good",
+    "notes": "Copied from the image by the contributor's agent. Not compared with the scan in the review. No person has checked it."
+   }
   }
  ],
  "system": {
@@ -84,7 +154,7 @@
   ],
   "sessions": 1,
   "first_date": "2026-12-25",
-  "last_date": "2026-12-25"
+  "last_date": "2027-01-01"
  },
  "solution": [
   {
@@ -111,6 +181,12 @@
    ],
    "what": "Verified mechanical replay (31/32 tokens exact, 1 unmapped final-letter slip 26=[z] marked, 0.0% unmarked diff, reproduces) and 5,000-trial Spanish trigram permutation control (Z = +5.42, 0/5000 with es.json.gz; Z = +5.01 with embedded corpus).",
    "result": "worked"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "verification",
+   "what": "2 more telegram(s) (issue #5892) run through the key by script: 23 of 29 cipher words straight from the key, 0 more from the clear texts of the time, 6 holes.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -136,12 +212,26 @@
     "role": "solution",
     "date": "2026-12-25",
     "note": "Transcription of AHSEDENA XI/481.4/11632 p. 24, zero-leakage 26-entry key recovery from independent sibling telegrams, Spanish reading, English translation, replay, and 5,000-trial control, with Gemini"
+   },
+   {
+    "who": "tox5tox5",
+    "role": "solution",
+    "date": "2027-01-01",
+    "note": "The readings. With Claude (Anthropic); CC BY 4.0.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5892"
+   },
+   {
+    "who": "tox5tox5",
+    "role": "transcription",
+    "date": "2027-01-01",
+    "note": "Copies of the telegrams. With Claude (Anthropic); CC BY 4.0.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5892"
    }
   ],
-  "fraction_read": 0.6,
+  "fraction_read": 0.7647,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "3 of 5 cipher words exact (llegaron, a, porfirio); Broasvill and Gonzale[z] are holes, so the text is read under the short-text floor (2 holes in 5 words). By token: 31 of 32 cipher tokens decoded verbatim by the independently derived sibling key; token 32 (26, unmapped in siblings) is a 1-digit clerk slip for final -z/-s in Gonzalez; token 12 (28=a in broasvill) is a 1-digit tens-place slip for 98=n (Brownsville).",
+  "fraction_read_source": "3 of 5 cipher words exact (llegaron, a, porfirio); Broasvill and Gonzale[z] are holes, so the text is read under the short-text floor (2 holes in 5 words). By token: 31 of 32 cipher tokens decoded verbatim by the independently derived sibling key; token 32 (26, unmapped in siblings) is a 1-digit clerk slip for final -z/-s in Gonzalez; token 12 (28=a in broasvill) is a 1-digit tens-place slip for 98=n (Brownsville). | With the telegrams added on 1 January 2027 (decode_5892.py --check: 23 of 29 cipher words): 26 of 34.",
   "verification": [
    "key confirms",
    "statistical test",
@@ -187,8 +277,63 @@
     "holes": 2,
     "read_share": 0.6,
     "floor_used": true,
-    "reading_review": {"grade": "B", "by": "PR review of #3582 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-24", "note": "The 32 numbers, compared with the scan (exp. 11632, PDF p. 24), give 'llegaron a broasvill porfirio gonzale?' under a key taken from Fuero's own telegrams with contemporary translations (exp. 11510; checked on p. 4, 8 Jan 1876: 'presencia de Diaz' = 89-71-18-20-18-98-12-8-28 94-8-28-20). Clear Spanish inside a clear telegram; two holes: Broasvill for Brownsville and the final 26 of Gonzalez."}
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #3582 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-24",
+     "note": "The 32 numbers, compared with the scan (exp. 11632, PDF p. 24), give 'llegaron a broasvill porfirio gonzale?' under a key taken from Fuero's own telegrams with contemporary translations (exp. 11510; checked on p. 4, 8 Jan 1876: 'presencia de Diaz' = 89-71-18-20-18-98-12-8-28 94-8-28-20). Clear Spanish inside a clear telegram; two holes: Broasvill for Brownsville and the final 26 of Gonzalez."
+    }
+   },
+   {
+    "doc": "11156 pp. 27-28",
+    "label": "22 June 1875, Fuero: to seize Cortina",
+    "state": "read",
+    "language": "es",
+    "transcription": "transcription_5892.txt",
+    "decryption": "decryption_5892.txt",
+    "reading": "reading_5892.md",
+    "reading_section": "## 22 June 1875, Fuero: to seize Cortina",
+    "cipher_markup": "**",
+    "translation": "translation_5892.md",
+    "summary": "He sends orders to Matamoros to seize Cortina, who has armed men; it may end in his death.",
+    "cipher_words": 24,
+    "holes": 6,
+    "read_share": 0.75,
+    "note": "18 of 24 cipher words straight from the key, 6 holes.",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #5892 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2027-01-01",
+     "note": "Read in Spanish, clear and cipher together: the sense is clear, with gaps or doubtful words. Not compared with the scan in the review. No person has checked it."
+    }
+   },
+   {
+    "doc": "11156 p. 35",
+    "label": "1 July 1875, Fuero: Cortina is to be shot if the people rise",
+    "state": "read",
+    "language": "es",
+    "transcription": "transcription_5892.txt",
+    "decryption": "decryption_5892.txt",
+    "reading": "reading_5892.md",
+    "reading_section": "## 1 July 1875, Fuero: Cortina is to be shot if the people rise",
+    "cipher_markup": "**",
+    "translation": "translation_5892.md",
+    "summary": "Cortina is in prison; he has ordered that he be shot if the people rise.",
+    "cipher_words": 5,
+    "holes": 0,
+    "read_share": 1.0,
+    "note": "5 of 5 cipher words straight from the key, 0 holes.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5892 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2027-01-01",
+     "note": "Read in Spanish, clear and cipher together: whole sentences. Not compared with the scan in the review. No person has checked it."
+    }
    }
-  ]
+  ],
+  "gaps": []
  }
 }

@@ -612,6 +612,41 @@
     "image_quality": "good",
     "notes": "Copied from the image by the contributor's agent. Not compared with the scan in the review. No person has checked it."
    }
+  },
+  {
+   "id": "9922 p. 75",
+   "read": "read",
+   "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.4/9922, PDF p. 75",
+   "date": "1878-07-20",
+   "year": 1878,
+   "country": "Mexico",
+   "route": "Saltillo -> Mexico City",
+   "places": {
+    "from": "Saltillo",
+    "to": "Mexico City"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false
+   },
+   "length": {
+    "tokens": 21,
+    "distinct": 18,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription_5906.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_9922.pdf#page=75",
+    "image_quality": "good",
+    "notes": "Copied from the image by the contributor's agent. Not compared with the scan in the review. No person has checked it."
+   }
   }
  ],
  "system": {
@@ -656,7 +691,7 @@
    "Claude Opus 5.6 (claude-opus-5-6), agent run by Brice Dudout"
   ],
   "first_date": "2026-12-22",
-  "last_date": "2026-12-30"
+  "last_date": "2027-01-01"
  },
  "solution": [
   {
@@ -720,6 +755,12 @@
    "date": "2026-12-31",
    "kind": "verification",
    "what": "2 more telegram(s) (issue #5676) run through the key by script: 24 of 30 cipher words straight from the key, 6 more from the clear texts of the time, 0 holes.",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "verification",
+   "what": "1 more telegram(s) (issue #5906) run through the key by script: 3 of 4 cipher words straight from the key, 0 more from the clear texts of the time, 1 holes.",
    "result": "worked"
   }
  ],
@@ -893,6 +934,20 @@
     "who": "contemporary",
     "role": "key or decipherment used",
     "note": "Clear copies and decipherments of the time in the files, for 11652 p. 9; 11652 p. 33."
+   },
+   {
+    "who": "tox5tox5",
+    "role": "solution",
+    "date": "2027-01-01",
+    "note": "The readings. With Claude (Anthropic); CC BY 4.0.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5906"
+   },
+   {
+    "who": "tox5tox5",
+    "role": "transcription",
+    "date": "2027-01-01",
+    "note": "Copies of the telegrams. With Claude (Anthropic); CC BY 4.0.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5906"
    }
   ],
   "gaps": [
@@ -1293,6 +1348,30 @@
      "reader_kind": "model",
      "date": "2026-12-31",
      "note": "Read in Spanish, clear and cipher together: whole sentences. Not compared with the scan in the review. No person has checked it."
+    }
+   },
+   {
+    "doc": "9922 p. 75",
+    "label": "20 July 1878, Treviño: a letter and a telegraph key",
+    "state": "read",
+    "language": "es",
+    "transcription": "transcription_5906.txt",
+    "decryption": "decryption_5906.txt",
+    "reading": "reading_5906.md",
+    "reading_section": "## 20 July 1878, Treviño: a letter and a telegraph key",
+    "cipher_markup": "**",
+    "translation": "translation_5906.md",
+    "summary": "He has received a letter and a telegraph key.",
+    "cipher_words": 4,
+    "holes": 1,
+    "read_share": 0.75,
+    "note": "3 of 4 cipher words straight from the key, 1 holes.",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #5906 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2027-01-01",
+     "note": "Read in Spanish, clear and cipher together: the sense is clear, with gaps or doubtful words. Not compared with the scan in the review. No person has checked it."
     }
    }
   ],

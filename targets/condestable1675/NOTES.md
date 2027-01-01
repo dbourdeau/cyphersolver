@@ -1,6 +1,8 @@
-# condestable1675: the Constable of Castile to the Duke of Villahermosa, Madrid 1672-1677 (BNE Mss/2408-2414, lead 3981)
+# condestable1675: the Constable of Castile and José de Mendieta to the Duke of Villahermosa, Madrid 1672-1677 (BNE Mss/2408-2414, lead 3981)
 
-Status (26 Dec 2026, late, key v9d): **read in part: 5,232 of 5,584 cipher words (0.937) over thirteen letters**, from the image and the key alone. Seven letters are read (at least 95% each): 1672, 1 Feb 1673, 28 Feb, 19 Jun, 28 Aug and 20 Nov 1675, and 1676 (Mss/2411 f. 1). Two more pass only when doubtful signs are settled with the sentence as well: 11 Sep 1675 (0.9495 from the image alone, 0.957 with the sentence) and 13 Feb 1675 (0.940 and 0.976); see `## Fifth follow-up of 26 Dec 2026`. The letter of **2 Jan 1675** survives in two copies, each under 95% alone (0.903 and 0.887); **750 of its 774 words (0.969) are read in at least one copy**. Also under 95% from the image alone: 13 Sep 1673 (0.944), 8 May 1675 (0.927; 0.960 with the sentence). See `## Fourth follow-up of 26 Dec 2026`. The status of 22 Dec 2026 follows as written then: every bare letter located was read in part. Counted share, one definition for every counted letter (the bare cipher letters read by the key alone, each word judged by `scripts/judge.py` against the counted key, key v9): **5,027 of 5,728 words (0.878)** over thirteen letters of 1672-1676 (`scripts/count_all.py`, table under `## Follow-up of 22 Dec 2026, second part`). The count was made stricter on 22 Dec 2026: every group of a judged line now belongs to a word, so a word whose group was dropped at a line edge is a hole (5,023 before; see under the table). Key v9 passed held-out C12 (13 Jan 1677 letter, char 0.9071 against a best control of 0.2194); key v8 passed C11 (0.8688). Shown separately and **not** in the share: the letters read from their translations of the time (11 Sep and 9 Oct 1675, 25 Oct 1673 and its postscript, 9 May 1674), whose words rest on those translations. Before this round: 1,543/1,770 (0.872) over four letters with key v7, counted by hand.
+Status (1 Jan 2027, key v9d): **read in part: 6,167 of 6,716 cipher words (91.8%) over sixteen letters**, by the key alone. All sixteen are over 75% and read by the bar of 1 January 2027. Eleven other letters, which have a translation of the time and served to build or test the key, are decoded, not read. The cipher was used by the Constable of Castile and by José de Mendieta, the duke's agent in Madrid. The three letters of Mendieta were found, copied and read by Carlos Ortega (coforfe): see `## José de Mendieta, 1675-1676`.
+
+Earlier status (26 Dec 2026, late, key v9d): **read in part: 5,232 of 5,584 cipher words (0.937) over thirteen letters**, from the image and the key alone. Seven letters are read (at least 95% each): 1672, 1 Feb 1673, 28 Feb, 19 Jun, 28 Aug and 20 Nov 1675, and 1676 (Mss/2411 f. 1). Two more pass only when doubtful signs are settled with the sentence as well: 11 Sep 1675 (0.9495 from the image alone, 0.957 with the sentence) and 13 Feb 1675 (0.940 and 0.976); see `## Fifth follow-up of 26 Dec 2026`. The letter of **2 Jan 1675** survives in two copies, each under 95% alone (0.903 and 0.887); **750 of its 774 words (0.969) are read in at least one copy**. Also under 95% from the image alone: 13 Sep 1673 (0.944), 8 May 1675 (0.927; 0.960 with the sentence). See `## Fourth follow-up of 26 Dec 2026`. The status of 22 Dec 2026 follows as written then: every bare letter located was read in part. Counted share, one definition for every counted letter (the bare cipher letters read by the key alone, each word judged by `scripts/judge.py` against the counted key, key v9): **5,027 of 5,728 words (0.878)** over thirteen letters of 1672-1676 (`scripts/count_all.py`, table under `## Follow-up of 22 Dec 2026, second part`). The count was made stricter on 22 Dec 2026: every group of a judged line now belongs to a word, so a word whose group was dropped at a line edge is a hole (5,023 before; see under the table). Key v9 passed held-out C12 (13 Jan 1677 letter, char 0.9071 against a best control of 0.2194); key v8 passed C11 (0.8688). Shown separately and **not** in the share: the letters read from their translations of the time (11 Sep and 9 Oct 1675, 25 Oct 1673 and its postscript, 9 May 1674), whose words rest on those translations. Before this round: 1,543/1,770 (0.872) over four letters with key v7, counted by hand.
 
 History in brief: key v2 missed its 1673 held-out test (C2, 0.6134) and keys v3 and v4 failed C5 and C6 (0.6083, 0.6683); keys v1, v3 (C3, C4), v4 (C8), v5 (C7), v7 (C9), v8 (C11) and v9 (C12) passed theirs (table under `## Held-out tests`). The earlier status paragraphs follow, as written at the time.
 
@@ -25,6 +27,28 @@ AI agents did all of this work on 3 Dec 2026, from about 00:45 to about 03:00 Ea
 | 13 Sep 1673 | Mss/2408 f. 50r-v (vol. 1 images 54 R, 55 L) | none seen | read with key v2 |
 
 The date of 25 Oct 1673 is the Inventario's (Mss/2409 no. 77); neither the cipher leaf nor the translation carries it. The letter's clear opening answers a letter of Villahermosa "de 4 de Otubre" and refers to the Constable's own "Carta de 13 del passado", which fits October 1673 and points to the 13 Sep 1673 letter (f. 50) read here.
+
+## José de Mendieta, 1675-1676
+
+Three letters in the same cipher, with no text of the time. Found, copied and read by Carlos Ortega (coforfe) with Claude (issues #5925 and #5939, CC BY 4.0). No value of key v9d was changed. Outcome of these letters: read with known key.
+
+| Letter | BNE | Words | Files |
+|---|---|---:|---|
+| 8 May 1675 | Mss/2414 no. 88, ff. 267r-269r ([image 270](https://bnedigital.bne.es/bd/es/viewer?id=2b5b7bdd-08b6-420d-b885-c8aef73140c3&page=270)) | 232 of 289 (80.3%) | [signs](transcription/2414n088_cipher.tsv), [Spanish](reading/2414n088_reading_keyv9d.txt), [English](translation/2414n088.md) |
+| 4 July 1675 | Mss/2414 no. 90, ff. 273r-276v ([image 276](https://bnedigital.bne.es/bd/es/viewer?id=2b5b7bdd-08b6-420d-b885-c8aef73140c3&page=276)) | 350 of 420 (83.3%) | [signs](transcription/2414n090_cipher.tsv), [Spanish](reading/2414n090_reading_keyv9d.txt), [English](translation/2414n090.md) |
+| 15 April 1676 | Mss/2413, ff. 139r-141r ([image 145](https://bnedigital.bne.es/bd/es/viewer?id=8031b9ef-a852-409e-a9be-e8a85a62a894&page=145)) | 353 of 423 (83.5%) | [signs](transcription/2413f139_cipher.tsv), [Spanish](reading/2413f139_reading_keyv9d.txt), [English](translation/2413f139.md) |
+
+`python scripts/mendieta.py --check` applies the key and repeats the count.
+
+- **May 1675.** Bills for the allies: 60,000 escudos for the Prince of Orange, 85,000 for Denmark, 50,000 for the Dutch.
+- **July 1675.** Bills that turned out uncertain. Mendieta protests to the President of Finance and in the Council of State. Flanders, Catalonia, Messina and the siege of Oran must all be paid at once. The letter of Francisco de Borja of 3 July 1675 (`../borja1675`, another key) tells of the same days.
+- **April 1676.** The house of Cortizos offers an asiento of 500,000 or 600,000 escudos if 150,000 of an old loan are paid.
+
+The duke is not named in them; the volumes, the dates and the matter point to him. "S.E." (six times in 1676) is written *s* + V.E.; if these six are taken as holes the count is 347 of 423.
+
+Most holes are line ends under the fold. Signs the key does not have, no value given: a *c* with a tail (four times in July; the sense asks for *e* three times), `X`, `tt`, `666`, `P`, `X3`, `98`, `2t`, `ao`, `dan`. The sign `(` is *e* in the key; twice in July the sense asks for *n*.
+
+The contributor's test on a letter model of Spanish: -3.74, -3.83 and -3.84 bits a letter; the best of 200 shuffled tables -4.03 and -4.07 (not run again). The images were not opened in the review; the signs were copied once by an AI model; no person has checked them.
 
 ## The cipher
 
@@ -479,6 +503,12 @@ listed without knowing the text, the key does not rest on that place, and one sh
   the places in dispute. No person has checked the readings.
 
 ## Remaining gaps
+
+The three letters of Mendieta, 197 holes:
+- about 140 words at line ends under the fold - blocker: needs-physical-access
+- words with a sign without a value, or that the key does not spell - blocker: open-codes
+
+The Constable's thirteen letters:
 
 352 holes in the 5,584 counted words (key v9d), sorted by `scripts/hole_causes.py`. Outside blockers only:
 - 174 words with a sign that is lost, cut in the gutter, or left open by the ink between shapes with different values - blocker: needs-physical-access; a sharper, gutter-safe image or the volume. 105 of them are in the

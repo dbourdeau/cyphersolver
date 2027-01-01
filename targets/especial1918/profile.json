@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "target": "especial1918",
- "title": "\"Clave Especial\" of Gen. Pablo González's command, four telegrams, February 1917 to September 1918 (AHSEDENA, exp. XI/481.5/100, 164 and 184): a two-figure table with code words, read",
+ "title": "\"Clave Especial\" of Gen. Pablo González's command, seven telegrams, December 1916 to September 1918 (AHSEDENA, exp. XI/481.5/100, 162, 164, 183 and 184): a two-figure table with code words, read",
  "documents": [
   {
    "id": "t1",
@@ -142,6 +142,108 @@
     "image_quality": "good",
     "notes": "Handwritten in purple pencil on two plain sheets, no. 488, marked \"Urgente\"; signed \"J Ramirez\". The key is named: \"(clave especial)\". No letters over or under the numbers. The sheet is dated \"7 Sept. 8\", the 7 faint and the 8 the end of the year; the year 1918 is also a pencil note in another hand."
    }
+  },
+  {
+   "id": "t5",
+   "read": "read",
+   "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.5/183, PDF p. 49",
+   "date": "23 January 1917, no. 193",
+   "year": 1917,
+   "country": "Mexico",
+   "route": "Cuernavaca -> Tres Marías",
+   "places": {
+    "from": "Cuernavaca",
+    "to": "Tres Marías"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "partial": false
+   },
+   "length": {
+    "tokens": 280,
+    "distinct": 44,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcriptions/t5.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_5_183.pdf#page=49",
+    "notes": "Copied by tox5tox5 with an AI model. A clear draft of the time stands on PDF p. 52; it completes 14 words and gives the values of 08, 101, 190, 122, 123 and 48."
+   }
+  },
+  {
+   "id": "t6",
+   "read": "read",
+   "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.5/162, PDF pp. 251 to 252",
+   "date": "19 December 1916",
+   "year": 1916,
+   "country": "Mexico",
+   "route": "Ozumba -> Tacubaya",
+   "places": {
+    "from": "Ozumba",
+    "to": "Tacubaya"
+   },
+   "language": "Spanish",
+   "pages": 2,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false
+   },
+   "length": {
+    "tokens": 65,
+    "distinct": 30,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcriptions/t6.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_5_162.pdf#page=251",
+    "notes": "Copied by tox5tox5 with an AI model. 01, general in the key by sense, does not fit here and is left open. Only the cipher passages and the clear text round them are given; the rest of the sheet is in the transcription."
+   }
+  },
+  {
+   "id": "t7",
+   "read": "read",
+   "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.5/162, PDF p. 254",
+   "date": "19 December 1916",
+   "year": 1916,
+   "country": "Mexico",
+   "route": "Ozumba -> Tacubaya",
+   "places": {
+    "from": "Ozumba",
+    "to": "Tacubaya"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false
+   },
+   "length": {
+    "tokens": 31,
+    "distinct": 18,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcriptions/t7.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_5_162.pdf#page=254",
+    "notes": "Copied by tox5tox5 with an AI model."
+   }
   }
  ],
  "system": {
@@ -207,6 +309,12 @@
    ],
    "what": "Score of the four telegrams -2.293; best of 2000 shuffled keys -5.785. 71 of 75 letters of t1 agree with a copy of the same message in another key.",
    "result": "worked"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "reading",
+   "what": "3 telegrams added from issue #5914 (tox5tox5) with the known key: 78 of 82 cipher words. The key was applied again by program and the words counted again.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -217,10 +325,10 @@
   "contribution": [
    "none"
   ],
-  "fraction_read": 0.94,
+  "fraction_read": 0.945,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "94 of 100 cipher words in four telegrams with every letter from the key as written.",
+  "fraction_read_source": "172 of 182 cipher words in seven telegrams: every letter from the key as written, or the word given by a clear text of the time of the same message.",
   "verification": [
    "statistical test"
   ],
@@ -236,6 +344,27 @@
     "role": "new cipher with solution",
     "note": "Issue #3298: found the telegrams; transcription, key and readings, made with Claude. Zenodo 10.5281/zenodo.25595075, CC BY 4.0.",
     "date": "2026-12-23"
+   },
+   {
+    "who": "tox5tox5",
+    "role": "new cipher with solution",
+    "date": "2027-01-01",
+    "note": "Three telegrams (t5 to t7) and the clear draft of t5: transcription, readings and translations. With Claude (Anthropic); CC BY 4.0.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5914"
+   },
+   {
+    "who": "lasry",
+    "role": "prior solution",
+    "date": "2027-01-01",
+    "note": "Read t5 first (ww1ciphers m/15821, 265 of 280 groups).",
+    "source": "https://www.ww1ciphers.com/m/15821"
+   },
+   {
+    "who": "montalvo",
+    "role": "prior solution",
+    "date": "2027-01-01",
+    "note": "Read t7 first, in part.",
+    "source": "https://doi.org/10.5281/zenodo.25734115"
    }
   ],
   "gaps": [
@@ -253,6 +382,16 @@
     "item": "ferrocarrilero, movilización (t2); pronto (t3)",
     "blocker": "no-key-material",
     "detail": "one letter wrong or missing, or a syllable seen in one place only"
+   },
+   {
+    "item": "ayudarnos, mutuamente and one not read (t6)",
+    "blocker": "no-key-material",
+    "detail": "The numbers as copied do not give the word; most are slips of the sender or doubtful figures."
+   },
+   {
+    "item": "escasas (t7)",
+    "blocker": "no-key-material",
+    "detail": "The numbers as copied do not give the word; most are slips of the sender or doubtful figures."
    }
   ],
   "texts": [
@@ -262,7 +401,13 @@
     "transcription": "transcriptions/t1.txt",
     "decryption": "texts/t1_decryption.txt",
     "reading": "texts/t1_reading.md",
-    "reading_review": {"grade": "A", "by": "PR review of #4305 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Connected Spanish, 14 of 16 cipher words, on the short-text floor. A copy of the same message in another key supports it (71 of 75 letters). The key was applied again with the same output. Not compared with the scan by this reader."},
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4305 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-26",
+     "note": "Connected Spanish, 14 of 16 cipher words, on the short-text floor. A copy of the same message in another key supports it (71 of 75 letters). The key was applied again with the same output. Not compared with the scan by this reader."
+    },
     "translation": "texts/t1_translation.md",
     "language": "es",
     "state": "read",
@@ -279,7 +424,13 @@
     "transcription": "transcriptions/t2.txt",
     "decryption": "texts/t2_decryption.txt",
     "reading": "texts/t2_reading.md",
-    "reading_review": {"grade": "A", "by": "PR review of #4305 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Connected Spanish, 17 of 19 cipher words, on the short-text floor. The key was applied again with the same output. Not compared with the scan by this reader."},
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4305 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-26",
+     "note": "Connected Spanish, 17 of 19 cipher words, on the short-text floor. The key was applied again with the same output. Not compared with the scan by this reader."
+    },
     "translation": "texts/t2_translation.md",
     "language": "es",
     "state": "read",
@@ -296,7 +447,13 @@
     "transcription": "transcriptions/t3.txt",
     "decryption": "texts/t3_decryption.txt",
     "reading": "texts/t3_reading.md",
-    "reading_review": {"grade": "A", "by": "PR review of #4305 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Connected Spanish, 44 of 45 cipher words. The key was applied again with the same output. Not compared with the scan by this reader."},
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4305 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-26",
+     "note": "Connected Spanish, 44 of 45 cipher words. The key was applied again with the same output. Not compared with the scan by this reader."
+    },
     "translation": "texts/t3_translation.md",
     "language": "es",
     "state": "read",
@@ -313,7 +470,13 @@
     "transcription": "transcriptions/t4.txt",
     "decryption": "texts/t4_decryption.txt",
     "reading": "texts/t4_reading.md",
-    "reading_review": {"grade": "A", "by": "PR review of #4305 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Connected Spanish, 19 of 20 cipher words. The key was applied again with the same output. Not compared with the scan by this reader."},
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4305 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-26",
+     "note": "Connected Spanish, 19 of 20 cipher words. The key was applied again with the same output. Not compared with the scan by this reader."
+    },
     "translation": "texts/t4_translation.md",
     "language": "es",
     "state": "read",
@@ -323,6 +486,75 @@
     "floor_used": false,
     "cipher_markup": "⟦⟧",
     "summary": "By order of the General in Chief and of the President, the commander of the 4th Division and all his chiefs must stay with their forces until the 20th of the month."
+   },
+   {
+    "doc": "t5",
+    "label": "Telegram, 23 January 1917, no. 193, XI/481.5/183, PDF p. 49",
+    "transcription": "transcriptions/t5.txt",
+    "decryption": "texts/t5_decryption.txt",
+    "reading": "texts/t5_reading.md",
+    "translation": "texts/t5_translation.md",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5914 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2027-01-01",
+     "note": "63 of 63 cipher words, 14 of them completed from a clear text of the time. Connected Spanish that joins the clear words. The key was applied again by program to the contributor’s numbers. Not compared with the scan by this reader. No person has checked it."
+    },
+    "language": "es",
+    "state": "read",
+    "read_share": 1.0,
+    "cipher_words": 63,
+    "holes": 0,
+    "floor_used": false,
+    "cipher_markup": "⟦⟧",
+    "summary": "Send a hundred cavalry and a hundred infantry against the enemy in the ravine of San Pedro; the countersign is RANCHO."
+   },
+   {
+    "doc": "t6",
+    "label": "Telegram, 19 December 1916, XI/481.5/162, PDF pp. 251 to 252",
+    "transcription": "transcriptions/t6.txt",
+    "decryption": "texts/t6_decryption.txt",
+    "reading": "texts/t6_reading.md",
+    "translation": "texts/t6_translation.md",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #5914 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2027-01-01",
+     "note": "9 of 12 cipher words. The sense is complete; the holes are slips or doubtful numbers. The key was applied again by program to the contributor’s numbers. Not compared with the scan by this reader. No person has checked it."
+    },
+    "language": "es",
+    "state": "read",
+    "read_share": 0.75,
+    "cipher_words": 12,
+    "holes": 3,
+    "floor_used": false,
+    "cipher_markup": "⟦⟧",
+    "summary": "He has relieved four posts and offers five hundred men to protect Cuautla; he has asked General Lechuga for a copy of his key."
+   },
+   {
+    "doc": "t7",
+    "label": "Telegram, 19 December 1916, XI/481.5/162, PDF p. 254",
+    "transcription": "transcriptions/t7.txt",
+    "decryption": "texts/t7_decryption.txt",
+    "reading": "texts/t7_reading.md",
+    "translation": "texts/t7_translation.md",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #5914 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2027-01-01",
+     "note": "6 of 7 cipher words. The sense is complete; the holes are slips or doubtful numbers. The key was applied again by program to the contributor’s numbers. Not compared with the scan by this reader. No person has checked it."
+    },
+    "language": "es",
+    "state": "read",
+    "read_share": 0.857,
+    "cipher_words": 7,
+    "holes": 1,
+    "floor_used": false,
+    "cipher_markup": "⟦⟧",
+    "summary": "After the last fights his forces are short of ammunition, and he fears a new attack."
    }
   ],
   "key_file": "key.tsv",

@@ -1,0 +1,180 @@
+{
+ "schema_version": 1,
+ "target": "krym1920no876",
+ "title": "Soviet radiogram no. 876, 9 December 1920: daily report of the 7th Division to the 12th Army, from two copies, key word КРЫМ (CAW-WBH, I.301.8.664)",
+ "documents": [
+  {
+   "id": "1920-12-09",
+   "read": "read in part",
+   "shelfmark": "Warsaw, CAW-WBH, NDWP Division II, I.301.8.664, part 4, PDF pp. 116-117, and part 2, PDF pp. 22-24",
+   "year": 1920,
+   "date": "9 December 1920, 17.00",
+   "country": "Soviet Russia",
+   "route": "radio station RAK; 7th Division to the chief of operations of the 12th Army",
+   "language": "Russian",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment with the text."
+   },
+   "length": {
+    "tokens": 213,
+    "distinct": 39,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription_1920-12-09.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://wbh-wyszukiwarka.wp.mil.pl/c/pages/atts/2020/6/I_301_8_664_4.pdf#page=116 and https://wbh-wyszukiwarka.wp.mil.pl/c/pages/atts/2020/6/I_301_8_664_2.pdf#page=22",
+    "image_quality": "fair",
+    "notes": "Both copies were copied from the scans by the contributor (issue #5827). Below, the additive is taken off and each token is a pair; where the two copies differ, the pairs come from the copy that gives the letter. The review did not see the scans: the archive's site did not answer."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic",
+   "superencipherment"
+  ],
+  "summary": "Russian letters as pairs 01-29 from a table on the key word КРЫМ; three pairs make a group, and two additives of six figures, 245013 and 310542, are added in turn.",
+  "symbol_kind": "digits",
+  "distinct_symbols": 29,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "keyword-derived",
+  "word_division": "partial"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "The contributor knows of no reading in print (see NOTES.md).",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "key from archive"
+  ],
+  "attack": "sibling key",
+  "human_role": "No person is known to have checked the reading (contributor).",
+  "tools": [
+   "decode.py (this folder)",
+   "docs/_replay.py"
+  ],
+  "models": [
+   "Claude (contributor, as stated in issue #5827)",
+   "AI agent (review for the maintainers)"
+  ],
+  "first_date": "2026-12-31",
+  "last_date": "2027-01-01"
+ },
+ "solution": [
+  {
+   "date": "2026-12-31",
+   "kind": "transcription",
+   "what": "Both copies copied from the scans by the contributor. Six corrections that he had made on copy A alone stand exactly so in copy B (contributor). Not compared by the review.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "sibling key",
+   "what": "Key word КРЫМ from the clear words of the message, the table rule of the Polish cipher bureau, and its two additives, one of which stands in pencil on the sheet.",
+   "result": "worked",
+   "technique": [
+    "key matching"
+   ]
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "verification",
+   "what": "The review applied the key by script to every sign; decode.py --check and docs/_replay.py: 24 of 41 cipher words as the key gives them, every other word marked.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "first_break": false,
+  "key": "recovered",
+  "method": "read after matching with key from external sources",
+  "method_basis": "The key word stands in clear. The table rule and the additives are those of the Polish cipher bureau, from other messages.",
+  "key_evidence": "Table and additives were known from other messages; nothing was fitted to this one.",
+  "key_file": [
+   "key.tsv"
+  ],
+  "contribution": [
+   "transcription"
+  ],
+  "fraction_read": 0.5854,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "24 of 41 cipher words (decode.py --check).",
+  "verification": [
+   "key confirms"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "polish-cipher-bureau-1920",
+    "role": "key or decipherment used",
+    "date": "1920",
+    "note": "Table rule (CAW-WBH, I.301.8.631, part 1, PDF p. 80) and the two additives."
+   },
+   {
+    "who": "tarruckwheeler",
+    "role": "new cipher with solution",
+    "date": "2026-12-31",
+    "note": "Tarruck Wheeler, with Claude: the two copies joined, reading and translation (issue #5827).",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5827"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "seven words with one wrong figure in both copies",
+    "blocker": "illegible",
+    "detail": "errors of the operators; only a third copy could help"
+   },
+   {
+    "item": "ten words that are spoiled further or not read, three of them before the signature",
+    "blocker": "illegible",
+    "detail": "both copies are spoiled there; most likely the post of Rozhdestvensky"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "1920-12-09",
+    "label": "Radiogram no. 876, 7th Division to the 12th Army, 9 December 1920",
+    "transcription": "transcription_1920-12-09.txt",
+    "decryption": "decryption_1920-12-09.txt",
+    "reading": "reading_1920-12-09.md",
+    "translation": "translation_1920-12-09.md",
+    "language": "ru",
+    "state": "read in part",
+    "read_share": 0.5854,
+    "cipher_words": 41,
+    "holes": 17,
+    "summary": "Daily report of the 7th Soviet Division: the cavalry regiment, the 20th and 21st Brigades and the 62nd Regiment; the 19th Brigade has carried out an order of the division.",
+    "note": "24 of 41 cipher words as the key gives them.",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #5827 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2027-01-01",
+     "note": "The unit numbers and orders are clear and connected; 17 of 41 words are not sure and are marked."
+    }
+   }
+  ]
+ }
+}

@@ -1,0 +1,203 @@
+{
+ "schema_version": 1,
+ "target": "guerra1555",
+ "title": "The Council of War's account of the money that came from New Spain in 1555, 210,000 ducats (AGS, GYM,LEG,19, f. 118)",
+ "documents": [
+  {
+   "id": "ags_gym_19_118",
+   "read": "read",
+   "shelfmark": "Simancas, Archivo General, Guerra y Marina, GYM,LEG,19, f. 118 (PARES 4735509, images 366-369)",
+   "date": "summer 1555",
+   "year": 1555,
+   "country": "Spain",
+   "language": "Spanish",
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "margin",
+     "separate folio"
+    ],
+    "partial": true,
+    "source": "The clerk's short notes and figures in the margin, and two lines on the back (image 369). Not a decipherment: they give the subject of some items, the sums and the total."
+   },
+   "length": {
+    "tokens": 1384,
+    "distinct": 101,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/4735509",
+    "image_quality": "good",
+    "notes": "Blind second copy by six AI agents from the images and a list of shapes, without the key: 1339 of 1384 signs identical (96.7 %), 1379 the same sign with marks left aside (99.6 %); differences in controls/COPIES.txt. No person has compared it with the image."
+   },
+   "route": "unknown"
+  }
+ ],
+ "system": {
+  "types": [
+   "syllabic",
+   "nomenclator"
+  ],
+  "summary": "Graphic signs: a consonant sign takes its vowel from a point above (a), below (e) or at the right (i), or from a joined hook (o) or v (u); without a mark the same sign is a vowel or a final consonant; three signs are words; two points above cancel a sign.",
+  "symbol_kind": "letters and symbols",
+  "distinct_symbols": 101,
+  "diacritics": {
+   "used": true,
+   "note": "point above a, below e, at the right i; joined hook o, joined v u"
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "kinds": [
+    "common words",
+    "titles"
+   ]
+  },
+  "nulls": {
+   "present": true
+  },
+  "key_order": "random",
+  "word_division": "partial",
+  "sibling_key": "sosa1554: the five letters of 1554-1555 in AGI, INDIFERENTE,737,N.171 use the same cipher. Found after the key was finished; used only for the cancelled sign and for the word sign of the king.",
+  "notes": "101 written forms, marks included; 39 shapes without their marks; one sign is cancelled by two points above."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "found": "not found",
+   "used": false,
+   "where": "None known: no decipherment is recorded in PARES or the catalogue, and three web searches on 2027-01-01 found none. The key of the same cipher was in this repository (sosa1554, letters 2-5, 2026-12-30); we found that after the reading. Not checked: Carande, Carlos V y sus banqueros."
+  },
+  "attack": "crib",
+  "inputs": [
+   "images",
+   "cleartext context"
+  ],
+  "human_role": "Álvaro Lozano Murciego chose the document and set the task. AI agents fetched the images, copied, found the key, read and wrote. No person has checked the transcription or the reading.",
+  "models": [
+   "Claude Opus 5.6 (Anthropic)"
+  ],
+  "first_date": "2027-01-01",
+  "last_date": "2027-01-01"
+ },
+ "solution": [
+  {
+   "date": "2027-01-01",
+   "kind": "crib",
+   "technique": [
+    "crib testing",
+    "contextual inference"
+   ],
+   "what": "The clear notes and figures in the margin were set against the cipher items (vizcocho, galeras de Italia, pan, Orán y Bugía, the sums); the values they gave opened the other words.",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "transcription",
+   "what": "The 61 cipher lines of images 366-368 were copied sign by sign from enlarged images by the model that had the key.",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "control",
+   "what": "20 sums spelled out in cipher equal the 20 figures in the margin and add up to the three running totals (104, 188, 210 thousand).",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "control",
+   "what": "The key, unchanged, read the 25 signs on the back of the paper (image 369), opened after the reading was finished: suma de lo que se ha de gastar por el Consejo de Guerra. The clear note below it gives the same subject and total.",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "control",
+   "what": "Blind second copy by six AI agents from the images and a list of shapes, without the key: 1339 of 1384 signs identical (96.7 %), 1379 the same sign with marks left aside (99.6 %); differences in controls/COPIES.txt.",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "control",
+   "technique": [
+    "language-model scoring",
+    "statistical test"
+   ],
+   "what": "Shuffled keys: key -4.495; best of 1000 shuffled -5.444, mean -5.898.",
+   "result": "worked"
+  },
+  {"date": "2027-01-01", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 1384 tokens, 101 types, es-modern order 4: reading -2.185 per letter; random keys -4.064 (z 7.3); key annealed onto shuffled ciphertext best -2.638 (mean -2.659, z 27.9); annealer on the real text -2.269. Verdict: pass.", "result": "worked"},
+  {
+   "date": "2027-01-01",
+   "kind": "sibling key",
+   "technique": [
+    "key matching"
+   ],
+   "what": "The finished key was compared with the one of sosa1554, letters 2-5: the same cipher. In the 353 words that stand in both, 579 of 599 signs (96.7 %) meet their usual partner (controls/SIBLING.txt). It settled the cancelled sign at 3.11 and the word sign V. M.; no other value changed.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {"validation": {"date": "2027-01-01", "model": "es-modern", "file": "validation.tsv", "tokens": 1384, "types": 101, "tokens_per_type": 13.7, "score": -2.185, "nulls": {"random keys": {"n": 200, "mean": -4.064, "sd": 0.257, "max": -3.435, "z": 7.3, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -2.659, "sd": 0.017, "max": -2.638, "z": 27.9, "p": 0.1429}}, "power": -2.269, "verdict": "pass", "notes": "claimed per-occurrence score -2.185; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -2.269"}, 
+  "class": "read",
+  "key": "recovered",
+  "method": "key recovered based on adjacent plaintext",
+  "method_basis": "The key was built from the clear notes and figures that the clerk wrote in the margin beside the cipher items.",
+  "key_file": [
+   "key.tsv"
+  ],
+  "contribution": [
+   "transcription",
+   "key recovered",
+   "sender or date identified",
+   "catalogue correction"
+  ],
+  "fraction_read": 0.998,
+  "fraction_read_unit": "words",
+  "fraction_read_method": "measured",
+  "fraction_read_source": "609 of 610 cipher words sure (COUNT.txt and words.tsv, written by decode.py).",
+  "verification": ["statistical test", "key confirms", "historical consistency"],
+  "key_evidence": "The key made by others for five other letters (sosa1554) gives the same values: 96.7 % of 599 signs in the words common to both. The clear endorsement on the back (image 369), read after the key was finished, gives the subject of the cipher heading and the total of 210,000 ducats; the 20 spelled-out sums equal the margin figures.",
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "dudout",
+    "role": "new cipher",
+    "date": "2026-12-03",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/1519",
+    "note": "Found the document in the TAMIS sweep of PARES."
+   },
+   {
+    "who": "elloza",
+    "role": "solution",
+    "date": "2027-01-01",
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/5943",
+    "note": "Transcription, key, reading and translation, with Claude (AI)."
+   }
+  ],
+  "gaps": [],
+  "texts": [
+   {
+    "doc": "ags_gym_19_118",
+    "label": "Council of War, summer 1555 (GYM,LEG,19, f. 118)",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "state": "read",
+    "language": "es",
+    "cipher_words": 610,
+    "holes": 1,
+    "read_share": 0.998,
+    "floor_used": false,
+    "cipher_markup": "**",
+    "summary": "What the Council of War assigned the money to that came from New Spain in June 1555, part of it taken from merchants and passengers: 20 sums, 210,000 ducats, for garrisons, galleys, fortresses and troops for Italy, eleven of them said to be too little.",
+    "note": "609 of 610 cipher words are sure (COUNT.txt).",
+    "reading_review": {"grade": "A", "by": "PR review of #5943 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2027-01-01", "note": "Read whole: a list of 20 sums with their purposes, connected throughout; the sums equal the margin figures. 609 of 610 words."}
+   }
+  ]
+ }
+}

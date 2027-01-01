@@ -37,6 +37,73 @@
     "image_quality": "good",
     "notes": "Typed telegram No. 726, 192 two-digit tokens across 18 runs."
    }
+  },
+  {
+   "id": "76-2-p191",
+   "read": "read",
+   "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.5/76, part 2, PDF p. 191",
+   "date": "21 February 1917",
+   "year": 1917,
+   "country": "Mexico",
+   "places": {
+    "from": "Casas Grandes",
+    "to": "unknown"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false
+   },
+   "length": {
+    "tokens": 98,
+    "distinct": 32,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription_76-2-p191.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_5_76_2.pdf#page=191",
+    "notes": "Copied by tox5tox5 with an AI model."
+   }
+  },
+  {
+   "id": "77-1-p073",
+   "read": "read",
+   "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.5/77, part 1, PDF p. 73",
+   "date": "22 May 1918, no. 776",
+   "year": 1918,
+   "country": "Mexico",
+   "route": "Chihuahua -> Ciudad Juárez",
+   "places": {
+    "from": "Chihuahua",
+    "to": "Ciudad Juárez"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false
+   },
+   "length": {
+    "tokens": 107,
+    "distinct": 32,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription_77-1-p073.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_5_77_1.pdf#page=73",
+    "notes": "Copied by tox5tox5 with an AI model."
+   }
   }
  ],
  "system": {
@@ -104,7 +171,18 @@
    "what": "2,000 shuffled-key trials in control.py; real key strongly separates from null (p <= 0.0005).",
    "result": "worked"
   },
-  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
+  {
+   "date": "2027-01-01",
+   "kind": "verification",
+   "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "reading",
+   "what": "2 telegrams added from issue #5911 (tox5tox5) with the known key: 34 of 36 cipher words. The key was applied again by program and the words counted again.",
+   "result": "worked"
+  }
  ],
  "outcome": {
   "class": "read",
@@ -115,7 +193,7 @@
    "transcription",
    "key recovered"
   ],
-  "fraction_read": 0.8,
+  "fraction_read": 0.879,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
   "verification": [
@@ -147,6 +225,20 @@
     "date": "2026-12-27",
     "source": "research/sweep_2026-12-27_ahsedena_4815/candidates.json",
     "note": "Recovered the key from the ciphertext and noted a draft reading."
+   },
+   {
+    "who": "tox5tox5",
+    "role": "new cipher with solution",
+    "date": "2027-01-01",
+    "note": "Two telegrams of 21 February 1917 and 22 May 1918: transcription, readings and translations. With Claude (Anthropic); CC BY 4.0.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5911"
+   },
+   {
+    "who": "montalvo",
+    "role": "prior solution",
+    "date": "2027-01-01",
+    "note": "Read the telegram of 22 May 1918 first.",
+    "source": "https://doi.org/10.5281/zenodo.25734115"
    }
   ],
   "texts": [
@@ -171,17 +263,68 @@
      "date": "2026-12-28",
      "note": "All 192 numbers on PDF p. 19 were compared: no difference. 24 of 30 words follow from the key."
     }
+   },
+   {
+    "doc": "76-2-p191",
+    "label": "Telegram, 21 February 1917, XI/481.5/76, part 2, PDF p. 191",
+    "transcription": "transcription_76-2-p191.txt",
+    "decryption": "decryption_76-2-p191.txt",
+    "reading": "reading_76-2-p191.md",
+    "translation": "translation_76-2-p191.md",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5911 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2027-01-01",
+     "note": "18 of 18 cipher words. Connected Spanish that joins the clear words. The key was applied again by program to the contributor’s numbers. Not compared with the scan by this reader. No person has checked it."
+    },
+    "language": "es",
+    "state": "read",
+    "read_share": 1.0,
+    "cipher_words": 18,
+    "holes": 0,
+    "floor_used": false,
+    "cipher_markup": "⟦⟧",
+    "summary": "Two columns set out to keep the bandit J. I. Salazar from turning back; the telephone line to Madera is being repaired."
+   },
+   {
+    "doc": "77-1-p073",
+    "label": "Telegram, 22 May 1918, no. 776, XI/481.5/77, part 1, PDF p. 73",
+    "transcription": "transcription_77-1-p073.txt",
+    "decryption": "decryption_77-1-p073.txt",
+    "reading": "reading_77-1-p073.md",
+    "translation": "translation_77-1-p073.md",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5911 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2027-01-01",
+     "note": "16 of 18 cipher words. Connected Spanish that joins the clear words. The key was applied again by program to the contributor’s numbers. Not compared with the scan by this reader. No person has checked it."
+    },
+    "language": "es",
+    "state": "read",
+    "read_share": 0.889,
+    "cipher_words": 18,
+    "holes": 2,
+    "floor_used": false,
+    "cipher_markup": "⟦⟧",
+    "summary": "Villa might have been surrounded at Chorreras, had the command known of the movement in time."
    }
   ],
   "key_file": "key.tsv",
   "notes": "No image in the repository; linked to Memórica México scan.",
-  "fraction_read_source": "24 of 30 cipher words follow from key.tsv and the transcription; a word with a corrected or supplied letter counts as a hole.",
+  "fraction_read_source": "58 of 66 cipher words in three telegrams: every letter from key.tsv and the transcription (24 of 30, 18 of 18 and 16 of 18).",
   "first_break": false,
   "gaps": [
    {
     "item": "San Sosten[es], d[i]cho, prov[i]siones, forra[j]es, e[m]barcar, fon[d]os",
     "blocker": "no-key-material",
     "detail": "one letter or syllable each; the figures on the sheet are clear and do not give the word"
+   },
+   {
+    "item": "agradeceré, movimiento (22 May 1918, no. 776)",
+    "blocker": "no-key-material",
+    "detail": "The signs as copied do not give the word; most are slips of the sender or doubtful figures."
    }
   ]
  }

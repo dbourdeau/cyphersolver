@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "target": "elliberal1909",
- "title": "Thirty-six notices in the cipher of \"H. de A.\" in El Liberal, Madrid, 14 September 1909 to 16 September 1910",
+ "title": "Forty notices in the cipher of \"H. de A.\" in El Liberal, Madrid, 14 September 1909 to 27 October 1910",
  "documents": [
   {
    "id": "1909-09-14",
@@ -1046,6 +1046,122 @@
     "image_quality": "poor",
     "notes": "By the contributor; compared in the review with his clipping of the page, enlarged."
    }
+  },
+  {
+   "id": "1910-10-03",
+   "read": "read",
+   "shelfmark": "El Liberal (Madrid), 3 October 1910, p. 4 (Biblioteca Nacional de España, Hemeroteca Digital)",
+   "date": "3 October 1910",
+   "year": 1910,
+   "country": "Spain",
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 61,
+    "distinct": 17,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://github.com/coforfe/anuncios-en-clave",
+    "image_quality": "poor",
+    "notes": "By the contributor; compared in the review of 1 January 2027 with his clipping of the page, enlarged."
+   }
+  },
+  {
+   "id": "1910-10-04",
+   "read": "not read",
+   "shelfmark": "El Liberal (Madrid), 4 October 1910, p. 4 (Biblioteca Nacional de España, Hemeroteca Digital)",
+   "date": "4 October 1910",
+   "year": 1910,
+   "country": "Spain",
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 26,
+    "distinct": 11,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://github.com/coforfe/anuncios-en-clave",
+    "image_quality": "poor",
+    "notes": "By the contributor; compared in the review of 1 January 2027 with his clipping of the page, enlarged."
+   }
+  },
+  {
+   "id": "1910-10-19",
+   "read": "read",
+   "shelfmark": "El Liberal (Madrid), 19 October 1910, p. 4 (Biblioteca Nacional de España, Hemeroteca Digital)",
+   "date": "19 October 1910",
+   "year": 1910,
+   "country": "Spain",
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 28,
+    "distinct": 10,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://github.com/coforfe/anuncios-en-clave",
+    "image_quality": "poor",
+    "notes": "By the contributor; compared in the review of 1 January 2027 with his clipping of the page, enlarged."
+   }
+  },
+  {
+   "id": "1910-10-27",
+   "read": "read",
+   "shelfmark": "El Liberal (Madrid), 27 October 1910, p. 4 (Biblioteca Nacional de España, Hemeroteca Digital)",
+   "date": "27 October 1910",
+   "year": 1910,
+   "country": "Spain",
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 18,
+    "distinct": 12,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://github.com/coforfe/anuncios-en-clave",
+    "image_quality": "poor",
+    "notes": "By the contributor; compared in the review of 1 January 2027 with his clipping of the page, enlarged."
+   }
   }
  ],
  "system": {
@@ -1088,7 +1204,7 @@
    "Claude"
   ],
   "first_date": "2026-12-30",
-  "last_date": "2026-12-31"
+  "last_date": "2027-01-01"
  },
  "solution": [
   {
@@ -1163,7 +1279,18 @@
     "contextual inference"
    ]
   },
-  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 8 texts now read; class stays read in part. No word was read or counted again.", "result": "partial"}
+  {
+   "date": "2027-01-01",
+   "kind": "verification",
+   "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 8 texts now read; class stays read in part. No word was read or counted again.",
+   "result": "partial"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "verification",
+   "what": "The contributor looked at every doubtful sign again on the page images (issue #5438, 31 December). Five words are now sure: rabioso, misa, toda, reina, modos. Four notices of October 1910 added. Strict count: 391 of 460 cipher words in 35 notices.",
+   "result": "worked"
+  }
  ],
  "outcome": {
   "class": "read in part",
@@ -1177,10 +1304,10 @@
    "transcription",
    "key recovered"
   ],
-  "fraction_read": 0.843,
+  "fraction_read": 0.85,
   "fraction_read_unit": "words",
   "fraction_read_method": "measured",
-  "fraction_read_source": "365 of 433 cipher words in 32 notices (words.tsv, written by decode.py count); four notices under 60% are decoded, not read, and left out. All 36 notices: 387 of 479 (80.8%).",
+  "fraction_read_source": "391 of 460 cipher words in 35 notices (words.tsv, written by decode.py count); five notices are decoded, not read, and left out. All 40 notices: 416 of 512 (81.3%).",
   "verification": [
    "key confirms"
   ],
@@ -1205,16 +1332,23 @@
     "date": "2026-12-31",
     "source": "https://github.com/dbourdeau/cyphersolver/issues/5661",
     "note": "The notice of 16 September 1910, with Claude."
+   },
+   {
+    "who": "coforfe",
+    "role": "new cipher with solution",
+    "date": "2027-01-01",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5438",
+    "note": "Second look at the doubtful signs, and four notices of October 1910 (nos. 95 to 98), with Claude."
    }
   ],
   "gaps": [
    {
-    "item": "41 words with a sign that cannot be told in the clipping, most often 5 against 6 or 3 against 8",
+    "item": "35 words with a sign that cannot be told, most often 5 against 6 or 3 against 8, or whose sense is not clear",
     "blocker": "illegible",
-    "detail": "heavy or broken type; another copy of the newspaper is needed"
+    "detail": "heavy or broken type, looked at twice by the contributor on the page images; another copy of the newspaper is needed"
    },
    {
-    "item": "36 misprints that were corrected, such as shnora for señora",
+    "item": "46 misprints that were corrected, such as shnora for señora",
     "blocker": "illegible",
     "detail": "the word is clear from the sentence, but the printed sign is another"
    },
@@ -1237,7 +1371,7 @@
     "cipher_words": 10,
     "holes": 2,
     "read_share": 0.8,
-    "floor_used": true,
+    "floor_used": false,
     "reading_review": {
      "grade": "A",
      "by": "PR review of #5438 (AI agent, for the maintainers); not a person",
@@ -1304,8 +1438,8 @@
     "state": "read",
     "language": "es",
     "cipher_words": 16,
-    "holes": 4,
-    "read_share": 0.75,
+    "holes": 3,
+    "read_share": 0.8125,
     "floor_used": false,
     "reading_review": {
      "grade": "B",
@@ -1329,7 +1463,7 @@
     "cipher_words": 23,
     "holes": 2,
     "read_share": 0.913,
-    "floor_used": true,
+    "floor_used": false,
     "reading_review": {
      "grade": "A",
      "by": "PR review of #5438 (AI agent, for the maintainers); not a person",
@@ -1467,7 +1601,7 @@
     "cipher_words": 8,
     "holes": 1,
     "read_share": 0.875,
-    "floor_used": true,
+    "floor_used": false,
     "reading_review": {
      "grade": "A",
      "by": "PR review of #5438 (AI agent, for the maintainers); not a person",
@@ -1513,7 +1647,7 @@
     "cipher_words": 13,
     "holes": 2,
     "read_share": 0.8462,
-    "floor_used": true,
+    "floor_used": false,
     "reading_review": {
      "grade": "A",
      "by": "PR review of #5438 (AI agent, for the maintainers); not a person",
@@ -1559,7 +1693,7 @@
     "cipher_words": 10,
     "holes": 1,
     "read_share": 0.9,
-    "floor_used": true,
+    "floor_used": false,
     "reading_review": {
      "grade": "A",
      "by": "PR review of #5438 (AI agent, for the maintainers); not a person",
@@ -1642,9 +1776,9 @@
     "state": "read",
     "language": "es",
     "cipher_words": 21,
-    "holes": 2,
-    "read_share": 0.9048,
-    "floor_used": true,
+    "holes": 0,
+    "read_share": 1.0,
+    "floor_used": false,
     "reading_review": {
      "grade": "A",
      "by": "PR review of #5438 (AI agent, for the maintainers); not a person",
@@ -1665,9 +1799,9 @@
     "state": "read",
     "language": "es",
     "cipher_words": 9,
-    "holes": 1,
-    "read_share": 0.8889,
-    "floor_used": true,
+    "holes": 0,
+    "read_share": 1.0,
+    "floor_used": false,
     "reading_review": {
      "grade": "A",
      "by": "PR review of #5438 (AI agent, for the maintainers); not a person",
@@ -1805,9 +1939,9 @@
     "state": "read",
     "language": "es",
     "cipher_words": 16,
-    "holes": 2,
-    "read_share": 0.875,
-    "floor_used": true,
+    "holes": 1,
+    "read_share": 0.9375,
+    "floor_used": false,
     "reading_review": {
      "grade": "A",
      "by": "PR review of #5438 (AI agent, for the maintainers); not a person",
@@ -1899,7 +2033,7 @@
     "cipher_words": 19,
     "holes": 1,
     "read_share": 0.9474,
-    "floor_used": true,
+    "floor_used": false,
     "reading_review": {
      "grade": "A",
      "by": "PR review of #5438 (AI agent, for the maintainers); not a person",
@@ -2024,6 +2158,91 @@
     },
     "summary": "Roca keeps on visiting; a thousand kisses.",
     "reading_section": "1910-09-16"
+   },
+   {
+    "doc": "1910-10-03",
+    "label": "3 October 1910",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "state": "read",
+    "language": "es",
+    "cipher_words": 16,
+    "holes": 4,
+    "read_share": 0.75,
+    "floor_used": false,
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #5438 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2027-01-01",
+     "note": "The sense is clear, but “ese” is not. Compared with the contributor’s clipping. No person has checked it."
+    },
+    "summary": "He has gone two nights without seeing her and asks if she forgets him.",
+    "reading_section": "1910-10-03"
+   },
+   {
+    "doc": "1910-10-04",
+    "label": "4 October 1910",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "state": "decoded, not read",
+    "language": "es",
+    "cipher_words": 6,
+    "holes": 3,
+    "read_share": 0.5,
+    "floor_used": false,
+    "summary": "Half of the cipher words are sure: luck makes sport of him when he most longs to see her.",
+    "reading_section": "1910-10-04"
+   },
+   {
+    "doc": "1910-10-19",
+    "label": "19 October 1910",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "state": "read",
+    "language": "es",
+    "cipher_words": 8,
+    "holes": 1,
+    "read_share": 0.875,
+    "floor_used": false,
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5438 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2027-01-01",
+     "note": "Connected Spanish with the clear words. Compared with the contributor’s clipping. No person has checked it."
+    },
+    "summary": "They are laying mats in S this morning, so she should not go; in the afternoon it is free.",
+    "reading_section": "1910-10-19"
+   },
+   {
+    "doc": "1910-10-27",
+    "label": "27 October 1910",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "state": "read",
+    "language": "es",
+    "cipher_words": 3,
+    "holes": 1,
+    "read_share": 0.6667,
+    "floor_used": true,
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5438 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2027-01-01",
+     "note": "Connected Spanish with the clear words. Compared with the contributor’s clipping. No person has checked it."
+    },
+    "summary": "Her absence of yesterday matters more than on another day.",
+    "reading_section": "1910-10-27"
    }
   ],
   "first_break": true

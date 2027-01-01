@@ -107,3 +107,28 @@ readable as cipher).
 - [x] print: catalogue 5317 vetting (DECODE, Cryptiana, Lasry, HCPortal register) and the contributor's HCPortal AI-register check found no prior 1905 reading. Gessler's collection and the saved repository searches supplied no earlier decipherment for either later card.
 - [x] key-rebuild: retained the published values after testing them on the adjacent witnesses. The remaining gaps concern handwriting, the distance group and the sign-off.
 - [x] retry: the transcription compared with the scan, 11 Dec 2026 (issue #1878): all ten lines agree, the 6 of `6h292` visible
+
+## Independent verification (31 December 2026)
+
+(Maintainers' note, 1 Jan 2027: this section is the contributor's account. The blind copy itself was not submitted, so the comparison cannot be repeated from the folder. The reading and the transcription were made by an AI model. In the review both replay scripts ran; the scans were not opened.)
+
+Performed an independent blind verification (kubafracek, with Google Gemini in Antigravity) across all three postcards in the family before opening any repository transcription, key, reading, or notes files:
+
+- Scans downloaded and inspected blind:
+  - **1905 Great Barrington card (`5317`, HCPortal 1092):** unresized master JPEGs `hcp1092_pic.jpg` and `hcp1092_adr.jpg` (`3468 × 2298` RGB).
+  - **1907 Ormond Beach card (`ormond1907`, Duke/Gessler item N):** `ormond_front.jpg` (`784 × 500`) and `ormond_back.jpg` (`804 × 500`), rotated 90° CW.
+  - **1908 Paso Robles card (`paso1908`, Duke/Gessler item O):** `paso_front.jpg` (`789 × 500`) and `paso_back.jpg` (`795 × 500`), rotated 90° CW.
+- Frozen blind transcription saved prior to comparison (`blind_transcription.txt`), covering all 10 lines of `5317`, all 4 lines of `ormond1907`, and all 10 lines of `paso1908`.
+- **1905 Great Barrington card (`5317`) — 34/34 cipher words confirmed:**
+  - Every line of `transcription.txt` matches the scan. Four blind-pass character doubts were resolved directly on 2×–4× master crops:
+    - **L3 `F457d` (`Found`) vs L7 `746` (`not`):** Side-by-side 3× crop confirms an unmistakable thick crossbar on `F` of `F457d`, absent on `7` of `746`.
+    - **L5 `1f6297447.` (`afternoon`):** Confirmed cursive `f` with upper and lower loops (followed by a short punctuation mark).
+    - **L8 `6h292.` (`there`):** Confirmed closed bowl and rising diagonal stroke of `6` directly across the watermark, matching `6h2` on L5. (A clear period follows `2` on the scan, normalised out in `transcription.txt`.)
+    - **L9 `64` (`to`) and L10 `l4v2.` (`love`):** Both `4`s are written as the same open cursive cross-stroke (which initially looked like `x` blind); `6` of `64` sits faintly over the watermark `O` with a closed bowl and rising stroke.
+    - **L10 trailing flourish:** Shows an abraded/scraped paper area with a looped stroke and long trailing horizontal line ending in a dot; illegible as cipher, consistent with an initial or signature flourish.
+  - Postmarks confirmed: `GREAT BARRINGTON / AUG 12 / 4 PM / MASS.` (`1905`, 1¢ Franklin green stamp, Series 1902) and receiving `CANAAN, CONN. / AUG 12 / 730PM / 1905 / REC'D`, addressed to `Mr. Samuel J. Briggs, / Canaan / Conn. / Box 275.`
+- **Later cards (`ormond1907` and `paso1908`) — confirmed with existing caveats:**
+  - `ormond1907`: All 4 lines and 6 bracketed context-assisted words (`inclosed`, `improving`, `weather`, `pleasant`, `perhaps`, `better`) reflect genuine low-resolution/joined-stroke ambiguities on the `784 × 500` scan; postmark `ORMOND BEACH, / JAN / 25 / 1907 / A.M. / FLA.` and `C.[7/T].R. "1-24-'07"` confirmed.
+  - `paso1908`: All 10 lines confirmed, including literal `(286)` in L6, `17gl28` (`angles`) in L7, cramped `8456h`/`8466h` (`south`) interlinear in L7a, ink-blotted consonant in L9 `san [Francisco]`, and unresolved `▽kip`/`▽ki?` sign-off; postmark `PASO ROBLES / JUN / 1 / 11 AM / 1908 / CAL.` confirmed.
+- Replay checks: `python -B targets/briggs1905/replay.py` (`words 34 with a digit 34 digits 83 clear letters 48`, exit 0) and `python -B targets/briggs1905/later_cards/replay.py` (exit 0) both reproduce the repository outputs verbatim.
+- Outcome: **Verified** — 78/86 strict family cipher-word count confirmed (`5317`: 34/34; `ormond1907`: 16/22; `paso1908`: 28/30); no edits required to contributor transcriptions, key, readings, or replay files.

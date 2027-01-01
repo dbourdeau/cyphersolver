@@ -1,6 +1,6 @@
 # The Duke of Gandía to Don John of Austria, Bosco, 26 October 1575 (BNE Mss/783, f. 612)
 
-Status: read in part, open avenues. 190 of 208 words (91.3%); most holes are letters lost in the inner margin.
+Status: **read**, with open avenues. Two letters, 348 of 372 cipher words (93.5%): the Duke of Gandía, 1575, 190 of 208 (91.3%), most holes being letters lost in the inner margin; Pedro de Mendoza, 1576, 158 of 164 (96.3%; `mendoza1576/`, added on 1 January 2027).
 Key state: recovered for syllables; two signs from the sense, one unread.
 
 Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
@@ -30,6 +30,18 @@ Diego de Zúñiga's letter of 9 October 1575 (ff. 603r-604v, [signs](letter_9oct
 - The reading has the letters of the key output, but for *que* (the signs give *ve*) and one l in *qual*.
 - The signs were not compared with the scan. No person has checked the signs or the reading.
 
+## Pedro de Mendoza to Philip II, Genoa, 30 December 1576 (`mendoza1576/`, issue #5951, 1 Jan 2027)
+
+Simancas, Archivo General, EST,LEG,1408,159 ([PARES 3580524](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3580524)), a signed duplicate; in catalogue 754. Work of Carlos Ortega (coforfe) with Claude, CC BY 4.0.
+
+- **What it says.** The people of Finale, a small marquisate between Genoa and Milan, fear that it will be given back to their marquis, and most do not want him. Mendoza has written to the Marquis of Almazán at the emperor's court, so that it is not handed over without the King's knowledge.
+- **How.** The contributor first recovered the table from the ciphertext, by a search, and then found that it is the key of this folder. So for us this is a letter read with a known key. The review ran `key.tsv` over the copy with its own script and got the same reading on all 22 lines.
+- **Count** (`mendoza1576/count.py`): 158 of 164. Holes: [130], a[8p] (aquí, by the sense) and *V.M.* four times (sign `tes`, from the sense).
+- **Key.** `ges` *servicio* added to `key.tsv`: it stands in the letter of 9 October 1575, f. 604r.12, with its text of the time.
+- **The Italian paper.** The next item, EST,LEG,1408,160 (PARES 3580549), is an unsigned sheet in Italian on the men of Finale. The contributor opened it after the reading and takes it for the chapter that Mendoza sends.
+- The notation of the signs differs from the one of `transcription.txt`; it is explained at the head of the copy.
+- Not checked: the images; the search of the contributor; print (Pacini, *Fonti spagnole sulla crisi genovese del 1575-1576*, and Edelmayer were not seen for this letter).
+
 ## Prior work
 
 No reading found by the contributor. The letter is not in Pacini, *Fonti spagnole sulla crisi genovese del 1575-1576*, which prints others of the same days with the same facts (nos. 222, 229, 234). Other editions and archives were not checked.
@@ -44,6 +56,9 @@ No reading found by the contributor. The letter is not in Pacini, *Fonti spagnol
 
 - line ends lost in the inner margin, about 12 words - blocker: needs-physical-access (a photograph with the volume opened wider)
 - *su magestad* twice, *señoria*, *que* - blocker: no-key-material
+
+- mendoza1576: two words with a sign without a value ([130], a[8p]) - blocker: open-codes
+- mendoza1576: *V.M.* four times, from the sense - blocker: no-key-material
 
 ## Open avenues
 

@@ -1,6 +1,8 @@
 # rocha1873: G. García's telegram of 2 January 1873 as the Ministry of War sent it on to the minister at Veracruz, in General Rocha's cipher
 
-Status: read (Andrew Beling, with AI agents, 26 Dec 2026), under the repository's floor for short texts. **4 of 5 cipher words straight from the key, 1 hole** (80% by the strict count; the floor allows a text of fewer than 40 cipher words to be "read" with at most 2 holes). The fifth word is a code number met nowhere else. The key comes from a telegram that the ministry deciphered at the time. No person has checked the images.
+Status: read in part. Three telegrams: two read, one (7 January 1873) read in part. The first, which gave the folder its name, was read by Andrew Beling, with AI agents, 26 Dec 2026: **5 of 5 cipher words**. Its fifth word, the number 121 = *fuerza*, was inferred then and is proved since 1 January 2027 by another telegram. The key comes from a telegram that the ministry deciphered at the time. No person has checked the images.
+
+1 January 2027: 2 more telegrams (issue #5893; 1 read, 1 read in part), in the section "Two more telegrams of General Rocha, 31 December 1872 and 7 January 1873". All 3 texts of the folder: 2 read, 1 read in part; 204 of 245 cipher words (83.3%).
 
 The same message in the governor's own cipher is in **[garcia1873](../garcia1873/NOTES.md)**: one folder per key.
 
@@ -32,7 +34,7 @@ One word of that telegram, `26 8 10`, is not in the clear copy; the key gives *e
 
 ## The word *fuerza*
 
-The word is the single number 121. The word list is nearly alphabetical (109 *ejército*, 148 *la*, 150 *los*, 174 *manera*), so 121 should be a word between *ejército* and *la*. *Fuerza* fits, and it is the word of the governor's own version ([garcia1873](../garcia1873/NOTES.md)). No other telegram we have uses 121. We count it as a hole: its value comes only from this text.
+The word is the single number 121. The word list is nearly alphabetical (109 *ejército*, 148 *la*, 150 *los*, 174 *manera*), so 121 should be a word between *ejército* and *la*. *Fuerza* fits, and it is the word of the governor's own version ([garcia1873](../garcia1873/NOTES.md)). Since 1 January 2027 it is proved: the telegram of 31 December 1872 (section below) uses 121 where its clear copies have *fuerza*. Before that it was counted as a hole.
 
 ## Could it be an accident?
 
@@ -54,9 +56,35 @@ The copy received at Veracruz was copied by one AI agent. Benítez's draft on p.
 
 - none: every number is plain on both sheets, and the draft and the copy received agree.
 
+## Two more telegrams of General Rocha, 31 December 1872 and 7 January 1873 (issue #5893)
+
+Added on 1 January 2027 from issue #5893 (tox5tox5, with Claude, CC BY 4.0). [Reading](reading_5893.md) · [English](translation_5893.md) · [transcription](transcription_5893.txt) · [word by word](words_5893.tsv) · [check](decode_5893.py) · [new signs](key_5893.tsv)
+
+The first has two clear copies of the time. It gives most of the table, and it confirms 121 = *fuerza*, which was inferred before. The second, to the President, has no clear text. The values that only its own sentence supports (131, 133, 161, 171, 186, 254, 290) are probable: they are not in the key file, and their words are holes. 150 is *lo* here and *los* in the older list; both may be right. 86 = *su* and 87 = *b* stand once each. The sentence on the money in the town (numbers 201 and 252) is not understood, and the English there is only a guess. The alarm is the one of [garcia1873](../garcia1873/NOTES.md), 2 January 1873. We found no earlier reading of the second telegram.
+
+| page | from, to | place, date | clear text of the time | signs | cipher words | from the key | from the clear text | holes | state |
+|---|---|---|---|---|---|---|---|---|---|
+| [10907 pp. 6-7](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_10907.pdf#page=6) | Gen. Sóstenes Rocha to the Minister of War | Durango, 31 December 1872 | pp. 8-11 | 369 | 133 | 112 | 18 | 3 | read |
+| [10907 pp. 23-29](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_10907.pdf#page=23) | Gen. Sóstenes Rocha to the President | Durango, 7 January 1873 | none | 413 | 107 | 69 | 0 | 38 | read in part |
+
+Together: 782 signs, 240 cipher words, 181 from the key, 18 more from a clear text of the time, 41 holes (199 of 240, 82.9%).
+
+Words that the signs do not give exactly (in brackets what the key gives):
+
+- 10907 pp. 6-7: *reciba* (cela), *dinero* (inero), *antes* (entes), *más* (ma), *hay* (a), *en* (e), *el* (lel), *lienzo* (licn), *la* (z), *muchos* (mvchos), *salvar* (samva), *tan* (zan), *todos* (tadzo), *marchan* (marcha), *sin* (rin), *aquí* (afi), *mandando* (mandandl), *Palacios* (?) hole, *es* (el), *e* (e) hole, *modo* (modo) hole; signs left over: 28 1 (az)
+- 10907 pp. 23-29: *que* (gr) hole, *[?]* (mdar) hole, *se* (yx) hole, *decirme* (deeirme) hole, *movimiento* (?) hole, *me* (?) hole, *[?]* (?) hole, *[?]* (?) hole, *dicha* (dichh) hole, *[?]* (luy) hole, *[?]* (?) hole, *[?]* (mnpeo) hole, *han* (?) hole, *los* (loos) hole, *jefes* (gfes) hole, *oficiales* (sossficiales) hole, *la* (ns) hole, *tropa* (?) hole, *Su* (y?) hole, *subordinación* (suborainacion) hole, *su* (?) hole, *disciplina* (dcsiplina) hole, *silencio* (sinencio) hole, *ha* (?) hole, *producido* (groducxdo) hole, *terrible* (terriyle) hole, *me* (?) hole, *próximamente* (pro?imamenre) hole, *nuevo* (nuvs) hole, *ramificada* (emificada) hole, *[?]* (?) hole, *[?]* (?) hole, *nuestra* (?) hole, *situación* (situac?on) hole, *volar* (vñlar) hole, *[?]* (?) hole, *mejor* (mhjor) hole, *[?]* (ys) hole
+
+Checks:
+
+- The key was run over all the signs by script (decode_5893.py --check): the counts are in the table. A word with a wrong, missing or supplied letter is a hole, unless a clear text of the time gives it.
+- The scans were not compared in the review; the transcription is the contributor's.
+- No person has checked the images or the texts. The printed literature and DECODE were not searched for these telegrams.
+
+Credit: tox5tox5, with Claude (Anthropic) (issue #5893): the copies, the readings and the translations. Images: AHSEDENA, Memórica México (linked, not copied).
+
 ## Remaining gaps
 
-- **121** - blocker: no-key-material; a whole-word number met only here. The word list of Rocha's cipher, or another telegram that uses 121, would fix it. We looked through every page of 10908 and 11019 and found none.
+- 10907 pp. 23-29: 38 of 107 cipher words: not sure or not read. Blocker: open-codes; word numbers that only this sentence supports, and words with a slip; no clear text of the time was found.
 
 ## Escalation
 
@@ -65,7 +93,7 @@ The copy received at Veracruz was copied by one AI agent. Benítez's draft on p.
 - [x] known-keys: [garcia1873](../garcia1873/NOTES.md), [corona1873](../corona1873/NOTES.md) and [corona1871](../corona1871/NOTES.md) are other tables.
 - [x] print: web searches only.
 - [x] key-rebuild: rebuilt from a clear text of the time.
-- [x] retry: 121 bracketed by the alphabetical word list.
+- [x] retry: 121 bracketed by the alphabetical word list, then confirmed by 10907 pp. 6-11.
 
 ## Credit
 

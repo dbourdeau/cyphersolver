@@ -85,3 +85,7 @@ Could still be done:
 - A person who has not seen the text should copy the notices from the scans.
 
 An AI agent (Claude) did this work for the contributor; no person has checked it.
+
+## Same key
+
+Some notices here use the key of `targets/lili1899` (chikchikchak, PR #5953, 1 January 2027), which has the full list of notices in that key; see its NOTES.md.

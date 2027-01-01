@@ -1,0 +1,25 @@
+{
+  "model": "en-modern",
+  "seed": 42,
+  "cipher_words_scored": 92,
+  "chars_scored": 484,
+  "true_per_char": -2.462993,
+  "per_alphabet_permutation_control": {
+    "n_trials": 1000,
+    "mean": -9.175436,
+    "stdev": 0.283907,
+    "max_null": -8.166506,
+    "z_score": 23.643,
+    "null_ge_true": 0,
+    "p_upper_bound": 0.000999
+  },
+  "global_permutation_control": {
+    "n_trials": 1000,
+    "mean": -9.151009,
+    "stdev": 0.531203,
+    "max_null": -7.484661,
+    "z_score": 12.59,
+    "null_ge_true": 0,
+    "p_upper_bound": 0.000999
+  }
+}

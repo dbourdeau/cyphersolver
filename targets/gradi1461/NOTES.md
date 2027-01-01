@@ -27,6 +27,14 @@ Mikael Hammarlind, with Claude, sent the sign list, key, reading and translation
 - **Doubts.** *di che* could be divided in another way (*di qui*, *dice che*); *vedata* is taken as *vietata*, prevented; *perstat* and *se soprastato* stand as written.
 - **Date.** The doge, an archbishop who is not doge, and Fregosi against the bargain fit the time of R5574 (March 1461 to January 1463). This is an inference.
 
+## R5524 and R5529: two more letters in this key, decoded, not read (1 January 2027, issue #5806)
+Mikael Hammarlind found that DECODE R5524 (cart. 1598 no. 50) and R5529 (cart. 1598 no. 55) are written with this key ([issue #5806](https://github.com/dbourdeau/cyphersolver/issues/5806)). prabal-rje had decoded both before from the ciphertext alone (PR #825, #929), without knowing the key sheet. The key table is Jakub Frąckiewicz's.
+- **Checked.** Our key file applied to his signs gives his decode, row by row. R5524: 1,104 groups, 979 with a value, 9 nulls, 116 open. R5529: 776 groups, 670, 18 and 88.
+- **The match holds.** On rows 1-18 the output is 0.682 alike prabal-rje's decode of R5524, and the best of 200 shuffled keys gives 0.236. For R5529 it is 0.599 against 0.249. Two transcriptions and two keys found in different ways agree.
+- **Not read.** Some lines can be made out (R5524 rows 1, 15 and 19), but the lines do not join into sentences. The contributor's word counts (56.5% and 58.0%) take strings such as *mche*, *noole* and *oqoi* as words, so they are not used. Both stand outside the count of this folder; the six letters above are what "read" means here.
+- **Files.** `transcription_r5524.txt`, `decryption_r5524.txt`, `transcription_r5529.txt`, `decryption_r5529.txt`. The images were not compared (login).
+- **Next.** Put the sheet's values on prabal-rje's rows 1-18 of R5524, where the signs are often clearer, with rows 19-28 of the new copy. Look again at the sign C, which seems to be two signs (*t* in 8 of 10 places).
+
 ## How it was done (outside, then checked here)
 1. Nov 2026: this project's sign reader and a CTTS run on R5460 gave a weak signal, no reading (`targets/sforza1597`). prabal-rje recovered a ciphertext-only key for R5574 and published fragmentary rows (PR 825; `targets/sforza1598/outside_prabal-rje_2026-11-19/key/R5574_p1_decode.txt`), which already show the archbishop, Savona and the French.
 2. 12 Dec 2026: Andrew Beling identified and transcribed the small text at the foot of R5391 (PR #2017).
@@ -57,6 +65,7 @@ The signs the contributor marked doubtful (`?` in his sign lists), with the valu
 
 ## Open checks (not unread pieces)
 These do not leave any word of the five texts unread; they are checks still owed on a reading that reads.
+- R5524 and R5529, in this key, are decoded and not read (section above): the transcriptions need another look at the image, the sign C first.
 - R5568 slips 2 and 3 are in other ciphers and not part of this target (one key, one entry); they stay in catalogue 2641, unread.
 - the sense of *invagita* (R5459 row 5): the word is clear sign by sign, its sense (*invaghita*?) open.
 - the years: R5574 1461-63 and R5459/R5460 1459-60 by inference (not checked against the DBI).
@@ -73,4 +82,5 @@ These do not leave any word of the five texts unread; they are checks still owed
 - [n/a] retry: the doubtful signs were looked at on the images (Transcription doubts); no unread group is left to retry.
 
 ## Credits
+Mikael Hammarlind (`hammarlind`: R5414 image 2, issue #5411; the match of R5524 and R5529, issue #5806); prabal-rje (`prabal`: first decode of both, PR #825, #929).
 Jakub Frąckiewicz (`kubafracek`: alignment with the old decipherment, key values, sheet match, sign lists, readings, translations; issues #2572, #2573, #2580); Andrew Beling (`ajbeling`: identification and transcription of the R5391 decipherment of the time, PR #2017); Prabal Gupta (`prabal`: first ciphertext-only key and rows of R5574, PR 825); the anonymous decipherer of the time (R5391); the Milanese chancery's register (key); DECODE (images). Files from the contributor are copied under the MIT licence of his repository (`outside_KubaFracek_2026-12-17/README.md`). Prior art: `PRIOR_ART.md`.

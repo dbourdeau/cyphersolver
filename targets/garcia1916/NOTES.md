@@ -9,15 +9,15 @@ that head (`SHA256SUMS.txt`); only `replay_config.json` is cut down to this key.
 
 | Telegram | Date | From → to | Cipher words | Holes | Read | English |
 |---|---|---|---:|---:|---:|---|
-| [5756](reading_5756.md) | May 1916 (day blank) | Andrés G. García (El Paso) → Cándido Aguilar | 9 | 0 | 100% | [English](translation_5756.md) |
+| [5756](reading_5756.md) | May 1916 (day lost in a punch hole) | Andrés G. García (El Paso) → Cándido Aguilar | 9 | 0 | 100% | [English](translation_5756.md) |
 
 ## The document
 
 Catalogue 5756. FAPECFT, Fondo Álvaro Obregón, inv. 78 f. 38; University of New Mexico facsimile, fapecft item 504, PDF
 p. 38 ([scan](https://econtent.unm.edu/digital/api/collection/fapecft/id/504/download#page=38)). A one-sheet consular
 telegram, no. 15, signed Andrés G. García, routed to the Secretary of Foreign Relations (Cándido Aguilar). The signature
-gives G as the middle initial; the catalogue entry has C. The day of the date is blank on the form as transcribed; the catalogue entry
-calls it faint in the header and infers it from the 7 May archive sequence (not rechecked on the scan). 63 cipher letters in two runs.
+gives G as the middle initial; the catalogue entry has C. The day of the date is lost: a punch hole lies
+over it and the end of *Mayo* (seen on the scan, 1 Jan 2027). The catalogue entry infers it from the 7 May archive sequence. 63 cipher letters in two runs.
 
 ## What the telegram says
 
@@ -45,14 +45,14 @@ division and accents are editorial. Counting: each word inside ⟦ ⟧ is one ci
 
 ## Transcription doubts
 
-- signature and date (f. 38) - read: Andrés G. García; May, day blank; checked: image, decode (both are clear words outside the cipher, so the decode does not bear on them), an independent facsimile pass for the cipher (akmathes).
+- signature and date (f. 38) - read: Andrés G. García; May, day lost in a punch hole; checked: image, decode (both are clear words outside the cipher, so the decode does not bear on them), an independent facsimile pass for the cipher (akmathes).
 
 The maintainers' review of PR #1893 (dbourdeau, 11 Dec 2026, written with an AI agent) compared p. 38 of the scan with the
 transcription and found that it matches. No person has compared them; the scan was not reopened in this integration.
 
 ## Remaining gaps
 
-- Nothing in the cipher is unread. The day of the month is blank on the form, or faint by the catalogue entry (a dating question, not a cipher gap); a dated dispatch register or a duplicate would fix it.
+- Nothing in the cipher is unread. The day of the month is lost in a punch hole (a dating question, not a cipher gap); a dated dispatch register or a duplicate would fix it.
 - The pairs of the key that do not occur in the 63 letters have no value - blocker: too-short; only another telegram in this key could supply them.
 
 ## Escalation
@@ -96,3 +96,22 @@ Key recovery, transcription, decryption, reading and translation: akmathes (Alle
 10–12 December 2026, made with Anthropic Claude and OpenAI ChatGPT/Codex under his direction. The split into this folder
 and the reading review: an AI agent (Claude) for the maintainers, 17 December 2026. No person has checked the reading
 against the image. Facsimile: FAPECFT via the University of New Mexico.
+
+## Independent verification (1 January 2027)
+
+(Maintainers' note, 1 Jan 2027: this section is the contributor's account. The blind copy itself was not submitted, so the comparison cannot be repeated from the folder. The reading and the transcription were made by an AI model. In the review p. 38 of the same PDF was compared with the transcription, not blind: the 10 groups agree, and a punch hole does lie over the day.)
+
+Performed a true-blind independent verification (kubafracek, with Google Gemini in Antigravity) against UNM FAPECFT item 504 (`fapecft_504.pdf`, `11,062,385` bytes, 55 pages, SHA-256 `3add9dac8f644bf8be4166a3cced6cfacf3bf57f76e5433ffc0b1f04036a5831`), rendering f. 38 (PDF p. 38) at 300 DPI (with pp. 37 and 39 at 150 DPI for folio boundaries) and inspecting split cipher crops and a header-date crop.
+
+- **Blind transcription freeze & collation:** Transcribed all 10 cipher groups (63 letters) before opening `transcription_5756.txt`, `keys/garcia.json`, `decryption_5756.txt`, or `reading_5756.md` (`blind_transcription.txt` SHA-256 `72a79ba8beec4c070f33ef538418aac57a3dd85a2f69271fb253518c15e6bdfc`). Comparison confirmed **10/10 groups and 63/63 letters (100.0%)** verbatim. No change to transcription, key, or reading.
+- **Palaeographic observations resolving header/signature notes:**
+  - **Date field (`Paso,Texas, May[hole] de 1916.`):** Neither blank nor merely faint — a **circular binder punch hole** physically cuts through/obscures the right half of `o` in `Mayo` and the entire day space before `de 1916.` (backing sheet visible through the hole).
+  - **Signature:** Unmistakably `Andrés G. García.` (middle initial `G.`, confirming the correction over the catalogue entry's `C.`).
+  - **Other sheet details:** Header reads `Paso,Texas,` (no `El`, no space after comma); `México` underlined; left margin `# 15--`; circular stamp `[CONSU]LADO DE LOS ESTADOS UNIDOS MEXICANOS / EL PASO, TEXAS`; faint pencil `33` at bottom right.
+- **Key, integrity, replay & statistical validation (`python -B`):**
+  - `keys/garcia.json`: 21 entries (`10` reciprocal swaps + self-inverse `t <-> t`, `0` non-reciprocal pairs); mechanical decode matches `decryption_5756.txt` (63/63 letters).
+  - `SHA256SUMS.txt`: `10/10` files verified LF-normalized.
+  - `counts.py`: `5756: 9 of 9 cipher words read, 0 holes (100.0%); total: 9 of 9 (100.0%); result: ok`.
+  - `targets/garcia1916/replay.py --check`: `1 literal replays and validation.tsv match.`
+  - `docs/_replay.py garcia1916 --check`: `9/9` words (`100.0%`), `63/63` units (`100.0%`), `0` marked/unmarked/dropped/unread (`reproduces (every difference marked)`).
+  - `docs/_validate.py garcia1916` reproduced **`verdict: too short`** verbatim: `63` read tokens (`0` unread, `17` types, `3.71` tokens/type, `60` letters, model `es-modern`), reading `-2.104` (polyphony `0.0`).

@@ -2481,7 +2481,7 @@
    "date": "16 Aug 1595",
    "title": "Nevers to Villeroy, Saint-Quentin",
    "correspondents": "Louis de Gonzague, duke of Nevers → Villeroy",
-   "place": "Saint-Quentin → Paris",
+   "place": "Saint-Quentin → Villeroy, with the King at Lyon",
    "language": "French",
    "region": "France",
    "period": "1589-1598",
@@ -2500,9 +2500,9 @@
    "verify": "Transcribe; seeded anneal from the Nevers family alphabets.",
    "scored": "sweep",
    "prior_art": "open (checked 22 Sept 2026)",
-   "outcome": "attempted, open",
-   "known": "Nothing deciphered. 17 runs (753 signs) transcribed 22 Sept 2026 (nevers1595); the Nevers keys of fr. 3995 ruled out (no. 76 deciphered in full there as a control, same design, other values).",
-   "open": "All 17 runs not deciphered: no key among the surviving Nevers keys, the letter as sent to Villeroy not located, and the nomenclator is beyond ciphertext-only attack at this length.",
+   "outcome": "Read in part, 1 January 2027: 126 of 183 cipher words (targets/nevers1595, PR #5962, chikchikchak). Key recovered from the ciphertext after a new copy; the conclusion of 22 September 2026, that it cannot be done without the key, no longer holds.",
+   "known": "126 of 183 cipher words, 1 January 2027 (nevers1595): letters by figures and drawn signs; 76 signs have a value.",
+   "open": "57 words: 17 rare signs without a value, and words with a letter off. The letter as sent is not located; fr. 3992 no. 108 (13 June 1595), with cipher, is not online.",
    "as_of": "2026-10-21",
    "access": "online",
    "access_note": "online (backfilled 28 Oct 2026 from the entry: Gallica ark btv1b9059229n)",
@@ -8653,14 +8653,14 @@
   {
    "id": 469,
    "counted": true,
-   "year": 1650,
-   "date": "unknown (DECODE: 1501-1700; volume heading says 17th-18th century)",
+   "year": 1596,
+   "date": "15 July 1596",
    "title": "Unidentified three-page ciphertext bound among the Medici grand-ducal cipher keys (Governo Mediceo, cifre nos. 1001-1214, item 174)",
-   "correspondents": "unknown",
-   "place": "unknown",
-   "language": "unknown (probably Italian)",
+   "correspondents": "an unnamed woman → an absent man",
+   "place": "perhaps Cagliari",
+   "language": "Spanish",
    "region": "Italy",
-   "period": "unknown",
+   "period": "1589-1598",
    "shelfmark": "Archivio di Stato di Firenze, 'Governo Mediceo - cifre de' secoli XVII-XVIII dal n. 1001 al n. 1214' (214 cc.), item 174 (DECODE name ASFi_SIIVol6_174)",
    "folio_note": "3 pages; sits between DECODE key records R7396 (item 173) and R7398 (item 175) in the same key volume",
    "cls": "A",
@@ -8724,7 +8724,8 @@
     "duplicates": "known.py 7397 and ASFi_SIIVol6: only this entry and the volume-level rows; R7397 appears once.",
     "verdict": "open"
    },
-   "repository": "asf"
+   "repository": "asf",
+   "outcome": "Read, 1 January 2027: 295 of 307 cipher words (targets/callari1596, PR #5934, Kosuke Hatai). A private letter in Spanish of 15 July 1596, from a woman near childbirth; not a Medici despatch."
   },
   {
    "id": 470,
@@ -20210,7 +20211,7 @@
    "shelfmark": "AGS, EST,LEG,1402-1420: EST,LEG,1402,259; EST,LEG,1410,134; EST,LEG,1414,101; EST,LEG,1415,58; EST,LEG,1415,59; EST,LEG,1415,61; EST,LEG,1415,62; EST,LEG,1415,65; EST,LEG,1415,77; EST,LEG,1415,83; EST,LEG,1415,87; EST,LEG,1415,113; EST,LEG,1416,183; EST,LEG,1416,190; EST,LEG,1416,191; EST,LEG,1416,218; EST,LEG,1416,219; EST,LEG,1416,220; EST,LEG,1416,221; EST,LEG,1416,225; EST,LEG,1418,46; EST,LEG,1418,77; EST,LEG,1418,145; EST,LEG,1420,213",
    "folio_note": "24 items; images online",
    "cls": "C",
-   "status": "PARES hits (27 Oct 2026, \"carta cifrada\"/\"cifrada\"/\"en cifra\"; EST,LEG,1410,134 also \"no descifrada\"). PARES full-text search matches words, not the phrase, so a term hit is a pointer; the hit-list title says the letter is in cipher, not whether a decipherment is filed with it. Not in the repo (known.py: no hits for the legajos or Sfondrato; Olivares's 1592-93 cipher is cited in targets/sessa1593). Update 24 Dec 2026 (Brice Dudout, PR #3477, targets/sfondrato1582): four of the 30 items, EST,LEG,1416,218 to 221, are worked with known keys and are at 59 to 76% of their words, in progress; the other 26 stay open. 30 Dec 2026: EST,LEG,1416,225 (Farnese to Philip II, 7 June 1580) read with Cp.30 (targets/genova1580/farnese1580, issue #5445, 860 of 898 words); EST,LEG,1402,259 (Doria, 3 January 1572) read in part (targets/doria1572, issue #5458). Cp.30 is the first key to try on the items of about 1577 to 1583. The other items stay open. 30 Dec 2026: EST,LEG,1414,101 (Sfondrato and Padilla, August 1581) read with the Genoa table of 1577 (targets/genova1580/idiaquez1577/sfondrato1581, issue #5492, 906 of 947 words). The other items stay open. 30 Dec 2026: EST,LEG,1418,77 (Doria to Philip II, 21 December 1585) read with the key of sfondrati1583 (targets/sfondrati1583/doria1585, issue #5498). The other items stay open.",
+   "status": "PARES hits (27 Oct 2026, \"carta cifrada\"/\"cifrada\"/\"en cifra\"; EST,LEG,1410,134 also \"no descifrada\"). PARES full-text search matches words, not the phrase, so a term hit is a pointer; the hit-list title says the letter is in cipher, not whether a decipherment is filed with it. Not in the repo (known.py: no hits for the legajos or Sfondrato; Olivares's 1592-93 cipher is cited in targets/sessa1593). Update 24 Dec 2026 (Brice Dudout, PR #3477, targets/sfondrato1582): four of the 30 items, EST,LEG,1416,218 to 221, are worked with known keys and are at 59 to 76% of their words, in progress; the other 26 stay open. 30 Dec 2026: EST,LEG,1416,225 (Farnese to Philip II, 7 June 1580) read with Cp.30 (targets/genova1580/farnese1580, issue #5445, 860 of 898 words); EST,LEG,1402,259 (Doria, 3 January 1572) read in part (targets/doria1572, issue #5458). Cp.30 is the first key to try on the items of about 1577 to 1583. The other items stay open. 30 Dec 2026: EST,LEG,1414,101 (Sfondrato and Padilla, August 1581) read with the Genoa table of 1577 (targets/genova1580/idiaquez1577/sfondrato1581, issue #5492, 906 of 947 words). The other items stay open. 30 Dec 2026: EST,LEG,1418,77 (Doria to Philip II, 21 December 1585) read with the key of sfondrati1583 (targets/sfondrati1583/doria1585, issue #5498). The other items stay open. 1 January 2027: AGS EST,LEG,1415,77 read (712 of 722 cipher words); a decipherment of the time is 1415,75, so it is not an undeciphered letter. 1420,213 read in part (33 of 47; mendoza1589/doria1588). Carlos Ortega. The other items stay open.",
    "why": "Admiral Doria's galley and Mediterranean reports and Sfondrato's Milanese letters in cipher; a different set of cipher users from the ambassadors.",
    "importance": 3,
    "solvability": 3,
@@ -20412,7 +20413,7 @@
    "shelfmark": "AGS, EST,LEG,1381,143; EST,LEG,1381,180; EST,LEG,1418,47; EST,LEG,1418,50; EST,LEG,1418,81; EST,LEG,1418,82",
    "folio_note": "6 items; images online",
    "cls": "C",
-   "status": "PARES hits (27 Oct 2026, \"carta cifrada\"/\"cifrada\"): titles \"Carta cifrada.\" (EST,LEG,1381,143 and 180, 1551), \"Carta completamente cifrada.\" / \"Carta totalmente cifrada.\" (EST,LEG,1410,135 and 77, 1577), \"Duplicado de carta cifrada.\" / \"Copia de carta cifrada.\" (EST,LEG,1418,47, 50, 81, 1585) and a duplicate for Juan de Idiáquez (1418,82). PARES full-text search matches words, not the phrase, so a term hit is a pointer; the hit-list title says the letter is in cipher, not whether a decipherment is filed with it. Not in the repo (known.py: no hits for the legajos). Narrowed 14 Nov 2026 from eight items to six: EST,LEG,1410,77 (6 Aug 1577) and 1410,135 (7 Aug 1577) are cipher copies of letters from Don John of Austria to the ambassadors in Genoa, and their contemporary decipherments are filed in the same legajo as 1410,111 and 1410,110, not linked by PARES (Brice Dudout, PR #593; targets/genova1580/idiaquez1577/donjuan/). The pairing was not seen on the images by the checking session (PARES 429).",
+   "status": "PARES hits (27 Oct 2026, \"carta cifrada\"/\"cifrada\"): titles \"Carta cifrada.\" (EST,LEG,1381,143 and 180, 1551), \"Carta completamente cifrada.\" / \"Carta totalmente cifrada.\" (EST,LEG,1410,135 and 77, 1577), \"Duplicado de carta cifrada.\" / \"Copia de carta cifrada.\" (EST,LEG,1418,47, 50, 81, 1585) and a duplicate for Juan de Idiáquez (1418,82). PARES full-text search matches words, not the phrase, so a term hit is a pointer; the hit-list title says the letter is in cipher, not whether a decipherment is filed with it. Not in the repo (known.py: no hits for the legajos). Narrowed 14 Nov 2026 from eight items to six: EST,LEG,1410,77 (6 Aug 1577) and 1410,135 (7 Aug 1577) are cipher copies of letters from Don John of Austria to the ambassadors in Genoa, and their contemporary decipherments are filed in the same legajo as 1410,111 and 1410,110, not linked by PARES (Brice Dudout, PR #593; targets/genova1580/idiaquez1577/donjuan/). The pairing was not seen on the images by the checking session (PARES 429). 1 January 2027: AGS EST,LEG,1418,81 (10 May) and 1418,82 (17 May, a separate letter, not a duplicate) are in sfondrati1583 (Carlos Ortega). 1381,143 and 1381,180 were deciphered in 2023 by George Lasry (Cryptiana, spanish2_1551_decipher.htm); 1381,180 also by Köpte, independently. The other items stay open.",
    "why": "Wholly enciphered letters with no sender named in the archive description: if no decipherment is filed with them, they are open ciphertexts in a series whose keys (Philip II Italian cipher) are partly known.",
    "importance": 3,
    "solvability": 3,
@@ -20481,7 +20482,7 @@
    "shelfmark": "AGS, EST,LEG,1401-1432 (Génova): EST,LEG,1401,41; EST,LEG,1401,53; EST,LEG,1401,54; EST,LEG,1401,225; EST,LEG,1405,119; EST,LEG,1408,159; EST,LEG,1410,115; EST,LEG,1414,8; EST,LEG,1414,15; EST,LEG,1414,39; EST,LEG,1414,98; EST,LEG,1414,100; EST,LEG,1416,11; EST,LEG,1416,20; EST,LEG,1416,171; EST,LEG,1416,172; EST,LEG,1418,2; EST,LEG,1418,6; EST,LEG,1418,9; EST,LEG,1418,10; EST,LEG,1418,124; EST,LEG,1418,125; EST,LEG,1419,5; EST,LEG,1419,7; EST,LEG,1430,169; EST,LEG,1430,170",
    "folio_note": "26 items; images online",
    "cls": "C",
-   "status": "PARES hits (27 Oct 2026, \"carta cifrada\"/\"cifrada\"; EST,LEG,1401,54, 1416,11 and 1416,79 also \"no descifrada\"). Pairs of \"Carta cifrada\" and \"Duplicado de carta cifrada\" of the same letter are common (e.g. 1414, 1416). PARES full-text search matches words, not the phrase, so a term hit is a pointer; the hit-list title says the letter is in cipher, not whether a decipherment is filed with it. Sibling of the Binasco 1592 row already here (EST,LEG,1424,79). EST,LEG,1394,247 (PARES 3576569, García de Toledo to Philip II, 16 July 1565), found in the sweep, is targets/toledo1565/, already solved, and was taken out of this row at the merge review (27 Oct 2026); its key (two-digit homophonic, 12-43) is the first to try on the García de Toledo items here. known.py missed it because the repo writes \"AGS Estado leg. 1394 no. 247\", not \"EST,LEG,1394,247\"; re-run with \"leg. 1401/1405/1408/1410/1413/1414/1416/1418/1419/1430/1432\": no other hits for the remaining legajos (checked 27 Oct 2026). EST,LEG,1410,115 (Idiáquez and Mendoza, 24 Nov 1577) is deciphered in part: 640 of 703 words, 91.0%, with the 1577 Genoa key (targets/genova1580/idiaquez1577/, 23 Dec 2026); the other items stay open. EST,LEG,1432,169 (Vivas, 8 November 1603) was taken out on 23 Dec 2026: its clear copy of the time is EST,LEG,1432,61 (targets/vivas1603). That table (Tomokiyo's Cp.39) is a held key to try on the Genoa items of about 1595 to 1604; 1430,169 and 1430,170 are deciphered in part with it (395 of 523 words; targets/vivas1603, PR #3297, in progress). 26 Dec 2026: EST,LEG,1413,183 read with Cp.30 (targets/genova1580); its duplicate is 1413,184. EST,LEG,1418,9, 1418,10 and 1418,14 deciphered in part with Cg.12 (targets/genova1418). EST,LEG,1418,15 (other dispatch of 1418,14) deciphered in part with Cg.12 (targets/genova1418). The other items stay open. 30 Dec 2026: EST,LEG,1401,225 (Oviedo, 2 June 1571) read, key recovered from the ciphertext (targets/oviedo1571, issue #5468, 158 of 161 words); its decipherment of 1571 is EST,LEG,1401,137. Letters of Oviedo of 13 May, 1 July and 6 July 1571 (EST,LEG,1401,121, 142 and 154) are in the same cipher with the decipherment in the margin. The table is a key to try on 1401,41, 1401,53 and 1401,54. The other items stay open.",
+   "status": "PARES hits (27 Oct 2026, \"carta cifrada\"/\"cifrada\"; EST,LEG,1401,54, 1416,11 and 1416,79 also \"no descifrada\"). Pairs of \"Carta cifrada\" and \"Duplicado de carta cifrada\" of the same letter are common (e.g. 1414, 1416). PARES full-text search matches words, not the phrase, so a term hit is a pointer; the hit-list title says the letter is in cipher, not whether a decipherment is filed with it. Sibling of the Binasco 1592 row already here (EST,LEG,1424,79). EST,LEG,1394,247 (PARES 3576569, García de Toledo to Philip II, 16 July 1565), found in the sweep, is targets/toledo1565/, already solved, and was taken out of this row at the merge review (27 Oct 2026); its key (two-digit homophonic, 12-43) is the first to try on the García de Toledo items here. known.py missed it because the repo writes \"AGS Estado leg. 1394 no. 247\", not \"EST,LEG,1394,247\"; re-run with \"leg. 1401/1405/1408/1410/1413/1414/1416/1418/1419/1430/1432\": no other hits for the remaining legajos (checked 27 Oct 2026). EST,LEG,1410,115 (Idiáquez and Mendoza, 24 Nov 1577) is deciphered in part: 640 of 703 words, 91.0%, with the 1577 Genoa key (targets/genova1580/idiaquez1577/, 23 Dec 2026); the other items stay open. EST,LEG,1432,169 (Vivas, 8 November 1603) was taken out on 23 Dec 2026: its clear copy of the time is EST,LEG,1432,61 (targets/vivas1603). That table (Tomokiyo's Cp.39) is a held key to try on the Genoa items of about 1595 to 1604; 1430,169 and 1430,170 are deciphered in part with it (395 of 523 words; targets/vivas1603, PR #3297, in progress). 26 Dec 2026: EST,LEG,1413,183 read with Cp.30 (targets/genova1580); its duplicate is 1413,184. EST,LEG,1418,9, 1418,10 and 1418,14 deciphered in part with Cg.12 (targets/genova1418). EST,LEG,1418,15 (other dispatch of 1418,14) deciphered in part with Cg.12 (targets/genova1418). The other items stay open. 30 Dec 2026: EST,LEG,1401,225 (Oviedo, 2 June 1571) read, key recovered from the ciphertext (targets/oviedo1571, issue #5468, 158 of 161 words); its decipherment of 1571 is EST,LEG,1401,137. Letters of Oviedo of 13 May, 1 July and 6 July 1571 (EST,LEG,1401,121, 142 and 154) are in the same cipher with the decipherment in the margin. The table is a key to try on 1401,41, 1401,53 and 1401,54. The other items stay open. 1 January 2027: AGS EST,LEG,1408,159 read (gandia1575/mendoza1576); 1405,119 read (zuniga1575/idiaquez1575); 1419,5 and 1419,7 are in sfondrati1583. Carlos Ortega. The other items stay open.",
    "why": "The densest cipher run in the sweep (about 80 items, 1571-1587 mostly): duplicates of the same letter give depth, and the series spans the 1570s-80s Italian cipher changes (see the key leads).",
    "importance": 3,
    "solvability": 3,
@@ -23775,7 +23776,7 @@
    "shelfmark": "AGS, EST,LEG,1411,238",
    "folio_note": "4 images online (2 written); clear text with cipher passages",
    "cls": "B",
-   "status": "Swept 28 Oct 2026 (Brice Dudout's PARES sweep, facet filter idFI); \"cifrada\": \"Minuta de despacho cifrada a Juan Andrea Doria.\" Images viewed: 2 written pages, clear text with cipher passages; no decipherment visible. The catalogue row for Doria, Sfondrato, Requesens… 1572-88 lists letters filed in the same series; this outgoing minute is not in it. Reported by Brice Dudout from his own look at the images; not yet checked here.",
+   "status": "Swept 28 Oct 2026 (Brice Dudout's PARES sweep, facet filter idFI); \"cifrada\": \"Minuta de despacho cifrada a Juan Andrea Doria.\" Images viewed: 2 written pages, clear text with cipher passages; no decipherment visible. The catalogue row for Doria, Sfondrato, Requesens… 1572-88 lists letters filed in the same series; this outgoing minute is not in it. Reported by Brice Dudout from his own look at the images; not yet checked here. 1 January 2027: AGS EST,LEG,1411,238 read (332 of 333 cipher words; draft in clear 1411,237; Madrid, 12 January 1578; genova1580/doria1578_1581, Carlos Ortega).",
    "why": "Outgoing minute with clear context around the cipher passages: cribs; same cipher family as the Doria letters already listed.",
    "importance": 2,
    "solvability": 3,
@@ -23875,14 +23876,14 @@
   {
    "id": 845,
    "counted": true,
-   "year": 1477,
-   "date": "probably 1475-1479 (undated)",
+   "year": 1516,
+   "date": "31 March - 22 April 1516",
    "title": "Carta cifrada de García to the marqués de Villena or his brother Alonso Téllez (Frías archive)",
-   "correspondents": "García (unidentified) → marqués de Villena or Alonso Téllez Girón",
-   "place": "Castile (probably)",
+   "correspondents": "Don García (perhaps García de Padilla) → marqués de Villena or Alonso Téllez Girón",
+   "place": "Brussels",
    "language": "Spanish",
    "region": "Spain",
-   "period": "15th century",
+   "period": "1497-1559",
    "shelfmark": "AHNOB, FRIAS,C.128,D.17 (PARES 3954500)",
    "folio_note": "5 images, all viewed 2 Nov 2026: image 1 one page of slash-separated cover words with symbol runs; images 2-4 two-page spreads of the same type of text (stained, deteriorated); image 5 torn page with a few symbols. Much more cipher text than the first page alone.",
    "cls": "B",
@@ -23936,7 +23937,8 @@
    },
    "access": "online",
    "access_note": "online (set 4 Nov 2026 from vetting.seen, scan: https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/3954500 (FRIAS,C.128,D.17, images 1, 2, 5 v)",
-   "repository": "ahnob"
+   "repository": "ahnob",
+   "outcome": "Read, 1 January 2027: 4,333 of 4,675 cipher words (targets/villena1516, PR #5899, Álvaro Lozano Murciego). Written at Brussels, 31 March to 22 April 1516, not 1475-1479."
   },
   {
    "id": 846,
@@ -25165,8 +25167,8 @@
     "verdict": "open"
    },
    "repository": "aav",
-   "known": "R5612, R5615 and R5616 read with Meister key 65 (sega1590, sega1591b); R5618 and R5620 partly keyed from the ciphertext alone, a different July key (francia32july1591), both decoded, not read.",
-   "open": "R5618 and R5620: partial key only, both decoded, not read (francia32july1591). R5613-R5614, R5617, R5619 and R5621: not transcribed; Meister and morosini1588 keys not tried on them."
+   "known": "R5612, R5615 and R5616 read with Meister key 65 (sega1590, sega1591b); R5618 and R5620 read with a different July key recovered from the ciphertext (francia32july1591, 240 of 270 words, 1 January 2027).",
+   "open": "R5613-R5614, R5617, R5619 and R5621: not transcribed; Meister and morosini1588 keys not tried on them."
   },
   {
    "id": 897,
@@ -70959,14 +70961,14 @@
    "counted": true,
    "year": 1450,
    "date": "15th century (DECODE gives the placeholder 1450)",
-   "title": "Sforza chancery letters in cipher, ASMi Carteggio Sforzesco cart. 1597, sign family D (3 records)",
+   "title": "Sforza chancery letters in cipher, ASMi Carteggio Sforzesco cart. 1597, sign family D (2 records)",
    "correspondents": "unknown (Sforza ambassadors and agents → the Duke of Milan, to be identified from addresses)",
    "place": "unknown",
    "language": "Italian",
    "region": "Italy",
    "period": "15th century",
-   "shelfmark": "Archivio di Stato di Milano, Carteggio Visconteo-Sforzesco, cart. 1597 (Chiavi e cifrari), nos. 116, 119, 156 (DECODE R5416, R5419, R5456)",
-   "folio_note": "Sign hand: signs like a Gothic tt, 4, x, q and ligatured k (R5416, R5456) and a q/p/4 hand with a barred divide (R5419), full pages with no word division. R5416 and R5456 look like one hand; R5419 may be a second key.",
+   "shelfmark": "Archivio di Stato di Milano, Carteggio Visconteo-Sforzesco, cart. 1597 (Chiavi e cifrari), nos. 116, 156 (DECODE R5416, R5456)",
+   "folio_note": "Sign hand: signs like a Gothic tt, 4, x, q and ligatured k (R5416, R5456) and a q/p/4 hand with a barred divide (R5419), full pages with no word division. R5416 and R5456 look like one hand; R5419 is another key and left this entry on 1 Jan 2027 (targets/r5419, deciphered).",
    "cls": "A",
    "status": "Split from catalogue 1310 on 6 Nov 2026 (targets/sforza1597/): the 59 cart. 1597 cipher records are not one cipher. Grouped here by sign hand on the full-page DECODE PDFs; the groups are a proxy for keys, not proven keys, and may split further once a key sheet is matched. DECODE: status N/A, no metadata, no decipherment on the leaves.",
    "why": "A large body of unread 15th-century Milanese diplomatic ciphers filed with the keys that should read them.",
@@ -70981,10 +70983,6 @@
      "href": "https://de-crypt.org/decrypt-web/RecordsView/5416"
     },
     {
-     "label": "DECODE R5419",
-     "href": "https://de-crypt.org/decrypt-web/RecordsView/5419"
-    },
-    {
      "label": "DECODE R5456",
      "href": "https://de-crypt.org/decrypt-web/RecordsView/5456"
     }
@@ -70994,7 +70992,6 @@
    "prior_art": "open (checked 6 Nov 2026: DECODE N/A, no reading found in web search, Cerioni 1970 edits the keys only; the Milan inventory was not retrievable)",
    "decode_ids": [
     5416,
-    5419,
     5456
    ],
    "needs_archive_scan": "no",
@@ -289556,12 +289553,12 @@
   {
    "id": 7043,
    "counted": true,
-   "year": 1545,
-   "date": "1536-1551 (unit dates)",
-   "title": "A full page in invented signs, with no gloss, in a Simancas war-office bundle",
+   "year": 1555,
+   "date": "summer 1555",
+   "title": "The Council of War's account of the money from New Spain, summer 1555: a full page in signs, with notes in the margin",
    "correspondents": "unknown",
    "place": "Spain",
-   "language": "Spanish (probable)",
+   "language": "Spanish",
    "region": "Spain",
    "period": "1497-1559",
    "shelfmark": "AGS, Guerra y Marina, leg. 19 (PARES 4735509)",
@@ -289625,7 +289622,8 @@
     ],
     "verdict": "open"
    },
-   "repository": "ags"
+   "repository": "ags",
+   "outcome": "Read, 1 January 2027: 604 of 610 cipher words (targets/sosa1554/guerra1555, PR #5943, Álvaro Lozano Murciego). The account of the Council of War of what the money from New Spain was given to; in the cipher of the Sosa letters (sosa1554)."
   },
   {
    "id": 7045,
@@ -473551,7 +473549,7 @@
    "shelfmark": "Mary Anne Everett Green (ed.), Calendar of State Papers, Domestic Series, 1657–8, vol. CLXXX, pp. 346–347, Flanders correspondence",
    "folio_note": "One letter. The three unresolved numbers appear on p. 347. The entry starts at the foot of p. 346.",
    "cls": "C",
-   "status": "The printed reading retains “775”, “630” and “750” in that order. The closing note distinguishes deciphered italics from the figures and says “no key to the figures”. No subsequent reading located.",
+   "status": "The printed reading retains “775”, “630” and “750” in that order. The closing note distinguishes deciphered italics from the figures and says “no key to the figures”. 750 is probably Paris, where Ormond was in March 1658 (Cal. Clarendon State Papers IV; Alex4DB, issue #5921); 'France' is not excluded. 775 and 630 are open.",
    "why": "Hyde awaits 775, describes Bristol’s relations with 630 and places O’Neale and Ormond in 750. The surrounding text supplies clues to the referents.",
    "importance": 2,
    "solvability": 2,
@@ -473567,6 +473565,10 @@
     {
      "label": "Date and heading",
      "href": "https://archive.org/download/cu31924091770457/cu31924091770457.pdf#page=406"
+    },
+    {
+     "label": "Calendar of the Clarendon State Papers IV",
+     "href": "https://archive.org/details/calendarofclaren04bodluoft"
     }
    ],
    "seen": "transcription",
@@ -473728,10 +473730,10 @@
    "region": "England",
    "period": "1651-1700",
    "shelfmark": "Flanders correspondence, Thomas Ross, 24 February / 6 March 1657/8, Calendar of State Papers, Domestic Series, 1657–8, vol. CLXXIX, p. 300",
-   "folio_note": "One letter, limited to its unresolved cover names. Ross describes two captives and a warning about a trap. Green tentatively glosses Kemp as the King. Exclude that proposed identification from the target.",
+   "folio_note": "One letter, limited to its unresolved cover names. Ross describes two captives and a warning about a trap. Kemp is probably Richard Hopton: in January 1656 Ross told Nicholas to 'call him Kemp in your cypher' (CSPD 1655-56, p. 123; Alex4DB, issue #5921). 'The King (?)' after Kemp is a separate word, deciphered by Green with doubt.",
    "cls": "C",
-   "status": "Green marks “Humphrey”, “Kemp”, “Hornby” with asterisks. The footnote reads “Cypher, but no key to it”. No complete reading located. The evidence is the printed calendar.",
-   "why": "Ross describes two captives and a warning about a trap. Green tentatively glosses Kemp as the King. Exclude that proposed identification from the target. Compare Humphrey and Hornby with the 21 April letter on p. 372.",
+   "status": "Green marks “Humphrey”, “Kemp”, “Hornby” with asterisks. The footnote reads “Cypher, but no key to it”. Kemp is probably Richard Hopton (issue #5921); Humphrey and Hornby are not identified. The evidence is the printed calendar.",
+   "why": "Ross describes two captives and a warning about a trap. Kemp is probably Richard Hopton. Humphrey and Hornby are open: compare them with the 21 April letter on p. 372.",
    "importance": 2,
    "solvability": 2,
    "difficulty": 3,
@@ -473762,7 +473764,7 @@
     "seen": {
      "kind": "transcription",
      "where": "https://archive.org/download/cu31924091770457/cu31924091770457.pdf#page=360",
-     "extent": "One letter, limited to its unresolved cover names. Ross describes two captives and a warning about a trap. Green tentatively glosses Kemp as the King. Exclude that proposed identification from the target.",
+     "extent": "One letter, limited to its unresolved cover names. Ross describes two captives and a warning about a trap. Kemp is probably Richard Hopton: in January 1656 Ross told Nicholas to 'call him Kemp in your cypher' (CSPD 1655-56, p. 123; Alex4DB, issue #5921). 'The King (?)' after Kemp is a separate word, deciphered by Green with doubt.",
      "cipher": "Green marks “Humphrey”, “Kemp”, “Hornby” with asterisks. The footnote reads “Cypher, but no key to it”."
     },
     "prior_art": {
@@ -509840,7 +509842,8 @@
     "date": "2026-12-18",
     "by": "dbourdeau with Claude (Ginori Conti vetting)"
    },
-   "repository": "bncf"
+   "repository": "bncf",
+   "outcome": "deciphered (3 of 4 cipher words; key recovered from ciphertext-only), 1 Jan 2027: Yassin En Naimi, issue #5837; targets/dovizi1513"
   },
   {
    "id": 11344,
@@ -514414,11 +514417,12 @@
     ]
    },
    "hunt_lane": "digital",
-   "repository": "ahsedena"
+   "repository": "ahsedena",
+   "outcome": "read: 62 of 68 cipher words in four telegrams (targets/garciaguerra1871); a clear copy of 8 May 1870 in the same key settles two values (tox5tox5, issue #5896)"
   },
   {
    "id": 11478,
-   "outcome": "read elsewhere: a clear draft of the time (targets/ceballos1876)",
+   "outcome": "read elsewhere: a clear draft of the time (targets/ceballos1876); the same message sent again in the right key on 16 April 1876 is deciphered (targets/ceballos1876feb, AHSEDENA XI/481.4/11529 pp. 9-10; tox5tox5, issue #5887)",
    "title": "General José Ceballos, Guadalajara, to the Minister of War, telegram that not even the President's key could read, 9 April 1876",
    "year": 1876,
    "date": "9 April 1876",
@@ -523122,7 +523126,8 @@
       "query": "lettres de l'électeur Max Emanuel de Bavière au comte de Monasterol publiées chiffre déchiffrée",
       "result": "No edition or decipherment of letters to Monasterol found"
      }
-    ]
+    ],
+    "key_held": "targets/madrid1698/key.tsv: the Bavarian court’s number cipher of 1698, in which Max Emanuel also wrote to Monasterol on 8 November 1702 (Jacob Houtrouw, issue #5845). This may be a copy of that letter; not compared."
    },
    "hunt_lane": "germany",
    "repository": "hstam"
@@ -538092,7 +538097,7 @@
    "date": "28 April 1607",
    "correspondents": "Charles Emmanuel I, Duke of Savoy -> Philip III",
    "place": "\"Ribol\" (Rivoli)",
-   "language": "Spanish or Italian",
+   "language": "Spanish",
    "region": "Italy",
    "period": "1598-1610",
    "shelfmark": "Madrid, Biblioteca Nacional de España, Mss/1492",
@@ -538101,7 +538106,7 @@
    "importance": 4,
    "solvability": 3,
    "difficulty": 3,
-   "status": "Key found by Carlos Ortega, 26 Dec 2026 (issue #4274), targets/saboya1607: f. 299r read in part, f. 299v phrases only. A chronicler's copy, Spanish. Tomokiyo's Savoy cipher of 1606 is another system. Online: https://bnedigital.bne.es/bd/es/viewer?id=f2a609a2-4b06-4c18-8437-000108900d64&page=302",
+   "status": "Read by Carlos Ortega (issues #4274 and #5947), targets/saboya1607: both pages, 254 of 327 cipher words. A chronicler’s copy, Spanish. The original was not looked for. Tomokiyo’s Savoy cipher of 1606 is another system. Online: https://bnedigital.bne.es/bd/es/viewer?id=f2a609a2-4b06-4c18-8437-000108900d64&page=302",
    "why": "Savoy was drifting from Spain towards Henri IV.",
    "score_note": "Scored from the printed description; the length of the cipher is not known unless stated.",
    "verify": "A second, blind transcription of both pages; the original of the letter.",
@@ -538149,7 +538154,7 @@
    },
    "hunt_lane": "inventories",
    "repository": "bne",
-   "outcome": "attempted, open: read in part (targets/saboya1607)"
+   "outcome": "solved: key recovered from ciphertext-only, 254 of 327 words (targets/saboya1607, 1 Jan 2027)"
   },
   {
    "id": 11985,
@@ -545737,7 +545742,7 @@
    "title": "German code message signed Dr Renny(?), sheets 4-11, Old German File 257187 (c. 1916-17)",
    "year": 1917,
    "date": "c. 1916-17 (undated; filed with 1916-17 code messages)",
-   "correspondents": "Signed \"Dr Renny\" (reading doubtful); addressee not on the surviving sheets",
+   "correspondents": "Signed \"Dr Renny\" or \"Dr Remy\" (reading doubtful; \"Remy\" proposed by William L. L. Williams V, issue #3331, 31 Dec 2026: Erwin Remy had charge of the German legation in Bangkok; not checked on other signatures); addressee not on the surviving sheets",
    "place": "Americas (found by the New York Bureau of Investigation)",
    "language": "German (expected)",
    "region": "Americas",
@@ -555336,7 +555341,7 @@
   },
   {
    "id": 12204,
-   "title": "James Craggs in Barcelona and Marlborough in Brussels, 1709: code passages left bare in the printed Dispatches",
+   "title": "James Craggs in Barcelona, 29 April 1709: a code passage left bare in the printed Dispatches (with a letter of Marlborough in the same code)",
    "year": 1709,
    "date": "26 January and 29 April 1709",
    "correspondents": "James Craggs → Duke of Marlborough; Duke of Marlborough → James Stanhope",
@@ -555345,14 +555350,14 @@
    "region": "England",
    "period": "1701-1800",
    "shelfmark": "Marlborough papers; original shelfmarks not checked. Printed in Murray, Letters and Dispatches of John Churchill, vol. IV, pp. 408-409 and 413-414 (note)",
-   "folio_note": "Craggs, 29 April 1709, new style (extract): 25 groups up to 2165, bare. Marlborough to Stanhope, 26 January 1709: six bare groups, with three other passages of the same letter glossed in print.",
+   "folio_note": "Craggs, 29 April 1709, new style (extract): 25 groups up to 2165, bare. Marlborough to Stanhope, 26 January 1709: six bare groups, read from Mahon's clear text, with three other passages glossed in print.",
    "cls": "B",
    "importance": 3,
    "solvability": 2,
    "difficulty": 4,
-   "status": "Printed bare. The two letters share groups 206, 252, 293, 471 and 718, so one code is likely; some values are given by the glosses in the Stanhope letter.",
+   "status": "Craggs's 25 groups are printed bare and not read. The two letters share groups 206, 252, 293, 471 and 718, so one code is likely. The six bare groups of the Stanhope letter (840 272 271 252 342 140) are 'Duke of Orleans': Lord Mahon printed the sentence in clear in 1836 (History of the War of the Succession in Spain, 2nd ed., p. 262 note), found by Alex4DB (issue #5917). Likely values for Craggs: the (471), ro (293), de (206), ing (718), le (252).",
    "why": "Craggs reports to Marlborough on the court of Charles III in Spain and the administration of Limburg.",
-   "score_note": "A code of over 2,000 groups and only 31 bare groups. It needs the key, which may survive with the deciphered Craggs letters of 1708-09.",
+   "score_note": "A code of over 2,000 groups and only 25 groups still unread. It needs the key, which may survive with the deciphered Craggs letters of 1708-09.",
    "verify": "Test the key that the British Library catalogue reports in Add MS 61517, ff. 15-16v and 39-40v (Craggs to Sunderland, 1708-09). Look for the received letter among the Craggs letters in the Blenheim papers.",
    "source": "G. Murray (ed.), Letters and Dispatches of John Churchill, First Duke of Marlborough, vol. IV (1845)",
    "links": [
@@ -555363,6 +555368,10 @@
     {
      "label": "Marlborough to Stanhope, p. 409 (scan)",
      "href": "https://archive.org/details/lettersanddispa00ofgoog/page/n427/mode/1up"
+    },
+    {
+     "label": "Clear text of the Stanhope sentence, Mahon 1836, p. 262 note",
+     "href": "https://archive.org/details/historyofwarofsu00stan/page/n289/mode/1up"
     }
    ],
    "access": "online",
@@ -555384,7 +555393,7 @@
      "decode": "known.py (DECODE dumps included) on Craggs, Stanhope and Marlborough: neither letter.",
      "tomokiyo": "Cached Cryptiana pages, through known.py: neither letter. The site was not queried for this item.",
      "lasry": "Nothing in the repo's Lasry material, through known.py.",
-     "edition": "Murray prints both passages without a reading; he glosses three other passages of the Stanhope letter.",
+     "edition": "Murray prints both passages without a reading; he glosses three other passages of the Stanhope letter. Mahon 1836, p. 262 note, has the Stanhope sentence in clear.",
      "literature": "One web search found nothing on these passages."
     },
     "key_check": "No key held in the project. The glosses give 1357 = King of France, and 'despair', 'being able to keep his grandson on' and 'the throne' for 206-398, 190-107 and 47-262. The Add MS 61517 key was not seen. Second reader, 23 Dec 2026: the shared groups 206, 252, 293, 471 and 718 confirmed; the glosses stand over whole phrases, so few single values are certain and the bare passages do not read.",
@@ -575070,7 +575079,7 @@
    "id": 12916,
    "counted": true,
    "year": 1701,
-   "date": "March-April 1701 (from the inventory unit)",
+   "date": "23 April 1701",
    "title": "States General, secret resolution on writing to the resident Famars, March-April 1701: one page in numbers",
    "correspondents": "States General, The Hague → resident Famars (minute of a resolution, not the letter)",
    "place": "The Hague",
@@ -575121,7 +575130,8 @@
     "duplicates": "known.py on \"Famars\" and \"inv. 4105\": only this lead and the sweep that found it",
     "verdict": "open"
    },
-   "repository": "nanl"
+   "repository": "nanl",
+   "outcome": "Read, 1 January 2027: 146 of 146 cipher words (targets/famars1701, PR #5801, Feng-Yi Wang). The same resolution of 23 April 1701 stands in clear in the secret register, 1.01.02 inv. 4610 scan 219."
   },
   {
    "id": 12917,
@@ -576061,7 +576071,8 @@
     "key_held": "Key recovered here from the ciphertext and its clear words, 21 Dec 2026; no earlier reading is known to us. Draft reading, not written up: “carecen de recursos, pues hace mucho tiempo que el comercio busca prestado”; “no podrá usted mandar situar violentamente fondos para mover fuerzas; situación es desesperante”."
    },
    "ark": "",
-   "scored": "vetted"
+   "scored": "vetted",
+   "outcome": "read in part: 88 of 124 cipher words (targets/benites1876); two more telegrams of October 1876 in the key are deciphered with clear texts of the time (tox5tox5, issue #5882)"
   },
   {
    "id": 13029,
@@ -576209,7 +576220,8 @@
     "key_held": "Key recovered here from the ciphertext and its clear words, 23 Dec 2026; no earlier reading is known to us. Draft reading, not written up: “Matamoros [fue] ocupado por Porfirio el 2 del actual. Dispone el C. Presidente que por camino más corto, que es Juchipila, inmediatamente marche Gral. Martínez con su columna a Zacatecas”."
    },
    "ark": "",
-   "scored": "vetted"
+   "scored": "vetted",
+   "outcome": "read in part: 10 of 14 cipher words (targets/escobedo1876apr); a telegram of 5 September 1876 in the same key, 10 of 15 (tox5tox5, issue #5892)"
   },
   {
    "id": 13031,
@@ -577375,7 +577387,7 @@
    "importance": 2,
    "solvability": 5,
    "difficulty": 1,
-   "status": "In progress: the letter of 5 October 1642 is deciphered in part, 17 of 28 words (targets/armanni1642, Feng-Yi (Hamilton) Wang, PR #4712, 28 Dec 2026), with a key also found here on 23 Dec 2026. Seven codes are open; the letters in ASI, 4th ser., XII, have not been tried.",
+   "status": "In progress: the letters of 21 September and 5 October 1642 are deciphered in part, 23 of 34 words (targets/armanni1642; Feng-Yi (Hamilton) Wang, PR #4712, 28 Dec 2026; Alex4DB, issue #5918, 1 Jan 2027), with a key also found here on 23 Dec 2026. Some word codes are open.",
    "why": "The secretary of the papal nuncio Rossetti at Cologne in the long wait for the peace congress.",
    "score_note": "Short passages; not counted.",
    "verify": "The original was not seen; misprints are possible. The draft and any transcription are single machine-assisted passes and need a second reader.",
@@ -578207,7 +578219,8 @@
     "duplicates": "The words of the notice searched in the repository: only this lead and the two candidate files it came from",
     "verdict": "open"
    },
-   "repository": "bnf"
+   "repository": "bnf",
+   "outcome": "read: 11 of 12 cipher words (targets/lili1899, chikchikchak, PR #5953)"
   },
   {
    "id": 13132,
@@ -578315,7 +578328,8 @@
     "duplicates": "The words of the notice searched in the repository: only this lead and the two candidate files it came from",
     "verdict": "open"
    },
-   "repository": "bnf"
+   "repository": "bnf",
+   "outcome": "read in part: 11 of 15 cipher words (targets/lili1899, chikchikchak, PR #5953)"
   },
   {
    "id": 13135,
@@ -578369,7 +578383,8 @@
     "duplicates": "The words of the notice searched in the repository: only this lead and the two candidate files it came from",
     "verdict": "open"
    },
-   "repository": "bnf"
+   "repository": "bnf",
+   "outcome": "read: 15 of 19 cipher words (targets/lili1899, chikchikchak, PR #5953)"
   },
   {
    "id": 13136,
@@ -578423,7 +578438,8 @@
     "duplicates": "The words of the notice searched in the repository: only this lead and the two candidate files it came from",
     "verdict": "open"
    },
-   "repository": "bnf"
+   "repository": "bnf",
+   "outcome": "read: 14 of 17 cipher words (targets/lili1899, chikchikchak, PR #5953)"
   },
   {
    "id": 13137,
@@ -578477,7 +578493,8 @@
     "duplicates": "The words of the notice searched in the repository: only this lead and the two candidate files it came from",
     "verdict": "open"
    },
-   "repository": "bnf"
+   "repository": "bnf",
+   "outcome": "read: 13 of 17 cipher words (targets/lili1899, chikchikchak, PR #5953)"
   },
   {
    "id": 13139,
@@ -579687,24 +579704,24 @@
   },
   {
    "id": 13158,
-   "title": "Charles I, letter 'To our trusty and well beloved', Oxford, 26 April 1644: all in cipher, Nicholas's duplicate, no clue found by the editor",
+   "title": "Charles I to George, Lord Goring, Oxford, 26 April 1644: all in cipher, Nicholas's duplicate; deciphered in print in 1891",
    "year": 1644,
    "date": "26 April 1644",
-   "correspondents": "Charles I (duplicate made by Secretary Sir Edward Nicholas to be kept as a copy) → an unnamed recipient ('our trusty and well beloved')",
+   "correspondents": "Charles I (duplicate made by Secretary Sir Edward Nicholas to be kept as a copy) → George, Lord Goring",
    "place": "Oxford",
    "language": "English",
    "region": "England",
    "period": "1611-1650",
    "shelfmark": "Kew, The National Archives, SP 16/501, no. 96 (State Papers Domestic, Charles I, vol. DI, as cited by the calendar)",
-   "folio_note": "Calendar of State Papers, Domestic Series, Charles I, 1644 (ed. W. D. Hamilton, London 1888), vol. DI no. 96, p. 136 (checked on the page image, archive.org calendarofstatep0000will leaf n191): margin 'April 26. At our Court at Oxford'; entry '96. Letter from the King \"To our trusty and well beloved.\" This is a duplicate of the King's letter made by Sir Edward Nicholas to be kept as a copy.' Editor's note in italics: 'It is all in cipher, and no clue has been found to aid in deciphering it; should one subsequently be met with, the letter will be deciphered and printed at full in the Appendix at the end of the reign.' The cipher is not printed. The Addenda volume 1625-1649 (1897, archive.org cu31924091770341) was searched in its OCR for every cipher passage: it does not print this letter (it deciphers a different letter, Williams to Digby, p. 690, lead 2803).",
+   "folio_note": "Calendar of State Papers, Domestic Series, Charles I, 1644 (ed. W. D. Hamilton, London 1888), vol. DI no. 96, p. 136 (checked on the page image, archive.org calendarofstatep0000will leaf n191): margin 'April 26. At our Court at Oxford'; entry '96. Letter from the King \"To our trusty and well beloved.\" This is a duplicate of the King's letter made by Sir Edward Nicholas to be kept as a copy.' Editor's note in italics: 'It is all in cipher, and no clue has been found to aid in deciphering it; should one subsequently be met with, the letter will be deciphered and printed at full in the Appendix at the end of the reign.' The cipher is not printed; the clear text is in CSPD 1645-1647 (1891), p. lviii. The Addenda volume 1625-1649 (1897, archive.org cu31924091770341) was searched in its OCR for every cipher passage: it does not print this letter (it deciphers a different letter, Williams to Digby, p. 690, lead 2803).",
    "cls": "B",
    "importance": 3,
    "solvability": 2,
    "difficulty": 3,
-   "status": "Not printed; the calendar says the whole letter is in cipher and that no clue to it was found; the promised appendix decipherment does not appear in the 1897 Addenda (OCR search). No later decipherment found.",
-   "why": "A whole letter in the King's cipher from the Oxford court in the spring of 1644, kept as Nicholas's file copy; the calendar gives only the superscription 'To our trusty and well beloved', with no name, so the recipient is not known from the print. Royalist ciphers of 1644-46 are well studied (Digby, Culpeper, Rupert), so the key family may be identifiable.",
+   "status": "Read elsewhere: the 1888 calendar found no clue, but the letter was deciphered with keys supplied by Colonel J. S. Rothwell and printed in full in CSPD 1645-1647 (1891), supplement to the preface, p. lviii. One group of three numbers stays open there. Found by Alex4DB (issue #5916).",
+   "why": "A whole letter in the King's cipher from the Oxford court in the spring of 1644, kept as Nicholas's file copy; the 1888 calendar gives no recipient; the 1891 print names Lord Goring. Royalist ciphers of 1644-46 are well studied (Digby, Culpeper, Rupert), so the key family may be identifiable.",
    "score_note": "Length not stated ('all in cipher'). Royalist keys of 1644-45 held by the project (targets/rupert1645, targets/rupert key 118 / R8655, targets/sp106r931 and Lasry's SP 106 keys) were not tried (vet-only rule; no ciphertext seen).",
-   "verify": "Order or view SP 16/501/96 at TNA; transcribe the figures; compare with the Charles I / Nicholas / Digby / Rupert keys of 1644 (key 118 / R8655, Add MS 18983, Egerton 2550, Lasry's SP 106 keys) and with the June 1644 King's-household-to-Rupert key described by Macadam and Roy (The Seventeenth Century 36/4, 2021, doi 10.1080/0268117X.2020.1792337, not read) before treating it as unkeyed.",
+   "verify": "Nothing to solve. The original (SP 16/501/96) could settle the three numbers left open in the 1891 print.",
    "source": "Calendar of State Papers, Domestic Series, of the reign of Charles I, 1644 (ed. William Douglas Hamilton, London 1888)",
    "links": [
     {
@@ -579714,6 +579731,10 @@
     {
      "label": "Second scan of the same volume (cu31924091770309)",
      "href": "https://archive.org/details/cu31924091770309"
+    },
+    {
+     "label": "Decipherment, CSPD 1645-1647, p. lviii (leaf n61)",
+     "href": "https://archive.org/details/sim_great-britain-public-record-1625-1649-domestic-series_1645-1647/page/n61/mode/1up"
     }
    ],
    "access": "archive",
@@ -579735,7 +579756,7 @@
      "decode": "Local DECODE dumps (research/catalogue_harvest/decode: list.json, views*.jsonl) grepped for 'SP 16': no record; Charles I/Nicholas records there are BL Egerton 2550 (1646-58), other documents.",
      "tomokiyo": "Not checked directly; one web search returned the Cryptiana post 'Cipher letters to Charles I of England' (2023) as a title only, not opened (host outside this lane).",
      "lasry": "Lasry's SP 106 1645-46 keys are in targets/sp106r931; not tried on this letter (no ciphertext seen).",
-     "edition": "The calendar prints no decipherment and promises one 'in the Appendix at the end of the reign'; the Addenda March 1625-Jan. 1649 (1897, cu31924091770341) does not carry it: its 1644 section (nos. 174-202) has no April 26 entry, and its preface names only the Williams-Digby letter (p. 690) as a cipher it deciphered (checked by the second reader on the OCR). The 1648-49 volume was not checked.",
+     "edition": "The calendar prints no decipherment and promises one 'in the Appendix at the end of the reign'; the Addenda March 1625-Jan. 1649 (1897, cu31924091770341) does not carry it: its 1644 section (nos. 174-202) has no April 26 entry, and its preface names only the Williams-Digby letter (p. 690) as a cipher it deciphered (checked by the second reader on the OCR). The 1648-49 volume was not checked. Correction, 1 Jan 2027: printed in full in CSPD 1645-1647 (1891), p. lviii (issue #5916).",
      "literature": "Web searches (lane: Charles I cipher letter 27 [sic] April 1644 Oxford, trusty and well beloved, Nicholas duplicate, SP 16/501; second reader 25 Dec: 'SP 16/501' cipher King Oxford April 1644; Charles I cipher 26 April 1644 Nicholas duplicate deciphered; Tomokiyo Charles I's Cipher 1644) found nothing on this letter. Related only: Macadam and Roy, \"'Wilmot's blots' and Cavalier plots, June 1644\", The Seventeenth Century 36/4 (2021), on two June 1644 cipher letters to Rupert whose key was recently broken (abstract seen, article not read; whether it touches SP 16/501 no. 96 not checked)."
     },
     "key_check": "No key held for this letter; royalist keys of 1644-45 exist (key 118 / R8655 in targets/rupert, targets/rupert1645, SP 106, Add MS 18983, Egerton 2550) but no ciphertext was seen to test (vet-only rule).",
@@ -579760,7 +579781,8 @@
     ]
    },
    "hunt_lane": "print7",
-   "repository": "tna"
+   "repository": "tna",
+   "outcome": "read elsewhere: Calendar of State Papers, Domestic, 1645-1647 (1891), supplement to the preface, p. lviii (Rothwell)"
   },
   {
    "id": 13159,

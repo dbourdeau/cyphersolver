@@ -1,8 +1,8 @@
 # Lt. Col. A. López Manzano to Gen. Cándido Aguilar, 16 February 1916 ("Clave 43") (`lopezmanzano1916`)
 
-Status: read in part (every gap is blocked from outside). 80 of 89 cipher words come straight from the key. Nine have a slip (últimamente (first time), Hernández, Lechuga, Carvallo, he, tenido, por, y, individuos); all but the first are confirmed by Tejeda's own telegram, deciphered at the time (PDF pp. 156-159). All 436 numbers have a value. Permutation control: `Z = +8.76`, `0/5000`.
+Status: read in part (every gap is blocked from outside). Two telegrams: 16 February 1916, 80 of 89 cipher words, read; 13 March 1916, 19 of 26, read in part (see "Added on 1 January 2027"). In the first 80 of 89 cipher words come straight from the key. Nine have a slip (últimamente (first time), Hernández, Lechuga, Carvallo, he, tenido, por, y, individuos); all but the first are confirmed by Tejeda's own telegram, deciphered at the time (PDF pp. 156-159). All 436 numbers have a value. Permutation control: `Z = +8.76`, `0/5000`.
 
-Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+Class since 1 Jan 2027: **read in part**. By the thresholds of README Conventions the telegram of 16 February is read (at least 75% of the cipher words), and the one of 13 March, added the same day, is read in part; a folder takes the state of its lowest text. Lines that cite the 95% bar are older.
 
 - **Catalogue:** `#13044`
 - **Archive:** Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.5/317, vol. 1, PDF p. 171 (Memórica México).
@@ -41,9 +41,22 @@ Nine words carry a slip against the key. In two of them the sheet repeats letter
 
 - none: 404 of the 436 numbers on p. 171 were compared with the scan by an AI agent (review of PR #4703) and none differs. The doubt about the name *Lucero* is on the other sheet: the pencil letters on Tejeda's p. 159 look like *lusirua*.
 
+## Added on 1 January 2027 (issue #5913)
+
+A second telegram of López Manzano in Clave 43, of 13 March 1916, on exp. XI/481.5/75. It is **read in part**, 19 of 26 cipher words (73.1 %), so the folder as a whole is now "read in part". With key_clave43.tsv alone it is 14 of 26. On this sheet 39 is also *e* (three words), 11 is also *s* (four words) and 98 is *z*; Bernardo Montalvo had these values in his table of the sheet. They are in [key_clave43_p116.tsv](key_clave43_p116.tsv) and are used for this telegram only. Three of 111 numbers differ from his copy (02 and 08, 32 and 33, 05 and 85).
+
+| Telegram | Signs | Cipher words | Sure | Open | Texts |
+|---|---|---|---|---|---|
+| 13 March 1916, Lt. Col. A. López Manzano, Veracruz, to Venustiano Carranza, Querétaro, Irapuato or wherever he may be, XI/481.5/75, PDF p. 116 | 111 | 26 | 19 | 7 | [signs](transcription_75-p116.txt), [reading](reading_75-p116.md), [English](translation_75-p116.md), [scan](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_5_75.pdf#page=116) |
+
+**13 March 1916.** With Generals Jara and Urquizo he is preparing the defence of Veracruz; they protest that they will do their duty. First read by Bernardo Montalvo (Zenodo 10.5281/zenodo.25734115, N0787). 39 = e, 11 = s and 98 = z are second values on this sheet, already in Bernardo Montalvo’s table of it. Open: acuerdo, Grales, defensa, en, cumplir, nuestro, deber.
+
+Transcription, readings and English: tox5tox5, [issue #5913](https://github.com/dbourdeau/cyphersolver/issues/5913), with Claude (Anthropic), CC BY 4.0. The lead stood in a sweep of Daniel Bourdeau. Here the key was applied again by program, every word was counted again (`verification/words_5913.tsv`), and accents, capitals and punctuation were added to the Spanish. The sheet was not opened here. No person has checked these texts.
+
 ## Remaining gaps
 
 - The nine words above - blocker: no-key-material: the slips stand on the sheet. Tejeda's telegram confirms all but *últimamente*, but it is a parallel text and not a copy, so they count as holes.
+- acuerdo, Grales, defensa, en, cumplir, nuestro, deber (13 March 1916) - blocker: no-key-material; the signs as copied do not give the word
 
 ## Escalation
 

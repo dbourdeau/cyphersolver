@@ -224,6 +224,36 @@
         "source": "https://archiviodistatofirenze.cultura.gov.it/archividigitali/riproduzione/?id=577751&ua=426",
         "notes": "Every figure row of the indicated faces. Unknowns are estimated places. See sources.tsv for all faces and witnesses.tsv for the variants."
       }
+    },
+    {
+      "id": "122",
+      "read": "read",
+      "shelfmark": "Archivio di Stato di Firenze, Mediceo del Principato 426, c. 122r-v",
+      "year": 1554,
+      "date": "no date; most likely May 1554",
+      "country": "Papal States",
+      "route": "no names on the leaf; most likely an enclosure of the bishop of Pavia to Cosimo I",
+      "language": "Italian",
+      "cleartext_in_document": "none",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "No decipherment with the text."
+      },
+      "length": {
+        "tokens": 1370,
+        "distinct": 50,
+        "unit": "code groups",
+        "measured": true,
+        "file": "mdp426_122/transcription_122.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://archiviodistatofirenze.cultura.gov.it/iipsrv/iipsrv.fcgi?IIIF=/data/iip-data/asfi/mdp_carteggio_universale/426/0250_C_0122_R.ptif/full/2000,/0/default.jpg and https://archiviodistatofirenze.cultura.gov.it/iipsrv/iipsrv.fcgi?IIIF=/data/iip-data/asfi/mdp_carteggio_universale/426/0251_C_0122_V.ptif/full/2000,/0/default.jpg",
+        "image_quality": "good",
+        "notes": "Copied from the images by the contributor (issue #5840). A full stop after a pair is a dot written over it. The review did not see the leaf: the project does not fetch images from this archive by script."
+      }
     }
   ],
   "system": {
@@ -277,7 +307,7 @@
       "OpenAI Codex (May collation, image readings, edition, replay and translation)"
     ],
     "first_date": "2026-12-12",
-    "last_date": "2026-12-30"
+    "last_date": "2027-01-01"
   },
   "solution": [
     {
@@ -343,6 +373,15 @@
       ],
       "what": "Recounted under the PR #4889 / #4993 clear-copy rule (recount.py --check, clear_words_2026-12-30.tsv). 327 additional words stand inline at the matching places in the six contemporary Florentine chancery slips (texts/{263,643,136,160,502,505}/slip.txt), moving the folder from 1,234 of 1,602 (77.03%, 368 holes) by the key alone to 1,561 of 1,602 (97.44%, 41 holes): 263 57/59, 643 356/362, 136 401/407, 160 436/447, 502 74/76, 505 221/228; unslipped 287 stays 16/23 (7 holes). All interlinear clerk insertions (<...> and unmarked caret 160:293), uncertain (?) words, wording/preposition variants, 643:78 (il from misread 37), and scan catch 160:159 (strike-out through 'la' crossing 'V.') stay open. 40 random counted places (seed 1229) plus 6 interlinear/caret places were checked on local SHA-256-verified ASF scans (39 of 40 sampled confirmed inline). Transcription, key, decryption, state, and reading_review are unchanged.",
       "result": "worked"
+    },
+    {
+      "date": "2027-01-01",
+      "kind": "sibling key",
+      "what": "MdP 426 c. 122r-v (issue #5840), 1,370 signs, read by the contributor with DECODE R6073: 281 of 338 cipher words. All letter values are those of key.tsv; of the word codes 37, 52 and 53 differ, and the values of this folder read better.",
+      "result": "worked",
+      "technique": [
+        "key matching"
+      ]
     }
   ],
   "outcome": {
@@ -396,6 +435,11 @@
         "label": "Two bare rows in 391 with the table reconstructed from 424",
         "method": "key recovered based on adjacent plaintext",
         "extent": "partial"
+      },
+      {
+        "label": "MdP 426 c. 122, no decipherment, with the same table",
+        "method": "read with known key",
+        "extent": "partial"
       }
     ],
     "contribution": [
@@ -414,8 +458,11 @@
     "fraction_read": 0.974407,
     "fraction_read_unit": "words",
     "fraction_read_method": "measured",
-    "fraction_read_source": "recount.py --check (30 Dec 2026, PR #4889 rule): 1,561 of 1,602 cipher words (97.44%, 41 holes) across the seven texts with the six contemporary Florentine chancery slips (texts/{263,643,136,160,502,505}/slip.txt; clear_words_2026-12-30.tsv): 1,234 of 1,602 (77.03%, 368 holes) by the key alone (texts/*/words.tsv, primary values of key.tsv) plus 327 inline slip words (unslipped 287 stays 16 of 23). Each space-delimited word between double brackets in reading_it.txt counts once.",
-    "key_file": "key.tsv",
+    "fraction_read_source": "recount.py --check (30 Dec 2026, PR #4889 rule): 1,561 of 1,602 cipher words (97.44%, 41 holes) across the seven texts with the six contemporary Florentine chancery slips (texts/{263,643,136,160,502,505}/slip.txt; clear_words_2026-12-30.tsv): 1,234 of 1,602 (77.03%, 368 holes) by the key alone (texts/*/words.tsv, primary values of key.tsv) plus 327 inline slip words (unslipped 287 stays 16 of 23). Each space-delimited word between double brackets in reading_it.txt counts once. MdP 426 c. 122 (281 of 338 by the key alone, mdp426_122/, 1 Jan 2027) is not in these figures.",
+    "key_file": [
+      "key.tsv",
+      "mdp426_122/key.tsv"
+    ],
     "texts": [
       {
         "doc": "287",
@@ -590,6 +637,28 @@
         "read_share": 0.9692982,
         "note": "221 of 228 (96.9%, 7 holes) with contemporary slip texts/505/slip.txt (clear_words_2026-12-30.tsv); 178 of 228 (78.1%, 50 holes) by the key alone (words.tsv).",
         "contemporary": "texts/505/slip.txt"
+      },
+      {
+        "doc": "122",
+        "label": "Information on a way into Siena, MdP 426, c. 122r-v, about May 1554",
+        "transcription": "mdp426_122/transcription_122.txt",
+        "decryption": "mdp426_122/decryption_122.txt",
+        "reading": "mdp426_122/reading_122.md",
+        "translation": "mdp426_122/translation_122.md",
+        "language": "it",
+        "state": "read",
+        "read_share": 0.8314,
+        "cipher_words": 338,
+        "holes": 57,
+        "summary": "An agent who has come from Siena tells of a way into the town: an iron grating near the monastery at la Giustizia, and a single sentry. Three men abreast could get in there. He names the opponents.",
+        "note": "281 of 338 cipher words as the key gives them.",
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #5840 (AI agent, for the maintainers); not a person",
+          "reader_kind": "model",
+          "date": "2027-01-01",
+          "note": "The recto tells a connected story; the verso breaks up from line 7."
+        }
       }
     ],
     "gaps": [
@@ -622,6 +691,11 @@
         "item": "ASF SIVol3 nos. 58 and 59",
         "blocker": "needs-physical-access",
         "detail": "DECODE restricts full resolution even after sign-in. The 200 × 266 previews do not permit a comparison of values."
+      },
+      {
+        "item": "MdP 426 c. 122: 57 words",
+        "blocker": "illegible",
+        "detail": "wrong or unclear signs, a fold at the edge of the leaf; from line 7 of the verso the text breaks up"
       }
     ],
     "credits": [
@@ -642,6 +716,13 @@
         "role": "solution",
         "date": "2026-12-12",
         "note": "Table reconstruction, connections across the correspondence and partial application to 391 with AI assistance."
+      },
+      {
+        "who": "ennaimi",
+        "role": "new cipher with solution",
+        "date": "2027-01-01",
+        "note": "Yassin En Naimi (GitHub: yakinopilsindaco), with Claude: MdP 426 c. 122 copied and read with DECODE R6073; R6054 and R6073 compared (issue #5840, CC BY 4.0).",
+        "source": "https://github.com/dbourdeau/cyphersolver/issues/5840"
       }
     ]
   }

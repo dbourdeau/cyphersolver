@@ -1,0 +1,4 @@
+# Reading of Telegram of Jewett to Evans, about 1 November 1923 (The Indianapolis Times, 29 January 1924, p. 4), word by word as the key gives it
+# { } = clear text; [ ] = a letter or word that the key does not give for the signs as they stand, or that is not certain. Accents, capitals, stops and word division are added; u and v, i and j are one letter.
+
+Extra edition papers tonight [t]ell[s] [s]tory of funds bei[ng] sent to Oklahoma an[d] that you stated Walton had been obligated. Thi[s] is interesting, comming just as trial is sta[r]ting in senate. Papers here ar[e] a shooting hard at the legi[slat]ure to force anti Klan [r]egistration. So far we have succeeded through care[f]ul tactics to avoid any [r]egistration. Beleive that we will succeed unless [u]nforseen compl[ic]ations arise. {Jewett.}

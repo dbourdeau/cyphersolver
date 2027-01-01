@@ -1,57 +1,88 @@
-# The Breisach inspection report, 18 August 1634
+# Two commissioners at Breisach, 18 August 1634
 
-The writers report that officials wanted them to show their instructions. On scan 703 the cipher gives *les mostrasemos la instrucion*, “we should show them the instruction.” The surrounding ordinary Spanish supplies *en querer que*, “in wanting [us] to.” Philipp Ruppert records the other side of the same dispute. The Margrave of Baden complained on 3 August that the commissioners would only read their instructions aloud. [Manuscript, scan 703](https://www.digitale-sammlungen.de/en/view/bsb00116454?page=703) · [Ruppert, p. 344](https://books.google.com/books?id=t_gtAAAAYAAJ&pg=PA344)
+**Status: read.** 692 of 878 cipher words (78.8%), 31 December 2026. The letter reads as connected Spanish from beginning to end, with gaps, and every gap is blocked from outside (see Remaining gaps).
 
-München, Bayerische Staatsbibliothek, Clm 10406, n. 215, ff. 193r–198r (scans 697–707). Karl Halm catalogued the enciphered report from Breisach. The raw transcript on scan 707 gives *Ant. Cristiani*. A second inspection suggested *Ant. Cristanell[o?]*. The Italian signature remains doubtful, the other signature is unresolved, and the recipient is addressed by honorific only. [First page](https://www.digitale-sammlungen.de/en/view/bsb00116454?page=697) · [Signatures](https://www.digitale-sammlungen.de/en/view/bsb00116454?page=707) · [Halm, Cam. 56, n. 215](https://www.digitale-sammlungen.de/en/view/bsb11184610?page=145)
+München, Bayerische Staatsbibliothek, [Clm 10406, n. 215](https://www.digitale-sammlungen.de/en/view/bsb00116454?page=697), ff. 193r-198r (scans 697-707). Eleven pages in Spanish, about two fifths of them in cipher, to a correspondent addressed only as *V.S. Ill.ma*. The cipher is numerical: rows of five syllables, single letters with homophones, and code numbers and signs for names and words.
 
-## What the key gives
+[Spanish](aymeloglu/reading.es.md) · [English](aymeloglu/translation.en.md) · [Key](aymeloglu/key.tsv) · [Decryption](aymeloglu/decryption.txt) · [Transcription](aymeloglu/transcription.txt)
 
-The Spanish and English give the whole report in manuscript order: the clear Spanish as transcribed, the 421 cipher words that the key supports in bold, and […] for unread cipher, codes and losses. A few passages read with the clear text around them, such as the instruction passage on scan 703 (*en querer que les mostrasemos la instrucion*) and *todas las menudencias* on 699. Elsewhere the supported words stand alone between unread stretches. Of their 241 runs, 30 have clear Spanish directly on both sides, 126 on one side and 85 on neither. The report is therefore decoded, not read. [Spanish](reading_es.md) · [English](translation_en.md) · [Runs with locators](decryption.tsv)
+## Who did what
 
-A supported word is a complete-looking item whose letters all come from consecutive, non-doubtful signs of grade A or B. Of 443 complete-looking items, 421 match exactly after spelling normalization, five involve a weaker or doubtful sign, and seventeen have no exact alignment. An earlier count of 470 of 722 items counted pieces on opposite sides of some lacunae separately. An exact letter match does not prove a word boundary. Measured in tokens, 883 of the 2,144 cipher tokens (2,030 ordinary signs and 114 codes) lie inside the 421 words, 41%. That is the share with a supported value, not the share read as sense.
+**Craig Vander Galien** found the letter, transcribed it, recognised the cipher as rows of five syllables and recovered most of the key (11 December 2026, 421 words, decoded but not read). The search of the Breisach literature, the catalogue and the printed correspondence is also Vander Galien's. That work is kept as published: [notes](NOTES_vandergalien.md), [Spanish](reading_es.md), [English](translation_en.md), [key](key.tsv), [transcription](transcription.tsv), and its replay in `replay_vandergalien.py`.
 
-## The numerical key
+**Andrew Aymeloglu** (31 December 2026) made a new transcription, corrected the key and read the letter. Everything from this stage is in [`aymeloglu/`](aymeloglu/). It starts from Vander Galien's key. Two things changed it:
 
-The report uses five-vowel syllabic rows, single letters with homophones, and separate crossed or longer codes. For example, the fitted plain 70–74 row gives *ca, ce, ci, co, cu*, where attested. A dot following a figure in the transcription represents a mark underneath it. In the independent comparison files the dot precedes the number. Unattested cells are conjectural. Galende Díaz describes other Spanish tables of this general design under Philip IV. Their numerical assignments differ. [Proposed key and grades](key.tsv) · [Galende Díaz](https://dialnet.unirioja.es/descarga/articulo/6561357.pdf)
+- In the first transcription a 2 with a mark underneath is regularly taken for a 7: 20, 25, 27, 28 and 82 for 70, 75, 77, 78 and 87, and likewise 32 and 62 for 37 and 67.
+- With those figures corrected the whole table runs in alphabetical order, which fixes the values that were open or wrong.
 
-A single-letter model failed. Spanish language-model fits to the numerical runs recovered syllabic values without a lexical crib. The first solver had seen the whole manuscript when choosing the cipher family. The split-half test therefore measures transfer of fitted values within a known family. Eight consonant series agreed across the two ordinary half-fits. The later reading key pinned fourteen series. Grade A indicates a replicated series, B a stable value in the selected fits, and C a weaker value. These are model-based grades.
+The same edition is at [aaymeloglu/unsolved-ciphers](https://github.com/aaymeloglu/unsolved-ciphers/tree/main/breisach-1634).
 
-A second reader transcribed scans 699 and 704 before seeing the first transcription, assignments or reading. The reviewer knew the five-vowel hypothesis and later consulted the model specification. The two-page fit agreed with 24 of 43 comparable within-series values. Expanding it to all eleven pages gave 58 of 63. On those two pages the independent transcription and two-page key reproduced 40 of 114 eligible unmarked word items. The expanded key gave 99 of 114. [Word comparison on scans 699 and 704](two_page_word_checks.tsv) The evidence for the cipher system is stronger than for any proposed complete key. [Independent assignments](independent_keys.tsv) · [Two-page comparison](two_page_comparison.tsv)
+## What the letter says
 
-## Statistical test
+The writers put the order for a general inspection of the stores to the council at Breisach. Nobody supports it. The members say that it harms their reputation, blame sinister reports, and warn that the townspeople will stop laying in stores. The Statthalter says that he and his brother have spent a great deal, and that if he is not repaid the 2,000 florins he gave to the mint he will ask for a passport and leave.
 
-The test runs on the whole cipher text with the whole key. Every ordinary sign takes its key value, grades A, B and C alike, and doubtful figures take the value of their transcribed label. Codes, losses and clear Spanish break the sequence. On 2,030 tokens of 145 types the key scores −2.084 per letter under the Golden Age Spanish letter model. Random keys of the same structure score −3.616 (z 11.5). Keys annealed onto the shuffled ciphertext reach at best −2.441 (z 13.9 above their mean), and the same annealer on the real text from a random start reaches −2.416. The verdict is a pass. The key was fitted to this letter, so this is not a held-out test. It shows that the whole key gives more Spanish-like letter sequences than a key fitted to shuffled text can. The earlier test on the 421 chosen words is withdrawn. [Test input](validation.tsv)
+The inspection finds almost nothing: in the house of the *Schamburges* 40 *somas* of wine and 50 measures of grain, and in the townspeople's houses nothing of importance, "for they must have hidden it all". The letter supposes that the stores were sold, hidden, or are being brought out little by little. A raid near Colmar has brought in 515 cows, which gives meat for more than two months. The commissioners refuse to put the money they hold into the garrison's chest. The writer, who passes here from "we" to "I", sums up the quarrels among the chief men, thinks none of them has knowingly done wrong, and asks for someone who knows the language to take over.
 
-## Replaying the reading
+*Schamburges* is probably the Schauenburg family; the letter itself does not explain it. Vander Galien found the other side of the quarrel in print: on 3 August the Margrave of Baden complained that the commissioners would only read their instructions aloud ([Ruppert, p. 344](https://books.google.com/books?id=t_gtAAAAYAAJ&pg=PA344); cited from the first notes, the page was not seen again).
 
-In the word list, an identifier such as 703.02.0 gives the scan, physical line and zero-based position on that line. Offsets start at zero and exclude the end position. A word can begin or end inside a syllable. The replay checks every admitted letter against its sign, grade and doubt flag. It rebuilds the Spanish text page by page from the transcription and the word list, and checks that the English has the same pages and the same […] marks. It also recounts the runs and the unread signs given here. [Transcription](transcription.tsv) · [421 word positions](words.tsv) · [Replay script](replay.py)
+Two men sign ([scan 707](https://www.digitale-sammlungen.de/en/view/bsb00116454?page=707)): one under an Italian subscription, *Ant. Christanell[?o]*, the ending doubtful, and one under a Spanish subscription, whose name is not read.
+
+## The key
+
+`:` after a number means a dot or dots written underneath (a final full stop in the first transcription).
+
+| Numbers | Value |
+|---|---|
+| 1-12 | vowels: 1-2 e, 3-4 i, 5-6 o, 7 u, 9-12 a |
+| 13-64, no mark | single letters in alphabetical order: 13-14 b, 15-16 c, 17-18 d, 19-21 e, 22 f, 23 g, 25-28 i, 31-32 l, 33-34 ll, 35-36 m, 37-38 and 40 n, 39 ñ, 41-42 o, 43-44 p, 45 q, 47-48 and 50 r, 51-52 s, 53-54 t, 55-56 u, 59-61 y, 64 j |
+| 65-99, no mark | rows of five, *a e i o u*: 65 b, 70 c, 75 d, 80 f, 85 g, 90 h, 95 ch |
+| 10-49, marked | rows of five, *a e i o u*: 10 l, 15 m, 20 n, 25 r, 30 s, 35 t, 40 x, 45 z |
+| 50-64, marked | rows of five: 50 al el il ol ul, 55 am em im om um, 60 an en in on un |
+| 81-84, marked | 81-82 que, 83-84 de |
+
+A few places in the rows do not occur in the letter and are left out of the key file. Six signs stand for words that the sentences fix, each at every place it stands: 125 *enemigo*, +41 *por*, +43 *para*, +48 *aqui*, +119 *grande*, +135 *dinero*. Now and then plain letters stand among the numbers; they carry an apostrophe in the transcription.
+
+## How the words are counted
+
+The words written in cipher stand between ⟦ and ⟧ in the Spanish. A word is a hole when it is a code without a value, has a lost or doubtful sign that its sense needs, is spelled as something else by the key, or rests on a second reading of a sign (`*`, six words). `python3 targets/breisach1634/replay.py` prints the count. `docs/_replay.py` compares every cipher word with the key's output; each difference stands in brackets or carries the star.
+
+The key was fitted to this letter, so no test on the letter is independent of it. The whole cipher text passes the project's statistical test (`outcome.validation`; [input](aymeloglu/validation.tsv)). As a second check, 38% of the letters fall in Spanish words of five letters or more; sixty tables of the same build with their values dealt at random give 2.2% on average and 4.9% at best.
+
+`docs/_check_reading.py` scores the Spanish at 0.34 clean sentences. More than half of the words it does not know are not gaps but plain words missing from its list or in the spelling of 1634 (*resistieron*, *propusimos*, *hauiendo*, *diziendo*). Counting only the marked holes over the same sentences, 134 of 195 are clean.
 
 ## Transcription doubts
 
-- At 699.02 the second reader saw dotted 16 where the revised transcription leaves a loss at the line end. The proposed word spanning the break is omitted.
-- At 704.22 a disputed underdotted sign can begin a different reading of the passage. The edition retains the gap.
-- At 704.26 the independent copy has dotted 26 where the first has dotted 76. Both emit *re* under this key. The word alone cannot decide the numeral.
-- The crossed groups read as +103 or +163, and +108 or +106, differ between the two copies. They remain unidentified. The transcription’s raw and doubt columns preserve further doubtful signs and lost digits.
+Two AI readers took the numbers from enlarged strips of the scans without seeing the key, each other's work or the first transcription, and a third read the 108 lines where they differed. The transcription takes the majority and keeps the other readings after a slash; words in clear, and lines where all three differed, were settled by eye from the image with the key known. All places with a second reading are in [`doubts.tsv`](aymeloglu/doubts.tsv). A blind reading of twelve random lines by another model (Google Gemini) agreed on 157 of 161 signs, and none of the four differences touches a word counted as read.
+
+- 110/'uo (697-05) - read: uo in *fauor* (probable); checked: image, decode, transcription; one reader notes that 110 is written like the plain letters uo
+- 31:/38: (698-04) - read: to in *esto* (probable); checked: image, decode, transcription; weak on the image, one reader offers 38:
+- 11/'ie (699-24) - read: ie in *caiera* (probable); checked: image, decode, transcription; two readers offer the plain letters
+- 34:/34 (700-02) - read: ll in *uillanos* (probable); checked: image, decode, transcription; one dot only, one reader offers 34
+- +13_/+135 (702-18) - read: *dinero* (probable); checked: image, decode, transcription; the last figure is in the binding, one reader offers 135
+- 12:/13: (703-22) - read: *lo* (probable); checked: image, decode, transcription; cramped at the edge of the page, one reader offers 13:
+- 48/43 (706-07) - read: p in *reputaciones* (a hole); checked: image, decode, transcription; the image favours 48, one reader offers 43
+- 81/81: (697-12) - read: *fe* where the sense wants *que* (a hole); checked: image, decode, transcription; no mark is visible under 81
+- 7 with a bar (698-09, 702-12, 705-18) - read: no value (holes); checked: image, decode, transcription; the sense wants *para* at all three
+- the 52 words whose signs are present and spell something else or break off - read: holes; checked: image, decode, transcription; each was looked at again on the enlarged scan on 31 December 2026 and the figures stand as transcribed
 
 ## Remaining gaps
 
-Every unread stretch is marked […] in the texts, and the transcription locates each sign.
+186 cipher words, each marked in the Spanish and the English.
 
-- **Signs with grade A or B values outside the supported words (1,016 signs in 306 runs).** The key gives them letters, but the letters do not divide into Spanish words that fit the clear text. Some values are probably wrong, or the system has homophones the key does not hold. Plain 90–94 and several single-letter values are the least secure. Blocker: the only check on a value is the Spanish it gives in this one letter. A second text in the same key or a contemporary decipherment would test the values, and none is known (see Escalation).
-- **Grade C values (112 signs) and doubtful figures (19 signs) outside the words.** They are left out by rule. Blocker: a C value rests on one fit and cannot be confirmed from this letter alone; the doubtful figures are unclear on the only available copy, a black-and-white microfilm scan.
-- **Codes (114 occurrences of 57 groups).** The crossed and longer codes, such as +99 (10 times) and +150 (8), stand for names and words. None has a value. The wording on scan 704 does not warrant assigning names to +99 or +150 or translating the damaged verb there as an accusation. Blocker: no key or decipherment is known, and the clear Spanish does not identify them.
-- **Losses (148).** Figures are lost at line ends and in the gutter. Blocker: the original in Munich has not been seen; the microfilm scan is the only copy online.
+- 85 words written as a code number or drawn sign without a value (47 different ones, such as 204, +99, +150, +151, +163, X and #) - blocker: no-key-material; they stand for people, offices and places, no code list or other letter in this cipher is known, and the sentences do not fix which name is meant
+- 63 words that lose signs in the binding, at the ends of lines on the left-hand pages (698, 700, 702, 704, 706) - blocker: needs-physical-access; the figures are hidden in the fold on the only scan, and the volume would have to be opened flat in Munich
+- 30 words away from the binding whose figures do not give the word - blocker: illegible; in most the signs are clear and spell something else (*isestieron*, *homcre*, *juttifican*: slips of the clerk), in four the word rests on a second reading of an unclear sign, and in two a sign is lost; the scan decides none of them
+- 8 words with a number that has no value in the key (72:, 73:, 75:, 76:, 79: and the 7 with a bar) - blocker: no-key-material; each stands too seldom in this one letter for a value to be tested
 
 ## Escalation
 
-- **Other letters by the same writers.** Halm's catalogue of the Camerariana (1874) was searched in full text for Breisach, the signatures (Cristiani, Cristanello), Saavedra, Spanish letters and the Spanish commanders of 1633–1634. N. 215 is the only Breisach letter of 1634 and the only item by these writers. The other Breisach items are of 1639. Halm notes no key, copy or decipherment for n. 215, and pieces 206–216 of the volume hold none. [Halm, Cam. 56](https://www.digitale-sammlungen.de/en/view/bsb11184610?page=145)
-- **Saavedra correspondence.** The edition is Quintín Aldea Vaquero, *España y Europa en el siglo XVII: correspondencia de Saavedra Fajardo* (CSIC, 1986–2008). Volume I (1631–1633) is in partial view and ends before this letter. The volumes for 1634, II (*La tragedia del Imperio: Wallenstein, 1634*) and III (*El Cardenal Infante en el imposible camino de Flandes, 1633–1634*), have no preview. Google Books and HathiTrust did not allow searches inside them, and full-text searches for Brisac with *visita*, Cristiani and Saavedra found nothing relevant. Halm lists no Saavedra item in the Camerariana. Blocker: a library copy of volumes II and III is needed. [Volume I](https://books.google.com/books?id=HL06BdjN04UC)
-- **DECODE, Tomokiyo and Lasry.** DECODE (as harvested in this repository, with the update queue), Cryptoole and HCPortal have no record of the letter. Satoshi Tomokiyo's list of unsolved ciphers and George Lasry's list have no match for Breisach, Brisach, Clm 10406, Camerarius or Cristiani.
-- **Published keys.** No published table matches this one; the Philip IV tables in Galende Díaz have other numbers (see The numerical key).
-- **Recipient's papers.** A clear copy or decipherment would most likely be among the recipient's papers. The recipient is addressed only as *V.S. Ill.ma* and is not identified, so no archive can be named.
+- [x] siblings: Vander Galien searched Halm's catalogue of the Camerariana. N. 215 is the only Breisach letter of 1634 and the only item by these writers ([Halm, Cam. 56](https://www.digitale-sammlungen.de/en/view/bsb11184610?page=145)). DECODE, as harvested here, has no record of it.
+- [x] clear-pages: Halm notes no key, copy or decipherment for n. 215, and pieces 206-216 of the volume hold none (Vander Galien). The eleven pages carry no decipherment between the lines.
+- [x] known-keys: no published table matches; the Philip IV tables in Galende Díaz have other numbers (Vander Galien). Cryptoole, HCPortal and the lists of Tomokiyo and Lasry have no match.
+- [x] print: Vander Galien searched Halm, Ruppert and the Saavedra Fajardo correspondence (the 1634 volumes have no preview and were not seen). On 31 December 2026 three phrases of the new reading and the signature with Breisach or Brisach and 1634 were searched in Google Books and the full texts at archive.org; nothing from this letter was found.
+- [x] key-rebuild: the table was rebuilt from the corrected figures and runs in alphabetical order, which leaves no open place among the numbers that occur often.
+- [x] retry: the whole letter was read again with the corrected key, and the 52 words with their signs present were compared again with the scans.
 
-## Prior work
+## Tools
 
-Searches of Cyphersolver, Google Books and Zenodo under “Clm 10406”, “Camerariana”, “Breisach”, “Brisach” and phrases from the report found Halm's notice, other Camerariana letters and historical accounts. The closest Cyphersolver manuscript in this volume is n. 206, a different letter dated 1633. Ruppert's account of the inspection and provisioning dispute predates this reading. Searches located no edition of the 18 August report. Unindexed copies remain possible. [Ruppert, pp. 343–347](https://books.google.com/books?id=t_gtAAAAYAAJ&pg=PA344)
-
-Craig Vander Galien directed the work and takes responsibility for this contribution. AI tools (Claude, Codex and Gemini) performed the transcription, key reconstruction, translation and checks. The digitized manuscript is credited to München, Bayerische Staatsbibliothek. Its IIIF manifest carries the Public Domain Mark 1.0. [BSB manifest](https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00116454/manifest)
+Anthropic Claude made the transcription, key, reading, translation and checks of the second stage, directed by Andrew Aymeloglu. Google Gemini reviewed them in two separate runs; its review changed 83 with a mark from *por* to *de* (all twenty places), several word divisions, the signatures and about fifteen places in the English. No person has checked the signs against the images. The tools of the first stage are named in its notes. The scans are credited to the Bayerische Staatsbibliothek and carry the [Public Domain Mark 1.0](https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00116454/manifest); they are linked, not copied.

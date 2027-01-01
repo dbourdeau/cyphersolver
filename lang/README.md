@@ -83,7 +83,11 @@ Always normalise candidate plaintext with the same scheme as the model (`models.
 
 The `nl` word list of `docs/_check_reading.py` also has the words of `nl-1670-prose` (Dutch political and diplomatic prose of 1650-1700, `python -m lang.build_nl1670`). Run that after any `--build-lexicons` that rewrites `nl`. `lang/lexicons/borrowed/nl.json.gz` is the former list, the only one a sentence of another language may borrow.
 
+The `es` word list has the words of `es-1600-documents` in the same way (Spanish letters, reports and acts of 1480-1650, `python -m lang.build_es1600`; former list in `lang/lexicons/borrowed/es.json.gz`). Run that after any `--build-lexicons` that rewrites `es`. With the longer list some short Portuguese and Italian files are taken for Spanish; for those, read the language in the output before the verdict.
+
 **"Marginal" on a text without spaces is not evidence of a reading.** With the longer list, random text made of Dutch four-letter runs comes out "marginal" in 25 of 30 cases (4 of 30 before), and a Dutch text with one pair of letters exchanged in 44 of 127 (16 before); figures from the review of #3419. The German, French and Italian lists do the same. With spaces between the words, all these controls still fail. For Dutch, cite the verdict given with the present list (since #3419), not an older one.
+
+The `pt` word list has the words of `pt-documents` as well (Portuguese letters, diplomatic papers and reports, `python -m lang.build_pt1900`; former list in `lang/lexicons/borrowed/pt.json.gz`). Run that after any `--build-lexicons` that rewrites `pt`. Some unspaced Spanish output is taken for Portuguese with it; read the language in the output before the verdict.
 
 ## Known gaps
 

@@ -5,7 +5,7 @@ import importlib.util
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
-SUBS = ['letters2-5']
+SUBS = ['letters2-5']  # guerra1555/ has its own decode.py, which checks every word against its key
 DIVIDED = False
 POLYPHONY = {}
 SOURCES = {'key letters2-5': 'letters2-5/key.tsv', 'transcription letters2-5': 'letters2-5/transcription.txt', 'reading letters2-5': 'letters2-5/reading.md'}

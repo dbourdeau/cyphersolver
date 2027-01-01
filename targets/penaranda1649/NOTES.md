@@ -87,3 +87,7 @@ The count of letter E is unchanged (850 of 897): the rule that fixes it does not
 A K2 + K2b baseline on a fresh letter of the same series under a new PREREG; a gloss that settles 74, 57, 58, 59 and 26; a second reader of the held-out transcription.
 
 Prepared with Claude agents.
+
+## Another witness: AHN ESTADO,1152 (1 January 2027)
+
+Images 3-8 of AHN ESTADO,1152 (PARES 7326432, Peñaranda to Castel Rodrigo) carry this cipher with a decipherment of the time in the margin (`research/estado1152_penaranda`, Brice Dudout, #5863). The K2c table, unchanged, gives 291 of 328 places on lines 4-23 of image 8 (review count; 294 of 381 on the whole page, where the margin of lines 1-3 is torn). Possible additions, not tested: 177 = para, tin = todo, 19 = m, o = u.

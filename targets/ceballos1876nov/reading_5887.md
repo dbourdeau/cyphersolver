@@ -1,0 +1,11 @@
+# ceballos1876nov: reading
+
+Bold = in cipher. A word in bold without a mark is what the key gives, in the spelling of the time (a letter doubled or left single counts as the same word). ° = the signs do not give the word exactly; a clear copy or decipherment of the time does. [word] = the signs do not give it exactly and nothing of the time settles it: a hole. [?] = not read ([?12] = a word number without a value; [... 2] = two words). Signs left over are not shown; they are in words_5887.tsv. The clear words are given as the contributor has them, with spelling and accents eased.
+
+By tox5tox5 (issue #5887, CC BY 4.0); marks set in the review by script. No person has checked the texts.
+
+## 20 October 1876, Ceballos: Tepic may have to be given up
+
+[11532 pp. 12-15](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11532.pdf#page=12) · 42 cipher words, 9 holes · read
+
+Coronel Romano pídeme **[fuerzas], [municiones]**, dando por seguro **un conflicto con Lerma y Galaviz**, quienes están reuniendo las fuerzas que habían disuelto y siguen **siendo hostiles** al Gobierno. Coronel Nava **[retiró]** las suyas en virtud de habérselo yo así recomendado al **[tratarse]** de que se acatara el nombramiento de Pérez, y dicho jefe confía en los ofrecimientos que le hice de que todo se arreglaría satisfactoriamente á su tiempo. **La revolución** en Jalisco **continúa haciendo esfuerzos**, y si algo **surge por [Guanajuato] u otro punto** es indispensable **retirar guarnición de Tepic** para utilizarla y no **esponerla á ser [sacrificada]**. En tal evento la situación de aquel distrito conviene dejarla confiada á Nava y Bueno, para recobrarla con mejor oportunidad y sin sacrificios, si Gobierno puede cómodamente y con buenas condiciones llevar después de la crisis su eficaz acción. De no convenir que Nava quede encargado de la situación, confíesele á Pérez, aventurándose la recuperación del Distrito, pues parece que esta persona **está en [inteligencias], [conveniencias]** [?]. Mientras no pueda atenderse con sus haberes á guarnición de Tepic, **esa** fuerza es **allá inútil** y está **expuesta á ser [sacrificada]**. Suplico se fije V. mucho en este punto para que resuelva definitivamente.

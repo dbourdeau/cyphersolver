@@ -41,6 +41,42 @@ def mechanical():
 def reading():
     return dict(READINGS)
 
+# Telegrams added on 1 January 2027: transcription_<id>.txt (clear words in [ ]) against reading_<id>.md.
+ADDED = {"75-p116": ["key_clave43.tsv", "key_clave43_p116.tsv"]}
+
+
+def _added():
+    import re
+    mech, read = [], {}
+    for t, keys in ADDED.items():
+        k = {}
+        for name in keys:
+            for l in (HERE / name).read_text(encoding="utf-8").splitlines():
+                c = l.split("\t")
+                if len(c) > 1 and c[0].strip().isdigit():
+                    k[c[0].strip()] = c[1].strip().lower()
+        text = "\n".join(l for l in (HERE / f"transcription_{t}.txt").read_text(encoding="utf-8").splitlines()
+                         if not l.startswith("#"))
+        text = text.replace("11 76 08 36", "11* 76 08 36")      # Jara: here 11 is j, as in the table
+        k["11*"] = "j"
+        mech.append((t, [[(g, k.get(g)) for g in r.split()] for r in re.split(r"\[[^\]]*\]", text) if r.split()]))
+        s = (HERE / f"reading_{t}.md").read_text(encoding="utf-8").split("\n\n", 2)[2]
+        s = s.replace("que⟧ {en}", "⟧ {que en}")        # 05, v in the table, stands where "en" is wanted
+        read[t] = " ".join(a or "[%s]" % b.strip("[]{}⟨⟩") for a, b in
+                           re.findall("⟦([^⟧]*)⟧|([{⟨][^}⟩]*[}⟩]|\\[\\.\\.\\])", s))
+    return mech, read
+
+
+_mechanical, _reading = mechanical, reading
+
+
+def mechanical():
+    return list(_mechanical()) + _added()[0]
+
+
+def reading():
+    return {**_reading(), **_added()[1]}
+
 
 if __name__ == "__main__":
     n_tot, n_map = 0, 0

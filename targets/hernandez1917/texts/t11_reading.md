@@ -1,0 +1,5 @@
+# 11 March 1918, no. 844, XI/481.5/77, part 1, PDF p. 71
+
+⟦ ⟧ cipher, { } word restored by sense, ⟨ ⟩ word completed from a clear text of the time, [..] not read, […] clear text of the sheet that the contributor did not copy. Accents, capitals and punctuation added; spelling as sent.
+
+Con las fuerzas de Homobono Reyes y las demás que ⟦estén dispuestas a prestar sus servicios en forma incondicional⟧ a esta Jefatura de Operaciones y ⟦cumplir todas las⟧ órdenes de la misma, permanecerá Ud. en ⟦esa zona hasta nueva orden⟧ para ⟦entrevistar⟧ a todos los Jefes ⟦y demás miembros⟧ de cada una ⟦de las Defensas⟧ de esa región, ⟦inclusive los de Guerrero a Ustillos⟧, Cerro Prieto, La Joya, Ciénega de los Ladrones, etc., haciéndo⟦les ver a dichos individuos la obligación que tienen de cumplir⟧ con el ⟦compromiso⟧ que ⟦tienen contraído con⟧ este Cuartel General, ⟦y el propósito⟧ que es⟦ta misma⟧ Jefatura tiene de ⟦no aprovechar ya los⟧ servicios de ⟦ninguno que no quiera hacerlo en forma incondicional⟧. Continuará usted ⟦el desarme en la forma⟧ que ⟦lo ha empezado el⟧ General Martínez.

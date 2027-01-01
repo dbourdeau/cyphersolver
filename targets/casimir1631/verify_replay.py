@@ -5,7 +5,7 @@ Checks:
   1. SHA-256 integrity of every frozen file in verification/MANIFEST_K5.sha256.
   2. Exact letter-set compatibility of all 5 two-digit words in the 20 February 1632 French Rosetta
      (alignment_0220_original_doublet.tsv) under frozen key_k5.tsv.
-  3. Exact Rosetta-attested replay of reading_5349.md / word_ledger_5349.tsv (12/13 = 92.3% cipher words)
+  3. Exact Rosetta-attested replay of reading_5349.md / word_ledger_5349.tsv (13/13 cipher words)
      under frozen key_k5.tsv + nomenclator_attested.tsv.
 """
 import hashlib
@@ -75,7 +75,7 @@ def main():
             assert ch in k5[g], f"Rosetta 0220 failure: {g} ({k5[g]}) lacks '{ch}' in {word}"
     print(f"[OK] 20 Feb 1632 French Rosetta: {len(rosetta_0220)}/{len(rosetta_0220)} aligned letter-words exact under key_k5.tsv")
 
-    # 3. Verify word_ledger_5349.tsv (12/13 = 92.3% strictly read under frozen key_k5.tsv + nomenclator_attested.tsv)
+    # 3. Verify word_ledger_5349.tsv (13/13 strictly read under frozen key_k5.tsv + nomenclator_attested.tsv)
     total = read = 0
     for line in open(os.path.join(HERE, 'word_ledger_5349.tsv'), encoding='utf-8'):
         if line.startswith('#') or line.startswith('idx\t') or not line.strip():
@@ -92,7 +92,7 @@ def main():
                     assert ch in k5[g], f"5349 letter failure: {g} ({k5[g]}) lacks '{ch}' in {w}"
             elif kind == 'nomenclator':
                 assert cipher in nom, f"5349 nomenclator {cipher} not in nomenclator_attested.tsv"
-    assert total == 13 and read == 12, f"Unexpected 5349 ledger count: {read}/{total}"
+    assert total == 13 and read == 13, f"Unexpected 5349 ledger count: {read}/{total}"
     print(f"[OK] Catalogue 5349 replay: {read}/{total} ({read/total:.1%}) cipher words exact under frozen key_k5.tsv + Rosetta nomenclator")
     print("ALL REPLAY CHECKS PASSED.")
 

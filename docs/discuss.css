@@ -38,6 +38,16 @@ p.dnote{font:400 var(--fs-ui)/1.6 var(--ui);color:var(--muted);margin:1.2rem 0 0
 .dtopic h2.dt{font:400 clamp(1.7rem,3vw,2.5rem)/1.16 "Times New Roman",serif;letter-spacing:-.03em;color:var(--head);margin:.4rem 0 .5rem;max-width:30ch;text-wrap:balance;display:block;overflow-wrap:anywhere}
 .dtopic h2.dt::after{display:none!important}
 .dback{font:400 var(--fs-md)/1.5 var(--ui);margin:0}
+.dpost{font:400 var(--fs-base)/1.65 var(--ui);color:var(--ink);background:var(--panel);border:1px solid var(--rule);border-radius:var(--radius);padding:1.2rem 1.4rem;margin:1.2rem 0 0;max-width:80ch;overflow-wrap:anywhere}
+.dpost:empty{display:none}
+.dpost :is(p,ul,ol,pre,blockquote,table){margin:0 0 .9rem;font:inherit;max-width:none}
+.dpost > :last-child{margin-bottom:0}
+.dpost h3{font:600 var(--fs-base)/1.4 var(--ui);color:var(--head);margin:1.2rem 0 .5rem}
+.dpost img{max-width:100%;height:auto}
+.dpost :is(pre,table){display:block;overflow-x:auto}
+.dpost :is(pre,code){font-family:var(--mono,monospace);font-size:var(--fs-ui)}
+.dpost pre code{white-space:pre}
+.dpost blockquote{border-left:2px solid var(--gold);padding-left:1rem;color:var(--ink2)}
 .dthread{margin-top:1.6rem;min-height:12rem}
 .dthread iframe{width:100%;border:0;color-scheme:light}
 .ddlg{width:min(40rem,calc(100% - 2rem));background:var(--bg2);color:var(--ink);border:1px solid var(--rule);border-radius:var(--radius);padding:1.5rem;font-family:var(--ui);box-shadow:var(--shadow)}

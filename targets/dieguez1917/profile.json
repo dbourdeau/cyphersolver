@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "target": "dieguez1917",
- "title": "Gen. Manuel M. Diéguez to President Carranza, six telegrams, Saltillo 1917 and Chihuahua 1919 (AHSEDENA, exp. XI/481.5/34 and 78): four shifted alphabets starting at L, T, R and L, read",
+ "title": "Gen. Manuel M. Diéguez to President Carranza, seven telegrams, Saltillo 1917, Irapuato 1918 and Chihuahua 1919 (AHSEDENA, exp. XI/481.5/34, 78 and 122): four shifted alphabets starting at L, T, R and L, read",
  "documents": [
   {
    "id": "t1",
@@ -212,6 +212,39 @@
     "image_quality": "good",
     "notes": "Typed on two sheets, No. 959, with the printed head \"Jefatura de Operaciones del Norte\", the name typed. No letters over or under the numbers; a sign is struck out after the eighth group. There is also a pencil note in the top margin of p. 245: 06 10 70 38 03 11 94 62 01 70 08 07 94 09. It is not part of the typed text and is not counted. In the same key it gives *quien va alisrat*, for \"quien va a alistar\", the words that stand in clear just before the run in cipher; a line runs from 07 to 09 and may be a sign to change the order."
    }
+  },
+  {
+   "id": "t7",
+   "read": "read",
+   "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.5/122, PDF p. 3",
+   "date": "12 [February 1918], no. 408",
+   "year": 1918,
+   "country": "Mexico",
+   "places": {
+    "from": "Irapuato",
+    "to": "unknown"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false
+   },
+   "length": {
+    "tokens": 84,
+    "distinct": 41,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcriptions/t7.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_5_122.pdf#page=3",
+    "notes": "Copied by tox5tox5 with an AI model."
+   }
   }
  ],
  "system": {
@@ -278,6 +311,12 @@
    ],
    "what": "Exhaustive search on t5 alone gives L, T, R, L; the other five telegrams score -2.340 with it; best of 2000 keys with random starting letters -5.048, best of 2000 shuffled keys -7.147.",
    "result": "worked"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "reading",
+   "what": "1 telegram added from issue #5913 (tox5tox5) with the known key: 12 of 15 cipher words. The key was applied again by program and the words counted again.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -288,10 +327,10 @@
   "contribution": [
    "none"
   ],
-  "fraction_read": 0.958,
+  "fraction_read": 0.951,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "318 of 332 cipher words in six telegrams with every letter from the key as written.",
+  "fraction_read_source": "330 of 347 cipher words in seven telegrams: every letter from the key as written, or the word given by a clear text of the time of the same message.",
   "verification": [
    "statistical test"
   ],
@@ -307,6 +346,19 @@
     "role": "new cipher with solution",
     "note": "Issue #3298: found the telegrams; transcription, key and readings, made with Claude. Zenodo 10.5281/zenodo.25595075, CC BY 4.0.",
     "date": "2026-12-23"
+   },
+   {
+    "who": "tox5tox5",
+    "role": "new cipher with solution",
+    "date": "2027-01-01",
+    "note": "One telegram (t7): transcription, readings and translations. With Claude (Anthropic); CC BY 4.0.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5913"
+   },
+   {
+    "who": "bourdeau",
+    "role": "pointer",
+    "date": "2027-01-01",
+    "note": "The leads in the sweeps of 23 and 27 December 2026."
    }
   ],
   "gaps": [
@@ -319,6 +371,11 @@
     "item": "the number of men, last run of t1",
     "blocker": "no-key-material",
     "detail": "76 60 give oy, which is no number; 60 may stand for itself"
+   },
+   {
+    "item": "procuro, planes, enemigo (t7)",
+    "blocker": "no-key-material",
+    "detail": "The numbers as copied do not give the word; most are slips of the sender or doubtful figures."
    }
   ],
   "texts": [
@@ -329,7 +386,13 @@
     "decryption": "texts/t1_decryption.txt",
     "reading": "texts/t1_reading.md",
     "translation": "texts/t1_translation.md",
-        "reading_review": {"grade": "A", "by": "PR review of #3876 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-25", "note": "Read as sentences with the translation: a clear report on the loss of Monclova and the orders to retake it. 168 of 176 cipher words come whole from the key; seven are repaired and marked, and the number of men in the last run is not read. Image not opened in the review."},
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #3876 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-25",
+     "note": "Read as sentences with the translation: a clear report on the loss of Monclova and the orders to retake it. 168 of 176 cipher words come whole from the key; seven are repaired and marked, and the number of men in the last run is not read. Image not opened in the review."
+    },
     "language": "es",
     "state": "read",
     "read_share": 0.955,
@@ -346,7 +409,13 @@
     "decryption": "texts/t2_decryption.txt",
     "reading": "texts/t2_reading.md",
     "translation": "texts/t2_translation.md",
-        "reading_review": {"grade": "B", "by": "PR review of #3876 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-25", "note": "Two short runs in cipher that fit the clear text; corriente and acontecimientos are repaired and marked. Image not opened in the review."},
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #3876 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-25",
+     "note": "Two short runs in cipher that fit the clear text; corriente and acontecimientos are repaired and marked. Image not opened in the review."
+    },
     "language": "es",
     "state": "read",
     "read_share": 0.9,
@@ -363,7 +432,13 @@
     "decryption": "texts/t3_decryption.txt",
     "reading": "texts/t3_reading.md",
     "translation": "texts/t3_translation.md",
-        "reading_review": {"grade": "B", "by": "PR review of #3876 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-25", "note": "Fits the clear text. The groups were compared with the scan (PDF p. 296) and agree. The word no before fue secundada rests on a figure typed over, 08 or 03; it is marked as restored, and the sense supports it."},
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #3876 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-25",
+     "note": "Fits the clear text. The groups were compared with the scan (PDF p. 296) and agree. The word no before fue secundada rests on a figure typed over, 08 or 03; it is marked as restored, and the sense supports it."
+    },
     "language": "es",
     "state": "read",
     "read_share": 0.909,
@@ -380,7 +455,13 @@
     "decryption": "texts/t4_decryption.txt",
     "reading": "texts/t4_reading.md",
     "translation": "texts/t4_translation.md",
-        "reading_review": {"grade": "A", "by": "PR review of #3876 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-25", "note": "Read as sentences with the translation: an urgent request for money for the Jefatura de Hacienda. One cipher word is repaired and marked. Image not opened in the review."},
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #3876 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-25",
+     "note": "Read as sentences with the translation: an urgent request for money for the Jefatura de Hacienda. One cipher word is repaired and marked. Image not opened in the review."
+    },
     "language": "es",
     "state": "read",
     "read_share": 0.969,
@@ -397,7 +478,13 @@
     "decryption": "texts/t5_decryption.txt",
     "reading": "texts/t5_reading.md",
     "translation": "texts/t5_translation.md",
-        "reading_review": {"grade": "A", "by": "PR review of #3876 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-25", "note": "Read as sentences with the translation: a clear report on troops without clothes. One cipher word is repaired and marked. Image not opened in the review."},
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #3876 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-25",
+     "note": "Read as sentences with the translation: a clear report on troops without clothes. One cipher word is repaired and marked. Image not opened in the review."
+    },
     "language": "es",
     "state": "read",
     "read_share": 0.985,
@@ -414,7 +501,13 @@
     "decryption": "texts/t6_decryption.txt",
     "reading": "texts/t6_reading.md",
     "translation": "texts/t6_translation.md",
-        "reading_review": {"grade": "A", "by": "PR review of #3876 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-25", "note": "One run in cipher, a full clause that completes the clear sentence before it. Nothing repaired. Image not opened in the review."},
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #3876 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-25",
+     "note": "One run in cipher, a full clause that completes the clear sentence before it. Nothing repaired. Image not opened in the review."
+    },
     "language": "es",
     "state": "read",
     "read_share": 1,
@@ -423,6 +516,29 @@
     "floor_used": false,
     "cipher_markup": "⟦⟧",
     "summary": "Diéguez reports the events in his zone to Carranza; in cipher, that Quiroga is to make forces ready in case Villa tries to cross the line between Rellano and Corralitos."
+   },
+   {
+    "doc": "t7",
+    "label": "Telegram, 12 [February 1918], no. 408, XI/481.5/122, PDF p. 3",
+    "transcription": "transcriptions/t7.txt",
+    "decryption": "texts/t7_decryption.txt",
+    "reading": "texts/t7_reading.md",
+    "translation": "texts/t7_translation.md",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #5913 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2027-01-01",
+     "note": "12 of 15 cipher words. The sense is complete; the holes are slips or doubtful numbers. The key was applied again by program to the contributor’s numbers. Not compared with the scan by this reader. No person has checked it."
+    },
+    "language": "es",
+    "state": "read",
+    "read_share": 0.8,
+    "cipher_words": 15,
+    "holes": 3,
+    "floor_used": false,
+    "cipher_markup": "⟦⟧",
+    "summary": "He no longer commands the troops of Coahuila, but will check the Governor’s news and act against the enemy’s plans."
    }
   ],
   "key_file": "key.tsv",

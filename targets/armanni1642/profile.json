@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "target": "armanni1642",
-  "title": "Vincenzo Armanni (Cologne), 5 October 1642: numerical cipher passages on English Catholic affairs (Archivio storico italiano, 4th ser., XV, p. 17, cat. 13087)",
+  "title": "Vincenzo Armanni (Cologne), 21 September and 5 October 1642: numerical cipher passages (Archivio storico italiano, 4th ser., XII, pp. 344-345, and XV, p. 17, cat. 13087)",
   "documents": [
     {
       "id": "asi-4s-v15-p17-cat13087",
@@ -38,6 +38,41 @@
         "image_quality": "good",
         "notes": "Verified visually against Internet Archive scan of ASI 4s XV leaf 30 (p. 17)."
       }
+    },
+    {
+      "id": "asi-4s-v12-p344-1642-09-21",
+      "read": "read",
+      "shelfmark": "Archivio storico italiano, 4th series, Vol. XII (1883), pp. 344-345",
+      "date": "21 Sept 1642",
+      "year": 1642,
+      "country": "Papal States",
+      "route": "Cologne -> Gubbio",
+      "places": {
+        "from": "Cologne",
+        "to": "Gubbio"
+      },
+      "language": "Italian",
+      "cleartext_in_document": "mostly clear",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "partial": false,
+        "source": "Printed bare in Archivio storico italiano, 4th ser., Vol. XII."
+      },
+      "length": {
+        "tokens": 34,
+        "distinct": 16,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://archive.org/details/s4archiviostoric12depuuoft",
+        "image_quality": "good",
+        "notes": "Copied by the contributor (issue #5918); the review compared both pages (leaves n347, n348): no difference."
+      }
     }
   ],
   "system": {
@@ -45,13 +80,13 @@
       "monoalphabetic",
       "nomenclator"
     ],
-    "summary": "Two-row alphabetical numerical substitution (11-21 for a,c,d,e,g,i,t,u; 29-99 ending in 9 for l,m,n,o,p,r,s) with word separator 28, special sign X=a, and open two-digit nomenclator codes.",
+    "summary": "Two-row alphabetical numerical substitution (11-21 for a,c,d,e,g,i,t,u; 29-99 ending in 9 for l,m,n,o,p,r,s) with word separators 25, 26 and 28, special sign X=a, and open two-digit nomenclator codes.",
     "symbol_kind": "digits and symbols",
     "digit_groups": {
       "width": "2",
       "separation": "spaces"
     },
-    "distinct_symbols": 22,
+    "distinct_symbols": 24,
     "diacritics": {
       "used": false
     },
@@ -93,7 +128,7 @@
       "Gemini (Google), 28 Dec 2026"
     ],
     "first_date": "2026-12-28",
-    "last_date": "2026-12-28"
+    "last_date": "2027-01-01"
   },
   "solution": [
     {
@@ -120,13 +155,22 @@
       ],
       "what": "10,000-trial random value-permutation control over the 16 alphabetical codes scored by Italian bigram log-likelihood (0/10,000 exceedances).",
       "result": "worked"
+    },
+    {
+      "date": "2027-01-01",
+      "kind": "sibling key",
+      "technique": [
+        "key matching"
+      ],
+      "what": "The letter of 21 September 1642 (ASI, 4th ser., XII, pp. 344-345; issue #5918) decrypts with the key of this folder without any change. It shows 25 and 26 as word separators, like 28. With 26 as separator, '57 26' on p. 17 is one code word.",
+      "result": "worked"
     }
   ],
   "outcome": {
     "class": "read in part",
     "key": "partial",
     "method": "key recovered from ciphertext-only",
-    "method_basis": "Recovered the alphabetical table (16 letter signs + word separator 28) directly from ASI 4s XV p. 17, decoding 73/84 tokens (86.9%) in R01-R10; 7 nomenclator codes and ASI 4s Vol. XII remain open.",
+    "method_basis": "The alphabetical table (16 letter signs and the word separator 28) was recovered directly from ASI 4s XV p. 17. The letter of 21 September 1642 in Vol. XII was then deciphered with the same key and added the separators 25 and 26. Seven nomenclator codes remain open.",
     "key_evidence": "Two-row alphabetical structure (11-21=a..u, 29-99=l..s) independently confirmed across 10 separate runs on p. 17 with 0/10,000 control exceedances.",
     "contribution": [
       "transcription",
@@ -162,6 +206,13 @@
         "role": "solution",
         "date": "2026-12-28",
         "note": "Visual transcription of ASI 4s XV p. 17, ciphertext-only recovery of alphabetical key and separator 28, replay, and 10,000-trial control (with AI assistance (Gemini))"
+      },
+      {
+        "who": "alex4db",
+        "role": "new cipher with solution",
+        "date": "2027-01-01",
+        "note": "Alex4DB, with Claude Opus 5.6: the letter of 21 September 1642 deciphered with the key of this folder; separators 25 and 26 (issue #5918).",
+        "source": "https://github.com/dbourdeau/cyphersolver/issues/5918"
       }
     ],
     "codes_open": {
@@ -169,10 +220,10 @@
       "total": 7,
       "tokens_open": 13
     },
-    "fraction_read": 0.6071,
+    "fraction_read": 0.6765,
     "fraction_read_unit": "words",
     "fraction_read_method": "measured",
-    "fraction_read_source": "docs/_replay.py over reading.md: 17 cipher words exact, 2 with a corrected letter, 9 open codes = 17 of 28. By signs, 73 of 84 tokens of R01-R10 are valued.",
+    "fraction_read_source": "docs/_replay.py: p. 17 of Vol. XV, 17 of 26 cipher words (26 is a word separator since 1 Jan 2027, so '57 26' is one word; it was 17 of 28 before); Vol. XII pp. 344-345, 6 of 8. Together 23 of 34.",
     "key_file": [
       "key.tsv"
     ],
@@ -188,11 +239,41 @@
         "translation": "translation.md",
         "language": "Italian",
         "state": "read in part",
-        "read_share": 0.6071,
-        "cipher_words": 28,
-        "holes": 11,
-        "reading_review": {"grade": "B", "by": "PR review of #4712 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-28", "note": "Decrypted again with key.tsv and compared with p. 17 of the print: all numbers equal. The frame is clear Italian and 17 words read, but the open codes hide the main nouns of the first sentence."},
+        "read_share": 0.6538,
+        "cipher_words": 26,
+        "holes": 9,
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #4712 (AI agent, for the maintainers); not a person",
+          "reader_kind": "model",
+          "date": "2026-12-28",
+          "note": "Decrypted again with key.tsv and compared with p. 17 of the print: all numbers equal. The frame is clear Italian and 17 words read, but the open codes hide the main nouns of the first sentence."
+        },
         "summary": "Armanni reports that something written, found in the house of a Catholic, said that someone would have left the secretary in his place; that there was a great search near St. Martin's; and that he himself got out of their hands. The names and several nouns are open codes."
+      },
+      {
+        "doc": "asi-4s-v12-p344-1642-09-21",
+        "label": "Vincenzo Armanni, Cologne, 21 September 1642 (ASI 4th ser., XII, pp. 344-345)",
+        "transcription": [
+          "transcription.txt"
+        ],
+        "decryption": "decryption.txt",
+        "reading": "reading_1642-09-21.md",
+        "translation": "translation_1642-09-21.md",
+        "language": "Italian",
+        "state": "read",
+        "read_share": 0.75,
+        "cipher_words": 8,
+        "holes": 2,
+        "reading_review": {
+          "grade": "A",
+          "by": "PR review of #5918 (AI agent, for the maintainers); not a person",
+          "reader_kind": "model",
+          "date": "2027-01-01",
+          "note": "Two clear sentences; the sense does not depend on the two open codes."
+        },
+        "summary": "The Queen Mother is said to have died of poison; they cut the face of a picture of the Queen, most likely, and called her a traitor.",
+        "note": "6 of 8 cipher words."
       }
     ]
   }

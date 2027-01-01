@@ -1,6 +1,6 @@
 # Count Palatine Johan Casimir (Stockholm) to Gustav II Adolf, 1631-1632: two-digit letter cipher with a nomenclator (catalogue 5436, 5437, 5392, 5348, 5349, 453 [R0002222_0107R], plus uncatalogued 24 March 1631 Post Scripta 0104R)
 
-Status: in progress (pre-registered held-out test of frozen Key K5 in `verification/MESURE-K5-0104-0107.out` ended OVERALL VERDICT: FAIL — combined S_seg = 0.792 against 0.85 bar, though 17th-c LM Viterbi passed both languages and French 0104R passed S_seg = 0.917; overall 12 of 541 cipher words = 2.2% read across all seven documents; only catalogue 5349 is read in part at 12/13 = 92.3% strictly from Rosetta-attested values, while the six longer dispatches remain decoded, not read; post-diagnostic Key K6 is untested and excluded from all counts)
+Status: in progress (pre-registered held-out test of frozen Key K5 in `verification/MESURE-K5-0104-0107.out` ended OVERALL VERDICT: FAIL — combined S_seg = 0.792 against 0.85 bar, though 17th-c LM Viterbi passed both languages and French 0104R passed S_seg = 0.917; overall 13 of 541 cipher words = 2.4% read across all seven documents; catalogue 5349 is read, 13 of 13, since 1 Jan 2027, while the six longer dispatches remain decoded, not read; the sender's own clear copies of four of them were found in the same volume by Magnus Friberg, issue #5841, and a marked reading is still to be built; post-diagnostic Key K6 is untested and excluded from all counts)
 
 Stockholm, Riksarkivet, *Skrivelser till Gustav II Adolf*, SE/RA/1133/1133.07/27 (image series R0002222, Public Domain
 Mark). Letters of Johan Casimir, Count Palatine (Pfalzgraf Johann Kasimir of Zweibrücken-Kleeburg), from Stockholm, clear
@@ -181,6 +181,27 @@ The second cipher, in which the two glossed copies ("Doublets") are written, is 
 
 This does not read Johan Casimir's own cipher. The six long dispatches stay as they are.
 
+## The sender's own clear copies, and 5349 complete (1 January 2027, Magnus Friberg, issue #5841)
+
+Magnus Friberg (GitHub mandgie), with AI agents, found that the volume holds Casimir's own clear copies of four of these letters ([issue #5841](https://github.com/dbourdeau/cyphersolver/issues/5841)). We had paged past them.
+
+| cipher | clear copy in R0002222 |
+|---|---|
+| 5436, 7 March 1631 | 109R, "Extract schreibens dato d. 7. Martij" |
+| 5437, 20 March 1631 | 109R-110R, without the first cipher run on 98R |
+| 0104R, postscript | 110R-111L |
+| 453 (0107R), Relation | 105R-107L, the "clear German memorandum" of round 37 |
+
+**Checked here.** Three Riksarkivet images were opened: 109R (top third), 110R and the start of 105R. They are in clear and agree with his transcription where they can be read. Our own test took our key K6, our transcriptions and his clear copies: 102 of 148 runs of five or more numbers fit the clear copy of the same letter at every number (5436 17 of 27, 5437 61 of 86, 0104R 12 of 16, 0107R 12 of 19). The best of 200 shuffled keys fits 5, and the same key against another letter 22. So the keys of Kvant and Dudout are confirmed by a text from outside.
+
+**New values.** 393 = *Dennemarck*: our 0104R has "839 5036 393" where the clear copy has "Roy de Dennemarck". 842 = *Krieg*, not *Königs*, which was a slipped row in the 5 March table: our 0107R has "842 486 als wirdt sich der 1521" against "Kriegsstatt erlegt, als wuerde sich der winterrest". 1454 = *Worms*. `nomenclator_attested.tsv` is changed.
+
+**5349 is complete**, 13 of 13 words: if war should come of it that Denmark, as the rumour goes, means to seize the bishopric of Bremen, how is one to act? It is one sentence in loose German, grade B.
+
+**What is not done.** The four letters stay "decoded, not read" until a marked reading, line by line and with the code words, is built and counted; his 225 of 239 covers the spelled words only. 5392 and 5348 have codes that are likely or guessed, which are holes. His files are in his gist (https://gist.github.com/mandgie/6c99083258c20164b68147763797f584) and are not copied here until he agrees to it. Where his issue text and his `codes.tsv` disagree (451, 1605, 887, 1221, 1326), the clear copy supports the file for 887 and 1221.
+
+**Credit, in order:** Viktor Kvant (key, #1574, #2909), Brice Dudout (the pair of 5 March, #1638), Andrew Sabo (GitHub lessoteric; the second cipher, #4576), Magnus Friberg (the clear copies and the new codes, #5841).
+
 ## Open avenues
 
 - **Uncovered nomenclator codes in the six longer dispatches (`5436, 5437, 5392, 5348, 0104R, 0107R`):** Roughly 45 three- and four-digit nomenclator codes recur across the six unglossed letters (most frequent: `503` x5 in `5348`, `887` x3 and `1221` x2 in `0104R`, `1554` x3 and `1607` x3 in `5437`, `393` x4 across `5349`/`5348`/`5392`/`0104R`, `1086` x3 in `0107R`, `451` x3, `843` x3). Any surviving contemporary chancery key in Riksarkivet *Kanslichiffer* (`SE/RA/202/1`, DECODE *Chifferklaver låda II*) or a glossed copy of the 1631-1632 dispatches in Gustav II Adolf's field chancery or Oxenstierna's papers would close them immediately and upgrade all six dispatches to full readings.
@@ -189,13 +210,14 @@ This does not read Johan Casimir's own cipher. The six long dispatches stay as t
 ## Remaining gaps
 
 - six longer dispatches (`5436, 5437, 5392, 5348, 0104R, 0107R`): decoded with K6 (`decoded_k6_all.txt`), not read; pre-registered K5 held-out test passed both 17th-c LM Viterbi tests (z = +5.1 French, +5.0 German) and French 0104R S_seg = 0.917, but missed the combined 0.85 S_seg bar at 0.792 (0107R German 0.690 before adding 45=k, 29=z), and 12-30% of cipher words are unattested 3-4 digit nomenclator codes - blocker: workable; requires a chancery key or another glossed witness for the remaining nomenclator codes, plus a fresh unspent passage outside R0002222 to test K6
-- catalogue 5349: 1 of 13 cipher words open (`393` on `00173R` line 1) - blocker: no-key-material; no glossed occurrence of `393` appears in the 5 March or 20 February 1632 Doublets in R0002222
+- 5436, 5437, 0104R, 453: a marked reading against the clear copies (109R-111L, 105R-107L) - blocker: workable; not built yet
+- catalogue 5349: closed on 1 January 2027 (393 = Dennemarck)
 - unidentified nomenclator groups across the six non-read letters (503, 393, 451, 843, 887, 1086, 1221, 1554, 1607, 401, 1326, 335, 575, 639, 1065, 1327, 1200 and others; 64 codes are Rosetta-attested in `nomenclator_attested.tsv`) - blocker: workable; Riksarkivet *Kanslichiffer* (`SE/RA/202/1`) or Oxenstierna/Stegeborg sibling copies remain unchecked
 
 ## Escalation
 
 - [x] siblings: two glossed Doublets in `R0002222` aligned with their bare originals — 5 March 1632 German (`0163`-`0164` vs `0166`-`0168`, Dudout 9 Dec 2026) and 20 February 1632 French (`0158` vs `0159R`-`0160L`, Kvant 20 Dec 2026); all 228 frames of `R0002222` swept with Vision OCR and digit-bearing pages inspected at high resolution.
-- [n/a] clear-pages: the letters are clear apart from the cipher runs.
+- [x] clear-pages: done late, 1 Jan 2027: the sender's clear copies of four letters stand on 109R-111L and 105R-107L (issue #5841).
 - [x] known-keys: the 1629 Casimir-Camerarius key (`casimir1629`) does not fit (catalogue vetting). The Doublets are in the chancery table of `fegraeus1632` (issue #4576), a different cipher from the one of the letters.
 - [x] print: checked in catalogue vetting (`research/sweep_2026-12-08_scans100_casimir/candidates.json`: *AOSB* and published Casimir correspondence contain no printed reading of these 1631-1632 cipher passages).
 - [x] key-rebuild: K5 built from both Rosetta pairs + spent letters and pre-registered/tested blind on fresh `0104R` + `0107R`; post-diagnostic K6 adds `45=k` and `29=z` (untested on fresh held-out).

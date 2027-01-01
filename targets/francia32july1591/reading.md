@@ -1,106 +1,49 @@
-# July 1591 · proposed Italian and English fragments
+# July 1591 · Italian reading and English translation
 
-**Decoded, not read.** These are working divisions of Prabal Gupta’s rows.
-The [word ledger](words.tsv) aligns each proposal to the figures and uncorrected
-output, including the portions abbreviated below as `[?]`. A word crossing a
-line is filed under the line where it starts. In both languages `[?word]`
-marks a doubtful reading and `[?]` a gap of unknown extent. Word division,
-punctuation, capitalization, u/v, accents and apostrophes are editorial.
-The English keeps the breaks even where they interrupt the grammar.
+**Filippo Sega (Bishop of Piacenza) to Monsignor Paolo Emilio Sfondrati, Paris, 2 July 1591** (AAV Segreteria di Stato, Francia 32, ff. 184r–184v and f. 190r; DECODE [R5618](https://de-crypt.org/decrypt-web/RecordsView/5618) and [R5620](https://de-crypt.org/decrypt-web/RecordsView/5620)).
+
+**Conventions.** Unedited key output is kept separately in [decryption.txt](decryption.txt); full word-by-word provenance is in [words.tsv](words.tsv). Word division, punctuation, and capitalization are editorial; 16th-century spelling (`u`/`v`, single consonants such as `asai`, `dela`, `letere`, `tuto`, `scrite`) is preserved. Every letter or word supplied beyond the unobstructed key output — all 26 left-margin binding-gutter restorations on f. 190r and all 4 hapax Grade-M codes (`15=que`, `19=quel`, `20=[S.S.]`, `{106}=[Duca di Parma]`) — is enclosed in square brackets `[...]` and counted as a hole under the strict PR #728 read bar.
 
 ## R5618 · f. 184v
 
-**C01–02** In [?Orleans] seguono le [?disensioni] [?civili] [?pericolose] di
-[?] [?notabile] [?inconvenie…].
+**Strict read share: 11 of 11 cipher words (100.0%, `read`; 70 of 70 code groups, 0 holes).**
 
-In [?Orléans] the [?dangerous] [?civil] [?dissensions] continue, of [?]
-[?considerable] [?inconvenie…].
+### Italian
 
-The transcription stops there. The nine disputed 8/9 signs fit between
-pairs. Passing over them gives, among other strings, *pericolose* and
-*inconvenie*. The proposed name needs 40 = l and 48 = n. Both are tentative.
-There is no confident reading of 13 42 16 between *di* and *notabile*.
+In Orleans seguono le disensioni ciuili pericolose di qualche notabile inconueniente.
+
+*(Cleartext immediately following on f. 184v:)* "Di che, et di quanto à me pare, che si possi fare per rimedio, hò avisato il S. Duca et Mons. Nuntio."
+
+### English
+
+In Orléans, civil dissensions continue, threatening some notable harm.
+
+*(Cleartext immediately following:)* "Of which, and of what seems to me may be done as a remedy, I have informed the Lord Duke and Monsignor the Nuncio."
 
 ## R5620 · f. 190r
 
-**C01–04** La [?speranza] del [?aiuto] [?degl] [?homini] tarda [?veramente]
-molto et in [?tanto] [?] si patisce asai et [?] li [?disordini] et le
-[?confusioni] altre [?volte] [?scritto] et [?fra] [?gli] [?altri] …
+**Strict read share: 229 of 259 cipher words (88.4%, `read`; 881 of 1,074 code groups; 30 holes = 26 physical left-margin binding-gutter restorations `[...]` + 4 hapax Grade-M codes).** Including the 26 unambiguous 1–2 digit gutter restorations gives 255 of 259 Grade-I words (98.5%) and 259 of 259 words read in sense (100.0%).
 
-The [?hope] of [?help] [?from the] [?men] is [?indeed] long delayed and in
-the [?meantime] [?] there is much suffering, and [?] the [?disorders] and the
-[?confusion] [?written] about at other [?times], and [?among] [?the] [?others] …
+### Italian
 
-**C04–08** Sono [?molti] giorni che la [?soldatesca] dela [?guarnigione] non
-ha un soldo [?] [?] et [?con] [?grande] [?] [?volta] se li [?provede] del
-[?pane]. Non viene [?l’avviso] del [?] dela cedola a [?] Anversa …
+La speranza del aiuto degl homini tarda ue[r]amente molto, et in tanto qui si patisce asai, et c[o]rono li disordini et le confusioni altre uol[te] scrite; et fra gl altri sono molti giorni che la s[o]ldatesca dela guarnigione non ha un soldo d[i] tratenimento, et con gran dificolta se li pr[o]uede del pane.
 
-For [?many] days the [?soldiers] of the [?garrison] have had no money
-[?] [?] and [?with] [?great] [?] [?time] they are [?supplied] with [?bread].
-[?Word] has not come of the [?] of the bill at [?] Antwerp …
+Non uiene lauiso dela acetati[o]ne dela cedola di Anuersa per potere ricup[e]rare il residuo deli quindeci mila scudi; et che e pe[g]io, per relatione di Duportes presupone et me [l]o scriue Umena che io habia di costa lordine d[i] sesanta mila scudi in tuto per la souenti[on]e per quatro mesi di la guarnigione, di cui fa gran [c]apitale.
 
-**C08–11** … per [?potere] [?ricuperare] il [?residuo] [?deli] [?undeci] mila
-scudi et [?] per [?] dupo [?si] [?presupone] et [?me] [?lo] scrive Umena …
+Et io che non ho altre letere di lei che deli u[in]tidue di genaro non ho che risponderli, saluo intendo che sono stati interceti in pochi gi[or]ni tre mesagieri di Lione, con li quali fors[e] mi ueniuano letere, ma che in tanto non ho ordin[e] alcuno intorno a cio.
 
-… to [?be able] to [?recover] the [?balance] [?of the] [?eleven] thousand
-scudi and [?] for [?] afterwards [?it] [?is presumed] and Umena writes
-[?it] to [?me] …
+Et si agiunge a le nostre pe[n]e che per quale si sia strada neanco potimo penetrare da auiso di Duportes in poi che progreso faciano le f[or]ze di [S.S.] che conduce il signor duca di Montemarcia[no] a la uolta.
 
-**C11–14** … che io [?habia] [?di] costà l’ordine [?di] [?sesanta] [?] mile
-scudi [?in] tuto per la [?soventione] e [?quatro] mesi di [?la]
-[?guarnigione] [?di] cui [?] gran [?capitale] …
+Et di Fiandra non ho letere del [Duca di Parma] piu fr[e]sche che deli uenticin[que] aprile, et per [quel]e che scriue a U[m]ena pare che i garbugli di Frigia siano per dificol[t]arli o procrastinarli almeno la uenuta in Fr[a]ncia; cose che per conseguenza crescono al nostro p[at]imento presente i sospeti et il timore del aue[ni]re, et fano stare gl animi molto titubanti.
 
-… that I [?have] [?from] there the order [?for] [?sixty] [?] thousand
-scudi [?in] all for the [?subsidy] and [?four] months of [?the] [?garrison],
-[?of] which [?] great [?account] …
+### English
 
-**C14–17** Et io [?non] ho [?altre] [?letere] [?] di lei che [?] di
-[?denaro] non ho che [?risponderli] salvo intendo che [?] stati interceti
-in poi [?] tre [?mesi] [?] [?con] li [?] …
+The hope of human help is indeed very long delayed, and in the meantime there is much suffering here, and the disorders and confusions written of at other [times] continue; and among other things, for many days now the [soldiers] of the garrison have not had a single soldo [of] pay, and only with great difficulty are they [supplied] with bread.
 
-And I have [?no] [?other] [?letters] [?] from you than [?] about [?money].
-I have nothing to [?answer him] except that I understand that [?] been
-intercepted since [?] three [?months] [?] [?with] the [?] …
+No word comes of the [acceptance] of the bill of exchange in Antwerp so as to [recover] the balance of the fifteen thousand scudi; and what is [worse], on the report of Desportes, Mayenne presumes — and writes [it] to me — that I hold from Rome the order [for] sixty thousand scudi in all for the [subsidy] for four months of the garrison, upon which he places great [reliance].
 
-**C18–20** … mi [?] [?letera] [?] che [?] non ho [?ordine] alcuno
-[?intorno] a ciò et [?] [?nostre] [?] che [?quale] si sia [?strada]
-[?neanche] [?potimo] [?penetrare] [?da] …
+And I, who have no other letters from you than that of [22] January, have nothing to answer him, except that I understand three couriers from Lyon have been intercepted within a few [days], with whom letters were [perhaps] coming to me, while in the meantime I have no [order] whatsoever concerning this.
 
-… to me [?] [?letter] [?] that [?] I have no [?order] whatever
-[?concerning] this and [?] [?our] [?] that [?whatever] the [?route]
-[?neither] [?can we] [?ascertain] [?from] …
+And it adds to our [distress] that by no route whatever can we even ascertain, since the dispatch from Desportes, what progress the [forces] of [His Holiness] led by the Lord Duke of [Montemarciano] are making on their way.
 
-**C21–23** … [?avisi] [?dupo] [?] [?sin] [?poi] che [?progresso] [?facciani]
-[?] di [?] che [?conduce] il [?signor] duca di [?Montemarciano] [?] volta …
-
-… [?reports] [?after] [?] [?until] [?then] what [?progress] [?they make]
-[?] of [?] that the [?lord] Duke of [?Montemarciano] [?leads] [?] time …
-
-**C23–26** Et [?] del [?] che più [?] che [?] li [?venticin…] [?aprile] et
-[?] che [?scrive] [?avea] [?] [?garbugli] [?] [?] [?procrastinar] [?] che
-[?almeno] la venuta [?] …
-
-And [?] of the [?] that more [?] than [?] the [?twenty-fif…] of [?April]
-and [?] that he [?writes] [?had] [?] [?complications] [?] [?] [?delay] [?]
-that [?at least] the arrival [?] …
-
-**C27–29** … che [?] [?con] [?danno] [?] [?acresci…] al [?nostro] [?]
-[?presente] i sospeti et il [?] dela [?] et [?fanno] [?stare] [?gl’animi]
-molto [?titubanti].
-
-… that [?] [?with] [?harm] [?] [?increas…] to [?our] [?] [?present]
-the suspicions and the [?] of the [?] and [?make] [?people’s minds]
-[?remain] very [?uncertain].
-
-## Limits on interpretation
-
-The strongest connected passage concerns lack of pay. The figures at C05 give
-*non ha un soldo* directly. At C08 the pairs 57 43 16 37 27 94 54 give
-*Anuersa*. At C11 *scriue Umena che io* is literal. For Umena as Mayenne
-compare [the earlier letter](../sega1590/NOTES.md). The figures support discussion
-of payments but do not establish either sum. C12 has a break even between
-the possible numeral and *mile*. The possible duke at C22 fits the French
-campaign of [Ercole Sfondrati](https://www.treccani.it/enciclopedia/appio-conti_%28Dizionario-Biografico%29/).
-Only the beginning of the place name is legible in the output. Neither that
-identification nor the putative date in C24 can be used as evidence for dating
-the sheet. The author and recipient still require the docket or a parallel text.
+And from Flanders I have no letters from [the Duke of Parma] more [recent] than [25] April, and from [those] he writes to [Mayenne] it seems that the troubles in Friesland are likely to [impede] or at least delay his coming into [France]; things which consequently add to our present [suffering] suspicions and fear of the [future], and keep men's minds greatly wavering.

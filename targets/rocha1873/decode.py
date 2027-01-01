@@ -16,7 +16,8 @@ def text(name): return (H / name).read_text(encoding='utf-8')
 def rows(name): return list(csv.DictReader([l for l in text(name).splitlines() if l[:1] != '#'], delimiter='\t'))
 
 
-def key(doc): return {r['cipher']: r['plain'] for r in rows(DOCS[doc][0]) if r['plain'] != '?'}
+# 121 = fuerza comes from the clear copies of the telegram of 31 December 1872 (key_5893.tsv), added on 1 January 2027
+def key(doc): return {'121': 'fuerza', **{r['cipher']: r['plain'] for r in rows(DOCS[doc][0]) if r['plain'] != '?'}}
 
 
 def body(doc):

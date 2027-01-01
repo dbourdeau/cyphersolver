@@ -1,6 +1,6 @@
 # Cipher postcard to Miss Powditch, Southwold, 2 September 1904
 
-Status: read in part
+Status: read (bar of 75% of 1 January 2027; before that read in part)
 
 Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
 
@@ -55,3 +55,39 @@ The [collated transcription](transcription.txt) and [literal decryption](decrypt
 OpenAI GPT-6.3 Astra made the first copy and reconstructed the table. Anthropic Claude Opus 5.5 checked the first four rows blind. After seeing the rest, that reviewer compared a separate blind copy by another Claude reader with the larger scan. OpenAI Codex prepared and tested these files. No human sign check is claimed.
 
 Run `python targets/powditch1904/replay.py` to verify the derivatives and counts, then `python docs/_replay.py powditch1904 --check` and `python docs/_validate.py powditch1904` from the repository root.
+
+## Independent verification (1 January 2027)
+
+(Maintainers' note, 1 Jan 2027: this section is the contributor's account. The blind copy itself was not submitted, so the comparison cannot be repeated from the folder. The reading and the transcription were made by an AI model. In the review the scan was looked at, not blind: sign 8 of line 6 does have a second curved stroke at the top, so the hole stays. Line by line this copy had 83 signs, ours has 80.)
+
+An independent blind verification was carried out on 1 January 2027 by Jakub Frąckiewicz (`kubafracek`) with Gemini (Google Antigravity). No human sign check is claimed. All existing contributor transcription, key, reading, and replay files are left untouched.
+
+### Images and blind protocol
+
+Both unresized HCPortal master JPEGs were downloaded and checked:
+
+- Address/cipher side (`pc_hcp_163_adr.JPG`): 1785 × 1175 RGB, SHA-256 `150cb8958082d741fd7f8e0c31730ed07bbaee12df2897e4484b7e27eec4e58d` (exact match with `transcription.txt`). The address (*Miss H. Powditch / Graham Villa / Southwold / Suffolk*), Edward VII green Half Penny stamp, postmark (*5 45PM / SP 2 / 04*), and Faulkner Series 359 E caption (*The Grampians, from a Painting by S. J. Barnes*) match the profile and reading. Faint erased cursive pencil writing lies beneath parts of the darker graphite cipher lines; it was not used to guide the blind transcription.
+- Picture side (`pc_hcp_163_pic.JPG`): 1785 × 1175 RGB, painting only, no writing.
+
+The cipher area was rotated 90° clockwise and inspected across color and contrast-enhanced line strips plus 2×–4× zooms of obscured regions. All seven lines were frozen blind before opening any repository transcription, key, or reading file.
+
+### Token-by-token comparison
+
+The raw blind draft counted 83 tokens against the collated 80-token `transcription.txt`. Every difference was re-checked at 4× zoom and accounted for:
+
+- **L1 (15 vs 15)**: full 1-to-1 match (`+ x - 2 A ÷ W + - 7 A - v Zf r`). `L1#14` (`Zf`, *k* in *thanks*) clearly shows the flat horizontal foot; `L1#15` (`r`) matches `L7#1`.
+- **L2 (15 blind → 13 vs 13)**: two crop-reading artefacts caused the extra blind count: `L2#4` (`∞`, *p* in *forpc*) was split into two touching ovals (`o o`), and `B` was typed twice across overlapping crop boundaries (`z_l2_mid4x` / `z_l2_right4x`). At 4× zoom `L2#4` is a tight connected figure-8. `L2#9` (`Bj`, *w* in *would*) independently showed the extra up-right diagonal crossing the lower stem. `L2#6` (`T`, *y* in *you*) matches the three-stroke overshoot shape seen in `L4#15` (*pretty*). **Nuance**: `L2#2` (`Zr`, *o* in *for*) shows a thick plain slanted stem without a clearly visible rising foot, unlike the other six `Zr` occurrences (`L2#7`, `L2#10`, `L3#6`, `L6#3`, `L6#4`, `L6#7`). The final `W +` over *THE BRITISH* / *side may have* is consistent with a zigzag and cross, though obscured by the printed notice.
+- **L3 (12 vs 12)**: full count match. `L3#3` (`Zf`, *k* in *like*) was mislabelled `2` in the blind draft; re-inspection confirms an angular flat horizontal foot distinct from the looped cursive `2` (`r`) at `L3#11`.
+- **L4 (14 blind vs 15)**: the second `7` (`L4#14`, *t* in *pretty*) was missed in the blind draft because the printed *message writ* / *LES ONLY* text crosses its stem; 4× zoom confirms both `7` signs and the overshoot `T` (`L4#15`). `L4#5–8` (`1 7 o A`, read `[such]`) remains heavily crossed by the watermark letters; `L4#11` (`2`) has a tight upper loop resembling an `8`.
+- **L5 (14 blind vs 13)**: the blind draft mistook the HCPortal watermark glyph `π` (from the inner watermark ring `F e ‡ b θ π F ‡`) for a cipher sign between `r` and `x` in *send*. Removing the watermark leaves all 13 signs matching (`∞ W - o x r x v + ^ x - ∞`), including the single bare peak `^` (`L5#10`) and the single dark horizontal dash `-` (`L5#12`) crossing *stamp and* (the fainter looped vertical mark on *and* lies in the erased under-layer).
+- **L6 (10 blind vs 9)**: `L6#2` (`r` in *soon*) is overlapped by the watermark `P` but matches the plain `r` hook underneath. `L6#5` (`v` in *soon*) shows a crisp `V` crossed by faint extra diagonal strokes (which caused the blind draft to split it as `V x`). **Nuance**: at 4× zoom, `L6#8` (`r` in *lose* = *Lo[v]e*) has a second lower curved horizontal bar extending right-upward from mid-stem at similar graphite darkness to the top bar, unlike the five plain `r` hooks at `L1#15`, `L4#4`, `L5#6`, `L6#2`, and `L7#1`. That observation supports retaining *Lo[v]e* as a bracketed gap rather than assuming an unmarked `r` slip.
+- **L7 (3 vs 3)**: full 1-to-1 match (`r ÷ +`, *Sid*).
+
+### Script and integrity checks
+
+All checks were run with `python -B` from the worktree root:
+
+- `targets/powditch1904/replay.py`: `80 signs, 21/24 words, holes = 3` (exit 0).
+- `docs/_replay.py powditch1904 --check`: reproduces (24 words: 21 exact, 87.5%, 3 marked, 0 unmarked; 79 units: 77 exact, 97.5%, 2 marked, 1 open code; exit 0).
+- `docs/_validate.py powditch1904`: 79 read tokens (1 unread), 21 types, 3.76 tokens/type, 73 letters, `en-modern`, reading `-2.609`, verdict `too short` (exit 0).
+- `SHA256SUMS.txt` (left untouched): 11 of 12 entries match the repository checkout; `profile.json` already differed because the PR #2042 review later added `reading_review`.

@@ -239,3 +239,7 @@ Printed works and newspapers were searched online on 25 Dec 2026. The Spanish te
 
 ## Credit
 Bernardo Montalvo (0xmontalvo), issue #3298: found the telegrams, transcriptions, keys and readings, made with Claude (Anthropic). Zenodo, https://doi.org/10.5281/zenodo.25595075, CC BY 4.0. Corrected here against that record: rows that no number uses are left open. The maintainers read 320_1-p132 as well (see Prior work).
+
+## The reply on p. 144 (issue #5922, 1 January 2027)
+
+The telegram of 25 January on p. 144 (317 vol. 1) answers the one on p. 143: *Enterado posiciones que ocupa enemigo*. Pointed out by tox5tox5. The state of the reading does not change.

@@ -1,0 +1,223 @@
+{
+  "schema_version": 1,
+  "target": "vazquez1923no937",
+  "title": "Deputy Genaro V. Vazquez (Mexico D.F.) to Gen. Plutarco Elias Calles (San Luis Potosi), telegram no. 937, 27 Dec 1923 (CM_CFCE_0020_7107 pp. 13-15)",
+  "documents": [
+    {
+      "id": "no937",
+      "read": "read",
+      "shelfmark": "FAPECFT Archivo Plutarco Elias Calles (Colmex) MX CM_CFCE_0020_7107, PDF pp. 13-15",
+      "date": "27 Dec 1923",
+      "year": 1923,
+      "country": "Mexico",
+      "route": "Mexico City -> San Luis Potosi",
+      "places": {
+        "from": "Mexico City",
+        "to": "San Luis Potosi"
+      },
+      "language": "es",
+      "pages": 3,
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "separate folio"
+        ],
+        "source": "Contemporaneous handwritten pencil decipherment on PDF p. 14 of CM_CFCE_0020_7107, directly following the red-typed cipher telegram on p. 13 (duplicate checked copy on p. 15)."
+      },
+      "length": {
+        "tokens": 208,
+        "distinct": 24,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "Colmex 7107 PDF pp. 13-15 rendered at 2.5x via pypdfium2 with red-channel ink isolation and 3x-6x nearest-neighbor doubt crops",
+        "corrections": 3,
+        "image_quality": "fair",
+        "notes": "208 hyphen-separated two-digit tokens (24 distinct) in 12 enciphered spans inside clear Spanish text. Corrections on pixel re-check: L1 token 9 98 -> 96 (g, verified open-top on p. 15 6x crop; smudged on p. 13), L3 initial 53 -> 58 (r in Rafael), L12 token 5 33 -> 53 (m in inmelsamente)."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "homophonic"
+    ],
+    "summary": "Three-row (3x10) shared-column coordinate substitution cipher with column permutation [1,5,7,3,9,2,0,6,4,8] over the traditional 27-unit Spanish alphabet (with CH, LL, Ñ; omitting K and W): Row 1 (9x) = A..I, Row 2 (5x) = J..R, Row 3 (3x and second prefix 4x) = S..Z.",
+    "symbol_kind": "digits",
+    "digit_groups": {
+      "width": "2",
+      "separation": "mixed"
+    },
+    "distinct_symbols": 24,
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": true,
+      "max_per_vowel": 1,
+      "max_per_consonant": 2
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "partly alphabetical",
+    "word_division": "none",
+    "doubled_letters": "written once in one observed case (herera for herrera); LL has its own grid cell (57)",
+    "sibling_key": "Same 3x10 row-with-homophonic-prefix family as delahuerta1924no134 (0810 p. 28, A 101). Distinct from Adolfo de la Huerta's Feb 1924 Frontera-Oaxaca 01..98 cipher (delahuerta1924no20, 0810 p. 45; only 48/262 = 18.3% token overlap) and from 2939 Clave Calles (O-Y-Y-Y [14,24,24,24]).",
+    "notes": "Hyphen-separated cipher groups sit between space-separated clear Spanish words (--measure reports 'spaces' over whitespace). Primary key has 24 distinct observed codes including 45=t (second Row-3 prefix 4x) and 57=ll (true Row-2 Col-3 cell, used once as a 1-cell eye-slip for 53=m in comision)."
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "in archive",
+      "where": "Contemporaneous handwritten pencil decipherment on PDF p. 14 of Colmex MX CM_CFCE_0020_7107.",
+      "found": "before attempt",
+      "used": true
+    },
+    "inputs": [
+      "images",
+      "transcription",
+      "cleartext context",
+      "known plaintext"
+    ],
+    "attack": "known plaintext",
+    "human_role": "Selected CM_CFCE_0020_7107 pp. 13-15 for archival extraction and audited the 3x10 shared-column grid, 96=g on p. 15, 57=ll eye-slip, and inmelsamente -> inmensamente.",
+    "tools": [
+      "red-channel ink isolation and 3x-6x zoom crops",
+      "docs/_replay.py",
+      "docs/_validate.py"
+    ],
+    "models": [
+      "Gemini"
+    ],
+    "sessions": 2,
+    "first_date": "2027-01-01",
+    "last_date": "2027-01-01"
+  },
+  "solution": [
+    {
+      "date": "2027-01-01",
+      "kind": "access",
+      "what": "Discovered unlisted cipher telegram on PDF p. 13 (duplicate p. 15, contemporaneous handwritten plaintext p. 14) during sweep of Colmex CM_CFCE_0020_7107. Collision gate against local cyphersolver and live GitHub API found zero existing entries or PRs.",
+      "result": "worked"
+    },
+    {
+      "date": "2027-01-01",
+      "kind": "transcription",
+      "what": "Rendered 2.5x RGB scans, red-channel strips, and 3x-6x zoom crops for pp. 13-15 (incl. plate_7107_L1_96_vs_98.png). Confirmed L1 token 9 reads 96 (g) on p. 15 (smudged on p. 13), 45 (x2) in Vicente Cortes, 54 (q), 57 (ll cell, slip for m in comision), and 53 (m in inmelsamente).",
+      "result": "worked"
+    },
+    {
+      "date": "2027-01-01",
+      "kind": "key from source",
+      "technique": [
+        "plaintext matching",
+        "key-structure hypothesis"
+      ],
+      "what": "Aligned all 208 cipher tokens against p. 14 pencil plaintext, recovering the exact 3x10 shared-column coordinate matrix [1,5,7,3,9,2,0,6,4,8] over the 27-unit Spanish alphabet (CH, LL, Ñ, no K/W) with homophonic Row-3 prefix 4x (45=t).",
+      "result": "worked"
+    },
+    {
+      "date": "2027-01-01",
+      "kind": "verification",
+      "what": "Verified mechanical replay via docs/_replay.py --check (0 unmarked, 0 dropped), statistical validation via docs/_validate.py, and readability via docs/_check_reading.py. Confirmed separate key from catalogue 11464+11465.",
+      "result": "worked"
+    },
+    {
+      "date": "2027-01-01",
+      "kind": "verification",
+      "technique": [
+        "statistical test",
+        "language-model scoring"
+      ],
+      "what": "Statistical validation (docs/_validate.py): 208 tokens, 24 types, es-modern order 4: reading -2.443 per letter; random keys -7.303 (z 6.3); key annealed onto shuffled ciphertext best -3.615 (mean -3.792, z 10.7); annealer on the real text -2.412. Verdict: pass.",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "validation": {
+      "date": "2027-01-01",
+      "model": "es-modern",
+      "file": "validation.tsv",
+      "tokens": 208,
+      "types": 24,
+      "tokens_per_type": 8.67,
+      "score": -2.443,
+      "nulls": {
+        "random keys": {
+          "n": 200,
+          "mean": -7.303,
+          "sd": 0.767,
+          "max": -5.175,
+          "z": 6.3,
+          "p": 0.005
+        },
+        "shuffled refit": {
+          "n": 6,
+          "mean": -3.792,
+          "sd": 0.126,
+          "max": -3.615,
+          "z": 10.7,
+          "p": 0.1429
+        }
+      },
+      "power": -2.412,
+      "verdict": "pass",
+      "notes": "claimed per-occurrence score -2.443; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -2.412"
+    },
+    "class": "read",
+    "key": "recovered",
+    "method": "key recovered based on adjacent plaintext",
+    "first_break": "unpublished prior",
+    "method_basis": "All 208 cipher tokens (24 distinct codes) aligned against the contemporaneous handwritten pencil decipherment on PDF p. 14 of CM_CFCE_0020_7107, recovering the exact 3x10 shared-column coordinate matrix [1,5,7,3,9,2,0,6,4,8].",
+    "contribution": [
+      "transcription",
+      "key recovered",
+      "sender or date identified"
+    ],
+    "fraction_read": 0.824,
+    "fraction_read_method": "measured",
+    "fraction_read_source": "replay.py: 28 of 34 cipher words exact (0.824); 205 of 208 code groups exact (0.986)",
+    "verification": [
+      "contemporary decipherment",
+      "key confirms",
+      "matched control",
+      "statistical test"
+    ],
+    "provenance": "contributed",
+    "credits": [
+      {
+        "who": "impossiblebearclaw",
+        "role": "new cipher with solution",
+        "note": "discovered in CM_CFCE_0020_7107 sweep; red-channel transcription, p. 14 alignment, and exact 3x10 shared-column key reconstruction",
+        "date": "2027-01-01"
+      }
+    ],
+    "key_file": "key.tsv",
+    "texts": [
+      {
+        "doc": "no937", "reading_review": {"grade": "B", "by": "PR review of #5949 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2027-01-01", "note": "Read the whole decryption: connected Spanish, 28 of 34 cipher words exact, 6 repaired words plain. The period decipherment on p. 14 was not seen."},
+        "label": "No. 937, 27 December 1923: Vazquez to Calles",
+        "transcription": "transcription.txt",
+        "decryption": "decryption.txt",
+        "reading": "reading.md",
+        "translation": "translation.md",
+        "state": "read",
+        "language": "es",
+        "clear_markup": "{}"
+      }
+    ],
+    "fraction_read_unit": "words",
+    "gaps": [
+      {
+        "item": "6 repaired cipher words on the received copy ([E]gañ[a], He[r]rera, f[o]rma, q[u]e, co[m]isión, inme[n]samente)",
+        "blocker": "needs-physical-access",
+        "detail": "Four words omit letters (lgañ, herera, frma, qe), one is a 1-cell Row-2 eye-slip (57=ll for 53=m in comision), and one is a 1-letter clerk garble (55=l for 59=n in inmelsamente). PDF p. 15 is a duplicate of the same received ciphertext and p. 14 is the recipient's decipherment of that copy (writing Lgañ), not an independent outgoing draft; only an outgoing Mexico D.F. draft would confirm the sender's exact encoding."
+      }
+    ]
+  }
+}

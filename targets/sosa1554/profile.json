@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "target": "sosa1554",
- "title": "Tierra Firme, 1554-1555: five cipher letters in AGI Indiferente 737 N.171 (catalogue 2192): key from the clear copy of letter 1, corrected and completed; letters 2, 3 and 5 read, letter 4 read in part, letter 1 decoded, not read",
+ "title": "Tierra Firme, 1554-1555: five cipher letters in AGI Indiferente 737 N.171 (catalogue 2192): key from the clear copy of letter 1, corrected and completed; letters 2 to 5 read, letter 1 decoded, not read; with the account of the Council of War of summer 1555 in the same key (AGS GYM,LEG,19, f. 118, catalogue 7043), read",
  "documents": [
   {
    "id": "ind737_letter1",
@@ -158,6 +158,38 @@
     "notes": "One AI reader copied the signs, knowing the key; three other AI readers copied images 14, 20 and 23 from shape names alone, for the test. Not compared with the photographs in the review: PARES refused the request (403)."
    },
    "route": "Seville / Valladolid -> the Emperor or the court (addressee not named)"
+  },
+  {
+   "id": "ags_gym_19_118",
+   "read": "read",
+   "shelfmark": "Simancas, Archivo General, Guerra y Marina, GYM,LEG,19, f. 118 (PARES 4735509, images 366-369)",
+   "date": "summer 1555",
+   "year": 1555,
+   "country": "Spain",
+   "language": "Spanish",
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "margin",
+     "separate folio"
+    ],
+    "partial": true,
+    "source": "The clerk's short notes and figures in the margin, and two lines on the back (image 369). Not a decipherment: they give the subject of some items, the sums and the total."
+   },
+   "length": {
+    "tokens": 1384,
+    "distinct": 101,
+    "unit": "symbols",
+    "measured": true,
+    "file": "guerra1555/transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/4735509",
+    "image_quality": "good",
+    "notes": "Blind second copy by six AI agents from the images and a list of shapes, without the key: 1339 of 1384 signs identical (96.7 %), 1379 the same sign with marks left aside (99.6 %); differences in controls/COPIES.txt. No person has compared it with the image."
+   },
+   "route": "unknown"
   }
  ],
  "system": {
@@ -344,7 +376,75 @@
     "plaintext matching"
    ]
   },
-  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class stays read in part. No word was read or counted again.", "result": "partial"}
+  {
+   "date": "2027-01-01",
+   "kind": "verification",
+   "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class stays read in part. No word was read or counted again.",
+   "result": "partial"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "crib",
+   "technique": [
+    "crib testing",
+    "contextual inference"
+   ],
+   "what": "Account of summer 1555 (PR #5943): The clear notes and figures in the margin were set against the cipher items (vizcocho, galeras de Italia, pan, Orán y Bugía, the sums); the values they gave opened the other words.",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "transcription",
+   "what": "Account of summer 1555 (PR #5943): The 61 cipher lines of images 366-368 were copied sign by sign from enlarged images by the model that had the key.",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "control",
+   "what": "Account of summer 1555 (PR #5943): 20 sums spelled out in cipher equal the 20 figures in the margin and add up to the three running totals (104, 188, 210 thousand).",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "control",
+   "what": "Account of summer 1555 (PR #5943): The key, unchanged, read the 25 signs on the back of the paper (image 369), opened after the reading was finished: suma de lo que se ha de gastar por el Consejo de Guerra. The clear note below it gives the same subject and total.",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "control",
+   "what": "Account of summer 1555 (PR #5943): Blind second copy by six AI agents from the images and a list of shapes, without the key: 1339 of 1384 signs identical (96.7 %), 1379 the same sign with marks left aside (99.6 %); differences in controls/COPIES.txt.",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "control",
+   "technique": [
+    "language-model scoring",
+    "statistical test"
+   ],
+   "what": "Account of summer 1555 (PR #5943): Shuffled keys: key -4.495; best of 1000 shuffled -5.444, mean -5.898.",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Account of summer 1555 (PR #5943): Statistical validation (docs/_validate.py): 1384 tokens, 101 types, es-modern order 4: reading -2.185 per letter; random keys -4.064 (z 7.3); key annealed onto shuffled ciphertext best -2.638 (mean -2.659, z 27.9); annealer on the real text -2.269. Verdict: pass.",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "sibling key",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Account of summer 1555 (PR #5943): The finished key was compared with the one of sosa1554, letters 2-5: the same cipher. In the 353 words that stand in both, 579 of 599 signs (96.7 %) meet their usual partner (controls/SIBLING.txt). It settled the cancelled sign at 3.11 and the word sign V. M.; no other value changed.",
+   "result": "worked"
+  }
  ],
  "outcome": {
   "class": "read in part",
@@ -409,6 +509,22 @@
     "date": "2026-12-30",
     "source": "https://github.com/dbourdeau/cyphersolver/issues/5486",
     "note": "letters 2-5 copied, read and translated, with Claude; the draft of letter 3 found in Simancas"
+   },
+   {
+    "who": "dudout",
+    "role": "new cipher",
+    "date": "2026-12-03",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/1519",
+    "note": "Found the document in the TAMIS sweep of PARES.",
+    "covers": "the account of summer 1555 (catalogue 7043)"
+   },
+   {
+    "who": "elloza",
+    "role": "solution",
+    "date": "2027-01-01",
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/5943",
+    "note": "Transcription, key, reading and translation, with Claude (AI).",
+    "covers": "the account of summer 1555 (catalogue 7043)"
    }
   ],
   "texts": [
@@ -512,11 +628,36 @@
      "note": "A list by name, and whole sentences at the end; surnames are doubtful in places. No person has checked it."
     },
     "summary": "102 lots of gold and silver of passengers and private persons, by name and ship, and part of a letter from the officials at Seville about the passengers who stayed in Portugal."
+   },
+   {
+    "doc": "ags_gym_19_118",
+    "label": "Council of War, summer 1555 (GYM,LEG,19, f. 118)",
+    "transcription": "guerra1555/transcription.txt",
+    "decryption": "guerra1555/decryption.txt",
+    "reading": "guerra1555/reading.md",
+    "translation": "guerra1555/translation.md",
+    "state": "read",
+    "language": "es",
+    "cipher_words": 610,
+    "holes": 6,
+    "read_share": 0.9902,
+    "floor_used": false,
+    "cipher_markup": "**",
+    "summary": "What the Council of War assigned the money to that came from New Spain in June 1555, part of it taken from merchants and passengers: 20 sums, 210,000 ducats, for garrisons, galleys, fortresses and troops for Italy, eleven of them said to be too little.",
+    "note": "604 of 610 cipher words: one slip of the writer and five words whose doubled vowel the signs do not give are holes (609 by the contributor's count).",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5943 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2027-01-01",
+     "note": "Read whole: a list of 20 sums with their purposes, connected throughout; the sums equal the margin figures."
+    }
    }
   ],
   "key_file": [
    "key_frozen.tsv",
-   "letters2-5/key.tsv"
+   "letters2-5/key.tsv",
+   "guerra1555/key.tsv"
   ],
   "gaps": [
    {
@@ -550,16 +691,28 @@
     "detail": "Not seen; may print this key or a related one."
    }
   ],
-  "fraction_read": 0.9647,
+  "fraction_read": 0.9681,
   "fraction_read_unit": "words",
   "fraction_read_method": "measured",
-  "fraction_read_source": "Letters 2-5: 3,913 of 4,056 cipher words (letters2-5/words.tsv, written by decode.py count). Letter 1 (161 of 409 words) is decoded, not read, and is not in this figure.",
-  "key_evidence": "The key was built on the clear copy of letter 1 and tested on held-out paragraphs. Corrected on letters 2 and 3, it was closed and tested on three pages set aside; most of letter 3 agrees with a draft in clear found afterwards in Simancas.",
+  "fraction_read_source": "4,517 of 4,666 cipher words. Letters 2-5: 3,913 of 4,056 (letters2-5/words.tsv, written by decode.py count). The account of summer 1555: 604 of 610 (guerra1555/words.tsv; five words with a vowel doubled by the reader are holes). Letter 1 (161 of 409 words) is decoded, not read, and is not in this figure.",
+  "key_evidence": "The key was built on the clear copy of letter 1 and tested on held-out paragraphs. Corrected on letters 2 and 3, it was closed and tested on three pages set aside; most of letter 3 agrees with a draft in clear found afterwards in Simancas. The key was found a second time, from the margin notes of another paper (guerra1555): 579 of 599 signs agree.",
   "first_break": true,
   "validation": {
    "date": "2026-12-30",
    "verdict": "pass",
    "notes": "Letter 1: held-out paragraphs, 76.1% of the letters of the copy. Letters 2-5: the contributor’s closed table on three pages set aside, -2.312 per letter against -2.507 for the best of 1,000 shuffled tables (his record, not run again here); most of letter 3 agrees with a clear draft found afterwards."
-  }
+  },
+  "parts": [
+   {
+    "label": "Letters 1-5, 1554-1555",
+    "method": "key recovered based on plaintext from external sources",
+    "extent": "partial"
+   },
+   {
+    "label": "Account of the Council of War, summer 1555",
+    "method": "key recovered based on adjacent plaintext",
+    "extent": "complete"
+   }
+  ]
  }
 }

@@ -1,8 +1,8 @@
-# murguia1917b: General Francisco Murguía and the War Ministry (Generals Obregón and Castro), five telegrams, January and November 1917
+# murguia1917b: General Francisco Murguía and the War Ministry (Generals Obregón and Castro), seven telegrams, January to November 1917
 
 Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.5/34, 72 and 76. Not catalogue entries. The scans are linked, not copied.
 
-**Read.** 248 of 255 cipher words are sure (97.3 %), in five telegrams with one key. Each telegram passes the bar by itself.
+**Read.** 576 of 600 cipher words are sure (96.0 %), in seven telegrams with one key. Each telegram passes the bar by itself.
 
 | | Telegram | Groups | Cipher words | Sure | Restored or not read | Texts |
 |---|---|---|---|---|---|---|
@@ -11,6 +11,8 @@ Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Op
 | t3 | 9 January 1916 on the sheet; by its content and the other telegrams, 1917, Gen. Francisco Murguía, Parral, to Gen. Álvaro Obregón, Minister of War and Navy, Mexico City, XI/481.5/72, part 1, PDF pp. 6 and 7 | 700 | 154 | 151 | 3 | [reading](texts/t3_reading.md), [English](texts/t3_translation.md), [scan](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_5_72_1.pdf#page=6) |
 | t4 | 13 November 1917, Gen. Francisco Murguía, Saltillo, to Gen. J. A. Castro, Undersecretary of War and Navy, Mexico City, XI/481.5/34, part 1, PDF p. 211 | 91 | 21 | 21 | 0 | [reading](texts/t4_reading.md), [English](texts/t4_translation.md), [scan](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_5_34_1.pdf#page=211) |
 | t5 | 18 November 1917, Gen. Francisco Murguía, Saltillo, to Gen. J. A. Castro, Undersecretary of War and Navy, Mexico City, XI/481.5/34, part 1, PDF p. 218 | 52 | 11 | 11 | 0 | [reading](texts/t5_reading.md), [English](texts/t5_translation.md), [scan](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_5_34_1.pdf#page=218) |
+| t6 | 3 March 1917, Gen. F. Murguía, Parral, to Gen. A. Obregón, XI/481.5/76, part 3, PDF pp. 13 to 14 | 894 | 171 | 164 | 7 | [reading](texts/t6_reading.md), [English](texts/t6_translation.md), [scan](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_5_76_3.pdf#page=13) |
+| t7 | 6 February 1917, no. 36, Gen. F. Murguía, Santa Rosalía, to Gen. A. Obregón, XI/481.5/76, part 6, PDF pp. 58 (foot) and 59 | 743 | 174 | 164 | 10 | [reading](texts/t7_reading.md), [English](texts/t7_translation.md), [scan](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_5_76_6.pdf#page=58) |
 
 A word is *sure* when every group in it gives the word with the letter in key.tsv. Words are counted as sent, with the spelling of the sender. t1 has fewer than 40 cipher words and two holes, so the short-text floor of the README is used for it.
 
@@ -64,14 +66,27 @@ Bernardo Montalvo searched for the starting letters of the four rows on each tel
 - t4: 34 (third run, group 6) - read: 34, the 3 typed over another figure; checked: image, blind second reading, decode; it gives the m of *permito*
 - t5: 52, 65 and 36 (groups 13, 30 and 32) - read: as given, crossed by a pencil stroke; checked: image, blind second reading, decode; they give the e of *en*, the a of *las* and the o of *ordenes*
 
+## Added on 1 January 2027 (issue #5911)
+
+Two telegrams to General Obregón read with the key of this folder by tox5tox5. t6 has the same text as t24 of [murguia1917](../murguia1917/NOTES.md), sent to Carranza on the same day in the other key, so each confirms the other.
+
+**t6.** XI/481.5/76, part 3, PDF pp. 13 to 14. The same text that he sent to Carranza on that day: bandits about the Río Sixtín, a column wanted from Durango, Villa on his way south. Letters of the period stand over the numbers (contributor); they were not compared here. Open: Bernardo, Sixtín, indicados, de, municionados, que, Zapata.
+
+**t7.** XI/481.5/76, part 6, PDF pp. 58 (foot) and 59. He copies General Favela’s report from Namiquipa: Villa has gone south, Salazar and Quevedo are in the sierra of Casas Grandes. First read by Bernardo Montalvo (Zenodo 10.5281/zenodo.25734115, N1040). One number differs from Bernardo Montalvo’s copy (49 here, 43 there). Open: vía, d, sur, Hermanas, con, miembros, merodea, Quevedo, internen, Salazar.
+
+The numbers, the readings and the English are tox5tox5’s, made with an AI model. Here the key was applied again by program, every word was counted again (`verification/words_5911.tsv`) and accents, capitals and punctuation were added to the Spanish. A word is *sure* when every number gives its letter with the key, or when a clear text of the time of the same message gives the word. No person has checked these texts.
+
 ## Limits
 - The groups were read from the scans by an AI model. Another agent then read the sheets from the scans alone, without the transcription, the key or the reading. Of 1198 groups it differed in two, both faint: t3 run 5 group 16 (80 for 30) and run 25 group 48 (08 for 03). Both readers are models of the same family, so they can share an error. No person has checked the transcriptions or the readings.
 - t3 is dated 1916 on the sheet. The year 1917 is taken from its content and from the telegrams beside it.
 - t3 is on worn typewriter ribbon, with many faint figures; those that matter are listed above.
 - The persons and places are as the texts give them, and were not looked up.
+- t6 to t7 (added 1 January 2027): the numbers were copied by the contributor with an AI model and no person has checked them. They were not compared with the scans here.
 
 ## Remaining gaps
 - enemigo, tardanza (t1); Ozuna, pierde (t2); encontrarse, Bárbara, superintendente (t3) - blocker: no-key-material; one letter each; the figures on the sheets do not give the word
+- Bernardo, Sixtín, indicados, de, municionados, que, Zapata (t6) - blocker: no-key-material; the numbers as copied do not give the word
+- vía, d, sur, Hermanas, con, miembros, merodea, Quevedo, internen, Salazar (t7) - blocker: no-key-material; the numbers as copied do not give the word
 
 ## Escalation
 - [x] siblings - five more telegrams in this key were edited and stay out, because each is below the bar: 72 part 1, PDF p. 12 (47 of 54 words); 34 part 1, PDF pp. 219-220 (43 of 46), p. 230 (144 of 153) and p. 237 (107 of 114); 111, PDF pp. 46-49 (22 of 25, three holes)
@@ -86,3 +101,5 @@ The maintainers read t3 on 23 December 2026 from the cipher alone, with this key
 
 ## Credit
 Bernardo Montalvo (0xmontalvo), issue #3298: found the telegrams, transcription, key and readings, made with Claude (Anthropic). Zenodo, https://doi.org/10.5281/zenodo.25595075, CC BY 4.0.
+
+t6, t7: tox5tox5, [issue #5911](https://github.com/dbourdeau/cyphersolver/issues/5911), with Claude (Anthropic), CC BY 4.0: transcription, readings and translations. Bernardo Montalvo read t7 first (Zenodo, https://doi.org/10.5281/zenodo.25734115, N1040), and the key is his. The telegrams were on the sweep list of Daniel Bourdeau.

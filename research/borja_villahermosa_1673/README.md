@@ -1,5 +1,7 @@
 # Francisco de Borja’s letters to the Duke of Villahermosa, Madrid, 1673 and 1678
 
+(1 January 2027: the full table of this cipher, with five more papers of 1675 to 1678, is in [targets/borja1675](../../targets/borja1675/NOTES.md). The values below were published first.)
+
 The 1678 office decipherment supplies number values that recover parts of Borja’s letter of 20 December 1673. On f. 1v the older letter reads **cuydado de usar de la ci[f]ra**, “care to use the cipher”. The sender wrote *usar* openly. On f. 3r five successive groups give **todos los**, “all the”. The same two groups for *los* recur at the end of the next line. Seven selected spans are recorded below. Much of the letter still needs transcription and decipherment.
 
 ## The witnesses and earlier readers

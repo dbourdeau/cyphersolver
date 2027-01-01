@@ -3,6 +3,7 @@
 Copied on 30 December 2026 at George Lasry's request, from George Lasry's credit list of 30 December 2026 (research/ww1ciphers_lasry_2026-12-30/requests.md). Each reading is his, on
 ww1ciphers.com, unless the credit line names someone else; the page link is the authority. Our own
 readings, where we have one, stay in their files; this file does not replace them. Counts are his.
+One private person in m/15047 stands here by initials, and the letters of the name as dots (house rule, 1 January 2027).
 
 ## Document 10643 = ww1ciphers m/15046
 
@@ -136,12 +137,12 @@ Pay no attention to this telegram.
 | 24 | 647966 | 64 75 22 | п о л |  |
 | 25 | 0845330 |  | ? |  |
 | 26 | [tire] |  | [tire] | en clair |
-| 27 | 074575 | 07 41 31 | х а р |  |
-| 28 | 411285 | 41 08 41 | а к а |  |
-| 29 | 335985 | 33 55 41 | з в а |  |
-| 30 | 228631 | 22 81 87 | л е н |  |
-| 31 | 512331 | 51 18 87 | т и н |  |
-| 32 | 743333 | 74 3333 | ы |  |
+| 27 | 074575 | 07 41 31 | х • • |  |
+| 28 | 411285 | 41 08 41 | • • • |  |
+| 29 | 335985 | 33 55 41 | • в • |  |
+| 30 | 228631 | 22 81 87 | • • • |  |
+| 31 | 512331 | 51 18 87 | • • • |  |
+| 32 | 743333 | 74 3333 | • |  |
 | 33 | [zpt] |  | [zpt] | en clair |
 | 34 | 648008 | 64 75 64 | п о п |  |
 | 35 | 416004 | 41 55 60 | а в ш |  |
@@ -160,11 +161,11 @@ Pay no attention to this telegram.
 
 **Running text (Russian)**
 
-Предлагаю настоять на обмене в первую очередь учительницы […] Днепровского стрелполка Хараказ Валентины, попавшей в плен на реке Уборте, участке Перга–Юров[о].
+Предлагаю настоять на обмене в первую очередь учительницы […] Днепровского стрелполка Х. В., попавшей в плен на реке Уборте, участке Перга–Юров[о].
 
 **English translation**
 
-I propose to insist on the exchange, first of all, of the teacher […] of the Dnieper Rifle Regiment, Valentina Kharakaz, who was taken prisoner on the river Ubort, sector Perga–Yurovo.
+I propose to insist on the exchange, first of all, of the teacher […] of the Dnieper Rifle Regiment, V. Kh., who was taken prisoner on the river Ubort, sector Perga–Yurovo.
 
 **Notes on the record**
 

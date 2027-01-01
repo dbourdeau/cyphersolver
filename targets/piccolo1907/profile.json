@@ -1,0 +1,172 @@
+{
+ "schema_version": 1,
+ "target": "piccolo1907",
+ "title": "Il Piccolo (Trieste), 15 March 1907: \"San Pasquale!\", a notice by Coccò with every word written backwards",
+ "documents": [
+  {
+   "id": "1907-03-15",
+   "read": "read",
+   "shelfmark": "Il Piccolo (Trieste), 15 March 1907, p. 6, notice 3727 (Internet Archive, item Piccolo_1907-03-15)",
+   "year": 1907,
+   "date": "15 March 1907",
+   "country": "Austria-Hungary",
+   "route": "private notice; Coccò to \"San Pasquale\"",
+   "language": "Italian",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment with the text."
+   },
+   "length": {
+    "tokens": 35,
+    "distinct": 15,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription_1907-03-15.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://iiif.archive.org/image/iiif/2/Piccolo_1907-03-15%2fPiccolo_1907-03-15_jp2.zip%2fPiccolo_1907-03-15_jp2%2fPiccolo_1907-03-15_0005.jp2/2180,3100,520,450/full/0/default.jpg",
+    "image_quality": "good",
+    "notes": "Copied from the scan by the contributor (issue #5857), twice; the two copies agree in all 46 letters. The review compared it with the scan: no difference."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "transposition"
+  ],
+  "summary": "Every word is written backwards; the words stand in their order.",
+  "symbol_kind": "letters",
+  "distinct_symbols": 26,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "not applicable",
+  "word_division": "kept"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "The contributor knows of no solution in print, and a web search found none (31 December 2026).",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Jacob Houtrouw set the task and sent the result; AI agents searched, copied, solved and wrote it up. No person has compared the reading with the scan.",
+  "tools": [
+   "search of machine text of newspapers (contributor)",
+   "test of 104 simple alphabets (contributor)",
+   "decode.py (this folder)",
+   "docs/_replay.py"
+  ],
+  "models": [
+   "Claude Opus 5.6 (contributor, as stated in issue #5857)",
+   "AI agent (review for the maintainers)"
+  ],
+  "first_date": "2026-12-31",
+  "last_date": "2027-01-01"
+ },
+ "solution": [
+  {
+   "date": "2026-12-31",
+   "kind": "literature search",
+   "what": "Found by a search of the machine text of Il Piccolo in the Internet Archive for notices whose words are dictionary words only when read backwards (contributor, issue #5857).",
+   "result": "worked",
+   "technique": [
+    "exhaustive search"
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "transcription",
+   "what": "Copied twice from the scan by AI agents of the contributor. The review compared it: no difference.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "hypothesis",
+   "what": "Of 104 simple ways of writing this one gives 3 words out of 5 in a list of the 30,000 commonest Italian words, the next best 1 (contributor; the review turned the words round by script).",
+   "result": "worked",
+   "technique": [
+    "exhaustive search"
+   ]
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "verification",
+   "what": "The review applied the key by script to every sign; decode.py --check and docs/_replay.py: 5 of 5 cipher words as the key gives them, every other word marked.",
+   "result": "worked"
+  },
+  {"date": "2027-01-01", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 35 tokens, 15 types, it-modern order 4: reading -1.977 per letter; Verdict: too short.", "result": "partial"}
+ ],
+ "outcome": {"validation": {"date": "2027-01-01", "model": "it-modern", "file": "validation.tsv", "tokens": 35, "types": 15, "tokens_per_type": 2.33, "score": -1.977, "nulls": {}, "verdict": "too short", "notes": "claimed per-occurrence score -1.977; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached n/a"}, 
+  "class": "read",
+  "first_break": true,
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "The rule was found from the letters alone (contributor).",
+  "key_evidence": "All five words are Italian; spiegazioni and contegno are long words.",
+  "key_file": [
+   "key.tsv"
+  ],
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 1.0,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "5 of 5 cipher words (decode.py --check).",
+  "verification": ["key confirms"],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "houtrouw",
+    "role": "new cipher with solution",
+    "date": "2026-12-31",
+    "note": "Jacob Houtrouw (writing as Jake Tschakka), with Claude Opus 5.6: search, transcription, key, reading and translation (issue #5857).",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5857"
+   }
+  ],
+  "gaps": [],
+  "texts": [
+   {
+    "doc": "1907-03-15",
+    "label": "Il Piccolo, Trieste, 15 March 1907, p. 6, notice 3727",
+    "transcription": "transcription_1907-03-15.txt",
+    "decryption": "decryption_1907-03-15.txt",
+    "reading": "reading_1907-03-15.md",
+    "translation": "translation_1907-03-15.md",
+    "language": "it",
+    "state": "read",
+    "read_share": 1.0,
+    "cipher_words": 5,
+    "holes": 0,
+    "summary": "Coccò asks somebody called \"San Pasquale\" to explain their conduct.",
+    "note": "5 of 5 cipher words as the key gives them.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5857 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2027-01-01",
+     "note": "One short message in telegram style, every letter as printed."
+    }
+   }
+  ]
+ }
+}

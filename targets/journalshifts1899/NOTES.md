@@ -59,3 +59,7 @@ The notices 29 (2 May 1900), D. 11 and B. J. M. (13 December 1899), A. R. L. and
 ## Credit
 
 Bryce Adams (https://bryce.se), with Antigravity (Gemini): copy, key, readings and translations (issues #4932 and #5186, CC BY 4.0). Counts, comparison with the scans and files: the review (AI agent). The first key: this project's review of 13 December 2026 (PR #2206).
+
+## Same key
+
+Some notices here use the key of `targets/lili1899` (chikchikchak, PR #5953, 1 January 2027), which has the full list of notices in that key; see its NOTES.md.

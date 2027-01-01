@@ -1,16 +1,25 @@
-# Partial Second Reception of RAK No. 774/795 — CAW-WBH I.301.8.657, part 1, PDF pp. 119-120 (folios 116-117)
+# Partial second reception of RAK no. 774/795: CAW-WBH I.301.8.657, part 1, PDF pp. 119-120 (folios 116-117)
 # Source scan: https://web.archive.org/web/20200703150458id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_657_1.pdf#page=119
-# Station: 2nd Army Field Radio Station No. 28 (no. 991, Plut. Andrejewski, copied 13 November 1921 04:30 under heavy interference:
-#   "Stacja niemiecka przeszkadza bardzo silnie tak że nie można było dalej przyjmować").
-# Polish Cipher Bureau pencil decipherment of the 28-group four-figure address preamble on PDF p. 119:
+# Station: 2nd Army field radio station no. 28 (telegram no. 991 of 13/11, 18 15; copied 12/11, 1650; Plut. Andrejewski).
+# Heading as typed: "zdow 2 armji 991 13/11 18 15 = rak . 4 gi a 6 ng - sledite - nr 795 283 gr d 48 d 83 1211 0810-"
+# Pencil decipherment of the four-figure address groups by the Polish Cipher Bureau, PDF p. 119:
 #   нач оперупр шта к в о копия ком кор 1 , нач дивам 1 чер. каз. и 4 5 стрелк.
-# Blind transcription of first and last surviving quarters of the 85 six-figure body groups on Copy 2 (collated against Copy 1):
-# First surviving block (aligning to Copy 1 g001..g023):
-008807 769487 702882 899377 826777 899970 699116 999439 832453 488759
-948495 610819 536230 258119 885076 827110 948770 789593 924520 763111
-123561 174751 179231
-# Closing surviving block before QRM cut-off at Copy 1 g109 (note Copy 2 preserves 632404 at Copy 1 g107 = Бубновка):
-104885 235663 577785 690688 116947 750224 113623 810924 759559 377511
-472477 233759 238987 693798 249848 970136 260324 991107 259806 259848
-442666 887510 377537 448056 268898 079559 969578 952603 632404 955956
-037578
+# Then in clear: "karta 3- 10 werst wu 2 me kwok oktabrt kwok -"
+# CORRECTED 31 December 2026 after Tarruck Wheeler's check (issue 5830), compared again with the scan. The earlier version of
+#   this file gave Copy 1's figures in most places of the closing part, left out the middle, and quoted a Polish sentence and a time
+#   (04:30) that are not on the sheet.
+# As typed: a dot is the typist's own dot for a missed figure; ? is a figure written over by hand; [x: ] is struck out on the sheet.
+# g numbers are the groups of Copy 1 (transcription.txt). Pencil additions on the sheet (163379, 255440, 602850, 137952 795980,
+#   625817 and single figures) agree with Copy 1, may be taken from it, and are not used here.
+g1    008807 769487 702882
+g4    899377 826777 899970 699116 999439 832453 488759 948495 610819 536230
+g14   258119 885076 827110 948770 789593 924520 763111 123561 174751 179231 [x:1893]
+g24   [x:18923] 256360 378569 589872 634377 581690 25532 750 353270 707210 206.373
+g37   602??6 295562 80135 [x:543035] 544035 944030 806035 675993 709766
+g44   948777 588268 847813 706697 511238 085029 859077 537380 344367 781818
+# clear text: "zaledwie slychac silne   silne przeskody stacji niemieckich - 3 - min" (hardly audible; strong interference from German stations)
+g82   590688 116847 750224 113623 810924 810924 759559 377511 742470
+g90   223759 238..7 693798 249848 070136 260324 991107 259806 9598.. ..
+# PDF p. 120
+g99   66 8875.. 377537 448056 268898 060578 952603 632404 955956 037575
+# clear text: "dalszy odbior niemozliwy stop pol nr 28 stop 12/11- 1650 stop andrejewski plut Ldz 2502/ w" (further reception impossible)

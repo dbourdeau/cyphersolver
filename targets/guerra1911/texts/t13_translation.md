@@ -1,0 +1,3 @@
+# 19 December 1910, no. 846 (draft), XI/481.5/60, part 3, PDF p. 105
+
+Colonel Martín L. Guzmán tells me from Bustillos: "The commanders wounded by bullets are: the undersigned, with a fracture of the right tibia; Lieutenant Colonel Ángel Vallejo, with a fracture of the left radius; Major Vito Alessio Robles, in [..] the chest and right arm; and Captain José C. Gallegos, with a fracture of the bones of the left leg. Of these four the only one who in the doctors' opinion is fit to go on with the expedition is Major Alessio Robles. The dead were: infantry, 2nd Sergeants Julio Vital and Anastacio Valencia […]" [a list of names in clear follows].

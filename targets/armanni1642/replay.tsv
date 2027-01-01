@@ -1,7 +1,6 @@
 # key replay (docs/_replay.py): every word where the reading is not the key output
 line	cipher	key_output	reading	class
 R01	57	{57}	#	no-value
-R01	26	{26}	#	no-value
 R01	27	{27}	#	no-value
 R01	82	{82}	#	no-value
 R01	27	{27}	#	no-value
@@ -10,4 +9,5 @@ R04	27	{27}	#	no-value
 R06	29 X 49 59	lano	[m]ano	marked
 R08	69 11 14 89 57 49 15	padr{57}ne	padr[o]ne	marked
 R10	57	{57}	#	no-value
-R10	26	{26}	#	no-value
+S02	70	{70}	#	no-value
+S03	38	{38}	#	no-value
