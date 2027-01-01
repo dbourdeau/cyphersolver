@@ -968,6 +968,7 @@ Studies run over the finished targets and their profiles.
 | [`qa/`](qa/) |  |
 | [`routes/`](routes/) | Many routes to one reading |
 | [`reading_audit/`](reading_audit/) | Reading audit, 22 October 2026 |
+| [`arabic_pages_visual/`](arabic_pages_visual/) | Arabic pages visual (31 Dec 2026) |
 | [`comma_visual_2026-12-31/`](comma_visual_2026-12-31/) | CoMMA visual (31 Dec 2026) |
 
 ## Not yet filed

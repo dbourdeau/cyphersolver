@@ -775,9 +775,10 @@ footer .in nav {display:flex;flex-wrap:wrap;gap:.65rem 1.25rem}
 @media(min-width:761px){.dial-wake {display:none}}
 
 /* the Voynich origin map, below the hero */
-.mapband {width:var(--spread);margin:clamp(1.4rem,3vw,2.4rem) auto;display:grid;grid-template-columns:1fr 1fr;gap:clamp(.9rem,1.6vw,1.4rem)}
+.mapband {width:var(--spread);margin:clamp(1.4rem,3vw,2.4rem) auto}
+.mb-slides {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:clamp(.9rem,1.6vw,1.4rem)}
 .mapband a {display:flex;align-items:flex-end;position:relative;overflow:hidden;min-height:clamp(420px,38vw,500px);--mb-bg:#07131b;--mb-ink:#fff6e5;border-radius:var(--radius);background:var(--mb-bg);color:var(--mb-ink);text-decoration:none;border:1px solid #dfb36f55}
-.mapband a#comma {--mb-bg:#0c0f1c}
+.mapband a#comma,.mapband a#arabic-pages {--mb-bg:#0c0f1c}
 .mapband img {position:absolute;inset:0;display:block;width:100%;height:72%;object-fit:cover;object-position:62% 50%;transition:transform .6s}
 .mapband #comma img {object-position:50% 50%}
 .mapband a:hover img {transform:scale(1.025)}
@@ -789,10 +790,29 @@ footer .in nav {display:flex;flex-wrap:wrap;gap:.65rem 1.25rem}
 .mapband .vm-d {font:400 1rem/1.5 var(--ui);color:#dfe3df;max-width:56ch;text-wrap:pretty}
 .mapband .vm-go {font:600 1rem var(--ui);background:var(--mb-ink);color:var(--mb-bg);border-radius:var(--r-sm);padding:.7rem 1.1rem;margin-top:.2rem}
 @media (max-width:760px) {
-  .mapband {grid-template-columns:1fr}
   .mapband a {min-height:0;padding-top:150px}
   .mapband img {height:230px}
   .mapband a::after {inset:110px 0 0;background:linear-gradient(transparent,var(--mb-bg) 120px)}
   .mapband .vm-go {width:100%;text-align:center;min-height:48px}
 }
 @media (prefers-reduced-motion:reduce) {.mapband img {transition:none}.mapband a:hover img {transform:none}}
+/* with script: one large tile at a time, the others wait behind it */
+.rot .mb-slides {grid-template-columns:minmax(0,1fr);gap:0}
+.rot .mb-slides a {grid-area:1/1;opacity:0;visibility:hidden;transition:opacity .9s,visibility .9s}
+.rot .mb-slides a.on {opacity:1;visibility:visible;z-index:1}
+.mb-nav {display:flex;flex-wrap:wrap;gap:.5rem;margin-top:.7rem}
+.mb-nav[hidden] {display:none}
+.mb-nav button {font:600 1rem var(--ui);color:inherit;background:none;border:1px solid color-mix(in srgb,currentColor 32%,transparent);border-radius:var(--r-sm);padding:.5rem .9rem;min-height:44px;cursor:pointer}
+.mb-nav button:hover {border-color:currentColor}
+.mb-nav button:focus-visible {outline:3px solid var(--brass);outline-offset:2px}
+.mb-nav button[aria-pressed=true] {background:#dfb36f;color:#0c0f1c;border-color:#dfb36f}
+.mb-nav .mb-p {margin-left:auto}
+@media (min-width:761px) {
+  .rot .mb-slides a {align-items:center;min-height:clamp(400px,36vw,520px)}
+  .rot .mb-slides img {left:auto;right:0;width:76%;height:100%;object-position:50% 50%}
+  .rot .mb-slides a::after {background:linear-gradient(90deg,var(--mb-bg) 25%,color-mix(in srgb,var(--mb-bg) 80%,transparent) 40%,transparent 64%)}
+  .rot .mb-slides .vm-t {width:min(46%,540px);padding:clamp(1.6rem,3vw,3rem)}
+  .rot .mb-slides b {font-size:clamp(1.8rem,2.9vw,2.7rem)}
+}
+@media (max-width:760px) {.mb-nav button {flex:1 1 40%;padding:.5rem}.mb-nav .mb-p {margin-left:0}}
+@media (prefers-reduced-motion:reduce) {.rot .mb-slides a {transition:none}}
