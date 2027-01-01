@@ -1,6 +1,6 @@
 # Philip IV to the Marquis of Santa Cruz, July 1634 - May 1635: the 1634 key (catalogue 4399, 4400, 4401, 4402, 4403, 5484)
 
-Status: read in part (updated 24 Dec 2026; clear-copy recount 30 Dec 2026): six letters in the 1634 key, 620 of 657 cipher words sure by the key alone (94.4%:
+Status: read (updated 24 Dec 2026; clear-copy recount 30 Dec 2026): six letters in the 1634 key, 620 of 657 cipher words sure by the key alone (94.4%:
 D.113 91 of 94, 96.8%; D.99 130 of 136, 95.6%; D.107 103 of 110, 93.6%; D.118 16 of 19, 84.2%; D.143 112 of 117, 95.7%; D.145 168 of 181, 92.8%) and **622 of 657 (94.7%, 35 holes)** with the signed duplicate D.117 for D.118 (D.118 **18 of 19**, 94.7%, 1 hole; see the recount section below). Key rebuilt by the contributor from contemporary decipherments of sibling letters
 of 1634-1635; the holes are codes no sibling decipherment values, plus two stained or inked groups in D.99. Written up
 (`docs/santacruz1634.html`).

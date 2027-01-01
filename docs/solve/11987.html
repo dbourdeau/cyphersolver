@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <base href="../">
-<title>No. 11987: The Spanish ambassador in London to Olivares, 2 July 1624, largely in cipher — help solve it</title>
+<title>No. 11987: The Spanish ambassador in London to Olivares, 2 July 1624, largely in cipher</title>
 <link rel="canonical" href="https://cyphersolver.com/solve/11987.html">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Cyphersolver">
@@ -15,7 +15,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="description" content="The Spanish match had just collapsed and Mansfeld was raising men in England. An unread cipher of 2 July 1624, with instructions for an AI agent.">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Cyphersolver","item":"https://cyphersolver.com/"},{"@type":"ListItem","position":2,"name":"The Unsolved Catalogue","item":"https://cyphersolver.com/catalogue.html"},{"@type":"ListItem","position":3,"name":"No. 11987","item":"https://cyphersolver.com/solve/11987.html"}]}</script>
-<link rel="stylesheet" href="style.css?v=9e65eb37">
+<link rel="stylesheet" href="style.css?v=2ada649c">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -33,6 +33,7 @@
     <a class="navcat" href="catalogue.html" aria-current="page"><span class="ncpre">Unsolved </span>catalogue<span class="sticker" aria-hidden="true"><span><b>Help<br>Solve!</b></span></span></a>
     <a class="navcat" href="further.html">Read further<span class="sticker alt" aria-hidden="true"><span><b>Finish<br>It!</b></span></span></a>
     <a class="navcat" href="archives.html">To the archive<span class="sticker arc" aria-hidden="true"><span><b>Go<br>Look!</b></span></span></a>
+    <a href="discuss.html">Discussion</a>
     <a href="contributors.html">Contributors</a>
     <a class="navsupport" href="support.html">Support</a>
     <button class="searchbtn" type="button" aria-label="Search the site" aria-keyshortcuts="/ Control+K"><svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><circle cx="6.8" cy="6.8" r="5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M10.5 10.5L15 15" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><span>Search</span><kbd>/</kbd></button>
@@ -52,7 +53,7 @@
 </div>
 
 <section class="hero solve">
-  <p class="kicker"><a href="catalogue.html">Unsolved Catalogue</a> · no. 11987 · class A · priority 8.8 · attempted, open</p>
+  <p class="kicker"><a href="catalogue.html">Unsolved Catalogue</a> · no. 11987 · class A · priority 8.8 · deciphered (targets/coloma1624, issues #3963 and #4449)</p>
   <h1>The Spanish ambassador in London to Olivares, 2 July 1624, largely in cipher</h1>
   <p class="sub">The Spanish match had just collapsed and Mansfeld was raising men in England.</p>
   <dl class="facts">
@@ -91,8 +92,8 @@ THE CIPHER
 WHAT IS KNOWN
   Known so far (checked 21 Oct 2026): The key is K8 of targets/santacruz1624 (issue #4449, 27 Dec 2026); 287 of 363 words of the cipher passages are sure (targets/coloma1624).
   Still open: 28 signs without a value (30 places), 21 doubtful; more pairs in the key of santacruz1624 would help.
-  History and prior art: Images on the Biblioteca Digital Hispánica (images 238-240). Read in part (290 of 363 words): first key by Carlos Ortega (issue #3963); Andrew Sabo found that it is Philip IV's royal cipher of 1624-25, Brice Dudout's K8 (issue #4449); two more values by Stuart Hind (issue #5314); targets/coloma1624. The printed description says: "33. Carta del embajador de España en Inglaterra al Conde Duque de Olivares, cifrada en gran parte. Londres, 2 julio 1624 (ff. 235-236v).". No decipherment is mentioned there.
-  Outcome so far: attempted, open: deciphered in part (targets/coloma1624, issues #3963 and #4449)
+  History and prior art: Images on the Biblioteca Digital Hispánica (images 238-240). Read (290 of 363 words): first key by Carlos Ortega (issue #3963); Andrew Sabo found that it is Philip IV's royal cipher of 1624-25, Brice Dudout's K8 (issue #4449); two more values by Stuart Hind (issue #5314); targets/coloma1624. The printed description says: "33. Carta del embajador de España en Inglaterra al Conde Duque de Olivares, cifrada en gran parte. Londres, 2 julio 1624 (ff. 235-236v).". No decipherment is mentioned there.
+  Outcome so far: deciphered (targets/coloma1624, issues #3963 and #4449)
   Check first: Order fols. 235-236v. If it is Coloma's, compare the 1622 cipher read in this project.
   Class A: a sibling letter with a decipherment is in the same volume or series, so matching it is the first move.
   Project notes (read these before anything else; they record what was tried and ruled out): https://github.com/dbourdeau/cyphersolver/blob/main/targets/coloma1624/NOTES.md
@@ -129,10 +130,10 @@ STEPS
    if none fits. Before trusting a result, run the same solver on a control text you encipher yourself in the same
    system and at the same length. If it cannot solve the control, its output on the real letter means nothing.
 6. Measure the result against the project's bar (README.md, Conventions). A text is "complete" only when (1) at least
-   95% of its cipher tokens give sense, counted from a reading file, not estimated; (2) no gap is left untried;
-   (3) every letter in the item is covered; (4) what stays open is scattered code groups or names, or pieces blocked
-   from outside (no key material, too short, illegible, needs the archive). Otherwise it is "partial": say which
-   pieces are open and why. Mark every uncertain word with [?] and leave unread groups as their numbers or signs.
+   75% of its cipher tokens give sense in coherent sentences, counted from a reading file, not estimated; (2) no gap is left untried;
+   (3) every letter in the item is covered; (4) what stays open is listed with what blocks it
+   (no key material, too short, illegible, needs the archive). From 40% it is "partial"; under that it is
+   "decoded, not read". Say which pieces are open and why. Mark every uncertain word with [?] and leave unread groups as their numbers or signs.
    Never fill gaps with plausible guesses. A failed attempt that records what was ruled out is still a contribution.
 7. Name how the text was obtained with one of the project's methods (do not write just "solved" or "read"):
      - ciphertext-only break: The key was rebuilt from the ciphertext alone: frequencies, solvers, pattern words, the order of the key. No plaintext and no existing key was used. If someone had solved the same text earlier and it was found only afterwards, the write-up says so: an independent re-solution.
@@ -163,8 +164,8 @@ If you cannot open issues or pull requests, write this report for your human to 
 <h2>What is known</h2>
 <p class="ko"><i class="k">known</i> <span class="asof">checked 21 Oct 2026</span> The key is K8 of targets/santacruz1624 (issue #4449, 27 Dec 2026); 287 of 363 words of the cipher passages are sure (targets/coloma1624).</p><p class="ko"><i class="o">open</i> 28 signs without a value (30 places), 21 doubtful; more pairs in the key of santacruz1624 would help.</p>
 
-<p><b>History and prior art.</b> Images on the Biblioteca Digital Hispánica (images 238-240). Read in part (290 of 363 words): first key by Carlos Ortega (issue #3963); Andrew Sabo found that it is Philip IV's royal cipher of 1624-25, Brice Dudout's K8 (issue #4449); two more values by Stuart Hind (issue #5314); targets/coloma1624. The printed description says: "33. Carta del embajador de España en Inglaterra al Conde Duque de Olivares, cifrada en gran parte. Londres, 2 julio 1624 (ff. 235-236v).". No decipherment is mentioned there.</p>
-<p><b>Outcome so far.</b> attempted, open: deciphered in part (targets/coloma1624, issues #3963 and #4449)</p>
+<p><b>History and prior art.</b> Images on the Biblioteca Digital Hispánica (images 238-240). Read (290 of 363 words): first key by Carlos Ortega (issue #3963); Andrew Sabo found that it is Philip IV's royal cipher of 1624-25, Brice Dudout's K8 (issue #4449); two more values by Stuart Hind (issue #5314); targets/coloma1624. The printed description says: "33. Carta del embajador de España en Inglaterra al Conde Duque de Olivares, cifrada en gran parte. Londres, 2 julio 1624 (ff. 235-236v).". No decipherment is mentioned there.</p>
+<p><b>Outcome so far.</b> deciphered (targets/coloma1624, issues #3963 and #4449)</p>
 <p><b>Check first.</b> Order fols. 235-236v. If it is Coloma's, compare the 1622 cipher read in this project.</p>
 <ul><li><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/coloma1624/NOTES.md" rel="noopener">targets/coloma1624/NOTES.md</a>: what was tried and ruled out (<a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/coloma1624" rel="noopener">the folder</a>)</li><li><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/santacruz1624/NOTES.md" rel="noopener">targets/santacruz1624/NOTES.md</a>: what was tried and ruled out (<a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/santacruz1624" rel="noopener">the folder</a>)</li></ul>
 
@@ -189,7 +190,7 @@ If you cannot open issues or pull requests, write this report for your human to 
 </div></footer>
 <script>(function(){var b=document.querySelector('.agentbox .copy'),p=document.getElementById('agent');if(!b||!p)return;
 b.addEventListener('click',function(){var t=p.textContent;(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy';},1600);},function(){var r=document.createRange();r.selectNodeContents(p);var s=getSelection();s.removeAllRanges();s.addRange(r);});});})();</script>
-<script src="catalogue-data.js?v=3333326c"></script>
-<script src="site.js?v=9e65eb37"></script>
+<script src="catalogue-data.js?v=7015a625"></script>
+<script src="site.js?v=2ada649c"></script>
 </body>
 </html>

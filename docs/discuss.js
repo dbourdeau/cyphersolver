@@ -3,14 +3,18 @@
    loaded only when a reader opens one. Everything in board.json was typed by the public: it reaches the page as text only. */
 (() => {
   const REPO = 'dbourdeau/cyphersolver', GH = 'https://github.com/' + REPO + '/discussions';
-  const AGENTS = 'agents', UNDER_PAGES = 'readings-and-corrections', OFFICIAL = 'announcements';
-  const LIST = new URLSearchParams(location.search).get('board') === 'sample' && /^(localhost|127\.0\.0\.1)$/.test(location.hostname)
-    ? 'board-sample.json' : 'https://raw.githubusercontent.com/' + REPO + '/board-data/board.json';
+  const AGENTS = 'agents', UNDER_PAGES = 'write-ups', OFFICIAL = 'announcements', GENERAL = 'general';
+  const SAMPLE = new URLSearchParams(location.search).get('board') === 'sample' && /^(localhost|127\.0\.0\.1)$/.test(location.hostname);
   const $ = id => document.getElementById(id);
   const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
   const link = (href, text) => { const a = el('a', '', text); a.href = href; return a; };
   const plural = (n, word, many) => n.toLocaleString('en') + ' ' + (n === 1 ? word : many);
-  const get = url => fetch(url).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); });
+  const get = (url, opts) => fetch(url, opts).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); });
+  // The API's copy is about a minute old at most, but it answers 60 requests an hour per visitor; after that, or if it
+  // fails, the raw file, which may be five minutes old
+  const getList = () => SAMPLE ? get('board-sample.json')
+    : get('https://api.github.com/repos/' + REPO + '/contents/board.json?ref=board-data', { headers: { Accept: 'application/vnd.github.raw+json' } })
+      .catch(() => get('https://raw.githubusercontent.com/' + REPO + '/board-data/board.json', { cache: 'no-cache' }));
   const theme = () => location.protocol === 'https:'
     ? new URL('giscus-' + (document.documentElement.dataset.theme === 'light' ? 'light' : 'dark') + '.css', document.baseURI).href
     : document.documentElement.dataset.theme === 'light' ? 'light' : 'transparent_dark';      // giscus cannot fetch a style sheet from localhost
@@ -40,7 +44,7 @@
   /* ---- under a write-up: shown only once the boards are open ---- */
   const under = document.querySelector('section.discuss[data-term]');
   if (under) {
-    get(LIST).then(b => {
+    getList().then(b => {
       const cat = b.enabled && b.categories.find(c => c.slug === UNDER_PAGES);
       if (!cat) return;
       const t = b.topics.find(t => t.title === under.dataset.term), box = under.querySelector('.dthread'), btn = under.querySelector('button');
@@ -120,11 +124,12 @@
   function form() {
     const open = $('dnew'), dlg = $('ddlg'), f = $('dform');
     if (!open) return;
-    const cats = board.categories.filter(c => mine(c.slug) && c.slug !== OFFICIAL);
+    const cats = board.categories.filter(c => mine(c.slug) && c.slug !== OFFICIAL && c.slug !== UNDER_PAGES)
+      .sort((a, b) => (b.slug === GENERAL) - (a.slug === GENERAL));      // General first: it is what the form starts on
     if (!cats.length) return;
     $('dcat').replaceChildren(...cats.map(c => new Option(c.name, c.slug)));
     open.hidden = false;
-    const show = () => { if (cats.some(c => c.slug === cat)) $('dcat').value = cat; dlg.showModal(); };
+    const show = () => { $('dcat').value = cats.some(c => c.slug === cat) ? cat : cats[0].slug; dlg.showModal(); };
     open.onclick = show; $('dcancel').onclick = () => dlg.close();
     f.action = GH + '/new';
     f.onsubmit = () => {      // a plain GET form into a new tab: GitHub shows the topic filled in, the writer posts it
@@ -137,7 +142,7 @@
   const notOpen = () => say('The board is not open yet. Until it is, questions are welcome by', 'contribute.html#email', 'email');
 
   say('Loading the topics…');
-  Promise.all([get(LIST), get('pages.json').catch(() => [])]).then(([b, ps]) => {
+  Promise.all([getList(), get('pages.json').catch(() => [])]).then(([b, ps]) => {
     board = b; pages = new Map(ps.map(p => [p.slug, p.title]));
     if (!b.enabled || !b.categories.some(c => mine(c.slug))) { notOpen(); return; }
     chips(); form(); $('dtools').hidden = false;

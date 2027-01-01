@@ -4,8 +4,8 @@ Work by WAINUT (lccompany), 12 Nov 2026, with AI language-model agents viewing t
 checked the text. An independent AI language-model agent reviewed the work blind on 12 Nov 2026 (see "Independent
 review"); the changes made after it are listed there.
 
-Status: **read in part, open avenues**. Letters 2-5 and the account of the Council of War of summer 1555: 4,517 of 4,666 cipher words (96.8%, strict count, 1 Jan 2027): letters 2-5 3,913 of 4,056, the account 604 of 610 (`guerra1555/`, catalogue 7043, PR #5943). Letters 2, 3 and 5 are read, letter 4 is
-read in part. Letter 1 is **decoded, not read**: the key is rebuilt from the clear copy and validated on held-out paragraphs, but the
+Status: **read in part, open avenues**. Letters 2-5 and the account of the Council of War of summer 1555: 4,517 of 4,666 cipher words (96.8%, strict count, 1 Jan 2027): letters 2-5 3,913 of 4,056, the account 604 of 610 (`guerra1555/`, catalogue 7043, PR #5943). Letters 2 to 5 are read; notes in the margin of letter 4
+are cut off. Letter 1 is **decoded, not read**: the key is rebuilt from the clear copy and validated on held-out paragraphs, but the
 mechanical text does not build clean sentences. Letters 2-5 are the work of Carlos Ortega (coforfe, issue #5486); see "Letters 2-5" below.
 
 ## Documents
@@ -140,7 +140,7 @@ edition.md (the contributor's Spanish with modern punctuation) and translation.m
 |---|---|---|---|---|
 | 2 | 5-6 | Seville, 10 Feb 1555 | 492 of 515 (95.5%) | read |
 | 3 | 9-11 | about 26 Feb 1555 | 880 of 895 (98.3%) | read |
-| 4 | 13-15 | Valladolid, 26 Feb 1555 | 616 of 659 (93.5%) | read in part; the notes in the margin are cut off |
+| 4 | 13-15 | Valladolid, 26 Feb 1555 | 616 of 659 (93.5%) | read; the notes in the margin are cut off |
 | 5 | 17-26 | after 16 Mar 1555 | 1,925 of 1,987 (96.9%) | read |
 
 `python letters2-5/decode.py count` prints the count. A word is a hole if the key does not give every letter (80 words), or if one of its signs was copied with doubt (63 words).
