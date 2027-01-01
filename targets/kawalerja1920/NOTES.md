@@ -107,8 +107,9 @@ not in the total. The Naval yard has no coal and asks for extreme measures.
 Transcription doubts of the two sheets - read: as in the note column of `more_2026-12/transcription.tsv`; checked:
 transcription, decode. Groups 10 and 30 of 8531 are short in both copies.
 
-Over the two counted messages 98 of 102 cipher words are read (96.1%). The class stays read in part, because telegram
-3549 is at 94.8%.
+Over the two counted messages 98 of 102 cipher words are read (96.1%); with radiogram no. 320 (below) it is 131 of
+144 (91.0%). The class stays read in part: telegram
+3549 is at 94.8% and radiogram no. 320 at 78.6%.
 
 ## The sheets with the Bureau's numbers 143 and 143a (issue #5475, 30 December 2026)
 
@@ -127,6 +128,25 @@ An officer (Vedenyaev) and the commissar Bogdanov, probably of the 11th Army, re
 control at the quarantine points and ask for orders. The addressee is not on the sheets.
 
 - 665/1 p. 72 and 664/1 p. 137 - read: as in the note column of `more_2026-12/transcription.tsv`. Checked: transcription, decode. A ? is a figure cut off at the edge.
+- 664/1 p. 96, groups 3, 5, 7, 9, 21, 47, 55, 62, 63, 74 - read: as in the note column of `more_2026-12/transcription.tsv`. Checked: transcription, decode, image by the contributor. The ? in group 21 is a figure the station missed.
+
+## Radiogram no. 320 to the chief of naval forces (issue #5718, 31 December 2026)
+
+Tarruck Wheeler, with Claude, sent one more message in this key: [664/1 p. 96](https://web.archive.org/web/20200703173143id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_664_1.pdf#page=96) (folio 95), a typed Hughes copy of the
+Lwów station (no. 1683, 31 December, 05.39). Radio no. 320, 30 December 1920, 00.20, "out of turn", RAR to REG, to the
+chief of naval forces of the Black and Azov Seas. The Bureau did not work on this sheet. The heading gives 73 groups; the
+sheet has 74, because group 23 (386353) is a false start of the next one. With 034251 it gives дбс, three letters without
+sense, and it stands outside the turn of the two additives.
+
+The review (31 December 2026) decoded all groups again with the unchanged key and got the contributor's letters in every
+one. 33 of 42 cipher words come out exactly (78.6%), the contributor's own count: read in part. The scan was not seen by the
+review (bot check at the archive's site, Internet Archive refused). The clear "nr 374" after the cipher is service text, so
+номер stays a hole.
+
+Khvitsky asks from Mariupol for answers to telegrams 228, 2282 and 2524; signed by the naval specialist Levgovd. The
+contributor takes Khvitsky for S. A. Khvitsky, who commanded the Azov flotilla in autumn 1920, and Levgovd for Roman Levgovd
+of the headquarters of the Caucasus Front (pages at militera.lib.ru and 1937god.info, not opened in the review). No. 319 of the same
+station (664/1 pp. 91 and 97) has the same address and signature; it is another message and closes no hole.
 
 ## Transcription doubts
 
@@ -154,6 +174,7 @@ control at the quarantine points and ask for orders. The addressee is not on the
 - 8531, the word широта - blocker: illegible; two figures are wrong and the contributor could not read the Bureau's letters there.
 - 664/2 p. 27, five words with one wrong or lost figure - blocker: illegible; the contributor checked every group twice, the slips are in the reception, and no second copy is known.
 - 665/1 p. 72 and 664/1 p. 137, 25 words - blocker: illegible; figures are wrong, lost or cut off at the edge on the only copy, and the beginning is missing. A second reception or a new scan of the right margin would help.
+- 664/1 p. 96, nine words (Севастополь, Наморси, Хвицкий, из, номера, четыре, декабря, номер, Левговд) - blocker: illegible; wrong or lost figures on the only known copy. The contributor looked for a second one in 664 parts 1-5 and 665 parts 1-4.
 
 ## Escalation
 

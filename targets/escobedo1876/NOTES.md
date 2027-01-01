@@ -1,6 +1,8 @@
-# General Mariano Escobedo to Minister of War Ignacio Mejía, San Luis Potosí, 15 April 1876 (catalogue 11474)
+# General Mariano Escobedo and the Minister of War, twenty-one telegrams and letters in letter pairs, March to July 1876 (catalogue 11474)
 
-Status: read (5 cipher words in all: 3 read directly from the transmitted stream and 2 — *reparar* and *Tampico* — containing a letter restored from the 1-character telegraph slip; `floor_used: true`, `cipher_words: 5`, `holes: 2`).
+Status: read in part: 367 of 405 cipher words (90.6%) in 21 texts; 15 of them are read, 4 read in part, 2 decoded only. The telegram of 15 April is read (5 cipher words in all: 3 read directly from the transmitted stream and 2 — *reparar* and *Tampico* — containing a letter restored from the 1-character telegraph slip; `floor_used: true`, `cipher_words: 5`, `holes: 2`).
+
+31 December 2026: 20 more telegrams (issues #5688, #5694, #5732 and #5735; 14 read, 4 read in part, 2 decoded, not read), in the section "Twenty more telegrams and letters, March to July 1876".
 
 ## 1. The document
 
@@ -46,9 +48,76 @@ Visual inspection of `exp. XI/481.4/10846`, PDF p. 3 (including a high-resolutio
 - `yk` (Run 1, pair 9) - read: yk; checked: image, decode, transcription; there is no pencil letter over `yk` on the sheet (the clerk wrote nine pencil letters: `r a e u e u e s`, then `t` over `zz`).
 - `poria` (clear text, line 5–6) - read: podría; checked: image, transcription (decode does not apply, the word stands in clear); ink clearly writes `po- / ria` (omitting `d`).
 
+## Twenty more telegrams and letters, March to July 1876 (issues #5688, #5694, #5732 and #5735)
+
+Added on 31 December 2026 from issues #5688, #5694, #5732 and #5735 (tox5tox5, with Claude, CC BY 4.0). [Reading](reading_5688-5735.md) · [English](translation_5688-5735.md) · [transcription](transcription_5688-5735.txt) · [word by word](words_5688-5735.tsv) · [check](decode_5688-5735.py)
+
+They were sent between March and July 1876 by General Escobedo, except one of Governor Mena of Veracruz and one of the minister. The key is the square that Roberto Narváez printed in 2015 (section 2); with it they were read by tox5tox5. The hunt notes of this repository (research/hunt_2026-12-23/mexico/held.json, mexico3 and mexico4) list most of the pages, and the clerks of 1876 deciphered many of them between the lines. No cell had to be added to the square.
+
+| page | from, to | place, date | clear text of the time | signs | cipher words | from the key | from the clear text | holes | state |
+|---|---|---|---|---|---|---|---|---|---|
+| [11638 pp. 184-185](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11638.pdf#page=184) | Gov. José M. Mena to the Minister of War | Jalapa, 2 March 1876 | p. 186 | 281 | 49 | 36 | 13 | 0 | read |
+| [11359 p. 33](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11359.pdf#page=33) | Gen. M. Escobedo to the Minister of War | Guanajuato, 16 March 1876 | p. 34 | 36 | 5 | 3 | 2 | 0 | read |
+| [11361 p. 221](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11361.pdf#page=221) | Gen. M. Escobedo to the Minister of War | Guanajuato, 16 March 1876 (second) | between the lines, and p. 222 | 24 | 4 | 3 | 1 | 0 | read |
+| [11364 pp. 4-5](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11364.pdf#page=4) | Gen. M. Escobedo to the Minister of War | San Luis Potosí, 5 April 1876 | p. 5 | 118 | 26 | 12 | 14 | 0 | read |
+| [11359 p. 74](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11359.pdf#page=74) | Gen. M. Escobedo to the Minister of War | San Luis Potosí, 6 April 1876 | between the lines, and p. 75 | 78 | 19 | 14 | 5 | 0 | read |
+| [11359 pp. 82-84](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11359.pdf#page=82) | Gen. M. Escobedo, letter to the Minister of War | San Luis Potosí, 7 April 1876 | between the lines | 203 | 46 | 45 | 1 | 0 | read |
+| [11359 p. 81](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11359.pdf#page=81) | Gen. M. Escobedo to the Minister of War | San Luis Potosí, 12 April 1876 | between the lines | 85 | 16 | 14 | 2 | 0 | read |
+| [11359 p. 137](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11359.pdf#page=137) | Gen. M. Escobedo to the Minister of War | San Luis Potosí, 16 April 1876 | between the lines | 60 | 15 | 11 | 4 | 0 | read |
+| [11359 pp. 148-149](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11359.pdf#page=148) | Gen. M. Escobedo to the Minister of War | Monterrey, 2 May 1876 | between the lines | 206 | 40 | 22 | 15 | 3 | read in part |
+| [11359 p. 147](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11359.pdf#page=147) | Gen. M. Escobedo to the Minister of War | Monterrey, 3 May 1876 | between the lines | 29 | 7 | 2 | 1 | 4 | decoded, not read |
+| [11359 p. 172](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11359.pdf#page=172) | Gen. M. Escobedo to the Minister of War | Mier, 10 May 1876 | between the lines, first half only | 65 | 12 | 9 | 1 | 2 | read (floor) |
+| [11359 p. 173](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11359.pdf#page=173) | Gen. M. Escobedo to the Minister of War | Mier, 11 May 1876 | none | 38 | 9 | 4 | 0 | 5 | decoded, not read |
+| [11358-1 pp. 102-103](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11358_1.pdf#page=102) | Gen. M. Escobedo to the Minister of War | Camargo, 14 May 1876 | none | 189 | 41 | 29 | 0 | 12 | read in part |
+| [11358-1 pp. 112-113](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11358_1.pdf#page=112) | Gen. M. Escobedo to the Minister of War | Reynosa, 17 May 1876 | first third | 171 | 32 | 26 | 2 | 4 | read in part |
+| [11358-1 p. 114](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11358_1.pdf#page=114) | the Minister of War, I. Mejía to Gen. M. Escobedo | Mexico City, 22 May 1876 or later | first half | 59 | 10 | 10 | 0 | 0 | read |
+| [11358-1 pp. 208-209](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11358_1.pdf#page=208) | Gen. M. Escobedo to the Minister of War | Monterrey, 8 June 1876 | first words | 78 | 22 | 16 | 0 | 6 | read in part |
+| [11358-1 p. 230](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11358_1.pdf#page=230) | Gen. M. Escobedo to the Minister of War | Saltillo, 18 June 1876 | between the lines, letter by letter | 54 | 13 | 8 | 5 | 0 | read |
+| [11631 pp. 43-44](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11631.pdf#page=43) | Gen. M. Escobedo to the Minister of War | Saltillo, 12 July 1876 | p. 45 | 81 | 11 | 8 | 3 | 0 | read |
+| [11358-1 p. 277](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11358_1.pdf#page=277) | Gen. M. Escobedo to the Minister of War | Saltillo, 13 July 1876 | at the foot | 64 | 15 | 12 | 3 | 0 | read |
+| [11640 p. 145](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11640.pdf#page=145) | Gen. M. Escobedo to the Minister of War | Monterrey, 25 July 1876 | letters above most of the cipher | 32 | 8 | 5 | 3 | 0 | read |
+
+Together: 1951 signs, 400 cipher words, 289 from the key, 75 more from a clear text of the time, 36 holes (364 of 400, 91.0%).
+
+Words that the signs do not give exactly (in brackets what the key gives):
+
+- 11638 pp. 184-185: *Corella* (corena), *fué* (fuc), *Cristóbal* (crial), *Yanhuitlán* (yanhustlan), *en* (e?), *muchas* (muccas), *Cosamaloapan* (cosamaloalam), *llegó* (lego), *fuerza* (fuerzp), *si* (s), *usted* (usteb), *sírvase* (siruasz), *lleva* (leva)
+- 11359 p. 33: *Doctor* (docto?), *Victoria* (?ictoria); written twice: *y*, *Victoria*
+- 11361 p. 221: *encontrar* (enconerar)
+- 11364 pp. 4-5: *el* (e?), *día* (??a), *ocupó* (?cupo), *Díaz* (d?az), *aquella* (aquela), *plaza* (plaua), *hombres* (hlmbres), *guarnición* (guarncion), *con* (ron), *ocuparon* (oczuparon), *Morelos* (morpl), *como* (o?), *de* (?e), *hombres* (hombred)
+- 11359 p. 74: *Porfirio* (po?firio), *día* (d?a), *dos* (dod), *precaria* (preca?ia), *al* (a)
+- 11359 pp. 82-84: *ocuparon* (ocuparn)
+- 11359 p. 81: *veinte* (?einte), *arreglado* (arregla); signs left over: kx (c)
+- 11359 p. 137: *rumbo* (rzmbo), *y* (no signs), *González* (vonzales), *recursos* (recucsos)
+- 11359 pp. 148-149: *Matamoros* (gatameros), *[?]* (lonrelio) hole, *avanzadas* (avanzadadus), *Martínez* (mertinez), *en* (e), *de* (ie), *hombres* (hombrot), *Revueltas* (ieqelta), *leguas* (legua), *Palacios* (palacio), *movimiento* (meuuimielt) hole, *[?]* (no signs) hole, *caminos* (caminor), *iniciativa* (inicietiva), *lanzando* (lanzandl), *columnas* (clozmñas), *proporcionaran* (pso?orrionaram), *recursos* (recupsos); signs left over: bb (i)
+- 11359 p. 147: *Van* (va) hole, *[?]* (iolo) hole, *tres* (tre) hole, *de* (de), *[?]* (haquehacer) hole; signs left over: bb (i)
+- 11359 p. 172: *estado* (edtadl), *Bravo* (bravn) hole, *Zona* (tvna) hole; written twice: *lalio*
+- 11359 p. 173: *doy* (do?) hole, *tropa* (trota) hole, *caballadas* (cabllas) hole, *pasado* (patado) hole, *sobre* (dobre) hole; signs left over: xx (a)
+- 11358-1 pp. 102-103: *de* (da) hole, *pasturas* (pastucas) hole, *Unidos* (unmdls) hole, *alimento* (?limento) hole, *carne* (cacne) hole, *sola* (soll) hole, *un* (zn) hole, *centavo* (centlvo) hole, *algún* (alfun) hole, *urgencia* (ucgencia) hole, *situación* (situadhon) hole, *crítica* (ccitica) hole; signs left over: xk (u), yy zz (mt), xy (l)
+- 11358-1 pp. 112-113: *Matamoros* (matamos), *Absoluta* (aqsoluta), *carencia* (carancila) hole, *pasturas* (paspuras) hole, *Estados* (estacos) hole, *Ruego* (ruegl) hole; signs left over: bz (s); written twice: *al*, *contado*
+- 11358-1 pp. 208-209: *Díaz* (??az) hole, *compromiso* (colpromiso) hole, *para* (ara) hole, *de* (se) hole, *este* (eite) hole, *Rémington* (reminton) hole
+- 11358-1 p. 230: *Díaz* (diau), *la* (oa), *Sierra* (fiecra), *de* (da), *que* (qua); signs left over: bx bb (di)
+- 11631 pp. 43-44: *informe* (infosme), *interventor* (intervtor), *correos* (borreos)
+- 11358-1 p. 277: *sigue* (siguiñ), *regresa* (regrda), *Monterrey* (meonteray)
+- 11640 p. 145: *luego* (?uego), *jefe* (geje), *acabará* (acabaraajja)
+
+Checks:
+
+- The key was run over all the signs by script (decode_5688-5735.py --check): the counts are in the table. A word with a wrong, missing or supplied letter is a hole, unless a clear text of the time gives it.
+- The scans were not compared in the review; the transcription is the contributor's.
+- No person has checked the images or the texts. The printed literature and DECODE were not searched for these telegrams.
+
+Credit: tox5tox5, with Claude (Anthropic) (issues #5688, #5694, #5732 and #5735): the copies, the readings and the translations. Images: AHSEDENA, Memórica México (linked, not copied).
+
 ## Remaining gaps
 
 - `reparar` (Run 1, word 1) and `Tampico` (Run 1, word 4) - blocker: illegible; each word contains one letter lost in 1876 telegraph transmission (dropped `z` at character 2 of Run 1 and trailing `y` absorbed into clear `y`); 3 of 5 cipher words decode without restoration and all 5 read cleanly after restoring the single dropped `z` and merged `y`.
+- 11359 pp. 148-149: 3 of 40 cipher words: not sure or not read. Blocker: illegible; garbled on the only copy known; no clear text of the time was found.
+- 11359 p. 147: 4 of 7 cipher words: not sure or not read. Blocker: illegible; garbled on the only copy known; no clear text of the time was found.
+- 11359 p. 173: 5 of 9 cipher words: not sure or not read. Blocker: illegible; garbled on the only copy known; no clear text of the time was found.
+- 11358-1 pp. 102-103: 12 of 41 cipher words: not sure or not read. Blocker: illegible; garbled on the only copy known; no clear text of the time was found.
+- 11358-1 pp. 112-113: 4 of 32 cipher words: not sure or not read. Blocker: illegible; garbled on the only copy known; no clear text of the time was found.
+- 11358-1 pp. 208-209: 6 of 22 cipher words: not sure or not read. Blocker: illegible; garbled on the only copy known; no clear text of the time was found.
 
 ## Escalation
 

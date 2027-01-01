@@ -75,11 +75,12 @@
       "docs/_validate.py, docs/_replay.py, docs/_check_profile.py, docs/_check_reading.py"
     ],
     "models": [
-      "Google Gemini"
+      "Google Gemini",
+      "Google Gemini in Antigravity (independent blind verification, 31 Dec 2026)"
     ],
     "sessions": 1,
     "first_date": "2026-12-11",
-    "last_date": "2026-12-11"
+    "last_date": "2026-12-31"
   },
   "solution": [
     {
@@ -130,6 +131,16 @@
       ],
       "what": "Telegram S.P. K.601 (fol. 241, compared with 242-243): 28 groups and 139 letters agree with transcription.txt, key.tsv gives the same Spanish sentence, overstruck j in group 22 and five struck-out characters before group 27 confirmed on PDF p. 43, and a pound-like mark under Afectuosamente noted outside the cipher; no change to key or reading (issue #2221, Craig Vander Galien, an AI-assisted check by his own account; not counted as a second human reader).",
       "result": "worked"
+    },
+    {
+      "date": "2026-12-31",
+      "kind": "verification",
+      "technique": [
+        "manual reconstruction",
+        "statistical test"
+      ],
+      "what": "Independent blind verification (kubafracek, with Google Gemini in Antigravity) from UNM FAPECFT item 6699 PDF (SHA-256 be630d5c...04b1, fols. 241-243 / PDF pp. 43-45 at 300 DPI): blind transcript frozen before opening repo files matched 28/28 groups and 139/139 letters verbatim; overstruck j in G22 (faint red speck on fol. 241 only), 5-char solid bar strikeover (not diagonal Xs) between G26 and G27, and typewriter £ glyph both after Serrano and under Afectuosamente across all 3 copies noted. Reran docs/_replay.py (26/26 words, 139/139 units exact) and docs/_validate.py (pass: reading -1.991, random z=7.0, shuffled refit z=15.8), verified LF SHA-256 of SHA256SUMS.txt (32/32) and MANIFEST_v1/v2 (4/4 each), and confirmed holdout_v1.txt + key_v1.tsv decode; no change to transcription, key, or reading.",
+      "result": "worked"
     }
   ],
   "outcome": {
@@ -148,7 +159,8 @@
     "fraction_read_source": "reading.md (1 ⟦...⟧ cipher span): 26/26 cipher words read (100.0% read, 0 unread holes; replay.json 26/26 words = 100.0% and 139/139 characters = 100.0% verbatim with 0 marked slips).",
     "verification": [
       "matched control",
-      "statistical test"
+      "statistical test",
+      "independent verification"
     ],
     "validation": {
       "date": "2026-12-11",
@@ -171,6 +183,12 @@
         "note": "with Gemini (transcription) and OpenAI Codex (image sampling) as AI tools under his direction, all model work internal; he reports having reviewed the check: transcription of 28 groups compared with the scan, pound-like mark noted, no change to key or reading",
         "date": "2026-12-14",
         "source": "https://github.com/dbourdeau/cyphersolver/issues/2221"
+      },
+      {
+        "who": "kubafracek",
+        "role": "verification",
+        "note": "independent blind verification of fols. 241-243 (UNM item 6699, PDF pp. 43-45; 28/28 groups and 139/139 letters match), key/decode replay, and docs/_validate.py rerun; no change to key or reading (with Gemini in Antigravity)",
+        "date": "2026-12-31"
       }
     ],
     "texts": [

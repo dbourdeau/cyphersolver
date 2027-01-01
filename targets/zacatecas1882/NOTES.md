@@ -4,6 +4,8 @@ Status: already solved. The War Ministry deciphered the telegrams, and its clear
 Found by tox5tox5 (issue #4623, 28 December 2026). Method: key recovered based on adjacent plaintext.
 Catalogue: none.
 
+31 December 2026: 1 more telegram (issue #5679; 1 read), in the section "One more telegram in key B, January 1882".
+
 [Reading](reading.md) · [English](translation.md) · [keys](key.tsv) · [word by word](words.tsv) · [check](decode.py)
 
 ## The telegrams
@@ -121,6 +123,30 @@ By the contributor:
 
 - 11738 pp. 99-100, the *t* of *garantizo* and the *d* of *tranquilidad* - read: not there; checked: transcription; by the contributor they fall at the end of a line, where a wafer covers the paper.
 - 11738 pp. 61-62, *esta* - read: *e* and *a*; checked: transcription; the paper is torn between them.
+
+## One more telegram in key B, January 1882 (issue #5679)
+
+Added on 31 December 2026 from issue #5679 (tox5tox5, with Claude, CC BY 4.0). [Reading](reading_5679.md) · [English](translation_5679.md) · [transcription](transcription_5679.txt) · [word by word](words_5679.tsv) · [check](decode_5679.py) · [new signs](key_5679.tsv)
+
+From Diego M. Guerra at San Luis Potosí, with a clear copy. One cell of table B is new: 64 = j. Several numbers stand at the torn edge of the sheet (contributor).
+
+| page | from, to | place, date | clear text of the time | signs | cipher words | from the key | from the clear text | holes | state |
+|---|---|---|---|---|---|---|---|---|---|
+| [11656 pp. 13-14](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11656.pdf#page=13) | Diego M. Guerra to the Minister of War | San Luis Potosí, 12 January 1882 | pp. 15-16 | 298 | 66 | 60 | 6 | 0 | read |
+
+Together: 298 signs, 66 cipher words, 60 from the key, 6 more from a clear text of the time, 0 holes (66 of 66, 100.0%).
+
+Words that the signs do not give exactly (in brackets what the key gives):
+
+- 11656 pp. 13-14: *en* (dn), *alojamiento* (alojamien), *en* (ee), *su* (sz), *telegrama* (teleyrama), *á* (r)
+
+Checks:
+
+- The key was run over all the signs by script (decode_5679.py --check): the counts are in the table. A word with a wrong, missing or supplied letter is a hole, unless a clear text of the time gives it.
+- The scan was not compared in the review; the transcription is the contributor's.
+- No person has checked the images or the texts. The printed literature and DECODE were not searched for these telegrams.
+
+Credit: tox5tox5, with Claude (Anthropic) (issue #5679): the copies, the readings and the translations. Images: AHSEDENA, Memórica México (linked, not copied).
 
 ## Remaining gaps
 

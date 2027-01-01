@@ -2,6 +2,8 @@
 
 Status: **read in part · 116 of 161 cipher words from the image alone (72.0%); 132 of 161 (82.0%) with 16 signs settled by context.** Nine telegrams. 11 of the 132 are given by the clear copies of the time of s0930 and s0919 where the form has a fault; 121 come from the key, 16 of them on a sign whose shape the hand leaves open (g/q, j/f, or one doubtful sign), settled by the key and the sentence under the project's context rule (Andrew, 26 Dec 2026). 27 holes and 2 words we cannot read. By telegram: s1031, s0930, s0919, s0907 and s0905 are read (s1031, s0907 and s0905 under the floor for short texts); s1025 (38 of 43), s0927 (21 of 28), s0918 (9 of 18) and s0831 (14 of 17) are read in part.
 
+31 December 2026: 7 more telegrams (issues #5683 and #5730; 1 decoded, not read, 3 read in part, 3 read), in the section "Seven more telegrams, September and October 1876".
+
 The key was taken from s0930 and its clear copy; one pair (ch/v) was added from s0919 and its clear copy; the seven telegrams without a clear copy were read with it unchanged. These are all the telegrams in this key that the hunt of 23 Dec 2026 lists, with s0905 besides.
 
 [Transcription](transcription.txt) · [key](key.tsv) · [key output](decryption.txt) · [reading](reading.md) · [English](translation.md) · [decode.py](decode.py) · [sources](sources.tsv) · Ortega's telegrams of the same weeks, in another key: [ortega1876](../ortega1876/NOTES.md)
@@ -154,11 +156,51 @@ python docs/_validate.py hernandez1876             # pass (above)
 
 s0930 and s0919: the clerks of the Ministry of War, 1876 (clear copies, 11287 p. 82 and 11641 p. 146); the three words the copy of s0930 leaves out were read by us. The other seven: us (Andrew Beling, with AI agents), 26-27 Dec 2026; no earlier reading found. This repository's hunt of 23 Dec 2026 lists s0930 with its clear copy and p. 174 of the same file, and, matched by eye, the telegrams of exp. 11522 pp. 118, 184, 195, 216, 11640 p. 161 and 11641 p. 145 (all now in this folder) ("Governor Pascual M. Hernández, San Luis Potosí, letter cipher, August-October 1876": `research/hunt_2026-12-23/mexico/held.json`); it did not write out the key or a reading, and it does not mention the clear copy of 11641 p. 146. Nothing else on these telegrams was found in this repository (gh search code and pull requests, 27 Dec 2026; the catalogue has no entry).
 
+## Seven more telegrams, September and October 1876 (issues #5683 and #5730)
+
+Added on 31 December 2026 from issues #5683 and #5730 (tox5tox5, with Claude, CC BY 4.0). [Reading](reading_5683-5730.md) · [English](translation_5683-5730.md) · [transcription](transcription_5683-5730.txt) · [word by word](words_5683-5730.tsv) · [check](decode_5683-5730.py)
+
+The first two were read in draft in the hunt notes of this repository on 21 December 2026 (research/hunt_2026-12-21/digital/held.json), the other five are listed there and in research/hunt_2026-12-23/mexico3; the full copies, readings and counts are of tox5tox5. Only that of 6 October has a clear copy. As in the first nine, *g* and *q*, *c* and *e* are often alike, and the contributor took the one that the word needs. *v* on the sheet is taken as *u* = b.
+
+| page | from, to | place, date | clear text of the time | signs | cipher words | from the key | from the clear text | holes | state |
+|---|---|---|---|---|---|---|---|---|---|
+| [11632 p. 22](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11632.pdf#page=22) | Gov. Pascual M. Hernández to the Minister of War | San Luis Potosí, 12 September 1876 | none | 120 | 21 | 12 | 0 | 9 | decoded, not read |
+| [11364 pp. 32-33](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11364.pdf#page=32) | Gov. Pascual M. Hernández to the Minister of War | San Luis Potosí, 22 September 1876 | none | 299 | 63 | 42 | 0 | 21 | read in part |
+| [11364 p. 73](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11364.pdf#page=73) | Gov. Pascual M. Hernández to the Minister of War | San Luis Potosí, 6 October 1876 | p. 72 | 35 | 9 | 7 | 2 | 0 | read |
+| [11364 p. 152](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11364.pdf#page=152) | Gov. Pascual M. Hernández to the Minister of War | San Luis Potosí, 20 October 1876 | none | 44 | 9 | 8 | 0 | 1 | read (floor) |
+| [11364 p. 202](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11364.pdf#page=202) | Gov. Pascual M. Hernández to the Minister of War | San Luis Potosí, 28 October 1876 | none | 26 | 5 | 3 | 0 | 2 | read (floor) |
+| [11364 p. 211](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11364.pdf#page=211) | Gov. Pascual M. Hernández to the Minister of War | San Luis Potosí, 30 October 1876 | none | 71 | 14 | 9 | 0 | 5 | read in part |
+| [11632 pp. 28-29](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11632.pdf#page=28) | Gov. Pascual M. Hernández to the Minister of War | San Luis Potosí, 31 October 1876 | none | 158 | 27 | 21 | 0 | 6 | read in part |
+
+Together: 753 signs, 148 cipher words, 102 from the key, 2 more from a clear text of the time, 44 holes (104 of 148, 70.3%).
+
+Words that the signs do not give exactly (in brackets what the key gives):
+
+- 11632 p. 22: *Cabrera* (ctchrera) hole, *supongo* (jppongo) hole, *decreto* (decre) hole, *comunicado* (domunicado) hole, *Tlaxcala* (tlaxcam) hole, *Cabrera* (cachrera) hole, *nombrado* (nomarado) hole, *gobernador* (gochernador) hole, *publicación* (pchlicacil) hole
+- 11364 pp. 32-33: *de* (no signs) hole, *confianza* (cenfianza) hole, *reclutas* (recluvs) hole, *Valle* (vlle) hole, *circunstancias* (circunsvncias) hole, *haciendo* (achiendo) hole, *exigen* (excien) hole, *guardia* (cuardi) hole, *elementos* (elemenfoo) hole, *Estado* (usvdo) hole, *abandone* (chandon) hole, *así* (aai) hole, *obligue* (ochl?ue) hole, *imposibles* (ilposichles) hole, *[?]* (ord) hole, *siempre* (hiasimpre) hole, *[?]* (dfd) hole, *golpes* (colles) hole, *irreparables* (irreparachles) hole, *apenas* (apermas) hole, *ningunos* (nincunos) hole
+- 11364 p. 73: *haberes* (haceres), *provean* (prove); signs left over: p (p)
+- 11364 p. 152: *reemplace* (rempmace) hole
+- 11364 p. 202: *emprenderá* (emprende) hole, *refuerzo* (refuerño) hole; signs left over: f p (rp)
+- 11364 p. 211: *infausta* (infausv) hole, *muerte* (luerte) hole, *Tamaulipas* (vmaulipas) hole, *el* (de) hole, *Martínez* (martinef) hole
+- 11632 pp. 28-29: *desarmados* (desprmados) hole, *á* (h) hole, *estoy* (esoy) hole, *resuelto* (resuelao) hole, *á* (no signs) hole, *amigos* (amicos) hole
+
+Checks:
+
+- The key was run over all the signs by script (decode_5683-5730.py --check): the counts are in the table. A word with a wrong, missing or supplied letter is a hole, unless a clear text of the time gives it.
+- The scans were not compared in the review; the transcription is the contributor's.
+- No person has checked the images or the texts. The printed literature and DECODE were not searched for these telegrams.
+
+Credit: tox5tox5, with Claude (Anthropic) (issues #5683 and #5730): the copies, the readings and the translations. Images: AHSEDENA, Memórica México (linked, not copied).
+
 ## Remaining gaps
 
 - The 27 holes and 2 unread words of s0905, s0907, s0918, s0927, s0831, s1025 and s1031 (tables above), among them the five words where b is written v - blocker: needs-physical-access; wrong, missing or extra signs on the received forms and no clear copy; the governor's copies as sent (his copybook, Archivo Histórico del Estado de San Luis Potosí) or decipherments in other files of the Ministry would settle them.
 
 Not gaps in the reading: the sense of *ia* in s0927 (above), and who Cabrera, Ordóñez, Plomo, Herrera, González and Carrillo were.
+- 11632 p. 22: 9 of 21 cipher words: not sure or not read. Blocker: illegible; garbled on the only copy known; no clear text of the time was found.
+- 11364 pp. 32-33: 21 of 63 cipher words: not sure or not read. Blocker: illegible; garbled on the only copy known; no clear text of the time was found.
+- 11364 p. 211: 5 of 14 cipher words: not sure or not read. Blocker: illegible; garbled on the only copy known; no clear text of the time was found.
+- 11632 pp. 28-29: 6 of 27 cipher words: not sure or not read. Blocker: illegible; garbled on the only copy known; no clear text of the time was found.
 
 ## Escalation
 

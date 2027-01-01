@@ -1,0 +1,231 @@
+{
+ "schema_version": 1,
+ "target": "brederode1621",
+ "title": "Pieter van Brederode to the States General, 13 August and 17 September 1621, in his second cipher",
+ "documents": [
+  {
+   "id": "1621-08-13",
+   "read": "read in part",
+   "shelfmark": "Nationaal Archief, The Hague, 1.01.02 inv. 6021, scan 0375 left; duplicate 0379 left",
+   "date": "13 Aug 1621",
+   "year": 1621,
+   "country": "Dutch Republic",
+   "route": "Heidelberg -> The Hague",
+   "language": "Dutch",
+   "pages": 1,
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 53,
+    "unit": "mixed",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5712",
+    "image_quality": "fair",
+    "notes": "Two copies from the scans by the contributor's AI agents, the second without key or text; no difference. The two cipher passages were compared with the scans in the review; what the pictures show agrees (they cut the ends of some lines of letter 1)."
+   }
+  },
+  {
+   "id": "1621-09-17",
+   "read": "not read",
+   "shelfmark": "Nationaal Archief, The Hague, 1.01.02 inv. 6021, scan 0423 left",
+   "date": "17 Sep 1621",
+   "year": 1621,
+   "country": "Dutch Republic",
+   "route": "Heidelberg -> The Hague",
+   "language": "Dutch",
+   "pages": 1,
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 15,
+    "unit": "mixed",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5712",
+    "image_quality": "fair",
+    "notes": "Two copies from the scans by the contributor's AI agents, the second without key or text; no difference. The two cipher passages were compared with the scans in the review; what the pictures show agrees (they cut the ends of some lines of letter 1)."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic",
+   "nomenclator"
+  ],
+  "summary": "Every letter is written twice: one or two neighbouring numbers and a sign. Three numbers from 10 up stand for each letter in the order of the alphabet. Single numbers and signs are words and parties.",
+  "symbol_kind": "digits and letters",
+  "distinct_symbols": 62,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "word_division": "partial"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "found": "not found",
+   "used": false,
+   "where": "No decipherment found. The letter of 12 August 1623 in the same cipher has a clerk's decipherment in its margin."
+  },
+  "attack": "ciphertext-only",
+  "inputs": [
+   "images",
+   "cleartext context"
+  ],
+  "human_role": "Jacob Houtrouw directed the work of an AI agent. No person has checked the signs or the reading.",
+  "models": [
+   "contributor's AI agent (named in the issue)"
+  ],
+  "first_date": "2026-12-30",
+  "last_date": "2026-12-31"
+ },
+ "solution": [
+  {
+   "date": "2026-12-30",
+   "kind": "statistics",
+   "what": "The numbers come in ones and twos, always neighbours, and the same sign always follows the same numbers.",
+   "result": "worked",
+   "technique": [
+    "repeat/pattern analysis"
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "hypothesis",
+   "what": "Three numbers for a letter from 10 up, in the order of the alphabet: HEYLBRON, ALIANCY, TENEUR.",
+   "result": "worked",
+   "technique": [
+    "key-structure hypothesis"
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "control",
+   "what": "Table written down, then tested on the letter of 12 August 1623, which has a clerk's decipherment: 41 of 45 letters, 42 of 45 with f and long s the right way round.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "verification",
+   "what": "Every group of letters 1 and 2 was put through the table: numbers and sign give the same letter but for the two slips named by the contributor. The three signs for parties in letter 1 come from the context, and in *Isele* number and sign differ, so these four words are holes: 13 of 18 and not 17.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "The numbers come in neighbours and the same sign follows the same numbers; cut into threes from 10 up they are the alphabet.",
+  "key_evidence": "A clerk's decipherment of the letter of 12 August 1623 (inv. 6022): 41 of 45 letters with the table as written down before, 42 of 45 after two look-alike signs were put right (contributor's figures).",
+  "key_file": [
+   "key.tsv"
+  ],
+  "contribution": [
+   "key recovered",
+   "transcription"
+  ],
+  "fraction_read": 0.7222,
+  "fraction_read_unit": "words",
+  "fraction_read_method": "measured",
+  "fraction_read_source": "13 of 18 cipher words (replay.tsv; holes in square brackets in reading.md).",
+  "verification": [
+   "contemporary decipherment",
+   "key confirms"
+  ],
+  "validation": {
+   "date": "2026-12-31",
+   "verdict": "pass",
+   "notes": "The clerk's decipherment of 1623 confirms the letters (contributor's test). His clear letter of 20 August 1621 gives the same news as letter 1."
+  },
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "houtrouw",
+    "role": "new cipher with solution",
+    "date": "2026-12-31",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5712",
+    "note": "Jacob Houtrouw (writing as Jake Tschakka), with an AI agent: transcription, key, readings and translations."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "the three signs for parties (letter 1)",
+    "blocker": "no-key-material",
+    "detail": "the envoys, the princes of the Union, the States: from his clear letters, not from a key"
+   },
+   {
+    "item": "119 (letter 2)",
+    "blocker": "no-key-material",
+    "detail": "the end of a name"
+   },
+   {
+    "item": "*Isele* (letter 2)",
+    "blocker": "illegible",
+    "detail": "number and sign of the first letter differ"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "1621-08-13",
+    "label": "1. Heidelberg, 13 August 1621",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "state": "read in part",
+    "language": "nl",
+    "cipher_words": 14,
+    "holes": 3,
+    "read_share": 0.7857,
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5712 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-31",
+     "note": "Reads as a Dutch sentence, and his clear letters say the same. No person has checked it."
+    },
+    "summary": "The envoys of the Protestant Union at Heilbronn will keep the alliance if the States go on paying."
+   },
+   {
+    "doc": "1621-09-17",
+    "label": "2. Heidelberg, 17 September 1621",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "state": "decoded, not read",
+    "language": "nl",
+    "cipher_words": 4,
+    "holes": 2,
+    "read_share": 0.5,
+    "summary": "A warning against one Emanuel Isele, who spreads harmful newsletters; the end of the name is open."
+   }
+  ],
+  "first_break": true
+ }
+}

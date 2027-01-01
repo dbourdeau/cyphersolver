@@ -2,6 +2,8 @@
 
 Status: **in progress** (read in part: 71 of 100 cipher words = 71.0% exact, 29 words with a corrected or supplied letter; the start and the end of telegram 5 do not read; 5,000-trial Spanish trigram permutation control: `Z = +7.32`, `0/5000`).
 
+31 December 2026: 1 more telegram (issue #5730; 1 read), in the section "One more telegram, 1 November 1876".
+
 **Not a first break (`first_break: false`).** Daniel Bourdeau (23 December 2026) recovered this key from the ciphertext and noted a draft reading in `research/hunt_2026-12-23/mexico3/held.json`. The work in this folder was done without it.
 
 **Same key as `cueto1876`** (catalogue 13033; 21 of 21 shared values). One key, one entry: the two folders belong together.
@@ -20,6 +22,30 @@ Status: **in progress** (read in part: 71 of 100 cipher words = 71.0% exact, 29 
 
 ## Statistical Control (`control.py`)
 - 5,000 random permutations of the 23 plaintext values in `key.tsv` evaluated on the 398 mapped tokens of `#13041` (`es.json.gz`): real = `-8.4553`, null = `-12.0441 ± 0.4905` (max `-10.1739`), **`Z = +7.32`**, **`0/5000`** (`p < 0.00020`).
+
+## One more telegram, 1 November 1876 (issue #5730)
+
+Added on 31 December 2026 from issue #5730 (tox5tox5, with Claude, CC BY 4.0). [Reading](reading_5730.md) · [English](translation_5730.md) · [transcription](transcription_5730.txt) · [word by word](words_5730.tsv) · [check](decode_5730.py)
+
+From Guadalcázar, after General Martínez drew back from Tula. Clear copy on pp. 179-180. The key is also that of [cueto1876](../cueto1876/NOTES.md). His telegram of 25 October is in another key: [martinez1876b](../martinez1876b/NOTES.md).
+
+| page | from, to | place, date | clear text of the time | signs | cipher words | from the key | from the clear text | holes | state |
+|---|---|---|---|---|---|---|---|---|---|
+| [11364 p. 212](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11364.pdf#page=212) | Gen. Pedro Martínez to the Minister of War | Guadalcázar, 1 November 1876 | pp. 179-180 | 140 | 30 | 21 | 9 | 0 | read |
+
+Together: 140 signs, 30 cipher words, 21 from the key, 9 more from a clear text of the time, 0 holes (30 of 30, 100.0%).
+
+Words that the signs do not give exactly (in brackets what the key gives):
+
+- 11364 p. 212: *retiré* (refire), *exponerme* (esoonerme), *fracaso* (fr?cso), *se* (s), *incorpora* (incorporn), *pensado* (pennsaco), *posición* (pocecion), *batir* (oatir), *éxito* (e?ito); signs left over: h (h)
+
+Checks:
+
+- The key was run over all the signs by script (decode_5730.py --check): the counts are in the table. A word with a wrong, missing or supplied letter is a hole, unless a clear text of the time gives it.
+- The scan was not compared in the review; the transcription is the contributor's.
+- No person has checked the images or the texts. The printed literature and DECODE were not searched for these telegrams.
+
+Credit: tox5tox5, with Claude (Anthropic) (issue #5730): the copies, the readings and the translations. Images: AHSEDENA, Memórica México (linked, not copied).
 
 ## Remaining gaps
 - start and end of telegram 5 (L10-L12, L15-L17) - blocker: workable; garbled by the telegraph (the four p. 200 signs flagged in PR #4708 review were re-checked at 300 dpi and corrected to match the ink verbatim: line 4 `z t z v f`, line 11 `f x p c a p x a v` [written `á`], line 12 `v z v 2`, line 13 end `r v d`)

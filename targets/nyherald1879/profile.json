@@ -1,0 +1,310 @@
+{
+ "schema_version": 1,
+ "target": "nyherald1879",
+ "title": "New York Herald, 14 and 16 December 1879: \"D. E. H.\" and two readers' answers",
+ "documents": [
+  {
+   "id": "1879-12-14",
+   "read": "read",
+   "shelfmark": "New York Herald, 14 December 1879, p. 1 (Library of Congress)",
+   "year": 1879,
+   "date": "14 December 1879",
+   "country": "United States",
+   "route": "private notice; see NOTES.md",
+   "language": "English",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment printed with the notice, and none found elsewhere (contributor's search, 31 December 2026)."
+   },
+   "length": {
+    "tokens": 63,
+    "distinct": 20,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription_1879-12-14.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://tile.loc.gov/image-services/iiif/service:ndnp:dlc:batch_dlc_eucalyptus_ver01:data:sn83030313:00271744079:1879121401:0989/195,5880,930,106/full/0/default.jpg",
+    "image_quality": "good",
+    "notes": "Copied twice by AI agents of the contributor, the second without key or text (issue #5783). The review opened both scans: they agree."
+   }
+  },
+  {
+   "id": "1879-12-16a",
+   "read": "read",
+   "shelfmark": "New York Herald, 16 December 1879 (1), p. 1 (Library of Congress)",
+   "year": 1879,
+   "date": "16 December 1879 (1)",
+   "country": "United States",
+   "route": "private notice; see NOTES.md",
+   "language": "English",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment printed with the notice, and none found elsewhere (contributor's search, 31 December 2026)."
+   },
+   "length": {
+    "tokens": 38,
+    "distinct": 16,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription_1879-12-16a.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://tile.loc.gov/image-services/iiif/service:ndnp:dlc:batch_dlc_eucalyptus_ver01:data:sn83030313:00271744079:1879121601:1019/150,4022,960,155/full/0/default.jpg",
+    "image_quality": "good",
+    "notes": "Copied twice by AI agents of the contributor, the second without key or text (issue #5783). The review opened both scans: they agree."
+   }
+  },
+  {
+   "id": "1879-12-16b",
+   "read": "read",
+   "shelfmark": "New York Herald, 16 December 1879 (2), p. 1 (Library of Congress)",
+   "year": 1879,
+   "date": "16 December 1879 (2)",
+   "country": "United States",
+   "route": "private notice; see NOTES.md",
+   "language": "English",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment printed with the notice, and none found elsewhere (contributor's search, 31 December 2026)."
+   },
+   "length": {
+    "tokens": 36,
+    "distinct": 19,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription_1879-12-16b.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://tile.loc.gov/image-services/iiif/service:ndnp:dlc:batch_dlc_eucalyptus_ver01:data:sn83030313:00271744079:1879121601:1019/150,4022,960,155/full/0/default.jpg",
+    "image_quality": "good",
+    "notes": "Copied twice by AI agents of the contributor, the second without key or text (issue #5783). The review opened both scans: they agree."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "D. E. H. (`key.tsv`): each letter stands for the one before it. The two answers (`key_b.tsv`): each letter stands for the one after it.",
+  "symbol_kind": "letters",
+  "distinct_symbols": 26,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "word_division": "kept",
+  "doubled_letters": "written twice"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "unpublished",
+   "where": "Readers of the paper broke the cipher at the time and answered in it; no solution in clear was printed. The contributor found no reading in this repository, on Klaus Schmeh's blog or by web search (31 December 2026). The review searched the repository and the web briefly and found none.",
+   "found": "after reading",
+   "used": false
+  },
+  "inputs": [
+   "images"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Jacob Houtrouw set the task and sent the result; AI agents searched, copied, solved and wrote it up. No person has compared the reading with the scan.",
+  "tools": [
+   "search of machine text of newspapers (contributor)",
+   "hill-climbing and ordered-alphabet searches (contributor)",
+   "decode.py (this folder)",
+   "docs/_replay.py"
+  ],
+  "models": [
+   "Claude Opus 5.6 (contributor, as stated in issue #5783)",
+   "AI agent (review for the maintainers)"
+  ],
+  "first_date": "2026-12-31",
+  "last_date": "2026-12-31"
+ },
+ "solution": [
+  {
+   "date": "2026-12-31",
+   "kind": "literature search",
+   "what": "Search of the machine text of newspapers found the notices (contributor, issue #5783).",
+   "result": "worked",
+   "technique": [
+    "exhaustive search"
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "transcription",
+   "what": "Copied twice from the scans by AI agents of the contributor. The review opened both scans: they agree.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "hypothesis",
+   "what": "Key found by the contributor from the cipher text alone (issue #5783, \"How the key was obtained\"; quoted in NOTES.md). The solver runs were not repeated by the review.",
+   "result": "worked",
+   "technique": [
+    "hill climbing"
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "verification",
+   "what": "The key was typed again from the issue and applied by script to every printed sign; decode.py --check and docs/_replay.py: 27 of 31 cipher words exactly as the key gives them, every other word marked.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Statistical validation (docs/_validate.py): 137 tokens, 24 types, en-modern order 4: reading -3.386 per letter; polyphonic: 21% of read tokens differ from their type's commonest value. Verdict: not applicable.",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "class": "read",
+  "first_break": "unpublished prior",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "Key found from the cipher text alone (contributor).",
+  "key_evidence": "27 of 31 cipher words give English with the keys. ",
+  "key_file": [
+   "key.tsv",
+   "key_b.tsv"
+  ],
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 0.871,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "27 of 31 cipher words match the key (decode.py --check).",
+  "verification": [
+   "key confirms"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "houtrouw",
+    "role": "new cipher with solution",
+    "date": "2026-12-31",
+    "note": "Jacob Houtrouw (writing as Jake Tschakka), with Claude Opus 5.6: search, transcription, key, reading and translation (issue #5783).",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5783"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "harde[r], w[r]ite (Judy), [one], mo[r]e (\"Darling\"), 16 December 1879: 4 words",
+    "blocker": "needs-physical-access",
+    "detail": "wrong, extra or lost letters in the print"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "1879-12-14",
+    "label": "New York Herald, 14 December 1879, p. 1",
+    "transcription": "transcription_1879-12-14.txt",
+    "decryption": "decryption_1879-12-14.txt",
+    "reading": "reading_1879-12-14.md",
+    "translation": "translation_1879-12-14.md",
+    "language": "en",
+    "state": "read",
+    "read_share": 1.0,
+    "cipher_words": 12,
+    "holes": 0,
+    "floor_used": false,
+    "summary": "Darling; idol. Hard; cruel. Love's heart must not break. Look Wednesday, Saturday. Your D. E. H.",
+    "note": "12 of 12 cipher words exactly as the key gives them.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5783 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-31",
+     "note": "plain English"
+    }
+   },
+   {
+    "doc": "1879-12-16a",
+    "label": "New York Herald, 16 December 1879 (1), p. 1",
+    "transcription": "transcription_1879-12-16a.txt",
+    "decryption": "decryption_1879-12-16a.txt",
+    "reading": "reading_1879-12-16a.md",
+    "translation": "translation_1879-12-16a.md",
+    "language": "en",
+    "state": "read",
+    "read_share": 0.8,
+    "cipher_words": 10,
+    "holes": 2,
+    "floor_used": true,
+    "summary": "D. E. H.: Give us a harder one, or else write plain English. Judy.",
+    "note": "8 of 10 cipher words exactly as the key gives them.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5783 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-31",
+     "note": "plain English"
+    }
+   },
+   {
+    "doc": "1879-12-16b",
+    "label": "New York Herald, 16 December 1879 (2), p. 1",
+    "transcription": "transcription_1879-12-16b.txt",
+    "decryption": "decryption_1879-12-16b.txt",
+    "reading": "reading_1879-12-16b.md",
+    "translation": "translation_1879-12-16b.md",
+    "language": "en",
+    "state": "read",
+    "read_share": 0.7778,
+    "cipher_words": 9,
+    "holes": 2,
+    "floor_used": true,
+    "summary": "Taffy\" was slang of the day for flattery.",
+    "note": "7 of 9 cipher words exactly as the key gives them.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5783 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-31",
+     "note": "plain English"
+    }
+   }
+  ],
+  "validation": {
+   "date": "2026-12-31",
+   "model": "en-modern",
+   "file": "validation.tsv",
+   "tokens": 137,
+   "types": 24,
+   "tokens_per_type": 5.71,
+   "score": -3.386,
+   "nulls": {},
+   "verdict": "not applicable",
+   "notes": "polyphonic: 21% of read tokens differ from their type's commonest value"
+  }
+ }
+}

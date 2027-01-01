@@ -4,8 +4,8 @@
 
 Renew [contact]. Lviv, Yadviha Street, the stretch of the first two tenement houses on the right side when walking uphill from Horodetska [Street]. Time: 8 and 22 October, from 16:10 to 16:15. Recognition signs of my courier ("boy"): in his left hand a briefcase with the end of a newspaper sticking out; right hand tucked into the lapel of his jacket or coat; wristwatch set accurately to 12 o'clock. Yours asks: "What time is it?" Mine looks at his watch and answers: "12." Yours replies: "That is yesterday's time." Mine: "3." Yours: "33." Method of packing as last year. Briefing on normal conduct. The same dates apply in November; the first [i.e., the 8th] in April and May [19]52.
 
-/// M. D., village of Verkhnia Horishnia, Voinyliv district.
-/// D. Ch., village of Nehivtsi, same district.
+/// M. D., a village (name masked) of Voinyliv district.
+/// D. Ch., another village (name masked) of the same district.
 /// Bairaka, district leader of Drohobych [region] in recent times. ///
 
 ## Document 2: Vasyl Kuk ("Lemish") to Petro Fedun ("Sever"), Letter 2219 / 2/50 (`avr-3304-cat13066`, records 3304, 3305, 3313)
