@@ -705,7 +705,7 @@ Thirty-five folders over about eight hours, oldest material first. Library books
 
 ## Cipher traditions before 1400, nine sweeps (31 Dec 2026, `sweep_2026-12-31_*`)
 
-21 leads (13173-13193), 0 promoted. What each README lists as left is not repeated here in full.
+21 leads (13173-13193), 0 promoted. What each README lists as left is not repeated here in full. Letters and a list of books for everything left: `sweep_2026-12-31_requests`, not sent.
 
 - **Armenian** (`armenian`, 8 rows): 8 printed colophon and catalogue volumes and Abrahamyan's chapter on ciphers. One line of Yerevan 1028 (1296) read. **Left:** Matenadaran and New Julfa images, Abrahamyan 1978.
 - **Georgian** (`georgian`, 0): no unread cipher in print; the tables of all five letter and number systems (handbook of 1997); Vat. iber. 1 and 4 (all images). **Left:** Atanelishvili 1982.
