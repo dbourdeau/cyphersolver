@@ -1,5 +1,8 @@
 {
  "keys": [
+  {"id": "k-camargo1908", "label": "Cipher of Captain Camargo Ibáñez, 1908", "kind": "rebuilt here", "by": "Brice Dudout, with Claude agents", "year": 1908, "note": "Two-figure numbers in a table of three rows and ten columns; four numbers outside it. targets/camargo1908/key.tsv."},
+  {"id": "k-salambo75", "label": "SALAMBO key 75: 15-column order, November-December 1920", "kind": "rebuilt here", "by": "Andrew Beling, with AI agents", "year": 1920, "note": "Recovered on dispatch 7796 and applied unchanged to no. 737 of 14 December 1920; targets/lezhava1920no7796/key.json."},
+  {"id": "k-sudan1913", "label": "Letter pairs of Phipps and Slatin, telegram 499, 1913", "kind": "rebuilt here", "by": "Andrew Beling, with AI agents", "year": 1913, "note": "Thirteen pairs, from the clear copy of the same telegram. targets/sudan1913/key.tsv."},
   {"id": "k-gondomar1620", "label": "Spanish general cipher of 1620 (Gondomar, Bedmar, Oñate)", "kind": "scholar's key", "by": "José Luis Rodríguez Gómez (2022); values from the glosses of the volume by Carlos Ortega", "year": 1620, "note": "The signs of the letter of 21 July 1620 are in targets/bedmar1620/key_1620-07-21.tsv; the whole table of the article is not copied here."},
   {"id": "k-borja1675", "label": "Francisco de Borja, Madrid, 1673-1679: syllables in rows of five, letters, words and names", "kind": "rebuilt here", "by": "Andrew Beling (81 values, 7 Dec 2026); Carlos Ortega (full table, with Claude)", "year": 1675, "note": "147 signs. Not the key of condestable1675, monterrey1674, monterrey1675 or falces1678. targets/borja1675/key.tsv; the earlier values are in research/borja_villahermosa_1673."},
   {"id": "k-brochado1713", "label": "Brochado, London 1713 (letters 28–134): homophonic letters", "kind": "rebuilt here", "by": "William L. L. Williams V (with Gemini and Claude)", "year": 1713, "note": "Second key of MSLIV 638. targets/brochado1713/key.tsv."},
@@ -9329,7 +9332,7 @@
    "kind": "rebuilt here",
    "by": "Andrew Beling, with AI agents",
    "year": 1913,
-   "note": "Two reciprocal tables rebuilt from cipher telegrams with clear copies in the same file (targets/sudan1913, targets/sudan1913no286; not yet written up). Pairs in targets/sudan1914/source/may-keys.tsv."
+   "note": "Two reciprocal tables rebuilt from cipher telegrams with clear copies in the same file (targets/sudan1913, targets/sudan1913no286; sudan1913 is written up, with its own key record; sudan1913no286 is not yet). Pairs in targets/sudan1914/source/may-keys.tsv."
   },
   {
    "id": "k-sirdar1909",
@@ -11182,6 +11185,9 @@
   }
  ],
  "links": [
+  {"key": "k-camargo1908", "target": "camargo1908", "how": "rebuilt from", "note": "One telegram, 33 of 39 cipher words; the held-out test missed its mark."},
+  {"key": "k-salambo75", "target": "lezhava1920no7796", "how": "rebuilt from", "note": "From the ciphertext alone; 20 of 24 words."},
+  {"key": "k-sudan1913", "target": "sudan1913", "how": "rebuilt from", "note": "From the clear copy; 22 of 24 cipher words by the key alone."},
   {"target": "bedmar1620", "key": "k-gondomar1620", "how": "adapted", "note": "97 of 100 words of the letter of 21 July 1620."},
   {"key": "k-borja1675", "target": "borja1675", "how": "rebuilt from", "note": "From the petition of 1676; then four letters of 1675 and 1678 read with it. 4,119 of 4,646 words."},
   {"key": "k-brochado1713", "target": "brochado1713", "how": "rebuilt from", "note": "Letter 134; 11 of 15 words."},
@@ -19203,6 +19209,9 @@
   }
  ],
  "source_links": [
+  {"source": "s-cyphersolver", "key": "k-camargo1908"},
+  {"source": "s-cyphersolver", "key": "k-salambo75"},
+  {"source": "s-cyphersolver", "key": "k-sudan1913"},
   {"source": "s-cyphersolver", "key": "k-gondomar1620"},
   {"source": "s-cyphersolver", "key": "k-borja1675"},
   {"source": "s-cyphersolver", "key": "k-brochado1713"},

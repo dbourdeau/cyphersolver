@@ -24,6 +24,7 @@ HOLD_KEY = {
     'taulet1866': 'the key missed the rule fixed in advance (0.85 and a margin of 0.30)',
     'binasco1592': 'the held-out tests of the key stayed below the bar',
     'vanhalen1840': 'the pre-registered test failed: one of its three conditions was missed by 0.027',
+    'camargo1908': 'the held-out test of 22 December 2026 missed its criterion',
     'wackerbarth1717': 'the declared ground-truth test failed, and the rule was changed after the result',
 }
 # ... or part of the item is not transcribed or not measured, so not every document is covered (the class only).
