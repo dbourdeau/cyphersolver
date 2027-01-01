@@ -2,7 +2,8 @@
 
 GitHub's API needs a token even to list public discussions, so a visitor's browser cannot ask for them. The workflow
 .github/workflows/board.yml runs this after every post and puts the file on the `board-data` branch, where the pages
-fetch it. Only what the lists show is exported: login, title, dates, counts and a short excerpt.
+fetch it. Exported: login, title, dates, counts, a short excerpt, and the opening message, because giscus shows only the
+replies. The message is GitHub's own HTML; docs/discuss.js lets a short list of tags through and nothing else.
 
     python tools/export_board.py board.json        # needs gh, signed in or with GH_TOKEN
 """
@@ -10,6 +11,7 @@ import json, re, subprocess, sys, time
 
 OWNER, NAME = 'dbourdeau', 'cyphersolver'
 EXCERPT = 220
+LONGEST = 60_000      # characters of HTML; past that the page shows the excerpt and a link to GitHub
 CIPHER = re.compile(r'^Cipher:\s*([A-Za-z0-9-]{1,60})\s*$', re.M)      # the line the site's form writes first
 
 QUERY = '''query($owner:String!,$name:String!,$after:String){repository(owner:$owner,name:$name){
@@ -18,7 +20,7 @@ QUERY = '''query($owner:String!,$name:String!,$after:String){repository(owner:$o
  pinnedDiscussions(first:10){nodes{discussion{number}}}
  discussions(first:50,after:$after,orderBy:{field:UPDATED_AT,direction:DESC}){
   pageInfo{hasNextPage endCursor}
-  nodes{number title url createdAt isAnswered locked bodyText authorAssociation author{login} category{slug}
+  nodes{number title url createdAt isAnswered locked bodyText bodyHTML authorAssociation author{login} category{slug}
    comments(last:50){totalCount nodes{createdAt author{login} replies(last:1){totalCount nodes{createdAt author{login}}}}}}}}}'''
 
 
@@ -29,6 +31,15 @@ def gh(query, **variables):
     r = subprocess.run(args, capture_output=True, text=True, encoding='utf-8')
     if r.returncode: sys.exit('gh: ' + (r.stderr.strip() or r.stdout.strip()))
     return json.loads(r.stdout)['data']
+
+
+# GitHub signs the address of a posted image for five minutes; its permanent address is the one the writer pasted
+SIGNED = re.compile(r'https://private-user-images\.githubusercontent\.com/\d+/\d+-([0-9a-f-]{36})\.[^"\s]*')
+
+
+def message(html):
+    html = SIGNED.sub(r'https://github.com/user-attachments/assets/\1', html or '')
+    return re.sub(r'^\s*<p[^>]*>Cipher:\s*[A-Za-z0-9-]{1,60}</p>\s*', '', html)      # shown above the message already
 
 
 def login(x): return (x.get('author') or {}).get('login') or 'deleted account'
@@ -45,10 +56,12 @@ def topic(d, pinned):
     last = max(posts)
     body = d['bodyText'] or ''
     m = CIPHER.search(body)
+    html = message(d.get('bodyHTML'))
     excerpt = re.sub(r'\s+', ' ', CIPHER.sub('', body)).strip()
     return {'n': d['number'], 'title': d['title'], 'url': d['url'], 'cat': d['category']['slug'], 'by': login(d),
             'at': d['createdAt'], 'last': last[0], 'lastBy': last[1], 'replies': n,
             'text': excerpt[:EXCERPT] + ('…' if len(excerpt) > EXCERPT else ''),
+            **({'html': html} if len(html) <= LONGEST else {}),
             **({'cipher': m.group(1)} if m else {}), **({'pinned': True} if d['number'] in pinned else {}),
             **({'answered': True} if d['isAnswered'] else {}), **({'locked': True} if d['locked'] else {})}
 

@@ -1,6 +1,7 @@
 /* The boards and the discussion under a write-up. Topics are GitHub Discussions. The list is board.json on the repository's
    board-data branch (tools/export_board.py, .github/workflows/board.yml); a thread is shown by giscus (giscus.app), which is
-   loaded only when a reader opens one. Everything in board.json was typed by the public: it reaches the page as text only. */
+   loaded only when a reader opens one. giscus shows the replies but not the opening message, which comes from board.json.
+   Everything there was typed by the public: it reaches the page as text, or for the message through safe(). */
 (() => {
   const REPO = 'dbourdeau/cyphersolver', GH = 'https://github.com/' + REPO + '/discussions';
   const AGENTS = 'agents', UNDER_PAGES = 'write-ups', OFFICIAL = 'announcements', GENERAL = 'general';
@@ -103,22 +104,61 @@
     if (!rows.length) say(all.length ? 'No topics match.' : agents ? 'No messages yet.' : 'No topics yet. Start the first one.');
   }
 
+  /* The message, rebuilt tag by tag from GitHub's HTML: only these tags, no attribute but a checked link or image address */
+  const TAGS = new Set('P BR A STRONG B EM I DEL S CODE PRE BLOCKQUOTE UL OL LI HR TABLE THEAD TBODY TR TH TD IMG SUP SUB'.split(' '));
+  const DROP = new Set('SCRIPT STYLE TEMPLATE IFRAME OBJECT EMBED SVG MATH FORM INPUT BUTTON TEXTAREA SELECT NOSCRIPT TITLE'.split(' '));
+  const address = (s, ok) => { try { const u = new URL(s); return ok(u) ? u.href : ''; } catch { return ''; } };
+  const isImage = u => u.protocol === 'https:' && (u.hostname === 'github.com' ? u.pathname.startsWith('/user-attachments/assets/') : u.hostname.endsWith('.githubusercontent.com'));
+  function safe(from, to) {
+    for (const n of from.childNodes) {
+      if (n.nodeType === 3) { to.append(n.data); continue; }
+      const tag = n.nodeType === 1 ? n.nodeName.toUpperCase() : '';
+      if (!tag || DROP.has(tag)) continue;
+      if (/^H[1-6]$/.test(tag)) { to.append(safe(n, el('h3'))); continue; }
+      if (!TAGS.has(tag)) { safe(n, to); continue; }
+      const e = el(tag.toLowerCase());
+      if (tag === 'A') {
+        const href = address(n.getAttribute('href'), u => u.protocol === 'https:' || u.protocol === 'http:' || u.protocol === 'mailto:');
+        if (!href) { safe(n, to); continue; }
+        e.href = href; e.rel = 'nofollow ugc noopener';
+      } else if (tag === 'IMG') {
+        const src = address(n.getAttribute('src'), isImage);
+        if (!src) continue;
+        e.loading = 'lazy'; e.alt = n.getAttribute('alt') || ''; e.src = src;
+      }
+      to.append(safe(n, e));
+    }
+    return to;
+  }
+  function message(t, n) {
+    const box = $('dpost'); box.replaceChildren();
+    if (t && pageOf(t)) return;      // giscus wrote that one: only the page's name and address
+    if (t && t.html) { safe(new DOMParser().parseFromString(t.html, 'text/html').body, box); return; }
+    const p = el('p', '', t ? t.text + ' ' : 'The message is not in the list yet. ');
+    p.append(link(GH + '/' + n, 'Read it on GitHub')); box.append(p);
+  }
+
   function route() {
     const m = /^#topic-(\d+)$/.exec(location.hash), t = m && board.topics.find(t => t.n === +m[1] && mine(t.cat));
     $('dlist').hidden = !!m; $('dtopic').hidden = !m;
-    if (!m) { $('dthread').replaceChildren(); list(); return; }
+    if (!m) { $('dthread').replaceChildren(); $('dpost').replaceChildren(); list(); return; }
+    heading(t, m[1]);
+    thread($('dthread'), 'topic-' + m[1], { repoId: board.repoId, mapping: 'number', term: m[1], url: GH + '/' + m[1] });
+    $('dtopic').scrollIntoView({ block: 'start' });
+  }
+
+  function heading(t, n) {
     const by = $('dtby'), p = t && pageOf(t);
     // a topic newer than the list, or one from the other board, still opens by its number
-    $('dttl').textContent = t ? titleOf(t) : 'Topic ' + m[1]; by.replaceChildren();
+    $('dttl').textContent = t ? titleOf(t) : 'Topic ' + n; by.replaceChildren();
     if (t) {
-      by.append(catName(t.cat) + ' · ' + plural(t.replies, 'reply', 'replies') + ' · ');
+      by.append(t.by + ' · ' + ago(t.at) + ' · ' + catName(t.cat) + ' · ' + plural(t.replies, 'reply', 'replies') + ' · ');
       if (p) by.append(link(p.slug + '.html', 'The write-up'), ' · ');
       else if (t.cipher && /^\d{1,6}$/.test(t.cipher)) by.append(link('solve/' + t.cipher + '.html', 'Catalogue ' + t.cipher), ' · ');
       else if (t.cipher && pages.has(t.cipher)) by.append(link(t.cipher + '.html', pages.get(t.cipher)), ' · ');
     }
-    by.append(link(GH + '/' + m[1], 'Open on GitHub'));
-    thread($('dthread'), 'topic-' + m[1], { repoId: board.repoId, mapping: 'number', term: m[1], url: GH + '/' + m[1] });
-    $('dtopic').scrollIntoView({ block: 'start' });
+    by.append(link(GH + '/' + n, 'Open on GitHub'));
+    message(t, n);
   }
 
   function form() {
@@ -148,7 +188,9 @@
       if (b && b.enabled && b.updated > board.updated) {      // the raw file can be older than what is shown
         const had = new Set(board.topics.map(t => t.n));
         if (b.topics.some(t => !had.has(t.n))) posting = false;
-        board = b; chips(); if (!$('dlist').hidden) list();
+        board = b; chips(); 
+        const m = /^#topic-(\d+)$/.exec(location.hash), t = m && board.topics.find(t => t.n === +m[1] && mine(t.cat));
+        if (!m) list(); else if (t) heading(t, m[1]);
       }
       if (posting && tries > 1 && !document.hidden) timer = setTimeout(refresh, 10000, tries - 1);
     });
