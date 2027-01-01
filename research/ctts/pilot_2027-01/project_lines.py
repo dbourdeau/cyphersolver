@@ -32,7 +32,10 @@ def project_lines(proj, ctts='ctts', bands=None):
             k = min(fits, key=lambda k: abs(np.polyval(fits[k], cx) - cy)); rows[k].append((cx, names[int(float(t))]))
         for k in fits:
             s = [re.sub(r'\s*!(split|part)', '', n).lstrip('?') or '?' for _, n in sorted(rows[k])]
-            out.append([c for c in s if not c.startswith(('_junk', '_clear'))])
+            s = [c for c in s if not c.startswith(('_junk', '_clear'))]
+            while s and s[-1] == 'dash':       # a stroke that fills out the line is not a sign
+                s.pop()
+            out.append(s)
     return out
 
 

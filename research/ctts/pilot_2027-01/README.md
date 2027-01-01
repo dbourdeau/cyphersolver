@@ -42,6 +42,7 @@ A second round of corrections (on lines 7-9, scored on 10-12) is run only if C b
 1. **Sign error rate** on lines 7-12: (wrong + missing + extra signs) / signs in the reference, by `score.py`. The notations
    differ, so the scorer learns which of our types answers to which reference type. Two of our types may answer to one reference
    type (reported as "extra types"), never the reverse: a merged pair of signs is counted as errors.
+   Strokes that only fill out the end of a line are dropped (added after the first passes, before any scoring).
 2. **Decipherment.** A fresh model per arm gets only that arm's transcription and recovers the key. Reported: share of signs
    given the value of the reference key, and share of words read under the README read bar.
 3. **Plausibility and completeness**, 0-100 each, by a model that did not do the decipherment and is not told the arm.
@@ -61,5 +62,5 @@ effect, not a small one.
 ## Files
 
 `FIRST_PASS.md` prompt for arm B · `CORRECTING.md` what the person does · `score.py` the scorer, `test_score.py` its test ·
-`build.sh` how the boxes were made · `log.tsv` who did what, when. Images and CTTS projects are in
+`build.sh` how the boxes were made · `make_project.py` labels to CTTS project · `project_lines.py` CTTS project to lines · `refs.py` Lasry's lines · `log.tsv` who did what, when. Images and CTTS projects are in
 `research/ctts/projects/pilot_*` (git-ignored); the labels are copied here under `labels/`.
