@@ -1,0 +1,229 @@
+{
+ "schema_version": 1,
+ "target": "toulouse1900journal",
+ "title": "Notices 6 and 31. in Le Journal (May–June 1900, two notices)",
+ "documents": [
+  {
+   "id": "1900-05-09",
+   "read": "read",
+   "shelfmark": "BnF, Le Journal (Paris), 9 May 1900, p. 6, Petite Correspondance, headed 6 (bpt6k7625309q)",
+   "date": "9 May 1900",
+   "year": 1900,
+   "country": "France",
+   "language": "French",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 76,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://gallica.bnf.fr/ark:/12148/bpt6k7625309q/f6.item",
+    "image_quality": "good",
+    "notes": "Verified visually at 2x zoom against native BnF Gallica IIIF scan (bpt6k7625309q/f6)."
+   }
+  },
+  {
+   "id": "1900-06-02",
+   "read": "read",
+   "shelfmark": "BnF, Le Journal (Paris), 2 June 1900, p. 8, Petite Correspondance, headed 31. (bpt6k7625333c)",
+   "date": "2 June 1900",
+   "year": 1900,
+   "country": "France",
+   "language": "French",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 71,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://gallica.bnf.fr/ark:/12148/bpt6k7625333c/f8.item",
+    "image_quality": "good",
+    "notes": "Verified visually at 2x zoom against native BnF Gallica IIIF scan (bpt6k7625333c/f8)."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "25-letter French-alphabet shift (+4 mod 25, omitting w) over French spelling (word division kept).",
+  "symbol_kind": "letters",
+  "distinct_symbols": 19,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "word_division": "kept"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "found": "not found",
+   "used": false,
+   "where": "No earlier reading found in this repository, on Didier Müller's Le Figaro list, in GitHub issues/PRs, or on the web. Previously logged as unread rows (10049, 10355) in research/audit_2026-12-13_french_shifts/review.tsv."
+  },
+  "attack": "ciphertext-only",
+  "inputs": [
+   "images",
+   "transcription",
+   "cleartext context"
+  ],
+  "human_role": "João Costa directed the scan verification, ciphertext-only key recovery, statistical controls, and packaging with Antigravity.",
+  "models": [
+   "Antigravity"
+  ],
+  "first_date": "2027-01-01",
+  "last_date": "2027-01-01"
+ },
+ "solution": [
+  {
+   "date": "2027-01-01",
+   "kind": "solver",
+   "what": "Recovered the 25-letter French-alphabet shift (+4 mod 25, omitting w) from ciphertext-only and visually verified both May–June 1900 notices against native BnF Gallica IIIF scans.",
+   "result": "worked",
+   "technique": [
+    "simulated annealing",
+    "language-model scoring"
+   ]
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "verification",
+   "what": "Deterministic replay (check.py, docs/_replay.py --check: 29/30 exact words = 96.7%, 146/147 exact letters = 99.3%, 0 unmarked diffs) and statistical controls (control.py: Ctrl 1 z=+11.20, 0/2000; Ctrl 2 z=+17.38, 0/25 on fr-modern.o5.sp).",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "Single 25-letter French-alphabet shift (+4 mod 25, omitting w) recovered from the two May–June 1900 notices together decodes 29 of 30 cipher words verbatim (96.7%, 146/147 letters = 99.3%) into connected French.",
+  "key_file": [
+   "key.json"
+  ],
+  "contribution": [
+   "key recovered",
+   "transcription"
+  ],
+  "fraction_read": 0.9667,
+  "fraction_read_unit": "words",
+  "fraction_read_method": "measured",
+  "fraction_read_source": "29 of 30 cipher words exact (146 of 147 letters exact, 1 marked single-letter slip grqtekri -> cnmpagne, 0 unmarked diffs).",
+  "verification": [
+   "statistical test",
+   "matched control"
+  ],
+  "validation": {
+   "date": "2027-01-01",
+   "model": "fr-modern.o4.ns / fr-modern.o5.sp",
+   "file": "transcription.txt",
+   "tokens": 147,
+   "types": 19,
+   "tokens_per_type": 7.74,
+   "score": -2.262,
+   "nulls": {
+    "random_key_o4_ns": {
+     "n": 2000,
+     "mean": -7.9765,
+     "sd": 0.6817,
+     "z": 8.38,
+     "p": 0.0
+    },
+    "random_key_o5_sp": {
+     "n": 2000,
+     "mean": -9.3025,
+     "sd": 0.6512,
+     "z": 11.2,
+     "p": 0.0
+    },
+    "matched_gibberish_sa_o5_sp": {
+     "n": 25,
+     "mean": -5.7614,
+     "sd": 0.2158,
+     "max": -5.3672,
+     "z": 17.38,
+     "p": 0.0
+    }
+   },
+   "verdict": "pass",
+   "notes": "25-letter French-alphabet shift (+4 mod 25, omitting w) over 147 ciphertext letters (29/30 exact cipher words, 146/147 exact letters, 0 unmarked diffs); Ctrl 1 (2000 random keys) o4.ns z=+8.38 (0/2000), o5.sp z=+11.20 (0/2000); Ctrl 2 (25 matched synthetic gibberish SA on o5.sp) z=+17.38 (0/25)."
+  },
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "joaocpst-code",
+    "role": "new cipher with solution",
+    "date": "2027-01-01",
+    "source": "https://github.com/joaocpst-code",
+    "note": "BnF scan verification, ciphertext-only key recovery, readings, translations, and statistical controls, with Antigravity; CC BY 4.0 (data/docs) / MIT (scripts)."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "grqtekri (cnmpagne for campagne) in 1900-06-02",
+    "blocker": "illegible",
+    "detail": "single-letter compositor slip (r for e)"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "1900-05-09",
+    "label": "9 May 1900",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "state": "read",
+    "language": "fr",
+    "cipher_words": 17,
+    "holes": 0,
+    "read_share": 1.0,
+    "clear_markup": "{}",
+    "summary": "Requests a photograph to put in a watch and sends warm affection."
+   },
+   {
+    "doc": "1900-06-02",
+    "label": "2 June 1900",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "state": "read",
+    "language": "fr",
+    "cipher_words": 13,
+    "holes": 1,
+    "read_share": 0.9231,
+    "clear_markup": "{}",
+    "summary": "Asks about staying in the countryside Tuesday and requests a reply poste restante Toulouse on Monday."
+   }
+  ],
+  "first_break": true
+ }
+}
