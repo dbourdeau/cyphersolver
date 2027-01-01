@@ -24,7 +24,7 @@ spoke against the men chosen. The nuncio told him to keep quiet, that Rome would
 pass on everything he heard from the Prince. On f. 2r the confessor answers that the Prince can say no more
 and will enforce whatever Rome decides; the nuncio asks to hear it from the Prince himself, but at the next audience (the
 22nd) the Prince says not a word, with the Secretary of State in the room. The clear copy calls the confessor only "P.e Fr."; the cipher copy spells
-him out three times as *padre Fernandes*: Manuel Fernandes SJ, confessor of the Prince Regent Pedro.
+him out four times as *padre Fernandes*: Manuel Fernandes SJ, confessor of the Prince Regent Pedro.
 
 ## The cipher
 One alphabet, letters for letters (key.tsv). e has four signs (p, y, j, q); f and v share s, u and v share b; c also

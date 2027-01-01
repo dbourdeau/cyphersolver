@@ -15,7 +15,7 @@ She fears dying in childbirth and begs the recipient to remember her in his *sac
 
 ## The key
 
-A near-monoalphabetic symbol substitution cipher with minor plain-letter homophones and a diacritic tilde/overbar for `ñ` (`key.tsv`, 33 cipher token types mapping deterministically to 22 Spanish letters: `a, c, d, e, f, g, h, i, j, l, m, n, ñ, o, p, q, r, s, t, u, v, y, z` with `b` folded into `v` per 16th-century Spanish usage).
+A near-monoalphabetic symbol substitution cipher with minor plain-letter homophones and a diacritic tilde/overbar for `ñ` (`key.tsv`, 33 cipher token types mapping deterministically to 23 Spanish letters: `a, c, d, e, f, g, h, i, j, l, m, n, ñ, o, p, q, r, s, t, u, v, y, z` with `b` folded into `v` per 16th-century Spanish usage).
 
 - **Primary sign set (20 signs)**: Arabic digits (`1=u, 2=o, 3=i, 4=e, 8=t`), graphic/astrological signs (`hash` (`#`)=`s`, Libra `L=n`, `69`-ligature `9=r`, crossed loop `q=d`, `qo`-ligature `Q=v`, upward arrow `P=l`, double-barred `X=f`), and distinctive cursive letterforms (`s=a, m=m, M=g, d=c, w=q, y=z, mj=p, uj=h, r=j, b=y`).
 - **Critical visual separation (`mj=p` vs. `uj=h`)**: Initial blind transcription merged two visually close descender ligatures as one symbol. Direct inspection of all 39 occurrences on 1:1 native tiles (especially same-line pairs on P2 L09 *hasta*/*ponto*, P2 L13 *podido*/*havlar*, and P1 L02 *harto*/*por*) proved they are two distinct signs with zero polyphony: `mj` (closed two-arch top) = `p` (25/25) and `uj` (open U-cup top) = `h` (12/12), alongside 3 occurrences of plain cursive `p` (`P2 L10`, `P2 L19`, `P1 L05`).
