@@ -20,16 +20,16 @@
         "source": "No contemporary decipherment of this passage located."
       },
       "length": {
-        "tokens": 2144,
-        "distinct": 202,
+        "tokens": 2185,
+        "distinct": 210,
         "unit": "symbols",
         "measured": true,
-        "file": "transcription.tsv"
+        "file": "aymeloglu/transcription.txt"
       },
       "transcription": {
         "by": "llm from images",
         "source": "https://www.digitale-sammlungen.de/en/view/bsb00116454?page=697",
-        "notes": "Clear passages, ordinary signs, code groups and losses are distinguished. A final dot in the sign label represents an underdot."
+        "notes": "aymeloglu/transcription.txt: ':' after a number is a mark underneath, '+' a cross above, '?' a lost figure, '/' a second reading, { } clear text. The first transcription is transcription.tsv, where a final dot is the mark underneath."
       }
     }
   ],
@@ -39,9 +39,9 @@
       "homophonic",
       "nomenclator"
     ],
-    "summary": "Numerical syllabary with rows of five vowels, homophonic letters, and separate nomenclator codes.",
+    "summary": "Numerical syllabary in alphabetical order: single letters with homophones, rows of five vowels for consonant-vowel and vowel-consonant syllables told apart by marks underneath, and separate nomenclator codes.",
     "symbol_kind": "digits and symbols",
-    "distinct_symbols": 202,
+    "distinct_symbols": 210,
     "diacritics": {
       "used": true
     },
@@ -54,7 +54,7 @@
     "nulls": {
       "present": "unknown"
     },
-    "key_order": "partly alphabetical",
+    "key_order": "alphabetical",
     "word_division": "none"
   },
   "conditions": {
@@ -69,11 +69,13 @@
       "cleartext context"
     ],
     "attack": "ciphertext-only",
-    "human_role": "Craig Vander Galien directed the work and takes responsibility for the submission.",
+    "human_role": "Craig Vander Galien directed the work and takes responsibility for the submission. Andrew Aymeloglu directed the second transcription, key and reading.",
     "models": [
       "Anthropic Claude (initial transcription and fit)",
       "OpenAI Codex (independent transcription of two pages, numerical fit and word audit)",
-      "Google Gemini (restored the clear Spanish in the texts, English translation and whole-text test, December 2026)"
+      "Google Gemini (restored the clear Spanish in the texts, English translation and whole-text test, December 2026)",
+      "Anthropic Claude (second transcription, corrected key, reading and translation, 31 December 2026)",
+      "Google Gemini (review of the second reading, 31 December 2026)"
     ]
   },
   "solution": [
@@ -111,16 +113,7 @@
       "what": "Retained complete-looking words whose letters come from contiguous, non-doubtful A/B signs.",
       "result": "partial"
     },
-    {
-      "date": "2026-12-11",
-      "kind": "verification",
-      "technique": [
-        "statistical test",
-        "language-model scoring"
-      ],
-      "what": "Statistical validation (docs/_validate.py): 2030 tokens, 145 types, es-golden-age order 4: reading -2.084 per letter; random keys -3.616 (z 11.5); key annealed onto shuffled ciphertext best -2.441 (mean -2.48, z 13.9); annealer on the real text -2.416. Verdict: pass.",
-      "result": "worked"
-    },
+    {"date": "2026-12-31", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 2027 tokens, 133 types, es-golden-age order 4: reading -2.114 per letter; random keys -4.113 (z 13.2); key annealed onto shuffled ciphertext best -2.693 (mean -2.711, z 38.7); annealer on the real text -2.535. Verdict: pass.", "result": "worked"},
     {
       "date": "2026-12-11",
       "kind": "reading",
@@ -132,50 +125,38 @@
       "kind": "literature search",
       "what": "Searched Halm's catalogue of the Camerariana (1874, full text of the MDZ scan) for Breisach, Cristiani, Saavedra, Spanish letters and Spanish commanders of 1633–1634: n. 215 is the only Breisach letter of 1634 and the only item by these writers; the other Breisach items are of 1639, and Halm lists no Saavedra item. The Saavedra correspondence (Aldea Vaquero, CSIC): the 1634 volumes have no preview online, and Google Books and HathiTrust refused searches inside them. DECODE (Cyphersolver's harvested records and update queue), Cryptoole, HCPortal, Tomokiyo's unsolved list and Lasry's list have no record of the letter.",
       "result": "failed"
+    },
+    {
+      "date": "2026-12-31",
+      "kind": "transcription",
+      "what": "New transcription of the eleven pages: two AI readers without the key or the first transcription, a third on the 108 lines where they differed. In the first transcription a 2 with a mark underneath was regularly taken for a 7 (70 for 20, 75 for 25, 87 for 82).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-31",
+      "kind": "reading",
+      "what": "Starting from Craig Vander Galien's key, the corrected figures put the whole table in alphabetical order; values corrected and the letter read as connected Spanish, 692 of 878 cipher words.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-31",
+      "kind": "verification",
+      "what": "Second model (Google Gemini): blind reading of twelve random lines, 157 of 161 signs the same; review of the whole reading corrected one key value (83 with a mark, por to de) and lowered the count from 701 of 886 to 692 of 878. The 52 holes whose signs are present were compared again with the scans: the figures stand.",
+      "result": "worked"
     }
   ],
   "outcome": {
-    "validation": {
-      "date": "2026-12-11",
-      "model": "es-golden-age",
-      "file": "validation.tsv",
-      "tokens": 2030,
-      "types": 145,
-      "tokens_per_type": 14.0,
-      "score": -2.084,
-      "nulls": {
-        "random keys": {
-          "n": 200,
-          "mean": -3.616,
-          "sd": 0.133,
-          "max": -3.343,
-          "z": 11.5,
-          "p": 0.005
-        },
-        "shuffled refit": {
-          "n": 6,
-          "mean": -2.48,
-          "sd": 0.029,
-          "max": -2.441,
-          "z": 13.9,
-          "p": 0.1429
-        }
-      },
-      "power": -2.416,
-      "verdict": "pass",
-      "notes": "claimed per-occurrence score -2.084; polyphony 0.0; 615 unread tokens left out; annealer on the real text from random keys reached -2.416"
-    },
-    "class": "not read",
+    "validation": {"date": "2026-12-31", "model": "es-golden-age", "file": "validation.tsv", "tokens": 2027, "types": 133, "tokens_per_type": 15.24, "score": -2.114, "nulls": {"random keys": {"n": 200, "mean": -4.113, "sd": 0.152, "max": -3.641, "z": 13.2, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -2.711, "sd": 0.015, "max": -2.693, "z": 38.7, "p": 0.1429}}, "power": -2.535, "verdict": "pass", "notes": "claimed per-occurrence score -2.114; polyphony 0.0; 500 unread tokens left out; annealer on the real text from random keys reached -2.535"},
+    "class": "read in part",
     "key": "partial",
     "method": "key recovered from ciphertext-only",
-    "method_basis": "The fit received cipher numerals and run boundaries. Clear Spanish aided interpretation and word division after fitting. The key is partial and the text is decoded, not read: outside a few passages the 421 supported words do not form sentences with the clear Spanish around them.",
+    "method_basis": "The first fit received cipher numerals and run boundaries only. The second stage corrected the numerals from the images and the key from the alphabetical order of the table and the Spanish it gives, with the clear words around it as context. No crib, period key or parallel text.",
     "contribution": [
       "transcription",
-      "key recovered"
+      "key recovered",
+      "key extended or corrected"
     ],
-    "verification": [
-      "statistical test"
-    ],
+    "verification": ["statistical test"],
     "provenance": "contributed",
     "credits": [
       {
@@ -184,24 +165,64 @@
         "date": "2026-12-11",
         "source": "https://www.digitale-sammlungen.de/en/view/bsb00116454?page=697",
         "note": "Craig Vander Galien directed the work and is responsible for the submission."
+      },
+      {
+        "who": "aymeloglu",
+        "role": "solution",
+        "date": "2026-12-31",
+        "source": "https://github.com/aaymeloglu/unsolved-ciphers/tree/main/breisach-1634",
+        "note": "New transcription, key corrected from Craig Vander Galien's and put in alphabetical order, the letter read (692 of 878 cipher words) and translated, with AI agents (Claude; review by Gemini)."
       }
     ],
-    "key_file": "key.tsv",
+    "key_file": "aymeloglu/key.tsv",
     "texts": [
       {
         "doc": "215",
-        "state": "decoded, not read",
+        "label": "The whole letter, 18 August 1634",
+        "state": "read in part",
         "language": "es",
-        "transcription": "transcription.tsv",
-        "decryption": "decryption.tsv",
-        "reading": "reading_es.md",
-        "translation": "translation_en.md",
-        "summary": "Two inspectors report resistance to their inspection, the provisioning of the garrison and the conduct of the officers. Outside a few passages, the decoded cipher words do not form sentences with the clear Spanish."
+        "transcription": "aymeloglu/transcription.txt",
+        "decryption": "aymeloglu/decryption.txt",
+        "reading": "aymeloglu/reading.es.md",
+        "translation": "aymeloglu/translation.en.md",
+        "cipher_markup": "⟦⟧",
+        "cipher_words": 878,
+        "holes": 186,
+        "read_share": 0.788,
+        "summary": "Two commissioners sent to inspect the stores of Breisach report that the council resists, that almost no wine or grain is found, that 515 cows were taken near Colmar, and that the chief men of the fortress are at odds; the writer asks to be replaced by someone who knows the language.",
+        "note": "The first reading (reading_es.md, 421 supported words, decoded, not read) is kept in the folder."
       }
     ],
-    "fraction_read": 0.4118,
-    "fraction_read_unit": "tokens",
+    "fraction_read": 0.788,
+    "fraction_read_unit": "words",
     "fraction_read_method": "measured",
-    "fraction_read_source": "replay.py over transcription.tsv and words.tsv: 883 of the 2,144 cipher tokens (2,030 ordinary signs and 114 codes) lie inside the 421 supported words. Losses and clear Spanish are not counted. The share is of tokens given a supported value, not of text read as sense: the document is decoded, not read."
+    "fraction_read_source": "replay.py over aymeloglu/reading.es.md: 692 of 878 cipher words; codes, lost signs, misspelled words and the six probable words are holes.",
+    "codes_open": {
+      "open": 47,
+      "total": 53,
+      "tokens_open": 85
+    },
+    "gaps": [
+      {
+        "item": "85 words written as a code number or drawn sign without a value (47 different ones)",
+        "blocker": "no-key-material",
+        "detail": "no code list or other letter in this cipher is known"
+      },
+      {
+        "item": "63 words that lose signs in the binding of the left-hand pages",
+        "blocker": "needs-physical-access",
+        "detail": "hidden in the fold on the only scan; the volume would have to be opened flat"
+      },
+      {
+        "item": "30 words away from the binding whose figures do not give the word",
+        "blocker": "illegible",
+        "detail": "mostly clear signs that spell something else (slips of the clerk); four rest on a second reading of an unclear sign, two have a lost sign"
+      },
+      {
+        "item": "8 words with a number that has no value in the key",
+        "blocker": "no-key-material",
+        "detail": "each stands too seldom in this one letter for a value to be tested"
+      }
+    ]
   }
 }
