@@ -1,20 +1,20 @@
-"""Replay for docs/_replay.py: the replay.py of each folder that has one, one after the other: mendoza1581 (nineteen letters), idiaquez1577
-(Sfondrato and Padilla 1581, Doria 1577) and farnese1580. Every label begins with the name of its folder.
-Not replayed here: Mendoza's letter of 1580 (scripts/build.py, COUNTS.txt), the ambassadors' letter 1410,115 (idiaquez1577/scripts/check_marks.py and
+"""Replay for docs/_replay.py: the replay.py of each folder that has one, one after the other: mendoza1580 (eighteen letters), mendoza1581
+(thirty-nine), mendoza1582 (eighteen), idiaquez1577 (Sfondrato and Padilla 1581, Doria 1577) and farnese1580. Every label begins with the name of its folder.
+Not replayed here: Mendoza's letter of 27 November 1580, no. 183 (scripts/build.py, COUNTS.txt), the ambassadors' letter 1410,115 (idiaquez1577/scripts/check_marks.py and
 idiaquez1577/dudout/images_3_6/scripts/count.py), Pérez (perez1578) and Alcañices (alcanices1580/decode.py --check)."""
 import importlib.util
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 SUBS = {}
-for _n in ('mendoza1581', 'idiaquez1577', 'farnese1580'):
+for _n in ('mendoza1580', 'mendoza1581', 'mendoza1582', 'idiaquez1577', 'farnese1580'):
     _s = importlib.util.spec_from_file_location('replay_' + _n, HERE / _n / 'replay.py')
     SUBS[_n] = importlib.util.module_from_spec(_s)
     _s.loader.exec_module(SUBS[_n])
 DIVIDED = False                                          # as in every folder
 POLYPHONY = {k: v for m in SUBS.values() for k, v in m.POLYPHONY.items()}
 assert not any(m.DIVIDED for m in SUBS.values())
-SOURCES = {f'{k} {n}': ', '.join(f'{n}/{x}' for x in v.split(', ')) for n, m in SUBS.items() for k, v in m.SOURCES.items()}
+SOURCES = {f'{k} {n}': ', '.join(x[3:] if x.startswith('../') else f'{n}/{x}' for x in v.split(', ')) for n, m in SUBS.items() for k, v in m.SOURCES.items()}
 
 
 def mechanical():

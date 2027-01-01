@@ -1,0 +1,11 @@
+# key replay (docs/_replay.py): every word where the reading is not the key output
+line	cipher	key_output	reading	class
+letter1	NLP?H	fai{?}t	fai[c]t	marked
+letter1	ZPNNDVDE?	differen{?}	differen[t]	marked
+letter1	?D	{?}e	[n]e	marked
+letter1	Z?VIDX	d{?}rmes	d'[a]rmes,	marked
+letter1	n6n0	{n6}{n0}		no-value
+letter1	n5n9	{n5}{n9}	# #	no-value
+letter1	n6n8	{n6}{n8}	#	no-value
+letter1	n5n9	{n5}{n9}	#	no-value
+letter2	n5n9	{n5}{n9}	#	no-value

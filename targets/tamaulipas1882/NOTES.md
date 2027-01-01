@@ -3,6 +3,8 @@
 Status: already solved. The War Ministry deciphered the telegrams, and its clear copies are in the same files. This folder adds the four keys and the copies.
 Found by tox5tox5 (issue #4428, 27 December 2026; the telegram of 1879 issue #4505, 28 December 2026); the telegram of November 1884 by Tarruck Wheeler (issue #5526, 30 December 2026). Method: key recovered based on adjacent plaintext.
 
+31 December 2026: 2 more telegrams (issue #5679; 2 read), in the section "Two more telegrams in key A, April 1880 and September 1882".
+
 30 December 2026: `11689 p. 311` set to read by the rule of issue #4889 (words given by a clear copy of the same message count). 33 of 35 words, so it needs the short-text floor (2 holes under 40 words).
 
 [Reading](reading.md) · [English](translation.md) · [keys](key.tsv) · [word by word](words.tsv)
@@ -130,6 +132,32 @@ The word, and in brackets what the numbers give:
 - 11689 p. 311, 46 (twice, after *persecuc*) - read: 46; checked: image, decode; seen again by the contributor (27 December 2026), the same shape both times. The number occurs nowhere else.
 
 - 11965 p. 265, in *salió* - read: 62 (f); could be 52 (o), with a dash before it; checked: image, decode. The clear copy gives the word either way.
+
+## Two more telegrams in key A, April 1880 and September 1882 (issue #5679)
+
+Added on 31 December 2026 from issue #5679 (tox5tox5, with Claude, CC BY 4.0). [Reading](reading_5679.md) · [English](translation_5679.md) · [transcription](transcription_5679.txt) · [word by word](words_5679.tsv) · [check](decode_5679.py) · [new signs](key_5679.tsv)
+
+Both of General J. A. Flores, with clear copies. Two cells of table A occur for the first time: 41 = y and 19 = j.
+
+| page | from, to | place, date | clear text of the time | signs | cipher words | from the key | from the clear text | holes | state |
+|---|---|---|---|---|---|---|---|---|---|
+| [11654 pp. 62-63](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11654.pdf#page=62) | Gen. J. A. Flores to the Minister of War | Tampico, 15 April 1880 | p. 64 | 141 | 28 | 22 | 6 | 0 | read |
+| [11656 p. 164](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11656.pdf#page=164) | Gen. J. A. Flores to the Minister of War | Tampico, 22 September 1882 | p. 165 | 34 | 6 | 5 | 1 | 0 | read |
+
+Together: 175 signs, 34 cipher words, 27 from the key, 7 more from a clear text of the time, 0 holes (34 of 34, 100.0%).
+
+Words that the signs do not give exactly (in brackets what the key gives):
+
+- 11654 pp. 62-63: *compañía* (cpañii), *tiene* (ciene), *punto* (puno), *encargo* (enca?go), *nuevamente* (nuezamente), *baja* (daja)
+- 11656 p. 164: *Cura* (ctra)
+
+Checks:
+
+- The key was run over all the signs by script (decode_5679.py --check): the counts are in the table. A word with a wrong, missing or supplied letter is a hole, unless a clear text of the time gives it.
+- The scans were not compared in the review; the transcription is the contributor's.
+- No person has checked the images or the texts. The printed literature and DECODE were not searched for these telegrams.
+
+Credit: tox5tox5, with Claude (Anthropic) (issue #5679): the copies, the readings and the translations. Images: AHSEDENA, Memórica México (linked, not copied).
 
 ## Remaining gaps
 

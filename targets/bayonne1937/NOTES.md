@@ -63,6 +63,10 @@ AHE scans are authorized for private study only (`SOLICITUD REPRODUCCION PRIVADA
 - `g1-g2 (78852-51247)` (`027942_f50`, line 1) - read: `78852 51247`; checked: image, decode, transcription; faint blue typed hyphen appears between group 1 and group 2 only; does not affect any digit.
 - `034_05237_f1 (g1..g32)` - read: all 160 digits clear; checked: image, decode, transcription; non-lining typewriter numerals cleanly legible across both blind passes with 0/160 disagreements (note printed form heading literally reads `Cablegrama recibidos` and `Radiograma expedidos`).
 
+## Two radiograms in transposition (Brice Dudout, 31 December 2026)
+
+`dudout/f111_112` (26 January 1937) and `dudout/f51_52` (12 January 1937), pull requests #5675 and #5682: the clear and the enciphered sheet lie side by side in AHE 0001/027942, so these are no new readings. New is the key, a columnar transposition of seven columns read in the order 5 7 1 3 2 6 4. On the first pair the mark set beforehand was not met (152 of 210); on the second the unchanged key gives 124 of 126. The texts are not in the folder, because the archive allows private use only, so the maintainers could not recount.
+
 ## Remaining gaps
 
 - `027942_f50 word 19 ([?cuchillas], p102 pair 84)` - blocker: no-key-material; pair `84` occurs once on a crisp scan (`g41 = 64844`) and is blank in García Larragan `CDXXXVI`; proposed `H` by exact parallel with `cuchillas` at `p61..p69`, kept uncounted until a second telegram witness or archival key sheet appears.

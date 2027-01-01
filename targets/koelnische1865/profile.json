@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "target": "koelnische1865",
- "title": "Ludwig: four shifted 25-letter numeric personal notices in Kölnische Zeitung, November to December 1865",
+ "title": "Ludwig: five shifted 25-letter numeric personal notices in Kölnische Zeitung, November 1865 to March 1866",
  "documents": [
   {
    "id": "1865-11-12",
@@ -122,13 +122,43 @@
     "image_quality": "good",
     "notes": "Two AI transcriptions from the native zeitpunkt.nrw scan, the second completely blind (work/readers.tsv); 100% agreement on all 23 cipher numbers."
    }
+  },
+  {
+   "id": "1866-03-17",
+   "read": "read",
+   "shelfmark": "Kölnische Zeitung (Cologne), 17 March 1866, p. 8 (ULB Bonn, zeitpunkt.nrw)",
+   "year": 1866,
+   "date": "17 March 1866",
+   "country": "Germany (Prussia, Rhine Province)",
+   "route": "private notice; see NOTES.md",
+   "language": "German",
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment printed with the notice, and none found elsewhere (contributor's search, 31 December 2026)."
+   },
+   "length": {
+    "tokens": 25,
+    "distinct": 13,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription_1866-03-17.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://zeitpunkt.nrw/i3f/v21/9471107/3700,6180,1400,560/full/0/default.jpg",
+    "image_quality": "good",
+    "notes": "Copied twice by AI agents of the contributor, the second without key or text (issue #5751). The review opened the scan of 18 March 1866: all numbers agree."
+   }
   }
  ],
  "system": {
   "types": [
    "monoalphabetic"
   ],
-  "summary": "Linear shifted numeric substitution on the 25-letter German alphabet with i=j (a = 5, b = 6, ..., w = 26, ..., z = 29), dot-separated with em-dash word boundaries.",
+  "summary": "Linear shifted numeric substitution on the 25-letter German alphabet with i=j (a = 5, b = 6, ..., w = 26, ..., z = 29), dot-separated with em-dash word boundaries. In March 1866 the same alphabet starts at a = 10 and ends at z = 34 (key_b.tsv).",
   "symbol_kind": "digits",
   "distinct_symbols": 25,
   "diacritics": {
@@ -167,13 +197,16 @@
    "decode.py (this folder)",
    "control.py (this folder)",
    "docs/_replay.py",
-   "docs/_validate.py"
+   "docs/_validate.py",
+   "decode_b.py (this folder)"
   ],
   "models": [
-   "AI agents (search, first transcription, blind second transcription, ciphertext-only key recovery, reading and verification)"
+   "AI agents (search, first transcription, blind second transcription, ciphertext-only key recovery, reading and verification)",
+   "Claude Opus 5.6 (contributor, as stated in issue #5751)",
+   "AI agent (review for the maintainers)"
   ],
   "first_date": "2026-12-30",
-  "last_date": "2026-12-30"
+  "last_date": "2026-12-31"
  },
  "solution": [
   {
@@ -219,6 +252,28 @@
    ],
    "what": "Statistical validation (docs/_validate.py): 160 read tokens, 21 types, de-modern order 4: reading -2.236 per letter; random keys -7.380 (z 8.1, p 0.005); shuffled refit mean -4.251 (z 23.9); annealer power -4.073. Verdict: pass.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "transcription",
+   "what": "1 more notice (issue #5751), copied twice from the scans by AI agents of the contributor. The review opened the scan of 18 March 1866: all numbers agree.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "hypothesis",
+   "what": "Key of the added notices found by the contributor from the cipher text alone (issue #5751; quoted in NOTES.md). The solver runs were not repeated by the review.",
+   "result": "worked",
+   "technique": [
+    "hill climbing",
+    "exhaustive search"
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "verification",
+   "what": "The key was typed again and applied by script to every printed sign of the added notices; decode_b.py --check: 4 of 4 cipher words; folder total 32 of 33.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -257,18 +312,19 @@
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
   "method_basis": "Fixed linear shifted 25-letter (i=j) numeric substitution (a=5..z=29) recovered directly from the ciphertext without any key sheet or crib (derive_key.py).",
-  "key_evidence": "One parameterless rule yields connected 1865 Cologne German across all four pure-ciphertext notices: 28 of 29 cipher words (96.6%) and 160 of 160 printed cipher numbers match key.tsv.",
+  "key_evidence": "One parameterless rule yields connected 1865 Cologne German across all four pure-ciphertext notices: 28 of 29 cipher words (96.6%) and 160 of 160 printed cipher numbers match key.tsv. The notice of March 1866, with every number five higher, gives 4 of 4 words.",
   "key_file": [
-   "key.tsv"
+   "key.tsv",
+   "key_b.tsv"
   ],
   "contribution": [
    "transcription",
    "key recovered"
   ],
-  "fraction_read": 0.9655,
+  "fraction_read": 0.9697,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "28 of 29 cipher words (0.9655) and 160 of 160 printed cipher numbers (1.0000) match key.tsv straight from the native scans (decode.py --check, docs/_replay.py --check); 1 single-letter omission (So[nn]tag on 7 Dec 1865).",
+  "fraction_read_source": "32 of 33 cipher words match the keys (decode.py --check and decode_b.py --check). 1 single-letter omission (So[nn]tag on 7 Dec 1865).",
   "verification": [
    "key confirms",
    "statistical test"
@@ -280,6 +336,13 @@
     "role": "new cipher with solution",
     "date": "2026-12-30",
     "note": "Andrew Beling, with AI agents: discovery in Deutsches Zeitungsportal (DDB / ULB Bonn zeitpunkt.nrw), blind-checked transcription of all four notices, ciphertext-only key recovery, readings and translations."
+   },
+   {
+    "who": "houtrouw",
+    "role": "new cipher with solution",
+    "date": "2026-12-31",
+    "note": "Jacob Houtrouw (writing as Jake Tschakka), with Claude Opus 5.6: search, transcription, key, reading and translation of the notices of 17 and 18 March 1866 (issue #5751).",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5751"
    }
   ],
   "gaps": [
@@ -291,7 +354,14 @@
   ],
   "texts": [
    {
-    "doc": "1865-11-12", "reading_review": {"grade": "A", "by": "PR review of #5499 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-30", "note": "Greeting from Ludwig. 5 of 5 cipher words."},
+    "doc": "1865-11-12",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5499 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-30",
+     "note": "Greeting from Ludwig. 5 of 5 cipher words."
+    },
     "label": "Kölnische Zeitung, 12 November 1865 (p. 8)",
     "transcription": "transcription_1865-11-12.txt",
     "decryption": "decryption_1865-11-12.txt",
@@ -307,7 +377,14 @@
     "note": "5 of 5 cipher words (29 numbers) match key.tsv; 0 slips."
    },
    {
-    "doc": "1865-11-13", "reading_review": {"grade": "A", "by": "PR review of #5499 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-30", "note": "Asks why no letter comes. 5 of 5 cipher words."},
+    "doc": "1865-11-13",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5499 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-30",
+     "note": "Asks why no letter comes. 5 of 5 cipher words."
+    },
     "label": "Kölnische Zeitung, 13 November 1865 (p. 6)",
     "transcription": "transcription_1865-11-13.txt",
     "decryption": "decryption_1865-11-13.txt",
@@ -323,7 +400,14 @@
     "note": "5 of 5 cipher words (22 numbers) match key.tsv; 0 slips."
    },
    {
-    "doc": "1865-12-07", "reading_review": {"grade": "A", "by": "PR review of #5499 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-30", "note": "Plan for the theatre and a sign at the window. Full sentences; 14 of 15 cipher words, one letter missing (floor)."},
+    "doc": "1865-12-07",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5499 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-30",
+     "note": "Plan for the theatre and a sign at the window. Full sentences; 14 of 15 cipher words, one letter missing (floor)."
+    },
     "label": "Kölnische Zeitung, 7 December 1865 (p. 6)",
     "transcription": "transcription_1865-12-07.txt",
     "decryption": "decryption_1865-12-07.txt",
@@ -339,7 +423,14 @@
     "note": "14 of 15 cipher words (86 numbers) match key.tsv; 1 omission slip (So[nn]tag, short-text floor)."
    },
    {
-    "doc": "1865-12-12", "reading_review": {"grade": "A", "by": "PR review of #5499 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-30", "note": "Asks if the letter arrived. 4 of 4 cipher words."},
+    "doc": "1865-12-12",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5499 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-30",
+     "note": "Asks if the letter arrived. 4 of 4 cipher words."
+    },
     "label": "Kölnische Zeitung, 12 December 1865 (p. 8)",
     "transcription": "transcription_1865-12-12.txt",
     "decryption": "decryption_1865-12-12.txt",
@@ -353,6 +444,29 @@
     "floor_used": false,
     "summary": "Asks whether a letter was received, signed Dein Ludwig.",
     "note": "4 of 4 cipher words (23 numbers) match key.tsv; 0 slips."
+   },
+   {
+    "doc": "1866-03-17",
+    "label": "Kölnische Zeitung (Cologne), 17 March 1866, p. 8",
+    "transcription": "transcription_1866-03-17.txt",
+    "decryption": "decryption_1866-03-17.txt",
+    "reading": "reading_1866-03-17.md",
+    "translation": "translation_1866-03-17.md",
+    "language": "de",
+    "state": "read",
+    "read_share": 1.0,
+    "cipher_words": 4,
+    "holes": 0,
+    "floor_used": false,
+    "summary": "Warm greeting. Your Ludwig.",
+    "note": "4 of 4 cipher words exactly as the key gives them.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5751 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-31",
+     "note": "a full greeting"
+    }
    }
   ]
  }

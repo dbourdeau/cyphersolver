@@ -1,5 +1,7 @@
 # trevino1879: General Gerónimo Treviño, Monterrey, to the Minister of War, corrected telegram of 11 June 1879: decoded, not read; test failed
 
+31 December 2026: 2 more telegrams (issue #5676; 2 read), in the section "Two more telegrams, January and May 1879".
+
 Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.4/9924 (catalogue 11502). The scans are linked, not copied.
 
 **The telegram of 11 June: decoded, not read; test failed. Four later telegrams with clear copies, added on 28 December 2026, confirm the key** (below). For the telegram of June: 5 of 2000 shuffled keys score higher on the 13 held-out groups. 13 of 16 cipher words are sure under the proposed key (81 %).
@@ -187,3 +189,29 @@ Checks:
 - These telegrams do not change the count or the test of the telegram of June 1879.
 
 Credit: tox5tox5, with Claude (Anthropic) (issues #5660 and #5671): the find, the copies and the readings. Images: AHSEDENA, Memórica México (linked, not copied).
+
+## Two more telegrams, January and May 1879 (issue #5676)
+
+Added on 31 December 2026 from issue #5676 (tox5tox5, with Claude, CC BY 4.0). [Reading](reading_5676.md) · [English](translation_5676.md) · [transcription](transcription_5676.txt) · [word by word](words_5676.tsv) · [check](decode_5676.py)
+
+Both have clear copies in the file. No new cell. They do not change the count or the test of the telegram of June 1879, but they are two more messages in which the key works.
+
+| page | from, to | place, date | clear text of the time | signs | cipher words | from the key | from the clear text | holes | state |
+|---|---|---|---|---|---|---|---|---|---|
+| [11652 p. 9](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11652.pdf#page=9) | Gen. G. Treviño to the Minister of War | Monterrey, 24 January 1879 | p. 10 | 35 | 8 | 5 | 3 | 0 | read |
+| [11652 p. 33](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11652.pdf#page=33) | Gen. G. Treviño to the Minister of War | Monterrey, 16 May 1879 | p. 35 | 108 | 22 | 19 | 3 | 0 | read |
+
+Together: 143 signs, 30 cipher words, 24 from the key, 6 more from a clear text of the time, 0 holes (30 of 30, 100.0%).
+
+Words that the signs do not give exactly (in brackets what the key gives):
+
+- 11652 p. 9: *Bravo* (bra), *destinarla* (dektinaroa), *San* (san)
+- 11652 p. 33: *espera* (esplra), *doy* (do), *yo* (y)
+
+Checks:
+
+- The key was run over all the signs by script (decode_5676.py --check): the counts are in the table. A word with a wrong, missing or supplied letter is a hole, unless a clear text of the time gives it.
+- The scans were not compared in the review; the transcription is the contributor's.
+- No person has checked the images or the texts. The printed literature and DECODE were not searched for these telegrams.
+
+Credit: tox5tox5, with Claude (Anthropic) (issue #5676): the copies, the readings and the translations. Images: AHSEDENA, Memórica México (linked, not copied).

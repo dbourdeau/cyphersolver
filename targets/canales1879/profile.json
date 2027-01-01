@@ -638,6 +638,42 @@
     "image_quality": "good",
     "notes": "Copied from the image by the contributor's agent. Not compared with the scan in the review. No person has checked it."
    }
+  },
+  {
+   "id": "11656 p. 50",
+   "read": "read",
+   "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.4/11656, PDF p. 50",
+   "date": "1882-04-11",
+   "year": 1882,
+   "country": "Mexico",
+   "route": "Matamoros -> Mexico City",
+   "places": {
+    "from": "Matamoros",
+    "to": "Mexico City"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "Clear text of the time: p. 51.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 74,
+    "distinct": 37,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription_5679.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11656.pdf#page=50",
+    "image_quality": "good",
+    "notes": "Copied from the image by the contributor's agent. Not compared with the scan in the review. No person has checked it."
+   }
   }
  ],
  "system": {
@@ -737,6 +773,12 @@
    "date": "2026-12-30",
    "kind": "verification",
    "what": "4 more telegrams (issue #5240 and #5249) run through the key by script: 43 of 75 cipher words straight from the key, 31 more from the clear copies, 1 not settled.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "verification",
+   "what": "1 more telegram(s) (issue #5679) run through the key by script: 6 of 12 cipher words straight from the key, 6 more from the clear texts of the time, 0 holes.",
    "result": "worked"
   }
  ],
@@ -864,6 +906,25 @@
     "who": "contemporary",
     "role": "key or decipherment used",
     "note": "Clear copies of the time in the same files (11891 p. 272; 11892 p. 239; 11892 p. 244; 11892 p. 52)."
+   },
+   {
+    "who": "tox5tox5",
+    "role": "solution",
+    "date": "2026-12-31",
+    "note": "The readings. With Claude (Anthropic); CC BY 4.0.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5679"
+   },
+   {
+    "who": "tox5tox5",
+    "role": "transcription",
+    "date": "2026-12-31",
+    "note": "Copies of the telegrams. With Claude (Anthropic); CC BY 4.0.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5679"
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "Clear copies and decipherments of the time in the files, for 11656 p. 50."
    }
   ],
   "key_file": "key.tsv",
@@ -1292,12 +1353,36 @@
      "date": "2026-12-30",
      "note": "Read in Spanish, clear and cipher together: whole sentences. Not compared with the scan in the review. No person has checked it."
     }
+   },
+   {
+    "doc": "11656 p. 50",
+    "label": "11 April 1882, Cuéllar: the detachment at Tamazunchale",
+    "state": "read",
+    "language": "es",
+    "transcription": "transcription_5679.txt",
+    "decryption": "decryption_5679.txt",
+    "reading": "reading_5679.md",
+    "reading_section": "## 11 April 1882, Cuéllar: the detachment at Tamazunchale",
+    "cipher_markup": "**",
+    "translation": "translation_5679.md",
+    "summary": "He asks that the detachment of the 4th Battalion at Tamazunchale be relieved and sent back to him.",
+    "cipher_words": 12,
+    "holes": 0,
+    "read_share": 1.0,
+    "note": "6 of 12 cipher words straight from the key, 6 more from the clear text of the time, 0 holes.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5679 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-31",
+     "note": "Read in Spanish, clear and cipher together: whole sentences. Not compared with the scan in the review. No person has checked it."
+    }
    }
   ],
-  "fraction_read": 0.995,
+  "fraction_read": 0.9948,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "370 of 372 cipher words: 296 of 297 before, 74 of 75 in the 4 telegrams of issue #5240 and #5249 (43 from the key, 31 more from the clear copies). Before: 296 of 297 cipher words: 75 of 76 in the first three telegrams, 20 of 20 in that of 1882 (issue #4428), 201 of 201 in the ten of 1878-79 (issue #4505; 139 straight from the key, 62 from the clear copies).",
+  "fraction_read_source": "370 of 372 cipher words: 296 of 297 before, 74 of 75 in the 4 telegrams of issue #5240 and #5249 (43 from the key, 31 more from the clear copies). Before: 296 of 297 cipher words: 75 of 76 in the first three telegrams, 20 of 20 in that of 1882 (issue #4428), 201 of 201 in the ten of 1878-79 (issue #4505; 139 straight from the key, 62 from the clear copies). | With the telegrams added on 31 December 2026 (decode_5679.py --check: 12 of 12 cipher words): 382 of 384.",
   "notes": "No image in the repository; the scan is linked."
  }
 }

@@ -36,6 +36,78 @@
     "source": "Transcribed from 220 DPI render of Memórica México scan of AHSEDENA XI/481.4/9884, PDF p. 216.",
     "image_quality": "good"
    }
+  },
+  {
+   "id": "10844 p. 55",
+   "read": "read",
+   "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.4/10844, PDF p. 55",
+   "date": "1871-05-18",
+   "year": 1871,
+   "country": "Mexico",
+   "route": "Pueblo Viejo -> Mexico City",
+   "places": {
+    "from": "Pueblo Viejo",
+    "to": "Mexico City"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "interlinear"
+    ],
+    "source": "Clear text of the time: above the numbers.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 62,
+    "distinct": 16,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription_5685.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_10844.pdf#page=55",
+    "image_quality": "good",
+    "notes": "Copied from the image by the contributor's agent. Not compared with the scan in the review. No person has checked it."
+   }
+  },
+  {
+   "id": "10844 p. 54",
+   "read": "read",
+   "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.4/10844, PDF p. 54",
+   "date": "1871-05-27",
+   "year": 1871,
+   "country": "Mexico",
+   "route": "Pueblo Viejo -> Mexico City",
+   "places": {
+    "from": "Pueblo Viejo",
+    "to": "Mexico City"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "interlinear"
+    ],
+    "source": "Clear text of the time: above the numbers.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 22,
+    "distinct": 13,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription_5685.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_10844.pdf#page=54",
+    "image_quality": "good",
+    "notes": "Copied from the image by the contributor's agent. Not compared with the scan in the review. No person has checked it."
+   }
   }
  ],
  "system": {
@@ -108,6 +180,12 @@
    ],
    "what": "Verified mechanical replay (27/27 mapped, 0.0% unmarked diff) and 5,000-trial Spanish trigram permutation control (Z = +4.67, 0/5000).",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "verification",
+   "what": "2 more telegram(s) (issue #5685) run through the key by script: 14 of 14 cipher words straight from the key, 0 more from the clear texts of the time, 0 holes.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -116,7 +194,10 @@
   "first_break": false,
   "method": "read with known key",
   "method_basis": "25 of 27 tokens decode blindly using Gen. Rocha's independent 23 April 1871 key (#13022), with 15=ñ and 35=y completing 'mañana al amanecer doy el asalto', confirmed by a 5,000-trial Spanish trigram permutation control (Z = +4.67, 0/5000).",
-  "key_file": "key.tsv",
+  "key_file": [
+   "key.tsv",
+   "key_5685.tsv"
+  ],
   "contribution": [
    "transcription",
    "key extended or corrected"
@@ -140,12 +221,31 @@
     "date": "2026-12-23",
     "source": "research/hunt_2026-12-23/mexico/held.json",
     "note": "Recovered the key from the ciphertext and noted a draft reading on 23 December 2026."
+   },
+   {
+    "who": "tox5tox5",
+    "role": "solution",
+    "date": "2026-12-31",
+    "note": "The readings. With Claude (Anthropic); CC BY 4.0.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5685"
+   },
+   {
+    "who": "tox5tox5",
+    "role": "transcription",
+    "date": "2026-12-31",
+    "note": "Copies of the telegrams. With Claude (Anthropic); CC BY 4.0.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5685"
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "Clear copies and decipherments of the time in the files, for 10844 p. 55; 10844 p. 54."
    }
   ],
   "fraction_read": 1.0,
   "fraction_read_method": "measured",
   "fraction_read_unit": "tokens",
-  "fraction_read_source": "27 of 27 cipher tokens (6 of 6 words) decoded verbatim by key.tsv.",
+  "fraction_read_source": "27 of 27 cipher tokens (6 of 6 words) decoded verbatim by key.tsv. | With the telegrams added on 31 December 2026 (decode_5685.py --check: 14 of 14 cipher words): 20 of 20.",
   "verification": [
    "key confirms",
    "statistical test",
@@ -198,7 +298,56 @@
      "date": "2026-12-28",
      "note": "Decrypted again with key.tsv and compared with the whole scan (9884 p. 216): all 27 numbers equal. The minister's clear answer (\"Enterado del efecto del cañoneo y de su disposición\") fits."
     }
+   },
+   {
+    "doc": "10844 p. 55",
+    "label": "18 May 1871, Rocha: assault or bombardment of Tampico",
+    "state": "read",
+    "language": "es",
+    "transcription": "transcription_5685.txt",
+    "decryption": "decryption_5685.txt",
+    "reading": "reading_5685.md",
+    "reading_section": "## 18 May 1871, Rocha: assault or bombardment of Tampico",
+    "cipher_markup": "**",
+    "translation": "translation_5685.md",
+    "summary": "He leans to an assault on Tampico; if not, he needs mortars and five hundred bombs.",
+    "cipher_words": 10,
+    "holes": 0,
+    "read_share": 1.0,
+    "note": "10 of 10 cipher words straight from the key, 0 holes.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5685 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-31",
+     "note": "Read in Spanish, clear and cipher together: whole sentences. Not compared with the scan in the review. No person has checked it."
+    }
+   },
+   {
+    "doc": "10844 p. 54",
+    "label": "27 May 1871, Rocha: the National Guard is of no use",
+    "state": "read",
+    "language": "es",
+    "transcription": "transcription_5685.txt",
+    "decryption": "decryption_5685.txt",
+    "reading": "reading_5685.md",
+    "reading_section": "## 27 May 1871, Rocha: the National Guard is of no use",
+    "cipher_markup": "**",
+    "translation": "translation_5685.md",
+    "summary": "He asks again for the rest of the 10th, for the National Guard is of no use; the taking of Tampico is certain.",
+    "cipher_words": 4,
+    "holes": 0,
+    "read_share": 1.0,
+    "note": "4 of 4 cipher words straight from the key, 0 holes.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5685 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-31",
+     "note": "Read in Spanish, clear and cipher together: whole sentences. Not compared with the scan in the review. No person has checked it."
+    }
    }
-  ]
+  ],
+  "gaps": []
  }
 }

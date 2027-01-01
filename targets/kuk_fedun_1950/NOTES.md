@@ -8,8 +8,8 @@
 - **Not a first break:** Daniel Bourdeau (22 December 2026) recovered this key and noted a draft reading in `research/hunt_2026-12-22/avr2/held.json`, with a transcription of record 3284 in `research/hunt_2026-12-22/avr2/readings/n3284.txt` (the same 716 groups). The middle of letter 2/50 was unread there; the reading of its five inserts is new here. The work in this folder was done without it.
 
 > **The names.** Vasyl Kuk, Petro Fedun and Roman Shukhevych are public historical figures and are named. The three private
-> people in this file are given by initials in every file of the folder (maintainers, 31 December 2026). Cover names and
-> villages are kept. The cipher groups are kept as they stand on the sheets; the two enciphered names were exact before
+> people in this file are given by initials in every file of the folder (maintainers, 31 December 2026). Cover names are
+> kept. The home villages of M. D. and D. Ch. are masked too, and only the district is given. The cipher groups are kept as they stand on the sheets; the enciphered names and villages were exact before
 > they were masked and are counted so. The key and the cipher signs are published as before, so a determined reader could still work the masked words out.
 
 ## Cipher System

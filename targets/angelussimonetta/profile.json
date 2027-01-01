@@ -1,0 +1,197 @@
+{
+ "schema_version": 1,
+ "target": "angelussimonetta",
+ "title": "\"Angelus\" to Cicco Simonetta, last of April, no year: the galleys of Provence (DECODE R5417)",
+ "documents": [
+  {
+   "id": "R5417",
+   "read": "read in part",
+   "shelfmark": "Archivio di Stato di Milano, Carteggio Sforzesco, cart. 1597 no. 117 (DECODE R5417)",
+   "date": "30 April, no year (15th century)",
+   "year": 1455,
+   "country": "Duchy of Milan",
+   "route": "\"Angelus\" (Avignon?) -> Cicco Simonetta, Milan",
+   "language": "Italian",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 546,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://de-crypt.org/decrypt-web/RecordsView/5417",
+    "image_quality": "fair",
+    "notes": "One copy by the contributor's AI agent from the DECODE image, fixed before the solver was run. The image was not opened in the review."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic",
+   "nomenclator"
+  ],
+  "summary": "One sign for each letter, two for s and m; at least two signs for names, without a value. Words are kept apart, and much stands in clear.",
+  "symbol_kind": "symbols",
+  "distinct_symbols": 25,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": true
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "random",
+  "word_division": "kept"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "found": "not found",
+   "used": false,
+   "where": "None found in the repository or on DECODE."
+  },
+  "attack": "ciphertext-only",
+  "inputs": [
+   "images",
+   "cleartext context"
+  ],
+  "human_role": "Mikael Hammarlind directed the work of an AI agent. No person has checked the signs or the reading.",
+  "models": [
+   "contributor's AI agent (named in the issue)"
+  ],
+  "first_date": "2026-12-30",
+  "last_date": "2026-12-31"
+ },
+ "solution": [
+  {
+   "date": "2026-12-31",
+   "kind": "transcription",
+   "what": "Copied and fixed before solving.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "solver",
+   "what": "Annealing, letter 4-grams from Sforza letters: 22 of 24 runs at the same score.",
+   "result": "worked",
+   "technique": [
+    "simulated annealing"
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "control",
+   "what": "Split half and 1000 shuffled keys.",
+   "result": "worked",
+   "technique": [
+    "statistical test"
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "hypothesis",
+   "what": "S = s and M = m from the sense, two words each.",
+   "result": "partial",
+   "technique": [
+    "contextual inference"
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "verification",
+   "what": "The key was applied to the copy: 109 words come out exactly. The sign Q (four times) and the sign Phi (once) were open signs in the contributor's first copy and clear writing in his second. They stand for names, so they are counted here as cipher without a value.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "Simulated annealing with one letter for each sign and a letter model from other Sforza letters: 22 of 24 runs end at the same score.",
+  "key_evidence": "Split in half: the key from the first half gives 268 of 329 signs of the second, the key from the second half 198 of 207 of the first. Trigram score per letter -7.637 against -9.833 for the best of 1000 shuffled keys (contributor's figures).",
+  "key_file": [
+   "key.tsv"
+  ],
+  "contribution": [
+   "key recovered",
+   "transcription"
+  ],
+  "fraction_read": 0.916,
+  "fraction_read_unit": "words",
+  "fraction_read_method": "measured",
+  "fraction_read_source": "109 of 119 cipher words (replay.tsv; holes in square brackets in reading.md).",
+  "verification": [
+   "statistical test",
+   "matched control"
+  ],
+  "validation": {
+   "date": "2026-12-31",
+   "verdict": "pass",
+   "notes": "The two halves give the same key in large part. The clear words fit the sense of the cipher."
+  },
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "hammarlind",
+    "role": "new cipher with solution",
+    "date": "2026-12-31",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5762",
+    "note": "Mikael Hammarlind, with an AI agent: transcription, key, reading and translation."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "Q and Phi, five places",
+    "blocker": "open-codes",
+    "detail": "signs for a person or a power"
+   },
+   {
+    "item": "the first word, *obligati*, *dicti*, *passati*, *sospecti*",
+    "blocker": "workable",
+    "detail": "a second look at the image"
+   },
+   {
+    "item": "writer and year",
+    "blocker": "workable",
+    "detail": "other letters of 30 April to Simonetta from Provence or Avignon not searched"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "R5417",
+    "label": "R5417",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "state": "read in part",
+    "language": "it",
+    "cipher_words": 119,
+    "holes": 10,
+    "read_share": 0.916,
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #5762 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-31",
+     "note": "Connected Italian where it is read; the signs for names are open. No person has checked it."
+    },
+    "summary": "The galleys of Provence are armed; 50,000 francs on the taxes of Languedoc have been sold to merchants of Avignon for cloth; no troops are gathering in France for Italy."
+   }
+  ],
+  "first_break": true
+ }
+}

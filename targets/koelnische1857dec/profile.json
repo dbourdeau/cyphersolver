@@ -1,0 +1,223 @@
+{
+ "schema_version": 1,
+ "target": "koelnische1857dec",
+ "title": "Kölnische Zeitung, 21 December 1857: a love letter of 80 words",
+ "documents": [
+  {
+   "id": "1857-12-21",
+   "read": "read",
+   "shelfmark": "Kölnische Zeitung (Cologne), 21 December 1857, p. 8 (ULB Bonn, zeitpunkt.nrw)",
+   "year": 1857,
+   "date": "21 December 1857",
+   "country": "Germany",
+   "route": "private notice; see NOTES.md",
+   "language": "German",
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment printed with the notice, and none found elsewhere (contributor's search, 31 December 2026)."
+   },
+   "length": {
+    "tokens": 373,
+    "distinct": 25,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription_1857-12-21.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://zeitpunkt.nrw/i3f/v21/9184146/3804,5101,878,757/full/0/default.jpg",
+    "image_quality": "good",
+    "notes": "Copied twice by AI agents of the contributor, the second without key or text (issue #5711). The review opened the scan: the sign before 81763gf11 has open feet and is an h, so \"[A]bschied\" stays a hole."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "The vowels, with ä, ö and ü, are letters; the consonants are numbers from 1 to 19. Commas divide the words; inside a word the numbers run together without a mark.",
+  "symbol_kind": "digits and letters",
+  "distinct_symbols": 24,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "random",
+  "word_division": "separator symbol",
+  "doubled_letters": "written twice"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "The contributor found no reading in this repository, on Klaus Schmeh's blog or by web search (31 December 2026). The review searched the repository and the web briefly and found none.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Jacob Houtrouw set the task and sent the result; AI agents searched, copied, solved and wrote it up. No person has compared the reading with the scan.",
+  "tools": [
+   "search of machine text of newspapers (contributor)",
+   "hill-climbing and ordered-alphabet searches (contributor)",
+   "decode.py (this folder)",
+   "docs/_replay.py"
+  ],
+  "models": [
+   "Claude Opus 5.6 (contributor, as stated in issue #5711)",
+   "AI agent (review for the maintainers)"
+  ],
+  "first_date": "2026-12-31",
+  "last_date": "2026-12-31"
+ },
+ "solution": [
+  {
+   "date": "2026-12-31",
+   "kind": "literature search",
+   "what": "Search of the machine text of newspapers found the notice (contributor, issue #5711).",
+   "result": "worked",
+   "technique": [
+    "exhaustive search"
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "transcription",
+   "what": "Copied twice from the scans by AI agents of the contributor. The review opened the scan: the sign before 81763gf11 has open feet and is an h, so \"[A]bschied\" stays a hole.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "hypothesis",
+   "what": "Key found by the contributor from the cipher text alone (issue #5711, \"How the key was obtained\"; quoted in NOTES.md). The solver runs were not repeated by the review.",
+   "result": "worked",
+   "technique": [
+    "hill climbing"
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "verification",
+   "what": "The key was typed again from the issue and applied by script to every printed sign; decode.py --check and docs/_replay.py: 77 of 80 cipher words exactly as the key gives them, every other word marked.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Statistical validation (docs/_validate.py): 373 tokens, 25 types, de-modern order 4: reading -2.186 per letter; random keys -7.221 (z 8.4); key annealed onto shuffled ciphertext best -4.472 (mean -4.647, z 19.6); annealer on the real text -2.621. Verdict: pass.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read",
+  "first_break": true,
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "Key found from the cipher text alone (contributor).",
+  "key_evidence": "77 of 80 cipher words give German with the key. ",
+  "key_file": [
+   "key.tsv"
+  ],
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 0.9625,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "77 of 80 cipher words match the key (decode.py --check).",
+  "verification": [
+   "key confirms",
+   "statistical test",
+   "statistical test"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "houtrouw",
+    "role": "new cipher with solution",
+    "date": "2026-12-31",
+    "note": "Jacob Houtrouw (writing as Jake Tschakka), with Claude Opus 5.6: search, transcription, key, reading and translation (issue #5711).",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5711"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "Fr[e]und, [A]bschied, gebrac[h]t: 3 words",
+    "blocker": "needs-physical-access",
+    "detail": "one missing or wrong sign each; only the manuscript could show who made the slip"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "1857-12-21",
+    "label": "Kölnische Zeitung (Cologne), 21 December 1857, p. 8",
+    "transcription": "transcription_1857-12-21.txt",
+    "decryption": "decryption_1857-12-21.txt",
+    "reading": "reading_1857-12-21.md",
+    "translation": "translation_1857-12-21.md",
+    "language": "de",
+    "state": "read",
+    "read_share": 0.9625,
+    "cipher_words": 80,
+    "holes": 3,
+    "floor_used": false,
+    "summary": "Guten Morgen, lieber treuer Freund! Könnte ich dies noch ein Mal mündlich Dir sagen, Dich in meine Arme nehmen, Dich zärtlich küssen. Ohne Abschied muste ich Dich verlaszen.",
+    "note": "77 of 80 cipher words exactly as the key gives them.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5711 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-31",
+     "note": "a complete, natural letter"
+    }
+   }
+  ],
+  "validation": {
+   "date": "2026-12-31",
+   "model": "de-modern",
+   "file": "validation.tsv",
+   "tokens": 373,
+   "types": 25,
+   "tokens_per_type": 14.92,
+   "score": -2.186,
+   "nulls": {
+    "random keys": {
+     "n": 200,
+     "mean": -7.221,
+     "sd": 0.599,
+     "max": -5.826,
+     "z": 8.4,
+     "p": 0.005
+    },
+    "shuffled refit": {
+     "n": 6,
+     "mean": -4.647,
+     "sd": 0.125,
+     "max": -4.472,
+     "z": 19.6,
+     "p": 0.1429
+    }
+   },
+   "power": -2.621,
+   "verdict": "pass",
+   "notes": "claimed per-occurrence score -2.186; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -2.621"
+  }
+ }
+}

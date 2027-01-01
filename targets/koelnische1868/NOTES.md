@@ -1,6 +1,8 @@
-# Niagara and Viktor (M. V. 17.): five shifted 25-letter numeric personal notices in Kölnische Zeitung, 1868 to 1871
+# Niagara and Viktor (M. V. 17.): eleven shifted 25-letter numeric personal notices in Kölnische Zeitung, 1868 to 1871
 
-**Status:** read (38 of 39 cipher words, 97.4%, and 183 of 183 printed cipher numbers match `key.tsv` straight from the native ULB Bonn scans; 1 unresolved 5-letter word `[?skion]` on 20 February 1868; all five individual notices meet the read bar).
+**Status:** read in part (57 of 63 cipher words, 90.5%, in eleven notices: 38 of 39 in the first five, 19 of 24 in the six "Niagara" notices added on 31 December 2026). The class is set by the notice of 17 February 1868, whose one cipher word is a cut name (decoded, not read); the other ten notices meet the read bar, some by the floor for short texts.
+
+The five notices of 20 and 28 February 1868, 1869 and 1871: Andrew Beling (ajbeling), PR #5499. The six notices of 17 February to 16 March 1868: Jacob Houtrouw (writing as Jake Tschakka), with Claude Opus 5.6, [issue #5752](https://github.com/dbourdeau/cyphersolver/issues/5752), CC BY 4.0.
 
 ## What this is
 
@@ -12,6 +14,37 @@ Five personal notices (plus two verbatim next-day standing-type repeats) using t
 5. **10 May 1871, p. 8 (`ALTO9667007`):** Mixed Fraktur-and-cipher plea under display motto `M. V. 17.` (4 enciphered words / 16 cipher numbers; reprinted verbatim from standing type on **11 May 1871, p. 8**, `ALTO9667017`, verified token-for-token on the native scan).
 
 All five notices share the identical key table (`a = 3 .. z = 27`) in *Kölnische Zeitung* and are packaged together in one folder (`koelnische1868`).
+
+## The six notices added on 31 December 2026
+
+| Date | Page | Key | Cipher words | Exactly as the key gives | Holes | State | Grade |
+|---|---|---|---|---|---|---|---|
+| 17 February 1868 | 6 | `key.tsv` | 1 | 0 | 1 | decoded, not read | - |
+| 19 February 1868 | 8 | `key.tsv` | 8 | 6 | 2 | read (floor) | B |
+| 21 February 1868 | 8 | `key.tsv` | 2 | 2 | 0 | read | B |
+| 25 February 1868 | 6 | `key.tsv` | 3 | 3 | 0 | read | B |
+| 8 March 1868 | 8 | `key_b.tsv` | 6 | 5 | 1 | read (floor) | B |
+| 16 March 1868 | 6 | `key_b.tsv` | 4 | 3 | 1 | read (floor) | B |
+
+The two notices of March are headed "M(a)" and are in the key a = 5 to z = 29 (`key_b.tsv`). So the key that the notice of 28 February announces ("von jetzt a = fuenf") was really used. It is the same table as `koelnische1865` ("Ludwig"); no link is shown.
+
+Count: the contributor counts all 24 cipher words as read, because the key output agrees with the print. Here five are holes: "unbesorge" and "mort" are misprints, and "man" and "cl" (twice) are cut words that nobody has explained, the rule used in `koelnische1866`. So it is 19 of 24.
+
+The contributor's account (issue #5752, quoted; the review did not repeat the solver runs):
+
+> 17 February to 16 March 1868. German, with the telling words in numbers. Somebody is pressing a couple: he wants "a thousand by Sunday", the writer can raise two or three hundred, there are anonymous letters and news from Elten, and the other one is to keep calm and careful. On 28 February the writer gives up the heading "Niagara" and says that from now on a is five (in the folder). The two notices of March have the heading "M(a)" and are in that new key: "Danger over; do not worry at all".
+>
+> The old key is ajbeling's; the new one is announced in the notice of 28 February, which ajbeling read. What is new here are the six notices and the proof that the new key was used.
+>
+> 1. **Found** by trying number alphabets in order on the machine text of the paper, and by reading its private notices of February and March 1868 by eye.
+> 2. **The new key without the announcement.** On the numbers of the two March notices alone, of all 10,822 regular number alphabets I could think of (in order from any start, backwards, in steps, odd and even halves, neighbours exchanged, alphabets of 23 to 26 letters), a = 5 is first at -0.81 a letter with a German model of five letters; the next different text has -2.00.
+> 3. **The same couple.** On 19 February the writer thinks it wrong to come "n. 5. 13 etc.", on 16 March there is no good reason to go "n. 7. 15 etc.": both are "nach Cl. etc.", the same shortened name in the two keys. The folder also notes that on 28 February a new sign for the notices is named, "14³"; 14 is m in the old key, which fits the heading "M(a)".
+> 4. **Control.** 40 passages of 56 letters from the same paper of 1868, each put into a random one of those alphabets: the true text is first every time.
+> 5. **Two copies.** Both were made from the page pictures, not from the machine text; the second by helpers of the same model who saw only cut-out pictures in mixed order, without key or text. They agree on all 128 signs.
+> 6. After 16 March 1868 I found no more of them.
+>
+> **Printed before?** I found no key and no clear text in the paper, no report about it in the paper's own machine text of those years, nothing on Klaus Schmeh's blog, nothing in the Werchota.ai collection of solved love notices (its one Cologne item is "H. D. 4.", 1887), and nothing by web search. Who they were I don't know, and I have not tried to find out.
+
 
 ## How the cipher works
 
@@ -39,6 +72,7 @@ Two distinct Cologne personal-column correspondences in *Kölnische Zeitung* use
 
 ## Verification
 
+- `decode_b.py --check`: 19 of 24 words of the six added notices. The review opened the scans of 19 February, 8 March and 16 March 1868: the numbers agree, also the last 9 of "unbesorge" and the 14 of "mort".
 - `derive_key.py --check`: recovers `key.tsv` (`de25_noj_fwd_lin_a3`) directly from the five transcriptions alone.
 - `decode.py --check`: reproduces all five `decryption_<date>.txt` files and `validation.tsv` and confirms **38 of 39 cipher words (97.44%)** and **183 of 183 printed cipher numbers (100.0%)** match `key.tsv`, with 1 unresolved 5-letter word (`[?skion]` on 20 February 1868).
 - `docs/_replay.py koelnische1868 --check`: reproduces all five `reading_<date>.md` files with **0 unmarked differences** (`replay.json`, `replay.tsv`).
@@ -47,4 +81,15 @@ Two distinct Cologne personal-column correspondences in *Kölnische Zeitung* use
 
 ## Remaining gaps
 
-- `[?skion]` (20 February 1868, line 4, cipher word 3; printed `20. 12. 11. 16. 15` -> `skion`): **blocker `needs-physical-access`** — printed clearly as `20. 12. 11. 16. 15` on the native `zeitpunkt.nrw` scan; possibly a single-digit slip for *Spion* (`17 = p` for `12 = k`) or *Aktion*, or an unidentified proper name or codeword. Only the original handwritten advertisement slip submitted to *Kölnische Zeitung* (not known to survive) or further *Niagara* correspondence could settle it.
+- `[?skion]` (20 February 1868, line 4, cipher word 3; printed `20. 12. 11. 16. 15` -> `skion`): blocker: needs-physical-access; printed clearly as `20. 12. 11. 16. 15` on the native `zeitpunkt.nrw` scan; possibly a single-digit slip for *Spion* (`17 = p` for `12 = k`) or *Aktion*, or an unidentified proper name or codeword. Only the original handwritten advertisement slip submitted to *Kölnische Zeitung* (not known to survive) or further *Niagara* correspondence could settle it. The notice of 17 February 1868 has "organisirte Spionage" in clear, which speaks for *Spion* (17 for 12); it is a proposal and stays a hole.
+- [Man] (17 February 1868), [Cl] (19 February and 16 March 1868): 3 words - blocker: too-short; names or words cut short by the writer; "Cleve" for Cl is a guess.
+- [w]ort (19 February 1868), unbesorg[t] (8 March 1868): 2 words - blocker: needs-physical-access; the key gives mort and unbesorge; 24 for 14 would give Wort (after "Ehrenw.") and 23 for 9 unbesorgt; both are proposals.
+
+## Escalation
+
+- [x] siblings: the contributor searched the paper for more notices in the same key; none beyond those listed here.
+- [x] clear-pages: the clear words of the notices were used; no clear copy was found by the contributor.
+- [x] known-keys: every key of this folder was found from the cipher text; where another folder has the same table, this file says so, and no link is shown.
+- [x] print: the contributor found no solution in the paper or on the web.
+- [x] key-rebuild: the key is complete for the letters that occur.
+- [x] retry: every open word was tried again with the whole key; those left are slips, cut words or losses in the print.

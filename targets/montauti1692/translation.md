@@ -74,7 +74,9 @@ I should like you, however, to go on carefully cultivating and feeding in His Ma
 
 ... one does not really understand why Signor [27] opposes the plans of [116] with so much force, while the advantages are plain that would come to all from the making of so great a good ...
 
-## Codex 531 f. 4r, Florence, 17 July 1694
+## Codex 531 ff. 3r, 3v and 4r, Florence, 17 July 1694
+
+From the talk with Caprara I seem to see quite clearly that the aim of [39] is to frighten me with threats of quartering troops, so that I do not refuse to contribute some sum in cash. ... Matters must be well settled, so as not to leave [108] Eugene (Prince Eugene) free to treat us in his own way, as little good could be hoped from him.
 
 I should also be glad if you would take care to find out whether any light leaks through on the negotiations of the [104] with Abbot Grimani, since it could matter much to have some hint of it.
 
@@ -229,3 +231,143 @@ In the affair of the contribution you will since have seen our firmness and weig
 ## Codex 535 f. 184v, Pisa, 19 February 1693 ab Inc. (1694)
 
 ... not a word of the doings and business that Abbate Grimani is carrying on there, though they are of the greatest importance and weight for Italy, and are the things that princes now most need to know ...
+
+## Codex 531 f. 73r, Florence, 11 December 1694
+
+I see what you tell me about [104], of whom I would like a close account, and of the figure that he really cuts or can cut at that court, and what dealings he handles, and also in what esteem he is with [13] and his ministers, as I have some light here that it is now not very great.
+
+## Codex 531 f. 74r, Pisa, 24 December 1694
+
+Tell me if His Excellency is a confidant of [103].
+
+## Codex 531 ff. 75r and 75v, Pisa, 30 December 1694
+
+(On Count Martinitz.) I am sorry to hear that he is one for those scrupulous and cramped subtleties that you describe, which are not at all the thing for Rome. He should be told so, since this same nature was in his predecessor, and by it he made himself more hated than liked. I wait to hear if he opens himself further with you, ... how he stands with [104], and who his friends and promoters are.
+
+## Codex 531 f. 84r, Lappeggi, 3 November 1696
+
+(Baron Chassignet has left Rome.) Meanwhile you will have the chance to see him and to learn the news that he goes spreading. He showed Martinitz repentance for what had passed between them, but I do not know in what spirit he said these things.
+
+## Codex 531 ff. 87r and 87v, Pisa, 11 March 1694 ab Inc. (1695)
+
+... on striking up some good friendship or correspondence with these ministers, or with someone who has weight at that court. Since Count Windischgrätz and the Prince of Dietrichstein are thought by you the most suitable and the best, I would gladly enter into confidence with them. But I have not written to them, nor do I keep up a correspondence with the first, as you suppose. I have always kept it with [104], as he wrote to me by order of [13]. ... Count Martinitz, ... his departure. P.S. I am told that Bucelleni could be better for tying a confidence, in view of the liking that it is thought he will take in time to [...].
+
+## Codex 531 f. 89r, Florence, 19 March 1694 ab Inc. (1695)
+
+... the little good will that Liechtenstein has towards all of this house is nothing new to me. You did well to parry on the charge that His Excellency made against us about the musician Ferrini. ... The steps you had taken with this minister of Neuburg, so that I may manage to take up the known correspondence.
+
+## Codex 531 ff. 91v and 92r, Florence, 26 March 1695
+
+The answer given you by the Palatine minister: that [14] has let him know that I should write, straight to [13], who will like it very much, but that I should still go on with the correspondence with [104]. To this I say that I am ready to obey, but, as my letters are not to be kept by [106] secret from [104], this would not do. He would grow suspicious of this new correspondence of mine with [106], and I don't know what could follow. It has happened to me at other times to write long dispatches in my own hand to [13], out of zeal for his better service, and to them I had no reply. [104] merely hinted to me that [13] had handed them to him, and that they were in his hands. From this you can see what pleasure I can take in such conduct. Make it plain that I do not mean to have full liberty to write to [106], except for his better service, and to be able to open myself in those things where with somebody I cannot but go with reserve. See to it that [...] takes in my thought, and that he later lets it reach [106], with the precise care that [104] shall not get light of it or grow suspicious.
+
+## Codex 531 ff. 96r and 96v, Florence, 2 April 1695
+
+The answer of the Palatine minister about the correspondence that is wanted of me with [13]. ... What I have kept up till now with [104]. But I would have liked to know if it was welcome that I should write to [13] or to [14], with all reverence, without such dispatches passing under the eyes of [104], as I saw happen at other times when I drew them up. I want you to handle this with ease, so that the same man does not get wind of it, and so as not to make him jealous or mistrustful. ... The decisions of the Elector of Saxony.
+
+## Codex 531 f. 98r, Florence, 16 April 1695
+
+... the wish to enter into confidence with one of these ministers of credit.
+
+## Codex 531 ff. 108r and 108v, Pratolino, 25 August 1696
+
+Curious is what appeared there in the said news sheet from Rome that touches my person, saying that I am trying to get Martinitz removed from that court, to take on myself the weight of the affairs of [106]. I would really like you to find out who wrote it, and to tell me if anything was made of it there, and how it is talked of. ... Letters from [104], who writes to me in this country place (?).
+
+## Codex 531 f. 111r, Pratolino, 22 September 1696
+
+... such a return, as reward for the obligations that he owes me. Think with what heart I can act, while I am paid back so unfittingly and so undeservedly. ... News both of Liechtenstein and of Chassignet.
+
+## Codex 531 f. 118r, Florence, 15 December 1696
+
+I see the little approval that the known quarrel in Rome of [26] has had there, and the order that the Nuncio had to press it hard. But as the dispute has been settled through Cardinal Giudice, in the way that you will know, I like to think that all will quiet down. It is true that, as the household of [26] keeps getting into tangles with the government in Rome, I fear that one day some grave trouble will come of it. ... About Chassignet. Meanwhile I hear the praises that Liechtenstein gives him.
+
+## Codex 536 f. 106v, Florence, 11 December (?) 1690
+
+You will also let it appear the little esteem they have in Rome for the imperial ministers who are there, but with such care and in such a way that it seems said not out of spite but out of plain truth.
+
+## Codex 536 ff. 122r and 122v, Pisa, 12 February 1693 ab Inc. (1694)
+
+I wait to hear from you when the new chancellor of the court will be declared, and about [104]. I foresee that I shall have to go on as I do now, because of the great footing that [104] has gained ... from that of the Elector of Bavaria. And with the favour that he now receives he has more than what he asked me for in confidence. ... Liechtenstein did not know of the negotiation until after it was settled. P.S. I send you the answer for the abbé Tucci, with whom I would gladly keep up a correspondence.
+
+## Codex 536 f. 145r, Livorno, 28 January 1694 ab Inc. (1695)
+
+I wait for the news on the person of Martinitz, and would like to know if Liechtenstein depends on the Palatine house, and how the Empress regards him. Tell me if it is true that the same Liechtenstein may go as ambassador to Spain.
+
+## Codex 536 ff. 152r and 152v, Pisa, 11 February 1694 ab Inc. (1695)
+
+I am glad to hear on whom the choice of Martinitz depends, but you do not name the friends he has at that court besides [36]. Very important is the news of the enmity between the said [36] and [104], and of how he acts with the same [104] to keep him out of all business. And since you fear that in case of [112] there could be trouble ... what is said there: what may become of Goëss when Martinitz is in Rome. Compare what is done at that court by the imperial ministers with those here. P.S. A minister of the Elector Palatine is coming. Through him you should try to find out discreetly if [13] and [14] would like me to keep some private correspondence with them, to report to them on the affairs of Rome.
+
+## Codex 536 ff. 153r and 153v, Livorno, 18 February 1694 ab Inc. (1695)
+
+... of Count Martinitz, and his friendships ... that His Excellency will not take orders from anyone but His Majesty. I would like to hear if he still thinks of corresponding with [104] on the affairs of Rome ... to have some complaint made against Chassignet to [104].
+
+## Codex 536 f. 160r, Florence, 30 April 1695
+
+On the correspondence with [13] or with [14]: if it cannot be done with such secrecy that [104] cannot get wind of it, better take no further step than be exposed to the danger of mistrust with the same [104]. ... To take the audience with [13] or with [14].
+
+## Codex 536 f. 161r, Florence, 7 May 1695
+
+Treat this with great care, so as not to make [104] jealous and not to make him mistrustful. Judge if it is well to take the audience.
+
+## Codex 536 ff. 162r and 162v, Florence, 14 May 1695
+
+I wait for some better light on this sudden departure of the said Martinitz, on sending him so quickly to Rome, and when it was perhaps least believed, ... so that I can imagine some reason.
+
+## Codex 536 f. 170v, Florence, 4 June 1695
+
+On the correspondence do nothing unless the chance comes to do it with the greatest care, so that [104] does not fall into any suspicion, mistrust.
+
+## Codex 536 f. 207r, Prato, 1 October 1695
+
+Give me news of [104] by every post, since it serves me as measure and rule for how I must act ... They write that His Excellency has no great liking for, or trust in, Baron Chassignet.
+
+## Codex 536 f. 213r, Ambrogiana, 5 November 1695
+
+... Count Martinitz and the contrary temper he has with the known person. ... If this minister were missing, [104] would lose a good friend, for the confidence that there is between them.
+
+## Codex 536 ff. 225r, 225v and 226r, Grosseto, 28 January 1695 ab Inc. (1696)
+
+[108] Savelli told [27] in Rome of the supposition made by the [39], that he had orders to let those grandees of Spain know that they should take the left hand of [26]. [27] answered that he had no such order, and would have told the same [108]. On the differences between [26] and the Constable Colonna he said he was sure that the King's mind would always be to maintain the prerogatives that belong to the honours that he grants to his subjects. ... Without showing passion, only for the truth, do [27] the justice that is due to him, as the same man is suspected of some trick or second intention in spreading such rumours, ... so that I can remedy the bitterness that is about to be born.
+
+## Codex 536 f. 244r, Siena, 23 March 1695 ab Inc. (1696)
+
+(Count Martinitz has had the Emperor's arms taken down from the door of the Baron of Chassignet in Rome.) So I would like you to tell me how this is taken there. I hear that there is little confidence between him and His Excellency and Cardinal Goëss ... satisfied, because Martinitz does not show himself so [...] as Liechtenstein.
+
+## Codex 536 f. 256r, Florence, 12 May 1696
+
+... the talk that goes round there of the doings of [26]. I agree that the known coat of arms should not be put up again, the more so as His Excellency seems very set on it.
+
+## Codex 536 ff. 264r and 264v, Poggio a Caiano, 26 May 1696
+
+Very notable is the displeasure shown by the King of the Romans over the said Jesuit, and the declarations made against those who gave a hand in taking him away from him.
+
+## Codex 536 f. 276r, Florence, 21 July 1696
+
+I have seen what you tell me of Liechtenstein.
+
+## Codex 536 ff. 297r and 297v, Prato, 20 October 1696
+
+And I would really wish that you had him well informed (?) of how things go in Rome, and how much His Majesty is deceived by the known person, who is believed in everything. ... News received from the Nuncio there. ... As for the Monsignor governor, it would be no great matter if His Holiness made him Cardinal or bishop assistant.
+
+## Codex 536 ff. 298r and 298v, Lappeggi, 27 October 1696
+
+... leaves that court under the pretext of bringing there the news of the death of Cardinal Goëss. But I believe that this decision comes only from this: that with this Cardinal gone he could no longer hold out with Martinitz, with whom there were constant clashes and the bitterness was always growing. The same ... on the change of Martinitz. ... Monsignor Santamaria, Bishop of Solsona ... but he is also just as quick and shrewd, from the experience I had of him in Rome in the time of Innocent XI, in which he kept up his correspondence with Her Highness.
+
+## Codex 536 f. 336v, copy of part of a letter to Count Strattmann, Rome, 11 March 1690
+
+On prelates for the nunciature in Vienna: I also had my eye on Monsignor Archinto, but as things now stand, and for the dealings that [43] can have with the Venetians, I think it wiser to leave him where he is.
+
+## Codex 536 f. 371v, Paolantonio Conti, Florence, 18 December (?) 1694
+
+Conti asks for the Cardinal: what figure Liechtenstein makes there, back from Rome, what reports he has given of that court, who are his popes, who the friends he left there and the most devoted to [13], what he says of us, how [104] stands in his reckoning, and in short if in a [112] he will have the influence that he had in the past ones.
+
+## Codex 536 ff. 437r and 437v, Paolantonio Conti, Florence, 6 August 1695
+
+How do they speak there of Cardinal Durazzo, what is thought of him by [13], are there leanings for or against his fortunes ... with [104] avoid speaking of it, unless so as not to make him suspicious and give him no reason to hide the truth, as we suspect that he has been struck off (dato di bianco), or at least that they try to do it. ... To see the light well.
+
+## Codex 536 ff. 548r and 548v, Paolantonio Conti, Florence, 29 September 1696
+
+I don't know if Vitelli is the man. ... The Prince of Tuscany, who loves you well and has such a hand with [95], would be the best of all to move this water.
+
+## Codex 536 f. 592r, Paolantonio Conti, Florence, 22 June 1697
+
+I am glad that you see [...] only the niche that my heart foretold you.

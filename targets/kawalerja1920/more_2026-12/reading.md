@@ -1,6 +1,6 @@
-# Three more messages in the Kawalerja key, December 1920
+# Four more messages in the Kawalerja key, December 1920
 
-Readings by Tarruck Wheeler with Claude (issues #5420, #5402 and #5475, CC BY 4.0), marked again by script against
+Readings by Tarruck Wheeler with Claude (issues #5420, #5402, #5475 and #5718, CC BY 4.0), marked again by script against
 `decryption.txt`. Only the words in cipher are set here; the clear words are in `translation.md`. `[x]` is a letter the
 key does not give for the figures as written. `‹x›` is the same, where the Polish bureau's Russian reading of 1920,
 pencilled over a second copy of the same message (664/1 p. 52), has that word; it was read there by the contributor.
@@ -67,3 +67,9 @@ pencilled over a second copy of the same message (664/1 p. 52), has that word; i
 > екстр[ен]ны[х] распоря[жен]ии выслать [п]ополнени[я] согласно при[каз]а фронта и н[е] выпус[к]ать ешалонов из
 > раионов неблагополучных епидемическими [з]аболеваниями т[ч]к подро[б]ныи док[л]ад высылается [до]полнительн[о]
 > тчк инспе[ха]рм од[ин]надцать веденяев военком богданов
+
+### 664/1 p.96
+
+> севастоп[о]ль н[ам]орси [хв]ицкии [и]з мариуполя просит ответы на телеграммы н[ом]ера два два восемь и два два
+> восемь два от двенадцатого декабря и номера два пять два чет[ыр]е от двадцать перваго дека[б]р[я] точка три ноль
+> декабря [н]о[м]ер три семь четыре точка морспец левгов[д]

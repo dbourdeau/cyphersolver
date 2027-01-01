@@ -1,6 +1,8 @@
 # trevino1878: Generals Treviño and Naranjo, Monterrey, to the Minister of War, April to June 1878: four part-cipher telegrams in one key
 
-Status: read in part. 111 of 134 cipher words are sure (83 %) in the first four telegrams; eight more were added later (issues #5240 and #5525, below). The key passed a held-out test. No person has checked the images or the readings.
+Status: read in part. 111 of 134 cipher words are sure (83 %) in the first four telegrams; nine more were added later (issues #5240, #5525 and #5676, below). The key passed a held-out test. No person has checked the images or the readings.
+
+31 December 2026: 1 more telegram (issue #5676; 1 read), in the section "One more telegram, January 1879".
 
 Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, on Memórica México. The scans are linked,
 not copied. The Memórica records of files 9919 and 9922 give the licence « Uso educativo no comercial »; the licence of file 9920 was not noted.
@@ -63,6 +65,60 @@ cipher words; with these corrected no key value changes and Naranjo's score is 0
 - `26` in the second *conducta* (9920-50) - read: 26, where the sense wants 36; checked: image, decode, transcription; gives *conducla*
 - `50` in *pronto* (9920-50) - read: 50, the 0 a filled blot; checked: image, decode, transcription; gives *prpnto*; the blind second transcription gives 5 (*o*) as the alternative
 - `1` in *fondos* (9920-50) - read: 1; checked: image, decode, transcription; the second transcription notes a paper hole before it that may hide a figure
+
+## One more telegram, January 1879 (issue #5525, Tarruck Wheeler)
+
+The key was still in use seven months after the telegrams it was made from. The contributor read the telegram with it, unchanged, and by the issue committed the reading to a private repository before opening the clear copy (we have not seen that commit).
+
+| page | sender | place, date | clear copy | numbers | cipher words | from the key | from the clear copy | not settled |
+|---|---|---|---|---|---|---|---|---|
+| [11965 pp. 22-23](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11965.pdf#page=22) | F. Naranjo | Monterrey, 1879-01-15 | pp. 24-25 | 397 | 70 | 57 | 12 | 1 |
+
+Files: [reading](reading_11965.md) · [English](translation_11965.md) · [word by word](words_11965.tsv) · [check](decode_11965.py)
+
+Words with a slip (the word, and in brackets what the key gives):
+
+- *perturbadores* (perturbadora?), *elementos* (element?s), *temerse* (temersi), *atencion* (atenc?n), *Guanajuato* (gunajuato), *Caamaño* (caa?ano), *columna* (colemna), *de* (cha), *necesario* (necesar?), *tropas* (trop?s), *libertad* (nibertad), *elementos* (elementor)
+- Not settled: *larga* (lrga). The clear copy has *gran*.
+
+Numbers without a value in the key: 41 and 81, each where the copy has *io*; 52 (*m*, in *Caamaño*); 85 (*s*, in *perturbadores*). Each occurs once here, so the key is not changed. A sign written *si* stands twice inside the cipher, for *o* and for *a*.
+
+Checks:
+
+- The key was run over all the numbers by script (decode_11965.py --check): the counts are in the table.
+- An AI agent compared all 397 numbers with the scan in the review. One differs from the issue: 65 for 66 in *fijan* (the issue has *figan*). The clear copy was read on the scan too; it has *fijan*.
+- The clear copy has a blot over the word that the cipher gives as *así*.
+- No person has checked the images or the texts. Not searched: the printed literature and DECODE.
+
+Gap: *larga* - blocker: no-key-material; the copy has another word.
+
+Scans opened: 11965 pp. 22-25, 46 and 265-269 (Memórica México).
+
+Credit: Tarruck Wheeler (issue #5525): the find, the copy and the reading. The key is Brice Dudout's (#3213, #3327).
+
+## Another telegram, 21 January 1879 (issue #5676)
+
+Added on 31 December 2026 from issue #5676 (tox5tox5, with Claude, CC BY 4.0). [Reading](reading_5676.md) · [English](translation_5676.md) · [transcription](transcription_5676.txt) · [word by word](words_5676.tsv) · [check](decode_5676.py) · [new signs](key_5676.tsv)
+
+From General Naranjo, with a note of the clear text on the sheet. One cell is new: 39 = b, where the table puts it. 14 stands where *o* is wanted, and 5 (*o*) where *s* is.
+
+| page | from, to | place, date | clear text of the time | signs | cipher words | from the key | from the clear text | holes | state |
+|---|---|---|---|---|---|---|---|---|---|
+| [11652 p. 7](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11652.pdf#page=7) | Gen. F. Naranjo to the Minister of War | Monterrey, 21 January 1879 | note on p. 7 | 43 | 8 | 7 | 1 | 0 | read |
+
+Together: 43 signs, 8 cipher words, 7 from the key, 1 more from a clear text of the time, 0 holes (8 of 8, 100.0%).
+
+Words that the signs do not give exactly (in brackets what the key gives):
+
+- 11652 p. 7: *caballos* (caball?o)
+
+Checks:
+
+- The key was run over all the signs by script (decode_5676.py --check): the counts are in the table. A word with a wrong, missing or supplied letter is a hole, unless a clear text of the time gives it.
+- The scan was not compared in the review; the transcription is the contributor's.
+- No person has checked the images or the texts. The printed literature and DECODE were not searched for these telegrams.
+
+Credit: tox5tox5, with Claude (Anthropic) (issue #5676): the copies, the readings and the translations. Images: AHSEDENA, Memórica México (linked, not copied).
 
 ## Remaining gaps
 
@@ -145,33 +201,3 @@ Gaps of these telegrams:
 - 11891 pp. 204-205: 1 of 33 words not settled - blocker: no-key-material; the clear copy of the time has a blank here or does not settle them.
 
 Credit: tox5tox5, with Claude (Anthropic) (issue #5240): the find, the copies and the readings.
-
-## One more telegram, January 1879 (issue #5525, Tarruck Wheeler)
-
-The key was still in use seven months after the telegrams it was made from. The contributor read the telegram with it, unchanged, and by the issue committed the reading to a private repository before opening the clear copy (we have not seen that commit).
-
-| page | sender | place, date | clear copy | numbers | cipher words | from the key | from the clear copy | not settled |
-|---|---|---|---|---|---|---|---|---|
-| [11965 pp. 22-23](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11965.pdf#page=22) | F. Naranjo | Monterrey, 1879-01-15 | pp. 24-25 | 397 | 70 | 57 | 12 | 1 |
-
-Files: [reading](reading_11965.md) · [English](translation_11965.md) · [word by word](words_11965.tsv) · [check](decode_11965.py)
-
-Words with a slip (the word, and in brackets what the key gives):
-
-- *perturbadores* (perturbadora?), *elementos* (element?s), *temerse* (temersi), *atencion* (atenc?n), *Guanajuato* (gunajuato), *Caamaño* (caa?ano), *columna* (colemna), *de* (cha), *necesario* (necesar?), *tropas* (trop?s), *libertad* (nibertad), *elementos* (elementor)
-- Not settled: *larga* (lrga). The clear copy has *gran*.
-
-Numbers without a value in the key: 41 and 81, each where the copy has *io*; 52 (*m*, in *Caamaño*); 85 (*s*, in *perturbadores*). Each occurs once here, so the key is not changed. A sign written *si* stands twice inside the cipher, for *o* and for *a*.
-
-Checks:
-
-- The key was run over all the numbers by script (decode_11965.py --check): the counts are in the table.
-- An AI agent compared all 397 numbers with the scan in the review. One differs from the issue: 65 for 66 in *fijan* (the issue has *figan*). The clear copy was read on the scan too; it has *fijan*.
-- The clear copy has a blot over the word that the cipher gives as *así*.
-- No person has checked the images or the texts. Not searched: the printed literature and DECODE.
-
-Gap: *larga* - blocker: no-key-material; the copy has another word.
-
-Scans opened: 11965 pp. 22-25, 46 and 265-269 (Memórica México).
-
-Credit: Tarruck Wheeler (issue #5525): the find, the copy and the reading. The key is Brice Dudout's (#3213, #3327).

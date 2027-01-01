@@ -3136,7 +3136,7 @@
    "difficulty": 5,
    "verify": "Obtain SPO images or TNA copies of SP 95/136 and SP 87/24/33 ff. 96-97; list letters per system; apply R7801/R7793-R7795 to del Puerto and R7721/R7723/R7724 to the Swedish letters; rebuild keys from those siblings where none fits.",
    "links": [],
-   "outcome": "attempted, open: blocked, no image online (SPO or TNA copy order only); Branch keys located on DECODE (28 Sept 2026, targets/sp95box136/)",
+   "outcome": "deciphered in part: targets/sp95box136 (issue #5650, 31 Dec 2026)",
    "known": "Nothing deciphered. The Deciphering Branch keys for these correspondents were located on DECODE: R7801 (del Puerto), R7793, R7721, R7723, R7724-R7725 (sp95box136).",
    "open": "SP 95/136 (all letters) and SP 87/24/33 ff. 96-97: not deciphered and not seen; not digitised free (Gale State Papers Online or a TNA copy order only).",
    "as_of": "2026-10-21",
@@ -20193,14 +20193,14 @@
    "counted": true,
    "year": 1572,
    "date": "1572-1588",
-   "title": "Doria, Sfondrato, Requesens, Farnese, Olivares: cipher letters in the Genoa legajos 1572-1588 (26 items, no decipherments seen on six viewed)",
+   "title": "Doria, Sfondrato, Requesens, Farnese, Olivares: cipher letters in the Genoa legajos 1572-1588 (24 items, no decipherments seen on six viewed)",
    "correspondents": "Juan Andrea Doria, prince of Melfi; Paolo Sfondrato, baron of Valassina; Juan de Zúñiga y Requesens; Alexander Farnese; Enrique de Guzmán, conde de Olivares (Rome) → Philip II, Zúñiga, Sancho de Padilla, Juan de Borja, the Idiáquez",
    "place": "Genoa / Milan / Rome",
    "language": "Spanish (Italian possible for Doria and Sfondrato)",
    "region": "Italy",
    "period": "1560-1589",
-   "shelfmark": "AGS, EST,LEG,1402-1420: EST,LEG,1402,259; EST,LEG,1410,134; EST,LEG,1414,101; EST,LEG,1415,43; EST,LEG,1415,44; EST,LEG,1415,58; EST,LEG,1415,59; EST,LEG,1415,61; EST,LEG,1415,62; EST,LEG,1415,65; EST,LEG,1415,77; EST,LEG,1415,83; EST,LEG,1415,87; EST,LEG,1415,113; EST,LEG,1416,183; EST,LEG,1416,190; EST,LEG,1416,191; EST,LEG,1416,218; EST,LEG,1416,219; EST,LEG,1416,220; EST,LEG,1416,221; EST,LEG,1416,225; EST,LEG,1418,46; EST,LEG,1418,77; EST,LEG,1418,145; EST,LEG,1420,213",
-   "folio_note": "26 items; images online",
+   "shelfmark": "AGS, EST,LEG,1402-1420: EST,LEG,1402,259; EST,LEG,1410,134; EST,LEG,1414,101; EST,LEG,1415,58; EST,LEG,1415,59; EST,LEG,1415,61; EST,LEG,1415,62; EST,LEG,1415,65; EST,LEG,1415,77; EST,LEG,1415,83; EST,LEG,1415,87; EST,LEG,1415,113; EST,LEG,1416,183; EST,LEG,1416,190; EST,LEG,1416,191; EST,LEG,1416,218; EST,LEG,1416,219; EST,LEG,1416,220; EST,LEG,1416,221; EST,LEG,1416,225; EST,LEG,1418,46; EST,LEG,1418,77; EST,LEG,1418,145; EST,LEG,1420,213",
+   "folio_note": "24 items; images online",
    "cls": "C",
    "status": "PARES hits (27 Oct 2026, \"carta cifrada\"/\"cifrada\"/\"en cifra\"; EST,LEG,1410,134 also \"no descifrada\"). PARES full-text search matches words, not the phrase, so a term hit is a pointer; the hit-list title says the letter is in cipher, not whether a decipherment is filed with it. Not in the repo (known.py: no hits for the legajos or Sfondrato; Olivares's 1592-93 cipher is cited in targets/sessa1593). Update 24 Dec 2026 (Brice Dudout, PR #3477, targets/sfondrato1582): four of the 30 items, EST,LEG,1416,218 to 221, are worked with known keys and are at 59 to 76% of their words, in progress; the other 26 stay open. 30 Dec 2026: EST,LEG,1416,225 (Farnese to Philip II, 7 June 1580) read with Cp.30 (targets/genova1580/farnese1580, issue #5445, 860 of 898 words); EST,LEG,1402,259 (Doria, 3 January 1572) read in part (targets/doria1572, issue #5458). Cp.30 is the first key to try on the items of about 1577 to 1583. The other items stay open. 30 Dec 2026: EST,LEG,1414,101 (Sfondrato and Padilla, August 1581) read with the Genoa table of 1577 (targets/genova1580/idiaquez1577/sfondrato1581, issue #5492, 906 of 947 words). The other items stay open. 30 Dec 2026: EST,LEG,1418,77 (Doria to Philip II, 21 December 1585) read with the key of sfondrati1583 (targets/sfondrati1583/doria1585, issue #5498). The other items stay open.",
    "why": "Admiral Doria's galley and Mediterranean reports and Sfondrato's Milanese letters in cipher; a different set of cipher users from the ambassadors.",
@@ -20352,7 +20352,7 @@
     "verdict": "open"
    },
    "repository": "ags",
-   "outcome": "attempted, open: read in part (targets/genova1580/farnese1580, targets/doria1572, targets/genova1580/idiaquez1577, targets/sfondrati1583, targets/sfondrato1582). Read: EST,LEG,1416,225; 1414,101; 1410,138; 1418,77, 79, 80 and 83. Read in part: 1402,259; 1418,46 (122 of 129 words) and 145 (140 of 156); 1416,190 and 191, one letter of Doria (550 of 649; targets/sfondrati1583/doria1582, Brice Dudout, PR #5644). In progress: 1416,218 to 221. Taken out of the list on 31 Dec 2026: 1410,138 and 1418,79, 80 and 83 (Brice Dudout, PRs #5544 and #5546). Two ciphers cover all the letters read so far from 1577 on: Cp.30, which is the Genoa table of 1577, and Cg.12 from 1582. Try them first on the rest."
+   "outcome": "attempted, open: read in part (targets/genova1580/farnese1580, targets/doria1572, targets/genova1580/idiaquez1577, targets/sfondrati1583, targets/sfondrato1582). Read: EST,LEG,1416,225; 1414,101; 1410,138; 1418,77, 79, 80 and 83. Read in part: 1402,259; 1418,46 (122 of 129 words) and 145 (140 of 156); 1416,190 and 191, one letter of Doria (550 of 649; targets/sfondrati1583/doria1582, Brice Dudout, PR #5644). In progress: 1416,218 to 221. Taken out of the list on 31 Dec 2026: 1410,138 and 1418,79, 80 and 83 (Brice Dudout, PRs #5544 and #5546). Also taken out: 1415,43 and 44 (Doria, 1 and 5 August 1581), deciphered at the time in 1415,38 and 41 (targets/genova1580/idiaquez1577/doria1581, Brice Dudout, PR #5695). Two ciphers cover all the letters read so far from 1577 on: Cp.30, which is the Genoa table of 1577, and Cg.12 from 1582. Try them first on the rest."
   },
   {
    "id": 749,
@@ -20470,8 +20470,8 @@
    "language": "Spanish",
    "region": "Italy",
    "period": "1560-1589",
-   "shelfmark": "AGS, EST,LEG,1401-1432 (Génova): EST,LEG,1401,41; EST,LEG,1401,53; EST,LEG,1401,54; EST,LEG,1401,225; EST,LEG,1405,119; EST,LEG,1408,159; EST,LEG,1410,115; EST,LEG,1413,172; EST,LEG,1413,173; EST,LEG,1413,235; EST,LEG,1413,239; EST,LEG,1414,8; EST,LEG,1414,15; EST,LEG,1414,39; EST,LEG,1414,98; EST,LEG,1414,100; EST,LEG,1416,11; EST,LEG,1416,17; EST,LEG,1416,18; EST,LEG,1416,20; EST,LEG,1416,22; EST,LEG,1416,58; EST,LEG,1416,62; EST,LEG,1416,79; EST,LEG,1416,80; EST,LEG,1416,81; EST,LEG,1416,171; EST,LEG,1416,172; EST,LEG,1418,2; EST,LEG,1418,6; EST,LEG,1418,9; EST,LEG,1418,10; EST,LEG,1418,124; EST,LEG,1418,125; EST,LEG,1419,5; EST,LEG,1419,7; EST,LEG,1430,169; EST,LEG,1430,170",
-   "folio_note": "38 items; images online",
+   "shelfmark": "AGS, EST,LEG,1401-1432 (Génova): EST,LEG,1401,41; EST,LEG,1401,53; EST,LEG,1401,54; EST,LEG,1401,225; EST,LEG,1405,119; EST,LEG,1408,159; EST,LEG,1410,115; EST,LEG,1414,8; EST,LEG,1414,15; EST,LEG,1414,39; EST,LEG,1414,98; EST,LEG,1414,100; EST,LEG,1416,11; EST,LEG,1416,20; EST,LEG,1416,171; EST,LEG,1416,172; EST,LEG,1418,2; EST,LEG,1418,6; EST,LEG,1418,9; EST,LEG,1418,10; EST,LEG,1418,124; EST,LEG,1418,125; EST,LEG,1419,5; EST,LEG,1419,7; EST,LEG,1430,169; EST,LEG,1430,170",
+   "folio_note": "26 items; images online",
    "cls": "C",
    "status": "PARES hits (27 Oct 2026, \"carta cifrada\"/\"cifrada\"; EST,LEG,1401,54, 1416,11 and 1416,79 also \"no descifrada\"). Pairs of \"Carta cifrada\" and \"Duplicado de carta cifrada\" of the same letter are common (e.g. 1414, 1416). PARES full-text search matches words, not the phrase, so a term hit is a pointer; the hit-list title says the letter is in cipher, not whether a decipherment is filed with it. Sibling of the Binasco 1592 row already here (EST,LEG,1424,79). EST,LEG,1394,247 (PARES 3576569, García de Toledo to Philip II, 16 July 1565), found in the sweep, is targets/toledo1565/, already solved, and was taken out of this row at the merge review (27 Oct 2026); its key (two-digit homophonic, 12-43) is the first to try on the García de Toledo items here. known.py missed it because the repo writes \"AGS Estado leg. 1394 no. 247\", not \"EST,LEG,1394,247\"; re-run with \"leg. 1401/1405/1408/1410/1413/1414/1416/1418/1419/1430/1432\": no other hits for the remaining legajos (checked 27 Oct 2026). EST,LEG,1410,115 (Idiáquez and Mendoza, 24 Nov 1577) is deciphered in part: 640 of 703 words, 91.0%, with the 1577 Genoa key (targets/genova1580/idiaquez1577/, 23 Dec 2026); the other items stay open. EST,LEG,1432,169 (Vivas, 8 November 1603) was taken out on 23 Dec 2026: its clear copy of the time is EST,LEG,1432,61 (targets/vivas1603). That table (Tomokiyo's Cp.39) is a held key to try on the Genoa items of about 1595 to 1604; 1430,169 and 1430,170 are deciphered in part with it (395 of 523 words; targets/vivas1603, PR #3297, in progress). 26 Dec 2026: EST,LEG,1413,183 read with Cp.30 (targets/genova1580); its duplicate is 1413,184. EST,LEG,1418,9, 1418,10 and 1418,14 deciphered in part with Cg.12 (targets/genova1418). EST,LEG,1418,15 (other dispatch of 1418,14) deciphered in part with Cg.12 (targets/genova1418). The other items stay open. 30 Dec 2026: EST,LEG,1401,225 (Oviedo, 2 June 1571) read, key recovered from the ciphertext (targets/oviedo1571, issue #5468, 158 of 161 words); its decipherment of 1571 is EST,LEG,1401,137. Letters of Oviedo of 13 May, 1 July and 6 July 1571 (EST,LEG,1401,121, 142 and 154) are in the same cipher with the decipherment in the margin. The table is a key to try on 1401,41, 1401,53 and 1401,54. The other items stay open.",
    "why": "The densest cipher run in the sweep (about 80 items, 1571-1587 mostly): duplicates of the same letter give depth, and the series spans the 1570s-80s Italian cipher changes (see the key leads).",
@@ -20651,7 +20651,7 @@
     "by": "claude frame check p02"
    },
    "repository": "ags",
-   "outcome": "attempted, open: read in part (targets/oviedo1571, targets/genova1580/idiaquez1577, targets/genova1580, targets/sfondrati1583). 31 Dec 2026: nineteen letters of 1581 are read with Cp.30 (targets/genova1580/mendoza1581, Andrew Aymeloglu, PR #5570) and taken out of the list: EST,LEG,1414, nos. 4, 16, 22, 26, 32, 38, 40, 46, 49, 54, 67, 85, 93, 99, 107, 153, 161, 163 and 242. Nos. 8, 15, 39, 98 and 100 stay in the list but are other copies of nos. 4, 16, 38, 99 and 93, so their text is known. EST,LEG,1416,171 and 172 (Pedro de Mendoza, 1582) are read in part with Cg.12: 407 of 506 words (targets/sfondrati1583/genova1582_171_172, Brice Dudout, PR #5643). They stay in the list. EST,LEG,1419,5 was tested only (PR #5665): Cg.12 came nearest of six keys, but the test was not passed. For the items of 1416 of October to December 1582 Cg.12 is the first key to try; for earlier items, Cp.30."
+   "outcome": "attempted, open: read in part (targets/oviedo1571, targets/genova1580/idiaquez1577, targets/genova1580, targets/sfondrati1583). 31 Dec 2026: nineteen letters of 1581 are read with Cp.30 (targets/genova1580/mendoza1581, Andrew Aymeloglu, PR #5570) and taken out of the list: EST,LEG,1414, nos. 4, 16, 22, 26, 32, 38, 40, 46, 49, 54, 67, 85, 93, 99, 107, 153, 161, 163 and 242. Nos. 8, 15, 39, 98 and 100 stay in the list but are other copies of nos. 4, 16, 38, 99 and 93, so their text is known. Later the same day fifty-six more texts of Mendoza of 1580 to 1582 were read with Cp.30 (targets/genova1580, mendoza1580, mendoza1581 and mendoza1582; Andrew Aymeloglu, PRs #5570, #5770 and #5817). Twelve of them were in the list and are taken out: EST,LEG,1413, nos. 172, 173, 235 and 239; EST,LEG,1416, nos. 17, 18, 22, 58, 62, 79, 80 and 81. No. 11 of 1416 was tried and is under 95%; of no. 20 there is no clean copy; both stay in the list. EST,LEG,1416,171 and 172 (Pedro de Mendoza, 1582) are read in part with Cg.12: 407 of 506 words (targets/sfondrati1583/genova1582_171_172, Brice Dudout, PR #5643). They stay in the list. EST,LEG,1419,5 was tested only (PR #5665): Cg.12 came nearest of six keys, but the test was not passed. For the items of 1416 of October to December 1582 Cg.12 is the first key to try; for earlier items, Cp.30."
   },
   {
    "id": 756,
@@ -47705,7 +47705,8 @@
     "duplicates": "known.py on Crolope, Crolop, MSS/20210 and bdh0000173166: no catalogue entry or targets/ folder for this letter (targets/duquesne1681 is a French case); lead 1606 is the only row.",
     "verdict": "open"
    },
-   "repository": "bne"
+   "repository": "bne",
+   "outcome": "solved: targets/trolope1680 (issue #5673, 31 Dec 2026)"
   },
   {
    "id": 1608,
@@ -75752,7 +75753,8 @@
    "source": "archieven.nl sweep (OAI-PMH and site search, 11 Nov 2026)",
    "ark": "",
    "scored": "vetted",
-   "repository": "gelders"
+   "repository": "gelders",
+   "outcome": "solved: targets/malen1615 (issue #5686, 31 Dec 2026)"
   },
   {
    "id": 2535,
@@ -77902,7 +77904,8 @@
     "key_in_volume": "cart. 1598 key sheets (93 DECODE key records, list in targets/sforza1598/list1598.json); not yet matched to this family."
    },
    "repository": "asmi",
-   "scored": "vetted"
+   "scored": "vetted",
+   "outcome": "deciphered in part: targets/rome1455 (31 Dec 2026)"
   },
   {
    "id": 2634,
@@ -81038,7 +81041,7 @@
    "why": "Captured original French ciphertext from the last months of French rule in Java. targets/batavia1800 notes that the 1811 Janssens despatches (NA 2.01.27.05 inv. 12) use a numeric code, a possible key family.",
    "importance": 3,
    "solvability": 2,
-   "verify": "View ADM 1/1808/193; read targets/batavia1800/NOTES.md on the numeric code and test it on these letters; check whether the Admiralty kept a decipher.",
+   "verify": "View ADM 1/1808/193; read targets/batavia1800/NOTES.md on the numeric code and test it on these letters; check whether the Admiralty kept a decipher. The code of these letters is probably held: targets/janssens1811/key.tsv (329 numbers from the ministry's decipherments of nos. 2 to 5, Nationaal Archief 2.01.27.05 inv. 12; issue #5766). The three letters may be copies of nos. 1 to 3. Nobody here has seen them: the entry stays open.",
    "links": [
     {
      "label": "TNA Discovery ADM 1/1808/193",
@@ -81080,7 +81083,8 @@
     ],
     "key_check": "No key for the 1811 Governor-General to Minister cipher is held here. targets/batavia1800 NOTES (siblings line) records that the 1811 Janssens despatches in Nationaal Archief 2.01.27.05 inv. 12 use another system (numeric code, French), not Smissaert's 1800 cipher; those are a possible key or clear-text source, not seen or tested.",
     "duplicates": "known.py 'ADM 1/1808', 'Batavia', 'Finley', 'Janssens' (15 Nov 2026): only this lead; not the same as batavia1800 (Smissaert to Prediger, 1800).",
-    "verdict": "open"
+    "verdict": "open",
+    "key_held": "targets/janssens1811 (issue #5766): the same system of 1811, from Nationaal Archief 2.01.27.05 inv. 12; not tested on these letters."
    },
    "repository": "tna"
   },
@@ -139321,11 +139325,11 @@
     "date": "2026-12-06",
     "by": "dbourdeau with Codex",
     "seen": {
-    "kind": "transcription",
-    "where": "Carlos Ortega's copy of image 7, https://github.com/coforfe/carta-apodaca-1818, issue #5663; our review did not open the image.",
-    "extent": "Image 7 of 60: 14 lines, 130 numbers, by the contributor's copy.",
-    "cipher": "AGI item description says ‘Parte de la carta va cifrada’ for dispatch no. 48 and lists its enclosures separately."
-   },
+     "kind": "transcription",
+     "where": "Carlos Ortega's copy of image 7, https://github.com/coforfe/carta-apodaca-1818, issue #5663; our review did not open the image.",
+     "extent": "Image 7 of 60: 14 lines, 130 numbers, by the contributor's copy.",
+     "cipher": "AGI item description says ‘Parte de la carta va cifrada’ for dispatch no. 48 and lists its enclosures separately."
+    },
     "prior_art": {
      "decode": "No matching published record located via date, author and ESTADO,32,N.10 searches.",
      "tomokiyo": "No exact dispatch reading located with these identifiers.",
@@ -292966,7 +292970,8 @@
    "needs_archive_scan": "no",
    "ark": "",
    "scored": "vetted",
-   "repository": "ahnob"
+   "repository": "ahnob",
+   "outcome": "solved: targets/munozcordoba1521 (issue #5737, 31 Dec 2026)"
   },
   {
    "id": 7100,
@@ -293031,7 +293036,8 @@
    "needs_archive_scan": "no",
    "ark": "",
    "scored": "vetted",
-   "repository": "ahnob"
+   "repository": "ahnob",
+   "outcome": "solved: targets/munozcordoba1521 (issue #5737, 31 Dec 2026)"
   },
   {
    "id": 7102,
@@ -530499,7 +530505,8 @@
     ]
    },
    "hunt_lane": "movements",
-   "repository": "iisg"
+   "repository": "iisg",
+   "outcome": "Deciphered in part by Jacob Houtrouw, issue #5779 (targets/psrofficers1907): 59 of 64 cipher words; book cipher on page 166 of N. A. Morozov, Otkrovenie v groze i bure, 2nd ed., 1907. Key recovered from ciphertext-only. Five words have a wrong or missing letter in the original; nothing workable is left. Remove from catalogue.json."
   },
   {
    "id": 11849,
@@ -536042,7 +536049,7 @@
    "importance": 3,
    "solvability": 4,
    "difficulty": 2,
-   "status": "Unread as far as checked. No decipherment on the scan of CDLIV.Copiadores.Ministro-I.1.Libro1.187.",
+   "status": "Partly decoded: 6 of 14 code words, all numbers (targets/limantour1893, 31 Dec 2026). No decipherment on the scan of CDLIV.Copiadores.Ministro-I.1.Libro1.187.",
    "why": "Limantour, two months in office, feeds his budget measures of the silver crisis to the Frankfurt press: Actionär is a newspaper and Sonnemann the owner of the Frankfurter Zeitung. Most code words must stand for sums, and the 1893 budget is in print.",
    "score_note": "Cipher seen on the scan: Frankfurt Main - adducing? oxgoad promenade actionaer and remit sonneman packsaddle splendid crop further. facing deficit and fall silver go",
    "verify": "Transcribed from the scan and checked against it by a second reader; doubtful places are marked ?.",
@@ -574646,7 +574653,8 @@
     "key_held": "targets/moermann1726/key.tsv (same system as moermann1719, moermann1724 and torring1726); tested on view 49 only, 97 of 99 groups",
     "verdict": "open"
    },
-   "repository": "bayhsta"
+   "repository": "bayhsta",
+   "outcome": "read in part (targets/moermann1726, Wien 141): 233 of 268 cipher words with the known key; Brice Dudout, PR #5759."
   },
   {
    "id": 12904,
@@ -574704,7 +574712,8 @@
     "key_held": "targets/moermann1726/key.tsv; tested on view 31 only, 48 of 51 groups",
     "verdict": "open"
    },
-   "repository": "bayhsta"
+   "repository": "bayhsta",
+   "outcome": "read in part (targets/moermann1724, Wien 148): 348 of 404 cipher words with the known key; Brice Dudout, PR #5755."
   },
   {
    "id": 12905,
@@ -574763,7 +574772,8 @@
     "verdict": "open",
     "key_in_volume": "The words written above the numbers on view 7 give values in the same table; they were compared with the held table, not made into a key"
    },
-   "repository": "bayhsta"
+   "repository": "bayhsta",
+   "outcome": "read in part (targets/moermann1726, Wien 163): 332 of 354 cipher words with the known key, 172 of them deciphered at the time; Brice Dudout, PR #5759."
   },
   {
    "id": 12916,

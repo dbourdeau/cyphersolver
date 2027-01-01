@@ -1,0 +1,170 @@
+{
+ "schema_version": 1,
+ "target": "orangehesse1568",
+ "title": "A page in the cipher of William of Orange and Landgrave Wilhelm of Hesse, 1560s, without writer or addressee",
+ "documents": [
+  {
+   "id": "undated",
+   "read": "read",
+   "shelfmark": "Hessisches Hauptstaatsarchiv Wiesbaden, Abt. 171 Nr. K 569, scan 143 right",
+   "date": "undated, 1560s",
+   "year": 1568,
+   "country": "Nassau",
+   "route": "not stated",
+   "language": "German",
+   "pages": 1,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 319,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://digitalisate-he.arcinsys.de/hhstaw/171/k_569/00143.jpg",
+    "image_quality": "fair",
+    "notes": "Two copies from the scans by the contributor's AI agents, the second without key or text; 368 of 372 signs the same (contributor's figure). Scans 143 and 150 were opened in the review; the signs were not compared one by one."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic"
+  ],
+  "summary": "One to three signs for each letter and twelve signs without meaning, which stand between the words.",
+  "symbol_kind": "symbols",
+  "distinct_symbols": 42,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": true
+  },
+  "key_order": "random",
+  "word_division": "separator symbol"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "found": "not found",
+   "used": false,
+   "where": "No decipherment and no print found."
+  },
+  "attack": "key from archive",
+  "inputs": [
+   "images",
+   "key from archive"
+  ],
+  "human_role": "Jacob Houtrouw directed the work of an AI agent. No person has checked the signs or the reading.",
+  "models": [
+   "contributor's AI agent (named in the issue)"
+  ],
+  "first_date": "2026-12-30",
+  "last_date": "2026-12-31"
+ },
+ "solution": [
+  {
+   "date": "2026-12-31",
+   "kind": "key from source",
+   "what": "The signs of scan 143 are those of the alphabet on scan 150.",
+   "result": "worked",
+   "technique": [
+    "key matching"
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "hypothesis",
+   "what": "The values for a and b, hidden in the fold, taken from the first words and tested on the deciphered letters WVO 1069 and 1109.",
+   "result": "worked",
+   "technique": [
+    "contextual inference"
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "verification",
+   "what": "All 372 signs were put through the key: the 15 lines come out as printed, 59 words, none supplied. Scans 143 and 150 were opened: 15 lines of signs with \"Datum ut in\" in clear; the sheet has the alphabet from c on, the line of nulls and the endorsement naming Landgrave Wilhelm; a and b are hidden in the fold.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read",
+  "key": "recovered",
+  "method": "read after matching with key from external sources",
+  "method_basis": "The key sheet is in the same volume, seven scans further on. Its columns for a and b lie in the fold; those four values come from the text and, by the contributor, from two letters deciphered at the time (WVO 1069 and 1109).",
+  "key_evidence": "The surviving key sheet (scan 150), opened in the review.",
+  "key_file": [
+   "key.tsv"
+  ],
+  "contribution": [
+   "key extended or corrected",
+   "transcription"
+  ],
+  "fraction_read": 1.0,
+  "fraction_read_unit": "words",
+  "fraction_read_method": "measured",
+  "fraction_read_source": "59 of 59 cipher words (replay.tsv; holes in square brackets in reading.md).",
+  "verification": [
+   "key confirms"
+  ],
+  "validation": {
+   "date": "2026-12-31",
+   "verdict": "pass",
+   "notes": "A key sheet of the time reads the page without a hole, and the nulls fall between the words."
+  },
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "houtrouw",
+    "role": "new cipher with solution",
+    "date": "2026-12-31",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5746",
+    "note": "Jacob Houtrouw (writing as Jake Tschakka), with an AI agent: transcription, the match with the key sheet, four values in the fold, reading and translation."
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "source": "Hessisches Hauptstaatsarchiv Wiesbaden, Abt. 171 Nr. K 569, scan 150 right",
+    "note": "The key sheet, endorsed as the cipher with Landgrave Wilhelm."
+   }
+  ],
+  "gaps": [],
+  "texts": [
+   {
+    "doc": "undated",
+    "label": "Undated page",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "state": "read",
+    "language": "de",
+    "cipher_words": 59,
+    "holes": 0,
+    "read_share": 1.0,
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5746 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-31",
+     "note": "Full German sentences, nothing supplied. No person has checked it."
+    },
+    "summary": "Nobles of the Netherlands have fifteen hundred horse and seven thousand marksmen, but need German horse to move towards Brabant."
+   }
+  ],
+  "first_break": true
+ }
+}

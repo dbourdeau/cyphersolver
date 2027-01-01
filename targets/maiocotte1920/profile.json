@@ -75,10 +75,11 @@
     "attack": "known plaintext",
     "human_role": "Feng-Yi (Hamilton) Wang (agp1p7)",
     "models": [
-      "gemini-3-pro"
+      "gemini-3-pro",
+      "Google Gemini in Antigravity (independent blind verification, 31 Dec 2026)"
     ],
     "first_date": "2026-12-19",
-    "last_date": "2026-12-19"
+    "last_date": "2026-12-31"
   },
   "solution": [
     {
@@ -127,6 +128,16 @@
       "kind": "verification",
       "what": "Claims review of the write-up: the folder's crop of fol. 225 shows about 25 typed clear phrases ('insiste Ud.---marche yo a ésa ... dicho plan'), not the 14-word list (fracaso ... salud) of the submitted NOTES and profile; descriptions corrected, the list's origin asked of the contributor. No. 83 is not transcribed in the folder, so the alignment and the 44-of-45 attestation are unchecked. The decode of No. 12 with key.tsv, the replay and the statistical test are unaffected.",
       "result": "partial"
+    },
+    {
+      "date": "2026-12-31",
+      "kind": "verification",
+      "technique": [
+        "manual reconstruction",
+        "statistical test"
+      ],
+      "what": "Independent blind verification from UNM FAPECFT item 5845 PDF (SHA-256 f2560654...): 120/120 exact cipher-token match (45 types) on fols. 226-227; verified adjacent Telegram No. 83 (fol. 224, 26 runs, 333+ tokens, 38 codes) against fol. 225 phrase sheet (27/45 No. 12 codes directly attested, 18 modulo-20/+80 homophones, 95 absent); confirmed fol. 222 unrelated and fol. 228 clear reply. Re-ran replay (27/27 words, 120/120 units) and control.py (0/5,000, z=8.42, pass). Flagged mis-set ENE stamp and paraphrased clear-text closing of fol. 227 in transcription.txt/reading.md/translation.md (contributor files left untouched).",
+      "result": "worked"
     }
   ],
   "outcome": {
@@ -173,7 +184,8 @@
       "key confirms",
       "historical consistency",
       "matched control",
-      "statistical test"
+      "statistical test",
+      "independent verification"
     ],
     "provenance": "contributed",
     "credits": [
@@ -193,6 +205,12 @@
         "who": "contemporary",
         "role": "key or decipherment used",
         "note": "Untagged contemporary typed sheet of clear phrases on fol. 225 (with f. 222, per the catalogue), taken as the clear text of adjacent outgoing Telegram No. 83 (fols. 223-224), from which the shared cipher table was reconstructed; the alignment is the contributor's and was not checked here."
+      },
+      {
+        "who": "kubafracek",
+        "role": "verification",
+        "date": "2026-12-31",
+        "note": "Independent blind re-transcription of fols. 226-227 (120/120 exact token match), direct verification of adjacent No. 83 (fols. 223-225, 26 runs) and fol. 228 reply, replay/control re-runs, and flag on paraphrased clear-text closing of fol. 227 (with Gemini in Antigravity)."
       }
     ],
     "gaps": [

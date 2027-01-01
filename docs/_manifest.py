@@ -7,6 +7,119 @@ lasry-bnf markers. It was part of _build_site.py until 10 Nov 2026.
 """
 # slug, nav label, year label, sort year, place, status class, status text, title, blurb, quote, rights
 PAGES = [
+    dict(slug='bergh1572', footer_date='December 2026', label='Ciphers around Orange 1563&ndash;1572', year='1563 to 1572', y=1572.72, place='The Low Countries &rarr; Nassau', st='solved', stt='four texts deciphered, one in part',
+         folders=['bergh1572', 'tassis1568', 'orangehesse1568', 'cambrai1563', 'nassauionas1583'],
+         title='&ldquo;The best I can&rdquo;: ciphers around William of Orange, 1563 to 1572',
+         blurb='A count holding the east in 1572, a letter to Alba caught by Orange, a rising of nobles, a bishop&rsquo;s advice to Granvelle in German, and a cipher on trial. Three keys come from the signs alone. Contributed by Jacob Houtrouw.',
+         quote='Ie garde ce quauons le mieux que ie puis',
+         rights='Text only: scans of the Huygens Instituut and the Hessisches Hauptstaatsarchiv Wiesbaden are linked, not reproduced; copies, keys and readings by Jacob Houtrouw (writing as Jake Tschakka), with an AI agent (issues #5703, #5741, #5743, #5746 and #5748, CC BY 4.0)'),
+    dict(slug='brederode1605', footer_date='December 2026', label='Brederode, three ciphers 1604&ndash;1621', year='1604 to 1621', y=1605.14, place='Germany &rarr; The Hague', st='partial', stt='keys recovered from the ciphertext, partial',
+         folders=['brederode1605', 'brederode1621', 'brederode1620'],
+         title='Who will pay for the war: Pieter van Brederode&rsquo;s three ciphers, 1604 to 1621',
+         blurb='The Dutch agent in Germany reports on a marriage for Prince Maurice, on secret money from Protestant princes and on troops for hire. Two of his three keys were found from the numbers; the third is only probable. Contributed by Jacob Houtrouw.',
+         quote='t middel van d&rsquo;aliancy',
+         rights='Nationaal Archief, The Hague, 3.01.14 inv. 1490 and 1.01.02 inv. 6020 and 6021 (CC0); copies, keys and readings by Jacob Houtrouw (writing as Jake Tschakka), with an AI agent (issues #5709, #5712 and #5715, CC BY 4.0)'),
+    dict(slug='carrillo1876mar', footer_date='December 2026', label='Veracruz and Durango 1876', year='March to October 1876', y=1876.24, place='Veracruz, Durango and Buena Vista &harr; Mexico City', st='partial', stt='three keys, two from adjacent plaintext; deciphered in part',
+         title='Two generals named Carrillo, and Pedro Mart&iacute;nez: nine telegrams of 1876',
+         blurb='A train escort goes over to the rebels, Chihuahua rises, and the ministry corrects its own telegram. Nine telegrams in three keys, 129 of 147 cipher words. Contributed by tox5tox5.',
+         quote='que siempre presenta general Lopes',
+         rights='Text only: the scans (AHSEDENA, on Mem&oacute;rica M&eacute;xico, educational and non-commercial use) are linked, not reproduced; copies, keys and readings by tox5tox5, with Claude (issues #5688, #5694 and #5730, CC BY 4.0)'),
+    dict(slug='ceballos1876nov', footer_date='December 2026', label='Ceballos telegrams 1876', year='February to December 1876', y=1876.8, place='Guadalajara and Jalisco &harr; Mexico City', st='partial', stt='eight keys, one from print; deciphered in part',
+         title='General Ceballos&rsquo;s telegrams: Jalisco and the west, 1876',
+         blurb='Prefects ask for money and cartridges, a rebel band spends the night dancing, and Ceballos promises two thousand men against Guanajuato. Seventy-one telegrams in eight keys, 851 of 1039 cipher words. The ministry&rsquo;s key was printed by Roberto Narv&aacute;ez in 2015. Contributed by tox5tox5.',
+         quote='Enemigo pernoct&oacute; con baile',
+         rights='Text only: the scans (AHSEDENA, on Mem&oacute;rica M&eacute;xico, educational and non-commercial use) are linked, not reproduced; copies, keys and readings by tox5tox5, with Claude (issues #5683, #5692, #5701, #5707, #5719, #5726 and #5735, CC BY 4.0)'),
+    dict(slug='deswart1745', footer_date='December 2026', label='The code of Mr Calkoen 1745&ndash;51', year='1745&ndash;1751', y=1747.94, place='St Petersburg and Dresden &harr; The Hague', st='partial', stt='deciphered at the time; key rebuilt, text decoded, not read',
+         title='The code of Mr Calkoen, 1745&ndash;1751',
+         blurb='Fourteen Dutch letters from and to St Petersburg and Dresden in one code, all deciphered at the time. The table was rebuilt from the clear copies; the other letters give 3,965 of 4,779 words. In December 1747 the envoy De Swart asks for a new cipher, because Goldbach is deciphering in St Petersburg. Contributed by Andrew Beling.',
+         quote='They have here an exceptionally able man in deciphering',
+         rights='Nationaal Archief, The Hague, 1.10.29 and 1.01.02 (linked, not reproduced); transcription, key and texts by Andrew Beling, with AI agents (PRs #4127 and #5229)'),
+    dict(slug='diezgutierrez1879', footer_date='December 2026', label='Tamazunchale telegrams 1879', year='August to November 1879', y=1879.58, place='San Luis Potos&iacute; &rarr; Mexico City', st='found', stt='already solved; key recovered from adjacent plaintext',
+         title='The rising at Tamazunchale: nine telegrams from San Luis Potos&iacute;, 1879',
+         blurb='The Indians of Tamazunchale are in arms, and the colonel who should march has no money. Nine telegrams in numbers, letters and cover words, 195 of 198 cipher words. The War Ministry had deciphered them. Contributed by tox5tox5.',
+         quote='Coronel Reyes no tiene recursos',
+         rights='Text only: the scans (AHSEDENA, on Mem&oacute;rica M&eacute;xico, educational and non-commercial use) are linked, not reproduced; copies, keys and readings by tox5tox5, with Claude (issue #5676, CC BY 4.0)'),
+    dict(slug='genova1580', footer_date='December 2026', label='Philip II&rsquo;s cipher Cp.30 1577-82', year='August 1577 to June 1582', y=1580.91, place='Genoa, Mons, Madrid, Turin &rarr; Philip II and his men', st='partial', stt='known key applied, partial',
+         title='One cipher of Philip II, eighty letters, 1577 to 1582',
+         blurb='The king&rsquo;s men in Italy and the Netherlands wrote in one cipher, Cp.30. Genoa condemns plotters who did not come to court, the Council of Finance has not a single real, a colonel means to hand over Armenti&egrave;res, and the Pope is asked about a landing in England. 22,227 of 22,974 cipher words with the published key or a table rebuilt from other letters. Contributed by Brice Dudout, Andrew Aymeloglu, Carlos Ortega and WAINUT.',
+         quote='they have food for many months and a safe way out for their villainies',
+         rights='Image: Real Academia de la Historia, 2/Ms Caja 8 no. 4 (Public Domain Mark 1.0); the scans of Simancas and of the Biblioteca Nacional are linked, not shown; key table by S. Tomokiyo; transcriptions and readings by Brice Dudout, Andrew Aymeloglu (CC0), Carlos Ortega (CC BY 4.0) and WAINUT'),
+    dict(slug='janssens1811', footer_date='December 2026', label='Janssens, Java 1811', year='22 June 1811', y=1811.47, place='Batavia &rarr; Paris', st='partial', stt='key recovered from adjacent plaintext, partial',
+         title='&ldquo;The resources are exhausted&rdquo;: a first letter from Java, 1811',
+         blurb='The new governor-general writes home in number code weeks before the British land. The ministry&rsquo;s clerks deciphered his next letters, and their values open most of this one. Contributed by Jacob Houtrouw.',
+         quote='Les ressources sont &eacute;puis&eacute;es',
+         rights='Text only: scans of the Nationaal Archief are linked, not reproduced; copy, key and reading by Jacob Houtrouw (writing as Jake Tschakka), with an AI agent (issue #5766, CC BY 4.0)'),
+    dict(slug='koelnische1856', footer_date='December 2026', label='Send Peter out: short cipher notices, Cologne 1855&ndash;1902', year='19 October 1855 to 15 September 1902', y=1855.8, place='Cologne', st='partial', stt='keys of nine groups recovered from the ciphertext alone; seven deciphered in full, two in part',
+         title='Send Peter out: short cipher notices in a Cologne newspaper, 1855 to 1902',
+         blurb='Thirty short notices from the K&ouml;lnische Zeitung: a cloth at the window, Elise who begs Werner for a word, August to Herzima, and a threat of murder. 329 of 367 cipher words. Contributed by Jacob Houtrouw.',
+         quote='Wir sind verrathen',
+         rights='K&ouml;lnische Zeitung, Universit&auml;ts- und Landesbibliothek Bonn, via zeitpunkt.nrw (public domain); transcriptions, keys, readings and translations by Jacob Houtrouw with Claude Opus 5.6 (issues #5708, #5711, #5721, #5723, #5739, #5742, #5749, #5750, #5753, CC BY 4.0)'),
+    dict(slug='koelnische1861marie', footer_date='December 2026', label='Readers who broke the cipher, Cologne 1857&ndash;1875', year='10 October 1857 to 25 March 1875', y=1861.39, place='Cologne', st='partial', stt='keys of four groups recovered from the ciphertext alone; deciphered in part',
+         title='Readers who broke the cipher: secret notices in a Cologne newspaper, 1857 to 1875',
+         blurb='Four times readers of the K&ouml;lnische Zeitung find the key to private notices and join in: one consoles the lovers, one forges a meeting, several mock, one gives advice. 72 notices, 1644 of 1833 cipher words. Contributed by Jacob Houtrouw.',
+         quote='Lieber unbekannter Louis!',
+         rights='K&ouml;lnische Zeitung, Universit&auml;ts- und Landesbibliothek Bonn, via zeitpunkt.nrw (public domain); transcriptions, keys, readings and translations by Jacob Houtrouw with Claude Opus 5.6 (issues #5710, #5714, #5716, #5720, #5745, CC BY 4.0)'),
+    dict(slug='kosa1920', footer_date='December 2026', label='Kosa, Kuzniec, Koncesja: Soviet telegrams 1920', year='22 November to 31 December 1920', y=1920.93, place='Slonim, Minsk, Kherson, Podolia', st='partial', stt='keys mostly from the Polish Cipher Bureau; four keys in part, three in progress',
+         title='Kosa, Kuzniec, Koncesja and four more Soviet telegram keys, late 1920',
+         blurb='Balakhovich&rsquo;s division is disarmed, a Polish officer talks too much, and the brigades in Kamenets Podolsk get new names. Eight Soviet telegrams with seven keyword tables: 162 of 186 cipher words with four keys, three more in progress. The Polish Cipher Bureau had solved most of the keys in 1920. Contributed by Tarruck Wheeler.',
+         quote='интернирована первая дивизия балаховича',
+         rights='Central Military Archive, Military Historical Bureau, Warsaw (CAW-WBH), I.301.8.664 and 665 (scans linked, not reproduced); transcriptions and readings by Tarruck Wheeler, with Claude (issues #5728, #5773, #5778, #5799, #5808, #5812, #5819)'),
+    dict(slug='malen1615', footer_date='December 2026', label='Van Male, London 1615', year='1615', y=1615.8, place='London &rarr; Steenbergen', st='solved', stt='key recovered from the ciphertext',
+         title='No tall tales: Jean-Baptiste van Male to his brother, 1615',
+         blurb='The Archdukes&rsquo; agent in London writes in French, Dutch and signs of threats to the Truce and of a man paid for news. Full reading by jairemanuels, after M. V. Prizmic and WAINUT.',
+         quote='car de penser que 60 ou 59 se laisseront couyonner de 68',
+         rights='Text only: the scans of the Gelders Archief are linked, not reproduced; new copy and full reading by jairemanuels, with an AI agent (issue #5686)'),
+    dict(slug='morningpost1892redlight', footer_date='December 2026', label='Red Light and Cloisters 1892', year='1 January to 1 December 1892', y=1892.2, place='London and Darlington', st='solved', stt='keys recovered from ciphertext-only',
+         title='Red Light and Cloisters: two private ciphers in the British press, 1892',
+         blurb='Three private notices with shifted alphabets. Under Cloisters somebody leaves for Australia and comes back eleven months later; under Red Light somebody will be at the same place on Tuesday. 49 of 55 cipher words. Contributed by Andrew Beling.',
+         quote='Goodbye my love will you not write to me',
+         rights='The Morning Post and The North Star via Newspapers.com (linked, not reproduced); transcriptions, keys and readings by Andrew Beling, with AI agents (PR #5767)'),
+    dict(slug='munozcordoba1521', footer_date='December 2026', label='Mu&ntilde;oz de C&oacute;rdoba 1521', year='1520 to 1521', y=1521.29, place='Tordesillas and Burgos &rarr; the Duke of Arcos', st='solved', stt='key from a gloss of the time',
+         title='How little these lords agree: a letter from the revolt of the Comuneros, 1521',
+         blurb='The Constable may not come, the lords of the king&rsquo;s party quarrel, and a carter knows a secret. A note of the time over one line gave the key. Contributed by Carlos Ortega and Brice Dudout.',
+         quote='lo que ueo aqui peor es la poca conformidad destos senores',
+         rights='Text only: the PARES images are linked, not reproduced; copy, key and reading by Carlos Ortega (coforfe), with an AI agent (issue #5737)'),
+    dict(slug='neri1872', footer_date='December 2026', label='Four telegrams 1872&ndash;83', year='1872 to 1883', y=1872.05, place='Guadalupe, Matamoros and Mazatl&aacute;n &rarr; Mexico City', st='found', stt='already solved; keys recovered from adjacent plaintext',
+         title='Four telegrams to the Mexican War Ministry, 1872 to 1883',
+         blurb='Porfirio D&iacute;az steps off a steamer at Brownsville, and a general lands at Mazatl&aacute;n by night. Four single telegrams, each with its own number table, 138 of 139 cipher words. The War Ministry had deciphered them. Contributed by tox5tox5.',
+         quote='Porfirio Dias i Gonzales llegaron',
+         rights='Text only: the scans (AHSEDENA, on Mem&oacute;rica M&eacute;xico, educational and non-commercial use) are linked, not reproduced; copies, keys and readings by tox5tox5, with Claude (issues #5685 and #5688, CC BY 4.0)'),
+    dict(slug='nyherald1875', footer_date='December 2026', label='Cipher notices in American newspapers 1873&ndash;1911', year='6 December 1873 to 9 March 1911', y=1875.4, place='New York, Mississippi, West Virginia', st='solved', stt='keys recovered from the ciphertext alone; one of them had been printed in 1875',
+         title='Give us a harder one: cipher notices in American newspapers, 1873 to 1911',
+         blurb='Seven short notices in the simplest ciphers. Two readers of the New York Herald answer one of them in cipher: give us a harder one. The key of another was printed by the Worcester Daily Press in 1875. 72 of 79 cipher words. Contributed by Jacob Houtrouw.',
+         quote='Give us a harder one, or else write plain English',
+         rights='New York Herald via the Internet Archive and the Library of Congress; Grenada Sentinel and The Daily Telegram, Library of Congress (public domain); transcriptions, keys, readings and translations by Jacob Houtrouw with Claude Opus 5.6 (issues #5704, #5706, #5780, #5782, #5783, CC BY 4.0)'),
+    dict(slug='piccolo1909', footer_date='December 2026', label='Now and always: an address in Trieste 1909', year='23 May 1909', y=1909.39, place='Trieste', st='solved', stt='key recovered from the ciphertext alone',
+         title='Now and always: a secret address in a Trieste newspaper, 1909',
+         blurb='Nine groups of figures in Il Piccolo give the place of a meeting: Massimo d&rsquo;Azeglio 24, first floor, middle door. Three weeks later the paper offers a room in the same house. 8 of 9 cipher words. Contributed by Jacob Houtrouw.',
+         quote='porta di mezzo',
+         rights='Il Piccolo (Trieste), via the Internet Archive (public domain); transcriptions, keys, readings and translations by Jacob Houtrouw with Claude Opus 5.6 (issue #5777, CC BY 4.0)'),
+    dict(slug='psrofficers1907', footer_date='December 2026', label='Party officers&rsquo; list 1907', year='about 1907', y=1907.5, place='Russia', st='partial', stt='key recovered from the ciphertext, partial',
+         title='Officers for the revolution: a list in book cipher, about 1907',
+         blurb='Kharkov, Kiev, Moscow, Warsaw, Vladivostok: the Socialist Revolutionary Party lists officers by town. The key is a page of a book on the Apocalypse. 59 of 64 cipher words. Contributed by Jacob Houtrouw.',
+         quote='&#1091; &#1085;&#1077;&#1075;&#1086; &#1089;&#1074;&#1103;&#1079;&#1080;',
+         rights='Text only: scans of the IISG, Amsterdam, are linked, not reproduced; copy, key and reading by Jacob Houtrouw (writing as Jake Tschakka), with an AI agent (issue #5779, CC BY 4.0)'),
+    dict(slug='rome1455', footer_date='December 2026', label='Letters from Rome to the Sforza 1455', year='1455', y=1455.9, place='Rome and Avignon(?) &rarr; Milan', st='partial', stt='keys recovered from the ciphertext, one letter complete',
+         folders=['rome1455', 'angelussimonetta'],
+         title='&ldquo;They give nothing but words&rdquo;: cipher letters to the Sforza from Rome, 1455',
+         blurb='A Catalan Pope, a captain for hire and a marriage that Venice does not like, by a Milanese at the curia; and a letter on the galleys of Provence. By Mikael Hammarlind, Andrew Beling and Prabal Gupta.',
+         quote='questi sono astutissimi e non dano se non parole',
+         rights='Text only: the DECODE images are linked, not reproduced; readings by Mikael Hammarlind (issues #5762 and #5798; the latter CC BY 4.0), Andrew Beling and Prabal Gupta, all with AI agents'),
+    dict(slug='sp95box136', footer_date='December 2026', label='Gedda, Stockholm 1748&ndash;1755', year='1748 to 1755', y=1755.15, place='Stockholm &rarr; London', st='partial', stt='key from clear copies of the time, partial',
+         title='&ldquo;Letters not deciphered&rdquo;: Carl Gedda&rsquo;s reports from Stockholm, 1748&ndash;1755',
+         blurb='A volume at Kew was thought unread. Most of it was deciphered at the time; seven pages on the king of Sweden and his Senate are new. Contributed by Stuart Hind.',
+         quote='la dizette',
+         rights='Text only: copy of the numbers, key and reading by Stuart Hind (HindStu), with an AI agent (issue #5650)'),
+    dict(slug='trolope1680', footer_date='December 2026', label='Trolope, Tenerife 1680', year='1680 to 1681', y=1680.99, place='La Laguna &rarr; Madrid', st='solved', stt='key recovered from the ciphertext',
+         title='Fourteen votes to fourteen: Diego Trolope&rsquo;s letters from Tenerife, 1680&ndash;1681',
+         blurb='A former farmer of the royal customs writes to his agent in Madrid: a captain general won over, the customs seized, and a tied vote. Contributed by Carlos Ortega.',
+         quote='don gironimo peres trigo es diego trolope en madrid',
+         rights='Text only: the scans of the Biblioteca Nacional de Espa&ntilde;a are linked, not reproduced; copy, key and reading by Carlos Ortega (coforfe), with an AI agent (issue #5673)'),
+    dict(slug='walker1865', footer_date='December 2026', label='Two Confederate keys 1863 and 1865', year='30 August 1863 to 15 March 1865', y=1865.19, place='Houston and Loudon', st='partial', stt='keys recovered from ciphertext-only',
+         title='Two Confederate keys: Walker in Texas, 1865, and Buckner in Tennessee, 1863',
+         blurb='Six telegrams in Vigen&egrave;re with two keywords that are not in the lists known to us, WEMETBYCHANCE and OURKENTUCKYHOME. Walker plans the way of Forney&rsquo;s division through flooded country (43 of 48 cipher words). Buckner confirms the order to leave Cumberland Gap (7 of 7, already in print). Contributed by Andrew Beling.',
+         quote='On account of the swollen condition of the streams',
+         rights='National Archives (NARA), RG 109, Chapter II, vols. 137 and 235; transcription, keys and readings by Andrew Beling, with AI agents (PR #5340)'),
     dict(slug='elle1899', footer_date='December 2026', label='Elle in Le Journal 1899', year='12 April to 26 July 1899', y=1899.28, place='Paris', st='partial', stt='key from the ciphertext, partial',
          title='&ldquo;Wild kisses&rdquo;: seven cipher notices to Elle in Le Journal, 1899',
          blurb='Seven private messages in one moved alphabet from the small notices of a Paris newspaper. A man arranges meetings by the Printemps store, in Limoges and in Vichy. 65 of 82 cipher words come straight from the key. Contributed by chikchikchak; this project had found the shift for five of the seven before.',
@@ -19,7 +132,7 @@ PAGES = [
          rights='DECODE R5442 (linked, not shown); transcription and reading by Mikael Hammarlind, with Claude (issue #5599)'),
     dict(slug='funchal1905', footer_date='December 2026', label='Funchal to Lisbon 1905&ndash;06', year='20 January 1905 to 1906', y=1905.05, place='Funchal &rarr; Lisbon', st='partial', stt='existing decipherment and printed code book, partial',
          title='&ldquo;Which of us must be sacrificed&rdquo;: code telegrams from Funchal, 1905&ndash;1906',
-         blurb='The governor of Madeira fights the strongest man of his own party and asks the Prime Minister to choose between them. Clerks in Lisbon deciphered most of the telegrams at the time; a printed code book of 1890 opens the rest. 301 of 317 code groups. Contributed by William L. L. Williams V.',
+         blurb='The governor of Madeira fights the strongest man of his own party and asks the Prime Minister to choose between them. Clerks in Lisbon deciphered most of the telegrams at the time; a printed code book of 1890 opens the rest. 303 of 317 code groups. Contributed by William L. L. Williams V.',
          quote='quem de n&oacute;s devera ser sacrificado',
          rights='Text only: the scans of the Arquivo Nacional da Torre do Tombo are linked, not reproduced; transcription and readings by William L. L. Williams V (PR #5569)'),
     dict(slug='juanjose1650', footer_date='December 2026', label='Don Juan Jos&eacute; 1650 and Luis de Haro 1653', year='27 May 1650 and 12 December 1653', y=1650.4, place='Porto Longone', st='solved', stt='already deciphered at the time; key rebuilt',
@@ -72,21 +185,21 @@ PAGES = [
          blurb='Two messages in numbers from a file in Prague. Agents are to cross the border near a hill called Buchberg; five hours later a second message says that agents have crossed and have lodging. How many, and when, is still open. 22 of 34 cipher words. Contributed by Bryce Adams.',
          quote='hranici presli',
          rights='Archiv bezpečnostních složek, Prague, via HCPortal (linked, not reproduced); transcriptions, key, readings and translations by Bryce Adams with Antigravity (Gemini) (issues #5567, #5575, CC BY 4.0)'),
-    dict(slug='koelnische1846', footer_date='December 2026', label='The cipher-writer and the stranger, Cologne 1846&ndash;1868', year='17 April 1846 to 6 December 1868', y=1846.29, place='Cologne', st='solved', stt='keys of six groups recovered from the ciphertext alone; all deciphered in full',
-         title='Ten more notices in numbers from the K&ouml;lnische Zeitung, 1846 to 1868',
-         blurb='In 1846 a stranger breaks the cipher of a private notice and answers in the same numbers. Later notices name a machine works in Cassel, a goose and a Rococo girl. Ten notices, 126 of 132 cipher words. Contributed by Jacob Houtrouw.',
+    dict(slug='koelnische1846', footer_date='December 2026', label='The cipher-writer and the stranger, Cologne 1846&ndash;1871', year='17 April 1846 to 9 February 1871', y=1846.29, place='Cologne', st='solved', stt='keys of six groups recovered from the ciphertext alone; five deciphered in full, one in part',
+         title='Fifty-four notices in numbers from the K&ouml;lnische Zeitung, 1846 to 1871',
+         blurb='In 1846 a stranger breaks the cipher of a private notice and answers in the same numbers. Later notices name a machine works in Cassel, a Rococo girl, and Tille and G., with 46 notices. 54 notices, 385 of 430 cipher words. Contributed by Jacob Houtrouw.',
          quote='Tausend Gruesse an Sie',
-         rights='K&ouml;lnische Zeitung, Universit&auml;ts- und Landesbibliothek Bonn, via zeitpunkt.nrw (linked, not reproduced); transcriptions, keys, readings and translations by Jacob Houtrouw with Claude Opus 5.6 (issues #5581, #5585, #5586, #5587, #5590, #5592, CC BY 4.0)'),
+         rights='K&ouml;lnische Zeitung, Universit&auml;ts- und Landesbibliothek Bonn, via zeitpunkt.nrw (public domain; one notice reproduced); transcriptions, keys, readings and translations by Jacob Houtrouw with Claude Opus 5.6 (issues #5581, #5585, #5586, #5587, #5590, #5592, #5724, #5747, CC BY 4.0)'),
     dict(slug='lencastre1553', footer_date='December 2026', label='Portuguese ciphers from Trent and Rome 1552&ndash;55', year='1552&ndash;1555', y=1553.9, place='Rome &rarr; Lisbon', st='partial', stt='key recovered from ciphertext-only',
          title='&ldquo;The Pope never wants to deal with reform&rdquo;: Portuguese letters in cipher from Trent and Rome, 1552&ndash;1555',
          blurb='Four letters to Jo&atilde;o III of Portugal that the editors of 1884 could not read. The Council of Trent will not meet, the French fear the marriage of Mary Tudor, and Cardinal Farnese grows cool towards France. Contributed by Dragynrain.',
          quote='the Pope never wants to deal with reform',
          rights='Torre do Tombo, Lisbon, via DigitArq (CC BY-SA 4.0; linked, not reproduced); keys, readings and translations by Dragynrain with Claude Opus 5.6 (issue #5579)'),
-    dict(slug='montauti1692', footer_date='December 2026', label='Cosimo III to Montauti 1691-94', year='1691&ndash;1694', y=1692.0, place='Florence &rarr; Vienna', st='partial', stt='key recovered, partial',
-         title='&ldquo;As if there were mines of gold&rdquo;: Cosimo III to Montauti, 1691&ndash;1694',
-         blurb='Forty-two letters and passages in cipher from the Grand Duke of Tuscany and his secretaries to their envoy in Vienna: war money for the Emperor, gifts for his ministers, and what must stay out of the ordinary letter. 1,395 of 1,522 cipher words. Contributed by Andrew Beling and Tarruck Wheeler.',
+    dict(slug='montauti1692', footer_date='December 2026', label='The Medici to Montauti 1690-97', year='1690&ndash;1697', y=1692.0, place='Florence &rarr; Vienna', st='partial', stt='key recovered, partial',
+         title='&ldquo;As if there were mines of gold&rdquo;: the Medici to Montauti, 1690&ndash;1697',
+         blurb='Seventy-five letters and passages in cipher from the Grand Duke of Tuscany, his brother the Cardinal and their secretaries to their envoy in Vienna: war money for the Emperor, gifts for his ministers, and a secret correspondence that one man in Vienna must not notice. 2,638 of 2,885 cipher words. Contributed by Andrew Beling and Tarruck Wheeler.',
          quote='&ldquo;come se in questi stati ci fussero le miniere dell&rsquo; oro&rdquo;',
-         rights='University of Pennsylvania Libraries, Ms. Codex 534, no copyright (United States); key by Andrew Beling, with AI agents (PR #665), readings by Tarruck Wheeler, with Claude (issues #5380, #5382, #5548, #5553)'),
+         rights='University of Pennsylvania Libraries, Ms. Codex 534, no copyright (United States); key by Andrew Beling, with AI agents (PR #665), readings by Tarruck Wheeler, with Claude (issues #5380, #5382, #5548, #5553, #5758, #5774)'),
     dict(slug='montesinos1879', footer_date='December 2026', label='Steamer Libertad 1879', year='June 1879 to July 1880', y=1879.63, place='Veracruz and Oaxaca &rarr; Mexico City', st='found', stt='already solved; keys recovered from adjacent plaintext',
          title='The revolt of the steamer Libertad: Mexican cipher telegrams, 1879 and 1880',
          blurb='A navy steamer revolts at Alvarado in June 1879. In August the inquiry has stopped, and nobody has questioned a prisoner at Ul&uacute;a. Seven telegrams in three number tables, one of them from Oaxaca. The ministry could read them. Contributed by tox5tox5.',
@@ -189,11 +302,11 @@ PAGES = [
          blurb='A reader in Wittenberg copied a chapter of medical advice on man and woman into a volume from the library of Frederick the Wise. The delicate words and the ingredients are in signs of his own: kisses, pepper, cinnamon, an ointment with musk. 82 of 95 cipher words. Contributed by Bryce Adams.',
          quote='uerba dulcia',
          rights='Thüringer Universitäts- und Landesbibliothek Jena, 4 Phil. X, 12; transcription, reading and translation by Bryce Adams with Antigravity (Gemini) (issue #5491, CC BY 4.0)'),
-    dict(slug='koelnische1859', footer_date='December 2026', label='Love in numbers, Cologne and Halle 1859&ndash;1878', year='16 November 1859 to 19 April 1878', y=1859.88, place='Cologne and Halle', st='solved', stt='four keys recovered from the ciphertext alone; all deciphered in full',
+    dict(slug='koelnische1859', footer_date='December 2026', label='Love in numbers, Cologne and Halle 1859&ndash;1878', year='16 November 1859 to 19 April 1878', y=1859.88, place='Cologne and Halle', st='solved', stt='keys of four groups recovered from the ciphertext alone; three deciphered in full, one in part',
          title='Love in numbers: cipher notices in two German newspapers, 1859 to 1878',
-         blurb='A lover writes in numbers on the first of the month, Ludwig asks for a sign at the window, and Viktor comes back in February 1871. 23 private notices from the Kölnische Zeitung and the Saale-Zeitung with four keys, 148 of 158 cipher words. Contributed by Andrew Beling.',
+         blurb='A lover writes in numbers on the first of the month, Ludwig asks for a sign at the window, and Viktor comes back in February 1871. 30 private notices from the Kölnische Zeitung and the Saale-Zeitung from four groups of writers, 171 of 186 cipher words. Contributed by Andrew Beling and Jacob Houtrouw.',
          quote='Bei Fraeulein Schulz alles besorgt',
-         rights='Kölnische Zeitung, Universitäts- und Landesbibliothek Bonn, via zeitpunkt.nrw; Saale-Zeitung, Universitäts- und Landesbibliothek Sachsen-Anhalt, Halle (linked, not reproduced); transcriptions, keys, readings and translations by Andrew Beling with AI agents (pull request #5499, CC BY 4.0)'),
+         rights='Kölnische Zeitung, Universitäts- und Landesbibliothek Bonn, via zeitpunkt.nrw; Saale-Zeitung, Universitäts- und Landesbibliothek Sachsen-Anhalt, Halle (public domain; one notice reproduced); transcriptions, keys, readings and translations by Andrew Beling with AI agents (pull request #5499) and Jacob Houtrouw with Claude Opus 5.6 (issues #5751, #5752), CC BY 4.0'),
     dict(slug='labbe1576', footer_date='December 2026', label='L&rsquo;Abb&eacute; to Catherine de M&eacute;dicis 1576&ndash;78', year='14 December 1576 to about January 1578', y=1576.95, place='Vienna and Prague &rarr; France', st='partial', stt='known key applied; one letter in full, three in part',
          title='Not one more penny for Spain: Doctor l&rsquo;Abb&eacute; to Catherine de M&eacute;dicis, 1576 to 1578',
          blurb='Four letters from the court of the new Emperor Rudolf II to the queen mother of France, in a cipher of two figures a letter whose table Satoshi Tomokiyo published. A bishop who must not sign, an archduke who runs away to the Low Countries, and a banker who will not pay for Spain any more. 409 of 529 cipher words are exact; the binding hides letters of most others. Contributed by Andrew Beling.',
@@ -235,11 +348,11 @@ PAGES = [
          blurb='The War Department mixes the words of its orders and puts nun for Governor. Twelve of 41 telegrams make sentences: Grant to Governor Kellogg of Louisiana, soldiers near the polls, rumours of a rising in 1877. With one of General Schofield of 1863 that was printed in 1888. 543 of 625 and 67 of 69 cipher words. Contributed by Andrew Beling.',
          quote='It is exceedingly unpalatable to use troops in anticipation of danger',
          rights='US National Archives, RG 107, M473, and RG 94, P2282 (public domain, linked, not reproduced); transcriptions, keys and readings by Andrew Beling with AI agents (pull requests #5304 and #5306, CC BY 4.0)'),
-    dict(slug='aznar1910', footer_date='December 2026', label='Porfirio D&iacute;az, twelve keys of 1910', year='4 April to 26 November 1910', y=1910.26, place='Mexico City', st='found', stt='clear texts in the archive; twelve keys rebuilt',
-         title='The President&rsquo;s keys: 83 telegrams of Porfirio D&iacute;az, April to November 1910',
-         blurb='In the months before the Mexican Revolution and in its first days the President wrote to twelve governors and generals in cipher, with a key for each. The archive prints the clear texts; the keys were rebuilt from telegrams with the plain letters in pencil. 1,271 of 1,284 words. Contributed by Andrew Beling.',
+    dict(slug='aznar1910', footer_date='December 2026', label='Porfirio D&iacute;az, fourteen keys of 1910', year='4 April to 26 November 1910', y=1910.26, place='Mexico City', st='found', stt='clear texts in the archive; fourteen keys rebuilt',
+         title='The President&rsquo;s keys: cipher telegrams of Porfirio D&iacute;az, April to November 1910',
+         blurb='In the months before the Mexican Revolution and in its first days the President wrote to fourteen governors and officers in cipher, with a key for each. The archive prints the clear texts; most keys were rebuilt from telegrams with the plain letters in pencil. 1,413 of 1,432 words. Contributed by Andrew Beling and Brice Dudout.',
          quote='acaba de llegar Madero a Carrizo Springs',
-         rights='Universidad de las Am&eacute;ricas Puebla, Archivo Porfirio D&iacute;az, Telegramas 1910 (scans linked, not reproduced); transcriptions, keys, readings and translations by Andrew Beling with AI agents (PR #5221)'),
+         rights='Universidad de las Am&eacute;ricas Puebla, Archivo Porfirio D&iacute;az, Telegramas 1910 (scans linked, not reproduced); transcriptions, keys, readings and translations by Andrew Beling (PR #5221) and Brice Dudout (PRs #5674, #5684, #5690), with AI agents'),
     dict(slug='cameron1876', footer_date='December 2026', label='Cameron&rsquo;s cipher telegrams 1876', year='25 November and 7 December 1876', y=1876.9, place='Washington &rarr; Columbia, S.C., and New Orleans', st='solved', stt='two keys recovered from the ciphertext alone',
          title='&ldquo;Stand firm&rdquo;: two cipher telegrams of the Secretary of War, 1876',
          blurb='In the disputed election of 1876 Secretary of War J. D. Cameron writes in cipher to Governor Chamberlain in South Carolina, &ldquo;Stand firm, all will be well&rdquo;, and to General Augur in New Orleans. Two different alphabets, both recovered from the telegrams alone; 37 of 38 cipher words. Contributed by Andrew Beling.',
@@ -3368,11 +3481,6 @@ PAGES = [
          blurb='Under the end of the <i>Trojan Women</i> a 15th-century hand wrote two lines of doubled Greek numerals. The catalogue of 1988 named the system but not the sense. Each pair adds up to a letter: &ldquo;Ananias, monk&rdquo;. No person has checked the reading.',
          quote='Ananias, monk',
          rights='Biblioteca Apostolica Vaticana, Vat. gr. 909 (scan linked, not reproduced)'),
-    dict(slug='genova1580', footer_date='December 2026', label='Philip II&rsquo;s cipher Cp.30 1577-81', year='August 1577 to December 1581', y=1580.91, place='Genoa, Mons, Madrid, Turin &rarr; Philip II and his men', st='partial', stt='known key applied, partial',
-         title='One cipher of Philip II, thirty letters, 1577 to 1581',
-         blurb='The king&rsquo;s men in Italy and the Netherlands wrote in one cipher, Cp.30. Genoa condemns plotters who did not come to court, the Council of Finance has not a single real, a colonel means to hand over Armenti&egrave;res, and the Pope is asked about a landing in England. 10,893 of 11,259 cipher words with the published key or a table rebuilt from other letters. Contributed by Brice Dudout, Andrew Aymeloglu, Carlos Ortega and WAINUT.',
-         quote='they have food for many months and a safe way out for their villainies',
-         rights='Image: Real Academia de la Historia, 2/Ms Caja 8 no. 4 (Public Domain Mark 1.0); the scans of Simancas and of the Biblioteca Nacional are linked, not shown; key table by S. Tomokiyo; transcriptions and readings by Brice Dudout, Andrew Aymeloglu, Carlos Ortega (CC BY 4.0) and WAINUT'),
     dict(slug='gonzaga1439', label='Gonzaga to Cosimo 1439', year='1439', y=1439.07, place='Sablo &rarr; Florence', st='solved', stt='read',
          title='Gianfrancesco Gonzaga to Cosimo de&rsquo; Medici, 24 January 1439',
          blurb='A letter of the Marquis of Mantua to Cosimo de&rsquo; Medici, eighteen lines of clear Italian and invented cipher signs (Mediceo avanti il Principato XI, c. 215). A sister letter of 31 December 1439 in the same signs carries a decipherment written between its lines at the time; its glosses gave the key, a letter substitution with homophones and numbers for persons. 106 of the 111 cipher words read as sure: the Duke of Milan is better disposed every day, and the report that he would send &ldquo;66&rdquo; against Florence is trifles and lies. Three words are doubtful, one is unread and code 66 is open.',
@@ -4371,7 +4479,7 @@ PAGES = [
          rights='Letters: Biblioteca Estense Universitaria, Modena, Autografoteca Campori, Lettere S (Selvatico Estense, Starhemberg) and O (Olivazzi) (CC BY-NC-SA, via the Estense Digital Library); reading by Malcolm McBratney'),
     dict(slug='moermann1726c', label='Bavarian legation code 1719&ndash;1726', year='1719&ndash;1726', y=1726.31, place='Vienna &rarr; Munich', st='partial', stt='read in part with a known key',
          title='The code of the Bavarian legation in Vienna, 1719&ndash;1726',
-         blurb='One key for the drafts of the Bavarian legation in many volumes, among them Franz Hannibal von M&ouml;rmann&rsquo;s report of April 1726 on joining the alliance of Hanover. Read in part: 8,186 of 8,999 cipher words sure in eleven folders. No person has checked the copies.',
+         blurb='One key for the drafts of the Bavarian legation in many volumes, among them Franz Hannibal von M&ouml;rmann&rsquo;s report of April 1726 on joining the alliance of Hanover. Read in part: 9,138 of 10,025 cipher words sure in eleven folders. No person has checked the copies.',
          quote='&ldquo;&hellip; ohne printzen sterben solten: und hernach bayern von oesterreich sich bem&auml;chtigen k&ouml;nte&rdquo;',
          rights='Bayerisches Hauptstaatsarchiv (no image reproduced)'),
     dict(slug='palm1727', label='Palm 1726', year='1726', y=1726.1, place='London &rarr; Starhemberg', st='partial', stt='ciphertext-only break, partial',
@@ -4784,7 +4892,7 @@ PAGES = [
          rights='Text only: public PDF of the Central Military Archive, Warsaw (CAW-WBH), linked, not reproduced; transcription, table and reading by Feng-Yi (Hamilton) Wang with AI tools (PR #3184)'),
     dict(slug='djim1921', footer_date='December 2026', label='DJIM radiograms, Berlin and Moscow 1920&ndash;21', year='18 December 1920&ndash;7 February 1921', y=1920.97, place='Berlin &harr; Moscow', st='partial', stt='key from the ciphertext, partial', title='Kopp, Brodovsky and Chicherin: the DJIM cipher, 1920&ndash;1921', blurb='Soviet radiograms between Berlin and Moscow taken down by the Polish station at Toru&nacute;, in a Russian homophonic table of two-figure signs under a column transposition with its own order for each wire. The table and orders were recovered from the ciphertext. Three wires are deciphered in part, 114 of 159 estimated words: a warning that one of the mission&rsquo;s systems could be followed without the key, a plea for credit through Kopp, and an enquiry about Mercedes cars. Four more wires are decoded, not read.', quote='&ldquo;From now on I shall [?send] [?cipher messages] only in Dzhim&rdquo;', rights='Central Military Archive of the Military Historical Bureau, Warsaw (CAW-WBH), I.301.8.660/6 and I.301.8.663, public PDFs via the Internet Archive; US National Archives, RG 59 861.00 (M316). Contributed by Craig Vander Galien with OpenAI Codex, Claude Opus 5.5 and Gemini Carbon'),
     dict(slug='zara1920', label='Zara relay 3176 1920', year='19&ndash;24 December 1920', y=1920.98, place='Minsk &rarr; Twelfth Army, intercepted by the Poles', st='partial', stt='key from the ciphertext', title='Zara: a protest by liaison delegates and the armistice commission, December 1920', blurb='A Soviet telegram in six-figure groups, intercepted by the Poles and relayed as no. 3176. A letter table recovered from the ciphertext alone gives 44 of an estimated 77 words: liaison delegates, being a purely military body, may not make political representations without special authority from the armistice commission.', quote='&ldquo;&hellip; being a purely military [body], has no right to make [such] purely [political] [representations] &hellip;&rdquo;', rights='Central Military Archive (CAW-WBH), Warsaw, I.301.8.655/5, public PDF (no image shown); transcription, key and reading by Craig Vander Galien with AI tools'),
-    dict(slug='kawalerja1920', footer_date='December 2026', label='Kawalerja, Caucasus Front order 1920', year='23 Dec 1920', y=1920.98, place='Caucasus Front', st='partial', stt='key rebuilt, partial', title='Kawalerja: the Caucasus Front order on indefinite leave, December 1920', blurb='A mobilisation telegram telling the 11th Army and other commands to speed up the release of Red Army men on indefinite leave. A letter table rebuilt from Polish Cipher Bureau workings gives 55 of 58 cipher words. The Bureau had deciphered the telegram at the time; its sheet was located after this edition was made. Three more messages use the same key.', quote='&ldquo;[Take] the most energetic measures for the speediest execution of Front order no. 2480&rdquo;', rights='Central Military Archive of the Military Historical Bureau, Warsaw (CAW-WBH), I.301.8.664/1 and 665/1, public PDF, linked in Sources (no image shown); transcriptions, table and translation by Craig Vander Galien with AI tools (PR #2166)'),
+    dict(slug='kawalerja1920', footer_date='December 2026', label='Kawalerja, Caucasus Front order 1920', year='23 Dec 1920', y=1920.98, place='Caucasus Front', st='partial', stt='key rebuilt, partial', title='Kawalerja: the Caucasus Front order on indefinite leave, December 1920', blurb='A mobilisation telegram telling the 11th Army and other commands to speed up the release of Red Army men on indefinite leave. A letter table rebuilt from Polish Cipher Bureau workings gives 55 of 58 cipher words. The Bureau had deciphered the telegram at the time; its sheet was located after this edition was made. Four more messages use the same key.', quote='&ldquo;[Take] the most energetic measures for the speediest execution of Front order no. 2480&rdquo;', rights='Central Military Archive of the Military Historical Bureau, Warsaw (CAW-WBH), I.301.8.664/1 and 665/1, public PDF, linked in Sources (no image shown); transcriptions, table and translation by Craig Vander Galien with AI tools (PR #2166)'),
     dict(slug='delegat1920', label='Delegat wires 1920&ndash;21', year='22 December 1920&ndash;21 January 1921', y=1920.99, place='Soviet liaison delegates, Polish front', st='partial', stt='key recovered, partial', title='Delegat: Soviet liaison wires of the Twelfth Army, 1920&ndash;21', blurb='Four Soviet telegrams to and from liaison delegates, intercepted by the Poles: six-figure groups under a subtracted offset and a 27-pair digit table, recovered from the figures alone. Questions about contacts and front positions, and a report of a closed newspaper, a protest, a submarine and machine guns. 42 of 78 cipher words in the two connected texts are sure.', quote='с кем держите связь вправо и влево? &mdash; with whom are you in contact to right and left?', rights='Central Military Archive (CAW-WBH), Warsaw.'),
     dict(slug='violet1921no953', label='Berlin to Chicherin, radiogram 953', year='8 January 1921', y=1921.02, place='Berlin &rarr; Moscow', st='partial', stt='key recovered, partial', title='Berlin to Chicherin: VIOLET radiogram no. 953, 8 January 1921', blurb='A Soviet radio telegram from Berlin to Chicherin, copied by the Poles: a single columnar transposition of Russian in Latin letters, width 24, the column order recovered from the ciphertext alone. Five hundred dollars have been handed over, a dispatch of material is held back, and the writer asks for instructions through Kopp. 46 of 99 cipher words stand as transcribed (46.5%).', quote='piatqsot dollarov peredany &mdash; five hundred dollars were handed over', rights='Central Military Archive (CAW-WBH), Warsaw, I.301.8.660; no scan reproduced.'),
     dict(slug='xviarmy1921', footer_date='December 2026', label='Sixteenth Army liaison dispatches, 1921', year='4&ndash;26 January 1921', y=1921.03, place='Slonim &middot; Mogilev', st='partial', stt='key from the ciphertext, partial', title='Sixteenth Army liaison dispatches in Poland, January 1921', blurb='Fifteen cipher messages between the Soviet Sixteenth Army and its liaison delegates with the Polish army, intercepted by the Poles. The table was recovered from the ciphertext alone. A delegate asks to go home, and the Minsk chairman reports an order to watch the delegates. Fourteen messages are deciphered wholly or in part: 359 of their estimated 453 cipher words.', quote='&ldquo;My health is shattered.&rdquo;', rights='Central Military Archive of the Military Historical Bureau, Warsaw (CAW-WBH), I.301.8.657, public PDFs, linked in Sources (no image shown); Contributed by Craig Vander Galien, who reviewed the reading; OpenAI Codex recovered the key and prepared the edition; Google Gemini checked the scans and tested the result'),
@@ -7262,16 +7370,16 @@ PAGES = [
          blurb='Gretl opens with &ldquo;Dear Hans&rdquo; and closes with &ldquo;many greetings and kisses&rdquo; in numbers, on a German picture postcard called Longing. The vowels are 1 to 5 and the consonants follow. All 9 words. Key by this project; full copy by Tarruck Wheeler.',
          quote='Viele Gruse u. Kuse, deine Gretl',
          rights='Tobias Schr&ouml;del collection, HCPortal cryptogram 1053 (scan linked, not reproduced); transcription by Tarruck Wheeler with Claude (issue #4925, CC BY 4.0)'),
-    dict(slug='koelnische1887', footer_date='December 2026', label='Secret notices in six German newspapers 1870&ndash;1887', year='21 October 1870 to 11 August 1887', y=1887.55, place='K&ouml;ln', st='solved', stt='keys recovered from the ciphertext alone',
-         title='Secret notices in six German newspapers, 1870 to 1887',
-         blurb='Private messages in the advertisement columns: H. D. 4. in K&ouml;ln, To Isabella in D&uuml;sseldorf, a parcel from Billerbeck in Aachen, Hermann in Bonn, and Allan to Eveline in Berlin. K&ouml;ln (97 of 107 words) and Aachen are complete; D&uuml;sseldorf (56 of 67), Bonn (28 of 31) and Berlin (177 of 209, three notices) are deciphered in part. Contributed by Andrew Beling.',
+    dict(slug='koelnische1887', footer_date='December 2026', label='Secret notices in six German newspapers 1870&ndash;1888', year='21 October 1870 to 23 February 1888', y=1887.55, place='K&ouml;ln', st='solved', stt='keys recovered from the ciphertext alone',
+         title='Secret notices in six German newspapers, 1870 to 1888',
+         blurb='Private messages in the advertisement columns: H. D. 4. and Par. in K&ouml;ln, To Isabella in D&uuml;sseldorf, a parcel from Billerbeck in Aachen, Hermann in Bonn, and Allan to Eveline in Berlin. H. D. 4. (97 of 107 words) and Aachen are complete; Par. (90 of 124), D&uuml;sseldorf (56 of 67), Bonn (28 of 31) and Berlin (177 of 209, three notices) are deciphered in part. Contributed by Andrew Beling and Jacob Houtrouw.',
          quote='Ich Achte Dich Sonst Wuerde Nicht Nach Deinem Besitz Streben',
-         rights='Newspapers of ULB Bonn, ULB D&uuml;sseldorf, the Bayerische Staatsbibliothek and the Staatsbibliothek zu Berlin on the Deutsches Zeitungsportal (linked, not reproduced); transcriptions, keys, readings and translations by Andrew Beling with AI agents (PR #4976 and #4984)'),
+         rights='Newspapers of ULB Bonn, ULB D&uuml;sseldorf, the Bayerische Staatsbibliothek and the Staatsbibliothek zu Berlin on the Deutsches Zeitungsportal and zeitpunkt.nrw (public domain; one notice reproduced); transcriptions, keys, readings and translations by Andrew Beling with AI agents (PR #4976 and #4984) and Jacob Houtrouw with Claude Opus 5.6 (issue #5784), CC BY 4.0'),
     dict(slug='elliberal1908', footer_date='December 2026', label='Love notices in the Madrid press 1908&ndash;1913', year='10 January 1908 to 3 September 1913', y=1908.38, place='Madrid', st='partial', stt='keys recovered from the ciphertext alone; deciphered in part',
          title='Love notices in cipher in the Madrid press, 1908 to 1913',
-         blurb='Sixty-two private messages in El Liberal and El Gran Buf&oacute;n: twenty-two by H. de S. (721 of 752 cipher words), thirty-six by H. de A. (365 of 433 in 32 of them), one by F. F. written backwards (complete), two letters to Micape (52 of 57) and one from Pepillo to Pura (8 of 11). Contributed by Carlos Ortega. Only the notices of H. de A. were compared with clippings of the pages.',
+         blurb='Sixty-three private messages in El Liberal and El Gran Buf&oacute;n: twenty-two by H. de S. (721 of 752 cipher words), thirty-six by H. de A. (365 of 433 in 32 of them), one by F. F. written backwards (complete), two letters to Micape (54 of 58), one from Pepillo to Pura (8 of 11) and one by F. B. (5 of 14, decoded, not read). Contributed by Carlos Ortega. Only the notices of H. de A. and F. B. were compared with clippings of the pages.',
          quote='Escr&iacute;beme lo que te sucede; te adoro con locura',
-         rights='El Liberal and El Gran Buf&oacute;n, Hemeroteca Digital, Biblioteca Nacional de Espa&ntilde;a (linked, not reproduced); transcriptions, keys, readings and translations by Carlos Ortega with Claude (issues #4994, #5438 and #5661, CC BY 4.0)'),
+         rights='El Liberal and El Gran Buf&oacute;n, Hemeroteca Digital, Biblioteca Nacional de Espa&ntilde;a (linked, not reproduced); transcriptions, keys, readings and translations by Carlos Ortega with Claude (issues #4994, #5438, #5651, #5661 and #5771, CC BY 4.0)'),
     dict(slug='figaro1891mil', footer_date='December 2026', label='Teu Mil, Le Figaro 1891', year='2 December 1891', y=1891.92, place='Paris', st='solved', stt='key recovered from the ciphertext alone',
          title='Teu Mil: a Portuguese notice in Le Figaro, 1891',
          blurb='Four lines of numbers in the personal column of Le Figaro are Portuguese: someone is upset by a letter, hopes the other gets better, and signs Mil. 17 of 19 words come out as printed. Contributed by Tarruck Wheeler.',
@@ -7671,7 +7779,7 @@ PAGES = [
          rights='Text only: the scans (AHSEDENA, on Mem&oacute;rica M&eacute;xico, educational and non-commercial use) are linked, not reproduced; transcription, key, reading and translation by Feng-Yi (Hamilton) Wang, with Gemini (PR #4699)'),
     dict(slug='lopezmanzano1916', footer_date='December 2026', label='L&oacute;pez Manzano, Clave 43, 1916', year='16 February 1916', y=1916.13, place='Veracruz &rarr; Guadalajara', st='partial', stt='key recovered from the ciphertext, partial',
          title='L&oacute;pez Manzano to C&aacute;ndido Aguilar, 16 February 1916',
-         blurb='A staff officer at Veracruz warns General Aguilar that chiefs who had surrendered are planning a new rising, and that arms are reaching the enemy. The key, &ldquo;Clave 43&rdquo;, was recovered from the ciphertext; the same news in another cipher, deciphered in 1916, confirms it. 80 of 89 cipher words. Contributed by Feng-Yi (Hamilton) Wang, with a find by Tarruck Wheeler.',
+         blurb='A staff officer at Veracruz warns General Aguilar that chiefs who had surrendered are planning a new rising, and that arms are reaching the enemy. The key, &ldquo;Clave 43&rdquo;, was recovered from the ciphertext; the same news in another cipher, deciphered in 1916, confirms it. 80 of 89 cipher words. Two telegrams of General Jara on oil and command, May 1916, use the same key. Contributed by Feng-Yi (Hamilton) Wang, with a find by Tarruck Wheeler; Jara&rsquo;s telegrams by Brice Dudout.',
          quote='a encabezar una nueva insurrecci&oacute;n en esta zona',
          rights='Text only: the scans (AHSEDENA, on Mem&oacute;rica M&eacute;xico, educational and non-commercial use) are linked, not reproduced; transcription, key, reading and translation by Feng-Yi (Hamilton) Wang, with Gemini (PR #4703); parallel telegram found by Tarruck Wheeler (issue #4746)'),
     dict(slug='perezromero1918_once', footer_date='December 2026', label='P&eacute;rez Romero, Tokyo 1918', year='18 September 1918', y=1918.71, place='Tokyo &rarr; Mexico City', st='partial', stt='key recovered from the ciphertext, partial',
@@ -8222,11 +8330,11 @@ PAGES = [
          blurb='Plans for a revolt and landing in England, Spanish support and a royal marriage, with sensitive names enciphered. A separate letter discusses a prisoner’s statements under torture and before execution.',
          quote="S'il m'y est? je verray mons. d'Entragues que je fay me parler franchement, et me dira l'e",
          author='George Lasry'),
-    dict(slug='escobedo1876', footer_date='December 2026', label='Escobedo to Mej&iacute;a 1876', year='15 April 1876', y=1876.29, place='San Luis Potos&iacute; &rarr; Mexico City', st='read', stt='external key matched',
-         title='General Mariano Escobedo to the Minister of War, 15 April 1876',
-         blurb='The Minister of War could not make sense of this telegram and asked for it again. One letter had dropped out, and every later pair was divided wrongly. It asks for leave to repair the fortification of Tampico. Key by Roberto Narv&aacute;ez; lost letter and reading by Viktor Kvant; 5 cipher words, 2 with a restored letter.',
+    dict(slug='escobedo1876', footer_date='December 2026', label='Escobedo to Mej&iacute;a 1876', year='March to July 1876', y=1876.17, place='San Luis Potos&iacute; &rarr; Mexico City', st='partial', stt='external key matched; 367 of 405 words',
+         title='General Escobedo&rsquo;s letter pairs: twenty-one telegrams of 1876',
+         blurb='The Minister of War could not make sense of a telegram and asked for it again. One letter had dropped out, and every later pair was divided wrongly. It asks for leave to repair the fortification of Tampico. Key by Roberto Narv&aacute;ez; lost letter and reading by Viktor Kvant; 5 cipher words, 2 with a restored letter. Twenty more on the same square, found by tox5tox5, follow the march on Matamoros: 367 of 405 cipher words in all.',
          quote='reparar fortificaci&oacute;n de Tampico',
-         rights='Archivo Hist&oacute;rico de la Secretar&iacute;a de la Defensa Nacional, via Mem&oacute;rica M&eacute;xico (scan linked, not reproduced); key by Roberto Narv&aacute;ez (2015); transcription and reading by Viktor Kvant (PR #3107)'),
+         rights='Archivo Hist&oacute;rico de la Secretar&iacute;a de la Defensa Nacional, via Mem&oacute;rica M&eacute;xico (scan linked, not reproduced); key by Roberto Narv&aacute;ez (2015); transcriptions and readings by Viktor Kvant (PR #3107) and tox5tox5 (issues #5688, #5694, #5732 and #5735, CC BY 4.0)'),
     dict(slug='eugenie1859', label='Napoleon III / Empress Eugénie', year='1859', y=1859.0, place='BnF NAF 11355', st='partial', stt='read in part',
          title='Napoleon III / Empress Eugénie',
          blurb='Napoleon III’s policy toward the Pope, his criticism of diplomatic speculation, and reports from the Italian campaign; private family news exchanged with Empress Eugénie. Deciphered by George Lasry (report of 10 October 2026); another decipherment, Jimmy Apples&rsquo;s own, was published on X on 5 October 2026.',
@@ -9130,7 +9238,7 @@ IMAGES['maastricht1672'] = None
 IMAGES['taphos415'] = None
 IMAGES['figaro1891mil'] = None
 IMAGES['elliberal1908'] = None
-IMAGES['koelnische1887'] = None
+IMAGES['koelnische1887'] = ('koelnische1887_par.jpg', 'The Par. notice of 16 November 1887', 'K&ouml;lnische Zeitung, 16 November 1887, p. 8, Universit&auml;ts- und Landesbibliothek Bonn, via zeitpunkt.nrw. Public domain')
 IMAGES['gretlpostcard1905'] = None
 IMAGES['liesepostcard1905'] = None
 IMAGES['bl244journal1902'] = None
@@ -10062,7 +10170,7 @@ IMAGES['dwwien1913'] = None
 IMAGES['ferrara1886'] = None
 IMAGES['griffoli1555'] = None
 IMAGES['guaineri1502'] = None
-IMAGES['koelnische1859'] = None
+IMAGES['koelnische1859'] = ('koelnische1859_niagara.jpg', 'Niagara in the new key, 8 March 1868', 'K&ouml;lnische Zeitung, 8 March 1868, p. 8, Universit&auml;ts- und Landesbibliothek Bonn, via zeitpunkt.nrw. Public domain')
 IMAGES['labbe1576'] = None
 IMAGES['marteville1754'] = None
 IMAGES['miramont1890a'] = None
@@ -10080,7 +10188,7 @@ IMAGES['fowler1624'] = ('fowler1624_f53r.jpg', 'Handwritten English recipe in br
 IMAGES['gayon1878'] = None
 IMAGES['horta1911'] = None
 IMAGES['jozka1950'] = None
-IMAGES['koelnische1846'] = None
+IMAGES['koelnische1846'] = ('koelnische1846_tille.jpg', 'Liebe Tille! in numbers, 28 January 1871', 'K&ouml;lnische Zeitung, 28 January 1871, p. 8, Universit&auml;ts- und Landesbibliothek Bonn, via zeitpunkt.nrw. Public domain')
 IMAGES['lencastre1553'] = None
 IMAGES['montauti1692'] = ('montauti1692_f66v.jpg', 'Cosimo III to Montauti, 9 February 1693: rows of figures after a few clear words', 'University of Pennsylvania Libraries, Kislak Center, Oversize Ms. Codex 534, f. 66v, via OPenn; no copyright (United States)')
 IMAGES['montesinos1879'] = None
@@ -10097,3 +10205,24 @@ IMAGES['funchal1905'] = None
 IMAGES['juanjose1650'] = None
 IMAGES['sovcode1920'] = None
 IMAGES['zacatecas1882'] = None
+IMAGES['bergh1572'] = None
+IMAGES['brederode1605'] = ('brederode1605_lead.jpg', 'Letter 2, 21 February 1605: Dutch text with rows of three-figure numbers', 'Nationaal Archief, The Hague, 3.01.14 inv. 1490, scan 0002 (CC0)')
+IMAGES['carrillo1876mar'] = None
+IMAGES['ceballos1876nov'] = None
+IMAGES['deswart1745'] = None
+IMAGES['diezgutierrez1879'] = None
+IMAGES['janssens1811'] = None
+IMAGES['koelnische1856'] = ('koelnische1856_1857.jpg', 'The cipher letter of 21 December 1857', 'K&ouml;lnische Zeitung, 21 December 1857, p. 8, Universit&auml;ts- und Landesbibliothek Bonn, via zeitpunkt.nrw. Public domain')
+IMAGES['koelnische1861marie'] = ('koelnische1861marie_1861.jpg', 'The notice of 12 October 1861: some reader has deciphered my cipher', 'K&ouml;lnische Zeitung, 12 October 1861, p. 8, Universit&auml;ts- und Landesbibliothek Bonn, via zeitpunkt.nrw. Public domain')
+IMAGES['kosa1920'] = None
+IMAGES['malen1615'] = None
+IMAGES['morningpost1892redlight'] = None
+IMAGES['munozcordoba1521'] = None
+IMAGES['neri1872'] = None
+IMAGES['nyherald1875'] = ('nyherald1875_1879.jpg', 'Two readers answer D. E. H., 16 December 1879', 'New York Herald, 16 December 1879, p. 1, Library of Congress, Chronicling America. Public domain')
+IMAGES['piccolo1909'] = ('piccolo1909_notice.jpg', 'The notice Ora e sempre, 23 May 1909', 'Il Piccolo (Trieste), 23 May 1909, p. 8, via the Internet Archive. Public domain')
+IMAGES['psrofficers1907'] = None
+IMAGES['rome1455'] = None
+IMAGES['sp95box136'] = None
+IMAGES['trolope1680'] = None
+IMAGES['walker1865'] = None

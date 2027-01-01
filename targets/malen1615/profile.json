@@ -1,129 +1,110 @@
 {
  "schema_version": 1,
  "target": "malen1615",
- "title": "J. van Malen, drost of Steenbergen, to his brother Van Malen de Bautersem, two letters (catalogue 2532): symbol substitution solved ciphertext-only; letter 1 (French, 28 December) read in part, letter 2 decoded in part",
+ "title": "Jean-Baptiste van Male, London, to his brother Abraham: two letters partly in cipher, 1615",
  "documents": [
   {
-   "id": "malen1",
-   "read": "read in part",
-   "shelfmark": "Gelders Archief (Arnhem), 0372 Huis Ammerzoden, inv. nr. 52, scans 1-3",
-   "date": "28 December, year not given (inventory: 1615-1619)",
+   "id": "letter1",
+   "read": "read",
+   "shelfmark": "Gelders Archief, Arnhem, 0372 Huis Ammerzoden, inv. 52, scans 1-3",
+   "date": "28 Dec, no year (1614 or 1615?)",
    "year": 1615,
-   "country": "Low Countries",
-   "route": "J. van Malen -> Van Malen de Bautersem (his brother)",
-   "places": {
-    "from": "London (place name in cipher, decrypts 'londres')",
-    "to": "unknown"
-   },
-   "language": "French",
-   "cleartext_in_document": "interspersed",
+   "country": "Spanish Netherlands",
+   "route": "London -> Abraham van Male, Steenbergen",
+   "language": "French and Dutch",
    "pages": 3,
+   "cleartext_in_document": "interspersed",
    "plaintext": {
     "location": [
      "none"
-    ],
-    "source": "No decipherment, gloss or key on or with the leaves."
+    ]
    },
    "length": {
-    "tokens": 781,
-    "distinct": 23,
+    "tokens": 784,
     "unit": "symbols",
     "measured": true,
-    "file": "transcription_malen1.txt"
+    "file": "transcription_full.txt"
    },
    "transcription": {
     "by": "llm from images",
-    "source": "archieven.nl viewer (Gelders Archief), Zoomify tiles stitched at full size",
-    "image_quality": "good",
-    "notes": "Pass 1 of p. 2 before any value (merged X/C, Y/R, O/M); pass 2 after the first key hypothesis separates them by shape, so it is not blind. Pages 1 and 3 one pass. No independent blind check yet. Length: one token per cipher sign outside the clear script (scripts/signs.py); the 5 unread signs and the 2 '&' signs count as one token each; distinct counts the 23 sign codes. The code numbers (60 once, 59 twice, 68 once) are not counted."
+    "source": "https://proxy.archieven.nl/0/69A9B00BC5F844C596AD986F5A60678C",
+    "image_quality": "fair",
+    "notes": "Second copy by the contributor's AI agent from the archive's viewer, compared with a further copy made without the key (762 of 774 and 451 of 459 signs the same). The first copy of November 2026 is kept beside it. The scans were not opened in the review of issue #5686."
    }
   },
   {
-   "id": "malen2",
-   "read": "not read",
-   "shelfmark": "Gelders Archief (Arnhem), 0372 Huis Ammerzoden, inv. nr. 52, scans 5-8",
-   "date": "21 October, year not given (inventory: 1615-1619)",
+   "id": "letter2",
+   "read": "read",
+   "shelfmark": "Gelders Archief, Arnhem, 0372 Huis Ammerzoden, inv. 52, scans 5-7",
+   "date": "21 Oct 1615",
    "year": 1615,
-   "country": "Low Countries",
-   "route": "J. van Malen -> Van Malen de Bautersem (his brother)",
-   "places": {
-    "from": "unknown",
-    "to": "unknown"
-   },
+   "country": "Spanish Netherlands",
+   "route": "London -> Abraham van Male, Steenbergen",
    "language": "French and Dutch",
+   "pages": 3,
    "cleartext_in_document": "interspersed",
-   "pages": 4,
    "plaintext": {
     "location": [
      "none"
-    ],
-    "source": "No decipherment, gloss or key on or with the leaves."
+    ]
    },
    "length": {
-    "tokens": 179,
-    "distinct": 19,
+    "tokens": 461,
     "unit": "symbols",
     "measured": true,
-    "file": "transcription_malen2.txt"
+    "file": "transcription_full.txt"
    },
    "transcription": {
     "by": "llm from images",
-    "source": "archieven.nl viewer (Gelders Archief)",
-    "image_quality": "good",
-    "notes": "Only the first eight cipher lines (French opening, scan 5) transcribed, one pass. Dutch passages not transcribed. Length (scripts/signs.py) covers these eight lines only: 179 signs, 19 distinct codes; the code number 59 occurs once."
+    "source": "https://proxy.archieven.nl/0/69A9B00BC5F844C596AD986F5A60678C",
+    "image_quality": "fair",
+    "notes": "Second copy by the contributor's AI agent from the archive's viewer, compared with a further copy made without the key (762 of 774 and 451 of 459 signs the same). The first copy of November 2026 is kept beside it. The scans were not opened in the review of issue #5686."
    }
   }
  ],
  "system": {
   "types": [
-   "monoalphabetic",
    "homophonic",
    "nomenclator"
   ],
-  "summary": "Invented signs (Greek-like letters, figure-like signs) for letters; 23 signs; two signs each for e, r and b; g is a joined oo; i/j and u/v one sign each; word breaks mostly kept; code numbers in figures (59, 60, 68) inside the cipher.",
+  "summary": "Invented signs for letters, a few with two signs; numbers in figures (59, 60, 68) for powers. Words are mostly kept apart.",
   "symbol_kind": "symbols",
-  "distinct_symbols": 23,
+  "distinct_symbols": 30,
+  "diacritics": {
+   "used": false
+  },
   "homophones": {
    "used": true
   },
   "nomenclator": {
-   "present": true,
-   "entries": 3,
-   "unread_groups": 3
+   "present": true
   },
   "nulls": {
-   "present": "unknown"
+   "present": false
   },
   "key_order": "random",
-  "word_division": "kept",
-  "notes": "Key found ciphertext-only and frozen after letter 1 p. 2. Nomenclator: three code numbers written as figures (60, 59, 68); in letter 1, 4 occurrences of these 3 distinct numbers (60 once, 59 twice, 68 once); in letter 2 so far 59 once. None is identified.",
-  "diacritics": {
-   "used": false,
-   "note": "A small cross over the delta-shaped sign (D) appears in some words and not in the same word elsewhere; it is not treated as a mark (SIGN_CONVENTIONS.md)."
-  }
+  "word_division": "partial"
  },
  "conditions": {
   "prior_solution": {
-   "exists": "no",
-   "where": "Two web searches (12 Nov 2026) and the catalogue vetting of 11 Nov 2026 (DECODE, Cryptiana, HistoCrypt) found nothing on these letters.",
-   "found": "not found",
-   "used": false
+   "exists": "partial",
+   "found": "after reading",
+   "used": true,
+   "where": "Mark Vladimir Prizmic, preprint, Zenodo record 24182494, version 3: partial readings of both letters. Not known here when the key was found (12 November 2026); named by the contributor."
   },
+  "attack": "ciphertext-only",
   "inputs": [
    "images",
+   "transcription",
    "cleartext context"
   ],
-  "attack": "ciphertext-only",
-  "human_role": "WAINUT set the task (catalogue 2532) and the rules; AI language-model agents transcribed, found and froze the key, ran the held-out test and read. No human palaeographer or historian checked the text.",
-  "tools": [
-   "archieven.nl viewer (headless Chromium)",
-   "scripts in this folder (fetch, crop, decryption, mark check)"
-  ],
+  "human_role": "jairemanuels directed the work of an AI agent on the second copy and the full reading; WAINUT (lccompany) set the first attempt in November 2026. No person has checked the signs or the reading.",
   "models": [
-   "AI language-model agents (WAINUT), viewing the images"
+   "AI language-model agents (WAINUT), viewing the images",
+   "contributor's AI agent (named in the issue)"
   ],
   "first_date": "2026-11-12",
-  "last_date": "2026-11-12"
+  "last_date": "2026-12-31"
  },
  "solution": [
   {
@@ -180,114 +161,134 @@
    "kind": "verification",
    "what": "Decrypt audit, marking: the one unmarked departure, in the running text of reading_malen1.md, marked d'[H]ollande (signs: diollande); one header line added above the running text stating its marks. No letter changed; marked block untouched. v2_score (fr) hole rate 0.068 before, 0.070 after.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "transcription",
+   "what": "Both letters copied again and compared with a copy made without the key.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "reading",
+   "what": "Two signs added (w, z); both letters read to the end.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "verification",
+   "what": "The key with the two new signs was applied to the new copy: the output is the contributor's on every line. The code numbers count as holes; without them letter 1 has 159 of 163 and letter 2 all 92.",
+   "result": "worked"
   }
  ],
  "outcome": {
-  "class": "read in part",
-  "key": "partial",
+  "class": "read",
+  "key": "recovered",
   "method": "key recovered from ciphertext-only",
-  "method_basis": "No key or gloss. The key was found from a crib suggested by the clear 'Monsieur' and by word patterns, frozen, and tested on held-out passages of both letters. All 23 signs that occur have a value; the three code numbers (60, 59, 68) are not identified, so the key is recorded as partial.",
+  "method_basis": "The key was found on 12 November 2026 from the pattern of \"lambassadeur\" after the clear word \"Monsieur\" on page 2 of letter 1. Two rare signs, w and z, were added in December.",
+  "key_evidence": "The key of page 2, frozen, gave 54 of 55 legible words on the pages held back (12 November 2026).",
+  "key_file": [
+   "key_full.tsv"
+  ],
   "contribution": [
-   "transcription",
-   "key recovered"
+   "key recovered",
+   "transcription"
   ],
-  "fraction_read": 0.6,
-  "fraction_read_method": "estimated",
-  "fraction_read_source": "Letter 1 (about 30 of the about 49 cipher lines) read in part; of letter 2, the first 8 lines decoded only.",
+  "fraction_read": 0.9654,
+  "fraction_read_unit": "words",
+  "fraction_read_method": "measured",
+  "fraction_read_source": "251 of 260 cipher words (replay.tsv; holes in square brackets in reading_full.md).",
   "verification": [
-   "key confirms",
-   "historical consistency"
+   "statistical test",
+   "independent verification"
   ],
+  "validation": {
+   "date": "2026-12-31",
+   "verdict": "pass",
+   "notes": "Letter 2, in French and Dutch, comes out with the key found on letter 1."
+  },
   "provenance": "contributed",
   "credits": [
    {
-    "who": "lccompany",
+    "who": "jairemanuels",
     "role": "solution",
-    "note": "key found ciphertext-only, frozen and tested on held-out passages; letter 1 read in part",
-    "date": "2026-11-12"
+    "date": "2026-12-31",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5686",
+    "note": "jairemanuels, with an AI agent: new copies of both letters, two signs added to the key, the full reading and the translation."
    },
    {
     "who": "lccompany",
-    "role": "transcription",
-    "note": "letter 1 and the first lines of letter 2, from the Gelders Archief scans",
-    "date": "2026-11-12"
+    "role": "solution",
+    "date": "2026-11-12",
+    "note": "Set the first attempt: key found from letter 1, page 2, letter 1 read in part."
+   },
+   {
+    "who": "prizmic",
+    "role": "prior solution",
+    "note": "Mark Vladimir Prizmic, preprint, Zenodo 24182494 (v3): identified writer and recipient and read about 90% of the cipher of letter 1 and 75% of letter 2 (his figures)."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "the code numbers 59, 60 and 68",
+    "blocker": "open-codes",
+    "detail": "five places"
+   },
+   {
+    "item": "four faint signs",
+    "blocker": "illegible",
+    "detail": "foot of page 1 of letter 1"
+   },
+   {
+    "item": "year of letter 1",
+    "blocker": "workable",
+    "detail": "the news in the letter against dated events"
    }
   ],
   "texts": [
    {
-    "doc": "malen1",
-    "label": "Letter 1, 28 December (French)",
-    "transcription": "transcription_malen1.txt",
-    "decryption": "decryption_malen1.txt",
-    "reading": "reading_malen1.md",
-    "translation": "translation_malen1.md",
+    "doc": "letter1",
+    "label": "Letter 1, 28 December, no year",
+    "transcription": "transcription_full.txt",
+    "decryption": "decryption_full.txt",
+    "reading": "reading_full.md",
+    "translation": "translation_full.md",
+    "state": "read",
     "language": "fr",
-    "state": "read in part",
-    "summary": "The Jülich dispute will be settled only by arms; it is a mistake to think 60 or 59 will let themselves be crowned by 68; threats to break the truce do not frighten 'us', and 'our camp waits for nothing else'; the restitution of [Rees]; the embassies of the baron [Anholt] called inventions of 'those gentlemen of Holland'; the league of the marquis of Brandenburg; errands with the Spanish ambassador; a safe-conduct and letters of recommendation. Dated in cipher 'De Londres'.",
-    "note": "165 cipher words: 154 verbatim from the signs, 3 with a marked repair, 3 guesses, 5 holes (93.3%). The clear script was read only to place the cipher.",
+    "cipher_words": 167,
+    "holes": 8,
+    "read_share": 0.9521,
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5686 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-31",
+     "note": "Connected French. No person has checked it."
+    },
+    "summary": "The quarrel over Jülich will be settled only by arms; they threaten to break the Truce, but our camp waits for nothing else."
+   },
+   {
+    "doc": "letter2",
+    "label": "Letter 2, 21 October 1615",
+    "transcription": "transcription_full.txt",
+    "decryption": "decryption_full.txt",
+    "reading": "reading_full.md",
+    "translation": "translation_full.md",
+    "state": "read",
+    "language": "fr",
+    "cipher_words": 93,
+    "holes": 1,
+    "read_share": 0.9892,
     "reading_review": {
      "grade": "B",
-     "by": "independent AI language-model agent (blind review)",
-     "date": "2026-11-13",
-     "note": "The cipher passages form coherent French throughout, with holes and guesses marked and carried into the English; signs spot-checked on the scans for seven lines (about 200 signs, no value-changing disagreement), and check_marks.py, the held-out test and _check_reading.py (13 of 17 sentences clean on the running text) reproduced. Read in part: three names are guesses (Rees, Anholt, sieges), five words are holes, the clear script is provisional, and a second blind transcription is still open."
-    }
-   },
-   {
-    "doc": "malen2",
-    "label": "Letter 2, 21 October (French and Dutch): first cipher lines only",
-    "transcription": "transcription_malen2.txt",
-    "decryption": "decryption_malen2.txt",
-    "language": "fr",
-    "state": "decoded, not read",
-    "summary": "Opening: news passed to 'monsieur l'ambassadeur de 59', who will pay 12 florins a month to a person, provided he sends news every week. The Dutch passages are not yet transcribed.",
-    "note": "Only 8 of about 19 cipher lines transcribed (one pass); 36 of 37 words French in context with the frozen key."
+     "by": "PR review of #5686 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-31",
+     "note": "Connected French and Dutch; one date does not fit. No person has checked it."
+    },
+    "summary": "The ambassador of 59 will pay an informant 12 guilders a month for news every eight days, and he must not write tall tales."
    }
   ],
-  "key_file": [
-   "key.tsv",
-   "key_frozen.tsv"
-  ],
-  "gaps": [
-   {
-    "item": "Letter 2 Dutch cipher passages (scans 5-6)",
-    "blocker": "not-attempted",
-    "detail": "Not transcribed; the same key applies."
-   },
-   {
-    "item": "Independent blind transcription of letter 1",
-    "blocker": "not-attempted",
-    "detail": "X/C, Y/R and O/M splits made after the key hypothesis."
-   },
-   {
-    "item": "Faint signs at the right edge of letter 1 p. 1 (L02-L04)",
-    "blocker": "illegible",
-    "detail": "Faint on the image at full size; 3 holes."
-   },
-   {
-    "item": "The two heavy '&' signs of letter 1 (L22, L29)",
-    "blocker": "open-codes",
-    "detail": "Not in the alphabet; may be code signs; 2 holes."
-   },
-   {
-    "item": "Guessed names in letter 1: reses (Rees?), aneot (Anholt?), ciieges (sieges?)",
-    "blocker": "not-attempted",
-    "detail": "Not checked against other sources."
-   },
-   {
-    "item": "Code numbers 59, 60, 68",
-    "blocker": "open-codes",
-    "detail": "Not identified (letter 1: 4 occurrences of 3 distinct numbers; letter 2 so far: 59 once)."
-   },
-   {
-    "item": "Year of either letter",
-    "blocker": "not-attempted",
-    "detail": "The inventory gives 1615-1619."
-   },
-   {
-    "item": "Clear script of letter 1",
-    "blocker": "not-attempted",
-    "detail": "Read only to place the cipher; three points raised at the independent review (n'aurat de la difficulte; m'a faictes; practiques des de ces) not yet checked on the image."
-   }
-  ]
+  "first_break": false
  }
 }

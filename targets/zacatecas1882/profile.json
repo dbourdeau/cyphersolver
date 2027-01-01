@@ -542,6 +542,42 @@
     "image_quality": "good",
     "notes": "Copied from the image by the contributor's agent. Compared with the public scan in the review by an AI agent: the page and the clear copy. No person has checked it."
    }
+  },
+  {
+   "id": "11656 pp. 13-14",
+   "read": "read",
+   "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.4/11656, PDF pp. 13-14",
+   "date": "1882-01-12",
+   "year": 1882,
+   "country": "Mexico",
+   "route": "San Luis Potosí -> Mexico City",
+   "places": {
+    "from": "San Luis Potosí",
+    "to": "Mexico City"
+   },
+   "language": "Spanish",
+   "pages": 2,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "Clear text of the time: pp. 15-16.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 298,
+    "distinct": 54,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription_5679.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11656.pdf#page=13",
+    "image_quality": "good",
+    "notes": "Copied from the image by the contributor's agent. Not compared with the scan in the review. No person has checked it."
+   }
   }
  ],
  "system": {
@@ -642,6 +678,12 @@
    "kind": "verification",
    "what": "5 more telegram(s) (issue #5660) run through the key by script: 105 of 175 cipher words straight from the key, 69 more from the clear copies, 1 not settled.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "verification",
+   "what": "1 more telegram(s) (issue #5679) run through the key by script: 60 of 66 cipher words straight from the key, 6 more from the clear texts of the time, 0 holes.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -649,7 +691,10 @@
   "key": "recovered",
   "method": "key recovered based on adjacent plaintext",
   "method_basis": "Clear copies of the time in the same files.",
-  "key_file": "key.tsv",
+  "key_file": [
+   "key.tsv",
+   "key_5679.tsv"
+  ],
   "key_evidence": "B, C and D were each used in two telegrams, and the numbers learned in one give the other with at most 2 wrong; E, F and T rest on one telegram each and its clear copy.",
   "contribution": [
    "transcription",
@@ -689,10 +734,10 @@
    "verdict": "pass",
    "notes": "claimed per-occurrence score -2.342; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -2.998"
   },
-  "fraction_read": 0.9912,
+  "fraction_read": 0.9926,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "decode.py, decode_11965.py and decode_12358-59.py --check: 337 of 340 cipher words in fifteen telegrams; 248 straight from the keys, 89 more from the clear copies, 3 not settled.",
+  "fraction_read_source": "decode.py, decode_11965.py and decode_12358-59.py --check: 337 of 340 cipher words in fifteen telegrams; 248 straight from the keys, 89 more from the clear copies, 3 not settled. | With the telegrams added on 31 December 2026 (decode_5679.py --check: 66 of 66 cipher words): 403 of 406.",
   "provenance": "contributed",
   "credits": [
    {
@@ -752,6 +797,25 @@
     "who": "contemporary",
     "role": "key or decipherment used",
     "note": "Clear copies or solutions of the time in the same files (12358 p. 131; 12358 p. 148; 12358 p. 174; 12358 pp. 197-198; 12359 p. 57)."
+   },
+   {
+    "who": "tox5tox5",
+    "role": "solution",
+    "date": "2026-12-31",
+    "note": "The readings. With Claude (Anthropic); CC BY 4.0.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5679"
+   },
+   {
+    "who": "tox5tox5",
+    "role": "transcription",
+    "date": "2026-12-31",
+    "note": "Copies of the telegrams. With Claude (Anthropic); CC BY 4.0.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5679"
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "Clear copies and decipherments of the time in the files, for 11656 pp. 13-14."
    }
   ],
   "texts": [
@@ -1099,6 +1163,30 @@
      "reader_kind": "model",
      "date": "2026-12-31",
      "note": "Read in Spanish, clear and cipher together: the sense is clear, with gaps or doubtful words. Compared with the public scan in the review by an AI agent: the page and the clear copy. No person has checked it."
+    }
+   },
+   {
+    "doc": "11656 pp. 13-14",
+    "label": "12 January 1882, Guerra: the 11th Regiment is scattered",
+    "state": "read",
+    "language": "es",
+    "transcription": "transcription_5679.txt",
+    "decryption": "decryption_5679.txt",
+    "reading": "reading_5679.md",
+    "reading_section": "## 12 January 1882, Guerra: the 11th Regiment is scattered",
+    "cipher_markup": "**",
+    "translation": "translation_5679.md",
+    "summary": "Of the 11th Regiment only 89 men are in the town, so he cannot send a hundred to Tula de Tamaulipas.",
+    "cipher_words": 66,
+    "holes": 0,
+    "read_share": 1.0,
+    "note": "60 of 66 cipher words straight from the key, 6 more from the clear text of the time, 0 holes.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5679 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-31",
+     "note": "Read in Spanish, clear and cipher together: whole sentences. Not compared with the scan in the review. No person has checked it."
     }
    }
   ],

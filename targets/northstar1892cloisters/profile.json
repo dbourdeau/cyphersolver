@@ -1,0 +1,271 @@
+{
+ "schema_version": 1,
+ "target": "northstar1892cloisters",
+ "title": "Two personal notices headed CLOISTERS in The North Star (Darlington), 1892",
+ "documents": [
+  {
+   "id": "1892-01-01",
+   "read": "read",
+   "shelfmark": "The North Star (Darlington), Friday 1 January 1892, no. 3,420, p. 1, col. 2, Special Notices (Newspapers.com image 810574797)",
+   "year": 1892,
+   "date": "1 January 1892",
+   "country": "United Kingdom",
+   "route": "personal notice (CLOISTERS)",
+   "language": "English",
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment printed with the notice or found elsewhere."
+   },
+   "length": {
+    "tokens": 64,
+    "distinct": 19,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription_1892-01-01.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Newspapers.com Publisher Extra scan, image 810574797 (3005 x 4097 px; sources.tsv)",
+    "image_quality": "good",
+    "notes": "Two AI transcriptions from a 2x grayscale crop plus 4x pixel zoom of the native 3005 x 4097 px scan, the second completely blind (64/64 printed letters agreed; blind Pass 2 caught compositor exclamation mark ! in Smk!jsdas, confirmed crisp at 4x zoom; work/readers.tsv)."
+   }
+  },
+  {
+   "id": "1892-12-01",
+   "read": "read",
+   "shelfmark": "The North Star (Darlington), Thursday 1 December 1892, no. 3,706, p. 1, col. 2, Special Notices (Newspapers.com image 810588434)",
+   "year": 1892,
+   "date": "1 December 1892",
+   "country": "United Kingdom",
+   "route": "personal notice (CLOISTERS)",
+   "language": "English",
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment printed with the notice or found elsewhere."
+   },
+   "length": {
+    "tokens": 71,
+    "distinct": 18,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription_1892-12-01.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Newspapers.com Publisher Extra scan, image 810588434 (3054 x 3950 px; sources.tsv)",
+    "image_quality": "good",
+    "notes": "Two AI transcriptions from a 2x grayscale crop of the native 3054 x 3950 px scan, the second completely blind (71/71 = 100.0% exact letter agreement with zero visually ambiguous glyphs; work/readers.tsv)."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "Uniform backward Caesar shift by 8 (forward +18 mod 26: a -> s, b -> t, ..., h -> z, i -> a, ..., z -> r; decode +8 mod 26) used in two connected personal notices headed CLOISTERS in January and December 1892. Only the heading CLOISTERS.— stands in clear text; word division, capitalization, and closing periods are preserved.",
+  "symbol_kind": "letters",
+  "distinct_symbols": 20,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "word_division": "kept",
+  "doubled_letters": "written twice"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "Searched this repository's targets, open pull requests, and issues, local lead registers, and the web on 30 December 2026; no prior reading found.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Andrew Beling set the task and evidence rules and provided Newspapers.com access. AI agents searched, downloaded the native page scans, double-transcribed them (including a blind second pass and enlarged pixel checks), recovered the key from ciphertext alone, and ran all checks. No person has compared the letters with the scan yet.",
+  "tools": [
+   "Newspapers.com Publisher Extra",
+   "derive_key.py (this folder)",
+   "decode.py (this folder)",
+   "control.py (this folder)",
+   "docs/_replay.py",
+   "docs/_validate.py"
+  ],
+  "models": [
+   "AI agents (search, first transcription, blind second transcription, ciphertext-only key recovery, reading and verification)"
+  ],
+  "first_date": "2026-12-30",
+  "last_date": "2026-12-30"
+ },
+ "solution": [
+  {
+   "date": "2026-12-30",
+   "kind": "literature search",
+   "what": "Full-text search of Newspapers.com for Caesar-shifted personal-column terms and CLOISTERS located both 1892 notices in The North Star (Darlington) on 1 January and 1 December 1892.",
+   "result": "worked",
+   "technique": [
+    "exhaustive search"
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "transcription",
+   "what": "Two AI transcriptions of both native scans (images 810574797 and 810588434), the second completely blind (135/135 printed cipher letters agreed; blind Pass 2 caught compositor exclamation mark ! in Smk!jsdas, confirmed at 4x zoom; work/readers.tsv).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "hypothesis",
+   "what": "Non-circular exhaustive search (derive_key.py) over all 25 forward shifts and 26 reversed slides using the repository's general en-modern order-4 LM uniquely recovered shift_+8 (encrypt -8 / +18 mod 26) at -2.2622 vs runner-up shift_+21 at -7.0516.",
+   "result": "worked",
+   "technique": [
+    "exhaustive search",
+    "language-model scoring"
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "verification",
+   "what": "derive_key.py --check, decode.py --check, control.py (5,000 random-key trials, z=8.71, p=0.0002), and docs/_replay.py --check confirm 28 of 32 cipher words exact (87.5%, meeting the short-text floor on both 16-word notices with 2 slips each) and 132 of 135 printed cipher units exact (97.8%) with 0 unmarked differences.",
+   "result": "worked",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Statistical validation (docs/_validate.py): 135 tokens, 20 types, en-modern order 4: reading -2.262 per letter; random keys -7.166 (z 8.2); key annealed onto shuffled ciphertext best -3.948 (mean -4.109, z 13.9); annealer on the real text -3.673. Verdict: pass.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "Uniform backward Caesar shift by 8 (encrypt +18 / -8 mod 26; decode +8 mod 26) recovered from ciphertext alone via exhaustive search over all 25 forward shifts and 26 reversed-alphabet slides scored by the repository's general en-modern order-4 LM.",
+  "key_evidence": "28 of 32 cipher words (132 of 135 printed cipher units = 97.8%, 20 attested letter types) across two dated notices decode verbatim to coherent English sentences, with two clear compositor slips per notice (Rlsjl, Smk!jsdas; Twlmjfwv, Wfydsfy).",
+  "key_file": [
+   "key.tsv"
+  ],
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 0.875,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "decode.py --check and docs/_replay.py --check: 28 of 32 cipher words exact (87.5%, meeting the short-text floor on both 16-word notices with 2 print slips each) and 132 of 135 printed cipher units exact (97.8%; crisp image-only 24/32 = 75.0% words, 127/135 = 94.1% letters).",
+  "verification": [
+   "key confirms",
+   "statistical test"
+  ],
+  "provenance": "contributed",
+  "first_break": true,
+  "credits": [
+   {
+    "who": "ajbeling",
+    "role": "new cipher with solution",
+    "date": "2026-12-30",
+    "note": "Andrew Beling, with AI agents: discovery on Newspapers.com, blind-checked transcription, ciphertext-only key recovery, reading and verification."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "Four compositor slips (1892-01-01 Rlsjl -> [S]tart, Smk!jsdas -> Aus[t]ralia; 1892-12-01 Twlmjfwv -> [R]eturned, Wfydsfy -> Englan[d]; slips.tsv)",
+    "blocker": "needs-physical-access",
+    "detail": "All four printed sorts are crisp on the native scans; the original handwritten advertisement copies submitted to The North Star do not survive."
+   },
+   {
+    "item": "Six unattested cipher letters (b = plain j, c = plain k, h = plain p, i = plain q, p = plain x, u = plain c)",
+    "blocker": "no-key-material",
+    "detail": "None of these six plaintext letters occurs in the 135 printed cipher letters; their values follow directly from the uniform +8 shift rule."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "1892-01-01", "reading_review": {"grade": "A", "by": "PR review of #5767 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-31", "note": "I read the whole text against its decryption: connected English. 14 of 16 cipher words are sure, 2 holes (short text). Scan not compared."},
+    "label": "The North Star, 1 January 1892 (CLOISTERS)",
+    "transcription": "transcription_1892-01-01.txt",
+    "decryption": "decryption_1892-01-01.txt",
+    "reading": "reading_1892-01-01.md",
+    "language": "en",
+    "state": "read",
+    "read_share": 0.875,
+    "cipher_words": 16,
+    "holes": 2,
+    "floor_used": true,
+    "clear_markup": "{}",
+    "summary": "Announces departing for Australia on 1 February, bids farewell to the correspondent's love, and asks them to write.",
+    "note": "14 of 16 cipher words (87.5%, short-text floor: <40 words with 2 holes) and 63 of 64 printed cipher units (98.4%) exact; 2 compositor slips (Rlsjl -> [S]tart, Smk!jsdas -> Aus[t]ralia); crisp image-only 10/16 words (62.5%)."
+   },
+   {
+    "doc": "1892-12-01", "reading_review": {"grade": "A", "by": "PR review of #5767 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-31", "note": "I read the whole text against its decryption: connected English. 14 of 16 cipher words are sure, 2 holes (short text). Scan not compared."},
+    "label": "The North Star, 1 December 1892 (CLOISTERS)",
+    "transcription": "transcription_1892-12-01.txt",
+    "decryption": "decryption_1892-12-01.txt",
+    "reading": "reading_1892-12-01.md",
+    "language": "en",
+    "state": "read",
+    "read_share": 0.875,
+    "cipher_words": 16,
+    "holes": 2,
+    "floor_used": true,
+    "clear_markup": "{}",
+    "summary": "Eleven months later, announces having returned to England the previous day and longs to hear news from their darling.",
+    "note": "14 of 16 cipher words (87.5%, short-text floor: <40 words with 2 holes) and 69 of 71 printed cipher units (97.2%) exact; 2 compositor slips (Twlmjfwv -> [R]eturned, Wfydsfy -> Englan[d]); crisp image-only identical at 14/16 (87.5%)."
+   }
+  ],
+  "validation": {
+   "date": "2026-12-30",
+   "model": "en-modern",
+   "file": "validation.tsv",
+   "tokens": 135,
+   "types": 20,
+   "tokens_per_type": 6.75,
+   "score": -2.262,
+   "nulls": {
+    "random keys": {
+     "n": 200,
+     "mean": -7.166,
+     "sd": 0.596,
+     "max": -5.441,
+     "z": 8.2,
+     "p": 0.005
+    },
+    "shuffled refit": {
+     "n": 6,
+     "mean": -4.109,
+     "sd": 0.133,
+     "max": -3.948,
+     "z": 13.9,
+     "p": 0.1429
+    }
+   },
+   "power": -3.673,
+   "verdict": "pass",
+   "notes": "claimed per-occurrence score -2.262; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -3.673"
+  }
+ }
+}

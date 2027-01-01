@@ -1,0 +1,66 @@
+# Key of Pieter van Brederode's second cipher. sign, value, kind, source
+# A letter is written with one or two of its numbers and then its sign. decode.py takes the letter with the most votes; a tie = no sure value.
+# kind: number; sign; word; party (a sign for a party: the meaning is from the clear letters of August and September 1621, not used, a hole); open
+sign	value	kind	source
+10-12	a	number	three numbers a letter, in the order of the alphabet
+13-15	b	number	three numbers a letter, in the order of the alphabet
+16-18	c	number	three numbers a letter, in the order of the alphabet
+19-21	d	number	three numbers a letter, in the order of the alphabet
+22-24	e	number	three numbers a letter, in the order of the alphabet
+25-27	f	number	three numbers a letter, in the order of the alphabet
+28-30	g	number	three numbers a letter, in the order of the alphabet
+31-33	h	number	three numbers a letter, in the order of the alphabet
+34-36	i	number	three numbers a letter, in the order of the alphabet
+37-39	k	number	three numbers a letter, in the order of the alphabet
+40-42	l	number	three numbers a letter, in the order of the alphabet
+43-45	m	number	three numbers a letter, in the order of the alphabet
+46-48	n	number	three numbers a letter, in the order of the alphabet
+49-51	o	number	three numbers a letter, in the order of the alphabet
+52-54	p	number	three numbers a letter, in the order of the alphabet
+55-57	q	number	three numbers a letter, in the order of the alphabet
+58-60	r	number	three numbers a letter, in the order of the alphabet
+61-63	s	number	three numbers a letter, in the order of the alphabet
+64-66	t	number	three numbers a letter, in the order of the alphabet
+67-69	u	number	three numbers a letter, in the order of the alphabet; also v
+70-72	w	number	three numbers a letter, in the order of the alphabet
+73-75	x	number	three numbers a letter, in the order of the alphabet
+76-78	y	number	three numbers a letter, in the order of the alphabet
+79-81	z	number	three numbers a letter, in the order of the alphabet
+b	a	sign	letters of 1621
+e	b	sign	letters of 1621
+h	c	sign	letters of 1621
+m	d	sign	letters of 1621
+r	e	sign	letters of 1621
+y	f	sign	letter of 12 August 1623
+f	g	sign	letters of 1621
+o	h	sign	letters of 1621
+a	i	sign	letters of 1621
+d	l	sign	letters of 1621
+q	m	sign	letters of 1621
+ſ	n	sign	letters of 1621
+k	o	sign	letters of 1621
+v	p	sign	letters of 1621
+p	r	sign	letters of 1621
+3	s	sign	letters of 1621
+x	t	sign	letters of 1621
+1	u	sign	letters of 1621
+2	w	sign	letter of 12 August 1623
+c	y	sign	letters of 1621
+g	z	sign	letters of 1621
+w10	by	word	1623
+w16	compagnie	word	1623
+w20	de	word	1623
+w22	der	word	1623
+w30	en	word	1623
+w38	haere	word	three places of 1621, the order of the list and the clear letters
+w45	in	word	1623
+w59	onder	word	1623
+w69	sal	word	1623
+w78	te	word	1623
+w84	van	word	1623
+w94	waert	word	1623
+[:]]	the envoys	party	two dots and a bracket
+[+]	the princes of the Union	party	a cross with barred ends
+[L]	the States General	party	a low square open to the right
+[H]	the Protestant cantons of Switzerland	party	two joined uprights; 1623
+w119		open	past the end of the word list, perhaps a name

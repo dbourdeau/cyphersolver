@@ -75,7 +75,7 @@ def mechanical():
     return out
 
 def unmask(text, values):
-    """The names of two private people stand in the reading as <n> (n letters). They were compared letter by letter with
+    """The names of two private people and of their home villages stand in the reading as <n> (n letters). They were compared letter by letter with
     the key before they were masked (31 Dec 2026): exact. The letters are taken from the key output at that place."""
     out, pos = [], 0
     for part in re.split(r"(⟨\d+⟩)", text):

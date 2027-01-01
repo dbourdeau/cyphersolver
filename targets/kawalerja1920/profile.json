@@ -121,6 +121,35 @@
         "image_quality": "fair",
         "notes": "Copied by the contributor's AI tool (issue #5475). The review did not see the scan."
       }
+    },
+    {
+      "id": "664/1 p.96",
+      "read": "read in part",
+      "shelfmark": "CAW/WBH, Division II NDWP, I.301.8.664/1, PDF p. 96 (folio 95)",
+      "date": "30 December 1920",
+      "year": 1920,
+      "country": "Soviet Russia",
+      "route": "Rostov -> Sevastopol",
+      "language": "Russian",
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "partial": false
+      },
+      "length": {
+        "tokens": 73,
+        "unit": "code groups",
+        "measured": true,
+        "file": "more_2026-12/transcription.tsv"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://web.archive.org/web/20200703173143id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_664_1.pdf#page=96",
+        "image_quality": "fair",
+        "notes": "Copied by the contributor's AI tool and read again on the scan (issue #5718). The review did not see the scan."
+      }
     }
   ],
   "system": {
@@ -249,6 +278,15 @@
       "technique": [
         "key matching"
       ]
+    },
+    {
+      "date": "2026-12-31",
+      "kind": "sibling key",
+      "what": "664/1 p. 96, radiogram no. 320, deciphered with the unchanged key (issue #5718). The review ran all groups again: 33 of 42 cipher words exact.",
+      "result": "partial",
+      "technique": [
+        "key matching"
+      ]
     }
   ],
   "outcome": {
@@ -299,10 +337,10 @@
       "key confirms",
       "statistical test"
     ],
-    "fraction_read": 0.960784,
+    "fraction_read": 0.909722,
     "fraction_read_unit": "words",
     "fraction_read_method": "measured",
-    "fraction_read_source": "98 of 102 cipher words in the two counted messages: 55 of 58 (reading.md, telegram 3549) and 43 of 44 (more_2026-12/reading.md, catalogue 8531, seven of them from the Bureau's Russian text of the same message). 664/2 p. 27 and the sheets 665/1 p. 72 with 664/1 p. 137 are not counted.",
+    "fraction_read_source": "131 of 144 cipher words in the three counted messages: 55 of 58 (reading.md, telegram 3549), 43 of 44 (more_2026-12/reading.md, catalogue 8531, seven of them from the Bureau's Russian text of the same message) and 33 of 42 (664/1 p. 96). 664/2 p. 27 and the sheets 665/1 p. 72 with 664/1 p. 137 are not counted.",
     "credits": [
       {
         "who": "polish-cipher-bureau-1920",
@@ -349,6 +387,13 @@
         "date": "2026-12-30",
         "note": "665/1 p. 72 and 664/1 p. 137: joined the two sheets, transcription and reading (with Claude, Anthropic).",
         "source": "https://github.com/dbourdeau/cyphersolver/issues/5475"
+      },
+      {
+        "who": "tarruckwheeler",
+        "role": "new cipher with solution",
+        "date": "2026-12-30",
+        "note": "664/1 p. 96, radiogram no. 320: transcription and reading (with Claude, Anthropic).",
+        "source": "https://github.com/dbourdeau/cyphersolver/issues/5718"
       },
       {
         "who": "polish-cipher-bureau-1920",
@@ -457,6 +502,28 @@
           "date": "2026-12-30",
           "note": "The exact words make a connected report on typhus in troop trains; nearly half of the words have a wrong or lost figure."
         }
+      },
+      {
+        "doc": "664/1 p.96",
+        "label": "664/1 p. 96 · Radiogram no. 320 to the chief of naval forces · 30 December 1920",
+        "language": "ru",
+        "transcription": "more_2026-12/transcription.tsv",
+        "decryption": "more_2026-12/decryption.txt",
+        "state": "read in part",
+        "reading": "more_2026-12/reading.md",
+        "translation": "more_2026-12/translation.md",
+        "cipher_words": 42,
+        "holes": 9,
+        "read_share": 0.785714,
+        "summary": "Khvitsky asks from Mariupol for answers to telegrams 228, 2282 and 2524; signed by the naval specialist Levgovd.",
+        "note": "33 of 42 exact. The clear nr 374 after the cipher is service text and closes no hole.",
+        "reading_review": {
+          "grade": "A",
+          "by": "PR review of #5718 (AI agent, for the maintainers); not a person",
+          "reader_kind": "model",
+          "date": "2026-12-31",
+          "note": "A complete request with names, numbers and dates; the holes are single figures inside plain words."
+        }
       }
     ],
     "gaps": [
@@ -479,6 +546,11 @@
         "item": "665/1 p. 72 and 664/1 p. 137: 25 words and the lost beginning",
         "blocker": "illegible",
         "detail": "Figures are wrong, lost or cut off at the edge on the only known copy."
+      },
+      {
+        "item": "664/1 p. 96: nine words with a wrong or lost figure",
+        "blocker": "illegible",
+        "detail": "The figures are plain on the typed sheet, the slips are in the reception; no second copy was found in 664 parts 1-5 and 665 parts 1-4."
       }
     ]
   }
