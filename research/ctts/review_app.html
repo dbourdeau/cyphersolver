@@ -1,0 +1,355 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cipher check</title>
+<style>
+  :root { --bg:#f6f5f2; --card:#fff; --ink:#1f2328; --muted:#5f6670; --line:#d8d6d0; --accent:#2e6db4; --warn:#d9822b; --bad:#c23b3b; --ok:#2f8f5b; }
+  * { box-sizing: border-box; }
+  body { margin:0; font:16px/1.45 system-ui, -apple-system, "Segoe UI", sans-serif; background:var(--bg); color:var(--ink); }
+  header { position:sticky; top:0; z-index:5; background:var(--card); border-bottom:1px solid var(--line); padding:10px 16px; display:flex; gap:16px; align-items:center; flex-wrap:wrap; }
+  header b { font-size:17px; }
+  .bar { flex:1; min-width:160px; height:8px; background:#e8e6e1; border-radius:4px; overflow:hidden; }
+  .bar i { display:block; height:100%; background:var(--accent); width:0; transition:width .2s; }
+  .meta { color:var(--muted); font-size:14px; white-space:nowrap; }
+  main { display:grid; grid-template-columns: 1fr 250px; gap:16px; padding:16px; max-width:1400px; margin:0 auto; }
+  @media (max-width: 1150px) {
+    main { grid-template-columns: 1fr; }
+    aside { order: -1; }
+    aside .card { position: static; padding: 10px 14px; }
+    aside table, aside tbody { display: flex; flex-wrap: wrap; gap: 4px 14px; }
+    aside tr { display: flex; gap: 6px; }
+    aside td { border: 0; padding: 0; }
+    .keys { display: none; }
+  }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:18px; }
+  h1 { font-size:22px; margin:0 0 6px; }
+  .task { font-size:18px; margin:0 0 4px; }
+  .hint { color:var(--muted); margin:0 0 12px; }
+  .guess { display:inline-block; background:#fff6e8; border:1px solid #f0d3a8; border-radius:6px; padding:2px 8px; font-family:ui-monospace, Consolas, monospace; }
+  canvas.zoom { width:100%; border:1px solid var(--line); border-radius:6px; cursor:crosshair; touch-action:none; background:#eee; }
+  .row { display:flex; gap:10px; align-items:center; flex-wrap:wrap; margin-top:12px; }
+  button { font:inherit; padding:9px 16px; border-radius:8px; border:1px solid var(--line); background:#fff; cursor:pointer; }
+  button.primary { background:var(--accent); border-color:var(--accent); color:#fff; font-weight:600; }
+  button.danger { color:var(--bad); border-color:#e8b9b9; }
+  button:disabled { opacity:.45; cursor:default; }
+  input[type=text] { font:18px ui-monospace, Consolas, monospace; padding:7px 10px; border:2px solid var(--accent); border-radius:8px; width:160px; }
+  .sel { padding:10px 12px; background:#eef4fb; border-radius:8px; display:none; }
+  .sel.on { display:flex; }
+  aside .card { position:sticky; top:70px; }
+  aside h2 { font-size:15px; margin:0 0 8px; }
+  aside table { border-collapse:collapse; width:100%; font-size:14px; }
+  aside td { padding:3px 4px; border-bottom:1px solid #eee; vertical-align:top; }
+  aside td:first-child { font-family:ui-monospace, Consolas, monospace; font-weight:600; white-space:nowrap; }
+  .keys { font-size:13px; color:var(--muted); margin-top:10px; }
+  kbd { border:1px solid var(--line); border-bottom-width:2px; border-radius:4px; padding:0 5px; font-size:12px; background:#fafafa; }
+  .types { display:flex; flex-direction:column; gap:14px; }
+  .trow { border:1px solid var(--line); border-radius:8px; padding:10px; }
+  .tname { font:600 20px ui-monospace, Consolas, monospace; margin-right:10px; }
+  .tcount { color:var(--muted); font-size:14px; }
+  .crops { display:flex; flex-wrap:wrap; gap:8px; margin-top:8px; }
+  .crop { position:relative; border:2px solid transparent; border-radius:6px; cursor:pointer; background:#f3f2ee; }
+  .crop canvas { display:block; height:64px; }
+  .crop.bad { border-color:var(--bad); }
+  .crop .fix { position:absolute; left:0; right:0; bottom:-30px; display:none; }
+  .crop.bad .fix { display:block; }
+  .crop.bad { margin-bottom:30px; }
+  .crop .fix input { width:100%; font-size:14px; padding:3px 5px; border-width:1px; }
+  .toast { position:fixed; right:16px; bottom:16px; background:#1f2328; color:#fff; padding:8px 12px; border-radius:8px; font-size:14px; opacity:0; transition:opacity .3s; }
+  .toast.on { opacity:.92; }
+  ul.steps { margin:8px 0 0 20px; padding:0; }
+  ul.steps li { margin:4px 0; }
+</style>
+</head>
+<body>
+<header>
+  <b>Cipher check</b>
+  <div class="bar"><i id="bar"></i></div>
+  <span class="meta" id="pos"></span>
+  <span class="meta" id="timer">0:00</span>
+  <span class="meta" id="saved">not saved yet</span>
+</header>
+<main>
+  <section class="card" id="stage"></section>
+  <aside>
+    <div class="card">
+      <h2>How to write the signs</h2>
+      <table>
+        <tr><td>33</td><td>a plain number</td></tr>
+        <tr><td>25'</td><td>number with a small stroke above</td></tr>
+        <tr><td>97¨</td><td>number with two dots above</td></tr>
+        <tr><td>94‾</td><td>number with a bar above</td></tr>
+        <tr><td>4-</td><td>4 with a stroke through it</td></tr>
+        <tr><td>d</td><td>upright d</td></tr>
+        <tr><td>δ</td><td>d whose top curls back left</td></tr>
+        <tr><td>x, ll …</td><td>letter-like sign: write the letter</td></tr>
+        <tr><td>?</td><td>you can't tell</td></tr>
+      </table>
+      <div style="margin-top:6px;font-size:13px">Type <b>'</b> for the stroke. For ¨ ‾ δ use the buttons that appear under the label box.</div>
+      <div class="keys">
+        <kbd>Drag</kbd> on the picture: draw a box<br>
+        <kbd>Click</kbd> a box: select it<br>
+        <kbd>Delete</kbd>: delete selected box<br>
+        <kbd>Ctrl</kbd>+<kbd>Z</kbd>: undo<br>
+        <kbd>Enter</kbd>: next screen
+      </div>
+    </div>
+  </aside>
+</main>
+<div class="toast" id="toast"></div>
+<script>
+const S = { boxes: [], images: [], missed: [], imgs: {}, steps: [], i: 0, done: new Set(), undo: [], active: 0, last: Date.now(), dirty: false };
+const $ = (id) => document.getElementById(id);
+const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+const FLAG = (l) => /!split|!part/.test(l) || l === '_clear';
+const clean = (l) => l.replace(/!split|!part/g, '').trim();
+
+function toast(t) { const e = $('toast'); e.textContent = t; e.classList.add('on'); clearTimeout(e._t); e._t = setTimeout(() => e.classList.remove('on'), 1600); }
+
+// active-time clock: counts only while the page is visible and there was input in the last 90 s
+let lastInput = Date.now();
+['mousedown', 'keydown', 'pointermove'].forEach((ev) => addEventListener(ev, () => { lastInput = Date.now(); }, { passive: true }));
+setInterval(() => {
+  if (!document.hidden && Date.now() - lastInput < 90000) S.active += 1;
+  $('timer').textContent = Math.floor(S.active / 60) + ':' + String(S.active % 60).padStart(2, '0') + ' active';
+}, 1000);
+
+function snapshot() { S.undo.push(JSON.stringify(S.boxes)); if (S.undo.length > 100) S.undo.shift(); }
+function undo() { if (!S.undo.length) return; S.boxes = JSON.parse(S.undo.pop()); changed(); render(); toast('Undone'); }
+
+let saveT = null;
+function changed() { S.dirty = true; $('saved').textContent = 'saving…'; clearTimeout(saveT); saveT = setTimeout(save, 700); }
+async function save() {
+  if (!S.dirty) return;
+  S.dirty = false;
+  try {
+    const r = await fetch('/save', { method: 'POST', headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ images: S.images, boxes: S.boxes, done: [...S.done], seconds_active: S.active, step: S.i }) });
+    const j = await r.json();
+    $('saved').textContent = 'saved ✓ (' + j.signs + ' signs)';
+  } catch (e) { $('saved').textContent = 'NOT saved: is the server running?'; S.dirty = true; }
+}
+
+function labels() { return [...new Set(S.boxes.map((b) => clean(b.label)).filter((l) => l && !l.startsWith('_')))].sort(); }
+
+// ---------- steps ----------
+function buildSteps() {
+  const st = [{ kind: 'intro' }];
+  // flagged boxes, grouped when they sit next to each other on the same line (a number boxed digit by digit)
+  const line = (b) => Math.round((b.y + b.h / 2) / 120);       // rough text line, so that sorting goes left to right
+  const fl = S.boxes.filter((b) => FLAG(b.label)).sort((a, b) => a.img.localeCompare(b.img) || (line(a) - line(b)) || (a.x - b.x));
+  const groups = [];
+  for (const b of fl) {
+    const g = groups[groups.length - 1];
+    const adjacent = g && g.img === b.img && Math.abs((g.y + g.h / 2) - (b.y + b.h / 2)) < 60 && b.x - (g.x + g.w) < 60;
+    if (adjacent && g.labels.every((l) => l.includes('!part')) && b.label.includes('!part') && g.w < 400) {
+      const x1 = Math.max(g.x + g.w, b.x + b.w), y1 = Math.max(g.y + g.h, b.y + b.h);
+      g.x = Math.min(g.x, b.x); g.y = Math.min(g.y, b.y); g.w = x1 - g.x; g.h = y1 - g.y; g.labels.push(b.label);
+    } else groups.push({ img: b.img, x: b.x, y: b.y, w: b.w, h: b.h, labels: [b.label] });
+  }
+  for (const g of groups) st.push({ kind: 'fix', id: 'f:' + g.img + ':' + Math.round(g.x) + ':' + Math.round(g.y), ...g });
+  S.missed.forEach((m, k) => st.push({ kind: 'missed', id: 'm:' + k, ...m }));
+  // symbol types, most frequent first, a few per screen
+  const counts = {};
+  S.boxes.forEach((b) => { if (!FLAG(b.label)) counts[b.label] = (counts[b.label] || 0) + 1; });
+  const names = Object.keys(counts).sort((a, b) => counts[b] - counts[a] || a.localeCompare(b));
+  for (let k = 0; k < names.length; k += 6) st.push({ kind: 'types', id: 't:' + names.slice(k, k + 6).join('|'), names: names.slice(k, k + 6) });
+  st.push({ kind: 'end' });
+  S.steps = st.filter((s) => !s.id || !S.done.has(s.id));
+  if (S.steps.length < st.length && S.steps.length > 2) S.steps[0] = { kind: 'intro', resume: st.length - S.steps.length };
+}
+
+function go(d) {
+  const s = S.steps[S.i];
+  if (d > 0 && s && s.id) S.done.add(s.id);
+  S.i = Math.max(0, Math.min(S.steps.length - 1, S.i + d));
+  // a fix screen whose orange boxes were already dealt with on an earlier screen is skipped
+  const stale = (t) => t.kind === 'fix' && !S.boxes.some((b) => b.img === t.img && FLAG(b.label) &&
+    b.x < t.x + t.w && b.x + b.w > t.x && b.y < t.y + t.h && b.y + b.h > t.y);
+  while (S.steps[S.i] && stale(S.steps[S.i]) && S.i > 0 && S.i < S.steps.length - 1) {
+    S.done.add(S.steps[S.i].id); S.i += d > 0 ? 1 : -1;
+  }
+  S.sel = null; changed(); render(); scrollTo(0, 0);
+}
+
+function render() {
+  const s = S.steps[S.i];
+  const n = S.steps.length - 2;
+  $('bar').style.width = (100 * S.i / (S.steps.length - 1)) + '%';
+  $('pos').textContent = s.kind === 'intro' ? '' : s.kind === 'end' ? 'finished' : 'screen ' + S.i + ' of ' + n;
+  ({ intro: renderIntro, fix: renderZoom, missed: renderZoom, types: renderTypes, end: renderEnd })[s.kind](s);
+}
+
+function renderIntro(s) {
+  const nf = S.steps.filter((x) => x.kind === 'fix').length, nm = S.steps.filter((x) => x.kind === 'missed').length, nt = S.steps.filter((x) => x.kind === 'types').length;
+  $('stage').innerHTML = `
+    <h1>Check the computer's reading of page 1</h1>
+    <p>A model drew a box around every cipher sign on the page and guessed what each sign is. Your job is to correct it, one small screen at a time. Everything saves automatically.</p>
+    <ul class="steps">
+      <li><b>${nf} screens: fix a box.</b> The model drew a box around two signs, or only part of one. You delete it and draw the right box.</li>
+      <li><b>${nm} screens: a sign without a box.</b> If you see one, draw a box around it.</li>
+      <li><b>${nt} screens: check the signs side by side.</b> Each row shows every sign the model gave the same name. Click any that don't match.</li>
+    </ul>
+    ${s.resume ? `<p class="hint">Welcome back: ${s.resume} screens are already done.</p>` : ''}
+    <div class="row"><button class="primary" id="start">Start</button></div>`;
+  $('start').onclick = () => go(1);
+}
+
+function renderEnd() {
+  const left = S.boxes.filter((b) => FLAG(b.label)).length;
+  $('stage').innerHTML = `
+    <h1>Done</h1>
+    <p>${S.boxes.length} signs in ${labels().length} kinds, ${Math.round(S.active / 60)} minutes of active time.</p>
+    ${left ? `<p style="color:var(--warn)">${left} boxes are still marked as needing a fix. Use Back to find them.</p>` : '<p>No boxes are left marked for fixing.</p>'}
+    <p class="hint">The corrections are saved in the CTTS project, so it also opens in CTTS. Tell Claude you're finished.</p>
+    <div class="row"><button id="back">Back</button></div>`;
+  $('back').onclick = () => go(-1);
+  save();
+}
+
+// ---------- zoom screen: fix a box / missed sign ----------
+function renderZoom(s) {
+  const fix = s.kind === 'fix';
+  const lab = s.labels ? s.labels.join(', ') : s.label;
+  let task, hint;
+  if (fix && s.labels.every((l) => l === '_clear')) {
+    task = 'This box is French words, not cipher.'; hint = 'Click the orange box and press <kbd>Delete</kbd> (or the Delete button). Then Next.';
+  } else if (fix && s.labels.some((l) => l.includes('!split'))) {
+    task = 'The orange box holds more than one sign.'; hint = 'Click it and press Delete. Then drag a new box around <b>each</b> sign and type what it is. Marks above a number go inside its box.';
+  } else if (fix) {
+    task = 'The orange box (or boxes) hold only part of a sign.'; hint = 'Delete them, then drag <b>one</b> box around the whole sign, including any mark above it, and type what it is.';
+  } else {
+    task = 'The model thinks a sign here has no box.'; hint = 'If you see a sign without a box, drag a box around it and type what it is. If every sign already has a box, just press Next.';
+  }
+  $('stage').innerHTML = `
+    <p class="task"><b>${task}</b></p>
+    <p class="hint">${hint} Model's guess: <span class="guess">${esc(lab)}</span><br>To change what a box says, click it and edit the name in the box below the picture.</p>
+    <canvas class="zoom" id="cv"></canvas>
+    <div class="sel" id="selbar">
+      <span>Selected box is:</span> <input type="text" id="lab" list="labs" autocomplete="off">
+      <button data-ins="¨">add ¨</button><button data-ins="‾">add ‾</button><button data-ins="δ">δ</button>
+      <button class="danger" id="del">Delete box</button>
+    </div>
+    <datalist id="labs">${labels().map((l) => `<option value="${esc(l)}">`).join('')}</datalist>
+    <div class="row">
+      <button id="back">Back</button>
+      <button id="undo">Undo</button>
+      <span style="flex:1"></span>
+      <button class="primary" id="next">Looks right, next</button>
+    </div>`;
+  const cv = $('cv'), im = S.imgs[s.img];
+  const pad = 320, R = { x: Math.max(0, s.x - pad), y: Math.max(0, s.y - 150) };
+  R.w = Math.min(im.naturalWidth, s.x + s.w + pad) - R.x; R.h = Math.min(im.naturalHeight, s.y + s.h + 150) - R.y;
+  const W = Math.min(1100, cv.parentElement.clientWidth - 36); const sc = W / R.w;
+  cv.width = W; cv.height = R.h * sc;
+  const toImg = (e) => { const r = cv.getBoundingClientRect(); return { x: R.x + (e.clientX - r.left) * (cv.width / r.width) / sc, y: R.y + (e.clientY - r.top) * (cv.height / r.height) / sc }; };
+  const inR = (b) => b.img === s.img && b.x + b.w > R.x && b.x < R.x + R.w && b.y + b.h > R.y && b.y < R.y + R.h;
+  let drag = null;
+  function draw() {
+    const c = cv.getContext('2d');
+    c.drawImage(im, R.x, R.y, R.w, R.h, 0, 0, cv.width, cv.height);
+    for (const b of S.boxes.filter(inR)) {
+      const f = FLAG(b.label), sel = b === S.sel;
+      c.lineWidth = sel ? 4 : f ? 3 : 2;
+      c.strokeStyle = sel ? '#2e6db4' : f ? '#d9822b' : 'rgba(40,140,90,.85)';
+      c.strokeRect((b.x - R.x) * sc, (b.y - R.y) * sc, b.w * sc, b.h * sc);
+      c.font = 'bold 15px Consolas, monospace'; c.fillStyle = c.strokeStyle;
+      c.fillText(clean(b.label) || '?', (b.x - R.x) * sc + 2, (b.y - R.y) * sc - 4);
+    }
+    if (!fix) { c.setLineDash([6, 5]); c.strokeStyle = '#c23b3b'; c.lineWidth = 2; c.strokeRect((s.x - R.x) * sc, (s.y - R.y) * sc, s.w * sc, s.h * sc); c.setLineDash([]); }
+    if (drag && drag.moved) { c.strokeStyle = '#2e6db4'; c.lineWidth = 2; const a = drag.a, b = drag.b; c.strokeRect((Math.min(a.x, b.x) - R.x) * sc, (Math.min(a.y, b.y) - R.y) * sc, Math.abs(b.x - a.x) * sc, Math.abs(b.y - a.y) * sc); }
+  }
+  function select(b, typing) {
+    S.sel = b; const bar = $('selbar');
+    if (b) {
+      bar.classList.add('on'); $('lab').value = clean(b.label) === '_clear' ? '' : clean(b.label);
+      if (typing) { $('lab').focus(); $('lab').select(); } else $('lab').blur();
+    } else bar.classList.remove('on');
+    draw();
+  }
+  cv.onpointerdown = (e) => { cv.setPointerCapture(e.pointerId); const p = toImg(e); drag = { a: p, b: p, moved: false }; };
+  cv.onpointermove = (e) => { if (!drag) return; drag.b = toImg(e); if (Math.abs(drag.b.x - drag.a.x) + Math.abs(drag.b.y - drag.a.y) > 8) drag.moved = true; draw(); };
+  cv.onpointerup = (e) => {
+    if (!drag) return; const p = toImg(e), d = drag; drag = null;
+    if (d.moved) {
+      const b = { img: s.img, x: Math.min(d.a.x, p.x), y: Math.min(d.a.y, p.y), w: Math.abs(p.x - d.a.x), h: Math.abs(p.y - d.a.y), label: '?' };
+      if (b.w < 6 || b.h < 6) { draw(); return; }
+      snapshot(); S.boxes.push(b); changed(); select(b, true); toast('Box added: now type what the sign is, then press Enter');
+    } else {
+      const hit = S.boxes.filter(inR).filter((b) => p.x >= b.x && p.x <= b.x + b.w && p.y >= b.y && p.y <= b.y + b.h).sort((a, b) => a.w * a.h - b.w * b.h)[0];
+      select(hit || null);
+    }
+  };
+  $('lab').oninput = () => { if (!S.sel) return; snapshot(); S.sel.label = $('lab').value.trim() || '?'; changed(); draw(); };
+  $('lab').onkeydown = (e) => { if (e.key === 'Enter' || e.key === 'Escape') { e.preventDefault(); select(null); } e.stopPropagation(); };
+  document.querySelectorAll('[data-ins]').forEach((bt) => bt.onclick = () => { const l = $('lab'); l.value = bt.dataset.ins === 'δ' ? 'δ' : l.value.replace(/[¨‾]$/, '') + bt.dataset.ins; l.oninput(); l.focus(); });
+  $('del').onclick = () => { if (!S.sel) return; snapshot(); S.boxes = S.boxes.filter((b) => b !== S.sel); changed(); select(null); toast('Box deleted'); };
+  $('back').onclick = () => go(-1); $('undo').onclick = undo;
+  $('next').onclick = () => {
+    const still = S.boxes.filter(inR).filter((b) => FLAG(b.label) && b.x < s.x + s.w && b.x + b.w > s.x).length;
+    if (still && !s.warned) {
+      s.warned = true;
+      $('next').textContent = 'Skip it, next';
+      toast('An orange box is still here. Fix it, or press Next again to skip.');
+      return;
+    }
+    go(1);
+  };
+  draw();
+}
+
+// ---------- types screen ----------
+function renderTypes(s) {
+  $('stage').innerHTML = `
+    <p class="task"><b>Each row should show the same sign.</b></p>
+    <p class="hint">Click any picture that does <b>not</b> match the name of its row, then type what it really is (or <span class="guess">delete</span> if it isn't a sign). If every row looks right, press Next.</p>
+    <datalist id="labs">${labels().map((l) => `<option value="${esc(l)}">`).join('')}<option value="delete"></datalist>
+    <div class="types" id="types"></div>
+    <div class="row"><button id="back">Back</button><span style="flex:1"></span><button class="primary" id="next">All rows look right, next</button></div>`;
+  const wrap = $('types');
+  for (const name of s.names) {
+    const items = S.boxes.filter((b) => b.label === name);
+    const row = document.createElement('div'); row.className = 'trow';
+    row.innerHTML = `<span class="tname">${esc(name)}</span><span class="tcount">${items.length} sign${items.length > 1 ? 's' : ''}</span><div class="crops"></div>`;
+    const crops = row.querySelector('.crops');
+    for (const b of items) {
+      const d = document.createElement('div'); d.className = 'crop';
+      const c = document.createElement('canvas'); const m = 6, im = S.imgs[b.img];
+      const sw = b.w + 2 * m, sh = b.h + 2 * m; c.height = 64; c.width = Math.max(30, Math.round(64 * sw / sh));
+      c.getContext('2d').drawImage(im, b.x - m, b.y - m, sw, sh, 0, 0, c.width, c.height);
+      const fx = document.createElement('div'); fx.className = 'fix';
+      fx.innerHTML = '<input type="text" list="labs" placeholder="really is…">';
+      d.append(c, fx); crops.append(d);
+      c.onclick = () => { d.classList.toggle('bad'); if (d.classList.contains('bad')) fx.querySelector('input').focus(); };
+      const inp = fx.querySelector('input');
+      inp.onkeydown = (e) => e.stopPropagation();
+      inp.onchange = () => {
+        const v = inp.value.trim(); if (!v) return; snapshot();
+        if (v === 'delete') { S.boxes = S.boxes.filter((x) => x !== b); d.remove(); toast('Deleted'); }
+        else { b.label = v; d.style.opacity = .35; toast('Moved to ' + v); }
+        changed();
+      };
+    }
+    wrap.append(row);
+  }
+  $('back').onclick = () => go(-1); $('next').onclick = () => go(1);
+}
+
+addEventListener('keydown', (e) => {
+  if (e.target.tagName === 'INPUT') return;
+  if ((e.ctrlKey || e.metaKey) && e.key === 'z') { e.preventDefault(); undo(); }
+  else if ((e.key === 'Delete' || e.key === 'Backspace') && S.sel) { e.preventDefault(); $('del') && $('del').click(); }
+  else if (e.key === 'Enter') { const n = $('next') || $('start'); n && n.click(); }
+});
+addEventListener('beforeunload', () => { if (S.dirty) navigator.sendBeacon && save(); });
+
+(async function init() {
+  const d = await (await fetch('/project')).json();
+  Object.assign(S, { boxes: d.boxes, images: d.images, missed: d.missed, done: new Set(d.done || []) });
+  await Promise.all(d.images.map((n) => new Promise((ok) => { const im = new Image(); im.onload = ok; im.src = '/img/' + n; S.imgs[n] = im; })));
+  buildSteps(); S.dirty = false; render();
+})();
+</script>
+</body>
+</html>
