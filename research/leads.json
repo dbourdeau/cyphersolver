@@ -4789,17 +4789,17 @@
    "counted": true,
    "year": 1681,
    "date": "15 Oct 1681",
-   "title": "Sir Leoline Jenkins to Ormond: Post Office passage in numerical cipher, only partly interpreted by the editor",
-   "correspondents": "Sir Leoline Jenkins (Secretary of State) → James Butler, Duke of Ormond",
-   "place": "Whitehall",
+   "title": "Anonymous letter to Ormond in a counterfeit hand: passage in numerical cipher, partly interpreted by the editor and by S. Tomokiyo",
+   "correspondents": "Anonymous ('counterfeit hand') → James Butler, Duke of Ormond",
+   "place": "London",
    "language": "English",
    "region": "England",
    "period": "1651-1700",
    "shelfmark": "Kilkenny Castle MSS / Ormonde papers (now NLI), Calendar of the Manuscripts of the Marquess of Ormonde, K.P., new series vol. VI (HMC 1911), pp. 192-193",
    "folio_note": "About 55 number groups (e.g. '553 . 184 . 254 . 278 ...') printed in the calendar; 'the words printed in italics are a partial interpretation of the following cipher'",
    "cls": "B",
-   "status": "Calendar prints the figures and a partial interpretation. The Longford-Ormond cipher key (Mrs Lomas) is printed in the volume Introduction p. xix but the editor notes 'figures uninterpreted' elsewhere (p. 210: 1132).",
-   "why": "Irish Post Office and revenue-farm affairs in Ormond's lord-lieutenancy; a printed ciphertext with a printed partial key.",
+   "status": "Calendar prints the figures and a partial interpretation. The Longford-Ormond cipher key (Mrs Lomas) is printed in the volume Introduction p. xix but the editor notes 'figures uninterpreted' elsewhere (p. 210: 1132). S. Tomokiyo prints a table for it (charlesii2.htm, 'Anonymous (1681)'). Alex4DB (issue #5960) shows that the editor's second gap is not a gap ('brothers') and that the names stand 10 below those of the Longford key. Brice Dudout had told us in October 2026 that the letter is anonymous.",
+   "why": "A report to Ormond on his enemies at court; a printed ciphertext with a printed partial interpretation.",
    "importance": 2,
    "solvability": 4,
    "difficulty": 1,
@@ -4825,13 +4825,13 @@
     "by": "claude vetting batch 16",
     "seen": {
      "kind": "transcription",
-     "where": "https://archive.org/details/cu31924091754089 (archive.org OCR of HMC Ormonde n.s., read in context 29 Oct 2026): Jenkins to Ormond, Whitehall 15 Oct 1681, footnote.",
+     "where": "https://archive.org/details/cu31924091754089 (archive.org OCR of HMC Ormonde n.s., read in context 29 Oct 2026): anonymous letter to Ormond, London 15 Oct 1681, footnote.",
      "extent": "About 63 figures in one run (553, 184, 254 ... up to 2001), printed in the footnote.",
      "cipher": "Footnote: 'The words printed in italics are a partial interpretation of the following cipher' followed by the figures; the text is a Post Office passage. So an editor's partial reading exists in print, with the figures given."
     },
     "prior_art": {
      "decode": "Repo DECODE dumps searched via known.py on Ormond, Jenkins, Longford: no DECODE record for this letter.",
-     "tomokiyo": "A cryptiana search for Jenkins/Ormond 1681 returned nothing; Tomokiyo's Ormond-Longford 1680 reconstruction is used in targets/ormond1678.",
+     "tomokiyo": "charlesii2.htm, section 'Anonymous (1681) (THE=520)': a table for this letter.",
      "lasry": "No Lasry paper or GL.htm entry on this letter known to the repo (known.py) or found by web search.",
      "edition": "HMC Ormonde n.s. prints the figures and the editor's partial interpretation (italics, not visible in the OCR).",
      "literature": "Web search (Jenkins Ormonde 1681 cipher Post Office) found only NLI Ormonde catalogue records; no study of the cipher."
@@ -4839,7 +4839,7 @@
     "key_check": "Ormond-Longford 1680 key (HMC n.s. v pp. 454 ff.; used in targets/ormond1678) has figures only to about 840 and this run reaches 2001 and 1074, so it is a different, larger code; not held, not applied.",
     "duplicates": "known.py on Ormond, Jenkins, Longford, Ormonde: targets/ormond1678 (a different 1678 passage) and catalogue 353 only; no duplicate of this 1681 passage.",
     "verdict": "partly_read",
-    "closed": "The HMC editor prints a partial interpretation of the 63 figures; the rest needs a Jenkins-Ormond 1681 key that is not held or in print."
+    "closed": "The HMC editor prints a partial interpretation of the 63 figures; S. Tomokiyo's table covers most of the rest; 17 or fewer numbers are open."
    }
   },
   {
@@ -37636,7 +37636,7 @@
    "shelfmark": "BNE Mss/2408-2409 (2 vols.); BDH bdh0000010219",
    "folio_note": "Folios approximate unless read. Pairs with a period clear in vol. 1 (Mss/2408): Monterrey, Brussels 30 Mar 1674, ff. 190-191v and a second ciphered copy, with 'Copia de carta de S.E. ... [desci]frada por el Duque, Brujas a 1.o de abril 1674' (ff. 192-193v, read); Monterrey, Brussels 8 Apr 1674 (clear f. 249, read) and 14 Apr 1674 ('Copia de carta ...'); Monterrey, Aranjuez 8 May 1675, clear in the margin (f. 139v); Constable, Madrid 11 Sep 1675, separate translation (f. 118, read). Borja, Madrid 1679 (both vols.): marginal glosses on part of the blocks only (about 15-30 % of the cipher). Ciphered with no clear seen: Monterrey 1674 (about ff. 175-177, 247-248, 260-263, 273-288, 330-338), Constable (vol. 1 f. 50; vol. 2 ff. 66, 79, 100-101, 107, 113-114 and two long runs), Monterrey 1675 (ff. 147-149), Borja 20 Dec 1673 (vol. 2 ff. 1-3) and 1679 (vol. 1 ff. 375-377). Group counts are rough visual estimates.",
    "cls": "A",
-   "status": "From the printed BNE Inventario general. Views checked on thumbnails and close-ups, 4 Nov 2026. The pairs listed in folio_note are period decipherments or translations (existing). Four systems, none of them the one of Mss/2043: Monterrey, Brussels 1674 (numbers 1-3 digits with isolated letter-signs, struck-through numbers probably nulls); Constable, Madrid 1673-75 (1-2 digit numbers with vowel-consonant digraphs); Monterrey, Madrid/Aranjuez 1675 (numbers with written syllables); Borja, Madrid 1673 and 1679 (dotted numbers with a nomenclator in thousands). The Inventario's 'Monterrey 1674 (siege of Oudenaarde) con su traduccion', 'Borja 18 Apr 1679 con su traduccion' and 'Constable 25 Oct 1673 con su traduccion' were not found as such. Rough extent left in cipher with no clear seen: 5,000-7,000 groups (Monterrey 1674), 3,000-4,000 (Constable), about 700 (Monterrey 1675), about 1,300 (Borja). No key built yet.",
+   "status": "From the printed BNE Inventario general. Views checked on thumbnails and close-ups, 4 Nov 2026. The pairs listed in folio_note are period decipherments or translations (existing). Four systems, none of them the one of Mss/2043: Monterrey, Brussels 1674 (numbers 1-3 digits with isolated letter-signs, struck-through numbers probably nulls); Constable, Madrid 1673-75 (1-2 digit numbers with vowel-consonant digraphs); Monterrey, Madrid/Aranjuez 1675 (numbers with written syllables); Borja, Madrid 1673 and 1679 (dotted numbers with a nomenclator in thousands). The Inventario's 'Monterrey 1674 (siege of Oudenaarde) con su traduccion', 'Borja 18 Apr 1679 con su traduccion' and 'Constable 25 Oct 1673 con su traduccion' were not found as such. Rough extent left in cipher with no clear seen: 5,000-7,000 groups (Monterrey 1674), 3,000-4,000 (Constable), about 700 (Monterrey 1675), about 1,300 (Borja). No key built yet. 1 Jan 2027: Letter of Don Juan José de Austria, 23 Oct 1677 (Mss/2415 ff. 73-74), read in targets/falces1678 (issue #5923). Six more of his letters in Mss/2415 ff. 9r-41r have decipherments of the time.",
    "why": "The Madrid court and the governor in Brussels writing in cipher during the Dutch War (1673-79); the period translations can give four keys for the letters left unread.",
    "importance": 4,
    "solvability": 4,
@@ -62010,7 +62010,7 @@
    "shelfmark": "BNE Mss/2408-2409, Francisco de Borja's cipher letters (vol. 2 ff. 1-3, 20 Dec 1673; vol. 1 ff. 375-377, 1679)",
    "folio_note": "Folios approximate (from the 4 Nov 2026 thumbnail pass of lead 2253). Borja, Madrid 1679 (both vols.): marginal glosses on part of the blocks only (about 15-30 % of the cipher). Ciphered with no clear seen: 20 Dec 1673 (vol. 2 ff. 1-3) and 1679 (vol. 1 ff. 375-377); about 1,300 groups (rough visual estimate). The Inventario's 'Borja 18 Apr 1679 con su traducción' was not found as such.",
    "cls": "A",
-   "status": "Re-issued on 3 Dec 2026 from lead 2253 (Brice Dudout, 4 Nov 2026, issue #254), closed partly_read on 6 Nov 2026 with the one-key note that its four systems should go back as four leads. This row is Borja's system (dotted numbers with a nomenclator in thousands). The partial marginal glosses of 1679 are key material for the unglossed blocks and the 1673 letter, if the 1673 letter is in the same key (not checked). No key built; not vetted.",
+   "status": "Re-issued on 3 Dec 2026 from lead 2253 (Brice Dudout, 4 Nov 2026, issue #254), closed partly_read on 6 Nov 2026 with the one-key note that its four systems should go back as four leads. This row is Borja's system (dotted numbers with a nomenclator in thousands). The partial marginal glosses of 1679 are key material for the unglossed blocks and the 1673 letter, if the 1673 letter is in the same key (not checked). No key built; not vetted. 1 Jan 2027: Four letters and a petition in this cipher are read in targets/borja1675 (Carlos Ortega, issues #5897, #5924, #5926, #5929, #5935, 1 Jan 2027; first values by Andrew Beling, 7 Dec 2026). Still to try with the full table: the letter of 20 Dec 1673 (Mss/2409 ff. 1-3; seven short spans read by Beling) and the letters with no translation named, Mss/2409 ff. 115, 209, 244 and Mss/2410 f. 171. Use the merge script (--close), not a hand edit.",
    "why": "A third correspondent of the governor writing in cipher from Madrid at the end of the Dutch War; the partial period glosses can seed a key for the unglossed blocks.",
    "importance": 3,
    "solvability": 3,
