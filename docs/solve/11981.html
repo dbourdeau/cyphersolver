@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <base href="../">
-<title>No. 11981: Frédéric Perrenot de Champagney to the Constable of Castile, Dole, 29 September 1595: letter partly in cipher — help solve it</title>
+<title>No. 11981: Frédéric Perrenot de Champagney to the Constable of Castile, Dole, 29 September 1595: letter partly in cipher</title>
 <link rel="canonical" href="https://cyphersolver.com/solve/11981.html">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Cyphersolver">
@@ -53,14 +53,14 @@
 </div>
 
 <section class="hero solve">
-  <p class="kicker"><a href="catalogue.html">Unsolved Catalogue</a> · no. 11981 · class B · priority 5.9 · open</p>
+  <p class="kicker"><a href="catalogue.html">Unsolved Catalogue</a> · no. 11981 · class B · priority 5.9 · solved in part</p>
   <h1>Frédéric Perrenot de Champagney to the Constable of Castile, Dole, 29 September 1595: letter partly in cipher</h1>
   <p class="sub">Granvelle's brother reports on the defence of Franche-Comté during Henri IV's invasion of 1595.</p>
   <dl class="facts">
     <dt>Date</dt><dd>29 September 1595</dd>
     <dt>Correspondents</dt><dd>Frédéric Perrenot, lord of Champagney -&gt; Juan Fernández de Velasco, Constable of Castile, duke of Frías</dd>
     <dt>Place</dt><dd>Dole</dd>
-    <dt>Language</dt><dd>French or Spanish (not stated)</dd>
+    <dt>Language</dt><dd>Spanish</dd>
     <dt>Held at</dt><dd>Madrid, Biblioteca Nacional de España, Mss/776 · Item 58, fol. 138</dd>
     <dt>Images</dt><dd><a href="https://archive.org/details/invgenmss02_202610" rel="noopener">Printed inventory, archive.org</a></dd>
   </dl>
@@ -84,25 +84,26 @@ THE CIPHER
   Date:           29 September 1595
   Correspondents: Frédéric Perrenot, lord of Champagney -&gt; Juan Fernández de Velasco, Constable of Castile, duke of Frías
   Place:          Dole
-  Language:       French or Spanish (not stated) (expected)
+  Language:       Spanish (expected)
   Held at:        Madrid, Biblioteca Nacional de España, Mss/776; Item 58, fol. 138
   Images/records:
     - Printed inventory, archive.org: https://archive.org/details/invgenmss02_202610
 
 WHAT IS KNOWN
-  Status: Known only from the printed description, which says: "58. Carta de F[ederico] Granuelle Ferrenot al Condestable de Castilla, Duque de Frías, parte en cifra, dándole cuenta de que el Conde Varras ha pedido municiones al Señor de Vileneufue. Dola 29 de septiembre 1595 (fol. 138).". No decipherment is mentioned there. The original was not seen.
-  Outcome so far: not yet attempted by the project
+  Status: Read in part by Carlos Ortega (issue #5978), targets/champagney1595: 30 of 46 cipher words in three passages, ff. 138r-v. Spanish. Three numbers for names are open, and some words are in the binding. Online: https://bnedigital.bne.es/bd/es/viewer?id=61ef99d1-96a4-44ae-a052-c15e59080d10&amp;page=145
+  Outcome so far: solved in part: key recovered from ciphertext-only, 30 of 46 words (targets/champagney1595, 1 Jan 2027)
   Check first: Order fol. 138, and with it fol. 43: cipher letters of Champlitte and the parlement of Dole to the Constable, 3-4 August 1595, which carry a French transcription.
   Class B: part of a key or a known cipher family of the same office is in print or on DECODE.
+  Project notes (read these before anything else; they record what was tried and ruled out): https://github.com/dbourdeau/cyphersolver/blob/main/targets/champagney1595/NOTES.md
 
 STEPS
 0. Set up. If you can run a shell, fork and clone the repository and work inside it:
      git clone https://github.com/dbourdeau/cyphersolver.git
    Then read, in this order: CONTRIBUTING.md (how a contribution is sent and credited); README.md, sections
-   "Repository layout" and "Conventions" (how readings are measured and named); and
-   lang/README.md (shared language models).
-   Put all your work in targets/&lt;writer&gt;&lt;year&gt;/ (a new folder, e.g. sega1593): transcription, key, decipherment, scripts. Write a NOTES.md that says
-   what the document is, the system, the key, the reading, and what is open and why. Keep WORKLOG.md there too:
+   "Repository layout" and "Conventions" (how readings are measured and named); targets/champagney1595/NOTES.md (everything
+   already tried on this cipher, with the files it used); and lang/README.md (shared language models).
+   Put all your work in targets/champagney1595/: transcription, key, decipherment, scripts. Add your findings to its NOTES.md
+   under a dated heading, without rewriting what is there. Keep WORKLOG.md there too:
    one dated line per step (transcription, hypothesis, solver run, crib, key found, control), failures included.
    Do not edit docs/ (the site is generated and rebuilt on merge) and do not commit large images: link them.
    If you cannot run a shell, do the same work in files you keep and send them with the issue below.
@@ -121,7 +122,7 @@ STEPS
    numbers, unclear signs marked with ?. Keep the transcription as a file. It is worth sending even if nothing else works.
 5. If no key exists, identify the system (count the distinct symbols, tokens and repeats: simple or homophonic
    substitution, nomenclator with code words, syllabary, two-digit figures) and recover the key from the ciphertext
-   with a solver scored on a language model of the period (French or Spanish (not stated)). In the clone, use the shared models in lang/
+   with a solver scored on a language model of the period (Spanish). In the clone, use the shared models in lang/
    (from lang import lm; lm.load('&lt;model&gt;'), lm.best_language(text)) rather than building your own; add a corpus there
    if none fits. Before trusting a result, run the same solver on a control text you encipher yourself in the same
    system and at the same length. If it cannot solve the control, its output on the real letter means nothing.
@@ -142,7 +143,7 @@ STEPS
      - not applicable: Not a cipher (clear text, shorthand, a key sheet, instructions), or the item could not be reached.
 
 REPORT BACK
-With a clone: open a pull request with your targets/&lt;writer&gt;&lt;year&gt;/ folder. Say in the description how you want to be
+With a clone: open a pull request with your targets/champagney1595/ folder. Say in the description how you want to be
   credited (name, initials or handle, and a link) and include the same points as the issue below.
 Without one: open an issue: https://github.com/dbourdeau/cyphersolver/issues/new?template=solution.yml&amp;title=Solution%3A+catalogue+11981&amp;target=catalogue+11981
 (other kinds of contribution: https://github.com/dbourdeau/cyphersolver/issues/new/choose). Include:
@@ -160,11 +161,11 @@ If you cannot open issues or pull requests, write this report for your human to 
 <div class="callout"><p><strong>First step: obtain the document.</strong> The ciphertext is not online. Ask the archive to digitise it, or photograph it in the reading room, and send the images in.</p></div>
 <h2>What is known</h2>
 
-
-<p><b>Status and prior art.</b> Known only from the printed description, which says: "58. Carta de F[ederico] Granuelle Ferrenot al Condestable de Castilla, Duque de Frías, parte en cifra, dándole cuenta de que el Conde Varras ha pedido municiones al Señor de Vileneufue. Dola 29 de septiembre 1595 (fol. 138).". No decipherment is mentioned there. The original was not seen.</p>
-<p><b>Outcome so far.</b> Not yet attempted by the project.</p>
+<p><span class="ko"><i class="k">written up</i> <a href="champagney1595.html" title="Frédéric Perrenot de Champagney (Dole) → the Constable of Castile, a letter with three passages in cipher, BNE Mss/776 ff. 138–139">champagney1595</a></span></p>
+<p><b>Status and prior art.</b> Read in part by Carlos Ortega (issue #5978), targets/champagney1595: 30 of 46 cipher words in three passages, ff. 138r-v. Spanish. Three numbers for names are open, and some words are in the binding. Online: https://bnedigital.bne.es/bd/es/viewer?id=61ef99d1-96a4-44ae-a052-c15e59080d10&amp;page=145</p>
+<p><b>Outcome so far.</b> solved in part: key recovered from ciphertext-only, 30 of 46 words (targets/champagney1595, 1 Jan 2027)</p>
 <p><b>Check first.</b> Order fol. 138, and with it fol. 43: cipher letters of Champlitte and the parlement of Dole to the Constable, 3-4 August 1595, which carry a French transcription.</p>
-
+<ul><li><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/champagney1595/NOTES.md" rel="noopener">targets/champagney1595/NOTES.md</a>: what was tried and ruled out (<a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/champagney1595" rel="noopener">the folder</a>)</li></ul>
 
 
 <h2>Scores</h2>
@@ -187,7 +188,7 @@ If you cannot open issues or pull requests, write this report for your human to 
 </div></footer>
 <script>(function(){var b=document.querySelector('.agentbox .copy'),p=document.getElementById('agent');if(!b||!p)return;
 b.addEventListener('click',function(){var t=p.textContent;(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy';},1600);},function(){var r=document.createRange();r.selectNodeContents(p);var s=getSelection();s.removeAllRanges();s.addRange(r);});});})();</script>
-<script src="catalogue-data.js?v=f7be5390"></script>
+<script src="catalogue-data.js?v=8696fcf6"></script>
 <script src="site.js?v=2ada649c"></script>
 </body>
 </html>
