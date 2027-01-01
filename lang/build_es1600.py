@@ -43,8 +43,9 @@ WORKS = {                                                        # work -> Inter
     # Cabrera de Cordoba, Relaciones de las cosas sucedidas en la corte de Espana, 1599-1614
     'cabrera1857': ['relacionesdelasc00cabr'],
     # Nueva coleccion de documentos ineditos: letters of Requesens, Zuniga and others, 1570s
+    # (nuevacoleccinde05unkngoog is left out: a second scan of the volume in nuevacoleccinde01rayogoog)
     'nueva1892': ['nuevacoleccinde00zalgoog', 'nuevacoleccinde01rayogoog', 'nuevacoleccinde04unkngoog',
-                  'nuevacoleccinde05unkngoog', 'nuevacoleccinde07unkngoog'],
+                  'nuevacoleccinde07unkngoog'],
     # Coleccion de documentos ineditos para la historia de Espana, vols 25 and 42
     'codoin': ['coleccindedocum66unkngoog', 'bub_gb_LqxDAAAAYAAJ'],
 }
@@ -64,8 +65,17 @@ def fetch(i, given):
     return p.read_text(encoding='utf-8', errors='replace')
 
 
+def without_notices(t):
+    """The text without Google's notice at the front of a scan and its line at the foot of each page."""
+    front = [m.end() for m in re.finditer(r'(?i)books\s*\.\s*google[^\n]*|google[^\n]*(?=\n)', t[:12000])]
+    if front and re.search(r'(?i)google', t[:3000]):
+        t = t[front[-1]:]
+    return re.sub(r'(?im)^.*(?:digiti[sz]ed\s+by|google).*$', '', t)
+
+
 def paragraphs(t):
     """Spanish paragraphs, as lists of normalised words."""
+    t = without_notices(t)
     t = re.sub(r'[-¬]\s*\n\s*', '', t).replace('ſ', 's')
     for par in re.split(r'\n\s*\n', t):
         ws = lm.norm(par, 'early').split()
