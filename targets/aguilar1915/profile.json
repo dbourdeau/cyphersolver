@@ -113,10 +113,11 @@
    "Python scoring script"
   ],
   "models": [
-   "Claude Opus 5.6 (claude-opus-5-6), agent run by Brice Dudout"
+   "Claude Opus 5.6 (claude-opus-5-6), agent run by Brice Dudout",
+   "Gemini (Google Antigravity)"
   ],
   "first_date": "2026-12-22",
-  "last_date": "2026-12-22"
+  "last_date": "2027-01-01"
  },
  "solution": [
   {
@@ -151,7 +152,8 @@
    "kind": "verification",
    "what": "Class only: each document has fewer than 40 cipher words and at most 2 holes (t1 0 of 11; t2 1 of 7), so the short-text floor of README Conventions (19 November 2026) applies. No word is newly read; fraction_read is unchanged. Holes recounted by a second AI agent with its own replay of the key on the filed transcription; images not reopened.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Independent blind transcription from the primary AHSEDENA PDF scans (pp. 95-96) by Jakub Frąckiewicz (kubafracek) with Gemini (Google Antigravity), prior to inspecting repository files: 111 of 111 groups agree with transcription.txt (51/51 on p. 95, 60/60 on p. 96; 43 distinct). Confirmed key.tsv matches verification/key_frozen.tsv, the four-band table, and raw decryptions verbatim, and verified all 12 data/verification digests in SHA256SUMS. No human sign check claimed.", "result": "worked"}
  ],
  "outcome": {
   "class": "read",
