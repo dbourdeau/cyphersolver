@@ -2,7 +2,7 @@
 """Apply key.tsv to ct.txt. Output decryption.txt is the unedited key output; [x] is a sign without a value."""
 import csv, pathlib
 H = pathlib.Path(__file__).resolve().parent
-K = {r['sign']: r['value'] for r in csv.DictReader(open(H/'key.tsv', encoding='utf-8'), delimiter='\t')}
+K = {r['sign']: f"({r['value']})" if r['kind'] == 'code word' else r['value'] for r in csv.DictReader(open(H/'key.tsv', encoding='utf-8'), delimiter='\t')}
 R = [l.split() for l in open(H/'ct.txt', encoding='utf-8') if l.strip() and not l.startswith('#')]
 def val(s): return '' if s == ':.' or K.get(s) == '-' else K.get(s, f'[{s}]')   # '-' is a null
 if __name__ == '__main__':
