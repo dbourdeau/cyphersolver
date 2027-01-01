@@ -20,6 +20,7 @@ def match(d, p):
     return p != '' and p in {d, d.replace('que', 'qu'), d.replace('que', 'q'), d.replace('z', 's')}
 rows = list(csv.DictReader(open(here / 'alignment.tsv', encoding='utf-8'), delimiter='\t'))
 tot, read, auto = collections.Counter(), collections.Counter(), 0
+rows = [r for r in rows if r['counted_read'] != 'clear']   # words the writer left in clear (see transcription.txt)
 for r in rows:
     d = ' '.join(dec(w, key) for w in r['cipher_as_read'].split())
     if '?' not in r['cipher_as_read'] and d != r['key_output']:

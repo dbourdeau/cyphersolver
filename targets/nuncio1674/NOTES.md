@@ -1,7 +1,6 @@
 # nuncio1674: the papal nuncio in Lisbon to the Sacred Congregation, 1 October 1674
 
-Status: read in part, open avenues. 245 of 268 enciphered words read (91%): image 3, 66 of 77; image 4, 99 of 108;
-image 5, 80 of 83.
+Status: read. 262 of 266 enciphered words read (98.5%): image 3, 77 of 77; image 4, 105 of 108; image 5, 80 of 81.
 Method: key recovered based on plaintext from external sources (the clear copy of the same letter, in the same file).
 Found in the Torre do Tombo sweep of 30 Dec 2026 (Conselho Geral do Santo Ofício); new to the repository (issues,
 catalogue, leads, research and sweep records searched for the reference and the DigitArq id, 30 Dec 2026).
@@ -13,7 +12,8 @@ the formerly enciphered words underlined; images 3-5 (ff. 1r-2r) are the cipher 
 between them. The scans are linked, not copied.
 
 [Transcription](transcription.txt) · [alignment with the clear copy](alignment.tsv) · [key](key.tsv) ·
-[values](decryption.txt) · [Portuguese](reading.md) · [English](translation.md) · [check](verify.py)
+[values](decryption.txt) · [Portuguese](reading.md) · [English](translation.md) · [check](verify.py) ·
+[key replay](replay.py)
 
 ## What it says
 Written two days before Clement X suspended the Portuguese Inquisition (3 October 1674), while the New Christians'
@@ -34,13 +34,15 @@ Alteza). Words are kept apart; many words are left in clear. The writer's c, e a
 of my first misreadings.
 
 ## Test
-`python verify.py`: 237 of the 265 groups give the clear-copy word exactly with key.tsv; 300 keys with the plain
-letters shuffled give 17.7 on average and 46 at most. Eight check sheets (34 doubtful signs, each shown enlarged next to
-known signs of the same hand) were answered by William L. L. Williams V on 30 Dec 2026; his answers are recorded
-sign by sign below and every change went into transcription.txt before the count.
+`python verify.py`: 248 of the 265 aligned rows give the clear-copy word exactly with key.tsv (the others are short
+forms, the cipher copy's own spellings and the four holes); 300 keys with the plain letters shuffled give 17.0 on average
+and 47 at most. `python docs/_replay.py nuncio1674`: the key reproduces the bold words of reading.md, 259 of 266 exact,
+7 marked, none unmarked. docs/_validate.py: pass (1112 tokens, reading -2.152 per letter, random keys -5.728, z 6.6).
+Nine check sheets (42 doubtful signs, each shown enlarged next to known signs of the same hand) were answered by
+William L. L. Williams V on 30-31 Dec 2026; his answers are recorded sign by sign below.
 
 ## Transcription doubts
-Settled by William L. L. Williams V on eight check sheets (30 Dec 2026), each sign enlarged next to known signs of the
+Settled by William L. L. Williams V on nine check sheets (30-31 Dec 2026), each sign enlarged next to known signs of the
 same hand; "sheet" gives the number.
 - n-sign against g-sign - read: two signs, g (n) and G (g); checked: image (sheet 1), decode; G confirmed in lugares, Domingos (sheets 3, 5)
 - `thejmt` Alteza, 5th sign - read: m (= z); checked: image (sheet 1), decode; also Inquizidores (sheet 5), ocazião
@@ -55,55 +57,55 @@ same hand; "sheet" gives the number.
 - `dgnbdmdxfoqa` Inquisidores - read: 12 signs, 10th o (r-sign), 11th q (e-sign); checked: image (sheet 6), decode
 - `dbzdhtutf` jubilação, f. 1v - read: split over two lines (dbzdht- / utf); checked: image, decode; my first reading dbzahbutf was wrong
 - `cta` mas, `jot` era, f. 1v lines 12-13 - read: cta, jot; checked: image, decode; my first ctaq took in the next word
-- `dgybdadutf` Inquisição line 12 (first), 3rd sign - read: y?; checked: image (sheet 7: could not be told), decode; left as a hole
+- `dgnbdadutf` Inquisição line 12 (first), 3rd sign - read: n (q-sign); checked: image (full-size scan, 31 Dec), decode; sheet 7 could not tell it on the smaller crop
 - `xqeqocdgtaaq` determinasse (f. 2r line 2), 6th sign - read: c (the c-shaped m); checked: image (sheet 8), decode; my first pass missed the sign
 - `sdufb` ficou (f. 2r line 6) - read: 5 signs, 4th f (= o); checked: image (sheet 8), decode
 - `r?bdt` havia (f. 2r line 1), 2nd sign - read: ?; checked: image (sheet 8: neither t nor e), decode; left as a hole
-- `aq` after "certeza que" (f. 2r line 5) - read: aq, two signs; checked: image (sheet 8), decode; the key gives se where the clear copy has "a q"; two holes
+- "a q" after "certeza que" (f. 2r line 5) - read: clear, not cipher; checked: image (full-size scan, 31 Dec, as review #5565 says), decode
 - `plihduto` explicar (f. 2r line 1), 2nd sign - read: l, a sign seen only here, = x; checked: image, decode
+
+- g-sign against n-sign in `atGotxt` Sagrada, `ufcdGf` comigo, `Gfbqogt` governa, `ifoebGth` Portugal - read: G; checked: image (sheet 9), decode
+- `ufgGoqGtutf` congregação, signs 3, 4, 7 - read: g (n), G, G; 11 signs, not 9 as first copied; checked: image (sheet 9), decode
+- `qhqgqaaq` elegesse, 4th sign - read: g?; checked: image (sheet 9: could not be told), decode; left as a hole
+
+## Review of 31 December 2026 (#5565)
+The three pages were fetched again at full size (1,346 px, the server's size; 3 requests) and every line was checked
+against the groups of the first copy. Changes, all on the scan:
+- added: `xfa` dos (f. 1r l. 4), `f` o before provelos (l. 7), `q` e before quasi (l. 9), `t utzqut xt` a cabeça da (l. 12).
+- clear, not cipher: "q" (f. 1r l. 5), "se poderia" (l. 8, first copied as `aqifxqodt`), "o Inq.or" (l. 12, first copied
+  as `f dgmqo`), "a q" (f. 2r l. 5). f. 1r line 10 has no cipher group (the `gfa?` of the first copy is not there).
+- regrouped: `atgedxt` + `xy` (l. 6-7) is one word, santida|de; `aqeqzof` Setembro, written short (the key gives setebro).
+- read again: `fb` ou (f. 1v l. 15), `plubcbgrtf` excumunhão (l. 17), `atgef` Santo (l. 13), `bdbqaaq` vivesse (p1),
+  `sthto` falar (p3), `ubcbgdutaap` cumunicasse (p4), `sthtaaq` falasse (f. 2r l. 6). The cipher copy spells these with one
+  l and u where the clear copy has fallar, communicasse, excommunhão; reading.md keeps the cipher copy's spelling.
+- check sheet 9 (G or g) settled Sagrada, congregação, comigo, governa, Portugal; elegesse could not be told.
+- the cipher copy writes que twice (f. 2r l. 11) and de at the end of l. 11 and again at the start of l. 12.
+Before: 245 of 268 (91.4%); after: 262 of 266 (98.5%). The backup of the first alignment is not kept in the folder;
+the first copy is in the history of this PR.
 
 ## Limits
 - The text was read with the clear copy at hand, so the transcription is not blind; the check sheets were answered by
   one reader. No person other than him has compared the groups with the scan.
-- The clear words between the cipher groups were not transcribed sign by sign; the reading takes them from the clear
-  copy.
+- The review asked for a line-by-line re-copy of the clear words too. The groups were checked again line by line on the
+  scan, but the clear words between them were not copied sign by sign: transcription.txt marks only the clear words that
+  the first copy had taken for cipher. The reading takes the other clear words from the clear copy.
+- A blind copy of the groups made from the scans alone by another model (Gemini) names many signs differently, so it
+  cannot settle letters; its group counts per page (80, 107, 87) were used only to find places to look again.
 
-## Holes (23 of 268 enciphered words; f. 2r: havia, a que)
+## Holes (4 of 266 enciphered words)
+- *senão meter* `aq gfhf cgqfo` (f. 1v l. 10): the key gives "se nolo mneor". Counted as two holes.
+- *elegesse* `qhqgqaaq` (f. 1v l. 15): the 4th sign could not be told G or g (sheet 9); the key gives elenesse.
+- *havia* `r?bdt` (f. 2r l. 1): the 2nd sign is one not seen elsewhere (sheet 8).
 
-Image 3 (11 of 77):
-- *Sagrada*, *comigo*, *governa*, *Portugal*: the key gives n (`atgotxt` = sanrada, `ufcdgf` = comino, `gfbqogt` =
-  noverna, `ifoebgth` = portunal). The writer has a separate g-sign (loop with a long tail), but in these four words I
-  could not tell it from the n-sign on the scan, so they are written `g` and counted as holes.
-- *Congregação* `ufgogtuth`: gives conrnacal; two g/n signs not split and the last sign gives l for o.
-- *Setembro* `agezof`: the 2nd sign is under a stain; the rest gives s-?-t-b-r-o, a short form like the clear copy's "Set.ro".
-- `xy` in line 7 gives "de", where the clear copy has no word.
-- line 10: one group under a stain, not read.
-- *Inquisição* (line 6) `dgmbdadutf`: the m-sign, z elsewhere, stands where q is wanted.
-- *Inquisição* (line 12, first) `dgybdadutf`: the 3rd sign could not be told (check sheet 7).
-- *Inquisidor* `dgmqo`: a short form (clear copy "Inq.or"); gives inzer.
-
-Image 4 (9 of 108):
-- *senão meter* `aq gfhf cgqfo`: the key gives "se nolo mneor". Counted as two holes. The words "Mag.o não se poderia fazer
-  outra cousa" before them are in the clear copy; whether the cipher copy has them in clear is to check.
-- *Santo* `aqget`: under an ink blot; gives senta.
-- *ou* `f`: the key gives o.
-- *elegesse* `qhqgqaaq`: g/n not split (elenesse).
-- *excommunhão* `pzucbgrtf`: gives ebcmunhão; the 2nd sign is z (b) where x is wanted, and the o is missing.
-- *vivesse* `bdbqaapn`: one q-sign too many at the end (vivesseq).
-- *fallar* `sthho`: one sign short (fallr).
-- *communicasse* `ubccbgdutaap`: u where o is wanted (cummunicasse).
-
-Short forms counted as read, because every sign decodes: *santida(de)* `atgedxt` (clear copy "S. S.de") and *Fri*
-`sod` (clear copy "Fr.").
+Short forms and spellings counted as read, because every sign decodes: *Setembro* `aqeqzof` (setebro, the clear copy
+"Set.ro"), *santida(de)* `atgedxt xy`, *Fri* `sod`, *ocazião*, *porq* `ifon`, *caza*, *boca*, *falar*, *falasse*,
+*excumunhão*, *cumunicasse*, and *na corte* written *nas cortes*. The capital E of *Eu* (f. 1v p1) is a sign seen once.
 
 ## Remaining gaps
-- *havia* and *a que* (f. 2r lines 1, 5) - blocker: workable; an unknown sign, and a short group that gives se
-- *Sagrada*, *comigo*, *governa*, *Portugal*, *elegesse*, *congregação* - blocker: workable; g-sign and n-sign not split by eye on the scan
-- *setembro* (2nd sign), the group in f. 1r line 10, *santo* (f. 1v line 13) - blocker: illegible; stains and an ink blot
-- *Inquisição* (f. 1r line 12, first) - blocker: workable; the 3rd sign was not told on sheet 7
-- *Inquisição* (f. 1r line 6) - blocker: workable; the m-sign stands where q is wanted
-- *Inquisidor* (short form `dgmqo`) and `xy` in f. 1r line 7 - blocker: workable; a short form and a word with no clear-copy partner
-- *senão meter*, *ou*, *excommunhão*, *vivesse*, *fallar*, *communicasse* - blocker: workable; the key gives a near spelling (slip or misreading)
+- *senão meter* (f. 1v l. 10) - blocker: workable; the key gives a near spelling; whether "Mag.o não se poderia fazer
+  outra cousa" stands in clear before the group is to check
+- *elegesse* (f. 1v l. 15) - blocker: workable; g-sign or n-sign not told
+- *havia* (f. 2r l. 1) - blocker: workable; an unknown sign
 
 ## Escalation
 - [x] siblings - the clear copy of the same letter is in the file
@@ -111,9 +113,8 @@ Short forms counted as read, because every sign decodes: *santida(de)* `atgedxt`
 - [x] known-keys - not needed: the key is rebuilt from the clear copy
 - [x] print - no edition or study of the letter found (web search, 30 Dec 2026)
 - [x] key-rebuild - every sign of the key has its evidence in key.tsv
-- [ ] retry - the workable gaps above
+- [ ] retry - the three gaps above
 
 ## Open avenues
-1. One more check sheet for the g/n places (Sagrada, comigo, governa, Portugal, elegesse, congregação) and the near
-   spellings (fallar, communicasse, vivesse, excommunhão).
-2. Look at whether the clear words "Mag.o não se poderia fazer outra cousa" stand in clear before `aq gfhf cgqfo`.
+1. A second reader for the elegesse sign and the unknown sign of havia.
+2. Copy the clear words of f. 1v lines 9-10 to see whether "senão meter" is in cipher at all.
