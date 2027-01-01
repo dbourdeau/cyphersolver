@@ -195,7 +195,7 @@ let TR=S,TN='story';function showStep(i,which='story'){TN=which;TR=which=='ark'?
 
 /* ---------- routing: each view has its own address ---------- */
 const go=h=>{if(location.hash.slice(1)==h)route();else location.hash=h};
-function route(){const h=location.hash.slice(1),[a,b]=h.split('/');clearInterval(dt);tip.hidden=true;sweep=0;side.classList.remove('open');$('.mn').setAttribute('aria-expanded',false);
+function route(){const h=location.hash.slice(1),[a,b]=h.split('/');clearInterval(dt);tip.hidden=true;sweep=0;side.classList.remove('open');$('.mn').setAttribute('aria-expanded',false);document.body.classList.toggle('home',!h);
  if(a=='story'&&S[b-1]||a=='ark'&&A7[b-1]||a=='only'&&W6[b-1]){shut();showStep(b-1,a);return}
  const fromInk=cur=='ink';inkK='';ghTo=0;
  const was=step;step=-1;tourEl.hidden=true;document.body.classList.remove('touring','busy');const f=a=='find'&&FINDS.find(f=>f.k==b);
