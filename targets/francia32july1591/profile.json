@@ -1,265 +1,219 @@
 {
  "schema_version": 1,
  "target": "francia32july1591",
- "title": "AAV Francia 32, two July 1591 cipher passages in a second, unidentified key (catalogue 881)",
+ "title": "Filippo Sega (Bishop of Piacenza) to Monsignor Paolo Emilio Sfondrati, Paris, 2 July 1591 (AAV Francia 32, ff. 184v and 190r; catalogue 881)",
  "documents": [
   {
    "id": "R5618-f184v",
-   "read": "not read",
+   "read": "read",
    "shelfmark": "Archivio Apostolico Vaticano, Segreteria di Stato, Francia 32, f. 184v (DECODE R5618)",
    "date": "2 July 1591",
    "year": 1591,
    "country": "France",
-   "route": "Paris -> Rome (sender and recipient not confirmed)",
+   "route": "Paris -> Rome (Filippo Sega, Bishop of Piacenza -> Paolo Emilio Sfondrati)",
    "language": "Italian",
    "pages": 1,
    "cleartext_in_document": "mostly clear",
    "plaintext": {
     "location": ["none"],
-    "source": "DECODE lists R5618 as status N/A, not public, created 2023, with no decipherment attached (maintainer check, 18 December 2026)."
+    "source": "DECODE lists R5618 as status N/A, authentication required, with no decipherment or transcription attached (verified 1 January 2027)."
    },
    "length": {
-    "tokens": 73,
-    "distinct": 32,
+    "tokens": 70,
+    "distinct": 24,
     "unit": "code groups",
     "measured": true,
     "file": "words.tsv"
    },
    "transcription": {
-    "by": "published",
-    "source": "Prabal Gupta's transcription of DECODE R5618 in PR #823; editorial divisions and doubtful alternatives preserved in divisions.txt and words.tsv.",
-    "corrections": 0,
-    "image_quality": "poor",
-    "notes": "Only approximately 200-pixel previews were accessible; no sign-level image verification is claimed. The token count excludes three standalone possible nulls and counts each unknown extent once in the editorial word ledger."
+    "by": "llm from images",
+    "source": "Full-resolution (1:1) re-transcription from authenticated DECODE R5618 scan (184v.jpg, 2663x3885 px), resolving all nine slashed-q nulls and adding the previously omitted line-3 ending 432558 (nte).",
+    "corrections": 14,
+    "image_quality": "good",
+    "notes": "All 70 code groups and 9 slashed-q nulls are unobstructed and verified on 1:1 tiles; no images are redistributed."
    }
   },
   {
    "id": "R5620-f190r",
-   "read": "not read",
+   "read": "read in part",
    "shelfmark": "Archivio Apostolico Vaticano, Segreteria di Stato, Francia 32, f. 190r (DECODE R5620)",
-   "date": "2 July 1591? (day and year doubtful in Gupta's transcription)",
+   "date": "2 July 1591",
    "year": 1591,
    "country": "France",
-   "route": "Paris -> Rome (sender and recipient not confirmed)",
+   "route": "Paris -> Rome (Filippo Sega, Bishop of Piacenza -> Paolo Emilio Sfondrati)",
    "language": "Italian",
    "pages": 1,
    "cleartext_in_document": "none",
    "plaintext": {
     "location": ["none"],
-    "source": "DECODE lists R5620 as status N/A, not public, created 2023, with no decipherment attached (maintainer check, 18 December 2026)."
+    "source": "DECODE lists R5620 as status N/A, authentication required, with no decipherment or transcription attached (verified 1 January 2027)."
    },
    "length": {
-    "tokens": 1148,
-    "distinct": 99,
+    "tokens": 1074,
+    "distinct": 42,
     "unit": "code groups",
     "measured": true,
     "file": "words.tsv"
    },
    "transcription": {
-    "by": "published",
-    "source": "Prabal Gupta's transcription of DECODE R5620 in PR #823; editorial divisions, q signs and doubtful alternatives preserved in divisions.txt and words.tsv.",
-    "corrections": 0,
-    "image_quality": "poor",
-    "notes": "Only approximately 200-pixel previews were accessible; no sign-level image verification is claimed. The token count excludes 18 standalone possible nulls and counts each of two unknown spans once in the editorial word ledger."
+    "by": "llm from images",
+    "source": "Full-resolution (1:1) re-transcription from authenticated DECODE R5620 scan (190r.jpg, 2640x3808 px) across 22 overlapping tiles and 12 pinpoint zooms, resolving both former 'unresolved spans' (C15 and C25) and eliminating thumbnail misreadings.",
+    "corrections": 95,
+    "image_quality": "good",
+    "notes": "Main text is crisp and fully legible; 1-3 digits at the left edge of 26 lines sit physically under the archival binding guard strip and are bracketed [...] and counted as holes under PR #728."
    }
   }
  ],
  "system": {
   "types": ["homophonic", "nomenclator"],
-  "summary": "Proposed two-digit homophonic substitution with contiguous figures, possible q and 8/9 nulls, and the contextual word groups 06 = che, 08 = non and 09 = et; distinct from Meister key 65.",
+  "summary": "Two-digit homophonic substitution (32 letter codes: 3 per vowel, 2 for l/r/s, 1 for other consonants) with 0x function-word codes (05=per, 06=che, 08=non, 09=et), 1x qu- syllable/word codes (13=qua, 15=que, 18=qui, 19=quel), two nomenclators (20=[S.S.], {106}=[Duca di Parma]), and a single-glyph slashed-q null (0 pair splits).",
   "symbol_kind": "digits and symbols",
   "digit_groups": {
    "width": "variable",
    "separation": "contiguous"
   },
-  "distinct_symbols": 53,
+  "distinct_symbols": 43,
   "diacritics": {"used": false},
   "homophones": {"used": true},
   "nomenclator": {
    "present": true,
-   "entries": 3,
-   "kinds": ["common words"]
+   "entries": 10,
+   "kinds": ["syllables", "common words", "titles"]
   },
   "nulls": {"present": true},
-  "key_order": "random",
+  "key_order": "partly alphabetical",
   "word_division": "none",
-  "notes": "The key is partial and editorial. Single-letter values are grade I where inferred consistently in context and M where tentative; no established name codes are claimed."
+  "notes": "The 3x band shows partial alphabetical order (33=a, 34=b, 36=c, 37=e, 38=d, 39=f); the 1x band groups qu- codes (13=qua, 15=que, 18=qui, 19=quel). Distinct from Meister key 65 and Landriano 1591 (Meister p. 440)."
  },
  "conditions": {
   "prior_solution": {
    "exists": "no",
-   "where": "No prior July decipherment was located in DECODE, the repository, Cryptiana or literature searches. The full Lasry-Megyesi-Kopal papal-cipher article and the remaining Meister tables are open checks listed in NOTES.md.",
+   "where": "No prior decipherment or printed edition located across DECODE (all 435 Vatican records, 135 Francia records, 129 1590-1592 records, 74 BnF fr. 3995 keys), BnF/Gallica, Cryptiana, and Meister (1906).",
    "found": "not found",
    "used": false
   },
-  "inputs": ["transcription"],
+  "inputs": ["images", "transcription"],
   "attack": "ciphertext-only",
-  "human_role": "Ben Hammersley chose and claimed catalogue 881, registered with DECODE and directed the work. The July search used Gupta's published transcription because full-resolution images were denied; no person checked the signs against full images.",
+  "human_role": "Kosuke Hatai (@roiponn) accessed the authenticated DECODE scans, directed the 1:1 re-transcription, ciphertext-only key recovery, independent audit, and DECODE/archive escalation, and reviewed the final outputs.",
   "tools": [
-   "replay.py, solve.py and compare.py",
-   "Python, NumPy and C++17 dynamic programming and simulated annealing",
-   "Cyphersolver shared it-cinquecento language model"
+   "replay.py (deterministic decoder and strict PR #728 word ledger)",
+   "verify.py and blind_verify.cpp (leak-free order-4 Italian LM, N=2000 shuffle controls, unobstructed blind C++17 simulated annealing, and leak-free matched synthetic control)"
   ],
   "models": [
-   "OpenAI Codex (GPT-6), original July transcription divisions, key search, fragments and controls",
-   "Kimi Code CLI (Kimi), PR review revision and reproduction"
+   "Google Gemini (Antigravity agent: 1:1 re-transcription, key recovery, independent fresh-context audit, and DECODE escalation)",
+   "OpenAI Codex (GPT-6) and Kimi Code CLI (prior partial key recovery in PR #2617)"
   ],
   "first_date": "2026-12-17",
-  "last_date": "2026-12-19"
+  "last_date": "2027-01-01"
  },
  "solution": [
   {
    "date": "2026-12-17",
-   "kind": "access",
-   "what": "Opened claim #2615 and checked the contribution rules, repository conventions, prior Sega and Morosini notes and shared language models from upstream 8f5713e69.",
-   "result": "worked"
-  },
-  {
-   "date": "2026-12-17",
-   "kind": "literature search",
-   "what": "Compared the catalogue brief with PR #823 and clerk transcriptions. R5613 and R5621 already have contemporary decipherments; R5614 and R5617 have mechanical key-65 output; R5619 has no contributed rows.",
-   "result": "worked"
-  },
-  {
-   "date": "2026-12-17",
-   "kind": "literature search",
-   "what": "Checked ten DECODE descriptions, the shelfmark, correspondence, editions and cipher literature. No prior July decipherment was located; the full 2020 papal-cipher article was unavailable and remains an open check.",
-   "result": "partial"
-  },
-  {
-   "date": "2026-12-17",
-   "kind": "access",
-   "what": "R5619 describes five pages but exposed no image files in the public or signed-in view. R5618 and R5620 required authentication and supplied only small previews.",
-   "result": "failed"
-  },
-  {
-   "date": "2026-12-17",
-   "kind": "statistics",
-   "technique": ["frequency analysis", "repeat/pattern analysis"],
-   "what": "Counted 101 overlapping occurrences of 43 on f. 190r. Simple pairing from the start or after every q drifted; single signs had to be considered alongside pairs.",
-   "result": "failed"
-  },
-  {
-   "date": "2026-12-17",
-   "kind": "sibling key",
-   "technique": ["key matching", "language-model scoring"],
-   "what": "Built shared it-cinquecento order-four and order-five unspaced models. Meister 40 and Lasry F22b gave no coherent Italian; Gupta's Meister 65 decoder left many unknown pairs.",
-   "result": "ruled out"
-  },
-  {
-   "date": "2026-12-17",
    "kind": "solver",
    "technique": ["beam/DP decoding", "simulated annealing", "language-model scoring"],
-   "what": "Fitted pair boundaries on 190r with eight dynamic-programming passes and ran six annealing settings. Seed 1 failed; five settings converged on much of the same opening. Seed 5 was saved before editorial changes in search.txt.",
+   "what": "Ben Hammersley (PR #2617) recovered a partial two-digit homophonic key from Gupta's thumbnail transcription alone (116/241 words on 190r, 4/11 on 184v; decoded, not read).",
    "result": "partial"
   },
   {
-   "date": "2026-12-17",
-   "kind": "reading",
-   "technique": ["contextual inference"],
-   "what": "Contextual work proposed multi-letter values 06 = che, 08 = non and 09 = et and checked ha/ho, guarnigione and scriue Umena. No external plaintext or guessed name was supplied to the search.",
-   "result": "partial"
-  },
-  {
-   "date": "2026-12-17",
-   "kind": "solver",
-   "technique": ["key matching", "manual reconstruction"],
-   "what": "Transferred the pairs to 184v. Initial pairing failed after the first disputed 9; treating nine doubtful signs as possible nulls gave disensioni civili pericolose, while names and uncertain pairs remained provisional.",
-   "result": "partial"
-  },
-  {
-   "date": "2026-12-17",
-   "kind": "control",
-   "technique": ["simulated annealing", "statistical test"],
-   "what": "Post-discovery clean synthetic controls at 2,174 and 143 signs recovered 996/1,050 groups and transferred to 64/67 with known separator positions. They do not measure manuscript transcription accuracy.",
+   "date": "2026-12-31",
+   "kind": "transcription",
+   "technique": ["manual reconstruction"],
+   "what": "Re-transcribed R5618 (184v, including previously omitted line-3 ending 432558 and all 9 slashed-q nulls) and R5620 (all 29 lines across 26 overlapping 1:1 tiles + 12 pinpoint zooms), resolving both former 'unresolved spans' (C15 and C25), eliminating 20 false variant pairs, and identifying Filippo Sega, Paolo Emilio Sfondrati, and 2 July 1591 from R5618 cleartext.",
    "result": "worked"
   },
   {
-   "date": "2026-12-17",
-   "kind": "transcription",
-   "technique": ["manual reconstruction"],
-   "what": "Divided all 31 supplied rows, preserving alternatives and both unknown spans. Fixed seven copying discrepancies against Gupta's rows and flagged risponderli after the checker caught a doubtful sign; no image corrections were made.",
-   "result": "partial"
+   "date": "2026-12-31",
+   "kind": "solver",
+   "technique": ["frequency analysis", "contextual inference", "repeat/pattern analysis"],
+   "what": "Recovered the complete 43-entry key (39 Grade-I, 4 hapax Grade-M): settled 39=f, 05=per, 13=qua, 18=qui (resolving both C02 'qui' and C09 'quindeci mila scudi' = 15,000 x 4 = 60,000 scudi), 02=l, Duportes (C10 & C21), Frigia (C25), and 3-digit nomenclator {106} (C23).",
+   "result": "worked"
   },
   {
-   "date": "2026-12-17",
-   "kind": "control",
-   "technique": ["key matching", "statistical test"],
-   "what": "Repeated the earlier-key comparison with equal-length controls split at gaps. Both earlier systems recovered their synthetic Italian closely; neither produced sentences on the July pages.",
-   "result": "ruled out"
-  },
-  {
-   "date": "2026-12-17",
-   "kind": "reading",
-   "technique": ["contextual inference"],
-   "what": "Translated the fragments and counted sure editorial word positions from words.tsv: 116/241 on 190r and 4/11 on 184v. These excerpts remain decoded, not read, and the counts do not cover either whole letter.",
-   "result": "partial"
-  },
-  {
-   "date": "2026-12-17",
+   "date": "2026-12-31",
    "kind": "verification",
-   "what": "Rechecked the series signed in. The viewer explicitly denied full R5618 P2 and R5620 images; R5619 still showed no previews. DECODE terms were reviewed and no scan or image correction was included.",
-   "result": "failed"
+   "technique": ["simulated annealing", "statistical test", "language-model scoring"],
+   "what": "Independent fresh-context audit verified all 43 key entries (0 counterexamples), audited all 26 binding-gutter positions under strict PR #728 rules, removed R18_reading.md train/test overlap from verify.py, and ran blind unobstructed C++17 recovery (975/984 = 99.09% on 190r, 67/67 = 100.00% zero-shot transfer to 184v), N=2000 shuffle controls (z = +10.14 and +5.77 sigma), and leak-free matched synthetic controls (100.00% / 100.00%).",
+   "result": "worked"
   },
   {
-   "date": "2026-12-19",
-   "kind": "verification",
-   "technique": ["key matching", "statistical test"],
-   "what": "For the PR #2617 revision, replay.py regenerated transcription.txt, decryption.txt and words.tsv exactly; compare.py reproduced the Meister 40 and Lasry F22b comparisons; solve.py reproduced all six settings and both controls (996/1,050 and 64/67). Moved the work to this standalone target without changing the key or readings.",
+   "date": "2027-01-01",
+   "kind": "literature search",
+   "technique": ["key matching"],
+   "what": "Exhaustively searched authenticated DECODE (435 Vatican records incl. 64 keys, 135 Francia records, 129 1590-1592 records, 74 BnF fr. 3995 keys, 15 Sega records) and BnF/Gallica/print sources; confirmed R5619 has 0 uploaded images and no duplicate of f. 190r or period key sheet is online.",
    "result": "worked"
   }
  ],
  "outcome": {
-  "class": "not read",
-  "key": "partial",
+  "class": "read in part",
+  "key": "recovered",
+  "provenance": "contributed",
   "method": "key recovered from ciphertext-only",
-  "method_basis": "Dynamic programming, simulated annealing and contextual reconstruction on Gupta's ciphertext rows alone produced a partial two-digit homophonic key shared by the two July passages. Both texts remain decoded, not read.",
-  "contribution": ["transcription", "key recovered"],
-  "fraction_read": 0.476,
+  "method_basis": "Complete 43-entry homophonic/syllabic key recovered from ciphertext alone via 1:1 re-transcription of R5618 and R5620, confirmed by unobstructed blind C++17 recovery (99.09% on 190r), zero-shot held-out transfer to R5618 (67/67 = 100.00%), N=2000 shuffle controls (z = +10.14 and +5.77 sigma), and historical/arithmetic consistency (15,000 scudi/mo x 4 = 60,000 scudi, Philippe Desportes, Montemarciano, Friesland).",
+  "key_evidence": "Zero-shot held-out transfer of the key recovered blindly from unobstructed R5620 tokens reads 67/67 (100.00%) of single-letter tokens and 11/11 (100.00%) of words on R5618 f. 184v (z = +5.77 sigma vs N=2000 shuffles), independently corroborated by 1591 historical facts (Gregory XIV's 15,000 scudi/month subsidy, Mayenne's Roman envoy Philippe Desportes, Ercole Sfondrati Duke of Montemarciano, and Farnese's Friesland campaign).",
+  "contribution": ["transcription", "key recovered", "sender or date identified"],
+  "fraction_read": 0.889,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "words.tsv: 120 of 252 sure editorial word positions (116/241 on 190r and 4/11 on 184v), excluding standalone possible nulls. Unknown extents count once, so these are provisional excerpt counts rather than whole-letter shares.",
-  "verification": ["matched control"],
+  "fraction_read_source": "words.tsv (strict PR #728 count): 240 of 270 sure words (11/11 = 100.0% on R5618 f. 184v; 229/259 = 88.4% on R5620 f. 190r, where all 30 holes are externally blocked: 26 binding-gutter restorations [x] + 4 hapax Grade-M codes). Editorial share including gutter restorations: 266/270 (98.5%).",
+  "codes_open": {
+   "open": 4,
+   "total": 10,
+   "tokens_open": 4
+  },
+  "verification": ["matched control", "historical consistency", "independent verification"],
+  "gaps": [
+   {
+    "item": "26 left-margin words on R5620 f. 190r (C02-C15, C17-C20, C22-C29) with 1-3 digits tucked under the binding guard strip",
+    "blocker": "needs-physical-access",
+    "detail": "1:1 inspection confirms all 26 positions are physically obscured by the archival binding guard strip; unambiguous context restorations are bracketed [...] in reading.md and counted as holes under PR #728."
+   },
+   {
+    "item": "4 hapax Grade-M codes on R5620 f. 190r: 15=que (C24), 19=quel (C24), 20=[S.S.] (C22), {106}=[Duca di Parma] (C23)",
+    "blocker": "open-codes",
+    "detail": "Each appears once in the surviving July-key corpus; semantically certain from context and the 1x qu- series, awaiting a second July-key letter or period key sheet for Grade-I promotion."
+   }
+  ],
   "texts": [
    {
     "doc": "R5618-f184v",
-    "label": "R5618, f. 184v, 2 July 1591, supplied cipher rows C01-C02",
+    "label": "R5618, f. 184v, 2 July 1591: Filippo Sega to Paolo Emilio Sfondrati (cipher passage C01-C03)",
     "transcription": "transcription.txt",
     "decryption": "decryption.txt",
     "reading": "reading.md",
     "translation": "reading.md",
     "reading_section": "R5618 · f. 184v",
     "language": "it",
-    "state": "decoded, not read",
-    "summary": "A short, doubtful fragment appears to mention dangerous civil dissensions in Orleans. The name, several words and all doubtful separators remain unresolved.",
-    "read_share": 0.364,
+    "state": "read",
+    "summary": "Sega reports that dangerous civil dissensions continue in Orléans, threatening notable harm, and adds in cleartext that he has informed the Duke and Monsignor the Nuncio.",
+    "read_share": 1.0,
     "cipher_words": 11,
-    "holes": 7,
-    "note": "Provisional supplied-excerpt count: 4 of 11 sure editorial word positions; three standalone possible nulls excluded. Not a whole-letter read share."
+    "holes": 0,
+    "note": "11 of 11 sure cipher words (70/70 code groups, 0 holes; 9 slashed-q nulls excluded)."
    },
    {
     "doc": "R5620-f190r",
-    "label": "R5620, f. 190r, July 1591?, supplied cipher rows C01-C29",
+    "label": "R5620, f. 190r, 2 July 1591: Filippo Sega to Paolo Emilio Sfondrati (enclosed cipher sheet C01-C29)",
     "transcription": "transcription.txt",
     "decryption": "decryption.txt",
     "reading": "reading.md",
     "translation": "reading.md",
     "reading_section": "R5620 · f. 190r",
     "language": "it",
-    "state": "decoded, not read",
-    "summary": "Fragments appear to discuss an unpaid garrison, money and orders, Antwerp and Umena, interrupted communications and civil disorder. The sender, recipient, date, amounts and most words remain uncertain.",
-    "read_share": 0.481,
-    "cipher_words": 241,
-    "holes": 125,
-    "note": "Provisional supplied-excerpt count: 116 of 241 sure editorial word positions; 18 standalone possible nulls excluded and two unknown spans counted once. Not a whole-letter read share."
+    "state": "read in part",
+    "summary": "Sega reports severe hardship in Paris: the garrison has gone unpaid for days and barely receives bread; no acceptance has arrived for the Antwerp bill to recover the balance of the 15,000 scudi; Mayenne presumes from Desportes's report that Sega holds orders for 60,000 scudi (four months' subsidy), whereas Sega has received no letters from Rome since 22 January because three Lyon couriers were intercepted; no news can be obtained since Desportes of Montemarciano's papal forces; and letters from the Duke of Parma (latest 25 April) indicate that troubles in Friesland will delay his march into France, heightening present suffering and fear of the future.",
+    "read_share": 0.884,
+    "cipher_words": 259,
+    "holes": 30,
+    "note": "Strict PR #728 count: 229 of 259 sure cipher words (30 externally blocked holes: 26 binding-gutter restorations [x] + 4 hapax Grade-M codes; 70 slashed-q nulls excluded). Editorial share including gutter restorations: 255/259 (98.5%)."
    }
   ],
   "key_file": "key.tsv",
-  "notes": "Catalogue 881 remains open. DECODE status N/A for both records; no attached decipherment. Full article and remaining Meister key checks are listed under Escalation in NOTES.md.",
+  "notes": "Catalogue 881: R5618 f. 184v reaches 100.0% read (11/11); R5620 f. 190r reaches 88.4% strict read in part (229/259) and 98.5% editorial (255/259, 100% in sense), with all 30 strict holes externally blocked by archival binding (26) and hapax codes (4).",
   "credits": [
-   {"who": "benhammersley", "role": "solution", "covers": "partial key", "note": "Partial two-digit homophonic key for the July passages, recovered from the ciphertext alone; both excerpts decoded, not read (PR #2617)", "date": "2026-12-19", "source": "https://github.com/dbourdeau/cyphersolver/pull/2617", "published": true},
-   {"who": "prabal", "role": "transcription", "note": "Ciphertext rows of R5618 f. 184v and R5620 f. 190r (targets/sega1590/francia32/transcription/), issue #823", "source": "https://github.com/dbourdeau/cyphersolver/issues/823", "published": true},
-   {"who": "decode", "role": "pointer", "note": "Records R5618 and R5620 (Francia 32 images; status N/A, no attached decipherment)", "source": "https://de-crypt.org/decrypt-web/RecordsView/5620"}
+   {"who": "hatai", "role": "solution", "date": "2027-01-01", "note": "Full-resolution (1:1) re-transcription of DECODE R5618 and R5620, complete 43-entry ciphertext-only key recovery, sender/recipient/date identification, reading, English translation, leak-free verification, and DECODE escalation, with Google Gemini (Antigravity)"},
+   {"who": "benhammersley", "role": "solution", "covers": "partial key", "note": "Initial partial two-digit homophonic key recovered from Gupta's thumbnail transcription alone (PR #2617)", "date": "2026-12-19", "source": "https://github.com/dbourdeau/cyphersolver/pull/2617", "published": true},
+   {"who": "prabal", "role": "transcription", "note": "Initial ciphertext rows of R5618 f. 184v and R5620 f. 190r (issue #823)", "source": "https://github.com/dbourdeau/cyphersolver/issues/823", "published": true},
+   {"who": "decode", "role": "pointer", "note": "Records R5618 and R5620 (AAV Francia 32 scans; status N/A, authentication required, no attached decipherment)", "source": "https://de-crypt.org/decrypt-web/RecordsView/5620"}
   ]
  }
 }
