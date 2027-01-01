@@ -1,0 +1,468 @@
+{
+ "schema_version": 1,
+ "target": "villena1516",
+ "title": "Don García to the Marquis of Villena or don Alonso Téllez, Brussels, 31 March - 22 April 1516 (AHNOB, FRIAS,C.128,D.17)",
+ "documents": [
+  {
+   "id": "letter",
+   "read": "read in part",
+   "shelfmark": "Archivo Histórico de la Nobleza (Toledo), FRIAS,C.128,D.17 (PARES 3954500)",
+   "date": "31 March - 22 April 1516",
+   "year": 1516,
+   "country": "Spain",
+   "route": "don García at the court in Brussels -> the Marquis of Villena or don Alonso Téllez in Castile",
+   "language": "Spanish",
+   "pages": 7,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false
+   },
+   "length": {
+    "tokens": 6105,
+    "distinct": 621,
+    "unit": "mixed",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/3954500",
+    "image_quality": "poor",
+    "notes": "Counted by decode.py: 5,678 cover words (519 different) and 427 graphic signs (about 102 shapes) in 75 runs, both copies of the repeated passage included; 4,867 cover words and 416 signs without the second copy. 337 words in clear are not counted. _check_profile.py --measure gives a larger number, because it also counts labels, dots, comments and the words in clear. The images of PARES are small (about 1,000 x 1,685 pixels for a page) and are linked, not copied."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "code",
+   "homophonic"
+  ],
+  "summary": "Word-for-word code: every word is replaced by an ordinary Castilian word, two or three for the common ones; names and some words are spelt in graphic signs with several signs for a letter.",
+  "symbol_kind": "letters and symbols",
+  "word_division": "kept",
+  "distinct_symbols": 621,
+  "diacritics": {
+   "used": true,
+   "note": "Small signs written after a cover add the ending: SR -n, x -s, mr -r."
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "entries": 519,
+   "kinds": [
+    "common words",
+    "names",
+    "places",
+    "titles",
+    "word parts",
+    "syllables"
+   ],
+   "unread_groups": 43
+  },
+  "nulls": {
+   "present": true,
+   "count": 1
+  },
+  "key_order": "partly alphabetical",
+  "sibling_key": "None known. The records of the shelfmark and of the Villena letters in PARES were looked through on 2027-01-01.",
+  "notes": "The initial of a cover tells the initial of the plain word (a- for t-, b- for a-, f- for c-, t- for p- ...); covers in c- are persons and lands, covers in d- numbers and time. One cover carries all the forms of its word. Rare words are in clear or built from a stem and syllable covers."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "Catalogue vetting of 2 November 2026 (DECODE, Tomokiyo, Lasry, Galende Díaz) and web searches of 31 December 2026.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Chose the target, set the way of working, lent the GPU machines and asked for the reviews. No person has checked the signs, the reading or the translation.",
+  "tools": [
+   "word trigram model from printed texts of about 1450-1560 (scripts/build_lm.py)",
+   "simulated annealing over whole words (scripts/wsolve.py)",
+   "language models as judges of the word in a gap: salamandra-7b, ALIA-40b, Llama-3.3-70B-Instruct (scripts/lm_service_*.py)",
+   "reviews: Claude Fable 5.2 (blind transcription of 20 lines; reading and marks; notes and sources), gpt-6.3-astra (translation)"
+  ],
+  "models": [
+   "claude-opus-5-6",
+   "claude-fable-5-2",
+   "gpt-6.3-astra"
+  ],
+  "sessions": 5,
+  "first_date": "2026-12-31",
+  "last_date": "2027-01-01"
+ },
+ "solution": [
+  {
+   "kind": "access",
+   "what": "The five images of PARES 3954500 fetched and cut into strips.",
+   "result": "worked",
+   "date": "2026-12-31"
+  },
+  {
+   "kind": "transcription",
+   "what": "First transcription, page by page; replaced four hours later by a second one with the two copies of the repeated passage side by side.",
+   "result": "partial",
+   "date": "2026-12-31"
+  },
+  {
+   "kind": "statistics",
+   "technique": [
+    "frequency analysis"
+   ],
+   "what": "Counts and followers: the commonest covers behave like que, de, y. A code of whole words.",
+   "result": "worked",
+   "date": "2026-12-31"
+  },
+  {
+   "kind": "solver",
+   "technique": [
+    "hill climbing",
+    "simulated annealing"
+   ],
+   "what": "Eight versions of a word solver with the project's es-gutenberg text, and seven tests on made-up texts.",
+   "result": "failed",
+   "date": "2026-12-31"
+  },
+  {
+   "kind": "statistics",
+   "technique": [
+    "repeat/pattern analysis"
+   ],
+   "what": "3R.40-4L.33 repeats 2R.26-3L.29 with the same covers: the writer copied the passage twice. On the final transcription 844 signs are the same in the same order, 95.0 % of the first copy and 97.9 % of the second (scripts/copies.py).",
+   "result": "worked",
+   "date": "2026-12-31"
+  },
+  {
+   "kind": "control",
+   "technique": [
+    "simulated annealing",
+    "language-model scoring"
+   ],
+   "what": "Held-out letters of the time enciphered in the same system and length (4,900 tokens, 8 % damaged). In two texts the best three or four chains of six gave back 72-79 % of the tokens; the others stayed in false tables with worse scores.",
+   "result": "worked",
+   "date": "2026-12-31"
+  },
+  {
+   "kind": "solver",
+   "technique": [
+    "simulated annealing",
+    "language-model scoring"
+   ],
+   "what": "First blind run on the letter with a word trigram model of the time, 12 chains, no crib: 67.5 % of the tokens as in the final key.",
+   "result": "worked",
+   "date": "2026-12-31"
+  },
+  {
+   "kind": "solver",
+   "technique": [
+    "simulated annealing",
+    "contextual inference"
+   ],
+   "what": "Runs with the sure values held fixed; the remaining covers ranked from their sentences.",
+   "result": "worked",
+   "date": "2026-12-31"
+  },
+  {
+   "kind": "hypothesis",
+   "technique": [
+    "contextual inference",
+    "manual reconstruction"
+   ],
+   "what": "The graphic signs are letters with homophones, used for names and a few words. The 75 runs solved from the sentences and from each other; three stay open or doubtful (runs 11, 12 and 28).",
+   "result": "worked",
+   "date": "2026-12-31"
+  },
+  {
+   "kind": "hypothesis",
+   "technique": [
+    "key-structure hypothesis",
+    "statistical test"
+   ],
+   "what": "The list was made in alphabetical order: the initial of the cover tells the initial of the word. 162 of the 207 values fixed before this was noticed have the commonest initial of their class; 47 ± 3 at random (scripts/rule_test.py).",
+   "result": "worked",
+   "date": "2026-12-31"
+  },
+  {
+   "kind": "solver",
+   "technique": [
+    "language-model scoring"
+   ],
+   "what": "Rare covers ranked inside the words that the order allows, with three language models of 7, 40 and 70 thousand million parameters.",
+   "result": "partial",
+   "date": "2026-12-31"
+  },
+  {
+   "kind": "control",
+   "technique": [
+    "language-model scoring"
+   ],
+   "what": "The three models on 120 words hidden in a memorial written at Brussels in March 1516 and printed in 1875: of 45 words given with p of .9 or more 41 are right.",
+   "result": "worked",
+   "date": "2026-12-31"
+  },
+  {
+   "kind": "control",
+   "technique": [
+    "language-model scoring",
+    "statistical test"
+   ],
+   "what": "Blind test of 474 places without the order of the list: the best word fits the order at 97 of 200 places of the well-tested values (18 by chance) and is then the word of the key at 91 of 97 (scripts/blind_test.py). The sentence around the gap was the reading itself, so this shows that the key agrees with itself. The marks of the reading follow this test.",
+   "result": "worked",
+   "date": "2026-12-31"
+  },
+  {
+   "kind": "transcription",
+   "what": "Doubtful signs and all graphic runs looked at again on the images; look-alike covers tested against each other place by place.",
+   "result": "worked",
+   "date": "2026-12-31"
+  },
+  {
+   "kind": "literature search",
+   "what": "Events of the letter found afterwards in other sources: the revolt of Palermo, doctor Guevara sent to Sicily, the ambassador from England, Diego de Valdes, the talks on Naples, Adrian of Utrecht out of favour (NOTES.md, with what the sources do not have). Diego (Flores) comes from a source; the abbreviation LNIDO de VARGAS was read after the source was known.",
+   "result": "worked",
+   "date": "2026-12-31"
+  },
+  {
+   "kind": "verification",
+   "what": "The unedited output of the key compared with the reading word by word: some fifty places changed or marked, the share by words from 94.8 to 94.4 %. A review by a second model was asked for and could not be made (no quota left).",
+   "result": "worked",
+   "date": "2026-12-31"
+  },
+  {
+   "kind": "verification",
+   "technique": [
+    "language-model scoring"
+   ],
+   "what": "The 70B model read the finished text three words at a time (1,623 groups) and the least likely groups were looked at again on the images. Eight places mended, among them the challenge at 3R.24-25, where a cover had been taken for its look-alike. Share by words from 94.4 to 94.5 %.",
+   "result": "worked",
+   "date": "2026-12-31"
+  },
+  {
+   "kind": "sibling key",
+   "what": "Other letters of don García looked for in PARES around FRIAS,C.128,D.17. From the evening of 31 December the site refused scripts (403).",
+   "result": "failed",
+   "date": "2026-12-31"
+  },
+  {
+   "kind": "verification",
+   "what": "Blind transcription by Claude Fable 5.2 in a session of its own: 20 lines drawn at random, enlarged, with the list of the covers and nothing else. 218 of 295 words the same (74 %), 204 of the 237 given without a doubt (86 %). All differences looked at again on the enlarged page: one slip of the transcription, two places now doubtful, one word in clear.",
+   "result": "worked",
+   "date": "2027-01-01"
+  },
+  {
+   "kind": "verification",
+   "what": "Review of the reading and the marks by Claude Fable 5.2 in another session, without the images: grade B, 14 passages that make no sense, words that the key does not give and that had no mark, six values that are only probable. gpt-6.3-astra had declined this review.",
+   "result": "worked",
+   "date": "2027-01-01"
+  },
+  {
+   "kind": "verification",
+   "what": "Review of the notes, the figures and the sources by Claude Fable 5.2 in a third session; gpt-6.3-astra compared the English with the Spanish (54 places corrected).",
+   "result": "worked",
+   "date": "2027-01-01"
+  },
+  {
+   "kind": "reading",
+   "what": "Every point of the reviews checked on the enlarged page. Some 55 places of the transcription, the key and the reading corrected, and stricter marks: letters supplied, words that do not suit their sentence and weak values on one place are holes. The share by words went from 94.5 to 92.9 %.",
+   "result": "worked",
+   "date": "2027-01-01"
+  },
+  {
+   "kind": "hypothesis",
+   "technique": [
+    "key-structure hypothesis",
+    "statistical test"
+   ],
+   "what": "The order of the list tested on 97 values that were only probable when it was noticed and had no part in the table: 54 fit it, 7 ± 3 at random, at most 20 in 20,000 trials (scripts/rule_test.py).",
+   "result": "worked",
+   "date": "2027-01-01"
+  },
+  {
+   "kind": "sibling key",
+   "what": "The project's sweep of PARES titles (research/pares_ags/hits.jsonl, 2,027 records): 14 records of the Frías archive, none of them another letter to a Villena or a Téllez, and no other early one. The neighbours of the shelfmark not opened yet.",
+   "result": "partial",
+   "date": "2027-01-01"
+  },
+  {
+   "kind": "solver",
+   "technique": [
+    "simulated annealing",
+    "language-model scoring"
+   ],
+   "what": "The solver run again without any crib on the corrected transcription: the best of twelve chains has 72.7 % of the tokens as in the key and 32 of the 40 commonest covers (scripts/blind_run.py).",
+   "result": "worked",
+   "date": "2027-01-01"
+  },
+  {
+   "kind": "literature search",
+   "what": "atalejo (two places) is a neighbour who harms the king's land. The reading reviewer had proposed the duke of Guelders from the sentence; Letters and Papers, vol. 2, nos. 1706, 1727, 1765 and 1782 (25 March - 18 April 1516) tell the same of him. Value now [?Gueldres], probable.",
+   "result": "partial",
+   "date": "2027-01-01"
+  },
+  {
+   "kind": "verification",
+   "what": "Second pass of the same reviewer on the corrected text: grade B, ten places that still give no sense, eight more words that needed a mark. They were marked, and so were two words in clear whose mark had been lost in printing. The share by words went from 92.9 to 92.7 %.",
+   "result": "worked",
+   "date": "2027-01-01"
+  },
+  {
+   "kind": "control",
+   "technique": [
+    "simulated annealing",
+    "statistical test"
+   ],
+   "what": "The solver on the same cover words in a random order, six orders with two chains each: best score -30,950, against -26,630 for the order of the page (scripts/blind_run.py 12 200 shuffle).",
+   "result": "worked",
+   "date": "2027-01-01"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Statistical validation (docs/_validate.py): 4686 tokens, 363 types, es-modern order 4: reading -1.953 per letter; random keys -2.298 (z 5.0); key annealed onto shuffled ciphertext best -1.82 (mean -1.824, z -25.4); annealer on the real text -1.78. Verdict: underdetermined.",
+   "result": "partial"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "sibling key",
+   "what": "PARES opened in a browser on 1 January 2027, records only. FRIAS,C.128 holds D.1 to D.19 (D.12 and D.13 gave no record, and D.20 to D.38 none either): apart from this letter they are of 1407 to 1452, or undated and of that time. The Villena series of private letters (71 records), letters with the royal house (51) and the undetermined series (13) name no other letter in cipher, and no other letter of a García to them. No second letter in this code is known.",
+   "result": "failed"
+  }
+ ],
+ "outcome": {
+  "validation": {
+   "date": "2027-01-01",
+   "model": "es-modern",
+   "file": "validation.tsv",
+   "tokens": 4686,
+   "types": 363,
+   "tokens_per_type": 12.91,
+   "score": -1.953,
+   "nulls": {
+    "random keys": {
+     "n": 200,
+     "mean": -2.298,
+     "sd": 0.069,
+     "max": -2.147,
+     "z": 5.0,
+     "p": 0.005
+    },
+    "shuffled refit": {
+     "n": 6,
+     "mean": -1.824,
+     "sd": 0.005,
+     "max": -1.82,
+     "z": -25.4,
+     "p": 1.0
+    }
+   },
+   "power": -1.78,
+   "verdict": "underdetermined",
+   "notes": "claimed per-occurrence score -1.953; polyphony 0.0; 545 unread tokens left out; annealer on the real text from random keys reached -1.78. The negative control, a made-up reading, gets the same verdict (underdetermined). The values of this code are whole words, and the letters inside a word are good Spanish wherever the word stands, so a model of letters cannot judge the order of the words. The solver on the same words in random order does (NOTES.md, Checks)."
+  },
+  "class": "read in part",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "No key, sibling or clear text was used: the common covers come from a word solver with no crib, the graphic signs from the sentences, the rare covers from the sentence and the order of the list. The model that did the work knows the history of 1516 in general; no source on the events was opened before the first full draft. Two values (Diego, Gueldres) rest on printed sources and count as holes.",
+  "contribution": [
+   "transcription",
+   "key recovered",
+   "sender or date identified",
+   "catalogue correction"
+  ],
+  "codes_open": {
+   "open": 43,
+   "total": 519,
+   "tokens_open": 53
+  },
+  "fraction_read": 0.927,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "reading.txt: 4333 of 4675 cipher words (research/reading_audit program and scripts/marks.py); words in clear (*...*) left out; every doubtful, supplied or lost word, every word with a letter supplied and every cover with no value is a hole. The second copy of the repeated passage is not counted.",
+  "verification": [
+   "matched control",
+   "historical consistency"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "dudout",
+    "role": "new cipher",
+    "date": "2026-10-28",
+    "note": "Found the letter in his PARES sweep and described its code of ordinary words (catalogue 845).",
+    "source": "catalogue.json, entry 845"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "43 covers with no value (53 words), 39 of them on one place; among them the persons deudo and aldabon and eight numbers",
+    "blocker": "open-codes",
+    "detail": "the sentence allows more than one word, and no second letter in this code is known"
+   },
+   {
+    "item": "112 covers with a probable value, the sign doubts and the words that do not suit their sentence, 195 words",
+    "blocker": "open-codes",
+    "detail": "104 of these covers stand on one place"
+   },
+   {
+    "item": "27 words supplied, 37 with letters supplied",
+    "blocker": "open-codes",
+    "detail": "the writer skips and repeats small words; nothing on the page stands for what he skipped"
+   },
+   {
+    "item": "about 28 words at the torn corner of the last page",
+    "blocker": "needs-physical-access",
+    "detail": "a loose scrap lies on the sheet out of its place"
+   },
+   {
+    "item": "graphic run 12 (1.48)",
+    "blocker": "illegible",
+    "detail": "three of its five signs are blotted"
+   },
+   {
+    "item": "graphic run 28 (EVURÇ, 2R.2)",
+    "blocker": "workable",
+    "detail": "the signs are clear, the place is not identified; perhaps Luxembourg (Lucenburc) without its first letters"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "letter",
+    "label": "Letter of 31 March - 22 April 1516, without the second copy of the repeated passage",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.txt",
+    "translation": "reading_en.md",
+    "language": "es",
+    "state": "read in part",
+    "read_share": 0.927,
+    "cipher_words": 4675,
+    "holes": 342,
+    "clear_markup": "*",
+    "floor_used": false,
+    "summary": "A Castilian at the court of the young Charles in Brussels tells his patrons how things stand after the death of King Ferdinand: the late king's ambassador keeps his place, Chièvres rules the king, Pero Vélez de Guevara challenges the ambassador, Palermo has risen against the viceroy, and France claims Naples. He advises them to win Cardinal Cisneros and to write to the king, to Chièvres and to the Emperor.",
+    "reading_review": {
+     "grade": "B",
+     "by": "Claude Fable 5.2, in a session that did not make the reading; not a person",
+     "reader_kind": "model",
+     "date": "2027-01-01",
+     "note": "Read twice as sentences, the Spanish text against the unedited output of the key, the transcription and the key; no images, no sources. The challenge of Vélez de Guevara, the portrait of Chièvres, the questions about the Queen, Adrian and the hat, Palermo, Girón and the closing advice read as connected Castilian. About ten short passages give no sense, chiefly 2L.11-22, 3L.5-12, 3R.1-5 and 4R.1-8 with the torn corner. Doubtful words are marked; a few unmarked ones remain uncertain."
+    }
+   }
+  ],
+  "key_file": "key.json",
+  "key_evidence": "The order of the list, found after the values that it tests: 162 of 207 fixed values have the commonest initial of their class (47 ± 3 at random), and 54 of 97 values that were only probable then fit the table (7 ± 3 at random). Events read in the draft and found only afterwards in other sources: the revolt of Palermo and the viceroy's flight, doctor Guevara and the ambassador of Milan sent to Sicily, the ambassador back from England, Valdés with the Emperor's ambassador, the right to Naples put before judges. No held-out page, key or second letter is known, so the maintainers must judge whether this is enough.",
+  "notes": "109 words under the 95 % bar. If the 75 sure values that stand on one place were holes the share would be 91.1 %; if the 128 words printed in another form than the entry of the key (forms.tsv) were holes, 89.9 %. Three of the 75 graphic runs are doubtful, not read or not identified. The reviews are by models; no person has checked the work. The credit of the person who sends this folder (role: solution) is for the maintainers to add, with the name given in the pull request."
+ }
+}
