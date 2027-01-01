@@ -1,0 +1,287 @@
+{
+ "schema_version": 1,
+ "target": "elliberal1910maria",
+ "title": "El Liberal (Madrid), 12, 13 and 15 December 1910: Gabriel to María, in figures and letters with a dummy sign before every word",
+ "documents": [
+  {
+   "id": "1910-12-12",
+   "read": "read",
+   "shelfmark": "El Liberal (Madrid), 12 December 1910, p. 4 (BNE, Hemeroteca Digital)",
+   "year": 1910,
+   "date": "12 Dec 1910",
+   "country": "Spain",
+   "route": "private notice; Gabriel to María",
+   "language": "Spanish",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment with the text."
+   },
+   "length": {
+    "tokens": 61,
+    "distinct": 23,
+    "unit": "mixed",
+    "measured": true,
+    "file": "transcription_1910-12-12.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://hemerotecadigital.bne.es/hd/es/viewer?id=b72d0960-63cc-479a-afcb-9d8840acc3a6&page=4",
+    "image_quality": "good",
+    "notes": "Copied from the page by the contributor (issue #5850), twice; the two copies agree in 1,067 of 1,083 signs over the three notices. The review did not open the page."
+   }
+  },
+  {
+   "id": "1910-12-13",
+   "read": "read in part",
+   "shelfmark": "El Liberal (Madrid), 13 December 1910, p. 4 (BNE, Hemeroteca Digital)",
+   "year": 1910,
+   "date": "13 Dec 1910",
+   "country": "Spain",
+   "route": "private notice; Gabriel to María",
+   "language": "Spanish",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment with the text."
+   },
+   "length": {
+    "tokens": 231,
+    "distinct": 29,
+    "unit": "mixed",
+    "measured": true,
+    "file": "transcription_1910-12-13.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://hemerotecadigital.bne.es/hd/es/viewer?id=9eab9814-ec29-49db-8fb2-d579db4bce5e&page=4",
+    "image_quality": "good",
+    "notes": "Copied from the page by the contributor (issue #5850), twice; the two copies agree in 1,067 of 1,083 signs over the three notices. The review did not open the page."
+   }
+  },
+  {
+   "id": "1910-12-15",
+   "read": "read",
+   "shelfmark": "El Liberal (Madrid), 15 December 1910, p. 4 (BNE, Hemeroteca Digital)",
+   "year": 1910,
+   "date": "15 Dec 1910",
+   "country": "Spain",
+   "route": "private notice; Gabriel to María",
+   "language": "Spanish",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment with the text."
+   },
+   "length": {
+    "tokens": 759,
+    "distinct": 34,
+    "unit": "mixed",
+    "measured": true,
+    "file": "transcription_1910-12-15.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://hemerotecadigital.bne.es/hd/es/viewer?id=85d9c08e-d54e-492e-8a55-dcadb110ad39&page=4",
+    "image_quality": "good",
+    "notes": "Copied from the page by the contributor (issue #5850), twice; the two copies agree in 1,067 of 1,083 signs over the three notices. The review did not open the page."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "One sign for each letter: figures 6 to 9 and g for the vowels a, e, i, o, u, then h to z and A to E for the consonants in their order. The first sign of every word is a dummy figure; a sign like a per cent sign repeats the letter before it.",
+  "symbol_kind": "digits and letters",
+  "distinct_symbols": 25,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": true
+  },
+  "key_order": "alphabetical",
+  "word_division": "kept"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "The contributor found no key or answer in the paper in the months searched, and nothing on Klaus Schmeh's blog or by web search (31 December 2026).",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Jacob Houtrouw set the task and sent the result; AI agents searched, copied, solved and wrote it up. No person has compared the reading with the scan.",
+  "tools": [
+   "search of machine text of newspapers (contributor)",
+   "hill-climbing solver (contributor)",
+   "decode.py (this folder)",
+   "docs/_replay.py"
+  ],
+  "models": [
+   "Claude Opus 5.6 (contributor, as stated in issue #5850)",
+   "AI agent (review for the maintainers)"
+  ],
+  "first_date": "2026-12-31",
+  "last_date": "2027-01-01"
+ },
+ "solution": [
+  {
+   "date": "2026-12-31",
+   "kind": "literature search",
+   "what": "Search of the machine text of 19,841 issues of El Liberal for words in which figures and letters alternate (contributor, issue #5850).",
+   "result": "worked",
+   "technique": [
+    "exhaustive search"
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "transcription",
+   "what": "Copied twice from the page pictures by AI agents of the contributor. The review did not open the pages.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "hypothesis",
+   "what": "Key found by the contributor's solver from the signs alone, with the first sign of each word left out. The table of the 15th alone reads 9 of 12 and 20 of 33 words of the other two. The solver runs were not repeated by the review.",
+   "result": "worked",
+   "technique": [
+    "hill climbing"
+   ]
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "verification",
+   "what": "The review applied the key by script to every sign; decode.py --check and docs/_replay.py: 129 of 171 cipher words as the key gives them, every other word marked.",
+   "result": "worked"
+  },
+  {"date": "2027-01-01", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 870 tokens, 26 types, es-modern order 4: reading -1.873 per letter; random keys -7.643 (z 6.0); key annealed onto shuffled ciphertext best -3.737 (mean -3.993, z 10.1); annealer on the real text -1.89. Verdict: pass.", "result": "worked"}
+ ],
+ "outcome": {"validation": {"date": "2027-01-01", "model": "es-modern", "file": "validation.tsv", "tokens": 870, "types": 26, "tokens_per_type": 33.46, "score": -1.873, "nulls": {"random keys": {"n": 200, "mean": -7.643, "sd": 0.96, "max": -4.966, "z": 6.0, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -3.993, "sd": 0.209, "max": -3.737, "z": 10.1, "p": 0.1429}}, "power": -1.89, "verdict": "pass", "notes": "claimed per-occurrence score -1.89; polyphony 0.001; 181 unread tokens left out; annealer on the real text from random keys reached -1.89"}, 
+  "class": "read in part",
+  "first_break": true,
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "Key found from the cipher text alone (contributor); no decipherment or key is known.",
+  "key_evidence": "The solver's table from the notice of 15 December alone, used unchanged, gives 9 of 12 words of 12 December and 20 of 33 words of 13 December (contributor's figures). The 24 signs follow one alphabetical plan that the solver was not told.",
+  "key_file": [
+   "key.tsv"
+  ],
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 0.7544,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "129 of 171 cipher words (decode.py --check).",
+  "verification": ["key confirms", "statistical test"],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "houtrouw",
+    "role": "new cipher with solution",
+    "date": "2026-12-31",
+    "note": "Jacob Houtrouw (writing as Jake Tschakka), with Claude Opus 5.6: search, transcription, key, reading and translation (issue #5850).",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5850"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "14 words of 13 December and 27 misprinted words of the other two",
+    "blocker": "illegible",
+    "detail": "misprints of the paper: a wrong, missing or damaged sign; no other copy is known"
+   },
+   {
+    "item": "4ao (15 December)",
+    "blocker": "too-short",
+    "detail": "the date of the next notice; a and o have no value in the key"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "1910-12-12",
+    "label": "El Liberal, Madrid, 12 December 1910, p. 4",
+    "transcription": "transcription_1910-12-12.txt",
+    "decryption": "decryption_1910-12-12.txt",
+    "reading": "reading_1910-12-12.md",
+    "translation": "translation_1910-12-12.md",
+    "language": "es",
+    "state": "read",
+    "read_share": 0.75,
+    "cipher_words": 12,
+    "holes": 3,
+    "summary": "Gabriel tells María that there is nothing in his thoughts but her name.",
+    "note": "9 of 12 cipher words as the key gives them.",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #5850 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2027-01-01",
+     "note": "One short sentence, clear; three misprints. 9 of 12 words."
+    }
+   },
+   {
+    "doc": "1910-12-13",
+    "label": "El Liberal, Madrid, 13 December 1910, p. 4",
+    "transcription": "transcription_1910-12-13.txt",
+    "decryption": "decryption_1910-12-13.txt",
+    "reading": "reading_1910-12-13.md",
+    "translation": "translation_1910-12-13.md",
+    "language": "es",
+    "state": "read in part",
+    "read_share": 0.5758,
+    "cipher_words": 33,
+    "holes": 14,
+    "summary": "Gabriel promises to tell María the key on the 15th, once he is sure of her, and offers any sacrifice.",
+    "note": "19 of 33 cipher words as the key gives them.",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #5850 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2027-01-01",
+     "note": "The sense is certain; 14 words are spoiled by the print. 19 of 33 words."
+    }
+   },
+   {
+    "doc": "1910-12-15",
+    "label": "El Liberal, Madrid, 15 December 1910, p. 4",
+    "transcription": "transcription_1910-12-15.txt",
+    "decryption": "decryption_1910-12-15.txt",
+    "reading": "reading_1910-12-15.md",
+    "translation": "translation_1910-12-15.md",
+    "language": "es",
+    "state": "read",
+    "read_share": 0.8016,
+    "cipher_words": 126,
+    "holes": 25,
+    "summary": "A long love letter: María does not dare to write; Gabriel swears that she will come to adore him. Then he prints the notice of the 13th again, corrected.",
+    "note": "101 of 126 cipher words as the key gives them.",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #5850 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2027-01-01",
+     "note": "Long and coherent; one word in five has a misprint, and the date at the end is unread. 101 of 126 words."
+    }
+   }
+  ]
+ }
+}

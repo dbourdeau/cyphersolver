@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Three hundred foot and a man on pay: two short Florentine ciphers</title>
+<meta name="description" content="Lorenzo Pagni reports in 1543 that a captain left Bologna with the tacit leave of somebody high up. Piero Dovizi in 1513 hides four words of gossip.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- site:nav -->
+<section class="hero">
+  <div class="cipherstrip" translate="no">19 = et &middot; 72 = Cardinale &middot; 95 = ?<br>et tacita licentia di [95]</div>
+  <p class="kicker">Florence &middot; 1513 and 1543 &middot; numbers for letters</p>
+  <h1>Three hundred foot and a man on pay: two short Florentine ciphers</h1>
+  <p class="sub">A few words in numbers inside letters that are otherwise in clear.</p>
+  <p class="meta">Daniel Bourdeau</p>
+</section>
+<main>
+<nav class="toc" aria-label="On this page"><span>On this page</span><a href="#pagni">Captain Fabiano leaves Bologna, 1543</a><a href="#dovizi">A man on pay, 1513</a><a href="#check">What was checked, and what was not</a><a href="#sources">Sources</a></nav>
+<div class="callout glance">
+<p class="gl-top"><strong>At a glance</strong><span class="gl-res">Known key, and a rule recovered from the ciphertext &middot; 15 of 17 cipher words in two letters</span></p>
+<dl>
+<dt>The letters</dt><dd>Lorenzo Pagni to Duke Cosimo I, 9 June 1543, and Piero Dovizi da Bibbiena to Niccol&ograve; Michelozzi, 23 May 1513.</dd>
+<dt>Where</dt><dd>Archivio di Stato di Firenze, Mediceo del Principato 361, c. 10r; Biblioteca Nazionale Centrale, Florence, Ginori Conti 29.105.b, c. 27r.</dd>
+<dt>The ciphers</dt><dd>Numbers for letters. Pagni also has numbers for words.</dd>
+<dt>How they were deciphered</dt><dd>Pagni: with a table that DECODE holds as R6021. Dovizi: the rule was found from the numbers.</dd>
+<dt>How much</dt><dd>Pagni: 12 of 13 cipher words. Dovizi: 3 of 4.</dd>
+<dt>Still open</dt><dd>The code 95 in Pagni, most likely the Pope; one letter or word before <i>vuol essere</i> in Dovizi.</dd>
+<dt>Credit</dt><dd>Yassin En Naimi, with Claude (<a href="https://github.com/dbourdeau/cyphersolver/issues/5834" rel="noopener">issue #5834</a> and <a href="https://github.com/dbourdeau/cyphersolver/issues/5837" rel="noopener">issue #5837</a>, CC BY 4.0).</dd>
+</dl>
+</div>
+
+<h2 id="pagni"><span class="num">01</span> Captain Fabiano leaves Bologna, 1543</h2>
+<p>The cipher words stand inside a clear sentence; here they are in bold.</p>
+<blockquote lang="it" translate="no"><p>come el Cap.no Fabiano <b>con participatione et scientia del Cardinale di Monte et tacita licentia di [95]</b> s&rsquo;era partito di Bologna co&rsquo; 300 fanti</p></blockquote>
+<blockquote><p>&hellip; how Captain Fabiano, <b>with the part and knowledge of Cardinal di Monte and the tacit leave of [95]</b>, had left Bologna with 300 foot &hellip;</p></blockquote>
+<p>The number 95 is not in the table. A clear report of 7 June 1543 in the same volume says that the men left with the Cardinal&rsquo;s understanding and &ldquo;di certa tacita licentia di S. S.t&agrave;&rdquo;. So 95 is most likely <i>Sua Santit&agrave;</i>, the Pope. The report is not a copy of this letter, so the word counts as open.</p>
+<p>It is not the key of <a href="pagni1544.html">Cristiano Pagni, 1544</a>.</p>
+
+<h2 id="dovizi"><span class="num">02</span> A man on pay, 1513</h2>
+<p>Piero Dovizi passes on a piece of gossip and laughs at himself.</p>
+<blockquote lang="it" translate="no"><p>Intra le altre, hoggi mi &egrave; detto che [18/o] vuol essere <b>huomo di soldo</b>: io confesso essere di quelli ala antica, et forse non discrepante da voi, col quale molto volentieri erraria.</p></blockquote>
+<blockquote><p>Among other things, I am told today that [18/o] wants to be <b>a man on pay</b>: I confess that I am one of the old-fashioned kind, and perhaps not different from you, with whom I would very gladly be wrong.</p></blockquote>
+<p>The number of a letter is its place in the alphabet plus one: a is 2, b is 3. The place comes from catalogue no. 11299. Our review made one correction in the clear text: <i>ala antica</i>, in the old way, where the contributor had <i>ala intra</i>.</p>
+
+<h2 id="check"><span class="num">03</span> What was checked, and what was not</h2>
+<ul>
+<li>For the maintainers an AI agent applied both keys again. It saw the page of Dovizi. The leaf of Pagni and the table R6021 were not opened.</li>
+<li>Who 18 is, and what became of Captain Fabiano, was not looked for. No person has checked the readings.</li>
+</ul>
+
+<h2 id="sources"><span class="num">04</span> Sources</h2>
+<ul>
+<li>Archivio di Stato di Firenze, Mediceo del Principato 361, <a href="https://archiviodistatofirenze.cultura.gov.it/iipsrv/iipsrv.fcgi?IIIF=/data/iip-data/asfi/mdp_carteggio_universale/361/0088_C_010_R.ptif/full/2000,/0/default.jpg" rel="noopener">c. 10r</a>.</li>
+<li>Biblioteca Nazionale Centrale di Firenze, Ginori Conti 29.105.b, <a href="https://teca.bncf.firenze.sbn.it/ImageViewer/servlet/ImageViewer?idr=BNCF0003826447&amp;azione=showImg&amp;sequence=54&amp;reduce=2&amp;mode=3" rel="noopener">c. 27r</a>.</li>
+<li>The table of Pagni: <a href="https://de-crypt.org/decrypt-web/RecordsView/6021" rel="noopener">DECODE R6021</a>.</li>
+<li>Transcriptions, readings and translations: Yassin En Naimi, with Claude, <a href="https://github.com/dbourdeau/cyphersolver/issues/5834" rel="noopener">issue #5834</a> and <a href="https://github.com/dbourdeau/cyphersolver/issues/5837" rel="noopener">issue #5837</a>, CC BY 4.0.</li>
+</ul>
+<p class="muted">Transcriptions, keys, readings, translations and notes: <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/pagni1543"><code translate="no">pagni1543</code></a>, <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/dovizi1513"><code translate="no">dovizi1513</code></a>.</p>
+</main>
+<!-- site:footer -->
+</body>
+</html>

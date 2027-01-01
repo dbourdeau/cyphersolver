@@ -1,8 +1,10 @@
-# Madrid to the Bavarian envoy in Vienna, 9 May 1698 (BayHStA, Gesandtschaft Wien 115): key rebuilt and tested; the letter is already known in clear
+# The Bavarian court's number cipher, 1698 and 1702: two letters from Madrid and the Elector Max Emanuel to Count Monasterol; all three known in clear
 
 Status: **read, and already known in clear.** Someone wrote the letters above the numbers at the time. We copied them, took the key from five of the eight pages and tested it once on the other three: **750 of 753 numbers (0.996)**, best of 200 shuffled keys 0.248. We claim no new decipherment, only the key and the texts.
 
-Contributed by Brice Dudout, with Claude agents. No person has checked the copies against the images.
+**Added on 1 January 2027: a letter of 8 November 1702 in the same key** (Jacob Houtrouw, [issue #5845](https://github.com/dbourdeau/cyphersolver/issues/5845)), read: **244 of 269 cipher words (90.7%)** from the key alone. He found the table from the numbers, without knowing of this folder. The text has been in print since 1888.
+
+The letters of 1698 and the key were contributed by Brice Dudout, with Claude agents; the letter of 1702 by Jacob Houtrouw (writing as Jake Tschakka), with Claude Opus 5.6, CC BY 4.0. No person has checked the copies against the images.
 
 ## Document
 
@@ -75,6 +77,31 @@ The letter describes a divided and inactive court; the right of the Electoral Pr
 
 **Limits.** The copyist of the numbers could not avoid seeing the letters above them, nor the copyist of the letters the numbers below. The coordinating agent had the May key and saw small images of all pages before writing the rule. *Documentos inéditos* (2004) was not consulted and may print this letter too.
 
+## Third letter: the Elector to Count Monasterol, Ehingen, 8 November 1702
+
+**Source.** Nationaal Archief, The Hague, States General, 1.01.02 inv. 6586 (secret letters from Vienna), [scan 102](https://service.archief.nl/iip/iipsrv?IIIF=e4/4b/47/4b/ad/c0/44/d9/94/60/dc/a0/73/ac/d1/77/803f7d4d-0ba7-4d98-b6db-6bfb09857f9e.jp2/full/2800,/0/default.jpg) left (foot) to [scan 103](https://service.archief.nl/iip/iipsrv?IIIF=e4/4b/47/4b/ad/c0/44/d9/94/60/dc/a0/73/ac/d1/77/c6cd95a9-45fd-44e5-bb17-af6d55e8791b.jp2/full/2800,/0/default.jpg) left (top). It is a printed sheet of 1703. The Emperor's side had intercepted the letter and printed it, numbers and all, with other letters of that autumn. The Dutch envoy in Vienna, Hamel Bruyninx, sent the sheet to The Hague on 14 February 1703. Maximilian II Emanuel, Elector of Bavaria, writes in French to his envoy in Paris, half in clear and half in numbers.
+
+**Same key.** All 57 letter numbers that this table and `key_june.tsv` have in common are equal. So the Elector's service still used the cipher in 1702. New are the numbers 10 to 23: they mean nothing and stand mostly between words (222 of 1,378 numbers). `key_1702.tsv` is `key_june.tsv` with these fourteen numbers added. The contributor gives 63 = *a* from its place in the table only; no letter has it. In 1698 a dash stands above 63, so it stays empty here.
+
+**How it was solved.** From the numbers alone, by a solver (contributor). He did not know of this folder. It is an independent proof of the key of 1698, which was there first, from letters written above the numbers.
+
+**In print since 1888.** Melchior de Vogüé printed a clear copy from Munich in *Villars d'après sa correspondance*, vol. 2, Appendice no. 29, [pp. 238-240](https://archive.org/details/villarsdaprssa02vog), without a word about cipher. The contributor found it after his reading. The review compared the two texts: they agree sentence by sentence, with small differences of wording.
+
+**Order.** The sheet has two stretches in the wrong order, as if two leaves had changed places: after "quoy croire" it goes on with "magne font entendre". `transcription/1702nov.txt` keeps the printed order in its comment lines and has the words below in the right order, which is also that of the copy of 1888.
+
+**Count.** 269 cipher words by the spaces of the reading. 25 have a wrong or missing number in the print: 244 of 269. The contributor counts 245: in "perdre. Le comte" the print has one number too many (33, *i*), which his reading passes over; it is marked as a hole here. With the copy of 1888 all 269 words are sure.
+
+**What it says.** Villars was to cross the Black Forest and join the Elector, and has not come. Max Emanuel is outraged that Paris suspects him. He blames the French envoy Ricous (the print has Ricour) for false reports and for a letter written without cipher, which was intercepted and made the ground of the ban. Money comes "goutte a goutte". Without help he will lose his troops, his states, his liberty or his life. Could a large sum in coin be got to him through Switzerland, to Memmingen?
+
+**Checked and not checked.** The key run by script gives the contributor's output letter for letter. The top 27 lines of scan 102 right were compared: no difference; the slips 64, 48, 82, 42, 32 and 50 are in the print. Not checked: the rest of scan 102 and scan 103, the solver runs, the time stamp of his sealed reading, Pelet, Lamberty and the *Feldzüge des Prinzen Eugen*.
+
+**Another letter that may be in this key.** Catalogue no. 11626: Max Emanuel to Monasterol, in the state archive at Marburg (HStAM 340 Milchling von Schönstadt, 612), undated, not digitised. It may be a copy of this very letter. Not tested.
+
+## Transcription doubts
+
+- the doubtful numbers of 1698 (marked `?` in the transcriptions) - read: as marked; checked: image, decode, transcription; see the two tests above.
+- 64, 48, 82, 42, 32 and 50 in the letter of 1702, where the word wants another number - read: as printed; checked: image, decode, transcription; they are slips of the print and count as holes.
+
 ## Prior art (24 Dec 2026)
 
 No edition, reading or key found. Searched: this repository (files, issues, pull requests: Mörmann, Gesandtschaft Wien, BayHStA, Bertier, Baumgarten); all key files of this repository, by program, for sixteen of the values, none fits; two web searches; and, after this folder was first written, the public lists of DECODE and the site and blog of Cryptiana. In DECODE the 170 records that start in 1695-1700 and the 329 records for Madrid were looked through: none is Bavarian; nothing comes up for Mörmann, Moermann, "Wien 115", Bertier or Baumgarten. The records for Bavaria were looked through in part, and no image was opened. Cryptiana has no article on this correspondence; three of its longer pages were not opened. **Not consulted:** Adalbert de Baviera and G. Maura, *Documentos inéditos referentes a las postrimerías de la Casa de Austria en España* (2004 edition), which prints Bavarian letters from Madrid of these years and may hold this one; Gaedeke, Heigel and Legrelle.
@@ -84,3 +111,13 @@ No edition, reading or key found. Searched: this repository (files, issues, pull
 - 35 and 83, not seen in either letter, and 62, 63, 78, 89, 90, seen once - blocker: workable; other letters from Madrid in the same volume, not searched for this folder.
 - Comparison with *Documentos inéditos* - blocker: not attempted.
 - Writer and recipient by name - blocker: workable; other letters of the volume in the same hand.
+- 1702: 25 words with a wrong or missing number in the sheet of 1703 - blocker: needs-physical-access; the intercepted letter itself. The copy printed in 1888 gives every one of these words.
+
+## Escalation
+
+- [x] siblings: the letter of 5 June 1698 in the same volume was added; the letter of 1702 was found in The Hague (issue #5845).
+- [x] clear-pages: all three letters are known in clear: letters above the numbers (1698), the copy printed in 1888 (1702).
+- [x] known-keys: the table of 1702 equals the key of 1698 in all 57 common numbers; no other key here fits.
+- [x] print: Vogüé 1888 has the letter of 1702. For the letters of 1698 see "Prior art"; *Documentos inéditos* was not consulted.
+- [x] key-rebuild: numbers 10 to 23 added as empty.
+- [x] retry: every spoiled word of 1702 was compared with the copy of 1888.

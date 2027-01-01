@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A Ku Klux Klan telegram in cipher, 1923</title>
+<meta name="description" content="In January 1924 an Indianapolis newspaper printed a Klan telegram in cipher, without a solution. It speaks of money sent to Oklahoma and of Governor Walton.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- site:nav -->
+<section class="hero">
+  <div class="cipherstrip" translate="no">MNXYP WLUKU SVFHF SKLMI FXKMR<br>extra edition papers tonight<br>five alphabets, a new one after every five letters</div>
+  <p class="kicker">Jewett to Evans &middot; about 1 November 1923 &middot; printed 29 January 1924 &middot; five alphabets in turn</p>
+  <h1>A Ku Klux Klan telegram in cipher, 1923</h1>
+  <p class="sub">&ldquo;Papers here are shooting hard at the legislature to force anti Klan registration.&rdquo;</p>
+  <p class="meta">Daniel Bourdeau</p>
+</section>
+<main>
+<nav class="toc" aria-label="On this page"><span>On this page</span><a href="#text">What it says</a><a href="#key">The cipher and the other telegram</a><a href="#check">What was checked, and what was not</a><a href="#sources">Sources</a></nav>
+<div class="callout glance">
+<p class="gl-top"><strong>At a glance</strong><span class="gl-res">Ciphertext-only break &middot; complete (53 of 66 cipher words)</span></p>
+<dl>
+<dt>The telegram</dt><dd>From Jewett to Evans, the head of the Klan. <i>The Indianapolis Times</i> of 29 January 1924 printed the cipher text only.</dd>
+<dt>The cipher</dt><dd>Five simple alphabets. The first five letters go by the first, the next five by the second, and so on.</dd>
+<dt>Known before</dt><dd>The system. C. A. Deavours described it in 1989, from another telegram in the same key.</dd>
+<dt>How the key was found</dt><dd>From the letters of both telegrams together.</dd>
+<dt>How much</dt><dd>53 of 66 cipher words (80.3%).</dd>
+<dt>Still open</dt><dd>Thirteen words with a wrong letter in the print. A better print may stand in an Oklahoma paper.</dd>
+<dt>Credit</dt><dd>Jacob Houtrouw, with Claude Opus 5.6 (<a href="https://github.com/dbourdeau/cyphersolver/issues/5849" rel="noopener">issue #5849</a>, CC BY 4.0). The system: C. A. Deavours.</dd>
+</dl>
+</div>
+
+<h2 id="text"><span class="num">01</span> What it says</h2>
+<blockquote lang="en" translate="no"><p>Extra edition papers tonight [t]ell[s] [s]tory of funds bei[ng] sent to Oklahoma an[d] that you stated Walton had been obligated. Thi[s] is interesting, comming just as trial is sta[r]ting in senate. Papers here ar[e] a shooting hard at the legi[slat]ure to force anti Klan [r]egistration. So far we have succeeded through care[f]ul tactics to avoid any [r]egistration. Beleive that we will succeed unless [u]nforseen compl[ic]ations arise. {Jewett.}</p></blockquote>
+<p class="muted">[ ] = a letter that the print does not give. Other odd spellings are as in the cipher. { } = in clear.</p>
+<p>Governor Walton of Oklahoma was then on trial before the state senate. That is the trial in the telegram, and it dates the text to about 1 November 1923. In the contributor&rsquo;s view <i>obligated</i> has the lodge sense, sworn in, and <i>anti Klan registration</i> is a law that would make the Klan register. The telegram does not say so.</p>
+
+<h2 id="key"><span class="num">02</span> The cipher and the other telegram</h2>
+<p class="ct" translate="no" data-term-ok>mnxyp wluku svfhf sklmi fxkmr smqqi kaoda bbevx lrsbg tzlfr</p>
+<p>Another telegram in this key, of 395 letters, has been known since C. A. Deavours wrote about it in <i>Cryptologia</i> in 1989. Klaus Schmeh made it a challenge on MysteryTwister. Deavours had the system: five alphabets, a new one after every five letters. A solution came out on MysteryTwister in March 2026. We have not seen that solution or the article, so we cannot say whether the table is printed there. What seems to be new is the text of the telegram to Evans.</p>
+<p>Jacob Houtrouw found the clipping in the machine-read text of old newspapers. He saw that both telegrams use their letters alike, up to the 37th group. From there each group fits the alphabet after the one whose turn it is. So the paper dropped one group, inside the word <i>legislature</i>. In the known telegram five groups come back with their letters moved by one: a phrase used twice. &ldquo;Thousand nine hundred dollars&rdquo; opened both texts.</p>
+<p>A test by his account: the key taken from the known telegram alone gives 308 of 319 letters of this one correctly.</p>
+
+<h2 id="check"><span class="num">03</span> What was checked, and what was not</h2>
+<ul>
+<li>For the maintainers an AI agent applied the table to both telegrams and got the same text. It compared the newspaper text with the scan and found no difference.</li>
+<li>The known telegram is not counted here. By the contributor&rsquo;s count the table gives 69 of its 83 words.</li>
+<li>Not checked: the source of the known telegram, the solver runs, and the newspapers of Oklahoma. No person has checked the reading.</li>
+</ul>
+
+<h2 id="sources"><span class="num">04</span> Sources</h2>
+<ul>
+<li><i>The Indianapolis Times</i>, 29 January 1924, p. 4, &ldquo;Ain&rsquo;t it awful, Mabel?&rdquo;: <a href="https://tile.loc.gov/image-services/iiif/service:ndnp:in:batch_in_darrow_ver03:data:sn82015313:00383348754:1924012901:0302/200,2990,1700,570/full/0/default.jpg" rel="noopener">Library of Congress</a>.</li>
+<li>C. A. Deavours, &ldquo;A Ku Klux Klan Cipher&rdquo;, <i>Cryptologia</i> 13, no. 3 (1989). Not seen.</li>
+<li><a href="https://mysterytwister.org/challenges/level-x/ku-klux-klan" rel="noopener">MysteryTwister, Ku Klux Klan</a>, by Klaus Schmeh. Cited after the contributor.</li>
+<li>Transcription, key and reading: Jacob Houtrouw (writing as Jake Tschakka), with Claude Opus 5.6, <a href="https://github.com/dbourdeau/cyphersolver/issues/5849" rel="noopener">issue #5849</a>, CC BY 4.0.</li>
+</ul>
+<p class="muted">Transcriptions, keys, readings, translations and notes: <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/klan1923"><code translate="no">klan1923</code></a>.</p>
+</main>
+<!-- site:footer -->
+</body>
+</html>

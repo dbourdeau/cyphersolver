@@ -1,0 +1,230 @@
+{
+ "schema_version": 1,
+ "target": "elliberal1910currita",
+ "title": "El Liberal (Madrid), 12 and 17 December 1910: Gabriel to Currita, in the figures of the word PORTUGALES",
+ "documents": [
+  {
+   "id": "1910-12-12",
+   "read": "read",
+   "shelfmark": "El Liberal (Madrid), 12 December 1910, p. 4 (BNE, Hemeroteca Digital)",
+   "year": 1910,
+   "date": "12 Dec 1910",
+   "country": "Spain",
+   "route": "private notice; Gabriel to Currita",
+   "language": "Spanish",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment with the text."
+   },
+   "length": {
+    "tokens": 150,
+    "distinct": 25,
+    "unit": "mixed",
+    "measured": true,
+    "file": "transcription_1910-12-12.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://hemerotecadigital.bne.es/hd/es/viewer?id=b72d0960-63cc-479a-afcb-9d8840acc3a6&page=4",
+    "image_quality": "good",
+    "notes": "Copied from the page by the contributor (issue #5851), twice; the two copies agree in 412 of 434 signs over the two notices. The review did not open the page."
+   }
+  },
+  {
+   "id": "1910-12-17",
+   "read": "read in part",
+   "shelfmark": "El Liberal (Madrid), 17 December 1910, p. 6 (BNE, Hemeroteca Digital)",
+   "year": 1910,
+   "date": "17 Dec 1910",
+   "country": "Spain",
+   "route": "private notice; Gabriel to Currita",
+   "language": "Spanish",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment with the text."
+   },
+   "length": {
+    "tokens": 273,
+    "distinct": 34,
+    "unit": "mixed",
+    "measured": true,
+    "file": "transcription_1910-12-17.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://hemerotecadigital.bne.es/hd/es/viewer?id=da37e418-7c8d-4e48-96ff-668e71ea6b0f&page=6",
+    "image_quality": "good",
+    "notes": "Copied from the page by the contributor (issue #5851), twice; the two copies agree in 412 of 434 signs over the two notices. The review did not open the page."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "The figures 1 to 9 and 0 stand for the letters of PORTUGALES, ½ for n (and ñ), ¼ for m; the other letters stand for themselves. The first sign of every word is a dummy.",
+  "symbol_kind": "digits and letters",
+  "distinct_symbols": 12,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": true
+  },
+  "key_order": "keyword-derived",
+  "word_division": "kept"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "The contributor found no key or answer in the paper in the months searched, and nothing on Klaus Schmeh's blog or by web search (31 December 2026).",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Jacob Houtrouw set the task and sent the result; AI agents searched, copied, solved and wrote it up. No person has compared the reading with the scan.",
+  "tools": [
+   "search of machine text of newspapers (contributor)",
+   "hill-climbing solver (contributor)",
+   "decode.py (this folder)",
+   "docs/_replay.py"
+  ],
+  "models": [
+   "Claude Opus 5.6 (contributor, as stated in issue #5851)",
+   "AI agent (review for the maintainers)"
+  ],
+  "first_date": "2026-12-31",
+  "last_date": "2027-01-01"
+ },
+ "solution": [
+  {
+   "date": "2026-12-31",
+   "kind": "literature search",
+   "what": "Search of the machine text of 19,841 issues of El Liberal for words in which figures and letters alternate (contributor, issue #5851).",
+   "result": "worked",
+   "technique": [
+    "exhaustive search"
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "transcription",
+   "what": "Copied twice from the page pictures by AI agents of the contributor. The review did not open the pages.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "hypothesis",
+   "what": "All twelve values found by the contributor's solver from the signs alone. That the figures spell PORTUGALES was seen afterwards. The table of the 17th alone reads 20 of 24 words of the 12th. The solver runs were not repeated by the review.",
+   "result": "worked",
+   "technique": [
+    "hill climbing"
+   ]
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "verification",
+   "what": "The review applied the key by script to every sign; decode.py --check and docs/_replay.py: 47 of 65 cipher words as the key gives them, every other word marked.",
+   "result": "worked"
+  },
+  {"date": "2027-01-01", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 357 tokens, 30 types, es-modern order 4: reading -2.183 per letter; random keys -6.885 (z 5.7); key annealed onto shuffled ciphertext best -3.026 (mean -3.139, z 8.4); annealer on the real text -2.436. Verdict: pass.", "result": "worked"}
+ ],
+ "outcome": {"validation": {"date": "2027-01-01", "model": "es-modern", "file": "validation.tsv", "tokens": 357, "types": 30, "tokens_per_type": 11.9, "score": -2.183, "nulls": {"random keys": {"n": 200, "mean": -6.885, "sd": 0.825, "max": -5.139, "z": 5.7, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -3.139, "sd": 0.114, "max": -3.026, "z": 8.4, "p": 0.1429}}, "power": -2.436, "verdict": "pass", "notes": "claimed per-occurrence score -2.183; polyphony 0.0; 66 unread tokens left out; annealer on the real text from random keys reached -2.436"}, 
+  "class": "read in part",
+  "first_break": true,
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "Key found from the cipher text alone (contributor); no decipherment or key is known.",
+  "key_evidence": "The ten figures in order spell PORTUGALES, a word of ten different letters, and the solver did not use this. Its table from the notice of 17 December alone gives 20 of 24 words of 12 December (contributor's figure).",
+  "key_file": [
+   "key.tsv"
+  ],
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 0.7231,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "47 of 65 cipher words (decode.py --check).",
+  "verification": ["key confirms", "statistical test"],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "houtrouw",
+    "role": "new cipher with solution",
+    "date": "2026-12-31",
+    "note": "Jacob Houtrouw (writing as Jake Tschakka), with Claude Opus 5.6: search, transcription, key, reading and translation (issue #5851).",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5851"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "18 words with a misprint or a damaged sign",
+    "blocker": "illegible",
+    "detail": "the printer set o for 0, another wrong sign, or the type is broken; no other copy is known"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "1910-12-12",
+    "label": "El Liberal, Madrid, 12 December 1910, p. 4, to Currita",
+    "transcription": "transcription_1910-12-12.txt",
+    "decryption": "decryption_1910-12-12.txt",
+    "reading": "reading_1910-12-12.md",
+    "translation": "translation_1910-12-12.md",
+    "language": "es",
+    "state": "read",
+    "read_share": 0.8333,
+    "cipher_words": 24,
+    "holes": 4,
+    "summary": "Gabriel waits for an answer to a letter that Currita sent back torn and opened, and promises her the key called María.",
+    "note": "20 of 24 cipher words as the key gives them.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5851 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2027-01-01",
+     "note": "Coherent; four slips. 20 of 24 words."
+    }
+   },
+   {
+    "doc": "1910-12-17",
+    "label": "El Liberal, Madrid, 17 December 1910, p. 6, to Currita",
+    "transcription": "transcription_1910-12-17.txt",
+    "decryption": "decryption_1910-12-17.txt",
+    "reading": "reading_1910-12-17.md",
+    "translation": "translation_1910-12-17.md",
+    "language": "es",
+    "state": "read in part",
+    "read_share": 0.6585,
+    "cipher_words": 41,
+    "holes": 14,
+    "summary": "Gabriel agrees to come unrecognised and asks for place, hour and day. She will get the key María only when he is sure of her love.",
+    "note": "27 of 41 cipher words as the key gives them.",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #5851 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2027-01-01",
+     "note": "The sense is clear throughout; 14 of 41 words have a misprint or a damaged sign."
+    }
+   }
+  ]
+ }
+}

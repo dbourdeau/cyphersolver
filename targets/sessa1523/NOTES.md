@@ -83,7 +83,7 @@ Cardinals Volterra, Monte and Iacobacci; Soderini (Volterra) making war on the M
 favour; Siena after Petrucci's death (Francesco and Fabio Petrucci); the Datario, the bishopric of Tortosa; Rimini settled.
 
 ## Remaining gaps
-- R9660 decoded, not read (about 2,050 cipher tokens; after b34 a hole about every fifth word; only f. 141r's first cipher paragraph builds sentences) - blocker: no-key-material; about 100 code groups (472 occurrences) unattested in any deciphered Sessa page, the code not alphabetical
+- R9660 decoded, not read (about 2,050 cipher tokens; after b34 a hole about every fifth word; only f. 141r's first cipher paragraph builds sentences) - blocker: no-key-material; about 100 code groups (472 occurrences) unattested in any deciphered Sessa page, the code not alphabetical; about 25 of them have a value since 1 Jan 2027 (`gloss_values_5898.tsv`), and the letter has to be counted again with them
 - R9660 decipherment (of this duplicate or of the first copy), if it survives - blocker: needs-physical-access; RAH volume 9/27, not imaged (seven DECODE records only; RAH Biblioteca Digital refuses automated access)
 - R9660 spelled runs that do not form words as transcribed, ff. 141v-146v: re-read sign by sign on 12 Nov 2026 (below); spelled runs without sense and 25 doubtful signs remain, and lines 143v l. 16, 145v l. 11 and 146r l. 8 were not re-checked - blocker: not-attempted; those three lines
 - R9661-R9664 cipher text re-read (CSP 534, 540, 541, 544) - blocker: needs-physical-access; read at the time and calendared by Bergenroth; the full decipherments are those same unimaged leaves
@@ -132,6 +132,26 @@ probable, 74.0% sure only), not the 2,634 + 188 + 765 (78.7%) of `count95.txt`: 
 difference (0.6 point) is noted. Corrections: strict share used as the headline (sure only; probable = context-only values
 are holes), the quote bug named as a change made after the result. Not checked: the sign changes against the DECODE
 images (login).
+
+## Values from three other deciphered letters, 1 January 2027 (Mikael Hammarlind, issue #5898)
+
+The gap "about 100 code groups unattested in any deciphered Sessa page" gets smaller. Mikael Hammarlind, with Claude, took values from three letters of Sessa that carry a decipherment of the time, or have a copy that does ([issue #5898](https://github.com/dbourdeau/cyphersolver/issues/5898)):
+
+| letter | deciphered copy | second copy, marked "Non-decrypted" in DECODE |
+|---|---|---|
+| Rome, 29 Aug 1523, CSP Spain 2 no. 595 | R9787 | R9775 |
+| 13 Sept 1523, CSP no. 599 | R9836 | R9835 |
+| Rome, 28 Oct 1523, CSP no. 606 | R9841 | R9840 |
+
+So R9775, R9835 and R9840 were read at the time; nothing in them is a first decipherment. M. V. Prizmic used R9836 and R9841 before for key values (so the contributor).
+
+`gloss_values_5898.tsv` lists each group with its value, its source and its places in R9660. Examples: *rap* = duque de Milán, *goc* = Próspero (Colonna), *lo ror* = mil ducados, *Jam* = orden, *gab* = provee-. With them whole clauses of R9660 come out, among them 142v.3-5: no diligence has been enough, and now Próspero thought that all should contribute [..] thousand ducats a month, and that Florence should begin.
+
+- **Checked here:** nearly all his groups stand in Brice Dudout's transcription where he says. Three line numbers are corrected (*gab* 143v.10, *kaz* 145r.12, *hel* 143v.8).
+- **Kept apart:** *vum* (cifra) and *vun* (claro) are two groups. *lo* is mil here, while perez1526 has ñ for it.
+- **Not new:** *kaz* (-mente) was in the sessa1524 key and *qu* (efecto) in perez1526.
+- **Tentative:** values that rest on the sense are marked so in the file, and a word on them is a hole.
+- **Not checked:** the DECODE images and the glosses. R9660 was not counted again; it stays decoded, not read.
 
 ## Read share over cipher words only (16 Nov 2026)
 

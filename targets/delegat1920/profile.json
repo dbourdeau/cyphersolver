@@ -34,7 +34,7 @@
     },
     {
       "id": "U136",
-      "read": "not read",
+      "read": "read",
       "shelfmark": "Warsaw, CAW-WBH I.301.8.657, PDF part.page 3.129 • 136/g?",
       "date": "1920-12-22 (year inferred)",
       "year": 1920,
@@ -63,7 +63,7 @@
     },
     {
       "id": "U247",
-      "read": "not read",
+      "read": "read",
       "shelfmark": "Warsaw, CAW-WBH I.301.8.657, PDF part.page 3.126 • Delegat 247/d, signed Anatoljew 37, relay 2644 dated 21 January",
       "date": "1921-01-19?",
       "year": 1921,
@@ -161,7 +161,8 @@
     "models": [
       "OpenAI Codex",
       "Google Gemini"
-    ]
+    ],
+    "last_date": "2027-01-01"
   },
   "solution": [
     {
@@ -218,6 +219,12 @@
       "kind": "literature search",
       "what": "George Lasry's requests of 31 December 2026 (research/ww1ciphers_lasry_2026-12-31/requests.md): 2 record(s) of this target copied into ww1ciphers_lasry.md with their credit lines and measured against our own decryption where we have one.",
       "result": "worked"
+    },
+    {
+      "date": "2027-01-01",
+      "kind": "reading",
+      "what": "Issue #5844 (Tarruck Wheeler) taken in after a check: 24 = щ and the groups filled with 3s in U247 (both first read by George Lasry, ww1ciphers m/15049 and m/15047), 0845330 = ка in полка, the two damaged groups of 10643, the general proposed. U136 5 of 6 and U247 17 of 21 words.",
+      "result": "worked"
     }
   ],
   "outcome": {
@@ -264,7 +271,14 @@
         "date": "2026-12",
         "covers": "ww1ciphers readings, requests of 31 Dec 2026",
         "source": "https://www.ww1ciphers.com/m/15049",
-        "note": "First or fuller readings on the WWI Cipher Repository of 2 message(s): CAW-WBH, I.301.8.657/3, p. 129, 22 December 1920 (https://www.ww1ciphers.com/m/15049): \"Modern decryption by Craig Vander Galien ([Cyphersolver xviarmy1921]), December 2026; extended by George Lasry, December 2026\"; CAW-WBH, I.301.8.657/3, p. 126, 19 January 1921 (https://www.ww1ciphers.com/m/15047): \"Modern decryption by Craig Vander Galien ([Cyphersolver xviarmy1921]), December 2026; extended by George Lasry, December 2026\". Copied into ww1ciphers_lasry.md; our counts are not raised by them unless a document says so."
+        "note": "First or fuller readings on the WWI Cipher Repository of 2 message(s): CAW-WBH, I.301.8.657/3, p. 129, 22 December 1920 (https://www.ww1ciphers.com/m/15049): \"Modern decryption by Craig Vander Galien ([Cyphersolver xviarmy1921]), December 2026; extended by George Lasry, December 2026\"; CAW-WBH, I.301.8.657/3, p. 126, 19 January 1921 (https://www.ww1ciphers.com/m/15047): \"Modern decryption by Craig Vander Galien ([Cyphersolver xviarmy1921]), December 2026; extended by George Lasry, December 2026\". Copied into ww1ciphers_lasry.md; our counts are not raised by them unless a document says so. On 1 Jan 2027 two values of his were taken into our key: 24 = щ (m/15049) and the groups of U247 that are filled with 3s and not enciphered (m/15047)."
+      },
+      {
+        "who": "tarruckwheeler",
+        "role": "solution",
+        "date": "2027-01-01",
+        "note": "Tarruck Wheeler: the last group of U247 (полка), the two damaged groups of 10643 restored with one figure each, and the general proposed as Jędrzejewski (issue #5844).",
+        "source": "https://github.com/dbourdeau/cyphersolver/issues/5844"
       }
     ],
     "texts": [
@@ -279,10 +293,10 @@
         "translation": "texts/10643/en.txt",
         "clear_markup": "⟨⟩",
         "summary": "Krauklis and Ivanov ask about liaison, boundaries, regrouping, reserves and forward positions. They reproach the recipient for remaining silent.",
-        "cipher_words": 54,
-        "holes": 25,
-        "read_share": 0.537037,
-        "note": "One estimate over the surviving cipher body. [?…] marks an uncertain or excluded word. See words.tsv.",
+        "cipher_words": 53,
+        "holes": 24,
+        "read_share": 0.54717,
+        "note": "One estimate over the surviving cipher body. [?…] marks an uncertain or excluded word. See words.tsv. Since 1 Jan 2027 происходящую counts (24 = щ) and собрать is one hole with the damaged group 74529, so 29 of 53 (29 of 54 before).",
         "reading_review": {
           "grade": "B",
           "by": "PR review of #2287 (AI agent, for the maintainers); not a person",
@@ -292,35 +306,49 @@
       },
       {
         "doc": "U136",
+        "reading_review": {
+          "grade": "A",
+          "by": "PR review of #5844 (AI agent, for the maintainers); not a person",
+          "reader_kind": "model",
+          "date": "2027-01-01",
+          "note": "One plain sentence; 5 of 6 words, with 24 = щ."
+        },
         "label": "U136 · 136/g?",
         "language": "ru",
-        "state": "decoded, not read",
+        "state": "read",
         "transcription": "texts/U136/tape.txt",
         "decryption": "texts/U136/decode.tsv",
         "reading": "texts/U136/ru.txt",
         "translation": "texts/U136/en.txt",
         "clear_markup": "⟨⟩",
-        "summary": "After the switch, apparently an instruction to disregard a telegram. Only the final eleven groups use this key.",
+        "summary": "After the switch of key: pay no attention to this telegram. Only the final eleven groups use this key.",
         "cipher_words": 6,
-        "holes": 3,
-        "read_share": 0.5,
-        "note": "One estimate over the surviving cipher body. [?…] marks an uncertain or excluded word. See words.tsv."
+        "holes": 1,
+        "read_share": 0.833333,
+        "note": "Counted by the general rule since 1 Jan 2027 (issue #5844): a word counts when the cipher gives every letter as sent, and words that are not in the cipher ([в], [на]) are not counted. See words.tsv."
       },
       {
         "doc": "U247",
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #5844 (AI agent, for the maintainers); not a person",
+          "reader_kind": "model",
+          "date": "2027-01-01",
+          "note": "One sentence with the regiment number open; 17 of 21 words."
+        },
         "label": "U247 · Delegat 247/d, signed Anatoljew 37, relay 2644 dated 21 January",
         "language": "ru",
-        "state": "decoded, not read",
+        "state": "read",
         "transcription": "texts/U247/tape.txt",
         "decryption": "texts/U247/decode.tsv",
         "reading": "texts/U247/ru.txt",
         "translation": "texts/U247/en.txt",
         "clear_markup": "⟨⟩",
-        "summary": "A proposed priority exchange for a teacher captured on the Ubort. Her name and unit remain doubtful.",
-        "cipher_words": 27,
-        "holes": 17,
-        "read_share": 0.37037,
-        "note": "One estimate over the surviving cipher body. [?…] marks an uncertain or excluded word. See words.tsv."
+        "summary": "The writer proposes to insist that a teacher of a rifle regiment, V. Kh., taken prisoner on the river Ubort, be exchanged first.",
+        "cipher_words": 21,
+        "holes": 4,
+        "read_share": 0.809524,
+        "note": "Counted by the general rule since 1 Jan 2027 (issue #5844): a word counts when the cipher gives every letter as sent, and words that are not in the cipher ([в], [на]) are not counted. See words.tsv."
       },
       {
         "doc": "U222",
@@ -345,53 +373,53 @@
         }
       }
     ],
-    "fraction_read": 0.538462,
+    "fraction_read": 0.615385,
     "fraction_read_unit": "words",
     "fraction_read_method": "measured",
-    "fraction_read_source": "42 literal of 78 estimated cipher words in the two connected texts (10643 and U222); U136 and U247 are decoded, not read, and are not counted. See words.tsv. Copies, clear routing, service words and padding do not count. Verified values of George Lasry (lasry_verification.tsv, 30 Dec 2026) are included: none verified, so the count is unchanged.",
+    "fraction_read_source": "64 of 104 estimated cipher words in the four wires (replay.py, words.tsv): 10643 29 of 53, U222 13 of 24 by the strict ledger; U136 5 of 6 and U247 17 of 21 by the general rule (issue #5844, 1 Jan 2027). It was 42 of 78 over 10643 and U222 alone. Values of George Lasry that are now in the key: 24 = щ and the groups filled with 3s in U247.",
     "validation": {
-      "date": "2026-12-14",
+      "date": "2027-01-01",
       "model": "ru-caw",
       "file": "validation.tsv",
-      "tokens": 702,
-      "types": 27,
-      "tokens_per_type": 26.0,
-      "score": -2.655,
+      "tokens": 692,
+      "types": 28,
+      "tokens_per_type": 24.71,
+      "score": -2.657,
       "nulls": {
         "random keys": {
           "n": 200,
-          "mean": -6.166,
-          "sd": 0.279,
-          "max": -5.387,
-          "z": 12.6,
+          "mean": -6.31,
+          "sd": 0.34,
+          "max": -5.525,
+          "z": 10.8,
           "p": 0.005
         },
         "shuffled refit": {
           "n": 6,
-          "mean": -4.506,
-          "sd": 0.084,
-          "max": -4.448,
-          "z": 22.0,
+          "mean": -4.531,
+          "sd": 0.053,
+          "max": -4.435,
+          "z": 35.3,
           "p": 0.1429
         }
       },
-      "power": -3.923,
+      "power": -2.657,
       "verdict": "pass",
-      "notes": "Whole primary texts via ru_validate.py with the Russian Stomoniakov corpus. Short fields and unvalued symbols break scoring windows."
+      "notes": "Whole primary texts via ru_validate.py with the Russian Stomoniakov corpus. Short fields and unvalued symbols break scoring windows. The letters of one private name are left out since 1 Jan 2027."
     },
     "gaps": [
       {
-        "item": "10643 regrouping, general’s name and reproach",
+        "item": "10643 two damaged groups and the general's name",
         "blocker": "illegible",
-        "detail": "short groups and no intact parallel. The incomplete line across the test boundary is charged once."
+        "detail": "74529 and 81810 lack one figure; 745219 (ысо, собрать) and 818108 (еуп, упорное) fit, and each is the only one that does, but the figure is supplied. Jędrzejewski is proposed for the general on historical grounds."
       },
       {
-        "item": "U247 name, regiment and capture site",
+        "item": "U247 two groups before the regiment's name, and the sector",
         "blocker": "too-short",
-        "detail": "the only copy gives inconsistent lengths and isolated forms."
+        "detail": "683836 and 1936.. give no letters, perhaps a number; one letter is wrong or open in Днепровского, участке and Перга."
       },
       {
-        "item": "U136 verb and U222 newspaper and geographical details",
+        "item": "U222 newspaper and geographical details",
         "blocker": "no-key-material",
         "detail": "no matching period table or parallel copy identifies the remaining letters beyond conjecture."
       }

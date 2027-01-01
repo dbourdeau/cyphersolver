@@ -177,6 +177,36 @@
     "image_quality": "good",
     "notes": "Two helper agents (Claude Opus) transcribed blind and independently, figure by figure with dots; a third settled the disagreements on the image (28 Nov 2026), leaving seven figures open ([3/8] L02; [0/00] and [8/9] L03; [?2] and [4/15] L04; [3/7] and [7/3] L05) and one ink blot unread (L04). None of them saw a decipherment. Counted symbols are the settled figures cut by the frozen rule (ciphertext/)."
    }
+  },
+  {
+   "id": "404A-893r",
+   "read": "read",
+   "shelfmark": "Archivio di Stato di Firenze, Mediceo del Principato 404 A, c. 893r",
+   "year": 1551,
+   "date": "14 October 1551",
+   "country": "Venice",
+   "route": "Venice; Medoro Nucci to Cristiano Pagni",
+   "language": "Italian",
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment with the text."
+   },
+   "length": {
+    "tokens": 181,
+    "distinct": 26,
+    "unit": "code groups",
+    "measured": true,
+    "file": "mdp404A_893r/transcription_404A-893r.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://archiviodistatofirenze.cultura.gov.it/iipsrv/iipsrv.fcgi?IIIF=/data/iip-data/asfi/mdp_carteggio_universale/404%20A/0750_C_0893_R.ptif/full/2000,/0/default.jpg",
+    "image_quality": "good",
+    "notes": "Copied from the image by the contributor (issue #5839). Six lines of figures at the head of the page. The review did not see the leaf: the project does not fetch images from this archive by script."
+   }
   }
  ],
  "system": {
@@ -237,7 +267,7 @@
    "claude-opus-5-5"
   ],
   "first_date": "2026-11-28",
-  "last_date": "2026-11-28"
+  "last_date": "2027-01-01"
  },
  "solution": [
   {
@@ -358,10 +388,39 @@
    "result": "worked",
    "what": "Decision by Daniel Bourdeau, 1 Dec 2026: the pair 4^ 0 = non (Brice Dudout's proposal, supported 2 of 2 on Andrew Beling's held-out portion of 401 c. 177, #1070) added to the round-3 table as table_addendum_2026-12-01.json; table_r3_frozen.json and all hashed files unchanged; scripts/make_texts.py and scripts/word_counts.py load the addendum. Regenerated decryption/, ciphertext/, validation.tsv and the word counts: identical apart from the decryption header line, because the pair never occurs on the five pages here (4^ 58 times, never before 0). Recount: before 459/787 = 0.583 (154/233, 142/232, 129/233, 34/89), after the same; 413 c. 625v 39/96 slots, unchanged; class unchanged (read in part)."
   },
-  {"date": "2026-12-01", "kind": "literature search", "result": "failed", "what": "Write-up escalation, print step: web searches for \"Medoro Nucci\" with Venezia, Cosimo, cifra, Mediceo del Principato and the Medici Archive Project found no edition, study or prior decipherment of his letters or cipher (the MAP database itself was not searched)."},
-  {"date": "2026-12-01", "kind": "verification", "result": "partial", "what": "Write-up agent (Claude Opus 5.5) looked at the 2000 px ASF image of 395 c. 131r while cropping figures: line 1 of the decipherment looks like 'Io ho uisto ... et trouo che', which the decode of 130r L01-L02 gives ('io o uisto', 'et truouo che'), where the frozen and reviewed readings have 'Solo uisto ... et come che'. Recorded as a doubt in NOTES; readings and counts not changed; no person has looked. docs/_validate.py --write could not be rerun: Project Gutenberg answered 503 to this environment, so the it-cinquecento corpus could not be built."},
-  {"date": "2026-12-03", "kind": "verification", "result": "worked", "what": "PR #1194 (Andrew Beling, round-4 files in nucci_round4/) integrated by decision of Daniel Bourdeau, 3 Dec 2026. Checked by an AI agent working for Daniel with its own commands (contributor's scripts not run): 22 of 22 manifest entries match by sha256; MANIFEST_round4.txt sha256 85ba043a...88a7a717; FreeTSA reply status Granted with that imprint, 29 Nov 2026 16:22:04 GMT (signature chain not verified). The run was not repeated; figures, counts and class unchanged."},
-  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now decoded, not read; class stays read in part. No word was read or counted again.", "result": "partial"}
+  {
+   "date": "2026-12-01",
+   "kind": "literature search",
+   "result": "failed",
+   "what": "Write-up escalation, print step: web searches for \"Medoro Nucci\" with Venezia, Cosimo, cifra, Mediceo del Principato and the Medici Archive Project found no edition, study or prior decipherment of his letters or cipher (the MAP database itself was not searched)."
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "verification",
+   "result": "partial",
+   "what": "Write-up agent (Claude Opus 5.5) looked at the 2000 px ASF image of 395 c. 131r while cropping figures: line 1 of the decipherment looks like 'Io ho uisto ... et trouo che', which the decode of 130r L01-L02 gives ('io o uisto', 'et truouo che'), where the frozen and reviewed readings have 'Solo uisto ... et come che'. Recorded as a doubt in NOTES; readings and counts not changed; no person has looked. docs/_validate.py --write could not be rerun: Project Gutenberg answered 503 to this environment, so the it-cinquecento corpus could not be built."
+  },
+  {
+   "date": "2026-12-03",
+   "kind": "verification",
+   "result": "worked",
+   "what": "PR #1194 (Andrew Beling, round-4 files in nucci_round4/) integrated by decision of Daniel Bourdeau, 3 Dec 2026. Checked by an AI agent working for Daniel with its own commands (contributor's scripts not run): 22 of 22 manifest entries match by sha256; MANIFEST_round4.txt sha256 85ba043a...88a7a717; FreeTSA reply status Granted with that imprint, 29 Nov 2026 16:22:04 GMT (signature chain not verified). The run was not repeated; figures, counts and class unchanged."
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "verification",
+   "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now decoded, not read; class stays read in part. No word was read or counted again.",
+   "result": "partial"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "sibling key",
+   "what": "MdP 404 A c. 893r (issue #5839), read by the contributor with DECODE R6055: 40 of 45 cipher words. 19 of 20 signs shared with table_r3_frozen.json agree; a lone 5 is PER there and r here.",
+   "result": "worked",
+   "technique": [
+    "key matching"
+   ]
+  }
  ],
  "outcome": {
   "provenance": "contributed",
@@ -373,10 +432,10 @@
    "transcription",
    "key recovered"
   ],
-  "fraction_read": 0.583,
+  "fraction_read": 0.6,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "word_counts.tsv: 459 of 787 words of the decipherments of the four paired pages read from the round-3 key (three of them build pages, so mostly fitted); a word whose letter rests on a figure left open in the transcription is a hole (aside: 460 before that rule). 413 c. 625v is left out: its 39 of 96 slots (reading_413_625v_words.tsv) is an estimate inside unread stretches. One model reader set the counting rule; not checked by a person.",
+  "fraction_read_source": "word_counts.tsv: 459 of 787 words of the decipherments of the four paired pages read from the round-3 key (three of them build pages, so mostly fitted); a word whose letter rests on a figure left open in the transcription is a hole (aside: 460 before that rule). 413 c. 625v is left out: its 39 of 96 slots (reading_413_625v_words.tsv) is an estimate inside unread stretches. One model reader set the counting rule; not checked by a person. With MdP 404 A c. 893r (40 of 45, mdp404A_893r/, 1 Jan 2027): 499 of 832.",
   "codes_open": {
    "open": 18,
    "total": 21,
@@ -480,9 +539,34 @@
     "cipher_words": 96,
     "holes": 57,
     "summary": "Bare page, decoded in part: after many disputes about sending one of their secretaries, 'they' (probably the Venetian government) have done nothing and the matter is pending. Slots counted as the reading divides them, an estimate inside unread stretches."
+   },
+   {
+    "doc": "404A-893r",
+    "label": "MdP 404 A, c. 893r",
+    "transcription": "mdp404A_893r/transcription_404A-893r.txt",
+    "decryption": "mdp404A_893r/decryption_404A-893r.txt",
+    "reading": "mdp404A_893r/reading_404A-893r.md",
+    "translation": "mdp404A_893r/translation_404A-893r.md",
+    "language": "it",
+    "state": "read",
+    "read_share": 0.8889,
+    "cipher_words": 45,
+    "holes": 5,
+    "summary": "Twenty thousand scudi have come for the French and Mirandola, thirty more will come in three days; he will report when they are sent.",
+    "note": "40 of 45 cipher words as the key gives them.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5839 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2027-01-01",
+     "note": "Connected report; the holes are scattered single letters."
+    }
    }
   ],
-  "key_file": "nucci_round3/table_r3_frozen.json",
+  "key_file": [
+   "nucci_round3/table_r3_frozen.json",
+   "mdp404A_893r/key.tsv"
+  ],
   "credits": [
    {
     "who": "ajbeling",
@@ -522,6 +606,13 @@
     "note": "proposed 4^ 0 = non (supported 2 of 2 on Andrew Beling's held-out portion of 401 c. 177); added to the table as table_addendum_2026-12-01.json (decision by Daniel Bourdeau, 1 Dec 2026)",
     "date": "2026-12-01",
     "source": "https://github.com/dbourdeau/cyphersolver/pull/1070"
+   },
+   {
+    "who": "ennaimi",
+    "role": "new cipher with solution",
+    "date": "2027-01-01",
+    "note": "Yassin En Naimi (GitHub: yakinopilsindaco), with Claude: MdP 404 A c. 893r copied and read with DECODE R6055, which has the letters of the table of this folder (issue #5839, CC BY 4.0).",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5839"
    }
   ],
   "gaps": [
@@ -544,6 +635,11 @@
     "item": "words of the paired pages the table does not give (328 of 787)",
     "blocker": "open-codes",
     "detail": "rarer homophones and dotted signs without a value; the sense is in the decipherments of the time"
+   },
+   {
+    "item": "MdP 404 A c. 893r: five words",
+    "blocker": "illegible",
+    "detail": "left-out or wrong signs on the leaf; the lone 5 rests on one word"
    }
   ]
  }

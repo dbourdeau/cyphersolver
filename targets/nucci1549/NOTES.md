@@ -340,6 +340,18 @@ portion (177r lines 1-16) at that rule by Dudout's run; neither reaches 0.85. 40
 decipherment of the time, so these are key tests, not new readings; only the files of the second are in the repository (`nucci_round4/`), and the
 target's figures and class are unchanged.
 
+## MdP 404 A, c. 893r, read with DECODE R6055 (Yassin En Naimi, issue #5839, 1 January 2027)
+
+Medoro Nucci to Cristiano Pagni, Venice, 14 October 1551: six lines of figures at the head of [c. 893r](https://archiviodistatofirenze.cultura.gov.it/iipsrv/iipsrv.fcgi?IIIF=/data/iip-data/asfi/mdp_carteggio_universale/404%20A/0750_C_0893_R.ptif/full/2000,/0/default.jpg), 181 signs. Read: **40 of 45 cipher words (88.9%)**. Twenty thousand scudi have come for the French and Mirandola, and thirty more will come in three days. Files: `mdp404A_893r/`. Contributed with Claude, [issue #5839](https://github.com/dbourdeau/cyphersolver/issues/5839), CC BY 4.0.
+
+The contributor used DECODE record R6055, a table that P. D. Gabbrielli drew up in 1865. Of the 20 signs that it shares with `nucci_round3/table_r3_frozen.json` 19 agree. The exception is a lone 5: PER in our table, *r* on this leaf, in the word *ttre* only. Our notes on 401 c. 177r already say that PER gives no sense there in line 4, so a second value is likely.
+
+The holes: *infra*, *adoperare* and *satisfare* have signs left out or wrong; *ttre*, because 5 = *r* rests on this word alone; *sentira*, because the leaf has 37, which has no value. The contributor counts 42 of 45. Between "di" and "e Mirandola" a name seems to be missing.
+
+R6055 also gives 1^6 = *Francesi*, the value that Brice Dudout had proposed for 401 c. 177 and that we could not settle, and word values for some of the dotted signs that are open here. They have not been tried on 413 c. 625v yet.
+
+Not checked: the leaf, the DECODE record, the shuffle test, and whether c. 893v or c. 894 has figures: our sweep note says "about nine lines", he gives six.
+
 ## Table addendum of 1 Dec 2026: 4^ 0 = non (decision by Daniel Bourdeau, 1 Dec 2026)
 
 - **What was added.** The pair 4^ 0 = non, proposed by Brice Dudout after his run on 401 c. 177r lines 1-16 and
@@ -364,6 +376,7 @@ target's figures and class are unchanged.
 - 413 c. 625v L03 end to L04, L05 "de nod per oino", L07 "udie pe per per" - blocker: open-codes; unread stretches around unknown signs and unsettled figures
 - 413 c. 625v unsettled figures [3/8] L02, [0/00][8/9] L03, [?2] L04, [3/7] and [7/3] L05, [4/15] L04 - blocker: illegible; both helpers and the settling helper left them open, the reviewer could not settle [4/15] either
 - words of the paired pages the table does not give (328 of 787) - blocker: open-codes; rarer homophones and dotted signs without a value; the sense is in the decipherments of the time
+- MdP 404 A c. 893r: five words (infra, ttre, adoperare, satisfare, sentira) - blocker: illegible; signs left out or wrong on the leaf.
 
 ## Escalation
 

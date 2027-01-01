@@ -1,0 +1,327 @@
+{
+ "schema_version": 1,
+ "target": "kristianstad1887",
+ "title": "Kristianstadsbladet, 1887 to 1893: four printed greetings with the signatures written backwards",
+ "documents": [
+  {
+   "id": "1887-02-17",
+   "read": "read",
+   "shelfmark": "Kristianstadsbladet, 17 February 1887, p. 2 (Kungliga biblioteket)",
+   "year": 1887,
+   "date": "17 Feb 1887",
+   "country": "Sweden",
+   "route": "birthday greeting; two friends to Nils Persson",
+   "language": "Swedish",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment with the text."
+   },
+   "length": {
+    "tokens": 28,
+    "distinct": 11,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription_1887-02-17.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://tidningar.kb.se/1kcr58zc4wf9v5v/part/1/page/2",
+    "image_quality": "good",
+    "notes": "Copied from the page by the contributor (issue #5853), twice; the two copies agree in every sign. The review did not open the page."
+   }
+  },
+  {
+   "id": "1891-11-13",
+   "read": "read",
+   "shelfmark": "Kristianstadsbladet, 13 November 1891, p. 3 (Kungliga biblioteket)",
+   "year": 1891,
+   "date": "13 Nov 1891",
+   "country": "Sweden",
+   "route": "birthday greeting; Emma to her father",
+   "language": "Swedish",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment with the text."
+   },
+   "length": {
+    "tokens": 22,
+    "distinct": 13,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription_1891-11-13.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://tidningar.kb.se/m5zcsf8z4nmqlrt/part/1/page/3",
+    "image_quality": "good",
+    "notes": "Copied from the page by the contributor (issue #5853), twice; the two copies agree in every sign. The review did not open the page."
+   }
+  },
+  {
+   "id": "1893-11-01",
+   "read": "read",
+   "shelfmark": "Kristianstadsbladet, 1 November 1893, p. 3 (Kungliga biblioteket)",
+   "year": 1893,
+   "date": "1 Nov 1893",
+   "country": "Sweden",
+   "route": "birthday greeting; Nils Person to Jöns Olsson",
+   "language": "Swedish",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment with the text."
+   },
+   "length": {
+    "tokens": 10,
+    "distinct": 10,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription_1893-11-01.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://tidningar.kb.se/vd6l1nr64hlkm2m/part/1/page/3",
+    "image_quality": "good",
+    "notes": "Copied from the page by the contributor (issue #5853), twice; the two copies agree in every sign. The review did not open the page."
+   }
+  },
+  {
+   "id": "1893-11-17",
+   "read": "read",
+   "shelfmark": "Kristianstadsbladet, 17 November 1893, p. 3 (Kungliga biblioteket)",
+   "year": 1893,
+   "date": "17 Nov 1893",
+   "country": "Sweden",
+   "route": "greeting to a couple before their wedding",
+   "language": "Swedish",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment with the text."
+   },
+   "length": {
+    "tokens": 13,
+    "distinct": 7,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription_1893-11-17.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://tidningar.kb.se/j2v8pbkv3q0z182/part/1/page/3",
+    "image_quality": "good",
+    "notes": "Copied from the page by the contributor (issue #5853), twice; the two copies agree in every sign. The review did not open the page."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "transposition"
+  ],
+  "summary": "The letters are unchanged and run backwards: the whole line in 1887 and 1891, each name by itself in 1893.",
+  "symbol_kind": "letters",
+  "distinct_symbols": 29,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "not applicable",
+  "word_division": "kept"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "The contributor knows of no solution in print, and a web search found none (31 December 2026).",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Jacob Houtrouw set the task and sent the result; AI agents searched, copied, solved and wrote it up. No person has compared the reading with the scan.",
+  "tools": [
+   "search of the Kubhist corpus (contributor)",
+   "decode.py (this folder)",
+   "docs/_replay.py"
+  ],
+  "models": [
+   "Claude Opus 5.6 (contributor, as stated in issue #5853)",
+   "AI agent (review for the maintainers)"
+  ],
+  "first_date": "2026-12-31",
+  "last_date": "2027-01-01"
+ },
+ "solution": [
+  {
+   "date": "2026-12-31",
+   "kind": "literature search",
+   "what": "Search of the machine text of Swedish newspapers of 1871 to 1906 (Språkbanken's Kubhist corpus) for words that are Swedish only when read backwards (contributor, issue #5853).",
+   "result": "worked",
+   "technique": [
+    "exhaustive search"
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "transcription",
+   "what": "Copied twice from the page pictures by AI agents of the contributor. The review did not open the pages.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "hypothesis",
+   "what": "Of 104 simple ways of writing (26 shifts and 26 backward alphabets, words forwards or backwards) only this one gives Swedish: 12 of 13 words in a word list, the next best 1 (contributor). Not repeated by the review.",
+   "result": "worked",
+   "technique": [
+    "exhaustive search"
+   ]
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "verification",
+   "what": "The review applied the key by script to every sign; decode.py --check and docs/_replay.py: 13 of 13 cipher words as the key gives them, every other word marked.",
+   "result": "worked"
+  },
+  {"date": "2027-01-01", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 73 tokens, 18 types, sv-modern order 4: reading -2.236 per letter; Verdict: too short.", "result": "partial"}
+ ],
+ "outcome": {"validation": {"date": "2027-01-01", "model": "sv-modern", "file": "validation.tsv", "tokens": 73, "types": 18, "tokens_per_type": 4.06, "score": -2.236, "nulls": {}, "verdict": "too short", "notes": "claimed per-occurrence score -2.236; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached n/a"}, 
+  "class": "read",
+  "first_break": true,
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "The rule was found from the letters alone (contributor).",
+  "key_evidence": "All 13 words are Swedish names and a plain phrase when read backwards; the best of 103 other simple rules gives one dictionary word (contributor).",
+  "key_file": [
+   "key.tsv"
+  ],
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 1.0,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "13 of 13 cipher words (decode.py --check).",
+  "verification": ["key confirms"],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "houtrouw",
+    "role": "new cipher with solution",
+    "date": "2026-12-31",
+    "note": "Jacob Houtrouw (writing as Jake Tschakka), with Claude Opus 5.6: search, transcription, key, reading and translation (issue #5853).",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5853"
+   }
+  ],
+  "gaps": [],
+  "texts": [
+   {
+    "doc": "1887-02-17",
+    "label": "Kristianstadsbladet, 17 February 1887, p. 2",
+    "transcription": "transcription_1887-02-17.txt",
+    "decryption": "decryption_1887-02-17.txt",
+    "reading": "reading_1887-02-17.md",
+    "translation": "translation_1887-02-17.md",
+    "language": "sv",
+    "state": "read",
+    "read_share": 1.0,
+    "cipher_words": 5,
+    "holes": 0,
+    "summary": "Two friends congratulate Nils Persson on his birthday; only their names are hidden.",
+    "note": "5 of 5 cipher words as the key gives them.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5853 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2027-01-01",
+     "note": "Names and a plain phrase, every letter as printed."
+    }
+   },
+   {
+    "doc": "1891-11-13",
+    "label": "Kristianstadsbladet, 13 November 1891, p. 3",
+    "transcription": "transcription_1891-11-13.txt",
+    "decryption": "decryption_1891-11-13.txt",
+    "reading": "reading_1891-11-13.md",
+    "translation": "translation_1891-11-13.md",
+    "language": "sv",
+    "state": "read",
+    "read_share": 1.0,
+    "cipher_words": 4,
+    "holes": 0,
+    "summary": "Emma congratulates her father, a smith in Knislinge, on his 52nd birthday.",
+    "note": "4 of 4 cipher words as the key gives them.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5853 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2027-01-01",
+     "note": "Names and a plain phrase, every letter as printed."
+    }
+   },
+   {
+    "doc": "1893-11-01",
+    "label": "Kristianstadsbladet, 1 November 1893, p. 3",
+    "transcription": "transcription_1893-11-01.txt",
+    "decryption": "decryption_1893-11-01.txt",
+    "reading": "reading_1893-11-01.md",
+    "translation": "translation_1893-11-01.md",
+    "language": "sv",
+    "state": "read",
+    "read_share": 1.0,
+    "cipher_words": 2,
+    "holes": 0,
+    "summary": "Nils Person congratulates the leaseholder Jöns Olsson on his birthday.",
+    "note": "2 of 2 cipher words as the key gives them.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5853 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2027-01-01",
+     "note": "Names and a plain phrase, every letter as printed."
+    }
+   },
+   {
+    "doc": "1893-11-17",
+    "label": "Kristianstadsbladet, 17 November 1893, p. 3",
+    "transcription": "transcription_1893-11-17.txt",
+    "decryption": "decryption_1893-11-17.txt",
+    "reading": "reading_1893-11-17.md",
+    "translation": "translation_1893-11-17.md",
+    "language": "sv",
+    "state": "read",
+    "read_share": 1.0,
+    "cipher_words": 2,
+    "holes": 0,
+    "summary": "Two friends congratulate a couple whose banns are read for the second time.",
+    "note": "2 of 2 cipher words as the key gives them.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5853 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2027-01-01",
+     "note": "Names and a plain phrase, every letter as printed."
+    }
+   }
+  ]
+ }
+}

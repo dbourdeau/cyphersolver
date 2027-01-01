@@ -106,7 +106,7 @@
   ],
   "sessions": 4,
   "first_date": "2026-09-22",
-  "last_date": "2026-12-28"
+  "last_date": "2027-01-01"
  },
  "solution": [
   {
@@ -297,6 +297,12 @@
    "kind": "literature search",
    "what": "Bourrilly 1905 (archive.org full text) cites the letter without its cipher; Letters and Papers IV for 2-29 March 1530 has no entry; web search on the shelfmark found nothing. Le Grand 1688 not opened.",
    "result": "partial"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "verification",
+   "what": "f. 80v, cipher lines 1-10 read a second time from the picture by AI chats of Flesh n Code (GitHub AlexnCynthia, issue #5927): all 462 signs and 102 words equal to ours; eight dots were settled on a second look, after the key pointed to them. No value changed.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -390,6 +396,15 @@
     "note": "423 cipher words; 19 holes counted strictly: 16 words with one letter changed by hand and 3 code signs that rest on the sense."
    }
   ],
-  "key_file": "fr3014/key.json"
+  "key_file": "fr3014/key.json",
+  "credits": [
+   {
+    "who": "fleshncode",
+    "role": "verification",
+    "date": "2027-01-01",
+    "note": "Flesh n Code: f. 80v, cipher lines 1-10 transcribed and solved again by AI chats from the picture; same signs and words (issue #5927)",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5927"
+   }
+  ]
  }
 }

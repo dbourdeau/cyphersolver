@@ -1,0 +1,185 @@
+{
+ "schema_version": 1,
+ "target": "talbot1655",
+ "title": "Letter to Colonel Gilbert Talbot at Antwerp, 14 December 1655: \"Knows nothing of Maning\" (Calendar of the Clarendon State Papers III, no. 212)",
+ "documents": [
+  {
+   "id": "1655-12-14",
+   "read": "read",
+   "shelfmark": "Calendar of the Clarendon State Papers III, no. 212, pp. 77-78",
+   "year": 1655,
+   "date": "14 December 1655 (Old Style)",
+   "country": "England",
+   "route": "\"John Vn.\", tentatively John Thurloe, to Colonel Gilbert Talbot at Antwerp",
+   "language": "English",
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment with the text."
+   },
+   "length": {
+    "tokens": 7,
+    "distinct": 6,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription_1655-12-14.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://archive.org/details/calendarofclaren03bodluoft",
+    "image_quality": "good",
+    "notes": "The cipher in the printed summary, as the contributor gives it (issue #5942); the second word added by the review. The review compared pp. 77 and 78 on the page images: no difference. The manuscript was not seen."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic",
+   "nomenclator"
+  ],
+  "summary": "The alphabet in order from a = 20 to y = 42, and single numbers for words, such as 100 for money.",
+  "symbol_kind": "digits",
+  "distinct_symbols": 28,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": true,
+   "kinds": [
+    "common words",
+    "names",
+    "places"
+   ]
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "word_division": "none"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "partial",
+   "where": "S. Tomokiyo has published the alphabet from other letters of John Thurloe's agents. The editors of the Calendar explain 100 and other numbers in no. 193. No reading of this name is known to the contributor.",
+   "found": "during attempt",
+   "used": true
+  },
+  "inputs": [
+   "transcription",
+   "cleartext context",
+   "published key"
+  ],
+  "attack": "sibling key",
+  "human_role": "The contributor sent the result; AI agents copied, decrypted and wrote it up. No person is known to have checked it.",
+  "tools": [
+   "Python scripts (contributor)",
+   "decode.py (this folder)",
+   "docs/_replay.py"
+  ],
+  "models": [
+   "Claude Opus 5.6 (contributor, as stated in issue #5942)",
+   "AI agent (review for the maintainers)"
+  ],
+  "first_date": "2026-12-31",
+  "last_date": "2027-01-01"
+ },
+ "solution": [
+  {
+   "date": "2027-01-01",
+   "kind": "crib",
+   "what": "Seven letters explained by the editors in no. 193 of the same volume (Sexby, foe) fit an alphabet that runs from 20 upwards (contributor).",
+   "result": "worked",
+   "technique": [
+    "contextual inference"
+   ]
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "sibling key",
+   "what": "S. Tomokiyo's table for Thurloe's agent in The Hague is the same alphabet; the contributor found it afterwards and gives him the credit.",
+   "result": "worked",
+   "technique": [
+    "key matching"
+   ]
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "verification",
+   "what": "The review applied the key by script to every sign; decode.py --check and docs/_replay.py: 2 of 2 cipher words as the key gives them, every other word marked.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read",
+  "first_break": false,
+  "key": "recovered",
+  "method": "read with known key",
+  "method_basis": "The alphabet is in print (Tomokiyo, Cryptiana); the word codes are explained by the editors of the Calendar in no. 193.",
+  "key_evidence": "The alphabet was made from other letters; the entry just before this one reports the arrest of Henry Manning as a spy.",
+  "key_file": [
+   "key.tsv"
+  ],
+  "contribution": [
+   "transcription"
+  ],
+  "fraction_read": 1.0,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "2 of 2 cipher words (decode.py --check).",
+  "verification": [
+   "key confirms"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "alex4db",
+    "role": "new cipher with solution",
+    "date": "2027-01-01",
+    "note": "Alex4DB, with Claude Opus 5.6: the name Maning (issue #5942).",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5942"
+   },
+   {
+    "who": "tomokiyo",
+    "role": "key or decipherment used",
+    "date": "2027-01-01",
+    "note": "S. Tomokiyo, Cryptiana: the alphabet of Thurloe's agents, and \"gouerment\" in the letter of Burford.",
+    "source": "https://cryptiana.web.fc2.com/code/thurloe.htm"
+   },
+   {
+    "who": "clarendon-calendar",
+    "role": "key or decipherment used",
+    "date": "2027-01-01",
+    "note": "Editors of the Calendar of the Clarendon State Papers III: the words explained in no. 193."
+   }
+  ],
+  "gaps": [],
+  "texts": [
+   {
+    "doc": "1655-12-14",
+    "label": "Letter to Colonel Gilbert Talbot (\"Mons. Burford at Antwerp\"), 14 December 1655, Old Style",
+    "transcription": "transcription_1655-12-14.txt",
+    "decryption": "decryption_1655-12-14.txt",
+    "reading": "reading_1655-12-14.md",
+    "language": "en",
+    "state": "read",
+    "read_share": 1.0,
+    "cipher_words": 2,
+    "holes": 0,
+    "summary": "The writer knows nothing of Manning, the spy at the exiled court, and cannot send money if \"the trade be no better\".",
+    "note": "2 of 2 cipher words as the key gives them.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5942 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2027-01-01",
+     "note": "The name stands in a clear sentence, and the entry before it reports the arrest of the same man."
+    }
+   }
+  ]
+ }
+}

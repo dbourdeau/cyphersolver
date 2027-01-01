@@ -113,6 +113,8 @@
 <p>Ten of the thirteen letters changed by hand in September are written correctly on the older copy. Two puzzles went away: <em>dese</em>, once taken for a regional word for ten, is <em>d&rsquo;esse</em>, &ldquo;of those&rdquo;, and the odd <em>parutite</em> is <em>partite</em>, broken at the end of a line.</p>
 <p>The 32 new lines were transcribed twice, the second time by a separate AI reader that had the images and a list of sign names but not the key: 1,466 of 1,469 signs agree. The account itself was transcribed once from this copy, beside the September reading. Sixteen words of the final reading carry one letter changed by hand, thirteen of them for a missing dot. They are marked in the full text, not in the quotations above, and listed in the <a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/joachim1530/fr3014/key.json">key</a>.</p>
 
+<p><b>A second reading, January 2027.</b> Flesh n Code had AI chats copy and solve the first ten cipher lines of f. 80v again, from the picture on this page. All 462 signs and all 102 words came out the same. Eight dots were settled on a second look. It was not a check by a person. <a href="https://github.com/dbourdeau/cyphersolver/issues/5927" rel="noopener">issue #5927</a>.</p>
+
 <h2 id="limits"><span class="num">04</span> What remains open</h2>
 <ul>
 <li><strong>Three signs met once.</strong> <em>Imperatore</em> (&ldquo;al poco fidarse del &hellip;&rdquo;), <em>pace</em> (&ldquo;gli piace la &hellip; com vostra magesta&rdquo;) and <em>guerra</em> (&ldquo;levare gente de &hellip;&rdquo;) fit the sense, but <em>Papa</em>, <em>amicitia</em> and <em>arme</em> are not excluded. The signs for the Cardinal and the King occur seven and nine times and are firm.</li>
@@ -130,7 +132,7 @@
 <details class="ftext"><summary>Transcription</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/joachim1530/fr3014/ciphertext.txt">ciphertext.txt</a></p><pre translate="no"># BnF Français 3014, f. 80r-80v (Gallica views 126-127, ark btv1b90599366). First reader, 28 Dec 2026.
 # d = dot above the sign; T = crossed delta; L = tall l; F = long s; D, Q1, Q4, Qs, S2, S8 = signs with a small mark above;
 # O+ = o with a cross at its side; G = tailed sign crossed below the line. | = word gap in the manuscript;
-# &quot;,&quot; = the stroke that marks a word broken at the line end. { } = clear text in the manuscript, not cipher. {,} = the same stroke used as a comma.
+# "," = the stroke that marks a word broken at the line end. { } = clear text in the manuscript, not cipher. {,} = the same stroke used as a comma.
 # A = the account (f. 80r, lines also in Clairambault 331 f. 157r-v); R = rest of f. 80r; V = f. 80v.
 A01: F x 7d 4 L S | 1 7 F 9d L x | n S Sd 4 F 9 S | 2d 0 4 | 8d 1 4 F 9d 7 | S2 | 3d 4 | Sd r 3 | 1d 4 m 3 | 3d 4 r | D | 7d 4 L | 8d 1 S m 9d 7
 A02: F 3 | 3d 8 2d 4 | F 2 m | 7d 4 L 1 4 m 1 9d 8 | 2d 3 L 2d x | {DCCC M scuti} | 3 m r 3 m 4d L S F 2d L 3 9d 4 | 7d S L ,
@@ -227,7 +229,7 @@ V25: decio che intendero auertiro uostra magesta</pre></details>
 <details class="ftext"><summary>Reading</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/joachim1530/fr3014/reading.md">reading.md</a></p><pre translate="no"># BnF Français 3014 f. 80r-v, Giovan Gioacchino da Passano to Francis I, London, 5 March 1530: reading
 
 Letters from `key.json` applied to `ciphertext.txt` (`decode.txt` is the machine output). Word division follows the
-manuscript, which leaves gaps between words; only words it runs together are parted here (d&#x27;esso, che&#x27;l, sè).
+manuscript, which leaves gaps between words; only words it runs together are parted here (d'esso, che'l, sè).
 Punctuation and capitals are added, u/v shown as v where needed. The 16 letters changed by hand stand in [ ] inside
 their word: 13 are a 9 without its dot (t written as e), two are n for m, one is a dotted s for a dotted 8; all are in
 `key.json`. A code sign is a whole word in ⟨ ⟩; a ? marks one that occurs once and rests on the sense alone. The sums
@@ -236,35 +238,35 @@ are in clear in the manuscript, a Roman numeral with M over it; IIIᴹ is writte
 ## Reading
 
 Sapera vostra mages[t]a che questo ⟨Re⟩ de gli beni del ⟨Cardinale⟩, per quanto si dice, son pervenuti circa DCCCᴹ
-scuti in l&#x27;infrascrite partite, cioe:
+scuti in l'infrascrite partite, cioe:
 
 - in denari contanti, CLᴹ scuti
-- in crediti d&#x27;esso ⟨Cardinale⟩ per ⟨el Re⟩ interditi et poi levati, Lᴹ scuti
-- per gli fruti de un anno de le intrate d&#x27;esso ⟨Cardinale⟩, LXᴹ scuti
+- in crediti d'esso ⟨Cardinale⟩ per ⟨el Re⟩ interditi et poi levati, Lᴹ scuti
+- per gli fruti de un anno de le intrate d'esso ⟨Cardinale⟩, LXᴹ scuti
 - in baghe circa XXᴹ scuti
-- in vassele d&#x27;oro et d&#x27;argento, CCLᴹ scuti
+- in vassele d'oro et d'argento, CCLᴹ scuti
 - in supelectili de casa per el meno, CCᴹ scuti
-- per l&#x27;intrate del vescoato de Vinchies[t]ri et abadia de sanc[t]o Albano, rebatuti IIIᴹ scuti d&#x27;esse intrate al deto
+- per l'intrate del vescoato de Vinchies[t]ri et abadia de sanc[t]o Albano, rebatuti IIIᴹ scuti d'esse intrate al deto
   ⟨Cardinale⟩ insieme con lo arcivescoato de Diorch assignati et ordinati, havera ⟨el Re⟩ per ano circa XXᴹ scuti
 
 Summa DCCLᴹ scuti.
 
-Oltra le quale cose volse ⟨el Re⟩ che&#x27;l deto ⟨Cardinale⟩ gli cedessi et transportasse, si come egli ha ceduto et
+Oltra le quale cose volse ⟨el Re⟩ che'l deto ⟨Cardinale⟩ gli cedessi et transportasse, si come egli ha ceduto et
 transportato, la sudeta pension et credito de Frantia et altre pension che lui ha altrove; ma de questa de Frantia,
 per quanto hora mi è fato intendere, ⟨el Re⟩ ne fara gratia al deto ⟨Cardinale⟩, per sovenir a li soi besogni et
 satisfare a li soi debi[t]i, che importano bonissima somma.
 
-Esso ⟨Cardinale⟩ mi fa intendere secretamente che ⟨Re⟩ non habia molti denari amassati, et che&#x27;l gusta et sommamente
-gli piace la ⟨pace ?⟩ com vostra mages[t]a, et che dal canto d&#x27;Angliterra la sera ben intratenuta, ne esser alcunamente
+Esso ⟨Cardinale⟩ mi fa intendere secretamente che ⟨Re⟩ non habia molti denari amassati, et che'l gusta et sommamente
+gli piace la ⟨pace ?⟩ com vostra mages[t]a, et che dal canto d'Angliterra la sera ben intratenuta, ne esser alcunamente
 da dubitar che Anglesi, se non gli sera data grandissima causa, in ques[t]i tempi venghino in rotura com vostra
-magesta; sogiongendo che&#x27;l prefato suo ⟨Re⟩ si è fato cossi cupido del denaro, et nel amassarne se è fato cossi intento
+magesta; sogiongendo che'l prefato suo ⟨Re⟩ si è fato cossi cupido del denaro, et nel amassarne se è fato cossi intento
 et solicito, che, salvo constreto, el non spendera, et maxime in far guerra a vostra magesta, la quale per ques[t]o et
 per altre ragion dal canto de Angliterra gli par sicura; ben la conforta al poco fidarse del ⟨Imperatore ?⟩. Ma, Sire,
 per gli afari de vos[t]ra magesta, secondo me sera bene che queste cose se tenghino secretissime.
 
 Se questo serenissimo ⟨Re⟩, come monsignor de La[n]ges hara detto, va excogi[t]ando et cercando modi per trovar denari,
-et se l&#x27;ha dessignato et deputato alchuni de soi piu fidati signori et gentilhomini, chi in una et chi in un&#x27;altra
-provintia o contea del suo regno, a fin de levare gente de ⟨guerra ?⟩ ogni volta che acadesse: per quel ch&#x27;io posso
+et se l'ha dessignato et deputato alchuni de soi piu fidati signori et gentilhomini, chi in una et chi in un'altra
+provintia o contea del suo regno, a fin de levare gente de ⟨guerra ?⟩ ogni volta che acadesse: per quel ch'io posso
 explorar, [q]uesto vien pensato et ordinato non per ofendere, ma per defe[n]dere sè, el suo regno et dignita, si da
 machination et solevation de populi, de li quali in qualche caso si potrebe non solo assai dubitar ma molto [t]emer,
 come da externa potentia che volesse, o per via de Scotia o per altro mezo, atentar o dissegnar moles[t]ar ⟨el Re⟩.
@@ -272,7 +274,7 @@ Staro niente di meno atento, et de cio che intendero avertiro vos[t]ra mages[t]a
 
 ## In clear, straight after the cipher (f. 80v)
 
-Sire, doppo l&#x27;haver con ogni reverentia et humilita baxiata la man de V. M.ta, pregando N. S. Dio dargli cio che la
+Sire, doppo l'haver con ogni reverentia et humilita baxiata la man de V. M.ta, pregando N. S. Dio dargli cio che la
 desidera, facio fine a questa non men longa che fastidiosa l[ette]ra. Da Londra el V marzo MDXXX.</pre></details>
 <details class="ftext"><summary>Translation</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/joachim1530/fr3014/english.md">english.md</a></p><pre translate="no"># BnF Français 3014 f. 80r-v, Passano to Francis I, London, 5 March 1530: English
 
@@ -281,12 +283,12 @@ Translation of `reading.md` (Claude Opus 5.6, 28 Dec 2026; not checked by a read
 
 ## Translation
 
-Your Majesty will learn that of the ⟨Cardinal&#x27;s⟩ goods there have come to this ⟨King⟩, it is said, about 800,000 scudi, in
-the items written below, namely (the Italian leaves out the &quot;to&quot;):
+Your Majesty will learn that of the ⟨Cardinal's⟩ goods there have come to this ⟨King⟩, it is said, about 800,000 scudi, in
+the items written below, namely (the Italian leaves out the "to"):
 
 - in ready money, 150,000 scudi
 - in credits of the said ⟨Cardinal⟩, sequestered by ⟨the King⟩ and then collected (or: released), 50,000 scudi
-- for one year&#x27;s fruits of the said ⟨Cardinal&#x27;s⟩ revenues, 60,000 scudi
+- for one year's fruits of the said ⟨Cardinal's⟩ revenues, 60,000 scudi
 - in jewels (*baghe*, perhaps rings), about 20,000 scudi
 - in gold and silver plate, 250,000 scudi
 - in household furnishings, at the least, 200,000 scudi
@@ -301,12 +303,12 @@ given to understand, ⟨the King⟩ will grant back to the said ⟨Cardinal⟩, 
 come to a very large sum.
 
 This same ⟨Cardinal⟩ secretly gives me to understand that ⟨the King⟩ has not much money put by; that he relishes, and is
-exceedingly pleased by, the ⟨peace ?⟩ with Your Majesty; that on England&#x27;s side it will be well kept; and that there is no
+exceedingly pleased by, the ⟨peace ?⟩ with Your Majesty; that on England's side it will be well kept; and that there is no
 reason to fear that the English, unless they are given very great cause, will come to a break with Your Majesty in these
 times. He adds that this King of his has become so greedy for money, and so intent and busy in heaping it up, that unless
 forced he will not spend it, least of all in making war on Your Majesty, who for this and for other reasons seems to him
-safe on England&#x27;s side; but he does advise you to put little trust in the ⟨Emperor ?⟩. But, Sire, for the sake of Your
-Majesty&#x27;s affairs, in my opinion it will be well that these things be kept most secret.
+safe on England's side; but he does advise you to put little trust in the ⟨Emperor ?⟩. But, Sire, for the sake of Your
+Majesty's affairs, in my opinion it will be well that these things be kept most secret.
 
 If this most serene ⟨King⟩, as Monseigneur de Langey will have told you, goes about thinking up and seeking ways to find
 money, and if he has named and deputed some of his most trusted lords and gentlemen, some in one province or county of his

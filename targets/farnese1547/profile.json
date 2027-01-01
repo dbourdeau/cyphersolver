@@ -72,6 +72,66 @@
     "image_quality": "good",
     "notes": "Blind 2x/3x diplomatic transcription (2,243 digits) audited against rulered crops (3 fixes), plus 2 AI-model scan amendments (L09 clear connective retaining competing expansions, L10 compressed 68̄ -> 2,244 digits, bracketed as [ferrara] in reading_78r.md); c. 78v blank."
    }
+  },
+  {
+   "id": "394A-1145r",
+   "read": "read",
+   "shelfmark": "Archivio di Stato di Firenze, Mediceo del Principato 394 A, c. 1145r",
+   "year": 1549,
+   "date": "22 October 1549",
+   "country": "Florence",
+   "route": "Cristiano Pagni; a letter and its enclosed \"Copia d'uno Avviso\"",
+   "language": "Italian",
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "interlinear"
+    ],
+    "source": "A decipherment of the time stands over the figures (contributor)."
+   },
+   "length": {
+    "tokens": 35,
+    "distinct": 23,
+    "unit": "code groups",
+    "measured": true,
+    "file": "mdp394A_1145/transcription_394A-1145r.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://archiviodistatofirenze.cultura.gov.it/archividigitali/riproduzione/?id=528470&ua=982",
+    "image_quality": "good",
+    "notes": "Copied from the image by the contributor (issue #5838). The review did not see the leaf: the project does not fetch images from this archive by script."
+   }
+  },
+  {
+   "id": "394A-1146r",
+   "read": "read",
+   "shelfmark": "Archivio di Stato di Firenze, Mediceo del Principato 394 A, c. 1146r",
+   "year": 1549,
+   "date": "22 October 1549",
+   "country": "Florence",
+   "route": "Cristiano Pagni; a letter and its enclosed \"Copia d'uno Avviso\"",
+   "language": "Italian",
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "interlinear"
+    ],
+    "source": "A decipherment of the time stands over the figures (contributor)."
+   },
+   "length": {
+    "tokens": 106,
+    "distinct": 41,
+    "unit": "code groups",
+    "measured": true,
+    "file": "mdp394A_1145/transcription_394A-1146r.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://archiviodistatofirenze.cultura.gov.it/archividigitali/riproduzione/?id=528472&ua=982",
+    "image_quality": "good",
+    "notes": "Copied from the image by the contributor (issue #5838). The review did not see the leaf: the project does not fetch images from this archive by script."
+   }
   }
  ],
  "system": {
@@ -141,7 +201,7 @@
    "Gemini 4 Carbon (Google DeepMind), orchestrating Gemini 4 Neon and Hydrogen worker agents, with pre-PR adversarial verification via OpenAI Codex (gpt-6.2-astra) and GPT Pro 6; compute and PRs via @tttzqw (c. 78r)"
   ],
   "first_date": "2026-11-08",
-  "last_date": "2026-12-30"
+  "last_date": "2027-01-01"
  },
  "solution": [
   {
@@ -265,7 +325,21 @@
     "statistical test"
    ]
   },
-  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class stays read in part. No word was read or counted again.", "result": "partial"}
+  {
+   "date": "2027-01-01",
+   "kind": "verification",
+   "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class stays read in part. No word was read or counted again.",
+   "result": "partial"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "sibling key",
+   "what": "MdP 394 A cc. 1145r and 1146r (issue #5838): a decipherment of the time stands over the figures. DECODE R6056 gives every word, 40 of 40. All 37 signs that it shares with key_mdp384_witness.tsv agree.",
+   "result": "worked",
+   "technique": [
+    "key matching"
+   ]
+  }
  ],
  "outcome": {
   "class": "read in part",
@@ -310,9 +384,9 @@
    },
    "notes": "Witness-key validation on c. 78r with dynamic PASS/FAIL exit gate (validate_c78r.py -> validation_78r.txt, 20 Nov 2026; verified FAIL exit=1 on all-'e' and all-'a' constant keys; farnese1547 excluded from 5-gram Italian LM, no target lexicon boosts; note Brice Dudout had reserved c. 78r L12-L18 as held-out lines and this pass examined all 27 lines, so it is not reported as an untouched out-of-sample split): full page 1,337 tokens (1,288 mapped = 96.3%) LM/char -2.4114 (z=+6.38 vs 200 class-preserving shuffled keys, z=+37.19 vs 200 shuffled streams; Cov>=5 0.5357, z=+8.87 / +31.46, p=0.0050); revisited L12-L18 subset (368 tokens) LM/char -2.4484 (z=+5.81 / +21.15). Independent blind SA (mcmc_solver.py) also recovered real Italian (-2.254 vs -3.186 best of 10 shuffled streams). Brice Dudout's c. 76r held-out L14-L18 validation remains untouched in validation.txt (0.695 vs best of 200 shuffled keys 0.218, partial)."
   },
-  "fraction_read": 0.888,
+  "fraction_read": 0.895,
   "fraction_read_method": "measured",
-  "fraction_read_source": "c. 76r: 192 of 243 words (reading_76r.md). c. 78r with DECODE R6047: 347 of 364 cipher words (c78r_r6047/words.tsv, written by decode.py count). Together 539 of 607. Before 30 Dec 2026 c. 78r stood at 251 of 358 (reading_78r.md).",
+  "fraction_read_source": "c. 76r: 192 of 243 words (reading_76r.md). c. 78r with DECODE R6047: 347 of 364 cipher words (c78r_r6047/words.tsv, written by decode.py count). Together 539 of 607. Before 30 Dec 2026 c. 78r stood at 251 of 358 (reading_78r.md). MdP 394 A cc. 1145r and 1146r, 1 Jan 2027: 40 of 40 (mdp394A_1145/). All four: 579 of 647.",
   "codes_open": {
    "open": 14,
    "total": 43,
@@ -350,13 +424,21 @@
     "date": "2026-12-30",
     "source": "https://github.com/dbourdeau/cyphersolver/issues/5507",
     "note": "DECODE R6047 matched to c. 78r and its neighbours; c. 78r copied again, read and translated, with Claude"
+   },
+   {
+    "who": "ennaimi",
+    "role": "transcription",
+    "date": "2027-01-01",
+    "note": "Yassin En Naimi (GitHub: yakinopilsindaco), with Claude: MdP 394 A cc. 1145r and 1146r copied and checked with DECODE R6056; both have a decipherment of the time (issue #5838, CC BY 4.0).",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5838"
    }
   ],
   "key_file": [
    "key_76r.tsv",
    "key_mdp384_witness.tsv",
    "key_78r_extensions.tsv",
-   "c78r_r6047/key.tsv"
+   "c78r_r6047/key.tsv",
+   "mdp394A_1145/key.tsv"
   ],
   "gaps": [
    {
@@ -418,9 +500,65 @@
      "note": "Whole sentences throughout. The share is above our bar, but the state stays in part until about 100 doubtful figures are settled on the image without the key. No person has checked it."
     },
     "summary": "The Pope’s side tells the Duke of Piacenza how to receive a French envoy who seeks a league against the Emperor: with friendly words, while finding out what he brings."
+   },
+   {
+    "doc": "394A-1145r",
+    "label": "MdP 394 A, c. 1145r",
+    "transcription": "mdp394A_1145/transcription_394A-1145r.txt",
+    "decryption": "mdp394A_1145/decryption_394A-1145r.txt",
+    "reading": "mdp394A_1145/reading_394A-1145r.md",
+    "translation": "mdp394A_1145/translation_394A-1145r.md",
+    "language": "it",
+    "state": "read",
+    "read_share": 1.0,
+    "cipher_words": 8,
+    "holes": 0,
+    "summary": "Parma, and Calestano, a place of his in the Parma district.",
+    "note": "8 of 8 cipher words as the key gives them.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5838 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2027-01-01",
+     "note": "Complete phrase, no hole."
+    }
+   },
+   {
+    "doc": "394A-1146r",
+    "label": "MdP 394 A, c. 1146r",
+    "transcription": "mdp394A_1145/transcription_394A-1146r.txt",
+    "decryption": "mdp394A_1145/decryption_394A-1146r.txt",
+    "reading": "mdp394A_1145/reading_394A-1146r.md",
+    "translation": "mdp394A_1145/translation_394A-1146r.md",
+    "language": "it",
+    "state": "read",
+    "read_share": 1.0,
+    "cipher_words": 32,
+    "holes": 0,
+    "summary": "Ottobuono has told the French ambassador that he would pay a thousand scudi not to have left Venice, for it harms Giobatista Fornari, a prisoner in Genoa.",
+    "note": "32 of 32 cipher words as the key gives them.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5838 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2027-01-01",
+     "note": "Complete sentence, no hole."
+    }
    }
   ],
   "notes": "c. 76r's text is known from c. 79r; Brice Dudout's frozen key_76r.tsv is preserved untouched. Extending the key across two further bilingual witnesses in the same filza (c. 77r, c. 147r/148r; witness_alignment.tsv) deciphers c. 78r (catalogue 2339) in part (96.3% of cipher tokens mapped by witness key alone; 251/358 = 0.701 sure cipher words under the strict cipher-words-only bar, so classed read in part).",
-  "key_evidence": "c. 76r: a held-out passage against the decipherment of the time (0.695 against 0.218). c. 78r: a table in DECODE (R6047) that the letter had no part in; by the contributor’s count it also gives 85 to 91% of the letters of three decipherments of the time in the same volume."
+  "key_evidence": "c. 76r: a held-out passage against the decipherment of the time (0.695 against 0.218). c. 78r: a table in DECODE (R6047) that the letter had no part in; by the contributor’s count it also gives 85 to 91% of the letters of three decipherments of the time in the same volume.",
+  "parts": [
+   {
+    "label": "cc. 76r and 78r of MdP 384",
+    "method": "key recovered based on adjacent plaintext",
+    "extent": "partial"
+   },
+   {
+    "label": "cc. 1145r and 1146r of MdP 394 A",
+    "method": "read from existing decipherment",
+    "extent": "complete"
+   }
+  ]
  }
 }

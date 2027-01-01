@@ -39,6 +39,16 @@ It is not the original key sheet. Yassin En Naimi, with Claude, matched it to c.
 
 The older files (`reading_78r.md`, `decryption_78r.txt`, `holes_78r.md`) stay as they were: 251 of 358 words with the witness key.
 
+## MdP 394 A, cc. 1145r and 1146r, in the same key (`mdp394A_1145/`, Yassin En Naimi, issue #5838, 1 January 2027)
+
+Two short passages in a letter of Cristiano Pagni of 22 October 1549 and in the "Copia d'uno Avviso" that goes with it, Mediceo del Principato 394 A: [c. 1145r](https://archiviodistatofirenze.cultura.gov.it/archividigitali/riproduzione/?id=528470&ua=982), 8 cipher words, and [c. 1146r](https://archiviodistatofirenze.cultura.gov.it/archividigitali/riproduzione/?id=528472&ua=982), 32. A decipherment of the time stands over the figures (contributor), so this part is read from an existing decipherment. He checked it with DECODE record R6056, a table that P. D. Gabbrielli drew up in 1865: every word comes out, **8 of 8 and 32 of 32**. Contributed with Claude, [issue #5838](https://github.com/dbourdeau/cyphersolver/issues/5838), CC BY 4.0.
+
+The review found that this is the cipher of this folder. Of the 37 signs that his table shares with `key_mdp384_witness.tsv` all 37 agree, and nothing conflicts with the values of R6047 in `c78r_r6047/key.tsv`. So R6047 (1547-49) and R6056 (1549-51) look like two copies of one table. New values for the folder: 74~ *Genova*, 67~ *Venezia*, 43 *b*, 7^6 *d*, 86~ *n*, 88~ *r*; 7^4 *t* was already seen on c. 77r.
+
+c. 1146r: Ottobuono has told the French ambassador that he would pay a thousand scudi not to have left Venice, so as not to harm "that Giobatista Fornari who is a prisoner in Genoa".
+
+Not checked: the leaves, the DECODE record, and the spelling of the old decipherment, which the contributor does not copy out. The key gives *pagherebe*; he prints *pagherebbe*.
+
 ## c. 76r counted again (`dudout/count-3112/`, 31 Dec 2026)
 
 With `key_mdp384_witness.tsv` (tttzqw) and the dots read again on the image, the key alone gives 239 of the 247 cipher words of c. 76r (96.8%); with the clear copy of the time, c. 79r, 241 (97.6%).

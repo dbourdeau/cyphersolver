@@ -1,0 +1,188 @@
+{
+ "schema_version": 1,
+ "target": "r5454",
+ "title": "An ambassador of Portugal and \"Mons. Argentum\": a report from France, no date (ASMi, cart. 1597 no. 154; DECODE R5454)",
+ "documents": [
+  {
+   "id": "r5454",
+   "read": "read in part",
+   "shelfmark": "Archivio di Stato di Milano, Carteggio Visconteo-Sforzesco, cart. 1597 no. 154 (pencil 149); DECODE R5454",
+   "year": 1480,
+   "date": "no date; most likely the 1470s or the 1490s",
+   "country": "France",
+   "route": "no names of writer or reader",
+   "language": "Italian",
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment with the text."
+   },
+   "length": {
+    "tokens": 528,
+    "distinct": 62,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription_r5454.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://de-crypt.org/decrypt-web/RecordsView/5454",
+    "image_quality": "fair",
+    "notes": "Copied from the DECODE image by the contributor (issue #5873): first blind, then divided into words after the solving had begun. Four words stand here as the image check has them (bona, uedere, duca, anda). \"T:t\" and \"a:a\" are the signs T and a with their second value. A second AI tool of the contributor compared the first copy with the image: 536 of 541 signs agree. The review did not see the image (login)."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic"
+  ],
+  "summary": "One to five signs for each letter; signs for double letters, non, che, de and um; two signs have two values.",
+  "symbol_kind": "symbols",
+  "distinct_symbols": 55,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "unknown",
+  "word_division": "none"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "The contributor searched the web and this repository and found no reading.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Mikael Hammarlind set the task and sent the result; AI agents copied, solved and translated. No person is known to have compared the signs with the image.",
+  "tools": [
+   "annealing solvers in C++ (contributor; not run by the review)",
+   "decode.py (this folder)",
+   "docs/_replay.py"
+  ],
+  "models": [
+   "AI agents of the contributor (see issue #5873)",
+   "AI agent (review for the maintainers)"
+  ],
+  "first_date": "2026-12-31",
+  "last_date": "2027-01-01"
+ },
+ "solution": [
+  {
+   "date": "2026-12-31",
+   "kind": "transcription",
+   "what": "Blind copy, hashed before solving; a second copy at larger zoom after solving had begun (contributor).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "solver",
+   "what": "Solver for homophonic ciphers on the blind copy: best of 16 runs -1441.6, shuffled texts -1607.7 at best (contributor; not repeated).",
+   "result": "worked",
+   "technique": [
+    "simulated annealing"
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "hypothesis",
+   "what": "Words divided and rare signs valued from the context (contributor).",
+   "result": "worked",
+   "technique": [
+    "contextual inference"
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "verification",
+   "what": "An image check by another AI tool of the contributor: 536 of 541 signs agree, and four words do not stand (bona, uedere, duca, anda).",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "verification",
+   "what": "The review applied the key by script to every sign; decode.py --check and docs/_replay.py: 105 of 145 cipher words as the key gives them, every other word marked. The contributor's replay script gives the same figures here (109 of 145 before the four words are taken off): real key -7.616, best of 1,000 shuffled keys -8.329.",
+   "result": "worked"
+  },
+  {"date": "2027-01-01", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 521 tokens, 55 types, it-cinquecento order 4: reading -2.477 per letter; random keys -4.19 (z 5.2); key annealed onto shuffled ciphertext best -2.711 (mean -2.736, z 13.3); annealer on the real text -2.572. Verdict: pass.", "result": "worked"}
+ ],
+ "outcome": {"validation": {"date": "2027-01-01", "model": "it-cinquecento", "file": "validation.tsv", "tokens": 521, "types": 55, "tokens_per_type": 9.47, "score": -2.477, "nulls": {"random keys": {"n": 200, "mean": -4.19, "sd": 0.327, "max": -3.555, "z": 5.2, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -2.736, "sd": 0.02, "max": -2.711, "z": 13.3, "p": 0.1429}}, "power": -2.572, "verdict": "pass", "notes": "claimed per-occurrence score -2.477; polyphony 0.0; 7 unread tokens left out; annealer on the real text from random keys reached -2.572"}, 
+  "class": "read in part",
+  "first_break": true,
+  "key": "partial",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "Solved from the signs of this one letter, without a key sheet (contributor).",
+  "key_evidence": "Connected Italian in large parts, far above shuffled keys. Ten of the words counted rest on a sign that is used once, and two signs have two values, which makes the count more generous.",
+  "key_file": [
+   "key.tsv"
+  ],
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 0.7241,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "105 of 145 cipher words (decode.py --check).",
+  "verification": ["key confirms", "statistical test"],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "hammarlind",
+    "role": "new cipher with solution",
+    "date": "2027-01-01",
+    "note": "Mikael Hammarlind: transcription, key, reading and translation (issue #5873).",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5873"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "13 words that are not read",
+    "blocker": "no-key-material",
+    "detail": "signs too rare to value from this letter, or strings that give no word; no key sheet is known"
+   },
+   {
+    "item": "27 words with a letter that the signs do not give",
+    "blocker": "illegible",
+    "detail": "slips of the writer, or signs that look alike; the image check could not settle them"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "r5454",
+    "label": "Report from France, no date",
+    "transcription": "transcription_r5454.txt",
+    "decryption": "decryption_r5454.txt",
+    "reading": "reading_r5454.md",
+    "translation": "translation_r5454.md",
+    "language": "it",
+    "state": "read in part",
+    "read_share": 0.7241,
+    "cipher_words": 145,
+    "holes": 40,
+    "summary": "An ambassador of Portugal wants to win the King over, and there are talks. \"Mons. Argentum\" has answered that he first wants to see something; he is the only one there for peace, and is not trusted any more.",
+    "note": "105 of 145 cipher words as the key gives them.",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #5873 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2027-01-01",
+     "note": "Connected in the first half and in L07 to L12, raw in between."
+    }
+   }
+  ]
+ }
+}

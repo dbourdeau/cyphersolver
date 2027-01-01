@@ -163,6 +163,16 @@ and S2. Units: 381 of 395 valued signs exact (96.5%), 14 marked. None differ wit
 the 16 Nov marking already covers every difference. The check is weak: the alphabet was recovered from this same
 ciphertext, with no outside key.
 
+## A second reading of f. 80v, lines 1-10 (1 January 2027)
+
+Flesh n Code (GitHub AlexnCynthia) had AI chats copy and solve the first ten cipher lines of f. 80v from the picture on our page ([issue #5927](https://github.com/dbourdeau/cyphersolver/issues/5927)). By their account the chats did not see our page, key or reading before. These lines are not in the Clairambault copy, so the earlier check (#1957) did not cover them.
+
+- By script: all 462 signs and all 102 words are the same as in `fr3014/ciphertext.txt` and `fr3014/reading.md`.
+- The base signs agreed at once. Eight dots differed at first and were settled on a second look, after their key had pointed to the places.
+- The crossed Q (line 2) came out as *pace* again and S2 (line 6) as *Re*, both from the sense. That does not make them sure; the crossed Q stays a hole.
+
+This is a second reading by an AI, not a check by a person. The image was not opened again here.
+
 ## Transcription doubts
 
 - f. 80v line 14, dot over the 9 of *excogitando* - read: no dot; checked: image (enlarged), two readings, decode

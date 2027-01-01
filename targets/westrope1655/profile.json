@@ -1,0 +1,203 @@
+{
+ "schema_version": 1,
+ "target": "westrope1655",
+ "title": "Charles II as \"J. Westrope\" to \"Mr. Roles\", 4 January 1655: which places will rise (Thurloe State Papers III, p. 76)",
+ "documents": [
+  {
+   "id": "1655-01-04",
+   "read": "read",
+   "shelfmark": "A Collection of the State Papers of John Thurloe III (1742), p. 76",
+   "year": 1655,
+   "date": "4 January 1655 (the Clarendon calendar has 5 January)",
+   "country": "Cologne",
+   "route": "dated Amsterdam, a cover; Charles II to \"Mr. Roles\" in London",
+   "language": "English",
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "printed edition"
+    ],
+    "source": "No decipherment with the text."
+   },
+   "length": {
+    "tokens": 58,
+    "distinct": 39,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription_1655-01-04.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://archive.org/details/collectionofstat03thur",
+    "image_quality": "good",
+    "notes": "The numbers as the contributor gives them (issue #5945). The review compared them with the page image: no difference. The manuscripts were not seen."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic",
+   "nomenclator"
+  ],
+  "summary": "One or more numbers for each letter, numbers for pairs of letters, and higher numbers for words and places in the order of the alphabet.",
+  "symbol_kind": "digits",
+  "distinct_symbols": 39,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "kinds": [
+    "common words",
+    "places",
+    "word parts"
+   ]
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "word_division": "none"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "partial",
+   "where": "Sams and Moore (1977) solved the alphabet, and S. Tomokiyo added to it: all spelled words were known. The place names stand in the Calendar of the Clarendon State Papers III, no. 8, from a copy by Hyde.",
+   "found": "during attempt",
+   "used": true
+  },
+  "inputs": [
+   "transcription",
+   "cleartext context",
+   "published key"
+  ],
+  "attack": "sibling key",
+  "human_role": "The contributor sent the result; AI agents copied, decrypted and wrote it up. No person is known to have checked it.",
+  "tools": [
+   "Python scripts (contributor)",
+   "decode.py (this folder)",
+   "docs/_replay.py"
+  ],
+  "models": [
+   "Claude Opus 5.6 (contributor, as stated in issue #5945)",
+   "AI agent (review for the maintainers)"
+  ],
+  "first_date": "2026-12-31",
+  "last_date": "2027-01-01"
+ },
+ "solution": [
+  {
+   "date": "2027-01-01",
+   "kind": "sibling key",
+   "what": "The spelled words with the alphabet of Sams and Moore and of S. Tomokiyo.",
+   "result": "worked",
+   "technique": [
+    "key matching"
+   ]
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "crib",
+   "what": "Hull, York, Worcester, Newcastle, Wales, and, the, West: from the summary of another copy of the letter in the Clarendon calendar, by the order of the names (contributor).",
+   "result": "worked",
+   "technique": [
+    "contextual inference"
+   ]
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "verification",
+   "what": "The review applied the key by script to every sign; decode.py --check and docs/_replay.py: 19 of 22 cipher words as the key gives them, every other word marked.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read",
+  "first_break": false,
+  "key": "recovered",
+  "method": "read with known key",
+  "method_basis": "The alphabet was in print. Eight word codes were added from a calendar of another copy of the same letter.",
+  "parts": [
+   {
+    "label": "spelled words",
+    "method": "read with known key",
+    "extent": "complete"
+   },
+   {
+    "label": "eight word codes",
+    "method": "key recovered based on plaintext from external sources",
+    "extent": "complete"
+   }
+  ],
+  "key_evidence": "The places stand in the calendar in the same order, and the new numbers follow the alphabet by first letter, except Worcester (352) before Wales (356).",
+  "key_file": [
+   "key.tsv"
+  ],
+  "contribution": [
+   "transcription"
+  ],
+  "fraction_read": 0.8636,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "19 of 22 cipher words (decode.py --check).",
+  "verification": [
+   "key confirms"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "sams-moore",
+    "role": "key or decipherment used",
+    "date": "1977",
+    "note": "Eric Sams and Julian Moore, \"Cryptanalysis and historical research\" (1977): the alphabet."
+   },
+   {
+    "who": "tomokiyo",
+    "role": "key or decipherment used",
+    "date": "2027-01-01",
+    "note": "S. Tomokiyo, Cryptiana: the alphabet extended, the spelled words read.",
+    "source": "https://cryptiana.web.fc2.com/code/charlesii.htm"
+   },
+   {
+    "who": "alex4db",
+    "role": "new cipher with solution",
+    "date": "2027-01-01",
+    "note": "Alex4DB, with Claude Opus 5.6: the eight word codes from the Clarendon calendar (issue #5945).",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5945"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "27, 150 and 239",
+    "blocker": "needs-physical-access",
+    "detail": "Hyde's copy in the Bodleian Library has the names in the margin"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "1655-01-04",
+    "label": "Charles II (\"J. Westrope\") to \"Mr. Roles\", 4 January 1655",
+    "transcription": "transcription_1655-01-04.txt",
+    "decryption": "decryption_1655-01-04.txt",
+    "reading": "reading_1655-01-04.md",
+    "language": "en",
+    "state": "read",
+    "read_share": 0.8636,
+    "cipher_words": 22,
+    "holes": 3,
+    "summary": "Under the cover of debts and creditors the exiled King asks which places will rise for him: Kent, Hull, York, Shrewsbury, Ludlow, Worcester, Gloucester, Newcastle, the Isle of Ely, Wales and the West.",
+    "note": "19 of 22 cipher words as the key gives them.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5945 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2027-01-01",
+     "note": "The places make full sense of the \"debts\", and a calendar of a second copy confirms them in the same order."
+    }
+   }
+  ]
+ }
+}
