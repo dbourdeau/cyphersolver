@@ -1,0 +1,173 @@
+{
+ "symboliser_heldout_accuracy": 0.9970439709323808,
+ "dialogues": {
+  "codas": 3840,
+  "recs": 219,
+  "days": 22,
+  "top": {
+   "1+1+3": 2217,
+   "5R1": 525,
+   "4R2": 253,
+   "5R2": 173,
+   "n11": 153,
+   "6i": 64,
+   "6R": 63,
+   "8i": 58
+  },
+  "types": 27
+ },
+ "freq_codas": {
+  "n": 8119,
+  "types": 25,
+  "H": 2.9599876365617495,
+  "evenness": 0.637398643627106,
+  "top1": 0.4420495134868826,
+  "zipf_slope": -1.5278868429830277
+ },
+ "freq_english_letters": {
+  "n": 8119,
+  "types": 26,
+  "H": 4.174122728923233,
+  "evenness": 0.8880281376258127,
+  "top1": 0.12661657839635423,
+  "zipf_slope": -1.3015883714931267
+ },
+ "freq_english_words": {
+  "n": 8119,
+  "types": 1742,
+  "H": 8.673896314991158,
+  "evenness": 0.8056353527331922,
+  "top1": 0.04236974996920803,
+  "zipf_slope": -0.9478060877465675
+ },
+ "seq_codas": {
+  "unigram": 2.449018247556401,
+  "repeat": 1.497337882109117,
+  "bigram": 1.2365147341874176,
+  "trigram": 1.2925579009331487,
+  "n": 3429,
+  "gain_bi": 1.2125035133689832,
+  "gain_bi_over_repeat": 0.26082314792169936,
+  "gain_tri": -0.056043166745731066,
+  "shuffle_gain_bi": 0.5929043682046196,
+  "shuffle_p": 0.004975124378109453
+ },
+ "seq_codas_repeats_removed": {
+  "unigram": 3.8798596586762035,
+  "repeat": 3.7113492675110757,
+  "bigram": 3.1520212764270545,
+  "trigram": 3.15912860380546,
+  "n": 674,
+  "gain_bi": 0.727838382249149,
+  "gain_bi_over_repeat": 0.5593279910840212,
+  "gain_tri": -0.007107327378405248,
+  "shuffle_gain_bi": 0.3486082341890483,
+  "shuffle_p": 0.004975124378109453
+ },
+ "seq_english_letters_same_shape": {
+  "unigram": 4.188100933992042,
+  "repeat": 4.163332508856558,
+  "bigram": 3.7833078813873637,
+  "trigram": 3.758800941043283,
+  "n": 3429,
+  "gain_bi": 0.40479305260467857,
+  "gain_bi_over_repeat": 0.3800246274691945,
+  "gain_tri": 0.02450694034408052,
+  "shuffle_gain_bi": -0.18487568672813126,
+  "shuffle_p": 0.004975124378109453
+ },
+ "seq_english_words_same_shape": {
+  "unigram": 2.6355353248865026,
+  "repeat": 2.935331156885044,
+  "bigram": 2.473023257245518,
+  "trigram": 2.573553738407447,
+  "n": 3429,
+  "gain_bi": 0.16251206764098436,
+  "gain_bi_over_repeat": 0.462307899639526,
+  "gain_tri": -0.10053048116192898,
+  "shuffle_gain_bi": -0.14245491375779493,
+  "shuffle_p": 0.004975124378109453
+ },
+ "turns": {
+  "cross_whale": 2206,
+  "same_type": 0.5349048050770625,
+  "median_gap_s": 1.4084499999999025,
+  "within_2s": 0.5611967361740707
+ },
+ "matching": {
+  "same_type": 0.5349048050770625,
+  "null_same_type": 0.48545920217588395,
+  "p_type": 0.000999000999000999,
+  "dur_diff_s": 0.10448459889830508,
+  "null_dur_diff_s": 0.13429662697035416,
+  "p_dur": 0.000999000999000999
+ },
+ "who_clan": {
+  "n": 8119,
+  "classes": 2,
+  "chance": 0.5,
+  "random_split": 0.9585074893275223,
+  "held_out_dates": 0.9511501732883131
+ },
+ "who_unit": {
+  "n": 7616,
+  "classes": 11,
+  "chance": 0.09090909090909091,
+  "random_split": 0.47478449845971843,
+  "held_out_dates": 0.2947197002981964
+ },
+ "who_whale": {
+  "n": 2081,
+  "classes": 14,
+  "chance": 0.07142857142857142,
+  "random_split": 0.5060605687124663,
+  "held_out_dates": 0.3599317183452027
+ },
+ "who_whale_1+1+3_only": {
+  "n": 1007,
+  "classes": 9,
+  "chance": 0.1111111111111111,
+  "random_split": 0.3875619666038499,
+  "held_out_dates": 0.19375082623164464
+ },
+ "zipf_abbreviation": {
+  "rho_duration": -0.34384615384615386,
+  "p": 0.09238008381677265,
+  "rho_clicks": -0.2831763190924138,
+  "types": 25
+ },
+ "menzerath": {
+  "rho_codas": -0.29056593477123116,
+  "p_codas": 1.0264674334408913e-157,
+  "rho_types": -0.13964326724474801,
+  "p_types": 0.5055746676662417
+ },
+ "substitution_attack": {
+  "english_enciphered": {
+   "per_char": -2.1031396484375,
+   "text": "lkingtomerytonwasnotforgotteneverysisterexceptmaryagreedtogowithherand",
+   "exact": 1.0
+  },
+  "english_shuffled": {
+   "per_char": -3.9328609212239583,
+   "text": "clssnoonxguaxerosiarhwriytoudoocyznprsaltrredtbcohoteprulgosbtarmtbawe",
+   "exact": null
+  },
+  "codas_longest_exchange": {
+   "per_char": -2.4744498697916666,
+   "text": "eviiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiifiiiiiiiiiiiiiiiiiiiiiiiiiti",
+   "exact": null
+  },
+  "codas_repeats_removed": {
+   "per_char": -3.1064151515546743,
+   "text": "seseltethtsleleisevtstsmymymybonoymymympmtmymehtereemeledeleledsleelid",
+   "exact": null
+  },
+  "codas_repeats_removed_shuffled": {
+   "per_char": -3.536254679022329,
+   "text": "eeerobjesmfiatkeltletotttlueemamwherooinstnedememoeneeeyreimpleeetobee",
+   "exact": null
+  },
+  "true_english_score": -2.110173560305184
+ }
+}
