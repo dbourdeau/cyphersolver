@@ -1,0 +1,39 @@
+# Sibling cipher: catalogue 11465 (unassigned, message no. 223, 28 February 1924)
+# Archive: FAPECFT, Archivo Plutarco Elias Calles, El Colegio de Mexico (Colmex)
+# Shelfmark: MX CM_CFCE_0020_0810, PDF p. 46 (Forma M. 2, Radio Torreon, Coah., sheet '(3bis)')
+# Record: https://repositorio.colmex.mx/concern/archival_documents/8w32r9319?locale=es
+# PDF: https://repositorio.colmex.mx/downloads/qv33s157g?locale=es
+# Same day, sender, recipient, and 01..98 code space as delahuerta1924no20 (catalogue 11464, PDF p. 45).
+#
+# Diplomatic header / closing (handwritten on PDF p. 46):
+#   '(3bis) Sr. n 78 Frontera 28 Oaxaca of D 18 = Gral M Garcia Vigil = n 223 = ... punto ...'
+#   '... a que haya lugar - Saludolo afectte = El Jefe Sup de la Rev. Adolfo de la Huerta'
+#
+# Raw handwritten 5-digit groups on PDF p. 46 (42 five-digit groups total):
+#   Part 1 before 'punto' (29 x 5 + 2085 = 149 digits):
+#     L1: 16073 - 62909 - 27961 - 33120 - 26141 -
+#     L2: 04618 - 20130 - 51226 - 37481 - 41922 - 08054 - 01527 - 37261 -
+#     L3: 55314 - 23922 - 23134 - 92607 - 22142 - 15148 - 85696 - 07128 -
+#     L4: 20392 - 61658 - 49358 - 41924 - 59461 - 27413 - 27055 - 72618 - 2085
+#   Part 2 after 'punto' (13 x 5 + 92 = 67 raw digits):
+#     L5: 40193 - 21346 - 08572 - 08572 - 42532 - 07192 - 45843
+#     L6: 38511 - 76315 - 60742 - 63263 - 97604 - 90599 - 2
+#
+# Three paleographic / copyist corrections applied below (yielding 105 clean 2-digit codes, 53 distinct):
+#   1. Line 3 (4th 5-digit group of L3 above, L4 G4 on sheet): reads 92607 (round 0 + crossed 7), correcting earlier 92669.
+#   2. Part 2 ditto duplication: '08572 - 08572 -' repeated consecutively; removing one copy leaves 62 digits = 31 codes.
+#   3. Part 1 L2->L3 wrap ditto (primary alignment k=65/66): '...37261 - / 55314 -' doubles one '5';
+#      deleting one '5' leaves 148 digits = 74 codes (zero 00/99, zero self-repeats; 38-code run <=49).
+#      (Secondary even-index boundary candidate k=104 at 960712[8]203926 is retained in reproduce_controls.py.)
+#
+# Corrected two-digit cipher stream (74 codes + inline clear 'punto' + 31 codes = 105 tokens, 53 distinct):
+#
+16.07.36.29.09.27.96.13.31.20.26.14.10.46.18
+20.13.05.12.26.37.48.14.19.22.08.05.40.15.27
+37.26.15.31.42.39.22.23.13.49.26.07.22.14.21
+51.48.85.69.60.71.28.20.39.26.16.58.49.35.84
+19.24.59.46.12.74.13.27.05.57.26.18.20.85
+punto
+40.19.32.13.46.08.57.24.25.32.07.19.24.58.43
+33.85.11.76.31.56.07.42.63.26.39.76.04.90.59
+92
