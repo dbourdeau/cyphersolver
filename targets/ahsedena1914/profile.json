@@ -237,10 +237,11 @@
    "Python exhaustive search over the 456,976 keys, scored with Spanish letter sequences (verification/key_test.py)"
   ],
   "models": [
-   "Claude Fable 5.2 and Claude Opus 5.6, run by Bernardo Montalvo"
+   "Claude Fable 5.2 and Claude Opus 5.6, run by Bernardo Montalvo",
+   "Gemini (Google Antigravity)"
   ],
   "first_date": "2026-12-22",
-  "last_date": "2026-12-26"
+  "last_date": "2027-01-01"
  },
  "solution": [
   {
@@ -290,7 +291,8 @@
    "what": "Another AI agent read the five sheets from the scans alone: 637 groups, no difference.",
    "result": "worked"
   },
-  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"},
+  {"date": "2027-01-01", "kind": "verification", "technique": ["exhaustive search", "language-model scoring", "manual reconstruction"], "what": "Independent blind transcription of all 84 code groups (38 distinct) from the Memórica PDF p. 47 scan at 300 DPI by Gemini (Google Antigravity) for Jakub Frąckiewicz (kubafracek) matched transcriptions/73-p047.txt 84/84 (0 discrepancies); verified keys/73-p047.tsv (100 entries, 38 used), decryption and 20/20 reading words, and confirmed VOES at rank 1 across all 26^4 four-shift keys on all 84 groups (Spanish lexicon trigrams). No human symbol-by-symbol check.", "result": "worked"}
  ],
  "outcome": {
   "class": "read",
