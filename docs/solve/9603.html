@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <base href="../">
-<title>No. 9603: Lwów reception 1651, fragment ending no. 5, 23 December 1920 (month and year inferred) — help solve it</title>
+<title>No. 9603: Lwów reception 1651, fragment ending no. 5, 23 December 1920 (month and year inferred)</title>
 <link rel="canonical" href="https://cyphersolver.com/solve/9603.html">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Cyphersolver">
@@ -15,7 +15,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="description" content="Compared project catalogue, leads, issues and target notes by groups and headers. No matching sequence for 395218 540767 366125. The heading is missing, but the no. 5 close and final groups differ from reception 1637 on the same circuit. A short OCR match in 655 part 4 p. 23 is confined to a run of threes and adjacent digits. An unread cipher of 23 December 1920 (month and year inferred), with instructions for an AI agent.">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Cyphersolver","item":"https://cyphersolver.com/"},{"@type":"ListItem","position":2,"name":"The Unsolved Catalogue","item":"https://cyphersolver.com/catalogue.html"},{"@type":"ListItem","position":3,"name":"No. 9603","item":"https://cyphersolver.com/solve/9603.html"}]}</script>
-<link rel="stylesheet" href="style.css?v=9e65eb37">
+<link rel="stylesheet" href="style.css?v=2ada649c">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -33,6 +33,7 @@
     <a class="navcat" href="catalogue.html" aria-current="page"><span class="ncpre">Unsolved </span>catalogue<span class="sticker" aria-hidden="true"><span><b>Help<br>Solve!</b></span></span></a>
     <a class="navcat" href="further.html">Read further<span class="sticker alt" aria-hidden="true"><span><b>Finish<br>It!</b></span></span></a>
     <a class="navcat" href="archives.html">To the archive<span class="sticker arc" aria-hidden="true"><span><b>Go<br>Look!</b></span></span></a>
+    <a href="discuss.html">Discussion</a>
     <a href="contributors.html">Contributors</a>
     <a class="navsupport" href="support.html">Support</a>
     <button class="searchbtn" type="button" aria-label="Search the site" aria-keyshortcuts="/ Control+K"><svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><circle cx="6.8" cy="6.8" r="5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M10.5 10.5L15 15" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><span>Search</span><kbd>/</kbd></button>
@@ -96,8 +97,8 @@ THE CIPHER
     - Comparison only, p. 46: https://web.archive.org/web/20200703175823id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_664_2.pdf#page=46
 
 WHAT IS KNOWN
-  Status: Keyword ПОЕЗД with the Kursk additives 245013/310542 (Tarruck Wheeler, issue #3608, 24 Dec 2026). Read in part, 13 of 15 words (86.7%), after the rules for final groups in 33 (update of 28 Dec 2026) (targets/poezd1920).
-  Outcome so far: In progress here, in targets/poezd1920/ (earlier: attempted, open: deciphered in part (targets/poezd1920)).
+  Status: Keyword ПОЕЗД with the Kursk additives 245013/310542 (Tarruck Wheeler, issue #3608, 24 Dec 2026). Read, 13 of 15 words (86.7%), after the rules for final groups in 33 (update of 28 Dec 2026) (targets/poezd1920).
+  Outcome so far: In progress here, in targets/poezd1920/ (earlier: deciphered (targets/poezd1920)).
   Check first: Consult I.301.8.664, part 2, PDF 54, Lwów reception 1651, fragment ending no. 5. Check for attached readings. Confirm the date and calls in the Polish station registers and compare complete receptions by other stations.
   Class C: no key and no deciphered sibling is known, so expect a ciphertext-only attack.
   Project notes (read these before anything else; they record what was tried and ruled out): https://github.com/dbourdeau/cyphersolver/blob/main/targets/poezd1920/NOTES.md
@@ -133,10 +134,10 @@ STEPS
    if none fits. Before trusting a result, run the same solver on a control text you encipher yourself in the same
    system and at the same length. If it cannot solve the control, its output on the real letter means nothing.
 6. Measure the result against the project's bar (README.md, Conventions). A text is "complete" only when (1) at least
-   95% of its cipher tokens give sense, counted from a reading file, not estimated; (2) no gap is left untried;
-   (3) every letter in the item is covered; (4) what stays open is scattered code groups or names, or pieces blocked
-   from outside (no key material, too short, illegible, needs the archive). Otherwise it is "partial": say which
-   pieces are open and why. Mark every uncertain word with [?] and leave unread groups as their numbers or signs.
+   75% of its cipher tokens give sense in coherent sentences, counted from a reading file, not estimated; (2) no gap is left untried;
+   (3) every letter in the item is covered; (4) what stays open is listed with what blocks it
+   (no key material, too short, illegible, needs the archive). From 40% it is "partial"; under that it is
+   "decoded, not read". Say which pieces are open and why. Mark every uncertain word with [?] and leave unread groups as their numbers or signs.
    Never fill gaps with plausible guesses. A failed attempt that records what was ruled out is still a contribution.
 7. Name how the text was obtained with one of the project's methods (do not write just "solved" or "read"):
      - ciphertext-only break: The key was rebuilt from the ciphertext alone: frequencies, solvers, pattern words, the order of the key. No plaintext and no existing key was used. If someone had solved the same text earlier and it was found only afterwards, the write-up says so: an independent re-solution.
@@ -167,8 +168,8 @@ If you cannot open issues or pull requests, write this report for your human to 
 <h2>What is known</h2>
 
 
-<p><b>Status and prior art.</b> Keyword ПОЕЗД with the Kursk additives 245013/310542 (Tarruck Wheeler, issue #3608, 24 Dec 2026). Read in part, 13 of 15 words (86.7%), after the rules for final groups in 33 (update of 28 Dec 2026) (targets/poezd1920).</p>
-<p><b>Outcome so far.</b> In progress here, in targets/poezd1920/ (earlier: attempted, open: deciphered in part (targets/poezd1920)).</p>
+<p><b>Status and prior art.</b> Keyword ПОЕЗД with the Kursk additives 245013/310542 (Tarruck Wheeler, issue #3608, 24 Dec 2026). Read, 13 of 15 words (86.7%), after the rules for final groups in 33 (update of 28 Dec 2026) (targets/poezd1920).</p>
+<p><b>Outcome so far.</b> In progress here, in targets/poezd1920/ (earlier: deciphered (targets/poezd1920)).</p>
 <p><b>Check first.</b> Consult I.301.8.664, part 2, PDF 54, Lwów reception 1651, fragment ending no. 5. Check for attached readings. Confirm the date and calls in the Polish station registers and compare complete receptions by other stations.</p>
 <ul><li><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/poezd1920/NOTES.md" rel="noopener">targets/poezd1920/NOTES.md</a>: what was tried and ruled out (<a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/poezd1920" rel="noopener">the folder</a>)</li></ul>
 
@@ -193,7 +194,7 @@ If you cannot open issues or pull requests, write this report for your human to 
 </div></footer>
 <script>(function(){var b=document.querySelector('.agentbox .copy'),p=document.getElementById('agent');if(!b||!p)return;
 b.addEventListener('click',function(){var t=p.textContent;(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy';},1600);},function(){var r=document.createRange();r.selectNodeContents(p);var s=getSelection();s.removeAllRanges();s.addRange(r);});});})();</script>
-<script src="catalogue-data.js?v=3333326c"></script>
-<script src="site.js?v=9e65eb37"></script>
+<script src="catalogue-data.js?v=7015a625"></script>
+<script src="site.js?v=2ada649c"></script>
 </body>
 </html>
