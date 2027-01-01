@@ -294,7 +294,8 @@
   },
   {"date": "2026-10-24", "kind": "verification", "what": "Read bar applied per document (v10): 3 of 35 documents marked read measure under 95% of words read as sense (v2_score explicit holes) and are now read in part; read_share recorded for each.", "result": "partial"},
   {"date": "2026-11-14", "kind": "verification", "what": "One-digit slips (README rule of 14 Nov 2026) on the three letters under the read bar, R32, R33, R35. Meister no. 40 is the key of the period (the Secretariat's key for Morosini, 8 June 1587, printed by Meister 1906 pp. 393-394), not one rebuilt here. Each hole's figures were tested for the word the sense wants with exactly one digit changed (no insertion or deletion), and every candidate was looked at on the DECODE images (R33, R35; R32's pages are covered by show-through, so nothing there could be seen). Seen on the image: R33 uole{+r} 189v l. 4 and l. 24 (2 for 1 r), {+p}iù 192r l. 16 (20 for 70 p); R35 maio{+r} 202r l. 13 and colo{+r} 202v l. 10 (2 for 1 r), responde{+n} 203r l. 12 (1 for 0 n). Read from the figures on the image (misreadings, no rule): R33 esenti 189v l. 4, fatomi 191v l. 11; R35 religion 202v l. 11. Not counted: conu[e]niua (R33 190v l. 14, the last figure stands at the gutter), in[st]igati, destr[i], [?contra], [?posedono] (R33, decisive figure under show-through, a blot or a hole), camina[r] and particola[r] (R35, 212 is a valid a, no visible slip). Read share by words (v10_relabel.share): R33 78 -> 73 holes, 0.948 -> 0.952, now read; R35 38 -> 34, 0.925 -> 0.933; R32 unchanged 0.938. The target stays read in part (R32 and R35 under the bar).", "result": "partial", "technique": ["manual reconstruction", "contextual inference"]},
-  {"date": "2026-11-15", "kind": "verification", "what": "Holes counted by words (README, 14 Nov 2026), after Daniel Bourdeau's review of PR #634: R33's closing mark (192v l. 9) covers 25 figures with two dotted word codes (221 lettere, 166 questo). Re-read on the DECODE R33 image of f. 192v: the figures agree with DECODE's except two blurred after 221; no segmentation under Meister no. 40 and no one-digit change visible on the image gives Italian, so the closing stays unread, sized [… 5] (least number of words the figures show). Every other mark of R33 checked against its figures: one unparsed run each, one word each (table in texts/R33_reading.md). R33: 77 holes in 1,510 words, 0.94901 unrounded, under the bar: R33 stays read in part (it was set to read on 14 Nov 2026 on bare marks, 0.952). R32 0.938 and R35 0.933 unchanged.", "result": "partial", "technique": ["manual reconstruction"]}
+  {"date": "2026-11-15", "kind": "verification", "what": "Holes counted by words (README, 14 Nov 2026), after Daniel Bourdeau's review of PR #634: R33's closing mark (192v l. 9) covers 25 figures with two dotted word codes (221 lettere, 166 questo). Re-read on the DECODE R33 image of f. 192v: the figures agree with DECODE's except two blurred after 221; no segmentation under Meister no. 40 and no one-digit change visible on the image gives Italian, so the closing stays unread, sized [… 5] (least number of words the figures show). Every other mark of R33 checked against its figures: one unparsed run each, one word each (table in texts/R33_reading.md). R33: 77 holes in 1,510 words, 0.94901 unrounded, under the bar: R33 stays read in part (it was set to read on 14 Nov 2026 on bare marks, 0.952). R32 0.938 and R35 0.933 unchanged.", "result": "partial", "technique": ["manual reconstruction"]},
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 3 texts now read; class stays read in part. No word was read or counted again.", "result": "partial"}
  ],
  "outcome": {
   "method": "read with known key",
@@ -570,7 +571,7 @@
     "transcription": "decode/DOC_R32_D1696_1696.txt",
     "decryption": "texts/R32_decryption.txt",
     "summary": "Savoy is keeping Saluzzo and is suspected of designs on Marseille. M. de Poigny is sent to the Duke to demand restitution. Morosini protests over Cardinal Lenoncourt's indult and over church revenues in the Cambrai truce, and the Queen Mother answers him.",
-    "state": "read in part",
+    "state": "read",
     "language": "it",
     "reading": "texts/R32_reading.md",
     "translation": "texts/R32_en.md",
@@ -589,7 +590,7 @@
     "transcription": "decode/DOC_R33_D1697_1697.txt",
     "decryption": "texts/R33_decryption.txt",
     "summary": "The King referred the council to the clergy's congregation. There the chapters, bishops and others quarrelled over exemptions, and they finally asked for publication with four reservations (royal authority, Gallican liberty, chapter exemptions, particular privileges). Morosini argued that it must be published without conditions.",
-    "state": "read in part",
+    "state": "read",
     "language": "it",
     "reading": "texts/R33_reading.md",
     "translation": "texts/R33_en.md",
@@ -626,7 +627,7 @@
     "transcription": "decode/DOC_R35_D1699_1699.txt",
     "decryption": "texts/R35_decryption.txt",
     "summary": "Copy, in Spanish, of a memorandum (\"scritura\") the Spanish ambassador gave the Queen Mother: Philip II answers her wish to see the two crowns in close friendship and good understanding, praises it as worthy of the mother of two kings, and urges union against the heretics. Not a letter of Philip II (the Italian heading in cipher says so).",
-    "state": "read in part",
+    "state": "read",
     "language": "es",
     "translation": "texts/R35_en.md",
     "reading": "texts/R35_reading.md",

@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "inv595_scan193",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Groninger Archieven, 696 Familie van Ewsum, inv. nr. 595 (old order 136II), scan 193 (the same opening photographed again as scan 1)",
    "date": "undated; the text gives only '10 July' (decima Ivly). Probably 1533-1536, on the contributor's identification of the persons named (Hacfort as Berend van Hackfort at Wedde, Meynert van Ham as the Guelders commander Meinert van Ham, Iorien Schenck as probably Georg Schenck van Toutenburg); not yet checked against Meinert van Ham's dated career or the dated truces with the Sticht",
    "year": 1535,
@@ -131,10 +131,11 @@
    "kind": "verification",
    "what": "Integration check (13 Nov 2026): check_marks.py passes; own decoder from key.tsv and the transcription gives the same 33 lines; scan 1 re-fetched (2225 x 3000 px): the 22 key letters and the null note read as in key.tsv, and the first 15 words of L01-L05 (about 45 signs) agree with the transcription. Strict share first recorded as 120 of 123 words (97.6%); recounted by the claims reader on 13 Nov 2026 as 116 of 119 words (the earlier count included colons and dashes), and 116 of 123 = 94.3% with the four struck groups counted as holes. Not checked: the dating (1533-1536) and the identification of Hackfort, Meinert van Ham and Schenck, which are the contributor's inference; writer and recipients open.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
-  "class": "read in part",
+  "class": "read",
   "key": "not applicable",
   "method": "read with known key",
   "method_basis": "The writer's own key alphabet and null note at the head of the cipher page; the key was applied unchanged. Catalogue correction: the text is a letter and a note on soldiers' pay and a truce, not recipes.",
@@ -179,7 +180,7 @@
     "reading": "reading_ewsum.md",
     "translation": "translation_ewsum.md",
     "language": "nl",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.943,
     "summary": "A letter to 'good friends': the soldiers' pay came yesterday with the envoys and Hendricus; send the account and receipt at once and see how to get it over safely; about twenty soldiers who were out with the colonels could be used for it, so that at Wedde on 10 July the envoy and those not covered by the payment are summoned. A note to 'Heer Drost', signed Hendricus: the truce between 'my gracious lords' and the cities of the Sticht is extended by a month, but Jorien Schenck (probably Georg Schenck van Toutenburg) will not keep it, so travel over the open country will be dangerous. Address: to Hackfort and Meinert van Ham, colonel(s). Under a rule a formula 'ergo : tergo : be[...]lo' with the clear Latin caption 'ad perforandum caput gallinae'.",
     "note": "Words: 119 cipher words (not counting colons and dashes), 116 verbatim from the signs (97.5%; 94.3% of 123 with the 4 struck groups counted as holes), 1 with a marked repair (knech{+t}en), 0 guesses, 2 holes (signs under blots; a word with a blotted sign counts as a hole even where a letter is proposed for it, as in L03 ambasiate[n]). Two renderings doubtful in sense, not in the signs: 'sich verechtert hebben' and the syntax of L17-L20. Dan's reading checker scores 0.400 (decryption), 0.571 (reading, language picked fr) and 0.714 (translation) because its word lists lack 16th-century Low Saxon (nl does not know 'gecomen', 'heren', 'lant'); a human reader should judge the sentences.",

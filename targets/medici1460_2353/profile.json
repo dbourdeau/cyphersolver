@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "2353",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Archivio di Stato di Firenze, Mediceo avanti il Principato, filza CXIX, doc. 126 (old c. 127), recto (IIIF A0000296.ptif, 1120x827 px; 19 lines, bare) (catalogue 2353)",
    "date": "pre-August 1464 (c. 1450s-1464; earlier catalogued c. 1478-1492)",
    "year": 1460,
@@ -150,7 +150,8 @@
    "kind": "control",
    "what": "H2 (PR #1841, Viktor Kvant): refit_L01_L11.py fitted 44 sign values on lines 1-11 alone (437 tokens; never key.tsv or lines 12-19), frozen with PROTOCOL_v2.json and an RFC 3161 token (06:25:01 UTC), measured once on Blind Reader A's lines 12-19 (259 groups): lex 0.7364, best of 200 controls 0.4298, VALIDATED. Review of PR #1841: RESULT_v2 recomputed exactly; the refit re-run with this checkout's corpora gave a key agreeing on 39 of 44 signs, scoring 0.746 against best control 0.389 on the same held-out (not a registered test). The refit's design was written after the full decode was seen.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
   "validation": {
@@ -183,7 +184,7 @@
    "verdict": "pass",
    "notes": "claimed per-occurrence score -2.008; polyphony 0.0; 12 unread tokens left out; annealer on the real text from random keys reached -2.008"
   },
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
   "method_basis": "Bare 19-line sign cipher leaf with no gloss or surviving key sheet; 47 strictly attested key entries (each 2x-59x, 0 context-inferred) recovered ciphertext-only via spectral barrier detection and Renaissance Italian 4-gram simulated annealing, independently verified on untouched blind transcription of L12-L19.",
@@ -258,7 +259,7 @@
     "reading": "reading.md",
     "translation": "translation_en.txt",
     "language": "it",
-    "state": "read in part",
+    "state": "read",
     "cipher_words": 161,
     "holes": 21,
     "read_share": 0.87,

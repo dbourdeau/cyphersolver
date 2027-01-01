@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "HCPortal 494",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Hessisches Staatsarchiv Marburg, HStAM 4 f Dänemark Nr. 125, ff. 2-4 (HCPortal record 494)",
    "date": "4/14 May 1672 (dated at the foot, Hamburg)",
    "year": 1672,
@@ -252,10 +252,11 @@
    "kind": "verification",
    "what": "Issue #4515, Brice Dudout with Claude agents: the sign copied BB is PP (n in key 255), so passage 1 reads \"undertan\"; II, 30 and the au sign in passage 2; codes 670, 229, 756, 427 and 602 (five of these corrections first proposed in #2351); 602 = Braunschweig withdrawn. Count by sure words 29 of 35. Compared with ff. 3r and 4r in the review of 28 Dec 2026 and applied.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
-  "class": "read in part",
+  "class": "read",
   "key": "partial",
   "method": "read after matching with key from external sources",
   "method_basis": "The letter-cipher passages were deciphered with the letter table of HCPortal key 255 (Marburg 4 d Nr. 1234, Lincker 1666/1676), a key not tied to this letter and found here to fit; the code numbers come from the glosses on the leaf.",
@@ -328,7 +329,7 @@
     "decryption": "reading.txt",
     "summary": "A despatch from Hamburg to the Hessian chancellor at Kassel on the writer's reception at the Danish court, Blumenthal's mission and Brandenburg-Danish ceremonial quarrels, the French-Swedish treaty that passed Denmark by, the plan to draw Brandenburg into the Danish-Brunswick alliance, and the Holstein Landtag's refusal of contributions.",
     "language": "de",
-    "state": "read in part",
+    "state": "read",
     "reading_review": {
      "grade": "B",
      "by": "review of issue #4515 (AI agent, for the maintainers); not a person",

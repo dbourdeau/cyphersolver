@@ -2,6 +2,8 @@
 
 Status: no write-up (read from existing decipherment; Daniel Navarro Leiva's reading of 13 Dec 2026 is the earlier one; read in part, 15 of 19 cipher words exact in replay, 78.95%)
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 ## Summary
 
 Cat. 6097 (`18910605-243S.jpg`, SHA-256 `542c71493a1bf46768f8f1d978104b7c6c9c02a22798ad78171c3bf9dc4b52dd`, BnF Gallica `ark:/12148/cb34355551z/date18910605`) is a Le Figaro personal advertisement headed `243S`. [Daniel Navarro Leiva](https://github.com/Dani-Navarr0/Ciphers/blob/a887a4b5f29cdc2423fd65a88972323e50c4b7df/Solved/Le%20Figaro/1876-1900%20simple%20keys/Vendredi%205.6.1891%20-%2018910605-243S.md) published the same table and nearly the same reading on 13 Dec 2026; the contributor's solution of 25 Dec 2026, from the ciphertext alone, is a second one (the earlier reading was not known to the contributor). The cipher is a structured partial substitution mixing late-alphabet vowel letters (`a->w, e->x, i->0/o, o->y/i, u->z`), phonetic consonant pairs on digits `1–9` (`s/z->1/2, m/n->3/4, v/f->5/6, c/q->7/8, l->9`), and unchanged consonants (`b, g, p, r, t`), interspersed with 9 clear French telegraphic abbreviations (`tjrs, espr, btot, ltr, ecrz, nt, vdrs, sovrs, vs`).

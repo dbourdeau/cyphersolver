@@ -37,7 +37,7 @@
     "image_quality": "good",
     "notes": "Three coded passages inside the plain narrative of the Phoenix voyage: one at Maio (Cape Verde), one at Lahaina (Maui), and his name after his signature. One reader; not blind. His 7 is often shaped like 4, and 9 and g are close; doubts are listed in NOTES.md."
    },
-   "read": "read in part"
+   "read": "read"
   }
  ],
  "system": {
@@ -119,7 +119,8 @@
    "kind": "transcription",
    "what": "Review round (PR #4094): three words corrected against the scan (c18429 canoes, p20ch1c2 perchace, c1lc5l172d); E O read as 24 with the key turned round; E Po rechecked by the contributor (Po, not R) and left unread.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
   "validation": {
@@ -153,7 +154,7 @@
    "notes": "key output, corrections not used; plain letters carry themselves; E O and E Po left out"
   },
   "method": "key recovered from ciphertext-only",
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
   "method_basis": "The ten values were fixed from the coded words themselves; every word then reads as English.",
   "contribution": [
@@ -207,7 +208,7 @@
     "transcription": "transcription.txt",
     "decryption": "decryption.txt",
     "reading": "reading.md",
-    "state": "read in part",
+    "state": "read",
     "language": "en",
     "cipher_markup": "**",
     "cipher_words": 102,

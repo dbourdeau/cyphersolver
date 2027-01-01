@@ -103,11 +103,12 @@
       ],
       "what": "Ran 5,000-trial random bijection control over the 28 fraction signs using a disjoint Ukrainian character bigram language model.",
       "result": "worked"
-    }
+    },
+    {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
   ],
   "outcome": {
     "validation": {"date": "2026-12-28", "verdict": "pass", "notes": "Bigram score -3.009; 5,000 random permutations of the key: mean -3.858, z = 7.8, none as high (control.py, run again for the write-up, 28 December 2026)."},
-    "class": "read in part",
+    "class": "read",
     "key": "recovered",
     "method": "key recovered from ciphertext-only",
     "method_basis": "All 28 fraction signs recovered 1-to-1 from the 19 column headings and 2 remarks (252/253 legible tokens exact = 99.6%, 45/48 cipher words exact = 93.8%).",
@@ -146,7 +147,7 @@
         "decryption": "decryption.txt",
         "reading": "reading.md",
         "translation": "translation.md",
-        "state": "read in part",
+        "state": "read",
         "language": "uk",
         "cipher_markup": "⟦⟧",
         "read_share": 0.9375,

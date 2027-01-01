@@ -4,6 +4,8 @@ Status: read in part, open avenues. 22,227 of 22,974 cipher words (96.7 %) in se
 The folder holds 87 cipher letters; six of them are second copies of a letter that is here too. With all copies the count is 23,439 of 24,228 (96.7 %).
 Method: read with known key; for the letter of Alcañices, key recovered based on adjacent plaintext (`outcome.parts`).
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 One key, one entry. Since 31 December 2026 this folder holds the others, each a complete working folder with its own notes, scripts and controls:
 
 | folder | formerly | notes |

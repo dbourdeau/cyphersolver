@@ -2,6 +2,8 @@
 
 Status: read in part, open avenues. The selected passages contain 204 cipher word slots in nine entries on seven manuscript pages. Of these, **167 replay exactly** and **37 remain holes**. Luanco's published digit table gives 142 exact readings. The local exchange of 7 and 8 gives another 25 in image-checked runs of no. 992. The substantive contribution is the additional manuscript reading, including the Spanish body of no. 992. Luanco's published examples, the previously quoted heading and Kircher's Latin antecedent receive separate attribution. [Historical excerpts and English translation](reading.md) · [Sources](sources.md)
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 ## Scope and count
 
 | Manuscript page | Entry | Group runs | Word slots | Exact | Holes |

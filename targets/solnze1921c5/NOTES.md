@@ -2,6 +2,8 @@
 
 Status: in progress (read in part: 17 of 50 strict words in 9219; no person has checked these readings yet, 28 December 2026)
 
+Class since 1 Jan 2027: **decoded, not read (under 40% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 **Read in part. Key recovered from ciphertext-only (independent re-solution; `first_break: false`).**
 
 George Lasry published modern decryptions of both telegrams under "SOLNZE table no. 5" on the WWI Cipher Repository (`ww1ciphers.com`), dated December 2026: [9219](https://www.ww1ciphers.com/m/2883) and [663/2 p. 15](https://www.ww1ciphers.com/m/2821) (checked 28 December 2026). We recovered the table independently from the figures of catalogue 9219 alone and checked it on the uncatalogued fragment on 663/2 p. 15, which played no part in the search.

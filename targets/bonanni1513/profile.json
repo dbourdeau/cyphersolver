@@ -5,7 +5,7 @@
   "documents": [
     {
       "id": "doc130",
-      "read": "read in part",
+      "read": "read",
       "shelfmark": "Florence, Archivio di Stato di Firenze, Mediceo avanti il Principato, filza LXXII, doc. 130 (c. 159r-v)",
       "date": "7 March 1513 (dated 7 March 1512, Florentine Incarnation style)",
       "year": 1513,
@@ -40,7 +40,7 @@
     },
     {
       "id": "doc140",
-      "read": "read in part",
+      "read": "read",
       "shelfmark": "Florence, Archivio di Stato di Firenze, Mediceo avanti il Principato, filza LXXII, doc. 140 (c. 171r-v)",
       "date": "6 June 1513",
       "year": 1513,
@@ -168,10 +168,11 @@
       "what": "Decoded both letters strictly from key.tsv without silent repairs: 50 of 62 cipher words (80.6%) read directly from the signs, leaving 10 one-occurrence signs, 1 two-sign valued span (5^5 r^2), and 2 verified single-sign encipherer slips (po[te]r, s[pe]ro) open.",
       "result": "partial"
     },
-    {"date": "2026-12-30", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 138 tokens, 55 types, it-cinquecento order 4: reading -2.175 per letter; random keys -2.938 (z 6.8); key annealed onto shuffled ciphertext best -2.01 (mean -2.05, z -5.3); annealer on the real text -2.014. Verdict: underdetermined.", "result": "partial"}
+    {"date": "2026-12-30", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 138 tokens, 55 types, it-cinquecento order 4: reading -2.175 per letter; random keys -2.938 (z 6.8); key annealed onto shuffled ciphertext best -2.01 (mean -2.05, z -5.3); annealer on the real text -2.014. Verdict: underdetermined.", "result": "partial"},
+    {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 2 texts now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
    ],
   "outcome": {"validation": {"date": "2026-12-30", "model": "it-cinquecento", "file": "validation.tsv", "tokens": 138, "types": 55, "tokens_per_type": 2.51, "score": -2.175, "nulls": {"random keys": {"n": 200, "mean": -2.938, "sd": 0.113, "max": -2.611, "z": 6.8, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -2.05, "sd": 0.024, "max": -2.01, "z": -5.3, "p": 1.0}}, "power": -2.014, "verdict": "underdetermined", "notes": "claimed per-occurrence score -2.175; polyphony 0.0; 10 unread tokens left out; annealer on the real text from random keys reached -2.014"}, 
-    "class": "read in part",
+    "class": "read",
     "key": "partial",
     "first_break": true,
     "method": "key recovered from ciphertext-only",
@@ -212,7 +213,7 @@
         "translation": "texts/doc130/translation_en.md",
         "clear_markup": "⟨⟩",
         "language": "it",
-        "state": "read in part",
+        "state": "read",
         "cipher_words": 35,
         "holes": 6,
         "read_share": 0.828571,
@@ -228,7 +229,7 @@
         "translation": "texts/doc140/translation_en.md",
         "clear_markup": "⟨⟩",
         "language": "it",
-        "state": "read in part",
+        "state": "read",
         "cipher_words": 27,
         "holes": 6,
         "read_share": 0.777778,

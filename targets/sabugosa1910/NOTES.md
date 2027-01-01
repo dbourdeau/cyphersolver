@@ -5,6 +5,8 @@ groups. Three were first read from decodes made at the time and filed in the sam
 found the printed code book and its page rule and read the 1903 telegram (issue #3315, 23 Dec 2026).
 Key state: recovered (a printed book and a page rule).
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 Catalogue 410. Contributed by WAINUT (https://github.com/WAINUTAI). The work was done with AI language-model agents;
 the transcriptions were made with a vision-capable language model and checked against the DigitArq images. The two
 printed telegrams (m0014, m0016) were re-read independently. The decodes on the clear cards were found later, while

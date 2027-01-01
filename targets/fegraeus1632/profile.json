@@ -5,7 +5,7 @@
   "documents": [
     {
       "id": "1632_07_11",
-      "read": "read in part",
+      "read": "read",
       "shelfmark": "Munich, Bayerische Staatsbibliothek, Clm 10406 (Collectio Camerariana vol. 56), n. 74, MDZ bsb00116454 scans 283-284 (cipher on scan 284)",
       "date": "1632-07-11",
       "year": 1632,
@@ -168,11 +168,12 @@
       "kind": "verification",
       "what": "Verified deterministic mechanical replay (397/404 = 98.27% tokens mapped) and matched-control lexical fit of the unglossed Swedish spelled runs against lang/lexicons/sv.json.gz and 200 shuffled-key controls.",
       "result": "worked"
-    }
+    },
+    {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
   ],
   "outcome": {"validation": {"date": "2026-12-26", "verdict": "not applicable", "notes": "Short pieces inside German clear text: Swedish words spelled with letters next to German code words, so no single letter model fits; the letter table agrees with three other targets of the same chancery."}, 
   "key": "partial",
-    "class": "read in part",
+    "class": "read",
     "method": "key recovered based on adjacent plaintext",
     "first_break": false,
     "contribution": [
@@ -205,7 +206,7 @@
         "reading": "reading.md",
         "translation": "translation_en.md",
         "language": "de",
-        "state": "read in part",
+        "state": "read",
         "cipher_words": 46,
         "holes": 6,
         "read_share": 0.87,

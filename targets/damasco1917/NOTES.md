@@ -2,6 +2,8 @@
 
 Status: read in part, open avenues (sure words only: 113 of 119 cipher words = 0.9496, one word under the 95% bar; with the 2 probable words 115 of 119 = 96.6%; with the 3 restored words too, 118 of 119 = 99.2%; 1 word unresolved). **Key recovered from the ciphertext alone**, by a measured test (below). Transcription, search, measurement and reading by the AI agent (Claude, Anthropic) for Brice Dudout (Europe chiffrée), who chose the target and set the rules and is not independent of the reading. Nothing here has been reviewed by a second human; `reading_review` is left to the reviewer.
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 ## The document
 
 FAPECFT (Fondo Plutarco Elías Calles), El Colegio de México, CM_CFCE_0020_1919, scan tt44ps16j, pages 1-2 (the 13-page file also holds other, plain-text pieces of the same dossier, not transcribed). Typed telegram, "MUY URGENTE. CLAVE "DAMASCO".", from Mexico City, 5 March 1917, to Guadalajara, to General Manuel M. Diéguez, Governor and Military Commander of Jalisco; closing formula "El Sub-Srio. Encargado del Despacho" (Acting Under-Secretary in charge of the Office), no name. 687 two-digit groups (values 10 to 36; 686 read, 685 when the test was run) in 32 cipher passages of 6 to 54 groups, separated by plain Spanish words and phrases (34 segments in the model, because two illegible groups cut one passage).

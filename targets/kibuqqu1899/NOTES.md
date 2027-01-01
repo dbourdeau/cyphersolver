@@ -3,6 +3,8 @@
 Status: **read in part**
 Key state: recovered
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 Not in the catalogue. Le Journal (Paris), 28 October 1899, p. 4, Petite correspondance, BnF JOD-220, [bpt6k76226626](https://gallica.bnf.fr/ark:/12148/bpt6k76226626/f4.item). No image is kept here.
 
 11 of 14 cipher words read (78.6%). Method: key recovered from ciphertext-only.

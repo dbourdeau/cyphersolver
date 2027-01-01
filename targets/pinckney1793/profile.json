@@ -75,7 +75,7 @@
   },
   {
    "id": "pinckney_179510",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "NARA RG 59, M31 roll 7 frames 0020, 0111, 0134-0135, 0177",
    "date": "28 Oct - 18 Dec 1795",
    "year": 1795,
@@ -179,7 +179,7 @@
   },
   {
    "id": "eaton_18021022",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "NARA RG 59, T303 roll 2 frame 0320",
    "date": "22 Oct 1802",
    "year": 1802,
@@ -243,7 +243,7 @@
   },
   {
    "id": "lear_18071108",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "NARA RG 59, Despatches from US Consuls in Algiers, M23 roll 9 frame 0182 (left page) and roll 10 frame 0072 (a clerk's copy)",
    "date": "8 Nov 1807",
    "year": 1807,
@@ -277,7 +277,7 @@
   },
   {
    "id": "lear_18071231",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "NARA RG 59, Despatches from US Consuls in Algiers, M23 roll 9 frames 0187-0199 (\"Triplicate\") and roll 10 frames 0075-0082 (\"(Copy)\")",
    "date": "31 Dec 1807",
    "year": 1807,
@@ -448,7 +448,7 @@
   },
   {
    "id": "smith_17990618",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "NARA RG 59, Despatches from US Ministers to Portugal, M43 roll 4 frames 0182-0184",
    "date": "18 June 1799",
    "year": 1799,
@@ -862,7 +862,8 @@
    ],
    "what": "Eaton, Tunis, 2 September 1800 (T303 roll 1 frames 0316-0317, issue #4141): 17 numbers, 9 words, read with key v5, 558 = ci and 940 = e from the local values. The numbers compared with the film in the review: no difference.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 5 texts now read; class stays already solved. No word was read or counted again.", "result": "partial"}
  ],
  "outcome": {
   "method": "read from existing decipherment",
@@ -1088,7 +1089,7 @@
     "summary": "Coded stretches from Pinckney's letter of 28 October 1795 with his notes on the treaty, and of 18 December from Paris: he had asked for his passports when an accommodation seemed impossible; Spain wished to keep her commercial advantages as the equivalent for a guarantee of her American possessions. Only the coded lines were transcribed, and the binding hides line ends, so the text is fragments.",
     "language": "en",
     "read_share": 0.939,
-    "state": "read in part",
+    "state": "read",
     "reading_review": {
      "grade": "B",
      "by": "integration review of PR #399 (AI agent)",
@@ -1139,7 +1140,7 @@
     "summary": "Eaton repeats in code, in a recapitulating letter, his proposal of 9 October to take Porto Farina and destroy the Bey's naval arsenal.",
     "language": "en",
     "read_share": 0.918,
-    "state": "read in part",
+    "state": "read",
     "reading_review": {
      "grade": "B",
      "by": "integration review of PR #399 (AI agent)",
@@ -1173,7 +1174,7 @@
     "summary": "In the middle of a clear sentence (\"you may be assured that the ...\"), Lear says in code that the English consul at Algiers has done all in his power to hurt the United States since their late difference; the end of the passage is not read.",
     "language": "en",
     "read_share": 0.833,
-    "state": "read in part",
+    "state": "read",
     "reading_review": {
      "grade": "B",
      "by": "PR review of #3046 (AI agent, for the maintainers); not a person",
@@ -1191,7 +1192,7 @@
     "summary": "In the despatch on the settlement of the Algerine seizure of three American vessels. Guesses in [?..] marks, as in the reading file: \"I was [?oblig]ed to dispose of ten thousand dollars [?among] the great men which effected the thing\" (\"ten\", group 1340, is a weak single fit in key v5); the Algerines \"would be urged on by the representative of a nation at present not wel{+l} [?af]fected toward us\" (Britain by context only; the passage does not name it); Lear thinks it \"im[?possib]le that this systim of piracy can last long\": Tripoli will quit it first, Tunis will [?follow], \"but here there will be a strou[?gle]\"; he was \"sorry to find so much secret working to involve us in war\"; \"notwithstanding all this he dreads the [?event] of peace [?among] the powers of Europe, knowing that one nation at least will call him to an account\" (\"he\" and \"him\" taken as the Dey from context), and there is \"no [?dou]bt a latent flame in this country which will burst out on the first favorable occasion\"; and, in the postscript (deciphered at the time), the only real security in this sea is a naval force.",
     "language": "en",
     "read_share": 0.932,
-    "state": "read in part",
+    "state": "read",
     "reading_review": {
      "grade": "B",
      "by": "PR review of #3046 (AI agent, for the maintainers); not a person",
@@ -1279,7 +1280,7 @@
     "read_share": 0.854,
     "cipher_words": 48,
     "holes": 7,
-    "state": "read in part",
+    "state": "read",
     "note": "Holes: one open number, three values from the sense only, three numbers with a figure off or blotted.",
     "reading_review": {
      "grade": "A",

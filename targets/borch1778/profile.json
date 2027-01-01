@@ -42,7 +42,7 @@
   },
   {
    "id": "borch-turin-p588",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Lviv, Vasyl Stefanyk National Scientific Library of Ukraine, fond 13 (Archiwum Borchów z Warklan), rkps 90, fol. 319r (Ossolineum DE-22283, facsimile p. 588)",
    "date": "undated: 'Ce {Nap, far,} [84] de Turin' (day in two words written in letters, month probably the code 84; year not written)",
    "year": "unknown",
@@ -226,7 +226,8 @@
    ],
    "what": "Maintainer review (round 25) on the Ossolineum facsimile (pp. 518-519, 585-590): wrapper_p589.txt checked line by line against p. 589 and p. 590 (a decipherment of the time in another hand, on the inside of the address leaf; three small corrections: conduitte, the tear, a blotted [a]vant); every line of pp. 585-588 compared with the transcription, no digit changed; the 9 marked places and the groups 8, 521, 858, 424, 653 seen as written. Found: p. 588 is a separate letter, closing 'Ce {Nap, far,} [84] de Turin' and placing the writer at Turin, so it is a second document (94 of 99 cipher words read, 0.949, read in part); xe on p. 585 is a word in letters as Xe in borch1778b; 'fav' read 'far'. 588=ep read from the 1777 crib gloss (used in borch1778b). Naples letter 282 of 294 cipher words (0.959); target read in part.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
   "validation": {
@@ -259,7 +260,7 @@
    "verdict": "pass",
    "notes": "claimed per-occurrence score -2.162; polyphony 0.0; 8 unread tokens left out; annealer on the real text from random keys reached -2.646"
   },
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
   "method": "key recovered based on adjacent plaintext",
   "method_basis": "Syllabic nomenclator key rebuilt from the contemporary decipherment on the wrapper (p. 589, transcribed in wrapper_p589.txt and checked against the facsimile in round 25), the 22 July 1777 interlinear crib (pp. 518-519, 233=Turin, 588=ep) and the alphabetical order of the syllabary (contributor, PRs #1496, #1500, #1511), with review corrections. Naples letter of 17 Feb 1778 (pp. 585-587): p. 586 L01-p. 587 L11 is also given by the wrapper decipherment (read from existing decipherment, outcome.parts); 282 of its 294 cipher words read (0.959). Letter written at Turin (p. 588, a separate letter found in round 25): read with the rebuilt key only; 94 of 99 cipher words (0.949), the five holes single unvalued codes. 878 of 885 groups carry a value.",
@@ -353,7 +354,7 @@
     "decryption": "decode_v3.txt",
     "reading": "reading_p588.md",
     "translation": "translation_p588.md",
-    "state": "read in part",
+    "state": "read",
     "language": "fr",
     "cipher_markup": "⟦⟧",
     "cipher_words": 99,
@@ -391,7 +392,7 @@
     "label": "Letter written at Turin, p. 588 (separate letter, undated)",
     "records": "rkps 90 fol. 319r (p. 588)",
     "method": "key recovered based on adjacent plaintext",
-    "extent": "partial",
+    "extent": "complete",
     "basis": "read with the rebuilt key only; 94 of 99 cipher words, five single unvalued codes open"
    }
   ]

@@ -2,6 +2,8 @@
 
 Status: read in part (22 Dec 2026: 168 of 184 cipher words certain, 91.3%, after a check on the page; 165 of 182 after the blind second reading, 149 of 182 before it; Brice Dudout).
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 Contributed by Brice Dudout (Europe chiffrée), with Claude Opus 5.5 agents. Catalogue entry **2164** ("Lettera parzialmente
 cifrata", no decipherment noted). No decipherment of the time on the leaf; no edition found (see profile.json).
 

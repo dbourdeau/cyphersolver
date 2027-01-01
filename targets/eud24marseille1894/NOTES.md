@@ -3,6 +3,8 @@
 Status: **read in part**
 Key state: recovered
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 Not in the catalogue. Le Petit Marseillais (Marseille), personal notices, BnF JOB-19. No image is kept here.
 
 - 5 April 1894, p. 4: [bpt6k4904241t](https://gallica.bnf.fr/ark:/12148/bpt6k4904241t/f4.item); 51 signs; 10 of 13 cipher words (76.9%): read in part

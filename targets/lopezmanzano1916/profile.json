@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "ahsedena-481-5-317-1-p171",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "AHSEDENA, Fondo Operaciones Militares, exp. XI/481.5/317, vol. 1, PDF p. 171",
    "date": "16 February 1916",
    "year": 1916,
@@ -123,10 +123,11 @@
    ],
    "what": "5,000-trial length-preserving permutation null control (control.py) on es-modern 4-gram LM: real = -2.127036 vs null mean = -5.396815 (sd = 0.373329, z = +8.76, 0/5,000 exceedances, p = 0.0002).",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
   "method_basis": "52 of 54 numbers recovered from the ciphertext and the clear Spanish around it; 97 = jefes and 13 = ll come from Tejeda's telegram, deciphered at the time, in the same volume (PDF pp. 156-159). 80 of 89 cipher words come straight from the key. Nine have a slip (últimamente (first time), Hernández, Lechuga, Carvallo, he, tenido, por, y, individuos); all but the first are settled by the same sheets.",
@@ -197,7 +198,7 @@
     "reading": "reading.md",
     "translation": "translation.md",
     "language": "es",
-    "state": "read in part",
+    "state": "read",
     "cipher_words": 89,
     "holes": 9,
     "read_share": 0.8989,

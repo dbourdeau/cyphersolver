@@ -3,6 +3,8 @@
 Status: read in part (31 of 33 cipher words, 0.939, with the Sadler dispatch of 2 Oct 1628 (8/8) added by PR #2895; the 1628 Wrangel lines alone 23 of 25, 0.92; key recovered based on adjacent plaintext); written up 9 Dec 2026
 (docs/wrangel1628.html; claims review owed)
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 Stockholm, Riksarkivet, *Skrivelser till Gustav II Adolf*, SE/RA/1133/1133.07/34, fol. 56r-v (image series R0002229,
 Public Domain Mark), images 334 right and 335 left. Viewer: https://sok.riksarkivet.se/bildvisning/R0002229_00334;
 IIIF `https://lbiiif.riksarkivet.se/arkis!R0002229_00334/full/max/0/default.jpg`. A letter of Field Marshal Herman

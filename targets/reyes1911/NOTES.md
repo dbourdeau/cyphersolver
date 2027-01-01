@@ -2,6 +2,8 @@
 
 Status: read in part. 109 of 119 cipher words in two telegrams fit the key (91.6%): 83 of 88 in that of 13 January 1911 (94.3%), and 26 of 31 in that of 12 January (83.9%), added on 29 December 2026. One figure stands for two to four letters, so the sense chooses among the readings the key allows.
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 ## Source & Context
 - **Archive**: Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.5/61, tomo III, PDF pp. 18–20 (folios 511–513).
 - **Date**: 13 January 1911.

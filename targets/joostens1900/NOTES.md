@@ -2,6 +2,8 @@
 
 Status: read in part, open avenues (284 of 300 units sure, 94.7%; 10 probable, 6 unread). Four of the eight telegrams are past 95% (images 540, 543, 546, 548). *Pékin* and *Tientsin* stand on lines that are blank in the book; twelve of the sure units are these two names, given by the context. Without them the sure share is 272 of 300 (90.7%), and 540, 546 and 548 stay past 95%.
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 German Foreign Office, Political Archive (PAAA), RZ 201/18497, images 528, 538, 540, 543-544, 546, 548-549, 550 and 554: forms of the Peking telegraph office, Maurice Joostens to the Foreign Ministry, Brussels (telegraph address "Extérieur"), Nos. 35 and 37 to 43. They are among the original telegrams found buried near Tungchow after the relief of Peking. Catalogue 12347, 12352, 12354, 12357, 12359, 12361, 12362 and 12366. We have not seen the images.
 
 **Transcription and analysis: George Lasry**, [The WWI Cipher Repository](https://www.ww1ciphers.com/code/belgian-legation-1900), where the eight stood as not deciphered on 26 December 2026. He established the four-figure units, their cut, that the eight share one book ("Book B"), and that a weekday key moves the first and third figures. **Brice Dudout** showed that the legation's "Book J" is Sittler's dictionary of 1879 (`research/belgium1900_sittler/`, `research/belgium1900_sittler_reading/`, `research/belgium1900_book_j_nine/`). We used his copied places to find the key.

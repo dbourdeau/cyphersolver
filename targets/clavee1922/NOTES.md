@@ -2,6 +2,8 @@
 
 Status: no write-up
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 Why no write-up: George Lasry read these 19 letters first, on The WWI Cipher Repository in December 2026 (his file of
 30 Dec 2026, `research/ww1ciphers_lasry_2026-12-30b/decryptions.md` and `records.json`). We read them again here, with
 our key and from our own transcription, as a check. Others read them first, so by the Perwich 1670 precedent there is

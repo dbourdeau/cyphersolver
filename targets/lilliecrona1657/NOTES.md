@@ -4,6 +4,8 @@ Status: read in part. 928 of 999 cipher words stand whole (92.9%, 26 Dec 2026). 
 ciphertext alone by the contributor (778 of 1,075 words, 72.4%) and revised on 14 Dec 2026 with the glosses in view (858 of
 1,075, 79.8%). History of the counts below
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 Stockholm, Riksarkivet, *Diplomatica Muscovitica, Diplomatica Cosacica*, SE/RA/2113/2113.2/1a (1654-1721), image series
 40006078 (manifest `https://lbiiif.riksarkivet.se/arkis!40006078/manifest`, which answers without a login). Twenty pages of
 letters from Gustaf Lilliecrona, Swedish envoy at Bohdan Chmielnicki's seat at Czehryn (Chyhyryn), June-July 1657

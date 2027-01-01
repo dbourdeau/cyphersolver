@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "view152",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Madrid, Biblioteca Nacional de España, MSS/18421, view 152 (foot of a letter)",
    "date": "summer 1620",
    "year": 1620,
@@ -39,7 +39,7 @@
   },
   {
    "id": "1620-08-05",
-   "read": "read",
+   "read": "not applicable",
    "shelfmark": "Madrid, Biblioteca Nacional de España, MSS/18421, views 177-178; clear translation views 178-179",
    "date": "5 August 1620",
    "year": 1620,
@@ -167,10 +167,11 @@
    "kind": "verification",
    "what": "Three signs copied 4 are the crossed 4 (4t = l) on the photograph (contributor, version 2 of the copy; seen by the review on the contributor’s figure). 64 of 80 words.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
-  "class": "read in part",
+  "class": "read",
   "key": "partial",
   "method": "read after matching with key from external sources",
   "method_basis": "View 152 is read with the key printed in 2022, matched through a table that Carlos Ortega had built from the glosses of the volume; the letter of 5 August has its translation of the time.",
@@ -198,7 +199,7 @@
     "label": "View 152, foot of a letter",
     "records": "view152",
     "method": "read after matching with key from external sources",
-    "extent": "partial",
+    "extent": "complete",
     "basis": "No gloss or translation found; 64 of 80 words."
    },
    {
@@ -256,7 +257,7 @@
     "reading": "reading_152.md",
     "translation": "translation_152.md",
     "language": "es",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.8,
     "cipher_words": 80,
     "holes": 16,

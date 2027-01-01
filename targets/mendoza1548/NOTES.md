@@ -3,6 +3,8 @@
 Status: in progress (write-up sweep, 9 Dec 2026: one letter, 202 of 236 words read by the strict count (0.856), under the 95% bar; the profile's fraction_read 0.986 is the share of tokens with a value (692 of 702), not of words. Many of the 34 supplied words are places where the decode gives other syllables (L06 *co fo* under *[Yo] [no]*), not only unseen vowel marks, so more pairs from the sibling letters MSS/20212/29/2-6 can still change them: no page yet.)
 Next step (24 Nov 2026 write-up pass, no page): open the other five letters MSS/20212/29/2-6 on BNE Digital for the same cipher and retry the 34 supplied words and the 10 unread sign types against them.
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 Catalogue #1268. Madrid, Biblioteca Nacional de España, MSS/20212/29/1 (BNE Digital bdh0000172694, the first of six
 letters under MSS/20212/29/1-6). The cipher was transcribed sign by sign, and the key was rebuilt from two sources:
 the decipherment written between the lines at the time, and an alignment of the other lines with the text they

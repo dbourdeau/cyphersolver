@@ -2,6 +2,8 @@
 
 Status: read
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 **Verdict: read (96% of plaintext letters, measured: 453 read, 18 unread; second pass 21 Sept 2026), with Wanruo Luo's Cifrario 38, unchanged.** Catalogue
 entry for DECODE R9966 is resolved and removed. Worked in one session on 2026-09-21.
 

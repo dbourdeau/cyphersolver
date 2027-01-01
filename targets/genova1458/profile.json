@@ -75,7 +75,7 @@
   },
   {
    "id": "R5582",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Archivio di Stato di Milano, Carteggio Visconteo-Sforzesco, Potenze sovrane, Cancelleria segreta, Chiavi e cifrari, cart. 1598, no. 108 (DECODE R5582), upper slip",
    "date": "undated; no year on the slips. The winter of 1457-58 or the spring of 1458, inferred by the contributor from the content (the Doge still in power, the King of Aragon an active enemy, the Duke of Calabria at Marseille and about to come); the 1458 of the folder name is that inference",
    "year": "unknown",
@@ -337,7 +337,8 @@
    "what": "Write-up: the four signs marked doubtful (R5564 r7 b?, R5565 r3 y?, R5582 r8 e2?, R5584 r12 qo?) looked at on 300-dpi renders of the DECODE PDFs, rows cropped and enlarged with no overlay: each is a blotted, written-over or inserted sign whose reading gives the word; marks kept.",
    "result": "worked"
   },
-  {"date": "2026-12-17", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 3387 tokens, 76 types, it-cinquecento order 4: reading -2.087 per letter; random keys -4.426 (z 10.8); key annealed onto shuffled ciphertext best -3.137 (mean -3.154, z 71.3); annealer on the real text -2.111. Verdict: pass.", "result": "worked"}
+  {"date": "2026-12-17", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 3387 tokens, 76 types, it-cinquecento order 4: reading -2.087 per letter; random keys -4.426 (z 10.8); key annealed onto shuffled ciphertext best -3.137 (mean -3.154, z 71.3); annealer on the real text -2.111. Verdict: pass.", "result": "worked"},
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {"validation": {"date": "2026-12-17", "model": "it-cinquecento", "file": "validation.tsv", "tokens": 3387, "types": 76, "tokens_per_type": 44.57, "score": -2.087, "nulls": {"random keys": {"n": 200, "mean": -4.426, "sd": 0.216, "max": -3.816, "z": 10.8, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -3.154, "sd": 0.015, "max": -3.137, "z": 71.3, "p": 0.1429}}, "power": -2.111, "verdict": "pass", "notes": "claimed per-occurrence score -2.087; polyphony 0.0; 3 unread tokens left out; annealer on the real text from random keys reached -2.111"}, 
   "method": "key recovered from ciphertext-only",
@@ -345,7 +346,7 @@
   "contribution": [
    "none"
   ],
-  "class": "read in part",
+  "class": "read",
   "fraction_read": 0.97,
   "fraction_read_method": "measured",
   "fraction_read_source": "reading.md, cipher words of the five letters (bold text): 750 of 773; the three places of the probable code value {Re de Aragona} (3 words each), the five unexplained signs and the nine supplied or corrected letters counted as unread (17 Dec 2026).",
@@ -489,7 +490,7 @@
      "translation.md"
     ],
     "language": "it",
-    "state": "read in part",
+    "state": "read",
     "summary": "The French partisans urge the Doge not to let the chance slip, promising money, men, ships against the King of Aragon's galleys and Antonio Calvo with a thousand foot from Corsica; the Doge seems to stay well disposed to the Duke but has taken men of the French party into the new Balia; the writer has advised messer Bernardo to wait in these seas. The upper slip of the leaf; the lower slip is in another cipher.",
     "cipher_words": 178,
     "holes": 12,

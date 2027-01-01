@@ -2,6 +2,8 @@
 
 Status: **read in part**. Of 122 cipher words, 105 are counted as read. The count excludes every emendation, the surname beside Guízar, the obscured ending and the doubtful conjunction in the address.
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 ## Summary
 
 Three Felicista letters from the Bajío/Michoacán network (León, Zamora, Irapuato, February–March 1922; Berber, Ochoa, Fernández, Torres) share a proposed **81-cell 9×9 two-digit homophonic table** using digits `1..9` (zero never appears). The 27-letter Mexican Spanish alphabet (`a..i`, `j l ll m n ñ o p q`, `r..z`) is divided into three 9-letter blocks assigned to row triples `{4,7,9}`, `{2,3,6}`, `{1,5,8}`, and all three blocks share the **exact same 9-column permutation `5, 4, 6, 2, 8, 7, 1, 9, 3`**.

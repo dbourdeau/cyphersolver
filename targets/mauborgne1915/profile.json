@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "mauborgne-1915-challenge",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "original not located (found by Louis Kruh among Army Signal School papers in the New York Public Library, Rare Book Division, c. 1991; the library could not find it when Craig Bauer asked); printed in The Cryptogram, Mar-Apr 1991 p. 7, Cryptologia 17(2), 1993, pp. 172-174, Bauer, Unsolved!, 2017, pp. 351-352",
    "date": "21 Oct 1915 (covering letter 23 Oct 1915; posted at the school 13 Dec 1915)",
    "year": 1915,
@@ -172,7 +172,8 @@
    "kind": "verification",
    "what": "The 'It' in the key text checked (the contributor's point 2, issue #487, 12 Nov 2026): the key letters at positions 286-287 are 'IT'; from 286 to 499, 210 of the 214 letters fit the rule c = p - (2(k mod 13)+1) mod 26 with key.txt as it stands (211 with the American spelling at 457), and 18 with 'Field fortification' put in place of 'It'. The substitution is forced by the ciphertext, not a contributor choice; the record is corrected. Credit line changed to the wording the contributor asked for.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
   "validation": {
@@ -180,7 +181,7 @@
    "verdict": "not applicable",
    "notes": "docs/_validate.py scores a cipher-token-to-reading key; here the key is a running key (book text), every position has its own key letter and no cipher type carries one value. The check run instead is the control in decode.py: the rule applied with the right texts reproduces 489 of 499 letters, against at most 37 in 2,000 shuffles of the ciphertext, 11 and 37 with the plaintext or the key shifted one place, and 495 odd-shift positions against at most 287 in 2,000 shuffles."
   },
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
   "method_basis": "The key text and the plaintext were found by the contributor's search over candidate texts using only the ciphertext's odd-shift signal; no plaintext, crib or key for this item was known beforehand (by the contributor's record, test plan sealed before decryption). The key text was then traced to the field manual and the plaintext to Hague IV Art. 29; both are public texts, neither was associated with this cipher before.",
@@ -239,7 +240,7 @@
     "decryption": "decryption.txt",
     "reading": "reading.md",
     "language": "en",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.918,
     "summary": "The first 499 letters of Article 29 of the Regulations annexed to Hague Convention IV (1907) on who is a spy, in the spelling the cipher letters give, stopping mid-sentence at 'for' where the key text ends; the contents say nothing about Mauborgne's own business, the choice of a legal text and a field-manual key are the contributor's finding. Mauborgne meant sealed envelopes with the plaintext and the method to be opened after three months; they are lost.",
     "reading_review": {

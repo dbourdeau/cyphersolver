@@ -2,6 +2,8 @@
 
 Status: read in part, open avenues
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 875 of 949 cipher words come from the key (92.2%). The other 74 have a wrong letter, almost always one, and their sense is clear; one more word (*que*) is supplied.
 
 - **Catalogue:** `#12996`

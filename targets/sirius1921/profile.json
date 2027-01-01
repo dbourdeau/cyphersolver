@@ -35,7 +35,7 @@
     },
     {
       "id": "S25",
-      "read": "read in part",
+      "read": "not read",
       "shelfmark": "NARA RG 59, 861.00, M316-041-0543, digital copy RG 64, part of catalogue 669",
       "date": "20 March 1921",
       "year": 1921,
@@ -175,7 +175,8 @@
         "statistical test",
         "language-model scoring"
       ]
-    }
+    },
+    {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now decoded, not read; class stays read in part. No word was read or counted again.", "result": "partial"}
   ],
   "outcome": {
     "key": "partial",
@@ -249,7 +250,7 @@
         },
         "label": "S25 · 20 March 1921 · NARA RG 59, 861.00, M316-041-0543, digital copy RG 64, part of catalogue 669",
         "language": "ru",
-        "state": "read in part",
+        "state": "decoded, not read",
         "transcription": "S25/cipher.txt",
         "decryption": [
           "S25/literal.txt",

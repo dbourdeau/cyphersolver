@@ -2,6 +2,8 @@
 
 Status: read in part (29 Dec 2026). Seven connected Saturday notices, 204 cipher words, 932 cipher letters (24 distinct letters). From the native scans alone, 185 of 204 cipher words (90.7%) and 912 of 932 cipher units (97.9%) match the recovered Atbash key verbatim; four of the seven notices individually meet the read bar (26 July 1890: 30/31 = 96.8%, 16 August 1890: 22/23 = 95.7%, 1 November 1890: 30/31 = 96.8%, and 7 March 1891: 33/33 = 100.0%). Every remaining difference is a single- or two-letter compositor or author slip (including three classic Atbash midpoint `m`/`n` oversights). Key state: recovered from the ciphertext alone. No earlier reading was found; we welcome corrections if an earlier reading is known.
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 ## The notices
 
 | Issue | Place | Type | Cipher words | Exact from scan alone | Holes | State | Read before us |

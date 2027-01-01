@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "nieuws1896",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Het Nieuws van den Dag (Amsterdam), 11 September 1896, p. 10, and 18 September 1896, p. 14 (KB, Delpher)",
    "year": 1896,
    "date": "11 and 18 September 1896",
@@ -100,10 +100,11 @@
    "kind": "verification",
    "what": "Maintainers: key applied again by script (decode.py --check). Both notices were read on the newspaper page next to the transcription; the misprints are in the print. In the first, one letter is damaged. The second stands under the heading \"Drole de composée / DELFT RIJSWIJK\", which the issue does not mention.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
   "method_basis": "Runs of words that look like no language were searched in the newspaper text and every shift was tried on them.",
@@ -165,7 +166,7 @@
     "reading": "reading.md",
     "translation": "translation.md",
     "language": "fr",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.798,
     "cipher_words": 89,
     "holes": 18,

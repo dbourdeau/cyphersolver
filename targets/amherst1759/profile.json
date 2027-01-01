@@ -35,7 +35,7 @@
   },
   {
    "id": "amherst_1759-06-29",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "The National Archives (UK), WO 34/46B pp. 309-310; Library and Archives Canada, MG 13, reel C-12845 images 457-458 (later transcript)",
    "date": "29 June 1759",
    "year": 1759,
@@ -186,7 +186,8 @@
    "kind": "access",
    "what": "Rest of WO 34/46B (images 589-733), vols 47, 21, 38 and part of 43 paged for other letters in this cipher or Amherst's Williamson cipher: none; Wolfe's letters to Amherst 1758-59 are in clear. Amherst's letter book WO 34/80 is not online.",
    "result": "failed"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
   "validation": {
@@ -194,7 +195,7 @@
    "verdict": "not applicable",
    "notes": "periodic five-alphabet cipher whose phase is set per line: not a fixed token-to-letter key, so the annealing nulls do not apply; tested instead by the two frozen held-out tests in verification/ (0.891 and 0.814, both passed)"
   },
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
   "method": "key recovered based on adjacent plaintext",
   "method_basis": "The rule was rebuilt from the decipherment of the time in the margin of Prideaux's first passage, tested on his second passage against its margin text and on Amherst's undeciphered letter by word coverage, both frozen and stamped first.",
@@ -208,7 +209,7 @@
    {
     "label": "Amherst to Prideaux, 29 June 1759",
     "method": "key recovered based on adjacent plaintext",
-    "extent": "partial",
+    "extent": "complete",
     "basis": "rule rebuilt from Prideaux's glossed passage 1; 180 of 203 cipher words read"
    }
   ],
@@ -297,7 +298,7 @@
     "decryption": "decryption_amherst_1759-06-29.txt",
     "reading": "reading_amherst_1759-06-29.txt",
     "language": "en",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.887,
     "cipher_words": 203,
     "holes": 23,

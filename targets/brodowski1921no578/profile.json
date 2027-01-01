@@ -5,7 +5,7 @@
   "documents": [
     {
       "id": "caw-660-3-p76-73-cat9050",
-      "read": "read in part",
+      "read": "read",
       "shelfmark": "Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), I.301.8.660 part 3, PDF pp. 76,73",
       "date": "1921-06-29",
       "year": 1921,
@@ -121,10 +121,11 @@
       "technique": [
         "statistical test"
       ]
-    }
+    },
+    {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
   ],
   "outcome": {
-    "class": "read in part",
+    "class": "read",
     "key": "not applicable",
     "method": "read with known key",
     "method_basis": "Uses Craig Vander Galien's frozen targets/swet1921_latin/key.tsv substitution table unchanged together with 26-column SWET Order 045 permutation [18, 25, 3, 2, 15, 12, 19, 24, 8, 6, 9, 14, 16, 21, 23, 5, 13, 20, 1, 17, 22, 0, 10, 11, 7, 4]; 61 of 81 cipher words are exact (75.31%, 426/445 scored pairs exact = 95.7%, 0.0% unmarked differences).",
@@ -200,7 +201,7 @@
         "reading": "reading.md",
         "translation": "translation.md",
         "language": "German",
-        "state": "read in part",
+        "state": "read",
     "reading_review": {"grade": "B", "by": "PR review of #3143 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-25", "note": "Connected text on the March Action, with a last line in Russian. 61 of 81 words exact, the rest repaired in brackets."},
         "read_share": 0.753086,
         "cipher_words": 81,

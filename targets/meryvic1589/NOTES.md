@@ -2,6 +2,8 @@
 
 Status: in progress. Lasry's reading; the f. 43r cipher block decoded here 23 Oct 2026 with his key table, still below the reading bar.
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 **24 Oct 2026, DECODE check** (Claude Opus 5.5): George Lasry's permission of 24 Oct 2026 covers his decryptions on DECODE. Searched the full DECODE record list (10,606 records, fetched 24 Oct 2026 with the project cookie) for this shelfmark (Dupuy 61 — Méry de Vic, f43r): no record, so DECODE holds no decryption of it; his full text exists only in his BnF cipher research report files. The excerpt state is kept.
 
 **23 Oct 2026, re-reading (REREAD_BRIEF, batch b30; its class superseded on 24 Oct by Lasry's full readable text: read in part, see "Read share over cipher words only")**: Gallica views 85-100 opened (IIIF, openapi.bnf.fr): the letter is

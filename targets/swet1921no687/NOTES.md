@@ -2,6 +2,8 @@
 
 Status: no write-up (one of the Soviet radiograms of 1921, listed on the page of `targets/swet1921`). Read in part (**70 / 86 Russian cipher words stand whole verbatim, 81.4%, 16 holes** under the strictest zero-sense masking of short field `3312` as `?????`, or **69 / 86 = 80.2%, 17 holes** if 1921 *"Букарест"* is counted against modern *"Бухарест"*; `405 / 418` two-digit pairs mapped, `13` unmapped `?` pairs from 7 overstruck scan digits + 5 masked digits of `3312`, `0` unassigned `00`/`61` cells).
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 **Prior-art disclosure (`first_break: false`):** Order `087` (`w = 22`) is absent from `targets/swet1921/pool.tsv`, `targets/swet1921/catalogue.tsv`, `targets/swet1921_latin/orders.tsv`, all merged targets, and all open GitHub issues/PRs. David Oranchak's Dec 21, 2026 blog page (`doranchak.github.io/misc-crypto-mysteries/cyphersolver-6254-radiogram/`) listed `#9167` with an English summary noting `new 087 (9167)` and hosted raw transcript `swet_open/transcripts/9167.txt`, together with the complete order (`new_orders.tsv`) and the literal Russian output, not divided into words (`results/summary.json`), but no divided Russian reading and no pull request. The contributor reports finding the same 22-column Order `087` again from the ciphertext, via Numba simulated annealing, verified every group directly on the native scan of `CAW-WBH I.301.8.660/1 p. 118`, and supply the full reproducible Cyphersolver package.
 
 Contributed by João Costa (`joaocpst-code`, Independent Researcher) with Antigravity (Gemini Neon), CC BY 4.0.

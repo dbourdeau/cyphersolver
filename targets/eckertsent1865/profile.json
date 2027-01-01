@@ -35,7 +35,7 @@
   },
   {
    "id": "eckert65-book2",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Huntington Library, Thomas T. Eckert Papers: mssEC 18 p. 341 (item 10007, T06); mssEC 18 p. 342 (item 10008, T07); mssEC 18 p. 346 (item 10012, T09)",
    "date": "1865-05-10 to 1865-05-19",
    "year": 1865,
@@ -65,7 +65,7 @@
   },
   {
    "id": "eckert65-book4",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Huntington Library, Thomas T. Eckert Papers: mssEC 19 p. 352 (item 9246, T10); mssEC 18 p. 375 (item 10041, T13); mssEC 19 p. 365 (item 9259, T14)",
    "date": "1865-06-03 to 1865-08-11",
    "year": 1865,
@@ -227,10 +227,11 @@
    "kind": "verification",
    "what": "T24-T27 added from issue #3507. Maintainers: ledger text compared with the images of pp. 223-224; every code word looked up again in Book No. 1. Submit is not in the book.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 2 texts now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
   "method": "read with known key",
   "method_basis": "The War Department's own code books survive filled in; each telegram's book is fixed by its number or by its hour, date and stop words.",
@@ -303,7 +304,7 @@
     "decryption": "work/decoded_book2.txt",
     "reading": "reading/book2.md",
     "language": "en",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.875,
     "cipher_words": 56,
     "holes": 7,
@@ -325,7 +326,7 @@
     "decryption": "work/decoded_book4.txt",
     "reading": "reading/book4.md",
     "language": "en",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.91,
     "cipher_words": 78,
     "holes": 7,

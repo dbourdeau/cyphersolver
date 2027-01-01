@@ -5,6 +5,8 @@ Status: read in part (since 16 Nov 2026: No. 2 is under the read bar on its ciph
 passage reads directly from the private key R5018, which survives in the same family archive: 192 of 192 cipher
 signs (`dec_R5018_letters.md`).
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 Split on 14 Oct 2026 from `windischgraetz1720` under the one-key rule (George Lasry, 14 Oct 2026). Until then these
 letters were filed with No. 1 (3 Feb 1720, R5019/R5020), which is in the Court Chancellery nomenclator R5017 and
 announces this key: [`targets/windischgraetz1720/`](../windischgraetz1720/NOTES.md) (a different cipher, with its own

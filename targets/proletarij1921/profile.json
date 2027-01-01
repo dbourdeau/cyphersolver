@@ -5,7 +5,7 @@
   "documents": [
     {
       "id": "042-0868",
-      "read": "read in part",
+      "read": "read",
       "shelfmark": "NARA RG 59, M316 Roll 042, Frame 0868 (Nr 70)",
       "date": "20 May 1921",
       "year": 1921,
@@ -147,7 +147,8 @@
       ],
       "what": "Verified cell 46='ж' on both Bureau sheets (restoring strict нуждаемся, распоряжение, может), ran 200 shuffled-group and 200 random-key controls per wire (all 0/200), and ran whole-text Russian 4-gram validation (ru_validate.py: score -2.805, z=9.6 vs random keys, underdetermined vs 6 shuffled refits on this short 175-token / 57-type external-key sample; negative --control verdict fail).",
       "result": "worked"
-    }
+    },
+    {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class stays read in part. No word was read or counted again.", "result": "partial"}
   ],
   "outcome": {
     "class": "read in part",
@@ -227,7 +228,7 @@
         "doc": "042-0868", "reading_review": {"grade": "A", "by": "PR review of #5369 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-30", "note": "The whole text was read: a clear request for money, by the first courier or through Kazimir, with 16 of 20 words exact. The figures were compared with the scan."},
         "label": "042-0868 · NARA M316 Roll 042, Frame 0868 (Nr 70) · 1921-05-20",
         "language": "ru",
-        "state": "read in part",
+        "state": "read",
         "transcription": "texts/042-0868/cipher.txt",
         "decryption": "texts/042-0868/literal.txt",
         "reading": "texts/042-0868/ru.txt",

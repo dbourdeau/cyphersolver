@@ -3,6 +3,8 @@
 Status: read in part, open avenues. 1,234 of 1,315 words (93.8%): April 701 of 752 (93.2%), July 533 of 563 (94.7%). Most holes are one letter lost at a line end.
 Key state: recovered.
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 Catalogue 11983. Madrid, Biblioteca Nacional de España, Mss/991 ([scan](https://bnedigital.bne.es/bd/es/card?id=12f2e5ee-9cc8-4d07-9702-3653c649a3ce)). The April letter, also to Louis de Praet, is on ff. 457r-461r (images 435-439), the July letter on ff. 548r-549v (images 527-529). Clear Spanish and cipher change places, often in one line.
 
 [Signs](transcription.txt) · [key](key.tsv) · [script](decode.py) · [key output](decryption.txt) · [Spanish](reading.md) · [English](translation.md)

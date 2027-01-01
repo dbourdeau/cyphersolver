@@ -3,6 +3,8 @@
 Status: **read in part**
 Key state: recovered
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 Not in the catalogue. The page shows a crop of scan 77.
 
 - Letter 33, page 543: [Bayerische Staatsbibliothek, Munich, Epist. 124-1/6 (bsb10402359), scan 77](https://www.digitale-sammlungen.de/en/view/bsb10402359?page=77); 219 signs; 34 of 37 cipher words (91.9%): read in part

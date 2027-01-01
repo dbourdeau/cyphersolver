@@ -1,5 +1,7 @@
 # pagni444: anonymous cipher letter to Cristiano Pagni, undated (ASF, Mediceo del Principato 444, c. 315r-v)
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 Catalogue row 2348. Contributed by Malcolm McBratney (Brisbane), working with Claude (Anthropic); issue #426. **Read in part.** Key recovered from the ciphertext alone.
 
 ## The document

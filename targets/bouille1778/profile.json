@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "anom-c8a-77-f88",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "ANOM, COL C8 A 77, fol. 88 (no. 238)",
    "date": "17 September 1778",
    "year": 1778,
@@ -158,10 +158,11 @@
    "what": "Letters nos. 238 and 259 and both returns read; returns checked by their sums (1,072 and 4,057 men).",
    "result": "worked"
   },
-  {"date": "2026-11-18", "kind": "verification", "what": "Read share recounted over cipher words only, sure words only (README rule of PR #728), per letter: f. 88 109/116 (0.940, read in part), f. 101 with the returns 288/301 (0.957, read); class read -> read in part.", "result": "partial"}
+  {"date": "2026-11-18", "kind": "verification", "what": "Read share recounted over cipher words only, sure words only (README rule of PR #728), per letter: f. 88 109/116 (0.940, read in part), f. 101 with the returns 288/301 (0.957, read); class read -> read in part.", "result": "partial"},
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
   "method": "read with known key",
   "method_basis": "Key rebuilt from pencil glosses of sibling letters (1779), validated on a held-out glossed letter.",
@@ -198,7 +199,7 @@
     "reading": "reading.md",
     "translation": "translation.md",
     "language": "fr",
-    "state": "read in part",
+    "state": "read",
     "summary": "Short of 817 men, Bouillé cannot attack other British islands after taking Dominica.",
     "reading_review": {
      "grade": "A",

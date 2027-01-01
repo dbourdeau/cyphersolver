@@ -1,5 +1,7 @@
 # Marie de Médicis → Savary de Brèves, Rome, 10 Nov 1610 (BnF fr. 3789) — catalogue item 25
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 **Result, 20 Oct 2026: deciphered by Brice Dudout (with Claude and Codex) with the Henri IV–Brèves key, BnF fr. 3462
 view 112; checked here sign by sign, read in part (95 of 98 glyphs supported, 3 signs in conflict with the key).**
 See "Brice Dudout's reading" below.

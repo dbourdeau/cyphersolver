@@ -3,6 +3,8 @@
 Status: read in part (deciphered 22 Sept 2026; read in part by the cipher-word count of 16 Nov 2026). Key: recovered for letters (reversed alphabet, the alphabet of DECODE key R672); two
 code numbers open. Written up: docs/wesselenyi1664.html.
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 MNL OL E 199 (Wesselényi family archive), 8. pallium 1. 01, old number "E 199 IV/3.t.-1" on the leaf (DECODE R674,
 1 p., Latin, "Non-decrypted", simple substitution, numerical). Catalogue #45 "Ferenc Wesselényi to unknown recipient",
 dated there 1 Jan 1664: that is only the start of DECODE's span 1664-01-01 – 1670-12-31.

@@ -2,6 +2,8 @@
 
 Status: in progress. Read in part: 123 of 146 words as received (84.2%); the corrected letters have not been looked for on the scan.
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 ## The document
 
 Central Military Archive, Warsaw (CAW-WBH), Polish High Command Division II, I.301.8.660, part 2, PDF p. 34; part 2, PDF p. 35. Catalogue 12105,

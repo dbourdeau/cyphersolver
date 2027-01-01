@@ -305,7 +305,7 @@
   },
   {
    "id": "1861-07-24",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Kölnische Zeitung (Cologne), 24 July 1861, p. 6 (ULB Bonn, zeitpunkt.nrw)",
    "year": 1861,
    "date": "24 July 1861",
@@ -455,7 +455,7 @@
   },
   {
    "id": "1861-09-11",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Kölnische Zeitung (Cologne), 11 September 1861, p. 6 (ULB Bonn, zeitpunkt.nrw)",
    "year": 1861,
    "date": "11 September 1861",
@@ -485,7 +485,7 @@
   },
   {
    "id": "1861-09-13",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Kölnische Zeitung (Cologne), 13 September 1861, p. 6 (ULB Bonn, zeitpunkt.nrw)",
    "year": 1861,
    "date": "13 September 1861",
@@ -1354,10 +1354,11 @@
    ],
    "what": "Statistical validation (docs/_validate.py): 3485 tokens, 37 types, de-modern order 4: reading -4.7 per letter; polyphonic: 28% of read tokens differ from their type's commonest value. Verdict: not applicable.",
    "result": "partial"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 3 texts now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
-  "class": "read in part",
+  "class": "read",
   "first_break": "unpublished prior",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
@@ -1652,7 +1653,7 @@
     "reading": "reading_1861-07-24.md",
     "translation": "translation_1861-07-24.md",
     "language": "de",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.9062,
     "cipher_words": 32,
     "holes": 3,
@@ -1767,7 +1768,7 @@
     "reading": "reading_1861-09-11.md",
     "translation": "translation_1861-09-11.md",
     "language": "de",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.8293,
     "cipher_words": 41,
     "holes": 7,
@@ -1790,7 +1791,7 @@
     "reading": "reading_1861-09-13.md",
     "translation": "translation_1861-09-13.md",
     "language": "de",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.8788,
     "cipher_words": 33,
     "holes": 4,

@@ -36,7 +36,7 @@
   },
   {
    "id": "5754",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "FAPECFT, Archivo Fernando Torreblanca, Fondo Álvaro Obregón, inventory 78, f. 23, UNM item 504; catalogue 5754",
    "date": "1916-05-07",
    "year": 1916,
@@ -66,7 +66,7 @@
   },
   {
    "id": "5765",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "FAPECFT, Archivo Fernando Torreblanca, Fondo Álvaro Obregón, inventory 79, fols. 79–81, UNM item 505; catalogue 5765",
    "date": "1916-05-08",
    "year": 1916,
@@ -214,7 +214,8 @@
    {"date": "2026-12-12", "kind": "verification", "what": "Write-up check: no crop of the scans is published (UNM item 505 is CC BY-NC-ND 4.0, rights FAPECFT; the no-derivatives term does not clearly allow a cropped figure, and the scan was not downloaded for the write-up); the page shows the transcription, the key and a letter-by-letter reveal of f. 82-83 decoded from transcription.txt. Fabela XII and Narvaez (2019) still not seen.", "result": "worked"},
   {"date": "2026-12-10", "kind": "crib", "technique": ["crib testing"], "what": "akmathes (PR #1893): eight contextual cribs on 5765 f. 79 (segundo lugar, compliquen cada vez más, frontera, organizadas en Estados Unidos ...) gave twelve reciprocal pairs (24 letters), transferred to ff. 80-81, to 5754 and to 5782; 0 of 1,000 shuffles as high on each held-out part, plants recovered.", "result": "worked"},
   {"date": "2026-12-17", "kind": "reading", "what": "5754 and 5765 integrated from PR #1893 (head 93691b94c) into telegrams/: transcriptions, readings and translations by akmathes, replayed under key.tsv (j/k included). The literals equal akmathes's at every sign except three where his table had no j or k; 5765's two [J]efe become exact. 5754: 32 of 38 cipher words; 5765: 127 of 166.", "result": "partial"},
-  {"date": "2026-12-17", "kind": "verification", "what": "Reading review of 5754 and 5765 by an AI agent for the maintainers: both read as Spanish sentences with their clear frames and graded B; replay.py and docs/_replay.py --check pass; scans not opened.", "result": "worked"}
+  {"date": "2026-12-17", "kind": "verification", "what": "Reading review of 5754 and 5765 by an AI agent for the maintainers: both read as Spanish sentences with their clear frames and graded B; replay.py and docs/_replay.py --check pass; scans not opened.", "result": "worked"},
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 2 texts now read; class stays read in part. No word was read or counted again.", "result": "partial"}
  ],
  "outcome": {
   "validation": {"date": "2026-12-24", "model": "es-modern", "file": "validation.tsv", "tokens": 2166, "types": 26, "tokens_per_type": 83.31, "score": -2.327, "nulls": {"random keys": {"n": 200, "mean": -7.963, "sd": 0.671, "max": -5.568, "z": 8.4, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -4.74, "sd": 0.041, "max": -4.692, "z": 58.6, "p": 0.1429}}, "power": -2.327, "verdict": "pass", "notes": "claimed per-occurrence score -2.327; polyphony 0.0; 60 unread tokens left out; annealer on the real text from random keys reached -2.327"},
@@ -284,7 +285,7 @@
    {
     "doc": "5754",
     "label": "5754 · Juan N. Amador → Luis Cabrera · Ciudad Juárez, 7 May 1916",
-    "state": "read in part",
+    "state": "read",
     "language": "es",
     "transcription": "telegrams/5754/transcription.txt",
     "decryption": "telegrams/5754/decryption.txt",
@@ -308,7 +309,7 @@
    {
     "doc": "5765",
     "label": "5765 · Luis Cabrera → Juan N. Amador · Mexico City, 8 May 1916",
-    "state": "read in part",
+    "state": "read",
     "language": "es",
     "transcription": "telegrams/5765/transcription.txt",
     "decryption": "telegrams/5765/decryption.txt",

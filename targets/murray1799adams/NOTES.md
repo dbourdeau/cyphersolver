@@ -2,6 +2,8 @@
 
 Status: read in part, open avenues. Seven documents, 1,520 of 1,656 cipher words whole (91.8%). Three despatches (Nos. 26, 28, 35) are over 95%. Letter to Adams: 420 of 447 cipher words come whole from the attested key (94.0%; 376 until 26 Dec 2026). The plan and the conversation are clear. The holes are five numbers without a value (597, 802, 1066, 1156, 1419), 1164, which the clerk has as "bl" and which does not fit here, printed numbers that are one figure away from the value the sentence wants, and values that come only from the context.
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 Contributed by warrofua (issue #3781, and #4030, #4031 and #4032 for the despatches to Pickering; CC BY 4.0 by the statement in issues #3719 and #3726, 25 Dec 2026).
 
 ## What it is

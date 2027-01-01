@@ -71,7 +71,7 @@
   },
   {
    "id": "vatlat8214-198r",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Biblioteca Apostolica Vaticana, Vat. lat. 8214, f. 198r (new find; enters as a lead through research/)",
    "date": "8 Apr 1524",
    "year": 1524,
@@ -368,7 +368,8 @@
    "kind": "transcription",
    "result": "worked",
    "what": "Decision by Daniel Bourdeau, 1 Dec 2026: Brice Dudout's six transcription changes from his blind sign check (issue #697, 25 Nov 2026) adopted as a project-level addendum, corrections_2026-12-01.tsv; Andrew Aymeloglu's files in aaymeloglu/ untouched (key.json unchanged; its per-unit n counts are now off by the amounts Dudout gives, not edited). apply_corrections_2026-12-01.py copies the files, applies the six rows, recomputes units and key output with verify.py (ok: key output and tiers reproduce) and regenerates the running texts and decryptions with running_text.py into corrected_2026-12-01/, which is now the text in force. Segments strict: 298r 23 -> 24, 68r 77 -> 81 (outside the reserved lines). Recount (issue #697 rule): before 145/281 = 0.516 (298r-v 39/95, 68r 95/172, 198r 11/14); after 151/282 = 0.535 (40/95, 100/173, 11/14), as Dudout expected; 282 because dovea venire is two words. 298 units 395 -> 393. Class unchanged (read in part; far below the read bar)."
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class stays read in part. No word was read or counted again.", "result": "partial"}
  ],
  "outcome": {
   "method": "key recovered from ciphertext-only",
@@ -472,7 +473,7 @@
     "reading": "corrected_2026-12-01/reading_198r.md",
     "translation": "aaymeloglu/translation_198r.md",
     "language": "it",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.786,
     "summary": "News from the Lombard campaign: the enemy gone into Novara, skirmishes, Giovanni de' Medici's taking of a bridge; in cipher, if the Spanish truce does not come first, this army will withdraw from river to river, and then into Pavia, Cremona and Milan, according to Bourbon.",
     "reading_review": {

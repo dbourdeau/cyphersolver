@@ -2,6 +2,8 @@
 
 Status: read in part
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 ## Provenance
 - **Target:** Rigsarkivet (Copenhagen), Tyske Kancelli, Udenrigske Afdeling (TKUA), Speciel del, Nederlandene B.44 (1646–59), folder *Relationer fra Resident Peder Charisius 1655*, Arkivalieronline unit `261381`, image `441` right (`https://api.rigsarkivet.dk/ao/v1/images/48902531`).
 - **Sibling key witnesses (100% external training sources):**

@@ -30,7 +30,7 @@
         "image_quality": "good",
         "notes": "Three blind passes by AI agents from the DECODE images (two of the whole text, a third of the lines where they differed), majority rule fixed before decoding, frozen and hashed (aymeloglu/transcription.txt); 34 doubted places then read by a person from crops (aymeloglu/human.tsv)."
       },
-      "read": "read in part"
+      "read": "read"
     },
     {
       "id": "R660",
@@ -341,7 +341,8 @@
       "kind": "verification",
       "what": "Round-28 maintainer review of PR #1554: aymeloglu/verify.py reproduces the counts (R664 173/213 sure, 35 probable, 5 open; R660 28/53, 22, 3); both readings read as Italian sentences and graded (R664 A, R660 B); probable words kept as holes, so read in part (0.756 overall); the 'needs-physical-access' blocker on the probable words (the Venetian registers) accepted; the identification against CSP Venetian xviii nos. 507, 564, 590 rests on the contributor's reading of the calendar, not re-checked here. Page rewritten for the reading.",
       "result": "worked"
-    }
+    },
+    {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class stays read in part. No word was read or counted again.", "result": "partial"}
   ],
   "outcome": {
     "method": "read with known key",
@@ -427,7 +428,7 @@
         "reading": "aymeloglu/reading_R664.md",
         "translation": "aymeloglu/translation_R664.md",
         "language": "it",
-        "state": "read in part",
+        "state": "read",
         "read_share": 0.812,
         "cipher_words": 213,
         "holes": 5,

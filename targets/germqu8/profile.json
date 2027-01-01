@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "germqu8",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Frankfurt am Main, Universitätsbibliothek Johann Christian Senckenberg, Ms. germ. qu. 8, ff. 125r, 125v, 126r, 130v, 224r",
    "year": 1482,
    "date": "1482",
@@ -97,10 +97,11 @@
     "contextual inference"
    ]
   },
-  {"date": "2026-12-30", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 168 tokens, 22 types, la-letters order 4: reading -2.457 per letter; random keys -5.863 (z 5.5); key annealed onto shuffled ciphertext best -2.907 (mean -3.049, z 5.7); annealer on the real text -2.690. Verdict: pass. Exact 5! = 120 control.py: real=28/36, perm_mean=5.86, z=6.18, rank 1/120.", "result": "worked"}
+  {"date": "2026-12-30", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 168 tokens, 22 types, la-letters order 4: reading -2.457 per letter; random keys -5.863 (z 5.5); key annealed onto shuffled ciphertext best -2.907 (mean -3.049, z 5.7); annealer on the real text -2.690. Verdict: pass. Exact 5! = 120 control.py: real=28/36, perm_mean=5.86, z=6.18, rank 1/120.", "result": "worked"},
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {"validation": {"date": "2026-12-30", "model": "la-letters", "file": "validation.tsv", "tokens": 168, "types": 22, "tokens_per_type": 7.64, "score": -2.457, "nulls": {"random keys": {"n": 200, "mean": -5.863, "sd": 0.616, "max": -4.316, "z": 5.5, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -3.049, "sd": 0.105, "max": -2.907, "z": 5.7, "p": 0.1429}}, "power": -2.69, "verdict": "pass", "notes": "claimed per-occurrence score -2.457; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -2.690"}, 
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
   "method_basis": "The five vowel-digit values (1=a, 2=e, 3=i, 4=o, 5=u/v) were derived directly from the 36 enciphered Latin words across ff. 125r, 125v, 126r, 130v, and 224r without any key sheet or contemporary decipherment; every digit repeats 12 to 25 times across distinct words.",
@@ -176,7 +177,7 @@
     "reading": "reading.md",
     "translation": "translation.md",
     "language": "la",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.778,
     "cipher_words": 36,
     "holes": 8,

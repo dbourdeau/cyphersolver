@@ -41,7 +41,7 @@
   },
   {
    "id": "wire-7143",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Late Qing International Conference Archives, vol. 7, item 120, pp. 3765–3766, Shanghai 129.",
    "date": "1909-02-01",
    "year": 1909,
@@ -70,7 +70,7 @@
   },
   {
    "id": "wire-7156",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "晚清國際會議檔案, vol. 9, part 15, Berlin International Dental Congress section item 2, printed pp. 5214–5215, PDF pp. 15–16, control 1100.",
    "date": "1909-06-06 (received)",
    "year": 1909,
@@ -99,7 +99,7 @@
   },
   {
    "id": "wire-7157",
-   "read": "not read",
+   "read": "read",
    "shelfmark": "晚清國際會議檔案, vol. 9, part 15, Brussels International Colonial Agricultural Association section item 1, printed pp. 5219–5220, PDF pp. 20–21, control apparently 1058, receipt docket 歸字533.",
    "date": "1909-06-02 (received)",
    "year": 1909,
@@ -452,7 +452,8 @@
    "kind": "literature search",
    "what": "George Lasry's requests of 31 December 2026 (research/ww1ciphers_lasry_2026-12-31/requests.md): 1 record(s) of this target copied into ww1ciphers_lasry.md with their credit lines and measured against our own decryption where we have one.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 4 texts now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
   "validation": {
@@ -460,7 +461,7 @@
    "verdict": "not applicable",
    "notes": "no Chinese model in lang/; a one-part code where each group carries one character, and 75 of the 113 values are fixed by the parallel decoded telegram (item 139), not fitted, so a permutation test on a character model would not add to that check"
   },
-  "class": "read in part",
+  "class": "read",
   "key": "partial",
   "method": "key recovered based on adjacent plaintext",
   "method_basis": "The Hong book values were rebuilt from the decode of the delegates' same-day Hong telegram to Duanfang filed next to it (item 139), whose list of proposals the body repeats word for word, with the delegates' clear letter (item 143) and the docket summary for the rest, checked against the code's radical order.",
@@ -563,7 +564,7 @@
     "reading": "reading.md",
     "translation": "reading.md",
     "language": "zh",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.763,
     "summary": "On the last day of the International Opium Commission at Shanghai, the Chinese delegates report that nine resolutions were passed and that China's three proposals (opium dens and morphine-laced opium pills banned in the foreign settlements, joint penal statutes on morphine and syringe smuggling) were all accepted, and ask the Ministry to receive the American president, Bishop Brent, with thanks: he is now on his way to Peking.",
     "reading_review": {
@@ -578,7 +579,7 @@
    },
    {
     "doc": "wire-7143",
-    "state": "read in part",
+    "state": "read",
     "language": "zh",
     "summary": "The commissioners report the opening of the Opium Commission: the proposals were submitted beforehand to Viceroy Duanfang (午帥), the American delegate chairs and English is the working language, against the usual French of international conferences; the next session is tomorrow.",
     "transcription": "wires1909/7143/transcription.tsv",
@@ -600,7 +601,7 @@
    },
    {
     "doc": "wire-7156",
-    "state": "read in part",
+    "state": "read",
     "language": "zh",
     "cipher_words": 34,
     "holes": 6,
@@ -621,7 +622,7 @@
    },
    {
     "doc": "wire-7157",
-    "state": "read in part",
+    "state": "read",
     "language": "zh",
     "summary": "Liu Shixun reports that the French Foreign Ministry announces the international agricultural congress for next year, with a preparatory meeting in Paris in June, and asks whether China should send delegates.",
     "transcription": "wires1909/7157/transcription.tsv",

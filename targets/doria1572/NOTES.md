@@ -3,6 +3,8 @@
 Status: **read in part** (110 of 116 cipher words, 94.8%, strict count)
 Key state: recovered; one word sign open
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 Catalogue 745, one of its 30 letters. Simancas, Archivo General, EST,LEG,1402,259, [PARES 4638894](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/4638894). Clear words and cipher are mixed in the same sentences: 15 lines with cipher. The back says "descifrada": it was deciphered in 1572, but that text has not been found.
 
 Method: key recovered from ciphertext-only (the rule came first; the letter of 1571 with its decipherment then filled the gaps).

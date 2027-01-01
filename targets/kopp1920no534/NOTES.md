@@ -2,6 +2,8 @@
 
 Status: read in part.
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 Kopp asks for an urgent answer to Walter Simons’s proposal to send an official trade agent to Soviet Russia. He advises agreement with the right to refuse an unacceptable nominee. Both Polish receptions give the letters of Simons’s name. [Russian reading](reading_ru.md) · [English translation](translation_en.md).
 
 Measure used for "read in part": the strict word count of the README Conventions, an aligned cipher word counts only if every letter stands in the received text (profile `read_share`, `cipher_words` 26, `holes` 5): 21 of 26 words, 80.8%. That is below the 95% bar, so the target is read in part. By sense the text is nearly all read (161 of 166 letters, 97%, come from a reception), but that count was not used for the class.

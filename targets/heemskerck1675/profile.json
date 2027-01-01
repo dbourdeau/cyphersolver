@@ -41,7 +41,7 @@
   },
   {
    "id": "1674-07-20",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Nationaal Archief (The Hague), Raadpensionaris Fagel, NL-HaNA 3.01.18 inv. 279, scans 0132-0135",
    "date": "1674-07-20",
    "year": 1674,
@@ -233,7 +233,8 @@
    "kind": "verification",
    "what": "Overwritten number of the Graz letter (scan 0055) read blind by two more Claude agents on the 5000 px image: 57 first for both, 87 second. The word partye now counts: 15 of 21.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class stays already solved. No word was read or counted again.", "result": "partial"}
  ],
  "outcome": {
   "class": "already solved",
@@ -294,7 +295,7 @@
     "reading": "reading_1674_de.md",
     "translation": "translation_en.md",
     "language": "de",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.876,
     "cipher_words": 145,
     "holes": 18,

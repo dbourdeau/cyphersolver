@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "letters_069-110",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Stockholm, Riksarkivet, Diplomatica Muscovitica, Diplomatica Cosacica, SE/RA/2113/2113.2/1a (image series 40006078), images 069-110 (20 pages)",
    "date": "June-July 1657",
    "year": 1657,
@@ -226,7 +226,8 @@
    ],
    "what": "Wave 4 full-resolution blind image-only verification by Viktor Kvant (4 parallel AI vision batches, 100% blind to key.tsv and glosses, inspecting zoomed crops of all 19 hole-bearing pages of Riksarkivet 40006078): 95 strictly image-verified numeral fixes applied (replay/transcription_fixes_C_3600px_blind.tsv) plus 503 added to the 500-series null class (and phantom 104 removed after 074|8 tok 56 verified as 101). Zero-emendation mechanical replay (reading.txt) rises from 858/1,003 (85.5%) to 928/999 (92.9%, cutting *words in half from 145 to 71); 53 of the remaining 71 *words are ink-verified 1-digit adjacent-cell scribal slips by Lilliecrona (e.g. 69 for 68 in oafwer/toe/oco, 14 for 15 in eqpedition, 72 for 73 in agdra, 101 for 100 in förebrinna). Diplomatic reading (reading.md) reads 982/999 words (98.3%, 17 remaining fragmentary/obscure holes); verify_replay.py confirms 0 replay mismatches across all 227 runs and 68/68 Swedish anchors (0/200 random-key permutations).",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
   "validation": {
@@ -259,7 +260,7 @@
    "verdict": "pass",
    "notes": "claimed per-occurrence score -3.277; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -2.904. Run on the revised key, which was chosen with all pages in view, glosses included (14 Dec 2026): the z against shuffled ciphertext is not a test of that revision and should not be quoted as evidence for it"
   },
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
   "method_basis": "The contributor's solver recovered the key (key blind, kept as replay/baseline_key.tsv) from the cipher numbers alone, with no fixed symbols and without the chancery glosses (his locked plan of 4 Dec 2026); the glosses were used only afterwards, as a check. Ciphertext-only figures: 778 of 1,075 words (72.4 %) on his transcription, 811 (75.4 %) with the 57 image-only transcription fixes of 14 Dec 2026. The key was then revised on 14 Dec 2026 (nulls, one value for 1000, nine letters) with all pages in view, glosses included: that revised key reads 858 of 1,075 words (79.8 %), and that figure is not ciphertext-only (it has the character of adjacent plaintext) and is recorded only at the text, not as fraction_read. The changes of 26 Dec 2026 (95 numbers, 89 of them inside words that were holes) were made with the revised key, so the 92.9 % is not ciphertext-only either.",
@@ -322,7 +323,7 @@
     "reading": "reading.md",
     "translation": "translation_en.txt",
     "language": "sv",
-    "state": "read in part",
+    "state": "read",
     "cipher_words": 999,
     "holes": 71,
     "read_share": 0.929,

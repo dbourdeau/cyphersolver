@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "3912",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "N 569 (Gol V), north chancel wall, second plank from west (Norsk Folkemuseum, Bygdoy, Oslo)",
    "date": "Medieval, precise carving date unknown (church c. 1200)",
    "year": 1300,
@@ -192,10 +192,11 @@
    ],
    "what": "Verified 54/61 strict positional matches on SEQ_OLSEN (51/61 SEQ_NORDBY, 56/61 LATTICE_61, 7/7 N 572, 7/7 N 574, 4/5 Line B vs Friday Canticum Habacuc): 100,000-permutation Monte Carlo (seed=20261222, reproduce_controls.py --full) gave z=19.34 (null mean 7.52 +/- 2.40, max 19, p<1e-5; --verify 10,000 perms z=19.23); exact Poisson-Binomial DP over Breviarium Nidrosiense empirical initials gave P(X>=54) = 3.949e-58 (Bonferroni x10^6 = 3.949e-52).",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
   "method": "key recovered based on plaintext from external sources",
   "first_break": true,
@@ -232,7 +233,7 @@
     "decryption": "decryption.txt",
     "reading": "reading.md",
     "translation": "reading.md",
-    "state": "read in part",
+    "state": "read",
     "language": "la",
     "read_share": 0.885,
     "cipher_words": 61,

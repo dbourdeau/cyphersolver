@@ -3,6 +3,8 @@
 Status: **read in part**
 Key state: recovered
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 Not in the catalogue. Pester Lloyd (Budapest), personal notices, Österreichische Nationalbibliothek, ANNO. No image is kept here.
 
 - 17 June 1890, p. 4: [pel18900617](http://data.onb.ac.at/ANNO/pel18900617?seite=4); 144 signs; 25 of 25 cipher words (100.0%): read

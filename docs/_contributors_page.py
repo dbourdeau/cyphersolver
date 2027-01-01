@@ -137,7 +137,7 @@ def counts(entry, roles):
 
 def table_html(rows, reg, first='', models=None, last=None, sts=None, today='', pts=None):
     models, last, sts, pts = models or {}, last or {}, sts or {}, pts or {}
-    head = ('<tr><th>Contributor</th><th class="n" title="rank by points">#</th><th class="n"><a href="#points">Points</a></th><th class="n" title="targets read in full (95% or more) on results they authored">Full solves</th><th class="n">Targets</th>' + ''.join(f'<th class="n">{l}</th>' for l, _ in MAIN_COLUMNS)
+    head = ('<tr><th>Contributor</th><th class="n" title="rank by points">#</th><th class="n"><a href="#points">Points</a></th><th class="n" title="targets read (75% or more) on results they authored">Full solves</th><th class="n">Targets</th>' + ''.join(f'<th class="n">{l}</th>' for l, _ in MAIN_COLUMNS)
             + '<th>Models</th><th class="n" title="the date of their latest direct contribution, and their last twelve weeks">Last credit</th></tr>')
     body = [first] if first else []
     for i, (w, ent) in enumerate(rows, 1):

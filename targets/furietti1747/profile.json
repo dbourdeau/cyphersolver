@@ -77,7 +77,7 @@
   },
   {
    "id": "R8376",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "British Library, Add MS 20681 (DECODE record 8376, \"Add-MS-20681_4\")",
    "date": "undated (volume 25 Jan 1746 - 1 Aug 1747)",
    "year": 1746,
@@ -149,7 +149,7 @@
   },
   {
    "id": "R8378",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "British Library, Add MS 20681 (DECODE record 8378, \"Add-MS-20681_6\")",
    "date": "\"25 del 1746\", month not read",
    "year": 1746,
@@ -185,7 +185,7 @@
   },
   {
    "id": "R8379",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "British Library, Add MS 20681 (DECODE record 8379, \"Add-MS-20681_7\")",
    "date": "undated (volume 25 Jan 1746 - 1 Aug 1747)",
    "year": 1746,
@@ -293,7 +293,7 @@
   },
   {
    "id": "R8382",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "British Library, Add MS 20681 (DECODE record 8382, \"Add-MS-20681_10\")",
    "date": "undated (volume 25 Jan 1746 - 1 Aug 1747)",
    "year": 1746,
@@ -502,7 +502,8 @@
    ],
    "what": "Statistical validation (docs/_validate.py) on all nine letters: 7,001 tokens, 165 types, it-modern order 4: reading -2.130 per letter; random keys -4.924 (z 9.4); key annealed onto shuffled ciphertext best -3.250 (mean -3.292, z 53.0); annealer on the real text -2.215. Verdict: pass.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 4 texts now read; class stays read in part. No word was read or counted again.", "result": "partial"}
  ],
  "outcome": {
   "validation": {
@@ -630,7 +631,7 @@
     "reading": "reading_R8376.md",
     "translation": "translation_R8376.md",
     "language": "it",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.897,
     "cipher_words": 58,
     "holes": 6,
@@ -662,7 +663,7 @@
     "reading": "reading_R8378.md",
     "translation": "translation_R8378.md",
     "language": "it",
-    "state": "read in part",
+    "state": "read",
     "summary": "Salas will leave and Fogliani come; the dispute over Castro and Ronciglione; Acquaviva wants to go to Sicily to leave Rome with honour; nothing good can be done with an inconstant Pope; the writer asks about the silence on the events of Piazza di Spagna.",
     "clear_markup": "{}",
     "read_share": 0.945,
@@ -678,7 +679,7 @@
     "reading": "reading_R8379.md",
     "translation": "translation_R8379.md",
     "language": "it",
-    "state": "read in part",
+    "state": "read",
     "summary": "Spanish help promised to the Prince of Wales in Scotland and none known from the French; the Queen of Hungary's request for Mellini's promotion refused; Franchini stirs trouble at Vienna; Acquaviva gives up Spain's affairs; advice to the recipient on whom to win over.",
     "clear_markup": "{}",
     "read_share": 0.947,
@@ -726,7 +727,7 @@
     "reading": "reading_R8382.md",
     "translation": "translation_R8382.md",
     "language": "it",
-    "state": "read in part",
+    "state": "read",
     "summary": "The King of France demands the promotion of the cardinals named by the Crowns without waiting for the seventh vacancy; no embarkation for the Kingdom from Trieste; the King of Sardinia's answer to Vienna; the Queen of Spain's secret dealings, which Noailles has left to prevent.",
     "clear_markup": "{}",
     "read_share": 0.935,

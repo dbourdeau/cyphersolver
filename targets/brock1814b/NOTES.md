@@ -8,6 +8,8 @@ best of 200 controls 0.551). **Part of the text was already in print**: the lett
 Brock copies (pp. 26-27) was printed in part by C. Th. Sørensen in 1871 (below). The `reading_review` was
 recorded in the review of PR #4071 (AI agent, grade B); no person has read it.
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 ## Document
 Riksarkivet (Oslo), RA-EA-5938 Christian Frederik, F/Fc/L0219/0009, PDF pp. 22-27 (Arkivportalen asset
 no-a1450-01000003176193, public download); the archive's wrapper reads "Rapporter fra Hindsgavl, jan. 1814

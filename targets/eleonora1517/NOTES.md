@@ -2,6 +2,8 @@
 
 Status: read in part; key recovered from the cipher alone. 29 of 33 cipher words by the key (0.879); 32 of 33 with three places settled by context (frate, ha, Catolic[o]); one word, "tano", has a letter missing on the page. New find (not in the catalogue).
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 ## The letter
 Biblioteca Apostolica Vaticana, Vat. lat. 8213, f. 112r (clear) and f. 112v (clear with five cipher runs), old number 37; DigiVatLib `MSS_Vat.lat.8213`, canvases 239-240 (2095 x 2899 px). Dated in clear "Mantue xiij Aug 1517", subscribed "Obediente Consorte Lio. D.ssa d'Urbino", addressed "Al mio Magior Amico". The volume holds letters to Baldassarre Castiglione and his family; Castiglione served Francesco Maria della Rovere.
 - Writer and addressee are inferred from the subscription and the address: Leonora Gonzaga (1493-1570), at Mantua during the War of Urbino, to her husband Francesco Maria I della Rovere. The hand is a secretary's (not compared with her autograph).

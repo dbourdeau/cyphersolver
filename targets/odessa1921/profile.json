@@ -76,7 +76,7 @@
     },
     {
       "id": "043-0581",
-      "read": "read in part",
+      "read": "read",
       "shelfmark": "NARA RG 59, M316 Roll 043, Frame 0581 (Nr 187)",
       "date": "24 June 1921",
       "year": 1921,
@@ -183,7 +183,8 @@
       ],
       "what": "Collated 042-0867 against all five Polish copies in 658/2 pp. 5–12 (mending 5 slots / 3 strict words) and checked against the May 1921 Polish translation on 658/2 p. 4; ran 200 shuffled-group and 200 random-key controls per wire (all 0/200) and whole-text Russian 4-gram validation (ru_validate.py: pass, score -2.636, z=15.9 vs random keys, z=18.2 vs shuffled refit).",
       "result": "worked"
-    }
+    },
+    {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class stays read in part. No word was read or counted again.", "result": "partial"}
   ],
   "outcome": {
     "class": "read in part",
@@ -296,7 +297,7 @@
         "doc": "043-0581", "reading_review": {"grade": "A", "by": "PR review of #5366 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-30", "note": "The whole text was read: four clear Russian sentences on Neichev, the Romanian party leader and Max, with 30 of 36 words exact. The figures were compared with the scan."},
         "label": "043-0581 · NARA M316 Roll 043, Frame 0581 (Nr 187) · 1921-06-24",
         "language": "ru",
-        "state": "read in part",
+        "state": "read",
         "transcription": "texts/043-0581/cipher.txt",
         "decryption": "texts/043-0581/literal.txt",
         "reading": "texts/043-0581/ru.txt",

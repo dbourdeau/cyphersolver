@@ -5,7 +5,7 @@
   "documents": [
     {
       "id": "R0002229_00334R_bare",
-      "read": "read in part",
+      "read": "read",
       "shelfmark": "Stockholm, Riksarkivet, Skrivelser till Gustav II Adolf, SE/RA/1133/1133.07/34, fol. 56r-v (image series R0002229, images 334 right and 335 left; the six lines on 334 right)",
       "date": "20 Aug 1628 (header '20 Aug: 628')",
       "year": 1628,
@@ -205,7 +205,8 @@
       "kind": "verification",
       "what": "Review round 18 (PR #2895, AI agent review): verify_sadler_1628.py rerun (38 tokens + {203}, ledger 8/8); fraction_read set to 31/33 = 0.939 with the Sadler dispatch (was 0.92, 23/25, the 1628 Wrangel lines only); grade B reading_review recorded on the Sadler text.",
       "result": "worked"
-    }
+    },
+    {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
   ],
   "outcome": {
     "validation": {
@@ -238,7 +239,7 @@
       "verdict": "underdetermined",
       "notes": "claimed per-occurrence score -2.866; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -2.753"
     },
-    "class": "read in part",
+    "class": "read",
     "key": "recovered",
     "method": "key recovered based on adjacent plaintext",
     "method_basis": "The letter table was rebuilt from the chancery gloss over the other cipher lines of the same letter and applied to the six lines that carry no gloss of their own.",
@@ -303,7 +304,7 @@
         "reading": "reading.txt",
         "translation": "translation.txt",
         "language": "de",
-        "state": "read in part",
+        "state": "read",
         "read_share": 0.92,
         "summary": "Wrangel reports that, after he had sent dragoons towards Liebenau, four companies of Cossacks and three of dragoons hid in a hollow behind the village to fall on his returning dragoons. The six lines continue a passage whose start and end carry the chancery gloss.",
         "reading_review": {

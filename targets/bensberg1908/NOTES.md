@@ -2,6 +2,8 @@
 
 Status: read in part
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 The writer thanks Mieze for a New Year’s Eve card, mentions counter duty until noon and a letter in a Dresden–Zittau bundle, and signs Schmatz Matz. The address appears to give Leutersdorf near Zittau. The writer’s occupation remains unknown. The strict count is 84 of 97 cipher words, with 13 holes.
 
 **Partial published key extended from the ciphertext.** [JOPPA5 (Tomáš Pavuk)](https://github.com/JOPPA5/hcsolve/blob/48e850e25723f701fed87fd7fec1f8c95861aee6/ciphers/hcp-919/NOTES.md) identified the alphabet, read much of lines 1–3 and recognized isolated words including IMMER and DER BRIEF. The extension gives a continuous reading of lines 4–22. The profile uses “read with known key” with the contribution “key extended or corrected” because the starting table was published for this card.

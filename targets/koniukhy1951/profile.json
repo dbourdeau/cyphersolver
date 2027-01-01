@@ -5,7 +5,7 @@
   "documents": [
     {
       "id": "avr-22227-hdasbu-13-0-372-26-027",
-      "read": "read in part",
+      "read": "read",
       "shelfmark": "HDA SBU (Kyiv), f. 13, spr. 372, t. 26, ff. 154-156 (hdasbu-13-0-372-26-027.pdf; avr.org.ua record 22227)",
       "date": "1951 (seized 7 Sep 1951)",
       "year": 1951,
@@ -114,7 +114,8 @@
       ],
       "what": "Ran 5,000-trial random homophonic key permutation controls (control.py) on the 920 unredacted body tokens using a strictly disjoint external Ukrainian character bigram LM: all 83 valued letter signs z = 10.02 (0/5,000), repeat-only >=2 signs z = 9.59 (0/5,000), >=3-occ signs z = 9.43 (0/5,000), cross-folio ff. 154-155 -> f. 156 z = 8.63 (0/5,000), f. 156 -> ff. 154-155 z = 8.15 (0/5,000), plus 17/17 exact -748 numeral check.",
       "result": "worked"
-    }
+    },
+    {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
   ],
   "outcome": {
     "key_evidence": "Placing the 87 unredacted recovered (line, col) coordinates back onto the key page of 'Чорноморець — Збірка поезій' recovers consecutive Ukrainian verse runs including L01 c10-14 'голкв' (5 consecutive), L02 c06-12 'миверхо' (7 consecutive), L03 c01-09 'пор[я]дком.' (8 of 9 consecutive), and L04 c06-12 'яив.вер' (7 consecutive incl. 4/9 = '.'), independently corroborated by cross-folio blind scoring (z = 8.63 and z = 8.15, 0/5,000) and the adjacent 1951 MGB translation (22228).",
@@ -123,7 +124,7 @@
       "verdict": "pass",
       "notes": "Disjoint external Ukrainian bigram LM on the 920 unredacted body tokens (control.py): all_valued (83 letter signs, 852 toks) z = 10.02 (0/5,000); repeat_only_ge2 (67 signs, 828 toks) z = 9.59 (0/5,000); repeat_only_ge3 (57 signs, 801 toks) z = 9.43 (0/5,000); cross-folio ff. 154-155 -> f. 156 (47 shared signs, 364 toks) z = 8.63 (0/5,000); f. 156 -> ff. 154-155 (47 shared signs, 385 toks) z = 8.15 (0/5,000); num_offset_748 17/17 exact."
     },
-    "class": "read in part",
+    "class": "read",
     "key": "partial",
     "method": "key recovered based on adjacent plaintext",
     "method_basis": "87 of 110 unredacted homophonic line/column fraction signs (71 repeat-confirmed >=2 occurrences covering 95.33% of 920 unredacted tokens, 16 singletons supported by Ukrainian context and the 12 Sep 1951 MGB Russian translation on adjacent ff. 157-158, avr.org.ua/viewDoc/22228; 23 open signs covering 27 tokens left unvalued) plus the +748 numeral offset (17/17 exact), confirmed by consecutive key-page runs ('голкв', 'миверхо', 'пор.дком.', 'яив.вер'), 5,000-trial disjoint bigram permutation controls (z = 10.02 all, z = 9.59 repeat-only, z = 8.63/8.15 cross-folio), and zero-unmarked key replay (docs/_replay.py); classified 'read in part' because counting all 41 unredacted words with clerk slips or open signs as holes gives 156/197 = 79.2% exact words (20 personal-name words across 124 signs redacted for privacy).",
@@ -165,7 +166,7 @@
         "decryption": "decryption.txt",
         "reading": "reading.md",
         "translation": "translation.md",
-        "state": "read in part",
+        "state": "read",
         "language": "uk",
         "cipher_markup": "⟦⟧",
         "read_share": 0.7919,

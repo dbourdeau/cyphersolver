@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "map-xlviii-214",
-   "read": "read in part",
+   "read": "not read",
    "shelfmark": "Archivio di Stato di Firenze, Mediceo avanti il Principato, filza XLVIII, doc. 214 (old c. 222), recto; riproduzione id 60059",
    "date": "undated (hypothesis from the content: about 1478-79 or 1482-85; the filza holds papers of 1482-83)",
    "year": 1483,
@@ -140,10 +140,11 @@
    "kind": "verification",
    "what": "Integration check: the figures of tests 2 and 3 agree between validation.txt, the measure file, NOTES and the profile; not re-run (the clear copy c. 276 is not published). Whole-portion agreement gain from D1 is small (0.6519 with, 0.6390 without). Read share kept as certain + probable words only.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now decoded, not read; class read in part -> not read. No word was read or counted again.", "result": "partial"}
  ],
  "outcome": {
-  "class": "read in part",
+  "class": "not read",
   "key": "partial",
   "method": "read after matching with key from external sources",
   "method_basis": "The sign set of 2309 matches Siena no. 11; George Lasry's key of that letter (targets/siena11) was applied unchanged, plus two single values derived later and held on a fresh portion (D1 'PLUS ODAG' = c, TRI = che). The key failed a test on 2309 itself and is partial on two held-out portions of a letter of the same family (XLVIII 294 against its clear c. 276).",
@@ -227,7 +228,7 @@
     "reading": "reading/xlviii214.md",
     "translation": "translation.md",
     "language": "it",
-    "state": "read in part",
+    "state": "decoded, not read",
     "read_share": 0.35,
     "summary": "Fragments of a letter, probably to Lorenzo de' Medici, about condottieri and their contracts: Count Antonio and Count Carlo, dealings in Venice, a sum of 15,000 ducats, a 'liberation', an intention of 'the lord'; one clear phrase 'Poi un altra volta'.",
     "reading_review": {

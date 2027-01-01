@@ -39,7 +39,7 @@
   },
   {
    "id": "wien154-1aug1725",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "BayHStA, Gesandtschaft Wien 154, images 034 right-046 left",
    "date": "1 Aug 1725",
    "year": 1725,
@@ -73,7 +73,7 @@
   },
   {
    "id": "wien154-aug1725-malknecht",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "BayHStA, Gesandtschaft Wien 154, images 059 right-062",
    "date": "after 28 Aug 1725",
    "year": 1725,
@@ -282,7 +282,8 @@
    "kind": "verification",
    "what": "One person, Brice Dudout, matched letters written above the numbers in Wien 153, 160 and 161 to sample letters, without seeing the reading; four of five controls right (moermann1726d/verification/signs-dec29). 102 z, 857 obrist Camerer. One word leaves the braces (allianz). Now 785 sure, 24 probable, 6 supplied, 20 open of 835 cipher words; before: 784 sure. Frozen key and tests unchanged. Counted with moermann1726c/verification/whole-code/recount.py.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 2 texts now read; class stays read in part. No word was read or counted again.", "result": "partial"}
  ],
  "outcome": {
   "class": "read in part",
@@ -378,7 +379,7 @@
     "transcription": "transcription/wien154-1aug1725.txt",
     "decryption": "decryption/wien154-1aug1725.txt",
     "language": "de",
-    "state": "read in part",
+    "state": "read",
     "reading": "reading/wien154-1aug1725.md",
     "reading_review": {"grade": "B", "by": "PR review of #3970 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Long connected report on the peace with Spain; open words (13 since 27 Dec 2026) leave gaps in several sentences."},
     "translation": "reading/wien154-1aug1725_en.md",
@@ -395,7 +396,7 @@
     "transcription": "transcription/wien154-aug1725-malknecht.txt",
     "decryption": "decryption/wien154-aug1725-malknecht.txt",
     "language": "fr",
-    "state": "read in part",
+    "state": "read",
     "reading": "reading/wien154-aug1725-malknecht.md",
     "reading_review": {"grade": "B", "by": "PR review of #3970 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Connected French with German code words standing in it; six open words, 9 and 4 not explained."},
     "translation": "reading/wien154-aug1725-malknecht_en.md",

@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "12115",
-   "read": "read in part",
+   "read": "not read",
    "shelfmark": "Central Military Archive, Warsaw (CAW-WBH), Polish High Command Division II, I.301.8.660, part 5, PDF p. 89; part 5, PDF p. 90",
    "date": "12 December 1920 (received)",
    "year": 1920,
@@ -121,10 +121,11 @@
    "kind": "verification",
    "what": "Review: order applied to the project’s transcriptions gives the contributor’s rows; recount 45 of 123 words as received.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now decoded, not read; class read in part -> not read. No word was read or counted again.", "result": "partial"}
  ],
  "outcome": {
-  "class": "read in part",
+  "class": "not read",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
   "method_basis": "Annealing over column orders, scored with a four-gram model; no plaintext or crib. The review found the same order again with its own annealer.",
@@ -188,7 +189,7 @@
     "decryption": "decryption.txt",
     "reading": "reading.md",
     "translation": "translation.md",
-    "state": "read in part",
+    "state": "decoded, not read",
     "language": "ru",
     "summary": "Berlin says that the Hungarian officers may not be sent home while the Hungarian People’s Commissars on trial are in danger. The Hungarian representative offers forty-one Russians and communists for part of the officers; Berlin has told the representative that ten officers set apart will share the fate of the Commissars. Signed Eiduk, to be continued.",
     "cipher_words": 123,

@@ -2,6 +2,8 @@
 
 Status: read in part (29 Dec 2026). Three connected notices (20 October, 24 October, and 10 November 1900), 78 cipher words, 321 cipher letters (24 distinct symbols), interleaved with clear-text English words. From the native scans alone, 72 of 78 cipher words (92.3%) and 317 of 321 positional letters (98.8%; 318 of 321 = 99.1% in `docs/_replay.py`) match the recovered key verbatim; 10 November is 11 of 11 (100.0%) and 24 October is 36 of 37 (97.3%). Key state: recovered from the ciphertext alone. No earlier reading was found.
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 ## The notices
 
 | Issue | Place | Type | Cipher words | Exact from scan alone | Holes | Read before us |

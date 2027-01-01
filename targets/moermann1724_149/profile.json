@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "wien149-image111-112-1723-12-24",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "BayHStA, Gesandtschaft Wien 149, images 111 and 112 (whole draft, 2 pages and a postscript in clear)",
    "date": "1723-12-24",
    "year": 1723,
@@ -39,7 +39,7 @@
   },
   {
    "id": "wien149-image104-106-1724-01-05",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "BayHStA, Gesandtschaft Wien 149, images 104 to 106 (whole draft, 5 pages)",
    "date": "1724-01-05",
    "year": 1724,
@@ -158,10 +158,11 @@
    ],
    "what": "186 cipher words: 154 sure, 15 probable, 15 supplied, 2 open. A second agent, who did not see the reading, found the same names and proposed the same senses for 433, 858 and 1033. After its remarks 675 was left open and two more words were counted as supplied.",
    "result": "partial"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 2 texts now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
-  "class": "read in part",
+  "class": "read",
   "fraction_read": 0.827,
   "fraction_read_unit": "words",
   "fraction_read_method": "measured",
@@ -220,7 +221,7 @@
     "transcription": "transcription/wien149-image111-112-1723-12-24.txt",
     "decryption": "decryption/wien149-image111-112-1723-12-24.txt",
     "language": "de",
-    "state": "read in part",
+    "state": "read",
     "reading": "reading/wien149-image111-112-1723-12-24.md",
     "reading_review": {"grade": "A", "by": "PR review of #4076 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Connected German: the Prince of Lorraine at court as a declaration of the marriage; one person open (1115)."},
     "translation": "reading/wien149-image111-112-1723-12-24_en.md",
@@ -237,7 +238,7 @@
     "transcription": "transcription/wien149-image104-106-1724-01-05.txt",
     "decryption": "decryption/wien149-image104-106-1724-01-05.txt",
     "language": "de",
-    "state": "read in part",
+    "state": "read",
     "reading": "reading/wien149-image104-106-1724-01-05.md",
     "reading_review": {"grade": "B", "by": "PR review of #4076 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Connected German; 12 supplied words and one open word. Image 105 left compared with the scan: all numbers agree. The clear draft of 18 December 1723 tells the same."},
     "translation": "reading/wien149-image104-106-1724-01-05_en.md",

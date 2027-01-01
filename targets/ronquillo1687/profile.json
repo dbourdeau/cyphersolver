@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "letter",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Madrid, Biblioteca Nacional de España, Mss/9400, ff. 20-26v (cipher on ff. 20v-23v)",
    "date": "December 1687 (22 December in the printed inventory)",
    "year": 1687,
@@ -136,10 +136,11 @@
    ],
    "what": "Maintainers' review: key applied to all 91 lines, 1,161 groups, gives the contributor's text; five lines of f. 23r compared with a published crop of the scan.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
   "method_basis": "Search on the signs of passage A; the clear text of the letter was not used as a crib, by the contributor's account.",
@@ -203,7 +204,7 @@
     "reading": "reading.md",
     "translation": "translation.md",
     "language": "es",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.915,
     "cipher_words": 529,
     "holes": 45,

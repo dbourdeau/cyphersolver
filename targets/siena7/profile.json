@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "R4796",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Archivio di Stato di Siena, Concistoro 2308 fasc. 2, no. 7; DECODE R4796 (Concistoro_2308_50)",
    "date": "probably 1456 (inferred from the content; date line torn)",
    "year": "unknown",
@@ -350,7 +350,8 @@
    ],
    "what": "The clear text above the cipher block, until then hardly used, read on the enlarged photograph: a fleet hurried on 'per mandarla a genoua', the king's majesty, count Jacopo, 'in Napoli', a signature perhaps 'Orator Lucas Nicol..'. The letter is from Naples, not Milan. With that setting the doubtful clear words were read again: 'or doue si potesse' (before: 'ordine'), 'non sapendosi poi gouernare', 'la brighata non ne stima, cioè', 'altre fortezze'; the infinitive 'dare' now has its construction and every sentence but one closes. A blind reader of the strips confirmed 'a genoua senza dubio', 'Jn Napoli', 'a mezo luglio' and 'M.ta del Re', but not the signature, 'or doue', 'partito', 'brighata' or 'uenire'.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
   "validation": {"date": "2026-12-28", "model": "it-cinquecento", "file": "validation.tsv", "tokens": 317, "types": 46, "tokens_per_type": 6.89, "score": -2.493, "nulls": {"random keys": {"n": 200, "mean": -4.035, "sd": 0.279, "max": -3.343, "z": 5.5, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -2.718, "sd": 0.027, "max": -2.689, "z": 8.4, "p": 0.1429}}, "power": -2.581, "verdict": "pass", "notes": "claimed per-occurrence score -2.493; polyphony 0.0; 3 unread tokens left out; annealer on the real text from random keys reached -2.581"},
@@ -360,7 +361,7 @@
    "key recovered",
    "transcription"
   ],
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
   "fraction_read": 0.779,
   "fraction_read_method": "measured",
@@ -403,7 +404,7 @@
     "reading": "text_it.txt",
     "translation": "translation_en.md",
     "language": "it",
-    "state": "read in part",
+    "state": "read",
     "summary": "The Sienese orator at Naples reports that the king's fleet, meant for Genoa, will not be ready before mid-July. He hears from the ambassador, apparently of Genoa, that before he leaves the Doge may give the Castelletto and other fortresses to the King of France, as most of the gentlemen would like. If the exiles, whom the king favours, came in, they could make an agreement with him and the fleet would turn towards others. The king must be Alfonso of Aragon if the letter is of 1456 or 1457; the date line is torn.",
     "note": "Words of the letter in cipher stand in ⟦ ⟧; the rest is written in clear. 'Genova' stands for a group, G and a cross.",
     "cipher_markup": "⟦⟧",

@@ -2,6 +2,8 @@
 
 Status: read in part, open avenues (25 Dec 2026). 115 of 136 cipher words (0.846) come out of the key as written. The other 21 have a reading but carry a slip of the copyist, and count as holes because the key was rebuilt here. Method: read after matching with key from external sources. Contributed by Jacob Houtrouw with Claude Opus 5.6 (issue #3659, CC BY 4.0).
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 ## Document
 
 British Library, India Office Records, IOR/L/PS/9/76/134, on the Qatar Digital Library: https://www.qdl.qa/archive/81055/vdc_100109378775.0x000001 (figures on images 2 to 7 of 8). Record: https://searcharchives.bl.uk/catalog/041-003711042.

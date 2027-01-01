@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "cmxv-18-1770",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "CEHM-Carso, Fondo CMXV (Archivo Federico González Garza), CMXV.18.1770.2-4",
    "date": "19 May 1911",
    "year": 1911,
@@ -108,7 +108,8 @@
    "kind": "verification",
    "what": "Project check: the 26-row key is one-to-one and a shifted alphabet; the ten coded words decrypted again with an own script agree with decryption.txt letter for letter (VERIFICATION.md). No scan compared.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
   "validation": {
@@ -116,7 +117,7 @@
    "verdict": "not applicable",
    "notes": "Ten coded words are too few for a language-model test, and the key is the archive's card, not a recovered key."
   },
-  "class": "read in part",
+  "class": "read",
   "verification": [
    "key confirms",
    "historical consistency"
@@ -174,7 +175,7 @@
     "reading": "reading_text.md",
     "translation": "translation.md",
     "language": "es",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.908,
     "summary": "A coded telegram from Mexico City to \"W. Olliphant\", a pencil note adding Federico González Garza, at El Paso: go to Julio Peña for the translation; three agents left for the north the night before; General Huerta told one of the writers that a military mutiny against the addressee is feared in the capital on account of Díaz's resignation; precautions are advised, or do not come.",
     "reading_review": {

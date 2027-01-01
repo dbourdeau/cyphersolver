@@ -4,6 +4,8 @@
 - **Monument:** Gol stave church (originally Gol, Hallingdal, Norway, c. 1200; now at Norsk Folkemuseum, Bygdoy, Oslo), north chancel wall, second plank from west (`N 569` = `Gol V`), carved vertically top-to-bottom (`66 cm` long, ending `120 cm` above the chancel floor).
 - **System:** Medieval Norwegian liturgical verse-initial *notarikon* (one rune per verse-opening word) encoding the four consecutive Monday through Thursday Weekday Lauds Old Testament Canticles of *Breviarium Nidrosiense* (1519), with five-dot cross dividers (`+`) marking the exact canticle boundaries (`7 + 15 + 16 + 23 = 61`).
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 ## Source and Image Rights
 
 The photographs and printed facsimile plates are linked (`frames.tsv`); republication rights were not verified. Zero PDF or image binaries are committed in this folder. On Aslak Liestol's archival photographs (`frames.tsv`), 2D pixel-span measurements place lower Line `B` (`totas`) at `x = 48..385` directly below `A` positions `1-5` on `del_1`, and upper Line `C` (`: ego : dini :`) at `x = 885..1178` directly above divider `3/4` and `A` positions `23-25` (`ed(n)`) on `del_2`.

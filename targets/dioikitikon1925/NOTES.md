@@ -3,6 +3,8 @@
 Status: read in part. All seventeen telegrams have a Greek text and a translation, 667 of 686 cipher words (97.2%). Fifteen are read;
 b173-105-60 and b173-103-46 are read in part. One more telegram in this key, 173.103.08, is known and not included (`## Remaining gaps`).
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 ## Who read these first
 The Prime Minister's office did, on arrival. Its clerks wrote the words in pencil over the groups of sixteen, and four telegrams
 were written out in clear: 173.104.18 (in Benaki 173.104.19), 173.103.40 (173.103.14), 173.103.12 (173.102.139, typed) and 173.103.49 (173.103.50).

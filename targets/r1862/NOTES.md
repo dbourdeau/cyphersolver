@@ -1,5 +1,7 @@
 # DECODE R1862 — Venetian ambassador at Rome to the Doge, 29 April 1628 (ASVe, Busta 27 f. 354)
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 Catalogue entry: "Unknown sender (Roma) to unknown recipient", 4 pp., numerical, DECODE status "Non-decrypted",
 no transcription on the record.
 

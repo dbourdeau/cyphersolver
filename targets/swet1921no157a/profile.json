@@ -14,7 +14,7 @@
     ],
     "source": "Polish/German service heading and Lutowinow closing in clear; no decipherment on the sheet."
    },
-   "read": "read in part",
+   "read": "read",
    "date": "1921-06-20",
    "year": 1921,
    "shelfmark": "CAW-WBH, NDWP Division II, I.301.8.660 part 1, PDF p. 94",
@@ -114,10 +114,11 @@
    "technique": [
     "statistical test"
    ]
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
   "first_break": true,
   "method": "key recovered from ciphertext-only",
@@ -175,7 +176,7 @@
     "reading_review": {"grade": "A", "by": "PR review of #4517 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-28", "note": "Decoded again with a separate script: the same text; 72 of 85 words whole. Two connected trade messages in clear Russian. The same order comes out of a new search on this message alone. Sheet not compared."},
     "doc": "9171",
     "label": "Berlin/Nauen to Moscow, Funkspruch Nr. 547 / 157a & 156a (20 June 1921)",
-    "state": "read in part",
+    "state": "read",
     "transcription": "transcription.txt",
     "decryption": "decryption.txt",
     "reading": "reading.md",

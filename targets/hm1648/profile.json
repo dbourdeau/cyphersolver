@@ -127,7 +127,8 @@
    "kind": "literature search",
    "what": "Looked for other letters in the key in the Lennoxlove calendar: two undeciphered letters of the Queen of the same months and five keys (GD406/1/2197), none online.",
    "result": "failed"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
   "validation": {
@@ -160,7 +161,7 @@
    "verdict": "pass",
    "notes": "claimed per-occurrence score -2.07; polyphony 0.0; 9 unread tokens left out; annealer on the real text from random keys reached -2.266"
   },
-  "class": "read in part",
+  "class": "read",
   "method": "key recovered from ciphertext-only",
   "method_basis": "Repeated spellings and ordered syllables, with clear phrases as context.",
   "contribution": [
@@ -192,7 +193,7 @@
      "independent": true,
      "note": "Read the French as sentences, the English against it, and all sixteen cipher lines against the Maitland Club facsimile: a connected letter with two parallel clauses 'si je ne ... pas'; the English follows. The signs behind the readings changed on 23 December are as transcribed. Eight scattered groups are open; the French is abrupt at 304 (seront a <304> l'estendue)."
     },
-    "state": "read in part",
+    "state": "read",
     "cipher_words": 70,
     "holes": 9,
     "read_share": 0.871429

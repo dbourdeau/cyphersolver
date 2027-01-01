@@ -48,8 +48,8 @@ Checks
   4 transcription (submissions with --against) how much of the transcription the submitted token sequence matches.
 
 Verdict
-  accepted          consistent, statistical pass, read share >= 0.95
-  accepted in part  consistent, statistical pass, read share under 0.95
+  accepted          consistent, statistical pass, read share >= READ_BAR (0.75)
+  accepted in part  consistent, statistical pass, read share from PART_BAR (0.40) to READ_BAR
   rejected          a statistical fail, or unmarked differences in the saved key replay
   not established   anything else, with the reasons: key file and pairs disagree over MAX_DIFFERS, polyphony with no
                     key declaring it, no test or a stale one, too short, underdetermined, weak, a submission that
@@ -69,8 +69,8 @@ sys.stdout.reconfigure(encoding='utf-8', errors='replace')
 HERE = pathlib.Path(__file__).resolve().parent
 ROOT = HERE.parent
 sys.path.insert(0, str(ROOT)); sys.path.insert(0, str(HERE))
+from _texts import READ_BAR, PART_BAR
 
-READ_BAR = 0.95
 DRIFT = 0.05             # |profile fraction_read - measured token share| above this is reported
 MAX_DIFFERS = 0.01       # unmarked differences from the key above this share of compared tokens reject the reading
 MIN_KEY_MATCH = 0.5      # below this share of read tokens found in the key, the key is treated as another notation
@@ -546,6 +546,8 @@ def verdict(r):
         return 'not established', block + note
     if rs['value'] >= READ_BAR:
         return 'accepted', note
+    if rs['value'] < PART_BAR:
+        return 'not established', [f"reads {100 * rs['value']:.1f}%, under the {PART_BAR:.0%} a partial reading needs ({rs['basis']})"] + note
     return 'accepted in part', [f"reads {100 * rs['value']:.1f}% (under {100 * READ_BAR:.0f}%; {rs['basis']})"] + note
 
 

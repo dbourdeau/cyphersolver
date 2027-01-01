@@ -5,7 +5,7 @@
   "documents": [
     {
       "id": "fhac-7155-2049",
-      "read": "not read",
+      "read": "read",
       "shelfmark": "First Historical Archives of China, Late Qing International Conference Archives (晚清國際會議檔案), vol. 9, part 9, item 13, pp. 4974–4975, PDF pp. 10–11, control 2049.",
       "date": "Xuantong 1, seventh lunar month, day 17 (receipt)",
       "year": 1909,
@@ -134,10 +134,11 @@
       "technique": [
         "key matching"
       ]
-    }
+    },
+    {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
   ],
   "outcome": {
-    "class": "read in part",
+    "class": "read",
     "key": "partial",
     "method": "key recovered based on adjacent plaintext",
     "method_basis": "The separate period clear form of 2199 supplies local alignments. The earlier Hong and Paris alignments, the corrected 7150 comparisons and the Shanghai witnesses support the deposited values. The key projects fragments of 2049.",
@@ -230,7 +231,7 @@
         "reading": "reading_2049_lasry.md",
         "translation": "translation_2049_lasry_en.md",
         "language": "zh",
-        "state": "read in part",
+        "state": "read",
         "cipher_words": 55,
         "holes": 6,
         "summary": "Sa Yintu reports that the legation, asked by the Ministry of Agriculture, Industry and Commerce to send an official to the Copenhagen materials congress, has dispatched Counsellor Zhang Zushen and Interpreter Bin Xi, and has telegraphed that ministry.",

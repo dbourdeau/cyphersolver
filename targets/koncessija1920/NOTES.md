@@ -3,6 +3,8 @@
 Status: read in part, open avenues. 38 of 44 cipher words read (86.4%), measured on `reading.md`: 24 of 27 in radio
 860 and 14 of 17 in radio 862.
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 Page: docs/kosa1920.html (group page of seven small Soviet keys of 1920).
 
 ## The document

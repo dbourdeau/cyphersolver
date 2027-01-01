@@ -2,6 +2,8 @@
 
 Status: in progress. No write-up yet: the one test that passed was the third on the same held-out page, a test on a further letter did not reach the bar (26 Dec 2026), 46 groups of the leaf have no value in the published key, and no key replay has been run.
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 Split from targets/grassebouille1779 on 26 Dec 2026 (one key, one entry; Lasry, 14 Oct 2026). Fol. 196 (4 August 1779), the same memorandum in Bouillé's code, stays there: a different cipher. Work by Brice Dudout (Europe chiffrée), with AI agents, first added on 28 Oct 2026.
 
 ## Document

@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "doc124",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "AGS, Patronato Real, leg. 52, doc. 124 (old mark T. c. Y. 2; PARES description 2207846)",
    "date": "28 Dec. 1495 (dated 1496, Spanish year from Christmas)",
    "year": 1495,
@@ -183,7 +183,8 @@
    ],
    "what": "Integration check of PR #623 (align_doc129.py, doc129_alignment.txt). Passes on pp. 1-2: pass 1 against the blind pass 136 of 165 words on p. 1 and 102 of 137 on p. 2; the settled p. 2 follows pass 1, which was not blind to the clear lines of doc. 124. The clear lines of doc. 124 p. 2 ll. 2-6 (103 words): 99 stand in order in the settled text of doc. 129, 75 in the blind pass alone. The eight cipher groups of doc. 124 p. 2 ll. 1-2 set beside doc. 129 image 1 ll. 15-16: the three with a key value (638 de, 1885 que, 855 dotor de puebla) stand against 'de', 'que', 'el dotor' (3 of 3; alignment moved by 1 or 2 words: 0; 10,000 shuffles of the key excerpt: 3 of 3 once). Candidates from the clear text, not seen on the key: 1813 porque, 1221 fin, 29 abril. 852 and 868 not settled (two groups against three words, two of them doubtful); 883, 1374, 1335 lie in the opening doc. 129 has lost. Doc. 124 is not transcribed beyond the sample and PARES answered HTTP 429, so nothing more was decoded.",
    "result": "partial"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class stays read in part. No word was read or counted again.", "result": "partial"}
  ],
  "outcome": {
   "class": "read in part",
@@ -282,7 +283,7 @@
     "reading": "sample_reading.txt",
     "translation": "sample_translation.txt",
     "language": "es",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.91,
     "summary": "Ferdinand and Isabella acknowledge De Puebla's letters of 9 (here October), 17 and 30 October, list the dates they wrote to him (14 May to 22 September 1495, the last by Salvador Duarte) and say that, now the court has come to Tortosa, it will be done from now on as he asks. The merchant cover ('the company', 'its factors') stands for the sovereigns and their court.",
     "reading_review": {

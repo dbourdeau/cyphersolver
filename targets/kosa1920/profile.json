@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "664/5 pp.42-44",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Warsaw, CAW-WBH, NDWP Division II, I.301.8.664, part 5, PDF pp. 42-44",
    "date": "9 December 1920",
    "year": 1920,
@@ -98,10 +98,11 @@
    "kind": "verification",
    "what": "The review built the table again and decoded every group: same letters as in the issue; 55 of 60 cipher words by the strict count.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
   "key_file": "key.json",
   "method": "read with known key",
@@ -138,7 +139,7 @@
     "language": "ru",
     "transcription": "transcription.tsv",
     "decryption": "decryption.txt",
-    "state": "read in part",
+    "state": "read",
     "reading": "reading.md",
     "translation": "translation.md",
     "cipher_words": 60,

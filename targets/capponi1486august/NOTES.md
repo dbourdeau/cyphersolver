@@ -3,6 +3,8 @@
 Status: read in part, open avenues. 970 of 1047 cipher words (92.6%): doc. 10 457 of 496 (92.1%), doc. 12 513 of 551 (93.1%).
 Key state: recovered (Gabbrielli, volume 1, key 24, with five signs added from the sense).
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 Catalogue 2555 (doc. 10, cc. 22r-22v, [scan](https://archiviodistatofirenze.cultura.gov.it/map/riproduzione/?id=56223)) and 2556 (doc. 12, cc. 26r-27r, [scan](https://archiviodistatofirenze.cultura.gov.it/map/riproduzione/?id=56231)). Capponi was the commissioner of Florence with the army of the League in the war of the barons of Naples. The letter of 22 June 1486 (doc. 8) is in another cipher, key 21: see `targets/capponi1486`.
 
 [Signs, doc. 10](transcription_doc10.txt) · [signs, doc. 12](transcription_doc12.txt) · [key](key.tsv) · [script](decode.py) · [output 10](decryption_doc10.txt) · [output 12](decryption_doc12.txt) · [Italian 10](reading_doc10.md) · [Italian 12](reading_doc12.md) · [English 10](translation_doc10.md) · [English 12](translation_doc12.md)

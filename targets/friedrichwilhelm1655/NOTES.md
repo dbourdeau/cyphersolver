@@ -1,5 +1,7 @@
 # friedrichwilhelm1655: Elector Frederick William and Count Georg Friedrich of Waldeck, August-September 1655 (catalogue 2539)
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 Shelfmark: Gelders Archief (Arnhem), 0370 Heren en graven van Culemborg, inv. nr. 1257, "Register der acten, uitgegaan
 van graaf Georg Friedrich, 1654, 1655". Viewer: https://proxy.archieven.nl/0/F424EF561CD74CA49720EAB1BD4F71C7 (856 scans).
 Images: screenshots of the archieven.nl viewer in headless Chromium at device scale 2 (`scripts/anl_view.py`, a Python port

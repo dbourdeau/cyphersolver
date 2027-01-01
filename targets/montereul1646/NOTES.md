@@ -2,6 +2,8 @@
 
 Status: read in part, open avenues. 125 of 146 cipher words (85.6%) rest only on sure values. The rest use a value seen once or a corrected sign; one sign is unread.
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 ## Document
 
 BnF, Français 15994, ff. 72r-73r. [Scan](https://gallica.bnf.fr/ark:/12148/btv1b9007464s/f76.item). 308 cipher signs between clear French. The review compared the three pages with the scan at reduced size: the numbers agree; not every mark above a number was clear enough to check.

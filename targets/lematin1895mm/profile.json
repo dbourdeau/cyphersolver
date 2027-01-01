@@ -29,7 +29,7 @@
         "image_quality": "good",
         "notes": "25 cipher words (110 letters); heading 'M. M.' and numerals '2', '2' in clear. Transcribed directly from 3x zoom of the Gallica facsimile."
       },
-      "read": "read in part"
+      "read": "read"
     },
     {
       "id": "1895-01-19",
@@ -57,7 +57,7 @@
         "image_quality": "good",
         "notes": "27 cipher words (109 letters); heading 'M.' and numerals '3', '13' in clear. Transcribed directly from 3x zoom of the Gallica facsimile."
       },
-      "read": "read in part"
+      "read": "read"
     }
   ],
   "system": {
@@ -132,7 +132,8 @@
       ],
       "what": "Statistical validation (docs/_validate.py): 217 mapped tokens, 19 types, fr-modern: reading -2.189 vs random keys -6.615 (z=6.9, p=0.005, n=200) and shuffled refit -3.839 (z=14.1); random-start annealer reached -2.189; verdict: pass.",
       "result": "worked"
-    }
+    },
+    {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 2 texts now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
   ],
   "outcome": {
     "provenance": "contributed",
@@ -154,7 +155,7 @@
       "verdict": "pass",
       "notes": "reading -2.189; random keys -6.615 (sd 0.645, max -5.078, z 6.9, p 0.005, n=200); shuffled refit -3.839 (sd 0.117, max -3.675, z 14.1, p 0.1429, n=6); annealer power -2.189 (real text, random start)"
     },
-    "class": "read in part",
+    "class": "read",
     "method": "key recovered from ciphertext-only",
     "method_basis": "The 19-letter monoalphabetic substitution key was recovered from the ciphertext alone (pattern/date cribs 'Oe yslre' = 'Je t'aime' and 'osaplej' = 'janvier') and independently reproduced by a random-start annealer on fr-modern (-2.189, z=6.9/14.1).",
     "key": "recovered",
@@ -181,7 +182,7 @@
         "reading": "reading.md",
         "translation": "translation.md",
         "language": "fr",
-        "state": "read in part",
+        "state": "read",
         "summary": "A lover's personal notice acknowledging two letters, noting a reply in the 2 January issue, feverishly awaiting a new letter, and closing 'always all yours, adored one'.",
         "read_share": 0.84,
         "cipher_words": 25,
@@ -203,7 +204,7 @@
         "reading": "reading.md",
         "translation": "translation.md",
         "language": "fr",
-        "state": "read in part",
+        "state": "read",
         "summary": "A follow-up personal notice asking whether M. is ill, whether M. read the 3 and 13 January issues and Monday's letter to the President, promising to write today and visit on Sunday, and closing 'I love you'.",
         "read_share": 0.852,
         "cipher_words": 27,

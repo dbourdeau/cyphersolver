@@ -1,5 +1,7 @@
 # Poinsett → Monroe, Santiago de Chile, 20 Feb 1813 (Unsolved Catalogue no. 639), with the Buenos Aires letter of 14 June 1814 (no. 651)
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 Outcome (12 Nov 2026): the 20 Feb 1813 letter is read in part with the printed code table WE025 (Andrew Beling, pull
 request 414; integration check at the end of this file); the 14 June 1814 letter is read from the clerk's decipherment.
 Sections 1-5 are the earlier work and are kept as written, with dated corrections.

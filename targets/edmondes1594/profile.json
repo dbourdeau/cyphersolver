@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "HMC-Salisbury-IV-559",
-   "read": "read in part",
+   "read": "not read",
    "shelfmark": "Hatfield House, Cecil Papers (volume and folio not given in the calendar); printed in Historical Manuscripts Commission, Calendar of the Manuscripts of the Marquis of Salisbury, Part IV (1892), pp. 559-560",
    "date": "9 July 1594",
    "year": 1594,
@@ -221,11 +221,12 @@
    "kind": "verification",
    "what": "Decrypt audit (research/decrypt_audit): the generic script reported 280 of 727 words of reading/reading.md departing from the key. All of it is an artefact: the script took the columns base_value -> values_in_reading of keys/key_table.tsv for a key (18 letters to themselves, a, b, d, q -> e, x, z -> a) and applied it to the calendar's clear English in transcription/calendar_entry.txt; no cipher letter was compared. Checked with a read-only recount instead: the 651 cipher letters of calendar_entry.txt equal transcription/cipher_letters.txt; reading_hand.tsv and decryption.txt give one plain letter per printed letter, 636 read and 15 '?'; the 52 printed-plain pairs and their counts equal key_table.tsv exactly; 578 of the 636 read letters are allowed by keys/frozen_key.json and 58 are not (as NOTES section 4 states); the bold text of reading.md has the same letters plus three that are marked there: 'e w' for the printed roman 'to' (he will, marked †) and the supplied '(v)' of (v)ehement. No unmarked letter change. key_table.tsv is written from the reading (scripts/make_reading.py), so agreement with it does not check the reading; the frozen key does, for 578 letters. No file changed but NOTES and this step.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now decoded, not read; class read in part -> not read. No word was read or counted again.", "result": "partial"}
  ],
  "outcome": {
   "provenance": "contributed",
-  "class": "read in part",
+  "class": "not read",
   "key": "partial",
   "method": "key recovered from ciphertext-only",
   "method_basis": "The shift-set key was recovered from the printed cipher letters alone, with a 1590s English letter model; no decipherment, clear copy or outside key was used, and none is known: SP 78/33 ff. 345-348 is a different letter of the same day, in clear, with its clerk's copy.",
@@ -292,7 +293,7 @@
     "reading": "reading/reading.md",
     "translation": "reading/modernized.md",
     "language": "en",
-    "state": "read in part",
+    "state": "decoded, not read",
     "read_share": 0.388,
     "summary": "Montpensier presses the person shown by sign 55 (probably the duc de Bouillon, by content only) to go with him to Brittany; 55 argues that Brittany could hold correspondence with England, has the Protestants of Poitou beside it and port towns to give the English a footing, that the governor of Rennes will declare himself Protestant, and he hopes for assistance; he will not stay at court while Marshal Biron commands the army.",
     "note": "read_share: sure words only, 57 of 147 (reading/sure_words.tsv; rule in fraction_read_source); our earlier figure, every word read, was 130 of 147 (0.884). Read from the 1892 print, manuscript unseen. 15 letters unread; person signs not deciphered (12 occurrences). Words resting on a value chosen by sense are marked ° and weak words † in reading.md and decryption.txt. 'Modernized' is a modern-English rendering of the cipher passages in context, not a translation.",

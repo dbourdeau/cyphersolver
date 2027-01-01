@@ -4,6 +4,8 @@ Status: read in part, 21 of 27 words (77.8%). The rest is damaged in the only co
 Contributed by Andrew Sabo (issue #5456, December 2026). Catalogue 3516, "listed as undeciphered by the WWI Cipher Repository".
 Method: key recovered from ciphertext-only.
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 [Reading](reading.md) · [English](translation.md) · [key](key.tsv) · [word by word](words.tsv) · [check](decode.py) · [replay](replay.py) · [page](../../docs/devonport1915.html)
 
 ## The message

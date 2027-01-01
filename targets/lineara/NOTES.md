@@ -638,6 +638,53 @@ Refuted: I5.
 
 - Round 68 (post-loop, new data): Linear A e/o conditioning extreme among 104 NorthEuraLex languages (only Lak near; Lak passes on R/T only); no family/geography; control weak (Greek 5th/104); Z row null.
 
+## Di Mino's Semitic decipherment and the kaphtor repository (checked 1 January 2027)
+
+Sources: Theo Nash, [9 Dec 2026](https://tmsnash.substack.com/p/has-ai-helped-decipher-linear-a) and
+[23 Dec 2026](https://tmsnash.substack.com/p/how-not-to-decipher-linear-a); Tom di Mino's
+[reply, 15 Dec 2026](https://tomdimino.substack.com/p/what-i-learned-deciphering-linear); repository
+[plasma-ai/kaphtor](https://github.com/plasma-ai/kaphtor) at commit 214153fa (30 Dec 2026). The *Ya Diktu* preprint was not read.
+Scripts and outputs: `reading/kaphtor_audit/` (each takes the path of a kaphtor clone; `corpus_checks.py` uses our corpus).
+
+Verdict: Linear A is not shown to be Semitic. Semitic is not ruled out either; our own test has no power to do that.
+
+**Nash's critique, against our corpus (`corpus_checks.py`).**
+- His statement that `*301-WA` is not attested is wrong: it stands in 14 records, mostly A-TA-I-*301-WA-JA.
+- `*301` = NA has no support from spelling: the two signs never swap in words of 3+ signs (two pairs of 2-sign words only,
+  no more than other signs), and TA-NA-I-*301-U-TI-NU has both.
+- U for WA is plausible: JA-TA-I-*301-U-JA (AP Za 1) beside A-TA-I-*301-WA-JA.
+- Silent final vowels: -E is 26.5% of word endings against 9.8% elsewhere, which fits a silent -E or a common suffix. The
+  final vowel does not repeat the one before it (108 of 506, chance about 131), so a Linear B-style copying rule gets no support.
+  Nash's main objection stands: di Mino gives no rule for which vowel is silent or when a consonant is dropped.
+
+**kaphtor Test D ("794,000 : 1", eight anchor words against short synonym lists).** Reproduced: Semitic Z 7.3, Greek 1.3.
+- The lists are hand-picked and hold the project's own readings (*kilu* for KI-RO, *kunišu* for KU-NI-SU), though its
+  `kernel-specs.md` 5.2 asks for a blind builder or automatic lookup.
+- Greek words picked from LSJ by closeness to the anchors reach Z 7.2 (p 0.0001). LSJ gives a far larger pool, and the Semitic
+  list keeps the better raw fit (log-likelihood -19.1 against -23.2).
+- With the anchors' consonants scrambled, hand-picked Greek still reaches Z >= 4 in 31 of 40 runs (median 4.7, max 6.6).
+- Four anchors have no meaning fixed from outside: KU-NI-SU (among probable recipients on HT 95), PA-RA (a heading), KA-DI
+  (before VIN once), A-KA-NU (KN Zc 7, printed A-KA-NU-ZA-TI as one group in GORILA).
+
+**kaphtor Test J (automatic dictionary lookup; the fairer test).** Exact 40,320 consonant permutations, Akkadian arm:
+
+| Words | p, scrambled signs | p, shuffled meanings |
+|---|---:|---:|
+| Their CLEAN_8 | 0.009 | 0.012 |
+| KU-RO, KI-RO, SU-PU, PA-TA-QE, DA-RO-PA | 0.011 | 0.10 |
+| Those and the three PA₃ vessels of HT 31 | 0.009 | 0.036 |
+| The six drawn vessels alone | 0.12 | not testable |
+
+A weak signal remains, mostly from KU-RO and KI-RO. Hebrew fails the shuffled-meanings test in every set (p 0.6 or more). This fits
+our own Semitic excess of 2.65x against 1.7x for the controls (p 0.23).
+
+**Readings (`lexicon_stats.py`).** 804 entries: 19 CONFIRMED (a tier signed off by the author; 7 of them on one document),
+80 PROBABLE, 282 CANDIDATE, 423 SPECULATIVE. From 22 Oct to 30 Dec 2026 the root field changed in 132 of 481 shared entries, some
+only clarified. The listed support for `*301` = NA is mostly the formula word already read with NA; the one independent hint is
+PK Za 8 ]-NU beside PK Za 11 *301 (Davis, cited there), for an n- sound.
+
+Not checked: Tests A-C, E-I and K-M were read in summary only, not rerun; kaphtor's corpus and its KU-RO arithmetic were not audited.
+
 ## Remaining gaps
 - Salgarella 2025 check for HT 34 - blocker: needs-physical-access; closed-access Cambridge Element, library copy needed
 - the Anetaki sceptre KN Zg 57-58 - blocker: no-key-material; no published transcription, full edition forthcoming

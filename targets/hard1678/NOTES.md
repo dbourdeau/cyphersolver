@@ -5,6 +5,8 @@ Status: read in part (strict mechanical replay: 212/212 legible tokens mapped = 
 letter (`{+g}iören`, `{+p}ersohnens`, `rä{+t}t`, `inwent{+e}rade`, `lä{+g}enheet`, `omtän{+k}te`) all sit on legible
 figures where the royal clerk slipped one cell or block on the 3×9 cipher table (no second copy found in Vol. 290).
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 Contributed by Viktor Kvant (with AI-assisted sessions), applying his own System 2A key (`targets/sperling1677/key.tsv`,
 unchanged) to the unglossed April 1678 letter pointed out as untested in `targets/ericsberg289-1674/NOTES.md`.
 

@@ -2,6 +2,8 @@
 
 Status: no write-up (one of the Soviet radiograms of 1921, listed on the page of targets/swet1921). Read in part: 17 of 20 cipher words stand whole (85.0%).
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 Contributor's count: (**17 of 20 Russian cipher words stand whole verbatim, 85.0%**; 90 of 90 two-digit pairs mapped, 0 unmapped; 3 words contain single-digit transmission/typing slips confirmed on the NARA microfilm). **Read with known key (`first_break: false`)**: both the Russian letter table (`targets/swet1921/key.tsv`) and column order `059` (`targets/swet1921/pool.tsv`, w=23) were already held in this repository.
 
 Contributed by João Costa (`joaocpst-code`, Independent Researcher) with Antigravity (Gemini Neon), CC BY 4.0.

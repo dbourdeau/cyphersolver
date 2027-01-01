@@ -1,5 +1,7 @@
 # Lope de Soria (Genoa) to Charles de Lannoy, viceroy of Naples, 7 March 1527 — Estense, Autografoteca Campori (catalogue 1562)
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 **Outcome (6 Nov 2026): key recovered from ciphertext-only; 95.5% of cipher tokens measured; read in part by the cipher-word count of 16 Nov 2026 (732 of 783 cipher words, 93.5%).** Letter key recovered by
 joint annealing with no crib; code groups valued by context; 14 single code groups (names, rare words) open.
 

@@ -2,6 +2,8 @@
 
 Status: read in part; every gap is blocked from outside. 43 of 46 cipher words (93.5%) follow from the key and the transcription (6 Dec 1910, Gen. Juan A. Hernández to Ramón Corral: 40 of 43; 8 Dec 1910, Ramón Corral to Gen. Juan A. Hernández: 3 of 3).
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 **Not a first break (`first_break: false`).** Daniel Bourdeau, 23 December 2026: recovered the key from the ciphertext and noted a draft reading. Source: `research/hunt_2026-12-23/mexico3/held.json`. The work in this folder was done without it.
 
 **Compared with the scan** (review of PR #4658, an AI agent, 28 December 2026). All 237 numbers on PDF p. 125 were compared: no difference. PDF p. 192 was not compared.

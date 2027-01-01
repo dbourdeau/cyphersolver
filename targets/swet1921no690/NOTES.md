@@ -7,6 +7,8 @@
 
 Status: no write-up (one of the Soviet radiograms of 1921, listed on the page of targets/swet1921). Read in part: **53 of 68 Russian words stand whole verbatim (`77.94%`)** under the strictest count (`55/68 = 80.88%` separating two standalone punctuation `?` signs after `порт` and `а`), with **`257 / 268` (`95.90%`) dinomes mapped**.
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 **Result:** Ciphertext-only recovery (by the contributor's account) of the 22-column SWET transposition **Order `088`** (`w = 22`, absent from `targets/swet1921/pool.tsv`, `catalogue.tsv`, and `targets/swet1921_latin/orders.tsv`), verified zero-leakage against frozen `targets/swet1921/` assets (`0/5,000` random keys `z = +19.41`; `0/5,000` shuffled CTs `z = +19.50`; `0/20` search-matched SA refits `z = +35.27`, margin `+1.4266`) plus blind German `SWET-Latin` cross-check on companion `#11256` (`targets/swet1921latin_no594`, `de-modern.o4.ns = -2.3243`, `0/5,000`, `z = +6.53 / +6.47`).
 
 **Prior solution (`first_break: false`):** David Oranchak listed `#6337` on his 21 December 2026 blog (`https://doranchak.github.io/misc-crypto-mysteries/cyphersolver-6254-radiogram/#swetopen`) as `read (bank order)` under `new 088 (6337)` with an English summary, together with the complete order, the transcribed groups and the undivided literal output, but without a word-divided Russian reading or a PR.

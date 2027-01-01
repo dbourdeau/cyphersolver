@@ -2,6 +2,8 @@
 
 Status: read in part (Brice Dudout, 5 Nov 2026; sure words only, owner's decision of 24 Nov 2026: 875 of 1,001 cipher words, 87.4%; with the 78 probable words, Daniel's earlier rule, 953 of 1,001, 95.2%, without restorations; key partial by our protocol: one held-out measurement, M5 0.506 against 0.144 for the best control, under our 0.60 threshold, with a ceiling of about 0.64; about 54 line ends lost in the gutter not counted; DECODE R1190 lists the letter as "Decrypted", but no decipherment or key is attached there).
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 Contributed by Brice Dudout (Europe chiffrée), with Claude Opus 5.5 agents, for your lead 1273 (BNE/Hispana sweep).
 Not yet published on our site. Text only: the BNE Digital images were used for research and are not reproduced here.
 

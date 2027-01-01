@@ -163,10 +163,11 @@
    "kind": "verification",
    "what": "Independent copy of the whole cipher by Team CIARA (issue #4910) compared with our four copies: 864 of 926 groups agree with the adjudicated copy. 11 corrections made after the decoding, which no copy made without the key supports, taken back; 10 more words marked probable (427 to 417 of 473). Images not opened for this decision.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
-  "class": "read in part",
+  "class": "read",
   "key": "partial",
   "method": "key recovered based on adjacent plaintext",
    "method_basis": "Partial key of 309 codes rebuilt from contemporary-glossed and encipherment-draft sibling letters T1-T4 in the same Kansallisarkisto Armfelt collection (1430061546, 1430075620, 1430086498), frozen and scored once on held-out N:o 97, then extended to 348 codes by alphabetical bracketing and context.",
@@ -219,7 +220,7 @@
     "reading": "reading_no97.md",
     "translation": "translation_no97_en.md",
     "language": "fr",
-    "state": "read in part",
+    "state": "read",
     "clear_markup": "{}",
     "cipher_words": 473,
     "holes": 56,

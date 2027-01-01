@@ -2,6 +2,8 @@
 
 Status: in progress. Read in part: 26 of 67 cipher words read as the figures stand (38.8%), measured on `reading.md` (28 Dec 2026, after the rules for groups ending in 3333 and 33; issue #3615). One of the 26 (Помазкин) rests on a choice of sense, see Reading.
 
+Class since 1 Jan 2027: **decoded, not read (under 40% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 ## The document
 
 The Polish typed copy, CAW-WBH I.301.8.664, part 2, PDF pp. 60-61, headed `rak á 1rv, nr 3, 22, 129 gr, 1222, 1810,

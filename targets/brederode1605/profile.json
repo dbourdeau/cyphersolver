@@ -34,7 +34,7 @@
   },
   {
    "id": "1605-02-21",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Nationaal Archief, The Hague, 3.01.14 inv. 1490, scans 0001 to 0003",
    "date": "21 Feb 1605",
    "year": 1605,
@@ -263,10 +263,11 @@
    "kind": "verification",
    "what": "All 174 letter numbers and the 56 single numbers for names were put through the key: the contributor's words come out. 607, 630, 655 and 751 (five words) are marked weak by the contributor and count as holes here, so 79 of 90 and not 84.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
   "method_basis": "The letter table came from the numbers of letter 2 alone: set out in rows of 24, they crowd at the head of the rows, and the rows are the alphabet. The names came later from other papers.",
@@ -355,7 +356,7 @@
     "decryption": "decryption.txt",
     "reading": "reading.md",
     "translation": "translation.md",
-    "state": "read in part",
+    "state": "read",
     "language": "nl",
     "cipher_words": 48,
     "holes": 7,

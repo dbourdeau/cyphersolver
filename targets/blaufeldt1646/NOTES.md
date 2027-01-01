@@ -6,6 +6,8 @@ checked the text. A separate AI language-model agent that took no part in the so
 
 Status: read in part (written up: docs/blaufeldt1646.html). The [December collation](#four-letter-values-and-the-giessen-date-11-december-2026) gives 19 of 24 cipher words from attested values. The November tests below document the earlier reading.
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 ## Documents
 
 - **inv. 24854** (SOA Zámrsk, Rodinný archiv Piccolominiů (Náchod), inv. č. 24854, microfilm frame "31/2"): one

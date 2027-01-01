@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "konvC-f41-42",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "HHStA Wien, Ungarische Akten, Specialia, Verschwörerakten VII, Fasc. 327, Konv. C, fol. 41-42 (MNL OL microfilm W 271, roll 55844, frames 602-603)",
    "date": "12 October 1682",
    "year": 1682,
@@ -158,10 +158,11 @@
    "what": "Review round 22 (issue #3035, AI agent review): the key rebuilt from the rule decodes all 31 lines to the contributor's output with no difference (521 single, 18 double, 17 special groups); the word count of 84 of 102 was confirmed. The images could not be opened.",
    "result": "worked"
   },
-  {"date": "2026-12-22", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 550 tokens, 46 types, hu-modern order 4: reading -2.709 per letter; random keys -6.605 (z 8.1); key annealed onto shuffled ciphertext best -3.789 (mean -3.956, z 11.2); annealer on the real text -2.886. Verdict: pass.", "result": "worked"}
+  {"date": "2026-12-22", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 550 tokens, 46 types, hu-modern order 4: reading -2.709 per letter; random keys -6.605 (z 8.1); key annealed onto shuffled ciphertext best -3.789 (mean -3.956, z 11.2); annealer on the real text -2.886. Verdict: pass.", "result": "worked"},
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {"validation": {"date": "2026-12-22", "model": "hu-modern", "file": "validation.tsv", "tokens": 550, "types": 46, "tokens_per_type": 11.96, "score": -2.709, "nulls": {"random keys": {"n": 200, "mean": -6.605, "sd": 0.48, "max": -5.486, "z": 8.1, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -3.956, "sd": 0.112, "max": -3.789, "z": 11.2, "p": 0.1429}}, "power": -2.886, "verdict": "pass", "notes": "claimed per-occurrence score -2.625; polyphony 0.011; 6 unread tokens left out; annealer on the real text from random keys reached -2.886"}, 
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
   "method_basis": "The letter values come from the ciphertext alone (frequencies, short words, then the two-series rule). The two code words 3000 and 400 are inferred from Thököly's clear letter of the same day (fol. 37).",
@@ -241,7 +242,7 @@
     "reading_section": "Text",
     "translation": "translation.md",
     "language": "hu",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.824,
     "cipher_words": 102,
     "holes": 18,

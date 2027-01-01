@@ -2,6 +2,8 @@
 
 Status: read in part (29 Dec 2026). Three consecutive notices in one Berlin correspondence, totaling 209 printed cipher words (208 grid words plus one dittographic false start `uieb` in the 9 April notice) and 1093 cipher letters (plus clear headings `Eveline` and signatures `Allan.`). Under the single mechanical rule — **5-column vertical word transposition** combined with **Fraktur consonant-ligature word reversal** (`ch`, `ck`, `ſt`, `ſſ` kept intact; vowels reversed letter by letter) — **177 of 208 grid words (85.1%; 177 of 209 printed tokens, 84.7%)** come out exact from the scans alone: 29/38 (76.3%) on 6 April, 68/80 grid words (85.0%; 68/81 printed, 84.0%) on 9 April, and 80/90 (88.9%) on 13 April. Every remaining word is read cleanly in context, with every departure a 1–2 letter writer reversal slip or hot-metal compositor Kurrent `n`/`u` or `ſ`/`f` misreading listed in `slips.tsv`. Key state: recovered from the ciphertext alone. No earlier reading was found.
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 ## The notices
 
 | Issue | Paper | Place | Grid / printed words | Exact from the scan alone | Slips / holes | Read before us |

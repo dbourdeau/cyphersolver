@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "osuna-ct2-d32",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "AHNOB, OSUNA,CT.2,D.32(1-2) (PARES 3939398), copy A images 2-3, copy B image 5",
    "date": "24 July 1648",
    "year": 1648,
@@ -39,7 +39,7 @@
   },
   {
    "id": "osuna-ct8-d5-item83",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "AHNOB, OSUNA,CT.8,D.5(1-91), old item 83 (PARES 3939460), docket frame 282, cipher frame 283, clear continuation and signature frame 284",
    "date": "20 October 1648",
    "year": 1648,
@@ -364,7 +364,8 @@
    "kind": "verification",
    "what": "Catalogue 4138 (Oñate to Albornoz, 20 Oct 1648, old item 80) filed as work in progress, not counted (PR #1641, Brice Dudout): K2 + K2b applied unchanged (checked, 0 differences), decryption reproduced, pre-registered lex measurement 0.457 against best control 0.261, not validated at the bar; reading 0.609 of the reader's units, post hoc. Charles Bartenbach V (issue #1552, claim until 23 Dec 2026) reached K2 for the same letter independently and reported it first; his files are to come.",
    "result": "partial"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
   "validation": {
@@ -397,7 +398,7 @@
    "verdict": "pass",
    "notes": "claimed per-occurrence score -2.038; polyphony 0.0; 7 unread tokens left out; annealer on the real text from random keys reached -2.246"
   },
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
   "method": "key recovered based on plaintext from external sources",
   "method_basis": "Key K2 rebuilt from another document in the same cipher (OSUNA,CT.11,D.1, 1649) and its contemporary plain copy, validated on held-out lines, then applied to the 1648 letter. The Count of Oñate's letter of 20 October 1648 (catalogue 4139) is in the same cipher: Craig Vander Galien applied K2/K2b and extended it from the marginal decipherments of the same Osuna unit (issue #1478).",
@@ -518,7 +519,7 @@
     "reading": "onate_1648-10-20/reading_es.md",
     "translation": "onate_1648-10-20/translation_en.md",
     "language": "es",
-    "state": "read in part",
+    "state": "read",
     "summary": "The viceroy of Naples advises Albornoz to make it understood to Cardinal Cesi that the complaints against Prince Savelli and the disorders caused by the many [?bandits] gathering, since the prince attached himself to one of the factions there, make his removal necessary. The clear continuation turns to the Marquis of Fuscaldo, the Duke of Martina and the Collateral Council, Prince Ludovisi's order to his vice-prince and news of the disturbances in Paris.",
     "read_share": 0.911,
     "cipher_words": 56,

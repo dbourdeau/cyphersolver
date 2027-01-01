@@ -3,6 +3,8 @@
 Status: read in part, open avenues. 410 of 456 words (89.9%); most holes are line ends lost in the inner margin.
 Key state: recovered for syllables; partial for the words written as one sign.
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 Catalogue 11982, one letter of eight (fols. 145, 259, 324, 497, 504, 566 and 612 are not covered). Madrid, Biblioteca Nacional de España, Mss/783, f. 597r-v ([scan](https://bnedigital.bne.es/bd/es/card?id=96dbbaf0-f5b9-43f1-aaf8-6f1d35c6fdc2), images 515-516): 36 lines of cipher, with the first sentence and the farewell in clear.
 
 [Signs](transcription.txt) · [key](key.tsv) · [script](decode.py) · [key output](decryption.txt) · [Spanish](reading.md) · [English](translation.md)

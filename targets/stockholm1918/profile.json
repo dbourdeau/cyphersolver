@@ -494,7 +494,8 @@
    "what": "German readings and English translations taken from the ww1ciphers.com records: w749, w746, w512 read; w763, w765, w513, w752 read in part; w735, w2635 decoded, not read; w643 not decoded.",
    "result": "partial"
   },
-  {"date": "2026-12-26", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 583 tokens, 415 types, de-modern order 4: reading -2.067 per letter; random keys -2.074 (z 0.3); key annealed onto shuffled ciphertext best -1.832 (mean -1.837, z -48.8); annealer on the real text -1.824. Verdict: underdetermined.", "result": "partial"}
+  {"date": "2026-12-26", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 583 tokens, 415 types, de-modern order 4: reading -2.067 per letter; random keys -2.074 (z 0.3); key annealed onto shuffled ciphertext best -1.832 (mean -1.837, z -48.8); annealer on the real text -1.824. Verdict: underdetermined.", "result": "partial"},
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 2 texts now read; class stays read in part. No word was read or counted again.", "result": "partial"}
  ],
  "outcome": {"validation": {"date": "2026-12-26", "model": "de-modern", "file": "validation.tsv", "tokens": 583, "types": 415, "tokens_per_type": 1.4, "score": -2.067, "nulls": {"random keys": {"n": 200, "mean": -2.074, "sd": 0.023, "max": -2.015, "z": 0.3, "p": 0.408}, "shuffled refit": {"n": 6, "mean": -1.837, "sd": 0.005, "max": -1.832, "z": -48.8, "p": 1.0}}, "power": -1.824, "verdict": "underdetermined", "notes": "claimed per-occurrence score -2.058; polyphony 0.038; 150 unread tokens left out; annealer on the real text from random keys reached -1.824"}, 
   "method": "key recovered from ciphertext-only",
@@ -595,7 +596,7 @@
     "label": "Nr. 1012, 27 Jul 1918, Hintze (code 97 + additive)",
     "transcription": "transcription.txt",
     "decryption": "read/w763_decryption.txt",
-    "state": "read in part",
+    "state": "read",
     "reading": "read/w763_reading.md",
     "translation": "read/w763_en.md",
     "language": "de",
@@ -614,7 +615,7 @@
     "label": "Nr. 1010, 27 Jul 1918, Hintze (code 97 + additive)",
     "transcription": "transcription.txt",
     "decryption": "read/w765_decryption.txt",
-    "state": "read in part",
+    "state": "read",
     "reading": "read/w765_reading.md",
     "translation": "read/w765_en.md",
     "language": "de",

@@ -5,7 +5,7 @@
   "documents": [
     {
       "id": "caw-660-3-p41-cat9013",
-      "read": "read in part",
+      "read": "read",
       "shelfmark": "Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), I.301.8.660 part 3, PDF p. 41",
       "date": "1921-06-29",
       "year": 1921,
@@ -121,10 +121,11 @@
       "technique": [
         "statistical test"
       ]
-    }
+    },
+    {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
   ],
   "outcome": {
-    "class": "read in part",
+    "class": "read",
     "key": "not applicable",
     "method": "read with known key",
     "method_basis": "Uses Craig Vander Galien's frozen targets/swet1921/key.tsv substitution table unchanged together with 26-column SWET Order 008 permutation [17, 22, 23, 11, 15, 0, 3, 9, 7, 18, 1, 19, 16, 2, 5, 8, 12, 21, 6, 4, 10, 13, 20, 14, 24, 25]; 81 of 101 cipher words are exact (80.20%, 473/493 scored pairs exact = 95.9%, 0.0% unmarked differences).",
@@ -200,7 +201,7 @@
         "reading": "reading.md",
         "translation": "translation.md",
         "language": "ru",
-        "state": "read in part",
+        "state": "read",
         "reading_review": {"grade": "B", "by": "PR review of #3102 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-24", "note": "Connected Russian on the Witos cabinet, Skulski's bloc and the National Christian party; the brackets are mostly one or two letters. 81 of 101 words exact, the rest repaired in brackets."},
         "read_share": 0.80198,
         "cipher_words": 101,

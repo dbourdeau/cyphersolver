@@ -2,6 +2,8 @@
 
 Status: read in part; confirmed by the writer's clear repeat (no. 12). Letter (MAP LII no. 11, 12 lines) and the slip filed with it ("12 bis", 4 lines). Key replay: 142 words of the reading in the cipher passages, 126 as the key gives them (88.7 %), 10 with marked letters, 6 unread; 7 open code signs not counted. (Until 28 Dec 2026: 127 of 143; *facciate* was then counted as two words around an open sign.)
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 ## What it is
 
 Archivio di Stato di Firenze, Mediceo avanti il Principato, filza LII, no. 11: a letter from Rome dated "Die ultimo Julii 1485", signed "Loisius", with clear phrases between runs of sign cipher, and a small slip filed after it (numbered 12 bis) that begins "obsignatis litteris" (written after the letter was sealed). The sender is Luigi di Andrea Lotti, once Lorenzo's private secretary, then his informant at the Medici bank in Rome (Morandini, Inventario III p. 11; PR #1576 by Andrew Beling; research/sweep_2026-11-13_b169_backfill/LOTTI_1485.md).

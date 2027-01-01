@@ -37,7 +37,7 @@
     "image_quality": "good",
     "notes": "Images good, a few stains. One blind pass by Claude agents before any key was tried, frozen by hash; 7 groups re-read on the image after the print was seen, so not blind: 4 outside image 259 and 3 inside it (259-L10 [?], L24 and L28 '9'), all listed in NOTES.md. Not checked by a human palaeographer; Brice Dudout re-read 10 doubtful signs blind on a shape plate (3/3 hidden controls right): 8 decided, 630/600 not decided (thumbnail badly framed), none inside the counted words changed."
    },
-   "read": "read in part"
+   "read": "read"
   }
  ],
  "system": {
@@ -140,10 +140,11 @@
    "kind": "verification",
    "what": "Maintainer review (round 9): the profile carried the reader's 0.909; set to the independent reviewer's 0.847 (149 of 176 sure on image 259), with 0.909 kept beside it in fraction_read_source and the reading, as decided on 1 Dec 2026. No word recounted. Class unchanged: read in part.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
-  "class": "read in part",
+  "class": "read",
   "method": "read after matching with key from external sources",
   "key": "partial",
   "method_basis": "Key found by a pre-registered key search in the same archive unit (five keys tested; Tuxen's reconstruction and the key of images 303-304 failed): nomenclator S, transcribed from the images (state of the key: found in the archive, transcribed and corrected); nomenclator S of the same archive unit, transcribed from the images; 49 values corrected, 12 of them (357, 407, 486, 487, 540, 555, 562, 705, 737, 866, 883, 884) with the help of the cipher text outside the counted page; the 21 cipher-sign values were also partly calibrated on those pages.",
@@ -236,7 +237,7 @@
     "reading": "texts/a2_reading.md",
     "translation": "texts/a2_reading.md",
     "language": "de",
-    "state": "read in part",
+    "state": "read",
     "clear_markup": "⟨⟩",
     "read_share": 0.847,
     "summary": "Alliance treaty: Peter I and Augustus II confirm the alliance of Nov 1699, will carry on the war against Sweden without separate peace; the Tsar sends 15-20,000 infantry with artillery to join the King near Dünaburg, pays for magazines, advances 100,000 lb of powder to Vitebsk and 200,000 Reichsthaler (100,000 roubles) at Smolensk; Livonia and Estonia left to the King and the Republic; council of war before the Tsar leaves; mediation of the Emperor, France, England, Brandenburg and Holland accepted if the Spanish succession war breaks out; the King of Denmark to be informed.",

@@ -2,6 +2,8 @@
 
 Status: no write-up (read in part from existing decipherment; 56/62 words = 90.3% exact in replay, 229/229 units; three marked single-letter slips per notice, over the Figaro short-text rule of two)
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 ## Overview
 - **Documents**:
   - `5939` (1886-09-06): 97 numerical tokens across 4 lines, closing cleartext `- 1925. — Jane.` (`18860906-Jane.jpg`, SHA-256 `9c94a13421d89a9c56a5a7b4868c3a8113702602c97e8656612bf49f084877a2`).

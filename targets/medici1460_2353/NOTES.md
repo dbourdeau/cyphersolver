@@ -5,6 +5,8 @@ Status: in progress (round-34 review, 10 Dec 2026). Key recovered from the ciphe
 the text it reads, and the seven emended words and the transcription doubts below have not been checked at the image
 by a second reader. Not written up.
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 Archivio di Stato di Firenze, Mediceo avanti il Principato, filza CXIX, doc. 126 (old c. 127), recto; 19 lines of
 sign cipher, bare (no gloss, address or date; verso blank). IIIF image `A0000296.ptif`, 1120 x 827 px (link in
 `SOURCES.md`). No archival image is committed. Filed among the twelve key sheets of Lorenzo de' Medici's chancery

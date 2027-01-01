@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "1881-04-23",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Karlshamn (weekly, Karlshamn), 23 April 1881, part 1, p. 4, column 5, foot",
    "year": 1881,
    "date": "23 April 1881",
@@ -35,7 +35,7 @@
   },
   {
    "id": "1882-04-29",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Karlshamn (weekly, Karlshamn), 29 April 1882, p. 3, column 5, foot",
    "year": 1882,
    "date": "29 April 1882",
@@ -149,10 +149,11 @@
    "what": "Recount by a separate script (decode.py --check) and docs/_replay.py --check: 151 of 165 words exact, 153 with ö = ö (tösen, höll), 154 with the doubtful å of qå read as ä in context; every difference marked in slips.tsv. docs/_validate.py (sv-modern): pass.",
    "result": "worked"
   },
-  {"date": "2026-12-28", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 688 tokens, 25 types, sv-modern order 4: reading -2.903 per letter; random keys -7.143 (z 8.9); key annealed onto shuffled ciphertext best -4.566 (mean -4.645, z 29.1); annealer on the real text -2.789. Verdict: pass.", "result": "worked"}
+  {"date": "2026-12-28", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 688 tokens, 25 types, sv-modern order 4: reading -2.903 per letter; random keys -7.143 (z 8.9); key annealed onto shuffled ciphertext best -4.566 (mean -4.645, z 29.1); annealer on the real text -2.789. Verdict: pass.", "result": "worked"},
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 2 texts now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {"validation": {"date": "2026-12-28", "model": "sv-modern", "file": "validation.tsv", "tokens": 688, "types": 25, "tokens_per_type": 27.52, "score": -2.903, "nulls": {"random keys": {"n": 200, "mean": -7.143, "sd": 0.476, "max": -5.866, "z": 8.9, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -4.645, "sd": 0.06, "max": -4.566, "z": 29.1, "p": 0.1429}}, "power": -2.789, "verdict": "pass", "notes": "claimed per-occurrence score -2.903; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -2.789"}, 
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
   "method_basis": "The rule was found by trying shifts on the letters of the notices themselves, found by searching newspaper text for shifted forms of common words; no key or clear text was used.",
@@ -199,7 +200,7 @@
     "reading": "reading_1881-04-23.md",
     "translation": "translation_1881-04-23.md",
     "language": "sv",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.9453,
     "cipher_words": 128,
     "holes": 7,
@@ -222,7 +223,7 @@
     "reading": "reading_1882-04-29.md",
     "translation": "translation_1882-04-29.md",
     "language": "sv",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.8919,
     "cipher_words": 37,
     "holes": 4,

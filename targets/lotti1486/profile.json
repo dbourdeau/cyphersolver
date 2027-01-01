@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "gc29-83-33r",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Florence, Biblioteca nazionale centrale, Ginori Conti 29.83, c. 33r",
    "date": "10 November 1486",
    "year": 1486,
@@ -99,10 +99,11 @@
    "kind": "reading",
    "what": "Decoded again from the posted copy: 37 of 40 words; three signs open.",
    "result": "partial"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
-  "class": "read in part",
+  "class": "read",
   "key": "partial",
   "method": "read from existing decipherment",
   "method_basis": "The words come from the notes of the time between the lines; the key was made from the same notes. Not an independent solution.",
@@ -164,7 +165,7 @@
     "contemporary": "transcription.txt",
     "translation": "translation.md",
     "language": "it",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.925,
     "cipher_words": 40,
     "holes": 3,

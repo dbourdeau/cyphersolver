@@ -123,7 +123,7 @@
         "image_quality": "poor",
         "notes": "Whole letter transcribed 20 Dec 2026: 101 cipher units (the 27 Oct file had 29), 537 letters measured."
       },
-      "read": "read in part"
+      "read": "read"
     },
     {
       "id": "MSLIV1017-00056",
@@ -445,7 +445,8 @@
       "kind": "verification",
       "what": "Letter 13 recounted from the new copy (recount_l13/count_l13.py): 317 cipher groups, 241 (76.0%) by the key alone, 308 (97.2%) with the clear copy, 9 open; 293 (92.4%) without the 15 words from the copy that stand on a doubtful sign. Before: 260 of 328. The clear copy was also copied again (m0025-m0026). The letter passes the count of 302 but is kept 'read in part' because the margin rests on doubtful signs read by one AI reader; no person has checked it.",
       "result": "worked"
-    }
+    },
+    {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class stays read in part. No word was read or counted again.", "result": "partial"}
   ],
   "outcome": {
     "validation": {
@@ -634,7 +635,7 @@
         "cipher_words": 101,
         "holes": 21,
         "read_share": 0.792,
-        "state": "read in part",
+        "state": "read",
         "reading_review": {
           "grade": "B",
           "by": "Claude Opus 5.5 (model reader)",

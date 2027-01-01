@@ -8,6 +8,8 @@ numerals; the last 32 stretches, 603 numerals, carry no decipherment on this cop
 they are deciphered here). "In part" is
 the README read bar applied strictly: every word in which we supply a letter Lee mis-enciphered counts as a hole.
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 Contributed by Andrew Beling, with AI agents (Claude Fable 5.2 and Claude Opus 5.5 subagents, run by Andrew Beling),
 10-11 November 2026. Not in `catalogue.json`, `research/leads*.json` or `targets/` (searched for William Lee,
 Bordeaux 1813, WINCHESTER, T164 on main ebb365f).

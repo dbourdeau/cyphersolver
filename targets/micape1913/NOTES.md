@@ -2,6 +2,8 @@
 
 Status: read in part (29 Dec 2026). 54 of 58 cipher words (93.1%) in 2 notices. Key state: recovered. No earlier reading was found.
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 Two long letters in instalments (eight and seven notices in a column). Most of the text is in clear; only some words are in cipher.
 
 ## The cipher

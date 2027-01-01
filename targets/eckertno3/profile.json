@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "eckertno3-unprinted",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Huntington Library, Thomas T. Eckert Papers: mssEC 18 items 9926, 9940, 9945, 9950, 9952, 9956, 9957; mssEC 19 items 9175, 9177, 9178, 9179",
    "date": "1864-12-31 to 1865-02-09",
    "year": 1865,
@@ -152,10 +152,11 @@
    "kind": "verification",
    "what": "Maintainers: every ledger word looked up again by script; readings compared with the look-up; two pages compared with the images. Counted on code words alone, 3106 of 3159 are given by the key.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
-  "class": "read in part",
+  "class": "read",
   "key": "partial",
   "method": "key recovered based on plaintext from external sources",
   "method_basis": "Each code word was lined up with the printed copies of 95 of the telegrams; a few values come from the sense.",
@@ -216,7 +217,7 @@
     "decryption": "work/decoded_unprinted.txt",
     "reading": "reading/unprinted.md",
     "language": "en",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.906,
     "cipher_words": 342,
     "holes": 32,

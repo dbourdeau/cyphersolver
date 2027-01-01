@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "doc10",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Archivio di Stato di Firenze, Mediceo avanti il Principato, filza XLIII, doc. 10 (cc. 22r-22v)",
    "date": "2 August 1486",
    "year": 1486,
@@ -40,7 +40,7 @@
   },
   {
    "id": "doc12",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Archivio di Stato di Firenze, Mediceo avanti il Principato, filza XLIII, doc. 12 (cc. 26r-27r)",
    "date": "14 August 1486, postscript 16 August",
    "year": 1486,
@@ -161,10 +161,11 @@
    "what": "Contributor: second look at the weak lines on the images; about 50 signs corrected, the sign for io told apart from the sheet's Signorie Vostre. Decoded and counted again in the review: 969 of 1047 words; then one skipped sign on c. 22r line 8 (tronbetto): 970.",
    "result": "worked",
    "date": "2026-12-27"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 2 texts now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
   "method": "read after matching with key from external sources",
   "method_basis": "Read with key 24 of Gabbrielli's volume 1 (Yale, Ilardi microfilm 58, frame 58-28), a sheet made in 1863-64 for Capponi's letters of 1486.",
@@ -233,7 +234,7 @@
     "reading": "reading_doc10.md",
     "translation": "translation_doc10.md",
     "language": "it",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.921,
     "cipher_words": 496,
     "holes": 39,
@@ -255,7 +256,7 @@
     "reading": "reading_doc12.md",
     "translation": "translation_doc12.md",
     "language": "it",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.931,
     "cipher_words": 551,
     "holes": 38,

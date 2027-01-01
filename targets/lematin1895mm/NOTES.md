@@ -2,6 +2,8 @@
 
 Status: no write-up (duplicate of lematin1895m, which has the page; 15 Dec 2026). The same two notices, key and transcription; kept for the contributor's separate solution (PR #2301, minimumnz).
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 Status: read in part (14 Dec 2026). Key recovered from ciphertext-only; key state: recovered (monoalphabetic substitution with `x`/`z` both mapping to *u*, 19 active cipher letters).
 
 Two consecutive personal notices in the *Petite correspondance* column of *Le Matin* (Paris), p. 4, col. 1 (bottom-left):

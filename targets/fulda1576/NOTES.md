@@ -1,5 +1,7 @@
 # The Fulda protest of 1576: a ciphered note in the Bavarian key volume (BayHStA KAA 4591 f.129, DECODE R9325)
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 Split on 15 Oct 2026 from `targets/kaa4591/` under the one-key rule (George Lasry, 14 Oct 2026). Catalogue entry 161
 grouped fourteen ciphertexts of the Munich key volume KAA 4591 in at least six systems; this note is in its own key,
 R9324, filed a few leaves earlier. The other letters are different ciphers, each with its own page: System A′

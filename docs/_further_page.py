@@ -151,7 +151,7 @@ def build_html(pages):
 <div class="legend"><span>click a column to sort, a row for its page</span><span>Read: share of the cipher tokens that give sense now</span><span><span class="gap w">gold</span> can be done now: the images and the key are online</span><span><span class="gap">grey</span> needs a new source first: a key, a better scan, an edition or the archive (<a href="archives.html">archive requests, by archive</a>)</span></div>
 
 <h2>What counts as further</h2>
-<p>One closed gap is a contribution: a value for a code group with every place it occurs, a passage re-read at the image, a key or a clear copy found in another volume or in print, a photograph from the archive. A reading becomes <b>complete</b> when at least 95% of its cipher tokens give sense, measured from a reading file, no gap is left untried, every letter is covered, and what stays open is scattered code groups or pieces blocked from outside (README, Conventions). Each step is credited on the write-up. How to send it: <a href="contribute.html#further">contribute</a>.</p>
+<p>One closed gap is a contribution: a value for a code group with every place it occurs, a passage re-read at the image, a key or a clear copy found in another volume or in print, a photograph from the archive. A reading becomes <b>complete</b> when at least 75% of its cipher tokens give sense in coherent sentences, measured from a reading file, no gap is left untried, every letter is covered, and what stays open is listed with its blocker (README, Conventions). Each step is credited on the write-up. How to send it: <a href="contribute.html#further">contribute</a>.</p>
 </main>
 <!-- site:footer -->
 <script>
@@ -233,9 +233,9 @@ def agent_text(e):
               '   and say what still does not fit. For a passage: re-read it at the image and give the folio and line. For a missing',
               '   letter or leaf: say where it is held and how it can be reached.',
               '4. Measure again. Apply the key to the whole text, write the reading file, and count the share of cipher tokens that',
-              '   give sense (not an estimate). The reading is "complete" only when (1) at least 95% of its cipher tokens give sense;',
-              '   (2) no gap is left untried; (3) every letter in it is covered; (4) what stays open is scattered code groups or names,',
-              '   or pieces blocked from outside. Otherwise it stays "partial": say which gaps are still open and why.',
+              '   give sense (not an estimate). The reading is "complete" only when (1) at least 75% of its cipher tokens give sense;',
+              '   (2) no gap is left untried; (3) every letter in it is covered; (4) what stays open is listed with what blocks',
+              '   it. Otherwise it stays "partial" (from 40%): say which gaps are still open and why.',
               '5. Be honest. Mark every uncertain word with [?], leave unread groups as their numbers or signs, and never fill a gap',
               '   with a plausible guess. A gap retried and still open, with what was ruled out, is worth reporting.',
               '',

@@ -5,7 +5,7 @@
   "documents": [
     {
       "id": "R0000623_00357L",
-      "read": "read in part",
+      "read": "read",
       "shelfmark": "Stockholm, Riksarkivet, Skrivelser till konungen, SE/RA/1133/1133.07/3 (Banér), image series R0000623, images 356-357 (printed fol. 42-43); the cipher passages on 357 left",
       "date": "6 Apr 1627 ('den 6 Aprilis 1627')",
       "year": 1627,
@@ -159,7 +159,8 @@
       ],
       "what": "Issue #1924 (ajbeling): AI agents compared the cipher runs P1-P7 (132 groups) on image 357 left with the transcription, part blind; agree on every group except the first of P3 L5 (read 45, 46 or 48 on the image; 46 = p kept, the parallel letter on image 353 has 'en hop'), now listed in Transcription doubts, and the gutter groups already marked. No key, count or class change; no person checked the images.",
       "result": "worked"
-    }
+    },
+    {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
   ],
   "outcome": {
     "validation": {
@@ -192,7 +193,7 @@
       "verdict": "underdetermined",
       "notes": "claimed per-occurrence score -3.14; polyphony 0.0; 6 unread tokens left out; annealer on the real text from random keys reached -2.689"
     },
-    "class": "read in part",
+    "class": "read",
     "key": "recovered",
     "method": "key recovered based on adjacent plaintext",
     "method_basis": "The values were rebuilt by aligning the cipher runs with Banér's own clear letter of 31 March 1627, filed three leaves earlier in the same volume and carrying the same reports.",
@@ -251,7 +252,7 @@
         "reading": "reading.txt",
         "translation": "translation.txt",
         "language": "sv",
-        "state": "read in part",
+        "state": "read",
         "read_share": 0.821,
         "clear_markup": "⟨⟩",
         "summary": "Banér reports that a burgher was let travel to Vilnius, that Zaporozhian Cossacks are said to be called up, that the enemy corresponds with Doctor Daling, and that shipping to Windau, Libau and Memel provisions the Lithuanians; he asks whether that navigation should stay free when the truce expires, and fears goods lying at Vilnius will be carried out. The same reports stand in clear in his letter of 31 March 1627.",

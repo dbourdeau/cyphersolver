@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "1902-06-25",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "BnF JOD-220, Le Journal (Paris), 25 June 1902, 259., p. 8 (bpt6k7626737q)",
    "date": "25 June 1902",
    "year": 1902,
@@ -89,10 +89,11 @@
    "kind": "verification",
    "what": "Key run by script, signs compared with the scan; 24 of 28 words.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
   "method_basis": "Key found on the notices alone.",
@@ -140,7 +141,7 @@
     "decryption": "decryption.txt",
     "reading": "reading.md",
     "translation": "translation.md",
-    "state": "read in part",
+    "state": "read",
     "language": "fr",
     "cipher_words": 28,
     "holes": 4,

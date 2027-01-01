@@ -38,7 +38,7 @@
   },
   {
    "id": "passages",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Madrid, BNE MSS/8387 (Cartas políticas y particulares dirigidas a Diego José Dormer, vol. VI; BDH bdh0000064262), ciphered passages in letters in clear, BNE Digital views 132-193",
    "date": "1693-1696",
    "year": 1694,
@@ -156,7 +156,8 @@
    "kind": "reading",
    "what": "Every ciphered passage looked at again on the BNE images at 3x to 9x: 18 places of the transcription corrected or completed (version 2; the measured version 1 is unchanged), one passage found that had been missed (view 149), the training views graded word by word for the first time, and everything recounted by the strict rule (probable words are holes). No key value added or changed. After the fact, not blind: the frozen key covers the new passage better than 1,000 shuffled keys (0.645 vs 0.419), and 7 of 9 words with a corrected sign are in the lexicon (random signs: 3 at most in 10,000 draws).",
    "result": "partial"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class stays read in part. No word was read or counted again.", "result": "partial"}
  ],
  "outcome": {
   "class": "read in part",
@@ -292,7 +293,7 @@
     "transcription": "transcription_passages_v2.txt",
     "decryption": "decryption_passages_v2.txt",
     "language": "es",
-    "state": "read in part",
+    "state": "read",
     "summary": "The passages the key was built on: a night with no generals and no rounds, the cavalry caught unsaddled ('El Chismoso', 3 May 1694); 'Amigo Dormer'; money deposited at the Treasury (Angulo, Juan de Torres); Villena, San Martín, Monforte, the Diputación, Zaragoza 1695, Mataró 1695.",
     "reading": "reading_passages.md",
     "translation": "translation_passages.md",

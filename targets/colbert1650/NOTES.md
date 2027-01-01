@@ -6,6 +6,8 @@ Cipher 1, with six sign values recovered from these two relations. 102 of 113 ci
 hole has an outside blocker (see `## Remaining gaps`), after the seven doubtful sign shapes were checked on the Gallica
 images on 10 Dec 2026. Not in the catalogue (a new find, filed from issue #1550).
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 ## The documents
 - BnF Clairambault 460, pp. 95-101: relation headed from the camp in the faubourg Saint-Seurin before Bordeaux,
   8 September 1650, continued 9 September (p. 100); cipher on pp. 95-98 and 100. pp. 133-141: relation dated Bourg,

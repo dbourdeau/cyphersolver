@@ -36,7 +36,7 @@
   },
   {
    "id": "ff. 48v-49v",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Herzog August Bibliothek Wolfenbüttel, Cod. Guelf. 123 Blank., ff. 48v-49v (scans 00098-00100)",
    "date": "mid-16th century (manuscript after 1529)",
    "year": 1550,
@@ -217,7 +217,8 @@
   {"date": "2026-12-22", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 1167 tokens, 24 types, la order 4: reading -2.733 per letter; random keys -5.836 (z 6.1); key annealed onto shuffled ciphertext best -3.525 (mean -3.572, z 20.7); annealer on the real text -2.68. Verdict: pass.", "result": "worked"},
   {"date": "2026-12-23", "kind": "transcription", "what": "After the review of PR #3191: scans 00098-00100 transcribed again from the full-size HAB files, with q, 4 and 9 kept apart, and short passages left out on 22 Dec added (names in recipes 57-61, 63 and 67, the margin of f. 48v). 9 stands for q in no word. 178 of 225 cipher words sure (0.791, 47 holes); before, 115 of 211 (0.545).", "result": "worked"},
   {"date": "2026-12-23", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py) on the second transcription: 1266 tokens, 21 types, la order 4: reading -2.456 per letter; random keys -5.816 (z 6.1); key annealed onto shuffled ciphertext best -3.557 (mean -3.596, z 60.0); annealer on the real text -2.456. Verdict: pass. The transcription was made with the key known. The pre-registered test of 27 Nov 2026 on f. 59v failed and stays failed.", "result": "worked"},
-  {"date": "2026-12-23", "kind": "transcription", "what": "Blind second reading of scans 00098-00100 by a separate Claude run that saw no key, transcription or notes: 1,257 of 1,267 signs agree. Two missed words added (+ft, and xf1ft as a hole): 179 of 227 sure (0.789, 48 holes). Validation run again on 1274 tokens: reading -2.457 per letter; random keys -5.815 (z 6.1); shuffled refit best -3.593 (mean -3.624, z 37.9). Verdict: pass.", "result": "worked"}
+  {"date": "2026-12-23", "kind": "transcription", "what": "Blind second reading of scans 00098-00100 by a separate Claude run that saw no key, transcription or notes: 1,257 of 1,267 signs agree. Two missed words added (+ft, and xf1ft as a hole): 179 of 227 sure (0.789, 48 holes). Validation run again on 1274 tokens: reading -2.457 per letter; random keys -5.815 (z 6.1); shuffled refit best -3.593 (mean -3.624, z 37.9). Verdict: pass.", "result": "worked"},
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class stays read in part. No word was read or counted again.", "result": "partial"}
  ],
  "outcome": {
   "validation": {"date": "2026-12-23", "model": "la", "file": "validation.tsv", "tokens": 1274, "types": 21, "tokens_per_type": 60.67, "score": -2.457, "nulls": {"random keys": {"n": 200, "mean": -5.815, "sd": 0.547, "max": -4.664, "z": 6.1, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -3.624, "sd": 0.031, "max": -3.593, "z": 37.9, "p": 0.1429}}, "power": -2.457, "verdict": "pass", "notes": "Scans 00098-00100, second transcription, made with the key known. FAILED EARLIER TEST: the pre-registered held-out test of 27 Nov 2026 on f. 59v gave 0.406 against a bar of 0.503 (prereg/RESULT.md); this pass does not undo it. claimed per-occurrence score -2.457; polyphony 0.0; 1 unread token left out; annealer on the real text from random keys reached -2.457"},
@@ -317,7 +318,7 @@
     "reading": "reading_98_100.md",
     "translation": "translation_en_98_100.md",
     "language": "la",
-    "state": "read in part",
+    "state": "read",
     "reading_review": {
      "grade": "B",
      "by": "PR review of #3191 (AI agent, for the maintainers); not a person",

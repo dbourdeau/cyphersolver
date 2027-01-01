@@ -2,6 +2,8 @@
 
 Status: read in part (25 Dec 2026). The whole treaty is read with the key of Vincent Johansson: 934 of 942 words, the other eight carry a slip of the writer (issue #3655). Two Swedish despatches of R0003590 are read in part with the same key, 9/20 November 1739 (408 of 469 cipher words, 0.870) and 20/31 December 1739 (584 of 629, 0.928). Every remaining gap is blocked from outside.
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 Catalogue 1771 is multi-system: the Höpken-Carlson correspondence of 1739-41 uses several systems in one volume (`../hopken1739/`, `../hopken1740/`, `../hopken1740_code3/`, `../hopken1739_3digit/`, `../hopken1740_3digit/`). This is a further one key, one target.
 
 ## What was submitted

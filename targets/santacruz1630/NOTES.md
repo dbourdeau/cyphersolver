@@ -2,6 +2,8 @@
 
 Status: read in part (updated 24 Dec 2026: five letters in key A — Brice Dudout's D.213 1,066 of 1,178 sure [90.5%], plus Craig Vander Galien's D.214 130 of 160 [81.3%], D.60 463 of 528 conservative / 473 of 528 reconciled [87.7% / 89.6%], D.104 87 of 100 [87.0%], and D.6 69 of 78 [88.5%] — totalling **1,815 of 2,044** sure cipher words [88.8%]; prior baseline 1,801 of 2,038 [88.4%]). Earlier section counts below retain their original dates. See the section "Two more letters to Santa Cruz in key A".
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 Contributed by Brice Dudout (Europe chiffrée), 28 Oct 2026. Write-up prepared for
 https://bdudout.github.io/europe-chiffree/en/documents.html#santacruz-1630 (not yet online: GitHub account suspended at the time of writing).
 

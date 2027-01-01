@@ -39,7 +39,7 @@
   },
   {
    "id": "DLI.31.6043.1",
-   "read": "read in part",
+   "read": "not read",
    "shelfmark": "Mexico City, CEHM-Carso, Fondo DLI (Archivo del General Bernardo Reyes), DLI.31.6043.1 (CEHM record 118563)",
    "date": "31 December 1891",
    "year": 1891,
@@ -73,7 +73,7 @@
   },
   {
    "id": "DLI.31.6047.1",
-   "read": "read in part",
+   "read": "not read",
    "shelfmark": "Mexico City, CEHM-Carso, Fondo DLI (Archivo del General Bernardo Reyes), DLI.31.6047.1 (CEHM record 137614)",
    "date": "1 January 1892",
    "year": 1892,
@@ -222,10 +222,11 @@
    ],
    "what": "docs/_validate.py on validation.tsv (58 read tokens of 6043/6047, frozen values only): reading -1.723 per letter; verdict too short. docs/_replay.py: every difference marked.",
    "result": "partial"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now decoded, not read; class read in part -> not read. No word was read or counted again.", "result": "partial"}
  ],
  "outcome": {
-  "class": "read in part",
+  "class": "not read",
   "key": "partial",
   "key_file": [
    "key.tsv",
@@ -298,7 +299,7 @@
     "reading": "reading_6043.md",
     "translation": "translation_6043.md",
     "language": "es",
-    "state": "read in part",
+    "state": "decoded, not read",
     "reading_review": {
      "grade": "B",
      "by": "PR review of #2676 (AI agent, for the maintainers); not a person",

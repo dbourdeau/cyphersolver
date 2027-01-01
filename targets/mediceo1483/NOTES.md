@@ -2,6 +2,8 @@
 
 Status: read in part (Brice Dudout, 10 Nov 2026, updated 12 Nov 2026; partial reading explained: 46 certain, 13 probable, 11 restored words, 46 unresolved stretches, about 35-45 % of the letter read, far under the 95 % rule; key = George Lasry's Siena no. 11 key plus two derived values held on a fresh portion (D1 "PLUS ODAG" = c, TRI = che), partial by our protocol: failed on 2309 itself, 0.6419 and 0.6519 against at most 0.2045 on two held-out portions of a letter of the same family).
 
+Class since 1 Jan 2027: **decoded, not read (under 40% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 Contributed by Brice Dudout (L'Europe chiffrée), with Claude Opus 5.5 agents. Catalogue entry **2309** (Daniel Bourdeau's
 catalogue and vetting n08/n18). **The key is George Lasry's** (`targets/siena11`, his report of 17 Oct 2026), not ours: our part is
 to have recognised that this letter uses the Siena no. 11 cipher, to have transcribed it, tested the key and read it in part.

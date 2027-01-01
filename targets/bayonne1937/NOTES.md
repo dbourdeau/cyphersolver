@@ -2,6 +2,8 @@
 
 Status: read in part
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 ## Key ownership and method
 
 The *Clave Bayon* key belongs to **Mikel García Larragan**, who first reconstructed and published **83 valid two-figure pairs** (out of 84 filled cells) in his blog post [*Criptografía (CDXXXVI): Guerra Civil Española - Clave Bayon*](https://mikelgarcialarragan.blogspot.com/2026/11/criptografia-cdxxxvi-guerra-civil.html) on 18 November 2026 (using AHE `0001/027942` frames 48–49 and companion Bayonne telegrams). Our key additions are only **one six-word correction (`87 = C`, refuting `87 = R` at all six occurrences in `0001/027942` f. 50)** and **two single-word proposals (`84 = H`, `30 = Q`)** left uncounted. Final pair `74` (`IB[74]`) stays open. The method is `read after matching with key from external sources`, never ciphertext-only.

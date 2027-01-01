@@ -2,6 +2,8 @@
 
 Status: **in progress** (`read in part`: 86/113 cipher words exact = **76.1%**, 27 marked/holes, 0 unmarked; 427/449 mapped letter units exact = 95.1%; 553 total cipher tokens across 29 lines: 454 letter tokens + 99 `w` word separators; 5,000-trial Spanish trigram permutation control: `Z = +16.18`, `0/5000`).
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 ## Provenance & Image Conditions
 - **Archive:** Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, `exp. XI/481.4/11522`, PDF pp. 4–5 (f. 3), via Memórica México.
 - **Image conditions:** Scans are linked by URL and SHA-256 in `sources.tsv`, not copied into this repository (`Uso educativo no comercial`).

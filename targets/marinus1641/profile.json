@@ -5,7 +5,7 @@
   "documents": [
     {
       "id": "R0003228_00455R-00456R_1641_06_13",
-      "read": "read in part",
+      "read": "read",
       "shelfmark": "Stockholm, Riksarkivet, Diplomatica Gallica, Legaten Hugo Grotius, SE/RA/2105/I/A/7/10 (1639-1641), digitized volume R0003228, images 455R, 456L, 456R",
       "date": "3/13 Jun 1641",
       "year": 1641,
@@ -67,7 +67,7 @@
     },
     {
       "id": "R0003222_00289-00290_1637_04_20",
-      "read": "read in part",
+      "read": "read",
       "shelfmark": "Stockholm, Riksarkivet, Diplomatica Gallica, Legaten Hugo Grotius, SE/RA/2105/I/A/7/9 (1636-1638), digitized volume R0003222, images 289 (right page) and 290",
       "date": "20 Apr 1637",
       "year": 1637,
@@ -217,7 +217,8 @@
       ],
       "what": "Letter of 20 April 1637 (R0003222) read with key.tsv, unchanged: 64 of 65 groups have a value, 132 stays open. One measure on a blind AI transcription, uncorrected: key -3.043 per letter, 200 random letter orders on the same grid -5.563 +- 0.599 (best -4.246), z 4.21, bar z >= 4 and above every control. Words had been recognised by eye before the protocol was frozen, and the freeze is local (dudout/).",
       "result": "worked"
-    }
+    },
+    {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 2 texts now read; class stays read in part. No word was read or counted again.", "result": "partial"}
   ],
   "outcome": {
     "class": "read in part",
@@ -339,7 +340,7 @@
         "reading": "reading.md",
         "translation": "translation.md",
         "language": "la",
-        "state": "read in part",
+        "state": "read",
         "read_share": 0.923,
         "reading_review": {
           "grade": "B",
@@ -376,7 +377,7 @@
         "reading": "reading_1637.md",
         "translation": "translation_1637.md",
         "language": "la",
-        "state": "read in part",
+        "state": "read",
         "read_share": 0.8,
         "summary": "Blames Father Joseph for the trouble in the Grisons over the Valtelline; reports that Zurich secretly supplies Hohentwiel, which Imperial troops may besiege; and says that B. de Hofkirch, healed of his wound, means to go to the chancellor although the writer tried to prevent it."
       }

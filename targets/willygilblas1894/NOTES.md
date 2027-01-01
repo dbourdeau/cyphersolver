@@ -3,6 +3,8 @@
 Status: **read in part**
 Key state: recovered
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 Not in the catalogue. Gil Blas (Paris), personal notices, BnF JOD-209. No image is kept here.
 
 - 28 February 1894, p. 4: [bpt6k7522299m](https://gallica.bnf.fr/ark:/12148/bpt6k7522299m/f4.item); 94 signs; 18 of 21 cipher words (85.7%): read in part

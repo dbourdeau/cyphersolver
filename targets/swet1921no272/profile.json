@@ -5,7 +5,7 @@
   "documents": [
     {
       "id": "6457",
-      "read": "read in part",
+      "read": "read",
       "shelfmark": "CAW-WBH I.301.8.660 part 4, PDF p. 1, dispatch 272",
       "date": "1921-04-21",
       "year": 1921,
@@ -95,11 +95,12 @@
       "what": "Decoded late indicator (090, 144), verified early indicator alignment with missing group at body position 3, and applied frozen swet1921 order 090b and dinome table unchanged.",
       "result": "worked"
     },
-    {"date": "2026-12-24", "kind": "transcription", "what": "Write-up check on the scan (AI): one digit corrected, 55736 to 55136 (the 1 is dotted). The unchanged key then gives 'imi' (by them) in place of the assumed '[va]mi' (by you). Header number looks like 277, not 272.", "result": "worked"}
+    {"date": "2026-12-24", "kind": "transcription", "what": "Write-up check on the scan (AI): one digit corrected, 55736 to 55136 (the 1 is dotted). The unchanged key then gives 'imi' (by them) in place of the assumed '[va]mi' (by you). Header number looks like 277, not 272.", "result": "worked"},
+    {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
   ],
   "outcome": {
     "provenance": "contributed",
-    "class": "read in part",
+    "class": "read",
     "key": "recovered",
     "method": "read with known key",
     "method_basis": "Applied the published swet1921 decimal indicator table, transposition order 090b (width 22, fill 1), and fixed 100-entry Russian dinome table verbatim with zero refitting.",
@@ -178,7 +179,7 @@
       {
         "doc": "6457",
         "label": "Berlin–Moscow Swet radiogram 272 to Chicherin (1921-04-21)",
-        "state": "read in part",
+        "state": "read",
         "language": "ru",
         "transcription": "ciphertext.txt",
         "decryption": "decryption.txt",

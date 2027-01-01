@@ -2,6 +2,8 @@
 
 Status: read in part; every gap is blocked (25 Dec 2026). 54 of 58 enciphered words (0.931) on the key alone. Method: key recovered based on adjacent plaintext. Contributed by Jacob Houtrouw with Claude (issue #3671, CC BY 4.0).
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 International Institute of Social History (IISG), Amsterdam, ARCH01038, inv. 261: https://hdl.handle.net/10622/ARCH01038.261. The scans are linked, not copied.
 
 | letter | images | words | holes | read |

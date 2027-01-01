@@ -3,6 +3,8 @@
 Status: read in part. 19 of 25 cipher groups (76%); 109 of 111 numbers give the letter of the reading. The six open groups cannot be closed from this letter.
 Key state: recovered; the key text is a printed page and was compared with its image.
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 Mazzini, *Scritti editi ed inediti*, Edizione Nazionale, vol. LXXXIX, letter VMMMMXCVIII, pp. 21-22 ([p. 21](https://archive.org/download/scrittieditiedin89mazz/page/n34_w1600.jpg), [p. 22](https://archive.org/download/scrittieditiedin89mazz/page/n35_w1600.jpg)). The edition gives no decipherment and places the autograph in the Ginori-Conti collection in Florence.
 
 [Cipher](transcription.txt) · [key text](KEY_TEXT.md) · [key](key.tsv) · [script](decode.py) · [key output](decryption.txt) · [Italian](reading.md) · [English](translation.md)

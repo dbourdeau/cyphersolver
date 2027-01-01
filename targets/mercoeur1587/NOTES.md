@@ -5,6 +5,8 @@ Catalogue entry "Unknown sender to Philippe-Emmanuel, duke of Mercoeur, 3 cipher
 Status: read. f. 78 (R4158), the one letter no one had read, is read at 98% of cipher tokens with George Lasry's
 2022 key. The other two records were already done: f. 27 was read by Lasry, and f. 151 is closed as too short.
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 ## The three records
 
 | DECODE | folio | what it is | state |

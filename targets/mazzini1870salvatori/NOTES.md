@@ -4,6 +4,8 @@ Status: 16 of 19 cipher words read with nothing supplied (3 holes, all from two 
 the reading's letter exactly (0.955, docs/_replay.py). One cipher word = one printed group. Read in part by the word count
 (3 holes, one over the short-text floor of 2).
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 Split out of mazzini1870 at the maintainer's request (one folder per key): the nine letters to Sara Nathan use Byron and
 stay there; this letter uses Foscolo.
 

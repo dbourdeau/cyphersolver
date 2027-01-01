@@ -2,6 +2,8 @@
 
 Status: read in part, open avenues. One key (`key.tsv`), four letters:
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 | Letter | Date, to | Source | Cipher words | Holes (strict count) | Read | Words exactly as the key gives them |
 |---|---|---|---|---|---|---|
 | 1 | 23 Dec 1665, copy to Louis XIV | Colbert 134bis, fols. 694v–705v (`f271L`–`f282L`) | 1,710 | 344 | 79.9% | 90.2% |

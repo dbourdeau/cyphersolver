@@ -113,7 +113,8 @@
   {"date": "2026-10-24", "kind": "verification", "what": "Read bar applied per document (v10): 1 of 1 documents marked read measure under 95% of words read as sense (v2_score explicit holes) and are now read in part; read_share recorded for each.", "result": "partial"},
   {"date": "2026-11-14", "kind": "access", "what": "Looked for an existing transcription of the cipher signs: none in the folder; DECODE R2789 public API record and record page carry two images and no transcription or document attachment; cryptiana GL.htm carries Lasry's key table and plaintext overlays as images, no sign transcription. The DECODE images (614 and 707 px wide) and Destray's facsimile on Gallica (openapi.bnf.fr IIIF, views f88 and f89, 3330 x 4796 px) were fetched without a login.", "result": "worked"},
   {"date": "2026-11-14", "kind": "transcription", "what": "Transcribed both pages sign by sign from the Gallica facsimile, in 3-line crops, labelling each sign from George Lasry's key table (R2789_transcription.txt: 42 lines, 1622 signs, 78 distinct labels, 34 vertical strokes, 47 signs marked doubtful). Single AI transcription, not checked by a person; several look-alike pairs of signs were labelled by sense.", "result": "partial"},
-  {"date": "2026-11-14", "kind": "verification", "what": "Decoded the transcription by its labels (R2789_decode.txt) and compared it with READING.md line by line: every line agrees with Lasry's overlay; where READING.md has a gap the decode mostly shows a word sign or letters (line r01 'QUE VOUS CONGNOISSES [TRES] BIEN L HVMEVR DE CEVLX A', r18 'QV IL N EN SERA RIEN CONCLVD QUE JE N EN SOIS PREMIE-'). Nine unknown signs (U1-U9) and the queried word signs stay unvalued. The sentence reading and translation were not redone.", "result": "partial"}
+  {"date": "2026-11-14", "kind": "verification", "what": "Decoded the transcription by its labels (R2789_decode.txt) and compared it with READING.md line by line: every line agrees with Lasry's overlay; where READING.md has a gap the decode mostly shows a word sign or letters (line r01 'QUE VOUS CONGNOISSES [TRES] BIEN L HVMEVR DE CEVLX A', r18 'QV IL N EN SERA RIEN CONCLVD QUE JE N EN SOIS PREMIE-'). Nine unknown signs (U1-U9) and the queried word signs stay unvalued. The sentence reading and translation were not redone.", "result": "partial"},
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class stays already solved. No word was read or counted again.", "result": "partial"}
  ],
  "outcome": {
   "method": "read from existing decipherment",
@@ -144,7 +145,7 @@
     "translation": "R2789_en.md",
     "language": "fr",
     "read_share": 0.928,
-    "state": "read in part"
+    "state": "read"
    }
   ]
  }

@@ -34,7 +34,7 @@
         "image_quality": "poor",
         "notes": "nov_transcription_v2.tsv, made 23 Nov 2026 by a Claude agent before opening the transcription in issue 810 (emgeorrk), then compared with it: 737 of 1,279 main-text numbers agree exactly (58%), 279 undecidable on the image and kept as bracket alternatives; ct.txt takes the first alternative. 40 of 53 lines of f.346v are cut at the gutter."
       },
-      "read": "read in part",
+      "read": "read",
       "places": {
         "from": "Montréal",
         "to": "Versailles"
@@ -235,7 +235,8 @@
       "kind": "access",
       "what": "Higher-resolution route checked after a journalist's query (Le Devoir, 8 Dec 2026): Canadiana Héritage reels C-4550 to C-4555 (MG1 C11A, MIKAN 100114), not checked before, serve 3424x4360 px IIIF frames, but they are typed calendar cards of the transcripts, not the originals. C-4554 holds vol. 104(2): frame 639 is the card for the September cipher letter (from its decipherment, transcript pp. 523-527); there is no card for the letter of 6 Nov 1759. No new image of ff.346-347v.",
       "result": "failed"
-    }
+    },
+    {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class stays read in part. No word was read or counted again.", "result": "partial"}
   ],
   "outcome": {
     "validation": {
@@ -272,7 +273,7 @@
           "ct.txt"
         ],
         "decryption": "reading.md",
-        "state": "read in part",
+        "state": "read",
         "summary": "Trémais tells the minister that M. Bigot, however reprehensible for his 'commerce immense' and the abuses that followed, cannot justly be accused of having alone caused Canada's ills and the prodigious rise of its expenses: in the posts the military is 'absolument despote' over works, stores, provisions and rations; governor and intendant were 'fantômes' governed by Péan, Mercier and their secretaries, backed by a man raised from butcher's boy (the munitionnaire by the sense); a portrait, apparently of Montcalm, ends 'personne n'a plus contribué que lui'.",
         "language": "fr",
         "reading": "reading.md",

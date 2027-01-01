@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "radziwill1758-A",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "AGAD Warsaw, Archiwum Roskie (fonds 1/336/0), 1/336/0/1/1.18, scan 17 (leaf 14); decipherment on scan 19 (leaf 16)",
    "date": "[1758]",
    "year": 1758,
@@ -207,7 +207,8 @@
    ],
    "what": "Rule of 26 Dec 2026 applied by an agent that built none of the reading: of 46 two-way groups, 44 have the written shape in the blind reader's frozen, hashed record and only that shape gives a fitting word; items 2 and 48 fail. Of the other groups, items 12 and 88 meet the rule. Count 455 of 477; image only 409.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class stays read in part. No word was read or counted again.", "result": "partial"}
  ],
  "outcome": {
   "validation": {
@@ -312,7 +313,7 @@
     "reading": "A_reading.md",
     "translation": "A_translation.md",
     "language": "fr",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.909,
     "cipher_words": 66,
     "holes": 6,

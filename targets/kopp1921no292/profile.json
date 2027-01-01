@@ -5,7 +5,7 @@
   "documents": [
     {
       "id": "caw-660-4-p59-60",
-      "read": "read in part",
+      "read": "read",
       "shelfmark": "Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), I.301.8.660 part 4, PDF pp. 59-60",
       "date": "1921-04-25",
       "year": 1921,
@@ -128,10 +128,11 @@
       "kind": "transcription",
       "what": "220 DPI scan verification (25 Dec 2026, I_301_8_660_4.pdf pp. 59-60): One visually confirmed handwriting correction applied after 220 DPI inspection: grp[47] 57046 -> 51046 (dotted unbarred 1 on p. 59 L8; restores франгенштаб[а]). All remaining marked words (including dot-omitted 9022. and one dropped group) were verified at 220 DPI on pp. 59-60 (blocker set to illegible).",
       "result": "worked"
-    }
+    },
+    {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
   ],
   "outcome": {
-    "class": "read in part",
+    "class": "read",
     "key": "recovered",
     "method": "read with known key",
     "method_basis": "Uses Craig Vander Galien's frozen targets/swet1921/key.tsv Russian substitution table unchanged together with independently recovered (009 is in swet1921_latin/orders.tsv; 063 and 077 match Oranchak's 21 Dec 2026 orders) 28-column SWET Order 009 permutation [5, 21, 6, 20, 1, 9, 27, 16, 19, 22, 12, 17, 8, 14, 15, 25, 0, 10, 26, 2, 3, 4, 23, 13, 18, 24, 7, 11] (independently fitted via simulated annealing); 51 of 66 cipher words are exact (77.27%, 303/314 scored pairs exact = 96.5%, 0.0% unmarked differences).",
@@ -201,7 +202,7 @@
         "reading": "reading.md",
         "translation": "translation.md",
         "language": "ru",
-        "state": "read in part",
+        "state": "read",
         "reading_review": {
           "grade": "B",
           "by": "PR review of #3097 (AI agent, for the maintainers); not a person",

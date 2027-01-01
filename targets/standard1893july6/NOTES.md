@@ -2,6 +2,8 @@
 
 Status: read in part (29 Dec 2026). One notice, 34 cipher words, 145 cipher letters. From the native scan alone, 31 of 34 cipher words (91.2%) — and 142 of 145 cipher letters (97.9%) — match the recovered key exactly; the remaining 3 words each carry a single clear typesetting slip recorded in `slips.tsv`. Key state: recovered from the ciphertext alone. No earlier reading was found.
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 ## The notice
 
 | Issue | Place | Type | Cipher words | Exact from scan alone | Holes | Read before us |

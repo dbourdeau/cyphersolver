@@ -107,7 +107,7 @@
   },
   {
    "id": "1715-05-10-heinsius",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Nationaal Archief, The Hague, 3.01.19 (Heinsius), inv. 1894; Briefwisseling Heinsius 17 no. 22, p. 15",
    "date": "10 May 1715",
    "year": 1715,
@@ -441,7 +441,8 @@
    ],
    "what": "Recount after Daniel Bourdeau's decision in PR #4889: a word spoilt by the clerk or cut in the binding counts as read when a clear copy of the same message gives it. All 54 open word numbers across the six clear-copied letters to Fagel stand in the States General secret-register clear copies (clear_words_2026-12-30.tsv, recount.py --check): 583 of 583 across the seven Fagel letters (529 by the key alone) and 589 of 590 (0.998) across all eight counted letters (535 of 590, 0.907, by the key alone). The two Heinsius letters have no clear copy and are unchanged.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class stays read in part. No word was read or counted again.", "result": "partial"}
  ],
  "outcome": {
   "class": "read in part",
@@ -633,7 +634,7 @@
     "reading": "1715-05-10-heinsius_reading.md",
     "translation": "1715-05-10-heinsius_translation.md",
     "language": "nl",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.857,
     "cipher_words": 7,
     "holes": 1,

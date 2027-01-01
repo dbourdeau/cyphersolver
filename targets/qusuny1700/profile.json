@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "f1a",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "London, Wellcome Collection, MS Arabic 449 (WMS Arabic 449), f. 1a (IIIF b20297191, image 0002)",
    "date": "17th-18th century (manuscript 17th century; cryptogram is an undated owner's note)",
    "year": 1700,
@@ -297,7 +297,8 @@
    "kind": "verification",
    "what": "Issue #4192 (Brice Dudout, AI agent): blind second copy of the ten-line London block, 91 of 99 aligned places agree. The PR review compared the seven disputed places with the Wellcome image: two signs changed (line 3 last sign 6. for 6; no alif before line 5), five places open. 20 of 25 words unchanged.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class stays read in part. No word was read or counted again.", "result": "partial"}
  ],
  "outcome": {
   "validation": {
@@ -421,7 +422,7 @@
     "decryption": "decode_v1.txt",
     "reading": "reading.md",
     "translation": "translation.md",
-    "state": "read in part",
+    "state": "read",
     "language": "ar",
     "read_share": 0.8,
     "summary": "A 10-line alchemical silver-mercury amalgamation recipe (upper block) and a lower urinary-retention plaster recipe naming rosemary (hasalban, 3 dirhams), both encoded in zero-parameter Eastern Abjad numerals.",

@@ -2,6 +2,8 @@
 
 Status: read in part (Malcolm McBratney with Claude, 12 Nov 2026, issue #456; integration check 12 Nov 2026). 15 of 19 cipher words read without emendation = 78.9% by the README read bar; the other 4 each need one figure added, doubtful or supplied. Key partial: two of the four number alphabets are rule-fixed, the other two have values only for letters seen. Open: the cover letters D., H., G., B., Bp., Bo. and the transcription's doubtful figures.
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 Contributed by Malcolm McBratney (Brisbane), working with Claude (Anthropic), as GitHub issue #456 with two comments (a second and a blind third transcription). The issue carried the key, the word table with all 134 letter figures, the reading, translation and counts, but no files; the files here were laid out from the issue text at integration. Catalogue entry **2540** (Daniel Bourdeau, Rigsarkivet TKUA sweep, 11 Nov 2026).
 
 ## Document

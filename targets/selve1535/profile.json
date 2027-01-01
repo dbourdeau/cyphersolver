@@ -334,7 +334,8 @@
    ],
    "what": "Web search for an edition of Georges de Selve's Venice letters of 1535 again finds none; Hervey, Holbein's Ambassadors (1900), Heidelberg OCR host refused by the session network, not seen.",
    "result": "failed"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class stays read in part. No word was read or counted again.", "result": "partial"}
  ],
  "outcome": {
   "method": "read with known key",
@@ -424,7 +425,7 @@
      "date": "2026-10-23",
      "note": "Verify v8, 23 Oct 2026: the sweep's 0.57 scored READING_R3697.md as a whole, where the clear text, the decipherer's glosses and the struck runs sit in lower-case brackets and count as holes. The unstruck cipher written out as running text (R3697_reading.md, holes and doubtful words marked) scores 0.733 on explicit holes (11/15), 0.667 plain, hole rate 0.089: the Swiss road, the Imperial ambassador's watch and his urging the merchant to go to the French court, the informants reporting to the Turk build sentences; holes at the blot and the cancelled name (Anthon[e] de Le...) and a few single signs. Rests on Tomokiyo's Selve key as extended in KEY.md."
     },
-    "state": "read in part",
+    "state": "read",
     "language": "fr",
     "reading": "R3697_reading.md",
     "translation": "R3697_en.md",

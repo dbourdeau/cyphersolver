@@ -3,6 +3,8 @@
 Status: read in part. 294 of 308 counted cipher words count as read (95.5%): 290 come out of the rebuilt cells letter for letter (94.2%), and the office clear copy of 18534 gives four more. 18534 and 8848 are read, 8844 and 8912 read in part. By the key alone there are 18 holes: 16 words with a slip in the cipher as typed (a wrong or exchanged letter, a letter with no cell) and two words of 8912 that hang on overstruck letters. Reread on the scans 28 Dec 2026, see "Reread of 28 December 2026"; before it the count was 289. Corrected 25 Dec 2026 after bdudout's review of PR 3873: 8912 "amortizacion" (BBQUJ) had been counted exact though B gives "amortizocion", and 8848 run 3 reads "arreglada [f]orma pa[g]o saldo" with two slips.
 Key state: recovered. Five mixed alphabets per cable, named by the indicator; nine alphabets seen, 189 cells. 47 cells (S and H of 8912 and 12 single cells elsewhere) are seen only in a cable without a clear copy and are unsure.
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 30 December 2026: 18534 set to read by the rule of issue #4889 (words given by a clear copy of the same message count).
 
 CEHM-Carso (Centro de Estudios de Historia de México Carso, Mexico City), Fondo CMLXXV, papers of Luis Montes de Oca, Secretary of Hacienda (Treasury) 1927-1932. Four typed cables in Spanish, in which only the sensitive words are enciphered:

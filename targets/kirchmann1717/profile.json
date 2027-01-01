@@ -79,7 +79,7 @@
     },
     {
       "id": "N1",
-      "read": "read in part",
+      "read": "read",
       "shelfmark": "Sächsisches Staatsarchiv, Hauptstaatsarchiv Dresden, 10026 Geheimes Kabinett, Loc. 00695/05, frames 0059R-0062R",
       "date": "3 Jan 1717",
       "year": 1717,
@@ -294,7 +294,7 @@
     },
     {
       "id": "G2b",
-      "read": "read in part",
+      "read": "read",
       "shelfmark": "Sächsisches Staatsarchiv, Hauptstaatsarchiv Dresden, 10026 Geheimes Kabinett, Loc. 00695/05, frames 0053L (p. 39v)",
       "date": "5 Jan 1717",
       "year": 1717,
@@ -331,7 +331,7 @@
     },
     {
       "id": "P41",
-      "read": "read in part",
+      "read": "read",
       "shelfmark": "Sächsisches Staatsarchiv, Hauptstaatsarchiv Dresden, 10026 Geheimes Kabinett, Loc. 00695/05, frames 0056R, 0058L (pp. 41-41v)",
       "date": "5 Jan 1717",
       "year": 1717,
@@ -512,7 +512,7 @@
     },
     {
       "id": "M2",
-      "read": "read in part",
+      "read": "read",
       "shelfmark": "Sächsisches Staatsarchiv, Hauptstaatsarchiv Dresden, 10026 Geheimes Kabinett, Loc. 00695/05, frames 0070R-0071R",
       "date": "5 Jan 1717",
       "year": 1717,
@@ -866,7 +866,8 @@
       "kind": "verification",
       "what": "Compared at the write-up (AI agent, not a person, transcription at hand, so not blind): frame 0092R on archiv.sachsen.de, which answered again that day, against transcriptions/0092R_p.tsv. All 185 numbers agree, strokes included; one blotted number stays open. No other page compared; the site serves the same black-and-white film.",
       "result": "worked"
-    }
+    },
+    {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 5 texts now read; class stays read in part. No word was read or counted again.", "result": "partial"}
   ],
   "outcome": {
     "class": "read in part",
@@ -930,7 +931,7 @@
         ],
         "reading": "letters/N1.md",
         "translation": "letters/N1_en.md",
-        "state": "read in part",
+        "state": "read",
         "language": "fr",
         "reading_review": {
           "grade": "B",
@@ -967,7 +968,7 @@
         ],
         "reading": "letters/N1.md",
         "translation": "letters/N1_en.md",
-        "state": "read in part",
+        "state": "read",
         "language": "fr",
         "reading_review": {
           "grade": "B",
@@ -1225,7 +1226,7 @@
         ],
         "reading": "letters/G2b_P41.md",
         "translation": "letters/G2b_P41_en.md",
-        "state": "read in part",
+        "state": "read",
         "reading_review": {
           "grade": "A",
           "by": "PR review of #3043 (AI agent, for the maintainers); not a person",
@@ -1252,7 +1253,7 @@
         ],
         "reading": "letters/G2b_P41.md",
         "translation": "letters/G2b_P41_en.md",
-        "state": "read in part",
+        "state": "read",
         "reading_review": {
           "grade": "A",
           "by": "PR review of #3043 (AI agent, for the maintainers); not a person",
@@ -1406,7 +1407,7 @@
           "decode/new/M2.txt"
         ],
         "reading": "letters/M2.md",
-        "state": "read in part",
+        "state": "read",
         "reading_review": {
           "grade": "B",
           "by": "PR review of #3043 (AI agent, for the maintainers); not a person",

@@ -4,6 +4,8 @@ Status: read in part, 60 of 68 cipher words. Six letters are read by the short-t
 Contributed by Tarruck Wheeler (issue #5415, December 2026), on a key found by this project's hunt of 23 December 2026.
 Method: key recovered based on adjacent plaintext. Not in the catalogue: the hunt had filed the letters as read.
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 [Reading](reading.md) · [English](translation.md) · [key](key.tsv) · [word by word](words.tsv) · [check](decode.py) · [replay](replay.py) · [page](../../docs/ferdinando1700.html)
 
 ## The letters

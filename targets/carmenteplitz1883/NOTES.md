@@ -3,6 +3,8 @@
 Status: **read in part**
 Key state: recovered
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 Not in the catalogue. Teplitz-Schönauer Anzeiger (Teplitz-Schönau (Teplice)), personal notices, Österreichische Nationalbibliothek, ANNO. No image is kept here.
 
 - 28 November 1883, p. 12: [tsa18831128](http://data.onb.ac.at/ANNO/tsa18831128?seite=12); 125 signs; 25 of 27 cipher words (92.6%): read, short-text floor

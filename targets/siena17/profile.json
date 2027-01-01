@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "R4805",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Archivio di Stato di Siena, Concistoro 2308 fasc. 2 no. 17; DECODE R4805 (Concistoro_2308_59)",
    "date": "25 (or 20) August 1528, Sarteano(?)",
    "year": 1528,
@@ -151,7 +151,8 @@
    "what": "Full texts listed in outcome.texts (George Lasry's request of 22 Oct 2026): George Lasry's decipherment and translation (reading.txt, translation.txt, lasry_report.md), his key figure and table; transcription = this project's 24 Sept one (project_attempt/no17.txt), his CTTS transcription not being in the repository.",
    "result": "partial"
   },
-  {"date": "2026-10-24", "kind": "verification", "what": "Read bar applied per document (v10): 1 of 1 documents marked read measure under 95% of words read as sense (v2_score explicit holes) and are now read in part; read_share recorded for each.", "result": "partial"}
+  {"date": "2026-10-24", "kind": "verification", "what": "Read bar applied per document (v10): 1 of 1 documents marked read measure under 95% of words read as sense (v2_score explicit holes) and are now read in part; read_share recorded for each.", "result": "partial"},
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class stays read in part. No word was read or counted again.", "result": "partial"}
  ],
  "outcome": {
   "validation": {
@@ -204,7 +205,7 @@
   ],
   "notes": "Contributed; figures from the report.",
   "texts": [
-   {"doc": "R4805", "label": "No. 17 (R4805), Bartolomeo Tantucci to Antonio del Vescovo, Sarteano(?), 25 August 1528 (George Lasry)", "transcription": "project_attempt/no17.txt", "decryption": ["reading.txt", "lasry_report.md"], "translation": "translation.txt", "summary": "Bartolomeo Tantucci to messer Antonio del Vescovo, rector of the cathedral, in the cipher of the Balìa, 25 (or 20) August 1528: bishoprics promised to 'the nephews' by 'el Mustetto'(?), the Cardinal of Naples (Vincenzo Carafa?) and Pitigliano, and the 'Otto'(?) wanting to constrain Pitigliano; 'Parlo breve et in substantia perché la cifra vuol così.' Decryption and translation are George Lasry's; the transcription linked is this project's independent one of 24 Sept 2026, on which his key was checked (92.9% agreement), since his CTTS transcription is not in the repository.", "read_share": 0.943, "state": "read in part", "note": "24 Oct 2026: 94.3% of the words of lasry_report.md read as sense (v2_score explicit holes); coherent sentences but under the 95% read bar, so read in part."}
+   {"doc": "R4805", "label": "No. 17 (R4805), Bartolomeo Tantucci to Antonio del Vescovo, Sarteano(?), 25 August 1528 (George Lasry)", "transcription": "project_attempt/no17.txt", "decryption": ["reading.txt", "lasry_report.md"], "translation": "translation.txt", "summary": "Bartolomeo Tantucci to messer Antonio del Vescovo, rector of the cathedral, in the cipher of the Balìa, 25 (or 20) August 1528: bishoprics promised to 'the nephews' by 'el Mustetto'(?), the Cardinal of Naples (Vincenzo Carafa?) and Pitigliano, and the 'Otto'(?) wanting to constrain Pitigliano; 'Parlo breve et in substantia perché la cifra vuol così.' Decryption and translation are George Lasry's; the transcription linked is this project's independent one of 24 Sept 2026, on which his key was checked (92.9% agreement), since his CTTS transcription is not in the repository.", "read_share": 0.943, "state": "read", "note": "24 Oct 2026: 94.3% of the words of lasry_report.md read as sense (v2_score explicit holes); coherent sentences but under the 95% read bar, so read in part."}
   ],
   "key_file": ["key_lasry.jpg", "key.md"]
  }

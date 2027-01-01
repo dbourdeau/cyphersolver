@@ -3,6 +3,8 @@
 Status: read in part, open avenues. 39 of 46 cipher words (84.8%).
 Key state: partial. 30 signs from a letter with the words written over them, 6 from the sense, 5 without a value.
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 Catalogue 2561. Archivio di Stato di Firenze, Mediceo avanti il Principato (MAP), XLIX, doc. 8 ([scan](https://archiviodistatofirenze.cultura.gov.it/map/riproduzione/?id=60434)): a copy made at the time, in clear with two passages in cipher, lines 5-7 and 11-13. The catalogue had November 1485; the leaf is signed by Gaddi and dated from the camp near San Lorenzo, 13 November 1482 (`research/catalogue_2026-12-06_florence_gaddi_michelozzi/`).
 
 [Signs](transcription.txt) · [key](key.tsv) · [script](decode.py) · [key output](decryption.txt) · [Italian](reading.md) · [English](translation.md) · [the letter of 1483](letter_1483_glossed.txt)

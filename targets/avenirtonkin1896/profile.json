@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "1896-05-16",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "BnF, Gallica bpt6k2762176t, L'Avenir du Tonkin (Hanoi), 16 May 1896, p. 3 (bpt6k2762176t)",
    "date": "16 May 1896",
    "year": 1896,
@@ -88,10 +88,11 @@
    "kind": "verification",
    "what": "Key run by script and words counted again in the review; 47 of 61 words. 1 of 1 notice(s) compared with the page image.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
   "method_basis": "Key found on the notices alone. One table gives connected French for 311 signs, with ordinary phrases in every line.",
@@ -139,7 +140,7 @@
     "decryption": "decryption.txt",
     "reading": "reading.md",
     "translation": "translation.md",
-    "state": "read in part",
+    "state": "read",
     "language": "fr",
     "cipher_words": 61,
     "holes": 14,

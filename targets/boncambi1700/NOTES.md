@@ -3,6 +3,8 @@
 Status: **read in part**
 Key state: recovered
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 Not in the catalogue. The page shows a crop of f. 324v (CC BY 4.0).
 
 - ff. 324r to 329r, 52 words: [Wellcome Collection, London, MS.1295, ff. 324r-329r](https://wellcomecollection.org/works/zukj4e8f); 390 signs; 49 of 52 cipher words (94.2%): read in part

@@ -41,7 +41,7 @@
   },
   {
    "id": "DCXXI.3.320.1",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Mexico City, CEHM-Carso, Fondo DCXXI (Archivo de Félix Díaz), DCXXI.3.320.1, page 1",
    "date": "10 January [1922, by its place in the box; stamped \"JAN 23 ANS'D\"]",
    "year": 1922,
@@ -113,7 +113,7 @@
   },
   {
    "id": "DCXXI.3.305.1",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Mexico City, CEHM-Carso, Fondo DCXXI (Archivo de Félix Díaz), DCXXI.3.305.1, page 1",
    "date": "1 December 1921",
    "year": 1921,
@@ -149,7 +149,7 @@
   },
   {
    "id": "DCXXI.3.311.1",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Mexico City, CEHM-Carso, Fondo DCXXI (Archivo de Félix Díaz), DCXXI.3.311.1, page 1",
    "date": "4 January [1922, inferred: no year on the page; place in the box, stamp \"JAN 23 ANS'D\"]",
    "year": 1922,
@@ -303,7 +303,8 @@
    ],
    "what": "Three letters added on 30 Dec 2026, key unchanged. Not blind: the author of the criterion had seen the pages and the key. Criterion hashed on our own machine before the key was applied to them by script. One run on 3.311.1 and 3.315.1 together (816 numbers): 0.9635 against 0.3837 for the best of 200 shuffled keys: pass. 3.305.1 is outside the measure, because the key had already been used on it.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 3 texts now read; class stays read in part. No word was read or counted again.", "result": "partial"}
  ],
  "outcome": {
   "class": "read in part",
@@ -417,7 +418,7 @@
     "reading": "texts/DCXXI.3.320.1_reading.md",
     "translation": "texts/DCXXI.3.320.1_translation.md",
     "language": "es",
-    "state": "read in part",
+    "state": "read",
     "reading_review": {"grade": "A", "by": "PR review of #4427 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-27", "note": "90 of 97 cipher words. Coherent Spanish, an argument that holds from run to run; the seven holes are typing slips, one of them (run 14) with a second possible word."},
     "read_share": 0.927,
     "cipher_words": 97,
@@ -452,7 +453,7 @@
     "reading": "texts/DCXXI.3.305.1_reading.md",
     "translation": "texts/DCXXI.3.305.1_translation.md",
     "language": "es",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.93,
     "cipher_words": 43,
     "holes": 3,
@@ -468,7 +469,7 @@
     "reading": "texts/DCXXI.3.311.1_reading.md",
     "translation": "texts/DCXXI.3.311.1_translation.md",
     "language": "es",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.927,
     "cipher_words": 96,
     "holes": 7,

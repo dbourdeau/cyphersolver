@@ -3,6 +3,8 @@
 Status: **read in part**. 2,237 of 2,310 groups (96.8%). Twelve telegrams are read (95% or more); the telegram of image 68 is read in part, 54 of 57 groups (94.7%).
 Solved by Andrew Sabo with Claude agents (issue #3885, 25-26 December 2026), from George Lasry's transcriptions, his description of the code and his first 56 values. Brice Dudout made a second key as a check (PR #4045). George Lasry approved the publication on 26 December 2026.
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 ## The code
 
 Four figures for one character, sent run together in groups of five. The code is the public Chinese telegraph code with rare characters left out and the blocks of the radicals moved to other places. Inside a block the order stays. There is no further encipherment. This was found and described by George Lasry: [Chinese secret code B](https://www.ww1ciphers.com/code/chinese-secret-code-b).

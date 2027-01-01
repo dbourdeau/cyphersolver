@@ -8,6 +8,8 @@ rebuilt in `targets/murguia1914/` from the contemporary pencil decipherment of L
 before this sheet was decrypted and is copied unchanged into this folder (`key_frozen.tsv`). 52 of the 61 coded
 words are verbatim from the signs (85.2%), under the 95% bar.
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 ## Document
 
 CEHM-Carso (Centro de Estudios de Historia de México, Fundación Carlos Slim), Fondo LXVIII-1, LXVIII-1.23.3165.1,

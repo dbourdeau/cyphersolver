@@ -2,6 +2,8 @@
 
 Status: read in part. 87 of 99 cipher words come straight from the key (87.9%). The other 12 have a slip on the sheet; their sense is clear, but the only copy does not give the right numbers.
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 Earlier key: Daniel Bourdeau recovered this key from the ciphertext on 27 December 2026 and noted a short draft reading (catalogue #13015, `vetting.key_held`). The key and the full reading here were made independently; this is not the first break.
 
 ## Identification

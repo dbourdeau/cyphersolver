@@ -31,7 +31,7 @@
     "image_quality": "good",
     "notes": "150 = lines A1-A6 of tokens.txt without the bar (265 over both letters). Nine signs of both letters corrected on the scans on 25 Dec 2026 (issue #3866)."
    },
-   "read": "read in part"
+   "read": "read"
   },
   {
    "id": "fr3082_f42",
@@ -61,7 +61,7 @@
     "image_quality": "good",
     "notes": "115 = lines B1-B5 of tokens.txt."
    },
-   "read": "read in part"
+   "read": "read"
   }
  ],
  "system": {
@@ -225,7 +225,8 @@
   {"date": "2026-11-16", "kind": "verification", "what": "Read share recounted over cipher words only (README Conventions, 16 Nov 2026), holes by words, the cipher stretches as each reading's header names them. B (fr3082_f42): 0.952 -> 0.875 (28/32; [?]en, ruina[r], f[?], rovi[n]are), read -> read in part. A (fr3070_f81): 0.915 -> 0.778 (28/36), read in part already. Target read in part unchanged; fraction_read 0.928 (245/264 signs, measure.py) is a sign count and is kept.", "result": "worked"},
   {"date": "2026-11-29", "kind": "verification", "technique": ["other"], "what": "Blind shape check by a human (Brice Dudout), plate rangone1530-2911, 3/3 controls; rule hashed before the vignettes (REGLE-SELECTION.md sha256 6aeea7fc6a7e4518b2da57060d58e266faa36d754fa864869cb6529971551b02), Gallica natives only. Conclusive: A1 blotted star = the p sign (S -> A; the 'me' conjecture falls, '[y p] de' is no word), A6 straight X = N (s) ('la [xo]ison', no word), B4 sign after xi = the c (u) of 'ruina', not the f of A4 ('il [u] da', no word). y (x2) and xo answered 'another shape': signs of their own. B3 a not conclusive. Applied to cipher.txt/tokens.txt with the key unchanged; measure.py: 245/264 unchanged, no word gained.", "result": "partial"},
   {"date": "2026-12-14", "kind": "verification", "technique": ["manual reconstruction"], "what": "B1-B5 of fr. 3082 f. 42r (115 signs) compared with cipher.txt: same except two knot positions (B4.14, B4.29) against U, and B4.22 (c here, a loop for him, not settled); validation.tsv regenerated (three stale signs) and docs/_validate.py rerun, verdict pass; the knot against U question left open for a person's shape check; no new key value (issue #2239, Craig Vander Galien, an AI-assisted check by his own account; not counted as a second human reader).", "result": "partial"},
-  {"date": "2026-12-25", "kind": "verification", "technique": ["manual reconstruction"], "what": "Every sign of both letters compared with the Gallica scans by Jacob Houtrouw with Claude (issue #3866, not blind): 255 of 264 signs stand, nine places corrected. 'instancia'; 'le mie' falls for 'l'e c[h]i e'; 'di roui[n]are'; 's'ho'. Signs Th, oc, d, E2 withdrawn, U2 = a added, Q and c2 open. The review looked at the nine places on the same scans and agrees. measure.py: 243 of 265 (91.7%); by cipher words 27 of 36 and 28 of 32.", "result": "partial"}
+  {"date": "2026-12-25", "kind": "verification", "technique": ["manual reconstruction"], "what": "Every sign of both letters compared with the Gallica scans by Jacob Houtrouw with Claude (issue #3866, not blind): 255 of 264 signs stand, nine places corrected. 'instancia'; 'le mie' falls for 'l'e c[h]i e'; 'di roui[n]are'; 's'ho'. Signs Th, oc, d, E2 withdrawn, U2 = a added, Q and c2 open. The review looked at the nine places on the same scans and agrees. measure.py: 243 of 265 (91.7%); by cipher words 27 of 36 and 28 of 32.", "result": "partial"},
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 2 texts now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {"validation": {"date": "2026-12-25", "model": "it-cinquecento", "file": "validation.tsv", "tokens": 259, "types": 47, "tokens_per_type": 5.51, "score": -2.151, "nulls": {"random keys": {"n": 200, "mean": -3.927, "sd": 0.268, "max": -3.359, "z": 6.6, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -2.511, "sd": 0.066, "max": -2.402, "z": 5.5, "p": 0.1429}}, "power": -2.44, "verdict": "pass", "notes": "claimed per-occurrence score -2.065; polyphony 0.012; 6 unread tokens left out; rerun after the nine corrections of issue #3866 (14 Dec 2026: 260 tokens, score -2.193, same verdict)"}, 
   "method": "key recovered from ciphertext-only",
@@ -235,7 +236,7 @@
    "key recovered",
    "catalogue correction"
   ],
-  "class": "read in part",
+  "class": "read",
   "fraction_read": 0.917,
   "grades": "unknown",
   "verification": ["historical consistency", "statistical test"],
@@ -294,7 +295,7 @@
      "date": "2026-12-25",
      "note": "A1 to A5 build Italian sentences with one-sign holes; 'there is one who is very ill satisfied with him' replaces the older 'le mie'. The last clause (A6, 12 signs) still does not read."
     },
-    "state": "read in part",
+    "state": "read",
     "language": "it",
     "reading": "fr3070_f81_reading.md",
     "translation": "fr3070_f81_en.md",
@@ -316,7 +317,7 @@
      "date": "2026-12-25",
      "note": "B1 to B5 build Italian sentences with two open signs (de [?]en, il [?] di roui[n]are); 's'ho una pratica' makes the last clause a condition."
     },
-    "state": "read in part",
+    "state": "read",
     "language": "it",
     "reading": "fr3082_f42_reading.md",
     "translation": "fr3082_f42_en.md",

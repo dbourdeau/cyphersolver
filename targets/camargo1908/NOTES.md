@@ -2,6 +2,8 @@
 
 Status: read in part (33 of 39 cipher words; write-up docs/camargo1908.html, 31 December 2026)
 
+Class since 1 Jan 2027: still **read in part**. 85% is over the 75% bar of README Conventions, but the held-out test of the key missed its criterion, and a target whose own key test failed is not raised.
+
 **State until 31 December 2026: decoded, not read (no reading_review).** The count in use is 33 of 39: every word that the regular table gives as the form spells it, *guerero* and *atisando* included; *que*, *han* and *veinticinco* use numbers that do not fit the table and are left out, though the key file gives them. The older count: 34 of 39 cipher words come from the key without a slip (87.2%); the five others have one wrong number each and are read from the sense (the table below counts them as sure). The held-out test **did not meet** its criterion (0.825; best of 200 shuffled keys 0.550). No person has checked the images or the reading.
 
 ## The documents

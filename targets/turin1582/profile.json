@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "letter",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Paris, BnF, Français 15566, f. 50r",
    "date": "3 October 1582",
    "year": 1582,
@@ -124,10 +124,11 @@
    "what": "Statistical validation (docs/_validate.py): 383 tokens, 29 types, fr-1600-letters: reading -2.203 per letter; random keys -4.615 (z 6.8); key annealed onto shuffled ciphertext best -3.023 (z 16.8); annealer on the real text -2.203. Verdict: pass.",
    "result": "worked"
   },
-  {"date": "2026-12-29", "kind": "verification", "what": "Blind copy of cipher lines 6 to 11 by a Claude agent for Brice Dudout (issue #4988): 155 of 156 signs agree. New word division grant esprense proposed for GRANTES PRENSE. No key value or count changed.", "result": "worked"}
+  {"date": "2026-12-29", "kind": "verification", "what": "Blind copy of cipher lines 6 to 11 by a Claude agent for Brice Dudout (issue #4988): 155 of 156 signs agree. New word division grant esprense proposed for GRANTES PRENSE. No key value or count changed.", "result": "worked"},
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
   "key_file": "key.tsv",
   "method": "key recovered from ciphertext-only",
@@ -210,7 +211,7 @@
     "reading": "reading.md",
     "translation": "translation.md",
     "language": "fr",
-    "state": "read in part",
+    "state": "read",
     "cipher_words": 79,
     "holes": 9,
     "read_share": 0.886,

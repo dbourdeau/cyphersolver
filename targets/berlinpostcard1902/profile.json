@@ -28,7 +28,7 @@
         "source": "https://api.hcportal.eu/media/2769/cpc_1902-11-29_DE_Berlin_DE_Berlin__pic.jpg",
         "image_quality": "fair"
       },
-      "read": "read in part"
+      "read": "read"
     }
   ],
   "system": {
@@ -110,7 +110,8 @@
       "kind": "reading",
       "what": "Compared row 11 group 4 against all L (m) and H signs on the scan; read final L = m (Ephraem), giving two independent word families for H = p (Kanalpenner, Ephraem) and F = k (Kanalpenner, komme) and reaching 35 of 41 exact words.",
       "result": "partial"
-    }
+    },
+    {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
   ],
   "outcome": {
     "validation": {
@@ -143,7 +144,7 @@
       "verdict": "pass",
       "notes": "claimed per-occurrence score -2.106; polyphony 0.0; 6 unread tokens left out; annealer on the real text from random keys reached -2.106"
     },
-    "class": "read in part",
+    "class": "read",
     "method": "key recovered from ciphertext-only",
     "method_basis": "An initial German sign key was inferred from the cipher rows and compared with a ciphertext-only annealing search.",
     "key": "partial",
@@ -195,7 +196,7 @@
         "reading": "reading.md",
         "translation": "translation.md",
         "language": "de",
-        "state": "read in part",
+        "state": "read",
         "summary": "The writer asks about a Wannsee card, says he will meet his sweetheart that evening, asks after the recipient's wife, and signs off as Ephraem.",
         "read_share": 0.8536585365853658,
         "reading_review": {

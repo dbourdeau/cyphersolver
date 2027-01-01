@@ -3,6 +3,8 @@
 Status: **read in part**
 Key state: recovered
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 Not in the catalogue. Le Journal (Paris), personal notices, BnF JOD-220. No image is kept here.
 
 - 21 October 1901, Ban., p. 6: [bpt6k76242270](https://gallica.bnf.fr/ark:/12148/bpt6k76242270/f6.item); 124 signs; 26 of 27 cipher words read (96.3%): read

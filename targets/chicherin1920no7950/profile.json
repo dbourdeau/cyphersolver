@@ -5,7 +5,7 @@
   "documents": [
     {
       "id": "6705",
-      "read": "read in part",
+      "read": "read",
       "shelfmark": "Central Military Archive of the Military Historical Bureau, Warsaw, Polish High Command Division II, I.301.8.660 part 6, ff. 836–837, PDF pp. 136–137 upper",
       "date": "5 November 1920",
       "year": 1920,
@@ -52,10 +52,11 @@
     {"date": "2026-12-12", "kind": "solver", "result": "partial", "technique": ["simulated annealing", "language-model scoring"], "what": "Fitted a provisional width-26 order to the corrected scan with two short-group masks and one fitted end mask. The 523-slot screen and early padding attempts are preserved."},
     {"date": "2026-12-12", "kind": "control", "result": "worked", "what": "Reproduced all 160 saved trial rows in two offline rebuilds. The selected historical fit scores 1.16341074 per position and the strongest of 39 matched retrospective shuffles scores −0.01252059."},
     {"date": "2026-12-12", "kind": "reading", "result": "partial", "what": "Froze the provisional Russian reading and English translation before historical checks. The preferred segmentation has 61 exact lexical forms of 76. Fifty-two survive both sets of near fits."},
-    {"date": "2026-12-25", "kind": "control", "result": "worked", "technique": ["statistical test"], "what": "Feng-Yi (Hamilton) Wang (PR #3905): the fixed order against 5,000 random orders of 26 columns, scored by the share of 58 common Russian letter pairs (control.py): 0.40698 against 0.24488 +/- 0.01771, z = +9.15, 0 of 5,000."}
+    {"date": "2026-12-25", "kind": "control", "result": "worked", "technique": ["statistical test"], "what": "Feng-Yi (Hamilton) Wang (PR #3905): the fixed order against 5,000 random orders of 26 columns, scored by the share of 58 common Russian letter pairs (control.py): 0.40698 against 0.24488 +/- 0.01771, z = +9.15, 0 of 5,000."},
+    {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
   ],
   "outcome": {
-    "class": "read in part",
+    "class": "read",
     "key": "recovered",
     "method": "key recovered from ciphertext-only",
     "method_basis": "The provisional 26-column rank and missing-slot arrangement were selected with a general Russian transliteration score using this cipher. The Russian and English interpretations were frozen after fitting.",
@@ -95,7 +96,7 @@
         "doc": "6705",
         "label": "Chicherin to Kopp, SALAMBO 7950",
         "language": "ru",
-        "state": "read in part",
+        "state": "read",
         "read_share": 0.803,
         "cipher_words": 76,
         "holes": 15,

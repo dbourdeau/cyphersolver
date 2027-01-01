@@ -2,6 +2,8 @@
 
 Status: read in part (16 Nov 2026, recounted over sure cipher words: 1,184 of 1,430, 82.8%; 19 Nov 2026, after blind sign sheet D on letter 3: 1,192 of 1,430, 83.4%; all four pieces under 95%; the contributor's figures that follow count probable words as read and leave the nomenclator signs out; Brice Dudout, 4 Nov 2026; letters 1 and 5 and the postscript of fol. 53r read, 97.2% or more; letter 3 read in part, 92.6% certain + probable, 96.3% with restored; all four pieces (19 Nov 2026): 1388 cipher words, 1192 certain, 146 probable, 25 restored, 25 unresolved; 96.4% certain + probable, 98.2% with restored; nomenclator signs unresolved, in brackets; prior-work checks still open, see below).
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 Contributed by Brice Dudout (Europe chiffrée), with Claude Opus 5.5 agents. Catalogue entry no. 566 (your Archivportal-D sweep).
 To be published on: https://bdudout.github.io/europe-chiffree/en/documents.html#nassau-1620
 No images are included: the HHStAW scans were used for research only.

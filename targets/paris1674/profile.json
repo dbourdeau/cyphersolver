@@ -142,7 +142,7 @@
     },
     {
       "id": "slip-0052",
-      "read": "read in part",
+      "read": "read",
       "shelfmark": "Nationaal Archief (The Hague), Raadpensionaris Fagel, NL-HaNA 3.01.18 inv. 417, scans 0052-0053, slip (undated; year estimated)",
       "year": 1674,
       "country": "Netherlands",
@@ -175,7 +175,7 @@
     },
     {
       "id": "slip-0074",
-      "read": "read in part",
+      "read": "read",
       "shelfmark": "Nationaal Archief (The Hague), Raadpensionaris Fagel, NL-HaNA 3.01.18 inv. 417, scans 0074-0075, slip (undated; year estimated)",
       "year": 1674,
       "country": "Netherlands",
@@ -390,7 +390,8 @@
       "kind": "verification",
       "what": "Slip 0076 counted again under #4889 with its clear text on scan 0067: 37 -> 48 of 49 cipher words; the first figure is by the key alone. Rule written before the script, not blind; no scan opened, no person has checked it (count_2026-12-31/).",
       "result": "worked"
-    }
+    },
+    {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 2 texts now read; class stays read in part. No word was read or counted again.", "result": "partial"}
   ],
   "outcome": {
     "class": "read in part",
@@ -535,7 +536,7 @@
         "reading": "reading_fr.md",
         "translation": "translation_en.md",
         "language": "fr",
-        "state": "read in part",
+        "state": "read",
         "cipher_markup": "*",
         "read_share": 0.7949,
         "cipher_words": 78,
@@ -557,7 +558,7 @@
         "reading": "reading_fr.md",
         "translation": "translation_en.md",
         "language": "fr",
-        "state": "read in part",
+        "state": "read",
         "cipher_markup": "*",
         "read_share": 0.8876,
         "cipher_words": 89,

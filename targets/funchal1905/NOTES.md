@@ -7,6 +7,8 @@ Reworked after the maintainers' review (31 Dec 2026), who identified the book an
 first version were this office's page numbering, not a second encipherment.
 New to the repository (issues, catalogue, leads, research and sweep records searched for the reference and DigitArq id, 30 Dec 2026).
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 Torre do Tombo, José Luciano de Castro papers, PT/TT/JLC/005/00083,
 [DigitArq](https://digitarq.arquivos.pt/documentDetails/366f4be5ae0c4519b3917395a06958bc): 49 images, 19 telegrams from the Civil
 Governor of Funchal (the Marquez; in 1906 his successors) to the Prime Minister José Luciano de Castro and other ministers. Scans

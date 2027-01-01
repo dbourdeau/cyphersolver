@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "FT 1328",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "NARA, RG 242, T1022, roll 2706, frame 667, FT 1328/51",
    "date": "16 February 1941",
    "year": 1941,
@@ -153,10 +153,11 @@
    "kind": "transcription",
    "what": "The finder looked again at two letters of FT 1328 on the master TIFF of frame 667, enlarged five times: the last letter of htze is an e and an o typed on the same place (the o fits the second KR); the second letter of jrge is r over z or x, not the v of sieben. Seen also on the master TIFF in the review. Nothing changes in the count.",
    "result": "failed"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
   "method_basis": "Wheels, plugs, middle ring and starts found from the letters of the two messages; the left ring and the choice of the right ring from the message key that FT 1340 spells out.",
@@ -213,7 +214,7 @@
    {
     "doc": "FT 1328",
     "label": "FT 1328, 13.45",
-    "state": "read in part",
+    "state": "read",
     "language": "de",
     "transcription": "transcription.txt",
     "decryption": "decryption.txt",

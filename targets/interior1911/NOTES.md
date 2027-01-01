@@ -3,6 +3,8 @@
 Status: read in part. 110 of 115 code groups (95.7%) by the strict count: groups that need a corrected figure, doubtful figures and open groups are holes.
 Key state: recovered. A printed code book of 1890 and one page rule.
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 Catalogue 11999, one key. Solved by Jacob Houtrouw (issue #3695).
 
 ## The telegrams

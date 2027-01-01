@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "1902-04-07",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "BnF JOD-220, Le Journal (Paris), 7 April 1902, p. 6, personal column (bpt6k7626658j)",
    "date": "7 April 1902",
    "year": 1902,
@@ -33,7 +33,7 @@
   },
   {
    "id": "1902-05-02",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "BnF JOD-220, Le Journal (Paris), 2 May 1902, p. 6, personal column (bpt6k7626683m)",
    "date": "2 May 1902",
    "year": 1902,
@@ -61,7 +61,7 @@
   },
   {
    "id": "1902-07-19",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "BnF JOD-220, Le Journal (Paris), 19 July 1902, personal column (bpt6k7626017j)",
    "date": "19 July 1902",
    "year": 1902,
@@ -89,7 +89,7 @@
   },
   {
    "id": "1902-08-10",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "BnF JOD-220, Le Journal (Paris), 10 August 1902, personal column (bpt6k76260394)",
    "date": "10 August 1902",
    "year": 1902,
@@ -174,10 +174,11 @@
    "kind": "verification",
    "what": "Key run by script: 272 of 303 cipher words. The notice of 2 May 1902 was compared with the BnF scan by an AI agent, and eight words were corrected: *gupv* (font), *nom.* (mil.), *sivuas* (retour), *Nisdo* (Merci), *kois* (hier), *eavsiguot* (autrefois), *fitehsihise* (désagrégera) and *cup* (bon). In the notice of 7 April *qipocmi* (pénible) was corrected. The doubled words *Est-ce votre sig. un peu brouillé* are on the sheet. The other two were not compared.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 4 texts now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
   "method_basis": "The five vowels move one place among themselves and the eighteen consonants one place among themselves; I stands for J. The rule has no free part and reads four long notices, 292 words.",
@@ -230,7 +231,7 @@
     "decryption": "decryption.txt",
     "reading": "reading.md",
     "translation": "translation.md",
-    "state": "read in part",
+    "state": "read",
     "language": "fr",
     "cipher_words": 31,
     "holes": 5,
@@ -251,7 +252,7 @@
     "decryption": "decryption.txt",
     "reading": "reading.md",
     "translation": "translation.md",
-    "state": "read in part",
+    "state": "read",
     "language": "fr",
     "cipher_words": 157,
     "holes": 15,
@@ -272,7 +273,7 @@
     "decryption": "decryption.txt",
     "reading": "reading.md",
     "translation": "translation.md",
-    "state": "read in part",
+    "state": "read",
     "language": "fr",
     "cipher_words": 70,
     "holes": 6,
@@ -293,7 +294,7 @@
     "decryption": "decryption.txt",
     "reading": "reading.md",
     "translation": "translation.md",
-    "state": "read in part",
+    "state": "read",
     "language": "fr",
     "cipher_words": 45,
     "holes": 5,

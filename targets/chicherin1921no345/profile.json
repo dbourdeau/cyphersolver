@@ -5,7 +5,7 @@
   "documents": [
     {
       "id": "caw-660-3-p55-cat9046",
-      "read": "read in part",
+      "read": "read",
       "shelfmark": "Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), I.301.8.660 part 3, PDF p. 55",
       "date": "1921-07-16",
       "year": 1921,
@@ -121,10 +121,11 @@
       "technique": [
         "statistical test"
       ]
-    }
+    },
+    {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
   ],
   "outcome": {
-    "class": "read in part",
+    "class": "read",
     "key": "not applicable",
     "method": "read with known key",
     "method_basis": "Uses Craig Vander Galien's frozen targets/swet1921/key.tsv substitution table unchanged together with 25-column SWET Order 097 permutation [1, 10, 16, 21, 2, 12, 4, 23, 11, 15, 24, 18, 3, 0, 5, 6, 13, 22, 7, 14, 17, 20, 8, 9, 19]; 42 of 53 cipher words are exact (79.25%, 207/210 scored pairs exact = 98.6%, 0.0% unmarked differences).",
@@ -200,7 +201,7 @@
         "reading": "reading.md",
         "translation": "translation.md",
         "language": "Russian",
-        "state": "read in part",
+        "state": "read",
     "reading_review": {"grade": "B", "by": "PR review of #3143 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-25", "note": "Connected text on coal and food for Petrograd. 42 of 53 words exact, the rest repaired in brackets."},
         "read_share": 0.792453,
         "cipher_words": 53,

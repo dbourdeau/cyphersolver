@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "cmxv-35-3464-1",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "CEHM-Carso, Fondo CMXV, CMXV.35.3464.1",
    "date": "2 August 1914",
    "year": 1914,
@@ -124,7 +124,8 @@
    ],
    "what": "Review: the distances of the eight values that were doubtful on 19 December, foretold from the 19 sure pairs, are wrong by 4 to 61 places of 87,397; random words of the same first letter reach at most 5 of 8 so near in 200,000 trials. The eight are taken as sure. The seven values chosen with the rule in view stay probable. 32 of 40 code words.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
   "validation": {
@@ -132,7 +133,7 @@
    "verdict": "pass",
    "notes": "Eight values posted as doubtful on 19 December, before the distance rule was known: their distances foretold from the 19 sure pairs are wrong by 4 to 61 places in a list of 87,397 words; random words of the same first letter give 0.3 of 8 on average and at most 5 of 8 in 200,000 trials. The seven newest values are not covered by this test."
   },
-  "class": "read in part",
+  "class": "read",
   "key": "partial",
   "method": "key recovered based on adjacent plaintext",
   "method_basis": "The clear words of the same telegram and the alphabetical order of the code.",
@@ -191,7 +192,7 @@
     "reading": "reading.md",
     "translation": "translation.md",
     "language": "es",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.8,
     "cipher_words": 40,
     "holes": 8,

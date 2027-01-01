@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "doc42",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Archivio di Stato di Firenze, Mediceo avanti il Principato (MAP), LXXIV, doc. 42, c. 90r",
    "date": "1492-08-03",
    "year": 1492,
@@ -175,10 +175,11 @@
    "kind": "verification",
    "what": "Key run by script and words counted again in the review; 39 of 45 words. Page images: We did not open the images of the archive in Florence, because its terms do not allow automatic access. The signs were compared with Malcolm McBratney’s blind copy of November 2026 (targets/milan1494/niccolini/blind): it agrees in nearly every sign; the differences that change a word are counted as holes.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
   "method": "key recovered based on adjacent plaintext",
   "method_basis": "Key built by the contributor from words that Niccolini’s own letter MAP LXXIV doc. 72 has written over the signs, and compared by the contributor with the key sheet MAP LXXII doc. 183.",
@@ -256,7 +257,7 @@
     "decryption": "decryption.txt",
     "reading": "reading.md",
     "translation": "translation.md",
-    "state": "read in part",
+    "state": "read",
     "language": "it",
     "cipher_words": 30,
     "holes": 4,

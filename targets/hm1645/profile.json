@@ -37,7 +37,7 @@
   },
   {
    "id": "R790",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "TNA SP 106/10 ff. 230-232 (DECODE R790)",
    "date": "22 Sept 1645",
    "year": 1645,
@@ -69,7 +69,7 @@
   },
   {
    "id": "R923",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "TNA SP 106/10 ff. 233-234 (DECODE R923)",
    "date": "29 Sept 1645",
    "year": 1645,
@@ -186,7 +186,8 @@
   {"date": "2026-10-22", "kind": "reading", "technique": ["language-model scoring"], "what": "Coordinator's correction: the three readings rewritten in the figures' own spelling (one-figure slips as written), the modern-spelling text kept only as the _en.md files. Re-aligned with the decode: 0.992, 0.995, 0.984 of each reading carried; clean-sentence share on the bodies 0.645, 0.542, 0.52 (modern spelling 0.841, 0.792, 0.84): the drop is the modern word list's artefact on period spellings; all three kept read.", "result": "worked"},
   {"date": "2026-10-24", "kind": "verification", "what": "Read bar applied per document (v10): 2 of 3 documents marked read measure under 95% of words read as sense (v2_score explicit holes) and are now read in part; read_share recorded for each.", "result": "partial"},
   {"date": "2026-11-14", "kind": "verification", "what": "Full-texts pass: outcome.key_file was not set although the contribution includes 'key extended or corrected'. Listed texts/hm1645_codes.tsv, the project's own key work of 22 Oct 2026 (the two corrected values 292 = by and 435 = next, and the nomenclator values proposed from the codebook's alphabetical bands). George Lasry's base key 'TNA SP 106' is a DECODE record file (DOC_R785_D3059) and is not copied into the repository.", "result": "worked"},
-  {"date": "2026-12-26", "kind": "literature search", "what": "Joshua Farrow (issue #4011) found the three letters in print: Anthony Adolph (ed.), The Collected Letters of Henry Jermyn, Earl of St Alban (PDF, 2023), pp. 33-36, https://anthonyadolph.co.uk/wp-content/uploads/2023/07/The-Collected-Letters-of-Jermyn.pdf, whose source notes give Sheila Richards's decipherments (Secret Writing in the Public Records, 1974). The PDF was opened and pp. 33-36 compared with texts/: the same three letters, headed Jermyn to Lord Digby. 120 is Lord Digby, not a signature; f. 215 continues f. 214; the lines signed A Cowley close another letter (15 Sept, no. 8); 24 of the 28 open three-figure numbers have a word in the print (texts/hm1645_print_values.tsv). Richards 1974 not seen.", "result": "worked"}
+  {"date": "2026-12-26", "kind": "literature search", "what": "Joshua Farrow (issue #4011) found the three letters in print: Anthony Adolph (ed.), The Collected Letters of Henry Jermyn, Earl of St Alban (PDF, 2023), pp. 33-36, https://anthonyadolph.co.uk/wp-content/uploads/2023/07/The-Collected-Letters-of-Jermyn.pdf, whose source notes give Sheila Richards's decipherments (Secret Writing in the Public Records, 1974). The PDF was opened and pp. 33-36 compared with texts/: the same three letters, headed Jermyn to Lord Digby. 120 is Lord Digby, not a signature; f. 215 continues f. 214; the lines signed A Cowley close another letter (15 Sept, no. 8); 24 of the 28 open three-figure numbers have a word in the print (texts/hm1645_print_values.tsv). Richards 1974 not seen.", "result": "worked"},
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 2 texts now read; class stays already solved. No word was read or counted again.", "result": "partial"}
  ],
  "outcome": {
   "method": "read from existing decipherment",
@@ -269,7 +270,7 @@
     "decryption": "https://de-crypt.org/decrypt-web/RecordsView/790",
     "summary": "Henry Jermyn at St Germain to Lord Digby, 22 September 1645, on the penal laws and Sir Kenelm Digby at Rome; in English, in Lasry's 'TNA SP 106' key.",
     "language": "en",
-    "state": "read in part",
+    "state": "read",
     "reading": "texts/R790_reading.md",
     "translation": "texts/R790_en.md",
     "reading_review": {
@@ -288,7 +289,7 @@
     "decryption": "https://de-crypt.org/decrypt-web/RecordsView/923",
     "summary": "Henry Jermyn at St Germains to Lord Digby, 29 September 1645, on the Duke of Lorraine's 'little remote hopes'; in English, in Lasry's 'TNA SP 106' key.",
     "language": "en",
-    "state": "read in part",
+    "state": "read",
     "reading": "texts/R923_reading.md",
     "translation": "texts/R923_en.md",
     "reading_review": {

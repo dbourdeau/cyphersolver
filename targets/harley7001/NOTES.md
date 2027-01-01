@@ -1,5 +1,7 @@
 # Robert Reade (Paris) to his cousin, 19 April 1641 (BL Harley MS 7001 ff. 148-149; DECODE R7766)
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 Catalogue entry 136 "... (Paris) to unknown recipient", 19 Apr 1641 (rule-scored, class C). Worked 22 Sept 2026.
 Outcome: read in part.
 - 89.8% of the cipher tokens (193 of 215) are read from values on the key.

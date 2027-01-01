@@ -2,6 +2,8 @@
 
 Status: read in part (key recovered; every open piece blocked from outside)
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 - Paris, Bibliotheque nationale de France, Arabe 1224 (Thevenot 210; Regius 691.6; Ancien fonds arabe 340), 243 ff., 155 x 110 mm, paper with
   anchor watermarks compared with the end of the 16th century; "Western script, probably of Morisco origin"; pieces "to which a magical value
   is given". The catalogue notice says nothing of a cipher. Gallica btv1b110011247 (from microfilm), one opening per view: the left page of

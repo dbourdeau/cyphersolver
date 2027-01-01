@@ -1,5 +1,7 @@
 # Ignacio L. Pesqueira to Álvaro Obregón: two telegrams in the CEED table, May 1916
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 **Read in part.** 2 telegrams of Pesqueira’s own telegrams, all in one four-row table, CEED. 25 of 30 cipher words are read (83.3%); the 5 holes are listed with their blockers under Remaining gaps.
 
 | Telegram | Date | From → to | Cipher words | Holes | Read | English |

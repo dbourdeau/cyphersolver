@@ -10,6 +10,8 @@ Biblioteca Estense Universitaria, Modena, Autografoteca Campori, Lettera G, Gonz
 |---|---|---|---|---|---|
 | read in part | 198 | 172 (86.9%) | 172 (86.9%) | 17 | 9 |
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 A and C are equal because no word carries a marked repair: where a group fails, the word is printed as a proposal and left out. Code group 104 (che) counts as sense in both. The 95% bar is not met. Per page in `repairs_numbers.md`; the counts are from `scripts/check_marks.py numbers`. They cover number words only.
 
 An earlier claim of 105 of 132 (80%) held only for what had then been transcribed. All number lines on cc. 20r, 21r and 22v are now transcribed from native-size tiles. Low-resolution views of cc. 3r, 4v, 11v, 12r, 20v, 21v and 23v show no numbers; c. 12v was not viewed.

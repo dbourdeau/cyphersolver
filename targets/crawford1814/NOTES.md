@@ -1,5 +1,7 @@
 # William H. Crawford to James Monroe, Paris, 5 Nov 1814 ("Despatch No 33-2, Private"): a coded letter in WE025
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 Contributed by Andrew Beling, with AI agents, 15 November 2026. Status: read in part: 223 of 246 words of the coded
 passages (90.7%) read as the key gives them, under the 95% bar; nine groups supplied from the sense (section 3). No
 printed text or period decipherment of the coded part was found (section 5).

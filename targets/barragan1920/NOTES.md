@@ -1,5 +1,7 @@
 # barragan1920: General Juan Barragán, Mexico City, to General Fortunato Maycotte, 15 April 1920, "clave uno veinte"
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 FAPECFT, Archivo Fernando Torreblanca, Fondo Álvaro Obregón, movimiento revolucionario de 1920, fols. 15-17 (UNM fapecft item 5841) (catalogue 11825). The scans are linked, not copied.
 
 **Read in part.** 58 of 72 cipher words are sure (81 %).

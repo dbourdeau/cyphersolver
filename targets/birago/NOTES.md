@@ -3,6 +3,8 @@
 Status: read in part, 25 December 2026. Solved by fvs274 with Claude (Anthropic), issue #3692. 13 November: 76 of 83 words (91.6%), read in part. 8 January: 101 of 106 (95.3%), read. Together 177 of 189 (93.7%).
 Method: key recovered from ciphertext-only.
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 | letter | place | words | holes | state |
 |---|---|---|---|---|
 | 13 November 1571 | BnF fr. 3251 f. 119r, [view 120](https://gallica.bnf.fr/ark:/12148/btv1b9060248g/f120.item) | 83 | 7 | read in part |

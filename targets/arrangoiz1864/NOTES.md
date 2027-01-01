@@ -3,6 +3,8 @@
 Status: read in part. 14 of 17 cipher words (82.4%). Every hole is blocked from outside.
 Key state: a book cipher, key recovered here for 36 of 41 signs, the book unknown.
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 The sense of the ciphered passage is whole. What is missing is one short word before *Emperor*, a name cut down to its initial, and one letter of a probable *la*.
 
 A note from Aguilar to a third envoy, José Manuel Hidalgo, of the same year and from the same papers, is in another key, a syllable code: see [aguilar1864](../aguilar1864/NOTES.md).

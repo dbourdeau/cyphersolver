@@ -31,7 +31,7 @@
     "image_quality": "good",
     "notes": "14 Nov 2026: 13 cipher lines transcribed sign by sign (texts/gramont1530_transcription.txt), 536 signs = 552 tokens by --measure --drop-first less 16 separator marks; a single AI transcription, not checked by a person. The first reading (18 Sept) counted 14 lines and kept no alias file."
    },
-   "read": "read in part"
+   "read": "read"
   },
   {
    "id": "fr2980no21",
@@ -61,7 +61,7 @@
     "image_quality": "good",
     "notes": "14 cipher lines. Two AI readers (Claude) without the key, a third for the differences. The clear opening is not transcribed."
    },
-   "read": "read in part"
+   "read": "read"
   },
   {
    "id": "fr2980no22",
@@ -91,7 +91,7 @@
     "image_quality": "good",
     "notes": "55 cipher lines. Two AI readers (Claude) without the key, a third for the differences."
    },
-   "read": "read in part"
+   "read": "read"
   }
  ],
  "system": {
@@ -265,7 +265,8 @@
    "kind": "verification",
    "what": "Brice Dudout compared the five doubted signs of no. 21 with sample shapes, without seeing the reading; rule hashed before, four of four controls right. baille, tout and a now count as read; for fondement and lui no shape was chosen and they stay holes. No. 21: 125 of 132 cipher words, before 122.",
    "result": "partial"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 2 texts now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
   "method": "read with known key",
@@ -274,7 +275,7 @@
    "transcription",
    "key extended or corrected"
   ],
-  "class": "read in part",
+  "class": "read",
   "fraction_read": 0.911,
   "fraction_read_method": "measured",
   "fraction_read_source": "Three letters in words: 743 of 816 (fr. 3071 no. 7, 235 of 245; fr. 2980 no. 21, 125 of 132; no. 22, 383 of 439). In signs, fr. 3071 no. 7 alone, texts/gramont1530_decode.md: 532 of the 536 transcribed cipher signs decode to a letter or word that reads in its sentence (4 signs without a value: ʃʃ, Z̄, #, ▣); 14 Nov 2026. The 18 Sept figure was an estimate of about 85 %.",
@@ -396,7 +397,7 @@
     "read_share": 0.947,
     "cipher_words": 132,
     "holes": 7,
-    "state": "read in part"
+    "state": "read"
    },
    {
     "doc": "fr2980no22",
@@ -412,7 +413,7 @@
     "read_share": 0.872,
     "cipher_words": 439,
     "holes": 56,
-    "state": "read in part"
+    "state": "read"
    }
   ],
   "key_file": [

@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "estado1153-v075",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "AHN, ESTADO,1153 (PARES 2210540), image 075",
    "date": "January-February 1646",
    "year": 1646,
@@ -40,7 +40,7 @@
   },
   {
    "id": "osuna-ct8-d2",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "AHNOB, OSUNA,CT.8,D.2, f. 1r (PARES 3939457, image 6270586; docket image 6270585); catalogue 4183",
    "date": "9 March 1648",
    "year": 1648,
@@ -238,10 +238,11 @@
    "kind": "sibling key",
    "what": "Values seen in Ronquillo's 1646 letters with decipherments of the time applied to image 075: 18 of 23 words sure, from 11 of 22.",
    "result": "partial"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 2 texts now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
-  "class": "read in part",
+  "class": "read",
   "key": "partial",
   "method": "read after matching with key from external sources",
   "method_basis": "K1, the royal cipher rebuilt from other documents (OSUNA,CT.2,D.16 with its plain copy, by Brice Dudout; K3 from D.15), was matched to the glossed 1646 blocks of the same bundle by a pre-registered test and applied, with values from those glosses, to image 075; Viktor Kvant applied it to the 1648 letter and extended it from cipher+clear dispatches of 1644-45 that are not these letters.",
@@ -269,7 +270,7 @@
     "reading": "reading.md",
     "translation": "translation.md",
     "language": "es",
-    "state": "read in part",
+    "state": "read",
     "summary": "Four unglossed cipher lines from Cardinal Albornoz in Rome to Castel-Rodrigo, early 1646, after the flight of the Barberini: the Pope has felt it, and the writer prays that things are not upset in a bad way, seeing two people, not yet named, both in France.",
     "read_share": 0.783,
     "cipher_words": 23,
@@ -284,7 +285,7 @@
     "reading": "reading_4183.md",
     "translation": "translation_4183.md",
     "language": "es",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.848,
     "cipher_words": 33,
     "holes": 5,

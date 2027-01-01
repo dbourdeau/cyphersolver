@@ -8,6 +8,8 @@ checked on the image (29 Oct 2026: 11 fixed, 19 confirmed as writer departures, 
 Every open word has a blocker in "Remaining gaps"; how far the minute can count as a check is set out in "The minute
 as evidence: circularity" below. Statistical validation (`docs/_validate.py`, 30 Oct 2026): pass.
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 ## The document
 
 Hungarian National Archives (MNL OL), Diplomatikai Levéltár, DL 46150 (Q 10, Véghely collection; Hungaricana charter

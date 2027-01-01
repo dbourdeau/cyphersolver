@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "DCXXI.1.74.1",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Mexico City, CEHM-Carso, Fondo DCXXI (Archivo de Félix Díaz), DCXXI.1.74.1",
    "date": "28 July 1913",
    "year": 1913,
@@ -109,10 +109,11 @@
    ],
    "what": "Ran 5,000-trial key-permutation test with Spanish 4-gram LM (control.py) and mechanical replay (replay.py).",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
   "method_basis": "22-letter monoalphabetic substitution recovered from the ciphertext and surrounding clear Spanish, corroborated by the handwritten draft reply on the same telegram.",
@@ -168,7 +169,7 @@
     "reading": "reading.md",
     "translation": "translation.md",
     "language": "es",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.8846,
     "cipher_words": 26,
     "holes": 3,

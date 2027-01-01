@@ -65,7 +65,7 @@
   },
   {
    "id": "1856-03-29",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Kölnische Zeitung (Cologne), 29 March 1856, p. 6 (ULB Bonn, zeitpunkt.nrw)",
    "year": 1856,
    "date": "29 March 1856",
@@ -95,7 +95,7 @@
   },
   {
    "id": "1856-04-07",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Kölnische Zeitung (Cologne), 7 April 1856, p. 8 (ULB Bonn, zeitpunkt.nrw)",
    "year": 1856,
    "date": "7 April 1856",
@@ -273,7 +273,8 @@
    ],
    "what": "Statistical validation (docs/_validate.py): 503 tokens, 23 types, de-modern order 4: reading -2.661 per letter; random keys -7.015 (z 9.9); key annealed onto shuffled ciphertext best -4.719 (mean -4.801, z 28.8); annealer on the real text -4.29. Verdict: pass.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 2 texts now read; class stays read in part. No word was read or counted again.", "result": "partial"}
  ],
  "outcome": {
   "class": "read in part",
@@ -375,7 +376,7 @@
     "reading": "reading_1856-03-29.md",
     "translation": "translation_1856-03-29.md",
     "language": "de",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.7895,
     "cipher_words": 19,
     "holes": 4,
@@ -398,7 +399,7 @@
     "reading": "reading_1856-04-07.md",
     "translation": "translation_1856-04-07.md",
     "language": "de",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.7667,
     "cipher_words": 30,
     "holes": 7,

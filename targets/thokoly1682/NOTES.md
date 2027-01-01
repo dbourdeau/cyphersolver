@@ -2,6 +2,8 @@
 
 Status: read in part, open avenues (84 of 102 cipher words, 82.4%; key recovered from the ciphertext alone; two code words inferred from the clear letter of the same day). Deciphered by Attila Kormos (aiasz) with Claude Code, issue #3035. The maintainers replayed the key on the transcription but have not seen the images. Written up 22 Dec 2026: https://cyphersolver.com/thokoly1682.html.
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 ## The document
 
 Letter of Imre Thököly to his envoys at the imperial court, István Szirmay and Zsigmond Jánoky, dated Dobronyva (Dobrá Niva, Slovakia), 12 October 1682. Signed autograph, Hungarian with a few Latin words in clear. 556 cipher groups in 31 lines: 23 on fol. 41r and 8 on fol. 41v, followed by the date and signature in clear.

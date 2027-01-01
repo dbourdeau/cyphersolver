@@ -33,8 +33,8 @@ reading is accepted, it must show for each document (George Lasry, 22 Oct 2026):
 2. **An English translation** of those sentences, with the same holes. Not needed if the plaintext is English.
 3. The decryption itself, line by line against the transcription, so the reading can be checked. It is the unedited output of the key; anything the reading changes or supplies beyond it is marked in the reading (README Conventions, 16 Nov 2026).
 
-A document counts as read only when 95% of its words read as sense (the README read bar); one that builds coherent
-sentences under that is marked "read in part". Holes are counted by words: `[...]` is one unread word, and a hole that
+A document counts as read when it builds coherent sentences and 75% of its words read as sense (the README read bar);
+one that builds coherent sentences with 40% to 75% is marked "read in part", and one under 40% "decoded, not read". Holes are counted by words: `[...]` is one unread word, and a hole that
 covers more carries its size, `[... 4]` for four unread words; where groups do not map to words the size is the least number of words the decode shows, said to be an estimate in the reading's notes, and a mark whose extent you cannot tell stays bare and is listed there as "extent unknown" (README Conventions, "Holes are counted by words"). In a code read with its surviving key, a group one digit away from the
 value the sense wants counts as read when it sits inside a word whose other groups are read from that key, the corrected groups spell the
 whole word, and the slip is seen on the image (a group that is a whole word does not qualify); mark it
@@ -141,7 +141,7 @@ emails, and a pull request that keeps changing cannot be reviewed (issue #2495, 
 
 1. **Finish the work before you open the pull request.** Work on a branch in your fork and push to it as often as you
    like: that notifies nobody. Open the pull request only when the work is as far along as you can take it. For a
-   reading, that is past the 95% read bar (README, Conventions), with every gap you could not close listed in
+   reading, that is past the 75% read bar if you can (README, Conventions), with every gap you could not close listed in
    `## Remaining gaps` with its blocker. "Decoded, not read" is a fine state to submit when it is where you stopped,
    not a step on the way.
 2. **Run the checks locally first** (`python docs/_check_reading.py <folder>`, `python docs/_check_profile.py

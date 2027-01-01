@@ -1,5 +1,7 @@
 # Hamburg letter to the Hessian chancellor, 4/14 May 1672 (HStAM 4 f Dänemark Nr. 125, ff. 2-4; HCPortal 494)
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 **22 Oct 2026, reading audit** (George Lasry's test): reading.txt gives the cipher items in their clauses and each builds except the five-sign word of passage 1; the per-document C (no connected letter) is overturned to B, since the missing context is clear text. Excerpt note added: the full letter is on the HCPortal images, not transcribed. fraction_read 1.0 (values given) -> 0.922 (read as sense).
 
 Catalogue item 341. Opened and worked 9 Oct 2026 (one session, claude-opus-5-5). Outcome: read in part. **28 Dec 2026: 29 of 35 cipher

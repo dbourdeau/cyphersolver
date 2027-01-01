@@ -37,7 +37,7 @@
   },
   {
    "id": "0182",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "JACAR B03050087600 (Gaimushō 1.6.1.4-2-1-2, 特定人ノ発受郵便物取調), frame/label 0182",
    "date": "31 January 1915",
    "year": 1915,
@@ -101,7 +101,7 @@
   },
   {
    "id": "0186",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "JACAR B03050087600 (Gaimushō 1.6.1.4-2-1-2, 特定人ノ発受郵便物取調), frame/label 0186",
    "date": "2 February 1915",
    "year": 1915,
@@ -133,7 +133,7 @@
   },
   {
    "id": "00304f1",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "JACAR B03050087500 (Gaimushō 1.6.1.4-2-1-2, 特定人ノ発受郵便物取調, July 1914 - January 1915), PDF page 49, image 0160, right-hand form (sheet 1 of telegram no. 00304)",
    "date": "1 January 1915",
    "year": 1915,
@@ -292,7 +292,8 @@
    "what": "Maintainer review of PR #1258 (round 7), Claude (AI agent): the SHA256SUMS of the four rules and five answer files recomputed (all OK); profile check valid; reading check has no hard problem on either target. The counts are the contributor's and were not re-measured from the plates (no image is committed). Judgement kept open: words made sure by plate 150a (bearer, cable, marry, mother, one, take, see on sheets 2-3; 女 on sheet 1) rest on a page whose pre-registered threshold was 12/12 and was lowered after the answers to 11/12 by the contributor himself, and plates 146/146b/146c, which also missed one control, were not integrated earlier; bearer, cable and marry are the u/n/w class of the missed control and are flagged fragile. read_share stays as filed; the class stays read in part.",
    "result": "partial"
   },
-  {"date": "2026-12-14", "kind": "verification", "what": "Issue #2186 (Jason Yao, 14 Dec 2026): 16 proposed rows in this target. 2 letter changes applied as douteux; 4 status-only rows unchanged; 10 rows rewrite illisible or sans sens windows (0182 #22; 00304f1 #4, 5, 9, 33, 36-40, five of them re-cut by one letter) and are not applied: a second reader has to re-read them on the scan. Count unchanged: 92 of 117.", "result": "partial"}
+  {"date": "2026-12-14", "kind": "verification", "what": "Issue #2186 (Jason Yao, 14 Dec 2026): 16 proposed rows in this target. 2 letter changes applied as douteux; 4 status-only rows unchanged; 10 rows rewrite illisible or sans sens windows (0182 #22; 00304f1 #4, 5, 9, 33, 36-40, five of them re-cut by one letter) and are not applied: a second reader has to re-read them on the scan. Count unchanged: 92 of 117.", "result": "partial"},
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 3 texts now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
   "validation": {
@@ -300,7 +301,7 @@
    "verdict": "not applicable",
    "notes": "Chinese plaintext through the telegraph code: the letter n-gram test cannot run on Chinese characters; the readings were checked by sense"
   },
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
   "fraction_read": 0.786,
@@ -374,7 +375,7 @@
     "reading": "reading.md",
     "translation": "translation.md",
     "language": "zh",
-    "state": "read in part",
+    "state": "read",
     "summary": "Telegram 0182 of 31 January 1915 (Tokyo (頭山滿) → “Laisaosang”, Shanghai); its text is in the shared files with the other telegrams of the table.",
     "reading_review": {
      "grade": "A",
@@ -415,7 +416,7 @@
     "reading": "reading.md",
     "translation": "translation.md",
     "language": "zh",
-    "state": "read in part",
+    "state": "read",
     "summary": "Telegram 0186 of 2 February 1915 (Shanghai → “Rosamonde”, Tokyo); its text is in the shared files with the other telegrams of the table.",
     "reading_review": {
      "grade": "A",
@@ -435,7 +436,7 @@
     "translation": "translation.md",
     "reading_section": "00304f1",
     "language": "zh",
-    "state": "read in part",
+    "state": "read",
     "summary": "Sheet 1 of telegram 00304 of 1 January 1915 (Tokyo, in Tōyama Mitsuru's name, → 'Chu', 70 Broadway East, Shanghai), with 'miss rosamonde soong' in clear: her mother and elder sister are forcing her to marry a man she does not wish to; she asks for rescue; the relay's daughter is to carry 'the telegram below' secretly to the Soong house. Sheets 2 and 3, in the English Rosamonde cipher, are in targets/rosamonde1915.",
     "read_share": 0.825,
     "reading_review": {

@@ -2,6 +2,8 @@
 
 Status: read in part (8 Nov 2026). Contributed by Prabal Gupta (issue #329; repository `prabal-rje/branicki-1757`, folder `guastalla-1717`, commit af80f5e, CC BY 4.0): a letter in Italian, clear at the start and the end and in a cipher of two-digit numbers between them, read from the ciphertext alone. Checked here against its own files only (`VERIFICATION.md`); the Estense scans (licence CC BY-NC-SA) are not reachable from the project and are not reproduced, so no transcription was compared with a scan here.
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 ## The document
 
 Biblioteca Estense Universitaria, Modena, Autografoteca Campori, Lettera A, "Antonio Ferdinando, duca di Guastalla", cc. 15-16, four pages (https://lodovico.medialibrary.it/media/schedadl.aspx?id=848189d6-1008-497b-bcde-0e3a3ad9757f). Catalogue 1569 listed it with two other Campori letters (Augustoni, 1612; Olivazzi, 1725), which have other ciphers and stay in the catalogue. The Estense record dates it 24 July 1717 and calls it "Lettera parzialmente cifrata"; the dateline of the letter reads "Guastalla 24 7bre 1717", and "7bre" in letters of the time means September, so the date is 24 September 1717. The signature is "Ant. Ferd. Gonzaga" (Antonio Ferdinando Gonzaga, Duke of Guastalla); the correspondent is not named.

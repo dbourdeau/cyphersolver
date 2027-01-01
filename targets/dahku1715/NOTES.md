@@ -2,6 +2,8 @@
 
 Status: read in part (Brice Dudout, 6 Nov 2026; 53 of 63 cipher words read by sense = 84%, no restorations; key partial by our protocol, M5 0.444 vs 0.083 on held-out lines).
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 Contributed by Brice Dudout (Europe chiffrée), with Claude Opus 5.5 agents. Catalogue entry **1581** (open, "Część listu
 pisana szyfrem, nierozwiązanym"). No prior decipherment found (see profile.json, conditions.prior_solution).
 

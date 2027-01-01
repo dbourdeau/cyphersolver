@@ -14,7 +14,7 @@
     ],
     "source": "Heading and close in clear; no gloss on the sheets."
    },
-   "read": "read in part",
+   "read": "read",
    "date": "1921-12-14",
    "year": 1921,
    "shelfmark": "Warsaw, CAW-WBH, NDWP Division II, I.301.8.664, part 3, PDF pp. 114-115",
@@ -132,10 +132,11 @@
    "what": "Review: decoded with another script, the same 44 runs; 59 of 71 words whole without a repaired letter.",
    "result": "worked"
   },
-  {"date": "2026-12-27", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 426 tokens, 26 types, ru-caw order 4: reading -2.988 per letter; random keys -6.088 (z 10.9); key annealed onto shuffled ciphertext best -4.353 (mean -4.401, z 37.2); annealer on the real text -3.782. Verdict: pass.", "result": "worked"}
+  {"date": "2026-12-27", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 426 tokens, 26 types, ru-caw order 4: reading -2.988 per letter; random keys -6.088 (z 10.9); key annealed onto shuffled ciphertext best -4.353 (mean -4.401, z 37.2); annealer on the real text -3.782. Verdict: pass.", "result": "worked"},
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {"validation": {"date": "2026-12-27", "model": "ru-caw", "file": "validation.tsv", "tokens": 426, "types": 26, "tokens_per_type": 16.38, "score": -2.988, "nulls": {"random keys": {"n": 200, "mean": -6.088, "sd": 0.284, "max": -5.165, "z": 10.9, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -4.401, "sd": 0.038, "max": -4.353, "z": 37.2, "p": 0.1429}}, "power": -3.782, "verdict": "pass", "notes": "claimed per-occurrence score -2.988; polyphony 0.0; 14 unread tokens left out; annealer on the real text from random keys reached -3.782"}, 
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
   "first_break": true,
   "method": "key recovered from ciphertext-only",
@@ -178,7 +179,7 @@
    {
     "doc": "12236",
     "label": "RAK to 6HG, 14 December 1921",
-    "state": "read in part",
+    "state": "read",
     "transcription": "transcription.txt",
     "decryption": "decryption.txt",
     "reading": "reading.md",

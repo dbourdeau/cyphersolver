@@ -3,6 +3,8 @@
 Status: read in part, 28 Dec 2026. Key recovered from ciphertext-only (homophonic, 47 sign types with nulls), completed from the clear words around the
 cipher. 53 of 68 cipher words (78%) are given by the key with nothing supplied. The other 15 have a letter supplied, changed or doubtful: mostly one letter that the cipher itself lacks or has wrong.
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 ## Result (28 Dec 2026)
 
 - **Key:** `key.tsv` (sign, value, grade). Several signs per vowel (a 5, e 5, i 5, o 3) but one for u; one or two signs per consonant; signs for bb, ll, rr, tt and

@@ -2,6 +2,8 @@
 
 Status: read in part (Brice Dudout, 11 Nov 2026; integrated 12 Nov 2026; method read with known key; the two Nanking telegrams, pp. 14-15, in the plain Chinese standard telegraph code: 221 of 230 codes give the character as written and read as sense = 96.1%; p. 14 150 of 155 = 96.8%, read; p. 15 71 of 75 = 94.7%, read in part; six codes emended by one digit and three unresolved are not counted). Summarised in English by the Government of India in 1930, so not a first break. The transcription comes from the viewer's OCR text layer and has not been checked against the images by anyone but the contributor. The Dalai Lama's code-word telegrams in the same file (pp. 9, 11, 12, 22-23) are another system and are not read.
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 Contributed by Brice Dudout (Europe chiffrée), with a Claude Opus 5.5 agent (protocol, reading, controls, write-up).
 Lead **1359**, found by Daniel Bourdeau in the Abhilekh Patal sweep. Pull request #434.
 

@@ -3,6 +3,8 @@
 Status: read in part, open avenues. 70 of 79 cipher words (88.6%) come out whole from the key.
 Key state: recovered, but for one sign (used twice, in a surname) and one sign with two values.
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 Paris, Bibliothèque nationale de France, Français 15566, f. 50r ([Gallica, view 61](https://gallica.bnf.fr/ark:/12148/btv1b9063929g/f61.item), right-hand page). An original letter; 14 lines mix plain French and cipher, 385 signs of 30 kinds. Not in the catalogue. No image is copied here.
 
 [Signs](transcription.txt) · [key](key.tsv) · [script](decode.py) · [key output](decryption.txt) · [French](reading.md) · [English](translation.md)

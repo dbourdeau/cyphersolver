@@ -59,7 +59,7 @@
   "documents": [
     {
       "id": "0710",
-      "read": "read in part",
+      "read": "read",
       "shelfmark": "Stockholm, Riksarkivet, SE/RA/1134/12/1/7 (image series R0003389), image 115R",
       "date": "Malmö, 10 July 1676",
       "year": 1676,
@@ -158,7 +158,7 @@
     },
     {
       "id": "0713",
-      "read": "read in part",
+      "read": "read",
       "shelfmark": "Stockholm, Riksarkivet, SE/RA/1134/12/1/7 (image series R0003389), image 118R, 119L",
       "date": "Malmö, 13 July 1676",
       "year": 1676,
@@ -191,7 +191,7 @@
     },
     {
       "id": "0717",
-      "read": "read in part",
+      "read": "read",
       "shelfmark": "Stockholm, Riksarkivet, SE/RA/1134/12/1/7 (image series R0003389), image 120L, 119R",
       "date": "Malmö, 17 July 1676",
       "year": 1676,
@@ -224,7 +224,7 @@
     },
     {
       "id": "0719",
-      "read": "read in part",
+      "read": "read",
       "shelfmark": "Stockholm, Riksarkivet, SE/RA/1134/12/1/7 (image series R0003389), image 120R, 121L",
       "date": "Malmö, 19 July 1676",
       "year": 1676,
@@ -320,10 +320,11 @@
       ],
       "what": "Recount of the letters of 11, 13 and 17 July 1676 after Daniel Bourdeau's decision in PR #4889: a word written over the cipher or standing in a clear copy of the same message counts as read. 143 of 143 for both copies of 11 July (123 and 131 by the key alone), 328 of 348 for 13 July (317), 345 of 378 for 17 July (343). No key value, transcription or reading changed; no image opened.",
       "result": "worked"
-    }
+    },
+    {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 4 texts now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
   ],
   "outcome": {
-    "class": "read in part",
+    "class": "read",
     "key": "partial",
     "method": "read with known key",
     "method_basis": "Kvant's key of 1677, with codes corrected and added from the decipherments of the time.",
@@ -388,7 +389,7 @@
         "reading": "reading_0710.txt",
         "translation": "translation_0710.txt",
         "language": "de",
-        "state": "read in part",
+        "state": "read",
         "clear_markup": "⟨⟩",
         "read_share": 0.896,
         "cipher_words": 241,
@@ -456,7 +457,7 @@
         "reading": "reading_0713.txt",
         "translation": "translation_0713.txt",
         "language": "de",
-        "state": "read in part",
+        "state": "read",
         "clear_markup": "⟨⟩",
         "read_share": 0.943,
         "cipher_words": 348,
@@ -479,7 +480,7 @@
         "reading": "reading_0717.txt",
         "translation": "translation_0717.txt",
         "language": "de",
-        "state": "read in part",
+        "state": "read",
         "clear_markup": "⟨⟩",
         "read_share": 0.913,
         "cipher_words": 378,
@@ -502,7 +503,7 @@
         "reading": "reading_0719.txt",
         "translation": "translation_0719.txt",
         "language": "de",
-        "state": "read in part",
+        "state": "read",
         "clear_markup": "⟨⟩",
         "read_share": 0.854,
         "cipher_words": 130,

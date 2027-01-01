@@ -2,6 +2,8 @@
 
 Status: read in part. The writer swaps each vowel with one consonant and leaves every other letter as it is: **a↔m, e↔l, i↔f, o↔s, u↔h**. The card tells Cenzi that the writer arrived safely in Tittling at one in the afternoon. It sends greetings to *mein Liebchen*, asks whether she is missing the writer, says *I kimm schon wieder* and closes *Behüt dich Gott*. By the strict count, 29 of the 34 cipher words come out of the key with nothing supplied (`read_share` 0.853). Three more words read if three a-shaped signs are taken as o, which is the second listed reading of those signs (32 of 34, 0.941). Two words are holes: *[Uhr]*, supplied from context, and one word before the inserted *mein*, not read.
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 ## Document
 
 - The card is a picture postcard, "Gruss aus Tittling", published by Josef Machhaus in Tittling, Lower Bavaria. It shows a view of the town with the church, the Gasthof zur Post and the market square. A pencil message runs down the right margin and across the bottom of the picture side. The date is written in clear: *1. 10. 02.*

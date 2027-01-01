@@ -2,6 +2,8 @@
 
 Status: in progress. The two passages of 4 September 1684 give *le marechal* and *starostine*, chosen by the sense. The passages of 1683 are not read.
 
+Class since 1 Jan 2027: **decoded, not read (under 40% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 ## Documents
 
 Printed letters; the originals were not seen. Helcel, *Listy Jana Sobieskiego* (1860), nos. 159, 166 and 172 ([Internet Archive](https://archive.org/details/listyjanasobiesk00johnuoft)); *Acta historica* VI (1883), nos. 276 and 318; Raczyński (1823). The three editions agree in the numbers (contributor). The numbers of 1683 and 1684 agree with the text of Helcel’s edition on the Internet Archive (compared in the review as machine-read text, not on the page image).

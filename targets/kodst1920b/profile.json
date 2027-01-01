@@ -2555,7 +2555,7 @@
     },
     {
       "id": "6734",
-      "read": "read in part",
+      "read": "read",
       "shelfmark": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.652, part 1, PDF p. 53 (Ew/4 No. 318/II, disp. 318/II)",
       "date": "1920-01-08",
       "year": 1920,
@@ -3643,7 +3643,7 @@
     },
     {
       "id": "7055",
-      "read": "read in part",
+      "read": "read",
       "shelfmark": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.640, part 4, PDF pp. 26-27 (Sz. No. 24756/II, disp. 24872)",
       "date": "1920-06-18",
       "year": 1920,
@@ -3917,7 +3917,8 @@
       "kind": "reading",
       "what": "Adopted George Lasry's fuller readings of 25 telegrams (George Lasry's requests of 31 December 2026 (research/ww1ciphers_lasry_2026-12-31/requests.md)). A word counts only when each of its letters comes from key.tsv or from a value that also stands in a second telegram; the rest is bracketed.",
       "result": "worked"
-    }
+    },
+    {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 2 texts now read; class stays read in part. No word was read or counted again.", "result": "partial"}
   ],
   "outcome": {
     "class": "read in part",
@@ -5589,7 +5590,7 @@
         "reading": "texts/6734_reading.md",
         "translation": "texts/6734_translation.md",
         "language": "Polish",
-        "state": "read in part",
+        "state": "read",
         "read_share": 0.754,
         "cipher_words": 142,
         "holes": 35
@@ -6232,7 +6233,7 @@
         "reading": "texts/7055_reading.md",
         "translation": "texts/7055_translation.md",
         "language": "Polish",
-        "state": "read in part",
+        "state": "read",
         "read_share": 0.824,
         "cipher_words": 34,
         "holes": 6

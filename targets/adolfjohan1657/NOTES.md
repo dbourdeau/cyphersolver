@@ -2,6 +2,8 @@
 
 Status: read in part (136 of 144 cipher words, 0.944; Elbing 101/101 read, Marienburg 35/43 read in part with 8 torn-margin holes; read with known key)
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 ## Target and Archival Scope
 
 - **Archive:** Riksarkivet (Stockholm), *Magnus Gabriel De la Gardies samling*, `SE/RA/720222/01/C/I/E 1329` (1647–1658), digitized volume `R7000017` (`https://lbiiif.riksarkivet.se/arkis!R7000017/manifest`, Public Domain Mark).

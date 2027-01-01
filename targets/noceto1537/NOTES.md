@@ -1,5 +1,7 @@
 # The enclosure forwarded by Giovanni Noceto, Bagnone, 2 May 1537
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 An unsigned informant writes that help for the Florentine exiles will come *freddamente*. The parties are reluctant to spend before they see *il Turcho in essere*. Which Ottoman undertaking was meant remains unclear. Noceto forwarded the enclosure to Francesco Campana. The date and place belong to Noceto’s covering letter.
 
 **Read in part: 158 of 171 words (92.4%)**, measured by the README word rule. Of the 13 holes, six are the name codes 21, 22 and 35. The other seven are four letters the writer wrote wrong or left out, one group under a blot, one group with no secure value and one doubtful sign. [Reading](reading_it.md) · [English](translation_en.md)

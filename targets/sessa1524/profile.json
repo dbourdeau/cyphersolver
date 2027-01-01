@@ -98,7 +98,7 @@
   },
   {
    "id": "bne52-7",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "BNE MSS/20214/52-7 (Gayangos papers; Biblioteca Digital Hispánica, CC BY 4.0)",
    "date": "24 Jul 1524",
    "year": 1524,
@@ -354,7 +354,8 @@
   {"date": "2026-10-23", "kind": "control", "what": "Verify sweep (reading audit v2): R9873 reading re-scored with the sense-only values of the b23 log (sur/luc parte, tt plural s, reb dezi-, cer teni, lar miento, gom quatro, qu o, dis servido, gul si, nuf gente; 21 words located by their (a)-line contexts, research/reading_audit/v2_sessa1524_sense.py) and the unattested look-alike letters (v2_sessa1524_look.py: 29 letter cases outside 3 = i; the ꝍ-as-i/j/d, Є/ε-as-i/y and 3-as-j/l words, 11, counted; Ɉ u/v, ꝍ u/v, x r, ⅄, ∠, tto taken as declared second values) as holes. Explicit-hole share 0.632 (103/163), b17 HOLES=1 0.652; plain 0.38. Look-alike letters about 95 of roughly 7,900 reading letters (1.2%), most the attested 3 = i. Kept read.", "result": "worked", "technique": ["language-model scoring"]},
   {"date": "2026-10-24", "kind": "verification", "what": "Read bar applied per document (v10): 1 of 2 documents marked read measure under 95% of words read as sense (v2_score explicit holes) and are now read in part; read_share recorded for each.", "result": "partial"},
   {"date": "2026-11-17", "kind": "transcription", "what": "a transcription of the DECODE images of 30 records, R9873 to R9905 (1,347 rows); decoded with KS4 through a map of label names", "result": "partial"},
-  {"date": "2026-11-18", "kind": "crib", "technique": ["plaintext matching"], "what": "63 key values added for codes that KS4 does not hold: 35 from clear texts of the time (BNE MSS/20214/52-1; RAH A-31 ff. 140, 172, 324, 482, 485, 516), 27 from this ledger's readings of R9873, R9898 and f. 128, 1 (`cib`) from two copies of one dispatch; 34 labels of mixed rows read as clear words (prabal/key/added-values.tsv)", "result": "partial"}
+  {"date": "2026-11-18", "kind": "crib", "technique": ["plaintext matching"], "what": "63 key values added for codes that KS4 does not hold: 35 from clear texts of the time (BNE MSS/20214/52-1; RAH A-31 ff. 140, 172, 324, 482, 485, 516), 27 from this ledger's readings of R9873, R9898 and f. 128, 1 (`cib`) from two copies of one dispatch; 34 labels of mixed rows read as clear words (prabal/key/added-values.tsv)", "result": "partial"},
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 2 texts now read; class stays read in part. No word was read or counted again.", "result": "partial"}
  ],
  "outcome": {"validation": {"date": "2026-10-11", "model": "es-golden-age", "file": "validation.tsv", "tokens": 3617, "types": 206, "tokens_per_type": 17.56, "score": -2.169, "nulls": {"random keys": {"n": 200, "mean": -3.449, "sd": 0.203, "max": -2.946, "z": 6.3, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -2.434, "sd": 0.008, "max": -2.421, "z": 34.3, "p": 0.1429}}, "power": -2.167, "verdict": "pass", "notes": "claimed per-occurrence score -2.119; polyphony 0.053; 1936 unread tokens left out; annealer on the real text from random keys reached -2.167"}, 
   "method": "key recovered based on adjacent plaintext",
@@ -451,7 +452,7 @@
      "read_r9873.md"
     ],
     "summary": "Sessa to Charles V, a holograph with cipher runs and a postscript wholly in cipher; no decipherment is bound with it (Bergenroth's CSP Spain ii 637 calendars Goicoechea's 19th-century reading, and nos. 636/638 the triplicate and the court abstract, used only as a topic crib). Transcribed in full; each line (a) cipher, (b) reading.",
-    "state": "read in part",
+    "state": "read",
     "language": "es",
     "reading": "r9873_reading.md",
     "translation": "r9873_en.md",
@@ -486,7 +487,7 @@
     "reading": "dudout/bne52-7_reading.md",
     "translation": "dudout/bne52-7_en.md",
     "language": "es",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.93,
     "summary": "Sessa reports the Pope's words: Italy confused since the viceroy left; the Pope pressed to join a league that England wants, which he has not and will not consent to; news by way of Bourbon; the French suspicious and fearful; the bishop of Bayeux now an avowed French ambassador; Casale to England; Alberto Pio back from Viterbo; the confirmation of the league; Pescara takes Saluzzo, the army unpaid. Key KS4 (your key + five BNE cipher/clear pairs and R9893) validated on the held-out pair 52-6; 630 of 670 cipher words read (94.0%).",
     "reading_review": {

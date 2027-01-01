@@ -28,12 +28,13 @@ reading_problems() is that check, per entry:
                             by, date, note} (A coherent with scattered holes; B coherent but raw, normalised in the
                             reading or translation); and it carries an English translation unless language is "en".
                             docs/_check_reading.py's sentence score is printed as a pointer for the reader;
-                            and it meets the README read bar: 95% of its words read as sense (read_share), or,
+                            and it meets the README read bar: 75% of its words read as sense (read_share), or,
                             for a text of fewer than 40 cipher words, the floor: at most 5% or 2 holes, recorded
                             as floor_used, cipher_words and holes (19 Nov 2026)
-  state "read in part"      (24 Oct 2026) builds coherent sentences, reviewed and translated as above, but under
-                            95% of its words read as sense; read_share records the measure
-  state "decoded, not read" a mechanical decode shown for checking, not counted as a reading; no translation needed
+  state "read in part"      (24 Oct 2026) builds coherent sentences, reviewed and translated as above, with 40% to
+                            75% of its words read as sense; read_share records the measure
+  state "decoded, not read" under 40%, or a mechanical decode that builds no sentences at any share: shown for
+                            checking, not counted as a reading; no translation needed
   state "not prose"         a key sheet, code list, worksheet, numbers or names; say what in note
 A target classed "read" may hold only "read" (and "not prose") entries.
 """
@@ -41,6 +42,10 @@ import json, pathlib
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 READING = ('read', 'read in part')
+# The two thresholds on the share of cipher words read as sense (README Conventions, 1 Jan 2027, after George Lasry: 75%
+# deciphered, 40% partially deciphered; the read bar was 0.95 before). Every checker and page imports them from here.
+# They come on top of the reading test (coherent sentences, reading_review), never instead of it.
+READ_BAR, PART_BAR = 0.75, 0.40
 NOT_READINGS = ('not solved', 'not applicable')   # methods that mean no reading exists
 KEY_WORK = ('key recovered', 'key extended or corrected')
 
@@ -151,7 +156,7 @@ def reading_problems(folder_path, profile, score=True):
     if o.get('class') == 'read' and 'decoded, not read' in states:
         hard.append('classed "read" but an entry is "decoded, not read": a reading must read throughout')
     if o.get('class') == 'read' and 'read in part' in states:
-        hard.append('classed "read" but an entry is "read in part" (under 95% of its words read as sense)')
+        hard.append(f'classed "read" but an entry is "read in part" (under {READ_BAR:.0%} of its words read as sense)')
     if states and all(s == 'decoded, not read' for s in states):
         hard.append('every entry is "decoded, not read": this is not a reading (class it "not read"; the method stays the one that obtained the key, or "not solved" when no key was obtained)')
     cr = None
@@ -163,14 +168,16 @@ def reading_problems(folder_path, profile, score=True):
             continue
         if st == 'decoded, not read': continue
         rs = t.get('read_share')
-        if st == 'read' and isinstance(rs, (int, float)) and rs < 0.95:
+        if st == 'read' and isinstance(rs, (int, float)) and rs < READ_BAR:
             fl = floor_problem(t)
             if fl is None:
                 pass                                     # a very short text read under the floor (19 Nov 2026)
             elif t.get('floor_used'):
                 hard.append(f'{label}: floor_used but {fl}')
             else:
-                hard.append(f'{label}: state "read" but read_share {rs:.3f} < 0.95 (mark it "read in part", or, for a text of fewer than {FLOOR_WORDS} cipher words with at most {FLOOR_HOLES} holes or 5%, record floor_used, cipher_words and holes)')
+                hard.append(f'{label}: state "read" but read_share {rs:.3f} < {READ_BAR} (mark it "read in part", or, for a text of fewer than {FLOOR_WORDS} cipher words with at most {FLOOR_HOLES} holes or 5%, record floor_used, cipher_words and holes)')
+        if st == 'read in part' and isinstance(rs, (int, float)) and rs < PART_BAR:
+            hard.append(f'{label}: state "read in part" but read_share {rs:.3f} < {PART_BAR} (mark it "decoded, not read")')
         if not listify(t.get('translation')) and (t.get('language') or '').lower() != 'en':
             hard.append(f'{label}: no English translation (outcome.texts[].translation; or language "en")')
         # the test is a reader's: someone read the decryption as sentences and recorded it (Lasry: "the acceptance

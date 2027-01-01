@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "f120v",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Wolfenbüttel, Herzog August Bibliothek, Cod. Guelf. 252.2 Extrav., f. 120v",
    "date": "undated",
    "year": 1681,
@@ -187,11 +187,12 @@
    "kind": "verification",
    "what": "Blind second transcription of the four drafts by the same model: 178 of 182 words the same; differences settled on the shape of the letters.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
   "validation": {"date": "2026-12-22", "model": "la-letters", "file": "validation.tsv", "tokens": 1121, "types": 25, "tokens_per_type": 44.84, "score": -2.227, "nulls": {"random keys": {"n": 200, "mean": -6.5, "sd": 0.736, "max": -4.064, "z": 5.8, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -3.482, "sd": 0.038, "max": -3.439, "z": 33.3, "p": 0.1429}}, "power": -2.22, "verdict": "pass", "notes": "docs/_validate.py on the four drafts, struck and clear passages left out, run at the write-up"},
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
   "method": "key recovered based on adjacent plaintext",
   "method_basis": "Key taken from the Latin written by Ritthaler under the cipher of f. 163v, a neighbouring draft.",
@@ -246,7 +247,7 @@
     "reading": "reading.md",
     "translation": "translation.md",
     "language": "la",
-    "state": "read in part",
+    "state": "read",
     "summary": "He has gone through a shorthand; other languages would almost be quicker to learn.",
     "read_share": 0.934,
     "cipher_words": 61,

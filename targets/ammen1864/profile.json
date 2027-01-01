@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "ammen-1864-09-29",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Henry County Historical Society (New Castle, Ind.), Ammen Civil War Collection; Ball State University DMR, LSTACivWar, compound object 2072 (page 2070 = HCHS_L_18640929_01)",
    "date": "29 Sept 1864",
    "year": 1864,
@@ -138,7 +138,8 @@
    ],
    "what": "Integration check of PR #562: all 107 words compared with the Ball State IIIF image (agree); the route of key.json undone with an independent decoder reproduces decryption.txt word for word (17 nulls and commencement word, 'all' missing from the NOTES null list); strict count 83/90 (0.922) with the two emended initials as holes; leads 1432 and 2097 dated 1864; Eckert cipher book 1 (targets/eckert1862) checked for ink/muscle/maxim: other values, not this book.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class stays read in part. No word was read or counted again.", "result": "partial"}
  ],
  "outcome": {
   "class": "read in part",
@@ -205,7 +206,7 @@
     "reading": "reading.md",
     "translation": "reading.md",
     "language": "en",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.922,
     "summary": "Sherman's order of 28 Sept recalls Burbridge to Nashville; Schofield's headquarters ask Ammen to forward it, acknowledge receipt and report, adding that Burbridge may not have this cypher.",
     "reading_review": {

@@ -3,6 +3,8 @@
 Status: read in part (catalogue 6634: 42 of 131 cipher words exact, 32.1%; catalogue 6637: 7 of 36 exact, 19.4%, marked `decoded, not read` as independent zero-refit proof of Key 68).
 Key state: recovered (new 24-column SALAMBO Key 68, recovered from ciphertext alone on 6634 and confirmed unchanged on 6637).
 
+Class since 1 Jan 2027: **decoded, not read (under 40% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 - **6634** ([transcription](6634/transcription.tsv) · [ciphertext](6634/ciphertext.txt) · [decryption](6634/decryption.txt) · [alignment](6634/alignment.tsv) · [Russian](6634/reading_ru.md) · [English](6634/translation_en.md))
 - **6637** ([transcription](6637/transcription.tsv) · [ciphertext](6637/ciphertext.txt) · [decryption](6637/decryption.txt) · [alignment](6637/alignment.tsv) · [Russian](6637/reading_ru.md) · [English](6637/translation_en.md))
 - Shared: [key](key.json) · [replay](replay.py) · [controls](control.py) · [control results](controls.json) · [sources](sources.tsv) · [prior art](PRIOR_ART.md)

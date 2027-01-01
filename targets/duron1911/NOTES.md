@@ -2,6 +2,8 @@
 
 Status: read in part (Brice Dudout, 12 Nov 2026; 15 sure + 3 probable of 19 words, strict 78.9 %, 94.7 % with the probable words). The key is recovered from the ciphertext and **not validated**: the text has 107 signs, and the contributor's protocol declared before decoding that no reading of so short a text can be validated (`dudout/VALIDATION.md`).
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 A different key from every other entry of this traffic: the Clave G.A. card (`../mccarty1911/`), the turning grille (`../nuevaclave1911/`), the Hernández card (`../hernandez1911/`), the signer's card of `../mexico1911/`, and the shift of the sister telegram 1777.2-6 ("Elisa"). One key, one entry.
 
 ## The document

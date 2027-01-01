@@ -235,13 +235,14 @@
    "what": "v3 verification: no. 62 scored 0.518 on reading62_final.md (code notation). Running text with only glossed/confirmed codes resolved (no62_reading.md, research/reading_audit/v3a_lebel.py): 0.621 explicit-hole, plain 0.414. Keeps read, marginal.",
    "result": "worked"
   },
-  {"date": "2026-10-24", "kind": "verification", "what": "Read bar applied per document (v10): 1 of 3 documents marked read measure under 95% of words read as sense (v2_score explicit holes) and are now read in part; read_share recorded for each.", "result": "partial"}
+  {"date": "2026-10-24", "kind": "verification", "what": "Read bar applied per document (v10): 1 of 3 documents marked read measure under 95% of words read as sense (v2_score explicit holes) and are now read in part; read_share recorded for each.", "result": "partial"},
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
   "method": "read with known key",
   "method_basis": "Tomokiyo's key table for the Lebel-Savoy correspondence (cryptiana savoy.htm, reconstructed from fr. 3983 no. 80 and fr. 3984/3985 decipherments) was applied to nos. 11, 62, 100, which he had not read; letter signs were corrected and about 40 code values harvested from the glossed sibling letters of the same series.",
   "contribution": ["transcription", "key extended or corrected"],
-  "class": "read in part",
+  "class": "read",
   "fraction_read": 0.98,
   "fraction_read_method": "measured",
   "key": "partial",
@@ -297,7 +298,7 @@
      "note": "v3 verification 23 Oct 2026: reading62_final.md scored 0.518 with its [code value, grade] notation (each code giving a bare number and a grade letter as holes) and its counts/notes sections. Written out in no62_reading.md (H/C codes as {value}, M/forced/open codes and alternatives as [?value]): 0.621 explicit-hole (18/29 sentences, hole rate 0.13), plain 0.414 (1593 spelling). f. 130r holds; the few lines of f. 130v legible past the recto ink are fragments. Marginal."
     },
     "reading": "no62_reading.md",
-    "state": "read in part",
+    "state": "read",
     "translation": "no62_en.md",
     "language": "fr",
     "read_share": 0.902,

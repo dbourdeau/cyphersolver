@@ -5,7 +5,7 @@
   "documents": [
     {
       "id": "scipion1585",
-      "read": "read in part",
+      "read": "read",
       "shelfmark": "BnF Français 4696 / 4698",
       "date": "1585–1589 (Français 4696); 1590 (Français 4698)",
       "year": 1585,
@@ -154,7 +154,8 @@
       "kind": "verification",
       "what": "KubaFracek with Claude (Anthropic) through Claude Code: blind sign-by-sign transcription of fr. 4696 ff. 5r, 62r, 62v (952 tokens, hash recorded before the folder was opened); key file rebuilt from George Lasry's runs on ff. 62r-v (43 signs) and the three pages deciphered by script. Held out: f. 5r against its period interlinear, 532/537 valued signs agree (99.1%), 10,000 matched shuffled keys best 151; 62r-only key on 62v runs 170/172, 62v-only on 62r 134/134. New values at every occurrence: sharp sign = f (corrects his 'car?' to 'far'), dotted lozenge = o, 'et' sign; others from the f. 5r gloss only. fr. 4698 ff. 30r-31r, 104r not transcribed. Files in verification_kubafracek/.",
       "result": "worked"
-    }
+    },
+    {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class stays read in part. No word was read or counted again.", "result": "partial"}
   ],
   "outcome": {
     "class": "read in part",
@@ -231,7 +232,7 @@
           "date": "2026-10-24",
           "note": "George Lasry's report PDF (24 Oct 2026): full Readable text by folio (bold = deciphered), read against his excerpt, his summary and the key image; whole text 0.849, deciphered passages 0.689. Not re-deciphered here."
         },
-        "state": "read in part",
+        "state": "read",
         "language": "it",
         "reading": "lasry/report/readable.md",
         "translation": "lasry/report/translation_excerpt.md",

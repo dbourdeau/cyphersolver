@@ -63,7 +63,7 @@
   },
   {
    "id": "cat-5569",
-   "read": "read in part",
+   "read": "not read",
    "shelfmark": "Le Figaro, 1880-09-05, catalogue 5569",
    "date": "1880-09-05",
    "year": 1880,
@@ -92,7 +92,7 @@
   },
   {
    "id": "cat-5570",
-   "read": "read in part",
+   "read": "not read",
    "shelfmark": "Le Figaro, 1880-09-12, catalogue 5570",
    "date": "1880-09-12",
    "year": 1880,
@@ -121,7 +121,7 @@
   },
   {
    "id": "cat-5571",
-   "read": "read in part",
+   "read": "not read",
    "shelfmark": "Le Figaro, 1880-09-19, catalogue 5571",
    "date": "1880-09-19",
    "year": 1880,
@@ -150,7 +150,7 @@
   },
   {
    "id": "cat-5572",
-   "read": "read in part",
+   "read": "not read",
    "shelfmark": "Le Figaro, 1880-09-26, catalogue 5572",
    "date": "1880-09-26",
    "year": 1880,
@@ -179,7 +179,7 @@
   },
   {
    "id": "cat-5573",
-   "read": "read in part",
+   "read": "not read",
    "shelfmark": "Le Figaro, 1880-10-03, catalogue 5573",
    "date": "1880-10-03",
    "year": 1880,
@@ -208,7 +208,7 @@
   },
   {
    "id": "cat-5578",
-   "read": "read in part",
+   "read": "not read",
    "shelfmark": "Le Figaro, 1880-10-26, catalogue 5578",
    "date": "1880-10-26",
    "year": 1880,
@@ -569,7 +569,8 @@
    ],
    "what": "Consolidated notices 5846, 5866, 5868, and 5683 (PR #3775) into targets/figaro1879lc15; added i = ou, l = eu, and n = z from Daniel Navarro Leiva's 7 December 2026 readings, updated 5568, 5574, and 5577 accordingly, and replayed all 16 notices.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 6 texts now decoded, not read; class stays read in part. No word was read or counted again.", "result": "partial"}
  ],
  "outcome": {
   "validation": {
@@ -699,7 +700,7 @@
     "reading": "notices/5569/reading.txt",
     "translation": "notices/5569/english.txt",
     "language": "fr",
-    "state": "read in part",
+    "state": "decoded, not read",
     "cipher_words": 10,
     "holes": 10,
     "read_share": 0.0,
@@ -719,7 +720,7 @@
     "reading": "notices/5570/reading.txt",
     "translation": "notices/5570/english.txt",
     "language": "fr",
-    "state": "read in part",
+    "state": "decoded, not read",
     "cipher_words": 8,
     "holes": 8,
     "read_share": 0.0,
@@ -739,7 +740,7 @@
     "reading": "notices/5571/reading.txt",
     "translation": "notices/5571/english.txt",
     "language": "fr",
-    "state": "read in part",
+    "state": "decoded, not read",
     "cipher_words": 7,
     "holes": 5,
     "read_share": 0.285714,
@@ -759,7 +760,7 @@
     "reading": "notices/5572/reading.txt",
     "translation": "notices/5572/english.txt",
     "language": "fr",
-    "state": "read in part",
+    "state": "decoded, not read",
     "cipher_words": 10,
     "holes": 9,
     "read_share": 0.1,
@@ -779,7 +780,7 @@
     "reading": "notices/5573/reading.txt",
     "translation": "notices/5573/english.txt",
     "language": "fr",
-    "state": "read in part",
+    "state": "decoded, not read",
     "cipher_words": 8,
     "holes": 7,
     "read_share": 0.125,
@@ -799,7 +800,7 @@
     "reading": "notices/5578/reading.txt",
     "translation": "notices/5578/english.txt",
     "language": "fr",
-    "state": "read in part",
+    "state": "decoded, not read",
     "cipher_words": 10,
     "holes": 9,
     "read_share": 0.1,

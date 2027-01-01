@@ -5,7 +5,7 @@
   "documents": [
     {
       "id": "caw-660-4-p73",
-      "read": "read in part",
+      "read": "read",
       "shelfmark": "Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), I.301.8.660 part 4, PDF p. 73",
       "date": "1921-05-04",
       "year": 1921,
@@ -121,10 +121,11 @@
       "technique": [
         "statistical test"
       ]
-    }
+    },
+    {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
   ],
   "outcome": {
-    "class": "read in part",
+    "class": "read",
     "key": "not applicable",
     "method": "read with known key",
     "method_basis": "Uses Craig Vander Galien's frozen targets/swet1921/key.tsv Russian substitution table unchanged together with 21-column SWET Order 080 permutation [12, 10, 9, 11, 8, 13, 7, 2, 6, 15, 19, 0, 1, 18, 16, 5, 17, 20, 3, 14, 4]; 32 of 41 cipher words are exact (78.05%, 169/179 scored pairs exact = 94.4%, 0.0% unmarked differences).",
@@ -200,7 +201,7 @@
         "reading": "reading.md",
         "translation": "translation.md",
         "language": "ru",
-        "state": "read in part",
+        "state": "read",
     "reading_review": {"grade": "B", "by": "PR review of #3095 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-25", "note": "Connected text on the engineer Anchits. 32 of 41 words exact, the rest repaired in brackets."},
         "read_share": 0.780488,
         "cipher_words": 41,

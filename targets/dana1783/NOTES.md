@@ -7,6 +7,8 @@ item 109 found by Andrew Beling). 47 of 52 words are sure (0.904): one group (29
 enciphering error of Dana's. Each of the five needs a copy that is not online; see "Remaining gaps". The write-up
 pass of 24 Nov 2026 is the last dated section below.
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 Catalogue 485. Contributed by WAINUT (https://github.com/WAINUTAI). The work was done with AI language-model agents.
 Every number was read twice from the NARA scan, the second time independently, and the decryption was checked
 against the image.

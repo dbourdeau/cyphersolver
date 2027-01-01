@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "crawford1814",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "NARA RG 59, Despatches from US Ministers to France vol. 15, M34 roll 18 (naId 188673229), frames 0063R-0067L; code on 0064R, 0065R, 0066L",
    "date": "5 Nov 1814",
    "year": 1814,
@@ -199,7 +199,8 @@
    "what": "Key replay (replay.py with docs/_replay.py): WE025 applied to the transcription with Crawford's marks, against crawford1814_reading.md, words counted over the words of the reading that the groups carry. First run: 224 of 241 the key's output, 5 differing without a mark (conspiracy, result, means, regency, speci[fied]), and 'and' (64R07) and 'of' (65R03) supplied where no group stands. These and 'family' were then bracketed in the reading ([conspiracy], re[s]ult, mean[s], regen[c]y, spec[ified], famil[y], [and], [of]); no word changed. Final run: 225 of 241 the key's output (93.4%), 14 marked, 2 i/y ([say], famil[y]), 0 unmarked: reproduces. Counted for the read bar with every word that is not the key's output a hole, plus Rom[e] and [conspiracy] (taken by the replay for the key's output) and the five words supplied with no group ([be brought by], [and], [of]): 223 of 246 words, 0.907, under the 95% bar: read in part.",
    "result": "partial"
   },
-  {"date": "2026-12-26", "kind": "verification", "technique": ["key matching"], "what": "Crawford's coded letter of 16 December 1814 (frames 0129R-0131L, 239 numbers), which has a decipherment of the time, copied and compared by warrofua with Claude (issue #4113): 1215 = a and 1556 = e are written correctly there; none of 1512, 1276, 1474, 361, 812 occurs, so the nine supplied groups stay as they are. Filed in letter_16dec1814/, not counted.", "result": "partial"}
+  {"date": "2026-12-26", "kind": "verification", "technique": ["key matching"], "what": "Crawford's coded letter of 16 December 1814 (frames 0129R-0131L, 239 numbers), which has a decipherment of the time, copied and compared by warrofua with Claude (issue #4113): 1215 = a and 1556 = e are written correctly there; none of 1512, 1276, 1474, 361, 812 occurs, so the nine supplied groups stay as they are. Filed in letter_16dec1814/, not counted.", "result": "partial"},
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
   "validation": {
@@ -232,7 +233,7 @@
    "verdict": "underdetermined",
    "notes": "claimed per-occurrence score -1.85; polyphony 0.0; 9 unread tokens left out; annealer on the real text from random keys reached -1.778"
   },
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
   "method": "read with known key",
   "method_basis": "WE025, printed by Weber (1979) and transcribed and frozen for ../poinsett1813/beling, applied unchanged; Crawford's marks read as in that work.",
@@ -313,7 +314,7 @@
     "decryption": "crawford1814_decryption.txt",
     "reading": "crawford1814_reading.md",
     "language": "en",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.907,
     "summary": "Crawford reports to Monroe, in code, his belief that the French government has resolved to sacrifice everything for England's friendship and that the King looks to British troops in Belgium for protection against his own people; a reported conspiracy headed by Savary, which opponents call a police fabrication to justify about thirty arrests; a coming crisis for the King, with many expecting the royal family to be expelled again; and three parties if there is a struggle: the army for the Emperor, part of the new nobility for the King of Rome with a regency or for the Duke of Orleans, and the republicans with either of the last two.",
     "note": "read_share = 223 of 246 words of the coded passages read as the key gives them (key replay, replay.py with docs/_replay.py: 225 of the 241 words the groups carry are the key's output, every difference marked; Rom[e] and [conspiracy], which the replay takes for the key's output, and the five words the reading supplies with no group under them, [be brought by], [and] and [of], are counted as holes). Holes: the nine supplied groups, right[s], ma[de], la[s]t, spec[ified], the five mendings ([conspiracy], re[s]ult, famil[y], mean[s], regen[c]y) and the five supplied words. Before 16 Nov 2026 the share was given by groups (283 of 292, 0.969).",

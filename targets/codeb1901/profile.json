@@ -413,7 +413,7 @@
   },
   {
    "id": "44-img068",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "PAAA RZ 201/18444, image 68",
    "date": "received 30 May 1901",
    "year": 1901,
@@ -592,10 +592,11 @@
    ],
    "what": "Checked George Lasry's reading of image 66 (ww1ciphers.com/m/11002, list of 30 Dec 2026) against our transcription and key.tsv: the 17 groups agree; his 18th group 06[?]5 = 共 is only in his transcription, one figure unread, and is not counted. lasry_verification.tsv.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
-  "class": "read in part",
+  "class": "read",
   "key": "partial",
   "first_break": false,
   "method": "key recovered from ciphertext-only",
@@ -953,7 +954,7 @@
     "reading": "reading.md",
     "translation": "translation.md",
     "language": "zh",
-    "state": "read in part",
+    "state": "read",
     "summary": "The indemnity of 450 million at 4 per cent is approved, the instalments are still open. Liu hopes for an early withdrawal of the allied troops.",
     "cipher_words": 57,
     "holes": 3,

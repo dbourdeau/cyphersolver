@@ -2,6 +2,8 @@
 
 Status: read in part; every gap is blocked from outside. 23 of 26 cipher words (88.5%) follow from the key and the transcription.
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 **Not a first break (`first_break: false`).** Daniel Bourdeau, 23 December 2026: recovered the key from the ciphertext and noted a draft reading. Source: `research/hunt_2026-12-23/cehm4/held.json`. The work in this folder was done without it.
 
 **Same key as `delabarra1913`** (catalogue 1463; Francisco León de la Barra to the Foreign Ministry, 11 August 1913): all 19 letters that both keys have are equal. The doubled `RR` for *y* in *mayor* also stands in *Bryan* there. One key, one entry: this telegram belongs with `delabarra1913`.

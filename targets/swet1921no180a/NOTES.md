@@ -2,6 +2,8 @@
 
 Status: no write-up (one of the Soviet radiograms of 1921, listed on the page of targets/swet1921). Read in part: 65 of 77 cipher words stand whole (84.4%).
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 Contributor's summary: (**65 / 77 Russian cipher words stand whole verbatim, 84.42%, 12 holes** counting *за границу* as two words; **64 / 76 = 84.21%** if *заграницу* is counted as one word; `321 / 322 = 99.69%` dinomes mapped, `1` unmapped `00` cell).
 
 **Prior-art disclosure (`first_break: false`; see "Earlier publication" below):** Order `020` (`w = 29`) is absent from `targets/swet1921/pool.tsv`, `targets/swet1921/catalogue.tsv`, `targets/swet1921_latin/orders.tsv`, all merged `targets/swet*` folders, and all open GitHub issues/PRs. David Oranchak's Dec 21, 2026 blog page (`doranchak.github.io/misc-crypto-mysteries/cyphersolver-6254-radiogram/`) listed `#6672` (alongside `#9214` and `#9069`) with an English summary noting `new 020 (9069)` and hosted raw transcript `swet_open/transcripts/6672.txt`, together with the complete order, the transcribed groups and the undivided literal output, but without a word-divided Russian reading or a PR. Because `CAW-WBH I.301.8.660 part 5` was not downloaded to local disk during packaging, this package uses David Oranchak's published `6672.txt` **verbatim with zero edits** (`role: "transcription"`, `oranchak`), applies our independently recovered 29-column Order `020` (cross-referenced with our directly scan-verified companion `targets/swet1921no400`, Catalogue `#9214`), and supplies full Russian reading, English translation, and zero-leakage external controls.

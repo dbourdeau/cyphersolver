@@ -1,5 +1,7 @@
 # lombard1944 — Radio message of "Lombard" (Vercors maquis) to the FF Section, 23 June 1944
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 Written up on the site (docs/lombard1944.html, 30 Nov 2026). Images are under rights: no snip, portrait or reveal was
 made. The plaintext was known from the decipherment of the time; what is new here is the key, both passes of it.
 

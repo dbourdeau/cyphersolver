@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "R7531",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Kraków, Archiwum Narodowe w Krakowie, Archiwum Sanguszków (ASang), teka 406/1; DECODE R7531 (3 images, P1-P3; DECODE gives 4 pages); P1 headed 'x Barbara' with a mark like '1'; the right page of P3 headed '2'",
    "date": "not dated; after 1749 (Finck von Finckenstein a Prussian cabinet minister from 1749, the contributor's Deutsche Biographie citation) and, if the addressee is Barbara Sanguszkowa, before her death in 1791",
    "year": "unknown",
@@ -177,10 +177,11 @@
    "what": "Prior art: DECODE R7531 (no decryption), Tomokiyo's unsolved page and Lasry's GL.htm (local copies, no Polish item), repository grep, two Polish web searches: no earlier decipherment or edition found.",
    "result": "worked"
   },
-  {"date": "2026-12-18", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 770 tokens, 47 types, pl-1790 order 4: reading -2.401 per letter; random keys -5.415 (z 10.8); key annealed onto shuffled ciphertext best -3.774 (mean -3.866, z 23.3); annealer on the real text -2.808. Verdict: pass.", "result": "worked"}
+  {"date": "2026-12-18", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 770 tokens, 47 types, pl-1790 order 4: reading -2.401 per letter; random keys -5.415 (z 10.8); key annealed onto shuffled ciphertext best -3.774 (mean -3.866, z 23.3); annealer on the real text -2.808. Verdict: pass.", "result": "worked"},
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {"validation": {"date": "2026-12-18", "model": "pl-1790", "file": "validation.tsv", "tokens": 770, "types": 47, "tokens_per_type": 16.38, "score": -2.401, "nulls": {"random keys": {"n": 200, "mean": -5.415, "sd": 0.278, "max": -4.773, "z": 10.8, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -3.866, "sd": 0.063, "max": -3.774, "z": 23.3, "p": 0.1429}}, "power": -2.808, "verdict": "pass", "notes": "claimed per-occurrence score -2.401; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -2.808"}, 
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
   "method_basis": "The key was found by annealing on the digit stream alone under a Polish 4-gram model; no aligned plaintext, supplied key or name was fed to the search. The clear Polish inserts were seen while transcribing and helped the interpretation, and 59 = f and the four singletons were set from context afterwards.",
@@ -281,7 +282,7 @@
     "reading": "reading.md",
     "translation": "translation.md",
     "language": "pl",
-    "state": "read in part",
+    "state": "read",
     "cipher_words": 100,
     "holes": 10,
     "read_share": 0.9,

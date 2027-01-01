@@ -5,7 +5,7 @@
   "documents": [
     {
       "id": "1676-06-02",
-      "read": "read in part",
+      "read": "read",
       "shelfmark": "Nationaal Archief 3.01.18 inv. 249, scans 131–132",
       "date": "23 May/2 June 1676",
       "year": 1676,
@@ -221,7 +221,7 @@
     },
     {
       "id": "1676-10-30",
-      "read": "read in part",
+      "read": "read",
       "shelfmark": "Nationaal Archief 3.01.18 inv. 249, scans 254R-256L",
       "date": "October 1676 (dossier date 30 October)",
       "year": 1676,
@@ -421,7 +421,8 @@
       ],
       "what": "Recount of the letters of 1674 after Daniel Bourdeau's decision in PR #4889: a word written over the cipher, or standing in a clear copy of the same message, counts as read. 545 of 547 groups, 517 by the key alone (letters1674/recount.py).",
       "result": "worked"
-    }
+    },
+    {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 2 texts now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
   ],
   "outcome": {
     "validation": {
@@ -454,7 +455,7 @@
       "verdict": "underdetermined",
       "notes": "claimed per-occurrence score -2.631; polyphony 0.0; 1 unread tokens left out; annealer on the real text from random keys reached -2.42"
     },
-    "class": "read in part",
+    "class": "read",
     "key": "partial",
     "method": "key recovered based on adjacent plaintext",
     "method_basis": "Key rebuilt from the clerks' interlinear glosses of sibling letters in Nationaal Archief 3.01.18 inv. 248, 249 and 250, then applied to the unglossed June letter. Four of the five 1674 letters are read with the recipient's own clear copies or interlinear glosses in inv. 247, the fifth with the key.",
@@ -569,7 +570,7 @@
         },
         "language": "nl",
         "reading": "june1676_reading.md",
-        "state": "read in part",
+        "state": "read",
         "translation": "june1676_en.md",
         "read_share": 0.946,
         "note": "16 Nov 2026: read share over cipher words only 0.946, by the contributor's record (reading.txt aligned line by line to transcription/june1676_tx.txt, where the clear text is in ~tildes~). 274 cipher words read; 3 unread (s439 [...], t218 [t218: som onzeker; tweehondert?], the supplied U of BR[U]GGE); 12 inferred words marked (?). The code readings, in lower case, were told from the clear text by the transcription, not by case. The writer's interlinear insertions are text, not holes. Under the 95% bar, so read in part. Whole letter, clear included, not the measure: 0.973 on the same rules. The 0.956 recorded before scored june1676_reading.md whole, with the lower-case insertions [ins ...] counted as holes."
@@ -660,7 +661,7 @@
       {
         "doc": "1676-10-30",
         "reading_review": {"grade": "B", "by": "PR review of #4224 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Connected Dutch, but three of the four holes are words that carry the sense (V.495 twice, R.517). 31 of 35 cipher words come from the key. The cipher of scan 255 left, lines 1 to 14, was compared with the scan: it agrees. No person has checked the signs."},
-        "state": "read in part",
+        "state": "read",
         "read_share": 0.886,
         "label": "Westminster, October 1676 (dossier 30 October), NA 3.01.18 inv. 249 scans 254R-255L",
         "transcription": "letter_1676-10-30/transcription.txt",

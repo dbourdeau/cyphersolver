@@ -3,6 +3,8 @@
 Status: in progress. 32 of 40 code words are sure (80.0%); the other 8 have a probable value that is not counted. Next step: the four sister telegrams, and the dictionary behind the code.
 Key state: 28 sure values, 7 probable, and one marker (*cerodos*) that is not a code word.
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 CEHM-Carso, Fondo CMXV, CMXV.35.3464.1, [image](https://visor.cehm.org.mx/assets/docx/fondos/jzd/CMXV/35/3464/1/CMXV.35.3464.1.0001.jpg), typed on a Western Union form. One of the telegrams of catalogue 1462.
 
 [Transcription](transcription.txt) · [code words](key.tsv) · [distances](distances.tsv) · [sister telegrams](siblings.txt) · [key output](decryption.txt) · [Spanish](reading.md) · [English](translation.md) · [decode.py](decode.py)

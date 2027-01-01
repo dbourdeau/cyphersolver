@@ -2,6 +2,8 @@
 
 Status: in progress (read in part, 18 Dec 2026; the write-up waits for the sibling and known-key steps under Escalation). Key recovered by Joshua Wicoff (issue #2664, with AI assistance) from the cipher words and the clear text around them; checked and filed in the round 16 review. 263 of 264 cipher signs have a value; by the README strict word rule 48 of 56 cipher words are read (0.857); the eight code numbers are unvalued. Every open piece has an outside blocker (no code list; one sign illegible on the 1272 px image; letters the writer omitted), but the sibling sweep of MAP XLIV and the comparison with the printed Florentine keys are still to do. No write-up yet.
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 ## Source
 
 Archivio di Stato di Firenze, Mediceo avanti il Principato (MAP), filza XLIV, doc. 21, c. 21r-v.

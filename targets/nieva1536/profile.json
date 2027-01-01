@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "paper",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Madrid, Biblioteca Nacional de España, Mss/1757, f. 36r-v",
    "date": "undated; about February or March 1536 by its content",
    "year": 1536,
@@ -131,10 +131,11 @@
    ],
    "what": "An AI agent (Claude Opus 5.6) for Brice Dudout, not blind to the text, compared all 16 lines with the image in the contributor's repository: no sign differs. The 13 open words, enlarged one by one, are slips of the writer, not misread signs; in four of them a letter was left in clear. The count does not change.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {"validation": {"date": "2026-12-26", "model": "es-golden-age-nospace", "file": "validation.tsv", "tokens": 755, "types": 22, "tokens_per_type": 34.32, "score": -2.157, "nulls": {"random keys": {"n": 200, "mean": -6.199, "sd": 0.616, "max": -4.728, "z": 6.6, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -3.809, "sd": 0.067, "max": -3.739, "z": 24.8, "p": 0.1429}}, "power": -2.157, "verdict": "pass", "notes": "claimed per-occurrence score -2.157; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -2.157"}, 
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
   "method_basis": "Solved from lines 1-11 through short repeated words, then tried on lines 12-16.",
@@ -186,7 +187,7 @@
     "reading": "reading.md",
     "translation": "translation.md",
     "language": "es",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.933,
     "cipher_words": 194,
     "holes": 13,

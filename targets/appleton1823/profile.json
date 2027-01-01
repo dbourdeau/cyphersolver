@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "appleton1823",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "NARA RG 59, Despatches from US Ministers to Spain vol. 22, M31 reel 24 (naId 188609418), frame 0134 left, foot (catalogue 637)",
    "date": "6 Aug 1823 (closed 8 Aug)",
    "year": 1823,
@@ -230,7 +230,8 @@
    "kind": "reading",
    "what": "dudout: second leaf read in part (appleton1823_leaf2_reading.md): 48 of 67 cipher words sure by the read bar (read_share 0.716; 61 by the contributor's count); open: 3447 and 530 (a verb), grade-M and support-column values marked {}.",
    "result": "partial"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class stays read in part. No word was read or counted again.", "result": "partial"}
  ],
  "outcome": {
   "class": "read in part",
@@ -308,7 +309,7 @@
     "decryption": "appleton1823_decryption.txt",
     "reading": "appleton1823_reading.md",
     "language": "en",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.8,
     "summary": "The Spanish constitutional government's secret plan, told to the US charge by the finance minister Yandiola in the last weeks of the Cortes at Cadiz: liquidating an account in England would produce [?seven] millions of [?dollars]; Lafitte (probably the Paris banker Jacques Laffitte) was [192] and had a part in England.",
     "note": "read_share counted on the 15 words of the cipher: 3 holes (seven?, dollars?, 192).",

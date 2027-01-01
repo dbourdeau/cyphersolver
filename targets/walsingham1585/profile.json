@@ -302,7 +302,8 @@
    "kind": "reading",
    "what": "Review of PR #821 (Daniel Bourdeau): group 14 (suspition) kept probable, since sheets K and K2 gave opposite answers on its fifth sign; group 16 (Scroupe) kept probable, since only ≡ = p was settled and, read with sign_key.tsv (MP = l, ψ without a row), the group gives 's?rouple'. Sure groups 14 -> 12 of 19 (0.632). Still read in part; fraction_read unchanged.",
    "result": "partial"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class stays read in part. No word was read or counted again.", "result": "partial"}
  ],
  "outcome": {
   "validation": {
@@ -401,7 +402,7 @@
      "date": "2026-10-22",
      "note": "reading_R4840.txt reads as English sentences with the name codes glossed (39, the Master of Gray, complains of your countenance towards him ...; the King to be carried away from England; press the imprisonment of Farnihurst). The [..] are clear-text places illegible on the image, most resolved in clear_gaps_pass2.md, not cipher holes; two codes (27, 40) partly glossed. Audit grade C refined for R4840."
     },
-    "state": "read in part",
+    "state": "read",
     "language": "en",
     "read_share": 0.75,
     "note": "16 Nov 2026, cipher words only: the letter is clear English, so its cipher words are the 20 occurrences of the two-digit name code (11 three times; 39, 27, 40, 10, 36, 24 twice each; 3, 28, 29, 20, 19 once). 15 sure (39, 40, 10, 24, 20, 19 by the calendar's glosses; 27 twice, 36 twice and 3 by the contemporary glosses of the deciphered pairs, dudout/name_codes.md), 5 holes (11 three times, grade C: its gloss in the pairs, 'S. Fr.?', is uncertain; 28 and 29, grade M, no gloss): 15 of 20 = 0.75, so read in part. On the key.md grades alone (27, 36, 3 not counted) 10 of 20 = 0.50. The clear words and their [..] gaps are not counted. Before 0.957, a tool figure over the whole letter, clear included, from clear_gaps_pass2.md; v10_relabel.py cannot reproduce the count (the code numbers are not marked)."

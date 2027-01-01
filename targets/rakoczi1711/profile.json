@@ -164,13 +164,14 @@
    "result": "worked",
    "technique": ["language-model scoring"]
   },
-  {"date": "2026-10-24", "kind": "verification", "what": "Read bar applied per document (v10): 1 of 1 documents marked read measure under 95% of words read as sense (v2_score explicit holes) and are now read in part; read_share recorded for each.", "result": "partial"}
+  {"date": "2026-10-24", "kind": "verification", "what": "Read bar applied per document (v10): 1 of 1 documents marked read measure under 95% of words read as sense (v2_score explicit holes) and are now read in part; read_share recorded for each.", "result": "partial"},
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
   "method": "read from existing decipherment",
   "method_basis": "The clerk's contemporary interlinear decipherment covers every ciphered stretch (2,524 of 2,531 groups). 23 Oct 2026 (re-reading, b33): written out as a running Latin text in reading order with the clear passages read on the images, and the clerk's doubtful words checked and corrected group by group with the key rebuilt from his decipherment (R483_reading.md, R483_corrections.tsv); it reads.",
   "contribution": ["transcription", "key recovered", "sender or date identified", "catalogue correction"],
-  "class": "read in part",
+  "class": "read",
   "key": "partial",
   "fraction_read": 1.0,
   "fraction_read_method": "measured",
@@ -207,7 +208,7 @@
     ],
     "summary": "Rákóczi's own Latin letter, signed 'Franciscus Princeps', to an envoy bound for Holland: he sends a copy of the 'Pax Caroliana' (Szatmár), which he calls a fraud engineered in Vienna, reports Archduke Charles proclaimed king in the Hungarian counties, and deals with money and the mathematical instruments ordered from Mangold. The text is the clerk's contemporary interlinear decipherment merged with the clear passages (R483_clerk.txt); R483_key_read.txt is the control decode with the key rebuilt here.",
     "language": "la",
-    "state": "read in part",
+    "state": "read",
     "reading": "R483_reading.md",
     "translation": "R483_en.md",
     "reading_review": {

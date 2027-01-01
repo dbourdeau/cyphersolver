@@ -5,7 +5,7 @@
   "documents": [
     {
       "id": "caw-660-2-p52-55-cat11253",
-      "read": "read in part",
+      "read": "read",
       "shelfmark": "Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), I.301.8.660 part 2, PDF pp. 52,55",
       "date": "1921-07-04",
       "year": 1921,
@@ -127,10 +127,11 @@
       "kind": "transcription",
       "what": "Scan-verification pass (25 Dec 2026, 220 DPI crop of p. 52): `84318` is overtyped `3`/`8` (`84313`, resolving `[по]ложение.` → `положение.`) and `44842` is overtyped `0`/`4` (`40842`, resolving `Бава[р]ские` → `Баварские`), giving 81/100 exact words (81.0%) and 436/457 exact pairs (95.4%) — read: overtyped digits confirmed on scan; checked: image, decode.",
       "result": "worked"
-    }
+    },
+    {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
   ],
   "outcome": {
-    "class": "read in part",
+    "class": "read",
     "key": "not applicable",
     "method": "read with known key",
     "method_basis": "Uses Craig Vander Galien's frozen targets/swet1921/key.tsv substitution table unchanged together with 28-column SWET Order 003r permutation [8, 19, 27, 20, 0, 22, 11, 21, 25, 3, 7, 26, 18, 6, 9, 12, 4, 10, 16, 23, 1, 13, 2, 14, 17, 15, 5, 24]; 81 of 100 cipher words are exact (81.00%, 436/457 scored pairs exact = 95.4%, 0.0% unmarked differences).",
@@ -200,7 +201,7 @@
         "reading": "reading.md",
         "translation": "translation.md",
         "language": "Russian",
-        "state": "read in part",
+        "state": "read",
         "reading_review": {
           "grade": "B",
           "by": "PR review of #3153 (AI agent, for the maintainers); not a person",

@@ -2,6 +2,8 @@
 
 Status: no write-up (one of the SWET radiograms; see targets/swet1921). Before 25 Dec 2026: read in part (strict cipher-word share `48 / 61 = 78.69%` on `docs/_replay.py --check` with `0.0%` unmarked differences using the unchanged frozen `targets/swet1921/key.tsv` table and 22-column SWET Order `091`; `228 / 241 = 94.61%` exact digit pairs).
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 ## 1. Archival Witness and Historical Context
 
 In Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), file `I.301.8.660` part 5, PDF pp. 58–59 (archival folios `617–618`), Senior Private (*st. szereg.*) Kowalski recorded on 17 June 1921 at `20:20` an outbound Moscow-to-Berlin Soviet diplomatic radiogram sent via the Moscow–Poznań radio link (`„msp - poz” nr 266 w 119`):

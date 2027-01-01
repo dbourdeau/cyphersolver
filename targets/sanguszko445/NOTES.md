@@ -3,6 +3,8 @@
 Status: read in part, open avenues (90 of 100 cipher words read, measured; key recovered from the ciphertext alone
 by Jakub Frąckiewicz, issue #2710).
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 ## Documents and credits
 
 - Kraków, Archiwum Narodowe w Krakowie, Archiwum Sanguszków (ASang), teka 406/1. DECODE

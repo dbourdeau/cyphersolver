@@ -3,6 +3,8 @@
 Status: read in part. 181 of 194 cipher words (93.3%); the holes are slips of the writer: single letters, missing or wrong on the paper.
 Key state: recovered (21 signs, every sign with a value).
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 Catalogue 11978. Madrid, Biblioteca Nacional de España, Mss/1757, f. 36r-v ([scan](https://bnedigital.bne.es/bd/es/viewer?id=87962e33-0e02-45ca-8c39-3eded2e35e73&page=40), image 40, right half; f. 36v on image 41): 16 lines of cipher, 773 signs. The last words of f. 36r and three lines on f. 36v are in clear.
 
 [Signs](transcription.txt) · [key](key.tsv) · [script](decode.py) · [key output](decryption.txt) · [Spanish](reading.md) · [English](translation.md)

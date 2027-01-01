@@ -3,6 +3,8 @@
 Status: read in part, open avenues. 484 of 529 words (91.5%); one sign has no value and several code words rest on the sense.
 Key state: recovered for syllables and letters; partial for the code words.
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 Catalogue 11988. Madrid, Biblioteca Nacional de España, Mss/9400, ff. 20-26v ([scan](https://bnedigital.bne.es/bd/card?id=3b15ff3d-8865-4419-910d-b51a1308a08d), images 22-29). The cipher is on ff. 20v-22v (passage A, 67 lines) and 23r-23v (passage B, 24 lines); the rest is in clear. Ff. 24-25 are a separate sheet of news. The printed inventory gives 22 December; on f. 26v only the first "2" can be seen.
 
 [Signs](transcription.txt) · [key](key.tsv) · [script](decode.py) · [key output](decryption.txt) · [Spanish](reading.md) · [English](translation.md)

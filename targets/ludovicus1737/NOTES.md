@@ -4,6 +4,8 @@ Status: read in part by the strict count, 308 of 325 cipher words (94.8%; the ba
 Contributed by Tarruck Wheeler (issue #5418, December 2026), on a key found by this project's hunt of 23 December 2026.
 Method: key recovered from ciphertext-only. Not in the catalogue: the hunt had filed the book as read.
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 [Reading](reading.md) · [English](translation.md) · [key](key.tsv) · [word by word](words.tsv) · [check](decode.py) · [replay](replay.py) · [page](../../docs/ludovicus1737.html)
 
 ## The book

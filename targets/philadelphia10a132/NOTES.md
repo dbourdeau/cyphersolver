@@ -2,6 +2,8 @@
 
 Status: read in part.
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 Larry Beck, Mark Addis and Panos Archondakis, with ChatGPT, recovered a one-letter shift. A second independent decipherment and transcription (model-made, no person checked the transcription), credited to Jacob Houtrouw, agrees on key and text. All 39 rows replay exactly. The later word ledger gives 185 sure of 217 on ff. 76r–v and 14 of 20 on the cancelled opening. Two measures: 1,128 of 1,138 cipher letters carry a key value (10 signs marked ?), while 84% of words (199 of 237) are sure; the page gives both and says which is which. Retain the unresolved clause on f. 76v and closing numeral, and the uncertain expansion of the initials.
 
 Source submission and review: https://github.com/dbourdeau/cyphersolver/issues/786

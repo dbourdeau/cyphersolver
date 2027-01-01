@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "180517",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Academy of Athens (KEINE), Rizos Rangavis Family Archive (2. 27 ΑΡ/Αλ1), Folder 32-02, 0051-0055 (item 180517)",
    "date": "1876-04-09 (Old Style; 1876-04-21 New Style)",
    "year": 1876,
@@ -38,7 +38,7 @@
   },
   {
    "id": "180532",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Academy of Athens (KEINE), Rizos Rangavis Family Archive (2. 27 ΑΡ/Αλ1), Folder 32-02, 0058-0065 (item 180532)",
    "date": "1876-04-16 (Old Style; 1876-04-28 New Style)",
    "year": 1876,
@@ -71,7 +71,7 @@
   },
   {
    "id": "180548",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Academy of Athens (KEINE), Rizos Rangavis Family Archive (2. 27 ΑΡ/Αλ1), Folder 32-02, 0072-0074 (item 180548)",
    "date": "1876-04-24 / 1876-05-09",
    "year": 1876,
@@ -104,7 +104,7 @@
   },
   {
    "id": "180569",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Academy of Athens (KEINE), Rizos Rangavis Family Archive (2. 27 ΑΡ/Αλ1), Folder 32-02, 0080-0082 (item 180569)",
    "date": "1876-05-06 (Old Style; 1876-05-18 New Style)",
    "year": 1876,
@@ -216,10 +216,11 @@
    "what": "Ran control.py testing all 24 shifts of LEXICOGRAPHIE STRATEGIQUE and 2,000 random keys against the repository French lexicon (4+ letter words): claimed shifts hit 60.7%-80.6% per letter vs <=6 hits on any other shift and random means <=0.73.",
    "result": "worked"
   },
-  {"date": "2026-12-29", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 3363 tokens, 68 types, fr-modern order 4: reading -2.32 per letter; random keys -7.662 (z 11.2); key annealed onto shuffled ciphertext best -4.097 (mean -4.177, z 40.7); annealer on the real text -2.415. Verdict: pass.", "result": "worked"}
+  {"date": "2026-12-29", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 3363 tokens, 68 types, fr-modern order 4: reading -2.32 per letter; random keys -7.662 (z 11.2); key annealed onto shuffled ciphertext best -4.097 (mean -4.177, z 40.7); annealer on the real text -2.415. Verdict: pass.", "result": "worked"},
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 4 texts now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {"validation": {"date": "2026-12-29", "model": "fr-modern", "file": "validation.tsv", "tokens": 3363, "types": 68, "tokens_per_type": 49.46, "score": -2.32, "nulls": {"random keys": {"n": 200, "mean": -7.662, "sd": 0.478, "max": -6.465, "z": 11.2, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -4.177, "sd": 0.046, "max": -4.097, "z": 40.7, "p": 0.1429}}, "power": -2.415, "verdict": "pass", "notes": "claimed per-occurrence score -2.32; polyphony 0.0; 4 unread tokens left out; annealer on the real text from random keys reached -2.415"}, 
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
   "first_break": true,
   "contribution": [
@@ -274,7 +275,7 @@
     "decryption": "decryption_180517.txt",
     "reading": "reading_180517.md",
     "translation": "translation_180517.md",
-    "state": "read in part",
+    "state": "read",
     "language": "French",
     "cipher_words": 222,
     "holes": 17,
@@ -289,7 +290,7 @@
     "decryption": "decryption_180532.txt",
     "reading": "reading_180532.md",
     "translation": "translation_180532.md",
-    "state": "read in part",
+    "state": "read",
     "language": "French",
     "cipher_words": 228,
     "holes": 21,
@@ -304,7 +305,7 @@
     "decryption": "decryption_180548.txt",
     "reading": "reading_180548.md",
     "translation": "translation_180548.md",
-    "state": "read in part",
+    "state": "read",
     "language": "French",
     "cipher_words": 99,
     "holes": 6,
@@ -319,7 +320,7 @@
     "decryption": "decryption_180569.txt",
     "reading": "reading_180569.md",
     "translation": "translation_180569.md",
-    "state": "read in part",
+    "state": "read",
     "language": "French",
     "cipher_words": 33,
     "holes": 5,

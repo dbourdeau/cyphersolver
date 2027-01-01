@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "bev30jun1653",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Bodleian Library, MS Rawl. A 4 (as presumed in issue #3730, not checked); printed: Birch, Thurloe State Papers I (1742), pp. 308-309",
    "date": "30 June 1653 N.S.",
    "year": 1653,
@@ -107,7 +107,8 @@
    ],
    "what": "control.py: 11 of 11 spelled words of three letters or more with the real key; 2,000 shuffled keys give none.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
   "validation": {
@@ -118,7 +119,7 @@
    "verdict": "not applicable",
    "notes": "Short text; see NOTES.md, Checks"
   },
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
   "method": "read with known key",
   "method_basis": "The table was printed by Fruin in 1906 (reported) and partly follows from Birch's own gloss of 1742.",
@@ -168,7 +169,7 @@
     "reading": "reading.md",
     "translation": "translation.md",
     "language": "nl",
-    "state": "read in part",
+    "state": "read",
     "cipher_words": 19,
     "holes": 3,
     "read_share": 0.842,

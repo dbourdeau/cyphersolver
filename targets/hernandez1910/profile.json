@@ -5,7 +5,7 @@
   "documents": [
     {
       "id": "ahsedena-481-5-60-1-p125",
-      "read": "read in part",
+      "read": "read",
       "shelfmark": "AHSEDENA, Fondo Operaciones Militares, exp. XI/481.5/60, vol. 1, PDF p. 125",
       "date": "6 December 1910",
       "year": 1910,
@@ -146,10 +146,11 @@
       ],
       "what": "Mechanical replay (docs/_replay.py) reproduces all cipher words with 0.0% unmarked differences.",
       "result": "worked"
-    }
+    },
+    {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
   ],
   "outcome": {
-    "class": "read in part",
+    "class": "read",
     "key": "recovered",
     "method": "key recovered from ciphertext-only",
     "method_basis": "52-entry homophonic key recovered from the 3x30 periodic structure and clear-Spanish context, confirmed 20/20 by contemporary pencil glosses on Corral's 8 Dec 1910 reply (p. 192).",
@@ -195,7 +196,7 @@
         "reading": "reading.md",
         "translation": "translation.md",
         "language": "es",
-        "state": "read in part",
+        "state": "read",
         "cipher_words": 43,
         "holes": 3,
         "summary": "Gen. Hernández reports from Chihuahua that rebels were given time to organize, consider themselves strong, and besieged and captured Ciudad Guerrero on 4 December; he has dispatched a 1,000-man column of all three arms to retake the town and notes Durango also has points held by rebels.",

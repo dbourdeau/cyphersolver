@@ -249,7 +249,8 @@
    "what": "Integration check of PR #480: both measure runs re-run unchanged (-2.4227 vs -2.4533; fixed run -2.5066 vs -2.5181; controls below), frozen hash prefixes match; count95 on the shipped reading file gives 2,656 sure + 190 probable of 3,587 (the committed count files say 2,634 + 188). Strict share (sure only, context-only values are holes) 69.7% -> 73.4%; the quote-bug fix was made after the first result. Images not re-fetched (login).",
    "result": "worked"
  },
-  {"date": "2026-11-16", "kind": "verification", "what": "Read share recounted over cipher words only (README Conventions, 16 Nov 2026). R9665 (entry R9661-R9666): the three ⟦ ⟧ cipher runs of R9665_reading.md, clear words left out: 16 of 17 words, [?los] doubtful: 0.96 (whole excerpt) -> 0.941; R9665 moves from read to read in part. R9660 stays decoded, not read. Target class read in part unchanged; no document of the seven now meets the read bar (four are calendared from the court's decipherments, one is clear).", "result": "worked"}
+  {"date": "2026-11-16", "kind": "verification", "what": "Read share recounted over cipher words only (README Conventions, 16 Nov 2026). R9665 (entry R9661-R9666): the three ⟦ ⟧ cipher runs of R9665_reading.md, clear words left out: 16 of 17 words, [?los] doubtful: 0.96 (whole excerpt) -> 0.941; R9665 moves from read to read in part. R9660 stays decoded, not read. Target class read in part unchanged; no document of the seven now meets the read bar (four are calendared from the court's decipherments, one is clear).", "result": "worked"},
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class stays read in part. No word was read or counted again.", "result": "partial"}
  ],
  "outcome": {
   "validation": {
@@ -379,7 +380,7 @@
     "reading": "R9665_reading.md",
     "translation": "R9665_en.md",
     "read_share": 0.941,
-    "state": "read in part",
+    "state": "read",
     "note": "16 Nov 2026, read share over cipher words only (README Conventions): the cipher is the three ⟦ ⟧ runs of R9665_reading.md (Su Santidad por esta bula es declarado contra Francia; [?los] al de Ancona; Su Santidad mejoro ayer), the clear words around them left out. 16 of 17 words read, [?los] doubtful (the clerk's gloss partly covered, the name's alignment tentative): 0.941, read in part. Whole excerpt, clear included, not the measure: 0.96."
    }
   ],

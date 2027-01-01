@@ -2,6 +2,8 @@
 
 Status: in progress (decoded, not read as a whole: 6 of 49 words on the strict count; not written up, 15 December 2026)
 
+Class since 1 Jan 2027: **decoded, not read (under 40% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 **Read in part. Key recovered from ciphertext-only.**
 
 **Only two strict words per telegram.** Of 33 selected literal words, eight meet the frequency and transcription rule. The evidence supports the table more strongly than the proposed sentences.

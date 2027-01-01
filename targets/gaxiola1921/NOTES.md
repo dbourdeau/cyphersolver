@@ -2,6 +2,8 @@
 
 Status: read in part (222 of 251 cipher words, 88.4%; every gap needs another copy of the telegram)
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 Count set in review, 29 Dec 2026: no clear text of the time is known for these three messages, so a word with a letter mended by us is a hole (README Conventions). Vargas is *read* (38 of 40); no. 382 (166 of 190) and no. 1 (18 of 21, three holes) are *read in part*. The figures 40, 184, 21 and 245 below count the words understood once the slips are mended.
 
 Three bare five-letter cipher telegrams from the Álvaro Obregón papers in the Fideicomiso Archivos Plutarco Elías Calles y Fernando Torreblanca (FAPECFT), digitized by the University of New Mexico Libraries (`econtent.unm.edu`), all enciphered in the eight-column **CENTAURO** block transposition:

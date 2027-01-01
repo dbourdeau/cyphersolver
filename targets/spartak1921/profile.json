@@ -77,7 +77,7 @@
     },
     {
       "id": "716",
-      "read": "read in part",
+      "read": "read",
       "shelfmark": "CAW-WBH, Oddział II NDWP, I.301.8.660, part 8, PDF p. 58 (folio 1038 / old 902), Baku no. 716",
       "date": "9 February 1921",
       "year": 1921,
@@ -340,7 +340,8 @@
       ],
       "what": "Collated parallel copies of nos. 1238 (pp. 61–62 vs pp. 66–68), 828 (pp. 76–77 vs p. 78), and 1243 (pp. 63–64 vs p. 65); ran 200 random-key and 200 shuffled-group controls per wire on train, sealed holdout, and full bodies (controls.tsv); and passed whole-text docs/_validate.py validation (ru_validate.py: pass, score -3.074, z=14.3 vs random keys, z=14.4 vs shuffled refit; --control underdetermined).",
       "result": "worked"
-    }
+    },
+    {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class stays read in part. No word was read or counted again.", "result": "partial"}
   ],
   "outcome": {
     "class": "read in part",
@@ -454,7 +455,7 @@
         "doc": "716", "reading_review": {"grade": "A", "by": "PR review of #5374 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-30", "note": "The whole text was read: go to Baku at once, the front commander came back today, signed by the commissar Belyaev. A script written for this review from the table gives the same letters; 11 of 13 words exact."},
         "label": "No. 716 · CAW-WBH I.301.8.660/8 PDF p. 58 (folio 1038 / old 902) · 1921-02-09",
         "language": "ru",
-        "state": "read in part",
+        "state": "read",
         "transcription": "texts/716/cipher.txt",
         "decryption": "texts/716/literal.txt",
         "reading": "texts/716/ru.txt",

@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "kassel1503",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Universitätsbibliothek Kassel, 4° Ms. chem. 93, ff. 1v-43v",
    "year": 1503,
    "date": "1503 (the volume)",
@@ -113,10 +113,11 @@
    "what": "Maintainers: key applied again by script; words, joins and sign counts agree. The library's image server shows a bot check, so nobody on the maintainers' side compared the signs with the scan.",
    "result": "worked"
   },
-  {"date": "2026-12-23", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 242 tokens, 20 types, la-letters order 4: reading -2.607 per letter; random keys -6.226 (z 6.2); key annealed onto shuffled ciphertext best -3.485 (mean -3.56, z 10.1); annealer on the real text -2.502. Verdict: pass.", "result": "worked"}
+  {"date": "2026-12-23", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 242 tokens, 20 types, la-letters order 4: reading -2.607 per letter; random keys -6.226 (z 6.2); key annealed onto shuffled ciphertext best -3.485 (mean -3.56, z 10.1); annealer on the real text -2.502. Verdict: pass.", "result": "worked"},
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {"validation": {"date": "2026-12-23", "model": "la-letters", "file": "validation.tsv", "tokens": 242, "types": 20, "tokens_per_type": 12.1, "score": -2.607, "nulls": {"random keys": {"n": 200, "mean": -6.226, "sd": 0.582, "max": -4.455, "z": 6.2, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -3.56, "sd": 0.094, "max": -3.485, "z": 10.1, "p": 0.1429}}, "power": -2.502, "verdict": "pass", "notes": "claimed per-occurrence score -2.607; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -2.502"}, 
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
   "method": "key recovered based on adjacent plaintext",
   "method_basis": "The early notes beside 22 words and the clear Latin around the others gave the values.",
@@ -183,7 +184,7 @@
     "reading": "reading.md",
     "translation": "translation.md",
     "language": "la",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.927,
     "cipher_words": 55,
     "holes": 4,

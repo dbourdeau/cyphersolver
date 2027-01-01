@@ -2,6 +2,8 @@
 
 Status: read in part (51 of 55 cipher words, 92.7%); key recovered based on adjacent plaintext.
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 **Nobody on the maintainers' side has compared the signs or the early notes with the scan.** The library's image server (ORKA) shows a bot check, and we do not go round such checks. That the script is runes was judged by us only from the contributor's description.
 
 Universitätsbibliothek Kassel, 4° Ms. chem. 93, ff. 1v, 7r, 11r-12v, 13v, 15v, 16r, 21r-22r, 23v, 25v, 26v, 27r, 42r-43v. ORKA 1552312875845 (marked public domain, as the contributor reports; the front of leaf n is image 2n-1, the back image 2n).

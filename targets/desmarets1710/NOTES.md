@@ -2,6 +2,8 @@
 
 Status: read with an existing decipherment (Tomokiyo's table); 97.0 % of the groups attested, 11 group types open
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 Outcome: read from Tomokiyo's published reconstruction of the 1710 code (Cryptiana 11B), applied to the 471 groups
 read as one continuous stream. The key is Tomokiyo's, built from this very letter with Alexandre Pillon's alignment;
 it was not broken here. Credit for the pointer goes to the author of issue #28 (yuanyi-350, 9 Oct 2026).

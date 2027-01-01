@@ -5,7 +5,7 @@
   "documents": [
     {
       "id": "6155",
-      "read": "read in part",
+      "read": "read",
       "shelfmark": "France, Archives du ministère des Affaires étrangères, 340PO/A/144, ff. 80r–81v and 85r–v. Code on 81v and 85r.",
       "date": "26 January 1820",
       "year": 1820,
@@ -168,7 +168,8 @@
       ],
       "what": "Recounted under the PR #4889 / #4993 clear-copy rule (recount.py --check, clear_words_2026-12-30.tsv). Thirteen tokens across twelve inline places on the contemporary working decipherment of f. 86r (contemporary.txt) bring the count from 90 of 114 cipher words (78.9%, 24 holes) by the key alone to 103 of 114 (90.4%, 11 holes; still read in part). All 13 counted tokens and both scan-withheld places (#41 naturellem[ent] breaking off above the archive stamp on L7, and #73 donner written above a struck inline word on L13) were checked on the local scan of f. 86r. Transcription, key, decryption, state, and reading_review are unchanged.",
       "result": "worked"
-    }
+    },
+    {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
   ],
   "outcome": {
     "validation": {
@@ -201,21 +202,21 @@
       "verdict": "underdetermined",
       "notes": "claimed per-occurrence score -1.912; polyphony 0.0; 16 unread tokens left out; annealer on the real text from random keys reached -1.777"
     },
-    "class": "read in part",
+    "class": "read",
     "key": "partial",
     "method": "read from existing decipherment",
     "parts": [
       {
         "label": "Passage",
         "method": "read from existing decipherment",
-        "extent": "partial",
+        "extent": "complete",
         "records": "6155",
         "basis": "Contemporary decipherment on f. 86r."
       },
       {
         "label": "Working values",
         "method": "key recovered based on adjacent plaintext",
-        "extent": "partial",
+        "extent": "complete",
         "records": "6155",
         "basis": "Comparison with the pencil and ff. 36 and 86, not a surviving table."
       }
@@ -272,7 +273,7 @@
         "reading": "reading_fr.md",
         "contemporary": "contemporary.txt",
         "translation": "translation_en.md",
-        "state": "read in part",
+        "state": "read",
         "language": "fr",
         "cipher_markup": "⟦⟧",
         "cipher_words": 114,

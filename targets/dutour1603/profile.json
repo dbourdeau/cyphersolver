@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "f25",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Paris, BnF, Français 20651, ff. 25r-26v",
    "date": "5 October 1602",
    "year": 1602,
@@ -41,7 +41,7 @@
   },
   {
    "id": "f60",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Paris, BnF, Français 20651, ff. 60r-62r",
    "date": "13 March 1603",
    "year": 1603,
@@ -77,7 +77,7 @@
   },
   {
    "id": "f69",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Paris, BnF, Français 20651, ff. 69r-71r",
    "date": "4 April 1603",
    "year": 1603,
@@ -113,7 +113,7 @@
   },
   {
    "id": "f74",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Paris, BnF, Français 20651, ff. 74r-74v",
    "date": "4 April 1603",
    "year": 1603,
@@ -149,7 +149,7 @@
   },
   {
    "id": "f75",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Paris, BnF, Français 20651, ff. 75r-76r (f. 76r in clear)",
    "date": "4 April 1603",
    "year": 1603,
@@ -185,7 +185,7 @@
   },
   {
    "id": "f81v",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Paris, BnF, Français 20651, f. 81v, lines 7-29",
    "date": "14 April 1603",
    "year": 1603,
@@ -360,10 +360,11 @@
    "kind": "literature search",
    "what": "The review found decipherments of 1603 of both letters of 4 April in the same volume: ff. 72r-73v (King) and from f. 77r on (Villeroy). They agree with the reading in the places compared and give 55 = besoing and 52 = ainsy: 3,151 of 3,482 words. Not transcribed yet.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 5 texts now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
-  "class": "read in part",
+  "class": "read",
   "key": "partial",
   "method": "key recovered based on adjacent plaintext",
   "method_basis": "The values come mainly from the words written over the cipher in 1603 on ff. 82r-82v, the following pages of the letter of 14 April 1603; the other letters of the volume are in the same cipher.",
@@ -460,7 +461,7 @@
     "reading": "reading_f25.md",
     "translation": "translation_f25.md",
     "language": "fr",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.906,
     "cipher_words": 425,
     "holes": 40,
@@ -506,7 +507,7 @@
     "reading": "reading_f69.md",
     "translation": "translation_f69.md",
     "language": "fr",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.8996,
     "cipher_words": 1006,
     "holes": 101,
@@ -529,7 +530,7 @@
     "reading": "reading_f74.md",
     "translation": "translation_f74.md",
     "language": "fr",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.837,
     "cipher_words": 448,
     "holes": 73,
@@ -552,7 +553,7 @@
     "reading": "reading_f75.md",
     "translation": "translation_f75.md",
     "language": "fr",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.857,
     "cipher_words": 314,
     "holes": 45,
@@ -575,7 +576,7 @@
     "reading": "reading.md",
     "translation": "translation.md",
     "language": "fr",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.917,
     "cipher_words": 218,
     "holes": 18,

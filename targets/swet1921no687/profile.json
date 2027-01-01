@@ -14,7 +14,7 @@
     ],
     "source": "Polish relay header, German service heading, Kopp closing, and Polish reception signature in clear; no decipherment on the sheet."
    },
-   "read": "read in part",
+   "read": "read",
    "date": "1921-07-21",
    "year": 1921,
    "shelfmark": "CAW-WBH, NDWP Division II, I.301.8.660 part 1, PDF p. 118 (folio 117, upper message)",
@@ -113,10 +113,11 @@
    "technique": [
     "statistical test"
    ]
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
   "first_break": false,
   "method": "read with known key",
@@ -178,7 +179,7 @@
     "reading_review": {"grade": "A", "by": "PR review of #4519 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-28", "note": "Decoded again with a separate script: the same text; 70 of 86 words whole. Connected Russian that goes on from no. 686. Sheet not compared."},
     "doc": "9167",
     "label": "Berlin to Moscow, Funkspruch Nr. 687 (21 July 1921)",
-    "state": "read in part",
+    "state": "read",
     "transcription": "transcription.txt",
     "decryption": "decryption.txt",
     "reading": "reading.md",

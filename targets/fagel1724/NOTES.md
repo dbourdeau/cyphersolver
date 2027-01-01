@@ -3,6 +3,8 @@
 Status: read in part. The key gives 339 of 359 cipher words: 50 of 50 in letter A, 35 of 36 in letter B, and **254 of 273 (0.930) in text C**. The two letters are read.
 Text C reads as whole sentences, but 19 of its words have a slip of the writer, so it stays under the 95% bar.
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 **The texts.** Three texts in numbers only, in one folder of letters that Griffier François Fagel at The Hague sent to the Dutch ambassador in Paris (Nationaal Archief, The Hague,
 1.10.29, Fagel archive, inv. 3796). No clear text is written on the cipher pages except the date and the day of receipt, and none of the three
 is signed outside the cipher. That Fagel wrote A and B rests on the folder (Fagel's letters to one ambassador) and on text C, which says that "M. le Greffier Fagel" passed on the manuscript.

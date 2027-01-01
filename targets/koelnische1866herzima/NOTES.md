@@ -2,6 +2,8 @@
 
 Status: read in part (31 Dec 2026). 35 of 40 cipher words (87.5%) in 2 notices are exactly what the key gives; 175 cipher signs. The floor for short texts is used for 1 of the notices (fewer than 40 cipher words, at most 2 holes; README Conventions). Key state: recovered from the cipher text alone.
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 Contributed by Jacob Houtrouw (writing as Jake Tschakka), with Claude Opus 5.6: [issue #5708](https://github.com/dbourdeau/cyphersolver/issues/5708), CC BY 4.0.
 
 ## The notices

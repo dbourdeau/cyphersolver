@@ -2,6 +2,8 @@
 
 Status: read in part
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 The writer asks whether his friend is still alive, asks after a Wannsee card, mentions a meeting with his sweetheart that evening, and signs off as Ephraem. The [German reading](reading.md) gives 35 of the 41 words directly from the key. Compare the [literal decryption](decryption.txt), [transcription](transcription.txt), [translation](translation.md) and [prior work](PRIOR_ART.md). The [original photograph](https://api.hcportal.eu/media/2769/cpc_1902-11-29_DE_Berlin_DE_Berlin__pic.jpg) is linked only.
 
 ## Two shapes within each of two earlier labels

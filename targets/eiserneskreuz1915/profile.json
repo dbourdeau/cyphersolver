@@ -5,7 +5,7 @@
   "documents": [
     {
       "id": "3133",
-      "read": "read in part",
+      "read": "not read",
       "shelfmark": "Service historique de la Défense, Vincennes, GR 1 K 686, NA to SA, catalogue 3133",
       "date": "11 March 1915, 14:17",
       "year": 1915,
@@ -221,7 +221,8 @@
       ],
       "what": "Maintainer decision (Daniel Bourdeau, delegated, 17 Dec 2026): a reading of 3133 and 3134 is published on ww1ciphers.com by Mark Allan (December 2026, same key and raw output) and of 3131 by Vincent Johansson, so all three parts are classed read from existing decipherment and the target gets no write-up page (NOTES Status: no write-up; Perwich precedent). Our free search of 15 Dec is recorded as independent work; publication by others came first or alongside, and the pages give no day. Mark Allan credited as prior solution. No text, key or count changed.",
       "result": "worked"
-    }
+    },
+    {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now decoded, not read; class stays read in part. No word was read or counted again.", "result": "partial"}
   ],
   "outcome": {
     "validation": {
@@ -279,7 +280,7 @@
         "doc": "3133",
         "label": "Catalogue 3133, NA to SA, 11 March 1915, 14:17",
         "language": "de",
-        "state": "read in part",
+        "state": "decoded, not read",
         "reading_review": {
           "grade": "B",
           "by": "PR review of #2476 (AI agent, for the maintainers); not a person",

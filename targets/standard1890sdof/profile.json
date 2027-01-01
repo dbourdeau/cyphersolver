@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "1890-06-14",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "The Standard (London), Saturday 14 June 1890, p. 1, col. 2 (personal column, SDOF.—; Newspapers.com image 409608042)",
    "year": 1890,
    "date": "14 June 1890",
@@ -125,7 +125,7 @@
   },
   {
    "id": "1890-11-29",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "The Standard (London), Saturday 29 November 1890, p. 1, col. 2 (personal column, SDOF.—; Newspapers.com image 409649658)",
    "year": 1890,
    "date": "29 November 1890",
@@ -185,7 +185,7 @@
   },
   {
    "id": "1891-06-20",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "The Standard (London), Saturday 20 June 1891, p. 1, col. 2 (personal column, SDOF.—; Newspapers.com image 409757709)",
    "year": 1891,
    "date": "20 June 1891",
@@ -304,7 +304,8 @@
    ],
    "what": "Statistical validation (docs/_validate.py): 932 tokens, 24 types, en-modern order 4: reading -2.316 per letter; random keys -7.704 (z 10.4); shuffled refit best -4.810 (mean -4.992, z 23.5); annealer on real text -2.316. Verdict: pass.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 3 texts now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
   "validation": {
@@ -337,7 +338,7 @@
    "verdict": "pass",
    "notes": "claimed per-occurrence score -2.316; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -2.316"
   },
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
   "method_basis": "Atbash reversed-alphabet substitution (a <-> z), recovered directly from the pooled ciphertext of the seven notices without any key sheet or crib.",
@@ -381,7 +382,7 @@
     "decryption": "decryption_1890-06-14.txt",
     "reading": "reading_1890-06-14.md",
     "language": "en",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.8462,
     "cipher_words": 26,
     "holes": 4,
@@ -445,7 +446,7 @@
     "decryption": "decryption_1890-11-29.txt",
     "reading": "reading_1890-11-29.md",
     "language": "en",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.8387,
     "cipher_words": 31,
     "holes": 5,
@@ -477,7 +478,7 @@
     "decryption": "decryption_1891-06-20.txt",
     "reading": "reading_1891-06-20.md",
     "language": "en",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.7586,
     "cipher_words": 29,
     "holes": 7,

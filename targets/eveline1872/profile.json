@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "1872-04-06",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Berliner Gerichts-Zeitung (Berlin), Saturday 6 April 1872, p. 4, column 1 (headed Eveline., signed Allan.)",
    "year": 1872,
    "date": "6 April 1872",
@@ -35,7 +35,7 @@
   },
   {
    "id": "1872-04-09",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "National-Zeitung (Berlin), Morgen-Ausgabe Nr. 164, Drittes Beiblatt, Tuesday 9 April 1872, p. 13, column 2 (notice 1418], headed Eveline, signed Allan.)",
    "year": 1872,
    "date": "9 April 1872",
@@ -65,7 +65,7 @@
   },
   {
    "id": "1872-04-13",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "National-Zeitung (Berlin), Erstes Beiblatt zu Nr. 172, Saturday 13 April 1872, p. 4, column 3 (notice 2107), headed Eveline, signed Allan.)",
    "year": 1872,
    "date": "13 April 1872",
@@ -175,10 +175,11 @@
    "kind": "verification",
    "what": "decode.py --check, docs/_replay.py --check, and 5,000-trial control.py confirm 177 of 208 grid words (85.1%; 177/209 printed = 84.7%) exact under the fixed rule, perm+orient z=+20.56 (p=0.0) and word-order-only z=+4.85 (p=0.0).",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 3 texts now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
   "method_basis": "5-column vertical word transposition with Fraktur consonant-ligature word reversal (ch, ck, ſt, ſſ intact), recovered directly from the ciphertexts via de-modern LMs without any key sheet or crib.",
@@ -224,7 +225,7 @@
     "reading": "reading_1872-04-06.md",
     "translation": "translation_1872-04-06.md",
     "language": "de",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.7632,
     "cipher_words": 38,
     "holes": 9,
@@ -241,7 +242,7 @@
     "reading": "reading_1872-04-09.md",
     "translation": "translation_1872-04-09.md",
     "language": "de",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.8395,
     "cipher_words": 81,
     "holes": 13,
@@ -258,7 +259,7 @@
     "reading": "reading_1872-04-13.md",
     "translation": "translation_1872-04-13.md",
     "language": "de",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.8889,
     "cipher_words": 90,
     "holes": 10,

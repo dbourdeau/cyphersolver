@@ -149,7 +149,7 @@
     "image_quality": "good",
     "notes": "256 includes the 3-group endorsement."
    },
-   "read": "read in part"
+   "read": "read"
   },
   {
    "id": "addms72438-f107",
@@ -181,7 +181,7 @@
   },
   {
    "id": "charles1644",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Warburton, Memoirs of Prince Rupert (1849), II p. 471",
    "date": "11 July 1644",
    "year": 1644,
@@ -528,7 +528,8 @@
    "kind": "sibling key",
    "what": "MS. Carte 194 ff. 12v-13r, transcribed by Michael Webb (Bodleian Libraries): 80 of 80 letters and 10 of 10 nulls equal to key 118, with 206 words. Tried unchanged on the unread texts of 1643-1645 and three of 1646: no English. The registered test is void, one positive control missed its threshold. See carte194/README.md.",
    "result": "partial"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 3 texts now read; class stays read in part. No word was read or counted again.", "result": "partial"}
  ],
  "outcome": {
   "method": "read with known key",
@@ -739,7 +740,7 @@
     "summary": "A woman's graphic-sign letter in English to a royalist officer: she had heard he was killed or taken, rejoices that he got safe to the King, and reproaches him for neglect after so many years' acquaintance. Deciphered with the lower alphabet of the neighbouring key sheet f. 106 (R8727), checked against the partial interlinear gloss; 122 of 128 words. Only line 6 is transcribed sign by sign (in f107_decode.py).",
     "language": "en",
     "read_share": 0.921,
-    "state": "read in part",
+    "state": "read",
     "note": "24 Oct 2026: 92.1% of the words of f107_reading.txt read as sense (v2_score explicit holes); coherent sentences but under the 95% read bar, so read in part."
    },
    {
@@ -791,7 +792,7 @@
     "translation": "f104_en.md",
     "summary": "Charles I to the Prince of Wales, from Newcastle on Candlemas day, the day before he was taken south. He is glad of what the Queen writes of the Prince, and commands him to let no persuasion or threat bring him into England before his father sends for him. The Queen is to judge whether a summons is real.",
     "language": "en",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.823,
     "reading_review": {
      "grade": "B",
@@ -809,7 +810,7 @@
     "reading": "charles1644_reading.txt",
     "summary": "After Marston Moor, the King asks Rupert to trust what Sir Lewis Dives tells him about an unidentified subject and General Goring. Dives had to discard his letters.",
     "language": "en",
-    "state": "read in part",
+    "state": "read",
     "cipher_markup": "⟦⟧",
     "cipher_words": 4,
     "holes": 1,

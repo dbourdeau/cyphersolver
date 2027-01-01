@@ -2,6 +2,8 @@
 
 Status: **read in part, open avenues** (153 of 173 cipher words = 88.4% exact; 20 words have a corrected, supplied or extra letter (`replay.json` counts 17, without `ca[f]ballos`, `rest[h]stablecer` and the stray `[teue]`); 872 of 879 cipher tokens have a value; 5,000-trial Spanish trigram permutation control: `Z = +8.53`, `0/5000`).
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 31 December 2026: 2 more telegrams (issues #5685 and #5735; 2 read), in the section "Two more telegrams in this key, 1870 and 1876".
 
 **Same key as `monroy1869`** (catalogue 13036; 21 of 21 shared values). One key, one entry: the two folders belong together.

@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "fr23202-f23",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "BnF, Français 23202, f. 23r-v",
    "date": "5 January 1652",
    "year": 1652,
@@ -173,11 +173,12 @@
    "kind": "verification",
    "what": "After that measurement, a human reader looked at the accent on 35 before 'co-mmande' among three controls (3 of 3 right): grave, so me. This departs from the criterion fixed beforehand. 50 of 52. On review the count by the criterion, 49, was kept.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
   "validation": {"date": "2026-12-22", "model": "fr-grand-siecle", "file": "validation.tsv", "tokens": 128, "types": 60, "tokens_per_type": 2.13, "score": -2.218, "nulls": {"random keys": {"n": 200, "mean": -3.448, "sd": 0.174, "max": -2.989, "z": 7.1, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -2.053, "sd": 0.043, "max": -1.996, "z": -3.9, "p": 1.0}}, "power": -2.082, "verdict": "underdetermined", "notes": "docs/_validate.py on the bare runs of f. 23, run at the write-up: too few signs for a table of this size. The test on ff. 26-27 is the evidence."},
-  "class": "read in part",
+  "class": "read",
   "key": "partial",
   "method": "key recovered based on adjacent plaintext",
   "method_basis": "Values from the interlinear decipherment on the leaf and its later copy at ff. 1-2, extended by context. Tomokiyo's published table of the same cipher was found only afterwards and confirms it.",
@@ -240,7 +241,7 @@
     "reading": "f23_reading.txt",
     "translation": "f23_translation.md",
     "language": "fr",
-    "state": "read in part",
+    "state": "read",
     "summary": "On his way back into France with troops, Mazarin waits two days at Epernay for his cannon. Most of the troops have marched so as to be at Méry-sur-Seine in two days, where he means to cross. He asks the abbé Fouquet for five or six trusted men for his guards.",
     "read_share": 0.942,
     "cipher_words": 52,

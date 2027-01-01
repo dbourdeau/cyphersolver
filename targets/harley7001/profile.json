@@ -31,7 +31,7 @@
         "image_quality": "good",
         "notes": "Numbers plus symbol letters; three apparent digits (8, 2, D) proved to be symbol letters (phi, reversed c, n-sign) once the key was read."
       },
-      "read": "read in part"
+      "read": "read"
     }
   ],
   "system": {
@@ -198,7 +198,8 @@
       "result": "worked"
     },
     {"date": "2026-10-24", "kind": "verification", "what": "Read bar applied per document (v10): 1 of 1 documents marked read measure under 95% of words read as sense (v2_score explicit holes) and are now read in part; read_share recorded for each.", "result": "partial"},
-  {"date": "2026-12-26", "kind": "verification", "technique": ["contextual inference"], "what": "Issue #4044 (warrofua, with Anthropic Claude): outside support for the conjectures 673 Lord Keeper and 455 oncle, and 'I conceive' for 160. All stay conjectures; class and count unchanged. Sources and images not opened in the review.", "result": "partial"}
+  {"date": "2026-12-26", "kind": "verification", "technique": ["contextual inference"], "what": "Issue #4044 (warrofua, with Anthropic Claude): outside support for the conjectures 673 Lord Keeper and 455 oncle, and 'I conceive' for 160. All stay conjectures; class and count unchanged. Sources and images not opened in the review.", "result": "partial"},
+    {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
   ],
   "outcome": {
     "method": "read after matching with key from external sources",
@@ -208,7 +209,7 @@
       "key extended or corrected",
       "sender or date identified"
     ],
-    "class": "read in part",
+    "class": "read",
     "fraction_read": 0.93,
     "key": "partial",
     "codes_open": {
@@ -251,7 +252,7 @@
         "reading": "R7766_reading.md",
         "language": "en",
         "read_share": 0.897,
-        "state": "read in part",
+        "state": "read",
         "note": "24 Oct 2026: 89.7% of the words of R7766_reading.md read as sense (v2_score explicit holes); coherent sentences but under the 95% read bar, so read in part."
       }
     ],

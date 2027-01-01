@@ -40,7 +40,7 @@
   },
   {
    "id": "enc2_dec1739",
-   "read": "read in part",
+   "read": "not read",
    "shelfmark": "Stockholm, Riksarkivet, Diplomatica Turcica, SE/RA/2119/2119.1/I/9/21 (image series R0003582), image 257 (right page, top)",
    "date": "second enclosure ('N 2'), 2/13 December 1739",
    "year": 1739,
@@ -498,7 +498,8 @@
    "kind": "verification",
    "what": "Review round 22 (PR #3040, AI agent review): image 248R carries the opening of Relation No. 30 with the decipherment between the lines, so image 263 is not a postscript; the 48 groups of the last paragraph compared with images 268R and 269, all match; letter and group scores and the comparison with Johansson's values reproduced. Words exact now computed by replay.py with a stated rule: 729 of 814 with the final key, 589 of 814 with the frozen one; the f of ö[f]wersättningen marked as supplied. The other bare and glossed pairs were not checked.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now decoded, not read; class stays read in part. No word was read or counted again.", "result": "partial"}
  ],
  "outcome": {
   "class": "read in part",
@@ -639,7 +640,7 @@
     "reading": "reading_enc2_dec1739.md",
     "translation": "reading_enc2_dec1739.md",
     "language": "fr",
-    "state": "read in part",
+    "state": "decoded, not read",
     "read_share": 0.36,
     "summary": "Four short ciphered runs, about a dozen words: what the Grand Vizier proposed and a matter to be begun.",
     "note": "A transcription of the contemporary decipherment. 14 words: 5 (36%) from confirmed key values, 2 (14%) on single or mixed values, 7 (50%) on the gloss alone.",

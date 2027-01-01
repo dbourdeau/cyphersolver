@@ -1,5 +1,7 @@
 # David Humphreys to Pickering, Madrid, 1799: the coded parts of despatches Nos. 188 and 214
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 Class: read in part (key recovered based on adjacent plaintext). The key is a table of Humphreys's code rebuilt from
 the State Department clerks' decipherments of his other despatches and from printed decoded texts, frozen and tested
 on a held-out despatch, then applied to two despatches of 1799 that carry no decipherment.

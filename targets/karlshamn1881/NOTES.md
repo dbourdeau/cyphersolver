@@ -5,6 +5,8 @@ the second value of printed ö (the writers leave ö unshifted, see "The key") a
 in context. From the scan alone, without that word: 153 of 165 (92.7%). The other 11 words are holes: 8 have a clear slip
 of the print and are read only after a marked correction, 3 are left open. Key state: recovered from the ciphertext alone.
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 ## The notices
 
 | Issue | Place | Signed | Words | As the key gives them | With ö = ö | With a doubtful sign in context | Holes |

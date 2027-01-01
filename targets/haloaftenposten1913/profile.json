@@ -89,7 +89,7 @@
   },
   {
    "id": "1913-08-10",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Nasjonalbiblioteket, nb.no, Aftenposten (Kristiania (Oslo)), 10 August 1913, p. 5 (nb.no)",
    "date": "10 August 1913",
    "year": 1913,
@@ -173,10 +173,11 @@
    "kind": "verification",
    "what": "Key run by script and words counted again in the review; 89 of 95 words. 4 of 4 notice(s) compared with the page image.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
   "method_basis": "Key found on the notices alone. One table gives connected Norwegian in four notices; only the letter for s changes after the first. 89 of 95 words are exact.",
@@ -297,7 +298,7 @@
     "decryption": "decryption.txt",
     "reading": "reading.md",
     "translation": "translation.md",
-    "state": "read in part",
+    "state": "read",
     "language": "no",
     "cipher_words": 22,
     "holes": 4,

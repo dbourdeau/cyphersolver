@@ -40,7 +40,7 @@
   },
   {
    "id": "no79",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "El Colegio de México, Biblioteca Daniel Cosío Villegas, Fondo Plutarco Elías Calles (CFCE), MX CM_CFCE_0020_0858, \"Breña, Enrique (General)\" (handle 20.500.11986/COLMEX/10043989), PDF p. 14 (telegram received at Oaxaca)",
    "date": "received 9 January 1924",
    "year": 1924,
@@ -75,7 +75,7 @@
   },
   {
    "id": "no1",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "El Colegio de México, Biblioteca Daniel Cosío Villegas, Fondo Plutarco Elías Calles (CFCE), MX CM_CFCE_0020_0858, \"Breña, Enrique (General)\" (handle 20.500.11986/COLMEX/10043989), PDF pp. 15-16 (telegram received at Oaxaca)",
    "date": "19 January 1924 (date line as received at Oaxaca)",
    "year": 1924,
@@ -259,7 +259,8 @@
    "what": "Third search of El Colegio de México's repository in Andrew Beling's Chrome (13 searches, 3 files opened: FCE_0011_4744, FCE_0009_2_2.7_0580, CFCE_0020_0078): no further message in this key, no copy of the cipher no. 67 that no. 1 answers, no clear text of Maycotte's no. 315, no key sheet.",
    "result": "failed"
   },
-  {"date": "2026-12-27", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 863 tokens, 80 types, es-modern order 4: reading -2.438 per letter; random keys -6.182 (z 10.3); key annealed onto shuffled ciphertext best -3.281 (mean -3.351, z 15.3); annealer on the real text -2.869. Verdict: pass.", "result": "worked"}
+  {"date": "2026-12-27", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 863 tokens, 80 types, es-modern order 4: reading -2.438 per letter; random keys -6.182 (z 10.3); key annealed onto shuffled ciphertext best -3.281 (mean -3.351, z 15.3); annealer on the real text -2.869. Verdict: pass.", "result": "worked"},
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 2 texts now read; class stays read in part. No word was read or counted again.", "result": "partial"}
  ],
  "outcome": {
   "validation": {"date": "2026-12-27", "model": "es-modern", "file": "validation.tsv", "tokens": 863, "types": 80, "tokens_per_type": 10.79, "score": -2.438, "nulls": {"random keys": {"n": 200, "mean": -6.182, "sd": 0.363, "max": -5.35, "z": 10.3, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -3.351, "sd": 0.06, "max": -3.281, "z": 15.3, "p": 0.1429}}, "power": -2.869, "verdict": "pass", "notes": "claimed per-occurrence score -2.168; polyphony 0.025; 4 unread tokens left out; annealer on the real text from random keys reached -2.869"},
@@ -331,7 +332,7 @@
    {
     "doc": "no79",
     "label": "No. 79, Breña to García Vigil, received 9 January 1924, relaying Maycotte's no. 315",
-    "state": "read in part",
+    "state": "read",
     "language": "es",
     "transcription": "transcription.txt",
     "decryption": "decryption.txt",
@@ -348,7 +349,7 @@
    {
     "doc": "no1",
     "label": "No. 1, Breña to García Vigil, received at Oaxaca 19 January 1924",
-    "state": "read in part",
+    "state": "read",
     "language": "es",
     "transcription": "transcription.txt",
     "decryption": "decryption.txt",

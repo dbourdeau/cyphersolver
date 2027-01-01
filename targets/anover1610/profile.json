@@ -31,7 +31,7 @@
     "image_quality": "unknown",
     "notes": "211 cipher-group occurrences in the contributor's analytical tokenization (contributor/tokenization_211.txt), counted with the measure tool on 14 Nov 2026 (221 tokens, of which 10 are the line labels). The project's own parser splits the same ten lines into 213 tokens (three groups cut differently). The signs are typographic approximations (delta, R, B, ji, a loop). Not checked against the manuscript images by the project (Memoria de Madrid refuses scripted requests); Brice Dudout's independent transcription agrees on every digit string."
    },
-   "read": "read in part"
+   "read": "read"
   },
   {
    "id": "i242-35",
@@ -60,7 +60,7 @@
     "image_quality": "unknown",
     "notes": "Two header lines and 28 cipher lines, signs by eye from screenshots; the line labels are not counted in the 733 tokens. Not compared with the manuscript by the project (Memoria de Madrid refuses scripted requests). The mapping of the three leaves to the Hispana idBib numbers 58438217, 58438218 and 58678720 was not made."
    },
-   "read": "read in part"
+   "read": "read"
   },
   {
    "id": "i242-59",
@@ -316,7 +316,8 @@
    ],
    "what": "Two letters of Philip III to the Count of Fuentes in this cipher (BNE Mss/8695 vol. 1, f. 13, 21 Feb 1610, and f. 40, 5 Mar 1610) matched with their clear leaves of the time (contributor_dudout_bne8695/): the values already in key.tsv fall in place for 0.973 of the groups on each (best of 200 shuffled tables 0.379 and 0.374); 49 signs added to key.tsv. None of the open codes of I 242,29 occurs, so its count does not change; corrections to the readings of I 242,35, 59 and 60 are proposed in corrections.tsv.",
    "result": "partial"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 2 texts now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
   "validation": {
@@ -349,7 +350,7 @@
    "verdict": "pass",
    "notes": "claimed per-occurrence score -1.948; polyphony 0.0; 6 unread tokens left out; annealer on the real text from random keys reached -2.119"
   },
-  "class": "read in part",
+  "class": "read",
   "method": "key recovered based on adjacent plaintext",
   "method_basis": "The contributor rebuilt a partial nomenclator from the clear texts of sibling letters in the same volume (I 242,33, 42, 47, 48) and applied it to I 242,29, whose cipher has no decipherment bound in. The reading reproduces from his transcription and table; the transcription was not compared with the manuscript by the project, and the sibling plaintexts were not seen by it.",
   "key": "partial",
@@ -478,7 +479,7 @@
     "decryption": "decryption.txt",
     "reading": "reading.md",
     "language": "es",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.899,
     "summary": "Philip III learns that Dutchmen have gone to set up a factory at Pinda on the coast of Angola, against the truce, and charges the Count of Añover to remedy it without sending anyone to the Islands, and to report.",
     "translation": "translation.md",
@@ -498,7 +499,7 @@
     "reading": "contributor_bauchau_242_35_59_60/reading_242_35.md",
     "translation": "contributor_bauchau_242_35_59_60/translation_242_35.md",
     "language": "es",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.926,
     "summary": "The King tells the Archduke what the Queen of France (regent after Henri IV's death) has proposed on the Jülich-Cleves claims: arms to be laid down together, the Archduke's troops sent back to their garrisons if her army is dismissed, the matter to be decided by law. About 93% of the words are sure; the gaps are words with no value and some filled from context.",
     "reading_review": {

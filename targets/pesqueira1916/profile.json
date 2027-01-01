@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "5759",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "FAPECFT, Archivo Fernando Torreblanca, Fondo Álvaro Obregón, inventory 79, fols. 29–31, UNM item 505.",
    "date": "1916-05-08",
    "year": 1916,
@@ -35,7 +35,7 @@
   },
   {
    "id": "5770",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "FAPECFT, Archivo Fernando Torreblanca, Fondo Álvaro Obregón, inventory 81, fol. 2, UNM item 507.",
    "date": "1916-05-10",
    "year": 1916,
@@ -138,10 +138,11 @@
   },
   {"date": "2026-12-11", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 167 tokens, 47 types, es-modern order 4: reading -2.316 per letter; random keys -6.499 (z 8.0); key annealed onto shuffled ciphertext best -2.741 (mean -2.925, z 5.0); annealer on the real text -2.517. Verdict: pass.", "result": "worked"},
   {"date": "2026-12-11", "kind": "verification", "what": "Write-up check (11 Dec 2026): read the UNM collection record cited in NOTES (item 504, fetched by script): rights stay with FAPECFT and the digital surrogates are licensed CC BY-NC-ND 4.0, so no crop of the scans was published; compared the contributor's hole count (25 of 30 words) with the repository replay (27 of 30 words exact, 165 of 167 groups) and found the difference to be the two fourth-row words counted as holes; built the page's decoding figure from key.tsv and the word audit of 5759.", "result": "worked"},
-  {"date": "2026-12-15", "kind": "verification", "what": "Second-reader comparison of both telegrams with the images (Brice Dudout, a maintainer, with Claude drafting, issue 2455), images first: all other groups agree; treimta (11 = m) and gonzalet (plain 18) confirmed as slips by human shape plates (controls right), existenca by one AI reader; they stay holes. The proposed probable words elemento and motivo (fourth CEED row, 1-in-26 coincidence argument) are recorded in NOTES, not counted; 25/30 unchanged. Image not re-opened here.", "result": "worked", "technique": ["other"]}
+  {"date": "2026-12-15", "kind": "verification", "what": "Second-reader comparison of both telegrams with the images (Brice Dudout, a maintainer, with Claude drafting, issue 2455), images first: all other groups agree; treimta (11 = m) and gonzalet (plain 18) confirmed as slips by human shape plates (controls right), existenca by one AI reader; they stay holes. The proposed probable words elemento and motivo (fourth CEED row, 1-in-26 coincidence argument) are recorded in NOTES, not counted; 25/30 unchanged. Image not re-opened here.", "result": "worked", "technique": ["other"]},
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 2 texts now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {"validation": {"date": "2026-12-11", "model": "es-modern", "file": "validation.tsv", "tokens": 167, "types": 47, "tokens_per_type": 3.55, "score": -2.316, "nulls": {"random keys": {"n": 200, "mean": -6.499, "sd": 0.525, "max": -5.105, "z": 8.0, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -2.925, "sd": 0.121, "max": -2.741, "z": 5.0, "p": 0.1429}}, "power": -2.517, "verdict": "pass", "notes": "claimed per-occurrence score -2.316; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -2.517"}, 
-  "class": "read in part",
+  "class": "read",
   "key": "partial",
   "method": "key recovered from ciphertext-only",
   "method_basis": "Fitted to 5759 and held out on 5770 (78 signs, 0 of 199 shuffles). The fourth row (signs 79–99) occurs twice in training and not in the reserve, so its start (D) is weak; the two words that need it are counted as holes. 00 has no value.",
@@ -170,7 +171,7 @@
    {
     "doc": "5759",
     "label": "5759 · Ignacio L. Pesqueira → Álvaro Obregón · 1916-05-08",
-    "state": "read in part",
+    "state": "read",
     "language": "es",
     "transcription": "telegrams/5759/transcription.txt",
     "decryption": "telegrams/5759/decryption.tsv",
@@ -194,7 +195,7 @@
    {
     "doc": "5770",
     "label": "5770 · Ignacio L. Pesqueira → Álvaro Obregón · 1916-05-10",
-    "state": "read in part",
+    "state": "read",
     "language": "es",
     "transcription": "telegrams/5770/transcription.txt",
     "decryption": "telegrams/5770/decryption.tsv",

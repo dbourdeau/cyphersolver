@@ -2,6 +2,8 @@
 
 Status: read in part, open avenues (maintainer review of PR #1692, round 33, 10 Dec 2026: 273 of 307 cipher words read, 88.9%; Cat. 4833 96 of 112, Cat. 4834 177 of 195; key recovered from ciphertext only, held-out test on p. 198 VALIDATED).
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 Contributed by impossiblebearclaw with Google Gemini (PR #1692).
 
 ## Summary

@@ -2,6 +2,8 @@
 
 Status: read in part (8 Nov 2026). Contributed by Prabal Gupta (issue #330; repository `prabal-rje/branicki-1757`, folder `mexico-1911`, commit af80f5e, CC BY 4.0): a ten-word coded stretch of a Spanish telegram, read with the shifted-alphabet key card that the same fonds holds for one of the signers. Checked here against its own files only (`VERIFICATION.md`); the CEHM scans are not reachable from the project, so no transcription was compared with a scan here.
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 ## The document
 
 CEHM-Carso, Mexico City, Fondo CMXV (Archivo Federico González Garza), CMXV.18.1770.2-4: a Western Union form of 19 May 1911 from Mexico City to "W. Olliphant" (a pencil note adds "F. Gonzalez Garza") at Missouri 1008, El Paso, Texas, signed Fausto E. Miranda and S. Herrera Moreno, received at 10:55 pm. Catalogue 1462 lists the Maderista junta's undeciphered telegrams of this fonds and carries this one as "partly read" from the archive's record ("Texto en clave y palabras descifradas", subject "Armisticio fue firmado"); no decipherment stands on the sheet and the pencil notes do not touch the coded words.

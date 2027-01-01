@@ -14,7 +14,7 @@
     ],
     "source": "Heading and signature in clear; no decipherment on the sheet."
    },
-   "read": "read in part",
+   "read": "not read",
    "date": "1921-04-29",
    "year": 1921,
    "shelfmark": "CAW-WBH, NDWP Division II, I.301.8.660, part 4, PDF p. 33 (f. 452, middle)",
@@ -118,10 +118,11 @@
    "technique": [
     "key-structure hypothesis"
    ]
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now decoded, not read; class read in part -> not read. No word was read or counted again.", "result": "partial"}
  ],
  "outcome": {
-  "class": "read in part",
+  "class": "not read",
   "key": "recovered",
   "first_break": true,
   "method": "key recovered from ciphertext-only",
@@ -170,7 +171,7 @@
    {
     "doc": "12110",
     "label": "Voikov to Stomonyakov, copy to Kopp, RAION radiogram (29 April 1921)",
-    "state": "read in part",
+    "state": "decoded, not read",
     "transcription": "transcription_sheet.txt",
     "decryption": "decryption_w7.txt",
     "reading": "reading.md",

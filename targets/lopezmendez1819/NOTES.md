@@ -2,6 +2,8 @@
 
 Status: **read in part, cipher words only.** 14 of the 15 cipher words (93%) read as sense; the 15th, "[?Maracaibo]", is a context guess. These are words read from context, with a partial table consistent with them. This is a plaintext-guided partial table, not a recovered key.
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 Fifteen underlined words in the letter read as "he estado preso cinco veces y he salido con fianza", "Mac Gregor", "para [?Maracaibo]" and "Santafé". The table fits them without conflict. It has not been checked against a biography or against another López Méndez cipher letter, because none was found or reached.
 
 **Why this status word.** The read bar counts words and sets no minimum length: under 95%, a document that builds coherent sentences is "read in part" (CONTRIBUTING.md; README Conventions), and short passages are already recorded by that bar (`targets/murray1801`, six code groups, is "read"). "Pointer" is for a reading sent without its texts, and all texts are here. The word applies only to the 15 cipher words. Our independent check found that "read in part" overstates the work if it is taken to imply a key, so `outcome.key` is "partial" and `outcome.contribution` claims no recovered key. If the reviewer prefers a pointer, that is a fair record too.

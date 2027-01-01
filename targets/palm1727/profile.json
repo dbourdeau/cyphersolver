@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "R7927",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "British Library, Add MS 32270 ff. 16-17; DECODE R7927",
    "date": "after 23 January 1726, probably February (catalogued 1727)",
    "year": 1726,
@@ -206,7 +206,8 @@
    "what": "An AI agent compared the first three cipher lines of f. 16v on the published crop: all 43 numbers agree with ct.txt; three clear words corrected (seith, hier, kommt). The other 142 numbers were not compared; no person has checked them.",
    "result": "partial"
   },
-  {"date": "2026-12-24", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 181 tokens, 53 types, de-1740s order 4: reading -2.054 per letter; random keys -5.315 (z 9.7); key annealed onto shuffled ciphertext best -2.749 (mean -2.828, z 14.9); annealer on the real text -2.763. Verdict: pass.", "result": "worked"}
+  {"date": "2026-12-24", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 181 tokens, 53 types, de-1740s order 4: reading -2.054 per letter; random keys -5.315 (z 9.7); key annealed onto shuffled ciphertext best -2.749 (mean -2.828, z 14.9); annealer on the real text -2.763. Verdict: pass.", "result": "worked"},
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {"validation": {"date": "2026-12-24", "model": "de-1740s", "file": "validation.tsv", "tokens": 181, "types": 53, "tokens_per_type": 3.42, "score": -2.054, "nulls": {"random keys": {"n": 200, "mean": -5.315, "sd": 0.337, "max": -4.499, "z": 9.7, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -2.828, "sd": 0.052, "max": -2.749, "z": 14.9, "p": 0.1429}}, "power": -2.763, "verdict": "pass", "notes": "claimed per-occurrence score -2.054; polyphony 0.0; 4 unread tokens left out; annealer on the real text from random keys reached -2.763"}, 
   "method": "key recovered from ciphertext-only",
@@ -219,7 +220,7 @@
    "sender or date identified",
    "catalogue correction"
   ],
-  "class": "read in part",
+  "class": "read",
   "fraction_read": 0.978,
   "fraction_read_method": "measured",
   "fraction_read_unit": "tokens",
@@ -261,7 +262,7 @@
     "decryption": "decryption.txt",
     "reading": "reading.md",
     "translation": "translation.md",
-    "state": "read in part",
+    "state": "read",
     "language": "de",
     "read_share": 0.846,
     "reading_review": {"grade": "A", "by": "PR review of #3529 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-24", "note": "Connected German that joins the clear words around each passage (seine gefaehrliche passage ueber das meer; den praetendenten das gouvernement deren niderlanden an zu uertrauen). 22 of 26 cipher words; four code groups open. verify_replay.py rerun, same output. Numbers not compared with the images."},

@@ -3,6 +3,8 @@
 Status: read in part: 99 of 125 cipher words (79.2%); every gap is blocked. Page: `docs/forlivio1459.html`.
 Key state: recovered from ciphertext-only by the contributor, then confirmed by the key sheet of the time.
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 Archivio di Stato di Milano, Carteggio Visconteo-Sforzesco, cart. 1597 no. 142 (pencil 135), one leaf, cipher and clear Italian mixed. Until 31 Dec 2026 a part of catalogue 2405; it has its own key.
 Contributed by Mikael Hammarlind, with Claude (issue #5599, CC BY 4.0). The files follow his comment of 31 Dec 2026, 09:27 UTC, which replaces the figures of the issue text
 ("read", 43 of 47, 95.9%). His Zenodo record 25826992 holds the older state.

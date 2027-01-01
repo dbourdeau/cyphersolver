@@ -4,6 +4,8 @@ Status: **read in part, open avenues**
 Key state: recovered
 Method: key recovered based on plaintext from external sources.
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 Catalogue: 345. The National Archives calls the volume "Letters not deciphered". They were deciphered: the clear French of 27 of the 28 letters lies in SP 95/101, and the last page of the 28th (25 February 1755) in SP 95/102. The writer is Baron Carl Gedda, chamberlain at the Swedish court and secret correspondent of the British government. New here are the key and pages 1 to 7 of the letter of 25 February 1755, for which no copy has been found. The letter of the marquis del Puerto that shared this entry is another cipher: [delpuerto1748](../delpuerto1748/NOTES.md).
 
 - 25 February 1755, page 1, The National Archives, Kew, SP 95/136, letter of 25 February 1755, page 1: 190 of 225 cipher words, read in part

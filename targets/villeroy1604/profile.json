@@ -5,7 +5,7 @@
   "documents": [
     {
       "id": "fr7129-f268-1604nov02",
-      "read": "read in part",
+      "read": "read",
       "shelfmark": "BnF Francais 7129, ff. 268r-268v (Gallica ark:/12148/btv1b8555834s, canvases 541-542)",
       "date": "2 November 1604",
       "year": 1604,
@@ -121,7 +121,8 @@
       "kind": "verification",
       "what": "Andrew Beling, with AI agents: ran decode.py --check, docs/_replay.py --check (107/116 words exact = 92.2%, 349/361 units exact = 96.7%, 8 marked, 1 unread, 0 unmarked diffs), control.py (fr-1600-letters, N=2,000, real -1.9984 vs null mean -3.4962, z = +11.05, 0/2000 exceed), and docs/_validate.py (fr-1600-letters, reading -1.992 vs random keys -3.472 z = +10.4 p = 0.005, vs shuffled refit -2.257 z = +9.2; verdict: pass).",
       "result": "worked"
-    }
+    },
+    {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
   ],
   "outcome": {
     "validation": {
@@ -154,7 +155,7 @@
       "verdict": "pass",
       "notes": "claimed per-occurrence score -1.992; polyphony 0.0; 18 tokens (doublers, cancelled pairs, and nulls) excluded as ? in validation.tsv so docs/_validate.py tests pure static substitution; verdict pass (beats shuffled refit by z = +9.2 and random keys by z = +10.4), corroborated by control.py N=2000 with active controls (z = +11.05, 0/2000 exceed)"
     },
-    "class": "read in part",
+    "class": "read",
     "key": "recovered",
     "first_break": true,
     "method": "read with known key",
@@ -207,7 +208,7 @@
       {
         "doc": "fr7129-f268-1604nov02", "reading_review": {"grade": "B", "by": "PR review of #5349 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-30", "note": "107 of 116 words; clear French, 9 holes"},
         "label": "Nicolas de Neufville de Villeroy to Jacques Bongars, Fontainebleau, 2 November 1604 (BnF Francais 7129, ff. 268r-268v)",
-        "state": "read in part",
+        "state": "read",
         "language": "fr",
         "transcription": "transcription.txt",
         "decryption": "decryption.txt",

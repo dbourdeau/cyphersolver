@@ -103,12 +103,13 @@
       ],
       "what": "Ran 5,000-trial random homophonic key permutation control over all 1,398 valued fraction tokens; true key passed with z > 15 and 0/5,000 nulls reaching its score.",
       "result": "worked"
-    }
+    },
+    {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
   ],
   "outcome": {
     "key_evidence": "The values put back at their line and place give words of the key text itself: line 1 begins \"на суді вия\", line 2 \"ті в які робила\", line 3 \"шовик\" (the end of a divided \"большовик\"). This order was not used by the text it deciphers.",
     "validation": {"date": "2026-12-28", "verdict": "pass", "notes": "Bigram score -2.388; 5,000 random permutations of the key: mean -3.385, z = 5.9, none as high (control.py, run again for the write-up, 28 December 2026)."},
-    "class": "read in part",
+    "class": "read",
     "key": "recovered",
     "method": "key recovered from ciphertext-only",
     "method_basis": "95 of 96 distinct fraction signs recovered across both passages (1,398/1,399 ciphered tokens = 99.93%), independently confirmed by coherent Ukrainian key-text fragments along lines 1–2 and 5,000-trial permutation control.",
@@ -147,7 +148,7 @@
         "decryption": "decryption.txt",
         "reading": "reading.md",
         "translation": "translation.md",
-        "state": "read in part",
+        "state": "read",
         "language": "uk",
         "read_share": 0.8716,
         "cipher_words": 218,

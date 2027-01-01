@@ -111,7 +111,7 @@
   },
   {
    "id": "compiegne_17aug1730",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Gelders Archief (Arnhem), 0613 Familie Bentinck / Aldenburg Bentinck, inv. nr. 3889, scans 29, 30 (front and back of one leaf; no numbers on 29)",
    "date": "17 August 1730",
    "year": 1730,
@@ -348,10 +348,11 @@
    ],
    "what": "Andrew Beling, with AI agents: an agent that had not made the reading counted the words, compared 231 numbers with the images and 80 key entries with the book: no difference. Its count is used. A fourth agent did the same for scans 14, 30 and 40, reading every number from the image: one difference (793 or 799 in 30.13), not counted. A fifth agent counted the letter of 16 September: 120 of 123.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
   "method": "read after matching with key from external sources",
   "method_basis": "Every value comes from the period code book in the Fagel archive. The July letter was read before from a slip of the time.",
@@ -475,7 +476,7 @@
     "reading_review": {"grade": "A", "by": "PR review of #3998 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Read as sentences with the English: the cipher words fit the clear text around them in French. 14 of 17 cipher words come from the code book of the time; the others are marked or left as the book gives them. Not compared with the scans in this review. No person has checked the signs."}, "reading": "1730-08-17_reading.md",
     "translation": "1730-08-17_translation.md",
     "language": "fr",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.824,
     "cipher_words": 17,
     "holes": 3,

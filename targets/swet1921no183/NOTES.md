@@ -2,6 +2,8 @@
 
 Status: no write-up (one of the Soviet radiograms of 1921, listed on the page of targets/swet1921). Read in part: 64 of 71 cipher words stand whole on the two copies together (90.1%); 55 of 71 on the typed copy alone.
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 Contributor's summary: (**55 / 71 Russian cipher words stand whole verbatim, 77.5%** on the unmodified primary typed witness `CAW-WBH I.301.8.660/4 p. 65`; **64 / 71 = 90.1%** [or **65 / 71 = 91.5%** counting Soviet shorthand *Аусамта*] under transparent two-witness archival collation with our directly scan-verified secondary witness `CAW-WBH I.301.8.660/1 pp. 66–67`). **First break (`first_break: true`, `method: "key recovered from ciphertext-only"`):** recovers the **genuinely novel 29-column SWET Order `014`** (absent from `targets/swet1921/pool.tsv` and `targets/swet1921_latin/orders.tsv`), independently confirmed **100% blind** on **Catalogue `#9176` (`swet1921no614`, `CAW-WBH I.301.8.660/2 pp. 120–121`, `z = +24.40`, `0 / 5,000`)**.
 
 Contributed by João Costa (`joaocpst-code`, Independent Researcher) with Antigravity (Gemini Neon), CC BY 4.0.

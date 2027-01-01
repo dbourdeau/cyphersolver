@@ -30,7 +30,7 @@
     "image_quality": "good",
     "notes": "Corrected 20 Oct 2026 against the key (alignment.tsv): 72 and 79 are overbarred; '3ᵈ' is two signs. The 21 Sept count (40, ct_nov.txt) split 'a ,' style comma codes."
    },
-   "read": "read in part"
+   "read": "read"
   },
   {
    "id": "15sept1610",
@@ -264,7 +264,8 @@
   {"date": "2026-11-16", "kind": "verification", "what": "Read share recounted over cipher words only (README Conventions, 16 Nov 2026), the cipher taken as the words outside the {clear} braces of reading.txt, holes by words. 15 Sept (Dudout): 0.955 -> 0.867 (13/15; acompagne[?e], [?de]; 0.933 if the E3/Z2 look-alike counted as read), read -> read in part. 10 Nov (Dudout): 0.938 -> 0.900 (9/10; re[?c]ognoissant), read in part already. Lasry's 10 Nov excerpt (1.0) and the additional document (b1 0.953, b2 0.98, both 0.96; cipher only) unchanged. Target read in part unchanged.", "result": "worked"},
   {"date": "2026-12-16", "kind": "verification", "what": "Issue #2293 (Brice Dudout): a BnF reproduction of fr. 3541 (paid order, private, not attached) shows Lasry's additional-document pages b1 and b2 on ff. 5r and 5v (clear lead-ins 'celuy de Pindare avec la Cheville a esté' on 5r and 'l'accompagnant de dire que la Halle et le Cormier sollicitent tousjours' on 5v); the letter runs ff. 4-6 (Henri IV to Brèves, Paris, 5 Jan 1610) = DECODE R2077; f. 6r carries no cipher and the 29 Oct 2026 folios (5v and 6r, from the DECODE views) are superseded. The identification rests on two phrases matched on images the project has not seen and awaits George Lasry's confirmation; the reading of b1/b2 stays his (read from existing decipherment), so no count changes.", "result": "partial"},
   {"date": "2026-12-23", "kind": "verification", "what": "Correction of issue #2293: fr. 3541 ff. 4r-5v (with Lasry's b1/b2 on 5r-5v) is a letter of the regent ('ma regence', 'feu Roy Monseigneur', 'Roy Monsieur mon filz'), incomplete; f. 6r, signed Henry, 5 Jan 1610, is the end of another letter in another hand. Read on private images (DECODE R2077 views, BnF reproduction), split found again by a second AI reader without names. Lasry's reading unchanged.", "result": "worked"},
-  {"date": "2026-12-23", "kind": "verification", "what": "Rule hashed first (blind_check_2026-12-23_rule.md); two new AI readers matched the doubtful signs by shape, controls 14/16 and 15/16. 15 Sept no. 41 = Lasry's repeat sign (acompagnee), no. 52 = the table's 'De - J,': 13/15 -> 15/15 cipher words. 10 Nov no. 4: both put B3 first, not a C cell: re[c]ognoissant stays open, 9/10.", "result": "partial"}
+  {"date": "2026-12-23", "kind": "verification", "what": "Rule hashed first (blind_check_2026-12-23_rule.md); two new AI readers matched the doubtful signs by shape, controls 14/16 and 15/16. 15 Sept no. 41 = Lasry's repeat sign (acompagnee), no. 52 = the table's 'De - J,': 13/15 -> 15/15 cipher words. 10 Nov no. 4: both put B3 first, not a C cell: re[c]ognoissant stays open, 9/10.", "result": "partial"},
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
   "method": "read after matching with key from external sources",
@@ -273,7 +274,7 @@
    "transcription",
    "decipherment with ambiguous key"
   ],
-  "class": "read in part",
+  "class": "read",
   "key": "partial",
   "fraction_read": 0.9954,
   "fraction_read_method": "measured",
@@ -373,7 +374,7 @@
      "note": "v5 check 23 Oct 2026: 1610 French in the old spelling (recognoissant, arogance, timidite unaccented, se[roit]), so the explicit-hole share is the bar, not the plain word-list share. 10nov1610_reading.md: explicit 1.0 (3/3), plain 0.333 (1/3); the two sentences under the plain bar fail on the marked re[?c]ognoissant and on arogance/desarmement, period spellings. One sentence, it holds. Keeps read. Earlier: v3 verification 23 Oct 2026: scored on the two-passage reading.txt (0.0), a false alarm. The 10 Nov sentence written out whole in 10nov1610_reading.md: 1.0 explicit-hole (3/3, hole rate 0.062), plain 0.333 (1610 unaccented spellings arogance, timidite). Rests on Dudout's decipherment checked sign by sign; Lasry's CTTS decipherment agrees."
     },
     "reading": "10nov1610_reading.md",
-    "state": "read in part",
+    "state": "read",
     "translation": "10nov1610_en.md",
     "language": "fr",
     "read_share": 0.9,

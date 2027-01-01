@@ -3,6 +3,8 @@
 Status: **read in part**
 Key state: recovered
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 Not in the catalogue. No image is kept here.
 
 - 7 November 1654: [Biblioteca Apostolica Vaticana, Barb. lat. 9848, f. 143r](https://digi.vatlib.it/view/MSS_Barb.lat.9848/0289); 979 signs; 131 of 141 cipher words (92.9%): read in part

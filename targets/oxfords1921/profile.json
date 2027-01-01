@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "ie-ma-cp-05-02-01-p104-o1",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Military Archives (Dublin), Collins Papers, IE-MA-CP-05-02-01, PDF p. 104, para. 5(1)",
    "date": "11 Dec 1921",
    "year": 1921,
@@ -38,7 +38,7 @@
   },
   {
    "id": "ie-ma-cp-05-02-01-p104-o2",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Military Archives (Dublin), Collins Papers, IE-MA-CP-05-02-01, PDF p. 104, para. 5(2)",
    "date": "14 Dec 1921",
    "year": 1921,
@@ -158,10 +158,11 @@
    ],
    "what": "Each of the four garbled cipher pairs tried against every pair under the HALCYON square: for each exactly one pair gives the letters the sense needs (DO, UL, MD, VF), one letter from the copy (PO, HL, MP, YF).",
    "result": "partial"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 2 texts now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {"validation": {"date": "2026-12-15", "verdict": "not applicable", "notes": "Playfair digraph cipher: the key is a 5x5 square, not a value per sign, so the per-sign statistical test does not apply; the frozen keyword test beat 20 shuffled controls by 1.57 per quadgram (work/run_kcontrols_O1O2.txt)."}, 
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
   "method_basis": "Frozen dictionary search of Playfair keyword squares, beating 20 shuffled controls, and keyword-free Playfair annealing on both messages together reaching the same square.",
@@ -214,7 +215,7 @@
     "decryption": "decryption.txt",
     "reading": "reading.md",
     "language": "en",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.833,
     "floor_used": false,
     "cipher_words": 18,
@@ -236,7 +237,7 @@
     "decryption": "decryption.txt",
     "reading": "reading.md",
     "language": "en",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.8,
     "floor_used": false,
     "cipher_words": 10,

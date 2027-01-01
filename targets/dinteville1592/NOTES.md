@@ -5,6 +5,8 @@ Alex Zarco (GitHub alejandrozarco, PR #24, 6 Oct 2026), completing a partial key
 (github.com/noautopilot/cipher-lab, `ciphers/fr3621-dinteville-1592/`). Verified and written up here 7 Oct 2026.
 Catalogue item 183. First session 2026-09-21 (attempted, not read; kept below).
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 ## Result (PR #24, verified 7 Oct 2026)
 
 - f. 130: 514 of 522 cipher tokens read as sense (98.5%), measured by `scripts/measure.py` against `reading_f130.tsv`;

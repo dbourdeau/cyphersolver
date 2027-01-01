@@ -2,6 +2,8 @@
 
 Status: read in part (22 of 28 words, 78.6%); key recovered from ciphertext-only.
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 Dresden, SLUB, Mscr.Dresd.F.42, ff. 94r, 94v, 95r, 98r, 98v. Library scan, https://digital.slub-dresden.de/id486776174/191 and following.
 
 An officer in the Venetian camp hides his criticism in cipher: San Polo is too old and weak of mind, the lines are too wide for so few men, and at the storming of the town he asks whether the fighting began by chance or by order of the Captain General. It is one writer's doubt, not proof of an order.

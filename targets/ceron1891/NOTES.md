@@ -3,6 +3,8 @@
 Status: read in part. *no [1831]ará para campaña*: 3 of 4 cipher words. The verb is a code word (1831) and is open.
 Key state: letter table complete; of the code list only 4059 (usted) is known.
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 CEHM-Carso, Fondo DLI, [DLI-1.7.4541](https://visor.cehm.org.mx/assets/docx/fondos/jzd/DLI-1/7/4541/DLI-1.7.4541.0001.jpg), Reyes's copybook, page 612, Monterrey to Nuevo Laredo, catalogue 11451.
 
 [Transcription](transcription.txt) · [key](key.tsv) · [key output](decryption.txt) · [Spanish](reading.md) · [English](translation.md) · [decode.py](decode.py)

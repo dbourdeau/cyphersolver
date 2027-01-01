@@ -5,7 +5,7 @@
   "documents": [
     {
       "id": "6700",
-      "read": "read in part",
+      "read": "read",
       "shelfmark": "Central Military Archive of the Military Historical Bureau, Warsaw, Polish High Command Division II, I.301.8.660 part 6, ff. 828–829, PDF pp. 128–129",
       "date": "27 October 1920",
       "year": 1920,
@@ -62,10 +62,11 @@
     {"date": "2026-12-12", "kind": "control", "result": "worked", "what": "GPT-6.3 Astra (high) reran width 26 with 39 shuffled refits. The observed score was 1.33443531 and the maximum shuffle scored −0.23668786. GPT-6.2 Sol (high) reproduced all trial rows twice."},
     {"date": "2026-12-12", "kind": "reading", "result": "partial", "what": "GPT-6.2 Sol (high) froze the interpretation from the projection. The 1959 text subsequently identified its complete underlying circular and corroborated names, clauses and the likely value of the masked letter."},
     {"date": "2026-12-24", "kind": "reading", "result": "partial", "what": "The key output written out as Russian sentences and translated into English, with AI agents. Every corrected letter is marked (30 holes in 129 words), and so are the two surnames spelled from the 1959 print. check_marks.py compares the marks with words.tsv."},
-    {"date": "2026-12-25", "kind": "control", "result": "worked", "technique": ["statistical test"], "what": "Feng-Yi (Hamilton) Wang (PR #3893): the fixed order against 5,000 random orders of 26 columns, scored by the share of 58 common Russian letter pairs (control.py): 0.38691 against 0.2328 +/- 0.01284, z = +12.00, 0 of 5,000. The order was chosen by a search, so this shows that the output is Russian; it is not a new test of the order on another telegram."}
+    {"date": "2026-12-25", "kind": "control", "result": "worked", "technique": ["statistical test"], "what": "Feng-Yi (Hamilton) Wang (PR #3893): the fixed order against 5,000 random orders of 26 columns, scored by the share of 58 common Russian letter pairs (control.py): 0.38691 against 0.2328 +/- 0.01284, z = +12.00, 0 of 5,000. The order was chosen by a search, so this shows that the output is Russian; it is not a new test of the order on another telegram."},
+    {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
   ],
   "outcome": {
-    "class": "read in part",
+    "class": "read",
     "key": "partial",
     "first_break": false,
     "method": "key recovered from ciphertext-only",
@@ -107,7 +108,7 @@
         "label": "Berlin transmission of Chicherin’s 25 October circular",
         "reading_review": {"grade": "A", "by": "PR review of #3633 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-25", "note": "Connected Russian official prose; the 30 marked holes are single corrupted letters or names and do not break the sense."},
         "language": "ru",
-        "state": "read in part",
+        "state": "read",
         "transcription": "ciphertext.txt",
         "decryption": "decryption.txt",
         "reading": "reading_ru.md",

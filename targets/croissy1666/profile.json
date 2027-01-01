@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "0211",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Paris, BnF, Melanges de Colbert 136, ff. 205r-208v (views 207-211); Gallica btv1b10035629f",
    "date": "11 February 1666",
    "year": 1666,
@@ -40,7 +40,7 @@
   },
   {
    "id": "0212",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Paris, BnF, Melanges de Colbert 136, ff. 209r-217v (views 211-220); Gallica btv1b10035629f",
    "date": "12 February 1666",
    "year": 1666,
@@ -75,7 +75,7 @@
   },
   {
    "id": "0220",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Paris, BnF, Melanges de Colbert 136, ff. 356r-359r (views 358-361); Gallica btv1b10035629f",
    "date": "20 February 1666",
    "year": 1666,
@@ -225,10 +225,11 @@
    "what": "The checking agent looked at every place changed after its check: eight points, all applied. The lone 4 and one false word became holes: 3,444 of 3,796 words. Words of the prints put into 162 holes, marked and not counted.",
    "result": "worked"
   },
-  {"date": "2026-12-22", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 10799 tokens, 142 types, fr-1600-letters order 4: reading -1.961 per letter; random keys -4.155 (z 10.0); key annealed onto shuffled ciphertext best -2.838 (mean -2.861, z 61.4); annealer on the real text -2.549. Verdict: pass.", "result": "worked"}
+  {"date": "2026-12-22", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 10799 tokens, 142 types, fr-1600-letters order 4: reading -1.961 per letter; random keys -4.155 (z 10.0); key annealed onto shuffled ciphertext best -2.838 (mean -2.861, z 61.4); annealer on the real text -2.549. Verdict: pass.", "result": "worked"},
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 3 texts now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
   "method": "read with known key",
   "method_basis": "The key is S. Tomokiyo's; 2,817 words come from it alone and 627 more from values proved by the ministry's own decipherments in the same volume.",
@@ -311,7 +312,7 @@
     "reading": "reading_0211.md",
     "translation": "translation_0211.md",
     "language": "fr",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.928,
     "cipher_words": 834,
     "holes": 60,
@@ -327,7 +328,7 @@
     "reading": "reading_0212.md",
     "translation": "translation_0212.md",
     "language": "fr",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.909,
     "cipher_words": 2106,
     "holes": 192,
@@ -343,7 +344,7 @@
     "reading": "reading_0220.md",
     "translation": "translation_0220.md",
     "language": "fr",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.883,
     "cipher_words": 856,
     "holes": 100,

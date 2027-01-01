@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "c793",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Gelders Archief (Arnhem), 0370 Heren en graven van Culemborg, inv. nr. 1257, scans 793-795",
    "date": "4 Sept 1655",
    "year": 1655,
@@ -40,7 +40,7 @@
   },
   {
    "id": "ps797",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Gelders Archief (Arnhem), 0370 Heren en graven van Culemborg, inv. nr. 1257, scans 797-798",
    "date": "4 Sept 1655 (P.S.)",
    "year": 1655,
@@ -145,7 +145,7 @@
   },
   {
    "id": "w787",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Gelders Archief (Arnhem), 0370 Heren en graven van Culemborg, inv. nr. 1257, scans 787-789",
    "date": "7 Sept 1655",
    "year": 1655,
@@ -180,7 +180,7 @@
   },
   {
    "id": "w813",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Gelders Archief (Arnhem), 0370 Heren en graven van Culemborg, inv. nr. 1257, scans 813-814",
    "date": "14 Sept 1655",
    "year": 1655,
@@ -406,7 +406,8 @@
    "kind": "verification",
    "what": "Decrypt audit (research/decrypt_audit): the script flagged 132 of 410 words in four texts. Causes: clear words quoted in the transcriptions and copied by scripts/decrypt.py but not produced by the key, the stated uu = w convention, the scan order 793/795/794 of transcription_c793.txt against 793/794/795 in the reading, and each reading file holding the text twice. Re-checked with a read-only snippet: the six decryption files rebuild identically from transcription and key.tsv; all 148 marked lines resolve to the mechanical decryption; the sentence text equals the reading side of the marked block. Unmarked departures: 0. Nothing changed. The scans were not re-opened.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 5 texts now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
   "validation": {
@@ -439,7 +440,7 @@
    "verdict": "pass",
    "notes": "claimed per-occurrence score -2.245; polyphony 0.0; 2 unread tokens left out; annealer on the real text from random keys reached -2.245"
   },
-  "class": "read in part",
+  "class": "read",
   "key": "partial",
   "method": "key recovered based on adjacent plaintext",
   "method_basis": "Simple substitution of letters by numbers; the key was found in c793 from the clear words around the runs and the name Krockow (an outside guess), frozen, then tested on the margin decipherment of scan 819 (196 of 209 letters in order, 0.938) and the two glosses of scan 797, and applied unchanged to Waldeck's two letters (51 has no value).",
@@ -499,7 +500,7 @@
     "reading": "reading_c793.md",
     "translation": "translation_c793.md",
     "language": "de",
-    "state": "read in part",
+    "state": "read",
     "summary": "The army will be on the Vistula within ten days and Waldeck's troops are to be there; ships ready in the Königsberg Haff; 24,000 lb of bread a day, as much beer, forage for 6,000 horses; Gerhard Roggen at Danzig and Christoph Melchior to help; the artillery pieces to be left behind but the horses brought; Danzig refuses passage, von Krockow sent to treat with the city and the voivodes.",
     "note": "Read share over cipher words only (16 Nov 2026): 142 of 167 cipher words verbatim (0.850); clear words out of the count, a word broken across a line counted once, repairs (the writer's one-digit slips; no key of the time survives), context fills, guesses and holes not read, a line end in the binding where nothing is lost read. Whole letter, clear included, not the measure: 0.909. Before: 286 words (about 104 of them clear), 260 verbatim (90.9%), 4 marked repairs, 21 context fills (letters lost in the binding of scan 794), 4 holes; checker clean share 0.70.",
     "reading_review": {
@@ -518,7 +519,7 @@
     "reading": "reading_ps797.md",
     "translation": "translation_ps797.md",
     "language": "de",
-    "state": "read in part",
+    "state": "read",
     "summary": "Send out fifty horsemen to find the Elector's march and report; small parties of five or six; build an entrenchment for about 500 foot on this side of the Vistula; ships ready to put the troops across if danger arises.",
     "note": "Read share over cipher words only (16 Nov 2026): 72 of 84 cipher words verbatim (0.857); clear words out of the count, a word broken across a line counted once, repairs (the writer's one-digit slips; no key of the time survives), context fills, guesses and holes not read, a line end in the binding where nothing is lost read. Whole letter, clear included, not the measure: 0.938. Before: 161 words (about 75 clear), 151 verbatim (93.8%), 3 repairs, 6 fills (binding of scan 798), 4 holes; clean share 0.765.",
     "reading_review": {
@@ -556,7 +557,7 @@
     "reading": "reading_l819.md",
     "translation": "translation_l819.md",
     "language": "de",
-    "state": "read in part",
+    "state": "read",
     "summary": "Radziwill gives to understand that they see no course but to place themselves under the Elector's protection; a general Prussian diet should be called by the Bishop of Ermland and the Elector should bring it about.",
     "note": "Read share over cipher words only (16 Nov 2026): 34 of 36 cipher words verbatim (0.944); clear words out of the count, a word broken across a line counted once, repairs (the writer's one-digit slips; no key of the time survives), context fills, guesses and holes not read, a line end in the binding where nothing is lost read. Whole letter, clear included, not the measure: 0.969. Before: 64 words, 62 verbatim (96.9%), 2 repairs, no holes; clean share 1.00. A summary decipherment of the time stands in the margin. Integration check: the last group of 819.11 is 12 (c), not 13; the slip reads lanctag.",
     "reading_review": {
@@ -575,7 +576,7 @@
     "reading": "reading_w787.md",
     "translation": "translation_w787.md",
     "language": "de",
-    "state": "read in part",
+    "state": "read",
     "summary": "Conditions with Sweden could hardly be worse; letters sent to Jacob Weiher, Elbing and Danzig; will speak to the Bishop of Ermland; Danzig offers ships; vivres against cartage money or security; news to General Sparr.",
     "note": "Read share over cipher words only (16 Nov 2026): 35 of 46 cipher words verbatim (0.761); clear words out of the count, a word broken across a line counted once, repairs (the writer's one-digit slips; no key of the time survives), context fills, guesses and holes not read, a line end in the binding where nothing is lost read. Whole letter, clear included, not the measure: 0.934. Before: Passages only. 106 words (about 63 clear), 99 verbatim (93.4%), 1 repair, 6 fills, 4 holes; clean share 0.889.",
     "reading_review": {
@@ -594,7 +595,7 @@
     "reading": "reading_w813.md",
     "translation": "translation_w813.md",
     "language": "de",
-    "state": "read in part",
+    "state": "read",
     "summary": "Weiher offers help; Vistula boats ordered at Marienwerder; Magnus reports that Thorn resolves to defend itself and plans a meeting with Danzig, Elbing and the three voivodes on the Vistula, and is not unwilling to help [51].",
     "note": "Read share over cipher words only (16 Nov 2026): 50 of 57 cipher words verbatim (0.877); clear words out of the count, a word broken across a line counted once, repairs (the writer's one-digit slips; no key of the time survives), context fills, guesses and holes not read, a line end in the binding where nothing is lost read. Whole letter, clear included, not the measure: 0.889. Before: 72 words, 64 verbatim (88.9%), 5 marked repairs (four of them line ends in the binding where nothing is lost, marked {[...]/}), 3 fills, 2 holes ([51] twice); checker clean share 0.833 on the sentence text.",
     "reading_review": {

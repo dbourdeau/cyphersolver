@@ -2,6 +2,8 @@
 
 Status: read in part (25 Dec 2026): No 26, 291 of 344 words (84.6%); No 3, 181 of 219 words (82.6%); together 472 of 563 (83.8%). Every hole waits for key material that is not known to exist.
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 **Solved by Team CIARA (issue #3738, 25 Dec 2026, CC BY 4.0).** They found the letters (issue #3636, 24 Dec 2026), found that the Dutch legations at
 Karlsruhe and Stuttgart used one code book, and rebuilt the code from the ministry's decipherments of five other letters. No code book has been found.
 

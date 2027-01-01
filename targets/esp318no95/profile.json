@@ -233,7 +233,8 @@
    ],
    "what": "Statistical validation re-run on recto and verso (docs/_validate.py): 1344 tokens, 45 types, es-golden-age order 4: reading -1.973 per letter; random keys -5.993 (z 7.8); key annealed onto shuffled ciphertext best -3.396 (mean -3.436, z 43.9); annealer on the real text -2.025. Verdict: pass.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 2 texts now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
   "validation": {
@@ -274,7 +275,7 @@
    "key recovered"
   ],
   "first_break": false,
-  "class": "read in part",
+  "class": "read",
   "fraction_read": 0.996,
   "fraction_read_method": "measured",
   "fraction_read_source": "decode.py --counts: all 1,364 symbols (recto 1,246, verso 118) carry a value; the five name codes Name1-Name5 are unidentified (1359/1364). Code readings ciudad, gente, rey, papa, cardenal rest on context; rey de romanos?, aunque?, y? tentative.",
@@ -374,7 +375,7 @@
     "translation": "no95_lasry_en.md",
     "language": "es",
     "read_share": 0.915,
-    "state": "read in part",
+    "state": "read",
     "note": "24 Oct 2026: 91.5% of the words of reading.txt (recto and verso) read as sense (v2_score explicit holes, v10_relabel.py measure); code groups read from context count as supplied words; under the 95% read bar, so read in part. Recto alone measured 92.4% before the verso was added."
    },
    {
@@ -390,7 +391,7 @@
     "translation": "texts/no95_ll1-13_en.md",
     "language": "es",
     "read_share": 0.88,
-    "state": "read in part",
+    "state": "read",
     "note": "24 Oct 2026: 88.0% of the words of texts/no95_ll1-13_reading.md read as sense (v2_score explicit holes); coherent sentences but under the 95% read bar, so read in part."
    }
   ],

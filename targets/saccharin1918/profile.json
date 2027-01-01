@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "8-9",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Dresden, Forum Polizeigeschichte Sachsen, inv. 8-9",
    "date": "undated; probably before the end of 1918",
    "year": 1918,
@@ -100,10 +100,11 @@
    "kind": "verification",
    "what": "Blind second transcription by the same model: 108 of 119 words the same; differences settled on the shape of the letters.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
   "method": "read with known key",
   "method_basis": "The key is written under the letter on the police board.",
@@ -154,7 +155,7 @@
     "reading": "reading.md",
     "translation": "translation.md",
     "language": "de",
-    "state": "read in part",
+    "state": "read",
     "summary": "A barrel has left Basel for Altmünsterol; two customs officers found nothing in it; the next load will be 100 kilos, 50 crystal and 50 tablets.",
     "read_share": 0.832,
     "cipher_words": 119,

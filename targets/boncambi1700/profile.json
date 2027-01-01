@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "ff324-329",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Wellcome Collection, London, MS.1295, ff. 324r-329r",
    "date": "1700",
    "year": 1700,
@@ -88,10 +88,11 @@
    "kind": "verification",
    "what": "Key run by script and words counted again in the review; 49 of 52 words. Page images: the cipher words on ff. 324r to 326r, 327r, 327v and 329r compared with the scans (canvases 675 to 679, 681, 682, 685). ",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
   "method_basis": "Only the vowels are changed, so the key follows from the words themselves; over the first of them a gloss gives the word in clear.",
@@ -139,7 +140,7 @@
     "decryption": "decryption.txt",
     "reading": "reading.md",
     "translation": "translation.md",
-    "state": "read in part",
+    "state": "read",
     "language": "it",
     "cipher_words": 52,
     "holes": 3,

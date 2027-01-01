@@ -2,6 +2,8 @@
 
 Status: read in part
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 Sid thanks Hilda for a postcard and asks her to send another. The card shows *The Grampians*, after S. J. Barnes. The picture alone does not locate Sid.
 
 [Reading](reading.md) · [Address and cipher](https://api.hcportal.eu/media/4507/pc_hcp_163_adr.JPG) · [Picture](https://api.hcportal.eu/media/4506/pc_hcp_163_pic.JPG) · [HCPortal 1482, pc_hcp_163](https://crypto.hcportal.eu/dashboard/cryptograms/1482)

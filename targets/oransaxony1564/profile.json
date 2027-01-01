@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "126",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Dresden, Saechsisches Hauptstaatsarchiv, Geheimer Rat (Geheimes Archiv), Loc. 8510/5, f. 139; WVO letter 126",
    "date": "16 September 1564",
    "year": 1564,
@@ -132,10 +132,11 @@
    "kind": "verification",
    "what": "An AI agent for the maintainers, not a person, compared the whole copy with the WVO scan, line by line, when the Huygens server answered again: one difference, the sch sign. Not blind to the text.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
   "method": "read after matching with key from external sources",
   "method_basis": "The key comes from sibling letters of the same correspondence whose decipherments of the time survive (WVO 98 and 153; WVO 124 per ajbeling), matched to this letter by OrjanLax345.",
@@ -195,7 +196,7 @@
     "reading": "reading.md",
     "translation": "translation.md",
     "language": "de",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.94,
     "cipher_words": 50,
     "holes": 3,

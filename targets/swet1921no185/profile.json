@@ -5,7 +5,7 @@
   "documents": [
     {
       "id": "swet1921no185",
-      "read": "read in part",
+      "read": "read",
       "shelfmark": "CAW-WBH I.301.8.660 part 1, PDF p. 63",
       "date": "1921-04-05",
       "year": 1921,
@@ -98,11 +98,12 @@
       "kind": "sibling key",
       "what": "Applied the published swet1921 decimal indicator table, transposition order 072 (width 20), and fixed Russian dinome table unchanged; decoded immediately with zero refitting.",
       "result": "worked"
-    }
+    },
+    {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
   ],
   "outcome": {
     "provenance": "contributed",
-    "class": "read in part",
+    "class": "read",
     "key": "recovered",
     "method": "read with known key",
     "method_basis": "Applied the published swet1921 decimal indicator table, transposition order 072 (width 20), and fixed Russian dinome table verbatim with zero refitting.",
@@ -149,7 +150,7 @@
       {
         "doc": "swet1921no185",
         "label": "Berlin to Moscow, Viktor Kopp dispatch 185 for Chicherin (1921-04-05)",
-        "state": "read in part",
+        "state": "read",
         "language": "ru",
         "transcription": "transcription.txt",
         "decryption": "decryption.txt",

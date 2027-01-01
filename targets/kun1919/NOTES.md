@@ -2,6 +2,8 @@
 
 Status: read in part.
 
+Class since 1 Jan 2027: **decoded, not read (under 40% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 A wireless telegram from Endre Rudnyánszky, the Hungarian Soviet Republic's envoy in Moscow, to Béla Kun in Budapest,
 intercepted and typed by Polish Field Radio Station No. 6, reads as Hungarian under a single columnar transposition of
 26 columns and 22 rows. The key was recovered from the cipher groups alone. The sentences read throughout; by the

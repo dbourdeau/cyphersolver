@@ -2,6 +2,8 @@
 
 Status: no write-up (read in part from existing decipherment, with completions; 117/124 words = 94.4% exact in replay across 6 cards; 7204 is 15/18 = 83.3% with the unread group yef and the second reading L. K. counted as holes; 7198 is 20/22 = 90.9% with L04 N. - L. counted as two holes; whether the folder gets a page is Daniel's choice)
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 ## Overview
 Six 1907 English postcards addressed to *Mr. W. Abbott, Stokelake Farm, Chudleigh, Devon* (all postmarked Wimborne) using the same Caesar `+1` encryption (`-1` decryption, `B->a .. A->z`), consolidated into one target per `#2495`:
 - **`7198`** (HCPortal 1372, `pc_hcp_53`, 1907-07-22): 56 letters, 20/22 words read (`90.9%`; resolves `L03 vtvbm` = *usual*; `L04 N. - L.` -> key `M. K.`, read `L. K.`, counted as two holes as on `7204`; 5,000-trial shuffled-key English trigram control `z = +6.729`, `0/5,000`, `p = 0.0002`).

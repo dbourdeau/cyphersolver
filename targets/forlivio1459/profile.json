@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "R5442",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Archivio di Stato di Milano, Carteggio Visconteo-Sforzesco, cart. 1597 no. 142, pencil 135 (DECODE R5442)",
    "date": "no year on the leaf; after May 1459, the date of the key (inferred); day xx(.)iij, not clear",
    "year": 1459,
@@ -145,10 +145,11 @@
    "what": "Review (AI agent): the key of the sheet applied to the sign list; 99 of 125 cipher words are its output, 26 are holes, every departure is marked (docs/_replay.py). Images not seen, solver not run.",
    "result": "worked"
   },
-  {"date": "2026-12-31", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 561 tokens, 56 types, it-cinquecento order 4: reading -2.436 per letter; random keys -4.15 (z 5.4); key annealed onto shuffled ciphertext best -2.746 (mean -2.793, z 10.5); annealer on the real text -2.62. Verdict: pass.", "result": "worked"}
+  {"date": "2026-12-31", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 561 tokens, 56 types, it-cinquecento order 4: reading -2.436 per letter; random keys -4.15 (z 5.4); key annealed onto shuffled ciphertext best -2.746 (mean -2.793, z 10.5); annealer on the real text -2.62. Verdict: pass.", "result": "worked"},
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {"validation": {"date": "2026-12-31", "model": "it-cinquecento", "file": "validation.tsv", "tokens": 561, "types": 56, "tokens_per_type": 10.02, "score": -2.436, "nulls": {"random keys": {"n": 200, "mean": -4.15, "sd": 0.317, "max": -3.358, "z": 5.4, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -2.793, "sd": 0.034, "max": -2.746, "z": 10.5, "p": 0.1429}}, "power": -2.62, "verdict": "pass", "notes": "claimed per-occurrence score -2.436; polyphony 0.0; 2 unread tokens left out; annealer on the real text from random keys reached -2.62"}, 
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
   "method_basis": "By the contributor, a solver on the ciphertext gave 444 of 543 letter signs their final value and the context gave the rest. The key sheet was found afterwards; it confirms 42 of 47 letter signs and gave the words and names. The order of the steps rests on his record.",
@@ -196,7 +197,7 @@
    {
     "doc": "R5442",
     "label": "R5442, to the Duke of Milan, probably from Avignon, 1459 or later",
-    "state": "read in part",
+    "state": "read",
     "language": "it",
     "transcription": "transcription_R5442.txt",
     "decryption": "decryption_R5442.txt",

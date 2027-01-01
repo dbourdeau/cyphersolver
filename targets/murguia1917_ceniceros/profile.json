@@ -40,7 +40,7 @@
   },
   {
    "id": "t491",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "AHSEDENA, Fondo Operaciones Militares, exp. XI/481.5/76, tomo V, PDF p. 248",
    "date": "21 December 1917",
    "year": 1917,
@@ -75,7 +75,7 @@
   },
   {
    "id": "t493",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "AHSEDENA, Fondo Operaciones Militares, exp. XI/481.5/76, tomo V, PDF p. 254",
    "date": "21 December 1917",
    "year": 1917,
@@ -173,10 +173,11 @@
    ],
    "what": "2,000 shuffled-key trials in control.py; real key strongly separates from null (p <= 0.0005).",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 2 texts now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
   "method_basis": "Pooled 3-telegram crib and +20 homophone recovery.",
@@ -250,7 +251,7 @@
     "reading": "reading.md",
     "translation": "translation.md",
     "language": "es",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.9221,
     "cipher_words": 77,
     "holes": 6,
@@ -272,7 +273,7 @@
     "reading": "reading.md",
     "translation": "translation.md",
     "language": "es",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.9265,
     "cipher_words": 68,
     "holes": 5,

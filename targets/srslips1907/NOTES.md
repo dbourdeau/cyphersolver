@@ -1,6 +1,8 @@
 # srslips1907: slips of the Socialist Revolutionary Party, December 1907
 
-Status: in progress (read in part: 294 of 380 words of a list of names, addresses and passwords. State changed on 31 December 2026 after a comparison with George Lasry's reading. 77.4 % is under the 80 % needed to write up a reading that still has workable gaps, so there is no page yet; the scans are needed to go further.)
+Status: in progress (read in part: 294 of 380 words of a list of names, addresses and passwords. State changed on 31 December 2026 after a comparison with George Lasry's reading. 77.4 % was under the 80 % then needed to write up a reading with workable gaps, so no page was made. Under the bar of 1 Jan 2027 it counts as read, and the write-up is still to be made.)
+
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
 
 IISG Amsterdam, Partija Socialistov-Revoljucionerov Archives, ARCH01038, inv. 743, images 92-97, 99-110, 130-139 (catalogue 11849). Scans: https://hdl.handle.net/10622/ARCH01038.743. No image is included here.
 

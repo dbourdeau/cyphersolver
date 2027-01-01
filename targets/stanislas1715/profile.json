@@ -40,7 +40,7 @@
   },
   {
    "id": "personal_letter_643R-644",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Stockholm, Riksarkivet, Diplomatica Polonica, SE/RA/2115/III/8/326 (image series 40008936), images 643 right, 644 left, 644 right",
    "date": "24 May 1715",
    "year": 1715,
@@ -222,7 +222,8 @@
    "what": "Nine key values added from the chancery's clear copy of the personal letter (24 scavoir, 89 assez, 106 ou, 122 la, 198 fu, 242 mo, 258 gi, 355 sans, 369 ce; adjacent plaintext of the same letter) and six groups of the transcription corrected on the images (643 H1 x3, 643 H12, 644 V10, 644 H3), each read by one lay reader copying the boxed numbers and words without seeing the proposals (williams_blindcheck_20261214/); the check confirms the figures and the clear-copy words, not that a group stands for the word. 644 H11 346 -> 348 not applied (not confirmed on the image by the PR review). Personal letter 210 -> 222 of 239 words (87.9% -> 92.9%), 17 holes; the contributor's 223 counted souhaite as read. By William L. L. Williams V (with Google Gemini and Claude).",
    "technique": ["key matching", "contextual inference"],
    "result": "partial"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class stays read in part. No word was read or counted again.", "result": "partial"}
  ],
  "outcome": {
   "class": "read in part",
@@ -300,7 +301,7 @@
     "reading": "reading_personal_letter.txt",
     "translation": "translation_personal_letter.txt",
     "language": "fr",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.929,
     "cipher_words": 239,
     "holes": 17,

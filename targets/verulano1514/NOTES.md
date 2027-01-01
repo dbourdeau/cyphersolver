@@ -2,6 +2,8 @@
 
 Status: read in part, open avenues. **Read in part, open avenues: 418 of 491 cipher words** (85.1 %; R5500 207 of 229, 90.4 %; R5553 211 of 262, 80.5 %). Method: key recovered from ciphertext-only (contributed). R5500 and R5553 deciphered with one key that Jakub Frąckiewicz (KubaFracek, issue #2583, 17 Dec 2026) recovered from the ciphertext alone, with Claude; the key recovery was re-run independently from the ciphertext by the review of #2583 and reached the same text. R5553 has lost its right edge and part of its foot. Written up 17 Dec 2026 (`docs/verulano1514.html`) after the known-keys and print steps (section of that date below); the target stays open on its workable gaps. Folded in on 17 Dec 2026 by an intake agent for the maintainers.
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 **The year in the folder name (1514) is inferred.** Neither letter is dated. The people fit the years of Duke Massimiliano Sforza (Milan lost in autumn 1515) and Ennio Filonardi's nunciature in Switzerland (1513-1517, by the Historical Dictionary of Switzerland as cited by the contributor; that page was not opened here). So about 1513-1515, the contributor's inference; 1514 is the middle of that range, nothing more.
 
 **The readings come from one AI-assisted reader** (the contributor, with Anthropic Claude, who made the sign lists from the DECODE images). There is no blind second transcription. Row 1 of R5500 was checked on the image by the review of #2583; R5553 was not checked on the image by anyone here.

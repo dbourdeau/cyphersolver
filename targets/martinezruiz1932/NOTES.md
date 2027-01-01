@@ -2,6 +2,8 @@
 
 Status: read in part; every gap is blocked from outside. 23 of 28 cipher words (82.1%) follow from the key and the transcription.
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 **Not a first break (`first_break: false`).** Daniel Bourdeau, 21 December 2026: read the telegram with the known War Ministry table; the text was not kept. Source: `research/hunt_2026-12-21/latam_spain2/held.json`. The work in this folder was done without it.
 
 **The table was known here before.** The War Ministry's number table of these years was already in this repository.

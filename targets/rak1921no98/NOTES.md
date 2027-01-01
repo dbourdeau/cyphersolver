@@ -3,6 +3,8 @@
 Status: read in part. 59 of 71 words (83.1%) stand in the output of the key without a repaired letter; the sense is clear.
 Key state: recovered from this message alone.
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 Transcription, key, reading and translation: Tarruck Wheeler with Claude (Anthropic), [issue #4516](https://github.com/dbourdeau/cyphersolver/issues/4516), CC BY 4.0. These notes, `decode.py` and `profile.json` were written by the review with Claude. No person has checked the figures or the reading.
 
 [Transcription](transcription.txt) · [key](key.json) · [repairs](repairs.tsv) · [script](decode.py) · [output](decryption.txt) · [Russian](reading.md) · [English](translation_en.md)

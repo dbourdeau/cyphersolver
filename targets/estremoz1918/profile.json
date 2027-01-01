@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "CX028-0032",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Museu da Presidência da República, Lisbon, PT/MPR/ASP/CX028/0032",
    "date": "undated, about October 1918",
    "year": 1918,
@@ -120,7 +120,8 @@
    ],
    "what": "Review: the rule in an own script gives the stated page and line for 33 of 34 groups; 12 entries agree with key tables of other targets. 25 of 29 words whole.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
   "validation": {
@@ -128,7 +129,7 @@
    "verdict": "not applicable",
    "notes": "The words come from a printed code book, not from a fitted key."
   },
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
   "method": "read after matching with key from external sources",
   "method_basis": "Printed code book of 1890; the page rule comes from another telegram of the museum with words written over the groups.",
@@ -185,7 +186,7 @@
    {
     "doc": "CX028-0032",
     "label": "Estremoz to Elvas",
-    "state": "read in part",
+    "state": "read",
     "language": "pt",
     "transcription": "transcription.txt",
     "decryption": "decryption.txt",

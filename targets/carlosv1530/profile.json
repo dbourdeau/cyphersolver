@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "april",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Madrid, Biblioteca Nacional de España, Mss/991, ff. 457r-461r (cipher on ff. 457v-460v)",
    "date": "21 April 1530",
    "year": 1530,
@@ -40,7 +40,7 @@
   },
   {
    "id": "july",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Madrid, Biblioteca Nacional de España, Mss/991, ff. 548r-549v",
    "date": "8 July 1530",
    "year": 1530,
@@ -186,10 +186,11 @@
    ],
    "what": "The July signs copied again from the page images, twice, and compared with the transcription.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 2 texts now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
   "method_basis": "Computer search on the April letter alone; the key found was then tested on the July letter.",
@@ -259,7 +260,7 @@
     "reading": "reading.md",
     "translation": "translation.md",
     "language": "es",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.932,
     "cipher_words": 752,
     "holes": 51,
@@ -281,7 +282,7 @@
     "reading": "reading.md",
     "translation": "translation.md",
     "language": "es",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.947,
     "cipher_words": 563,
     "holes": 30,

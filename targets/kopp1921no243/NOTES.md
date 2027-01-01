@@ -2,6 +2,8 @@
 
 Status: in progress. Read in part: 33 of 105 words stand whole (31.4%). The rest have letters in brackets, supplied from one figure of a pair or from the sense.
 
+Class since 1 Jan 2027: **decoded, not read (under 40% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 Summary by the contributor: **novel 32-column `SWET-Latin` transposition Order `013` recovered ciphertext-only (`27 / 32 = 84.4%` of columns from a truncated single-witness intercept; widest SWET transposition order recovered to date, exceeding previous maxima `W = 30` in `swet1921` and `W = 28` in `swet1921_latin`)**.
 
 - **Exact complete-pair fidelity:** **`307 / 315 = 97.46%`** across all `11` complete dinome pairs (`315` decoded pairs; `0` cells modified in Craig Vander Galien's frozen `targets/swet1921_latin/key.tsv`, SHA-256 `f7c5266d59e693e62346112717aef20ae432c1e1a1de6043ed4df6ee9111009c`).

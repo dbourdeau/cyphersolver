@@ -38,7 +38,7 @@
   },
   {
    "id": "batz1802",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "HStA Stuttgart, A 16 a Bü 404, views 11 right and 12 left (No 5)",
    "date": "31 Jul 1802",
    "year": 1802,
@@ -200,10 +200,11 @@
    ],
    "what": "Issue #4791 (Brice Dudout): the same group copied again by two agents without the key, rule hashed before. They read axc? and axi?, both in doubt, so the group stays a hole and 214 of 226 is unchanged. A zoomed capture, read by an agent who knew both readings, shows a detached dot near the sign, against the re-check of 27 Dec. AI readers only; reported in the issue, the copies are not in the folder.",
    "result": "failed"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
   "method": "read after matching with key from external sources",
   "method_basis": "The table filed with the instruction of the envoy Batz (Bü 402) was applied unchanged. No 74 reads as connected text; the letter to Batz reads but for eight words.",
@@ -296,7 +297,7 @@
     "reading": "reading_batz1802.md",
     "translation": "translation_batz1802.md",
     "language": "de",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.918,
     "cipher_words": 97,
     "holes": 8,

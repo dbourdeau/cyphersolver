@@ -5,7 +5,7 @@
   "documents": [
     {
       "id": "jacar-c06060726600",
-      "read": "read in part",
+      "read": "read",
       "shelfmark": "JACAR C06060726600 (NIDS, Ministry of Defense), 大本営-日清戦役電報綴-M27-3-115, frames 0873-0874",
       "date": "6 Jun 1894, 11:06 AM (Hiroshima -> Tokyo)",
       "year": 1894,
@@ -100,10 +100,11 @@
       "technique": ["statistical test"],
       "what": "Replaced the circular 86/86 self-comparison with an independent blind 22-table Japanese language-model test built from six other Meiji Japanese targets in this repo (1,742 base-kana tokens; hiroshima1894 excluded): Table 3 ranks #1 on 1-gram (z=+2.70), 2-gram (z=+4.13, margin +0.8296), 3-gram (z=+4.18), and dakuten validity (sole 9/9), and beats all 44 shifts and 1,000 random alphabets. Systematic JACAR searches also confirmed that June 1894 5th Division HQ outgoing drafts/war diaries are not online (documented in Open avenues).",
       "result": "worked"
-    }
+    },
+    {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
   ],
   "outcome": {"validation": {"date": "2026-12-25", "verdict": "not applicable", "notes": "A known table, named in clear in the telegram, was applied; no key was fitted to the text."}, 
-    "class": "read in part",
+    "class": "read",
     "key": "not applicable",
     "method": "read with known key",
     "key_evidence": "Clear header ダイサンゴウ explicitly names Table 3 of the 1877 Imperial Japanese Army 22-table kana system (JACAR C09084568800; Satoshi Tomokiyo, Cryptiana meijiarmy.htm; targets/kagoshima1879/dudout/key.tsv), independently verified on sibling telegram C06060728700 (Table 3 with contemporary translation) in the same volume.",
@@ -146,7 +147,7 @@
         "reading": "reading.md",
         "translation": "translation.md",
         "language": "ja",
-        "state": "read in part",
+        "state": "read",
         "cipher_words": 34,
         "holes": 5,
         "read_share": 0.853,

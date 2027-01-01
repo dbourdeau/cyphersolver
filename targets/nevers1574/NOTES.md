@@ -2,6 +2,8 @@
 
 Status: read in part. Birago's f. 21 letter is in clear and complete, and the French cipher slip pasted on it is deciphered in full with the f. 15 alphabet (14 Nov 2026); the duchess's f. 15 (continued in cipher on f. 16r) is read from its interlinear decipherment and a rebuilt alphabet, except f. 15v ll. 2-5 (illegible).
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 22 Oct 2026, reading audit (George Lasry's test: can sentences be built and translated?): **read**: f. 21 (Birago's
 clear fair copy, continuous Italian). **Decoded, not read**: f. 15, the duchess's two cipher pages; only the opening of
 the interlinear gloss and the clear closing on f. 16r are given. fraction_read 0.4 -> about 0.3 (estimated; the clear

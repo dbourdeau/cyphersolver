@@ -2,6 +2,8 @@
 
 Status: in progress. Layer 2 (the inline letter cipher, 37 words in four letters) is read with a one-to-one key rebuilt by Luca Müller with Claude (issue #2097, 13 Dec 2026); Layer 1 (107 graphic person signs, 17 types after the corrections of 14 Dec 2026) is unread, and no key sheet has been found. First transcription, symbol atlas and archival key hunt by `impossiblebearclaw` (11 Dec 2026). `outcome.class: "read in part"` in `profile.json`.
 
+Class since 1 Jan 2027: **decoded, not read (under 40% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 Catalogue `#2028` (`sophie1644`).
 
 ## Layer 2: the inline letter cipher (key rebuilt 13 Dec 2026, issue #2097)

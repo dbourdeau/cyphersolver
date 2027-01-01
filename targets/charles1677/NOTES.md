@@ -1,5 +1,7 @@
 # charles1677 — notes
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 Contributed by Brice Dudout (PR #1563), with Claude agents; lead: catalogue 454 (Daniel Bourdeau, Riksarkivet sweep).
 Outcome (maintainer review, 9 Dec 2026, round 28): key recovered based on adjacent plaintext (the contemporary sheet);
 read in part, 88 of 94 cipher words then, 87 of 93 (0.935) since 27 Dec 2026 (see Recount); every remaining hole is blocked from

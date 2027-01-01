@@ -2,6 +2,8 @@
 
 Status: no write-up. 39 of 44 cipher words come whole from the attested key (89%). The letter was printed with a decipherment in 1878. This folder corrects two words.
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 Contributed by warrofua (issue #3834; CC BY 4.0 by the statement in issues #3719 and #3726, 25 Dec 2026).
 
 ## What it is

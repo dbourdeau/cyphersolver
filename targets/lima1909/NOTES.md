@@ -8,6 +8,8 @@ and the target read in part; the earlier figure (each at 95.7% or above, 400 of 
 The open items are listed under Remaining gaps. Pairing the glosses with the groups gives 261
 values of a two-part (randomised) Portuguese code. The site page and the ledger rows are left to the maintainer.
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 Catalogue 409. Contributed by WAINUT (https://github.com/WAINUTAI). The work was done with AI language-model agents;
 the transcriptions were made with a vision-capable language model from the DigitArq images. A reviewing agent re-read
 six of the eight coded telegrams against the full-resolution scans (m0005, m0009, m0014 and m0018+m0016 group by group

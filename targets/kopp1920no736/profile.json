@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "12126",
-   "read": "read in part",
+   "read": "not read",
    "shelfmark": "Central Military Archive, Warsaw (CAW-WBH), Polish High Command Division II, I.301.8.660, part 6, PDF p. 46; part 6, PDF p. 44; part 6, PDF p. 45",
    "date": "14 December 1920",
    "year": 1920,
@@ -120,10 +120,11 @@
    "kind": "verification",
    "what": "Review: order applied to the project’s transcriptions gives the contributor’s rows; recount 47 of 141 words as received.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now decoded, not read; class read in part -> not read. No word was read or counted again.", "result": "partial"}
  ],
  "outcome": {
-  "class": "read in part",
+  "class": "not read",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
   "method_basis": "Annealing over column orders, scored with a four-gram model; no plaintext or crib. The review found the same order again with its own annealer.",
@@ -187,7 +188,7 @@
     "decryption": "decryption.txt",
     "reading": "reading.md",
     "translation": "translation.md",
-    "state": "read in part",
+    "state": "decoded, not read",
     "language": "de",
     "summary": "In German. End of a message signed Hugo Sonnenschein on three people lost in a storm between Vaida-Guba and Vardø on 28 September; then a message to the Comintern executive for Shatskin: the Berlin comrades have received only part of the money and ask Shatskin to come and share the responsibility.",
     "cipher_words": 141,

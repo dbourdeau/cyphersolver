@@ -2,6 +2,8 @@
 
 Status: read in part (14 Dec 2026; recounted 17 Dec 2026 with the 9 March notice): 74 of 93 cipher words read from the key unchanged (0.796, strict count of the read bar); 15 more read after a marked correction of a printing slip, 2 unread, 2 blotted. Key recovered from ciphertext-only; key state: recovered (Caesar shift 15).
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 Twenty-one notices in the *Petite correspondance* column of *Le Matin* (Paris), page 4, from 1 February to 19 August
 1895, written in the same cipher by two lovers (the 21st, 9 March, added 17 Dec 2026 from issue #2577). Most are headed or signed B. B. (printed B. B., B.B., Bb. or BB;
 the BnF OCR often reads it "8.8." or "88."). One, 3 August, is headed T. F. 19 but uses the same cipher and the

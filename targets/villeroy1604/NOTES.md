@@ -1,5 +1,7 @@
 # Nicolas de Neufville de Villeroy to Jacques Bongars, Fontainebleau, 2 November 1604
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 **Shelfmark:** Bibliothèque nationale de France, Département des Manuscrits, Français 7129, ff. 268r–268v (Gallica `ark:/12148/btv1b8555834s`, canvases 541–542).
 **Key witnesses:** Original contemporary key sheet in the same volume, BnF Français 7129, f. 275r (canvas 555; Cryptiana "Bongars collection" no. 3), supported by the contemporary clerk's symbol-similarity deciphering aid on BnF Français 7131, f. 228r (Gallica `ark:/12148/btv1b10509420g`, canvas 469).
 **Dateline and signature (f. 268v):** *"De Fon^tebleau ce ij^e novembre 1604. / V^re tres aff^ne ami et serv^r, de Neufville"* (**Nicolas de Neufville, seigneur de Villeroy**, Secretary of State to Henry IV, writing to **Jacques Bongars**, French resident in Germany).

@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "1885-08-17",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Bonner Zeitung (Bonn), Monday 17 August 1885, p. 4, column 2 (below Ad. Kaeuffer Kaffee)",
    "year": 1885,
    "date": "17 August 1885",
@@ -115,10 +115,11 @@
    "what": "decode.py --check and docs/_replay.py --check confirm 28 of 31 cipher words (90.3%) and 164 of 167 cipher letters (98.2%) exact from the scan alone, with 3 clear typesetter slips listed in slips.tsv.",
    "result": "worked"
   },
-  {"date": "2026-12-29", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 167 tokens, 25 types, de-modern order 4: reading -2.285 per letter; random keys -7.400 (z 10.3); key annealed onto shuffled ciphertext best -4.017 (mean -4.275, z 10.4); annealer on the real text -2.287. Verdict: pass (rerun in the review of 29 December 2026 after one letter was corrected).", "result": "worked"}
+  {"date": "2026-12-29", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 167 tokens, 25 types, de-modern order 4: reading -2.285 per letter; random keys -7.400 (z 10.3); key annealed onto shuffled ciphertext best -4.017 (mean -4.275, z 10.4); annealer on the real text -2.287. Verdict: pass (rerun in the review of 29 December 2026 after one letter was corrected).", "result": "worked"},
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {"validation": {"date": "2026-12-29", "model": "de-modern", "file": "validation.tsv", "tokens": 167, "types": 25, "tokens_per_type": 6.68, "score": -2.285, "nulls": {"random keys": {"n": 200, "mean": -7.4, "sd": 0.497, "max": -5.866, "z": 10.3, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -4.275, "sd": 0.191, "max": -4.017, "z": 10.4, "p": 0.1429}}, "power": -2.287, "verdict": "pass", "notes": "claimed per-occurrence score -2.285; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -2.287"}, 
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
   "method_basis": "Reciprocal 25-letter German Atbash (no j, n=n, with f̈ -> ü and Fraktur ſ/s -> h), recovered directly from the ciphertext without any key sheet or crib.",
@@ -161,7 +162,7 @@
     "reading": "reading_1885-08-17.md",
     "translation": "translation_1885-08-17.md",
     "language": "de",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.9032,
     "cipher_words": 31,
     "holes": 3,

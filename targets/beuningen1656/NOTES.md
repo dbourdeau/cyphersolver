@@ -6,6 +6,8 @@ On 15 March 1656, he warns that Dutch moves will arouse jealousy in Copenhagen a
 
 Status: read in part (two of three letters read: `1656-04-16` under the short-text floor, `1657-12-09` in full; `1656-03-15` in part; 25 December 2026).
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 Craig Vander Galien checked eleven disputed signs by eye, blind, with four hidden control signs (here confirming `1656-03-15` W01 g10 = `56` and W04 g02 = `55`, judging `1656-04-16` W07 g04 undecidable between `48` and `46`, and reading hidden control `46` right). The rest of the figures and readings were checked only by AI models (internal).
 
 AI disclosure. Google Gemini models found, transcribed and read these passages and reviewed the result; Anthropic Claude organised the work and checked single signs. All model reviews were internal. Craig Vander Galien is responsible for the submission.

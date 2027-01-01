@@ -2,6 +2,8 @@
 
 Status: read in part (strict word count: 68 of 73 cipher words verbatim from the key without emendation, `read_share = 0.9315`, 5 words with single/double-letter scribal slips counted as holes; 100% of fol. 61r transcribed and decoded; verso fol. 61v is blank).
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 ## Document & Provenance
 
 - **Archive & shelfmark:** Sächsisches Staatsarchiv, Hauptstaatsarchiv Dresden, `10024 Geheimer Rat (Geheimes Archiv)`, `Loc. 8485/4`, fol. 61r (microfilm Aufnahme 1658, frame `0073` right; verso fol. 61v on Aufnahme 1659, frame `0074` left, is blank).

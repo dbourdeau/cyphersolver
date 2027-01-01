@@ -8,6 +8,8 @@ occurrences of the undeciphered person signs and figures counted as holes (0.884
 recovered from the ciphertext alone, frozen and tested on held-out letters; a second agent solved it independently.
 Contributed by Andrew Beling, with AI agents (14 Nov 2026). Nothing has been checked by a person.
 
+Class since 1 Jan 2027: **decoded, not read (under 40% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 ## 1. What it is
 
 The Historical Manuscripts Commission's *Calendar of the Manuscripts of the Marquis of Salisbury*, part IV (1892),

@@ -192,9 +192,16 @@
     "state": "read in part",
     "cipher_words": 32,
     "holes": 7,
-    "reading_review": {"grade": "B", "by": "PR review of #4262 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "The Japanese builds official telegraph sentences (arrests, new officials, rebels not back, more troops). Seven of the 32 enciphered words are open: three code words without a value in four places, toochi (here) twice and taigai once. grid.py rerun: same output; 13 of 13 groups of the test telegram agree with its clear copy. Images not compared by this reviewer."},
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #4262 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-26",
+     "note": "The Japanese builds official telegraph sentences (arrests, new officials, rebels not back, more troops). Seven of the 32 enciphered words are open: three code words without a value in four places, toochi (here) twice and taigai once. grid.py rerun: same output; 13 of 13 groups of the test telegram agree with its clear copy. Images not compared by this reviewer."
+    },
     "read_share": 0.781,
-    "summary": "Officials of the prefecture have been arrested and new ones take office; the rebels are not back yet but seem to be returning, and more troops are needed."
+    "summary": "Officials of the prefecture have been arrested and new ones take office; the rebels are not back yet but seem to be returning, and more troops are needed.",
+    "note": "At or over the 75% bar, kept at read in part: the key failed its validation test."
    }
   ],
   "key_file": "key.tsv",

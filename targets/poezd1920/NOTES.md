@@ -2,6 +2,8 @@
 
 Status: in progress. Read in part: 13 of 15 cipher words read as the figures stand (86.7%), measured on `reading.md` (28 Dec 2026, after the rule for groups ending in 33; issue #3608). Two of the 13 (Помазкин, Карпенко) rest on a choice of sense, see Reading.
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 ## The document
 
 The end of a message (start missing on both copies), RAK to 1 RV: the Polish typed copy, CAW-WBH I.301.8.664, part 2,

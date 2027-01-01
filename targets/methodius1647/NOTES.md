@@ -2,6 +2,8 @@
 
 **Status:** read in part · 220 of 253 words exact (87.0% strict mechanical replay; 237 of 253 = 93.7% including 17 marked scribal slips and unenciphered superscripts; 1,353 of 1,467 decoded letters = 92.2% exact). Every remaining gap has a named external blocker (`illegible` or `needs-physical-access`).
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 ## Summary of result
 Strict 1:1 ink-only transcription and mechanical Simple Litoreia decipherment of all 14 Simple Litoreia pages in Russian State Library (Moscow), Fond 299 (N. S. Tikhonravov Collection), No. 154 (dated 7155 = AD 1647):
 - **Colophons and key-table motto (`ff. 761v-762r`, `C01-C04`, 2 pages):** **32 / 36** cipher words exact mechanically (**88.9%**; 4 marked holes: 1 scribal vowel slip in `C01`, 2 words with unenciphered plain-text titlo superscripts in `C02`, 1 omitted fita `ѳ` in Tab 5 of `C03`; all 36 words are semantically clear). Previously deciphered by Z. M. Guseinova (*Vestnik PSTGU*, Ser. V, 2017, vol. 26, pp. 96–108, pp. 97–98 and 102–103), credited here.

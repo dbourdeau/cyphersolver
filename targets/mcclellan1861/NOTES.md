@@ -3,6 +3,8 @@
 Status: read in part. Twenty-eight of the thirty-one telegrams read; C, T and U read in part. In C the film hides the beginnings of the last three lines: four words are supplied and three are seen only in part. In E the ends of two words are damaged, and in Y one word is blacked out.
 2,089 of the 2,099 message words are seen whole on the sheets (0.995). Forty-six of these were changed or supplied for the sense in the readings, and count as holes: 2,043 of 2,099 (0.973) are read. T stands at 78 of 90 (0.867) and U at 125 of 132 (0.947).
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 In June 1861 General Thomas A. Morris held Grafton in western Virginia with a small Union force and feared an attack. He wired George B. McClellan for help, with the words of the telegrams in a mixed order, so that nobody on the line could read them. "Delay may be fatal", says one.
 In the same way Allan Pinkerton, writing as E. J. Allen, sent news of the Confederates on the Kanawha, and McClellan told Colonel Lew Wallace, later the author of *Ben-Hur*: "This is not a time to calculate personal chances, nor is that ever the true spirit of a soldier."
 One sheet filed under June is a month younger: Anson Stager, the telegraph chief, passes on General Scott's news of the defeat at Bull Run.

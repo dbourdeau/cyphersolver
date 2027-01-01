@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "9926",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "CEHM-Carso, Fondo CDLIV (Colección José Y. Limantour), CDLIV.1a.1883.38.9926 (code telegram); translation CDLIV.1a.1883.38.9927 (draft) and 9928 (fair copy)",
    "date": "26 August 1899",
    "year": 1899,
@@ -857,10 +857,11 @@
    "kind": "literature search",
    "what": "George Lasry's requests of 31 December 2026 (research/ww1ciphers_lasry_2026-12-31/requests.md): 1 record(s) of this target copied into ww1ciphers_lasry.md with their credit lines and measured against our own decryption where we have one.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
-  "class": "read in part",
+  "class": "read",
   "key": "partial",
   "method": "read from existing decipherment",
   "method_basis": "The telegram's own contemporary translation (9927/9928, filed separately), checked against a code key frozen from three other glossed telegrams of the same code (held-out 28/28).",
@@ -1011,7 +1012,7 @@
     "reading": "reading_9926.md",
     "translation": "translation_9926.md",
     "language": "es",
-    "state": "read in part",
+    "state": "read",
     "summary": "The President has agreed a loan of 4 millions from the Banco de Londres, paying 2 1/4 on deposits once the Government can dispose of them freely; surplus funds, in an amount Limantour is to name, are to go in gold to the Bank of England (exchange today 23 13/16; at 24 or more cash could be converted here into gold and sent to Camacho to be kept at the English bank), Limantour to say how; Camacho asks authority to have the bonds of the new loan printed in the U.S.; the President asks whether unfinished, unsigned bonds in the U.S. might lead to something like an injunction against Morgan. Please decide.",
     "note": "Read through the contemporary translation filed as 9927/9928, which the CEHM record does not mention. 36 code-word values come only from that translation (36 tokens; with the hole ampida, 37 of the 65 code tokens have no key value); 28 are confirmed by the independent frozen key. Words: 43 clear verbatim, 4 numbers, 28 code (frozen key), 36 code (translation only), 1 hole (ampida, blank in the translation too, guess [?depositen]), 2 telegraphed words not rendered (te se). Reading checker clean share: running Spanish 0.50, translation 0.60; the checker counts the numbers and Ud./E.U. as holes. Strict recount (12 Nov 2026 integration): 111 of 119 words (units plus the five supplied words) = 0.933, read in part; the contributor's 0.97 counts the 114 telegram units only.",
     "reading_review": {

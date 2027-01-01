@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "f70v",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Vatican City, Biblioteca Apostolica Vaticana, Pal. lat. 1110, f. 70v, column b",
    "year": 1350,
    "date": "not dated; the manuscript is of the 14th century",
@@ -101,10 +101,11 @@
    "what": "By Tarruck Wheeler with Claude: lines 37 and 42 to 56 read on the Vatican scan; 16 more words, 13 left unread, five doubtful dots looked at again. The review compared the new words with the scan.",
    "result": "partial"
   },
-  {"date": "2026-12-25", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 730 tokens, 20 types, la-letters order 4: reading -2.122 per letter; random keys -6.797 (z 7.6); key annealed onto shuffled ciphertext best -3.955 (mean -4.065, z 23.7); annealer on the real text -2.122. Verdict: pass.", "result": "worked"}
+  {"date": "2026-12-25", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 730 tokens, 20 types, la-letters order 4: reading -2.122 per letter; random keys -6.797 (z 7.6); key annealed onto shuffled ciphertext best -3.955 (mean -4.065, z 23.7); annealer on the real text -2.122. Verdict: pass.", "result": "worked"},
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {"validation": {"date": "2026-12-25", "model": "la-letters", "file": "validation.tsv", "tokens": 730, "types": 20, "tokens_per_type": 36.5, "score": -2.122, "nulls": {"random keys": {"n": 200, "mean": -6.797, "sd": 0.619, "max": -5.092, "z": 7.6, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -4.065, "sd": 0.082, "max": -3.955, "z": 23.7, "p": 0.1429}}, "power": -2.122, "verdict": "pass", "notes": "claimed per-occurrence score -2.122; polyphony 0.0; 217 unread tokens left out; annealer on the real text from random keys reached -2.122"}, 
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
   "method_basis": "A regular key, guessed from the number of signs.",
@@ -156,7 +157,7 @@
     "reading": "reading.md",
     "translation": "translation.md",
     "language": "la",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.885,
     "cipher_words": 156,
     "holes": 18,

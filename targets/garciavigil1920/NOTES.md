@@ -3,6 +3,8 @@
 Status: read in part. 30 of 36 cipher words (83.3%) with every letter from the key as written; the other six need a telegraph slip corrected or a lost digit supplied.
 Key state: recovered. Four shifted alphabets, F-G-U-P.
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 Catalogue 5520. Fideicomiso Archivos Plutarco Elías Calles y Fernando Torreblanca, [UNM 2768](https://econtent.unm.edu/digital/collection/fapecft/id/2768), pp. 28-29 of 35. The receiving office wrote *Indescifrable* on it. The scan is linked, not copied.
 
 [Transcription](transcription.txt) · [key](key.tsv) · [key output](texts/t1_decryption.txt) · [Spanish](texts/t1_reading.md) · [English](texts/t1_translation.md)

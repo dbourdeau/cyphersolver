@@ -1,5 +1,7 @@
 # Foreign currency during the Tijuana races
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 **Read in part, 191 secure words in an estimated 250.** General Abelardo L. Rodríguez, governor of the Northern District, asks President Álvaro Obregón to allow foreign currency to circulate during the races. Visitors change money twice within hours. Rodríguez says local trade and public revenue depend on tourism. The text names the United States of North America. The denomination is inferred.
 
 [UNM 6701 pp. 36–38](https://econtent.unm.edu/digital/api/collection/fapecft/id/6701/download#page=36) · Tijuana no. 12 · 20–21 November 1923 · FAPECFT, Archivo Fernando Torreblanca, Fondo Álvaro Obregón, inventory 786 (6), ff. 282–284, stamps 385–387.

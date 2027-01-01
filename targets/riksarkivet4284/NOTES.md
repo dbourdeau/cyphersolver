@@ -6,6 +6,8 @@ cipher letter of 1628".
 
 Status: read in part, open avenues (22 Dec 2026: **127 of 158 cipher words read = 80.4%**, 31 holes; `743` of `761` cipher tokens = `97.6%` mapped mechanically by the archival DECODE `R4325` alphabet strip on `transcription_verified.txt`; full segmented Swedish/Latin `reading.md`, English `translation_en.md`, and `verify_replay.py` added). Earlier: key matched 26 Oct 2026 by Dolly Moulekhi (issue #98); identified in the 1888 print by Andrew Beling (issue #893).
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 Split on 14 Oct 2026 from `riksarkivet1628` under the one-key rule (George Lasry, 14 Oct 2026). Catalogue item 207
 bundled 14 Riksarkivet records; they are unrelated ciphers, each now with its own entry: the Bremen letters of 1631
 ([`targets/riksarkivet1628/`](../riksarkivet1628/NOTES.md), read), R4282 (George Lasry's

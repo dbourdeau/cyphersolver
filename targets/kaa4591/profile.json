@@ -31,7 +31,7 @@
     "image_quality": "good",
     "notes": "One char per sign in sysA2/r9408.tok; signs.txt written by signstream.py."
    },
-   "read": "read in part"
+   "read": "read"
   },
   {
    "id": "R9409",
@@ -121,7 +121,7 @@
     "image_quality": "good",
     "notes": "One char per sign in sysA2/r9413.tok; signs.txt written by signstream.py."
    },
-   "read": "read in part"
+   "read": "read"
   },
   {
    "id": "R9427",
@@ -471,7 +471,8 @@
    "what": "v3 verification of System A': the readings put the writer's clear text in [brackets] (scored as supplied words) and unread words as {?} (taken by the scorer for resolved codes, i.e. not counted). Both notations fixed in running texts (research/reading_audit/v3a_kaa.py): R9408 0.676 and R9413 0.663 explicit-hole keep read (marginal); R9410 f. 244r 0.323 and R9410 ff. 246-247 0.368 demoted to decoded, not read.",
    "result": "partial"
   },
-  {"date": "2026-10-24", "kind": "verification", "what": "Read bar applied per document (v10): 2 of 2 documents marked read measure under 95% of words read as sense (v2_score explicit holes) and are now read in part; read_share recorded for each.", "result": "partial"}
+  {"date": "2026-10-24", "kind": "verification", "what": "Read bar applied per document (v10): 2 of 2 documents marked read measure under 95% of words read as sense (v2_score explicit holes) and are now read in part; read_share recorded for each.", "result": "partial"},
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 2 texts now read; class stays read in part. No word was read or counted again.", "result": "partial"}
  ],
  "outcome": {
   "validation": {
@@ -574,7 +575,7 @@
     "reading": "r9408/R9408_reading.md",
     "translation": "r9408/R9408_en.md",
     "read_share": 0.897,
-    "state": "read in part",
+    "state": "read",
     "note": "24 Oct 2026: 89.7% of the words of r9408/R9408_reading.md read as sense (v2_score explicit holes); coherent sentences but under the 95% read bar, so read in part."
    },
    {
@@ -630,7 +631,7 @@
     "reading": "r9413/R9413_reading.md",
     "translation": "r9413/R9413_en.md",
     "read_share": 0.912,
-    "state": "read in part",
+    "state": "read",
     "note": "24 Oct 2026: 91.2% of the words of r9413/R9413_reading.md read as sense (v2_score explicit holes); coherent sentences but under the 95% read bar, so read in part."
    },
    {

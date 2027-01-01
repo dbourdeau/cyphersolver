@@ -1,5 +1,7 @@
 # Jacinto B. Treviño and Álvaro Obregón: five telegrams in the RBHD table, 10–11 May 1916
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 **Read in part.** 5 telegrams of the Treviño–Obregón line, all in one four-row table, RBHD. 82 of 96 cipher words are read (85.4%); the 14 holes are listed with their blockers under Remaining gaps.
 
 | Telegram | Date | From → to | Cipher words | Holes | Read | English |

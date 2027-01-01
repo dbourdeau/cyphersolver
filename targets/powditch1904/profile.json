@@ -30,7 +30,7 @@
         "image_quality": "fair",
         "notes": "Count the signs with --drop-first. Line labels and separators are excluded."
       },
-      "read": "read in part"
+      "read": "read"
     }
   ],
   "system": {
@@ -108,7 +108,8 @@
       ],
       "what": "Statistical validation (docs/_validate.py): 79 tokens, 21 types, en-modern order 4: reading -2.609 per letter; Verdict: too short.",
       "result": "partial"
-    }
+    },
+    {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
   ],
   "outcome": {
     "validation": {
@@ -123,7 +124,7 @@
       "verdict": "too short",
       "notes": "claimed per-occurrence score -2.609; polyphony 0.0; 1 unread tokens left out; annealer on the real text from random keys reached n/a"
     },
-    "class": "read in part",
+    "class": "read",
     "method": "key recovered from ciphertext-only",
     "method_basis": "We saw Tomáš Pavuk’s guesses Dear Linda and Sid? after copying the card and before fitting the key. We kept his five values + = d, x = e, - = a, 2 = r and ÷ = i. Sid? also suggested r = s, which fits thanks and is. From repetitions and English word patterns we found A = h, W = l, v = n, 7 and N = t, 1 = s, % = f, ∞ = p, o = c, T = y, B = u, Bj = w, | = b, Zf = k and Zr = o. The bare peak remains open. The cribs were guesses from this card. No clear copy or known key was available.",
     "key": "partial",
@@ -174,7 +175,7 @@
         "decryption": "decryption.txt",
         "reading": "reading.md",
         "language": "en",
-        "state": "read in part",
+        "state": "read",
         "summary": "Sid thanks Hilda for a postcard, says she would like the place and asks for another card soon.",
         "read_share": 0.875,
         "cipher_words": 24,

@@ -2,6 +2,8 @@
 
 Status: read in part, open avenues (214 of 226 cipher words, 94.7 %: No 74 125 of 129, No 5 to Batz 89 of 97, by the announced protocol; one group of No 74, `axi` or `axc`, stays open after two more blind copies on 28 Dec 2026: `second_pass/recheck-axc.md`). No 74 read, No 5 to Batz read in part. The table of `targets/normann1801` (HStA Stuttgart, A 16 a Bü 402) opens both. On larger captures 125 of 129 cipher words of No 74 (96.9 %) and 89 of 97 of the letter to Batz (91.8 %) are read. These figures come from a **second pass**; the first pass, on small captures, had 44 % and 50 % and is reported below unchanged.
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 Contributed by Brice Dudout, with Claude Opus 5.6 agents, 25 Dec 2026. No human palaeographer checked the copies.
 
 ## Documents

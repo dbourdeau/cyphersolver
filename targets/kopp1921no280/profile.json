@@ -5,7 +5,7 @@
   "documents": [
     {
       "id": "caw-660-4-p4-6",
-      "read": "read in part",
+      "read": "read",
       "shelfmark": "Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), I.301.8.660 part 4, PDF pp. 4-6",
       "date": "1921-04-22",
       "year": 1921,
@@ -128,10 +128,11 @@
       "kind": "transcription",
       "what": "220 DPI scan verification (25 Dec 2026, I_301_8_660_4.pdf pp. 4-6): Seven visually confirmed handwriting corrections plus heading correction (w 125 -> w 122 on p. 4) applied after 220 DPI inspection: grp[5] 90339 -> 90559 (p. 4), grp[10] 42620 -> 42690 (p. 4), grp[46] 79842 -> 79847 (barred 7, p. 5; restores копия), grp[61] 15320 -> 15390 (p. 5; restores двадцать), grp[72] 04672 -> 04677 (double barred 7, p. 5; restores небрежности), grp[80] 65720 -> 65790 (p. 5; restores terminal period), and grp[88] 27120 -> 27190 (p. 5; restores Передаите [Александре] и Елене). Exact cipher-word share rises to 41/49 (83.7%, 247/253 units = 97.6%); remaining 8 marked words are ink-confirmed slips (blocker set to illegible).",
       "result": "worked"
-    }
+    },
+    {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
   ],
   "outcome": {
-    "class": "read in part",
+    "class": "read",
     "key": "recovered",
     "method": "read with known key",
     "method_basis": "Uses Craig Vander Galien's frozen targets/swet1921/key.tsv Russian substitution table unchanged together with newly recovered 23-column SWET Order 073 permutation [7, 22, 1, 14, 18, 9, 15, 8, 0, 6, 4, 10, 11, 3, 17, 19, 21, 2, 16, 20, 13, 12, 5] (independently fitted via simulated annealing); 42 of 49 cipher words are exact (85.71%, 248/253 scored pairs exact = 98.0%, 0.0% unmarked differences).",
@@ -195,7 +196,7 @@
         "reading": "reading.md",
         "translation": "translation.md",
         "language": "ru",
-        "state": "read in part",
+        "state": "read",
         "reading_review": {
           "grade": "B",
           "by": "PR review of #3097 (AI agent, for the maintainers); not a person",

@@ -2,6 +2,8 @@
 
 Status: no write-up (one of the Soviet radiograms of 1921; see targets/swet1921). Read in part: 86 of 95 words stand whole (90.5%).
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 Contributed by João Costa (joaocpst-code) with Antigravity (Gemini Neon), PR #4415, CC BY 4.0; https://doi.org/10.5281/zenodo.25677950. These notes and `profile.json` were written from the files by the review.
 
 [Transcription](transcription.txt) · [key](key.json) · [output of the key](decryption.txt) · [Russian reading](reading.md) · [English translation](translation_en.txt) · [replay](replay.py) · [controls](control_results.json) · [contributor's text](plaintext_ru.txt)

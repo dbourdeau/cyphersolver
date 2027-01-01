@@ -2,6 +2,8 @@
 
 Status: read in part (542 of 562 code words, 96.4%), with the War Department's own code books. Books Nos. 1, 5 and 9 are read; Nos. 2 and 4 stay under 95% because of words that are not in the books.
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 Huntington Library, Thomas T. Eckert Papers. Pages: `https://hdl.huntington.org/digital/collection/p16003coll11/id/<item>`. None of these is among the 59 telegrams of `eckertsent1864`. T02 holds two telegrams in one entry. T24-T27, of 5 November 1864, were added after the first filing and stand at the end.
 
 - T01: 1863-05-03, Stanton to Dix, Fort Monroe, 3 May 1863, 4 pm (mssEC 16 p. 180, item 8250; issue #3453, no. 16)

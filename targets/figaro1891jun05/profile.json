@@ -5,7 +5,7 @@
   "documents": [
     {
       "id": "cat-6097",
-      "read": "read in part",
+      "read": "read",
       "shelfmark": "Le Figaro, Paris, 1891-06-05, classified notices, 243S; Müller crop 18910605-243S.jpg (catalogue 6097)",
       "date": "1891-06-05",
       "year": 1891,
@@ -97,10 +97,11 @@
       ],
       "what": "Recovered partial substitution key (vowels a,e,i,o,u -> w,x,0/o,y/i,z; phonetic consonant pairs s/z -> 1/2, m/n -> 3/4, v/f -> 5/6, c/q -> 7/8, l -> 9; b,g,p,r,t unchanged): 15/19 exact cipher words (78.95%), 4 marked telegraphic/clear-y words, 0 unmarked replay diffs, passed 5,000-trial pure French bigram control.",
       "result": "worked"
-    }
+    },
+    {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
   ],
   "outcome": {
-    "class": "read in part",
+    "class": "read",
     "key": "partial",
     "first_break": false,
     "method": "read from existing decipherment",
@@ -170,7 +171,7 @@
         "reading": "notices/6097/reading.txt",
         "translation": "notices/6097/english.txt",
         "language": "fr",
-        "state": "read in part",
+        "state": "read",
         "cipher_markup": "⟦⟧",
         "cipher_words": 19,
         "holes": 4,

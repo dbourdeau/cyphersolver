@@ -83,7 +83,7 @@
     },
     {
       "id": "5834",
-      "read": "read in part",
+      "read": "read",
       "shelfmark": "Le Figaro, Paris, 1879-05-10, classified notices, G. D. M.; Müller crop 18790510-GDM.jpg",
       "year": 1879,
       "date": "1879-05-10",
@@ -178,10 +178,11 @@
       "kind": "verification",
       "what": "Review round 21 (PR #2938, AI agent review): replay reproduced (36 of 40 words with i/y, 4 marked; 163 of 165 units), four crop hashes matched, cat. 5710 compared with the crop (9086930782750110 = PLANDULOUVRE); credit and method notes widened to all four notices.",
       "result": "worked"
-    }
+    },
+    {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
   ],
   "outcome": {
-    "class": "read in part",
+    "class": "read",
     "key": "recovered",
     "method": "read from existing decipherment",
     "method_basis": "Checked Daniel Navarro Leiva's prior readings of all four notices (#5710, #5711, #5713, #5834; Dani-Navarr0/Ciphers) against the Gallica facsimile crops, with one prefix-free decimal key table (1-9 and multiples of ten) and one mechanical replay. The contributor's 5,000-trial French lexicon control was run on the 61 tokens of #5713; its script is not in the folder.",
@@ -266,7 +267,7 @@
         "doc": "5834",
         "reading_review": {"grade": "B", "by": "PR review of #2938 (AI agent, for the maintainers); not a person", "date": "2026-12-21", "note": "Read in part: 14 of 17 words; the opening and 'ursane' stay open."},
         "language": "fr",
-        "state": "read in part",
+        "state": "read",
         "summary": "Heartbroken; I long [mtar], are you [ursane] in Smyrna? I am writing to you poste restante. Love me and do not despair.",
         "read_share": 0.823529,
         "cipher_words": 17,

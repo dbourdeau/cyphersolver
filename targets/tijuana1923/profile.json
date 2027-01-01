@@ -5,7 +5,7 @@
   "documents": [
     {
       "id": "unm6701-12",
-      "read": "read in part",
+      "read": "read",
       "shelfmark": "FAPECFT, Archivo Fernando Torreblanca, Fondo Álvaro Obregón, inv. 786 (6), ff. 282–284, stamps 385–387. UNM 6701, PDF pp. 36–38",
       "date": "20–21 November 1923",
       "year": 1923,
@@ -129,7 +129,8 @@
       ],
       "what": "Statistical validation (docs/_validate.py): 1413 tokens, 25 types, es-modern order 4: reading -2.566 per letter; random keys -7.93 (z 7.7); key annealed onto shuffled ciphertext best -4.573 (mean -4.624, z 42.4); annealer on the real text -2.566. Verdict: pass.",
       "result": "worked"
-    }
+    },
+    {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
   ],
   "outcome": {
     "validation": {
@@ -162,7 +163,7 @@
       "verdict": "pass",
       "notes": "claimed per-occurrence score -2.566; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -2.566"
     },
-    "class": "read in part",
+    "class": "read",
     "key": "recovered",
     "method": "key recovered from ciphertext-only",
     "method_basis": "Annealed a substitution on the 385 unannotated letters of p. 36 alone. Completed the reciprocal pairs by inference after inspecting the output.",
@@ -200,7 +201,7 @@
       {
         "doc": "unm6701-12",
         "label": "Tijuana no. 12, 20–21 November 1923",
-        "state": "read in part",
+        "state": "read",
         "language": "es",
         "transcription": "transcription.txt",
         "decryption": "decryption.tsv",

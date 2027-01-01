@@ -2,6 +2,8 @@
 
 Status: 29 of 33 cipher words exact from the recovered key (87.9%; 28 of 33, 84.8%, from the image alone if the overwritten initial sign of *duplex* is also excluded); 4 strict holes remain. Key recovered from ciphertext alone; no earlier reading found.
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 ## Source and prior work
 
 - **Manuscript:** Munich, Bayerische Staatsbibliothek, Clm 28642, f. Xr, lines 1–19 (BSB MDZ open IIIF scan `bsb00138536_00025`, `https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00138536/manifest`, native resolution 1315 × 1733 px).

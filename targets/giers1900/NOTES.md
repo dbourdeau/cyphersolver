@@ -2,6 +2,8 @@
 
 Status: read in part, open avenues (205 of 232 words by the strict count).
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 German Foreign Office, Political Archive (PAAA), RZ 201/18497, images 627-628, 650-651, 669-670, 675-676 and 684-685: forms of the Peking telegraph office, sent by Mikhail Giers. We have not seen the images. They are not copied here. The sources of the five transcriptions are in [INPUTS.md](INPUTS.md).
 
 **Transcription and analysis: George Lasry**, The WWI Cipher Repository, where the five telegrams stand as not deciphered (24 December 2026): [627](https://www.ww1ciphers.com/message/paaa-rz201-18497-img627), [650](https://www.ww1ciphers.com/message/paaa-rz201-18497-img650), [669](https://www.ww1ciphers.com/message/paaa-rz201-18497-img669), [675](https://www.ww1ciphers.com/message/paaa-rz201-18497-img675), [684](https://www.ww1ciphers.com/message/paaa-rz201-18497-img684). He had found that four alphabets are used in turn and that the turn starts again after every word in clear. The key and the readings are ours.

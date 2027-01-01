@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "campori-delcarretto-c10",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Modena, Biblioteca Estense Universitaria, Autografoteca Campori, Lettera D, Del Carretto, Alfonso II (sec. XVI), c. 10",
    "date": "2 Sep 1576",
    "year": 1576,
@@ -151,10 +151,11 @@
    ],
    "what": "Page check of c. 10r: third blind AI reading by shapes (Claude Opus 5.6, for Brice Dudout) from two screenshots taken by hand by Brice Dudout, hashed before our signs were opened, then aligned with transcription.txt. Key unchanged. Five words became certain, two cut at the edge stopped being certain, two word tokens added: 165 of 182 -> 168 of 184. Margin M2, M4, M5 now give ...spetto, passerano, bene (probable).",
    "result": "partial"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
   "method_basis": "Key broken by annealing on the first eight cipher lines and validated once on the last three against an independent machine break of those lines; no clear text of the time exists.",
@@ -219,7 +220,7 @@
     "reading": "reading.md",
     "translation": "translation.md",
     "language": "it",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.913,
     "summary": "Beccaria has said that no one could carry out His Majesty's orders better than Count Spinula (Spinola); the marquis has not failed and will not fail to make the truth known, for his agents' honour and His Majesty's service, although it is awkward that the man was approved and sent to His Majesty as trustworthy; let the agents do their duty on their side, for the man is better known to His Majesty and his ministers than is believed, and neither he nor the one behind him will reach his aim.",
     "reading_review": {"grade": "B", "by": "PR review of #3272 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-23", "note": "Read reading.md as Italian sentences against translation.md after the blind second reading and the page check of 22 Dec 2026. The eleven lines run as connected sentences with a clear sense (Spinula, the man sent to His Majesty, the duty of the two agents). Twelve words are probable, most of them cut at the edge of the leaf, and four in the torn places are open. Every word in reading.md was decoded again from its token with key_groups.tsv: no difference."},

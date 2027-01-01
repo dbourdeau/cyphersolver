@@ -5,7 +5,7 @@
   "documents": [
     {
       "id": "DLI.2.283.1",
-      "read": "read in part",
+      "read": "read",
       "shelfmark": "CEHM-Carso, Fondo DLI, DLI.2.283.1",
       "date": "10 Nov 1885",
       "year": 1885,
@@ -38,7 +38,7 @@
     },
     {
       "id": "DLI.2.292.1",
-      "read": "read in part",
+      "read": "read",
       "shelfmark": "CEHM-Carso, Fondo DLI, DLI.2.292.1",
       "date": "12 Nov 1885",
       "year": 1885,
@@ -70,7 +70,7 @@
     },
     {
       "id": "DLI.2.299.1",
-      "read": "read in part",
+      "read": "read",
       "shelfmark": "CEHM-Carso, Fondo DLI, DLI.2.299.1",
       "date": "13 Nov 1885",
       "year": 1885,
@@ -240,7 +240,8 @@
       "kind": "verification",
       "what": "Review: the sheets for all 16 words and the nine key rows opened, and the table applied by our script: 84 of 95.",
       "result": "worked"
-    }
+    },
+    {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 3 texts now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
   ],
   "outcome": {
     "validation": {
@@ -251,7 +252,7 @@
       "verdict": "not applicable",
       "notes": "Codebook reconstruction from contemporary translations; 1885 and 1886 keys strictly separated."
     },
-    "class": "read in part",
+    "class": "read",
     "key": "partial",
     "method": "key recovered based on plaintext from external sources",
     "method_basis": "Partial 1885 codebook recovered from contemporary CEHM translations (including DLI.2.283.2) and Reyes's boxed draft on DLI.3.409.1, extended by 38 values shifted from the 1886 table; DLI.2.283.1, DLI.2.292.1 and DLI.2.299.1 remain incomplete.",
@@ -328,7 +329,7 @@
         "reading": "reading.md",
         "translation": "translation.md",
         "language": "es",
-        "state": "read in part",
+        "state": "read",
         "cipher_words": 19,
         "holes": 3,
         "read_share": 0.8421,
@@ -349,7 +350,7 @@
         "reading": "reading.md",
         "translation": "translation.md",
         "language": "es",
-        "state": "read in part",
+        "state": "read",
         "cipher_words": 30,
         "holes": 3,
         "read_share": 0.9,
@@ -370,7 +371,7 @@
         "reading": "reading.md",
         "translation": "translation.md",
         "language": "es",
-        "state": "read in part",
+        "state": "read",
         "cipher_words": 33,
         "holes": 5,
         "read_share": 0.8485,

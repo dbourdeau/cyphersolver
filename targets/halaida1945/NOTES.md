@@ -2,6 +2,8 @@
 
 **Status:** read in part (19 column headings + 2 remarks; 45 of 48 cipher words exact = 93.8%; 3 words with supplied letters: a slip `2/4` for `12/4` in Col 10, two signs torn away in Col 11, one stained sign in Col 14; 252 of 253 legible fractions exact).
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 **Not a first break.** Daniel Bourdeau (22 December 2026) recovered this key and noted a draft reading in `research/hunt_2026-12-22/ukraine_russia/held.json`. The work in this folder was done without it.
 
 ## Document & Source

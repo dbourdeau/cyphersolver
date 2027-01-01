@@ -6,6 +6,8 @@
 **Catalogue:** `#12111` (*RAION radiogram 410 w47, 00434-50937, Voikov 1963/s, 28 April 1921*)  
 Status: no write-up (one of the Soviet radiograms of 1921; see targets/swet1921). Read in part: 9 of 12 words stand whole (75%); the sense of the whole message is clear.
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 **Result:** all 14 columns placed, 93 letters, verified with zero-leakage controls against frozen external `targets/swet1921/dvp.u32.gz` (`0/5,000` random keys, `0/5,000` shuffled CTs, `0/20` search-matched SA refits on both raw blind and scan-verified transcripts).
 
 [Transcription](transcription.txt) · [Recovered Key (w=14)](key_w14.txt) · [Unedited Decryption](decryption.txt) · [Russian Reading](reading.md) · [English Translation](translation.md) · [Replay Script](replay.py) · [Control Results](control_results.json) · [SHA-256 Manifest](SHA256SUMS.txt)

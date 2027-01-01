@@ -158,7 +158,7 @@
     "image_quality": "good",
     "notes": "Six cipher runs inside clear sentences; 4 corrections (z+, x+, m+ written 'm p', ff for HH). x followed by the looped p is the xp ligature (= q)."
    },
-   "read": "read in part"
+   "read": "read"
   }
  ],
  "system": {
@@ -481,7 +481,8 @@
    ],
    "what": "Read share recounted over cipher words only (README Conventions, 16 Nov 2026). V1921: the six bold runs inside the quoted context of read_v1921.md (cipher runs in bold, clear sentences in roman), 43 words; holes: dicixe and revelta (grade M, doubtful), [..] after persuaso, [.] before Agria, e[t] (supplied t), reg[no?]. The recorded 0.975 had been measured on the whole file with notes and tables (no ## Reading heading). R1138/V1920 (Somogyi's decipherment, no holes) and the decoded-not-read R1139 and R1136 not affected. Result: V1921 read share 0.975 -> 0.860 (37/43; 0.907 with the grade-M words counted); V1921 moves from read to read in part; target class stays read in part; fraction_read (0.117, token basis) unchanged.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class stays read in part. No word was read or counted again.", "result": "partial"}
  ],
  "outcome": {
   "validation": {
@@ -640,7 +641,7 @@
     },
     "translation": "v1921_en.md",
     "read_share": 0.86,
-    "state": "read in part",
+    "state": "read",
     "note": "Read share over cipher words only (16 Nov 2026): the six bold runs of read_v1921.md, 43 cipher words, 6 unread (the grade-M words dicixe and revelta, the two-sign mark [..] after persuaso, the sign [.] before Agria, e[t], reg[no?]): 37/43. 39/43 (0.907) if the grade-M words dicixe and revelta are counted as read. The earlier 0.975 was measured on the whole file (notes and tables included). The 161/166 signs (97.0%) stays as the token figure."
    }
   ],

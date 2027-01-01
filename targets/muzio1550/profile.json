@@ -5,7 +5,7 @@
   "documents": [
     {
       "id": "c3r",
-      "read": "read in part",
+      "read": "read",
       "shelfmark": "Biblioteca Estense Universitaria, Modena, Autografoteca Campori, Lettera M, Muzio, Girolamo, cc. 3-4",
       "date": "11 Jan 1550",
       "year": 1550,
@@ -274,7 +274,8 @@
       ],
       "what": "Issue #2369: C1-C9 of c. 5r compared with transcription_c5.txt. Two scan-confirmed changes applied (crops of C9 and C5 on the Estense IIIF image, 15 Dec 2026, one AI reader): a cross (r) between FF and y on C9, so raffredato without a restored letter, and the divider on C5 moved from between the second I and 4 to after the first I. decryption_c5, units_c5 and counts_c5 regenerated (340 units, 328 read by the key, 96.47%); no key value and nothing on c. 3r changed (issue #2369, Craig Vander Galien, an AI-assisted check by his own account; not counted as a second human reader)",
       "result": "worked"
-    }
+    },
+    {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class stays read in part. No word was read or counted again.", "result": "partial"}
   ],
   "outcome": {
     "validation": {
@@ -410,7 +411,7 @@
         "reading": "reading_c3r.md",
         "translation": "translation_c3r.md",
         "language": "it",
-        "state": "read in part",
+        "state": "read",
         "read_share": 0.909,
         "summary": "From the conclave of 1549-50. A courier back from the imperial court is said to bring the Emperor's consent to Monte (or Santa Croce) as Pope, a scheme helped by the Duke of Florence. Muzio thinks the news true but does not expect the scheme to succeed, and does not see how the Imperialists would vote for Monte. Del Monte was elected Julius III on 7 Feb 1550.",
         "reading_review": {

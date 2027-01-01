@@ -1,8 +1,10 @@
 # Lezhava’s inquiry in SALAMBO 7796
 
-Status: read in part (20 of 24 words; write-up docs/lezhava1920no7796.html, 31 December 2026)
+Status: read (20 of 24 words; write-up docs/lezhava1920no7796.html, 31 December 2026)
 
-A 15-column key recovers a telegram from Lezhava asking for the status of an order by **10 November** and calling the situation critical. The body spells its own number, **274**. The text is **read in part** since 31 December 2026: 20 of 24 words come out letter for letter. [Ciphertext](ciphertext.txt) · [Literal projection](decryption.txt) · [Russian reading](reading-ru.md) · [English translation](translation.md)
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged.
+
+A 15-column key recovers a telegram from Lezhava asking for the status of an order by **10 November** and calling the situation critical. The body spells its own number, **274**. On 31 December 2026 it was classed read in part: 20 of 24 words come out letter for letter. [Ciphertext](ciphertext.txt) · [Literal projection](decryption.txt) · [Russian reading](reading-ru.md) · [English translation](translation.md)
 
 ## Witness and routing
 

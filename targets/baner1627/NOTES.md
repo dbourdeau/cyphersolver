@@ -3,6 +3,8 @@
 Status: read in part (23 of 28 cipher words, 0.821; key recovered based on adjacent plaintext); written up 9 Dec 2026
 (docs/baner1627.html; claims review owed)
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 Stockholm, Riksarkivet, *Skrivelser till konungen*, SE/RA/1133/1133.07/3 (Banér), image series R0000623 (Public Domain
 Mark), images 356-357 (printed fol. 42-43). Viewer https://sok.riksarkivet.se/bildvisning/R0000623_00357. A Swedish letter
 of Johan Banér to Gustav II Adolf, dated "den 6 Aprilis 1627"; on 357 left seven short runs of comma-separated numbers,

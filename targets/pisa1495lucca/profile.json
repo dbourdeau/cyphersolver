@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "lucca-1495-08-28",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Archivio di Stato di Pisa, Comune di Pisa, letters to the Anziani, f. 257 (DECODE R1924, photograph 10)",
    "date": "28 August 1495",
    "year": 1495,
@@ -106,10 +106,11 @@
    "kind": "reading",
    "what": "Andrew Beling, with AI agents: 12 of 16 cipher words read by the clerk's gloss or the key; the three words with ʒ and the code sign are holes.",
    "result": "partial"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
-  "class": "read in part",
+  "class": "read",
   "key": "partial",
   "method": "read from existing decipherment",
   "method_basis": "Read from the clerk's interlinear decipherment of 1495 where it is legible, and from key B3 (rebuilt from his glosses on this letter) where his letters are faint; decisions in judgements.tsv. Not an independent solution.",
@@ -170,7 +171,7 @@
     "contemporary": "reading.md",
     "translation": "translation.md",
     "language": "it",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.75,
     "cipher_words": 16,
     "holes": 4,

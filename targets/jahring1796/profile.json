@@ -31,7 +31,7 @@
     "image_quality": "fair",
     "notes": "Two separate copies by two model agents without the hypothesis (422 of 431 signs agree, 0.979), settled on the image by a third agent that knew it. Screen captures of the archive viewer, not the full scan."
    },
-   "read": "read in part"
+   "read": "read"
   }
  ],
  "system": {
@@ -124,10 +124,11 @@
    "kind": "reading",
    "what": "91 words: 73 sure, 16 probable, 1 restored, 1 not resolved.",
    "result": "partial"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
   "method_basis": "Shift of one letter fitted on lines 1-7 by program, frozen, measured on lines 8-15; 3 and 5 set afterwards by sense.",
@@ -169,7 +170,7 @@
     "reading": "reading.md",
     "translation": "translation.md",
     "language": "de",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.802,
     "reading_review": {
      "grade": "A",

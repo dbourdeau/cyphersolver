@@ -2,6 +2,8 @@
 
 Status: in progress. Read in part: 22 of 63 words (34.9%) stand exactly as the key gives them; 30 words carry a bracketed correction and 11 spans are unread. Decoded via the frozen 24-column SALAMBO Key 93 (`targets/kopp1920no667/key.json`, 5 December 1920), applied unchanged to Cat. #6813 (11 December 1920, indicator `93617`, 617 cells).
 
+Class since 1 Jan 2027: **decoded, not read (under 40% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 ## Key Findings & Archival Note
 
 - **Sheet collation:** The catalogue note lists PDF pp. 53 and 39-40, but direct inspection of the scans shows that PDF p. 39 bears Toruń docket `5441` (sheet No. 5), whereas PDF p. 53 (sheet No. 1, 103 five-letter groups = 515 letters) and PDF p. 40 (sheet No. 2, 20 five-letter groups + `ah` = 102 letters) both bear docket `5141` and sum to **exactly 617 letters** matching closing indicator `93617`.

@@ -39,7 +39,7 @@
   },
   {
    "id": "5772",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "FAPECFT, Archivo Fernando Torreblanca, Fondo Álvaro Obregón, inventory 81, fols. 9–10, UNM item 507.",
    "date": "1916-05-10",
    "year": 1916,
@@ -73,7 +73,7 @@
   },
   {
    "id": "5524",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "FAPECFT, Archivo Fernando Torreblanca, Fondo Álvaro Obregón, inventory 73, fols. 5–6, UNM item 499",
    "date": "1916-05-02",
    "year": 1916,
@@ -141,7 +141,7 @@
   },
   {
    "id": "5893",
-   "read": "read in part",
+   "read": "not read",
    "shelfmark": "FAPECFT, Archivo Fernando Torreblanca, Fondo Álvaro Obregón, inventory 69, fol. 52, UNM item 495",
    "date": "1916-04-28",
    "year": 1916,
@@ -358,7 +358,8 @@
    ],
    "what": "Added 5893 (Pablo González, 28 Apr 1916): 13 published tables of the correspondence tried; QJSV alone gives Spanish. One measurement under a locally hashed protocol: QJSV -4.603 vs best of 2,000 shuffled keys -6.026; rank 1 of 456,976 four-row tables, tied with 676 (rows 3-4 unused). Second reader blind to the first agrees on every letter. 1 of 3 cipher words read.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 2 texts now read, 1 text now decoded, not read; class stays read in part. No word was read or counted again.", "result": "partial"}
  ],
  "outcome": {
   "class": "read in part",
@@ -426,7 +427,7 @@
    {
     "doc": "5772",
     "label": "5772 · Arnulfo González → Álvaro Obregón · 1916-05-10",
-    "state": "read in part",
+    "state": "read",
     "language": "es",
     "transcription": "telegrams/5772/transcription.txt",
     "decryption": "telegrams/5772/decryption.tsv",
@@ -450,7 +451,7 @@
    {
     "doc": "5524",
     "label": "5524 · Arnulfo González → Álvaro Obregón · 1916-05-02",
-    "state": "read in part",
+    "state": "read",
     "language": "es",
     "transcription": "telegrams/5524/transcription.txt",
     "decryption": "telegrams/5524/decryption.tsv",
@@ -498,7 +499,7 @@
    {
     "doc": "5893",
     "label": "5893 · Pablo González → Álvaro Obregón · 1916-04-28",
-    "state": "read in part",
+    "state": "decoded, not read",
     "language": "es",
     "transcription": "telegrams/5893/transcription.txt",
     "decryption": "telegrams/5893/decryption.tsv",

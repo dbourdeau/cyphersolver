@@ -5,6 +5,8 @@ printed. The other 14 have a wrong or missing letter in the print; each is legib
 corrections all 154 words are read. The project's count takes a corrected word as a hole, so 140 of 154 is the figure used here. Key
 state: recovered from the ciphertext alone (from the notices of 22 and 23 March; the same key reads the other five unchanged).
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 **The March notices were read in 1878.** The notice of 23 March, signed Mox, answers that of 22 March in the same cipher and says that
 "others too can decipher your writing". On 24 March the editor wrote that the key had probably been found already by several people. No
 printed decipherment of the time was found. No modern publication was found in our searches (Prior art). Who read the four February

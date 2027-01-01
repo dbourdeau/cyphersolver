@@ -5,7 +5,7 @@
   "documents": [
     {
       "id": "paleologue1562",
-      "read": "read in part",
+      "read": "read",
       "shelfmark": "BnF Français 4687",
       "date": "1562–1564 (catalogue group; individual dates unchecked)",
       "year": 1562,
@@ -106,7 +106,8 @@
       "kind": "reading",
       "what": "George Lasry's report PDF (24 Oct 2026) received and extracted to lasry/report/ (summary, key image, excerpt and translation, full Readable text by folio); outcome.texts now points at his full text. Read share 0.781 (whole), 0.967 (deciphered passages); state read in part.",
       "result": "partial"
-    }
+    },
+    {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class stays read in part. No word was read or counted again.", "result": "partial"}
   ],
   "outcome": {
     "class": "read in part",
@@ -151,7 +152,7 @@
           "date": "2026-10-24",
           "note": "George Lasry's report PDF (24 Oct 2026): full Readable text by folio (bold = deciphered), read against his excerpt, his summary and the key image; whole text 0.781, deciphered passages 0.967. Not re-deciphered here."
         },
-        "state": "read in part",
+        "state": "read",
         "language": "it",
         "translation": "lasry/report/translation_excerpt.md",
         "reading": "lasry/report/readable.md",

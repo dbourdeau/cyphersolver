@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "calkoen-1752aug09",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Nationaal Archief, The Hague, 1.10.29 (Fagel papers), inv. 4151, scan 0006 right (cipher) and scan 0007 left-right (clear continuation)",
    "date": "9 Aug 1752",
    "year": 1752,
@@ -145,7 +145,8 @@
    ],
    "what": "Andrew Beling, with AI agents: seeded 500-trial permutation controls (control.py, seed 17520809): within-series shuffle LCS vs 1752 clear copy 67/80 vs null 20.62 +/- 2.97 (max 30, z +15.61, p < 0.0020); within-series alphabetical concordance 412/425 (0.9694) vs null 0.5021 +/- 0.0515 (z +9.07, p < 0.0020). docs/_replay.py passes with 0 unmarked differences.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class stays already solved. No word was read or counted again.", "result": "partial"}
  ],
  "outcome": {
   "class": "already solved",
@@ -224,7 +225,7 @@
     "contemporary": "1752aug09_clear_copy.txt",
     "translation": "1752aug09_translation.md",
     "language": "nl",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.907,
     "cipher_words": 86,
     "holes": 8,

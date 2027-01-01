@@ -4,6 +4,8 @@ Status: **read in part**
 Key state: recovered
 Method: key recovered from ciphertext-only.
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 Catalogue: 11848. Two leaves of squared paper: towns, units and surnames of officers, with two short remarks half in clear. IISG, Amsterdam, Partija Socialistov-Revoljucionerov Archives, ARCH01038, [inv. 743](https://hdl.handle.net/10622/ARCH01038.743), images 91, 90 and 89 in this order. The year is inferred from dated papers of the folder. [psrnotebook1907](../psrnotebook1907/NOTES.md) and [psrarmylist1907](../psrarmylist1907/NOTES.md) come from the same folder and use another book.
 
 - Image 91, IISG, Amsterdam, ARCH01038, inv. 743, image 91: 19 of 23 cipher words, read in part

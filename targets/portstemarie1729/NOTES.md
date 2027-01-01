@@ -2,6 +2,8 @@
 
 Status: read in part (88 of 106 cipher words read, 0.830; 126 of 141 groups carry a glossed value, 0.894; 19 Dec 2026), key rebuilt from the glossed siblings in the same file. Every remaining hole is a group glossed nowhere in the surviving correspondence (no key material). Before 19 Dec 2026: 116 of 141 groups (0.823); the strict recount of 12 Nov 2026 had corrected an earlier "134 of 141, 95%, read" that counted the context-filled groups as read.
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 Huntington Library, William Blathwayt papers addenda, mssBLA 191, p. 5 (HDL p15150coll7 id 61005;
 compound object 61008). Enclosure to a covering letter to the Duke of Newcastle of 8 Aug 1729. French,
 numerical one-part code (groups 1-1370), alphabetical: syllables, words and names in one sorted list

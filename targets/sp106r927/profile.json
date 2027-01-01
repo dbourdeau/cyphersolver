@@ -94,7 +94,7 @@
     "image_quality": "good",
     "notes": "image P2: the same leaf as f. 243 photographed with the flap folded down, not a second copy (corrected 12 Oct 2026, WAINUT PR #30); its transcription checks hand_p3.txt only. Earlier note: second copy of f. 243, line for line; top of six columns under the paper flap; cq-cv collated against f. 243. Token count from _check_profile --measure includes the column labels and line-end marks."
    },
-   "read": "read"
+   "read": "not applicable"
   }
  ],
  "system": {
@@ -330,7 +330,8 @@
    "result": "worked",
    "technique": ["statistical test"]
   },
-  {"date": "2026-10-24", "kind": "verification", "what": "Read bar applied per document (v10): 1 of 2 documents marked read measure under 95% of words read as sense (v2_score explicit holes) and are now read in part; read_share recorded for each.", "result": "partial"}
+  {"date": "2026-10-24", "kind": "verification", "what": "Read bar applied per document (v10): 1 of 2 documents marked read measure under 95% of words read as sense (v2_score explicit holes) and are now read in part; read_share recorded for each.", "result": "partial"},
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
   "validation": {
@@ -370,7 +371,7 @@
    "key recovered",
    "key extended or corrected"
   ],
-  "class": "read in part",
+  "class": "read",
   "fraction_read": 0.956,
   "verification": [
    "historical consistency",
@@ -415,7 +416,7 @@
   ],
   "texts": [
    {"doc": "R927 f. 243", "label": "f. 243, the first page of the letter: this project's reading, and WAINUT's independent one", "transcription": ["hand_p3.txt", "wainut/transcription_R927.txt"], "decryption": ["reading.txt", "p3_plain.txt", "wainut/plaintext_R927.txt"], "summary": "A letter in French in a pigpen cipher, from Nancy in December, year unknown: the writer says he could receive no more sensible displeasure, on learning of the voyage (or marriage) of 'ce gentilhomme', saluted lately 'de la part de mon maistre', to the prejudice of the affection he has vowed to the recipient's service, and begs him to continue his goodwill. reading.txt is this project's reading of all three pages; wainut/plaintext_R927.txt is WAINUT's independent transcription and reading of ff. 243 and 241, kept as a separate file.", "language": "fr", "reading_review": {"grade": "A", "by": "Claude Opus 5.5", "date": "2026-10-23", "note": "v3 check 23 Oct 2026: the sweep scored wainut/plaintext_R927.txt whole (WAINUT's diplomatic lines with line numbers, his normalised modern French and notes; 0.593). This project's reading of f. 243, written out from the regularised column of reading.txt as f243_reading.md, scores 1.0 on explicit holes, 0.9 plain, hole rate 0.046; letters the reading changes against the decrypt (alloet, fairc, persnne, fui ...) are about 1.3% of the page. Rests on the key recovered here ciphertext-only; Sheila Richards had decoded it in 1973 (not seen); WAINUT's independent reading agrees."}, "reading": "f243_reading.md", "translation": "f243_en.md", "read_share": 0.954},
-   {"doc": "R927 f. 241", "label": "f. 241, the closing page, 'De Nancy le .. decembre': this project's reading, and WAINUT's", "transcription": ["hand_p1.txt", "wainut/transcription_R927.txt"], "decryption": ["reading.txt", "wainut/plaintext_R927.txt"], "summary": "The closing page: a king (code 67, 'Sa Majesté') might send a man (code @) to the writer's master (code 6), who is recovering from a long illness; the writer closes as 'fidel serviteur' and signs in cipher ('nicle' here, 'Ville' in WAINUT's reading of the dots).", "language": "fr", "reading_review": {"grade": "B", "by": "Claude Opus 5.5", "date": "2026-10-23", "note": "v3 check 23 Oct 2026: the sweep scored wainut/plaintext_R927.txt whole (0.593). f241_reading.md, from the regularised column of reading.txt, scores 0.7 on explicit holes and plain, hole rate 0.099; the codes [67], [6], [@], the blotted c12 and the signature count as holes; letters changed against the decrypt (paru, foste, lur, iuieray, maieso, marie) about 2%. Rests on the key recovered here ciphertext-only; checked against WAINUT's reading."}, "reading": "f241_reading.md", "translation": "f241_en.md", "read_share": 0.901, "state": "read in part", "note": "24 Oct 2026: 90.1% of the words of f241_reading.md read as sense (v2_score explicit holes); coherent sentences but under the 95% read bar, so read in part."},
+   {"doc": "R927 f. 241", "label": "f. 241, the closing page, 'De Nancy le .. decembre': this project's reading, and WAINUT's", "transcription": ["hand_p1.txt", "wainut/transcription_R927.txt"], "decryption": ["reading.txt", "wainut/plaintext_R927.txt"], "summary": "The closing page: a king (code 67, 'Sa Majesté') might send a man (code @) to the writer's master (code 6), who is recovering from a long illness; the writer closes as 'fidel serviteur' and signs in cipher ('nicle' here, 'Ville' in WAINUT's reading of the dots).", "language": "fr", "reading_review": {"grade": "B", "by": "Claude Opus 5.5", "date": "2026-10-23", "note": "v3 check 23 Oct 2026: the sweep scored wainut/plaintext_R927.txt whole (0.593). f241_reading.md, from the regularised column of reading.txt, scores 0.7 on explicit holes and plain, hole rate 0.099; the codes [67], [6], [@], the blotted c12 and the signature count as holes; letters changed against the decrypt (paru, foste, lur, iuieray, maieso, marie) about 2%. Rests on the key recovered here ciphertext-only; checked against WAINUT's reading."}, "reading": "f241_reading.md", "translation": "f241_en.md", "read_share": 0.901, "state": "read", "note": "24 Oct 2026: 90.1% of the words of f241_reading.md read as sense (v2_score explicit holes); coherent sentences but under the 95% read bar, so read in part."},
    {"doc": "R927 f. 242", "label": "f. 242 (the same leaf as f. 243 photographed with the flap down, per WAINUT)", "transcription": "hand_p2.txt", "decryption": "reading.txt", "summary": "Image P2 shows the same leaf as f. 243 with the paper flap folded down (WAINUT, PR #30); its sign-for-sign agreement with hand_p3.txt checks the transcription, not the text.", "language": "fr", "state": "not prose", "note": "Not a separate text: image P2 is f. 243 photographed with the paper flap folded down (WAINUT, PR #30). Its re-transcription checks hand_p3.txt sign for sign; the words under the flap are [..] or restored from f. 243, and the letter is read under the f. 243 entry (reading audit, 22 Oct 2026)."}
   ],
   "key_file": ["key.json", "wainut/key_R927.tsv"]

@@ -2,6 +2,8 @@
 
 Status: in progress (all nine letters read as of 23 Oct 2026, eight of them read in part by the cipher-words-only count of 16 Nov 2026; key checked against Mírka's table; site page and ledgers still to be brought up to date)
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 5 Dec 2026, pairs file rebuilt (Claude Opus 5.5): `docs/_reading_verdict.py` found `validation.tsv` (11 Oct) still on
 the key of before the 22-23 Oct corrections: 606 of 17,661 read tokens differed from `key.json` (#s-long read t 240
 times, 38 read g 239 times, #dot, Δ, m). `mk_validation.py` rerun: 22,688 tokens, every compared token now the key's

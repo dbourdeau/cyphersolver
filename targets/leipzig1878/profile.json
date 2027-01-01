@@ -121,7 +121,7 @@
   },
   {
    "id": "1878-03-15",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Leipziger Tageblatt und Anzeiger, 15 March 1878, p. 1342 (image 14), column 3",
    "year": 1878,
    "date": "15 March 1878",
@@ -179,7 +179,7 @@
   },
   {
    "id": "1878-03-23",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Leipziger Tageblatt und Anzeiger, 23 March 1878, third supplement, first page (image 11, p. 1493), column 3",
    "year": 1878,
    "date": "23 March 1878",
@@ -311,11 +311,12 @@
    "kind": "verification",
    "what": "The unchanged key applied to the February notices: 74 of 77 words as printed; three words have a slip. Oecisop gives Iaberin, seven letters, which fits the cut forms of the surname on 15 and 22 March.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 2 texts now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
   "validation": {"date": "2026-12-27", "model": "de-modern", "file": "validation.tsv", "tokens": 840, "types": 23, "tokens_per_type": 36.52, "score": -2.455, "nulls": {"random keys": {"n": 200, "mean": -7.628, "sd": 0.512, "max": -5.975, "z": 10.1, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -5.129, "sd": 0.066, "max": -5.005, "z": 40.4, "p": 0.1429}}, "power": -2.423, "verdict": "pass", "notes": "claimed per-occurrence score -2.455; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -2.423"},
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
   "first_break": "unpublished prior",
   "method": "key recovered from ciphertext-only",
@@ -444,7 +445,7 @@
     "reading": "reading_1878-03-15.md",
     "translation": "translation_1878-03-15.md",
     "language": "de",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.8846,
     "cipher_words": 26,
     "holes": 3,
@@ -478,7 +479,7 @@
     "reading": "reading_1878-03-23.md",
     "translation": "translation_1878-03-23.md",
     "language": "de",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.8095,
     "cipher_words": 42,
     "holes": 8,

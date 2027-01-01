@@ -5,7 +5,7 @@
   "documents": [
     {
       "id": "c315",
-      "read": "read in part",
+      "read": "read",
       "shelfmark": "Archivio di Stato di Firenze, Mediceo del Principato 444, c. 315r-v",
       "date": "undated: 'el dj xx. m' with a bar, no year; late 1555 to early 1557 on the content, not established (catalogue: s.d. [late March 1555])",
       "year": 1555,
@@ -256,7 +256,8 @@
       ],
       "what": "Opening five cipher rows of c. 315r compared with units.tsv, adjudication.tsv and decryption.txt: R01, R03 and R04 equal decryption.txt, R02 and R05 differ only at the two flagged units (R02 unit 1 left open, R05 unit 41 x' or x); his 46-against-48 unit count not recounted; scan not opened; no change (issue #2383, Craig Vander Galien, an AI-assisted check by his own account; not counted as a second human reader).",
       "result": "worked"
-    }
+    },
+    {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
   ],
   "outcome": {
     "validation": {
@@ -289,7 +290,7 @@
       "verdict": "pass",
       "notes": "claimed per-occurrence score -1.866; polyphony 0.0; 194 unread tokens left out; annealer on the real text from random keys reached -1.866"
     },
-    "class": "read in part",
+    "class": "read",
     "key": "partial",
     "method": "key recovered from ciphertext-only",
     "method_basis": "The key was read off repeated groups in a frozen transcription (questo, quel, con) with no crib and no gloss; the leaf carries no decipherment, and an unaided annealer run on the signs recovers 87% of the same key.",
@@ -379,7 +380,7 @@
         "reading": "reading.md",
         "translation": "translation.md",
         "language": "it",
-        "state": "read in part",
+        "state": "read",
         "read_share": 0.904,
         "summary": "A report to Cosimo I's secretary, probably from Rome. The writer has stayed on at the request of the Marquis of Sarria to watch a negotiation with a person hidden as A (the Pope, if the proposed value holds). A friend who knows French secrets says 'ours' will be deceived. A league is being negotiated, with Cervia and Ravenna to be pledged to L 'of Ferrara' for money; 'Monsignor di Lansa', arrived the evening before, presses it, and G 'of Lorraine' is expected. The writer suspects the French have already settled with A and are playing for time, to see whether L 'Ottavio' and his troops can force S to an accord with A as depositary. A is the bitter enemy of B and of L and has shown it openly; money is being spent, horse are coming from Mirandola and Parma, and when A disarms the French will take on the soldiers. The writer asks leave to go to n and to be kept in the good grace of L. Context: Franco-papal dealings against the Imperial side and Florence under Paul IV, between late 1555 and early 1557; the date is not established.",
         "reading_review": {

@@ -4,6 +4,8 @@ Status: read in part, open avenues (30 Dec 2026). Eight of the nine words spelle
 of them with a slip of the writer corrected, see below); the ninth (ዮድ ቤት ዋው ሳሜድ) holds a name that is no letter
 name and stays unread. Read from the Gallica images. Not checked by a person who reads Amharic.
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 The book: *Kidān za-nagh*, *Tǝmhǝrta ḫǝbuʾāt*, salāms and hymns; parchment, 66 leaves, 88 x 80 mm, two columns
 (Zotenberg 1877; Beta maṣāḥǝft record BNFet77). Old number Éth. 64; "Suppl. Eth. N.o 31" on f. 1r. Gallica ark
 btv1b10099816p. The name of the first owner has been erased throughout and replaced by Kəfla Giyorgis (Zotenberg).

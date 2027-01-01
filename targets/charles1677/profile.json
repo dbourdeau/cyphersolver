@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "charles1677",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Riksarkivet, Originaltraktater, Tyskland II (Kejsaren), SE/RA/25.3/4/II/7/B, item b (images 0004 right, 0005; plaintext sheet 0004 left)",
    "date": "6 May 1677",
    "year": 1677,
@@ -146,10 +146,11 @@
    "result": "worked"
   },
   {"date": "2026-12-09", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 443 tokens, 168 types, la-letters order 4: reading -2.424 per letter; random keys -4.328 (z 11.9); key annealed onto shuffled ciphertext best -2.527 (mean -2.572, z 4.1); annealer on the real text -2.549. Verdict: pass.", "result": "worked"},
-  {"date": "2026-12-27", "kind": "verification", "what": "Reading sheet of 16 Dec 2026 (Brice Dudout, 3 of 3 controls): the sign read 84? in P7 is a clear ampersand, so et leaves the count (87/93), and the group of penitus is 316, not 318. The peace of 5 Feb 1679 and the power of 12 April 1676, printed in Dumont VII/1, give the Lusatia clause in the same words (period_parallel.md). The contributor counts Superioris and Inferioris as read on them, 89/93 = 0.957; the review of #4369 keeps them as holes, 87/93 = 0.935.", "result": "partial"}
+  {"date": "2026-12-27", "kind": "verification", "what": "Reading sheet of 16 Dec 2026 (Brice Dudout, 3 of 3 controls): the sign read 84? in P7 is a clear ampersand, so et leaves the count (87/93), and the group of penitus is 316, not 318. The peace of 5 Feb 1679 and the power of 12 April 1676, printed in Dumont VII/1, give the Lusatia clause in the same words (period_parallel.md). The contributor counts Superioris and Inferioris as read on them, 89/93 = 0.957; the review of #4369 keeps them as holes, 87/93 = 0.935.", "result": "partial"},
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {"validation": {"date": "2026-12-09", "model": "la-letters", "file": "validation.tsv", "tokens": 443, "types": 168, "tokens_per_type": 2.64, "score": -2.424, "nulls": {"random keys": {"n": 200, "mean": -4.328, "sd": 0.16, "max": -3.883, "z": 11.9, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -2.572, "sd": 0.036, "max": -2.527, "z": 4.1, "p": 0.1429}}, "power": -2.549, "verdict": "pass", "notes": "claimed per-occurrence score -2.424; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -2.549"}, 
-  "class": "read in part",
+  "class": "read",
   "key": "partial",
   "method": "key recovered based on adjacent plaintext",
   "method_basis": "The contemporary sheet gives the plaintext of every passage; the key was rebuilt from it. Our own held-out test of the key failed (S 0.581 < 0.85), so the reading rests on the sheet, not on the key.",
@@ -229,7 +230,7 @@
     "decryption": "decryption_charles1677.txt",
     "reading": "reading_charles1677.md",
     "language": "la",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.935,
     "cipher_words": 93,
     "holes": 6,

@@ -34,7 +34,7 @@
     "image_quality": "fair",
     "notes": "2397 groups seen (81 of them partly), 27 more wholly lost in the gutter, 35 words in clear (not counted). ct.txt keeps the partly seen groups with '~' for the cut digits. Third pass 5 Nov: an interlinear line on f.150v moved to its caret and a spurious duplicate group removed."
    },
-   "read": "read in part",
+   "read": "read",
    "places": {
     "from": "Montréal",
     "to": "Versailles"
@@ -720,7 +720,8 @@
    "kind": "verification",
    "what": "Tested cross-letter matches on 7,471 numeric positions with tools/cross_letters.py. Five neighbors support four supplements but also yield 14 wrong unique answers in intact passages. Kept all four readings bracketed.",
    "result": "partial"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
   "validation": {
@@ -728,7 +729,7 @@
    "verdict": "not applicable",
    "notes": "key found in the same volume and applied; not recovered from the ciphertext"
   },
-  "class": "read in part",
+  "class": "read",
   "key": "partial",
   "method": "read after matching with key from external sources",
   "method_basis": "The 1757 Vaudreuil table in the same collection (ANOM COL C11E 10, sheet e001295274) was found to fit the letter of 13 Aug 1760 and applied after transcription from the images, with 45 cells set from the letters and the alphabetical sheet; the same table reads the three letters of April 1759.",
@@ -779,7 +780,7 @@
      "ct.txt"
     ],
     "decryption": "reading.md",
-    "state": "read in part",
+    "state": "read",
     "summary": "Vaudreuil reports to the minister on the eve of the capitulation: three ships and troops bound for Restigouche under d'Angeac, the frigate Machault (La Giraudais) to run the British blockade, a flotilla he cannot repair on Lake Champlain, a grounded corvette and an unfinished hull on Lake Ontario, scarce powder and provisions, Amherst, Murray and the British fleet converging on Montréal, Murray's circular letter against the paper money, and a request that the King be told the colony will fall only at the last extremity.",
     "language": "fr",
     "read_share": 0.930,

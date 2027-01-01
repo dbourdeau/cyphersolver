@@ -2,6 +2,8 @@
 
 Status: in progress. The comparison with Brice Dudout's parallel reading and the second reading of all groups are done (22 Dec 2026, `dudout/second_reading_2212/`; corrections listed, not applied). Next step: apply them, then the retry step on Crawford's other coded runs.
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 **Date corrected 27 Oct 2026: 15 Aug 1813, not 3 Sept** (see "Date and Brice Dudout's parallel reading" below).
 Contributed by WAINUT (27 Oct 2026). Read in part with the JQA code table (`../jqa/code_table.tsv`, applied
 unchanged): 1,313 of 1,368 groups have a table value; about 40 context words are marked [?] and about 30 groups are

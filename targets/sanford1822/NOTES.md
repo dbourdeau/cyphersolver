@@ -3,6 +3,8 @@
 Status: read in part (all three passages read; one pair of capital letters, E Po, unread, and the Lahaina passage runs on to missing pages). 102 cipher words: 95 exactly what the key gives, 5 marked (among them E O read as 24), 2 unread (`docs/_replay.py`). Read share 0.931 (`research/reading_audit/v10_relabel.py`); over the 97 words with a code digit, 0.979. Key recovered from the coded words; `docs/_validate.py` pass.
 Catalogue: lead 12252 in research/leads.json, from the whaling-logbooks sweep (issue #3727, PR #3732; added in review round 32).
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 ## The journal
 
 Providence Public Library, Nicholson Whaling Collection: *Journal of the George and Martha (Ship) and Phenix (Phoenix) (Ship) out of New Bedford, MA, mastered by George Randall and Benjamin Worth and kept by Samuel T. Sanford, on whaling voyages between 1821 and 1824*; archive.org [journalofgeorgem00geor](https://archive.org/details/journalofgeorgem00geor) (148 images). The record says the Phoenix part "contains entries in code".

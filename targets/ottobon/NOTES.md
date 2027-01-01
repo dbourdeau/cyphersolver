@@ -7,6 +7,8 @@ of 9 Oct were misreadings of d53 and h86 at 130 dpi. Every remaining gap is outs
 copyist forms with no second witness. Earlier status (superseded): 62.7 % of tokens measured (981/1,565, 9 Oct 2026), then
 decoded, not read (22-23 Oct 2026).
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 22 Oct 2026, reading audit (George Lasry's test: can sentences be built and translated?): **read**: the second piece,
 ff. 37r-38r (the Senate's answer, sentences with scattered gaps). **Decoded, not read**: the first piece, ff. 35r-36v
 (f. 35r gives a few clauses; ff. 35v-36v mostly [...] and low lines). 62.7% is withdrawn as a reading figure; 52.5% of

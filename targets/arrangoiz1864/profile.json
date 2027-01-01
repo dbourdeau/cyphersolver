@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "1864-07-26",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Centro de Estudios de Historia de México (CEHM-Carso, Mexico City), Fondo IX-1, IX-1.2-8.142.1, images 1-7 (cipher on image 6)",
    "date": "1864-07-26",
    "year": 1864,
@@ -145,7 +145,8 @@
    ],
    "what": "Statistical validation (docs/_validate.py): 72 tokens, 36 types, es-modern order 4: reading -2.286 per letter; Verdict: too short.",
    "result": "partial"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
   "validation": {
@@ -160,7 +161,7 @@
    "verdict": "too short",
    "notes": "claimed per-occurrence score -2.286; polyphony 0.0; 5 unread tokens left out; annealer on the real text from random keys reached n/a"
   },
-  "class": "read in part",
+  "class": "read",
   "key": "partial",
   "method": "key recovered from ciphertext-only",
   "method_basis": "36 sign values come from the ciphertext, its repeats and the clear words around it; the book is not known.",
@@ -204,7 +205,7 @@
     "reading": "reading_1864-07-26.md",
     "translation": "translation_1864-07-26.md",
     "language": "es",
-    "state": "read in part",
+    "state": "read",
     "cipher_markup": "*",
     "cipher_words": 17,
     "holes": 3,

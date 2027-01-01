@@ -3,6 +3,8 @@
 Status: no write-up (duplicate of docs/portstemarie1729.html, the existing page for the same sheet; Brice Dudout's fuller reading, 105 of 108 words, is not yet folded into it; decision pending, 30 Oct 2026)
 Reading assessment (Brice Dudout, 28 Oct 2026): read in part, with 88 of 108 cipher words sure. The by-sense count of 105 includes 17 probable words, and 3 words remain unresolved.
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 Contributed by Brice Dudout (Europe chiffrée), 28 Oct 2026. Published write-up (local, to be pushed when the GitHub account is restored):
 https://bdudout.github.io/europe-chiffree/en/documents.html#blathwayt-1729
 

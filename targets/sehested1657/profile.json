@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "l01",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Copenhagen, Rigsarkivet, TKUA Kejseren (Østrig 46 b), unit 260651, img 110, 109",
    "date": "Vienna 17/27 Jan. 1657 (with P.S.)",
    "year": 1657,
@@ -40,7 +40,7 @@
   },
   {
    "id": "l02",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Copenhagen, Rigsarkivet, TKUA Kejseren (Østrig 46 b), unit 260651, img 116, 117 g",
    "date": "Vienna 17/27 Jan. 1657",
    "year": 1657,
@@ -110,7 +110,7 @@
   },
   {
    "id": "l04",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Copenhagen, Rigsarkivet, TKUA Kejseren (Østrig 46 b), unit 260651, img 121, 122 g",
    "date": "Vienna 7/17 Feb. 1657 (with P.S.)",
    "year": 1657,
@@ -145,7 +145,7 @@
   },
   {
    "id": "l05",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Copenhagen, Rigsarkivet, TKUA Kejseren (Østrig 46 b), unit 260651, img 126, 127 g",
    "date": "Vienna 14/24 Feb. 1657",
    "year": 1657,
@@ -180,7 +180,7 @@
   },
   {
    "id": "l06",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Copenhagen, Rigsarkivet, TKUA Kejseren (Østrig 46 b), unit 260651, img 132 d, 133, 134 g",
    "date": "Vienna 14/24 Feb. 1657 (glossed original; two cipher copies)",
    "year": 1657,
@@ -250,7 +250,7 @@
   },
   {
    "id": "l08",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Copenhagen, Rigsarkivet, TKUA Kejseren (Østrig 46 b), unit 260651, img 136 d",
    "date": "Vienna 21 Feb./3 Mar. 1657",
    "year": 1657,
@@ -285,7 +285,7 @@
   },
   {
    "id": "l09",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Copenhagen, Rigsarkivet, TKUA Kejseren (Østrig 46 b), unit 260651, img 138 d",
    "date": "Vienna 28 Feb./10 Mar. 1657 (mostly clear)",
    "year": 1657,
@@ -320,7 +320,7 @@
   },
   {
    "id": "l10",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Copenhagen, Rigsarkivet, TKUA Kejseren (Østrig 46 b), unit 260651, img 139 d",
    "date": "Vienna 4/14 Mar. 1657",
    "year": 1657,
@@ -390,7 +390,7 @@
   },
   {
    "id": "l12",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Copenhagen, Rigsarkivet, TKUA Kejseren (Østrig 46 b), unit 260651, img 142 d, 143 g l. 1-2",
    "date": "March 1657 (pencil 7/3)",
    "year": 1657,
@@ -460,7 +460,7 @@
   },
   {
    "id": "l14",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Copenhagen, Rigsarkivet, TKUA Kejseren (Østrig 46 b), unit 260651, img 146 d",
    "date": "Vienna 11/21 Mar. 1657 (with P.S.)",
    "year": 1657,
@@ -670,7 +670,7 @@
   },
   {
    "id": "l20",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Copenhagen, Rigsarkivet, TKUA Kejseren (Østrig 46 b), unit 260651, img 162",
    "date": "Vienna 28 Mar./7 Apr. 1657",
    "year": 1657,
@@ -775,7 +775,7 @@
   },
   {
    "id": "l23",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Copenhagen, Rigsarkivet, TKUA Kejseren (Østrig 46 b), unit 260651, img 165",
    "date": "Vienna 8/18 Apr. 1657",
    "year": 1657,
@@ -1041,10 +1041,11 @@
    "what": "Claims review by a second reader, settled on the images. The sign X had been given as Kurz from a reading 'H: von Kurtz' of the clear copy img 157 right. Images 157 (id 48703448), 112-113 (48703403-4), 132 (48703423), 158 and 169 were fetched and read: img 157 right line 2 has 'hatt mihr der F: von Auersp: eine weitlaufftige deduction'; img 112 line 5 and img 113 lines 4 and 9-10 have 'Fürst von Aursberg' at the three places where L01 has X; the gloss over X on img 132 right line 1 is a ducal title ('Hertzog von S...', last word not read with certainty). No 'Kurtz' was found on img 112-113, 157-158 or 169. X = Auersperg in key.tsv, reading.md, the summaries and the profile. Recount: [gg]:96 of L13 is an attested symbol (was uncounted), X of L08 (feminine) is diversion by the sense, X of L21 (masculine, marked diversion) is Auersperg: 6,268 of 6,574 tokens = 95.3% (was 6,267 of 6,573); L08 92.7% (was 93.3%), L21 98.3% (was 96.6%).",
    "result": "worked"
   },
-  {"date": "2026-11-16", "kind": "verification", "what": "Read share recounted over cipher words only (README Conventions, 16 Nov 2026), independently of strict_count.py, from the 27 letters/Lxx_reading.md files (clear words in guillemets removed): plain, probable, restored, attested-symbol, sense-symbol and open counts agree with the header counts and with the 12 Nov strict count for every letter, so no read_share changes (L01 0.936 ... L27 0.976; 12 letters under 0.95, target 0.953 read in part). Counted by the words of multi-word symbol values instead of by token, L25 would be 0.949 and L03 0.951; tokens kept. v10_relabel.py cannot reproduce the figures (it counts attested [Value] as holes).", "result": "worked"}
+  {"date": "2026-11-16", "kind": "verification", "what": "Read share recounted over cipher words only (README Conventions, 16 Nov 2026), independently of strict_count.py, from the 27 letters/Lxx_reading.md files (clear words in guillemets removed): plain, probable, restored, attested-symbol, sense-symbol and open counts agree with the header counts and with the 12 Nov strict count for every letter, so no read_share changes (L01 0.936 ... L27 0.976; 12 letters under 0.95, target 0.953 read in part). Counted by the words of multi-word symbol values instead of by token, L25 would be 0.949 and L03 0.951; tokens kept. v10_relabel.py cannot reproduce the figures (it counts attested [Value] as holes).", "result": "worked"},
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 12 texts now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
-  "class": "read in part",
+  "class": "read",
   "key": "partial",
   "method": "key recovered based on adjacent plaintext",
   "method_basis": "The 25 letter values come from the interlinear decipherment of the time on img 132 (19 of the first 23 were already in the project's sweep note of 11 Nov 2026; the contributor added 8 k, 16 p, 36 x, 90 s from the same gloss, then 20 q and 24 y) and were confirmed on the clear of the time img 112. Nomenclator values: 13 from glosses and clears of the time, about 25 by the sense or one attestation, about 26 symbol forms open. L01, L18 and L25 have clears of the time and L27 a full letter-by-letter gloss: for these four the text is in effect read from an existing decipherment, checked against the decode. Stated plainly: the key was extended here, not recovered. No value was obtained by analysis of the ciphertext; the alphabet was copied from the gloss and six letters and the sign values were added to what the sweep note had. The category is the one the README gives for a key taken from plaintext lying beside the cipher. The sign X is Auersperg: the clear copies of the time write \"Fürst von Aursberg\" three times where L01 has X (img 112-113) and \"der F: von Auersp:\" where L18 has it (img 157 right), seen on the images on 12 Nov 2026; the contributor had read the place as \"H: von Kurtz\".",
@@ -1128,7 +1129,7 @@
     "reading": "letters/L01_reading.md",
     "translation": "letters/L01_en.md",
     "language": "de",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.936,
     "summary": "Sehested refers to his letter to the king; Auersperg, at first surprised that no one came with full powers, took the matter up seriously on 14/24 Jan after conferring with La Fuente and gave the enclosed answer; Sehested asks the chancellor for the promised papers. P.S.: a breach between the Emperor and France is expected; forced levies; the French army put at 50,000; Rákóczi already in Poland, for himself rather than for Sweden; rumour of a Saxon marriage for the young king; Auersperg flatters Sehested and has attached Windischgrätz to him to sound him out.",
     "reading_review": {
@@ -1146,7 +1147,7 @@
     "reading": "letters/L02_reading.md",
     "translation": "letters/L02_en.md",
     "language": "de",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.935,
     "summary": "To the king: Sehested greeted Auersperg on the alliance and the 'secret'; Auersperg took it ad referendum, then reported that the Emperor is not averse to the defensive alliance proposed by the king but expects the draft and conditions from Denmark; the 'secret' once mentioned to Castel Rodrigo no longer matters. On 14/24 Jan Auersperg asked for haste and for the inclusion of the States General.",
     "reading_review": {
@@ -1182,7 +1183,7 @@
     "reading": "letters/L04_reading.md",
     "translation": "letters/L04_en.md",
     "language": "de",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.926,
     "summary": "To the chancellor: the ministers await the resolution and full powers; ciphering has worn out his eyes, so no duplicates; news as in the letter to the king; his reports to Auersperg confirmed by Rebolledo. P.S.: talks in Paris with the cardinal; a Franco-Swedish offensive and defensive alliance is believed concluded.",
     "reading_review": {
@@ -1200,7 +1201,7 @@
     "reading": "letters/L05_reading.md",
     "translation": "letters/L05_en.md",
     "language": "de",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.901,
     "summary": "To the king: the Emperor has consented orally to the cession of Bremen; should Sehested press for a written promise, and claim Bremen as a see or as a secularised duchy (better: hereditary)? The Turkish danger is played up; new patents for 7,000 men; an envoy is sent to [H].",
     "reading_review": {
@@ -1218,7 +1219,7 @@
     "reading": "letters/L06_reading.md",
     "translation": "letters/L06_en.md",
     "language": "de",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.948,
     "summary": "To the chancellor: Auersperg would discuss Bremen only after the alliance; Sehested argues that Danish preparations are ready and that general peace is impossible while Sweden holds Pomerania, Mecklenburg and Bremen. On 11/21 Feb the Emperor, Auersperg and La Fuente conferred: the king will be satisfied; the Danish minister at The Hague should block ratification of the Swedish-Dutch treaty and bring the States General into the alliance. Auersperg then announced the Emperor's consent to the transfer of Bremen. P.S. at nine o'clock: the Emperor resolves on an offensive alliance and awaits the full powers urgently.",
     "reading_review": {
@@ -1254,7 +1255,7 @@
     "reading": "letters/L08_reading.md",
     "translation": "letters/L08_en.md",
     "language": "de",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.927,
     "summary": "To the chancellor: on 18/28 Feb he presented to the Emperor the points of his new instruction (copy enclosed); the cession of Bremen was already granted; an answer on the diversion and effective cooperation is promised; the proposition goes to the privy council. P.S.: inclusion of the States General pressed; La Fuente wavers.",
     "reading_review": {
@@ -1272,7 +1273,7 @@
     "reading": "letters/L09_reading.md",
     "translation": "letters/L09_en.md",
     "language": "de",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.918,
     "summary": "To the chancellor, mostly in clear: the king's full powers for an offensive and defensive alliance are eagerly awaited.",
     "reading_review": {
@@ -1290,7 +1291,7 @@
     "reading": "letters/L10_reading.md",
     "translation": "letters/L10_en.md",
     "language": "de",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.935,
     "summary": "To the chancellor: the Emperor has resolved to conclude the offensive and defensive alliance quickly; Bremen better in Danish hands; send the full powers at once. Colonel Garnier secretly seeks help for Poland against Rákóczi; a secret imperial envoy urges Rákóczi to withdraw; the Emperor will act this summer, where is not yet known.",
     "reading_review": {
@@ -1326,7 +1327,7 @@
     "reading": "letters/L12_reading.md",
     "translation": "letters/L12_en.md",
     "language": "de",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.93,
     "summary": "To the king: the Emperor stands by his first answer: nothing further before the king sends absolute full powers and an instruction for an offensive and defensive alliance; Bremen preferred in the king's hands; renewed advice on the States General, Poland, Danzig and other princes.",
     "reading_review": {
@@ -1362,7 +1363,7 @@
     "reading": "letters/L14_reading.md",
     "translation": "letters/L14_en.md",
     "language": "de",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.944,
     "summary": "To the chancellor: under the new order he handed Auersperg a detailed memorial yesterday; an answer is promised by the next post. P.S.: should he ask Auersperg for written full powers, and is it enough that both sides show theirs and keep the originals?",
     "reading_review": {
@@ -1470,7 +1471,7 @@
     "reading": "letters/L20_reading.md",
     "translation": "letters/L20_en.md",
     "language": "de",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.923,
     "summary": "To the king: his instructions and full powers expire with the Emperor's death; should he continue if Auersperg, as a well-disposed imperial councillor told him, makes important proposals in the name of the new government?",
     "reading_review": {
@@ -1524,7 +1525,7 @@
     "reading": "letters/L23_reading.md",
     "translation": "letters/L23_en.md",
     "language": "de",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.927,
     "summary": "Partly in clear: the Swedish resident claims that Denmark and Sweden have settled and that the king will give Sweden 4,000 men; Sehested has reported otherwise.",
     "reading_review": {

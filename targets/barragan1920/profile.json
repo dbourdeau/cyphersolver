@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "t1",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "FAPECFT, Archivo Fernando Torreblanca, Fondo Álvaro Obregón, movimiento revolucionario de 1920, fols. 15-17 (UNM fapecft item 5841), PDF p. 15-16",
    "date": "15 April 1920",
    "year": 1920,
@@ -145,10 +145,11 @@
    "kind": "verification",
    "what": "Second transcription from the scans alone by the same model: 369 of 372 groups agree.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
   "method_basis": "Found by machine on the first two forms: search over the starting letter of each band, for several alphabets and band lengths, scored with Spanish five-letter sequences. The heading *clave uno veinte* may name the key (20 = f, no simple link was found).",
@@ -205,7 +206,7 @@
     "reading": "texts/t1_reading.md",
     "translation": "texts/t1_translation.md",
     "language": "es",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.797,
     "cipher_words": 64,
     "holes": 13,

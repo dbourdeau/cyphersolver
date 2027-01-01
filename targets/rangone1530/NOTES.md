@@ -2,6 +2,8 @@
 
 Status: read in part (243 of 265 cipher signs, 91.7%; by cipher words 27 of 36 and 28 of 32)
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 25 Dec 2026: every sign checked on the scans by Jacob Houtrouw (with Claude, issue #3866); nine places corrected. See the
 section of that date. Figures and readings in older sections are those of their dates.
 

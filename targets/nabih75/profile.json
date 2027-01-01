@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "75",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "University of Exeter, EUL MS 215/12/11, no. 75, PDF pp. 136–137",
    "date": "Undated. Possibly 14 Dhū al-Ḥijja, year unknown.",
    "year": "unknown",
@@ -135,7 +135,8 @@
    ],
    "what": "Statistical validation (docs/_validate.py): 106 tokens, 20 types, ar-jahiz order 4: reading -2.722 per letter; Verdict: too short.",
    "result": "partial"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
   "validation": {
@@ -150,7 +151,7 @@
    "verdict": "too short",
    "notes": "106/107 cipher pairs assigned. Eight CLEAR boundaries plus 81 account for the nine gaps. The score covers 63 four-letter windows, below the test minimum."
   },
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
   "method_basis": "The odd-number progression and word divider were found from the cipher digits of A–H alone (the 112-rule comparison scores the output with a language model, and the plain Arabic in the letter is on different content and gave no key material). The surrounding Arabic was then used only to confirm the reading, and the comparison was made after reading the text; the last row was not blind.",
@@ -183,7 +184,7 @@
     "decryption": "decryption.tsv",
     "reading": "reading.md",
     "translation": "translation.md",
-    "state": "read in part",
+    "state": "read",
     "reading_review": {"grade": "B", "by": "PR review of #2063 (AI agent, for the maintainers); not a person", "date": "2026-12-12", "reader_kind": "model", "independent": true, "note": "Read reading.md and replay output as Arabic sentences. The nine runs give coherent phrases (Sabah Bey, the troublemaker Aql, His Highness, Barjas and his relatives, a French spy, 'sowing discord between us and Ibn Saud'); the last row decodes as one sentence under the unchanged rule. 20/23 words, evidence.py and replay.py reproduced. p. 137 of the Exeter PDF opened; digits not re-collated one by one. Validation is 'too short', so the evidence is the readable text, not a statistical pass. B."},
     "language": "ar",
     "cipher_markup": "⟦⟧",

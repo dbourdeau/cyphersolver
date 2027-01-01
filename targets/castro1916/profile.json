@@ -36,7 +36,7 @@
   },
   {
    "id": "5768",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "FAPECFT, Archivo Fernando Torreblanca, Fondo Álvaro Obregón, inventory 80, fol. 44, UNM item 506",
    "date": "1916-05-09",
    "year": 1916,
@@ -198,7 +198,8 @@
   {"date": "2026-12-12", "kind": "transcription", "what": "akmathes (PR #1893): transcribed 5783 (UNM 505 p. 95) from the facsimile with AI tools; on his reread of 12 Dec 2026 groups 8, 15 and 39 read 53, 68 and 28.", "result": "worked"},
   {"date": "2026-12-10", "kind": "crib", "technique": ["plaintext matching"], "what": "akmathes (PR #1893): 24 figure values fitted on the first 30 figures of 5783 against the parallel relay 5652 and tested on the last two runs: 8 of 15 letters exact, best of 1,000 shuffles 5 of 15, plant 12 of 15; 19 of the 24 values agree with UTLH, the other five fall on misread figures or slips.", "result": "partial"},
   {"date": "2026-12-17", "kind": "reading", "what": "5783 integrated from PR #1893 (head 93691b94c) into telegrams/5783: read with this folder's UTLH table, word audit written, akmathes's [F]élix written [Félix] (whole-word brackets); 4 of 9 cipher words exact, 5 one-letter slips, each the word the parallel 5652 gives.", "result": "partial"},
-  {"date": "2026-12-17", "kind": "verification", "what": "Reading review of 5783 by an AI agent for the maintainers: read as a Spanish sentence with its clear frame and graded B; replay.py and docs/_replay.py --check pass; scan not opened.", "result": "worked"}
+  {"date": "2026-12-17", "kind": "verification", "what": "Reading review of 5783 by an AI agent for the maintainers: read as a Spanish sentence with its clear frame and graded B; replay.py and docs/_replay.py --check pass; scan not opened.", "result": "worked"},
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class stays read in part. No word was read or counted again.", "result": "partial"}
  ],
  "outcome": {"validation": {"date": "2026-12-17", "model": "es-modern", "file": "validation.tsv", "tokens": 411, "types": 70, "tokens_per_type": 5.87, "score": -2.64, "nulls": {"random keys": {"n": 200, "mean": -6.917, "sd": 0.372, "max": -6.052, "z": 11.5, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -3.29, "sd": 0.081, "max": -3.18, "z": 8.0, "p": 0.1429}}, "power": -2.937, "verdict": "pass", "notes": "claimed per-occurrence score -2.64; polyphony 0.0; 14 unread tokens left out; annealer on the real text from random keys reached -2.937"}, 
   "class": "read in part",
@@ -261,7 +262,7 @@
    {
     "doc": "5768",
     "label": "5768 · Álvaro Obregón → José Agustín Castro · 1916-05-09",
-    "state": "read in part",
+    "state": "read",
     "language": "es",
     "transcription": "telegrams/5768/transcription.txt",
     "decryption": "telegrams/5768/decryption.tsv",

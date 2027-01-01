@@ -2,6 +2,8 @@
 
 Status: read in part (391 of 429 words, 91.1%); key recovered from ciphertext-only.
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 Rotterdamsch Nieuwsblad, 29 personal notices, 21 June 1879 to 7 June 1880 (KB, Delpher). Typed from the page images on Delpher (addresses in issue #3456).
 
 Two people arrange evening meetings for a year through the paper: a bench, a book left as a sign, the obstacle by the bridge, and in December a pause because of the moon. What WOLHOUDEN means is not known, and nobody is identified.

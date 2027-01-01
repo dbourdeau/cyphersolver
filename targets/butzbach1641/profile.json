@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "view13",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Hessisches Staatsarchiv Darmstadt, D 4 Nr. 76/6 (Arcinsys he:v5549727), view 13 (film frame 0416)",
    "date": "1641 (file), 1633/34 suggested by Brice Dudout, not checked",
    "year": 1641,
@@ -191,7 +191,8 @@
    "kind": "verification",
    "what": "Blind shape check on the verso (blind_check/*_2026-11-26.json): 8 boxed numbers, 5 targets and 3 hidden controls (3 of 3 as expected), answered by Brice Dudout on the private scan; selection rule hashed before the crops (2145703d...). decembris and den (l. 17) made sure (82 sure, 21 probable, 10 unresolved of 113); wochpn, ocer and bassant confirmed as the cipher's spellings, still probable. 5 target signs, under the outcome.sign_check minimum.",
    "result": "partial"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class stays read in part. No word was read or counted again.", "result": "partial"}
  ],
  "outcome": {
   "method": "read with known key",
@@ -242,7 +243,7 @@
     "reading": "reading.md",
     "translation": "reading.md",
     "summary": "The writer has been at Zabern pressing the Imperial and Spanish commanders for the relief of Philippsburg; regiments are on the march; officers and soldiers are to be encouraged to hold until New Year; their money is ready.",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.79,
     "reading_review": {
      "grade": "B",

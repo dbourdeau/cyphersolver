@@ -5,7 +5,7 @@
   "documents": [
     {
       "id": "6703",
-      "read": "read in part",
+      "read": "read",
       "shelfmark": "Central Military Archive of the Military Historical Bureau, Warsaw, Polish High Command Division II, I.301.8.660 part 6, f. 833, PDF p. 133 lower",
       "date": "3 November 1920",
       "year": 1920,
@@ -125,10 +125,11 @@
       "kind": "sibling key",
       "what": "Recorded here: the order found on this telegram was applied unchanged to SALAMBO 737 of 14 December 1920 (targets/kopp1920no737, 533 letters, 35 of 87 words exact).",
       "result": "worked"
-    }
+    },
+    {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
   ],
   "outcome": {
-    "class": "read in part",
+    "class": "read",
     "key": "recovered",
     "method": "key recovered from ciphertext-only",
     "method_basis": "A Russian transliteration model fitted the full 15-column order to all 155 cipher letters without a crib. The fit used the manuscript stream as transcribed. The provisional edition preserves open names and a supplied preposition.",
@@ -198,7 +199,7 @@
       {
         "doc": "6703",
         "language": "ru",
-        "state": "read in part",
+        "state": "read",
         "transcription": "ciphertext.txt",
         "decryption": "decryption.txt",
         "reading": "ww1ciphers_lasry_texts/6703_reading.md",

@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "oneill13aug1644",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Bodleian Library, Oxford, Carte Papers, xii, p. 47 (as cited in print); Gilbert, Contemporary History of Affairs in Ireland, I, part II (1879), pp. 594-598",
    "date": "13 August 1644",
    "year": 1644,
@@ -131,7 +131,8 @@
    ],
    "what": "Review: 674 numbers compared with the page images as far as they can be read, and decoded again by script; the signature on p. 653 decoded with the same key.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
   "validation": {
@@ -142,7 +143,7 @@
    "verdict": "not applicable",
    "notes": "Rests on the decipherment of the time, not on a search; see NOTES.md, Checks"
   },
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
   "method": "read from existing decipherment",
   "method_basis": "Gilbert (1879) prints a decipherment above most numbers of the letter; the key was put together from it and gives the three words the edition leaves in numbers.",
@@ -197,7 +198,7 @@
     "reading": "reading.md",
     "translation": "translation.md",
     "language": "en",
-    "state": "read in part",
+    "state": "read",
     "cipher_words": 197,
     "holes": 25,
     "read_share": 0.873,

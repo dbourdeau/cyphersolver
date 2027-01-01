@@ -32,7 +32,7 @@
     "image_quality": "good",
     "notes": "Model reading, not checked by a second reader. 20 Dec 2026: the stack between rows 3 and 4 is two groups (54 on row 3, 69 above a barred 99 on row 4), so 120 groups, not 119; the decode confirms the other readings (each of the remaining groups builds a word). Six values stand once and are left as written (NOTES.md, Transcription doubts). Struck values are entered as their final values; clear Arabic words are not listed."
    },
-   "read": "read in part",
+   "read": "read",
    "places": {
     "from": "Khartoum",
     "to": "Dongola"
@@ -267,7 +267,8 @@
    "result": "ruled out"
   },
   {"date": "2026-12-23", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 114 tokens, 20 types, ar-mamluk order 4: reading -2.667 per letter; random keys -4.381 (z 4.8); key annealed onto shuffled ciphertext best -2.751 (mean -2.873, z 1.8); annealer on the real text -2.768. Verdict: weak.", "result": "partial"},
-  {"date": "2026-12-29", "kind": "verification", "technique": ["manual reconstruction", "statistical test"], "what": "Independent blind verification by kubafracek (with Gemini in Antigravity) against fresh Durham IIIF downloads and 1:1 native-resolution crops of SAD.250/1/549 and SAD.250/1/550: confirmed all 120 groups (16 rows), the row 3/4 stack split (54 on row 3, 69 over barred 99 on row 4), all four 92->62 corrections, and all six singletons (noting row 1 group 2 '63' has a thick ink-filled wedge/spur that could be a blotted 9 or copyist slip, properly kept bracketed); reproduced key_replay.py cleanly (0 mismatches, 8 held-out hits vs max 3 in 20,000 permutations).", "result": "worked"}
+  {"date": "2026-12-29", "kind": "verification", "technique": ["manual reconstruction", "statistical test"], "what": "Independent blind verification by kubafracek (with Gemini in Antigravity) against fresh Durham IIIF downloads and 1:1 native-resolution crops of SAD.250/1/549 and SAD.250/1/550: confirmed all 120 groups (16 rows), the row 3/4 stack split (54 on row 3, 69 over barred 99 on row 4), all four 92->62 corrections, and all six singletons (noting row 1 group 2 '63' has a thick ink-filled wedge/spur that could be a blotted 9 or copyist slip, properly kept bracketed); reproduced key_replay.py cleanly (0 mismatches, 8 held-out hits vs max 3 in 20,000 permutations).", "result": "worked"},
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {"validation": {"date": "2026-12-23", "model": "ar-mamluk", "file": "validation.tsv", "tokens": 114, "types": 20, "tokens_per_type": 5.7, "score": -2.667, "nulls": {"random keys": {"n": 200, "mean": -4.381, "sd": 0.354, "max": -3.405, "z": 4.8, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -2.873, "sd": 0.115, "max": -2.751, "z": 1.8, "p": 0.1429}}, "power": -2.768, "verdict": "weak", "notes": "claimed per-occurrence score -2.667; polyphony 0.0; 6 unread tokens left out; annealer on the real text from random keys reached -2.768"}, 
   "method": "key recovered based on plaintext from external sources",
@@ -277,7 +278,7 @@
    "transcription",
    "key recovered"
   ],
-  "class": "read in part",
+  "class": "read",
   "key": "partial",
   "key_file": "key.tsv",
   "key_evidence": "A parallel text from outside the leaf: the French translation of the dispatch printed on 20 Nov 1884. The key gives خمسه and تمانيه where it has 5 and 8, from letters fixed in other words. No held-out passage was frozen before the key was made.",
@@ -353,7 +354,7 @@
     "translation": "reading.md",
     "contemporary": "contemporary_fr.md",
     "language": "ar",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.75,
     "cipher_words": 24,
     "holes": 6,

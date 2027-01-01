@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "map-lii-11",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Archivio di Stato di Firenze, Mediceo avanti il Principato, filza LII, no. 11",
    "date": "31 July 1485",
    "year": 1485,
@@ -39,7 +39,7 @@
   },
   {
    "id": "map-lii-12bis",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Archivio di Stato di Firenze, Mediceo avanti il Principato, filza LII, slip numbered 12 bis, filed with no. 11",
    "date": "31 July 1485 (written after the letter was sealed: 'obsignatis litteris')",
    "year": 1485,
@@ -145,7 +145,7 @@
   },
   {
    "id": "gc29-83-24r",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Florence, Biblioteca nazionale centrale, Ginori Conti 29.83, c. 24r",
    "date": "5 March 1484",
    "year": 1484,
@@ -353,7 +353,8 @@
    ],
    "what": "Tarruck Wheeler, with Claude: five letters of Lotti to Michelozzi (BNCF, Ginori Conti 29.83) copied, 558 signs, and decoded with this key and 12 added signs; 106 of 112 words. Match with the notes of the time 0.902 with the key unchanged, best of 1,000 shuffled keys 0.298.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 3 texts now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
   "validation": {
@@ -364,7 +365,7 @@
    "verdict": "not applicable",
    "notes": "Reading against the key by docs/_replay.py; control.py is the statistical test."
   },
-  "class": "read in part",
+  "class": "read",
   "key": "partial",
   "method": "key recovered based on plaintext from external sources",
   "method_basis": "The key was rebuilt from the contemporary decipherment written under the cipher of the sister letter no. 13 (same writer, 22 Aug 1485) and applied to no. 11 and its slip; four signs were added from no. 11 itself. Code signs for persons and four single-occurrence signs have no value. The five letters to Michelozzi (michelozzi/) were read at the time by notes between their lines; the same key, matched by Tarruck Wheeler, gives the same words.",
@@ -482,7 +483,7 @@
     "reading": "reading.md",
     "translation": "translation.md",
     "language": "it",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.887,
     "reading_review": {
      "grade": "B",
@@ -500,7 +501,7 @@
     "reading": "reading.md",
     "translation": "translation.md",
     "language": "it",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.889,
     "reading_review": {
      "grade": "B",
@@ -562,7 +563,7 @@
     "reading": "michelozzi/reading.md",
     "translation": "michelozzi/translation.md",
     "language": "it",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.906,
     "cipher_words": 32,
     "holes": 3,

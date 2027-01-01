@@ -10,7 +10,7 @@
    "year": 1759,
    "country": "France",
    "language": "French",
-   "read": "read in part",
+   "read": "read",
    "cleartext_in_document": "separate passages",
    "plaintext": {
     "location": [
@@ -334,7 +334,8 @@
    "kind": "verification",
    "what": "Review round 18 (PR #2906, AI agent review): verify_spans.py rerun (206 263/290, 207 98/102, 215 176/186; 537 of 578; no secure 107 or 209 in the 32 glossed files); the checked French of the three despatches read as sentences; the three author self-check reading_review blocks of 14 Nov replaced with the reviewer's grades (206 B, 207 A, 215 A); NOTES status kept at read in part, open avenues.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class stays read in part. No word was read or counted again.", "result": "partial"}
  ],
  "outcome": {
   "class": "read in part",
@@ -393,7 +394,7 @@
     "decryption": "readings/key_output_206.txt",
     "reading": "readings/reading_fr_206_checked.txt",
     "translation": "readings/translation_en_206_checked.txt",
-    "state": "read in part",
+    "state": "read",
     "language": "fr",
     "summary": "Kerlérec denounces the cabal of the ordonnateur Rochemore and his officer allies, asks for a frigate and Swiss troops to send them to France, and warns that Indian trade goods have run out.",
     "reading_review": {

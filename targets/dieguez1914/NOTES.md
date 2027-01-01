@@ -1,5 +1,7 @@
 # dieguez1914: Gral. M. M. Diéguez, Guadalajara, to the Governor of Chihuahua, July 1914 (catalogue 1462)
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 AI agents (Claude Opus 5.5) did all of this work, on 25 Nov 2026 (transcription, key, first count, blind second
 reading) and 27 Nov 2026 (third blind reading of the groups, recount, this folder). No person has checked the
 transcription, the key or the reading against the images. Times are local file times (EST); the order of the work

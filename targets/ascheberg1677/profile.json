@@ -73,7 +73,7 @@
     },
     {
       "id": "E472_0011_0012",
-      "read": "read in part",
+      "read": "read",
       "shelfmark": "Uppsala University Library (Uppsala universitetsbibliotek), MS E 472, fol. 156r-v (Ljungby, 8 April 1678, with duplicate fol. 157/159)",
       "date": "8 April 1678",
       "year": 1678,
@@ -107,7 +107,7 @@
     },
     {
       "id": "E472_0021",
-      "read": "read in part",
+      "read": "read",
       "shelfmark": "Uppsala University Library (Uppsala universitetsbibliotek), MS E 472, fol. 79r & address leaf 0024 (Ljungby, 8 April 1678)",
       "date": "8 April 1678",
       "year": 1678,
@@ -249,7 +249,8 @@
       "kind": "verification",
       "what": "Claims review of the write-up: the ä/ö/å column claim corrected from the transcriptions (0021 has 35, 44, 69, 103, 112 and no 78 or 87; the German texts use 69, 78, 87 but none of 35, 44, 103, 112) in NOTES, README, reading_0021.md and system.summary; code 109 taken out of the open gaps (read as s).",
       "result": "worked"
-    }
+    },
+    {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 2 texts now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
   ],
   "outcome": {
     "validation": {
@@ -282,7 +283,7 @@
       "verdict": "pass",
       "notes": "claimed per-occurrence score -2.357; polyphony 0.0; 53 unread tokens left out; annealer on the real text from random keys reached -2.949"
     },
-    "class": "read in part",
+    "class": "read",
     "key": "recovered",
     "method": "key recovered based on adjacent plaintext",
     "first_break": true,
@@ -357,7 +358,7 @@
         "reading": "reading_0011_0012.md",
         "translation": "translation_0011_0012.md",
         "language": "de",
-        "state": "read in part",
+        "state": "read",
         "read_share": 0.8989,
         "cipher_words": 89,
         "holes": 9,
@@ -377,7 +378,7 @@
         "reading": "reading_0021.md",
         "translation": "translation_0021.md",
         "language": "sv",
-        "state": "read in part",
+        "state": "read",
         "read_share": 0.9318,
         "cipher_words": 44,
         "holes": 3,

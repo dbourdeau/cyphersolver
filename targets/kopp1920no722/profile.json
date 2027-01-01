@@ -5,7 +5,7 @@
   "documents": [
     {
       "id": "6813",
-      "read": "read in part",
+      "read": "not read",
       "date": "1920-12-11",
       "year": 1920,
       "shelfmark": "CAW-WBH, NDWP Division II, I.301.8.660, part 6, PDF pp. 53 and 40 (Toru\u0144 docket 5141, Berlin relay 174 w 140)",
@@ -109,10 +109,11 @@
       "kind": "transcription",
       "what": "Re-checked p. 53 at 250 DPI after maintainer review (#3848): restored literal 4-letter epmt and 5-letter eqnae (plus scan group boundaries through sqvre?) in ciphertext.txt, moved the 2-group slip normalization (epmt -> epmt?, eqnae -> eqae) explicitly into replay.py and control.py, and re-ran replay and control (z = +11.47, 0/5000).",
       "result": "worked"
-    }
+    },
+    {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now decoded, not read; class read in part -> not read. No word was read or counted again.", "result": "partial"}
   ],
   "outcome": {
-    "class": "read in part",
+    "class": "not read",
     "key": "recovered",
     "first_break": false,
     "method": "read with known key",
@@ -150,7 +151,7 @@
       {
         "doc": "6813",
         "label": "Kopp (relaying Lapinsky) to Chicherin, SALAMBO radiogram 722 (11 December 1920)",
-        "state": "read in part",
+        "state": "decoded, not read",
         "summary": "Lapinsky reports on the Polish Council of Ministers' push to conclude peace by 1 January 1921, Foreign Minister Eustachy Sapieha's upcoming trip to Paris, London, and Bucharest to present a draft reorganization of the Little Entente, and the collapse of American loan negotiations.",
         "cipher_words": 63,
         "holes": 41,

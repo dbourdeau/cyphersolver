@@ -5,7 +5,7 @@
   "documents": [
     {
       "id": "7263",
-      "read": "read in part",
+      "read": "read",
       "shelfmark": "Dreiburgenland-Tittling local-history collection, Verschiedene Ansichten von Tittling, public reproduction 1902-Ortsansicht-mit-Detailbildern.jpg (picture side only)",
       "date": "1 October 1902 (written on the card: 1. 10. 02.)",
       "year": 1902,
@@ -163,10 +163,11 @@
       "technique": ["contextual inference"],
       "what": "Word 14 re-examined at 3-6x (Claude Opus 5.5): the tall stem of its bowl is the descender of the g of Tfttefng on the line above; without it the word reads nhn (nun) or nhr (nur). Proposed for review (word14_crop.jpg), not adopted.",
       "result": "partial"
-    }
+    },
+    {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
    ],
   "outcome": {"validation": {"date": "2026-12-11", "model": "de-modern", "file": "validation.tsv", "tokens": 142, "types": 20, "tokens_per_type": 7.1, "score": -2.042, "nulls": {"random keys": {"n": 200, "mean": -7.035, "sd": 0.541, "max": -5.734, "z": 9.2, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -3.897, "sd": 0.177, "max": -3.584, "z": 10.5, "p": 0.1429}}, "power": -2.786, "verdict": "pass", "notes": "claimed per-occurrence score -2.042; polyphony 0.0; 10 unread tokens left out; annealer on the real text from random keys reached -2.786"}, 
-    "class": "read in part",
+    "class": "read",
     "key": "recovered",
     "method": "key recovered from ciphertext-only",
     "method_basis": "A crib on the place name gave the first key: Tfttefng has the length and repeated letters of Tittling, printed on the card, and the words around it suggested reciprocal vowel-consonant swaps. A re-reading of the image corrected one pair (o↔s for o↔r). Without the crib, an exhaustive fit of all 2,441,880 keys of the family on the lower half of each of two blind transcriptions returns the corrected key. No text from outside the card was used.",
@@ -183,7 +184,7 @@
     "texts": [
       {
         "doc": "7263",
-        "state": "read in part",
+        "state": "read",
         "language": "de",
         "summary": "The writer tells Cenzi of a safe arrival in Tittling at one in the afternoon, sends greetings to 'mein Liebchen', asks whether she is missing the writer, and promises to come back: 'I kimm schon wieder. Behüt dich Gott.'",
         "transcription": "transcription.txt",

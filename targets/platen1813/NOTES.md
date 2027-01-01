@@ -3,6 +3,8 @@
 Status: **read in part**
 Key state: recovered
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 Not in the catalogue. The page shows a crop of scan 40.
 
 - the calendar, 51 entries: [Bayerische Staatsbibliothek, Munich, Plateniana 64,b (bsb00107775), scans 1-49](https://www.digitale-sammlungen.de/en/view/bsb00107775?page=3); 1207 signs; 189 of 199 cipher words (94.97%): read in part

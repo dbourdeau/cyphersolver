@@ -2,6 +2,8 @@
 
 **Status: in progress** (read in part: key `[2, 7, 11, 17]` fully recovered; 26 cipher spans, 242 letters; **40 of 51 cipher words exact = 78.4%**; 4 words unread, 7 words with a slip or a blurred letter in brackets).
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 > **Changed after the PR review, 29 December 2026 (#4711).** The scan was compared again. Four words were given as the key wants them, not as typed: `іщьріщдсь` (Гологор[а]х, not `іщьріщдї`), `ценштв` in entry 3 (згин[ув], not `ценшжд`), `іісбпи` in entry 4 (згин[у]в, not `іісбхи`), and the last letter of the transfer line (a blot without a breve, not `й`). The subtitle `Днхкі лнафи` was added as "Вик[а]з же[р]тв" (list of victims): 8 of 10 letters fit the key at phase 0, `к` stands for `о` and `а` (or a blot) for `д`. The count went from 44 to 40 of 51.
 
 > **The names.** The report is a page of a security-service file about private people, whose families may be living. Their surnames and forenames are given by initials, and their birth dates by the year, in every file of this folder (maintainers, 31 December 2026). Cover names are kept. The cipher signs are kept as they stand on the sheet; the masked words were exact before they were masked and are counted so.

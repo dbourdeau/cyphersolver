@@ -6,6 +6,8 @@
 
 Status: read in part (99 of 116 cipher words = 85.3% by exact key matches alone using original Key A sheet HHStAW Abt. 171 Nr. K 569, S. 17–18; 17 holes = 8 verified scribal slips in ink + 9 occurrences of the 7 uniform `-1` shifted codes `335–345`, marked `[?word]` as inferred because they stand one number higher at `336–346` on S. 18; full key-page transcription in `k569_key_a_pp17_18.txt`).
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 ## Summary & status
 
 Catalogue #11563 covers two letters from Count Jan VI of Nassau-Dillenburg to his brother Prince William of Orange:

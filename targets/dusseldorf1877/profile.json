@@ -35,7 +35,7 @@
   },
   {
    "id": "1877-11-04",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Düsseldorfer Volksblatt, Sunday 4 November 1877, p. 4, column 4, foot",
    "year": 1877,
    "date": "4 November 1877",
@@ -214,7 +214,8 @@
    ],
    "what": "Statistical validation (docs/_validate.py): 333 tokens, 23 types, de-modern order 4: reading -2.558 per letter; random keys -7.283 (z 8.3); key annealed onto shuffled ciphertext best -4.543 (mean -4.646, z 23.6); annealer on the real text -4.103. Verdict: pass.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class stays read in part. No word was read or counted again.", "result": "partial"}
  ],
  "outcome": {
   "validation": {
@@ -315,7 +316,7 @@
     "reading": "reading_1877-11-04.md",
     "translation": "translation_1877-11-04.md",
     "language": "de",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.7931,
     "cipher_words": 29,
     "holes": 6,

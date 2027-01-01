@@ -5,7 +5,7 @@
   "documents": [
     {
       "id": "8532",
-      "read": "read in part",
+      "read": "read",
       "shelfmark": "CAW/WBH, Division II NDWP, I.301.8.664/1, PDF pp. 55–56, 108–111 (copy pp. 36–38) and 57–58. Relay serial 311, no. 3549/моб (catalogue 8532, station 14 receipt 1020, I.301.8.665/1, PDF pp. 74–75).",
       "date": "23 December 1920 (transmitted 24 December)",
       "year": 1920,
@@ -124,7 +124,7 @@
     },
     {
       "id": "664/1 p.96",
-      "read": "read in part",
+      "read": "read",
       "shelfmark": "CAW/WBH, Division II NDWP, I.301.8.664/1, PDF p. 96 (folio 95)",
       "date": "30 December 1920",
       "year": 1920,
@@ -287,7 +287,8 @@
       "technique": [
         "key matching"
       ]
-    }
+    },
+    {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 2 texts now read; class stays read in part. No word was read or counted again.", "result": "partial"}
   ],
   "outcome": {
     "validation": {
@@ -412,7 +413,7 @@
       {
         "doc": "8532",
         "label": "Catalogue 8532 · No. 3549/моб, relay 311 · 23 December 1920",
-        "state": "read in part",
+        "state": "read",
         "language": "ru",
         "transcription": [
           "transcription.txt",
@@ -509,7 +510,7 @@
         "language": "ru",
         "transcription": "more_2026-12/transcription.tsv",
         "decryption": "more_2026-12/decryption.txt",
-        "state": "read in part",
+        "state": "read",
         "reading": "more_2026-12/reading.md",
         "translation": "more_2026-12/translation.md",
         "cipher_words": 42,

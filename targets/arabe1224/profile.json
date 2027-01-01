@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "ff142r-241v",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Paris, Bibliotheque nationale de France, Arabe 1224, ff. 142r-241v (Gallica btv1b110011247, views 149-249)",
    "date": "17th century (Vajda's typed notice)", "year": "unknown",
    "country": "unknown",
@@ -130,10 +130,11 @@
    "what": "DECODE list, repository, web: nothing on the signs of this manuscript.",
    "result": "failed"
   },
-  {"date": "2026-12-23", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 570 tokens, 31 types, ar-mamluk order 4: reading -3.415 per letter; random keys -5.143 (z 5.2); key annealed onto shuffled ciphertext best -3.267 (mean -3.342, z -1.3); annealer on the real text -3.219. Verdict: underdetermined.", "result": "partial"}
+  {"date": "2026-12-23", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 570 tokens, 31 types, ar-mamluk order 4: reading -3.415 per letter; random keys -5.143 (z 5.2); key annealed onto shuffled ciphertext best -3.267 (mean -3.342, z -1.3); annealer on the real text -3.219. Verdict: underdetermined.", "result": "partial"},
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {"validation": {"date": "2026-12-23", "model": "ar-mamluk", "file": "validation.tsv", "tokens": 570, "types": 31, "tokens_per_type": 18.39, "score": -3.415, "nulls": {"random keys": {"n": 200, "mean": -5.143, "sd": 0.331, "max": -4.196, "z": 5.2, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -3.342, "sd": 0.055, "max": -3.267, "z": -1.3, "p": 1.0}}, "power": -3.219, "verdict": "underdetermined", "notes": "claimed per-occurrence score -3.415; polyphony 0.0; 3 unread tokens left out; annealer on the real text from random keys reached -3.219"}, 
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
   "method_basis": "No key, gloss or decipherment stands in the volume; the values were found by guessing sura names after the clear word \"sura\" and drug names after \"incense\", then reading the other runs with them.",
@@ -156,7 +157,7 @@
     "decryption": "decrypt.txt",
     "reading": "reading.md",
     "translation": "translation.md",
-    "state": "read in part",
+    "state": "read",
     "language": "ar",
     "cipher_words": 145,
     "holes": 36,

@@ -42,7 +42,7 @@
   },
   {
    "id": "rijssel-1708nov10",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Nationaal Archief, The Hague, 1.01.02 (Staten-Generaal), inv. 9190, scans 0924 right and 0925 left",
    "date": "10 Nov 1708",
    "year": 1708,
@@ -202,7 +202,8 @@
    ],
    "what": "Recount by AI agents (Claude), rule written before the count: the four clerk's slips of 16 October 1708 looked up in the clear draft minute of the same resolution as transcribed here (minute_count.py): 152 of 160 = 0.950 with the minute, exactly at the bar, against 148 of 160 = 0.925 by the key alone. A blind reading of the minute's words on cropped images (one model reader, rule hashed before): ambagt and aengescreven confirmed to one letter; Vlaenderen and werden undecided, the final -en being an abbreviation loop. The minute is a draft, not a word-for-word copy. fraction_read, read shares and holes left as they were.",
    "result": "partial"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class stays already solved. No word was read or counted again.", "result": "partial"}
  ],
  "outcome": {
   "class": "already solved",
@@ -304,7 +305,7 @@
     "contemporary": "1708nov10_clear_copy.txt",
     "translation": "1708nov10_translation.md",
     "language": "nl",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.893,
     "cipher_words": 75,
     "holes": 8,

@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "5663",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "FAPECFT, Fondo Álvaro Obregón, inv. 76, f. 48",
    "date": "1916-05-05",
    "year": 1916,
@@ -134,10 +134,11 @@
    "kind": "verification",
    "what": "Escalation re-run before the write-up (round 12): catalogue.json and research/leads.json searched for other telegrams in this key (none); the El Colegio de México digitisation is reported by the catalogue vetting of 5663 to carry the same ciphertext, so it cannot settle the two b-for-d places, which the contributor read on the image as transmitted; not opened here. Class kept: read in part, 13 of 16 cipher words, every gap with an outside blocker. Written up as docs/washington1916.html.",
    "result": "partial"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {"validation": {"date": "2026-12-17", "model": "es-modern", "file": "validation.tsv", "tokens": 95, "types": 16, "tokens_per_type": 5.94, "score": -2.101, "nulls": {"random keys": {"n": 200, "mean": -5.889, "sd": 0.556, "max": -4.161, "z": 6.8, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -3.44, "sd": 0.139, "max": -3.286, "z": 9.6, "p": 0.1429}}, "power": -2.101, "verdict": "pass", "notes": "claimed per-occurrence score -2.101; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -2.101"}, 
-  "class": "read in part",
+  "class": "read",
   "key": "partial",
   "method": "key recovered from ciphertext-only",
   "method_basis": "akmathes fitted the reciprocal key to the two cipher runs of 5663 alone (Spanish scoring, reciprocal closure).",
@@ -167,7 +168,7 @@
    {
     "doc": "5663",
     "label": "5663 · Unsigned on surviving sheet → Venustiano Carranza · 1916-05-05",
-    "state": "read in part",
+    "state": "read",
     "language": "es",
     "transcription": "transcription_5663.txt",
     "decryption": "decryption_5663.txt",

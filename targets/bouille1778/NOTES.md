@@ -2,6 +2,8 @@
 
 Status: read in part (18 Nov 2026, recounted over cipher words, sure words only: no. 238 109 of 116, 94.0%; no. 259 and returns 288 of 301, 95.7%). Was read (Brice Dudout, 28 Oct 2026; two letters and both attached returns, 455 of 458 words read in their sense, 437 certain, 11 probable, 7 restored, 3 unresolved; Daniel Bourdeau's 95% rule).
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 Contributed by Brice Dudout (Europe chiffrée), 28 Oct 2026. Not in the catalogue. Published write-up:
 https://bdudout.github.io/europe-chiffree/en/documents.html#bouille-1778
 

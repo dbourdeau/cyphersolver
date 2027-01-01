@@ -2,6 +2,8 @@
 
 Status: read
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 MNL OL G15 Caps. D. Fasc. 81. 5, 2 pp., DECODE R478 ("Non-decrypted", homophonic, numerical). Catalogue entry 38
 ("András Bay to Ferenc Rákóczi II"). Images are MNL OL copyright: fetched with the DECODE cookie into `img/`
 (git-ignored), not published.

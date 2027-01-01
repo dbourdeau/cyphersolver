@@ -137,13 +137,14 @@
   {"date": "2026-10-11", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 1263 tokens, 32 types, la order 4: reading -2.287 per letter; random keys -5.456 (z 5.1); key annealed onto shuffled ciphertext best -2.851 (mean -2.881, z 36.0); annealer on the real text -2.244. Verdict: pass.", "result": "worked"},
   {"date": "2026-10-22", "kind": "verification", "what": "Full texts listed in outcome.texts (George Lasry's request of 22 Oct 2026): cipher.txt and transcription.tsv (glyphs and Latin per line) with the working reading reading.md; key key.md", "result": "worked"},
   {"date": "2026-10-23", "kind": "verification", "what": "Verification 5 (plain-bar rows): listed as French, the text is Latin; the scored reading.md was the session-1 working file. Full reading written out from transcription.tsv as reading_latin.md: explicit 0.844, plain 0.594. Keeps read (explicit share is the bar for Latin).", "result": "worked"},
-  {"date": "2026-10-24", "kind": "verification", "what": "Read bar applied per document (v10): 1 of 1 documents marked read measure under 95% of words read as sense (v2_score explicit holes) and are now read in part; read_share recorded for each.", "result": "partial"}
+  {"date": "2026-10-24", "kind": "verification", "what": "Read bar applied per document (v10): 1 of 1 documents marked read measure under 95% of words read as sense (v2_score explicit holes) and are now read in part; read_share recorded for each.", "result": "partial"},
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {"validation": {"date": "2026-10-11", "model": "la", "file": "validation.tsv", "tokens": 1263, "types": 32, "tokens_per_type": 39.47, "score": -2.287, "nulls": {"random keys": {"n": 200, "mean": -5.456, "sd": 0.619, "max": -3.919, "z": 5.1, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -2.881, "sd": 0.016, "max": -2.851, "z": 36.0, "p": 0.1429}}, "power": -2.244, "verdict": "pass", "notes": "claimed per-occurrence score -2.222; polyphony 0.063; 113 unread tokens left out; annealer on the real text from random keys reached -2.244"}, 
   "method": "key recovered from ciphertext-only",
   "method_basis": "The alphabet was rebuilt from probable words guessed from the slip's subject ('plena luna', 'convulsio', 'difficil-', Latin month names and numerals), then checked against Julian weekdays, moon phases and D'Ewes's Autobiography; no plaintext of the slip exists anywhere.",
   "contribution": ["transcription", "key recovered", "sender or date identified"],
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
   "fraction_read": 0.965,
   "fraction_read_method": "measured",
@@ -193,7 +194,7 @@
     },
     "language": "la",
     "reading": "reading_latin.md",
-    "state": "read in part",
+    "state": "read",
     "translation": "reading_latin_en.md",
     "read_share": 0.894,
     "note": "24 Oct 2026: 89.4% of the words of reading_latin.md read as sense (v2_score explicit holes); coherent sentences but under the 95% read bar, so read in part."

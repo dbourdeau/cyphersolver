@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "9604",
-   "read": "read in part",
+   "read": "not read",
    "shelfmark": "Warsaw, CAW-WBH, NDWP Division II, I.301.8.664, part 2, PDF pp. 60-61 (typed copy)",
    "date": "22 December 1920 (report to 18 hours); received 23 December 1920, 09:17",
    "year": 1920,
@@ -116,10 +116,11 @@
    "kind": "reading",
    "what": "Tarruck Wheeler (follow-up on issue #3615): final groups in 33 under 310542 read as two letters and a filler (eight groups), 385933 as ин and a filler by the cross-check with 9603, 431617 with its last pair taken off alone, 363333 under 245013; the 121 typed groups checked again on the scan. Review: applied in rules.tsv and decode.py, reading re-marked; 26 of 67 words.",
    "result": "partial"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now decoded, not read; class read in part -> not read. No word was read or counted again.", "result": "partial"}
  ],
  "outcome": {
-  "class": "read in part",
+  "class": "not read",
   "key": "recovered",
   "method": "read after matching with key from external sources",
   "method_basis": "Keyword palxba written in clear in the header; additives 245013/310542 from the bureau's Kursk sheets; tested against a lexicon search, where ПАЛЬБА ranks first.",
@@ -162,7 +163,7 @@
     "language": "ru",
     "transcription": "transcription.tsv",
     "decryption": "decryption.txt",
-    "state": "read in part",
+    "state": "decoded, not read",
     "reading": "reading.md",
     "translation": "translation.md",
     "cipher_words": 67,

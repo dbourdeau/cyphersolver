@@ -4,6 +4,8 @@ Catalogue 8703 · [write-up](https://cyphersolver.com/hm1648.html) · **Cipherte
 
 Status: read in part (61 of 70 cipher words, 87.1%; 213 of 222 cipher groups, 95.9%)
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 Every gap is blocked from outside. The word count decides the class: eight groups have no value and each is counted
 as an unread word, and *qu'elles* rests on one tentative value.
 
