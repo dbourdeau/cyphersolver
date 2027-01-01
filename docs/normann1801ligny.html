@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Normann from Ligny and Paris, October and November 1801</title>
-<meta name="description" content="Ten cipher texts of the envoy of W&uuml;rttemberg, with a long talk with Talleyrand. All are known in clear copies of the time; the key was lost and is rebuilt, 518 values.">
+<meta name="description" content="Ten cipher texts of the envoy of W&uuml;rttemberg, with a long talk with Talleyrand. All are known in clear copies of the time; the key was not found and is rebuilt, 518 values.">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -23,10 +23,10 @@
 <dt>The letters</dt><dd>Nine dispatches of Philipp Christian von Normann to the Duke of W&uuml;rttemberg, and one sentence to the Russian envoy Markov. German and French.</dd>
 <dt>Where</dt><dd>Hauptstaatsarchiv Stuttgart, A 16 a B&uuml; 710.</dd>
 <dt>The cipher</dt><dd>Numbers up to 207 for letters or for nothing, and codes of one to three letters for words.</dd>
-<dt>How it was deciphered</dt><dd>From clear copies made at the time, which lie in the same file. The key was lost.</dd>
-<dt>How sure</dt><dd>In the nine texts of November 2,494 of 2,582 words agree with the clear copies in place and letters. The key alone gives 2,082 (80.6%). No person has checked the signs or the text.</dd>
+<dt>How it was deciphered</dt><dd>From clear copies made at the time, which lie in the same file. The original key was not found; a file of the Paris legation in Stuttgart (E 70 a B&uuml; 469) may have it and was not seen.</dd>
+<dt>How sure</dt><dd>In the nine texts of November 2,494 of 2,582 words agree with the clear copies, in No. 6 by place, in the others by place and letters. The key alone gives 2,082 (80.6%). No person has checked the signs or the text.</dd>
 <dt>Still open</dt><dd>Codes that stand once, and a few values that the last comparison puts in doubt (<i>awg</i>, and the numbers 45, 51, 112, 142 and 147).</dd>
-<dt>Credit</dt><dd>The chancery in Stuttgart, 1801. Brice Dudout, with Claude agents: copies, key, comparison (<a href="https://github.com/dbourdeau/cyphersolver/pull/3596" rel="noopener">pull request #3596</a>, <a href="https://github.com/dbourdeau/cyphersolver/pull/5331" rel="noopener">pull request #5331</a>, <a href="https://github.com/dbourdeau/cyphersolver/pull/5847" rel="noopener">pull request #5847</a>).</dd>
+<dt>Credit</dt><dd>The decipherer of 1801, who made the clear copies. Brice Dudout, with Claude agents: copies, key, comparison (<a href="https://github.com/dbourdeau/cyphersolver/pull/3596" rel="noopener">pull request #3596</a>, <a href="https://github.com/dbourdeau/cyphersolver/pull/5331" rel="noopener">pull request #5331</a>, <a href="https://github.com/dbourdeau/cyphersolver/pull/5847" rel="noopener">pull request #5847</a>).</dd>
 </dl>
 </div>
 
@@ -49,16 +49,16 @@
 <tr><td>No. 10, 14 November</td><td>97 of 168</td><td>153</td><td>Markov and Lucchesini offer support.</td></tr>
 <tr><td>No. 11, 16 November</td><td>152 of 231</td><td>223</td><td>Everything depends on the duke, a man in the business says.</td></tr>
 </table>
-<p>A word counts &ldquo;with the clear copy&rdquo; when that copy has it at the same place and the letters that the key gives belong to it. For Nos. 7, 10 and 11 and the sentence to Markov the key alone would not be enough for a full text.</p>
+<p>A word counts &ldquo;with the clear copy&rdquo; when that copy has it at the same place and the letters that the key gives belong to it; in No. 6 the place alone decides. For Nos. 7, 10 and 11 and the sentence to Markov the key alone would not be enough for a full text.</p>
 
 <h2 id="key"><span class="num">03</span> The key</h2>
-<p>201 values came from No. 1. They were fixed before the November letters were opened, and then tested on them: in Nos. 4, 5 and 11, 609 of 657 letters agreed (92.7%), against 33% for the best shuffled key. Now there are 518 values: 131 numbers for letters, 73 that mean nothing, 267 codes for words, and 47 other empty ones.</p>
+<p>201 values came from No. 1. They were fixed before the November letters were opened, and then compared with the clear copies of Nos. 4, 5 and 11: 609 of 657 letters agreed (92.7%), against 33% for the best shuffled key. The way of counting was set only after the texts had been seen. A better test came later: the full key, unchanged, gave 281 of 296 letters right (94.9%) in Nos. 9 and 10 and the sentence to Markov, which had not been used for it. Now there are 518 values: 131 numbers for letters, 73 that mean nothing, 267 codes for words, and 47 other empty ones.</p>
 <p>The code words run in the order of the German alphabet when the codes are sorted by length: <i>ga</i> Betref, <i>io</i> Churf&uuml;rst, <i>vf</i> in, <i>agt</i> Russisch, <i>avp</i> werden.</p>
 <p>In January and until May 1801 Normann used another table, which reads <a href="normann1801no74.html">his earlier dispatches</a>. So he changed it between 16 May and 28 October.</p>
 
 <h2 id="sure"><span class="num">04</span> Limits</h2>
 <ul>
-<li>Each cipher text was copied once; one page of No. 6 was copied a second time, and 547 of 552 groups agree.</li>
+<li>The cipher of Nos. 1, 9 and 10 was copied once. Nos. 3, 4, 5, 7 and 11 were copied twice; 83% to 94% of the groups agreed, and the differences were looked up on the images. In No. 6 one page was copied a second time, and 547 of 552 groups agree.</li>
 <li>Many words in the November letters come from the clear copies, and the endings are missing where a code gives only the stem.</li>
 <li>No value of the key was changed by the last comparison. The doubtful ones are listed in the folder.</li>
 </ul>
