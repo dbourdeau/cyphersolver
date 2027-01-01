@@ -310,3 +310,9 @@ source (a docket, a parallel).
   values for three 331 gaps (1424 後, 6981 電, 0460 例 recurring in 7143); they were not applied here (outside this check).
 
 Rows: `lasry_verification.tsv`; summary: `lasry_verification.md`.
+
+## Readings on ww1ciphers.com, from George Lasry's requests of 31 December 2026
+
+His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2026-12-31/measure.py`.
+
+- [Chen Yifan, Qing chargé in London, to Qing Ministry of Foreign Affairs, Peking, 16 August 1907](https://www.ww1ciphers.com/m/6996) (his count: partially deciphered). Not measured by letters (Chinese); half of the characters stand without brackets in his text. State kept.

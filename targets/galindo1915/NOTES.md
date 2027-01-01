@@ -48,3 +48,9 @@ Catalogue 11496 (check of 21 Dec 2026): no decipherment known. No claim of a fir
 
 ## Credit
 Catalogue entry: Daniel Bourdeau's vetting pass. Bernardo Montalvo (0xmontalvo), issue #3250: transcription, key and first proposed text, made with Claude. The transcription, key and first reading are taken from Bernardo Montalvo, Zenodo, https://doi.org/10.5281/zenodo.25546104, CC BY 4.0. Review: second transcription, *parque 30-30*.
+
+## Readings on ww1ciphers.com, from George Lasry's requests of 31 December 2026
+
+His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2026-12-31/measure.py`.
+
+- [R. N. Galindo to A. Millán, January 1915](https://www.ww1ciphers.com/m/15262) (his count: 50 of 50 (deciphered)). 50% of his words stand without brackets; our key on our transcription gives 50% letter for letter. Under the 60% of sure words that "read in part" needs. State kept (decoded, not read).

@@ -1,0 +1,215 @@
+{
+ "schema_version": 1,
+ "target": "code04455radio1921",
+ "title": "German Foreign Office radiograms in Code 04455 between Berlin and Moscow, May and July 1921",
+ "documents": [
+  {
+   "id": "m9527",
+   "read": "read in part",
+   "shelfmark": "NARA, RG 59, M316, roll 42, frame 0879",
+   "date": "24 May 1921",
+   "year": 1921,
+   "country": "Germany",
+   "route": "Berlin (Maltzan, Auswärtiges Amt) -> Moscow (German plenipotentiary)",
+   "language": "German",
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 24,
+    "distinct": 24,
+    "unit": "code groups",
+    "measured": true,
+    "file": "texts/m9527_cipher.txt"
+   },
+   "transcription": {
+    "by": "published",
+    "source": "https://www.ww1ciphers.com/m/9527",
+    "notes": "Copied from ww1ciphers.com; not compared with the archive image here."
+   },
+   "places": {
+    "from": "Berlin (Maltzan, Auswärtiges Amt)",
+    "to": "Moscow (German plenipotentiary)"
+   }
+  },
+  {
+   "id": "m9711",
+   "read": "not read",
+   "shelfmark": "NARA, RG 59, M316, roll 44, frame 0511",
+   "date": "29 July 1921",
+   "year": 1921,
+   "country": "Germany",
+   "route": "Staehler, German representation, Moscow -> Auswaertiges Amt, Berlin",
+   "language": "German",
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 154,
+    "distinct": 147,
+    "unit": "code groups",
+    "measured": true,
+    "file": "texts/m9711_cipher.txt"
+   },
+   "transcription": {
+    "by": "published",
+    "source": "https://www.ww1ciphers.com/m/9711",
+    "notes": "Copied from ww1ciphers.com; not compared with the archive image here."
+   },
+   "places": {
+    "from": "Staehler, German representation, Moscow",
+    "to": "Auswaertiges Amt, Berlin"
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "code",
+   "superencipherment"
+  ],
+  "summary": "Five-figure groups after the indicator 04455. The records give a second number for each group, its place in the code (https://www.ww1ciphers.com/code/04455), and a value for most of them. The heading is in the numbering and dating code of the Fünfbuchstabenheft.",
+  "symbol_kind": "digits",
+  "digit_groups": {
+   "width": "5",
+   "separation": "spaces"
+  },
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": true,
+   "kinds": [
+    "syllables",
+    "common words",
+    "names"
+   ]
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "random",
+  "word_division": "none",
+  "distinct_symbols": 171
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "online",
+   "found": "before attempt",
+   "used": true,
+   "where": "ww1ciphers.com, December 2026 (m/9527, m/9711)"
+  },
+  "inputs": [
+   "published reading"
+  ],
+  "attack": "none",
+  "human_role": "Daniel Bourdeau forwarded the list of George Lasry; no person has checked this copy.",
+  "tools": [
+   "research/ww1ciphers_lasry_2026-12-31 (Python scripts)"
+  ],
+  "models": [
+   "Claude Opus 5.6 (claude-opus-5-6)"
+  ],
+  "sessions": 1,
+  "first_date": "2026-12-31",
+  "last_date": "2026-12-31"
+ },
+ "solution": [
+  {
+   "date": "2026-12-31",
+   "kind": "literature search",
+   "what": "George Lasry's requests of 31 December 2026 (research/ww1ciphers_lasry_2026-12-31/requests.md): 2 message(s) copied from the ww1ciphers.com records in the list, with transcription, groups, reading, translation and credit line.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "verification",
+   "what": "No check possible: no copy of the code held here.",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "partial",
+  "method": "read from existing decipherment",
+  "method_basis": "George Lasry read both radiograms on ww1ciphers.com. We hold no copy of Code 04455, so nothing was recomputed; the brackets are his.",
+  "first_break": false,
+  "contribution": [
+   "none"
+  ],
+  "provenance": "contributed",
+  "verification": [
+   "none"
+  ],
+  "fraction_read": 0.6986,
+  "fraction_read_unit": "words",
+  "fraction_read_method": "measured",
+  "fraction_read_source": "51 of 73 words stand without brackets (outcome.texts, research/ww1ciphers_lasry_2026-12-31/new_targets.py).",
+  "credits": [
+   {
+    "who": "lasry",
+    "role": "solution",
+    "date": "2026-12",
+    "source": "https://www.ww1ciphers.com/m/9527",
+    "note": "Read both radiograms on The WWI Cipher Repository."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "bracketed places",
+    "blocker": "no-key-material",
+    "detail": "Groups without a value in the published code table."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "m9527",
+    "label": "Berlin to Moscow, 24 May 1921",
+    "state": "read in part",
+    "transcription": [
+     "texts/m9527_transcription.txt",
+     "texts/m9527_cipher.txt"
+    ],
+    "decryption": "texts/m9527_groups.tsv",
+    "reading": "texts/m9527_reading.md",
+    "language": "German",
+    "read_share": 0.812,
+    "cipher_words": 16,
+    "holes": 3,
+    "translation": "texts/m9527_translation.md",
+    "reading_review": {
+     "grade": "B",
+     "by": "Claude Opus 5.6 (claude-opus-5-6), 31 December 2026; not a person",
+     "reader_kind": "model",
+     "independent": false,
+     "date": "2026-12-31",
+     "note": "Read through as German with its holes: connected sentences, broken at the bracketed words, which are holes, not readings."
+    }
+   },
+   {
+    "doc": "m9711",
+    "label": "Staehler, German representation, Moscow, to Auswärtiges Amt, Berlin, 29 July 1921",
+    "state": "decoded, not read",
+    "transcription": [
+     "texts/m9711_transcription.txt",
+     "texts/m9711_cipher.txt"
+    ],
+    "decryption": "texts/m9711_groups.tsv",
+    "reading": "texts/m9711_reading.md",
+    "language": "German",
+    "read_share": 0.667,
+    "cipher_words": 57,
+    "holes": 19,
+    "translation": "texts/m9711_translation.md"
+   }
+  ]
+ }
+}

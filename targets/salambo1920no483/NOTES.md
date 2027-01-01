@@ -26,3 +26,9 @@ Status: in progress. Read in part (decoded under the known 25-column SALAMBO Key
 - [x] siblings: `moscow1920no521` is the only other text in this key held here.
 - [ ] retry: a second reading of the groups on PDF p. 40 against the scan, by a reader who does not see the decryption.
 - [ ] print: British HW 12 or another Polish reception of radiogram 483 not searched.
+
+## Readings on ww1ciphers.com, from George Lasry's requests of 31 December 2026
+
+His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2026-12-31/measure.py`.
+
+- [Kopp, Berlin, to Chicherin, Moscow, 13 November 1920](https://www.ww1ciphers.com/m/2765) (his count: deciphered). 39% of his words stand without brackets; our key on our transcription gives 30% letter for letter. State kept (read in part).

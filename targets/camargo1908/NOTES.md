@@ -1,5 +1,7 @@
 # camargo1908: Capt. Miguel Camargo Ibáñez, Ocampo, to the commander at Chihuahua, 17 June 1908: cipher telegram on the rising planned for the 25th (catalogue 11491)
 
+Status: in progress (read in part: 33 of 39 cipher words. The held-out test of 22 December missed its criterion. State changed on 31 December 2026 after a comparison with George Lasry's reading. The write-up on the site is still to be made.)
+
 **State: decoded, not read (no reading_review).** 34 of 39 cipher words come from the key without a slip (87.2%); the five others have one wrong number each and are read from the sense (the table below counts them as sure). The held-out test **did not meet** its criterion (0.825; best of 200 shuffled keys 0.550). No person has checked the images or the reading.
 
 ## The documents
@@ -72,3 +74,9 @@ willwilliams111 in PR #3158) are in the same file and use **other keys**: 1 equa
 ## Credit
 
 Catalogue entry by Daniel Bourdeau's vetting pass. Transcription, with a key and a reading that are proposed, not validated: dudout (Brice Dudout, with Claude agents).
+
+## Readings on ww1ciphers.com, from George Lasry's requests of 31 December 2026
+
+His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2026-12-31/measure.py`.
+
+- [Miguel Camargo Ibáñez to Gen. José María de la Vega, 17 June 1908](https://www.ww1ciphers.com/m/3941) (his count: 193 of 195 (deciphered)). State raised on this list: see the reading named in profile.json (words our key does not give letter for letter stay in brackets).

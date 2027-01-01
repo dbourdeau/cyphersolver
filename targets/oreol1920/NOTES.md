@@ -171,3 +171,11 @@ The shared validator has no Russian language model in its registry. The adapter 
 ## Credits and AI use
 
 The Polish Cipher Bureau supplied the interlinear decipherments and the earlier reading behind the brigade summary. Grzegorz Nowik published that summary. Craig Vander Galien directed the work. Claude reconstructed the table and proposed readings. Gemini checked the scans, the table and the printed parallels. OpenAI Codex collated the corrections, prepared the texts and ran the checks. All model reviews were internal. The contribution includes transcriptions and links to WBH scans preserved by the Internet Archive. No images are reproduced.
+
+## Readings on ww1ciphers.com, from George Lasry's requests of 31 December 2026
+
+His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2026-12-31/measure.py`.
+
+- [Station 9ZT to Station 8UC, 20 May 1920](https://www.ww1ciphers.com/m/4290) (his count: 39 of 39 (deciphered)). 64% of his words stand without brackets; our key on our transcription gives 43% letter for letter. The rest depends on corrections or values we do not have from our own copy. State kept (read in part).
+- [Station OCA to Stations 5DC, 9ZL and 3TN, 29 May 1920](https://www.ww1ciphers.com/m/15233) (his count: 281 of 284 (deciphered)). 63% of his words stand without brackets; our key on our transcription gives 52% letter for letter. The rest depends on corrections or values we do not have from our own copy. State kept (decoded, not read).
+- [CAW-WBH, I.301.8.666/2, p. 129, 29 May 1920](https://www.ww1ciphers.com/m/15234) (his count: 68 of 68 (deciphered)). Not measured: our decryption file and his text do not align word for word. Already read in part.

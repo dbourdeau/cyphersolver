@@ -95,3 +95,9 @@ Stockholm traffic of these weeks, which is where Lasry's repository found the fi
   [Internet Archive](https://archive.org/details/41784749082377).
 - G. Lasry, The WWI Cipher Repository, [SBi](https://www.ww1ciphers.com/code/sbi) and the
   [Ludendorff telegram, frame 1264](https://www.ww1ciphers.com/message/nara-rg59-m367-r141-1264-sbi) (read 7 Dec 2026).
+
+## Readings on ww1ciphers.com, from George Lasry's requests of 31 December 2026
+
+His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2026-12-31/measure.py`.
+
+- [Berlin to Deutsches Generalkonsulat, Stockholm, 26 July 1918](https://www.ww1ciphers.com/m/10306) (his count: 19 of 26 (partially deciphered)). His 19 of 27 groups rest on the Stockholm Satzbuch variant of July 1918, which this folder does not hold; not replayed. State kept.

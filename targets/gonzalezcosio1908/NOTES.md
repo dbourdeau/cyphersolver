@@ -108,3 +108,9 @@ Clear words are given as written, also where they look wrong: *es del Fosan* (jl
 ## Credit
 
 William L. L. Williams V directed the work; Anthropic Claude transcribed, read and wrote it up. The entry was found and vetted by the project's own sweep of 21 December 2026. A clerk of the 2nd Military Zone pencilled the decipherment of PDF 83 that confirms the key.
+
+## Readings on ww1ciphers.com, from George Lasry's requests of 31 December 2026
+
+His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2026-12-31/measure.py`.
+
+- [Mexico City to Chihuahua, 27 June 1908](https://www.ww1ciphers.com/m/4038) (his count: 15 of 15 (deciphered)). Already read in part; his text does not mark which words were in clear, so the share is not recounted.

@@ -168,6 +168,12 @@
    ],
    "what": "Hashed criterion (version 2) applied once: 0.571 against a threshold of 0.85; the test failed. Not blind. 51 keys of the psr folders and ЕЛИЗАВЕТА tried on the two pairs: none fits.",
    "result": "failed"
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "literature search",
+   "what": "George Lasry's requests of 31 December 2026 (research/ww1ciphers_lasry_2026-12-31/requests.md), R012: Brice Dudout is credited for the two partial keys and the partial reading of image 9 (PR #4793, 28 December 2026), as on ww1ciphers.com (https://www.ww1ciphers.com/m/15759).",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -226,6 +232,16 @@
     "cipher_words": 1,
     "holes": 1,
     "summary": "Probably: the writer says there is no passport (3 of the 7 letters are restored); he stays until tomorrow and has 45 roubles left to spend."
+   }
+  ],
+  "credits": [
+   {
+    "who": "dudout",
+    "role": "solution",
+    "date": "2026-12-28",
+    "covers": "two partial keys; image 9 in part",
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/4793",
+    "note": "Two partial keys and part of image 9, with Claude agents (PR #4793, 28 December 2026). The text of image 9 stays \"decoded, not read\"."
    }
   ]
  }

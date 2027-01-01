@@ -1,0 +1,7 @@
+# Rowell, Ottawa, to Borden, Astoria, Paris, 6 February 1919
+
+From Rowell. Confidential. Our Canadian press filled every day with [despatches] about peace confer[ence] from American correspondences all playing up xxx President Will Son [Wilson] and part Americans taking in confer[ence] and next to that Lloyds George [Lloyd George] and Clemen eau stop Practically no mention made of you or Canadas part in confer[ence] stop Dafoe's [despatches] excellent but as not so [sensation al] do not [get] [same] [prominence] in press stop Could not Dafoe in [alloy] to his [despatches] which are comment send some [news] features which will put Canada more fully on map [here] stop As Dafoe by reason of his relation to Canadian representatives [has] not [same] freedom as ordinary correspondences would he think it desirable to [get] one or two Canadian press mans to who are in [London] to [go Paris] to cooperate in sending [news] [despatches] stop Canada should [get] [her] [news] on peace confer[ence] from Canadian sources as quickly as she [gets] it from American sources stop Usually American despatches are out [here] and published before Dafoe's. Prime Minister.
+
+## Source
+
+https://www.ww1ciphers.com/m/6887. Modern decryption by George Lasry, December 2026; word numbers after the Slater index of Daniel Bourdeau, corrected by Brice Dudout and Craig Vander Galien (Cyphersolver hill1893). [ ] = open, supplied, or not confirmed by the check described in NOTES.md. Key number 401 added.

@@ -147,6 +147,12 @@
       ],
       "what": "Internal second-model review verified transcription, decipherment, word count, table novelty, and historical context. Whole-text Russian 4-gram validation (ru_validate.py via docs/_validate.py) passed on all 144 intact table tokens (score -2.474, z=+10.1 vs 200 random keys, z=+16.3 vs 6 shuffled refits); negative --control scored -3.842 (weak, did not pass). Key replay (docs/_replay.py --check) reproduced 22 exact, 7 marked, 1 unread, 0 unmarked.",
       "result": "worked"
+    },
+    {
+      "date": "2026-12-31",
+      "kind": "literature search",
+      "what": "George Lasry's requests of 31 December 2026 (research/ww1ciphers_lasry_2026-12-31/requests.md): 1 record(s) of this target copied into ww1ciphers_lasry.md with their credit lines and measured against our own decryption where we have one.",
+      "result": "worked"
     }
   ],
   "outcome": {
@@ -220,7 +226,14 @@
     ],
     "texts": [
       {
-        "doc": "046-0258b", "reading_review": {"grade": "B", "by": "PR review of #5435 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-30", "note": "The whole text was read: at what rate and into what currencies two and a half million Nikolai roubles were changed. A script written for this review from the two numbers and the table gives the same letters. 22 of 30 words exact; the name of the person paid is incomplete."},
+        "doc": "046-0258b",
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #5435 (AI agent, for the maintainers); not a person",
+          "reader_kind": "model",
+          "date": "2026-12-30",
+          "note": "The whole text was read: at what rate and into what currencies two and a half million Nikolai roubles were changed. A script written for this review from the two numbers and the table gives the same letters. 22 of 30 words exact; the name of the person paid is incomplete."
+        },
         "label": "046-0258b · Berzin to Polpred Berlin, Nr 8399/S · 1921-10-07 (internal date 5 October 1921)",
         "language": "ru",
         "state": "read in part",

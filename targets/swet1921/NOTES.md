@@ -573,3 +573,12 @@ key-verified and now literal: *Это* (literal ето; our edition had emended 
 *подро?нос?у*). Almost everything else he adds fills pairs that are illegible digits in our transcription: they are
 restorations and are not counted. No. 269 goes from 10/54 to 12/55 and stays decoded, not read. fraction_read is
 unchanged (6420/7991 = 0.803404), and the class stays read in part.
+
+## Readings on ww1ciphers.com, from George Lasry's requests of 31 December 2026
+
+His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2026-12-31/measure.py`.
+
+- [Kopp, Berlin, to Chicherin, Moscow, 16 April 1921](https://www.ww1ciphers.com/m/9350) (his count: deciphered). 56% of his words stand without brackets; our key on our transcription gives 31% letter for letter. Under the 60% of sure words that "read in part" needs. State kept (decoded, not read).
+- [Kopp, Berlin, to Moscow, 21 April 1921](https://www.ww1ciphers.com/m/2700) (his count: partially deciphered). 52% of his words stand without brackets; our key on our transcription gives 52% letter for letter. Under the 60% of sure words that "read in part" needs. State kept (decoded, not read).
+- [Yuri Lutovinov, Berlin, to Georgy Chicherin, Moscow, 16 June 1921](https://www.ww1ciphers.com/m/15621) (his count: partially deciphered). 18% of his words stand without brackets; our key on our transcription gives 16% letter for letter. Under the 60% of sure words that "read in part" needs. State kept (decoded, not read).
+- [Viktor Kopp, Berlin, to Georgy Chicherin, Moscow, 4 July 1921](https://www.ww1ciphers.com/m/2628) (his count: deciphered). Not held here before. His reading, copied; it is not replayed here, not a document of profile.json and not in our counts.

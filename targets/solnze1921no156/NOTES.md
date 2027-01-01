@@ -100,3 +100,9 @@ An agent then looked again at 50 doubtful digits at high magnification: 17 clear
 - [ ] print: not verified
 - [x] key-rebuild: not tried; the table is complete
 - [ ] retry: after a check of the image by a person
+
+## Readings on ww1ciphers.com, from George Lasry's requests of 31 December 2026
+
+His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2026-12-31/measure.py`.
+
+- [Moscow to Kopp, Berlin, Lützowufer 1, 21 April 1921](https://www.ww1ciphers.com/m/9385) (his count: 152 of 152 (deciphered)). 32% of his words stand without brackets; our key on our transcription gives 14% letter for letter. Under the 60% of sure words that "read in part" needs. State kept (decoded, not read).

@@ -60,7 +60,7 @@
    "exists": "online",
    "found": "after reading",
    "used": false,
-   "where": "The Bureau's agents did not identify it (frame 0061). The WWI Cipher Repository listed it as 'Code not identified' when this reading was made (16-17 Dec 2026; PR #2591 opened 17 Dec 2026 11:03 UTC, merged 14:23 UTC). On 18 Dec 2026 the entry (https://www.ww1ciphers.com/message/nara-rg65-m1085-r324-0060-odd-fellows) showed a modern decryption by Vincent Johansson, December 2026, with the same reading (month only, no archived earlier copy). Order and independence unknown; it was not used here (PRIOR_ART.md)."
+   "where": "The Bureau's agents did not identify it (frame 0061). The WWI Cipher Repository listed it as 'Code not identified' when this reading was made (16-17 Dec 2026; PR #2591 opened 17 Dec 2026 11:03 UTC, merged 14:23 UTC). A reading by Vincent Johansson was published there on 17 December 2026, 15:15 UTC, after this one (https://www.ww1ciphers.com/m/10555)."
   },
   "inputs": [
    "images"
@@ -114,6 +114,12 @@
    "kind": "literature search",
    "what": "Claims review recheck: the WWI Cipher Repository entry (https://www.ww1ciphers.com/message/nara-rg65-m1085-r324-0060-odd-fellows) now shows a modern decryption by Vincent Johansson, December 2026, with the same reading (it read 'Code not identified' on 16-17 Dec). No Wayback copy, no sitemap date; PR #2591 was public from 17 Dec 2026 11:03 UTC. Order unknown; credited as prior solution, method unchanged.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "literature search",
+   "what": "George Lasry's requests of 31 December 2026 (research/ww1ciphers_lasry_2026-12-31/requests.md), R010: The order is now known: ww1ciphers.com published Vincent Johansson's reading on 17 December 2026, 15:15 UTC, four hours after pull request #2591 was opened (11:03 UTC). William L. L. Williams V was first, and the repository now says so (https://www.ww1ciphers.com/m/10555). Vincent Johansson's is an independent later reading. This replaces \"priority unknown\" above and in PRIOR_ART.md.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -145,9 +151,9 @@
    },
    {
     "who": "johansson",
-    "role": "prior solution",
-    "date": "2026-12",
-    "note": "Modern decryption on the WWI Cipher Repository, December 2026, the same reading; seen here 18 Dec 2026, after PR #2591 (17 Dec 2026). Priority unknown (the page gives a month without a day); not used here.",
+    "role": "verification",
+    "date": "2026-12-17",
+    "note": "Independent later reading: ww1ciphers.com first published it on 17 December 2026, 15:15 UTC, after pull request #2591 (opened 11:03 UTC). Dates from George Lasry, 31 December 2026, who now credits William L. L. Williams V first (https://www.ww1ciphers.com/m/10555).",
     "source": "https://www.ww1ciphers.com/message/nara-rg65-m1085-r324-0060-odd-fellows"
    }
   ],
@@ -175,10 +181,10 @@
     "holes": 0,
     "read_share": 1.0,
     "reading_review": {
-    "grade": "A",
-    "by": "PR review of #2591 (AI agent, for the maintainers); not a person",
-    "date": "2026-12-17",
-    "note": "Checked the captions on NARA M1085 roll 324 frame 0060 (letter for letter). The expansion gives the four IOOF lodge degrees in their order with their virtues (Friendship, Brotherly Love, Truth) and 'The Unwritten Work'; control.py reproduced (6/6 vs best 1 of 20000 shuffles). Short text, 26 letters, no holes."
+     "grade": "A",
+     "by": "PR review of #2591 (AI agent, for the maintainers); not a person",
+     "date": "2026-12-17",
+     "note": "Checked the captions on NARA M1085 roll 324 frame 0060 (letter for letter). The expansion gives the four IOOF lodge degrees in their order with their virtues (Friendship, Brotherly Love, Truth) and 'The Unwritten Work'; control.py reproduced (6/6 vs best 1 of 20000 shuffles). Short text, 26 letters, no holes."
     },
     "summary": "The booklet is an Odd Fellows lodge ritual (in effect 1 July 1908, per its fly leaf): The Unwritten Work, the Initiatory degree, and the First, Second and Third Degrees of Friendship, Brotherly Love and Truth.",
     "note": "Short text: 26 letters."

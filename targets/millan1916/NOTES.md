@@ -85,3 +85,9 @@ Readings, translations and transcriptions by Craig Vander Galien, made with AI t
 - The wires 5762 and 5763 say in clear that they are in the Serrano–Sáenz key; both decode with ZFLH, as does 5758. That names the table; it does not give values.
 - The catalogue lists a related wire not read here: Obregón's acknowledgement of 5758 at UNM item 506 fol. 45 and its forwarding to Pablo González in a separately ciphered wire (fols. 47–48).
 - The decipher-reveal shows the held-out runs of 5758 (ff.21–23, 155 signs).
+
+## Readings on ww1ciphers.com, from George Lasry's requests of 31 December 2026
+
+His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2026-12-31/measure.py`.
+
+- [Agustín Millán, Mexico City, to Álvaro Obregón, Ciudad Juárez, 8 May 1916](https://www.ww1ciphers.com/m/4525) (his count: 68 of 68 (deciphered)). 82% of his words stand without brackets; our key on our transcription gives 71% letter for letter. The folder has a stricter count of its own (a word on a rare, probable or corrected cell is a hole), which its replay holds the profile to. State kept (read in part).

@@ -23,3 +23,9 @@ The frozen title string `DASHIDESHEFOLK` and the date and surname led to the 30 
 Polish radio intercept staff made the surviving copy. Daniel Bourdeau’s catalogue identified the intercept and its continuation. Pinsker’s interview and the Jewish Correspondence Bureau report predate this work. Andrew Beling directed the research and contributed the transcription, provisional key and editorial reading with AI agents. The recovery drew on earlier SALAMBO work by Craig Vander Galien and collaborators, and on the model and transliteration precedent of tttzqw with Gemini 4 Carbon in the Stomoniakov work. [Catalogue 6699](https://cyphersolver.com/solve/6699.html) · [Kopp traffic](https://cyphersolver.com/kopp1920.html) · [Stomoniakov study](https://cyphersolver.com/stomoniakov1921.html)
 
 GPT-6.2 Sol (high) made the transcription and projection-first editorial reading in separate passes, identified the newspaper after the freeze, and packaged and verified the evidence. GPT-6.3 Astra (high) coordinated the research and ran the initial column searches and control checks.
+
+## Readings on ww1ciphers.com, from George Lasry's requests of 31 December 2026
+
+His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2026-12-31/measure.py`.
+
+- [Chicherin, Moscow, to Kopp, Berlin, 4 November 1920](https://www.ww1ciphers.com/m/2751) (his count: deciphered). 74% of his words stand without brackets; our key on our transcription gives 56% letter for letter. The rest depends on corrections or values we do not have from our own copy. State kept (decoded, not read).

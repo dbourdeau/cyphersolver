@@ -3,7 +3,7 @@
 Status: read in part. 226 of 230 code groups have their word. Ten telegrams are complete; 4513 has 25 of 27 groups and 4514 has 6 of 8.
 Key state: recovered. A printed code book of 1890 and one page rule.
 
-Catalogue 4509-4520, one key. Solved by joaocpst-code (issue #3318).
+Catalogue 4509-4520, one key. Solved by João Costa (joaocpst-code, issue #3318).
 
 ## The telegrams
 The minister was Rodrigo José Rodrigues, and the telegrams are in his papers. The governors of Évora, Beja and Santarém report on syndicalist propaganda, arrests, a rural congress at Évora (5 to 7 April) and the closing of the Rural Association of Alpiarça. Code groups stand among words in clear.

@@ -50,3 +50,278 @@ readings, where we have one, stay in their files; this file does not replace the
 - Groups (cipher = reading): De=De Lampazos=Lampazos el=el 19=19 de=de Julio=Julio de=de 1913=1913 Para=Para Monterrey=Monterrey Sr.=Sr. General=General Jefe=Jefe de=de la=la División=División del=del Bravo=Bravo Hónrame=Hónrame participar=participar á=á Ud.=Ud. quedar=quedar enterado=enterado del=del superior=superior tele-=tele- grama=grama de=de ese=ese Cuartel=Cuartel General=General en=en que=que se=se sirve=sirve transcribirme=transcribirme la=la orden=orden del=del C.=C. Presidente=Presidente de=de la=la República=República para=para 141=que (que)=(que) 165=va (va)=(va) 193=(ya) (ya)=(ya) 69=con (en)=(en) 85=fe (el)=(el) 79=er (fe)=(fe) 176=za (rro)=(rro) 34=s (l)=(l) de=de 144=ran (Mi)=(Mi) 112=ma (na)=(na) 26=n (n)=(n) 74=do (do)=(do) a=a 129=oc (po)=(po) 39=u (n)=(n) 133=par 151=sa 59=bi 117=na 34=s 68=co 5=a 18=h sin=sin que=que por=por ello=ello deje=deje 72=de 45=[…] 24=m 133=par 4=a 71=da 107=la 176,=za así=así como=como que=que procure=procure 127=ob 33=r 85=fe en=en 68=co 26=n 169=vi 117=na 67=ción con=con el=el 194=[…] 112=ma 34=s 34=s y=y que=que [roja?]=[roja?] [cancelled]=[cancelled] los=los 187=caballos 144=ran en=en 70=cu 18=h 37=t [cancelled]=[cancelled] 145=re [cancelled]=[cancelled] 78=en 77=el 36=t 143=ra 174=ye 8=c 163.=to Al=Al contestar=contestar de=de enterado,=enterado, respetuosamente=respetuosamente suplico=suplico se=se me=me ordene=ordene con=con 141=que 14=e 85=fe 8=c 161=ti 171=vo he=he de=de 203=marcha 33=r y=y con=con cual=cual 32=p 148=ro 160=te 105=jo 107=la 169=vi 7=a y=y 37=t 143=ra 57=ba 108=le 34=s de=de 145=re 133=par 4=a 67=ción en=en el=el concepto=concepto que=que 151=sa 59=bi 117=na 34=s dista=dista 255=ciento 250=sesenta kilómetros=kilómetros 72=de 81=es 158.=ta Respetuosamente=Respetuosamente General=General G=G Rubio=Rubio Navarrete=Navarrete
 - Reading: Hónrame participar a Ud. quedar enterado del superior telegrama de ese Cuartel General en que se sirve transcribirme la orden del C. Presidente de la República para **que va(ya) con f(u)erzas** de **(mi) mando** a **ocupar Sabinas, Coah.**, sin que por ello deje **de[…]mparada la […]za**, así como que procure **obr(ar)** en **convinación** con el **[…] Maass**, y que los **caballos […]** en **[…]** **en el trayecto**. Al contestar de enterado, respetuosamente suplico se me ordene con **qué efectivo** he de **marchar** y con cuál **protejo la vía** y **[…]** de **reparación**, en el concepto que **Sabinas** dista **ciento sesenta** kilómetros **de esta**. Respetuosamente. General G. Rubio Navarrete.
 - Translation: I have the honour to inform you that I have taken note of the superior telegram of that headquarters in which you are pleased to transmit to me the order of the President of the Republic **that I go with forces** under **my command** to **occupy Sabinas, Coahuila**, without thereby leaving **the […] unprotected**, and that I try **to act** in **combination** with **[…] Maass**, and that the **horses […]** in **[…]** **on the way**. In acknowledging, I respectfully ask to be ordered with **what strength** I am to **march** and with which **I protect the line** and **[…]** of **repair**, bearing in mind that **Sabinas** is **one hundred and sixty** kilometres **from here**. Respectfully. General G. Rubio Navarrete.
+
+<!-- requests of 2026-12-31 -->
+
+# From his requests of 31 December 2026
+
+Copied at George Lasry's request from George Lasry's requests of 31 December 2026 (research/ww1ciphers_lasry_2026-12-31/requests.md). Each record below is as ww1ciphers.com publishes it; the
+reading is by the person named in its credit line, and the page there is the authority. Counts are his.
+
+## /m/3446: Guillermo Rubio Navarrete, Lampazos, to General Jefe de la División del Bravo, Monterrey, 19 July 1913
+
+- Record: https://www.ww1ciphers.com/m/3446
+- Date: 19 July 1913
+- From → to: Guillermo Rubio Navarrete → General Jefe de la División del Bravo
+- Archive reference: Centro de Estudios de Historia de México (CEHM-Carso), DLXXIII.1.30.17-49 ([archive image](https://visor.cehm.org.mx/assets/docx/fondos/jzd/DLXXIII/1/30/17-49/DLXXIII.1.30.17-49.0001.jpg))
+- Key / code: [Ciphers of the Mexican generals](https://www.ww1ciphers.com/code/mexican-generals-numbered-lists): numbers for syllables, letters and words, 1913
+- Extent: Telegram · 88 numbers
+- Numbers read on ww1ciphers.com: 86 of 88 (deciphered)
+- Credit on ww1ciphers.com: Modern decryption by George Lasry, December 2026, with the list of Andrew Beling ([Cyphersolver tellez1913](https://github.com/dbourdeau/cyphersolver/tree/main/targets/tellez1913)), November 2026, Vincent Johansson and Feng-Yi Wang ([Cyphersolver tellez1913](https://github.com/dbourdeau/cyphersolver/tree/main/targets/tellez1913)), December 2026
+- Record first published on ww1ciphers.com: 2026-12-27
+
+**Transcription**
+
+```
+De Lampazos el 19 de Julio de 1913
+Para Monterrey
+Sr. General Jefe de la División del Bravo
+
+Hónrame participar á Ud.
+quedar enterado del superior tele-
+grama de ese Cuartel General en
+que se sirve transcribirme la
+orden del C. Presidente de la
+República para 141 (que) 165 (va) 193 (ya) 69 (en)
+85 (el) 79 (fe) 176 (rro) 34 (l) de 144 (Mi) 112 (na) 26 (n) 74 (do)
+a 129 (po) 39 (n) 133 151 59 117 34 68
+5 18 sin que por ello deje 72
+45 24 133 4 71 107 176, así
+como que procure 127 33 85 en
+
+68 26 169 117 67 con el 194
+112 34 34 y que [roja?] [cancelled]
+los 187 144 en 70 18 37 [cancelled]
+145 [cancelled] 78 77 36 143 174
+8 163. Al contestar de enterado,
+respetuosamente suplico se me ordene
+con 141 14 85 8 161 171 he de
+203 33 y con cual 32 148 160
+105 107 169 7 y 37 143 57
+108 34 de 145 133 4 67 en
+el concepto que 151 59 117 34
+dista 255 250 kilómetros 72
+81 158.
+Respetuosamente
+General
+G Rubio Navarrete
+```
+
+**Groups and readings** (? = not read)
+
+| # | group | reading | note |
+|---|---|---|---|
+| 1 | De | De | en clair |
+| 2 | Lampazos | Lampazos | en clair |
+| 3 | el | el | en clair |
+| 4 | 19 | 19 | en clair |
+| 5 | de | de | en clair |
+| 6 | Julio | Julio | en clair |
+| 7 | de | de | en clair |
+| 8 | 1913 | 1913 | en clair |
+| 9 | Para | Para | en clair |
+| 10 | Monterrey | Monterrey | en clair |
+| 11 | Sr. | Sr. | en clair |
+| 12 | General | General | en clair |
+| 13 | Jefe | Jefe | en clair |
+| 14 | de | de | en clair |
+| 15 | la | la | en clair |
+| 16 | División | División | en clair |
+| 17 | del | del | en clair |
+| 18 | Bravo | Bravo | en clair |
+| 19 | Hónrame | Hónrame | en clair |
+| 20 | participar | participar | en clair |
+| 21 | á | á | en clair |
+| 22 | Ud. | Ud. | en clair |
+| 23 | quedar | quedar | en clair |
+| 24 | enterado | enterado | en clair |
+| 25 | del | del | en clair |
+| 26 | superior | superior | en clair |
+| 27 | tele- | tele- | en clair |
+| 28 | grama | grama | en clair |
+| 29 | de | de | en clair |
+| 30 | ese | ese | en clair |
+| 31 | Cuartel | Cuartel | en clair |
+| 32 | General | General | en clair |
+| 33 | en | en | en clair |
+| 34 | que | que | en clair |
+| 35 | se | se | en clair |
+| 36 | sirve | sirve | en clair |
+| 37 | transcribirme | transcribirme | en clair |
+| 38 | la | la | en clair |
+| 39 | orden | orden | en clair |
+| 40 | del | del | en clair |
+| 41 | C. | C. | en clair |
+| 42 | Presidente | Presidente | en clair |
+| 43 | de | de | en clair |
+| 44 | la | la | en clair |
+| 45 | República | República | en clair |
+| 46 | para | para | en clair |
+| 47 | 141 | que |  |
+| 48 | (que) | (que) | en clair |
+| 49 | 165 | va |  |
+| 50 | (va) | (va) | en clair |
+| 51 | 193 | (ya) |  |
+| 52 | (ya) | (ya) | en clair |
+| 53 | 69 | con |  |
+| 54 | (en) | (en) | en clair |
+| 55 | 85 | fe |  |
+| 56 | (el) | (el) | en clair |
+| 57 | 79 | er |  |
+| 58 | (fe) | (fe) | en clair |
+| 59 | 176 | za |  |
+| 60 | (rro) | (rro) | en clair |
+| 61 | 34 | s |  |
+| 62 | (l) | (l) | en clair |
+| 63 | de | de | en clair |
+| 64 | 144 | ran |  |
+| 65 | (Mi) | (Mi) | en clair |
+| 66 | 112 | ma |  |
+| 67 | (na) | (na) | en clair |
+| 68 | 26 | n |  |
+| 69 | (n) | (n) | en clair |
+| 70 | 74 | do |  |
+| 71 | (do) | (do) | en clair |
+| 72 | a | a | en clair |
+| 73 | 129 | oc |  |
+| 74 | (po) | (po) | en clair |
+| 75 | 39 | u |  |
+| 76 | (n) | (n) | en clair |
+| 77 | 133 | par |  |
+| 78 | 151 | sa |  |
+| 79 | 59 | bi |  |
+| 80 | 117 | na |  |
+| 81 | 34 | s |  |
+| 82 | 68 | co |  |
+| 83 | 5 | a |  |
+| 84 | 18 | h |  |
+| 85 | sin | sin | en clair |
+| 86 | que | que | en clair |
+| 87 | por | por | en clair |
+| 88 | ello | ello | en clair |
+| 89 | deje | deje | en clair |
+| 90 | 72 | de |  |
+| 91 | 45 | ? |  |
+| 92 | 24 | m |  |
+| 93 | 133 | par |  |
+| 94 | 4 | a |  |
+| 95 | 71 | da |  |
+| 96 | 107 | la |  |
+| 97 | 176, | za |  |
+| 98 | así | así | en clair |
+| 99 | como | como | en clair |
+| 100 | que | que | en clair |
+| 101 | procure | procure | en clair |
+| 102 | 127 | ob |  |
+| 103 | 33 | r |  |
+| 104 | 85 | fe |  |
+| 105 | en | en | en clair |
+| 106 | 68 | co |  |
+| 107 | 26 | n |  |
+| 108 | 169 | vi |  |
+| 109 | 117 | na |  |
+| 110 | 67 | ción |  |
+| 111 | con | con | en clair |
+| 112 | el | el | en clair |
+| 113 | 194 | ? |  |
+| 114 | 112 | ma |  |
+| 115 | 34 | s |  |
+| 116 | 34 | s |  |
+| 117 | y | y | en clair |
+| 118 | que | que | en clair |
+| 119 | [roja?] | [roja] | en clair |
+| 120 | [cancelled] | [cancelled] | en clair |
+| 121 | los | los | en clair |
+| 122 | 187 | caballos |  |
+| 123 | 144 | ran |  |
+| 124 | en | en | en clair |
+| 125 | 70 | cu |  |
+| 126 | 18 | h |  |
+| 127 | 37 | t |  |
+| 128 | [cancelled] | [cancelled] | en clair |
+| 129 | 145 | re |  |
+| 130 | [cancelled] | [cancelled] | en clair |
+| 131 | 78 | en |  |
+| 132 | 77 | el |  |
+| 133 | 36 | t |  |
+| 134 | 143 | ra |  |
+| 135 | 174 | ye |  |
+| 136 | 8 | c |  |
+| 137 | 163. | to |  |
+| 138 | Al | Al | en clair |
+| 139 | contestar | contestar | en clair |
+| 140 | de | de | en clair |
+| 141 | enterado, | enterado, | en clair |
+| 142 | respetuosamente | respetuosamente | en clair |
+| 143 | suplico | suplico | en clair |
+| 144 | se | se | en clair |
+| 145 | me | me | en clair |
+| 146 | ordene | ordene | en clair |
+| 147 | con | con | en clair |
+| 148 | 141 | que |  |
+| 149 | 14 | e |  |
+| 150 | 85 | fe |  |
+| 151 | 8 | c |  |
+| 152 | 161 | ti |  |
+| 153 | 171 | vo |  |
+| 154 | he | he | en clair |
+| 155 | de | de | en clair |
+| 156 | 203 | marcha |  |
+| 157 | 33 | r |  |
+| 158 | y | y | en clair |
+| 159 | con | con | en clair |
+| 160 | cual | cual | en clair |
+| 161 | 32 | p |  |
+| 162 | 148 | ro |  |
+| 163 | 160 | te |  |
+| 164 | 105 | jo |  |
+| 165 | 107 | la |  |
+| 166 | 169 | vi |  |
+| 167 | 7 | a |  |
+| 168 | y | y | en clair |
+| 169 | 37 | t |  |
+| 170 | 143 | ra |  |
+| 171 | 57 | ba |  |
+| 172 | 108 | le |  |
+| 173 | 34 | s |  |
+| 174 | de | de | en clair |
+| 175 | 145 | re |  |
+| 176 | 133 | par |  |
+| 177 | 4 | a |  |
+| 178 | 67 | ción |  |
+| 179 | en | en | en clair |
+| 180 | el | el | en clair |
+| 181 | concepto | concepto | en clair |
+| 182 | que | que | en clair |
+| 183 | 151 | sa |  |
+| 184 | 59 | bi |  |
+| 185 | 117 | na |  |
+| 186 | 34 | s |  |
+| 187 | dista | dista | en clair |
+| 188 | 255 | ciento |  |
+| 189 | 250 | sesenta |  |
+| 190 | kilómetros | kilómetros | en clair |
+| 191 | 72 | de |  |
+| 192 | 81 | es |  |
+| 193 | 158. | ta |  |
+| 194 | Respetuosamente | Respetuosamente | en clair |
+| 195 | General | General | en clair |
+| 196 | G | G | en clair |
+| 197 | Rubio | Rubio | en clair |
+| 198 | Navarrete | Navarrete | en clair |
+
+**Running text (Spanish)**
+
+Hónrame participar a Ud. quedar enterado del superior telegrama de ese Cuartel General en que se sirve transcribirme la orden del C. Presidente de la República para **que va(ya) con f(u)erzas** de **(mi) mando** a **ocupar Sabinas, Coah.**, sin que por ello deje **de[…]mparada la […]za**, así como que procure **obr(ar)** en **convinación** con el **[…] Maass**, y que los **caballos […]** en **[…]** **en el trayecto**. Al contestar de enterado, respetuosamente suplico se me ordene con **qué efectivo** he de **marchar** y con cuál **protejo la vía** y **[…]** de **reparación**, en el concepto que **Sabinas** dista **ciento sesenta** kilómetros **de esta**. Respetuosamente. General G. Rubio Navarrete.
+
+**English translation**
+
+I have the honour to inform you that I have taken note of the superior telegram of that headquarters in which you are pleased to transmit to me the order of the President of the Republic **that I go with forces** under **my command** to **occupy Sabinas, Coahuila**, without thereby leaving **the […] unprotected**, and that I try **to act** in **combination** with **[…] Maass**, and that the **horses […]** in **[…]** **on the way**. In acknowledging, I respectfully ask to be ordered with **what strength** I am to **march** and with which **I protect the line** and **[…]** of **repair**, bearing in mind that **Sabinas** is **one hundred and sixty** kilometres **from here**. Respectfully. General G. Rubio Navarrete.
+
+**Notes on the record**
+
+1. Parentheses show source annotations. Further images: [image 2](https://visor.cehm.org.mx/assets/docx/fondos/jzd/DLXXIII/1/30/17-49/DLXXIII.1.30.17-49.0002.jpg).
+2. The pencil glosses beside the first numbers, que va ya en el fe rro l Mi na n do po n, agree with the list only in part. Letters in round brackets are corrected; the numbers give “fe” for fu, “ran” for mi and “obrfe”. 193 after va is read from its gloss, ya; 45 between de and m and 194 before Maass have no known value; the numbers after caballos give “ran en cu h t … re”, and those before de reparación “t ra ba le s”.
+
+
+## D Catalogue entries (61 requests)

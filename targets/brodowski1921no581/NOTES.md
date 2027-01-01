@@ -46,3 +46,9 @@ Relayed by Stefan Brodowski (Radiogram Nr 581 of 29 June 1921, directly continui
 - [x] key-rebuild: Exact `22`-column Order `081` permutation `[19, 18, 4, 11, 5, 13, 21, 8, 20, 6, 0, 3, 7, 14, 16, 12, 2, 17, 9, 1, 10, 15]` and framing indices are stored in `key.json` and mechanically verified by `replay.py`.
 - [x] retry: If NARA RG 59 / M316 or British HW 12 holds a parallel wireless reception of this dispatch, collating the second witness will resolve the remaining bracketed single-digit wireless slips.
 - [ ] physical: Consult AVP RF Moscow (NKID cipher files for 1921) and RGASPI (`f. 495` / `f. 534` Profintern) for the outgoing signed originals.
+
+## Readings on ww1ciphers.com, from George Lasry's requests of 31 December 2026
+
+His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2026-12-31/measure.py`.
+
+- [Brodovski, Berlin, to Chicherin, Moscow, 29 June 1921](https://www.ww1ciphers.com/m/2683) (his count: partially deciphered). 29% of his words stand without brackets; our key on our transcription gives 29% letter for letter. Under the 60% of sure words that "read in part" needs. State kept (decoded, not read).

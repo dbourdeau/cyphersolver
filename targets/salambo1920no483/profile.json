@@ -8,7 +8,7 @@
       "read": "read in part",
       "date": "1920-11-13",
       "year": 1920,
-      "shelfmark": "CAW-WBH, NDWP Division II, I.301.8.660, part 7, PDF pp. 40-41 (Toru\u0144 reception 2707, Berlin relay 110 w 121)",
+      "shelfmark": "CAW-WBH, NDWP Division II, I.301.8.660, part 7, PDF pp. 40-41 (Toruń reception 2707, Berlin relay 110 w 121)",
       "country": "Soviet Russia",
       "route": "Viktor Kopp (Berlin) -> Georgy Chicherin (Moscow)",
       "places": {
@@ -114,6 +114,12 @@
       ],
       "what": "Adopted the exact SALAMBO Key 44 sending order from targets/moscow1920no521 (issue #3691, houtrouw, 2026-12-24), yielding continuous Russian across all 20 rows (18/63 exact whole words, 45 holes); validated with 5,000-trial non-circular Russian bigram control (z = +8.15, 0/5000).",
       "result": "worked"
+    },
+    {
+      "date": "2026-12-31",
+      "kind": "literature search",
+      "what": "George Lasry's requests of 31 December 2026 (research/ww1ciphers_lasry_2026-12-31/requests.md): 1 record(s) of this target copied into ww1ciphers_lasry.md with their credit lines and measured against our own decryption where we have one.",
+      "result": "worked"
     }
   ],
   "outcome": {
@@ -173,7 +179,13 @@
         "cipher_words": 63,
         "holes": 45,
         "summary": "Radiogram 483 (500 letters, 25x20) decoded with SALAMBO Key 44 of targets/moscow1920no521: 18 of 63 words come whole from the key. The connected parts speak of an American agreement in Siberia, a French communiqué, an arrest in Warsaw, and an order of the Control Commission of the Entente to watch Russian communists in Germany.",
-        "reading_review": {"grade": "B", "by": "PR review of #3840 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Connected Russian in the second half (the Entente commission is to watch the activity of Russian communists in Germany and send exact information about them) and in the phrase on an American agreement in Siberia. Only 18 of 63 words come whole from the key; most others differ by one to three letters and are holes. Okhotskomu and Skipek are proposals. Not compared with the scan."}
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #3840 (AI agent, for the maintainers); not a person",
+          "reader_kind": "model",
+          "date": "2026-12-26",
+          "note": "Connected Russian in the second half (the Entente commission is to watch the activity of Russian communists in Germany and send exact information about them) and in the phrase on an American agreement in Siberia. Only 18 of 63 words come whole from the key; most others differ by one to three letters and are holes. Okhotskomu and Skipek are proposals. Not compared with the scan."
+        }
       }
     ],
     "credits": [

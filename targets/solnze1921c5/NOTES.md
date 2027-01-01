@@ -112,3 +112,9 @@ Run `replay.py` and `ru_validate.py` (with and without `--control`), and with DV
 George Lasry published modern decryptions of both 9219 ([ww1ciphers.com/m/2883](https://www.ww1ciphers.com/m/2883)) and 663-2-p15 ([ww1ciphers.com/m/2821](https://www.ww1ciphers.com/m/2821)) under "SOLNZE table no. 5", dated December 2026 (checked 28 December 2026). Craig Vander Galien contributed this independent ciphertext-only recovery, transcription and edition. Daniel Bourdeau catalogued 9219 and published the earlier [Kopp study](https://cyphersolver.com/kopp1921.html). Thanks to CAW-WBH, the Internet Archive, the editors of DVP SSSR and *Кронштадтская трагедия 1921 г.*, and the SOLNZE C1–C4, Rewolucja, NATISK, Konsul and Stomoniakov contributors for the replay and Russian validation tools.
 
 AI disclosure. Claude Code and Google Gemini assisted with transcription, ciphertext-only recovery, controls, adversarial review and packaging. All model checks are internal. No person has checked these readings yet.
+
+## Readings on ww1ciphers.com, from George Lasry's requests of 31 December 2026
+
+His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2026-12-31/measure.py`.
+
+- [Brodovsky, Berlin, CAW-WBH, I.301.8.663/2, p. 15, February 1921 (and 1 further messages)](https://www.ww1ciphers.com/m/2821) (his count: deciphered). 86% of his words stand without brackets; our key on our transcription gives 57% letter for letter. The rest depends on corrections or values we do not have from our own copy. State kept (decoded, not read).

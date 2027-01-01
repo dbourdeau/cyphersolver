@@ -107,3 +107,10 @@ writing 9 above the 4; 97183 is also in m0015.
 
 ## Provenance and licence
 `code_values.tsv` comes from joaocpst-code, issue #3316, CC BY 4.0, made with Antigravity (Gemini Neon).
+
+## Readings on ww1ciphers.com, from George Lasry's requests of 31 December 2026
+
+His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2026-12-31/measure.py`.
+
+- [Bussaco to Pena, Sintra, 2 August 1910](https://www.ww1ciphers.com/m/4218) (his count: 26 of 54 (partially deciphered)). João Costa and George Lasry read about half of the groups; under the 60% needed for "read in part". The lccompany entry is no longer a "solution".
+- [Bussaco to Pena, Sintra, 8 August 1910](https://www.ww1ciphers.com/m/4216) (his count: 15 of 36 (partially deciphered)). João Costa and George Lasry read about half of the groups; under the 60% needed for "read in part". The lccompany entry is no longer a "solution".

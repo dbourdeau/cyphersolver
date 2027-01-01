@@ -1,53 +1,23 @@
 # key replay (docs/_replay.py): every word where the reading is not the key output
 line	cipher	key_output	reading	class
 6256	0071	{0071}	#	no-value
-6256	7865+5962	{7865+5962}	#	no-value
-6256	6761 1190 4908	y{1190}a	[major]a	marked
-6256	8299+3818	{8299+3818}	#	no-value
-6256	3427 0267	zawiadam{0267}	zawiadam[ia]	marked
-6256	9729	{9729}	#	no-value
-6256	9351 0679 1776	{9351}ego	[piln]ego	marked
-6256	3022+7886	{3022+7886}	#	no-value
-6256	3916 8906	wiln{8906}	Wiln[ie]	marked
-6256	9381	{9381}	#	no-value
-6256	9786 7826	{9786}y	[zrozumial]y	marked
+6256	3916 8906	wiln{8906}	[Wilnie]	marked
 6256	9931	{9931}	#	no-value
 6256	3160+2890	{3160+2890}	#	no-value
-6256			w	added
-6256	7827 1102 6401 7479 5044	{7827}rw{7479}ie	[czas]ie	marked
-6256	0978	{0978}	[się]	marked
-6256	1481 5652	polsk{5652}	polsk[ich]	marked
-6256	3916 6832	wiln{6832}	Wiln[a]	marked
-6256	3003	{3003}	#	no-value
-6256	9588 0439	{9588}a	[szef]a	marked
-6256	8305	{8305}	#	no-value
-6256	2142 3656 6118	informyjnego	inform[ac]yjnego	marked
-6256	2257+0052	{2257+0052}	#	no-value
-6256	3594	do	[do]	marked
-6256	3594 8561 0416 9705	do{8561}owania	[form]owania	marked
-6256	7575	{7575}	#	no-value
-6256	6608	{6608}	#	no-value
+6256	1481 5652	polskch	[polskich]	marked
+6256	3916 6832	wiln{6832}	[Wilna]	marked
+6256	9588 0439 8305	{9588}a{8305}	[szefa]	marked
+6256	2142 3656 6118	informyjnego	[informacyjnego]	marked
 6256	9165	{9165}	#	no-value
 6256	??89	{??89}	#	no-value
 6256	3199	{3199}	#	no-value
-6256	6459 5750	bolszewik{5750}	bolszewik[ami]	marked
 6256	1023	{1023}	#	no-value
-6256	2305 9869	ne{9869}	ne[go]	marked
-6256	6591	{6591}	#	no-value
-6256	4595	cof	cof[ając]	marked
-6256	0978	{0978}	[się]	marked
-6256	3916 2064	wiln{2064}	Wiln[a]	marked
-6256	9914	{9914}	#	no-value
-6256	8126	{8126}	#	no-value
-6256	7403	{7403}	#	no-value
-6256	3916 8509	wiln{8509}	Wiln[a]	marked
-6256	1747	{1747}	#	no-value
+6256	4595	cof	[cofając]	marked
+6256	3916 2064	wiln{2064}	[Wilna]	marked
+6256	3916 8509	wiln{8509}	[Wilna]	marked
 6256	3444	{3444}	#	no-value
-6256	4550	{4550}	#	no-value
-6256	2701+8573	{2701+8573}	#	no-value
+6256	4550	ę	#	unread
 6256	9931	{9931}	#	no-value
-6256	2489+9565	{2489+9565}	#	no-value
-6256	2276	{2276}	#	no-value
 6256	8950	{8950}	#	no-value
 6257	6360	{6360}	#	no-value
 6257	2105 9588+4062	dal{9588+4062}	dal[sze]	marked
@@ -481,25 +451,11 @@ line	cipher	key_output	reading	class
 6382	8645	{8645}	#	no-value
 6382	3153	{3153}	#	no-value
 6382	8529	{8529}	#	no-value
-6383	9843	{9843}	#	no-value
-6383	8819	{8819}	#	no-value
-6383	2308	{2308}	#	no-value
-6383	1016	{1016}	[październik].	marked
-6383	0183 2740 8311 9639 3779	rozgraniczające{3779}	rozgraniczające[j]	marked
-6383	5336 5750	oddzial{5750}	oddzial[ami]	marked
-6383	0754+9753 1519 4236	pawlen{4236}	Pawlen[ki]	marked
-6383	1681	{1681}	#	no-value
-6383	1229 7808	ukraińe	ukraiń[ski]e	marked
-6383	8614	{8614}	#	no-value
-6383	3028	{3028}	#	no-value
-6383	6816	{6816}	#	no-value
-6383	6184	{6184}	#	no-value
-6383	5902	{5902}	#	no-value
+6383			#	added
+6383	1229 7808	ukraińe	[ukraińskie]	marked
+6383	8614	naszego	#	unread
+6383	3028 2301	zasadie	[zasadzie]	marked
 6383	2647	{2647}	#	no-value
-6383			i	added
-6383	3988 0240	i{0240}	[jako]	marked
-6383	9729	{9729}	#	no-value
-6383	4331 1519 4236	wlen{4236}	wlen[ki].	marked
 6384	5667	warunk	Warunk[i]	marked
 6392	4478 1166 0850 3779	najszybcie{3779}	najszybcie[j]	marked
 6392	8115	{8115}	#	no-value
@@ -735,123 +691,43 @@ line	cipher	key_output	reading	class
 6416	3222	{3222}	#	no-value
 6416	9442	{9442}	#	no-value
 6416	8509	{8509}	#	no-value
-6421	5080	{5080}	#	no-value
-6421	5750	{5750}	#	no-value
-6421	2061+4062	{2061+4062}	#	no-value
-6421	9036	{9036}	#	no-value
-6421	2308	{2308}	#	no-value
-6421	7475	{7475}	#	no-value
-6421	4614 5716	neutralne	neutralne[j],	marked
-6421	0177	{0177}	#	no-value
-6421	0684	{0684}	#	no-value
-6421	5444	{5444}	#	no-value
-6421	5763	{5763}	#	no-value
+6421	7475	{7475}	[grudnia]	marked
+6421	4614 5716 0177	neutralne{0177}	[neutralnej],	marked
+6421	9626 5763	o{5763}	[…oć].	marked
 6421	5211	{5211}	#	no-value
-6421	0861	{0861}	#	no-value
-6421	5138	{5138}	#	no-value
-6421	8574	{8574}	#	no-value
-6421	2740 4550	granic{4550}	granic[ę]	marked
-6421	2401	{2401}	#	no-value
 6421	4766	{4766}	#	no-value
-6421	0213	{0213}	#	no-value
-6421	2308	{2308}	#	no-value
 6421	4291	{4291}	#	no-value
-6421	5002	{5002}	#	no-value
-6421	2357	{2357}	#	no-value
-6421	1747	{1747}	#	no-value
 6421	7305	{7305}	#	no-value
-6421	3237 8808 7212	rozbrojo{7212}	rozbrojo[ny].	marked
-6421	7475	{7475}	#	no-value
-6421	7814	{7814}	#	no-value
-6421	0524 6910 0555	jedny{0555}	jedny[m]	marked
-6421	6449	{6449}	#	no-value
-6421	0524 3940 9667	jedny{9667}	jedny[m]	marked
-6421	6699	{6699}	#	no-value
-6421	1494	{1494}	#	no-value
-6421	6847 6910 0684	pancerny{0684}	pancerny[m]	marked
-6421	8771	{8771}	#	no-value
-6421	2153+7805	{2153+7805}	#	no-value
-6421	5605	{5605}	#	no-value
+6421	7475	{7475}	[grudnia]	marked
+6421	2387	piechot	[piechoty],	marked
+6421	6699 9198	{6699}em	[szwadronem]	marked
+6421	5124 7929	kawaleri	[kawalerii]	marked
+6421	1494 9198	pociągem	[pociągiem]	marked
 6421	6580	{6580}	#	no-value
-6421	0223	{0223}	#	no-value
 6421	9994	{9994}	#	no-value
-6421	2421	{2421}	#	no-value
-6421	2267	{2267}	#	no-value
-6421	1841	{1841}	#	no-value
+6421	7069	armj	[armji]	marked
+6421	1573 2267	mińsk{2267}	[Mińska],	marked
 6421	8290	{8290}	#	no-value
-6421	4614 6910 9667	neutralny{9667}	neutralny[m]	marked
-6421	8066	{8066}	#	no-value
+6421	8056 0858	przedpol	[przedpolu]	marked
+6421	7069	armj	[armji]	marked
 6421	2960	{2960}	#	no-value
-6421	3788	{3788}	#	no-value
-6421	2812 5652	który{5652}	który[ch]	marked
-6421	1923	{1923}	#	no-value
-6421	6014	{6014}	#	no-value
-6421	4474	{4474}	#	no-value
-6421	4564	{4564}	#	no-value
-6421	8717	{8717}	#	no-value
-6421	6497	{6497}	#	no-value
-6421	1385	{1385}	#	no-value
-6421	8945	{8945}	#	no-value
-6421	5482	{5482}	#	no-value
-6421	5771+1565	{5771+1565}	#	no-value
-6421	3618	{3618}	#	no-value
-6421	1684+2890	{1684+2890}	#	no-value
-6421	2549	{2549}	#	no-value
 6421	0997+3579	{0997+3579}	#	no-value
-6421	1434+7805	{1434+7805}	#	no-value
-6421	4459+0052	{4459+0052}	#	no-value
-6421	2064	{2064}	#	no-value
-6421	5317+4062	{5317+4062}	#	no-value
-6421	7424	{7424}	#	no-value
-6421	9036	{9036}	#	no-value
-6421	8500	{8500}	#	no-value
-6421	0896	{0896}	#	no-value
-6421	7495	{7495}	#	no-value
-6421	3102	{3102}	#	no-value
-6421	4049	{4049}	#	no-value
-6422	4864	{4864}	#	no-value
-6422	5842	{5842}	#	no-value
-6422	5463	{5463}	#	no-value
-6422	6918	{6918}	#	no-value
-6422	9938	{9938}	#	no-value
-6422	2122	{2122}	#	no-value
-6422	5447	{5447}	#	no-value
+6421	3916 2064	wiln{2064}	[Wilna],	marked
+6421	7723 5850	plebiscytow	[plebiscytowy].	marked
+6421	0896 7247	oświadcznie	[Oświadczenie]	marked
+6422	7069	armj	[Armji]	marked
 6422	1059	{1059}	#	no-value
-6422	5608	{5608}	#	no-value
-6422	8358	{8358}	#	no-value
-6422	1747	{1747}	#	no-value
-6422	6009	{6009}	#	no-value
-6422	6553	{6553}	#	no-value
-6422	3255	{3255}	#	no-value
-6422	9218	{9218}	#	no-value
-6422	3428 6841 9869	lącznikowe{9869}	lącznikowe[go]	marked
+6422	1747	bialorusk	[bialoruska]	marked
+6422	0439 6009 2937	a{6009}u	[powiatu]	marked
 6422	5889	{5889}	#	no-value
-6422	4421	{4421}	#	no-value
-6422	5755	{5755}	#	no-value
-6422	1481 2215	polsk{2215}	polsk[ch]	marked
-6422	1385	{1385}	#	no-value
-6422	6009	{6009}	#	no-value
-6422	6553	{6553}	#	no-value
-6422	0371	{0371}	#	no-value
-6422	1650	{1650}	#	no-value
-6422	5560+2700	{5560+2700}	#	no-value
-6422	7906	{7906}	#	no-value
-6422	2778	{2778}	#	no-value
-6422	4384 4769	ia{4769}	ia[ne]	marked
-6422	8370	{8370}	#	no-value
-6422	8358	{8358}	#	no-value
-6422	8871	{8871}	#	no-value
-6422	1044	{1044}	#	no-value
-6422	5101	{5101}	#	no-value
-6422	5339	{5339}	#	no-value
-6422	0974	{0974}	#	no-value
+6422	5755	dywizja	[dywizji]	marked
+6422	1481 2215	polskch	[polskich]	marked
+6422	6009 0132	{6009}u	[powiatu]	marked
+6422	3262	wojsk	[wojska]	marked
+6422	5545 3581 8571	zbrojneg	[zbrojnego]	marked
+6422	1776 0974 2937	o{0974}u	[oporu]	marked
 6422	3907+1876	{3907+1876}	#	no-value
 6422	0024	{0024}	#	no-value
-6422	6405	{6405}	#	no-value
-6422	2401	{2401}	#	no-value
-6422	0555	{0555}	[m]	marked
-6422	8952	{8952}	#	no-value
-6422	0684	{0684}	[m]."	marked
 6424	3102	{3102}	#	no-value
 6424	7475	{7475}	#	no-value
 6424	7949	{7949}	#	no-value
@@ -989,44 +865,11 @@ line	cipher	key_output	reading	class
 6436	0049 9869	je{9869}	je[go]	marked
 6436	0915	{0915}	#	no-value
 6436	1473+4062	{1473+4062}	#	no-value
-6438	1229 9667	ukraiń{9667}	ukraiń[m]	marked
-6438	6625	{6625}	#	no-value
 6438	5435	{5435}	#	no-value
-6438	3453 6761 0684	ający{0684}	ający[m]	marked
-6438	8740	{8740}	#	no-value
-6438	7123	{7123}	#	no-value
-6438	9381	{9381}	#	no-value
-6438	9659	{9659}	[j]	marked
-6438	9706	{9706}	#	no-value
-6438	0183 6824 9092	rozpocz{9092}	rozpocz[ęcia]	marked
-6438	3601	{3601}	#	no-value
-6438	2267	{2267}	#	no-value
-6438	4220 9243	bo{9243}	bo[ra].	marked
-6438	4539 4920	{4539}enie	[wystąpi]enie	marked
-6438	9915	{9915}	#	no-value
-6438	3239	{3239}	#	no-value
-6438	7826 0684	y{0684}	y[m]	marked
-6438	4819	{4819}	#	no-value
 6438	4345	{4345}	#	no-value
-6438	3846 5692	{3846}ga	[an]ga	marked
-6438	7063	{7063}	#	no-value
-6438	0978	{0978}	[się]	marked
-6438	2226	{2226}	#	no-value
-6438	0766	{0766}	[se]	marked
-6438	8903	{8903}	#	no-value
-6438	8621	{8621}	#	no-value
-6438	9863	{9863}	#	no-value
-6438	3618	{3618}	#	no-value
-6438	5969	{5969}	#	no-value
 6438	5107	{5107}	#	no-value
 6438	2102	{2102}	#	no-value
-6438	4142	{4142}	#	no-value
-6438	2546	{2546}	#	no-value
-6438	0853	{0853}	#	no-value
-6438	9401+7886 3693	inform{3693}	inform[ować]	marked
 6438	????	{????}	#	no-value
-6438	2235 9990 5652	wiązany{5652}	wiązany[ch]	marked
-6438	1074 2215	sil{2215}	sil[ch]	marked
 6440	4604	{4604}	[donieść]	marked
 6440	7709	{7709}	#	no-value
 6440	9931	{9931}	#	no-value
@@ -1175,25 +1018,18 @@ line	cipher	key_output	reading	class
 6475	8561 0416 0703	{8561}owania	[form]owania	marked
 6498	1842	{1842}	#	no-value
 6498	9581	{9581}	#	no-value
-6498	9164	{9164}	#	no-value
 6498	9486+7805	{9486+7805}	#	no-value
 6498	1849	{1849}	#	no-value
-6498	2936 5342	atak{5342}	atak[uje]	marked
+6498	2936 5342	atakje	[atakuje]	marked
+6498	1718	kierunku	[morski]	marked
 6498	9713	{9713}	#	no-value
 6498	3833	{3833}	#	no-value
 6498	8857	{8857}	#	no-value
-6498	1724	{1724}	#	no-value
-6498	0267	{0267}	[ia]	marked
-6498	3635	{3635}	#	no-value
 6498	7320	{7320}	#	no-value
-6498	2387	piechot	piechot[y]	marked
-6498	3840	sowiec	sowiec[kiej].	marked
-6498	1475+7805	{1475+7805}	#	no-value
+6498	2387	piechot	[piechoty]	marked
+6498	3840	sowiec	[sowieckiej].	marked
 6498	8947	{8947}	#	no-value
 6498	2395	{2395}	#	no-value
-6498	1072+1664	{1072+1664}	#	no-value
-6498	6342	{6342}	#	no-value
-6498	7178	{7178}	[szyfr].	marked
 6499	6642	{6642}	#	no-value
 6499	6466	{6466}	#	no-value
 6499	1481 9667	polsk{9667}	polsk[im]	marked
@@ -1292,90 +1128,18 @@ line	cipher	key_output	reading	class
 6506	2596+7805 0067	rew{0067}	Rew[lu]	marked
 6506	2209	{2209}	#	no-value
 6506	7092	{7092}	#	no-value
-6507	7086	{7086}	#	no-value
-6507	2830	{2830}	#	no-value
-6507	5789	{5789}	#	no-value
-6507	2822+4062	{2822+4062}	#	no-value
-6507	9098	{9098}	[n]	marked
-6507	3533	{3533}	#	no-value
-6507	2821	{2821}	#	no-value
 6507	9035	{9035}	#	no-value
-6507	7445	{7445}	#	no-value
-6507	7252	{7252}	#	no-value
-6507	4978	{4978}	#	no-value
-6507	2280	{2280}	#	no-value
-6507	9166 7689 9263 9869	rinowe{9869}	rinowe[go]	marked
+6507	7252 2193	{7252}cia	[nabycia]	marked
 6507	4137	{4137}	#	no-value
-6507	2308	{2308}	#	no-value
-6507	2166	{2166}	#	no-value
-6507	4137	{4137}	#	no-value
-6507	7029	{7029}	#	no-value
-6507	5768	{5768}	#	no-value
-6507	0249	{0249}	#	no-value
-6507	3149	{3149}	#	no-value
-6507	1615	{1615}	#	no-value
 6507	3725	{3725}	#	no-value
-6507	3411	{3411}	#	no-value
-6507	4687 4939 7827	tka{7827}	tka[ch]	marked
-6507	6476	{6476}	#	no-value
-6507	5124	kawaler	kawaler[syjs]	marked
-6507	7109 5652	{7109}{5652}	[ch]	marked
-6507	9701+1664	{9701+1664}	#	no-value
-6507	6426+7805	{6426+7805}	#	no-value
-6507	0229	{0229}	#	no-value
-6507			[ch]	added
-6507	5652 3210	{5652}{3210}	[ważnym]	marked
-6507	0793	{0793}	#	no-value
-6507	2938	{2938}	#	no-value
-6507	0992	{0992}	#	no-value
-6507	3149	{3149}	#	no-value
-6507	4217	{4217}	#	no-value
-6507	4137	{4137}	#	no-value
-6507	6642	{6642}	#	no-value
-6507	3110	{3110}	#	no-value
-6507	8532	{8532}	#	no-value
-6507	3394	{3394}	#	no-value
-6507	7300+9565	{7300+9565}	#	no-value
-6507			[t]	added
-6507	2658	{2658}	#	no-value
-6507			[ch]	added
-6507	1506 5652 3210	{1506}{5652}{3210}	[ważnym]	marked
-6507	0793	{0793}	#	no-value
-6507	7397	{7397}	#	no-value
-6507	3149	{3149}	#	no-value
-6507	9448	{9448}	#	no-value
-6507	2241	{2241}	#	no-value
-6507			[ować]	added
-6507	3693 1750 0349	{3693}{1750}ą	[jak]ą	marked
-6507	9601	{9601}	#	no-value
-6507	0445	{0445}	#	no-value
-6507	1481	polsk	Polsk[i].	marked
-6507	5696	{5696}	#	no-value
-6507	9603	{9603}	#	no-value
-6507	2787	{2787}	#	no-value
-6507	5999	{5999}	#	no-value
-6507	1820	{1820}	#	no-value
-6507	0226+5962	{0226+5962}	#	no-value
-6507	7017+8573	{7017+8573}	#	no-value
-6507			e[niesie]	added
-6507	8226 5002 9732	e{5002}{9732}	[telegraficznie]	marked
-6507	1436	{1436}	#	no-value
-6507	4550	{4550}	[ę]	marked
-6507	1671 1636 7456 2215	{1671}nski{2215}	[fi]nski[ch])	marked
+6507	8532 9348 3581	{8532}nj	[…nej]	marked
+6507	1481 5696	polsk{5696}	[Polski].	marked
+6507	7017+8573 8226 5002	donoesie	[do…niesie]	marked
 6507	7834	{7834}	#	no-value
-6507	3228	{3228}	#	no-value
 6507	5397	{5397}	#	no-value
-6507	5728 2215	dnia{2215}	dnia[ch]	marked
-6507	7344	{7344}	#	no-value
-6507	2267	{2267}	#	no-value
-6513	9892 9667	wyjeżdża{9667}	"Wyjeżdża[m]	marked
-6513	4421	{4421}	#	no-value
-6513	2209	{2209}	#	no-value
-6513	2139	warszaw	Warszaw[y].	marked
-6513	2460	{2460}	#	no-value
-6513	6477+4062 0067	rew{0067}	Rew[lu]	marked
-6513	7344	{7344}	#	no-value
-6513	5881	{5881}	#	no-value
+6513	2209	sierpnia	#	unread
+6513	2139	warszaw	[Warszawy].	marked
+6513	2460	{2460}	[Będę]	marked
 6513	5334	{5334}	#	no-value
 6513	4364	{4364}	#	no-value
 6514	2139	warszaw	Warszaw[y]	marked
@@ -1415,30 +1179,16 @@ line	cipher	key_output	reading	class
 6514	9732	{9732}	#	no-value
 6514	5771+0052	{5771+0052}	#	no-value
 6514	5763	{5763}	#	no-value
-6552	7344	{7344}	#	no-value
-6552	8157 9626	{8157}o	[przybyl]o	marked
-6552	3530	{3530}	#	no-value
-6552	9641 5184	{9641}a	[Berl]a	marked
+6552	9641 5184	berla	[Berlina]	marked
 6552	8180	{8180}	#	no-value
-6552	9268	{9268}	#	no-value
-6552	8801+9565 4937 0084	brond{0084}	Brond[tem]	marked
 6552	7349	{7349}	#	no-value
-6552	4922	{4922}	#	no-value
-6552	3968	{3968}	#	no-value
-6552	3990	{3990}	#	no-value
 6552	7021	{7021}	#	no-value
 6552	3396	{3396}	#	no-value
-6552	6109	{6109}	#	no-value
-6552	2982	{2982}	#	no-value
-6552	7399	{7399}	#	no-value
 6552	5024	{5024}	#	no-value
 6552	6605	{6605}	#	no-value
 6552	3252	{3252}	#	no-value
-6552	0367	{0367}	#	no-value
 6552	1387	{1387}	#	no-value
-6552	0959	{0959}	#	no-value
-6552	1008	{1008}	#	no-value
-6552	1481	polsk	Polsk[i].	marked
+6552	1481	polsk	[Polski].	marked
 6556	4146	{4146}	#	no-value
 6556	9883	{9883}	#	no-value
 6556	0629	{0629}	#	no-value
@@ -1457,24 +1207,12 @@ line	cipher	key_output	reading	class
 6556	6918	{6918}	#	no-value
 6556	8844	{8844}	#	no-value
 6556	8906	{8906}	#	no-value
-6561	6202	{6202}	#	no-value
-6561	7344	{7344}	#	no-value
-6561	5772	{5772}	#	no-value
+6561	5772	nr	#	unread
 6561	7821	{7821}	#	no-value
-6561	5100	{5100}	#	no-value
-6561	0978	{0978}	#	no-value
-6561	1989	{1989}	#	no-value
-6561	3846 4908	{3846}a	[an]a	marked
-6561	5631	{5631}	#	no-value
-6561	6111+7886	{6111+7886}	#	no-value
-6561	0146 4550 9119 0680	ni{4550}ciu	ni[ę]ciu	marked
-6561	6810	{6810}	#	no-value
-6561	6386+7886	{6386+7886}	#	no-value
-6561	6989	{6989}	#	no-value
-6561	8539	{8539}	#	no-value
+6561	0978	się	#	unread
+6561			#	added
 6561	2867	{2867}	#	no-value
-6561	3339	{3339}	#	no-value
-6561	9843	{9843}	#	no-value
+6561			#	added
 6561	8836	{8836}	#	no-value
 6562	0634	{0634}	#	no-value
 6562	5538	{5538}	#	no-value
@@ -1542,38 +1280,23 @@ line	cipher	key_output	reading	class
 6564	3197	{3197}	[em]	marked
 6564	1923	{1923}	[znajd]	marked
 6564	3222	{3222}	#	no-value
-6565	7852	{7852}	#	no-value
+6565	7852 5466	{7852}a	[wymiana]	marked
 6565	4606	{4606}	#	no-value
-6565	9501	{9501}	#	no-value
-6565	5750	{5750}	[ami]	marked
-6565	9341 4339	roją	Ro[s]ją	marked
-6565	2245+8573	{2245+8573}	#	no-value
+6565	9341 4339	roją	[Rosją]	marked
+6565			#	added
 6565	9666+5962	{9666+5962}	#	no-value
-6565	8836	{8836}	#	no-value
 6565	3122	{3122}	#	no-value
-6565	2816	{2816}	#	no-value
-6565	6640	{6640}	[Ryga]	marked
-6565	5771+7886	{5771+7886}	#	no-value
-6565			[ć]	added
-6565	5763 9732	{5763}{9732}	[telegraficznie]	marked
-6565	7967	{7967}	#	no-value
-6565	9667	{9667}	[m]	marked
-6565	7608	{7608}	#	no-value
-6565	4953	{4953}	#	no-value
-6565	19?7	{19?7}	#	no-value
-6565	0760	{0760}	#	no-value
-6565	3686	{3686}	#	no-value
-6565	1575	{1575}	#	no-value
-6565	5839+3579	{5839+3579}	#	no-value
-6565	2246 1610	{2246}ów	[port]ów,	marked
+6565	8135	rosj	[Rosji]	marked
+6565	6640	ryga	[Rygę]	marked
+6565	2596+9565 5684	rewl	[Rewel].	marked
+6565	5771+7886 5763	donosi{5763}	[Donosić]	marked
+6565	19?7 5717	{19?7}ich	[rosyjskich],	marked
+6565	0157	sil	[silę]	marked
 6565	5672	{5672}	#	no-value
 6565	9624	{9624}	#	no-value
-6565	0634 7457 3581 2265	{0634}tej{2265}	[tam]tej[szy]	marked
-6565	2765	{2765}	#	no-value
-6565	3352+2890	{3352+2890}	#	no-value
-6565	2246 6761	{2246}y	[port]y	marked
-6565	3170	{3170}	#	no-value
-6565	8509	{8509}	#	no-value
+6565	7804	by	[by…l]	marked
+6565	2765 4490 3352+2890 2246 6761	{2765}l{3352+2890}porty	[transporty]	marked
+6565	3170 8509	jeniec{8509}	[jenieckie]	marked
 6565	2189	{2189}	#	no-value
 6574	23?5	{23?5}	#	no-value
 6574	?474	{?474}	#	no-value
@@ -1654,133 +1377,46 @@ line	cipher	key_output	reading	class
 6577	2339	{2339}	#	no-value
 6577	1103	{1103}	#	no-value
 6577	8124	{8124}	#	no-value
-6582	9782+8573	{9782+8573}	#	no-value
-6582	6986	{6986}	#	no-value
-6582	3691	{3691}	#	no-value
-6582	1229 6760	ukraińe	ukraiń[ski]e	marked
-6582	7999	{7999}	#	no-value
-6582	1164	{1164}	#	no-value
-6582	0978	{0978}	#	no-value
-6582	1229 5716	ukraińe	ukraiń[ski]e[j]	marked
-6582	1237 8472	rumunę	Rumun[j]ę	marked
-6582	1748	{1748}	#	no-value
+6582	1229 6760	ukraińe	[ukraińskie]	marked
+6582	7069	armj	[armji]	marked
+6582	1229 5716	ukraińe	[ukraińskiej]	marked
+6582	1237 8472	rumunę	[Rumunję]	marked
 6582	2957+2700	{2957+2700}	#	no-value
 6582	6056	{6056}	#	no-value
-6582	8370	{8370}	[iż]	marked
-6582	9940 1563	{9940}ach	[rozmow]ach	marked
-6582	0064	{0064}	#	no-value
-6582	1229 7827	ukraiń{7827}	ukraiń[ch]	marked
-6582	9381	{9381}	#	no-value
-6582	4965	{4965}	#	no-value
-6582	9634	{9634}	#	no-value
-6582	8417	{8417}	#	no-value
-6582	0049 9869	je{9869}	je[go]	marked
-6582	0899 2356 2215	starania{2215}	starania[ch]	marked
-6582	8811	{8811}	#	no-value
-6582	0367	{0367}	#	no-value
-6582	9096 7335	wszelkmi	wszelk[i]mi	marked
-6582	9838	{9838}	#	no-value
-6582	8101	{8101}	#	no-value
-6582	7827	{7827}	#	no-value
-6582	0380	{0380}	#	no-value
-6582	2838	należ	Należ[y]	marked
-6582	1750	{1750}	#	no-value
-6582	8564	jak	jak[m]	marked
-6582	9667 7479 1014	{9667}{7479}ie	[czas]ie	marked
-6582	9664	{9664}	#	no-value
-6582	6668	{6668}	#	no-value
-6582	0218	{0218}	#	no-value
-6582	5631	{5631}	#	no-value
-6582	109?	{109?}	#	no-value
-6582	9867 5763	nastąpi{5763}	nastąpi[ć]	marked
-6582	7906	{7906}	#	no-value
-6582	1229 4207	ukraińiego	ukraiń[sk]iego	marked
+6582	3668	glówn	[glówne]	marked
+6582	5716 0064 6761	e{0064}y	[komendy]	marked
+6582	1229 7827	ukraińch	[ukraińskich]	marked
+6582	1229 8417	ukraińemu	[ukraińskiemu]	marked
+6582	9096 7335	wszelkmi	[wszelkimi]	marked
+6582	5510 8101	rumunj{8101}	[Rumunję]	marked
+6582	2838	należ	[Należy]	marked
+6582	8564 9667	jakm	[jakim]	marked
+6582	9867 5763	nastąpi{5763}	[nastąpić]	marked
+6582	1229 4207	ukraińiego	[ukraińskiego]	marked
 6582	0477	{0477}	#	no-value
-6582	3549	{3549}	#	no-value
-6582	5804	{5804}	#	no-value
-6582	6035	{6035}	#	no-value
-6582	5363	{5363}	#	no-value
 6582	2850	{2850}	#	no-value
 6582	3267	{3267}	#	no-value
 6582	5914+5962	{5914+5962}	#	no-value
-6582	4069	{4069}	#	no-value
-6582	8703	{8703}	#	no-value
-6582	2812+9753 1629	któe	któ[r]e	marked
-6582	2787	{2787}	#	no-value
-6582	9906 5982	{9906}transport	[prze]transport	marked
-6582	0111	{0111}	#	no-value
-6582	2215	{2215}	#	no-value
-6582	2624	{2624}	#	no-value
-6582	9915	{9915}	#	no-value
-6582	0629	{0629}	#	no-value
-6582	6642	{6642}	#	no-value
-6582	8739	{8739}	#	no-value
-6582	0616	{0616}	#	no-value
-6582	2914 5750	oficer{5750}	oficer[ami],	marked
-6582	3102	{3102}	#	no-value
-6582	0616	{0616}	#	no-value
-6582	1445	{1445}	#	no-value
+6582	2812+9753 1629	któe	[które]	marked
 6582	5621	{5621}	#	no-value
 6582	3839	{3839}	#	no-value
 6582	5993	{5993}	#	no-value
-6582	0593	{0593}	#	no-value
-6582	9524	{9524}	#	no-value
-6582	0684	{0684}	[m]	marked
-6582	0367	{0367}	#	no-value
-6582	5535	{5535}	#	no-value
-6582	6201	{6201}	[wynik]	marked
-6582	1?28	{1?28}	#	no-value
-6582	9940 4976	{9940}ów	[rozmow]ów	marked
-6582	7017+1664	{7017+1664}	#	no-value
-6582	0621	{0621}	#	no-value
-6582	2787	{2787}	#	no-value
+6582	7017+1664 1629 4128	donoeść	[donieść]	marked
 6582	9038+4062	{9038+4062}	#	no-value
 6582	4254	{4254}	#	no-value
-6582	9603	{9603}	#	no-value
-6582	0684	{0684}	[m],	marked
-6582	1437	{1437}	#	no-value
 6582	6250	{6250}	#	no-value
-6582	7949	{7949}	#	no-value
-6582	0685	{0685}	#	no-value
-6582	4683	{4683}	[ć]	marked
-6586	6184	{6184}	#	no-value
-6586	1568	{1568}	#	no-value
-6586	4684	{4684}	#	no-value
+6582	0685 4683	liczy{4683}	[liczyć]	marked
 6586	4348	{4348}	#	no-value
-6586	8617	{8617}	#	no-value
-6586	3722	{3722}	#	no-value
-6586	3761	{3761}	#	no-value
-6586	0780 5466	{0780}a	[ul]a,	marked
-6586	5685	{5685}	#	no-value
-6586	3216	{3216}	#	no-value
-6586	4669	{4669}	#	no-value
 6586	7164	{7164}	#	no-value
-6586	6901	{6901}	#	no-value
-6586	9667	{9667}	[m].	marked
-6586	2834	{2834}	#	no-value
 6586	4906+3818	{4906+3818}	#	no-value
-6586	1820	{1820}	#	no-value
-6586	6590	{6590}	#	no-value
-6586	1849	{1849}	#	no-value
-6586	2139	warszaw	Warszaw[ie]	marked
-6586	2282 5282 0665	badaą	bada[j]ą	marked
-6586	5943	{5943}	#	no-value
-6586	9612	{9612}	#	no-value
-6586	7735	pomoc	pomoc[y]	marked
-6586	1481	polsk	Polsk[i],	marked
-6586	9096	wszelk	wszelk[ie]	marked
-6586	3195 7454 0267 7827	rokowan{0267}{7827}	rokowan[iach]	marked
+6586	2139	warszaw	[Warszawie]	marked
+6586	2282 5282 0665	badaą	[badają]	marked
+6586	7735	pomoc	[pomocy]	marked
+6586	1481	polsk	[Polski],	marked
+6586	9096	wszelk	[wszelkie]	marked
 6586	9555	{9555}	#	no-value
-6586	6081 5750	tekst{5750}	tekst[ami]	marked
-6586			#	added
-6586	9990 2215	any{2215}	[any][ch]	marked
-6586	2212	{2212}	#	no-value
 6586	6893	{6893}	#	no-value
-6586	2718 4769	da{4769}	da[ne],	marked
 6586	1290	{1290}	#	no-value
-6586	3969	{3969}	#	no-value
-6586	6771	{6771}	#	no-value
-6586	8386	{8386}	#	no-value
 6589	4364	{4364}	#	no-value
 6589	9692 3118	moż{3118}	moż[liwe]	marked
 6589	7949	{7949}	#	no-value
@@ -1846,111 +1482,51 @@ line	cipher	key_output	reading	class
 6663	7676	{7676}	#	no-value
 6663	7366	{7366}	#	no-value
 6663	8130	{8130}	#	no-value
-6664	0119	{0119}	#	no-value
-6664	5695	{5695}	#	no-value
-6664	6826	{6826}	#	no-value
+6664	0119 2618 7873	{0119}iet	[Pakiet]	marked
 6664	4359	{4359}	#	no-value
-6664	1173+1664 3173 6571 2946	niezlocznie	niez[w]locznie	marked
+6664	1173+1664 3173 6571 2946	niezlocznie	[niezwlocznie]	marked
 6664	8805+0644	{8805+0644}	#	no-value
 6664	2302	{2302}	#	no-value
-6664	0336 4908	{0336}a	[kurjer]a	marked
-6664	9083	porucznik	porucznik[a]	marked
-6664	9448	{9448}	#	no-value
-6664	9882	{9882}	#	no-value
-6664	3693	{3693}	[ować]	marked
-6664	3873	{3873}	#	no-value
-6664	1595	{1595}	#	no-value
-6664	2860+8573	{2860+8573}	#	no-value
-6664	2436	{2436}	#	no-value
-6664	4309	{4309}	#	no-value
-6664	4991	{4991}	#	no-value
+6664	9083	porucznik	[porucznika]	marked
+6664	1595	kapitan	[kapitana]	marked
+6664	2860+8573 3405 2247	boguslawski	[Boguslawskiego].	marked
 6664	2202	{2202}	#	no-value
-6664	9543	{9543}	#	no-value
-6664	0684	{0684}	[m]	marked
-6664	3750 7827	dnia{7827}	dnia[ch]	marked
-6664	5825 4721 5652	najbliższy{5652}	najbliższy[ch]	marked
-6664	6918	{6918}	#	no-value
-6667	6909 3197	mach{3197}	Mach[em]	marked
-6667	3826	{3826}	#	no-value
+6667	3826	{3826}	[pelnomocnictw…]	marked
 6667	7649	{7649}	#	no-value
-6667	5258	{5258}	#	no-value
-6667	7403	{7403}	#	no-value
+6667	9234 6919 1945 2086 5258 7403 3177	niewystar{5258}ącmi	[niewystarczającymi],	marked
 6667	2352+8573	{2352+8573}	#	no-value
 6667	0245	{0245}	#	no-value
-6667	2245+1664	{2245+1664}	#	no-value
-6667	6497	{6497}	#	no-value
-6667	6914	{6914}	#	no-value
-6667	8626	{8626}	#	no-value
-6667	1865+9753	{1865+9753}	#	no-value
-6667	7730 8472	sytuacę	sytuac[j]ę	marked
-6667	3195 3846 4384	rokow{3846}ia	rokow[an]ia	marked
-6667	6488 1198	wskan	wsk[az]an[e]	marked
-6667	3482	{3482}	#	no-value
-6667	6596	{6596}	#	no-value
+6667	7730 8472	sytuacę	[sytuację]	marked
+6667	6488 1198	wskan	[wskazane]	marked
 6667	8115	{8115}	#	no-value
 6667	7536	{7536}	#	no-value
 6667	1199	{1199}	#	no-value
-6667	5943	{5943}	#	no-value
-6667	0136	{0136}	#	no-value
-6667	9887	{9887}	#	no-value
-6667	1750	{1750}	[jak]	marked
-6667	8977	{8977}	#	no-value
-6667	8773	warszaw	Warszaw[ie]	marked
-6667	1224	{1224}	#	no-value
+6667	8773	warszaw	[Warszawie]	marked
 6667	3719	{3719}	#	no-value
-6667	7143	{7143}	#	no-value
-6667	5067	{5067}	#	no-value
-6667			[ch]	added
-6667	7827	{7827}	#	no-value
-6667	5827 5652	{5827}{5652}	[ch].	marked
 6667	3879	{3879}	#	no-value
-6667	6606	{6606}	#	no-value
-6667	6849	{6849}	#	no-value
-6667	2248	{2248}	#	no-value
-6667	3031	{3031}	#	no-value
-6667	1615	{1615}	#	no-value
-6667	7123	{7123}	#	no-value
-6667	8621	{8621}	#	no-value
-6667	5163	{5163}	#	no-value
-6667	4334	{4334}	#	no-value
 6667	4678+4062	{4678+4062}	#	no-value
-6667	0684	{0684}	[m]	marked
-6667	6488 7454 5918	wskanem	wsk[az]anem	marked
-6667	4502 5752	byl{5752}	byl[oby]	marked
-6667	3519	{3519}	#	no-value
-6667	3826	{3826}	#	no-value
+6667	6488 7454 5918	wskanem	[wskazanem]	marked
+6667	1152	że	[że]	marked
+6667	1152 3826	że{3826}	[pelnomocnictwa]	marked
 6667	4227	{4227}	#	no-value
-6667	3740 2215 3197 4908	ma{2215}{3197}a	Ma[ch][em]a	marked
-6667	9588+9565	{9588+9565}	#	no-value
-6667	9771	{9771}	#	no-value
+6667	0183 9588+9565 9771 9735	roz{9588+9565}rze	[rozszerzone]	marked
 6667	2660	{2660}	#	no-value
-6667	3301	{3301}	#	no-value
 6667	8482	{8482}	#	no-value
-6667	5996	{5996}	#	no-value
-6667	1253+9753	{1253+9753}	#	no-value
-6667	6923	{6923}	#	no-value
-6667	2215	{2215}	[ch],	marked
 6667	7464	{7464}	#	no-value
-6667	7949	{7949}	#	no-value
 6667	9462	{9462}	#	no-value
 6667	8919	{8919}	#	no-value
-6667	5703+9753	{5703+9753}	#	no-value
+6667	3836	misj	[misji]	marked
 6667	7377	{7377}	#	no-value
-6667	6909 3197 5466	mach{3197}a	Mach[em]a.	marked
-6667	1475	{1475}	#	no-value
 6667	5073	{5073}	#	no-value
-6667	5342	{5342}	[je]	marked
 6667	6962	{6962}	#	no-value
 6667	1387	{1387}	#	no-value
-6667	2838	należ	należ[y]	marked
-6667	0978	{0978}	#	no-value
-6667	5831	{5831}	#	no-value
+6667	2838	należ	[należy]	marked
 6667	1746	{1746}	#	no-value
 6667	0063	{0063}	#	no-value
-6667	2317 1723	{2317}ji	[delegac]ji	marked
-6667	2969+7805 1807 5064	wragla	Wra[n]gla	marked
+6667	2969+7805 1807 5064	wragla	[Wrangla]	marked
 6667	8182	{8182}	#	no-value
 6667	3610	{3610}	#	no-value
+6667	7745+3579 9735 0108	zawarej	[zawartej]	marked
 6688	7457 3779	te{3779}	te[j]	marked
 6688	1005	{1005}	#	no-value
 6688	0870	{0870}	#	no-value
@@ -1990,46 +1566,21 @@ line	cipher	key_output	reading	class
 6726	9790	{9790}	#	no-value
 6726	3776	{3776}	#	no-value
 6726	9803	{9803}	#	no-value
-6727	0840	{0840}	#	no-value
-6727	7878+2700 8968	estonski	estoński[ego],	marked
-6727	0345+4062	{0345+4062}	#	no-value
-6727	5474+6028	{5474+6028}	#	no-value
-6727	4902	{4902}	#	no-value
-6727	7878+3579 2247	estonski	estoński[ego],	marked
+6727	0810	się	#	unread
+6727	7878+2700 8968	estonski	[estońskiego],	marked
+6727	7878+3579 2247	estonski	[estońskiego].	marked
 6727	3329	{3329}	#	no-value
-6727	5143	{5143}	#	no-value
-6727	9207 1629	zawiesze	zawiesz[eni]e	marked
-6727	0226+1664	{0226+1664}	#	no-value
+6727	9207 1629	zawiesze	[zawieszenie]	marked
 6727	3828+7886	{3828+7886}	#	no-value
 6727	1599	{1599}	#	no-value
-6727	0684	{0684}	#	no-value
-6727	3585	{3585}	#	no-value
-6727	2247	ski	ski[ego]	marked
-6727	3756+7886	brygad	brygad[y]	marked
-6727	??08	{??08}	#	no-value
-6727	3149	{3149}	#	no-value
-6727	6716	{6716}	#	no-value
-6727	8326	b	b[rygady]	marked
-6727	6466	{6466}	#	no-value
-6727	0380	{0380}	#	no-value
-6727	7538	{7538}	#	no-value
-6727	4344	b	b[rygady]	marked
-6727	2624	{2624}	#	no-value
-6727	4421	{4421}	#	no-value
+6727	1958 7808 5035 2247	przeciwesski	[przeciw-es…skiego]	marked
+6727	3756+7886 ??08	brygad{??08}	[brygada]	marked
+6727	8326	b	[e]	marked
 6727	0291	{0291}	#	no-value
 6727	6035	{6035}	#	no-value
 6727	2925	{2925}	#	no-value
-6727	8228	{8228}	#	no-value
-6727	9348 3581	nj	n[e]j	marked
-6727	0157	sil	sil[y]	marked
-6727	8739	{8739}	#	no-value
-6727	8157	{8157}	#	no-value
 6727	1153	{1153}	#	no-value
-6727	1595	{1595}	#	no-value
-6727	2860+1664	{2860+1664}	#	no-value
-6727	3405 2247	slawski	slawski[ego]	marked
-6727	3898+6028	{3898+6028}	#	no-value
-6727	0067	{0067}	#	no-value
+6727	2860+1664 3405 2247	boguslawski	[Boguslawskiego]	marked
 6728	1972	{1972}	#	no-value
 6728	5041	{5041}	#	no-value
 6728	4468	{4468}	#	no-value
@@ -2107,72 +1658,31 @@ line	cipher	key_output	reading	class
 6729	4494	{4494}	#	no-value
 6729	8182	{8182}	#	no-value
 6729	2216	{2216}	#	no-value
-6734	0634	{0634}	#	no-value
-6734	4441	{4441}	#	no-value
-6734	9938	{9938}	#	no-value
-6734	7560	{7560}	#	no-value
-6734	3920	{3920}	#	no-value
-6734	9786	{9786}	#	no-value
 6734	6744	{6744}	#	no-value
-6734	8884	{8884}	#	no-value
-6734	5510	rumunj	Rumunj[a]	marked
-6734	9774	{9774}	#	no-value
-6734	9363+2700	klęsk	klęsk[i]	marked
-6734	4600	{4600}	#	no-value
-6734	0782 6761	ukraińy	Ukraiń[c]y.	marked
-6734	2366+3818	{2366+3818}	#	no-value
-6734	5763	{5763}	#	no-value
-6734	9199	{9199}	#	no-value
-6734	8813	{8813}	#	no-value
-6734	3779	{3779}	#	no-value
-6734	8101	{8101}	#	no-value
-6734	0782 3940	ukraińy	Ukraiń[c]y	marked
-6734	0595	{0595}	#	no-value
-6734	9659	{9659}	#	no-value
-6734			j,	added
-6734	3444	{3444}	#	no-value
-6734	1826	{1826}	#	no-value
-6734	2658	{2658}	#	no-value
-6734	7827	{7827}	#	no-value
-6734	0447	{0447}	#	no-value
-6734	2303	{2303}	#	no-value
-6734	3686	{3686}	#	no-value
-6734	1929	{1929}	#	no-value
+6734	5510	rumunj	[Rumunja]	marked
+6734	3740	ma	[ma]	marked
+6734	3740 9774 1756	ma{9774}anie	[zapatrywanie]	marked
+6734	9363+2700	klęsk	[klęski]	marked
+6734	0782 6761	ukraińy	[Ukraińcy].	marked
+6734	5763	{5763}	[…ć]	marked
+6734	4502 9199	byl{9199}	[bylaby]	marked
+6734	6506 8101	polsc{8101}	[Polską]	marked
+6734	0782 3940	ukraińy	[Ukraińcy]	marked
+6734	1548 4003 9659	takowj	[takowej],	marked
 6734	7741	{7741}	#	no-value
-6734	?659	{?659}	#	no-value
-6734	0067	{0067}	#	no-value
-6734	0684	{0684}	#	no-value
-6734	1929	{1929}	#	no-value
-6734	5510	rumunj	Rumunj[a]	marked
-6734	1641	{1641}	#	no-value
-6734	5488	{5488}	#	no-value
-6734	4338	{4338}	#	no-value
-6734	3028	{3028}	#	no-value
-6734	8813	{8813}	#	no-value
-6734	9207 5466	zawiesza	zawiesz[eni]a	marked
-6734	8819	{8819}	#	no-value
-6734	1641	{1641}	#	no-value
-6734	4600	{4600}	#	no-value
+6734	5510	rumunj	[Rumunja]	marked
+6734	3028 2301	zasadie	[zasadzie]	marked
+6734	9207 5466	zawiesza	[zawieszenia]	marked
 6734	4123	{4123}	#	no-value
-6734	8489	{8489}	#	no-value
-6734	7025	{7025}	#	no-value
-6734	0106	{0106}	#	no-value
 6734	4123	{4123}	#	no-value
-6734	3151	{3151}	#	no-value
-6734	1789	{1789}	#	no-value
-6734	9588+4062	{9588+4062}	#	no-value
-6734	7745+2700 9735	zaware	zawar[t]e	marked
+6734	2105 9588+4062	dal{9588+4062}	[dalsze]	marked
+6734	7745+2700 9735	zaware	[zawarte]	marked
 6734	8248	{8248}	#	no-value
-6734	6488 4976 2166	wsków{2166}	wsk[az]ów[ek]	marked
-6734	3122	{3122}	#	no-value
-6734	9243	{9243}	#	no-value
-6734	6517	{6517}	#	no-value
+6734	6488 4976 2166	wskówek	[wskazówek]	marked
 6734	?497	{?497}	#	no-value
-6734	7559	{7559}	#	no-value
-6734	8101	{8101}	#	no-value
-6734	0211	{0211}	#	no-value
-6734	7608	{7608}	#	no-value
-6734	7827	{7827}	#	no-value
+6734	7559	{7559}	[powolać]	marked
+6734	2139 0211 7608	warszaw{0211}{7608}	[Warszawie]	marked
+6734			#	added
 6735	4443	{4443}	#	no-value
 6735	2693	{2693}	#	no-value
 6735	4280+1565	{4280+1565}	#	no-value
@@ -2274,50 +1784,29 @@ line	cipher	key_output	reading	class
 6740	4022	{4022}	#	no-value
 6740	7901	{7901}	#	no-value
 6740	9588	{9588}	#	no-value
-6741	3779	{3779}	#	no-value
-6741	0805	{0805}	#	no-value
-6741	5282 8226	dae	da[j]e	marked
-6741	6003	{6003}	#	no-value
-6741	1240	{1240}	#	no-value
+6741	7842 3779	wyslanj	[wyslanej]	marked
+6741	5282 8226	dae	[daje]	marked
+6741	6003 0541	{6003}yć	[zauważyć]	marked
 6741	9895	{9895}	#	no-value
-6741	7247 1501+2700 2417	niezgodnośc	niezgodnośc[i]	marked
+6741	7247 1501+2700 2417	niezgodnośc	[niezgodności]	marked
 6741	0124+4062 1250	wiaych	[wiadomościach]	marked
 6741	3546	{3546}	#	no-value
-6741	2387	piechot	piechot[y]	marked
-6741	8102+6028	{8102+6028}	#	no-value
+6741	2387	piechot	[piechoty]	marked
 6741	3148	{3148}	#	no-value
-6741	8867+7805	{8867+7805}	#	no-value
-6741	2003	{2003}	#	no-value
-6741	8101	{8101}	#	no-value
-6741	4497	{4497}	#	no-value
-6741	5283	{5283}	#	no-value
-6741	7730 5484	sytuaci	sytuac[j]i	marked
-6741	0240	{0240}	#	no-value
-6741	6642	{6642}	#	no-value
-6741	2387	piechot	piechot[y]	marked
-6741	4619	{4619}	#	no-value
-6741	2308	{2308}	#	no-value
-6741	3122	{3122}	#	no-value
-6741	5755	{5755}	#	no-value
-6741	1923	{1923}	#	no-value
-6741	9226+3818	{9226+3818}	#	no-value
-6741	9659	{9659}	#	no-value
-6741	4455	{4455}	#	no-value
-6741	8933	{8933}	#	no-value
-6741	5604	{5604}	#	no-value
-6741	0124 7335	wiadomościmi	wiadomości[a]mi	marked
-6741	2003	{2003}	#	no-value
-6741	8101	{8101}	#	no-value
-6741	7078 2605	zgadzją	zgadz[a]ją	marked
-6741	5583 5484	dyslokaci	dyslokac[j]i	marked
-6741	8739	{8739}	#	no-value
-6741	5755	{5755}	#	no-value
-6741	6488 1756	wskanie	wsk[az]anie	marked
-6741	2215	{2215}	#	no-value
-6741	8293	{8293}	#	no-value
-6741	8102+7805	{8102+7805}	#	no-value
-6741	3228	{3228}	#	no-value
-6741	0384	{0384}	#	no-value
+6741	8867+7805 4911	{8867+7805}ych	[danych]	marked
+6741	2003 8101	poselstwo{8101}	[poselstwa]	marked
+6741	7730 5484	sytuaci	[sytuacji]	marked
+6741	2387	piechot	[piechoty],	marked
+6741	5755	dywizja	[dywizji]	marked
+6741	0124 7335	wiadomościmi	[wiadomościami]	marked
+6741	2003 8101	poselstwo{8101}	[poselstwa],	marked
+6741	7078 2605	zgadzją	[zgadzają]	marked
+6741	5583 5484	dyslokaci	[dyslokacji]	marked
+6741	5755	dywizja	[dywizji].	marked
+6741	6488 1756	wskanie	[wskazanie]	marked
+6741	7323 0203 2215	podanch	[podanych]	marked
+6741			#	added
+6741			#	added
 6746	5?23	{5?23}	#	no-value
 6746	9869	{9869}	#	no-value
 6746	1782+4062	{1782+4062}	#	no-value
@@ -2381,87 +1870,31 @@ line	cipher	key_output	reading	class
 6748	9079	{9079}	#	no-value
 6748	5695	{5695}	#	no-value
 6748	3122	{3122}	#	no-value
-6755	6202	{6202}	#	no-value
-6755	6184	{6184}	#	no-value
-6755	3554	{3554}	#	no-value
-6755	1568	{1568}	#	no-value
-6755	7393	{7393}	#	no-value
-6755	8101	{8101}	#	no-value
+6755	7393 8101	rzeżyc{8101}	[Rzeżycy]	marked
 6755	0751	{0751}	#	no-value
-6755	3615	{3615}	#	no-value
-6755			#	added
-6755	7671+6028	{7671+6028}	#	no-value
-6755	3131	{3131}	#	no-value
 6755	3328	{3328}	#	no-value
 6755	7612	{7612}	#	no-value
-6755	1273	{1273}	#	no-value
-6755	3122	{3122}	#	no-value
-6755	5251	{5251}	#	no-value
-6755	5539	{5539}	#	no-value
-6755	5831	{5831}	#	no-value
-6755	0330	{0330}	#	no-value
-6755	3961	{3961}	#	no-value
-6755	2064	{2064}	#	no-value
-6755	0148	{0148}	#	no-value
-6755	9017	berezyn	Berezyn[ą],	marked
-6755	6373	{6373}	#	no-value
-6755	1820	{1820}	#	no-value
-6755	5350+8573	{5350+8573}	#	no-value
-6755	4789	{4789}	#	no-value
-6755	4405+7805	{4405+7805}	#	no-value
-6755	5631	{5631}	#	no-value
-6755	4655	{4655}	#	no-value
-6755	7608	{7608}	#	no-value
-6755	6273	{6273}	#	no-value
-6755	4463	{4463}	#	no-value
-6755	3121+3579	{3121+3579}	#	no-value
+6755	1273 5251	dźwin{5251}	[Dźwiny],	marked
+6755	9017	berezyn	[Berezyna],	marked
+6755	6273 6207	wolyńskego	[Wolyńskiego];	marked
 6755	0515	{0515}	#	no-value
 6755	3091	{3091}	#	no-value
-6755	0116	{0116}	#	no-value
-6755	8509	{8509}	#	no-value
 6755	4466	{4466}	#	no-value
-6755	3815	{3815}	#	no-value
-6755	6184	{6184}	#	no-value
-6755	1481	polsk	Polsk[i]	marked
-6755	6606+8573	{6606+8573}	#	no-value
-6755	9869	{9869}	#	no-value
-6755	8254	{8254}	#	no-value
+6755	1481	polsk	[Polski]	marked
 6755	?374	{?374}	#	no-value
-6755	3866	{3866}	#	no-value
-6755	0438	{0438}	#	no-value
-6755	8101	{8101}	#	no-value
-6755	7572	{7572}	#	no-value
+6755	3866 5184	{3866}a	[Witebska],	marked
+6755	0438 7572	mohylów{7572}	[Mohylówa],	marked
 6755	3122	{3122}	#	no-value
-6755	7182	{7182}	#	no-value
-6755	8227	{8227}	#	no-value
-6755	6184	{6184}	#	no-value
-6755	1923	{1923}	#	no-value
-6755	2546	{2546}	#	no-value
-6755	5772	{5772}	#	no-value
+6755	8227 8435	{8227}ści	[calości]	marked
 6755	1330	{1330}	#	no-value
 6755	1875+5962	{1875+5962}	#	no-value
-6755	5339	{5339}	#	no-value
 6755	8855+7886	{8855+7886}	#	no-value
-6755	8945	{8945}	#	no-value
-6755	9742	{9742}	#	no-value
-6755	9306	{9306}	#	no-value
-6755	8945	{8945}	#	no-value
-6755	9449	{9449}	#	no-value
-6755	5334	{5334}	#	no-value
-6755	3996	{3996}	#	no-value
-6755	0555	{0555}	#	no-value
-6755	3132	{3132}	#	no-value
-6755	0684	{0684}	#	no-value
-6755	1182	{1182}	#	no-value
-6755	3110	{3110}	#	no-value
-6755	1681	{1681}	#	no-value
-6755	9381	{9381}	#	no-value
+6755	5850 0555	owm	[…owym]	marked
+6755	1681	nie ma	#	unread
 6755	?952	{?952}	#	no-value
-6755	7730 5484	sytuaci	sytuac[j]i	marked
-6755	2614	{2614}	#	no-value
-6755	2142 8170	informyjny	inform[ac]yjny	marked
-6755	9667	{9667}	#	no-value
-6755	0555	{0555}	#	no-value
+6755	7730 5484 5272	sytuaciw	[sytuacji]	marked
+6755	2614	{2614}	[w]	marked
+6755	2142 8170 9667	informyjnym	[informacyjnym]	marked
 6790	0023+1565	na tam	tam[t.]	marked
 6790	5818	{5818}	#	no-value
 6790	0215	{0215}	#	no-value
@@ -2554,72 +1987,29 @@ line	cipher	key_output	reading	class
 6792	7185	{7185}	#	no-value
 6792	3105	{3105}	#	no-value
 6792	4219 7826	zgoy	zgo[d]y	marked
-6793	2074	{2074}	#	no-value
 6793	4726	{4726}	#	no-value
-6793	0569	{0569}	#	no-value
-6793	7063	{7063}	#	no-value
-6793	1977	{1977}	#	no-value
-6793	0148	{0148}	#	no-value
-6793	3036	{3036}	#	no-value
-6793	2056	{2056}	#	no-value
-6793	6184	{6184}	#	no-value
-6793	3750 2215	dnia{2215}	dnia[ch]	marked
-6793	0419	{0419}	#	no-value
-6793	7814	{7814}	#	no-value
-6793	1293	{1293}	#	no-value
 6793	8995	{8995}	#	no-value
-6793	6614 6910	{6614}y	[wypad]y	marked
-6793	2965+9565	{2965+9565}	#	no-value
-6793	5827	{5827}	#	no-value
-6793	7792	{7792}	#	no-value
-6793	3549	{3549}	#	no-value
-6793	2916	{2916}	#	no-value
-6793	9991	{9991}	#	no-value
-6793	6614 6910	{6614}y	[wypad]y	marked
-6793	0325	{0325}	#	no-value
-6793	4550	{4550}	[ę]	marked
 6793	0074	{0074}	#	no-value
-6793	3870	{3870}	#	no-value
-6793	2064	{2064}	#	no-value
 6793	2884+0644	{2884+0644}	#	no-value
-6793	6922	{6922}	#	no-value
-6793	6358	{6358}	#	no-value
-6793	4769	{4769}	[ne]	marked
-6793	3605	{3605}	#	no-value
 6793	9895	{9895}	#	no-value
-6793	8952	{8952}	#	no-value
-6793	0555	{0555}	[m]	marked
-6793	4558	{4558}	#	no-value
-6793	1874	{1874}	#	no-value
-6793	9603	{9603}	#	no-value
-6793	6642	{6642}	#	no-value
-6793	5937	{5937}	#	no-value
+6793	0880	{0880}	#	no-value
+6793	3122	{3122}	#	no-value
 6793	5397	{5397}	#	no-value
 6793	6894+7805	{6894+7805}	#	no-value
 6793	0849	{0849}	#	no-value
 6793	9074	{9074}	#	no-value
-6793	3262	wojsk	wojsk[a]	marked
-6793	2383	zaję	zaję[ly]	marked
-6793			#	added
-6793			#	added
-6793	0372	{0372}	#	no-value
-6793	9656	{9656}	[przejeżdż]	marked
-6793	2330	{2330}	#	no-value
-6793	8773 2267	warszaw{2267}	Warszaw[ę]	marked
-6793	7575	{7575}	#	no-value
-6793	5899	{5899}	#	no-value
-6793	7814	{7814}	#	no-value
+6793	3262	wojsk	[wojska]	marked
+6793	2383	zaję	[zajęly]	marked
+6793	8773 2267	warszaw{2267}	[Warszawę]	marked
 6793	0050+3579	{0050+3579}	#	no-value
 6793	9262	{9262}	#	no-value
-6793	1481	polsk	polsk[i]	marked
-6793	5087	{5087}	#	no-value
-6793	2999	{2999}	#	no-value
-6793	3840 2247	sowiecski	sowiecski[ego]	marked
-6793	8129	stycz	stycz[nia]	marked
-6793	6974	{6974}	#	no-value
-6793	7029	{7029}	#	no-value
-6793	8135	rosj	Rosj[ą]	marked
-6793	3840	sowiec	sowiec[ką]	marked
+6793	1481 5087	polskotrzymal	[polski]	i/y
+6793	5087	otrzymal	#	unread
+6793	2999	propozycj	[propozycję]	marked
+6793	3840 2247	sowiecski	[sowieckiego]	marked
+6793	8129	stycz	[stycznia]	marked
+6793	8129 6974 4557	stycz{6974}ego	[bieżącego]	marked
+6793	8135	rosj	[Rosją]	marked
 6793	8279	{8279}	#	no-value
 6794	4497 2265 5613 1986 7689 1807	{4497}{2265}lling	[Szy]lling	marked
 6794	2284	{2284}	#	no-value
@@ -2699,36 +2089,18 @@ line	cipher	key_output	reading	class
 6797	5281	{5281}	#	no-value
 6797	5750	{5750}	#	no-value
 6797	1773	{1773}	#	no-value
-6803	8779	depesz	Depesz[a]	marked
-6803	7631	{7631}	#	no-value
-6803	0466 9348	następn	następn[e]	marked
-6803			#	added
+6803	8779	depesz	[Depesze]	marked
+6803	0466 9348	następn	[następne]	marked
 6803	5905	{5905}	#	no-value
 6803	5598	{5598}	#	no-value
-6803	6771	{6771}	#	no-value
-6803	5899	{5899}	#	no-value
-6803	7814	{7814}	#	no-value
-6803	7247 9869	nie{9869}	nie[go].	marked
-6803	4390	konstantynopol	Konstantynopol[a]	marked
-6803	3222	{3222}	#	no-value
-6803	7063	{7063}	#	no-value
-6803	9253	{9253}	#	no-value
+6803	4390	konstantynopol	[Konstantynopola]	marked
 6803	4510	{4510}	#	no-value
-6803	2867	{2867}	#	no-value
-6803	5389	{5389}	#	no-value
 6803	7772	{7772}	#	no-value
 6803	2418	{2418}	#	no-value
-6803	5113	{5113}	#	no-value
-6803	0242	powtarz	Powtarz[a]	marked
+6803	0242	powtarz	[Powtarza]	marked
 6803	3140+1876	{3140+1876}	#	no-value
 6803	5708	{5708}	#	no-value
-6803	5105	{5105}	#	no-value
-6803	2237	{2237}	#	no-value
-6803	9588+4062 9186	{9588+4062}go	[sze]go	marked
-6803	3214	{3214}	#	no-value
-6803	8007	{8007}	#	no-value
-6803	0478 2265 2215	iej{2265}{2215}	iej[szy][ch]	marked
-6803	3028	{3028}	#	no-value
+6803	5105 2237 9588+4062 9186	{5105}{2237}{9588+4062}go	[…niejszego]	marked
 6805	9977	{9977}	#	no-value
 6805	8772	{8772}	#	no-value
 6805	4376	{4376}	#	no-value
@@ -3033,38 +2405,16 @@ line	cipher	key_output	reading	class
 6845	6530+8573	{6530+8573}	#	no-value
 6845	3021	{3021}	#	no-value
 6845	5535	{5535}	#	no-value
-6848	9467	{9467}	#	no-value
-6848	1778	{1778}	#	no-value
-6848	9697	{9697}	#	no-value
-6848	9094	{9094}	#	no-value
-6848	8884	{8884}	#	no-value
-6848	3118	{3118}	#	no-value
-6848	3659	{3659}	#	no-value
-6848	1?28	{1?28}	#	no-value
+6848	3659 1?28	punkt{1?28}	[punktu]	marked
 6848	7893	{7893}	#	no-value
 6848	8263	{8263}	#	no-value
 6848	4681	{4681}	#	no-value
 6848	3928	{3928}	#	no-value
-6848	5193	{5193}	#	no-value
-6848	95?3	{95?3}	#	no-value
 6848	1314	{1314}	#	no-value
-6848	8101	{8101}	#	no-value
-6848	5461	{5461}	#	no-value
-6848	0654	{0654}	#	no-value
+6848	3827 8101	gdańsk{8101}	[Gdańsku]	marked
 6848	8906	{8906}	#	no-value
-6848	4497	{4497}	#	no-value
-6848	7865	{7865}	#	no-value
-6848	7218+1664	{7218+1664}	#	no-value
-6848			#	added
-6848	6843	{6843}	#	no-value
-6848	6662	{6662}	#	no-value
-6848	7608	{7608}	#	no-value
-6848	2215	{2215}	#	no-value
-6848	9667	{9667}	#	no-value
-6848	9128+4062	{9128+4062}	#	no-value
-6848	8703	{8703}	#	no-value
-6848	5599	{5599}	#	no-value
-6848	3967	{3967}	#	no-value
+6848	1758	z	[za]	marked
+6848	9692 6843 6662 7608	moż{6843}{6662}{7608}	[możliwe]	marked
 7007	3088	{3088}	#	no-value
 7007	1750	{1750}	[jak]	marked
 7007	4478 1166 0850 3779	najszybcie{3779}	najszybcie[j]	marked
@@ -3213,31 +2563,11 @@ line	cipher	key_output	reading	class
 7027	6689	{6689}	#	no-value
 7027	8500 8865	{8500}ia	[en]ia	marked
 7027	3885	{3885}	#	no-value
-7028	7045	{7045}	#	no-value
-7028	3779	{3779}	#	no-value
-7028	2265	{2265}	#	no-value
-7028	7924	{7924}	#	no-value
-7028			[Co]	added
-7028	1027	{1027}	[do]	marked
-7028	8675	{8675}	#	no-value
-7028	8434	{8434}	#	no-value
-7028	4741+2700	{4741+2700}	#	no-value
-7028	2233	{2233}	#	no-value
-7028	3458	{3458}	#	no-value
-7028	9653+4062	{9653+4062}	#	no-value
-7028	0525	{0525}	#	no-value
-7028	0938 3693	aż{3693}	aż[ować]	marked
-7028	7092	{7092}	#	no-value
+7028	7045 3779 2265	tamtjszy	[tamtejszy]	marked
 7028	0373	{0373}	#	no-value
-7028	7243	{7243}	#	no-value
-7028	6716	{6716}	#	no-value
-7028	3566	{3566}	[ka]	marked
-7028	7063	{7063}	#	no-value
-7028	0634 3919	{0634}t	[Tam]t.	marked
+7028	3566 7063 9523	każona	[skażona],	marked
 7028	3735	{3735}	#	no-value
 7028	8210	{8210}	#	no-value
-7028	3030	{3030}	#	no-value
-7028	7799	przes	przes[lano],	marked
 7028	8186	{8186}	#	no-value
 7031	0719	{0719}	#	no-value
 7031	1089	{1089}	#	no-value
@@ -3293,111 +2623,37 @@ line	cipher	key_output	reading	class
 7055	8593	{8593}	#	no-value
 7055	80?6	{80?6}	#	no-value
 7055	7827	{7827}	[ch]	marked
-7059	0336 5466	{0336}a	[kurjer]a	marked
-7059	9584	{9584}	#	no-value
-7059	4297 0684 0349	zaj{0684}ą	zaj[m]ą	marked
-7059	3805	{3805}	#	no-value
-7059	4027	wojskow	wojskow[e]	marked
-7059	9351	{9351}	#	no-value
+7059	4027	wojskow	[wojskowe]	marked
 7059	1855	{1855}	#	no-value
-7059	9243 2086	{9243}r	[ra]r	marked
-7059	1134	{1134}	#	no-value
 7059	2549	{2549}	#	no-value
 7059	3805	{3805}	#	no-value
-7059	0380	{0380}	#	no-value
-7059	1641	{1641}	#	no-value
-7059	3094	{3094}	#	no-value
-7059	3109	{3109}	[im]	marked
-7059	3142+2700	{3142+2700}	#	no-value
-7059	8775+3818	{8775+3818}	#	no-value
-7059	9107	{9107}	#	no-value
-7059	8813	{8813}	#	no-value
-7059	3779	{3779}	[j]	marked
-7059	9721	{9721}	#	no-value
-7059	2248	{2248}	#	no-value
-7059	2139	warszaw	Warszaw[ie],	marked
-7059	7791	{7791}	#	no-value
+7059			[…e]	added
+7059	8775+3818 6760 0494 9107 8024	{8775+3818}eo{9107}anie	[opracowanie]	marked
+7059	2139	warszaw	[Warszawie],	marked
 7059	7091	{7091}	#	no-value
-7059	4965	{4965}	#	no-value
-7059	8457	{8457}	#	no-value
-7059	0862	{0862}	#	no-value
-7059	0780 5983 5862	{0780}cus	[ul]cus.	marked
-7059	0853	{0853}	#	no-value
-7059	8489	{8489}	#	no-value
-7059	7908	{7908}	#	no-value
 7059	9655	{9655}	#	no-value
 7059	3033	{3033}	#	no-value
-7059	9020 4769	groż{4769}	groż[ne]	marked
-7059	6542	{6542}	#	no-value
-7059	3635	{3635}	#	no-value
-7059	1273	{1273}	#	no-value
-7059	3961	{3961}	#	no-value
-7059	6163 5752	mial{5752}	mial[oby]	marked
-7059	6506	polsc	Polsc[e]	marked
-7059	2624	{2624}	#	no-value
+7059	1273	dźwin	[Dźwiną]	marked
+7059	6506	polsc	[Polsce]	marked
 7059	5392	{5392}	#	no-value
 7059	1489	{1489}	#	no-value
-7059	7092	{7092}	#	no-value
-7059	4494	{4494}	#	no-value
-7059	0708	{0708}	#	no-value
-7059			[m]	added
-7059	0555 7479 1014	{0555}{7479}ie	[czas]ie	marked
 7059	3979	{3979}	#	no-value
-7059	5943	{5943}	#	no-value
-7062	1273	{1273}	#	no-value
-7062	8101	{8101}	#	no-value
-7062	3122	{3122}	#	no-value
+7062	1273 8101	dźwin{8101}	[Dźwiną]	marked
 7062	1117	{1117}	#	no-value
-7062	2003	{2003}	[poselstwo]	marked
-7062	2064	{2064}	#	no-value
-7062	2736 7457 7508 6480	lotewsk	lotewsk[im]	marked
-7062	0380	{0380}	#	no-value
-7062	3149	{3149}	#	no-value
-7062	8924	{8924}	#	no-value
-7062	0684	{0684}	[m]	marked
-7062	4819	{4819}	#	no-value
-7062	7116	{7116}	#	no-value
-7062	1958 9986 5763	przeciwdziala{5763}	przeciwdziala[ć]	marked
-7062	1859	{1859}	#	no-value
-7062	4065	{4065}	#	no-value
-7062	3011	{3011}	#	no-value
-7062	2086 5716 8106 1328	re{8106}u	re[jon]u	marked
-7062	3763+4062	{3763+4062}	#	no-value
-7062	1919+7805	{1919+7805}	#	no-value
-7062	8119	{8119}	#	no-value
+7062	2003 2064	poselstwo{2064}	[poselstwom]	marked
+7062	2736 7457 7508 6480	lotewsk	[lotewskim],	marked
+7062	3173	lo	[lotewskie]	marked
+7062	1958 9986 1859	przeciwdziala{1859}	[przeciwdzialać]	marked
 7062	7814	{7814}	#	no-value
-7062	7873 5035 7827 0132 9166 8765 5573 2497	ts{7827}urilowo	Ts[ch]urilowo	marked
-7062	9306	{9306}	#	no-value
-7062	1273	{1273}	#	no-value
-7062	3625	{3625}	#	no-value
+7062	1273	dźwin	[Dźwinę].	marked
 7062	5889	{5889}	#	no-value
-7062	8309	{8309}	#	no-value
-7062	7212 0555	{7212}{0555}	[ny][m]	marked
-7062	9659	{9659}	#	no-value
-7062	6948+9753	{6948+9753}	#	no-value
-7062	4141 9869 4381	po{9869}st	Po[go]st	marked
-7062	8590 4812 0039 3566	lotew{3566}	lotew[ka]	marked
 7062	2165	{2165}	#	no-value
-7062	4631	{4631}	#	no-value
 7062	1581	{1581}	#	no-value
 7062	6138	{6138}	#	no-value
-7062			ą	added
-7062	0665 9329	ą{9329}	[lączność]	marked
-7062	3149	{3149}	#	no-value
 7062	5267	{5267}	#	no-value
-7062			i	added
-7062	2010 5342 3581	i{5342}j	[je]j	marked
-7062	3090	{3090}	#	no-value
-7062	0684	{0684}	[m]	marked
-7062	2920	{2920}	#	no-value
-7062	3957	{3957}	#	no-value
-7062	2816	{2816}	#	no-value
 7062	1842	{1842}	#	no-value
-7062	8264	{8264}	#	no-value
-7062	0684	{0684}	[m]	marked
-7062	9621 3604	stoniu	sto[p]niu	marked
+7062	9621 3604	stoniu	[stopniu]	marked
 7062	3979	{3979}	#	no-value
-7062	5387	{5387}	#	no-value
 7164	0634	{0634}	#	no-value
 7164	0616	{0616}	#	no-value
 7164	9986 5763	dziala{5763}	dziala[ć]	marked

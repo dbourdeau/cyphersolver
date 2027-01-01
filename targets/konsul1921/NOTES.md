@@ -73,3 +73,9 @@ Run `python3 targets/konsul1921/ru_validate.py` with and without `--control`, th
 ## Credit and AI disclosure
 
 Craig Vander Galien reviewed this reading. Google Gemini transcribed the messages, fitted the key and proposed the readings. OpenAI Codex checked the scans, tested the key and prepared the edition and replay. All model reviews were internal. Credit the Polish intercept staff and Cipher Bureau for the records and key material, CAW-WBH and the Internet Archive for access, the [WBH survey](../../research/sweep_2026-12-08_scans1000_wbh664_4_5/README.md) for locating the dossier, Wikipedia contributors and tttzqw with Gemini 4 Carbon for the Stomoniakov sample, and the Rewolucja, NATISK, Karmen and Krasnyj contributors for the validation and replay methods. The scans were publicly accessible. No individual reproduction order or agreement applied. Redistribution rights are unverified. No scans are included.
+
+## Readings on ww1ciphers.com, from George Lasry's requests of 31 December 2026
+
+His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2026-12-31/measure.py`.
+
+- [CAW-WBH, I.301.8.664/5, p. 67, 26 April 1921](https://www.ww1ciphers.com/m/15206) (his count: 62 of 75 (deciphered)). 78% of his words stand without brackets; our key on our transcription gives 38% letter for letter. The rest depends on corrections or values we do not have from our own copy. State kept (decoded, not read).

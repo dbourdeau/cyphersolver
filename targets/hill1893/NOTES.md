@@ -208,3 +208,7 @@ Hill's own 1895 clear/code pairs).
   clauses on each document (`research/sweep_2026-12-07_500_mnhs_hill/slater_1893_trials.md`).
 - MNHS inventory: "coded (not decoded)" for the original four. No published decipherment found (archive.org full-text searches
   on read phrases; Pyle and Malone checked by date in the vetting).
+
+## More messages from George Lasry's requests of 31 December 2026
+
+38 Canadian government cables in the same code, 1900 to 1921, which George Lasry read on ww1ciphers.com with this folder's index, are in [targets/slatercanada1900](../slatercanada1900/NOTES.md). They are not counted here. Several code words there are not in our index or fail it by a fixed step; they are listed in `research/ww1ciphers_lasry_2026-12-31/slater_share.json`.

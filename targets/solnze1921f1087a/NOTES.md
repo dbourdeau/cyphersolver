@@ -94,3 +94,9 @@ An agent then looked again at 1 doubtful digit at high magnification: 0 clear, 1
 - [ ] print: not verified
 - [x] key-rebuild: not tried; the table is complete
 - [ ] retry: after a check of the image by a person
+
+## Readings on ww1ciphers.com, from George Lasry's requests of 31 December 2026
+
+His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2026-12-31/measure.py`.
+
+- [Moscow to Berlin, 28 June 1921](https://www.ww1ciphers.com/m/9631) (his count: 53 of 53 (deciphered)). 83% of his words stand without brackets; our key on our transcription gives 75% letter for letter. This folder counts words in its own words.tsv, where a word on a rare or probable cell is a hole, and its replay holds the profile to that count. State kept.

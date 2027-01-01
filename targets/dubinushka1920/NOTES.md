@@ -63,3 +63,9 @@ first place with a wider margin; it was not run again.
 Tarruck Wheeler (issue #3617, CC BY 4.0 for the transcription, reading and translation): keyword, transcription and
 reading, with Claude (Anthropic). Craig Vander Galien (issue #5400): the bureau's translation. The Polish cipher bureau of 1920: the additive 128732 and the table rule. CAW-WBH: the
 scan (not licensed with this folder).
+
+## Readings on ww1ciphers.com, from George Lasry's requests of 31 December 2026
+
+His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2026-12-31/measure.py`.
+
+- [Sevastopol, CAW-WBH, I.301.8.665/1, p. 114, 28 December 1920](https://www.ww1ciphers.com/m/4018) (his count: 48 of 49 (deciphered)). 73% of his words stand without brackets; our key on our transcription gives 32% letter for letter. The rest depends on corrections or values we do not have from our own copy. State kept (read in part).
