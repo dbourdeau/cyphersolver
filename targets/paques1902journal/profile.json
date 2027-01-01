@@ -1,0 +1,182 @@
+{
+ "schema_version": 1,
+ "target": "paques1902journal",
+ "title": "Pâques 1902. in Le Journal, 25 January 1902",
+ "documents": [
+  {
+   "id": "1902-01-25",
+   "read": "read",
+   "shelfmark": "BnF, Le Journal (Paris), Saturday 25 January 1902 (Onzième année, N° 3404), p. 8, Petite Correspondance, headed Pâques 1902. (bpt6k7626586h)",
+   "date": "25 January 1902",
+   "year": 1902,
+   "country": "France",
+   "language": "French",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 208,
+    "distinct": 21,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://gallica.bnf.fr/ark:/12148/bpt6k7626586h/f8.item",
+    "image_quality": "good",
+    "notes": "Verified letter-by-letter at 4x zoom against the native BnF Gallica scan (bpt6k7626586h f8; exact date Saturday 25 January 1902, N° 3404 verified on f1). Two line-end hyphens rejoined (r'-mgf, nyfmj-den); six printed compositor slips preserved verbatim."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "19-letter 1-to-1 monoalphabetic substitution over standard French spelling (word division kept).",
+  "symbol_kind": "letters",
+  "distinct_symbols": 19,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "random",
+  "word_division": "kept"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "found": "not found",
+   "used": false,
+   "where": "No earlier reading found in this repository, on Didier Müller's Le Figaro list, in open GitHub issues/PRs, or on the web. Previously logged as an unread OCR row (original_id = 10101) in research/audit_2026-12-13_french_shifts/review.tsv."
+  },
+  "attack": "ciphertext-only",
+  "inputs": [
+   "images",
+   "transcription",
+   "cleartext context"
+  ],
+  "human_role": "João Costa directed the scan verification, ciphertext-only key recovery, statistical controls, and packaging with Antigravity.",
+  "models": [
+   "Antigravity"
+  ],
+  "first_date": "2027-01-01",
+  "last_date": "2027-01-01"
+ },
+ "solution": [
+  {
+   "date": "2027-01-01",
+   "kind": "solver",
+   "what": "Recovered the 19-letter 1-to-1 non-Caesar monoalphabetic bijection from ciphertext-only and verified every printed character at 4x zoom against the native BnF Gallica scan (bpt6k7626586h f8; date verified on f1).",
+   "result": "worked",
+   "technique": [
+    "simulated annealing",
+    "language-model scoring"
+   ]
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "verification",
+   "what": "Deterministic replay (check.py, replay.py: 44/50 exact cipher tokens including 2 standard abbreviations, 201/205 mapped letters exact = 98.0%, 0 silent diffs, 0 unread holes) and statistical controls (control.py: Ctrl 1 z=+7.53 on fr-modern.o4.ns and z=+10.32 on fr-modern.o5.sp, 0/2000 beats; Ctrl 2 z=+23.44, 0/25 beats on fr-modern.o5.sp).",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "Single 19-letter 1-to-1 non-Caesar monoalphabetic bijection recovered from the 25 January 1902 notice alone reads 44 of 50 cipher words verbatim (201 of 205 mapped ciphertext letters, 98.0%) into connected standard French with 0 unread holes and a real Paris address (67 rue Laugier).",
+  "key_file": [
+   "key.json"
+  ],
+  "contribution": [
+   "key recovered",
+   "transcription"
+  ],
+  "fraction_read": 0.88,
+  "fraction_read_unit": "words",
+  "fraction_read_method": "measured",
+  "fraction_read_source": "44 of 50 cipher words exact (42 strict verbatim + 2 standard abbreviations dép(a)rt, List(o)n; 6 marked compositor-slip words; 201 of 205 mapped letters exact, 0 silent diffs, 0 unread holes) in transcription.txt and reading.md.",
+  "verification": [
+   "statistical test",
+   "matched control",
+   "historical consistency"
+  ],
+  "validation": {
+   "date": "2027-01-01",
+   "model": "fr-modern.o4.ns / fr-modern.o5.sp",
+   "file": "transcription.txt",
+   "tokens": 208,
+   "types": 19,
+   "tokens_per_type": 10.95,
+   "score": -2.5006,
+   "nulls": {
+    "random_key_o4_ns": {
+     "n": 2000,
+     "mean": -8.0816,
+     "sd": 0.7409,
+     "z": 7.53,
+     "p": 0.0
+    },
+    "random_key_o5_sp": {
+     "n": 2000,
+     "mean": -9.165,
+     "sd": 0.6651,
+     "z": 10.32,
+     "p": 0.0
+    },
+    "matched_gibberish_sa_o5_sp": {
+     "n": 25,
+     "mean": -5.5267,
+     "sd": 0.1377,
+     "max": -5.2102,
+     "z": 23.44,
+     "p": 0.0
+    }
+   },
+   "verdict": "pass",
+   "notes": "19-letter 1-to-1 bijection over 208 printed ciphertext letters (205 mapped, 3 typo-only letters r/y; 44/50 cipher words exact, 6 marked compositor slips, 0 silent diffs); real score o4.ns=-2.5006, o5.sp=-2.2997. Ctrl 1 (2000 random keys): o4.ns z=+7.53 (0/2000), o5.sp z=+10.32 (0/2000). Ctrl 2 (25 matched synthetic gibberish ciphertexts via SA on o5.sp): z=+23.44 (0/25)."
+  },
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "joaocpst-code",
+    "role": "new cipher with solution",
+    "date": "2027-01-01",
+    "source": "https://github.com/joaocpst-code",
+    "note": "4x BnF scan verification, ciphertext-only key recovery, reading, translation, and statistical controls, with Antigravity; CC BY 4.0 (data/docs) / MIT (scripts)."
+   }
+  ],
+  "gaps": [],
+  "texts": [
+   {
+    "doc": "1902-01-25",
+    "label": "25 January 1902",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "state": "read",
+    "language": "fr",
+    "cipher_words": 50,
+    "holes": 6,
+    "read_share": 0.88,
+    "clear_markup": "{}",
+    "summary": "The writer says he learned of the departure the day before yesterday through Liston, had an appointment with her that evening which she missed, will see her as soon as possible, asks his correspondent to write all intentions and ideas to 67 rue Laugier (Paris, 17th arr.), and closes with words of courage and devotion. A cleartext follow-up notice headed Pâques 1902. appears immediately below on the same page."
+   }
+  ],
+  "first_break": true
+ }
+}
