@@ -622,7 +622,7 @@ Five texts found and deciphered (Grec 1038, Grec 2228, Coislin 126, Supplément 
 ## BnF Arabe, Persan and Turc: catalogue terms (30 Nov 2026, re-run 25 Dec 2026, `sweep_2026-11-30_bnf_oriental`)
 
 - **Swept at catalogue level:** 17 transliterated and French cipher terms in Archives et manuscrits. The first run lost hits grouped under one heading; the re-run with the fixed `bnf_am.py` reads every hit and adds 13 Oriental rows. **0 candidates**, one more alphabet lead (Arabe 2595 ff. 136v-148v).
-- **Arabe, every page (Dec 2026, in progress):** about 6,560 of 7,128 volumes on Gallica scanned by detector and the flagged pages viewed; the unread finds were vetted on 30 Dec 2026 (`vetting_2026-12-30_bnf_arabe`): 4 entries (13164-13167), 1 lead (13168). The last volumes are still to do.
+- **Arabe, every page (23-31 Dec 2026, finished):** 7,127 digitised volumes, 1,459,534 pages, scored by image detectors and the best-scoring ones viewed; results at `docs/arabic-pages/`. The unread finds were vetted on 30 Dec 2026 (`vetting_2026-12-30_bnf_arabe`): 4 entries (13164-13167), 1 lead (13168); the last volumes added none. The detectors miss cipher in ordinary joined letters and some short or faint signs (they missed Arabe 63), so a page not flagged is not proof of none.
 - **Still unswept:** paging of Arabe 2680 ff. 16-47 and Arabe 2716 ff. 151v-167 (letter science, like Arabe 2698, whose index entry does not name its cipher page); the shelfmarks in 17 Vajda index rows that the adapter drops by rule.
 
 ## BnF Latin manuscripts, 10th to 13th century (25 Dec 2026, `sweep_2026-12-25_bnf_latin_pilot`)
