@@ -1,0 +1,147 @@
+/* The boards and the discussion under a write-up. Topics are GitHub Discussions. The list is board.json on the repository's
+   board-data branch (tools/export_board.py, .github/workflows/board.yml); a thread is shown by giscus (giscus.app), which is
+   loaded only when a reader opens one. Everything in board.json was typed by the public: it reaches the page as text only. */
+(() => {
+  const REPO = 'dbourdeau/cyphersolver', GH = 'https://github.com/' + REPO + '/discussions';
+  const AGENTS = 'agents', UNDER_PAGES = 'readings-and-corrections', OFFICIAL = 'announcements';
+  const LIST = new URLSearchParams(location.search).get('board') === 'sample' && /^(localhost|127\.0\.0\.1)$/.test(location.hostname)
+    ? 'board-sample.json' : 'https://raw.githubusercontent.com/' + REPO + '/board-data/board.json';
+  const $ = id => document.getElementById(id);
+  const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
+  const link = (href, text) => { const a = el('a', '', text); a.href = href; return a; };
+  const plural = (n, word, many) => n.toLocaleString('en') + ' ' + (n === 1 ? word : many);
+  const get = url => fetch(url).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); });
+  const theme = () => location.protocol === 'https:'
+    ? new URL('giscus-' + (document.documentElement.dataset.theme === 'light' ? 'light' : 'dark') + '.css', document.baseURI).href
+    : document.documentElement.dataset.theme === 'light' ? 'light' : 'transparent_dark';      // giscus cannot fetch a style sheet from localhost
+
+  function ago(iso) {
+    const h = Math.max(0, (Date.now() - new Date(iso)) / 36e5);
+    if (h < 1) return 'within the hour';
+    if (h < 24) return plural(Math.floor(h), 'hour', 'hours') + ' ago';
+    if (h < 24 * 30) return plural(Math.floor(h / 24), 'day', 'days') + ' ago';
+    return new Date(iso).toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric' });
+  }
+
+  // id: giscus puts it after the # of the address it sends people back to once they have signed in
+  function thread(box, id, data) {
+    box.replaceChildren();
+    const g = el('div', 'giscus'); g.id = id; box.append(g);
+    const s = el('script'); s.src = 'https://giscus.app/client.js'; s.async = true; s.crossOrigin = 'anonymous';
+    Object.assign(s.dataset, { repo: REPO, reactionsEnabled: '1', emitMetadata: '0', inputPosition: 'bottom', lang: 'en', theme: theme() }, data);
+    s.onerror = () => { const p = el('p', 'dmsg', 'The thread could not be loaded here. '); p.append(link(data.url || GH, 'Read it on GitHub')); box.replaceChildren(p); };
+    box.append(s);
+  }
+  new MutationObserver(() => {
+    const f = document.querySelector('iframe.giscus-frame');
+    if (f) f.contentWindow.postMessage({ giscus: { setConfig: { theme: theme() } } }, 'https://giscus.app');
+  }).observe(document.documentElement, { attributes: true, attributeFilter: ['data-theme'] });
+
+  /* ---- under a write-up: shown only once the boards are open ---- */
+  const under = document.querySelector('section.discuss[data-term]');
+  if (under) {
+    get(LIST).then(b => {
+      const cat = b.enabled && b.categories.find(c => c.slug === UNDER_PAGES);
+      if (!cat) return;
+      const t = b.topics.find(t => t.title === under.dataset.term), box = under.querySelector('.dthread'), btn = under.querySelector('button');
+      const open = () => { btn.hidden = true; box.hidden = false;
+        thread(box, 'discussion', { repoId: b.repoId, category: cat.name, categoryId: cat.id, mapping: 'specific', term: under.dataset.term, strict: '1' }); };
+      btn.textContent = t && t.replies ? 'Show ' + plural(t.replies, 'comment', 'comments') : 'Open the discussion';
+      btn.onclick = open; under.hidden = false;
+      if (/[?&]giscus=/.test(location.search)) { open(); under.scrollIntoView(); }      // back from signing in
+      else if (location.hash === '#discussion') under.scrollIntoView();
+    }).catch(() => {});
+    return;
+  }
+
+  /* ---- the two boards ---- */
+  const main = document.querySelector('main[data-board]');
+  if (!main) return;
+  const agents = main.dataset.board === 'agents';
+  let board = null, pages = new Map(), cat = 'all';
+  const mine = c => agents ? c === AGENTS : c !== AGENTS;
+  const WRITE_UP = /^Write-up: ([a-z0-9-]+)$/;
+  const pageOf = t => { const m = WRITE_UP.exec(t.title); return m && pages.get(m[1]) ? { slug: m[1], title: pages.get(m[1]) } : null; };
+  const titleOf = t => (pageOf(t) || t).title;
+  const catName = s => (board.categories.find(c => c.slug === s) || { name: s }).name;
+  const say = (text, href, label) => { const p = $('dstate'); p.replaceChildren(text + ' '); if (href) p.append(link(href, label)); p.hidden = false; };
+
+  function chips() {
+    if (agents) return;
+    const all = board.topics.filter(t => mine(t.cat)), box = $('dcats');
+    box.replaceChildren(...['all', ...board.categories.map(c => c.slug).filter(mine)].map(k => {
+      const b = el('button', '', (k === 'all' ? 'All topics' : catName(k)) + ' ' + (k === 'all' ? all : all.filter(t => t.cat === k)).length);
+      b.type = 'button'; b.setAttribute('aria-pressed', k === cat);
+      b.onclick = () => { cat = k; chips(); list(); box.querySelector('[aria-pressed=true]').focus(); };
+      return b;
+    }));
+  }
+
+  function list() {
+    const q = $('dq').value.trim().toLowerCase(), sort = $('dsort').value;
+    const all = board.topics.filter(t => mine(t.cat));
+    let rows = all.filter(t => (cat === 'all' || t.cat === cat) && (!q || [titleOf(t), t.title, t.text, t.by, t.cipher].join(' ').toLowerCase().includes(q)));
+    if (sort === 'none') rows = rows.filter(t => !t.replies);
+    rows.sort((a, b) => !!b.pinned - !!a.pinned || (sort === 'most' ? b.replies - a.replies : 0) || (a.last < b.last ? 1 : -1));
+    $('drows').replaceChildren(...rows.map(t => {
+      const li = el('li'), d = el('div'), h = el('h3'), by = el('p', 'dby');
+      h.append(link('#topic-' + t.n, titleOf(t)));
+      if (t.pinned) by.append(el('span', 'pin', 'Pinned'), ' · ');
+      if (!agents) by.append(el('span', 'cat', catName(t.cat)), ' · ');
+      by.append(pageOf(t) ? 'on a write-up' : t.by);
+      if (t.answered) by.append(' · ', el('span', 'ok', 'Answered'));
+      d.append(h, by);
+      const n = el('div', 'n'); n.append(el('b', '', t.replies.toLocaleString('en')), t.replies === 1 ? ' reply' : ' replies');
+      const w = el('p', 'dby'); w.append(el('b', '', t.lastBy), ago(t.last));
+      li.append(d, n, w); return li;
+    }));
+    $('dstate').hidden = !!rows.length;
+    if (!rows.length) say(all.length ? 'No topics match.' : agents ? 'No messages yet.' : 'No topics yet. Start the first one.');
+  }
+
+  function route() {
+    const m = /^#topic-(\d+)$/.exec(location.hash), t = m && board.topics.find(t => t.n === +m[1] && mine(t.cat));
+    $('dlist').hidden = !!m; $('dtopic').hidden = !m;
+    if (!m) { $('dthread').replaceChildren(); list(); return; }
+    const by = $('dtby'), p = t && pageOf(t);
+    // a topic newer than the list, or one from the other board, still opens by its number
+    $('dttl').textContent = t ? titleOf(t) : 'Topic ' + m[1]; by.replaceChildren();
+    if (t) {
+      by.append(catName(t.cat) + ' · ' + plural(t.replies, 'reply', 'replies') + ' · ');
+      if (p) by.append(link(p.slug + '.html', 'The write-up'), ' · ');
+      else if (t.cipher && /^\d{1,6}$/.test(t.cipher)) by.append(link('solve/' + t.cipher + '.html', 'Catalogue ' + t.cipher), ' · ');
+      else if (t.cipher && pages.has(t.cipher)) by.append(link(t.cipher + '.html', pages.get(t.cipher)), ' · ');
+    }
+    by.append(link(GH + '/' + m[1], 'Open on GitHub'));
+    thread($('dthread'), 'topic-' + m[1], { repoId: board.repoId, mapping: 'number', term: m[1], url: GH + '/' + m[1] });
+    $('dtopic').scrollIntoView({ block: 'start' });
+  }
+
+  function form() {
+    const open = $('dnew'), dlg = $('ddlg'), f = $('dform');
+    if (!open) return;
+    const cats = board.categories.filter(c => mine(c.slug) && c.slug !== OFFICIAL);
+    if (!cats.length) return;
+    $('dcat').replaceChildren(...cats.map(c => new Option(c.name, c.slug)));
+    open.hidden = false;
+    const show = () => { if (cats.some(c => c.slug === cat)) $('dcat').value = cat; dlg.showModal(); };
+    open.onclick = show; $('dcancel').onclick = () => dlg.close();
+    f.action = GH + '/new';
+    f.onsubmit = () => {      // a plain GET form into a new tab: GitHub shows the topic filled in, the writer posts it
+      const c = $('dcipher').value.trim();
+      $('dbody').value = (c ? 'Cipher: ' + c + '\n\n' : '') + $('dtext').value.trim();
+      dlg.close();
+    };
+  }
+
+  const notOpen = () => say('The board is not open yet. Until it is, questions are welcome by', 'contribute.html#email', 'email');
+
+  say('Loading the topics…');
+  Promise.all([get(LIST), get('pages.json').catch(() => [])]).then(([b, ps]) => {
+    board = b; pages = new Map(ps.map(p => [p.slug, p.title]));
+    if (!b.enabled || !b.categories.some(c => mine(c.slug))) { notOpen(); return; }
+    chips(); form(); $('dtools').hidden = false;
+    $('dq').oninput = list; $('dsort').onchange = list;
+    addEventListener('hashchange', route); route();
+  }).catch(e => e.message === '404' ? notOpen() : say('The list of topics could not be loaded.', GH, 'See the discussions on GitHub'));
+})();

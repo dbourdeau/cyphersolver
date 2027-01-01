@@ -76,7 +76,7 @@ GENERATED = [
     r'<!-- cattop:start -->.*?<!-- cattop:end -->\n?', r'<!-- start:start -->.*?<!-- start:end -->\n?', r'<!-- board:start -->.*?<!-- board:end -->\n?', r'<!-- sponsors:start -->.*?<!-- sponsors:end -->',
     r'(?<=<span data-ib=")\w+">[\d,]+(?=</span>)',      # iceberg.html: the live counts (iceberg_counts)
     r'<!-- press:start -->.*?<!-- press:end -->\n?', r'<!-- help:start -->.*?<!-- help:end -->\n?', r'<!-- browse:start -->.*?<!-- browse:end -->\n?', r' data-mirror',
-    r'<!-- historian:start -->.*?<!-- historian:end -->\n?',
+    r'<!-- historian:start -->.*?<!-- historian:end -->\n?', r'<!-- discuss:start -->.*?<!-- discuss:end -->\n?',
     r'<!-- lasry:start -->.*?<!-- lasry:end -->\n?',
     r'\n?<p class="outcome">.*?</p><!-- /outcome -->',
     r'\n?<p class="credits">.*?</p><!-- /credits -->', r'<!-- contrib:start -->.*?<!-- contrib:end -->\n?',
@@ -589,6 +589,7 @@ def nav_html(current):
         f'    <a class="navcat" href="catalogue.html"{cur("catalogue")}><span class="ncpre">Unsolved </span>catalogue<span class="sticker" aria-hidden="true"><span><b>Help<br>Solve!</b></span></span></a>\n'
         f'    <a class="navcat" href="further.html"{cur("further")}>Read further<span class="sticker alt" aria-hidden="true"><span><b>Finish<br>It!</b></span></span></a>\n'
         f'    <a class="navcat" href="archives.html"{cur("archives") or cur("coverage")}>To the archive<span class="sticker arc" aria-hidden="true"><span><b>Go<br>Look!</b></span></span></a>\n'
+        f'    <a href="discuss.html"{cur("discuss") or cur("agent-board")}>Discussion</a>\n'
         f'    <a href="contributors.html"{cur("contributors")}>Contributors</a>\n'
         f'    <a class="navsupport" href="support.html"{cur("support")}>Support</a>\n'
         f'    <button class="searchbtn" type="button" aria-label="Search the site" aria-keyshortcuts="/ Control+K"><svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><circle cx="6.8" cy="6.8" r="5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M10.5 10.5L15 15" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><span>Search</span><kbd>/</kbd></button>\n'
@@ -1523,7 +1524,7 @@ def browse_html():
 # The larger of them keep their rules in a sheet of their own, docs/pg-<slug>.css, linked after style.css on that page
 # alone (slug -> a hash of the file); the rest, and pg-solve, stay in style.css.
 PAGE_CSS = {f.stem[3:]: hashlib.sha1(f.read_bytes().replace(b'\r\n', b'\n')).hexdigest()[:8] for f in sorted(HERE.glob('pg-*.css'))}
-PAGE_STYLED = {'historians', 'top25', 'archives', 'coverage', 'atlas', 'catalogue', 'further', 'goldbar', 'highlights', 'huangxing', 'keys', 'key-evolution', 'roosevelt', 'secret', 'sunintercepts', 'sunyatsen', 'iceberg', 'sponsors', 'support', 'voynich-replicas'}
+PAGE_STYLED = {'historians', 'top25', 'archives', 'coverage', 'atlas', 'catalogue', 'further', 'goldbar', 'highlights', 'huangxing', 'keys', 'key-evolution', 'roosevelt', 'secret', 'sunintercepts', 'sunyatsen', 'iceberg', 'sponsors', 'support', 'voynich-replicas', 'discuss', 'agent-board'}
 SHARED_INLINE = ('.why', '.w-yes', '.w-no', '.w-lang', '.w-otp', '.w-short', '.w-fake', '.w-open', '.item', '.item h3', '.item .meta2', '.ct', '.callout', '.callout h3', '.tw')
 
 def credit_figures(s):
@@ -1610,6 +1611,20 @@ TITLE_CIPHER_WORD = re.compile(r'cipher|cypher|crypt|\bcod(?:e|es|ed|ebook|ebook
 TITLE_BARE_STATUS = re.compile(r'(?:read|attempted|not read|already (?:read|in print))\b[^|]{0,60}', re.I)   # replaced by the badge
 TITLE_KEY_STATUS = re.compile(r'(?:key|external key|known key)\b', re.I)       # says how the key was had: kept, "cipher" put before it
 TITLE_DASH = re.compile(r'\s+(?:—|&mdash;|–|&ndash;)\s+')
+
+# The write-ups with a discussion at their foot (discuss.js), a few to begin with (1 Jan 2027). The thread is the GitHub
+# discussion titled "Write-up: <slug>", opened by the first comment; the section stays hidden until the boards are open.
+DISCUSSED = ('tremais1759', 'ljs455', 'stockholm1918')
+def stamped(name):
+    """A file's name with a hash of its content, so an edit reaches browsers."""
+    return f'{name}?v={hashlib.sha1((HERE / name).read_bytes().replace(b"\r\n", b"\n")).hexdigest()[:8]}'
+def discuss_html(slug):
+    if slug not in DISCUSSED: return ''
+    return (f'<!-- discuss:start -->\n<link rel="stylesheet" href="{stamped("discuss.css")}">\n'
+            f'<section class="discuss" data-term="Write-up: {slug}" aria-labelledby="discussion-h" hidden>\n<h2 id="discussion-h">Discussion</h2>\n'
+            '<p>Ask about this page or add what you know. Comments are not checked; a correction goes <a href="contribute.html#send">through Contribute</a>.</p>\n'
+            '<button type="button" class="dbtn">Open the discussion</button>\n<div class="dthread" hidden></div>\n</section>\n'
+            f'<script src="{stamped("discuss.js")}" defer></script>\n<!-- discuss:end -->\n')
 
 def write_up_title(page, own):
     """The <title> the build writes for a write-up whose own title is `own`; `own` itself when nothing is to be added."""
@@ -1811,6 +1826,7 @@ def process(path):
     if s.startswith('﻿'): s = s[1:]
     s = OP.unwrap(s)
     rec = page_dates(slug, s)
+    s = re.sub(r'<!-- discuss:start -->.*?<!-- discuss:end -->\n?', '', s, flags=re.S)      # put back last, outside the contents strip
     page = next((p for p in PAGES if p['slug'] == slug), None)
     if page and '<section class="hero">' not in s:
         print(f'  note: {slug}.html has no hero section (kicker, title, byline); every write-up has one')
@@ -2006,6 +2022,8 @@ def process(path):
     s = re.sub(r'<!-- cite:start -->.*?<!-- cite:end -->\n?', '', s, flags=re.S)
     if page and '</main>' in s: s = s.replace('</main>', cite_html(page, rec) + '</main>', 1)
     s = head_tags(slug, s, page, rec)
+    if slug in DISCUSSED: s = s.replace('</main>', discuss_html(slug) + '</main>', 1)
+    s = re.sub(r'(?<=["])(discuss\.(?:js|css))(?:\?[^"]*)?(?=")', lambda m: stamped(m.group(1)), s)
     if page and slug not in SURVEYS: s = OP.wrap(s, page, IMAGES.get(slug))
     s = IMG.annotate(s)
     s = protect_text(s)
