@@ -113,7 +113,7 @@
       "what": "Retained complete-looking words whose letters come from contiguous, non-doubtful A/B signs.",
       "result": "partial"
     },
-    {"date": "2026-12-31", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 2027 tokens, 133 types, es-golden-age order 4: reading -2.114 per letter; random keys -4.113 (z 13.2); key annealed onto shuffled ciphertext best -2.693 (mean -2.711, z 38.7); annealer on the real text -2.535. Verdict: pass.", "result": "worked"},
+    {"date": "2027-01-01", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 2030 tokens, 145 types, es-golden-age order 4: reading -2.084 per letter; random keys -3.616 (z 11.5); key annealed onto shuffled ciphertext best -2.441 (mean -2.48, z 13.9); annealer on the real text -2.416. Verdict: pass.", "result": "worked"},
     {
       "date": "2026-12-11",
       "kind": "reading",
@@ -146,7 +146,7 @@
     }
   ],
   "outcome": {
-    "validation": {"date": "2026-12-31", "model": "es-golden-age", "file": "validation.tsv", "tokens": 2027, "types": 133, "tokens_per_type": 15.24, "score": -2.114, "nulls": {"random keys": {"n": 200, "mean": -4.113, "sd": 0.152, "max": -3.641, "z": 13.2, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -2.711, "sd": 0.015, "max": -2.693, "z": 38.7, "p": 0.1429}}, "power": -2.535, "verdict": "pass", "notes": "claimed per-occurrence score -2.114; polyphony 0.0; 500 unread tokens left out; annealer on the real text from random keys reached -2.535"},
+    "validation": {"date": "2027-01-01", "model": "es-golden-age", "file": "validation.tsv", "tokens": 2030, "types": 145, "tokens_per_type": 14.0, "score": -2.084, "nulls": {"random keys": {"n": 200, "mean": -3.616, "sd": 0.133, "max": -3.343, "z": 11.5, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -2.48, "sd": 0.029, "max": -2.441, "z": 13.9, "p": 0.1429}}, "power": -2.416, "verdict": "pass", "notes": "claimed per-occurrence score -2.084; polyphony 0.0; 615 unread tokens left out; annealer on the real text from random keys reached -2.416"},
     "class": "read",
     "key": "partial",
     "method": "key recovered from ciphertext-only",
