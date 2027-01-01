@@ -1,0 +1,9 @@
+# Champagney to the Constable of Castile, Dole, 29 September 1595 (BNE Mss/776 ff. 138r-139r): English
+
+Translation by Carlos Ortega (coforfe) with Claude, issue #5978, CC BY 4.0; brackets put in line with the count by the maintainers. **Bold** = in cipher. […] = not read. [.0.], [.33.], [.79.] = numbers for names.
+
+First passage: There is also some rivalry over the arrival of the said count, and people suspect certain preparations that seem to be showing **on the part [of] [.0.], and even in the town of [.33.]**, as I am told by **[some] discourses that have [already] passed […]**; and Monsieur de la Villeneuve would not want to be the occasion for these lords to fall out over who commands…
+
+Second passage: …and they speak more freely than is proper, **[even] about the authority [that] [.79.] may have in this [country], and its people.** To meet all this it would be very useful for Your Excellency to have letters from the King to the Count of Champlitte, the Parlement and the Chamber of Accounts here…
+
+Third passage: The Count of Varras also writes to Monsieur de la Villeneuve to gather saltpetre wherever he can, **which […] is also because, [by way] of [.0.], [some] […] [are profiting].** Though, as I have pointed out to Your Excellency, this is purely a matter of finance, and I will put right this abuse and many others if the King writes to me plainly to do it…

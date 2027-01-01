@@ -1,0 +1,226 @@
+{
+ "schema_version": 1,
+ "target": "sessa1593/fuentes1595",
+ "title": "Philip II to the Count of Fuentes, San Lorenzo, 17 September 1595 (BNE Mss/775 ff. 565r-v and 570r)",
+ "documents": [
+  {
+   "id": "1595-09-17",
+   "read": "read",
+   "shelfmark": "Madrid, Biblioteca Nacional de España, Mss/775, ff. 565r-v and 570r",
+   "date": "17 September 1595",
+   "year": 1595,
+   "country": "Spain",
+   "route": "San Lorenzo -> Low Countries",
+   "places": {
+    "from": "San Lorenzo",
+    "to": "Low Countries"
+   },
+   "language": "Spanish",
+   "pages": 3,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false
+   },
+   "length": {
+    "tokens": 322,
+    "distinct": 158,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "BNE viewer, by the contributor",
+    "image_quality": "good",
+    "notes": "Copied by the contributor's model in the library's viewer and looked at again in the doubtful places; no blind second copy. Not compared with the images in the review; no person has checked it. Tokens: signs by decode.py; distinct: the file as a whole."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "syllabic",
+   "homophonic",
+   "nomenclator"
+  ],
+  "summary": "The office cipher of 1592-1593: a number for each syllable, in rows of five, with marks for a final letter; signs for letters; short letter codes for words, in alphabetical order by their last letter.",
+  "symbol_kind": "digits and letters",
+  "diacritics": {
+   "used": true
+  },
+  "word_division": "none",
+  "distinct_symbols": 158,
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "kinds": [
+    "common words",
+    "titles"
+   ]
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "partly alphabetical"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "No earlier reading found by the contributor; the library's printed inventory says only that the letter goes on in cipher.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "published key",
+   "sibling key"
+  ],
+  "attack": "published key",
+  "human_role": "Carlos Ortega (coforfe) directed the work. No person has checked the signs or the readings.",
+  "tools": [
+   "programs of the contributor, not run in the review",
+   "decode.py (maintainers)"
+  ],
+  "models": [
+   "Claude, run by Carlos Ortega"
+  ],
+  "first_date": "2027-01-01",
+  "last_date": "2027-01-01"
+ },
+ "solution": [
+  {
+   "date": "2027-01-01",
+   "kind": "transcription",
+   "what": "The cipher lines of ff. 565r-v and 570r copied from the library's viewer.",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "sibling key",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Brice Dudout's table of the Binasco letters (targets/binasco1592) applied; it gives running Spanish from the first line.",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "reading",
+   "technique": [
+    "contextual inference",
+    "key-structure hypothesis"
+   ],
+   "what": "New code words from the sense and the alphabetical order of the codes: ner necessario, tur oficio, xur para que, Se como, and others seen once.",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "The sheet of the time (BnF fr. 3995 f. 97, ../key92.tsv) compared afterwards: seven words found from the sense stand there with the same value (contributor's record).",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Maintainers' count: the signs and the key give the reading in every word; 162 of 194 words are whole. The value nh = el, known from this letter only, is not counted.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read",
+  "first_break": false,
+  "key": "recovered",
+  "codes_open": {
+   "open": 7,
+   "total": 158
+  },
+  "method": "read with known key",
+  "method_basis": "The key is the office cipher of 1592-1593, of which the sheet of the time survives (BnF fr. 3995 f. 97). The contributor used the table that Brice Dudout had rebuilt from the Binasco letters.",
+  "key_evidence": "The sheet of the time. With the sheet's and Dudout's values alone 155 of 194 words are whole (79.9%).",
+  "contribution": [
+   "transcription",
+   "key extended or corrected"
+  ],
+  "fraction_read": 0.835,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "162 of 194 cipher words (decode.py, words.tsv); slips of the clerk, signs in the binding, codes known from this letter alone and doubtful words are holes.",
+  "verification": [
+   "key confirms",
+   "historical consistency"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "coforfe",
+    "role": "new cipher with solution",
+    "note": "Transcription, reading, translation and new code words, with Claude; CC BY 4.0. Issue #5975.",
+    "date": "2027-01-01",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5975"
+   },
+   {
+    "who": "dudout",
+    "role": "key or decipherment used",
+    "note": "His table of the same cipher, from the Binasco letters, was the starting point; the alphabetical order of the codes is his idea.",
+    "source": "https://github.com/dbourdeau/cyphersolver/tree/main/targets/binasco1592"
+   },
+   {
+    "who": "tomokiyo",
+    "role": "key or decipherment used",
+    "note": "Published the syllables of this cipher (Spanish Cipher, 1592-1593).",
+    "source": "http://cryptiana.web.fc2.com/code/spanish3.htm"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "codes xi, des, cu, xil, xul, 94 and 95 with a T below",
+    "blocker": "open-codes"
+   },
+   {
+    "item": "signs in the binding and slips of the clerk",
+    "blocker": "illegible",
+    "detail": "a look at the image could settle some slips"
+   },
+   {
+    "item": "hor: dicho on the sheet, mismo by the sense",
+    "blocker": "open-codes"
+   }
+  ],
+  "key_file": "key.tsv",
+  "texts": [
+   {
+    "doc": "1595-09-17",
+    "label": "Philip II to the Count of Fuentes, 17 September 1595",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "es",
+    "state": "read",
+    "read_share": 0.835,
+    "cipher_words": 194,
+    "holes": 32,
+    "floor_used": false,
+    "summary": "The king wants the Swiss kept in play so that the County and Duchy of Burgundy are neutral. Mayenne will make a bad end of his constancy. Fuentes must hold him, and make him see the danger of trusting Henry IV, whom he has offended.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5975 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2027-01-01",
+     "note": "Running sentences on the Swiss neutrality and on Mayenne, with scattered holes; the last clause is broken by three unread codes."
+    }
+   }
+  ],
+  "notes": "No image in the repository. Contributor's repository: https://github.com/coforfe/carta-fuentes-1595. The same key as targets/sessa1593 and targets/binasco1592."
+ }
+}
