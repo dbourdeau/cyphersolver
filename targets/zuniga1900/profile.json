@@ -40,7 +40,7 @@
   },
   {
    "id": "15106",
-   "read": "not read",
+   "read": "read in part",
    "shelfmark": "Mexico City, CEHM-Carso, Fondo CDLIV (Colección José Y. Limantour), CDLIV.2a.1900.2.15106",
    "date": "12 March 1900",
    "year": 1900,
@@ -740,6 +740,12 @@
    "kind": "verification",
    "what": "Dates checked again on the images for all pieces of the folder: 15123 is of 13 June 1900 (the profile had 4 May). The clear pieces 15102, 15103, 15104, 15118 and 15124 opened: no key table.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "literature search",
+   "what": "George Lasry's requests of 31 December 2026 (research/ww1ciphers_lasry_2026-12-31/requests.md): 1 record(s) of this target copied into ww1ciphers_lasry.md with their credit lines and measured against our own decryption where we have one.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -807,6 +813,14 @@
     "role": "transcription",
     "note": "The cipher groups and period decipherments, and the key rebuilt from them, with Claude agents (Opus 5.6).",
     "date": "2026-12-23"
+   },
+   {
+    "who": "lasry",
+    "role": "solution",
+    "date": "2026-12",
+    "covers": "ww1ciphers readings, requests of 31 Dec 2026",
+    "source": "https://www.ww1ciphers.com/m/4439",
+    "note": "First or fuller readings on the WWI Cipher Repository of 1 message(s): Y. G. Zúñiga to Vicente Luengas, Finance Ministry, 12 March 1900 (https://www.ww1ciphers.com/m/4439): \"Modern decryption by Brice Dudout ([Cyphersolver zuniga1900]), December 2026; reading revised by George Lasry, December 2026\". Copied into ww1ciphers_lasry.md; our counts are not raised by them unless a document says so."
    }
   ],
   "key_file": "key_zuniga.tsv",
@@ -838,16 +852,24 @@
     "label": "Zúñiga to Luengas, 12 March 1900",
     "transcription": "transcription.txt",
     "decryption": "texts/decryption_zuniga.txt",
-    "reading": "texts/15106_reading.md",
-    "translation": "texts/15106_translation.md",
+    "reading": "ww1ciphers_lasry_texts/15106_reading.md",
+    "translation": "ww1ciphers_lasry_texts/15106_translation.md",
     "language": "es",
-    "state": "decoded, not read",
-    "read_share": 0.736,
+    "state": "read in part",
+    "read_share": 0.868,
     "cipher_words": 53,
-    "holes": 14,
+    "holes": 7,
     "cipher_markup": "⟦⟧",
     "summary": "Threads of the Oxtutla crime have been caught; the State Government told it otherwise.",
-    "note": "Test failed. Not counted as read."
+    "note": "Test failed. Not counted as read. State and counts of 31 December 2026, after George Lasry's reading (https://www.ww1ciphers.com/m/4439) was compared with our decryption: before, decoded, not read, 0.736; the earlier reading stays in texts/15106_reading.md.",
+    "reading_review": {
+     "grade": "B",
+     "by": "Claude Opus 5.6 (AI agent, for the maintainers); not a person",
+     "date": "2026-12-31",
+     "reader_kind": "model",
+     "independent": false,
+     "note": "Read as sentences: George Lasry's text with every word that our decryption does not give letter for letter in brackets; 46 of 53 stand. The sense holds around the holes."
+    }
    },
    {
     "doc": "15125",
@@ -879,7 +901,13 @@
     "holes": 2,
     "cipher_markup": "⟦⟧",
     "summary": "Working men who are not tied up in politics call for it.",
-    "reading_review": {"grade": "B", "by": "PR review of #3345 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-23", "note": "One sentence of page 2, connected with the period decipherment around it; 16 of 18 cipher words, one slip (política) and one group open. Image 15127 p. 2 opened: the numbers of the sentence agree with the transcription."},
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #3345 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-23",
+     "note": "One sentence of page 2, connected with the period decipherment around it; 16 of 18 cipher words, one slip (política) and one group open. Image 15127 p. 2 opened: the numbers of the sentence agree with the transcription."
+    },
     "note": "Read under the short-text floor (README Conventions): 18 cipher words, 2 holes ({política}, a slip corrected; one group that gives no sense). One sentence of page 2; the rest is in period_clear.txt. No reading_review: it is for the reviewer.",
     "floor_used": true
    },

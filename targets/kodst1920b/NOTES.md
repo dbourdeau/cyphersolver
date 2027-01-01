@@ -1,6 +1,6 @@
 # kodst1920b: 113 Additional Polish General Staff Kod St I Telegrams (January–December 1920, CAW-WBH I.301.8.640 & I.301.8.652)
 
-Status: read in part (`3696 / 6906 = 53.5%` exact words under the `targets/kodst1920/replay.py` space-separated word-count rule across 113 dispatches, including 20 verified values of George Lasry in `6735`: `0` read with short-text floor, `92` read in part, `21` decoded, not read; `0.0%` unmarked differences on `docs/_replay.py kodst1920b --check`).
+Status: read in part (3,903 of 6,816 words, 57.3%, by the word count of `replay.py` across 113 dispatches: `97` read in part, `16` decoded, not read; `docs/_replay.py kodst1920b --check` finds no unmarked difference). Counts of 31 December 2026, after George Lasry's fuller readings of 25 dispatches were adopted (last section).
 
 ## 1. Scope and Consolidation
 
@@ -60,3 +60,43 @@ Checked his reading of catalogue `6735` (ww1ciphers m/2145) unit by unit against
   `6735` only (`replay.py` overlay from `lasry_verification.tsv`); `key.tsv` is unchanged, and the other dispatches
   where the same units occur were not re-read.
 - Target: 3684 / 6912 (0.533) -> 3696 / 6906 (0.535). Class unchanged (read in part).
+
+## George Lasry's fuller readings (31 December 2026)
+
+He asked us to take his fuller readings of these telegrams (George Lasry's requests of 31 December 2026 (research/ww1ciphers_lasry_2026-12-31/requests.md)). Each was matched to our document by its code units. His running text is now the reading; our earlier one is kept below it in the same file. A word counts as read only when every letter comes from `key.tsv` or from a value that he also reads in a second, different telegram, and the reading agrees with the key output on `docs/_replay.py`; every other word is in square brackets. The second-telegram test shows that a value fits more than one context. It is weaker than a clear text, since both contexts come from the same table of his. `lasry_verification.tsv` lists each value; `key.tsv` is unchanged. 28 value(s) that stand in one telegram only are marked plausible and not counted.
+
+At 60% or more but still decoded, not read: 7028 (three of its four sentences break at a hole).
+
+| Telegram | Request | ww1ciphers | Words before | Words now | State |
+|---|---|---|---:|---:|---|
+| 6498 | R093 | [m/1746](https://www.ww1ciphers.com/m/1746) | 21 / 40 | 22 / 38 (0.579) | read in part |
+| 6565 | R099 | [m/1841](https://www.ww1ciphers.com/m/1841) | 25 / 55 | 27 / 51 (0.529) | decoded, not read |
+| 6734 | R121 | [m/2144](https://www.ww1ciphers.com/m/2144) | 85 / 150 | 107 / 142 (0.754) | read in part |
+| 6741 | R122 | [m/2158](https://www.ww1ciphers.com/m/2158) | 45 / 88 | 56 / 84 (0.667) | read in part |
+| 6727 | R125 | [m/2125](https://www.ww1ciphers.com/m/2125) | 48 / 85 | 56 / 79 (0.709) | read in part |
+| 6755 | R126 | [m/2187](https://www.ww1ciphers.com/m/2187) | 65 / 141 | 82 / 127 (0.646) | read in part (was decoded, not read) |
+| 6793 | R127 | [m/2202](https://www.ww1ciphers.com/m/2202) | 50 / 107 | 62 / 112 (0.554) | decoded, not read |
+| 6803 | R129 | [m/2235](https://www.ww1ciphers.com/m/2235) | 16 / 32 | 21 / 41 (0.512) | decoded, not read |
+| 6848 | R130 | [m/2291](https://www.ww1ciphers.com/m/2291) | 21 / 53 | 26 / 47 (0.553) | decoded, not read |
+| 6438 | R131 | [m/1603](https://www.ww1ciphers.com/m/1603) | 59 / 94 | 61 / 92 (0.663) | read in part |
+| 7028 | R132 | [m/1642](https://www.ww1ciphers.com/m/1642) | 21 / 46 | 25 / 41 (0.610) | decoded, not read |
+| 7059 | R133 | [m/1656](https://www.ww1ciphers.com/m/1656) | 55 / 103 | 58 / 104 (0.558) | read in part |
+| 7062 | R134 | [m/1663](https://www.ww1ciphers.com/m/1663) | 52 / 99 | 65 / 96 (0.677) | read in part |
+| 6586 | R135 | [m/1741](https://www.ww1ciphers.com/m/1741) | 44 / 78 | 47 / 76 (0.618) | read in part |
+| 6507 | R136 | [m/1763](https://www.ww1ciphers.com/m/1763) | 55 / 123 | 69 / 101 (0.683) | read in part (was decoded, not read) |
+| 6513 | R137 | [m/1776](https://www.ww1ciphers.com/m/1776) | 13 / 23 | 14 / 22 (0.636) | read in part |
+| 6552 | R138 | [m/1806](https://www.ww1ciphers.com/m/1806) | 15 / 38 | 23 / 39 (0.590) | decoded, not read |
+| 6561 | R140 | [m/1831](https://www.ww1ciphers.com/m/1831) | 14 / 29 | 16 / 29 (0.552) | read in part |
+| 6582 | R141 | [m/1881](https://www.ww1ciphers.com/m/1881) | 90 / 170 | 111 / 163 (0.681) | read in part |
+| 6664 | R142 | [m/1915](https://www.ww1ciphers.com/m/1915) | 16 / 38 | 21 / 35 (0.600) | read in part (was decoded, not read) |
+| 6667 | R143 | [m/1920](https://www.ww1ciphers.com/m/1920) | 76 / 153 | 101 / 150 (0.673) | read in part (was decoded, not read) |
+| 6383 | R144 | [m/1517](https://www.ww1ciphers.com/m/1517) | 25 / 44 | 26 / 42 (0.619) | read in part |
+| 6256 | R146 | [m/1344](https://www.ww1ciphers.com/m/1344) | 56 / 105 | 59 / 103 (0.573) | read in part |
+| 6422 | R147 | [m/1464](https://www.ww1ciphers.com/m/1464) | 27 / 66 | 37 / 61 (0.607) | read in part (was decoded, not read) |
+| 6421 | R148 | [m/1463](https://www.ww1ciphers.com/m/1463) | 66 / 130 | 75 / 125 (0.600) | read in part |
+
+The requests for his other Kod St I telegrams that raised nothing by this count, and the reason for each, are in `research/ww1ciphers_lasry_2026-12-31/ledger.md`.
+
+## More messages from George Lasry's requests of 31 December 2026
+
+The 181 Kod St I telegrams of that list that neither this folder nor its sibling holds are in [targets/kodst1920c](../kodst1920c/NOTES.md), in George Lasry's reading, with every value compared with `targets/kodst1920/key.tsv`. They are not counted here.

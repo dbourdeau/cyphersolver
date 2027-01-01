@@ -236,3 +236,9 @@ The words are cut from the readings, not from a word ledger, so a run whose read
 **AI disclosure.** Jacob Houtrouw directed the original transcription and pilot with Claude models, as detailed in section 6 of his notes. Craig Vander Galien directed the extension. Google Gemini assisted with the key and predictions. OpenAI Codex checked the images, scored the predictions, reviewed the readings and prepared the files. All model reviews were internal. Maintainer review is pending. Feng-Yi (Hamilton) Wang made the 1889–1909 extension with an AI coding agent. The maintainers' agent (Claude Opus 5.5) wrote the strict count and this section.
 
 From the repository root run `python3 targets/diaz1886/replay.py` to check every word, the bilingual gap counts, the literal output, the validator input and the original November manifest. Run `python3 docs/_replay.py diaz1886 --check` for the repository comparison. Both replay the state of 14 December. The units are the editorial word spans. The 46 spans with no complete key value remain in the strict count. For the prediction test run `python3 targets/diaz1886/test/score.py --null`.
+
+## Readings on ww1ciphers.com, from George Lasry's requests of 31 December 2026
+
+His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2026-12-31/measure.py`.
+
+- [Porfirio Díaz to Bernardo Reyes, October 1909](https://www.ww1ciphers.com/m/3442) (his count: 32 of 34 (deciphered)). Not held here before. His reading, copied; it is not replayed here, not a document of profile.json and not in our counts.

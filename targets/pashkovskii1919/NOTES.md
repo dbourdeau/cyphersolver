@@ -116,3 +116,9 @@ TsDAHOU, Kyiv, provides the scans. Daniel Bourdeau identified the leaf for the c
 Google Gemini found the key and proposed the first reading. OpenAI Codex transcribed the leaf again, reviewed the reading, reproduced the tests and prepared the files and translation. All model reviews were internal. Craig Vander Galien takes responsibility for the submission.
 
 Human review: Craig Vander Galien reviewed this reading.
+
+## Readings on ww1ciphers.com, from George Lasry's requests of 31 December 2026
+
+His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2026-12-31/measure.py`.
+
+- [P. Pashkovskii to Rozan and Drobin, 1919](https://www.ww1ciphers.com/m/4294) (his count: 238 of 238 (deciphered)). 98% of his words stand without brackets; our key on our transcription gives 71% letter for letter. This folder counts words in its own words.tsv, where a word on a rare or probable cell is a hole, and its replay holds the profile to that count. State kept.

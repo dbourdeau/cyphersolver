@@ -102,3 +102,10 @@ Not part of this reading: telegrams 354, 368/369 and 1235 of June-July 1918 (sam
   compared for the groups with no value (see the gaps)
 - [x] key-rebuild - both letter tables recovered (25 letters each)
 - [ ] retry - the lines of b with a dropped or added letter (3, 4, 10, 12, 19) were not tried at each position of the slip
+
+## Readings on ww1ciphers.com, from George Lasry's requests of 31 December 2026
+
+His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2026-12-31/measure.py`.
+
+- [Persian minister, Berlin, to Persian chargé d’affaires, Petrograd, 3 July 1918](https://www.ww1ciphers.com/m/12078) (his count: 13 of 42 (partially deciphered)). Not held here before. His reading, copied; it is not replayed here, not a document of profile.json and not in our counts.
+- [Mohamed Ali, Persian chargé d'affaires, Moscow, to Persian minister, Berlin, for Teheran, 2 June 1921](https://www.ww1ciphers.com/m/9563) (his count: 88 of 288 (partially deciphered)). Not held here before. His reading, copied; it is not replayed here, not a document of profile.json and not in our counts.

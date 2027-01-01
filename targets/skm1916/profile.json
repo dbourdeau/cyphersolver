@@ -1,0 +1,169 @@
+{
+ "schema_version": 1,
+ "target": "skm1916",
+ "title": "Wireless message of a German torpedo boat in the Signalbuch der Kaiserlichen Marine, 5 November 1916",
+ "documents": [
+  {
+   "id": "m8264",
+   "read": "read",
+   "shelfmark": "NARA, RG 242, T1022, roll 411, frame 0727",
+   "date": "5 November 1916, 6.58 p.m.",
+   "year": 1916,
+   "country": "Germany",
+   "route": "Call sign dx -> Call sign ov",
+   "language": "German",
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "separate collection"
+    ]
+   },
+   "length": {
+    "tokens": 14,
+    "distinct": 14,
+    "unit": "code groups",
+    "measured": true,
+    "file": "texts/m8264_cipher.txt"
+   },
+   "transcription": {
+    "by": "published",
+    "source": "https://www.ww1ciphers.com/m/8264",
+    "notes": "Copied from ww1ciphers.com; not compared with the archive image here."
+   },
+   "places": {
+    "from": "Call sign dx",
+    "to": "Call sign ov"
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "code"
+  ],
+  "summary": "Three-letter groups (Latin and Greek letters) of the Signalbuch der Kaiserlichen Marine under the key γα; the meanings stand for whole signal phrases, numbers and compass courses.",
+  "symbol_kind": "letters",
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": true,
+   "kinds": [
+    "phrases",
+    "common words"
+   ]
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "random",
+  "word_division": "none",
+  "distinct_symbols": 14
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "online",
+   "found": "before attempt",
+   "used": true,
+   "where": "War diary of 1916 and ww1ciphers.com m/8264"
+  },
+  "inputs": [
+   "published reading"
+  ],
+  "attack": "none",
+  "human_role": "Daniel Bourdeau forwarded the list of George Lasry; no person has checked this copy.",
+  "tools": [
+   "research/ww1ciphers_lasry_2026-12-31 (Python scripts)"
+  ],
+  "models": [
+   "Claude Opus 5.6 (claude-opus-5-6)"
+  ],
+  "sessions": 1,
+  "first_date": "2026-12-31",
+  "last_date": "2026-12-31"
+ },
+ "solution": [
+  {
+   "date": "2026-12-31",
+   "kind": "literature search",
+   "what": "George Lasry's requests of 31 December 2026 (research/ww1ciphers_lasry_2026-12-31/requests.md): 1 message(s) copied from the ww1ciphers.com records in the list, with transcription, groups, reading, translation and credit line.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "verification",
+   "what": "Not replayed: the signal book is not held here.",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "class": "read",
+  "key": "partial",
+  "method": "read from existing decipherment",
+  "method_basis": "The clear text stands in the war diary of the time; the groups were set against it on ww1ciphers.com. The signal book was not used here.",
+  "first_break": false,
+  "contribution": [
+   "none"
+  ],
+  "provenance": "contributed",
+  "verification": [
+   "independent clear copy"
+  ],
+  "fraction_read": 1.0,
+  "fraction_read_unit": "words",
+  "fraction_read_method": "measured",
+  "fraction_read_source": "18 of 18 words stand without brackets (outcome.texts, research/ww1ciphers_lasry_2026-12-31/new_targets.py).",
+  "credits": [
+   {
+    "who": "contemporary",
+    "role": "prior solution",
+    "date": "1916",
+    "source": "NARA, RG 242, T1022, roll 411, frame 0673",
+    "note": "Clear text in the war diary of the II. Führer der Torpedobootsstreitkräfte."
+   },
+   {
+    "who": "bourdeau",
+    "role": "identification",
+    "date": "2026-12-22",
+    "source": "https://www.ww1ciphers.com/m/8264",
+    "note": "Paired the message with the diary entry, as the ww1ciphers credit line states."
+   },
+   {
+    "who": "lasry",
+    "role": "solution",
+    "date": "2026-12",
+    "source": "https://www.ww1ciphers.com/m/8264",
+    "note": "Groups set against the clear text on The WWI Cipher Repository."
+   }
+  ],
+  "gaps": [],
+  "texts": [
+   {
+    "doc": "m8264",
+    "label": "Station DX to Station OV, 5 November 1916",
+    "state": "read",
+    "transcription": [
+     "texts/m8264_transcription.txt",
+     "texts/m8264_cipher.txt"
+    ],
+    "decryption": "texts/m8264_groups.tsv",
+    "reading": "texts/m8264_reading.md",
+    "language": "German",
+    "read_share": 1.0,
+    "cipher_words": 18,
+    "holes": 0,
+    "translation": "texts/m8264_translation.md",
+    "reading_review": {
+     "grade": "A",
+     "by": "Claude Opus 5.6 (claude-opus-5-6), 31 December 2026; not a person",
+     "reader_kind": "model",
+     "independent": false,
+     "date": "2026-12-31",
+     "note": "Read through as German with its holes: connected sentences."
+    }
+   }
+  ]
+ }
+}

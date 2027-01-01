@@ -52,3 +52,7 @@ Added by Andrew Beling, with AI agents (29 December 2026), in [beling_t2/](belin
 - **Transcription doubts (t2):** On the handwritten receiving form, the clerk frequently writes digit `1` with a wide top hook resembling `7` (in `15[1/7]25`, `105[1/7]26` *arresto*, and `1.10[5/3][1/7]2146` *arrestado*, where the fourth digit of *arrestado* is smudged/overwritten). All digits were checked on 2×–3× enlargements of the Memórica scans.
 - **Verification:** Mechanical replay (`docs/_replay.py reyes1911 --check`) reproduces both t1 and t2 with `0.0%` unmarked differences. Applying t1's frozen key unchanged to t2 (`beling_t2/control.py`, 5,000 random 10-digit permutations on the unmarked exact-length runs): real match rate `1.0000` across 94 aligned digits in 8 unmarked runs (`z = 7.03`, `0/5,000` exceedances, `p <= 0.0002`).
 - **Remaining gaps (t2):** `[de]` (`1`), `[que]` (`2`), `[q]ue` (`25`), `[de]` (`1`), and `f[u]erza` (`65971`) — blocker: `no-key-material`; omitted or slipped digits on the only surviving handwritten copy.
+
+## Credit order (31 December 2026)
+
+George Lasry read the telegram of 12 January first, on ww1ciphers.com, 29 December 2026, 02:04 UTC, with Feng-Yi Wang's key (https://www.ww1ciphers.com/m/255); Andrew Beling's reading here followed at 08:54 UTC. George Lasry reads all 42 groups; the count here (26 of 31 words) keeps to figures that fit the key as written. (request R013 in `research/ww1ciphers_lasry_2026-12-31/`)

@@ -41,7 +41,7 @@
   },
   {
    "id": "5830-p2-obregon",
-   "read": "not read",
+   "read": "read",
    "shelfmark": "FAPECFT (Obregón papers), University of New Mexico Libraries, UNM 5830, pp. 2-3 (cipher p. 2, clear p. 3)",
    "date": "8 May 1920",
    "year": 1920,
@@ -210,6 +210,12 @@
    "kind": "verification",
    "what": "Review round 20 (issue #2951, AI agent review): catalogue 5520 (García Vigil, UNM 2768 pp. 28-29) is not another system but the sibling table F-G-U-P (rows 2-3 shared with T-G-U-Z), read in part by Lance Skarada; UNM 2768 p. 4 (6 July 1920) carries a contemporary interlinear decipherment using row 1 = F. NOTES lines and the gap corrected.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "literature search",
+   "what": "George Lasry's requests of 31 December 2026 (research/ww1ciphers_lasry_2026-12-31/requests.md): 2 record(s) of this target copied into ww1ciphers_lasry.md with their credit lines and measured against our own decryption where we have one.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -256,6 +262,14 @@
     "role": "key or decipherment used",
     "note": "Spanish clear texts filed with the wires (UNM 2522 p. 3, UNM 5830 p. 3); the 5830 clear gave the 86/86 check",
     "date": "1920"
+   },
+   {
+    "who": "lasry",
+    "role": "solution",
+    "date": "2026-12",
+    "covers": "ww1ciphers readings, requests of 31 Dec 2026",
+    "source": "https://www.ww1ciphers.com/m/4612",
+    "note": "First or fuller readings on the WWI Cipher Repository of 2 message(s): Álvaro Obregón, Mexico City, to Adolfo de la Huerta, Hermosillo, 8 May 1920 (https://www.ww1ciphers.com/m/4612): \"Modern decryption by Brice Dudout ([Cyphersolver pull request 2494]), December 2026, with George Lasry, December 2026\"; Salvador Alvarado, Hermosillo, to Álvaro Obregón, Mexico City, 19 May 1920 (https://www.ww1ciphers.com/m/4476): \"Modern decryption by George Lasry, December 2026, with the table T G U Z found on this telegram by Brice Dudout ([Cyphersolver pull request 2494]), December 2026\". Copied into ww1ciphers_lasry.md; our counts are not raised by them unless a document says so."
    }
   ],
   "gaps": [

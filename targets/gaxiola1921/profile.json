@@ -137,7 +137,7 @@
  "conditions": {
   "prior_solution": {
    "exists": "partial",
-   "where": "Daniel Bourdeau (with AI agents) replayed UNM 5824 p. 9 and UNM 5825 p. 1 in research/sweep_2026-12-08_clave_enrique_replay/replay.mjs on 8 December 2026 (no target folder; SON OF PROSTITUTE not recognised). No prior transcription or reading of Gaxiola no. 382 (UNM 5824 pp. 47–48) was found.",
+   "where": "Daniel Bourdeau (with AI agents) replayed UNM 5824 p. 9 and UNM 5825 p. 1 in research/sweep_2026-12-08_clave_enrique_replay/replay.mjs on 8 December 2026 (no target folder; SON OF PROSTITUTE not recognised). George Lasry read Gaxiola no. 382 (UNM 5824 pp. 47–48) on 28 December 2026 (https://www.ww1ciphers.com/m/4558); it was not known when no. 382 was read here on 29 December.",
    "found": "before attempt",
    "used": true
   },
@@ -182,6 +182,12 @@
    "kind": "verification",
    "what": "Cross-checked Gaxiola no. 382 against Gaxiola's 28 March retrospective summary (5824 p. 53) and Gaxiola no. 1 against the ten-column HIJODEPUTA telegrams of the same day (gaxiola1921b) and Torreblanca's acknowledgment (5825 p. 2).",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "literature search",
+   "what": "George Lasry's requests of 31 December 2026 (research/ww1ciphers_lasry_2026-12-31/requests.md), R002: George Lasry read no. 382 first: his reading is on ww1ciphers.com since 28 December 2026 (https://www.ww1ciphers.com/m/4558), a day before Andrew Beling's here.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -217,6 +223,14 @@
     "note": "CENTAURO column order [2, 3, 4, 7, 1, 8, 6, 5] and initial replays of UNM 5824 p. 9 and UNM 5825 p. 1 in research/sweep_2026-12-08_clave_enrique_replay/replay.mjs."
    },
    {
+    "who": "lasry",
+    "role": "prior solution",
+    "date": "2026-12-28",
+    "covers": "no. 382",
+    "source": "https://www.ww1ciphers.com/m/4558",
+    "note": "Reading of no. 382 on ww1ciphers.com, 28 December 2026, 13:44 +0200, before commit cf4a1a4bb9 of 29 December."
+   },
+   {
     "who": "ajbeling",
     "role": "solution",
     "date": "2026-12-29",
@@ -239,7 +253,13 @@
    {
     "doc": "vargas_1921-03-14",
     "label": "Manuel Vargas (New York) to Álvaro Obregón, 14 March 1921 (silver dispatch)",
-    "reading_review": {"grade": "A", "by": "PR review of #4957 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-29", "note": "Read in Spanish. 38 of 40 cipher words from the key. The 48 groups compared with the UNM scan: no difference; N is struck over E in NTAAS as the notes say. No person has checked the reading or the images."},
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4957 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-29",
+     "note": "Read in Spanish. 38 of 40 cipher words from the key. The 48 groups compared with the UNM scan: no difference; N is struck over E in NTAAS as the notes say. No person has checked the reading or the images."
+    },
     "transcription": "transcription/vargas_1921-03-14.txt",
     "decryption": "decryption/vargas_1921-03-14.txt",
     "reading": "reading/vargas_1921-03-14.md",
@@ -256,7 +276,13 @@
    {
     "doc": "gaxiola_no382_1921-03-21",
     "label": "Ignacio P. Gaxiola (Washington) to Álvaro Obregón, no. 382, 21 March 1921",
-    "reading_review": {"grade": "A", "by": "PR review of #4957 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-29", "note": "Read in Spanish: coherent sentences with scattered one- and two-letter slips and one damaged clause. 166 of 190 cipher words from the key. Lines 1 to 7 of p. 47 (77 groups) compared with the UNM scan: no difference seen. No person has checked the reading or the images."},
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4957 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-29",
+     "note": "Read in Spanish: coherent sentences with scattered one- and two-letter slips and one damaged clause. 166 of 190 cipher words from the key. Lines 1 to 7 of p. 47 (77 groups) compared with the UNM scan: no difference seen. No person has checked the reading or the images."
+    },
     "transcription": "transcription/gaxiola_no382_1921-03-21.txt",
     "decryption": "decryption/gaxiola_no382_1921-03-21.txt",
     "reading": "reading/gaxiola_no382_1921-03-21.md",
@@ -273,7 +299,13 @@
    {
     "doc": "gaxiola_no1_1921-04-02",
     "label": "Ignacio P. Gaxiola (New York) to Fernando Torreblanca, no. 1, 2 April 1921",
-    "reading_review": {"grade": "A", "by": "PR review of #4957 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-29", "note": "Read in Spanish: the notice of the new key. 18 of 21 cipher words from the key. The 24 groups compared with the UNM scan: no difference; L is struck over in NCEIL as the notes say. No person has checked the reading or the images."},
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4957 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-29",
+     "note": "Read in Spanish: the notice of the new key. 18 of 21 cipher words from the key. The 24 groups compared with the UNM scan: no difference; L is struck over in NCEIL as the notes say. No person has checked the reading or the images."
+    },
     "transcription": "transcription/gaxiola_no1_1921-04-02.txt",
     "decryption": "decryption/gaxiola_no1_1921-04-02.txt",
     "reading": "reading/gaxiola_no1_1921-04-02.md",

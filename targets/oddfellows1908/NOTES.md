@@ -36,3 +36,7 @@ The key is the repeated O T D O ("or the degree of") after F D, S D and T D, eac
 ## Who
 
 William L. L. Williams V (williamsv) directed the work. Anthropic Claude (Duet agent) proposed the reading; Anthropic Claude Opus 5.5 transcribed the NARA frame, searched the rest of the case file and built this folder. Vincent Johansson (contributors.json johansson) published the same reading on the WWI Cipher Repository, dated December 2026, seen here 18 Dec 2026; credited as a prior solution with priority unknown.
+
+## Credit order (31 December 2026)
+
+The order is now known: ww1ciphers.com published Vincent Johansson's reading on 17 December 2026, 15:15 UTC, four hours after pull request #2591 was opened (11:03 UTC). William L. L. Williams V was first, and the repository now says so (https://www.ww1ciphers.com/m/10555). Vincent Johansson's is an independent later reading. This replaces "priority unknown" above and in PRIOR_ART.md. (request R010 in `research/ww1ciphers_lasry_2026-12-31/`)

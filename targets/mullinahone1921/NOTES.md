@@ -56,3 +56,9 @@ Context, not a reading gap: Private Smith and his company are not identified.
 - [x] print: Mulcahy (BMH WS 1468 p. 8) on military Playfair; no printed reading of this message found.
 - [x] key-rebuild: the two-stage search and the keyword tries above.
 - [x] retry: 22 Dec 2026, 16 placements of the lost letters; the message checked again on the image.
+
+## Readings on ww1ciphers.com, from George Lasry's requests of 31 December 2026
+
+His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2026-12-31/measure.py`.
+
+- [Mullinahone, 5 February 1921](https://www.ww1ciphers.com/m/3880) (his count: deciphered). 94% of his words stand without brackets; our key on our transcription gives 61% letter for letter. The folder has a stricter count of its own (a word on a rare, probable or corrected cell is a hole), which its replay holds the profile to. State kept (read in part).

@@ -135,6 +135,12 @@
    "kind": "transcription",
    "what": "Contributor's agent copied the station 11 pencil reception of Part 4 (664/1 pp. 127-136, 347 entries). Review lined it up with alignment.tsv by script (198 of 341 groups identical) and took eight whole groups from it: 287 of 403 words exact (71.2%).",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "literature search",
+   "what": "George Lasry's requests of 31 December 2026 (research/ww1ciphers_lasry_2026-12-31/requests.md): 1 record(s) of this target copied into ww1ciphers_lasry.md with their credit lines and measured against our own decryption where we have one.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -180,6 +186,14 @@
     "role": "transcription",
     "date": "2026-12-26",
     "note": "Collated typed and pencil witnesses across all 15 segments including Part 4 (alignment.tsv), marked Russian reading (reading_2026-12-26.md), English translation (translation.md), key replay adapter (replay.py, 0.0% unmarked), and 5,000-trial Monte Carlo controls (control.py)."
+   },
+   {
+    "who": "lasry",
+    "role": "solution",
+    "date": "2026-12",
+    "covers": "ww1ciphers readings, requests of 31 Dec 2026",
+    "source": "https://www.ww1ciphers.com/m/4234",
+    "note": "First or fuller readings on the WWI Cipher Repository of 1 message(s): Stations 5LCH and 5ZU to Station 7CO, 23 December 1920 (https://www.ww1ciphers.com/m/4234): \"Modern decryption by Tarruck Wheeler ([Cyphersolver pull request 4003]); further readings by George Lasry, December 2026\". Copied into ww1ciphers_lasry.md; our counts are not raised by them unless a document says so."
    }
   ],
   "texts": [
@@ -196,7 +210,13 @@
     "state": "read in part",
     "cipher_words": 403,
     "holes": 116,
-    "reading_review": {"grade": "B", "by": "PR review of #4140 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Continuous Russian in all 15 segments: the lettered points of the order can be followed from the motor transport and air fleet units to the treasury, and the signatures agree. 287 of 403 words come exactly from the key (279 when graded; eight groups were added from the station 11 copy on 30 Dec 2026); the rest carry marked letters or supplied words, and four stretches are unread. Key replay and controls rerun; signs not compared with the scans."},
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #4140 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-26",
+     "note": "Continuous Russian in all 15 segments: the lettered points of the order can be followed from the motor transport and air fleet units to the treasury, and the signatures agree. 287 of 403 words come exactly from the key (279 when graded; eight groups were added from the station 11 copy on 30 Dec 2026); the rest carry marked letters or supplied words, and four stretches are unread. Key replay and controls rerun; signs not compared with the scans."
+    },
     "read_share": 0.712159,
     "summary": "Numbered order of the 14th Army (for the commander Yakir; Zorin, Terpilovsky, Adamovich, Vasilyev, Tsepinsky): UPVOSO, air fleet, armoured units, inspectorates, engineering, supply depots, workshops, technical trains, sanitary, veterinary and medical services, and army treasury disbanded or handed to the Kiev Military District, the Southwestern Front, and the field divisions.",
     "note": "Key replay (docs/_replay.py moskva1920 --check) reproduces 287/403 words exact (71.2%; 2,500/2,711 letter-units exact = 92.2%), 109 marked, 7 unread (sized holes), 0 open codes, 0 unmarked (0.0%) across all 15 collated segments (Part 4 + Parts 5-7); replay.py strict token tally is 285/403 whole (70.7%), 111 marked, 7 unread. Counts of 26 Dec 2026, before the station 11 copy: like-for-like on Parts 5-7 without S5: 187/267 whole (70.0%, 29 unread) in reading.txt vs 200/264 whole (75.8%, 7 unread) here; including S5 (11/20 whole before vs 12/20 whole in P4d_S5 now): 198/287 (69.0%) vs 212/284 (74.6%). Part 4 outside S5 adds 65/119 genuinely new whole words (54.6%, 54 marked, 0 unread; 77/139 including the S5 overlap). Tarruck Wheeler's original reading.txt is preserved unchanged."

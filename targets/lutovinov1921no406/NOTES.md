@@ -50,3 +50,7 @@ The issue counts 32 of 47 words; the review divides some words otherwise and cou
 
 Vincent Johansson, with Google Gemini (issue #5205, MIT licence): transcription, framing, reading and translation. Craig Vander
 Galien: the table. agp1p7 and David Oranchak: order 073a. Daniel Bourdeau: the catalogue entry. No person has checked the reading.
+
+## Credit order (31 December 2026)
+
+David Oranchak and George Lasry read this radiogram first (https://www.ww1ciphers.com/m/15615; 29 December 2026, 13:31 UTC). Vincent Johansson's issue #5205 followed at 21:33 UTC the same day. George Lasry counts 86 of 86 groups read; our measure counts words that come out exactly as sent, 32 of 48, so the state here stays read in part. (request R006 in `research/ww1ciphers_lasry_2026-12-31/`)

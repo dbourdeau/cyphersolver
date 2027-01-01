@@ -59,3 +59,13 @@ Run `python targets/burja1921/replay.py` to compare every digit, both alignments
 ## Credit and AI disclosure
 
 Craig Vander Galien is responsible for this reading. Google Gemini and OpenAI Codex transcribed and decoded the wire and reviewed the work internally. Daniel Bourdeau catalogued it. Credit the Polish intercept staff and Cipher Bureau for the record and key, CAW-WBH and the Internet Archive for the scans, Wikipedia contributors and tttzqw / Gemini 4 Carbon for the Stomoniakov Russian sample, and the Kurgan, Rewolucja and NATISK contributors for the validation adapter.
+
+## Readings on ww1ciphers.com, from George Lasry's requests of 31 December 2026
+
+His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2026-12-31/measure.py`.
+
+- [Station AVA to Station AZA, 13 January 1921](https://www.ww1ciphers.com/m/15884) (his count: partially deciphered). Not held here before. His reading, copied; it is not replayed here, not a document of profile.json and not in our counts.
+- [Astrakhan to Baku, 11 February 1921](https://www.ww1ciphers.com/m/15889) (his count: 345 of 347 (deciphered)). Not held here before. His reading, copied; it is not replayed here, not a document of profile.json and not in our counts.
+- [Astrakhan to Baku, 11 February 1921](https://www.ww1ciphers.com/m/15898) (his count: partially deciphered). Not held here before. His reading, copied; it is not replayed here, not a document of profile.json and not in our counts.
+- [Station Baku to Astrakhan, 11 April 1921](https://www.ww1ciphers.com/m/15878) (his count: partially deciphered). Not held here before. His reading, copied; it is not replayed here, not a document of profile.json and not in our counts.
+- [Station BAT to Station BAK, 21 January](https://www.ww1ciphers.com/m/15883) (his count: partially deciphered). Not held here before. His reading, copied; it is not replayed here, not a document of profile.json and not in our counts.

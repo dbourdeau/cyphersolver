@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "inv743-slips",
-   "read": "not read",
+   "read": "read in part",
    "shelfmark": "International Institute of Social History (IISG), Amsterdam, Partija Socialistov-Revoljucionerov Archives, ARCH01038, inv. 743, images 92-97, 99-110 and 130-139",
    "date": "December 1907 (some slips dated)",
    "year": 1907,
@@ -130,10 +130,16 @@
     "key-structure hypothesis",
     "repeat/pattern analysis"
    ]
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "literature search",
+   "what": "George Lasry's requests of 31 December 2026 (research/ww1ciphers_lasry_2026-12-31/requests.md): 1 record(s) of this target copied into ww1ciphers_lasry.md with their credit lines and measured against our own decryption where we have one.",
+   "result": "worked"
   }
  ],
  "outcome": {
-  "class": "not read",
+  "class": "read in part",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
   "contribution": [
@@ -164,6 +170,14 @@
     "date": "2026-12-29",
     "source": "https://github.com/dbourdeau/cyphersolver/issues/5175",
     "note": "found that the figures are enciphered too: 1=7, 2=9, 3=5, 0=6, 4 and 8 unchanged"
+   },
+   {
+    "who": "lasry",
+    "role": "solution",
+    "date": "2026-12",
+    "covers": "ww1ciphers readings, requests of 31 Dec 2026",
+    "source": "https://www.ww1ciphers.com/m/5305",
+    "note": "First or fuller readings on the WWI Cipher Repository of 1 message(s): IISG, ARCH01038, inventory 743, names and addresses, December 1907 (https://www.ww1ciphers.com/m/5305): \"Key and readings by Brice Dudout, with two names by Daniel Bourdeau ([Cyphersolver srslips1907]); further readings by George Lasry, December 2026\". Copied into ww1ciphers_lasry.md; our counts are not raised by them unless a document says so."
    }
   ],
   "gaps": [
@@ -197,12 +211,29 @@
     "transcription": "transcription.txt",
     "decryption": "decryption.txt",
     "language": "ru",
-    "state": "decoded, not read",
+    "state": "read in part",
     "summary": "Names of contacts by regiment, company and ship, lodgings, and passwords with their answers.",
-    "note": "Lists of names, addresses and passwords; an English version follows each image."
+    "note": "Lists of names, addresses and passwords; an English version follows each image. State and counts of 31 December 2026, after George Lasry's reading (https://www.ww1ciphers.com/m/5305) was compared with our decryption: before, decoded, not read, None; the earlier reading stays in decryption.txt.",
+    "translation": "ww1ciphers_lasry_texts/inv743-slips_translation.md",
+    "reading": "ww1ciphers_lasry_texts/inv743-slips_reading.md",
+    "cipher_words": 380,
+    "holes": 86,
+    "read_share": 0.774,
+    "reading_review": {
+     "grade": "B",
+     "by": "Claude Opus 5.6 (AI agent, for the maintainers); not a person",
+     "date": "2026-12-31",
+     "reader_kind": "model",
+     "independent": false,
+     "note": "Read as sentences: George Lasry's text with every word that our decryption does not give letter for letter in brackets; 294 of 380 stand. A list of names and addresses, not prose; the entries are whole."
+    }
    }
   ],
   "key_file": "key.tsv",
-  "notes": "Decoded, not read: no fraction read is claimed. Strict agreement of two readings on a sample is 0.520 (64 of 123); the first reader's own count of sure words, 0.856, is not confirmed. decryption.txt has corrections arbitrated after that comparison; no rate was raised. No image in the repository. IISG credit line: Partija Socialistov-Revoljucionerov Archives, International Institute of Social History (Amsterdam)."
+  "notes": "Decoded, not read: no fraction read is claimed. Strict agreement of two readings on a sample is 0.520 (64 of 123); the first reader's own count of sure words, 0.856, is not confirmed. decryption.txt has corrections arbitrated after that comparison; no rate was raised. No image in the repository. IISG credit line: Partija Socialistov-Revoljucionerov Archives, International Institute of Social History (Amsterdam).",
+  "fraction_read": 0.774,
+  "fraction_read_unit": "words",
+  "fraction_read_method": "measured",
+  "fraction_read_source": "294 of 380 words of the slips come out letter for letter in our decryption; a list of names, addresses and passwords, not prose."
  }
 }

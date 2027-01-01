@@ -1,6 +1,8 @@
 # Lezhava’s inquiry in SALAMBO 7796
 
-Status: in progress
+Status: in progress (read in part: 20 of 24 words. State changed on 31 December 2026 after a comparison with George Lasry's reading. The write-up on the site is still to be made.)
+
+Until 31 December 2026: in progress
 
 A 15-column key recovers a telegram from Lezhava asking for the status of an order by **10 November** and calling the situation critical. The body spells its own number, **274**. The text is filed as **decoded, not read** pending review of the provisional edition and its open names. [Ciphertext](ciphertext.txt) · [Literal projection](decryption.txt) · [Russian reading](reading-ru.md) · [English translation](translation.md)
 
@@ -31,3 +33,9 @@ The editorial ledger contains **18 direct, one restored and one open lexical spa
 ## Credit
 
 Daniel Bourdeau’s catalogue project identified the exact witness and its clear routing. Polish interception staff preserved the Warsaw copy. Andrew Beling with AI agents contributed the frozen manuscript transcriptions, the ciphertext-only rank, and the bilingual provisional edition. The name and trade context have parallels in other Lezhava traffic. [Earlier work and scope](PRIOR_ART.md)
+
+## Readings on ww1ciphers.com, from George Lasry's requests of 31 December 2026
+
+His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2026-12-31/measure.py`.
+
+- [Chicherin, Moscow, to Kopp, Berlin, 3 November 1920](https://www.ww1ciphers.com/m/2756) (his count: deciphered). State raised on this list: see the reading named in profile.json (words our key does not give letter for letter stay in brackets).

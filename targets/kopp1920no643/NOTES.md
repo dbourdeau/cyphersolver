@@ -28,3 +28,9 @@ Status: read in part (50 of 77 cipher words exact, strict count; 64.9%).
 - [x] key-rebuild: verified mechanical replay (`replay.py`, `docs/_replay.py kopp1920no643 --check`) and non-circular permutation/SA controls (`control.py`).
 - [x] retry: re-inspected every alignment-edited group, `?` cell, and bracket-repaired word on CAW-WBH I.301.8.660 part 1, PDF p. 18; confirmed remaining single-letter slips are radio reception/typescript corruptions rather than key-order errors.
 - [ ] physical: remaining gaps (`needs-physical-access` — verifying exact transmitted letters in the bracket-repaired words requires a Moscow/Berlin file copy).
+
+## Readings on ww1ciphers.com, from George Lasry's requests of 31 December 2026
+
+His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2026-12-31/measure.py`.
+
+- [Kopp, Berlin, to Chicherin, Moscow, 3 December 1920](https://www.ww1ciphers.com/m/2616) (his count: 98 of 98 (deciphered)). 65% of his words stand without brackets; our key on our transcription gives 55% letter for letter. The rest depends on corrections or values we do not have from our own copy. State kept (read in part).

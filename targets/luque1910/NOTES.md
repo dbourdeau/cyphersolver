@@ -99,3 +99,9 @@ Image-alone count is identical to the main figure (**147 of 150 cipher words, 98
 - Four unattested 3×10 grid cells (`{6,8,9}` col 3, `{2,5,7}` col 3, and `{1,3,4}` cols 5 and 6 — presumably `k`, `ñ`, `w`, `x`) - blocker: no-key-material; none of `k`, `ñ`, `w`, or `x` occurs in the enciphered runs of the 20 digitized 1910 Luque cipher telegrams on UDLAP SACE.
 - Second pages of Folios `1572` (`1572A`) and `2568` - blocker: needs-physical-access; UDLAP SACE digitized only page 1 of each telegram (`1572` breaks mid-word at `cump-` of *cumplir*, counted strictly as 1 hole; `2568` p. 1 ends at *ejército //*). Reading the continuation pages requires archival access to the unfilmed leaves in the *Archivo Porfirio Díaz*.
 - Two 1-group clerk slips (`49` in Folio `1571` *remitan* and `89` in Folio `2568` *Gobernador*) - blocker: needs-physical-access; confirmed as written in ink on 300% enlargements.
+
+## Readings on ww1ciphers.com, from George Lasry's requests of 31 December 2026
+
+His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2026-12-31/measure.py`.
+
+- [Colonel Gonzalo Luque to Porfirio Díaz, Valladolid, 11 June 1910](https://www.ww1ciphers.com/m/16074) (his count: 371 of 371 (deciphered)). Not held here before. His reading, copied; it is not replayed here, not a document of profile.json and not in our counts.

@@ -53,3 +53,9 @@ Gathered from the section above and the escalation list (maintainer edit, 18 Dec
 - [x] key-rebuild — ciphertext-only fit on the typescript: all three 892-cell padded variants recover the same width-31 order (RECOVERY.md).
 - [x] retry — two independent image transcriptions, enlarged rereads of the disputed groups, and the fixed order replayed on both transcriptions (see Transcription doubts).
 - [x] independent witness — the third copy (part 1, PDF p. 14) confirms the layout and the order. Still not available: the Soviet outgoing copy (Archive of Foreign Policy of the Russian Federation) or a GC&CS decrypt (The National Archives, HW 12) would test the text.
+
+## Readings on ww1ciphers.com, from George Lasry's requests of 31 December 2026
+
+His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2026-12-31/measure.py`.
+
+- [Kopp to Chicherin, Moscow, 28 October 1920](https://www.ww1ciphers.com/m/2742) (his count: deciphered). 54% of his words stand without brackets; our key on our transcription gives 50% letter for letter. Under the 60% of sure words that "read in part" needs. State kept (decoded, not read).

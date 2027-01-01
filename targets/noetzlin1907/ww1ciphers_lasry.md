@@ -34,3 +34,68 @@ readings, where we have one, stay in their files; this file does not replace the
 - Translation: Please buy […] shares of the Banco Nacional de México.
 
 ---
+
+<!-- requests of 2026-12-31 -->
+
+# From his requests of 31 December 2026
+
+Copied at George Lasry's request from George Lasry's requests of 31 December 2026 (research/ww1ciphers_lasry_2026-12-31/requests.md). Each record below is as ww1ciphers.com publishes it; the
+reading is by the person named in its credit line, and the page there is the authority. Counts are his.
+
+## /m/3226: Noetzlin to Limantour, No. 17, 23 July 1908 (CEHM, image 297)
+
+- Record: https://www.ww1ciphers.com/m/3226
+- Date: 23 July 1908
+- From → to: Édouard Noetzlin → José Yves Limantour
+- Archive reference: Centro de Estudios de Historia de México (CEHM-Carso), CDLIV.2a.1908.18.2, image 297 ([archive image](https://visor.cehm.org.mx/assets/docx/fondos/jzd/CDLIV/2a/1908/18/2/CDLIV.2a.1908.18.2.0297.jpg))
+- Key / code: [Noetzlin and Limantour](https://www.ww1ciphers.com/code/noetzlin-limantour), French word code
+- Extent: Telegram in French
+- Code groups read on ww1ciphers.com: 17 of 17 (deciphered)
+- Credit on ww1ciphers.com: French reading by tox5tox5, Cyphersolver; completed by George Lasry, December 2026
+- Record first published on ww1ciphers.com: 2026-12-27
+
+**Transcription**
+
+```
+isard abajoue liteau paronyme
+parade amaree fulminique mortier
+meridien abajoue osanores paumier
+lotus catalpa macedoine toisent
+effiat frontignan
+```
+
+**Groups and readings** (? = not read)
+
+| # | group | reading | note |
+|---|---|---|---|
+| 1 | isard | Souscription |  |
+| 2 | abajoue | à |  |
+| 3 | liteau | totalité |  |
+| 4 | paronyme | 29.000,000 |  |
+| 5 | parade | 500,000 |  |
+| 6 | amaree | annoncée |  |
+| 7 | fulminique | pour |  |
+| 8 | mortier | mardi |  |
+| 9 | meridien | 28 Juillet |  |
+| 10 | abajoue | à |  |
+| 11 | osanores | 89 |  |
+| 12 | paumier | 1/4 % |  |
+| 13 | lotus | troubles |  |
+| 14 | catalpa | en |  |
+| 15 | macedoine | Macédoine | en clair |
+| 16 | toisent | tombent |  |
+| 17 | effiat | mal |  |
+| 18 | frontignan | Noetzlin |  |
+
+**Running text (French)**
+
+Souscription à totalité 29.500,000 annoncée pour mardi 28 Juillet à 89 ¼ % ; troubles en Macédoine tombent mal.
+
+**English translation**
+
+Subscription for the whole 29,500,000 announced for Tuesday 28 July at 89 ¼ %; troubles in Macedonia come at a bad time.
+
+**Notes on the record**
+
+1. Telegram 17. Supplementary reading by tox5tox5.
+2. paumier is ¼ %: in the percentage section it stands before pauperisme (⅜ %) and paupiere (½ %).

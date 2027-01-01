@@ -183,3 +183,12 @@ station-5 witness [9546-5.txt](9546-5.txt), decoded with `key.tsv` (`lasry_verif
   text, so fraction_read (0.75, the 9559 clause) and the class (not read) are unchanged. A transcription of p. 88 would
   let his values 48 ш, 08 ч be tested for the key (they recur in his reading of baku1921no3).
 
+## Readings on ww1ciphers.com, from George Lasry's requests of 31 December 2026
+
+His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2026-12-31/measure.py`.
+
+- [CAW-WBH, I.301.8.665/3, p. 29, 3 December 1920](https://www.ww1ciphers.com/m/15221) (his count: deciphered). 83% of his words stand without brackets; our key on our transcription gives 76% letter for letter. The folder has a stricter count of its own (a word on a rare, probable or corrected cell is a hole), which its replay holds the profile to. State kept (read in part).
+- [CAW-WBH, I.301.8.665/1, p. 107, 10 December 1920](https://www.ww1ciphers.com/m/15686) (his count: 55 of 55 (deciphered)). 64% of his words stand without brackets; our key on our transcription gives 52% letter for letter. The rest depends on corrections or values we do not have from our own copy. State kept (decoded, not read).
+- [CAW-WBH, I.301.8.665/2, p. 111, 19 December 1920](https://www.ww1ciphers.com/m/15217) (his count: deciphered). 78% of his words stand without brackets; our key on our transcription gives 41% letter for letter. The rest depends on corrections or values we do not have from our own copy. State kept (decoded, not read).
+- [CAW-WBH, I.301.8.665/1, p. 128, 28 December 1920](https://www.ww1ciphers.com/m/15212) (his count: deciphered). 76% of his words stand without brackets; our key on our transcription gives 62% letter for letter. The folder has a stricter count of its own (a word on a rare, probable or corrected cell is a hole), which its replay holds the profile to. State kept (decoded, not read).
+- [CAW-WBH, I.301.8.665/4, p. 35, 14 January 1921](https://www.ww1ciphers.com/m/15229) (his count: deciphered). 56% of his words stand without brackets; our key on our transcription gives 44% letter for letter. Under the 60% of sure words that "read in part" needs. State kept (decoded, not read).

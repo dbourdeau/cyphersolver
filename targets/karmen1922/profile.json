@@ -69,7 +69,10 @@
       "year": 1922,
       "country": "Soviet Russia",
       "route": "Novorossiysk to Sevastopol",
-      "places": {"from": "Novorossiysk", "to": "Sevastopol"},
+      "places": {
+        "from": "Novorossiysk",
+        "to": "Sevastopol"
+      },
       "language": "Russian",
       "cleartext_in_document": "separate passages",
       "plaintext": {
@@ -284,6 +287,12 @@
       "kind": "reading",
       "what": "Checked digit variants against enlarged images. The ledger charges every uncertain word as a hole.",
       "result": "partial"
+    },
+    {
+      "date": "2026-12-31",
+      "kind": "literature search",
+      "what": "George Lasry's requests of 31 December 2026 (research/ww1ciphers_lasry_2026-12-31/requests.md): 7 record(s) of this target copied into ww1ciphers_lasry.md with their credit lines and measured against our own decryption where we have one.",
+      "result": "worked"
     }
   ],
   "outcome": {
@@ -307,6 +316,14 @@
         "role": "new cipher with solution",
         "date": "2026-12-14",
         "note": "AI-assisted transcription, key recovery, internal testing and edition."
+      },
+      {
+        "who": "lasry",
+        "role": "solution",
+        "date": "2026-12",
+        "covers": "ww1ciphers readings, requests of 31 Dec 2026",
+        "source": "https://www.ww1ciphers.com/m/2966",
+        "note": "First or fuller readings on the WWI Cipher Repository of 7 message(s): Moroz, Station FIV, to Polonsky, Batum, 5 February 1922 (https://www.ww1ciphers.com/m/2966): \"Handwritten Russian annotations; partial reading by Craig Vander Galien ([Cyphersolver karmen1922], 14 December 2026); completed by George Lasry, December 2026\"; CAW-WBH, I.301.8.665/2, p. 28, 7 February 1922 (https://www.ww1ciphers.com/m/15213): \"Modern decryption by Craig Vander Galien ([Cyphersolver karmen1922]), December 2026; completed by George Lasry, December 2026\"; CAW-WBH, I.301.8.665/3, p. 72, 28 February 1922 (https://www.ww1ciphers.com/m/15225): \"Modern decryption by Craig Vander Galien ([Cyphersolver karmen1922]), December 2026; completed by George Lasry, December 2026\"; Station BAT to Station REG, 8 April 1922 (https://www.ww1ciphers.com/m/15224): \"Modern decryption by Craig Vander Galien ([Cyphersolver karmen1922], 14 December 2026); completed by George Lasry, December 2026\"; Novorossiysk to Kelle, Black Sea Fleet, Sevastopol, 11 April 1922 (https://www.ww1ciphers.com/m/2977): \"Partial modern decryption by Craig Vander Galien ([Cyphersolver karmen1922], 14 December 2026); completed by George Lasry, December 2026\"; Station FIK to Station REG, 12 April 1922 (https://www.ww1ciphers.com/m/2978): \"Partial modern decryption by Craig Vander Galien ([Cyphersolver karmen1922], 14 December 2026); completed by George Lasry, December 2026\"; Batum to Kelle, Black Sea Fleet, Sevastopol, 13 May 1922 (https://www.ww1ciphers.com/m/2976): \"Partial modern decryption by Craig Vander Galien ([Cyphersolver karmen1922], 14 December 2026); completed by George Lasry, December 2026\". Copied into ww1ciphers_lasry.md; our counts are not raised by them unless a document says so."
       }
     ],
     "texts": [

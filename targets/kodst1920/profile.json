@@ -7271,6 +7271,12 @@
    "kind": "reading",
    "what": "Second pass over the readings for places left open although the key has values of grade A or B: 70 places in 51 telegrams, found by script. 28 places give read words, 41 stay bracketed with known letters written in, one is unchanged. Two words of 6298 that were a wrong division are taken back. All 212 telegrams: 4,405 of 8,497 cipher words by the key alone (before: 4,379 of 8,524). The key, the transcriptions and the review grades are unchanged. The scans were not opened.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "reading",
+   "what": "Adopted George Lasry's fuller readings of 23 telegrams (George Lasry's requests of 31 December 2026 (research/ww1ciphers_lasry_2026-12-31/requests.md)). A word counts only when each of its letters comes from key.tsv or from a value that also stands in a second telegram; the rest is bracketed.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -7313,10 +7319,10 @@
    "transcription",
    "key recovered"
   ],
-  "fraction_read": 0.701,
+  "fraction_read": 0.698,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "recount.py --check (30 Dec 2026, PR #4889 rule, >=60% reading total): 1,167 of 1,665 cipher words (70.1%, 498 holes) across the 46 telegrams at or above 60% that build sentences (1,139 of 1,665 = 68.4%, 526 holes by the key alone, plus 28 outgoing-draft-verified words across texts/{6731,6730,6806,6655,7020}_draft.txt in clear_words_2026-12-30.tsv: 6731 +1 to 9/9, 6730 +2 to 13/13, 6806 +13 to 35/35, 6655 +9 to 30/30, 7020 +3 to 16/19; 6841 unchanged). The other 166 (163 under 60%, including 6559 at 26/45 = 57.8% and 6732 at 3/7 = 42.9%; and 6264, 6398 and 6651, which pass 60% but build no sentences) hold 3,266 of 6,832 cipher words (47.8%, 3,566 holes), are marked decoded, not read, and are excluded from the reading total. Across all 212 sheets combined: 4,405 of 8,497 (51.8%, 4,092 holes) by the key alone and 4,433 of 8,497 (52.2%, 4,064 holes) with outgoing drafts.",
+  "fraction_read_source": "recount.py --check (31 Dec 2026): 1,225 of 1,755 cipher words (69.8%, 530 holes) across the 48 telegrams at or above 60% that build sentences (1,197 of 1,755 by the key and the confirmed values of George Lasry alone, plus 28 words verified against outgoing drafts). The other 164 hold 3,245 of 6,728 (48.2%, 3,483 holes) and are marked decoded, not read. All 212 sheets: 4,442 of 8,483 (52.4%, 4,041 holes) by the key and those values, 4,470 of 8,483 (52.7%) with the drafts. Before George Lasry's fuller readings of 23 telegrams were adopted (George Lasry's requests of 31 December 2026 (research/ww1ciphers_lasry_2026-12-31/requests.md)): recount.py --check (30 Dec 2026, PR #4889 rule, >=60% reading total): 1,167 of 1,665 cipher words (70.1%, 498 holes) across the 46 telegrams at or above 60% that build sentences (1,139 of 1,665 = 68.4%, 526 holes by the key alone, plus 28 outgoing-draft-verified words across texts/{6731,6730,6806,6655,7020}_draft.txt in clear_words_2026-12-30.tsv: 6731 +1 to 9/9, 6730 +2 to 13/13, 6806 +13 to 35/35, 6655 +9 to 30/30, 7020 +3 to 16/19; 6841 unchanged). The other 166 (163 under 60%, including 6559 at 26/45 = 57.8% and 6732 at 3/7 = 42.9%; and 6264, 6398 and 6651, which pass 60% but build no sentences) hold 3,266 of 6,832 cipher words (47.8%, 3,566 holes), are marked decoded, not read, and are excluded from the reading total. Across all 212 sheets combined: 4,405 of 8,497 (51.8%, 4,092 holes) by the key alone and 4,433 of 8,497 (52.2%, 4,064 holes) with outgoing drafts.",
   "verification": [
    "matched control",
    "key confirms",
@@ -7355,6 +7361,14 @@
     "date": "1920",
     "note": "Contemporary order 7401/III as quoted by Wacław Jędrzejewicz and the Helsinki question as quoted by Andrzej Pepłoński. Both supplied code values.",
     "source": "Zeszyty Historyczne 17 (1970), pp. 140–141, and Wywiad w wojnie polsko-bolszewickiej 1919–1920 (2005), note 58"
+   },
+   {
+    "who": "lasry",
+    "role": "solution",
+    "date": "2026-12",
+    "covers": "fuller readings of 23 telegrams, list of 31 Dec 2026",
+    "source": "https://www.ww1ciphers.com/code/polish-kod-st-i-1920",
+    "note": "Further code values and fuller readings of 6753, 6750, 6449, 7009, 7014, 7163, 6465, 6504, 6516, 6652, 6666, 6683, 6690, 6381, 6403, 6406, 6317, 6298, 6314, 6423, 6369, 6361, 6363 on ww1ciphers.com, adopted here at his request (George Lasry's requests of 31 December 2026 (research/ww1ciphers_lasry_2026-12-31/requests.md)); each value is in lasry_verification.tsv."
    }
   ],
   "texts": [
@@ -8150,7 +8164,14 @@
     "note": "Basis: no plaintext of its own; read with the recovered key alone. Lab reading first read by GPT-6.3 Astra (Codex lane), revised by Claude Fable 5.2 (southern lane); cross-provider review by OpenAI GPT-6.2 Sol (Codex): vetted (\"The halted transport of 42 officers at Niepołokowce replays with the proposed intervention marked.\"). Words on open, grade C or disputed units and supplied letters are bracketed."
    },
    {
-    "doc": "6588", "reading_review": {"grade": "B", "by": "PR review of #5560 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-31", "note": "Read whole in Polish and English: the arrival of a captain with a detachment, passage through Danzig to Warsaw, a contract, and a request to report the day of departure. Sentences hold with many holes; 18 of 30 cipher words."},
+    "doc": "6588",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #5560 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-31",
+     "note": "Read whole in Polish and English: the arrival of a captain with a detachment, passage through Danzig to Warsaw, a contract, and a request to report the day of departure. Sentences hold with many holes; 18 of 30 cipher words."
+    },
     "label": "6588 · disp. 33513a · Warsaw → London, 6 Aug 1920",
     "state": "read in part",
     "language": "pl",
@@ -8574,9 +8595,9 @@
     "reading": "texts/6369_reading.md",
     "translation": "texts/6369_translation.md",
     "summary": "In reply to your no. […] […]. … No draft; read with the recovered key alone.",
-    "cipher_words": 29,
-    "holes": 16,
-    "read_share": 0.448,
+    "cipher_words": 28,
+    "holes": 13,
+    "read_share": 0.536,
     "note": "Basis: no plaintext of its own; read with the recovered key alone. Lab reading first read by GPT-6.3 Astra (Codex lane), revised by Claude Fable 5.2 (southern lane); cross-provider review by OpenAI GPT-6.2 Sol (Codex): vetted (\"The English marks [men] and preserves the jako clause and […]orazow fragment.\"). Words on open, grade C or disputed units and supplied letters are bracketed."
    },
    {
@@ -8617,10 +8638,11 @@
     "doc": "6381",
     "reading_review": {
      "grade": "B",
-     "by": "PR review of #5513 (AI agent, for the maintainers); not a person",
+     "by": "Claude Opus 5.6 (AI agent, for the maintainers); not a person",
+     "date": "2026-12-31",
      "reader_kind": "model",
-     "date": "2026-12-30",
-     "note": "A general asks whether a mission from Wrangel is coming to Poland, because peace may soon be made. Open: the verb for the mission, the clause on its departure, and the closing address. 28 of 46 cipher words read (60.9%)."
+     "independent": false,
+     "note": "Read as Polish: George Lasry's fuller text (https://www.ww1ciphers.com/m/1514) with every word that our key or a second telegram does not confirm in brackets: 29 of 46 words stand. The sentences hold together around the holes; the bracketed words are not readings."
     },
     "label": "6381 · disp. 45542 · Warsaw → Sevastopol for Lieutenant Michalski, 3 Oct 1920",
     "state": "read in part",
@@ -8633,8 +8655,8 @@
     "translation": "texts/6381_translation.md",
     "summary": "[General] […]wski asks to be [informed] whether a mission from General Wrangel is […era] się for [Poland]. If so, then [its] [departure] […], since [peace] may be concluded in these [days] and the [whole] plan will not be able [to come] [about]. [Send] the rep… No draft; read with the recovered key alone.",
     "cipher_words": 46,
-    "holes": 18,
-    "read_share": 0.609,
+    "holes": 17,
+    "read_share": 0.63,
     "note": "Basis: no plaintext of its own; read with the recovered key alone. Lab reading first read by GPT-6.3 Astra (Codex lane), revised by Claude Fable 5.2 (southern lane); cross-provider review by OpenAI GPT-6.2 Sol (Codex): vetted (\"The English leaves the closing rank unattached and retains the literal fragment.\"). Words on open, grade C or disputed units and supplied letters are bracketed."
    },
    {
@@ -8926,8 +8948,8 @@
     "translation": "texts/6750_translation.md",
     "summary": "A [dispatch] from […]u of [25] 1 [reports] that […] […]a [notified] […]je […] Romanian, [that] […] [inter-Allied] commission for Romanian[…] affairs […][ła] […]ę, [that] in the future [Bessarabia] […]a […] Romania; however, the Supreme […]a […] […]u to […ygnięcia] […]i of this […]i. No draft; read with the recovered key alone.",
     "cipher_words": 39,
-    "holes": 25,
-    "read_share": 0.359,
+    "holes": 24,
+    "read_share": 0.385,
     "note": "Basis: no plaintext of its own; read with the recovered key alone. Lab reading read by GPT-6.3 Astra (Codex lane); cross-provider review by Claude Opus 5.5: vetted (\"thin but connected; every unbracketed word follows from A/B units; English matches\"). Words on open, grade C or disputed units and supplied letters are bracketed."
    },
    {
@@ -9036,10 +9058,11 @@
     "doc": "6449",
     "reading_review": {
      "grade": "B",
-     "by": "PR review of #5513 (AI agent, for the maintainers); not a person",
+     "by": "Claude Opus 5.6 (AI agent, for the maintainers); not a person",
+     "date": "2026-12-31",
      "reader_kind": "model",
-     "date": "2026-12-30",
-     "note": "Tells the Third Army which codes and ciphers to use with other commands and with divisions, and which to stop using. Open: the numbers of the army and of the code withdrawn. 30 of 44 cipher words read (68.2%)."
+     "independent": false,
+     "note": "Read as Polish: George Lasry's fuller text (https://www.ww1ciphers.com/m/1600) with every word that our key or a second telegram does not confirm in brackets: 31 of 43 words stand. The sentences hold together around the holes; the bracketed words are not readings."
     },
     "label": "6449 · disp. 23951/II · Warsaw → Kyiv, Third Army command, 9 Jun 1920",
     "state": "read in part",
@@ -9051,9 +9074,9 @@
     "reading": "texts/6449_reading.md",
     "translation": "texts/6449_translation.md",
     "summary": "With the command of the […] army […] with […]mi Commands […]ji and with […] […] please [communicate] in code \"St 1\" and cipher \"St 3\". With the division [commands] […] [should] [communicate] in code St 2 and [cipher] Jota 1. Code St […] and cipher Jota 2 are n… No draft; read with the recovered key alone.",
-    "cipher_words": 44,
-    "holes": 14,
-    "read_share": 0.682,
+    "cipher_words": 43,
+    "holes": 12,
+    "read_share": 0.721,
     "note": "Basis: no plaintext of its own; read with the recovered key alone. Lab reading read by Claude Fable 5.2 (main lane); cross-provider review by OpenAI GPT-6.2 Sol (Codex): \"vetted: The command and cipher names stay fragmentary and the St 2 normalization is explained.\". Words on open, grade C or disputed units and supplied letters are bracketed."
    },
    {
@@ -9403,8 +9426,8 @@
     "translation": "texts/6753_translation.md",
     "summary": "In reply to [your] report of 14/1 1920 in […] of the [departure] of a Romanian liaison officer to […], to […] [further] and the character of [the same], after which instructions will be sent; at present the [liaison] officer [at] […] is [Major] Cont[…]ine[sc]u. O jego wy[…] […] […] wiadomości (information about his wy[…], with the object incomplete). No draft; read with the recovered key alone.",
     "cipher_words": 36,
-    "holes": 16,
-    "read_share": 0.556,
+    "holes": 17,
+    "read_share": 0.528,
     "note": "Basis: no plaintext of its own; read with the recovered key alone. Lab reading first read by GPT-6.3 Astra (Codex lane), revised by Claude Fable 5.2 (southern lane); cross-provider review by OpenAI GPT-6.2 Sol (Codex): \"vetted: Both liaison-officer references replay, and the received strip now anchors the January transmission date.\". Words on open, grade C or disputed units and supplied letters are bracketed."
    },
    {
@@ -9563,8 +9586,8 @@
     "translation": "texts/6314_translation.md",
     "summary": "For […]owski. According to […] reports, […] are now [preparing] a [special] cipher which they will try to […][ć] to the [Polish] [authorities]. With this [cipher] […] will accordingly s[…]owa[…] telegrams. […] yourselves [on guard?] (bacz[…]) […]. No draft; read with the recovered key alone.",
     "cipher_words": 30,
-    "holes": 15,
-    "read_share": 0.5,
+    "holes": 14,
+    "read_share": 0.533,
     "note": "Basis: no plaintext of its own; read with the recovered key alone. Lab reading read by GPT-6.3 Astra (Codex lane, test A); cross-provider review by Claude Opus 5.5: \"vetted: \"will accordingly s[…]owa[…] telegrams\" is carried. \"[on guard?] (bacz[…])\" marks the supply.\". Words on open, grade C or disputed units and supplied letters are bracketed."
    },
    {
@@ -9579,9 +9602,9 @@
     "reading": "texts/6363_reading.md",
     "translation": "texts/6363_translation.md",
     "summary": "In reply to [your] no. […] […]. […]e conclusion of a suitable [defensive] convention […]y in the […]cji of Supreme Command[…]. For […] […]ie the beg[inn]ing of […] [negotiations] has […]e [significance] [as] t[…]t[…] in the […]u of our [delegation] in […]ze. Try to […] […]a […]ła on the part of Romania because […] […] […] […] of the agreement. Negotiations mi[…] […] take place[…] in Bucharest[…]. No draft; read with the recovered key alone.",
-    "cipher_words": 52,
-    "holes": 33,
-    "read_share": 0.365,
+    "cipher_words": 50,
+    "holes": 31,
+    "read_share": 0.38,
     "note": "Basis: no plaintext of its own; read with the recovered key alone. Lab reading read by GPT-6.3 Astra (Codex lane, test A); cross-provider review by Claude Opus 5.5: \"vetted: \"Try to\" (*stara[ć] się*), \"[on the] part of Romania\", \"take place[…]\" (*odby[…]*), \"For […] […]ie\" and \"as t[…]t[…]\" are rendered.\". Words on open, grade C or disputed units and supplied letters are bracketed."
    },
    {
@@ -9614,8 +9637,8 @@
     "translation": "texts/6403_translation.md",
     "summary": "Please [notify] Captain […] […]go […] detained […] by the Second Section. […]anowski. Send[…] the [courier]. […] oneself with […]iem […] […] […] and action[…] […]sko […]dy [new] […]. The arms question […] at present most important[…]. No draft; read with the recovered key alone.",
     "cipher_words": 31,
-    "holes": 20,
-    "read_share": 0.355,
+    "holes": 18,
+    "read_share": 0.419,
     "note": "Basis: no plaintext of its own; read with the recovered key alone. Lab reading read by GPT-6.3 Astra (Codex lane, test A); cross-provider review by Claude Opus 5.5: \"vetted: The added \"concerning\" is gone. *zatrzym[…]* \"detain[…]\", *wysy[…]* \"Send[…]\", *akcj[…]* \"action[…]\" and *nowy* \"new\" are rendered.\". Words on open, grade C or disputed units and supplied letters are bracketed."
    },
    {
@@ -9672,8 +9695,8 @@
     "translation": "texts/6504_translation.md",
     "summary": "[…]owan [Berlinki] from […] […] […]a send to […][…], where the war matériel will be on site in accordance with the officer’s [instructions…] roz[…] […] […]y into [railway] [wagons] and [transported] to […] […]. [General] Nie[…]w[ski]. No draft; read with the recovered key alone.",
     "cipher_words": 31,
-    "holes": 18,
-    "read_share": 0.419,
+    "holes": 16,
+    "read_share": 0.484,
     "note": "Basis: no plaintext of its own; read with the recovered key alone. Lab reading read by GPT-6.3 Astra (Codex lane, test A); cross-provider review by Claude Opus 5.5: \"vetted: Disagreement settled for Astra (above). English: \"[…]owan Berlinki\", \"roz[…]\", \"into railway [wagons]\" and \"General Nie[…]w[ski]\" are carried.\". Words on open, grade C or disputed units and supplied letters are bracketed."
    },
    {
@@ -9756,9 +9779,9 @@
     "reading": "texts/7014_reading.md",
     "translation": "texts/7014_translation.md",
     "summary": "Repeat [your] [telegram] no. […] […] dated […] 6 [June?], because […] […] […]na. No draft; read with the recovered key alone.",
-    "cipher_words": 13,
-    "holes": 8,
-    "read_share": 0.385,
+    "cipher_words": 12,
+    "holes": 6,
+    "read_share": 0.5,
     "note": "Basis: no plaintext of its own; read with the recovered key alone. Lab reading read by GPT-6.3 Astra (Codex lane, test A); cross-provider review by Claude Opus 5.5: \"vetted: \"6 [June?]\" now marks the numeral. The final *[…]na* is carried. The provisional map passes (12.75 / 26.76).\". Words on open, grade C or disputed units and supplied letters are bracketed."
    },
    {
@@ -9858,9 +9881,9 @@
     "reading": "texts/6317_reading.md",
     "translation": "texts/6317_translation.md",
     "summary": "Because of […]y, the departure […]ięty. Ołowsk[…]. Please [reserve] [quarters] until […] […]a. [If] possible […] […]ać the […] matter. No draft; read with the recovered key alone.",
-    "cipher_words": 19,
-    "holes": 12,
-    "read_share": 0.368,
+    "cipher_words": 18,
+    "holes": 10,
+    "read_share": 0.444,
     "note": "Basis: no plaintext of its own; read with the recovered key alone. Lab reading read by GPT-6.3 Astra (Codex lane, test A); cross-provider review by Claude Opus 5.5: \"vetted: R1 fixes made: \"Ołowsk[…]\" carried; \"Because of […]y, the departure […]ięty\" keeps the two clauses apart. Phase 6: 3507 *kwater* (B) opened as *Kwaterę*, \"quarters\" unbracketed; the Cribs now cite the stem, not a proposal.\". Words on open, grade C or disputed units and supplied letters are bracketed."
    },
    {
@@ -9893,8 +9916,8 @@
     "translation": "texts/6361_translation.md",
     "summary": "From […] […]ano: the Sovie[t] government [bought] [American] […]y [located] in Haw[…] and […] and [wants] to […] [them]. Verify and […ować]. No draft; read with the recovered key alone.",
     "cipher_words": 21,
-    "holes": 13,
-    "read_share": 0.381,
+    "holes": 11,
+    "read_share": 0.476,
     "note": "Basis: no plaintext of its own; read with the recovered key alone. Lab reading read by GPT-6.3 Astra (Codex lane, test A); cross-provider review by Claude Opus 5.5: \"vetted: \"[…]ano\" and \"[…]ować\" are carried; *[amerykańsk]ie* (C) stays \"[American]\". Phase 6 only adds the colon (5417) after *[…]ano*, in both languages.\". Words on open, grade C or disputed units and supplied letters are bracketed."
    },
    {
@@ -10019,7 +10042,7 @@
    {
     "doc": "6465",
     "label": "6465 · disp. 28068 · Warsaw → Riga, 14 Jul 1920",
-    "state": "decoded, not read",
+    "state": "read in part",
     "language": "pl",
     "transcription": [
      "texts/6465_sheet.txt"
@@ -10029,9 +10052,17 @@
     "translation": "texts/6465_translation.md",
     "summary": "Direct [contact] with Latvia and Estonia through Dźwińsk was […] the Bolshevik offensive […]na. The […ing] of […] with the help of […]ów is necessary. It is necessary to […] the consent of the [Latvian] authorities to […] […] […] and to include the […] details precisely. [Result] […]. [Notify] […]a [Bogusławski]. A liaison officer of the [1st] Army remains with the [Latvian] command in Dźwińsk. From […] cipher. … No draft; read with the recovered key alone.",
     "cipher_words": 60,
-    "holes": 26,
-    "read_share": 0.567,
-    "note": "Basis: no plaintext of its own; read with the recovered key alone. Lab reading read by GPT-6.3 Astra (Codex lane, test A); cross-provider review by Claude Opus 5.5: \"vetted: First-review fixes made: \"The […]ing of […] with the help of […]ów is necessary\", \"It is necessary to […] the consent\", \"to include the […] details precisely\" and \"Result […]\". 6685 *Dźwińsk* (twice), 3401 *[Bogu]sławsk[ie]go* (*sk*) and 3428 *łącznikow[y]* / \"liaison\" are opened. 3562 stays a C lead (\"From […] cipher\").\". Words on open, grade C or disputed units and supplied letters are bracketed."
+    "holes": 24,
+    "read_share": 0.6,
+    "note": "Basis: no plaintext of its own; read with the recovered key alone. Lab reading read by GPT-6.3 Astra (Codex lane, test A); cross-provider review by Claude Opus 5.5: \"vetted: First-review fixes made: \"The […]ing of […] with the help of […]ów is necessary\", \"It is necessary to […] the consent\", \"to include the […] details precisely\" and \"Result […]\". 6685 *Dźwińsk* (twice), 3401 *[Bogu]sławsk[ie]go* (*sk*) and 3428 *łącznikow[y]* / \"liaison\" are opened. 3562 stays a C lead (\"From […] cipher\").\". Words on open, grade C or disputed units and supplied letters are bracketed.",
+    "reading_review": {
+     "grade": "B",
+     "by": "Claude Opus 5.6 (AI agent, for the maintainers); not a person",
+     "date": "2026-12-31",
+     "reader_kind": "model",
+     "independent": false,
+     "note": "Read as Polish: George Lasry's fuller text (https://www.ww1ciphers.com/m/1696) with every word that our key or a second telegram does not confirm in brackets: 36 of 60 words stand. The sentences hold together around the holes; the bracketed words are not readings."
+    }
    },
    {
     "doc": "6476",
@@ -10112,10 +10143,11 @@
     "doc": "6683",
     "reading_review": {
      "grade": "B",
-     "by": "PR review of #5513 (AI agent, for the maintainers); not a person",
+     "by": "Claude Opus 5.6 (AI agent, for the maintainers); not a person",
+     "date": "2026-12-31",
      "reader_kind": "model",
-     "date": "2026-12-30",
-     "note": "Captain Merian Cooper did not return from a flight on 13 July and nothing more is known of him. Open: the squadron's name and several bracketed words. 31 of 50 cipher words read (62.0%)."
+     "independent": false,
+     "note": "Read as Polish: George Lasry's fuller text (https://www.ww1ciphers.com/m/1937) with every word that our key or a second telegram does not confirm in brackets: 31 of 50 words stand. The sentences hold together around the holes; the bracketed words are not readings."
     },
     "label": "6683 · disp. 3008/lot.pf. · Warsaw → Washington, 22 Sep 1920",
     "state": "read in part",
@@ -10407,8 +10439,8 @@
     "translation": "texts/6652_translation.md",
     "summary": "In reply to [your] […] […] of [10…], […] [4] on ow[…] […] […]e there is cooperation of […] neutral Lithuanians with the [Bolsheviks]. […] further [text] enciphered with […]em Metus. […] beg[ins] [anew] after […]ie ([…] […]2). No draft; read with the recovered key alone.",
     "cipher_words": 33,
-    "holes": 20,
-    "read_share": 0.394,
+    "holes": 18,
+    "read_share": 0.455,
     "note": "Basis: no plaintext of its own; read with the recovered key alone. Lab reading read by GPT-6.3 Astra (Codex lane, fifth pass); cross-provider review by Claude Opus 5.5: \"vetted: -\". Words on open, grade C or disputed units and supplied letters are bracketed."
    },
    {
@@ -10465,7 +10497,7 @@
    {
     "doc": "7163",
     "label": "7163 · disp. 28706 · Warsaw → London, 9 Jul 1920",
-    "state": "decoded, not read",
+    "state": "read in part",
     "language": "pl",
     "transcription": [
      "texts/7163_sheet.txt"
@@ -10475,9 +10507,17 @@
     "translation": "texts/7163_translation.md",
     "summary": "[…] [1] July no. 1458. Supreme Command agrees in principle to […] Captain […] […an]. It is necessary to ze[…] and […]yć the [legation] details […]e […]ing of the composition and costs of […]a of the detachment. […]ja […]a will be […] given. No draft; read with the recovered key alone.",
     "cipher_words": 31,
-    "holes": 14,
-    "read_share": 0.548,
-    "note": "Basis: no plaintext of its own; read with the recovered key alone. Lab reading read by GPT-6.3 Astra (Codex lane, test A); cross-provider review by Claude Opus 5.5: \"vetted: (The scan of m4537 is left to the main lane.) Renumbering consistent: unit 29 is *szczegóły* (5749), 52 units in decryption.tsv and Measured. Earlier fixes made: \"It is necessary to\" (*Należy*), and the London reply on p. 106 (Kłoczkowski, no. 1561, ref. 28706, illegible repeat, same encipherment errors) is described in the Cribs. 8349 *58* gives \"no. 1458\" in both languages. 2303, 9473 and 8561 (C) stay bracketed (*[…]yć*, *[…]e*, *[…]owania* / \"[…]ing\").\". Words on open, grade C or disputed units and supplied letters are bracketed."
+    "holes": 11,
+    "read_share": 0.645,
+    "note": "Basis: no plaintext of its own; read with the recovered key alone. Lab reading read by GPT-6.3 Astra (Codex lane, test A); cross-provider review by Claude Opus 5.5: \"vetted: (The scan of m4537 is left to the main lane.) Renumbering consistent: unit 29 is *szczegóły* (5749), 52 units in decryption.tsv and Measured. Earlier fixes made: \"It is necessary to\" (*Należy*), and the London reply on p. 106 (Kłoczkowski, no. 1561, ref. 28706, illegible repeat, same encipherment errors) is described in the Cribs. 8349 *58* gives \"no. 1458\" in both languages. 2303, 9473 and 8561 (C) stay bracketed (*[…]yć*, *[…]e*, *[…]owania* / \"[…]ing\").\". Words on open, grade C or disputed units and supplied letters are bracketed.",
+    "reading_review": {
+     "grade": "B",
+     "by": "Claude Opus 5.6 (AI agent, for the maintainers); not a person",
+     "date": "2026-12-31",
+     "reader_kind": "model",
+     "independent": false,
+     "note": "Read as Polish: George Lasry's fuller text (https://www.ww1ciphers.com/m/1676) with every word that our key or a second telegram does not confirm in brackets: 20 of 31 words stand. The sentences hold together around the holes; the bracketed words are not readings."
+    }
    },
    {
     "doc": "6265",
@@ -10525,9 +10565,9 @@
     "reading": "texts/6298_reading.md",
     "translation": "texts/6298_translation.md",
     "summary": "In reply to [your] no. [12][…]. Conduct[…] […] the action for agreement despite our […] efforts has [so] [far] not […]a [konkr] […] […] [results]. Now under the impact of defeat, Wrangl[…]’s representatives […]ją for help […] […] […]nie [accept] Poland’s borders, […] […]ych in [Riga]. […] […] to […] […]go […], which […] […] […]ą also on relations with […]ów … No matching draft found. Read with the recovered key.",
-    "cipher_words": 66,
-    "holes": 36,
-    "read_share": 0.455,
+    "cipher_words": 65,
+    "holes": 34,
+    "read_share": 0.477,
     "note": "Basis: no plaintext of its own; read with the recovered key alone. Lab reading GPT-6.3 Astra; cross-provider review by Claude Opus 5.5: \"vetted\". Words on open, grade C or disputed units and supplied letters are bracketed."
    },
    {
@@ -10645,8 +10685,8 @@
     "translation": "texts/6516_translation.md",
     "summary": "Bolshevik detachments from [our] front have recently not […] […]y. It is not […]ą […] the Bolsheviks […] […] forces from the Polish [front] to [Wrangel’s] front. […] […] the [4th], […], […], […] and 14th cavalry divisions are operating and form[…] the [1st] Cavalry [Army], [10] and […] […] […]. Of the 3rd Cavalry Corps and […] division […]. Strength of a cavalry division up to […] sa[bre]s … No matching draft found. Read with the recovered key.",
     "cipher_words": 83,
-    "holes": 44,
-    "read_share": 0.47,
+    "holes": 41,
+    "read_share": 0.506,
     "note": "Basis: no plaintext of its own; read with the recovered key alone. Lab reading GPT-6.3 Astra; cross-provider review by Claude Opus 5.5: \"vetted\". Words on open, grade C or disputed units and supplied letters are bracketed."
    },
    {
@@ -10771,8 +10811,8 @@
     "translation": "texts/6666_translation.md",
     "summary": "Supreme Command has received word that the Bolshevik […] in relation to Finland has as […]ę […]ę of [German] […] circles [which] […] to conduct [export] to [Russia] through [Fi][…]. Here […] […] participation of […]ien[…] […]t Germany and in [Finland]. Considerable stocks of […]s, especially [lorries], […] be prepared at […]fski. Communicated for the purpose of […][ia]. No matching draft found. Read with the recovered key.",
     "cipher_words": 51,
-    "holes": 22,
-    "read_share": 0.569,
+    "holes": 20,
+    "read_share": 0.608,
     "note": "Basis: no plaintext of its own; read with the recovered key alone. Lab reading GPT-6.3 Astra; cross-provider review by Claude Opus 5.5: \"vetted\". Words on open, grade C or disputed units and supplied letters are bracketed."
    },
    {
@@ -10838,9 +10878,9 @@
     "reading": "texts/6690_reading.md",
     "translation": "texts/6690_translation.md",
     "summary": "[Notice] is [given] for the purpose of [informing] the Romanian staff. […] […] September the […] front was z[…]any. The former commander of the […] front, Jegorow, ob[…] command of the [10] 2 Army. That day […] front […] with […]ibą in […][…]. Front command […] […] Frunze … No matching draft found. Read with the recovered key.",
-    "cipher_words": 72,
-    "holes": 33,
-    "read_share": 0.542,
+    "cipher_words": 71,
+    "holes": 31,
+    "read_share": 0.563,
     "note": "Basis: no plaintext of its own; read with the recovered key alone. Lab reading GPT-6.3 Astra; cross-provider review by Claude Opus 5.5: \"vetted\". Words on open, grade C or disputed units and supplied letters are bracketed."
    },
    {
@@ -10855,9 +10895,9 @@
     "reading": "texts/7009_reading.md",
     "translation": "texts/7009_translation.md",
     "summary": "Order no. […]970/2 of [12] 6 is [annulled]. In the matter of Colonel [Smirnowy] […] of the order ny […] […] […]/2 of […] […], […]ing in connection with S. […] [officer] personnel who may, on the basis of z[…]owania, be […]ed as […] [unfit]. No matching draft found. Read with the recovered key.",
-    "cipher_words": 39,
-    "holes": 18,
-    "read_share": 0.538,
+    "cipher_words": 36,
+    "holes": 12,
+    "read_share": 0.667,
     "note": "Basis: no plaintext of its own; read with the recovered key alone. Lab reading GPT-6.3 Astra; cross-provider review by Claude Opus 5.5: \"vetted\". Words on open, grade C or disputed units and supplied letters are bracketed."
    },
    {
@@ -11114,9 +11154,9 @@
     "reading": "texts/6423_reading.md",
     "translation": "texts/6423_translation.md",
     "summary": "By 2 December the following had been transported from [Petlura’s] army to the […] of the country. […] […] officers, […] […] soldiers, also: […] […] rifles, 40 […] machine guns, […] guns, 4 […] […] [7] 20 [bayonets]? ([bag?neetów]), [497] sabres, 19 [lorries] and 2 armoured [vehicles]. Further figures will be given … No matching draft found. Read with the recovered key.",
-    "cipher_words": 159,
-    "holes": 86,
-    "read_share": 0.459,
+    "cipher_words": 156,
+    "holes": 77,
+    "read_share": 0.506,
     "note": "Basis: no plaintext of its own; read with the recovered key alone. Lab reading GPT-6.3 Astra; cross-provider review by Claude Opus 5.5: \"vetted\". Words on open, grade C or disputed units and supplied letters are bracketed."
    },
    {
@@ -11190,8 +11230,8 @@
     "translation": "texts/6406_translation.md",
     "summary": "In reply to nos. [4] and 13 […]. [General] […]kowski does not […]. Ob[…] the duties and […] się. Pogorski is to [immediately] [hand over] […] duty. No draft; read with the recovered key alone.",
     "cipher_words": 20,
-    "holes": 11,
-    "read_share": 0.45,
+    "holes": 10,
+    "read_share": 0.5,
     "note": "Basis: no plaintext of its own; read with the recovered key alone. Lab reading read by GPT-6.3 Astra (Codex lane, sixth pass); cross-provider review by Claude Opus 5.5: \"vetted: none required; phase 8 fill 4161: […]ę -> służbę (Pogorski is to hand over the service), and shorten the cribs line that leaves the object open; 6407 has obej[…]muje służbę at the same post\". Words on open, grade C or disputed units and supplied letters are bracketed."
    },
    {
@@ -11229,7 +11269,14 @@
     "note": "Basis: no plaintext of its own; read with the recovered key alone. Lab reading read by GPT-6.3 Astra (Codex lane, sixth pass); cross-provider review by Claude Opus 5.5: \"vetted: English nit: (1-go) -> the 1st; phase 8: Niezbędna jest wiadomość, rosyjskie fabryki\". Words on open, grade C or disputed units and supplied letters are bracketed."
    },
    {
-    "doc": "6661", "reading_review": {"grade": "B", "by": "PR review of #5560 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-31", "note": "Read whole: a man, probably Wojtkowski, is an officer of Section 2 and was sent officially to Budapest. Two short sentences that hold, the name is not sure; 9 of 15 cipher words."},
+    "doc": "6661",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #5560 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-31",
+     "note": "Read whole: a man, probably Wojtkowski, is an officer of Section 2 and was sent officially to Budapest. Two short sentences that hold, the name is not sure; 9 of 15 cipher words."
+    },
     "label": "6661 · disp. 42765 · Warsaw → Budapest, 15 Sep 1920",
     "state": "read in part",
     "language": "pl",

@@ -88,3 +88,9 @@ This target remains **`decoded, not read`** by key alone (**11 / 24 = 45.83%** e
   - `65=ь`: *весь* (4/op), *должность*, *прибыть*, *Дьяков* (1850), *повторить* (15/op), *радиосвязь* (111, 145), *связь* (108), *Архангельск*, *удовлетворительно* (145)
   - `86=щ`: *приемщиков* (90), *сообщить* (108), *сообщаю* (111), *сообщите* (4/op)
 - In this wire: `08=ч` (*начсвязи* twice), `14=ф` (in `14 20` full stops and figure groups), `48=ш` (*Шмелев* and figure groups), `65=ь` (figure group); `86=щ` does not occur here.
+
+## Readings on ww1ciphers.com, from George Lasry's requests of 31 December 2026
+
+His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2026-12-31/measure.py`.
+
+- [Station ava to Baku, chief of communications, 28 November 1920](https://www.ww1ciphers.com/m/2963) (his count: 72 of 88 (deciphered)). 61% of his words stand without brackets; our key on our transcription gives 42% letter for letter. The rest depends on corrections or values we do not have from our own copy. State kept (decoded, not read).

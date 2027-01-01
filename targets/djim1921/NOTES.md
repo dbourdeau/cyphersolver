@@ -391,3 +391,11 @@ Codex made the second transcription, wrote a separate solver for the
 internal review and prepared the revised package.
 
 Gemini Carbon, Claude Opus 5.5 and OpenAI Codex made the internal digit checks. For 785, 786 and 3064, OpenAI Codex made the first copy, recovered the orders and proposed the readings. Claude Opus 5.5 made a second copy and repeated the order search with a separate program. OpenAI Codex checked the disputed fields on the scans and joined the evidence. All model reviews were internal. Andrew Beling worked on neighbouring Kopp and RAION messages.
+
+## Readings on ww1ciphers.com, from George Lasry's requests of 31 December 2026
+
+His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2026-12-31/measure.py`.
+
+- [Berlin to Moscow, 12 March 1921](https://www.ww1ciphers.com/m/15196) (his count: deciphered). His text goes beyond the DJIM table as this folder holds it; the values he uses beyond it are not derived here. State kept.
+- [Kopp, Berlin, to Chicherin, Moscow, 15 March 1921](https://www.ww1ciphers.com/m/9283) (his count: deciphered). His text goes beyond the DJIM table as this folder holds it; the values he uses beyond it are not derived here. State kept.
+- [Kopp, Berlin, to Chicherin, Moscow, 22 March 1921](https://www.ww1ciphers.com/m/9282) (his count: deciphered). His text goes beyond the DJIM table as this folder holds it; the values he uses beyond it are not derived here. State kept.

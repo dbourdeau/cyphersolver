@@ -384,6 +384,12 @@
    ],
    "what": "Compared with the Book J telegrams of the same days and with Conger's telegram of 4 June (FRUS 1900, d117).",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "literature search",
+   "what": "George Lasry's requests of 31 December 2026 (research/ww1ciphers_lasry_2026-12-31/requests.md): 2 record(s) of this target copied into ww1ciphers_lasry.md with their credit lines and measured against our own decryption where we have one.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -435,6 +441,22 @@
     "role": "solution",
     "date": "2026-12-27",
     "note": "with Claude"
+   },
+   {
+    "who": "lasry",
+    "role": "solution",
+    "date": "2026-12",
+    "covers": "ww1ciphers readings, requests of 31 Dec 2026",
+    "source": "https://www.ww1ciphers.com/m/11254",
+    "note": "First or fuller readings on the WWI Cipher Repository of 1 message(s): Bouillard, engineer of the Peking–Hankow railway, Peking, to Jean Jadot, engineer in charge of the construction of the Peking–Hankow railway, Hankow, 30 May 1900 (https://www.ww1ciphers.com/m/11254): \"Modern decryption by George Lasry, December 2026, with Sittler’s dictionary identified by Brice Dudout ([Cyphersolver joostens1900]), 25 December 2026\". Copied into ww1ciphers_lasry.md; our counts are not raised by them unless a document says so."
+   },
+   {
+    "who": "dudout",
+    "role": "solution",
+    "date": "2026-12",
+    "covers": "Joostens to Jadot, 29 May 1900 (image 531)",
+    "source": "https://www.ww1ciphers.com/m/11252",
+    "note": "Modern decryption by Brice Dudout ([Cyphersolver pull request 4260]), December 2026"
    }
   ],
   "gaps": [
@@ -474,7 +496,13 @@
     "translation": "translation_528.md",
     "language": "fr",
     "state": "read in part",
-    "reading_review": {"grade": "B", "by": "PR review of #4418 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-27", "note": "Telegraphic French in connected sentences (railway cut, the eight powers land sailors). Holes: 5710 au minimum does not fit, 2170 is a blank line given by the sense. Small words and endings supplied and marked."},
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #4418 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-27",
+     "note": "Telegraphic French in connected sentences (railway cut, the eight powers land sailors). Holes: 5710 au minimum does not fit, 2170 is a blank line given by the sense. Small words and endings supplied and marked."
+    },
     "read_share": 0.917,
     "cipher_words": 24,
     "holes": 2,
@@ -489,7 +517,13 @@
     "translation": "translation_538.md",
     "language": "fr",
     "state": "read in part",
-    "reading_review": {"grade": "B", "by": "PR review of #4418 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-27", "note": "Connected telegraphic French (staff taken refuge, Changhsintien destroyed, six months, the powers and the Chinese government). The last two words of the message do not fit and stand open; 2170 is a blank line given by the sense."},
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #4418 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-27",
+     "note": "Connected telegraphic French (staff taken refuge, Changhsintien destroyed, six months, the powers and the Chinese government). The last two words of the message do not fit and stand open; 2170 is a blank line given by the sense."
+    },
     "read_share": 0.932,
     "cipher_words": 44,
     "holes": 3,
@@ -504,7 +538,13 @@
     "translation": "translation_540.md",
     "language": "fr",
     "state": "read",
-    "reading_review": {"grade": "A", "by": "PR review of #4418 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-27", "note": "Two complete questions in good French, about an escort lent by the Austrian charge d'affaires. One word, danger, rests on a supposed slip of one figure and is marked. Units recomputed from George Lasry's figures: same output."},
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4418 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-27",
+     "note": "Two complete questions in good French, about an escort lent by the Austrian charge d'affaires. One word, danger, rests on a supposed slip of one figure and is marked. Units recomputed from George Lasry's figures: same output."
+    },
     "read_share": 0.957,
     "cipher_words": 23,
     "holes": 1,
@@ -519,7 +559,13 @@
     "translation": "translation_543.md",
     "language": "fr",
     "state": "read",
-    "reading_review": {"grade": "A", "by": "PR review of #4418 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-27", "note": "Connected French from start to end (attack on the builders, the missing, Cossacks, the threatened lines). One personal name open. Pekin and Tientsin are blank lines of the book given by the sense. Units recomputed from George Lasry's figures: same output."},
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4418 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-27",
+     "note": "Connected French from start to end (attack on the builders, the missing, Cossacks, the threatened lines). One personal name open. Pekin and Tientsin are blank lines of the book given by the sense. Units recomputed from George Lasry's figures: same output."
+    },
     "read_share": 0.983,
     "cipher_words": 58,
     "holes": 1,
@@ -534,7 +580,13 @@
     "translation": "translation_546.md",
     "language": "fr",
     "state": "read",
-    "reading_review": {"grade": "A", "by": "PR review of #4418 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-27", "note": "Complete formal French with its subordinate clauses; every unit gives a book entry that fits. Pekin is a blank line of the book given by the sense. Units recomputed from George Lasry's figures: same output."},
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4418 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-27",
+     "note": "Complete formal French with its subordinate clauses; every unit gives a book entry that fits. Pekin is a blank line of the book given by the sense. Units recomputed from George Lasry's figures: same output."
+    },
     "read_share": 1.0,
     "cipher_words": 34,
     "holes": 0,
@@ -549,7 +601,13 @@
     "translation": "translation_548.md",
     "language": "fr",
     "state": "read",
-    "reading_review": {"grade": "A", "by": "PR review of #4418 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-27", "note": "Connected French, sentence by sentence (three protests, the Chinese government's responsibility, the guarantee for the loan). The two blank-line words (9484 twice, 2170 once) are given by the sense and marked."},
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4418 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-27",
+     "note": "Connected French, sentence by sentence (three protests, the Chinese government's responsibility, the guarantee for the loan). The two blank-line words (9484 twice, 2170 once) are given by the sense and marked."
+    },
     "read_share": 0.953,
     "cipher_words": 64,
     "holes": 3,
@@ -564,7 +622,13 @@
     "translation": "translation_550.md",
     "language": "fr",
     "state": "read in part",
-    "reading_review": {"grade": "B", "by": "PR review of #4418 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-27", "note": "Connected French about a loan and a negotiator, but two of its actors (5094, 2166) are not read and one word rests on a supposed slip."},
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #4418 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-27",
+     "note": "Connected French about a loan and a negotiator, but two of its actors (5094, 2166) are not read and one word rests on a supposed slip."
+    },
     "read_share": 0.893,
     "cipher_words": 28,
     "holes": 3,
@@ -579,7 +643,13 @@
     "translation": "translation_554.md",
     "language": "fr",
     "state": "read in part",
-    "reading_review": {"grade": "B", "by": "PR review of #4418 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-27", "note": "Short telegram in connected French about a missing Belgian; three of 25 units rest on supposed slips of a figure (apprends, the middle of the name Balliau, the employer). Units recomputed from George Lasry's figures: same output."},
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #4418 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-27",
+     "note": "Short telegram in connected French about a missing Belgian; three of 25 units rest on supposed slips of a figure (apprends, the middle of the name Balliau, the employer). Units recomputed from George Lasry's figures: same output."
+    },
     "read_share": 0.88,
     "cipher_words": 25,
     "holes": 3,

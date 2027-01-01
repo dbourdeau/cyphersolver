@@ -175,3 +175,9 @@ George Lasry reads these messages further than this target does, or where it had
 ## Verification of George Lasry's readings (30 December 2026)
 
 The telegram of p. 77 (part 2 of XI/481.5/77, ww1ciphers m/463) is not a document of this target. Our key.tsv applied to his 12 groups gives his 12 letters, *pase solisite*. It is not counted: the groups are his transcription only, not checked against the scan here. See lasry_verification.md.
+
+## Readings on ww1ciphers.com, from George Lasry's requests of 31 December 2026
+
+His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2026-12-31/measure.py`.
+
+- [Lieutenant Colonel Fernando de León G., km 1425, to Mayor Lisandro H. Fernández, Chihuahua, 9 February 1917](https://www.ww1ciphers.com/m/372) (his count: 24 of 24 (deciphered)). Not held here before. His reading, copied; it is not replayed here, not a document of profile.json and not in our counts.

@@ -92,3 +92,10 @@ On 27 December 2026 we found no reading on the repository's site or here (main, 
 Claude Opus 5.6, run as an agent by minimumnz, did the search, the look-ups, the readings and the translations. Two further AI agents reviewed the first version. No person has checked the readings.
 
 Tests: [verification/README.md](verification/README.md).
+
+## Readings on ww1ciphers.com, from George Lasry's requests of 31 December 2026
+
+His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2026-12-31/measure.py`.
+
+- [Bouillard, engineer of the Peking–Hankow railway, Peking, to Jean Jadot, engineer in charge of the construction of the Peking–Hankow railway, Hankow, 30 May 1900](https://www.ww1ciphers.com/m/11254) (his count: deciphered). A telegram this folder did not hold as a document (Bouillard to Jadot, catalogue 12351): his reading, copied here.
+- [Maurice Joostens, Belgian Minister, Peking, to Jean Jadot, engineer in charge of the construction of the Peking–Hankow railway, Hankow, 29 May 1900](https://www.ww1ciphers.com/m/11252) (his count: 23 of 23 (deciphered)). Not held here before. His reading, copied; it is not replayed here, not a document of profile.json and not in our counts.

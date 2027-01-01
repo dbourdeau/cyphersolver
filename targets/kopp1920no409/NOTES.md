@@ -55,3 +55,9 @@ The new copy differs from the earlier ones in six places, and the scan supports 
 ## Credits
 
 The Polish receiving staff made the surviving intercept. Daniel Bourdeau’s catalogue identified the dated dispatch and earlier repeat request. Andrew Beling directed the contribution. GPT-6.3 Astra (high) ran the original key searches and selected-width shuffle refits. GPT-6.2 Sol (high) made the ink transcriptions and image checks, froze the bilingual interpretation, checked the documentary context, and replayed the controls. The two ink passes are separate evidence records by the same model. The reference language model inherits corpus and transliteration from tttzqw with Gemini 4 Carbon and includes related readings by Craig Vander Galien and collaborators. The memoir gives its own participant account and receives separate credit. [Sources and contribution scope](PRIOR_ART.md)
+
+## Readings on ww1ciphers.com, from George Lasry's requests of 31 December 2026
+
+His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2026-12-31/measure.py`.
+
+- [Kopp, Berlin, to Chicherin, Moscow, 29 October 1920](https://www.ww1ciphers.com/m/2744) (his count: deciphered). 63% of his words stand without brackets; our key on our transcription gives 58% letter for letter. The rest depends on corrections or values we do not have from our own copy. State kept (decoded, not read).

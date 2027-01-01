@@ -304,9 +304,20 @@
         "language-model scoring",
         "simulated annealing"
       ]
+    },
+    {
+      "date": "2026-12-31",
+      "kind": "literature search",
+      "what": "George Lasry's requests of 31 December 2026 (research/ww1ciphers_lasry_2026-12-31/requests.md): 1 record(s) of this target copied into ww1ciphers_lasry.md with their credit lines and measured against our own decryption where we have one.",
+      "result": "worked"
     }
   ],
-  "outcome": {"validation": {"date": "2026-12-11", "verdict": "not applicable", "notes": "Transposition: letters are unchanged, so the token-key test does not apply; shuffled-letter controls and 2,000 wrong column orders per telegram are in controls.json and evidence/."}, 
+  "outcome": {
+    "validation": {
+      "date": "2026-12-11",
+      "verdict": "not applicable",
+      "notes": "Transposition: letters are unchanged, so the token-key test does not apply; shuffled-letter controls and 2,000 wrong column orders per telegram are in controls.json and evidence/."
+    },
     "method": "key recovered from ciphertext-only",
     "method_basis": "For the three counted telegrams. Each order was fitted on the transcribed telegram with the published Stomoniakov method, without plaintext cribs. No 1921 message key was used. The two supplements use ciphertext and clear service indicators. The 772 fit uses language material derived from 771. Neither order is an independently validated key.",
     "contribution": [
@@ -348,6 +359,14 @@
         "date": "2026-12-13",
         "covers": "the provisional column orders of dispatches 771 and 772",
         "note": "Collated both receptions of each message and recovered candidate orders of widths 27 and 24 with AI agents. Neither text enters the reading total."
+      },
+      {
+        "who": "lasry",
+        "role": "solution",
+        "date": "2026-12",
+        "covers": "ww1ciphers readings, requests of 31 Dec 2026",
+        "source": "https://www.ww1ciphers.com/m/15313",
+        "note": "First or fuller readings on the WWI Cipher Repository of 1 message(s): Viktor Kopp to Georgy Chicherin, 17 December 1920 (https://www.ww1ciphers.com/m/15313): \"Modern decryption by Andrew Beling ([Cyphersolver, kopp1920]) and George Lasry, December 2026\". Copied into ww1ciphers_lasry.md; our counts are not raised by them unless a document says so."
       }
     ],
     "texts": [

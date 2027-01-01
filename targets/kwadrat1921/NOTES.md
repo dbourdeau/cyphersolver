@@ -97,3 +97,10 @@ The first command checks input hashes, keys, raw columns, word spans, counts and
 The plain docs/_validate.py command has no Russian model registered. The last two commands run its validator with a Cyrillic alphabet and the Russian Wikipedia text in [stomoniakov1921](../stomoniakov1921/ru_wiki_corpus.txt.gz), credited to Wikipedia contributors and to tttzqw / Gemini 4 Carbon for the corpus in that target. The adapter folds ё to е, й to и and ъ to ь. It leaves scoring, shuffling, refits, seed and thresholds unchanged. All 252 positions enter validation.tsv. The 64 nonletters or gaps break the stream. The 188 assigned letters yield 157 overlapping four-letter sequences. The reading scores −2.762 against a best random key of −4.839 and best shuffled refit of −3.351. Six refits give limited resolution. The fake control fails. Selection and collation were retrospective. These tests cannot establish the dates or priority.
 
 AI disclosure. OpenAI Codex transcribed and collated the images, reconstructed the table, read and translated the text, and wrote the tests. Google Gemini supplied a blind transcription and internal review. Model reviews were internal. Craig Vander Galien reviewed the reading.
+
+## Readings on ww1ciphers.com, from George Lasry's requests of 31 December 2026
+
+His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2026-12-31/measure.py`.
+
+- [Lwów, CAW-WBH, I.301.8.664/3, p. 136, 20 November 1921](https://www.ww1ciphers.com/m/2927) (his count: 50 of 87 (partially deciphered)). Not held here before. His reading, copied; it is not replayed here, not a document of profile.json and not in our counts.
+- [Lwów, CAW-WBH, I.301.8.664/3, p. 55, 19 November 1921](https://www.ww1ciphers.com/m/2919) (his count: 139 of 155 (partially deciphered)). Not held here before. His reading, copied; it is not replayed here, not a document of profile.json and not in our counts.

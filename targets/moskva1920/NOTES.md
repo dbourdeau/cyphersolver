@@ -104,3 +104,9 @@ Tarruck Wheeler (`tarruckwheeler`, issue #3606, PR #4003, CC BY 4.0 for the tran
 
 - 329323 (664/1 p. 127, group 18), fifth figure written over - read: 2; checked: decode; gives а in запятая. The review did not see the scan (the archive's server did not answer on 30 Dec 2026).
 - 299241 (664/1 p. 131, group 17), second figure may be a 3 - read: 9; checked: decode; the group is not used in the reading.
+
+## Readings on ww1ciphers.com, from George Lasry's requests of 31 December 2026
+
+His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2026-12-31/measure.py`.
+
+- [Stations 5LCH and 5ZU to Station 7CO, 23 December 1920](https://www.ww1ciphers.com/m/4234) (his count: 656 of 691 (deciphered)). 70% of his words stand without brackets; our key on our transcription gives 29% letter for letter. The rest depends on corrections or values we do not have from our own copy. State kept (read in part).

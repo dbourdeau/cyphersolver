@@ -152,6 +152,12 @@
    ],
    "what": "Independent cold check by an AI agent of ours that did not build the package: own transcription from the archive PDF (82 letters agree), own decoder and 4-gram table, 3,000 shuffles each of letters and of pairs (best -5.823 and -5.782 against -4.982); count confirmed.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "literature search",
+   "what": "George Lasry's requests of 31 December 2026 (research/ww1ciphers_lasry_2026-12-31/requests.md): 1 record(s) of this target copied into ww1ciphers_lasry.md with their credit lines and measured against our own decryption where we have one.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -208,6 +214,14 @@
     "note": "the O/C East Waterford Brigade's typed copy of the intercepted message (7 Feb 1921, Collins Papers IE-MA-CP-05-02-12 p. 4)",
     "date": "1921",
     "source": "https://www.militaryarchives.ie/uploads/MAC-002/IE_MA_CP_05_02_12.pdf#page=4"
+   },
+   {
+    "who": "lasry",
+    "role": "solution",
+    "date": "2026-12",
+    "covers": "ww1ciphers readings, requests of 31 Dec 2026",
+    "source": "https://www.ww1ciphers.com/m/3880",
+    "note": "First or fuller readings on the WWI Cipher Repository of 1 message(s): Mullinahone, 5 February 1921 (https://www.ww1ciphers.com/m/3880): \"Modern decryption by Andrew Beling ([Cyphersolver pull request 3223]), 22 December 2026, and, independently, by George Lasry, December 2026\". Copied into ww1ciphers_lasry.md; our counts are not raised by them unless a document says so."
    }
   ],
   "texts": [
@@ -223,7 +237,13 @@
     "floor_used": false,
     "cipher_words": 18,
     "holes": 8,
-    "reading_review": {"grade": "B", "by": "PR review of #3223 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-23", "note": "Low edge: a hole in each sentence, 10 of 18 words. The second part still reads as an order and a question (watch Private Smith; is he giving away information)."},
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #3223 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-23",
+     "note": "Low edge: a hole in each sentence, 10 of 18 words. The second part still reads as an order and a question (watch Private Smith; is he giving away information)."
+    },
     "summary": "Cave search [... 3]. Watch Private Smith [..], nu[mb]er one Company. [Is] he giving away informat[io]n? (Brackets: unread words, and letters from pairs that hold a lost or slipped letter; [Is] is a suggestion for an unread pair. 10 of 18 words, a hole in every sentence.)"
    }
   ],

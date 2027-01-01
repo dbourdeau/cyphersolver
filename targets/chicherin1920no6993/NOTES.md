@@ -33,3 +33,9 @@ The frozen reading reports a diplomatic protest about Batum, Georgia and Baku, w
 ## Attribution
 
 The Warsaw collection preserves the Polish intercept copy. Daniel Bourdeau’s catalogue already identified and vetted the Warsaw witness. GPT-6.2 Sol (high) made the manuscript transcription, froze the projection-only bilingual reading, inspected the image bounds and independently replayed the dossier. GPT-6.3 Astra (high) coordinated the work and ran the column searches and original shuffled controls. Andrew Beling directed the work with AI agents. The corpus and comparative methods derive from the separately credited work below. [Prior work and scope](PRIOR_ART.md)
+
+## Readings on ww1ciphers.com, from George Lasry's requests of 31 December 2026
+
+His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2026-12-31/measure.py`.
+
+- [Chicherin, Moscow, to Kopp, Berlin, 27 October 1920](https://www.ww1ciphers.com/m/2753) (his count: 138 of 138 (deciphered)). 58% of his words stand without brackets; our key on our transcription gives 56% letter for letter. Under the 60% of sure words that "read in part" needs. State kept (decoded, not read).

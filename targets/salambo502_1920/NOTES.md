@@ -44,3 +44,9 @@ Craig Vander Galien (CraigVG, issue #2243, with OpenAI Codex and Google Gemini; 
 - **Word-by-word edition**: Added `alignment.tsv`, `reading.md`, and `translation.md` covering all 988 grid positions (933 letters + 55 provisional gap slots across 32 rows × 31 columns).
 - **Official replay (`docs/_replay.py --check`)**: `55/142` exact words (`38.7%`), `765/946` exact scored units (`80.9%`), **`0` unmarked differences (`0.0%`)**, `result: reproduces`. Without 3 separators and 3 spans with a dropped letter (`xc`, `poo`, `vn`) the count is **49 of 139 words (35.3%)**.
 - **Non-circular 5,000-trial control (`control.py`)**: Fixed general Russian Latin-transliteration bigram model across 5,000 random 31-column permutations yields `obs = 0.57478` vs `null = 0.35784 ± 0.01749`, **`z = +12.40`**, **`0/5,000` ties**.
+
+## Readings on ww1ciphers.com, from George Lasry's requests of 31 December 2026
+
+His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2026-12-31/measure.py`.
+
+- [Berlin mission to Moscow, 16 November 1920](https://www.ww1ciphers.com/m/4368) (his count: 187 of 187 (deciphered)). 41% of his words stand without brackets; our key on our transcription gives 34% letter for letter. Under the 60% of sure words that "read in part" needs. State kept (decoded, not read).

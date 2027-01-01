@@ -102,3 +102,7 @@ No person has checked the transcriptions or readings against the scans.
 - [x] retry — high-resolution 4,400-pixel crops checked for every overstruck or anomalous group across all three telegrams
 
 Source files: UNM FAPECFT item 5824 PDF (79 pages, SHA-256 `92f637f678650aa6a92eb26a892df42b637e69424567d7627b8d7dd1d7412810`) and item 5825 PDF (63 pages, SHA-256 `86e5518175306ef2ec43585ac043d1e846cd58687f0f72ec02a8d71a6c92dc84`), downloaded from the public UNM Digital Repository download links at slow single-thread pace. No images are committed.
+
+## Credit order (31 December 2026)
+
+George Lasry read no. 382 first: his reading is on ww1ciphers.com since 28 December 2026 (https://www.ww1ciphers.com/m/4558), a day before Andrew Beling's here. (request R002 in `research/ww1ciphers_lasry_2026-12-31/`)

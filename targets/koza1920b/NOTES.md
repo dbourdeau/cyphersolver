@@ -73,3 +73,9 @@ The target replay checks Cyrillic spans, gap positions, counts and hashes. The s
 Craig Vander Galien reviewed this reading. Google Gemini transcribed the intercepts, fitted the key and proposed readings. OpenAI Codex checked the scans, tested the key and prepared the edition, replay and submission. All model reviews were internal.
 
 Credit the Polish intercept staff and Cipher Bureau, CAW-WBH, the Internet Archive, the [WBH survey contributors](../../research/sweep_2026-12-08_scans1000_wbh664_4_5/README.md), Grzegorz Nowik, Wikipedia contributors, tttzqw with Gemini 4 Carbon for the Stomoniakov corpus, and the Zara, Rewolucja, NATISK, Karmen, Krasnyj and Konsul contributors for the solver, Russian validation and replay methods. The WBH scans were publicly accessible. No individual reproduction order or agreement applied. Redistribution rights are unverified. No scans are included.
+
+## Readings on ww1ciphers.com, from George Lasry's requests of 31 December 2026
+
+His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2026-12-31/measure.py`.
+
+- [Station 2chp to Station 3fb, 29 September 1920](https://www.ww1ciphers.com/m/2948) (his count: 66 of 77 (deciphered)). 76% of his words stand without brackets; our key on our transcription gives 33% letter for letter. The rest depends on corrections or values we do not have from our own copy. State kept (read in part).

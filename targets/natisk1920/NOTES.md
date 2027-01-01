@@ -114,3 +114,9 @@ Polish radio-intelligence personnel supplied the intercepts and the glosses. G. 
 - Statistical token-key test: recorded as not applicable (the table comes from glosses on the same sheets and no pairs file was made); the gloss test on 6980 and the shuffled controls above are the checks.
 - No crop of the scans is on the page: the reuse terms of the CAW-WBH PDFs are not stated and no copy is held in the repository, so the page links the public archived PDFs. The "watch it decipher" figure is built from the 6978 middle (`decoded_pairs.tsv`, 214 pairs, 18 with no table value).
 - `replay.py` is this folder's own check script, not a `docs/_replay.py` adapter (no `mechanical()` or `reading()`), so `python docs/_replay.py natisk1920` cannot run it.
+
+## Readings on ww1ciphers.com, from George Lasry's requests of 31 December 2026
+
+His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2026-12-31/measure.py`.
+
+- [CAW-WBH, I.301.8.671/1, p. 131, 17–18 July 1920](https://www.ww1ciphers.com/m/15238) (his count: 77 of 81 (deciphered)). 27% of his words stand without brackets; our key on our transcription gives 27% letter for letter. Under the 60% of sure words that "read in part" needs. State kept (decoded, not read).

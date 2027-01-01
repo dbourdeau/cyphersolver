@@ -120,3 +120,54 @@ readings, where we have one, stay in their files; this file does not replace the
 - Site groups (group=value): 73129=sabe-se que 61287=nota 71123=americana 77177=está 44178=redigida 35597=-em 57304=tom- 95983=moderado / moderada 51077=e até 14365=por 39079=vezes 87123=amigavel 06=full stop 17295=põe 35165=principalmente 71458=questão / questões 39157=no 77114=terreno 99321=de 80165=principios 41077=e 76124=humanidade 06=full stop 63227=offerece-se 78127=entre 59043=Alemanha 41077=e 11974=Inglaterra 57387=para 52425=pôr termo 73824=guerra 60329=submarino 49725=contra 72783=marinha mercante 06=full stop 80204=texto 47235=completos 94993=ainda não 46475=publicado
 - Site reading (Portuguese): Sabe-se que (a) nota americana está redigida em tom moderado e até por vezes amigavel. Põe principalmente (a) questão no terreno de principios e humanidade. Offerece-se entre (a) Alemanha e (a) Inglaterra para pôr termo (á) guerra submarina contra (a) marinha mercante. Texto completo ainda não publicado.
 - Site translation: It is known that the American note is drafted in a moderate and at times even friendly tone. It puts the question mainly on the ground of principles and humanity. (America) offers to mediate between Germany and England to put an end to the submarine war against merchant shipping. Complete text not yet published.
+
+<!-- requests of 2026-12-31 -->
+
+# From his requests of 31 December 2026
+
+Copied at George Lasry's request from George Lasry's requests of 31 December 2026 (research/ww1ciphers_lasry_2026-12-31/requests.md). Each record below is as ww1ciphers.com publishes it; the
+reading is by the person named in its credit line, and the page there is the authority. Counts are his.
+
+## /m/12184: Francisco Teixeira de Queiroz, Foreign Minister, Lisbon, to Sidónio Pais, Portuguese minister, Berlin, 4 June 1915
+
+- Record: https://www.ww1ciphers.com/m/12184
+- Date: 4 June 1915
+- From → to: Francisco Teixeira de Queiroz, Foreign Minister, Lisbon → Sidónio Pais, Portuguese minister, Berlin (via the Portuguese legation in Bern)
+- Archive reference: PAAA, RZ 201/20570 ([archive image](https://www.auswaertiges-amt.de/de/aamt/politisches-archiv))
+- Key / code: [Portuguese diplomatic code](https://www.ww1ciphers.com/code/portuguese-diplomatic): the first two figures of a codegroup give the line, the last three the page
+- Extent: Opening of a telegram quoted in a letter · 6 codegroups
+- Code groups read on ww1ciphers.com: 6 of 6 (deciphered)
+- Credit on ww1ciphers.com: Modern decryption by Prilep and George Lasry, December 2026, with the code table of João Costa (24 December 2026)
+- Record first published on ww1ciphers.com: 2026-12-11
+
+**Transcription**
+
+```
+Telegramma recebido em 4 de Junho de 1915, por intermedio da Legação de Portugal em Berne, que começa pelas palavras
+(85965 54391 91807 53345 23741 14365 …).
+```
+
+**Groups and readings** (? = not read)
+
+| # | group | reading | note |
+|---|---|---|---|
+| 1 | (85965 | confirma-se |  |
+| 2 | 54391 | destruição |  |
+| 3 | 91807 | neutro |  |
+| 4 | 53345 | portuguezes |  |
+| 5 | 23741 | Cysne |  |
+| 6 | 14365 | por |  |
+| 7 | …). | …). | en clair |
+
+**Running text (Portuguese)**
+
+Confirma-se (a) destruição (do navio) neutro portuguez Cysne por …
+
+**English translation**
+
+The destruction of the neutral Portuguese (ship) Cysne by … is confirmed.
+
+**Notes on the record**
+
+1. Letter No. 75, S. A., Pr.L., of 14 June 1915 from Sidónio Pais to Francisco Teixeira de Queiroz (images 171–172), a summary of the telegrams and letters exchanged on the cases of the ships “Douro” and “Cysne” since 2 June, written “como as communicações offerecem pouca segurança”. Only the first six groups are quoted. Telegram No. 44 (image 61) also has 53345 23741.
+2. Date of receipt.

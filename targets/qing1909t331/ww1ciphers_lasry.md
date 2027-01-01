@@ -220,3 +220,70 @@ Reading:
 Translation:
 
 > The French Foreign Ministry writes that the international […] agricultural congress […] is now fixed to meet in June of this year (Western calendar) in Pa[…] […] matters to be discussed […]; it hopes that your country […] will take part. The agricultural congress […] aims at […] the development […]; whether […] officials […], we beg you to decide and telegraph instructions. [Liu Shi]xun. 14th.
+
+<!-- requests of 2026-12-31 -->
+
+# From his requests of 31 December 2026
+
+Copied at George Lasry's request from George Lasry's requests of 31 December 2026 (research/ww1ciphers_lasry_2026-12-31/requests.md). Each record below is as ww1ciphers.com publishes it; the
+reading is by the person named in its credit line, and the page there is the authority. Counts are his.
+
+## /m/6996: Chen Yifan, Qing chargé in London, to Qing Ministry of Foreign Affairs, Peking, 16 August 1907
+
+- Record: https://www.ww1ciphers.com/m/6996
+- Date: 16 August 1907
+- From → to: Chen Yifan (陳宜範), Qing chargé in London → Qing Ministry of Foreign Affairs (外務部)
+- Archive reference: 晚清國際會議檔案, vol. 7, part 12, item 5 under the London school hygiene congress, printed pp. 4085–4086, handwritten 980 on the original form ([archive image](https://upload.wikimedia.org/wikipedia/commons/9/9e/SSID-12447211_%E6%99%9A%E6%B8%85%E5%9C%8B%E9%9A%9B%E6%9C%83%E8%AD%B0%E6%AA%94%E6%A1%88_7_part_12.pdf#page=19))
+- Key / code: [Qing secret code marked 洪](https://www.ww1ciphers.com/code/qing-hong-code)
+- Extent: Telegram · 15 five-figure groups
+- Reading on ww1ciphers.com: partially deciphered (the reading is given as running text, not group by group)
+- Credit on ww1ciphers.com: Modern decryption by George Lasry, December 2026, with the 洪 code values of Daniel Bourdeau and Andrew Beling and the parallel clear texts of Vincent Johansson and Brice Dudout ([Cyphersolver qing1909t331](https://cyphersolver.com/qing1909t331.html))
+- Record first published on ww1ciphers.com: 2026-12-27
+
+**Transcription**
+
+```
+London 15/8 07 […]
+Waiwupu Peking
+10111 78155 21411 ?8493
+50422 97228 41071 44753
+70866 93700 62475 30347
+2?985 92545 09000
+```
+
+**Groups and readings** (? = not read)
+
+| # | group | reading |
+|---|---|---|
+| 1 | 1011 | 學 |
+| 2 | 1781 | 堂 |
+| 3 | 5521 | 衛 |
+| 4 | 411? | — |
+| 5 | 8493 | — |
+| 6 | 5042 | 西 |
+| 7 | 2972 | 本 |
+| 8 | 2841 | 月 |
+| 9 | 0714 | 五 |
+| 10 | 4753 | 號 |
+| 11 | 7086 | 開 |
+| 12 | 6937 | — |
+| 13 | 0062 | 九 |
+| 14 | 4753 | 號 |
+| 15 | 0347 | 即 |
+| 16 | 2?98 | — |
+| 17 | 5925 | 範 |
+| 18 | 4509 | 稟 |
+| 19 | 000 | — |
+
+**Running text (Chinese)**
+
+學堂衛[…]西本月五號開[…]九號即[…]範稟[…]
+
+**English translation**
+
+School hygiene […] opened on the 5th of this month (Western calendar) […] on the 9th […] [Chen Yi]fan reports […]
+
+**Notes on the record**
+
+1. Prior study by Jason Yao. Additional images: [image 2](https://upload.wikimedia.org/wikipedia/commons/9/9e/SSID-12447211_%E6%99%9A%E6%B8%85%E5%9C%8B%E9%9A%9B%E6%9C%83%E8%AD%B0%E6%AA%94%E6%A1%88_7_part_12.pdf#page=20).
+2. Read with the table of the [code marked 洪](https://www.ww1ciphers.com/code/qing-hong-code). 1 of the groups read have the same reading in telegrams of this code that were read before. Values from the parallel clear texts of Vincent Johansson and Brice Dudout are included.

@@ -151,3 +151,9 @@ Key recovery, transcription, decryption, reading and translation: akmathes (Alle
 10–12 December 2026, made with Anthropic Claude and OpenAI ChatGPT/Codex under his direction. The split into this folder
 and the reading review: an AI agent (Claude) for the maintainers, 17 December 2026. No person has checked the reading
 against the image. Facsimile: FAPECFT via the University of New Mexico.
+
+## Readings on ww1ciphers.com, from George Lasry's requests of 31 December 2026
+
+His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2026-12-31/measure.py`.
+
+- [Salvador Alvarado, Mexico City, to Álvaro Obregón, Ciudad Juárez, 8 October 1920](https://www.ww1ciphers.com/m/4477) (his count: 79 of 79 (deciphered)). Already read in part; his text confirms 48 of 74 words on our key, no more than the folder counted.

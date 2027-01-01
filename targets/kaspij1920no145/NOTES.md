@@ -75,3 +75,9 @@ This target remains **`decoded, not read`** by key alone (**13 / 34 = 38.24%** e
   - `65=ь`: *весь* (4/op), *должность*, *прибыть*, *Дьяков* (1850), *повторить* (15/op), *радиосвязь* (111, 145), *связь* (108), *Архангельск*, *удовлетворительно* (145)
   - `86=щ`: *приемщиков* (90), *сообщить* (108), *сообщаю* (111), *сообщите* (4/op)
 - In this wire: `08=ч` (*отлично*, *Челябинск*, *начрадио*), `14=ф` (*Уфа*, plus six `14 20` full stops), `48=ш` (*хорошо*), `65=ь` (*радиосвязь*, *Архангельск*, *удовлетворительно*), `86=щ` (corrupted *Смоленск* sequence).
+
+## Readings on ww1ciphers.com, from George Lasry's requests of 31 December 2026
+
+His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2026-12-31/measure.py`.
+
+- [CAW-WBH, I.301.8.665/2, p. 125, 17 December 1920](https://www.ww1ciphers.com/m/15218) (his count: 107 of 107 (deciphered)). 42% of his words stand without brackets; our key on our transcription gives 39% letter for letter. Under the 60% of sure words that "read in part" needs. State kept (decoded, not read).

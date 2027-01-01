@@ -45,3 +45,9 @@ Relayed by Viktor Kopp (Radiogram Nr 644 of 13 July 1921, continuing Nr 643 and 
 - [x] key-rebuild: Exact `30`-column Order `050` permutation `[15, 0, 11, 4, 12, 21, 6, 29, 13, 28, 9, 16, 26, 19, 23, 3, 22, 1, 2, 5, 14, 18, 20, 25, 27, 17, 7, 8, 10, 24]` and framing indices are stored in `key.json` and mechanically verified by `replay.py`.
 - [x] retry: If NARA RG 59 / M316 or British HW 12 holds a parallel wireless reception of this dispatch, collating the second witness will resolve the remaining bracketed single-digit wireless slips.
 - [ ] physical: Consult AVP RF Moscow (NKID cipher files for 1921) and RGASPI (`f. 495` / `f. 534` Profintern) for the outgoing signed originals.
+
+## Readings on ww1ciphers.com, from George Lasry's requests of 31 December 2026
+
+His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2026-12-31/measure.py`.
+
+- [Kopp, Berlin, to Chicherin, Moscow, 13 July 1921](https://www.ww1ciphers.com/m/2671) (his count: partially deciphered). 42% of his words stand without brackets; our key on our transcription gives 19% letter for letter. Under the 60% of sure words that "read in part" needs. State kept (decoded, not read).

@@ -198,3 +198,11 @@ Credit Craig Vander Galien for the decipherment. David Oranchak first reported a
 AI disclosure. OpenAI Codex recovered the key, transcribed and read the messages, prepared the translations and packaged the tests. Google Gemini independently re-decoded the messages and reviewed the sources, method and controls. These model reviews were internal. The final editorial readings of 202 and 407 postdate that review.
 
 Human review: Craig Vander Galien reviewed the earlier edition. The 24 December 2026 scan/second-copy updates, the separate extended table (`extended_key.tsv`, prepared with Google Gemini and Anthropic Claude), and the 28 December 2026 scan check of no. 684 (prepared with Google Gemini 4 Neon; internal adversarial review by Google Gemini 4 Carbon) and nos. 742 and 753 (transcribed and read with Google Gemini 4 Neon, reviewed internally by Google Gemini 4 Carbon, assembled with Anthropic Claude) have had internal model review only; no human review of the December 2026 updates has taken place yet.
+
+## Readings on ww1ciphers.com, from George Lasry's requests of 31 December 2026
+
+His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2026-12-31/measure.py`.
+
+- [Chicherin, Moscow, to Kopp, Soviet plenipotentiary, Berlin, 16 July 1921](https://www.ww1ciphers.com/m/9686) (his count: deciphered). 30% of his words stand without brackets; our key on our transcription gives 30% letter for letter. Under the 60% of sure words that "read in part" needs. State kept (decoded, not read).
+- [Brodowski to Georgy Chicherin, 4 August 1921](https://www.ww1ciphers.com/m/15490) (his count: deciphered). 23% of his words stand without brackets; our key on our transcription gives 23% letter for letter. Under the 60% of sure words that "read in part" needs. State kept (decoded, not read).
+- [Berlin to Moscow, May 1921](https://www.ww1ciphers.com/m/2711) (his count: deciphered). Not held here before, and in no catalogue entry. His reading, copied; not a document of profile.json and not in our counts.
