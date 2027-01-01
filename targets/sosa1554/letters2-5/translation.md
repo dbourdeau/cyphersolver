@@ -1,6 +1,6 @@
 # Translation
 
-Carlos Ortega (coforfe), with Claude; issue #5486, CC BY 4.0. No person has checked it.
+Carlos Ortega (coforfe), with Claude; issue #5486, CC BY 4.0. No person has checked it. Words corrected on 1 January 2027 by Álvaro Lozano Murciego (elloza), with Claude Opus 5.6, after every uncertain word was looked at again on the photographs: corrections.tsv.
 
 ## Letter 2. The ships with the gold and silver (images 5 and 6)
 
@@ -10,7 +10,7 @@ Carlos Ortega (coforfe), with Claude; issue #5486, CC BY 4.0. No person has chec
 >
 > In the said ship have come twelve thousand seven hundred and some pesos, also in this House; they are part of the twenty-five thousand pesos that Antonio Corço brought from New Spain to Havana.
 >
-> *Tierra Firme.* In the ship of Alonso Pérez [Gran]illo [1], whose silver and gold has reached Portugal, come twenty-five thousand pesos from Tierra Firme.
+> *Tierra Firme.* In the ship of Alonso Pérez Grillos [1], whose silver and gold has reached Portugal, come twenty-five thousand pesos from Tierra Firme.
 >
 > *New Spain.* In the said ship come another twelve thousand three hundred pesos, which complete the twenty-five thousand pesos that Corço brought from New Spain.
 >
@@ -40,7 +40,7 @@ Carlos Ortega (coforfe), with Claude; issue #5486, CC BY 4.0. No person has chec
 >
 > Done in Seville, on the tenth of February of fifteen hundred and fifty-five.
 
-[1] The paper has "tillos" or "cillos". We think it is the ship of Alonso Pérez Granillo, who appears under his name in letter 5 (inferred).
+[1] So in the paper, with the sign of *gr*. It is the ship of Alonso Pérez Granillo, who appears under that name in letter 5 (inferred).
 [2] The paper has "in the said Havana". The sense asks for "ship" (inferred).
 
 *Back (image 8), in cipher, struck out:* "Account of the ships of the fleet and of what each one brings". *Above it, in clear, the same.*
@@ -73,10 +73,10 @@ Carlos Ortega (coforfe), with Claude; issue #5486, CC BY 4.0. No person has chec
 >
 > The governor of Tierra Firme wrote a letter to the officials of Seville, a copy of which goes with this one, from which Your Majesty will learn how matters stood there and in Peru.
 >
-> **[What follows is not in the Simancas paper.]** What the officials of Seville wrote when this fleet began to arrive, that five hundred thousand pesos were coming in it for Your Majesty, has shrunk to what goes in this account. And since there is nothing with which to meet what was assigned to the Fuggers and the Schetz, as was done (?) when we wrote to Your Majesty, it will be very hard to provide the one hundred and fifty thousand ducats of the exchange that Your Majesty ordered to be sent, because they were to be borrowed on this assignment of the Indies; and now there will be no one to lend them, since it is still so burdened.
+> **[What follows is not in the Simancas paper.]** What the officials of Seville wrote when this fleet began to arrive, that five hundred thousand pesos were coming in it for Your Majesty, has shrunk to what goes in this account. And since there is nothing with which to meet what was assigned to the Fuggers and the Schetz, as was thought when we wrote to Your Majesty, it will be very hard to provide the one hundred and fifty thousand ducats of the exchange that Your Majesty ordered to be sent, because they were to be borrowed on this assignment of the Indies; and now there will be no one to lend them, since it is still so burdened.
 
 [3] Here the scribe skipped a line. The clear text in Simancas says: "it took on another 25,000 pesos **that a ship from New Spain brought there, and a further 25,000 pesos** that a caravel had brought from Honduras". Without that line the sum did not give 325,000.
-[4] The paper seems to have "sumas" ("sums"); the clear text has "suyas" ("theirs").
+[4] The paper has "suyas" ("theirs"), like the clear text.
 [5] "Esquetes": the Schetz, bankers of Antwerp (inferred).
 
 *Back (image 12), in cipher:* "Account of what the fleet brings and of what has been ordered about it".
@@ -89,11 +89,11 @@ Carlos Ortega (coforfe), with Claude; issue #5486, CC BY 4.0. No person has chec
 |:---|:---:|
 | The deposits that were borrowed by Your Majesty's order and have to be returned | 8,467,189 mrs |
 | For the viceroy of Peru, for the dispatch of his voyage | 6,000,000 mrs |
-| To finish paying the men of the fleet of Don Alonso Pejón (?), a little more or less | 2,000 ducats |
+| To finish paying the men of the fleet of Don Alonso Pexón, a little more or less | 2,000 ducats |
 | To finish paying the men of the fleet that Frey Juan de Mendirichaga was bringing | 560,000 mrs |
-| For the twelve ships of Don Alonso Pejón (?), whose accounts are being closed, we think this will be needed to pay what is owed, one with another | 4,500,000 mrs |
+| For the twelve ships of Don Alonso Pexón, whose accounts are being closed, we think this will be needed to pay what is owed, one with another | 4,500,000 mrs |
 | For the four ships of Mendirichaga, the same | 1,500,000 mrs |
-| To send to Málaga, out of the first money coined, to Diego [de] Caçalla [6] | 7,500,000 mrs |
+| To send to Málaga, out of the first money coined, to Diego Caçalla [6] | 7,500,000 mrs |
 | To pay the fixed charges of the House still due for last year, and for the first third of this year | 750,000 mrs |
 | For couriers and other expenses of the House this year, up to, a little more or less | 2,000 ducats |
 | To finish dispatching the fleet for the Río de la Plata, which still has to buy some provisions and other things it must take, a little more or less | 4,000 ducats |
@@ -111,7 +111,7 @@ Carlos Ortega (coforfe), with Claude; issue #5486, CC BY 4.0. No person has chec
 > Juan Vázquez de Molina
 
 [6] In the margin: "This item is the first they must provide, because it is to complete the pay of the African frontiers".
-[7] In the margin, with the start of each line cut off: "[Th]is seemed to the [Coun]cil (?) of War, that [ten] thousand ducats [wou]ld be needed".
+[7] In the margin, with the start of each line cut off: "[Th]is seemed to the [Coun]cil of War, that [ten] thousand ducats [wou]ld be needed".
 [8] In the margin, also cut off: "[…] another ten [thousand] ducats". With these two notes the sum is exact: 54,902,189. The first "ten" cannot be seen; it follows from the sum (inferred).
 
 *Back (image 16), in cipher:* "What the officials were ordered to take from what the fleet brings, and for what things".
@@ -134,6 +134,6 @@ Carlos Ortega (coforfe), with Claude; issue #5486, CC BY 4.0. No person has chec
 >
 > All the passengers who found themselves in Portugal, from the ships that put in to that kingdom, stayed there with their gold and silver, because they learned that if they brought it into this House it would not be given to them; and some, we have been told, went home with what they were bringing, because, as they had it in their own hands and it was not in the charge of the masters, they could not be prevented. And because we have been told that some passengers are in this city and have not come to this House with their gold and silver, we have told the prosecutor to find out where they are and to take whatever steps are needed to bring the gold they carry to the House.
 >
-> We do not send the account of what comes unregistered in these ships, whether of the living or of the drowned, because so far we know of no consignment that comes in this way; when we learn of any we will send Your Majesty an account of it. As to what comes for the drowned, registered or unregistered, we send Your Majesty no account of it, because what is being taken out of the ship lost on the coast of Zahara is being brought to this House, and until it has all been taken out and brought it cannot be seen what belongs to the drowned or to the living, nor what is registered or unregistered, because for now we have it all set apart (?) just as they bring it in; and when it has all been brought the account will be made and sent to Your Majesty.
+> We do not send the account of what comes unregistered in these ships, whether of the living or of the drowned, because so far we know of no consignment that comes in this way; when we learn of any we will send Your Majesty an account of it. As to what comes for the drowned, registered or unregistered, we send Your Majesty no account of it, because what is being taken out of the ship lost on the coast of Zahara is being brought to this House, and until it has all been taken out and brought it cannot be seen what belongs to the drowned or to the living, nor what is registered or unregistered, because for now we have it all in store (horrio) (?) just as they bring it in; and when it has all been brought the account will be made and sent to Your Majesty.
 
 *Back (image 28), in cipher:* "What came in this fleet from the Indies for private persons and passengers".
