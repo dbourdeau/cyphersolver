@@ -122,3 +122,23 @@ Independent verification (issue #2924, 21 Dec 2026): an AI reader (Claude Opus 5
 - [x] print: no edition. Web searches on 11 Dec 2026 for the sentences and the names found nothing; not in Klaus Schmeh's postcard posts as far as a web search shows; the Commons pages have no talk page and the image is used on no wiki. The catalogue vetting of 8 Dec 2026 found no reading either.
 - [x] key-rebuild: the alphabet is complete; the six letters not on the card have their cells from the order.
 - [x] retry: every hole was looked at again on the cut-outs with the complete key (Transcription doubts); none reads with another value of the key.
+
+## Independent verification (31 December 2026)
+
+Performed an independent blind verification (kubafracek, with Google Gemini in Antigravity) from the full-resolution Wikimedia Commons master scans before opening any repository transcription, key, reading, or notes files:
+
+- Scans downloaded directly via the Wikimedia Commons API: `bildseite.jpg` (`6556 × 4150`, grayscale `L`, 14,830,401 bytes) and `anschriftseite.jpg` (`6564 × 4172`, RGB, 16,114,998 bytes).
+- The right margin of `bildseite.jpg` was extracted at full native resolution, rotated 90° CW (`4150 × 576` px), and split into individual line strips. A frozen geometric blind transcription (`blind_transcription.txt`, 156 glyphs across 4 lines) was saved prior to opening any repository file.
+- Notable blind-pass observations:
+  - The blind pass independently flagged all three non-alphabet marks (`3.10`, `3.41`, `4.14`), the struck-out correction in `1.07–1.08` (`schreibe`), the double-spotted `3.03` (`schreibst*`), the exterior right-side dot on `3.28` (`[G]eheim*`), and the bold dots on `4.17–4.18` (`Kutt`).
+  - The dot inside `LBR.1` (`d`) is drawn as a short vertical stroke rather than a round dot, so the blind pass initially tagged it as a separate `T|.1` glyph (and merged the tightly spaced `TR.1 LBR.1` pair in L2 `du`); once mapped, all line counts match `[42, 43, 46, 28]` = **159 signs, 21 distinct types**.
+- Targeted 2× verification crops from the native `6556 × 4150` scan confirmed every disputed position:
+  - **`1.07–1.08` (`schreibe`):** `BR.1` (`b`, no top stroke, clear dot) plus a struck-out corner (`X`, crossed by two diagonal ticks) before `TL.1 LB.0`.
+  - **`2.01` (`lieb*`) and `2.10` (`ich`):** `2.01` has a blot leaning right at the top without a drawn top stroke (`LB.1` as frozen); `2.10` is `LBR.0` with a faint upper-left smudge.
+  - **`3.03` (`schreibst*`), `3.10`, `3.13` (`bi[t]te nur`), `3.28` (`[G]eheim*`), `3.41`:** Confirmed `TBR.2` (two dark spots at open left, lower touching bottom stroke), `X` (wavy-barred down wedge), `VD.0` (knob at top-left arm end, no separate dot), `TBR.1` with dot clearly **outside to the right** of the upright, and `X` (crossing strokes with heavy left stroke).
+  - **`4.07` (`z`), `4.08` (`h`), `4.11` (`t`), `4.14`, `4.17–4.18` (`Kutt`):** Confirmed `VU.1` (clear dot in upward wedge); `4.08` shows a clear, round dark dot centered in the open-left cell (`TBR.1`); `4.11` has no interior dot (`VD.0`, only a knob on top-left arm); `4.14` is a heavy inked down-triangle with upper-left spur (`X`); and `4.17–4.18` both carry large, unmistakable dots above the downward wedges (`VD.1 VD.1`).
+- Address side (`anschriftseite.jpg`): Postmarks read `DEUTS[CHLANDS]BERG` (5 Heller blue Austrian stamp), `WIEN 37 / BESTELLT / 30.7.01 / 10.V`, and `18 WIEN 18[?] / BESTELLT / 30.7.01 / 2.N`. On a 2× crop the addressee's surname appears to read `Becker` or `Beiker` (ambiguous Kurrent/Latin `c` vs `i` without a clear dot), `Künstler, Wien, II/8., Prater, Ausstellungsstr. 142.`
+- Checks and integrity:
+  - All 7 hashes in `frozen/FROZEN.sha256` pass SHA-256 with LF normalization (Windows checkout adds CRLF, which is why `decode.py`'s raw-byte assertion triggered on `frozen/readers/A.txt`).
+  - Direct verification confirms `transcription_1901-07-29.txt` has **159 signs** (`[42, 43, 46, 28]`), **21 distinct types**, every `key.tsv` `count` matches exactly, and only `TBR.2` (1) and `X` (4) are unmapped. `python -B targets/deutschlandsberg1901/replay.py` exited 0.
+- Outcome: **Verified** — 159/159 signs, key (20 entries; 19 attested in transcription + `TBR.0` as 2nd reading), and strict 21/30 (`0.70`) count confirmed; no edits required to contributor, frozen, key, reading, translation, or replay files.
