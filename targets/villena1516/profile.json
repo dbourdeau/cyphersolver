@@ -69,7 +69,7 @@
    "count": 1
   },
   "key_order": "partly alphabetical",
-  "sibling_key": "None known.",
+  "sibling_key": "None known. The records of the shelfmark and of the Villena letters in PARES were looked through on 2027-01-01.",
   "notes": "The initial of a cover tells the initial of the plain word (a- for t-, b- for a-, f- for c-, t- for p- ...); covers in c- are persons and lands, covers in d- numbers and time. One cover carries all the forms of its word. Rare words are in clear or built from a stem and syllable covers."
  },
  "conditions": {
@@ -332,6 +332,12 @@
    ],
    "what": "Statistical validation (docs/_validate.py): 4686 tokens, 363 types, es-modern order 4: reading -1.953 per letter; random keys -2.298 (z 5.0); key annealed onto shuffled ciphertext best -1.82 (mean -1.824, z -25.4); annealer on the real text -1.78. Verdict: underdetermined.",
    "result": "partial"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "sibling key",
+   "what": "PARES opened in a browser on 1 January 2027, records only. FRIAS,C.128 holds D.1 to D.19 (D.12 and D.13 gave no record, and D.20 to D.38 none either): apart from this letter they are of 1407 to 1452, or undated and of that time. The Villena series of private letters (71 records), letters with the royal house (51) and the undetermined series (13) name no other letter in cipher, and no other letter of a García to them. No second letter in this code is known.",
+   "result": "failed"
   }
  ],
  "outcome": {

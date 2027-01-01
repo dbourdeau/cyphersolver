@@ -201,7 +201,7 @@ The images are the weakest point of the work. A page has about 1,000 by 1,685 pi
 
 ## Escalation
 
-- [x] siblings: no other letter in this code in the catalogue. The project's sweep of PARES titles (`research/pares_ags/hits.jsonl`, October 2026, 2,027 records for *cifra*, *cifrada*, *en cifra* and the like) has 14 records of the Frías archive; 3954500 is the only one addressed to a Villena or a Téllez and the only early one, the others with a date are of 1581 and later. The neighbours of FRIAS,C.128,D.17 were not opened: PARES gave the images on the morning of 31 December 2026 and refused scripts from that evening on (403), and no browser was connected. They are avenue 1
+- [x] siblings: no other letter in this code in the catalogue. The project's sweep of PARES titles (`research/pares_ags/hits.jsonl`, October 2026, 2,027 records for *cifra*, *cifrada*, *en cifra* and the like) has 14 records of the Frías archive; 3954500 is the only one addressed to a Villena or a Téllez and the only early one, the others with a date are of 1581 and later. PARES opened in a browser on 1 January 2027, records only. FRIAS,C.128 holds D.1 to D.19 (D.12 and D.13 gave no record, and D.20 to D.38 none either): apart from this letter they are of 1407 to 1452, or undated and of that time. The Villena series of private letters (71 records), letters with the royal house (51) and the undetermined series (13) name no other letter in cipher, and no other letter of a García to them. The documents themselves were not read
 - [x] clear-pages: no decipherment on the five images
 - [x] known-keys: no key of cover words in the repository. The Spanish keys of the time replace letters, syllables and names by signs
 - [x] print: the catalogue vetting of 2 November 2026 (DECODE, Tomokiyo, Lasry, Galende Díaz) and web searches of 31 December found no reading and no mention of the letter
@@ -210,7 +210,7 @@ The images are the weakest point of the work. A page has about 1,000 by 1,685 pi
 
 ## Open avenues
 
-1. A second letter. "Primera de xx[ij]" and "cartas en cifras" say that there were more. Look through FRIAS,C.128 in a browser, and the letters to Diego López Pacheco and Alonso Téllez Girón, 1516-1520.
+1. A second letter. "Primera de xx[ij]" and "cartas en cifras" say that there were more. The records of FRIAS,C.128 and of the three Villena series of letters name none (1 January 2027). Left: the papers of Alonso Téllez Girón and of his house (Puebla de Montalbán), and mixed bundles whose records give no single letters, such as VILLENA,C.2,D.5 (1463-1740).
 2. The key itself may be among the papers of the Villena family.
 3. `deudo` and `aldabon`: compare with the letters of López de Ayala, the reports in AGS, Estado, 496, and Argensola's *Anales* (1630), which lists the Spaniards at this court (book I, ch. XVI). For Guelders and the French embassy of early April (3L.13-16: the numbers `dela_pendola` and `delportug`, and `azina`) the papers of Margaret of Austria may give the figures.
 4. The hand: compare with a letter of don García de Padilla.

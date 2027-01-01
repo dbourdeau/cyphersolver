@@ -81,3 +81,5 @@ The steps were made on 31 December 2026 and 1 January 2027 (local time, Spain) b
 | 02:58-03:16 | control | The project's letter test (`docs/_validate.py`): verdict *underdetermined* for the reading (−1.953 per letter) and *underdetermined* for a made-up one. A test on letters cannot judge a code of whole words. | partial |
 | 03:06-03:08 | reading | The eight words marked, and two words in clear whose mark had been lost in printing (1.40 *ternán*, 3L.27 *era*). Share by the project's count 92.9 -> 92.7 %. | worked |
 | 02:47-03:20 | verification | Notes, profile and this log brought up to date; quotations checked against the reading; the project's checkers run. | worked |
+| later the same day | sibling key | PARES opened in a browser. The records of FRIAS,C.128 (D.1 to D.38) and of the three Villena series of letters (71, 51 and 13 records) name no second letter in cipher. | failed |
+| later the same day | literature search | The record of the letter in PARES states the conditions of use: images of public-domain documents may be used without prior permission if the Ministry of Culture and the source are named. | worked |
