@@ -1,28 +1,46 @@
 # Nevers to Villeroy, Saint-Quentin, 16 August 1595 — BnF fr. 3993 no. 102, ff. 148r–149r
 
-Catalogue entry 277. Status: **read in part** (1 January 2027): 120 of 180 cipher words, key recovered from the
+Catalogue entry 277. Status: **read in part** (1 January 2027): 133 of 183 cipher words, key recovered from the
 ciphertext. Contributed by chikchikchak. An AI agent (Claude Opus 5.6) did the work on the contributor's behalf; no
 person has checked the transcription or the reading.
 
 ## What the letter says
 
-Louis de Gonzague, duke of Nevers, writes to the secretary of state Villeroy while Fuentes besieges Cambrai. The clear
-text asks for a decision; the cipher carries the military judgement:
+Louis de Gonzague, duke of Nevers, commands the King's small army in Picardy; Villeroy, secretary of state, is with
+Henri IV at Lyon. Fuentes has taken Doullens and is closing in on Cambrai. The clear text describes the town: the
+governor fears his own people on the day of the assault, they are paid "en monnoye de chaudrons rouges" (the copper
+siege money) and worked on by their archbishop, and there are only 1,600 men for two breaches and the citadel. The
+cipher carries the military judgement:
 
-* "Cambré se perdera si [le] Roy ne les secourt bien tost";
-* to help the town the army must come within a league and a half, "entre Catelet et Cambrai", where there is neither
-  cover nor forage, so that it cannot stay more than one day;
-* or two thousand men must be risked;
-* "nous nous trouerons bien engagés et bien foibles";
-* "dens dix iours le coup se frapera".
+* the time the King must take to come has to be kept from the enemy (passage 0);
+* "cambre se perdera [si] Roy ne les secourt bien tost ou nous natardions le conbat" (1);
+* the army would have to come within a league and a half of the enemy, between Le Catelet and Cambrai, without cover,
+  and could not stay more than a day (2);
+* two thousand men must be risked (3), and the retreat would be made in terror (5);
+* seen at Marcoing and moving towards Noyelles, with five thousand men, "nous nous trouerons bien engages et bien
+  foibles" (6, 7); "dens dix iours le [coup] se frapera" (8);
+* his own choice: from Marcoing take all the men into Cambrai, send out two days later those who could not live there,
+  and hold until the King comes (9). He adds that the King should say so if he cannot come (10).
 
-Marcoing and Noyelles, named in the cipher, lie side by side south-west of Cambrai. The town fell in October 1595.
+## Historical context
+
+From other letters in the same volume, read here quickly from the images and not checked by a person:
+
+* f. 172, Nevers, 17 August: the 350 horse he has sent, with the 300 already in Cambrai, can open the way for more
+  cavalry and infantry, but only before the enemy finishes his forts; after that it would take a battle.
+* f. 204, Nevers to the King, 18 August: he put his own son at the head of the relief. It left at seven in the evening
+  on Tuesday 15 August and got in the next morning. Forts and trenches are going up "à l'exemple de Gruningue".
+* f. 202, Nevers to Villeroy, 18 August, in clear: the King should try by every means to save the place.
+* ff. 177–200: a printed pamphlet of 1595 with letters from Cambrai about the same relief.
+
+The town opened a gate to the Spanish on 2 October, and the citadel surrendered some days later (J. Rickard,
+historyofwar.org, *Siege of Cambrai*, 2018). France gave up its claim at Vervins in 1598.
 
 ## The cipher
 
 Mixed homophones: figures 1–27 and about 45 drawn signs, each worth one letter; two syllable signs (re, de); signs for
-whole words (Roy, hommes, faire, nous, les, bien, un, et). The writer does not separate the figures, so 2 and 20, or 1
-and 16, have to be told apart by the sense. 618 units, 92 different; 70 have a value (588 units).
+whole words (Roy, hommes, faire, nous, les, bien, un, et, que, plus). The writer does not separate the figures, so 2 and 20, or 1
+and 16, have to be told apart by the sense. 616 units, 93 different; 76 have a value (596 units), two of them as nulls.
 
 | letter | figures | letter | figures |
 |---|---|---|---|
@@ -37,8 +55,9 @@ and 16, have to be told apart by the sense. 618 units, 92 different; 70 have a v
 | | | z | 26 |
 
 The full key is `key.tsv`. Its last columns give each sign's uses, how many stand in words that are read, and a grade:
-50 signs "sure" (three or more), 18 "probable", 2 "proposed". The word signs for nous, les, bien and un come from the
-sense and are graded "probable" at most. 72 stands in the clear text for the enemy, as the September session saw.
+51 signs "sure" (three or more), 24 "probable", 1 "proposed". The word signs for nous, les, bien, un, que, ie and plus
+and the two nulls come from the sense and are graded "probable" at most. 72 stands for the enemy, in the clear
+text (as the September session saw) and in passage 2.
 
 ## Why the earlier attempt failed
 
@@ -61,12 +80,12 @@ the rare letters were then settled by hand from the sense.
 ## Checks
 
 * **Blind runs** (`blind_runs.txt`, `python check.py blind blind_runs.txt`): eight restarts with no value given. Six
-  agree with the final key on 64–70% of the 537 letter units, one on 43%, one on 3%. These solver runs do not know the
+  agree with the final key on 64–70% of the 533 letter units, one on 43%, one on 3%. These solver runs do not know the
   words proposed by hand.
-* **Shuffled keys** (`python check.py CORPUS`): the key scores −2.257 per letter; the same values dealt out at random
-  among the signs average −3.810 (sd 0.118), best of 2,000 −3.403.
-* **The project's test** (`docs/_validate.py nevers1595`): pass. The key scores −2.266; random keys −4.222 (z 9.3); the best
-  key refitted to shuffled text −2.610.
+* **Shuffled keys** (`python check.py CORPUS`): the key scores −2.238 per letter; the same values dealt out at random
+  among the signs average −3.813 (sd 0.117), best of 2,000 −3.445.
+* **The project's test** (`docs/_validate.py nevers1595`): pass. The key scores −2.251; random keys −4.105 (z 8.4); the best
+  key refitted to shuffled text −2.581.
 * **Places**: Catelet, Cambrai, Marcoing and Noyelles fit the siege and the distances given in the clear text.
 * **Other keys**: the figures agree at no compared place with nos. 37, 35, 20 and 19 of fr. 3995 (issue #3021).
 
@@ -80,29 +99,33 @@ The copyist or the cipher clerk seems to have made slips; where I checked such a
 
 ## Remaining gaps
 
-- 30 units of 22 signs without a value (WO, q, u three times each; H, d2 twice; the rest once) - blocker: too-short; too few uses to settle a value
-- 27 words that contain such a sign - blocker: too-short; they fall with the signs
-- 33 words with every sign known but a letter off or missing - blocker: needs-physical-access; the page shows these signs, so only the letter as sent can tell a slip from another word
-- two blotted signs before passage 7 - blocker: illegible; f. 148v, after "Car an"
-- the letter as sent - blocker: needs-physical-access; not located
+- 20 units of 17 signs without a value (WO three times, H2 twice, the rest once) - blocker: too-short; too few uses to settle a value
+- 19 words that contain such a sign - blocker: too-short; they fall with the signs
+- 31 words with every sign known but a letter off or missing - blocker: needs-physical-access; the page shows these signs, so only the letter as sent can tell a slip from another word
+- the letter as sent, and BnF fr. 3992 no. 108 (f. 196), Nevers to Villeroy, Troyes, 13 June 1595, "avec chiffre", perhaps in the same cipher - blocker: needs-physical-access; the BnF catalogue shows no online images of fr. 3992
 
-Ideas for open signs, not used in the count: WO a word for cavalry or horses, d2 "plus", H "pour", q "qu", u a null.
+Ideas for open signs, not used in the count (the sense asks for them, but each rests on one place, or on places that
+allow more than one word): WO "cavalerie" or "chevaux", XX "en", ZZ "end", R2 "e", w "si", w1 w2 "m b", OR2 "iu", + "y", z "iusques".
 
 ## Transcription doubts
 
-- "20 2 27" in Cambrai (passage 2); read: 2 0 2 2 7 on the page, cut 20 2 27; checked: image, decode (r a i; the cut 20 22 7 gives r b o)
-- the blotted signs before passage 7; read: p and t, left out of ct.txt; checked: image, decode; open
+- first sign of passage 1; read: E (nous), heavily rewritten; checked: image, decode ("desireriez bien fort que nous puisions")
+- "72" in passage 2; read: one number, the code for the enemy, which the clear text uses too; checked: image, decode (the earlier cut 7 24 gave "do[24]")
+- three minims with a long last stroke (m2, passages 1 and 9); read: a sign of its own, que or qui; checked: image, decode
+- "20 2 27" in Cambrai (passage 2); read: 2 0 2 2 7 on the page, cut 20 2 27; checked: image, decode
+- two blotted signs in Marcoin (passage 6); read: p and t, taken as cancelled; checked: image, decode (without them the name is complete)
 - two struck signs in passage 9; read: cancelled by the writer, left out; checked: image, decode
+- hooked sign in passage 11; read: h (r) in "secosrs", first copied as 5; checked: image, decode
 - last sign of passage 13; read: 21 (t), where succeder wants 20 (r); checked: image, decode; kept as on the page
 
 ## Escalation
 
-- [x] siblings: fr. 3993 no. 133 (18 Aug, next letter to Villeroy) is all clear; see notes_2026-09-22.md
+- [x] siblings: fr. 3993 no. 133 (18 Aug, f. 202) is all clear; the September notes give it ff. 173-174, which is another letter of 17 August. The BnF catalogue of fr. 3974-3994 lists one more Nevers to Villeroy letter with cipher, fr. 3992 no. 108, not online
 - [x] clear-pages: none; the copy has no decipherment and no gloss
 - [x] known-keys: fr. 3995 nos. 60, 65, 66, 68-76 and the Balagny alphabet (22 September); nos. 37, 35, 20, 19 (1 January)
 - [x] print: Memoires de Nevers (1665) t. 2 searched on 22 September, not printed there; Tomokiyo lists it undeciphered
 - [x] key-rebuild: done from the ciphertext, see above
-- [x] retry: solver rerun without values on the final transcription; remaining signs tried by hand against the sense
+- [x] retry: solver rerun without values; second pass over all lines at full size with the clear text, 120 of 180 to 133 of 183 words
 
 ## Credits
 

@@ -4,7 +4,7 @@ import csv, pathlib
 H = pathlib.Path(__file__).resolve().parent
 K = {r['sign']: r['value'] for r in csv.DictReader(open(H/'key.tsv', encoding='utf-8'), delimiter='\t')}
 R = [l.split() for l in open(H/'ct.txt', encoding='utf-8') if l.strip() and not l.startswith('#')]
-def val(s): return '' if s == ':.' else K.get(s, f'[{s}]')
+def val(s): return '' if s == ':.' or K.get(s) == '-' else K.get(s, f'[{s}]')   # '-' is a null
 if __name__ == '__main__':
     out = [f'{i:2}  ' + ' '.join(val(s) for s in r if val(s)) for i, r in enumerate(R)]
     (H/'decryption.txt').write_text('\n'.join(out) + '\n', encoding='utf-8')

@@ -20,7 +20,7 @@
     "source": "No decipherment on the copy; the Memoires de Nevers (1665) t. 2 does not print the letter (Gallica full-text search on its clear phrases, 22 September 2026)."
    },
    "length": {
-    "tokens": 618,
+    "tokens": 616,
     "unit": "mixed",
     "measured": true,
     "file": "ct.txt"
@@ -38,9 +38,9 @@
    "homophonic",
    "nomenclator"
   ],
-  "summary": "Clear letter with 14 cipher passages. Figures 1-27 and about 45 drawn signs stand for single letters, two signs for the syllables re and de, and a few signs for whole words (Roy, hommes, faire, nous, les, bien, un, et). 72 in the clear text stands for the enemy.",
+  "summary": "Clear letter with 14 cipher passages. Figures 1-27 and about 45 drawn signs stand for single letters, two signs for the syllables re and de, and a few signs for whole words (Roy, hommes, faire, nous, les, bien, un, et, que, plus). 72 stands for the enemy, in clear and in cipher.",
   "symbol_kind": "digits and symbols",
-  "distinct_symbols": 92,
+  "distinct_symbols": 93,
   "diacritics": {
    "used": true
   },
@@ -55,11 +55,11 @@
    ]
   },
   "nulls": {
-   "present": false
+   "present": true
   },
   "key_order": "random",
   "word_division": "none",
-  "notes": "Nulls are possible (the sign u) but not shown. Figures are not separated on the page."
+  "notes": "Two signs taken as nulls (u, !). Figures are not separated on the page."
  },
  "conditions": {
   "prior_solution": {
@@ -215,7 +215,7 @@
   {
    "date": "2027-01-01",
    "kind": "transcription",
-   "what": "New transcription: 618 units, 92 signs, 14 passages. Plain, left-barred and right-barred rings, plain and barred c, reversed c, infinity signs and the ring joined to d kept apart; two missing lines of f. 148v added.",
+   "what": "New transcription: 616 units, 93 signs, 14 passages. Plain, left-barred and right-barred rings, plain and barred c, reversed c, infinity signs and the ring joined to d kept apart; two missing lines of f. 148v added.",
    "result": "worked"
   },
   {
@@ -231,7 +231,7 @@
     "simulated annealing",
     "language-model scoring"
    ],
-   "what": "solver.c on the new transcription: eight restarts with no value given; six agree with the final key on 64-70% of 537 letter units (blind_runs.txt).",
+   "what": "solver.c on the new transcription: eight restarts with no value given; six agree with the final key on 64-70% of 533 letter units (blind_runs.txt).",
    "result": "worked"
   },
   {
@@ -241,7 +241,7 @@
     "contextual inference",
     "manual reconstruction"
    ],
-   "what": "Word signs, rare letters and the cuts between figures settled by hand from the sense; 120 of 180 words read.",
+   "what": "Word signs, rare letters and the cuts between figures settled by hand from the sense; 133 of 183 words read after a second pass over the full-size images with the clear text.",
    "result": "partial"
   },
   {
@@ -250,7 +250,7 @@
    "technique": [
     "statistical test"
    ],
-   "what": "check.py: the key scores -2.257 per letter, the same values shuffled among the signs -3.810 on average (sd 0.118), best of 2,000 -3.403.",
+   "what": "check.py: the key scores -2.238 per letter, the same values shuffled among the signs -3.813 on average (sd 0.117), best of 2,000 -3.445.",
    "result": "worked"
   },
   {
@@ -275,10 +275,10 @@
    "statistical test",
    "historical consistency"
   ],
-  "fraction_read": 0.667,
+  "fraction_read": 0.727,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "reading.tsv: 120 of 180 cipher words; every word with a changed, supplied or unknown sign is a hole",
+  "fraction_read_source": "reading.tsv: 133 of 183 cipher words; every word with a changed, supplied or unknown sign is a hole",
   "provenance": "mixed",
   "credits": [
    {
@@ -289,29 +289,24 @@
   ],
   "gaps": [
    {
-    "item": "30 units of 22 signs without a value",
+    "item": "20 units of 17 signs without a value",
     "blocker": "too-short",
-    "detail": "WO, q and u three times each, H and d2 twice, the rest once."
+    "detail": "WO three times, H2 twice, the rest once."
    },
    {
-    "item": "27 words that contain such a sign",
+    "item": "19 words that contain such a sign",
     "blocker": "too-short",
     "detail": "They fall with the signs."
    },
    {
-    "item": "33 words with every sign known but a letter off or missing",
+    "item": "31 words with every sign known but a letter off or missing",
     "blocker": "needs-physical-access",
     "detail": "The page shows these signs; only the letter as sent can tell a slip from another word."
    },
    {
-    "item": "two blotted signs before passage 7",
-    "blocker": "illegible",
-    "detail": "f. 148v, after 'Car an'."
-   },
-   {
     "item": "the letter as sent",
     "blocker": "needs-physical-access",
-    "detail": "Not located."
+    "detail": "Not located. BnF fr. 3992 no. 108, Nevers to Villeroy, 13 June 1595, with cipher, may use the same key; not online."
    }
   ],
   "texts": [
@@ -324,9 +319,9 @@
     "state": "read in part",
     "language": "fr",
     "summary": "Nevers tells Villeroy that Cambrai will be lost if the King does not relieve it very soon. Going near means camping between Le Catelet and Cambrai, without cover or forage, for one day at most. He fears being heavily engaged and very weak, and expects the blow within ten days.",
-    "cipher_words": 180,
-    "holes": 60,
-    "read_share": 0.667,
+    "cipher_words": 183,
+    "holes": 50,
+    "read_share": 0.727,
     "cipher_markup": "⟦⟧"
    }
   ],
@@ -335,31 +330,31 @@
    "date": "2027-01-01",
    "model": "fr-1600-letters",
    "file": "validation.tsv",
-   "tokens": 588,
-   "types": 70,
-   "tokens_per_type": 8.4,
-   "score": -2.266,
+   "tokens": 596,
+   "types": 76,
+   "tokens_per_type": 7.84,
+   "score": -2.251,
    "nulls": {
     "random keys": {
      "n": 200,
-     "mean": -4.222,
-     "sd": 0.21,
-     "max": -3.659,
-     "z": 9.3,
+     "mean": -4.105,
+     "sd": 0.22,
+     "max": -3.55,
+     "z": 8.4,
      "p": 0.005
     },
     "shuffled refit": {
      "n": 6,
-     "mean": -2.675,
-     "sd": 0.036,
-     "max": -2.61,
-     "z": 11.4,
+     "mean": -2.621,
+     "sd": 0.046,
+     "max": -2.581,
+     "z": 8.0,
      "p": 0.1429
     }
    },
-   "power": -2.587,
+   "power": -2.556,
    "verdict": "pass",
-   "notes": "claimed per-occurrence score -2.266; polyphony 0.0; 44 unread tokens left out; annealer on the real text from random keys reached -2.587"
+   "notes": "claimed per-occurrence score -2.251; polyphony 0.0; 34 unread tokens left out; annealer on the real text from random keys reached -2.556"
   }
  }
 }
