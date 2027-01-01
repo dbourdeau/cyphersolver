@@ -87,6 +87,8 @@ The `es` word list has the words of `es-1600-documents` in the same way (Spanish
 
 **"Marginal" on a text without spaces is not evidence of a reading.** With the longer list, random text made of Dutch four-letter runs comes out "marginal" in 25 of 30 cases (4 of 30 before), and a Dutch text with one pair of letters exchanged in 44 of 127 (16 before); figures from the review of #3419. The German, French and Italian lists do the same. With spaces between the words, all these controls still fail. For Dutch, cite the verdict given with the present list (since #3419), not an older one.
 
+The `pt` word list has the words of `pt-documents` as well (Portuguese letters, diplomatic papers and reports, `python -m lang.build_pt1900`; former list in `lang/lexicons/borrowed/pt.json.gz`). Run that after any `--build-lexicons` that rewrites `pt`. Some unspaced Spanish output is taken for Portuguese with it; read the language in the output before the verdict.
+
 ## Known gaps
 
 - `fr-rome-1600s`: the 6.1 M-char Recueil des instructions … Rome t. II text that `targets/chaulnes/lm.py` was trained on is no
