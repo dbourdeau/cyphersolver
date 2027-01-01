@@ -6,7 +6,7 @@
     {
       "id": "dispatch-no92-0420R-0421L",
       "read": "read",
-      "shelfmark": "Nationaal Archief, The Hague, 2.01.08 (Ministerie van Buitenlandse Zaken 1796-1810), inv. 253, scans 0420 (recto) and 0421 (verso), Dispatch N° 92",
+      "shelfmark": "Nationaal Archief, The Hague, 2.01.08 (Ministerie van Buitenlandse Zaken 1796-1810), inv. 253, scans 0420 (recto) and 0421 (verso), Dispatch N° 92, with a clear slip on 0421 (right)",
       "date": "22 April 1797",
       "year": 1797,
       "country": "Netherlands",
@@ -16,7 +16,7 @@
         "to": "The Hague"
       },
       "language": "French",
-      "pages": 2,
+      "pages": 3,
       "cleartext_in_document": "interspersed",
       "plaintext": {
         "location": [
@@ -24,8 +24,8 @@
         ]
       },
       "length": {
-        "tokens": 36,
-        "distinct": 28,
+        "tokens": 37,
+        "distinct": 30,
         "unit": "mixed",
         "measured": true,
         "file": "transcription_no92.txt"
@@ -49,7 +49,7 @@
       "width": "variable",
       "separation": "dots"
     },
-    "distinct_symbols": 91,
+    "distinct_symbols": 93,
     "diacritics": {
       "used": false
     },
@@ -60,7 +60,7 @@
     },
     "nomenclator": {
       "present": true,
-      "entries": 19,
+      "entries": 21,
       "kinds": [
         "names",
         "places",
@@ -99,9 +99,9 @@
       "external-LM permutation control (control.py)"
     ],
     "models": [],
-    "sessions": 1,
+    "sessions": 2,
     "first_date": "2026-12-31",
-    "last_date": "2026-12-31"
+    "last_date": "2027-01-01"
   },
   "solution": [
     {
@@ -128,7 +128,13 @@
     {
       "date": "2026-12-31",
       "kind": "reading",
-      "what": "Applied key.json mechanically via decode.py (35/36 = 97.2% resolved, 32/36 = 88.9% from the inv. 252 booklet alone without clerk-attested expansion slot 367, 1 open code 340), verified the spelling table against 2,000 random 24-row permutations using lang/lm.py (z = +3.91 to +3.99, p = 0.0005), and corrected the 1797 clerk's pencil slip on entry 192 (Caroline = France, misglossed as Prusse, which is entry 353 Californie).",
+      "what": "Applied key.json mechanically via decode.py (35/37 = 94.6% resolved, 31/37 = 83.8% from the inv. 252 booklet alone; figures after the recount of 2027-01-01), verified the spelling table against 2,000 random 24-row permutations using lang/lm.py (z = +3.91 to +3.99, p = 0.0005).",
+      "result": "worked"
+    },
+    {
+      "date": "2027-01-01",
+      "kind": "reading",
+      "what": "Compared every line of scans 0420R and 0421L and the booklet entries used again with the images. Corrected unique (clear word, read before as the cover word Eveque), the clerk gloss France on L20 (no clerk slip), croit in the last sentence, and Juliana; recognised Canards (438 Florins) and poulardes (440 Louis) as cover words, which closed the former open code 340 as a number slip for 440. Counted Carlovingien (L05) as an open cover word, read exercices for ecuries, and added the clear slip headed 'by N° 92' on scan 0421.",
       "result": "worked"
     }
   ],
@@ -142,11 +148,11 @@
     ],
     "fraction_read_method": "measured",
     "fraction_read_unit": "words",
-    "fraction_read": 0.972,
-    "fraction_read_source": "transcription_no92.txt decoded mechanically by decode.py: 35/36 cipher tokens resolved (97.2%; 32/36 = 88.9% from the inv. 252 booklet alone without clerk-attested expansion slot 367; 28/36 = 77.8% strictly excluding all 7 Pass-2 digit-doubt occurrences; 1 open code 340).",
+    "fraction_read": 0.946,
+    "fraction_read_source": "transcription_no92.txt decoded mechanically by decode.py: 35/37 cipher words resolved (94.6%; 31/37 = 83.8% from the inv. 252 booklet alone; 27/37 = 73.0% from the image alone, leaving out all 8 words with a doubtful digit). The two holes are Carlovingien, a cover word not in the booklet, and poulardes 340, a number slip for 440 Louis.",
     "codes_open": {
       "open": 1,
-      "total": 19,
+      "total": 21,
       "tokens_open": 1
     },
     "verification": [
@@ -165,11 +171,11 @@
         "who": "ajbeling",
         "role": "new cipher",
         "date": "2026-12-31",
-        "note": "Located surviving key booklet in inv. 252 (0344-0347, 0352-0353) via inv. 443 scan 0006, blind-double-transcribed Dispatch N° 92 at 3000px, verified mechanical replay and external-LM control, corrected 1797 clerk slip on entry 192 (Caroline = France), and supplied English translation."
+        "note": "Located surviving key booklet in inv. 252 (0344-0347, 0352-0353) via inv. 443 scan 0006, blind-double-transcribed Dispatch N° 92 at 3000px, verified mechanical replay and external-LM control, and supplied English translation."
       }
     ],
     "key_file": "key.json",
-    "notes": "Honestly classified as already solved because the 1797 Batavian Foreign Affairs clerk penciled interlinear glosses across Dispatch N° 92 (visible at native 3000px). Mechanical replay against key.json resolves 35/36 cipher tokens (97.2%, 1 open code 340) and corrects the clerk's misreading of entry 192 (Caroline = France, misglossed Prusse).",
+    "notes": "Honestly classified as already solved because the 1797 Batavian Foreign Affairs clerk penciled interlinear glosses across Dispatch N° 92 (visible at native 3000px). Mechanical replay against key.json resolves 35/37 cipher words (94.6%). The remaining two are Carlovingien, a cover word that is not in the booklet, and poulardes 340, a number slip for entry 440 (Louis), which the clerk gloss confirms.",
     "texts": [
       {
         "doc": "dispatch-no92-0420R-0421L",
@@ -181,9 +187,9 @@
         "translation": "reading_no92_en.md",
         "language": "fr",
         "state": "read",
-        "cipher_words": 36,
-        "holes": 1,
-        "read_share": 0.972,
+        "cipher_words": 37,
+        "holes": 2,
+        "read_share": 0.946,
         "summary": "Berlin covert intelligence report by De Sturler transmitting financial plans for Minister Hoym, profiling Prussian military-court power brokers (Generals Zastrow, Bischoffswerder, Mollendorf, and Crown Prince Adjutant-General Köckritz), assessing French minister Caillard's concern over Tsar Paul I's Russian policy toward France, and reporting King Frederick William II's failing health."
       }
     ]

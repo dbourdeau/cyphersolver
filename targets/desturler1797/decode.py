@@ -16,9 +16,11 @@ import unicodedata
 
 HERE = pathlib.Path(__file__).resolve().parent
 KEY = json.loads((HERE / "key.json").read_text(encoding="utf-8"))
-TOKEN_RE = re.compile(r"\[(S|N|C|P|O):([^\]]+)\]")
+TOKEN_RE = re.compile(r"\[(S|N|C|P|D|O):([^\]]+)\]")
 SPAN_RE = re.compile(r"⟦([^⟧]+)⟧")
-BOOKLET_ONLY_EXCLUDED = {"367"}  # blank expansion slot on inv. 252 scan 0346 (attested by 1797 clerk gloss)
+# 367: blank slot on inv. 252 scan 0346 (value from the 1797 clerk gloss). 438: its cover word Canards also stands
+# for 45 Argent on scan 0344, so the booklet alone does not settle it (the clerk gloss does).
+BOOKLET_ONLY_EXCLUDED = {"367", "438"}
 
 
 def _fold(s: str) -> str:
@@ -62,8 +64,10 @@ def decode_token(kind: str, code: str):
         if v_cw is not None and v_num is not None and v_cw == v_num:
             return v_num, True
         return None, False
-    if kind == "O":
-        return None, False
+    if kind == "D":
+        # Pair whose number is not the booklet number of its cover word: the cover word gives the
+        # entry, the number is the writer's slip (key.json number_slips). Never counted as resolved.
+        return KEY["cover_words"].get(code.split("+", 1)[0]), False
     return None, False
 
 
@@ -75,6 +79,8 @@ def token_entry_id(kind: str, code: str):
         return code
     if kind == "P":
         return code.split("+", 1)[1]
+    if kind == "D":
+        return KEY["number_slips"][code].split(".", 1)[0]
     if kind == "C":
         # Map cover word to its entry number in key_booklet_provenance / nomenclator_numbers
         val = KEY["cover_words"].get(code)
@@ -112,7 +118,7 @@ def decode_line(body: str):
         if ok and val is not None:
             return val
         holes += 1
-        return "[..]"
+        return f"[{val}]" if kind == "D" and val else "[..]"
 
     decoded = TOKEN_RE.sub(repl, body)
     return decoded, total, holes
@@ -186,6 +192,16 @@ def run_check() -> int:
                 holes += 1
                 if rval.strip() != "[..]":
                     errors.append(f"{lbl} [{kind}:{code}]: open token reading is {rval!r}, expected '[..]'")
+            elif kind == "D":
+                holes += 1
+                cw, num = code.split("+", 1)
+                entry = KEY["nomenclator_numbers"].get(eid)
+                if code not in KEY["number_slips"] or val is None or val != entry:
+                    errors.append(f"{lbl} [{kind}:{code}]: cover word gives {val!r}, entry {eid} gives {entry!r}")
+                if KEY["nomenclator_numbers"].get(num) == val:
+                    errors.append(f"{lbl} [{kind}:{code}]: number agrees with the cover word, use [P:...]")
+                if rval.strip() != f"[{val}]":
+                    errors.append(f"{lbl} [{kind}:{code}]: marked reading is {rval!r}, expected '[{val}]'")
             else:
                 if not ok or val is None:
                     errors.append(f"{lbl} [{kind}:{code}]: failed to decode")
@@ -205,7 +221,7 @@ def run_check() -> int:
         f"OK: spelling table 72/72 (I/J and V/W merged); worked example Dresden = {ex_val}; "
         f"Dispatch N° 92: {resolved}/{total} ({100.0*resolved/total:.1f}%) resolved mechanically, "
         f"{booklet_only}/{total} ({100.0*booklet_only/total:.1f}%) from inv. 252 booklet alone, "
-        f"{holes} open (340), {len(distinct_tags)} distinct tagged tokens, "
+        f"{holes} holes (open cover word Carlovingien; number slip poulardes 340 for 440), {len(distinct_tags)} distinct tagged tokens, "
         f"{len(distinct_nom_entries)} distinct nomenclator entries."
     )
     return 0

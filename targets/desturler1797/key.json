@@ -44,21 +44,24 @@
     "203": "Finance",
     "225": "General",
     "228": "Prince de Galles",
-    "238": "Hoym",
+    "238": "Haym",
     "239": "Hanovre",
     "294": "Marine",
     "295": "Ministre",
     "306": "Mollendorf",
+    "340": "Ocean",
     "354": "Pologne",
     "367": "Prince Royal",
     "377": "Roi",
-    "383": "Russie"
+    "383": "Russie",
+    "438": "Florins",
+    "440": "Louis"
   },
   "cover_words": {
     "Fresques_en_peintures": "Finance",
     "Fresques": "Finance",
     "peinture_en_Fresque": "Finance",
-    "Julienne": "Hoym",
+    "Juliana": "Haym",
     "Eveque": "Ministre",
     "estramadure": "Pologne",
     "Baudrier": "Marine",
@@ -72,29 +75,37 @@
     "Rose": "Roi",
     "Berthold": "Caillard",
     "Bertold": "Caillard",
-    "Caroline": "France"
+    "Caroline": "France",
+    "Canards": "Florins",
+    "poulardes": "Louis"
   },
   "key_booklet_provenance": {
     "40": "inv. 252 scan 0344: 40. Angleterre",
     "76": "inv. 252 scan 0344: 76. Bischofswerder — Simon J.",
     "100": "inv. 252 scan 0345: 100. Caillard — Berthold",
     "177": "inv. 252 scan 0345: 177. Empereur — Dolbreuse",
-    "192": "inv. 252 scan 0345: 192. France — Caroline (compare 353. Prusse — Californie on scan 0346)",
+    "192": "inv. 252 scan 0345: 192. France — Caroline",
     "197": "inv. 252 scan 0345: 197. Fred. Guillaume — Malachias",
     "203": "inv. 252 scan 0345: 203. Finance — Fresques. Peintures.",
     "225": "inv. 252 scan 0345: 225. General — Marguillier",
     "228": "inv. 252 scan 0345: 228. Prince de Galles — Cassandre",
-    "238": "inv. 252 scan 0346: 238. Hoym, Ministre — Julienne",
+    "238": "inv. 252 scan 0346: 238. Haym Ministre — Juliana (Count Hoym)",
     "239": "inv. 252 scan 0346: 239. Hanovre — Underwalden",
     "294": "inv. 252 scan 0346: 294. Marine — Baudrier",
     "295": "inv. 252 scan 0346: 295. Ministre — Eveque",
     "306": "inv. 252 scan 0346: 306. Mollendorf — Syxtus",
+    "340": "inv. 252 scan 0346: 340. Ocean — Mouchoir (the number as written beside poulardes on L15; see number_slips)",
     "354": "inv. 252 scan 0346: 354. Pologne — Estramadure",
     "367": "blank expansion slot 367 on inv. 252 scan 0346; attested as le Prince Royal (cover word Marmontel) by the 1797 clerk gloss on inv. 253 scan 0421L",
     "377": "inv. 252 scan 0347: 377. Roi — Rose",
-    "383": "inv. 252 scan 0347: 383. Russie — Andalousie"
+    "383": "inv. 252 scan 0347: 383. Russie — Andalousie",
+    "438": "inv. 252 scan 0347: 438. Florins — Canards (scan 0344 has Canards also for 45. Argent; the clerk gloss florins and the neighbour Louis settle 438)",
+    "440": "inv. 252 scan 0347: 440. Louis — Poulardes"
   },
-  "open_or_discrepant": {
-    "340": "inv. 252 scan 0346 lists 340. Ocean — Mouchoir, which does not fit 'les Canards et poulardes 340' (clerk gloss: florins / Louis); left open as a key discrepancy"
+  "open_codes": {
+    "Carlovingien": "cover word on L05 (fournitures de Baudrier Carlovingien); not in the booklet scans 0344-0347 and not glossed by the clerk; perhaps French, since Caroline = France"
+  },
+  "number_slips": {
+    "poulardes+340": "440. Louis — Poulardes (inv. 252 scan 0347); the dispatch has 340, which is 340. Ocean — Mouchoir. The cover word and the 1797 clerk gloss (Louis) both give entry 440. Counted as a hole in the strict count."
   }
 }

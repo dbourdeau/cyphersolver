@@ -39,6 +39,9 @@ def _line_to_cipher_words(body: str):
         if kind == "S":
             parts = [p for p in code.split(".") if p]
             words.append([(p, dec.KEY["spelling"].get(p)) for p in parts])
+        elif kind == "D":
+            # the number as written decides the key output; the reading carries the cover word's value in [ ]
+            words.append([(f"D:{code}", dec.KEY["nomenclator_numbers"].get(code.split("+", 1)[1]))])
         else:
             val, ok = dec.decode_token(kind, code)
             unit = f"{kind}:{code}"

@@ -65,7 +65,7 @@ def decode_lines_with_spelling(lines, spelling_tbl):
                 w = "".join(spelling_tbl[p] for p in code.split("."))
                 cipher_words.append(w)
                 return w
-            if kind == "O":
+            if kind in ("O", "D"):
                 return ""
             val, ok = dec.decode_token(kind, code)
             w = val if (ok and val is not None) else ""
