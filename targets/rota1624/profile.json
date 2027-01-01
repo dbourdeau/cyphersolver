@@ -84,10 +84,11 @@
   ],
   "attack": "ciphertext-only",
   "first_date": "2026-11-09",
-  "last_date": "2026-11-09",
+  "last_date": "2026-12-31",
   "human_role": "Daniel Bourdeau chose the target (catalogue 2176) and asked for a solution. Claude fetched the scan, transcribed, recovered the letter key, read and wrote up. No human checked the transcription or the reading.",
   "models": [
-   "Claude (Anthropic), Claude Code"
+   "Claude (Anthropic), Claude Code",
+   "Google Gemini in Antigravity (independent blind verification, 31 Dec 2026)"
   ]
  },
  "solution": [
@@ -177,7 +178,8 @@
    "result": "partial"
   },
   {"date": "2026-12-01", "kind": "control", "what": "Key replay added (replay.py, docs/_replay.py): decode.py's tables (letter groups L with 20 = n and 70 = o, word signs S) applied to transcription.txt and compared with reading.txt, the letter as one run, clear text kept only as anchors; ticked, barred and prefixed numbers, code 64, unlisted groups and the signs decode.py has no value for are open codes, and the reading's [nn] and {x} are holes. 90 valued units (72 letter groups, 18 signs) all the key's output; 39 of the 41 reading words they fall in exact; 54 open-code units not counted. Two unmarked differences: etc. where the sign & gives et; bracketed in reading.txt, no letter changed: et[c] (twice), with a header line in its Conventions. Replay: reproduces. Weak as a check: the key was recovered from this same leaf through the clear text, and only 41 words carry cipher with a value. One sentence on the marks added to docs/rota1624.html.", "result": "worked"},
-  {"date": "2026-12-14", "kind": "verification", "technique": ["manual reconstruction"], "what": "L4-L20 of f. 233r (scan 469), 143 cipher positions, compared with transcription.txt: all agree; three shapes read differently and left as doubts (L16 51 bar not tick; L19 the sign before 34 perhaps e?, the second c perhaps e; L9 m or in); letter values unchanged, 70 = o still tentative (issue #2222, Craig Vander Galien, an AI-assisted check by his own account; not counted as a second human reader).", "result": "partial"}
+  {"date": "2026-12-14", "kind": "verification", "technique": ["manual reconstruction"], "what": "L4-L20 of f. 233r (scan 469), 143 cipher positions, compared with transcription.txt: all agree; three shapes read differently and left as doubts (L16 51 bar not tick; L19 the sign before 34 perhaps e?, the second c perhaps e; L9 m or in); letter values unchanged, 70 = o still tentative (issue #2222, Craig Vander Galien, an AI-assisted check by his own account; not counted as a second human reader).", "result": "partial"},
+  {"date": "2026-12-31", "kind": "verification", "technique": ["manual reconstruction", "statistical test"], "what": "Independent blind verification (kubafracek, with Google Gemini in Antigravity) of BSB MDZ bsb00116447 scan 469 (SHA-256 e11e3892...a283, 1216 x 1849 px, 3x strips + 5x zooms): blind transcript matched 103/104 two-digit groups (L9 87 flagged blindly as 84?). Independently confirmed L16 51^ carries a wide horizontal overbar (not a tick), L17 70 shows a clean uncrossed 7 (not a badly formed crossed 4), and corroborated L19 c/e and L9 m/in doubts. Reran decode.py (90/144 = 62.5%), docs/_replay.py --check (90/90 valued units, 39/41 words, reproduces), and docs/_validate.py (too short: -2.450, 72 tokens, 18 types). No change to transcription, key, or reading.", "result": "worked"}
  ],
  "outcome": {
   "validation": {
@@ -210,7 +212,8 @@
    "tokens_open": 25
   },
   "verification": [
-   "historical consistency"
+   "historical consistency",
+   "independent verification"
   ],
   "provenance": "project",
   "key_file": "key.tsv",
@@ -233,6 +236,12 @@
     "note": "with Gemini (transcription) and OpenAI Codex (image sampling) as AI tools under his direction, all model work internal; he reports having reviewed the check: 143 cipher positions of lines L4-L20 compared with scan 469, three shape doubts noted, no change to key or reading",
     "date": "2026-12-14",
     "source": "https://github.com/dbourdeau/cyphersolver/issues/2222"
+   },
+   {
+    "who": "kubafracek",
+    "role": "verification",
+    "note": "independent blind re-reading of BSB MDZ bsb00116447 scan 469 (103/104 exact two-digit groups, L16 51^ bar confirmed, L17 70 distinct uncrossed 7 confirmed, L19 c/e and L9 m/in doubts corroborated), decode.py, docs/_replay.py --check, and docs/_validate.py rerun; no change to key or reading (with Gemini in Antigravity)",
+    "date": "2026-12-31"
    }
   ],
   "gaps": [

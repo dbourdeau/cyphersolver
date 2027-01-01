@@ -132,3 +132,19 @@ camerarius1621 system; a fresh attack did not beat its shuffled-key control. Lea
   form (the 4 is crossed, the 7 is an open angle). No second pass by another reader.
 - `key.tsv`, `decode.py`, `decode_raw.txt`, `reading.txt`, `translation.txt`.
 - `img/`: scans and crops (git-ignored).
+
+## Independent verification (31 December 2026)
+
+Performed a true-blind independent verification (kubafracek, with Google Gemini in Antigravity) against BSB MDZ IIIF scan 469 of Clm 10398 n. 106, fol. 233r (`bsb00116447_00469.jpg`, `1216 x 1849` px, `287,368` bytes, SHA-256 `e11e38922a46438aa653e841b4f196ff2be7b2605b08d0a4bf044c3b4741a283`), using 3x full-line strips and 5x zoomed crops of disputed shapes.
+
+- **Blind transcription freeze & collation:** Transcribed all 17 cipher lines (letter lines L4–L20) before opening `transcription.txt`, `key.tsv`, `decode.py`, or `reading.txt` (`blind_transcription.txt` SHA-256 `7f8564a11c193255f0209326224b516092fb3735befb734e7145e11a331e9bc6`). Comparison confirmed **103/104 exact two-digit groups (99.0%)**, with the single discrepancy at L9 (`ch 87`, flagged blindly as `84?` before inspection showed an open top hook leaning `7` over crossed `4`, though slightly ambiguous at `1216` px). No change to transcription, key, reading, or counts.
+- **Independent adjudication of disputed shapes (5x zooms):**
+  - **L16 `51^` (written `51'` in `transcription.txt`):** **Confirmed as a wide horizontal overbar (`51^`), not a slanted tick**, matching `34^` (L5, L13, L19) and independently corroborating issue #2222.
+  - **L17 `70` (in *geloso*):** The first digit has a clean, sharp, uncrossed hook matching `7` (e.g. `71`), **not** a badly formed crossed `4` (cf. `key.tsv`). Whether `70` is a distinct homophone for `o` or a writer's slip for `40`, the ink itself reads `70`.
+  - **L19 `{c} 34^` and `{c} 84'`:** Both prefix letters show a small closed upper eye/loop resembling `e` (unlike the open `c` in `poco` beside `84'`), corroborating issue #2222's `e?` doubt.
+  - **L9 `{m} 34'`:** Three compact minims without a visible dot (`m` or `in`); `34'` has a clear slanted tick.
+  - **L11 `{pt}`:** Clearly two separate glyphs `p` and crossed `t`.
+- **Script & statistical replay (`python -B`):**
+  - `decode.py`: `{'letters': 79, 'letters_read': 72, 'ticked': 20, 'bar': 5, 'signs': 40, 'signs_read': 18}` (90/144 = 62.5%).
+  - `docs/_replay.py rota1624 --check`: `39/41` words (`95.1%`, `2` marked `et[c]`), `90/90` valued units (`100.0%`), `54` open-code units (`reproduces (every difference marked)`).
+  - `docs/_validate.py rota1624` reproduced **`verdict: too short`** verbatim: `72` read tokens (`7` unread), `18` types (`4.0` tokens/type, `55` letters, model `it-cinquecento`), reading `-2.450` (polyphony `0.0`).
