@@ -1,0 +1,266 @@
+{
+ "schema_version": 1,
+ "target": "sardaneta1910",
+ "title": "Porfirio Díaz to Lt. Col. Enrique Sardaneta, Torreón, 9 June and 25 November 1910 (UDLAP, Telegramas 1910, folios 1575 and 5085): a table of two-figure numbers for letters",
+ "documents": [
+  {
+   "id": "1575",
+   "read": "read",
+   "shelfmark": "Universidad de las Américas Puebla (UDLAP), Sala de Archivos y Colecciones Especiales, Archivo Porfirio Díaz, Telegramas 1910, folio 1575",
+   "date": "1910-06-09",
+   "year": 1910,
+   "country": "Mexico",
+   "route": "Porfirio Díaz, Mexico City -> Lt. Col. Enrique Sardaneta, Torreón",
+   "places": {
+    "from": "Mexico City",
+    "to": "Torreón"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "UDLAP prints the text in its online record (https://catarina.udlap.mx/xmLibris/projects/telegramas/browse/item.jsp?key=1575&period=1910-06)."
+   },
+   "length": {
+    "tokens": 23,
+    "distinct": 21,
+    "unit": "code groups",
+    "measured": true,
+    "file": "dudout/1575_sheet.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://catarina.udlap.mx/xmLibris/projects/telegramas/browse/item.jsp?key=1575&period=1910-06",
+    "image_quality": "unknown",
+    "notes": "Two agents copied the sheet apart, without key or clear text; a third settled the differences. No person has checked the copy."
+   }
+  },
+  {
+   "id": "5085",
+   "read": "read",
+   "shelfmark": "Universidad de las Américas Puebla (UDLAP), Sala de Archivos y Colecciones Especiales, Archivo Porfirio Díaz, Telegramas 1910, folio 5085",
+   "date": "1910-11-25",
+   "year": 1910,
+   "country": "Mexico",
+   "route": "Porfirio Díaz, Mexico City -> Lt. Col. Enrique Sardaneta, Torreón",
+   "places": {
+    "from": "Mexico City",
+    "to": "Torreón"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "UDLAP prints the text in its online record (https://catarina.udlap.mx/xmLibris/projects/telegramas/browse/item.jsp?key=5085&period=1910-11)."
+   },
+   "length": {
+    "tokens": 109,
+    "distinct": 46,
+    "unit": "code groups",
+    "measured": true,
+    "file": "dudout/5085_sheet.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://catarina.udlap.mx/xmLibris/projects/telegramas/browse/item.jsp?key=5085&period=1910-11",
+    "image_quality": "unknown",
+    "notes": "Two agents copied the sheet apart, without key or clear text; a third settled the differences. No person has checked the copy."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic"
+  ],
+  "summary": "Two-figure numbers for letters, each letter with one to three numbers; numbers of one letter share the last figure. 49 numbers have a value. Clear words stand between the cipher runs.",
+  "symbol_kind": "digits",
+  "distinct_symbols": 49,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "unknown",
+  "word_division": "none"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "online",
+   "found": "before attempt",
+   "used": true,
+   "where": "UDLAP prints the clear text of every telegram in its online record; the office clerks wrote letters under the numbers of several. No key table was found in this repository; GitHub issues, DECODE, HCPortal, Cryptiana and printed work were not searched for these telegrams."
+  },
+  "inputs": [
+   "images",
+   "cleartext context"
+  ],
+  "attack": "known plaintext",
+  "human_role": "Brice Dudout chose the telegrams and set the rules of the test; AI agents copied the sheets, built the table and measured it. No person has checked the copies.",
+  "tools": [
+   "targets/sardaneta1910/dudout/mesure.py",
+   "targets/sardaneta1910/decode.py",
+   "docs/_replay.py"
+  ],
+  "models": [
+   "AI agents"
+  ],
+  "first_date": "2026-12-31",
+  "last_date": "2026-12-31"
+ },
+ "solution": [
+  {
+   "date": "2026-12-31",
+   "kind": "transcription",
+   "what": "Two agents copied each sheet apart; a third settled the differences.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "sibling key",
+   "what": "Tables of other correspondents of Díaz were compared number by number: this is a separate table.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "solver",
+   "technique": [
+    "manual reconstruction"
+   ],
+   "what": "The clear text of folio 5085 printed by UDLAP, set against the numbers, gave the table.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Table learned on groups 1 to 51 of folio 5085 and tested once on groups 52 to 109: 40 of 40 (best shuffled 0.375); bar 0.85, met. Folio 1575: 20 of 20, too short for a verdict.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Build by the maintainers: decode.py and docs/_replay.py put key.tsv on all sheets; 32 of 32 cipher words come from the key.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "already solved",
+  "key": "recovered",
+  "method": "key recovered based on plaintext from external sources",
+  "first_break": false,
+  "method_basis": "The clear text of folio 5085 printed by UDLAP, set against the numbers, gave the table.",
+  "key_file": [
+   "key.tsv"
+  ],
+  "key_evidence": "The table learned on the first 51 groups of 5085 gave 40 of 40 numbers with a value on the other 58 groups; the best of 200 shuffled tables gave 0.375. Eighteen numbers occur in both telegrams, with the same letter each time.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 1.0,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "decode.py --check: 32 of 32 cipher words. The key was rebuilt partly from these same texts, so this counts how well sheet and record agree; the held-out tests are in key_evidence.",
+  "verification": [
+   "key confirms",
+   "matched control",
+   "contemporary decipherment"
+  ],
+  "validation": {
+   "date": "2026-12-31",
+   "verdict": "not applicable",
+   "notes": "Key built from clear texts, not from the ciphertext alone. The table learned on the first 51 groups of 5085 gave 40 of 40 numbers with a value on the other 58 groups; the best of 200 shuffled tables gave 0.375. Eighteen numbers occur in both telegrams, with the same letter each time."
+  },
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "dudout",
+    "role": "new cipher",
+    "date": "2026-12-31",
+    "note": "Brice Dudout, with AI agents: copies of the sheets, the table and its test (pull request #5674)."
+   },
+   {
+    "who": "contemporary",
+    "role": "prior solution",
+    "date": "1910",
+    "note": "The clerks of Díaz's office, who wrote letters under numbers and kept the clear copies; UDLAP prints the texts."
+   }
+  ],
+  "notes": "No image in the repository; the scans are at UDLAP.",
+  "texts": [
+   {
+    "doc": "1575",
+    "reading_review": {
+     "grade": "A",
+     "by": "build of #5674 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-31",
+     "note": "Read whole: connected Spanish. 5 of 5 cipher words from the key."
+    },
+    "label": "Porfirio Díaz to Lt. Col. Enrique Sardaneta, Torreón, 9 June 1910 (folio 1575)",
+    "state": "read",
+    "language": "es",
+    "transcription": "dudout/1575_sheet.txt",
+    "decryption": "texts/1575_decryption.txt",
+    "reading": "texts/1575_reading.md",
+    "translation": "texts/1575_translation.md",
+    "cipher_markup": "**",
+    "summary": "Díaz tells Sardaneta to pass his news on to the commander of the military zone.",
+    "cipher_words": 5,
+    "holes": 0,
+    "read_share": 1.0,
+    "floor_used": false,
+    "note": "The text is printed in the UDLAP record: not a new reading."
+   },
+   {
+    "doc": "5085",
+    "reading_review": {
+     "grade": "A",
+     "by": "build of #5674 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-31",
+     "note": "Read whole: connected Spanish. 27 of 27 cipher words from the key."
+    },
+    "label": "Porfirio Díaz to Lt. Col. Enrique Sardaneta, Torreón, 25 November 1910 (folio 5085)",
+    "state": "read",
+    "language": "es",
+    "transcription": "dudout/5085_sheet.txt",
+    "decryption": "texts/5085_decryption.txt",
+    "reading": "texts/5085_reading.md",
+    "translation": "texts/5085_translation.md",
+    "cipher_markup": "**",
+    "summary": "Five days after the rising began, Díaz assures an officer in Torreón that he has not fallen from favour.",
+    "cipher_words": 27,
+    "holes": 0,
+    "read_share": 1.0,
+    "floor_used": false,
+    "note": "The text is printed in the UDLAP record: not a new reading."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "The numbers that do not occur in the two telegrams",
+    "blocker": "no-key-material",
+    "detail": "another telegram of the same table is needed"
+   }
+  ]
+ }
+}

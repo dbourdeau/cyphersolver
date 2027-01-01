@@ -2,6 +2,8 @@
 
 Status: **read in part, open avenues** (153 of 173 cipher words = 88.4% exact; 20 words have a corrected, supplied or extra letter (`replay.json` counts 17, without `ca[f]ballos`, `rest[h]stablecer` and the stray `[teue]`); 872 of 879 cipher tokens have a value; 5,000-trial Spanish trigram permutation control: `Z = +8.53`, `0/5000`).
 
+31 December 2026: 2 more telegrams (issues #5685 and #5735; 2 read), in the section "Two more telegrams in this key, 1870 and 1876".
+
 **Same key as `monroy1869`** (catalogue 13036; 21 of 21 shared values). One key, one entry: the two folders belong together.
 
 ## Provenance & Image Conditions
@@ -25,6 +27,32 @@ Status: **read in part, open avenues** (153 of 173 cipher words = 88.4% exact; 2
 ## Transcription doubts
 - **Unmapped telegraphist slips (7 tokens across 6 distinct numbers)** - read: `59` for `57=o` in L1 (`apresad[o]`) and L2 (`sid[o]`); `70` for `73=n` in L1 (`u[n]a`), `46` for `44=d` in L7 (`or[d]en`), `11` for `32=a` in L10 (`confi[a]ndo`), `14` for `18=q` in L11 (`[q]ue`) and `72` for `73=n` in L12 (`dispo[n]ible`); checked: image, decode, transcription; clearly written on the sheets, left unmapped in `key.tsv`, bracketed in `reading.md`.
 - **Mapped clerk slips and dittographies** - read: L1 `26=y` for `p` (`[p]or`); L6 `45=u/y` for `i` (`ve[i]nte`, slip `y` for `i`) and stray `33=f` (`ca[f]ballos`); L7 dittography `39 66 45 66` (`[teue]`), slip `rest[h]stablecer`, and `73=n` for `c` (`mu[c]hos`); L10 `38=t` for `18=q` (`en [q]ue`) and omitted `o` (`dispuest[o]`); L11 `set[e]ci[e]ntos`; L12 `cu[y]a`, `44=d` for `94=p` (`des[p]render`), and `r[u]mbo`; L13 `lleg[u]e`; checked: image, decode, transcription; faithfully transcribed and bracketed in `reading.md`.
+
+## Two more telegrams in this key, 1870 and 1876 (issues #5685 and #5735)
+
+Added on 31 December 2026 from issues #5685 and #5735 (tox5tox5, with Claude, CC BY 4.0). [Reading](reading_5685-5735.md) · [English](translation_5685-5735.md) · [transcription](transcription_5685-5735.txt) · [word by word](words_5685-5735.tsv) · [check](decode_5685-5735.py)
+
+General Sóstenes Rocha used the key in May 1870, and General Escobedo once in February 1876. Both have clear copies. No new value is needed. In the telegram of 1876 the number 29 stands three times where *t* is wanted; it is not added to the key.
+
+| page | from, to | place, date | clear text of the time | signs | cipher words | from the key | from the clear text | holes | state |
+|---|---|---|---|---|---|---|---|---|---|
+| [10846 pp. 20-21, 24](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_10846.pdf#page=20) | Gen. S. Rocha to the Minister of War | Tula de Tamaulipas, 7 May 1870 | pp. 22-23 | 615 | 131 | 116 | 15 | 0 | read |
+| [11361 p. 154](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11361.pdf#page=154) | Gen. M. Escobedo to the Minister of War | Morelia, 13 February 1876 | p. 155 | 55 | 12 | 8 | 4 | 0 | read |
+
+Together: 670 signs, 143 cipher words, 124 from the key, 19 more from a clear text of the time, 0 holes (143 of 143, 100.0%).
+
+Words that the signs do not give exactly (in brackets what the key gives):
+
+- 10846 pp. 20-21, 24: *en* (e?), *fuerzas* (?uerzas), *Martínez* (mhrtinez), *cuanto* (tuanto), *orillado* (orellado), *rumbo* (ru?bo), *vuelven* (vuelv?af), *faltar* (laltar), *aumentará* (aumentr), *dejar* (dvjrr), *se* (sl), *fin* (f?n), *la* (sa), *lo* (l), *Martínez* (ma?tines); signs left over: 96 (?), 16 (l)
+- 11361 p. 154: *al* (fl), *Martínez* (mar?inez), *éste* (es?e), *infantes* (infan?es)
+
+Checks:
+
+- The key was run over all the signs by script (decode_5685-5735.py --check): the counts are in the table. A word with a wrong, missing or supplied letter is a hole, unless a clear text of the time gives it.
+- The scans were not compared in the review; the transcription is the contributor's.
+- No person has checked the images or the texts. The printed literature and DECODE were not searched for these telegrams.
+
+Credit: tox5tox5, with Claude (Anthropic) (issues #5685 and #5735): the copies, the readings and the translations. Images: AHSEDENA, Memórica México (linked, not copied).
 
 ## Remaining gaps
 - 20 words with a telegraphist's slip - blocker: workable; listed under Transcription doubts; a second copy could settle them

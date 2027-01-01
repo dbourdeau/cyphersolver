@@ -8,6 +8,8 @@
 - **Authors / Signatories**: OUN Security Service (SB) officers signing **"Вівчар"** (ff. 318, 334, 335) and **"Чор-енко"** (ff. 333, 336)
 - **Plaintext language**: Ukrainian (Northwestern Ukrainian Lands / PZUZ: Rivne, Volyn, and Polissia)
 
+> **The names.** The people in this file stand under cover names, which are kept, and no private person is named, so nothing was masked here (looked through by the maintainers, 31 December 2026).
+
 ## Prior Work
 
 `catalogue.json` `#13071` (`vetting.key_held`) records that **Daniel Bourdeau** (with Claude Opus 5.6) recovered the period-5 shift key (`0-1-9-4-8`) on **23 December 2026** and held an unpublished draft reading of sample words ("опанованих сіл", "юнаків", "симпатиків", "робітників", "надрайон"; full texts were not written out and the values of the figure table were not worked out). The present folder is an **independent re-solution and full write-up** of all five sheets, adding the recovery of the 10-letter figure substitution table (`ДНІПРОСЛУЧ = 1234567890`); it is not a first break of the alphabetic cipher.

@@ -1,0 +1,170 @@
+{
+ "schema_version": 1,
+ "target": "kursk1920",
+ "title": "Operational summary no. 322/op of the 41st Division, 17 December 1920, \"Kursk 3\", keyword КУРСК",
+ "documents": [
+  {
+   "id": "664/4 pp.57, 62, 64",
+   "read": "read",
+   "shelfmark": "Warsaw, CAW-WBH, NDWP Division II, I.301.8.664, part 4, PDF pp. 57, 62, 64",
+   "date": "17 December 1920",
+   "year": 1920,
+   "country": "Soviet Russia",
+   "route": "staff of the 41st Division to the 14th Army",
+   "language": "Russian",
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "interlinear"
+    ],
+    "partial": true,
+    "source": "The Polish Cipher Bureau's letters for five of the seven passages and parts of the village name (pp. 62, 64)."
+   },
+   "length": {
+    "tokens": 22,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.tsv"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://web.archive.org/web/20200703144208id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_664_4.pdf#page=62",
+    "image_quality": "fair",
+    "notes": "Copied by the contributor's Claude agent (issue #5812). The review did not see the scan."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic",
+   "superencipherment"
+  ],
+  "summary": "Russian letters as pairs 01-29 from a keyword table (Polish bureau's rule: columns numbered alternately from the left downwards and from the right upwards), three pairs to a group, then two six-figure additives subtracted in turn.",
+  "symbol_kind": "digits",
+  "distinct_symbols": 10,
+  "digit_groups": {
+   "separation": "spaces"
+  },
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "keyword-derived",
+  "word_division": "none"
+ },
+ "conditions": {
+  "first_date": "2026-12-31",
+  "last_date": "2026-12-31",
+  "prior_solution": {
+   "exists": "partial",
+   "where": "Five of the seven cipher passages written out by the Polish Cipher Bureau on 664/4 p. 62.",
+   "found": "during attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "transcription",
+   "key from archive"
+  ],
+  "attack": "key from archive",
+  "human_role": "None: the contributor states that no person has checked the reading.",
+  "models": [
+   "Claude (Anthropic)"
+  ]
+ },
+ "solution": [
+  {
+   "date": "2026-12-31",
+   "kind": "transcription",
+   "what": "The contributor's agent copied the groups from the scan and looked at every odd figure again (issue #5812).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "key from source",
+   "what": "The Bureau's additives 128732/237821 and its Kursk table; three copies compared group by group.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "verification",
+   "what": "The review built the table again and decoded every group: same letters as in the issue; 14 of 15 cipher words by the strict count.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read",
+  "key": "recovered",
+  "key_file": "key.json",
+  "method": "read with known key",
+  "method_basis": "The additives and most letters are the Polish Cipher Bureau's (664/4 p. 62); the keyword stands in clear.",
+  "key_evidence": "The Bureau's letters on 664/4 p. 62 agree with the keyword table, as the contributor reports.",
+  "first_break": false,
+  "contribution": [
+   "transcription"
+  ],
+  "verification": [
+   "key confirms"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "polish-cipher-bureau-1920",
+    "role": "key or decipherment used",
+    "date": "1920",
+    "note": "Additives, most letters and five of the seven passages (CAW-WBH I.301.8.664/4 pp. 62, 64)."
+   },
+   {
+    "who": "tarruckwheeler",
+    "role": "new cipher with solution",
+    "date": "2026-12-31",
+    "note": "Collation of three copies, reading and translation (issue #5812, CC BY 4.0; with Claude, Anthropic).",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5812"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "664/4 pp.57, 62, 64",
+    "label": "No. 322/op · 41st Division, 17 December 1920",
+    "language": "ru",
+    "transcription": "transcription.tsv",
+    "decryption": "decryption.txt",
+    "state": "read",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "cipher_words": 15,
+    "holes": 1,
+    "read_share": 0.933333,
+    "summary": "No change in the sectors of the brigades; the mounted scouts did not catch thirty bandits who had robbed the chairman of the revolutionary committee of Shpikovka.",
+    "note": "Counted on reading.md: a word with any bracketed letter is a hole.",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #5812 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-31",
+     "note": "Unit numbers and one village inside a clear report; they make sense there, and three copies agree."
+    },
+    "floor_used": true
+   }
+  ],
+  "gaps": [
+   {
+    "item": "один in passage 3",
+    "blocker": "illegible",
+    "detail": "No copy has the group whole: copy A lacks a figure, copy B has one wrong, copy C lacks the group."
+   }
+  ],
+  "fraction_read": 0.933333,
+  "fraction_read_unit": "words",
+  "fraction_read_method": "measured",
+  "fraction_read_source": "14 of 15 cipher words in reading.md come out exactly (review count, 31 Dec 2026)."
+ }
+}

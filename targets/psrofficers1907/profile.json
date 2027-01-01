@@ -1,0 +1,287 @@
+{
+ "schema_version": 1,
+ "target": "psrofficers1907",
+ "title": "Two leaves of officers' links, Socialist Revolutionary Party, about 1907",
+ "documents": [
+  {
+   "id": "image91",
+   "read": "read in part",
+   "shelfmark": "IISG, Amsterdam, ARCH01038, inv. 743, image 91",
+   "date": "undated, about 1907",
+   "year": 1907,
+   "country": "Russia",
+   "route": "not stated",
+   "language": "Russian",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 181,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://hdl.handle.net/10622/ARCH01038.743",
+    "image_quality": "fair",
+    "notes": "Three copies by the contributor's AI agents; all three agree on 440 of 449 numbers. The scans were not opened in the review: the server could not be reached."
+   }
+  },
+  {
+   "id": "image90",
+   "read": "read",
+   "shelfmark": "IISG, Amsterdam, ARCH01038, inv. 743, image 90",
+   "date": "undated, about 1907",
+   "year": 1907,
+   "country": "Russia",
+   "route": "not stated",
+   "language": "Russian",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 140,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://hdl.handle.net/10622/ARCH01038.743",
+    "image_quality": "fair",
+    "notes": "Three copies by the contributor's AI agents; all three agree on 440 of 449 numbers. The scans were not opened in the review: the server could not be reached."
+   }
+  },
+  {
+   "id": "image89",
+   "read": "read",
+   "shelfmark": "IISG, Amsterdam, ARCH01038, inv. 743, image 89",
+   "date": "undated, about 1907",
+   "year": 1907,
+   "country": "Russia",
+   "route": "not stated",
+   "language": "Russian",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 127,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://hdl.handle.net/10622/ARCH01038.743",
+    "image_quality": "fair",
+    "notes": "Three copies by the contributor's AI agents; all three agree on 440 of 449 numbers. The scans were not opened in the review: the server could not be reached."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic"
+  ],
+  "summary": "A book cipher: line/letter on page 166 of N. A. Morozov, Otkrovenie v groze i bure, 2nd edition, 1907. Key line 1 is the 4th printed line.",
+  "symbol_kind": "digits",
+  "distinct_symbols": 178,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "not applicable",
+  "word_division": "partial"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "found": "not found",
+   "used": false,
+   "where": "No decipherment on the leaves and none found in print."
+  },
+  "attack": "ciphertext-only",
+  "inputs": [
+   "images",
+   "cleartext context"
+  ],
+  "human_role": "Jacob Houtrouw directed the work of an AI agent. No person has checked the signs or the reading.",
+  "models": [
+   "contributor's AI agent (named in the issue)"
+  ],
+  "first_date": "2026-12-24",
+  "last_date": "2026-12-31"
+ },
+ "solution": [
+  {
+   "date": "2026-12-24",
+   "kind": "solver",
+   "what": "Two runs of simulated annealing with a Russian letter model: the seeds do not agree.",
+   "result": "failed",
+   "technique": [
+    "simulated annealing"
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "crib",
+   "what": "Probable words: yunkerami after the clear words \"has links with many former\", Vladivostok, saper and artil. 56 words, 159 numbers, no clash.",
+   "result": "worked",
+   "technique": [
+    "crib testing",
+    "repeat/pattern analysis"
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "hypothesis",
+   "what": "The letters set out by line are print about the later Roman empire; with 99 + 67 = 166 they point to Morozov, page 166.",
+   "result": "worked",
+   "technique": [
+    "key matching"
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "control",
+   "what": "The printed page agrees with 154 of 159 numbers; the next best page of the book has 24 of them.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "verification",
+   "what": "All 448 numbers were looked up on the typed key page: 44 of 44 lines give the contributor's output. Five of the 64 words have a wrong or a missing letter, so 59.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "The numbers were broken by probable words (yunkerami, Vladivostok, saper, artil); the letters found, set out by line, were print, and led to page 166 of Morozov's book.",
+  "key_evidence": "The printed page agrees with 154 of the 159 numbers that had a letter before the book was opened (contributor's figure).",
+  "key_file": [
+   "key.tsv"
+  ],
+  "contribution": [
+   "key recovered",
+   "transcription"
+  ],
+  "fraction_read": 0.9219,
+  "fraction_read_unit": "words",
+  "fraction_read_method": "measured",
+  "fraction_read_source": "59 of 64 cipher words (replay.tsv; holes in square brackets in reading.md).",
+  "verification": [
+   "key confirms",
+   "historical consistency"
+  ],
+  "validation": {
+   "date": "2026-12-31",
+   "verdict": "pass",
+   "notes": "The printed page was found from the letters and gives a letter for 19 numbers that had none; eight names come out whole with it. Twelve of the men stand at the same place in the party's notebook (psrnotebook1907), which has another key."
+  },
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "houtrouw",
+    "role": "solution",
+    "date": "2026-12-31",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5779",
+    "note": "Jacob Houtrouw (writing as Jake Tschakka), with an AI agent: transcription, key page, reading and translation."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "five words with a slip",
+    "blocker": "illegible",
+    "detail": "slips of the writer; the numbers stand so on the scan"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "image91",
+    "label": "Image 91",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "state": "read in part",
+    "language": "ru",
+    "cipher_words": 23,
+    "holes": 4,
+    "read_share": 0.8261,
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5779 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-31",
+     "note": "A clean list of units and surnames by town. No person has checked it."
+    },
+    "summary": "Officers: Kharkov and Kursk."
+   },
+   {
+    "doc": "image90",
+    "label": "Image 90",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "state": "read",
+    "language": "ru",
+    "cipher_words": 20,
+    "holes": 0,
+    "read_share": 1.0,
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5779 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-31",
+     "note": "A clean list of units and surnames by town. No person has checked it."
+    },
+    "summary": "Kiev, Zhitomir, Moscow and Warsaw."
+   },
+   {
+    "doc": "image89",
+    "label": "Image 89",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "state": "read",
+    "language": "ru",
+    "cipher_words": 21,
+    "holes": 1,
+    "read_share": 0.9524,
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5779 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-31",
+     "note": "A clean list of units and surnames by town. No person has checked it."
+    },
+    "summary": "Częstochowa, Zambrów, Kielce, Odessa and Vladivostok."
+   }
+  ],
+  "first_break": true
+ }
+}

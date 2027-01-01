@@ -36,6 +36,41 @@
     "source": "Transcribed letter-by-letter from 220 DPI renders and zoomed crops of Memórica México scans of AHSEDENA XI/481.4/11631 (pp. 74, 77–78, 96) and XI/481.4/11510 (pp. 165, 175).",
     "image_quality": "good"
    }
+  },
+  {
+   "id": "11364 p. 129",
+   "read": "not read",
+   "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.4/11364, PDF p. 129",
+   "date": "1876-10-16",
+   "year": 1876,
+   "country": "Mexico",
+   "route": "Monterrey -> Mexico City",
+   "places": {
+    "from": "Monterrey",
+    "to": "Mexico City"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false
+   },
+   "length": {
+    "tokens": 130,
+    "distinct": 18,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription_5730.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11364.pdf#page=129",
+    "image_quality": "good",
+    "notes": "Copied from the image by the contributor's agent. Not compared with the scan in the review. No person has checked it."
+   }
   }
  ],
  "system": {
@@ -123,6 +158,12 @@
    ],
    "what": "Issue #5538 (Joshua Farrow): the key is a rule, FUERO fixed and the other 20 letters shifted by five. j = c, p = j, y = q, f = f in place of f = c, p = f, y = j, j = q; the earlier copy had entered j as f. Checked on the scans in the review: 49 of 93 words with no wrong letter.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "verification",
+   "what": "1 more telegram(s) (issue #5730) run through the key by script: 12 of 23 cipher words straight from the key, 0 more from the clear texts of the time, 11 holes.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -155,6 +196,20 @@
     "date": "2026-12-30",
     "note": "The rule of the key, four corrected letters, a second copy of the five telegrams and a new reading. CC BY 4.0.",
     "source": "https://github.com/dbourdeau/cyphersolver/issues/5538"
+   },
+   {
+    "who": "tox5tox5",
+    "role": "solution",
+    "date": "2026-12-31",
+    "note": "The readings. With Claude (Anthropic); CC BY 4.0.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5730"
+   },
+   {
+    "who": "tox5tox5",
+    "role": "transcription",
+    "date": "2026-12-31",
+    "note": "Copies of the telegrams. With Claude (Anthropic); CC BY 4.0.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5730"
    }
   ],
   "fraction_read": 0.5269,
@@ -204,6 +259,30 @@
     "cipher_words": 93,
     "holes": 44,
     "read_share": 0.5269
+   },
+   {
+    "doc": "11364 p. 129",
+    "label": "16 October 1876, Fuero: the customs house of Matamoros",
+    "state": "decoded, not read",
+    "language": "es",
+    "transcription": "transcription_5730.txt",
+    "decryption": "decryption_5730.txt",
+    "reading": "reading_5730.md",
+    "reading_section": "## 16 October 1876, Fuero: the customs house of Matamoros",
+    "cipher_markup": "**",
+    "translation": "translation_5730.md",
+    "summary": "Great sums are wasted at the customs house of Matamoros while he has no money. Decoded only.",
+    "cipher_words": 23,
+    "holes": 11,
+    "read_share": 0.522,
+    "note": "12 of 23 cipher words straight from the key, 11 holes."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "11364 p. 129: 11 of 23 cipher words",
+    "blocker": "illegible",
+    "detail": "garbled on the only copy known; no clear text of the time was found"
    }
   ]
  }

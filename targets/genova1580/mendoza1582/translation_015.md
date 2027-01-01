@@ -1,0 +1,5 @@
+# Pedro de Mendoza to Philip II, Genoa, 30 January 1582 (AGS, EST,LEG,1416, no. 15): English translation
+
+{clear text}, read loosely or summarised. [word] = a hole in the Spanish, given here by the sense or the clerk's decipherment.
+
+{The two Procurators came back to press for a decision about Fabiano, and asked that all letters for the city go through its own postmaster. The Signoria is sending a courier to the King, and it seemed right to tell the King what has passed, and to forewarn you} that all this commotion is caused only by the private ends of the kinsmen and friends of this Signoria's postmaster. I have already told Your Majesty of their ways and dealings, and also how much it matters to keep Your Majesty's office of postmaster in its authority, for the safety of business and for many other reasons that are easily understood. Nicolò Fabiano will meanwhile go on exercising the office. If he is helped he will bring it to its proper repute and profit, without wrong to anyone, with only what is justly his and what Your Majesty's other postmasters outside your kingdoms do.

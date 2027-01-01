@@ -1,0 +1,236 @@
+{
+ "schema_version": 1,
+ "target": "koncessija1920",
+ "title": "Soviet 6th Army, Kherson to Kiev, 30 and 31 December 1920, keyword КОНЦЕССИЯ",
+ "documents": [
+  {
+   "id": "664/5 pp.88-90, 92",
+   "read": "read in part",
+   "shelfmark": "Warsaw, CAW-WBH, NDWP Division II, I.301.8.664, part 5, PDF pp. 88-90 (folios 647-649) and 92 (folio 651)",
+   "date": "30 December 1920",
+   "year": 1920,
+   "country": "Soviet Russia",
+   "route": "Kherson -> Kiev",
+   "language": "Russian",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false
+   },
+   "length": {
+    "tokens": 50,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.tsv"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://web.archive.org/web/20200704063054id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_664_5.pdf#page=88",
+    "image_quality": "fair",
+    "notes": "Copied by the contributor's Claude agent (issue #5728). The review did not see the scan."
+   }
+  },
+  {
+   "id": "664/5 p.91",
+   "read": "read in part",
+   "shelfmark": "Warsaw, CAW-WBH, NDWP Division II, I.301.8.664, part 5, PDF p. 91 (folio 650)",
+   "date": "31 December 1920",
+   "year": 1920,
+   "country": "Soviet Russia",
+   "route": "Kherson -> Kiev",
+   "language": "Russian",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "interlinear"
+    ],
+    "partial": true,
+    "source": "The Polish Cipher Bureau's letters under most of the figures of p. 91."
+   },
+   "length": {
+    "tokens": 38,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.tsv"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://web.archive.org/web/20200704063054id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_664_5.pdf#page=91",
+    "image_quality": "fair",
+    "notes": "Copied by the contributor's Claude agent (issue #5728). The review did not see the scan."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic",
+   "superencipherment"
+  ],
+  "summary": "Russian letters as pairs 01-30 from a keyword table (30 numbers in five columns of seven rows, filled along a path), three pairs to a group, then two six-figure additives in turn.",
+  "symbol_kind": "digits",
+  "distinct_symbols": 10,
+  "digit_groups": {
+   "separation": "spaces"
+  },
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "keyword-derived",
+  "word_division": "none"
+ },
+ "conditions": {
+  "first_date": "2026-12-31",
+  "last_date": "2026-12-31",
+  "prior_solution": {
+   "exists": "partial",
+   "where": "Radio 862 was mostly deciphered by the Polish Cipher Bureau on 664/5 p. 91. No earlier reading of radio 860 was found.",
+   "found": "during attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "transcription",
+   "key from archive"
+  ],
+  "attack": "known plaintext",
+  "human_role": "None: the contributor states that no person has checked the reading.",
+  "models": [
+   "Claude (Anthropic)"
+  ]
+ },
+ "solution": [
+  {
+   "date": "2026-12-31",
+   "kind": "transcription",
+   "what": "The contributor's agent copied the groups from the scan and looked at every odd figure again (issue #5728).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "key from source",
+   "what": "Additives 419045/540914 and 21 letters taken from the Bureau's worksheet on p. 91.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "hypothesis",
+   "what": "The contributor found that the numbers 1-30 follow a path through five columns of seven rows with КОНЦЕССИЯ; the rule gives the remaining values.",
+   "result": "worked",
+   "technique": [
+    "key-structure hypothesis"
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "verification",
+   "what": "The review built the table again and decoded every group: same letters as in the issue; 38 of 44 cipher words by the strict count.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {"validation": {"date": "2026-12-31", "verdict": "not applicable", "notes": "lang/ has no Russian letter model for this test. The table is a keyword rule that agrees with the Bureau's 21 letters, as the contributor reports, and it was not fitted to radio 860."}, 
+  "class": "read in part",
+  "key": "recovered",
+  "key_file": "key.json",
+  "method": "key recovered based on adjacent plaintext",
+  "method_basis": "The additives and 21 letters stand on the Polish Cipher Bureau's worksheet of radio 862 (664/5 p. 91); the contributor found the keyword rule that gives the other values and read radio 860 with it.",
+  "key_evidence": "The Bureau's 21 letters on 664/5 p. 91 agree with the rule, as the contributor reports; radio 860 came out with the finished table.",
+  "first_break": false,
+  "contribution": [
+   "key recovered",
+   "transcription"
+  ],
+  "verification": [
+   "key confirms",
+   "historical consistency"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "polish-cipher-bureau-1920",
+    "role": "key or decipherment used",
+    "date": "1920",
+    "note": "Additives, 21 letters and most of radio 862 (CAW-WBH I.301.8.664/5 p. 91)."
+   },
+   {
+    "who": "tarruckwheeler",
+    "role": "new cipher with solution",
+    "date": "2026-12-31",
+    "note": "Rule of the table, transcription, reading and translation (issue #5728, CC BY 4.0; with Claude, Anthropic).",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5728"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "664/5 pp.88-90, 92",
+    "label": "Radio 1718/860 · Kherson, 30 December 1920",
+    "language": "ru",
+    "transcription": "transcription.tsv",
+    "decryption": "decryption.txt",
+    "state": "read in part",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "cipher_words": 27,
+    "holes": 3,
+    "read_share": 0.888889,
+    "summary": "The 28th VNUS brigade in Kamenets Podolsk province will be reformed there by 15 January as the 28th combined regiment; the army asks under whom the regiment will be put for operations.",
+    "note": "Counted on reading.md: a word with any bracketed letter is a hole.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5728 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-31",
+     "note": "One full order with dates and a question at the end."
+    }
+   },
+   {
+    "doc": "664/5 p.91",
+    "label": "Radio 1720/862 · Kherson, 31 December 1920",
+    "language": "ru",
+    "transcription": "transcription.tsv",
+    "decryption": "decryption.txt",
+    "state": "read in part",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "cipher_words": 17,
+    "holes": 3,
+    "read_share": 0.823529,
+    "summary": "The 10th rifle division becomes the 10th combined VNUS brigade, its brigades the 28th, 29th and 30th regiments; the end is missing.",
+    "note": "Counted on reading.md: a word with any bracketed letter is a hole.",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #5728 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-31",
+     "note": "The sense is clear, but two groups and one long word are spoilt and the end is missing."
+    }
+   }
+  ],
+  "gaps": [
+   {
+    "item": "860: внус, стрелковый, полк",
+    "blocker": "workable",
+    "detail": "Both copies have wrong figures there. I.301.8.665/1 p. 21 looks like a third copy and has not been compared."
+   },
+   {
+    "item": "862: the word after стрдивизии and both words переформирования",
+    "blocker": "workable",
+    "detail": "One copy with wrong or lost figures. The Bureau's letters on p. 91 should be quoted for these places."
+   }
+  ],
+  "fraction_read": 0.863636,
+  "fraction_read_unit": "words",
+  "fraction_read_method": "measured",
+  "fraction_read_source": "38 of 44 cipher words in reading.md come out exactly (review count, 31 Dec 2026)."
+ }
+}

@@ -52,7 +52,7 @@
   "nulls": {"present": false},
   "key_order": "alphabetical",
   "word_division": "partial",
-  "sibling_key": "The same digits close 18 volumes copied by Rizwan Ali for the BnF.",
+  "sibling_key": "The same digits close 22 volumes copied by Rizwan Ali for the BnF.",
   "notes": "Two groups in the formula, two in the signature; the first group of each holds two words."
  },
  "conditions": {
@@ -77,7 +77,8 @@
   {"date": "2026-12-24", "kind": "verification", "technique": ["plaintext matching"], "what": "Arabe 6531 v. 281 has the words of the formula in ordinary letters in the same place: 17 of 17 digits.", "result": "worked"},
   {"date": "2026-12-24", "kind": "literature search", "technique": ["repeat/pattern analysis"], "what": "The numbers Browne printed in 1892 without a reading (catalogue 2895) are the same 17 digits.", "result": "worked"},
   {"date": "2026-12-24", "kind": "control", "technique": ["statistical test"], "what": "Among 7,073,817 stretches of 17 letters in works of Ibn Arabi the best agreement with the digits is 13 of 17.", "result": "worked"},
-  {"date": "2026-12-24", "kind": "hypothesis", "technique": ["contextual inference"], "what": "The number 51092 in Browne F. 16, which has a zero, may be two sums, 92 Muhammad and 510 Taqi. No scribe of that name identified.", "result": "partial"}
+  {"date": "2026-12-24", "kind": "hypothesis", "technique": ["contextual inference"], "what": "The number 51092 in Browne F. 16, which has a zero, may be two sums, 92 Muhammad and 510 Taqi. No scribe of that name identified.", "result": "partial"},
+  {"date": "2026-12-31", "kind": "verification", "what": "Four more volumes with the formula found by the same sweep: Arabe 6593 v. 378, 6594 v. 323, 6645 v. 296 and 6646 v. 386. The digits are the same 17; 6594 has the two l's of Allah as letters, 6645 has the copyist's name as the sums 1057 and 138, 6646 has the 14-digit signature.", "result": "worked"}
  ],
  "outcome": {
   "validation": {"date": "2026-12-24", "verdict": "not applicable", "notes": "31 digits, polyphonic: too short for the letter model. The words in ordinary letters in Arabe 6531 are the test (check.log)."},

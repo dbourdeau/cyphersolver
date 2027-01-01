@@ -1,0 +1,15 @@
+"""mono.py FASTSCAN.cpp OUT.cpp: derive the unknown-key solver from fastscan.cpp (same model and reader).
+Blocks of consecutive bad lines (window score < -3.0) of >=80 letters are attacked as a simple substitution with unknown key."""
+import sys
+s=open(sys.argv[1]).read(); i=s.index(' ifstream f(v[2]); string page; long ln=0;')
+print(s[:i]+r'''
+ mt19937 g(5);
+ auto solve=[&](const V&t,array<int,23>&bk){ // hill climbing over the 22-letter key, word divisions kept
+   float best=-99; vector<int> ct(22,0); for(int x:t)if(x!=SP)ct[x]++; vector<int> oc(22),op(22); iota(oc.begin(),oc.end(),0); op=oc; sort(oc.begin(),oc.end(),[&](int a,int b){return ct[a]>ct[b];}); sort(op.begin(),op.end(),[&](int a,int b){return n1[a]>n1[b];});
+   for(int r=0;r<12;r++){ array<int,23>k; k[22]=22; for(int i=0;i<22;i++)k[oc[i]]=op[i]; for(int z=0;z<r*2;z++)swap(k[g()%22],k[g()%22]); V d(t.size()); auto ev=[&](){for(size_t i=0;i<t.size();i++)d[i]=k[t[i]];return sc(d);}; float cur=ev(); bool im=true; while(im){im=false; for(int a=0;a<22;a++)for(int b=a+1;b<22;b++){ if(!ct[a]&&!ct[b])continue; swap(k[a],k[b]); float e=ev(); if(e>cur+1e-6){cur=e;im=true;}else swap(k[a],k[b]);}} if(cur>best){best=cur;bk=k;}}
+   return best;};
+ if(mode=="control2"){ for(int kind=0;kind<2;kind++)for(int len:{80,120,200})for(double noise:{0.0,0.1}){ vector<float>S; int ok=0,n=60; for(int it=0;it<n;it++){ V t; size_t i=g()%base.size(); while((int)t.size()<len&&i<base.size()){for(auto&x:base[i]){if(x.empty())continue; if(t.size())t.push_back(SP); t.insert(t.end(),x.begin(),x.end());} i++;} array<int,23>k; iota(k.begin(),k.end(),0); shuffle(k.begin(),k.begin()+22,g); V e=t; if(kind==0){for(int&x:e)x=k[x];} else {V L;for(int x:t)if(x!=SP)L.push_back(x);shuffle(L.begin(),L.end(),g);size_t j=0;for(int&x:e)if(x!=SP)x=L[j++];}
+    for(int&x:e)if(x!=SP&&g()%1000<noise*1000)x=g()%22; array<int,23>bk; float q=solve(e,bk); S.push_back(q); int c=0,m=0; if(!kind)for(size_t i=0;i<t.size();i++)if(t[i]!=SP){m++;c+=bk[e[i]]==t[i];} ok+=m&&c>.6*m;} sort(S.begin(),S.end()); printf("%s len %d noise %.1f: solved %d/%d, score 10%% %.2f median %.2f 90%% %.2f\n",kind?"shuffled":"cipher",len,noise,ok,n,S[n/10],S[n/2],S[n*9/10]);} return 0;}
+ ifstream f(v[2]); string page; V blk; int st=0,ln=0,nb=0,good=0,lines=0; auto fl=[&](){ if((int)blk.size()>=80&&lines>=2){ if(blk.size()>400)blk.resize(400); set<int>u(blk.begin(),blk.end()); if(u.size()>=12){nb++; array<int,23>k; float a=sc(blk),q=solve(blk,k); V d=blk; for(int&x:d)x=k[x]; if(q>-2.75)printf("%.2f\t%.2f\t%zu\t%s\t%d\t%s\t%s\n",q,a,blk.size(),page.c_str(),st,U(blk).c_str(),U(d).c_str());}} blk.clear();lines=0;};
+ while(getline(f,s)){ if(s.rfind("==> ",0)==0){fl();page=s.substr(4,s.size()-8);ln=0;continue;} ln++; V t; for(auto&x:words(s)){if(x.empty())continue;if(t.size())t.push_back(SP);t.insert(t.end(),x.begin(),x.end());} if(t.size()<4)continue; if(sc(t)<-3.0){ if(blk.empty())st=ln; else blk.push_back(SP); blk.insert(blk.end(),t.begin(),t.end()); lines++;} else fl();}
+ fl(); fprintf(stderr,"blocks %d\n",nb);}''')

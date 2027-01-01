@@ -7,6 +7,11 @@
 - **Status:** read (both documents 100% read; 670/673 valid cipher letters exact = 99.55%, 3 verified original-document single-digit slips in record 3284, 0 unread holes)
 - **Not a first break:** Daniel Bourdeau (22 December 2026) recovered this key and noted a draft reading in `research/hunt_2026-12-22/avr2/held.json`, with a transcription of record 3284 in `research/hunt_2026-12-22/avr2/readings/n3284.txt` (the same 716 groups). The middle of letter 2/50 was unread there; the reading of its five inserts is new here. The work in this folder was done without it.
 
+> **The names.** Vasyl Kuk, Petro Fedun and Roman Shukhevych are public historical figures and are named. The three private
+> people in this file are given by initials in every file of the folder (maintainers, 31 December 2026). Cover names are
+> kept. The home villages of M. D. and D. Ch. are masked too, and only the district is given. The cipher groups are kept as they stand on the sheets; the enciphered names and villages were exact before
+> they were masked and are counted so. The key and the cipher signs are published as before, so a determined reader could still work the masked words out.
+
 ## Cipher System
 
 Both documents use the same numeric polyalphabetic substitution over the pre-1990 32-letter Ukrainian alphabet (without `ґ`, with soft sign `ь` at index 31):
@@ -25,8 +30,8 @@ A repeating period-7 additive key **`7, 3, 8, 4, 2, 5, 0`** is added to each val
 
 ## Historical Context
 
-- **Letter 2219 / 2/50** (seized by MGB forces on 3 October 1950 from the killed Dolyna/Bolekhiv nadraion OUN leader Vasyl Hoshevskyi, alias "Doroshenko", hidden inside a toothpaste tube wrapped in celluloid) was written by OUN/UPA commander Vasyl Kuk ("Lemish") to chief OUN publicist Petro Fedun ("Sever") months after Roman Shukhevych's death. The five enciphered inserts supply the sensitive terms omitted as blanks `1.`–`5.` in the MGB translation: reassurance about paratrooper emissary "Hromenko", reaching the Foreign Center ("Lake"), checking whether the MGB learned the agreed cipher with the Americans ("Stal"), dispatching cadres "to the East", and arranging an additional "meeting" orally.
-- **Lviv meeting message (ff. 44–45)** sets a conspiratorial rendezvous on Yadviha Street in Lviv (first two houses on the right walking uphill from Horodetska Street) on 8 and 22 October (and November, plus the 8th in April–May 1952) from 16:10 to 16:15, with detailed visual recognition signs (briefcase with protruding newspaper, right hand in lapel, wristwatch set to 12:00), a verbal password exchange ("12" / "yesterday's time" / "3" / "33"), and three brief personnel identifiers (Mykola Duda, Dmytro Cholovskyi, and Drohobych district leader Bairaka).
+- **Letter 2219 / 2/50** (seized by MGB forces on 3 October 1950 from the killed Dolyna/Bolekhiv nadraion OUN leader V. H., alias "Doroshenko", hidden inside a toothpaste tube wrapped in celluloid) was written by OUN/UPA commander Vasyl Kuk ("Lemish") to chief OUN publicist Petro Fedun ("Sever") months after Roman Shukhevych's death. The five enciphered inserts supply the sensitive terms omitted as blanks `1.`–`5.` in the MGB translation: reassurance about paratrooper emissary "Hromenko", reaching the Foreign Center ("Lake"), checking whether the MGB learned the agreed cipher with the Americans ("Stal"), dispatching cadres "to the East", and arranging an additional "meeting" orally.
+- **Lviv meeting message (ff. 44–45)** sets a conspiratorial rendezvous on Yadviha Street in Lviv (first two houses on the right walking uphill from Horodetska Street) on 8 and 22 October (and November, plus the 8th in April–May 1952) from 16:10 to 16:15, with detailed visual recognition signs (briefcase with protruding newspaper, right hand in lapel, wristwatch set to 12:00), a verbal password exchange ("12" / "yesterday's time" / "3" / "33"), and three brief personnel identifiers (M. D., D. Ch., and Drohobych district leader Bairaka).
 
 ## Transcription Doubts
 

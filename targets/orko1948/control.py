@@ -142,6 +142,11 @@ def main():
     words = load_words()
     gloss_words = load_gloss_words()
     assert len(gloss_words) == len(words), (len(gloss_words), len(words))
+    # The two words that name the pupil stand in reading.md by their initials only. Both were read
+    # exactly before they were masked, so their letters are taken from the key here.
+    for i in (0, 1):
+        assert words[i][1] in ("L1W1", "L1W2")
+        gloss_words[i] = "".join(key[t] for t in words[i][2])
     paired = []
     for (lid, wid, toks), gw in zip(words, gloss_words):
         assert len(toks) == len(gw), (wid, toks, gw)

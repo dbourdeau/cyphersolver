@@ -1,0 +1,227 @@
+{
+ "schema_version": 1,
+ "target": "trolope1680",
+ "title": "Diego Trolope, La Laguna, to his agent Gerónimo Pérez Trigo in Madrid, 27 December 1680 and 9 January 1681",
+ "documents": [
+  {
+   "id": "page2",
+   "read": "read",
+   "shelfmark": "Biblioteca Nacional de España, MSS/20210/46, viewer page 2",
+   "date": "27 Dec 1680",
+   "year": 1680,
+   "country": "Spain",
+   "route": "La Laguna, Tenerife -> Madrid",
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 3468,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://bnedigital.bne.es/bd/es/viewer?id=8b0f5fc5-5240-4104-8392-76cf341135c4",
+    "image_quality": "fair",
+    "notes": "One copy, by the contributor's AI agent in the library's viewer, with a second look at the doubtful words. The images were not opened in the review."
+   }
+  },
+  {
+   "id": "page3",
+   "read": "read",
+   "shelfmark": "Biblioteca Nacional de España, MSS/20210/46, viewer page 3",
+   "date": "27 Dec 1680 and 9 Jan 1681",
+   "year": 1681,
+   "country": "Spain",
+   "route": "La Laguna, Tenerife -> Madrid",
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 3825,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://bnedigital.bne.es/bd/es/viewer?id=8b0f5fc5-5240-4104-8392-76cf341135c4",
+    "image_quality": "fair",
+    "notes": "One copy, by the contributor's AI agent in the library's viewer, with a second look at the doubtful words. The images were not opened in the review."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "Letters are swapped by pairs, both ways (a-e, b-c, d-f, g-l, i-u, j-v, m-n, p-q, r-s, t-x, y-z); h and o stay. The digits are swapped too (1-2, 3-4, 5-6, 7-8, 9-0). Words stay apart.",
+  "symbol_kind": "letters",
+  "distinct_symbols": 35,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "not applicable",
+  "word_division": "kept"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "found": "not found",
+   "used": false,
+   "where": "None on the leaves; none found in the repository, and the catalogue had the letter as open."
+  },
+  "attack": "ciphertext-only",
+  "inputs": [
+   "images"
+  ],
+  "human_role": "Carlos Ortega directed the work of an AI agent. No person has checked the signs or the reading.",
+  "models": [
+   "contributor's AI agent (named in the issue)"
+  ],
+  "first_date": "2026-12-31",
+  "last_date": "2026-12-31"
+ },
+ "solution": [
+  {
+   "date": "2026-12-31",
+   "kind": "transcription",
+   "what": "Pages 2 and 3 copied: 58 and 73 lines.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "hypothesis",
+   "what": "Letters swapped by pairs, found from short words that come back.",
+   "result": "worked",
+   "technique": [
+    "frequency analysis",
+    "repeat/pattern analysis"
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "control",
+   "what": "Table fixed, then tried on page 3: 74.2% of the words in Don Quixote against 23.7% for the best of 300 shuffled tables.",
+   "result": "worked",
+   "technique": [
+    "statistical test"
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "verification",
+   "what": "A separate decoder on the transcription gives the text printed in the issue letter for letter. The exchange of digits fits every number.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "The letter pairs came from about eleven lines of page 2: the words are kept apart and short words come back often (fa = de, ge = la, pia = que).",
+  "key_evidence": "The table was fixed before page 3 was copied. There, unchanged, 74.2% of the whole words stand in Don Quixote; the best of 300 shuffled tables gives 23.7% (contributor's test).",
+  "key_file": [
+   "key.tsv"
+  ],
+  "contribution": [
+   "key recovered",
+   "transcription"
+  ],
+  "fraction_read": 0.9878,
+  "fraction_read_unit": "words",
+  "fraction_read_method": "measured",
+  "fraction_read_source": "1696 of 1717 cipher words (replay.tsv; holes in square brackets in reading.md).",
+  "verification": [
+   "statistical test",
+   "key confirms"
+  ],
+  "validation": {
+   "date": "2026-12-31",
+   "verdict": "pass",
+   "notes": "Page 3 was read with the table of page 2. One line of it had been seen before; without it the figure is 74.0%. The digits were worked out afterwards: 28 votes fall 14 to 14, the 31st is the last of the month, and \"veynte tres deste\" in words fits a letter of the 27th."
+  },
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "coforfe",
+    "role": "new cipher with solution",
+    "date": "2026-12-31",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5673",
+    "note": "Carlos Ortega (coforfe), with an AI agent: transcription, key, reading and translation."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "21 words with a slip or a doubt",
+    "blocker": "illegible",
+    "detail": "slips of the writer and three damaged places"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "page2",
+    "label": "Page 2, first letter",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "state": "read",
+    "language": "es",
+    "cipher_words": 811,
+    "holes": 7,
+    "read_share": 0.9914,
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5673 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-31",
+     "note": "Connected Spanish throughout. No person has checked it."
+    },
+    "summary": "The new captain general has had the customs seized for the farmers of the revenue; the agent is to get an order from the Council so that the debts are paid."
+   },
+   {
+    "doc": "page3",
+    "label": "Page 3, end of the first letter and second letter",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "state": "read",
+    "language": "es",
+    "cipher_words": 906,
+    "holes": 14,
+    "read_share": 0.9845,
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5673 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-31",
+     "note": "Connected Spanish throughout. No person has checked it."
+    },
+    "summary": "The council of Tenerife splits 14 to 14 over the new collector, and the corregidor decides for the writer's man."
+   }
+  ],
+  "first_break": true
+ }
+}

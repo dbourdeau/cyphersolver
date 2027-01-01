@@ -1368,6 +1368,42 @@
     "image_quality": "good",
     "notes": "Copied from the image by the contributor's agent. Compared with the public scan in the review by an AI agent: both pages and the clear copy. No person has checked it."
    }
+  },
+  {
+   "id": "13161 p. 33",
+   "read": "read",
+   "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.4/13161, PDF p. 33",
+   "date": "1879-05-01",
+   "year": 1879,
+   "country": "Mexico",
+   "route": "Chilpancingo -> Mexico City",
+   "places": {
+    "from": "Chilpancingo",
+    "to": "Mexico City"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "Clear text of the time: p. 34.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 65,
+    "distinct": 38,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription_5685.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_13161.pdf#page=33",
+    "image_quality": "good",
+    "notes": "Copied from the image by the contributor's agent. Not compared with the scan in the review. No person has checked it."
+   }
   }
  ],
  "system": {
@@ -1466,6 +1502,12 @@
    "kind": "verification",
    "what": "2 more telegram(s) (issue #5638) run through the key by script: 22 of 31 cipher words straight from the key, 9 more from the clear copies, 0 not settled.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "verification",
+   "what": "1 more telegram(s) (issue #5685) run through the key by script: 15 of 16 cipher words straight from the key, 1 more from the clear texts of the time, 0 holes.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -1489,10 +1531,10 @@
    "verdict": "too short",
    "notes": "24 numbers are too few for a language test. The key comes from other texts."
   },
-  "fraction_read": 0.9874,
+  "fraction_read": 0.9876,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "703 of 712 cipher words: 149 of 156 in the first sixteen telegrams, 523 of 525 in the 20 telegrams of issues #5408 and #5409, 31 of 31 in the two of issue #5638 (22 from the key, 9 more from the clear copies).",
+  "fraction_read_source": "703 of 712 cipher words: 149 of 156 in the first sixteen telegrams, 523 of 525 in the 20 telegrams of issues #5408 and #5409, 31 of 31 in the two of issue #5638 (22 from the key, 9 more from the clear copies). | With the telegrams added on 31 December 2026 (decode_5685.py --check: 16 of 16 cipher words): 719 of 728.",
   "provenance": "contributed",
   "credits": [
    {
@@ -1598,6 +1640,25 @@
     "who": "contemporary",
     "role": "key or decipherment used",
     "note": "Clear copies or solutions of the time in the same files (12149 p. 211; 12150 p. 36)."
+   },
+   {
+    "who": "tox5tox5",
+    "role": "solution",
+    "date": "2026-12-31",
+    "note": "The readings. With Claude (Anthropic); CC BY 4.0.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5685"
+   },
+   {
+    "who": "tox5tox5",
+    "role": "transcription",
+    "date": "2026-12-31",
+    "note": "Copies of the telegrams. With Claude (Anthropic); CC BY 4.0.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5685"
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "Clear copies and decipherments of the time in the files, for 13161 p. 33."
    }
   ],
   "texts": [
@@ -2467,6 +2528,30 @@
      "reader_kind": "model",
      "date": "2026-12-31",
      "note": "Read in Spanish, clear and cipher together: whole sentences. Compared with the public scan in the review by an AI agent: both pages and the clear copy. No person has checked it."
+    }
+   },
+   {
+    "doc": "13161 p. 33",
+    "label": "1 May 1879, Ogarrio: leave to go to the capital",
+    "state": "read",
+    "language": "es",
+    "transcription": "transcription_5685.txt",
+    "decryption": "decryption_5685.txt",
+    "reading": "reading_5685.md",
+    "reading_section": "## 1 May 1879, Ogarrio: leave to go to the capital",
+    "cipher_markup": "**",
+    "translation": "translation_5685.md",
+    "summary": "The head of the Treasury office asks for leave to go to the capital on business of the service.",
+    "cipher_words": 16,
+    "holes": 0,
+    "read_share": 1.0,
+    "note": "15 of 16 cipher words straight from the key, 1 more from the clear text of the time, 0 holes.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5685 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-31",
+     "note": "Read in Spanish, clear and cipher together: whole sentences. Not compared with the scan in the review. No person has checked it."
     }
    }
   ],

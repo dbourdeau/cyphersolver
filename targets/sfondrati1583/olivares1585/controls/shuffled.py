@@ -45,7 +45,7 @@ def grams(parts):
 
 
 def spanish():
-    read = lambda f: (targets / f).read_text(encoding='utf-8')
+    read = lambda f: (targets / 'genova1580' / f).read_text(encoding='utf-8')     # these folders moved into genova1580 on 31 Dec 2026; the names printed are the old ones
     a = ' '.join(x.split('\n\n', 1)[1] for x in read('farnese1580/reading.md').split('\n## ')[1:])
     yield 'farnese1580/reading.md', [norm(x) for x in re.split(r'\[[^\]]*\]|\{[^}]*\}', a)]
     yield 'idiaquez1577/donjuan/plaintext_1410_110.txt', [norm(''.join(l for l in read('idiaquez1577/donjuan/plaintext_1410_110.txt').splitlines() if l[:1] != '#'))]

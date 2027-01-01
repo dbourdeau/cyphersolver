@@ -1,6 +1,6 @@
 # Translations
 
-By Tarruck Wheeler (issues #5420, #5402 and #5475, CC BY 4.0). Words in parentheses stand in clear on the sheets.
+By Tarruck Wheeler (issues #5420, #5402, #5475 and #5718, CC BY 4.0). Words in parentheses stand in clear on the sheets.
 
 ## Catalogue 8531, Arkhangelsk, 23 December 1920
 
@@ -25,3 +25,9 @@ By Tarruck Wheeler (issues #5420, #5402 and #5475, CC BY 4.0). Words in parenthe
 > [Infantry inspector of the army, eleven] Vedenyaev, military commissar Bogdanov.
 
 An echelon is a troop train. Words in square brackets hold a letter that the key does not give.
+
+## 664/1 p. 96, radiogram no. 320, 30 December 1920 (issue #5718)
+
+> [Sevastopol], [chief of naval forces]. [Khvitsky] [from] Mariupol asks for answers to telegrams [numbers] two two eight
+> and two two eight two of the twelfth of December and number two five two [four] of the twenty-first of [December]. Stop.
+> Three nought December, [number] three seven four. Stop. Naval specialist [Levgovd].

@@ -158,3 +158,118 @@ Taken from the lists of settled places under `verification/`; the key was known 
 - [x] print: 26 Dec 2026. DECODE public search (Mörmann, Moermann, Törring, Gesandtschaft Wien, Max Emanuel, Karl Albrecht and others), Tomokiyo's Cryptiana (German page, Habsburg page, code index; the other pages not one by one) and the AI register of HCPortal: nothing on these letters. One search on the Cifuentes affair: nothing. Not seen: Rosenlehner's article "München und Wien 1725–1726" (*Forschungen zur Geschichte Bayerns* 14, 1906), Braubach's *Prinz Eugen*, Hüttl's *Max Emanuel*.
 - [x] key-rebuild: two values added from the context.
 - [ ] retry: open numbers and doubtful clear words not tried again.
+
+## Wien 148 (February to May 1724, with one paper of March 1725), added on 31 December 2026
+
+The volume before Wien 147, catalogue entry 12904, *Berichte Mörmanns: Überlassung von Parma und Toskana*. Everything above this line is about Wien 147 and is unchanged. It is put here because the legation, the year and the code are the same. New files are in the sub-folders `w148/` of `transcription/`, `decryption/`, `reading/` and `verification/`; the count of the whole code (`moermann1726c/verification/whole-code/recount.py`) looks only at `reading/*.md` and is not touched.
+
+**Not fresh:** on 31 December 2026 the maintainers had already tried the key of `moermann1726` on image 031 (48 of 51 groups with a value, one phrase quoted). That page is read here but left out of the test.
+
+### Inventory
+
+All 116 images were looked at. 41 page sides have numbers; only the lines around the numbers are copied, never whole letters. The rest is in clear.
+
+| Images | Date | What | Numbers on |
+|---|---|---|---|
+| 001-004 | | cover and title | none |
+| 005-012 left | February 1724 | extract Regensburg/Stockholm; drafts of 12, 16, 18 and 19 February | none |
+| 012 right-019 | 29 March 1724 | draft and postscript | 018L, 019L, 019R |
+| 020 right-022 left | 1 April | draft | 020R, 021L, 021R, 022L |
+| 022 right-024 left, 026 right, 027 | 5 April | draft | 023R, 024L, 026R |
+| 024 right-026 left, 028 right-030 | 8 April | draft | 025R, 030L |
+| 031-032 | no date | loose leaf on a Fräulein von Au | 031R, 032L |
+| 033-043 | 12 April | draft and postscript (the opening twice, 034 and 035) | 036L, 037R, 038L, 040R, 041L; postscript 038R, 039L, 039R |
+| 044-045 | 12 and 19 April | memorandum; French note signed d'Esich | none |
+| 046-050 left | 19 April | draft | 047R, 048L |
+| 050 right-051 left | | extract | none |
+| 051 right-054 | 22 April | draft | 053L, 053R |
+| 055-061 left | 26 April | draft | 056L to 061L |
+| 061 right-064 left | 29 April | draft | none |
+| 064 right-066 | Munich, 30 April | rescript of Maximilian Emanuel to Franz Hannibal von Mörmann | 064R, **words above the numbers** |
+| 067-085 left | 3 to 6 May | drafts, postscript, a rescript of 5 May | none |
+| 085 right-094 | 10 May | draft | 085R, 086L, 087R |
+| 095-106 left | 1723-1724 | Latin project (Laxenburg, 7 June 1723) in two copies, rescript of 12 May, French note of 17 May | none |
+| 106 right-114 left | 17 May | draft | 108L, 112L (margin) |
+| 114 right-116 | 25 March 1725 | paper marked *Remittatur* | 114R, **words above the numbers** |
+
+### Who writes, to whom
+
+The drafts do not name their writer. They speak to "eur churf. Drtl." (in cipher on 086 left) from Vienna, and the rescript of 30 April, addressed to Mörmann, takes up the rumour about the confessor that the draft of 22 April reports. We take Mörmann as the writer, as for Wien 147. For the loose leaf and the paper of 1725 neither writer nor addressee is established.
+
+### What they say
+
+The views and gossip of an envoy, not established facts. {Braces}: from the context.
+
+- **29 March.** Count Reichenstein did not get the embassy at Regensburg: the president of the Aulic Council was against it. Sinzendorff works to obtain [Raab] for his son.
+- **1 April.** Count Kaunitz is named imperial envoy to Rome, it is said through the wives and a present. The Emperor's favour for a lady, wife of the deceased ‹860›, falls off because of an {inclination} for Prince Trivulzio.
+- **5 and 8 April.** The Emperor's confessor; the English envoy; the Prince of Lorraine, who "will not learn much" and prefers hunting.
+- **Loose leaf.** Two young women for the court at Munich. ‹728›, a woman, says that if she had such a daughter she would rather [wring] her neck than send her there.
+- **12 April and postscript.** The Empress has borne a princess. Sinzendorff's lament makes her weep; Perlas {weeps} too, because the Spaniards in Vienna would lose their pensions if the Emperor died without a son. The {General} Count {Harrach} discusses whether Austria would accept Bavaria, and {Bohemia} and Silesia Saxony, and says the hereditary lands must stay together against the {Turks}.
+- **19 April to 17 May.** The {Cardinal} Pignatelli will hardly be Pope. The Emperor's confessor is said to have asked for his dismissal, and is the target of a theological writing. The envoy of {Florence} hands over a project in confidence.
+
+### Test
+
+Protocol and keys were hashed before the images were opened, the copies before the test (`GEL-0.txt`, `GEL-1.txt`; local hashes, no outside time stamp). Key: `key.tsv` of this folder as deposited, without grade D. Values of the sister keys are listed apart (`key-148-added.tsv`). Programs of `moermann1726/verification/tools` unchanged. Required: at least 40 joins, and above all of 200 shuffled keys and 200 of equal length.
+
+| Pages | Joins | Score | Best of 200 shuffled | 200, equal length | |
+|---|---|---|---|---|---|
+| All without 031 and the two deciphered pages (the decisive test) | 427 | **-2.574** | -3.440 | -3.636 | passes |
+| The same, with the values of the sister keys | 427 | **-2.574** | -3.396 | -3.554 | passes |
+| 12 April, draft, alone | 103 | -2.626 | -3.294 | -3.456 | passes |
+| 12 April, postscript, alone | 101 | -2.372 | -3.206 | -3.429 | passes |
+| Loose leaf, image 032 only | 41 | -2.619 | -2.910 | -3.212 | passes |
+| 1 April alone | 34 | -2.968 | -3.009 | -3.034 | too short |
+| 29 March alone | 30 | -2.589 | -2.796 | -2.951 | too short |
+| 8 April alone | 26 | -2.610 | -2.968 | -2.829 | too short |
+
+The three short pieces score above their controls, but have fewer than the 40 joins required, so they prove nothing alone. Beyond the protocol, 5000 shuffled keys were also drawn (`MEASURES.txt`): the best of them scores above the draft of 1 April (-2.760), and above none of the other pieces. The added values change nothing in the second row because none of those numbers, outside grade D, occurs on these pages.
+
+**Second control, the words of the time.** On images 064 right and 114 right, 46 places have a word above; 42 give the value of the key letter for letter. The other four are abbreviations or one name over several numbers: *beichtv:* (385), *Caes: VI.* (715), *Sinz:* (1082), *Neustat* (from 172 on).
+
+### Copies
+
+One agent copied the numbers and then checked every one on fresh enlargements, in the other order of pages. **The protocol asked for a second copy made without looking back; that was not kept:** the key and the first copy had been seen just before, and the second file is the first with the corrections. It is a check, not an independent copy. It changed six places (`settled-places.tsv`). No person has checked them.
+
+### Readings
+
+Counted by `build.py`, cipher word by cipher word (`COUNTS.txt`). Shares are cut, not rounded.
+
+| Text | Cipher words | Sure | Probable | Supplied | Open | Share sure | With the probable ones |
+|---|---|---|---|---|---|---|---|
+| 29mar1724 | 26 | 21 | 4 | 1 | 0 | 0.807 | 0.961 |
+| 1apr1724 | 30 | 26 | 3 | 0 | 1 | 0.866 | 0.966 |
+| 5apr1724 | 5 | 5 | 0 | 0 | 0 | 1.000 | 1.000 |
+| 8apr1724 | 23 | 19 | 4 | 0 | 0 | 0.826 | 1.000 |
+| loose-au | 68 | 61 | 4 | 1 | 2 | 0.897 | 0.955 |
+| 12apr1724 | 63 | 57 | 4 | 1 | 1 | 0.904 | 0.968 |
+| 12apr1724-ps | 75 | 59 | 13 | 3 | 0 | 0.786 | 0.960 |
+| 19apr1724 | 9 | 7 | 1 | 1 | 0 | 0.777 | 0.888 |
+| 22apr1724 | 21 | 19 | 2 | 0 | 0 | 0.904 | 1.000 |
+| 26apr1724 | 31 | 27 | 4 | 0 | 0 | 0.870 | 1.000 |
+| 10may1724 | 26 | 23 | 3 | 0 | 0 | 0.884 | 1.000 |
+| 17may1724 | 7 | 4 | 3 | 0 | 0 | 0.571 | 1.000 |
+| 30apr1724 | 15 | 15 | 0 | 0 | 0 | 1.000 | 1.000 |
+| 25mar1725 | 5 | 5 | 0 | 0 | 0 | 1.000 | 1.000 |
+| the twelve texts without words above | 384 | 328 | 45 | 7 | 4 | 0.854 | 0.971 |
+| the two deciphered at the time | 20 | 20 | 0 | 0 | 0 | 1.000 | 1.000 |
+
+- **5 April:** five cipher words, all sure. With this count the text passes the 95 percent bar. It is only a few words in a clear letter. The drafts of 19 and 22 April have two holes each and are "read" by the rule for texts under 40 cipher words; the draft of 17 May (4 of 7) is "decoded, not read".
+- The two texts deciphered at the time join the words of the time; they are controls, not a result of this work.
+- 385 *beichtvatter* and 383 *bischof* are grade D in `key.tsv`. Both have the word above them in this volume, so they count as sure here. The two rows were not changed.
+- A single letter in cipher after a clear word (*nache***r**) counts as a word, as in the other folders.
+- **Supplied:** *Raab* (the numbers give *raa*); *umbdrehen* (1125, then *theehen*); *weg* (*wick*); *entbindung* (*enbindung*); *nachdenken* (*nacgdenken*); *ihme* (*hme*); *oesterreichisch* (861 is *oesterreich*).
+- **Sense not settled:** *es* on image 021 right; *versuchen* on 032 left; *flosche* on 039 right.
+
+### Values added to `key.tsv`
+
+Eight rows, all grade D, each with its place: 325 *os*, 433 *cammerherr*, 560 *fräulein*, 563 *Florenz*, 575 *gern*, 675 *inclination*, 801 *Mutter*, 1108 *Türkhen*. 433 comes from `moermann1724_149`; the others rest on the context and on the alphabetical order of the code.
+
+- **686 against the key.** The key has *kayserin*, grade B. It stands on four pages here (053 left, 056 right, 087 right, 112 left) for a man, "another ‹686›" beside the Emperor's confessor, "well known to me", who "corresponds in Saxony": the sense wants {Jesuit}, which also fits between 676 and 687 in the order. The row was not changed.
+- **1125** is *umb* here and *von* in `moermann1726`; image 031 right wants *umb*.
+- **Open:** 728, a woman, also open on 18 November; 860, a dignity whose widow is meant; 1065, a power beside Spain that would take part of Italy (Savoy would fit); and an inserted number on 040 right, 10 and a third figure.
+
+### What remains in this volume
+
+- No page with numbers is left out, as far as the contact sheets show. The clear text of the letters was not copied.
+- A cold reader, or a person, could settle on the images: 025 right, line 2 (510 or 570); 040 right, line 11 (the inserted number); 061 left, line 2 (280); 032 left, line 18 (56).
+- The other half of the volume's title, Parma and Tuscany, stands in the clear text, which was not read through here.

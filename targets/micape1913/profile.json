@@ -105,7 +105,7 @@
    "decode.py"
   ],
   "first_date": "2026-12-29",
-  "last_date": "2026-12-29"
+  "last_date": "2026-12-31"
  },
  "solution": [
   {
@@ -131,6 +131,12 @@
    ],
    "what": "decode.py applies the key to every copy: 52 of 57 cipher words, 5 holes.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "transcription",
+   "what": "Carlos Ortega looked at the page of 21 August 1913 again, enlarged (issue #5771): q52r32nd4 t5, two words, and 2st3. decode.py: 54 of 58 cipher words, 4 holes.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -153,10 +159,10 @@
   "verification": [
    "key confirms"
   ],
-  "fraction_read": 0.9123,
+  "fraction_read": 0.931,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "decode.py --check: 52 of 57 cipher words; misprints, doubtful and unread words are holes; clear text is not counted.",
+  "fraction_read_source": "decode.py --check: 54 of 58 cipher words; misprints and unread words are holes; clear text is not counted.",
   "provenance": "contributed",
   "credits": [
    {
@@ -169,12 +175,12 @@
   ],
   "gaps": [
    {
-    "item": "`4r4`, `2st2`, `q52r32nd4t2` (21 August 1913)",
+    "item": "`4r4` (21 August 1913)",
     "blocker": "illegible",
     "detail": "Unclear print; another copy could show the signs."
    },
    {
-    "item": "misprints dirigirme and quieres",
+    "item": "misprints dirigirme, quieres and este",
     "blocker": "no-key-material",
     "detail": "Only the advertiser's slip could show what was written."
    }
@@ -189,9 +195,9 @@
     "decryption": "decryption_1913-08-21.txt",
     "reading": "reading_1913-08-21.md",
     "translation": "translation_1913-08-21.md",
-    "cipher_words": 47,
-    "holes": 5,
-    "read_share": 0.8936,
+    "cipher_words": 48,
+    "holes": 4,
+    "read_share": 0.9167,
     "floor_used": false,
     "summary": "A letter in instalments to Micape: jealousy, complaints and an embrace.",
     "reading_review": {

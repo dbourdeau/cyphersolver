@@ -23,7 +23,7 @@ Archivo General de Simancas, Estado, legajo 1416 (Génova), cipher letters of Ba
 
 ## Keys (unchanged, by their authors)
 
-- **218, 219: the 1577 Genoa embassy syllabary**, as frozen in `targets/idiaquez1577/donjuan/key_frozen.json`. Brice Dudout rebuilt it from contemporary decipherments of AGS Estado 1410 (K_P2, `targets/perez1578`; PR #593), and WAINUT's `idiaquez1577` applied it to AGS 1410,115. We also use the sign rules published in `targets/idiaquez1577/dudout/images_3_6`: `.7` = ch, `2` + vowel mark = f, tréma = double consonant, underline r -> l.
+- **218, 219: the 1577 Genoa embassy syllabary**, as frozen in `targets/genova1580/idiaquez1577/donjuan/key_frozen.json`. Brice Dudout rebuilt it from contemporary decipherments of AGS Estado 1410 (K_P2, `targets/genova1580/perez1578`; PR #593), and WAINUT's `idiaquez1577` applied it to AGS 1410,115. We also use the sign rules published in `targets/genova1580/idiaquez1577/dudout/images_3_6`: `.7` = ch, `2` + vowel mark = f, tréma = double consonant, underline r -> l.
 - **220, 221: Philip II's general cipher Cg.12 (1582)**, `targets/sfondrati1583/key.tsv` and `key_addendum_2026-12-01.tsv`, decoded with that folder's `decrypt.py`. The key was recovered by tttzqw (Gemini 4 Carbon); the addendum (N = m, bare N = me, looped l = d) is by Brice Dudout.
 - Nothing was added to either key from these letters. The code values the readers propose (below) are hypotheses and have not been entered into the keys.
 - The files are byte-identical to origin/main (checked with `cmp`). The scripts read them from a local copy called `depot/`.

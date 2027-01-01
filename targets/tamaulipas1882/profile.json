@@ -326,6 +326,78 @@
     "image_quality": "good",
     "notes": "Copied by the contributor. All 417 cipher numbers were compared with the scan in the review by an AI agent: no difference; one figure is doubtful (62 or 52 in salió). No person has checked it."
    }
+  },
+  {
+   "id": "11654 pp. 62-63",
+   "read": "read",
+   "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.4/11654, PDF pp. 62-63",
+   "date": "1880-04-15",
+   "year": 1880,
+   "country": "Mexico",
+   "route": "Tampico -> Mexico City",
+   "places": {
+    "from": "Tampico",
+    "to": "Mexico City"
+   },
+   "language": "Spanish",
+   "pages": 2,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "Clear text of the time: p. 64.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 141,
+    "distinct": 44,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription_5679.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11654.pdf#page=62",
+    "image_quality": "good",
+    "notes": "Copied from the image by the contributor's agent. Not compared with the scan in the review. No person has checked it."
+   }
+  },
+  {
+   "id": "11656 p. 164",
+   "read": "read",
+   "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.4/11656, PDF p. 164",
+   "date": "1882-09-22",
+   "year": 1882,
+   "country": "Mexico",
+   "route": "Tampico -> Mexico City",
+   "places": {
+    "from": "Tampico",
+    "to": "Mexico City"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "Clear text of the time: p. 165.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 34,
+    "distinct": 23,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription_5679.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11656.pdf#page=164",
+    "image_quality": "good",
+    "notes": "Copied from the image by the contributor's agent. Not compared with the scan in the review. No person has checked it."
+   }
   }
  ],
  "system": {
@@ -416,6 +488,12 @@
    "kind": "verification",
    "what": "1 more telegram in key D, of 10 November 1884 (issue #5526), run through the key by script: 77 of 89 cipher words straight from the key, 11 more from the clear copy, 1 not settled. 29 and 99 are x, not d.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "verification",
+   "what": "2 more telegram(s) (issue #5679) run through the key by script: 27 of 34 cipher words straight from the key, 7 more from the clear texts of the time, 0 holes.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -423,7 +501,10 @@
   "key": "recovered",
   "method": "key recovered based on adjacent plaintext",
   "method_basis": "Clear copies of the time in the same files.",
-  "key_file": "key.tsv",
+  "key_file": [
+   "key.tsv",
+   "key_5679.tsv"
+  ],
   "key_evidence": "The key D of the telegram of December 1882 gives 159 of the 164 numbers it covers in two telegrams of August 1884; A, made in 1882, gives 48 of 53 numbers of a telegram of 1879; C and E rest on one telegram each and their clear copies.",
   "contribution": [
    "transcription",
@@ -463,10 +544,10 @@
    "verdict": "pass",
    "notes": "claimed per-occurrence score -2.612; polyphony 0.0; 1 unread tokens left out; annealer on the real text from random keys reached -2.914 Key D only; the other keys have files of their own."
   },
-  "fraction_read": 0.989,
+  "fraction_read": 0.9899,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "decode.py --check: 260 of 263 cipher words; 220 straight from the key, 40 with a slip from the clear copies, 3 not settled.",
+  "fraction_read_source": "decode.py --check: 260 of 263 cipher words; 220 straight from the key, 40 with a slip from the clear copies, 3 not settled. | With the telegrams added on 31 December 2026 (decode_5679.py --check: 34 of 34 cipher words): 294 of 297.",
   "provenance": "contributed",
   "credits": [
    {
@@ -509,6 +590,25 @@
     "date": "2026-12-30",
     "note": "Find, copy and reading of the telegram of 10 November 1884 in key D, and the value x of its last cell. No tool is named in the issue.",
     "source": "https://github.com/dbourdeau/cyphersolver/issues/5526"
+   },
+   {
+    "who": "tox5tox5",
+    "role": "solution",
+    "date": "2026-12-31",
+    "note": "The readings. With Claude (Anthropic); CC BY 4.0.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5679"
+   },
+   {
+    "who": "tox5tox5",
+    "role": "transcription",
+    "date": "2026-12-31",
+    "note": "Copies of the telegrams. With Claude (Anthropic); CC BY 4.0.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5679"
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "Clear copies and decipherments of the time in the files, for 11654 pp. 62-63; 11656 p. 164."
    }
   ],
   "texts": [
@@ -718,6 +818,54 @@
      "reader_kind": "model",
      "date": "2026-12-30",
      "note": "Read in Spanish: connected text, clear and cipher together. The numbers and the clear copy were compared with the scan in the review by an AI agent. No person has checked it."
+    }
+   },
+   {
+    "doc": "11654 pp. 62-63",
+    "label": "15 April 1880, Flores: he watches Tamazunchale",
+    "state": "read",
+    "language": "es",
+    "transcription": "transcription_5679.txt",
+    "decryption": "decryption_5679.txt",
+    "reading": "reading_5679.md",
+    "reading_section": "## 15 April 1880, Flores: he watches Tamazunchale",
+    "cipher_markup": "**",
+    "translation": "translation_5679.md",
+    "summary": "He watches Tamazunchale, where the company has 6,250 good rounds, and strikes two captains off the 2nd Battalion.",
+    "cipher_words": 28,
+    "holes": 0,
+    "read_share": 1.0,
+    "note": "22 of 28 cipher words straight from the key, 6 more from the clear text of the time, 0 holes.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5679 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-31",
+     "note": "Read in Spanish, clear and cipher together: whole sentences. Not compared with the scan in the review. No person has checked it."
+    }
+   },
+   {
+    "doc": "11656 p. 164",
+    "label": "22 September 1882, Flores: a hundred men after the Cura",
+    "state": "read",
+    "language": "es",
+    "transcription": "transcription_5679.txt",
+    "decryption": "decryption_5679.txt",
+    "reading": "reading_5679.md",
+    "reading_section": "## 22 September 1882, Flores: a hundred men after the Cura",
+    "cipher_markup": "**",
+    "translation": "translation_5679.md",
+    "summary": "Lieutenant Colonel Castañeda is out with a hundred men to destroy the Cura and his band.",
+    "cipher_words": 6,
+    "holes": 0,
+    "read_share": 1.0,
+    "note": "5 of 6 cipher words straight from the key, 1 more from the clear text of the time, 0 holes.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5679 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-31",
+     "note": "Read in Spanish, clear and cipher together: whole sentences. Not compared with the scan in the review. No person has checked it."
     }
    }
   ],

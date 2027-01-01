@@ -1,0 +1,6 @@
+# English translation
+
+By Mikael Hammarlind, with an AI agent, issue #5762. No reader of Italian has checked it.
+
+The galleys of Provence are ten in all, and those that have not left are already armed, and they have taken their crew from the people of the country and will leave within eight days. [...] has given [...] 50,000 francs on the tailles of Languedoc. They are to be paid at All Saints; [and he] has sold the said 50,000 francs to merchants of Avignon and has taken for them cloth of wool and of linen; and money he has not found; and all his principal courtiers have pledged themselves(?) to the said merchants to make good to them the said 50,000 francs; of which he lost [...] a third, and got no more for them than eighteen thousand ducats of cloth, which are being carried in the said galleys; where it is said he will send about fifteen thousand scudi collected from his other dominions that he has in France. It is not said in France, or on this side(?), that any gathering of men-at-arms is being made to send into Italy, according to what has been said for the past fifteen days already. Of [...] we are suspicious that he may make war on these lands of the Pope, and we are well provided. Given the last of April. Your Angelo.
+Address: To the magnificent lord Cicco of Calabria, honoured elder.

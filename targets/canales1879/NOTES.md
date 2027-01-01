@@ -4,6 +4,8 @@ Status: read. Three telegrams of Canales with 76 enciphered words, one of Genera
 Method: key recovered based on adjacent plaintext.
 Catalogue: none (found in the file of `targets/mierteran1879`).
 
+31 December 2026: 1 more telegram (issue #5679; 1 read), in the section "One more telegram of General Cuéllar, April 1882".
+
 Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Operaciones Militares, exp. XI/481.4/9925, on Memórica México: [PDF](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_9925.pdf), 59 pages. No reuse licence was found, so no image is here.
 
 [Transcription](transcription.txt) · [key](key.tsv) · [key output](decryption.txt) · [reading](reading.md) · [English](translation.md) · [check](verify.py)
@@ -100,6 +102,30 @@ The two April telegrams were deciphered at the War Ministry. None found for that
 - 45 after "de este me" (p. 34) - read: 45 55 64, "mes, se"; checked: image, decode
 - "15" after 15 in "el dia 15" (p. 34) - read: the number 15 in clear; checked: image, decode (the group before it gives *dia*), copy (p. 35)
 - "33" after "del dia" (p. 34) - read: 33 in clear, 31 in the copy; checked: image, decode (the group before it gives *dia*), copy (p. 36)
+
+## One more telegram of General Cuéllar, April 1882 (issue #5679)
+
+Added on 31 December 2026 from issue #5679 (tox5tox5, with Claude, CC BY 4.0). [Reading](reading_5679.md) · [English](translation_5679.md) · [transcription](transcription_5679.txt) · [word by word](words_5679.tsv) · [check](decode_5679.py)
+
+It has a clear copy. *por* is written with the numbers of *bon*; six of the twelve words have a slip and are taken from the clear copy.
+
+| page | from, to | place, date | clear text of the time | signs | cipher words | from the key | from the clear text | holes | state |
+|---|---|---|---|---|---|---|---|---|---|
+| [11656 p. 50](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11656.pdf#page=50) | Gen. R. Cuéllar to the Minister of War | Matamoros, 11 April 1882 | p. 51 | 74 | 12 | 6 | 6 | 0 | read |
+
+Together: 74 signs, 12 cipher words, 6 from the key, 6 more from a clear text of the time, 0 holes (12 of 12, 100.0%).
+
+Words that the signs do not give exactly (in brackets what the key gives):
+
+- 11656 p. 50: *en* (el), *se* (sj), *incorpore* (incore), *stacamento* (staeamento), *por* (bon), *aquella* (alla)
+
+Checks:
+
+- The key was run over all the signs by script (decode_5679.py --check): the counts are in the table. A word with a wrong, missing or supplied letter is a hole, unless a clear text of the time gives it.
+- The scan was not compared in the review; the transcription is the contributor's.
+- No person has checked the images or the texts. The printed literature and DECODE were not searched for these telegrams.
+
+Credit: tox5tox5, with Claude (Anthropic) (issue #5679): the copies, the readings and the translations. Images: AHSEDENA, Memórica México (linked, not copied).
 
 ## Remaining gaps
 

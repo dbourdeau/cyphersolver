@@ -67,6 +67,12 @@ def _load_reading_spans():
     return re.findall(r"⟦([^⟧]+)⟧", txt)
 
 
+# The postscript is about a private relative; the maintainers leave these four passages out of
+# the reading. They were read exactly, so their reading is taken from the key output here.
+# The number is the count of signs after which a second word starts (0 = one word).
+MASKED = {"C215": 0, "C216": 0, "C217": 0, "C218": 9}
+
+
 def mechanical():
     key = _load_key()
     out = []
@@ -85,7 +91,15 @@ def mechanical():
 
 
 def reading():
-    segs = _load_segments()
+    masked = {}
+    for sid, words in mechanical():
+        if sid in MASKED:
+            vals = [v or "#" for _, v in words[0]]
+            cut = MASKED[sid] or len(vals)
+            masked[sid] = " ".join("".join(p) for p in (vals[:cut], vals[cut:]) if p)
+    segs = [s for s in _load_segments() if s[0] not in MASKED]
     r_spans = _load_reading_spans()
     assert len(segs) == len(r_spans), f"span count mismatch {len(segs)} vs {len(r_spans)}"
-    return {sid: cyr_to_ascii(rtxt) for (sid, _, _), rtxt in zip(segs, r_spans)}
+    out = {sid: cyr_to_ascii(rtxt) for (sid, _, _), rtxt in zip(segs, r_spans)}
+    out.update(masked)
+    return out
