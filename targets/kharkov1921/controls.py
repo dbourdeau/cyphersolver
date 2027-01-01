@@ -17,7 +17,7 @@ import random
 import sys
 from pathlib import Path
 
-import replay
+import replay_first_count as replay
 
 ROOT = Path(__file__).resolve().parent
 

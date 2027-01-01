@@ -25,7 +25,7 @@ An earlier local inventory had misclassified M316 roll 47 frames `0185` and `018
 - **Positive controls detected cleanly:** `9594` matched frames `047-0185` through `047-0190`; `9593` matched frames `047-0191` through `047-0193` (`0192` and `0193` are carbon impressions of `0191`).
 - **Roll 46 (`1,565` frames):** `0` six-figure radiograms; `0` matches to `657_1_p117` or `10644`.
 - **Roll 47 (`1,315` frames):** Outside `0185–0193`, only **two** frames contain six-figure radiograms: `047-0405` (26 November 1921, 132 groups) and `047-0408` (29 November 1921, 108 groups). Both JPEG scans were fetched from NARA and inspected directly by eye: `047-0408` states explicitly that it is the opening of `047-0405` (Nikolaev to Tiflis/Frunze/Naval Forces, `Nr 1036/SHF`, the American counterpart of `CAW 8525` / `NARA 12069`, in a different naval six-figure cipher with 26% `rak1921` strip membership and `0` group matches to `657_1_p117` or `10644`).
-- **Result:** **Zero American copies** of `657/1 pp. 117–118` or `10644` survive in M316 rolls 46–47 (or 45/48). Both remain Polish-only witnesses, under 60% (`decoded, not read`).
+- **Result:** **Zero American copies** of `657/1 pp. 117–118` or `10644` survive in M316 rolls 46–47 (or 45/48). Both remain Polish-only witnesses: `657_1_p117` is read in part with its two sheets (56 of 96), `10644` is decoded, not read (10 of 38).
 
 ## 3. Polish Archive (`CAW-WBH`), Catalogues, and Printed Literature
 

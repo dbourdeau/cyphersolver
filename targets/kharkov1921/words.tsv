@@ -256,8 +256,8 @@ doc	word_no	split	groups	unit_count	mechanical	kind	strict_reading	expected	note
 657_1_p117	2	TRAIN	g5..g7	7	штадива	exact	штадива	штадива	Staff of Division
 657_1_p117	3	TRAIN	g7..g10	10	дв?т???нфв	hole	[?двадцать]	двадцать	garbled across (43),(32),(45),(34)
 657_1_p117	4	TRAIN	g11..g12	4	пыре	hole	[?четыре]	четыре	garbled initial чет
-657_1_p117	5	TRAIN	g12	1	?	hole	[?к]	[к]	ADDED TO DENOMINATOR: 1-digit slip 90 for 95 ('к' under r=23) inside 7-pair run ыре(90)два ('четыре [к] двадцати одному часу')
-657_1_p117	6	TRAIN	g13..g15	8	дваджати	hole	[?двадцати]	двадцати	single-letter slip ж for ц (after slip 90 for 97=r24)
+657_1_p117	5	TRAIN	g12	1	к	exact	к	к	g13 536230 of copy 2; issue #5830/#5974: every figure stands on one of the two sheets (collation.tsv)
+657_1_p117	6	TRAIN	g13..g15	8	двадцати	exact	двадцати	двадцати	g15 885076 of copy 2; issue #5830/#5974: every figure stands on one of the two sheets (collation.tsv)
 657_1_p117	7	TRAIN	g16..g18	6	одному	exact	одному	одному	
 657_1_p117	8	TRAIN	g18..g19	4	часу	exact	часу	часу	
 657_1_p117	9	TRAIN	g20..g23	11	семидесятая	exact	семидесятая	семидесятая	70th brigade
@@ -280,75 +280,74 @@ doc	word_no	split	groups	unit_count	mechanical	kind	strict_reading	expected	note
 657_1_p117	26	TRAIN	g58	1	в	exact	в	в	
 657_1_p117	27	TRAIN	g58..g64	14	расположеннии?	hole	[?расположении]	расположении	double н typo
 657_1_p117	28	TRAIN	g64..g66	6	ригады	hole	[?бригады]	бригады	lost б at mid-stream phase flip g62
-657_1_p117	29	TRAIN	g66..g68	7	спокштн	hole	[?спокоино]	спокоино	garbled tail of спокоино
-657_1_p117	30	TRAIN	g68..g70	5	стикх	hole	[?тчк]	[тчк]	ADDED TO DENOMINATOR: lost sentence-end тчк (+ start of date) inside 12-letter garble спокштнстикх
-657_1_p117	31	TRAIN	g70..g72	5	ятаго	hole	[?дес/пятаго]	[дес/п]ятаго	missing start of ordinal day
-657_1_p117	32	TRAIN	g72..g74	6	ноября	exact	ноября	ноября	
-657_1_p117	33	TRAIN	g74..g77	7	взводом	exact	взводом	взводом	
-657_1_p117	34	TRAIN	g77..g80	10	литотрядан	hole	[?политотряда]	политотряда	missing initial по (or лит-отряда; strict 0)
-657_1_p117	35	TRAIN	g81..g83	8	?сяекобе	hole	[…]	[?]	garbled across (57)
-657_1_p117	36	TRAIN	g84..g87	10	амьлроссти	hole	[?двести]	[двести]	garbled numeral
-657_1_p117	37	TRAIN	g87..g91	11	четыьюотеоб	hole	[?четырнадцат]	[четырнадцат]	garbled regimental numeral
-657_1_p117	38	TRAIN	g92	3	аго	hole	[?ого]	[ого]	garbled ending
-657_1_p117	39	TRAIN	g93	3	пол	hole	[?полка]	[полка]	truncated before астоящим
-657_1_p117	40	TRAIN	g94..g97	8	астоящим	hole	[?настоящим]	настоящим	missing initial н (confirms 24=щ on Train)
-657_1_p117	41	TRAIN	g97	1	в	exact	в	в	
-657_1_p117	42	TRAIN	g98..g101	8	митренка	hole	[?дмитренка]	[д]митренка	possible surname Dmitrenko / Mitrenka (strict 0)
-657_1_p117	43	TRAIN	g101	2	на	exact	на	на	
-657_1_p117	44	TRAIN	g102..g104	6	сходке	exact	сходке	сходке	
-657_1_p117	45	TRAIN	g104	1	в	exact	в	в	
-657_1_p117	46	TRAIN	g104	1	с	exact	с	с	standard abbr (селе)
-657_1_p117	47	TRAIN	g105..g108	8	бубнов?а	hole	[?бубновка]	бубнов[к]а	CORRECTED 1->0: crosses unmapped pair (64) where Copy 2 632404 has 24=к (village с. Бубновка / Bubnivka)
-657_1_p117	48	TRAIN	g108..g110	6	пункты	exact	пункты	пункты	
-657_1_p117	49	TRAIN	g110..g112	6	четыре	exact	четыре	четыре	
-657_1_p117	50	TRAIN	g112..g114	4	тире	exact	тире	тире	SCAN FIX g113 018978->618978 (3x zoom shows broken 6): exact 'тире' (was part of garbled 'трчншнуь' = 0)
-657_1_p117	51	TRAIN	g114..g115	4	семь	exact	семь	семь	SCAN FIX g113 018978->618978: exact 'семь' ('четыре тире семь верст'; adds +1 word vs fused 'трчншнуь')
-657_1_p117	52	TRAIN	g116..g117	5	верст	exact	верст	верст	
-657_1_p117	53	TRAIN	g117..g123	14	северовосточне	hole	[?северовосточнее]	северовосточнее	missing final е
-657_1_p117	54	TRAIN	g123..g126	8	ладыжино	exact	ладыжино	ладыжино	town Ladyzhyn (Vinnytsia/Podolia)
-657_1_p117	55	TRAIN	g126..g129	8	мадержан	hole	[?задержан]	задержан	single-letter slip м for з
-657_1_p117	56	TRAIN	g129..g132	7	главарь	exact	главарь	главарь	
-657_1_p117	57	TRAIN	g132..g133	5	банды	exact	банды	банды	
-657_1_p117	58	TRAIN	g134	1	?	hole	[?в]	[в]	ADDED TO DENOMINATOR: [08?306] = <08:r4> + 53('в'),06('т') -> preposition '[в] [т]ри [чел]овека'
-657_1_p117	59	TRAIN	g135..g136	5	скшжм	hole	[?три]	[т]ри	pairs 81,56 at r=4 decode to ри ('[т]ри')
-657_1_p117	60	TRAIN	g137..g138	5	овека	hole	[?человека]	человека	missing чел
-657_1_p117	61	TRAIN	g138..g142	10	ограбившии	exact	ограбившии	ограбившии	29-letter alphabet merges и/й
-657_1_p117	62	TRAIN	g142..g145	8	крестьпн	hole	[?крестьян]	крестьян	single-letter slip п for я
-657_1_p117	63	TRAIN	g145	1	в	exact	в	в	
-657_1_p117	64	BRIDGE	g146..g147	4	ночь	exact	ночь	ночь	exact in full decode; spans Train/Holdout cut (ноч|ь)
-657_1_p117	65	HOLDOUT	g147..g148	2	на	exact	на	на	
-657_1_p117	66	HOLDOUT	g148..g150	6	дюхмое	hole	[?вось/седьмое]	[вось/седь]мое	garbled ordinal day
-657_1_p117	67	HOLDOUT	g151..g153	6	ноября	exact	ноября	ноября	
-657_1_p117	68	HOLDOUT	g153..g154	3	скб	exact	скб	скб	standard telegraphic abbr (скоба)
-657_1_p117	69	HOLDOUT	g154..g156	6	сводщз	hole	[?сводка]	свод[ка]	damaged tail of сводка
-657_1_p117	70	HOLDOUT	g157..g158	4	лнли	hole	[?нр]	[нр]	ADDED TO DENOMINATOR: damaged '[нр]' before 'тысячи шестьсот сорок девять дробь оп' (cf. #10644 'нр 1676/оп')
-657_1_p117	71	HOLDOUT	g158..g160	6	тысячи	exact	тысячи	тысячи	
-657_1_p117	72	HOLDOUT	g161..g163	7	шесечфт	hole	[?шестьсот]	шестьсот	garbled across spurious marker 38
-657_1_p117	73	HOLDOUT	g164..g165	5	сокок	hole	[?сорок]	сорок	single-letter slip к for р
-657_1_p117	74	HOLDOUT	g165..g167	6	дфвять	hole	[?девять]	девять	single-letter slip ф for е
-657_1_p117	75	HOLDOUT	g168..g169	5	дробь	exact	дробь	дробь	
-657_1_p117	76	HOLDOUT	g170	2	оп	exact	оп	оп	standard telegraphic abbr (оперативный)
-657_1_p117	77	HOLDOUT	g170..g171	3	скб	exact	скб	скб	
-657_1_p117	78	HOLDOUT	g172	3	тчк	exact	тчк	тчк	
-657_1_p117	79	HOLDOUT	g173..g175	7	поиманы	exact	поиманы	поиманы	29-letter alphabet merges и/й
-657_1_p117	80	HOLDOUT	g175..g178	9	?бандитж?	hole	[?бандиты]	бандиты	single-letter slip ж for ы
-657_1_p117	81	HOLDOUT	g179..g180	6	тядкы?	hole	[…]	[?]	garbled across (50),(68)
-657_1_p117	82	HOLDOUT	g181..g183	8	атановк?	hole	[?атаманов]	[атаманов]	garbled across (16)
-657_1_p117	83	HOLDOUT	g184..g185	4	тире	exact	тире	тире	
-657_1_p117	84	HOLDOUT	g185..g187	5	??бак	hole	[…]	[?]	garbled across (16),(67)
-657_1_p117	85	HOLDOUT	g187..g188	3	тчк	exact	тчк	тчк	
-657_1_p117	86	HOLDOUT	g188..g189	4	меры	exact	меры	меры	
-657_1_p117	87	HOLDOUT	g190	1	к	exact	к	к	
-657_1_p117	88	HOLDOUT	g190..g192	5	п?имк	hole	[?поимке]	поимке	unmapped pair (54) replaced о
-657_1_p117	89	HOLDOUT	g192..g195	6	е?икьа	hole	[?бандитов?]	[бандитов?]	ADDED TO DENOMINATOR: 7 damaged/uninitialized pairs across g193-g194 after 'меры к п[о]имке'
-657_1_p117	90	HOLDOUT	g196..g198	6	ел?лмо	hole	[?остальных?]	[остальных?]	garbled 7-pair span across <01><83><35>ел(34)лм<87>о (g195-g198)
-657_1_p117	91	HOLDOUT	g199..g202	10	пллфщ?лосл	hole	[?бандитов]	[бандитов]	garbled across (73)
-657_1_p117	92	HOLDOUT	g202..g204	7	скуысяч	hole	[?тысяч?]	[тысяч?]	garbled before [958???]
-657_1_p117	93	HOLDOUT	g205	1	?	hole	[…]	[?]	ADDED TO DENOMINATOR: lost 3-pair group g205 [958???]
-657_1_p117	94	HOLDOUT	g206..g210	10	кучиаыюатю	hole	[…]	[?]	garbled closing block
-657_1_p117	95	HOLDOUT	g210..g215	12	тьчштседул?в	hole	[…]	[?]	garbled across (43)
-657_1_p117	96	HOLDOUT	g215..g216	4	воен	hole	[?военком]	воен[ком]	truncated title воен[ком/комдив] before [36????]
-657_1_p117	97	HOLDOUT	g217..g219	4	?ящ?	hole	[?подпись?]	[подпись?]	ADDED TO DENOMINATOR: lost closing signer surname across damaged groups g217-g219
+657_1_p117	29	TRAIN	g66..g68	7	спокштн	hole	[?спокоино]	[спокоино]	restored by Tarruck Wheeler (issue #5974), a changed figure: marker 86 for 36 at g69 gives спокоино десятаго; there is no тчк
+657_1_p117	30	TRAIN	g68..g72	10	стикхятаго	hole	[?десятаго]	[десятаго]	restored by Tarruck Wheeler (issue #5974), a changed figure: marker 86 for 36 at g69. Was two rows, [тчк] and [дес/п]ятаго
+657_1_p117	31	TRAIN	g72..g74	6	ноября	exact	ноября	ноября	
+657_1_p117	32	TRAIN	g74..g77	7	взводом	exact	взводом	взводом	
+657_1_p117	33	TRAIN	g77..g80	10	литотрядан	hole	[?политотряда]	политотряда	missing initial по (or лит-отряда; strict 0)
+657_1_p117	34	TRAIN	g81..g83	8	?сяекобе	hole	[…]	[?]	garbled across (57)
+657_1_p117	35	TRAIN	g84..g87	10	амьлроссти	hole	[?двести]	[двести]	restored by Tarruck Wheeler (issue #5974), a changed figure: marker 49 for 47 at g83
+657_1_p117	36	TRAIN	g87..g92	14	четырнадцатаго	exact	четырнадцатаго	четырнадцатаго	g89: 74 of copy 2, 77 of copy 1; issue #5830/#5974: every figure stands on one of the two sheets (collation.tsv); was two words, четырнадцат and ого
+657_1_p117	37	TRAIN	g93..g94	5	полка	exact	полка	полка	g94 070136 of copy 2; issue #5830/#5974: every figure stands on one of the two sheets (collation.tsv)
+657_1_p117	38	TRAIN	g95..g97	7	стоящим	exact	стоящим	стоящим	with g94 of copy 2 the а belongs to полка; issue #5830/#5974: every figure stands on one of the two sheets (collation.tsv)
+657_1_p117	39	TRAIN	g97	1	в	exact	в	в	
+657_1_p117	40	TRAIN	g98..g101	8	митренка	hole	[?дмитренка]	[д]митренка	possible surname Dmitrenko / Mitrenka (strict 0)
+657_1_p117	41	TRAIN	g101	2	на	exact	на	на	
+657_1_p117	42	TRAIN	g102..g104	6	сходке	exact	сходке	сходке	
+657_1_p117	43	TRAIN	g104	1	в	exact	в	в	
+657_1_p117	44	TRAIN	g104	1	с	exact	с	с	standard abbr (селе)
+657_1_p117	45	TRAIN	g105..g108	8	бубновка	exact	бубновка	бубновка	g107 632404 of copy 2; issue #5830/#5974: every figure stands on one of the two sheets (collation.tsv)
+657_1_p117	46	TRAIN	g108..g110	6	пункты	exact	пункты	пункты	
+657_1_p117	47	TRAIN	g110..g112	6	четыре	exact	четыре	четыре	
+657_1_p117	48	TRAIN	g112..g114	4	тире	exact	тире	тире	SCAN FIX g113 018978->618978 (3x zoom shows broken 6): exact 'тире' (was part of garbled 'трчншнуь' = 0)
+657_1_p117	49	TRAIN	g114..g115	4	семь	exact	семь	семь	SCAN FIX g113 018978->618978: exact 'семь' ('четыре тире семь верст'; adds +1 word vs fused 'трчншнуь')
+657_1_p117	50	TRAIN	g116..g117	5	верст	exact	верст	верст	
+657_1_p117	51	TRAIN	g117..g123	14	северовосточне	hole	[?северовосточнее]	северовосточнее	missing final е
+657_1_p117	52	TRAIN	g123..g126	8	ладыжино	exact	ладыжино	ладыжино	town Ladyzhyn (Vinnytsia/Podolia)
+657_1_p117	53	TRAIN	g126..g129	8	мадержан	hole	[?задержан]	задержан	single-letter slip м for з
+657_1_p117	54	TRAIN	g129..g132	7	главарь	exact	главарь	главарь	
+657_1_p117	55	TRAIN	g132..g133	5	банды	exact	банды	банды	
+657_1_p117	56	TRAIN	g134	1	?	hole	[?в]	[в]	ADDED TO DENOMINATOR: [08?306] = <08:r4> + 53('в'),06('т') -> preposition '[в] [т]ри [чел]овека'
+657_1_p117	57	TRAIN	g135..g136	5	скшжм	hole	[?три]	[т]ри	pairs 81,56 at r=4 decode to ри ('[т]ри')
+657_1_p117	58	TRAIN	g137..g138	5	овека	hole	[?человека]	человека	missing чел
+657_1_p117	59	TRAIN	g138..g142	10	ограбившии	exact	ограбившии	ограбившии	29-letter alphabet merges и/й
+657_1_p117	60	TRAIN	g142..g145	8	крестьпн	hole	[?крестьян]	крестьян	single-letter slip п for я
+657_1_p117	61	TRAIN	g145	1	в	exact	в	в	
+657_1_p117	62	BRIDGE	g146..g147	4	ночь	exact	ночь	ночь	exact in full decode; spans Train/Holdout cut (ноч|ь)
+657_1_p117	63	HOLDOUT	g147..g148	2	на	exact	на	на	
+657_1_p117	64	HOLDOUT	g148..g150	6	дюхмое	hole	[?девятое]	[девятое]	restored by Tarruck Wheeler (issue #5974), a changed figure: 02 for 09 at g148: the night of the 9th, not the 7th or 8th
+657_1_p117	65	HOLDOUT	g151..g153	6	ноября	exact	ноября	ноября	
+657_1_p117	66	HOLDOUT	g153..g154	3	скб	exact	скб	скб	standard telegraphic abbr (скоба)
+657_1_p117	67	HOLDOUT	g153..g156	5	сводщ	hole	[?сводка]	свод[ка]	restored by Tarruck Wheeler (issue #5974), a changed figure: 02 for 09 at g155
+657_1_p117	68	HOLDOUT	g156..g157	2	зл	hole	[?нр]	[нр]	restored by Tarruck Wheeler (issue #5974), a changed figure: see сводка. Was one row with три
+657_1_p117	69	HOLDOUT	g157..g158	3	нли	hole	[?три]	[три]	restored by Tarruck Wheeler (issue #5974), a changed figure: see сводка: report no. [3]649, not 1649
+657_1_p117	70	HOLDOUT	g158..g160	6	тысячи	exact	тысячи	тысячи	
+657_1_p117	71	HOLDOUT	g161..g163	7	шесечфт	hole	[?шестьсот]	[шестьсот]	restored by Tarruck Wheeler (issue #5974), a changed figure: 88 for 38, a marker
+657_1_p117	72	HOLDOUT	g164..g165	5	сокок	hole	[?сорок]	[сорок]	restored by Tarruck Wheeler (issue #5974), a changed figure: 27 for 23
+657_1_p117	73	HOLDOUT	g165..g167	6	дфвять	hole	[?девять]	[девять]	restored by Tarruck Wheeler (issue #5974), a changed figure: 78 for 88
+657_1_p117	74	HOLDOUT	g168..g169	5	дробь	exact	дробь	дробь	
+657_1_p117	75	HOLDOUT	g170	2	оп	exact	оп	оп	standard telegraphic abbr (оперативный)
+657_1_p117	76	HOLDOUT	g170..g171	3	скб	exact	скб	скб	
+657_1_p117	77	HOLDOUT	g172	3	тчк	exact	тчк	тчк	
+657_1_p117	78	HOLDOUT	g173..g175	7	поиманы	exact	поиманы	поиманы	29-letter alphabet merges и/й
+657_1_p117	79	HOLDOUT	g175..g178	9	?бандитж?	hole	[?бандит]	[бандит]	restored by Tarruck Wheeler (issue #5974), a changed figure: 53 for 50
+657_1_p117	80	HOLDOUT	g179..g180	6	тядкы?	hole	[?житель с]	[житель с]	restored by Tarruck Wheeler (issue #5974), a changed figure: 76 for 77 (marker) and 69 for 68
+657_1_p117	81	HOLDOUT	g181..g183	8	атановк?	hole	[?бубновка]	[бубновка]	restored by Tarruck Wheeler (issue #5974), a changed figure: 10 for 16; was guessed as атаманов
+657_1_p117	82	HOLDOUT	g184..g185	4	тире	exact	тире	тире	
+657_1_p117	83	HOLDOUT	g185..g187	5	??бак	hole	[…]	[?]	two pairs (16, 67) have no value; only бак is exact: the end of a name
+657_1_p117	84	HOLDOUT	g187..g188	3	тчк	exact	тчк	тчк	
+657_1_p117	85	HOLDOUT	g188..g189	4	меры	exact	меры	меры	
+657_1_p117	86	HOLDOUT	g190	1	к	exact	к	к	
+657_1_p117	87	HOLDOUT	g190..g192	5	п?имк	hole	[?поимке]	[поимке]	restored by Tarruck Wheeler (issue #5974), a changed figure: 53 for 54
+657_1_p117	88	HOLDOUT	g192..g195	6	е?икьа	hole	[…]	[?]	7 damaged or uninitialized pairs after меры к поимке
+657_1_p117	89	HOLDOUT	g196..g198	6	ел?лмо	hole	[…]	[?]	garbled span g195-g198
+657_1_p117	90	HOLDOUT	g199..g202	10	пллфщ?лосл	hole	[?нр три]	[нр три]	restored by Tarruck Wheeler (issue #5974), a changed figure: 74 for 73 (marker) and 89 for 88
+657_1_p117	91	HOLDOUT	g202..g204	7	скуысяч	hole	[?тысячи]	[тысячи]	ысяч is exact; the т is in the changed figure before it
+657_1_p117	92	HOLDOUT	g205	1	?	hole	[…]	[?]	ADDED TO DENOMINATOR: lost 3-pair group g205 [958???]
+657_1_p117	93	HOLDOUT	g206..g210	10	кучиаыюатю	hole	[?двадцать]	[двадцать]	restored by Tarruck Wheeler (issue #5974), a changed figure: 97 for 87 (marker)
+657_1_p117	94	HOLDOUT	g210..g215	12	тьчштседул?в	hole	[?четыре дулов]	[четыре дулов]	restored by Tarruck Wheeler (issue #5974), a changed figure: 99 for 89, 59 for 58, 48 for 43; the signer, of division 24
+657_1_p117	95	HOLDOUT	g215..g216	4	воен	hole	[?военком]	[военком]	воен is exact; the rest is in the damaged group [36????]
+657_1_p117	96	HOLDOUT	g217..g219	4	?ящ?	hole	[?подпись?]	[подпись?]	ADDED TO DENOMINATOR: lost closing signer surname across damaged groups g217-g219
 9593	1	OV_TRAIN	g2..g3	4	упьы	hole	[?ввиду]	[ввиду]	1-digit insertion in g2 shifts M3L01 to ph1
 9593	2	OV_TRAIN	g3..g5	5	тогое	hole	[?того]	того	stray trailing е before filler 45 + COMMA (kept strict 0)
 9593	3	OV_TRAIN	g6..g7	3	что	exact	что	что	
@@ -414,8 +413,8 @@ doc	word_no	split	groups	unit_count	mechanical	kind	strict_reading	expected	note
 10644	20	TRAIN	g47..g50	8	спокоино	exact	спокоино	спокоино	29-letter alphabet merges и/й
 10644	21	TRAIN	g50..g57	17	гщод?ищвьвгьныие?	hole	[?тчк состояние]	[тчк состояние]	garbled across marker slip 45 (for 35=r13)
 10644	22	TRAIN	g58..g61	8	дгиочясш	hole	[…]	[?]	garbled across 5d group 44074
-10644	23	BRIDGE	g61..g62	2	оп	hole	[…]	[?]	2 letters before first Holdout marker 80
-10644	24	HOLDOUT	g62..g63	3	нее	hole	[…]	[?]	garbled tail before тчк
+10644	23	BRIDGE	g61..g62	2	оп	hole	[?дорог]	[дорог]	restored by Tarruck Wheeler (issue #5974), changed figures: 96 for 97, 59 for 58, 44 for 49
+10644	24	HOLDOUT	g62..g63	3	нее	hole	[?прежнее]	[прежнее]	restored by Tarruck Wheeler (issue #5974), changed figures: 96 for 97, 59 for 58, 44 for 49
 10644	25	HOLDOUT	g63..g64	3	тчк	exact	тчк	тчк	
 10644	26	HOLDOUT	g64..g65	2	нр	exact	нр	нр	standard telegraphic abbr (номер)
 10644	27	HOLDOUT	g65..g67	6	тысячи	exact	тысячи	тысячи	

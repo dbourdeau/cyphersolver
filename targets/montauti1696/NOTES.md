@@ -5,6 +5,8 @@ Status: read in part (contributed by Andrew Beling, with AI agents). Every leaf 
 
 Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
 
+1 January 2027: a 29th text is added, the letter of 19 May 1696 in the sister volume, Codex 531, ff. 39r-40r (letter 29; Tarruck Wheeler, with Claude, issue #5792). It is read: 183 of 188 words by the key alone, 184 with a note of the time. The whole target now has **6,439 of 6,978 words (92.3%)** with the glosses and the confirmed figures, 6,413 of 6,985 (91.8%) by the key alone. See "Letter 29". The sections after it that speak of 28 texts are older and leave it out.
+
 30 December 2026: letters 18, 19, 25 and 27 set to read: 98 of 102, 379 of 393, 153 of 154 and 259 of 269. 18, 19 and 27 count words written over the figures at the time (issue #4889); 18, 19 and 25 count figures that a person confirmed on enlarged images. Fifteen of the 28 texts are read.
 
 Holder: University of Pennsylvania Libraries, Kislak Center for Special Collections, Oversize Ms. Codex 534 (despatches of the
@@ -61,6 +63,8 @@ The table is in order of date; the letter numbers are working numbers.
 | 11 | 22 November 1698 | 517v-518r | 249 | 240 | 96.4% | 97.6% |
 | 24 | 3 January 1699 | 538r-539v | 235 | 224 | 95.3% | 99.1% |
 | all | | | 6797 | 6230 | 91.7% | 96.8% |
+| 29 | 19 May 1696 | Codex 531, 39r-40r | 188 | 183 | 97.3% | 98.9% |
+| all with letter 29 | | | 6985 | 6413 | 91.8% | 96.8% |
 
 The looser count is the earlier rule of this work: every cipher word except codes without value and doubtful words. The
 difference is the words with a supplied or changed letter.
@@ -73,6 +77,24 @@ figures, which found code numbers that a first decode had spelled out as letters
 Imperatrice, 113 matrimonio, 43 Sua Maestà, 31 with a dot before 142 = dal Serenissimo). No figure was changed for the sense:
 figures that seem wrong are listed, not used. Letter 16 has a boxed insertion on f. 373v, counted where its mark places it;
 f. 325v holds the end of letter 27 and the start of letter 28.
+
+## Letter 29: Codex 531, ff. 39r-40r, 19 May 1696 (added 1 Jan 2027, issue #5792)
+
+Cosimo III (Florence) to Montauti (Vienna). Penn Oversize Ms. Codex 531, images 2517_0080 (39r), 2517_0081 (39v) and 2517_0082 (40r, no cipher), on OPenn. Transcribed and read
+by Tarruck Wheeler, with Claude, with Andrew Beling's key; no value is changed. Method: read with known key. Only one paragraph, on f. 39v, has notes of the time between the lines.
+
+- **Count.** 1,224 figures, 95 points, 188 cipher words. By the key alone 183 are whole (97.3%); with *richiesto*, written over the figures at the time, 184 (97.9%).
+  Not whole: 158, 129, *richiesto* and *seguire* (a figure is missing a point, so a 2 is left where the word needs something else), and the last *sottoscritti* (an i is missing).
+- **Checked here.** An AI agent recounted the figures with its own script: the division uses every figure from first to last, and every value is the one in `key/key.tsv`.
+- **Three new points.** *condizioni* (39r:12), *al* (39r:13) and *Germania* (39v:6) rest on points that were missed or doubtful in the first copy. No person has seen them, and we have not either.
+  Without them the letter has 182 of 188 words with the notes (*Germania* stands in a note too), and is still read.
+- **Not checked.** The scan (OPenn did not answer on 1 January 2027; f. 39v was opened on 31 December, when the notes were seen), f. 39r, and the contributor's control with shuffled values.
+- **Two open codes.** 129 stands on f. 39v in "sicurezza di [129] mercante di Germania", with a note over it that begins with q and has tall letters after it: *qualche* is probable.
+  158 stands on f. 39v without a note, in "V.S. riconoscerà [158] mi venga scritto": *quanto* fits. Neither is entered in the key or counted.
+- **What it says.** The signed articles have come. Cosimo answers the Princess's wishes on the dowry of daughters, is glad of her feelings for future sons, and agrees to the security
+  that Lizzau asks for, if the payment waits until the marriage is consummated.
+- **Files.** `transcriptions/531_39r.txt`, `531_39v.txt`; `decryption/letter_29*`; `reading/letter_29*.md`. `scripts/` and `validation.tsv` cover letters 1-28 only.
+  `replay.json` and `replay.tsv` cover all 29.
 
 ## Recount with the glosses, 30 Dec 2026
 
@@ -203,7 +225,7 @@ Penn Oversize Ms. Codex 531 holds Cosimo's letters to Montauti of 1694-96. It us
 it deciphered between the lines by the recipient: on f. 6r the interline gives "Ser.mo Pr.pe Gio. Gastone" over 142 127 and
 the figures that spell Gio. Gastone.
 
-- **The ten codes.** Nine of the ten codes without a value do not occur under its interlines. 158 has two attestations, on
+- **The ten codes.** Eight of the ten codes without a value do not occur under its interlines. 129 occurs once with a note over it, on f. 39v (letter 29), probably *qualche*; the search of 22 December 2026 had missed it. 158 has two attestations, on
   f. 24v and on f. 20r (the held-out letter, so it was not used in the search). Both glosses are q-abbreviations ending in -do
   or -to: quando or quanto. No value is taken.
 - **Code 44.** The interline over 44 on f. 20r is "S.A." ("con S.A. Elettorale"). The key gives 44 as V.A.; it stands for
@@ -292,10 +314,12 @@ changes from the first reading is not here.
 - 3 or 7, and 8 (all letters) - read: by shape; checked: image, decode, transcription; 3 and 7 are both hooks, told apart by a small lower curl; 8 is written open like u.
 - 56 groups in the letter of 26 Dec 1696 - read: as settled on the image, 16 left open; checked: image, decode, transcription; the letter was first read and divided by one agent with the sense in view. Of its groups, 56 were
   supported by neither of two later blind readers; the image settled 40 of them, and 16 stay open.
+- Codex 531, 39r:12 27^, 39r:13 22^8^13, 39v:6 14^ - read: with the points, condizioni, al, Germania; checked: image (by the contributor and a second AI reader only), decode, transcription; no person has looked at them.
+- Codex 531, 39r:6, 39r:25, 39v:5, 39v:7 (last figure, at the fold) and 39v:16 - read: as transcribed; checked: image (by the contributor only), decode, transcription; figures written over, blotted or on show-through.
 
 ## Remaining gaps
 
-- Ten code numbers, 63 holes - blocker: open-codes; no gloss for them in Codex 534. In Codex 531 (the same cipher, interlined) nine do not occur;
+- Ten code numbers, 65 holes (two in letter 29) - blocker: open-codes; no gloss for them in Codex 534. In Codex 531 (the same cipher, interlined) eight do not occur; 129 has one note (f. 39v, begins with q, *qualche* probable);
   158 has two glosses (ff. 20r and 24v), q.do or q.to, quando or quanto, so its value is still open. A third gloss, "qu.to" at 343r:23, points to quanto (recount of 30 Dec 2026). Stanford M0320 box 1
   folder 1 ("Ciphers", Montauti papers) and the cipher keys of 1689 and 1694 (Penn Ms. Coll. 180, folder 114) are not online.
   A lead from the maintainer, not yet checked: a library description (SNAC resource 6901190) says that a copy of a key of the
@@ -311,6 +335,8 @@ changes from the first reading is not here.
 - Letters 25-28 (the Palatine copies), 89 holes beyond the codes - blocker: illegible; 31 doubtful stretches, 57 words resting on a supplied
   letter, 1 word the figures give in another form. The letters copied are those of the Elector and Electress Palatine to Cosimo; the originals, which would settle
   the holes, would be in Florence (Archivio di Stato, Mediceo del Principato) and are not online.
+
+- Letter 29, 2 holes beyond the codes (*seguire* and the last *sottoscritti*) - blocker: illegible; no point is seen where the word needs one, or the clerk left a figure out.
 
 ## Escalation
 
@@ -350,6 +376,8 @@ changes from the first reading is not here.
 - **Credit.** This is a reading with a key rebuilt from a decipherment of the time, not an independent break.
 
 ## Credits
+
+Tarruck Wheeler, with Claude (Anthropic): letter 29 (Codex 531, ff. 39r-40r), transcription, division and reading, and the note over 129 (issue #5792, 1 January 2027). The English of letter 29 was written in the review.
 
 Andrew Beling, with AI agents: blind transcriptions, key rebuilt from the interlines and tested, strict count, readings and
 translations. Key source: Anton Francesco Montauti or his secretary (interlinear decipherments in Codex 534). No person

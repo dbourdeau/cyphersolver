@@ -870,6 +870,37 @@
     "image_quality": "good",
     "notes": "Figures read twice blind (without the key) by two AI readers, every difference settled blind on the image; a third blind reading from the full-size image confirmed 98-99% of the figures."
    }
+  },
+  {
+   "id": "L29",
+   "read": "read",
+   "shelfmark": "University of Pennsylvania, Kislak Center, Oversize Ms. Codex 531, f. 39r-40r",
+   "date": "19 May 1696",
+   "year": 1696,
+   "country": "Italy",
+   "route": "Cosimo III, Grand Duke of Tuscany (Florence) -> Anton Francesco Montauti (Abbot), Tuscan envoy (Vienna)",
+   "language": "Italian",
+   "pages": 3,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "interlinear"
+    ],
+    "source": "One paragraph on f. 39v has words of the time written over the figures (Germania, richiesto, a word that begins with q over 129); no running decipherment."
+   },
+   "length": {
+    "tokens": 709,
+    "distinct": 44,
+    "unit": "code groups",
+    "measured": true,
+    "file": "decryption/letter_29_numbers.tsv"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "OPenn images 2517_0080 and 2517_0081 of Codex 531",
+    "image_quality": "good",
+    "notes": "By Tarruck Wheeler, with Claude (issue #5792): two copies by separate AI readers, then every figure looked at again. 1,224 figures, 95 points. Not compared with the scan in the review; no person has checked it."
+   }
   }
  ],
  "system": {
@@ -930,7 +961,7 @@
    "docs/_replay.py"
   ],
   "first_date": "2026-12-21",
-  "last_date": "2026-12-30"
+  "last_date": "2027-01-01"
  },
  "solution": [
   {
@@ -1019,8 +1050,27 @@
    "what": "After an independent check: the date lines of all 28 texts read again on the images (letters 20, 23 and 24 corrected: 8 and 18 December 1696, 3 January 1699); the clear text of letters 12-28 copied again blind and every difference settled on the image (about 230 corrections); letters 1-11 sampled by fixed seed (40 lines, no error); every dot and doubtful single figure of letters 17-28 looked at again by readers without the key (40 changes where the ink is clear, 117 doubtful cases left and listed); ten disputed figure places read by a third reader without the key or either view (its answer decides; where it could not say, a hole); readings and English of letters 12-28 redone from the corrected text.",
    "result": "partial"
   },
-  {"date": "2026-12-30", "kind": "verification", "technique": ["manual reconstruction"], "what": "Letters 18, 19, 25 and 27 counted again. Words written over the figures at the time are counted where they stand over a hole (18 words, rule of issue #4889). A person, shown 14 doubtful places and six controls without the readings, got the controls right and confirmed 13 of our figures or dots (person_check.tsv); these count. Thirty-two places where a filed figure, dot, stop or clear ending looks different on Penn's image are listed in recount_2026-12-30/figures.tsv; they were first read by one AI agent that knew the sense. The transcriptions, the division and COUNTS.json are not changed.", "result": "partial"},
-  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 13 texts now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
+  {
+   "date": "2026-12-30",
+   "kind": "verification",
+   "technique": [
+    "manual reconstruction"
+   ],
+   "what": "Letters 18, 19, 25 and 27 counted again. Words written over the figures at the time are counted where they stand over a hole (18 words, rule of issue #4889). A person, shown 14 doubtful places and six controls without the readings, got the controls right and confirmed 13 of our figures or dots (person_check.tsv); these count. Thirty-two places where a filed figure, dot, stop or clear ending looks different on Penn's image are listed in recount_2026-12-30/figures.tsv; they were first read by one AI agent that knew the sense. The transcriptions, the division and COUNTS.json are not changed.",
+   "result": "partial"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "verification",
+   "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 13 texts now read; class read in part -> read. No word was read or counted again.",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "reading",
+   "what": "Letter of 19 May 1696 in Codex 531 (ff. 39r-40r) transcribed and read by Tarruck Wheeler with the key of this folder, unchanged (read with known key, issue #5792). The review divided the figures again with its own script: every figure is used and every value is in key.tsv; 183 of 188 words by the key alone, 184 with richiesto from a note of the time.",
+   "result": "worked"
+  }
  ],
  "outcome": {
   "class": "read",
@@ -1039,19 +1089,19 @@
   ],
   "provenance": "contributed",
   "key_file": "key/key.tsv",
-  "fraction_read": 0.921,
+  "fraction_read": 0.923,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "6255 of 6790 cipher words. As filed, 6230 of 6797 by the key alone (COUNTS.json, scripts/divide.py). Added: the words of letters 18, 19 and 27 that are written over the figures in a hand of the time (recount_2026-12-30/gloss_words.tsv; rule of issue #4889), and 13 figures or dots of letters 18, 19 and 25 confirmed by a person (recount_2026-12-30/person_check.tsv; recount.py). By the key alone a word is read only if every letter of it comes from the key applied to the figures as transcribed, in the one division written out in decryption/letter_NN_numbers.tsv; codes without value, doubtful (†), supplied and not-given words are holes.",
+  "fraction_read_source": "6439 of 6978 cipher words in 29 texts. By the key alone 6413 of 6985 (COUNTS.json). Letters 1-28: 6255 of 6790; as filed, 6230 of 6797 by the key alone (scripts/divide.py). Letter 29 (Codex 531, ff. 39r-40r, 19 May 1696): 183 of 188 by the key alone, 184 with richiesto, written over the figures. Added: the words of letters 18, 19 and 27 that are written over the figures in a hand of the time (recount_2026-12-30/gloss_words.tsv; rule of issue #4889), and 13 figures or dots of letters 18, 19 and 25 confirmed by a person (recount_2026-12-30/person_check.tsv; recount.py). By the key alone a word is read only if every letter of it comes from the key applied to the figures as transcribed, in the one division written out in decryption/letter_NN_numbers.tsv; codes without value, doubtful (†), supplied and not-given words are holes.",
   "codes_open": {
    "open": 10,
    "total": 43
   },
   "gaps": [
    {
-    "item": "Ten code numbers without a value (65, 76, 91, 116, 122, 124, 129, 132, 145, 158): 63 holes in twenty-eight texts",
+    "item": "Ten code numbers without a value (65, 76, 91, 116, 122, 124, 129, 132, 145, 158): 65 holes in twenty-nine texts",
     "blocker": "open-codes",
-    "detail": "No gloss in Codex 534. Codex 531 (the same cipher, 1694-96, interlined) searched page by page on 22 Dec 2026: nine do not occur; 158 has two q-abbreviated glosses (ff. 20r and 24v), quando or quanto, value still open. Next: Stanford M0320 box 1 folder 1 'Ciphers' (Montauti papers, not digitised); Penn Ms. Coll. 180 folder 114 (keys of 1689 and 1694), not seen."
+    "detail": "No gloss in Codex 534. Codex 531 (the same cipher, 1694-96, interlined) searched page by page on 22 Dec 2026: eight do not occur; 129 has one note over it (f. 39v, letter 29; begins with q, qualche probable, not counted); 158 has two q-abbreviated glosses (ff. 20r and 24v), quando or quanto, value still open. Next: Stanford M0320 box 1 folder 1 'Ciphers' (Montauti papers, not digitised); Penn Ms. Coll. 180 folder 114 (keys of 1689 and 1694), not seen."
    },
    {
     "item": "Letter of 26 Dec 1696 (f. 452r-454r): 16 groups the image does not settle, and words read by one reader only",
@@ -1067,6 +1117,11 @@
     "item": "Letters 25-28 (copies in cipher of letters of the Elector and Electress Palatine, March-June 1696): 31 doubtful stretches, 57 words resting on a supplied letter, 1 word the figures give in another form",
     "blocker": "illegible",
     "detail": "The originals of the letters copied, sent to Cosimo, would be in Florence (Archivio di Stato, Mediceo del Principato); not online."
+   },
+   {
+    "item": "Letter 29: 2 words beyond the codes (seguire, the last sottoscritti)",
+    "blocker": "illegible",
+    "detail": "No point is seen where the word needs one, or the clerk left a figure out."
    }
   ],
   "credits": [
@@ -1081,6 +1136,14 @@
     "role": "key or decipherment used",
     "date": "1696",
     "note": "Anton Francesco Montauti or his secretary: the interlinear decipherments of other letters in Codex 534, the source of every key value, and the pencil or faint-ink glosses on some of these letters."
+   },
+   {
+    "who": "tarruckwheeler",
+    "role": "solution",
+    "date": "2027-01-01",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5792",
+    "covers": "letter 29 (Codex 531, ff. 39r-40r)",
+    "note": "Tarruck Wheeler, with Claude (Anthropic): transcription, division and reading with Andrew Beling's key; the note of the time over 129."
    }
   ],
   "validation": {
@@ -1116,7 +1179,13 @@
   "texts": [
    {
     "doc": "L01",
-    "reading_review": {"grade": "A", "by": "PR review of #3218 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-22", "note": "Italian and English read in full: connected sentences, holes do not break the sense. 113 of 116 cipher words by the key. Lines 3-7 of f. 361r compared with the scan: agree."},
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #3218 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-22",
+     "note": "Italian and English read in full: connected sentences, holes do not break the sense. 113 of 116 cipher words by the key. Lines 3-7 of f. 361r compared with the scan: agree."
+    },
     "label": "Letter 1, Florence, 7 July 1696",
     "transcription": [
      "transcriptions/361r.txt",
@@ -1135,7 +1204,13 @@
    },
    {
     "doc": "L02",
-    "reading_review": {"grade": "A", "by": "PR review of #3218 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-22", "note": "Cipher passages read in Italian (long ones in part): connected sentences, holes do not break the sense. 110 of 111 cipher words by the key. Scan not compared."},
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #3218 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-22",
+     "note": "Cipher passages read in Italian (long ones in part): connected sentences, holes do not break the sense. 110 of 111 cipher words by the key. Scan not compared."
+    },
     "label": "Letter 2, Florence, 4 August 1696",
     "transcription": [
      "transcriptions/364r.txt"
@@ -1153,7 +1228,13 @@
    },
    {
     "doc": "L03",
-    "reading_review": {"grade": "A", "by": "PR review of #3218 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-22", "note": "Cipher passages read in Italian (long ones in part): connected sentences, holes do not break the sense. 153 of 159 cipher words by the key. Scan not compared."},
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #3218 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-22",
+     "note": "Cipher passages read in Italian (long ones in part): connected sentences, holes do not break the sense. 153 of 159 cipher words by the key. Scan not compared."
+    },
     "label": "Letter 3, Florence, 12 August 1696",
     "transcription": [
      "transcriptions/376r.txt",
@@ -1172,7 +1253,13 @@
    },
    {
     "doc": "L04",
-    "reading_review": {"grade": "A", "by": "PR review of #3218 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-22", "note": "Cipher passages read in Italian (long ones in part): connected sentences, holes do not break the sense. 86 of 87 cipher words by the key. Scan not compared."},
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #3218 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-22",
+     "note": "Cipher passages read in Italian (long ones in part): connected sentences, holes do not break the sense. 86 of 87 cipher words by the key. Scan not compared."
+    },
     "label": "Letter 4, Florence, 6 October 1696",
     "transcription": [
      "transcriptions/393r.txt",
@@ -1191,7 +1278,13 @@
    },
    {
     "doc": "L05",
-    "reading_review": {"grade": "A", "by": "PR review of #3218 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-22", "note": "Cipher passages read in Italian (long ones in part): connected sentences, holes do not break the sense. 148 of 153 cipher words by the key. Scan not compared."},
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #3218 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-22",
+     "note": "Cipher passages read in Italian (long ones in part): connected sentences, holes do not break the sense. 148 of 153 cipher words by the key. Scan not compared."
+    },
     "label": "Letter 5, Florence, 16 October 1696",
     "transcription": [
      "transcriptions/395r.txt",
@@ -1210,7 +1303,13 @@
    },
    {
     "doc": "L06",
-    "reading_review": {"grade": "A", "by": "PR review of #3218 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-22", "note": "Cipher passages read in Italian (long ones in part): connected sentences, holes do not break the sense. 146 of 149 cipher words by the key. Scan not compared."},
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #3218 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-22",
+     "note": "Cipher passages read in Italian (long ones in part): connected sentences, holes do not break the sense. 146 of 149 cipher words by the key. Scan not compared."
+    },
     "label": "Letter 6, Florence, 10 November 1696",
     "transcription": [
      "transcriptions/425r.txt",
@@ -1230,7 +1329,13 @@
    },
    {
     "doc": "L07",
-    "reading_review": {"grade": "A", "by": "PR review of #3218 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-22", "note": "Cipher passages read in Italian (long ones in part): connected sentences, holes do not break the sense. 108 of 109 cipher words by the key. Scan not compared."},
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #3218 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-22",
+     "note": "Cipher passages read in Italian (long ones in part): connected sentences, holes do not break the sense. 108 of 109 cipher words by the key. Scan not compared."
+    },
     "label": "Letter 7, Florence, 24 November 1696",
     "transcription": [
      "transcriptions/432r.txt",
@@ -1249,7 +1354,13 @@
    },
    {
     "doc": "L08",
-    "reading_review": {"grade": "A", "by": "PR review of #3218 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-22", "note": "Cipher passages read in Italian (long ones in part): connected sentences, holes do not break the sense. 383 of 395 cipher words by the key. Scan not compared."},
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #3218 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-22",
+     "note": "Cipher passages read in Italian (long ones in part): connected sentences, holes do not break the sense. 383 of 395 cipher words by the key. Scan not compared."
+    },
     "label": "Letter 8, Florence, 27 November 1696",
     "transcription": [
      "transcriptions/434r.txt",
@@ -1269,7 +1380,13 @@
    },
    {
     "doc": "L09",
-    "reading_review": {"grade": "A", "by": "PR review of #3218 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-22", "note": "Cipher passages read in Italian (long ones in part): connected sentences, holes do not break the sense. 139 of 146 cipher words by the key. Scan not compared."},
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #3218 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-22",
+     "note": "Cipher passages read in Italian (long ones in part): connected sentences, holes do not break the sense. 139 of 146 cipher words by the key. Scan not compared."
+    },
     "label": "Letter 9, Florence, 17 December 1696",
     "transcription": [
      "transcriptions/446r.txt",
@@ -1288,7 +1405,13 @@
    },
    {
     "doc": "L10",
-    "reading_review": {"grade": "B", "by": "PR review of #3218 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-22", "note": "Italian and English read in full: connected Italian, with stretches of code fragments or doubtful words that leave some sentences open. 355 of 410 cipher words by the key. Scan not compared."},
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #3218 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-22",
+     "note": "Italian and English read in full: connected Italian, with stretches of code fragments or doubtful words that leave some sentences open. 355 of 410 cipher words by the key. Scan not compared."
+    },
     "label": "Letter 10, Florence, 26 December 1696",
     "transcription": [
      "transcriptions/452r.txt",
@@ -1310,7 +1433,13 @@
    },
    {
     "doc": "L11",
-    "reading_review": {"grade": "A", "by": "PR review of #3218 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-22", "note": "Cipher passages read in Italian (long ones in part): connected sentences, holes do not break the sense. 240 of 249 cipher words by the key. Scan not compared."},
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #3218 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-22",
+     "note": "Cipher passages read in Italian (long ones in part): connected sentences, holes do not break the sense. 240 of 249 cipher words by the key. Scan not compared."
+    },
     "label": "Letter 11, Florence, 22 November 1698",
     "transcription": [
      "transcriptions/517v.txt",
@@ -1329,7 +1458,13 @@
    },
    {
     "doc": "L12",
-    "reading_review": {"grade": "B", "by": "PR review of #3218 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-22", "note": "Cipher passages read in Italian (long ones in part): connected Italian, with stretches of code fragments or doubtful words that leave some sentences open. 341 of 392 cipher words by the key. Scan not compared."},
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #3218 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-22",
+     "note": "Cipher passages read in Italian (long ones in part): connected Italian, with stretches of code fragments or doubtful words that leave some sentences open. 341 of 392 cipher words by the key. Scan not compared."
+    },
     "label": "Letter 12, Florence, 27 October 1696",
     "transcription": [
      "transcriptions/409r.txt",
@@ -1351,7 +1486,13 @@
    },
    {
     "doc": "L13",
-    "reading_review": {"grade": "B", "by": "PR review of #3218 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-22", "note": "Cipher passages read in Italian (long ones in part): connected Italian, with stretches of code fragments or doubtful words that leave some sentences open. 143 of 161 cipher words by the key. Scan not compared."},
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #3218 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-22",
+     "note": "Cipher passages read in Italian (long ones in part): connected Italian, with stretches of code fragments or doubtful words that leave some sentences open. 143 of 161 cipher words by the key. Scan not compared."
+    },
     "label": "Letter 13, Florence, 4 November 1696",
     "transcription": [
      "transcriptions/421r.txt",
@@ -1371,7 +1512,13 @@
    },
    {
     "doc": "L14",
-    "reading_review": {"grade": "B", "by": "PR review of #3218 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-22", "note": "Cipher passages read in Italian (long ones in part): connected Italian, with stretches of code fragments or doubtful words that leave some sentences open. 151 of 165 cipher words by the key. Scan not compared."},
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #3218 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-22",
+     "note": "Cipher passages read in Italian (long ones in part): connected Italian, with stretches of code fragments or doubtful words that leave some sentences open. 151 of 165 cipher words by the key. Scan not compared."
+    },
     "label": "Letter 14, Florence, 17 November 1696",
     "transcription": [
      "transcriptions/430r.txt",
@@ -1391,7 +1538,13 @@
    },
    {
     "doc": "L15",
-    "reading_review": {"grade": "B", "by": "PR review of #3218 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-22", "note": "Cipher passages read in Italian (long ones in part): connected Italian, with stretches of code fragments or doubtful words that leave some sentences open. 218 of 235 cipher words by the key. Scan not compared."},
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #3218 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-22",
+     "note": "Cipher passages read in Italian (long ones in part): connected Italian, with stretches of code fragments or doubtful words that leave some sentences open. 218 of 235 cipher words by the key. Scan not compared."
+    },
     "label": "Letter 15, Florence, 1 December 1696",
     "transcription": [
      "transcriptions/438r.txt",
@@ -1411,7 +1564,13 @@
    },
    {
     "doc": "L16",
-    "reading_review": {"grade": "B", "by": "PR review of #3218 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-22", "note": "Cipher passages read in Italian (long ones in part): connected Italian, with stretches of code fragments or doubtful words that leave some sentences open. 490 of 565 cipher words by the key. Scan not compared."},
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #3218 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-22",
+     "note": "Cipher passages read in Italian (long ones in part): connected Italian, with stretches of code fragments or doubtful words that leave some sentences open. 490 of 565 cipher words by the key. Scan not compared."
+    },
     "label": "Letter 16, Florence, 11 August 1696",
     "transcription": [
      "transcriptions/373r.txt",
@@ -1434,7 +1593,13 @@
    },
    {
     "doc": "L17",
-    "reading_review": {"grade": "B", "by": "PR review of #3218 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-22", "note": "Cipher passages read in Italian (long ones in part): connected Italian, with stretches of code fragments or doubtful words that leave some sentences open. 236 of 261 cipher words by the key. Scan not compared."},
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #3218 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-22",
+     "note": "Cipher passages read in Italian (long ones in part): connected Italian, with stretches of code fragments or doubtful words that leave some sentences open. 236 of 261 cipher words by the key. Scan not compared."
+    },
     "label": "Letter 17, Florence, 18 August 1696",
     "transcription": [
      "transcriptions/377r.txt",
@@ -1453,7 +1618,13 @@
    },
    {
     "doc": "L18",
-    "reading_review": {"grade": "B", "by": "PR review of #3218 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-22", "note": "Cipher passages read in Italian (long ones in part): connected Italian, with stretches of code fragments or doubtful words that leave some sentences open. 94 of 102 cipher words by the key. Scan not compared."},
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #3218 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-22",
+     "note": "Cipher passages read in Italian (long ones in part): connected Italian, with stretches of code fragments or doubtful words that leave some sentences open. 94 of 102 cipher words by the key. Scan not compared."
+    },
     "label": "Letter 18, Petraia, 2 June 1696",
     "transcription": [
      "transcriptions/343r.txt",
@@ -1472,7 +1643,13 @@
    },
    {
     "doc": "L19",
-    "reading_review": {"grade": "B", "by": "PR review of #3218 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-22", "note": "Cipher passages read in Italian (long ones in part): connected Italian, with stretches of code fragments or doubtful words that leave some sentences open. 374 of 395 cipher words by the key. Scan not compared."},
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #3218 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-22",
+     "note": "Cipher passages read in Italian (long ones in part): connected Italian, with stretches of code fragments or doubtful words that leave some sentences open. 374 of 395 cipher words by the key. Scan not compared."
+    },
     "label": "Letter 19, Petraia",
     "transcription": [
      "transcriptions/339r.txt",
@@ -1493,7 +1670,13 @@
    },
    {
     "doc": "L20",
-    "reading_review": {"grade": "B", "by": "PR review of #3218 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-22", "note": "Cipher passages read in Italian (long ones in part): connected Italian, with stretches of code fragments or doubtful words that leave some sentences open. 127 of 145 cipher words by the key. Scan not compared."},
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #3218 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-22",
+     "note": "Cipher passages read in Italian (long ones in part): connected Italian, with stretches of code fragments or doubtful words that leave some sentences open. 127 of 145 cipher words by the key. Scan not compared."
+    },
     "label": "Letter 20, Florence, 8 December 1696",
     "transcription": [
      "transcriptions/443r.txt",
@@ -1513,7 +1696,13 @@
    },
    {
     "doc": "L21",
-    "reading_review": {"grade": "B", "by": "PR review of #3218 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-22", "note": "Cipher passages read in Italian (long ones in part): connected Italian, with stretches of code fragments or doubtful words that leave some sentences open. 471 of 525 cipher words by the key. Scan not compared."},
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #3218 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-22",
+     "note": "Cipher passages read in Italian (long ones in part): connected Italian, with stretches of code fragments or doubtful words that leave some sentences open. 471 of 525 cipher words by the key. Scan not compared."
+    },
     "label": "Letter 21, Florence, 13 October 1696",
     "transcription": [
      "transcriptions/388r.txt",
@@ -1536,7 +1725,13 @@
    },
    {
     "doc": "L22",
-    "reading_review": {"grade": "B", "by": "PR review of #3218 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-22", "note": "Cipher passages read in Italian (long ones in part): connected Italian, with stretches of code fragments or doubtful words that leave some sentences open. 187 of 214 cipher words by the key. Scan not compared."},
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #3218 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-22",
+     "note": "Cipher passages read in Italian (long ones in part): connected Italian, with stretches of code fragments or doubtful words that leave some sentences open. 187 of 214 cipher words by the key. Scan not compared."
+    },
     "label": "Letter 22, Ambrogiana, 20 October 1696",
     "transcription": [
      "transcriptions/403r.txt",
@@ -1556,7 +1751,13 @@
    },
    {
     "doc": "L23",
-    "reading_review": {"grade": "B", "by": "PR review of #3218 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-22", "note": "Cipher passages read in Italian (long ones in part): connected Italian, with stretches of code fragments or doubtful words that leave some sentences open. 270 of 298 cipher words by the key. Scan not compared."},
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #3218 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-22",
+     "note": "Cipher passages read in Italian (long ones in part): connected Italian, with stretches of code fragments or doubtful words that leave some sentences open. 270 of 298 cipher words by the key. Scan not compared."
+    },
     "label": "Letter 23, Florence, 18 December 1696",
     "transcription": [
      "transcriptions/448r.txt",
@@ -1578,7 +1779,13 @@
    },
    {
     "doc": "L24",
-    "reading_review": {"grade": "B", "by": "PR review of #3218 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-22", "note": "Cipher passages read in Italian (long ones in part): connected Italian, with stretches of code fragments or doubtful words that leave some sentences open. 224 of 235 cipher words by the key. Scan not compared."},
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #3218 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-22",
+     "note": "Cipher passages read in Italian (long ones in part): connected Italian, with stretches of code fragments or doubtful words that leave some sentences open. 224 of 235 cipher words by the key. Scan not compared."
+    },
     "label": "Letter 24, Florence, 3 January 1699",
     "transcription": [
      "transcriptions/538r.txt",
@@ -1599,7 +1806,13 @@
    },
    {
     "doc": "L25",
-    "reading_review": {"grade": "B", "by": "PR review of #3218 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-22", "note": "Cipher passages read in Italian (long ones in part): connected Italian, with stretches of code fragments or doubtful words that leave some sentences open. 151 of 159 cipher words by the key. Scan not compared."},
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #3218 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-22",
+     "note": "Cipher passages read in Italian (long ones in part): connected Italian, with stretches of code fragments or doubtful words that leave some sentences open. 151 of 159 cipher words by the key. Scan not compared."
+    },
     "label": "Letter 25, Undated extracts of two letters, Düsseldorf, 5 and 12 May [1696]",
     "transcription": [
      "transcriptions/344r.txt",
@@ -1618,7 +1831,13 @@
    },
    {
     "doc": "L26",
-    "reading_review": {"grade": "B", "by": "PR review of #3218 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-22", "note": "Cipher passages read in Italian (long ones in part): connected Italian, with stretches of code fragments or doubtful words that leave some sentences open. 368 of 412 cipher words by the key. Scan not compared."},
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #3218 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-22",
+     "note": "Cipher passages read in Italian (long ones in part): connected Italian, with stretches of code fragments or doubtful words that leave some sentences open. 368 of 412 cipher words by the key. Scan not compared."
+    },
     "label": "Letter 26, Undated: extracts of letters of the Elector Palatine",
     "transcription": [
      "transcriptions/329r.txt",
@@ -1640,7 +1859,13 @@
    },
    {
     "doc": "L27",
-    "reading_review": {"grade": "B", "by": "PR review of #3218 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-22", "note": "Cipher passages read in Italian (long ones in part): connected Italian, with stretches of code fragments or doubtful words that leave some sentences open. 245 of 269 cipher words by the key. Scan not compared."},
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #3218 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-22",
+     "note": "Cipher passages read in Italian (long ones in part): connected Italian, with stretches of code fragments or doubtful words that leave some sentences open. 245 of 269 cipher words by the key. Scan not compared."
+    },
     "label": "Letter 27, Undated extracts of two letters, the second dated Düsseldorf, 17 March [1696]",
     "transcription": [
      "transcriptions/324r.txt",
@@ -1660,7 +1885,13 @@
    },
    {
     "doc": "L28",
-    "reading_review": {"grade": "B", "by": "PR review of #3218 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-22", "note": "Cipher passages read in Italian (long ones in part): connected Italian, with stretches of code fragments or doubtful words that leave some sentences open. 159 of 180 cipher words by the key. Scan not compared."},
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #3218 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-22",
+     "note": "Cipher passages read in Italian (long ones in part): connected Italian, with stretches of code fragments or doubtful words that leave some sentences open. 159 of 180 cipher words by the key. Scan not compared."
+    },
     "label": "Letter 28, Undated: copy of a letter of the Elector Palatine to his sister-in-law, the widowed Princess Palatine, 14 March 1696",
     "transcription": [
      "transcriptions/325v_b.txt",
@@ -1677,8 +1908,33 @@
     "holes": 21,
     "cipher_markup": "‹›",
     "summary": "Copy of a letter of the Elector Palatine to his widowed sister-in-law, 14 March 1696: he has heard she may be engaged, or thinking of an engagement, with his cousin Prince George of Hesse-Darmstadt, urges that better matches are open to her, and asks her in strict secrecy what the business is and what her intention is. In a postscript the Electress commends herself and hopes to serve her at Düsseldorf soon."
+   },
+   {
+    "doc": "L29",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5792 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2027-01-01",
+     "note": "Read whole in Italian: a connected letter on the marriage articles, the second-marriage dowry and the security for Lizau. 184 of 188 cipher words, one of them from a note of the time; 129, 158, seguire and the last sottoscritti are open. Scan not compared."
+    },
+    "label": "Letter 29, Florence, 19 May 1696 (Codex 531)",
+    "transcription": [
+     "transcriptions/531_39r.txt",
+     "transcriptions/531_39v.txt"
+    ],
+    "decryption": "decryption/letter_29.txt",
+    "reading": "reading/letter_29.md",
+    "translation": "reading/letter_29_en.md",
+    "language": "it",
+    "state": "read",
+    "read_share": 0.979,
+    "cipher_words": 188,
+    "holes": 4,
+    "cipher_markup": "‹›",
+    "summary": "The articles signed by Montauti and Lizzau have come and match those Cosimo signed. He answers the Princess's wishes on the dowry for the daughters of second-born sons, is glad that she thinks of future sons of the marriage for the half of her property she can leave by will, and has sent his decision on raising the 20,000 florins for her daughter of the first marriage. Lizzau may have a merchant of Germany as security for what he was promised, if the payment waits until the marriage is consummated."
    }
   ],
-  "notes": "Counts by one strict rule (fraction_read_source). The looser count of the earlier package (words minus codes and doubtful words) is in NOTES.md beside it. Counts of letters 18, 19 and 27 include words written over the figures at the time, and those of 18, 19 and 25 include 13 figures or dots confirmed by a person (recount_2026-12-30/). By the key alone, as filed, they are 94 of 102 (18), 374 of 395 (19), 151 of 159 (25) and 245 of 269 (27); by the key alone with the confirmed figures, 97 of 102, 378 of 393 and 153 of 154. The transcriptions, the division and COUNTS.json keep the filed figures."
+  "notes": "Counts by one strict rule (fraction_read_source). The looser count of the earlier package (words minus codes and doubtful words) is in NOTES.md beside it. Counts of letters 18, 19 and 27 include words written over the figures at the time, and those of 18, 19 and 25 include 13 figures or dots confirmed by a person (recount_2026-12-30/). By the key alone, as filed, they are 94 of 102 (18), 374 of 395 (19), 151 of 159 (25) and 245 of 269 (27); by the key alone with the confirmed figures, 97 of 102, 378 of 393 and 153 of 154. The transcriptions, the division and COUNTS.json keep the filed figures. Letter 29 was added on 1 Jan 2027; the validation above and scripts/ cover letters 1-28."
  }
 }
