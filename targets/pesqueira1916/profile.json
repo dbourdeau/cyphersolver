@@ -101,10 +101,11 @@
   "human_role": "Craig Vander Galien directed the work and takes responsibility for the submission.",
   "models": [
    "OpenAI Codex (sign transcription, key fitting, readings and translations)",
-   "Anthropic Claude (checks against the images, regrouping by key, hole counts)"
+   "Anthropic Claude (checks against the images, regrouping by key, hole counts)",
+   "Gemini (Google Antigravity)"
   ],
   "first_date": "2026-12-11",
-  "last_date": "2026-12-11"
+  "last_date": "2027-01-01"
  },
  "solution": [
   {
@@ -138,7 +139,8 @@
   },
   {"date": "2026-12-11", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 167 tokens, 47 types, es-modern order 4: reading -2.316 per letter; random keys -6.499 (z 8.0); key annealed onto shuffled ciphertext best -2.741 (mean -2.925, z 5.0); annealer on the real text -2.517. Verdict: pass.", "result": "worked"},
   {"date": "2026-12-11", "kind": "verification", "what": "Write-up check (11 Dec 2026): read the UNM collection record cited in NOTES (item 504, fetched by script): rights stay with FAPECFT and the digital surrogates are licensed CC BY-NC-ND 4.0, so no crop of the scans was published; compared the contributor's hole count (25 of 30 words) with the repository replay (27 of 30 words exact, 165 of 167 groups) and found the difference to be the two fourth-row words counted as holes; built the page's decoding figure from key.tsv and the word audit of 5759.", "result": "worked"},
-  {"date": "2026-12-15", "kind": "verification", "what": "Second-reader comparison of both telegrams with the images (Brice Dudout, a maintainer, with Claude drafting, issue 2455), images first: all other groups agree; treimta (11 = m) and gonzalet (plain 18) confirmed as slips by human shape plates (controls right), existenca by one AI reader; they stay holes. The proposed probable words elemento and motivo (fourth CEED row, 1-in-26 coincidence argument) are recorded in NOTES, not counted; 25/30 unchanged. Image not re-opened here.", "result": "worked", "technique": ["other"]}
+  {"date": "2026-12-15", "kind": "verification", "what": "Second-reader comparison of both telegrams with the images (Brice Dudout, a maintainer, with Claude drafting, issue 2455), images first: all other groups agree; treimta (11 = m) and gonzalet (plain 18) confirmed as slips by human shape plates (controls right), existenca by one AI reader; they stay holes. The proposed probable words elemento and motivo (fourth CEED row, 1-in-26 coincidence argument) are recorded in NOTES, not counted; 25/30 unchanged. Image not re-opened here.", "result": "worked", "technique": ["other"]},
+  {"date": "2027-01-01", "kind": "verification", "technique": ["manual reconstruction", "key matching"], "what": "Independent blind verification of both telegrams from 300-DPI renders of UNM item 505 (pp. 29-31) and item 507 (p. 2), frozen blind before reading repository files: 166/167 exact match (78/78 in 5770; 88/89 in 5759). Only visual difference is 5759 f.29 L2#1 (pos 3), read as crossed 75 rather than 25 (both decode to a under CEED). Confirmed slips treimta (11), existenca (missing i), gonzalet (18), and fourth-row signs 80 and 90. Verified all 100 CEED rows, literal decodes, word/hole counts (25/30 = 0.8333), and 5/5 frozen/SHA256SUMS against git HEAD (LF); reran docs/_replay.py --check (reproduces; 0 unmarked) and docs/_validate.py (es-modern, -2.316, pass). AI-assisted (Gemini, Google Antigravity); no human sign check claimed.", "result": "worked"}
  ],
  "outcome": {"validation": {"date": "2026-12-11", "model": "es-modern", "file": "validation.tsv", "tokens": 167, "types": 47, "tokens_per_type": 3.55, "score": -2.316, "nulls": {"random keys": {"n": 200, "mean": -6.499, "sd": 0.525, "max": -5.105, "z": 8.0, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -2.925, "sd": 0.121, "max": -2.741, "z": 5.0, "p": 0.1429}}, "power": -2.517, "verdict": "pass", "notes": "claimed per-occurrence score -2.316; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -2.517"}, 
   "class": "read in part",
@@ -154,7 +156,7 @@
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
   "fraction_read_source": "25 of 30 cipher words read, 5 holes, counted per telegram from the word audits by replay.py (each word once; a bracketed word is a hole). Losses of unknown extent are listed in NOTES.md and not counted.",
-  "verification": ["key confirms", "matched control", "statistical test"],
+  "verification": ["key confirms", "matched control", "statistical test", "independent verification"],
   "key_evidence": "Fitted to 5759 and held out on 5770 (78 signs, 0 of 199 shuffles). The fourth row (signs 79–99) occurs twice in training and not in the reserve, so its start (D) is weak; the two words that need it are counted as holes. 00 has no value.",
   "provenance": "contributed",
   "credits": [
@@ -164,7 +166,8 @@
     "date": "2026-12-11",
     "note": "Craig Vander Galien directed the AI-assisted transcriptions, readings and translations."
    },
-   {"who": "dudout", "role": "verification", "note": "Transcription comparison and decode with the published key, images first; the slips treimta and gonzalet confirmed by a human reader on shape plates with control questions (Claude for Brice Dudout).", "date": "2026-12-15", "source": "https://github.com/dbourdeau/cyphersolver/issues/2455"}
+   {"who": "dudout", "role": "verification", "note": "Transcription comparison and decode with the published key, images first; the slips treimta and gonzalet confirmed by a human reader on shape plates with control questions (Claude for Brice Dudout).", "date": "2026-12-15", "source": "https://github.com/dbourdeau/cyphersolver/issues/2455"},
+   {"who": "kubafracek", "role": "verification", "date": "2027-01-01", "note": "Independent blind transcription and token-by-token image verification of both telegrams (UNM 505 pp. 29-31 and UNM 507 p. 2, 300 DPI), key/frozen hash checks, and replay/validation reruns, with Gemini (Google Antigravity); no human sign check claimed."}
   ],
   "texts": [
    {
