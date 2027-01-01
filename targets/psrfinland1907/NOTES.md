@@ -54,6 +54,10 @@ None found. Our catalogue check of 21 December 2026 found nothing on this strip.
 - *на[я]*, *арт[и]ллер.*, *Алексее[в]*, *роты* (twice), *Мышен[ин]ский*, *полк[а]*, *Або*, *Алекс[а]н...*, *Елиз[а]ветинская*, *линия* - blocker: no-key-material; the key gives another letter, or a letter is missing, and no second copy is known
 - one line under *Манди*, about five fractions - blocker: illegible; struck out heavily
 
+## The same people in another cipher
+
+Compared on 1 January 2027: slips 108 and 131 of `../srslips1907` (same folder, letter-swap cipher, key by Brice Dudout) name a shoemaker Mannike, a poste restante contact Brand, and Kopysov, Bagenski and Bogdanov in regiment 9, which is 2 by that cipher's figure key. Here: Мянике, Брандт, Копюсов, Богенский, Богданов. The names there are probable readings but for Bogdanov, who stands in another company. Spellings differ, so no count changes.
+
 ## Escalation
 
 - [x] siblings: srslips1907, psrarmylist1907, psrnotebook1907, psrletter1908, psrodessa1912 and psrtransport1911 have other systems. Catalogue 11848 has numerators up to 20, so this keyword cannot read it.
