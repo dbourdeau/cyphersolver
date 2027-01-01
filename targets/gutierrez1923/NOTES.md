@@ -53,3 +53,12 @@ python docs/_validate.py gutierrez1923
 ## Credit and AI disclosure
 
 Daniel Bourdeau with Codex identified the sources in [#2206](https://github.com/dbourdeau/cyphersolver/pull/2206). Prabal Gupta and impossiblebearclaw established earlier examples of this family in Mexican telegrams. Craig Vander Galien directed the work and reviewed the reading. Google Gemini transcribed the images and recovered the key. OpenAI Codex reviewed the figures, key and reading internally and prepared the edition and translation. The model review is internal. The maintainer assigns the reading grade.
+
+## Independent verification (1 January 2027)
+
+Jakub Frąckiewicz (`kubafracek`) with Gemini (Google Antigravity) ran an independent blind verification from the primary UNM FAPECFT item 6695 scan (PDF SHA-256 `87cd8e998e3c30795a946eb00b890e27c1c3a45d83745ed7a3898f751b1cecb2`, pp. 47–49, fols. 41–43) rendered at 300 DPI before inspecting repository transcription, key, or reading files. No human sign check is claimed.
+
+- **Blind transcription:** All 173 two-digit groups (46 distinct pairs: 58 tokens / 19 types in band 1, 99 / 18 in band 2, 16 / 9 in band 3, 0 in band 4) and all intervening clear spans matched `8437/transcription.txt` with 0 discrepancies across the three identical typed impressions (including the typed closing *Afectuosmmente.* and the omitted period after `02` at the end of line 10).
+- **Key and solver:** All 100 rows of `key.tsv` match forward A–Z wraps with row heads `RBG-` (band 4, `79`–`00`, unattested). `fit.py` reproduced unique `RBG-` recovery across all 17,576 settings on all 173 pairs, on runs 1–2 (67 pairs), on runs 3–4 (106 pairs), and with both occurrences of *Coahuila* removed (157 pairs).
+- **Replay and validation:** `docs/_replay.py gutierrez1923 --check` reproduced 27/27 words and 173/173 units (100.0%, 0 marked, 0 unmarked, 0 unread). `docs/_validate.py gutierrez1923` reproduced `es-modern` order-4 score `-2.052` (random keys `-6.463`, z `10.1`, p `0.005`; shuffled refit `-3.046`, z `10.1`, p `0.1429`; annealer `-2.756`; verdict `pass`).
+- **Checksums:** In `SHA256SUMS.txt`, 12 of 13 contributor files matched their recorded digests verbatim; `profile.json` already diverged prior to this verification because `reading_review` was added on 14 December 2026 without regenerating `SHA256SUMS.txt` (leaving `replay.py`'s direct checksum assertion failing on `profile.json` after its 27/27 word and `validation.tsv` checks pass). `SHA256SUMS.txt` was left untouched.
