@@ -1,0 +1,187 @@
+{
+ "schema_version": 1,
+ "target": "tassis1568",
+ "title": "Johan Baptista de Tassis to the Duke of Alba, Bensberg, 25 June 1568: the letter that William of Orange intercepted",
+ "documents": [
+  {
+   "id": "1568-06-25",
+   "read": "read",
+   "shelfmark": "Hessisches Staatsarchiv Marburg, Best. 3 II, Nassau-Niederlande, Korr. 1568, ff. 182r-183r (WVO 1217)",
+   "date": "25 Jun 1568",
+   "year": 1568,
+   "country": "Spain",
+   "route": "Bensberg -> Brussels",
+   "language": "French",
+   "pages": 3,
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 109,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://resources.huygens.knaw.nl/wvo/app/brief?nr=1217",
+    "image_quality": "fair",
+    "notes": "Two copies from the scans by the contributor's AI agents, the second without key or text; all 109 signs the same, one doubt (49 or 40). The scan was not opened in the review: the server could not be reached."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic",
+   "nomenclator"
+  ],
+  "summary": "Signs for letters, several for the common ones, signs without meaning, and single signs for whole words (que, et, Prince).",
+  "symbol_kind": "letters and symbols",
+  "distinct_symbols": 27,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true
+  },
+  "nulls": {
+   "present": true
+  },
+  "key_order": "random",
+  "word_division": "none"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "found": "not found",
+   "used": false,
+   "where": "No decipherment and no print found. Orange sent the copy to Hesse because his people could not read the signs."
+  },
+  "attack": "ciphertext-only",
+  "inputs": [
+   "images",
+   "cleartext context"
+  ],
+  "human_role": "Jacob Houtrouw directed the work of an AI agent. No person has checked the signs or the reading.",
+  "models": [
+   "contributor's AI agent (named in the issue)"
+  ],
+  "first_date": "2026-12-30",
+  "last_date": "2026-12-31"
+ },
+ "solution": [
+  {
+   "date": "2026-12-31",
+   "kind": "prediction",
+   "what": "A plan with a first program and a forecast of 70% was written down. The program found no French.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "solver",
+   "what": "A second program that allows nulls and whole words, with a model of French letters of the time.",
+   "result": "worked",
+   "technique": [
+    "language-model scoring",
+    "automated search (unspecified)"
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "control",
+   "what": "The five signs held back read \"dict Prince\".",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "control",
+   "what": "Twelve French passages of the same length: at least 90% of the letters right; the same signs in shuffled order give no French.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "verification",
+   "what": "All 109 signs were put through the key: the contributor's text comes out, and the group held back gives \"dict Prince\". The article of Monique Weis on Alba and the Duke of Cleves in 1568 (Bulletin de la Commission royale d'histoire, 2005) was searched: it names Tassis but not this letter.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "A program with a model of French letters of the 1560s and 1570s; the whole words from the sense.",
+  "key_file": [
+   "key.tsv"
+  ],
+  "contribution": [
+   "key recovered",
+   "transcription"
+  ],
+  "fraction_read": 0.931,
+  "fraction_read_unit": "words",
+  "fraction_read_method": "measured",
+  "fraction_read_source": "27 of 29 cipher words (replay.tsv; holes in square brackets in reading.md).",
+  "verification": [
+   "key confirms",
+   "historical consistency"
+  ],
+  "validation": {
+   "date": "2026-12-31",
+   "verdict": "pass",
+   "notes": "The group of five signs further down was in no run; the key gives \"dict Prince\" there, which fits the sentence. Four of seven settings of the program give this reading, three a near one (contributor's figures)."
+  },
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "houtrouw",
+    "role": "new cipher with solution",
+    "date": "2026-12-31",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5741",
+    "note": "Jacob Houtrouw (writing as Jake Tschakka), with an AI agent: transcription, key, reading and translation."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "49",
+    "blocker": "no-key-material",
+    "detail": "a place or a person; Brussels, Audience 246, was not seen"
+   },
+   {
+    "item": "the b of *Dilenburch*",
+    "blocker": "illegible",
+    "detail": "a wiped spot in the copy"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "1568-06-25",
+    "label": "Bensberg, 25 June 1568",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "state": "read",
+    "language": "fr",
+    "cipher_words": 29,
+    "holes": 2,
+    "read_share": 0.931,
+    "floor_used": true,
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5741 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-31",
+     "note": "The cipher words fill the gaps of the clear French letter. No person has checked it."
+    },
+    "summary": "Tassis's man has come back from Siegen: the Prince had just arrived at Dillenburg, and six hundred Walloons were about to march to Friesland."
+   }
+  ],
+  "first_break": true
+ }
+}

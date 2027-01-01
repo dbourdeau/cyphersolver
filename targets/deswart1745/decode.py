@@ -13,7 +13,7 @@ Output: number=value; [?] = no value; "..." = written in clear.
 import csv, pathlib, re, sys
 
 HERE = pathlib.Path(__file__).resolve().parent
-LETTERS = ['1745sep', '1745oct', '1746jan', '1746apr', '1747apr', '1747aug', '1747nov', '1747dec', '1748apr']
+LETTERS = ['1745sep', '1745oct', '1746jan', '1746apr', '1747apr', '1747aug', '1747nov', '1747dec', '1748apr', '1749jan', '1750feb', '1750mar', '1750apr', '1751jan']
 GROUP = re.compile(r'(\d+[-^ov/]?)(?:\+([a-z]+))?')
 
 

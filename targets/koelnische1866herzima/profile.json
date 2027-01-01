@@ -1,0 +1,281 @@
+{
+ "schema_version": 1,
+ "target": "koelnische1866herzima",
+ "title": "Kölnische Zeitung, 15 June and 7 August 1866: August to \"Herzima\" in a letter cipher",
+ "documents": [
+  {
+   "id": "1866-06-15",
+   "read": "read",
+   "shelfmark": "Kölnische Zeitung (Cologne), 15 June 1866, p. 6 (ULB Bonn, zeitpunkt.nrw)",
+   "year": 1866,
+   "date": "15 June 1866",
+   "country": "Germany",
+   "route": "private notice; see NOTES.md",
+   "language": "German",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment printed with the notice, and none found elsewhere (contributor's search, 31 December 2026)."
+   },
+   "length": {
+    "tokens": 131,
+    "distinct": 21,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription_1866-06-15.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://zeitpunkt.nrw/i3f/v21/9471725/4260,6380,860,360/full/0/default.jpg",
+    "image_quality": "good",
+    "notes": "Copied twice by AI agents of the contributor, the second without key or text (issue #5708). The review opened both scans and compared them: no difference. The first letter of \"clioau\" looks like c or a weak e; the word is a hole either way."
+   }
+  },
+  {
+   "id": "1866-08-07",
+   "read": "read in part",
+   "shelfmark": "Kölnische Zeitung (Cologne), 7 August 1866, p. 6 (ULB Bonn, zeitpunkt.nrw)",
+   "year": 1866,
+   "date": "7 August 1866",
+   "country": "Germany",
+   "route": "private notice; see NOTES.md",
+   "language": "German",
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment printed with the notice, and none found elsewhere (contributor's search, 31 December 2026)."
+   },
+   "length": {
+    "tokens": 44,
+    "distinct": 19,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription_1866-08-07.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://zeitpunkt.nrw/i3f/v21/9488471/4180,6500,860,420/full/0/default.jpg",
+    "image_quality": "good",
+    "notes": "Copied twice by AI agents of the contributor, the second without key or text (issue #5708). The review opened both scans and compared them: no difference. The first letter of \"clioau\" looks like c or a weak e; the word is a hole either way."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "One letter for one letter, in a mixed order with no visible rule. The words are kept apart.",
+  "symbol_kind": "letters",
+  "distinct_symbols": 21,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "random",
+  "word_division": "kept",
+  "doubled_letters": "written twice"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "The contributor found no reading in this repository, on Klaus Schmeh's blog or by web search (31 December 2026). The review searched the repository and the web briefly and found none.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Jacob Houtrouw set the task and sent the result; AI agents searched, copied, solved and wrote it up. No person has compared the reading with the scan.",
+  "tools": [
+   "search of machine text of newspapers (contributor)",
+   "hill-climbing and ordered-alphabet searches (contributor)",
+   "decode.py (this folder)",
+   "docs/_replay.py"
+  ],
+  "models": [
+   "Claude Opus 5.6 (contributor, as stated in issue #5708)",
+   "AI agent (review for the maintainers)"
+  ],
+  "first_date": "2026-12-31",
+  "last_date": "2026-12-31"
+ },
+ "solution": [
+  {
+   "date": "2026-12-31",
+   "kind": "literature search",
+   "what": "Search of the machine text of newspapers found the notices (contributor, issue #5708).",
+   "result": "worked",
+   "technique": [
+    "exhaustive search"
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "transcription",
+   "what": "Copied twice from the scans by AI agents of the contributor. The review opened both scans and compared them: no difference. The first letter of \"clioau\" looks like c or a weak e; the word is a hole either way.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "hypothesis",
+   "what": "Key found by the contributor from the cipher text alone (issue #5708, \"How the key was obtained\"; quoted in NOTES.md). The solver runs were not repeated by the review.",
+   "result": "worked",
+   "technique": [
+    "hill climbing"
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "verification",
+   "what": "The key was typed again from the issue and applied by script to every printed sign; decode.py --check and docs/_replay.py: 35 of 40 cipher words exactly as the key gives them, every other word marked.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Statistical validation (docs/_validate.py): 174 tokens, 21 types, de-modern order 4: reading -3.084 per letter; random keys -7.22 (z 9.4); key annealed onto shuffled ciphertext best -4.484 (mean -4.632, z 9.0); annealer on the real text -3.635. Verdict: pass.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "first_break": true,
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "Key found from the cipher text alone (contributor).",
+  "key_evidence": "35 of 40 cipher words give German with the key. ",
+  "key_file": [
+   "key.tsv"
+  ],
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 0.875,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "35 of 40 cipher words match the key (decode.py --check).",
+  "verification": [
+   "key confirms",
+   "statistical test",
+   "statistical test"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "houtrouw",
+    "role": "new cipher with solution",
+    "date": "2026-12-31",
+    "note": "Jacob Houtrouw (writing as Jake Tschakka), with Claude Opus 5.6: search, transcription, key, reading and translation (issue #5708).",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5708"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "[M]atild, r[u]hig (15 June), [A]n and Munst[e]r (7 August): 4 words",
+    "blocker": "needs-physical-access",
+    "detail": "c and e are mixed up in the first two, a letter is missing in Munster and \"Ab\" does not give \"An\"; only the manuscript could show who made the slip"
+   },
+   {
+    "item": "gc. (7 August): 1 word",
+    "blocker": "too-short",
+    "detail": "g stands only here; \"bis 9 c.\" (until the 9th of this month) is possible but cannot be shown"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "1866-06-15",
+    "label": "Kölnische Zeitung (Cologne), 15 June 1866, p. 6",
+    "transcription": "transcription_1866-06-15.txt",
+    "decryption": "decryption_1866-06-15.txt",
+    "reading": "reading_1866-06-15.md",
+    "translation": "translation_1866-06-15.md",
+    "language": "de",
+    "state": "read",
+    "read_share": 0.9259,
+    "cipher_words": 27,
+    "holes": 2,
+    "floor_used": true,
+    "summary": "Rr. — Herzima, thanks for three letters. I am not sending letters through Matild. Take comfort, I am not coming to Telgte before autumn. I am well, calm, hard-working. A thousand kisses. Your August.",
+    "note": "25 of 27 cipher words exactly as the key gives them.",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #5708 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-31",
+     "note": "coherent, two misprints, clipped spelling"
+    }
+   },
+   {
+    "doc": "1866-08-07",
+    "label": "Kölnische Zeitung (Cologne), 7 August 1866, p. 6",
+    "transcription": "transcription_1866-08-07.txt",
+    "decryption": "decryption_1866-08-07.txt",
+    "reading": "reading_1866-08-07.md",
+    "translation": "translation_1866-08-07.md",
+    "language": "de",
+    "state": "read in part",
+    "read_share": 0.7692,
+    "cipher_words": 13,
+    "holes": 3,
+    "floor_used": false,
+    "summary": "To Herzima. I am in Münster until [..]. If all goes well, come. Your A.",
+    "note": "10 of 13 cipher words exactly as the key gives them.",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #5708 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-31",
+     "note": "coherent, but three of 13 words open"
+    }
+   }
+  ],
+  "validation": {
+   "date": "2026-12-31",
+   "model": "de-modern",
+   "file": "validation.tsv",
+   "tokens": 174,
+   "types": 21,
+   "tokens_per_type": 8.29,
+   "score": -3.084,
+   "nulls": {
+    "random keys": {
+     "n": 200,
+     "mean": -7.22,
+     "sd": 0.442,
+     "max": -6.092,
+     "z": 9.4,
+     "p": 0.005
+    },
+    "shuffled refit": {
+     "n": 6,
+     "mean": -4.632,
+     "sd": 0.171,
+     "max": -4.484,
+     "z": 9.0,
+     "p": 0.1429
+    }
+   },
+   "power": -3.635,
+   "verdict": "pass",
+   "notes": "claimed per-occurrence score -3.084; polyphony 0.0; 1 unread tokens left out; annealer on the real text from random keys reached -3.635"
+  }
+ }
+}

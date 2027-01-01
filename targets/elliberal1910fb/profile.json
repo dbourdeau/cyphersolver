@@ -1,0 +1,163 @@
+{
+ "schema_version": 1,
+ "target": "elliberal1910fb",
+ "title": "F. B. to M. G., private notice in El Liberal, Madrid, 16 August 1910",
+ "documents": [
+  {
+   "id": "1910-08-16",
+   "read": "not read",
+   "shelfmark": "El Liberal (Madrid), 16 August 1910, p. 4, first column; Biblioteca Nacional de España, Hemeroteca Digital",
+   "date": "16 Aug 1910",
+   "year": 1910,
+   "country": "Spain",
+   "route": "Madrid, in a newspaper",
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 84,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://hemerotecadigital.bne.es/hd/es/viewer?id=9a65dac3-9c7b-45cc-8e86-78afcaca23e0&page=4",
+    "image_quality": "poor",
+    "notes": "Copied by the contributor's AI agent from the library's viewer and corrected on 31 December 2026. The letters are about ten pixels high; 8 and 9, 0 and 6 are hard to tell apart."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "Vowels and a few consonants are written as digits (9 a, 8 e, 7 i, 6 o and u, 1 s, 0 d) and n as x; the other letters stay as they are.",
+  "symbol_kind": "digits and letters",
+  "distinct_symbols": 17,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "random",
+  "word_division": "kept"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "found": "not found",
+   "used": false,
+   "where": "None found."
+  },
+  "attack": "ciphertext-only",
+  "inputs": [
+   "images",
+   "cleartext context"
+  ],
+  "human_role": "Carlos Ortega directed the work of an AI agent. No person has checked the signs or the reading.",
+  "models": [
+   "contributor's AI agent (named in the issue)"
+  ],
+  "first_date": "2026-12-30",
+  "last_date": "2026-12-31"
+ },
+ "solution": [
+  {
+   "date": "2026-12-31",
+   "kind": "hypothesis",
+   "what": "Digits for vowels and a few consonants, from enseguida, triste, sin.",
+   "result": "worked",
+   "technique": [
+    "repeat/pattern analysis"
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "control",
+   "what": "Rest of the notice: 44% against 32% for the best of 1000 random keys.",
+   "result": "partial",
+   "technique": [
+    "statistical test"
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "verification",
+   "what": "The key was applied to the corrected copy: five of the 14 words come out exactly (*paradero, enseguida, triste, sin, de*).",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "not read",
+  "key": "partial",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "The values come from line 3 and the start of line 4: enseguida, triste, sin, noticias.",
+  "key_evidence": "Applied to the rest of the notice, the key puts 44% of the letters into words of three letters or more; the best of 1000 random keys gives 32% (contributor's test; he had seen the rest while copying).",
+  "key_file": [
+   "key.tsv"
+  ],
+  "contribution": [
+   "key recovered",
+   "transcription"
+  ],
+  "fraction_read": 0.3571,
+  "fraction_read_unit": "words",
+  "fraction_read_method": "measured",
+  "fraction_read_source": "5 of 14 cipher words (replay.tsv; holes in square brackets in reading.md).",
+  "verification": [
+   "statistical test"
+  ],
+  "validation": {
+   "date": "2026-12-31",
+   "verdict": "weak",
+   "notes": "One short notice, much misprinted. The test is weak, and 2 = m is not tested."
+  },
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "coforfe",
+    "role": "new cipher with solution",
+    "date": "2026-12-31",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5651",
+    "note": "Carlos Ortega (coforfe), with an AI agent: find, transcription, key and reading."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "nine words with a misprint, a guess or no reading",
+    "blocker": "illegible",
+    "detail": "the scan is coarse; the paper itself or a better image could settle some"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "1910-08-16",
+    "label": "16 August 1910",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "state": "decoded, not read",
+    "language": "es",
+    "cipher_words": 14,
+    "holes": 9,
+    "read_share": 0.3571,
+    "summary": "Important news; the other is to say where he or she is. Sad without news."
+   }
+  ],
+  "first_break": true
+ }
+}

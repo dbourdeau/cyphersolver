@@ -1,13 +1,74 @@
-# J. van Malen to his brother Van Malen de Bautersem (catalogue 2532)
+# malen1615: Jean-Baptiste van Male, London, to his brother Abraham: two letters partly in cipher, 1615
+
+Status: **read**
+Key state: recovered
+Method: key recovered from ciphertext-only.
+
+Catalogue: 2532. Until now this entry had the drost of Steenbergen as the writer. The writer is Jean-Baptiste van Male, agent of the Archdukes in London, and the recipient his brother Abraham, drost of Steenbergen; the identification is Mark Vladimir Prizmic's ([preprint](https://zenodo.org/records/24182494)). The folder keeps its name. The new files end in `_full`; those of November 2026 keep their names, among them `key_frozen.tsv`. No scans are in the repository.
+
+- Letter 1, 28 December, no year, Gelders Archief, Arnhem, 0372 Huis Ammerzoden, inv. 52, scans 1-3: 159 of 167 cipher words, read
+- Letter 2, 21 October 1615, Gelders Archief, Arnhem, 0372 Huis Ammerzoden, inv. 52, scans 5-7: 92 of 93 cipher words, read
+
+251 of 260 cipher words (96.5%), 1245 signs. A word with a supplied, corrected or doubtful letter is a hole.
+
+## The key
+
+`key_full.tsv`: the 23 signs of `key.tsv` and two more. B, like the v but with curled arms and no bar on top, is w (*Wesel, wel, wachten, wonder*). J, a long slanting stroke between two short ones, is z (*voz, demanderez*).
+
+## What changes in letter 1
+
+60 and 59 do not let themselves be *couyonner* (made fools of), not *couronner* (crowned), by 68. The town is Wesel, not Rees. *Anhot* is Anholt and *chieges* are sieges; the spelling is his. The two heavy signs taken for codes in November are a blot and a crossing-out.
+
+## The code numbers
+
+59, 60 and 68 are open. The contributor suggests the King of Spain for 59 ("sa Mageste 59", with an ambassador) and the Dutch States for 68. Suggestions only.
+
+## Dates
+
+Letter 2 is dated 21 October 1615, but says that the brother's letter came "le 27e". That fits only with two calendars, or if 27 is a wrong reading of the clear script. Letter 1 has no year; the contributor thinks of December 1614.
+
+## Checked in the review (31 December 2026)
+
+The key with the two new signs was applied to the new copy: the output is the contributor's on every line. The code numbers count as holes; without them letter 1 has 159 of 163 and letter 2 all 92. `python decode.py` applies `key_full.tsv` to `transcription_full.txt`; `docs/_replay.py` compares the result with the reading.
+
+Not checked: the scans, so his changes to the first copy stand as his readings; the calendar of Venetian papers that he quotes. No person has checked the signs or the reading.
+
+## Transcription doubts
+
+- *fai[c]t*, *differen[t] [n]e*, *d'[a]rmes* (letter 1, foot of page 1) - read: holes; checked: image (contributor), decode; evidence: too faint
+- the single w of *Wesel* (letter 1) - read: w; checked: image (contributor), decode; evidence: it could be the v with its bar left out
+
+## Remaining gaps
+
+- the code numbers 59, 60 and 68 - blocker: open-codes; five places
+- four faint signs - blocker: illegible; foot of page 1 of letter 1
+- year of letter 1 - blocker: workable; the news in the letter against dated events
+
+## Escalation
+
+- [x] siblings: all scans of inv. 52
+- [x] clear-pages: the clear script read by the contributor
+- [x] known-keys: none known
+- [x] print: Prizmic's preprint; no edition found
+- [x] key-rebuild: 25 signs
+- [x] retry: both letters copied and read again
+
+## Credit
+
+jairemanuels, with an AI agent: new copies of both letters, two signs added to the key, the full reading and the translation. Issue [#5686](https://github.com/dbourdeau/cyphersolver/issues/5686), CC BY 4.0.
+
+## Earlier record
+
+The notes of 12 to 24 November 2026, kept as written. They have writer and recipient the wrong way round, and the readings named under "What changes in letter 1" are out of date.
 
 Gelders Archief (Arnhem), 0372 Huis Ammerzoden, inv. nr. 52: two letters, 8 scans (NL-AhGldA_0372_52-0001 to -0008).
 Permalink: https://proxy.archieven.nl/0/69A9B00BC5F844C596AD986F5A60678C (archieven.nl viewer). No scans in git.
 
-Status: in progress (not yet written up). Letter 1 read in part, letter 2 decoded, not read (12-13 Nov 2026); the
+Status then: in progress (not yet written up). Letter 1 read in part, letter 2 decoded, not read (12-13 Nov 2026); the
 Dutch passages of letter 2 are not transcribed and escalation steps remain open (see the end of this file).
 Next step (24 Nov 2026 write-up pass, no page): transcribe the Dutch cipher passages of letter 2 (scans 5-6, archieven.nl tiles) in two passes and read them with key.tsv.
 
-## Documents
+### Documents
 
 | doc | scans | date | language | cipher | state |
 |---|---|---|---|---|---|
@@ -16,7 +77,7 @@ Next step (24 Nov 2026 write-up pass, no page): transcribe the Dutch cipher pass
 
 The two letters have the same writer, the same recipient and the same key, so they go in one target folder.
 
-## System
+### System
 
 Letters are replaced by invented signs (Greek-like letters and figure-like signs), with a few homophones. Word breaks
 are mostly kept. We found 23 signs: a L; b F, U; c W; d Z; e D, O; f N; g M (two joined o's); h Q; i/j P;
@@ -26,7 +87,7 @@ Some numbers are written as figures inside the cipher: 3 distinct numbers with 4
 or powers and are not identified (`de la mageste 59`, `l'ambassadeur de 59`). Letter 1 has 781 cipher signs
 (5 unread, 2 `&`), letter 2 so far 179 (`scripts/signs.py`).
 
-## Key source
+### Key source
 
 There is no key, no gloss and no clear copy on any of the 8 scans. We found the key ciphertext-only on letter 1,
 p. 2. The clear word `Monsieur` comes before a 12-sign word with the pattern of `lambassadeur`: one sign at
@@ -35,13 +96,13 @@ positions 2, 5 and 8, and a doubled sign at 6-7. That gave a, s, d, e, u, r, m a
 `key_frozen.tsv` has 23 entries, one per sign, under two comment lines; `key.tsv` is the same file, because no value
 was changed after the freeze.
 
-## Held-out test
+### Held-out test
 
 See `heldout.md`. Letter 1 pp. 1 and 3 and the first eight cipher lines of letter 2 were transcribed after the
 freeze. With the frozen key, 54 of their 58 words come out as French words that fit the context. One is wrong
 (`voy` for `vos`) and 3 are holes from faint signs, so 54 of the 55 legible words (98%) decrypt correctly.
 
-## Transcription
+### Transcription
 
 Pass 1 of p. 2 (`transcription_malen1_pass1.txt`) was made from 1.5x crops before any value was tried. It merged the
 straight and the cursive x, the two hooks, and the single o and the joined oo. Pass 2 (`transcription_malen1_pass2.txt`,
@@ -49,7 +110,7 @@ reconciled as `transcription_malen1.txt`) separates them by shape on fresh 1.5x-
 the first key hypothesis, so that separation is not blind. Pages 1 and 3 have one pass only. An independent blind
 transcription is still needed.
 
-## Reading (letter 1)
+### Reading (letter 1)
 
 The reading is in `reading_malen1.md` and the English in `translation_malen1.md`. `scripts/check_marks.py` rebuilds
 the decryptions from the transcriptions and the frozen key and checks that every departure is marked: PASS.
@@ -72,7 +133,7 @@ the Spanish ambassador, and a safe-conduct and letters of recommendation. The da
 Xbre": the place name is in cipher and decrypts as `londres`. No historian has checked this reading, and we do not
 date the letter more closely here.
 
-## Letter 2
+### Letter 2
 
 Only the first eight cipher lines (scan 5, the French opening) are transcribed, in one pass from 1x crops, and
 decrypted: "... laquelle j'ay communicque a monsieur l'ambassadeur de 59, qui a este aussi fort aise d'avoir vo{y/s}
@@ -81,7 +142,7 @@ nouvelles. Voire il promet de luy bailler ... jours". `reading_malen2_partial.md
 a reading. The Dutch cipher passages (lower on scan 5 and on scan 6) are not transcribed. A first look at them shows
 Dutch words (`dat`, `hem adviseren dat hy`), so the same key applies.
 
-## Decrypt audit, 16 Nov 2026
+### Decrypt audit, 16 Nov 2026
 
 The decrypt audit (`research/decrypt_audit/`) re-applied `key.tsv` to the transcriptions and compared the result with
 the published texts. It reported 51 of 229 words departing (letter 1: 45 of 197; letter 2: 6 of 32), with the commonest
@@ -122,7 +183,7 @@ hole rate 0.068 before, 0.070 after; explicit holes 0.833 (55/66) before, 0.843 
 is counted as text). With the audit script's later change (line labels skipped) it reports 8 of 162 words departing
 for letter 1, one unmarked gap, which is clear script (`<sans>`, `<Et m'a>`) run through the key.
 
-## Remaining gaps
+### Remaining gaps
 
 - Letter 2 Dutch passages (scans 5, 6) - blocker: not-attempted; to be transcribed in two passes and read with the
   same key.
@@ -139,7 +200,7 @@ for letter 1, one unmarked gap, which is clear script (`<sans>`, `<Et m'a>`) run
   difficulty", which depends on the clear words; `Et m'a faictes la moindre doubte` may be `Et n'en faictes ...`;
   `practiques des de ces messieurs` has a doubled article (clear `des` before cipher `de ces`).
 
-## Independent review (13 Nov 2026)
+### Independent review (13 Nov 2026)
 
 An AI language-model agent that had not worked on the solve checked the files. It copied seven lines (L03, L04, L07,
 L14, L18, L19, L33; about 200 signs) from the scans by shape before opening the transcription and found no
@@ -148,26 +209,26 @@ the reading checker (13 of 17 sentences clean on the running text), and read the
 It graded letter 1 B, `read in part`, and kept letter 2 at `decoded, not read`. It found one error, fixed here: the
 header of `key_frozen.tsv` named the wrong freeze range (L05-L14). This is not a second blind transcription.
 
-## Prior art (checked 12 Nov 2026)
+### Prior art (checked 12 Nov 2026)
 
 We ran two web searches: "van Malen" Bautersem Steenbergen drossaard 1615, and Huis Ammerzoden archief "van Malen"
 brieven geheimschrift. Neither found an edition, study or decipherment of these letters. The catalogue vetting of
 11 Nov 2026 found nothing in DECODE, Cryptiana or the HistoCrypt papers. We did not check printed inventories of the
 Ammerzoden archive beyond the online inventory note.
 
-## Images
+### Images
 
 The scans were fetched on 12 Nov 2026 through the archieven.nl viewer in headless Chromium (`scripts/fetch_scans.py`).
 The viewer loads Zoomify tiles from preserve2.archieven.nl. We fetched those tiles one request at a time and stitched
 them at full size (2904x4080 and 3000x4097). The IIIF image URLs in the manifest answer "Geen rechten", and we did not
 use that route.
 
-## Method and credits
+### Method and credits
 
 WAINUT (lccompany) set the task. AI language-model agents transcribed the letters, found and froze the key, ran the
 held-out test and made the reading. No human palaeographer or historian has checked the text.
 
-## Escalation
+### Escalation
 
 - [x] siblings: all 8 scans of inv. 52 opened; letter 2 uses the same key; other inventory numbers of 0372 not opened
 - [x] clear-pages: all 8 scans viewed; no decipherment, gloss or clear copy of the cipher passages on them
@@ -176,7 +237,7 @@ held-out test and made the reading. No human palaeographer or historian has chec
 - [x] key-rebuild: key rebuilt ciphertext-only, all 23 signs valued; the code numbers 59, 60, 68 and the `&` sign open
 - [ ] retry: faint signs of L02-L04 not retried beyond the first crops; letter 2 Dutch passages not transcribed
 
-## Integration check (13 Nov 2026)
+### Integration check (13 Nov 2026)
 
 - Reproduced: `scripts/check_marks.py` PASS (154 of 165 words verbatim, 3 repairs, 3 guesses, 5 holes), `signs.py`
   (781 and 179 signs), `_check_profile.py` valid, `_check_reading.py` as quoted in the PR. An independent decoder written

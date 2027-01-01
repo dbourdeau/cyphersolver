@@ -2,6 +2,8 @@
 
 Status: **in progress** (decoded, not read: 49 of 93 cipher words, 52.7 %, over five telegrams). No page: under 60 %.
 
+31 December 2026: 1 more telegram (issue #5730; 1 decoded, not read), in the section "One more telegram, 16 October 1876".
+
 30 December 2026: Joshua Farrow (issue #5538) found the rule of the key. It corrects four letters of the table and gives most of the words that were garbled here before. The count by words is about the same (43 of 83 before), because many words still have a wrong letter on the only sheets we have.
 
 [Reading](reading.md) · [English](translation.md) · [key](key.tsv) · [word by word](words.tsv) · [count](count.py)
@@ -65,9 +67,34 @@ Many letters are wrong on the sheets, *l* for *t* and *j* for *ñ* more than oth
 - The five telegrams were compared with the scans before, on 29 December 2026. That comparison entered the *j* as *f*.
 - No person has checked the images or the text.
 
+## One more telegram, 16 October 1876 (issue #5730)
+
+Added on 31 December 2026 from issue #5730 (tox5tox5, with Claude, CC BY 4.0). [Reading](reading_5730.md) · [English](translation_5730.md) · [transcription](transcription_5730.txt) · [word by word](words_5730.tsv) · [check](decode_5730.py)
+
+It has no clear copy. It is read with the key of this folder as Joshua Farrow set it right (issue #5538): 12 of 23 words are exact, so it is decoded, not read.
+
+| page | from, to | place, date | clear text of the time | signs | cipher words | from the key | from the clear text | holes | state |
+|---|---|---|---|---|---|---|---|---|---|
+| [11364 p. 129](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11364.pdf#page=129) | Gen. C. Fuero to the Minister of War | Monterrey, 16 October 1876 | none | 130 | 23 | 12 | 0 | 11 | decoded, not read |
+
+Together: 130 signs, 23 cipher words, 12 from the key, 0 more from a clear text of the time, 11 holes (12 of 23, 52.2%).
+
+Words that the signs do not give exactly (in brackets what the key gives):
+
+- 11364 p. 129: *no* (do) hole, *haga* (hjgj) hole, *nombre* (mbre) hole, *cuanto* (cuango) hole, *persona* (persoa) hole, *intereses* (cdteresne) hole, *nación* (cioh) hole, *luchando* (luchand) hole, *miseria* (mcseria) hole, *grandes* (grundes) hole, *cantidades* (cantdades) hole
+
+Checks:
+
+- The key was run over all the signs by script (decode_5730.py --check): the counts are in the table. A word with a wrong, missing or supplied letter is a hole, unless a clear text of the time gives it.
+- The scan was not compared in the review; the transcription is the contributor's.
+- No person has checked the images or the texts. The printed literature and DECODE were not searched for these telegrams.
+
+Credit: tox5tox5, with Claude (Anthropic) (issue #5730): the copies, the readings and the translations. Images: AHSEDENA, Memórica México (linked, not copied).
+
 ## Remaining gaps
 - eight passages with no reading (11631 p. 74: after *callendo*; p. 78: *sñrñe*, *jsh*; 11510 p. 165: *c*, *vhnh*, *zelar*; p. 175: *hñhze*, *hahppche*) and small words that are guessed - blocker: workable; the sheet of p. 165 has the note *Se está rectificando*, so a corrected copy may exist.
 - the other words with a wrong, missing or extra letter - blocker: illegible; the slips stand on the only copies.
+- 11364 p. 129: 11 of 23 cipher words: not sure or not read. Blocker: illegible; garbled on the only copy known; no clear text of the time was found.
 
 ## Escalation
 - [x] siblings: fuero1876 (1 January 1876) has another key, in figures.

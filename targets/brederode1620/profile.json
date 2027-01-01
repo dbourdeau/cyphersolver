@@ -1,0 +1,188 @@
+{
+ "schema_version": 1,
+ "target": "brederode1620",
+ "title": "Pieter van Brederode to the States General, 9 July 1620: one passage in a third cipher, decoded, not read",
+ "documents": [
+  {
+   "id": "1620-07-09",
+   "read": "not read",
+   "shelfmark": "Nationaal Archief, The Hague, 1.01.02 inv. 6020, scan 0362 left; a duplicate",
+   "date": "9 Jul 1620",
+   "year": 1620,
+   "country": "Dutch Republic",
+   "route": "Heidelberg -> The Hague",
+   "language": "Dutch",
+   "pages": 1,
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 49,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5715",
+    "image_quality": "fair",
+    "notes": "Two copies from the scans by the contributor's AI agents, the second without key or text; no difference. The passage was compared with the scan in the review: it agrees sign for sign."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic"
+  ],
+  "summary": "Signs, letters and numbers for letters, several for some letters; one sign for a party. 48 signs, 28 of them different.",
+  "symbol_kind": "digits and symbols",
+  "distinct_symbols": 29,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "random",
+  "word_division": "partial"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "found": "not found",
+   "used": false,
+   "where": "No decipherment found."
+  },
+  "attack": "crib",
+  "inputs": [
+   "images",
+   "cleartext context",
+   "crib"
+  ],
+  "human_role": "Jacob Houtrouw directed the work of an AI agent. No person has checked the signs or the reading.",
+  "models": [
+   "contributor's AI agent (named in the issue)"
+  ],
+  "first_date": "2026-12-30",
+  "last_date": "2026-12-31"
+ },
+ "solution": [
+  {
+   "date": "2026-12-31",
+   "kind": "crib",
+   "what": "ruyter behind 4000, knechten behind 6000 and met before them; the shared signs fit.",
+   "result": "partial",
+   "technique": [
+    "crib testing"
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "hypothesis",
+   "what": "The other words from a list of 53,712 printed Dutch word forms: verstant, stryde, te, houden, een.",
+   "result": "partial",
+   "technique": [
+    "contextual inference",
+    "plaintext matching"
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "solver",
+   "what": "A search by Dutch letter statistics alone finds strings that score better and make no sentence.",
+   "result": "failed",
+   "technique": [
+    "language-model scoring"
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "control",
+   "what": "The envoy Rantwijck's report (inv. 8334), opened after the key was written down, does not tell of such an offer.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "verification",
+   "what": "The 48 signs were put through the key: the contributor's words come out. The sign for the Margrave comes from the first page of the letter, so it is a hole: 8 of 10 words. The maintainers decided to enter the passage as decoded, not read, because nothing outside the letter confirms the key.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "not read",
+  "key": "partial",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "Three guessed words beside the clear figures 4000 and 6000 (met, ruyter, knechten), then words from a list. A probable key.",
+  "key_file": [
+   "key.tsv"
+  ],
+  "contribution": [
+   "transcription"
+  ],
+  "fraction_read": 0.8,
+  "fraction_read_unit": "words",
+  "fraction_read_method": "measured",
+  "fraction_read_source": "8 of 10 cipher words (replay.tsv; holes in square brackets in reading.md).",
+  "verification": [
+   "none"
+  ],
+  "validation": {
+   "date": "2026-12-31",
+   "verdict": "underdetermined",
+   "notes": "No outside paper confirms the key. The contributor's own sealed test on the envoy's report was a miss, and the contributor's program finds strings that score better. For the reading: the 20 repeated signs all fit."
+  },
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "houtrouw",
+    "role": "new cipher with solution",
+    "date": "2026-12-31",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5715",
+    "note": "Jacob Houtrouw (writing as Jake Tschakka), with an AI agent: transcription, key, reading and translation."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "the key as a whole",
+    "blocker": "no-key-material",
+    "detail": "a second letter with these signs, or the key, is needed"
+   },
+   {
+    "item": "the word 70 12 51 36 9 0",
+    "blocker": "too-short",
+    "detail": "many words fit"
+   },
+   {
+    "item": "the sign for the Margrave of Ansbach",
+    "blocker": "no-key-material",
+    "detail": "from the first page of the letter"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "1620-07-09",
+    "label": "Heidelberg, 9 July 1620",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "state": "decoded, not read",
+    "language": "nl",
+    "cipher_words": 10,
+    "holes": 2,
+    "read_share": 0.8,
+    "summary": "Probably: one would be content to fight for the States with 4000 horse and 6000 foot, at their cost."
+   }
+  ],
+  "first_break": false
+ }
+}

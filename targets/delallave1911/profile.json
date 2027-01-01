@@ -82,11 +82,12 @@
     ],
     "models": [
       "gemini",
-      "claude-opus-5.6"
+      "claude-opus-5.6",
+      "Google Gemini in Antigravity (independent blind verification of all four CEHM scans and script audit, 31 Dec 2026)"
     ],
     "sessions": 2,
     "first_date": "2026-12-20",
-    "last_date": "2026-12-21"
+    "last_date": "2026-12-31"
   },
   "solution": [
     {
@@ -118,6 +119,16 @@
       "kind": "sibling key",
       "what": "Write-up, cheap escalation: the 28 values tried on Olegario Molina's telegram to Limantour of 19 March 1906 (CDLIV.2a.1906.3.98, catalogue 11441), numbers read once from the scan: only 85, 269 and 274 have a value, too few to read anything or to tell whether the list is the same.",
       "result": "failed"
+    },
+    {
+      "date": "2026-12-31",
+      "kind": "verification",
+      "technique": [
+        "manual reconstruction",
+        "statistical test"
+      ],
+      "what": "Independent blind verification by kubafracek (with Gemini in Antigravity) against fresh downloads of all four CEHM scans (CDLIV.2a.1910.18.212 images 1-3 and typed clear copy 18.211 image 1): confirmed all 40/40 code numbers (distinguishing the decoder's diagonal slashes on p. 2, including 59, 58, 217, 284, and 255) and the verbatim clear copy; reproduced replay.py, control.py (27/28 alphabetical run, 0/100,000 random orders), and docs/_replay.py (12/12 words, 40/40 units).",
+      "result": "worked"
     }
   ],
   "outcome": {
@@ -138,7 +149,8 @@
     "fraction_read_source": "docs/_replay.py delallave1911: 12 of 12 words sent in numbers exactly as the key gives them.",
     "verification": [
       "key confirms",
-      "historical consistency"
+      "historical consistency",
+      "independent verification"
     ],
     "provenance": "contributed",
     "credits": [
@@ -160,6 +172,12 @@
         "role": "key or decipherment used",
         "note": "typed clear copy, CEHM-Carso, CDLIV.2a.1910.18.211",
         "date": "1911-05-07"
+      },
+      {
+        "who": "kubafracek",
+        "role": "verification",
+        "note": "independent blind verification of all four CEHM scans (18.212 pp. 1-3 and 18.211 p. 1) and reproduction of replay.py, control.py, and docs/_replay.py (with Gemini in Antigravity)",
+        "date": "2026-12-31"
       }
     ],
     "key_file": "key.tsv",

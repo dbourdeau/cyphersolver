@@ -78,6 +78,10 @@ Frozen before any group of images 71-274 was decoded (`FROZEN_TEST.md`, sha256 a
 - 88820 (T176) - read: 53820 Desconcertar ("noticias desconcertantes"); checked: image, decode, transcription; a 5 and a 3 are written over the first two figures, seen by two agents.
 - overtyped or retouched figures on the typed copies - read: as listed in the notes of each telegram; checked: image, decode, transcription; letter groups typed over with X and struck groups are not counted.
 
+## AHE 0001/027940 f. 29, received at Bayonne on 1 February 1937
+
+Three passes by Brice Dudout, with AI agents, on one telegram in this code: `dudout/f29` (#5693), `dudout/f29b` (#5699) and `dudout/f29c` (#5729). The last one gives the state: 16 of 21 words by the key alone. f. 28 is probably its clear text, but the test fixed beforehand was not met. Decoded, not read; not in the counts above.
+
 ## Remaining gaps
 
 Since 30 December 2026 (219 groups are not counted: 80 by context, 47 corrected, 92 open):

@@ -1,0 +1,203 @@
+{
+ "schema_version": 1,
+ "target": "koelnische1902",
+ "title": "Kölnische Zeitung, 15 September 1902: a love notice to \"B. D.\"",
+ "documents": [
+  {
+   "id": "1902-09-15",
+   "read": "read",
+   "shelfmark": "Kölnische Zeitung (Cologne), 15 September 1902, p. 8 (ULB Bonn, zeitpunkt.nrw)",
+   "year": 1902,
+   "date": "15 September 1902",
+   "country": "Germany",
+   "route": "private notice; see NOTES.md",
+   "language": "German",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment printed with the notice, and none found elsewhere (contributor's search, 31 December 2026)."
+   },
+   "length": {
+    "tokens": 79,
+    "distinct": 19,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription_1902-09-15.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://zeitpunkt.nrw/i3f/v21/7688794/4300,6400,780,380/full/0/default.jpg",
+    "image_quality": "good",
+    "notes": "Copied twice by AI agents of the contributor, the second without key or text (issue #5750). The review opened the scan: the letters agree. The print has stray spaces inside some words."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "Letters moved by five places in the alphabet of 25 letters without j: a = f, b = g, and so on. ß is written sz.",
+  "symbol_kind": "letters",
+  "distinct_symbols": 25,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "word_division": "kept",
+  "doubled_letters": "written twice"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "The contributor found no reading in this repository, on Klaus Schmeh's blog or by web search (31 December 2026). The review searched the repository and the web briefly and found none.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Jacob Houtrouw set the task and sent the result; AI agents searched, copied, solved and wrote it up. No person has compared the reading with the scan.",
+  "tools": [
+   "search of machine text of newspapers (contributor)",
+   "hill-climbing and ordered-alphabet searches (contributor)",
+   "decode.py (this folder)",
+   "docs/_replay.py"
+  ],
+  "models": [
+   "Claude Opus 5.6 (contributor, as stated in issue #5750)",
+   "AI agent (review for the maintainers)"
+  ],
+  "first_date": "2026-12-31",
+  "last_date": "2026-12-31"
+ },
+ "solution": [
+  {
+   "date": "2026-12-31",
+   "kind": "literature search",
+   "what": "Search of the machine text of newspapers found the notice (contributor, issue #5750).",
+   "result": "worked",
+   "technique": [
+    "exhaustive search"
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "transcription",
+   "what": "Copied twice from the scans by AI agents of the contributor. The review opened the scan: the letters agree. The print has stray spaces inside some words.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "hypothesis",
+   "what": "Key found by the contributor from the cipher text alone (issue #5750, \"How the key was obtained\"; quoted in NOTES.md). The solver runs were not repeated by the review.",
+   "result": "worked",
+   "technique": [
+    "hill climbing"
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "verification",
+   "what": "The key was typed again from the issue and applied by script to every printed sign; decode.py --check and docs/_replay.py: 11 of 13 cipher words exactly as the key gives them, every other word marked.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Statistical validation (docs/_validate.py): 79 tokens, 19 types, de-modern order 4: reading -2.709 per letter; Verdict: too short.",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "class": "read",
+  "first_break": true,
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "Key found from the cipher text alone (contributor).",
+  "key_evidence": "11 of 13 cipher words give German with the key. ",
+  "key_file": [
+   "key.tsv"
+  ],
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 0.8462,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "11 of 13 cipher words match the key (decode.py --check).",
+  "verification": [
+   "key confirms"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "houtrouw",
+    "role": "new cipher with solution",
+    "date": "2026-12-31",
+    "note": "Jacob Houtrouw (writing as Jake Tschakka), with Claude Opus 5.6: search, transcription, key, reading and translation (issue #5750).",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5750"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "N[a]chricht and lagern[d]: 2 words",
+    "blocker": "needs-physical-access",
+    "detail": "one wrong letter each in the print"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "1902-09-15",
+    "label": "Kölnische Zeitung (Cologne), 15 September 1902, p. 8",
+    "transcription": "transcription_1902-09-15.txt",
+    "decryption": "decryption_1902-09-15.txt",
+    "reading": "reading_1902-09-15.md",
+    "translation": "translation_1902-09-15.md",
+    "language": "de",
+    "state": "read",
+    "read_share": 0.8462,
+    "cipher_words": 13,
+    "holes": 2,
+    "floor_used": true,
+    "summary": "B. D. Darling, both letters received. Send word where I should write, to be called for. Kiss. Your cipher.",
+    "note": "11 of 13 cipher words exactly as the key gives them.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5750 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-31",
+     "note": "complete and natural"
+    }
+   }
+  ],
+  "validation": {
+   "date": "2026-12-31",
+   "model": "de-modern",
+   "file": "validation.tsv",
+   "tokens": 79,
+   "types": 19,
+   "tokens_per_type": 4.16,
+   "score": -2.709,
+   "nulls": {},
+   "verdict": "too short",
+   "notes": "claimed per-occurrence score -2.709; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached n/a"
+  }
+ }
+}

@@ -24,8 +24,8 @@ ROWS = list(csv.DictReader((l for l in open(HERE / 'codebook.tsv', encoding='utf
 BOOK = {(int(r['page']), int(r['row'])): r for r in ROWS}
 # groups whose book entry does not fit the sentence: kept as the key gives them in decryption.txt, holes in the reading
 # (the same page and row can fit in one telegram and not in another, so the list is by group; reasons in NOTES.md)
-DOUBT = {'07161', '22331', '13260', '11574', '22727', '16737', '07631', '16416', '33927', '28138', '31817', '20389',
-         '25773', '09230', '21485', '21441'}
+DOUBT = {'07164', '22331', '13260', '11574', '22727', '16737', '07631', '16416', '33927', '31817', '20389',
+         '09230', '21485', '21441'}
 
 
 def clean(entry):

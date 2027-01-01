@@ -212,6 +212,77 @@
     "image_quality": "good",
     "notes": "Telegraph form of the Palacio Nacional office, written out by the receiving clerk; copied by the decoding agent from the PDF downloaded on 27 Dec (exp. 11631), rendered at 2,200 px, with crops (not blind). Doubtful shapes in NOTES.md. A poorly received text; this clerk writes g and q, and c and e, alike."
    }
+  },
+  {
+   "id": "11364 pp. 125-126",
+   "read": "read",
+   "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.4/11364, PDF pp. 125-126",
+   "date": "1876-10-15",
+   "year": 1876,
+   "country": "Mexico",
+   "route": "Saltillo -> Mexico City",
+   "places": {
+    "from": "Saltillo",
+    "to": "Mexico City"
+   },
+   "language": "Spanish",
+   "pages": 2,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "Clear text of the time: pp. 127-128.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 235,
+    "distinct": 26,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription_5683-5730.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11364.pdf#page=125",
+    "image_quality": "good",
+    "notes": "Copied from the image by the contributor's agent. Not compared with the scan in the review. No person has checked it."
+   }
+  },
+  {
+   "id": "11632 p. 30",
+   "read": "not read",
+   "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.4/11632, PDF p. 30",
+   "date": "1876-11-02",
+   "year": 1876,
+   "country": "Mexico",
+   "route": "Saltillo -> Mexico City",
+   "places": {
+    "from": "Saltillo",
+    "to": "Mexico City"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false
+   },
+   "length": {
+    "tokens": 127,
+    "distinct": 23,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription_5683-5730.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11632.pdf#page=30",
+    "image_quality": "good",
+    "notes": "Copied from the image by the contributor's agent. Not compared with the scan in the review. No person has checked it."
+   }
   }
  ],
  "system": {
@@ -335,6 +406,12 @@
    ],
    "what": "decode.py --check and docs/_replay.py: 79 words (s1021 twice), 58 exact, 20 marked, 1 unread, 0 unmarked.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "verification",
+   "what": "2 more telegram(s) (issues #5683 and #5730) run through the key by script: 35 of 67 cipher words straight from the key, 20 more from the clear texts of the time, 12 holes.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -351,16 +428,19 @@
   "first_break": false,
   "method": "key recovered based on adjacent plaintext",
   "method_basis": "The pairs were recovered from s0907 with Escobedo's reply in clear on the same form as a crib (it repeats las mulas, seiscientos pesos, tomarlas), and confirmed on s0830 against its clear copy of the time (exp. 11631 p. 63), which the repository's hunt of 23 Dec 2026 had already named as the key to Ortega's telegrams of exp. 11631. Then applied unchanged to the October telegrams.",
-  "key_file": "key.tsv",
+  "key_file": [
+   "key.tsv",
+   "key_5683-5730.tsv"
+  ],
   "key_evidence": "Eleven pairs and q from s0907; confirmed on s0830 against its clear copy; applied to the October telegrams they give Charles, Venadito, trescientos cincuenta, ataque, esta plaza, quedado en cuadro, aburrido, mil varas de alambre, la línea de Monterrey, campaña, Parras exactly.",
   "contribution": [
    "transcription",
    "key recovered"
   ],
-  "fraction_read": 0.887,
+  "fraction_read": 0.9298,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "Image alone 60 of 71 (84.5%); with 3 signs settled by context 63 of 71 (88.7%), the twice-received telegram counted once (NOTES.md): s0830 23 of 23 (13 from the key, 10 given by the clear copy), s0907 8 of 12, s1020 8 of 9, s1021 7 of 8 (Palacios from the second copy), s1021b 17 of 19. docs/_replay.py over all six lines: 79 words, 58 exact, 20 marked, 1 unread.",
+  "fraction_read_source": "Image alone 60 of 71 (84.5%); with 3 signs settled by context 63 of 71 (88.7%), the twice-received telegram counted once (NOTES.md): s0830 23 of 23 (13 from the key, 10 given by the clear copy), s0907 8 of 12, s1020 8 of 9, s1021 7 of 8 (Palacios from the second copy), s1021b 17 of 19. docs/_replay.py over all six lines: 79 words, 58 exact, 20 marked, 1 unread. | With the telegrams added on 31 December 2026 (decode_5683-5730.py --check: 43 of 43 cipher words): 106 of 114. Left out: 1 decoded, not read (12 of 24).",
   "verification": [
    "contemporary decipherment",
    "key confirms",
@@ -386,6 +466,39 @@
     "role": "new cipher",
     "date": "2026-12-23",
     "note": "Hunt of 23 Dec 2026 (research/hunt_2026-12-23/mexico/held.json): listed Ortega's telegrams of exp. 11631 (pp. 61-62, 100, 103-105), named the clear copy of the first on p. 63 and said the rest are in the same key; no key or reading written out. s0907 (exp. 10843 p. 26) is not in the hunt."
+   },
+   {
+    "who": "tox5tox5",
+    "role": "solution",
+    "date": "2026-12-31",
+    "note": "The readings. With Claude (Anthropic); CC BY 4.0.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5683"
+   },
+   {
+    "who": "tox5tox5",
+    "role": "transcription",
+    "date": "2026-12-31",
+    "note": "Copies of the telegrams. With Claude (Anthropic); CC BY 4.0.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5683"
+   },
+   {
+    "who": "tox5tox5",
+    "role": "solution",
+    "date": "2026-12-31",
+    "note": "The readings. With Claude (Anthropic); CC BY 4.0.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5730"
+   },
+   {
+    "who": "tox5tox5",
+    "role": "transcription",
+    "date": "2026-12-31",
+    "note": "Copies of the telegrams. With Claude (Anthropic); CC BY 4.0.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5730"
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "Clear copies and decipherments of the time in the files, for 11364 pp. 125-126."
    }
   ],
   "gaps": [
@@ -393,13 +506,24 @@
     "item": "s0907 pueden, conseguirse, aunque, puedo; s1020 un; s1021 han; s1021b sobre and one unread word",
     "blocker": "needs-physical-access",
     "detail": "Wrong or missing signs on the received forms, no clear copy; Ortega's copies as sent or decipherments elsewhere would settle them."
+   },
+   {
+    "item": "11632 p. 30: 12 of 24 cipher words",
+    "blocker": "illegible",
+    "detail": "garbled on the only copy known; no clear text of the time was found"
    }
   ],
   "texts": [
    {
     "doc": "s1021b",
     "label": "Ortega, Saltillo, 21 October 1876 (12.50 p.m.)",
-    "reading_review": {"grade": "B", "by": "PR review of #4562 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-28", "note": "17 of 19 cipher words, 3 on a c/e shape settled by the key; the last word before \"de acuerdo con\" is not read. Not compared with the scan by this reader. No person has checked it."},
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #4562 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-28",
+     "note": "17 of 19 cipher words, 3 on a c/e shape settled by the key; the last word before \"de acuerdo con\" is not read. Not compared with the scan by this reader. No person has checked it."
+    },
     "state": "read",
     "language": "es",
     "transcription": "transcription.txt",
@@ -417,7 +541,13 @@
    {
     "doc": "s1021",
     "label": "Ortega, Saltillo, 21 October 1876 (12.30 p.m.), first copy",
-    "reading_review": {"grade": "A", "by": "PR review of #4562 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-28", "note": "7 of 8 cipher words counted over the two received copies. Connected Spanish with its clear part. Not compared with the scan by this reader. No person has checked it."},
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4562 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-28",
+     "note": "7 of 8 cipher words counted over the two received copies. Connected Spanish with its clear part. Not compared with the scan by this reader. No person has checked it."
+    },
     "state": "read",
     "language": "es",
     "transcription": "transcription.txt",
@@ -435,7 +565,13 @@
    {
     "doc": "s1021x",
     "label": "the same telegram, second copy",
-    "reading_review": {"grade": "A", "by": "PR review of #4562 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-28", "note": "Second received copy of the telegram of 12.30 p.m.; the same sentence. Not compared with the scan by this reader. No person has checked it."},
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4562 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-28",
+     "note": "Second received copy of the telegram of 12.30 p.m.; the same sentence. Not compared with the scan by this reader. No person has checked it."
+    },
     "state": "read",
     "language": "es",
     "transcription": "transcription.txt",
@@ -453,7 +589,13 @@
    {
     "doc": "s1020",
     "label": "Ortega, Saltillo, 20 October 1876",
-    "reading_review": {"grade": "A", "by": "PR review of #4562 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-28", "note": "8 of 9 cipher words. Connected Spanish; only un has a wrong sign. Not compared with the scan by this reader. No person has checked it."},
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4562 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-28",
+     "note": "8 of 9 cipher words. Connected Spanish; only un has a wrong sign. Not compared with the scan by this reader. No person has checked it."
+    },
     "state": "read",
     "language": "es",
     "transcription": "transcription.txt",
@@ -471,7 +613,13 @@
    {
     "doc": "s0907",
     "label": "Ortega, Saltillo, 7 September 1876",
-    "reading_review": {"grade": "B", "by": "PR review of #4562 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-28", "note": "8 of 12 cipher words. The question about the mules is clear, and the answer on the form fits it; four words are supplied. Not compared with the scan by this reader. No person has checked it."},
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #4562 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-28",
+     "note": "8 of 12 cipher words. The question about the mules is clear, and the answer on the form fits it; four words are supplied. Not compared with the scan by this reader. No person has checked it."
+    },
     "state": "read in part",
     "language": "es",
     "transcription": "transcription.txt",
@@ -488,7 +636,13 @@
    {
     "doc": "s0830",
     "label": "Ortega, Saltillo, 30 August 1876",
-    "reading_review": {"grade": "A", "by": "PR review of #4562 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-28", "note": "Connected Spanish. 13 of 23 cipher words from the key, 10 with a fault on the form from the clear copy of the time. Not compared with the scan by this reader. No person has checked it."},
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4562 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-28",
+     "note": "Connected Spanish. 13 of 23 cipher words from the key, 10 with a fault on the form from the clear copy of the time. Not compared with the scan by this reader. No person has checked it."
+    },
     "state": "read",
     "language": "es",
     "transcription": "transcription.txt",
@@ -501,6 +655,47 @@
     "clear_markup": "{}",
     "read_share": 1.0,
     "note": "13 exact, 10 with faults on the form given by the clear copy of the time, p. 63."
+   },
+   {
+    "doc": "11364 pp. 125-126",
+    "label": "15 October 1876, Ortega: the plan of Farías",
+    "state": "read",
+    "language": "es",
+    "transcription": "transcription_5683-5730.txt",
+    "decryption": "decryption_5683-5730.txt",
+    "reading": "reading_5683-5730.md",
+    "reading_section": "## 15 October 1876, Ortega: the plan of Farías",
+    "cipher_markup": "**",
+    "translation": "translation_5683-5730.md",
+    "summary": "Three customs guards were in league with Farías, who meant to draw the garrison out and carry off a family for ransom.",
+    "cipher_words": 43,
+    "holes": 0,
+    "read_share": 1.0,
+    "note": "23 of 43 cipher words straight from the key, 20 more from the clear text of the time, 0 holes.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5730 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-31",
+     "note": "Read in Spanish, clear and cipher together: whole sentences. Not compared with the scan in the review. No person has checked it."
+    }
+   },
+   {
+    "doc": "11632 p. 30",
+    "label": "2 November 1876, Ortega: a column against Charles",
+    "state": "decoded, not read",
+    "language": "es",
+    "transcription": "transcription_5683-5730.txt",
+    "decryption": "decryption_5683-5730.txt",
+    "reading": "reading_5683-5730.md",
+    "reading_section": "## 2 November 1876, Ortega: a column against Charles",
+    "cipher_markup": "**",
+    "translation": "translation_5683-5730.md",
+    "summary": "He is gathering three hundred men against the band of Charles, but has no money. Decoded only.",
+    "cipher_words": 24,
+    "holes": 12,
+    "read_share": 0.5,
+    "note": "12 of 24 cipher words straight from the key, 12 holes."
    }
   ]
  }

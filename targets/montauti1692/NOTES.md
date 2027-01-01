@@ -1,13 +1,72 @@
 # montauti1692: Cosimo III's autograph letter cipher in his letters to Montauti (Penn Ms. Codex 533), key rebuilt from the interlined despatches of Codex 534
 
-Status: read in part, open avenues (contributed by Andrew Beling, with AI agents; fuller readings by Tarruck Wheeler, 30 Dec 2026)
+Status: read in part, open avenues (contributed by Andrew Beling, with AI agents; fuller readings by Tarruck Wheeler, 30 and 31 Dec 2026)
 
-1,395 of 1,522 cipher words (91.7%) in the 42 counted texts; 26 of them are read. The 13 pieces of Codex 533 (59 of 90 words) are decoded, not read. Page: docs/montauti1692.html.
+2,638 of 2,885 cipher words (91.4%) in the 75 counted texts; 44 of them are read. The 13 pieces of Codex 533 (59 of 90 words) and two short pieces of 31 December (531 f. 74r, 536 f. 276r) are decoded, not read. Page: docs/montauti1692.html.
 
 Holder: University of Pennsylvania Libraries, Kislak Center for Special Collections. Ms. Codex 533 (36 autograph letters
 of Cosimo III, Grand Duke of Tuscany, to his envoy Anton Francesco Montauti, 80 leaves); Oversize Ms. Codex 534 (279
 despatches of the Florentine secretariat to Montauti, 1689-1699, signed "Il gran duca di Toscana"); Oversize Ms. Codex
 531 and Ms. Codex 536 as context. All online with IIIF (`sources.md`).
+
+## Round of 31 December 2026: Cardinal Francesco Maria de' Medici and Conti (Codex 536 and 531)
+
+Contributed by Tarruck Wheeler, with Claude (Anthropic) (issues #5758, #5774). One value is new, 40 = o. Files as in the rounds below.
+
+**What is new.** The Cardinal, brother of the Grand Duke, and his secretary Paolantonio Conti used the same cipher with Montauti. Codex 536 has 34 pages with bare cipher (23 letters), Oversize Ms. Codex 531 has 17 pages in the Cardinal's part (12 letters). Ff. 3r and 3v of Codex 531 are the first part of the Grand Duke's letter of 17 July 1694; its end, f. 4r, stood here as P4 and is now one text with them (id "531 3r"; the older copy is still in `bare/P4_*`).
+
+**Copies.** The contributor's agents copied each page twice; the second reader saw no key, no first copy and no reading. Images: OPenn, `https://openn.library.upenn.edu/Data/0002/mscodex536/data/web/2521_NNNN_web.jpg` (NNNN = twice the folio for a recto, one more for a verso) and `.../mscodex531/data/web/2517_NNNN_web.jpg` (twice the folio plus 2, plus 3).
+
+| letter | cipher words | from the key | class |
+|---|---|---|---|
+| Codex 531 ff. 3r, 3v and 4r, Florence, 17 July 1694 | 42 | 38 | read in part |
+| Codex 531 f. 73r, Florence, 11 December 1694 | 42 | 40 | read |
+| Codex 531 f. 74r, Pisa, 24 December 1694 | 3 | 1 | decoded, not read |
+| Codex 531 ff. 75r and 75v, Pisa, 30 December 1694 | 54 | 53 | read |
+| Codex 531 f. 84r, Lappeggi, 3 November 1696 | 34 | 34 | read |
+| Codex 531 ff. 87r and 87v, Pisa, 11 March 1694 ab Inc. (1695) | 79 | 67 | read in part |
+| Codex 531 f. 89r, Florence, 19 March 1694 ab Inc. (1695) | 36 | 35 | read |
+| Codex 531 ff. 91v and 92r, Florence, 26 March 1695 | 142 | 128 | read in part |
+| Codex 531 ff. 96r and 96v, Florence, 2 April 1695 | 46 | 41 | read in part |
+| Codex 531 f. 98r, Florence, 16 April 1695 | 10 | 10 | read |
+| Codex 531 ff. 108r and 108v, Pratolino, 25 August 1696 | 45 | 41 | read in part |
+| Codex 531 f. 111r, Pratolino, 22 September 1696 | 29 | 27 | read (short text) |
+| Codex 531 f. 118r, Florence, 15 December 1696 | 70 | 64 | read in part |
+| Codex 536 f. 106v, Florence, 11 December (?) 1690 | 32 | 30 | read (short text) |
+| Codex 536 ff. 122r and 122v, Pisa, 12 February 1693 ab Inc. (1694) | 59 | 56 | read in part |
+| Codex 536 f. 145r, Livorno, 28 January 1694 ab Inc. (1695) | 15 | 13 | read (short text) |
+| Codex 536 ff. 152r and 152v, Pisa, 11 February 1694 ab Inc. (1695) | 84 | 75 | read in part |
+| Codex 536 ff. 153r and 153v, Livorno, 18 February 1694 ab Inc. (1695) | 30 | 27 | read in part |
+| Codex 536 f. 160r, Florence, 30 April 1695 | 30 | 23 | read in part |
+| Codex 536 f. 161r, Florence, 7 May 1695 | 14 | 12 | read (short text) |
+| Codex 536 ff. 162r and 162v, Florence, 14 May 1695 | 25 | 24 | read |
+| Codex 536 f. 170v, Florence, 4 June 1695 | 13 | 10 | read in part |
+| Codex 536 f. 207r, Prato, 1 October 1695 | 24 | 22 | read (short text) |
+| Codex 536 f. 213r, Ambrogiana, 5 November 1695 | 25 | 24 | read |
+| Codex 536 ff. 225r, 225v and 226r, Grosseto, 28 January 1695 ab Inc. (1696) | 76 | 64 | read in part |
+| Codex 536 f. 244r, Siena, 23 March 1695 ab Inc. (1696) | 37 | 35 | read (short text) |
+| Codex 536 f. 256r, Florence, 12 May 1696 | 11 | 7 | read in part |
+| Codex 536 ff. 264r and 264v, Poggio a Caiano, 26 May 1696 | 15 | 13 | read (short text) |
+| Codex 536 f. 276r, Florence, 21 July 1696 | 1 | 0 | decoded, not read |
+| Codex 536 ff. 297r and 297v, Prato, 20 October 1696 | 49 | 48 | read |
+| Codex 536 ff. 298r and 298v, Lappeggi, 27 October 1696 | 67 | 66 | read |
+| Codex 536 f. 336v, copy of part of a letter to Count Strattmann, Rome, 11 March 1690 | 17 | 16 | read (short text) |
+| Codex 536 f. 371v, Paolantonio Conti, Florence, 18 December (?) 1694 | 40 | 35 | read in part |
+| Codex 536 ff. 437r and 437v, Paolantonio Conti, Florence, 6 August 1695 | 29 | 23 | read in part |
+| Codex 536 ff. 548r and 548v, Paolantonio Conti, Florence, 29 September 1696 | 31 | 30 | read |
+| Codex 536 f. 592r, Paolantonio Conti, Florence, 22 June 1697 | 14 | 14 | read |
+
+By our count 1244 of 1367 words without f. 4r: 667 of 738 in Codex 536 and 577 of 629 in Codex 531. The contributor counts 675 of 709 and 579 of 602, because a number for a person is not a word in that count. Here it is a hole, and an article with a number (*l'[13]*) is one hole.
+
+**40 = o.** It stands inside a word on f. 213r (*conte, contrario, confidenza*) and f. 106v (*liuore*) of Codex 536. At the end of a run 40 still means nothing (`<40>` in `transcription.txt`). *Buona* on f. 87r of Codex 531 is no evidence: the last figure is a blot, 0 or 1.
+
+**What the letters say.** In February 1695 the Cardinal wants to write to 13 and 14 in secret on the affairs of Rome, without 104 (536 f. 152v). In March 14 lets him know that he should write straight to 13. He is afraid: long letters in his own hand to 13 had ended with 104 (531 ff. 91v, 92r). Other letters are on Count Martinitz, sent to Rome as ambassador in 1695, his quarrels with Cardinal Goëss and the Baron of Chassignet, on a quarrel of rank between 26 and the Constable Colonna (January 1696), and on a Jesuit taken away from the King of the Romans (May 1696).
+
+**Numbers for persons, by the sense.** 13 and 14 stand side by side (*se l'[13] e [14] auessero caro*), Emperor and Empress as before. 108 is Prince or Princess: it stands before *Eugenio* (531 f. 3v) and *Sauelli* (536 f. 225r). 26 is an ambassador with a household in Rome. 104 is a person of weight in Vienna, on bad terms with 36. 106 is feminine once (*alla [106]*) and can be written to; *Maestà* would fit, a guess. 112 may be the conclave (*se in un [112]*, 536 f. 371v). 39 is a group of people (*i [39]*). 27, 43, 95 and 103 are not known.
+
+**What was checked in the review.** A script decoded every figure: 6,236 for Codex 536 and 4,839 for the twelve letters of Codex 531, and the text is the contributor's. An AI agent compared with the scans all cipher lines of 536 f. 213r, the first ones of f. 225v and about twelve of 531 f. 87r: they agree. F. 225v has no writing between the lines; our older note on an interlined passage there was wrong. The other pages were not compared. No person has checked the copies.
+
+**Not checked: decipherments of the time.** By the contributor's report 531 f. 83r is a duplicate of 536 f. 106v with letters over the figures; it has *ed in maniera* and gives 88 for the 40 of *liuore*. 531 ff. 54r and 54v have such letters too. They are not transcribed here. With f. 83r the two marked words of f. 106v would count, and that passage was already deciphered at the time.
 
 ## Second round of 30 December 2026: the bare pages of Codex 534 and twelve letters of Codex 535
 
@@ -72,7 +131,7 @@ Files: [transcription.txt](transcription.txt), [key.tsv](key.tsv), [reading.md](
 | 11 82 | 42 | 44 | 46 | 21 84 | 48 | 50 | 52 | 31 86 | 55 | 56 | 58 | 41 88 | 60 | 62 | 64 | 66 | 68 | 51 91 | 76 |
 
 - **A point over a figure means "read this twice"**: the letter is doubled, or the figure belongs to two groups. Two points on f. 114r of Codex 534 stay unexplained.
-- **20, 30, 40, 80 and 90 mean nothing.** Other numbers are persons and titles. The sense gives some, and none is counted as read: 108 Princess, 110 Duke, 15 King of the Romans, 13 the Emperor, 14 perhaps the Empress, 22 the Elector of Bavaria, 26 an ambassador.
+- **20, 30, 40, 80 and 90 mean nothing** (40 inside a word is o, see the round of 31 December). Other numbers are persons and titles. The sense gives some, and none is counted as read: 108 Princess, 110 Duke, 15 King of the Romans, 13 the Emperor, 14 perhaps the Empress, 22 the Elector of Bavaria, 26 an ambassador.
 - By the contributor's report the recipient himself wrote q over 62, i over 86 and o over 88 on ff. 14r, 15r and 21r of Codex 534, so these values no longer rest on the context. His count there: 682 of 683 letters agree with the ordered key.
 - Two dates change: f. 15r is of 28 November 1690 (not 20), f. 116v of 8 May 1694 (not 15).
 
@@ -96,7 +155,7 @@ Files: [transcription.txt](transcription.txt), [key.tsv](key.tsv), [reading.md](
 | Codex 534 f. 114r and 114v, Florence, 24 April 1694 | P1 | 72 | 60 | 1 | 11 | read in part |
 | Codex 534 f. 115r, Florence, 1 May 1694 (p.mo Maggio) | P2 | 31 | 27 | 0 | 4 | read in part |
 | Codex 534 f. 116r and 116v, Florence, 8 May 1694 | P3 | 17 | 15 | 0 | 2 | read |
-| Codex 531 f. 4r, Florence, 17 July 1694 | P4 | 3 | 2 | 1 | 0 | read |
+| Codex 531 f. 4r, Florence, 17 July 1694 (since 31 December part of "531 3r", above) | P4 | 3 | 2 | 1 | 0 | read |
 | Codex 537 ff. 8v and 9r, Florence, 15 May 1691 | 537 8v | 58 | 54 | 4 | 0 | read in part |
 | Codex 535 f. 16v, Florence, 18 December 1691 | 535 16v | 11 | 10 | 1 | 0 | read |
 | Codex 535 f. 48v, postscript, Dal Poggio Imperiale, 8 July 1692 | 535 48v | 18 | 17 | 1 | 0 | read |
@@ -407,6 +466,8 @@ word as sure, against its own rule. It is now `supplied`:
 - Codex 533 runs 19r, 25r a, 25r b, 26r b, 36r - blocker: no-key-material; letters decode in part but form no word, and no interline or key covers Cosimo's hand
 - Code numbers 14 (533 3r, 35v), 13, 22, 27, 104, 106, 110, 116, 10, 90, 30, 39 (534/531) - blocker: open-codes; no interline gives them; Penn Ms. Coll. 180 Folder 114 not seen
 - 26r c block of eight groups (13 14 19 25 34 39 36 37) - blocker: no-key-material; probably another table (System A) or code numbers
+- Words with a slip in Codex 536 and 531 (ff. 73r-118r), and the interlines of 531 ff. 54r, 54v and 83r - blocker: workable; f. 83r is a duplicate of 536 f. 106v with letters of the time, asked for in issue #5758; other duplicates may exist
+- Numbers 27, 36, 39, 43, 95, 103, 104, 106, 108, 112 in Codex 536 and 531 - blocker: open-codes; the sense gives a role for some of them only
 - Clear text of 1r lines 5-6 and 11-13, 1v lines 1 and 3 - blocker: illegible; needs a palaeographer
 - 35v line 0.635 signs 21-30 - blocker: illegible; the two passes and the image check leave both readings open
 - Blotted and doubtful figures of Codex 535, vol. 1, and TRO on f. 123v - blocker: workable; vol. 2 is a later copy with the figures and was used at some places only
@@ -416,6 +477,12 @@ word as sure, against its own rule. It is now `supplied`:
 - Clear text around the runs of 25r, 26r, 28v, 56r-57r, 63r, 70v (transcribed 16 Nov 2026, most words doubtful) - blocker: illegible; needs a palaeographer before those entries can be read
 
 ## Transcription doubts
+- the 0 of 40 in *buona* (531 f. 87r) - read: 40? (o either way); checked: image, decode; a blot, 0 or 1
+- the last figure of 42 91 31 in *contribuire* (531 f. 3r) - read: 31; checked: image (by the contributor's agents only), decode; small and heavy, 3 or 5
+- figures lost at the edge (531 ff. 87r, 87v, 108v; 536 ff. 152v, 161r, 170v, 225v, 437v) - read: holes; checked: image (by the contributor's agents only), decode
+- wrong or missing figures (531 ff. 74r, 87r, 108r, 111r, 118r; 536 ff. 145r, 153r, 162r, 170v, 276r, 297r, 298v, 371v, 437v) - read: as written, holes; checked: image (by the contributor's agents only), decode
+- points without a use or not seen (531 ff. 3r, 87r, 87v, 89r, 91v, 118r; 536 ff. 106v, 145r, 160r, 207r, 225v, 244r, 256r) - read: holes; checked: image (by the contributor's agents only), decode
+- X:bre in two dates (536 f. 106v, 1690; f. 371v, 1694) - read: December; checked: image (by the contributor's agents only), decode does not apply; it could be 9:bre, November
 - 17 or 27 for 11 or 21 (534 ff. 77r, 78r, 98v twice, 100r, 102r, 103v) - read: as written, holes; checked: image, decode; the scan has a figure with a hook like the small 7 of the clerk
 - FIERESSE and RDCEREFFE (534 f. 51r) - read: not read; checked: image (by the contributor's agents only), decode; heavily written over, open
 - [35] before [104] (534 f. 33r) - read: 35; checked: image (by the contributor's agents only), decode (a number for a person, so no letters to test); blotted, open
@@ -436,7 +503,7 @@ not repeated here. None of the doubts below is settled.
 - the other doubtful clear words - read: marked (?) in `readings/clear_context_533.md`, counted per entry in `readings/clear_context_533.tsv` (clear_doubtful: 19, 14, 15, 31, 5, 20); checked: image (two passes), decode not applicable (clear text); open, needs a palaeographer
 
 ## Escalation
-- [x] siblings: Codex 534 paged (ff. 120-586 surveyed; ff. 1-119 on contact sheets); Codex 531 and 536 sampled; the interlined 534 letters are the key source
+- [x] siblings: Codex 534 paged (ff. 120-586 surveyed; ff. 1-119 on contact sheets); Codex 531 and 536 sampled, their bare pages read on 31 Dec 2026; the interlined 534 letters are the key source
 - [x] clear-pages: no clear copy or decipherment of any Codex 533 run anywhere in the volume (every leaf paged)
 - [x] known-keys: the upstream medici_bia note's Codex 531 key is a different system (System A); DECODE searched for Montauti and Cosimo III by the 13 Nov sweep, 0 records
 - [x] print: Casciu, Verga, DBI, Galluzzi, Kühn-Steinhausen's 1938 festivities article, NDB: nothing (her 1938 edition of the Electress's letters and her 1939 biography not read); Acton not read; Florence State Archive inventories and the Medici Archive Project unreachable
@@ -465,7 +532,7 @@ is committed. The full images stay with Penn; folio numbers and manifests are in
 
 ## Credits
 
-- Rounds of 30 Dec 2026 (issues #5380, #5381, #5382, #5548, #5553): Tarruck Wheeler, with Claude (Anthropic). The match of Codex 535 and 537 with this key is from this project's hunt of 23 December 2026.
+- Rounds of 30 and 31 Dec 2026 (issues #5380, #5381, #5382, #5548, #5553, #5758, #5774): Tarruck Wheeler, with Claude (Anthropic). The match of Codex 535 and 537 with this key is from this project's hunt of 23 December 2026.
 Andrew Beling, with AI agents (Claude): the key rebuilt from the Codex 534 interlines, the tests, the two transcriptions
 of Codex 533, the reading. The first letter was checked by a second AI agent of ours that read it blind from the images
 first. The recipient's interlinear decipherments in Codex 534 (Montauti or his secretary, 1690) supply the key.

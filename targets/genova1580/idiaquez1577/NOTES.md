@@ -163,6 +163,11 @@ https://github.com/coforfe/carta-sfondrato-1581, texts CC BY 4.0). Files: transc
 - Checked in the review (30 Dec 2026): the table, typed again from the issue, gives all 84 posted lines; `docs/_replay.py` reproduces the two letters (the older texts are not in replay.py).
   Not checked: the photographs (PARES answered 403 to one plain request, and we stopped); the contributor's tests, which we read but did not run; the English report of 1581 that he cites. No person has checked the reading.
 
+## Juan Andrea Doria, 1 and 5 August 1581 (`doria1581/`, Brice Dudout, PR #5695, 31 Dec 2026)
+
+Two letters of Estado 1415 (nos. 43 and 44) with their decipherments of the time (nos. 38 and 41). A table made from 26 lines of the first missed its bar of 0.85 on the last 12 lines (0.834) and on the second letter (0.749).
+The folder adds code words that no other table here has, such as `{fol}` España, `{col}` emperatriz, `{rol}` Génova, `{jom}` merced, `{rum}` necessario, 46 allí, 90 cargo. It is not a reading and is not counted. Notes: [`doria1581/README.md`](doria1581/README.md).
+
 ## Juan Andrea Doria to Philip II, September 1577 (`doria1577/`, Brice Dudout, PR #5544, 31 Dec 2026)
 
 Three letters from Genoa in the same legajo, read with the table of this folder. Full notes: [`doria1577/NOTES.md`](doria1577/NOTES.md). The profile of the pull request is kept

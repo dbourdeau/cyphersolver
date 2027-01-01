@@ -540,6 +540,78 @@
     "image_quality": "good",
     "notes": "Copied from the image by the contributor's agent. Compared with the public scan in the review by an AI agent: both pages and the clear copy. No person has checked it."
    }
+  },
+  {
+   "id": "11652 p. 9",
+   "read": "read",
+   "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.4/11652, PDF p. 9",
+   "date": "1879-01-24",
+   "year": 1879,
+   "country": "Mexico",
+   "route": "Monterrey -> Mexico City",
+   "places": {
+    "from": "Monterrey",
+    "to": "Mexico City"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "Clear text of the time: p. 10.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 35,
+    "distinct": 23,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription_5676.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11652.pdf#page=9",
+    "image_quality": "good",
+    "notes": "Copied from the image by the contributor's agent. Not compared with the scan in the review. No person has checked it."
+   }
+  },
+  {
+   "id": "11652 p. 33",
+   "read": "read",
+   "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.4/11652, PDF p. 33",
+   "date": "1879-05-16",
+   "year": 1879,
+   "country": "Mexico",
+   "route": "Monterrey -> Mexico City",
+   "places": {
+    "from": "Monterrey",
+    "to": "Mexico City"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "Clear text of the time: p. 35.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 108,
+    "distinct": 44,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription_5676.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11652.pdf#page=33",
+    "image_quality": "good",
+    "notes": "Copied from the image by the contributor's agent. Not compared with the scan in the review. No person has checked it."
+   }
   }
  ],
  "system": {
@@ -642,6 +714,12 @@
    "date": "2026-12-31",
    "kind": "verification",
    "what": "6 more telegram(s) (issues #5660 and #5671) run through the key by script: 88 of 116 cipher words straight from the key, 28 more from the clear copies, 0 not settled.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "verification",
+   "what": "2 more telegram(s) (issue #5676) run through the key by script: 24 of 30 cipher words straight from the key, 6 more from the clear texts of the time, 0 holes.",
    "result": "worked"
   }
  ],
@@ -796,6 +874,25 @@
     "who": "contemporary",
     "role": "key or decipherment used",
     "note": "Clear copies or solutions of the time in the same files (12358 p. 187; 12358 p. 193; 12358 p. 203; 12358 p. 244; 12359 p. 30; 12749 pp. 134-135)."
+   },
+   {
+    "who": "tox5tox5",
+    "role": "solution",
+    "date": "2026-12-31",
+    "note": "The readings. With Claude (Anthropic); CC BY 4.0.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5676"
+   },
+   {
+    "who": "tox5tox5",
+    "role": "transcription",
+    "date": "2026-12-31",
+    "note": "Copies of the telegrams. With Claude (Anthropic); CC BY 4.0.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5676"
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "Clear copies and decipherments of the time in the files, for 11652 p. 9; 11652 p. 33."
    }
   ],
   "gaps": [
@@ -1148,6 +1245,54 @@
      "reader_kind": "model",
      "date": "2026-12-31",
      "note": "Read in Spanish, clear and cipher together: whole sentences. Compared with the public scan in the review by an AI agent: both pages and the clear copy. No person has checked it."
+    }
+   },
+   {
+    "doc": "11652 p. 9",
+    "label": "24 January 1879, Treviño: the cavalry of the Bravo line",
+    "state": "read",
+    "language": "es",
+    "transcription": "transcription_5676.txt",
+    "decryption": "decryption_5676.txt",
+    "reading": "reading_5676.md",
+    "reading_section": "## 24 January 1879, Treviño: the cavalry of the Bravo line",
+    "cipher_markup": "**",
+    "translation": "translation_5676.md",
+    "summary": "He asks whether to take cavalry from the line of the Bravo and send it to San Luis.",
+    "cipher_words": 8,
+    "holes": 0,
+    "read_share": 1.0,
+    "note": "5 of 8 cipher words straight from the key, 3 more from the clear text of the time, 0 holes.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5676 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-31",
+     "note": "Read in Spanish, clear and cipher together: whole sentences. Not compared with the scan in the review. No person has checked it."
+    }
+   },
+   {
+    "doc": "11652 p. 33",
+    "label": "16 May 1879, Treviño: General Ceballos hidden in San Luis",
+    "state": "read",
+    "language": "es",
+    "transcription": "transcription_5676.txt",
+    "decryption": "decryption_5676.txt",
+    "reading": "reading_5676.md",
+    "reading_section": "## 16 May 1879, Treviño: General Ceballos hidden in San Luis",
+    "cipher_markup": "**",
+    "translation": "translation_5676.md",
+    "summary": "News that General Ceballos is hidden in San Luis Potosí, perhaps waiting for a revolutionary movement.",
+    "cipher_words": 22,
+    "holes": 0,
+    "read_share": 1.0,
+    "note": "19 of 22 cipher words straight from the key, 3 more from the clear text of the time, 0 holes.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5676 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-31",
+     "note": "Read in Spanish, clear and cipher together: whole sentences. Not compared with the scan in the review. No person has checked it."
     }
    }
   ],

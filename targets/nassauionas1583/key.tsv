@@ -1,0 +1,9 @@
+# The table of scan 100: the first row is the plain alphabet, the five below it are the same alphabet begun at i, o, n, a, s. row, cipher alphabet under a b c ... z, kind, source
+# The first letter is written with row 1, the second with row 2 ... the sixth with row 1 again; each piece starts afresh. v = u.
+sign	value	kind	source
+plain	abcdefghiklmnopqrstuwxyz	plain	scan 100
+row 1 (i)	iklmnopqrstuwxyzabcdefgh	row	first letter in the fold; last column h
+row 2 (o)	opqrstuwxyzabcdefghiklmn	row	first letter in the fold; last column n
+row 3 (n)	nopqrstuwxyzabcdefghiklm	row	first letter in the fold; last column m
+row 4 (a)	abcdefghiklmnopqrstuwxyz	row	first letter in the fold; last column z
+row 5 (s)	stuwxyzabcdefghiklmnopqr	row	first letter in the fold; last column r

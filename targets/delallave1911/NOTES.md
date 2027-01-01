@@ -51,3 +51,14 @@ With this list, a number between two known ones can be placed in the alphabet at
 ## Reproduce
 
 `python3 targets/delallave1911/replay.py`; `python3 docs/_replay.py delallave1911 --check`; `python3 targets/delallave1911/control.py`.
+
+## Independent verification (31 December 2026)
+
+(Maintainers' note: this section is the contributor's account. His own copy was not submitted, so the comparison cannot be repeated from the folder.)
+
+Independent blind verification by Jakub Frąckiewicz (`kubafracek`) with Gemini (Antigravity) against fresh downloads of all four CEHM-Carso viewer JPEGs (`CDLIV.2a.1910.18.212` images `0001`–`0003` and contemporary typed clear copy `CDLIV.2a.1910.18.211` image `0001`), read before opening `transcription.txt` or `key.tsv`:
+
+- **Telegram form (`18.212`, images 1–3, `40 / 40` numbers).** Zoomed crops confirm all 40 two- and three-digit code numbers and every clear Spanish word, header (`S. A. Tuxtla`, `6 May 1911`, `Recibido en Mex`, `H.D. 8-10 pm`, `H.R. 1-48`), and signature (`El Coronel G G de la Llave`) match `transcription.txt` exactly once the contemporary decoder's heavy diagonal check slashes across the numbers on p. 2 are separated from the underlying digits (specifically confirming `59` on `2.02`, `58` on `2.03`, `217` and `284` on `2.04`, and `255` on `2.06`).
+- **Contemporary typed copy (`18.211`, image 1).** Confirmed verbatim (`San Andrés Tuxtla, 7 de mayo de 1911`, `GAUDENCIO [caret pencil: Gonzales] DE LA LLAVE`, top-left pencil `Tomo IV. folio 256`, and bottom pencil note `Corrió original el libramiento relativo el 28 de Abril ppdo`).
+- **Replay & control reproduction (`python -B`).** `targets/delallave1911/replay.py`, `targets/delallave1911/control.py` (`longest run in alphabetical order: 27 of 28`; `100,000 random orders: mean 8.08, max 14, as long or longer: 0`), and `docs/_replay.py delallave1911 --check` (`12/12` words, `40/40` units, `100.0%`) all reproduced cleanly. Existing transcription, key, reading, and replay files are left untouched.
+

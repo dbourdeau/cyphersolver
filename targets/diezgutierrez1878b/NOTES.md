@@ -1,5 +1,7 @@
 # diezgutierrez1878b: Carlos Díez Gutiérrez, San Luis Potosí, to the Secretary of War, 25 July 1878: telegram in a key the ministry had lost (catalogue 11480) [decoded, not read; held-out test met]
 
+31 December 2026: 4 more telegrams (issues #5676 and #5679; 4 read), in the section "Four more telegrams, 1879 to 1882: the key confirmed".
+
 **State: decoded, not read; held-out test met.** There is no reading_review. 29 of 36 cipher words come from the key without a slip (81%); 7 have one wrong number. Counting those as sure, as the table does, gives 35 of 36, one word still open. The held-out test **met** its criterion (0.949; best of 200 shuffled keys 0.407). No person has checked the images or the reading.
 
 ## The documents
@@ -92,6 +94,36 @@ The strict count stays 29 of 36, and the state stays "decoded, not read".
 - "comunica" is spelled *cgmunica*, "Matehuala" *matchuala*, "Pedro" *pevro*, "Martínez" *martineo* and later *martines*, "de" *dd*, "necesitarse" *necesitarce*, "en" *xn*: one wrong number each (z/s and s/c may be spelling)
 - line 9, second number (`43 50`, in *ignorándose*) - read: `50` (o); the blind second transcription gives 51 first and 50 as the alternative
 - `39` before *gnorándose* (line 8) - this cell of the table is empty (row 3 ends at z); 29 is i, so the tens digit is probably a slip
+
+## Four more telegrams, 1879 to 1882: the key confirmed (issues #5676 and #5679)
+
+Added on 31 December 2026 from issues #5676 and #5679 (tox5tox5, with Claude, CC BY 4.0). [Reading](reading_5676-5679.md) · [English](translation_5676-5679.md) · [transcription](transcription_5676-5679.txt) · [word by word](words_5676-5679.tsv) · [check](decode_5676-5679.py)
+
+One of General Altamirano, two of the governor and one of Colonel Sóstenes Vega. All have clear copies, and no cell had to be added: a strong confirmation of the key of the first telegram, which stays decoded, not read.
+
+| page | from, to | place, date | clear text of the time | signs | cipher words | from the key | from the clear text | holes | state |
+|---|---|---|---|---|---|---|---|---|---|
+| [11652 p. 21](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11652.pdf#page=21) | Gen. J. Altamirano to the Minister of War | San Luis Potosí, 1 April 1879 | p. 25 | 132 | 27 | 21 | 6 | 0 | read |
+| [11654 pp. 68-69](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11654.pdf#page=68) | Gov. Carlos Díez Gutiérrez to the Minister of War | San Luis Potosí, 16 May 1880 | p. 70 | 184 | 32 | 26 | 6 | 0 | read |
+| [11654 p. 80](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11654.pdf#page=80) | Gov. Carlos Díez Gutiérrez to the Minister of War | San Luis Potosí, 3 July 1880 | p. 81 | 178 | 32 | 31 | 1 | 0 | read |
+| [11656 p. 133](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11656.pdf#page=133) | Col. Sóstenes Vega to the Minister of War | Ciudad del Maíz, 25 September 1882 | p. 134 | 90 | 15 | 11 | 4 | 0 | read |
+
+Together: 584 signs, 106 cipher words, 89 from the key, 17 more from a clear text of the time, 0 holes (106 of 106, 100.0%).
+
+Words that the signs do not give exactly (in brackets what the key gives):
+
+- 11652 p. 21: *instrucciones* (instruruccions), *plan* (rlan), *lo* (l), *que* (ape), *bandoleros* (bandoleroleros), *de* (je)
+- 11654 pp. 68-69: *he* (be), *personalmente* (persknalmente), *Ministerio* (minitterio), *poca* (pzca), *importancia* (importancga), *pasiones* (pacionea)
+- 11654 p. 80: *lo* (ro); signs left over: 43 (d)
+- 11656 p. 133: *trajeron* (trajnron), *Cura* (bura), *Matamoros* (matamorou), *acompañaba* (abompañaba)
+
+Checks:
+
+- The key was run over all the signs by script (decode_5676-5679.py --check): the counts are in the table. A word with a wrong, missing or supplied letter is a hole, unless a clear text of the time gives it.
+- The scans were not compared in the review; the transcription is the contributor's.
+- No person has checked the images or the texts. The printed literature and DECODE were not searched for these telegrams.
+
+Credit: tox5tox5, with Claude (Anthropic) (issues #5676 and #5679): the copies, the readings and the translations. Images: AHSEDENA, Memórica México (linked, not copied).
 
 ## Remaining gaps
 

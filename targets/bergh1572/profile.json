@@ -1,0 +1,182 @@
+{
+ "schema_version": 1,
+ "target": "bergh1572",
+ "title": "Count Willem van den Bergh to William of Orange, 19 September 1572",
+ "documents": [
+  {
+   "id": "1572-09-19",
+   "read": "read",
+   "shelfmark": "Koninklijk Huisarchief, The Hague, A 11/XIV A/10-12 (WVO 11106)",
+   "date": "19 September, without a year",
+   "year": 1572,
+   "country": "Dutch Republic",
+   "route": "not stated",
+   "language": "French",
+   "pages": 1,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 528,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://resources.huygens.knaw.nl/wvo/app/brief?nr=11106",
+    "image_quality": "fair",
+    "notes": "Two copies from the scans by the contributor's AI agents, the second without key or text; 777 of 800 signs the same (contributor's figure). The scan was not opened in the review: the server could not be reached."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "polyalphabetic"
+  ],
+  "summary": "Two simple alphabets in turn, one for every second word; the other signs mean nothing and stand between the words.",
+  "symbol_kind": "letters and symbols",
+  "distinct_symbols": 66,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": true
+  },
+  "key_order": "alphabetical",
+  "word_division": "separator symbol"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "found": "not found",
+   "used": false,
+   "where": "No decipherment and no print found. The database of the correspondence of William of Orange notes: wholly in cipher, without a key."
+  },
+  "attack": "ciphertext-only",
+  "inputs": [
+   "images"
+  ],
+  "human_role": "Jacob Houtrouw directed the work of an AI agent. No person has checked the signs or the reading.",
+  "models": [
+   "contributor's AI agent (named in the issue)"
+  ],
+  "first_date": "2026-12-30",
+  "last_date": "2026-12-31"
+ },
+ "solution": [
+  {
+   "date": "2026-12-31",
+   "kind": "solver",
+   "what": "A search with one alphabet for the whole letter found nothing.",
+   "result": "failed",
+   "technique": [
+    "automated search (unspecified)"
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "hypothesis",
+   "what": "Vowels and odd signs taken as word breaks; the pattern of \"des affaires de\" found.",
+   "result": "worked",
+   "technique": [
+    "repeat/pattern analysis",
+    "key-structure hypothesis"
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "reading",
+   "what": "Two alphabets for alternate words, both in alphabetical order, read the letter.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "literature search",
+   "what": "Groen van Prinsterer and the web searched for a print of the letter: none.",
+   "result": "ruled out"
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "verification",
+   "what": "All 528 signs were put through the two alphabets: the contributor's 116 words come out. Five have a wrong sign, so 111 of 116. A web search and Groen show no print of the letter.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "From the shapes of the words: affaires, entendre, tristes. Every second word went into another alphabet; in both the values run in alphabetical order.",
+  "key_file": [
+   "key.tsv"
+  ],
+  "contribution": [
+   "key recovered",
+   "transcription"
+  ],
+  "fraction_read": 0.9569,
+  "fraction_read_unit": "words",
+  "fraction_read_method": "measured",
+  "fraction_read_source": "111 of 116 cipher words (replay.tsv; holes in square brackets in reading.md).",
+  "verification": [
+   "key confirms",
+   "historical consistency"
+  ],
+  "validation": {
+   "date": "2026-12-31",
+   "verdict": "pass",
+   "notes": "Two regular alphabets read the whole letter. The people and events fit September 1572; the contributor looked them up after the key was written down."
+  },
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "houtrouw",
+    "role": "new cipher with solution",
+    "date": "2026-12-31",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5703",
+    "note": "Jacob Houtrouw (writing as Jake Tschakka), with an AI agent: transcription, key, reading and translation."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "five words with a wrong sign",
+    "blocker": "illegible",
+    "detail": "slips of the writer; nothing more can be got from this copy"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "1572-09-19",
+    "label": "19 September [1572]",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "state": "read",
+    "language": "fr",
+    "cipher_words": 116,
+    "holes": 5,
+    "read_share": 0.9569,
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5703 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-31",
+     "note": "A coherent French letter with five slips of one letter. No person has checked it."
+    },
+    "summary": "Duke Erich of Brunswick marches with 3,000 horse and fifteen companies; the count asks for news of France and regrets the failed attempt on Amsterdam."
+   }
+  ],
+  "first_break": true
+ }
+}

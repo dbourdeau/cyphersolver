@@ -1,5 +1,7 @@
 # English translation: images 35 (left), 85, 87 (left) and 87 (right) (key page 4)
 
+> Note, 31 December 2026: the sign printed here as `пе` is to be read `пс` (посылки, parcels), by the first words of image 65 and Jacob Houtrouw, issue #3611. The translation "correspondence" is wrong there; "printed page 4" is page 8 of the printing.
+
 From issue #3871 (João Costa / `joaocpst-code` with Antigravity Gemini Carbon, CC BY 4.0). `(?)` = not sure. Abbreviations: `пе.` = correspondence / mail drop; `п.` = letters; `пк.` = parcels; `Т.` = Turkestan Military District; `О.` = Odessa Military District; `О. В. Д.` = Don Cossack Host Region; `З.-пе` = foreign correspondence.
 
 ## image 35 (left) — Т. (continuation)
