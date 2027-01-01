@@ -1,4 +1,4 @@
-"""Sheets for deciding corrections to bands 01-02 of a pilot project.  python review_sheet.py PROJECT_DIR OUT_DIR
+"""Sheets for deciding corrections to bands 01-02 of a pilot project.  python review_sheet.py PROJECT_DIR OUT_DIR [ctts_first]
 
 lines.png pages: each manuscript line enlarged, box number and type name over each box.
 types.png: every box of those bands, grouped by type, with band:number, so that misfits show.
@@ -7,13 +7,14 @@ Box numbers are the row numbers (from 1) in positions/<band>_positions.txt.
 import sys
 from pathlib import Path
 from PIL import Image, ImageDraw, ImageFont
-P, O = Path(sys.argv[1]), Path(sys.argv[2]); O.mkdir(parents=True, exist_ok=True)
+P, O = Path(sys.argv[1]), Path(sys.argv[2]); CT = sys.argv[3] if len(sys.argv) > 3 else "ctts"; O.mkdir(parents=True, exist_ok=True)
 F = lambda s: ImageFont.truetype('arialbd.ttf', s)
-names = [l.rstrip('\n').split(';')[1] for l in open(P / 'ctts/colors.txt', encoding='utf-8')]
+names = [l.rstrip("\n").split(";")[1] for l in open(P / CT / "colors.txt", encoding="utf-8") if l.strip()]
 G = {}
 for img in sorted((P / 'images').glob('*_b0[12].png')):
     im = Image.open(img).convert('RGB'); rows = []
-    for n, l in enumerate(open(P / 'ctts/positions' / (img.stem + '_positions.txt'), encoding='utf-8'), 1):
+    for n, l in enumerate(open(P / CT / "positions" / (img.stem + '_positions.txt'), encoding='utf-8'), 1):
+        if not l.strip(): continue
         x, y, w, h, t = l.split(); rows.append((n, float(x), float(y), float(w), float(h), names[int(t)]))
     b = img.stem[-1]; W = im.width // 2 + 40
     for half in (0, 1):
