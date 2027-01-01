@@ -46,7 +46,7 @@ Blind sheet HU (16 Dec 2026): five doubtful figures and one control, crops only,
 - 25 (Posada, form (3), line 4, group 1) - read: 25; checked: image, decode, blind reader (25, "or possibly 75"; ink blot); 25 = j gives *dejársele*, 75 = t would give *detársele*. Kept 25; the word is counted as read.
 - 01 (8 August, line 3, group 6) - read: 01; checked: image, decode, blind reader (07); the writer crosses his 7 (*47*, and 07 = x in *México*, line 6) and gives his 1 a hooked uncrossed stroke (01 in lines 4, 6, 7 and 8). Ambiguous 01/07 at native resolution; read as 01 by the sense (*servicio*), counted as a one-sign slip. Not an emendation.
 - 99, 89 (8 August, line 8, groups 6 and 8) - read: 99, 89; checked: image, decode, blind reader (99, 89); with the row-4 start set by the sense they decode to n and d (*con Ud.*). Their values rest on the sense (row 4); holes.
-- 31 (Posada, form (2), line 5, group 1) - read: 31; checked: image, decode; the first figure is written over another stroke. 31 = t (*Trucy*); 21 would be f. No second reader.
+- 31 (Posada, form (2), line 5, group 1) - read: 31; checked: image, decode; the first figure is written over another stroke. 31 = t (*Trucy*); 21 would be f. The second AI copy of 1 January 2027 also has 31.
 - [struck] (Posada, form (2), line 9) - read: not read (struck-out clear word after *General*); checked: image, decode (outside the cipher, so no decode applies); illegible under the strike.
 
 ## Remaining gaps
@@ -79,6 +79,8 @@ python docs/_validate.py rubionavarrete1913
 William Williams, with Google Gemini (transcription, first decryptions from context, archive search) and Anthropic Claude (image check, four-row structure, exhaustive search and controls, write-up). AI agents did the cryptanalysis; the contributor read the doubtful figures blind. `_check_reading.py` gives *marginal* on the 8 August reading (2 of 4 sentences): its three short clear lines (place, date, signature) count as sentences.
 
 ## Independent verification (1 January 2027)
+
+(Maintainers' note, 1 Jan 2027: this section is the contributor's account. The blind copy itself was not submitted, so the comparison cannot be repeated from the folder. The reading and the transcription were made by an AI model. In the review the replay gave the figures below; the scans were not opened.)
 
 Performed an independent blind verification directly from all three CEHM-Carso native scans:
 - `DLXXIII.1.30.5-49.0001.jpg` (`1560×2129`, SHA-256 `e86040bd2fbc693b0c6032ee89df9dd5c8405b1a2852bbec2635ff453bb2f23a`)
