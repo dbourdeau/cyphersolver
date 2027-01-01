@@ -1,12 +1,12 @@
 # Sperm whale codas treated as an unknown cipher (January 2027)
 
 **Nothing was deciphered.** No coda can be given a meaning from this data. What can be measured is who is calling, how
-whales follow each other's tempo, and how much order the sequences carry. Not a cipher target: no lead, no catalogue entry.
+whales follow each other's tempo, how much order the sequences carry, and how tone varies apart from rhythm. Not a cipher target: no lead, no catalogue entry.
 
 ## Data
 
 `github.com/pratyushasharma/sw-combinatoriality` at `7228c8e` (Sharma, Gero et al., "Contextual and Combinatorial Structure
-in Sperm Whale Vocalisations"). Not copied here: the repository has no licence file. These are measured click timings, not audio.
+in Sperm Whale Vocalisations"). Not copied here: the repository has no licence file. These are measured click timings, not audio; the audio used for tone is listed below.
 
 - `DominicaCodas.csv`: 8,719 codas, 101 dates, with coda type, clan, social unit and, for some, the whale. 8,119 after dropping the NOISE types.
 - `sperm-whale-dialogues.csv`: 3,840 codas in time order with the speaker, 219 exchanges; one tag deployment day (sw061b) carries about half of the transitions.
@@ -27,6 +27,28 @@ in Sperm Whale Vocalisations"). Not copied here: the repository has no licence f
 | Zipf's law of abbreviation | rho = -0.34 over 25 types, p = 0.09 | not shown |
 | Menzerath's law | rho = -0.29 over codas, which are not independent; -0.14 over types, p = 0.51 | not shown |
 
+## Tone
+
+From audio: the Dominica Sperm Whale Project set (`huggingface.co/datasets/orrp/DSWP`, 1,501 files, CC BY 4.0; Paradise et al.,
+NeurIPS 2025). The files name no whale, date or order. Tone here is the click spectrum between 2 and 10 kHz with the file's
+noise subtracted: its centre, and whether it has one peak or more. Begus et al. describe this contrast as the coda vowels a (one
+peak) and i (two); their labels were not available here, so "one" and "two" below are this script's own measure.
+
+516 of 1,501 files were used (2,580 clicks). The rest had no clear set of 3 to 10 clicks, or timing unlike any labelled coda.
+
+| Question | Result | Standing |
+|---|---|---|
+| Do the clicks of one coda share a tone? | Centre frequency: 0.85 of the variance lies between codas; 0.66 if clicks are mixed among 5 neighbouring files (at most 0.69 in 200 runs) | holds, beyond the recording session |
+| Are there two kinds of coda? | 210 codas have two-peak clicks under 20% of the time and 125 over 80%; mixing the clicks gives 99 and 46 | holds |
+| Is tone free of rhythm? | Nearly: knowing the rhythm removes 0.08 of 0.92 bits. That link is above chance (0.04 with session and loudness held, p = 0.002): 73% of 4R2 codas have two peaks, 15% of 5R1 | tone is a mostly separate channel |
+| Does tone glide within a coda? | Median fall of 0.02 octaves, 61% falling; drift 0.09 octaves against 0.05 with clicks reordered | holds, small |
+
+So tone adds up to about 0.8 bits per coda beyond rhythm. That is capacity, not meaning, and some of it must be which whale was
+calling and how the recording was made: louder codas show fewer second peaks (rho = -0.42), and whale identity cannot be controlled here.
+Results are in `tone_results.json`; a stricter detection floor (`FLOOR=8`) gives the same conclusions.
+
+![Click spectra of one-peak and two-peak codas](tone.png)
+
 ## Why the codebreaker's attack fails
 
 A substitution attack against English recovered 600 enciphered English letters completely. The same attack on codas gives
@@ -39,7 +61,8 @@ known language had outside evidence, such as names or a bilingual. The equivalen
 
 ## Limits
 
-One population (Dominica), one species, timing only: click spectra ("coda vowels", Begus et al.) are not in these tables. The
+One population (Dominica), one species, and timing and tone come from different files, so tone could not be tested in
+conversation order or against known whales. The
 tests were not corrected for their number. Individual labels cover 2,081 codas.
 
 ## Rerun
@@ -47,3 +70,4 @@ tests were not corrected for their number. Individual labels cover 2,081 codas.
     pip install numpy scipy pandas scikit-learn
     python analyze.py <data dir> results.json <pg1342.txt>
     python robustness.py <data dir> <pg1342.txt> asym|lag|unit
+    python tone.py <DSWP wav dir> <DominicaCodas.csv> tone_results.json tone.png
