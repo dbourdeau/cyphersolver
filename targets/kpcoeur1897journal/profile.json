@@ -1,0 +1,157 @@
+{
+ "schema_version": 1,
+ "target": "kpcoeur1897journal",
+ "title": "K. P. in Le Journal, 13 February 1897",
+ "documents": [
+  {
+   "id": "1897-02-13",
+   "read": "read",
+   "shelfmark": "BnF JOD-220, Le Journal (Paris), 13 February 1897, p. 6, Petite Correspondance (bpt6k76176434)",
+   "date": "13 February 1897",
+   "year": 1897,
+   "country": "France",
+   "language": "French",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 747,
+    "distinct": 23,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://gallica.bnf.fr/ark:/12148/bpt6k76176434/f6.item",
+    "image_quality": "good",
+    "notes": "Verified at 2x zoom against the native BnF Gallica IIIF scan (bpt6k76176434 f6)."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "25-letter Caesar shift (+7, omitting w) monoalphabetic substitution over French with word division mostly kept.",
+  "symbol_kind": "letters",
+  "distinct_symbols": 25,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "word_division": "kept"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "found": "not found",
+   "used": false,
+   "where": "No earlier reading found in this repository, on Didier Müller's Le Figaro list, in open GitHub issues/PRs, or on the web."
+  },
+  "attack": "ciphertext-only",
+  "inputs": [
+   "images",
+   "transcription",
+   "cleartext context"
+  ],
+  "human_role": "João Costa directed the discovery, scan verification, and packaging with Antigravity.",
+  "models": [
+   "Antigravity"
+  ],
+  "first_date": "2027-01-01",
+  "last_date": "2027-01-01"
+ },
+ "solution": [
+  {
+   "date": "2027-01-01",
+   "kind": "solver",
+   "what": "Recovered the 25-letter Caesar shift (+7, omitting w) from ciphertext-only using language-model scoring and verified the full notice at 2x zoom against the native BnF IIIF scan.",
+   "result": "worked",
+   "technique": [
+    "exhaustive search",
+    "language-model scoring"
+   ]
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "verification",
+   "what": "Deterministic replay (check.py, docs/_replay.py --check: 173/187 exact reading words, 92.5%; 732/747 exact letters, 98.0%; 0 unmarked diffs) and statistical controls (control.py: Ctrl 1 z=+10.79, 0/2000; Ctrl 2 z=+44.69, 0/25 on fr-modern.o5.sp).",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "Single 25-letter Caesar shift (+7, omitting w) recovered from ciphertext-only decodes the 747-letter notice into connected French (173/187 exact reading words, 92.5%; 732/747 exact letters, 98.0%; 14 marked compositor/writer slips, 0 unmarked diffs).",
+  "key_file": [
+   "key.json"
+  ],
+  "contribution": [
+   "key recovered",
+   "transcription"
+  ],
+  "fraction_read": 0.9251,
+  "fraction_read_unit": "words",
+  "fraction_read_method": "measured",
+  "fraction_read_source": "173 of 187 reading words in the cipher passage exact (reading.md; 14 marked compositor/writer slips, 0 unmarked diffs; 732 of 747 letters exact, 98.0%).",
+  "verification": [
+   "key confirms",
+   "statistical test"
+  ],
+  "validation": {
+   "date": "2027-01-01",
+   "verdict": "pass",
+   "notes": "25-letter Caesar shift (+7, omitting w) over 747 ciphertext letters (173/187 exact reading words, 732/747 exact letters); Ctrl 1 (2000 random keys) z=+10.79 (0/2000) on fr-modern.o5.sp and z=+8.74 (0/2000) on fr-modern.o4.ns; Ctrl 2 (25 matched gibberish ciphertexts via SA) z=+44.69 (0/25) on fr-modern.o5.sp."
+  },
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "joaocpst-code",
+    "role": "new cipher with solution",
+    "date": "2027-01-01",
+    "source": "https://github.com/joaocpst-code",
+    "note": "Discovery, 2x BnF scan verification, ciphertext-only key recovery, reading, translation, and statistical controls, with Antigravity; CC BY 4.0 (data/docs) / MIT (scripts).",
+    "published": true
+   }
+  ],
+  "gaps": [
+   {
+    "item": "14 marked compositor/writer slips (e.g. alczlce -> seureux, xhz -> par, unenciphered de, inverted u/n in pnlexspjhisl, uzlmmlz, ivznl)",
+    "blocker": "illegible",
+    "detail": "minor single-letter typesetter/writer errors in the printed notice, all marked in square brackets in reading.md"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "1897-02-13",
+    "label": "13 February 1897",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "state": "read",
+    "language": "fr",
+    "cipher_words": 187,
+    "holes": 14,
+    "read_share": 0.9251,
+    "summary": "Passionate love notice acknowledging 41 and 42, reproaching the addressee for speaking of leaving at the slightest storm, and swearing lifelong devotion."
+   }
+  ],
+  "first_break": true
+ }
+}
