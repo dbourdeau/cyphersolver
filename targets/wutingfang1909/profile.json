@@ -82,10 +82,11 @@
   "models": [
    "Sol high (first transcription, lookup and contextual comparison)",
    "OpenAI GPT-6.2 Sol high (independent blind visual reading of the two disputed groups)",
-   "Sol high (independent complete-form cold transcription and lookup; separate contextual review)"
+   "Sol high (independent complete-form cold transcription and lookup; separate contextual review)",
+   "Gemini (Google Antigravity)"
   ],
   "first_date": "2026-12-12",
-  "last_date": "2026-12-12"
+  "last_date": "2027-01-01"
  },
  "solution": [
   {
@@ -104,6 +105,12 @@
    "date": "2026-12-12",
    "kind": "verification",
    "what": "The receiving docket duplicates positions 4–17 as Han characters. The Rockhill invitation, Ministry instruction and follow-up identify the Philippine Islands Medical Association meeting in Manila. The independent cold replay agrees on all 19 characters. Printed table checks corroborate 5002 and 6230.",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "verification",
+   "what": "Independent blind verification by Jakub Frąckiewicz (kubafracek) with Gemini (Google Antigravity), AI-assisted without separate human sign check. Blind transcription from 2x/4x crops of Wikimedia PDF p. 44 (SHA-256 78e411a9aaef4b65d67e7c25edb95e05f3bfd2debd156dc824d1fb412be92683) matched all 16 five-digit groups (80/80 digits, 0 discrepancies), including 19318 and 73255. Independently confirmed all 19 codes against Unicode Unihan 18.0.0 kTaiwanTelegraph, local replay.py --check (19 characters exact, 4 padding zeroes excluded), and PDF pp. 40–43 context including the 14-character docket match.",
    "result": "worked"
   }
  ],
