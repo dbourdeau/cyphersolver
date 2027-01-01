@@ -66,7 +66,7 @@ The signs the contributor marked doubtful (`?` in his sign lists), with the valu
 ## Open checks (not unread pieces)
 These do not leave any word of the five texts unread; they are checks still owed on a reading that reads.
 - R5524 and R5529, in this key, are decoded and not read (section above): the transcriptions need another look at the image, the sign C first.
-- R5568 slips 2 and 3 are in other ciphers and not part of this target (one key, one entry); they stay in catalogue 2641, unread.
+- R5568 slips 2 and 3 are in other ciphers and not part of this target (one key, one entry); they stay in catalogue 2641. Slip 2 was later identified (Mikael Hammarlind, issue #6009, 1 January 2027): Prospero da Camogli to the Duke of Milan, Reims, 13-17 August 1461, printed from the decipherment of the ducal chancery in Mandrot, *Dépêches des ambassadeurs milanais en France*, I, no. VII. The slip itself was not compared here; slip 3 stays unread.
 - the sense of *invagita* (R5459 row 5): the word is clear sign by sign, its sense (*invaghita*?) open.
 - the years: R5574 1461-63 and R5459/R5460 1459-60 by inference (not checked against the DBI).
 - the sign lists were compared with the images only at the doubtful signs (above), at R5460 row 1 and postscript (review of #2580) and at the sheet (review of #2572); no full sign-by-sign comparison and no blind second transcription.

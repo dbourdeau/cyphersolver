@@ -1,6 +1,6 @@
 # Pericard, Paris, 21 July 1593: a small intercepted note with figures and cover words (BnF fr. 3984 f. 152)
 
-**State:** read in part. The key was recovered from the letter itself. All 104 letter signs have a value and the sentences hold together; four cover words for persons or places (Adveniat, Regnum, Tuum, Fiat) are not identified. The cipher is short: 108 signs, 26 words, of which 20 are counted as sure.
+**State:** read in part. The key was recovered from the letter itself. All 104 letter signs have a value and the sentences hold together; four cover words for persons or places (Adveniat, Regnum, Tuum, Fiat) are not identified. The cipher is short: 108 signs, 26 words, of which 20 (77%) are counted as sure. That is just over the 75% for "read", but the letter is kept one state lower: 16 of the 27 letter signs occur only once or twice, the transcription is not blind, and four of the 26 words are names nobody has identified.
 
 Where: BnF Français 3984 no. 73, f. 152r, [Gallica view 280](https://gallica.bnf.fr/ark:/12148/btv1b9060633d/f280.item). A narrow slip, 14 lines, mostly clear. The name Pericard comes from the BnF inventory ("Lettre, avec chiffre, du Sr P[ericard]"); the slip has only a mark.
 

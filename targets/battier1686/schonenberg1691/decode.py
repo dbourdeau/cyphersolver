@@ -20,6 +20,7 @@ def key():
 def tokens():
     for l in (H / 'blind_transcription.txt').read_text(encoding='utf8').splitlines():
         if re.match(r'L\d\d ', l):
+            l = l.replace('742|?', '741')   # L02: 741, not 742. The last figure is the clerk's L-shaped 1, as in 21 (L05), 112 (L03) and 291 (L10). The blind file is kept as it was.
             yield l[:3], [t.rstrip('?') for t in re.sub(r'\[[^\]]*\]\??', '', l[4:]).split()]
 
 def value(t, k):

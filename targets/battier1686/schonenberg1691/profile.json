@@ -7,7 +7,7 @@
    "id": "scan-131",
    "read": "read",
    "shelfmark": "Nationaal Archief, The Hague, 1.01.02 (States General), inv. 4048, scan 131 right",
-   "date": "18 January 1691 (inferred)",
+   "date": "18 January 1691",
    "year": 1691,
    "country": "Dutch Republic",
    "route": "The Hague -> Madrid",
@@ -120,7 +120,7 @@
    "technique": [
     "plaintext matching"
    ],
-   "what": "Clear draft on scans 137-138 opened after the reading was hashed: same text but for the differences in corrections.tsv, seven words corrected from it.",
+   "what": "Clear draft on scans 137-138 opened after the reading was hashed: same text but for the differences in corrections.tsv, six words corrected from it.",
    "result": "worked"
   },
   {
@@ -136,17 +136,17 @@
  "outcome": {
   "class": "read",
   "key": "recovered",
-  "method": "read with known key",
-  "method_basis": "The key is the surviving code book NA 1.10.29 inv. 1209.",
+  "method": "read after matching with key from external sources",
+  "method_basis": "The surviving code book NA 1.10.29 inv. 1209, made for Battier in Madrid and already used for his letters (targets/battier1686), had not been connected with this page; it was found to fit and applied.",
   "contribution": [
    "transcription",
    "sender or date identified",
    "catalogue correction"
   ],
-  "fraction_read": 0.9255,
+  "fraction_read": 0.9362,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "count.py: 87 of 94 words read from the cipher; 7 corrected from the draft are not counted.",
+  "fraction_read_source": "count.py: 88 of 94 words read from the cipher; 6 corrected from the draft are not counted.",
   "verification": [
    "independent clear copy",
    "matched control",
@@ -174,7 +174,7 @@
   ],
   "texts": [
    {
-    "doc": "scan-131",
+    "doc": "scan-131", "reading_review": {"grade": "A", "by": "PR review of #5976 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2027-01-01", "note": "Read the whole passage as Dutch against the clear draft and the English: coherent sentences. 88 of 94 words come from the cipher, 6 are corrected from the draft. All 18 lines were compared with the scan; one group was corrected (741 for 742)."},
     "label": "Enciphered passage, scan 131 right",
     "transcription": "blind_transcription.txt",
     "decryption": "decryption.txt",
@@ -182,7 +182,9 @@
     "translation": "translation.md",
     "language": "nl",
     "state": "read",
-    "read_share": 0.9255,
+    "cipher_words": 94,
+    "holes": 6,
+    "read_share": 0.9362,
     "summary": "The Spanish troops in the Spanish Netherlands have shrunk for want of pay and cannot make up fifteen thousand men; magazines are badly stocked, few places could stand a siege, and the fortifications are left unrepaired."
    }
   ],

@@ -136,6 +136,11 @@ the same). Ruled out. A ciphertext-only attempt on it ([r1409_solve.py](r1409_so
 homophonic letters, then letters or pairs for every symbol, Italian and German, shuffled control) did not converge
 (Italian −2.61 real vs −2.85 shuffled; German degenerate); R1409 is outside this target and stays unread.
 
+*Correction, 1 January 2027 (Mikael Hammarlind, issue #6007).* DECODE's transcription has a line that is not on the page
+(f. 178v): the old line 54 of `r1409_ct.txt`, 14 tokens, is the start of line 55 run into the end of line 53. It is out of the
+file now, and `r1409_test.py` leaves it out. The count above (1,328) and the scores were made with that line in and were not
+made again. The image was not opened here.
+
 **No key record fits R1408.** None has an ordered numeric alphabet on 13–33 with letter nulls and codes 100–223:
 R1392 German (1592); R1393, R1394, R1396, R1397, R1399, R1400 French keys of the Henri IV years (Biron, Montpensier,
 Dombes); R1395 and R1405 Latin graphic-sign keys for the Turkish court; R1398 French (f. 153); R1402 *Cyphra in

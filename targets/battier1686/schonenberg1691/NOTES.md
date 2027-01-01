@@ -1,6 +1,6 @@
 # The States General to Schonenberg in Madrid, 18 January 1691: enciphered passage (catalogue 12917)
 
-Status: **read with known key**, 1 January 2027. All 172 cipher groups have a value. The clear draft of the same passage stands on scans 137 and 138 of the same volume and agrees.
+Status: **read after matching with key from external sources**, 1 January 2027. All 172 cipher groups have a value. The clear draft of the same passage stands on scans 137 and 138 of the same volume and agrees.
 
 The catalogue lists this page as "Prince of Waldeck to the States General, Maastricht, 14 January 1691". **The cipher is not Waldeck's.** It is the secret part of the instruction that the States General resolved to send to Schonenberg, who looked after their affairs in Madrid.
 
@@ -10,7 +10,7 @@ Nationaal Archief, The Hague, 1.01.02 (States General), inv. 4048 (secret minute
 
 - Scan 131, right page: 18 lines of cipher, no heading, no clear text. The left page is the cover of the minute before it ("Secreet Mercurij den 17 January 1691, Missive Prins van Waldeck"), which is how the page came to be listed under Waldeck. Scan 129 has that minute: a letter of Waldeck of 14 January from Maastricht, no resolution taken.
 - Scan 133, right page, heads the next day: Thursday 18 January 1691. Scans 134 to 136 have the resolution on Schonenberg's letter from Madrid of 27 December, about help for the Spanish Netherlands.
-- Scan 137, right page, and scan 138, left page: a further resolution in another hand, with corrections. It is undated, but refers to "haer Ho: Mo: resolutie op huyden genomen" (the resolution taken today), so 18 January is inferred. Schonenberg is to be written to "boven het geen" (beyond what) is in that resolution. In it "want" and, further down, "en dat" are underlined. The cipher starts at the first and stops just before the second: the underlining marks what was to be enciphered.
+- Scan 137, right page, and scan 138, left page: a further resolution in another hand, with corrections. It is headed in the left margin "Secreet, den 18 January 1691" and refers to "haer Ho: Mo: resolutie op huyden genomen" (the resolution taken today). Schonenberg is to be written to "boven het geen" (beyond what) is in that resolution. In it "want" and, further down, "en dat" are underlined. The cipher starts at the first and stops just before the second: the underlining marks what was to be enciphered.
 
 ## Key
 
@@ -30,17 +30,17 @@ The manuscript code book Nationaal Archief 1.10.29 (Fagel family), inv. 1209, he
 
 What had been seen before step 3: scans 129 and 131, a small view of scans 126 to 134 (the summary of Schonenberg's letter is on 134), and clear letters of Waldeck in inv. 11689, scans 4, 6, 7 and 8, which are about other matters. That the order is as stated rests on our own record.
 
-After the draft was read, one typing slip in `key.tsv` was put right (10:815 is *gerecreuteert* in the book, not *gerecruteert*), so the two files no longer have those hashes. The transcription is unchanged.
+After the draft was read, one typing slip in `key.tsv` was put right (10:815 is *gerecreuteert* in the book, not *gerecruteert*), so the two files no longer have those hashes. The blind transcription file is unchanged. One group in it is wrong: L02 has 742 (*alhier*), marked doubtful there, but the page has 741 (*aldaar*), the word of the draft. The last figure is the clerk's L-shaped 1, as in 21 (L05), 112 (L03) and 291 (L10). The maintainers' review found it on the scan; `decode.py` applies the correction.
 
 ## Check against the draft (`compare_draft.py`, `compare_draft.txt`)
 
-Share of the decoded letters that fall in runs of three or more shared with the draft, spelling levelled: **0.924**. 500 shuffled keys (letter values permuted among letters, word values among words) give a mean of 0.176 and a best of 0.275.
+Share of the decoded letters that fall in runs of three or more shared with the draft, spelling levelled: **0.924** (0.930 once L02 is corrected to 741). 500 shuffled keys (letter values permuted among letters, word values among words) give a mean of 0.176 and a best of 0.275.
 
-`corrections.tsv` lists every place where cipher and draft differ in more than spelling. Three are plain slips of the cipher clerk, one figure or one line off in the book: *alhier* 742 for *aldaar* 741, *goedthertigh* 575 for *genoegh* 375, *werkdagh* 568 for *werden* 578. The groups were looked at again at high zoom and do have the wrong figures.
+`corrections.tsv` lists every place where cipher and draft differ in more than spelling. Two are plain slips of the cipher clerk, one figure off: *goedthertigh* 575 for *genoegh* 375, *werkdagh* 568 for *werden* 578. The groups were looked at again at high zoom and do have the wrong figures.
 
 ## Count (`count.py`)
 
-94 words: 87 read from the cipher, 7 corrected from the draft (they are in brackets in `reading.md`). `fraction_read` 0.926 counts the 87 only.
+94 words: 88 read from the cipher, 6 corrected from the draft (they are in brackets in `reading.md`). `fraction_read` 0.936 counts the 88 only.
 
 ## What is new, and what is not
 
