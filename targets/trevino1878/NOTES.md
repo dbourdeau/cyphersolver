@@ -2,7 +2,7 @@
 
 Status: read in part. 111 of 134 cipher words are sure (83 %) in the first four telegrams; nine more were added later (issues #5240, #5525 and #5676, below). The key passed a held-out test. No person has checked the images or the readings.
 
-1 January 2027: 13 more telegrams (issue #5906; 13 read), in the section "Thirteen more telegrams, April and May 1878". All 26 texts of the folder: 23 read, 2 read in part, 1 decoded, not read; 990 of 1037 cipher words (95.5%), the decoded ones left out.
+1 January 2027: 13 more telegrams (issue #5906; 13 read), in the section "Thirteen more telegrams, April and May 1878". All 26 texts of the folder: 23 read, 2 read in part, 1 decoded, not read; 990 of 1037 cipher words (95.5%), the one decoded only (10 of 18) included.
 
 31 December 2026: 1 more telegram (issue #5676; 1 read), in the section "One more telegram, January 1879".
 

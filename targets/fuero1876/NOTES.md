@@ -32,7 +32,7 @@ Status: **read** under the short-text floor (3 of 5 cipher words exact, 2 holes:
 
 Added on 1 January 2027 from issue #5892 (tox5tox5, with Claude, CC BY 4.0). [Reading](reading_5892.md) · [English](translation_5892.md) · [transcription](transcription_5892.txt) · [word by word](words_5892.tsv) · [check](decode_5892.py)
 
-General Fuero used the key more than a year before the telegram of 1876. Neither telegram has a clear text. In the first, six words have a slip, and the names *Parras* and *Cristo* are not identified.
+General Fuero used the key half a year before the telegram of 1876. Neither telegram has a clear text. In the first, six words have a slip, and the names *Parras* and *Cristo* are not identified.
 
 | page | from, to | place, date | clear text of the time | signs | cipher words | from the key | from the clear text | holes | state |
 |---|---|---|---|---|---|---|---|---|---|
