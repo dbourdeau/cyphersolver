@@ -1,0 +1,3 @@
+# 23 January 1917, no. 193, XI/481.5/183, PDF p. 49
+
+Please send, from the forces under your worthy command, one hundred cavalry and one hundred infantry, so that, together with forces that will be sent by the trenches and the causeway, they may beat the enemy who is in the ravine of San Pedro. These forces must without fail be in contact with the enemy at five tomorrow morning. They are to have the special countersign "RANCHO", so that the rest of the force that is to make this movement may recognise them. For all other movements they will use the sign and countersign agreed. Please acknowledge, so that the necessary orders can be given.

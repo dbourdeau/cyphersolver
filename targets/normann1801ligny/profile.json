@@ -39,7 +39,7 @@
   },
   {
    "id": "dispatch3",
-   "read": "not read",
+   "read": "read",
    "shelfmark": "HStA Stuttgart, A 16 a Bü 710, views 7-9 (No 3)",
    "date": "2 Nov 1801",
    "year": 1801,
@@ -72,7 +72,7 @@
   },
   {
    "id": "dispatch4",
-   "read": "not read",
+   "read": "read",
    "shelfmark": "HStA Stuttgart, A 16 a Bü 710, views 11-12 (No 4)",
    "date": "4 Nov 1801",
    "year": 1801,
@@ -105,7 +105,7 @@
   },
   {
    "id": "dispatch5",
-   "read": "not read",
+   "read": "read",
    "shelfmark": "HStA Stuttgart, A 16 a Bü 710, views 14-16 (No 5)",
    "date": "6 Nov 1801",
    "year": 1801,
@@ -170,7 +170,7 @@
   },
   {
    "id": "dispatch7",
-   "read": "not read",
+   "read": "read",
    "shelfmark": "HStA Stuttgart, A 16 a Bü 710, views 30-32 (No 7)",
    "date": "7 Nov 1801",
    "year": 1801,
@@ -203,7 +203,7 @@
   },
   {
    "id": "dispatch9",
-   "read": "not read",
+   "read": "read",
    "shelfmark": "HStA Stuttgart, A 16 a Bü 710, views 35-36 (No 9)",
    "date": "12 Nov 1801",
    "year": 1801,
@@ -236,7 +236,7 @@
   },
   {
    "id": "dispatch9b",
-   "read": "not read",
+   "read": "read",
    "shelfmark": "HStA Stuttgart, A 16 a Bü 710, view 40 right (No 9, enclosure B)",
    "date": "10 Nov 1801",
    "year": 1801,
@@ -269,7 +269,7 @@
   },
   {
    "id": "dispatch10",
-   "read": "not read",
+   "read": "read",
    "shelfmark": "HStA Stuttgart, A 16 a Bü 710, views 44-45 (No 10)",
    "date": "14 Nov 1801",
    "year": 1801,
@@ -302,7 +302,7 @@
   },
   {
    "id": "dispatch11",
-   "read": "not read",
+   "read": "read",
    "shelfmark": "HStA Stuttgart, A 16 a Bü 710, views 51-53 (No 11)",
    "date": "16 Nov 1801",
    "year": 1801,
@@ -537,7 +537,7 @@
   "fraction_read": 0.99,
   "fraction_read_method": "measured",
   "fraction_read_unit": "tokens",
-  "fraction_read_source": "decryption.txt (No 1): 631 of 633 groups have a value in key.tsv. No 6 is read (30 Dec 2026). First count: a letter alignment of the reading with the decryption (review of PR #3596) finds about 923 cipher words, 80 of them with a letter corrected in the reading and 25 with a group without a value or a doubtful word, so 0.89; compared on 30 Dec 2026 with the whole clear of the time (november1801/no6_v2), 909 of 1,004 words by the key alone (0.905) and 990 of 1,004 with the clear (0.986); 5471 of 5642 groups have a value (0.97). The other November dispatches are decoded, not read: 4224 of 4595 groups have a value. Their words were counted on 30 Dec 2026 against the whole clears (NOTES.md, section on Nos 3 to 11).",
+  "fraction_read_source": "decryption.txt (No 1): 631 of 633 groups have a value in key.tsv. No 6 is read (30 Dec 2026). First count: a letter alignment of the reading with the decryption (review of PR #3596) finds about 923 cipher words, 80 of them with a letter corrected in the reading and 25 with a group without a value or a doubtful word, so 0.89; compared on 30 Dec 2026 with the whole clear of the time (november1801/no6_v2), 909 of 1,004 words by the key alone (0.905) and 990 of 1,004 with the clear (0.986); 5471 of 5642 groups have a value (0.97). The other November dispatches are read by the bar of 75% of 1 January 2027 (filed as decoded, not read until then): 4224 of 4595 groups have a value. Their words were counted on 30 Dec 2026 against the whole clears (NOTES.md, section on Nos 3 to 11).",
   "codes_open": {
    "open": 2,
    "total": 204,
@@ -599,17 +599,30 @@
     "state": "read",
     "read_share": 0.99,
     "holes": 2,
-    "reading_review": {"grade": "A", "by": "PR review of #3596 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-24", "note": "Connected German and French that follows the key and agrees with the complete clear copy of the time. Endings, accents and the word \"kommen\" are supplied. decode.py rerun, same output. Not compared with the scan."},
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #3596 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-24",
+     "note": "Connected German and French that follows the key and agrees with the complete clear copy of the time. Endings, accents and the word \"kommen\" are supplied. decode.py rerun, same output. Not compared with the scan."
+    },
     "summary": "On the road to Paris Normann meets the Russian envoy Kalichev, who tells him in confidence that secret articles promise Württemberg a full indemnity, that the Emperor of Russia will support the electoral dignity, and that Bavaria's example will oblige Württemberg to make a separate treaty.",
     "note": "Already known in clear: copy of the time in the same bundle, used to rebuild the key."
    },
    {
     "doc": "dispatch3",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #5847 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2027-01-01",
+     "note": "Read whole, with the clear of the time: coherent dispatch, raw where a code gives a word without its ending. 224 of 231 ciphered words by place, 219 if the letters of the key must fit too, 200 by the key alone."
+    },
     "label": "Dispatch No 3, Paris, 2 Nov 1801",
     "transcription": "november1801/no3_no4_no7/cipher_no3.txt",
     "decryption": "november1801/no3_no4_no7/decryption_no3.txt",
     "language": "de",
-    "state": "decoded, not read",
+    "state": "read",
     "note": "Already known in clear. 224 of 231 words with the clear of the time at the same place; 219 of 231 if the letters given by the key must also fit the word; 200 of 231 (0.866) by the key alone, a fit, since the key was completed on this clear. 7 more words stand in the clear beside a small difference between the two texts and are not counted.",
     "contemporary": "november1801/no3_no4_no7/clear_no3.txt",
     "reading": "november1801/no3_no4_no7/reading.md",
@@ -621,11 +634,18 @@
    },
    {
     "doc": "dispatch4",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #5847 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2027-01-01",
+     "note": "Read whole, with the clear of the time: coherent dispatch, raw where a code gives a word without its ending. 209 of 210 ciphered words by place, 206 if the letters of the key must fit too, 175 by the key alone."
+    },
     "label": "Dispatch No 4, Paris, 4 Nov 1801",
     "transcription": "november1801/no3_no4_no7/cipher_no4.txt",
     "decryption": "november1801/no3_no4_no7/decryption_no4.txt",
     "language": "de",
-    "state": "decoded, not read",
+    "state": "read",
     "note": "Already known in clear. 209 of 210 words with the clear of the time at the same place; 206 of 210 if the letters given by the key must also fit the word; 175 of 210 (0.833) by the key alone, a fit, since the key was completed on this clear.",
     "contemporary": "november1801/no3_no4_no7/clear_no4.txt",
     "reading": "november1801/no3_no4_no7/reading.md",
@@ -637,11 +657,18 @@
    },
    {
     "doc": "dispatch5",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #5847 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2027-01-01",
+     "note": "Read whole, with the clear of the time: coherent dispatch, raw where a code gives a word without its ending. 365 of 373 ciphered words by place, 362 if the letters of the key must fit too, 293 by the key alone."
+    },
     "label": "Dispatch No 5, Paris, 6 Nov 1801",
     "transcription": "november1801/no5_no11/cipher_no5.txt",
     "decryption": "november1801/no5_no11/decryption_no5.txt",
     "language": "de",
-    "state": "decoded, not read",
+    "state": "read",
     "note": "Already known in clear. 365 of 373 words with the clear of the time at the same place; 362 of 373 if the letters given by the key must also fit the word; 293 of 373 (0.786) by the key alone, a fit, since the key was completed on this clear. 5 more words stand in the clear beside a small difference between the two texts and are not counted.",
     "contemporary": "november1801/no5_no11/clear_no5.txt",
     "reading": "november1801/no5_no11/reading.md",
@@ -664,18 +691,31 @@
     "read_share": 0.986,
     "cipher_words": 1004,
     "holes": 14,
-    "reading_review": {"grade": "A", "by": "PR review of #3596 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-24", "note": "A connected conversation in good French, with a German opening and close. The beginning and end agree with the clear of the time; the middle was not compared with it. About 80 words have a letter corrected against the key without a mark in the text, and 21 groups have no value; these count as holes. decode4.py rerun, same output. Not compared with the scan."},
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #3596 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-24",
+     "note": "A connected conversation in good French, with a German opening and close. The beginning and end agree with the clear of the time; the middle was not compared with it. About 80 words have a letter corrected against the key without a mark in the text, and 21 groups have no value; these count as holes. decode4.py rerun, same output. Not compared with the scan."
+    },
     "summary": "Normann reports his talk with Talleyrand: the released state prisoners, the officer Wolff, whether France guarantees the constitution of Württemberg against the Duke, the full compensation for the Duke that France has promised to Russia, and his presentation to the First Consul.",
     "note": "Already known in clear. 990 of 1,004 words with the clear of the time at the same place; 909 of 1,004 (0.905) by the key alone. First count, about 818 of 923. The reading_review was made on the first version."
    },
    {
     "doc": "dispatch7",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #5847 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2027-01-01",
+     "note": "Read whole, with the clear of the time: coherent dispatch, raw where a code gives a word without its ending. 304 of 311 ciphered words by place, 294 if the letters of the key must fit too, 218 by the key alone."
+    },
     "label": "Dispatch No 7, Paris, 7 Nov 1801",
     "transcription": "november1801/no3_no4_no7/cipher_no7.txt",
     "decryption": "november1801/no3_no4_no7/decryption_no7.txt",
     "contemporary": "november1801/no3_no4_no7/clear_no7.txt",
     "language": "de",
-    "state": "decoded, not read",
+    "state": "read",
     "note": "Already known in clear. 304 of 311 words with the clear of the time at the same place; 294 of 311 if the letters given by the key must also fit the word; 218 of 311 (0.701) by the key alone, a fit, since the key was completed on this clear. 2 more words stand in the clear beside a small difference between the two texts and are not counted.",
     "reading": "november1801/no3_no4_no7/reading.md",
     "translation": "november1801/no3_no4_no7/translation.md",
@@ -686,6 +726,13 @@
    },
    {
     "doc": "dispatch9",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #5847 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2027-01-01",
+     "note": "Read whole, with the clear of the time: coherent dispatch, raw where a code gives a word without its ending. 44 of 45 ciphered words by place, 40 if the letters of the key must fit too, 34 by the key alone."
+    },
     "label": "Dispatch No 9, Paris, 12 Nov 1801",
     "transcription": "november1801/no9_no10/cipher_no9_v2.txt",
     "decryption": "november1801/no9_no10/decryption_no9.txt",
@@ -698,10 +745,17 @@
     "holes": 1,
     "summary": "Business is held up by the peace festival and Cornwallis's arrival. Lucchesini speaks to Talleyrand for Württemberg; Talleyrand answers that what France asked was not done with good grace. Cornwallis has no instructions on continental affairs but promises to help once the King orders it.",
     "note": "Already known in clear. 44 of 45 words with the clear of the time at the same place; 40 of 45 if the letters given by the key must also fit the word; 34 of 45 (0.756) by the key alone, a test, since the key took no value from this text.",
-    "state": "decoded, not read"
+    "state": "read"
    },
    {
     "doc": "dispatch9b",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #5847 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2027-01-01",
+     "note": "One ciphered French sentence, read whole with the clear of the time. 9 of 9 ciphered words by place, 7 if the letters of the key must fit too, 4 by the key alone."
+    },
     "label": "No 9, enclosure B: Normann to Markov, 10 Nov 1801, one ciphered sentence",
     "transcription": "november1801/no9_no10/cipher_piece40_v2.txt",
     "decryption": "november1801/no9_no10/decryption_piece40.txt",
@@ -714,10 +768,17 @@
     "holes": 0,
     "summary": "Normann tells the Russian envoy that the threats of citizen Massias left the Duke no choice but to give way and free the prisoners.",
     "note": "Already known in clear. 9 of 9 words with the clear of the time at the same place; 7 of 9 if the letters given by the key must also fit the word; 4 of 9 (0.444) by the key alone, a test, since the key took no value from this text. Only 9 ciphered words.",
-    "state": "decoded, not read"
+    "state": "read"
    },
    {
     "doc": "dispatch10",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #5847 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2027-01-01",
+     "note": "Read whole, with the clear of the time: coherent dispatch, raw where a code gives a word without its ending. 158 of 168 ciphered words by place, 153 if the letters of the key must fit too, 97 by the key alone."
+    },
     "label": "Dispatch No 10, Paris, 14 Nov 1801",
     "transcription": "november1801/no9_no10/cipher_no10_v2.txt",
     "decryption": "november1801/no9_no10/decryption_no10.txt",
@@ -730,15 +791,22 @@
     "holes": 10,
     "summary": "Markov says that Talleyrand and Bonaparte had often promised to further Württemberg's interest out of regard for the Emperor of Russia, and offers his support. Cobenzl asks whether the Duke has an indemnity to claim; Normann names abbeys and Ellwangen. Lucchesini backs Württemberg more seriously.",
     "note": "Already known in clear. 158 of 168 words with the clear of the time at the same place; 153 of 168 if the letters given by the key must also fit the word; 97 of 168 (0.577) by the key alone, a test, since the key took no value from this text. 8 more words stand in the clear beside a small difference between the two texts and are not counted.",
-    "state": "decoded, not read"
+    "state": "read"
    },
    {
     "doc": "dispatch11",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #5847 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2027-01-01",
+     "note": "Read whole, with the clear of the time: coherent dispatch, raw where a code gives a word without its ending. 228 of 231 ciphered words by place, 223 if the letters of the key must fit too, 152 by the key alone."
+    },
     "label": "Dispatch No 11, Paris, 16 Nov 1801",
     "transcription": "november1801/no5_no11/cipher_no11.txt",
     "decryption": "november1801/no5_no11/decryption_no11.txt",
     "language": "de",
-    "state": "decoded, not read",
+    "state": "read",
     "note": "Already known in clear. 228 of 231 words with the clear of the time at the same place; 223 of 231 if the letters given by the key must also fit the word; 152 of 231 (0.658) by the key alone, a fit, since the key was completed on this clear. 2 more words stand in the clear beside a small difference between the two texts and are not counted.",
     "contemporary": "november1801/no5_no11/clear_no11.txt",
     "reading": "november1801/no5_no11/reading.md",

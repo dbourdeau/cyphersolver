@@ -1,14 +1,15 @@
-# gordillo1911: Colonel Manuel Gordillo Escudero, Pedernales, three telegrams, January 1911
+# gordillo1911: Colonel Manuel Gordillo Escudero, Pedernales and Espindoleña, four telegrams, January and February 1911
 
-Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.5/61, parts 2 and 3. Not catalogue entries. The scans are linked, not copied.
+Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.5/61, parts 2 and 3, and 62, part 3. Not catalogue entries. The scans are linked, not copied.
 
-**Read.** 24 of 28 cipher words are sure (85.7 %), in three telegrams with one key. Each telegram passes by the short-text floor (fewer than 40 cipher words, at most two holes).
+**Read.** 100 of 105 cipher words are sure (95.2 %), in four telegrams with one key. In t1 to t3 it is 24 of 28 (85.7 %); t4 has 76 of 77, of which 18 are completed from the office decipherment of the time.
 
 | | Telegram | Groups | Cipher words | Sure | Restored or not read | Texts |
 |---|---|---|---|---|---|---|
 | t1 | 11 January 1911, Colonel Manuel Gordillo Escudero, Pedernales, to the General commanding the 2nd Zone, Chihuahua, XI/481.5/61, part 2, PDF p. 285 | 49 | 11 | 10 | 1 | [reading](texts/t1_reading.md), [English](texts/t1_translation.md), [scan](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_5_61_2.pdf#page=285) |
 | t2 | 14 January 1911, Colonel Manuel Gordillo Escudero, Pedernales, to the General commanding the 2nd Zone, Chihuahua, XI/481.5/61, part 3, PDF p. 133 | 31 | 5 | 4 | 1 | [reading](texts/t2_reading.md), [English](texts/t2_translation.md), [scan](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_5_61_3.pdf#page=133) |
 | t3 | 14 January 1911, Colonel Manuel Gordillo Escudero, Pedernales, to the General commanding the 2nd Zone, Chihuahua, XI/481.5/61, part 3, PDF pp. 111, 112, 113 and 115 | 65 | 12 | 10 | 2 | [reading](texts/t3_reading.md), [English](texts/t3_translation.md), [scan](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_5_61_3.pdf#page=111) |
+| t4 | 17 February 1911, Col. Manuel Gordillo Escudero, Espindoleña, by Gallego, to the General commanding the 2nd Military Zone, Chihuahua, XI/481.5/62, part 3, PDF p. 265 | 315 | 77 | 76 | 1 | [reading](texts/t4_reading.md), [English](texts/t4_translation.md), [scan](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_5_62_3.pdf#page=265) |
 
 A word is *sure* when every group in it gives the word with the letter in key.tsv. Words are counted as sent.
 
@@ -60,13 +61,23 @@ Bernardo Montalvo rebuilt the table from six telegrams of Gordillo Escudero with
 - t3: 28 (fourth run, group 17) - read: 28, written over; checked: image, decode; it gives the c of *provecho*
 - t3: 46 (second run, group 8) and 46 (fourth run, group 4) - read: 46, clear; checked: image, decode; they give e where *tengo* and *exponerla* need o (56); the same slip twice; left as written
 
+## Added on 1 January 2027 (issue #5913)
+
+A fourth telegram, transcribed by tox5tox5. It was deciphered in the office of the time, and that decipherment was one of the six used to make the key (see How it was found), so it is no test of the key. 58 of the 77 words come from the numbers alone; 18 more are completed from the decipherment.
+
+**t4.** XI/481.5/62, part 3, PDF p. 265. He will reach Casas Grandes at noon tomorrow by the pass of Tierra Prieta, which the guides show him. The office decipherment of the time stands on PDF p. 266 (contributor; not opened here). It completes 18 words. Open: one not read.
+
+The numbers, the readings and the English are tox5tox5’s, made with an AI model. Here the key was applied again by program, every word was counted again (`verification/words_5913.tsv`) and accents, capitals and punctuation were added to the Spanish. A word is *sure* when every number gives its letter with the key, or when a clear text of the time of the same message gives the word. No person has checked these texts.
+
 ## Limits
 - All three are short (11, 5 and 12 cipher words) and use the short-text floor of the README: one hole in t1, one in t2, two in t3. Taken together 24 of 28 words are sure, which is below 95 %.
 - The groups were read from the scans by an AI model and compared with them again by an AI model that had the transcription and the reading at hand; no group was changed. On 26 Dec 2026 another agent of the same family of models read the 145 groups again from the scans alone; all are the same. The sheet of t2 carries the words of its cipher in ink, so that reading was not blind to its meaning. No person has checked the transcriptions or the readings.
 - The persons and places are as the texts give them, and were not looked up.
+- t4 (added 1 January 2027): the numbers were copied by the contributor with an AI model and no person has checked them. Neither the sheet nor its decipherment was opened here.
 
 ## Remaining gaps
 - citados (t1), rosario (t2), tengo and exponerla (t3) - blocker: no-key-material; the figures on the sheets do not give the word: two letters in the first, a missing s in the second, e for o in the other two
+- one not read (t4) - blocker: no-key-material; the numbers as copied do not give the word
 
 ## Escalation
 - [x] siblings - other telegrams in this key were looked at and stay out: 61 part 3, PDF p. 188 (29 groups), and 61 part 2, p. 291 (13 groups), are shorter than 30 groups; 62 part 3, p. 196, has some ten slips; 61 part 1, pp. 307, 310 and 313, 61 part 2, pp. 43 and 334, 59, p. 116, and 62 part 3, p. 155, are below the bar; 62 part 3, pp. 335 and 338, have a clear copy in 62 part 4, p. 88. Clear copies of six of these are named under Test
@@ -81,3 +92,5 @@ The maintainers list "Gordillo Escudero to Gen. Hernández, 1911", exp. 62 vol. 
 
 ## Credit
 Bernardo Montalvo (0xmontalvo), issue #3298: found the telegrams, transcription, key and readings, made with Claude (Anthropic). Zenodo, https://doi.org/10.5281/zenodo.25595075, CC BY 4.0.
+
+t4: tox5tox5, [issue #5913](https://github.com/dbourdeau/cyphersolver/issues/5913), with Claude (Anthropic), CC BY 4.0: transcription, readings and translations. The lead (62 vol. 3, pp. 265 and 266) was on the list of Daniel Bourdeau’s sweep of 23 December 2026, and its office decipherment was one of the six from which Bernardo Montalvo made the key.

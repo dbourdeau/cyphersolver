@@ -4,6 +4,8 @@ Status: read, already known in clear. The dispatch (HStA Stuttgart, A 16 a Bü 7
 
 30 December 2026: No 6 of November 1801 set to read by the rule of issue #4889 (words given by a clear copy of the same message count).
 
+**States, 1 January 2027.** Nos 3, 4, 5, 7, 9, 10 and 11 and the enclosure B of No 9 are set to read by the bar of 75% of that day. With the clear of the time, in place and letters, they have 77.8% (enclosure B, 9 words) to 98.1% of the words (review of PR #5847). Sentences below that file them as decoded, not read, are older.
+
 Contributed by Brice Dudout, with Claude Opus 5.6 agents, 24 Dec 2026. No human palaeographer checked the copies.
 
 ## Document

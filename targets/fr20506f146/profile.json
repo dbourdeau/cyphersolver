@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "fr20506_f146r",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Paris, Bibliothèque nationale de France, Français 20506, f. 146r (Gallica btv1b525047581, view 295)",
    "date": "12 April, no year; perhaps 1584 (hypothesis, see NOTES.md)",
    "year": "unknown",
@@ -60,10 +60,11 @@
   {"date": "2026-12-31", "kind": "solver", "technique": ["simulated annealing", "language-model scoring", "contextual inference"], "what": "Lines 1-26 with an English model, added after the four others failed: running Scots at once; a few values then adjusted by sense on the same lines.", "result": "worked"},
   {"date": "2026-12-31", "kind": "control", "technique": ["statistical test"], "what": "Key frozen, lines 27-36 deciphered once: -2.660 per letter against -5.009 for the best of 200 shuffled keys.", "result": "worked"},
   {"date": "2026-12-31", "kind": "verification", "technique": ["key matching"], "what": "Comparison of every value with the letter in the same cipher (Français 2988, f. 1; Andersson 2017, Tomokiyo 2021): twenty letters agree; T = b and open omega = a are established; our c at 8.23 is corrected to x. The person addressed, the son and the writer have the same signs.", "result": "worked"},
-  {"date": "2026-12-31", "kind": "control", "what": "Blind copy by another agent from line images and a sheet of sign shapes without values: 97.7% agreement; 25 disagreements reviewed on the image, 18 settled, 7 not; two words lowered to probable.", "result": "worked"}
+  {"date": "2026-12-31", "kind": "control", "what": "Blind copy by another agent from line images and a sheet of sign shapes without values: 97.7% agreement; 25 disagreements reviewed on the image, 18 settled, 7 not; two words lowered to probable.", "result": "worked"},
+  {"date": "2027-01-01", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 1056 tokens, 29 types, en-modern order 4: reading -2.713 per letter; random keys -6.838 (z 6.6); key annealed onto shuffled ciphertext best -4.235 (mean -4.308, z 30.0); annealer on the real text -2.848. Verdict: pass.", "result": "worked"}
  ],
- "outcome": {
-  "class": "read in part",
+ "outcome": {"validation": {"date": "2027-01-01", "model": "en-modern", "file": "validation.tsv", "tokens": 1056, "types": 29, "tokens_per_type": 36.41, "score": -2.713, "nulls": {"random keys": {"n": 200, "mean": -6.838, "sd": 0.629, "max": -5.54, "z": 6.6, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -4.308, "sd": 0.053, "max": -4.235, "z": 30.0, "p": 0.1429}}, "power": -2.848, "verdict": "pass", "notes": "claimed per-occurrence score -2.713; polyphony 0.0; 35 unread tokens left out; annealer on the real text from random keys reached -2.848"}, 
+  "class": "read",
   "key": "partial",
   "method": "key recovered from ciphertext-only",
   "method_basis": "The key came out of lines 1-26 alone. The 2017 solution of the same cipher was found only afterwards; it then helped with the word signs.",
@@ -73,7 +74,7 @@
   "fraction_read_unit": "words",
   "fraction_read_source": "count.py on reading_words.txt: 223 of 277 words sure, three of them through the sister letter; 30 probable, 11 restored and 13 unread are not counted",
   "first_break": false,
-  "verification": ["key confirms", "historical consistency"],
+  "verification": ["key confirms", "historical consistency", "statistical test"],
   "credits": [
    {"who": "tomokiyo", "role": "prior solution", "note": "printed the sister letter with Torbjörn Andersson's 2017 solution, completed the key (T = b, open omega = a, x) and saw that f. 146 is in the same cipher", "date": "2021-03-24"},
    {"who": "dudout", "role": "solution", "note": "transcription, independent key and reading of f. 146 (with Claude agents)", "date": "2026-12-31"}
@@ -84,7 +85,7 @@
    {"item": "signs m and $", "blocker": "workable", "detail": "once each here; $ also stands once in the sister letter"}
   ],
   "texts": [
-   {"doc": "fr20506_f146r", "label": "Letter of 12 April, f. 146r", "transcription": "transcription.txt", "decryption": "decryption.txt", "reading": "reading.md", "translation": "translation.md", "language": "sco", "state": "read in part", "cipher_words": 277, "holes": 13, "read_share": 0.805}
+   {"doc": "fr20506_f146r", "reading_review": {"grade": "B", "by": "PR review of #5832 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2027-01-01", "note": "Read whole: coherent Scots from the address to the date. 223 of 277 cipher words are sure by the key or the sister letter; 54 are holes (30 probable, 11 restored, 13 unread)."}, "label": "Letter of 12 April, f. 146r", "transcription": "transcription.txt", "decryption": "decryption.txt", "reading": "reading.md", "translation": "translation.md", "language": "sco", "state": "read", "cipher_words": 277, "holes": 54, "read_share": 0.805}
   ],
   "key_file": "key.tsv",
   "provenance": "mixed"

@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "target": "murguia1917b",
- "title": "Gen. Francisco Murguía and the War Ministry, five telegrams, January and November 1917 (AHSEDENA, exp. XI/481.5/34, 72 and 76): four shifted alphabets starting at U, F, O and Y, read",
+ "title": "Gen. Francisco Murguía and the War Ministry, seven telegrams, January and November 1917 (AHSEDENA, exp. XI/481.5/34, 72 and 76): four shifted alphabets starting at U, F, O and Y, read",
  "documents": [
   {
    "id": "t1",
@@ -177,6 +177,72 @@
     "image_quality": "good",
     "notes": "Typed, with the name typed; crossed with an X in pencil, and with pencil notes. No letters over or under the numbers."
    }
+  },
+  {
+   "id": "t6",
+   "read": "read",
+   "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.5/76, part 3, PDF pp. 13 to 14",
+   "date": "3 March 1917",
+   "year": 1917,
+   "country": "Mexico",
+   "places": {
+    "from": "Parral",
+    "to": "unknown"
+   },
+   "language": "Spanish",
+   "pages": 2,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false
+   },
+   "length": {
+    "tokens": 894,
+    "distinct": 74,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcriptions/t6.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_5_76_3.pdf#page=13",
+    "notes": "Copied by tox5tox5 with an AI model. Letters of the period stand over the numbers (contributor); they were not compared here."
+   }
+  },
+  {
+   "id": "t7",
+   "read": "read",
+   "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.5/76, part 6, PDF pp. 58 (foot) and 59",
+   "date": "6 February 1917, no. 36",
+   "year": 1917,
+   "country": "Mexico",
+   "places": {
+    "from": "Santa Rosalía",
+    "to": "unknown"
+   },
+   "language": "Spanish",
+   "pages": 2,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false
+   },
+   "length": {
+    "tokens": 743,
+    "distinct": 58,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcriptions/t7.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_5_76_6.pdf#page=58",
+    "notes": "Copied by tox5tox5 with an AI model. One number differs from Bernardo Montalvo’s copy (49 here, 43 there)."
+   }
   }
  ],
  "system": {
@@ -243,6 +309,12 @@
    ],
    "what": "Exhaustive search on t3 alone gives U, F, O, Y; the other four telegrams score -2.186 with it; best of 2000 keys with random starting letters -4.003, best of 2000 shuffled keys -6.873.",
    "result": "worked"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "reading",
+   "what": "2 telegrams added from issue #5911 (tox5tox5) with the known key: 328 of 345 cipher words. The key was applied again by program and the words counted again.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -253,10 +325,10 @@
   "contribution": [
    "none"
   ],
-  "fraction_read": 0.973,
+  "fraction_read": 0.96,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "248 of 255 cipher words in five telegrams with every letter from the key as written.",
+  "fraction_read_source": "576 of 600 cipher words in seven telegrams: every letter from the key as written, or the word given by a clear text of the time of the same message.",
   "verification": [
    "statistical test"
   ],
@@ -272,6 +344,26 @@
     "role": "new cipher with solution",
     "note": "Issue #3298: found the telegrams; transcription, key and readings, made with Claude. Zenodo 10.5281/zenodo.25595075, CC BY 4.0.",
     "date": "2026-12-23"
+   },
+   {
+    "who": "tox5tox5",
+    "role": "new cipher with solution",
+    "date": "2027-01-01",
+    "note": "Two telegrams (t6, t7): transcription, readings and translations. With Claude (Anthropic); CC BY 4.0.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5911"
+   },
+   {
+    "who": "montalvo",
+    "role": "prior solution",
+    "date": "2027-01-01",
+    "note": "Read t7 first.",
+    "source": "https://doi.org/10.5281/zenodo.25734115"
+   },
+   {
+    "who": "bourdeau",
+    "role": "pointer",
+    "date": "2027-01-01",
+    "note": "The sweep list from which the telegrams were taken."
    }
   ],
   "gaps": [
@@ -279,6 +371,16 @@
     "item": "enemigo, tardanza (t1); Ozuna, pierde (t2); encontrarse, Bárbara, superintendente (t3)",
     "blocker": "no-key-material",
     "detail": "one letter each; the figures on the sheets do not give the word"
+   },
+   {
+    "item": "Bernardo, Sixtín, indicados, de, municionados, que, Zapata (t6)",
+    "blocker": "no-key-material",
+    "detail": "The numbers as copied do not give the word; most are slips of the sender or doubtful figures."
+   },
+   {
+    "item": "vía, d, sur, Hermanas, con, miembros, merodea, Quevedo, internen, Salazar (t7)",
+    "blocker": "no-key-material",
+    "detail": "The numbers as copied do not give the word; most are slips of the sender or doubtful figures."
    }
   ],
   "texts": [
@@ -296,7 +398,13 @@
     "holes": 2,
     "floor_used": true,
     "cipher_markup": "⟦⟧",
-    "reading_review": {"grade": "A", "by": "PR review of #4034 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "27 of 29 cipher words. Connected Spanish that joins the clear words; enemigo and tardanza are restored, and the short-text floor is used. The key was applied again with the same output. Not compared with the scan by this reader."},
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4034 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-26",
+     "note": "27 of 29 cipher words. Connected Spanish that joins the clear words; enemigo and tardanza are restored, and the short-text floor is used. The key was applied again with the same output. Not compared with the scan by this reader."
+    },
     "summary": "Murguía complains to Obregón that the lack of news from the Laguna region hinders his advance, and asks what has been done about it."
    },
    {
@@ -313,7 +421,13 @@
     "holes": 2,
     "floor_used": false,
     "cipher_markup": "⟦⟧",
-    "reading_review": {"grade": "A", "by": "PR review of #4034 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "38 of 40 cipher words. Connected Spanish that joins the clear words; Ozuna and pierde are restored. The key was applied again with the same output. Not compared with the scan by this reader."},
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4034 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-26",
+     "note": "38 of 40 cipher words. Connected Spanish that joins the clear words; Ozuna and pierde are restored. The key was applied again with the same output. Not compared with the scan by this reader."
+    },
     "summary": "Murguía accuses General Carlos Ozuna of sowing discord among the commanders and announces that he will take a battalion from him."
    },
    {
@@ -330,7 +444,13 @@
     "holes": 3,
     "floor_used": false,
     "cipher_markup": "⟦⟧",
-    "reading_review": {"grade": "A", "by": "PR review of #4034 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "151 of 154 cipher words. A long connected report in Spanish; encontrarse, Bárbara and superintendente are restored. The key was applied again with the same output. Not compared with the scan by this reader."},
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4034 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-26",
+     "note": "151 of 154 cipher words. A long connected report in Spanish; encontrarse, Bárbara and superintendente are restored. The key was applied again with the same output. Not compared with the scan by this reader."
+    },
     "summary": "Murguía sets out the pursuit of Villa and Salazar towards Pilar de Conchos by several columns, and asks for ammunition and coal."
    },
    {
@@ -347,7 +467,13 @@
     "holes": 0,
     "floor_used": false,
     "cipher_markup": "⟦⟧",
-    "reading_review": {"grade": "A", "by": "PR review of #4034 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "21 of 21 cipher words. One connected Spanish sentence. The key was applied again with the same output. Not compared with the scan by this reader."},
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4034 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-26",
+     "note": "21 of 21 cipher words. One connected Spanish sentence. The key was applied again with the same output. Not compared with the scan by this reader."
+    },
     "summary": "Murguía reports the bad state of the garrison of Saltillo and suggests a muster."
    },
    {
@@ -364,8 +490,60 @@
     "holes": 0,
     "floor_used": false,
     "cipher_markup": "⟦⟧",
-    "reading_review": {"grade": "A", "by": "PR review of #4034 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "11 of 11 cipher words. One connected Spanish clause that completes the clear sentence. The key was applied again with the same output. Not compared with the scan by this reader."},
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4034 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-26",
+     "note": "11 of 11 cipher words. One connected Spanish clause that completes the clear sentence. The key was applied again with the same output. Not compared with the scan by this reader."
+    },
     "summary": "Murguía sends two officers to review the forces of General Peraldi at Piedras Negras."
+   },
+   {
+    "doc": "t6",
+    "label": "Telegram, 3 March 1917, XI/481.5/76, part 3, PDF pp. 13 to 14",
+    "transcription": "transcriptions/t6.txt",
+    "decryption": "texts/t6_decryption.txt",
+    "reading": "texts/t6_reading.md",
+    "translation": "texts/t6_translation.md",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5911 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2027-01-01",
+     "note": "164 of 171 cipher words. Connected Spanish that joins the clear words. The key was applied again by program to the contributor’s numbers. Not compared with the scan by this reader. No person has checked it."
+    },
+    "language": "es",
+    "state": "read",
+    "read_share": 0.959,
+    "cipher_words": 171,
+    "holes": 7,
+    "floor_used": false,
+    "cipher_markup": "⟦⟧",
+    "summary": "The same text that he sent to Carranza on that day: bandits about the Río Sixtín, a column wanted from Durango, Villa on his way south."
+   },
+   {
+    "doc": "t7",
+    "label": "Telegram, 6 February 1917, no. 36, XI/481.5/76, part 6, PDF pp. 58 (foot) and 59",
+    "transcription": "transcriptions/t7.txt",
+    "decryption": "texts/t7_decryption.txt",
+    "reading": "texts/t7_reading.md",
+    "translation": "texts/t7_translation.md",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #5911 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2027-01-01",
+     "note": "164 of 174 cipher words. The sense is complete; the holes are slips or doubtful numbers. The key was applied again by program to the contributor’s numbers. Not compared with the scan by this reader. No person has checked it."
+    },
+    "language": "es",
+    "state": "read",
+    "read_share": 0.943,
+    "cipher_words": 174,
+    "holes": 10,
+    "floor_used": false,
+    "cipher_markup": "⟦⟧",
+    "summary": "He copies General Favela’s report from Namiquipa: Villa has gone south, Salazar and Quevedo are in the sierra of Casas Grandes."
    }
   ],
   "key_file": "key.tsv",

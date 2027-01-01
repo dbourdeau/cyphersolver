@@ -4,7 +4,7 @@ Gallica ark:/12148/btv1b525047581, view 295. Source gallica.bnf.fr / BnF. The im
 
 ## What was known
 - **The cipher is not a new break.** Torbjörn Andersson solved it in 2017 on BnF Français 2988, f. 1 (comment on Klaus Schmeh's blog, https://scienceblogs.de/klausis-krypto-kolumne/2016/05/17/wer-loest-diesen-verschluesselten-brief-aus-dem-franzoesischen-nationalarchiv/).
-- Satoshi Tomokiyo printed that letter, dated 20 April, completed the key, and wrote that "Another letter in the same cipher is found in BnF fr.20506, f.146" (https://cryptiana.web.fc2.com/code/misplaced.htm). He suggested Mary, Queen of Scots, as the possible recipient.
+- Satoshi Tomokiyo printed that letter, dated 20 April, completed the key, and wrote that "Another letter in the same cipher is found in BnF fr.20506, f.146" (https://cryptiana.web.fc2.com/code/misplaced.htm). He suggested Mary, Queen of Scots, as the possible recipient; his page also still names Henry VIII as a candidate.
 - We found these pages only after our own key had been frozen and measured. We found no published reading of f. 146. The article by Lasry, Biermann and Tomokiyo (Cryptologia, 2023) could not be opened, so a reading there is not ruled out.
 
 ## Key against the sister letter
@@ -40,3 +40,14 @@ The first four signs; `m` (18); `=:` and `t:` (21), perhaps persons who are to i
 
 ## Places on the image worth a second reader
 4 or = at 3.26 and 4.10 (monet4e, t4e); 8.22-8.24 (axiome); `=:` and `t:` at 21. From the blind copy, ranks as in `blind/`: 9.34 (abld or able: the sign is cut by the edge of the leaf), 13.7 (that), 33.4 (declar), 34.31 (realme, blotted), 21.4 and the struck signs of line 36.
+
+## Transcription doubts
+
+The seven places that the review of the blind copy left open (`blind/review.tsv`). Two of them touch a word that would be read; both words are counted as probable, not sure.
+
+- line 9, sign 34, cut by the edge of the leaf - read: o (abld), perhaps e (able); checked: image, decode, blind copy; open, the word is restored
+- line 13, sign 7, an ink dot under the curve - read: t (that), perhaps another sign; checked: image, decode, blind copy; open, the word is probable
+- line 21, sign 4 - read: x, perhaps another sign; checked: image, decode, blind copy; open, the word is unread
+- line 33, sign 4, an almost closed ring - read: e (declar), perhaps o-shaped; checked: image, decode, blind copy; open, the word is probable
+- line 34, sign 31, filled with ink - read: m (realme); checked: image, decode, blind copy; open, the word is restored
+- line 36, signs 17 and 18, struck through at the end - read: o and v; checked: image, decode, blind copy; open, unread

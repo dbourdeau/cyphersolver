@@ -42,6 +42,8 @@ The two that differ occur once each: 13 (pencil a, key h) and 41 (pencil t, key 
 ## p. 143: conjecture
 The unedited output of the published key is `enemigocmntiduh`. The first seven letters are *enemigo*. The other eight give *continúa* only if three numbers are changed to suit the sense: 43 to 45, 34 to 44 and 38 to 31. That is three of eight, on a text of 15 numbers. It is too short to test and does not count as evidence for the key.
 
+**Added 1 January 2027.** The reply stands on PDF p. 144, of 25 January 1916: *Su telegrama de ayer. Enterado posiciones que ocupa enemigo.* ("Your telegram of yesterday. Informed of the positions that the enemy occupies.") It supports *enemigo* and the sense of the conjecture. The state does not change. Found by tox5tox5 ([issue #5922](https://github.com/dbourdeau/cyphersolver/issues/5922), CC BY 4.0); we did not open the sheet.
+
 ## Files
 - `gloss_table.tsv`: the 53 numbers with a legible letter, with the counts.
 - `replay.py`: recomputes every figure above.

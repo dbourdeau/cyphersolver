@@ -1,0 +1,3 @@
+# 11 March 1918, no. 844, XI/481.5/77, part 1, PDF p. 71
+
+With the forces of Homobono Reyes and the others that are ready to serve this command without conditions and to obey all its orders, you will stay in that zone until further orders, to meet all the chiefs and members of each of the Defensas of that region, including those of Guerrero, Ústillos, Cerro Prieto, La Joya, Ciénega de los Ladrones, etc. Make them see that they must keep the engagement that they have made with this headquarters, and that this command no longer means to use the services of anyone who will not serve without conditions. Continue the disarming in the way that General Martínez has begun it.

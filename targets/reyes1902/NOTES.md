@@ -1,6 +1,6 @@
 # `reyes1902` — Bernardo Reyes to General José María de la Vega (6 November 1902, CEHM-Carso `DLI-1.39.19527`, `#10748`)
 
-Status: **read in part**. Counting *subalternos* once gives 25 cipher words. Six are holes, leaving **19/25 (0.76)**. These are the two occurrences of 72, the corrections Tul[u]m, co[n], ot[r]os and the context-only [p]or.
+Status: **read** (bar of 75% of 1 January 2027; before that read in part). Counting *subalternos* once gives 25 cipher words. Six are holes, leaving **19/25 (0.76)**. These are the two occurrences of 72, the corrections Tul[u]m, co[n], ot[r]os and the context-only [p]or.
 
 Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
 
@@ -49,6 +49,8 @@ Baseline-locked 14×24 template correlation with shifts of up to two pixels clas
 Gemini and Claude assisted with the transcription, typewriter digit forensics, CEHM archival search, decipherment, and draft. Codex checked scan samples and ran separate controls. All model reviews were internal. No maintainer reading grade is supplied.
 
 ## Independent verification (31 December 2026)
+
+(Maintainers' note, 1 Jan 2027: this section is the contributor's account. The blind copy itself was not submitted, so the comparison cannot be repeated from the folder. The reading and the transcription were made by an AI model. In the review the replay gave the figures below; the scan was not opened.)
 
 Performed an independent blind verification directly from the native CEHM-Carso scan `DLI-1.39.19527.0001.jpg` (`1452×2066`, SHA-256 `0508c8990c48424eb331739b924637edb8ca3f8855c703f2c469005c74f6eccf`), plus sibling scans `DLI-1.40.19591.0001.jpg` (cover, SHA-256 `9903e0980ceb13232a6c76fc4f77b95ab20d416f1b512770105753bc4fb7f533`) and `DLI-1.40.19591.0002.jpg` (p. 2, SHA-256 `b636e1bb131cc47ed29d5f8a872bdfe915fe367f9cf6ace927c68473a1c7d5fb`). Background-subtracted high-contrast 2× horizontal strips were used to freeze `blind_transcription.txt` before opening any repository transcription, key, or reading file. All existing contributor files (`transcription_10748*.txt`, `key*.tsv`, `decryption_10748.txt`, `reading_10748.md`, `translation_10748.md`, `replay.*`, `FROZEN.sha256`, `SHA256SUMS.txt`, `validation.tsv`) were left untouched.
 

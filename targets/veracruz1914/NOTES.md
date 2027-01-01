@@ -1,6 +1,6 @@
 # One report from the Veracruz front in two tables, 28 April 1914 (CEHM DLXXIII.2.41.1-41 and 2.41.19-41; catalogue 1468)
 
-Status: read in part (17 Dec 2026). Cipher words, sure words only (strict count of the read bar): Clave nº 99 16 of 19,
+Status: read (bar of 75% of 1 January 2027; before that read in part). Cipher words, sure words only (strict count of the read bar): Clave nº 99 16 of 19,
 the presidential table 26 of 32; 42 of 51 in all (0.824). Each text is under 40 cipher words but has more than two
 holes, so the floor for short texts does not apply. Key recovered based on plaintext from external sources (each
 table from the other telegram's clear words); key state: partial (6 groups with no value).
@@ -87,7 +87,7 @@ supplied letter is a hole).
   *da*, where 153 *ba* is wanted); m[u]ertos (102-48-75-140, u left out); [..]pla[..]; colu[m]na (129-18-141-27, m left
   out); the group 79 before *Maass*. 26 of 32 (0.8125).
 
-Both texts are under 40 cipher words; the floor allows 2 holes, and they have 3 and 6, so both are read in part. The PR
+Both texts are under 40 cipher words; the floor allows 2 holes, and they have 3 and 6, so both were read in part until 1 January 2027, when the bar became 75%. The PR
 and its review counted 2 holes each: the review did not count d[o]s and colu[m]na as holes, and the two p.1 figures
 were transcribed as the sense wants (141, 153), not as written. *Fuerzas enemigo* (2.41.19-41 p.2) is the key's output,
 the writer's agreement, and is read as written.
@@ -105,7 +105,7 @@ and 2.41.19-41 p.2. No independent person's transcription exists; the PR's (`pr2
 - 128 struck (2.41.19-41 p.2, 48-51-~~128~~-113, *rechazada*) - read: {struck}; checked: image, decode, transcription (PR omits it); the writer began re-c and corrected to re-ch (113).
 - blot (2.41.19-41 p.3, before 98-3-140, *dos*) - read: {blot}; checked: image, decode, transcription (PR omits it); an inked-out group.
 - 98 (2.41.19-41 p.3, *dos*) - read: 98; checked: image, decode, transcription (PR: 98); next to the blot; the second figure could be 6 (96 = a), but 98 = d gives *dos*, the only *d* of the table, and the parallel has *dos mil*.
-- 141 (2.41.19-41 p.2, Fuerzas 51-141-51-117-56) - read: 141; checked: image, decode, transcription (PR: 141); the first 1 may run into the dash (it could be read 41, *ri*); the decode settles 141.
+- 141 (2.41.19-41 p.2, Fuerzas 51-141-51-117-56) - read: 141; checked: image, decode, transcription (PR: 141); the first 1 may run into the dash (it could be read 41, *ri*); the decode settles 141. A second AI reader (1 Jan 2027) had the same doubt. If the doubt is counted, *enemigo* is a hole and the folder has 41 of 51 words (80.4%) instead of 42 (82.4%); the state does not change.
 - 58 (2.41.19-41 p.2, 33-111-31-27-58) - read: 58; checked: image, decode (no value either way), transcription (PR: 58); the last figure could be 6 (56 = *go*); no value either way, the word is a hole.
 - 127 (2.41.19-41 p.1, *hoy*) - read: 127; checked: image, decode, transcription (PR: 127); the 7 is written over another figure (4?).
 - 96 (2.41.19-41 p.1, 27-141-60-71-96, *Antigua*) - read: 96; checked: image, decode, transcription (PR: 96); could be 26; both are *a*.
@@ -145,6 +145,8 @@ agp1p7 (Feng-Yi (Hamilton) Wang), with an AI model: the pairing, both tables, bo
 sibling test and this write-up. No person has checked the scans.
 
 ## Independent verification (1 January 2027)
+
+(Maintainers' note, 1 Jan 2027: this section is the contributor's account. The blind copy itself was not submitted, so the comparison cannot be repeated from the folder. The reading and the transcription were made by an AI model. In the review the scripts gave the figures below; the scans were not opened.)
 
 Performed an independent blind verification directly from all six native CEHM-Carso scans (`1503×2056` each):
 - `DLXXIII.2.41.1-41` (`clave99`): p. 1 (`1cce76121bb20fcd3799625ec4de5080cb50bdc7d532d7266efe10118003f53e`), p. 2 (`d8cee43be0d41e936a2415fdb3d1f95654e47648588670ea2bc52b2eb1c8f46b`), p. 3 (`7024a4cc467df8ab427d711c71e806e13d165bbec9881df365aea3485b63eaf2`)

@@ -72,6 +72,39 @@
     "image_quality": "good",
     "notes": "Typed telegram No. 517, 112 tokens across 6 runs."
    }
+  },
+  {
+   "id": "76-6-p014",
+   "read": "read",
+   "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.5/76, part 6, PDF p. 14",
+   "date": "29 December 1917, no. 674",
+   "year": 1917,
+   "country": "Mexico",
+   "places": {
+    "from": "Chihuahua",
+    "to": "unknown"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false
+   },
+   "length": {
+    "tokens": 119,
+    "distinct": 30,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription_76-6-p014.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_5_76_6.pdf#page=14",
+    "notes": "Copied by tox5tox5 with an AI model."
+   }
   }
  ],
  "system": {
@@ -138,6 +171,12 @@
    ],
    "what": "2,000 shuffled-key trials in control.py; real key strongly separates from null (p <= 0.0005).",
    "result": "worked"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "reading",
+   "what": "1 telegram added from issue #5911 (tox5tox5) with the known key: 14 of 16 cipher words. The key was applied again by program and the words counted again.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -149,7 +188,7 @@
    "transcription",
    "key recovered"
   ],
-  "fraction_read": 0.9302,
+  "fraction_read": 0.915,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
   "verification": [
@@ -181,6 +220,13 @@
     "date": "2026-12-27",
     "source": "research/sweep_2026-12-27_ahsedena_4815/candidates.json",
     "note": "Recovered the key from the ciphertext and noted a draft reading."
+   },
+   {
+    "who": "tox5tox5",
+    "role": "new cipher with solution",
+    "date": "2027-01-01",
+    "note": "The telegram of 29 December 1917: transcription, readings and translations. With Claude (Anthropic); CC BY 4.0.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5911"
    }
   ],
   "texts": [
@@ -229,12 +275,41 @@
      "date": "2026-12-28",
      "note": "All 212 numbers on PDF pp. 253 and 255 were compared: no difference. 19 of 20 words follow from the key. Read by the rule for short texts (at most 2 holes). The files hold all the telegrams of the folder; the counts are for this one."
     }
+   },
+   {
+    "doc": "76-6-p014",
+    "label": "Telegram, 29 December 1917, no. 674, XI/481.5/76, part 6, PDF p. 14",
+    "transcription": "transcription_76-6-p014.txt",
+    "decryption": "decryption_76-6-p014.txt",
+    "reading": "reading_76-6-p014.md",
+    "translation": "translation_76-6-p014.md",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5911 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2027-01-01",
+     "note": "14 of 16 cipher words. Connected Spanish that joins the clear words. The key was applied again by program to the contributor’s numbers. Not compared with the scan by this reader. No person has checked it."
+    },
+    "language": "es",
+    "state": "read",
+    "read_share": 0.875,
+    "cipher_words": 16,
+    "holes": 2,
+    "floor_used": false,
+    "cipher_markup": "⟦⟧",
+    "summary": "Officers are to report faults in the ammunition and send back the empty cases, so that the Ministry can study the manufacture."
    }
   ],
   "key_file": "key.tsv",
   "notes": "No image in the repository; linked to Memórica México scans.",
-  "fraction_read_source": "40 of 43 cipher words follow from key.tsv and the transcription; a word with a corrected or supplied letter counts as a hole.",
+  "fraction_read_source": "54 of 59 cipher words in three telegrams: every letter from key.tsv and the transcription (21 of 23, 19 of 20 and 14 of 16).",
   "first_break": false,
-  "gaps": []
+  "gaps": [
+   {
+    "item": "parte, respectivas (29 December 1917, no. 674)",
+    "blocker": "no-key-material",
+    "detail": "The signs as copied do not give the word; most are slips of the sender or doubtful figures."
+   }
+  ]
  }
 }

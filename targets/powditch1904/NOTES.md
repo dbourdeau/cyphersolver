@@ -1,6 +1,6 @@
 # Cipher postcard to Miss Powditch, Southwold, 2 September 1904
 
-Status: read in part
+Status: read (bar of 75% of 1 January 2027; before that read in part)
 
 Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
 
@@ -57,6 +57,8 @@ OpenAI GPT-6.3 Astra made the first copy and reconstructed the table. Anthropic 
 Run `python targets/powditch1904/replay.py` to verify the derivatives and counts, then `python docs/_replay.py powditch1904 --check` and `python docs/_validate.py powditch1904` from the repository root.
 
 ## Independent verification (1 January 2027)
+
+(Maintainers' note, 1 Jan 2027: this section is the contributor's account. The blind copy itself was not submitted, so the comparison cannot be repeated from the folder. The reading and the transcription were made by an AI model. In the review the scan was looked at, not blind: sign 8 of line 6 does have a second curved stroke at the top, so the hole stays. Line by line this copy had 83 signs, ours has 80.)
 
 An independent blind verification was carried out on 1 January 2027 by Jakub Frąckiewicz (`kubafracek`) with Gemini (Google Antigravity). No human sign check is claimed. All existing contributor transcription, key, reading, and replay files are left untouched.
 

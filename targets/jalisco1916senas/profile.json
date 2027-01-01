@@ -1,0 +1,177 @@
+{
+  "schema_version": 1,
+  "target": "jalisco1916senas",
+  "title": "Recognition signals for a patrol, two loose sheets, Jalisco, 1916 or 1917 (AHSEDENA, exp. XI/481.5/152 and 153): paired tens, read",
+  "documents": [
+    {
+      "id": "m1",
+      "read": "read",
+      "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.5/153, part 1, PDF p. 100, and XI/481.5/152, PDF p. 3",
+      "date": "1916 or 1917, not dated",
+      "year": 1916,
+      "country": "Mexico",
+      "places": {
+        "from": "unknown",
+        "to": "unknown"
+      },
+      "language": "Spanish",
+      "pages": 2,
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "partial": false
+      },
+      "length": {
+        "tokens": 45,
+        "distinct": 27,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_5_152.pdf#page=3",
+        "notes": "Two sheets in two files, joined as one message by the contributor. Same numbers as Bernardo Montalvo’s copies."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "homophonic"
+    ],
+    "summary": "Two-figure numbers for letters; the tens 1 and 5, 2 and 4, 3 and 7, 6 and 9 mean the same.",
+    "symbol_kind": "digits",
+    "word_division": "partial",
+    "distinct_symbols": 27,
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": true
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "partly alphabetical"
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "unknown",
+      "where": "Listed as not read in Bernardo Montalvo’s record (Zenodo 10.5281/zenodo.25734115). Searched in this repository and in the lists of ww1ciphers.com that it holds; nothing found. Print not searched.",
+      "found": "not found",
+      "used": false
+    },
+    "inputs": [
+      "images",
+      "cleartext context"
+    ],
+    "attack": "ciphertext-only",
+    "human_role": "tox5tox5 directed the work; no person has checked the signs or the reading.",
+    "tools": [
+      "own script"
+    ],
+    "models": [
+      "unknown"
+    ],
+    "first_date": "2026-12-31",
+    "last_date": "2027-01-01"
+  },
+  "solution": [
+    {
+      "date": "2026-12-31",
+      "kind": "hypothesis",
+      "technique": [
+        "contextual inference",
+        "repeat/pattern analysis"
+      ],
+      "what": "The clear words speak of a flag, a signal and a countersign; colours tried in the first two cipher words, then the letters carried to the other sheet.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-31",
+      "kind": "control",
+      "technique": [
+        "key matching"
+      ],
+      "what": "18 repeats and ten pairs of tens agree; 1,432 number tables of the repository compared, best agreement 0.33.",
+      "result": "worked"
+    },
+    {
+      "date": "2027-01-01",
+      "kind": "verification",
+      "what": "The 45 numbers equal Montalvo’s copies; 26 of 26 numbers of 152, p. 3 agree with the scan. 7 of 7 cipher words from the key.",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "class": "read",
+    "key": "partial",
+    "method": "key recovered from ciphertext-only",
+    "method_basis": "Built from the cipher and the clear words around it in the same note (a flag has colours). No clear text of the message is known.",
+    "contribution": [
+      "key recovered"
+    ],
+    "fraction_read": 1.0,
+    "fraction_read_method": "measured",
+    "fraction_read_unit": "words",
+    "fraction_read_source": "7 of 7 cipher words on two sheets.",
+    "verification": [
+      "none"
+    ],
+    "validation": {
+      "date": "2027-01-01",
+      "verdict": "too short",
+      "notes": "45 signs, 27 of them different."
+    },
+    "provenance": "contributed",
+    "credits": [
+      {
+        "who": "tox5tox5",
+        "role": "new cipher with solution",
+        "date": "2027-01-01",
+        "note": "Joined the two sheets; key, reading and translation. With Claude (Anthropic); CC BY 4.0.",
+        "source": "https://github.com/dbourdeau/cyphersolver/issues/5922"
+      },
+      {
+        "who": "montalvo",
+        "role": "transcription",
+        "date": "2027-01-01",
+        "note": "First transcription of both sheets (N1668, N1670), listed as not read.",
+        "source": "https://doi.org/10.5281/zenodo.25734115"
+      }
+    ],
+    "gaps": [],
+    "texts": [
+      {
+        "doc": "m1",
+        "label": "Two loose sheets, XI/481.5/153, part 1, p. 100, and 152, p. 3",
+        "transcription": "transcription.txt",
+        "decryption": "decryption.txt",
+        "reading": "reading.md",
+        "translation": "translation.md",
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #5922 (AI agent, for the maintainers); not a person",
+          "reader_kind": "model",
+          "date": "2027-01-01",
+          "note": "7 of 7 cipher words; every word is whole and fits its place. The text is very short and the key has no outside proof. 152, p. 3 was compared with the scan (26 of 26 numbers); 153, p. 100 was not opened. No person has checked it."
+        },
+        "language": "es",
+        "state": "read",
+        "read_share": 1.0,
+        "cipher_words": 7,
+        "holes": 0,
+        "floor_used": false,
+        "cipher_markup": "⟦⟧",
+        "summary": "A patrol goes out with a white and black flag; its signal and countersign are two pairs of bugle calls."
+      }
+    ],
+    "key_file": "key.tsv",
+    "notes": "No image in the repository. The scans are linked."
+  }
+}

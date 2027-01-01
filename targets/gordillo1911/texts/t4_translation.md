@@ -1,0 +1,3 @@
+# 17 February 1911, XI/481.5/62, part 3, PDF p. 265
+
+I reached this point without incident, and found here the guides [*el guias*] sent me by Colonel Escudero, who is well, but tells me that my arrival is urgent. It will be tomorrow at noon. As he is perfectly fortified, as was learned [..], the urgency is to operate at once against the rebels, for until four this afternoon there was nothing new at Casas Grandes. My way will not be by the Mezquite pass but by that of Tierra Prieta, which they say is not very wide; it is the one shown me by the guides whom Escudero sent and by another man who knows the ground well.

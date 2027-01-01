@@ -1,8 +1,8 @@
-# especial1918: the "Clave Especial" of General Pablo González's command, four telegrams, February 1917 to September 1918
+# especial1918: the "Clave Especial" of General Pablo González's command, seven telegrams, December 1916 to September 1918
 
-Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.5/100, 164 and 184. Not catalogue entries. The scans are linked, not copied.
+Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.5/100, 162, 164, 183 and 184. Not catalogue entries. The scans are linked, not copied.
 
-**Read.** 94 of 100 cipher words are sure (94.0 %), in four telegrams with one key. Each telegram passes the bar by itself.
+**Read.** 172 of 182 cipher words are sure (94.5 %), in seven telegrams with one key. Each telegram passes the bar by itself.
 
 | | Telegram | Groups | Cipher words | Sure | Restored or not read | Texts |
 |---|---|---|---|---|---|---|
@@ -10,6 +10,9 @@ Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Op
 | t2 | 18 January 1918, Gen. Francisco Cosío Robelo, commander of the 4th Division, to Gen. Carlos Tejada, XI/481.5/184, PDF pp. 7 and 8 | 93 | 19 | 17 | 2 | [reading](texts/t2_reading.md), [English](texts/t2_translation.md), [scan](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_5_184.pdf#page=7) |
 | t3 | 16 January 1918, Gen. Francisco Cosío Robelo, commander of the 4th Division, to Gen. Salvador González, XI/481.5/164, PDF pp. 80 and 81 | 255 | 45 | 44 | 1 | [reading](texts/t3_reading.md), [English](texts/t3_translation.md), [scan](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_5_164.pdf#page=80) |
 | t4 | 7 September 1918, Lt. Col. J. Ramírez, Chief of Staff, to Brig. Gen. Jesús S. Novoa, commander of the 4th Division, XI/481.5/184, PDF pp. 62 and 63 | 94 | 20 | 19 | 1 | [reading](texts/t4_reading.md), [English](texts/t4_translation.md), [scan](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_5_184.pdf#page=62) |
+| t5 | 23 January 1917, no. 193, Gen. Dionisio Carreón, Cuernavaca, to Gen. Rafael de la Torre, Tres Marías, XI/481.5/183, PDF p. 49 | 280 | 63 | 63 | 0 | [reading](texts/t5_reading.md), [English](texts/t5_translation.md), [scan](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_5_183.pdf#page=49) |
+| t6 | 19 December 1916, Gen. Carlos Tejada, Ozumba, to Gen. Pablo González, Tacubaya, XI/481.5/162, PDF pp. 251 to 252 | 65 | 12 | 9 | 3 | [reading](texts/t6_reading.md), [English](texts/t6_translation.md), [scan](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_5_162.pdf#page=251) |
+| t7 | 19 December 1916, Gen. Carlos Tejada, Ozumba, to Gen. Pablo González, Tacubaya, XI/481.5/162, PDF p. 254 | 31 | 7 | 6 | 1 | [reading](texts/t7_reading.md), [English](texts/t7_translation.md), [scan](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_5_162.pdf#page=254) |
 
 A word is *sure* when every group in it gives the word with the letter in key.tsv. Words are counted as sent, with the spelling of the sender. t1 and t2 have fewer than 40 cipher words and two holes each, so the short-text floor of the README is used for them.
 
@@ -44,7 +47,7 @@ Bernardo Montalvo put together the telegrams that name this key and searched for
 ## Test
 - **Shuffled keys.** Score of the four with the key: -2.293. Best of 2000 copies with the letters shuffled among the numbers in use, whole words left in place: -5.785. Details in [verification/MEASURE.txt](verification/MEASURE.txt).
 - **The same message in another key.** General González sent the text of t1 on the same day to General Carreón at Cuernavaca in the key "num. 2" of the 2nd Division (100, part 2, PDF p. 74). That key was recovered from other telegrams, and its reading has the same words: 71 of the 75 letters of the five runs agree, 120 and 141 left out. At those two places it has *fuerzas* (with one letter wrong, *auerzas*) and *vía*. The sheet is blurred. A third telegram of that day has in clear "para activar movilización de fuerzas" (p. 77). Letters side by side in [verification/t1_WITNESS.tsv](verification/t1_WITNESS.tsv).
-- No sheet in this key has a period decipherment.
+- No sheet of t1 to t4 has a period decipherment. t5, added on 1 January 2027, has a clear draft of the time (XI/481.5/183, PDF p. 52): the table gives 49 of its 63 cipher words by itself, and the draft agrees with them and gives the other 14.
 - To repeat the first: `python verification/key_test.py quijote.txt` (Python with numpy, a few seconds).
 
 ## Transcription doubts
@@ -71,17 +74,32 @@ Bernardo Montalvo put together the telegrams that name this key and searched for
 - t4: 65 (second run, group 62) - read: 65; checked: image, blind second reading, decode; it gives the h of *hasta*, as 25 does elsewhere
 - t4: 20 (second run, last group) - read: 20, followed by "del presente mes"; checked: image, blind second reading, decode; no value in the table; taken as the day of the month in plain figures
 
+## Added on 1 January 2027 (issue #5914)
+
+Three telegrams read with the key of this folder by tox5tox5, who also found a clear draft of t5. **The draft gives six values**: 08 *hombres*, 101 *caballería*, 190 *infantería*, 122 *fuerzas*, 123 *enemigo* and 48 *m*. None of them is used in t1 to t4, so the count of those four does not change. 120 and 122 both stand for *fuerzas*; both are kept. 01, *general* by the sense, does not fit in t6 and is left open there.
+
+**t5.** XI/481.5/183, PDF p. 49. Send a hundred cavalry and a hundred infantry against the enemy in the ravine of San Pedro; the countersign is RANCHO. First read by George Lasry ([ww1ciphers m/15821](https://www.ww1ciphers.com/m/15821), 30 December 2026). A clear draft of the time stands on PDF p. 52; it completes 14 words and gives the values of 08, 101, 190, 122, 123 and 48. No open word.
+
+**t6.** XI/481.5/162, PDF pp. 251 to 252. He has relieved four posts and offers five hundred men to protect Cuautla; he has asked General Lechuga for a copy of his key. 01, general in the key by sense, does not fit here and is left open. Only the cipher passages and the clear text round them are given; the rest of the sheet is in the transcription. Open: ayudarnos, mutuamente and one not read.
+
+**t7.** XI/481.5/162, PDF p. 254. After the last fights his forces are short of ammunition, and he fears a new attack. First read by Bernardo Montalvo (Zenodo 10.5281/zenodo.25734115, no. 174, in part). Open: escasas.
+
+The numbers, the readings and the English are tox5tox5’s, made with an AI model. Here the key was applied again by program, every word was counted again (`verification/words_5914.tsv`) and accents, capitals and punctuation were added to the Spanish. A word is *sure* when every number gives its letter with the key, or when a clear text of the time of the same message gives the word. No person has checked these texts.
+
 ## Limits
 - The groups were read from the scans by an AI model. Another agent then read the sheets from the scans alone, without the transcription, the key or the reading. Of the 515 groups it differed in one: t1 run 2 group 9 (68 for 66), on a blurred copy. Both are models of the same family, so they can share an error.
 - On 23 Dec 2026 the author compared every group of t3 with the scan and changed none; this was not a blind reading (the sheet showed the transcription beside the image). No person has checked t1, t2 and t4, or the readings.
 - The key and the corrected values come partly from these same texts, so the readings are not a blind test of them.
 - The day of t4 is not sure.
 - The persons and places are as the texts give them, and were not looked up.
+- t5 to t7 (added 1 January 2027): the numbers were copied by the contributor with an AI model and no person has checked them. Of t5 the sheet and the draft were opened and the numbers compared by eye, with no difference seen; the sheets of t6 and t7 were not opened.
 
 ## Remaining gaps
 - fuerzas and vía (t1, 120 and 141) - blocker: no-key-material; code words whose values come only from a copy of the message in another key
 - 20 (t4) - blocker: no-key-material; a code word without a value in the table, or a plain figure
 - ferrocarrilero, movilización (t2); pronto (t3) - blocker: no-key-material; one letter wrong or missing, or a syllable seen in one place only
+- ayudarnos, mutuamente and one not read (t6) - blocker: no-key-material; the numbers as copied do not give the word
+- escasas (t7) - blocker: no-key-material; the numbers as copied do not give the word
 
 ## Escalation
 - [x] siblings - ten more sheets name this key and stay out: 100 part 2, PDF pp. 71, 73 and 75 (the text of t1, sent to others) and p. 78 (not edited); 164, p. 77; 184, pp. 10, 12, 14, 17 and 20, each below the bar
@@ -96,3 +114,5 @@ Searched on 25 Dec 2026 in this repository: the shelfmarks, "Clave Especial" and
 
 ## Credit
 Bernardo Montalvo (0xmontalvo), issue #3298: found the telegrams, transcription, key and readings, made with Claude (Anthropic). Zenodo, https://doi.org/10.5281/zenodo.25595075, CC BY 4.0.
+
+t5, t6, t7: tox5tox5, [issue #5914](https://github.com/dbourdeau/cyphersolver/issues/5914), with Claude (Anthropic), CC BY 4.0: transcription, readings and translations. tox5tox5 also found the clear draft of t5 (183, PDF p. 52). George Lasry read t5 first (ww1ciphers, 30 December 2026: 265 of 280 groups), with Bernardo Montalvo’s table. Bernardo Montalvo read t7 first, in part (Zenodo, https://doi.org/10.5281/zenodo.25734115, no. 174), and the key is his.

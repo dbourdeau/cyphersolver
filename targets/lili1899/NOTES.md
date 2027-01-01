@@ -3,9 +3,9 @@
 Status: **read in part**
 Key state: recovered
 
-47 notices in the *Petite correspondance* of *Le Journal* (Paris), 17 May 1899 to 21 July 1900. Five are catalogue numbers 13131, 13134, 13135, 13136 and 13137. They are one exchange of love notices between "Li" or "Lili" and "Ro", "Loup" or "mon Roger". 40 notices are read and 7 are read in part, by the counting rule below.
+47 notices in the *Petite correspondance* of *Le Journal* (Paris), 17 May 1899 to 21 July 1900. Five are catalogue numbers 13131, 13134, 13135, 13136 and 13137. They are one exchange of love notices between "Li" or "Lili" and "Ro", "Loup" or "mon Roger". 46 notices are read and one (8 November 1899) is read in part, by the counting rule below.
 
-579 of 653 cipher words read (88.7%). Method: key recovered from ciphertext-only. A word with a wrong, missing, damaged or supplied letter counts as a hole. Numbers and words printed in clear are not counted. A text of fewer than 40 cipher words with at most 2 holes is read by the short-text floor.
+579 of 653 cipher words read (88.7%). Method: key recovered from ciphertext-only. A word with a wrong, missing, damaged or supplied letter counts as a hole. Numbers and words printed in clear are not counted. A text is read from 75% of its cipher words, and read in part from 40%.
 
 ## The key
 
@@ -28,53 +28,53 @@ With two values for each letter, a single odd word in a two-way notice is weak e
 
 | Printed | Heading | Catalogue | Shift | Words | Holes | State | Reading |
 |---|---|---|---|---|---|---|---|
-| 17 May 1899 | 15. | - | 4 | 19 | 2 | read (short-text floor) | Merci dépêche Arles. Je vis avec souvenir [de] ton corps adoré, espère le posséder Limoges et je rêve [Biarritz]. |
+| 17 May 1899 | 15. | - | 4 | 19 | 2 | read | Merci dépêche Arles. Je vis avec souvenir [de] ton corps adoré, espère le posséder Limoges et je rêve [Biarritz]. |
 | 3 June 1899 | Elle, 1. | - | 5 | 15 | 0 | read | Pas pu voir, désolé. Ami donnera lettre soir. Écris Aurillac, reviendrai le douze. Baisers fous. |
-| 10 June 1899 | 8. | - | 5 | 16 | 1 | read (short-text floor) | Libre nuit dimanche, serai onze heures campagne. Supplie recevoir fou de désirs. Si [loup], volets ouverts. |
+| 10 June 1899 | 8. | - | 5 | 16 | 1 | read | Libre nuit dimanche, serai onze heures campagne. Supplie recevoir fou de désirs. Si [loup], volets ouverts. |
 | 1 July 1899 | 29. | - | 5 | 11 | 0 | read | Désolé pas voir. Serai Limoges samedi, dimanche, lundi. Baisers à 3 amis. |
-| 16 August 1899 | 13 | - | 7 | 8 | 1 | read (short-text floor) | Reçu [lettre]. Désolé tristesses, reçois baisers fous toujours. |
+| 16 August 1899 | 13 | - | 7 | 8 | 1 | read | Reçu [lettre]. Désolé tristesses, reçois baisers fous toujours. |
 | 26 August 1899 | 24. | - | 7 | 9 | 0 | read | Reçu lettre. Donne adresse Biarritz. Amoureuses tendresses pour vie. |
 | 6 September 1899 | 4. (first) | - | 8 | 5 | 0 | read | Lettre restante jeudi. Baisers fous. |
-| 6 September 1899 | 4. (second) | - | 8 | 12 | 2 | read (short-text floor) | Suis navrée. As tu lettre ? Écris. [Moi] à [toi] pour la vie. |
-| 13 September 1899 | 10. | 13131 | 8 | 12 | 1 | read (short-text floor) | Il faut [exiger] lettre. T'écrirai quand tu voudras. Lili t'adore plus que jamais. |
+| 6 September 1899 | 4. (second) | - | 8 | 12 | 2 | read | Suis navrée. As tu lettre ? Écris. [Moi] à [toi] pour la vie. |
+| 13 September 1899 | 10. | 13131 | 8 | 12 | 1 | read | Il faut [exiger] lettre. T'écrirai quand tu voudras. Lili t'adore plus que jamais. |
 | 20 September 1899 | 18. | - | 8 | 10 | 0 | read | Vas poste. Quand baiser follement ? Suis malade attendre mange amis. |
-| 20 September 1899 | 19. | - | 8 | 10 | 2 | read (short-text floor) | As [lettres] restantes. Irai [Biarritz] derniers jours mois. Mange amis. |
-| 4 October 1899 | 2. | - | 9 | 6 | 1 | read (short-text floor) | Merci, vais bien. [Pardonne] moi adorée. |
-| 11 October 1899 | 10. | - | 9 | 13 | 1 | read (short-text floor) | Loup sera lundi seize, neuf heures soir, sous fenêtre. Baise [toute] trop aimée. |
-| 14 October 1899 | 6. | - | 9 | 17 | 2 | read (short-text floor) | Tâcherai voir lundi 6 heures. [Souvenirs] beautés affollent, suis [malade] désirs. Te baise, tu me prenais si bien. |
-| 21 October 1899 | 19. | - | 9 | 13 | 1 | read (short-text floor) | Merci [lettres], instants heureux trop courts. Voulais tout. Mon loup adore, baisers fous. |
-| 4 November 1899 | 2. | - | 10 | 13 | 2 | read (short-text floor) | [Pense] à toi, triste jour. Amour Lili, [joies] douces. Écris treize poste Bourges. |
+| 20 September 1899 | 19. | - | 8 | 10 | 2 | read | As [lettres] restantes. Irai [Biarritz] derniers jours mois. Mange amis. |
+| 4 October 1899 | 2. | - | 9 | 6 | 1 | read | Merci, vais bien. [Pardonne] moi adorée. |
+| 11 October 1899 | 10. | - | 9 | 13 | 1 | read | Loup sera lundi seize, neuf heures soir, sous fenêtre. Baise [toute] trop aimée. |
+| 14 October 1899 | 6. | - | 9 | 17 | 2 | read | Tâcherai voir lundi 6 heures. [Souvenirs] beautés affollent, suis [malade] désirs. Te baise, tu me prenais si bien. |
+| 21 October 1899 | 19. | - | 9 | 13 | 1 | read | Merci [lettres], instants heureux trop courts. Voulais tout. Mon loup adore, baisers fous. |
+| 4 November 1899 | 2. | - | 10 | 13 | 2 | read | [Pense] à toi, triste jour. Amour Lili, [joies] douces. Écris treize poste Bourges. |
 | 8 November 1899 | 7. | 13134 | 10 | 15 | 4 | read in part | Trouve [imprudent] [écrire] à L. Indiqua autre endroit. T'adore, ne pense qu'à te [revoir], si [vite]. |
-| 15 November 1899 | 13. | - | 10 | 30 | 3 | read in part | As tu reçu violettes ? Écris [Montpellier]. Vingt-cinq baisers fous, joui corps Lili [amoureuse] qui dit si bien « comme je te prends bien », [oh] reste, c'est si bon avec toi. |
-| 18 November 1899 | 17 | 13135 | 10 | 19 | 4 | read in part | Merci [fleurs], [Lili] ravie. Loup aura lettre, jours bien [longs] sans toi. Écris souvent, [si] heureuse te lire, t'adore. |
+| 15 November 1899 | 13. | - | 10 | 30 | 3 | read | As tu reçu violettes ? Écris [Montpellier]. Vingt-cinq baisers fous, joui corps Lili [amoureuse] qui dit si bien « comme je te prends bien », [oh] reste, c'est si bon avec toi. |
+| 18 November 1899 | 17 | 13135 | 10 | 19 | 4 | read | Merci [fleurs], [Lili] ravie. Loup aura lettre, jours bien [longs] sans toi. Écris souvent, [si] heureuse te lire, t'adore. |
 | 29 November 1899 | 25. | - | 10 | 12 | 0 | read | Ami donnera lettre jeudi 9 heure soir ou après. Reçu lettre. Tien pour... |
-| 6 December 1899 | 2. | 13136 | 11 | 17 | 3 | read in part | Merci, [idole], [de] joie. Reçu lett. du plus aimé. N'envoie pas [ailleurs], imprudent. Écrire Tarbes (1). Baiser fou. |
-| 13 December 1899 | 10. | - | 11 | 12 | 2 | read (short-text floor) | [Désolé]. Mi fleur, mi lettre. Fais pour [Loup] amoureuses caresses, 3 adorés amis. |
-| 16 December 1899 | 13. | - | 11 | 9 | 2 | read (short-text floor) | Li, jours trop longs [sans] [toi]. Quand viendras-tu ? |
+| 6 December 1899 | 2. | 13136 | 11 | 17 | 3 | read | Merci, [idole], [de] joie. Reçu lett. du plus aimé. N'envoie pas [ailleurs], imprudent. Écrire Tarbes (1). Baiser fou. |
+| 13 December 1899 | 10. | - | 11 | 12 | 2 | read | [Désolé]. Mi fleur, mi lettre. Fais pour [Loup] amoureuses caresses, 3 adorés amis. |
+| 16 December 1899 | 13. | - | 11 | 9 | 2 | read | Li, jours trop longs [sans] [toi]. Quand viendras-tu ? |
 | 23 December 1899 | 20. | - | 11 | 8 | 0 | read | Sois pas triste si aimée. Ami aura lettre. |
-| 30 December 1899 | 28. (first) | - | 11 | 23 | 4 | read in part | Mon Roger, bonne fête, [meilleurs] souhaits nouvel an. Baisers fous à toi le plus adoré. Tu [as] tout et [Ro] [pour] la vie. |
+| 30 December 1899 | 28. (first) | - | 11 | 23 | 4 | read | Mon Roger, bonne fête, [meilleurs] souhaits nouvel an. Baisers fous à toi le plus adoré. Tu [as] tout et [Ro] [pour] la vie. |
 | 30 December 1899 | 28. (second) | - | 11 | 7 | 0 | read | Amoureux souhaits et caresses pour ma Li. |
-| 6 January 1900 | 3. | - | 12 | 16 | 2 | read (short-text floor) | J'ai foi entière en ma Li, cœur, [pensée], désir, tout amour pour elle [seule] pour toujours. |
-| 10 January 1900 | 7 | - | 12 | 19 | 2 | read (short-text floor) | Ai gros besoin tu écrives mots [affectueux]. Pense bonheur, [deux] sont si loin. Prends ta Li à toi seul. |
-| 27 January 1900 | 24 | - | 12 | 18 | 2 | read (short-text floor) | As tu reçu [lettres] [Noël] et mi-janv. ? Supplie écrire. Je ne t'ai jamais tant aimé, tant désiré. |
-| 31 January 1900 | 28 | 13137 | 12 | 17 | 4 | read in part | Rien reçu, inquiète. Écris, [ami]. [Très] [important] savoir où [est] ta lettre. Baiser fou de ta Li. |
-| 3 February 1900 | I. | - | 1 | 8 | 1 | read (short-text floor) | Désolé, ai écrit, ami. Folles [tendresses] à Li. |
-| 7 February 1900 | 4 | - | 1 | 14 | 2 | read (short-text floor) | Serai Bordeaux dimanche II fév. Écris post. rest. Ro [baise] sa Li sur [toutes] beautés. |
-| 14 February 1900 | 12 | - | 1 | 31 | 3 | read in part | Ami a 2 lettres, essaiera [encore] [remettre]. Je pars pour Cannes, écris P. R. jusqu'au 24. Merci [lettres] si aimante. Garde foi en ton Ro qui est à sa Li pour vie. Limoges mi-mars. |
+| 6 January 1900 | 3. | - | 12 | 16 | 2 | read | J'ai foi entière en ma Li, cœur, [pensée], désir, tout amour pour elle [seule] pour toujours. |
+| 10 January 1900 | 7 | - | 12 | 19 | 2 | read | Ai gros besoin tu écrives mots [affectueux]. Pense bonheur, [deux] sont si loin. Prends ta Li à toi seul. |
+| 27 January 1900 | 24 | - | 12 | 18 | 2 | read | As tu reçu [lettres] [Noël] et mi-janv. ? Supplie écrire. Je ne t'ai jamais tant aimé, tant désiré. |
+| 31 January 1900 | 28 | 13137 | 12 | 17 | 4 | read | Rien reçu, inquiète. Écris, [ami]. [Très] [important] savoir où [est] ta lettre. Baiser fou de ta Li. |
+| 3 February 1900 | I. | - | 1 | 8 | 1 | read | Désolé, ai écrit, ami. Folles [tendresses] à Li. |
+| 7 February 1900 | 4 | - | 1 | 14 | 2 | read | Serai Bordeaux dimanche II fév. Écris post. rest. Ro [baise] sa Li sur [toutes] beautés. |
+| 14 February 1900 | 12 | - | 1 | 31 | 3 | read | Ami a 2 lettres, essaiera [encore] [remettre]. Je pars pour Cannes, écris P. R. jusqu'au 24. Merci [lettres] si aimante. Garde foi en ton Ro qui est à sa Li pour vie. Limoges mi-mars. |
 | 17 February 1900 | 15 nf 18 | - | 1 | 8 | 0 | read | Mon Roger adoré aura lettre de sa Li. |
-| 21 February 1900 | 18 | - | 1 | 17 | 2 | read (short-text floor) | [Serai] Limoges mercredi 7 mars, lundi douze, vendredi 16. [Réponds] Cannes jusqu'à 26 si tu pourras venir chez ami. Baisers. |
+| 21 February 1900 | 18 | - | 1 | 17 | 2 | read | [Serai] Limoges mercredi 7 mars, lundi douze, vendredi 16. [Réponds] Cannes jusqu'à 26 si tu pourras venir chez ami. Baisers. |
 | 14 March 1900 | 11 | - | 2 | 6 | 0 | read | Écris Nexon où te voir. Amitié... |
-| 21 March 1900 | 19. | - | 2 | 12 | 2 | read (short-text floor) | Serai [Limoges] vendredi 4 h 40 soir, mais [l'impossible] pour être reprise entière par Ro. |
-| 4 April 1900 | 2 | - | 3 | 14 | 1 | read (short-text floor) | Ami portera vieux loup 47 ans à sa jeune et adorée Li. Reçu 2 [lettres], amitiés. |
-| 11 April 1900 | 9 | - | 3 | 18 | 2 | read (short-text floor) | Fête Li, son Ro lui redonne tout, [cœur], [amour], désirs, corps, avec très gros ami, bien des fois. |
-| 18 April 1900 | 15. | - | 3 | 15 | 2 | read (short-text floor) | Ai [let]., écris P. R. Bordeaux 26-29. Souvenir 13, gros envie te faire petit Ro. Baise toute jolie [mère]. |
-| 2 May 1900 | 29 | - | 3 | 26 | 2 | read (short-text floor) | Livre à ton loup adoré toutes beautés, bouche, seins et gros ami pour couvrir baisers [brûlants] et [tendres] crier : reste encore, c'est si bon avec toi. |
-| 12 May 1900 | 9. | - | 4 | 8 | 2 | read (short-text floor) | [Peux]-tu [coucher] campagne lundi vingt et un ? |
+| 21 March 1900 | 19. | - | 2 | 12 | 2 | read | Serai [Limoges] vendredi 4 h 40 soir, mais [l'impossible] pour être reprise entière par Ro. |
+| 4 April 1900 | 2 | - | 3 | 14 | 1 | read | Ami portera vieux loup 47 ans à sa jeune et adorée Li. Reçu 2 [lettres], amitiés. |
+| 11 April 1900 | 9 | - | 3 | 18 | 2 | read | Fête Li, son Ro lui redonne tout, [cœur], [amour], désirs, corps, avec très gros ami, bien des fois. |
+| 18 April 1900 | 15. | - | 3 | 15 | 2 | read | Ai [let]., écris P. R. Bordeaux 26-29. Souvenir 13, gros envie te faire petit Ro. Baise toute jolie [mère]. |
+| 2 May 1900 | 29 | - | 3 | 26 | 2 | read | Livre à ton loup adoré toutes beautés, bouche, seins et gros ami pour couvrir baisers [brûlants] et [tendres] crier : reste encore, c'est si bon avec toi. |
+| 12 May 1900 | 9. | - | 4 | 8 | 2 | read | [Peux]-tu [coucher] campagne lundi vingt et un ? |
 | 16 May 1900 | 13. | - | 4 | 20 | 1 | read | Écris vite si tu peux [coucher] campagne lundi vingt et un. Je veux baiser toute nue ma Li si belle. |
-| 19 May 1900 | 17. | - | 4 | 19 | 1 | read (short-text floor) | Reçu let. Désolé, supplie photo Li nue, tant besoin gros ami. Irai Limo. juin, juillet et [Paris] avec Li. |
-| 30 May 1900 | 28. | - | 4 | 8 | 2 | read (short-text floor) | Écris, envoie photo. Li [adorée] plus [que] jamais. |
-| 11 July 1900 | 9. | - | 6 | 5 | 1 | read (short-text floor) | Truc Jal découvert, recevra lettre [grille]. |
-| 21 July 1900 | 18 | - | 6 | 13 | 2 | read (short-text floor) | On est [ici], impossible bouger, suis navré. Serai [campagne] lundi, écris vite Rochefort. |
+| 19 May 1900 | 17. | - | 4 | 19 | 1 | read | Reçu let. Désolé, supplie photo Li nue, tant besoin gros ami. Irai Limo. juin, juillet et [Paris] avec Li. |
+| 30 May 1900 | 28. | - | 4 | 8 | 2 | read | Écris, envoie photo. Li [adorée] plus [que] jamais. |
+| 11 July 1900 | 9. | - | 6 | 5 | 1 | read | Truc Jal découvert, recevra lettre [grille]. |
+| 21 July 1900 | 18 | - | 6 | 13 | 2 | read | On est [ici], impossible bouger, suis navré. Serai [campagne] lundi, écris vite Rochefort. |
 
 Marks: [ ] = a hole: the print does not give exactly this word. Accents, capitals and punctuation are supplied. In the notices of 6, 16 and 30 December, 10 and 31 January and 17 February the word breaks are supplied too. `results/compare.txt` sets the print, the key output in both directions and the reading side by side; `translation_en.txt` has the English.
 
@@ -101,12 +101,12 @@ BnF, *Le Journal*. `notices.txt` gives the ark, the view and the print of each n
 
 ## Transcription doubts
 
-- 17 May 1899: two line ends are blotted - read: l[?], ni; checked: scan at full size; the *i* of *ni* keeps its dot and stem, and two OCR programs read it so
-- 14 February 1900: *foapsf* is printed with an accent, *foàpsf* - read: a; checked: scan at full size
-- 20 September 1899: the last letter of *jqiaaqcb* looks like *h* at first sight - read: b; checked: against the other *b* of the notice at full size
-- 13 December 1899: the last letter of *xaf[b?]* is damaged - read: b or k; checked: scan at full size
-- 18 April 1900: the last letter, *h* or *b*, is cut by the margin - read: h; checked: scan at full size
-- 31 January 1900: the last letter of the first line is cut - read: f; checked: scan at full size
+- 17 May 1899: two line ends are blotted - read: l[?], ni; checked: image (scan at full size), decode; the *i* of *ni* keeps its dot and stem, and two OCR programs read it so
+- 14 February 1900: *foapsf* is printed with an accent, *foàpsf* - read: a; checked: image (scan at full size), decode
+- 20 September 1899: the last letter of *jqiaaqcb* looks like *h* at first sight - read: b; checked: image (against the other *b* of the notice, at full size), decode
+- 13 December 1899: the last letter of *xaf[b?]* is damaged - read: b or k; checked: image (scan at full size), decode
+- 18 April 1900: the last letter, *h* or *b*, is cut by the margin - read: h; checked: image (scan at full size), decode
+- 31 January 1900: the last letter of the first line is cut - read: f; checked: image (scan at full size), decode
 
 ## Remaining gaps
 

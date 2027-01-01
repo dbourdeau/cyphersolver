@@ -1,8 +1,8 @@
-# guerra1911: the Mexican War Ministry to the 2nd Military Zone, Chihuahua, eleven telegrams in the syllabary "clave 2", January to June 1911
+# guerra1911: the Mexican War Ministry to the 2nd Military Zone, Chihuahua, with four reports from Chihuahua, fifteen telegrams in the syllabary "clave 2", December 1910 to June 1911
 
-Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.5/61, 62 and 67. Not catalogue entries. The scans are linked, not copied.
+Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.5/60, 61, 62, 65 and 67. Not catalogue entries. The scans are linked, not copied.
 
-**Read.** 443 of 459 cipher words are sure (96.5 %), in eleven telegrams with one key. Each telegram passes the bar by itself.
+**Read.** 679 of 703 cipher words are sure (96.6 %), in fifteen telegrams with one key. Each telegram passes the bar by itself.
 
 | | Telegram | Groups | Cipher words | Sure | Restored or not read | Texts |
 |---|---|---|---|---|---|---|
@@ -16,7 +16,11 @@ Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Op
 | t8 | 6 February 1911, González Cosío, no. 262, XI/481.5/62, part 2, PDF pp. 231, 232 and 233 | 125 | 42 | 40 | 2 | [reading](texts/t8_reading.md), [English](texts/t8_translation.md), [scan](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_5_62_2.pdf#page=231) |
 | t9 | 13 June 1911, E. Rascón, no. 94, XI/481.5/67, part 1, PDF pp. 101 and 102 | 85 | 33 | 33 | 0 | [reading](texts/t9_reading.md), [English](texts/t9_translation.md), [scan](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_5_67_1.pdf#page=101) |
 | t10 | 3 February 1911, I. Salamanca, no. 37, urgent, XI/481.5/62, part 1, PDF pp. 329 and 330 | 155 | 50 | 48 | 2 | [reading](texts/t10_reading.md), [English](texts/t10_translation.md), [scan](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_5_62_1.pdf#page=329) |
-| t11 | 20 June 1911, E. Rascón, no. 29, urgent, XI/481.5/67, part 1, PDF pp. 140 and 141 | 255 | 95 | 91 | 4 | [reading](texts/t11_reading.md), [English](texts/t11_translation.md), [scan](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_5_67_1.pdf#page=140) |
+| t11 | 20 June 1911, E. Rascón, no. 29, urgent, XI/481.5/67, part 1, PDF pp. 140 and 141 | 255 | 95 | 92 | 3 | [reading](texts/t11_reading.md), [English](texts/t11_translation.md), [scan](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_5_67_1.pdf#page=140) |
+| t12 | 19 December 1910, no. 833, Gen. Juan A. Hernández, Chihuahua, to the Secretary of War, Mexico City, XI/481.5/60, part 3, PDF p. 80 | 264 | 85 | 85 | 0 | [reading](texts/t12_reading.md), [English](texts/t12_translation.md), [scan](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_5_60_3.pdf#page=80) |
+| t13 | 19 December 1910, no. 846 (draft), Gen. Juan A. Hernández, Chihuahua, to the Secretary of War, Mexico City, XI/481.5/60, part 3, PDF p. 105 | 89 | 29 | 29 | 0 | [reading](texts/t13_reading.md), [English](texts/t13_translation.md), [scan](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_5_60_3.pdf#page=105) |
+| t14 | 29 May 1911, Gen. Lauro Villar, Chihuahua, to the Secretary of War, Mexico City, XI/481.5/65, part 2, PDF p. 166 (carbon copy, p. 163) | 358 | 115 | 106 | 9 | [reading](texts/t14_reading.md), [English](texts/t14_translation.md), [scan](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_5_65_2.pdf#page=166) |
+| t15 | 20 December 1910, no. 871, Gen. Juan A. Hernández, Chihuahua, to the Secretary of War, Mexico City, XI/481.5/60, part 3, PDF p. 135 | 50 | 15 | 15 | 0 | [reading](texts/t15_reading.md), [English](texts/t15_translation.md), [scan](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_5_60_3.pdf#page=135) |
 
 t10 and t11 were added on 25 Dec 2026, with four changes to the key (see Key). The output of the key for t1 to t9 is the same before and after them.
 
@@ -63,7 +67,7 @@ A syllabary of 160 numbers; 136 values are known. Full list, with the support fo
 - 134: *part*, not *parti*. 60 part 2 p. 14 (*aparte*), 61 part 1 p. 243 (*parte*) and p. 378 (*partidas*, where 27, i, follows).
 - 131: *hombre*, not *hombres*. 60 part 3 p. 80 has *los hombres* for 98 57 131 57. One sheet only.
 - 20: *rumbo*, a new value. 60 part 1 p. 156 has *iba rumbo Inde* for 26 157 20 25 18 117. One sheet only.
-- 15: stays ll in key.tsv, with a second value u noted there. The u is on five sheets with a text of the time (60 part 1 p. 156, 60 part 3 p. 105, 61 part 1 p. 378, 62 part 2 p. 142, 67 part 1 pp. 51-54). The table applies ll everywhere; the one place in t1 to t11 that wants u, *una* in t11, is marked as restored.
+- 15: stays ll in key.tsv, with a second value u noted there. The u is on five sheets with a text of the time (60 part 1 p. 156, 60 part 3 p. 105, 61 part 1 p. 378, 62 part 2 p. 142, 67 part 1 pp. 51-54). The table applies ll everywhere; the two places here that want u, *una* in t11 and *un* in t14, are read with the second value (see "One rule for 15").
 - 71 *regimiento*, 81 *batallon* and 151 *ba* were already in the table, from sheets of the control set; they stay as they were.
 
 Of these numbers only 8 and 15 are used in t1 to t11, and 8 only in t10 and t11.
@@ -102,18 +106,43 @@ Details and the list of sheets in [verification/WITNESS.txt](verification/WITNES
 - t11: 80 (sixth run, group 13) - read: 80, clear; checked: image, decode, transcription; it gives re, and *batallón* is 81. On 60 part 2 p. 14 the same 80 stands after *Sexto* where the text of the time has *Batallon*
 - t11: 64 (tenth run, group 18) - read: 64, with a gap between the figures and no point; checked: image, decode, transcription; it gives the cion of *sección*, as the pencil has it
 
+## Added on 1 January 2027 (issue #5913)
+
+Three telegrams from Chihuahua to the Secretary of War, so the other direction of the same correspondence, read with the key of this folder by tox5tox5. Two are about the fight at Mal Paso on 18 December 1910. p. 80 and p. 105 were among the sheets with a clear text from which the key was made (see Key), so they are no test of it.
+
+**One rule for 15.** In *un* (t14) and *una* (t11) 15 stands for u. That second value is on five sheets with a text of the time, so from 1 January 2027 both words are counted as sure. Before, *una* in t11 was counted as restored (443 of 459 words in t1 to t11; now 444).
+
+**t14: what the open places may be.** This is our proposal, and the words stay open in the reading. 70 34 40 56 50 may be 74 24 40 56 50, *conservo*; 11 57 may be 101 57, *tropas*; 17 may be 117, *de*: *por mi parte conservo mis tropas fuera de la población, acampadas y divididas convenientemente*. 113 may be 133, *Secretario* (*cambio de Secretario de Guerra*); 140 may be 148 (*podrá*), 130 may be 150 (*no*) and 28 may be 18 (*sin*). 83 and 87, in *con … en que sin clave*, stay open. The numbers *24 6 51 40 2 70 57* give *señor Eras*, one person; the contributor had *señores*.
+
+**t12.** XI/481.5/60, part 3, PDF p. 80. Colonel Guzmán’s report of the fight at Mal Paso on 18 December 1910: he could not force the pass and fell back. Guzmán’s own telegram stands in clear on PDF pp. 81-82, with the words to be enciphered underlined. No open word.
+
+**t13.** XI/481.5/60, part 3, PDF p. 105. The officers wounded at Mal Paso and where each was hit. The clear text stands on PDF pp. 87-88; it gives "en cedal torax". No open word.
+
+**t14.** XI/481.5/65, part 2, PDF p. 166 (carbon copy, p. 163). He has been told to stop all hostilities; the rebels hold the whole State but the capital and want to march in armed. He asks for orders. All numbers were compared with the scan: no difference. Open: podrá, no, sin and six not read.
+
+The numbers, the readings and the English are tox5tox5’s, made with an AI model. Here the key was applied again by program, every word was counted again (`verification/words_5913.tsv`) and accents, capitals and punctuation were added to the Spanish. A word is *sure* when every number gives its letter with the key, or when a clear text of the time of the same message gives the word. No person has checked these texts.
+
+## Added on 1 January 2027 (issue #5914)
+
+One more report of General Hernández on the same days, read in full.
+
+**t15.** XI/481.5/60, part 3, PDF p. 135. General Navarro is besieged and should not go back to Bustillos; a commander of initiative should be sent to him. First read by Bernardo Montalvo (Zenodo 10.5281/zenodo.25734115, no. 012). No open word.
+
+The numbers, the readings and the English are tox5tox5’s, made with an AI model. Here the key was applied again by program, every word was counted again (`verification/words_5914.tsv`) and accents, capitals and punctuation were added to the Spanish. A word is *sure* when every number gives its letter with the key, or when a clear text of the time of the same message gives the word. No person has checked these texts.
+
 ## Limits
 - **No person has checked t10 and t11.** Their groups were read, compared with the scan and read again blind by AI models only. The next point is about t1 to t9.
 - The groups were read from the scans and compared with them by AI models. The author compared every group of t3 with the scan and changed none; this was not a blind reading. He looked over t1, t2, t4, t5, t6, t7, t8, t9 beside the scans, and read one doubtful group (49 in t4); that was not a comparison of every group. No other person has checked the transcriptions or the readings.
 - 24 numbers have no value, and some values rest on context only (column *support* of key.tsv).
 - Other telegrams in this key (61 part 3 p. 162, 62 part 1 p. 157, 67 part 1 p. 95) are read with more gaps and are not here.
+- t12 to t15 (added 1 January 2027): the numbers were copied by the contributor with an AI model and no person has checked them. Only t14 was compared with the scan here (all numbers, no difference).
 
 ## Remaining gaps
 - bocas and defender (t2), Fomento (t4), como (t5), parece and medicinas (t6), anteriores and no (t8) - blocker: no-key-material; one group each does not give the syllable the sense wants. In t5 and t6 a first figure 1 seems to have been lost (49 for 149, 29 for 129)
 - 85 (t3, after *juez*) - blocker: no-key-material; the number is not met elsewhere
 - 120 100 (t5, before *dando*) - blocker: no-key-material; they give *naro*, which makes no sense
 - Alesio and Navarro (t10), Escudero, Mexicali and Batallón (t11) - blocker: no-key-material; in *Escudero* the group for de is missing, and in the others one group does not give the syllable the sense wants
-- una (t11) - blocker: no-key-material; it needs the second value of 15, which the pencil on the sheet has
+- podrá, no, sin and six not read (t14) - blocker: no-key-material; the numbers as copied do not give the word
 
 ## Escalation
 - [x] siblings - three more telegrams in this key are read with more gaps (see Limits)
@@ -128,3 +157,7 @@ Searched on 24 Dec 2026: the shelfmarks in every targets/*/profile.json of this 
 
 ## Credit
 Bernardo Montalvo (0xmontalvo), issue #3298: found the telegrams, transcription, key and reading, made with Claude (Anthropic). Zenodo, https://doi.org/10.5281/zenodo.25595075, CC BY 4.0. Three slips of that record are corrected here: *pres*, not *pues*, on t3, and the numbers of t2 and t3, which it gives with a question mark.
+
+t12, t13, t14: tox5tox5, [issue #5913](https://github.com/dbourdeau/cyphersolver/issues/5913), with Claude (Anthropic), CC BY 4.0: transcription, readings and translations. The leads were on the lists of Daniel Bourdeau’s sweeps of December 2026. t12 and t13 have a clear text of the time.
+
+t15: tox5tox5, [issue #5914](https://github.com/dbourdeau/cyphersolver/issues/5914), with Claude (Anthropic), CC BY 4.0: transcription, readings and translations. Bernardo Montalvo read t15 first (Zenodo, https://doi.org/10.5281/zenodo.25734115, no. 012), and the key is his.

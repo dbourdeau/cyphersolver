@@ -1,6 +1,6 @@
 # H. de A., El Liberal, Madrid, 1909-1910: reading, Spanish
 
-By Carlos Ortega (coforfe) with an AI model (issues #5438 and #5661, CC BY 4.0); some words read and the holes marked in the review. {printed in clear}; [word] = a hole: a misprint corrected, or a word that is not understood and is given as the key gives it; [word*] = a hole too: every letter fits, but one sign is doubtful in the clipping, or the sense is not clear (la piel un, 10 November). The writer leaves out the silent h (elado, oi, ambriento, asta, ombre) and writes i for y (estoi). In 1910 b and v are one sign.
+By Carlos Ortega (coforfe) with an AI model (issues #5438 and #5661, and notices 95 to 98 of his repository, CC BY 4.0); some words read and the holes marked in the review. {printed in clear}; [word] = a hole: a misprint corrected, or a word that is not understood and is given as the key gives it; [word*] = a hole too: every letter fits, but one sign is doubtful in the clipping, or the sense is not clear (la piel un, 10 November). The writer leaves out the silent h (elado, oi, ambriento, asta, ombre) and writes i for y (estoi). In 1910 b and v are one sign.
 
 ## 1909-09-14. El Liberal, p. 4
 
@@ -8,7 +8,7 @@ By Carlos Ortega (coforfe) with an AI model (issues #5438 and #5661, CC BY 4.0);
 
 ## 1909-09-19. El Liberal, p. 6
 
-¿Con quién [estabas*] {2.ª} que ni me [miraste*]? {o} Por eso [abana]. Te adoro.
+¿Con quién [estabas*] {2.ª} que ni me [miraste]? {o} Por eso [abana]. Te adoro.
 
 ## 1909-09-26. El Liberal, p. 4
 
@@ -16,7 +16,7 @@ By Carlos Ortega (coforfe) with an AI model (issues #5438 and #5661, CC BY 4.0);
 
 ## 1909-09-30. El Liberal, p. 6
 
-No me [choca*] que no {2.ª} y visitas, pero porque cerrados [balcones*], te [adoro*], cariño [rabioso*], rica.
+No me [choca*] que no {2.ª} y visitas, pero porque cerrados [balcones*], te [adoro*], cariño rabioso, rica.
 
 ## 1909-10-04. El Liberal, p. 6
 
@@ -64,7 +64,7 @@ Caridad de mi alma, te adoro con delirio{;} dejaste [la*] [piel*] [un*] {S. ¡¡
 
 ## 1909-12-24. El Liberal, p. 4
 
-{Muy} [tristín] salí {de} [S]{; pero} muy [loco] de amor {como siempre, siendo mi} delirio mi [carita*]{, no el} tío {del} gabán{. Siempre.}
+{Muy} [tristín] salí {de} [S]{; pero} muy [loco] de amor {como siempre, siendo mi} delirio mi [carita]{, no el} tío {del} gabán{. Siempre.}
 
 ## 1909-12-28. El Liberal, p. 4
 
@@ -76,11 +76,11 @@ Caridad de mi alma, te adoro con delirio{;} dejaste [la*] [piel*] [un*] {S. ¡¡
 
 ## 1909-12-31. El Liberal, p. 4
 
-¡¡Abuela!! {Si no tuviera la pena propia de las circunstancias, te diría muchas cosas. No sabes lo que me alegro, y deseo que} el rorro {sea} más dichoso {que} lo es su abuelastro{. Domingo} primera y las {9, por si L puede} ir a [misa*]{, es decir, S.} Siempre tuyo con [toda*] el alma.
+¡¡Abuela!! {Si no tuviera la pena propia de las circunstancias, te diría muchas cosas. No sabes lo que me alegro, y deseo que} el rorro {sea} más dichoso {que} lo es su abuelastro{. Domingo} primera y las {9, por si L puede} ir a misa{, es decir, S.} Siempre tuyo con toda el alma.
 
 ## 1910-04-03. El Liberal, p. 4
 
-{Aprovecho un momento después de comer para ponerte esto, repitiendo una vez más} lo inmenso de mi cariño, [reina*] de mi alma.
+{Aprovecho un momento después de comer para ponerte esto, repitiendo una vez más} lo inmenso de mi cariño, reina de mi alma.
 
 ## 1910-04-17. El Liberal, p. 4
 
@@ -96,7 +96,7 @@ Caridad de mi alma, te adoro con delirio{;} dejaste [la*] [piel*] [un*] {S. ¡¡
 
 ## 1910-04-25. El Liberal, p. 5
 
-{De seguro no te habrás acordado} de mí [tanto*] [como] [yo] de [ti*]; te [adoro*], [rica*] [llaices*] [ol*] [comerte]{. En el campo} [y*] solo [iabhos*].
+{De seguro no te habrás acordado} de mí [tanto*] [como] [yo] de [ti*]; te [adoro*], [rica] [llaices*] [ol*] [comerte]{. En el campo} [y*] solo [iabhos*].
 
 ## 1910-04-30. El Liberal, p. 6
 
@@ -108,11 +108,11 @@ Caridad de mi alma, te adoro con delirio{;} dejaste [la*] [piel*] [un*] {S. ¡¡
 
 ## 1910-05-07. El Liberal, p. 4
 
-{8.ª} en el tranvía {de arriba, porque el otro, con} cristales abiertos{, está muy descarado. H} malo {y con tanta} desesperación en [el] alma como amor en el {corazón. No te (illegible) de} buenos [modos*].
+{8.ª} en el tranvía {de arriba, porque el otro, con} cristales abiertos{, está muy descarado. H} malo {y con tanta} desesperación en [el] alma como amor en el {corazón. No te (illegible) de} buenos modos.
 
 ## 1910-05-08. El Liberal, p. 4
 
-{Hoy 1.ª} [en*] moto{; después} [me*] voy al campo{, solo, de manera que no 2.ª 3.ª. Tuyo mientras aliente, y confía en} Dios y no dudes: te seré [fiel*] {hasta la locura.}
+{Hoy 1.ª} [en] moto{; después} [me*] voy al campo{, solo, de manera que no 2.ª 3.ª. Tuyo mientras aliente, y confía en} Dios y no dudes: te seré [fiel*] {hasta la locura.}
 
 ## 1910-05-12. El Liberal, p. 4
 
@@ -145,3 +145,19 @@ Como {2.ª} señal calle; estuve asta {las 9; me fuí contrariado, porque supuse
 ## 1910-09-16. El Liberal, p. 4
 
 Roca sigue [visitando]{, do modo que} ves como {últimos días.} [obuo] un {poco mejor.} Te adoro con [locura*], vida mía; te envío mil besos.
+
+## 1910-10-03. El Liberal, p. 4
+
+Dos [noches] sin verte{; ¿}ya [está*] bien{? ¿}Me olvidas{?} O [te] espero ese{;} tuyo con [delirio*].
+
+## 1910-10-04. El Liberal, p. 4
+
+{Cuando} [más*] deseos {tengo de} verte{,} se [divierte] [la] {suerte conmigo; anoche lo ansiaba para saber qué hiciste.}
+
+## 1910-10-19. El Liberal, p. 4
+
+{Hoy por la mañana se} estera [en] ese{; te lo advierto para que} no vayas{; por la tarde sí está libre} ese{,} te adoro.
+
+## 1910-10-27. El Liberal, p. 4
+
+{Otro día no me hubiera importado tanto tu ausencia como ayer, por varias circunstancias.} Tan [desgraciado] como {siempre.}

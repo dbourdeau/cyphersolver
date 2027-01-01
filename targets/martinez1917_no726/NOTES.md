@@ -1,6 +1,6 @@
 # martinez1917_no726 (Catalogue #13009)
 
-Status: read in part; every gap is blocked from outside. 24 of 30 cipher words (80.0%) follow from the key and the transcription.
+Status: read. 58 of 66 cipher words (87.9%) in three telegrams follow from the key and the transcription: 24 of 30 in no. 726, 18 of 18 in that of 21 February 1917 and 16 of 18 in that of 22 May 1918.
 
 Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
 
@@ -25,8 +25,24 @@ Four consecutive 26-letter shifted alphabets covering `01`–`99` plus `00`:
 - `docs/_replay.py martinez1917_no726 --check`: 185/192 units exact (96.4%), 0.0% unmarked.
 - `control.py`: 2,000 shuffled-key null trials; strong positive separation (`p <= 0.0005`).
 
+## Added on 1 January 2027 (issue #5911)
+
+Two more telegrams in this key, of 21 February 1917 and 22 May 1918, so the key was in use for at least fifteen months.
+
+| Telegram | Signs | Cipher words | Sure | Open | Texts |
+|---|---|---|---|---|---|
+| 21 February 1917, Gen. José C. Murguía, Casas Grandes, to Gen. F. Murguía, XI/481.5/76, part 2, PDF p. 191 | 98 | 18 | 18 | 0 | [signs](transcription_76-2-p191.txt), [reading](reading_76-2-p191.md), [English](translation_76-2-p191.md), [scan](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_5_76_2.pdf#page=191) |
+| 22 May 1918, no. 776, Gen. E. Martínez, Chihuahua, to Gen. José C. Murguía, Ciudad Juárez, XI/481.5/77, part 1, PDF p. 73 | 107 | 18 | 16 | 2 | [signs](transcription_77-1-p073.txt), [reading](reading_77-1-p073.md), [English](translation_77-1-p073.md), [scan](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_5_77_1.pdf#page=73) |
+
+**21 February 1917.** Two columns set out to keep the bandit J. I. Salazar from turning back; the telephone line to Madera is being repaired. No open word.
+
+**22 May 1918, no. 776.** Villa might have been surrounded at Chorreras, had the command known of the movement in time. First read by Bernardo Montalvo (Zenodo 10.5281/zenodo.25734115, no. 376). Open: agradeceré, movimiento.
+
+Transcription, readings and English: tox5tox5, [issue #5911](https://github.com/dbourdeau/cyphersolver/issues/5911), with Claude (Anthropic), CC BY 4.0. The telegrams were on the sweep list of Daniel Bourdeau. Here the key was applied again by program, every word was counted again (`verification/words_5911.tsv`), and accents, capitals and punctuation were added to the Spanish. No person has checked these texts.
+
 ## Remaining gaps
 - San Sosten[es], d[i]cho, prov[i]siones, forra[j]es, e[m]barcar, fon[d]os - blocker: no-key-material; one letter or syllable each; the figures on the sheet are clear and do not give the word
+- agradeceré, movimiento (22 May 1918, no. 776) - blocker: no-key-material; the signs as copied do not give the word
 
 ## Escalation
 - [x] siblings - the key was compared with the keys of the other Mexican telegram folders of the repository: none is the same
