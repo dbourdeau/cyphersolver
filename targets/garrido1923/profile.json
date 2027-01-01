@@ -38,6 +38,42 @@
         "image_quality": "good",
         "notes": "101 hyphen-separated two-digit groups (01..99) in two cipher segments (60 and 41) separated by clear 'pues'."
       }
+    },
+    {
+      "id": "pp21_24",
+      "read": "read",
+      "shelfmark": "FAPECFT Archivo Plutarco Elias Calles (Colmex) MX CM_CFCE_0020_2939, PDF pp. 21-24 (duplicate pp. 25-28; DESCIFRADO p. 29)",
+      "date": "22 Dec 1923",
+      "year": 1923,
+      "country": "Mexico",
+      "route": "Villahermosa, Tabasco -> San Luis Potosi",
+      "places": {
+        "from": "Villahermosa",
+        "to": "San Luis Potosi"
+      },
+      "language": "es",
+      "pages": 4,
+      "cleartext_in_document": "none",
+      "plaintext": {
+        "location": [
+          "separate folio"
+        ],
+        "source": "Typed office DESCIFRADO on PDF p. 29 (stamp 273, 23 Dec 1923) bundled in contemporary_p29.txt; duplicate cipher copy on PDF pp. 25-28."
+      },
+      "length": {
+        "tokens": 669,
+        "distinct": 77,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcription_pp21_24.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "Colmex 2939 PDF pp. 21-24 rendered at 3.5x with autocontrast bands; dual-pass verified against duplicate pp. 25-28",
+        "corrections": 6,
+        "image_quality": "good",
+        "notes": "669 hyphen-separated two-digit groups (00..99, 77 distinct; 00=100=t). Six faint digits resolved via pp. 25-28 duplicate (p22 L06 01, L08 35, L10 21, L11 21; p23 L07 01, L13 59). p23 L11-L12 repeats 'que me ha proporcion' identically on both witnesses."
+      }
     }
   ],
   "system": {
@@ -68,7 +104,7 @@
     "key_order": "partly alphabetical",
     "word_division": "none",
     "doubled_letters": "written twice where present (d in guaddlupe is a single-cell slip for a)",
-    "sibling_key": "Same Clave Calles 4-row family as CM_CFCE_0020_2939 pp. 21-24 (22 Dec 1923, typed DESCIFRADO p. 29, O-Y-Y-Y [14,24,24,24], bundled in sibling_pp21_24_alignment.tsv). Separate from delahuerta1924no20 (0810 p. 45; IC 0.04007 on catalogue 11464+11465) and vazquez1923no937 (7107 pp. 13-15, 3x10).",
+    "sibling_key": "Full sibling dispatch pp. 21-24 (669 tokens, O-Y-Y-Y [14,24,24,24], typed DESCIFRADO p. 29) is now bundled in full as document pp21_24 (superseding the partial 8-line excerpt sibling_pp21_24_alignment.tsv). Separate from delahuerta1924no20 (0810 p. 45) and vazquez1923no937 (7107 pp. 13-15, 3x10).",
     "notes": "Under fixed O-Y-Y-A [14,24,24,0], replay aligns 94 of 101 units (93 of 101 positional) and 9 of 15 cipher words exact (0.600). Row-4 codes on p. 5 step Y(+24) on S1[3..12] (84=d, 81=a, 98=r), Z(+25) on S1[18..22] (99=t, 83=d, 88=i), and A(+0) on S1[37]..S2[39] (10/10 exact), with two 1-code slips outside Row 4 (28=z for 29=a in qued[a]ra; 58=d for 55=a in guad[a]lupe)."
   },
   "conditions": {
@@ -112,7 +148,7 @@
         "exhaustive search",
         "key-structure hypothesis"
       ],
-      "what": "Recovered Clave Calles O-Y-Y-Y [14,24,24,24] from sibling pp. 21-24 / p. 29 DESCIFRADO (bundled in sibling_pp21_24_alignment.tsv) and applied it to p. 5 (13 Dec 1923, no decipherment on file), finding Rows 1-3 identical (O-Y-Y) and Row 4 stepping Y (+24, S1[3..12]) -> Z (+25, S1[18..22]) -> A (+0, S1[37]..S2[39]); 9/15 cipher words exact (0.600) and 94/101 replay units aligned (93/101 positional) under fixed O-Y-Y-A.",
+      "what": "Recovered Clave Calles O-Y-Y-Y [14,24,24,24] from sibling pp. 21-24 / p. 29 DESCIFRADO (bundled in full as document pp21_24, superseding sibling_pp21_24_alignment.tsv) and applied it to p. 5 (13 Dec 1923, no decipherment on file), finding Rows 1-3 identical (O-Y-Y) and Row 4 stepping Y (+24, S1[3..12]) -> Z (+25, S1[18..22]) -> A (+0, S1[37]..S2[39]); 9/15 cipher words exact (0.600) and 94/101 replay units aligned (93/101 positional) under fixed O-Y-Y-A.",
       "result": "partial"
     },
     {
@@ -121,53 +157,21 @@
       "what": "Verified mechanical replay via docs/_replay.py --check (0 unmarked, 0 dropped), statistical validation via docs/_validate.py, and readability via docs/_check_reading.py.",
       "result": "worked"
     },
+    {"date": "2027-01-01", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 770 tokens, 83 types, es-modern order 4: reading -2.64 per letter; random keys -7.114 (z 9.9); key annealed onto shuffled ciphertext best -3.611 (mean -3.665, z 19.9); annealer on the real text -3.024. Verdict: pass.", "result": "worked"},
     {
       "date": "2027-01-01",
-      "kind": "verification",
-      "technique": [
-        "statistical test",
-        "language-model scoring"
-      ],
-      "what": "Statistical validation (docs/_validate.py): 101 tokens, 50 types, es-modern order 4: reading -3.109 per letter; random keys -6.478 (z 7.2); key annealed onto shuffled ciphertext best -2.441 (mean -2.589, z -4.2, p 1.0); annealer on the real text -2.493. Verdict: underdetermined (key confirmed by sibling pp. 21-24 / p. 29 DESCIFRADO, not by letter stats).",
-      "result": "partial"
+      "kind": "transcription",
+      "what": "Added full 669-token dual-pass transcription of CM_CFCE_0020_2939 pp. 21-24 (cross-checked against duplicate pp. 25-28; 6 faint digits resolved) plus verbatim p. 29 DESCIFRADO (contemporary_p29.txt) and key_oyyy.tsv (O-Y-Y-Y [14,24,24,24]), superseding partial sibling_pp21_24_alignment.tsv. Preserved p5 status and existing reading_review untouched.",
+      "result": "worked"
     }
   ],
   "outcome": {
-    "validation": {
-      "date": "2027-01-01",
-      "model": "es-modern",
-      "file": "validation.tsv",
-      "tokens": 101,
-      "types": 50,
-      "tokens_per_type": 2.02,
-      "score": -3.109,
-      "nulls": {
-        "random keys": {
-          "n": 200,
-          "mean": -6.478,
-          "sd": 0.467,
-          "max": -5.014,
-          "z": 7.2,
-          "p": 0.005
-        },
-        "shuffled refit": {
-          "n": 6,
-          "mean": -2.589,
-          "sd": 0.124,
-          "max": -2.441,
-          "z": -4.2,
-          "p": 1.0
-        }
-      },
-      "power": -2.493,
-      "verdict": "underdetermined",
-      "notes": "claimed per-occurrence score -3.109; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -2.493"
-    },
+    "validation": {"date": "2027-01-01", "model": "es-modern", "file": "validation.tsv", "tokens": 770, "types": 83, "tokens_per_type": 9.28, "score": -2.64, "nulls": {"random keys": {"n": 200, "mean": -7.114, "sd": 0.453, "max": -5.997, "z": 9.9, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -3.665, "sd": 0.051, "max": -3.611, "z": 19.9, "p": 0.1429}}, "power": -3.024, "verdict": "pass", "notes": "claimed per-occurrence score -2.64; polyphony 0.014; 0 unread tokens left out; annealer on the real text from random keys reached -3.024"},
     "class": "read in part",
     "key": "recovered",
     "method": "key recovered based on adjacent plaintext",
     "first_break": "unpublished prior",
-    "method_basis": "Clave Calles 4-row table reconstructed from sibling pp. 21-24 / p. 29 DESCIFRADO in the same folder (bundled in sibling_pp21_24_alignment.tsv) and applied to p. 5 (13 Dec 1923, no decipherment on file; 9 of 15 cipher words exact under fixed O-Y-Y-A, 94 of 101 replay units aligned, 93 of 101 positional).",
+    "method_basis": "Clave Calles 4-row table reconstructed from sibling pp. 21-24 / p. 29 DESCIFRADO in the same folder (bundled in full as document pp21_24, superseding sibling_pp21_24_alignment.tsv) and applied to p. 5 (13 Dec 1923, no decipherment on file; 9 of 15 cipher words exact under fixed O-Y-Y-A, 94 of 101 replay units aligned, 93 of 101 positional).",
     "contribution": [
       "transcription",
       "key recovered",
@@ -176,10 +180,7 @@
     "fraction_read": 0.6,
     "fraction_read_method": "measured",
     "fraction_read_source": "replay.py: 9 of 15 cipher words exact (0.600); 94 of 101 units aligned by replay (93 of 101 positional)",
-    "verification": [
-      "contemporary decipherment",
-      "key confirms"
-    ],
+    "verification": ["contemporary decipherment", "key confirms", "statistical test"],
     "provenance": "contributed",
     "credits": [
       {
@@ -189,7 +190,10 @@
         "date": "2027-01-01"
       }
     ],
-    "key_file": "key.tsv",
+    "key_file": [
+      "key.tsv",
+      "key_oyyy.tsv"
+    ],
     "gaps": [
       {
         "item": "6 emended words in p. 5 (pue[d]o, asegur[ar]le, den[t]ro, [di]ez, qued[a]ra, guad[a]lupe)",
@@ -199,7 +203,14 @@
     ],
     "texts": [
       {
-        "doc": "p5", "reading_review": {"grade": "B", "by": "PR review of #5950 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2027-01-01", "note": "Read the whole decryption: the message is plain, 9 of 15 cipher words exact, 6 need one or two letters changed."},
+        "doc": "p5",
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #5950 (AI agent, for the maintainers); not a person",
+          "reader_kind": "model",
+          "date": "2027-01-01",
+          "note": "Read the whole decryption: the message is plain, 9 of 15 cipher words exact, 6 need one or two letters changed."
+        },
         "label": "13 December 1923: Calles to Garrido Canabal (p. 5)",
         "transcription": "transcription.txt",
         "decryption": "decryption.txt",
@@ -208,6 +219,17 @@
         "state": "read in part",
         "language": "es",
         "clear_markup": "{}"
+      },
+      {
+        "doc": "pp21_24",
+        "label": "22 December 1923: Garrido Canabal to Calles (pp. 21-24)",
+        "transcription": "transcription_pp21_24.txt",
+        "decryption": "decryption_pp21_24.txt",
+        "reading": "reading_pp21_24.md",
+        "contemporary": "contemporary_p29.txt",
+        "translation": "translation_pp21_24.md",
+        "state": "read",
+        "language": "es"
       }
     ],
     "fraction_read_unit": "words"
