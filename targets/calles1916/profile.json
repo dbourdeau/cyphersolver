@@ -77,10 +77,11 @@
   ],
   "models": [
    "Anthropic Claude (digit checks on the scan, key search and controls, reading, translation, packaging)",
-   "OpenAI Codex (earlier fits of this telegram, review of the reading and controls)"
+   "OpenAI Codex (earlier fits of this telegram, review of the reading and controls)",
+   "Google Gemini in Antigravity (independent blind verification, 31 Dec 2026)"
   ],
   "first_date": "2026-12-11",
-  "last_date": "2026-12-11"
+  "last_date": "2026-12-31"
  },
  "solution": [
   {
@@ -138,7 +139,16 @@
    "what": "Statistical validation (docs/_validate.py): 131 tokens, 49 types, es-modern order 4: reading -2.908 per letter; random keys -6.246 (z 8.3); key annealed onto shuffled ciphertext best -2.615 (mean -2.742, z -2.1); annealer on the real text -2.619. Verdict: underdetermined.",
    "result": "partial"
   },
-  {"date": "2026-12-11", "kind": "verification", "what": "Write-up check (11 Dec 2026): read the UNM collection record cited in NOTES (item 504, fetched by script): rights stay with FAPECFT and the digital surrogates are licensed CC BY-NC-ND 4.0, so no crop of the scan was published; reread the repairs table against decryption.tsv and key.tsv (eight faulty groups, one missing letter) and the replay counts (18 of 25 words exact, 123 of 131 groups); built the page's decoding figure from key.tsv and the word audit.", "result": "worked"}
+  {"date": "2026-12-11", "kind": "verification", "what": "Write-up check (11 Dec 2026): read the UNM collection record cited in NOTES (item 504, fetched by script): rights stay with FAPECFT and the digital surrogates are licensed CC BY-NC-ND 4.0, so no crop of the scan was published; reread the repairs table against decryption.tsv and key.tsv (eight faulty groups, one missing letter) and the replay counts (18 of 25 words exact, 123 of 131 groups); built the page's decoding figure from key.tsv and the word audit.", "result": "worked"},
+  {
+   "date": "2026-12-31",
+   "kind": "verification",
+   "technique": [
+    "manual reconstruction"
+   ],
+   "what": "Independent blind verification from UNM FAPECFT item 507 PDF p. 8 (SHA-256 e8a5baee..., exact match to sources.tsv): 131/131 exact cipher-token match (49 types), all 8 faulty groups and overtyped 42 visually confirmed on the scan, ZZZR cyclic formula verified (0 mismatches), replay.py, docs/_replay.py calles1916 (18/25 words, 123/131 exact units, 0 unmarked), and faults.py re-run cleanly.",
+   "result": "worked"
+  }
  ],
  "outcome": {
   "validation": {
@@ -187,7 +197,8 @@
   "verification": [
    "key confirms",
    "matched control",
-   "historical consistency"
+   "historical consistency",
+   "independent verification"
   ],
   "provenance": "contributed",
   "credits": [
@@ -209,6 +220,12 @@
     "date": "2026-12-11",
     "note": "the four-row table family on the 1916 telegrams (BZBK, QJSV; PRs #1845, #1857), whose structure the key search used",
     "source": "https://github.com/dbourdeau/cyphersolver/pull/1857"
+   },
+   {
+    "who": "kubafracek",
+    "role": "verification",
+    "date": "2026-12-31",
+    "note": "Independent blind re-transcription of UNM item 507 p. 8 (131/131 exact token match), ZZZR formula check, fault-group scan check, and replay.py/docs/_replay.py/faults.py re-runs (with Gemini in Antigravity)."
    }
   ],
   "texts": [

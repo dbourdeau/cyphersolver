@@ -179,3 +179,17 @@ maintainers' review is pending. Responsibility for the reading rests with Craig 
 Four-row table family: Prabal Gupta (1915 telegrams) and impossiblebearclaw (PRs #1845, #1857). Facsimile: FAPECFT
 via the University of New Mexico. Newspapers: Library of Congress, Chronicling America. Chronicle: Federico Gurrola
 Encinas, via Google Books.
+
+## Independent verification (31 December 2026)
+
+Performed an independent blind verification directly from UNM FAPECFT item `507` PDF (SHA-256 `e8a5baee79318c9c0b8c084ffaa5e9fb922c784bdbc58e8f6e25163dd76772f6`, exact match to `sources.tsv`). PDF p. 8 (fol. 8) was rendered at 300 dpi (with a tight crop of the typed body and neighbor context pages 7 and 9 at 150 dpi), and a complete blind transcription was frozen before opening any repository transcription, key, or reading files. All existing contributor files (`transcription.txt`, `key.tsv`, `decryption.*`, `reading.md`, `translation.md`, `faults.*`, `fit.*`, `known_tables.*`, `replay.*`, `SHA256SUMS`, `sources.tsv`, `validation.tsv`) were left untouched.
+
+- **Cipher transcription (`131/131` exact match):** Every single two-digit group across all four cipher runs (`R1 = 40`, `R2 = 27`, `R3 = 30`, `R4 = 34`; `49` distinct types) matched `transcription.txt` verbatim with `0` discrepancies. Every typed fault (`12, 22, 20, 12, 46, 33, 33, 48`) and the overtyped `42` on line 9 group 14 are visually confirmed on the scan as genuine features of the received copy, not transcription errors. Minor spacing note in the clear text: the sheet prints `VD.PARA` without a space (`transcription.txt` prints `VD. PARA`); clear typos `SUPERIO`, `PARATICIPANDOLE`, and `CSLLES` match the scan.
+- **Neighboring folios check:** Confirmed fol. 7 (PDF p. 7, clear telegram no. 91 from Guadalajara concerning payroll) is unrelated, and fol. 9 (PDF p. 9, telegram no. 10 from Durango, 10 May 1916) is a separate cipher telegram by a different sender.
+- **Key table check:** Verified programmatically that every entry of `key.tsv` (`01..99`, `00 = ?`) strictly follows the cyclic four-row `ZZZR` rule (`01–26 = Z..Y`, `27–52 = Z..Y`, `53–78 = Z..Y`, `79–99 = R..L`; `0` mismatches).
+- **Replay & fault-table re-runs (`python -B`):**
+  - `targets/calles1916/replay.py`: exit `0` — `5771, table ZZZR: 4 cipher runs, 131 groups; 18 of 25 cipher words read, 7 holes (72.0%); 8 faulty groups and 1 supplied letter marked in the reading`.
+  - `docs/_replay.py calles1916`: exit `0` — `25` words: `18` exact (`72.0%`), `7` marked, `0` unmarked; `131` units: `123` exact (`93.9%`), `8` marked, `0` unmarked; `result: reproduces (every difference marked)`.
+  - `targets/calles1916/faults.py`: exit `0` — confirmed all 8 faulty groups and their one-digit (and one swap) neighbours plus supplied `d` in `[+d]errotándol[a]` (`faults.json` restored after running).
+  - Note: `fit.py` / `known_tables.py` (which fetch the *Libro Rojo* corpus and run the exhaustive NumPy search) were not re-run during this verification.
+- **Verdict:** **Independently verified** on facsimile, transcription (`131/131`), `ZZZR` key formula, mechanical replay (`18/25 = 0.72`, `123/131` exact units), and repair-fault audit. The repository's own `docs/_validate.py` verdict remains `underdetermined` for a single 131-group telegram under an unconstrained homophonic null.
