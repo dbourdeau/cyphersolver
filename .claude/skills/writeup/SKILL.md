@@ -129,8 +129,9 @@ Then record the result in the folder's `NOTES.md`, which the checker parses:
 - [n/a] retry: <reason, at least a few words>
 ```
 
-**Read or read in part?** Apply the read bar in README Conventions: at least 95% of cipher tokens read as sense
-(measured), no gap `not-attempted`, every document read, only scattered codes or externally blocked pieces open.
+**Read or read in part?** Apply the read bar in README Conventions: at least 75% of cipher tokens read as sense
+(measured) in coherent sentences, no gap `not-attempted`, every document read. "Read in part" starts at 40%; under
+40%, or without sentences at any share, a document is `decoded, not read` (`READ_BAR`, `PART_BAR` in `docs/_texts.py`).
 Record `outcome.key` (recovered / partial / none) apart from the text class, `outcome.codes_open`, and each document's
 `read` state. `_check_writeup.py` checks the bar both ways (audit section F). The read share counts holes by words
 (14 Nov 2026): a bare `[...]` is one unread word, a longer hole is written `[... n]` with n counted from the decode or
@@ -149,11 +150,10 @@ blocks once on any partial target the session worked on that is still unjustifie
 **Read in part, open avenues (README Conventions, 9 Dec 2026).** A partial reading with gaps that are still workable
 may be written up, and is not owed in section E, when all of this holds (`open_avenues_ok()` in `_check_writeup.py`):
 
-- at least 80% of the cipher words read, measured with the read bar's strict count: each counted `outcome.texts`
+- at least 40% of the cipher words read in every counted document, measured with the read bar's strict count: each counted `outcome.texts`
   entry (state read or read in part) carries `cipher_words` and `holes`, and `outcome.fraction_read_method` is
   `measured`; token shares and line-count estimates do not qualify;
-- no counted entry under 60%: mark such a document `decoded, not read`; it leaves the count, and the rest must
-  still reach 80%;
+- a document under 40% is marked `decoded, not read` and leaves the count;
 - `outcome.key_evidence`: evidence for the key from outside the text it reads (a held-out passage, a key table, a
   parallel clear text, a reply or copy, a key from DECODE, print or a sibling);
 - the reading check passes (sentences, translation, `reading_review`) like any reading;
@@ -165,8 +165,8 @@ may be written up, and is not owed in section E, when all of this holds (`open_a
 The page needs, besides everything in sections 1-4: the extent in words ("read in part · 412 of 480 words", the
 numbers from the counted texts; the checker looks for "412 of 480"), and an `<h2>Open avenues</h2>` section that lists
 each workable gap with its next step (the key rebuild to run, the sibling to transcribe ...). Audit section U lists
-these targets so they can be reopened; when a gap closes, update NOTES, profile and the page (section 4a). Under 80%
-with workable gaps, the target stays `Status: in progress` (or the document is `decoded, not read`).
+these targets so they can be reopened; when a gap closes, update NOTES, profile and the page (section 4a). Under 40%,
+the target stays `Status: in progress` (or the document is `decoded, not read`).
 
 ## 1. The page: `docs/<slug>.html`
 

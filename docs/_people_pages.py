@@ -294,14 +294,15 @@ def outcome_of(f, ctx):
 
 
 def extent_html(m, ext, frac, unit):
-    """How much of the text is out. A share is given for a partial reading only and never rounds up to the 95% bar or to 100%."""
+    """How much of the text is out. A share is given for a partial reading, and for a complete one
+    under 95%, and never rounds up to the 75% bar or to 100%."""
     if m in (None, M.NOT, M.NA) or ext in (None, 'n/a'): return ''
     if ext == 'none' or M.key_only(m, ext): return 'text not read'
-    if ext == 'complete': return 'complete'
+    if ext == 'complete' and not (frac and frac < 0.95): return 'complete'
     if not frac: return 'partial'
     pct = 100 * frac
-    s = f'{pct:.1f}' if (round(pct) >= 95 > pct or round(pct) == 100 > pct) else str(round(pct))
-    return f'<span title="{s}% {unit}">partial, {s}%</span>'
+    s = f'{pct:.1f}' if (round(pct) >= 75 > pct or round(pct) == 100 > pct) else str(round(pct))
+    return f'<span title="{s}% {unit}">{ext}, {s}%</span>'
 
 
 def method_label(m): return M.LABEL[m] if m else 'not yet classified'

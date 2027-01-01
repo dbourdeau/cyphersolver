@@ -93,8 +93,8 @@ come from the project’s own searches of archives, catalogues and printed editi
 
 ## Conventions
 
-A document counts as read when at least 95% of its enciphered words make sense in context
-and every gap has been investigated. The project counts only sure words,
+A document counts as read when it builds coherent sentences and at least 75% of its enciphered words make sense
+in context; from 40% it counts as read in part. The project counts only sure words,
 marks gaps explicitly and distinguishes partial readings from complete ones.
 
 <details>
@@ -147,43 +147,46 @@ marks gaps explicitly and distinguishes partial readings from complete ones.
   The bar answers what the 22 Sept 2026 sweep showed (CATALOGUE.md): of 63 entries scored from descriptions, 18 were
   already read in whole or part and 21 were key lookups. Entries below 861 predate the gate; entries 861–1422, all from
   the Oct 2026 sweeps and scored from descriptions, were moved back to leads the same day.
-- **Extent: complete or partial.** A target's text is *complete* when (1) at least 95% of its cipher tokens give sense (`fraction_coherent`
-  where set, else `fraction_read`, measured from a reading file, not estimated); (2) no gap is left untried; (3) every
-  document in it is covered (judged per letter: a group with one letter left open is *partial*); and (4) what stays open
-  is scattered code groups or names, or pieces blocked from outside (no key material, too short, illegible, needs the
-  archive). Otherwise it is *partial*. (In `profile.json` the extent is `outcome.class`: read / read in part.) The state of the key is recorded separately (`outcome.key`: recovered / partial / none),
-  and open nomenclator codes are counted apart (`outcome.codes_open`), because historians call a letter deciphered with
-  scattered code gaps. There is no field standard to borrow: DECODE's status labels are assigned by each record's owner
-  (Megyesi et al., HistoCrypt 2019), and computational work calls ~95–98% token accuracy "solved" without fixing a
-  cut-off (Ravi & Knight 2011: Zodiac-408 at 97.8%). The bar, and the no-untried-gap condition, are this project's own.
-- **Read in part, open avenues (9 Dec 2026, owner's decision).** A partial reading may be written up while some gaps
-  are still workable when all of these hold: (1) at least 80% of its cipher words are read, measured by the strict
-  count of the read bar (probable, corrected and supplied words, scattered codes and illegible spots are holes;
-  `cipher_words` and `holes` on each counted entry of `outcome.texts`), never estimated; (2) with several documents
-  the 80% is the overall figure over the counted ones and none of them is under 60%: a document under 60% is
-  *decoded, not read*, left out, and the rest must still reach 80%; (3) the key has evidence from outside the text it
+- **Extent: complete or partial (thresholds of 1 Jan 2027, after George Lasry).** A target's text is *complete* when
+  (1) at least 75% of its cipher tokens give sense (`fraction_coherent` where set, else `fraction_read`, measured from
+  a reading file, not estimated); (2) no gap is left untried; (3) every document in it is covered (judged per
+  document: a group with one document under the bar is *partial*); and (4) what stays open is listed with its
+  blocker. It is *partial* from 40%. Under 40% it is not a reading. (In `profile.json` the extent is
+  `outcome.class`: read / read in part / not read.) The state of the key is recorded separately (`outcome.key`:
+  recovered / partial / none), and open nomenclator codes are counted apart (`outcome.codes_open`).
+  The bar was 95% until 1 Jan 2027. George Lasry pointed out that this is harsh on codebooks, which can rarely be
+  recovered in full unless the codebook itself is found, while 80 or 90% often lets the contents be read; he uses 40%
+  for partially deciphered and 75% for deciphered. The share is never enough by itself: see "A reading must read"
+  below. Both thresholds are set once, in `docs/_texts.py` (`READ_BAR`, `PART_BAR`). Notes, reviews and pages written
+  before that date may cite the 95% bar.
+- **Read in part, open avenues (9 Dec 2026, owner's decision; thresholds of 1 Jan 2027).** A partial reading may be
+  written up while some gaps are still workable when all of these hold: (1) at least 40% of its cipher words are
+  read, measured by the strict count of the read bar (probable, corrected and supplied words, scattered codes and
+  illegible spots are holes; `cipher_words` and `holes` on each counted entry of `outcome.texts`), never estimated;
+  (2) no counted document is under 40%: such a document is *decoded, not read* and left out of the count; (3) the key
+  has evidence from outside the text it
   reads (a held-out passage, a key table, a parallel clear text, a reply or copy, a key from DECODE, print or a
   sibling; `outcome.key_evidence`); (4) the reading check passes (coherent sentences, an English translation,
   `reading_review`); (5) every open gap is in `## Remaining gaps` with its blocker, where the blocker `workable`
   (could still be worked) is allowed only in this tier, `## Escalation` shows siblings, clear-pages, known-keys and
   print done (key-rebuild and retry may stay open), and the page has an **Open avenues** section with the next steps;
   (6) every other write-up rule applies (claims review, every ledger, the extent on the page, e.g. "read in part ·
-  412 of 480 words"); (7) the target stays open: its NOTES status is `read in part, open avenues`, the audit lists it
-  in section U instead of E, and closing a gap later means updating the page. The read bar stays at 95%; "read in
-  part" with every gap blocked from outside is still published at any share; under 80% with workable gaps, a target
-  stays in progress (or *decoded, not read*). `python docs/_check_writeup.py <slug>` checks (1), (2), (3), (5) and the
-  section (`open_avenues_ok()`).
+  312 of 480 words"); (7) the target stays open: its NOTES status is `read in part, open avenues`, the audit lists it
+  in section U instead of E, and closing a gap later means updating the page. Under 40% a target stays in progress or
+  is *decoded, not read*, whatever blocks its gaps. `python docs/_check_writeup.py <slug>` checks (1), (2), (3), (5)
+  and the section (`open_avenues_ok()`).
 - **A reading must read (George Lasry, 22 Oct 2026).** Either extent needs more than a token score: every document
   counted as read builds into coherent sentences in its own language, with only scattered holes, and has an English
   translation. A token-run measure passes a decode made of short real words strung together, so the sentences are
   read as sentences by a reader, who records it on each document (`reading_review`: A coherent with scattered holes,
   B coherent but raw); `docs/_check_reading.py` scores the sentences (language-neutral, a sentence is clean with at most
   one hole in ten words) to point the reader at the weak ones, but the 22 Oct 2026 audit showed it cannot be the verdict.
-  Each document also carries the read bar, measured: a document is *read* only when 95% of its words read as sense
+  Each document also carries the read bar, measured: a document is *read* only when 75% of its words read as sense
   (`read_share` in its profile entry: 1 minus the share of marked holes, guessed `[?word]`s and supplied `[word]`s;
-  `research/reading_audit/v10_relabel.py`). One that builds coherent sentences under 95% is *read in part* (24 Oct
-  2026). A document that decodes but does not yet build sentences is published as *decoded, not read* and is not counted
-  in the extent or the headline figure.
+  `research/reading_audit/v10_relabel.py`). One that builds coherent sentences with 40% to 75% of
+  its words is *read in part*. A document under 40%, or one that does not build sentences at any share, is published as
+  *decoded, not read* and is not counted in the extent or the headline figure. A document over a threshold may be held
+  a state lower when its key or reading lacks evidence; its `note` then says why.
   The audit of every published reading against the read bar is in `research/reading_audit/`.
   **One-digit slips in a code (14 Nov 2026).** A code group that is one digit away from the value the sense wants
   counts as read when all three hold: (1) the key is the actual surviving key of the period, not one rebuilt here;
@@ -212,9 +215,10 @@ marks gaps explicitly and distinguishes partial readings from complete ones.
 - **Only sure words count as read, and a very short text has a small floor (19 Nov 2026, owner's decision).** A word
   is read when the key gives it, or the plain text beside it does, with nothing supplied. A probable word (`{x}`), an
   inferred or supplied word, a grade-M word and an unvalued code are holes, and so is a letter supplied inside a word.
-  The 95% bar applies to the cipher words of each document. **Floor for short texts:** a document of fewer than 40
+  The 75% bar applies to the cipher words of each document. **Floor for short texts:** a document of fewer than 40
   cipher words is "read" when its holes are at most 5% of its cipher words or at most 2 words, whichever allows more
-  (so a 9-code telegram can have 2 holes, a 30-word note 2, a 39-word note 2). The floor never applies to a text of 40
+  (so a 5-code telegram can have 2 holes). Since the bar is 75%, the
+  floor only decides texts of fewer than 8 words. The floor never applies to a text of 40
   words or more, and the page and profile state the number of holes and that the floor was used: in `outcome.texts[]`
   as `floor_used: true`, `cipher_words` and `holes` (the checker refuses a floor that does not hold). Set after Brice
   Dudout's recount of the 49 targets he contributed (#728), where 54 of 96 telegrams of 8 to 20 codes fell under the

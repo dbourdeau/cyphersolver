@@ -131,8 +131,8 @@ TERMS = [
     ('crib', 'Crib', 'A guessed or known piece of plaintext placed against the ciphertext to recover part of the key.'),
     ('transcription', 'Transcription', 'Copying the cipher symbols from the image into text a program can read. Symbols that are not '
      'letters or digits have to be given labels first; misreadings here look like errors in the key.'),
-    ('extent', 'Extent: complete or partial', 'Complete means at least 95% of the cipher symbols give sense, every document is '
-     'covered, and what stays open is scattered code groups or pieces blocked from outside (illegible, too short). Anything less is partial.'),
+    ('extent', 'Extent: complete or partial', 'Complete means the text builds coherent sentences, at least 75% of the cipher symbols give sense, and every '
+     'document is covered. Partial means coherent sentences with at least 40%. Under that, or without sentences, a text is decoded, not read.'),
     ('prior', 'Prior solution', 'Whether a decipherment or key existed anywhere before this project worked on the item, and when it '
      'was found. It is recorded for every target because a model may have seen it.'),
     ('decode', 'DECODE', 'The online database of historical cipher documents and keys (Megyesi et al.); record numbers are cited as R1234.'),
