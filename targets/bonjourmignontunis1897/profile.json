@@ -1,0 +1,201 @@
+{
+ "schema_version": 1,
+ "target": "bonjourmignontunis1897",
+ "title": "18 juin. (Bonjour mignon) in La Dépêche tunisienne, November 1897 and March 1898 (two notices)",
+ "documents": [
+  {
+   "id": "1897-11-04",
+   "read": "read",
+   "shelfmark": "BnF, La Dépêche tunisienne (Tunis), 4 November 1897, p. 4, Petite Correspondance (bpt6k579439v)",
+   "date": "4 November 1897",
+   "year": 1897,
+   "country": "Tunisia",
+   "language": "French",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 353,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://gallica.bnf.fr/ark:/12148/bpt6k579439v/f4.item",
+    "image_quality": "good",
+    "notes": "Verified at 2x zoom against the native BnF Gallica IIIF scan (bpt6k579439v/f4); hyphenated line-breaks rejoined."
+   }
+  },
+  {
+   "id": "1898-03-12",
+   "read": "read",
+   "shelfmark": "BnF, La Dépêche tunisienne (Tunis), 12 March 1898, p. 4, Petite Correspondance (bpt6k5795272)",
+   "date": "12 March 1898",
+   "year": 1898,
+   "country": "Tunisia",
+   "language": "French",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 555,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://gallica.bnf.fr/ark:/12148/bpt6k5795272/f4.item",
+    "image_quality": "good",
+    "notes": "Verified at 2x zoom against the native BnF Gallica IIIF scan (bpt6k5795272/f4); hyphenated line-breaks rejoined."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "25-letter French monoalphabetic shift (+8 mod 25, omitting w) over full French prose with word division kept (periods separating words).",
+  "symbol_kind": "letters",
+  "distinct_symbols": 23,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "word_division": "kept"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "found": "not found",
+   "used": false,
+   "where": "No earlier reading found in this repository, in open GitHub issues/PRs, or on the web. Held as unsolved in research/audit_2026-12-13_french_shifts/review.tsv (original IDs 10507, 10473); distinct from the La Dépêche tunisienne 5x+4 affine series in substitutions.tsv."
+  },
+  "attack": "ciphertext-only",
+  "inputs": [
+   "images",
+   "transcription",
+   "cleartext context"
+  ],
+  "human_role": "João Costa directed the analysis, scan verification, and packaging with Antigravity (Gemini Neon).",
+  "models": [
+   "Antigravity (Gemini Neon)"
+  ],
+  "first_date": "2027-01-01",
+  "last_date": "2027-01-01"
+ },
+ "solution": [
+  {
+   "date": "2027-01-01",
+   "kind": "solver",
+   "what": "Recovered the 25-letter (no w) shift +8 monoalphabetic key from ciphertext-only via simulated annealing on fr-modern.o5.sp and verified both notices at 2x zoom against native BnF Gallica IIIF scans.",
+   "result": "worked",
+   "technique": [
+    "simulated annealing",
+    "language-model scoring"
+   ]
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "verification",
+   "what": "Deterministic replay (check.py, docs/_replay.py --check: 186/191 exact words, 5 marked printer slips, 0 unmarked diffs) and statistical controls (control.py: Ctrl 1 z=+12.30, 0/2000; Ctrl 2 z=+84.84, 0/25 on fr-modern.o5.sp).",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "Single 25-letter (no w) shift +8 monoalphabetic key across two La Dépêche tunisienne notices (908 ciphertext letters, 191 cipher words) decodes 186 of 191 cipher words verbatim (97.4%, 0 unmarked diffs).",
+  "key_file": [
+   "key.json"
+  ],
+  "contribution": [
+   "key recovered",
+   "transcription"
+  ],
+  "fraction_read": 0.9738,
+  "fraction_read_unit": "words",
+  "fraction_read_method": "measured",
+  "fraction_read_source": "186 of 191 cipher words verbatim in reading.md (5 marked printer/sender slips, 0 unmarked diffs).",
+  "verification": [
+   "key confirms"
+  ],
+  "validation": {
+   "date": "2027-01-01",
+   "verdict": "pass",
+   "notes": "Joint 25-letter (no w) shift +8 key over 908 ciphertext letters (186/191 exact cipher words, 0 unmarked diffs); Ctrl 1 (2000 random keys) z=+12.30 (0/2000) on fr-modern.o5.sp and z=+8.92 (0/2000) on fr-modern.o4.ns; Ctrl 2 (25 matched gibberish ciphertexts via SA) z=+84.84 (0/25) on fr-modern.o5.sp."
+  },
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "joaocpst-code",
+    "role": "new cipher with solution",
+    "date": "2027-01-01",
+    "source": "https://github.com/joaocpst-code",
+    "note": "João Costa, Independent Researcher, with Antigravity (Gemini Neon): 2x BnF scan verification, ciphertext-only key recovery, readings, translations, and statistical controls; CC BY 4.0 (data/docs) / MIT (scripts)."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "*idrjamb* (aujbres for auprès), *mcaibomab* (etrasgers for étrangers), *iqmvcxc* (aientot for bientôt)",
+    "blocker": "illegible",
+    "detail": "three 1-2 letter typesetting slips in 4 November 1897"
+   },
+   {
+    "item": "*zdm'zdmb* (que'ques for quelques), *bxdémvc* (souéent for souvent)",
+    "blocker": "illegible",
+    "detail": "two 1-letter typesetting slips in 12 March 1898"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "1897-11-04",
+    "label": "4 November 1897",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "state": "read",
+    "language": "fr",
+    "cipher_words": 71,
+    "holes": 3,
+    "read_share": 0.9577,
+    "summary": "Promises an eight-day stay while announcing only two; declares devotion and gives Tunis poste restante initials R. I. E."
+   },
+   {
+    "doc": "1898-03-12",
+    "label": "12 March 1898",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "state": "read",
+    "language": "fr",
+    "cipher_words": 120,
+    "holes": 2,
+    "read_share": 0.9833,
+    "summary": "Thanks for letter, asks for a photograph, laments returning to Sfax, and asks for frequent letters on arrival."
+   }
+  ],
+  "first_break": true
+ }
+}
