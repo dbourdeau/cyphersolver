@@ -56,7 +56,7 @@ None found. Our catalogue check of 21 December 2026 found nothing on this strip.
 
 ## The same people in another cipher
 
-Compared on 1 January 2027: slips 108 and 131 of `../srslips1907` (same folder, letter-swap cipher, key by Brice Dudout) name a shoemaker Mannike, a poste restante contact Brand, and Kopysov, Bagenski and Bogdanov in regiment 9, which is 2 by that cipher's figure key. Here: Мянике, Брандт, Копюсов, Богенский, Богданов. Spellings differ, so no count changes.
+Compared on 1 January 2027: slips 108 and 131 of `../srslips1907` (same folder, letter-swap cipher, key by Brice Dudout) name a shoemaker Mannike, a poste restante contact Brand, and Kopysov, Bagenski and Bogdanov in regiment 9, which is 2 by that cipher's figure key. Here: Мянике, Брандт, Копюсов, Богенский, Богданов. The names there are probable readings but for Bogdanov, who stands in another company. Spellings differ, so no count changes.
 
 ## Escalation
 

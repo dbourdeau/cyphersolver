@@ -20,7 +20,7 @@ st = collections.defaultdict(list)
 for im, w, lit, r, s in W.rows(): st[im].append((r, s))
 L = ['# Reading of the slips, image by image', '',
      '`[x]` = the key gives something else here: a letter is supplied, left out or changed. `[?x]` = probable, mostly a surname. `[?]` = not read.',
-     'None of the three counts as read. Clear passages are in italics. Figures are as written; they are enciphered too (1=7, 2=9, 3=5, 0=6; `figures.tsv`).',
+     'None of the three counts as read. The clear answer mark *о* is in italics; other clear passages (images 93, 108, 137) are in translation.md. Figures are as written; they are enciphered too (1=7, 2=9, 3=5, 0=6; `figures.tsv`).',
      'The hard sign is not written in the cipher. The reading is `decryption.txt`; the marks come from `words.py`.', '']
 im = None; q = []
 for l in open(D / 'decryption.txt', encoding='utf8'):

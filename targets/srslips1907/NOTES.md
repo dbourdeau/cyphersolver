@@ -1,21 +1,23 @@
 # srslips1907: slips of the Socialist Revolutionary Party, December 1907
 
-Status: read in part, open avenues (258 of 375 cipher words, 68.8 %, counted word by word on 1 January 2027; write-up docs/srslips1907.html)
+Status: read in part, open avenues (254 of 375 cipher words, 67.7 %, counted word by word on 1 January 2027; write-up docs/srslips1907.html)
 
 The class "read" (294 of 380 words), set by the relabelling of 1 January 2027, did not hold: 30 of the 294 are words that our own reading marks as probable, and README Conventions count a probable word as not read. See "Count of 1 January 2027".
 
 IISG Amsterdam, Partija Socialistov-Revoljucionerov Archives, ARCH01038, inv. 743, images 92-97, 99-110, 130-139 (catalogue 11849). Scans: https://hdl.handle.net/10622/ARCH01038.743. No image is included here.
 
 ## Count of 1 January 2027
-`words.py` applies `key.tsv` to every cipher word and compares it with `decryption.txt` (list: `words.tsv`). A word is read when our reading is sure of it and the key gives every letter. Two-way values of the key table are allowed (capital Р = ф or п, у = ы or ю, ц/ч, я for а).
+`words.py` applies `key.tsv` to every cipher word and compares it with `decryption.txt` (list: `words.tsv`). A word is read when our reading is sure of it and the key gives every letter. Two-way values of the key table are allowed (capital Р = ф or п, у = ы or ю, ц/ч, я for а, and a comma at the end of a word = ь or punctuation, which gives пароль on images 95 and 106). Abbreviations count as words: 26 of the words read are single letters.
 
 | Words | |
 |---|---|
-| Read | 258 |
-| Probable, mostly surnames | 49 |
-| A letter supplied, left out or changed | 63 |
+| Read | 254 |
+| Probable, mostly surnames | 55 |
+| A letter supplied, left out or changed | 61 |
 | Not read | 5 |
 | All cipher words | 375 |
+
+Changed in `decryption.txt` for this count: six words that the second reader read otherwise, without being sure, are now marked probable, as the other disputed forms were ({извоз}, {дем}, {ш-к}, {александров}, {пар} on image 99, {кронбергская} on image 92). {саханен} (93) follows the key; the form {сахаронн} had no stated reason.
 
 The letter О. (ответ, answer), in clear, stands five times and is not counted. George Lasry's record counts 380 words. His transcription is ours, line for line but for one [?], so his agreement is a second opinion on the sense and not a second look at the slips. The earlier figure, 294 of 380, was the number of his words that stand in `decryption.txt`, our probable words among them.
 
@@ -27,9 +29,9 @@ The strip of images 111-113 (`../psrfinland1907`, 15 December 1907) is in anothe
 | 108: "{тюскю}", {савожник} (керава) {маннике} | "Тюсбю": сапожник Мянике |
 | 108: poste-restante, нейти а. {бранд} | Poste restante: Веити; Брандт |
 | 131: regiment 9 (= 2), {копысов}, {багенский} | orderlies of regiment II: Ник. Копюсов, Ив. Богенский |
-| 131: regiment 9 (= 2), богданов | company VI: Богданов |
+| 131: regiment 9 (= 2), company 9 (= 2), богданов | company VI, regiment not repeated: Богданов |
 
-Two ciphers and two solvers give the same shoemaker, the same poste restante name and men of the same regiment. This bears out the letter key, and 9 = 2 in the figure key, from outside the slips. Богданов is a common name, and the strip does not repeat the regiment before company VI. The names are spelled differently, so no word was raised for it: a parallel text with other wording does not count (ruling of 28 December 2026). It suggests Копюсов for {копысов} (у = ю) and Тюсбю for {тюскю}.
+Two ciphers and two solvers give what seem to be the same shoemaker, the same poste restante contact and two men of the same regiment. This bears out the letter key, and 9 = 2 in the figure key, from outside the slips. The names on our side were only probable readings. They are spelled differently on the strip. Богданов is a common name and stands in another company there, so he may be another man. No word was raised for the match: a parallel text with other wording does not count (ruling of 28 December 2026). It suggests Копюсов for {копысов} (у = ю) and Тюсбю for {тюскю}.
 
 ## Result up to 31 December 2026
 **Decoded, not read** was the class then. The key is recovered, but no share of the text was claimed as read. Strict agreement of two readings on a sample: 52.0 % (64 of 123 tokens). The first reader's own count, not confirmed: 85.6 % of the words sure (327 sure, 49 probable, 6 places not read, all slips). The slips list contacts by regiment, company and ship (Gaidamak, Vsadnik, Avrora, Rossiya, the yacht Shtandart), lodgings, and passwords with their answers.
@@ -68,7 +70,7 @@ Eight words are sure in both readings but differ (reader 1 / reader 2): печо
 - After the measure: і = ы (frozen as и), comma = ь, N = null. у stands for ы in some words and for ю in others.
 - The language model was trained on Wikisource texts that are not in the repository; `decode.py` takes their paths as arguments.
 - The protocol's second count was not made as a separate held-out figure; the word counts above cover all slips.
-- Surnames have no outside check. Ship names, streets and ordinary words carry the reading.
+- Surnames have no outside check, but for the few that the strip of images 111-113 seems to share. Ship names, streets and ordinary words carry the reading.
 
 ## Prior work
 Catalogue entry 11849 had read two names. Nothing else found on 22 December 2026 (sources in `profile.json`). HCPortal cryptogram names (1,875) were searched too: nothing.
@@ -80,11 +82,11 @@ Key of the letters and reading: Brice Dudout (PR #3176). Key of the figures: Tar
 Only doubts that were settled on the scan by the second reader are listed here. The others are in "Remaining gaps": the archive's server refused every request on 1 January 2027 (403, also in a browser), so no scan could be opened again.
 
 - печорин or печерин (107) - read: печерин; checked: image, decode, transcription; the two readings differed, settled on the scan
-- шоссенной or шоссейной (104) - read: шоссейной; checked: image, decode, transcription; as above
+- шоссенной or шоссейной (104) - read: шоссейной; checked: image, decode, transcription; as above; `transcription.txt` was left as frozen, so the word counts as not read
 - чернышевск or чернишевск (104) - read: чернишевск; checked: image, decode, transcription; as above
-- гуревич or гурович (131, second place) - read: гурович; checked: image, decode, transcription; as above
+- гуревич or гурович (131, second place) - read: гурович; checked: image, decode, transcription; as above; `transcription.txt` was left as frozen, so the word counts as not read
 - команд or коман (131) - read: коман; checked: image, decode, transcription; as above
-- бейков or бойков (131) - read: бойков; checked: image, decode, transcription; as above; `transcription.txt` still has е, so the word counts as not read
+- бейков or бойков (131) - read: бойков; checked: image, decode, transcription; as above; `transcription.txt` was left as frozen, so the word counts as not read
 - активист or активисты (92) - read: активисты; checked: image, decode, transcription; as above; `transcription.txt` has no last letter, so the word counts as not read
 - скатуден or скатудон (92) - read: скатудон; checked: image, decode, transcription; as above
 - петели or нет-ли (104) - read: {нет-ли}; checked: image, decode, transcription; not settled, kept as probable
@@ -94,8 +96,8 @@ Only doubts that were settled on the scan by the second reader are listed here. 
 - бержбицкий or вержбицкий (99) - read: {вержбицкий}; checked: image, decode, transcription; not settled, kept as probable
 
 ## Remaining gaps
-- 49 probable words, mostly surnames - blocker: workable; a person who reads Russian hands, on the scans; the clear lists of images 119-127 and 143-179 have not been compared
-- 63 words in which the key gives another letter than the sense needs - blocker: workable; each needs a look at the scan, to tell a slip of the writer from a misreading here
+- 55 probable words, mostly surnames - blocker: workable; a person who reads Russian hands, on the scans; the clear lists of images 119-127 and 143-179 have not been compared
+- 61 words in which the key gives another letter than the sense needs - blocker: workable; most need a look at the scan, to tell a slip of the writer from a misreading here; four were settled on the scan by the second reader (активисты, шоссейной, гурович, бойков), but `transcription.txt` was left as frozen
 - 5 words not read (images 96, 99, 105, 134) - blocker: workable; the scans
 - image 104, "from 4-5": with the figure key "from 4 to 3" - blocker: workable; plain figures for hours, or a misread place
 - boat numbers on images 96, 138 and 139, not matched to known boats - blocker: workable; a list of the Baltic torpedo boats of 1907
@@ -113,6 +115,6 @@ Only doubts that were settled on the scan by the second reader are listed here. 
 
 His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2026-12-31/measure.py`.
 
-- [IISG, ARCH01038, inventory 743, names and addresses, December 1907](https://www.ww1ciphers.com/m/5305) (his count: 470 of 533 (deciphered)). State raised on this list: see the reading named in profile.json (words our key does not give letter for letter stay in brackets).
+- [IISG, ARCH01038, inventory 743, names and addresses, December 1907](https://www.ww1ciphers.com/m/5305) (his count: 470 of 533 (deciphered)). The state was raised to read in part on this list on 31 December 2026, by the count of 294 of 380 described above.
 
 State on 1 January 2027: read in part. His text stays in `ww1ciphers_lasry_texts/`; the page shows our own reading with its marks and links his record.

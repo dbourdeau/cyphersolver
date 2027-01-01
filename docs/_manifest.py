@@ -8462,7 +8462,7 @@ PAGES = [
          rights='International Institute of Social History, Amsterdam, ARCH01038 inv. 743 (scans linked, not reproduced); transcription, key and reading by Lance Skarada (issue #4631, CC BY 4.0)'),
     dict(slug='srslips1907', footer_date='January 2027', label='Party passwords and contacts 1907', year='December 1907', y=1907.97, place='Finland and Russia', st='partial', stt='key recovered from the ciphertext alone, in part',
          title='Slips of the Socialist Revolutionary Party, December 1907',
-         blurb='Small slips list the contacts of a Russian revolutionary party in regiments and ships, with lodgings and passwords. The letters change places in pairs. 258 of 375 cipher words. Another list of the same folder, in another cipher, names some of the same people. Contributed by Brice Dudout; figures by Tarruck Wheeler.',
+         blurb='Small slips list the contacts of a Russian revolutionary party in regiments and ships, with lodgings and passwords. The letters change places in pairs. 254 of 375 cipher words. Another list of the same folder, in another cipher, seems to name some of the same people. Contributed by Brice Dudout; figures by Tarruck Wheeler.',
          quote='&ldquo;Is he still alive, then?&rdquo;',
          rights='International Institute of Social History (Amsterdam), ARCH01038, inv. 743 (scans linked, not reproduced); transcription, key and reading by Brice Dudout with Claude agents (PR #3176); figure key by Tarruck Wheeler (issue #5175)'),
     dict(slug='nawab10796', footer_date='December 2026', label='Persian telegrams, Berlin 1916&ndash;18', year='February 1916 and June 1918', y=1916.09, place='Berlin &rarr; Bucharest and Petrograd', st='solved', stt='key recovered from the ciphertext alone',

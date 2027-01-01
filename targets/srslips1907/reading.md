@@ -1,21 +1,21 @@
 # Reading of the slips, image by image
 
 `[x]` = the key gives something else here: a letter is supplied, left out or changed. `[?x]` = probable, mostly a surname. `[?]` = not read.
-None of the three counts as read. Clear passages are in italics. Figures are as written; they are enciphered too (1=7, 2=9, 3=5, 0=6; `figures.tsv`).
+None of the three counts as read. The clear answer mark *о* is in italics; other clear passages (images 93, 108, 137) are in translation.md. Figures are as written; they are enciphered too (1=7, 2=9, 3=5, 0=6; `figures.tsv`).
 The hard sign is not written in the cipher. The reading is `decryption.txt`; the marks come from `words.py`.
 
 
 **Image 92**
 
 [активисты]  
-скатудон кронбергская улица 5, редактор [газ]. "[?фрамтид]"  
+скатудон [?кронбергская] улица 5, редактор [газ]. "[?фрамтид]"  
 тидерман  
 
 **Image 93**
 
 [?катский]  
 [?вилкки]  
-владимир [?сахаронн]  
+владимир [?саханен]  
 матти (маттвей) [тойка]  
 
 **Image 94**
@@ -38,7 +38,7 @@ The hard sign is not written in the cipher. The reading is `decryption.txt`; the
 всадник - миненко  
 крейсер - мищенко  
 аврора - [?шкиперский]  
-[пароль] - от иванича и от фролова  
+пароль - от иванича и от фролова  
 арр. [миренков]  
 
 **Image 96**
@@ -69,13 +69,13 @@ The hard sign is not written in the cipher. The reading is `decryption.txt`; the
 [конвойная] команда  
 [?сергеев] (микко)  
 або. 7 п.  
-[?тикумяки] (извоз.)  
+[?тикумяки] ([?извоз].)  
 9 б. [?]  
-дем. [?литемяки]  
+[?дем]. [?литемяки]  
 срок. [?массила]  
 кап. 7 п. [?вержбицкий]  
-(спр. ш-к. александров.)  
-пар. - [?]  
+(спр. [?ш-к]. [?александров].)  
+[?пар]. - [?]  
 
 **Image 102**
 
@@ -112,7 +112,7 @@ The hard sign is not written in the cipher. The reading is `decryption.txt`; the
 
 **Image 106**
 
-[партийный] [пароль]  
+[партийный] пароль  
 ч. михаил александрович  
 *о*. бакунин  
 ч. иван сергеевич  

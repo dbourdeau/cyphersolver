@@ -4,19 +4,19 @@
 Figures are given with the figure key (1=7, 2=9, 3=5, 0=6, 4 and 8 unchanged), the figure as written in brackets after them. On images 96, 138 and 139 the boat numbers are left as written.
 Adapted from the English notes in `decryption.txt`. No outside check of the names.
 
-**Image 92.** [Activists]. Skatudden, Kronbergskaya street 3 (5), the editor of the [paper] "[Framtid]". Tiderman.
+**Image 92.** [Activists]. Skatudden, [Kronbergskaya] street 3 (5), the editor of the [paper] "[Framtid]". Tiderman.
 
-**Image 93.** *In the Workers' House:* [Katski]. [Vilkki]. Vladimir [Sakharonn]. Matti (Matvei) [Toikka].
+**Image 93.** *In the Workers' House:* [Katski]. [Vilkki]. Vladimir [Sakhanen]. Matti (Matvei) [Toikka].
 
 **Image 94.** Deserters: 1st (7) regiment, 4th company: [Styaskevich], Turalski. Riga: [Kovalchuk], Skabelkin. [Minin], [Lastvenyk]. [Rynda]: [Yankovoi], Ivan. Khabarovsk: Egorov, [Echichin].
 
-**Image 95.** From [Ninni]. Gaidamak: Frolov. Ussuriets: [Eripnov]. [Finn]: unknown. [Vnimatelny]: Maksimov. Vsadnik: Minenko. Cruiser: Mishchenko. Avrora: [Shkiperski]. [Password]: from Ivanich and from Frolov. Arr. [Mirenkov].
+**Image 95.** From [Ninni]. Gaidamak: Frolov. Ussuriets: [Eripnov]. [Finn]: unknown. [Vnimatelny]: Maksimov. Vsadnik: Minenko. Cruiser: Mishchenko. Avrora: [Shkiperski]. Password: from Ivanich and from Frolov. Arr. [Mirenkov].
 
 **Image 96.** From [Ninni]. The torpedo boats have left for Kronstadt; they are with the [Admiral] Greig. 7: Orlov. 30: Vanchenko. 46: Vishnyakov. 98: Filatov. To the same place: 71, Spirichev. 79, Krylov. 73, [Solelko]. Representatives: 7, 71. [Remaining]: 49, Bulgakov. 91, Sergii [?]. 39, Ivanov.
 
 **Image 97.** Training [ship] [Evrop..]. [Engineer] [Soroshin]. (Password from Aleks.)
 
-**Image 99.** [Convoy] detachment. [Sergeev] (Mikko). Abo: 1st (7) regiment. [Tikumyaki] (cab driver). 2nd (9) b. [?]. Dem. [Litemyaki]. Srok. [Massila]. Captain, 1st (7) regiment, [Verzhbitski]. (Ask [staff captain] Aleksandrov.) Password: [?].
+**Image 99.** [Convoy] detachment. [Sergeev] (Mikko). Abo: 1st (7) regiment. [Tikumyaki] ([cab driver]). 2nd (9) b. [?]. [Dem.] [Litemyaki]. Srok. [Massila]. Captain, 1st (7) regiment, [Verzhbitski]. (Ask [staff captain] [Aleksandrov].) [Password]: [?].
 
 **Image 102.** [Otso] A. Sokolov.
 
@@ -26,7 +26,7 @@ Adapted from the English notes in `decryption.txt`. No outside check of the name
 
 **Image 105.** [Mikhailovski's], Lavrov's. *Answer:* [Wait a little]. Ask for Osip Boris. Officers' [union]. 2nd (9) regiment, second lieutenant Barchev. Gotovchev. Doctor [Krashennin]. ([Midshipman] [?], ask.) Find out about [Lieutenant] Stark.
 
-**Image 106.** [Party password]. Q. Mikhail Aleksandrovich. *Answer:* Bakunin. Q. Ivan Sergeevich. *Answer:* Aksakov.
+**Image 106.** [Party] password. Q. Mikhail Aleksandrovich. *Answer:* Bakunin. Q. Ivan Sergeevich. *Answer:* Aksakov.
 
 **Image 107.** New. Q. Pecherin. *Answer:* Is he [still alive], then? Q. Bazarov. *Answer:* How is [his] father getting on?
 
@@ -44,7 +44,7 @@ Adapted from the English notes in `decryption.txt`. No outside check of the name
 
 **Image 134.** Second lieutenant Gotovchev, 2nd (9) regiment, 4th company. [Second lieutenant] [?], [in charge] of the [canteen] and the [bakery].
 
-**Image 135.** Infantry. 1st (7) regiment. 3rd (5) company: Padurin. 4th: [Pavlov], Aleksei. 6th (0): Antipiev. 7th (1): Feoktistov, Butianov. [Machine-gun] detachment. Quartermaster-sergeant: [Pavlov] (from Pskov province).
+**Image 135.** Infantry. 1st (7) regiment. 3rd (5) company: Padurin. 4th: Pavlov, Aleksei. 6th (0): Antipiev. 7th (1): Feoktistov, Butianov. [Machine-gun] detachment. Quartermaster-sergeant: [Pavlov] (from Pskov province).
 
 **Image 136.** [Address of our people]: Kazan, Moskovskaya street, house of Apakhaev, flat 29 (92).
 
@@ -52,4 +52,4 @@ Adapted from the English notes in `decryption.txt`. No outside check of the name
 
 **Image 138.** [There are] contacts on boats 08, 15. From [Nini]. 77: [Kamishev]. 94: [Nyzhov]. [Representatives]. 77 (49): regular company, Yurchenko. On Lake Ladoga are torpedo boats 768, 769. Torpedo boat 770 (123): [Petsenovich], Nikolaev. Launches: [remaining], 7, Kostenkov; leaving, 9, Zherikhov; 9, Grigoriv; 3, Styazhkin; 0, Novikov; 8, Godlevski; 2, [Garpushi]; 76, in Kronstadt; 5, Agapov.
 
-**Image 139.** Route of the launches: Kronstadt, Biorki. Stops: Tranzund, [Helsingfors]. [Representatives] from launches 4, 2. With the launches is torpedo boat 764. No contacts. [Yacht] Shtandart: Vas. [Safonov]. Battleship [Aleksandr] 2, of the artillery detachment. [Engine man] [Vasiliev]. Cruiser Rossiya, from the 9 [depot crew]: Ivanov, Pavel, or Lyakhin (from [Vera], [Olga], Nikolai, Vadim).
+**Image 139.** Route of the launches: Kronstadt, Biorki. Stops: Tranzund, [Helsingfors]. [Representatives] from launches 4, 2. With the launches is torpedo boat 764. No contacts. [Yacht] Shtandart: Vas. [Safonov]. Battleship [Aleksandr] 2, of the artillery detachment. [Engine man] [Vasiliev]. Cruiser Rossiya, from the 2nd (9) [depot crew]: Ivanov, Pavel, or Lyakhin (from [Vera], [Olga], Nikolai, Vadim).

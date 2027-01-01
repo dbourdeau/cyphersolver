@@ -147,13 +147,13 @@
   {
    "date": "2027-01-01",
    "kind": "verification",
-   "what": "Word-by-word count with words.py under the strict rule (probable and altered words are not read): 258 of 375 cipher words, 68.8%. Class read -> read in part; the 294 of 380 held 30 words our own reading marks as probable.",
+   "what": "Word-by-word count with words.py under the strict rule (probable and altered words are not read): 254 of 375 cipher words, 67.7%. Class read -> read in part; the 294 of 380 held 30 words our own reading marks as probable.",
    "result": "worked"
   },
   {
    "date": "2027-01-01",
    "kind": "verification",
-   "what": "Names compared with the strip of images 111-113 (targets/psrfinland1907, another cipher, another solver): the shoemaker, the poste restante name Brand(t), and Kopyusov, Bogensky of the 2nd regiment stand on both. Bears out the letter key and the figure 9 = 2.",
+   "what": "Names compared with the strip of images 111-113 (targets/psrfinland1907, another cipher, another solver): a shoemaker, a poste restante name Brand(t), and Kopyusov and Bogensky of the 2nd regiment seem to stand on both, spelled a little differently. Bears out the letter key and the figure 9 = 2.",
    "result": "worked"
   },
   {
@@ -207,12 +207,12 @@
   ],
   "gaps": [
    {
-    "item": "49 probable words, mostly surnames",
+    "item": "55 probable words, mostly surnames",
     "blocker": "workable",
     "detail": "A person who reads Russian hands, on the scans; the clear lists of the folder have not been compared."
    },
    {
-    "item": "63 words in which the key gives another letter than the sense needs",
+    "item": "61 words in which the key gives another letter than the sense needs",
     "blocker": "workable",
     "detail": "A look at the scan tells a slip of the writer from a misreading."
    },
@@ -244,12 +244,12 @@
     "language": "ru",
     "state": "read in part",
     "summary": "Contacts of the party by regiment, company and ship, lodgings and letter drops, and passwords with their answers.",
-    "note": "258 of 375 cipher words are read: our reading is sure of them and the key gives every letter (words.tsv). 49 are probable, 63 have a letter supplied, left out or changed, 5 are not read. Our working reading is decryption.txt; George Lasry's reading is in ww1ciphers_lasry_texts/ and at https://www.ww1ciphers.com/m/5305.",
+    "note": "254 of 375 cipher words are read: our reading is sure of them and the key gives every letter (words.tsv). 55 are probable, 61 have a letter supplied, left out or changed, 5 are not read. Our working reading is decryption.txt; George Lasry's reading is in ww1ciphers_lasry_texts/ and at https://www.ww1ciphers.com/m/5305.",
     "translation": "translation.md",
     "reading": "reading.md",
     "cipher_words": 375,
-    "holes": 117,
-    "read_share": 0.688,
+    "holes": 121,
+    "read_share": 0.677,
     "reading_review": {
      "grade": "B",
      "by": "Claude Opus 5.6 (AI agent, for the maintainers); not a person",
@@ -262,10 +262,10 @@
   ],
   "key_file": "key.tsv",
   "notes": "Read in part since 1 January 2027 (strict count). Strict agreement of two readings on a sample, by the same model, was 0.520 (64 of 123 tokens); among the 72 words both called sure, 0.889. No person has checked the transcription. No image in the repository. IISG credit line: Partija Socialistov-Revoljucionerov Archives, International Institute of Social History (Amsterdam).",
-  "fraction_read": 0.688,
+  "fraction_read": 0.677,
   "fraction_read_unit": "words",
   "fraction_read_method": "measured",
-  "fraction_read_source": "258 of 375 cipher words (words.py, words.tsv): sure in our reading and given letter for letter by the key.",
-  "key_evidence": "A held-out test (237 words on slips not opened when the key was frozen: -2.916 per trigram against -5.095 for the best of 2,000 permuted keys), and a strip of the same folder in another cipher (targets/psrfinland1907) that names the same shoemaker, the same poste restante name and men of the same regiment."
+  "fraction_read_source": "254 of 375 cipher words (words.py, words.tsv): sure in our reading and given letter for letter by the key.",
+  "key_evidence": "A held-out test (237 words on slips not opened when the key was frozen: -2.916 per trigram against -5.095 for the best of 2,000 permuted keys), and a strip of the same folder in another cipher (targets/psrfinland1907) that seems to name the same shoemaker, the same poste restante contact and two men of the same regiment."
  }
 }

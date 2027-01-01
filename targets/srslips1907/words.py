@@ -5,7 +5,8 @@
     python targets/srslips1907/words.py --write    # also writes words.tsv
 
 A cipher word is `read` when decryption.txt gives it without { } and the key gives every letter of it. Values the
-key table itself lists as two-way are allowed: capital Р = ф or п, у = ы or ю, ц/ч either way, я written for а.
+key table itself lists as two-way are allowed: capital Р = ф or п, у = ы or ю, ц/ч either way, я written for а,
+a comma at the end = ь or punctuation.
 Everything else is a hole: `probable` ({x} in decryption.txt), `differs` (a letter supplied, dropped or changed),
 `unread` ([?]). Clear text, figures and the clear letter О. (ответ, answer) are not cipher words and are left out.
 """
@@ -42,9 +43,9 @@ def split(c):
 
 
 def units(w):
-    """[(sign, [values])] of one cipher word; a comma at the end is punctuation."""
-    w = w.replace('[?]', '').replace('-', '').rstrip(',')
-    return [(ch, options(ch)) for ch in w]
+    """[(sign, [values])] of one cipher word. A comma at the end can be punctuation or ь (пароль, images 95 and 106)."""
+    w = w.replace('[?]', '').replace('-', ''); body = w.rstrip(',')
+    return [(ch, options(ch)) for ch in body] + ([(',', ['', 'ь'])] if body != w else [])
 
 
 def fits(w, plain):
