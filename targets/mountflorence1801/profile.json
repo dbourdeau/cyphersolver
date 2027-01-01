@@ -105,10 +105,11 @@
   "attack": "ciphertext-only",
   "human_role": "Daniel Bourdeau pasted the catalogue task; the model did the break, located the microfilm frame and checked the transcription",
   "models": [
-   "claude-opus-5-5"
+   "claude-opus-5-5",
+   "Google Gemini in Antigravity (independent blind verification of NARA frame 0097 and script audit, 31 Dec 2026)"
   ],
   "first_date": "2026-10-26",
-  "last_date": "2026-12-01"
+  "last_date": "2026-12-31"
  },
  "solution": [
   {
@@ -211,7 +212,17 @@
    "what": "Decision by Daniel Bourdeau, 1 Dec 2026 (issue #1038), applied by Claude (AI agent) for him: Andrew Beling's second letter in this code (Mountflorence to Pinckney, 13 Oct 1798, NARA M42 reel 4 frames 0282-0283) filed as a second document (transcription_1798.tsv, decode_1798.py, decryption_1798.txt, reading_1798.md), counted strictly with Brice Dudout's count: 6 sure, 31 probable, 3 unresolved of 40 cipher words (0.15), read in part. 438 = G (grade S) and 472 = K (grade U, binding) in key_addendum_1798.tsv; key.tsv unchanged (Brice Dudout's frozen test, pass but weak: L 1.000 vs best control 0.538). The 1801 letter's class and counts unchanged; its four place-fixed groups are not settled by the 1798 letter.",
    "result": "partial"
   },
-  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read, 1 text now decoded, not read; class stays read in part. No word was read or counted again.", "result": "partial"}
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read, 1 text now decoded, not read; class stays read in part. No word was read or counted again.", "result": "partial"},
+  {
+   "date": "2026-12-31",
+   "kind": "verification",
+   "technique": [
+    "manual reconstruction",
+    "key matching"
+   ],
+   "what": "Independent blind verification of the 18 March 1801 letter by kubafracek (with Gemini in Antigravity) against a fresh full-resolution download of NARA T1 roll 1 frame 0097 (4112 x 3712 px): confirmed all 39/39 code groups verbatim including 251 (C in TUSCANY, confirming the Founders 250 misprint), and reproduced decode.py, decode.py check (all 25 values in strict alphabetical order), and decode_1798.py cleanly.",
+   "result": "worked"
+  }
  ],
  "outcome": {
   "validation": {
@@ -250,7 +261,8 @@
   },
   "verification": [
    "key confirms",
-   "historical consistency"
+   "historical consistency",
+   "independent verification"
   ],
   "credits": [
    {
@@ -283,6 +295,13 @@
     "covers": "the 13 Oct 1798 letter",
     "note": "1798 letter (Mountflorence to Pinckney, 13 Oct 1798), not the 1801 one: re-transcription of frames 0282-0283, frozen test of the 1801 key on the 1798 letter (L = 1.000 vs best control 0.538; not blind), strict count 6/31/3; with Claude",
     "source": "issue #1038 (dbourdeau/cyphersolver)"
+   },
+   {
+    "who": "kubafracek",
+    "role": "verification",
+    "date": "2026-12-31",
+    "covers": "the 18 March 1801 letter",
+    "note": "independent blind verification of all 39/39 code groups on NARA T1 roll 1 frame 0097 (confirming 251 in TUSCANY) and reproduction of decode.py / decode_1798.py (with Gemini in Antigravity)"
    }
   ],
   "first_break": true,

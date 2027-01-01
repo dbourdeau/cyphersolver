@@ -152,3 +152,11 @@ validate the key. M42 reel 4 frames 0276-0300 and T1 roll 1 frames 49-84 checked
 - `targets/murray1801/scan/vol3_codes.md`: the entry for frames 0282-0283 now says that they are in this code.
 - Credit: Andrew Beling (ajbeling), with AI agents: the find, the transcription, the decode and the reading of the 1798
   letter; Brice Dudout (with Claude): the re-transcription, the frozen test and the strict count.
+
+## Independent verification (31 December 2026)
+
+Independent blind verification of the primary 18 March 1801 letter by Jakub Frąckiewicz (`kubafracek`) with Gemini (Antigravity) against a fresh full-resolution download of NARA RG 59 T1 roll 1 frame `0097` (`T1-01-0097.jpg`, `4112 x 3712` px) and a 1:1 crop of the coded paragraph, transcribed before opening `ciphertext.txt` or `key.tsv`:
+
+- **1801 letter (`frame 0097`, `39 / 39` exact groups).** Every three-digit code group, dot separator (spelled runs `DUPONT`, `LUNEVILLE`, `TUSCANY`, `PARMA`), comma separator (whole-word groups), and clear English word on frame `0097` matches `ciphertext.txt` exactly — independently reading **`251`** (fourth group of `TUSCANY`, `684.723.664.251.207.529.756`) on the first blind pass and confirming the Founders Online `250` misprint, as well as the header (`Paris 18th March 1801`), address (`The Hon.ble Genl. J. Marshall, Secretary of State, Washington`), signature (`J. C. Mountflorence, Quay Malaquais Nº 1`), and Stephen Cathalan Jr.'s 18 July 1801 Marseille forwarding endorsement on the left leaf.
+- **Script reproduction (`python -B`).** `decode.py` reproduces the full two-sentence reading cleanly; `decode.py check` confirms `alphabetical order holds for all 25 values`; `decode_1798.py` reproduces `decryption_1798.txt` cleanly (the 1798 M42 frames `0282`–`0283` were not re-fetched here; this image verification covers the 1801 letter on frame `0097`). Existing transcription, key, and reading files are left untouched.
+
