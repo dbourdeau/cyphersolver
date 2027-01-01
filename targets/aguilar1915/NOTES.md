@@ -59,6 +59,9 @@ Bernardo Montalvo (0xmontalvo, issue #3249, 22 Dec 2026) read the telegram separ
 None found on 22 Dec 2026: catalogue 11495 (its check of 21 Dec found no DECODE record and nothing in the Cryptiana pages unsolved.htm and GL.htm), targets/, open pull requests with their files, issues, HCPortal cryptogram names, three web searches, and the text of Roberto Narváez, 'Sobre algunos sistemas criptográficos mexicanos de principios del siglo XX' (Documenta & Instrumenta 2015), searched for the names. The key was compared with those of the other Mexican folders in open pull requests: #3112 (sapien1908), #3084 (ballesteros1908), #3105 (diezgutierrez1878), #3107 (escobedo1876), #3116 (corona1871), #3082 (canales1878) and #3059 (mierteran1879). No key is the same. Not checked: DECODE and Cryptiana live, Narváez's articles in Historia Mexicana (the site excludes our crawler) and his book of 2019. No claim of priority.
 
 ## Independent verification (1 January 2027)
+
+(Maintainers' note, 1 Jan 2027: this section is the contributor's account. The blind copy itself was not submitted, so the comparison cannot be repeated from the folder. The transcription and the comparison were made by an AI model. In the review 12 of the 14 checksums agreed, as stated; those of NOTES.md and profile.json were then renewed. The scan was not opened in the review.)
+
 Jakub Frąckiewicz (`kubafracek`) with Gemini (Google Antigravity) performed an independent blind transcription from the primary AHSEDENA PDF scans (`SEDENA_AH_XI_481_5_316_1.pdf`, pp. 95–96, rendered at 300 DPI and transcribed from line crops prior to inspecting any repository transcription, key, reading, or notes).
 
 - **Blind transcription:** 111 of 111 two-digit cipher groups match `transcription.txt` token-for-token (51 of 51 on p. 95, 29 distinct; 60 of 60 on p. 96, 33 distinct; 43 distinct groups overall; 100 of 100 counting the 11 repeated groups across the sheet break once).

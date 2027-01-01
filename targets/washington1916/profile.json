@@ -149,7 +149,7 @@
    "transcription",
    "key recovered"
   ],
-  "verification": ["matched control", "statistical test"],
+  "verification": ["matched control", "statistical test", "independent verification"],
   "fraction_read": 0.8125,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
@@ -163,7 +163,8 @@
     "note": "Recovered the key from the ciphertext, transcribed, decoded, read and translated 5663 (with AI tools).",
     "covers": "5663",
     "source": "https://github.com/dbourdeau/cyphersolver/pull/1893"
-   }
+   },
+   {"who": "kubafracek", "role": "verification", "date": "2027-01-01", "source": "https://github.com/dbourdeau/cyphersolver/pull/5989", "note": "Blind transcription of the 19 groups (95 letters) (Gemini, Google Antigravity); as reported, the blind copy is not in the repository. No person checked the signs."}
   ],
   "key_file": "keys/washington.json",
   "texts": [

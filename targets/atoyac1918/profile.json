@@ -183,7 +183,7 @@
     "fraction_read_method": "measured",
     "fraction_read_unit": "words",
     "fraction_read_source": "replay.py counts the words inside ⟦⟧ in each reading. A word containing a supplied letter counts as one hole. Word boundaries are editorial.",
-    "verification": ["statistical test"],
+    "verification": ["statistical test", "independent verification"],
     "key_evidence": "The same assignments read the entire Rodríguez reply without altering the input or adding a sign. Some phrases recur. This is a cross-message check with no prospective freeze.",
     "provenance": "contributed",
     "credits": [
@@ -199,7 +199,8 @@
         "date": "2026-12-17",
         "note": "found and decoded the incoming telegram DLXXIII.2.41.39-41 in the same key (held-out check; Eliseo with 10; addressed to Mariscal)",
         "source": "issue #2633"
-      }
+      },
+      {"who": "kubafracek", "role": "verification", "date": "2027-01-01", "source": "https://github.com/dbourdeau/cyphersolver/pull/6004", "note": "Blind transcription of the 271 groups of the two telegrams and the 58 of the incoming one (Gemini, Google Antigravity); as reported, the blind copy is not in the repository. No person checked the signs."}
     ],
     "texts": [
       {

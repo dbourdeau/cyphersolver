@@ -120,7 +120,8 @@
   "fraction_read_unit": "words",
   "fraction_read_source": "37 of 39 cipher words with every letter from the key as typed.",
   "verification": [
-   "statistical test"
+   "statistical test",
+   "independent verification"
   ],
   "validation": {
    "date": "2026-12-23",
@@ -134,7 +135,8 @@
     "role": "new cipher with solution",
     "note": "Issue #3265: found the telegram; transcription, key and reading, made with Claude. Zenodo 10.5281/zenodo.25546103, CC BY 4.0.",
     "date": "2026-12-22"
-   }
+   },
+   {"who": "kubafracek", "role": "verification", "date": "2027-01-01", "source": "https://github.com/dbourdeau/cyphersolver/pull/6000", "note": "Blind transcription of the 213 groups and check of the key table (Gemini, Google Antigravity); as reported, the blind copy is not in the repository. No person checked the signs."}
   ],
   "gaps": [
    {

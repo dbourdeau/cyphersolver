@@ -56,6 +56,9 @@ This repository (targets, catalogue, leads) and HCPortal's register, 23 Dec 2026
 Bernardo Montalvo (0xmontalvo), issue #3265: found the telegram, transcription, key and reading, made with Claude. The transcription, key and first reading are taken from Bernardo Montalvo, Zenodo, https://doi.org/10.5281/zenodo.25546103, CC BY 4.0. Review: comparison with the scan, held-out check, translation.
 
 ## Independent verification (1 January 2027)
+
+(Maintainers' note, 1 Jan 2027: this section is the contributor's account. The blind copy itself was not submitted, so the comparison cannot be repeated from the folder. The transcription and the comparison were made by an AI model. In the review the 213 groups and 58 different ones were recounted from the transcription. The scan was not opened in the review.)
+
 Checked by Jakub Frąckiewicz (`kubafracek`) with Gemini (Google Antigravity) from the primary AHSEDENA scan (`SEDENA_AH_XI_481_5_316_1.pdf`, p. 68, rendered at 300 DPI with 600 DPI crops).
 
 - **Blind transcription:** all 214 cipher slots (213 two-digit groups, 58 distinct values, plus 1 overtyped group `??` after *Próximamente*) were transcribed blind before opening repository files. Token-for-token comparison against `transcription.txt` gave 214/214 agreement (0 discrepancies).

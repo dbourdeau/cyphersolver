@@ -102,7 +102,8 @@
       "result": "worked"
     },
     {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"},
-    {"date": "2027-01-01", "kind": "verification", "what": "Independent blind verification by Jakub Frąckiewicz (kubafracek) with Gemini (Google Antigravity): blind transcription from 4x-12x crops of the primary Willhaben scan (SHA-256 verified) independently recovered the same 21-sign key and confirmed the flagged anomalies (single-flag A in anders and sein, ambiguous loop in ich, unconfirmed signature sign S); noted that the blotted group in row 2 word 1 occupies a single B (||3) slot (6 signs EAHABC vs 7 EAHAFBC), plus clear Kurrent details (wenns, Hoffendlich, Bad-Hofgastein, and grammatical candidate der for the ambiguous opening word). Verified all 8 SHA256SUMS.txt digests, _replay.py --check (17/21 exact words, 81.0%), and _validate.py (pass, -2.310). Model-assisted check only; no human sign check performed.", "result": "worked"}
+    {"date": "2027-01-01", "kind": "verification", "what": "Independent blind verification by Jakub Frąckiewicz (kubafracek) with Gemini (Google Antigravity): blind transcription from 4x-12x crops of the primary Willhaben scan (SHA-256 verified) independently recovered the same 21-sign key and confirmed the flagged anomalies (single-flag A in anders and sein, ambiguous loop in ich, unconfirmed signature sign S); noted that the blotted group in row 2 word 1 occupies a single B (||3) slot (6 signs EAHABC vs 7 EAHAFBC), plus clear Kurrent details (wenns, Hoffendlich, Bad-Hofgastein, and grammatical candidate der for the ambiguous opening word). Verified all 8 SHA256SUMS.txt digests, _replay.py --check (17/21 exact words, 81.0%), and _validate.py (pass, -2.310). Model-assisted check only; no human sign check performed.", "result": "worked"},
+    {"date": "2027-01-01", "kind": "verification", "what": "Review of PR #5987 (Claude, for the maintainers; not blind): the photograph looked at again. Clear words corrected to der?, wenns and Hoffendlich in the transcription, decryption, reading and translation; the blot on row 2 recorded as a doubt. No cipher sign, key value or count changed.", "result": "worked"}
   ],
   "outcome": {
     "validation": {
@@ -140,7 +141,8 @@
     "method_basis": "Clear Kurrent adjacent to cipher runs supplied cribs. A later search using only the ciphertext recovered substantially the same key.",
     "key": "partial",
     "verification": [
-      "statistical test"
+      "statistical test",
+      "independent verification"
     ],
     "provenance": "contributed",
     "credits": [
@@ -148,14 +150,15 @@
         "who": "vandergalien",
         "role": "solution",
         "note": "Recovered and read in part with AI tools."
-      }
+      },
+      {"who": "kubafracek", "role": "verification", "date": "2027-01-01", "source": "https://github.com/dbourdeau/cyphersolver/pull/5987", "note": "Blind transcription of the ten lines and its own recovery of the key from the same photograph (Gemini, Google Antigravity); as reported, the blind copy is not in the repository. No person checked the signs. Found the clear words der, wenns and Hoffendlich and the blotted sign of row 2."}
     ],
     "key_file": "key.json",
     "gaps": [
       {
-        "item": "Clear opening and anders",
+        "item": "anders",
         "blocker": "needs-physical-access",
-        "detail": "The available photograph leaves the Kurrent opening ambiguous and the first cipher run has an overwritten sign and an extra stroke."
+        "detail": "The first cipher run of row 2 has a blotted sign and one check sign that gives e for n."
       },
       {
         "item": "ich and sein",

@@ -77,6 +77,8 @@ Readings, translations and transcriptions by Craig Vander Galien, made with AI t
 
 ## Independent verification (1 January 2027)
 
+(Maintainers' note, 1 Jan 2027: this section is the contributor's account. The blind copy itself was not submitted, so the comparison cannot be repeated from the folder. The transcription and the comparison were made by an AI model. In the review the two disputed places of 5759 were looked up in the same PDF, not blind. The first group of the second cipher line on p. 29 is cut at the left edge of the scan; its stroke at half height is that of a crossed 7, so 75 is the likelier reading. The clear words on p. 30 are "Razones que Vd,", and the transcription now has them. The replay and the counts are as stated below.)
+
 An independent blind verification of both telegrams was carried out on 1 January 2027 by Jakub Frąckiewicz (`kubafracek`) with Gemini (Google Antigravity). No human sign check is claimed. All existing contributor transcription, key, reading, frozen, and replay files are left untouched.
 
 ### Images and blind protocol

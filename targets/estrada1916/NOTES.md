@@ -68,6 +68,8 @@ Cyphersolver pull requests in all states were searched for every catalogue numbe
 
 ## Independent verification (1 January 2027)
 
+(Maintainers' note, 1 Jan 2027: this section is the contributor's account. The blind copy itself was not submitted, so the comparison cannot be repeated from the folder. The transcription and the comparison were made by an AI model. In the review the scripts gave the figures below. The scan was not opened in the review. The remark on `distinct` is right; profile.json now has 55. The count of 16 of 26 words is unchanged.)
+
 Independent blind verification performed by Jakub Frąckiewicz (`kubafracek`) with Gemini (Google Antigravity). The primary scan (UNM item 508, PDF p. 42) was rendered at 300 DPI with PyMuPDF and transcribed blindly from raw and green-channel line crops before inspecting any repository transcription, key, decryption, reading, or notes files. The visual sign-by-sign inspection was performed by the model; no separate human sign-by-sign check is claimed.
 
 - **Blind transcription match:** 138 of 144 code groups matched `telegrams/5784/transcription.txt` exactly (95.8%), and 138 of 141 non-`?` groups matched (97.9%). The blind pass independently confirmed the three 24 Dec 2026 image updates: sign 50 (`45` in *revista*), sign 72 (`08` for *y* after *cuarensa*), and sign 85 (`19` in *cjento* `[ciento]`, matching the typewriter's `9` rather than `8`).

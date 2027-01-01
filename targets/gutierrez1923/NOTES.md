@@ -56,6 +56,8 @@ Daniel Bourdeau with Codex identified the sources in [#2206](https://github.com/
 
 ## Independent verification (1 January 2027)
 
+(Maintainers' note, 1 Jan 2027: this section is the contributor's account. The blind copy itself was not submitted, so the comparison cannot be repeated from the folder. The transcription and the comparison were made by an AI model. In the review the replay gave the figures below. The scan was not opened in the review. The checksums of NOTES.md and profile.json were renewed on 1 January 2027, so replay.py passes again.)
+
 Jakub Frąckiewicz (`kubafracek`) with Gemini (Google Antigravity) ran an independent blind verification from the primary UNM FAPECFT item 6695 scan (PDF SHA-256 `87cd8e998e3c30795a946eb00b890e27c1c3a45d83745ed7a3898f751b1cecb2`, pp. 47–49, fols. 41–43) rendered at 300 DPI before inspecting repository transcription, key, or reading files. No human sign check is claimed.
 
 - **Blind transcription:** All 173 two-digit groups (46 distinct pairs: 58 tokens / 19 types in band 1, 99 / 18 in band 2, 16 / 9 in band 3, 0 in band 4) and all intervening clear spans matched `8437/transcription.txt` with 0 discrepancies across the three identical typed impressions (including the typed closing *Afectuosmmente.* and the omitted period after `02` at the end of line 10).

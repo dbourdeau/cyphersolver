@@ -49,7 +49,7 @@ The originals are in the Fondo Álvaro Obregón of the Fideicomiso Archivos Plut
 
 ## Transcription doubts
 
-- 31 (5511, run 1, sign 45, formerly 3?) — read: 31 (COEN/31 = s, *progresistas*); checked: image, decode; human visual check on UNM 3291 p. 18 (16 Dec 2026, same-sheet control 31 at r1.131 passed) and internal visual check, decode, sibling witness (UNM 3291 p. 11); other signs were not human-checked.
+- 31 (5511, run 1, sign 45, formerly 3?) — read: 31 (COEN/31 = s, *progresistas*); checked: image, decode; human visual check on UNM 3291 p. 18 (16 Dec 2026, same-sheet control 31 at r1.131 passed) and internal visual check, decode, sibling witness (UNM 3291 p. 11); other signs were not human-checked. A second AI reader (1 Jan 2027, PR #6005) sees 1 and 5 typed one over the other and would keep 3?. If that doubt is counted, *progresistas* is a hole and the count is 33 of 35 (94.3%); the state does not change.
 
 ## Prior-art search
 
@@ -70,6 +70,8 @@ The control scripts need NumPy and the three Project Gutenberg files listed in [
 Readings, translations and transcriptions by Craig Vander Galien, made with AI tools under his direction: OpenAI Codex (sign transcription, key fitting, readings and translations), Anthropic Claude (checks against the images, the regrouping by key, the hole counts). Responsibility for the readings rests with Craig Vander Galien.
 
 ## Independent verification (1 January 2027)
+
+(Maintainers' note, 1 Jan 2027: this section is the contributor's account. The blind copy itself was not submitted, so the comparison cannot be repeated from the folder. The transcription and the comparison were made by an AI model. The comparison was made with an older copy of this folder. Since 24 December 2026 sign 45 stands as 31, after a visual check by a person on 16 December, and the count is 34 of 35 words with 1 hole; the 3?, the 33 of 35 and the statistics below are those of the older copy. His remark that 1 and 5 are typed over each other there is kept under Transcription doubts. The scan was not opened in the review.)
 
 Independent blind verification by Jakub Frąckiewicz (`kubafracek`) with Gemini (Google Antigravity). This is an AI-assisted check under human direction; no blind human sign check (`sign_check`) or unaided human passage check (`human_check`) is claimed.
 

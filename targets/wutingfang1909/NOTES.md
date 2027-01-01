@@ -31,6 +31,8 @@ The separate period translation identified by 附譯文 on the receiving docket 
 
 ## Independent verification (1 January 2027)
 
+(Maintainers' note, 1 Jan 2027: this section is the contributor's account. The blind copy itself was not submitted, so the comparison cannot be repeated from the folder. The transcription and the comparison were made by an AI model. In the review replay.py gave the figures below. The scan was not opened in the review.)
+
 Jakub Frąckiewicz (`kubafracek`) with Gemini (Google Antigravity) performed an independent blind verification from the primary Wikimedia Commons PDF (SHA-256 `78e411a9aaef4b65d67e7c25edb95e05f3bfd2debd156dc824d1fb412be92683`, matching the recorded digest). No separate human sign-by-sign check was performed; the image inspection was AI-assisted.
 
 - **Blind transcription (16/16 groups, 80/80 digits exact, 0 discrepancies):** Working from 2x quadrant crops and 4x enlargements of the embedded 2360x3307 scan on PDF p. 44 (printed p. 3928) before opening any repository transcription, key, reading, or notes, the frozen blind transcription matched [transcription.txt](transcription.txt) on every row and digit. Both previously disputed groups agreed independently: row 1 col 2 is `19318` (open-lobed `3`, lacking the horizontal top flag that marks every `5` in this hand) and row 2 col 1 is `73255` (both terminal digits show the clerk's detached horizontal top bar for `5`, distinct from the preceding open-lobed `3`).

@@ -22,15 +22,16 @@ OpenAI GPT-6.3 Astra transcribed and recovered the key. Anthropic Claude Opus 5.
 - A/J checks (rows 1–10) - read: e/n as separately labelled in the first copy; checked: image, decode, transcription; the second copy could not split these marks. The n in sein is marked.
 - Row 2 and row 3 (anders and ich) - read: frozen signs; checked: image, decode, transcription; the overwritten group and the loop giving l leave the repairs visible.
 
-  The clear word after *Ich bin* was transcribed as *sehr?*. The seller read *hier*, which we give tentatively as *[hier?]* and translate as *[here?]*. The photograph leaves the opening sentence unresolved. In the next line the key gives *aededrs*. Reading *[anders]* requires dropping a sign and changing one check sign. It counts as a hole.
+  The clear word after *Ich bin* was transcribed as *sehr?* until 1 January 2027, and the reading had *[hier?]*, after the seller. It is now read *[der?]*, as Jakub Frąckiewicz proposed (PR #5987): *Ich bin der erste, wenns nicht anders geht* is a German sentence. The form is clear enough to read, but small. In the next line the key gives *aededrs*. Reading *[anders]* requires dropping a sign and changing one check sign. The sign to drop (F) is probably only a blot on the uprights of the B after it (PR #5987), which leaves one changed sign. It counts as a hole.
 
 - Row 9 arch - read: ö; checked: image, decode, transcription; two upper dots distinguish it from o in Antwort and bekommen.
-- Row 1 clear word after bin - read: transcription.txt has sehr?, reading.md and translation.md have [hier?]; checked: image, decode, transcription; the Kurrent opening is ambiguous in the available photograph and the two files were not reconciled. Unresolved: both carry a question mark and the sentence does not build clear sense.
+- Row 1 clear words - read: der? and wenns (until 1 Jan 2027 sehr?/[hier?] and wenn); checked: image, decode, transcription; der gives a sentence with erste, sehr and hier do not. Not cipher, so not in the count.
+- Row 2 clear word - read: Hoffendlich, with d; checked: image; the writer's spelling.
 - Row 10 angular sign - read: unknown; checked: image, decode, transcription; confined to the signature.
 
 ## Remaining gaps
 
-- Clear opening and anders - blocker: needs-physical-access. The available photograph leaves the Kurrent opening ambiguous and the first cipher run has an overwritten sign and an extra stroke.
+- anders - blocker: needs-physical-access. The first cipher run of row 2 has a blotted sign and one check sign that gives e for n.
 - ich and sein - blocker: illegible. The loop in ich yields l and the last check in sein yields e under the recovered key. The photograph and blind copies do not establish the intended signs.
 - Sender's name - blocker: too-short. The twice repeated angular sign is confined to the signature. Ihr Pepi is a conjecture and the name is excluded from the count.
 
@@ -44,6 +45,8 @@ OpenAI GPT-6.3 Astra transcribed and recovered the key. Anthropic Claude Opus 5.
 - [x] retry - The original image and blind copies were compared again for the marked forms.
 
 ## Independent verification (1 January 2027)
+
+(Maintainers' note, 1 Jan 2027: this section is the contributor's account. The blind copy itself was not submitted, so the comparison cannot be repeated from the folder. The transcription and the comparison were made by an AI model. In the review the same photograph was looked at, not blind. The clear words are read as "der", "wenns" and "Hoffendlich", and the files now have them; "der" keeps a question mark. The blot on row 2 covers the two uprights of one sign, as said below, so the word probably has six signs (EAHABC, aeders). It stays a hole either way, and the transcription keeps the seven signs of the first copy, because the key and the tests used them.)
 
 Independent blind verification performed on 1 January 2027 by Jakub Frąckiewicz (`kubafracek`) with Gemini (Google Antigravity). This was a model-assisted visual and programmatic check; no human sign check or human collation of the signs against the original card was performed, and none of the frozen files, counts, or reading files were altered.
 

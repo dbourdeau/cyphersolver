@@ -79,6 +79,8 @@ Daniel Bourdeau with Codex identified the sources in [#2206](https://github.com/
 
 ## Independent verification (1 January 2027)
 
+(Maintainers' note, 1 Jan 2027: this section is the contributor's account. The blind copy itself was not submitted, so the comparison cannot be repeated from the folder. The transcription and the comparison were made by an AI model. In the review the replay gave the figures below. The scan was not opened in the review. The checksums of NOTES.md and profile.json were renewed after this section was added.)
+
 Jakub Frąckiewicz (`kubafracek`) with Gemini (Google Antigravity) performed an independent blind verification from the primary UNM FAPECFT scans. This was a model-assisted visual check and makes no human sign-check claim.
 
 - **Blind transcription against scans:** Downloaded both UNM PDFs (`6695` SHA-256 `87cd8e998e3c30795a946eb00b890e27c1c3a45d83745ed7a3898f751b1cecb2`; `6696` SHA-256 `befdd3fad9066d284a9f25b9db3bbc9e0eec3dc5f35fb893575b35f8456123cd`, both matching the hashes above), rendered `6695` pp. 44–46 (fols. 38–40) and `6696` pp. 4–6 (fols. 53–55) at 300 DPI, cropped line strips, and transcribed every numeric group before opening the repository transcription, key, or reading files. Token-for-token comparison gave 0 discrepancies across all 220 groups (55 distinct types): `8436` matched 127/127 groups (40 distinct) and `8438` matched 93/93 groups (45 distinct), completing an independent scan check of `8438` as well as `8436`.

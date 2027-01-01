@@ -127,6 +127,9 @@ No person has checked the images, the reading or the translation.
 - [x] retry: all signs of the open words looked at again on the enlarged image.
 
 ## Independent verification (1 January 2027)
+
+(Maintainers' note, 1 Jan 2027: this section is the contributor's account. The blind copy itself was not submitted, so the comparison cannot be repeated from the folder. The transcription and the comparison were made by an AI model. In the review the scripts and a recount of key groups gave the figures below. The scan was not opened in the review.)
+
 Checked by Jakub Frąckiewicz (`kubafracek`) with Gemini (Google Antigravity). This is an AI-assisted check; no human sign check was performed.
 
 - **Blind visual transcription (primary scan):** All 77 book-cipher groups on image 6 of CEHM-Carso IX-1.2-8.142.1 (`IX-1.2-8.142.1.0006.jpg`) were cropped into line strips and transcribed blind before opening any repository transcription, key, reading, or notes file. Token-for-token comparison against `transcription_1864-07-26.txt` and `decryption_1864-07-26.tsv` gave 77/77 exact token matches and 17/17 exact word-grouping matches (0 discrepancies).

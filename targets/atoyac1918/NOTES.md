@@ -69,6 +69,8 @@ The statistical check covers both whole bodies under the same key. Its two skipp
 
 ## Independent verification (1 January 2027)
 
+(Maintainers' note, 1 Jan 2027: this section is the contributor's account. The blind copy itself was not submitted, so the comparison cannot be repeated from the folder. The transcription and the comparison were made by an AI model. In the review the replay gave the figures below and 15 of the 18 checksums agreed, as stated; those of NOTES.md, PRIOR_ART.md and profile.json were then renewed. The scan was not opened in the review.)
+
 Jakub Frąckiewicz (`kubafracek`) with Gemini (Google Antigravity) ran an independent blind verification from the primary CEHM scans before inspecting the repository transcriptions, key, readings, or notes. This is an AI-assisted verification; no human sign-by-sign check is claimed.
 
 - **Blind transcription vs. repository:** 271 of 271 cipher groups matched with 0 discrepancies across both outgoing telegrams: 162 of 162 in `gatica-transcription.txt` (`DLXXIII.2.41.41-41.0001.jpg`, 26 certain distinct groups plus `10?`) and 109 of 109 in `rodriguez-transcription.txt` (`DLXXIII.2.41.40-41.0001.jpg`, 23 distinct groups, 0 new groups). Clear datelines, addresses, closings, and the typed-over `[tachadura]` in Rodríguez match the scans with the documented spacing normalization.

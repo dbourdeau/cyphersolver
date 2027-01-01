@@ -25,6 +25,7 @@ On row 11, the final group reads `D H Q E A D L!` (`Ephraem!`). Its second sign 
 - C and M - read: C for the tall curve, b for the short one, M for the low right foot, u for the high foot. Checked: image, decode, transcription. The long marks formerly labelled c and s are now C.
 - R11, closing - read: REuIv DHQEADL!. Checked: image, decode, transcription. There is a small hook after R in R11.3, which stays unread because R and v have no second witness. In R11.4, H matches R1.2 sign 6 and the final mark matches the ordinary L (m) under the gray watermark stroke.
 - R4 marked a and R6 double bar - read: Ä and O. Checked: image, decode, transcription. The bar stands over a single a. The sign after the second a of the long word on R6 is ch.
+- R5.2, first sign - read: A; checked: image, decode, transcription; it has a tall crescent at the left that no other A of the card has (PR #5998), so it is probably a separate sign for sch. It occurs once, so the value has no second witness and *schon* stays a hole.
 
 ## Remaining gaps
 
@@ -46,6 +47,8 @@ On row 11, the final group reads `D H Q E A D L!` (`Ephraem!`). Its second sign 
 OpenAI GPT-6.3 Astra transcribed and recovered the key. Anthropic Claude Opus 5.5 made a separate transcription and challenged the reading. OpenAI Codex prepared the files and measured the b/t and d/u signs. Google Gemini 4 Neon inspected the row 11 closing crops against the other L and H signs and updated the transcription and replay. No human collation of the signs is claimed.
 
 ## Independent verification (1 January 2027)
+
+(Maintainers' note, 1 Jan 2027: this section is the contributor's account. The blind copy itself was not submitted, so the comparison cannot be repeated from the folder. The transcription and the comparison were made by an AI model. The comparison was made with a copy of this folder from before 24 December 2026. The transcription has changed since: row 11 now ends REuIv DHQEADL!, as he reads it too, the b and t forms are separate signs, and the count is 35 of 41 words, not 26. The figures of the last point below (26 of 41, 163 of 181, the scores) are those of the older copy. In the review rows 5 and 11 were looked at in the same scan, not blind: both of his readings of row 11 agree with the present text, and the first sign of *schon* is a form of its own.)
 
 An independent blind visual check of the primary HCPortal scan (`cpc_1902-11-29_DE_Berlin_DE_Berlin__pic.jpg`, 3410×2265) was run for Jakub Frąckiewicz (`kubafracek`) with Gemini (Google Antigravity). All eleven lines were transcribed from cropped line strips before opening the repository transcription, key, decryption, reading or notes. No person collated the signs against the original, and no human sign check is claimed.
 

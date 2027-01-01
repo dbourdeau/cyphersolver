@@ -151,7 +151,8 @@
     "method_basis": "An initial German sign key was inferred from the cipher rows and compared with a ciphertext-only annealing search.",
     "key": "partial",
     "verification": [
-      "statistical test"
+      "statistical test",
+      "independent verification"
     ],
     "provenance": "contributed",
     "credits": [
@@ -165,7 +166,8 @@
         "role": "transcription",
         "note": "Earlier transcription and solver attempt, with the gegen guess.",
         "source": "https://github.com/JOPPA5/hcsolve/blob/48e850e25723f701fed87fd7fec1f8c95861aee6/ciphers/hcp-903/NOTES.md"
-      }
+      },
+      {"who": "kubafracek", "role": "verification", "date": "2027-01-01", "source": "https://github.com/dbourdeau/cyphersolver/pull/5998", "note": "Blind transcription of the eleven lines, compared with an older copy of the folder (Gemini, Google Antigravity); as reported, the blind copy is not in the repository. No person checked the signs. Reads the closing name as DHQEADL, as the folder now has it."}
     ],
     "key_file": "key.json",
     "gaps": [

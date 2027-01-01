@@ -16,7 +16,7 @@
    "cleartext_in_document": "interspersed",
    "length": {
     "tokens": 144,
-    "distinct": 54,
+    "distinct": 55,
     "unit": "code groups",
     "measured": true,
     "file": "telegrams/5784/transcription.txt"
@@ -182,7 +182,8 @@
   "fraction_read_source": "16 of 26 cipher words exact under the table, 10 holes, counted by replay.py from the word audit after reverting sign 85 in 'ciento' to 19 (cjento) on 24 Dec 2026 (each word once; a bracketed word is a hole).",
   "verification": [
    "key confirms",
-   "matched control"
+   "matched control",
+   "independent verification"
   ],
   "key_evidence": "The four row starts were fitted to the training signs of 5784 alone (87 signs, first transcription); RDTU led the next row starts by 8 nats and the 58 reserved signs scored 0 of 199 shuffles. 00 has no value. The fit was made before the 15 Dec re-read, under which the unchanged table gives a continuous Spanish strength return.",
   "provenance": "contributed",
@@ -192,7 +193,8 @@
     "role": "solution",
     "date": "2026-12-11",
     "note": "Craig Vander Galien directed the AI-assisted transcriptions, readings and translations."
-   }
+   },
+   {"who": "kubafracek", "role": "verification", "date": "2027-01-01", "source": "https://github.com/dbourdeau/cyphersolver/pull/5988", "note": "Blind transcription of the 144 groups of 5784, 138 agree, and the six differences looked at again (Gemini, Google Antigravity); as reported, the blind copy is not in the repository. No person checked the signs. Found that the distinct count in the profile was out of date."}
   ],
   "texts": [
    {

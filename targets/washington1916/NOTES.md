@@ -103,6 +103,8 @@ sha256sum -c targets/washington1916/SHA256SUMS.txt
 
 ## Independent verification (1 January 2027)
 
+(Maintainers' note, 1 Jan 2027: this section is the contributor's account. The blind copy itself was not submitted, so the comparison cannot be repeated from the folder. The transcription and the comparison were made by an AI model. In the review the scripts gave the figures below. The scan was not opened in the review.)
+
 Independent verification performed by Jakub Frąckiewicz (`kubafracek`) with Gemini (Google Antigravity). This is an AI-assisted visual and computational check, not a human sign check; no person has independently audited the signs against the scan.
 
 - **Blind transcription:** The primary facsimile (UNM FAPECFT item 502, PDF p. 48) was downloaded directly and rendered at 300 DPI and 600 DPI with PyMuPDF. Line strips of both cipher passages were transcribed blind before opening any repository transcription, key, reading, or notes. Token-for-token comparison against `transcription_5663.txt` gave an exact 95/95 match across all 19 five-letter groups (16 distinct letters, 0 discrepancies).

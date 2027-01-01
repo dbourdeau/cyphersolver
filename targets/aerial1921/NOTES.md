@@ -62,6 +62,8 @@ Bryce Adams, with Antigravity / Gemini, copied all 68 cipher letters from PDF p.
 
 ## Independent verification (1 January 2027)
 
+(Maintainers' note, 1 Jan 2027: this section is the contributor's account. The blind copy itself was not submitted, so the comparison cannot be repeated from the folder. The transcription and the comparison were made by an AI model. In the review the replay gave the figures below. The scan was not opened in the review.)
+
 Verified by Jakub Frąckiewicz (`kubafracek`) with Gemini (Google Antigravity). This is an AI-assisted blind verification against the primary archive scan and repository scripts, not a human sign check.
 
 - **Blind transcription:** Military Archives PDF `IE_MA_CP_05_02_01.pdf` p. 70 (archive no. LXX) was downloaded directly from the archive URL, rendered at 300 DPI, and transcribed visually from zoomed line and group crops before opening `transcription.txt`, `key.tsv`, `reading.md`, `decryption.txt`, or `NOTES.md`. The blind transcription matched `transcription.txt` on 68 of 68 letters (14 of 14 groups: 7 in L1, 7 in L2; 0 discrepancies). The struck-out overtyped group between `KKZVL` and `IKEDB` in L1, the trailing `%` after `PSDP` inside the closing quotation mark, the two four-letter groups (`IIVD`, `PSDP`), the dense `N` impressions (`YUNLD`, `NLKZK`, `ENLVN` twice, `RBTKN`), `L` in `YUNLD`, and the lighter `B`/`E` in `BEQYX` were all confirmed independently against typewriter exemplars on the same page.

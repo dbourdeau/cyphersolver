@@ -174,7 +174,8 @@
   ],
   "verification": [
    "matched control",
-   "historical consistency"
+   "historical consistency",
+   "independent verification"
   ],
   "provenance": "contributed",
   "key_file": "key.tsv",
@@ -196,7 +197,8 @@
     "role": "new cipher with solution",
     "note": "Andrew Beling, with AI agents: transcription, key, reading, translation, checks",
     "date": "2026-12-21"
-   }
+   },
+   {"who": "kubafracek", "role": "verification", "date": "2027-01-01", "source": "https://github.com/dbourdeau/cyphersolver/pull/5999", "note": "Blind transcription of the 77 groups and a second look at three overwritten ones (Gemini, Google Antigravity); as reported, the blind copy is not in the repository. No person checked the signs."}
   ],
   "texts": [
    {

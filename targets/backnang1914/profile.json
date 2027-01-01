@@ -34,7 +34,7 @@
     "by": "llm from images",
     "source": "https://onlinesammlung.museumsstiftung.de/detail/collection/bd45a681-5d47-4a13-982a-6bbd6509ba5f",
     "image_quality": "good",
-    "notes": "Read from the museum's IIIF image by the reading lane; the review re-read the disputed signs on the full IIIF image (komme, neun, the last line). Two overwritten signs after Ku are not legible; the last sign of und is cut off at the edge of the image."
+    "notes": "Read from the museum's IIIF image by the reading lane; the review re-read the disputed signs on the full IIIF image (komme, neun, the last line). Two overwritten signs after Ku are not legible."
    }
   }
  ],
@@ -59,7 +59,7 @@
   },
   "key_order": "partly alphabetical",
   "word_division": "none",
-  "notes": "116 sign positions: 72 digits (one of them struck out), 41 clear letters, 3 not legible. A museum card of the same kind (inv. 4.2019.873) uses a key with the values of 7 and 8 the other way round, so it is a different key."
+  "notes": "116 sign positions: 73 digits (one of them struck out), 41 clear letters, 2 not legible. A museum card of the same kind (inv. 4.2019.873) uses a key with the values of 7 and 8 the other way round, so it is a different key."
  },
  "conditions": {
   "prior_solution": {
@@ -120,7 +120,8 @@
    "result": "worked"
   },
   {"date": "2026-12-14", "kind": "verification", "what": "Second-reader blind transcription of lines 1-4 and decode with the published key (Brice Dudout, a maintainer, with Claude Opus 5.5 drafting, issue 2341): plaintext and all nine key values agree; three new remarks (cut-off d of line 1, looped s of line 2, ch against g) recorded as doubts; lines 5-9 not checked; 54 tokens in lines 1-4 here against 51 in the issue (counted from transcription.txt). Image not re-opened here.", "result": "worked", "technique": ["other"]},
-  {"date": "2027-01-01", "kind": "verification", "what": "Independent blind transcription of all 9 lines (116 sign positions) from the full 3000x1854 IIIF scan by Jakub Frąckiewicz (kubafracek) with Gemini (Google Antigravity; AI-assisted, no human sign check claimed): 112/116 exact token matches against transcription.txt; all 10 key values and the 25-word German message confirm; replay.py and docs/_replay.py --check reproduce 25/25 words and 72/72 digits. Full-frame 3x-4x zoom catches: L8 pos 16 d of und. is completely visible crossing the wavy divider (not cut off on the museum image); L2 pos 4 matches digit 0 rather than clear s; L5 pos 1 is capital K; L9 after K 5 shows two crowded 0-like ovals (0 0., Kuss) beneath the struck-out L8 sign, and L9 f touches L8 G rather than the card edge.", "result": "worked", "technique": ["other"]}
+  {"date": "2027-01-01", "kind": "verification", "what": "Independent blind transcription of all 9 lines (116 sign positions) from the full 3000x1854 IIIF scan by Jakub Frąckiewicz (kubafracek) with Gemini (Google Antigravity; AI-assisted, no human sign check claimed): 112/116 exact token matches against transcription.txt; all 10 key values and the 25-word German message confirm; replay.py and docs/_replay.py --check reproduce 25/25 words and 72/72 digits. Full-frame 3x-4x zoom catches: L8 pos 16 d of und. is completely visible crossing the wavy divider (not cut off on the museum image); L2 pos 4 matches digit 0 rather than clear s; L5 pos 1 is capital K; L9 after K 5 shows two crowded 0-like ovals (0 0., Kuss) beneath the struck-out L8 sign, and L9 f touches L8 G rather than the card edge.", "result": "worked", "technique": ["other"]},
+  {"date": "2027-01-01", "kind": "verification", "what": "Review of PR #5996 (Claude, for the maintainers; not blind): the four places looked up on the full 3000x1854 scan. The d of und is whole, line 2 sign 4 is 0, line 5 begins with a capital K; transcription, decryption and reading corrected: 73 digits, 24 of 25 words with nothing supplied. The signs after Ku stay unread.", "result": "worked"}
  ],
  "outcome": {
   "validation": {
@@ -135,13 +136,14 @@
    "transcription",
    "key recovered"
   ],
-  "fraction_read": 0.92,
+  "fraction_read": 0.96,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "replay.py over reading.md: 25 words (the struck-out ob not counted), 23 read with nothing supplied; un[d] and Ku[ß] have a supplied letter.",
+  "fraction_read_source": "replay.py over reading.md: 25 words (the struck-out ob not counted), 24 read with nothing supplied; Ku[ß] has a supplied letter.",
   "verification": [
    "key confirms",
-   "statistical test"
+   "statistical test",
+   "independent verification"
   ],
   "provenance": "contributed",
   "key_file": "key.json",
@@ -157,7 +159,8 @@
     "role": "identification",
     "note": "Catalogued the card (catalogue 5463) from the museum's online collection."
    },
-   {"who": "dudout", "role": "verification", "date": "2026-12-14", "source": "https://github.com/dbourdeau/cyphersolver/issues/2341", "note": "Blind transcription of lines 1-4 and decode with the published key (Claude Opus 5.5 drafting for Brice Dudout); plaintext and all nine key values agree; lines 5-9 not checked. No person's sign-by-sign reading of the scan is claimed beyond the plate-free remarks."}
+   {"who": "dudout", "role": "verification", "date": "2026-12-14", "source": "https://github.com/dbourdeau/cyphersolver/issues/2341", "note": "Blind transcription of lines 1-4 and decode with the published key (Claude Opus 5.5 drafting for Brice Dudout); plaintext and all nine key values agree; lines 5-9 not checked. No person's sign-by-sign reading of the scan is claimed beyond the plate-free remarks."},
+   {"who": "kubafracek", "role": "verification", "date": "2027-01-01", "source": "https://github.com/dbourdeau/cyphersolver/pull/5996", "note": "Blind transcription of all nine lines from the full scan (Gemini, Google Antigravity); as reported, the blind copy is not in the repository. No person checked the signs. Found that the d of und is whole, and the 0 of Ludwigsburg."}
   ],
   "texts": [
    {
@@ -170,19 +173,19 @@
     "reading": "reading.md",
     "translation": "translation.md",
     "summary": "Adolf is going to Ludwigsburg and will come on the nine o'clock train that evening; Pauline is to come, and be sure to; everything else by word of mouth.",
-    "note": "25 words, 23 read; un[d] and Ku[ß] have a supplied letter.",
+    "note": "25 words, 24 read; Ku[ß] has a supplied letter.",
     "reading_review": {
       "grade": "A",
       "by": "PR review of #1980 (AI agent, for the maintainers); not a person",
       "date": "2026-12-12",
       "reader_kind": "model",
       "independent": true,
-      "note": "Read the nine lines against the museum IIIF image; the key (digits 1-5 vowels, 6 7 8 9 0 = l n m r s) holds on every sign and the German reads as a coherent message. Holes: only the overwritten Ku[ß] and the cut-off un[d]."
+      "note": "Read the nine lines against the museum IIIF image; the key (digits 1-5 vowels, 6 7 8 9 0 = l n m r s) holds on every sign and the German reads as a coherent message. Holes then: the overwritten Ku[ß] and un[d]; the d was found on the full scan on 1 Jan 2027."
     },
     "floor_used": true,
     "cipher_words": 25,
-    "holes": 2,
-    "read_share": 0.92
+    "holes": 1,
+    "read_share": 0.96
    }
   ],
   "gaps": [
@@ -190,11 +193,6 @@
     "item": "Ku[ß]: the sign or signs after Ku",
     "blocker": "illegible",
     "detail": "written over on the card; the word is Kuß from the formula Gruß und Kuß."
-   },
-   {
-    "item": "un[d]: the last sign",
-    "blocker": "needs-physical-access",
-    "detail": "cut off at the edge of the museum's image; the card itself may show it."
    }
   ],
   "parts": [
