@@ -28,9 +28,9 @@ New values, all in `key.tsv` with their evidence:
 - seen in this letter only, so counted as holes: `nh` *el*, `tu` *conde*, `tul` *esguizaro*, `mum` *hasta aqui*, `tir` *ofendido*, `48` with a bar *si no*.
 - The codes stand in alphabetical order when they are sorted by the last letter and then by the first (Dudout's idea): *vor* orden, *vur* otro, *xor* para, *xur* para que, *Zer* parte.
 
-Two points against the sheet:
+Two open points:
 
-- **The sign 6.** In `procurareis`, `teneis`, `aveis` it is *i*. In "Umena" it must be *u*, and the sheet has 6 = *u*. Two different signs may be written "6" in the copy. Only the image can settle it. "Umena" is a hole in the count.
+- **The sign 6.** In `procurareis`, `teneis`, `aveis` it is *i*. That is the value on the sheet as copied in `../NOTES.md`, section 5 (i = y/6). In "Umena" it must be *u*, which is the value in Tomokiyo's table (u = a/6). Two different signs may be written "6" in the copy. Only the image can settle it. "Umena" is a hole in the count.
 - **`hor`.** The sheet has *dicho*; the contributor reads *mismo*. It is a hole.
 
 ## Counting
