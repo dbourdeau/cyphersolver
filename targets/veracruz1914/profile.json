@@ -113,10 +113,11 @@
   ],
   "models": [
    "unknown (the contributor's AI model is not named in PR #2592)",
-   "Anthropic Claude Opus 5.5 (maintainers' review and intake)"
+   "Anthropic Claude Opus 5.5 (maintainers' review and intake)",
+   "Google Gemini in Antigravity (independent blind verification, 1 Jan 2027)"
   ],
   "first_date": "2026-12-17",
-  "last_date": "2026-12-17"
+  "last_date": "2027-01-01"
  },
  "solution": [
   {
@@ -171,7 +172,16 @@
    "what": "Readings made from the decryptions into sentences, cipher in ⟦⟧, with the corrections marked: Clave nº 99 16 of 19 cipher words (holes [..]pla[..], d[o]s, [..]), the presidential table 26 of 32 (tuviero[n], ca[ba]llería, m[u]ertos, [..]pla[..], colu[m]na, [..]). Both under 40 cipher words with more than two holes: read in part, not read by the floor.",
    "result": "partial"
   },
-  {"date": "2026-12-17", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 231 tokens, 85 types, es-modern order 4: reading -2.078 per letter; random keys -4.654 (z 6.8); key annealed onto shuffled ciphertext best -2.062 (mean -2.095, z 0.5); annealer on the real text -1.866. Verdict: underdetermined.", "result": "partial"}
+  {"date": "2026-12-17", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 231 tokens, 85 types, es-modern order 4: reading -2.078 per letter; random keys -4.654 (z 6.8); key annealed onto shuffled ciphertext best -2.062 (mean -2.095, z 0.5); annealer on the real text -1.866. Verdict: underdetermined.", "result": "partial"},
+  {
+   "date": "2027-01-01",
+   "kind": "verification",
+   "technique": [
+    "manual reconstruction"
+   ],
+   "what": "Independent blind verification from all six native CEHM scans (1503x2056): clave99 82/82 exact, huerta 153/155 primary exact (154/155 within blind alternatives; combined 235/237). 3x zooms confirmed 74 (p1), intake corrections 151 and 154 (p1), struck/blotted groups, and flagged huerta p2 L7.2 as visibly reading 41 (likely dropped '1' slip for 141). Re-ran replay.py (42/51 sure), docs/_replay.py veracruz1914 (result: reproduces), and verify_rosetta.py (79/82 and 152/155), all exit 0.",
+   "result": "worked"
+  }
  ],
  "outcome": {"validation": {"date": "2026-12-17", "model": "es-modern", "file": "validation.tsv", "tokens": 231, "types": 85, "tokens_per_type": 2.72, "score": -2.078, "nulls": {"random keys": {"n": 200, "mean": -4.654, "sd": 0.377, "max": -3.714, "z": 6.8, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -2.095, "sd": 0.032, "max": -2.062, "z": 0.5, "p": 0.5714}}, "power": -1.866, "verdict": "underdetermined", "notes": "claimed per-occurrence score -2.078; polyphony 0.0; 41 unread tokens left out; annealer on the real text from random keys reached -1.866"}, 
   "class": "read in part",
@@ -192,7 +202,7 @@
    "total": 91,
    "tokens_open": 6
   },
-  "verification": ["key confirms", "historical consistency"],
+  "verification": ["key confirms", "historical consistency", "independent verification"],
   "key_evidence": "A parallel clear text: the two telegrams carry the same report, and each table's values come from the words the other leaves in clear. The values recur consistently (Huerta 141 = n in 7 words, 48 = r in 12; Clave 99 51 = a in 7), and Clave nº 99 has the alphabetical consonant block of the Clave nº 109 family (rubio1913).",
   "provenance": "contributed",
   "gaps": [
@@ -226,6 +236,12 @@
     "note": "both telegrams, six pages; two figures changed and three struck or blotted groups added on the scans by the intake",
     "date": "2026-12-17",
     "source": "https://github.com/dbourdeau/cyphersolver/pull/2592"
+   },
+   {
+    "who": "kubafracek",
+    "role": "verification",
+    "date": "2027-01-01",
+    "note": "Independent blind verification of all six CEHM scans (clave99 82/82, huerta 153/155 exact and 154/155 incl. blind alts), 3x zooms (confirming 74, 151, 154; flagging p2 41 vs 141), and replay/rosetta re-runs (with Gemini in Antigravity)."
    }
   ],
   "texts": [

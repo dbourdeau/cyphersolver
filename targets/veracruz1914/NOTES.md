@@ -141,3 +141,23 @@ cd targets/veracruz1914/pr2592 && python scripts/verify_rosetta.py   # the contr
 agp1p7 (Feng-Yi (Hamilton) Wang), with an AI model: the pairing, both tables, both transcriptions and decryptions
 (PR #2592). Maintainers' review and intake (AI agents, Anthropic Claude Opus 5.5): checks of the scans, the counts, the
 sibling test and this write-up. No person has checked the scans.
+
+## Independent verification (1 January 2027)
+
+Performed an independent blind verification directly from all six native CEHM-Carso scans (`1503×2056` each):
+- `DLXXIII.2.41.1-41` (`clave99`): p. 1 (`1cce76121bb20fcd3799625ec4de5080cb50bdc7d532d7266efe10118003f53e`), p. 2 (`d8cee43be0d41e936a2415fdb3d1f95654e47648588670ea2bc52b2eb1c8f46b`), p. 3 (`7024a4cc467df8ab427d711c71e806e13d165bbec9881df365aea3485b63eaf2`)
+- `DLXXIII.2.41.19-41` (`huerta`): p. 1 (`05183c4c7492b11d328720f91a22007b070d7fffbb4e21c02ec9bca4bf455d47`), p. 2 (`3597e1178dd9bff50eb4325c7300bdb0e87a7ea85f4d1801a4a7c102b6a53800`), p. 3 (`0da49a58856f44e536d34fd1561000c5cda8ae3e7ecc74b63c504c2952d683ee`)
+
+Generated contrast-enhanced pencil crops of all six pages, froze `blind_transcription.txt` before opening any repository transcription, key, or reading file, and left all existing contributor files untouched.
+
+- **Cipher transcription (`235/237` primary exact; `236/237` within blind alternatives):**
+  - **`clave99` (`2.41.1-41`, 3 pages):** **`82/82` exact match (`100.0%`)**, `0` discrepancies.
+  - **`huerta` (`2.41.19-41`, 3 pages):** **`153/155` primary exact (`98.7%`)**, `154/155` within blind alternatives (`99.4%`). Only two differences:
+    - `p1 L2.3` (`Veracruz`): repo **`74`** vs. blind `14[74]` — 3× zoom confirms **`74`** (short horizontal top bar + downstroke).
+    - `p2 L7.2` (`Fuerzas 51-141-51-117-56`): repo **`141`** vs. blind **`41`** — **flagged palaeographic finding:** at 3× contrast-enhanced zoom, the sheet visibly shows `-51-41-51-117-56` with **no distinct leading `1` stroke** after the horizontal dash (the second `51` is also overwritten). While context and the parallel text clearly intend `141` (`n` in `enemigo`), the written figure reads `41` (apparent dropped `1` slip by the writer, analogous to `151` and `154` on p. 1).
+- **Intake corrections independently confirmed:** My blind reading independently read **`151`** (`huerta` p. 1, `tuviero[n]`) and **`154`** (`huerta` p. 1, `ca[ba]llería`), and 3× zooms confirmed both clearly, validating the intake's correction of PR #2592 (`141`/`153`). All three struck/blotted groups (`{struck}` on p. 1 after `102-48`, struck `128` on p. 2 before `113`, `{blot}` on p. 3 before `98`) are visually confirmed.
+- **Replay & Rosetta script re-runs (`python -B`):**
+  - `targets/veracruz1914/replay.py`: exit `0` — `clave99 82 groups, 16 of 19 cipher words, holes = 3 ['[..]pla[..]', 'd[o]s', '[..]']`; `huerta 155 groups, 26 of 32 cipher words, holes = 6 ['tuviero[n]', 'ca[ba]llería', 'm[u]ertos', '[..]pla[..]', 'colu[m]na', '[..]']`; `42/51 sure`.
+  - `docs/_replay.py veracruz1914`: exit `0` — `49` words: `44` exact (`89.8%`), `5` marked, `0` unmarked, `6` open codes; `231` units: `228` exact (`98.7%`), `3` marked, `0` unmarked, `6` open codes; `result: reproduces (every difference marked)` (`replay.json` / `replay.tsv` restored after running).
+  - `targets/veracruz1914/pr2592/scripts/verify_rosetta.py`: exit `0` — `Clave nº 99 key entries: 39 | 79/82 (96.3%) | open=[8, 95, 106]`; `Huerta 1914 key entries: 46 | 152/155 (98.1%) | open=[33, 58, 79]`.
+- **Verdict:** **Independently verified.** Both parallel telegrams, `clave99` (`82/82`), `huerta` (`153/155` primary exact, `154/155` incl. blind alts; flagging p. 2 `41` vs `141` as a likely dropped-`1` slip), intake corrections `151`/`154`, all struck/blotted groups, `replay.py`, `docs/_replay.py`, and `verify_rosetta.py` check out cleanly.
