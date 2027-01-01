@@ -12,7 +12,7 @@
    "country": "Mexico",
    "route": "Miguel Camargo Ibáñez (Ocampo) -> Gen. José María de la Vega (Chihuahua)",
    "places": {
-    "from": "Ocampo",
+    "from": "Ocampo (Chihuahua)",
     "to": "Chihuahua"
    },
    "language": "Spanish",
@@ -125,6 +125,12 @@
    "kind": "literature search",
    "what": "George Lasry's requests of 31 December 2026 (research/ww1ciphers_lasry_2026-12-31/requests.md): 1 record(s) of this target copied into ww1ciphers_lasry.md with their credit lines and measured against our own decryption where we have one.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "verification",
+   "what": "The numbers with a slip were looked at again on the scan by an AI model; all are as transcribed.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -161,12 +167,17 @@
   ],
   "gaps": [
    {
+    "item": "telegrama, que, han, veinticinco, contacto, toda",
+    "blocker": "needs-physical-access",
+    "detail": "Wrong numbers clear on the received form, or numbers that do not fit the table; only the sender's copy could explain them."
+   },
+   {
     "item": "24, 30, 33 (once each)",
     "blocker": "too-short",
     "detail": "Values from one word each, given after the measurement."
    }
   ],
-  "notes": "Until 31 December 2026: Decoded, not read: no reading_review. Our count: 39 of 39 cipher words sure (words with one wrong number are counted sure and listed), 0 probable, 0 open.",
+  "notes": "Until 31 December 2026: decoded, not read.",
   "fraction_read": 0.846,
   "fraction_read_unit": "words",
   "fraction_read_method": "measured",
@@ -180,7 +191,7 @@
     "decryption": "texts/decryption_14710-5.txt",
     "reading": "ww1ciphers_lasry_texts/14710-5_reading.md",
     "language": "es",
-    "summary": "He acknowledges the warning of a rising planned for the 25th in Guerrero, Bravos and Sonora. 39 of 39 cipher words sure (34 without a slip).",
+    "summary": "He acknowledges the warning of a rising planned for the 25th in Guerrero, Bravos and Sonora. 33 of 39 cipher words come out of the regular table as the form spells them.",
     "translation": "ww1ciphers_lasry_texts/14710-5_translation.md",
     "state": "read in part",
     "cipher_words": 39,
@@ -196,6 +207,7 @@
      "note": "Read as sentences: George Lasry's text with every word that our decryption does not give letter for letter in brackets; 33 of 39 stand. The sense holds around the holes."
     }
    }
-  ]
+  ],
+  "key_evidence": "A page of 40 numbers kept aside and decoded with the frozen key: word coverage 0.825, best of 200 shuffled keys 0.550. This missed the margin set in advance (+0.275 against +0.30)."
  }
 }

@@ -119,6 +119,12 @@
       "kind": "literature search",
       "what": "George Lasry's requests of 31 December 2026 (research/ww1ciphers_lasry_2026-12-31/requests.md): 1 record(s) of this target copied into ww1ciphers_lasry.md with their credit lines and measured against our own decryption where we have one.",
       "result": "worked"
+    },
+    {
+      "date": "2026-12-31",
+      "kind": "sibling key",
+      "what": "Recorded here: the order found on this telegram was applied unchanged to SALAMBO 737 of 14 December 1920 (targets/kopp1920no737, 533 letters, 35 of 87 words exact).",
+      "result": "worked"
     }
   ],
   "outcome": {
@@ -127,7 +133,7 @@
     "method": "key recovered from ciphertext-only",
     "method_basis": "A Russian transliteration model fitted the full 15-column order to all 155 cipher letters without a crib. The fit used the manuscript stream as transcribed. The provisional edition preserves open names and a supplied preposition.",
     "key_file": "key.json",
-    "key_evidence": "The whole wire round-trips under the recovered order. Its score exceeds all 39 selected-width shuffled refits and the independent image pass confirms the input. The recorded comparison is conditional on the same message and selected width.",
+    "key_evidence": "The same order, unchanged, gives damaged Russian on a second telegram with key number 75, SALAMBO 737 of 14 December 1920 (targets/kopp1920no737, 35 of 87 words whole): none of 5,000 random orders scored as well there.",
     "contribution": [
       "transcription",
       "key recovered"
@@ -178,14 +184,14 @@
     ],
     "gaps": [
       {
-        "item": "Named parties and office",
-        "blocker": "workable",
-        "detail": "KWASJK stays open. Главтекстиль is a repair of GLAVTEKSTITW. The role and identity of the person addressed as BAIERU are uncertain."
+        "item": "KWASJK, GLAVTEKSTITW, STCP and the missing preposition",
+        "blocker": "needs-physical-access",
+        "detail": "Clear in the one Polish copy; a second reception or the Moscow file copy is needed."
       },
       {
-        "item": "Independent witness and serial function",
-        "blocker": "workable",
-        "detail": "The text spells 274 and names Lezhava. The exact clear original, the function of that inner number and reuse of the column order remain open."
+        "item": "who Baier or Bayer is; what the number 274 counts",
+        "blocker": "needs-physical-access",
+        "detail": "The telegram does not say."
       }
     ],
     "texts": [

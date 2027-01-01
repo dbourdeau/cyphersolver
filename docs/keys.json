@@ -1,5 +1,8 @@
 {
  "keys": [
+  {"id": "k-camargo1908", "label": "Cipher of Captain Camargo Ibáñez, 1908", "kind": "rebuilt here", "by": "Brice Dudout, with Claude agents", "year": 1908, "note": "Two-figure numbers in a table of three rows and ten columns; four numbers outside it. targets/camargo1908/key.tsv."},
+  {"id": "k-salambo75", "label": "SALAMBO key 75: 15-column order, November-December 1920", "kind": "rebuilt here", "by": "Andrew Beling, with AI agents", "year": 1920, "note": "Recovered on dispatch 7796 and applied unchanged to no. 737 of 14 December 1920; targets/lezhava1920no7796/key.json."},
+  {"id": "k-sudan1913", "label": "Letter pairs of Phipps and Slatin, telegram 499, 1913", "kind": "rebuilt here", "by": "Andrew Beling, with AI agents", "year": 1913, "note": "Thirteen pairs, from the clear copy of the same telegram. targets/sudan1913/key.tsv."},
   {"id": "k-escandon1910", "label": "Key of Porfirio Díaz and Pablo Escandón, 1910", "kind": "rebuilt here", "by": "Brice Dudout (with AI agents)", "year": 1910, "note": "70 numbers for letters, three to a letter. targets/escandon1910/key.tsv."},
   {"id": "k-sardaneta1910", "label": "Key of Porfirio Díaz and Enrique Sardaneta, 1910", "kind": "rebuilt here", "by": "Brice Dudout (with AI agents)", "year": 1910, "note": "49 numbers for 22 letters, three to a letter. targets/sardaneta1910/key.tsv."},
   {"id": "k-bergh1572", "label": "Willem van den Bergh to Orange: two alphabets by turns, 1572", "kind": "rebuilt here", "by": "Jacob Houtrouw (with an AI agent)", "year": 1572, "note": "targets/bergh1572/key.tsv."},
@@ -9279,7 +9282,7 @@
    "kind": "rebuilt here",
    "by": "Andrew Beling, with AI agents",
    "year": 1913,
-   "note": "Two reciprocal tables rebuilt from cipher telegrams with clear copies in the same file (targets/sudan1913, targets/sudan1913no286; not yet written up). Pairs in targets/sudan1914/source/may-keys.tsv."
+   "note": "Two reciprocal tables rebuilt from cipher telegrams with clear copies in the same file (targets/sudan1913, targets/sudan1913no286; sudan1913 is written up, with its own key record; sudan1913no286 is not yet). Pairs in targets/sudan1914/source/may-keys.tsv."
   },
   {
    "id": "k-sirdar1909",
@@ -11140,6 +11143,9 @@
   }
  ],
  "links": [
+  {"key": "k-camargo1908", "target": "camargo1908", "how": "rebuilt from", "note": "One telegram, 33 of 39 cipher words; the held-out test missed its mark."},
+  {"key": "k-salambo75", "target": "lezhava1920no7796", "how": "rebuilt from", "note": "From the ciphertext alone; 20 of 24 words."},
+  {"key": "k-sudan1913", "target": "sudan1913", "how": "rebuilt from", "note": "From the clear copy; 22 of 24 cipher words by the key alone."},
   {"key": "k-escandon1910", "target": "aznar1910", "how": "rebuilt from", "note": "Governor Pablo Escandón, 2 Jul to 23 Nov 1910; 110 of 116 words."},
   {"key": "k-sardaneta1910", "target": "aznar1910", "how": "rebuilt from", "note": "Lt. Col. Enrique Sardaneta, 9 Jun and 25 Nov 1910; 32 of 32 words."},
   {"key": "k-bergh1572", "target": "bergh1572", "how": "rebuilt from", "note": "19 September 1572; 111 of 116 words."},
@@ -19106,6 +19112,9 @@
   }
  ],
  "source_links": [
+  {"source": "s-cyphersolver", "key": "k-camargo1908"},
+  {"source": "s-cyphersolver", "key": "k-salambo75"},
+  {"source": "s-cyphersolver", "key": "k-sudan1913"},
   {"source": "s-cyphersolver", "key": "k-escandon1910"},
   {"source": "s-cyphersolver", "key": "k-sardaneta1910"},
   {"source": "s-cyphersolver", "key": "k-bergh1572"},

@@ -14,6 +14,14 @@
    ],
    "rows": [
     {
+     "target": "**Lezhava (Moscow) → Viktor Kopp (Berlin)**, SALAMBO dispatch 7796, signed Chicherin, CAW-WBH I.301.8.660/6, PDF p. 133 (catalogue 6703; Andrew Beling with AI agents)",
+     "date": "3 November 1920",
+     "landed": "12 Dec 2026",
+     "extent": "partial (20 of 24 words)",
+     "result": "**Key recovered from ciphertext-only**: a transposition of 15 columns, 155 letters; 1.64 per letter against at most 0.20 for 39 shuffled texts at the same width. The same order, unchanged, gives damaged Russian (35 of 87 words whole) on SALAMBO 737 of 14 December 1920 (`targets/kopp1920no737`). Lezhava asks by 10 November how the order with Baier or Bayer stands; the situation is critical. George Lasry reads the damaged word as dyes. Open: four words and who Baier is. Catalogue 6703 removed.",
+     "where": "[`targets/lezhava1920no7796/`](targets/lezhava1920no7796/) · [write-up](https://cyphersolver.com/lezhava1920no7796.html)"
+    },
+    {
      "target": "**Maj. Gen. Simon B. Buckner (Loudon) → Brig. Gen. John W. Frazer (Cumberland Gap)**, two telegrams, NARA RG 109, Ch. II, vol. 235 (not in the catalogue; contributed by Andrew Beling, PR #5340)",
      "date": "30 Aug 1863",
      "landed": "31 Dec 2026",
@@ -7995,6 +8003,22 @@
     "Where"
    ],
    "rows": [
+    {
+     "target": "**Phipps (Khartoum) → Slatin (Cairo)**, telegram 499, Durham University Library, Abbas Hilmi II papers, HIL/65/157–160 (not in the catalogue; Andrew Beling with AI agents)",
+     "date": "12 May 1913",
+     "landed": "12 Dec 2026",
+     "extent": "complete (24 of 24 cipher words: 22 by the key, 2 by the clear copy)",
+     "result": "**Key recovered based on adjacent plaintext**: thirteen letter pairs from the clerk's clear copy of the same telegram (HIL/65/159–160). Twelve pairs fixed on the third passage match 63 of 66 letters of the other two (best of 2,000 random keys 31). Postings in the Sudan: Tokar, Dongola, the Red Sea, Talodi. Open: a few extra letters at the edges of the passages.",
+     "where": "[`targets/sudan1913/`](targets/sudan1913/) · [write-up](https://cyphersolver.com/sudan1913.html)"
+    },
+    {
+     "target": "**Captain Miguel Camargo Ibáñez (Ocampo) → General José María de la Vega, 2nd Military Zone, Chihuahua**, cipher telegram, SEDENA XI/481.4/14710, PDF pp. 5–7 (catalogue 11491; Brice Dudout with Claude agents, PR #3335)",
+     "date": "17 June 1908",
+     "landed": "22 Dec 2026",
+     "extent": "partial (33 of 39 cipher words)",
+     "result": "**Key recovered based on adjacent plaintext**: a computer search on two of the three forms with the clear words as context, then by hand; two-figure numbers in a table of three rows. The held-out third form scored 0.825 (best of 200 shuffled keys 0.550) and missed the margin set in advance, +0.275 against +0.30. George Lasry confirmed the reading. A rising planned for the 25th in Guerrero, Bravos and Sonora. Open: six words with a wrong number or a number that does not fit the table. Catalogue 11491 removed.",
+     "where": "[`targets/camargo1908/`](targets/camargo1908/) · [write-up](https://cyphersolver.com/camargo1908.html)"
+    },
     {
      "target": "**General José G. Carbó (Mazatlán) → the Minister of War**, telegram, AHSEDENA XI/481.4/10893, PDF pp. 59–60 (not in the catalogue; contributed by tox5tox5, issue #5688)",
      "date": "31 Jul 1883",
