@@ -22,7 +22,7 @@
         "location": [
           "separate folio"
         ],
-        "source": "Contemporaneous handwritten pencil decipherment on PDF p. 14 of CM_CFCE_0020_7107, directly following the red-typed cipher telegram on p. 13 (duplicate checked copy on p. 15)."
+        "source": "Contemporaneous handwritten pencil decipherment on PDF p. 14 of CM_CFCE_0020_7107, directly following the red-typed cipher telegram on p. 13 (duplicate checked copy on p. 15). Full diplomatic transcription in period_decipherment_no937_p14.txt."
       },
       "length": {
         "tokens": 208,
@@ -127,48 +127,16 @@
       "what": "Verified mechanical replay via docs/_replay.py --check (0 unmarked, 0 dropped), statistical validation via docs/_validate.py, and readability via docs/_check_reading.py. Confirmed separate key from catalogue 11464+11465.",
       "result": "worked"
     },
+    {"date": "2027-01-01", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 208 tokens, 24 types, es-modern order 4: reading -2.443 per letter; random keys -7.303 (z 6.3); key annealed onto shuffled ciphertext best -3.615 (mean -3.792, z 10.7); annealer on the real text -2.412. Verdict: pass.", "result": "worked"},
     {
       "date": "2027-01-01",
       "kind": "verification",
-      "technique": [
-        "statistical test",
-        "language-model scoring"
-      ],
-      "what": "Statistical validation (docs/_validate.py): 208 tokens, 24 types, es-modern order 4: reading -2.443 per letter; random keys -7.303 (z 6.3); key annealed onto shuffled ciphertext best -3.615 (mean -3.792, z 10.7); annealer on the real text -2.412. Verdict: pass.",
+      "what": "Post-merge 8x/12x blue-channel graphite audit of PDF p. 14 pencil decipherment (period_decipherment_no937_p14.txt): Herrera (He / rrera), forma, and que stand whole (+3 -> 31/34 = 0.912 confirmed whole alongside 28/34 = 0.824 exact by key.tsv); Lgañ ([struck: Lgañ] Lgañ), co[ll/lch]sion (for comisión), and in melsamente (for inmensamente) stay holes. Bracketed repairs kept in reading.md so replay.py reproduces 0 unmarked, 0 dropped.",
       "result": "worked"
     }
   ],
   "outcome": {
-    "validation": {
-      "date": "2027-01-01",
-      "model": "es-modern",
-      "file": "validation.tsv",
-      "tokens": 208,
-      "types": 24,
-      "tokens_per_type": 8.67,
-      "score": -2.443,
-      "nulls": {
-        "random keys": {
-          "n": 200,
-          "mean": -7.303,
-          "sd": 0.767,
-          "max": -5.175,
-          "z": 6.3,
-          "p": 0.005
-        },
-        "shuffled refit": {
-          "n": 6,
-          "mean": -3.792,
-          "sd": 0.126,
-          "max": -3.615,
-          "z": 10.7,
-          "p": 0.1429
-        }
-      },
-      "power": -2.412,
-      "verdict": "pass",
-      "notes": "claimed per-occurrence score -2.443; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -2.412"
-    },
+    "validation": {"date": "2027-01-01", "model": "es-modern", "file": "validation.tsv", "tokens": 208, "types": 24, "tokens_per_type": 8.67, "score": -2.443, "nulls": {"random keys": {"n": 200, "mean": -7.303, "sd": 0.767, "max": -5.175, "z": 6.3, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -3.792, "sd": 0.126, "max": -3.615, "z": 10.7, "p": 0.1429}}, "power": -2.412, "verdict": "pass", "notes": "claimed per-occurrence score -2.443; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -2.412"},
     "class": "read",
     "key": "recovered",
     "method": "key recovered based on adjacent plaintext",
@@ -181,13 +149,8 @@
     ],
     "fraction_read": 0.824,
     "fraction_read_method": "measured",
-    "fraction_read_source": "replay.py: 28 of 34 cipher words exact (0.824); 205 of 208 code groups exact (0.986)",
-    "verification": [
-      "contemporary decipherment",
-      "key confirms",
-      "matched control",
-      "statistical test"
-    ],
+    "fraction_read_source": "replay.py: 28 of 34 cipher words exact by key.tsv (0.824; 205 of 208 code groups exact, 0.986); 31 of 34 (0.912) confirmed whole by contemporaneous p. 14 pencil decipherment (period_decipherment_no937_p14.txt writes Herrera, forma, que whole; Lgañ, co[ll/lch]sion, and in melsamente stay holes)",
+    "verification": ["contemporary decipherment", "key confirms", "matched control", "statistical test"],
     "provenance": "contributed",
     "credits": [
       {
@@ -200,7 +163,14 @@
     "key_file": "key.tsv",
     "texts": [
       {
-        "doc": "no937", "reading_review": {"grade": "B", "by": "PR review of #5949 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2027-01-01", "note": "Read the whole decryption: connected Spanish, 28 of 34 cipher words exact, 6 repaired words plain. The period decipherment on p. 14 was not seen."},
+        "doc": "no937",
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #5949 (AI agent, for the maintainers); not a person",
+          "reader_kind": "model",
+          "date": "2027-01-01",
+          "note": "Read the whole decryption: connected Spanish, 28 of 34 cipher words exact, 6 repaired words plain. The period decipherment on p. 14 was not seen."
+        },
         "label": "No. 937, 27 December 1923: Vazquez to Calles",
         "transcription": "transcription.txt",
         "decryption": "decryption.txt",

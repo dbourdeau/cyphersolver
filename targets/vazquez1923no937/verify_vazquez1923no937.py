@@ -17,7 +17,7 @@ UNLOCKED = {"NOTES.md", "profile.json", "SHA256SUMS.txt"}
 TEXT_EXTS = {".py", ".md", ".txt", ".json", ".tsv"}
 PATH_RE = re.compile(r"[A-Za-z]:\\|/Users/|/home/")
 CODENAME_RE = re.compile(r"\b(?:helium|argon|neon|carbon|hydrogen|claude-opus|claude-fable)\b", re.I)
-BARE_HASH_RE = re.compile(r"(?<!PR )(?<!issue )(?<!Issue )" + chr(35) + r"\d+")
+BARE_HASH_RE = re.compile(r"(?<!PR )(?<!review of )(?<!issue )(?<!Issue )" + chr(35) + r"\d+")
 
 
 def sha256_lf(p: Path) -> str:
@@ -43,6 +43,8 @@ def main() -> int:
     errors: list[str] = []
 
     for p in HERE.rglob("*"):
+        if "__pycache__" in p.parts:
+            continue
         if p.is_file() and p.suffix.lower() not in TEXT_EXTS:
             errors.append(f"unexpected non-text file: {p.name}")
 
@@ -66,6 +68,9 @@ def main() -> int:
         for p in tracked_files():
             if p.name not in seen:
                 errors.append(f"tracked file missing from SHA256SUMS.txt: {p.name}")
+        for req in ("replay.json", "replay.tsv"):
+            if req not in seen:
+                errors.append(f"required replay artifact missing from SHA256SUMS.txt: {req}")
 
     for p in sorted(HERE.iterdir()):
         if not p.is_file() or p.suffix.lower() not in TEXT_EXTS:
