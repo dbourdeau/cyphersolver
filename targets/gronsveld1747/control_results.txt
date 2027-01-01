@@ -1,0 +1,37 @@
+gronsveld1747 statistical permutation controls
+Seed: 20261229 | Trials per test: 500
+========================================================================
+
+1. HELD-OUT CROSS-DISPATCH PREDICTION (post-audit revised key_train.tsv -> 4 held-out texts)
+   Note: key_train.tsv and the held-out transcriptions were revised during the post-review
+   19-page ink re-audit after all clear copies had been read (not a pre-inspection blind run;
+   see NOTES.md for the earlier pre-audit frozen figures from commit 47fa881).
+   Training split: 1747oct28 Sheet 1, 1747dec23, 1747dec26
+   Held-out split: 1747oct28 Sheet 2, 1747dec12, 1747dec19, 1747dec28
+   Metric: 4-gram character cosine similarity + exact SequenceMatcher ratio against separate clear copy
+
+  [1747oct28_sheet2] (339 held-out tokens)
+    Revised key_train.tsv:  4-gram cos = 0.4181 | SeqMatcher = 0.4408
+    Shuffled letter key:    mean = 0.1705, sd = 0.0102, max = 0.2111, z = +24.27, p < 0.0020
+    Shuffled caret key:     mean = 0.2013, sd = 0.0322, max = 0.2983, z = +6.73, p < 0.0020
+    Jointly shuffled key:   mean = 0.0869, sd = 0.0296, max = 0.1933, z = +11.19, p < 0.0020
+  [1747dec12] (548 held-out tokens)
+    Revised key_train.tsv:  4-gram cos = 0.6777 | SeqMatcher = 0.7266
+    Shuffled letter key:    mean = 0.2958, sd = 0.0118, max = 0.3374, z = +32.43, p < 0.0020
+    Shuffled caret key:     mean = 0.3857, sd = 0.0284, max = 0.4650, z = +10.30, p < 0.0020
+    Jointly shuffled key:   mean = 0.1646, sd = 0.0323, max = 0.2664, z = +15.87, p < 0.0020
+  [1747dec19] (569 held-out tokens)
+    Revised key_train.tsv:  4-gram cos = 0.7123 | SeqMatcher = 0.7935
+    Shuffled letter key:    mean = 0.3837, sd = 0.0129, max = 0.4378, z = +25.49, p < 0.0020
+    Shuffled caret key:     mean = 0.4436, sd = 0.0328, max = 0.5391, z = +8.20, p < 0.0020
+    Jointly shuffled key:   mean = 0.2388, sd = 0.0403, max = 0.3689, z = +11.75, p < 0.0020
+  [1747dec28] (1317 held-out tokens)
+    Revised key_train.tsv:  4-gram cos = 0.6832 | SeqMatcher = 0.7478
+    Shuffled letter key:    mean = 0.3474, sd = 0.0120, max = 0.3895, z = +28.03, p < 0.0020
+    Shuffled caret key:     mean = 0.4002, sd = 0.0314, max = 0.4875, z = +9.01, p < 0.0020
+    Jointly shuffled key:   mean = 0.2524, sd = 0.0324, max = 0.3512, z = +13.31, p < 0.0020
+
+2. ONE-PART ALPHABETICAL MONOTONICITY TEST (key.tsv caret word list ^2..^733)
+  Entries tested: 278 caret word codes (^2..^733)
+  Real pairwise concordance: 0.9903 (38128/38503 ordered pairs)
+  Shuffled null (500 trials): mean = 0.5006, sd = 0.0200, max = 0.5660, z = +24.44, p < 0.0020
