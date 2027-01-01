@@ -5,11 +5,11 @@ machine text of 32,763 manuscripts, kept outside the repo in `C:\Users\dbour\com
 
 ## Finds so far
 
-`finds.json` holds five places that were not on our list, all in the vowel-to-next-consonant cipher, and a sixth entry that is a
-string of single letters in a printed Sidonius (Troyes 2471), in print since 1856 and with no explanation found. Of the five, four were checked on the
-page image; Le Mans 157 was seen in machine text only. Francais 344 had already been read by others. Latin 8307 was known as
-a gloss manuscript. Latin 10600 and Latin 16505: no earlier mention found, but the studies most likely to hold one have not
-been seen, so neither is called new.
+`finds.json` holds eleven entries. Ten are places in the vowel-to-next-consonant cipher; the eleventh is a string of single letters in a
+printed Sidonius (Troyes 2471), in print since 1856 and with no explanation found. All but Le Mans 157 (machine text only) were checked on
+the page image. Known before: Francais 344 (read by others), Berlin Phill. 1689 (Rose 1893), Latin 8307 (as a gloss manuscript). Latin 16505
+has the same sentence in clear. For Latin 10600, Saint-Omer 248 bis, Arras 890, Troyes 1182 and Le Puy 4 no earlier reading was found, but the
+studies most likely to hold one have not been seen, so none is called new.
 
 ## Steps
 
@@ -76,6 +76,10 @@ grade of the new lines is assumed to be "Good". Our reading differs from the CoM
 decipher. Known cases stand at the top (Latin 7299A, 7497, 6943, 16505, 15105, Francais 571). Five more, checked on the image, are in
 `finds.json`: Saint-Omer 248 bis (a note on 4 August 1413), Arras 890, Troyes 1182, Le Puy 4, and Berlin Phill. 1689 (solved by Rose in 1893).
 No earlier reading of the first four was found; the specialist literature on them has not been seen.
+Write-ups: `targets/saintomer1413` and `targets/vowelnotes` (Arras, Troyes, Le Puy, Latin 10600, Latin 16505).
+
+**Next (not started):** words with their syllables in reverse order, and number ciphers. Use `rank_runs.py` for anything longer than one line.
+Images: IRHT does not want bots, so open its pages singly in a browser; BnF's openapi.bnf.fr caps an image at 1,500 px high.
 
 Digits for vowels (1,577 rows): 1-5 read as a e i o u gives 16 common words, wrong orders 17 on average; nothing. The 18 acrostic pages: the
 clear ones are names or titles in plain letters.
