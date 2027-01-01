@@ -1,0 +1,3283 @@
+[
+ {
+  "id": "norse-runic",
+  "name": "Norse and runic Scandinavia",
+  "lat": 60.5,
+  "lon": 13,
+  "radius_km": 900,
+  "spans": [
+   {
+    "from": 400,
+    "to": 799,
+    "status": "barely",
+    "note": "The runic database was searched for cipher runes of every date; no example this early is recorded here, but each early text was not studied one by one."
+   },
+   {
+    "from": 800,
+    "to": 1100,
+    "status": "found",
+    "note": "Runestones and bones carry number runes and shifted runes, from the Rök stone to Vistena, Edeby and Sigtuna."
+   },
+   {
+    "from": 1101,
+    "to": 1250,
+    "status": "found",
+    "note": "Rune sticks from Bergen, an Oslo amulet and the walls of Borgund and Gol churches carry coded or abbreviated runes."
+   },
+   {
+    "from": 1251,
+    "to": 1399,
+    "status": "barely",
+    "note": "The rune database and a thesis on cipher runes cover these years, but no later example was checked here against its object."
+   }
+  ],
+  "examples": [
+   {
+    "title": "Rök runestone",
+    "year": 800,
+    "date": "c. 800",
+    "place": "Rök, Östergötland, Sweden",
+    "lat": 58.295,
+    "lon": 14.775,
+    "state": "read before us",
+    "page": "rok800.html",
+    "catalogue_id": null,
+    "image": "rok800_cipher.jpg",
+    "credit": "Read in print before this project. Image: Drawn here from the published Unicode transcription (Rundata Ög 136, via English Wikipedia, CC BY-SA 4.0)",
+    "what": "A passage in cipher runes on the famous stone; scholars had read it in print long before this project.",
+    "source": "targets/rok800/NOTES.md"
+   },
+   {
+    "title": "Vistena runestone (Ög 63)",
+    "year": 1000,
+    "date": "about 980-1015",
+    "place": "Vistena, Östergötland, Sweden",
+    "lat": 58.4,
+    "lon": 15.0,
+    "state": "unread",
+    "page": null,
+    "catalogue_id": 12879,
+    "image": null,
+    "credit": null,
+    "what": "Seven short rune groups that the Swedish edition calls a cipher whose key is not known.",
+    "source": "catalogue.json"
+   },
+   {
+    "title": "Sigtuna rib bone (Sl 91)",
+    "year": 1065,
+    "date": "about 1055-1075",
+    "place": "Sigtuna, Sweden",
+    "lat": 59.617,
+    "lon": 17.72,
+    "state": "unread",
+    "page": null,
+    "catalogue_id": 12878,
+    "image": null,
+    "credit": null,
+    "what": "The carver writes “Interpret!” in number runes, and then a string that nobody has interpreted.",
+    "source": "catalogue.json"
+   },
+   {
+    "title": "Gol stave church, lines of initials",
+    "year": 1200,
+    "date": "undated, church of about 1200",
+    "place": "Gol, Hallingdal, Norway (now Oslo)",
+    "lat": 60.7,
+    "lon": 8.95,
+    "state": "read in part",
+    "page": "gol1200.html",
+    "catalogue_id": null,
+    "image": null,
+    "credit": "Contributed by impossiblebearclaw",
+    "what": "The runes seem to be the first letters of the verses of church canticles; 54 of 61 agree.",
+    "source": "targets/gol1200/NOTES.md"
+   }
+  ],
+  "searched": {
+   "what": "All 7,189 records of the Scandinavian Runic-text Database, one thesis of 400 pages on cipher runes (Nordby 2018) and 104 Sigtuna texts were searched; no new reading came out of it.",
+   "level": "print only",
+   "sources": [
+    "research/sweep_2026-12-27_runes_ogham_eastern/README.md",
+    "research/COVERAGE.md"
+   ]
+  },
+  "blocked": "The Danish rune database does not allow automated access, and several standard books were not seen; no object was examined."
+ },
+ {
+  "id": "ogham-ireland",
+  "name": "Ogham and medieval Ireland",
+  "lat": 53.3,
+  "lon": -7.8,
+  "radius_km": 230,
+  "spans": [
+   {
+    "from": 400,
+    "to": 799,
+    "status": "barely",
+    "note": "Ogham was only looked at in print; no enciphered ogham from these years is recorded here."
+   },
+   {
+    "from": 800,
+    "to": 1000,
+    "status": "found",
+    "note": "Irish scribes left cryptic writing that is already read in print, such as a line kept at St. Gallen."
+   },
+   {
+    "from": 1001,
+    "to": 1199,
+    "status": "barely",
+    "note": "The one item noted, an ogham line under the year 1193 in the Annals of Inisfallen, is a readable Latin proverb."
+   },
+   {
+    "from": 1200,
+    "to": 1399,
+    "status": "barely",
+    "note": "Catalogue descriptions were searched by word, but no page was checked."
+   },
+   {
+    "from": 1400,
+    "to": 1499,
+    "status": "described",
+    "note": "Catalogues describe a colophon of 1457 in consonant and letter-row ogham (Book of Fermoy) and a cipher in King’s Inns MS 12; the pages were not viewed."
+   },
+   {
+    "from": 1500,
+    "to": 1640,
+    "status": "found",
+    "note": "Law-school manuscripts hold short cipher notes by Irish scribes, among them Egerton 88 and a book of 1565-1566."
+   }
+  ],
+  "examples": [
+   {
+    "title": "Cryptic line in an Irish manuscript leaf",
+    "year": 850,
+    "date": "early medieval",
+    "place": "St. Gallen (repository), Irish origin",
+    "lat": 47.423,
+    "lon": 9.377,
+    "state": "read before us",
+    "page": "stgall1395.html",
+    "catalogue_id": null,
+    "image": "stgall1395_cipher.jpg",
+    "credit": "Read in print in 1903. Image: St. Gallen, Stiftsbibliothek, Cod. Sang. 1395, p. 419, via e-codices (IIIF crop)",
+    "what": "A cryptic line among Old Irish charms, explained in print in 1903.",
+    "source": "targets/stgall1395/NOTES.md"
+   },
+   {
+    "title": "O’Davoren law-school note",
+    "year": 1564,
+    "date": "mid-16th century",
+    "place": "O’Davoren law school, Ireland",
+    "lat": 53.05,
+    "lon": -9.15,
+    "state": "unread",
+    "page": null,
+    "catalogue_id": 3760,
+    "image": null,
+    "credit": null,
+    "what": "A scribe’s note about the son of Clanrickarde ends in cipher; no expansion was found.",
+    "source": "catalogue.json"
+   },
+   {
+    "title": "Baile Órlaith cipher notes",
+    "year": 1565,
+    "date": "1565-1566",
+    "place": "Baile Órlaith, Ireland",
+    "lat": 52.7,
+    "lon": -8.0,
+    "state": "unread",
+    "page": null,
+    "catalogue_id": 3761,
+    "image": null,
+    "credit": null,
+    "what": "The printed catalogue gives the cipher groups of this law-school book with question marks and no solution.",
+    "source": "catalogue.json"
+   }
+  ],
+  "searched": {
+   "what": "Descriptions of 465 of the 523 manuscript pages on Irish Script on Screen were searched by word (185 hits); the manuscript pages themselves were not viewed.",
+   "level": "catalogues",
+   "sources": [
+    "research/sweep_2026-12-27_north_east_codices/README.md",
+    "research/sweep_2026-12-27_runes_ogham_eastern/README.md",
+    "research/COVERAGE.md"
+   ]
+  },
+  "blocked": "Trinity College Dublin’s site was blocked, and the Irish part of the sweep is marked unfinished."
+ },
+ {
+  "id": "england-medieval",
+  "name": "Anglo-Saxon and medieval England",
+  "lat": 52.6,
+  "lon": -1.2,
+  "radius_km": 300,
+  "spans": [
+   {
+    "from": 500,
+    "to": 699,
+    "status": "not_searched",
+    "note": "No sweep covers English manuscripts or objects of these years."
+   },
+   {
+    "from": 700,
+    "to": 899,
+    "status": "found",
+    "note": "The Hackness Cross carries tree runes and a panel of invented strokes, neither securely read."
+   },
+   {
+    "from": 900,
+    "to": 1099,
+    "status": "found",
+    "note": "Eleventh-century books hold notes and a short lesson in vowel ciphers, all long read; outer leaves of other early books gave nothing unread."
+   },
+   {
+    "from": 1100,
+    "to": 1199,
+    "status": "barely",
+    "note": "Catalogue word searches only; readable vowel ciphers are known in print."
+   },
+   {
+    "from": 1200,
+    "to": 1499,
+    "status": "found",
+    "note": "Short cipher notes and strings survive: recipes, a chronicle leaf, planet names and the letters on the Witham sword. No cipher letter of this age is recorded here."
+   }
+  ],
+  "examples": [
+   {
+    "title": "Hackness Cross, tree runes",
+    "year": 800,
+    "date": "8th or 9th century",
+    "place": "Hackness, North Yorkshire",
+    "lat": 54.3,
+    "lon": -0.51,
+    "state": "unread",
+    "page": null,
+    "catalogue_id": 3911,
+    "image": null,
+    "credit": null,
+    "what": "Rows of tree runes on a broken cross; the readings proposed do not agree.",
+    "source": "catalogue.json"
+   },
+   {
+    "title": "Ælfwine’s prayer book, scribe’s note",
+    "year": 1030,
+    "date": "11th century",
+    "place": "Winchester",
+    "lat": 51.061,
+    "lon": -1.313,
+    "state": "read before us",
+    "page": null,
+    "catalogue_id": null,
+    "image": null,
+    "credit": "Printed in the British Library record",
+    "what": "“The most humble brother and monk Elsinus wrote me”, with each vowel replaced by the next letter.",
+    "source": "research/sweep_2026-12-27_wolfenbuettel_london/README.md"
+   },
+   {
+    "title": "River Witham sword",
+    "year": 1290,
+    "date": "1250-1330",
+    "place": "River Witham, near Lincoln",
+    "lat": 53.23,
+    "lon": -0.54,
+    "state": "unread",
+    "page": "witham1250.html",
+    "catalogue_id": null,
+    "image": null,
+    "credit": null,
+    "what": "Eighteen gold letters on a blade that make no agreed words; they may be initials rather than a cipher.",
+    "source": "targets/witham1250/NOTES.md"
+   },
+   {
+    "title": "Fitzhugh Chronicle note",
+    "year": 1425,
+    "date": "undated, in a book of about 1425",
+    "place": "Cambridge (repository)",
+    "lat": 52.204,
+    "lon": 0.118,
+    "state": "unread",
+    "page": null,
+    "catalogue_id": 3805,
+    "image": null,
+    "credit": null,
+    "what": "A note with struck-through letters that stand for vowels; attempted here and still open.",
+    "source": "catalogue.json"
+   }
+  ],
+  "searched": {
+   "what": "Outer leaves were viewed of 108 of 366 early British Library books, 80 at Corpus Christi and 54 at Trinity College Cambridge, and 11,122 Bodleian records were searched by word; no new unread cipher was found.",
+   "level": "outer leaves",
+   "sources": [
+    "research/sweep_2026-12-27_wolfenbuettel_london/README.md",
+    "research/sweep_2026-12-27_leiden_cambridge/README.md",
+    "research/sweep_2026-12-27_german_english_early/README.md",
+    "research/oldest/scan_2026-09-23/france_england_mss.md",
+    "research/COVERAGE.md"
+   ]
+  },
+  "blocked": "Many British Library images are offline, and only the first and last leaves were viewed, so notes inside books would be missed."
+ },
+ {
+  "id": "carolingian-german",
+  "name": "Carolingian and medieval Germany and Switzerland",
+  "lat": 48.6,
+  "lon": 9.3,
+  "radius_km": 420,
+  "spans": [
+   {
+    "from": 500,
+    "to": 749,
+    "status": "searched_none",
+    "note": "The outer leaves of the early books that are online were viewed in several libraries, with no unread cipher found."
+   },
+   {
+    "from": 750,
+    "to": 999,
+    "status": "found",
+    "note": "Monks used vowel codes, Greek letters and invented alphabets for notes and recipes, from the Main region to Einsiedeln."
+   },
+   {
+    "from": 1000,
+    "to": 1199,
+    "status": "barely",
+    "note": "A few added notes are known, such as one at Einsiedeln; inner pages were viewed in only a small share of books."
+   },
+   {
+    "from": 1200,
+    "to": 1355,
+    "status": "barely",
+    "note": "One fourteenth-century recipe page is deciphered here, but there was no sweep aimed at these years."
+   },
+   {
+    "from": 1356,
+    "to": 1399,
+    "status": "described",
+    "note": "Historians describe a cipher letter of the Teutonic Order in 1384; the letter was not seen."
+   },
+   {
+    "from": 1400,
+    "to": 1499,
+    "status": "found",
+    "note": "Recipe and craft books in invented alphabets survive. In 84 volumes of printed Hanseatic, Baltic, Polish-Lithuanian and Basel records no enciphered letter before 1450 was found."
+   }
+  ],
+  "examples": [
+   {
+    "title": "Two red lines in mixed letters",
+    "year": 813,
+    "date": "about 800-825",
+    "place": "Main region, Germany",
+    "lat": 49.8,
+    "lon": 9.5,
+    "state": "read before us",
+    "page": "karlsruhe340.html",
+    "catalogue_id": null,
+    "image": "karlsruhe340_lines.jpg",
+    "credit": "Read first by Bernhard Bischoff, 1952. Image: Badische Landesbibliothek Karlsruhe, Hs. Karlsruhe 340, p. 110, Public Domain Mark 1.0",
+    "what": "“Great is the labour, and greater is the eternal reward.” One small word is badly worn.",
+    "source": "targets/karlsruhe340/NOTES.md"
+   },
+   {
+    "title": "Einsiedeln Cod. 27",
+    "year": 850,
+    "date": "9th century",
+    "place": "Einsiedeln, Switzerland",
+    "lat": 47.127,
+    "lon": 8.752,
+    "state": "read in part",
+    "page": "einsiedeln27.html",
+    "catalogue_id": null,
+    "image": null,
+    "credit": "Contributed by Joshua Farrow",
+    "what": "Ninth-century secret writing in an abbey book, deciphered in part with a system that was already known.",
+    "source": "targets/einsiedeln27/NOTES.md"
+   },
+   {
+    "title": "Grammar book Clm 6411",
+    "year": 850,
+    "date": "9th century",
+    "place": "Bavaria",
+    "lat": 48.4,
+    "lon": 11.74,
+    "state": "unread",
+    "page": null,
+    "catalogue_id": 3905,
+    "image": null,
+    "credit": null,
+    "what": "Three lines mixing Greek-like and Hebrew-like letters, described as unsolved by Bischoff; attempted here without success.",
+    "source": "catalogue.json"
+   },
+   {
+    "title": "Cod. Pal. germ. 597",
+    "year": 1426,
+    "date": "1426",
+    "place": "East Bavaria, near Passau",
+    "lat": 48.57,
+    "lon": 13.46,
+    "state": "read here",
+    "page": "heidelberg597.html",
+    "catalogue_id": null,
+    "image": "heidelberg597_lead.jpg",
+    "credit": "Key known in print. Image: Universitätsbibliothek Heidelberg, Cod. Pal. germ. 597 f. 1r, via digi.ub.uni-heidelberg.de",
+    "what": "An early German alchemical book whose compiler wrote many words in three invented alphabets; the key and samples were printed in 1869, and the rest was deciphered here.",
+    "source": "targets/heidelberg597/NOTES.md"
+   }
+  ],
+  "searched": {
+   "what": "Outer leaves of several hundred early books were viewed, among them 375 in Munich, 94 of 177 in Karlsruhe, 92 of 204 in Wolfenbüttel and all 79 digitised Einsiedeln codices (22 of them in full).",
+   "level": "outer leaves",
+   "sources": [
+    "research/strategy_2026-12-26_early_medieval/README.md",
+    "research/sweep_2026-12-26_einsiedeln/README.md",
+    "research/sweep_2026-12-26_munich_early/README.md",
+    "research/sweep_2026-12-27_karlsruhe_reichenau/README.md",
+    "research/sweep_2026-12-27_germany_early_east/README.md",
+    "research/sweep_2026-12-27_germany_early_west/README.md",
+    "research/sweep_2026-12-27_ecodices/README.md",
+    "research/COVERAGE.md"
+   ]
+  },
+  "blocked": "Inner pages are almost all unseen: “searched” here mostly means the first and last leaves."
+ },
+ {
+  "id": "france-medieval",
+  "name": "Medieval France",
+  "lat": 46.8,
+  "lon": 2.4,
+  "radius_km": 430,
+  "spans": [
+   {
+    "from": 500,
+    "to": 799,
+    "status": "searched_none",
+    "note": "Only the outer leaves of a small number of books were viewed; no unread cipher was found."
+   },
+   {
+    "from": 800,
+    "to": 1099,
+    "status": "found",
+    "note": "Scribes hid names and short notes by swapping vowels for other letters; the known cases are read."
+   },
+   {
+    "from": 1100,
+    "to": 1299,
+    "status": "found",
+    "note": "Vowel codes and letter shifts survive in books from Limoges and Reims."
+   },
+   {
+    "from": 1300,
+    "to": 1439,
+    "status": "barely",
+    "note": "No cipher letter of these years is known here; a list of code names of 1378 from Navarre survives as a key only."
+   },
+   {
+    "from": 1440,
+    "to": 1499,
+    "status": "found",
+    "note": "Enciphered letters of the crown and its correspondents survive from the later fifteenth century."
+   }
+  ],
+  "examples": [
+   {
+    "title": "Latin 2335, a hidden line",
+    "year": 1050,
+    "date": "11th century",
+    "place": "Paris (repository)",
+    "lat": 48.867,
+    "lon": 2.338,
+    "state": "read before us",
+    "page": "latin2335.html",
+    "catalogue_id": null,
+    "image": "latin2335_line.jpg",
+    "credit": "Printed in 1961. Image: Bibliothèque nationale de France, Latin 2335 f. 106r, via Gallica",
+    "what": "A line of vowel code at the foot of a page of notes, printed with its solution in 1961.",
+    "source": "targets/latin2335/NOTES.md"
+   },
+   {
+    "title": "Latin 3719, five lines in vowel code",
+    "year": 1205,
+    "date": "beginning of the 13th century",
+    "place": "Limoges",
+    "lat": 45.833,
+    "lon": 1.262,
+    "state": "read before us",
+    "page": "latin3719.html",
+    "catalogue_id": null,
+    "image": "latin3719_lines.jpg",
+    "credit": "Rule given in the BnF catalogue. Image: Bibliothèque nationale de France, Latin 3719 f. 109r, via Gallica",
+    "what": "Five coded lines among pen trials; they were deciphered here, and the library catalogue was then found to give the rule.",
+    "source": "targets/latin3719/NOTES.md"
+   },
+   {
+    "title": "Reims book with its own answer",
+    "year": 1250,
+    "date": "13th century",
+    "place": "Reims",
+    "lat": 49.258,
+    "lon": 4.032,
+    "state": "read before us",
+    "page": "reims1269.html",
+    "catalogue_id": null,
+    "image": "reims1269_catalogue.jpg",
+    "credit": "Image: Catalogue général des manuscrits des bibliothèques publiques de France XXXIX (1904), p. 367, via the Internet Archive",
+    "what": "A cipher text whose clear copy stands in the same column; the picture shows the printed catalogue, not the manuscript.",
+    "source": "targets/reims1269/NOTES.md"
+   }
+  ],
+  "searched": {
+   "what": "Outer leaves of 184 of 1,496 books in French town libraries and about 62 early books in the national library were viewed, and about 32,700 machine-read manuscripts were searched, with no new unread cipher.",
+   "level": "outer leaves",
+   "sources": [
+    "research/sweep_2026-12-27_french_towns/README.md",
+    "research/comma_pilot_2026-12-28/README.md",
+    "research/oldest/scan_2026-09-23/france_england_mss.md",
+    "research/COVERAGE.md"
+   ]
+  },
+  "blocked": "Machine-read text turns cipher into nonsense that is easily missed, and inner pages were not viewed one by one."
+ },
+ {
+  "id": "iberia-medieval",
+  "name": "Visigothic and medieval Iberia",
+  "lat": 40.3,
+  "lon": -4.2,
+  "radius_km": 480,
+  "spans": [
+   {
+    "from": 600,
+    "to": 949,
+    "status": "searched_none",
+    "note": "A pilot viewed 160 charters from before 1100, and outer leaves of 37 books; no secret writing this early was found."
+   },
+   {
+    "from": 950,
+    "to": 1099,
+    "status": "found",
+    "note": "Scribes signed charters in secret letters, for example at Arouca in 1070-1085; all known cases are in print."
+   },
+   {
+    "from": 1100,
+    "to": 1324,
+    "status": "barely",
+    "note": "Few books and charters of these years were viewed, and none was sought in the archives."
+   },
+   {
+    "from": 1325,
+    "to": 1409,
+    "status": "described",
+    "note": "Cipher keys survive, for Pisa in 1325 and for Navarre about 1400, but no letter written with them has been found."
+   },
+   {
+    "from": 1410,
+    "to": 1499,
+    "status": "found",
+    "note": "Enciphered letters survive in the archives of the Crown of Aragon and of the Catholic Monarchs."
+   }
+  ],
+  "examples": [
+   {
+    "title": "Strip cipher to the King of Aragon",
+    "year": 1415,
+    "date": "1413-1416",
+    "place": "Barcelona",
+    "lat": 41.383,
+    "lon": 2.177,
+    "state": "read before us",
+    "page": "reserva12.html",
+    "catalogue_id": null,
+    "image": "reserva12_block1.jpg",
+    "credit": "Solved in print in 1931. Image: Arxiu de la Corona d’Aragó, via DECODE R10170",
+    "what": "A Catalan message written in columns on a strip, solved in print in 1931.",
+    "source": "research/oldest/reserva12_1420_SOLVED_1931.md"
+   },
+   {
+    "title": "Queen María to Alfonso V",
+    "year": 1435,
+    "date": "5 August 1435",
+    "place": "Valencia",
+    "lat": 39.47,
+    "lon": -0.376,
+    "state": "unread",
+    "page": "maria1435.html",
+    "catalogue_id": null,
+    "image": "maria1435_f59r_letter.jpg",
+    "credit": "Image: Arxiu de la Corona d’Aragó, via DECODE R10171",
+    "what": "Short cipher runs in a clear letter from a queen to her absent husband; the keys tried do not fit.",
+    "source": "targets/maria1435/NOTES.md"
+   },
+   {
+    "title": "Ferdinand to his father John II",
+    "year": 1478,
+    "date": "1478",
+    "place": "Seville",
+    "lat": 37.389,
+    "lon": -5.984,
+    "state": "read before us",
+    "page": "ferdinand1478.html",
+    "catalogue_id": null,
+    "image": "ferdinand1478_opening.jpg",
+    "credit": "Read from an existing decipherment. Image: Archivo Histórico Provincial de Zaragoza, Colección Zurita, C_CRAR/000001/0024, f. 1r, via DARA Aragón",
+    "what": "Sixty-three lines in cipher from the future Catholic King, with a decipherment that already existed.",
+    "source": "targets/ferdinand1478/NOTES.md"
+   }
+  ],
+  "searched": {
+   "what": "A pilot viewed 160 charters, and a second pass viewed 37 books and 93 charters, mostly as outer leaves or single sheets, and the Crown of Aragon’s records were searched by word.",
+   "level": "outer leaves",
+   "sources": [
+    "research/sweep_2026-12-26_spanish_charters_early/README.md",
+    "research/sweep_2026-12-27_iberia_codices/README.md",
+    "research/sweep_2026-11_spain_nobility_aca/README.md",
+    "research/oldest/scan_2026-09-23/iberia.md",
+    "research/COVERAGE.md"
+   ]
+  },
+  "blocked": "Most Spanish libraries refuse automated access, and the royal registers were not read page by page."
+ },
+ {
+  "id": "italy-medieval",
+  "name": "Medieval Italy and the first chancery ciphers",
+  "lat": 43.5,
+  "lon": 11.8,
+  "radius_km": 450,
+  "spans": [
+   {
+    "from": 500,
+    "to": 799,
+    "status": "searched_none",
+    "note": "The outer leaves of 163 books of the 6th to 11th centuries were viewed; no cipher this early was found."
+   },
+   {
+    "from": 800,
+    "to": 1099,
+    "status": "found",
+    "note": "A ninth-century book at Lucca has a name in Greek letters, already known; outer leaves of other books gave nothing unread."
+   },
+   {
+    "from": 1100,
+    "to": 1199,
+    "status": "barely",
+    "note": "Only a few notes in this century’s hand were noticed, in older books."
+   },
+   {
+    "from": 1200,
+    "to": 1325,
+    "status": "barely",
+    "note": "No sweep aimed at these years."
+   },
+   {
+    "from": 1326,
+    "to": 1326,
+    "status": "found",
+    "note": "A scribe’s colophon of 1326 in simple cipher survives and was already in print."
+   },
+   {
+    "from": 1327,
+    "to": 1394,
+    "status": "described",
+    "note": "Keys and printed accounts show ciphers in Italian politics, but no letter was found in this project’s search of printed chancery records."
+   },
+   {
+    "from": 1395,
+    "to": 1499,
+    "status": "found",
+    "note": "Enciphered state letters survive from 1395 on, and in numbers from the 1410s, at Siena, Mantua, Milan, Florence and Ferrara."
+   }
+  ],
+  "examples": [
+   {
+    "title": "Este to Manfredi",
+    "year": 1395,
+    "date": "30 June 1395",
+    "place": "Ferrara",
+    "lat": 44.838,
+    "lon": 11.62,
+    "state": "unread",
+    "page": null,
+    "catalogue_id": 11399,
+    "image": null,
+    "credit": null,
+    "what": "Three short runs of cipher in a letter of the lord of Ferrara, with too few signs to solve alone.",
+    "source": "catalogue.json"
+   },
+   {
+    "title": "A royal marriage offer to Sforza",
+    "year": 1413,
+    "date": "10 March 1413",
+    "place": "Naples",
+    "lat": 40.852,
+    "lon": 14.268,
+    "state": "read here",
+    "page": "siena12.html",
+    "catalogue_id": null,
+    "image": "siena12_lead.jpg",
+    "credit": "Solved by George Lasry with CTTS and Claude, October 2026. Image: Archivio di Stato di Siena, Concistoro 2308 fasc. 2 no. 12, via DECODE R4790 (image P2)",
+    "what": "A Neapolitan court letter offering the soldier Sforza a royal marriage; the key came from the cipher alone.",
+    "source": "targets/siena12/NOTES.md"
+   },
+   {
+    "title": "Forlì to the lord of Mantua",
+    "year": 1428,
+    "date": "1428",
+    "place": "Forlì",
+    "lat": 44.223,
+    "lon": 12.041,
+    "state": "read here",
+    "page": "mutiliana1428.html",
+    "catalogue_id": null,
+    "image": null,
+    "credit": null,
+    "what": "A letter to Gianfrancesco Gonzaga; someone at the time wrote the plain letter above each cipher sign, and the key was rebuilt from that.",
+    "source": "targets/mutiliana1428/NOTES.md"
+   },
+   {
+    "title": "Bellano colophon",
+    "year": 1326,
+    "date": "1326",
+    "place": "Bellano?",
+    "lat": 46.043,
+    "lon": 9.303,
+    "state": "read before us",
+    "page": "latin6943.html",
+    "catalogue_id": null,
+    "image": "latin6943_colophon.jpg",
+    "credit": "Already in print. Image: Bibliothèque nationale de France, Latin 6943 f. 107v, via Gallica",
+    "what": "A book’s closing note in simple cipher, already printed.",
+    "source": "targets/latin6943/NOTES.md"
+   }
+  ],
+  "searched": {
+   "what": "Of 166 volumes of printed chancery records for the 1300s and early 1400s, 131 could be searched as text and gave no unread cipher; 163 early books were viewed at their outer leaves.",
+   "level": "print only",
+   "sources": [
+    "research/sweep_2026-12-31_chanceries14/README.md",
+    "research/sweep_2026-12-27_italy_early/README.md",
+    "research/oldest/scan_2026-09-23/italy.md",
+    "research/COVERAGE.md"
+   ]
+  },
+  "blocked": "Most Italian state archives are not online letter by letter, and some portals do not allow automated access."
+ },
+ {
+  "id": "papacy-avignon",
+  "name": "The Papacy and Avignon",
+  "lat": 42.8,
+  "lon": 8.5,
+  "radius_km": 420,
+  "spans": [
+   {
+    "from": 500,
+    "to": 1299,
+    "status": "not_searched",
+    "note": "Papal letters of these years were not searched; only the outer leaves of early books now in the Vatican Library were viewed."
+   },
+   {
+    "from": 1300,
+    "to": 1397,
+    "status": "described",
+    "note": "A key of 1326-27 for Viterbo, letters read by Meister for 1363-64 and the key book of 1379 show papal ciphers at work; this project found no unread letter."
+   },
+   {
+    "from": 1398,
+    "to": 1419,
+    "status": "found",
+    "note": "Enciphered letters of the Avignon pope Benedict XIII and his circle survive at Barcelona from 1398."
+   },
+   {
+    "from": 1420,
+    "to": 1559,
+    "status": "barely",
+    "note": "Only scattered papal letters were seen for these years."
+   },
+   {
+    "from": 1560,
+    "to": 1799,
+    "status": "found",
+    "note": "Letters between Rome and its nuncios in number ciphers survive in quantity, for example those sent to Münster in 1649."
+   },
+   {
+    "from": 1800,
+    "to": 1860,
+    "status": "found",
+    "note": "Some later letters of the papal state survive in cipher, with one example written up here."
+   }
+  ],
+  "examples": [
+   {
+    "title": "Benedict XIII to Climent",
+    "year": 1400,
+    "date": "1399-1403",
+    "place": "Avignon to Barcelona",
+    "lat": 43.951,
+    "lon": 4.807,
+    "state": "read before us",
+    "page": "benedict1399.html",
+    "catalogue_id": null,
+    "image": "benedict1399_lead.jpg",
+    "credit": "Read by S. Puig y Puig, 1920. Image: S. Puig y Puig, Pedro de Luna (1920), p. 475, facsimile of Arxiu Capitular de Barcelona, Documentos inéditos del obispo Çapera no. 1068; via Google Books",
+    "what": "Clear Latin with runs of cipher for names and plans, published with its solution in 1920.",
+    "source": "targets/benedict1399/NOTES.md"
+   },
+   {
+    "title": "Vico letter",
+    "year": 1398,
+    "date": "1398",
+    "place": "Avignon to Barcelona",
+    "lat": 43.951,
+    "lon": 4.807,
+    "state": "unread",
+    "page": "vico1398.html",
+    "catalogue_id": null,
+    "image": null,
+    "credit": null,
+    "what": "The printed edition mentions one line in an unknown key but does not give it; no image is online.",
+    "source": "targets/vico1398/NOTES.md"
+   },
+   {
+    "title": "Panzirolo to Fabio Chigi",
+    "year": 1649,
+    "date": "2 January - 13 February 1649",
+    "place": "Rome to Münster",
+    "lat": 41.902,
+    "lon": 12.453,
+    "state": "read here",
+    "page": "chigi1649.html",
+    "catalogue_id": null,
+    "image": null,
+    "credit": "Contributed by William L. L. Williams V",
+    "what": "Instructions from Rome to the papal envoy after the Peace of Westphalia; the key was rebuilt from a register that has the same letters in clear.",
+    "source": "targets/chigi1649/NOTES.md"
+   }
+  ],
+  "searched": {
+   "what": "Outer leaves of 150 Vatican books were viewed, and 26 of 89 Barberini letter volumes were sampled.",
+   "level": "outer leaves",
+   "sources": [
+    "research/sweep_2026-12-26_vatican_early/README.md",
+    "research/sweep_2026-11_digivatlib/README.md",
+    "research/sweep_2026-11_vatlib_letters/README.md",
+    "research/vetting_2026-12-30_john_xxii/README.md",
+    "research/COVERAGE.md"
+   ]
+  },
+  "blocked": "The Vatican Apostolic Archive has no online catalogue down to the single letter, and a key study on John XXII (1934) could not be reached."
+ },
+ {
+  "id": "rus-medieval",
+  "name": "Kievan Rus and medieval Slavic",
+  "lat": 56,
+  "lon": 35,
+  "radius_km": 900,
+  "spans": [
+   {
+    "from": 900,
+    "to": 1049,
+    "status": "not_searched",
+    "note": "No sweep looked for secret writing this early."
+   },
+   {
+    "from": 1050,
+    "to": 1199,
+    "status": "found",
+    "note": "A graffito of 1093 in St Sophia, Kyiv, has one line of nine signs that its editors could not read; it may not be a cipher."
+   },
+   {
+    "from": 1200,
+    "to": 1399,
+    "status": "found",
+    "note": "Church books carry notes in mixed or altered letters, such as a service book of about 1260."
+   },
+   {
+    "from": 1400,
+    "to": 1519,
+    "status": "found",
+    "note": "Names, prayers and notes in Old Permic letters, number codes and swapped letters survive in many books."
+   }
+  ],
+  "examples": [
+   {
+    "title": "Note in the Synodal Menaion",
+    "year": 1260,
+    "date": "about 1260",
+    "place": "Moscow (repository)",
+    "lat": 55.752,
+    "lon": 37.618,
+    "state": "read in part",
+    "page": null,
+    "catalogue_id": 3737,
+    "image": null,
+    "credit": "Partial reading by N. V. Butskikh, 2024",
+    "what": "A margin note in mixed letters; a book of 2024 reads part of it, with gaps.",
+    "source": "targets/synodal895_1260/NOTES.md"
+   },
+   {
+    "title": "Prokhor’s law book",
+    "year": 1475,
+    "date": "third quarter of the 15th century",
+    "place": "Perm (repository)",
+    "lat": 58.01,
+    "lon": 56.25,
+    "state": "unread",
+    "page": "prokhor1470.html",
+    "catalogue_id": null,
+    "image": "prokhor1470_lead.jpg",
+    "credit": "Image: Perm State Humanitarian Pedagogical University, Perm. 1, f. 180, enlarged plate in R. G. Pikhoya, Istoricheskii arkhiv 2001 no. 1, p. 192, via imwerden.de",
+    "what": "Five short notes in foreign-looking signs in a bishop’s book of church law.",
+    "source": "targets/prokhor1470/NOTES.md"
+   },
+   {
+    "title": "Old Permic leaf in the Pogodin miscellany",
+    "year": 1470,
+    "date": "1460s-1470s",
+    "place": "St Petersburg (repository)",
+    "lat": 59.934,
+    "lon": 30.336,
+    "state": "unread",
+    "page": null,
+    "catalogue_id": 3728,
+    "image": null,
+    "credit": null,
+    "what": "A damaged last leaf in Old Permic letters, with no connected reading found.",
+    "source": "catalogue.json"
+   }
+  ],
+  "searched": {
+   "what": "Printed studies were searched, above all a 2024 book that lists about 400 Old Russian ciphers; no manuscript was paged.",
+   "level": "print only",
+   "sources": [
+    "research/sweep_2026-12-27_slavic_georgian_byzantine/README.md",
+    "research/oldest/scan_2026-09-23/central_north.md",
+    "research/COVERAGE.md"
+   ]
+  },
+  "blocked": "Russian library and archive sites mostly could not be reached from here."
+ },
+ {
+  "id": "south-slavs-balkans",
+  "name": "South Slavs and the Balkans",
+  "lat": 43.6,
+  "lon": 20.8,
+  "radius_km": 450,
+  "spans": [
+   {
+    "from": 900,
+    "to": 1299,
+    "status": "barely",
+    "note": "Printed collections of old Serbian and Bulgarian notes were searched by word; no example this early was recorded."
+   },
+   {
+    "from": 1300,
+    "to": 1399,
+    "status": "described",
+    "note": "A cryptogram in a gospel book of 1322 at Hilandar is described and was read in print."
+   },
+   {
+    "from": 1400,
+    "to": 1699,
+    "status": "found",
+    "note": "Scribes of Serbian, Bulgarian and Athonite books signed or hid notes in number and letter codes."
+   },
+   {
+    "from": 1700,
+    "to": 1809,
+    "status": "found",
+    "note": "Agents of the Dubrovnik Republic and the Wallachian court wrote in cipher; most is known from archive lists only."
+   },
+   {
+    "from": 1810,
+    "to": 1867,
+    "status": "barely",
+    "note": "A few letters are listed; no archive of the region was swept."
+   },
+   {
+    "from": 1868,
+    "to": 1914,
+    "status": "found",
+    "note": "Romanian and Serbian diplomatic telegrams and letters in cipher survive."
+   }
+  ],
+  "examples": [
+   {
+    "title": "Hilandar Psalter cover note",
+    "year": 1505,
+    "date": "undated, in a book of the 1500s",
+    "place": "Hilandar, Mount Athos",
+    "lat": 40.346,
+    "lon": 24.119,
+    "state": "unread",
+    "page": null,
+    "catalogue_id": 3914,
+    "image": null,
+    "credit": null,
+    "what": "Six signs inside the front cover that the cataloguers could not explain.",
+    "source": "catalogue.json"
+   },
+   {
+    "title": "Scheian Psalter cryptogram",
+    "year": 1575,
+    "date": "1573-1578",
+    "place": "Bucharest (repository)",
+    "lat": 44.43,
+    "lon": 26.1,
+    "state": "unread",
+    "page": null,
+    "catalogue_id": 3704,
+    "image": null,
+    "credit": null,
+    "what": "Four lines after Psalm 151 in one of the oldest Romanian books; a reading of 1959 is disputed.",
+    "source": "catalogue.json"
+   },
+   {
+    "title": "Bianchi to the Dubrovnik Republic",
+    "year": 1738,
+    "date": "8 October 1738",
+    "place": "Vienna to Dubrovnik",
+    "lat": 42.641,
+    "lon": 18.108,
+    "state": "unread",
+    "page": null,
+    "catalogue_id": 4669,
+    "image": null,
+    "credit": null,
+    "what": "The archive list marks this report as enciphered; the letter itself has not been seen.",
+    "source": "catalogue.json"
+   },
+   {
+    "title": "Garašanin to Athens",
+    "year": 1876,
+    "date": "21 April - 18 May 1876",
+    "place": "Grocka, Serbia",
+    "lat": 44.67,
+    "lon": 20.72,
+    "state": "read in part",
+    "page": "garachanine1876.html",
+    "catalogue_id": null,
+    "image": null,
+    "credit": "Contributed by Andrew Beling",
+    "what": "On the eve of war a Serbian statesman asks Athens to wait for Belgrade’s signal; 533 of 582 words are deciphered.",
+    "source": "targets/garachanine1876/NOTES.md"
+   }
+  ],
+  "searched": {
+   "what": "For the medieval period 38 volumes of the Serbian Learned Society’s journal and four volumes of old Serbian notes were searched as printed text; no manuscript was seen.",
+   "level": "print only",
+   "sources": [
+    "research/sweep_2026-12-31_south_slavic/README.md",
+    "research/sweep_2026-11_balkans_greek/README.md",
+    "research/sweep_2026-11-14_malta_balkans_romania/README.md",
+    "research/COVERAGE.md"
+   ]
+  },
+  "blocked": "Croatian, Serbian, Bulgarian and Romanian archive sites did not answer or have no online list down to the single letter."
+ },
+ {
+  "id": "italy-early-modern",
+  "name": "Early modern Italy",
+  "lat": 43.6,
+  "lon": 11.6,
+  "radius_km": 480,
+  "spans": [
+   {
+    "from": 1500,
+    "to": 1599,
+    "status": "found",
+    "note": "Every major Italian court used ciphers, and many letters survive and are deciphered here."
+   },
+   {
+    "from": 1600,
+    "to": 1699,
+    "status": "found",
+    "note": "Enciphered letters survive from Genoa, Mantua, Guastalla and elsewhere."
+   },
+   {
+    "from": 1700,
+    "to": 1799,
+    "status": "found",
+    "note": "Fewer examples are recorded here, among them Guastalla in 1717; the large state series are not online."
+   }
+  ],
+  "examples": [
+   {
+    "title": "Duke of Ferrara to his agent at Venice",
+    "year": 1576,
+    "date": "1576",
+    "place": "Ferrara to Venice",
+    "lat": 44.838,
+    "lon": 11.62,
+    "state": "read here",
+    "page": "alfonso1576.html",
+    "catalogue_id": null,
+    "image": "alfonso1576_lead.jpg",
+    "credit": "Solved by WAINUT. Image: Biblioteca Estense Universitaria, Modena, Autografoteca Campori, Lettera E, Este (d’), Alfonso II d’Este, c. 76r (lines 1-5), via the Lodovico Media Library (CC BY-NC-SA)",
+    "what": "Two leaves in cipher except the greeting, solved without any clear text: 737 of 740 words make sense.",
+    "source": "targets/alfonso1576/NOTES.md"
+   },
+   {
+    "title": "One hidden place name",
+    "year": 1526,
+    "date": "26 September 1526",
+    "place": "Casale Monferrato",
+    "lat": 45.134,
+    "lon": 8.453,
+    "state": "read here",
+    "page": "torniello1526.html",
+    "catalogue_id": null,
+    "image": null,
+    "credit": "Contributed by William L. L. Williams V",
+    "what": "Eleven made-up signs hide the town where Torniello wanted to raise troops: Borgomanero.",
+    "source": "targets/torniello1526/NOTES.md"
+   },
+   {
+    "title": "A frightened duke",
+    "year": 1685,
+    "date": "about 1685",
+    "place": "Mantua, to Guastalla",
+    "lat": 45.157,
+    "lon": 10.791,
+    "state": "read here",
+    "page": "mantua1685.html",
+    "catalogue_id": null,
+    "image": null,
+    "credit": "Contributed by Lance Skarada, with Brice Dudout",
+    "what": "Two unsigned pages in numbers about a town fortified at the urging of the French and a quarrel over a singer.",
+    "source": "targets/mantua1685/NOTES.md"
+   }
+  ],
+  "searched": {
+   "what": "Catalogues were searched by word, and some Florentine volumes were paged in part; most state archives were reached through finding aids only.",
+   "level": "catalogues",
+   "sources": [
+    "research/sweep_2026-11_italian_state/README.md",
+    "research/sweep_2026-11_asf_florence/README.md",
+    "research/sweep_2026-11_asf_map_paging/README.md",
+    "research/sweep_2026-11_turin_chrome/README.md",
+    "research/sweep_2026-11_turin_genoa_naples/README.md",
+    "research/sweep_2026-11_naples_palermo/README.md",
+    "research/COVERAGE.md"
+   ]
+  },
+  "blocked": "Turin’s diplomatic series are not digitised, and two Italian portals do not permit automated access."
+ },
+ {
+  "id": "spain-early-modern",
+  "name": "Early modern Spain",
+  "lat": 40.3,
+  "lon": -3.8,
+  "radius_km": 480,
+  "spans": [
+   {
+    "from": 1500,
+    "to": 1599,
+    "status": "found",
+    "note": "The Spanish crown’s ciphers survive in large numbers at Simancas and abroad."
+   },
+   {
+    "from": 1600,
+    "to": 1699,
+    "status": "found",
+    "note": "Enciphered despatches and private letters survive, including one from the Canaries of 1680."
+   },
+   {
+    "from": 1700,
+    "to": 1799,
+    "status": "barely",
+    "note": "The archive portal was searched by word, but this project has written up little from these years."
+   }
+  ],
+  "examples": [
+   {
+    "title": "Tordesillas to Charles V",
+    "year": 1520,
+    "date": "1520",
+    "place": "Tordesillas",
+    "lat": 41.5,
+    "lon": -5.0,
+    "state": "read here",
+    "page": "lopehurtado1520.html",
+    "catalogue_id": null,
+    "image": null,
+    "credit": "Key recovered by Brice Dudout",
+    "what": "A letter wholly in cipher, written five days after the town was retaken from the rebels.",
+    "source": "targets/lopehurtado1520/NOTES.md"
+   },
+   {
+    "title": "Relief of Malta",
+    "year": 1565,
+    "date": "16 July 1565",
+    "place": "Messina to Philip II",
+    "lat": 38.19,
+    "lon": 15.55,
+    "state": "read here",
+    "page": "toledo1565.html",
+    "catalogue_id": null,
+    "image": "toledo1565_f1r_lead.jpg",
+    "credit": "Image: Archivo General de Simancas, Estado leg. 1394 no. 247 f. 1r, via PARES",
+    "what": "The viceroy of Sicily reports during the Great Siege of Malta that a small relief force got through.",
+    "source": "targets/toledo1565/NOTES.md"
+   },
+   {
+    "title": "A comet and the king’s death",
+    "year": 1596,
+    "date": "1596",
+    "place": "Madrid",
+    "lat": 40.417,
+    "lon": -3.703,
+    "state": "read here",
+    "page": "segura1596.html",
+    "catalogue_id": null,
+    "image": "segura1596_comet.jpg",
+    "credit": "Image: BnF espagnol 336, view 338, via Wikimedia Commons",
+    "what": "After a comet, a rumour that the world would end or the king die around September.",
+    "source": "targets/segura1596/NOTES.md"
+   },
+   {
+    "title": "A customs quarrel in the Canaries",
+    "year": 1681,
+    "date": "1680-1681",
+    "place": "La Laguna, Tenerife",
+    "lat": 28.487,
+    "lon": -16.315,
+    "state": "read here",
+    "page": "trolope1680.html",
+    "catalogue_id": null,
+    "image": null,
+    "credit": "Contributed by Carlos Ortega",
+    "what": "A former customs farmer tells an agent in Madrid how the customs were seized.",
+    "source": "targets/trolope1680/NOTES.md"
+   }
+  ],
+  "searched": {
+   "what": "The Spanish state archives portal was searched with cipher words century by century; the volumes were not paged.",
+   "level": "catalogues",
+   "sources": [
+    "research/pares_ags/README.md",
+    "research/sweep_2026-11_pares_cifra/README.md",
+    "research/sweep_2026-11_pares_fulltext_centuries/README.md",
+    "research/sweep_2026-11_es_hispana/README.md",
+    "research/bne_hispana/README.md",
+    "research/COVERAGE.md"
+   ]
+  },
+  "blocked": "The national library’s digital site blocks automated access and the archives portal limits requests; most letters are not described as enciphered."
+ },
+ {
+  "id": "portugal-early-modern",
+  "name": "Early modern Portugal",
+  "lat": 39.5,
+  "lon": -8.2,
+  "radius_km": 280,
+  "spans": [
+   {
+    "from": 1500,
+    "to": 1549,
+    "status": "barely",
+    "note": "One volume of royal correspondence (1540-1557) was paged in full and showed no cipher; earlier years were hardly looked at."
+   },
+   {
+    "from": 1550,
+    "to": 1559,
+    "status": "found",
+    "note": "Letters from Trent and Rome to King João III in 1552-1555 carry cipher that the editors of 1884 could not read."
+   },
+   {
+    "from": 1560,
+    "to": 1639,
+    "status": "described",
+    "note": "Envoys’ instructions, for example of 1604, have clauses about cipher, but the volumes paged for these years held no enciphered letter."
+   },
+   {
+    "from": 1640,
+    "to": 1729,
+    "status": "found",
+    "note": "The restored kingdom’s envoys and generals wrote in cipher, and many letters survive."
+   },
+   {
+    "from": 1730,
+    "to": 1799,
+    "status": "barely",
+    "note": "Little was looked at for these years."
+   }
+  ],
+  "examples": [
+   {
+    "title": "Silva and Lencastre to João III",
+    "year": 1553,
+    "date": "1552-1555",
+    "place": "Trent and Rome to Lisbon",
+    "lat": 41.902,
+    "lon": 12.453,
+    "state": "read in part",
+    "page": "lencastre1553.html",
+    "catalogue_id": null,
+    "image": null,
+    "credit": "Contributed by Dragynrain",
+    "what": "One letter from the Council of Trent and three from Rome, on church reform and probably the marriage of Mary Tudor.",
+    "source": "targets/lencastre1553/NOTES.md"
+   },
+   {
+    "title": "Orders during the siege of Évora",
+    "year": 1663,
+    "date": "1663",
+    "place": "Lisbon to the Alentejo army",
+    "lat": 38.57,
+    "lon": -7.91,
+    "state": "read in part",
+    "page": "vilaflor1663.html",
+    "catalogue_id": null,
+    "image": "vilaflor1663_26may.jpg",
+    "credit": "Key recovered by Brice Dudout. Image: Arquivo Nacional Torre do Tombo, Luís de Miranda Pereira liv. 2 (PT/TT/LMP/0002), image m0037, via DigitArq",
+    "what": "King Afonso VI writes to the general while the Spanish take Évora.",
+    "source": "targets/vilaflor1663/NOTES.md"
+   },
+   {
+    "title": "Pepper and the Samorim",
+    "year": 1667,
+    "date": "1667",
+    "place": "Lisbon",
+    "lat": 38.722,
+    "lon": -9.139,
+    "state": "read before us",
+    "page": "portugal1667.html",
+    "catalogue_id": null,
+    "image": "lasry/portugal1667/leaf_1.jpg",
+    "credit": "Image: Bibliothèque nationale de France, Portugais 33, f59r, via Gallica; crop from George Lasry’s report",
+    "what": "Secret talks over pepper in India, with advice not to offend the Dutch.",
+    "source": "targets/portugal1667/NOTES.md"
+   },
+   {
+    "title": "Despatches to Luís da Cunha",
+    "year": 1700,
+    "date": "1697-1706",
+    "place": "Lisbon to Luís da Cunha",
+    "lat": 38.722,
+    "lon": -9.139,
+    "state": "read in part",
+    "page": "foyos1697.html",
+    "catalogue_id": null,
+    "image": null,
+    "credit": "Contributed by Craig Vander Galien",
+    "what": "Ten despatches on the Spanish succession, about four fifths deciphered.",
+    "source": "targets/foyos1697/NOTES.md"
+   }
+  ],
+  "searched": {
+   "what": "Fourteen volumes of the Torre do Tombo’s São Vicente collection were paged in full and showed no cipher; the rest was searched by catalogue words.",
+   "level": "pages",
+   "sources": [
+    "research/sweep_2026-12-29_antt_csv5/README.md",
+    "research/sweep_2026-12-11_antt_csv1/README.md",
+    "research/sweep_2026-11_bnp_portugal/README.md",
+    "research/COVERAGE.md"
+   ]
+  },
+  "blocked": "Catalogue entries often do not say that a letter is in cipher, so only paging finds them."
+ },
+ {
+  "id": "france-early-modern",
+  "name": "Early modern France",
+  "lat": 46.8,
+  "lon": 2.4,
+  "radius_km": 470,
+  "spans": [
+   {
+    "from": 1500,
+    "to": 1599,
+    "status": "found",
+    "note": "The national library holds hundreds of enciphered letters of ambassadors and nobles, many deciphered here."
+   },
+   {
+    "from": 1600,
+    "to": 1699,
+    "status": "found",
+    "note": "Ministers, generals and envoys from Richelieu on wrote in number ciphers."
+   },
+   {
+    "from": 1700,
+    "to": 1799,
+    "status": "found",
+    "note": "Diplomatic and colonial letters in large number codes survive."
+   }
+  ],
+  "examples": [
+   {
+    "title": "The gardener and the stonecutters",
+    "year": 1586,
+    "date": "30 January 1586",
+    "place": "Brouage?",
+    "lat": 45.866,
+    "lon": -1.073,
+    "state": "read here",
+    "page": "saintluc1586.html",
+    "catalogue_id": null,
+    "image": "saintluc1586_lead.jpg",
+    "credit": "Solved by George Lasry. Image: Bibliothèque nationale de France, Français 15572 f. 43 (Gallica); decipherment overlay by George Lasry",
+    "what": "An unsigned letter, wholly in cipher, that speaks of a household in cover names.",
+    "source": "targets/saintluc1586/NOTES.md"
+   },
+   {
+    "title": "Richelieu, two letters",
+    "year": 1629,
+    "date": "July 1629",
+    "place": "France",
+    "lat": 46.8,
+    "lon": 2.4,
+    "state": "read before us",
+    "page": "richelieu.html",
+    "catalogue_id": null,
+    "image": null,
+    "credit": "Printed deciphered by Avenel, 1858",
+    "what": "The key was rebuilt from nearby clear words; it was then found that Avenel had printed the text in 1858.",
+    "source": "docs/richelieu.html"
+   },
+   {
+    "title": "Villeneuve on Persia",
+    "year": 1737,
+    "date": "1737",
+    "place": "Constantinople to Jean Otter",
+    "lat": 41.01,
+    "lon": 28.97,
+    "state": "read here",
+    "page": "villeneuve1737.html",
+    "catalogue_id": null,
+    "image": "lasry/villeneuve1737/leaf_1.jpg",
+    "credit": "Deciphered by George Lasry. Image: Bibliothèque nationale de France, Français 22225, f145v, via Gallica; crop from George Lasry’s report",
+    "what": "French plans for trade and diplomacy in Persia, with news of the Ottoman and Russian armies.",
+    "source": "targets/villeneuve1737/NOTES.md"
+   }
+  ],
+  "searched": {
+   "what": "National library catalogues were searched by word and several volumes paged, among them 3,570 images of the Bellièvre papers, which showed no unread cipher.",
+   "level": "catalogues",
+   "sources": [
+    "research/sweep_2026-11_bellievre_gallica/README.md",
+    "research/sweep_2026-11-14_omont_bnf/README.md",
+    "research/archives_nationales/README.md",
+    "research/sweep_2026-11_france_departmental/README.md",
+    "research/hunt_2026-12-22/paging_bnf/README.md",
+    "research/COVERAGE.md"
+   ]
+  },
+  "blocked": "The foreign ministry’s archive and many local archives are not online letter by letter."
+ },
+ {
+  "id": "britain-early-modern",
+  "name": "Early modern England and Scotland",
+  "lat": 53.8,
+  "lon": -2,
+  "radius_km": 430,
+  "spans": [
+   {
+    "from": 1500,
+    "to": 1599,
+    "status": "found",
+    "note": "Tudor envoys’ cipher letters survive; English diplomatic cipher is first noted here about 1505."
+   },
+   {
+    "from": 1600,
+    "to": 1699,
+    "status": "found",
+    "note": "The Civil War and the exiled courts left many enciphered letters."
+   },
+   {
+    "from": 1700,
+    "to": 1799,
+    "status": "found",
+    "note": "Diplomatic and Jacobite ciphers continue; few were written up here."
+   }
+  ],
+  "examples": [
+   {
+    "title": "Wotton from Scotland",
+    "year": 1585,
+    "date": "1585",
+    "place": "Scotland to London",
+    "lat": 55.95,
+    "lon": -3.19,
+    "state": "read here",
+    "page": "wotton1585.html",
+    "catalogue_id": null,
+    "image": "wotton1585_lead.jpg",
+    "credit": "Names partly glossed in the printed calendar. Image: British Library, Add MS 32657 f. 167 (via DECODE R4841)",
+    "what": "Draft despatches in clear English with code numbers for people: 10 is King James.",
+    "source": "targets/wotton1585/NOTES.md"
+   },
+   {
+    "title": "Charles I to Prince Rupert",
+    "year": 1645,
+    "date": "1645",
+    "place": "Oxford",
+    "lat": 51.752,
+    "lon": -1.258,
+    "state": "read here",
+    "page": "rupert1645.html",
+    "catalogue_id": null,
+    "image": "rupert1645_lead.jpg",
+    "credit": "Key reconstructed by George Lasry. Image: British Library, Add MS 18983 f. 14, via DECODE R4921",
+    "what": "The king cannot move his guns without horses and asks his nephew to be ready to help him, perhaps to come and fetch them.",
+    "source": "targets/rupert1645/NOTES.md"
+   },
+   {
+    "title": "Urquhart’s verse in numbers",
+    "year": 1652,
+    "date": "1652",
+    "place": "London",
+    "lat": 51.507,
+    "lon": -0.128,
+    "state": "read before us",
+    "page": "urquhart.html",
+    "catalogue_id": null,
+    "image": "urquhart_octastich_lines.jpg",
+    "credit": "Rule published by Vals AI, August 2026. Image: Urquhart, The Jewel, ed. Jack and Lyall (1983), p. 212, photograph via HCPortal",
+    "what": "A poem hidden as numbers that point to words in Urquhart’s own book.",
+    "source": "targets/urquhart/NOTES.md"
+   },
+   {
+    "title": "Marlborough to Vienna",
+    "year": 1703,
+    "date": "30 November 1703",
+    "place": "London to Vienna",
+    "lat": 51.507,
+    "lon": -0.128,
+    "state": "read here",
+    "page": "marlborough1703.html",
+    "catalogue_id": null,
+    "image": null,
+    "credit": "Contributed by Feng-Yi (Hamilton) Wang",
+    "what": "Four words in thirty numbers, printed unsolved in 1845.",
+    "source": "targets/marlborough1703/NOTES.md"
+   }
+  ],
+  "searched": {
+   "what": "The National Archives catalogue was searched by word (11,568 records pulled), with no digitised original among the leads; printed calendars were searched too.",
+   "level": "catalogues",
+   "sources": [
+    "research/sweep_2026-11-15_tna_discovery/README.md",
+    "research/sweep_2026-11_tna_state_papers/README.md",
+    "research/sweep_2026-11_uk_ireland/README.md",
+    "research/sweep_2026-11-13_lambeth/README.md",
+    "research/COVERAGE.md"
+   ]
+  },
+  "blocked": "State papers are behind a subscription site, and many British Library images are offline."
+ },
+ {
+  "id": "holy-roman-empire",
+  "name": "Holy Roman Empire and Germany",
+  "lat": 51,
+  "lon": 10.2,
+  "radius_km": 430,
+  "spans": [
+   {
+    "from": 1500,
+    "to": 1599,
+    "status": "found",
+    "note": "Princes, chancellors and private writers used drawn signs, Greek letters and vowel codes."
+   },
+   {
+    "from": 1600,
+    "to": 1699,
+    "status": "found",
+    "note": "War and peace talks left many number ciphers, and printed books hid tricks in cipher."
+   },
+   {
+    "from": 1700,
+    "to": 1799,
+    "status": "found",
+    "note": "Court and diplomatic ciphers survive, with fewer examples written up here."
+   }
+  ],
+  "examples": [
+   {
+    "title": "Susanna’s verse",
+    "year": 1511,
+    "date": "about 1511",
+    "place": "Mainz",
+    "lat": 49.999,
+    "lon": 8.274,
+    "state": "read here",
+    "page": "mainz410.html",
+    "catalogue_id": null,
+    "image": null,
+    "credit": "Contributed by Luca Di Santo",
+    "what": "Under a note to a \"sister Odilia\" stand a German verse in Greek letters and a request for prayer in a vowel code.",
+    "source": "targets/mainz410/NOTES.md"
+   },
+   {
+    "title": "A Bavarian chancellor to Hesse",
+    "year": 1532,
+    "date": "8 December 1532",
+    "place": "Augsburg",
+    "lat": 48.371,
+    "lon": 10.898,
+    "state": "read here",
+    "page": "eck1532.html",
+    "catalogue_id": null,
+    "image": "eck1532_f140r.jpg",
+    "credit": "Contributed by William L. L. Williams V. Image: Hessisches Staatsarchiv Marburg, Best. 3 Nr. 1450 f. 140r (image 0148), via Arcinsys Hessen",
+    "what": "A chancellor reports French money and the emperor’s courtship, and begs for secrecy.",
+    "source": "targets/eck1532/NOTES.md"
+   },
+   {
+    "title": "A promised verdict",
+    "year": 1659,
+    "date": "1659",
+    "place": "Vienna to Münster",
+    "lat": 51.962,
+    "lon": 7.626,
+    "state": "read here",
+    "page": "fuerstenberg1659.html",
+    "catalogue_id": null,
+    "image": "fuerstenberg1659_lead.jpg",
+    "credit": "Solved by WAINUT. Image: Landesarchiv NRW Abt. Westfalen, W 004 (Manuskripte VI) Nr. 52, image 85",
+    "what": "The prince-bishop of Münster will win the case, and 700 thalers are promised.",
+    "source": "targets/fuerstenberg1659/NOTES.md"
+   },
+   {
+    "title": "How to cheat with a balance",
+    "year": 1667,
+    "date": "1667",
+    "place": "Hamburg",
+    "lat": 53.551,
+    "lon": 9.994,
+    "state": "read here",
+    "page": "voigt1667.html",
+    "catalogue_id": null,
+    "image": "voigt1667_s66.jpg",
+    "credit": "Contributed by Bryce Adams. Image: Bayerische Staatsbibliothek, Munich, 4 Math.p. 383, scan 66, via the Munich Digitization Center",
+    "what": "An author did not want to teach a trader’s trick, so the book prints it in cipher.",
+    "source": "targets/voigt1667/NOTES.md"
+   }
+  ],
+  "searched": {
+   "what": "German archive portals were searched with about 30 cipher words, giving thousands of hits that were sorted from descriptions; few letters were viewed.",
+   "level": "catalogues",
+   "sources": [
+    "research/archivportal_d/README.md",
+    "research/sweep_2026-11_german_portals/README.md",
+    "research/sweep_2026-11_german_portals_2/README.md",
+    "research/sweep_2026-11-14_gsta_deep/README.md",
+    "research/sweep_2026-11-14_german_state_dbs/README.md",
+    "research/COVERAGE.md"
+   ]
+  },
+  "blocked": "Many files are described but not digitised."
+ },
+ {
+  "id": "austria-habsburg",
+  "name": "Habsburg Austria",
+  "lat": 47.8,
+  "lon": 15,
+  "radius_km": 350,
+  "spans": [
+   {
+    "from": 1500,
+    "to": 1599,
+    "status": "found",
+    "note": "Letters between Ferdinand I, his agents and his envoys at the Ottoman court carry cipher."
+   },
+   {
+    "from": 1600,
+    "to": 1699,
+    "status": "found",
+    "note": "Generals and regents of the Thirty Years War wrote in cipher."
+   },
+   {
+    "from": 1700,
+    "to": 1799,
+    "status": "found",
+    "note": "Diplomatic number ciphers survive, including letters of foreign envoys at Vienna."
+   }
+  ],
+  "examples": [
+   {
+    "title": "A spy at Fiume",
+    "year": 1532,
+    "date": "1532",
+    "place": "Fiume (Rijeka)",
+    "lat": 45.327,
+    "lon": 14.442,
+    "state": "read here",
+    "page": "ferducci1532.html",
+    "catalogue_id": null,
+    "image": null,
+    "credit": "Solved by Brice Dudout",
+    "what": "A report on Süleyman’s campaign that hides places, dates and the writer’s own name.",
+    "source": "targets/ferducci1532/NOTES.md"
+   },
+   {
+    "title": "Ferdinand I to his envoy Malvezzi",
+    "year": 1548,
+    "date": "1548",
+    "place": "Augsburg to Constantinople",
+    "lat": 48.371,
+    "lon": 10.898,
+    "state": "read here",
+    "page": "malvezzi1548.html",
+    "catalogue_id": null,
+    "image": "malvezzi1548_p4_back_to_clear.jpg",
+    "credit": "Read with the surviving key. Image: Hadtörténelmi Levéltár, Budapest, 1548/3, p. 4, via DECODE R366",
+    "what": "Instructions for talks with the sultan, in drawn signs with Latin words as decoys.",
+    "source": "targets/malvezzi1548/NOTES.md"
+   },
+   {
+    "title": "Claudia de’ Medici to Piccolomini",
+    "year": 1646,
+    "date": "1646",
+    "place": "Innsbruck",
+    "lat": 47.269,
+    "lon": 11.393,
+    "state": "read in part",
+    "page": "claudiamedici1646.html",
+    "catalogue_id": null,
+    "image": null,
+    "credit": "Solved by WAINUT",
+    "what": "The former regent of Tyrol complains that the Duke of Lorraine is a doubtful ally.",
+    "source": "targets/claudiamedici1646/NOTES.md"
+   },
+   {
+    "title": "Hamel Bruynincx from Vienna",
+    "year": 1737,
+    "date": "15 January 1737",
+    "place": "Vienna to Constantinople",
+    "lat": 48.208,
+    "lon": 16.373,
+    "state": "read here",
+    "page": "hamel1737.html",
+    "catalogue_id": null,
+    "image": "hamel1737_lead.jpg",
+    "credit": "Solved by David Oranchak with this project. Image: Nationaal Archief, The Hague, 1.02.20 inv. 33, scan NL-HaNA_1.02.20_33_0114 (right page), via the Nationaal Archief IIIF server",
+    "what": "A Dutch envoy asks whether the emperor could send Russia the promised troops.",
+    "source": "targets/hamel1737/NOTES.md"
+   }
+  ],
+  "searched": {
+   "what": "The Vienna state archive's database was searched by word (2,090 records) and about 760 catalogue entries were opened; the national library's catalogue was searched with cipher words.",
+   "level": "catalogues",
+   "sources": [
+    "research/sweep_2026-11_hhsta_ais/README.md",
+    "research/aut_hhsta/README.md",
+    "research/sweep_2026-11-15_oenb_deep/README.md",
+    "research/sweep_2026-11-15_austria_swiss/README.md",
+    "research/COVERAGE.md"
+   ]
+  },
+  "blocked": "Most of the archive is not digitised, and descriptions rarely mention cipher."
+ },
+ {
+  "id": "hungary-transylvania",
+  "name": "Hungary and Transylvania",
+  "lat": 46.9,
+  "lon": 21.3,
+  "radius_km": 330,
+  "spans": [
+   {
+    "from": 1387,
+    "to": 1427,
+    "status": "searched_none",
+    "note": "The printed records of King Sigismund’s reign were searched as text; the one cipher mentioned, in 1427, belonged to a Milanese envoy."
+   },
+   {
+    "from": 1428,
+    "to": 1479,
+    "status": "not_searched",
+    "note": "No sweep covers these years."
+   },
+   {
+    "from": 1480,
+    "to": 1549,
+    "status": "found",
+    "note": "The court of Queen Beatrice and Italian agents in Hungary wrote in cipher."
+   },
+   {
+    "from": 1550,
+    "to": 1719,
+    "status": "found",
+    "note": "Princes and nobles of Hungary and Transylvania used ciphers widely, above all in the Kemény, Thököly and Rákóczi years."
+   },
+   {
+    "from": 1720,
+    "to": 1799,
+    "status": "barely",
+    "note": "Little from these years was written up here."
+   }
+  ],
+  "examples": [
+   {
+    "title": "Queen Beatrice to her sister",
+    "year": 1486,
+    "date": "1486",
+    "place": "Buda",
+    "lat": 47.496,
+    "lon": 19.04,
+    "state": "read before us",
+    "page": "beatrice1486.html",
+    "catalogue_id": null,
+    "image": null,
+    "credit": "Printed deciphered in 1878",
+    "what": "A queen’s letter to Ferrara with secret passages, printed with its solution in 1878.",
+    "source": "targets/beatrice1486/NOTES.md"
+   },
+   {
+    "title": "An agent at Eger",
+    "year": 1520,
+    "date": "25 July 1520",
+    "place": "Eger",
+    "lat": 47.903,
+    "lon": 20.377,
+    "state": "read in part",
+    "page": "cistarelli1520.html",
+    "catalogue_id": null,
+    "image": "cistarelli1520_r1137.jpg",
+    "credit": "Key pattern found by Chimdindu Denalex Orakwue. Image: Archivio di Stato di Modena, Ambasciatori, Ungheria b. 4, Cistarelli no. 3, p. 2, via Vestigia 1904",
+    "what": "Cardinal Ippolito d’Este’s agent reports 2,000 ducats to change into gold at the fair.",
+    "source": "targets/cistarelli1520/NOTES.md"
+   },
+   {
+    "title": "Hungarian letters in invented signs",
+    "year": 1662,
+    "date": "27 May and 14 June 1662",
+    "place": "Transylvania",
+    "lat": 47.15,
+    "lon": 23.88,
+    "state": "read here",
+    "page": "ebeni1662.html",
+    "catalogue_id": null,
+    "image": "ebeni1662_r4947.jpg",
+    "credit": "Solved by Andrew Beling. Image: Romanian National Archives, Sibiu, J. Benigni von Mindenberg collection, Benigni_07-01, via DECODE R4947",
+    "what": "After Prince Kemény’s fall his party waits for the emperor’s relief, which does not come.",
+    "source": "targets/ebeni1662/NOTES.md"
+   },
+   {
+    "title": "A newsletter for Rákóczi",
+    "year": 1706,
+    "date": "1706",
+    "place": "to Prince Rákóczi",
+    "lat": 48.4,
+    "lon": 21.7,
+    "state": "read before us",
+    "page": "vetesi1705.html",
+    "catalogue_id": null,
+    "image": null,
+    "credit": null,
+    "what": "News from abroad under a cover name; someone at the time wrote the plain words over nearly every group.",
+    "source": "targets/vetesi1705/NOTES.md"
+   }
+  ],
+  "searched": {
+   "what": "The Hungarian archives’ online records list 825 cipher items in one Rákóczi-war series, 100 of them marked undeciphered; a national full-text portal gave 2,633 hits that were sorted.",
+   "level": "catalogues",
+   "sources": [
+    "research/sweep_2026-11-14_hungaricana/README.md",
+    "research/sweep_2026-11_hungary_czech/README.md",
+    "research/sweep_2026-12-31_chanceries14/README.md",
+    "research/COVERAGE.md"
+   ]
+  },
+  "blocked": "Many records have no images online."
+ },
+ {
+  "id": "poland-lithuania",
+  "name": "Poland-Lithuania",
+  "lat": 52.6,
+  "lon": 22,
+  "radius_km": 480,
+  "spans": [
+   {
+    "from": 1200,
+    "to": 1399,
+    "status": "barely",
+    "note": "The only item noted is a lead strip with unread signs found in Vilnius, which may not be a cipher."
+   },
+   {
+    "from": 1400,
+    "to": 1449,
+    "status": "searched_none",
+    "note": "Printed Polish and Lithuanian records were searched and no enciphered letter was found."
+   },
+   {
+    "from": 1450,
+    "to": 1529,
+    "status": "barely",
+    "note": "No sweep was aimed at these years."
+   },
+   {
+    "from": 1530,
+    "to": 1799,
+    "status": "found",
+    "note": "Royal envoys, hetmans and the rebels of the Bar Confederation wrote in cipher."
+   }
+  ],
+  "examples": [
+   {
+    "title": "Vilnius lead strip",
+    "year": 1350,
+    "date": "13th-14th century",
+    "place": "Vilnius, Lower Castle",
+    "lat": 54.686,
+    "lon": 25.29,
+    "state": "unread",
+    "page": null,
+    "catalogue_id": 12823,
+    "image": null,
+    "credit": null,
+    "what": "Signs and letters scratched on both sides of a strip of lead dug up in 2003.",
+    "source": "catalogue.json"
+   },
+   {
+    "title": "Besieged in Smolensk",
+    "year": 1633,
+    "date": "1633",
+    "place": "Smolensk",
+    "lat": 54.782,
+    "lon": 32.045,
+    "state": "read here",
+    "page": "smolensk1633.html",
+    "catalogue_id": null,
+    "image": "smolensk1633_lead.jpg",
+    "credit": "Image: Archiwum Główne Akt Dawnych, Warsaw, Archiwum Radziwiłłów dz. II nr 1116 f. 1r, via szukajwarchiwach.gov.pl",
+    "what": "The officials and citizens shut in the town beg the Lithuanian hetman for relief.",
+    "source": "targets/smolensk1633/NOTES.md"
+   },
+   {
+    "title": "Branicki’s plans",
+    "year": 1757,
+    "date": "1756-1757",
+    "place": "Białystok",
+    "lat": 53.132,
+    "lon": 23.169,
+    "state": "read here",
+    "page": "branicki1757.html",
+    "catalogue_id": null,
+    "image": null,
+    "credit": "Solved by Prabal Gupta",
+    "what": "Four letters with one key, on a planned manifesto and a fund of 146,000 francs for buying the Lithuanian local assemblies.",
+    "source": "targets/branicki1757/NOTES.md"
+   },
+   {
+    "title": "A secret address",
+    "year": 1771,
+    "date": "1771",
+    "place": "Prešov",
+    "lat": 48.998,
+    "lon": 21.239,
+    "state": "read here",
+    "page": "wesselwrapper1771.html",
+    "catalogue_id": null,
+    "image": "wesselwrapper1771_scan4.jpg",
+    "credit": "Contributed by Vincent Johansson. Image: Archiwum Państwowe w Łodzi, 39/592/0/1.4/162, scan 4, via szukajwarchiwach.gov.pl, public domain",
+    "what": "Two lines of nonsense on a wrapper turn out to be the address of the Crown treasurer.",
+    "source": "targets/wesselwrapper1771/NOTES.md"
+   }
+  ],
+  "searched": {
+   "what": "Eighty-four inventories of Warsaw’s central archive were searched by word, and later the national archives portal as well.",
+   "level": "catalogues",
+   "sources": [
+    "research/polish_archives/README.md",
+    "research/sweep_2026-11_polish_harvest/README.md",
+    "research/sweep_2026-12-31_chanceries14/README.md",
+    "research/hunt_2026-12-21/poland_slovakia/README.md",
+    "research/COVERAGE.md"
+   ]
+  },
+  "blocked": "The Polish portal has a bot check, so only part of it was searched."
+ },
+ {
+  "id": "czech-lands",
+  "name": "Czech lands",
+  "lat": 49.8,
+  "lon": 15.4,
+  "radius_km": 220,
+  "spans": [
+   {
+    "from": 1000,
+    "to": 1399,
+    "status": "not_searched",
+    "note": "No sweep covers these years."
+   },
+   {
+    "from": 1400,
+    "to": 1499,
+    "status": "found",
+    "note": "A priest’s name in cipher and bells with unread letter strings survive; the bells may not be ciphers."
+   },
+   {
+    "from": 1500,
+    "to": 1569,
+    "status": "barely",
+    "note": "Catalogue searches only."
+   },
+   {
+    "from": 1570,
+    "to": 1699,
+    "status": "found",
+    "note": "Letters from the imperial court at Prague and the papers of General Collalto hold cipher."
+   },
+   {
+    "from": 1700,
+    "to": 1799,
+    "status": "barely",
+    "note": "Catalogue searches only."
+   },
+   {
+    "from": 1800,
+    "to": 1913,
+    "status": "found",
+    "note": "Private postcards and newspaper notices in simple ciphers survive."
+   }
+  ],
+  "examples": [
+   {
+    "title": "A priest’s hidden name",
+    "year": 1475,
+    "date": "second half of the 15th century",
+    "place": "Prague (repository)",
+    "lat": 50.09,
+    "lon": 14.4,
+    "state": "unread",
+    "page": null,
+    "catalogue_id": 3806,
+    "image": null,
+    "credit": null,
+    "what": "A note hides the name of a priest in invented signs; no reading was found.",
+    "source": "catalogue.json"
+   },
+   {
+    "title": "News from Rudolf II’s court",
+    "year": 1577,
+    "date": "1577",
+    "place": "Prague and Breslau",
+    "lat": 50.09,
+    "lon": 14.4,
+    "state": "read here",
+    "page": "labbe1582.html",
+    "catalogue_id": null,
+    "image": "labbe1582_lead.jpg",
+    "credit": "Key recovered by AngusRobinson. Image: Bibliothèque nationale de France, via Gallica btv1b9060073v view 77",
+    "what": "Two French intelligence letters with runs of figures, almost wholly deciphered.",
+    "source": "targets/labbe1582/NOTES.md"
+   },
+   {
+    "title": "Leopold I to Charles II",
+    "year": 1680,
+    "date": "14 April 1680",
+    "place": "Prague to Madrid",
+    "lat": 50.09,
+    "lon": 14.4,
+    "state": "read in part",
+    "page": "leopold1680.html",
+    "catalogue_id": null,
+    "image": "leopold1680_lines.jpg",
+    "credit": "Key proposed by prinz-ai. Image: Biblioteca Nacional de España, RES/261/58, p. 5, via BNE Digital (CC BY 4.0)",
+    "what": "The emperor asks the king of Spain to have their envoys in Venice act together.",
+    "source": "targets/leopold1680/NOTES.md"
+   },
+   {
+    "title": "A Czech postcard",
+    "year": 1903,
+    "date": "4 March 1903",
+    "place": "Veselí",
+    "lat": 48.954,
+    "lon": 17.377,
+    "state": "read here",
+    "page": "zofie1903.html",
+    "catalogue_id": null,
+    "image": null,
+    "credit": "Contributed by M2gabyte",
+    "what": "Loose letters that hide a greeting in Czech and a toast in German.",
+    "source": "targets/zofie1903/NOTES.md"
+   }
+  ],
+  "searched": {
+   "what": "The Czech archives' online finding aids gave 19 leads known from descriptions only, and a second search gave six more, five of them seen on photographs.",
+   "level": "catalogues",
+   "sources": [
+    "research/sweep_2026-11_czech_slovak/README.md",
+    "research/sweep_2026-11_czech_chrome/README.md",
+    "research/sweep_2026-12-27_objects/README.md",
+    "research/COVERAGE.md"
+   ]
+  },
+  "blocked": "None of the 19 items found in the archive portals has images online; five found in a second search were seen on photographs."
+ },
+ {
+  "id": "sweden-denmark",
+  "name": "Sweden and Denmark 1500-1800",
+  "lat": 58.3,
+  "lon": 13.5,
+  "radius_km": 450,
+  "spans": [
+   {
+    "from": 1500,
+    "to": 1599,
+    "status": "found",
+    "note": "A few early examples survive: a scribe's note of 1517 from Strängnäs in a book of chants, and letters of the French envoy at Copenhagen."
+   },
+   {
+    "from": 1600,
+    "to": 1699,
+    "status": "found",
+    "note": "The Thirty Years War and the Scanian War left a large number of Swedish and Danish cipher letters."
+   },
+   {
+    "from": 1700,
+    "to": 1799,
+    "status": "found",
+    "note": "Royal and diplomatic ciphers continue to the end of the century."
+   }
+  ],
+  "examples": [
+   {
+    "title": "Danish reports from Stockholm",
+    "year": 1624,
+    "date": "1624",
+    "place": "Stockholm to Copenhagen",
+    "lat": 59.325,
+    "lon": 18.071,
+    "state": "read here",
+    "page": "galt1624.html",
+    "catalogue_id": null,
+    "image": null,
+    "credit": "Contributed by Viktor Kvant",
+    "what": "An envoy counts forty ships and three thousand soldiers, in triangles and rakes.",
+    "source": "targets/galt1624/NOTES.md"
+   },
+   {
+    "title": "Torstensson from the siege of Brno",
+    "year": 1645,
+    "date": "July 1645",
+    "place": "Brno",
+    "lat": 49.195,
+    "lon": 16.607,
+    "state": "read here",
+    "page": "torstenson1645.html",
+    "catalogue_id": null,
+    "image": null,
+    "credit": "Key recovered by Viktor Kvant",
+    "what": "Papers on the alliance with the prince of Transylvania, all in one number cipher.",
+    "source": "targets/torstenson1645/NOTES.md"
+   },
+   {
+    "title": "Malmö under threat",
+    "year": 1677,
+    "date": "4 and 9 June 1677",
+    "place": "Malmö",
+    "lat": 55.605,
+    "lon": 13.004,
+    "state": "read here",
+    "page": "fersen1677.html",
+    "catalogue_id": null,
+    "image": "fersen1677_lead.jpg",
+    "credit": "Key recovered by Viktor Kvant. Image: Riksarkivet, SE/RA/1134/12/1/7 (R0003389), image 00367 right, via the Riksarkivet IIIF service",
+    "what": "The governor reports cavalry without horses and two Swedish ships lost.",
+    "source": "targets/fersen1677/NOTES.md"
+   }
+  ],
+  "searched": {
+   "what": "The digitised diplomatic series of the Swedish National Archives were viewed as sheets of small images, and Danish foreign files were paged in several passes.",
+   "level": "pages",
+   "sources": [
+    "research/riksarkivet/README.md",
+    "research/sweep_2026-11-11_riksarkivet_paging/README.md",
+    "research/sweep_2026-11-11_tkua_paging/README.md",
+    "research/sweep_2026-11-13_nordic_paging/README.md",
+    "research/scandinavia/README.md",
+    "research/COVERAGE.md"
+   ]
+  },
+  "blocked": "Short cipher runs are easy to miss at small size, and undigitised volumes were not seen."
+ },
+ {
+  "id": "nordic-baltic-rim",
+  "name": "Finland, Norway, Iceland and the Baltics",
+  "lat": 63,
+  "lon": 8,
+  "radius_km": 1100,
+  "spans": [
+   {
+    "from": 1500,
+    "to": 1679,
+    "status": "barely",
+    "note": "One Norwegian-Danish letter of 1548 is described as having an original in cipher; otherwise only catalogues were searched."
+   },
+   {
+    "from": 1680,
+    "to": 1719,
+    "status": "found",
+    "note": "Swedish governors at Riga wrote to Charles XII in number code."
+   },
+   {
+    "from": 1720,
+    "to": 1779,
+    "status": "barely",
+    "note": "Only single Icelandic items were looked at."
+   },
+   {
+    "from": 1780,
+    "to": 1860,
+    "status": "found",
+    "note": "Icelandic scribes hid verses and names in secret alphabets, and Norwegian politics of 1814 used a sign cipher."
+   },
+   {
+    "from": 1861,
+    "to": 1913,
+    "status": "found",
+    "note": "Newspaper notices in Norway and a revolutionary contact list from Finland are deciphered."
+   },
+   {
+    "from": 1914,
+    "to": 1919,
+    "status": "barely",
+    "note": "Only catalogue searches."
+   },
+   {
+    "from": 1920,
+    "to": 1921,
+    "status": "found",
+    "note": "Soviet telegrams from Helsinki to Moscow survive as Polish intercepts, most of them unread."
+   }
+  ],
+  "examples": [
+   {
+    "title": "Riga to Charles XII",
+    "year": 1707,
+    "date": "7 April 1707",
+    "place": "Riga",
+    "lat": 56.949,
+    "lon": 24.105,
+    "state": "read here",
+    "page": "lewenhaupt1707.html",
+    "catalogue_id": null,
+    "image": null,
+    "credit": "Contributed by Viktor Kvant",
+    "what": "General Lewenhaupt reports the Russian build-up from Riga, in a number code.",
+    "source": "targets/lewenhaupt1707/NOTES.md"
+   },
+   {
+    "title": "Icelandic verses in secret letters",
+    "year": 1849,
+    "date": "1781, 1849 and about 1850",
+    "place": "Iceland",
+    "lat": 64.9,
+    "lon": -19,
+    "state": "read here",
+    "page": "js61verse1849.html",
+    "catalogue_id": null,
+    "image": null,
+    "credit": "Contributed by Andrew Beling, with AI agents",
+    "what": "Scribes' verses and names in numbers, runes and Greek letters.",
+    "source": "targets/js61verse1849/NOTES.md"
+   },
+   {
+    "title": "A royal match for Norway",
+    "year": 1814,
+    "date": "1814",
+    "place": "London to Norway",
+    "lat": 51.507,
+    "lon": -0.128,
+    "state": "read in part",
+    "page": "anker1814.html",
+    "catalogue_id": null,
+    "image": null,
+    "credit": "Key rebuilt by Brice Dudout",
+    "what": "Princess Charlotte will not marry the Prince of Orange, so Anker revives an old idea.",
+    "source": "targets/anker1814/NOTES.md"
+   },
+   {
+    "title": "Contacts among the soldiers",
+    "year": 1907,
+    "date": "December 1907",
+    "place": "Finland",
+    "lat": 60.17,
+    "lon": 24.94,
+    "state": "read in part",
+    "page": "psrfinland1907.html",
+    "catalogue_id": null,
+    "image": null,
+    "credit": "Contributed by Lance Skarada",
+    "what": "A folded strip lists Russian revolutionaries’ contacts in Finnish garrisons.",
+    "source": "targets/psrfinland1907/NOTES.md"
+   }
+  ],
+  "searched": {
+   "what": "Norwegian, Finnish, Estonian and Lithuanian archive catalogues were searched with cipher words; the Norwegian search covered 6,405 units and gave almost nothing before 1900.",
+   "level": "catalogues",
+   "sources": [
+    "research/sweep_2026-11_malta_nordic_baltic/README.md",
+    "research/sweep_2026-11-30_arkivportalen/README.md",
+    "research/sweep_2026-11_baltic_archives/README.md",
+    "research/iceland_ib45_lead_2026-12-28/README.md",
+    "research/COVERAGE.md"
+   ]
+  },
+  "blocked": "The Icelandic manuscript site asks for a captcha, and Latvian archives could not be searched item by item."
+ },
+ {
+  "id": "low-countries",
+  "name": "Low Countries",
+  "lat": 51.7,
+  "lon": 4.9,
+  "radius_km": 200,
+  "spans": [
+   {
+    "from": 600,
+    "to": 1099,
+    "status": "searched_none",
+    "note": "The outer leaves of the digitised early books of Ghent, Bruges and nearby abbeys were viewed; no cipher was seen."
+   },
+   {
+    "from": 1100,
+    "to": 1199,
+    "status": "found",
+    "note": "A whole book of Gospel readings from Brabant is written in an invented alphabet."
+   },
+   {
+    "from": 1200,
+    "to": 1399,
+    "status": "barely",
+    "note": "A sword from Alphen with unread letters is noted; it may not be a cipher, and no sweep aimed at these years."
+   },
+   {
+    "from": 1400,
+    "to": 1559,
+    "status": "barely",
+    "note": "Catalogue searches only."
+   },
+   {
+    "from": 1560,
+    "to": 1699,
+    "status": "found",
+    "note": "The Dutch Revolt and the wars with France left many enciphered letters."
+   },
+   {
+    "from": 1700,
+    "to": 1799,
+    "status": "found",
+    "note": "Dutch envoys’ number ciphers survive, also outside the country."
+   }
+  ],
+  "examples": [
+   {
+    "title": "Gospels in an invented alphabet",
+    "year": 1150,
+    "date": "12th century",
+    "place": "Villers-la-Ville, Brabant",
+    "lat": 50.59,
+    "lon": 4.53,
+    "state": "read in part",
+    "page": "vienna1134.html",
+    "catalogue_id": null,
+    "image": "vienna1134_lead.jpg",
+    "credit": "Image: Österreichische Nationalbibliothek, Cod. 1134 fol. 1r, via the ÖNB viewer (DTL_8053086, image 7)",
+    "what": "The readings for the church year, written from first page to last in made-up letters.",
+    "source": "targets/vienna1134/NOTES.md"
+   },
+   {
+    "title": "Letters of the Dutch Revolt",
+    "year": 1572,
+    "date": "1563-1572",
+    "place": "Low Countries to Nassau",
+    "lat": 51.7,
+    "lon": 4.9,
+    "state": "read here",
+    "page": "bergh1572.html",
+    "catalogue_id": null,
+    "image": null,
+    "credit": "Contributed by Jacob Houtrouw",
+    "what": "Plans of nobles and a letter to Alba intercepted by Orange, in several ciphers.",
+    "source": "targets/bergh1572/NOTES.md"
+   },
+   {
+    "title": "Maastricht asks for help",
+    "year": 1672,
+    "date": "27 June 1672",
+    "place": "Maastricht",
+    "lat": 50.851,
+    "lon": 5.691,
+    "state": "read here",
+    "page": "crommon1672.html",
+    "catalogue_id": null,
+    "image": "crommon1672_0569.jpg",
+    "credit": "Contributed by Andrew Beling. Image: Nationaal Archief, The Hague, States General 1.01.02 inv. 11670, scan 0569 (left page), via the archive’s viewer",
+    "what": "Two deputies ask the Spanish for an escort while the French invade.",
+    "source": "targets/crommon1672/NOTES.md"
+   },
+   {
+    "title": "No Spanish army",
+    "year": 1683,
+    "date": "24 June 1683",
+    "place": "Madrid to The Hague",
+    "lat": 52.08,
+    "lon": 4.311,
+    "state": "read here",
+    "page": "heemskerck1683.html",
+    "catalogue_id": null,
+    "image": null,
+    "credit": "Contributed by Jacob Houtrouw",
+    "what": "The Dutch envoy explains why Spain’s promise of 40,000 men is worth nothing.",
+    "source": "targets/heemskerck1683/NOTES.md"
+   }
+  ],
+  "searched": {
+   "what": "Outer leaves of 104 early Flemish books were viewed, the Dutch National Archives’ titles were searched (1,611 hits) and 649 Belgian inventories were searched by word.",
+   "level": "catalogues",
+   "sources": [
+    "research/sweep_2026-12-27_north_east_codices/README.md",
+    "research/nationaal_archief/README.md",
+    "research/belgium_lux/README.md",
+    "research/sweep_2026-11_netherlands_regional/README.md",
+    "research/sweep_2026-11-11_dutch_2/README.md",
+    "research/COVERAGE.md"
+   ]
+  },
+  "blocked": "Belgian series are mostly not digitised, and inventories seldom mention cipher."
+ },
+ {
+  "id": "switzerland",
+  "name": "Switzerland 1500-1900",
+  "lat": 46.8,
+  "lon": 8.2,
+  "radius_km": 160,
+  "spans": [
+   {
+    "from": 1500,
+    "to": 1599,
+    "status": "found",
+    "note": "Cardinal Schiner’s letters and a recipe collection from Aargau survive in cipher."
+   },
+   {
+    "from": 1600,
+    "to": 1699,
+    "status": "found",
+    "note": "Swedish and French agents in Zurich and Fribourg wrote in cipher."
+   },
+   {
+    "from": 1700,
+    "to": 1799,
+    "status": "found",
+    "note": "An alchemist’s pocket book and diplomatic papers hold cipher."
+   },
+   {
+    "from": 1800,
+    "to": 1913,
+    "status": "barely",
+    "note": "Single items only, such as a Mazzinian letter linked to Lugano."
+   }
+  ],
+  "examples": [
+   {
+    "title": "Cardinal Schiner to Henry VIII",
+    "year": 1516,
+    "date": "14 June 1516",
+    "place": "Trent to London",
+    "lat": 46.067,
+    "lon": 11.121,
+    "state": "read before us",
+    "page": "schiner1516.html",
+    "catalogue_id": null,
+    "image": "schiner1516_lead.jpg",
+    "credit": "Printed by A. Büchi, 1925. Image: A. Büchi (ed.), Korrespondenzen und Akten zur Geschichte des Kardinals Matth. Schiner II (Basel 1925), p. 67; scan: Swiss National Library, e-Helvetica nbdig-59316",
+    "what": "The Swiss cardinal writes to England in Latin with fourteen stretches in cipher; it was printed in 1925.",
+    "source": "targets/schiner1516/NOTES.md"
+   },
+   {
+    "title": "Recipes and party tricks",
+    "year": 1550,
+    "date": "16th century",
+    "place": "Aarau",
+    "lat": 47.392,
+    "lon": 8.044,
+    "state": "read here",
+    "page": "aarau1550.html",
+    "catalogue_id": null,
+    "image": null,
+    "credit": "Contributed by Jacob Houtrouw",
+    "what": "Invisible ink, cures for drink and lamps that make people look headless, with the key words hidden.",
+    "source": "targets/aarau1550/NOTES.md"
+   },
+   {
+    "title": "Zurich to Oxenstierna",
+    "year": 1641,
+    "date": "1637-1644",
+    "place": "Zurich",
+    "lat": 47.372,
+    "lon": 8.542,
+    "state": "read in part",
+    "page": "marinus1641.html",
+    "catalogue_id": null,
+    "image": "marinus1641_lead.jpg",
+    "credit": "Key recovered by Viktor Kvant. Image: Riksarkivet, Stockholm, SE/RA/2105/I/A/7/10 (R0003228), image 00455 right, Public Domain Mark, via the Riksarkivet IIIF server",
+    "what": "Sweden’s man in Zurich writes to the chancellor during the Thirty Years War.",
+    "source": "targets/marinus1641/NOTES.md"
+   },
+   {
+    "title": "A gold-maker’s pocket book",
+    "year": 1737,
+    "date": "1737",
+    "place": "Switzerland",
+    "lat": 46.8,
+    "lon": 8.2,
+    "state": "read in part",
+    "page": "ludovicus1737.html",
+    "catalogue_id": null,
+    "image": null,
+    "credit": "Contributed by Tarruck Wheeler",
+    "what": "It hides its title, its author and the names of the ingredients.",
+    "source": "targets/ludovicus1737/NOTES.md"
+   }
+  ],
+  "searched": {
+   "what": "About 75,000 records on the Swiss manuscript portal and the catalogues of several cantons were searched by word; no letters were paged.",
+   "level": "catalogues",
+   "sources": [
+    "research/sweep_2026-11_swiss_cantonal/README.md",
+    "research/sweep_2026-11-15_austria_swiss/README.md",
+    "research/sweep_2026-11-15_swiss_french/README.md",
+    "research/sweep_2026-11_hab_swiss_german_libs/README.md",
+    "research/COVERAGE.md"
+   ]
+  },
+  "blocked": "Most cantonal files are not digitised."
+ },
+ {
+  "id": "russia-1500-1914",
+  "name": "Russia 1500-1914",
+  "lat": 56.5,
+  "lon": 40,
+  "radius_km": 1200,
+  "spans": [
+   {
+    "from": 1500,
+    "to": 1699,
+    "status": "found",
+    "note": "Church books carry unread notes in Old Permic letters and number codes, known here from print."
+   },
+   {
+    "from": 1700,
+    "to": 1749,
+    "status": "found",
+    "note": "Peter the Great’s and Anna’s ministers wrote in cipher."
+   },
+   {
+    "from": 1750,
+    "to": 1869,
+    "status": "barely",
+    "note": "Only printed collections and a few archive lists were searched."
+   },
+   {
+    "from": 1870,
+    "to": 1914,
+    "status": "found",
+    "note": "Diplomats, the police and revolutionaries all used ciphers; some letters are deciphered here."
+   }
+  ],
+  "examples": [
+   {
+    "title": "Peter the Great to his envoy",
+    "year": 1721,
+    "date": "1 June 1721",
+    "place": "Reval (Tallinn) to Berlin",
+    "lat": 59.437,
+    "lon": 24.754,
+    "state": "read in part",
+    "page": "peter1721.html",
+    "catalogue_id": null,
+    "image": "peter1721_lead.jpg",
+    "credit": "Contributed by Andrew Beling. Image: Russian State Archive of Ancient Acts (RGADA), folio unverified; digital copy from the Museum of Cryptography, published by Pavel Kanaev on Habr (Bastion)",
+    "what": "The tsar writes to the Russian envoy in Berlin in the last months of the Great Northern War.",
+    "source": "targets/peter1721/NOTES.md"
+   },
+   {
+    "title": "Instructions for Persia",
+    "year": 1737,
+    "date": "1737",
+    "place": "St Petersburg to Persia",
+    "lat": 59.934,
+    "lon": 30.336,
+    "state": "read here",
+    "page": "ostermann1737.html",
+    "catalogue_id": null,
+    "image": "ostermann1737_lead.jpg",
+    "credit": "Contributed by Malcolm McBratney. Also solved independently by Prizmic. Image: Gosudarstvennyi arkhiv Astrakhanskoi oblasti (GKUAO GAAO), f. 394 op. 1 dop. d. 11 l. 21, via Wikimedia Commons (public domain)",
+    "what": "Orders to the Russian resident in Persia; another solver, Prizmic, had published a solution ten days earlier.",
+    "source": "targets/ostermann1737/NOTES.md"
+   },
+   {
+    "title": "Money for the party",
+    "year": 1908,
+    "date": "January 1908",
+    "place": "Russia",
+    "lat": 51.66,
+    "lon": 39.2,
+    "state": "read here",
+    "page": "psrletter1908.html",
+    "catalogue_id": null,
+    "image": null,
+    "credit": "Contributed by Jacob Houtrouw",
+    "what": "An urgent request for roubles, keyed to a fable by Krylov.",
+    "source": "targets/psrletter1908/NOTES.md"
+   },
+   {
+    "title": "An unread note in a chant book",
+    "year": 1647,
+    "date": "1647",
+    "place": "Kashira, Russia",
+    "lat": 54.834,
+    "lon": 38.151,
+    "state": "unread",
+    "page": null,
+    "catalogue_id": 3730,
+    "image": null,
+    "credit": null,
+    "what": "A short run of signs beside a cipher signature that is solved in print; this one is not.",
+    "source": "catalogue.json"
+   }
+  ],
+  "searched": {
+   "what": "One state archive’s catalogue was searched with 18 word stems (194 files) and the navy archive’s titles were searched; nothing was viewed.",
+   "level": "catalogues",
+   "sources": [
+    "research/sweep_2026-11_russia/README.md",
+    "research/sweep_2026-12-07_500_russian_revolution/README.md",
+    "research/hunt_2026-12-22/ukraine_russia/README.md",
+    "research/sweep_2026-12-27_slavic_georgian_byzantine/README.md",
+    "research/COVERAGE.md"
+   ]
+  },
+  "blocked": "The main archives of old diplomacy, RGADA and AVPRI, could not be reached at all."
+ },
+ {
+  "id": "ukraine-belarus",
+  "name": "Ukraine and Belarus 1500-1950",
+  "lat": 50.8,
+  "lon": 28.5,
+  "radius_km": 520,
+  "spans": [
+   {
+    "from": 1500,
+    "to": 1669,
+    "status": "not_searched",
+    "note": "No sweep covers these years."
+   },
+   {
+    "from": 1670,
+    "to": 1710,
+    "status": "described",
+    "note": "A Minsk archive list names letters to the Sobieski family as partly enciphered; none was seen."
+   },
+   {
+    "from": 1711,
+    "to": 1899,
+    "status": "barely",
+    "note": "Only a few single items were noted."
+   },
+   {
+    "from": 1900,
+    "to": 1917,
+    "status": "found",
+    "note": "Revolutionaries’ letters survive in archives in Kyiv and elsewhere, mostly known from lists."
+   },
+   {
+    "from": 1918,
+    "to": 1921,
+    "status": "found",
+    "note": "Underground Communists and the Red Army used ciphers during the civil war."
+   },
+   {
+    "from": 1922,
+    "to": 1943,
+    "status": "not_searched",
+    "note": "No sweep covers these years."
+   },
+   {
+    "from": 1944,
+    "to": 1950,
+    "status": "found",
+    "note": "The Ukrainian Insurgent Army enciphered names, places and reports."
+   }
+  ],
+  "examples": [
+   {
+    "title": "Underground appeal from Kharkiv",
+    "year": 1919,
+    "date": "about 1919",
+    "place": "Kharkiv",
+    "lat": 49.993,
+    "lon": 36.231,
+    "state": "read in part",
+    "page": "kravtsov1919.html",
+    "catalogue_id": null,
+    "image": null,
+    "credit": "Solved by Craig Vander Galien",
+    "what": "A Communist in hiding asks for leaflets, money and help for prisoners.",
+    "source": "targets/kravtsov1919/NOTES.md"
+   },
+   {
+    "title": "Papers of the insurgents",
+    "year": 1947,
+    "date": "1945-1950",
+    "place": "Western Ukraine",
+    "lat": 49.84,
+    "lon": 24.03,
+    "state": "read in part",
+    "page": "upa1945.html",
+    "catalogue_id": null,
+    "image": null,
+    "credit": "Contributed by Feng-Yi (Hamilton) Wang and Andrew Beling",
+    "what": "A meeting with its password, false weapon counts and a medic’s life, in five ciphers.",
+    "source": "docs/upa1945.html"
+   },
+   {
+    "title": "A company reports its dead",
+    "year": 1945,
+    "date": "25 November 1945 - 11 April 1946",
+    "place": "Yavoriv district",
+    "lat": 49.94,
+    "lon": 23.39,
+    "state": "read in part",
+    "page": "pereyaslavy1945.html",
+    "catalogue_id": null,
+    "image": null,
+    "credit": "Contributed by Andrew Beling",
+    "what": "Real names and villages are hidden in cipher, and the key is a date.",
+    "source": "targets/pereyaslavy1945/NOTES.md"
+   },
+   {
+    "title": "Fragment for Prince Jakub Sobieski",
+    "year": 1688,
+    "date": "12 May 1688",
+    "place": "Minsk (repository)",
+    "lat": 53.9,
+    "lon": 27.56,
+    "state": "unread",
+    "page": null,
+    "catalogue_id": 11077,
+    "image": null,
+    "credit": null,
+    "what": "An archive list calls it partly encrypted; it has not been seen here.",
+    "source": "catalogue.json"
+   }
+  ],
+  "searched": {
+   "what": "Two Kyiv state archives were sampled file by file and a large online archive of the liberation movement was listed and partly viewed; most of the region's archives were not.",
+   "level": "catalogues",
+   "sources": [
+    "research/hunt_2026-12-22/ukraine_russia/README.md",
+    "research/hunt_2026-12-22/avr2/README.md",
+    "research/sweep_2026-11_D_east_north/README.md",
+    "research/COVERAGE.md"
+   ]
+  },
+  "blocked": "Few inventories are online down to the single letter, and Belarusian archives were not reached."
+ },
+ {
+  "id": "malta",
+  "name": "Malta",
+  "lat": 35.9,
+  "lon": 14.45,
+  "radius_km": 40,
+  "spans": [
+   {
+    "from": 1530,
+    "to": 1599,
+    "status": "not_searched",
+    "note": "The archive of the Knights was never searched, so nothing can be said."
+   },
+   {
+    "from": 1600,
+    "to": 1669,
+    "status": "found",
+    "note": "Inquisitors on Malta wrote to Rome in cipher in the 1630s and 1640s, according to a printed inventory, and a French memoir to the Grand Master is deciphered."
+   },
+   {
+    "from": 1670,
+    "to": 1776,
+    "status": "not_searched",
+    "note": "No volume of these years was looked at."
+   },
+   {
+    "from": 1777,
+    "to": 1785,
+    "status": "found",
+    "note": "One Inquisition volume has a short cipher passage with the plain words written above it."
+   },
+   {
+    "from": 1786,
+    "to": 1849,
+    "status": "not_searched",
+    "note": "No sweep covers these years."
+   },
+   {
+    "from": 1850,
+    "to": 1859,
+    "status": "found",
+    "note": "The exile Mazzini wrote to his agent on Malta partly in cipher."
+   }
+  ],
+  "examples": [
+   {
+    "title": "Serristori to Cardinal Barberini",
+    "year": 1630,
+    "date": "30 September 1630 - 28 October 1631",
+    "place": "Malta to Rome",
+    "lat": 35.898,
+    "lon": 14.514,
+    "state": "unread",
+    "page": null,
+    "catalogue_id": 4198,
+    "image": null,
+    "credit": null,
+    "what": "The printed inventory notes a cipher without its decipherment; the letters are in Rome.",
+    "source": "catalogue.json"
+   },
+   {
+    "title": "Questions for the Grand Master",
+    "year": 1662,
+    "date": "about 1662, undated",
+    "place": "Malta",
+    "lat": 35.898,
+    "lon": 14.514,
+    "state": "read here",
+    "page": "nucheze1662.html",
+    "catalogue_id": null,
+    "image": "nucheze1662_f222r.jpg",
+    "credit": "Key published by S. Tomokiyo. Image: Bibliothèque nationale de France, Mélanges de Colbert 108 f. 222r, via Gallica (btv1b10035507b, view 228)",
+    "what": "A French admiral asks about attacking the ports of Barbary, and the Grand Master answers.",
+    "source": "targets/nucheze1662/NOTES.md"
+   },
+   {
+    "title": "Mazzini to Sceberras",
+    "year": 1854,
+    "date": "1854",
+    "place": "London to Malta",
+    "lat": 35.898,
+    "lon": 14.514,
+    "state": "read here",
+    "page": "mazzini1854sceberras.html",
+    "catalogue_id": null,
+    "image": "mazzini1854sceberras_p319.jpg",
+    "credit": "Contributed by warrofua. Image: Mazzini, Scritti editi ed inediti, Edizione Nazionale vol. LIII, p. 319, via the Internet Archive (scrittieditiedin53mazz)",
+    "what": "The Italian exile writes to his agent on Malta, with an address hidden in numbers that count the letters of a famous poem.",
+    "source": "targets/mazzini1854sceberras/NOTES.md"
+   }
+  ],
+  "searched": {
+   "what": "One Inquisition volume was paged in full (424 images), a second was viewed at small size and 30 images of a third were seen.",
+   "level": "pages",
+   "sources": [
+    "research/sweep_2026-12-28_malta_vhmml/README.md",
+    "research/sweep_2026-11-14_malta_balkans_romania/README.md",
+    "research/COVERAGE.md"
+   ]
+  },
+  "blocked": "The images need a login in a normal browser, and the archive of the Order of St John has not been searched."
+ },
+ {
+  "id": "greece-modern",
+  "name": "Greece 1500-1930",
+  "lat": 38.5,
+  "lon": 23.5,
+  "radius_km": 380,
+  "spans": [
+   {
+    "from": 1500,
+    "to": 1684,
+    "status": "barely",
+    "note": "One Venetian report from Crete of 1573 is listed as largely in cipher; it was not seen."
+   },
+   {
+    "from": 1685,
+    "to": 1685,
+    "status": "found",
+    "note": "A letter from Coron during the Venetian conquest is deciphered in part."
+   },
+   {
+    "from": 1686,
+    "to": 1819,
+    "status": "barely",
+    "note": "A file from the Ionian Islands of 1807-1814 is described as holding three enciphered pieces."
+   },
+   {
+    "from": 1820,
+    "to": 1829,
+    "status": "found",
+    "note": "A cipher note from the War of Independence is deciphered."
+   },
+   {
+    "from": 1830,
+    "to": 1899,
+    "status": "not_searched",
+    "note": "No sweep covers these years."
+   },
+   {
+    "from": 1900,
+    "to": 1925,
+    "status": "found",
+    "note": "Government and consular telegrams in cipher or code survive, some with the clear text."
+   }
+  ],
+  "examples": [
+   {
+    "title": "Letter from Coron",
+    "year": 1685,
+    "date": "1 September 1685",
+    "place": "Koroni, Peloponnese",
+    "lat": 36.795,
+    "lon": 21.957,
+    "state": "read in part",
+    "page": "coron1685.html",
+    "catalogue_id": null,
+    "image": null,
+    "credit": "Contributed by Luca Di Santo",
+    "what": "Written just after the Venetians took the town; the key came from the cipher alone.",
+    "source": "targets/coron1685/NOTES.md"
+   },
+   {
+    "title": "War of Independence note",
+    "year": 1826,
+    "date": "about 1826",
+    "place": "Greece",
+    "lat": 37.567,
+    "lon": 22.806,
+    "state": "read here",
+    "page": "nauplion1825.html",
+    "catalogue_id": null,
+    "image": null,
+    "credit": "Contributed by impossiblebearclaw",
+    "what": "A short Greek cipher from the years of the uprising, solved from the text alone.",
+    "source": "targets/nauplion1825/NOTES.md"
+   },
+   {
+    "title": "Code telegrams of the Interior Ministry",
+    "year": 1922,
+    "date": "January and March 1922",
+    "place": "Athens and Kozani",
+    "lat": 37.98,
+    "lon": 23.73,
+    "state": "read before us",
+    "page": "dioikitikon1922.html",
+    "catalogue_id": null,
+    "image": null,
+    "credit": "Contributed by Brice Dudout",
+    "what": "A minister replaces a postmaster; the offices kept both telegrams in clear as well.",
+    "source": "targets/dioikitikon1922/NOTES.md"
+   },
+   {
+    "title": "Telegram from Crete",
+    "year": 1906,
+    "date": "8 March 1906",
+    "place": "Chania to Athens",
+    "lat": 35.517,
+    "lon": 24.018,
+    "state": "unread",
+    "page": null,
+    "catalogue_id": 7137,
+    "image": null,
+    "credit": null,
+    "what": "A telegram in French with twelve number groups around two names and a few clear words; no solution is on the page.",
+    "source": "catalogue.json"
+   }
+  ],
+  "searched": {
+   "what": "The first images of 244 telegram records in the Venizelos archive were viewed, and a European portal was searched with 44 words; the Greek state archives were not.",
+   "level": "catalogues",
+   "sources": [
+    "research/audit_2026-12-13_benaki_telegrams/README.md",
+    "research/sweep_2026-11_balkans_greek/README.md",
+    "research/COVERAGE.md"
+   ]
+  },
+  "blocked": "Greek state archives could not be searched item by item."
+ },
+ {
+  "id": "europe-1800-1913",
+  "name": "Europe 1800-1913",
+  "lat": 48.5,
+  "lon": 8,
+  "radius_km": 1100,
+  "spans": [
+   {
+    "from": 1800,
+    "to": 1849,
+    "status": "found",
+    "note": "Napoleon’s ministries used large codes, and lovers began to use ciphers in newspapers."
+   },
+   {
+    "from": 1850,
+    "to": 1899,
+    "status": "found",
+    "note": "Personal columns, postcards and conspirators’ letters carry many simple ciphers."
+   },
+   {
+    "from": 1900,
+    "to": 1913,
+    "status": "found",
+    "note": "Diplomatic code telegrams, newspaper notices and picture postcards survive in numbers."
+   }
+  ],
+  "examples": [
+   {
+    "title": "After the peace of Tilsit",
+    "year": 1807,
+    "date": "July 1807",
+    "place": "Tilsit to Constantinople",
+    "lat": 55.08,
+    "lon": 21.89,
+    "state": "read before us",
+    "page": "talleyrand1807.html",
+    "catalogue_id": null,
+    "image": null,
+    "credit": "Deciphered by the embassy in 1807; key rebuilt by Brice Dudout",
+    "what": "The French ambassador learns what must be kept from the Turks.",
+    "source": "targets/talleyrand1807/NOTES.md"
+   },
+   {
+    "title": "Strangers in a Cologne newspaper",
+    "year": 1846,
+    "date": "17 April 1846 - 9 February 1871",
+    "place": "Cologne",
+    "lat": 50.938,
+    "lon": 6.96,
+    "state": "read in part",
+    "page": "koelnische1846.html",
+    "catalogue_id": null,
+    "image": "koelnische1846_tille.jpg",
+    "credit": "Contributed by Jacob Houtrouw. Image: Kölnische Zeitung, 28 January 1871, p. 8, Universitäts- und Landesbibliothek Bonn, via zeitpunkt.nrw. Public domain",
+    "what": "Someone breaks a private notice’s cipher and answers in the same numbers.",
+    "source": "targets/koelnische1846/NOTES.md"
+   },
+   {
+    "title": "A ring and a Valentine",
+    "year": 1870,
+    "date": "February 1870",
+    "place": "London",
+    "lat": 51.507,
+    "lon": -0.128,
+    "state": "read here",
+    "page": "standard1870.html",
+    "catalogue_id": null,
+    "image": null,
+    "credit": "Solved by Andrew Sabo",
+    "what": "Two people discuss a ring in a London paper; Charles Babbage had copied one notice.",
+    "source": "targets/standard1870/NOTES.md"
+   },
+   {
+    "title": "Carmen in Teplitz",
+    "year": 1883,
+    "date": "1864-1909",
+    "place": "Teplitz, Budapest, Graz and Prague",
+    "lat": 50.64,
+    "lon": 13.82,
+    "state": "read in part",
+    "page": "carmenteplitz1883.html",
+    "catalogue_id": null,
+    "image": null,
+    "credit": "Contributed by Bryce Adams",
+    "what": "A lover’s letters and other notices from five newspapers, with seven keys.",
+    "source": "targets/carmenteplitz1883/NOTES.md"
+   }
+  ],
+  "searched": {
+   "what": "Newspaper archives were searched in part, including 6,816 columns of one Paris paper; state archives were searched by catalogue words.",
+   "level": "catalogues",
+   "sources": [
+    "research/sweep_2026-12-26_echo_de_paris/README.md",
+    "research/sweep_2026-11_pares_diversos_19c/README.md",
+    "research/sweep_2026-11_riksarkivet_consuls/README.md",
+    "research/COVERAGE.md"
+   ]
+  },
+  "blocked": "Newspaper text recognition garbles ciphers, and only a few papers were covered."
+ },
+ {
+  "id": "europe-ww1",
+  "name": "Europe in the First World War",
+  "lat": 50,
+  "lon": 8,
+  "radius_km": 1300,
+  "spans": [
+   {
+    "from": 1914,
+    "to": 1918,
+    "status": "found",
+    "note": "Army radio, diplomatic telegrams, spies and soldiers’ postcards used ciphers, and many of their messages survive."
+   }
+  ],
+  "examples": [
+   {
+    "title": "Headquarters to the navy",
+    "year": 1914,
+    "date": "1914",
+    "place": "Great Headquarters to Berlin",
+    "lat": 49.63,
+    "lon": 6.16,
+    "state": "read before us",
+    "page": "kz2208.html",
+    "catalogue_id": null,
+    "image": "kz2208_cipher.jpg",
+    "credit": "Image: U.S. National Archives, RG 242, T1022 roll 1061, frame 35 (folio 86), via the National Archives Catalog",
+    "what": "A German telegram about British ports, the Baltic and airship sheds at Namur.",
+    "source": "targets/kz2208/NOTES.md"
+   },
+   {
+    "title": "A secret on a picture postcard",
+    "year": 1914,
+    "date": "22 October 1914",
+    "place": "Backnang",
+    "lat": 48.946,
+    "lon": 9.43,
+    "state": "read here",
+    "page": "backnang1914.html",
+    "catalogue_id": null,
+    "image": "backnang1914_card.jpg",
+    "credit": "Contributed by Craig Vander Galien with AI tools; the museum has solved a different card of its own. Image: Museumsstiftung Post und Telekommunikation, inv. 4.2019.869, message side (crop); © CC BY SA 4.0 Museumsstiftung Post und Telekommunikation, via the museum's online collection",
+    "what": "Ten digits replace the vowels and five consonants in a note to Fräulein Dieterich.",
+    "source": "targets/backnang1914/NOTES.md"
+   },
+   {
+    "title": "Ludendorff to Stockholm",
+    "year": 1918,
+    "date": "1918",
+    "place": "German headquarters to Stockholm",
+    "lat": 49.79,
+    "lon": 7.67,
+    "state": "read here",
+    "page": "ludendorff1918.html",
+    "catalogue_id": null,
+    "image": "ludendorff1918_lead.jpg",
+    "credit": "Solved by Craig Vander Galien and George Lasry. Image: National Archives (US), RG 59, M367 roll 141 frame 1264, via the NARA catalogue",
+    "what": "The offensive bled the enemy but failed in its second aim, the general admits.",
+    "source": "targets/ludendorff1918/NOTES.md"
+   },
+   {
+    "title": "ADFGVX radio messages",
+    "year": 1918,
+    "date": "1918",
+    "place": "Eastern Front",
+    "lat": 46.5,
+    "lon": 30.7,
+    "state": "read before us",
+    "page": "adfgvx.html",
+    "catalogue_id": null,
+    "image": null,
+    "credit": "Keys published in 2017",
+    "what": "German army messages damaged in transmission; ten of 22 decrypt and three more in part.",
+    "source": "targets/adfgvx/NOTES.md"
+   }
+  ],
+  "searched": {
+   "what": "Captured German files and American intercept files in Washington were searched roll by roll in part, and a public collection of wartime ciphers was compared.",
+   "level": "pages",
+   "sources": [
+    "research/nara_t1022_14rolls_2026-12-29/README.md",
+    "research/hunt_2026-12-22/nara_242/README.md",
+    "research/ww1ciphers_lasry_2026-12-31/README.md",
+    "research/nara_state/README.md",
+    "research/COVERAGE.md"
+   ]
+  },
+  "blocked": "Much of the traffic is still unread for lack of code books, and British and French files were searched by catalogue only."
+ },
+ {
+  "id": "europe-1919-1945",
+  "name": "Europe 1919-1945",
+  "lat": 51,
+  "lon": 17,
+  "radius_km": 1500,
+  "spans": [
+   {
+    "from": 1919,
+    "to": 1921,
+    "status": "found",
+    "note": "Soviet, Polish and Irish war messages survive in large numbers, many as intercepts."
+   },
+   {
+    "from": 1922,
+    "to": 1935,
+    "status": "barely",
+    "note": "Only single items are written up for these years."
+   },
+   {
+    "from": 1936,
+    "to": 1945,
+    "status": "found",
+    "note": "Messages survive from the Spanish Civil War, the German police and army, and resistance groups."
+   }
+  ],
+  "examples": [
+   {
+    "title": "Intercepted near Minsk",
+    "year": 1920,
+    "date": "19-24 December 1920",
+    "place": "Minsk",
+    "lat": 53.9,
+    "lon": 27.56,
+    "state": "read in part",
+    "page": "zara1920.html",
+    "catalogue_id": null,
+    "image": null,
+    "credit": "Solved by Craig Vander Galien, with a key contribution by tttzqw",
+    "what": "A Soviet order that liaison officers may not speak for the armistice commission.",
+    "source": "targets/zara1920/NOTES.md"
+   },
+   {
+    "title": "The IRA could not read it",
+    "year": 1921,
+    "date": "16 May 1921",
+    "place": "Nenagh, Co. Tipperary",
+    "lat": 52.862,
+    "lon": -8.197,
+    "state": "read here",
+    "page": "nenagh1921.html",
+    "catalogue_id": null,
+    "image": null,
+    "credit": "Solved by Andrew Beling",
+    "what": "A police telegram that the IRA copied but could not solve: a constable is coming by rail.",
+    "source": "targets/nenagh1921/NOTES.md"
+   },
+   {
+    "title": "Cloth for the legation",
+    "year": 1940,
+    "date": "14 September 1940",
+    "place": "Bratislava to Bucharest",
+    "lat": 48.144,
+    "lon": 17.11,
+    "state": "read here",
+    "page": "bucharest1940.html",
+    "catalogue_id": null,
+    "image": null,
+    "credit": "Solved by Craig Vander Galien",
+    "what": "A Slovak ministry telegram that orders 150 more metres of the same cloth.",
+    "source": "targets/bucharest1940/NOTES.md"
+   },
+   {
+    "title": "German police on the Eastern Front",
+    "year": 1942,
+    "date": "27 February 1942",
+    "place": "Mogilev",
+    "lat": 53.9,
+    "lon": 30.33,
+    "state": "read here",
+    "page": "orpo1942.html",
+    "catalogue_id": null,
+    "image": "orpo1942_d34.jpg",
+    "credit": "Key recovered by Amund S. Erichsen. Image: NARA, RG 457, HCC, Box 1386, GPD 665 item 3, via Weierud (CryptoCellar, 2020)",
+    "what": "Messages about escorts for transports of workers and a car to be fetched.",
+    "source": "targets/orpo1942/NOTES.md"
+   }
+  ],
+  "searched": {
+   "what": "Polish military intercept files were paged in many volumes, and American and other collections were searched in part.",
+   "level": "pages",
+   "sources": [
+    "research/hunt_2026-12-22/wbh_a/README.md",
+    "research/hunt_2026-12-22/wbh_b/README.md",
+    "research/hunt_2026-12-23/wbh_rest/README.md",
+    "research/hunt_2026-12-21/hcportal/README.md",
+    "research/COVERAGE.md"
+   ]
+  },
+  "blocked": "Machine ciphers such as Enigma were not the aim of the sweeps, and Russian archives could not be reached."
+ }
+]

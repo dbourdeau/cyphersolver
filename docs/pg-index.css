@@ -778,7 +778,7 @@ footer .in nav {display:flex;flex-wrap:wrap;gap:.65rem 1.25rem}
 .mapband {width:var(--spread);margin:clamp(1.4rem,3vw,2.4rem) auto}
 .mb-slides {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:clamp(.9rem,1.6vw,1.4rem)}
 .mapband a {display:flex;align-items:flex-end;position:relative;overflow:hidden;min-height:clamp(420px,38vw,500px);--mb-bg:#07131b;--mb-ink:#fff6e5;border-radius:var(--radius);background:var(--mb-bg);color:var(--mb-ink);text-decoration:none;border:1px solid #dfb36f55}
-.mapband a#comma,.mapband a#arabic-pages {--mb-bg:#0c0f1c}
+.mapband a#comma,.mapband a#arabic-pages,.mapband a#secret-world {--mb-bg:#0c0f1c}
 .mapband img {position:absolute;inset:0;display:block;width:100%;height:72%;object-fit:cover;object-position:62% 50%;transition:transform .6s}
 .mapband #comma img {object-position:50% 50%}
 .mapband a:hover img {transform:scale(1.025)}
