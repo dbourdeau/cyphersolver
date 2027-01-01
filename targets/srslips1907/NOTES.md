@@ -1,6 +1,6 @@
 # srslips1907: slips of the Socialist Revolutionary Party, December 1907
 
-Status: in progress (read in part: 294 of 380 words of a list of names, addresses and passwords. State changed on 31 December 2026 after a comparison with George Lasry's reading. The write-up on the site is still to be made.)
+Status: in progress (read in part: 294 of 380 words of a list of names, addresses and passwords. State changed on 31 December 2026 after a comparison with George Lasry's reading. 77.4 % was under the 80 % then needed to write up a reading with workable gaps, so no page was made. Under the bar of 1 Jan 2027 it counts as read, and the write-up is still to be made.)
 
 Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
 
@@ -55,7 +55,7 @@ Key of the letters and reading: Brice Dudout (PR #3176). Key of the figures: Tar
 - Probable names and the 6 open places: a reader on the scans, best a person who reads Russian hands (workable).
 - Image 104, "from 4-5": with the figure key it is "from 4 to 3". Either hours are in plain figures or the place is misread - blocker: workable; a look at the scan.
 - Boat numbers on images 96 and 139 are not matched to known boats - blocker: workable.
-- Images 132 and 139: three lines and one figure that the contributor of issue #5175 sees on the scans are not in `transcription.txt` - blocker: workable; the IISG image server did not answer on 29 December 2026.
+- Images 132 and 139: three lines and one figure that the contributor of issue #5175 sees on the scans are not in `transcription.txt` - blocker: workable; the IISG image server did not answer on 29 December 2026, and reset every connection on 31 December 2026 (by script and in two browsers).
 
 ## Readings on ww1ciphers.com, from George Lasry's requests of 31 December 2026
 
