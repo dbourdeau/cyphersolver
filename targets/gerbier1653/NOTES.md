@@ -2,6 +2,8 @@
 
 **Status:** read in part (45 of 54 cipher words exact = 83.3%, 9 with a wrong, missing or extra letter; 344 of 345 alphabetic numbers valued, `77` is a misprint; the person codes `109`, `115`, `124`, `229` are open).
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 **Not a first break.** Daniel Bourdeau (23 December 2026) recovered this key and noted a draft reading in `research/hunt_2026-12-23/print_runs/held.json`. The work in this folder was done without it.
 
 ## Source & Catalogue Correction

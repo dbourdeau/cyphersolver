@@ -2,6 +2,8 @@
 
 Status: no write-up (one of the Soviet radiograms of 1921, listed on the page of targets/swet1921). Read in part: 90 of 99 cipher words stand whole (90.9%).
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 Contributor's summary: (**90 / 99 Russian cipher words stand whole verbatim, 90.91%, 9 holes** on the unmodified primary witness `CAW-WBH I.301.8.660/2 pp. 94–95`; **94 / 99 = 94.95%, 5 holes** under transparent two-witness archival collation with three scan-verified readings from the second Polish copy `pp. 99–100`; `396 / 398` pairs mapped on primary witness, `397 / 398` on collation).
 
 **Prior-art disclosure (`first_break: false`; see "Earlier publication" below):** Order `021` (`w = 28`) is absent from `targets/swet1921/pool.tsv`, `targets/swet1921/catalogue.tsv`, `targets/swet1921_latin/orders.tsv`, all merged `targets/swet*` folders, and all open GitHub issues/PRs. David Oranchak's Dec 21, 2026 blog page (`doranchak.github.io/misc-crypto-mysteries/cyphersolver-6254-radiogram/`) listed `#9154` (and companions `#9008`, `#9098`) with English summaries noting `new 021 (9154)` and hosted raw transcript `swet_open/transcripts/9154.txt`, together with the complete order, the transcribed groups and the undivided literal output, but without a word-divided Russian reading or a PR. Here we independently recovered the exact 28-column Order `021` ciphertext-only via pair-aware Numba simulated annealing, verified all 171 groups directly on native scans of BOTH `pp. 94–95` and `pp. 99–100`, confirmed Order `021` blind on `#9008` and `#9098`, and supply the full reproducible Cyphersolver package.

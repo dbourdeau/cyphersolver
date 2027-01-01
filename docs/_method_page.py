@@ -1,7 +1,7 @@
 """Build docs/method.html and docs/method-fr.html: how a reading is made, checked and graded, and by whom.
 
 Every figure on the two pages is counted here from the records when the site is built (review_counts below), never
-written by hand. Only the fixed rules are written in the text (the 95% bar, the 5 and 3 standard deviations, 40
+written by hand. Only the fixed rules are written in the text (the 75% and 40% thresholds, the 5 and 3 standard deviations, 40
 symbols, 6 shuffles, the 28 October 2026 vetting date).
 
 The reviewer classes follow the rule of the maintainers' count_reviews.py: one graded entry per outcome.texts[] item
@@ -379,9 +379,9 @@ def page_en(c, queue, names):
         ['a person working for the project', n(tr['human (project)'])], ['other, or not stated', n(F['tr_other'])]],
         total=['All documents', n(F['tr_total'])])
     state_t = table(['State', 'What it means', 'Documents'], [
-        ['<code>read</code>', 'coherent sentences, an English translation, and at least 95% of words read', n(st['read'])],
-        ['<code>read in part</code>', 'coherent sentences and a translation, but under 95% of words read', n(st['read in part'])],
-        ['<code>decoded, not read</code>', 'a decode that does not build sentences: shown, but not counted as a reading', n(st['decoded, not read'])],
+        ['<code>read</code>', 'coherent sentences, an English translation, and at least 75% of words read', n(st['read'])],
+        ['<code>read in part</code>', 'coherent sentences and a translation, and 40% to 75% of words read', n(st['read in part'])],
+        ['<code>decoded, not read</code>', 'under 40% of words read, or a decode that does not build sentences: shown, but not counted as a reading', n(st['decoded, not read'])],
         ['<code>not prose</code>', 'a key sheet, a code list, figures or names', n(st['not prose'])]],
         total=['All entries', '', n(c['texts'])])
     vmean = {'pass': 'the three conditions above', 'weak': 'at least 1 standard deviation above the shuffled fits, short of a pass',
@@ -398,7 +398,7 @@ def page_en(c, queue, names):
         ['Check write-ups', 'every push to <code>main</code> and every pull request',
          'page heads, dead links and HTML markup; the unit tests of the scripts', 'nothing about the readings themselves'],
         ['Reading check', 'every pull request, on the targets it changes only',
-         'for each <code>read</code> or <code>read in part</code> document: a grade A or B (its own, or the audit&rsquo;s) and an English translation; <code>read_share</code> at 0.95 or more for a <code>read</code> document, when it is recorded; that the target&rsquo;s class matches its documents',
+         'for each <code>read</code> or <code>read in part</code> document: a grade A or B (its own, or the audit&rsquo;s) and an English translation; <code>read_share</code> at 0.75 or more for a <code>read</code> document and 0.40 or more for a <code>read in part</code> one, when it is recorded; that the target&rsquo;s class matches its documents',
          'who gave the grade; the statistical test; the matched control; any comparison with the images; the targets the pull request does not touch']])
     return head(L, 'Method and review &mdash; how a reading is made, checked and graded',
                 'How each reading on Cyphersolver is transcribed, deciphered, tested and graded, who does each step, '
@@ -463,11 +463,11 @@ def page_en(c, queue, names):
 {state_t}
 <p><b>The share of words read</b> (<code>read_share</code>) counts cipher words only. In a letter that mixes clear text and cipher, it is measured over the words written in cipher; the clear words around them are neither read nor unread and stay out of both numerator and denominator.</p>
 <p>Only sure words count as read: a word counts as read when the key gives it, or the plain text beside it does, with nothing supplied. A probable word (<code>&#123;x&#125;</code>), an inferred or supplied word, a grade-M word and an unvalued code are holes, and so is a letter supplied inside a word. <code>read_share</code> is 1 minus the share of holes among the cipher words. It is counted by a script where the reading declares its markup.</p>
-<p>The 95% bar applies to the cipher words of each document. <b>Floor for short texts:</b> a document of fewer than 40 cipher words is <code>read</code> when its holes are at most 5% of its cipher words or at most 2 words, whichever allows more. The floor never applies to a text of 40 words or more, and the page and the record state the number of holes and that the floor was used.</p>
+<p>The 75% bar applies to the cipher words of each document. <b>Floor for short texts:</b> a document of fewer than 40 cipher words is <code>read</code> when its holes are at most 5% of its cipher words or at most 2 words, whichever allows more. The floor never applies to a text of 40 words or more, and the page and the record state the number of holes and that the floor was used.</p>
 <p>This number counts the holes the reader marked. It does not say whether the words read are right.</p>
 <p><b>The decryption and the reading are two files.</b> The decryption is the key applied to the transcription, sign by sign, with nothing edited: a word the key gets wrong stays wrong in it. The reading is that text made into sentences, and every letter or word in it that the key does not give for the signs as transcribed is marked; marked letters are holes. A text that is a decipherment of the time, a clear copy or an edition is labelled as such. This rule dates from 16 November 2026 (README, Conventions). An audit of the 54 targets its script flagged found words departing from the key, without a mark, in 35 of them; marks were added in 31 targets (858 places). The script could not compare 757 of 938 texts with their keys, so readings made before that date may still carry unmarked changes. The audit is in <a href="{REPO}/tree/main/research/decrypt_audit" rel="noopener"><code>research/decrypt_audit</code></a>.</p>
-<p>{n(c.get('read_no_share', 0))} documents in state <code>read</code> have no <code>read_share</code> recorded. For them, the 95% is not measured document by document.</p>
-<p>The 95% bar is the project&rsquo;s own. No standard of the field sets one.</p>
+<p>{n(c.get('read_no_share', 0))} documents in state <code>read</code> have no <code>read_share</code> recorded. For them, the 75% is not measured document by document.</p>
+<p>The two thresholds, 75% and 40%, follow George Lasry, who uses them for deciphered and partially deciphered. They date from 1 January 2027; the bar was 95% before, and older notes may cite it. No standard of the field sets one. A text that does not build sentences is not read at any share.</p>
 <p>One special case. In a code read with its surviving period key, a group one digit away from the value the sense needs counts as read, on three conditions. The slip can be seen on the image. The other groups of the word come from the key. The corrected groups spell the whole word. The group is marked <code>{{+...}}</code> in the text.</p>
 
 <h2 id="statistical-checks"><span class="num">07</span> The statistical test against false positives</h2>
@@ -586,9 +586,9 @@ def page_fr(c, queue, names):
         ['une personne travaillant pour le projet', n(tr['human (project)'])], ['autre, ou non indiqué', n(F['tr_other'])]],
         total=['Tous les documents', n(F['tr_total'])])
     state_t = table(['État', 'Ce que cela veut dire', 'Documents'], [
-        ['<code>read</code> (lu)', 'des phrases cohérentes, une traduction anglaise, et au moins 95&nbsp;% de mots lus', n(st['read'])],
-        ['<code>read in part</code> (lu en partie)', 'des phrases cohérentes et une traduction, mais moins de 95&nbsp;% de mots lus', n(st['read in part'])],
-        ['<code>decoded, not read</code> (décodé, non lu)', 'un décodage qui ne forme pas de phrases : montré, mais pas compté comme lecture', n(st['decoded, not read'])],
+        ['<code>read</code> (lu)', 'des phrases cohérentes, une traduction anglaise, et au moins 75&nbsp;% de mots lus', n(st['read'])],
+        ['<code>read in part</code> (lu en partie)', 'des phrases cohérentes et une traduction, et de 40 à 75&nbsp;% de mots lus', n(st['read in part'])],
+        ['<code>decoded, not read</code> (décodé, non lu)', 'moins de 40&nbsp;% de mots lus, ou un décodage qui ne forme pas de phrases : montré, mais pas compté comme lecture', n(st['decoded, not read'])],
         ['<code>not prose</code> (pas de la prose)', 'une table de chiffre, une liste de codes, des nombres ou des noms', n(st['not prose'])]],
         total=['Toutes les entrées', '', n(c['texts'])])
     vmean = {'pass': 'les trois conditions ci-dessus', 'weak': 'au moins 1 écart-type au-dessus des clés ajustées sur le mélange, sans réussir',
@@ -605,7 +605,7 @@ def page_fr(c, queue, names):
         ['Check write-ups', 'à chaque envoi sur <code>main</code> et à chaque demande de fusion',
          'les en-têtes des pages, les liens morts et le balisage HTML ; les tests unitaires des scripts', 'rien sur les lectures elles-mêmes'],
         ['Reading check', 'à chaque demande de fusion, sur les seules cibles qu’elle modifie',
-         'pour chaque document <code>read</code> ou <code>read in part</code> : une note A ou B (la sienne, ou celle de l’audit) et une traduction anglaise ; un <code>read_share</code> d’au moins 0,95 pour un document <code>read</code>, s’il est enregistré ; l’accord entre la classe de la cible et l’état de ses documents',
+         'pour chaque document <code>read</code> ou <code>read in part</code> : une note A ou B (la sienne, ou celle de l’audit) et une traduction anglaise ; un <code>read_share</code> d’au moins 0,75 pour un document <code>read</code> et 0,40 pour un document <code>read in part</code>, s’il est enregistré ; l’accord entre la classe de la cible et l’état de ses documents',
          'qui a donné la note ; le test statistique ; le témoin ; toute comparaison avec les images ; les cibles que la demande ne touche pas']])
     body = f'''<main>
 
@@ -660,11 +660,11 @@ def page_fr(c, queue, names):
 {state_t}
 <p><b>La part de mots lus</b> (<code>read_share</code>) ne compte que les mots chiffrés. Dans une lettre qui mêle texte clair et chiffre, elle se mesure sur les mots écrits en chiffre ; les mots en clair qui les entourent ne sont ni lus ni non lus et restent hors du numérateur comme du dénominateur.</p>
 <p>Seuls les mots sûrs comptent comme lus. Un mot est lu quand la clé le donne, ou le texte clair voisin, sans rien restituer. Un mot probable (<code>&#123;x&#125;</code>), un mot inféré ou restitué, un mot de note M et un code non valué sont des trous, de même qu’une lettre restituée à l’intérieur d’un mot. <code>read_share</code> vaut 1 moins la part des trous parmi les mots chiffrés. Elle est comptée par un script quand la lecture déclare son balisage.</p>
-<p>Le seuil de 95&nbsp;% s’applique aux mots chiffrés de chaque document. <b>Plancher des textes courts :</b> un document de moins de 40 mots chiffrés est <code>read</code> quand ses trous font au plus 5&nbsp;% de ses mots chiffrés ou au plus 2 mots, selon ce qui en permet le plus. Le plancher ne s’applique jamais à un texte de 40 mots ou plus, et la page et la fiche indiquent le nombre de trous et que le plancher a servi.</p>
+<p>Le seuil de 75&nbsp;% s’applique aux mots chiffrés de chaque document. <b>Plancher des textes courts :</b> un document de moins de 40 mots chiffrés est <code>read</code> quand ses trous font au plus 5&nbsp;% de ses mots chiffrés ou au plus 2 mots, selon ce qui en permet le plus. Le plancher ne s’applique jamais à un texte de 40 mots ou plus, et la page et la fiche indiquent le nombre de trous et que le plancher a servi.</p>
 <p>Ce nombre compte les trous que le lecteur a marqués. Il ne dit pas si les mots lus sont justes.</p>
 <p><b>Le déchiffrement et la lecture sont deux fichiers.</b> Le déchiffrement est la clé appliquée à la transcription, signe par signe, sans aucune retouche : un mot que la clé donne faux y reste faux. La lecture est ce texte mis en phrases, et toute lettre ou tout mot que la clé ne donne pas pour les signes tels que transcrits y est marqué ; les lettres marquées sont des trous. Un texte qui est un déchiffrement d’époque, une copie au net ou une édition est signalé comme tel. Cette règle date du 16 novembre 2026 (README, Conventions). Un audit des 54 cibles signalées par son script a trouvé des mots qui s’écartent de la clé, sans marque, dans 35 d’entre elles ; des marques ont été ajoutées dans 31 cibles (858 endroits). Le script n’a pas pu comparer 757 textes sur 938 à leur clé : des lectures faites avant cette date peuvent donc encore contenir des modifications non marquées. L’audit est dans <a href="{REPO}/tree/main/research/decrypt_audit" rel="noopener"><code>research/decrypt_audit</code></a>.</p>
-<p>{n(c.get('read_no_share', 0))} documents à l’état <code>read</code> n’ont pas de <code>read_share</code> enregistré. Pour eux, les 95&nbsp;% ne sont pas mesurés document par document.</p>
-<p>Le seuil de 95&nbsp;% est propre au projet. Aucune norme du domaine n’en fixe un.</p>
+<p>{n(c.get('read_no_share', 0))} documents à l’état <code>read</code> n’ont pas de <code>read_share</code> enregistré. Pour eux, les 75&nbsp;% ne sont pas mesurés document par document.</p>
+<p>Les deux seuils, 75&nbsp;% et 40&nbsp;%, suivent George Lasry, qui les emploie pour déchiffré et partiellement déchiffré. Ils datent du 1er janvier 2027 ; le seuil était de 95&nbsp;% auparavant, et des notes plus anciennes peuvent le citer. Aucune norme du domaine n’en fixe un. Un texte qui ne forme pas de phrases n’est lu à aucun taux.</p>
 <p>Un cas particulier. Dans un code lu avec la clé d’époque conservée, un groupe qui s’écarte d’un seul chiffre de la valeur qu’exige le sens compte comme lu, à trois conditions. L’erreur se voit sur l’image. Les autres groupes du mot viennent de la clé. Les groupes corrigés forment le mot entier. Le groupe est marqué <code>{{+...}}</code> dans le texte.</p>
 
 <h2 id="controles-statistiques"><span class="num">07</span> Le test statistique contre les faux positifs</h2>

@@ -2,6 +2,8 @@
 
 Status: read in part (30 Dec 2026). Four connected notices (1 February 1899, 4 September 1899, 6 September 1899, and 11 June 1900), 165 cipher words, 671 cipher letters (24 distinct symbols). Overall, 158 of 165 cipher words (95.8%; 160 of 165 = 97.0% in `docs/_replay.py`, where the split-space tokens `late`/`ly` match verbatim) and 666 of 671 cipher letters (99.3%) match the recovered key verbatim, with 7 word-level holes (5 compositor letter slips and 1 spurious word space splitting `lately` into `zohs zm`, recorded in `slips.tsv`; the author's own spelling `coressponding` on 1 February 1899 is enciphered faithfully letter-for-letter). The three later notices each pass the repository's 95% read bar (`97.6%`, `97.4%`, and `95.7%`), while 1 February 1899 sits at 35 of 38 words (`92.1%`, 3 compositor slips, exceeding the 2-hole short-text floor), so the series is classified `read in part` with external blocker `needs-physical-access`. Excluding the two soft-ink `j/i` glyphs on 6 September 1899 where the image allows two shapes and the shift +14 key established from the rest of the notices settles one (`vojs` and `sjsb`), 156 of 165 cipher words (94.5%) and 664 of 671 letters (99.0%) are unambiguous from the image alone. Key state: recovered from the ciphertext alone. No earlier reading was found.
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 ## The notices
 
 | Issue | Place | Type | Cipher words | Exact (key-settled) | Crisp image-only | Holes | Read before us |

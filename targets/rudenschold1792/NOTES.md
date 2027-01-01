@@ -2,6 +2,8 @@
 
 Status: read in part, open avenues (29 Dec 2026: 417 of 473 cipher words sure, 88.2%; 50 probable, 6 codes open). Until 29 Dec 2026 the count was 427 of 473 (90.3%); an independent copy of the whole cipher (issue #4910) took back 11 of our corrections, see "An independent copy". The first count, 467 of 473, took every word with a value as read; the review of PR #3959 counts as probable the words that need a value set after the measurement from this same letter, and the words where the reading departs from the key (*compte*, *lui dire*, *priai*).
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 ## Source and archival discovery
 
 - **Target document:** Kansallisarkisto (National Archives of Finland), *Gustaf Mauritz Armfeltin arkisto*, `1430075620` (*Brevväxling 1792b*), pp. 347–349 (`p347`, `p348L`, `p348R`, `p349`; 4 manuscript pages, 85 lines, 927 cipher groups). Headed `le 21 Decembre N° 97.`

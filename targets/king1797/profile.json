@@ -5,7 +5,7 @@
   "documents": [
     {
       "id": "no29-1797-04-13",
-      "read": "read in part",
+      "read": "read",
       "shelfmark": "NARA RG 59, Despatches from US Ministers to Great Britain, vol. 5, microfilm M30 roll 4 (NAID 188512917), frames 0092 right page (code) to 0096 right page (clear, signature); King's No. 29",
       "date": "13 Apr 1797",
       "year": 1797,
@@ -258,7 +258,8 @@
       ],
       "what": "All cipher passages (119 groups on 13 lines, 82 distinct, 6 marks) compared with no29_transcription.txt and key.tsv: groups reproduced here from the file; his readings 1051 (R12, R16), the unvalued mark on R08 and 269/769 on R14-R15 agree with the transcription; scan not opened; no change to key or reading (issue #2353, Craig Vander Galien, an AI-assisted check by his own account; not counted as a second human reader).",
       "result": "worked"
-    }
+    },
+    {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class stays read in part. No word was read or counted again.", "result": "partial"}
   ],
   "outcome": {
     "class": "read in part",
@@ -349,7 +350,7 @@
         "decryption": "no29_decryption.txt",
         "reading": "reading_no29.md",
         "language": "en",
-        "state": "read in part",
+        "state": "read",
         "read_share": 0.855,
         "summary": "King reports on Sweden: under the late regency (Duke Karl's guardianship, which ended when Gustav IV Adolf took over the government on 1 Nov 1796; Svenskt biografiskt lexikon, 'Gustav IV Adolf') Swedish policy favoured France; the young King is more national in outlook and French influence at Stockholm is less, so the President's answer to the Swedish overtures, declining them 'for the present', should be well received there. The overture is the Swedish minister Engeström's proposition to Thomas Pinckney, which Pickering answered through King on 17 Sept 1796 (Pickering to John Adams, 24 Sept 1798, Founders Online, Adams Papers 99-02-02-3023). The despatch then turns, in clear, to the Maryland Bank Stock, Captain Home and seamen.",
         "note": "Read share over cipher words only (16 Nov 2026): the decoded words of the coded paragraph, in italics in reading_no29.md, 65 of 76 read (0.855); the holes are the ten [?word] and overtur[e]. Whole letter, clear included, not the measure: 0.994 over the whole despatch (frames 0092-0096). Marked read in part: ten coded words rest on this letter's context alone and are marked [?word].",

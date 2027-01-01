@@ -65,7 +65,7 @@
   },
   {
    "id": "C",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Library of Congress, Manuscript Division, George B. McClellan Papers (mss31898), reel 6, images 248-249 (stamp 2850)",
    "date": "1861-06-20",
    "year": 1861,
@@ -1078,11 +1078,12 @@
    ],
    "what": "Enciphered again, every telegram equals its sheet word for word; twenty-one word counts equal the operator's. P equals a clear copy of the time (30 words), M another (42 words, one letter different), and L McClellan's own draft (66 words, one name different), all found in the same papers. J is Scott's despatch in the Official Records, with four slips and four added words. An independent check copied B, D and H to AE blind, laid out all thirty-one with its own script and got the same texts. A clear telegram of Stager of 20 July 1861 has the same news of Polk and Pillow as AD, and a clear order for a train of 22 July fits AE. The New York Herald of 16 July 1861, p. 4, has the column that AC names. A clear telegram of Colonel Stanley of 21 June reports the same loss as G, and McClellan's letter of 22 June the same regiments as H. R agrees with Buckner's letter of 28 June 1861 in the Tri-Weekly Kentucky Yeoman of 29 June 1861, p. 2, which it reports. Wallace's telegram of 26 June in clear answers N and repeats five of its expressions; Wallace's letter of 23 June answers K, and Rosecrans's telegrams of that day fit L.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 3 texts now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
   "provenance": "contributed",
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
   "method_basis": "For all but L, columns, route, size words and check words were recovered from the scrambled telegrams alone. L was read with the key printed by Plum. The clear papers of J, L, M, P, Y, Z, AA and AB were not used to find a rule; those of M, P, Z, AA and AB had been seen before the first copy of the sheet. Plum's printed cipher of the same family was looked up after the rule was found; its route fits K, N and O, with one column less. McClellan's and Davenport's clear telegrams about U were found after U was read.",
@@ -1172,7 +1173,7 @@
     "decryption": "decryption/C.txt",
     "reading": "reading/C.md",
     "language": "en",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.87,
     "cipher_words": 54,
     "holes": 7,
@@ -1412,7 +1413,7 @@
     "decryption": "decryption/T.txt",
     "reading": "reading/T.md",
     "language": "en",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.867,
     "cipher_words": 90,
     "holes": 12,
@@ -1426,7 +1427,7 @@
     "decryption": "decryption/U.txt",
     "reading": "reading/U.md",
     "language": "en",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.947,
     "cipher_words": 132,
     "holes": 7,

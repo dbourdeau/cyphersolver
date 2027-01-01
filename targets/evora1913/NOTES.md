@@ -3,6 +3,8 @@
 Status: read in part. 226 of 230 code groups have their word. Ten telegrams are complete; 4513 has 25 of 27 groups and 4514 has 6 of 8.
 Key state: recovered. A printed code book of 1890 and one page rule.
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 Catalogue 4509-4520, one key. Solved by João Costa (joaocpst-code, issue #3318).
 
 ## The telegrams

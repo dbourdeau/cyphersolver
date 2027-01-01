@@ -33,7 +33,7 @@
     "image_quality": "good",
     "notes": "Lines of 14 and 16 letters are so on the sheet (clerk's slips)."
    },
-   "read": "read in part"
+   "read": "read"
   },
   {
    "id": "b",
@@ -65,7 +65,7 @@
     "image_quality": "good",
     "notes": "Lines of 14 and 16 letters are so on the sheet (clerk's slips)."
    },
-   "read": "read in part"
+   "read": "read"
   }
  ],
  "system": {
@@ -181,7 +181,8 @@
    "kind": "literature search",
    "what": "George Lasry's requests of 31 December 2026 (research/ww1ciphers_lasry_2026-12-31/requests.md): 2 record(s) of this target copied into ww1ciphers_lasry.md with their credit lines and measured against our own decryption where we have one.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 2 texts now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
   "validation": {
@@ -190,7 +191,7 @@
    "notes": "docs/_validate.py has no Persian model; the solver scores and controls are in the solution steps."
   },
   "method": "key recovered from ciphertext-only",
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
   "method_basis": "The code book is printed; the letter table of each telegram was recovered by hill climbing on the book's alphabetical order and checked on its pages.",
   "contribution": [
@@ -263,7 +264,7 @@
     "decryption": "decryption_a.txt",
     "reading": "reading_a.md",
     "translation": "reading_a.md",
-    "state": "read in part",
+    "state": "read",
     "language": "fa",
     "cipher_words": 166,
     "holes": 19,
@@ -286,7 +287,7 @@
     "decryption": "decryption_b.txt",
     "reading": "reading_b.md",
     "translation": "reading_b.md",
-    "state": "read in part",
+    "state": "read",
     "language": "fa",
     "cipher_words": 201,
     "holes": 27,

@@ -2,6 +2,8 @@
 
 Status: read in part (Brice Dudout, 4 Nov 2026; 221 cipher words: 151 certain, 35 probable, 8 restored, 27 unresolved; 84.2% read, below the 95% rule; 19 words lost in the binding cap it at 91.4%).
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 Contributed by Brice Dudout (Europe chiffrée), with Claude Opus 5.5 agents. Lead no. 2183 found by WAINUT
 (https://github.com/WAINUTAI), who spotted the document in the Camerariana volumes. To be published as an explained partial reading:
 https://bdudout.github.io/europe-chiffree/en/documents.html#ligue-1633

@@ -2,6 +2,8 @@
 
 Status: read in part. 14 of 17 cipher words come from the key (82.4%). F. C. Beazley read two of the three notes in 1906. The witness of note 2 ("Witnes: Will Wright") and "Colonell Carleton" were read by Joshua Farrow with Claude (issue #4219, 26 Dec 2026, CC BY 4.0). No person has checked them.
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 ## Document
 
 - F. C. Beazley, "The Diary and Pedigree of Christopher Sanderson, of Eggleston", *The Genealogist*, n.s. XXII (1906), p. 25: https://archive.org/details/genealogist22lond/page/n40/mode/1up

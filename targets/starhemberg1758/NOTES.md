@@ -2,6 +2,8 @@
 
 Status: read in part. 176 of 190 cipher words are sure (92.6%), with the surviving 1752 key and no digit of the letter changed; fourteen are holes. Six of the fourteen (*es*, *Statssecretario*, *gleicher*, *entschließen*, *setzen*, *Beseres*) are read by the contributor from the alphabetical lists of the key book DECODE R1698, which differ from its numerical tables. With them the count is 182 of 190 (95.8%), a complete reading. The project has not seen those list entries or the photographs, so on 23 December 2026 the maintainers entered the letter at the lower count; a person who opens R1698, pages 2 and 4, can settle it.
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 [German](reading.md) · [English](translation.md) · [key output](decryption.txt)
 
 ## The document

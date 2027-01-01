@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "letter",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Madrid, Biblioteca Nacional de España, Mss/9373, ff. 235-236v",
    "date": "2 July 1624",
    "year": 1624,
@@ -166,10 +166,11 @@
    ],
    "what": "Stuart Hind proposed four values from the order of the word signs; Brice Dudout confirmed two of them (275 rey, gos buena) in other letters of the same key with a decipherment of the time. 290 of 363 words sure (79.9%).",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
-  "class": "read in part",
+  "class": "read",
   "key": "partial",
   "method": "read after matching with key from external sources",
   "method_basis": "Andrew Sabo matched the letter with K8, Brice Dudout's key of Philip IV's letters of 1624-25 (santacruz1624). The match was possible because Carlos Ortega had first recovered most of the key from the signs of this letter alone.",
@@ -261,7 +262,7 @@
     "reading": "reading.md",
     "translation": "translation.md",
     "language": "es",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.799,
     "cipher_words": 363,
     "holes": 73,

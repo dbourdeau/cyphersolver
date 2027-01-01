@@ -5,7 +5,7 @@
   "documents": [
     {
       "id": "S05",
-      "read": "read in part",
+      "read": "not read",
       "shelfmark": "CAW I.301.8.660/4 p.67 (cat #6482)",
       "date": "1921-05-02",
       "year": 1921,
@@ -39,7 +39,7 @@
     },
     {
       "id": "V01",
-      "read": "read in part",
+      "read": "not read",
       "shelfmark": "NARA RG 59, 861.00, M316-042-0265 lower (+ CAW 663/2 p.64, #9226)",
       "date": "1921-04-29",
       "year": 1921,
@@ -73,7 +73,7 @@
     },
     {
       "id": "041-0778",
-      "read": "read in part",
+      "read": "not read",
       "shelfmark": "NARA RG 59, 861.00, M316-041-0778 upper",
       "date": "1921-04-02 (sheet date)",
       "year": 1921,
@@ -233,7 +233,8 @@
       "kind": "verification",
       "what": "Write-up check: the key replay run, one typed image compared with the transcription of its opening groups, and the headline share restricted to the documents counted as read in part (README, a reading must read).",
       "result": "worked"
-    }
+    },
+    {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 3 texts now decoded, not read; class read in part -> not read. No word was read or counted again.", "result": "partial"}
   ],
   "outcome": {
     "method": "key recovered from ciphertext-only",
@@ -281,7 +282,7 @@
         },
         "label": "S05 · CAW I.301.8.660/4 p.67 (cat #6482) · 1921-05-02",
         "language": "ru",
-        "state": "read in part",
+        "state": "decoded, not read",
         "transcription": "texts/S05/tape.txt",
         "decryption": "texts/S05/decode.tsv",
         "reading": "texts/S05/ru.txt",
@@ -305,7 +306,7 @@
         },
         "label": "V01 · NARA M316-042-0265 lower (+ CAW 663/2 p.64, #9226) · 1921-04-29",
         "language": "ru",
-        "state": "read in part",
+        "state": "decoded, not read",
         "transcription": "texts/V01/tape.txt",
         "decryption": "texts/V01/decode.tsv",
         "reading": "texts/V01/ru.txt",
@@ -329,7 +330,7 @@
         },
         "label": "041-0778 · NARA M316-041-0778 upper · 1921-04-02 (sheet date)",
         "language": "ru",
-        "state": "read in part",
+        "state": "decoded, not read",
         "transcription": "texts/041-0778/tape.txt",
         "decryption": "texts/041-0778/decode.tsv",
         "reading": "texts/041-0778/ru.txt",
@@ -420,6 +421,6 @@
         "detail": "TNA HW 12/20–25 and RG 457 6707N are offline."
       }
     ],
-    "class": "read in part"
+    "class": "not read"
   }
 }

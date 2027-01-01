@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "vmmmmcxcvi",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Mazzini, Scritti, Ed. Naz. LXXXIX, letter VMMMMCXCVI, p. 201; autograph: Museo Centrale del Risorgimento, Rome, fondo E. Nathan, per the edition",
    "date": "[Genoa, May 1870]",
    "year": 1870,
@@ -99,7 +99,8 @@
    ],
    "what": "Review: signs compared with the page images and decoded again by script.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
   "validation": {
@@ -110,7 +111,7 @@
    "verdict": "not applicable",
    "notes": "Short text; see NOTES.md, Checks"
   },
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
   "method_basis": "The key was found by trying about four million lines of Italian text on the numbers (the contributor's search, not run again here). The edition prints an old partial explanation of six groups, which it calls far from exact; the other groups had none.",
@@ -161,7 +162,7 @@
     "reading": "reading.md",
     "translation": "translation.md",
     "language": "it",
-    "state": "read in part",
+    "state": "read",
     "cipher_words": 19,
     "holes": 3,
     "read_share": 0.842,

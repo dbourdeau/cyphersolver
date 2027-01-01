@@ -2,6 +2,8 @@
 
 Status: in progress (23 Oct 2026: all four letters read as sentences; FLW and one owl word sign open; class kept read in part, see Remaining gaps)
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 Split on 15 Oct 2026 under the one-key rule (George Lasry, 14 Oct 2026). This folder used to hold catalogue entry 162
 ("… to unknown recipient, 3 ciphertexts": DECODE R9403, R9414, R9415), three letters in three different ciphers. It
 now holds the one key it shares with part of catalogue entry 161 (`targets/kaa4591/`): Łaski's graphic cipher, called

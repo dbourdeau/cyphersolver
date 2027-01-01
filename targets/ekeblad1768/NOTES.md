@@ -2,6 +2,8 @@
 
 Status: read in part, open avenues (751 of 831 words, 90.4%, on a strict count).
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 Contributed by Jacob Houtrouw (TheLightningCount), with Claude (issue #3832, CC BY 4.0), from a lead of this repository's hunt of 22 December 2026 (`research/hunt_2026-12-22/paging_sweden/`). Images: Riksarkivet, A0073762 (public domain mark).
 
 ## The pieces

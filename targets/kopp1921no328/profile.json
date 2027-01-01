@@ -5,7 +5,7 @@
   "documents": [
     {
       "id": "caw-660-4-p75-76",
-      "read": "read in part",
+      "read": "read",
       "shelfmark": "Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), I.301.8.660 part 4, PDF pp. 75-76",
       "date": "1921-05-03",
       "year": 1921,
@@ -122,10 +122,11 @@
       "technique": [
         "statistical test"
       ]
-    }
+    },
+    {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
   ],
   "outcome": {
-    "class": "read in part",
+    "class": "read",
     "key": "recovered",
     "method": "read with known key",
     "method_basis": "Uses Craig Vander Galien's frozen targets/swet1921/key.tsv Russian substitution table unchanged together with independently recovered (009 is in swet1921_latin/orders.tsv; 063 and 077 match Oranchak's 21 Dec 2026 orders) 21-column SWET Order 063 permutation [11, 18, 20, 10, 3, 9, 14, 15, 6, 19, 2, 5, 7, 8, 0, 16, 1, 4, 12, 17, 13] (independently fitted via simulated annealing); 54 of 63 cipher words are exact (85.71%, 220/230 scored pairs exact = 95.7%, 0.0% unmarked differences).",
@@ -195,7 +196,7 @@
         "reading": "reading.md",
         "translation": "translation.md",
         "language": "ru",
-        "state": "read in part",
+        "state": "read",
     "reading_review": {"grade": "B", "by": "PR review of #3097 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-25", "note": "Connected text on the 24 million marks for Hassan Izzet. 54 of 63 words exact, the rest repaired in brackets."},
         "read_share": 0.857143,
         "cipher_words": 63,

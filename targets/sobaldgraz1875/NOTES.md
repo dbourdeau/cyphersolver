@@ -3,6 +3,8 @@
 Status: **read in part**
 Key state: recovered
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 Not in the catalogue. Tagespost (Graz), personal notices, Österreichische Nationalbibliothek, ANNO. No image is kept here.
 
 - 20 December 1875, p. 4: [gpt18751220](http://data.onb.ac.at/ANNO/gpt18751220?seite=4); 231 signs; 35 of 42 cipher words (83.3%): read in part

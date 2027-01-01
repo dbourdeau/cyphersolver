@@ -21,7 +21,7 @@ COLLECTIONS = [       # key, title, one line, slugs (the first with a picture of
         carranza1915 carranza1916 castro1916 pablogonzalez1916 gonzalez1916 millan1916 pesqueira1916 cabrera1916 washington1916 murguia1916 trevino1916
         estrada1916 obregon1916_calles calles1916 eaglepass1917 pesqueira1917 atoyac1918 maiocotte1920 zertuche1920 villarreal1920 gutierrez1923
         obregon1923 amaro1923 colunga1923 tijuana1923'''),
-    ('unaided', 'Broken from the ciphertext alone', 'No key, no crib, no earlier reading used, and at least 95% of the text deciphered.', None),
+    ('unaided', 'Broken from the ciphertext alone', 'No key, no crib, no earlier reading used, and at least 75% of the text deciphered.', None),
 ]
 
 

@@ -2,6 +2,8 @@
 
 Status: read in part, open avenues (28 of 31 words by the strict count; the other three have one wrong letter each).
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 German Foreign Office, Political Archive (PAAA), RZ 201/18497, image 262: form of the Peking telegraph office, signed by Edwin H. Conger, to Rear Admiral Louis Kempff on the U.S.S. Newark at Tongku. We have not seen the image.
 
 **Transcription and analysis: George Lasry**, [The WWI Cipher Repository](https://www.ww1ciphers.com/message/paaa-rz201-18497-img262), where the telegram stood as not deciphered on 26 December 2026. He had observed that the letters follow the frequencies of a language when taken by their place in the group, and that this is not the Red Code of Conger's telegrams to Washington. That observation is the way in. The key and the reading are ours. Since then the site shows the telegram with this key and reading, credited to Brice Dudout (page opened again in the review of 26 December 2026). Its notes name the same three wrong letters.

@@ -2,6 +2,8 @@
 
 Status: no write-up (one of the Soviet radiograms of 1921, listed on the page of `targets/swet1921`). Read in part (**48 of 54 Russian cipher words stand whole verbatim, 88.9%**, `222 / 222` pairs mapped, `0` unmapped under transparent two-witness archival collation; **28 / 54 = 51.9%** on Witness 1 `pp. 87–88` alone; **37 / 54 = 68.5%** on Witness 2 `p. 101` alone). **First break (`first_break: true`, `method: "key recovered from ciphertext-only"`):** recovers the **genuinely novel 21-column SWET Order `056`**, absent from `targets/swet1921/pool.tsv`, `targets/swet1921_latin/orders.tsv`, and every existing `targets/swet*` file, independently confirmed on **both** archival receptions (`z = +15.61` on Witness 1 alone; `z = +19.16` on Witness 2 alone; `0 / 5,000` on both).
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 Contributed by João Costa (`joaocpst-code`, Independent Researcher) with Antigravity (Gemini Neon), CC BY 4.0.
 
 [Combined transcription](transcription.txt) · [Witness 1 p. 87–88](transcription_p87.txt) · [Witness 2 p. 101](transcription_p101.txt) · [key](key.json) · [collated output](decryption.txt) · [W1 output](decryption_p87.txt) · [W2 output](decryption_p101.txt) · [Russian reading](reading.md) · [English translation](translation_en.txt) · [replay](replay.py) · [controls](control_results.json)

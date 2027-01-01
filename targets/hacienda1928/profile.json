@@ -40,7 +40,7 @@
   },
   {
    "id": "CMLXXV.88.8844",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Mexico City, CEHM-Carso, Fondo CMLXXV (Luis Montes de Oca), CMLXXV.88.8844",
    "date": "7 January 1928",
    "year": 1928,
@@ -75,7 +75,7 @@
   },
   {
    "id": "CMLXXV.89.8912",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Mexico City, CEHM-Carso, Fondo CMLXXV (Luis Montes de Oca), CMLXXV.89.8912",
    "date": "14 January 1928",
    "year": 1928,
@@ -322,11 +322,12 @@
    ],
    "what": "Recount after Daniel Bourdeau's decision in PR #4889: a word that a clear copy of the same message gives counts as read. 18534: 69 of 69 with its office clear copy (image 4), 65 by the key alone. 8844 stays at 116 of 124, since 88.8841 has other wording. All four cables: 294 of 308, 290 by the key alone.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 2 texts now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
   "validation": {"date": "2026-12-29", "model": "es-modern", "file": "validation.tsv", "tokens": 1742, "types": 188, "tokens_per_type": 9.27, "score": -2.223, "nulls": {"random keys": {"n": 200, "mean": -7.362, "sd": 0.313, "max": -6.634, "z": 16.4, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -3.883, "sd": 0.048, "max": -3.819, "z": 34.9, "p": 0.1429}}, "power": -3.072, "verdict": "pass", "notes": "claimed per-occurrence score -2.223; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -3.072"},
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
   "method": "key recovered based on adjacent plaintext",
   "method_basis": "The C, O, P, I and R alphabets come from 18534's cipher sheets aligned with its office clear copy; two more (X and A) from 8844 aligned with the clear text 8841. S and H of 8912 were rebuilt from that cable's words alone, with I, P and O known.",
@@ -416,7 +417,7 @@
     "reading": "texts/8844_reading.md",
     "translation": "texts/8844_translation.md",
     "language": "es",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.935,
     "cipher_words": 124,
     "holes": 8,
@@ -433,7 +434,7 @@
     "reading": "texts/8912_reading.md",
     "translation": "texts/8912_translation.md",
     "language": "es",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.943,
     "cipher_words": 53,
     "holes": 3,

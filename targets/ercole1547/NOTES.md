@@ -2,6 +2,8 @@
 
 Status: in progress. Contributed by pull request, not yet written up: the key was recovered from cipher lines 1-6 alone, frozen, and used for one decode of all 8 cipher lines (strict judge 388 of 435 letters, 89.2%; held-out lines 7-8 81 of 92, 88.0%). By the README read bar, counted in words, 76 of 97 words read as sense (0.784, `scripts/house_count.py`) with the one-letter slips counted as holes, so the target is filed read in part. A second pass (28 Nov 2026: every transcription doubt re-checked on the image, v2 transcription frozen, one decode with the same key) gives 80 of 97 (0.825); it is recorded beside the first pass, which stays the figure of record. The page, ledgers, DECODE queue and catalogue edit are left to the maintainers.
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 Contributed by Malcolm McBratney (Brisbane), working with Claude (Anthropic): Claude Fable 5.2 the solver session, Claude Opus 5.5 the strict judge and the assembly of this folder. Earlier attempt on this letter: Brice Dudout, 5 Nov 2026, "Not solved" (`targets/ariosto1559/NOTES.md`, "Not read, declared").
 
 Provenance tags: [measured] = counted or hashed from the files in this folder; [derived] = worked out from them; [sourced] = from a named source; [stated] = given by the contributor's working session, not checked here; [unverified] = a reading of the text not checked by anyone else.

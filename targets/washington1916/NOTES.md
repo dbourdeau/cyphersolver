@@ -2,6 +2,8 @@
 
 Status: read in part, 13 of 16 cipher words (81.2%), every gap with an outside blocker (key recovered from ciphertext-only by akmathes, PR #1893). Written up 17 Dec 2026 (`docs/washington1916.html`); the claims review is pending.
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 The key, transcription, decryption, reading and translation are akmathes's (Allen Matheson), from PR #1893
 (`targets/fapecft1916_more/`, head 93691b94c, 13 Dec 2026), issue #1885. This folder holds the one telegram of that
 pull request in this key (one key, one folder: the review of #1893, point 1). The files are copied byte for byte from

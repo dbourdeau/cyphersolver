@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "LXVIII-1.23.3165.1",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Mexico City, CEHM-Carso (Centro de Estudios de Historia de México, Fundación Carlos Slim), Fondo LXVIII-1 (Manuscritos del General Manuel Willars González [Pablo González]), LXVIII-1.23.3165.1",
    "date": "undated; probably May 1914 (inferred from the orders on Saltillo)",
    "year": 1914,
@@ -164,10 +164,11 @@
    "kind": "verification",
    "what": "Decrypt audit (research/decrypt_audit): the script flagged 7 of 60 compared words, each a letter c that its decrypt does not give. Cause: an artefact of the script. It skips the lines of the reading file that begin with '>' (the reading proper) and compares the section 'Coded runs', where it takes the run labels C02 to C08 for text: the 7 letters are those 7 labels. With the labels left out the same comparison gives 0 of 53 words. An own decoder from key_frozen.tsv (60 entries; c is 18 and 28) reproduces the eight lines of the decryption file; in the coded-run lines every letter equals the key's value or sits in one of the 10 marks; the capitals of the reading match those lines. No file other than NOTES.md and this profile was changed.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
-  "class": "read in part",
+  "class": "read",
   "key": "partial",
   "method": "key recovered based on adjacent plaintext",
   "method_basis": "Key rebuilt from the cipher and contemporary pencil decipherment of LXVIII-1.14.1943.1 (same fondo and recipient; targets/murguia1914), frozen and tested there on held-out page 4 (0.842 letter agreement), then applied unchanged to this bare sheet.",
@@ -221,7 +222,7 @@
     "reading": "reading_LXVIII-1.23.3165.1.md",
     "translation": "translation_LXVIII-1.23.3165.1.md",
     "language": "es",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.852,
     "summary": "Forces of 'esta División' are to move on Saltillo; González is to send one of the chiefs at Monterrey to cooperate in the operations under the immediate orders of General Villa; General Coss is to stand south of Saltillo on the enemy's line of retreat and attack him as he leaves, in concert with General Eulalio Gutiérrez on the Saltillo-San Luis line. The date (probably May 1914) is inferred.",
     "note": "61 coded words in 8 runs: 52 verbatim from the signs (85.2%), 2 with a marked repair ({+l}as, c{f/o}n), 7 with a guess for an unread group: 5 one-letter guesses, 2 letters in pertenecientes, and the word 'que' for ?9. The clear head of the message is partly faint.",

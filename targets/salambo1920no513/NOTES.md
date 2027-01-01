@@ -2,6 +2,8 @@
 
 Status: in progress. Read in part (11 of 39 cipher words exact = 28.2%, 23 bracket-marked Morse/clerk repairs, 5 doubtful spans; 0.0% unmarked replay diffs; resolves Family 21 tail pair `(6, 19)`).
 
+Class since 1 Jan 2027: **decoded, not read (under 40% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 ## Summary
 
 CAW-WBH, NDWP Division II, `I.301.8.660` part 7, PDF pp. 29–30 (Toruń station reception `2814`, Berlin relay `nr 151 w 93 20/11`, `Funkspruch nummer 513 vom 18 november 1920`, boxed `salambo`, spoken indicator `dva odin tri piat schest stop` = `21356`, signed `kopp`).

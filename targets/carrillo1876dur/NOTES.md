@@ -4,6 +4,8 @@ Status: read in part. 3 telegrams: 2 read, 1 read in part. 44 of 51 cipher words
 Found by tox5tox5 (issue #5694, December 2026). Method: key recovered based on adjacent plaintext.
 Catalogue: none.
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 The hunt notes of this repository list the pages (research/hunt_2026-12-23/mexico/held.json, 23 December 2026). tox5tox5 worked out the key from the telegram of 22 August and its clear copy and read the two of June with it.
 
 [Reading](reading.md) · [English](translation.md) · [transcription](transcription.txt) · [key](key.tsv) · [word by word](words.tsv) · [check](decode.py) · [replay](replay.py)

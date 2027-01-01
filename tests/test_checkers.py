@@ -484,8 +484,8 @@ class Reservations(unittest.TestCase):
 
 
 class OpenAvenues(unittest.TestCase):
-    """The "read in part, open avenues" tier (README Conventions, 9 Dec 2026): 80% of words measured, 60% per counted
-    document, key evidence from outside the text, cheap escalation steps done; key-rebuild and retry may stay open."""
+    """The "read in part, open avenues" tier (README Conventions, 9 Dec 2026): 40% of words measured in each
+    counted document, key evidence from outside the text, cheap escalation steps done; key-rebuild and retry may stay open."""
     STEPS = ('- [x] siblings: R1036-R1042 opened, nothing new\n- [x] clear-pages: none on the records\n'
              '- [x] known-keys: R1024 tried, it fits\n- [x] print: CSP and GL.htm searched, nothing\n'
              '- [ ] key-rebuild: seeded anneal on the open groups still to run\n- [ ] retry: after the rebuild\n')
@@ -515,17 +515,21 @@ class OpenAvenues(unittest.TestCase):
         self.assertTrue(ok, why)
         self.assertEqual((part, probs, open_b, oa), (True, [], set(), True))
 
-    def test_fails_at_78(self):
-        (ok, why), (_, _, open_b, oa) = self.run_case([(100, 22)])
+    def test_passes_at_40(self):
+        (ok, why), _ = self.run_case([(100, 60)])
+        self.assertTrue(ok, why)
+
+    def test_fails_at_39(self):
+        (ok, why), (_, _, open_b, oa) = self.run_case([(100, 61)])
         self.assertFalse(ok)
-        self.assertTrue(any('under 80%' in w for w in why), why)
+        self.assertTrue(any('40% floor' in w for w in why), why)
         self.assertFalse(oa)
         self.assertIn('workable', open_b)          # reported like any unblocked gap
 
-    def test_fails_with_a_counted_document_at_55(self):
-        (ok, why), _ = self.run_case([(100, 45), (900, 50)])   # 905 of 1000 overall, but d0 at 55%
+    def test_fails_with_a_counted_document_at_35(self):
+        (ok, why), _ = self.run_case([(100, 65), (900, 50)])   # 885 of 1000 overall, but d0 at 35%
         self.assertFalse(ok)
-        self.assertTrue(any('60% floor' in w for w in why), why)
+        self.assertTrue(any('40% floor' in w for w in why), why)
 
     def test_fails_without_key_evidence(self):
         (ok, why), _ = self.run_case([(100, 10)], evidence=None)

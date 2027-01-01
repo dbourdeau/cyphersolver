@@ -2,6 +2,8 @@
 
 Status: read in part, open avenues (written up 17 Dec 2026; 844 of 863 cipher words, 97.8%; method: read after matching with key from external sources): R5486, R5487, R5530 and R5449 are read; R5448 is read in part (burnt top: row 1 lost, rows 2-11 fragments, 0.948). Contributed: the sign lists, key table, readings and translations are by Jakub Frąckiewicz (issues #2568 and #2569, 17 Dec 2026), made with one AI-assisted reader (Claude); there is no blind second transcription of any letter. Folded in here on 17 Dec 2026 by an intake agent for the maintainers. The year in the folder name is inferred: two letters fall in summer 1458, the others are undated.
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 **Result first.**
 - **Reading.** Five letters of the Duke to Otto in connected chancery Italian with English. Measured on our reading files (`reading_r*.md`, clear words left out): R5486 159 cipher words, 1 hole; R5487 179, 2; R5530 80, 0; R5449 192, 2; R5448 253, 14 (0.948: row 1 lost, rows 2-11 fragments). Together 863 words, 19 holes: 0.978.
 - **Key.** The sheet "Cum d. Otone de Carreto" (the contributor: "Cum domino Ottone de Carreto"), Albertoni 97 f. 69v (DECODE R2853, image P82, left page): one to three signs a letter, a table of vowel-consonant groups (*ab* ... *ux*), word signs (*qua, che, per, non*, *nuy*, *vuy*), names (Papa, Collegium, La S.ta soa, Rex aragonum, Dux Mutine ...) and nulls. The issue review saw the sheet and spot-checked a to g against the table.

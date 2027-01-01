@@ -1,5 +1,7 @@
 # Thomas Spinelly to Henry VIII, Brussels, 1 February 1517 (BL Cotton MS Galba B V ff. 40-41; DECODE R8416)
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 Catalogue no. 100 (DECODE refill, rule-scored class C). Worked 21 Sept 2026.
 
 Outcome: **read.** The one cipher passage in the letter is deciphered in full; it had not been printed.

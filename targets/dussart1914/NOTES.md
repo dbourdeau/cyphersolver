@@ -2,6 +2,8 @@
 
 Status: **read in part** (27 of 32 cipher words exact literal = **84.4%**; 186 of 189 cipher numbers mapped = **98.4%**, 184 of 189 exact = **97.4%**, 3 occurrences of open code `[64]`, 2 single-digit typist slips, 0 transcription doubts).
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 - **Documents:** CEHM-Carso, Fondo XXI (*Manuscritos del Primer Jefe del Ejército Constitucionalista*), `XXI.9.962.2-2` (Archivo No. 5,506, 5 typed pages, ciphers in 18 runs on pp. 2–4; signature on p. 5 unread in the CEHM catalogue) and enclosed printed calling card `XXI.9.962.1-2` (*"Felipe Dussart / Comandante militar del Istmo de Tehuantepec."*). No contemporary decipherment appears on any page.
 - **Prior work & credit:** First read in `research/hunt_2026-12-21/cehm/held.json` (Daniel Bourdeau, `first_break: false`), which described the cipher as three shifted 26-letter bands (`10–35`, `36–61`, `62–87`). Our non-circular structural recovery shows that the system is in fact a **3×10 homophonic coordinate grid** (columns `1..9, 0`), explaining `10 = j`, `40/70 = t`, and `21/23/25/29 = a/c/e/i` with zero exceptions. Web and repository searches found no published reading or prior target folder.
 

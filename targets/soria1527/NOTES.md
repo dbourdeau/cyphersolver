@@ -2,6 +2,8 @@
 
 Status: read in part, open avenues (23 Dec 2026): 246 of 282 cipher words (0.872), strict count; 113 of the 282 words come only from the court's decipherment; deciphered from the cipher itself: 136 of 169 words of B and C (0.805). Outcome method read from existing decipherment (23 Dec 2026): the court's decipherment (Claro, f. 34r) gives A, the opening of C and the closing paragraph, whose cipher is not transcribed; B and the rest of C deciphered with Soria's key B, which is in print for his correspondence with the Emperor (Galende Díaz 1992, "Cipher 2", per Tomokiyo, not seen); history: rebuilt independently in soria1523 from R9844 and matched here to this letter and sixteen code groups valued from the torn court decipherment (Claro, f. 34r; `keyB_R9487.md`); signs checked on the DECODE images. Open: eleven code groups (zif among them), the torn start of C, three words of the Claro's hand.
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 Earlier status (14 Nov 2026): in progress. Read in part (14 Nov 2026): 260 of 291 words of the reading (0.893); A and the closing paragraph from the Claro, B and C from the Claro's half-lines and the cipher decoded with key B; code groups open, signs not rechecked on the image.
 
 **22 Oct 2026, reading audit** (George Lasry's test: can sentences be built and translated?): claro.md builds sentences for section A and the closing paragraph only; B and the start of C are half-lines on a torn leaf. R9487 is *decoded, not read* in profile.json; class already solved is kept (read at the time); fraction_read estimated 0.5. The f. 31v cipher block is intact and could fill the tear with key B.

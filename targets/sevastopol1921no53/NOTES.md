@@ -2,6 +2,8 @@
 
 Status: read in part (15 Dec 2026), from an external key newly matched: the table "Niemiedlenno" of the Polish book of solved keys, submitted by ragEWHeG (issue #2457). Scan and both key sheets checked for the write-up, 15 Dec 2026.
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 ## The document
 
 CAW-WBH, NDWP Division II, I.301.8.658 part 2, PDF p. 100 (leaf number 238; https://web.archive.org/web/20200703143237id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_658_2.pdf#page=100): Polish intercept of a radiogram addressed in clear routing (AS? to RAR) to the Black Sea Fleet cipher office in Sevastopol, heading in clear `rar de as nr 53 79 gr 1500 ... sewastopolx kowyoeki nemedlenno kowyoeki`. A red interlinear in Russian letters stands over the first 15 six-digit groups; the 33 groups that follow carry none. Five-digit groups follow (14 on this page) and belong to another system: under the table they give values at about chance at every column phase. PDF pp. 99 and 101 are other messages.

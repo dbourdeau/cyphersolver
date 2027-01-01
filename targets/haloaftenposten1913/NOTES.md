@@ -3,6 +3,8 @@
 Status: **read in part**
 Key state: recovered
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 Not in the catalogue. Aftenposten (Kristiania (Oslo)), personal notices, Nasjonalbiblioteket, nb.no. No image is kept here.
 
 - 25 July 1913, p. 4: [nb.no](https://www.nb.no/items/URN:NBN:no-nb_digavis_aftenposten_null_null_19130725_54_369_1); 108 signs; 23 of 24 cipher words (95.8%): read

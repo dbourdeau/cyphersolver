@@ -35,7 +35,7 @@
     "image_quality": "good",
     "notes": "Four lines, 15 ten-letter wire words (each split into two five-letter groups: 30),  as submitted by prinz-ai (issue #2498); the scan agrees with Jason Yao's 30 groups (issue #2186). The PR review did not open the scan."
    },
-   "read": "read in part"
+   "read": "read"
   }
  ],
  "system": {
@@ -125,10 +125,11 @@
    ],
    "what": "Review: key applied by script to the 145 letters after FRANK; the results equal the submitter's table. In the archive.org OCR text of Bentley, 19 of the 27 distinct groups are found with the submitter's gloss; six are not located with their gloss (UGDEH, WUSEL, KAVSO, HUSVO, OFJYR, OKVEG: likely OCR damage); ZYZWO and ZYUZY exist as blank private entries (p. 301). The sentence is coherent English; the scan was not opened.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
-  "class": "read in part",
+  "class": "read",
   "key": "partial",
   "method": "read after matching with key from external sources",
   "first_break": false,
@@ -167,7 +168,7 @@
    {
     "doc": "7141",
     "label": "7141 · 24 Jul 1932",
-    "state": "read in part",
+    "state": "read",
     "reading_review": {
      "grade": "A",
      "by": "PR review of #2498 (AI agent, for the maintainers); not a person",

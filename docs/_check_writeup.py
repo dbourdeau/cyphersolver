@@ -29,7 +29,7 @@ A partial outcome ("read in part") is a stopping point only when it is justified
 `## Remaining gaps` section (every unread piece with a blocker type) and an `## Escalation` checklist (every
 standard move done or marked n/a with a reason), and profile.json has outcome.fraction_read and outcome.gaps.
 See partial_problems() and the writeup skill, section 0a. The "read in part, open avenues" tier (README Conventions,
-9 Dec 2026) also admits gaps marked "workable" when at least 80% of words are read (measured, 60% per counted
+9 Dec 2026) also admits gaps marked "workable" when at least 40% of words are read (measured, in each counted
 document), the key has evidence from outside the text, and the cheap escalation steps are done; the page then needs
 an "Open avenues" section. See open_avenues_ok(); audit section U lists these targets.
 
@@ -157,19 +157,19 @@ ESCALATION = [
 ]
 PARTIAL = re.compile(r'status:\s*\**\s*(read in part|partly read|partial)|\bread in part\b', re.I)
 
-READ_BAR = 0.95    # README Conventions, "The read bar"; no field standard exists (DECODE status is owner-assigned)
+from _texts import READ_BAR, PART_BAR    # README Conventions, "Extent": 75% read, 40% read in part (1 Jan 2027)
 
 # "Read in part, open avenues" (README Conventions, 9 Dec 2026, owner's decision): a partial reading may be written up
-# with gaps that are still workable when at least 80% of the counted documents' cipher words are read (measured, strict
-# count), no counted document is under 60%, the key has evidence from outside the text it reads, and the cheap
+# with gaps that are still workable when at least 40% of each counted document's cipher words are read (measured, strict
+# count), the key has evidence from outside the text it reads, and the cheap
 # escalation steps were done. The target stays open; see open_avenues_ok().
 OPEN_AVENUES = re.compile(r'status:\s*\**\s*read in part,?\s*(?:with\s+)?open avenues', re.I)
-OA_SHARE, OA_DOC_FLOOR = (4, 5), (3, 5)          # 80% overall, 60% per counted document, as exact fractions
+OA_FLOOR = (2, 5)          # PART_BAR as an exact fraction: every counted document, and so the whole
 OA_OPEN_STEPS = {'key-rebuild', 'retry'}          # escalation steps that may stay open in this tier
 
 
 def read_bar(folder):
-    """(meets, reasons_not) for the read bar: coherent share >= 0.95, no gap not-attempted, every document read."""
+    """(meets, reasons_not) for the read bar: coherent share >= READ_BAR, no gap not-attempted, every document read."""
     try: prof = json.loads(read(tdir(folder) / 'profile.json') or '{}')
     except ValueError: return None, ['profile.json unreadable']
     out = prof.get('outcome') or {}
@@ -177,9 +177,9 @@ def read_bar(folder):
     why = []
     if not isinstance(frac, (int, float)): why.append('no numeric fraction_read')
     elif frac < READ_BAR:
-        # the bar is per text: a target meets it when every text is "read" on its own count, at 95% of its words or
+        # the bar is per text: a target meets it when every text is "read" on its own count, at READ_BAR of its words or
         # under the short-text floor (README Conventions, 19 Nov 2026). At least one text must use the floor, and a
-        # text that does not declare it needs a measured read_share of 95% or more.
+        # text that does not declare it needs a measured read_share of READ_BAR or more.
         import _texts
         ts = out.get('texts') or []
         own = lambda t: isinstance(t.get('read_share'), (int, float)) and t['read_share'] >= READ_BAR
@@ -189,14 +189,14 @@ def read_bar(folder):
     if any((g.get('blocker') == 'not-attempted') for g in out.get('gaps') or []): why.append('a gap is not-attempted')
     docs_open = [d.get('id') for d in prof.get('documents') or [] if d.get('read') in ('read in part', 'not read')]
     if docs_open: why.append('documents not read in full: ' + ', '.join(map(str, docs_open[:4])))
-    # the per-document read bar (24 Oct 2026): every text entry read, each at 95% of its words read as sense, or a
+    # the per-document read bar (24 Oct 2026): every text entry read, each at READ_BAR of its words read as sense, or a
     # short text that meets the short-text floor (README Conventions, 19 Nov 2026; _texts.floor_problem)
     import _texts
     under = [str(t.get('label') or t.get('doc')) for t in out.get('texts') or []
              if (t.get('state') or 'read') in ('read in part', 'decoded, not read')
              or (isinstance(t.get('read_share'), (int, float)) and t['read_share'] < READ_BAR
                  and _texts.floor_problem(t) is not None)]
-    if under: why.append('texts under 95% of words read as sense: ' + ', '.join(under[:4]))
+    if under: why.append(f'texts under {READ_BAR:.0%} of words read as sense: ' + ', '.join(under[:4]))
     if out.get('fraction_read_method') == 'estimated': why.append('fraction_read is estimated, not measured')
     return not why, why
 
@@ -267,9 +267,9 @@ def open_avenues_counts(out):
 def open_avenues_ok(folder):
     """(ok, reasons_not) for the "read in part, open avenues" tier (README Conventions, 9 Dec 2026):
     0. NOTES.md status "read in part, open avenues" and profile outcome.class "read in part";
-    1. at least 80% of words read, measured (outcome.fraction_read_method "measured"; every counted text in
+    1. at least 40% of words read, measured (outcome.fraction_read_method "measured"; every counted text in
        outcome.texts carries cipher_words and holes, counted by the read-bar rules);
-    2. no counted text under 60% (one under it is marked "decoded, not read" and so left out of the count);
+    2. no counted text under 40% (one under it is marked "decoded, not read" and so left out of the count);
     3. outcome.key_evidence: evidence for the key from outside the text it reads;
     5. the gaps and escalation of a partial reading (partial_problems), with only key-rebuild and retry allowed open.
     Condition 4 (the reading check) and 6 (the usual write-up) are checked by check_slug like any other reading."""
@@ -280,18 +280,16 @@ def open_avenues_ok(folder):
     if not claims_open_avenues(folder): why.append('NOTES.md status is not "read in part, open avenues"')
     if out.get('class') != 'read in part': why.append('profile.json outcome.class is not "read in part"')
     if out.get('fraction_read_method') != 'measured': why.append('outcome.fraction_read_method is not "measured"')
-    got, total, rows = open_avenues_counts(out)
+    _, _, rows = open_avenues_counts(out)
     if not rows: why.append('no counted text in outcome.texts (state read or read in part)')
     for name, r, n, rs in rows:
         if r is None:
             why.append(f'{name}: no measured cipher_words and holes in outcome.texts')
         elif rs is not None and abs(rs - r / n) > 0.01:
             why.append(f'{name}: read_share {rs:.3f} does not match {r} of {n} cipher words')
-        elif r * OA_DOC_FLOOR[1] < n * OA_DOC_FLOOR[0]:
-            why.append(f'{name}: {r} of {n} words read ({r / n:.0%}), under the 60% floor per document '
+        elif r * OA_FLOOR[1] < n * OA_FLOOR[0]:
+            why.append(f'{name}: {r} of {n} words read ({r / n:.0%}), under the 40% floor per document '
                        '(mark it "decoded, not read": it is then left out of the count)')
-    if total and got * OA_SHARE[1] < total * OA_SHARE[0]:
-        why.append(f'{got} of {total} words read ({got / total:.1%}), under 80%')
     ev = out.get('key_evidence')
     if not isinstance(ev, str) or len(ev.strip()) < 20 or ev.strip().lower() == 'unknown':
         why.append('outcome.key_evidence missing (evidence for the key from outside the text it reads: a held-out '
@@ -798,7 +796,7 @@ def check_slug(slug):
              + ''.join(f'\n         - {p}' for p in probs))
         # "read in part, open avenues" (README Conventions, 9 Dec 2026): "workable" gaps only in this tier
         if claims or 'workable' in open_b:
-            item(oa, f'{folder}: the "read in part, open avenues" tier holds (80% of words measured, 60% per counted '
+            item(oa, f'{folder}: the "read in part, open avenues" tier holds (40% of words measured in each counted '
                  'document, key evidence from outside the text, siblings/clear-pages/known-keys/print done; '
                  '"workable" gaps are allowed only in this tier)' + ''.join(f'\n         - {p}' for p in oa_why))
         if oa and page:
@@ -1008,7 +1006,7 @@ def audit(brief=False):
         if not brief:
             for p in probs: print(f'      - {p}')
     # "read in part, open avenues" (README Conventions, 9 Dec 2026): written up with workable gaps, still open to work
-    print(f'U. "Read in part, open avenues" (written up at 80% or more with workable gaps; open to reopen, informational): {len(avenues)}')
+    print(f'U. "Read in part, open avenues" (written up at 40% or more with workable gaps; open to reopen, informational): {len(avenues)}')
     for d in avenues:
         try: got, total, _ = open_avenues_counts(json.loads(read(tdir(d) / 'profile.json')).get('outcome') or {})
         except ValueError: got = total = 0
@@ -1300,7 +1298,7 @@ def hook_stop():
              for d, probs, ob in part]
     reason = ('Partial-reading check: "read in part" is a stopping point only when every unread piece has an outside '
               'blocker (no-key-material, too-short, illegible, needs-physical-access), or when it meets the '
-              '"read in part, open avenues" tier (80% of words measured, 60% per counted document, key evidence from '
+              '"read in part, open avenues" tier (40% of words measured in each counted document, key evidence from '
               'outside the text, cheap escalation steps done; README Conventions, 9 Dec 2026). ' + ' | '.join(lines) +
               '. Keep working the escalation steps (siblings, clear-pages, known-keys, print, key-rebuild, retry) '
               'toward a full reading, and record each gap and step in NOTES.md "## Remaining gaps" / "## Escalation" '

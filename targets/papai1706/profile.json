@@ -539,7 +539,8 @@
    "technique": ["statistical test"]
   },
   {"date": "2026-10-24", "kind": "verification", "what": "Read bar applied per document (v10): 7 of 8 documents marked read measure under 95% of words read as sense (v2_score explicit holes) and are now read in part; read_share recorded for each.", "result": "partial"},
-  {"date": "2026-11-16", "kind": "verification", "what": "Read share checked over cipher words only (README Conventions, 16 Nov 2026), holes by words, sure words only. The readings (texts/R7xx_reading.md) hold the cipher text alone: the clear Hungarian and Latin passages that run between the cipher lines are set apart under their own heading (## Clear passages in the letter) and are left out of the count. v10_relabel.py over the reading bodies reproduces the recorded figures (R784 0.952 read; R796 0.892, R793 0.914, R794 0.890, R823 0.891, R765 0.895, R757 0.890, R741 0.889 read in part); no figure or state changes.", "result": "worked"}
+  {"date": "2026-11-16", "kind": "verification", "what": "Read share checked over cipher words only (README Conventions, 16 Nov 2026), holes by words, sure words only. The readings (texts/R7xx_reading.md) hold the cipher text alone: the clear Hungarian and Latin passages that run between the cipher lines are set apart under their own heading (## Clear passages in the letter) and are left out of the count. v10_relabel.py over the reading bodies reproduces the recorded figures (R784 0.952 read; R796 0.892, R793 0.914, R794 0.890, R823 0.891, R765 0.895, R757 0.890, R741 0.889 read in part); no figure or state changes.", "result": "worked"},
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 7 texts now read; class stays read in part. No word was read or counted again.", "result": "partial"}
  ],
  "outcome": {
   "method": "read with known key",
@@ -634,7 +635,7 @@
     ],
     "summary": "The Prince's undated letter from the Tisza received; German false news believed neither by the Turks nor the confederates; the plea for those trapped in Moldavia blocked by the armistice articles, so the Moldavian kapukehaya and the serdar of Babadag (former pasha of Belgrade) are to be used; the Porte, frightened by the last war, will not prejudice the armistice nor help the Prince; nothing resolved on the propositions. Constantinople, 20 Feb 1706.",
     "language": "hu",
-    "state": "read in part",
+    "state": "read",
     "reading": "texts/R796_reading.md",
     "translation": "texts/R796_en.md",
     "reading_review": {
@@ -656,7 +657,7 @@
     ],
     "summary": "Secret approaches to the Porte through the chancellor and the mufti about the unratified Muscovite peace and the Tana (Azov) frontier; with Sweden on the other side Poland could not hold out, and the Emperor is tied down by the French and Hungarian war; the Muscovite advances among the Astrakhanians, Circassians and Mingrelians and on the Black Sea; the Vizier asks whether the Hungarians would ally with Sweden; the Prince's manifesto translated and given to the Vizier; the envoy will pay nothing. Constantinople, 16 Mar 1706.",
     "language": "hu",
-    "state": "read in part",
+    "state": "read",
     "reading": "texts/R793_reading.md",
     "translation": "texts/R793_en.md",
     "reading_review": {
@@ -686,7 +687,7 @@
     },
     "reading": "texts/R794_reading.md",
     "translation": "texts/R794_en.md",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.89,
     "note": "24 Oct 2026: 89.0% of the words of texts/R794_reading.md read as sense (v2_score explicit holes); coherent sentences but under the 95% read bar, so read in part."
    },
@@ -708,7 +709,7 @@
     },
     "reading": "texts/R823_reading.md",
     "translation": "texts/R823_en.md",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.891,
     "note": "24 Oct 2026: 89.1% of the words of texts/R823_reading.md read as sense (v2_score explicit holes); coherent sentences but under the 95% read bar, so read in part."
    },
@@ -730,7 +731,7 @@
     },
     "reading": "texts/R765_reading.md",
     "translation": "texts/R765_en.md",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.895,
     "note": "24 Oct 2026: 89.5% of the words of texts/R765_reading.md read as sense (v2_score explicit holes); coherent sentences but under the 95% read bar, so read in part."
    },
@@ -773,7 +774,7 @@
     },
     "reading": "texts/R757_reading.md",
     "translation": "texts/R757_en.md",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.89,
     "note": "24 Oct 2026: 89.0% of the words of texts/R757_reading.md read as sense (v2_score explicit holes); coherent sentences but under the 95% read bar, so read in part."
    },
@@ -806,7 +807,7 @@
     },
     "reading": "texts/R741_reading.md",
     "translation": "texts/R741_en.md",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.889,
     "note": "24 Oct 2026: 88.9% of the words of texts/R741_reading.md read as sense (v2_score explicit holes); coherent sentences but under the 95% read bar, so read in part."
    }

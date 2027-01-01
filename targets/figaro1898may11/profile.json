@@ -5,7 +5,7 @@
   "documents": [
     {
       "id": "6137",
-      "read": "read in part",
+      "read": "not read",
       "shelfmark": "Le Figaro (Paris), Correspondances personnelles, 1898-05-11, unique unheaded cipher notice, facsimile 18980511",
       "year": 1898,
       "date": "1898-05-11",
@@ -101,10 +101,11 @@
       "kind": "verification",
       "what": "Review round 21 (PR #2957, AI agent review): crop hash matched, transcription compared with the crop (no difference), replay (4 of 13 words, 30 of 30 units) and control (z 4.81, 0 exceedances) reproduced.",
       "result": "worked"
-    }
+    },
+    {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now decoded, not read; class read in part -> not read. No word was read or counted again.", "result": "partial"}
   ],
   "outcome": {
-    "class": "read in part",
+    "class": "not read",
     "key": "recovered",
     "method": "read from existing decipherment",
     "method_basis": "Caesar shift -1 (each ciphertext letter shifts back one place in the Latin alphabet) over abbreviated French groups, framed by clear initials MA. and T.a.l.",
@@ -149,7 +150,7 @@
         "doc": "6137",
         "reading_review": {"grade": "B", "by": "PR review of #2957 (AI agent, for the maintainers); not a person", "date": "2026-12-21", "note": "Heavily abbreviated; 9 of 13 words are expansions; the closing T. a. l. is open."},
         "language": "fr",
-        "state": "read in part",
+        "state": "decoded, not read",
         "summary": "MA. Le Figaro does not stop me from saying that I long to rejoice in your arms. T.a.l.",
         "read_share": 0.3077,
         "cipher_words": 13,

@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "ANC1-700-T-429",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Arxiu Nacional de Catalunya, ANC1-700 Josep Anselm Clavé, 700-T-429",
    "date": "10 December 1873",
    "year": 1873,
@@ -110,10 +110,11 @@
    "kind": "verification",
    "what": "Two agents of the same model read the scan. The second had neither the key nor the first transcription. They agree on all 147 groups, which is also the count written on the form.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
   "method_basis": "Simulated annealing with a Spanish five-letter model on the first 127 groups. Without a crib the solver found several fluent but false texts, the best at -321.4. With the guess correo envio for the 11 letters between Por el and á V.S. una, at least 12 of 220 starts gave one same text at -330.7, readable at once; correo mando gave -355.9 and no sense. With the same guess and the groups shuffled, the best of 40 runs is -369.8. Seven values of the solver, each on a group used one to three times there, were then corrected by sense from those 127 groups (00, 11, 53, 55, 60, 61, 70).",
@@ -168,7 +169,7 @@
     "reading": "reading.md",
     "translation": "translation.md",
     "language": "es",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.885,
     "cipher_words": 26,
     "reading_review": {"grade": "B", "by": "PR review of #3260 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-23", "note": "Read as sentences: the ministry sends a bill for 377 escudos 700 milésimas, the Governor's salary up to 30 November; the cipher runs join the clear words into one coherent Spanish sentence. 23 of 26 words sure; 12 of the 26 hold a group used only once, whose value rests on the sense. All 147 groups compared with the archive's scan: they agree."},

@@ -3,6 +3,8 @@
 Status: **read in part**
 Key state: recovered
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 Not in the catalogue. Le Journal (Paris), personal column, BnF JOD-220. No image is kept here.
 
 - 12 December 1900, p. 7, [bpt6k7623353h](https://gallica.bnf.fr/ark:/12148/bpt6k7623353h/f7.item): 8 of 9 cipher words, read

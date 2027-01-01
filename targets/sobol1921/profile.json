@@ -110,7 +110,7 @@
     },
     {
       "id": "6643",
-      "read": "read in part",
+      "read": "read",
       "shelfmark": "CAW-WBH I.301.8.660, part 5, PDF pp. 114 (lower)-115, folios 674-675, Torun 5229, radiogram 7289 (relay 208)",
       "date": "15 December 1920 (relayed 16 December 1920)",
       "year": 1920,
@@ -180,7 +180,7 @@
     },
     {
       "id": "6641",
-      "read": "read in part",
+      "read": "read",
       "shelfmark": "CAW-WBH I.301.8.660, part 5, PDF pp. 109-110, folios 669-670, Torun 5384, radiogram 7301 (relay 266)",
       "date": "17 December 1920 (relayed 20 December 1920)",
       "year": 1920,
@@ -1066,7 +1066,8 @@
       ],
       "what": "Applied the frozen 95-cell decoder without refitting to the 3 texts kept aside while the table was found (6928 at 19/19 exact Cyrillic words, 6936 at z=+8.48, 6769) and to 8 newly transcribed December 1920-January 1921 wires (6641-6643, 6674, 11227, 11229, 11230, 12097-5073); fixed {06=3, 10=6, 32=5, 73=8, 98=4} across all 120 permutations; replicated 4 wires blind from raw scans and prose rule in an internal second-model audit; reverted all post-key figure edits; and verified whole-text Russian 4-gram validation and matched-freedom FREE-K controls.",
       "result": "worked"
-    }
+    },
+    {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 2 texts now read; class stays read in part. No word was read or counted again.", "result": "partial"}
   ],
   "outcome": {
     "class": "read in part",
@@ -1197,7 +1198,7 @@
         "doc": "6643", "reading_review": {"grade": "A", "by": "PR review of #5370 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-30", "note": "The whole text was read: a correction to the last sentence of no. 7276. 15 of 18 words exact; a decoder written for this review from the stated rule gives the same text."},
         "label": "6643 · CAW-WBH I.301.8.660, part 5, PDF pp. 114 (lower)-115, folios 674-675, Torun 5229, radiogram 7289 (relay 208) · 1920-12-15",
         "language": "ru",
-        "state": "read in part",
+        "state": "read",
         "transcription": "texts/6643/cipher.txt",
         "decryption": "texts/6643/literal.txt",
         "reading": "texts/6643/ru.txt",
@@ -1229,7 +1230,7 @@
         "doc": "6641", "reading_review": {"grade": "A", "by": "PR review of #5370 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-30", "note": "The whole text was read: Krasin agreed to send ten more tons from Reval to Stockholm for a loan of 48 million. Complete sentences, 39 of 46 words exact; a decoder written for this review gives the same text."},
         "label": "6641 · CAW-WBH I.301.8.660, part 5, PDF pp. 109-110, folios 669-670, Torun 5384, radiogram 7301 (relay 266) · 1920-12-17",
         "language": "ru",
-        "state": "read in part",
+        "state": "read",
         "transcription": "texts/6641/cipher.txt",
         "decryption": "texts/6641/literal.txt",
         "reading": "texts/6641/ru.txt",

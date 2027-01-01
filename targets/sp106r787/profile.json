@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "R787",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "TNA SP 106/10 ff. 216-217 (DECODE R787)",
    "date": "19/29 July 1645 (duplicate)",
    "year": 1645,
@@ -158,7 +158,8 @@
    "technique": ["contextual inference"],
    "what": "Issue #4026 (warrofua, with Anthropic Claude): writer 103 identified as Melchior de Sabran, 64 the King, 74 the Parliament, 75 London, 121 jour, 102 probably resident, from the Journals, the Venetian calendar and Sabran's letter-book. Review: checked against the text of the letter only; not counted as read.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class stays already solved. No word was read or counted again.", "result": "partial"}
  ],
  "outcome": {
   "method": "read from existing decipherment",
@@ -222,7 +223,7 @@
     "summary": "A French letter (a duplicate), probably from Melchior de Sabran, French Resident in London: the King's captured letters have been printed, Sabran was heard by a committee of Parliament on peace, trade and the duc d'\u00c9pernon; war news: Enghien taking Heidelberg, the fort of Linck taken, Piccolomini entrenched round Dunkirk, a check to Montrose.",
     "note": "24 Oct 2026: George Lasry gave permission on 24 Oct 2026 to use his DECODE decryptions with attribution; his plaintext is saved verbatim (lasry/R787_decryption.txt) and credited on the reading and English. read_share measured on R787_reading.md (v10): coherent but under the 95% bar, so read in part; the nomenclator numbers his key lacks (64, 103, 61, 62 ...) are the holes.",
     "language": "fr",
-    "state": "read in part",
+    "state": "read",
     "translation": "R787_en.md",
     "reading_review": {
      "grade": "B",

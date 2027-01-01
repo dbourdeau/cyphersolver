@@ -2,6 +2,8 @@
 
 Status: read in part (Brice Dudout, 28 Oct 2026, credits corrected 10 Nov 2026; 66 of 72 cipher words certain or probable = 91.7%: telegram 1 20/20, telegram 2 28/29 (corrected 11 Nov 2026), telegram 3 18/23; telegrams 1 and 2 were first deciphered by Ohno Tetsuya in 2010 and are re-read here independently; telegram 3 is not in Ohno and is read here for the first time, to our knowledge).
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 Contributed by Brice Dudout (Europe chiffrée), with Claude Opus 5.5 agents. Not in the catalogue. Published on L'Europe chiffrée, https://bdudout.github.io/europe-chiffree/fr/documents.html#meiji-1874 (credits corrected 10 Nov 2026).
 
 ## Prior work and credits

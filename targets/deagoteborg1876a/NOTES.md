@@ -3,6 +3,8 @@
 Status: **read in part**
 Key state: recovered
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 Not in the catalogue. Göteborgsposten (Gothenburg), personal notices, Kungliga biblioteket, data.kb.se. No image is kept here.
 
 - 6 April 1876, p. 4: [dark-7059361](https://data.kb.se/dark-7059361/part/1/page/4); 60 signs; 18 of 20 cipher words (90.0%): read, short-text floor

@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "zbpop317-s167R",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "AGAD ZbPop 317, scans 167 right and 168 (No 6, three sheets)",
    "date": "10 Jun 1772 (received 20 Jun)",
    "year": 1772,
@@ -180,7 +180,7 @@
   },
   {
    "id": "zbpop317-s164R",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "AGAD ZbPop 317, scans 164 right, 165, 166 and 167 left (No 5, five sheets)",
    "date": "23 May 1772, postscript 27 May (received 6 June)",
    "year": 1772,
@@ -250,7 +250,7 @@
   },
   {
    "id": "zbpop317-s70R",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "AGAD Warsaw, Zbiór Popielów 1/12/0/-/317, scan 70 right (French p.l.r. series; \"No 32 Vienne ce 8 Août 1772\" header strip above the cipher slip; slip on scan 70 only)",
    "date": "8 Aug 1772 (No 32)",
    "year": 1772,
@@ -630,7 +630,8 @@
    "kind": "reading",
    "what": "Second look by the author at scans 165-168 (issue #5193): three words lose their brackets because the groups give them, three struck-out words leave the count, oddalać for oddalą; recount 1119 of 1191 words. The scans were not opened again in review.",
    "result": "partial"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 3 texts now read; class stays read in part. No word was read or counted again.", "result": "partial"}
  ],
  "outcome": {
   "class": "read in part",
@@ -730,7 +731,7 @@
     "decryption": "reading/decode_no5.tsv",
     "reading": "reading/reading_no5.txt",
     "translation": "reading/translation_no5.txt",
-    "state": "read in part",
+    "state": "read",
     "language": "pl",
     "cipher_words": 711,
     "holes": 45,
@@ -751,7 +752,7 @@
     "decryption": "reading/decode_no6.tsv",
     "reading": "reading/reading_no6.txt",
     "translation": "reading/translation_no6.txt",
-    "state": "read in part",
+    "state": "read",
     "language": "pl",
     "cipher_words": 480,
     "holes": 27,
@@ -775,7 +776,7 @@
     ],
     "reading": "plr/reading/READING_s70R.md",
     "translation": "plr/reading/READING_s70R.md",
-    "state": "read in part",
+    "state": "read",
     "language": "fr",
     "note": "Reading written after the H1 test was scored (Malcolm, 5 Dec 2026), so it carries no test weight. Supplied letters [abc], context values [?word], holes [...], unvalued codes [6031]. Counted on 29 Dec 2026 by machine against the decode: 57 words in brackets and 26 that the decode does not carry letter for letter (two covered lines are not in the decode at all); a lower limit.",
     "reading_review": {

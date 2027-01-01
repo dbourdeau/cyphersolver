@@ -2,6 +2,8 @@
 
 Status: read in part, open avenues (474 of 508 cipher words sure for both readers, 93.3%, with the letter of 8 June counted once)
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 The class and state are our proposal, for the maintainers to set.
 
 The key is not new. It is the 25-letter key of `targets/escobedo1869div3` (Feng-Yi (Hamilton) Wang, PR #4714), recovered

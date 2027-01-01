@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "344",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "National Records of Scotland, Abercairny papers, GD24 (item not identified); printed in cipher in W. Fraser, The Red Book of Grandtully II (1868), no. 344, pp. 476-479",
    "date": "1725-06-02",
    "year": 1725,
@@ -213,7 +213,8 @@
    ],
    "what": "Statistical validation (docs/_validate.py): 323 tokens, 61 types, en-1640s order 4: reading -2.234 per letter; random keys -4.277 (z 11.4); key annealed onto shuffled ciphertext best -2.71 (mean -2.769, z 13.0); annealer on the real text -2.579. Verdict: pass.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class stays read in part. No word was read or counted again.", "result": "partial"}
  ],
  "outcome": {
   "class": "read in part",
@@ -261,7 +262,7 @@
    {
     "doc": "344",
     "label": "No. 344. John Hay, 2 June 1725",
-    "state": "read in part",
+    "state": "read",
     "language": "en",
     "transcription": "transcription.txt",
     "decryption": "decryption.txt",

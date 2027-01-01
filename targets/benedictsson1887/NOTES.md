@@ -2,6 +2,8 @@
 
 Status: read in part, 91 of 96 cipher word groups (15 Dec 2026). The known geometric key reads 21 of 22 groups in the wedding announcement and 70 of 74 in a second notice on the same photographed page. The five other groups hold a doubtful or unread sign and count as holes; a printed Danish parallel suggests the four words of the lower notice, which the reading shows in brackets. One notice records a wedding corroborated by biographical sources. The other copies a contemporary report of Josephine Wessely’s death that was disputed in the press.
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 ## Witness and credit
 
 The single photograph `Chiffer_01.jpg` and the modern presentation of Benedictsson’s key are published by the Victoria Benedictsson family site. The upper heading is “Politiken för d. 23 Aug. 87.” The lower heading is “Aug. 87.” A flourish separates the four upper and eight lower lines. The site identifies the manuscript as an example of enciphered newspaper copying. The exact manuscript call number and current custody are unconfirmed. Lund University Library holds the major Benedictsson collection. [Family site](https://www.victoriabenedictsson.se/index.htm) · [Cipher photograph](https://www.victoriabenedictsson.se/VB_chiffer/Chiffer_01.jpg) · [Published key](https://www.victoriabenedictsson.se/VB_chiffer/Nyckel_01_400px.jpg) · [Lund University Library](https://www.ub.lu.se/om-universitetsbiblioteket/utstallningar/fem-kvinnor-i-universitetsbibliotekets-arkiv)

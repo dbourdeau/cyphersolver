@@ -39,7 +39,7 @@
   },
   {
    "id": "na11691-1693-06-03",
-   "read": "not read",
+   "read": "read",
    "shelfmark": "Nationaal Archief, The Hague, 1.01.02 (States General), inv. 11691, scans 0246 (right page) to 0249",
    "date": "3 June 1693",
    "year": 1693,
@@ -71,7 +71,7 @@
   },
   {
    "id": "na11691-1693-06-15",
-   "read": "not read",
+   "read": "read",
    "shelfmark": "Nationaal Archief, The Hague, 1.01.02 (States General), inv. 11691, scans 0244 to 0246 (left page)",
    "date": "15 June 1693",
    "year": 1693,
@@ -230,10 +230,11 @@
    "kind": "reading",
    "what": "Scan 0248 with the frozen key: 63 of 100 cipher words sure. After the measurement, with later values, both letters: 451 sure of 612, marks set by one model reader.",
    "result": "partial"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
-  "class": "read in part",
+  "class": "read",
   "key": "partial",
   "method": "read from existing decipherment",
   "contribution": [
@@ -378,7 +379,7 @@
     "translation": "beling/translation/june3.md",
     "summary": "Châteauneuf presses the Kaymakam and the Grand Vizier to send away the ambassadors of England and Holland, whose stay makes people expect better peace terms and keeps the troops of Asia from setting out; news of the seraglio and of Count Thököly's gout.",
     "language": "fr",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.877,
     "cipher_words": 318,
     "holes": 39,
@@ -431,7 +432,7 @@
     "label": "3 and 15 June 1693 (NA 1.01.02 inv. 11691)",
     "records": "na11691-1693-06-03, na11691-1693-06-15",
     "method": "read after matching with key from external sources",
-    "extent": "partial",
+    "extent": "complete",
     "basis": "values of 1690 (Tomokiyo, Walker) and of the glosses of 1699, 12 values from the extract printed in 1886, 11 from context and the layout of the table (beling/key.tsv); first reading with the 1699 key alone, extended (na11691/)"
    }
   ],

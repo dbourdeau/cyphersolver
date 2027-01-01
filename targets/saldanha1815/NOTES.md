@@ -2,6 +2,8 @@
 
 Status: read in part, with the decipherments of the time. January: 58 of 58 cipher words (100%). May: 63 of 67 (94.0%): the whole message is read, and four numbers after the date are not. Both letters: 121 of 125 (96.8%). Four of the words read are numbers in clear; without them it is 117 of 121 (96.7%), and May 61 of 65 (93.8%).
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 **This is not an independent solution.** Both letters were deciphered when they came, and the decipherments are filed with them. New here are the transcription of the numbers, values for 119 numbers of the code, a few words the decipherers left out, and the translation.
 
 **The letters.** António de Saldanha da Gama was one of the three Portuguese plenipotentiaries at the Congress of Vienna. He wrote to António de Araújo de Azevedo, later Conde da Barca, a minister in Rio de Janeiro. Arquivo Distrital de Braga (University of Minho), papers of the Araújo de Azevedo family:

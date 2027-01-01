@@ -2,6 +2,8 @@
 
 Status: in progress. Read in part (decoded under the known 25-column SALAMBO Key 44 sending order from `targets/moscow1920no521`, issue #3691, `houtrouw`, 2026-12-24; `25x20 = 500` cells; measured whole-word share **18 / 63 = `28.6%` (`0.285714`)**; non-circular 5,000-trial Russian bigram control `obs=0.53287` vs `null=0.35338 +/- 0.02203`, `z=+8.15`, `0/5000`).
 
+Class since 1 Jan 2027: **decoded, not read (under 40% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 ## Cipher & Key
 
 - **Indicator:** Spoken preamble `tschetyre piat nul` (omitting one `tschetyre`) and closing numeric indicator `44500` -> Key 44, declared length **500 letters**.

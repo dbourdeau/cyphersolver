@@ -34,6 +34,8 @@ the rest; the 41% firm-value figure is withdrawn as a reading figure (0.673 = R2
 
 Status: in progress (all three letters read: R2120 from its contemporary decipherment, R2122 and R2131 with Kroll's codebook NA 1.02.20 inv. 785, 23 Oct 2026; write-up pending)
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 Split on 14 Oct 2026 under the one-key rule (George Lasry, 14 Oct 2026): R1895 (26 Aug 1799, to the Burger Agent
 van der Goes) is in a different marked system, not this 1788–93 code, and is now its own entry, a different cipher
 with its own page: `../dedem1799/` (`docs/dedem1799.html`). Its row is kept in the table below for the record.

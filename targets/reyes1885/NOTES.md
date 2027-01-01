@@ -2,6 +2,8 @@
 
 Status: read in part (84 of 95 cipher words read across four 1885 codebook telegrams = `88.4%` with `key_1885.tsv`; 16 of them, and nine corrected key rows, by Jacob Houtrouw, issue #5520, 30 Dec 2026). Cervantes's two-digit telegram `DLI.2.333.1` was split off on 21 Dec 2026 into `targets/cervantes1885/` (see section 1a).
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 ## 1. Series consolidation (Catalogues 1446 & 10747)
 - Per `#2495` point 5 and your 20 Dec review comments on `#2670` and `#2774`, this folder keeps **one shared 1885 codebook key** (`key_1885.tsv`) covering both catalogue `1446` (`DLI.2.283.1`, `DLI.2.292.1`, `DLI.2.299.1`) and catalogue `10747` (`DLI.3.409.1`, Reyes to Díaz, 27 Nov 1885, folded in from `#2774`).
 - `DLI.4.649.1` uses the 1886 codebook and its clear draft is `DLI.4.648.1` (`targets/diaz1886/KEY_FROZEN.tsv`); it is excluded from counts here and is not a document of this target (section 1a).

@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "two-notices",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Family site photograph Chiffer_01.jpg, upper and lower blocks. Manuscript call number unknown.",
    "date": "23 August 1887 (upper headline); August 1887 (lower headline)",
    "year": 1887,
@@ -114,7 +114,8 @@
    "kind": "literature search",
    "what": "Searched Mediestream newspapers of 1887. The lower item is printed in Fredericia Dagblad of 22 August, with the words for in vain, wife, divorce and killed; the wedding is announced in other words in Skive Avis. No Politiken page was seen.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
   "validation": {
@@ -122,7 +123,7 @@
    "verdict": "not applicable",
    "notes": "known letter-value alphabet applied; no key was recovered by the project"
   },
-  "class": "read in part",
+  "class": "read",
   "key": "not applicable",
   "method": "read with known key",
   "first_break": false,
@@ -203,7 +204,7 @@
     "decryption": "machine-reading.tsv",
     "reading": "reading.txt",
     "translation": "translation.md",
-    "state": "read in part",
+    "state": "read",
     "language": "da",
     "summary": "Two enciphered news items report Peter Nansen's wedding to the actress Louise Brock and a rumour, disputed in the German press, that the Vienna actress Josephine Wessely had killed herself.",
     "cipher_words": 96,

@@ -3,6 +3,8 @@
 Status: read in part, 20 Dec 2026 (the letter key recovered from the note with a French translation printed in 1884 as crib; the
 core key gives 114 of 120 groups and 18 of 24 cipher words; see the section of 20 Dec 2026 at the end)
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 Statistical test, 24 Dec 2026 (`validation.tsv`, core values only, Mamluk Arabic letter model): **weak**. Reading -2.667 per letter, best
 of 200 random keys -3.405, best of 6 fits to shuffled text -2.751; the margin over those fits is 1.8 sd, and a pass needs 3. The note
 is short. The key rests on the French translation of 1884, not on this test.

@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "R4944",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Romanian National Archives, Sibiu, J. Benigni von Mindenberg collection, Benigni_05 (DECODE record 4944)",
    "date": "undated; before June 1682 by content (inferred)",
    "year": 1681,
@@ -158,7 +158,8 @@
    ],
    "what": "Statistical validation (docs/_validate.py): 304 tokens, 33 types, hu-modern order 4: reading -2.537 per letter; random keys -5.594 (z 10.6); key annealed onto shuffled ciphertext best -3.434 (mean -3.576, z 9.6); annealer on the real text -2.891. Verdict: pass.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
   "validation": {
@@ -191,7 +192,7 @@
    "verdict": "pass",
    "notes": "claimed per-occurrence score -2.537; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -2.891"
   },
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
   "method_basis": "Annealing without cribs gave the same key from all eight starts after eight plants and three shuffles; two rare figures from context.",
@@ -256,7 +257,7 @@
     "reading": "reading_R4944.md",
     "translation": "translation_R4944.md",
     "language": "hu",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.923,
     "cipher_words": 52,
     "holes": 4,

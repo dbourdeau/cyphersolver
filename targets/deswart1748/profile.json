@@ -180,7 +180,7 @@
   },
   {
    "id": "deswart-1749jul",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Nationaal Archief, The Hague, 1.10.29 (Fagel papers), inv. 4041, scans 11 right and 12 left",
    "date": "24 Jul 1749",
    "year": 1749,
@@ -574,7 +574,8 @@
    ],
    "what": "Andrew Beling, with AI agents: all three decoded with the unchanged inv. 1267 code book (plus other-letter key.tsv fallbacks for worn book entries) and counted strictly against their contemporary clear copies with zero slip corrections: 823 of 845 (0.974; 817/845 = 0.967 book alone), 545 of 553 (0.986; 539/553 = 0.975 book alone), and 665 of 692 (0.961; 661/692 = 0.955 book alone). Shuffled books give at most 21, 12, and 15 words (500 trials).",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class stays already solved. No word was read or counted again.", "result": "partial"}
  ],
  "outcome": {
   "class": "already solved",
@@ -792,7 +793,7 @@
     "contemporary": "1749jul_clear_copy.txt",
     "translation": "1749jul_translation.md",
     "language": "nl",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.882,
     "cipher_words": 110,
     "holes": 13,

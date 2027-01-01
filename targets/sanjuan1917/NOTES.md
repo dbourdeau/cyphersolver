@@ -3,6 +3,8 @@
 Status: in progress. 15 of 62 words are sure (24.2%). 44 more have a doubtful value and 3 have none. Next step: other telegrams of 1917 in the Justice word code that have these words with their meaning.
 Key state: 14 sure values, the names among them; the other values rest on the alphabetical order of the code and the sense.
 
+Class since 1 Jan 2027: **decoded, not read (under 40% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 NARA, RG 65, M1085, roll 302, [frame 0442](https://catalog.archives.gov/medialz/dc-metro/rg-065/833664/M1085/M1085-302/M1085-302-0442.jpg), file 2902, catalogue 7041.
 
 [Transcription](transcription.txt) · [code words](key.tsv) · [key output](decryption.txt) · [reading](reading.md) · [decode.py](decode.py)

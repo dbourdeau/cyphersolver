@@ -79,7 +79,7 @@
     },
     {
       "id": "rigsarkivet-tkua-261380-f277r-f279l-5492",
-      "read": "read in part",
+      "read": "read",
       "shelfmark": "Rigsarkivet, TKUA Speciel del, Nederlandene, Arkivalieronline unit 261380, frames 277r, 278r, 279l (signed on 279r; catalogue 5492)",
       "date": "1660-03-26 / 1660-04-05 (26 Martij / 5 Aprill 1660)",
       "year": 1660,
@@ -247,7 +247,8 @@
       ],
       "what": "Post hoc completed full Letter A alignment (LETTER-A.md, LETTER-A-CODES.tsv), unit 261375 sweep (f10-f20 & f23-f29), key updates (92=p, 1989=uden, inter-block nulls 500/509, 7 new Letter A nomenclator codes), and calibrated 4.4K ink fixes (154 key entries; 883/983 assigned/null tokens; replay share 303 of 500 words = 60.6%). Shuffled-refit control scored higher than the key (z=-2.6, p=1.0), so key evidence rests on direct parallel witnesses.",
       "result": "partial"
-    }
+    },
+    {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class stays read in part. No word was read or counted again.", "result": "partial"}
   ],
   "outcome": {
     "validation": {
@@ -384,7 +385,7 @@
         "reading": "reading_5492.md",
         "translation": "translation_5492.md",
         "reading_review": {"grade": "B", "by": "PR review of #2616 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-22", "note": "Read the German as sentences against the decryption and the English: it construes, with six holes marked (three repaired slips; berkennen, s and aleinen left as doubtful). 41 of 47 words, recounted. Replay passes."},
-        "state": "read in part",
+        "state": "read",
         "language": "de",
         "read_share": 0.8723,
         "cipher_words": 47,

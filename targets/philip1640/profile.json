@@ -40,7 +40,7 @@
   },
   {
    "id": "aca_i_4_j",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Archivo de la Corona de Aragón, Colecciones, Autógrafos, I,4,J (PARES 3265999)",
    "date": "1640-05-27",
    "year": 1640,
@@ -177,7 +177,8 @@
    "kind": "literature search",
    "what": "No edition or earlier reading found; DECODE and Documenta Polonica not consulted.",
    "result": "partial"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class stays read in part. No word was read or counted again.", "result": "partial"}
  ],
  "outcome": {
   "class": "read in part",
@@ -251,7 +252,7 @@
     "reading": "reading.md",
     "translation": "translation.md",
     "language": "es",
-    "state": "read in part",
+    "state": "read",
     "summary": "The Venetian ambassador in Madrid has asked again for orders to open the negotiation of the peace or a suspension of arms; a copy of the answer is sent.",
     "reading_review": {"grade": "B", "by": "PR review of #4263 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Reads as Spanish chancery sentences (the Venetian ambassador asks again for orders on peace or a truce; a copy of the answer is sent). Words that need a value outside the published key are in braces. measure.py rerun with this repository's Don Quijote text: same decode, z within 0.07 of the figures given. Images not compared by this reviewer."},
     "read_share": 0.753,

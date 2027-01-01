@@ -40,7 +40,7 @@
   },
   {
    "id": "vandermeer-C",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Nationaal Archief, The Hague, 1.10.29 (Fagel), inv. 3804, scans 65 right to 66 right",
    "date": "26 Dec 1726",
    "year": 1726,
@@ -274,10 +274,11 @@
    ],
    "what": "Andrew Beling, with AI agents: the key with the values of 1726, fixed beforehand, on a letter of 26 April 1725 found last: score -3.38; best wrong shift -5.69, best of 10,000 shuffled tables -4.92. Every word reads.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
   "method": "read with known key",
   "method_basis": "The words come from the surviving period code book made for Van der Meer (inv. 1219); this is not an independent solution. The letter table is not in the book: it was rebuilt from a fourth letter in the same code and its clear copy, and completed from the three letters.",
@@ -389,7 +390,7 @@
     "reading_review": {"grade": "A", "by": "PR review of #3980 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Read as sentences with the English: connected Dutch, the marked words scattered. 140 of 151 words come whole from the key; two marked places (the name Ma, and the clause after geëmporteert) stay unclear. No person has checked the signs."}, "reading": "C_reading.md",
     "translation": "C_translation.md",
     "language": "nl",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.927,
     "cipher_words": 151,
     "holes": 11,

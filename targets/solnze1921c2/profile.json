@@ -39,7 +39,7 @@
     },
     {
       "id": "S12",
-      "read": "read in part",
+      "read": "not read",
       "shelfmark": "NARA RG 59, 861.00, M316-042-0961",
       "date": "1921-05-26",
       "year": 1921,
@@ -477,7 +477,8 @@
       "kind": "literature search",
       "what": "George Lasry's requests of 31 December 2026 (research/ww1ciphers_lasry_2026-12-31/requests.md): 2 record(s) of this target copied into ww1ciphers_lasry.md with their credit lines and measured against our own decryption where we have one.",
       "result": "worked"
-    }
+    },
+    {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now decoded, not read; class stays read in part. No word was read or counted again.", "result": "partial"}
   ],
   "outcome": {
     "method": "key recovered from ciphertext-only",
@@ -571,7 +572,7 @@
         },
         "label": "S12 · NARA M316-042-0961 · 1921-05-26",
         "language": "ru",
-        "state": "read in part",
+        "state": "decoded, not read",
         "transcription": "texts/S12/tape.txt",
         "decryption": "texts/S12/decode.tsv",
         "reading": "texts/S12/ru.txt",

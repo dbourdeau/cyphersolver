@@ -3,6 +3,8 @@
 Status: **read in part**
 Key state: recovered
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 Not in the catalogue. No image is kept here.
 
 - f. 45r: [Biblioteca Apostolica Vaticana, Barb. lat. 7004, f. 45r](https://digi.vatlib.it/view/MSS_Barb.lat.7004/0057); 535 signs; 139 of 149 cipher words (93.3%): read in part

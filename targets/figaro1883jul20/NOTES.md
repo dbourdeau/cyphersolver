@@ -2,6 +2,8 @@
 
 Status: no write-up (read in part from existing decipherment; 13 of 15 cipher words = 86.7%, the printed numbers 30 and 5 open; checked against Müller's crop).
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 ## Summary
 
 A two-line French *GIVE* personal notice in *Le Figaro* (20 July 1883) organized into 5-character groups (59 alphabetic tokens plus 3 digits `30` and `5`), encrypted with a periodic alternating Caesar shift on the 25-letter French alphabet (omitting `w`): odd 5-character blocks shift forward by `+1` (decrypt `-1`) and even blocks shift forward by `+2` (decrypt `-2`, confirmed directly by `xtvqx -> urtou` where `x` shifts back 2 positions past omitted `w` to `u`).

@@ -75,7 +75,7 @@
   },
   {
    "id": "wien156-unglossed",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "BayHStA, Gesandtschaft Wien 156, images 007 right, 008 left, 085 right, 097 left, 109 left, 151 left, 199 right (parts)",
    "date": "about 1725-1726; 9 Jul 1726",
    "year": 1726,
@@ -250,7 +250,8 @@
    "kind": "literature search",
    "what": "Repository, pull requests, issues, two web searches: archive finding aids only. DECODE, Cryptiana and printed works not consulted.",
    "result": "partial"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class stays already solved. No word was read or counted again.", "result": "partial"}
  ],
  "outcome": {
   "class": "already solved",
@@ -332,7 +333,7 @@
     "transcription": "transcription/wien156-unglossed.txt",
     "decryption": "decryption/wien156-unglossed.txt",
     "language": "fr",
-    "state": "read in part",
+    "state": "read",
     "reading": "reading/wien156-unglossed.md",
     "reading_review": {"grade": "A", "by": "PR review of #3991 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Short connected passages between clear text; 27 of 30 words sure, two probable, one open."},
     "translation": "reading/wien156-unglossed_en.md",

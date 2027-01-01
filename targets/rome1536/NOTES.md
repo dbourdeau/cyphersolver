@@ -2,6 +2,8 @@
 
 Status: in progress. Mascon's cipher letters read in part; fr. 3071 no. 4 decoded, not read (reading audit, 22 Oct 2026); read 23 Oct 2026 (b34, below).
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 **23 Oct 2026, re-read (REREAD_BRIEF batch b34, Claude Opus 5.5):** the 11 April 1537 letter (fr. 3071 no. 4) is assembled
 as one reading for the first time, `fr3071_no4/macon1537_reading.md` (English `macon1537_en.md`, log
 `macon1537_reread_log.md`): f. 9r cipher from the Sept glyph decodes, f. 9v checked against the contemporary slip

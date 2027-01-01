@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "R5500",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Archivio di Stato di Milano, Carteggio Visconteo-Sforzesco, Potenze sovrane, Cancelleria segreta, Chiavi e cifrari, cart. 1598, no. 26 (DECODE R5500)",
    "date": "undated; about 1513-1515, inferred by the contributor from the people; likely Nov 1513 - summer 1514 if Gorio is Goro Gheri, then nuncio with Filonardi in Switzerland (Wirz 1895; an inference); the 1514 of the folder name is that inference",
    "year": "unknown",
@@ -36,7 +36,7 @@
   },
   {
    "id": "R5553",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Archivio di Stato di Milano, Carteggio Visconteo-Sforzesco, Potenze sovrane, Cancelleria segreta, Chiavi e cifrari, cart. 1598, no. 79 (DECODE R5553)",
    "date": "undated; about 1513-1515, inferred by the contributor (as R5500); Gorio's letters to the Pope suggest the same months as R5500 (an inference)",
    "year": "unknown",
@@ -218,7 +218,8 @@
    ],
    "what": "Key replay (replay.py, docs/_replay.py): of 447 words of the reading in the cipher passages 422 are the key's output (94.4%), 25 differ with a mark, 0 without; 20 code-sign places without a key value.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 2 texts now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
   "validation": {
@@ -256,7 +257,7 @@
   "contribution": [
    "none"
   ],
-  "class": "read in part",
+  "class": "read",
   "fraction_read": 0.851,
   "fraction_read_method": "measured",
   "fraction_read_source": "reading.md, cipher words of both letters (bold text): 418 of 491 unmarked; code tags, supplied or corrected letters (the [n<u] places included) and holes counted as unread (review of #2583 counts, 17 Dec 2026).",
@@ -332,7 +333,7 @@
      "translation.md"
     ],
     "language": "it",
-    "state": "read in part",
+    "state": "read",
     "summary": "Several writers report talks with the bishop of Veroli: the cardinal de' Medici and Giuliano have sent a man, Gorio, whom the writers think bribed by [dolus]; the [papa] has written to the cardinal of Sion and offers, through Constantio and Petro Falco, a larger pension, to take twenty thousand men into his pay and to give back Parma and Piacenza.",
     "cipher_words": 229,
     "holes": 22,
@@ -362,7 +363,7 @@
      "translation.md"
     ],
     "language": "it",
-    "state": "read in part",
+    "state": "read",
     "summary": "One writer reports a long talk with the bishop of Veroli at Vigevano with the duke: the Pope's commission, the Medici cardinal and Giuliano, the choice of Prospero as captain, the opposition to the [mq], and Gorio's request to send five hundred men-at-arms and five thousand foot to [Lxo]; the right edge of the leaf is lost.",
     "cipher_words": 262,
     "holes": 51,

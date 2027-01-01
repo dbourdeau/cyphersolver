@@ -2,6 +2,8 @@
 
 Status: in progress (R1128 read in part, 3 Dec 2026, by Brice Dudout, `dudout/`, PR #1208: 51 of about 169 words sure; the write-up is HELD: docs/caprile1519.html is the old page and is not redone until the key-sheet step is done; it stays in progress because the known-keys step is open: the archivists' key sheet, ASMo Cifrario b. 8 fasc. 4, is not yet applied as a whole to R1128). 27 Oct 2026: a 19th-century reconstruction of this key is printed in Cremonini 2017 (found by Michael Brackx, issue #121); the originals are ASMo Cifrario b. 8 fasc. 4
 
+Class since 1 Jan 2027: **decoded, not read (under 40% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 Split on 14 Oct 2026 under the one-key rule (George Lasry, 14 Oct 2026): one entry per key. This folder held the whole
 Caprile/Cistarelli file (ASMo Ungheria b. 4, DECODE R1128–R1139) with three ciphers. It now keeps the **1519 two-tier
 cipher**: R1128, the only 1519 letter with no decipherment, and its siblings R1129–R1135 (same cipher, deciphered in

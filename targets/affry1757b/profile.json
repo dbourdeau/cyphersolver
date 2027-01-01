@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "estrees1",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Nationaal Archief, The Hague, 1.10.29 (Fagel), inv. 5186, scan 264R",
    "date": "25 July 1757",
    "year": 1757,
@@ -36,7 +36,7 @@
   },
   {
    "id": "estrees2",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Nationaal Archief, The Hague, 1.10.29 (Fagel), inv. 5186, scan 270R",
    "date": "1 August 1757",
    "year": 1757,
@@ -67,7 +67,7 @@
   },
   {
    "id": "richelieu1",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Nationaal Archief, The Hague, 1.10.29 (Fagel), inv. 5186, scans 283R, 284L-R",
    "date": "15 August 1757",
    "year": 1757,
@@ -98,7 +98,7 @@
   },
   {
    "id": "richelieu2",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Nationaal Archief, The Hague, 1.10.29 (Fagel), inv. 5186, scans 292R-293L",
    "date": "18 and 19 August 1757",
    "year": 1757,
@@ -129,7 +129,7 @@
   },
   {
    "id": "richelieu3",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Nationaal Archief, The Hague, 1.10.29 (Fagel), inv. 5186, scan 297R",
    "date": "26 August 1757",
    "year": 1757,
@@ -160,7 +160,7 @@
   },
   {
    "id": "estrees3",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Nationaal Archief, The Hague, 1.10.29 (Fagel), inv. 5186, scans 307R-308L",
    "date": "1 September 1757",
    "year": 1757,
@@ -191,7 +191,7 @@
   },
   {
    "id": "richelieu4",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Nationaal Archief, The Hague, 1.10.29 (Fagel), inv. 5186, scan 319R",
    "date": "13 September 1757",
    "year": 1757,
@@ -222,7 +222,7 @@
   },
   {
    "id": "richelieu5",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Nationaal Archief, The Hague, 1.10.29 (Fagel), inv. 5186, scan 356L",
    "date": "7 November 1757",
    "year": 1757,
@@ -253,7 +253,7 @@
   },
   {
    "id": "richelieu6",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Nationaal Archief, The Hague, 1.10.29 (Fagel), inv. 5186, scans 377L-R",
    "date": "5 December 1757",
    "year": 1757,
@@ -284,7 +284,7 @@
   },
   {
    "id": "clermont1",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Nationaal Archief, The Hague, 1.10.29 (Fagel), inv. 5187, scans 90R-91L",
    "date": "28 April 1758",
    "year": 1758,
@@ -422,11 +422,12 @@
    ],
    "what": "Statistical validation (docs/_validate.py): 1899 tokens, 465 types, fr-modern order 4: reading -2.166 per letter; random keys -2.926 (z 12.8); key annealed onto shuffled ciphertext best -2.156 (mean -2.164, z -0.2); annealer on the real text -2.142. Verdict: underdetermined.",
    "result": "partial"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 10 texts now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
   "provenance": "contributed",
-  "class": "read in part",
+  "class": "read",
   "key": "partial",
   "method": "key recovered based on plaintext from external sources",
   "method_basis": "The values were found by matching the numbers with d'Affry's clear letters to the foreign minister of the same days, which say part of it in the same words. The rest came from the sense.",
@@ -458,7 +459,7 @@
    {
     "doc": "estrees1",
     "label": "To Marshal d'Estrées, 25 July 1757",
-    "state": "read in part",
+    "state": "read",
     "language": "fr",
     "transcription": "transcription.txt",
     "decryption": "decryption.txt",
@@ -479,7 +480,7 @@
    {
     "doc": "estrees2",
     "label": "To Marshal d'Estrées, 1 August 1757",
-    "state": "read in part",
+    "state": "read",
     "language": "fr",
     "transcription": "transcription.txt",
     "decryption": "decryption.txt",
@@ -500,7 +501,7 @@
    {
     "doc": "richelieu1",
     "label": "To Marshal de Richelieu, 15 August 1757",
-    "state": "read in part",
+    "state": "read",
     "language": "fr",
     "transcription": "transcription.txt",
     "decryption": "decryption.txt",
@@ -521,7 +522,7 @@
    {
     "doc": "richelieu2",
     "label": "To Marshal de Richelieu, 18 and 19 August 1757",
-    "state": "read in part",
+    "state": "read",
     "language": "fr",
     "transcription": "transcription.txt",
     "decryption": "decryption.txt",
@@ -542,7 +543,7 @@
    {
     "doc": "richelieu3",
     "label": "To Marshal de Richelieu, 26 August 1757",
-    "state": "read in part",
+    "state": "read",
     "language": "fr",
     "transcription": "transcription.txt",
     "decryption": "decryption.txt",
@@ -563,7 +564,7 @@
    {
     "doc": "estrees3",
     "label": "To Marshal d'Estrées, 1 September 1757",
-    "state": "read in part",
+    "state": "read",
     "language": "fr",
     "transcription": "transcription.txt",
     "decryption": "decryption.txt",
@@ -584,7 +585,7 @@
    {
     "doc": "richelieu4",
     "label": "To Marshal de Richelieu, 13 September 1757",
-    "state": "read in part",
+    "state": "read",
     "language": "fr",
     "transcription": "transcription.txt",
     "decryption": "decryption.txt",
@@ -605,7 +606,7 @@
    {
     "doc": "richelieu5",
     "label": "To Marshal de Richelieu, 7 November 1757",
-    "state": "read in part",
+    "state": "read",
     "language": "fr",
     "transcription": "transcription.txt",
     "decryption": "decryption.txt",
@@ -626,7 +627,7 @@
    {
     "doc": "richelieu6",
     "label": "To Marshal de Richelieu, 5 December 1757",
-    "state": "read in part",
+    "state": "read",
     "language": "fr",
     "transcription": "transcription.txt",
     "decryption": "decryption.txt",
@@ -647,7 +648,7 @@
    {
     "doc": "clermont1",
     "label": "To the comte de Clermont, 28 April 1758",
-    "state": "read in part",
+    "state": "read",
     "language": "fr",
     "transcription": "transcription.txt",
     "decryption": "decryption.txt",

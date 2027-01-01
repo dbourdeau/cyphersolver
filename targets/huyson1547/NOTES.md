@@ -2,6 +2,8 @@
 
 Status: read in part (18 Nov 2026, recounted over cipher words, sure words only: 1,424 of 1,562, 91.2%). Was read (Brice Dudout, 27 Oct 2026; about 97.5% of about 1,550 cipher groups read (counted group by group in part, estimated line by line elsewhere), 18 unresolved; certain, probable and restored groups not counted separately for the whole item; words not counted; Daniel Bourdeau's 95% rule).
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 Contributed by Brice Dudout (Europe chiffrée), 27 Oct 2026. Write-up:
 https://bdudout.github.io/europe-chiffree/en/documents.html#huyson-1547
 

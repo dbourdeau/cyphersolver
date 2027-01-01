@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "santa-cruz-c51-d113",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "AHNOB, SANTA CRUZ,C.51,D.113 (PARES 12877594, frame 29)",
    "date": "8 September 1634",
    "year": 1634,
@@ -35,7 +35,7 @@
   },
   {
    "id": "santa-cruz-c51-d99",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "AHNOB, SANTA CRUZ,C.51,D.99 (PARES 12877555, frame 45; docket 46)",
    "date": "24 July 1634",
    "year": 1634,
@@ -65,7 +65,7 @@
   },
   {
    "id": "santa-cruz-c51-d107",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "AHNOB, SANTA CRUZ,C.51,D.107 (PARES 12877594, frame 3; docket 4)",
    "date": "20 August 1634",
    "year": 1634,
@@ -125,7 +125,7 @@
   },
   {
    "id": "santa-cruz-c51-d143",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "AHNOB, SANTA CRUZ,C.51,D.143 (PARES 12878118, frame 36; docket 37)",
    "date": "2 April 1635",
    "year": 1635,
@@ -155,7 +155,7 @@
   },
   {
    "id": "santa-cruz-c51-d145",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "AHNOB, SANTA CRUZ,C.51,D.145 (PARES 12878118, frames 41-42; docket 43)",
    "date": "26 May 1635",
    "year": 1635,
@@ -316,10 +316,11 @@
    ],
    "what": "Recounted under the PR #4889 / #4993 clear-copy rule (recount.py --check, clear_words_2026-12-30.tsv). On D.118 (5484), cartas (Vplain X) and relacion (117) stand verbatim in the clear passage of signed duplicate D.117 (vandergalien/5484/D117/transcription.txt:5), raising D.118 from 16 of 19 (84.2%, 3 holes) by the key alone to 18 of 19 (94.7%, 1 hole; qualifies for read under the <40-word floor) and the six-letter folder from 620 of 657 (94.4%, 37 holes) to 622 of 657 (94.7%, 35 holes). Word 10 of D.118 (18 6 tt = y g s vs D.117 clear vras) stays open. The other five letters have no clear copy and are unchanged. The D.117 scan was not re-opened for this recount. Transcription, key, decryption, state, and reading_review are unchanged.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 2 texts now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
-  "class": "read in part",
+  "class": "read",
   "key": "partial",
   "method": "key recovered based on plaintext from external sources",
   "method_basis": "Key rebuilt by the contributor from period decipherments of other letters of the same correspondence (D.96-D.125, D.134/135, D.148/149), then applied to the undeciphered D.113, D.99, D.107, D.118, D.143 and D.145; none of them is among the key's sources (D.118's three self-derived values are counted as holes).",
@@ -466,7 +467,7 @@
     "reading": "vandergalien/4400/reading_es.md",
     "translation": "vandergalien/4400/translation_en.md",
     "language": "es",
-    "state": "read in part",
+    "state": "read",
     "summary": "Santa Cruz is to stand by at Genoa with the galleys throughout August, ready to carry out what the Cardinal-Infante Ferdinand or the Marquis of Aytona tell him, and to acknowledge receipt.",
     "reading_review": {
      "grade": "A",
@@ -528,7 +529,7 @@
     "reading": "vandergalien/4403/reading_es.md",
     "translation": "vandergalien/4403/translation_en.md",
     "language": "es",
-    "state": "read in part",
+    "state": "read",
     "summary": "The Count of Monterrey, on Cardinal Albornoz's news that the French had occupied the Valtellina, resolved to use men of the fleet to relieve Milan; the King approves and orders Santa Cruz to take the fleet towards Milan, ready to relieve it.",
     "reading_review": {
      "grade": "A",

@@ -246,10 +246,10 @@ def outcome_html(p):
     m = p.get('method')
     if not m: return ''
     ext = {'complete': 'complete', 'partial': 'partial', 'none': 'text not obtained', 'n/a': ''}[p['extent']]
-    if p['extent'] == 'partial' and p.get('frac'):
+    if p.get('frac') and (p['extent'] == 'partial' or p['extent'] == 'complete' and p['frac'] < 0.95):   # complete starts at 75%: show the share
         pct = 100 * p['frac']
-        # a partial reading must not round up to the bar or to 100% (94.7% shown as 95%, 99.5% as 100%)
-        shown = f'{pct:.1f}' if round(pct) != int(pct) and (round(pct) >= 95 > pct or round(pct) == 100 > pct) else (f'{pct:.1f}' if abs(pct * 2 - round(pct * 2)) < 1e-6 and round(pct * 2) % 2 == 1 else str(round(pct)))
+        # a partial reading must not round up to the bar or to 100% (74.7% shown as 75%, 99.5% as 100%)
+        shown = f'{pct:.1f}' if round(pct) != int(pct) and (round(pct) >= 75 > pct or round(pct) == 100 > pct) else (f'{pct:.1f}' if abs(pct * 2 - round(pct * 2)) < 1e-6 and round(pct * 2) % 2 == 1 else str(round(pct)))
         # the chip is a token, group or line measure (fraction_coherent / fraction_read), not the read share over
         # cipher words that decides the class (README Conventions, 16 Nov 2026): say what it measures
         ext += (f' ({shown}% of the cipher coherent by tokens or lines, not the word count)' if p.get('frac_src') == 'coherent'
@@ -331,8 +331,8 @@ def texts_html(page):
             if t.get('summary'): out.append(f'<p>{html.escape(t["summary"])}</p>')
             if state == 'read in part':
                 rs = t.get('read_share')
-                out.append('<p class="muted">Builds coherent sentences, but ' + ('its word share is at or above the 95% read bar, and it stays read in part for another reason stated on this page' if isinstance(t.get('read_share'), (int, float)) and t['read_share'] >= 0.95 else 'under the read bar of 95% of words read as sense')
-                           + (f' ({rs * 100:.1f}% of words read sure here)' if isinstance(rs, (int, float)) and 0.945 <= rs < 0.95 else f' ({rs * 100:.0f}% of words read sure here)' if isinstance(rs, (int, float)) else '') + '; the holes are marked in the reading.</p>')
+                out.append('<p class="muted">Builds coherent sentences, but ' + ('its word share is at or above the 75% read bar, and it stays read in part for another reason stated on this page' if isinstance(t.get('read_share'), (int, float)) and t['read_share'] >= TX.READ_BAR else 'under the read bar of 75% of words read as sense')
+                           + (f' ({rs * 100:.1f}% of words read sure here)' if isinstance(rs, (int, float)) and TX.READ_BAR - 0.005 <= rs < TX.READ_BAR else f' ({rs * 100:.0f}% of words read sure here)' if isinstance(rs, (int, float)) else '') + '; the holes are marked in the reading.</p>')
             if state == 'decoded, not read':
                 out.append('<p class="muted">A mechanical decode with holes in most sentences: shown so that the transcription '
                            'and the key can be checked and improved, not as a reading.</p>')
@@ -1106,9 +1106,10 @@ def glossary_html():
         'solved an item before, and when that was found, is stated on each write-up.</p>\n'
         '<p><a href="experiments/blind-340/index.html">Try a blind ciphertext-only experiment</a> with three new 340-symbol grids and a verified decoder.</p>\n'
         f'<dl class="gloss">\n{meth}</dl>\n\n'
-        '<h2 id="extent-complete-or-partial">Extent</h2>\n<p><b>Complete</b>: at least 95% of the cipher symbols give sense, '
-        'every document is covered, and what stays open is scattered code groups or pieces blocked from outside. '
-        '<b>Partial</b>: anything less; the write-up lists what is open and why.</p>\n\n'
+        '<h2 id="extent-complete-or-partial">Extent</h2>\n<p><b>Complete</b>: the text builds coherent sentences, at least 75% of the cipher symbols give sense, '
+        'and every document is covered. <b>Partial</b>: coherent sentences with at least 40%. '
+        'The write-up lists what is open and why. Under 40%, or without sentences, a text is decoded, not read. '
+        'The thresholds follow George Lasry and date from 1 January 2027; before that, complete meant 95%.</p>\n\n'
         f'<h2 id="terms">Terms</h2>\n<dl class="gloss">\n{terms}</dl>\n\n</main>\n<!-- site:footer -->\n</body>\n</html>\n')
 
 

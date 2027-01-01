@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "wien159-24apr1726",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "BayHStA, Gesandtschaft Wien 159, images 055 left-090 right (sheets 2 to 19)",
    "date": "24 Apr 1726",
    "year": 1726,
@@ -39,7 +39,7 @@
   },
   {
    "id": "wien159-24apr1726-091",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "BayHStA, Gesandtschaft Wien 159, images 091 left-114 right (last page of sheet 19 to first page of sheet 31)",
    "date": "24 Apr 1726",
    "year": 1726,
@@ -73,7 +73,7 @@
   },
   {
    "id": "wien159-115",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "BayHStA, Gesandtschaft Wien 159, image 115 (sheet 31, second and third page)",
    "date": "24 Apr 1726",
    "year": 1726,
@@ -141,7 +141,7 @@
   },
   {
    "id": "wien159-24apr1726-135",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "BayHStA, Gesandtschaft Wien 159, images 135 left-166 left (second page of sheet 41 to the end, sheet 55, and a postscript of the same day)",
    "date": "24 Apr 1726",
    "year": 1726,
@@ -209,7 +209,7 @@
   },
   {
    "id": "wien159-26apr1726",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "BayHStA, Gesandtschaft Wien 159, images 168 right-174 left (postscript)",
    "date": "26 Apr 1726",
    "year": 1726,
@@ -446,7 +446,8 @@
    "kind": "verification",
    "what": "One person, Brice Dudout, matched letters written above the numbers in Wien 153, 160 and 161 to sample letters, without seeing the reading; four of five controls right (moermann1726d/verification/signs-dec29). 102 z. Five words leave the braces (allianz twice, conferenz twice, kirzlich). Now 2224 sure, 137 probable, 43 supplied, 10 open of 2414 cipher words; before: 2219 sure. Frozen key and tests unchanged. Counted with moermann1726c/verification/whole-code/recount.py.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 5 texts now read; class stays read in part. No word was read or counted again.", "result": "partial"}
  ],
  "outcome": {
   "class": "read in part",
@@ -513,7 +514,7 @@
     "transcription": "transcription/wien159-24apr1726.txt",
     "decryption": "decryption/wien159-24apr1726.txt",
     "language": "de",
-    "state": "read in part",
+    "state": "read",
     "reading": "reading/wien159-24apr1726.md",
     "reading_review": {"grade": "B", "by": "PR review of #4010 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Long connected chancery German, the articles argued point by point; 1084 of 1184 words sure. First part read closely."},
     "translation": "reading/wien159-24apr1726_en.md",
@@ -530,7 +531,7 @@
     "transcription": "transcription/wien159-24apr1726-091.txt",
     "decryption": "decryption/wien159-24apr1726-091.txt",
     "language": "de",
-    "state": "read in part",
+    "state": "read",
     "reading": "reading/wien159-24apr1726-091.md",
     "reading_review": {"grade": "B", "by": "PR review of #4010 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Long connected chancery German on the courts of the Empire; 866 of 948 words sure. First part read closely."},
     "translation": "reading/wien159-24apr1726-091_en.md",
@@ -547,7 +548,7 @@
     "transcription": "transcription/wien159-115.txt",
     "decryption": "decryption/wien159-115.txt",
     "language": "de",
-    "state": "read in part",
+    "state": "read",
     "reading": "reading/wien159-115.md",
     "reading_review": {"grade": "A", "by": "PR review of #4010 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Connected German: Bavaria would risk all, France and England almost nothing; 51 of 55 words sure."},
     "translation": "reading/wien159-115_en.md",
@@ -581,7 +582,7 @@
     "transcription": "transcription/wien159-24apr1726-135.txt",
     "decryption": "decryption/wien159-24apr1726-135.txt",
     "language": "de",
-    "state": "read in part",
+    "state": "read",
     "reading": "reading/wien159-24apr1726-135.md",
     "reading_review": {"grade": "A", "by": "PR review of #4010 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Mostly clear text; the enciphered words fit the sentences; 55 of 58 words sure."},
     "translation": "reading/wien159-24apr1726-135_en.md",
@@ -615,7 +616,7 @@
     "transcription": "transcription/wien159-26apr1726.txt",
     "decryption": "decryption/wien159-26apr1726.txt",
     "language": "de",
-    "state": "read in part",
+    "state": "read",
     "reading": "reading/wien159-26apr1726.md",
     "reading_review": {"grade": "A", "by": "PR review of #4010 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Mostly clear text; Saint-Saphorin, Wertheimer and Munich fit; 21 of 23 words sure."},
     "translation": "reading/wien159-26apr1726_en.md",

@@ -4,6 +4,8 @@
 
 Status: read in part, open avenues (95 of 107 word slots, 88.8%, since the blind re-reading of 23 Dec 2026, last section; 94 of 107 before it) (16 Dec 2026). Was "attempted, open"; page docs/leopold1680.html rewritten 16 Dec 2026 (claims review owed).
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 ## Source
 
 Madrid, BNE, RES/261/58, "Carta cifrada del Emperador Leopoldo I a Carlos II de España. Praga, 14 abril 1680".

@@ -3,6 +3,8 @@
 Status: read in part (25 of 29 cipher words, 86.2%). One group has no page, and three words need a change of the sender's text.
 Read by Lance Skarada (issue #4627, 28 December 2026), CC BY 4.0, with a printed code book and a page rule from another telegram. Catalogue 6185.
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 [Transcription](transcription.txt) · [key](key.tsv) · [output of the key](decryption.txt) · [Portuguese](reading.md) · [English](translation.md) · [words](words.tsv) · [script](decode.py)
 
 ## The telegram

@@ -64,7 +64,8 @@
    "kind": "reading",
    "what": "Unmatched telegrams decoded with the frozen rule; further tables and routes found after the freeze are marked.",
    "result": "partial"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class stays read in part. No word was read or counted again.", "result": "partial"}
  ],
  "outcome": {
   "provenance": "contributed",
@@ -590,7 +591,7 @@
     "decryption": "decryption/011-0151.txt",
     "reading_review": {"grade": "B", "by": "PR review of #4001 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Section 3 is clear word by word, but the order of 28 words is not settled. Not compared with the film."}, "reading": "reading/011-0151.md",
     "language": "en",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.825,
     "cipher_words": 160,
     "holes": 28,
@@ -2134,7 +2135,7 @@
   },
   {
    "id": "011-0151",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "National Archives (US), RG 107, Telegrams Collected by the Office of the Secretary of War (Unbound), 1860-1870, microfilm M473, roll 11 (Feb 1862), frame(s) 011-0152 (catalog NAID 294560690)",
    "date": "1862-02-03",
    "year": 1862,

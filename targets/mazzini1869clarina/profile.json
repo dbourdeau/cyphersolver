@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "11064",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Mazzini, Scritti, Ed. Naz. LXXXVII (Epistolario LIV), letter VMMMDCCCXCIII, pp. 335-336; Inedita. L'autografo si conserva nel Museo del Risorgimento di Roma. Non ha indirizzo",
    "date": "[Lugano, .... maggio 1869]",
    "year": 1869,
@@ -144,7 +144,8 @@
    ],
    "what": "warrofua, with Anthropic Claude (issue #3935): the stanza applied to VMMMMCCIII, to the friends in Naples, May 1870: sud, nord, centr., 3 of 3 as printed. control.py over both letters: 14 of 14 checkable words with the real key; 2000 line-wise shuffles give mean 0.01, max 2.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
   "validation": {
@@ -155,7 +156,7 @@
    "verdict": "not applicable",
    "notes": "Short Italian words; control.py is the test"
   },
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
   "method": "read after matching with key from external sources",
   "method_basis": "The key text is named by Mazzini for his Naples correspondence (vol. LXXXIX p. 162, May 1870); the system is his known verse index (mazzini1870, mazzini1870giarrizzo).",
@@ -215,7 +216,7 @@
     "reading": "reading.md",
     "translation": "translation.md",
     "language": "it",
-    "state": "read in part",
+    "state": "read",
     "cipher_words": 14,
     "holes": 3,
     "read_share": 0.786,

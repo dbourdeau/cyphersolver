@@ -2,6 +2,8 @@
 
 Status: read in part (key recovered from external plaintext: the ministry's clear draft found by Andrew Beling, PR #884; owner's decision of 23 Nov 2026; written up 24 Nov 2026, `docs/delacroix1797.html`)
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 **State, 24 Nov 2026.** Method: key recovered from external plaintext (`outcome.method` "key recovered based on
 plaintext from external sources"). Class: read in part. Key: partial. Owner's decision of 23 Nov 2026 on PR #884. The
 ministry's clear draft of the despatch survives in Paris (Archives diplomatiques, CP États-Unis vol. 48, ff. 41r-42r);

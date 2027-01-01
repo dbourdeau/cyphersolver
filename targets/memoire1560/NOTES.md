@@ -2,6 +2,8 @@
 
 Status: read in part (24 Oct 2026: the second reading measures under 95% of words read as sense on the per-document bar; 98.9% of cipher words were measured earlier on cipher words only; key broken here, ciphertext only)
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 5 Dec 2026, pairs file rebuilt (Claude Opus 5.5): `docs/_reading_verdict.py` found `validation.tsv` (11 Oct) older than
 `key.txt` (16 Nov). `mk_validation.py` rerun: 8,206 units, 7,873 read. Against `key.txt` with the polyphony declared in
 `replay.json`, 210 read tokens still differ; they are code words and emendations that `reading_152r-154r.txt` marks in

@@ -5,7 +5,7 @@
   "documents": [
     {
       "id": "6900",
-      "read": "read in part",
+      "read": "not read",
       "date": "1920-11-18",
       "year": 1920,
       "shelfmark": "CAW-WBH, NDWP Division II, I.301.8.660, part 7, PDF pp. 29-30 (Toruń reception 2814)",
@@ -103,10 +103,11 @@
       ],
       "what": "Applied frozen 26-column SALAMBO Family 21 order from targets/salambo1920no546/key.json unchanged, resolving the previously interchangeable tail pair (6, 19) and passing 5,000-trial non-circular Russian bigram control.",
       "result": "worked"
-    }
+    },
+    {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now decoded, not read; class read in part -> not read. No word was read or counted again.", "result": "partial"}
   ],
   "outcome": {
-    "class": "read in part",
+    "class": "not read",
     "key": "recovered",
     "first_break": false,
     "method": "read with known key",
@@ -148,7 +149,7 @@
       {
         "doc": "6900",
         "label": "Kopp to Chicherin, SALAMBO radiogram 513 (18 November 1920)",
-        "state": "read in part",
+        "state": "decoded, not read",
         "summary": "Representatives of the Central Committee of the Printing Industry request the immediate purchase of monotype paper for a 1-2 month supply (100,000 to 250,000 marks); Kopp asks Chicherin to telegraph.",
         "cipher_words": 39,
         "holes": 28,

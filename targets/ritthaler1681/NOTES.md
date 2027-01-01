@@ -2,6 +2,8 @@
 
 Status: read in part, open avenues. 179 of 185 cipher words sure (96.8%) over four drafts; the words struck out by the writer are transcribed and decoded but not counted. Three drafts are read; f. 120v is at 57 of 61 (93.4%). The key comes from Ritthaler's own Latin between the lines of a fifth draft, f. 163v.
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 ## The documents
 
 Wolfenbüttel, Herzog August Bibliothek, Cod. Guelf. 252.2 Extrav., drafts of the librarian Michael Ritthaler: ff. 120v, 148r, 154r, 158v (no reading in the manuscript) and f. 163v (February 1682, Latin written under the cipher). Images 00246, 00303, 00315, 00324, 00334 of https://diglib.hab.de/mss/252-2-extrav/start.htm. The library publishes its images as public domain (http://diglib.hab.de/nutzungshinweise.html, 22 Dec 2026); none is in this folder.

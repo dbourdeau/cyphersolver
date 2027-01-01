@@ -220,7 +220,8 @@
    "kind": "verification",
    "what": "Marks added after the decrypt audit (16 Nov 2026), no letter changed: in texts/R1854-P4_reading.md five places bracketed where the key does not give the letters (Sol[l]icitabo, Aragon[um], offeren[d]um, male[c]o[n]tentus, domi[n]us); 'sex' for the key's secx cannot be shown by a bracket and is stated in the header, with the expanded abbreviations (nostrum, domini; dominorum and producxerunt in the P5 reading). The header sentence 'spelling as the key gives it' was reworded in both files. Page: 'sollicitabo bullam' as the annealer's output corrected to 'solicitabo bullam' (run_p4la.txt).",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
   "validation": {
@@ -260,7 +261,7 @@
    "key recovered",
    "sender or date identified"
   ],
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
   "fraction_read": 0.982,
   "fraction_read_method": "measured",
@@ -291,7 +292,7 @@
     "translation": "texts/R1854-P4_en.md",
     "language": "la",
     "read_share": 0.906,
-    "state": "read in part",
+    "state": "read",
     "note": "24 Oct 2026: 90.6% of the words of texts/R1854-P4_reading.md read as sense (v2_score explicit holes); coherent sentences but under the 95% read bar, so read in part."
    },
    {

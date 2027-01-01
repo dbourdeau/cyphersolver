@@ -3,6 +3,8 @@
 **Status: read in part, open avenues.** 3,154 of 3,482 cipher words in five letters (90.6 %). Readings by Joshua Farrow (warrofua) with Claude and
 Gemini, issues #3974, #4131, #4132, #4133, #4134, CC BY 4.0. No person has checked them.
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 | letter | leaves | cipher signs | cipher words | whole | share | files |
 |---|---|---|---|---|---|---|
 | Henri IV, Paris, 5 Oct 1602 | ff. 25r-26v | 1,425 | 425 | 385 | 90.6 % | `*_f25.*` |

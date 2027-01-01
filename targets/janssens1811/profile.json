@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "1811-06-22",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Nationaal Archief, The Hague, 2.01.27.05 (Dutch division of the Ministry of the Navy and Colonies), copy B: inv. 26, scans 10 right and 11 left; copy A: inv. 12, scan 188 right",
    "date": "22 Jun 1811",
    "year": 1811,
@@ -111,10 +111,11 @@
    "kind": "verification",
    "what": "The clerks' values were applied to copy B: 113 of 168 numbers covered, 20 open, none of the open ones twice, and the output is the contributor's. Of 116 words 20 are open and 8 rest on one place, so 88 are read.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
-  "class": "read in part",
+  "class": "read",
   "key": "partial",
   "method": "key recovered based on adjacent plaintext",
   "method_basis": "The ministry's clerks deciphered nos. 2 to 5 number by number; their 329 values cover 113 of the 168 numbers of no. 1. The contributor worked out 28 more, 16 of them with a second witness.",
@@ -188,7 +189,7 @@
     "decryption": "decryption.txt",
     "reading": "reading.md",
     "translation": "translation.md",
-    "state": "read in part",
+    "state": "read",
     "language": "fr",
     "cipher_words": 116,
     "holes": 28,

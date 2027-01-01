@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "spengler-1781",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Nationaal Archief, The Hague, 1.05.03 (Sociëteit van Suriname), inv. 375, scans 391 right to 395 left (item No. 549)",
    "date": "c. 1781",
    "year": 1781,
@@ -122,10 +122,11 @@
    "kind": "reading",
    "what": "Brice Dudout, with Claude agents: the key applied sign by sign; a word counted only when the key gives it and no other value of a two-valued sign gives another Dutch word: 811 of 919 unglossed words.",
    "result": "partial"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
   "method": "read after matching with key from external sources",
   "method_basis": "Read with the period key sheet of 2 December 1739 (inv. 86, scan 3), already in targets/suriname1743 and printed by De Leeuw (1997); it had been listed there as not tested on this report. Not an independent solution.",
@@ -210,7 +211,7 @@
     "translation": "spengler_translation.md",
     "reading_review": {"grade": "B", "by": "PR review of #4383 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Connected Dutch: the report on the barrier of cables can be followed line by line, and the lists of anchors and cordage are plain. 811 of 919 words are sure; the holes are mostly pairs such as duim/duin, met/net. Counts, decryption and key test were run again. The first eight lines of scan 392 left were compared with the image for their first two thirds and agree."},
     "language": "nl",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.882,
     "cipher_words": 919,
     "holes": 108,

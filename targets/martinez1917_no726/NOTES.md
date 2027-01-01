@@ -2,6 +2,8 @@
 
 Status: read in part; every gap is blocked from outside. 24 of 30 cipher words (80.0%) follow from the key and the transcription.
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 **Not a first break (`first_break: false`).** Daniel Bourdeau, 27 December 2026: recovered the key from the ciphertext and noted a draft reading. Source: `research/sweep_2026-12-27_ahsedena_4815/candidates.json`. The work in this folder was done without it.
 
 **Compared with the scan** (review of PR #4664, an AI agent, 28 December 2026). All 192 numbers on PDF p. 19 were compared: no difference.

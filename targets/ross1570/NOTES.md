@@ -2,6 +2,8 @@
 
 Status: **read in part** (76.8 % of the characters sure, under the 95 % rule). **Neither the cipher nor the key is new.** Tomokiyo already identifies this letter (his f. 515) as written in the Norfolk Cipher, with the same key as BL Cotton Caligula C II ff. 66-75 (his words: "Undeciphered; partial decryption on the first line. The key is the same as that of C II (the Norfolk Cipher), f.66-75"), and the content is already printed: Froude, History of England, vol. 10, pp. 120-121 (from SP 53/5) and CSP Scotland III no. 521 (Boyd, 1903). Our key was recovered independently by an AI reading (Fable 5.2, which did not know his key) and matches the published key on all 21 letters. **What we add, modestly:** the first complete decipherment of f. 474 itself, which Tomokiyo notes as undeciphered (an AI reading, read in part); its pre-registered validation against the contemporary clear copy f. 102: M = 0.8615, best of 200 control keys 0.0615 (passes, small margin on the absolute threshold); and four nomenclator codes absent from his key (below). Catalogue 933 (Planta 1802 item 224).
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 Contributed by Brice Dudout (L'Europe chiffrée), with Claude agents. **The key and the reading were made by Claude Fable 5.2 through the API, as an independent AI reading, and have not been checked by a person.** A person (Brice Dudout) checked only the shape of some doubtful signs (Sign checks below).
 
 ## Source and credit

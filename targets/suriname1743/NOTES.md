@@ -4,6 +4,8 @@ Status: read in part. Read with the period key sheet of 1739; this is not an ind
 August 1744 and the report of 1768) are past the 95% bar; three are under it, and the five together are just past it (0.951, since 27 December 2026). Every open word is listed below
 with what would settle it: in each case the writer's hand on these scans, or a clear copy that is not known.
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 **Result.** The Sociëteit van Suriname sent its governors a cipher on 2 December 1739. The key sheet survives in the Society's own register
 (Nationaal Archief 1.05.03, inv. 86, scans 2-3). Applied sign by sign, it reads five military texts from the colony:
 

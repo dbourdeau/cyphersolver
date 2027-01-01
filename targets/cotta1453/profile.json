@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "r5495",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Archivio di Stato di Milano, Carteggio Visconteo-Sforzesco, cart. 1598 no. 21 (DECODE R5495, image img30558)",
    "date": "undated (key of 8 March 1453)",
    "year": 1453,
@@ -179,7 +179,8 @@
    "kind": "reading",
    "what": "The image check of PR #2904 taken into transcription, decryption, reading and translation: 'proceduto', 'ne', 'intend[er]e'; 'S[er]' and 'op[er]a' marked. Replay (python docs/_replay.py cotta1453): 62 words, 57 the key's output, 5 with a marked emendation, none unread: 57/62 = 0.919 (was 58/63 = 0.921).",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
   "validation": {
@@ -218,7 +219,7 @@
    "transcription",
    "sender or date identified"
   ],
-  "class": "read in part",
+  "class": "read",
   "fraction_read": 0.919,
   "fraction_read_method": "measured",
   "fraction_read_source": "docs/_replay.py (23 Dec 2026): 62 words of the reading; 57 the key's output, 5 with a marked emendation (S[er], [d]uxe, Sig[n]oria, op[er]a, intend[er]e), none unread. Eleven of the 57 rest on values chosen from context after the frozen test (che x4, bon, farne, ha, Vostra, la Signoria Vostra); without them 46/62 = 0.742. Other differences between the two blind readers settled on the images after the test are not counted here.",
@@ -304,7 +305,7 @@
     ],
     "summary": "Pietro (Cotta) reports that Ser Leonardo asked him to obtain from 'the Illustrious Lord Doge' (of Genoa, inferred) that Leonardo be sent to 'Your Lordship'; he did not think it right to act on it; Leonardo now says he will come in the morning; the writer gives notice that it has not proceeded from him and believes Leonardo was sent to learn the recipient's intention. Ser Leonardo and the recipient are not identified.",
     "language": "it",
-    "state": "read in part",
+    "state": "read",
     "cipher_words": 62,
     "holes": 5,
     "reading": "reading_r5495.md",

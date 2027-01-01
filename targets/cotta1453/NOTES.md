@@ -2,6 +2,8 @@
 
 Status: read in part, open avenues. **Read in part, open avenues** (method: read after matching with key from external sources; 57 of 62 words, 23 Dec 2026). Not yet checked against Lydia Cerioni's edition of Sforza keys (1970) or the printed Sforza correspondence; a printed text of the slip is therefore not excluded.
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 **Result first.**
 - **Registered test.** The frozen test passed in both blind arms. Character-trigram score of the decode: reader B -2.730 (1 of 1,000 shuffled keys at or above, z 2.8), reader C -2.665 (none of 1,000, z 3.1). The pass mark, written and time-stamped by DigiCert at 06:24:37 GMT on 14 Dec 2026 before any decoding, was p <= 0.05 in both arms and p <= 0.01 in at least one.
 - **Reading.** 62 words: 57 are the key's output (91.9%), 5 carry a marked emendation, none unread (5 holes) (`docs/_replay.py`: reproduces, every difference marked; 23 Dec 2026, after the image check of step 9). Eleven of the 57 rest on values chosen from context after the test (che x4, bon, farne, ha, Vostra, la Signoria Vostra); without them 46 of 62 (74.2%). After step 8 the count was 58 of 63 (92.1%). Other differences between the readers settled on the images after the test are not counted here. Before step 8: 57 of 62 (91.9%), one word unread.

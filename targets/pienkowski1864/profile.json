@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "fol11",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Warsaw, AGAD, old Akta tymczasowej Wojskowej Komisji Śledczej no. 7, fol. 11 (present shelfmark not established); facsimile in W. Polański, Jak przewożono pocztę polską w dawnych czasach (Toruń 1925), p. 85",
    "date": "undated; seized in 1863 or 1864",
    "year": 1864,
@@ -116,10 +116,11 @@
    "what": "Review: solved again from the transcription without the key (de-modern 4-grams): same text; score -562 against -1,403 for the best of three shuffled texts. Lexicon: 45 of 50 words, best of 2,000 shuffled keys 16.",
    "result": "worked"
   },
-  {"date": "2026-12-29", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 241 tokens, 19 types, de-modern order 4: reading -2.233 per letter; random keys -6.86 (z 8.2); key annealed onto shuffled ciphertext best -4.314 (mean -4.358, z 38.1); annealer on the real text -2.233. Verdict: pass.", "result": "worked"}
+  {"date": "2026-12-29", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 241 tokens, 19 types, de-modern order 4: reading -2.233 per letter; random keys -6.86 (z 8.2); key annealed onto shuffled ciphertext best -4.314 (mean -4.358, z 38.1); annealer on the real text -2.233. Verdict: pass.", "result": "worked"},
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {"validation": {"date": "2026-12-29", "model": "de-modern", "file": "validation.tsv", "tokens": 241, "types": 19, "tokens_per_type": 12.68, "score": -2.233, "nulls": {"random keys": {"n": 200, "mean": -6.86, "sd": 0.566, "max": -5.084, "z": 8.2, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -4.358, "sd": 0.056, "max": -4.314, "z": 38.1, "p": 0.1429}}, "power": -2.233, "verdict": "pass", "notes": "claimed per-occurrence score -2.072; polyphony 0.017; 12 unread tokens left out; annealer on the real text from random keys reached -2.233"}, 
-  "class": "read in part",
+  "class": "read",
   "method": "key recovered from ciphertext-only",
   "method_basis": "A simple substitution solver on the transcription alone gives running German; repeated in the review.",
   "key": "partial",
@@ -170,7 +171,7 @@
     "reading": "reading.md",
     "translation": "translation.md",
     "language": "de",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.826,
     "cipher_words": 69,
     "holes": 12,

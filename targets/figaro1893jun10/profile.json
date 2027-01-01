@@ -5,7 +5,7 @@
   "documents": [
     {
       "id": "7216",
-      "read": "read in part",
+      "read": "not read",
       "shelfmark": "Le Figaro, Correspondances personnelles, 1893-06-10, 18930610-Mimi.jpg",
       "year": 1893,
       "date": "1893-06-10",
@@ -102,10 +102,11 @@
       "kind": "verification",
       "what": "Review round 21 (PR #2959, AI agent review): crop hash matched, replay (32 of 32 units) and control (z 4.85, 0 exceedances) reproduced. Reinhard's reading of 29 Nov 2026 credited, the prior-solution field and the shift direction corrected, pl. lev. left open.",
       "result": "worked"
-    }
+    },
+    {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now decoded, not read; class read in part -> not read. No word was read or counted again.", "result": "partial"}
   ],
   "outcome": {
-    "class": "read in part",
+    "class": "not read",
     "key": "recovered",
     "method": "read from existing decipherment",
     "method_basis": "Read before by Reinhard (29 Nov 2026) and Daniel Navarro Leiva (13 Dec 2026) with the same key; the transcription and replay here agree. Exhaustive 26-shift Caesar sweep on the 32-letter ciphertext uniquely recovers shift +9 (encrypt -9, decrypt +9 mod 26), yielding telegraphic abbreviated French (te prep lg letp mard a pl lev tad jr e nuit).",
@@ -151,7 +152,7 @@
         "doc": "7216",
         "reading_review": {"grade": "B", "by": "PR review of #2959 (AI agent, for the maintainers); not a person", "date": "2026-12-21", "note": "Abbreviated: 9 of 13 words are expansions; the sense is clear except pl. lev., which stays open."},
         "language": "fr",
-        "state": "read in part",
+        "state": "decoded, not read",
         "summary": "Mimi: preparing a long letter for Tuesday; adore you day and night.",
         "read_share": 0.230769,
         "cipher_words": 13,

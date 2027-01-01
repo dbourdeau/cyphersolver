@@ -73,7 +73,7 @@
   },
   {
    "id": "C",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Lisbon, Torre do Tombo, Gaveta 2, maço 2, n.º 55",
    "date": "1555-06-18",
    "year": 1555,
@@ -201,10 +201,11 @@
     "key matching"
    ]
   },
-  {"date": "2026-12-30", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 1068 tokens, 36 types, pt-modern order 4: reading -2.46 per letter; random keys -5.738 (z 5.3); key annealed onto shuffled ciphertext best -3.215 (mean -3.276, z 16.6); annealer on the real text -2.676. Verdict: pass.", "result": "worked"}
+  {"date": "2026-12-30", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 1068 tokens, 36 types, pt-modern order 4: reading -2.46 per letter; random keys -5.738 (z 5.3); key annealed onto shuffled ciphertext best -3.215 (mean -3.276, z 16.6); annealer on the real text -2.676. Verdict: pass.", "result": "worked"},
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {"validation": {"date": "2026-12-30", "model": "pt-modern", "file": "validation.tsv", "tokens": 1068, "types": 36, "tokens_per_type": 29.67, "score": -2.46, "nulls": {"random keys": {"n": 200, "mean": -5.738, "sd": 0.615, "max": -4.355, "z": 5.3, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -3.276, "sd": 0.049, "max": -3.215, "z": 16.6, "p": 0.1429}}, "power": -2.676, "verdict": "pass", "notes": "claimed per-occurrence score -2.46; polyphony 0.0; 4 unread tokens left out; annealer on the real text from random keys reached -2.676"}, 
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
   "method_basis": "The key came from the figures alone; a clerk's sheet found later confirms it and settled four values.",
@@ -284,7 +285,7 @@
    {
     "doc": "C",
     "label": "C. Rome, 18 June 1555",
-    "state": "read in part",
+    "state": "read",
     "language": "pt",
     "transcription": "transcription.txt",
     "decryption": "decryption.txt",

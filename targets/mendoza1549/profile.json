@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "c44r",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Biblioteca Estense Universitaria, Modena, Autografoteca Campori, Lettera H, Hurtado de Mendoza, Diego, sfasc. I, cc. 40-46 (cipher c. 44r; decipherment c. 42r)",
    "date": "3 Apr 1549",
    "year": 1549,
@@ -188,7 +188,8 @@
    ],
    "what": "Blind sign sheet 2511 (dudout/sign_check_2511), Brice Dudout reader, built with Claude: rule hashed first (c2c8c5c5...), 4 targets, 3 controls passed (K3 was target X5 of sheet 2311, so its known answer rests partly on his earlier answer). Under the 8-sign minimum: NOTES and this step only, not outcome.sign_check. X7 and X8 asked again in tight frames: both round x (no), as on sheet 2311; Q04 closed dotted q' (transcription confirmed); Q13 g' (re-transcribed, di{-ga}ran, still repaired). The sheet was built to re-ask two places first thought 'against', a decoding slip; its answers stand as a second look. No change to the counted share (122 of 154); proposed share stays 126 of 154.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class stays read in part. No word was read or counted again.", "result": "partial"}
  ],
  "outcome": {
   "validation": {
@@ -286,7 +287,7 @@
     "reading": "reading_44r_marked.md",
     "translation": "translation_44r.md",
     "language": "es",
-    "state": "read in part",
+    "state": "read",
     "summary": "Mendoza explains how the voting rules for the Eight and a Captain of the People decide whether Siena stays a republic, becomes a principate of the few or a duchy like Florence; he made the captain for four months the first time to test how the brigata (probably the faction) would bear it, asks Ferrante to keep this from the court lest they say one of them wants to make himself tyrant, and says he has deceived Juan Gallego so that the Emperor is left with the door open to enter with an appearance of reason.",
     "read_share": 0.792,
     "note": "Words 154: 122 verbatim from the signs (79.2%), 4 code-group words, 28 with a marked single-sign repair, 0 holes. 22 of the 122 verbatim words hold a sign whose value rests on that one place (from c. 42r alone); without them 100 of 154 (64.9%). Marked reading line by line in reading_44r_marked.md.",

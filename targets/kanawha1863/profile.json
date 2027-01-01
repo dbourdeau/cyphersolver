@@ -137,7 +137,7 @@
   },
   {
    "id": "GLC02414.339",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Gilder Lehrman Collection GLC02414.339 (papers of Eliakim P. Scammon), The Gilder Lehrman Institute of American History, New York",
    "date": "1 July 1863",
    "year": 1863,
@@ -341,7 +341,8 @@
    ],
    "what": "Andrew Beling, with AI agents: recounted GLC02414.341 under the clear-text rule (PR #4889), verifying its four image-uncertain or patch-covered grid cells (from, out, Truly, yours) at their exact coordinates in Scammon headquarters' 1863 decipherment grid (contemporary/GLC02414.114.txt; clear_words_2026-12-30.tsv, recount.py --check): .341 moves from 32 of 36 (0.889) to 36 of 36 (1.000), and the five-telegram total from 256 of 270 (0.948) to 260 of 270 (0.963). GLC02414.339 has no decipherment of the time and stays at 33 of 42 (0.786). Strict image/key counts and valued code words (14) unchanged.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class stays read in part. No word was read or counted again.", "result": "partial"}
  ],
  "outcome": {
   "provenance": "contributed",
@@ -491,7 +492,7 @@
     "decryption": "decryption/GLC02414.339.txt",
     "reading": "reading/GLC02414.339.md",
     "language": "en",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.786,
     "summary": "Toland gives Scammon 'our united opinion' and asks, if the movement is important, when it shall start, and whether it will interfere with a proposed operation; written a fortnight before his raid toward Wytheville.",
     "note": "7 holes; Camp Piatt inferred from the heading slot; 3 of the 35 cells read are later additions (&, when, not): 32 of 42 (0.762) without them; 37 of 42 under a second reader's 'gave' and 'will'. Arrangement with the '&' chosen by sense; a second reader reached the same. Strict count (integration check, 14 Nov 2026): 33 of 42 cells; holes are the seven unvalued words, sherry (Camp Piatt inferred from the heading slot, no pair) and the unsettled at/as. The contributor counts 35 of 42 (0.833).",

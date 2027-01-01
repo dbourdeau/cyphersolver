@@ -1,5 +1,7 @@
 # R1854 image 2 — an unnamed Gonzaga agent (Rome) to Gianfrancesco Gonzaga, 9 August 1428
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 Read in part (16 Nov 2026, recounted over cipher words: 283 of 333, 85.0%). Read 22 Sept 2026 (key recovered from the ciphertext alone); written up at docs/r1854.html. Split on 14 Oct 2026 under
 the one-key rule (George Lasry): DECODE R1854 "Mantova enciphered letters" holds four letters to Gianfrancesco
 Gonzaga in four ciphers, and each is now its own entry. This folder and slug keep image 2. The others, each a

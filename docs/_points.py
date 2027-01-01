@@ -5,9 +5,9 @@ A solution credit is worth
     BASE x method x completeness x rank
 
   method        outcome.method: ciphertext-only counts most, a reading taken from an existing decipherment least
-  completeness  1 when the target is read (class "read", or fraction_read >= 0.95); a partial reading earns
+  completeness  1 when the target is read (class "read", or class "read in part" with fraction_read >= READ_BAR); a partial reading earns
                 fraction_read ** PARTIAL_EXP of it (15 Dec 2026: a scale on the share read, the fourth power, so
-                90% read earns 0.66 of a full solve, 75% earns 0.32, 50% earns 0.06)
+                70% read earns 0.24 of a full solve, 50% earns 0.06)
   rank          2 ** (score - 3), the target's SOLVED_RANKING composite (_ranking.py); a target with no ranked row takes
                 DEFAULT_SCORE for its method
 
@@ -19,13 +19,13 @@ record sources and earn nothing.  Everything is computed at build time; nothing 
 import collections, html
 import _methods as M
 import _ranking as RK
+from _texts import READ_BAR
 
 BASE = 10_000
 METHOD = {M.CT: 3.0, M.ADJ_PT: 2.0, M.EXT_PT: 2.0, M.EXT_KEY: 1.25, M.KNOWN: 0.75, M.DECIPH: 0.25}
 DEFAULT_SCORE = {M.CT: 3.4, M.ADJ_PT: 3.1, M.EXT_PT: 3.1, M.EXT_KEY: 2.9, M.KNOWN: 2.6, M.DECIPH: 2.2}
 PARTIAL_EXP = 4
 PARTIAL_UNMEASURED = 0.5       # share assumed when a partial reading has no fraction_read
-READ_BAR = 0.95
 RESOLVE = 0.25
 NEW_WITH_SOLUTION_BONUS = 1_500
 FLAT = {'new cipher': 1_500, 'verification': 2_000, 'key corrected': 1_500, 'transcription': 800,
@@ -49,7 +49,7 @@ def scores():
 def is_full(p):
     o = (p or {}).get('outcome') or {}
     fr = o.get('fraction_read')
-    return o.get('class') == 'read' or (isinstance(fr, (int, float)) and fr >= READ_BAR)
+    return o.get('class') == 'read' or (o.get('class') == 'read in part' and isinstance(fr, (int, float)) and fr >= READ_BAR)
 
 
 def share_of(p):
@@ -139,7 +139,7 @@ def rules_html():
     return f'''<p>The leaderboard is ranked by points. A solution is worth <b>{BASE:,} &times; method &times; completeness &times; rank</b>:</p>
 <ul>
 <li><b>Method</b>, how the text was obtained (<a href="glossary.html">the methods</a>): recovering the key from the ciphertext alone counts most.</li>
-<li><b>Completeness</b>: &times;1 when the target is read (95% of it reads as sense); a partial reading earns a scale on the share read, the share to the fourth power: {partial_ex}.</li>
+<li><b>Completeness</b>: &times;1 when the target is read ({READ_BAR:.0%} of it reads as sense); a partial reading earns a scale on the share read, the share to the fourth power: {partial_ex}.</li>
 <li><b>Rank</b>: &times;2<sup>score&nbsp;&minus;&nbsp;3</sup>, from the target&rsquo;s composite score (1&ndash;5) on the <a href="https://github.com/dbourdeau/cyphersolver/blob/main/SOLVED_RANKING.md">solved ranking</a>, which weighs difficulty, historical weight, novelty, research, profile and verification. A 4.0 doubles the points, a 2.0 halves them. A target not yet on the ranking takes the default score for its method.</li>
 </ul>
 <p>So a full ciphertext-only solve scored 4.0 is worth {fmt(ex)} points. A solution counts in full on a result the person authored; a later independent re-solve of something already solved earns {RESOLVE:g} of it.</p>

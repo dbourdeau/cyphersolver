@@ -1,0 +1,161 @@
+{
+ "schema_version": 1,
+ "target": "musayyar",
+ "title": "The Musayyar, a chancery code credited to al-Qadi al-Fadil: sample letter, word list, alphabet and dummy signs, BnF Arabe 2676, ff. 73r-74r (17th-century copy)",
+ "documents": [
+  {
+   "id": "letter",
+   "read": "read in part",
+   "shelfmark": "Bibliothèque nationale de France, Arabe 2676, ff. 73r-73v, sample letter (Gallica btv1b52517570v, views 163-164)",
+   "year": 1650,
+   "date": "17th-century copy; the code is credited to al-Qadi al-Fadil (d. 1200), its word list looks later than him",
+   "country": "Egypt",
+   "route": "sample letter in a book on secret scripts (no real sender or recipient)",
+   "language": "Arabic",
+   "pages": 2,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "interlinear"
+    ],
+    "source": "The clear words stand on the same lines and above the code groups; the word list follows on f. 73v.",
+    "partial": true
+   },
+   "length": {
+    "tokens": 30,
+    "distinct": 30,
+    "unit": "code groups",
+    "measured": true,
+    "file": "codes_letter.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Gallica images at 1500 px, enlarged strips",
+    "image_quality": "good",
+    "notes": "Two readings by the same model in separate sessions (reader1.md, reader2.md). The half-drawn group لكن is counted; fully drawn signs, one struck group, two dashes and رب (perhaps a clear word) are not. No reader of Arabic has checked them."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "code",
+   "monoalphabetic"
+  ],
+  "summary": "Words cut to two or three of their own letters, four places drawn, an alphabet of invented signs and dummy signs to put between words.",
+  "symbol_kind": "letters and symbols",
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": true,
+   "entries": 25,
+   "kinds": [
+    "common words",
+    "names",
+    "places",
+    "titles"
+   ],
+   "unread_groups": 1
+  },
+  "nulls": {
+   "present": true
+  },
+  "key_order": "not applicable",
+  "word_division": "kept",
+  "notes": "The word list has 21 written short forms and 4 drawings. No word of the sample letter was seen in the invented alphabet.",
+  "distinct_symbols": "unknown"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "where": "The word list, the alphabet and most clear words are on the pages themselves.",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "key from archive",
+   "known plaintext"
+  ],
+  "attack": "key from archive",
+  "tools": [
+   "chance.py"
+  ],
+  "human_role": "Daniel Bourdeau asked for the publication check, the transcription and the write-up; the reading was done by AI models. No person has checked it.",
+  "models": [
+   "Claude Opus 5.6"
+  ],
+  "first_date": "2026-12-24",
+  "last_date": "2026-12-25"
+ },
+ "solution": [
+  {
+   "date": "2026-12-24",
+   "kind": "access",
+   "what": "The sweep of BnF Arabic manuscripts flagged views 163-165 of Arabe 2676.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "literature search",
+   "what": "Casanova 1921-22, Vajda, Mrayati and others vols 1-2, al-Qalqashandi, the BnF record, two other copies and about ten web searches: no description of the code found.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "transcription",
+   "what": "Three pages transcribed from enlarged strips; the first reading saved, then the same model read the images in a separate session without seeing it.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "hypothesis",
+   "what": "The short forms are cut from the letters of the clear words, in the same order.",
+   "result": "worked",
+   "technique": [
+    "key-structure hypothesis"
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "control",
+   "what": "20 of 21 written pairs of the list fit against at most 10 in 20,000 shuffles; 17 of 30 groups of the letter (15 with the second reading) against at most 14 (13).",
+   "result": "worked",
+   "technique": [
+    "statistical test"
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "reading",
+   "what": "The 13 groups left over compared again with every clear word, with strict and with merged shapes (now unexplained.py): 1 and 3 fits in their own stretch, chance level; neighbouring pages and the closing chapter of the book do not explain them.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "control",
+   "what": "Recount after B. Dudout's review: the first test left out some clear words. With every clear word 18 of 30 groups fit (16 with the second reading) against at most 16 (15) in 20,000 shuffles, and 18 (16) again with windows set by line only. The form under the word for rebels is now taken as not fitting: 19 of 21 pairs, at most 10. 12 groups left over; with merged shapes 3 fit, chance level (stretches.py, chance.py, unexplained.py).",
+   "result": "worked",
+   "technique": [
+    "statistical test"
+   ]
+  }
+ ],
+ "outcome": {
+  "class": "not a cipher",
+  "key": "partial",
+  "method": "not applicable",
+  "method_basis": "An instruction text: it gives the word list, the alphabet, the dummy signs and a sample with the clear words beside the code. There is no unread message.",
+  "contribution": [
+   "transcription"
+  ],
+  "provenance": "project",
+  "verification": [
+   "key confirms"
+  ],
+  "notes": "Two separate model readings compared; shuffled-pair test (chance.py). No reader of Arabic has checked it."
+ }
+}

@@ -32,7 +32,7 @@ RULES = [
     ('figure-cipher', r'\bfigure ciphers?\b', '"numerical cipher" / "cipher in figures (digits)"'),
     ('sign', r'\bsigns?\b(?= (?:cipher|alphabet|value))', '"symbol" for a cipher character; "sign" is fine for graphic signs, not digits'),
     # internal jargon
-    ('read-bar', r'\bread bar\b', '"95% of the cipher gives sense" (glossary: extent)'),
+    ('read-bar', r'\bread bar\b', '"75% of the cipher gives sense" (glossary: extent)'),
     ('jargon', r'\bsegmenter\b|\bpinning\b|\bpinned\b|\bbeam (?:search|plateau)\b|\banchors?\b(?= (?:word|pair|group))',
      'describe the step in plain terms ("dividing the figures into units", "fixing a value") or drop it'),
     # style tells

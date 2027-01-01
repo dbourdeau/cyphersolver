@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "FT 1942",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "NARA, RG 242, T1022, roll 2706, frames 617-618, FT 1942/97",
    "date": "23 March 1941",
    "year": 1941,
@@ -123,10 +123,11 @@
    "kind": "transcription",
    "what": "The finder read frames 617 to 626 again: no answer to Bergen's request for word 7 (kuai), so acht stays mended; in hogw a z and a g are typed on the same place; Stavanger's letter of 20 April 1941 (frame 620) says the message could not be deciphered there, and a pencil note reads (M 98 am 23/3). Frames 617 and 620 seen in the review on the master TIFFs. Nothing changes in the count.",
    "result": "failed"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
   "method_basis": "Wheels, rings (but the left one), plugs and start found from the letters of the message alone.",
@@ -188,7 +189,7 @@
    {
     "doc": "FT 1942",
     "label": "FT 1942/97, logged 20.24",
-    "state": "read in part",
+    "state": "read",
     "language": "de",
     "transcription": "transcription.txt",
     "decryption": "decryption.txt",

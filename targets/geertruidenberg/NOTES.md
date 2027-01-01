@@ -6,6 +6,8 @@ interlinear decipherments in the plenipotentiaries' 1710 dispatches in the same 
 words read by the strict count (0.875). Was "attempted, open" (2026-10-09), blocked on the French copy, then
 thought not to be online.
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 Split on 14 Oct 2026 under the one-key rule (George Lasry, 14 Oct 2026). Until then this entry also held Villars'
 letter to Polignac of 1 June 1710 (f. 44, DECODE R8756), which is in a different code; it is now
 [`targets/villars1710/`](../villars1710/NOTES.md) (a different cipher, with its own page), with `villars_ct.txt`,

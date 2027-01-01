@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "inv743-slips",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "International Institute of Social History (IISG), Amsterdam, Partija Socialistov-Revoljucionerov Archives, ARCH01038, inv. 743, images 92-97, 99-110 and 130-139",
    "date": "December 1907 (some slips dated)",
    "year": 1907,
@@ -136,10 +136,11 @@
    "kind": "literature search",
    "what": "George Lasry's requests of 31 December 2026 (research/ww1ciphers_lasry_2026-12-31/requests.md): 1 record(s) of this target copied into ww1ciphers_lasry.md with their credit lines and measured against our own decryption where we have one.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
   "contribution": [
@@ -211,7 +212,7 @@
     "transcription": "transcription.txt",
     "decryption": "decryption.txt",
     "language": "ru",
-    "state": "read in part",
+    "state": "read",
     "summary": "Names of contacts by regiment, company and ship, lodgings, and passwords with their answers.",
     "note": "Lists of names, addresses and passwords; an English version follows each image. State and counts of 31 December 2026, after George Lasry's reading (https://www.ww1ciphers.com/m/5305) was compared with our decryption: before, decoded, not read, None; the earlier reading stays in decryption.txt.",
     "translation": "ww1ciphers_lasry_texts/inv743-slips_translation.md",

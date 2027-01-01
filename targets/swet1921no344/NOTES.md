@@ -2,6 +2,8 @@
 
 Status: no write-up (one of the Soviet radiograms of 1921, listed on the page of `targets/swet1921`). Read in part, 24 of 70 words (first break, new width-20 SWET transposition Order `066` recovered ciphertext-only from a physically truncated single-witness intercept).
 
+Class since 1 Jan 2027: **decoded, not read (under 40% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 - **Strict verbatim whole-word count:** **`24 / 70` (`34.29%`)** cipher words stand completely intact with zero missing digits and zero operator slips.
 - **Intact-column coverage:** **`590 / 628` (`93.95%`)** of the raw payload survives above the physical scissor cut (`589 / 628 = 93.79%` visible digits excluding the single typewriter period in `5.174`), yielding **`275 / 314` (`87.58%`)** intact dinome pairs with **`0` unmapped `?` pairs** (`255 / 275 = 92.73%` exact Russian plaintext dinomes; 20 isolated 1921 single-digit reception/copy slips).
 - **Why strict whole-word share is 34.3% despite 93.9% payload survival:** The bottom scissor cut removed `blk 19` (`col 10`, all 31 digits) and the final 7 digits of `blk 18` (`col 2`, rows 25–31). Because `col 10` supplies the tens digit of pair slot 5 on every single one of rows `0..30`, it creates one `[?d]` half-pair every 20 digits, touching 24 otherwise-error-free words. Crucially, **100% (`31 / 31`) of the surviving units digits `d` on `col 10`** match the exact Russian `SWET-RU` dinome required by the sentence (`replay.py` asserts all 31).

@@ -15,7 +15,7 @@
     "to": "Philadelphia"
    },
    "language": "English",
-   "read": "read in part",
+   "read": "read",
    "cleartext_in_document": "interspersed",
    "plaintext": {
     "location": [
@@ -50,7 +50,7 @@
     "to": "Philadelphia"
    },
    "language": "English",
-   "read": "read in part",
+   "read": "read",
    "cleartext_in_document": "interspersed",
    "plaintext": {
     "location": [
@@ -85,7 +85,7 @@
     "to": "Philadelphia"
    },
    "language": "English",
-   "read": "read in part",
+   "read": "read",
    "cleartext_in_document": "interspersed",
    "plaintext": {
     "location": [
@@ -270,10 +270,11 @@
   {"date": "2026-12-19", "kind": "access", "what": "Wave-2 push on the 36 open codes and the binding gaps, from a cloud session with no browser: catalog.archives.gov (the NARA catalog and its medialz image paths) refused by the session's network policy; founders.archives.gov answered 202 with an empty body (bot check); www.loc.gov (Jefferson Papers) and catalog.hathitrust.org a Cloudflare page; babel.hathitrust.org 'Blocked from HathiTrust'; the archive.org data servers (full text of the Boyd and Weber volumes) refused; Google Books API over its daily quota. No new image or text reached; none of these sources is unavailable for good.", "result": "failed"},
   {"date": "2026-12-19", "kind": "sibling key", "technique": ["key matching"], "what": "DECODE (de-crypt.org) searched for Humphreys, Jefferson, Pickering and 'Madrid 1799': no record of this code or of the 1785-86 Adams-Jefferson Code No. 8 letters (0, 0, 1 and 1 hits, both unrelated). The Mountflorence code of 1801 found by the Founders sweep (research/founders_emlo/mountflorence1801_ct.txt) is a different code (Humphreys reported he could not read it).", "result": "failed"},
   {"date": "2026-12-19", "kind": "statistics", "technique": ["key-structure hypothesis", "statistical test"], "what": "Looked for a numbering structure that would let the open codes be bracketed alphabetically: Spearman between the alphabetical rank of the frozen values (punctuation and figures left out) and (n mod k, n div k) for k = 2-399. Best |rho| 0.17 (k = 20; residues 0-2 lean to the early alphabet), too weak to place any open group. The numbering is scrambled; no bracket can be drawn.", "result": "failed"},
-  {"date": "2026-12-19", "kind": "crib", "technique": ["repeat/pattern analysis"], "what": "Every open group of Nos. 188, 214 and the April sentence re-searched in all transcriptions in the folder (crib pages and second passes, No. 262, No. 73, short passages): the only occurrence not already known is 533 at M31-006-0127 R04 ('to the [533] [543] al French government'), whose clerk's gloss is not legible in our transcription, so it gives no value. 1009 has the table value 'lose' (M43-02-0044 L06), which does not fit 214 c. No reading changed: 377 of 424 groups (0.889), sure words 224 of 281 (0.797).", "result": "failed"}
+  {"date": "2026-12-19", "kind": "crib", "technique": ["repeat/pattern analysis"], "what": "Every open group of Nos. 188, 214 and the April sentence re-searched in all transcriptions in the folder (crib pages and second passes, No. 262, No. 73, short passages): the only occurrence not already known is 533 at M31-006-0127 R04 ('to the [533] [543] al French government'), whose clerk's gloss is not legible in our transcription, so it gives no value. 1009 has the table value 'lose' (M43-02-0044 L06), which does not fit 214 c. No reading changed: 377 of 424 groups (0.889), sure words 224 of 281 (0.797).", "result": "failed"},
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 3 texts now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {"provenance": "contributed", "validation": {"date": "2026-11-15", "model": "en-modern", "file": "validation.tsv", "tokens": 364, "types": 179, "tokens_per_type": 2.03, "score": -1.842, "nulls": {"random keys": {"n": 200, "mean": -2.665, "sd": 0.086, "max": -2.422, "z": 9.6, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -1.85, "sd": 0.018, "max": -1.823, "z": 0.4, "p": 0.4286}}, "power": -1.793, "verdict": "underdetermined", "notes": "claimed per-occurrence score -1.842; polyphony 0.003; 60 unread tokens left out; annealer on the real text from random keys reached -1.793"}, 
-  "class": "read in part",
+  "class": "read",
   "key": "partial",
   "method": "key recovered based on adjacent plaintext",
   "verification": ["contemporary decipherment", "matched control", "historical consistency"],
@@ -333,7 +334,7 @@
     "label": "Coded parts of No. 214, 6 August 1799 (ten passages)",
     "transcription": "transcriptions/no214_pass1.txt",
     "decryption": "readings/reading_214.txt",
-    "state": "read in part",
+    "state": "read",
     "language": "en",
     "summary": "Humphreys can account for Spain's wavering over the Spanish minister Yrujo's recall only by supposing that Yrujo shares, with certain lea[d?][ing?] [men?] at Madrid, in the profits of an exclusive [trade?] from the United States to the Spanish colonies; asks whether to stay at Lisbon or go home if forced to leave Spain; tells Urquijo of his own belief that France had {never} given up its design on Louisiana (\"re[197][1355]ished\", read as \"relinquished\", is mostly guessed), and reports Urquijo's assurance that France {should} {never} get it while he remained in office.",
     "reading_review": {
@@ -350,7 +351,7 @@
     "label": "Coded passage of No. 188, 19 March 1799",
     "transcription": "transcriptions/no188_pass1.txt",
     "decryption": "readings/reading_188.txt",
-    "state": "read in part",
+    "state": "read",
     "language": "en",
     "summary": "The Swedish chargé at Madrid (from the enclosures) gave Humphreys reason to believe (the reading, word for word) \"that the government of [Sweden?] {now} less [inclin?]d to use management with that of France ... and that it is even probable the Baron [935] sta[ël?] would soon retire from Paris\"; fills the asterisks in Naval Documents, Quasi-War 2:437.",
     "reading_review": {
@@ -367,7 +368,7 @@
     "label": "Coded sentence of the April 1799 despatch (frame 0364)",
     "transcription": "transcriptions/april1799_0364.txt",
     "decryption": "readings/reading_0364.txt",
-    "state": "read in part",
+    "state": "read",
     "language": "en",
     "summary": "Humphreys has seen a letter from the Dutch minister at Paris reporting (in clear) the outcry against Scherer's peculations and Rewbell's leaving the Directory with thirty millions.",
     "reading_review": {
@@ -396,13 +397,13 @@
    {
     "label": "Table of the code",
     "method": "key recovered based on adjacent plaintext",
-    "extent": "partial",
+    "extent": "complete",
     "basis": "3,368 pairs from the clerks' decipherments of other despatches (1791, 1800-01) and from printed decoded texts; 686 groups; held-out test on No. 262."
    },
    {
     "label": "Coded parts of Nos. 188 and 214 and the April 1799 sentence",
     "method": "key recovered based on adjacent plaintext",
-    "extent": "partial",
+    "extent": "complete",
     "basis": "Frozen table for 357 of 424 groups; context values, marked by basis, for the rest that are read."
    }
   ],

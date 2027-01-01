@@ -2,6 +2,8 @@
 
 Status: read in part (34 of 38 cipher words, 0.895; 4 holes; replay.json reports 34 of 37 valued/counted words = 91.9% plus 1 no-value group `[?...]`). Classified as `read with known key` because the 25-letter `I/J=9` Salmen alphabet and a partial reading of this card were published earlier (see sibling `targets/salmen1901` and Section 1); our clean-room run operated under an anti-spoiler firewall and independently reproduced the alphabet on Training lines L1-L5 before unmasking Holdout lines L6-L7 and U1-U2.
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 ## 1. Archival & Postal Context
 - **Source:** Tobias Schrödel cryptographic postcard collection, HCPortal 1089 (`cpc_1902-05-_DE_Dortmund_DE_Dortmund_fritzsalmen-34`), catalogue `#7177`.
 - **Master scans & image rights:** Stripping `/conversions/` and `-large` from the catalogue URLs (confirmed by the HCPortal API `original` fields) retrieved the unresized **3468x2298 RGB** master scans for recto (`3327`, 1,300,642 bytes) and verso (`3328`, 749,856 bytes), logged in `frames.tsv`. The photographs are linked. Republication rights were not verified (no images are committed to the repository).

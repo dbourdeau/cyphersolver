@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "vatlat8213-112",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Biblioteca Apostolica Vaticana, Vat. lat. 8213, f. 112r-v (DigiVatLib canvases 239-240)",
    "date": "13 August 1517",
    "year": 1517,
@@ -140,10 +140,11 @@
    "what": "Context test on the doubtful places, image column frozen first: frate, ha and Catolic[o] settled by context only; tano left as a hole.",
    "result": "worked"
   },
-  {"date": "2026-12-26", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 155 tokens, 17 types, it-cinquecento order 4: reading -2.147 per letter; random keys -4.65 (z 4.8); key annealed onto shuffled ciphertext best -2.839 (mean -2.948, z 8.4); annealer on the real text -2.147. Verdict: underdetermined.", "result": "partial"}
+  {"date": "2026-12-26", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 155 tokens, 17 types, it-cinquecento order 4: reading -2.147 per letter; random keys -4.65 (z 4.8); key annealed onto shuffled ciphertext best -2.839 (mean -2.948, z 8.4); annealer on the real text -2.147. Verdict: underdetermined.", "result": "partial"},
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {"validation": {"date": "2026-12-26", "model": "it-cinquecento", "file": "validation.tsv", "tokens": 155, "types": 17, "tokens_per_type": 9.12, "score": -2.147, "nulls": {"random keys": {"n": 200, "mean": -4.65, "sd": 0.52, "max": -3.337, "z": 4.8, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -2.948, "sd": 0.096, "max": -2.839, "z": 8.4, "p": 0.1429}}, "power": -2.147, "verdict": "underdetermined", "notes": "claimed per-occurrence score -2.147; polyphony 0.0; 3 unread tokens left out; annealer on the real text from random keys reached -2.147"}, 
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
   "method_basis": "No clear text, key sheet or decipherment was used; the key came from annealing on the cipher signs and was completed from the words it gave.",
@@ -191,7 +192,7 @@
     "label": "Leonora Gonzaga to Francesco Maria della Rovere, 1517-08-13",
     "reading_review": {"grade": "B", "by": "PR review of #4150 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Connected Italian of the time that joins the clear words on both sides: Pesaro and Senigallia only, the Catholic King who is a boy, Monsignor de Ceura the greatest enemy. 29 of 33 cipher words come whole from the key; frate, ha and the end of Catolico are settled by context only, tano lacks a letter. Not compared with the image in this review. No person has checked the signs."},
     "language": "it",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.879,
     "cipher_words": 33,
     "holes": 4,

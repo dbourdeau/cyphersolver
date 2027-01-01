@@ -32,7 +32,7 @@
     "image_quality": "good",
     "notes": "Figures, letter signs and marked groups, without the signs that have no value (wavy sign, 76, 7, 6). Transcribed here in September 2026 after Tomokiyo, before the key; one figure 1 in line 3 removed by fvs274."
    },
-   "read": "read in part"
+   "read": "read"
   },
   {
    "id": "f100",
@@ -255,7 +255,8 @@
    ],
    "what": "Review: every figure used up by the readings (decode.py). Key -1.99 and -1.93 per letter on an Italian 4-letter model of 1490-1620; best of 100 scrambled keys -3.17 and -3.21.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
   "validation": {
@@ -263,7 +264,7 @@
    "verdict": "pass",
    "notes": "decode.py uses every figure; 100 scrambled keys all score far lower on both letters."
   },
-  "class": "read in part",
+  "class": "read",
   "key": "partial",
   "key_file": "key.tsv",
   "key_evidence": "One key reads two letters written eight weeks apart, in two volumes, as connected Italian. The November figures were transcribed before the key was known.",
@@ -351,7 +352,7 @@
     "reading": "reading_1571-11-13.md",
     "translation": "translation_1571-11-13.md",
     "language": "it",
-    "state": "read in part",
+    "state": "read",
     "cipher_words": 83,
     "holes": 7,
     "read_share": 0.916,

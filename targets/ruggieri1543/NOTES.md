@@ -2,6 +2,8 @@
 
 Status: partial (`read in part` in `profile.json`, `153/184 = 0.832` cipher words verified against the independent Cinquecento corpus lexicon; `154/184 = 0.837` on the second pass). Contributed by `impossiblebearclaw` working with `Google Gemini`: the compositional Este chancery syllabary was recovered from cipher lines 1-7 alone (`321` symbols), frozen with a FreeTSA RFC 3161 timestamp prior to slicing or transcribing held-out lines 8-13 (`236` symbols), and validated in one shot via `tools/holdout/measure.py` (`score = 0.5211` vs best control `0.1580`, `z = 21.37`, `0 / 9,999` shuffled keys) and `docs/_validate.py` (`it-cinquecento` order 4: `-1.990` per letter, `z = 10.8` vs random keys, `z = 28.2` vs shuffled-ciphertext refits, `verdict: pass`).
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 Provenance tags: `[measured]` = counted or hashed mechanically from files in this folder; `[derived]` = computed from them; `[sourced]` = taken from a named archival or printed source; `[unverified]` = contextual interpretation not checked by a human paleographer.
 
 ## Archival source and catalogue correction

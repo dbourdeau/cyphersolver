@@ -2,6 +2,8 @@
 
 Status: **read in part** (`9` of `11` cipher words exact under repository `ñ/n` folding = **`81.8%`**, `8/11` = `72.7%` strictly distinguishing `J=ñ` from `K=n`; `0` transcription doubts; image-alone count equals main count).
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 - **Archive:** Centro de Estudios de Historia de México Carso (CEHM-Carso), Mexico City, Fondo DCXXI (Archivo de Félix Díaz), `DCXXI.3.247.2`, p. 1 (complete single-page typed letter, signed `Escudero`, stamped `OCT 22 ANS'D`).
 - **Catalogue Lead:** First reading of bare letter `DCXXI.3.247.2` from open Catalogue Lead **`#12918`** (*"Félix Díaz papers: nine letters of 1921–22 with cipher groups and no reading seen, Not attempted"*).
 - **Separate folder per key:** `targets/escudero1923` covers two 1923 letters using only Escudero's reversed letter alphabet (`W=a..A=w`, `9,8,7=x,y,z`), both accompanied by contemporary decipherment slips. `DCXXI.3.247.2` (1921) is **completely bare** (no glosses, no period slip) and employs a **composite homophonic system** interleaving Escudero's reversed letter alphabet with his **`A = 14` numbered alphabet** (`14=a..40=z`) inside the same letter and even inside single words (`H-18-F-S-7`, `W-36-O-W-U-O-I-K`, `L-W-G-C-O-J-14-E`, `23-29-33-S`). Under the one-folder-per-key convention, this composite system has its own folder (`escudero1921`), linked to `targets/escudero1923`.

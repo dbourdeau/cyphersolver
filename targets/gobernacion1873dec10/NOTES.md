@@ -1,5 +1,7 @@
 # gobernacion1873dec10: Ministry of the Interior, Madrid, to its Delegate at Tarragona, 10 December 1873: 23 of 26 cipher words read
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 Arxiu Nacional de Catalunya, fonds Josep Anselm Clavé, ANC1-700-T-429 (catalogue 2845). [Record](https://arxiusenlinia.cultura.gencat.cat/#/cercabasica/detallunitat/ANC1-700-T-429), [scan](https://static.arxiusenlinia.cultura.gencat.cat/active/GANC/TEXTUAL/1/700/0/429/660713_194876,0001.jpg); linked, not copied. The catalogue has *Clave N. 34*; the sheet has *Clave P. 37*, with the P stamped over another letter.
 
 [Reading](reading.md) · [English](translation.md) · [transcription](transcription.txt) · [key](key.tsv)

@@ -61,7 +61,7 @@
   },
   {
    "id": "11041",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Mazzini, Scritti, Ed. Naz. LXXXIX (Epistolario LVI), letter VMMMMCLXXXVIII, pp. 189-190; Inedita. Da una copia, di pugno d'Aurelio Saffi (Museo del Risorgimento di Roma)",
    "date": "[Genova], 21 maggio [1870]",
    "year": 1870,
@@ -380,7 +380,8 @@
    ],
    "what": "control.py over all nine letters: 73 of 73 checkable words with the real key; 2000 line-wise shuffles give mean 0.07, max 3.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class stays read in part. No word was read or counted again.", "result": "partial"}
  ],
  "outcome": {
   "validation": {
@@ -522,7 +523,7 @@
     "reading": "reading.md",
     "translation": "translation.md",
     "language": "it",
-    "state": "read in part",
+    "state": "read",
     "cipher_words": 27,
     "holes": 5,
     "read_share": 0.815,

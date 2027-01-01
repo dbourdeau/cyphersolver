@@ -2,6 +2,8 @@
 
 Status: **read in part**. Counting *subalternos* once gives 25 cipher words. Six are holes, leaving **19/25 (0.76)**. These are the two occurrences of 72, the corrections Tul[u]m, co[n], ot[r]os and the context-only [p]or.
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 ## Summary
 
 A one-page War Ministry pressbook typescript copy (`19527`, 6 November 1902) from General Bernardo Reyes in Mexico City to General José María de la Vega at Campamento General de Vega (Quintana Roo). The letter interleaves clear Spanish with 19 hyphenated runs (`130` tokens) in a consecutive-block homophonic numerical cipher (`6..63`, 33 training assignments and one tentative addition: `8–10=i`, `11–12=f`, `13–14=l`, `18–20=e`, `24–25=d`, `37–39=a`, `49–50=s`, `53–55=o`, `60–61=v`, `62–63=r`, and single-code blocks `6=j`, `17=m`, `28=c`, `30=t`, `33=b`, `36=g`, `43=p?`, `44=n`, `48=z`, `57=u`) plus one possible nomenclator group (`72`, appearing twice) and one unmapped doubtful ribbon digit (`52`, at `R15.6`). Short Spanish strings (`la`, `era`, `es`, `al`, `no`) remain in clear even inside longer words (`ma`+`la`, `atmosf`+`era`, `conversacion`+`es`, `sub`+`al`+`ter`+`no`+`s`).

@@ -5,7 +5,7 @@
   "documents": [
     {
       "id": "avr-6487-cat13072",
-      "read": "read in part",
+      "read": "read",
       "shelfmark": "Sectoral State Archive of the Security Service of Ukraine (ГДА СБУ), Kyiv, f. 13, spr. 376, vol. 49, doc. 49-091, f. 312",
       "date": "4 Jun 1946",
       "year": 1946,
@@ -108,10 +108,11 @@
       "kind": "verification",
       "what": "PR review of #4711 (AI agent): compared the spans with the scan; four words changed to the typed letters (Гологор[а]х, two times згинув, the last СБ), the subtitle read as Вик[а]з же[р]тв with two letters that do not fit. 40 of 51 cipher words exact.",
       "result": "worked"
-    }
+    },
+    {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
   ],
   "outcome": {
-    "class": "read in part",
+    "class": "read",
     "first_break": false,
     "key": "recovered",
     "method": "key recovered from ciphertext-only",
@@ -161,7 +162,7 @@
         "decryption": "decryption.txt",
         "reading": "reading.md",
         "translation": "translation.md",
-        "state": "read in part",
+        "state": "read",
         "language": "uk",
         "cipher_markup": "⟦⟧",
         "read_share": 0.7843,

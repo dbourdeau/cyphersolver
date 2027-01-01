@@ -232,7 +232,8 @@
    "kind": "verification",
    "what": "Read share recounted over cipher words only (README Conventions, 16 Nov 2026), by hand: cipher words are the body of each reading between the clear greeting and closing (the decryption starts at 'A ultima carta' and ends at the last body word); the reading aligned to its decryption with difflib to find the words whose letters differ. 13 May 132/147 (0.898, 15 holes, numerals left out) -> read in part; 15 May 106/111 (0.955); 26 May 136/139 (0.978); 15 May long letter not split (clear and cipher not marked, 174 symbols transcribed). Target class read -> read in part. v10_relabel.py cannot reproduce these (greeting and closing not marked, abbreviation expansions and corrected letters not told apart).",
    "result": "partial"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class stays read in part. No word was read or counted again.", "result": "partial"}
  ],
  "outcome": {
   "validation": {
@@ -319,7 +320,7 @@
     "reading": "texts/1663-05-13_reading.md",
     "translation": "texts/1663-05-13_translation.md",
     "language": "pt",
-    "state": "read in part",
+    "state": "read",
     "summary": "Written two days after Don John appeared before Estremoz and the day before Évora was invested, the letter first worries about the general’s silence: the courier may have been taken. Then it announces, company by company, the cavalry leaving for the Alentejo.",
     "reading_review": {
      "grade": "A",

@@ -31,7 +31,7 @@
     "image_quality": "fair",
     "notes": "Two readings per page, disagreements settled on the image; estimated residual error 3-8%."
    },
-   "read": "not read"
+   "read": "read"
   },
   {
    "id": "R1127",
@@ -212,7 +212,8 @@
    "kind": "sibling key",
    "what": "Full-texts pass: R1127 had no outcome.texts entry although its transcription (t1127.txt, 46 columns in t1127_cols.txt, measured) was in the folder. Applied Dudout's reading key (dudout/key_K3v2_reading.json) to it with a decoder written for the purpose (apply_key.py; it reproduces 40 of the 43 lines of dudout/R1126_decryption.txt exactly): the five lines give syllable strings that do not join into Italian words (R1127_decryption.txt). Listed as 'decoded, not read'.",
    "result": "failed"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class stays read in part. No word was read or counted again.", "result": "partial"}
  ],
  "outcome": {
   "method": "read after matching with key from external sources",
@@ -259,7 +260,7 @@
     "reading": "dudout/R1126_reading.md",
     "translation": "dudout/R1126_translation.md",
     "language": "it",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.843,
     "summary": "The Hungarian diet of 1518: eight lords appointed to govern for the young King, the Cardinal of Esztergom and the palatine keeping power, a one-ducat hearth tax refused by the counties, and Fantini opposing raids against the Turks.",
     "reading_review": {

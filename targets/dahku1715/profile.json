@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "agad-338-682-scan3",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "AGAD Warsaw, fonds 338 (Zbiór Anny z Potockich Branickiej), 1/338/0/1/682, scan 3 (pp. 2-3 of the letter)",
    "date": "Cracow, 1715 (21 Sep 1715 by the unit card '1715, IX, 21' and by the content; the catalogue's 21 May not confirmed)",
    "year": 1715,
@@ -137,10 +137,11 @@
    "kind": "verification",
    "what": "Repair round of the decrypt audit: the clear word of d11 marked po[ni]eważ at its 2 places in reading.md (transcription.txt has =potewaz; not settled, image not seen); two header notes added (diacritics and punctuation added in the reading; d11). No letter of the reading changed. v2_score hole rate 0.024 before, 0.037 after.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
-  "class": "read in part",
+  "class": "read",
   "key": "partial",
   "method": "key recovered from ciphertext-only",
   "method_basis": "Key broken by annealing on the cipher of the training lines (clear words of the letter used only as word breaks) and measured once on held-out lines. Key 'partial' by our protocol (margin met, absolute threshold missed) and because two probable name signs have no value.",
@@ -202,7 +203,7 @@
     "reading": "reading.md",
     "translation": "translation.md",
     "language": "pl",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.841,
     "summary": "The Sandomierz deputies asked that the Crown army support the levée en masse of the Sandomierz voivodeship, set for 9 October, and not be moved away from Sandomierz; the answer was that no commitment could be made before the Primate's resolution to the deputies was known; it was only declared that the army would not be withdrawn but taken across the Vistula. The run-up to the Confederation of Tarnogród (Nov 1715).",
     "reading_review": {

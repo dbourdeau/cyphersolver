@@ -6,6 +6,8 @@ Clave No. 1: 235 of 246 cipher words certain (0.955; 233 before 28 Dec 2026). No
 of the C02 test are not in the repository, and the readings of the two added telegrams have no second reading of the images.
 Split from `leticia1932` (one key, one entry).
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 Contributed by Brice Dudout (Europe chiffrée), with Claude Opus 5.5 agents (PR #1565, 9 Dec 2026). Lead: catalogue 1526 (Daniel
 Bourdeau), which listed No. 143 as open. Text only: the AGN DataViva images carry no explicit licence and are not reproduced.
 

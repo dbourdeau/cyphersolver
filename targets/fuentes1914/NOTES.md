@@ -10,6 +10,8 @@ is not read: 11 of 13 (84.6%) are verbatim from the signs, under the 95% bar. Th
 the reviewer proposed "read" and the contributor kept "read in part" at this share. The key was frozen before
 this sheet was decrypted and is copied unchanged into this folder (`key_frozen.tsv`).
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 ## Document
 
 CEHM-Carso (Centro de Estudios de Historia de México, Fundación Carlos Slim), Fondo LXVIII-1, LXVIII-1.17.2435.1,

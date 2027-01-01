@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "666",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Archivio di Stato di Firenze, Mediceo avanti il Principato, filza CXXXVII, doc. 666 (cc. 674r-674 bis v)",
    "date": "6 Sept 1515, postscripts of 8 Sept 1515 (clear dates in the letter)",
    "year": 1515,
@@ -166,7 +166,8 @@
    ],
    "what": "George Lasry, independent of this folder and of key v6 (ctts_lasry/): the four pages boxed and labelled in CTTS (117 rows, 1984 cipher tokens, 127 labels), the key recovered from the ciphertext alone (six runs from different starting hypotheses converged), about 150 label corrections after checking unreadable words against the images, then a line-by-line reading. At integration, from the review of PR #986: the key reproduces decryption/all.txt on 117 of 117 rows; the reading has 785 cipher words, 770 as decrypted, 2 with a letter supplied, .15. and .22. open; his decryption and ours agree on about 90% of letters and the values agree with v6. Nine words that differ from the decryption without a mark (Biagrasa, de, poi twice, piu three times, pero, fra il Re) were bracketed at integration. snapshots/key.png (crops of the ASF images) is not in the repository. No sign was compared on the ASF images at integration.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class stays read in part. No word was read or counted again.", "result": "partial"}
  ],
  "outcome": {
   "class": "read in part",
@@ -238,7 +239,7 @@
     "reading": "reading_666.md",
     "translation": "translation_666.md",
     "language": "it",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.768,
     "summary": "Pandolfini at Vercelli, the week before Marignano (inferred from the dates): he follows the pope's orator, who will not go on to the King until the pope changes course. The French camp near Bufalora moves towards Biagrasso (Abbiategrasso); envoys of Milan offer victuals, but the hoped-for goodwill of Milan does not show and the King is angry. The Duke of Savoy, the Bastard of Savoy, Lautrec and 'the general who was of Milan' (identified by the contributor as Sebastiano Ferrier) go to the Swiss camp near Gallarate for the answer. The terms of the agreement: a state, a pension, a hundred lances and a wife of the King's blood for the Duke of Milan; money in instalments over six years and a yearly pension for the Swiss, Swiss kept in the King's pay. Milan is as good as won and the King may try Naples this year; the Duke of Milan will not accept the offer and may end a prisoner. Postscript: the Duke of Guelders has arrived; the agreement is reported concluded, the Spaniards have left, the French camp moves towards Lodi.",
     "note": "Words 771: 592 verbatim (76.8%), 137 with a marked repair, 15 conjectural, 27 holes (about 41 words by length). Codes .15. and .22. unread. Transcription not blind after pass 1 of 674r.",

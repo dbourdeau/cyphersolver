@@ -2,6 +2,8 @@
 
 Status: no write-up (one of the SWET radiograms; see targets/swet1921). Before 25 Dec 2026: read in part (220 DPI scan check completed 25 Dec 2026; strict cipher-word share `36 / 39 = 92.31%` on `docs/_replay.py --check` with `0.0%` unmarked differences; `174 / 178 = 97.8%` exact scored digit pairs).
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 ## 1. Archival Witness and Historical Context
 
 Recorded in `Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), I.301.8.660 part 4, PDF p. 99` (`I_301_8_660_4.pdf`, PDF p. 99):

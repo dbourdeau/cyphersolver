@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "bl-calig-c3-f474",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "London, British Library, Cotton MS Caligula C III f. 474 (anc. 515); Planta 1802 item 224",
    "date": "11 October [1570] (endorsed 'xi Octobris 1575', a wrong year; the clear copy f. 102 is dated 1571 in the margin)",
    "year": 1570,
@@ -163,10 +163,11 @@
    "kind": "verification",
    "what": "After the measure, the clear copy confirms D, V, K, the Duke's sign, 'me', 'he', 'but' and 'and', corrects L15 ('well': Cecil is favourable) and shows that L09 '{k}eipar' is Leicester, not the Lord Keeper of Fable's reading. Not fed back into the measured reading.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
   "method": "key recovered based on adjacent plaintext",
   "method_basis": "Key recovered independently; matches the published key (Tomokiyo's Norfolk Cipher key: 21 of 21 letters agree, found after the reading). Alphabet and nomenclator were recovered by an AI reading (Fable 5.2) from the cipher transcription, the context of the letter and the partial interlinear decipherment of the time on line 1; Fable did not know Tomokiyo's key. The clear copy f. 102 was kept out and used only to validate (pre-registered, one measurement).",
@@ -256,7 +257,7 @@
     "cipher_markup": "{}",
     "clear_markup": "‹›",
     "language": "en",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.768,
     "summary": "Ross reports from Chatsworth that Mary has dealt privately with Cecil, who promises to be her friend and advises how to win Elizabeth's favour; Cecil and Mildmay confer on the articles; the court's answer is due; Ross is sounded on Mary marrying the Earl of Angus and says she never will marry a Scotsman; Cecil has told him secretly that he could like well of Norfolk's marriage but it is not the time; Ross will work to unite Cecil and Norfolk.",
     "note": "1,421 characters: 76.8 % sure, 18.1 % probable (mostly nomenclator codes), 2.5 % restored, 2.7 % unresolved. AI reading (Fable 5.2), not checked by a person. Content known from CSP Scotland III no. 521.",

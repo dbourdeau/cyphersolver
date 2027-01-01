@@ -2,6 +2,8 @@
 
 Status: in progress. Read in part since 30 Dec 2026 (49 of 55 body groups, with the verified values of George Lasry); not written up.
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 **30 Dec 2026:** the paragraph below is the state before the verification of George Lasry's reading; see the section at the end.
 
 **Not read. The deposited partial key covers 32 of 55 cipher-body groups, with 23 open.** The corrected baseline covers 30. The two supported cross-message transfers add 派 and 電. A local alignment of 2049’s receiving docket proposes 除 for a 33/55 branch. A separate digit-sensitive test on the 30-group baseline yields 31 with either disputed name character and 32 with both. The public 洪 designator is outside the 55-group body. These figures measure positional key coverage. The body remains fragmentary. [Counts](counts.json) · [Cross-message projection](decryption_2049.txt) · [Baseline projection](decryption_2049_baseline.txt)

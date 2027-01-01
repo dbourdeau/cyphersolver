@@ -2,6 +2,8 @@
 
 Status: read in part. 15 of 18 cipher words whole (83.3%); every letter has a value. The three holes are slips in the telegram itself: "overa", "villaseñon", "nosotrod".
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 Key and full reading by warrofua with Anthropic Claude (issue #4029; CC BY 4.0 by the statement in issues #3719 and #3726, 25 Dec 2026). This project had found the telegram and read three of the seven passages on 21 Dec 2026 (`research/hunt_2026-12-21/digital/held.json`).
 
 ## What it is

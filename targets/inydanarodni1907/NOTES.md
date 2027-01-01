@@ -3,6 +3,8 @@
 Status: **read in part**
 Key state: recovered
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 Not in the catalogue. Národní listy (Prague), personal notices, Moravská zemská knihovna, digitalniknihovna.cz. No image is kept here.
 
 - 1 June 1907, p. 4: [MZK df77eb30](https://www.digitalniknihovna.cz/mzk/view/uuid:ae876087-435d-11dd-b505-00145e5790ea?page=uuid:df77eb30-7741-11dc-9da0-000d606f5dc6); 72 signs; 17 of 17 cipher words (100.0%): read

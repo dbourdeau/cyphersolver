@@ -29,14 +29,15 @@ DECODE is always updated when the work adds anything, even without a reading. A 
 open" or closed unread still gets its `decode_updates/queue.json` entry in the same session: corrected metadata,
 sibling and duplicate records, and any transcription (see the writeup skill, `decode_updates/queue.json` step).
 
-**"Read" means the read bar in README Conventions** (95% of tokens read as sense, measured; no gap untried; every
-letter read; only scattered codes or externally blocked pieces open). Record the key state separately.
+**"Read" means the read bar in README Conventions** (75% of words read as sense, measured, in coherent
+sentences; no gap untried; every document at the bar); "read in part" starts at 40%, and under 40%, or without
+sentences, a text is "decoded, not read" (George Lasry's thresholds, 1 Jan 2027). Record the key state separately.
 
 **"Read in part" is a stopping point only when every unread piece has an outside blocker** (no key material,
 too short, illegible, needs physical access). Otherwise keep going: work through the escalation steps in the
 writeup skill (section 0a: siblings, clear pages, known keys, print, key rebuild, retry) and aim for a full
-reading. The one exception is the "read in part, open avenues" tier (README Conventions, 9 Dec 2026): at 80% of
-words read or more (measured, no counted document under 60%), with key evidence from outside the text and the cheap
+reading. The one exception is the "read in part, open avenues" tier (README Conventions, 9 Dec 2026): at 40% of
+words read or more (measured, in every counted document), with key evidence from outside the text and the cheap
 escalation steps done, the target may be written up with `workable` gaps and an "Open avenues" section, and stays open. The checker and the Stop hook enforce the `## Remaining gaps` and `## Escalation` sections in NOTES.md.
 
 If a target is genuinely not finished, or deliberately not written up (found solved by others with nothing added

@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "11640 pp. 80-81",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.4/11640, PDF pp. 80-81",
    "date": "1876-06-06",
    "year": 1876,
@@ -180,7 +180,8 @@
    ],
    "what": "Statistical validation (docs/_validate.py): 364 tokens, 22 types, es-modern order 4: reading -2.472 per letter; random keys -7.409 (z 7.2); key annealed onto shuffled ciphertext best -4.224 (mean -4.385, z 16.6); annealer on the real text -2.466. Verdict: pass.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
   "validation": {
@@ -213,7 +214,7 @@
    "verdict": "pass",
    "notes": "claimed per-occurrence score -2.472; polyphony 0.0; 3 unread tokens left out; annealer on the real text from random keys reached -2.466"
   },
-  "class": "read in part",
+  "class": "read",
   "key": "partial",
   "method": "key recovered based on adjacent plaintext",
   "method_basis": "The telegram of 22 August has a clear copy (11640 p. 140); the key taken from it reads the two of June.",
@@ -263,7 +264,7 @@
    {
     "doc": "11640 pp. 80-81",
     "label": "6 June 1876, Carrillo: the rising in Chihuahua",
-    "state": "read in part",
+    "state": "read",
     "language": "es",
     "transcription": "transcription.txt",
     "decryption": "decryption.txt",

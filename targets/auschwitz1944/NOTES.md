@@ -2,6 +2,8 @@
 
 Status: no write-up (printed decoding found after our attempt: Paczyńska 2013 p. 439; recorded as read from existing decipherment, perwich1670 precedent; owner 27 Nov 2026).
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 Source: Auschwitz-Birkenau State Museum, « A fragment of a secret message sent from Auschwitz » (4 Sept. 1944), consulted on Google Arts & Culture: https://artsandculture.google.com/asset/a-fragment-of-a-secret-message-sent-from-auschwitz/CgGwLMf2NO_MsA (no shelfmark given). **No image, crop or derivative is included or linked here**: screenshots were used for private study only. No snip, portrait or reveal can be made for a write-up page for that reason.
 
 Polish clear text with about thirty words written as runs of numbers 1–30 (points 7 to 9); signed (signature not read).

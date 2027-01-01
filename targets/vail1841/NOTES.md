@@ -4,6 +4,8 @@ Status: read in part (859 of 884 cipher words from the State Department code she
 clerk deciphered the five despatches in 1841 and wrote the words above the numbers, and W. R. Manning printed Nos. 21 and 34
 decoded in 1939 (found on 27 Dec 2026, after this reading; see "Who read it before").
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 **Result.** Five despatches of the American chargé d'affaires in Madrid carry 1,384 groups of the State Department code in
 which 1385 = the (Weber's WE028). The sheet transcribed in `../morris1813/beling/key/` is used unchanged. They tell how
 Spain came to promise the United States $60,000 a year out of the treasury of Cuba, and why it wanted the promise kept

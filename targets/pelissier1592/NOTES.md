@@ -2,6 +2,8 @@
 
 Status: read in part, open avenues (20 Dec 2026; strict recount and pass 5, see below)
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 BnF fr. 3982 no. 22, ff. 46r–50r, nine pages; address leaf f. 50v. Gallica ark `btv1b9060543f`; canvases 100–108.
 The letter is mostly cipher, with clear-text passages and a few scattered interlinear glosses by a contemporary
 decipherer ("non clair" in one margin is the decipherer's own note).

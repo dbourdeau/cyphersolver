@@ -6,6 +6,8 @@ transcription by eye against the manuscript beyond the three lines sampled here,
 contributor's own "conjecture or unclear syntax" mark, and most code words are unexplained. The read bar is not met
 on the evidence in hand; the work owed is a human check of the transcription and the doubtful lines.
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 **Outcome: read with known key, read in part, contributed.** Key: Satoshi Tomokiyo's reconstructed table "Vulcob
 and Ancel's Cipher (1575-1584)" (Cryptiana, `code/frencheastern.htm`, 15 Mar 2026), which he says "will allow
 reading undeciphered letters" of this volume, with additions by the contributor checked on pages that carry a

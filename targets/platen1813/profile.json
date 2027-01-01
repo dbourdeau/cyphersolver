@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "calendar",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Bayerische Staatsbibliothek, Munich, Plateniana 64,b (bsb00107775), scans 1-49",
    "date": "1813-1816",
    "year": 1813,
@@ -87,10 +87,11 @@
    "kind": "verification",
    "what": "Key run by script and words counted again in the review; 189 of 199 words. Page images: every entry copied anew from the page images (36 scans). ",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
   "method_basis": "The contributor found the key on the calendar pages. A slip of the library at the end of the volume, of about 1903, gives the first eight letter pairs and the rule of the small strokes; it was found afterwards.",
@@ -139,7 +140,7 @@
     "decryption": "decryption.txt",
     "reading": "reading.md",
     "translation": "translation.md",
-    "state": "read in part",
+    "state": "read",
     "language": "de",
     "cipher_words": 199,
     "holes": 10,

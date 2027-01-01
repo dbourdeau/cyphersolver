@@ -254,7 +254,7 @@
   },
   {
    "id": "f53",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Biblioteca Estense Universitaria, Modena, Autografoteca Campori, Lettera F, Francesco I, duca di Modena, c. 53r",
    "date": "22 July 1634",
    "year": 1634,
@@ -285,7 +285,7 @@
   },
   {
    "id": "f54",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Biblioteca Estense Universitaria, Modena, Autografoteca Campori, Lettera F, Francesco I, duca di Modena, c. 54r",
    "date": "25 July 1634",
    "year": 1634,
@@ -316,7 +316,7 @@
   },
   {
    "id": "f72",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Biblioteca Estense Universitaria, Modena, Autografoteca Campori, Lettera F, Francesco I, duca di Modena, c. 72r",
    "date": "1 February 1636",
    "year": 1636,
@@ -577,7 +577,8 @@
   {"date": "2026-12-19", "kind": "verification", "what": "scripts/check_decryption.py reproduced all 57 full-letter rows with zero differences. Doglio comparison for the full decode: 1766/1838 normalized letters in order (0.961), best wrong-letter control 0.166 (no. 209). Reading count: 374/377 cipher words read, three marked repairs.", "result": "worked", "technique": ["plaintext matching", "statistical test"]},
   {"date": "2026-12-19", "kind": "verification", "what": "Forni native-crop review: c. 72r's four corrections supported. c. 53r diuete and final H remain unresolved. c. 54r dimorato proposed as {dimostrato} (omitted s), probable only; Curequi/qurequi attested in cipher and period clear text but unidentified. No read-share change.", "result": "partial"},
   {"date": "2026-12-19", "kind": "literature search", "what": "Forni/Cioli/Curequi variants and Modena inventories searched for external copies: no identification for Curequi or H. Ottonelli Naples inventory host unreachable. Capasso on Ottonelli in Naples and Turchi's abstract on the 1647 turn to France checked; neither identifies 176 or the payment.", "result": "failed"},
-  {"date": "2026-12-19", "kind": "crib", "what": "Ottonelli full clear context and native digit crops: literal 600 + fani. {600 fanti} retained only as a contextual proposal, not a secure key expansion or troop-number inference. 176 and the functions of 37 remain open.", "result": "partial", "technique": ["crib testing", "repeat/pattern analysis"]}
+  {"date": "2026-12-19", "kind": "crib", "what": "Ottonelli full clear context and native digit crops: literal 600 + fani. {600 fanti} retained only as a contextual proposal, not a secure key expansion or troop-number inference. 176 and the functions of 37 remain open.", "result": "partial", "technique": ["crib testing", "repeat/pattern analysis"]},
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 3 texts now read; class stays read in part. No word was read or counted again.", "result": "partial"}
  ],
  "outcome": {
   "class": "read in part",
@@ -868,7 +869,7 @@
     "reading": "dudout/forni/reading_c53r_1634-07-22.md",
     "translation": "dudout/forni/translation_c53r_1634-07-22.md",
     "language": "it",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.92,
     "summary": "Secretary Cioli sounded Forni on an unnamed matter. The duke approves Forni's answer that he had no instructions, tells him to say the same again and refer to Modena, and not to raise the subject himself.",
     "note": "115/125 secure words; 123/125 including probable readings. Held-out text."
@@ -887,7 +888,7 @@
     "reading": "dudout/forni/reading_c54r_1634-07-25.md",
     "translation": "dudout/forni/translation_c54r_1634-07-25.md",
     "language": "it",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.892,
     "summary": "Forni has told no one of the Cioli business and would not have entered it without orders; letters in his own hand are known only to him and the person he dealt with.",
     "note": "116/130 secure words; 128/130 including probable readings. A period clear rendering on the page supplied the training text. dimorato stays open."
@@ -906,7 +907,7 @@
     "reading": "dudout/forni/reading_c72r_1636-02-01.md",
     "translation": "dudout/forni/reading_c72r_1636-02-01.md",
     "language": "it",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.75,
     "summary": "Forni is to report His Highness's mind in detail, using the cipher where needed.",
     "note": "12/16 secure words; 16/16 including probable readings. Decoded after the test. The reading file includes the translation."

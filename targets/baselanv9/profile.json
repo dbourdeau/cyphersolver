@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "anv9",
-   "read": "not read",
+   "read": "read in part",
    "shelfmark": "Basel, Universitätsbibliothek, UBH AN V 9 (old shelfmark K IV 19), the cipher leaves transcribed here: ff. 4r and 4v (training), 15r lines 1-12 (H1), 159r (H2), 34r rims of pentacles 3 and 4 (H3); e-manuscripta.ch, https://doi.org/10.7891/e-manuscripta-185551",
    "date": "17th century (UB Basel catalogue: 1600-1699)",
    "year": "unknown",
@@ -491,7 +491,8 @@
    ],
    "what": "Maintainers' integration of PR #957: reading reviews recorded on the 93 read or read-in-part entries of outcome.texts (none on the 7 decoded, not read). For each, the agent read that section of reading_pass5.md as Latin and the matching section of translation_pass5.md, recounted the count from pass5/WORDS_P5.tsv (all 100 entries agree), and wrote what it found in the review's note: 20 texts at 95% or more read as complete sentences; most floor-read rims are one sentence with one or two recognisable slips; several read-in-part texts give only a sentence frame (S1-032, S1-052, F54-D) and H2 reads only in its opening and closing lines; the six floor-read parts with half or more of their words holes (S2-05, S2i-07v, S2i-11, F54-A-in, F97r-lab, F97v-in) are not sentences and are kept read by the floor as the rule stands. Grade B on all (the decode is raw: no punctuation, abbreviation bars, u for v; the translation normalises). Not checked: the images, the transcription, the Latin by a person; no held-out test.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 3 texts now read; class stays read in part. No word was read or counted again.", "result": "partial"}
  ],
  "outcome": {
   "validation": {
@@ -749,7 +750,7 @@
     "reading_section": "F54-C-rim.",
     "translation": "translation_pass5.md",
     "language": "la",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.7692,
     "cipher_words": 13,
     "holes": 3,
@@ -949,7 +950,7 @@
     "reading_section": "H1r.",
     "translation": "translation_pass5.md",
     "language": "la",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.9221,
     "cipher_words": 77,
     "holes": 6,
@@ -1021,7 +1022,7 @@
     "reading_section": "H4.",
     "translation": "translation_pass5.md",
     "language": "la",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.8152,
     "cipher_words": 92,
     "holes": 17,

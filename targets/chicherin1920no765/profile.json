@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "12105",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Central Military Archive, Warsaw (CAW-WBH), Polish High Command Division II, I.301.8.660, part 2, PDF p. 34; part 2, PDF p. 35",
    "date": "29 May 1920",
    "year": 1920,
@@ -121,10 +121,11 @@
    "kind": "verification",
    "what": "Review: order applied to the project’s transcriptions gives the contributor’s rows; recount 123 of 146 words as received.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
   "method_basis": "Annealing over column orders, scored with a four-gram model; no plaintext or crib. The review found the same order again with its own annealer.",
@@ -188,7 +189,7 @@
     "decryption": "decryption.txt",
     "reading": "reading.md",
     "translation": "translation.md",
-    "state": "read in part",
+    "state": "read",
     "language": "ru",
     "summary": "Chicherin tells Litvinov and Klyshko that no consul was arrested at Archangel, reports on the Norwegian, Dutch and Swedish consuls and on the return of the Swedes, and says that the talks with Latvia are slow.",
     "cipher_words": 146,

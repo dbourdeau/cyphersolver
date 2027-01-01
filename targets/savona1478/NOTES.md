@@ -2,6 +2,8 @@
 
 Status: read in part, open avenues (401 of 442 cipher words, 90.7 %)
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 Three cipher texts in one key, split from catalogue 2645. The main leaf of R5547, on which the slip is pasted, is in another cipher: `targets/fregoso1478`.
 
 ## Documents

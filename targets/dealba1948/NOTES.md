@@ -1,5 +1,7 @@
 # The end of General Guevara’s commission
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 **Pedro de Alba to the Mexican embassy in Buenos Aires, telegram 126, Santiago, 22 January 1948.** Catalogue 5019. Status: partial.
 
 Relaciones tells General Guevara that his official commission ends that day. His role as *visitador* of the offices of Mexico’s military attachés in South America is a restoration. He may continue his journey, but the capacity in which he may travel is unread. The passport clause appears to call for cancelling diplomatic passports and issuing an official one. Both verbs are restored. The embassy is to forward the message if Guevara has left. De Alba adds that the general will arrive on 29 January. Telegram 123 (p. 419) supplies the given name Gabriel.

@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "XXI.9.962.2-2",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "CEHM-Carso, Fondo XXI, XXI.9.962.2-2 (Archivo No. 5,506), pp. 1-5",
    "date": "25 June 1914",
    "year": 1914,
@@ -124,10 +124,11 @@
    ],
    "what": "docs/_validate.py (es-modern order 4, 186 read tokens, 3 unread [64], 33 types): reading -2.805; 200 random keys mean -6.602 (z = 6.3); 6 shuffled refits mean -3.115 (z = 3.0); verdict pass.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
   "first_break": false,
@@ -213,7 +214,7 @@
     "reading": "reading.md",
     "translation": "translation.md",
     "language": "es",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.844,
     "cipher_words": 32,
     "holes": 5,

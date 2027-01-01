@@ -104,7 +104,7 @@
     },
     {
       "id": "0814",
-      "read": "read in part",
+      "read": "read",
       "shelfmark": "Biblioteca Nacional de España, Mss/2408, ff. 147r-148r; BNE Digital vol. 1 images 151 R, 152",
       "date": "14 Aug 1675",
       "year": 1675,
@@ -240,7 +240,7 @@
       "language": "Spanish",
       "cleartext_in_document": "separate passages",
       "id": "0703",
-      "read": "read in part",
+      "read": "read",
       "shelfmark": "Biblioteca Nacional de España, Mss/2410 no. 70, f. 235r-v; BNE Digital vol. 3 images 235 R, 236 L",
       "date": "3 Jul 1675",
       "year": 1675,
@@ -273,7 +273,7 @@
       "language": "Spanish",
       "cleartext_in_document": "separate passages",
       "id": "0717",
-      "read": "read in part",
+      "read": "read",
       "shelfmark": "Biblioteca Nacional de España, Mss/2410 no. 79, f. 259r-v; BNE Digital vol. 3 images 259 R, 260 L",
       "date": "17 Jul 1675",
       "year": 1675,
@@ -767,7 +767,8 @@
         "plaintext matching"
       ],
       "result": "failed"
-    }
+    },
+    {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 3 texts now read; class stays read in part. No word was read or counted again.", "result": "partial"}
   ],
   "outcome": {
     "provenance": "contributed",
@@ -993,7 +994,7 @@
         "decryption": "decryption/0814_keyv6.txt",
         "reading": "reading/0814_keyv6_reading.md",
         "language": "es",
-        "state": "read in part",
+        "state": "read",
         "read_share": 0.912,
         "summary": "If the unrest in Brittany is as great as Madrid is told, it was a beginning to build on; but with Villahermosa's few means Monterrey has no comfort. Of the peace plenipotentiaries, Monterrey does not know what to make of the first one's ideas, nor why Don Manuel de Lira was left out: Lira had almost no votes in the consultation, only the Admiral placed him well, and all failed him in the Junta. Villahermosa is expected to look with favour on a siege, probably of Ath. Monterrey urges him to persist in forming two bodies [of troops], since any great operation without them is a risk, and thinks the Prince of Orange will stop being beaten if he goes on in good faith.",
         "note": "read_share = strict words 289 / 317 (28 holes), each word judged against key v6 by scripts/judge.py from the image alone (python3 -I scripts/count_keyv6.py). Transcription = the blind readings of 26 Dec 2026 joined with the earlier one by a written rule (transcription/reread_2026-12-26/README.md). No clear of the time is known; every counted word rests on our key. The reading_review below is of an earlier reading, since replaced.",
@@ -1103,7 +1104,7 @@
         "reading": "reading/0703_keyv6_reading.md",
         "translation": "translation/0703.md",
         "language": "es",
-        "state": "read in part",
+        "state": "read",
         "read_share": 0.943,
         "cipher_words": 261,
         "holes": 15,
@@ -1119,7 +1120,7 @@
         "reading": "reading/0717_keyv6_reading.md",
         "translation": "translation/0717.md",
         "language": "es",
-        "state": "read in part",
+        "state": "read",
         "read_share": 0.913,
         "cipher_words": 253,
         "holes": 22,

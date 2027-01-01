@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "7064",
-   "read": "read in part",
+   "read": "not read",
    "shelfmark": "Centralne Archiwum Wojskowe, Wojskowe Biuro Historyczne (CAW-WBH), I.301.8.628/1, PDF p. 38, log sheet 61, ink folio 36; catalogue 7064",
    "date": "1919-07-07",
    "year": 1919,
@@ -184,7 +184,8 @@
    "kind": "reading",
    "what": "Write-up review: built the watch-it-decipher file (all 171 cells in plaintext order, each with its place in the order sent; corrected and unread cells marked uncertain) from cells.tsv and reading.md. No new reading. The note that controls.py gives z 7.08 instead of 7.16 on a checkout without the untracked German corpus files (targets/abwehr/corpus/de*.txt) was recorded here and not on the page.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now decoded, not read; class read in part -> not read. No word was read or counted again.", "result": "partial"}
  ],
  "outcome": {
   "validation": {
@@ -192,7 +193,7 @@
    "verdict": "not applicable",
    "notes": "transposition: the test measures substitution values and needs a token-to-letter alignment; this key permutes positions. replay.py checks that the key reproduces every cell and re-encrypts the decryption, and controls.py scores the key's decryption against 2,000 random column orders and every order one step from the key."
   },
-  "class": "read in part",
+  "class": "not read",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
   "method_basis": "The 19-column order was found from the typed cipher groups alone: annealing and an exhaustive block search with a German four-letter model gave the block that spells VORLAUFIG, and the remaining columns were placed by the row joins that complete words. No crib, parallel text or earlier key was used; the clear heading gave only the length and the route.",
@@ -239,7 +240,7 @@
    {
     "doc": "7064",
     "label": "7064 · People's Commissariat for Foreign Affairs (Budapest) → Christian Rakovsky (Kiev) · 7 July 1919",
-    "state": "read in part",
+    "state": "decoded, not read",
     "reading_review": {
       "grade": "B",
       "by": "PR review of #1929 (AI agent, for the maintainers); not a person",

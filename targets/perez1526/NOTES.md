@@ -3,6 +3,8 @@
 Status: read in part. 1,237 of 1,281 cipher words by the strict count (96.6%). Letters 2, 3, 4 and 5 are read; letter 6 (94.7%) and letter 11 (86.8%) are read in part. Every hole is blocked from outside.
 Key state: partial. It is the Duke of Sessa's cipher of 1523-25 (`targets/sessa1524`), with values added from the decipherments kept with these letters and from print.
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 ## Who read these letters before us
 **Five of the six were already read and in print.** Only the cipher paragraph of letter 11, written at Rome on 12 October 1527, five months after the Sack, has no earlier reading in anything we have seen.
 

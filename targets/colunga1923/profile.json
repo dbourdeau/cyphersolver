@@ -5,7 +5,7 @@
   "documents": [
     {
       "id": "8575",
-      "read": "read in part",
+      "read": "read",
       "shelfmark": "FAPECFT, Archivo Fernando Torreblanca, Fondo Álvaro Obregón, inventory 786 (4), fols. 157–162, UNM 6697, PDF pp. 10–15, Gobernación 17 / 679.",
       "date": "1923-11-08",
       "year": 1923,
@@ -140,7 +140,8 @@
       ],
       "what": "Write-up pass: reproduced replay and statistical test; read the UNM rights field (CC BY-NC-ND 4.0, FAPECFT), so no crop of the scans is published; built the reveal from transcription.txt and key.tsv.",
       "result": "worked"
-    }
+    },
+    {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
   ],
   "outcome": {
     "validation": {
@@ -173,7 +174,7 @@
       "verdict": "pass",
       "notes": "claimed per-occurrence score -2.166; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -2.795"
     },
-    "class": "read in part",
+    "class": "read",
     "key": "recovered",
     "method": "key recovered from ciphertext-only",
     "method_basis": "Exhaustive Spanish four-gram search on all ten digit runs selected AMIO without a plaintext crib.",
@@ -221,7 +222,7 @@
       {
         "doc": "8575",
         "label": "8575 · Enrique Colunga → Álvaro Obregón · Gobernación 17 / 679",
-        "state": "read in part",
+        "state": "read",
         "language": "es",
         "transcription": "8575/transcription.txt",
         "decryption": "8575/decryption.tsv",

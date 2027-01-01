@@ -5,7 +5,7 @@
   "documents": [
     {
       "id": "Colbert338_pp189_190",
-      "read": "read in part",
+      "read": "read",
       "shelfmark": "Paris, Bibliothèque nationale de France, Cinq cents de Colbert 338, pp. 189-190 (Gallica ark:/12148/btv1b10033937d, views f111r-f112l)",
       "date": "15 Sep 1573",
       "year": 1573,
@@ -255,7 +255,8 @@
       "kind": "verification",
       "what": "Issue #5455 (Claude agents for Brice Dudout): p. 189 copied again; the folder's copy of the margin and of the cipher differs from the page at about 21 places. The folder's own blind copy of 5 Dec 2026 (verification/holdout_v1.txt), decoded with the key, supports him at p189.20, .22 and .27. The count of 114 of 125 is under doubt until the new copy is in the folder.",
       "result": "partial"
-    }
+    },
+    {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class stays read in part. No word was read or counted again.", "result": "partial"}
   ],
   "outcome": {
     "validation": {
@@ -354,7 +355,7 @@
         "translation": "pp189_190_translation.md",
         "language": "fr",
         "clear_markup": "⟨⟩",
-        "state": "read in part",
+        "state": "read",
         "read_share": 0.912,
         "cipher_words": 125,
         "holes": 11,

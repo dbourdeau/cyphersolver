@@ -141,7 +141,7 @@
     },
     {
       "id": "T05",
-      "read": "read in part",
+      "read": "read",
       "shelfmark": "AHSEDENA, Fondo Operaciones Militares, exp. XI/481.4/14710, PDF pp. 34-35 (folios 33-34)",
       "date": "1 July 1908",
       "year": 1908,
@@ -209,7 +209,7 @@
     },
     {
       "id": "T07",
-      "read": "read in part",
+      "read": "read",
       "shelfmark": "AHSEDENA, Fondo Operaciones Militares, exp. XI/481.4/14710, PDF pp. 46-47 (folios 45-46)",
       "date": "3 July 1908",
       "year": 1908,
@@ -243,7 +243,7 @@
     },
     {
       "id": "T08",
-      "read": "read in part",
+      "read": "read",
       "shelfmark": "AHSEDENA, Fondo Operaciones Militares, exp. XI/481.4/14710, PDF pp. 54-55 (folios 53-54)",
       "date": "6 July 1908",
       "year": 1908,
@@ -733,7 +733,8 @@
       "kind": "verification",
       "what": "Merge of #3898 (Brice Dudout, review sheet 227) with #3084. The sheet settles two places in the edition in contributor_dudout/ (p. 44, 2 8 in bandoleros; p. 97, 7 at the end of plaza) and both agree with this transcription, which had them first. Three places still differ between the two editions: p. 10 (58 here, 38 there), p. 32 (55 here, 53 there), p. 33 (42 here, 43 there). The PR review (an AI model) looked at them on the scan and reads 58, 55 and 42. No group and no count of the main text changes.",
       "result": "worked"
-    }
+    },
+    {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 3 texts now read; class stays read in part. No word was read or counted again.", "result": "partial"}
   ],
   "outcome": {
     "class": "read in part",
@@ -877,7 +878,7 @@
           "note": "Plain Spanish military telegram, read as sentences with the translation. 8 of 9 cipher words come whole from the key; 1 with a slip or an unexplained abbreviation. Words in square brackets are supplied and are not in the cipher. Not every group was compared with the scan in the review."
         },
         "language": "es",
-        "state": "read in part",
+        "state": "read",
         "summary": "Political Chief Matheus verbally warns that ~1,000 men reportedly intend to assault Ciudad Juárez.",
         "read_share": 0.8889,
         "cipher_words": 9,
@@ -919,7 +920,7 @@
           "note": "Plain Spanish military telegram, read as sentences with the translation. 32 of 34 cipher words come whole from the key; 2 with a slip or an unexplained abbreviation. Words in square brackets are supplied and are not in the cipher. Not every group was compared with the scan in the review."
         },
         "language": "es",
-        "state": "read in part",
+        "state": "read",
         "summary": "Identifies the source of the 1,000-man attack rumor: a letter from Gaudencio Maese in Clifton (Arizona) to Manuel Lucero, forwarded to the Postal Directorate, claiming Guillermo Espinosa held a General's commission and was recruiting 1,000 men; also reported to Governor Enrique C. Creel.",
         "read_share": 0.9412,
         "cipher_words": 34,
@@ -940,7 +941,7 @@
           "note": "Plain Spanish military telegram, read as sentences with the translation. 6 of 7 cipher words come whole from the key; 1 with a slip or an unexplained abbreviation. Words in square brackets are supplied and are not in the cipher. Not every group was compared with the scan in the review."
         },
         "language": "es",
-        "state": "read in part",
+        "state": "read",
         "summary": "Reports Lt. Col. Noriega's safe arrival and onward departure via the Casas Grandes railway to reinforce a detachment (a C. Pavía) with 25 troops.",
         "read_share": 0.8571,
         "cipher_words": 7,

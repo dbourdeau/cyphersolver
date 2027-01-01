@@ -75,7 +75,7 @@
   },
   {
    "id": "fagel-C",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Nationaal Archief, The Hague, 1.10.29 (Fagel), inv. 3796, scans 34 right to 36 left",
    "date": "undated, very probably enclosed in the letter of 28 Sep 1724",
    "year": 1724,
@@ -233,10 +233,11 @@
    "kind": "reading",
    "what": "Andrew Beling, with AI agents: all three texts read, counted word by word and translated. A second agent decoded and counted them with its own program before it saw this count: the same 20 words not read.",
    "result": "partial"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {"validation": {"date": "2026-12-25", "verdict": "not applicable", "notes": "polyalphabetic: the value of a letter number depends on the last switch number, so one number has up to 24 values; the table was tested instead by solving it again (143 and 144 of 144 numbers), against 2,000 shuffled tables on letters A and B, and on shuffled text (NOTES.md, The key)"}, 
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
   "method_basis": "The letter table, which carries the whole of text C, was solved from text C alone, without clear text or key sheet. The kind of system (24 switch numbers with shifts rising by one) was known from keppel1728. The words of letters A and B come from the period code book made for Hop, found in the same archive.",
@@ -245,7 +246,7 @@
     "label": "Text C, Saurin's opinion",
     "records": "inv. 3796 scans 34-36",
     "method": "key recovered from ciphertext-only",
-    "extent": "partial",
+    "extent": "complete",
     "basis": "254 of 273 words; 19 slips of the writer."
    },
    {
@@ -351,7 +352,7 @@
     "reading": "C_reading.md",
     "translation": "C_translation.md",
     "language": "fr",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.93,
     "cipher_words": 273,
     "holes": 19,

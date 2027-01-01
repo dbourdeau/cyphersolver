@@ -5,7 +5,7 @@
   "documents": [
     {
       "id": "caw-660-4-p106-107",
-      "read": "read in part",
+      "read": "read",
       "shelfmark": "Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), I.301.8.660 part 4, PDF pp. 106-107",
       "date": "1921-05-07",
       "year": 1921,
@@ -127,10 +127,11 @@
       "kind": "transcription",
       "what": "220 DPI scan verification (25 Dec 2026, I_301_8_660_4.pdf pp. 106-107): One visually confirmed handwriting correction applied after 220 DPI inspection: grp[60] 57280 -> 51280 (unbarred 1 on p. 106; restores заключить). All remaining 10 marked words were verified at 220 DPI as ink-confirmed wireless/clerk slips on this single-witness sheet (blocker set to illegible).",
       "result": "worked"
-    }
+    },
+    {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
   ],
   "outcome": {
-    "class": "read in part",
+    "class": "read",
     "key": "not applicable",
     "method": "read with known key",
     "method_basis": "Uses Craig Vander Galien's frozen targets/swet1921/key.tsv Russian substitution table unchanged together with 23-column SWET Order 051 permutation [18, 0, 14, 1, 13, 9, 12, 15, 19, 6, 7, 11, 8, 4, 5, 16, 20, 10, 21, 2, 17, 3, 22]; 45 of 55 cipher words are exact (81.82%, 223/234 scored pairs exact = 95.3%, 0.0% unmarked differences).",
@@ -206,7 +207,7 @@
         "reading": "reading.md",
         "translation": "translation.md",
         "language": "ru",
-        "state": "read in part",
+        "state": "read",
         "reading_review": {
           "grade": "B",
           "by": "PR review of #3095 (AI agent, for the maintainers); not a person",

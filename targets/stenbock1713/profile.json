@@ -293,7 +293,8 @@
       ],
       "what": "Viktor Kvant: combined key_k255_v4.tsv, direct A0073659 corpus contexts, sibling keys K1710 (stade1710) and bender1712, and a high-resolution visual audit of R0000422 IIIF images 305-309 to audit all rows of the petition (petition_transcription_v3.txt, petition_groups_v3.tsv, reading.md, translation_en.md, verify_replay.py). Strict sure groups rose from 712-720/1,192 (59.7-60.4%) to 1,118/1,190 (93.9%); sure + probable 1,169/1,190 (98.2%); held-out p. 705 sure rose from 33.1-37.6% to 162/178 (91.0%); sure cipher words excluding clear words: 417/471 (88.5%), sure + probable 461/471 (97.9%). Resolved 20 disputed digits/digraphs (reconciling 183=et and 330=alfwar with bender1712, reading 703.10 as 336 and 707.6 as 783=öfwer on the scans) and 2 phantom tokens.",
       "result": "worked"
-    }
+    },
+    {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
   ],
   "outcome": {"validation": {"date": "2026-12-23", "verdict": "not applicable", "notes": "Nomenclator of letters, syllables and whole words: the group table gives a reading per word, not per group, and lang/ has no Swedish model of the period. The contributor's shuffled-key test (verify_replay.py, replayed on review: similarity 0.8049 against at most 0.1972 for 200 shuffled keys) stands in its place."}, 
     "method": "key recovered based on adjacent plaintext",
@@ -302,7 +303,7 @@
       "catalogue correction",
       "key extended or corrected"
     ],
-    "class": "read in part",
+    "class": "read",
     "first_break": false,
     "fraction_read": 0.885,
     "key": "partial",
@@ -320,7 +321,7 @@
         "reading": "reading.md",
         "translation": "translation_en.md",
         "language": "sv",
-        "state": "read in part",
+        "state": "read",
         "read_share": 0.885,
         "reading_review": {"grade": "B", "by": "PR review of #3348 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-23", "note": "Connected Swedish on most pages; on pp. 703-705 several sentences do not close. Probable words and holes are marked. Image 309 (pp. 706-707) compared at 707.6 and 707.7: the numbers agree."},
         "summary": "From Danish captivity in Copenhagen, Field Marshal Magnus Stenbock pleads his innocence to Charles XII, denounces Baron Görtz over the fall and razing of Tönning, reports French diplomatic support via Torcy and Danish designs on Wismar and Stettin (and the Tsar's financial backing), explains why he refrains from escaping lest it harm the king's rights, and begs royal grace for himself, his wife, and his children."
@@ -393,13 +394,13 @@
       {
         "label": "Stenbock's petition to Charles XII, [1 May] 1714 (Erlund pp. 697-707)",
         "method": "key recovered based on adjacent plaintext",
-        "extent": "partial",
+        "extent": "complete",
         "basis": "Brice Dudout (PR #645) transcription and v2 reading (Erlund's partial glosses) upgraded by Viktor Kvant via independent K 255 key (A0073659, key_k255_v4.tsv; external training script not in folder; z = +24.76 overall, z = +15.17 on p. 705), sibling keys K1710/bender1712, and R0000422 image audit (petition_transcription_v3.txt): 417/471 sure cipher words (88.5%, excluding clear words), 1,118/1,190 strict sure groups (93.9%), 1,169/1,190 sure + probable (98.2%), read in part."
       },
       {
         "label": "Lit. L letters, Stenbock to Malmberg, 1714",
         "method": "read from existing decipherment",
-        "extent": "partial",
+        "extent": "complete",
         "basis": "Erlund's interlinear decipherment; Brice Dudout's key check on two lines (62/63) is a verification, not a reading."
       }
     ],

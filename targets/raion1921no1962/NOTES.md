@@ -6,6 +6,8 @@
 **Catalogue:** `#12110` (*RAION radiogram w42, 01223-20723, Voikov 1962, 29 April 1921*)  
 Status: no write-up (one of the Soviet radiograms of 1921; see targets/swet1921). Read in part: two groups are lost, and only 3 of 13 words stand whole (23%). Ten more lack one or two letters or have one wrong; the sense is clear.
 
+Class since 1 Jan 2027: **decoded, not read (under 40% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 **Result:** seven columns. The contributor found the order of six columns (best of all 720 orders; none of 50 searches on shuffled text and none of 5,000 shuffled texts reaches the score) and saw that every row lacks its last letter. The review of PR #4410 found where the lost letters stood: two whole groups after `vdims`, that is the last two letters of one column and the first eight of the next (`key_w7.txt`, `decryption_w7.txt`).
 
 [Transcription](transcription.txt) · [Recovered Key (6 of 7 cols)](key_w6of7.txt) · [Unedited Decryption](decryption.txt) · [Russian Reading](reading.md) · [English Translation](translation.md) · [Replay Script](replay.py) · [Control Results](control_results.json) · [SHA-256 Manifest](SHA256SUMS.txt)

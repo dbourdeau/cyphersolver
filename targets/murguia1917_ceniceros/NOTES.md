@@ -2,6 +2,8 @@
 
 Status: read in part; every gap is blocked from outside. 143 of 156 cipher words (91.7%) follow from the key and the transcription (Telegram no. 515, PDF p. 246: 9 of 11; Telegram no. 491, PDF p. 248: 71 of 77; Telegram no. 493, PDF p. 254: 63 of 68).
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 **Not a first break (`first_break: false`).** Daniel Bourdeau, 27 December 2026: recovered the key from the ciphertext and noted a draft reading. Source: `research/sweep_2026-12-27_ahsedena_4815/candidates.json`. The work in this folder was done without it.
 
 **Compared with the scan** (review of PR #4700, an AI agent, 28 December 2026). All 737 numbers on PDF pp. 246, 248 and 254 were compared: one difference. In *como* (no. 491) the typist typed 13 over another number; the first transcription had 15 (corrected here).

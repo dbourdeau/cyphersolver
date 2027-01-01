@@ -1,5 +1,7 @@
 # Matenadaran MS 9758, f. 12b (p. 16) — 1814 Armenian Alchemical Treatise in the "Albanian" (*Aghuanits*) Cipher
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 ## Summary of result
 Decipherment and partial reading of the enciphered alchemical text photographed in A. Sh. Mnatsakanyan, *Lraber Hasarakakan Gitutyunneri* 1974, No. 2, p. 94 Fig. I (Mesrop Mashtots Institute of Ancient Manuscripts / Matenadaran, Yerevan, MS 9758, folio 12b = treatise page 16, copied November 1814).
 

@@ -4,6 +4,8 @@ Status: **read in part, open avenues**
 Key state: recovered
 Method: key recovered from ciphertext-only.
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 Not in the catalogue. The French original of the letter has been in print since 1817 (Arnoldi, *Historische Denkwürdigkeiten*, no. 42; Groen van Prinsterer, *Archives*, 1st series, vol. 1, [no. LXII](https://www.dbnl.org/tekst/groe009arch01_01/groe009arch01_01_0094.php); [WVO 4456](https://resources.huygens.knaw.nl/wvo/app/brief?nr=4456)), so the content was known. New are the German version, its cipher and the note. Both stand without date or name in a volume of cipher keys of the counts of Nassau, scans [142](https://digitalisate-he.arcinsys.de/hhstaw/171/k_569/00142.jpg), [144](https://digitalisate-he.arcinsys.de/hhstaw/171/k_569/00144.jpg), [145](https://digitalisate-he.arcinsys.de/hhstaw/171/k_569/00145.jpg). The keys of the same volume used in [nassau1573](../nassau1573/NOTES.md) and [nassau1574](../nassau1574/NOTES.md) are number keys, not this one.
 
 - The extract, Hessisches Hauptstaatsarchiv Wiesbaden, Abt. 171 Nr. K 569, scans 144 and 145: 244 of 289 cipher words, read in part

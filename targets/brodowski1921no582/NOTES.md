@@ -3,6 +3,8 @@
 Status: no write-up (one of the SWET radiograms; see targets/swet1921). Read in part: no. 582, 104 of 116 words (89.7%); no. 586, 29 of 37 words (78.4%).
 Key state: known. Letter table of Craig Vander Galien, unchanged; column order 028, the same for both messages.
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 Polish intercepts, Central Military Archive, Warsaw (CAW-WBH), NDWP Division II, I.301.8.660, [part 3](https://web.archive.org/web/20200703190748id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_3.pdf): no. 582 on PDF pp. 73-75 (handwritten) and p. 45 (typed, the whole message); no. 586 on p. 66 (handwritten) and p. 44 (typed). The scans are linked, not copied.
 
 No. 582: [transcription](transcription-582.txt) · [typed copy](transcription-582-typed.txt) · [output](decryption-582.txt) · [Russian](reading-582.md) · [English](translation-582.md)

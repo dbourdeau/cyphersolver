@@ -2,6 +2,8 @@
 
 Status: read in part, open avenues (10 Dec 2026, strict hole rule: 31 of 35 cipher words sure, 88.6%, 4 holes; the maintainer's ruling, delegated, on the replay of 10 Dec 2026: the two letters that no group gives, in ayant and incessamment, count as holes, so the floor for short texts no longer holds). Before: read by the floor for short texts (19 Nov 2026; recounted 18 Nov 2026 over cipher words, sure words only: 33 of 35, 94.3%); read (Brice Dudout, 28 Oct 2026; 35 of 35 words read in their sense, 33 certain, 2 probable; Daniel Bourdeau's 95% rule).
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 Contributed by Brice Dudout (Europe chiffrée), 28 Oct 2026. Published write-up:
 https://bdudout.github.io/europe-chiffree/en/documents.html#partyet-1721
 

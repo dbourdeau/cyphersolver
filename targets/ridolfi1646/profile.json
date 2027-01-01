@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "osuna-c3456-d107",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Toledo, Archivo Histórico de la Nobleza, OSUNA,C.3456,D.107 (PARES description 6449375)",
    "date": "8 May 1646",
    "year": 1646,
@@ -191,10 +191,11 @@
    ],
    "what": "Issue #421 after the close: Brice Dudout (23 Nov 2026) gives the geographic and 1646 context for 107 = Gran Duca (twelve miles from Forlì is the Tuscan Romagna; Naples' help and the Franco-Spanish contest for the Grand Duke's neutrality before Talamone) and announces his article on the letter (L'Europe chiffrée, rome-1646); Malcolm McBratney (24 Nov 2026) withdraws his 'Duca di Modena?' and accepts the Grand Duke, so the two independent readers agree on 107. Still a value given by the sense; no count changes. Contributors' reports, not checked here.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
-  "class": "read in part",
+  "class": "read",
   "key": "partial",
   "method": "key recovered from ciphertext-only",
   "method_basis": "Key proposed by Claude Fable 5.2 from pages 1-4 alone (no clear of the time, no parallel text), frozen, and validated once on page 5, held out from the start and never seen by the model.",
@@ -290,7 +291,7 @@
     "reading": "reading.md",
     "translation": "translation.md",
     "language": "it",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.919,
     "summary": "The Pope has refused Don Antonio Ronquillo passage for 500 horse sent by the viceroy to help the Grand Duke of Tuscany, but would grant it towards Milan; Ridolfi advises accepting, since from Forlì the cavalry can turn into Tuscany if the French attack. News of the French fleet near La Spezia; a landing towards the Val di Taro and the Parmesan is more likely; Souvré's talks with 'that Duke'; Vendôme and the Huguenots' plan to rise; the Almirante would pay Vendôme 12,000 ducats; the Bouillon negotiation is stuck and Ridolfi fears Bouillon will come to terms with the French, Mazarin always doubling his offers.",
     "reading_review": {

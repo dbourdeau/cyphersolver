@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "f45r",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Biblioteca Apostolica Vaticana, Barb. lat. 7004, f. 45r",
    "date": "1637-11-14",
    "year": 1637,
@@ -33,7 +33,7 @@
   },
   {
    "id": "f46r",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Biblioteca Apostolica Vaticana, Barb. lat. 7004, f. 46r",
    "date": "1637-11-14",
    "year": 1637,
@@ -153,10 +153,11 @@
    "kind": "verification",
    "what": "Key run by script and words counted again in the review; 261 of 278 words. Page images: f. 45r: all 14 lines compared with the scan, doubtful places enlarged; f. 46r: all 11 lines compared with the scan, doubtful places enlarged; f. 47r: all four lines compared with the scan. ",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 2 texts now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
   "method": "key recovered based on adjacent plaintext",
   "method_basis": "Key built by the contributor from other letters of the nuncio in Barb. lat. 7004 to 7007 that have a decipherment of the time.",
@@ -217,7 +218,7 @@
     "decryption": "decryption.txt",
     "reading": "reading.md",
     "translation": "translation.md",
-    "state": "read in part",
+    "state": "read",
     "language": "it",
     "cipher_words": 149,
     "holes": 10,
@@ -238,7 +239,7 @@
     "decryption": "decryption.txt",
     "reading": "reading.md",
     "translation": "translation.md",
-    "state": "read in part",
+    "state": "read",
     "language": "it",
     "cipher_words": 95,
     "holes": 7,

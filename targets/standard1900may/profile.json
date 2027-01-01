@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "1900-11-10",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "The Standard (London), Saturday 10 November 1900, no. 23,830, p. 1, col. 2, PERSONAL, &c. (Newspapers.com image 409766972)",
    "year": 1900,
    "date": "10 November 1900",
@@ -121,7 +121,8 @@
    ],
    "what": "Statistical validation (docs/_validate.py): 252 tokens, 24 types, en-modern order 4: reading -2.465 per letter; random keys -7.942 (z 9.5); key annealed onto shuffled ciphertext best -4.420 (mean -4.629, z 12.5); annealer on the real text -2.465. Verdict: pass.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
   "validation": {
@@ -154,7 +155,7 @@
    "verdict": "pass",
    "notes": "claimed per-occurrence score -2.465; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -2.465"
   },
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
   "method_basis": "23-symbol alphanumeric monoalphabetic substitution (starting a,b,c,d -> f,r,e,d and using digits 1-5 for f,h,m,i,g), recovered directly from the ciphertext by simulated annealing on the repository's general en-modern order-4 LM without any crib or key sheet.",
@@ -198,7 +199,7 @@
     "decryption": "decryption_1900-11-10.txt",
     "reading": "reading_1900-11-10.md",
     "language": "en",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.8923,
     "cipher_words": 65,
     "holes": 7,

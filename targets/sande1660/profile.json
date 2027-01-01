@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "A",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "ANTT, Luís de Miranda Pereira, liv. 1 (PT/TT/LMP/0001), DigitArq scans m0265-m0273 (m0268 and m0270 blank apart from one line on m0268)",
    "date": "undated in the letters; a line on m0268 has '[...] 30 Nov[embr]o 165[?7]' in clear; the content fits 1657-59",
    "year": 1657,
@@ -324,7 +324,8 @@
    "kind": "verification",
    "what": "Full-texts audit: cipher B (document B) listed in outcome.texts with the run transcriptions of m0063 and m0062 and the gloss table and decode already in beling/ (results/cipherB_m0063.txt), state not prose (glossed names and phrases). No file changed; the other cipher B pages remain untranscribed.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class stays read in part. No word was read or counted again.", "result": "partial"}
  ],
  "outcome": {
   "class": "read in part",
@@ -442,7 +443,7 @@
     ],
     "translation": "translation.md",
     "language": "pt",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.873,
     "summary": "A Portuguese agent in the Dutch Republic, probably in 1657-59, reports that the Dutch are inflamed against Portugal and that the French ambassador de Thou is friendly and is working for a French mediation, with Comminges in Lisbon and Bordeaux in London; a confidant says the Dutch regret the war but must keep it up for reputation; the writer asks Your Excellency for advice and says only an envoy from the King, to treat of a settlement, can calm this fury. A cipher line on m0268 tells the addressee not to sign his letters. Ten code groups are open.",
     "reading_review": {

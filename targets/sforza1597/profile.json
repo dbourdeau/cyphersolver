@@ -559,7 +559,8 @@
    ],
    "what": "Family B, R5420 (issue #2688): anneal with tentative word breaks (Italian and Latin 4-grams), then 22 labels split from context (54 in all); the splits are not visible on the scan (review: the x-family samples show one stroke), so the author reverted to the 32-class first pass: 73 word slots, 91 holes in 164. Withdrawn as hypothetical.",
    "result": "failed"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 2 texts now read; class stays read in part. No word was read or counted again.", "result": "partial"}
  ],
  "outcome": {
   "method": "read after matching with key from external sources",
@@ -844,7 +845,7 @@
     "translation": [
      "outside_roiponn_2026-12-30/r5450/READING.md"
     ],
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.945,
     "cipher_words": 110,
     "holes": 6,
@@ -873,7 +874,7 @@
     "translation": [
      "outside_roiponn_2026-12-30/cluster1_r5455_r5458/READING.md"
     ],
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.879,
     "cipher_words": 149,
     "holes": 18,

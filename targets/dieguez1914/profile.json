@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "CMXV.35.3433.1-2",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Mexico City, CEHM-Carso (Centro de Estudios de Historia de México, Fundación Carlos Slim), Fondo CMXV (Archivo Federico González Garza), CMXV.35.3433.1-2 (record 13235)",
    "date": "22 July 1914",
    "year": 1914,
@@ -203,7 +203,8 @@
    ],
    "what": "Andrew Beling, with AI agents: recounted under the PR #4889 clear-copy rule (recount.py --check, clear_words_2026-12-30.tsv). Twelve of the fourteen key-alone holes stand at their exact places in the clear copy filed beside the telegram (transcription/clearcopy_CMXV.35.3433.2-2.txt): 31 of 33 cipher words (0.939, 2 holes: word 3 fraguado/Irapuato where the copy has a different word, and word 19 denuncian which the copy lacks). Word 10 (y, cipher 85 46 = fu before Fueros) is flagged: 30 of 33 (0.909, 3 holes) if kept open. Strict key-alone count (19 of 33, 0.576; 20 of 33 if 49 = rr) unchanged. No person has checked this recount.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
   "provenance": "contributed",
@@ -237,7 +238,7 @@
    "verdict": "pass",
    "notes": "claimed per-occurrence score -2.668; polyphony 0.0; 3 unread tokens left out; annealer on the real text from random keys reached -2.851"
   },
-  "class": "read in part",
+  "class": "read",
   "key": "partial",
   "method": "key recovered based on adjacent plaintext",
   "method_basis": "The key was rebuilt from the clear copy of the time in the same folder (CMXV.35.3433.2-2) after nine existing keys named in a frozen plan missed. Words count as read when the key's output, unedited, spells the copy's word (17 words) or a Spanish word the copy lacks (2 words); Corrua, which needs 49 = rr, is a hole. It has not been tested on any other text; no other telegram in this key has been found.",
@@ -249,7 +250,7 @@
    {
     "label": "CMXV.35.3433.1-2, 211 groups",
     "method": "key recovered based on adjacent plaintext",
-    "extent": "partial",
+    "extent": "complete",
     "basis": "recount.py --check (30 Dec 2026, PR #4889 rule): 31 of 33 cipher words read (0.939, 2 holes: fraguado/Irapuato and denuncian; 30 of 33 = 0.909 if word 10 y/fu is kept open). By the key alone (words_CMXV.35.3433.1-2.tsv, scripts/decrypt.py): 19 of 33 (0.576, 14 holes; 20 = 0.606 if 49 = rr)."
    }
   ],
@@ -274,7 +275,7 @@
     "contemporary": "transcription/clearcopy_CMXV.35.3433.2-2.txt",
     "translation": "translation_CMXV.35.3433.1-2.md",
     "language": "es",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.939,
     "cipher_words": 33,
     "holes": 2,

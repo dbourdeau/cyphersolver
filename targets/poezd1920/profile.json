@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "9603",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Warsaw, CAW-WBH, NDWP Division II, I.301.8.664, part 2, PDF p. 54 (typed copy) and part 1, PDF p. 120 (station 11 pencil reception)",
    "date": "23 December 1920",
    "year": 1920,
@@ -116,10 +116,11 @@
    "kind": "reading",
    "what": "Tarruck Wheeler (follow-up on issue #3608): groups ending in 33 read as two letters and a filler (571133 ль, 432633 ом under 310542; 275933 ин and 386233 ко under 245013 by the sense, with the cross-check of Помазкин in 9604); the typed copy checked again on the scan. Review: applied in rules.tsv and decode.py; 13 of 15 words.",
    "result": "partial"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
   "method_basis": "Additives 245013/310542 from the bureau's Kursk sheets; keyword ПОЕЗД found by a lexicon search on this fragment.",
@@ -162,7 +163,7 @@
     "language": "ru",
     "transcription": "transcription.tsv",
     "decryption": "decryption.txt",
-    "state": "read in part",
+    "state": "read",
     "reading": "reading.md",
     "translation": "translation.md",
     "cipher_words": 15,

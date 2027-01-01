@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "80264",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Slovenský národný archív, Bratislava, Ministerstvo zahraničných vecí, box 42, telegram 80264/1944 (HCPortal 411)",
    "date": "10 Sep 1944",
    "year": 1944,
@@ -163,7 +163,8 @@
    "kind": "transcription",
    "what": "Write-up (an AI agent): the HCPortal original photographs of HCP 411 and HCP 393 (3024 x 4032 px) read line by line against the transcriptions, every group carrying a supplied or overtyped letter enlarged. 80264 line 6 group 6, third letter: an h and an o struck at one place, transcribed O (the sense wants alebo); decryption regenerated with decode.py, 40 -> 41 of 45 words. The u/v overstrike of line 5 group 6 gives neither the Č of dokončuje; the other supplied letters are typed as transcribed (slips of the sheet). 80226: all 20 groups agree; VAEPS shows an a and an e struck at one place, the A wanted by the sense being on the sheet.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
   "validation": {
@@ -176,7 +177,7 @@
   "contribution": [
    "none"
   ],
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
   "fraction_read": 0.923,
   "fraction_read_method": "measured",
@@ -209,7 +210,7 @@
    {
     "doc": "80264",
     "label": "80264/1944 · Bern · 10 Sep 1944",
-    "state": "read in part",
+    "state": "read",
     "reading_review": {
      "grade": "A",
      "by": "PR review of #2526 (AI agent, for the maintainers); not a person",

@@ -2,6 +2,8 @@
 
 Status: read in part, open avenues. 1,136 of 1,307 cipher words (86.9%). Method: key recovered from external plaintext. Contributed by Jacob Houtrouw, with Claude, issue #5577, 30 December 2026, CC BY 4.0.
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 ## The letters
 
 Louis-Auguste-Augustin, comte d'Affry, French minister in The Hague, to the commanders of the French army in Germany: three letters to Marshal d'Estrées, six to Marshal de Richelieu, one to the comte de Clermont, 25 July 1757 to 28 April 1758. They stand in the registers of intercepted letters in the Fagel papers. Most of each letter is in clear; twelve passages are in numbers (1,994 numbers, 549 different). By the contributor nothing is written between the lines or in the margins: the Dutch had d'Affry's code with the court, but copied these passages as numbers.

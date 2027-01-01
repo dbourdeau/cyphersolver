@@ -141,7 +141,7 @@
   },
   {
    "id": "catalogue_5973",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Stockholm, Riksarkivet, Kollegiers m.fl., landshövdingars, hovrätters och konsistoriers skrivelser till Kungl. Maj:t, Skåne, Halland och Blekinge, SE/RA/1134/12/1/9 (image series R0003391), images 00207R-00208L (doublet)",
    "date": "1679-05-25",
    "year": 1679,
@@ -704,7 +704,8 @@
    ],
    "what": "Recount of the letters of 10 May, 11 June and 23 June 1679 after Daniel Bourdeau's decision in PR #4889: a word that the chancery wrote over the cipher counts as read. 102 of 102 (96 by key v5 alone), 32 of 32 (27) and 58 of 58 (53). Helsingborg (347, twice) counts by its glosses on two other letters. No key value, transcription or reading changed; no image opened.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
   "fraction_read_source": "905 of 928 cipher words in fifteen letters: 889 by key v5 alone (0.958) and sixteen in the letters of 10 May, 11 June and 23 June 1679, fourteen from the words the chancery wrote over the numbers and Helsingborg twice from glosses on two other letters (issue #4889; recount_2026-12-30.py).",
@@ -738,7 +739,7 @@
    "verdict": "pass",
    "notes": "claimed per-occurrence score -2.808; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -3.035"
   },
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
   "method": "key recovered based on adjacent plaintext",
   "method_basis": "Syllabary rebuilt from the chancery's interlinear decipherments of 27 System 3 leaves in the same volume (10 original plus 17 added on 21 Dec 2026; 247 directly glossed codes, 14 remaining unglossed non-numeral codes filled by alphabetical position, 1 literal numeral 6), checked by a frozen one-shot held-out test on 00153L + 00161R-00162L (z +12.71, 0/200 controls, lex 0.3387 vs bar 0.35 -> NOT VALIDATED), and replayed across all six bare letters (481/494 = 97.4%; five letters 96.3%-100.0%, #5973 49/52 = 94.2%).",
@@ -904,7 +905,7 @@
      "note": "Read the Swedish as sentences against the replayed key output and the English: it construes, with the holes and corrected slips marked. 49 of 52 cipher words. Read in part. The figures were sampled on the scans in the review of PR #3011, not again here."
     },
     "language": "sv",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.942,
     "cipher_words": 52,
     "holes": 3,

@@ -2,6 +2,8 @@
 
 Status: read in part, open avenues. 148 of 164 cipher words whole (90.2%) from words that a clerk of the time wrote over the numbers in other letters, and for 244 and 366 from the two copies of one letter; 146 (89.0%) without these two. The other values come from the sense only.
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 Found, transcribed and decoded by warrofua with Anthropic Claude (issue #4040; CC BY 4.0 by the statement in issues #3719 and #3726, 25 Dec 2026).
 
 ## What it is

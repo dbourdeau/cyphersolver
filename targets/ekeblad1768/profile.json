@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "letters",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Stockholm, Riksarkivet, Hertig Karl d.y.:s brev och handlingar, K 367 (SE/RA/710003/03/010, A0073762), images 223-253",
    "date": "about 1767-1768",
    "year": 1768,
@@ -156,7 +156,8 @@
    ],
    "what": "Review: key applied by script to all lines; same letters as printed in the issue. Strict count 751 of 831 words: 31 holes and 49 words that rest on an unsure sign.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
   "validation": {
@@ -167,7 +168,7 @@
    "verdict": "not applicable",
    "notes": "Held-back letter read with the frozen key; see NOTES.md, Checks"
   },
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
   "method": "key recovered based on adjacent plaintext",
   "method_basis": "Eighteen letters come from the decipherment written between three cipher lines of image 256, in the same folder; the rest from the bare stretches.",
@@ -227,7 +228,7 @@
     "translation": "letters/translation.md",
     "language": "fr",
     "cipher_markup": "⟨⟩",
-    "state": "read in part",
+    "state": "read",
     "cipher_words": 831,
     "holes": 80,
     "read_share": 0.904,

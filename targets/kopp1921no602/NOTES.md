@@ -2,6 +2,8 @@
 
 Status: no write-up (one of the SWET radiograms; see targets/swet1921). Before 25 Dec 2026: read in part (strict cipher-word share `31 / 35 = 88.57%` on `docs/_replay.py --check` with `0.0%` unmarked differences using Craig Vander Galien's unchanged frozen `targets/swet1921/key.tsv` table and `20`-column SWET Order `058` permutation `[8, 12, 10, 4, 17, 3, 9, 15, 2, 18, 7, 1, 6, 11, 13, 0, 14, 5, 16, 19]`; `155 / 160 = 96.9%` exact scored digit pairs).
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 ## 1. Archival Witness and Historical Context
 
 Recorded in `Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), I.301.8.660 part 2, PDF pp. 55,61` (`I_301_8_660_2.pdf`, PDF pp. `55,61`; witness crops: `archive scans (not redistributed): page_055_dispatch.jpg`, `archive scans (not redistributed): page_061_dispatch.jpg`):

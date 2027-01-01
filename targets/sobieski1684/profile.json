@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "1684",
-   "read": "read in part",
+   "read": "not read",
    "shelfmark": "Helcel, Listy Jana Sobieskiego (1860), no. 172, pp. 428-429",
    "date": "4 September 1684",
    "year": 1684,
@@ -171,10 +171,11 @@
    "kind": "verification",
    "what": "Review: the values applied by script; numbers compared with the text of Helcel’s edition.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now decoded, not read; class read in part -> not read. No word was read or counted again.", "result": "partial"}
  ],
  "outcome": {
-  "class": "read in part",
+  "class": "not read",
   "key": "partial",
   "method": "key recovered from ciphertext-only",
   "method_basis": "Values fitted to the sense of two short passages of 1684.",
@@ -234,7 +235,7 @@
    {
     "doc": "1684",
     "label": "4 September 1684",
-    "state": "read in part",
+    "state": "decoded, not read",
     "language": "fr",
     "transcription": "transcription.tsv",
     "decryption": "decryption.txt",

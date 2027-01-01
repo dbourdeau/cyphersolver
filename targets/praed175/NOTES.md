@@ -2,6 +2,8 @@
 
 Status: 88 of 96 enciphered pharmacological words exact from the manuscript's own f. 14r key sheet (91.7%; 83 of 96, 86.5%, from the image alone before settling five doubtful signs in context), 93 of 96 (96.9%) confirmed by key or contemporary red rubricator gloss, and 94 of 96 (97.9%) identified including one unglossed single-letter slip. Key supplied on f. 14r; 64 of the 96 words are unglossed in the manuscript; no earlier modern reading found.
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 ## Source and prior work
 
 - **Manuscript:** Frankfurt am Main, Universitätsbibliothek Johann Christian Senckenberg, Ms. Praed. 175, f. 14r (key sheet) and ff. 22r–30v (18 pages of Latin recipes excerpted from Pseudo-Mesue's *Antidotarium*). Open IIIF manifest `https://sammlungen.ub.uni-frankfurt.de/i3f/v20/4540766/manifest` (`urn:nbn:de:hebis:30:2-44122`), scanned at 1500 px width.

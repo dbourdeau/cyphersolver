@@ -1,5 +1,7 @@
 # Francesco de' Cattanei (Rome) to Gianfrancesco Gonzaga, 13 and 21 February 1430 (DECODE R1854 images 4-5)
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 Read 22 Sept 2026 (key recovered from the ciphertext alone). Split on 14 Oct 2026 from `targets/r1854/` under the
 one-key rule (George Lasry, 14 Oct 2026): DECODE R1854 holds four letters to Gianfrancesco Gonzaga in four ciphers.
 This entry is Cattanei's two letters, one key (image 5 is the verso of the 21 Feb letter, photographed upside down).

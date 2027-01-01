@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "thompson-13oct1864",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "National Archives (Washington), RG 153, Microfilm Publication M599, roll 15, images 328-333 (cipher, six sheets) and 327 (clear text of the end); Exhibit 60",
    "date": "13 Oct 1864",
    "year": 1864,
@@ -188,7 +188,8 @@
    "kind": "literature search",
    "what": "Pitman, Poore vols. 1-2, Peterson, Bates, Plum and the full-text search of the Internet Archive searched for the words of sheets 1-4: only the last part was found in print.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class stays read in part. No word was read or counted again.", "result": "partial"}
  ],
  "outcome": {"validation": {"date": "2026-12-24", "verdict": "not applicable", "notes": "Each cipher sign is a letter with its own number, 26 letters by 26 numbers over about 1,300 signs, so no sign has enough repeats for the letter-model test. The held-out test in decode.py --test stands instead: 146 of 191 words not used for the key come out exactly, at most 5 with 1,000 random keys."}, 
   "class": "read in part",
@@ -241,7 +242,7 @@
     "reading": "reading.md",
     "contemporary": "work/known_clear.txt",
     "language": "en",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.839,
     "cipher_words": 279,
     "holes": 45,

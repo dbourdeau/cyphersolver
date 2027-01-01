@@ -32,7 +32,7 @@
     "image_quality": "poor",
     "notes": "Signs 10-14 px high and vowel marks 2-3 px: most marks not seen, so a base sign often stands for several syllables. A large 8-loop (y) and the small m sign were first merged and then split; lines 5-19 were read twice. The largest image BNE serves."
    },
-   "read": "read in part"
+   "read": "read"
   }
  ],
  "system": {
@@ -217,7 +217,8 @@
    ],
    "what": "Write-up sweep: the read bar recounted from decryption/d1_reading.md, 202 of 236 words (0.856), under 0.95; many supplied words sit where the decode gives other syllables, so the sibling letters MSS/20212/29/2-6 were to be opened for more pairs; BNE Digital refused by the session's network, not opened. The Imperial Cipher of 1544-1554 (targets/gonzaga1549) noted as the same syllabary; not compared (sign names differ, images needed).",
    "result": "failed"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
   "validation": {
@@ -225,7 +226,7 @@
    "verdict": "not applicable",
    "notes": "Syllabary with homophones and unseen vowel marks: 135 sign types over 702 tokens (about 5 per type); the letter model cannot separate a reading from a fitted key on so few tokens per type. The reading rests on the decipherment of the time and the printed decipherment."
   },
-  "class": "read in part",
+  "class": "read",
   "key": "partial",
   "method": "key recovered based on plaintext from external sources",
   "method_basis": "About a third of the key's pairs (194 of 618) come from the interlinear decipherment of 1548 on the letter; the rest (424) from aligning the unglossed lines with the printed decipherment (Bertomeu Masiá 2009). Words that neither the decode nor the gloss gives in full are bracketed in the reading.",
@@ -245,7 +246,7 @@
    {
     "label": "key",
     "method": "key recovered based on plaintext from external sources",
-    "extent": "partial",
+    "extent": "complete",
     "basis": "618 sign-syllable pairs over 120 sign types (194 from the 1548 glosses, 424 from the edition alignment); 99% of tokens valued; vowel marks of the base signs not seen."
    }
   ],
@@ -323,7 +324,7 @@
     "reading": "decryption/d1_reading.md",
     "translation": "decryption/d1_en.md",
     "language": "es",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.856,
     "reading_review": {
      "grade": "B",

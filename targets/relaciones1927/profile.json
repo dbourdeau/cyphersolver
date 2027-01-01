@@ -73,7 +73,7 @@
   },
   {
    "id": "cfce-2148-p01",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "FAPECFT, Archivo Plutarco Elías Calles, \"Elías, Arturo M. (1926-1927)\", El Colegio de México MX CM_CFCE_0020_2148, PDF p. 1",
    "date": "3 May 1927",
    "year": 1927,
@@ -218,7 +218,8 @@
    ],
    "what": "Maintainers' review: decode.py gives the printed lines for all 385 letters. Scans not opened.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class stays read in part. No word was read or counted again.", "result": "partial"}
  ],
  "outcome": {
   "validation": {
@@ -328,7 +329,7 @@
     "reading": "readings/cfce-2148-p01.md",
     "translation": "translations/cfce-2148-p01.md",
     "language": "es",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.842,
     "cipher_words": 19,
     "holes": 3,

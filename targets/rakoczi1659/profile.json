@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "f62",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Riksarkivet SE/RA/2119/2119.5/4, item 36, R0003533 frames 61–62",
    "year": 1659,
    "date": "1659-12-30",
@@ -113,7 +113,8 @@
    "kind": "verification",
    "what": "From issue #1465 (Craig Vander Galien, 8 Dec 2026): Szilágyi II (1891), pp. 565–568, confirmed (not 595–598); all 418 groups collated against the print and frame 62, 415 agree, the print's 57, 87, 87 against the scan's 87, 81, 81 at L04, L24, L25. The 11 open words are 5 clerk's slips, 3 single-use code words and 3 single-use letter codes: the print cannot close them. Lead for a second text in the cipher: Izsépy 1992 no. 64 (Mednyánszky to Rákóczi, 6 Nov 1659), not online. Recorded in the maintainer review; the volume was not re-checked here.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
   "validation": {
@@ -146,7 +147,7 @@
    "verdict": "pass",
    "notes": "claimed per-occurrence score -2.086; polyphony 0.0; 8 unread tokens left out; annealer on the real text from random keys reached -2.722"
   },
-  "class": "read in part",
+  "class": "read",
   "key": "partial",
   "method": "key recovered from ciphertext-only",
   "method_basis": "The 1644 clavis covered 332 of 418 groups and yielded no Latin. Simulated annealing on 299 training groups, scored against Latin five-grams, recovered the alphabet without a crib. An initial fit collapsed onto common letters. Adding a letter-frequency penalty produced readable Latin in one of 16 restarts. An internal held-out test applied the frozen training key to six stretches (119 groups, 114 scored letters). The score was −2.644 per letter. None of 1,999 draws in each of four controls reached it. This test had no entry in freeze registry #1023. Subsequent fitting on the whole paragraph, contextual edits and three changes to printed digits all postdate the test. Integration review of 8 Dec 2026: the key was fitted to the whole paragraph it reads, so the held-out figure (unregistered, the contributor's own record) is the only out-of-sample number and the page says so; the catalogue vetting had found that the Commons codebook facsimile (p. 14 alphabet, p. 11 alphabet) does not produce plaintext here, and the 1644 homophone table differs from this key's, so no existing key was matched.",
@@ -190,7 +191,7 @@
    {
     "doc": "f62",
     "language": "la",
-    "state": "read in part",
+    "state": "read",
     "summary": "Rákóczi reports a change of Cossack leadership and a defeat of Potocki’s Polish army. He has chosen an envoy, whose departure the unsafe road has delayed. Besieging his rival at Sibiu, he asks Charles Gustav for assistance by the previously discussed route or through Silesia. The reported defeat has no secure identification.",
     "read_share": 0.8493150684931506,
     "cipher_words": 73,

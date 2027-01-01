@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "UNM_8370_p52",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "FAPECFT, Fondo Plutarco Elías Calles, inv. 558 (7), fol. 772; UNM item 8370, PDF p. 52",
    "date": "26 February 1932",
    "year": 1932,
@@ -111,10 +111,11 @@
    ],
    "what": "Ran 5,000-trial random-keyword null control (control.py) and mechanical replay (replay.py).",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
   "method_basis": "Periodic IC and frequency analysis recovered keyword ZEL on the War Ministry 27-letter reversed Beaufort table from the ciphertext alone.",
@@ -170,7 +171,7 @@
     "reading": "reading.md",
     "translation": "translation.md",
     "language": "es",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.8214,
     "cipher_words": 28,
     "holes": 5,

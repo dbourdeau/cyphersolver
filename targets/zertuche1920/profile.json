@@ -37,7 +37,7 @@
   },
   {
    "id": "5509",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "FAPECFT, Fondo Álvaro Obregón, inventory 2873, file Z-02, University of New Mexico item 3336, telegram 783, PDF pp. 11–12",
    "date": "1920-07-19",
    "year": 1920,
@@ -149,7 +149,8 @@
    "what": "Compared DTOR (fitted on 5508) with DTOV (fitted on 5509) on every fourth-row sign of both telegrams: DTOR reads three of the four fourth-row signs of 5509 and all of those in 5508; DTOV reads one. Both telegrams are read with DTOR.",
    "result": "worked"
   },
-  {"date": "2026-12-11", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 648 tokens, 74 types, es-modern order 4: reading -2.658 per letter; random keys -7.541 (z 10.4); key annealed onto shuffled ciphertext best -3.524 (mean -3.629, z 11.9); annealer on the real text -3.043. Verdict: pass.", "result": "worked"}
+  {"date": "2026-12-11", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 648 tokens, 74 types, es-modern order 4: reading -2.658 per letter; random keys -7.541 (z 10.4); key annealed onto shuffled ciphertext best -3.524 (mean -3.629, z 11.9); annealer on the real text -3.043. Verdict: pass.", "result": "worked"},
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class stays read in part. No word was read or counted again.", "result": "partial"}
  ],
  "outcome": {"validation": {"date": "2026-12-11", "model": "es-modern", "file": "validation.tsv", "tokens": 648, "types": 74, "tokens_per_type": 8.76, "score": -2.658, "nulls": {"random keys": {"n": 200, "mean": -7.541, "sd": 0.469, "max": -6.234, "z": 10.4, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -3.629, "sd": 0.082, "max": -3.524, "z": 11.9, "p": 0.1429}}, "power": -3.043, "verdict": "pass", "notes": "claimed per-occurrence score -2.658; polyphony 0.0; 1 unread tokens left out; annealer on the real text from random keys reached -3.043"}, 
   "class": "read in part",
@@ -204,7 +205,7 @@
    {
     "doc": "5509",
     "label": "5509 · Juan C. Zertuche → Álvaro Obregón · 1920-07-19",
-    "state": "read in part",
+    "state": "read",
     "reading_review": {
      "grade": "B",
      "by": "PR review of #1883 (AI agent, for the maintainers); not a person",

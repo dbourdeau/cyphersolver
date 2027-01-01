@@ -2,6 +2,8 @@
 
 Status: read in part, open avenues. 50 of 56 cipher words come whole from values found in other papers (89.3%); six words have a piece from the sense.
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 Found, copied and read by Joshua Farrow (warrofua) with Anthropic Claude (issue #4095, 26 Dec 2026, CC BY 4.0).
 
 ## What it is

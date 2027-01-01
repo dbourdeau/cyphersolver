@@ -2,6 +2,8 @@
 
 Status: read in part (3106 of 3159 code words, 98.3%), with a key rebuilt from printed copies. The 95 telegrams with a copy in print are read; the 11 without one stand at 310 of 342 (90.6%).
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 Huntington Library, Thomas T. Eckert Papers, mssEC 18 and mssEC 19 ("Ciphers Sent", Washington telegraph office). Pages: `https://hdl.huntington.org/digital/collection/p16003coll11/id/<item>`; `work/telegram_list.tsv` gives the item of each. 106 ledger entries, 26 December 1864 to 9 March 1865 and one of 19 April 1865. Seven telegrams run over two pages and are two entries each, so there are 99 telegrams. None is in `eckertsent1864` or `eckertsent1865`, which have other telegrams of the same ledgers.
 
 | | entries | code words | given by the key | share |

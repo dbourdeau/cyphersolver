@@ -2,6 +2,8 @@
 
 Status: read in part (round 25 of 8 Dec 2026, after the check on the facsimile: 250 of 272 cipher words read, 0.919; 588=ep from the gloss on the 1777 letter gives *excepté*; the 15 open codes and 5 encipherer's slips have no key material left to try. Written up: docs/borch1778b.html, linked with borch1778, same key.)
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 ## Provenance Disclosure
 Pages `633-634` (`rkps 90, fols. 345r-v`) were previously rendered and transcribed as the H2 sibling test in `borch1778` (Catalogue `#4554`). Because the pages were already viewed there, no retroactive holdout freeze was created for `borch1778b`. No published decipherment of `fols. 345r-v` appears in Kurkowski (2021, *Analecta* XXX/2), AGAD *Miscellanea* t. 24, Noyes (2021, *BJAH* 22), DECODE, or Cryptiana.
 

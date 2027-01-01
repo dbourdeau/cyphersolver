@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "1806-07",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Washington, National Archives, RG 59, Despatches from U.S. Consuls in Tripoli, microfilm M466 roll 2 (NAID 211288115)",
    "date": "10 Sep 1806 - 13 Sep 1807",
    "year": 1807,
@@ -286,10 +286,11 @@
    "kind": "reading",
    "what": "Strict count: 851 of 878 words; 842 from decipherments of the time alone.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
-  "class": "read in part",
+  "class": "read",
   "key": "partial",
   "method": "key recovered based on adjacent plaintext",
   "method_basis": "676 words stand under a decipherment of the time; 166 more are read with the values these give, 9 from two letters enclosed in clear. 34 of the 166 are also decoded in the Madison Papers. Values placed by order and context or taken from the Madison Papers are holes.",
@@ -350,7 +351,7 @@
     "decryption": "decryption_1806-07.txt",
     "reading": "reading_1806-07.md",
     "language": "en",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.915,
     "cipher_words": 117,
     "holes": 10,

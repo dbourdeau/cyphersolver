@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "13020",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.4/9288, PDF pp. 9-10, 19, 21; exp. XI/481.4/10846, PDF pp. 5, 8-11, 18-19",
    "year": 1869,
    "date": "1869-06-18 to 1871-10-08",
@@ -109,10 +109,11 @@
    ],
    "what": "Collated transcription against Brice Dudout's independent copy (1,091/1,097 initial agreement + 6 sheet-verified updates), verified mechanical replay (1,082/1,097 mapped, 1,064 exact, 0.0% unmarked diff), and ran 5,000-trial Spanish trigram permutation control (Z = +9.22, 0/5000).",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
   "first_break": "unpublished prior",
   "method": "read with known key",
@@ -185,7 +186,7 @@
    {
     "doc": "13020",
     "label": "Catalogue 13020 · 1869-06-18 to 1871-10-08 · J. A. G. Cuervo & Col. Carrillo -> Minister of War (8 telegrams)",
-    "state": "read in part",
+    "state": "read",
     "language": "es",
     "transcription": [
      "transcription.txt"

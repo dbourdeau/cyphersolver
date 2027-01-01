@@ -2,6 +2,8 @@
 
 Status: read in part (29 Dec 2026). 38 of 48 cipher words (79.2%). Key state: recovered. Not in the catalogue.
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 A shop advertisement by Fred Baker, bookseller in Rockhampton, with a prize of five shillings for the reader who solves it. It is not a private message. Bryce Adams lists five issues: 31 October and 2, 3, 4 and 5 November 1896 (Trove 213471661, 213470749, 213470883, 213471533, 213472920). Two are copied here.
 
 The two printings correct each other: *books* is right on 3 November and *quantity* on 31 October. Taken together 20 of 24 words are right in one printing or the other.

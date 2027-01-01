@@ -2,6 +2,8 @@
 
 Status: **read in part, open avenues** (strict Cyphersolver 19 Nov 2026 rule: **29/34 sure words = 85.3%** [or **28/33 = 84.8%** in a 33-word split]; with the 3 Δ=0 intra-word slips `フ[ソ]ク`, `[ベ]ムリ`, `ツウ[ベ]ム` emended, **32/34 = 94.1%**, leaving only the 7-unit regiment qualifier `[... 2]` = raw `ダイツウホエ` unresolved). Transcription verified 100% sign by sign on native 3310×4680px PNGs rendered from the JACAR PDF.
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 ## Document
 
 | Field | Value |

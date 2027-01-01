@@ -33,7 +33,7 @@
     "image_quality": "good",
     "notes": "Made here from the four images, then checked line by line against them with the key in hand (five passes). Two rows of page 2 had been blended from two physical lines and one row was a phantom; found by tracking baselines."
    },
-   "read": "read in part"
+   "read": "read"
   }
  ],
  "system": {
@@ -270,7 +270,8 @@
    "kind": "control",
    "what": "Key replay added (replay.py, docs/_replay.py): decode.py's effective key (../r1874/key2.json + key_over.json, minus _open) applied to tx/groups.txt, the clerk's slips replayed as written, against the Reading section of tx/R1862_reading.md as one run; clear passages left out on both sides, the first 13 groups of P2 L22 (the reading's […]) a hole. 502 of 529 reading words are the key's output (94.9%; 1,246 of 1,255 valued groups); the other 25 words differ and all are marked (the 8 slips and the supplied letters of 16 Nov). Four marks did not cover the letter where the key differs and were widened or moved, no letter changed: e[cc]elso, spre[zz]o, segrete[zz]a (the key gives the consonant once) and Sp[agna] (the key gives spla; the l is now marked beside the gap); a dated note added to the reading's header. Now every difference is marked (replay: reproduces). Weak point: the key was rebuilt partly from this letter (key_over.json).",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
   "validation": {
@@ -311,7 +312,7 @@
    "key extended or corrected",
    "sender or date identified"
   ],
-  "class": "read in part",
+  "class": "read",
   "fraction_read": 0.991,
   "grades": {
    "H": 0,
@@ -374,7 +375,7 @@
     "translation": "tx/R1862_en.md",
     "language": "it",
     "read_share": 0.912,
-    "state": "read in part",
+    "state": "read",
     "note": "Read share over cipher words only (16 Nov 2026): tx/R1862_reading.md, everything in the Reading section outside the ⟨ ⟩ clear passages, 545 cipher words, 48 unread: the twelve unvalued word-band codes (two inside words, vo[51708]lari and [5370]i), eighteen [?word] doubtful readings, four words with a letter the cipher does not have (co[n], [a]lcun, cardina[le], [g]loria), the eight words carrying the clerk's one-digit code slips (key_over.json _slips: esprimersi, confidenza, altrove, cosi, Mantova, considerati, piu, preparati; the key is rebuilt here, not the surviving period key, so README's one-digit-slip rule does not apply), and the unread line P2 L22 sized at about 6 words (14 groups at the letter's 2.4 groups per word; an estimate; 0.920 if it is counted as one bare mark). Sp[agnuo]li, Sp[agna] and Spa[gna] expand the clerk's abbreviation sp written in the cipher and count as read; the closing ellipsis is the end of the cipher, not a hole. Recorded 0.953 before (whole reading, clear passages included)."
    }
   ],

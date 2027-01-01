@@ -2,6 +2,8 @@
 
 Status: in progress. The round 33 review counted 115 of 142 cipher words. The 13 December revision gives 116 of 142 (81.7%). The original partial key was recovered from the ciphertext across both faces. A subsequent frozen test of a fresh recto-only fit missed both validation criteria (see below). Contributed by @minimumnz with OpenAI Codex (PR #1671, claim #1670).
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 **Catalogue 4375. Work in progress.** The royal treasurer describes the passage from Hispaniola to Cape Honduras. He and the factor took a vessel for *quinientos e veinte pesos de oro*. He recalls the danger of the voyage, names the port of Trujillo, and says the governor had left two months earlier with seventy men on horseback. The later passage names León and Granada. A subsequent clause mentions the death of Hernández. Several words in that passage still depend on reconstruction.
 
 The [joint comparison](CHECKS.md) tests repeated signs without importing key values. The price alone favors 520 over the tested forms of 530. The final letter of Granada locates the extra capacity sign under either numeral. A [search on the independent verso labels](CHECKS.md#12-december-2026--finding-the-towns-without-their-boundaries) recovers the two names without supplying their lengths or the value of 3. The [town clue at 438](CHECKS.md#12-december-2026--can-the-town-passage-distinguish-fifteen-from-twenty) favors fifteen if the capacity initial belongs to the [same sign family](CHECKS.md#12-december-2026--does-186-actually-resemble-the-plume-at-438).

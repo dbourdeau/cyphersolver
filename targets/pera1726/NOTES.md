@@ -4,6 +4,8 @@ Status: in progress. The July supplement has a **clear draft of the time on the 
 73 of its 94 cipher words (0.777) are sure, that is, given by texts of the time; 9 are probable (82 of 94, 0.872, with them), 6 are guesses from one context, 6 are open. No write-up page yet.
 Over both letters 101 of 122 words are sure (0.828), but 28 of these are the July supplement, given in full by its draft.
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 | Letter | groups | words | sure | probable | guessed once | open |
 |---|---|---|---|---|---|---|
 | 15 July 1726 (supplement, media 45-46), read before the draft was used | 59 | 28 | 17 | 5 | 5 | 1 |

@@ -1,5 +1,7 @@
 # Roberto Núñez to José Y. Limantour, Mexico 26 Aug 1899: word-code telegram (catalogue 1461, part)
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 Read in part by the strict count (111 of 119 words = 93.3%, 12 Nov 2026), through a contemporary translation filed under
 other numbers; the contributor's own figure was 97% of the 114 telegram units, class read. Written up on the site
 (nunez1899.html) at the integration of PR #464.

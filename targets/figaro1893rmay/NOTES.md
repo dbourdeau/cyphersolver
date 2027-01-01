@@ -1,5 +1,7 @@
 # R. and May in Le Figaro, 11–15 May 1893
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 Five numbered notices in the personal column of *Le Figaro* are written in F.-J. Sittler's *Dictionnaire abréviatif chiffré*, a printed telegraph code of 100 alphabetical tables with 100 rows each. The correspondents numbered the first table **26**. R. writes to May on 11–14 May. On 15 May M. answers in English and French: **"Dearest friend, votre correspondance de ce matin gave me much pleasure."** All 160 code groups land on printed entries. 137 of the 144 printed cipher words read as sense, and seven are kept as doubtful.
 
 | Source gallica.bnf.fr / Bibliothèque nationale de France | Print and reading |

@@ -7,6 +7,8 @@ of 6,013 cipher words, nomenclator symbols not counted. Key: simple substitution
 decipherment of the time over img 132, checked on the clear of the time img 112 and tested once on held-out lines (img 145).
 Five letters are in the volume twice in cipher and agree with their copies; three have a clear of the time (L01, L18, L25) and L27 a full gloss.
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 Contributed by Brice Dudout (Europe chiffrée), with Claude Opus 5.5 agents (key check, measurement, transcription in seven batches,
 reading, write-up). Catalogue entry **2520** (TKUA sweep of 11 Nov 2026), whose note already gave most letter values.
 

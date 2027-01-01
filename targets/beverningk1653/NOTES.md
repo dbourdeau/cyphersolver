@@ -2,6 +2,8 @@
 
 Status: read in part. 16 of 19 cipher words come whole from the attested key (84%). The three others have one wrong number each in the print and are marked.
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 Contributed by warrofua (issue #3730; CC BY 4.0 by the statement in issues #3719 and #3726, 25 Dec 2026).
 
 ## What it is

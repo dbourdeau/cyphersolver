@@ -2,6 +2,8 @@
 
 Status: read in part. 171 of 187 cipher words come straight from the key (91.4%). The French enclosure is read in full. In the Dutch letter the open places are cut off by the binding or are capitals for names.
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 ## Documents
 
 BnF, Français 15955. [Scan](https://gallica.bnf.fr/ark:/12148/btv1b9061220q/f319.item).

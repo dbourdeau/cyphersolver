@@ -2,6 +2,8 @@
 
 Status: no write-up (one of the SWET radiograms; see targets/swet1921). Before 25 Dec 2026: read in part (strict unbracketed cipher-word share `104 / 111 = 93.69%`; `docs/_replay.py --check` reproduces with `0.0%` unmarked differences, `457 / 463 = 98.7%` exact scored digit pairs, using Craig Vander Galien's unchanged frozen `targets/swet1921/key.tsv` table and novel `29`-column SWET Order `042` permutation `[8, 12, 20, 7, 1, 13, 18, 22, 2, 16, 24, 27, 5, 17, 15, 23, 3, 11, 0, 4, 10, 14, 21, 26, 9, 19, 25, 28, 6]`).
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 ## 1. Archival Witness and Historical Context
 
 Recorded in `NARA RG 59, Central Decimal File 1910–29, 861.00, microfilm M316 roll 44, frame 0188 (RG 64 digital copy), Funkspruch Nr 681` (https://catalog.archives.gov/medialz/dc-metro/rg-064/530216169/M316/M316-044/M316-044-0188.jpg; archive scans not redistributed):

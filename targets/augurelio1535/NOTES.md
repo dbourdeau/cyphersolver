@@ -2,6 +2,8 @@
 
 Status: read (96.6% of plaintext words, measured; second pass 22 Sept 2026 read image P6 = f.235r and corrected the date to spring 1533)
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 The folder name keeps the first pass's '1535'; the letter is of late April-May 1533 (see "Second pass" below).
 
 Catalogue entry 164, "Augurellio to ...". BayHStA Kurbayern Äußeres Archiv 4591 ff. 232-235, DECODE R9407,

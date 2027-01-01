@@ -9,6 +9,8 @@ The dispatch reports no Spanish offer, French plan or negotiation. *Texas* is a 
 identification of the territory between Louisiana and the disputed *Mexique*. It is absent from
 this passage.
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 ## Sources and extent
 
 France, Archives du ministère des Affaires étrangères, 340PO/A/144, 26 January 1820.

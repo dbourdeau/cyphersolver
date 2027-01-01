@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "an-aebi133-f119-135",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Archives nationales (Pierrefitte), AE/B/I/133 (Correspondance consulaire, Alger, 1767-1769), ff. 119r-135r (catalogue 540); same bundle: f. 136r (enciphered état des donatives secrètes) and f. 137r (its plaintext), not used here",
    "date": "30 December 1767",
    "year": 1767,
@@ -119,10 +119,11 @@
    "kind": "reading",
    "what": "Recount with full code values and the letter cuts of the transcription (after Joshua Farrow, issue #5523; own script, supplement_2026-12-30/recount.py). A word counts only if its groups give it letter for letter with settled values: 190 words added, 53 counted before taken out. 542 = nos, not chaque. 1,439 of 1,627 (88.4%). French text with holes and an English translation written.",
    "result": "partial"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
-  "class": "read in part",
+  "class": "read",
   "method": "read with known key",
   "method_basis": "sartine1775 key (values from decipherments of the time) merged with a key built independently on this letter. The values from the time alone cover 2,442 of 2,837 groups and beat 500 of 500 shuffled keys.",
   "verification": [
@@ -159,7 +160,7 @@
     "decryption": "supplement_2026-12-30/words_recount.tsv",
     "reading": "supplement_2026-12-30/reading_fr.md",
     "language": "fr",
-    "state": "read in part",
+    "state": "read",
     "note": "Strict recount of 30 Dec 2026: 1,439 of 1,627 cipher words (88.4%); holes: 118 letters differ, 48 probable values, 16 groups without a value, 5 digits in doubt, 1 other. On 21 Dec 2026: 1,302 of 1,629 (79.9%).",
     "summary": "Vallière reports the long negotiation with the dey of Algiers over the new form of the French Admiralty passports (congés), the secret donatives it cost, the English precedent of Cleveland and the English passports, and the rumour of a truce between Spain and Morocco.",
     "translation": "supplement_2026-12-30/reading_en.md",

@@ -5,7 +5,7 @@
   "documents": [
     {
       "id": "681",
-      "read": "read in part",
+      "read": "not read",
       "shelfmark": "CAW-WBH, NDWP Division II, I.301.8.664/3, PDF pp. 72–73, 70–71 and 86 then 85, radio 681, Lwów 1647, 1696/ch",
       "date": "16 December 1921, 06.00",
       "year": 1921,
@@ -132,10 +132,11 @@
       "kind": "literature search",
       "what": "George Lasry's requests of 31 December 2026 (research/ww1ciphers_lasry_2026-12-31/requests.md): 2 record(s) of this target copied into ww1ciphers_lasry.md with their credit lines and measured against our own decryption where we have one.",
       "result": "worked"
-    }
+    },
+    {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now decoded, not read; class read in part -> not read. No word was read or counted again.", "result": "partial"}
   ],
   "outcome": {
-    "class": "read in part",
+    "class": "not read",
     "key": "partial",
     "key_file": "key.tsv",
     "method": "key recovered based on adjacent plaintext",
@@ -210,7 +211,7 @@
         "doc": "681",
         "label": "681 · RAK to 6 PB · 16 December 1921",
         "language": "ru",
-        "state": "read in part",
+        "state": "decoded, not read",
         "transcription": "681.txt",
         "decryption": "681-raw.tsv",
         "reading": "681-ru.md",

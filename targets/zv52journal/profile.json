@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "1900-08-04",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "BnF JOD-220, Le Journal (Paris), 4 August 1900, Z. V. 52., p. 8 (bpt6k7623224f)",
    "date": "4 August 1900",
    "year": 1900,
@@ -33,7 +33,7 @@
   },
   {
    "id": "1901-05-07",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "BnF JOD-220, Le Journal (Paris), 7 May 1901, Z. V. 52., p. 6 (bpt6k76287966)",
    "date": "7 May 1901",
    "year": 1901,
@@ -61,7 +61,7 @@
   },
   {
    "id": "1901-09-22",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "BnF JOD-220, Le Journal (Paris), 22 September 1901, Z. V. 52., p. 6 (bpt6k7624198q)",
    "date": "22 September 1901",
    "year": 1901,
@@ -145,10 +145,11 @@
    "kind": "verification",
    "what": "Key run by script, signs compared with the scan; 65 of 79 words.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 3 texts now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
   "method_basis": "Key found on the notices alone.",
@@ -213,7 +214,7 @@
     "decryption": "decryption.txt",
     "reading": "reading.md",
     "translation": "translation.md",
-    "state": "read in part",
+    "state": "read",
     "language": "fr",
     "cipher_words": 43,
     "holes": 8,
@@ -234,7 +235,7 @@
     "decryption": "decryption.txt",
     "reading": "reading.md",
     "translation": "translation.md",
-    "state": "read in part",
+    "state": "read",
     "language": "fr",
     "cipher_words": 13,
     "holes": 3,
@@ -255,7 +256,7 @@
     "decryption": "decryption.txt",
     "reading": "reading.md",
     "translation": "translation.md",
-    "state": "read in part",
+    "state": "read",
     "language": "fr",
     "cipher_words": 23,
     "holes": 3,

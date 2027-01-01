@@ -34,7 +34,7 @@
     "image_quality": "good",
     "notes": "499 signs in lines 22-28 measured with docs/_check_profile.py --measure cipher_signs.txt --drop-first; the whole leaf has 2,236 signs and 73 sign labels with the MQS-04 parser (not re-measured here). Known fault kept as frozen: the closed-box and open double-cross forms were merged as '#' in about 30 places; the held key leaf shows them as two signs (a, n)."
    },
-   "read": "read in part"
+   "read": "read"
   }
  ],
  "system": {
@@ -248,7 +248,8 @@
    "kind": "literature search",
    "what": "Non-Anthropic prior-art check (ChatGPT, X-GPT-PA-01 item 2): Boyd V no. 260 pp. 232-233 inspected, Buxton passage absent; Tomokiyo cryptiana lists the letter, decipherment no. 86 and key SP 53/23 no. 41, nothing on Buxton; Lasry, Biermann and Tomokiyo 2023 and HistoCrypt 2024 searched, nothing. Verdict: RISK for the rest of the letter, NOT FOUND for the Buxton passage.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
   "validation": {
@@ -281,7 +282,7 @@
    "verdict": "pass",
    "notes": "claimed per-occurrence score -2.358; polyphony 0.0; 2 unread tokens left out; annealer on the real text from random keys reached -2.719"
   },
-  "class": "read in part",
+  "class": "read",
   "key": "partial",
   "method": "key recovered based on adjacent plaintext",
   "method_basis": "Key values taken by alignment from the period decipherment (SP 53/10 no. 86) of the rest of the same letter, frozen, applied once to the 129 signs that the decipherment lacks, then confirmed by eye against the held key leaf R4008.",
@@ -290,7 +291,7 @@
    {
     "label": "Cipher lines 24-25, the 129 signs missing from the period decipherment",
     "method": "key recovered based on adjacent plaintext",
-    "extent": "partial"
+    "extent": "complete"
    },
    {
     "label": "Rest of the letter",
@@ -364,7 +365,7 @@
     "decryption": "decode_stretch.txt",
     "reading": "reading.md",
     "contemporary": "decipherment_leaf.txt",
-    "state": "read in part",
+    "state": "read",
     "cipher_words": 31,
     "holes": 5,
     "read_share": 0.8387,

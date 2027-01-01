@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "letter",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Paris, Bibliothèque nationale de France, Français 15955, ff. 171r-172r",
    "date": "13 December 1618",
    "year": 1618,
@@ -144,10 +144,11 @@
    "what": "Review: key applied by script, 171 of 187 cipher words exact; copy compared sign by sign with the project’s own.",
    "result": "worked"
   },
-  {"date": "2026-12-28", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 697 tokens, 43 types, nl-1600 order 4: reading -2.597 per letter; random keys -6.277 (z 8.0); key annealed onto shuffled ciphertext best -3.715 (mean -3.749, z 39.4); annealer on the real text -2.765. Verdict: pass.", "result": "worked"}
+  {"date": "2026-12-28", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 697 tokens, 43 types, nl-1600 order 4: reading -2.597 per letter; random keys -6.277 (z 8.0); key annealed onto shuffled ciphertext best -3.715 (mean -3.749, z 39.4); annealer on the real text -2.765. Verdict: pass.", "result": "worked"},
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {"validation": {"date": "2026-12-28", "model": "nl-1600", "file": "validation.tsv", "tokens": 697, "types": 43, "tokens_per_type": 16.21, "score": -2.597, "nulls": {"random keys": {"n": 200, "mean": -6.277, "sd": 0.458, "max": -4.755, "z": 8.0, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -3.749, "sd": 0.029, "max": -3.715, "z": 39.4, "p": 0.1429}}, "power": -2.765, "verdict": "pass", "notes": "claimed per-occurrence score -2.47; polyphony 0.023; 5 unread tokens left out; annealer on the real text from random keys reached -2.765"}, 
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
   "method_basis": "Key worked out from the letter and its clear words; no key sheet and no clear copy.",
@@ -206,7 +207,7 @@
    {
     "doc": "letter",
     "label": "Maurice to Vosbergen, 13 December 1618",
-    "state": "read in part",
+    "state": "read",
     "language": "nl",
     "transcription": "transcription.tsv",
     "decryption": "decryption.txt",

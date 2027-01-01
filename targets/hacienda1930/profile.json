@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "CMLXXV.185.17481",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Mexico City, CEHM-Carso, Fondo CMLXXV (Luis Montes de Oca), CMLXXV.185.17481",
    "date": "27 June 1930",
    "year": 1930,
@@ -565,7 +565,7 @@
   },
   {
    "id": "CMLXXV.198.18484",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Mexico City, CEHM-Carso, Fondo CMLXXV (Luis Montes de Oca), CMLXXV.198.18484",
    "date": "1 December 1930",
    "year": 1930,
@@ -635,7 +635,7 @@
   },
   {
    "id": "CMLXXV.198.18532",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Mexico City, CEHM-Carso, Fondo CMLXXV (Luis Montes de Oca), CMLXXV.198.18532",
    "date": "9 December 1930",
    "year": 1930,
@@ -670,7 +670,7 @@
   },
   {
    "id": "CMLXXV.198.18560",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Mexico City, CEHM-Carso, Fondo CMLXXV (Luis Montes de Oca), CMLXXV.198.18560",
    "date": "13 December 1930",
    "year": 1930,
@@ -705,7 +705,7 @@
   },
   {
    "id": "CMLXXV.198.18561",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Mexico City, CEHM-Carso, Fondo CMLXXV (Luis Montes de Oca), CMLXXV.198.18561",
    "date": "13 December 1930",
    "year": 1930,
@@ -993,7 +993,8 @@
    "what": "Review of PR 3845: 17539, 17581 and 17652 have under 60% exact words and are set to decoded, not read (README Conventions, open avenues); 633 of 719 words over the other 21 cables. The gaps of the June and July cables are now entered as workable, because the same way of reading has not been tried on them.",
    "result": "partial"
   },
-  {"date": "2026-12-29", "kind": "transcription", "what": "Eight July cables copied again from the scans by AI agents for Brice Dudout, before opening the clear copies (PR #5007): strict 341 of 391 cipher words without the two private-code words. The readers knew the shift and the language, so counts and states stay as they are until the differing letters are settled on the scans. Review: four groups of 17582 enlarged on the scan, where the new copy is right and the old one wrong.", "result": "partial"}
+  {"date": "2026-12-29", "kind": "transcription", "what": "Eight July cables copied again from the scans by AI agents for Brice Dudout, before opening the clear copies (PR #5007): strict 341 of 391 cipher words without the two private-code words. The readers knew the shift and the language, so counts and states stay as they are until the differing letters are settled on the scans. Review: four groups of 17582 enlarged on the scan, where the new copy is right and the old one wrong.", "result": "partial"},
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 5 texts now read; class stays read in part. No word was read or counted again.", "result": "partial"}
  ],
  "outcome": {
   "validation": {"date": "2026-12-25", "model": "es-modern", "file": "validation.tsv", "tokens": 6088, "types": 192, "tokens_per_type": 31.71, "score": -2.977, "nulls": {"random keys": {"n": 200, "mean": -7.774, "sd": 0.266, "max": -7.0, "z": 18.0, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -4.33, "sd": 0.038, "max": -4.271, "z": 35.3, "p": 0.1429}}, "power": -3.373, "verdict": "pass", "notes": "claimed per-occurrence score -2.879; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -3.373"},
@@ -1059,7 +1060,7 @@
     "reading": "texts/17481_reading.md",
     "translation": "texts/17481_translation.md",
     "language": "es",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.87,
     "cipher_words": 23,
     "holes": 3,
@@ -1417,7 +1418,7 @@
     "reading": "texts/18484_reading.md",
     "translation": "texts/18484_translation.md",
     "language": "es",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.864,
     "cipher_words": 44,
     "holes": 6,
@@ -1461,7 +1462,7 @@
     "reading": "texts/18532_reading.md",
     "translation": "texts/18532_translation.md",
     "language": "es",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.8,
     "cipher_words": 10,
     "holes": 2,
@@ -1483,7 +1484,7 @@
     "reading": "texts/18560_reading.md",
     "translation": "texts/18560_translation.md",
     "language": "es",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.762,
     "cipher_words": 21,
     "holes": 5,
@@ -1505,7 +1506,7 @@
     "reading": "texts/18561_reading.md",
     "translation": "texts/18561_translation.md",
     "language": "es",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.935,
     "cipher_words": 153,
     "holes": 10,

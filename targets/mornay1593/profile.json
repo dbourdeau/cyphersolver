@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "DuMaurier-1593-06",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Mémoires et correspondance de Duplessis-Mornay (Paris 1824-25) vol. 5 p. 471-475; original not located",
    "date": "mardi [20 juillet] 1593 (printed \"mardi .. juin\"; date per Dudout 2026)",
    "year": 1593,
@@ -35,7 +35,7 @@
   },
   {
    "id": "Serviez-1593-07-06",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Mémoires et correspondance de Duplessis-Mornay (Paris 1824-25) vol. 5 p. 487-488; original not located",
    "date": "6 Jul 1593",
    "year": 1593,
@@ -65,7 +65,7 @@
   },
   {
    "id": "Lomenie-1595-02-24",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Mémoires et correspondance vol. 6 pp. 179-181; original not located",
    "date": "24 Feb 1595",
    "year": 1595,
@@ -94,7 +94,7 @@
   },
   {
    "id": "Duplessis-1597-01",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Mémoires et correspondance vol. 7 pp. 124-126; original not located",
    "date": "18-19 Jan 1597",
    "year": 1597,
@@ -600,7 +600,8 @@
    "kind": "transcription",
    "result": "worked",
    "what": "PR #1195 (Andrew Beling) integrated by decision of Daniel Bourdeau, 3 Dec 2026: beling/transcription/v8_p183.tsv, the vol. 8 p. 183 run (Angers 16 Mar 1598, M16-M19, 6 figure groups in 4 runs), checked against Brice Dudout's blind transcription T12-T15 (same groups, same clear words). The 6 unread groups counted in the denominator (decision by Daniel Bourdeau, 3 Dec 2026): fraction_read 0.465 (257/553) -> 0.460 (257/559); class unchanged. v7v8_figures.tsv (hashed) unchanged."
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 4 texts now read; class stays read in part. No word was read or counted again.", "result": "partial"}
  ],
  "outcome": {
   "class": "read in part",
@@ -699,7 +700,7 @@
     "language": "fr",
     "reading": "beling/reading_1593.md",
     "translation": "beling/translation_1593.md",
-    "state": "read in part",
+    "state": "read",
     "note": "Brice Dudout's key applied to this project's transcription; 93/93 groups read. Word-divided reading and English translation added 12 Nov 2026 (beling/reading_1593.md, translation_1593.md); P1 corrected there to 'estoit ia dressé' (the figures), against 'estoit adressé' in NOTES step 6. 16 Nov 2026: read share over cipher words only 0.931: 27 of the 29 words in the six **bold** passages (P1-P6) of the Du Maurier section of beling/reading_1593.md. The two holes are the two words that use sign 44 (x/y), whose value is probable: Tour[ay]ne and chevaux (the x is unmarked in the reading and the only value that gives a word, but the sign's value is not attested; sure words only, coordinator's decision of 16 Nov 2026). l'arrest counts as read: the figures give 'larest', a spelling of the period, which the reading normalises. The printed clear words around the passages are left out. No read share had been recorded; the whole file, clear text and notes included, scores 0.994, not the measure. Read -> read in part.",
     "reading_review": {
      "grade": "A",
@@ -717,7 +718,7 @@
     "language": "fr",
     "reading": "beling/reading_1593.md",
     "translation": "beling/translation_1593.md",
-    "state": "read in part",
+    "state": "read",
     "note": "Brice Dudout's key applied to this project's transcription; 93/93 groups read. Word-divided reading and English translation added 12 Nov 2026 (beling/reading_1593.md, translation_1593.md); P1 corrected there to 'estoit ia dressé' (the figures), against 'estoit adressé' in NOTES step 6. 16 Nov 2026: read share over cipher words only 0.857: 6 of the 7 words of the two **bold** passages (S1 'le chancelier et Sourdis font l'entreprinse', S2 'trahi') of the Serviez section of beling/reading_1593.md; the printed clear words left out. The hole is l'entreprinse: the figures give 'lenteprinse' with no r and no group missing (NOTES step 6, settled 27 Oct 2026), so the r is a letter supplied where the cipher has nothing (README Conventions; the key is rebuilt, so the slip rule does not apply). The reading prints the normalised spelling unmarked. Read -> read in part.",
     "reading_review": {
      "grade": "A",
@@ -745,7 +746,7 @@
     "reading": "grening/lomenie1595_reading.md",
     "translation": "grening/lomenie1595_reading.md",
     "language": "fr",
-    "state": "read in part",
+    "state": "read",
     "cipher_markup": "**",
     "read_share": 0.943,
     "cipher_words": 35,
@@ -769,7 +770,7 @@
     "reading": "grening/duplessis1597_reading.md",
     "translation": "grening/duplessis1597_reading.md",
     "language": "fr",
-    "state": "read in part",
+    "state": "read",
     "cipher_markup": "**",
     "read_share": 0.9,
     "cipher_words": 30,

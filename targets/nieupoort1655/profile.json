@@ -288,7 +288,7 @@
   },
   {
    "id": "1655-11-12",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "NL-HaNA 3.01.17 inv. 4, scan 0376R (fol. 268); H. Scheurleer, Brieven ... de Wit, Vol. 3 (1724), p. 138",
    "date": "1655-11-12",
    "year": 1655,
@@ -596,7 +596,8 @@
    "what": "Supplement 2026-12-25 (vandergalien): extracted 77/99 letter codes and 100 three-digit codes from 474 glosses on 3600 px scans of inv. 1663–1667 (13 gloss-direct values used in the 10 letters were added from inv. 1665–1667 after the v1 inv. 1663–1664 freeze); applied strictly to 8 new letters of 1655–1659 and 3600 px MS scans of 29 Oct and 19 Nov 1655 (51/69 MS-bare words strictly direct-glossed). Craig Vander Galien checked 1659-01-31 s04 (confirmed 2 -> 290.) by eye, blind; the rest of the figures and readings were checked only by AI models (internal).",
    "result": "worked"
   },
-  {"date": "2026-12-25", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 72 tokens, 44 types, nl-modern order 4: reading -2.83 per letter; random keys -2.937 (z 2.4); key annealed onto shuffled ciphertext best -2.607 (mean -2.678, z -4.0); annealer on the real text -2.684. Verdict: underdetermined.", "result": "partial"}
+  {"date": "2026-12-25", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 72 tokens, 44 types, nl-modern order 4: reading -2.83 per letter; random keys -2.937 (z 2.4); key annealed onto shuffled ciphertext best -2.607 (mean -2.678, z -4.0); annealer on the real text -2.684. Verdict: underdetermined.", "result": "partial"},
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class stays read in part. No word was read or counted again.", "result": "partial"}
  ],
  "outcome": {
   "validation": {"date": "2026-12-25", "model": "nl-modern", "file": "validation.tsv", "tokens": 72, "types": 44, "tokens_per_type": 1.64, "score": -2.83, "nulls": {"random keys": {"n": 200, "mean": -2.937, "sd": 0.045, "max": -2.809, "z": 2.4, "p": 0.0199}, "shuffled refit": {"n": 6, "mean": -2.678, "sd": 0.038, "max": -2.607, "z": -4.0, "p": 1.0}}, "power": -2.684, "verdict": "underdetermined", "notes": "claimed per-occurrence score -2.83; polyphony 0.0; 55 unread tokens left out; annealer on the real text from random keys reached -2.684"},
@@ -796,7 +797,7 @@
     "reading": "supplement_2026-12-25/reading.md",
     "translation": "supplement_2026-12-25/translation.md",
     "language": "nl",
-    "state": "read in part",
+    "state": "read",
     "cipher_markup": "⟦⟧",
     "reading_section": "1655-11-12",
     "cipher_words": 8,

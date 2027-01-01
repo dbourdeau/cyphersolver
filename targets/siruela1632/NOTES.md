@@ -3,6 +3,8 @@
 Status: read in part, open avenues. 253 of 280 cipher words (90.4%); most holes are letters lost in the fold of the book.
 Key state: recovered (22 signs; three values from the sense).
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 Catalogue 11986. Madrid, Biblioteca Nacional de España, Mss/2364, ff. 68r-69r ([scan](https://bnedigital.bne.es/bd/es/viewer?id=4997f916-b1c7-4ba6-b28b-c87d7215a884&page=79), images 79-80): 52 lines of cipher, 1,165 signs. The opening, the ending and a few words inside the cipher are in clear.
 
 [Signs](transcription.txt) · [key](key.tsv) · [script](decode.py) · [key output](decryption.txt) · [Spanish](reading.md) · [English](translation.md)

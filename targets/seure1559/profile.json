@@ -38,7 +38,7 @@
   },
   {
    "id": "naf6638-no5",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "BnF, NAF 6638 (19th-century copy of St Petersburg ms. 110), no. 5, pages 35-43 (Gallica images 47-55), original ff. 12a-14a",
    "date": "early 1559",
    "year": 1559,
@@ -227,10 +227,11 @@
    ],
    "what": "Word check of the clear text against the signs: 951 of 1,197 words given in full, 66 more in another spelling, 64 one letter off, 116 not given.",
    "result": "partial"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
-  "class": "read in part",
+  "class": "read",
   "key": "partial",
   "method": "key recovered based on adjacent plaintext",
   "method_basis": "The clear text of both cipher passages is in the volume (images 41-46; for no. 5, issue #3388). The seure1558 key was known; the values of the copyist's redrawn signs were rebuilt from that clear text. The text of no. 5 is that of the clear copy, checked word by word against the signs. Earlier steps: 9 Dec 2026, transcription and working table; 21 Dec 2026 (kubafracek), key extended from BnF fr. 3151 (key.tsv) after a control test of key_frozen_v1.tsv on f053-f055.",
@@ -244,7 +245,7 @@
    {
     "label": "No. 5, images 47-55",
     "method": "key recovered based on adjacent plaintext",
-    "extent": "partial",
+    "extent": "complete",
     "basis": "clear text on images 41-46; key_from_clear.tsv gives 951 of its 1,197 words in full (0.794). Before that: transcribed 9 Dec 2026, decoded, not read on 21 Dec 2026 (kubafracek, key.tsv)."
    }
   ],
@@ -282,7 +283,7 @@
     "doc": "naf6638-no5",
     "label": "No. 5 cipher letter (f047-f055)",
     "language": "fr",
-    "state": "read in part",
+    "state": "read",
     "reading_review": {"grade": "B", "by": "PR review of #4269 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "The sentences are good sixteenth-century French, because the words are those of the clear text of the time in the same volume. The grade is for that text; the signs alone give 951 of 1,197 words in full, and the reading marks the others. align_key2.py and make_reading.py rerun: same key, decode and counts. Images not compared by this reviewer."},
     "read_share": 0.794,
     "transcription": "transcription2_f047-f055.tsv",

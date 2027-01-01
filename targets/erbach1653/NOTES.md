@@ -1,5 +1,7 @@
 # Erbach-Fürstenau to Ludwig VI, 1654-1670 (HStAD D 4 Nr. 248/3)
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 Catalogue no. 569. Count Georg Ernst zu Erbach (1629-1669) to Landgrave Ludwig VI of Hesse-Darmstadt, 39 letters,
 "z.T. chiffrierte Briefe", alchemical matter (Dr Johann Tack). Hessisches Staatsarchiv Darmstadt, D 4 Nr. 248/3,
 Arcinsys detail id v4503719, DDB item LU6DLFTL56RRNJ4YNHQMGDTPKEJFNC4G. Finding-aid date range 1654-1670.

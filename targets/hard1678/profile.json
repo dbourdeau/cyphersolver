@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "e290-1678-04-22",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Stockholm, Riksarkivet, Ericsbergsarkivet, Autografsamlingen, Svenska kungliga autografer, kronologiskt, SE/RA/720266/01/Vol. 282-302/290 (IIIF A0040371), images 269 (letter) and 270 (address leaf)",
    "date": "1678-04-22",
    "year": 1678,
@@ -116,10 +116,11 @@
    "technique": [
     "key matching"
    ]
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
-  "class": "read in part",
+  "class": "read",
   "first_break": true,
   "key": "recovered",
   "method": "read with known key",
@@ -153,7 +154,7 @@
     "reading": "reading_hard1678.md",
     "translation": "translation_hard1678_en.md",
     "language": "sv",
-    "state": "read in part",
+    "state": "read",
     "clear_markup": "⟨⟩",
     "read_share": 0.85,
     "cipher_words": 40,

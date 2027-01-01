@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "t1",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "FAPECFT, Fondo Álvaro Obregón, UNM Digital Repository fapecft/2768, pp. 28-29",
    "date": "9 October 1920",
    "year": 1920,
@@ -101,10 +101,11 @@
    ],
    "what": "Maintainers' review: output reproduced; lines 1-5 of block 2 agree with the scan; row 1 = F is in the interlinear decipherment of the 6 July 1920 telegram on p. 4 of the same file.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
   "method_basis": "Search over the starting letters of the four rows by the contributor, who states that no clear text was used. Row 1 is also attested by a decipherment of the time on another telegram of the file.",
@@ -162,7 +163,7 @@
     "reading": "texts/t1_reading.md",
     "translation": "texts/t1_translation.md",
     "language": "es",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.833,
     "cipher_words": 36,
     "holes": 6,

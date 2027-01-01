@@ -3,6 +3,8 @@
 Status: in progress. Read in part: 290 of 363 words of the cipher passages are sure (79.9%), with the royal key of 1624-25 (30 Dec 2026).
 Key state: partial. 149 of 175 signs have a value; 26 (27 places) have none.
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 Catalogue 11987. Madrid, Biblioteca Nacional de España, Mss/9373, ff. 235-236v ([scan](https://bnedigital.bne.es/bd/card?oid=0000139724&site=bdh), images 238-240): 57 lines of cipher in a letter otherwise in clear. The library's record names the writer as Carlos Coloma; this was not checked further.
 
 [Signs](transcription.txt) · [key now used](key_k8.tsv) · [script](decode_k8.py) · [key output](decryption_k8.txt) · [division into words](words_k8.txt) · [reading](reading.md) · [English](translation.md)

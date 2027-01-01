@@ -5,7 +5,7 @@
   "documents": [
     {
       "id": "cat8539",
-      "read": "read in part",
+      "read": "read",
       "shelfmark": "Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), I.301.8.665 part 4, PDF pp. 42-43",
       "date": "1920-11-28",
       "year": 1920,
@@ -89,7 +89,8 @@
       "technique": [
         "statistical test"
       ]
-    }
+    },
+    {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
   ],
   "conditions": {
     "prior_solution": {
@@ -112,7 +113,7 @@
     "last_date": "2026-12-23"
   },
   "outcome": {
-    "class": "read in part",
+    "class": "read",
     "key": "partial",
     "key_file": [
       "key.tsv",
@@ -151,7 +152,7 @@
         "reading": "reading.md",
         "translation": "translation.md",
         "language": "Russian",
-        "state": "read in part",
+        "state": "read",
         "reading_review": {"grade": "B", "by": "PR review of #3170 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-25", "note": "Connected Russian on the radio contact with Rostov-on-Don. 12 of 15 words exact, the rest repaired in brackets. Not compared with the scan."},
         "read_share": 0.8,
         "cipher_words": 15,

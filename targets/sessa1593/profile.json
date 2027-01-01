@@ -36,7 +36,7 @@
   },
   {
    "id": "no79",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "BnF fr. 3983 no. 79, f. 162 (canvas 286)",
    "date": "11 de março 1593",
    "year": 1593,
@@ -67,7 +67,7 @@
   },
   {
    "id": "no47",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "BnF fr. 3984 no. 47, f. 108 (ark btv1b9060633d, canvas 198)",
    "date": "30 de junio 1593",
    "year": 1593,
@@ -311,7 +311,8 @@
    "what": "Verify v8: no. 45 running text (no45_reading.md, from sense.tsv's reading column) scored with v2_score.py: 0.50 explicit holes, 0.357 plain, hole rate 0.158; open nomenclature groups in most sentences, no decipherment of the letter. Back to decoded, not read; fraction_read 0.925 -> 0.750. Gap blocker open-codes renamed no-key-material.",
    "result": "failed"
   },
-  {"date": "2026-10-24", "kind": "verification", "what": "Read bar applied per document (v10): 2 of 2 documents marked read measure under 95% of words read as sense (v2_score explicit holes) and are now read in part; read_share recorded for each.", "result": "partial"}
+  {"date": "2026-10-24", "kind": "verification", "what": "Read bar applied per document (v10): 2 of 2 documents marked read measure under 95% of words read as sense (v2_score explicit holes) and are now read in part; read_share recorded for each.", "result": "partial"},
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 2 texts now read; class stays read in part. No word was read or counted again.", "result": "partial"}
  ],
  "outcome": {
   "method": "read with known key",
@@ -415,7 +416,7 @@
      "date": "2026-10-23",
      "note": "v3 check 23 Oct 2026: the sweep scored reading79.md, the older first-pass table (cipher and reading per line; 0.548). The 5 Oct re-transcription's reading column (sense.tsv), joined into running text as no79_reading.md with every unresolved group and every group without a value counted as a hole, scores 0.613 on explicit holes, 0.355 plain (1593 Spanish), hole rate 0.13: just over the bar. The opening, the passage on the election and the passage on Desportes's letter hold; ll. 3-4 (after 'duque de Feria'), l. 9 and ll. 19-21 do not. Rests on the office key (BnF fr. 3995 f. 97) applied to a transcription made here; no contemporary decipherment of no. 79."
     },
-    "state": "read in part",
+    "state": "read",
     "reading": "no79_reading.md",
     "translation": "no79_en.md",
     "read_share": 0.875,
@@ -443,7 +444,7 @@
     "reading": "no47_reading.md",
     "translation": "no47_en.md",
     "read_share": 0.917,
-    "state": "read in part",
+    "state": "read",
     "note": "24 Oct 2026: 91.7% of the words of no47_reading.md read as sense (v2_score explicit holes); coherent sentences but under the 95% read bar, so read in part."
    }
   ],

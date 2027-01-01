@@ -138,6 +138,20 @@ Our count: 22 manuscripts seen as page images = 16 BnF Arabic, Garrett 52B and 4
 - **Leiden Or. 14.482**: Witkam, Inventory vol. 15, p. 223: ff. 115a-116a, notes "on secret alphabets (al-qalam al-mushaggar)", by the copyist of no. 2, whose text ends f. 114b, dated 27 Rabi II 1320 (1902). The 1896 date belongs to no. 1 (another copyist). Not digitized: Leiden Digital Collections (Chrome, search box) gives 0 results for "Or. 14.482"; the control "Or. 14." Arabic finds neighbours such as Or. 14.036, 14.061, 14.100, 14.404. A scan would have to be ordered.
 - **Gotha no. 1373**: not among the 589 items of Gotha's "Orientalia digital" on 30 Nov 2026 (research/sweep_2026-11-30_gotha_arabic). Second look 28 Dec 2026 on dhb.thulb.uni-jena.de (the user cleared the security check): search "Ms. orient. A 1373" gives no results, "1373 orient" only Chart. A 159; the control "Ms. orient. A 2758" gives 1 hit. Not digitized there. Qalamos was down (503), so not checked. A scan would have to be ordered.
 
+## Arabe 5144 and 3883 (found 28 Dec 2026)
+All readings by Claude (a model); no reader of Arabic has checked them. LJS 51 rule, right/left, right to left.
+- **BnF Arabe 5144**, v. 14 left (btv1b100319902): 16 loose first leaves of different books. This leaf is the title page of *Murshid al-labib ila mu'asharat al-habib*, author given as Shams al-Din b. Ahmad Ibn Falita al-katib al-Yamani. No other trees in the volume (all 20 views seen).
+  - Top left, 17 trees: 5/4 1/1 3/1 1/2 2/1 | 1/1 1/2 2/2 1/2 4/1 | 6/2 1/4 5/3 6/4 1/4 | 1/1 6/2 = صاحبه ابو بكر دفتدار (first r of daftardar missing).
+  - Lower left, 5 trees: 5/2 7/1 4/3 1/1 4/4 = عثمان.
+  - Bottom right, 11 trees: 4/3 4/2 4/1 | 5/2 4/3 6/2 1/2 5/1 1/(1) 3/2 3/3 = ملك عمر بساطي. Left branch of the alif not visible; right strokes of the first mim, the kaf and the 'ayn faint. Vowels of Bisati not certain. The left strokes of the lam are smudged (2, possibly 3).
+  - Blind second count (a separate model agent, given no rule and no reading, 28 Dec 2026): all 38 trees of 5144 and 3883 agree, except that it saw no left branch on the alif of Bisati. Unsure of the mim, lam and 'ayn of group 3 and the nun of 'Uthman.
+  - Digits below group 3, explained 30 Dec 2026: right to left 4 3 2 | 7 4 2 | 2 6 1 9 1 = ملك عمر بساطي, the *abjad* values with zeros dropped, the same words as the trees. Ten of 11 digits clear on the enlarged image; the r of 'Umar looks like 2 or 3 (first copied as 3). Read by a model, after the tree reading was known. Clear notes only partly read; one names al-Sayyid Badr al-Din b. Muhammad.
+  - **Very probably the lost first leaf of Arabe 3052.** (1) BnF notice of 3052: first leaf missing. (2) The verso (v. 15) ends with the verses ومن عجب ان يسأل الجود عنكم ... فهو فايح; 3052 f. 1r begins فحينئذ شرعت في تأليفه بأمر مستقر فلاحه; Arabe 3051 v. 3 has the first verse only, then الخ ("etc.") and nearly the same sentence: عند ذلك وشرعت في تأليفه بأمر مستقر فلاحه (its first word, فبدات or فبادرت, not settled). (3) Very similar hand. (4) Colophon of 3052 v. 99: على يد افقر العباد الى الله ابو بكر ابن علي افندي دفتردار المجاور في مدينة سيد الابرار, 1169. The last word of the name had been left out of our earlier note. Not compared: paper, leaf size. The trees were read before the colophon was compared.
+- **BnF Arabe 3883** f. 79r, v. 168 (btv1b52511534x): part 72 of the *Sirat al-mujahidin*. Reader's note scolding the storyteller who owned the book, Friday night, Sha'ban 1076 (Feb-Mar 1666). Five trees 6/1 3/3 3/2 1/1 5/1 = قيطاس, then ابن عبد الله in clear. All counts clear; the words-less-one, mirrored and words-counted-from-the-end rules give no word.
+- The tree scan has now covered 1,096,684 page images.
+- Short web search (three queries, 28 Dec 2026) for the owners and for Arabe 5144: nothing on the trees or the leaf.
+- Now 18 BnF volumes: the 16 above, 3883 and 5144. Counts of manuscripts: see the end of the next section.
+
 ## Eleven more manuscripts (28 Dec 2026)
 Search log, counts and doubts: `research/sweep_2026-12-28_tree_script_turkey/README.md`. All seen as page images by Claude (a model); no reader has checked them.
 - Words in trees (6): Ankara 06 Hk 3655 (89 groups, `counts_06hk3655.tsv`; index check in `targets/ankara3655/`), Millet Ae Manzum 470 f. 87b, Ae Manzum 695 (image 85), McGill Osler 0389/37 (n277), BULAC MS.PERS.93 (not read), BnF Persan 219 ff. 36v-37r.
@@ -150,3 +164,4 @@ Search log, counts and doubts: `research/sweep_2026-12-28_tree_script_turkey/REA
 - **Istanbul University Library TY 3698**, f. 87a: five trees under a heading naming the script. Not read, perhaps a sample; not counted as words.
 - **Çelebioğlu 1998 and Kasā'ī 2008 are now read in full**; notes in the README of the same sweep. Çelebioğlu names eight manuscripts not seen here. Kasā'ī prints four in the National Library of Iran, seen only as small pictures and not counted.
 - **Count now: 35 manuscripts seen, 18 of them with words.** This replaces "33" and "17" above.
+- **With Arabe 5144 and 3883 (section above): 37 manuscripts seen, 20 of them with words.** These are the counts on the page.

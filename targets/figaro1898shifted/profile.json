@@ -5,7 +5,7 @@
   "documents": [
     {
       "id": "6139",
-      "read": "read in part",
+      "read": "not read",
       "shelfmark": "Le Figaro, Paris, 1898-07-02, classified notices, header 2.; Müller crop 18980702-2.jpg",
       "year": 1898,
       "date": "1898-07-02",
@@ -31,7 +31,7 @@
     },
     {
       "id": "6141",
-      "read": "read in part",
+      "read": "not read",
       "shelfmark": "Le Figaro, Paris, 1898-09-17, classified notices, header 5.; Müller crop 18980917.jpg",
       "year": 1898,
       "date": "1898-09-17",
@@ -57,7 +57,7 @@
     },
     {
       "id": "6143",
-      "read": "read in part",
+      "read": "not read",
       "shelfmark": "Le Figaro, Paris, 1898-10-16, classified notices, header 2.; Müller crop 18981016-2.jpg",
       "year": 1898,
       "date": "1898-10-16",
@@ -109,7 +109,7 @@
     },
     {
       "id": "6146",
-      "read": "read in part",
+      "read": "not read",
       "shelfmark": "Le Figaro, Paris, 1899-02-23, classified notices, header 3.; Müller crop 18990223.jpg",
       "year": 1899,
       "date": "1899-02-23",
@@ -206,7 +206,8 @@
       "kind": "verification",
       "what": "Review round 22 (PR #2973, AI agent review): control.py path fixed and the five controls re-run (z = 4.60, 5.61, 5.88, 7.25, 7.83, 0/5,000); prior_solution restored to the author's first record (found before the attempt through issue #2435, not used), which a later revision had changed to \"after reading\"; words left open counted as holes (10 of 33); expansions bracketed in the readings.",
       "result": "worked"
-    }
+    },
+    {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 4 texts now decoded, not read; class stays read in part. No word was read or counted again.", "result": "partial"}
   ],
   "outcome": {
     "class": "read in part",
@@ -259,7 +260,7 @@
         "doc": "6139",
         "reading_review": {"grade": "B", "by": "PR review of #2973 (AI agent, for the maintainers); not a person", "date": "2026-12-22", "note": "Telegraphic; four of six words are expansions, tm is open and there is an unread mark at the right edge."},
         "language": "fr",
-        "state": "read in part",
+        "state": "decoded, not read",
         "summary": "Suffering, waiting, begging, write; [tm, open] madly.",
         "read_share": 0.166667,
         "cipher_words": 6,
@@ -273,7 +274,7 @@
         "doc": "6141",
         "reading_review": {"grade": "B", "by": "PR review of #2973 (AI agent, for the maintainers); not a person", "date": "2026-12-22", "note": "Abbreviated; the sense is clear."},
         "language": "fr",
-        "state": "read in part",
+        "state": "decoded, not read",
         "summary": "Forgetting you torments me; hard to live like this.",
         "read_share": 0.333333,
         "cipher_words": 6,
@@ -287,7 +288,7 @@
         "doc": "6143",
         "reading_review": {"grade": "B", "by": "PR review of #2973 (AI agent, for the maintainers); not a person", "date": "2026-12-22", "note": "Abbreviated; the sense is clear, but fai : t may be fai[re] t[ant] or fai[s]-t[u]."},
         "language": "fr",
-        "state": "read in part",
+        "state": "decoded, not read",
         "summary": "Tell me what is wrong with you to make me suffer so much.",
         "read_share": 0.272727,
         "cipher_words": 11,
@@ -315,7 +316,7 @@
         "doc": "6146",
         "reading_review": {"grade": "B", "by": "PR review of #2973 (AI agent, for the maintainers); not a person", "date": "2026-12-22", "note": "The opening, pleure av[ec] t[oi], makes sense; cherit and sou are left open."},
         "language": "fr",
-        "state": "read in part",
+        "state": "decoded, not read",
         "summary": "Weeping with you, your [cherit] [sou] (right edge cut; left open).",
         "read_share": 0.333333,
         "cipher_words": 6,

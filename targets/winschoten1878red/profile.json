@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "1878-05-01",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Winschoter courant (Winschoten, Groningen), Wednesday 1 May 1878, p. 5, col. 3, Correspondentie (KB Delpher MMRHCG03:163371035:mpeg21:a00016)",
    "year": 1878,
    "date": "1 May 1878",
@@ -153,10 +153,11 @@
    ],
    "what": "Statistical validation (docs/_validate.py): 152 tokens, 24 types, nl-modern order 4: reading -2.602 per letter; random keys -7.113 (z 9.4); key annealed onto shuffled ciphertext best -3.841 (mean -4.093, z 9.8); annealer on the real text -3.320. Verdict: pass.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
   "method_basis": "Standard 26-letter ROT13 recovered directly from the ciphertext via exhaustive search scored by nl-modern order-4 character LM (derive_key.py).",
@@ -230,7 +231,7 @@
     "reading": "reading_1878-05-01.md",
     "translation": "translation_1878-05-01.md",
     "language": "nl",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.85,
     "cipher_words": 20,
     "holes": 3,

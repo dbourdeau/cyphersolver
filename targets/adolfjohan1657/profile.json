@@ -39,7 +39,7 @@
   },
   {
    "id": "R7000017_00293-00294",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Stockholm, Riksarkivet, De la Gardieska samlingen, SE/RA/720222/01/C/I/E 1329, digitized volume R7000017, images 00293–00295 (cipher on 00293–00294)",
    "date": "15/25 April 1658",
    "year": 1658,
@@ -141,10 +141,11 @@
    "what": "Review round 18 (PR #2683, AI agent review): the two cells that differ from kock1655 (27, 109) checked against main's key; verify_replay.py rerun (1114/1114 tokens, ledger 136/144); Escalation lines key-rebuild (n/a) and retry added; grade B reading_review recorded on both texts.",
    "result": "worked"
   },
-  {"date": "2026-12-20", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 1114 tokens, 94 types, de-1640s order 4: reading -2.143 per letter; random keys -6.233 (z 8.8); key annealed onto shuffled ciphertext best -3.434 (mean -3.461, z 34.7); annealer on the real text -2.76. Verdict: pass.", "result": "worked"}
+  {"date": "2026-12-20", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 1114 tokens, 94 types, de-1640s order 4: reading -2.143 per letter; random keys -6.233 (z 8.8); key annealed onto shuffled ciphertext best -3.434 (mean -3.461, z 34.7); annealer on the real text -2.76. Verdict: pass.", "result": "worked"},
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {"validation": {"date": "2026-12-20", "model": "de-1640s", "file": "validation.tsv", "tokens": 1114, "types": 94, "tokens_per_type": 11.85, "score": -2.143, "nulls": {"random keys": {"n": 200, "mean": -6.233, "sd": 0.467, "max": -5.184, "z": 8.8, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -3.461, "sd": 0.038, "max": -3.434, "z": 34.7, "p": 0.1429}}, "power": -2.76, "verdict": "pass", "notes": "claimed per-occurrence score -2.143; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -2.76"}, 
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
   "method": "read with known key",
   "method_basis": "Applied the known Royal Swedish Chancery +37/+28 homophonic table (targets/kock1655/key.tsv and targets/cantersten1648/), confirming 2 directly conflicting cells (27=NULL, 109=NULL vs. kock1655 27=i, 109=ö), active inter-band gap nulls (21–29, 51–59), and 9/9 matrix-rule cells across 1,114 bare tokens; verified in-repository by docs/_validate.py (de-1640s, verdict pass, z = 8.8 random keys, z = 34.7 shuffled refit).",
@@ -202,7 +203,7 @@
     "reading": "reading_marienburg_1658.md",
     "translation": "translation_marienburg_1658.md",
     "language": "de",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.814,
     "cipher_words": 43,
     "holes": 8,

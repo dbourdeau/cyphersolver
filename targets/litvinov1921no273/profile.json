@@ -5,7 +5,7 @@
   "documents": [
     {
       "id": "caw-660-5-p58-59",
-      "read": "read in part",
+      "read": "read",
       "shelfmark": "Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), I.301.8.660 part 5, fols. 617-618 (PDF pp. 58-59)",
       "date": "1921-06-17",
       "year": 1921,
@@ -122,10 +122,11 @@
       "technique": [
         "statistical test"
       ]
-    }
+    },
+    {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
   ],
   "outcome": {
-    "class": "read in part",
+    "class": "read",
     "key": "recovered",
     "method": "read with known key",
     "method_basis": "Uses Craig Vander Galien's frozen targets/swet1921/key.tsv Russian substitution table unchanged (zero cells altered) together with the 22-column Order 091 permutation recovered from the 482-digit payload; classified 'read in part' under the strict 95% literal-word rule because single-digit wireless slips affect 13 words (48/61 exact words = 78.69%, 228/241 exact pairs = 94.61%, 0.0% unmarked differences).",
@@ -202,7 +203,7 @@
         "reading": "reading.md",
         "translation": "translation.md",
         "language": "ru",
-        "state": "read in part",
+        "state": "read",
         "read_share": 0.786885,
         "cipher_words": 61,
         "holes": 13,

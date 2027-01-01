@@ -1,5 +1,7 @@
 # Courland Masonic correspondence for Duke Karl, 1786 and 1790-1791: two French letters in the key "No 2 Clée pour Déchiffrer" (Riksarkivet K 376)
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 Stockholm, Riksarkivet, *Kungliga arkiv, Hertig Karl d.y.*, SE/RA/710003/03/010/K 376 (image series A0073771, Public
 Domain Mark), images 00018-00036, wrapped by G. A. Reuterholm as "N:o 68. Den Hemliga Correspondencen med de Curländska
 F. Bröderne, angående Hertig Carls Election til Hertig därsammastädes" (his transcription):

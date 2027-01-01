@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "clm28642",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Munich, Bayerische Staatsbibliothek, Clm 28642, f. Xr (lines 1-19)",
    "year": 1350,
    "date": "14th century",
@@ -107,10 +107,11 @@
    ],
    "what": "Statistical validation (docs/_validate.py): 193 read tokens, 28 types, la-letters: reading -2.153; random keys -6.093 (z 7.8, p 0.005); shuffled refit -3.190 (z 15.4); annealer power -2.792. Verdict: pass. Fixed-plain 10-sign permutation control (control.py, n = 2000, clear letters held fixed): real -2.1526, null mean -4.7985, sd 0.5044, max -3.0521, z = 5.25, 0/2000 exceedances.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
   "method_basis": "All 10 geometric signs were derived directly from the 33 enciphered words on f. Xr without any key sheet or contemporary decipherment; every sign is confirmed by at least two distinct Latin words.",
@@ -168,7 +169,7 @@
     "reading": "reading.md",
     "translation": "translation.md",
     "language": "la",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.879,
     "cipher_words": 33,
     "holes": 4,

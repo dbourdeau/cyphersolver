@@ -3,6 +3,8 @@
 Status: read in part. 57 of 61 cipher words (93.4%); 54 of the 61 have their reading written above them in the manuscript.
 Key state: not applicable (the key stands on f. 94r of the volume).
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 Not in the catalogue. Found and read by Tarruck Wheeler with Claude Opus 5.6 (issue #4646, 28 Dec 2026).
 
 Universitätsbibliothek Kassel, 4° Ms. chem. 59 ([ORKA, f. 75r](https://orka.bibliothek.uni-kassel.de/viewer/image/1322646825019/155/), [key, f. 94r](https://orka.bibliothek.uni-kassel.de/viewer/image/1322646825019/195/)). The recipes are Ortolph Marold's, given to Landgrave Wilhelm IV of Hesse-Kassel, mostly in Latin.

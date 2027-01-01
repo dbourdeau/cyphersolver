@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "bowdoin1806",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Library of Congress, Thomas Jefferson Papers, series 1, item mtj1.036_0745_0752 (folio stamps 29430-29432), images 0748-0751",
    "date": "22 Aug 1806",
    "year": 1806,
@@ -150,10 +150,11 @@
    ],
    "what": "All 15 occurrences compared with groups.tsv: the 53 numbers agree; the line labels for 0749-0751 were off and were recounted on the LoC images 0749, 0750 and 0751 (0749 B lines 12 and 15; 0750 B 12, C 15-16, B 17, A 21-22; 0751 B 11 and 18) and corrected in groups.tsv, reading.md, decryption.txt, letterbook.tsv and NOTES (issue #2359, Craig Vander Galien, an AI-assisted check by his own account; not counted as a second human reader).",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
   "method": "read after matching with key from external sources",
   "method_basis": "The State Department code sheet (WE028, NARA M97 roll 13), not identified on this letter, was found by Andrew Beling to give the three groups as Lord Lau(der)dale, his Lordship and Lord Yarmouth, the British negotiators in Paris in August 1806; Erving's 1807 remark that Bowdoin probably used Mr. Monroe's cypher pointed to it.",
@@ -218,7 +219,7 @@
     "decryption": "decryption.txt",
     "reading": "reading.md",
     "language": "en",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.9,
     "cipher_words": 30,
     "holes": 3,

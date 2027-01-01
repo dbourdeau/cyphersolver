@@ -2,6 +2,8 @@
 
 Status: read in part (Brice Dudout, 9 Nov 2026; 32 words: 25 certain, 4 probable, 2 restored at the binding edge, 1 unresolved; 25/32 = 78.1% sure words, the read bar of 95% not met; 29/32 = 90.6% with the probable words; key recovered from the cipher, partial on its held-out test, 0.625 vs best of 200 shuffled keys 0.3125). New text.
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 Contributed by Brice Dudout (L'Europe chiffrée), with Claude Opus 5.5 agents. Source: **Landesarchiv Thüringen - Staatsarchiv
 Altenburg, Schönbergische Sammlung (1-99-0023), Nr. 107 ("Acta Reiffenbergica")**; digitisation **ThULB Jena**
 (urn:nbn:de:urmel-stat-262972), licence **CC BY 3.0** (https://staatsarchive.thulb.uni-jena.de/receive/stat_file_00004364,

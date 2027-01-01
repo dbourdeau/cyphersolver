@@ -2,6 +2,8 @@
 
 Status: read in part (13 of 16 words, 81.2%; line 1 probable, three words of it open); key recovered from ciphertext-only.
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 Karlsruhe, Badische Landesbibliothek, Cod. Lichtenthal 77, f. 246v. BLB scan, https://digital.blb-karlsruhe.de/download/webcache/1000/1248267.
 
 Under a proverb in clear stand two coded lines. The second asks God's mercy "from house to house"; the first, in invented signs, is probably *du liebest mir und dir ein ander*, "you are dear to me, and to you another".

@@ -30,7 +30,7 @@
     "image_quality": "fair",
     "notes": "Two blind transcriptions by AI agents (Claude Opus 5.5): A by the main agent, B by a blind helper; 683 of 768 sign positions agree (88.9%, the helper's K read as L); differences settled on the image (transcription/SETTLEMENT.md, v1). v2 splits the tall sign into three by the helper's blind shape classes and writes two two-stroke signs as one (W, H) after the registered tests (scripts/make_v2.py). Count by scripts/common446.py load_words_v2 (727 signs, 141 cipher words), not by docs/_check_profile.py --measure, which does not read this notation. Show-through from the verso is heavy."
    },
-   "read": "read in part"
+   "read": "read"
   }
  ],
  "system": {
@@ -152,10 +152,11 @@
    "what": "Second look at the merged two-stroke signs W and H on the image and by distribution (U after s 27/27, [n4] after s 9/9): both merges hold.",
    "result": "worked"
   },
-  {"date": "2026-12-12", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 717 tokens, 23 types, pl-1790 order 4: reading -2.362 per letter; random keys -5.693 (z 9.1); key annealed onto shuffled ciphertext best -4.143 (mean -4.234, z 32.7); annealer on the real text -2.362. Verdict: pass.", "result": "worked"}
+  {"date": "2026-12-12", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 717 tokens, 23 types, pl-1790 order 4: reading -2.362 per letter; random keys -5.693 (z 9.1); key annealed onto shuffled ciphertext best -4.143 (mean -4.234, z 32.7); annealer on the real text -2.362. Verdict: pass.", "result": "worked"},
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {"validation": {"date": "2026-12-12", "model": "pl-1790", "file": "validation.tsv", "tokens": 717, "types": 23, "tokens_per_type": 31.17, "score": -2.362, "nulls": {"random keys": {"n": 200, "mean": -5.693, "sd": 0.365, "max": -4.866, "z": 9.1, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -4.234, "sd": 0.057, "max": -4.143, "z": 32.7, "p": 0.1429}}, "power": -2.362, "verdict": "pass", "notes": "claimed per-occurrence score -2.362; polyphony 0.0; 16 unread tokens left out; annealer on the real text from random keys reached -2.362"},
-  "class": "read in part",
+  "class": "read",
   "key": "partial",
   "key_file": "key/key_posttest.json",
   "method": "key recovered from ciphertext-only",
@@ -191,7 +192,7 @@
     "reading": "reading/READING.pl.md",
     "translation": "reading/READING.en.md",
     "language": "pl",
-    "state": "read in part",
+    "state": "read",
     "reading_review": {
       "grade": "B",
       "by": "PR review of #1967 (AI agent, for the maintainers); not a person",

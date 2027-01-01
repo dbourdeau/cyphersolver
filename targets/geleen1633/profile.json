@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "bsb-clm10406-206",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Munich, BSB, Clm 10406, no. 206 (Collectio Camerariana 56), fols. 184r-185v",
    "date": "22 October 1633",
    "year": 1633,
@@ -134,10 +134,11 @@
    ],
    "what": "Issue #2382: first six cipher-bearing lines of fol. 184r (172 pairs) compared with the frozen transcription and key; no key value changes; six digit proposals (P1.2 pair count, P1.4 35, P1.5 three places, P1.6 clear text and last run). Crops of P1.2 and P1.4 on the MDZ view 653 (15 Dec 2026, one AI reader) too small to settle the digits. Held as proposals; the frozen transcription, reading, key and counts unchanged (issue #2382, Craig Vander Galien, an AI-assisted check by his own account; not counted as a second human reader)",
    "result": "partial"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
   "method_basis": "Simple substitution of two-digit numbers inside German clear text; key by annealing on the letter minus five held-out lines, validated on them.",
@@ -209,7 +210,7 @@
     "reading": "reading.md",
     "translation": "translation.md",
     "language": "de",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.842,
     "summary": "In the autumn of 1633 the Catholic League had almost no army left in the north. Hildesheim was besieged by the troops of Brunswick-Lüneburg, allies of the Swedes; Kniphausen and Melander’s Hessians held the County of Mark. The Archbishop-Elector of Mainz, Anselm Casimir Wambolt von Umstadt, in exile at Cologne, and the Elector of Cologne, Ferdinand of Bavaria, answered Gottfried Huyn von Geleen, the League’s major-general (Generalwachtmeister), on 22 October. The letter, signed in their own hands, is in clear, but everything about troops, money and people is in cipher: about 1,180 two-digit numbers slipped into the sentences. There is no contemporary decipherment on the document. We publish the reading as far as we could take it, gaps included: 84.2% of the cipher words. Most of the rest is lost in the binding of the volume, invisible on the digitised microfilm.",
     "reading_review": {

@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "r5549",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Archivio di Stato di Milano, Carteggio Visconteo-Sforzesco, Potenze sovrane, Cancelleria segreta, Chiavi e cifrari, cart. 1598, no. 75 (DECODE R5549)",
    "year": 1478,
    "date": "1 September 1478",
@@ -68,7 +68,7 @@
   },
   {
    "id": "slip",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Archivio di Stato di Milano, Carteggio Visconteo-Sforzesco, Potenze sovrane, Cancelleria segreta, Chiavi e cifrari, cart. 1598, no. 73, slip pasted under the letter (DECODE R5547)",
    "year": "unknown",
    "date": "undated; the bombards and Palermo place it near the letter of 24 October 1478 on the same leaf",
@@ -194,7 +194,8 @@
    "kind": "key from source",
    "what": "Alphabet rows of the key sheets of cart. 1597 (115) and cart. 1598 (93) looked at on contact sheets: no match seen. A quick look, not a sign-by-sign comparison; about a dozen sideways sheets of cart. 1598 were too small to read.",
    "result": "failed"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 2 texts now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
   "validation": {
@@ -226,7 +227,7 @@
    "power": -2.197,
    "verdict": "pass"
   },
-  "class": "read in part",
+  "class": "read",
   "method": "key recovered from ciphertext-only",
   "method_basis": "Solved from the signs of R5549 with a language model; no key sheet or clear copy.",
   "key": "partial",
@@ -293,7 +294,7 @@
     "translation": "translation.md",
     "language": "it",
     "cipher_markup": "**",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.9,
     "cipher_words": 329,
     "holes": 33,
@@ -337,7 +338,7 @@
     "translation": "translation.md",
     "language": "it",
     "cipher_markup": "**",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.884,
     "cipher_words": 43,
     "holes": 5,

@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "t1",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.5/61, tomo III, PDF pp. 18-20",
    "date": "13 January 1911",
    "year": 1911,
@@ -40,7 +40,7 @@
   },
   {
    "id": "t2",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.5/61, tomo II, PDF pp. 353-354 (folios 464-465)",
    "date": "12 January 1911",
    "year": 1911,
@@ -160,10 +160,11 @@
    "kind": "literature search",
    "what": "George Lasry's requests of 31 December 2026 (research/ww1ciphers_lasry_2026-12-31/requests.md), R013: George Lasry read the telegram of 12 January first, on ww1ciphers.com, 29 December 2026, 02:04 UTC, with Feng-Yi Wang's key (https://www.ww1ciphers.com/m/255); Andrew Beling's reading here followed at 08:54 UTC. George Lasry reads all 42 groups; the count here (26 of 31 words) keeps to figures that fit the key as written.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 2 texts now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
   "method_basis": "10-digit polyphonic alphabetical table recovered from ciphertext and Spanish context.",
@@ -228,7 +229,7 @@
     "reading": "reading.md",
     "translation": "translation.md",
     "language": "es",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.9432,
     "cipher_words": 88,
     "holes": 5,
@@ -250,7 +251,7 @@
     "reading": "beling_t2/reading.md",
     "translation": "beling_t2/translation.md",
     "language": "es",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.8387,
     "cipher_words": 31,
     "holes": 5,

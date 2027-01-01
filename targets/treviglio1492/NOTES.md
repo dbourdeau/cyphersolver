@@ -2,6 +2,8 @@
 
 Status: read in part. Nos. 22 and 23 are read (286 of 298 and 379 of 395 cipher words, 96.0% each); no. 24 has 79 of 84 words (94.0%), just under the bar.
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 Contributed by Jacob Houtrouw (TheLightningCount), with Claude (issue #3755, CC BY 4.0). The photographs are Vestigia's (CC BY-NC-SA 4.0) and are not copied here.
 
 ## The letters

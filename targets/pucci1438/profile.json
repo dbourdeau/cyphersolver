@@ -5,7 +5,7 @@
   "documents": [
     {
       "id": "map44_21",
-      "read": "read in part",
+      "read": "read",
       "shelfmark": "Archivio di Stato di Firenze, Mediceo avanti il Principato, filza XLIV, doc. 21, c. 21r-v",
       "date": "21 Feb 1437/8",
       "year": 1438,
@@ -170,10 +170,11 @@
       "kind": "literature search",
       "what": "DECODE, Tomokiyo, Ross 1910 and the Lasry folders (catalogue vetting of 13 Nov 2026) and a web search: no earlier reading of doc. 21.",
       "result": "worked"
-    }
+    },
+    {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
   ],
   "outcome": {
-    "class": "read in part",
+    "class": "read",
     "key": "partial",
     "method": "key recovered based on adjacent plaintext",
     "method_basis": "No decipherment exists on the sheet or elsewhere. The letter key was fitted to the 27 cipher runs with Italian statistics and the clear text around them, which gives cribs (la platica / 'La pratica della pace', fermi / 'fermo'); a recto key fixed before the verso runs read them unchanged at 45 of 46 positions.",
@@ -244,7 +245,7 @@
         "reading": "reading.md",
         "translation": "reading.md",
         "language": "it",
-        "state": "read in part",
+        "state": "read",
         "read_share": 0.857,
         "cipher_words": 56,
         "holes": 8,

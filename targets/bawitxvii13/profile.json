@@ -32,7 +32,7 @@
     "image_quality": "no images",
     "notes": "Clédat's type. Two small letters above line 5 are not in the count. The wall was not seen."
    },
-   "read": "read in part"
+   "read": "read"
   }
  ],
  "system": {
@@ -139,10 +139,11 @@
    "technique": [
     "plaintext matching"
    ]
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
   "method": "read with known key",
   "method_basis": "The standard reversed-nines key, which Delattre (2023) had named for this inscription, applied to Clédat's print of 1904.",
@@ -179,7 +180,7 @@
     "reading": "reading.txt",
     "translation": "translation.txt",
     "language": "cop",
-    "state": "read in part",
+    "state": "read",
     "cipher_words": 12,
     "holes": 3,
     "read_share": 0.75,

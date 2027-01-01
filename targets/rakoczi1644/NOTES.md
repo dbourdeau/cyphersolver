@@ -2,6 +2,8 @@
 
 Status: read in part (102 of 118 cipher words, 86.4%: 16 holes, under the 0.95 bar; measured 10 Dec 2026 and changed on 23 Dec 2026, when *ordines* closed one hole; the PR called it read). Every gap left has an outside blocker. Two independent readings agree: this folder's (PR #1435) and CraigVG's (issue #1407), see `COMPARISON_issue1407.md`.
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 Contributed by **minimumnz** (https://github.com/minimumnz), 7 December 2026; primary transcription and decryption by an AI session, independently blind-verified on fresh manuscript strips + codebook pages by an independent AI session (see `VERIFY.md`). No human palaeographer checked the text.
 
 ## Document and images

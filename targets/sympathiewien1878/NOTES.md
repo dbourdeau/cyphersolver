@@ -3,6 +3,8 @@
 Status: **read in part**
 Key state: recovered
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 Not in the catalogue. Neues Wiener Tagblatt (Vienna), personal notices, Österreichische Nationalbibliothek, ANNO. No image is kept here.
 
 - 23 May 1878, no. 521, p. 20: [nwg18780523](http://data.onb.ac.at/ANNO/nwg18780523?seite=20); 203 signs; 33 of 37 cipher words (89.2%): read in part

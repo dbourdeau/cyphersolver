@@ -2,6 +2,8 @@
 
 Status: read in part, open avenues (16 read of 20 total cipher words, 80.0%) with Cappelli's sign alphabet rebuilt from the contemporary interlinear decipherment of his letter of 5 May 1494 (MAP XLIX 228), by Andrew Beling with AI agents (PR #1580; filed under `research/cappelli_1494/` and moved here at integration, 9 Dec 2026).
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 Catalogue 2563. One key, one target: Cappelli's own alphabet (not the Milan sheet LXXII 183 of `milan1494`).
 
 ## The document

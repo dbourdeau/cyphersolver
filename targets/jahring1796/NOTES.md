@@ -1,5 +1,7 @@
 # jahring1796: an unsigned cipher note among the letters of Hofrat Jähring, Darmstadt, 1796
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 Contributed by Brice Dudout (dudout), 25 Dec 2026, with Claude agents. Status: in progress (73 of 91 words sure, 80.2%; the full-size scan has not been used).
 
 ## Document

@@ -4,6 +4,8 @@ Status: read in part. 44 of 53 word places (83.0%) by the strict count of the re
 Method: key recovered from ciphertext-only (cribs from the clear words between the numbers).
 Catalogue: 11490.
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 ## The telegrams
 
 Archivo Histórico de la Secretaría de la Defensa Nacional, Fondo Operaciones Militares, exp. XI/481.4/14710. [Scan (PDF)](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_14710.pdf), 118 pages, SHA-256 4641a49a4f3b69031eca78687cac22ed84ced402c53601fec0f92510483eedae. Colonel Miguel Rivera, Durango, to the General Jefe de la 2ª Zona Militar at Chihuahua.

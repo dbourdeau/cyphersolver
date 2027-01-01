@@ -35,7 +35,7 @@
     },
     {
       "id": "1915-B03050087600",
-      "read": "read in part",
+      "read": "read",
       "shelfmark": "Diplomatic Archives of the MOFA of Japan, 1.6.1.4-2-1-2 vol. 1, JACAR B03050087600 (8 Jan - 11 Mar 1915)",
       "date": "17 Feb - 11 Mar 1915",
       "year": 1915,
@@ -64,7 +64,7 @@
     },
     {
       "id": "1915-B03050087700",
-      "read": "read in part",
+      "read": "read",
       "shelfmark": "Diplomatic Archives of the MOFA of Japan, 1.6.1.4-2-1-2 vol. 1, JACAR B03050087700 (Mar 1915 - Feb 1916)",
       "date": "12 Mar - 7 Jul 1915",
       "year": 1915,
@@ -389,7 +389,8 @@
       "what": "Maintainer review of PR #1258 (round 7), Claude (AI agent): the SHA256SUMS of the four rules and five answer files recomputed (all OK); profile check valid; reading check has no hard problem on either target. The counts are the contributor's and were not re-measured from the plates (no image is committed). Judgement kept open: words made sure by plate 150a (bearer, cable, marry, mother, one, take, see on sheets 2-3; 女 on sheet 1) rest on a page whose pre-registered threshold was 12/12 and was lowered after the answers to 11/12 by the contributor himself, and plates 146/146b/146c, which also missed one control, were not integrated earlier; bearer, cable and marry are the u/n/w class of the missed control and are flagged fragile. read_share stays as filed; the class stays read in part.",
       "result": "partial"
     },
-  {"date": "2026-12-14", "kind": "verification", "what": "Issue #2185 (Jason Yao): a scan reading of group 8 of the 9 Mar 1915 telegram, yougenosug (key: heabovecab), and group 12 rmueevojei = iwaoonefor, proposed from the JACAR image; not applied (the transcription of the image stands as checked on 3 Dec 2026) and not checked here; a second reader has to see the image.", "result": "partial"}
+  {"date": "2026-12-14", "kind": "verification", "what": "Issue #2185 (Jason Yao): a scan reading of group 8 of the 9 Mar 1915 telegram, yougenosug (key: heabovecab), and group 12 rmueevojei = iwaoonefor, proposed from the JACAR image; not applied (the transcription of the image stands as checked on 3 Dec 2026) and not checked here; a second reader has to see the image.", "result": "partial"},
+    {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 2 texts now read; class stays read in part. No word was read or counted again.", "result": "partial"}
   ],
   "outcome": {
     "validation": {
@@ -520,7 +521,7 @@
         ],
         "summary": "Sun Yat-sen in Tokyo to Soong Ching-ling ('Laisaosang' / 'Rosamonde') in Shanghai, Japanese Communications Bureau copies: love telegrams, Yung the rival suitor, 'Reply by cipher ... they can get our secrets by guessing'. Readings are Brice Dudout's (contributed); only the 20 and 26 Feb forms were transcribed and re-deciphered here, his transcriptions of the others are not published.",
         "language": "en",
-        "state": "read in part",
+        "state": "read",
         "read_share": 0.763,
         "cipher_words": 266,
         "holes": 63,
@@ -542,7 +543,7 @@
         ],
         "summary": "Sun to Ching-ling about her return by the steamer Korea (12 and 15 Mar), 'Are you forgot me?' (10 Jun), and Ching-ling's 'Lovesick ... in torture. Be merciful. Come or free me forever' (7 Jul). Brice Dudout's readings; only the 7 Jul form was transcribed and re-deciphered here. The 9 Mar 1915 form (frame 0225) is also in this file: ciphertext_9mar1915.txt (Willy Nilsson's transcription, issue #1145, checked on the image 3 Dec 2026), decoded unchanged in texts/check_9mar1915.txt.",
         "language": "en",
-        "state": "read in part",
+        "state": "read",
         "read_share": 0.901,
         "cipher_words": 61,
         "holes": 6,

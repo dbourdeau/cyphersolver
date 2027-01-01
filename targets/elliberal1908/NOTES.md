@@ -2,6 +2,8 @@
 
 Status: read in part (29 Dec 2026). 721 of 752 cipher words (95.9%) in 22 notices. Key state: recovered. No earlier reading was found.
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 Twenty-two private notices, 16 May 1908 to 8 August 1909. Seven are signed *H. de S.* That all are by one writer is inferred from the key, the newspaper and the repeated places (S, C, H).
 
 ## The cipher

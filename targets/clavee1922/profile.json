@@ -534,7 +534,7 @@
   },
   {
    "id": "DCXXI.7.699.2",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Mexico City, CEHM-Carso, Fondo DCXXI (Archivo de Félix Díaz), DCXXI.7.699.2",
    "date": "13 or 18 December [1922]",
    "year": 1922,
@@ -797,10 +797,11 @@
    ],
    "what": "Reading word-divided and translated (reading.md, texts/); 843 cipher words, 5 holes (writer's slips not glossed, one hidden figure); 10 glossed slips counted read.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
   "method": "read from existing decipherment",
   "method_basis": "George Lasry read these letters first (WWI Cipher Repository, December 2026; his file of 30 Dec 2026). We re-read them with the servin1923 Clave E key from our own transcription as a check; by the Perwich 1670 precedent the method is that of the existing decipherment and there is no page.",
@@ -1267,7 +1268,7 @@
     "reading": "texts/DCXXI.7.699.2_reading.md",
     "translation": "texts/DCXXI.7.699.2_translation.md",
     "language": "es",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.88,
     "cipher_words": 25,
     "holes": 3,

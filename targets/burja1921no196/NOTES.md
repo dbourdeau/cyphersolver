@@ -2,6 +2,8 @@
 
 Status: read in part (`151 / 197 = 76.6%` exact cipher words on `docs/_replay.py --check` with `0.0%` unmarked differences; three 5,000-trial random permutation controls: segmented key-table `z = 7.71`, raw unsegmented offset-0 key-table `z = 5.93`, and digit-shuffle `z = 22.4`, all `0 / 5,000` exceedances).
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 ## 1. Archival Witness and Cipher System
 
 - **Archive & shelfmark:** `Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), NDWP Division II, I.301.8.658 part 3, PDF pp. 41-47 (handwritten sheets I-VII) and pp. 124, 126 (Hughes tape ff. 402, 404)`

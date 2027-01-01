@@ -3,14 +3,14 @@
  "target": "gatico1582",
  "title": "Camillo Gatico to Aurelio [Pomponazzi], Pressburg, 30 January and 13 February 1582: key recovered from the ciphertext, read in part",
  "documents": [
-  {"id": "V5786", "read": "read in part",
+  {"id": "V5786", "read": "read",
    "shelfmark": "Archivio di Stato di Mantova, Archivio Gonzaga, b. 533, no. 26 (Vestigia 5786)",
    "date": "30 January 1582", "year": 1582, "country": "Italy", "route": "Camillo Gatico, Pressburg -> Aurelio [Pomponazzi], Mantua", "language": "Italian", "pages": 5,
    "cleartext_in_document": "mostly clear",
    "plaintext": {"location": ["none"], "source": "No decipherment seen in the images of the record.", "partial": false},
    "length": {"tokens": 157, "distinct": 43, "unit": "mixed", "measured": true, "file": "transcription_0130.txt"},
    "transcription": {"by": "llm from images", "source": "Vestigia photographs, 1200 x 1600; not in this repository", "image_quality": "good", "notes": "Two readings by two agents, the second blind; identical for this letter."}},
-  {"id": "V5787", "read": "read in part",
+  {"id": "V5787", "read": "read",
    "shelfmark": "Archivio di Stato di Mantova, Archivio Gonzaga, b. 533, no. 26 (Vestigia 5787)",
    "date": "13 February 1582", "year": 1582, "country": "Italy", "route": "Camillo Gatico, Pressburg -> Aurelio [Pomponazzi], Mantua", "language": "Italian", "pages": 7,
    "cleartext_in_document": "mostly clear",
@@ -51,7 +51,8 @@
   {"date": "2026-12-23", "kind": "reading", "technique": ["contextual inference"], "what": "18 of 42 values changed from context after the test (short words, rare letters); a second agent reached the same values without seeing them.", "result": "partial"},
   {"date": "2026-12-23", "kind": "literature search", "what": "Repository, issues, pull requests, DECODE public search, Tomokiyo's Mantua page, two web searches: nothing on these letters. Editions not searched.", "result": "partial"},
   {"date": "2026-12-23", "kind": "literature search", "what": "Follow-up: Venturini 2002 located in a library catalogue, not seen; inventory of Torelli and Luzio searched in its machine-read text: no mention of the letters, but the places of the envoys' letters (b. 460-461) and of the keys (b. 423-425).", "result": "partial"},
-  {"date": "2026-12-23", "kind": "literature search", "what": "Follow-up: more letters of Gatico. Vestigia has three; the third (23 January 1582, record 5785) is all in clear. No further cipher text online.", "result": "failed"}
+  {"date": "2026-12-23", "kind": "literature search", "what": "Follow-up: more letters of Gatico. Vestigia has three; the third (23 January 1582, record 5785) is all in clear. No further cipher text online.", "result": "failed"},
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 2 texts now read; class stays read in part. No word was read or counted again.", "result": "partial"}
  ],
  "outcome": {
   "class": "read in part",
@@ -74,10 +75,10 @@
    {"item": "clear text of the two letters", "blocker": "not-attempted"}
   ],
   "texts": [
-   {"doc": "V5786", "label": "30 January 1582, cipher passage", "transcription": "transcription_0130.txt", "decryption": "decryption_0130.txt", "reading": "reading_0130.md", "translation": "translation_0130.md", "language": "it", "state": "read in part", "read_share": 0.851, "cipher_words": 47, "holes": 7,
+   {"doc": "V5786", "label": "30 January 1582, cipher passage", "transcription": "transcription_0130.txt", "decryption": "decryption_0130.txt", "reading": "reading_0130.md", "translation": "translation_0130.md", "language": "it", "state": "read", "read_share": 0.851, "cipher_words": 47, "holes": 7,
     "reading_review": {"grade": "B", "by": "PR review of #3360 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-23", "note": "Read the Italian as sentences with its English: connected, and the clear words around the cipher fit. Three persons and two numbers stay open. Five of the words counted as read hold a letter whose number occurs only once (questi, Alemagna, inteligenza, favorirlo, cardinal). Image not opened in this review."},
     "summary": "How a great man, father of a cardinal, is seen at the imperial court: stubborn, little loved, on poor terms with another great person who opposed the protectorship for his son.", "note": "Bold is deciphered, the rest is clear in the letter. 38, 30, 53 and 77 are open."},
-   {"doc": "V5787", "label": "13 February 1582, cipher passage", "transcription": "transcription_0213.txt", "decryption": "decryption_0213.txt", "reading": "reading_0213.md", "translation": "translation_0213.md", "language": "it", "state": "read in part", "read_share": 0.842, "cipher_words": 19, "holes": 3,
+   {"doc": "V5787", "label": "13 February 1582, cipher passage", "transcription": "transcription_0213.txt", "decryption": "decryption_0213.txt", "reading": "reading_0213.md", "translation": "translation_0213.md", "language": "it", "state": "read", "read_share": 0.842, "cipher_words": 19, "holes": 3,
     "reading_review": {"grade": "B", "by": "PR review of #3360 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-23", "note": "Read the Italian as sentences with its English: connected; two slips are marked and the informant (100) stays open. Image not opened in this review."},
     "summary": "The Spinola case: settled by the Aulic Council, but held up by the Privy Council, which claims to oversee everything and knows nothing.", "note": "Bold is deciphered. 100, the informant, is open; two slips of the writer are marked."}
   ],

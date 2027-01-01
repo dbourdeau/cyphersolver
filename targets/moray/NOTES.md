@@ -2,6 +2,8 @@
 
 Status: in progress. Read in part (strict 27/35 words = 77 %) with the key of GitHub issue #553 (aaymeloglu; section "14 Nov 2026" at the end). The five glyph splits the reading rests on are not yet checked on the image (DECODE R8345, login), so no page yet.
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 Cryptiana "Moray-Wood Cipher — A Scotch Diplomatic Cipher (1568)" (unsolved list; Tomokiyo's article `elizabeth.htm`,
 section "Moray-Wood Cipher (1568)"): "Although the cipher seems simple, the short ciphertext is not deciphered."
 Transcription `elizabeth_moray.txt` (fetched 2026-09-15, saved here). The image `stewart.jpg` named in its header

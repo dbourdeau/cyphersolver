@@ -2,6 +2,8 @@
 
 Status: read in part (29 Dec 2026). Three connected notices (5 March, 9 April, and 11 June 1864), 115 cipher words, 469 cipher tokens. After settling one severely worn glyph (`s` of `sn` on 11 June from image-allowed `s`/`r`/`t`), 102 of 115 cipher words (88.7%) — and 455 of 469 cipher units (97.0%) — match the recovered key exactly (101 of 115 = 87.8% words and 454 of 469 = 96.8% letters from the native scans alone without settling worn `s`); the remaining 13 words carry clear hot-metal typesetting or cursive-reading slips recorded in `slips.tsv`. Key state: recovered from the ciphertext alone. No earlier reading was found.
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 ## The notices
 
 | Issue | Place | Type | Cipher words | Exact words | Holes | Read before us |

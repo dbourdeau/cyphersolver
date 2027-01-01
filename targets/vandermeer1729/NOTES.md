@@ -2,6 +2,8 @@
 
 Status: read in part. The key gives **233 of the 246 cipher words of the three letters (0.947)**. The numbers of all 13 other words are clear on the page, except one switch number written with a dry pen. Twelve of the words fail through eight slips of the writer that the sentence puts right; one is an unexplained name.
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 | text | letter | cipher words given by the key | without letter values that rest on that letter alone |
 |---|---|---|---|
 | D | Fagel, 26 April 1725 | **55 of 55** | 52 |

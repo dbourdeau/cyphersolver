@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "80263",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Slovenský národný archív, Bratislava, Ministerstvo zahraničných vecí, box 42, telegram 80263/1944 (HCPortal 410)",
    "date": "10 Sep 1944",
    "year": 1944,
@@ -119,7 +119,8 @@
    "kind": "transcription",
    "what": "Write-up (an AI agent): the HCPortal original photograph of HCP 410 (3024 x 4032 px) read line by line against transcription.txt and every group carrying a supplied letter enlarged. Line 9 group 7 is UCENK, not UEENK: transcription corrected, decryption regenerated with decode.py, the hole in ČSR closed (68 -> 69 of 82 words). The other 13 supplied letters are typed on the sheet as transcribed: slips of the sheet, kept as holes.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
   "validation": {
@@ -132,7 +133,7 @@
   "contribution": [
    "none"
   ],
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
   "fraction_read": 0.841,
   "fraction_read_method": "measured",
@@ -157,7 +158,7 @@
    {
     "doc": "80263",
     "label": "80263/1944 · Bern · 10 Sep 1944",
-    "state": "read in part",
+    "state": "read",
     "reading_review": {
      "grade": "A",
      "by": "PR review of #2526 (AI agent, for the maintainers); not a person",

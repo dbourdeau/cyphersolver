@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "f104v",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Thüringer Universitäts- und Landesbibliothek Jena, 4 Phil. X, 12, f. 104v",
    "date": "c. 1502",
    "year": 1502,
@@ -113,10 +113,11 @@
    "kind": "verification",
    "what": "Key run by script and words counted again in the review; 82 of 95 words. Page images: The signs were not compared with the manuscript by us. The site of the library in Jena shows a check against robots, and the review stopped there. All signs are the contributor’s.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
   "method_basis": "The contributor found the key with an automatic search on the cipher words alone, scored against Caesar and Vergil.",
@@ -174,7 +175,7 @@
     "decryption": "decryption.txt",
     "reading": "reading.md",
     "translation": "translation.md",
-    "state": "read in part",
+    "state": "read",
     "language": "la",
     "cipher_words": 81,
     "holes": 11,

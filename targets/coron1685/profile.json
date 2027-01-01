@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "coron1685",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Dresden, SLUB, Mscr.Dresd.F.42, ff. 94r, 94v, 95r, 98r, 98v",
    "year": 1685,
    "date": "1 September 1685",
@@ -100,10 +100,11 @@
    "kind": "verification",
    "what": "Maintainers: key applied again by script (decode.py --check). ff. 94r and 98r were compared with the scan on 23 December 2026 where the signs could be followed, and agree; ff. 94v, 95r and 98v were not compared (the site then showed a bot check). The key applied again gives every word stated.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
   "method_basis": "A solver with Italian letter statistics on 139 signs, without a crib; the contributor reports the same text in 89 of 100 fresh runs. Script and settings are in issue #3454; not repeated by the maintainers.",
@@ -156,7 +157,7 @@
     "reading": "reading.md",
     "translation": "translation.md",
     "language": "it",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.786,
     "cipher_words": 28,
     "holes": 6,

@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "fol452r",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "HHStA Wien, Reichskanzlei, Maximiliana 42-1-9-3, fol. 452r (AIS ID 4697527); clear-text slip 42-1-9-2, fol. 451 (AIS ID 4697526)",
    "year": 1514,
    "date": "22 March, year not written; 1514 by the contributor's argument, 1513 possible",
@@ -132,7 +132,8 @@
    "technique": [
     "other"
    ]
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
   "validation": {
@@ -140,7 +141,7 @@
    "verdict": "not applicable",
    "notes": "The key was read off the alignment with the clear-text slip fol. 451, not fitted by a solver, so the overfitting test does not apply; and the it-cinquecento corpus could not be fetched (archive.org refused by the review network, 8 Dec 2026). The key replay (replay.py) reproduces 386 of 387 valued signs."
   },
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
   "method": "key recovered based on adjacent plaintext",
   "method_basis": "The key was read off the alignment of the cipher with the clear-text slip fol. 451 filed and photographed with it (the slip identified by McBratney, PR #1178); no key of the time exists. The slip is more likely the draft that was enciphered than a decipherment of the time (it spells four words differently from the cipher), but in either case it is plaintext beside the ciphertext, not a key, so the outcome is neither read with a known key nor ciphertext-only. The recovered key restores the ten words or word ends the slip lost at its torn edge.",
@@ -208,7 +209,7 @@
    {
     "doc": "fol452r",
     "language": "it",
-    "state": "read in part",
+    "state": "read",
     "summary": "An instruction in the voice of a ruler who speaks of 'noi et il stato' to an envoy who can speak to the Pope: the Pope is said to be negotiating to take Modena and Reggio and leave Parma and Piacenza to the Emperor; the envoy is to ask that the writer be recommended, argue that these cities are better in his hands, and offer help, apparently money, that the Pope could give the Emperor instead of what the Duke of Ferrara would pay. The contributor places it in Massimiliano Sforza's Milanese chancery, with Girolamo Morone in Rome as recipient, in March 1514 (1513 possible); that is his inference.",
     "read_share": 0.9134,
     "cipher_words": 127,

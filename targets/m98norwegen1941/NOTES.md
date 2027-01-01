@@ -3,6 +3,8 @@
 Status: read in part (25 of 30 words, 83.3%). Four words have one wrong letter each, and the last three letters are not read.
 Key recovered from ciphertext-only by Bryce Adams (issue #4641, 28 December 2026), CC BY 4.0. Catalogue 12034.
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 [Transcription](transcription.txt) · [key](key.tsv) · [key for the script](key.json) · [output of the key](decryption.txt) · [German](reading.md) · [English](translation.md) · [slips](slips.tsv) · [words](words.tsv) · [script](decode.py)
 
 ## The message

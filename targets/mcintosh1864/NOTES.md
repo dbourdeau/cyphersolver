@@ -6,6 +6,8 @@ letters. We read them here from the scans of the Wilson Library, with the table 
 letter written plain: 64 of 69 places are read (0.928). The same table is documented in `targets/musty1864`. Five places
 are not settled. One person checked seven signs on a plate; no person has checked the whole transcription or the text.
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 ## The documents
 
 - **Holder.** Wilson Special Collections Library, UNC-Chapel Hill, Harriet R. McIntosh Papers, 1861-1874 (#04794),

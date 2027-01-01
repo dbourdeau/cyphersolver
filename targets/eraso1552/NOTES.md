@@ -3,6 +3,8 @@
 Status: finished, read in part (written up 8 Dec 2026, round 26; page `docs/eraso1552.html`). The 1548 letter clears the read bar
 (822 of 852 cipher words sure, 96.48%); the memorandum is read in part (2,360 of 2,536, 93.06%, after promoting ten unflagged intact words adjacent to damaged spans); pooled 3,182 of 3,388 (93.92%).
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 Two documents of Archivo General de Simancas, Estado, legajo 1380 (Genoa), in the same Imperial cipher of 1544-1554 and read with
 one frozen key, as edited together by Craig Vander Galien (GitHub CraigVG, issue #1386; "Two Habsburg cipher documents from
 Simancas", Zenodo 10.5281/zenodo.24907480, CC BY 4.0; repository github.com/CraigVG/simancas-imperial-cipher):

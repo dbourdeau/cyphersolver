@@ -150,7 +150,8 @@
    "result": "worked"
   },
   {"date": "2026-12-29", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 190 tokens, 20 types, es-modern order 4: reading -2.231 per letter; random keys -6.452 (z 5.1); key annealed onto shuffled ciphertext best -3.395 (mean -3.492, z 14.4); annealer on the real text -2.631. Verdict: pass.", "result": "worked"},
-  {"date": "2026-12-29", "kind": "verification", "technique": ["manual reconstruction", "statistical test"], "what": "Independent blind transcription by kubafracek (with Google Gemini in Antigravity) from UNM item 5842 PDF pp. 47-48 (300 dpi + zoomed crops) before reading repo files: 190/191 tokens match exactly (ob.p47 90/91, ma.p48 100/100); single discrepancy at ob.p47 pos 7 where the form clearly reads 77 (clerk's slip for 17 = s in distrito, matching catalogue #11826). ob.p47 pos 24 (36) shows a heavily overwritten first digit; all other doubtful cells (ob.p47 pos 4 41, pos 22 36; ma.p48 pos 22 38, pos 26 17, pos 54 14, pos 98 36) and Num. 2 confirmed. Re-ran docs/_replay.py martinez1920 (reproduces) and control.py (z = 4.7, 0/5,000 as good).", "result": "worked"}
+  {"date": "2026-12-29", "kind": "verification", "technique": ["manual reconstruction", "statistical test"], "what": "Independent blind transcription by kubafracek (with Google Gemini in Antigravity) from UNM item 5842 PDF pp. 47-48 (300 dpi + zoomed crops) before reading repo files: 190/191 tokens match exactly (ob.p47 90/91, ma.p48 100/100); single discrepancy at ob.p47 pos 7 where the form clearly reads 77 (clerk's slip for 17 = s in distrito, matching catalogue #11826). ob.p47 pos 24 (36) shows a heavily overwritten first digit; all other doubtful cells (ob.p47 pos 4 41, pos 22 36; ma.p48 pos 22 38, pos 26 17, pos 54 14, pos 98 36) and Num. 2 confirmed. Re-ran docs/_replay.py martinez1920 (reproduces) and control.py (z = 4.7, 0/5,000 as good).", "result": "worked"},
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class stays read in part. No word was read or counted again.", "result": "partial"}
  ],
  "outcome": {"validation": {"date": "2026-12-29", "model": "es-modern", "file": "validation.tsv", "tokens": 190, "types": 20, "tokens_per_type": 9.5, "score": -2.231, "nulls": {"random keys": {"n": 200, "mean": -6.452, "sd": 0.825, "max": -4.473, "z": 5.1, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -3.492, "sd": 0.087, "max": -3.395, "z": 14.4, "p": 0.1429}}, "power": -2.631, "verdict": "pass", "notes": "claimed per-occurrence score -2.231; polyphony 0.0; 1 unread tokens left out; annealer on the real text from random keys reached -2.631"}, 
   "method": "key recovered from ciphertext-only",
@@ -210,7 +211,7 @@
     "reading": "reading.md",
     "reading_section": "## ob",
     "translation": "translation.md",
-    "state": "read in part",
+    "state": "read",
     "language": "es",
     "cipher_markup": "**",
     "cipher_words": 16,

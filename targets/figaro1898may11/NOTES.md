@@ -2,6 +2,8 @@
 
 Status: no write-up (read from existing decipherment; by Reinhard and Daniel Navarro Leiva). Measured: read in part (4/13 words = 30.8% exact in replay; 9 marked telegraphic abbreviations; 30/30 units exact).
 
+Class since 1 Jan 2027: **decoded, not read (under 40% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 ## Overview
 - **Source**: Didier Müller Gallica crop `https://www.apprendre-en-ligne.net/crypto/Figaro/1898/18980511.jpg` (`SHA-256: 7c70e56844ecb02f5a47ef2fb20d7d9f68250d8b07bb7d48a740cc20d85c0ee9`, linked in `sources.tsv`; not redistributed).
 - **Prior art**: Read before by Reinhard (`aureleindicia/figaro-cryptogrammes`, `dechiffrements/CATALOGUE.md` line 293) and by Daniel Navarro Leiva (`Dani-Navarr0/Ciphers`) (`first_break: false`, `read from existing decipherment`).

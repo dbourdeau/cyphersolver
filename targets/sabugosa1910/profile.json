@@ -42,7 +42,7 @@
   },
   {
    "id": "m0012",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "ANTT, Documentos de D. Carlos, D. Amélia e D. Manuel II, mct. 14 (PT/TT/CAM/M14), images m0012-m0013; decode of the time on m0005 and m0004",
    "date": "received 24 May 1910",
    "year": 1910,
@@ -289,10 +289,11 @@
    "technique": ["key matching"],
    "what": "Maintainers' review: every group of the four telegrams looked up on the pages of the book; 104 of 106 have a fitting word. The three corrected figures of m0012-13 seen on the images; tenciona is probably 7716, not 7416.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {"validation": {"date": "2026-12-23", "verdict": "not applicable", "notes": "every group looked up in the printed code book"}, 
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
   "method": "read from existing decipherment",
   "first_break": false,
@@ -315,7 +316,7 @@
     "label": "m0012-13 (decode of the time on m0005 and m0004)",
     "records": "m0012",
     "method": "read from existing decipherment",
-    "extent": "partial",
+    "extent": "complete",
     "basis": "35 of 37 groups; the book confirms the words the decoder marked doubtful, and two groups are garbled."
    },
    {
@@ -402,7 +403,7 @@
     "reading": "m0012_reading.md",
     "translation": "m0012_en.md",
     "language": "pt",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.946,
     "summary": "Queen Alexandra received Sabugosa with kind words; the King (George V) told him to go at ease, he would see to getting him married; he has not seen the Princess; Soveral will handle the negotiation. The British marriage project for Manuel II in May 1910.",
     "reading_review": {"grade": "B", "by": "PR review of #3315 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-23", "note": "Coherent telegraphic Portuguese. 35 of 37 groups stand with their word in the printed code book; two garbled groups are kept as holes."}

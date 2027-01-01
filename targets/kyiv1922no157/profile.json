@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "no157ch",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "CAW-WBH, NDWP Division II, I.301.8.657, part 1, PDF p. 126, no. 157/ch",
    "date": "13 February 1922 (sent 14 February)",
    "year": 1922,
@@ -101,10 +101,11 @@
    ],
    "what": "Published Series G grid applied unchanged; 32 of 36 words sure.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
   "method": "read with known key",
   "method_basis": "Series G grid published in seriesg1922 by Craig Vander Galien, applied without change; address words from the period gloss on no. 235/ch.",
@@ -170,7 +171,7 @@
     "reading": "reading.md",
     "translation": "translation.md",
     "language": "ru",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.8889,
     "summary": "The acting head of the district cipher section asks for two garbled telegrams to be repeated.",
     "reading_review": {"grade": "A", "by": "PR review of #3160 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-22", "note": "Coherent service telegram; two address codes open, two probable words."}

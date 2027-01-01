@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "X-1.3.207.1",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "CEHM-Carso, Fondo X-1 (Manuscritos de Francisco León de la Barra), X-1.3.207.1",
    "date": "13 Feb 1912 (Paris Bourse stamp)",
    "year": 1912,
@@ -40,7 +40,7 @@
   },
   {
    "id": "X-1.3.239.1",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "CEHM-Carso, Fondo X-1, X-1.3.239.1",
    "date": "15 Mar 1912 (Paris Bourse stamp)",
    "year": 1912,
@@ -208,7 +208,8 @@
    ],
    "what": "Archival key sheet found after the solve by Brice Dudout (PR #1139): CEHM X-1.24.2918.1, sheet 3 (headed for Ing. Ignacio L. de la Barra), transcribed in dudout/key_sheet3.tsv and applied mechanically. Reproduced on 2 Dec 2026 by Claude (AI agent) for Daniel Bourdeau with its own script: the sheet has a key.tsv value for each of the 21 cipher letters; 150 of 150 letters agree within the published alternatives (at 'necesario' the sheet gives w, the telegram's u is an encipherer's slip); n = t|u explained (plain u enciphered as ñ, sent as n). Reading, count (19 of 22) and class unchanged; an archival confirmation, not a held-out test. Decision by Daniel Bourdeau, 2 Dec 2026: integrate the PR with this record.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 2 texts now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
   "validation": {
@@ -241,7 +242,7 @@
    "verdict": "pass",
    "notes": "claimed per-occurrence score -2.236; polyphony 0.047; 1 unread tokens left out; annealer on the real text from random keys reached -2.94"
   },
-  "class": "read in part",
+  "class": "read",
   "key": "partial",
   "key_file": [
    "key.tsv",
@@ -302,7 +303,7 @@
     "reading": "reading_207.md",
     "translation": "translation_207.md",
     "language": "es",
-    "state": "read in part",
+    "state": "read",
     "summary": "Mundic applauds Luis de la Barra's decision to return: Ambassador (Henry Lane) Wilson considers it necessary that he come back soon to help.",
     "note": "10 cipher words: 8 verbatim, 2 with a marked one-letter repair; no holes. Since 1 Dec 2026 'embajador' is verbatim (207 L2 g1 transcribed b on a blind human shape check; decision by Daniel Bourdeau, issue #1061); 7 of 10 before. Reading checker on reading_207_sentences.txt: clean share 0.5 (1 of 2 sentences).",
     "reading_review": {
@@ -321,7 +322,7 @@
     "reading": "reading_239.md",
     "translation": "translation_239.md",
     "language": "es",
-    "state": "read in part",
+    "state": "read",
     "summary": "Explanations given, good impression; the situation uncertain; the general tendency a keen desire for peace.",
     "note": "12 cipher words: 11 verbatim, the opening h not read. Reading checker on reading_239_sentences.txt: clean share 1.0 (2 of 2 sentences).",
     "reading_review": {

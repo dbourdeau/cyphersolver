@@ -133,7 +133,7 @@
   },
   {
    "id": "R5448",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Archivio di Stato di Milano, Carteggio Visconteo-Sforzesco, cart. 1597 no. 148 (DECODE R5448); the upper middle of the leaf burnt away",
    "date": "after 19 Aug 1458 (inferred)",
    "year": 1458,
@@ -279,7 +279,8 @@
    "kind": "literature search",
    "what": "Print: Pastor, Ungedruckte Akten zur Geschichte der Paepste I (1904, Internet Archive full text) prints Carretto's letters to the Duke of July-Aug 1458 (nos. 56, 57, 62, 65, 66) but none of the Duke's letters to Carretto; J. P. Adams's csun.edu 1458 pages reproduce the same; web searches found no edition of the ducal letters to Carretto. Cerioni 1970 not seen.",
    "result": "failed"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
   "method": "read after matching with key from external sources",
@@ -288,7 +289,7 @@
   "contribution": [
    "catalogue correction"
   ],
-  "class": "read in part",
+  "class": "read",
   "fraction_read": 0.978,
   "fraction_read_method": "measured",
   "fraction_read_source": "reading_r*.md, cipher words only (clear in {} left out), v10_relabel measure: 863 words, 19 holes (14 of them in R5448's burnt top).",
@@ -495,7 +496,7 @@
     "translation": [
      "translation_en.md"
     ],
-    "state": "read in part",
+    "state": "read",
     "language": "it",
     "summary": "King René has pressed the Duke to recommend a French protonotary in his own hand; Otto is to tell the Pope in secret that the recommendation is not meant; after the election of Pius II.",
     "read_share": 0.948,

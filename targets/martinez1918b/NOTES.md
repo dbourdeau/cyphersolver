@@ -1,5 +1,7 @@
 # martinez1918b: General Eugenio Martínez to Colonel J. Gonzalo Escobar, three telegrams, 5 and 6 June 1918
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.5/77, part 1. Not catalogue entries. The scans are linked, not copied.
 
 **Read in part.** Two telegrams are read whole and the longest in part. 40 of 40 cipher words are sure in t1 and t2 (100.0 %). In t3, the long message no. 1246, 155 of 165 are sure (93.9 %) and ten words are open; it is given as read in part. All three together: 195 of 205 (95.1 %); t1 and t2 have no open word, and they lift the folder over the line. One key.

@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "1885-06-15",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Manchester Evening News (Manchester), Monday 15 June 1885, p. 1, col. 2 (personal column, headed TRG, signed PUNEYRT TPUBSVRYQ.; Newspapers.com image 799864200)",
    "year": 1885,
    "date": "15 June 1885",
@@ -124,10 +124,11 @@
    ],
    "what": "Statistical validation (docs/_validate.py): 154 tokens, 19 types, en-modern order 4: reading -2.224 per letter; random keys -6.764 (z 7.1); key annealed onto shuffled ciphertext best -3.732 (mean -3.965, z 9.1); annealer on the real text -2.222. Verdict: pass.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
   "method_basis": "Custom ROT13-variant monoalphabetic substitution (ROT13 with cipher t mapped to plain s across all 19 attested cipher symbols), recovered directly from the ciphertext by exhaustive shift-plus-override search on en-modern order-4 LM without any key sheet or crib.",
@@ -176,7 +177,7 @@
     "decryption": "decryption_1885-06-15.txt",
     "reading": "reading_1885-06-15.md",
     "language": "en",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.8378,
     "cipher_words": 37,
     "holes": 6,

@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "letter",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Archivio di Stato di Firenze, Mediceo avanti il Principato, XLIX, 8",
    "date": "13 November 1482",
    "year": 1482,
@@ -121,10 +121,11 @@
    ],
    "what": "Maintainers' review: the key gives the contributor's six lines and the five passages of 1483; all 30 signs occur in those passages. The leaf was looked at on the scan.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
-  "class": "read in part",
+  "class": "read",
   "key": "partial",
   "method": "key recovered based on plaintext from external sources",
   "method_basis": "The key comes from another letter by Gaddi, of 22 April 1483 (MAP XLVIII, 5), which has the words written over the cipher at the time.",
@@ -188,7 +189,7 @@
     "reading": "reading.md",
     "translation": "translation.md",
     "language": "it",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.848,
     "cipher_words": 46,
     "holes": 7,

@@ -5,7 +5,7 @@
   "documents": [
     {
       "id": "6005",
-      "read": "read in part",
+      "read": "not read",
       "date": "1893-05-30",
       "year": 1893,
       "country": "France",
@@ -143,7 +143,8 @@
       ],
       "what": "Statistical validation (docs/_validate.py): 71 tokens, 19 types, fr-modern order 4: reading -4.214 per letter; Verdict: too short.",
       "result": "partial"
-    }
+    },
+    {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now decoded, not read; class read in part -> not read. No word was read or counted again.", "result": "partial"}
   ],
   "outcome": {
     "validation": {
@@ -193,7 +194,7 @@
         "note": "Notice of 2 June 1893 copied again from the full page without the published copy: 29 of 29 signs, 10 of 10 groups (issue #3510), with a Claude agent."
       }
     ],
-    "class": "read in part",
+    "class": "not read",
     "fraction_read": 0.227273,
     "fraction_read_method": "measured",
     "fraction_read_unit": "words",
@@ -203,7 +204,7 @@
       {
         "doc": "6005",
         "label": "Le Figaro, Paris, Correspondances personnelles, Chav, 1893-05-30",
-        "state": "read in part",
+        "state": "decoded, not read",
         "language": "fr",
         "cipher_markup": "⟦⟧",
         "transcription": "6005_transcription.txt",

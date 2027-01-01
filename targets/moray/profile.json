@@ -155,7 +155,8 @@
    "kind": "verification",
    "what": "Audit section J: the reading read as sentences and a reading review recorded (grade A; state stays read in part, 27 of 35 words). DECODE's public API tried for R8345: the record answers, the ciphertext is marked private, so the five glyph splits remain unchecked on the image.",
    "result": "partial"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
   "method": "key recovered from ciphertext-only",
@@ -164,7 +165,7 @@
    "key recovered",
    "transcription"
   ],
-  "class": "read in part",
+  "class": "read",
   "key": "partial",
   "provenance": "contributed",
   "fraction_read": 0.771,
@@ -200,7 +201,7 @@
     "decryption": "aaymeloglu/reading.txt",
     "reading": "aaymeloglu/reading.md",
     "translation": "aaymeloglu/reading.md",
-    "state": "read in part",
+    "state": "read",
     "language": "sco",
     "read_share": 0.771,
     "summary": "Moray tells Wood that letting Mary remain at Carlisle and sending Lord Fleming home has done great harm, and that if she comes home it will ruin the whole, as far as the reading goes; the last word is unresolved.",

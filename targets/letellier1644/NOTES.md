@@ -3,6 +3,8 @@
 Status: in progress (21 Oct 2026). A contributed reading (Harumi-Matsuba, issue #54), made and checked by AI only; it
 stays read in part until a person checks the 626 signs against views 111-112 and the open signs are retried.
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 **Outcome: read with known key, read in part, contributed.** Harumi-Matsuba applied Satoshi Tomokiyo's table of the
 "Le Tellier-Marca Cipher (1644)" (cryptiana louisxiv0.htm), with additions checked on the sister letter f. 230r and
 its period decipherment f. 232r, and sent a connected reading of the whole letter (issue #54, 20 Oct 2026; repository

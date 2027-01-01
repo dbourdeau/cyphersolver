@@ -5,6 +5,8 @@ before it, and the counts below are those of November); 66 of 74 if the first si
 key is recovered from the ciphertext alone. The registered held-out test (Latin) missed and the plan's 95% read bar is
 not met; everything that reads came after the plan and is labelled so.
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 Contributed by Andrew Beling, with AI agents. Transcription, solve, controls and this write-up are by AI agents
 (Claude Opus 5.5, Anthropic) on 26 Nov 2026, 01:10-02:35 UTC, with two AI helper agents of ours (Claude, model Opus):
 a blind second transcriber and a cold reviewer (02:20-02:27 UTC). **No person has checked the reading.** All times

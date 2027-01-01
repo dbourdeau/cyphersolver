@@ -2,6 +2,8 @@
 
 Status: no write-up (one of the Soviet radiograms of 1921, listed on the page of `targets/swet1921`). Read in part (**72 of 85 Russian cipher words stand whole verbatim, 84.7%**; `331 / 334` two-digit pairs mapped, `3` unmapped from `?` slots). **First break (`first_break: true`, `method: "key recovered from ciphertext-only"`):** first reading, with the **19-column SWET Order `083`**, found by the contributor from the ciphertext; the same order stands in a result file that David Oranchak published on 21 December 2026 without reading the message (see the last section). It is absent from `targets/swet1921/pool.tsv`, `targets/swet1921_latin/orders.tsv`, and every existing `targets/swet*` file.
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 Contributed by João Costa (`joaocpst-code`, Independent Researcher) with Antigravity (Gemini Neon), CC BY 4.0.
 
 [Transcription](transcription.txt) · [key](key.json) · [output of the key](decryption.txt) · [Russian reading](reading.md) · [English translation](translation_en.txt) · [replay](replay.py) · [controls](control_results.json)

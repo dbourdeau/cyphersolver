@@ -2,6 +2,8 @@
 
 Status: read in part (71 of 89 words, 79.8%); key recovered from ciphertext-only.
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 Het Nieuws van den Dag (Amsterdam), 11 September 1896, p. 10, and 18 September 1896, p. 14 (KB, Delpher). Typed from the page images on Delpher (ddd:010092505 p. 10, ddd:010092511 p. 14).
 
 Two notices, probably of one couple: a meeting on Friday, a local train to Utrecht, and somebody (perhaps "Betsy") who should not come to stay. Nobody is identified.

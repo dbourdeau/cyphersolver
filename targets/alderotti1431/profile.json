@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "R3770",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Archivio di Stato di Firenze, Dieci di Balìa, Responsive 8, no. 131 (old no. 119) (DECODE record 3770, \"Dieci_di_Balia_Responsive_8_131\")",
    "date": "21 Jan 1430 Florentine style (1431), Al Guasto",
    "year": 1431,
@@ -40,7 +40,7 @@
   },
   {
    "id": "R3769",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Archivio di Stato di Firenze, Dieci di Balìa, Responsive 8, no. 130 (old no. 118) (DECODE record 3769, \"Dieci_di_Balia_Responsive_8_130\")",
    "date": "17 Feb 1430 Florentine style (1431), Al Guasto",
    "year": 1431,
@@ -75,7 +75,7 @@
   },
   {
    "id": "R3766",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Archivio di Stato di Firenze, Dieci di Balìa, Responsive 8, no. 127 (old no. 115) (DECODE record 3766, \"Dieci_di_Balia_Responsive_8_127\")",
    "date": "1430 (month not settled), Al Guasto d'Aimone (day and month not settled; the decipherment R3765 is dated December 1430)",
    "year": 1430,
@@ -234,7 +234,8 @@
    "kind": "reading",
    "what": "R3766 read from the key's decryption and checked word by word against the decipherment of the time R3765: 181 of 194 cipher words read (93.3%); the key reads the writer's z as 'a i' (amiciaia, licenaia), which fits the finding that Gabbrielli's table lacks the z sign.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 3 texts now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
   "validation": {
@@ -267,7 +268,7 @@
    "verdict": "weak",
    "notes": "claimed per-occurrence score -2.203; polyphony 0.0; 26 unread tokens left out; annealer on the real text from random keys reached -2.314"
   },
-  "class": "read in part",
+  "class": "read",
   "key": "partial",
   "method": "read with known key",
   "first_break": "unpublished prior",
@@ -276,14 +277,14 @@
       "label": "R3769 and R3770",
       "records": "DECODE R3769, R3770",
       "method": "read with known key",
-      "extent": "partial",
+      "extent": "complete",
       "basis": "Gabbrielli's key 8 applied unchanged after a frozen test; headline share 0.82 for these two letters (COUNTS.json)"
     },
     {
       "label": "R3766",
       "records": "DECODE R3766, decipherment of the time R3765",
       "method": "read from existing decipherment",
-      "extent": "partial",
+      "extent": "complete",
       "basis": "key 8 was probably built from this letter and its decipherment of the time (R3765); the reading was checked against R3765 and agrees nearly word for word; not a held-out test; 181 of 194 cipher words read (0.933)"
     }
   ],
@@ -365,7 +366,7 @@
     "reading": "reading_R3770.md",
     "translation": "translation_R3770.md",
     "language": "it",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.821,
     "cipher_words": 240,
     "holes": 43,
@@ -388,7 +389,7 @@
     "reading": "reading_R3769.md",
     "translation": "translation_R3769.md",
     "language": "it",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.817,
     "cipher_words": 71,
     "holes": 13,
@@ -411,7 +412,7 @@
     "reading": "reading_R3766.md",
     "translation": "translation_R3766.md",
     "language": "it",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.933,
     "cipher_words": 194,
     "holes": 13,

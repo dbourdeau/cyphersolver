@@ -2,6 +2,8 @@
 
 Status: **in progress** (read in part: 85/104 cipher words read cleanly [81.7%] with 19 holes [9 open codes, 8 marked words, 2 garbled words on p. 179, L17]; until 31 December 2026 it was 78/104, `0.0%` unmarked diff in `docs/_replay.py`; 298/312 cipher tokens have a value; 5,000-trial permutation control, last run: `Z = +6.26`, `0/5000`).
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 ## Provenance & Image Conditions
 - **Archive:** Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, `exp. XI/481.4/11355`, PDF pp. 161, 178, 179, via Memórica México.
 - **Image conditions:** Clean 220 DPI renders of all three sheets; linked by URL and SHA-256 in `sources.tsv`, not copied into this repository. One token on p. 179 (`L19`, after `5-13-26-14-26-`) has lost its first figure to a filing hole (`[*]4`) and is transcribed as `?`; 14 = *n* fits (*vienen armas*).

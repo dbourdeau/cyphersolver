@@ -5,7 +5,7 @@
   "documents": [
     {
       "id": "hcportal1089",
-      "read": "read in part",
+      "read": "read",
       "shelfmark": "Tobias Schrödel cryptographic postcard collection, HCPortal 1089, cpc_1902-05-_DE_Dortmund_DE_Dortmund_fritzsalmen-34",
       "date": "May 1902 (postmark DORTMUND [?..] 02 2-3N / 3)",
       "year": 1902,
@@ -146,7 +146,8 @@
       "kind": "literature search",
       "what": "In PR review, cross-referenced sibling targets/salmen1901 (catalogue 7176) and compared our reading against Eugen Antal's 3 November 2026 HCPortal report (HCPortal_FritzSalmen_34_report.pdf), confirming agreement on the main message and documenting new readings from the 3468x2298 master scan (L3 'lieb', L6-L7 'deine ... Fränz.', U2 'ja, lieb?' establishing 9=I/J, and verso address/stamp).",
       "result": "worked"
-    }
+    },
+    {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
   ],
   "outcome": {
     "validation": {
@@ -179,7 +180,7 @@
       "verdict": "pass",
       "notes": "claimed per-occurrence score -1.916; polyphony 0.0; 1 unread token left out; annealer on the real text from random keys reached -1.916; --control verdict fail (-4.605, z -2.4)"
     },
-    "class": "read in part",
+    "class": "read",
     "key": "recovered",
     "method": "read with known key",
     "method_basis": "The 25-letter I/J=9 Salmen numerical alphabet and a partial reading of this card were published earlier (Gerry and Lisa 2020; offgramercy 2026-09-08; Eugen Antal 2026-11-03; sibling targets/salmen1901). Our clean-room run operated under an anti-spoiler firewall, independently reproduced the alphabet from Training L1-L5 alone, extended the reading from the 3468x2298 master scan ('lieb', 'deine ... Fränz.', 'ja, lieb?'), and validated via docs/_validate.py (de-modern, pass, z = 46.7) and unbiased re-segmenting Holdout controls (0/9,999, z = 5.36).",
@@ -249,7 +250,7 @@
         "reading": "reading.md",
         "translation": "translation.md",
         "language": "de",
-        "state": "read in part",
+        "state": "read",
         "cipher_markup": "⟦⟧",
         "cipher_words": 38,
         "holes": 4,

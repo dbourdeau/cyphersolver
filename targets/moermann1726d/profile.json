@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "wien160-4jan1726",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "BayHStA, Gesandtschaft Wien 160, images 030 right-033 right (postscript, whole)",
    "date": "4 Jan 1726",
    "year": 1726,
@@ -141,7 +141,7 @@
   },
   {
    "id": "wien160-no29",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "BayHStA, Gesandtschaft Wien 160, images 137 right-146 right (no. 29, with the beginning of its postscript)",
    "date": "11-12 Feb 1726",
    "year": 1726,
@@ -175,7 +175,7 @@
   },
   {
    "id": "wien160-12mar1726",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "BayHStA, Gesandtschaft Wien 160, images 196 right-204 right (no. 40, sheets 6 and following to the end)",
    "date": "12 Mar 1726",
    "year": 1726,
@@ -353,7 +353,8 @@
    "kind": "verification",
    "what": "One person, Brice Dudout, matched letters written above the numbers in Wien 153, 160 and 161 to sample letters, without seeing the reading; four of five controls right (moermann1726d/verification/signs-dec29). 102 z, 825 niemahl, 857 obrist Camerer; 511 eines not confirmed, the last letter was taken for r. Six words leave the braces (allianz, prouinz, tanzmeister, niemahl three times). Now 1806 sure, 74 probable, 36 supplied, 1 open of 1917 cipher words; before: 1800 sure. Frozen key and tests unchanged. Counted with moermann1726c/verification/whole-code/recount.py.",
    "result": "partial"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 3 texts now read; class stays read in part. No word was read or counted again.", "result": "partial"}
  ],
  "outcome": {
   "class": "read in part",
@@ -411,7 +412,7 @@
     "transcription": "transcription/wien160-4jan1726.txt",
     "decryption": "decryption/wien160-4jan1726.txt",
     "language": "de",
-    "state": "read in part",
+    "state": "read",
     "reading": "reading/wien160-4jan1726.md",
     "reading_review": {"grade": "A", "by": "PR review of #4027 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Connected German on the English envoy and the jealousy his visits may cause; 133 of 143 words sure."},
     "translation": "reading/wien160-4jan1726_en.md",
@@ -479,7 +480,7 @@
     "transcription": "transcription/wien160-no29.txt",
     "decryption": "decryption/wien160-no29.txt",
     "language": "de",
-    "state": "read in part",
+    "state": "read",
     "reading": "reading/wien160-no29.md",
     "reading_review": {"grade": "B", "by": "PR review of #4027 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Connected German on the Palatine envoy; 446 of 480 words sure, uneven spelling. First part read closely."},
     "translation": "reading/wien160-no29_en.md",
@@ -496,7 +497,7 @@
     "transcription": "transcription/wien160-12mar1726.txt",
     "decryption": "decryption/wien160-12mar1726.txt",
     "language": "de",
-    "state": "read in part",
+    "state": "read",
     "reading": "reading/wien160-12mar1726.md",
     "reading_review": {"grade": "B", "by": "PR review of #4027 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Connected German: Sinzendorff on the marriage; 444 of 476 words sure, uneven spelling. First part read closely."},
     "translation": "reading/wien160-12mar1726_en.md",

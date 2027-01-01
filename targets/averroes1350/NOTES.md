@@ -3,6 +3,8 @@
 Status: read in part. 138 of 156 cipher words (88.5%) come out of the key whole; 13 more cannot be made out on the scan.
 Key state: recovered.
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 Not in the catalogue; sent as a new cipher with its solution by Tarruck Wheeler (issue #3619, 24 Dec 2026, 20:21 UTC).
 
 Vatican Library, [Pal. lat. 1110](https://digi.vatlib.it/view/MSS_Pal.lat.1110), f. 70v, right column: 56 lines of recipe notes below the end of Averroes, *De theriaca* (14th century). The notes themselves are not dated; the year in the folder name is that of the manuscript.

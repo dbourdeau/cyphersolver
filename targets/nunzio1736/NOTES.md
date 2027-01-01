@@ -2,6 +2,8 @@
 
 Status: in progress (all eleven letters read 23 Oct 2026; pages and ledgers not yet updated with the clear copies)
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 23 Oct 2026, re-read r2d (texts/423_r2d_reread_log.md): **the contemporary clear copies were on the DECODE records all
 along.** The png documents attached to R26, R179-R183, R186-R188 and labelled "cleartext" are not the cipher pages
 (those are the IMG_ images) but neighbouring folios of the volume, and among them are the clear "Copia" of seven of the

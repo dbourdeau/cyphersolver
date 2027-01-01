@@ -6,6 +6,8 @@ letter 3 read in part, 89 of 104 cipher words: 13 words of its unprinted deciphe
 on letters 1-2, where the text is known, and none reads it well enough to settle the thirteen words (see "Where letter 3
 stops" below).
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 Haus-, Hof- und Staatsarchiv, Wien, Hausarchiv, Familienakten 2-3 (archive information system ID 3483953), fol. 1r,
 3r, 5r; the archive dates the file "1608 (ca.)". Lead 884 (Austria sweep, vetting of 29 Oct 2026: letter 1 seen,
 "partly_read"). Work of 28 Nov to 18 Dec 2026 by AI agents of ours (Claude Opus 5.5); details under "Who did what".

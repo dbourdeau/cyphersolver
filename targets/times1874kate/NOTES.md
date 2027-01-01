@@ -2,6 +2,8 @@
 
 Status: read in part (17 Dec 2026). New target from issue #2564 (bexisbored, credited as "Bex"); written up 17 Dec 2026 (docs/times1874kate.html; claims review owed).
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 ## The notice
 
 The Times (London), Thursday 7 May 1874, issue 27996, p. 1, personal column, second column from the left, below the TO MINE notice (the contributor's description; the Times Digital Archive groups the adverts under "General Nursing Institute, 5, Henrietta-"). Four lines of cipher under the heading KATE to FRANK. A horizontal rule above KATE separates it from the preceding farewell, and the notice ends before "IF the GENTLEMEN" (contributor).

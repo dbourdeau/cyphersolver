@@ -5,7 +5,7 @@
   "documents": [
     {
       "id": "5799",
-      "read": "read in part",
+      "read": "read",
       "shelfmark": "Le Figaro, Paris, 1883-07-20, classified notices, GIVE; Müller crop 18830720-GIVE.jpg",
       "year": 1883,
       "date": "1883-07-20",
@@ -99,10 +99,11 @@
       "kind": "verification",
       "what": "Review round 20 (PR #2933, AI agent review): stray ).jpg. removed from the transcription source and the pasted crop parentheticals from NOTES; reading review recorded.",
       "result": "worked"
-    }
+    },
+    {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
   ],
   "outcome": {
-    "class": "read in part",
+    "class": "read",
     "key": "recovered",
     "method": "read from existing decipherment",
     "method_basis": "Recovered the alternating 5-character block Caesar shift (-1/-2, 25-letter alphabet) directly from the facsimile ciphertext and verified statistically.",
@@ -144,7 +145,7 @@
         "doc": "5799",
         "reading_review": {"grade": "B", "by": "PR review of #2933 (AI agent, for the maintainers); not a person", "date": "2026-12-21", "note": "Coherent French under the alternating Caesar; two digit groups (30, 5) open."},
         "language": "fr",
-        "state": "read in part",
+        "state": "read",
         "summary": "Le cœur tout plein de [30] [m]es pensées [5] accompagnent sans cesse, embrasse ten[drement].",
         "read_share": 0.8667,
         "cipher_words": 15,

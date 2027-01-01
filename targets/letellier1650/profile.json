@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "f100r",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Paris, BnF, Baluze 331, f. 100r (Gallica btv1b10721731w, view 152)",
    "date": "undated; about the end of July or start of August 1650",
    "year": 1650,
@@ -118,7 +118,8 @@
    ],
    "what": "Review: key applied by script, all 33 lines as printed in the issue; the values compared with Tomokiyo's published table, which has the same syllables wherever both give one.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
   "validation": {
@@ -129,7 +130,7 @@
    "verdict": "not applicable",
    "notes": "The key comes from a gloss of the time; see NOTES.md, Checks"
   },
-  "class": "read in part",
+  "class": "read",
   "key": "partial",
   "method": "read with known key",
   "method_basis": "The key is glossed between the lines of f. 38r in the same volume and was published by Satoshi Tomokiyo.",
@@ -195,7 +196,7 @@
     "translation": "reading/f100r_en.md",
     "language": "fr",
     "cipher_markup": "⟨⟩",
-    "state": "read in part",
+    "state": "read",
     "cipher_words": 182,
     "holes": 28,
     "read_share": 0.846,

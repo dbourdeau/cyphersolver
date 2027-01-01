@@ -2,6 +2,8 @@
 
 Status: read in part; every gap is blocked from outside. 16 of 19 cipher words (84.2%) follow from the key and the transcription; 3 holes.
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 **Letters of the time on the sheet.** Someone wrote plain letters in pencil over some of the numbers (for example 05 = s, 34 = a, 47 = n, 48 = o). Those that can be read agree with the key.
 
 **Compared with the scan** (review of PR #4651, an AI agent, 28 December 2026). All 107 numbers on PDF p. 58 were compared: no difference.

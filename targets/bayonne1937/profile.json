@@ -5,7 +5,7 @@
   "documents": [
     {
       "id": "027942_f50",
-      "read": "read in part",
+      "read": "read",
       "shelfmark": "Archivo Histórico de Euskadi (AHE), signatura 23.6 (1), Badator 3431673, digital folder 0001/027942, frame 50",
       "date": "13 January 1937",
       "year": 1937,
@@ -182,7 +182,8 @@
       ],
       "what": "Statistical validation (docs/_validate.py): 231 tokens, 65 types, es-modern order 4: reading -2.383 per letter; random keys -5.964 (z 10.8); key annealed onto shuffled ciphertext best -2.626 (mean -2.793, z 4.7); annealer on the real text -2.783. Verdict: pass.",
       "result": "worked"
-    }
+    },
+    {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
   ],
   "outcome": {
     "validation": {
@@ -215,7 +216,7 @@
       "verdict": "pass",
       "notes": "claimed per-occurrence score -2.383; polyphony 0.0; 3 unread tokens left out; annealer on the real text from random keys reached -2.783"
     },
-    "class": "read in part",
+    "class": "read",
     "key": "partial",
     "method": "read after matching with key from external sources",
     "first_break": true,
@@ -284,7 +285,7 @@
       {
         "doc": "027942_f50", "reading_review": {"grade": "A", "by": "PR review of #5426 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-30", "note": "The whole text was read: twelve cutting blades of each of two models for a Mauser machine, through Federico Llano. Correct Spanish, 25 of 28 words exact; a script written for this review gives the same letters."},
         "label": "AHE 0001/027942 f. 50 · Bilbao Presidency to Bayonne · 13 January 1937",
-        "state": "read in part",
+        "state": "read",
         "transcription": "texts/027942_f50/transcription.txt",
         "decryption": "texts/027942_f50/decryption.txt",
         "reading": "texts/027942_f50/reading.md",

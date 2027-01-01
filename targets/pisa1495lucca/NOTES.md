@@ -4,6 +4,8 @@ Status: no write-up (record in results.json only: deciphered at the time) · rea
 A text of fewer than 40 cipher words is "read" with at most 2 holes (README Conventions); this one has 4, so the floor
 does not apply. Counted by `count.py`.
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 **Who read it before us.** The Anziani's clerk at Pisa deciphered this letter on arrival; his decipherment is written
 letter by letter over the cipher. The readings are his. What is new here: the transcription, the key rebuilt from his
 glosses (`key.tsv`), a check of his glosses against it, and the English. No edition was found. Not an independent

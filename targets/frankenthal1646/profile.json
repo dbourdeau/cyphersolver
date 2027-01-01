@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "25071",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "SOA Zámrsk, Rodinný archiv Piccolominiů (Náchod), inv. č. 25071 (microfilm frame labelled \"31/2\")",
    "date": "12 August 1646 (\"Del Campo a Ilenstatt [?] y 12 de Agosto 1646\")",
    "year": 1646,
@@ -168,7 +168,8 @@
    ],
    "what": "PR #1837 follow-up commit 9ccc8f774ea (minimumnz with OpenAI Codex): interlinear glosses give code groups 65 = Imperador (Italian postscript, 25067_2) and 87 = the Viscount of Turenne (25069_1, between plain que and aya), and corroborate 72 = Principe de Darmstadt on 25069_1; recorded in the working key.tsv only (key_frozen.tsv unchanged). Two more number runs from 25069_1 (fortificadose, podemos mal) added to glosses_followup.tsv. Neither 65 nor 87 occurs in 25071; the count stays 38/42. PR review: 65 and 87 checked on crops of the Vlnas photographs.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
   "validation": {
@@ -201,7 +202,7 @@
    "verdict": "pass",
    "notes": "claimed per-occurrence score -2.258; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -2.442"
   },
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
   "method": "key recovered based on adjacent plaintext",
   "method_basis": "Key built from the contemporary interlinear decipherment of the sibling letter 25067 (same writer, same table, 1646), frozen and tested on the held-out glossed sibling 25069, then applied unchanged to the bare letter 25071.",
@@ -271,7 +272,7 @@
     "reading": "reading_25071.md",
     "translation": "translation_25071.md",
     "language": "es",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.905,
     "summary": "The army has no intention of seeking out the enemy or risking battle unless the enemy attacks Giessen, which would have to be relieved: the Prince of Darmstadt must not be abandoned, if only for the common interest. Turenne has joined the Swedes, who on Queen Christina's orders demanded that the Prince declare himself and disarm or be attacked; he refused and said he would defend himself. The writer reports this today to the Archduke, who has promised to relieve the Prince in any case.",
     "note": "38 of 42 cipher words read directly (90.5%). Two contain doubtful figures (aquel, desarmarse) and two require marked repairs (cathgorica, oy). Original spellings include ny for ni.",

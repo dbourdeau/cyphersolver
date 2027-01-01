@@ -5,6 +5,8 @@ the presidential table 26 of 32; 42 of 51 in all (0.824). Each text is under 40 
 holes, so the floor for short texts does not apply. Key recovered based on plaintext from external sources (each
 table from the other telegram's clear words); key state: partial (6 groups with no value).
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 Contributed by agp1p7 (Feng-Yi (Hamilton) Wang), PR #2592, 17 Dec 2026, with an AI model he does not name. His files
 are kept unchanged in `pr2592/`. This folder supersedes the PR, which put the files inside Brice Dudout's
 [rubio1913](../rubio1913/NOTES.md), the target for the printed Clave núm. 109; these telegrams use two other tables.

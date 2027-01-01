@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "sumter15apr1811",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "NARA RG 59, Despatches from US Ministers to Brazil, M121 roll 2, frames 0203R-0210L",
    "date": "15 April 1811",
    "year": 1811,
@@ -119,7 +119,8 @@
    ],
    "what": "warrofua, with Claude: 667, 736 and 1117 found under written words in Henry Hill's letter of 17 October 1810 (T432 roll 1), 244.366 from its duplicate; 143 to 148 of 164 words. Frames 0265, 0266 and 0287 looked at in the review.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
   "validation": {
@@ -130,7 +131,7 @@
    "verdict": "not applicable",
    "notes": "Short text; see NOTES.md, Checks"
   },
-  "class": "read in part",
+  "class": "read",
   "key": "partial",
   "method": "read after matching with key from external sources",
   "method_basis": "The code was matched with other letters in which a clerk or secretary wrote the words over the numbers (Sumter 1810-13, Poinsett 1811, Humphreys 1793-94, Hill 1810).",
@@ -192,7 +193,7 @@
     "label": "Thomas Sumter Jr. to Joel R. Poinsett, Rio de Janeiro, 15 April 1811, the coded parts",
     "summary": "Sumter advises Poinsett to win over General Elio, doubts the certificate given to the ship Tulip, and warns Poinsett to take care of his person and to write in cipher.",
     "language": "en",
-    "state": "read in part",
+    "state": "read",
     "cipher_words": 164,
     "holes": 16,
     "read_share": 0.902,

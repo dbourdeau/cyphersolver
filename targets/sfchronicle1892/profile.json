@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "1892-07-07",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "San Francisco Chronicle, Thursday 7 July 1892, p. 8, col. 5, PERSONALS. (Newspapers.com image 1236088534)",
    "year": 1892,
    "date": "7 July 1892",
@@ -35,7 +35,7 @@
   },
   {
    "id": "1892-08-06a",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "San Francisco Chronicle, Saturday 6 August 1892, p. 8, col. 4, PERSONALS., upper cipher notice (Newspapers.com image 1236118571)",
    "year": 1892,
    "date": "6 August 1892",
@@ -65,7 +65,7 @@
   },
   {
    "id": "1892-08-06b",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "San Francisco Chronicle, Saturday 6 August 1892, p. 8, col. 4, PERSONALS., lower cipher notice (Newspapers.com image 1236118571)",
    "year": 1892,
    "date": "6 August 1892",
@@ -95,7 +95,7 @@
   },
   {
    "id": "1892-11-01",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "San Francisco Chronicle, Tuesday 1 November 1892, p. 8, col. 4, PERSONALS. (Newspapers.com image 1236483488)",
    "year": 1892,
    "date": "1 November 1892",
@@ -125,7 +125,7 @@
   },
   {
    "id": "1892-11-27",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "San Francisco Chronicle, Sunday 27 November 1892, p. 18, col. 5, PERSONALS. (Newspapers.com image 1236457430)",
    "year": 1892,
    "date": "27 November 1892",
@@ -155,7 +155,7 @@
   },
   {
    "id": "1893-11-19",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "San Francisco Chronicle, Sunday 19 November 1893, p. 16, col. 6, PERSONALS. (Newspapers.com image 1236451356)",
    "year": 1893,
    "date": "19 November 1893",
@@ -274,7 +274,8 @@
    ],
    "what": "Statistical validation (docs/_validate.py): 2,222 read tokens (20 unread), 25 types, es-modern order 4: reading -2.153 per letter; random keys -7.998 (z 8.6); key annealed onto shuffled ciphertext best -4.667 (mean -4.713, z 56.1); annealer on the real text -2.153. Verdict: pass.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 6 texts now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
   "validation": {
@@ -307,7 +308,7 @@
    "verdict": "pass",
    "notes": "claimed per-occurrence score -2.153; polyphony 0.0; 20 unread tokens left out; annealer on the real text from random keys reached -2.153"
   },
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
   "method_basis": "Forward Caesar shift by 1 (cipher - 1 mod 26) in Spanish, recovered directly from the pooled ciphertext of all six notices on es-modern order-4 LM without any key sheet or crib.",
@@ -352,7 +353,7 @@
     "reading": "reading_1892-07-07.md",
     "translation": "translation_1892-07-07.md",
     "language": "es",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.8923,
     "cipher_words": 65,
     "holes": 7,
@@ -369,7 +370,7 @@
     "reading": "reading_1892-08-06a.md",
     "translation": "translation_1892-08-06a.md",
     "language": "es",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.8537,
     "cipher_words": 82,
     "holes": 12,
@@ -385,7 +386,7 @@
     "reading": "reading_1892-08-06b.md",
     "translation": "translation_1892-08-06b.md",
     "language": "es",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.9383,
     "cipher_words": 81,
     "holes": 5,
@@ -402,7 +403,7 @@
     "reading": "reading_1892-11-01.md",
     "translation": "translation_1892-11-01.md",
     "language": "es",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.8182,
     "cipher_words": 66,
     "holes": 12,
@@ -419,7 +420,7 @@
     "reading": "reading_1892-11-27.md",
     "translation": "translation_1892-11-27.md",
     "language": "es",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.8641,
     "cipher_words": 103,
     "holes": 14,
@@ -435,7 +436,7 @@
     "reading": "reading_1893-11-19.md",
     "translation": "translation_1893-11-19.md",
     "language": "es",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.9358,
     "cipher_words": 109,
     "holes": 7,

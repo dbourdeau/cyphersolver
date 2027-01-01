@@ -4,6 +4,8 @@ Status: read in part, 224 of 249 cipher words (90.0%). Letters A and B are read;
 Contributed by Dragynrain (issue #5579, December 2026). Catalogue 13155 (A and B); C is not in the catalogue.
 Method: key recovered from ciphertext-only.
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 [Reading](reading.md) · [English](translation.md) · [key](key.tsv) · [word by word](words.tsv) · [check](decode.py) · [replay](replay.py) · [page](../../docs/lencastre1553.html)
 
 The letter of Diogo da Silva of 1552, sent in the same issue, has another key: `silva1552`.

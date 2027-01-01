@@ -2,6 +2,8 @@
 
 Status: read in part (29 Dec 2026). One four-line notice, 37 cipher words, 154 cipher letters (19 distinct letters). From the native scan alone, 31 of 37 cipher words (83.8%) and 148 of 154 cipher units (96.1%) match the recovered custom ROT13-variant key (`shift_+13` with `t -> s`) verbatim. All six remaining word differences are single-letter discrepancies: three stem from a systematic table collision in which cipher `t` stands for plain `s` in eight words (*Sunday* x2, *Betsy*, *see*, *is*, *necessary*, *Charles*, *Schofield*) while also standing for plain `g` in three words (`TRG` = *[G]ET*, `Zbeavat` = *Mornin[g]* x2), and three are compositor or author slips (`Thagnl` x2 = *Sun[d]ay*, `gq` = *t[o]*). Key state: recovered from the ciphertext alone. No earlier reading was found; we welcome corrections if an earlier reading is known.
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 ## The notice
 
 | Issue | Place | Type | Cipher words | Exact from scan alone | Holes | Read before us |

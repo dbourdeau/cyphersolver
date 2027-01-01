@@ -34,7 +34,7 @@
         "image_quality": "good",
         "notes": "Transcribed from CEHM scans DLXXIII.1.32.21-41.0001.jpg and 0002.jpg (165 two-digit cipher tokens)."
       },
-      "read": "read in part"
+      "read": "read"
     }
   ],
   "system": {
@@ -108,10 +108,11 @@
       ],
       "what": "5,000-trial key-permutation Spanish trigram control yields z = 13.73 (0/5,000 exceedances).",
       "result": "worked"
-    }
+    },
+    {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
   ],
   "outcome": {
-    "class": "read in part",
+    "class": "read",
     "key": "recovered",
     "first_break": true,
     "method": "key recovered from ciphertext-only",
@@ -156,7 +157,7 @@
       {
         "doc": "DLXXIII.1.32.21-41",
         "label": "DLXXIII.1.32.21-41 · 1913-11-22 · Col. J. Guerra (Lampazos) to Lt. Col. Ernesto Robert",
-        "state": "read in part",
+        "state": "read",
         "clear_markup": ">",
         "language": "es",
         "transcription": "transcription.txt",

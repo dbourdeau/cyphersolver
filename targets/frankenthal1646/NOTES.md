@@ -1,5 +1,7 @@
 # Catalogue 2356: Johann Behr von Lahr to Ottavio Piccolomini, camp in the Wetterau, 12 August 1646 (inv. 25071)
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 WAINUT, 12 Nov 2026. Work done with AI language-model agents viewing the photographs, and checked by script as
 described below. No human palaeographer has checked the text. An independent AI language-model agent that took no part
 in the solution reviewed it blind on 12 Nov 2026 (see "Independent review" below).

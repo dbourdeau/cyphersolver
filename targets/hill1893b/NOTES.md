@@ -1,5 +1,7 @@
 # James J. Hill’s telegrams to Marcus Daly and John W. Sterling in Slater’s code at +400, 1893–1896
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 “Case should be set for hearing on bill and answer. Court will sit and judgment can be rendered immediately, then appeal
 from judgment goes directly to Supreme Court United States.” Hill sent these instructions to a New York lawyer two days
 after telling him that “Horn” was to manage the case. The case was very probably a stockholder’s suit *against* Hill’s

@@ -40,7 +40,7 @@
   },
   {
    "id": "deleon_14",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Library of Congress, Manuscript Division, Confederate States of America records (MSS16550), microfilm reel 9, images 100-104 (cipher on 102)",
    "date": "20 January 1864",
    "year": 1864,
@@ -171,10 +171,11 @@
    "what": "The dotted v as i or as u, and the third word of the last line: no reading that the signs support.",
    "result": "failed"
   },
-  {"date": "2026-12-22", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 198 tokens, 20 types, en-modern order 4: reading -2.95 per letter; random keys -6.886 (z 6.3); key annealed onto shuffled ciphertext best -3.79 (mean -3.938, z 9.8); annealer on the real text -3.04. Verdict: pass.", "result": "worked"}
+  {"date": "2026-12-22", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 198 tokens, 20 types, en-modern order 4: reading -2.95 per letter; random keys -6.886 (z 6.3); key annealed onto shuffled ciphertext best -3.79 (mean -3.938, z 9.8); annealer on the real text -3.04. Verdict: pass.", "result": "worked"},
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {"validation": {"date": "2026-12-22", "model": "en-modern", "file": "validation.tsv", "tokens": 198, "types": 20, "tokens_per_type": 9.9, "score": -2.95, "nulls": {"random keys": {"n": 200, "mean": -6.886, "sd": 0.628, "max": -4.89, "z": 6.3, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -3.938, "sd": 0.101, "max": -3.79, "z": 9.8, "p": 0.1429}}, "power": -3.04, "verdict": "pass", "notes": "claimed per-occurrence score -2.95; polyphony 0.0; 9 unread tokens left out; annealer on the real text from random keys reached -3.04"}, 
-  "class": "read in part",
+  "class": "read",
   "key": "partial",
   "method": "key recovered based on adjacent plaintext",
   "first_break": false,
@@ -250,7 +251,7 @@
     "reading": "reading/deleon_14.md",
     "summary": "He repeats the item of No. 13, asks whether more money should be spent this way, and says that a sum, or some money, is needed to carry out pledges and prevent a reaction.",
     "language": "en",
-    "state": "read in part",
+    "state": "read",
     "cipher_markup": "‹›",
     "read_share": 0.813,
     "cipher_words": 32,

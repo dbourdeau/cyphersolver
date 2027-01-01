@@ -1,5 +1,7 @@
 # Ormanetto 1573: copy of Philip II's letter to the nuncio, with two cipher passages. READ (key from outside, 1 Oct 2026; measured 98.0%, 5 Oct 2026)
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 Catalogue item 259 (class C). ASV (AAV), Segreteria di Stato, Spagna 7 (DECODE "i. 1025, doss. 7"), ff. 303r–304r,
 address leaf f. 320v. DECODE R116 (Non-decrypted, 2 images + address leaf, transcription by KL, 18 Aug 2020).
 

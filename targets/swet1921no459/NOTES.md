@@ -2,6 +2,8 @@
 
 Status: no write-up (one of the Soviet radiograms of 1921, listed on the page of targets/swet1921). Read in part: 86 of 93 cipher words stand whole (92.5%).
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 Contributed by Neil (GitHub collierneil) with Claude (Anthropic), [issue #4444](https://github.com/dbourdeau/cyphersolver/issues/4444), CC BY 4.0. These notes, `decode.py` and `profile.json` were written by the review.
 
 [Transcription](transcription.txt) · [table](key.tsv) · [order](key.json) · [output of the key](decryption.txt) · [Russian reading](reading.md) · [English translation](translation_en.md) · [decoder](decode.py)

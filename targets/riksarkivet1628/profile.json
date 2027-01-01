@@ -232,7 +232,8 @@
       "kind": "verification",
       "what": "Added Transcription doubts section to NOTES; retry marked n/a (key unchanged, open pieces limited by the photographs).",
       "result": "partial"
-    }
+    },
+    {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
   ],
   "outcome": {
     "validation": {
@@ -273,7 +274,7 @@
       "sender or date identified",
       "catalogue correction"
     ],
-    "class": "read in part",
+    "class": "read",
     "fraction_read": 1.0,
     "fraction_read_method": "measured",
     "fraction_read_source": "23 Oct 2026, re-reading: the one document (R4330 + R4331) reads, so all 955 figures (_check_profile --measure on bremen_transcription.txt, GLOSS lines removed) are in text that reads; inside it 4 of 132 cipher words and 6 name numbers stay holes (bremen1631_alignment.tsv).",
@@ -329,7 +330,7 @@
         "transcription": "bremen_transcription.txt",
         "decryption": "bremen_decoded.txt",
         "summary": "Two German letters of Johann Friedrich, archbishop of Bremen, to Johan Adler Salvius, Swedish resident at Hamburg, pressing for Swedish succour (foot, dragoons, 'etliche tausend') against Gronsfeld's and Bönninghausen's imperial/League troops in Westphalia; he fears the Lüneburg country will be ravaged and asks that the Stift be included in the accord if the Neuenburg garrison marches out. Both letters are in one file each (R4330 and R4331 image sections).",
-        "state": "read in part",
+        "state": "read",
         "language": "de",
         "reading": "bremen1631_reading.md",
         "translation": "bremen1631_en.md",

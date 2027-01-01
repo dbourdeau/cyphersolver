@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "D4_245_1_015_027",
-   "read": "read in part",
+   "read": "not read",
    "shelfmark": "Hessisches Staatsarchiv Darmstadt (HStAD), D 4, 245/1, digital images 015-027 (five cipher-bearing letters: 22 Jan, 7 Feb, 20 Feb, 22 Feb, and 30 Jul 1649)",
    "date": "22 Jan - 30 Jul 1649",
    "year": 1649,
@@ -184,7 +184,8 @@
    "kind": "access",
    "what": "Same issue: all 5 frames of D 4, Nr. 245/3 (1654 correspondence) and boundary frames 001-002, 020-021 of D 4, Nr. 245/2 screened by the contributor: clear Kurrent, no cipher, no key sheet. Not opened by the maintainers.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now decoded, not read; class read in part -> not read. No word was read or counted again.", "result": "partial"}
  ],
  "outcome": {
   "validation": {
@@ -192,7 +193,7 @@
    "verdict": "not applicable",
    "notes": "Not run: a 37-word simple substitution read from the frames by the contributor; the replay (decode_layer2.py) gives a value to every letter and German to every word. The n-gram test was not run on it."
   },
-  "class": "read in part",
+  "class": "not read",
   "key": "partial",
   "method": "key recovered from ciphertext-only",
   "method_basis": "Layer-2 key rebuilt from the ciphertext by the contributor (issue #2097); the clear German around the cipher was read for sense and may have fixed the weak letters m, o, l, y, which is asked in the issue. The person signs are unread.",
@@ -295,7 +296,7 @@
    {
     "doc": "D4_245_1_015_027",
     "language": "de",
-    "state": "read in part",
+    "state": "decoded, not read",
     "summary": "Five 1649 letters of Landgravine Sophie Eleonore to her son Ludwig at Gottorf about his marriage negotiations and family news; the inline letter cipher (37 words) says, for example, that the writer's lord and husband is in good humour and that someone has gone to Nuremberg; the person signs are unread.",
     "transcription": [
      "transcription.txt",

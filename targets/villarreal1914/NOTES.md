@@ -2,6 +2,8 @@
 
 Status: read in part (first break; every remaining gap is blocked from outside).
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 **Count: 33 of 39 cipher words straight from the key (84.6%); 185 of 191 cipher groups exact (96.9%).** The remaining six words consist of four single-digit telegraph or encoding slips on the only surviving copy (*gr[a]l*, *[H]errera*, *Sán[c]hez*, *teleg[r]afiando*), one unconfirmed singleton *47* in *cor[r]eos* (probable one-digit slip for *97 = r*, or third homophone for *r* in column 7), and one unsettled singleton word code *69* between *timbres* and *documentos*. From the image alone the count is identical: every number is typed and clear. `python decode.py --check` prints the counts and checks every file.
 
 [Reading](reading.md) · [English](translation.md) · [key](key.tsv) · [word by word](words.tsv) · [transcription](transcription.txt) · [key output](decryption.txt) · [sources](sources.tsv)

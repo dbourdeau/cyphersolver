@@ -24,7 +24,7 @@
     "image_quality": "fair",
     "notes": "Two blind AI readers (A, B) in full, a third (C) on the disputed groups of 7152; settled where they agree (data/settled_<cat>.tsv). No person checked the images. 20 Dec 2026: further key-blind AI readers read nine disputed groups (four settled, one unsettled); 232 of 247 groups read by collation with item 10 and item 8."
    },
-   "read": "read in part",
+   "read": "read",
    "plaintext": {
     "location": [
      "separate collection"
@@ -353,7 +353,8 @@
    "kind": "verification",
    "what": "Independent check by a separate AI agent (Claude Opus 5.5): reproduced the collation, K5, the stamped tests and the structure results; found the count script took reader A's reading where readers disagreed and counted three 7142 holes, overstated the K4 errors as one-place slips, and that 1853 rests on a disputed digit. All corrected; shares re-measured: K1 alone 456 (35.3%), K1 and K5 743 of 1,291 (57.6%); 7142 232 of 247.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class stays read in part. No word was read or counted again.", "result": "partial"}
  ],
  "outcome": {
   "class": "read in part",
@@ -461,7 +462,7 @@
    {
     "doc": "ffa-wqgjhy-7-item4",
     "language": "zh",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.939,
     "cipher_words": 247,
     "holes": 15,

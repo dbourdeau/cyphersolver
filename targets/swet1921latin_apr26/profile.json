@@ -14,7 +14,7 @@
     ],
     "source": "Heading and Russian closing service note in clear; no decipherment on the sheet."
    },
-   "read": "read in part",
+   "read": "read",
    "date": "1921-04-23",
    "year": 1921,
    "shelfmark": "NARA, RG 59, M316, roll 42, frame 0247; second copy CAW-WBH I.301.8.660, part 4, PDF p. 34 (catalogue 9076)",
@@ -139,10 +139,11 @@
    "kind": "literature search",
    "what": "Credit check after George Lasry's credit list of 30 December 2026 (research/ww1ciphers_lasry_2026-12-30/requests.md): our pull request 4485, opened 27 Dec 2026 19:47 UTC confirmed with gh; his ww1ciphers reading (f17e5c9eb, 27 Dec 2026 09:30 UTC) came first; credited as prior solution, first_break set to false.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
-  "class": "read in part",
+  "class": "read",
   "key": "partial",
   "first_break": false,
   "method": "read with known key",
@@ -211,7 +212,7 @@
    {
     "doc": "12679",
     "label": "Berlin to Moscow, Funkspruch Nr. 291 (23 April 1921, intercepted 26 April 1921)",
-    "state": "read in part",
+    "state": "read",
     "transcription": "transcription_collated.txt",
     "decryption": "decryption_collated.txt",
     "reading": "reading.md",

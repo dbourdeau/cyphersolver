@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "180",
-   "read": "read in part",
+   "read": "read",
    "date": "11 August 1874",
    "year": 1874,
    "country": "Japan",
@@ -257,10 +257,11 @@
    "kind": "reading",
    "result": "partial",
    "what": "Local Sol high sentence and lexical review. 76/79 cipher words read including direct period glosses, 71/79 with key lookup alone. The no. 180 digit-order and May-table comparisons leave uncertain groups marked."
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {"validation": {"date": "2026-12-15", "verdict": "not applicable", "notes": "documented period code tables applied, not a recovered key; kana phrase code with Japanese plaintext"}, 
-  "class": "read in part",
+  "class": "read",
   "key": "partial",
   "method": "read with known key",
   "method_basis": "Applied a known table in the Waseda papers and dated archival revisions to the office copies. Part of the reading is read from existing decipherment: telegram 180 reads only 4 of 10 words from the key, and five more come from the period clerk's glosses; over all six telegrams 71 of 79 cipher words come from the key alone and 76 of 79 with the glosses.",
@@ -284,7 +285,7 @@
     "transcription": "witnesses/aug11-no180.md",
     "reading": "texts/180-ja.txt",
     "translation": "texts/180-en.txt",
-    "state": "read in part",
+    "state": "read",
     "reading_review": {
      "grade": "B",
      "by": "PR review of #2264 (AI agent, for the maintainers); not a person",

@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "c62-1688-11-25",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "AHNOB, FRIAS,C.61 (PARES 3962172), image 62",
    "date": "1688-11-25",
    "year": 1688,
@@ -209,7 +209,8 @@
    ],
    "what": "Statistical validation (docs/_validate.py): 387 tokens, 122 types, es-golden-age order 4: reading -1.971 per letter; random keys -2.952 (z 7.8); key annealed onto shuffled ciphertext best -1.932 (mean -1.981, z 0.3); annealer on the real text -1.928. Verdict: underdetermined.",
    "result": "partial"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class stays read in part. No word was read or counted again.", "result": "partial"}
  ],
  "outcome": {
   "method": "key recovered based on adjacent plaintext",
@@ -292,7 +293,7 @@
     "language": "es",
     "reading": "reading/c62_25nov1688_reading_K5.txt",
     "translation": "reading/c62_25nov1688_en.md",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.871,
     "reading_review": {
      "grade": "B",

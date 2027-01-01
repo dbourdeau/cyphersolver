@@ -1,5 +1,7 @@
 # Milanese instruction in cipher on Modena and Reggio, 22 March [1514?] (catalogue 496, "H. Moronus")
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 Filed 8 Dec 2026 from issue #1497 by Andreas Jäger (JaegerAndi), with Claude Opus 5.5; maintainer review the same day
 (round 23). Data: `contributor_jaeger/` (his Zenodo archive, doi:10.5281/zenodo.24960593, CC BY 4.0, unchanged; no
 images). Our files: `reading_it.md`, `replay.py`, `validation.tsv`, `profile.json`, this file.

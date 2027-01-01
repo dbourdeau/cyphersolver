@@ -5,7 +5,7 @@
   "documents": [
     {
       "id": "6252",
-      "read": "read in part",
+      "read": "not read",
       "date": "1921-07-15",
       "year": 1921,
       "shelfmark": "CAW-WBH, NDWP Division II, I.301.8.660, part 3, folio 326, PDF p. 47 (Moscow no. 252, Polpred no. 344)",
@@ -112,10 +112,11 @@
       ],
       "what": "Ran zero-leakage masked controls on frozen external targets/swet1921 assets: 5,000 random width-20 orders (SWET-TB z=+17.49, DVP4 z=+9.88, 0/5000), 5,000 shuffled CTs (SWET-TB z=+17.98, DVP4 z=+9.57, 0/5000), 20 search-matched SA refits 48x25k (SWET-TB margin +1.1083, DVP4 margin +0.6364, 0/20), and naive first-5 truncation blind check (SWET-TB z=+16.02, 0/5000).",
       "result": "worked"
-    }
+    },
+    {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now decoded, not read; class read in part -> not read. No word was read or counted again.", "result": "partial"}
   ],
   "outcome": {
-    "class": "read in part",
+    "class": "not read",
     "key": "recovered",
     "first_break": true,
     "method": "key recovered from ciphertext-only",
@@ -177,7 +178,7 @@
         "reading_review": {"grade": "B", "by": "PR review of #4495 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-28", "note": "Decoded again with a separate script: the same text; 24 of 70 words whole. The sense of most sentences is clear and the sum 9,065,000 + 7,400,000 + 1,750,000 = 18,215,000 is right, but the sheet is cut and 46 words have a gap. Sheet not compared."},
         "doc": "6252",
         "label": "Pyotr Voykov (Moscow) to Berlin Polpredstvo, SWET radiogram no. 344 (15 July 1921)",
-        "state": "read in part",
+        "state": "decoded, not read",
         "decryption": "decryption.txt",
         "reading": "reading.md",
         "translation": "translation.md",

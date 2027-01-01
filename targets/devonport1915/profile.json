@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "1",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "US National Archives, RG 242, T1022, roll 1173 (NAID 336913884), frame 177, sheet 146",
    "date": "1915-03-10",
    "year": 1915,
@@ -119,10 +119,11 @@
    "kind": "literature search",
    "what": "Notice of 8 March 1915 in the New Zealand Gazette, no. 64, p. 1763, opened in the review: coast lights, pilots between the Downs and Great Yarmouth from 10 March, pilot steamers off Deal Pier, the St. Helens station closed.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {"validation": {"date": "2026-12-30", "verdict": "not applicable", "notes": "A Vigenere key moves the whole alphabet, so the test of single sign values does not fit it. The review tested the key itself: a search over key lengths 1 to 8 and 20 shuffled copies (NOTES.md, Evidence)."}, 
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
   "method_basis": "The key comes out of the first 96 letters by an English letter model.",
@@ -153,7 +154,7 @@
    {
     "doc": "1",
     "label": "Admiral, Devonport, to homeward-bound British ships, 10 March 1915",
-    "state": "read in part",
+    "state": "read",
     "language": "en",
     "transcription": "transcription.txt",
     "decryption": "decryption.txt",

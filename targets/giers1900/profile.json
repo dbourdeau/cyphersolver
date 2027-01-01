@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "img627",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "PAAA, RZ 201/18497, images 627-628",
    "date": "30 May 1900",
    "year": 1900,
@@ -40,7 +40,7 @@
   },
   {
    "id": "img650",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "PAAA, RZ 201/18497, images 650-651",
    "date": "2 June 1900",
    "year": 1900,
@@ -75,7 +75,7 @@
   },
   {
    "id": "img669",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "PAAA, RZ 201/18497, images 669-670",
    "date": "4 June 1900",
    "year": 1900,
@@ -110,7 +110,7 @@
   },
   {
    "id": "img675",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "PAAA, RZ 201/18497, images 675-676",
    "date": "5 June 1900",
    "year": 1900,
@@ -145,7 +145,7 @@
   },
   {
    "id": "img684",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "PAAA, RZ 201/18497, images 684-685",
    "date": "7 June 1900",
    "year": 1900,
@@ -274,10 +274,11 @@
    ],
    "what": "Images 669 and 675 follow the ministers' common telegram as printed in French and English, point by point.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 5 texts now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {"validation": {"date": "2026-12-25", "verdict": "pass", "file": "verification/control.txt", "notes": "Own control (verification/control.py), not docs/_validate.py, which has no Russian model for this period: each of the four shifts ranks first of 26, and none of 10,000 random alphabet orders scores as well. The held-out test was passed, but only 42 of its 120 letters read with the frozen key."}, 
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
   "method_basis": "Annealing on the ciphertext with Russian letter statistics; the printed versions of the common telegram were not used.",
@@ -339,7 +340,7 @@
     "reading": "reading_627.md",
     "translation": "translation_627.md",
     "language": "ru",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.7647,
     "cipher_words": 34,
     "holes": 8,
@@ -356,7 +357,7 @@
     "reading": "reading_650.md",
     "translation": "translation_650.md",
     "language": "ru",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.9333,
     "cipher_words": 45,
     "holes": 3,
@@ -373,7 +374,7 @@
     "reading": "reading_669.md",
     "translation": "translation_669.md",
     "language": "ru",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.9444,
     "cipher_words": 54,
     "holes": 3,
@@ -390,7 +391,7 @@
     "reading": "reading_675.md",
     "translation": "translation_675.md",
     "language": "ru",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.8393,
     "cipher_words": 56,
     "holes": 9,
@@ -407,7 +408,7 @@
     "reading": "reading_684.md",
     "translation": "translation_684.md",
     "language": "ru",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.907,
     "cipher_words": 43,
     "holes": 4,

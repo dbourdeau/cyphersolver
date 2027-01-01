@@ -2,6 +2,8 @@
 
 Status: in progress. View 152 is read in part: 64 of 80 words (80.0%). The letter of the Marquis of Bedmar of 5 August 1620 has its clear translation of the time in the same volume.
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 Madrid, Biblioteca Nacional de España, MSS/18421, letters received in 1620 by Diego Sarmiento de Acuña, Count of Gondomar, Spanish ambassador in London. Found, copied and read by Carlos Ortega (coforfe) with Claude Code, issue #4580, 28 December 2026; CC BY 4.0. Study and all files: https://github.com/coforfe/cartas-gondomar-1620.
 
 | Text | Where | Signs | State |

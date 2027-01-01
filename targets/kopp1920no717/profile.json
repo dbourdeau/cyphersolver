@@ -5,7 +5,7 @@
   "documents": [
     {
       "id": "6634",
-      "read": "read in part",
+      "read": "not read",
       "shelfmark": "Central Military Archive, Warsaw (CAW-WBH), NDWP Division II, I.301.8.660, part 5, PDF pp. 90-91 (Torun 57/3, fol. 651)",
       "date": "10 December 1920 (relayed 11/12; catalogue entry lists 12 December)",
       "year": 1920,
@@ -164,10 +164,11 @@
       "kind": "reading",
       "what": "Built full alignments, Russian readings, and English translations applying all internal review corrections and stricter bar choices: 6634 at 42/131 strict words (32.1%, Row 25 kept unread, G108 kept cupped ilmuk -> [?Нансену]); 6637 at 7/36 strict words (19.4%, decoded, not read, G024 6-letter pdupst masked to pdu?t).",
       "result": "partial"
-    }
+    },
+    {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now decoded, not read; class read in part -> not read. No word was read or counted again.", "result": "partial"}
   ],
   "outcome": {
-    "class": "read in part",
+    "class": "not read",
     "key": "recovered",
     "method": "key recovered from ciphertext-only",
     "method_basis": "Width-24 column order (SALAMBO Key 68) recovered from 6634 ciphertext alone via simulated annealing with rows 26-31 held out, reproduced 24/24 in an internal model review from a separate transcription (not shipped), and applied unchanged to sibling wire 6637.",
@@ -262,7 +263,7 @@
         "translation": "6634/translation_en.md",
         "language": "ru",
         "clear_markup": ">",
-        "state": "read in part",
+        "state": "decoded, not read",
         "cipher_words": 131,
         "holes": 89,
         "read_share": 0.320611,

@@ -5,7 +5,7 @@
   "documents": [
     {
       "id": "ahsedena-481-5-101-8-p270-275",
-      "read": "read in part",
+      "read": "read",
       "shelfmark": "AHSEDENA, Fondo Operaciones Militares, exp. XI/481.5/101, tomo VIII, PDF pp. 270-275",
       "date": "18 September 1918",
       "year": 1918,
@@ -127,10 +127,11 @@
       ],
       "what": "Maintainers, from Brice Dudout's review of PR #4742: replay.py now reads reading.md (its typed copy differed in 16 words, which are now marked); K5:s = h (8 words, the sheet has s at two places checked on p. 270); Mendes kept as the writer's spelling (3 words). docs/_replay.py --check: 875 of 949 words of the reading (92.2%), 74 marked, 1 supplied, 0 unmarked. control.py not run again.",
       "result": "worked"
-    }
+    },
+    {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
   ],
   "outcome": {
-    "class": "read in part",
+    "class": "read",
     "key": "recovered",
     "method": "key recovered from ciphertext-only",
     "method_basis": "All 5 mixed alphabets of key 'ONCE' independently recovered from ciphertext alone across all 5 cipher pages (4,735 cipher letters; prior 27 Dec 2026 five-alphabet solution and draft opening on p. 270 recorded in research/sweep_2026-12-27_ahsedena_4815/make.py and catalogue #12996). 875/949 words of the reading (92.2%) match the key mechanically (778 exact + 1 i/y + 96 declared polyphony); 74 words with clerk/transcription slips are bracketed and one word is supplied.",
@@ -177,7 +178,7 @@
         "reading": "reading.md",
         "translation": "translation.md",
         "language": "es",
-        "state": "read in part",
+        "state": "read",
         "cipher_words": 949,
         "holes": 74,
         "read_share": 0.922,

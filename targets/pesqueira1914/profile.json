@@ -161,10 +161,11 @@
       "kind": "verification",
       "what": "Review by an AI agent for the maintainers. All 13 groups of six columns were compared with the scan by an AI agent. The typed telegram of 29 October (PDF p. 262) has no difference. In the handwritten sheets of 3 November (PDF pp. 242-244) 14 letters were corrected. A second AI copy, made without the key, agrees with ten of them; the other four are u/n or in/m, which this hand writes alike, so there the sense decides. With them 60 of 67 cipher words are exact.",
       "result": "worked"
-    }
+    },
+    {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
   ],
   "outcome": {
-    "class": "read in part",
+    "class": "read",
     "key": "recovered",
     "method": "key recovered from ciphertext-only",
     "method_basis": "Independent re-solution: single 6-column transposition permutation (3,0,1,2,5,4) opens all 13 blocks across both the 29 Oct and 3 Nov 1914 telegrams and ranks #1 of all 720 permutations (z = +7.00).",
@@ -240,7 +241,7 @@
         "reading": "reading.md",
         "translation": "translation.md",
         "language": "es",
-        "state": "read in part",
+        "state": "read",
         "read_share": 0.9167,
         "cipher_words": 60,
         "holes": 5,

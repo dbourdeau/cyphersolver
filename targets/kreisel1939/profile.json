@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "F.T. 1417/962",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "NARA, RG 242, T1022, roll 2947, frame 406 (W/T log of the Linienschiff Schleswig-Holstein), F.T. 1417/962",
    "date": "9 August 1939",
    "year": 1939,
@@ -69,7 +69,7 @@
   },
   {
    "id": "F.T. 1447",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "NARA, RG 242, T1022, roll 2947, frame 404 (W/T log of the Linienschiff Schleswig-Holstein), F.T. 1447",
    "date": "9 August 1939",
    "year": 1939,
@@ -283,7 +283,8 @@
    "kind": "transcription",
    "what": "Review: frames 404, 406 and 411 at full size. The five doubted letters of F.T. 1417 stand as first posted. F.T. 1447 group 23 is jveo. F.T. 1653/972 copied again from the shapes (21 letters differ): 5 of 13 words straight from the key, the middle gives German. The key was known. Word count by decode.py --check: 102 of 140 with the lost group.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 2 texts now read; class stays read in part. No word was read or counted again.", "result": "partial"}
  ],
  "outcome": {
   "class": "read in part",
@@ -340,7 +341,7 @@
    {
     "doc": "F.T. 1417/962",
     "label": "F.T. 1417/962, frame 406",
-    "state": "read in part",
+    "state": "read",
     "language": "de",
     "transcription": "transcription.txt",
     "decryption": "decryption.txt",
@@ -388,7 +389,7 @@
    {
     "doc": "F.T. 1447",
     "label": "F.T. 1447, frame 404",
-    "state": "read in part",
+    "state": "read",
     "language": "de",
     "transcription": "transcription.txt",
     "decryption": "decryption.txt",

@@ -39,7 +39,7 @@
     },
     {
       "id": "L2_1790-91",
-      "read": "read in part",
+      "read": "read",
       "shelfmark": "Stockholm, Riksarkivet, Kungliga arkiv, Hertig Karl d.y., SE/RA/710003/03/010/K 376 (image series A0073771), images 00029R and 00030L (upside down)",
       "date": "autumn 1790 to early 1791 (contributor's dating)",
       "year": 1790,
@@ -175,10 +175,11 @@
       "kind": "verification",
       "what": "Verification by Brice Dudout (issue #2523, with Claude agents; partly blind: the duke's interlinear decipherment is on the image): letter 2, 00029 P_03-P_08, 68 groups: 61/68 agree raw; 789/759, 383/363, 662/602, 349/359 and 897/887 settled in the repository's favour by the duke's words; P_06 #14 481 or 487 undecided (no gloss; \"au Préfet Fircks\" favours 481); P_05 #5 328 has an overwritten last digit and the duke wrote \"li\" (528); P_07 379 confirmed. No key value changed; counts unchanged.",
       "result": "worked"
-    }
+    },
+    {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
   ],
   "outcome": {
-    "class": "read in part",
+    "class": "read",
     "key": "recovered",
     "method": "read with known key",
     "method_basis": "The key 'No 2 Clée pour Déchiffrer' is bound in the same file; it is applied, not rebuilt.",
@@ -258,7 +259,7 @@
         "reading": "reading_letter2.txt",
         "translation": "translation_letter2.txt",
         "language": "fr",
-        "state": "read in part",
+        "state": "read",
         "read_share": 0.946,
         "summary": "A Courland correspondent tells Duke Karl, his Grand Master, that his brother and son left Russian service rather than fight Sweden, asks for orders to Fircks and Sasse and diplomas for Dörper, and urges him to seize the moment: the Duke of Courland is childless and at odds with his nobility, and the Empress may welcome a match to seal the recent peace.",
         "reading_review": {

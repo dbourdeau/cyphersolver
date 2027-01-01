@@ -4,6 +4,8 @@ Status: **read in part**
 Key state: recovered
 Method: key recovered from ciphertext-only.
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 Not in the catalogue. Letters of Pieter van Brederode from Germany to The Hague, mostly in clear; names, sums and single phrases are in cipher. Letter 2 was printed in 1962 with its numbers and without a reading (Veenendaal, RGP 108, no. 92). The archive's list gives it to Duke Johann Wilhelm of Jülich; it is Brederode's. Dates are as he wrote them. Scans: [inv. 6016](https://www.nationaalarchief.nl/onderzoeken/archief/1.01.02/invnr/6016), [inv. 1490](https://www.nationaalarchief.nl/onderzoeken/archief/3.01.14/invnr/1490). [brederode1621](../brederode1621/NOTES.md) and [brederode1620](../brederode1620/NOTES.md) have other keys.
 
 - 1. Stettin, 17 October 1604, to the griffier, Nationaal Archief, The Hague, 1.01.02 inv. 6016, scan 0187 right: 14 of 15 cipher words, read (rule for short texts)

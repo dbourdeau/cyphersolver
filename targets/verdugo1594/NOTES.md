@@ -2,6 +2,8 @@
 
 Status: read in part. The passage of 17 June 1594 has 28 of 32 words whole; each of the other four has one lost sign, supplied from the sense. The five other pieces are read.
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 Contributed by Jacob Houtrouw (TheLightningCount), with Claude (issues #3771 and #3800, CC BY 4.0). Brice Dudout first described inv. 1462.491 (issue #387). Scans: Groninger Archieven, toegang 2100.
 
 ## The pieces

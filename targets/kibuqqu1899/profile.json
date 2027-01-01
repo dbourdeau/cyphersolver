@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "1899-10-28",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "BnF JOD-220, Le Journal (Paris), 28 October 1899, p. 4, Petite correspondance (bpt6k76226626)",
    "date": "28 October 1899",
    "year": 1899,
@@ -89,10 +89,11 @@
    "kind": "verification",
    "what": "Key run by script; 11 of 14 words without a correction.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
   "method_basis": "Alphabet fitted on the notice alone.",
@@ -140,7 +141,7 @@
     "decryption": "decryption.txt",
     "reading": "reading.md",
     "translation": "translation.md",
-    "state": "read in part",
+    "state": "read",
     "language": "fr",
     "cipher_words": 14,
     "holes": 3,

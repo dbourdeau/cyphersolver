@@ -1,5 +1,7 @@
 # Kolbeck and Olga de Visser's symbol message for San Antonio, seized at Laredo, February 1917 (BI case OG 2889)
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 **Read in part.** The [Spanish reading](minimumnz/reading_es.txt) covers
 13 of 16 words on eight lines. ACETO, FRONTE and HOROTSWISCHKA remain
 tentative. WAINUT located the message and strip in October 2026. Jacob

@@ -5,7 +5,7 @@
   "documents": [
     {
       "id": "caw-660-3-p5-6-cat9033",
-      "read": "read in part",
+      "read": "read",
       "shelfmark": "Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), I.301.8.660 part 3, PDF pp. 5-6",
       "date": "1921-07-14",
       "year": 1921,
@@ -127,10 +127,11 @@
       "kind": "transcription",
       "what": "All 142 groups on CAW-WBH I.301.8.660/3 pp. 5–6 were re-verified at 220 DPI on 25 Dec 2026, confirming all 3 maintainer-flagged `7`/`2` groups on p. 6 plus 3 additional `7`/`1`/`2` misreadings (`91701→91101`, `902220→902270` normalized in `key.json` as `90270`, `21271→71271`, `28775→78775`, `39279→39779`, `61287→61787`), raising exact words from 43/64 (67.2%) to 48/63 (76.2%; removing the spurious `[или]` formerly spanning unmapped pair `61` plus `42→47=в`) and exact scored pairs from 301/328 (91.8%) to 307/328 (93.6%) with 0.0% unmarked differences.",
       "result": "worked"
-    }
+    },
+    {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
   ],
   "outcome": {
-    "class": "read in part",
+    "class": "read",
     "key": "not applicable",
     "method": "read with known key",
     "method_basis": "Uses Craig Vander Galien's frozen targets/swet1921/key.tsv substitution table unchanged together with 22-column SWET Order 098 permutation [8, 20, 17, 10, 13, 3, 4, 18, 15, 7, 5, 2, 6, 14, 0, 19, 16, 1, 11, 12, 9, 21]; 48 of 63 cipher words are exact (76.19%, 307/328 scored pairs exact = 93.6%, 0.0% unmarked differences).",
@@ -207,7 +208,7 @@
         "reading": "reading.md",
         "translation": "translation.md",
         "language": "ru",
-        "state": "read in part",
+        "state": "read",
         "reading_review": {
           "grade": "B",
           "by": "PR review of #3102 (AI agent, for the maintainers); not a person",

@@ -173,7 +173,7 @@
   },
   {
    "id": "1908-07-18",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "El Liberal (Madrid), 18 July 1908, p. 4 (Biblioteca Nacional de España, Hemeroteca Digital)",
    "year": 1908,
    "date": "1908-07-18",
@@ -313,7 +313,7 @@
   },
   {
    "id": "1908-09-07",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "El Liberal (Madrid), 7 September 1908, p. 4 (Biblioteca Nacional de España, Hemeroteca Digital)",
    "year": 1908,
    "date": "1908-09-07",
@@ -481,7 +481,7 @@
   },
   {
    "id": "1908-12-16",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "El Liberal (Madrid), 16 December 1908, p. 4 (Biblioteca Nacional de España, Hemeroteca Digital)",
    "year": 1908,
    "date": "1908-12-16",
@@ -537,7 +537,7 @@
   },
   {
    "id": "1909-01-20",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "El Liberal (Madrid), 20 January 1909, p. 4 (Biblioteca Nacional de España, Hemeroteca Digital)",
    "year": 1909,
    "date": "1909-01-20",
@@ -702,7 +702,8 @@
    ],
    "what": "decode.py applies the key to every copy: 721 of 752 cipher words, 31 holes.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 4 texts now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
   "validation": {
@@ -710,7 +711,7 @@
    "verdict": "not applicable",
    "notes": "The key has at most nine figures with a fixed order; a permuted letter key is not the right test. control.py tries all 120 vowel orders instead."
   },
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
   "first_break": true,
@@ -887,7 +888,7 @@
    {
     "doc": "1908-07-18",
     "label": "El Liberal, 18 July 1908",
-    "state": "read in part",
+    "state": "read",
     "language": "es",
     "transcription": "transcription_1908-07-18.txt",
     "decryption": "decryption_1908-07-18.txt",
@@ -997,7 +998,7 @@
    {
     "doc": "1908-09-07",
     "label": "El Liberal, 7 September 1908",
-    "state": "read in part",
+    "state": "read",
     "language": "es",
     "transcription": "transcription_1908-09-07.txt",
     "decryption": "decryption_1908-09-07.txt",
@@ -1129,7 +1130,7 @@
    {
     "doc": "1908-12-16",
     "label": "El Liberal, 16 December 1908",
-    "state": "read in part",
+    "state": "read",
     "language": "es",
     "transcription": "transcription_1908-12-16.txt",
     "decryption": "decryption_1908-12-16.txt",
@@ -1173,7 +1174,7 @@
    {
     "doc": "1909-01-20",
     "label": "El Liberal, 20 January 1909",
-    "state": "read in part",
+    "state": "read",
     "language": "es",
     "transcription": "transcription_1909-01-20.txt",
     "decryption": "decryption_1909-01-20.txt",

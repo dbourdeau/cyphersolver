@@ -2,6 +2,8 @@
 
 Status: read in part (42 of 50 cipher words, 84%, are given by the table; the other 8 are slips of the scribe, corrected and marked, and count as holes). No word is left without a reading. Not checked by a reader of Arabic.
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 A second cipher in the same volume, made of signs, has its own folder: `targets/arabe2828signs/` (one key, one entry).
 
 ## What it is

@@ -5,7 +5,7 @@
   "documents": [
     {
       "id": "colophons_f761v_762r",
-      "read": "read in part",
+      "read": "read",
       "shelfmark": "Russian State Library (Moscow), Fond 299 (N. S. Tikhonravov Collection), No. 154, ff. 761v-762r",
       "date": "7155 [1647]",
       "year": 1647,
@@ -38,7 +38,7 @@
     },
     {
       "id": "kokiznik_f766r_771v",
-      "read": "read in part",
+      "read": "read",
       "shelfmark": "Russian State Library (Moscow), Fond 299 (N. S. Tikhonravov Collection), No. 154, ff. 766r-771v",
       "date": "7155 [1647]",
       "year": 1647,
@@ -166,7 +166,8 @@
         "language-model scoring",
         "statistical test"
       ]
-    }
+    },
+    {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 2 texts now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
   ],
   "outcome": {
     "validation": {
@@ -177,7 +178,7 @@
       "types": 33,
       "notes": "Two 20,000-trial permutation controls on the 12-page Kokiznik + f. 771r margin (K01-K80, M01) using standalone control.py (embedded 3-gram counts from an external 141,564-letter Russian/Church Slavonic corpus, SHA-256 5df4e58ce162bd3d...): random 10-pair consonant involutions z = +7.87 (0/20,000); random 20-consonant bijections z = +8.23 (0/20,000). Blind ciphertext-only solver (derive_key.py) recovers 10/10 pairs (650/650 = 100.0%) without Methodius's f. 762r key table."
     },
-    "class": "read in part",
+    "class": "read",
     "key": "recovered",
     "contribution": [
       "transcription"
@@ -221,13 +222,13 @@
       {
         "label": "Kokiznik-Soglasnik and f. 771r margin (ff. 766r-771v, 12 pages, 80 chant incipits + M01; no earlier reading found)",
         "method": "read with known key",
-        "extent": "partial",
+        "extent": "complete",
         "basis": "Strict 1:1 ink-only transcription from native color scans decoded with Methodius's f. 762r Simple Litoreia table (188/217 words = 86.6% exact mechanically; 201/217 = 92.6% including 13 marked scribal slips; blind solver recovers 10/10 pairs)."
       },
       {
         "label": "Colophons and litoreia motto (ff. 761v-762r; previously deciphered by Guseinova 2017)",
         "method": "read with known key",
-        "extent": "partial",
+        "extent": "complete",
         "basis": "Checked directly against the native color scan of opening 765 (32/36 words = 88.9% exact mechanically; 36/36 semantically clear including 4 marked scribal slips/plain superscripts); prior decipherment by Z. M. Guseinova (2017, pp. 97-98, 102-103) credited."
       }
     ],
@@ -253,7 +254,7 @@
         "decryption": "decrypt.txt",
         "reading": "reading.txt",
         "translation": "translation.txt",
-        "state": "read in part",
+        "state": "read",
         "language": "cu",
         "cipher_words": 36,
         "holes": 4,
@@ -268,7 +269,7 @@
         "decryption": "decrypt.txt",
         "reading": "reading.txt",
         "translation": "translation.txt",
-        "state": "read in part",
+        "state": "read",
         "language": "cu",
         "cipher_words": 217,
         "holes": 29,

@@ -2,6 +2,8 @@
 
 Status: read in part. 84 of 102 cipher words come from the key (82.4%). 8 are open codes and 10 have a slip on the sheet.
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 
 ## Source & Context
 - **Archive**: Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.5/156, tomo II, PDF pp. 16, 17, 18, 19, 22 (four telegrams dated 16–21 April 1920).

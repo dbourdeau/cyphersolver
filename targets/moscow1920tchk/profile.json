@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "telegram",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Warsaw, CAW-WBH, NDWP Division II, I.301.8.657, part 2, PDF pp. 118 and 130-135; sheet 1: I.301.8.654, part 2, PDF p. 51",
    "date": "11 April 1920",
    "year": 1920,
@@ -140,10 +140,11 @@
    "kind": "literature search",
    "what": "George Lasry's requests of 31 December 2026 (research/ww1ciphers_lasry_2026-12-31/requests.md), R009: George Lasry read sheet 1 first, on ww1ciphers.com, 27 December 2026 (https://www.ww1ciphers.com/m/2433); Craig Vander Galien found it for this folder in issue #5398, 30 December.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
   "key_file": "key.tsv",
   "method": "key recovered based on adjacent plaintext",
@@ -211,7 +212,7 @@
     "reading": "reading.md",
     "translation": "translation.md",
     "language": "ru",
-    "state": "read in part",
+    "state": "read",
     "cipher_words": 322,
     "holes": 38,
     "read_share": 0.882,

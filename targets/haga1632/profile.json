@@ -40,7 +40,7 @@
   },
   {
    "id": "316",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Munich, Bayerische Staatsbibliothek, Clm 10369 (Collectio Camerariana 19), no. 316 (MDZ bsb00116426, views 721-724)",
    "date": "3 September 1633",
    "year": 1633,
@@ -319,7 +319,8 @@
    "kind": "verification",
    "what": "christianita of no. 350 checked again (Andrew Beling, with AI agents): both copies have nella christianita principalmente, the same values, and the number is clear in no. 351, so it passes the same rule. 540 of 567 cipher words.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class stays read in part. No word was read or counted again.", "result": "partial"}
  ],
  "outcome": {
   "class": "read in part",
@@ -433,7 +434,7 @@
     "reading": "reading_316.md",
     "translation": "translation_316.md",
     "language": "la",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.942,
     "cipher_words": 69,
     "holes": 4,

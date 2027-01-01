@@ -1,5 +1,7 @@
 # Two appeals from underground Kharkiv, about 1919
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 **Read in part · catalogue 9616 · 163 of 175 cipher words.** Alexander Kravtsov asks for leaflets, money and help for prisoners and families. He gives his party card number as two and asks that directives be sent in cipher. In a second dispatch the writer says that he is Alexander Tucha, that he is alive and that people are starving. He asks for Praskovya Danilovna to bring funds.
 
 [TsDAHOU, Kyiv, f. 1, op. 18, spr. 48](https://e.tsdahou.archives.gov.ua/file-viewer/23797), ff. 6–9. The archive supplies the images. The sheets lack a secure date. The cover begins in November 1919, but the file contains material of different dates. The archive reference, place, name and alias support a date around 1919. The attribution concerns the voice of the messages. It does not identify the hand that wrote the figures.

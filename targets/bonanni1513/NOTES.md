@@ -2,6 +2,8 @@
 
 Status: **read in part.** Catalogue 2388. Across the two letters, `50` of `62` cipher words (`80.6%`) stand exact from the signs under `key.tsv` without emendation (`29 / 35` = `82.9%` in `doc. 130`; `21 / 27` = `77.8%` in `doc. 140`), covering `120` of `148` live cipher signs (`81.1%`).
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 ## Archival Sources and Dating
 
 - **Archive:** Florence, Archivio di Stato di Firenze (ASF), *Mediceo avanti il Principato* (MAP), filza LXXII:

@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "letter",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Madrid, Biblioteca Nacional de España, Mss/783, f. 597r-v",
    "date": "2 October 1575",
    "year": 1575,
@@ -135,10 +135,11 @@
    ],
    "what": "Maintainers' review: key applied to all 36 lines, 825 groups, gives the contributor's text; lines 2-5 of f. 597r compared with a published crop of the scan.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
   "method": "key recovered based on plaintext from external sources",
   "method_basis": "The key comes from another letter in the same volume, of 3 October 1575, which has its text written out at the time on f. 601.",
@@ -197,7 +198,7 @@
     "reading": "reading.md",
     "translation": "translation.md",
     "language": "es",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.899,
     "cipher_words": 456,
     "holes": 46,

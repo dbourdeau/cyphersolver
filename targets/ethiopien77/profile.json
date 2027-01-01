@@ -63,7 +63,7 @@
     "image_quality": "fair",
     "notes": "A microfilm scan; a blot covers about two signs at the start of line 9. Five plant names are marked uncertain."
    },
-   "read": "read in part"
+   "read": "read"
   }
  ],
  "system": {
@@ -165,7 +165,8 @@
    "kind": "literature search",
    "what": "Zotenberg 1877 (pp. 83b-84a) and the Beta maṣāḥǝft record list the Amharic recipes on f. 56 'added afterwards'; nothing on letter names. Dated between the 17th-century book and 1877.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
   "validation": {
@@ -173,7 +174,7 @@
    "verdict": "too short",
    "notes": "Nine words; no held-out test is possible. The same names give the same word where it recurs (ቤት ዋው ሔት twice, ዮድ ሚም ጤት ጤት twice), and every word read fits the recipe it ends. f. 56r was found after the key was set and reads with the same values; only the spelling ሚም for ሜም was added, and recipe 1 needs one slip corrected."
   },
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
   "first_break": true,
@@ -223,7 +224,7 @@
     "reading": "reading_56v.txt",
     "translation": "translation_56v.txt",
     "language": "amh",
-    "state": "read in part",
+    "state": "read",
     "cipher_words": 6,
     "holes": 1,
     "read_share": 0.833,

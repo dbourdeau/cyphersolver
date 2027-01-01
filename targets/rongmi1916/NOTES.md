@@ -2,6 +2,8 @@
 
 Status: read in part (Brice Dudout, Wenmi, published 19 Oct 2026). The strict count is 1,198 of 1,306 cipher groups (91.7%), with 6 of 14 telegrams below the reading threshold.
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 Contributed by Brice Dudout (Wenmi, https://bdudout.github.io/wenmi/ ; repository https://github.com/bdudout/wenmi, CC BY 4.0), with Claude Opus 5.5 agents. Published on the Wenmi site: https://bdudout.github.io/wenmi/en/rongmi.html (key, telegrams,
 translations), with the article https://bdudout.github.io/wenmi/en/juin1916.html and the method page
 https://bdudout.github.io/wenmi/en/method.html. **The reading of the key as a renumbered 明密 code book is Satoshi

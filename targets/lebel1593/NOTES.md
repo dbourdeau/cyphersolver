@@ -4,6 +4,8 @@ Catalogue entry "Lebel, Savoyard ambassador, to the Duke of Savoy, three letters
 
 Status: read (all three letters; ~98% of enciphered tokens; see section 8). Written up as `docs/lebel1593.html`.
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 ## 1. Prior art: the key is published, the three letters are not read
 
 - The catalogue said "no decipherment noted; Lebel is named on Tomokiyo's League page". The League page

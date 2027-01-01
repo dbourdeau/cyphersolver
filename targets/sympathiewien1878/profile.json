@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "1878-05-23",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Österreichische Nationalbibliothek, ANNO, Neues Wiener Tagblatt, 23 May 1878, p. 20, no. 521 (ANNO nwg18780523)",
    "date": "23 May 1878",
    "year": 1878,
@@ -195,10 +195,11 @@
    "kind": "verification",
    "what": "Key run by script and words counted again in the review; 89 of 97 words. The digits were compared with both copies in the issue. The page images could not be opened (check for robots), so no notice was compared with the page.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
   "method_basis": "Key found on the notices alone: 23 values serve 523 numbers in five notices and give connected German.",
@@ -251,7 +252,7 @@
     "decryption": "decryption.txt",
     "reading": "reading.md",
     "translation": "translation.md",
-    "state": "read in part",
+    "state": "read",
     "language": "de",
     "cipher_words": 37,
     "holes": 4,

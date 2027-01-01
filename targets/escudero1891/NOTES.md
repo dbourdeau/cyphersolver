@@ -2,6 +2,8 @@
 
 Status: **in progress**. The outcome so far is a reading in part of one short telegram (8 words: 3 secure, 4 probable, 1 restored). The key is a partial table, rebuilt from one telegram that has a translation written on it. No blind check was found. Avenues not yet tried are listed under [Remaining gaps](#remaining-gaps) and [Escalation](#escalation); the status stays "in progress" until they are tried.
 
+Class since 1 Jan 2027: **decoded, not read (under 40% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 ## Summary
 
 Ignacio M. Escudero wrote to General Bernardo Reyes, governor of Nuevo León, from Mexico City. Three of his telegrams of December 1891 – January 1892 are in the Reyes papers at CEHM-Carso (Fondo DLI). They are part of catalogue 1460, whose shelfmark list includes "DLI.31.6043.1-6066.1 (Escudero 1891-92)". They are not in the Clave del Sr. Presidente of `targets/diaz1886`, so under the one-key rule they get their own folder.

@@ -29,7 +29,7 @@
     "image_quality": "fair",
     "notes": "Counts include isolated nomenclator figures and exclude clear text, dates and amounts. Literal values and editorial interpretations are separated."
    },
-   "read": "read in part"
+   "read": "read"
   },
   {
    "id": "R7526",
@@ -85,7 +85,7 @@
     "image_quality": "fair",
     "notes": "Counts include isolated nomenclator figures and exclude clear text, dates and amounts. Literal values and editorial interpretations are separated."
    },
-   "read": "read in part",
+   "read": "read",
    "date": "7 March 1716"
   },
   {
@@ -142,7 +142,7 @@
     "image_quality": "fair",
     "notes": "Counts include isolated nomenclator figures and exclude clear text, dates and amounts. Literal values and editorial interpretations are separated."
    },
-   "read": "read in part"
+   "read": "read"
   },
   {
    "id": "R7530",
@@ -170,7 +170,7 @@
     "image_quality": "fair",
     "notes": "Counts include isolated nomenclator figures and exclude clear text, dates and amounts. Literal values and editorial interpretations are separated."
    },
-   "read": "read in part"
+   "read": "read"
   },
   {
    "id": "R7534",
@@ -226,7 +226,7 @@
     "image_quality": "fair",
     "notes": "Counts include isolated nomenclator figures and exclude clear text, dates and amounts. Literal values and editorial interpretations are separated."
    },
-   "read": "read in part",
+   "read": "read",
    "date": "18 January 1716"
   },
   {
@@ -255,7 +255,7 @@
     "image_quality": "fair",
     "notes": "Counts include isolated nomenclator figures and exclude clear text, dates and amounts. Literal values and editorial interpretations are separated. R7536: 101 tokens after a surplus 25 in Kinisberk was removed (5 Oct 2026)."
    },
-   "read": "read in part",
+   "read": "read",
    "date": "31 December 1716",
    "route": "Vilna -> Warsaw"
   }
@@ -485,7 +485,8 @@
    "kind": "verification",
    "what": "Marking round of the decrypt audit: the one unmarked departure, R7530 'u venir' (key: uenir), is now printed u [v]enir in R7530_reading.md, with a header line for the mark; no letter changed. v2_score.py hole rate 0.0 before, 0.043 after (1 marked word in 23). docs/potocka1714.html: Keinisberk corrected to Kinisberk in two places, after the re-reading of 5 Oct 2026.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 6 texts now read; class stays read in part. No word was read or counted again.", "result": "partial"}
  ],
  "outcome": {
   "validation": {
@@ -579,7 +580,7 @@
     "reading": "R7525_reading.md",
     "translation": "R7525_en.md",
     "read_share": 0.833,
-    "state": "read in part",
+    "state": "read",
     "note": "16 Nov 2026, read share over cipher words only (README Conventions): 10 letter-cipher words in the ⟦ ⟧ spans, all read, and 2 unvalued person codes (94, 100); holes by words: 10/12 = 0.833, read in part. Was 1.0, measured on the reading file, which sets the insertions in clear anchor words and leaves out the person codes. The token figure of sense.json (letter signs and codes) is a different unit."
    },
    {
@@ -620,7 +621,7 @@
     "reading": "R7527_reading.md",
     "translation": "R7527_en.md",
     "read_share": 0.804,
-    "state": "read in part",
+    "state": "read",
     "note": "16 Nov 2026, read share over cipher words only (README Conventions): 47 words in the ⟦ ⟧ spans, of which tegn and tombap do not read as words (sense.json), and 9 unvalued person codes (94 x6, 100 x3); holes by words: 45/56 = 0.804, read in part. Was 1.0, measured on the reading file, which sets the insertions in clear anchor words and leaves out the person codes. The token figure of sense.json (letter signs and codes) is a different unit."
    },
    {
@@ -658,7 +659,7 @@
     "reading": "R7529_reading.md",
     "translation": "R7529_en.md",
     "read_share": 0.857,
-    "state": "read in part",
+    "state": "read",
     "note": "16 Nov 2026, read share over cipher words only (README Conventions): 6 words in the ⟦ ⟧ spans, all read, and 1 unvalued person code (100); the [10] hole of the old figure is in a clear anchor and is left out; holes by words: 6/7 = 0.857, read in part. Was 0.964, measured on the reading file, which sets the insertions in clear anchor words and leaves out the person codes. The token figure of sense.json (letter signs and codes) is a different unit."
    },
    {
@@ -677,7 +678,7 @@
     "reading": "R7530_reading.md",
     "translation": "R7530_en.md",
     "read_share": 0.833,
-    "state": "read in part",
+    "state": "read",
     "note": "16 Nov 2026, read share over cipher words only (README Conventions): 10 words in the ⟦ ⟧ spans, all read, and 2 unvalued person codes (94); holes by words: 10/12 = 0.833, read in part. Was 1.0, measured on the reading file, which sets the insertions in clear anchor words and leaves out the person codes. The token figure of sense.json (letter signs and codes) is a different unit."
    },
    {
@@ -715,7 +716,7 @@
     "reading": "R7535_reading.md",
     "translation": "R7535_en.md",
     "read_share": 0.8,
-    "state": "read in part",
+    "state": "read",
     "note": "16 Nov 2026, read share over cipher words only (README Conventions): 16 words in the ⟦ ⟧ spans, all read, and 4 unvalued person codes (100, 94 x3); holes by words: 16/20 = 0.800, read in part. Was 1.0, measured on the reading file, which sets the insertions in clear anchor words and leaves out the person codes. The token figure of sense.json (letter signs and codes) is a different unit."
    },
    {
@@ -734,7 +735,7 @@
     "reading": "R7536_reading.md",
     "translation": "R7536_en.md",
     "read_share": 0.944,
-    "state": "read in part",
+    "state": "read",
     "note": "16 Nov 2026, read share over cipher words only (README Conventions): 18 words in the ⟦ ⟧ spans, Kinnik unidentified (sense.json); holes by words: 17/18 = 0.944, read in part. Was 1.0, measured on the reading file, which sets the insertions in clear anchor words and leaves out the person codes. The token figure of sense.json (letter signs and codes) is a different unit."
    }
   ],

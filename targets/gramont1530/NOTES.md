@@ -1,5 +1,7 @@
 # Gramont, cardinal, Rome, to Montmorency, 21 July 1530 (BnF fr. 3071 no. 7; catalogue item 6, Gramont's cipher 1530)
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 BnF fr. 3071 no. 7, f. 17 (Gallica btv1b9060315f, canvas 30). Read in the session of 18 Sept 2026 under
 `targets/gramont1529/`.
 

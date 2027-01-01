@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "5549",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "The Hague, Koninklijk Huisarchief, A 11/XIV A/5-18 (WVO 5549, pp. 1-3)",
    "date": "21 November 1573",
    "year": 1573,
@@ -159,10 +159,11 @@
    ],
    "what": "Independent repository-lexicon shuffle control (control.py, seed 5549, 2,000 trials on 359 alphabetic tokens): real Key A covers 221/359 letters (61.6%) vs 11.0 +/- 6.6 sign-shuffled (z = +31.75 sigma, 0/2000) and 11.9 +/- 8.9 block-shuffled (z = +23.57 sigma, 0/2000); chi-squared = 178.4.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
   "key_file": "key.tsv",
   "method": "key recovered from ciphertext-only",
@@ -175,7 +176,7 @@
    {
     "label": "nomenclator (140-345)",
     "method": "read after matching with key from external sources",
-    "extent": "partial"
+    "extent": "complete"
    }
   ],
   "first_break": true,
@@ -248,7 +249,7 @@
      "note": "Read in full: the German builds sentences in most of the letter, 99 of 116 words sure; the sixteen names from the key sheet fit the sentences. The nine words of the shifted numbers 335-345 are marked as inferred, and eight words have a slip of the writer. Count rerun; the key sheet and the letter were not opened here."
     },
     "language": "de",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.853,
     "cipher_words": 116,
     "holes": 17,

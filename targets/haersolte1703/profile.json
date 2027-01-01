@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "1703-08-11",
-   "read": "read in part",
+   "read": "not read",
    "shelfmark": "Nationaal Archief, The Hague, 3.01.19 (Heinsius), inv. 841; Briefwisseling Heinsius 2 no. 1017, p. 398; key 1.02.20, inv. 17, scans 0102 to 0107",
    "date": "11 August 1703, with two codes of 30 March 1703 (no. 341, p. 130)",
    "year": 1703,
@@ -114,10 +114,11 @@
    "kind": "verification",
    "what": "Maintainers' review: the title, the letter table and every list value quoted opened on the archive's scans; they agree.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now decoded, not read; class read in part -> not read. No word was read or counted again.", "result": "partial"}
  ],
  "outcome": {
-  "class": "read in part",
+  "class": "not read",
   "key": "recovered",
   "method": "read after matching with key from external sources",
   "method_basis": "The key has Van Haersolte's name in its title.",
@@ -182,7 +183,7 @@
     "reading": "reading.md",
     "translation": "translation.md",
     "language": "nl",
-    "state": "read in part",
+    "state": "decoded, not read",
     "read_share": 0.125,
     "cipher_words": 8,
     "holes": 7,

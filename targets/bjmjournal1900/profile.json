@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "1900-01-10",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "BnF JOD-220, Le Journal (Paris), 10 January 1900, p. 4, personal column (bpt6k76251892)",
    "date": "10 January 1900",
    "year": 1900,
@@ -90,10 +90,11 @@
    "kind": "verification",
    "what": "Key run by script: 18 of 22 cipher words. The notice was compared with the BnF scan by an AI agent. The heading is *Le 12 ou 13 de Qbsjt bhfoeb du Cpo nbsdif*: *Cpo* gives *Bon* without a slip, so it is *Paris, agenda du Bon Marché*.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
   "method_basis": "The heading is moved one place; the body exchanges the two halves of an alphabet of 24 letters. Both rules have no free part. The heading says where to look, a diary of the Bon Marché. The end of the body is not clear.",
@@ -141,7 +142,7 @@
     "decryption": "decryption.txt",
     "reading": "reading.md",
     "translation": "translation.md",
-    "state": "read in part",
+    "state": "read",
     "language": "fr",
     "cipher_words": 22,
     "holes": 4,

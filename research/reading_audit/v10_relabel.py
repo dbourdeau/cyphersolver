@@ -1,9 +1,9 @@
 """v10 (24 Oct 2026, measure revised 16 Nov 2026): apply the README read bar to every document marked read.
 
 The 22-23 Oct audit marked a document "read" when it built coherent sentences (about 0.60 clean sentences). The
-project's read bar is stricter: 95% of the words read as sense. This pass measures read_share = 1 - (explicit holes + doubtful
+project's read bar is stricter: 95% of the words read as sense (75% since 1 Jan 2027; 40% for read in part). This pass measures read_share = 1 - (explicit holes + doubtful
 words) / (words + holes), counted after v2_score.holes, (every [?word], supplied [word], {?}, part-word, unread sign and unvalued code is a hole)
-for every entry whose state is read, records it in the entry, and moves entries under 0.95 to "read in part".
+for every entry whose state is read, records it in the entry, and moves entries under the bar to "read in part", or under 0.40 to "decoded, not read".
 
     python research/reading_audit/v10_relabel.py            dry run: tsv on stdout, summary on stderr
     python research/reading_audit/v10_relabel.py --apply    write the profiles
@@ -28,13 +28,14 @@ What is measured (16 Nov 2026, README Conventions "The read share counts cipher 
   ([sign = Venetorum], **94,** [le marquis]), and, where bracket_expansions is declared, abbreviations expanded in a
   word (Ip[sis]). Supplied letters (actu[al]) stay holes.
 """
-import json, pathlib, re, sys
+import datetime, json, pathlib, re, sys
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / 'docs')); sys.path.insert(0, str(ROOT / 'research' / 'reading_audit'))
 import _texts, v2_score as v2
 import _check_reading as cr
 
-BAR = 0.95
+BAR, PART = _texts.READ_BAR, _texts.PART_BAR
+TODAY = datetime.date.today().isoformat()
 NUM = re.compile(r'^\s*(?:[A-Z]?\d+[a-z]?|[A-Z]\d+\.\d+)[.:)]?\s+')
 STEP_RE = re.compile(r'\n([ \t]*)\{')
 
@@ -360,7 +361,7 @@ def main(apply):
                 unmeasured.append((p.parent.name, i, doc))
                 continue
             f, rs, words = md['file'], md['share'], md['words']
-            st = 'read' if rs >= BAR else 'read in part'
+            st = 'read' if rs >= BAR else 'read in part' if rs >= PART else 'decoded, not read'
             if md['split'] == 'not split': not_split += 1
             print(f'{p.parent.name}\t{i}\t{doc}\t{f}\t{words}\t{rs}\t{st}\t{md["split"]}\t{",".join(md["marks"])}')
             moves.append((i, rs, st, f))
@@ -370,25 +371,25 @@ def main(apply):
         for i, rs, st, f in moves:
             def fn(e, rs=rs, st=st, f=f):
                 e['read_share'] = rs
-                if st == 'read in part':
-                    e['state'] = 'read in part'
-                    note = (f'24 Oct 2026: {rs * 100:.1f}% of the words of {f} read as sense (v2_score explicit holes); '
-                            'coherent sentences but under the 95% read bar, so read in part.')
+                if st != 'read':
+                    e['state'] = st
+                    note = (f'{TODAY}: {rs * 100:.1f}% of the words of {f} read as sense (v2_score explicit holes); '
+                            f'under the {BAR:.0%} read bar, so {st}.')
                     e['note'] = (e['note'] + ' ' + note) if e.get('note') else note
                 return e
             raw = rewrite_entry(raw, i, fn)
-        n_part = sum(1 for m in moves if m[2] == 'read in part')
+        n_part = sum(1 for m in moves if m[2] != 'read')
         if n_part:
-            raw = add_step(raw, {'date': '2026-10-24', 'kind': 'verification',
+            raw = add_step(raw, {'date': TODAY, 'kind': 'verification',
                                  'what': f'Read bar applied per document (v10): {n_part} of {len(moves)} documents marked '
-                                         'read measure under 95% of words read as sense (v2_score explicit holes) and are '
-                                         'now read in part; read_share recorded for each.',
+                                         f'read measure under {BAR:.0%} of words read as sense (v2_score explicit holes) and are '
+                                         'now read in part or decoded, not read; read_share recorded for each.',
                                  'result': 'partial'})
         json.loads(raw)
         p.write_bytes(raw.encode('utf-8'))
     n = sum(len(v) for v in changed.values())
-    part = sum(1 for v in changed.values() for m in v if m[2] == 'read in part')
-    print(f'# measured {n} read entries in {len(changed)} targets; {part} under 0.95 -> read in part; '
+    part = sum(1 for v in changed.values() for m in v if m[2] != 'read')
+    print(f'# measured {n} read entries in {len(changed)} targets; {part} under {BAR} -> a lower state; '
           f'{not_split} not split (whole body measured: no cipher_markup / clear_markup declared); '
           f'{len(unmeasured)} not measurable: ' + ', '.join(f'{a}#{b}' for a, b, _ in unmeasured), file=sys.stderr)
 

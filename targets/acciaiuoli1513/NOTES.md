@@ -2,6 +2,8 @@
 
 Status: **read in part.** Both faces of ASF Mediceo avanti il Principato LXXII, doc. 192 are transcribed (1,887 signs) and build a continuous Italian text. Of the 757 cipher words of `reading-it.md`, 660 (87.2%) are the key's output with nothing supplied or changed. The 97 holes are 41 words with a bracketed letter or a second key value (19 of them the declared departures of `192-repairs.tsv` and the unread last sign), 26 proposed words marked `[?word]`, 25 unread words and 5 numbers with no value. That is under the 95% read bar. [Recto](https://archiviodistatofirenze.cultura.gov.it/map/riproduzione/?id=79574) · [Verso](https://archiviodistatofirenze.cultura.gov.it/map/riproduzione/?id=79575) · [Fuller edition, blind passes, calibration and review](https://github.com/aaymeloglu/unsolved-ciphers/tree/main/amiens-1513)
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 Contributed by Andrew Aymeloglu. The transcription, key table and reading were made by Claude (Anthropic) on 20 November 2026 and revised on 21 November after Dan Bourdeau's review, after a first partial pass by OpenAI Codex that identified the system from Brice Dudout's pandolfini1514 key. Codex then reviewed Claude's reading against the images, and its confirmed findings are applied. No person has checked the reading against the manuscript. No ASF or DECODE image is included.
 
 ## What the letter says

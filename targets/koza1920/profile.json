@@ -63,7 +63,7 @@
     },
     {
       "id": "K4",
-      "read": "read in part",
+      "read": "not read",
       "shelfmark": "Warsaw, CAW-WBH, NDWP Division II, I.301.8.664/5 PDF pp. 24.",
       "date": "27 September 1920",
       "year": 1920,
@@ -226,7 +226,8 @@
       "kind": "literature search",
       "what": "George Lasry's requests of 31 December 2026 (research/ww1ciphers_lasry_2026-12-31/requests.md): 3 record(s) of this target copied into ww1ciphers_lasry.md with their credit lines and measured against our own decryption where we have one.",
       "result": "worked"
-    }
+    },
+    {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now decoded, not read; class stays read in part. No word was read or counted again.", "result": "partial"}
   ],
   "outcome": {
     "class": "read in part",
@@ -313,7 +314,7 @@
         "doc": "K4",
         "label": "K4 · 7üa a 5rb, no.6, 14 · 27 September 1920",
         "language": "ru",
-        "state": "read in part",
+        "state": "decoded, not read",
         "transcription": "texts/K4/tape.txt",
         "decryption": "texts/K4/decode.tsv",
         "reading": "texts/K4/reading.txt",

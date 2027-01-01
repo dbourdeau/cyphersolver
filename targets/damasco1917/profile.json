@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "cm-cfce-0020-1919-tt44ps16j",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "FAPECFT, CM_CFCE_0020_1919 (tt44ps16j), pp. 1-2",
    "date": "5 Mar 1917",
    "year": 1917,
@@ -137,10 +137,11 @@
    "kind": "verification",
    "what": "Reading sheet of 17 Dec 2026 on the overstruck groups (Brice Dudout; rule hashed before, 6 of 6 hidden controls): the fainter digit at P1-14, first group, is 2, so 32 = s and solicitado is sure. The sheet gives nothing for injusto and escrúpulo; a second sheet on those two failed a control and is not used. Sure words 112 -> 113 of 119.",
    "result": "partial"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
   "method_basis": "Period 7 from the index of coincidence, key learned on 23 segments and measured on 11 held-out segments against 200 controls; the recovered key word is the code word of the telegram heading.",
@@ -190,7 +191,7 @@
     "reading": "reading.md",
     "translation": "translation.md",
     "language": "es",
-    "state": "read in part",
+    "state": "read",
     "summary": "Confidential and personal: supporters of Joaquín complain of official pressure against his candidacy for deputy in the sixteenth electoral district; the sender will not solicit official help for a friend but asks that the authorities give freedom to the vote and not make war on a popular revolutionary candidate.",
     "read_share": 0.949,
     "cipher_words": 119,

@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "hstam-3-3054-f45-46",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Hessisches Staatsarchiv Marburg, Best. 3 (Politisches Archiv Landgraf Philipp) Nr. 3054, ff. 45r-46r, address f. 46v (images 0058-0060)",
    "date": "3 May [1530]",
    "year": 1530,
@@ -152,7 +152,8 @@
    "kind": "verification",
    "what": "Review of PR #3822 by B. Dudout (model review): counts and line reading confirmed; f. 46r L1-2 checked on image 0059: no 'nit'; 'an' read as ENHG ane 'without', translation changed from 'had it not been for' to 'had it been without'; token count corrected to 637 without line labels.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
   "validation": {
@@ -185,7 +186,7 @@
    "verdict": "pass",
    "notes": "claimed per-occurrence score -2.086; polyphony 0.0; 64 unread tokens left out; annealer on the real text from random keys reached -2.086"
   },
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
   "method": "key recovered based on adjacent plaintext",
   "method_basis": "The key was rebuilt by the finding session, which had seen the struck interlinear decipherment on f. 45r; whether that gloss helped cannot be shown, so the more assisted category is used. The key reads f. 45v and 46r, which carry no gloss.",
@@ -239,7 +240,7 @@
     "reading": "reading.md",
     "translation": "translation.md",
     "language": "de",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.932,
     "cipher_words": 191,
     "holes": 13,

@@ -2,6 +2,8 @@
 
 Status: read in part, open avenues.
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 **All five cipher-bearing folios (4,446 figures) now have strict editions totaling 659 of at least 815 counted cipher words (80.86%, 156 holes).** C. 193v stays unchanged at 292/363 (80.44%, 71 holes). The larger c. 193r (2,218 figures) reads 317/392 (80.87%, 75 holes) in [reading_193r.md](reading_193r.md), and the three shorter passages on cc. 192v, 194r and 195r read 50/60 (83.33%, 10 holes) in [reading_short.md](reading_short.md). A separate transcription of four lines and contemporary correspondence support the provisional reading.
 
 Archivio di Stato di Firenze (ASF), Mediceo del Principato 425, cc. 192v–195r. The figures on cc. 193r–v make up one insert. There are three other figure passages amid clear text. The entire cipher body, 54 lines on five folios, is transcribed. [Catalogue 2341](https://cyphersolver.com/solve/2341.html) · [C. 192v](https://archiviodistatofirenze.cultura.gov.it/archividigitali/riproduzione/?id=576373&ua=425) · [C. 193r](https://archiviodistatofirenze.cultura.gov.it/archividigitali/riproduzione/?id=576374&ua=425) · [C. 193v](https://archiviodistatofirenze.cultura.gov.it/archividigitali/riproduzione/?id=576375&ua=425) · [C. 194r](https://archiviodistatofirenze.cultura.gov.it/archividigitali/riproduzione/?id=576376&ua=425) · [C. 195r](https://archiviodistatofirenze.cultura.gov.it/archividigitali/riproduzione/?id=576378&ua=425)

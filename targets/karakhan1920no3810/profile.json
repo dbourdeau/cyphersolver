@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "6673",
-   "read": "read in part",
+   "read": "not read",
    "shelfmark": "Central Military Archive, Warsaw (CAW-WBH), Polish High Command Division II, I.301.8.660, part 5, PDF pp. 76-77 (Toruń file 3025), original no. 3810",
    "date": "28 November 1920",
    "year": 1920,
@@ -114,10 +114,11 @@
    "kind": "verification",
    "what": "Review: order equals kopp1920no627; the grid gives back 348 of 349 received letters, 312 agree with the text; 18 of 46 words whole. The contributor marked every restored letter.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now decoded, not read; class read in part -> not read. No word was read or counted again.", "result": "partial"}
  ],
  "outcome": {
-  "class": "read in part",
+  "class": "not read",
   "key": "recovered",
   "method": "read after matching with key from external sources",
   "method_basis": "The column order recovered by Andrew Beling for kopp1920no627 (key number 50) was applied unchanged; only the places of the lost letters were fitted.",
@@ -193,7 +194,7 @@
     "decryption": "decryption.txt",
     "reading": "reading.md",
     "translation": "translation.md",
-    "state": "read in part",
+    "state": "decoded, not read",
     "language": "ru",
     "summary": "Karakhan calls the publisher Grzhebin to Moscow on the order of a special commission of the Central Committee; a German paragraph for Clara Zetkin names a delegate to a women's conference.",
     "cipher_words": 46,

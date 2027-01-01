@@ -4,6 +4,8 @@ Status: read in part. 397 of 409 words are read (97.1%). The letter of 5 July 15
 By Carlos Ortega (coforfe) with Claude, issue #4985, 29 December 2026, CC BY 4.0. Method: key recovered based on adjacent plaintext.
 Catalogue: 2876 is about other letters of the same writer (Real Academia de la Historia). None of them is read here.
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 [Reading](reading.md) · [English](translation.md) · [key](key.tsv) · [signs](transcription.txt) · [word by word](words.tsv) · [check](decode.py) · [the author's repository](https://github.com/coforfe/cartas-najera-1523)
 
 ## The letters

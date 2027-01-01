@@ -78,7 +78,7 @@
   },
   {
    "id": "voc_1640-09-09_postscript",
-   "read": "read in part",
+   "read": "not read",
    "shelfmark": "The Hague, Nationaal Archief, 1.04.02 (VOC), inv. 1134, scan 583 (base, no gloss) and scan 617 (copy with interlinear decipherment); KA 1043 fol. 235-253, copy fol. 255v-270",
    "date": "9 Sep 1640",
    "year": 1640,
@@ -115,7 +115,7 @@
   },
   {
    "id": "voc_1643-01-23",
-   "read": "read in part",
+   "read": "not read",
    "shelfmark": "The Hague, Nationaal Archief, 1.04.02 (VOC), inv. 1141 scans 897-908 (copy 2, no gloss, base; cipher on 901, 902, 905, 906) and 881-893 (copy 1, interlinear decipherment, 886, 890); KA 1050 unfoliated after fol. 383, copy fol. 384-389",
    "date": "23 Jan 1643",
    "year": 1643,
@@ -450,7 +450,8 @@
    ],
    "what": "1640 postscript (scan 583): 56 of 57 number groups agree, N10 second digit 57 or 59 (copy on scan 617 supports 57); KEY_v2 gives the eleven outputs of decode_1640_firstpass.tsv; seven letter groups with KEY_B_v1 give his listed outputs; four letter-shape variants (td, r/k, lrdgcnlm c, boocde) recorded without changing the frozen v2 transcription; no key change (issue #2241, Craig Vander Galien, an AI-assisted check by his own account; not counted as a second human reader).",
    "result": "partial"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 2 texts now decoded, not read; class stays read in part. No word was read or counted again.", "result": "partial"}
  ],
  "outcome": {
   "validation": {
@@ -608,7 +609,7 @@
     "transcription": "letters/1640/v2_2026-11-27/T1640_transcription_v2.txt",
     "decryption": "letters/1640/decryptions/decode_1640_firstpass.tsv",
     "reading": "letters/1640/readings/reading.md",
-    "state": "read in part",
+    "state": "decoded, not read",
     "cipher_words": 27,
     "holes": 18,
     "read_share": 0.333,
@@ -628,7 +629,7 @@
     "transcription": "letters/1643/T1643_transcription.txt",
     "decryption": "letters/1643/decode_1643_firstpass.tsv",
     "reading": "letters/1643/RESULT_1643.md",
-    "state": "read in part",
+    "state": "decoded, not read",
     "cipher_words": 55,
     "holes": 44,
     "read_share": 0.2,

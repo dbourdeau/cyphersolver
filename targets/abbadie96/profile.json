@@ -32,7 +32,7 @@
     "image_quality": "fair",
     "notes": "Eight cipher words. The right edge is faded; signs there are not counted."
    },
-   "read": "read in part"
+   "read": "read"
   }
  ],
  "system": {
@@ -123,10 +123,11 @@
    "kind": "literature search",
    "what": "Bausi 2022 cites Conti Rossini 1927, pp. 524-528 for Ethiopian cryptography; Google Books extracts show that article prints this leaf (Abb. 96 f. 2r), its title and key; Cohen 1939 cites it for secret writing by substitution of letters.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
   "method": "read with known key",
   "first_break": true,
@@ -166,7 +167,7 @@
     "reading": "reading.txt",
     "translation": "translation.txt",
     "language": "gez",
-    "state": "read in part",
+    "state": "read",
     "cipher_words": 8,
     "holes": 2,
     "read_share": 0.79,

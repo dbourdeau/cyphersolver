@@ -39,7 +39,7 @@
   },
   {
    "id": "m367-83-0114",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "NARA RG 59, 763.72/9377, M367 roll 83, image 0114",
    "date": "28 February 1918",
    "year": 1918,
@@ -180,7 +180,8 @@
    "kind": "literature search",
    "what": "One web search for a printed decipherment or edition of the 1918 Auckland cables (Winslow, Philomel, automatic station on 2,000 m): only this repository's PR #165 and issue #1916 found; RNZN communications-security history chapter 8 and a book on New Zealand wartime censorship surfaced but were not read for these cables.",
    "result": "failed"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
   "validation": {
@@ -188,7 +189,7 @@
    "verdict": "not applicable",
    "notes": "A Vigenère key (the 8-letter word FEBRUARY) found from the reply and confirmed on a second, unused cable that decrypts to 94 of 94 letters of English with 0 of 1,000 shuffles reaching its score; the n-gram validator is built for homophonic and nomenclator keys."
   },
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
   "method_basis": "Period from repeats, key from frequencies on the reply; confirmed on the other cable.",
@@ -249,7 +250,7 @@
     "reading": "reading.md",
     "translation": "translation.md",
     "language": "en",
-    "state": "read in part",
+    "state": "read",
     "summary": "No automatic stations between Honolulu and San Francisco; wavelengths 4,000 m or above; a suspicious automatic station heard in the US since 15 February.",
     "reading_review": {
      "grade": "A",

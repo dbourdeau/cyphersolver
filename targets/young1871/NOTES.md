@@ -2,6 +2,8 @@
 
 Status: read in part, open avenues (72 of 82 words, 87.8%). The key was known to the project on 21 Dec 2026, and the full reading was posted first by Soorena (issue #4647, 28 Dec 2026).
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 ## Document and scans
 
 - **Repository & shelfmark:** Church History Library, Salt Lake City, `CR 1234 1` (Brigham Young office files, President's Office Files, Communications, folder *Letters and telegrams, 1871 October–December*), box 73, folder 34.

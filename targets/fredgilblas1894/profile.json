@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "1894-02-24",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "BnF JOD-209, Gil Blas (Paris), 24 February 1894, p. 4, personal column (bpt6k7522295z)",
    "date": "24 February 1894",
    "year": 1894,
@@ -90,10 +90,11 @@
    "kind": "verification",
    "what": "Key run by script: 17 of 22 cipher words. The notice was compared with the BnF scan by an AI agent: no difference.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
   "method_basis": "The alphabet of 25 letters runs backwards, with U and V changed over. The rule leaves almost nothing free, and the end of the notice is plain French.",
@@ -141,7 +142,7 @@
     "decryption": "decryption.txt",
     "reading": "reading.md",
     "translation": "translation.md",
-    "state": "read in part",
+    "state": "read",
     "language": "fr",
     "cipher_words": 22,
     "holes": 5,

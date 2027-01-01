@@ -143,7 +143,7 @@ and the paths, not your opinion of the PR:
    scores) from the committed files; rerun any replay or solver script it ships, if it runs in under ~10 minutes.
    A claim that cannot be reproduced from the repo is a request-changes point.
 4. **Read the reading.** Does the decipherment build sentences in the stated language (`lm.best_language`)? Does
-   it meet the read bar (95% of tokens read as sense) if it says "read"? Is "decoded, not read" / "read in part"
+   it meet the read bar (75% of words read as sense, in coherent sentences; 40% for "read in part") if it says so? Is "decoded, not read" / "read in part"
    used honestly, with `## Remaining gaps` and `## Escalation` in NOTES.md?
 5. **Prior art and contamination.** Search DECODE, Tomokiyo, Lasry (GL.htm), the printed calendar or edition, and
    a web search, for an existing decipherment. If one exists: credit it, `outcome.method` must say so, and record
@@ -332,7 +332,7 @@ xargs -n1 git update-ref -d`). Add any new lesson to the list below and to the `
 - A lander started with `( ... &)` inside a Bash call dies with the call; start it with `run_in_background` instead.
 - Write-up agents sometimes emit ledger ops the applier does not know (`set_part_field`): convert them to plain old/new text edits on the JSON-escaped string, rather than editing the applier mid-round.
 - One contributor filing many issues at once (round 14: 15 from orjanlax345): before reproducing, check ww1ciphers.com and DECODE for the contributor's own published decipherments. Most were "read from existing decipherment" with `counted` false, a catalogue status edit, not a target.
-- The read bar is per document. A target at 96% overall with one document under 95% stays "read in part"; the checker refuses "read", so do not decide "read" from the overall share.
+- The read bar is per document. A target at 80% overall with one document under 75% stays "read in part"; the checker refuses "read", so do not decide "read" from the overall share.
 - Write-up agents invent ledger ops (`catalogue_row`, `set_part_field`); the applier takes a SOLVED_CATALOGUE NEXT row as a plain edit with `old: ""`.
 - The site build writes CRLF into generated files that main keeps as LF (`_dates.json`, `contributors.html`, `findings.html`, `keys.html`, people pages): a 17,000-line `_dates.json` diff is that. Before committing, compare each file's line endings with HEAD and restore them.
 - SOLVED_RANKING rows must carry the SOLVED_CATALOGUE row's sender text exactly, place names included ("Giuseppe Mazzini (London) → ..."); write-up agents drop them every time.

@@ -5,7 +5,7 @@
   "documents": [
     {
       "id": "9219",
-      "read": "read in part",
+      "read": "not read",
       "shelfmark": "CAW-WBH I.301.8.663/2 pp. 135–136 (cat #9219)",
       "date": "1921-03-08",
       "year": 1921,
@@ -155,10 +155,11 @@
       "kind": "literature search",
       "what": "George Lasry's requests of 31 December 2026 (research/ww1ciphers_lasry_2026-12-31/requests.md): 1 record(s) of this target copied into ww1ciphers_lasry.md with their credit lines and measured against our own decryption where we have one.",
       "result": "worked"
-    }
+    },
+    {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now decoded, not read; class read in part -> not read. No word was read or counted again.", "result": "partial"}
   ],
   "outcome": {
-    "class": "read in part",
+    "class": "not read",
     "key": "recovered",
     "method": "key recovered from ciphertext-only",
     "first_break": false,
@@ -219,7 +220,7 @@
         },
         "label": "9219 · CAW I.301.8.663/2 pp. 135–136 (cat #9219) · 1921-03-08",
         "language": "ru",
-        "state": "read in part",
+        "state": "decoded, not read",
         "transcription": "texts/9219/tape.txt",
         "decryption": "texts/9219/decode.tsv",
         "reading": "texts/9219/ru.txt",

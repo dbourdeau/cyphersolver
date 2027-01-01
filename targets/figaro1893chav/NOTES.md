@@ -1,5 +1,7 @@
 # Chav in Le Figaro, 30 May and 2 June 1893
 
+Class since 1 Jan 2027: **decoded, not read (under 40% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 The writer on 30 May asks for a quick return. The secure part of 30 May reads **“Santé. Revi[ens] vite. T'aime pl[us] q[ue] jam[ais].”** The letter values follow a simple rule. The locally frozen held-out test on 2 June **failed, 2/10**. The full rule was recognized after opening the 2 June image. Figure 2 remains unresolved.
 
 | Source gallica.bnf.fr / Bibliothèque nationale de France | Print and proposed reading |

@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "T1",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "AHSEDENA, Operaciones Militares, exp. XI/481.4/11632, PDF pp. 20-21",
    "date": "1 Sep 1876",
    "year": 1876,
@@ -105,7 +105,8 @@
    ],
    "what": "Review: PDF p. 20 compared, passages decoded by script, all 14,400 squares of this kind scored; this key is first by a wide margin.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
   "validation": {
@@ -116,7 +117,7 @@
    "verdict": "not applicable",
    "notes": "Short text; see NOTES.md, Checks"
   },
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
   "method": "key recovered based on adjacent plaintext",
   "method_basis": "The key was found from the cipher passages with the clear words around them. It turned out to be the alphabet square of escobedo1876 with other labels.",
@@ -157,7 +158,7 @@
     "label": "Telegram of 1 September 1876",
     "summary": "Cervantes congratulates the new minister, says that a suspension has put his party in an awkward position, and asks him to order Díaz and Guerra to act with them.",
     "language": "es",
-    "state": "read in part",
+    "state": "read",
     "cipher_words": 18,
     "holes": 3,
     "read_share": 0.833,

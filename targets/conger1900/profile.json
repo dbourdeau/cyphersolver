@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "img262",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "PAAA, RZ 201/18497, image 262",
    "date": "28 May 1900",
    "year": 1900,
@@ -107,7 +107,8 @@
    ],
    "what": "Same search on 200 shuffles: -4.44 for the text, -6.32 for the best shuffle.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
   "validation": {
@@ -116,7 +117,7 @@
    "file": "verification/control.txt",
    "notes": "Own control, not docs/_validate.py: none of 200 shuffles reaches the score."
   },
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
   "method_basis": "Period and key found from the ciphertext with English letter and sequence statistics; no crib.",
@@ -169,7 +170,7 @@
      "decryption": "decryption.txt",
     "reading": "reading.md",
     "language": "en",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.903,
     "reading_review": {"grade": "A", "by": "PR review of #4173 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Plain telegraphic English from the first word to the last; three words with one wrong letter each, all clear from the sense."},
      "cipher_words": 31,

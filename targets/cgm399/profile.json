@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "cgm399",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Munich, Bayerische Staatsbibliothek, Cgm 399, ff. 13r, 13v, 54v, 125r, 128r, 129v, 132r, 133r, and inserted slip after f. 134",
    "year": 1495,
    "date": "late 15th century to early 16th century",
@@ -113,10 +113,11 @@
    ],
    "what": "Statistical validation (docs/_validate.py): 586 tokens, 21 types, de-1500s order 4: reading -2.943 per letter; random keys -6.223 (sd 0.508, z 6.5, p 0.005); key annealed onto shuffled ciphertext best -4.121 (mean -4.185, sd 0.080, z 15.5); annealer on the real text -2.943. Verdict: pass. Permutation control (control.py, n = 2000): real=0.7889, null_mean=0.3901, null_sd=0.0757, z=5.27, 0/2000 exceedances.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
   "method": "read with known key",
   "first_break": false,
@@ -226,7 +227,7 @@
     "translation": "translation.md",
     "language": "de",
     "cipher_markup": "CAPS",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.896,
     "cipher_words": 115,
     "holes": 12,

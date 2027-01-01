@@ -5,7 +5,7 @@
   "documents": [
     {
       "id": "cat11174",
-      "read": "read in part",
+      "read": "read",
       "shelfmark": "Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), NDWP Division II, I.301.8.658 part 3, PDF pp. 41-47 (handwritten sheets I-VII) and pp. 124, 126 (Hughes tape ff. 402, 404)",
       "date": "1921-02-12",
       "year": 1921,
@@ -94,7 +94,8 @@
       "technique": [
         "statistical test"
       ]
-    }
+    },
+    {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
   ],
   "conditions": {
     "prior_solution": {
@@ -118,7 +119,7 @@
     "last_date": "2026-12-23"
   },
   "outcome": {
-    "class": "read in part",
+    "class": "read",
     "key": "recovered",
     "key_file": [
       "key.tsv",
@@ -157,7 +158,7 @@
         "reading": "reading.md",
         "translation": "translation.md",
         "language": "Russian",
-        "state": "read in part",
+        "state": "read",
         "read_share": 0.766497,
         "reading_review": {"grade": "B", "by": "PR review of #3356 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-23", "note": "Connected Russian military return: order, units, strengths, arms. 46 of 197 words are marked holes. In the line for Yerofeyev's detachment the number of riflemen is not settled (the parts do not add up to 92)."},
         "cipher_words": 197,

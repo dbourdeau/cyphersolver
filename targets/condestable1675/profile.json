@@ -137,7 +137,7 @@
     },
     {
       "id": "0913",
-      "read": "read in part",
+      "read": "read",
       "shelfmark": "Biblioteca Nacional de España, Mss/2408, f. 50r-v; BNE Digital vol. 1 images 54 R, 55 L",
       "date": "13 Sep 1673",
       "year": 1673,
@@ -377,7 +377,7 @@
       "language": "Spanish",
       "cleartext_in_document": "separate passages",
       "id": "2409n144",
-      "read": "read in part",
+      "read": "read",
       "shelfmark": "Biblioteca Nacional de España, Mss/2409 no. 144; BNE Digital vol. 2 images 244 R-247 L",
       "date": "2 Jan 1675",
       "length": {
@@ -410,7 +410,7 @@
       "language": "Spanish",
       "cleartext_in_document": "separate passages",
       "id": "2409n156",
-      "read": "read in part",
+      "read": "read",
       "shelfmark": "Biblioteca Nacional de España, Mss/2409 no. 156; BNE Digital vol. 2 images 274 R-277 R",
       "date": "2 Jan 1675 (duplicate of no. 144)",
       "length": {
@@ -443,7 +443,7 @@
       "language": "Spanish",
       "cleartext_in_document": "separate passages",
       "id": "2414n073",
-      "read": "read in part",
+      "read": "read",
       "shelfmark": "Biblioteca Nacional de España, Mss/2414 no. 73; BNE Digital vol. 7 images 220 R-221 R",
       "date": "13 Feb 1675",
       "length": {
@@ -509,7 +509,7 @@
       "language": "Spanish",
       "cleartext_in_document": "separate passages",
       "id": "2414n089",
-      "read": "read in part",
+      "read": "read",
       "shelfmark": "Biblioteca Nacional de España, Mss/2414 no. 89; BNE Digital vol. 7 images 274 R-275 R",
       "date": "8 May 1675",
       "length": {
@@ -542,7 +542,7 @@
       "language": "Spanish",
       "cleartext_in_document": "separate passages",
       "id": "2410n040",
-      "read": "read in part",
+      "read": "read",
       "shelfmark": "Biblioteca Nacional de España, Mss/2410 no. 40; BNE Digital vol. 3 images 123 R-126 R",
       "date": "11 Sep 1675",
       "length": {
@@ -1412,7 +1412,8 @@
       "kind": "verification",
       "what": "Signs left open in the letters of 13 Sep 1673, 13 Feb and 11 Sep 1675 looked at by blind AI readers (verification/tails_look_2026-12-26.tsv), then an independent check by an AI agent that built none of it. Five words gained (a passage struck out by the clerk no longer counted, two strokes that are tails of an f above, a blotted en, an f taken for y), six given up (cut signs that had been counted unevenly). From the image alone 865 of 911, 235 of 250, 117 of 124: none passes 95%. With the sentence 872 of 911 and 244 of 250. 20: = Don found in three translated passages of 1676.",
       "result": "partial"
-    }
+    },
+    {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 6 texts now read; class stays read in part. No word was read or counted again.", "result": "partial"}
   ],
   "outcome": {
     "provenance": "contributed",
@@ -1604,7 +1605,7 @@
         "decryption": "decryption/0913_keyv9d.txt",
         "reading": "reading/0913_reading_keyv9.md",
         "language": "es",
-        "state": "read in part",
+        "state": "read",
         "read_share": 0.944,
         "summary": "Ueuerning (Beverningh) and Don Manuel de Lira have gone to The Hague to conclude a treaty with the Dutch of union and rupture; within fifteen days Spain will enter a war of choice, not necessity; despatches seen in the Council; answers and orders for the Count of Monterrey, badly received or misunderstood.",
         "note": "read_share = strict words 96 / 125 (29 holes), judged word by word against key v9 by scripts/judge.py (scripts/count_all.py); no decipherment of the time is known: every counted word rests on key v9. Night of 26 Dec 2026, key v9d: 117 of 124 (verification/KEY_V9D.md, NOTES.md, fourth follow-up).",
@@ -1789,7 +1790,7 @@
         "reading": "reading/2409n144_reading_keyv9.md",
         "translation": "translation/2409n144.md",
         "language": "es",
-        "state": "read in part",
+        "state": "read",
         "summary": "How the Council came to recall Monterrey and name Villahermosa interim governor until Don Juan arrives; what Monterrey left in disorder; what to report to the Queen; the Dutch, England, Don Manuel de Lira; the posts of Agustín Espínola.",
         "note": "No decipherment of the time is known: every counted word rests on key v9. Two blind readers; differences settled on crops before decoding. 26 Dec 2026: 735 of 879 with key v9b (the barred f is i, verification/FBAR.md); before, 731 with key v9a (108 = S.M., 109 = S.M.Cesárea; was 149 holes). Last, with key v9c, 736 of 870 (three blank signs, 68 = ol; verification/KEY_V9C.md). Night of 26 Dec 2026, key v9d: 765 of 847 (verification/KEY_V9D.md, NOTES.md, fourth follow-up). With the duplicate, no. 156, 750 of the 774 words of the letter are read in at least one copy (scripts/combine_copies.py).",
         "read_share": 0.903,
@@ -1813,7 +1814,7 @@
         "reading": "reading/2409n156_reading_keyv9.md",
         "translation": "translation/2409n156.md",
         "language": "es",
-        "state": "read in part",
+        "state": "read",
         "summary": "How the Council came to recall Monterrey and name Villahermosa interim governor until Don Juan arrives; what Monterrey left in disorder; what to report to the Queen; the Dutch, England, Don Manuel de Lira; the posts of Agustín Espínola.",
         "note": "No decipherment of the time is known: every counted word rests on key v9. Two blind readers; differences settled on crops before decoding. 26 Dec 2026: 755 of 886 with key v9b (the barred f is i, verification/FBAR.md); before, 753 with key v9a (108 = S.M., 109 = S.M.Cesárea; was 134 holes). Last, with key v9c, 757 of 879 (three blank signs, 68 = ol; verification/KEY_V9C.md). Night of 26 Dec 2026, key v9d: 735 of 830 (verification/KEY_V9D.md, NOTES.md, fourth follow-up). With the original, no. 144, 750 of the 774 words of the letter are read in at least one copy (scripts/combine_copies.py).",
         "read_share": 0.887,
@@ -1837,7 +1838,7 @@
         "reading": "reading/2414n073_reading_keyv9.md",
         "translation": "translation/2414n073.md",
         "language": "es",
-        "state": "read in part",
+        "state": "read",
         "summary": "Bills for 800,000 reales; French preparations at Cambrai; magazines at Valenciennes; the Faro of Messina.",
         "note": "No decipherment of the time is known: every counted word rests on key v9. Two blind readers; differences settled on crops before decoding. Last, with key v9c, 216 of 254 (three blank signs, 68 = ol; verification/KEY_V9C.md). Night of 26 Dec 2026, key v9d: 235 of 250 from the image alone (verification/KEY_V9D.md, NOTES.md, fifth follow-up). With the sentence as well (verification/edge_look_2414.tsv): 244 of 250.",
         "read_share": 0.94,
@@ -1885,7 +1886,7 @@
         "reading": "reading/2414n089_reading_keyv9.md",
         "translation": "translation/2414n089.md",
         "language": "es",
-        "state": "read in part",
+        "state": "read",
         "summary": "The plan of the Marqués de los Balbases criticised; Dutch ships for the Mediterranean.",
         "note": "No decipherment of the time is known: every counted word rests on key v9. Two blind readers; differences settled on crops before decoding. 26 Dec 2026: 268 of 305 with key v9a (108 = S.M., 109 = S.M.Cesárea; was 38 holes). Last, with key v9c, 268 of 303 (three blank signs, 68 = ol; verification/KEY_V9C.md). Night of 26 Dec 2026, key v9d: 279 of 301 (verification/KEY_V9D.md, NOTES.md, fourth follow-up). With the sentence as well (verification/edge_look_2414.tsv): 285 of 297.",
         "read_share": 0.927,
@@ -1909,7 +1910,7 @@
         "reading": "reading/2410n040_reading_keyv9.md",
         "translation": "translation/2410n040.md",
         "language": "es",
-        "state": "read in part",
+        "state": "read",
         "summary": "Money for the army; the asiento of the negroes; Dutch ships for Messina delayed; the governments of Namur and Luxembourg.",
         "note": "No decipherment of the time is known: every counted word rests on key v9. Two blind readers; differences settled on crops before decoding. 26 Dec 2026: 834 of 935 with key v9b (the barred f is i, verification/FBAR.md); before, 832 with key v9a (108 = S.M., 109 = S.M.Cesárea; was 108 holes). Night of 26 Dec 2026, key v9d: 865 of 911 from the image alone (0.9495, just under the bar), 872 (0.957) with the sentence (verification/KEY_V9D.md, NOTES.md, fifth follow-up; 859 without the values that rest on sense alone).",
         "read_share": 0.9495,

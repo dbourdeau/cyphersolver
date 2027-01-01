@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "1892-10-02",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "BnF GR FOL-LC2-4538, La Cocarde (Paris), 2 October 1892, p. 3 (bpt6k1669739b)",
    "date": "2 October 1892",
    "year": 1892,
@@ -33,7 +33,7 @@
   },
   {
    "id": "1892-10-12",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "BnF GR FOL-LC2-4538, La Cocarde (Paris), 12 October 1892, p. 3 (bpt6k1669749q)",
    "date": "12 October 1892",
    "year": 1892,
@@ -115,10 +115,11 @@
    "kind": "verification",
    "what": "Key run by script and words counted again in the review; 97 of 108 words. 1 of 2 notice(s) compared with the page image.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 2 texts now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
   "method_basis": "Key found on the notices alone. One table gives connected French in 108 words. The second letter names the newspaper itself: lis toujours Cocarde.",
@@ -178,7 +179,7 @@
     "decryption": "decryption.txt",
     "reading": "reading.md",
     "translation": "translation.md",
-    "state": "read in part",
+    "state": "read",
     "language": "fr",
     "cipher_words": 60,
     "holes": 4,
@@ -199,7 +200,7 @@
     "decryption": "decryption.txt",
     "reading": "reading.md",
     "translation": "translation.md",
-    "state": "read in part",
+    "state": "read",
     "language": "fr",
     "cipher_words": 48,
     "holes": 6,

@@ -75,7 +75,7 @@
   },
   {
    "id": "ercole-c175r",
-   "read": "not read",
+   "read": "read in part",
    "shelfmark": "Biblioteca Estense Universitaria, Modena, Autografoteca Campori, Lettera G, Gonzaga, Ercole (cardinale), sfasc. III, c. 175r",
    "date": "9 January 1544 (from the register copy, Biblioteca Apostolica Vaticana, Barb. lat. 5792, ff. 5v-8v; no date on the leaves)",
    "year": 1544,
@@ -215,7 +215,7 @@
   },
   {
    "id": "ercole-1554-c113",
-   "read": "not read",
+   "read": "read",
    "shelfmark": "Biblioteca Estense Universitaria, Modena, Autografoteca Campori, Lettera G, Gonzaga, Ercole (cardinale), sfasc. I, c. 113r (catalogue 1554)",
    "date": "not stated; news of 7 and 24 Nov, year not stated (Nov 1543 or Nov 1544 is a proposal)",
    "year": "unknown",
@@ -370,7 +370,7 @@
   },
   {
    "id": "ercole-1554-c119",
-   "read": "not read",
+   "read": "read",
    "shelfmark": "Biblioteca Estense Universitaria, Modena, Autografoteca Campori, Lettera G, Gonzaga, Ercole (cardinale), sfasc. I, c. 119r (catalogue 1554)",
    "date": "not stated",
    "year": "unknown",
@@ -714,7 +714,8 @@
    "kind": "reading",
    "what": "Recount after the maintainer's reviews of 27-28 Nov (PR #1011): seven words settled by the arbiter's sense between look-alike signs (inclinatione, aiuto, conditioni, questi, quali, questa, quella) made probable; 96 = guerra from Ercole's register (Barb. lat. 5792), impresa dropped. c. 175r: 297 -> 290 of 340 sure (0.853), 41 probable, 3 restored, 6 unresolved: read in part. Recounted at the maintainer review (round 5): 290/41/3/6.",
    "result": "partial"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 4 texts now read; class stays read in part. No word was read or counted again.", "result": "partial"}
  ],
  "outcome": {
   "validation": {
@@ -960,7 +961,7 @@
     "reading": "aymeloglu/reading_0078_0079.md",
     "translation": "aymeloglu/translation_0078_0079.md",
     "language": "it",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.772,
     "summary": "Ercole defends the orders given to the master of the horse for Casale: with the marchese del Vasto too weak to help, they let the French have passage and victuals. He will not lose his nephew's states if he can help it and protests his duty as a vassal. From Mirandola, messer Dominichino reports that the count and Piero Strozzi have six thousand men and wait for the king's commission, and that two strangers have come from Pisa and Livorno, which points to Tuscany.",
     "note": "A second transcription and reading, made without WAINUT's files. 601 of 779 word units are sure (77.2%); 130 more are probable, marked `word*`: they hold a sign an AI editor or reread changed from the frozen shape reading to a look-alike or otherwise (aymeloglu/departures.tsv), or a code valued from the register. 29 have a supplied letter, 11 a doubtful sign or an inferred code, 8 are unread. With the probable words 731 (93.8%). Ten readings that a blind reading of the signs did not confirm are among the supplied. Word division in the decryption is editorial. No reading_review: that is the reviewer's.",
@@ -1026,7 +1027,7 @@
     "reading": "smadrigalb_c113_c119/reading_0113r.md",
     "translation": "smadrigalb_c113_c119/translation_0113r.md",
     "language": "it",
-    "state": "read in part",
+    "state": "read",
     "cipher_words": 313,
     "holes": 78,
     "read_share": 0.751,
@@ -1107,7 +1108,7 @@
     "reading": "smadrigalb_c113_c119/reading_0119r.md",
     "translation": "smadrigalb_c113_c119/translation_0119r.md",
     "language": "it",
-    "state": "read in part",
+    "state": "read",
     "cipher_words": 159,
     "holes": 34,
     "read_share": 0.786,
@@ -1133,7 +1134,7 @@
     "reading": "dudout/c175r_2711/reading_0175r.md",
     "translation": "dudout/c175r_2711/translation_0175r.md",
     "language": "it",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.853,
     "summary": "The Pope leans to the king and deals double with the Emperor; Farnese has gone to make a marriage alliance; the Pope's design to have Milan with the king's consent and then from the Emperor for money; a copy of a letter of Pier Luigi Farnese's wife to her brother; what is said in Rome of Ferrante's journey to England and the war.",
     "note": "Two blind transcriptions by AI agents, a third agent's arbitration, and Brice Dudout's blind shape plate of 27 Nov 2026 (nine signs settled, controls 3/3), with LcCompany/WAINUT's key unchanged. 290 of 340 words sure (0.853); 41 probable (seven words settled by the arbiter's sense between look-alikes, context-only codes, and 96 = guerra from Ercole's register, Barb. lat. 5792 ff. 5v-8v), 3 restored, 6 unresolved (four of them in F08-F09). With probable and restored words 334 (0.982), for comparison only.",

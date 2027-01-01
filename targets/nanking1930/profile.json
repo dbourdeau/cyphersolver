@@ -39,7 +39,7 @@
   },
   {
    "id": "p15-mafuxiang",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "National Archives of India, External Affairs Department, Sikkim (Political), 1930, File No. 5-P, p. 15 (Abhilekh Patal NAIDLF03824535)",
    "date": "September 1930 (date code 庚, the 8th)",
    "year": 1930,
@@ -171,10 +171,11 @@
    ],
    "what": "Integration of PR #434 after an independent verification: a separate decoder with a code table built from Unihan.zip (same SHA-256) gives the claimed character for all 221 codes read as written; the nine exceptions are the six one-digit emendations and three unresolved codes listed. frozen/controles_A.py rerun gives controles_A.out byte for byte. Finding: the control crib is not the protocol's crib (changed after decoding); with the protocol's crib the scores are 12 (p. 14) and 9 (p. 15) against max 4 and 3 over 1,000 random orders, and over all non-zero 4-digit additives the best scores 5 and 3 against 14 and 11 for the plain reading. Corrections: read share by the read bar 221/230 = 96.1% (p. 15 71/75 = 94.7%, read in part), class 'already solved' -> 'read in part', provenance 'mixed' -> 'contributed', 4158 目 added as a candidate for 4156, the 8th/13th ordering problem recorded, the OCR source of the transcription stated. Not done: no image was seen (Abhilekh Patal shows a human check to scripts; not gone round); Chinese printed collections not searched.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
-  "class": "read in part",
+  "class": "read",
   "key": "not applicable",
   "method": "read with known key",
   "method_basis": "The key is the public Chinese standard telegraph code (table from Unicode Unihan); the telegrams are not enciphered. No Chinese text or translation existed: the file of 1930 holds an English abstract only.",
@@ -284,7 +285,7 @@
     "reading": "reading.md",
     "translation": "translation.md",
     "language": "zh",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.947,
     "summary": "Ma Fuxiang, after more than twenty years apart, has met Kun Kanpu; Chairman Chiang praises the Dalai Lama's support of the central government and has answered by telegram; Ma will handle his affairs with devotion. Three words rest on one-digit emendations and one code is unresolved.",
     "reading_review": {

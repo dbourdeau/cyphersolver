@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "ior-9-76-134",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "British Library, India Office Records, IOR/L/PS/9/76/134, images 2 to 7 of 8 (Qatar Digital Library)",
    "date": "1800-08-15",
    "year": 1800,
@@ -125,10 +125,11 @@
    ],
    "what": "Review of issue #3659 (AI agent, for the maintainers): the key and the two rules applied again by decode.py give the text of the issue. The images were not opened.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
   "method": "read after matching with key from external sources",
   "method_basis": "The key of ../malcolm1810, itself built on ../morier1808, was found to fit; the rules for blinds and strokes were added from this letter.",
@@ -176,7 +177,7 @@
     "decryption": "decryption.txt",
     "reading": "reading.md",
     "language": "en",
-    "state": "read in part",
+    "state": "read",
     "clear_markup": "*",
     "read_share": 0.846,
     "cipher_words": 136,

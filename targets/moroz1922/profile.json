@@ -34,7 +34,7 @@
   },
   {
    "id": "12174",
-   "read": "read in part",
+   "read": "not read",
    "shelfmark": "Warsaw, CAW-WBH, NDWP Division II, I.301.8.665, part 3, PDF pp. 74-76; part 2, PDF pp. 23-25",
    "date": "15 February 1922",
    "year": 1922,
@@ -164,7 +164,8 @@
    "kind": "reading",
    "what": "Words divided and counted (count_reading.py): 25 of 26, 3 of 10 and 7 of 17 words exact.",
    "result": "partial"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now decoded, not read; class stays read in part. No word was read or counted again.", "result": "partial"}
  ],
  "outcome": {
   "class": "read in part",
@@ -237,7 +238,7 @@
     "decryption": "decryption.txt",
     "reading": "reading.md",
     "translation": "translation.md",
-    "state": "read in part",
+    "state": "decoded, not read",
     "cipher_words": 10,
     "holes": 7,
     "read_share": 0.3,

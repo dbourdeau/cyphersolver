@@ -5,7 +5,7 @@
   "documents": [
     {
       "id": "jan1675",
-      "read": "read in part",
+      "read": "read",
       "shelfmark": "Rigsarkivet (Copenhagen), TKUA Almindelig del, Conrad Biermanns kopibog 1675 (Daisy heid 2130515, unit S-1418; Arkivalieronline epid 15552891, images 014R-015L [p. 11-11v] and 022L [p. 18v])",
       "date": "11 & 18 January 1675",
       "year": 1675,
@@ -39,7 +39,7 @@
     },
     {
       "id": "feb1675",
-      "read": "read in part",
+      "read": "read",
       "shelfmark": "Rigsarkivet (Copenhagen), TKUA Almindelig del, Conrad Biermanns kopibog 1675 (Daisy heid 2130515, unit S-1418; Arkivalieronline epid 15552891, image 071L-071R [p. 66v-67])",
       "date": "22 February 1675",
       "year": 1675,
@@ -336,7 +336,8 @@
       ],
       "what": "Write-up check of the doubtful sign on 130R L08 (token 2, read 1 = b in ensemble) at 2x on copybook image 130 by Claude Opus 5.5: the sign matches the 7 that begins 718 beside it, so the copy may read 7 (u), ensemule. Left as transcribed and marked open in NOTES.md; the word is certain from sense and no count changes.",
       "result": "partial"
-    }
+    },
+    {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 2 texts now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
   ],
   "outcome": {
     "validation": {
@@ -453,7 +454,7 @@
         "reading": "reading_014_022.md",
         "translation": "translation_014_022.md",
         "language": "fr",
-        "state": "read in part",
+        "state": "read",
         "read_share": 0.7674,
         "cipher_words": 43,
         "holes": 10,
@@ -473,7 +474,7 @@
         "reading": "reading_071.md",
         "translation": "translation_071.md",
         "language": "fr",
-        "state": "read in part",
+        "state": "read",
         "read_share": 0.9405,
         "cipher_words": 84,
         "holes": 5,
@@ -509,6 +510,6 @@
     "key_file": [
       "key.tsv"
     ],
-    "class": "read in part"
+    "class": "read"
   }
 }

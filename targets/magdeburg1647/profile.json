@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "f7",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Landesarchiv Sachsen-Anhalt (Magdeburg), A 1 Erzstift Magdeburg, Auswärtige Angelegenheiten, Nr. 530 (Osnabrück envoys, 1646-47), frame 11 left page (labelled f.7; it is fol. 6 verso, the second page of dispatch No. 32: correction of 14 Nov 2026, PR #558)",
    "date": "1647 (fol. 6 verso; the dispatch ad Diarium No. 32)",
    "year": 1647,
@@ -150,7 +150,7 @@
   },
   {
    "id": "f5",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Landesarchiv Sachsen-Anhalt (Magdeburg), A 1 Erzstift Magdeburg, Auswärtige Angelegenheiten, Nr. 530 (Osnabrück envoys, 1646-47), frame 8 (f.5), '1647 ad Diarium No. 31'",
    "date": "Aug 1647 (ad Diarium No. 31)",
    "year": 1647,
@@ -926,7 +926,8 @@
   },
   {"date": "2026-12-05", "kind": "verification", "what": "Maintainer review of PR #1339 (round 17): verify.py of nr529/no33_1645, nr540/no36_1645 and nr540/no37_1645 run and pass against the unchanged key; the three clear-copy pairings and readings are the contributor's, from the Landesarchiv images, not re-read here; no figure of record moves; read in part.", "result": "partial"},
   {"date": "2026-12-05", "kind": "verification", "what": "Maintainer review of PR #1344 (round 17): verify.py of nr540/no34_1645 and nr540/no35_1645 run and pass against the unchanged key; the clear-copy pairings and readings are the contributor's from the Landesarchiv images, not re-read here; no sign value or figure of record changes; read in part.", "result": "partial"},
-  {"date": "2026-12-05", "kind": "verification", "what": "Maintainer review of PR #1351 (round 17): verify.py of nr529/no40_1645 and nr540/no22_1646 run and pass against the unchanged key; the manuscript pairings and name readings are the contributor's from the Landesarchiv images, not re-read here; f.204 and f.104 now have clear counterparts (gaps updated); no figure of record or state moves; read in part.", "result": "partial"}
+  {"date": "2026-12-05", "kind": "verification", "what": "Maintainer review of PR #1351 (round 17): verify.py of nr529/no40_1645 and nr540/no22_1646 run and pass against the unchanged key; the manuscript pairings and name readings are the contributor's from the Landesarchiv images, not re-read here; f.204 and f.104 now have clear counterparts (gaps updated); no figure of record or state moves; read in part.", "result": "partial"},
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 2 texts now read; class stays read in part. No word was read or counted again.", "result": "partial"}
  ],
  "outcome": {
   "class": "read in part",
@@ -1185,7 +1186,7 @@
      "translations/f7.md"
     ],
     "language": "de",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.9457,
     "summary": "Second page of annex No. 32 (Aug 1647): the fault was not his; by the Portuguese example and his own it is not always good when two envoys of equal authority serve together, and he wishes one alone, or a third to temper the contrary humours; in private talk he praised the understanding and moderation of the man said to be replaced, and thought he would suit. The persons are name signs, not valued.",
     "reading_review": {
@@ -1420,7 +1421,7 @@
     ],
     "translation": "translations/f5_R5.md",
     "language": "de",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.9483,
     "summary": "Annex to diary No. 31 (Aug 1647): the two letters lately sent over, and Father Mulman's to his confessor, were communicated in the original and said to have been intercepted near Eger; there was something against the preliminaries in them; other private letters too, one from Schröder almost worse. The persons are name signs, not valued.",
     "note": "The key was annealed on this slip (KEY_v1, KEY_v2), so it is no test of the key. Reading of 14 Nov 2026: a new transcription R5 from the LASA image (one AI reader, not blind, not checked by a person; letters it could not settle keep R1's form and are marked) and the clear draft Nr. 529 frame 875 as read in nr529/f5_vs_frame875_pairs.tsv. 54 cipher words: 29 stand as decoded, 17 repairs confirmed by the draft, 6 repairs the draft does not carry ([?word]), 2 not read. read_share = 46 / (54 words + 5 unvalued name signs) = 46/59; on cipher words alone 46/54 = 0.852. _check_reading clean share of the reading body 0.714. The clear German of the slip between the cipher runs is only partly transcribed. Second pass of 4 Dec 2026 (SP2, readings/f5_SP2.md, units/f5_ledger_SP2.tsv; not the figure of record unless the maintainer accepts it): the Nr. 529 frame 875 draft read again including its margin insertion; 7 more words given by the draft (undt, dieses, originali, communiciret, lieffe (probable), erkennen, privat): 46 + 7 = 53/54 = 0.9815 on cipher words (bar ceil(51.3) = 52); 52/54 = 0.9630 without the probable one; the 4 name signs valued from the Catalogus (Nr. 530 frames 3-6) and the draft (gloss/name_signs_SP2.tsv): 57/58 = 0.9828. Open: bre ([?sie]). Maintainer review of 3 Dec 2026 (round 5): SP2's draft-given words accepted except the insertion-mark word undt (fhnel), graded probable like gleich on f.6v, and lieffe (probable): sure 46 + 5 = 51/54 = 0.9444 on cipher words; with the 4 valued name signs as units 55/58 = 0.9483, one unit under the bar (56). Figure of record from 3 Dec 2026: 55/58.",

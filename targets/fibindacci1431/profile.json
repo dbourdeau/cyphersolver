@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "R3764",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Archivio di Stato di Firenze, Dieci di Balìa, Responsive 8, no. 82 (old no. 75) (DECODE record 3764, \"Dieci_di_Balia_Responsive_8_082\")",
    "date": "4 Mar 1430 Florentine style (1431), Pontremoli",
    "year": 1431,
@@ -76,7 +76,7 @@
   },
   {
    "id": "R3768",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Archivio di Stato di Firenze, Dieci di Balìa, Responsive 8, no. 129 (old no. 117) (DECODE record 3768)",
    "date": "21 April (\"xxj d'aprile\", no year); 1431 inferred from its place in the filza after no. 82 (4 March 1431)",
    "year": 1431,
@@ -240,7 +240,8 @@
     "statistical test"
    ],
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 2 texts now read; class stays read in part. No word was read or counted again.", "result": "partial"}
  ],
  "outcome": {"validation": {"date": "2026-12-11", "model": "it-cinquecento", "file": "validation.tsv", "tokens": 2512, "types": 34, "tokens_per_type": 73.88, "score": -2.055, "nulls": {"random keys": {"n": 200, "mean": -4.833, "sd": 0.513, "max": -3.657, "z": 5.4, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -2.983, "sd": 0.016, "max": -2.97, "z": 57.5, "p": 0.1429}}, "power": -2.054, "verdict": "pass", "notes": "claimed per-occurrence score -2.055; polyphony 0.0; 63 unread tokens left out; annealer on the real text from random keys reached -2.054"}, 
   "class": "read in part",
@@ -316,7 +317,7 @@
     "reading": "reading_R3764.md",
     "translation": "translation_R3764.md",
     "language": "it",
-    "state": "read in part",
+    "state": "read",
     "reading_review": {
      "grade": "B",
      "by": "PR review of #1966 (AI agent, for the maintainers); not a person",
@@ -351,7 +352,7 @@
     "reading": "reading_R3768.md",
     "translation": "translation_R3768.md",
     "language": "it",
-    "state": "read in part",
+    "state": "read",
     "reading_review": {
      "grade": "B",
      "by": "PR review of #1966 (AI agent, for the maintainers); not a person",

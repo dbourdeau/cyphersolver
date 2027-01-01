@@ -91,7 +91,7 @@ class Rows(unittest.TestCase):
 
     def test_a_share_never_rounds_up_to_the_bar(self):
         m = 'key recovered from ciphertext-only'
-        self.assertIn('partial, 94.7%', P.extent_html(m, 'partial', .947, ''))
+        self.assertIn('partial, 74.7%', P.extent_html(m, 'partial', .747, ''))
         self.assertIn('partial, 99.6%', P.extent_html(m, 'partial', .996, ''))
         self.assertIn('partial, 91%', P.extent_html(m, 'partial', .912, ''))
         self.assertEqual(P.extent_html('not solved', 'none', None, ''), '')

@@ -3,6 +3,8 @@
 Status: read in part, 484 of the 524 cipher words that can be seen (92.4%); with a lost line at the top of f. 73v, about 91%. The letter reads as continuous French; the 40 holes are mostly slips of the copyist and the dark top edges of the leaves on the microfilm.
 Key state: the key is S. Tomokiyo's (Cryptiana, "Croissy-Mazarin Cipher (1660)", DE=42~), rebuilt by him from two letters with a period decipherment. We add 22 values.
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 | words of the 524 that can be seen | read | share |
 |---|---|---|
 | with Tomokiyo's key and the period decipherments alone | 473 | 90.3% |

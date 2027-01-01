@@ -2,6 +2,8 @@
 
 Status: read in part
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 Attempted 26 Oct 2026 (E 4698 and Ericsberg vol. 52 not digitised). Unblocked 27 Oct 2026 by Brice Dudout's discovery of C. C. Erlund's 1732 manuscript online (Riksarkivet SE/RA/760004/42, IIIF R0000422, public domain), which preserves Erlund's key Lit. F, his decipherments of the intercepted Stenbock–Malmberg letters (Lit. L), and Stenbock's enciphered petition to Charles XII of [1 May] 1714 (pp. 697–707) in a separate Swedish Royal Chancery nomenclator.
 
 On 23 Dec 2026, independent cross-volume recovery of the same 1714 Swedish Royal Chancery key from Riksarkivet K 255 (`A0073659`, Stenbock to Princess Ulrika Eleonora, `targets/stenbock1714`) via banded Semi-Markov EM (`key_k255_v4.tsv`), cross-checked against sibling keys K1710 (`targets/stade1710/key.tsv`) and `bender1712` (`key_bender1712.tsv`, `count_letter.tsv`) plus a full high-resolution visual audit of the five public-domain `R0000422` spreads (images 305–309; audited transcription saved in `petition_transcription_v3.txt`), raised the petition's strict sure reading from **59.7–60.4%** (`712–720 / 1,192` groups) to **93.9% sure groups** (`1,118 / 1,190` groups; **98.2% sure + probable**, `1,169 / 1,190`) and **88.5% sure cipher words excluding clear words** (`417 / 471` cipher words; **97.9% sure + probable**, `461 / 471`), and on Brice Dudout's held-out page 705 from **33.1–37.6%** to **91.0% sure groups** (`162 / 178`) and **94.4% sure + probable** (`168 / 178`). Classed `read in part`.

@@ -69,7 +69,7 @@
   },
   {
    "id": "0115b",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "JACAR B03050089100 (Gaimushō 1.6.1.4-2-1-2, 特定人ノ発受郵便物取調), frame/label 0115b",
    "date": "30 May 1916",
    "year": 1916,
@@ -165,7 +165,7 @@
   },
   {
    "id": "0144a",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "JACAR B03050089200 (Gaimushō 1.6.1.4-2-1-2, 特定人ノ発受郵便物取調), frame/label 0144a",
    "date": "2 June 1916",
    "year": 1916,
@@ -197,7 +197,7 @@
   },
   {
    "id": "0145",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "JACAR B03050089200 (Gaimushō 1.6.1.4-2-1-2, 特定人ノ発受郵便物取調), frame/label 0145",
    "date": "3 June 1916",
    "year": 1916,
@@ -261,7 +261,7 @@
   },
   {
    "id": "0160a",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "JACAR B03050089200 (Gaimushō 1.6.1.4-2-1-2, 特定人ノ発受郵便物取調), frame/label 0160a",
    "date": "6 June 1916",
    "year": 1916,
@@ -377,7 +377,8 @@
    ],
    "what": "Letter sheet 230 v3, one person (Brice Dudout, who had seen an earlier version; not independent on these cells), 9 of 10 controls right, a q control missed. Examples and frames chosen by an AI agent that knew the expected letters. Up: 0131b #9, 0145 #9; sure codes 235 -> 237 of 266. 0160a #36: letter confirmed, but reading.md shows another character than the code's own, so it stays doubtful. Class unchanged.",
    "result": "partial"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 4 texts now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
   "validation": {
@@ -385,7 +386,7 @@
    "verdict": "not applicable",
    "notes": "Chinese plaintext through the telegraph code: the letter n-gram test cannot run on Chinese characters; the readings were checked by sense"
   },
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
   "fraction_read": 0.891,
@@ -469,7 +470,7 @@
     "reading": "reading.md",
     "translation": "translation.md",
     "language": "zh",
-    "state": "read in part",
+    "state": "read",
     "summary": "Telegram 0115b of 30 May 1916 (Shanghai → Tokyo (Ylchang)); its text is in the shared files with the other telegrams of the table.",
     "reading_review": {
      "grade": "A",
@@ -528,7 +529,7 @@
     "reading": "reading.md",
     "translation": "translation.md",
     "language": "zh",
-    "state": "read in part",
+    "state": "read",
     "summary": "Telegram 0144a of 2 June 1916 (Shanghai → Tokyo (Ylchang)); its text is in the shared files with the other telegrams of the table.",
     "reading_review": {
      "grade": "A",
@@ -549,7 +550,7 @@
     "reading": "reading.md",
     "translation": "translation.md",
     "language": "zh",
-    "state": "read in part",
+    "state": "read",
     "summary": "Telegram 0145 of 3 June 1916 (Tokyo → Shanghai (Junzaburo)); its text is in the shared files with the other telegrams of the table.",
     "reading_review": {
      "grade": "A",
@@ -590,7 +591,7 @@
     "reading": "reading.md",
     "translation": "translation.md",
     "language": "zh",
-    "state": "read in part",
+    "state": "read",
     "summary": "Telegram 0160a of 6 June 1916 (Shanghai → Tokyo (Ylchang)); its text is in the shared files with the other telegrams of the table.",
     "reading_review": {
      "grade": "A",

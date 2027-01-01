@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "R5512",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Archivio di Stato di Milano, Carteggio Visconteo-Sforzesco, cart. 1598, no. 38 (DECODE R5512, image I30581, P1 pencil 57; P2 clear address leaf pencil 58)",
    "date": "12 February [year not written on P1; 1473 inferred from Guelders/Zeeland context and confirmed by CSP Milan vol. 1 no. 245]",
    "year": "unknown",
@@ -142,10 +142,11 @@
    "kind": "transcription",
    "what": "Blind sign-by-sign re-transcription of R5512 P1 (transcription_r5512_fresh_kuba.txt, LF SHA-256 6ec49f463f6578bda3e037883e3d4221ffe3494403dcffdcb74f590a289ccea3) made without targets/aliprandis1473 in sparse checkout, followed by 5x native-JPEG audit (r5512_signs_v2.txt, r5512_decryption_v2.txt via decode.py --v2). Settled 6 ?-marked cipher words, 2 ?-marked code-groups ([80], [70]), and 8 already-exact braced words; confirmed loop O = [b/h] shows no systematic rightward bar across 12 b vs 12 h sites. Strict read_share moves from 302/379 (79.7%) to 316/377 (83.8%), qualifying for read in part, open avenues.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
-  "class": "read in part",
+  "class": "read",
   "key": "partial",
   "method": "read after matching with key from external sources",
   "method_basis": "Applied prabal-rje's ciphertext-only Family K key (PR #825, R5511/R5513), extended with KubaFracek's AP AP -> p correction (confirmed on R5511 aliprandum), to R5512.",
@@ -260,7 +261,7 @@
      "translation.md"
     ],
     "language": "it",
-    "state": "read in part",
+    "state": "read",
     "summary": "From Ghent on 12 February [1473?], Pietro de Aliprandis reports that the Duke of Guelders's daughter's match with [Lxxxx] has stalled while [80] holds his son and seeks the duchy as a gateway into Germany, relays negotiations with the estates of Flanders and Brabant, an anti-conciliar dispute involving [M?] and [Lxx?], a maritime dispute over the astorlini, and an English ban on loading English goods onto galleys at Bruges, and adds a postscript on [80] summoning galleys to Silice.",
     "cipher_words": 377,
     "holes": 61,

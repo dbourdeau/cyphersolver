@@ -1,5 +1,7 @@
 # Qing telegram 331: Liu Yulin and the Opium Commission delegates (Shanghai) to the Foreign Ministry, 26 February 1909 (catalogue 7153)
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 First Historical Archives of China, Shanghai International Opium Commission papers, published in facsimile in
 *晚清國際會議檔案* (Guangling shushe, 2008), vol. 7, item 138, pp. 3843-3845: receiving docket (p. 3843) and two
 Imperial Chinese Telegraph Administration forms marked 331 (pp. 3844-3845). Public PDF on Wikimedia Commons

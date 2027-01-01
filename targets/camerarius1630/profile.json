@@ -190,7 +190,7 @@
     },
     {
       "id": "A0038656_00082-00083_pillau_1628",
-      "read": "read in part",
+      "read": "read",
       "shelfmark": "Stockholm, Riksarkivet, Riksregistraturet, SE/RA/1112.1/B/161 (1628), fols. 128-129 (digitized volume A0038656, images 82-83)",
       "date": "16 May 1628",
       "year": 1628,
@@ -406,7 +406,8 @@
       "kind": "verification",
       "what": "Review round 18 (PR #2895, AI agent review): verify_pillau_1628.py rerun (109 tokens, ledger 17/21); the Pillau 16 May 1628 text given cipher_words 21 and holes 4; fraction_read (image 442, 402/420) stated not to include it; grade B reading_review recorded on the Pillau text.",
       "result": "worked"
-    }
+    },
+    {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class stays read in part. No word was read or counted again.", "result": "partial"}
   ],
   "outcome": {
     "class": "read in part",
@@ -578,7 +579,7 @@
         "reading": "reading_pillau_1628.md",
         "translation": "translation_pillau_1628.md",
         "language": "la",
-        "state": "read in part",
+        "state": "read",
         "read_share": 0.81,
         "cipher_words": 21,
         "holes": 4,

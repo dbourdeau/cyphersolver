@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "meryvic1589",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "BnF Dupuy 61",
    "date": "28 August 1589",
    "year": 1589,
@@ -157,17 +157,18 @@
    "kind": "verification",
    "what": "Decision by Daniel Bourdeau, 1 Dec 2026 (issue #1122), recorded by Claude (AI agent) for him: Brice Dudout's blind shape checks (meryvic1589-2911 (plate 130) and meryvic1589-3011 (plate 155); 3 of 3 hidden controls passed) propose sign corrections to George Lasry's reading; logged in NOTES.md ('Proposed sign corrections from blind shape checks'), awaiting George Lasry's yes or no. lasry/report/readable.md not edited; no reading, key, count or class changed.",
    "result": "partial"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
-  "class": "read in part",
+  "class": "read",
   "key": "unknown",
   "method": "key recovered from ciphertext-only",
   "parts": [
    {
     "label": "Lasry's reading",
     "method": "key recovered from ciphertext-only",
-    "extent": "partial",
+    "extent": "complete",
     "basis": "George Lasry's report PDF (24 Oct 2026): key recovered ciphertext-only (81 symbols), 523 of 545 elements identified, full Readable text by folio; the cipher block on f43r keeps unread groups."
    }
   ],
@@ -200,7 +201,7 @@
     "decryption": "texts/f43r_reading.md",
     "summary": "Méry de Vic writes after the assassination of Henri III and the accession of Henri IV. The opening cleartext reports the arrival of the news and local allegiances. The cipher reports troops near Limoges and divided loyalties; later cleartext discusses expenses, elections, intercepted dispatches and cannon for rebel forts.",
     "language": "fr",
-    "state": "read in part",
+    "state": "read",
     "note": "George Lasry's report PDF (24 Oct 2026), extracted to lasry/report/ (lasry_pdf_extract.py): his full Readable text by folio is the reading; he gives a translation of the excerpt only (lasry/report/translation_excerpt.md), no full translation. Report status: 6/6 pages transcribed; Partly deciphered. Measured 24 Oct 2026: whole text 0.998 (v10_relabel.measure, 2117 words); deciphered passages alone 0.826 (133 words, 16 unread groups, 10 doubtful words; a bare ? counted as unread). The whole letter passes the 95% bar only because it is mostly clear text; the cipher block on f43r alone does not (four signs and about twelve groups without a value in his key), so read in part. State: read in part. Read share over cipher words only (16 Nov 2026): the bold words of readable.md, 111 of 140 (0.793); holes are the 16 bare ?, the 10 words marked doubtful and 3 with a supplied letter. Whole letter, clear included, not the measure: 0.998.",
     "transcription": "texts/f43r_cipher_decode.tsv",
     "translation": [

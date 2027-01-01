@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "letter",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Hessisches Hauptstaatsarchiv Wiesbaden, Abt. 171 Nr. K 569, scans 144 and 145",
    "date": "about 30 Sep 1563 (the French letter; the German extract is later)",
    "year": 1563,
@@ -36,7 +36,7 @@
   },
   {
    "id": "note",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Hessisches Hauptstaatsarchiv Wiesbaden, Abt. 171 Nr. K 569, scan 142",
    "date": "undated, 1563 or later",
    "year": 1563,
@@ -135,10 +135,11 @@
    "kind": "verification",
    "what": "All 1,544 signs were put through the key: the 64 lines come out as printed by the contributor. The words were counted from the reading. Groen, vol. 1, no. LXII was opened: the French text stands there and says the same in the same order.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 2 texts now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
   "method_basis": "By hand, from the word spaces of the letter: the short words come back in ever new spellings, and each ties signs together.",
@@ -203,7 +204,7 @@
     "decryption": "decryption.txt",
     "reading": "reading.md",
     "translation": "translation.md",
-    "state": "read in part",
+    "state": "read",
     "language": "de",
     "cipher_words": 289,
     "holes": 45,
@@ -224,7 +225,7 @@
     "decryption": "decryption.txt",
     "reading": "reading.md",
     "translation": "translation.md",
-    "state": "read in part",
+    "state": "read",
     "language": "de",
     "cipher_words": 33,
     "holes": 4,

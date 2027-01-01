@@ -177,7 +177,8 @@
       "kind": "transcription",
       "what": "Applied the 8 scan-confirmed transcription corrections from PR #3595 review into ciphertext.tsv/ciphertext.txt/transcription.txt (P4.L02.5 822->329, P4.L02.7 168->163, P4.L04.1 526->596, P4.L12.6 82->32, P4.L12.9 526->596, f2r.L10.11 524->594, f2r.L17c.2 529->599, f2v.L11.8 524->594) and marked P4.L11.6 (82) doubtful (grade R); reran apply_key.py (463/520 groups = 89.0%, 119/172 types) and control_within_letter.py (v5 Stouffer Z = +2.78); expanded key_additions.tsv with full decoded phrases and explicit guess labels for all 13 singletons.",
       "result": "worked"
-    }
+    },
+    {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
   ],
   "outcome": {
     "method": "key recovered from ciphertext-only",
@@ -187,7 +188,7 @@
       "key recovered",
       "catalogue correction"
     ],
-    "class": "read in part",
+    "class": "read",
     "fraction_read": 0.89,
     "verification": [
       "historical consistency"
@@ -209,7 +210,7 @@
         "reading": "reading.md",
         "translation": "translation.md",
         "language": "es",
-        "state": "read in part",
+        "state": "read",
         "read_share": 0.89,
         "summary": "The marques de Lede reports the surrender of the citadel of Messina and the lack of arms and munitions of war in Sicily; fusiles and all kinds of munitions are asked for; while the English squadron holds the Mediterranean a direct shipment is impracticable because of the evident risk; San Felipe is to use his activity and zeal and the funds at his disposal to buy and send muskets and the greatest quantity of powder to Sicily by the safest means, so that they do not fall into enemy hands.",
         "reading_review": {
