@@ -70,8 +70,10 @@
     "models": [
       "OpenAI GPT-6.3 Astra",
       "Anthropic Claude Opus 5.5",
-      "OpenAI Codex"
-    ]
+      "OpenAI Codex",
+      "Gemini (Google Antigravity)"
+    ],
+    "last_date": "2027-01-01"
   },
   "solution": [
     {
@@ -98,6 +100,12 @@
       "date": "2026-12-12",
       "kind": "verification",
       "what": "Write-up pass: page written from NOTES and profile; the transcription's clear opening sehr? and the reading's [hier?] disagree and the files do not settle which; recorded as a doubt (NOTES) and on the page; no crop published because the Willhaben listing image's reuse terms were not verified (linked instead).",
+      "result": "worked"
+    },
+    {
+      "date": "2027-01-01",
+      "kind": "verification",
+      "what": "Independent blind verification by Jakub Frąckiewicz (kubafracek) with Gemini (Google Antigravity): blind transcription from 4x-12x crops of the primary Willhaben scan (SHA-256 verified) independently recovered the same 21-sign key and confirmed the flagged anomalies (single-flag A in anders and sein, ambiguous loop in ich, unconfirmed signature sign S); noted that the blotted group in row 2 word 1 occupies a single B (||3) slot (6 signs EAHABC vs 7 EAHAFBC), plus clear Kurrent details (wenns, Hoffendlich, Bad-Hofgastein, and grammatical candidate der for the ambiguous opening word). Verified all 8 SHA256SUMS.txt digests, _replay.py --check (17/21 exact words, 81.0%), and _validate.py (pass, -2.310). Model-assisted check only; no human sign check performed.",
       "result": "worked"
     }
   ],
