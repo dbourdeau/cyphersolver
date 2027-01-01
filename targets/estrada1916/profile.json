@@ -76,10 +76,11 @@
   "models": [
    "OpenAI Codex (sign transcription, key fitting, readings and translations)",
    "Anthropic Claude (checks against the images, regrouping by key, hole counts)",
-   "Claude (write-up session, 15 Dec 2026: re-read of the digits from the image)"
+   "Claude (write-up session, 15 Dec 2026: re-read of the digits from the image)",
+   "Gemini (Google Antigravity)"
   ],
   "first_date": "2026-12-11",
-  "last_date": "2026-12-15"
+  "last_date": "2027-01-01"
  },
  "solution": [
   {
@@ -125,6 +126,12 @@
    "date": "2026-12-15",
    "kind": "transcription",
    "what": "Re-read all the digits of 5784 from the native page image (1275 x 976 px), with enlarged row crops. 144 signs; four left uncertain. Under the unchanged RDTU table the run now forms a continuous strength return: 25 battalions and 8 regiments, 142 commanding officers, 1,130 officers and 11,585 troops.",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "verification",
+   "what": "Independent blind verification by Jakub Frąckiewicz (kubafracek) with Gemini (Google Antigravity) from UNM item 508 PDF p. 42 (300 DPI line strips and green-channel crops): 138/144 exact blind matches (138/141 non-? tokens, 97.9%), independently confirming signs 50 (45), 72 (08), and 85 (19); 4x zoom resolved the 3 non-? blind diffs (signs 20, 125, 143) in favor of the repository transcription and confirmed the 3 ? tokens (signs 15, 38, 139) as visually uncertain (no human sign check claimed). Verified key.tsv, frozen/SHA256SUMS, replay.py (16/26 exact, 10 holes), docs/_replay.py --check, and docs/_validate.py (-2.879, verdict underdetermined). Noted profile.json documents[0].length.distinct is 54 vs 55 measured tokens (52 non-? + 3 ?).",
    "result": "worked"
   }
  ],
