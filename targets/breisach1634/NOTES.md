@@ -1,6 +1,6 @@
 # Two commissioners at Breisach, 18 August 1634
 
-**Status: read in part.** 692 of 878 cipher words (78.8%), 31 December 2026. The letter reads as connected Spanish from beginning to end, with gaps, and every gap is blocked from outside (see Remaining gaps).
+**Status: read.** 692 of 878 cipher words (78.8%), 31 December 2026; the bar is 75% (README Conventions, 1 January 2027). The letter reads as connected Spanish from beginning to end, with gaps, and every gap is blocked from outside (see Remaining gaps).
 
 München, Bayerische Staatsbibliothek, [Clm 10406, n. 215](https://www.digitale-sammlungen.de/en/view/bsb00116454?page=697), ff. 193r-198r (scans 697-707). Eleven pages in Spanish, about two fifths of them in cipher, to a correspondent addressed only as *V.S. Ill.ma*. The cipher is numerical: rows of five syllables, single letters with homophones, and code numbers and signs for names and words.
 
