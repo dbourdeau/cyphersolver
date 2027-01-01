@@ -69,7 +69,8 @@
       "OpenAI GPT-6.3 Astra",
       "Anthropic Claude Opus 5.5",
       "OpenAI Codex",
-      "Google Gemini 4 Neon"
+      "Google Gemini 4 Neon",
+      "Gemini (Google Antigravity)"
     ]
   },
   "solution": [
@@ -111,7 +112,8 @@
       "what": "Compared row 11 group 4 against all L (m) and H signs on the scan; read final L = m (Ephraem), giving two independent word families for H = p (Kanalpenner, Ephraem) and F = k (Kanalpenner, komme) and reaching 35 of 41 exact words.",
       "result": "partial"
     },
-    {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
+    {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"},
+    {"date": "2027-01-01", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Independent blind verification from the primary HCPortal scan by Jakub Frąckiewicz (kubafracek) with Gemini (Google Antigravity); no human sign check claimed. 178/178 cipher tokens on L1-L10 and L11 words 1-2 match transcription.txt; 8/8 SHA256SUMS, docs/_replay.py --check (26/41 exact words, 163/181 exact units) and docs/_validate.py (-2.362, z 7.3 / 13.6, pass) reproduce identically. Flagged L11 closing discrepancies (word 4 opens DH rather than HD and ends D[L] / rather than J-!; word 3 has an E-like hook between R and M) and graphic splits on L5 AKG (tall crescent on first glyph) and C (smooth b vs notched t).", "result": "worked"}
   ],
   "outcome": {
     "validation": {
@@ -149,7 +151,8 @@
     "method_basis": "An initial German sign key was inferred from the cipher rows and compared with a ciphertext-only annealing search.",
     "key": "partial",
     "verification": [
-      "statistical test"
+      "statistical test",
+      "independent verification"
     ],
     "provenance": "contributed",
     "credits": [
@@ -163,7 +166,8 @@
         "role": "transcription",
         "note": "Earlier transcription and solver attempt, with the gegen guess.",
         "source": "https://github.com/JOPPA5/hcsolve/blob/48e850e25723f701fed87fd7fec1f8c95861aee6/ciphers/hcp-903/NOTES.md"
-      }
+      },
+      {"who": "kubafracek", "role": "verification", "date": "2027-01-01", "source": "https://github.com/dbourdeau/cyphersolver/pull/5998", "note": "Blind transcription of the eleven lines, compared with an older copy of the folder (Gemini, Google Antigravity); as reported, the blind copy is not in the repository. No person checked the signs. Reads the closing name as DHQEADL, as the folder now has it."}
     ],
     "key_file": "key.json",
     "gaps": [

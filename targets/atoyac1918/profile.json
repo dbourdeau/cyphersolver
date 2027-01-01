@@ -113,10 +113,11 @@
     ],
     "models": [
       "Google Gemini (transcription, reconstruction and readings)",
-      "OpenAI Codex (internal review, checks against images, exhaustive search and preparation)"
+      "OpenAI Codex (internal review, checks against images, exhaustive search and preparation)",
+      "Gemini (Google Antigravity)"
     ],
     "first_date": "2026-12-13",
-    "last_date": "2026-12-13"
+    "last_date": "2027-01-01"
   },
   "solution": [
     {
@@ -165,7 +166,8 @@
       "result": "worked"
     },
     {"date": "2026-12-14", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 270 tokens, 26 types, es-modern order 4: reading -2.163 per letter; random keys -7.029 (z 7.0); key annealed onto shuffled ciphertext best -3.506 (mean -3.702, z 15.5); annealer on the real text -2.67. Verdict: pass.", "result": "worked"},
-    {"date": "2026-12-17", "kind": "verification", "what": "Issue #2633 (Vincent Johansson, OrjanLax345, AI-assisted): the incoming telegram DLXXIII.2.41.39-41 (Rodríguez to Gral. S. G. Mariscal, 21 Jan 1918, Clave atoyac) decoded with key.tsv unchanged: 58 groups, defeccionó capitán Eliseo Pacheco, pasándose, enemigas, T. G. Z. (unidentified initials, 17 = z untested by a word), des[a]rmada; 6 of 8 cipher words sure. Reproduced at the round-14 review on scans .0001 and .0003. Held-out for the key (no new value); spells Eliseo with 10; supports Mariscal as the sender of the replies. Not added to the 45 of 46 count.", "result": "worked"}
+    {"date": "2026-12-17", "kind": "verification", "what": "Issue #2633 (Vincent Johansson, OrjanLax345, AI-assisted): the incoming telegram DLXXIII.2.41.39-41 (Rodríguez to Gral. S. G. Mariscal, 21 Jan 1918, Clave atoyac) decoded with key.tsv unchanged: 58 groups, defeccionó capitán Eliseo Pacheco, pasándose, enemigas, T. G. Z. (unidentified initials, 17 = z untested by a word), des[a]rmada; 6 of 8 cipher words sure. Reproduced at the round-14 review on scans .0001 and .0003. Held-out for the key (no new value); spells Eliseo with 10; supports Mariscal as the sender of the replies. Not added to the 45 of 46 count.", "result": "worked"},
+    {"date": "2027-01-01", "kind": "verification", "what": "Independent blind verification by Jakub Frąckiewicz (kubafracek) with Gemini (Google Antigravity), AI-assisted (no human sign check claimed): blind transcription from the primary CEHM scans matched 162/162 Gatica and 109/109 Rodríguez cipher groups (271/271, 0 discrepancies; Gatica L3-20 10?, L4-7 38, and L6-10 18 inspected at 4x zoom), plus 58/58 pencil groups on incoming DLXXIII.2.41.39-41 scans .0001 and .0003. Reproduced recover.py (456,976 keys, unique max A=18, 34=a, 38=e, 48=o), replay.py (45/46 sure), docs/_replay.py --check (270/270 units exact, 45/46 words exact, 1 marked, 0 unmarked), and docs/_validate.py (-2.163, z 7.0 random / 15.5 shuffled, pass).", "result": "worked"}
   ],
   "outcome": {
     "validation": {"date": "2026-12-14", "model": "es-modern", "file": "validation.tsv", "tokens": 270, "types": 26, "tokens_per_type": 10.38, "score": -2.163, "nulls": {"random keys": {"n": 200, "mean": -7.029, "sd": 0.698, "max": -4.987, "z": 7.0, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -3.702, "sd": 0.099, "max": -3.506, "z": 15.5, "p": 0.1429}}, "power": -2.67, "verdict": "pass", "notes": "claimed per-occurrence score -2.163; polyphony 0.0; 2 unread tokens left out; annealer on the real text from random keys reached -2.67"},
@@ -181,7 +183,7 @@
     "fraction_read_method": "measured",
     "fraction_read_unit": "words",
     "fraction_read_source": "replay.py counts the words inside ⟦⟧ in each reading. A word containing a supplied letter counts as one hole. Word boundaries are editorial.",
-    "verification": ["statistical test"],
+    "verification": ["statistical test", "independent verification"],
     "key_evidence": "The same assignments read the entire Rodríguez reply without altering the input or adding a sign. Some phrases recur. This is a cross-message check with no prospective freeze.",
     "provenance": "contributed",
     "credits": [
@@ -197,7 +199,8 @@
         "date": "2026-12-17",
         "note": "found and decoded the incoming telegram DLXXIII.2.41.39-41 in the same key (held-out check; Eliseo with 10; addressed to Mariscal)",
         "source": "issue #2633"
-      }
+      },
+      {"who": "kubafracek", "role": "verification", "date": "2027-01-01", "source": "https://github.com/dbourdeau/cyphersolver/pull/6004", "note": "Blind transcription of the 271 groups of the two telegrams and the 58 of the incoming one (Gemini, Google Antigravity); as reported, the blind copy is not in the repository. No person checked the signs."}
     ],
     "texts": [
       {

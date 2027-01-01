@@ -1,0 +1,197 @@
+{
+ "schema_version": 1,
+ "target": "battier1686/schonenberg1691",
+ "title": "The States General to Schonenberg in Madrid, 18 January 1691: enciphered passage on the state of the Spanish Netherlands (catalogue 12917, listed as Waldeck)",
+ "documents": [
+  {
+   "id": "scan-131",
+   "read": "read",
+   "shelfmark": "Nationaal Archief, The Hague, 1.01.02 (States General), inv. 4048, scan 131 right",
+   "date": "18 January 1691",
+   "year": 1691,
+   "country": "Dutch Republic",
+   "route": "The Hague -> Madrid",
+   "places": {
+    "from": "The Hague",
+    "to": "Madrid"
+   },
+   "language": "Dutch",
+   "pages": 1,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "Clear draft of the same passage in the same volume, scans 137 right and 138 left, opened after the reading was hashed (our own record).",
+    "partial": false
+   },
+   "length": {
+    "tokens": 172,
+    "distinct": 109,
+    "unit": "code groups",
+    "measured": true,
+    "file": "blind_transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Nationaal Archief scans (not reproduced)",
+    "image_quality": "good",
+    "notes": "One blind pass, doubtful groups looked at again at high zoom. Struck-out groups are in brackets and not counted. No human palaeographer."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic",
+   "nomenclator"
+  ],
+  "summary": "Dutch code book: numbers 2-98 are letters with several numbers each, single letters are vowels, other numbers are words of an alphabetical book; a mark on the number tells which of 16 lists it belongs to.",
+  "symbol_kind": "digits and letters",
+  "distinct_symbols": 109,
+  "digit_groups": {
+   "separation": "commas"
+  },
+  "diacritics": {
+   "used": true
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "kinds": [
+    "common words",
+    "phrases"
+   ]
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "partly alphabetical",
+  "word_division": "partial"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "where": "The clear draft is in the same volume, scans 137-138. No earlier decipherment of scan 131 found (PRIOR_ART.md).",
+   "found": "after reading",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "key from archive"
+  ],
+  "attack": "key from archive",
+  "first_date": "2027-01-01",
+  "last_date": "2027-01-01",
+  "human_role": "Brice Dudout found the page. Jakub Frackiewicz (KubaFracek) directed the work. No human palaeographer or Dutch reader has checked it.",
+  "models": [
+   "Claude (Anthropic) through Claude Code"
+  ]
+ },
+ "solution": [
+  {
+   "date": "2027-01-01",
+   "kind": "transcription",
+   "what": "18 lines, 172 groups copied by shape and hashed before any key was tried.",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "sibling key",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Nine other Dutch keys of the repository tried and judged by eye, no score.",
+   "result": "failed"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "key from source",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Code book Nationaal Archief 1.10.29 inv. 1209, already used in targets/battier1686, has the 16 marks; every word value read on its scans.",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "verification",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Clear draft on scans 137-138 opened after the reading was hashed: same text but for the differences in corrections.tsv, six words corrected from it.",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Share of decoded letters in runs of 3 or more shared with the draft: 0.924 (0.930 once L02 is corrected to 741, maintainers' recount); 500 shuffled keys mean 0.176, best 0.275 (not repeated by the maintainers).",
+   "result": "worked"
+  },
+  {"date": "2027-01-01", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 172 tokens, 109 types, nl-modern order 4: reading -2.501 per letter; random keys -3.107 (z 8.3); key annealed onto shuffled ciphertext best -2.278 (mean -2.308, z -10.1); annealer on the real text -2.304. Verdict: underdetermined.", "result": "partial"}
+ ],
+ "outcome": {
+  "class": "read",
+  "key": "recovered",
+  "method": "read after matching with key from external sources",
+  "method_basis": "The surviving code book NA 1.10.29 inv. 1209, made for Battier in Madrid and already used for his letters (targets/battier1686), had not been connected with this page; it was found to fit and applied.",
+  "contribution": [
+   "transcription",
+   "sender or date identified",
+   "catalogue correction"
+  ],
+  "fraction_read": 0.9362,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "count.py: 88 of 94 words read from the cipher; 6 corrected from the draft are not counted.",
+  "verification": ["independent clear copy", "matched control", "key confirms"],
+  "provenance": "contributed",
+  "key_file": "key.tsv",
+  "credits": [
+   {
+    "who": "kubafracek",
+    "role": "solution",
+    "note": "Transcription, key match, reading and comparison with the draft, by Claude (Anthropic) through Claude Code",
+    "date": "2027-01-01"
+   },
+   {
+    "who": "dudout",
+    "role": "new cipher",
+    "note": "Found the page (catalogue 12917)"
+   },
+   {
+    "who": "feyseel",
+    "role": "key or decipherment used",
+    "note": "First used the code book NA 1.10.29 inv. 1209, in targets/battier1686",
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/22"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "scan-131", "reading_review": {"grade": "A", "by": "PR review of #5976 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2027-01-01", "note": "Read the whole passage as Dutch against the clear draft and the English: coherent sentences. 88 of 94 words come from the cipher, 6 are corrected from the draft. All 18 lines were compared with the scan; one group was corrected (741 for 742)."},
+    "label": "Enciphered passage, scan 131 right",
+    "transcription": "blind_transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "nl",
+    "state": "read",
+    "cipher_words": 94,
+    "holes": 6,
+    "read_share": 0.9362,
+    "summary": "The Spanish troops in the Spanish Netherlands have shrunk for want of pay and cannot make up fifteen thousand men; magazines are badly stocked, few places could stand a siege, and the fortifications are left unrepaired."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "Two letters a where e is meant (L06, L09), taken as slips",
+    "blocker": "no-key-material"
+   }
+  ],
+  "validation": {"date": "2027-01-01", "model": "nl-modern", "file": "validation.tsv", "tokens": 172, "types": 109, "tokens_per_type": 1.58, "score": -2.501, "nulls": {"random keys": {"n": 200, "mean": -3.107, "sd": 0.073, "max": -2.877, "z": 8.3, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -2.308, "sd": 0.019, "max": -2.278, "z": -10.1, "p": 1.0}}, "power": -2.304, "verdict": "underdetermined", "notes": "claimed per-occurrence score -2.501; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -2.304. Too few tokens per type for a letter model, and the model is modern Dutch. The evidence is the clear draft, not this test."}
+ }
+}

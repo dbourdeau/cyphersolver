@@ -7,6 +7,31 @@ lasry-bnf markers. It was part of _build_site.py until 10 Nov 2026.
 """
 # slug, nav label, year label, sort year, place, status class, status text, title, blurb, quote, rights
 PAGES = [
+    dict(slug='bonsy1670', footer_date='January 2027', label='The Bishop of B&eacute;ziers to Colbert 1670', year='13 August 1670', y=1670.61, place='Madrid &rarr; France', st='solved', stt='known key applied',
+         title='Is Honduras taken by order? The Bishop of B&eacute;ziers to Colbert, 1670',
+         blurb='Madrid is in a rage: the French are said to have landed in Honduras. In cipher the Bishop of B&eacute;ziers tells Colbert what the place would be worth. The key is S. Tomokiyo&rsquo;s, with twelve values added. 81 of 89 cipher words. Contributed by Alex4DB.',
+         quote='rendant maistre de l&rsquo;entr&eacute;e et sortie',
+         rights='Biblioth&egrave;que nationale de France, M&eacute;langes de Colbert 155 (linked, not reproduced); key by S. Tomokiyo; text by Alex4DB with Claude Opus 5.6 (issue #5968)'),
+    dict(slug='champagney1595', footer_date='January 2027', label='Champagney 1595', year='29 September 1595', y=1595.74, place='Dole &rarr; the Constable of Castile', st='partial', stt='key recovered from ciphertext-only, read in part',
+         title='Planets, arrows and saltpetre: a warning from Champagney, 1595',
+         blurb='Cardinal Granvelle&rsquo;s brother warns the Constable of Castile about the lords of Franche-Comt&eacute;. He turns to planet signs and arrows for names and suspicions. 30 of 46 words deciphered from the signs alone. Contributed by Carlos Ortega.',
+         quote='seg&uacute;n m&rsquo;avisan [u]nos discursos que [ya] [&hellip;] han pasado',
+         rights='Biblioteca Nacional de España (linked, not reproduced); transcription, key and reading by Carlos Ortega with Claude (issue #5978, CC BY 4.0)'),
+    dict(slug='curiel1578', footer_date='January 2027', label='Letters to Curiel 1578&ndash;79', year='1578&ndash;1579', y=1578.5, place='Namur, London &rarr; Alonso de Curiel', st='solved', stt='three keys recovered from ciphertext-only; two of eleven letters read in part',
+         title='&ldquo;I do not sleep on this matter&rdquo;: three ciphers to Alonso de Curiel, 1578&ndash;1579',
+         blurb='Don John of Austria wants Gravelines held. The Spanish ambassador in London sees English captains cross the sea and loses his informer in Walsingham&rsquo;s office. Eleven letters in three ciphers, all opened from the signs alone. Contributed by Carlos Ortega.',
+         quote='V.m. abra los ojos y vea la manera del proceder de los y[n]gleses',
+         rights='Biblioteca Nacional de España (linked, not reproduced); transcriptions, keys and readings by Carlos Ortega with Claude (issues #5984, #5985, #5997, CC BY 4.0)'),
+    dict(slug='pericard1593', footer_date='January 2027', label='Pericard, Paris 1593', year='21 July 1593', y=1593.55, place='Paris &rarr; recipient unknown', st='partial', stt='key recovered from ciphertext-only, partial',
+         title='Jupiter, Saturn and ducats: a note from Paris, July 1593',
+         blurb='A short note from Paris hides its dangerous words behind planets, coins and numbers. The key came from the note alone: weak troops have gone to Flanders and a truce is to be renewed. Four people or powers, hidden under words of the Lord&rsquo;s Prayer, stay unknown. 20 of 26 cipher words sure. Contributed by KubaFracek.',
+         quote='foibles se sont retirees [?en] Flandres',
+         rights='Biblioth&egrave;que nationale de France, Fran&ccedil;ais 3984 (linked, not reproduced); transcription, key and reading by KubaFracek with Claude (PR #5977)'),
+    dict(slug='schomberg1573', footer_date='January 2027', label='Charles IX to Schomberg 1573', year='17 March 1573', y=1573.21, place='Fontainebleau &rarr; Germany', st='solved', stt='key from the ciphertext',
+         title='Why the princes should prefer Anjou: Charles IX to Schomberg, 1573',
+         blurb='The King of France wants the German princes to back his brother for the throne of Poland. The frank part of the argument stands in ten lines of cipher, which the printed edition leaves out. 100 of 116 cipher words. Contributed by Alex4DB.',
+         quote='toutes les couronnes roialles',
+         rights='Biblioth&egrave;que nationale de France, Cinq cents de Colbert 400 (linked, not reproduced); text by Alex4DB with Claude Opus 5.6 (issue #5972)'),
     dict(slug='bedmar1620', footer_date='January 2027', label='Bedmar to Gondomar 1620', year='21 July 1620', y=1620.55, place='Brussels &rarr; London', st='solved', stt='read after matching with key from external sources',
          title='Bavaria makes peace: Bedmar&rsquo;s warning, July 1620',
          blurb='A Spanish army is ready to march into Germany when the Marquis of Bedmar writes in cipher to the ambassador in London: the Duke of Bavaria has made peace with the Protestants, who are now free to fight. Key published in 2022; 97 of 100 words. Contributed by Carlos Ortega.',
@@ -530,9 +555,9 @@ PAGES = [
          rights='Text only: scans at the Library of Congress and the holding libraries are linked, not reproduced; transcriptions, keys and texts by Andrew Beling, with AI agents (PRs #5136, #5181, #5182, #5228, #5235, #5282, #5307, #5308)'),
     dict(slug='sobol1921', footer_date='December 2026', label='Sobol and other Soviet radio ciphers, 1920&ndash;1922', year='13 December 1920 to 9 June 1922', y=1920.95, place='Moscow, Stockholm, Berlin, Warsaw, Kharkov, Odessa, Baku', st='partial', stt='three keys recovered from the ciphertext alone, five from outside; eight groups in part',
          title='Sobol, Zemla, Spartak and five more Soviet radio ciphers, 1920 to 1922',
-         blurb='Lomonosov weighs the gold in 648 crates in Stockholm, Berzin asks at what rate two and a half million roubles were changed, and a commissar brings an American destroyer to Odessa. 36 radio messages with eight keys, 1,100 of 1,534 cipher words. Contributed by Craig Vander Galien; George Lasry read the two Kharkov messages first.',
+         blurb='Lomonosov weighs the gold in 648 crates in Stockholm, Berzin asks at what rate two and a half million roubles were changed, and a commissar brings an American destroyer to Odessa. 37 radio messages with eight keys, 1,156 of 1,630 cipher words. Contributed by Craig Vander Galien; George Lasry read the two main Kharkov messages first.',
          quote='там оказалось 30008 килограм чистого золота',
-         rights='Central Military Archive, Military Historical Bureau, Warsaw (CAW-WBH), I.301.8.631, 653, 654, 657, 658 and 660; US National Archives, RG 59, 861.00, M316 (scans linked, not reproduced); transcriptions and readings by Craig Vander Galien with AI tools (PRs #5366, #5367, #5369, #5370, #5371, #5374, #5435, #5469)'),
+         rights='Central Military Archive, Military Historical Bureau, Warsaw (CAW-WBH), I.301.8.631, 653, 654, 657, 658 and 660; US National Archives, RG 59, 861.00, M316 (scans linked, not reproduced); transcriptions and readings by Craig Vander Galien with AI tools (PRs #5366, #5367, #5369, #5370, #5371, #5374, #5435, #5469); restored words in the third Kharkov message by Tarruck Wheeler, with Claude (issue #5974)'),
     dict(slug='standard1878', footer_date='December 2026', label='Enciphered personal notices, England 1864&ndash;1902', year='5 March 1864 to 5 April 1902', y=1864.18, place='London, Bristol and Manchester', st='partial', stt='27 keys recovered from the ciphertext alone',
          title='Enciphered personal notices in London and English newspapers, 1864 to 1902',
          blurb='58 private messages from The Standard, The Evening Standard, The Daily Telegraph, The Morning Post and papers of Bristol and Manchester. Johnnie hides letters under a summer-house seat, a would-be curate writes to his Flora, and a learned pig laughs at an easy cryptogram. 1,679 of 1,789 cipher words. Contributed by Andrew Beling.',
@@ -1753,7 +1778,7 @@ PAGES = [
          title='Four ciphers to the Duke of Villahermosa, 1672&ndash;1677',
          blurb='The Constable of Castile, the Count of Monterrey, an agent in Madrid and Don Juan José de Austria write to a general in Flanders in four ciphers: orders for the campaign of 1674, money troubles, and only the Queen in power. The keys were rebuilt from letters with a text of the time and give 91% to 93% of the words of the letters that have none. Lead by Brice Dudout, contributed by Andrew Beling and Carlos Ortega; first key of Don Juan&rsquo;s office by fauxnatty.',
          quote='&ldquo;del estado de esas cosas&rdquo;',
-         rights='Biblioteca Nacional de Espa&ntilde;a, Mss/2408&ndash;2414, BNE Digital (no image reproduced); transcriptions, keys, readings and translations by Andrew Beling, with AI agents (PR #3229), and Carlos Ortega, with Claude (issues #5923, #5925, #5939); lead by Brice Dudout'),
+         rights='Biblioteca Nacional de Espa&ntilde;a, Mss/2408&ndash;2414, BNE Digital (no image reproduced); transcriptions, keys, readings and translations by Andrew Beling, with AI agents (PR #3229), and Carlos Ortega, with Claude (issues #5923, #5925, #5939, #5971); lead by Brice Dudout'),
     dict(slug='croissy1666', footer_date='December 2026', label='Colbert de Croissy, Cleves 1666', year='11 &ndash; 20 February 1666', y=1666.11, place='Cleves &rarr; J.-B. Colbert and Hugues de Lionne', st='solved', stt='known key applied',
          title='Colbert de Croissy at Cleves, February 1666',
          blurb='Louis XIV&rsquo;s envoy wins the Elector of Brandenburg for the Dutch side: money for the ministers, a diamond for the Electress, and a treaty signed while the English envoy leaves in anger. Read with Satoshi Tomokiyo&rsquo;s key, 3,444 of 3,796 cipher words. Most of the French had been printed in 1865 and 1905. Contributed by Andrew Beling.',
@@ -3541,9 +3566,9 @@ PAGES = [
          blurb='Two sheets of King Ladislaus&rsquo;s campaign of spring 1413 (Concistoro 2308 fasc. 2 nos. 20 and 23, DECODE R4808 and R4811): a captain&rsquo;s letter from Perugia, most probably Sforza&rsquo;s, and two royal memoranda to keep Paolo Orsini shut in the Marche. George Lasry recovered their common key, 60 signs with nulls and seven name signs, from the ciphertext alone with CTTS and Claude, and deciphered both sheets in full. A few name signs remain open.',
          quote='&ldquo;li manda per lo dicto messer Francisco ducati mille&rdquo;',
          rights='Archivio di Stato di Siena, Concistoro 2308 fasc. 2 nos. 20 and 23, via DECODE R4808/R4811'),
-    dict(slug='siena14', label='Siena no. 14, before 1429', year='before 1429', y=1420, place='Sienese envoys &rarr; Siena', st='stuck', stt='key recovered, not read',
+    dict(slug='siena14', label='Siena no. 14, before 1439', year='before 1439', y=1420, place='Sienese envoys &rarr; Siena', st='stuck', stt='key recovered, not read',
          title='Siena no. 14: the envoys, and Carlo Malatesta',
-         blurb='A whole page in cipher from Sienese envoys to the Priori and Capitano del Popolo (Concistoro 2308 fasc. 2 no. 14, DECODE R4802), written while Carlo Malatesta was alive, so before 1429. No filed key fits; the key was recovered from the ciphertext alone, and 58.6% of the 1,495 signs are in words read as sense, 29.2% more in doubtful words.',
+         blurb='A whole page in cipher from Sienese envoys to the Priori and Capitano del Popolo (Concistoro 2308 fasc. 2 no. 14, DECODE R4802), written while Carlo Malatesta was alive, so before 1439. No filed key fits; the key was recovered from the ciphertext alone, and 58.6% of the 1,495 signs are in words read as sense, 29.2% more in doubtful words.',
          quote='&ldquo;ancora afferma l&rsquo;amico vostro che Carlo [M]alatesti e ogni altro sono in questa medesima gielosia&rdquo;',
          rights='Manuscript images: Archivio di Stato di Siena, Concistoro 2308, via DECODE R4802'),
     dict(slug='r5457', footer_date='December 2026', label='Fieschi on a truce or peace, 1455 or later', year='1455 or later (very probably)', y=1455.4, place='Gian Filippo Fieschi &rarr; Milan (very probably)', st='solved', stt='key from the ciphertext',
@@ -4786,7 +4811,7 @@ PAGES = [
          quote='Halte auch U-Boote in Ostsee f&uuml;r englisch.', rights='U.S. National Archives, RG 242, T1022 roll 1061, frame 35 (folio 86), via the National Archives Catalog'),
     dict(slug='backnang1914', label='Cipher postcard to Pauline Dieterich 1914', year='22 October 1914', footer_date='December 2026', y=1914.81, place='Backnang &rarr; Hausen', st='solved', stt='key from the ciphertext',
          title='Cipher postcard to Pauline Dieterich, Backnang, 22 October 1914',
-         blurb='A picture postcard of Backnang written in pencil to Fr&auml;ulein Pauline Dieterich at Hausen (post office Fornsbach), from the Museumsstiftung Post und Telekommunikation (inv. 4.2019.869). Ten digits stand for a e i o u and l n m r s, and every other letter is written in clear in Kurrent. The key was recovered from the card itself; 23 of 25 cipher words read with nothing supplied and two have a supplied letter. Adolf is going to Ludwigsburg and comes on the nine o\'clock train. Contributed by Craig Vander Galien with AI tools; the museum has solved a different card of its own.',
+         blurb='A picture postcard of Backnang written in pencil to Fr&auml;ulein Pauline Dieterich at Hausen (post office Fornsbach), from the Museumsstiftung Post und Telekommunikation (inv. 4.2019.869). Ten digits stand for a e i o u and l n m r s, and every other letter is written in clear in Kurrent. The key was recovered from the card itself; 24 of 25 cipher words read with nothing supplied and one has a supplied letter. Adolf is going to Ludwigsburg and comes on the nine o\'clock train. Contributed by Craig Vander Galien with AI tools; the museum has solved a different card of its own.',
          quote='&ldquo;komme heute abend mit dem neun Uhr Zug&rdquo;',
          rights='Museumsstiftung Post und Telekommunikation, inv. 4.2019.869 (image &copy; CC BY SA 4.0 Museumsstiftung Post und Telekommunikation); transcription, key and reading by Craig Vander Galien with AI tools'),
     dict(slug='mandell1720', footer_date='December 2026', label='Mandell on the pirates of Madagascar, 1720', year='14 June 1720', y=1720.45, place='Paris &rarr; Stockholm', st='read', stt='from the decipherment of the time',
@@ -6571,9 +6596,9 @@ PAGES = [
          rights='Louisiana State Museum, Louisiana Historical Center, Brent Collection (research copy, not reproduced); transcription and checks by AI agents directed by Andrew Beling'),
     dict(slug='allspaugh1864', footer_date='December 2026', label='Allspaugh diary 1864&ndash;65', year='January 1864 &ndash; July 1865', y=1864.96, place='31st Ohio Infantry (private diary)', st='partial', stt='key from the ciphertext, partial',
          title='A soldier&rsquo;s secret notes: Jacob H. Allspaugh&rsquo;s diary, 1864&ndash;1865',
-         blurb='A Union sergeant wrote some passages of his diary in signs of his own, and many were altered afterwards. Andrew Beling recovered the key from the cipher alone; a later note in clear by the writer confirms one sentence, about a house burned for a light to go to church by. In the ten passages shown the signs give 39 of 68 words. Another 37 passages are left out by choice.',
+         blurb='A Union sergeant wrote some passages of his diary in signs of his own, and many were altered afterwards. Andrew Beling recovered the key from the cipher alone; a later note in clear by the writer confirms one sentence, about a house burned for a light to go to church by. In the ten passages shown the signs give 39 of 68 words. Another 37 passages are left out by choice. zoomequipd found the same key again by computer and showed that purple strokes were added to hide the text.',
          quote='&ldquo;Burned a house for a light to go [c]hur[c]h by&rdquo;',
-         rights='Text only: the pictures (University of Iowa Libraries, Special Collections, MsC0008, Iowa Digital Library) are linked, not reproduced; key and text by Andrew Beling, with AI agents (PR #3248)'),
+         rights='Picture: University of Iowa Libraries, Special Collections, MsC0008, Iowa Digital Library, page 19652 (public domain); drawing by zoomequipd; key and text by Andrew Beling, with AI agents (PR #3248)'),
     dict(slug='eckertsent1864', footer_date='December 2026', label='Ciphers Sent 1864&ndash;65', year='March 1864 &ndash; December 1865', y=1864.95, place='Washington &rarr; New York, St. Louis, the army', st='solved', stt='known key applied',
          title='&ldquo;Ciphers Sent&rdquo;: fifty-nine War Department telegrams, 1864&ndash;1865',
          blurb='Fifty-nine telegrams from a ledger of the War Department telegraph office: arrests before the election of 1864, arms for Indiana in a New York store, the search for Booth&rsquo;s papers, Dr. Mudd&rsquo;s attempt to escape. Andrew Beling deciphered them with the department&rsquo;s own code books: 960 of 963 code words. No printed text was found, but the Papers of Grant and of Andrew Johnson were not searched.',
@@ -6886,7 +6911,7 @@ PAGES = [
          rights='HCPortal cryptograms 55 and 1487 (scan linked, not reproduced); key completed and read by William L. L. Williams V with AI tools, from an earlier partial key by Tom&aacute;&scaron; Pavuk&rsquo;s project (JOPPA5/hcsolve)'),
     dict(slug='badgasteinpostcard1908', label='Postcard to Anny Kurz 1908', year='8 October 1908', footer_date='December 2026', y=1908.77, place='Vienna view &rarr; Bad Gastein', st='solved', stt='key from adjacent plaintext',
          title='Mixed-script postcard to Anny Kurz, Bad Gastein, 8 October 1908',
-         blurb='A Vienna picture postcard (P. Ledermann, Wien I, 20059) of 8 October 1908 to Anny Kurz at Bad Gastein, in a private Willhaben listing, whose message mixes clear German Kurrent with words in a hand-drawn symbol alphabet. The clear words beside the cipher gave cribs; a later ciphertext-only search is recorded in the notes as recovering substantially the same key (no file or score kept), which is partial. 17 of 21 cipher words read with nothing supplied; the opening sentence is doubtful. Hoping for an answer, and please do not be cross about this card. Contributed by Craig Vander Galien with AI tools.',
+         blurb='A Vienna picture postcard (P. Ledermann, Wien I, 20059) of 8 October 1908 to Anny Kurz at Bad Gastein, in a private Willhaben listing, whose message mixes clear German Kurrent with words in a hand-drawn symbol alphabet. The clear words beside the cipher gave cribs; a later ciphertext-only search is recorded in the notes as recovering substantially the same key (no file or score kept), which is partial. 17 of 21 cipher words read with nothing supplied. Hoping for an answer, and please do not be cross about this card. Contributed by Craig Vander Galien with AI tools.',
          quote='&ldquo;Bitte nicht b&ouml;se sein wegen dieser Karte.&rdquo;',
          rights='Private collection, Willhaben listing 1255220151 (photograph linked, not reproduced); transcription, key and reading by Craig Vander Galien with AI tools'),
     dict(slug='laubenstein1908', footer_date='December 2026', label='Postcard to Guinevere Laubenstein 1908', year='14 November 1908', y=1908.87, place='Marion &rarr; Appleton, Wisconsin', st='solved', stt='key from the ciphertext',
@@ -8753,9 +8778,9 @@ PAGES = [
          rights='Providence Public Library, Nicholson Whaling Collection, via the Internet Archive (journalofmarcuss00marc), CC BY 4.0; transcription and reading by William L. L. Williams V (PR #3734)'),
     dict(slug='montauti1696', footer_date='December 2026', label='Cosimo III to Montauti 1696-99', year='March 1696&ndash;January 1699', y=1695.99, place='Florence &rarr; Vienna', st='solved', stt='key recovered',
          title='Marrying the last Medici: Cosimo III to Montauti, 1696&ndash;1699',
-         blurb='Twenty-eight cipher texts on the marriage of Prince Gian Gastone de&rsquo; Medici, from the Grand Duke of Tuscany to his envoy in Vienna. The key is rebuilt from the decipherments that the envoy&rsquo;s office wrote in other letters of the volume. 6,255 of 6,790 cipher words; ten name codes are open. Contributed by Andrew Beling.',
+         blurb='Twenty-nine cipher texts on the marriage of Prince Gian Gastone de&rsquo; Medici, from the Grand Duke of Tuscany to his envoy in Vienna. The key is rebuilt from the decipherments that the envoy&rsquo;s office wrote in other letters of the volume. 6,439 of 6,978 cipher words; ten name codes are open. Contributed by Andrew Beling; one letter by Tarruck Wheeler.',
          quote='&ldquo;un mero artifizio per incuter terore, et per solecitarci&rdquo;',
-         rights='University of Pennsylvania Libraries, Ms. Codex 534, public domain; transcription, key, readings and translations by Andrew Beling, with AI agents (PR #3218)'),
+         rights='University of Pennsylvania Libraries, Ms. Codex 534, public domain; transcription, key, readings and translations by Andrew Beling, with AI agents (PR #3218), and for the letter of 19 May 1696 by Tarruck Wheeler, with Claude (issue #5792)'),
     dict(slug='vergier1696', label='Jacques Vergier to Monseigneur,&hellip;', year='1696', y=1696.0, place='BnF Clairambault 1108', st='solved', stt='key from the ciphertext',
          title='Jacques Vergier to Monseigneur, probably Jérôme de Pontchartrain, 10, 20, 26, 29 and 30 March 1696; 6 April 1696?',
          blurb='Vergier reports the Anglo-Dutch fleet off Calais, Jacobite landing plans, and his conversations with James II’s entourage; he also discusses naval preparations at Dunkerque.',
@@ -10144,7 +10169,7 @@ IMAGES['semple1840'] = ('semple1840_no29.jpg', 'The coded passage of 21 November
 IMAGES['stauden1775'] = ('stauden1775_f76l.jpg', 'Image 00076 left, 18 July 1775: the clerk&rsquo;s Swedish above the digits, telling of the stolen chest', 'Riksarkivet, Stockholm, SE/RA/2112/I/I (R0003619), image 00076, via the Riksarkivet IIIF service')
 IMAGES['vanglo1912'] = None
 IMAGES['wulf1765'] = ('wulf1765_f11r.jpg', 'Image 00011 right, 21 April 1764: the digits run together, with the first words written above in clear', 'Riksarkivet, Stockholm, SE/RA/2112/II/I (R0003632), image 00011, via the Riksarkivet IIIF service')
-IMAGES['allspaugh1864'] = None
+IMAGES['allspaugh1864'] = ('allspaugh1864_lead.jpg', 'The cipher line of 10 February 1864. Above, the scan, with purple strokes drawn over the signs later; below, a drawing of the same line without the purple, and the letters.', 'University of Iowa Libraries, Special Collections, MsC0008, Iowa Digital Library, page 19652 (public domain); drawing by zoomequipd')
 IMAGES['arrangoiz1864'] = None
 IMAGES['cahir1921'] = None
 IMAGES['carrasco1937'] = None
@@ -10406,3 +10431,8 @@ IMAGES['saboya1607'] = None
 IMAGES['sforza1597letters'] = None
 IMAGES['standard1885darling'] = None
 IMAGES['villena1516'] = None
+IMAGES['bonsy1670'] = None
+IMAGES['champagney1595'] = None
+IMAGES['curiel1578'] = None
+IMAGES['pericard1593'] = None
+IMAGES['schomberg1573'] = None

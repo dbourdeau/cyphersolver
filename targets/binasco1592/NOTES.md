@@ -2,6 +2,11 @@
 
 Status: read in part (342 of 399 cipher tokens secure (85.7%); key not validated at the programme's bar; the measured check of 14 Nov 2026 failed its criterion).
 
+Same key (noted 1 Jan 2027, review of issue #5975 by Carlos Ortega): this is the office cipher of 1592-1593 of [`sessa1593`](../sessa1593/NOTES.md),
+where the sheet of the time is (BnF fr. 3995 f. 97); only 98 differs (*xo* here, *xi* there). Philip II's letter to Fuentes of 17 September 1595
+([`sessa1593/fuentes1595`](../sessa1593/fuentes1595/NOTES.md)) was read with the table of this folder. The folders stay apart for now.
+Values to try on the open codes here: `tur` *oficio*, `xur` *para que*.
+
 Sibling of catalogue 754 (Spanish embassy in Genoa, 1565-1603). The 1424,79 row removed earlier as "existing" is the
 period decipherment of 1424,78 and serves here as key material only.
 

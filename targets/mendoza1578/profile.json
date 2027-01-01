@@ -1,0 +1,431 @@
+{
+ "schema_version": 1,
+ "target": "mendoza1578",
+ "title": "Don Bernardino de Mendoza to Alonso de Curiel, London, May to October 1578: four letters in his cipher of signs (BNE MSS/7549)",
+ "documents": [
+  {
+   "id": "1578-05-05",
+   "read": "read",
+   "shelfmark": "Madrid, Biblioteca Nacional de España, MSS/7549, f. 72r (image 78)",
+   "date": "5 May 1578",
+   "year": 1578,
+   "country": "England",
+   "route": "London -> Calais",
+   "places": {
+    "from": "London",
+    "to": "Calais"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false
+   },
+   "length": {
+    "tokens": 132,
+    "distinct": 27,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription/1578-05-05.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "BNE viewer, by the contributor",
+    "image_quality": "good",
+    "notes": "Copied by the contributor's model in the library's viewer and looked at again in the doubtful places; no blind second copy. Not compared with the images in the review; no person has checked it."
+   }
+  },
+  {
+   "id": "1578-08-28",
+   "read": "read",
+   "shelfmark": "Madrid, Biblioteca Nacional de España, MSS/7549, image 127",
+   "date": "28 August 1578",
+   "year": 1578,
+   "country": "England",
+   "route": "London -> Calais",
+   "places": {
+    "from": "London",
+    "to": "Calais"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false
+   },
+   "length": {
+    "tokens": 253,
+    "distinct": 32,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription/1578-08-28.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "BNE viewer, by the contributor",
+    "image_quality": "good",
+    "notes": "Copied by the contributor's model in the library's viewer and looked at again in the doubtful places; no blind second copy. Not compared with the images in the review; no person has checked it."
+   }
+  },
+  {
+   "id": "1578-10-11",
+   "read": "read",
+   "shelfmark": "Madrid, Biblioteca Nacional de España, MSS/7549, f. 132 (images 138-139)",
+   "date": "11 October 1578 (no day in the letter)",
+   "year": 1578,
+   "country": "England",
+   "route": "London -> Calais",
+   "places": {
+    "from": "London",
+    "to": "Calais"
+   },
+   "language": "Spanish",
+   "pages": 2,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "printed edition"
+    ],
+    "source": "CODOIN 91, pp. 294-295: Mendoza to the king, 11 October 1578, the same news in nearly the same words. Found after the reading.",
+    "partial": true
+   },
+   "length": {
+    "tokens": 1108,
+    "distinct": 39,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription/1578-10-11.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "BNE viewer, by the contributor",
+    "image_quality": "good",
+    "notes": "Copied by the contributor's model in the library's viewer and looked at again in the doubtful places; no blind second copy. Not compared with the images in the review; no person has checked it."
+   }
+  },
+  {
+   "id": "1578-10-17",
+   "read": "read",
+   "shelfmark": "Madrid, Biblioteca Nacional de España, MSS/7549, image 136",
+   "date": "17 October 1578",
+   "year": 1578,
+   "country": "England",
+   "route": "London -> Calais",
+   "places": {
+    "from": "London",
+    "to": "Calais"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false
+   },
+   "length": {
+    "tokens": 402,
+    "distinct": 33,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription/1578-10-17.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "BNE viewer, by the contributor",
+    "image_quality": "good",
+    "notes": "Copied by the contributor's model in the library's viewer and looked at again in the doubtful places; no blind second copy. Not compared with the images in the review; no person has checked it."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic",
+   "nomenclator"
+  ],
+  "summary": "One sign for a letter, with up to three for a vowel. Two strokes above a sign double it, two below cancel it. Three signs stand for names.",
+  "symbol_kind": "letters and symbols",
+  "diacritics": {
+   "used": true
+  },
+  "word_division": "none",
+  "distinct_symbols": 33,
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "kinds": [
+    "names",
+    "common words"
+   ]
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "random"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "partial",
+   "where": "CODOIN 91, pp. 294-295, prints Mendoza's deciphered letter to the king of 11 October 1578 with the same news; CODOIN 51, pp. 163-164, the clear part of the letter of 5 May. No text of the cipher passages to Curiel found.",
+   "found": "after reading",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "cleartext context"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Carlos Ortega (coforfe) directed the work. No person has checked the signs or the readings.",
+  "tools": [
+   "programs of the contributor, not run in the review",
+   "decode.py (maintainers)"
+  ],
+  "models": [
+   "Claude, run by Carlos Ortega"
+  ],
+  "first_date": "2027-01-01",
+  "last_date": "2027-01-01"
+ },
+ "solution": [
+  {
+   "date": "2027-01-01",
+   "kind": "transcription",
+   "what": "The letters of May, August and 17 October copied from the library's viewer.",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "solver",
+   "technique": [
+    "automated search (unspecified)",
+    "language-model scoring"
+   ],
+   "what": "Search over tables of letters on the letters of 28 August and 17 October, with a model of the language made from Don Quixote: best -2,161, the next different table -2,559 (contributor's record). The contributor's programs were read, not run.",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "prediction",
+   "technique": [
+    "key matching"
+   ],
+   "what": "The closed table reads the long letter of October, 1,120 letters, copied afterwards. The copyist knew the table.",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Maintainers' own control on the long letter: -2.147 per letter; the best of 500 shuffled tables -3.173; 100 Quixote passages -2.129 to -1.700.",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "verification",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Found in the review: Mendoza to the king, London, 11 October 1578, in print (CODOIN 91, pp. 294-295). It has the order at Dover, almost 300 men at Rochester, the 13th, and Moffet who went 'a la desfilada'. It gives the day of the letter and the sign for Gravelines.",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Maintainers' count: table and signs give the reading in all 70 lines; 443 of 467 words are whole.",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Statistical validation (docs/_validate.py): 1874 tokens, 36 types, es-golden-age order 4: reading -2.044 per letter; random keys -4.969 (z 7.6); key annealed onto shuffled ciphertext best -3.342 (mean -3.359, z 92.4); annealer on the real text -2.044. Verdict: pass.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "validation": {
+   "date": "2027-01-01",
+   "model": "es-golden-age",
+   "file": "validation.tsv",
+   "tokens": 1874,
+   "types": 36,
+   "tokens_per_type": 52.06,
+   "score": -2.044,
+   "nulls": {
+    "random keys": {
+     "n": 200,
+     "mean": -4.969,
+     "sd": 0.384,
+     "max": -4.12,
+     "z": 7.6,
+     "p": 0.005
+    },
+    "shuffled refit": {
+     "n": 6,
+     "mean": -3.359,
+     "sd": 0.014,
+     "max": -3.342,
+     "z": 92.4,
+     "p": 0.1429
+    }
+   },
+   "power": -2.044,
+   "verdict": "pass",
+   "notes": "claimed per-occurrence score -2.044; polyphony 0.0; 19 unread tokens left out; annealer on the real text from random keys reached -2.044"
+  },
+  "class": "read",
+  "first_break": true,
+  "key": "recovered",
+  "codes_open": {
+   "open": 0,
+   "total": 33
+  },
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "The contributor's search used the signs and a general model of Spanish. The printed parallel was found after the reading.",
+  "key_evidence": "Mendoza's letter to the king of the same day (CODOIN 91, pp. 294-295) has the same facts, names and figures as the long letter, which was set aside before the search.",
+  "contribution": [
+   "transcription",
+   "key recovered",
+   "sender or date identified"
+  ],
+  "fraction_read": 0.949,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "443 of 467 cipher words in four letters (decode.py, words.txt); the signs for names, cut and supplied letters and slips are holes.",
+  "verification": [
+   "matched control",
+   "historical consistency",
+   "statistical test"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "coforfe",
+    "role": "new cipher with solution",
+    "note": "Transcription, key, readings and translations, with Claude; CC BY 4.0. Issue #5984.",
+    "date": "2027-01-01",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5984"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "letters cut off by the margin",
+    "blocker": "needs-physical-access"
+   },
+   {
+    "item": "the signs for the queen, La Motte and Gravelines, known from the sense and the printed parallel",
+    "blocker": "no-key-material",
+    "detail": "counted as holes"
+   }
+  ],
+  "key_file": "key.tsv",
+  "texts": [
+   {
+    "doc": "1578-05-05",
+    "label": "Mendoza to Curiel, 5 May 1578",
+    "transcription": "transcription/1578-05-05.txt",
+    "decryption": "decryption/1578-05-05.txt",
+    "reading": "reading/1578-05-05.md",
+    "translation": "translation/1578-05-05.md",
+    "language": "es",
+    "state": "read",
+    "read_share": 1.0,
+    "cipher_words": 28,
+    "holes": 0,
+    "floor_used": false,
+    "summary": "Mendoza cannot get a licence to take saltpetre out of England. He will try to send it through a merchant.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5984 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2027-01-01",
+     "note": "Complete sentences."
+    }
+   },
+   {
+    "doc": "1578-08-28",
+    "label": "Mendoza to Curiel, 28 August 1578",
+    "transcription": "transcription/1578-08-28.txt",
+    "decryption": "decryption/1578-08-28.txt",
+    "reading": "reading/1578-08-28.md",
+    "translation": "translation/1578-08-28.md",
+    "language": "es",
+    "state": "read",
+    "read_share": 0.95,
+    "cipher_words": 60,
+    "holes": 3,
+    "floor_used": false,
+    "summary": "The bearer has a plan about Flushing that seems thin to Mendoza. Curiel is to warn La Motte.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5984 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2027-01-01",
+     "note": "Complete; one surname letter, one slip and one sign for a name are holes."
+    }
+   },
+   {
+    "doc": "1578-10-11",
+    "label": "Mendoza to Curiel, 11 October 1578",
+    "transcription": "transcription/1578-10-11.txt",
+    "decryption": "decryption/1578-10-11.txt",
+    "reading": "reading/1578-10-11.md",
+    "translation": "translation/1578-10-11.md",
+    "language": "es",
+    "state": "read",
+    "read_share": 0.931,
+    "cipher_words": 277,
+    "holes": 19,
+    "floor_used": false,
+    "summary": "The queen lets Englishmen cross to Gravelines, and a captain leaves on the 13th with almost 300 men. Mendoza suspects a trick against the fortress and sends a special courier.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5984 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2027-01-01",
+     "note": "A long coherent letter, confirmed by the letter of the same day to the king in CODOIN 91."
+    }
+   },
+   {
+    "doc": "1578-10-17",
+    "label": "Mendoza to Curiel, 17 October 1578",
+    "transcription": "transcription/1578-10-17.txt",
+    "decryption": "decryption/1578-10-17.txt",
+    "reading": "reading/1578-10-17.md",
+    "translation": "translation/1578-10-17.md",
+    "language": "es",
+    "state": "read",
+    "read_share": 0.98,
+    "cipher_words": 102,
+    "holes": 2,
+    "floor_used": false,
+    "summary": "Captain Mufete has raised men after a long talk with the queen. Neither he nor they can be trusted; La Motte must be told.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5984 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2027-01-01",
+     "note": "Complete but for two signs for names."
+    }
+   }
+  ],
+  "notes": "No image in the repository. Contributor's repository: https://github.com/coforfe/cartas-mendoza-1578"
+ }
+}

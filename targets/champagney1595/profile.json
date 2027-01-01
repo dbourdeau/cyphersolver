@@ -1,0 +1,254 @@
+{
+ "schema_version": 1,
+ "target": "champagney1595",
+ "title": "Frédéric Perrenot de Champagney to the Constable of Castile, Dole, 29 September 1595 (BNE Mss/776 ff. 138r-139r)",
+ "documents": [
+  {
+   "id": "1595-09-29",
+   "read": "read in part",
+   "shelfmark": "Madrid, Biblioteca Nacional de España, Mss/776, ff. 138r-139r",
+   "date": "29 September 1595",
+   "year": 1595,
+   "country": "France",
+   "route": "Dole -> the Constable of Castile (place not stated)",
+   "places": {
+    "from": "Dole",
+    "to": "the Constable of Castile (place not stated)"
+   },
+   "language": "Spanish",
+   "pages": 3,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false
+   },
+   "length": {
+    "tokens": 152,
+    "distinct": 32,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "BNE viewer, by the contributor",
+    "image_quality": "good",
+    "notes": "Copied by the contributor's model in the library's viewer and looked at again in the doubtful places; no blind second copy. Not compared with the images in the review; no person has checked it. The binding and a blot cover some signs."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic",
+   "nomenclator"
+  ],
+  "summary": "One sign for a letter; two to four signs for a vowel. Signs of planets and the zodiac, arrows, squares and letters. Three numbers between dots stand for names.",
+  "symbol_kind": "letters and symbols",
+  "diacritics": {
+   "used": false
+  },
+  "word_division": "kept",
+  "distinct_symbols": 35,
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "kinds": [
+    "names",
+    "places"
+   ]
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "random"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "No decipherment found. The library's printed inventory says only 'parte en cifra'.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "cleartext context"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Carlos Ortega (coforfe) directed the work. No person has checked the signs or the readings.",
+  "tools": [
+   "programs of the contributor, not run in the review",
+   "decode.py (maintainers)"
+  ],
+  "models": [
+   "Claude, run by Carlos Ortega"
+  ],
+  "first_date": "2027-01-01",
+  "last_date": "2027-01-01"
+ },
+ "solution": [
+  {
+   "date": "2027-01-01",
+   "kind": "transcription",
+   "what": "The three passages copied twice from the library's viewer: 152 signs of 32 kinds, in 46 words.",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "solver",
+   "technique": [
+    "automated search (unspecified)",
+    "language-model scoring"
+   ],
+   "what": "Search over tables of letters with a model of the language made from Don Quixote. By the contributor's record the real text scores -479, the best of 20 shuffled texts -856. The contributor's programs were read, not run.",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Contributor's record: 18 of 20 Quixote passages enciphered in the same way come back with nine letters in ten; a table from two passages gives the third 90 to 96% of its letters. Not repeated.",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "reading",
+   "technique": [
+    "contextual inference"
+   ],
+   "what": "Three passages read; they join the clear sentences before and after.",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Maintainers' count: the table gives the reading in every word; 30 of 46 words are whole. The contributor counts 32; two of them have a smudged sign.",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Statistical validation (docs/_validate.py): 145 tokens, 30 types, es-golden-age order 4: reading -1.737 per letter; random keys -4.655 (z 8.0); key annealed onto shuffled ciphertext best -2.539 (mean -2.606, z 20.3); annealer on the real text -2.509. Verdict: pass.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "validation": {
+   "date": "2027-01-01",
+   "model": "es-golden-age",
+   "file": "validation.tsv",
+   "tokens": 145,
+   "types": 30,
+   "tokens_per_type": 4.83,
+   "score": -1.737,
+   "nulls": {
+    "random keys": {
+     "n": 200,
+     "mean": -4.655,
+     "sd": 0.365,
+     "max": -3.9,
+     "z": 8.0,
+     "p": 0.005
+    },
+    "shuffled refit": {
+     "n": 6,
+     "mean": -2.606,
+     "sd": 0.043,
+     "max": -2.539,
+     "z": 20.3,
+     "p": 0.1429
+    }
+   },
+   "power": -2.509,
+   "verdict": "pass",
+   "notes": "claimed per-occurrence score -1.737; polyphony 0.0; 18 unread tokens left out; annealer on the real text from random keys reached -2.509"
+  },
+  "class": "read in part",
+  "first_break": true,
+  "key": "partial",
+  "codes_open": {
+   "open": 5,
+   "total": 35
+  },
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "The contributor's search used the signs, the spaces between words and a general model of Spanish. No table or decipherment of the time was known.",
+  "key_evidence": "The passages join the clear text before and after in grammar and sense. The contributor's controls were not repeated.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 0.652,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "30 of 46 cipher words (decode.py, words.tsv); the numbers for names, covered, smudged and corrected signs are holes.",
+  "verification": [
+   "matched control",
+   "historical consistency",
+   "statistical test"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "coforfe",
+    "role": "new cipher with solution",
+    "note": "Transcription, key, reading and translation, with Claude; CC BY 4.0. Issue #5978.",
+    "date": "2027-01-01",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5978"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "the numbers .0., .33. and .79., which stand for names",
+    "blocker": "open-codes",
+    "detail": "no other letter in this cipher is known"
+   },
+   {
+    "item": "words cut by the binding or under a blot",
+    "blocker": "needs-physical-access"
+   },
+   {
+    "item": "the sign 4 (perhaps z) and the vowel in l?",
+    "blocker": "open-codes",
+    "detail": "each sign is seen once"
+   }
+  ],
+  "key_file": "key.tsv",
+  "texts": [
+   {
+    "doc": "1595-09-29",
+    "label": "Champagney to the Constable of Castile, 29 September 1595",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "es",
+    "state": "read in part",
+    "read_share": 0.652,
+    "cipher_words": 46,
+    "holes": 16,
+    "floor_used": false,
+    "summary": "Champagney warns the Constable of suspicions among the lords of Franche-Comté and of loose talk about someone's authority. Some people profit from the saltpetre trade. The names stand as numbers.",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #5978 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2027-01-01",
+     "note": "All three passages fit the clear sentences around them; names, cut words and one last word stay open."
+    }
+   }
+  ],
+  "notes": "Catalogue 11981. No image in the repository. Contributor's repository: https://github.com/coforfe/carta-champagney-1595"
+ }
+}

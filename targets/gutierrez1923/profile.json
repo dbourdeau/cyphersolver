@@ -72,10 +72,11 @@
     "human_role": "Craig Vander Galien directed the work and reviewed the reading.",
     "models": [
       "Google Gemini (transcription, key recovery and reading)",
-      "OpenAI Codex (internal review, refit, translation and preparation)"
+      "OpenAI Codex (internal review, refit, translation and preparation)",
+      "Gemini (Google Antigravity)"
     ],
     "first_date": "2026-12-13",
-    "last_date": "2026-12-13"
+    "last_date": "2027-01-01"
   },
   "solution": [
     {
@@ -131,7 +132,8 @@
       ],
       "what": "Statistical validation (docs/_validate.py): 173 tokens, 46 types, es-modern order 4: reading -2.052 per letter; random keys -6.463 (z 10.1); key annealed onto shuffled ciphertext best -2.881 (mean -3.046, z 10.1); annealer on the real text -2.756. Verdict: pass.",
       "result": "worked"
-    }
+    },
+    {"date": "2027-01-01", "kind": "verification", "technique": ["exhaustive search", "statistical test", "language-model scoring"], "what": "Independent blind verification by Jakub Frąckiewicz (kubafracek) with Gemini (Google Antigravity) from UNM 6695 PDF pp. 47–49 at 300 DPI (no human sign check claimed): 173/173 tokens (46 distinct) and all clear spans matched 8437/transcription.txt with 0 discrepancies; key.tsv (100/100 rows, RBG-), fit.py (all four splits), docs/_replay.py --check (27/27 words, 173/173 units), and docs/_validate.py (-2.052, z 10.1, pass) all reproduced identically.", "result": "worked"}
   ],
   "outcome": {
     "validation": {
@@ -180,7 +182,8 @@
     "fraction_read_source": "27 of 27 cipher words. Count the words inside ⟦ ⟧ in each reading.md once. Each bracketed proposal counts as one hole. See replay.py and the word ledgers.",
     "verification": [
       "historical consistency",
-      "statistical test"
+      "statistical test",
+      "independent verification"
     ],
     "provenance": "contributed",
     "credits": [
@@ -213,7 +216,8 @@
         "date": "1983",
         "source": "https://books.google.com/books?id=UcBHY5xetNQC&pg=PA27",
         "note": "Partial printed text, found after the recovery. No evidence that Arriola deciphered the figures himself."
-      }
+      },
+      {"who": "kubafracek", "role": "verification", "date": "2027-01-01", "source": "https://github.com/dbourdeau/cyphersolver/pull/5990", "note": "Blind transcription of the 173 groups of 8437 and check of the key and the scripts (Gemini, Google Antigravity); as reported, the blind copy is not in the repository. No person checked the signs."}
     ],
     "texts": [
       {

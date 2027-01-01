@@ -72,7 +72,7 @@
 <!-- op --></div><!-- /op --></section>
 
 <main>
-<nav class="toc" aria-label="On this page"><span>On this page</span><a href="#pieces">What the three pieces are</a><a href="#keys">Two keys, published as images</a><a href="#office">The office key, and its nomenclature</a><a href="#reading">The decipherment</a><a href="#open">What is open</a><a href="#texts">Full texts</a><a href="#sources">Sources</a></nav>
+<nav class="toc" aria-label="On this page"><span>On this page</span><a href="#pieces">What the three pieces are</a><a href="#keys">Two keys, published as images</a><a href="#office">The office key, and its nomenclature</a><a href="#reading">The decipherment</a><a href="#fuentes">A letter of 1595 in the same key</a><a href="#open">What is open</a><a href="#texts">Full texts</a><a href="#sources">Sources</a></nav>
 <div class="callout glance" data-term-ok>
 <p class="gl-top"><strong>At a glance</strong><span class="gl-res">Known key applied &middot; partial (75% of cipher tokens valued, not the word count)</span></p>
 <dl>
@@ -81,6 +81,7 @@
 <dt>The cipher</dt><dd>The Spanish office cipher of 1592&ndash;93: a syllabic one (two-digit consonant+vowel numbers) with a code list. (No. 68, in the Feria&ndash;Mansfeld cipher, is on its own page.)</dd>
 <dt>How it was read</dt><dd>Tomokiyo&rsquo;s published key tables (syllables only) were applied; f. 97 of the Nevers key book gave the missing nomenclature. The decipherer&rsquo;s gloss on no. 47 agrees with the result.</dd>
 <dt>What it says</dt><dd>Nos. 45 and 79 discuss a legate, an election and a request for a safe way to send word; no. 47 reports delay waiting for news by sea, an audience with His Holiness, a message from the Duke of Mantua and the matter of Gondi and Pisani.</dd>
+<dt>Same key, 1595</dt><dd>Philip II to the Count of Fuentes, 17 September 1595: 162 of 194 cipher words read by Carlos Ortega. <a href="#fuentes">Section 05</a>.</dd>
 <dt>Still open</dt><dd>Measured sense: nos. 45, 47 and 79 together 1,212 of 1,310 groups (92.5%); 22 code groups not on the f. 97 sheet and about 75 syllable groups of doubtful reading stay open, and no. 45 reads as decoded, not read (0.50 clean sentences on explicit holes). (No. 68, with 224 of 598 groups, is on its own page.)</dd>
 </dl>
 </div>
@@ -163,12 +164,24 @@
 
 <figure data-credit="Biblioth&egrave;que nationale de France, fr. 3983 f. 162 (canvas 286), via Gallica"><img src="sessa1593_f162.jpg" width="1100" height="759" decoding="async" alt="BnF fr. 3983 f. 162: twenty-five dense lines of the same syllabic cipher" loading="lazy"><figcaption>fr.&nbsp;3983 f.&nbsp;162 (canvas 286), Sessa to Ibarra; there is no cleartext on the leaf. <span class="credit">Image: Biblioth&egrave;que nationale de France, fr. 3983 f. 162 (canvas 286), via Gallica.</span></figcaption></figure>
 
-<h2 id="open"><span class="num">05</span> What is open</h2>
+<h2 id="fuentes"><span class="num">05</span> A letter of 1595 in the same key</h2>
+<p>On 17 September 1595 Philip II wrote to the Count of Fuentes, who commanded his army in the Low Countries. Almost half of the letter is in this cipher (Madrid, Biblioteca Nacional de Espa&ntilde;a, Mss/775 ff. 565r-v and 570r). <strong>Carlos Ortega (coforfe), with Claude, read it</strong> and sent it here in <a href="https://github.com/dbourdeau/cyphersolver/issues/5975">issue #5975</a>: 162 of 194 cipher words (83.5%).</p>
+<p>In clear the king congratulates Fuentes. In cipher he gives two orders:</p>
+<ul>
+<li>Go on with the Swiss, so that the County and the Duchy of Burgundy become neutral.</li>
+<li>Hold &ldquo;Umena&rdquo; (the Duke of Mayenne, by the sense). He must see the danger &ldquo;if he trusts the man of B&eacute;arn&rdquo;, Henry IV, whom he has offended.</li>
+</ul>
+<blockquote lang="es" translate="no"><p>&ldquo;d&aacute;ndole bien a entender por otra [el] muy notorio a que se pone si se f&iacute;a de Bearne despu&eacute;s tan [ofendido]&rdquo;</p></blockquote>
+<p class="muted">&ldquo;and on the other making him understand well the very notorious &hellip; in which he puts himself if he trusts the man of B&eacute;arn after such offence.&rdquo; No word such as &ldquo;danger&rdquo; stands in the cipher as copied. Square brackets mark words that the count treats as holes.</p>
+<p>Ortega started from the table that Brice Dudout had rebuilt from <a href="binasco1592.html">letters of the Count of Binasco</a>, without this sheet. It is the same key. The letter adds code words: <i>ner</i> is <i>necessario</i> and <i>tur</i> is <i>oficio</i>. The code <i>xur</i>, <i>para</i> on our copy of the sheet, is <i>para que</i> here. They follow Dudout&rsquo;s idea that the codes stand in alphabetical order by their last letter.</p>
+<p>Seven signs are not read. The sign 6 must be <i>i</i> in several words, as our copy of the sheet has it (section 03), but &ldquo;Umena&rdquo; needs <i>u</i>, which is its value in Tomokiyo&rsquo;s table. Two signs may look alike. We did not compare the signs with the page images, and no person has checked them. <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/sessa1593/fuentes1595">Signs, key and full text</a>.</p>
+
+<h2 id="open"><span class="num">06</span> What is open</h2>
 
 <p>The key gives plaintext on all three letters, on none of them completely. Written out as Spanish and measured word by word on 24 October 2026, no.&nbsp;79 builds coherent sentences but reads at 87.5% of its words and no.&nbsp;47 at 91.7%, under the 95% a complete reading needed until 1 January 2027. What is still open:</p>
 
 <ul>
-<li><b>Re-measured 5 October 2026.</b> Every cipher line of the three letters was re-transcribed and scored for sense (<code translate="no">sense.tsv</code>): no.&nbsp;45 230 of 254 groups (90.6%), no.&nbsp;79 504 of 546 (92.3%), no.&nbsp;47 478 of 510 (93.7%), <strong>1,212 of 1,310 (92.5%)</strong>. Open: 22 code groups that are not on the f.&nbsp;97 sheet, each once or twice; about 75 syllable groups of doubtful reading.</li>
+<li><b>Re-measured 5 October 2026.</b> Every cipher line of the three letters was re-transcribed and scored for sense (<code translate="no">sense.tsv</code>): no.&nbsp;45 230 of 254 groups (90.6%), no.&nbsp;79 504 of 546 (92.3%), no.&nbsp;47 478 of 510 (93.7%), <strong>1,212 of 1,310 (92.5%)</strong>. Open: 22 code groups that are not on the f.&nbsp;97 sheet, each once or twice; about 75 syllable groups of doubtful reading. The letter of 1595 now offers a value for one of the 22: <i>ner</i>, <i>necessario</i>, which fits no.&nbsp;45, line 11 (&ldquo;si fuesse necessario al passar&rdquo;). It is not yet in these counts.</li>
 <li>nos. 45 and 79 are deciphered across every cipher line on their leaves. Open in them are scattered single groups, marked <code translate="no">&middot;</code> in the decipherment files: mostly rarer code words and a few diacritics that are ambiguous at this resolution.</li>
 <li>The other leaves of fr.&nbsp;3995 near the key (ff.&nbsp;94, 96, 98) hold further keys, which have not been worked; the endorsement <em>&ldquo;1592 / Chifre d&rsquo;entre le Duc de Parme et le Roy Cath[olique]&rdquo;</em> is on the back of f.&nbsp;97 and labels the key of f.&nbsp;97 itself, while f.&nbsp;98 is a different, French key.</li>
 </ul>
@@ -880,7 +893,7 @@ confessed to His Holiness that if not …</pre></details>
 <!-- replay:start -->
 <figure class="sreplay" data-src="steps/sessa1593.json"></figure>
 <!-- replay:end -->
-<h2 id="sources"><span class="num">06</span> Sources</h2>
+<h2 id="sources"><span class="num">07</span> Sources</h2>
 
 <ul>
 <li>BnF, D&eacute;partement des Manuscrits, <strong>Fran&ccedil;ais 3983</strong>, <a class="ext" href="https://gallica.bnf.fr/ark:/12148/btv1b9059406b" rel="noopener">btv1b9059406b</a>, 481 canvases. no.&nbsp;45 at canvas 178 (f.&nbsp;98), no.&nbsp;79 at canvas 286 (f.&nbsp;162).</li>
@@ -890,18 +903,19 @@ confessed to His Holiness that if not …</pre></details>
 <li>BnF <em>archives et manuscrits</em>, Collection M&eacute;moires de la Ligue, notice ark cc504266, for the <em>d&eacute;pouillement</em> that gives piece&nbsp;&rarr;&nbsp;folio.</li>
 <li>Satoshi Tomokiyo, <em>Spanish Ciphers during the Reign of Philip II</em>, cryptiana.web.fc2.com, for both reconstructed keys and the leaf-by-leaf citations.</li>
 <li>Image rights: Biblioth&egrave;que nationale de France.</li>
+<li>Carlos Ortega (coforfe): Philip II to the Count of Fuentes, 17 September 1595, BNE Mss/775, <a href="https://bnedigital.bne.es/bd/es/viewer?id=7724863e-fb85-4429-b04b-6184d1052a87&amp;page=569">BNE Digital, images 569, 570 and 574</a>; <a href="https://github.com/dbourdeau/cyphersolver/issues/5975">issue #5975</a>; <a href="https://github.com/coforfe/carta-fuentes-1595">repository</a>, CC BY 4.0. No image is shown here.</li>
 </ul>
 
 <p class="muted">Working notes, the key file, the decoder, the folio maps and the fetch scripts are in <a class="ext" href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/sessa1593" rel="noopener">targets/sessa1593/</a>.</p>
 <!-- cite:start -->
 <details class="cite" id="cite"><summary>Cite this page</summary>
-<p class="citetext">Arya Sanketbhai Patel, “Spanish despatches of 1593 in the office cipher: Miranda, Sessa”, Cyphersolver, posted 19 September 2026, updated 1 January 2027, repository commit f4ef384623, https://cyphersolver.com/sessa1593.html.</p>
-<p class="citebtns"><button type="button" data-copy="Arya Sanketbhai Patel, “Spanish despatches of 1593 in the office cipher: Miranda, Sessa”, Cyphersolver, posted 19 September 2026, updated 1 January 2027, repository commit f4ef384623, https://cyphersolver.com/sessa1593.html.">Copy citation</button><button type="button" data-copy="@misc{cyphersolver-sessa1593,
+<p class="citetext">Arya Sanketbhai Patel, “Spanish despatches of 1593 in the office cipher: Miranda, Sessa”, Cyphersolver, posted 19 September 2026, updated 1 January 2027, repository commit aade54d2c5, https://cyphersolver.com/sessa1593.html.</p>
+<p class="citebtns"><button type="button" data-copy="Arya Sanketbhai Patel, “Spanish despatches of 1593 in the office cipher: Miranda, Sessa”, Cyphersolver, posted 19 September 2026, updated 1 January 2027, repository commit aade54d2c5, https://cyphersolver.com/sessa1593.html.">Copy citation</button><button type="button" data-copy="@misc{cyphersolver-sessa1593,
   author = {Arya Sanketbhai Patel},
   title = {Spanish despatches of 1593 in the office cipher: Miranda, Sessa},
   year = {2026},
   howpublished = {Cyphersolver},
-  note = {posted 19 September 2026, updated 1 January 2027, repository commit f4ef384623},
+  note = {posted 19 September 2026, updated 1 January 2027, repository commit aade54d2c5},
   url = {https://cyphersolver.com/sessa1593.html}
 }">Copy BibTeX</button></p>
 </details>

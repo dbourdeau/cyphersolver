@@ -1,5 +1,12 @@
 {
  "keys": [
+  {"id": "k-tomokiyo-croissy1668", "label": "Colbert-Croissy cipher, 1668-1674 (Tomokiyo, Cryptiana, louisxiv0)", "kind": "scholar's key", "by": "Satoshi Tomokiyo", "year": 1668, "note": "Numbers for letters, syllables and words, with lines and accents. targets/bonsy1670/key.tsv has its letters and syllables and 12 values of a sister key used in Madrid in 1670."},
+  {"id": "k-champagney1595", "label": "Champagney with the Constable of Castile, 1595", "kind": "rebuilt here", "by": "Carlos Ortega (with Claude)", "year": 1595, "note": "One sign for a letter, several for a vowel; three numbers for names are open. targets/champagney1595/key.tsv."},
+  {"id": "k-curiel1578", "label": "Don John of Austria with Alonso de Curiel, 1578", "kind": "rebuilt here", "by": "Carlos Ortega (with Claude)", "year": 1578, "note": "The drawing is the consonant, a mark the vowel. La Motte had the same cipher (CODOIN 51, p. 170). targets/curiel1578/key.tsv."},
+  {"id": "k-mendoza1578", "label": "Bernardino de Mendoza with Alonso de Curiel, 1578: signs", "kind": "rebuilt here", "by": "Carlos Ortega (with Claude)", "year": 1578, "note": "One sign for a letter; three signs for names. targets/mendoza1578/key.tsv."},
+  {"id": "k-mendoza1579", "label": "Bernardino de Mendoza with Alonso de Curiel, 1578-1579: numbers", "kind": "rebuilt here", "by": "Carlos Ortega (with Claude)", "year": 1578, "note": "Consonants 11 to 26 in alphabetical order, figures for vowels and s. targets/mendoza1579/key.tsv."},
+  {"id": "k-pericard1593", "label": "Pericard, Paris, July 1593: numbers, planets and coins for letters", "kind": "rebuilt here", "by": "KubaFracek (with Claude)", "year": 1593, "note": "27 letter signs and four cover names without a value. targets/pericard1593/key.tsv."},
+  {"id": "k-schomberg1573", "label": "Charles IX to Gaspard de Schomberg, March 1573: drawn signs", "kind": "rebuilt here", "by": "Alex4DB (with Claude Opus 5.6)", "year": 1573, "note": "43 signs for letters, double letters and que. Not the key of vulcob1573. targets/schomberg1573/key.tsv."},
   {"id": "k-camargo1908", "label": "Cipher of Captain Camargo Ibáñez, 1908", "kind": "rebuilt here", "by": "Brice Dudout, with Claude agents", "year": 1908, "note": "Two-figure numbers in a table of three rows and ten columns; four numbers outside it. targets/camargo1908/key.tsv."},
   {"id": "k-salambo75", "label": "SALAMBO key 75: 15-column order, November-December 1920", "kind": "rebuilt here", "by": "Andrew Beling, with AI agents", "year": 1920, "note": "Recovered on dispatch 7796 and applied unchanged to no. 737 of 14 December 1920; targets/lezhava1920no7796/key.json."},
   {"id": "k-sudan1913", "label": "Letter pairs of Phipps and Slatin, telegram 499, 1913", "kind": "rebuilt here", "by": "Andrew Beling, with AI agents", "year": 1913, "note": "Thirteen pairs, from the clear copy of the same telegram. targets/sudan1913/key.tsv."},
@@ -1240,7 +1247,7 @@
    "year": 1674,
    "note": "Numbers and letter-like signs, many barred, for letters, syllables, words and names. Key v5 passed held-out test H6 (0.862 against 0.230); key v6 has no test of its own. targets/monterrey1674/verification/key_v6.tsv."
   },
-  {"id": "k-monterrey1675", "label": "Monterrey's Madrid cipher with Villahermosa, 1675 (key v6)", "kind": "rebuilt here", "by": "Andrew Beling, with AI agents", "year": 1675, "note": "Numbers, clear syllables that stand for others, word stems with signs for endings. Key v5 passed held-out test M10 (0.851 against 0.250); key v6 has no test of its own. targets/monterrey1675/verification/key_v6.tsv."},
+  {"id": "k-monterrey1675", "label": "Monterrey's Madrid cipher with Villahermosa, 1675 (key v6)", "kind": "rebuilt here", "by": "Andrew Beling, with AI agents", "year": 1675, "note": "Numbers, clear syllables that stand for others, word stems with signs for endings. Key v6 passed a held-out test on two letters of 1676 (18 November 0.826, or 0.835 after four corrections to the copy, against 0.335; 6 April 0.864 against 0.344). targets/monterrey1675/verification/key_v6.tsv; eight later values in key_v7_additions.tsv."},
   {
    "id": "k-cervantes1885",
    "label": "General Cervantes’s two-digit cipher, 1885",
@@ -4676,11 +4683,11 @@
   },
   {
    "id": "k-siena14",
-   "label": "Siena, key of Concistoro 2308 no. 14 (before 1429)",
+   "label": "Siena, key of Concistoro 2308 no. 14 (before 1439)",
    "kind": "rebuilt here",
    "by": "cyphersolver",
    "year": 1420,
-   "note": "Italian substitution with a few homophones and code signs, recovered from the letter's own ciphertext; before 1429, year a placeholder."
+   "note": "Italian substitution with a few homophones and code signs, recovered from the letter's own ciphertext; before 1439, year a placeholder."
   },
   {
    "id": "k-borghesi1456",
@@ -11185,6 +11192,14 @@
   }
  ],
  "links": [
+  {"key": "k-tomokiyo-croissy1668", "target": "bonsy1670", "how": "adapted", "note": "81 of 89 cipher words; 12 values added by Alex4DB."},
+  {"target": "champagney1595", "key": "k-champagney1595", "how": "rebuilt from", "note": "30 of 46 cipher words."},
+  {"target": "curiel1578", "key": "k-curiel1578", "how": "rebuilt from", "note": "Don John, 30 June 1578: 1,178 of 1,247 words."},
+  {"target": "curiel1578", "key": "k-mendoza1578", "how": "rebuilt from", "note": "Mendoza, four letters of 1578: 443 of 467 words."},
+  {"target": "curiel1578", "key": "k-mendoza1579", "how": "rebuilt from", "note": "Mendoza, six letters of 1578-1579: 486 of 611 words."},
+  {"target": "pericard1593", "key": "k-pericard1593", "how": "rebuilt from", "note": "From the note alone; 20 of 26 cipher words sure."},
+  {"key": "k-schomberg1573", "target": "schomberg1573", "how": "rebuilt from", "note": "100 of 116 cipher words."},
+  {"target": "sessa1593", "key": "k-binasco1592", "how": "adapted", "note": "Philip II to Fuentes, 1595 (fuentes1595): 162 of 194 words. The same key as the office sheet of sessa1593."},
   {"key": "k-camargo1908", "target": "camargo1908", "how": "rebuilt from", "note": "One telegram, 33 of 39 cipher words; the held-out test missed its mark."},
   {"key": "k-salambo75", "target": "lezhava1920no7796", "how": "rebuilt from", "note": "From the ciphertext alone; 20 of 24 words."},
   {"key": "k-sudan1913", "target": "sudan1913", "how": "rebuilt from", "note": "From the clear copy; 22 of 24 cipher words by the key alone."},
@@ -11458,7 +11473,7 @@
   {"key": "k-sobol1921", "target": "sobol1921", "how": "rebuilt from", "note": "Sobol, 14 radiograms counted; 469 of 669 words."},
   {"key": "k-zemla1921", "target": "sobol1921", "how": "rebuilt from", "note": "Zemla and Saturn, 11 telegrams counted; 181 of 254 words."},
   {"key": "k-berzin1921", "target": "sobol1921", "how": "rebuilt from", "note": "Berzin to Berlin, 5 October 1921; 22 of 30 words."},
-  {"key": "k-kharkov1921", "target": "sobol1921", "how": "rebuilt from", "note": "Kharkov, 9594 and 9593; 229 of 296 words. George Lasry read both first."},
+  {"key": "k-kharkov1921", "target": "sobol1921", "how": "rebuilt from", "note": "Kharkov, 9594, 9593 and 657_1_p117; 285 of 392 words. George Lasry read the first two first."},
   {"key": "k-rak1921no98", "target": "sobol1921", "how": "adapted", "note": "The strip and ten markers; 19 more markers for the Kharkov radiograms."},
   {"key": "k-spartak1921", "target": "sobol1921", "how": "read unchanged", "note": "Nos. 716 and 1238; 45 of 66 words."},
   {"key": "k-odessa21845", "target": "sobol1921", "how": "read unchanged", "note": "Three Odessa radiograms; 101 of 143 words."},
@@ -12307,7 +12322,7 @@
   {
    "key": "k-montauti1696",
    "how": "rebuilt from",
-   "note": "Made from the decipherments between the lines of other letters of 1696 in Codex 534; 6,230 of 6,797 cipher words in 28 texts.",
+   "note": "Made from the decipherments between the lines of other letters of 1696 in Codex 534; 6,413 of 6,985 cipher words in 29 texts by the key alone.",
    "target": "montauti1696"
   },
   {
@@ -12448,7 +12463,7 @@
    "how": "rebuilt from",
    "note": "751 of 822 words in six letters with no text of the time."
   },
-  {"key": "k-monterrey1675", "target": "condestable1675", "how": "rebuilt from", "note": "766 of 831 words in three letters with no text of the time."},
+  {"key": "k-monterrey1675", "target": "condestable1675", "how": "rebuilt from", "note": "767 of 831 words in three letters with no text of the time; 369 of 444 in two letters of 1676."},
   {
    "key": "k-tomokiyo-castagneres1690",
    "target": "chateauneuf1699",
@@ -13818,7 +13833,7 @@
    "key": "k-battier1686",
    "target": "battier1686",
    "how": "partial",
-   "note": "Named key applied; two focus letters pass strict sense, volume partial; mark choices and contextual repairs remain uncertain."
+   "note": "Named key applied; two focus letters pass strict sense, volume partial; mark choices and contextual repairs remain uncertain. It also gives 88 of 94 words of the States General's instruction to Schonenberg, 18 January 1691 (targets/battier1686/schonenberg1691)."
   },
   {
    "key": "k-balbases",
@@ -19209,6 +19224,13 @@
   }
  ],
  "source_links": [
+  {"source": "s-tomokiyo", "key": "k-tomokiyo-croissy1668"},
+  {"source": "s-cyphersolver", "key": "k-champagney1595"},
+  {"source": "s-cyphersolver", "key": "k-curiel1578"},
+  {"source": "s-cyphersolver", "key": "k-mendoza1578"},
+  {"source": "s-cyphersolver", "key": "k-mendoza1579"},
+  {"source": "s-cyphersolver", "key": "k-pericard1593"},
+  {"source": "s-cyphersolver", "key": "k-schomberg1573"},
   {"source": "s-cyphersolver", "key": "k-camargo1908"},
   {"source": "s-cyphersolver", "key": "k-salambo75"},
   {"source": "s-cyphersolver", "key": "k-sudan1913"},

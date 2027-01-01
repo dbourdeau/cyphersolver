@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "target": "siena14",
- "title": "Sienese envoys to the Priori and Capitano del Popolo of Siena, before 1429 (ASSi Concistoro 2308 fasc. 2 no. 14, DECODE R4802)",
+ "title": "Sienese envoys to the Priori and Capitano del Popolo of Siena, before 1439 (ASSi Concistoro 2308 fasc. 2 no. 14, DECODE R4802)",
  "documents": [
   {
    "id": "no14",
@@ -26,7 +26,7 @@
    "transcription": {
     "by": "llm from images",
     "image_quality": "good",
-    "notes": "point-divided words; year unknown: Carlo Malatesta alive (<=1429); 1420 is a placeholder within c.1409-29"
+    "notes": "point-divided words; year unknown: a Carlo Malatesta alive (of Rimini, d. 1429, or of Pesaro, d. 1438); 1420 is a placeholder"
    },
    "read": "read in part",
    "route": "Rome? -> Siena (Priori, Capitano del Popolo)"
@@ -59,7 +59,7 @@
   "word_division": "kept",
   "doubled_letters": "unknown",
   "sibling_key": "none",
-  "notes": "Before 1429 (Carlo Malatesta alive). Split on 14 Oct 2026 from siena1421 under the one-key rule (George Lasry, 14 Oct 2026): each letter of the bundle has its own key; this entry is no. 14 only."
+  "notes": "Before 1439 (a Carlo Malatesta alive). Split on 14 Oct 2026 from siena1421 under the one-key rule (George Lasry, 14 Oct 2026): each letter of the bundle has its own key; this entry is no. 14 only."
  },
  "conditions": {
   "prior_solution": {
@@ -151,7 +151,8 @@
   {"date": "2026-10-22", "kind": "verification", "what": "Reading audit (George Lasry's sentence test, 22 Oct 2026): no14_reading.txt read line by line. L01-L06 build Italian sentences with bracketed words (reviewed B); from L07 nearly every line has unread runs, queried words and code signs, so the rest is split off as decoded, not read (35% of sentences clean in docs/_check_reading.py). fraction_read 0.586 -> 0.28 (tokens in the lines that read).", "result": "partial", "technique": ["language-model scoring", "statistical test"]},
   {"date": "2026-10-23", "kind": "reading", "what": "Re-read b34: DECODE R4802 re-fetched (no attachment); L07-L26 written out from the second pass as transcripts/no14_L07-L26_reading.md with English; scored 0.048 plain, 0.143 explicit holes; look-alike classes (Q/Q4, 8/TH, P/PHI) carry the doubtful words, above the 3% limit. L07 compared on the full-size image: no sign resolves further. Kept decoded, not read.", "result": "failed", "technique": ["manual reconstruction", "language-model scoring"]},
   {"date": "2026-10-23", "kind": "verification", "technique": ["language-model scoring", "contextual inference"], "what": "Verify v8: L01-L06 running text (transcripts/no14_L01-L06_reading.md) scored with v2_score.py: 0.0 explicit holes (0/7), hole rate 0.289; doubtful words in every sentence. Back to decoded, not read; no line reads: class not read, method not solved (key recovered ciphertext-only as a part), fraction_read 0.", "result": "failed"},
-  {"date": "2026-10-24", "kind": "verification", "technique": ["other"], "what": "Method restored: key obtained by homsolve2 annealing with no crib (key recovered from ciphertext-only); text not read, class stays not read. The 22-24 Oct reading audit had set the method to not solved because the class was not read; George Lasry (24 Oct 2026) separates the two.", "result": "partial"}
+  {"date": "2026-10-24", "kind": "verification", "technique": ["other"], "what": "Method restored: key obtained by homsolve2 annealing with no crib (key recovered from ciphertext-only); text not read, class stays not read. The 22-24 Oct reading audit had set the method to not solved because the class was not read; George Lasry (24 Oct 2026) separates the two.", "result": "partial"},
+  {"date": "2027-01-01", "kind": "literature search", "result": "worked", "what": "Dating widened (Mikael Hammarlind, issue #6010): the text does not say which Carlo Malatesta is meant; Carlo of Pesaro died on 14 November 1438 (Treccani), so the letter is before 1439, not before 1429. No sign and no count changed."}
  ],
  "outcome": {"validation": {"date": "2026-10-14", "model": "it-cinquecento", "file": "validation.tsv", "tokens": 845, "types": 35, "tokens_per_type": 24.14, "score": -2.153, "nulls": {"random keys": {"n": 200, "mean": -3.953, "sd": 0.296, "max": -3.304, "z": 6.1, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -2.828, "sd": 0.023, "max": -2.793, "z": 29.9, "p": 0.1429}}, "power": -2.659, "verdict": "pass", "notes": "claimed per-occurrence score -2.004; polyphony 0.043; 636 unread tokens left out; annealer on the real text from random keys reached -2.659"}, 
   "method": "key recovered from ciphertext-only",
@@ -194,12 +195,12 @@
     "detail": "the doubtful words rest on look-alike sign classes (Q/Q4, 8/TH, P/PHI) that the DECODE image (about 15-20 px a sign) does not separate"
    }
   ],
-  "notes": "Sienese envoys (signed '...Marco', place Rome?) to the Priori and Capitano del Popolo, before 1429. Split on 14 Oct 2026 from siena1421 under the one-key rule (George Lasry, 14 Oct 2026): each letter of the bundle has its own key; this entry is no. 14 only.",
+  "notes": "Sienese envoys (signed '...Marco', place Rome?) to the Priori and Capitano del Popolo, before 1439. Split on 14 Oct 2026 from siena1421 under the one-key rule (George Lasry, 14 Oct 2026): each letter of the bundle has its own key; this entry is no. 14 only.",
   "texts": [
    {
     "doc": "no14",
     "note": "Verify pass v8, 23 Oct 2026 (the translation wave could not translate it): back to decoded, not read. The running text of L01-L06 from the second reading pass (transcripts/no14_L01-L06_reading.md, its {?} words as [?word], {x} as [...]) scores 0.0 on explicit holes (0/7 sentences), 0.0 plain, hole rate 0.289: the gist holds (arrived safe, ready to follow your commands; Domenico with a servant of <7H>) but every sentence carries doubtful words resting on look-alike sign classes (Q/Q4, 8/TH, P/PHI) the DECODE image does not separate: blocker illegible. The partial reading is kept.",
-    "label": "Siena, Concistoro 2308 fasc. 2 no. 14 (DECODE R4802), before 1429: lines L01-L06",
+    "label": "Siena, Concistoro 2308 fasc. 2 no. 14 (DECODE R4802), before 1439: lines L01-L06",
     "transcription": [
      "transcripts/no14b.txt",
      "transcripts/no14_signs.tok"
@@ -214,7 +215,7 @@
    },
    {
     "doc": "no14",
-    "label": "Siena, Concistoro 2308 fasc. 2 no. 14 (DECODE R4802), before 1429: lines L07-L26",
+    "label": "Siena, Concistoro 2308 fasc. 2 no. 14 (DECODE R4802), before 1439: lines L07-L26",
     "transcription": ["transcripts/no14b.txt", "transcripts/no14_signs.tok"],
     "decryption": ["transcripts/no14_reading2.txt", "transcripts/no14_reading.txt"],
     "language": "it",

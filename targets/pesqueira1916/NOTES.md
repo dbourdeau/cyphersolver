@@ -74,3 +74,33 @@ The control scripts need NumPy and the three Project Gutenberg files listed in [
 ## Credit and AI disclosure
 
 Readings, translations and transcriptions by Craig Vander Galien, made with AI tools under his direction: OpenAI Codex (sign transcription, key fitting, readings and translations), Anthropic Claude (checks against the images, the regrouping by key, the hole counts). Responsibility for the readings rests with Craig Vander Galien.
+
+## Independent verification (1 January 2027)
+
+(Maintainers' note, 1 Jan 2027: this section is the contributor's account. The blind copy itself was not submitted, so the comparison cannot be repeated from the folder. The transcription and the comparison were made by an AI model. In the review the two disputed places of 5759 were looked up in the same PDF, not blind. The first group of the second cipher line on p. 29 is cut at the left edge of the scan; its stroke at half height is that of a crossed 7, so 75 is the likelier reading. The clear words on p. 30 are "Razones que Vd,", and the transcription now has them. The replay and the counts are as stated below.)
+
+An independent blind verification of both telegrams was carried out on 1 January 2027 by Jakub Frąckiewicz (`kubafracek`) with Gemini (Google Antigravity). No human sign check is claimed. All existing contributor transcription, key, reading, frozen, and replay files are left untouched.
+
+### Images and blind protocol
+
+Both source PDFs were downloaded and the target pages rendered at 300 DPI:
+
+- **5759** (UNM item 505, PDF pages 29–31, `Modelo C-3`, *Telegrama recibido en Juarez*, marked *Copia*, `No. 97 Mexo Sria Guerra 8 Mayo`, `Gral. Div. A. Obregon`).
+- **5770** (UNM item 507, PDF page 2, typewritten `Modelo C-3`, `24 MEXICO 10 JUAREZ OFF D 7,10 PM`, `GRAL A OBREGON`).
+
+Blue-channel contrast-enhanced line strips and 2×–3× zooms of subtle digits were inspected, and all 167 cipher groups (`89` in `5759`, `78` in `5770`) were frozen blind before opening any repository transcription, key, or reading file.
+
+### Token-by-token comparison
+
+- **5770 (78/78)**: exact 100% blind match across all six cipher spans (`13 + 21 + 2 + 2 + 21 + 19`). Both slips are cleanly typed and confirmed: `existenca` (`03 22 31 17 42 53 12 01 49`, no missing/erased `i`) and `gonzalet` (final sign is a plain `18` = *t*, not `48` = *z*).
+- **5759 (88/89)**: exact match on 88 of 89 groups (`37` on f.29 + `52` on f.30), including `treimta` (`11` = *m*, not `12` = *n*), the two fourth-row signs `80` (f.30 L3#2) and `90` (f.30 L7#2), and the closing `20, 90`. **Visual nuance on f.29 L2#1 (position 3)**: the blind reading recorded **`75`** rather than the repository’s **`25`**. At 3× zoom against `75` (f.29 L5#9) and `25` (f.29 L1#1, L3#8), the first digit at the left margin shows a curved arch, downward diagonal stem, and a clear **mid-height horizontal crossbar** matching the writer’s crossed `7` (whereas `2` loops along the bottom baseline and sweeps up into `5` with no mid-height crossbar). Both `25` and `75` decode to **`a`** under `CEED`, so the literal text (`aparquetreimtatreinta`) and all counts are unaffected.
+- Minor clear-text note: on `5759` f.30 L4, the clear words read *Razones que Vd,* (matching `reading.md`), whereas `telegrams/5759/transcription.txt` retains `{Razón es que no?}` in braces.
+
+### Key, hash, and script checks
+
+- `key.tsv` independently verified: all 100 entries follow the four cyclic A–Z rows starting at `C` (01), `E` (27), `E` (53), and `D` (79), with `00` unassigned (`?`). Every literal string in `decryption.tsv` matches `key.tsv` applied to `transcription.txt`.
+- Counts independently confirmed: `5759` has 89 tokens, 18 words, 3 holes (`15/18 = 0.8333`); `5770` has 78 tokens, 12 words, 2 holes (`10/12 = 0.8333`); total 167 tokens, 30 words, 5 holes (`25/30 = 0.8333`). Both `frozen/transcriptions/*.txt` match `telegrams/*/transcription.txt` token-for-token.
+- `frozen/SHA256SUMS`: all 5 entries match `git HEAD` and LF-normalized disk bytes (`replay.py` exited with a raw-byte mismatch on `frozen/frozen_keys.json` solely because Windows checkout converted 4 of the 5 files to CRLF).
+- `docs/_replay.py pesqueira1916 --check` (with `python -B`): reproduces (30 words: 27 exact, 90.0%, 3 marked, 0 unmarked; 167 units: 165 exact, 98.8%, 2 marked, 0 unmarked; exit 0). Regenerated CRLF files `replay.json` and `replay.tsv` were restored via `git checkout --`.
+- `docs/_validate.py pesqueira1916` (with `python -B`): 167 read tokens (0 unread), 47 types, 3.55 tokens/type, 164 letters, `es-modern`, reading `-2.316`, random keys `-6.499` (z 8.0, p 0.005), shuffled refit `-2.925` (z 5.0, p 0.1429), annealer power `-2.517`, verdict `pass` (exit 0).
+- `verify_controls_1861.py` was not re-run because the three external Project Gutenberg files listed in `sources.tsv` are not present locally; `controls.json` agrees with `CONTROLS.md`.

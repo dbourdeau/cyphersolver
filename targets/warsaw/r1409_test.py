@@ -22,6 +22,9 @@ def parse():
             u = '__' in g
             toks.append(g.replace('__', '').replace(' ', '') + ('_' if u else ''))
         lines.append(' '.join(toks))
+    # DECODE's line 54 is not on the page (f. 178v): the first groups of line 55 run into the end of line 53
+    # (Mikael Hammarlind, issue #6007, 1 January 2027).
+    lines = [l for l in lines if l != '134_ 26_ 167_ 14_ 21_ 186_ 33_ 34_ 96_ 20_ 14_ 6_ 116_ 18_']
     return lines
 
 def tokens(lines):

@@ -113,10 +113,11 @@
    "Python exhaustive search over the 456,976 keys, scored with Spanish letter sequences (verification/key_test.py)"
   ],
   "models": [
-   "Claude Fable 5.2 and Claude Opus 5.6, run by Bernardo Montalvo"
+   "Claude Fable 5.2 and Claude Opus 5.6, run by Bernardo Montalvo",
+   "Gemini (Google Antigravity)"
   ],
   "first_date": "2026-12-22",
-  "last_date": "2026-12-27"
+  "last_date": "2027-01-01"
  },
  "solution": [
   {
@@ -157,7 +158,8 @@
    "kind": "verification",
    "what": "An AI model copied the 135 groups again from the scans before opening the transcriptions: no difference.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Independent blind transcription of all 84 code groups (38 distinct) from the Memórica PDF p. 47 scan at 300 DPI by Gemini (Google Antigravity) for Jakub Frąckiewicz (kubafracek) matched the transcription of t2 (then ahsedena1914/73-p047) 84/84 (0 discrepancies); verified the key (100 entries, 38 used), decryption and 20/20 reading words, and confirmed VOES at rank 1 across all 26^4 four-shift keys on all 84 groups (Spanish lexicon trigrams). No human symbol-by-symbol check.", "result": "worked"}
  ],
  "outcome": {
   "class": "read",
@@ -172,7 +174,8 @@
   "fraction_read_unit": "words",
   "fraction_read_source": "28 of 30 cipher words in two telegrams with every letter from the key as written (t1 8 of 10, t2 20 of 20).",
   "verification": [
-   "statistical test"
+   "statistical test",
+   "independent verification"
   ],
   "validation": {
    "date": "2026-12-27",
@@ -186,7 +189,8 @@
     "role": "new cipher with solution",
     "note": "Issue #3298: found the telegrams; transcription, key and readings, made with Claude. Zenodo 10.5281/zenodo.25549248 (t2) and 10.5281/zenodo.25595075 (t1), CC BY 4.0. t2 came in with PR #3438.",
     "date": "2026-12-22"
-   }
+   },
+   {"who": "kubafracek", "role": "verification", "date": "2027-01-01", "source": "https://github.com/dbourdeau/cyphersolver/pull/5995", "note": "Blind transcription of the 84 groups of t2 and a repeat of the key search (Gemini, Google Antigravity); as reported, the blind copy is not in the repository. No person checked the signs."}
   ],
   "gaps": [
    {

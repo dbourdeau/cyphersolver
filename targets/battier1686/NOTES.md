@@ -66,6 +66,10 @@ control is not in the repository. Adopted from them: the 2 Jan 1687 letter has i
   19 December 1686, **32R** (four numbered passages; cipher 31R, 32L);
   30 January 1687, **42R–43R** (cipher 41R, 42L, 44R); interlinear **101R**, 26 February 1688.
 - The States General set, NA **1.01.02, inv. 12588.120–125**, is not digitised.
+- The same code book enciphers the States General's instruction to Schonenberg in Madrid of 18 January 1691 (catalogue 12917,
+  NA 1.01.02 inv. 4048 scan 131; KubaFracek, PR #5976; page found by Brice Dudout). It has its own folder and profile,
+  [schonenberg1691](schonenberg1691/NOTES.md), and is not in the counts of this folder. 29 of its 57 word values also stand
+  in `key/dict`, and all 29 agree; the other 28 are new and were not checked on the scans of the book.
 - Manuscript images: Nationaal Archief, **CC0**. The site lead is inv. 401, scan 108, right page.
 
 No edition was found; the letters are not in DECODE.

@@ -49,7 +49,7 @@ The originals are in the Fondo Álvaro Obregón of the Fideicomiso Archivos Plut
 
 ## Transcription doubts
 
-- 31 (5511, run 1, sign 45, formerly 3?) — read: 31 (COEN/31 = s, *progresistas*); checked: image, decode; human visual check on UNM 3291 p. 18 (16 Dec 2026, same-sheet control 31 at r1.131 passed) and internal visual check, decode, sibling witness (UNM 3291 p. 11); other signs were not human-checked.
+- 31 (5511, run 1, sign 45, formerly 3?) — read: 31 (COEN/31 = s, *progresistas*); checked: image, decode; human visual check on UNM 3291 p. 18 (16 Dec 2026, same-sheet control 31 at r1.131 passed) and internal visual check, decode, sibling witness (UNM 3291 p. 11); other signs were not human-checked. A second AI reader (1 Jan 2027, PR #6005) sees 1 and 5 typed one over the other and would keep 3?. If that doubt is counted, *progresistas* is a hole and the count is 33 of 35 (94.3%); the state does not change.
 
 ## Prior-art search
 
@@ -68,3 +68,21 @@ The control scripts need NumPy and the three Project Gutenberg files listed in [
 ## Credit and AI disclosure
 
 Readings, translations and transcriptions by Craig Vander Galien, made with AI tools under his direction: OpenAI Codex (sign transcription, key fitting, readings and translations), Anthropic Claude (checks against the images, the regrouping by key, the hole counts). Responsibility for the readings rests with Craig Vander Galien.
+
+## Independent verification (1 January 2027)
+
+(Maintainers' note, 1 Jan 2027: this section is the contributor's account. The blind copy itself was not submitted, so the comparison cannot be repeated from the folder. The transcription and the comparison were made by an AI model. The comparison was made with an older copy of this folder. Since 24 December 2026 sign 45 stands as 31, after a visual check by a person on 16 December, and the count is 34 of 35 words with 1 hole; the 3?, the 33 of 35 and the statistics below are those of the older copy. His remark that 1 and 5 are typed over each other there is kept under Transcription doubts. The scan was not opened in the review.)
+
+Independent blind verification by Jakub Frąckiewicz (`kubafracek`) with Gemini (Google Antigravity). This is an AI-assisted check under human direction; no blind human sign check (`sign_check`) or unaided human passage check (`human_check`) is claimed.
+
+- **Blind visual transcription (UNM item 3291, PDF p. 18):** Rendered at 300 DPI with PyMuPDF and transcribed strictly blind from the full page, cropped line strips, and 4x zoomed crops before opening any repository transcription, key, decryption, reading, or notes file. Token-for-token comparison against `telegrams/5511/transcription.txt` gave 216/216 exact matches with zero discrepancies (49 distinct known two-digit groups plus 1 unresolved overtype `3?` at position 45).
+- **4x zoom inspection of overtypes, slips, and corrections:**
+  - Position 45 (`3?` in `[progresi?tas|progresistas]`): second digit is a genuine overstrike (`1` and `5` superimposed, where `31` decodes to `s`), appropriately retained as `3?` and counted as a hole.
+  - Position 168 (`10` in `[procedimielto|procedimiento]`): cleanly printed `10` (`l`), confirming an original transmission or encoding slip rather than a transcription error.
+  - Position 174 (`14` at the start of line 11, `p` in `respecto`): slightly overtyped second digit whose primary legible glyph is `4` (`14`).
+  - Both entries in `telegrams/5511/corrections.tsv` (position 51: `17` in `Sinaloa`; position 65: `07` in `indiquen`) are crisp and unambiguous on the scan.
+- **Witness, key table, and frozen checksums:** Checked `telegrams/5511/witness.json` directly against PDF pp. 10 and 11; the first twelve groups after `Usted recordara que` on p. 11 (`14 43 16 17 47 31 18 53 12 68 96 11`, with contemporary pencil gloss `persistentem`) decode under COEN to `persistentem`, matching the clear opening line on p. 10. Verified all 100 entries of `key.tsv` algebraically against the COEN four-row table (`01–26`, `27–52`, `53–78`, `79–00` with `00` = `i`), reproduced the full 216-character literal string in `telegrams/5511/decryption.tsv`, and confirmed all four SHA-256 digests in `telegrams/5511/frozen/SHA256SUMS` (LF-normalized).
+- **Replay and statistical validation:**
+  - `docs/_replay.py villarreal1920 --check`: 35 cipher words, 33 exact (94.3%), 2 marked holes, 0 unmarked; 215 decoded units, 214 exact (99.5%), 1 open code (`3?`); result: reproduces.
+  - `docs/_validate.py villarreal1920`: 215 tokens (1 unread), 49 types, `es-modern` score -2.139 (claimed -2.139, polyphony 0.0); random keys mean -5.798 (sd 0.468, max -4.545, z 7.8, p 0.005, n=200); shuffled refit mean -2.844 (sd 0.092, max -2.696, z 7.7, p 0.1429, n=6); annealer power -2.299; verdict: pass.
+

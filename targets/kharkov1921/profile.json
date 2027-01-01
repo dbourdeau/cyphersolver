@@ -51,7 +51,7 @@
         "partial": true,
         "source": "On the second partial reception (PDF p. 119), the Polish Cipher Bureau solved in pencil only the 28-group four-figure address header ('нач оперупр шта к в о копия ком кор 1 , нач дивам 1 чер. каз. и 4 5 стрелк.'); the 219-group six-figure body carries no gloss on either copy."
       },
-      "read": "not read",
+      "read": "read in part",
       "date": "1921-11-12",
       "year": 1921,
       "shelfmark": "Warsaw, CAW-WBH, Oddział II NDWP, I.301.8.657, part 1, PDF pp. 117-118 (folios 114-115, Lwów no. 581, Kprl. Szenajch), with partial second reception on PDF pp. 119-120 (folios 116-117, 2nd Army Field Radio Station No. 28, no. 991, Plut. Andrejewski)",
@@ -127,7 +127,7 @@
       "date": "1921-11-15",
       "year": 1921,
       "shelfmark": "Warsaw, CAW-WBH, Oddział II NDWP, I.301.8.657, part 1, PDF pp. 43-44 (folios 42-43, XIV/460, no. 1100/cb)",
-      "route": "RAK (Kiev) to HG, no. 1100/cb (relaying 24th Rifle Division operational summary no. 1676/op); received by Polish monitoring station (Sierż. Herbst / Plut. J. Kubicki, 15 November 1921)",
+      "route": "RAK (Kiev) to HG, no. 1100/cb (relaying 24th Rifle Division operational summary no. [?]676/op); received by Polish monitoring station (Sierż. Herbst / Plut. J. Kubicki, 15 November 1921)",
       "places": {
         "from": "Kiev",
         "to": "unknown"
@@ -198,9 +198,9 @@
       "Python, Pillow",
       "replay.py, controls.py, ru_validate.py"
     ],
-    "sessions": 4,
+    "sessions": 5,
     "first_date": "2026-12-29",
-    "last_date": "2026-12-30"
+    "last_date": "2027-01-01"
   },
   "solution": [
     {
@@ -250,7 +250,18 @@
       "what": "Fetched NARA M316 roll 47 frames 0185-0191, read them blind twice across all carbon impressions before collation, collated group by group with Polish CAW 657/1 receptions (collation.tsv: 597 groups for 9594, 101 for 9593), recomputed strict counts on Polish-alone, American-alone, and collated bases, re-examined weak rows (61 and 04 newly fixed; 35, ф, щ still weak), adopted and credited George Lasry's 9593 signature division, and verified zero American copies of 657_1_p117 or 10644 across all 2,880 frames of M316 rolls 46-47.",
       "result": "worked"
     },
-    {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class stays read in part. No word was read or counted again.", "result": "partial"}
+    {
+      "date": "2027-01-01",
+      "kind": "verification",
+      "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class stays read in part. No word was read or counted again.",
+      "result": "partial"
+    },
+    {
+      "date": "2027-01-01",
+      "kind": "verification",
+      "what": "Thirteen damaged stretches of 657_1_p117 and 10644 restored by Tarruck Wheeler (issue #5974), each by one to four changed figures, decoded again with own code: all come out as proposed. Six words of 657_1_p117 stand on the figures of its two sheets taken together and are counted (50 of 97 to 56 of 96, read in part); the others stay holes. 10644 stays at 10 of 38. Report no. [3]649, not 1649; the night of the 9th, not the 7th or 8th; полка стоящим, not настоящим; Бубновка, not атаманов.",
+      "result": "partial"
+    }
   ],
   "outcome": {
     "class": "read in part",
@@ -268,10 +279,10 @@
       "catalogue correction"
     ],
     "provenance": "contributed",
-    "fraction_read": 0.773649,
+    "fraction_read": 0.727041,
     "fraction_read_method": "measured",
     "fraction_read_unit": "words",
-    "fraction_read_source": "words.tsv and replay.py count 229 strict exact words out of 296 (67 holes, 77.36%) across the two collated telegrams above 60%: 9594 (198/253 = 78.26%; Polish alone 93/136 = 68.38%, American alone 180/253 = 71.15% blind / 183/253 = 72.33% 3x-zoom; fuller than Lasry's 183/227 in one passage and several words) and 9593 (31/43 = 72.09%; Polish alone 15/28 = 53.57%, American alone 28/43 = 65.12%; not fuller than Lasry's ~32 clean words, adding the Polish reception only). Polish-only companions 657_1_p117 (50/97 = 51.55%) and 10644 (10/38 = 26.32%) remain decoded, not read and are excluded from the reading total.",
+    "fraction_read_source": "words.tsv and replay.py count 285 strict exact words of 392 (107 holes, 72.70%) in three telegrams: 9594 (198/253 = 78.26%), 657_1_p117 (56/96 = 58.33%, with the figures of its two Polish sheets; 50/97 with the first alone) and 9593 (31/43 = 72.09%). 10644 (10/38 = 26.32%) is decoded, not read, and not counted. Until 1 Jan 2027 657_1_p117 was left out (229 of 296 = 77.36%). For 9594 and 9593 by sheet: 9594 (198/253 = 78.26%; Polish alone 93/136 = 68.38%, American alone 180/253 = 71.15% blind / 183/253 = 72.33% 3x-zoom; fuller than Lasry's 183/227 in one passage and several words) and 9593 (31/43 = 72.09%; Polish alone 15/28 = 53.57%, American alone 28/43 = 65.12%; not fuller than Lasry's ~32 clean words, adding the Polish reception only).",
     "gaps": [
       {
         "item": "Catalogue 9594 (collated, 55 holes) and catalogue 9593 (collated, 12 holes) damaged by reception dropouts, typed dots, 3+3 splits, duplicated line, or shared wireless/encipherment slips",
@@ -284,9 +295,9 @@
         "detail": "One word whose sharp identical figures on both receptions decode to Княжев (~35 versts north of Lugansk), kept uncounted pending a period 3-verst military-topographic sheet."
       },
       {
-        "item": "Polish-only companions 657_1_p117 (50/97) and catalogue 10644 (10/38) below the 60% read floor",
+        "item": "Polish-only companions 657_1_p117 (56/96, 40 holes) and catalogue 10644 (10/38, 28 holes)",
         "blocker": "illegible",
-        "detail": "Heavy radio interference (QRM) and damaged groups keep both under 60% (decoded, not read); exhaustive check of all 2,880 frames of NARA M316 rolls 46-47 found zero American copies."
+        "detail": "Heavy radio interference (QRM) and damaged groups; most holes need a figure that stands on no sheet (words.tsv). An exhaustive check of all 2,880 frames of NARA M316 rolls 46-47 found no American copy."
       },
       {
         "item": "Weak row marker 35 (row 13) and weak alphabet places ф (place 19) and щ (place 24)",
@@ -384,11 +395,26 @@
         "role": "transcription",
         "date": "2026-12-30",
         "note": "Polish reception of 9594 and 9593 from CAW-WBH I.301.8.657/1 collated with blind readings of NARA RG 59 M316 roll 47 frames 0185-0191 (fuller collated text of 9594; Polish reception only added for 9593), independent 19-row key verification on the Polish training two-thirds, and decoding of Polish-only companions 657_1_p117 and 10644."
+      },
+      {
+        "who": "tarruckwheeler",
+        "role": "verification",
+        "date": "2027-01-01",
+        "source": "https://github.com/dbourdeau/cyphersolver/issues/5974",
+        "covers": "657_1_p117 and 10644, damaged stretches",
+        "note": "With Claude (Anthropic): 13 damaged stretches restored, two figures of the second sheet pointed out (полка стоящим, четырнадцатаго), three statements of the notes corrected. CC BY 4.0."
       }
     ],
     "texts": [
       {
-        "doc": "9594", "reading_review": {"grade": "B", "by": "PR review of #5469 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-30", "note": "The whole text was read: a report on the fight against the bands of Ivanov, Pogorelov and Fedorov, November 1921. Clear Russian throughout; 198 of 253 words exact. George Lasry read it before from the American sheets."},
+        "doc": "9594",
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #5469 (AI agent, for the maintainers); not a person",
+          "reader_kind": "model",
+          "date": "2026-12-30",
+          "note": "The whole text was read: a report on the fight against the bands of Ivanov, Pogorelov and Fedorov, November 1921. Clear Russian throughout; 198 of 253 words exact. George Lasry read it before from the American sheets."
+        },
         "label": "Catalogue 9594 (collated A+B) · CAW I.301.8.657/1 pp. 47-50 & NARA M316 r47 f0185-0190 (cat. 12703/12704) · 1921-11-13/14",
         "state": "read",
         "transcription": "texts/9594/transcription.txt",
@@ -405,21 +431,35 @@
       {
         "doc": "657_1_p117",
         "label": "RAK no. 774/795 (attached to 9594) · CAW I.301.8.657/1 PDF pp. 117-118 (witness pp. 119-120) · 1921-11-12",
-        "state": "decoded, not read",
+        "state": "read in part",
         "transcription": "texts/657_1_p117/transcription.txt",
-        "decryption": "texts/657_1_p117/decryption.txt",
+        "decryption": "texts/657_1_p117/decryption_both_copies.txt",
         "reading": "texts/657_1_p117/reading.md",
         "translation": "texts/657_1_p117/translation_en.md",
         "clear_markup": "⟨⟩",
         "language": "ru",
-        "cipher_words": 97,
-        "holes": 47,
-        "read_share": 0.515464,
-        "summary": "24th Rifle Division operational summary as of 21:00 (citing report no. 1649/op) addressed to Kharkov Military District Staff: no reports from the 70th and 71st Brigades for lack of communications; in the 72nd Brigade sector, capture of a bandit ringleader at a village assembly in Bubnovka (4-7 versts north-east of Ladyzhino).",
-        "note": "Under 60% strict exact words (50 of 97); marked decoded, not read and excluded from the reading total."
+        "cipher_words": 96,
+        "holes": 40,
+        "read_share": 0.583333,
+        "summary": "Operational summary of the staff of the 24th Rifle Division as of 21:00, to the staff of the Kharkov Military District: no reports from the 70th and 71st Brigades for lack of communications; the sector of the 72nd Brigade quiet; a platoon of the [?2]14th Regiment took the leader of a band at a village meeting in Bubnovka (4 to 7 versts north-east of Ladyzhino). The band had robbed [?peasants] on the night of the [?9th] of November (report no. [?3]649/op). [?] marks what is restored with a changed figure. The end is lost.",
+        "note": "56 of 96 words exact with the figures of both Polish sheets (texts/657_1_p117/collation.tsv; six words need the second), 50 of 97 with the first alone. Restored words with a changed figure stand in brackets and are not counted.",
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #5974 (AI agent, for the maintainers); not a person",
+          "reader_kind": "model",
+          "date": "2027-01-01",
+          "note": "Read in Russian with the restorations of issue #5974 in brackets: the report can be followed from the quiet sector to the arrest, the robbery and the report number; the end is lost. 56 of 96 words when the figures of the second sheet are used (50 of 97 from the first sheet alone)."
+        }
       },
       {
-        "doc": "9593", "reading_review": {"grade": "B", "by": "PR review of #5469 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-30", "note": "The whole text was read: the wire is damaged, send the reports by radio, why did yesterday's not come. Clear sense; 31 of 43 words exact. A script written for this review gives the same letters. George Lasry read it before."},
+        "doc": "9593",
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #5469 (AI agent, for the maintainers); not a person",
+          "reader_kind": "model",
+          "date": "2026-12-30",
+          "note": "The whole text was read: the wire is damaged, send the reports by radio, why did yesterday's not come. Clear sense; 31 of 43 words exact. A script written for this review gives the same letters. George Lasry read it before."
+        },
         "label": "Catalogue 9593 (collated A+B) · CAW I.301.8.657/1 pp. 46-47 & NARA M316 r47 f0191 · 1921-11-12/13",
         "state": "read in part",
         "transcription": "texts/9593/transcription.txt",
@@ -446,8 +486,8 @@
         "cipher_words": 38,
         "holes": 28,
         "read_share": 0.263158,
-        "summary": "Kiev relay (no. 1100/cb, 15 November 1921) of 24th Rifle Division operational summary no. 1676/op: no reports received from the 70th and 71st Brigades; positions of the 72nd Brigade quiet.",
-        "note": "Under 60% strict exact words (10 of 38); marked decoded, not read and excluded from the reading total."
+        "summary": "Kiev relay (no. 1100/cb, 15 November 1921) of 24th Rifle Division operational summary no. [?]676/op (the thousands figure is lost): no reports received from the 70th and 71st Brigades; positions of the 72nd Brigade quiet.",
+        "note": "10 of 38 words exact, under 40%: decoded, not read, and not counted. Two stretches restored with changed figures (issue #5974) stand in brackets."
       }
     ]
   }

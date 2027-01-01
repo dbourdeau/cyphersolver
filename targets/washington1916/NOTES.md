@@ -101,6 +101,23 @@ python3 targets/washington1916/counts.py
 sha256sum -c targets/washington1916/SHA256SUMS.txt
 ```
 
+## Independent verification (1 January 2027)
+
+(Maintainers' note, 1 Jan 2027: this section is the contributor's account. The blind copy itself was not submitted, so the comparison cannot be repeated from the folder. The transcription and the comparison were made by an AI model. In the review the scripts gave the figures below. The scan was not opened in the review.)
+
+Independent verification performed by Jakub Frąckiewicz (`kubafracek`) with Gemini (Google Antigravity). This is an AI-assisted visual and computational check, not a human sign check; no person has independently audited the signs against the scan.
+
+- **Blind transcription:** The primary facsimile (UNM FAPECFT item 502, PDF p. 48) was downloaded directly and rendered at 300 DPI and 600 DPI with PyMuPDF. Line strips of both cipher passages were transcribed blind before opening any repository transcription, key, reading, or notes. Token-for-token comparison against `transcription_5663.txt` gave an exact 95/95 match across all 19 five-letter groups (16 distinct letters, 0 discrepancies).
+- **Zoomed visual checks (600 DPI):**
+  - The mark after `DXWPM` on the second cipher line is a hyphen followed by a heavily overstruck character (likely a cancelled `Q`), sitting outside the five-letter grouping and properly excluded from the transcription.
+  - Both `b`-for-`d` anomalies (`QBPQB` → literal `eatea` for `este a(sunto)` and `PJBJO` → literal `tiaim` for `(importan)tísimo`) are unambiguously typed as capital `B` on the sheet, distinct from `D` (as in `QDJOT`), confirming they are original transmission or typing slips rather than transcription errors.
+  - The header (`C. Juárez, mayo 5 de 1916.`, `Clave Agencia confidencial Washington. Viernes.-`, matching Friday 5 May 1916), interspersed clear text, and bottom-margin truncation at `BDBRP` (`asact`, unsigned) match the scan.
+- **Key, integrity, and automated checks:** `keys/washington.json` was verified as a 24-letter reciprocal substitution (12 pairs; 4 pairs `c↔r`, `d↔s`, `m↔o`, `p↔t` attested in both directions in the ciphertext, 8 pairs attested in one direction with reciprocal closure, V and Y unattested). All 11 files listed in `SHA256SUMS.txt` match their recorded SHA-256 digests (LF-normalized). Re-running the repository scripts confirmed:
+  - `targets/washington1916/counts.py`: 13 of 16 cipher words, 3 holes (81.2%), ok.
+  - `targets/washington1916/replay.py --check`: `decryption_5663.txt` and `validation.tsv` match.
+  - `docs/_replay.py washington1916 --check`: 93/95 units exact (97.9%), 14/16 words exact (87.5%), 2 marked differences, 0 unmarked (`reproduces`).
+  - `docs/_validate.py washington1916`: `pass` (95 tokens, 16 types, `es-modern` score −2.101 per letter; random keys mean −5.889, z 6.8, p 0.005; shuffled refit mean −3.440, max −3.286, z 9.6; annealer power −2.101).
+
 ## Credit and AI disclosure
 
 Key recovery, transcription, decryption, reading and translation: akmathes (Allen Matheson), PR #1893 and issue #1885,

@@ -1,4 +1,4 @@
-# Siena, Concistoro 2308 fasc. 2 no. 14 (DECODE R4802): Sienese envoys to the Priori, before 1429
+# Siena, Concistoro 2308 fasc. 2 no. 14 (DECODE R4802): Sienese envoys to the Priori, before 1439
 
 Status: in progress (not read: L01-L26 decoded, not read, verify v8 23 Oct 2026). Earlier: key recovered from the ciphertext alone; 876 of 1,495 cipher tokens (58.6%) in words read as sense, 29.2% more in doubtful words.
 
@@ -55,8 +55,11 @@ potentibus dominis Prioribus [et] Capitaneo Civitatis Senarum", 23 full lines + 
   doubtful, 161 (10.8%) unread, 22 (1.5%) code signs and numerals (<7H> x4, <Z7> x2, (420) x2, 10).
 - **Date.** Not in the text read. Carlo Malatesta of Rimini (1368-1429) is alive; Siena and "tuta Toscana" are to join
   "tre potentie" in open war with <Z7>. Candidates: the Ladislaus war 1409-14 or the Visconti war 1423-24. Either way
-  c. 1409-29, at or before Meister's 1421 for no. 1: a candidate for the project's oldest-cipher record only if the date
-  can be fixed.
+  c. 1409-29 if he is the lord of Rimini, at or before Meister's 1421 for no. 1: a candidate for the project's oldest-cipher record only if the date
+  can be fixed. **Which Carlo is not stated** (Mikael Hammarlind, issue #6010, 1 January 2027): Carlo Malatesta of Pesaro
+  died on 14 November 1438 (Dizionario Biografico degli Italiani, Treccani, opened 1 January 2027), so the safe limit is
+  the end of 1438. Places to look for the date and the writers, named by him from the inventory and not opened here:
+  Concistoro 2406, 2407 and 2410-2412.
 
 ## Validation
 

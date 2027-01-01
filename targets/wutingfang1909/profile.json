@@ -82,10 +82,11 @@
   "models": [
    "Sol high (first transcription, lookup and contextual comparison)",
    "OpenAI GPT-6.2 Sol high (independent blind visual reading of the two disputed groups)",
-   "Sol high (independent complete-form cold transcription and lookup; separate contextual review)"
+   "Sol high (independent complete-form cold transcription and lookup; separate contextual review)",
+   "Gemini (Google Antigravity)"
   ],
   "first_date": "2026-12-12",
-  "last_date": "2026-12-12"
+  "last_date": "2027-01-01"
  },
  "solution": [
   {
@@ -105,7 +106,8 @@
    "kind": "verification",
    "what": "The receiving docket duplicates positions 4–17 as Han characters. The Rockhill invitation, Ministry instruction and follow-up identify the Philippine Islands Medical Association meeting in Manila. The independent cold replay agrees on all 19 characters. Printed table checks corroborate 5002 and 6230.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Independent blind verification by Jakub Frąckiewicz (kubafracek) with Gemini (Google Antigravity), AI-assisted without separate human sign check. Blind transcription from 2x/4x crops of Wikimedia PDF p. 44 (SHA-256 78e411a9aaef4b65d67e7c25edb95e05f3bfd2debd156dc824d1fb412be92683) matched all 16 five-digit groups (80/80 digits, 0 discrepancies), including 19318 and 73255. Independently confirmed all 19 codes against Unicode Unihan 18.0.0 kTaiwanTelegraph, local replay.py --check (19 characters exact, 4 padding zeroes excluded), and PDF pp. 40–43 context including the 14-character docket match.", "result": "worked"}
  ],
  "outcome": {
   "class": "read",
@@ -122,7 +124,8 @@
   "first_break": false,
   "verification": [
    "historical consistency",
-   "contemporary decipherment"
+   "contemporary decipherment",
+   "independent verification"
   ],
   "provenance": "contributed",
   "credits": [
@@ -150,7 +153,8 @@
     "role": "key or decipherment used",
     "note": "An unnamed Qing official recorded the fourteen-character assignment and noted the attached period translation.",
     "source": "https://upload.wikimedia.org/wikipedia/commons/9/9b/SSID-12447211_%E6%99%9A%E6%B8%85%E5%9C%8B%E9%9A%9B%E6%9C%83%E8%AD%B0%E6%AA%94%E6%A1%88_7_part_08.pdf#page=43"
-   }
+   },
+   {"who": "kubafracek", "role": "verification", "date": "2027-01-01", "source": "https://github.com/dbourdeau/cyphersolver/pull/5986", "note": "Blind transcription of the 16 groups on PDF p. 44 and check of the 19 code values (Gemini, Google Antigravity); as reported, the blind copy is not in the repository. No person checked the signs."}
   ],
   "gaps": [
    {

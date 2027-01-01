@@ -155,6 +155,7 @@ Anthropic API). The decryption re-made from key and transcription with `dudout/d
 ## Remaining gaps
 
 - R1128, faded right half of lines 1-8 (about 104 words, estimate) - blocker: needs-physical-access; traces only on the DECODE, Vestigia and new ASMo photographs; needs a UV or raking-light photograph of the original
+- R1128, two cells to look at on a better image: L02:20 and L03:13, *q* or *7* - blocker: illegible; named by Mikael Hammarlind (issue #6011, 1 January 2027)
 - R1128, readable left part: 14 unresolved and 10 probable or restored words - blocker: not-attempted; syllables that make no word under K08, trained on the 1882 sibling decipherments and not held-out-tested; cells &/q, 9r/q and a/7 never or weakly seen in training. Next: apply the archivists' key sheet (Cifrario b. 8 fasc. 4, newly photographed at ASMo) as a whole; only one cell is used so far. Earlier gap (before 3 Dec 2026): R1128 unread, "left-open", key rebuildable from R1131/R1132 against 5b/6b; Brackx's column-shift diagnosis (issue #121) was taken into Brice Dudout's re-transcription C10
 
 ## Escalation
@@ -165,6 +166,12 @@ Anthropic API). The decryption re-made from key and transcription with `dudout/d
 - [x] print: ASMo inventory; nothing printed for R1128 (the letter); for the key, Cremonini 2017 figs. 17.1-17.3 (low resolution) and Somogyi, Kéziratos szöveg(re)produkció p. 237 (system described; reported by Brackx, not checked)
 - [x] key-rebuild: seeded EM on R1133/7c (one letter per column) and R1130/4c (syllabary); factorised syllabary rebuild (failed); 3 Dec 2026: Brice Dudout's K08 syllabary by EM on the 1882 decipherments of R1129-R1134 (works in part, `dudout/`)
 - [x] retry: R1128 decoded with every 1519 table (2 Oct 2026); nothing reads. Still open as work: the key from R1131/R1132 against 5b/6b
+
+## 1 Jan 2027: the printed key sheet against K08 (Mikael Hammarlind, issue #6011)
+
+His comparison, not repeated here: 17 values of the sheet printed in Cremonini 2017 agree with K08 at 45 places of R1128, and
+30 values from a sister letter at 115 places. K08 was in view while the values were lined up, so this is not an independent
+test. The transcription and the state of the reading do not change.
 
 ## 28 Oct 2026: Brackx's gist (issue #121), taken in
 

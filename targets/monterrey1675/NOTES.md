@@ -1,6 +1,14 @@
-# monterrey1675: the Count of Monterrey to the Duke of Villahermosa, Madrid 1675 (BNE Mss/2408, Mss/2410 and Mss/2414, lead 3982)
+# monterrey1675: the Count of Monterrey to the Duke of Villahermosa, Spain 1675-1676 (BNE Mss/2408, Mss/2410, Mss/2413 and Mss/2414, lead 3982)
 
-Status (26 Dec 2026): **read in part; 766 of 831 cipher words (0.922), not at the 95% bar.** The three letters with no translation were
+Status (1 Jan 2027): **read in part.** By the bar of 1 January 2027 (75% of the words) every letter that is counted is read:
+- the three letters of 1675 with no translation, **767 of 831 words (0.923)**: 14 Aug 290/317, 3 Jul 246/261, 17 Jul 231/253. Key v6 alone gives 766; the new word is "noticias" (14 Aug), from 150 = noticia;
+- two letters of 1676 that have a translation of the time and were not used to build the key, **369 of 444 words (0.831)**: 18 Nov 137/153, 6 Apr 232/291. Key v6 alone gives 131 and 225. See `## Two letters of 1676`.
+
+Together 1,136 of 1,275 words (0.891).
+
+The class stays "read in part" because the letters of 10 Apr and 23 Oct 1675 are kept here only as mechanical decodes. They have a translation of the time and are not counted.
+
+Status of 26 Dec 2026, as written then: **read in part; 766 of 831 cipher words (0.922), not at the 95% bar.** The three letters with no translation were
 transcribed again and judged word by word against key v6, from the image alone: 14 Aug 289/317, 3 Jul 246/261 (0.943), 17 Jul 231/253
 (`python3 -I scripts/count_keyv6.py`). It was 629 of 809. One of the 766 words, "bien" (17 Jul), uses a value known only from the sense of these letters.
 At the binding ten more words have one figure of a cut group left, and only one value fits; five more words have a sign on
@@ -160,6 +168,7 @@ M1-M4 are below the README example's 0.85; M10 is above it.
 ## Who read what
 
 - **Follow-up of 26 Dec 2026:** Andrew Beling, with AI agents: three blind readers, one lead who made key v6 and the readings, one checker of the reading, and one agent that checked the finished folder. The key still rests on the translations made at the time and bound in the same volumes.
+- **The two letters of 1676.** Carlos Ortega (coforfe), with an AI model: copies of the cipher and of the translations, the held-out test, the new values, the reading (issue #5971, 1 Jan 2027). The translators of the time made the clear texts. The count, the line by line check and the English here are ours.
 - **Lead.** Brice Dudout found lead 2253 (4 Nov 2026, issue #254); this system is lead 3982.
 - **Translators of the time.** The translations made for the Duke of Villahermosa of 24 Apr, 25 Sep and 20 Nov 1675. Every word of those three letters rests on them, not on our key.
 - **The three counted bare letters (14 Aug, 3 Jul, 17 Jul 1675).** No translation seen; every counted word rests on key v5, judged word by word (`scripts/count_keyv5.py`). 14 Aug: blind readers A and B (3 Dec); 3 and 17 Jul: blind reader Y and the lead (20 Dec); reader disputes given a fresh third call by blind reader T (21 Dec). Read and translated by AI lead agents (3-22 Dec); the counts rerun by an AI agent that did not build them (22 Dec, `## Checks`).
@@ -251,13 +260,48 @@ sentence. `scripts/cut_groups.py` lists all the codes for each place, and the pl
 as captain general of the artillery of Spain; the French in the citadel of Liège. There is nothing to decipher on it. The cipher of that
 letter is on f. 139v (held-out tests M3 and M4).
 
+## Two letters of 1676
+
+Added 1 January 2027 from issue #5971 (Carlos Ortega, coforfe, with an AI model; repository https://github.com/coforfe/cartas-monterrey-1676, text and data CC BY 4.0).
+
+| letter | cipher | translation of the time | Inventario VII, Mss/2413 |
+|---|---|---|---|
+| Salamanca, 6 April 1676 (`0406-1676`) | f. 147r-v (volume 6 images 153 R, 154 L) | f. 143r-v (images 149 R, 150 L) | no. 40 |
+| Loeches, 18 November 1676 (`1118-1676`) | f. 252r-v (images 257 R, 258 L) | f. 248r (image 253 R) | no. 70, translation no. 68 |
+
+Both are in the cipher of this folder, and neither was used to build a key. So they are the held-out test that key v6 lacked.
+
+**His test.** The rule was written first (`verification/PROTOCOL_mss2413_coforfe.md`): at least 0.80 of the letters of the translation in order, and more than any of 200
+shuffled keys. 18 Nov: 0.826 on the copy made before he read the translation, 0.835 after four corrections; best shuffled key 0.335. 6 Apr: 0.864 against 0.344. Both
+passed. One caveat, which he states: about ten lines of the translation of 6 April were seen by chance before the cipher was copied. We did not run his program or repeat the shuffled keys.
+
+**Our count** (`python replay.py`, own code): a word counts only when its groups spell it exactly. A group marked ? in the copy (doubtful, or cut by the binding) gives nothing.
+
+| letter | words | key v6 unchanged | with the new values | with the ? groups taken as copied |
+|---|---|---|---|---|
+| 18 Nov 1676 | 153 | 131 (85.6%) | 137 (89.5%) | 138 |
+| 6 Apr 1676 | 291 | 225 (77.3%) | 232 (79.7%) | 243 |
+
+The second figure of 18 Nov also uses four signs that he looked at again (le, del, and como twice: `transcription/mss2413_1676/corrections.tsv`). The last column is not the headline.
+The pull request review had counted 138 and 236 with another word division.
+
+**New values** (`verification/key_v7_additions.tsv`): bez continua (two places, in both letters); 150 noticia, 111 Francia, 113 frances, 214 despues, 207 auiso, dum imperio, gi chi (one
+place each). 150 = noticia also fits the letter of 14 August 1675, "las noticias mas uecinas", where this folder had guessed it. Key v6 stays the tested key and is not changed.
+Two values are not used: **ga = cha** is doubtful, because in the letter of 3 July 1675 (235R l13) ga stands in "cierra una [...] que", where cha does not fit; and the
+joined sign 3+ as a null.
+
+**What they say.** In April, from Salamanca, Monterrey regrets that nobody in Madrid listens to Villahermosa while France prepares for the next campaign. He mistrusts the haste of the French to send
+plenipotentiaries to the congress, and says that Madrid walks "with feet of lead". In November, from Loeches, he writes of the "lethargy" of the court and stops his ears in his retreat.
+
+**Not checked.** The scans were not opened in the review. Each letter has one reader, an AI model. No person has checked them.
+
 ## Escalation
 
-- [x] siblings: lead 3982's marginal clear of 8 May 1675 (Mss/2408 f. 139v) used as held-out M3/M4 (6 Dec). The volumes hold more translated Monterrey letters (Mss/2410 no. 73 was used as M2; Mss/2411-2414 hold others, by the Inventario). Later done: 31 Jul 1675 (M5/M6), 10 Apr 1675 (key v5) and 23 Oct 1675 (M9/M10) aligned or tested (20-21 Dec); the 1676-1677 Monterrey letters checked so far use an all-number cipher, a different system. The start of the 8 May letter, f. 139r, is all in clear (26 Dec).
+- [x] siblings: lead 3982's marginal clear of 8 May 1675 (Mss/2408 f. 139v) used as held-out M3/M4 (6 Dec). The volumes hold more translated Monterrey letters (Mss/2410 no. 73 was used as M2; Mss/2411-2414 hold others, by the Inventario). Later done: 31 Jul 1675 (M5/M6), 10 Apr 1675 (key v5) and 23 Oct 1675 (M9/M10) aligned or tested (20-21 Dec); the 1676 Monterrey letters seen in Mss/2411 and Mss/2412 use an all-number cipher, a different system, but two of 1676 in Mss/2413 are in this cipher (1 Jan 2027, `## Two letters of 1676`). The start of the 8 May letter, f. 139r, is all in clear (26 Dec).
 - [x] clear-pages: the 14 Aug letter has none on the pages held.
 - [x] known-keys: none found; the 1674 Monterrey key does not fit (40-47% of groups outside it).
 - [x] print: no edition of this correspondence found (lead 2253 prior-art search, 6 Nov 2026; not repeated).
-- [x] key-rebuild: key v2 from two letters, then keys v3-v5 (6-20 Dec), each tested on a further translated letter (M3-M10). Key v6 (26 Dec) is key v5 with longer code words, the vowel signs and the repeat sign, from a new alignment of the same letters; it is counted. No unused letter with a translation is left for a held-out test; on the 23 Oct letter, seen before, it scores 0.905 against 0.851 for key v5.
+- [x] key-rebuild: key v2 from two letters, then keys v3-v5 (6-20 Dec), each tested on a further translated letter (M3-M10). Key v6 (26 Dec) is key v5 with longer code words, the vowel signs and the repeat sign, from a new alignment of the same letters; it is counted. On the 23 Oct letter, seen before, it scores 0.905 against 0.851 for key v5. Corrected 1 Jan 2027: this list said that no unused letter with a translation was left. Two were, in Mss/2413, and Carlos Ortega tested key v6 on them (0.835 and 0.864).
 - [x] retry: the bare letters of 11 Sep and 9 Oct 1675 read with key v2 (6 Dec). Key v3 now exists (frozen 6 Dec); with it 640 of the 14 Aug letter's 671 groups have a value (key v2: 621), 614 of 652 for 11 Sep (601) and 458 of 494 for 9 Oct (443). Later: 11 Sep and 9 Oct read from the copies of the time; 14 Aug, 3 Jul and 17 Jul judged against key v5 (22 Dec), then transcribed again and read with key v6 (26 Dec).
 
 ## Follow-up of 21 Dec 2026: fresh third calls on reader disputes
@@ -269,14 +313,17 @@ the reading the word was built from, the word is now plain (`reading/third_calls
 17 Jul 3). Recount (`scripts/count_all.py`): **1,113 strict words of 1,289 (0.863)**, key share 639/810 (0.789); was 1,096
 (0.850). Eleven of the 14 Aug places got a call that matched neither reading and stay open. No agent other than the one that
 applied them has checked these changes. No new held-out pair of this system was found: the Monterrey letters of 1676 seen in
-Mss/2411 (images 170-171, 473-474) and Mss/2412 (images 346-350) are in an all-number cipher, not the 1675 system.
+Mss/2411 (images 170-171, 473-474) and Mss/2412 (images 346-350) are in an all-number cipher, not the 1675 system. (1 Jan 2027: this is true only of those letters. Two letters of 1676 in Mss/2413 are in the 1675 system and have translations; see `## Two letters of 1676`.)
 
 ## Remaining gaps
 
-65 of the 831 words of the three letters are holes (14 Aug 28, 3 Jul 15, 17 Jul 22).
+64 of the 831 words of the three letters of 1675 are holes (14 Aug 27, 3 Jul 15, 17 Jul 22), and 75 of the 444 words of the two letters of 1676 (18 Nov 16, 6 Apr 59).
+
+- the two letters of 1676: most holes are line ends in the binding of f. 147v and f. 252v, and words under the library's watermark in the image that was seen (f. 252r, last line) - blocker: needs-physical-access; the volume, or images taken with the binding opened. `reading/words_1676.tsv` lists every hole.
+- ga = cha (6 Apr 1676, "desdichas"), the joined sign 3+ and code 304 - blocker: no-key-material; one or two places each. A further letter with a translation would settle them.
 
 - 36 words cut by the binding at the line ends (14 Aug 17, 3 Jul 6, 17 Jul 13) - blocker: needs-physical-access; the volumes, or images taken with the binding opened, would settle them. For ten of them one figure is left and only one value fits (`scripts/cut_groups.py`).
-- five codes with no value: 144, 121 (3 Jul), 115, 392 (17 Jul), 150 (14 Aug) - blocker: no-key-material; they stand in no translated letter. A key sheet or another letter of 1675 in this cipher with its translation would settle them; none is listed in the Inventario, and the later Monterrey letters seen use an all-number cipher.
+- four codes with no value: 144, 121 (3 Jul), 115, 392 (17 Jul) - blocker: no-key-material; they stand in no translated letter, the two of 1676 included. A key sheet or another letter in this cipher with its translation would settle them. The fifth of this list, 150 (14 Aug), is noticia since 1 Jan 2027.
 - five words with one sign on which both readers wavered between two shapes: "podiamos", "desnudo" and "u-" (14 Aug), "vencido" (3 Jul), "lo" (17 Jul) - blocker: needs-physical-access; a sharper image or the volumes would settle them. All five are in the second figure.
 - `mu` in "rehusar" (17 Jul, 260L l12) - blocker: no-key-material; one translated place each for su and hu. A third place would settle it.
 - 18 words whose groups are legible or nearly so but do not spell the word the sentence wants, such as "medios" with 132 medio and no s, or 48 where 46 is wanted (3 Jul 6, 17 Jul 5, 14 Aug 7) - blocker: no-key-material; slips of the clerk or doubtful signs that only the sender's draft or a decipherment of the time would settle. None is known.
@@ -301,6 +348,15 @@ Integrated from PR #1217 (Andrew Beling) by Claude (AI agent) for Daniel Bourdea
   the bare letters of 11 Sep and 9 Oct 1675 are untried and have no outside blocker.
 
 ## Transcription doubts
+
+The letters of 1676 (one reader, 1 Jan 2027):
+
+- + / 1 (18 Nov, r01 and r10) - read: 1, the barred 1 of this hand; checked: image (by the contributor only), decode, transcription; "le", "del".
+- 50 / so (18 Nov, r09 and v07) - read: so; checked: image (by the contributor only), decode, transcription; "como" twice; the flag on the 5 tells them apart.
+- ga (6 Apr, v23) - read: ga, a hole; checked: image (by the contributor only), decode, transcription; "desdichas" wants cha, 3 July 1675 does not.
+- groups with ? in `transcription/mss2413_1676/` - read: as copied, holes; checked: image (by the contributor only), decode, transcription; most are line ends in the binding.
+
+The letters of 1675:
 
 Three places of 3 July that Brice Dudout asks about (issue #5313, 30 December 2026). He looked at each once, without the expected word; only one of his three control signs came out right, so his choices do not count, and nothing is changed. In this round we asked BNE Digital for the pages by script and it refused, so we did not look.
 
@@ -338,6 +394,7 @@ Three places of 3 July that Brice Dudout asks about (issue #5313, 30 December 20
 
 ## Files
 
+- Letters of 1676 (1 Jan 2027): `transcription/mss2413_1676/` (copies as sent, the earlier copy of 18 Nov, `corrections.tsv`), `witnesses/0406-1676.txt`, `1118-1676.txt`, `verification/key_v7_additions.tsv`, `PROTOCOL_mss2413_coforfe.md`, `decryption/*-1676_keyv6.txt`, `reading/*-1676_reading.md`, `reading/words_1676.tsv`, `translation/*-1676.md`, `replay.py`, `replay.tsv`, `replay.json`.
 - Follow-up of 26 Dec 2026: `transcription/reread_2026-12-26/` (blind readings, merge, corrections, prepared groups; its README explains each); `verification/key_v6.tsv`, `key_v6_evidence.tsv`, `RULE_reread.md`, `PREDICTION_1675_vowels.md` and their hashes; `key_build/v6/`; `reading/*_keyv6_reading.md`; `decryption/*_keyv6.txt`; `translation/0703.md`, `0717.md`, `0814.md`; `scripts/check_reread.sh`, `merge_reread.py`, `prepare_keyv6.py`, `build_key_v6.py`, `decode_keyv6.py`, `test_vowel_signs.py`, `count_keyv6.py`, `cut_groups.py`, `score_1023.py`.
 - Follow-up of 6 Dec 2026, M3/M4: `verification/heldout3_readings/` (the two readings of f. 139v, cipher and margin), `heldout_disputes_v3.tsv`, `heldout_decisions_v3.tsv`, `heldout_settled_v3.tsv`, `holdout_v3.txt`, `reference_source_v3.txt`, `reference_v3.txt`, `MANIFEST_v3.sha256` and stamp, `RESULT_v3.json`, `RESULT_v4.json`; `decryption/0508.txt`, `0508_keyv3.txt`; `translation/0508.md`.
 - Follow-up of 6 Dec 2026: `transcription/raw/0911_cipher_RC.tsv`, `_RD.tsv`, `1009_cipher_RC.tsv`, `_RD.tsv`; `transcription/0911_*`, `1009_*` (disputes, image decisions, settled texts); `verification/bare_freeze/` (the two freezes and stamps); `decryption/0911.txt`, `1009.txt`; `reading/0911_reading.md`, `1009_reading.md`, `*_aligned_keyv2.tsv`; `translation/0911.md`, `1009.md`; key v3 (`verification/key_v3.tsv`, `key_v3_table.tsv`, `key_build/pairs_v3.json`, `scripts/build_key_v3.sh`, `scripts/build_pairs_v3.py`, `verification/MANIFEST_key_v3.sha256` and stamp); protocol M3/M4 (`verification/PROTOCOL_v3.md`, `PROTOCOL_v3.json`, `PROTOCOL_v4.json`).

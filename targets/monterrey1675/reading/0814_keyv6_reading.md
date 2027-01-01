@@ -23,7 +23,7 @@ part of the lines on the images. No person has checked it.
 **151R l11** {mayores trabajos} y cierto que si la
 **151R l12** inquietud de Bretana tomasse el cue-
 **151R l13** -rpo que por aca nos quieren persua-
-**151R l14** -dir las [?: 150] mas uecinas era un
+**151R l14** -dir las «noticias»[150: no value in key v6] mas uecinas era un
 **151R l15** principio en que «podiamos»[25|26: the rule keeps 26; 25 = a by the sentence] fundar muy
 **151R l16** crecidas consequencias pero boluien-
 **151R l17** -do la cara a los pocos «medios»[supplied] con que V.E.
@@ -89,8 +89,8 @@ part of the lines on the images. No person has checked it.
 ## Suggestions that are not counted
 Made by the checking agent, or by the sense; none of these words is in the count.
 
-- 151R l11-16, with punctuation: "y cierto que, si la inquietud de Bretaña tomasse el cuerpo que por aca nos quieren persuadir las [150]s mas uecinas, era un principio en que podiamos fundar muy crecidas consequencias". The plural "las [150]s mas uecinas" is the subject of "quieren"; "era un principio" goes with the unrest.
-- 151R l14: code 150 perhaps "noticias": the code list is roughly alphabetical here (148 ningun, 151 nunca).
+- 151R l11-16, with punctuation: "y cierto que, si la inquietud de Bretaña tomasse el cuerpo que por aca nos quieren persuadir las [noticias] mas uecinas, era un principio en que podiamos fundar muy crecidas consequencias". The plural "las noticias mas uecinas" is the subject of "quieren"; "era un principio" goes with the unrest.
+- 151R l14: code 150 = noticia (1 January 2027). The translation of the letter of 18 November 1676 has "llegara a su noticia" where the cipher has 150 (found by Carlos Ortega, issue #5971). Before that it was a guess: the code list is roughly alphabetical here (148 ningun, 151 nunca). With key v6 alone the word is a hole; with `verification/key_v7_additions.tsv` it counts.
 - 152L l10: "en la consulta": the cut group begins with 6 (60 = la).
 - 152L l11: "desnudo": both readers left the third group open between 63 (lo) and 69 (nu). Only 69 makes a word. It counts in the second figure, not in the main one.
 - 151R l15, 152L l13: both readers wavered between two signs, 25 and 26, 25 and 23. Only "podiamos" and "u-na" make words. They count in the second figure, not in the main one.

@@ -54,3 +54,14 @@ This repository (targets, catalogue, leads) and HCPortal's register, 23 Dec 2026
 
 ## Credit
 Bernardo Montalvo (0xmontalvo), issue #3265: found the telegram, transcription, key and reading, made with Claude. The transcription, key and first reading are taken from Bernardo Montalvo, Zenodo, https://doi.org/10.5281/zenodo.25546103, CC BY 4.0. Review: comparison with the scan, held-out check, translation.
+
+## Independent verification (1 January 2027)
+
+(Maintainers' note, 1 Jan 2027: this section is the contributor's account. The blind copy itself was not submitted, so the comparison cannot be repeated from the folder. The transcription and the comparison were made by an AI model. In the review the 213 groups and 58 different ones were recounted from the transcription. The scan was not opened in the review.)
+
+Checked by Jakub Frąckiewicz (`kubafracek`) with Gemini (Google Antigravity) from the primary AHSEDENA scan (`SEDENA_AH_XI_481_5_316_1.pdf`, p. 68, rendered at 300 DPI with 600 DPI crops).
+
+- **Blind transcription:** all 214 cipher slots (213 two-digit groups, 58 distinct values, plus 1 overtyped group `??` after *Próximamente*) were transcribed blind before opening repository files. Token-for-token comparison against `transcription.txt` gave 214/214 agreement (0 discrepancies).
+- **Key and decryption:** `key.tsv` verified as four regular alphabetical runs (01-26 from `r`, 27-52 from `z`, 53-78 from `o`, 79-99 and `00` = 100 from `j`; 100 rows, all 58 `used in the text` and 42 `from the table` labels exact). Applying `key.tsv` to `transcription.txt` reproduces `texts/t1_decryption.txt` character for character (44 numeric groups in the first cipher run, 169 in the remaining 11 runs).
+- **Source anomalies and clear text:** the overtyped group before `41` in *enviaré* is illegible on the 600 DPI crop (`??`); the final group of *sí* is clearly typed `31` (`d`, a slip for `36` = `i`); *reveldes* is clearly enciphered with `05` (`v`). Header, date (30 January 1915), route (Veracruz to Túxpam), signature, and interspersed clear text match the scan; 37 of 39 cipher words are sure (94.9 %, 2 restored: `{enviaré}`, `{sí}`).
+- **Checks and limits:** no `replay.py`, `validation.tsv`, or `frozen/` files are present in this target; `docs/_check_profile.py`, `docs/_check_reading.py`, and `docs/_check_terms.py` pass. This was a model-assisted visual check only; no human sign check was performed.

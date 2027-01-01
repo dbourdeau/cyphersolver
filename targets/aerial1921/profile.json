@@ -67,10 +67,11 @@
   ],
   "attack": "ciphertext-only",
   "first_date": "2026-12-14",
-  "last_date": "2026-12-14",
+  "last_date": "2027-01-01",
   "human_role": "Andrew Beling chose the lane (Irish Military Archives) and set the rules (frozen plan, blind second transcription, controls, independent reading check); AI agents searched the archive, transcribed, solved, checked and wrote up. No person has checked the reading.",
   "models": [
-   "Claude Opus 5.5 (Anthropic), agents run by Andrew Beling"
+   "Claude Opus 5.5 (Anthropic), agents run by Andrew Beling",
+   "Gemini (Google Antigravity)"
   ]
  },
  "solution": [
@@ -127,7 +128,8 @@
    "kind": "verification",
    "what": "Bryce Adams with Antigravity / Gemini (issue #4989): 68 of 68 letters copied from IE_MA_CP_05_02_01.pdf p. 70, blind by their account, no difference; 14 of 14 words. Their dictionary search (MICHAEL first) was not run by the maintainers.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "technique": ["other"], "what": "Independent blind verification by Jakub Frąckiewicz (kubafracek) with Gemini (Google Antigravity), not a human sign check: blind transcription from 300 DPI render and zoomed crops of IE_MA_CP_05_02_01.pdf p. 70 matched transcription.txt 68/68 letters (14/14 groups, 0 discrepancies), independently confirming the struck-out group in L1, trailing '%', four-letter groups IIVD and PSDP, and dense N/L/BE glyphs; build_key.py MICHAEL and all 26 occurrence counts in key.tsv matched; all four committed files in work/FREEZE.sha256 matched; docs/_replay.py --check reproduced 14/14 words and 62/62 units (100.0% exact) and docs/_validate.py returned -2.689 (verdict: too short).", "result": "worked"}
  ],
  "outcome": {
   "validation": {
@@ -193,7 +195,8 @@
     "note": "With Gemini: all 68 cipher letters copied from the scan before the files here were opened, no difference; dictionary search repeated with another model (reported); the day on the stamp.",
     "date": "2026-12-29",
     "source": "https://github.com/dbourdeau/cyphersolver/issues/4989"
-   }
+   },
+   {"who": "kubafracek", "role": "verification", "date": "2027-01-01", "source": "https://github.com/dbourdeau/cyphersolver/pull/5992", "note": "Blind transcription of the 68 letters and check of the key (Gemini, Google Antigravity); as reported, the blind copy is not in the repository. No person checked the signs."}
   ],
   "texts": [
    {

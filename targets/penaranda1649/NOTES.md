@@ -91,3 +91,13 @@ Prepared with Claude agents.
 ## Another witness: AHN ESTADO,1152 (1 January 2027)
 
 Images 3-8 of AHN ESTADO,1152 (PARES 7326432, Peñaranda to Castel Rodrigo) carry this cipher with a decipherment of the time in the margin (`research/estado1152_penaranda`, Brice Dudout, #5863). The K2c table, unchanged, gives 291 of 328 places on lines 4-23 of image 8 (review count; 294 of 381 on the whole page, where the margin of lines 1-3 is torn). Possible additions, not tested: 177 = para, tin = todo, 19 = m, o = u.
+
+## Another witness: Cárdenas, London, autumn 1650 (1 January 2027, issue #5969, coforfe; note only, no value or count changed)
+
+Letters 1-10 of `targets/cardenas1650` use this key and have a decipherment of the time. Checked in the review in the files of that folder, not on the images: 105 signs have a value in both tables, 100 agree (6, 74, 75, fo, xe differ).
+
+- **8xo = ho:** five places, four words (*hostilidad* twice, *homicidios*, *ahorcados*, *Orcades*), none against. It meets the rule of `letter_E2/REGLE-E3.md`. *hombres* and *ho* would become sure: 852 of 897 (94.98 %).
+- **8xu = hu:** three places there (*huviera*, *humillaba*, *hubo*) and one against (*hara*, where the sign may be xa). With *huviessen* of 16 April: four for, one against. The doubtful sign at 26.12 of 30 April (8xu or 8xa, gloss *haçer*) would be a second against, and then the rule is not met (two of six). Both signs need a look at the image: u or a. If they are xa, 855 of 897 (95.3 %).
+- **The open values 57, 58, 26 and 74:** 57 = ja (9 places), 58 = je (4) and 26 = fe (6) are the same there. 74 is *como* at 10 places, as in `albornoz1648`, not *gu*. 59 does not occur.
+- **177 = para (21 places), 19 = m (14) and tin = todo(s) (9)**, listed above as not tested, have these values there too.
+- New word signs: 153 *orden* (4 places), 180 *quanto* (4), 179 *quenta* (1), hac *haviendo* (1), p = x (4, one against).

@@ -7,6 +7,10 @@ sense in `sense.tsv`: 1212 of 1310 groups, 92.5% of nos. 45/79/47; sections 9). 
 f. 97) recovered, all three leaves located on the images and read line by line, with a scatter of code groups still
 open. Written up as `docs/sessa1593.html`.
 
+Same key, added 1 Jan 2027: [`fuentes1595/`](fuentes1595/NOTES.md), Philip II to the Count of Fuentes, 17 September 1595 (BNE Mss/775, issue #5975), read by
+Carlos Ortega (coforfe). [`binasco1592`](../binasco1592/NOTES.md) is in this key as well: Brice Dudout rebuilt the table there without the sheet. The two
+folders stay apart for now. Values from the letter of 1595 to try on the open codes here: `ner` *necessario* (no. 45 line 11), `dir` *más*, `xur` *para que*.
+
 22 Oct 2026, reading audit (George Lasry's test: can sentences be built and translated?): the audit graded this D
 on the first-pass files `reading45.md`, `reading79.md`, `reading47.md`, which have `·` in most lines. The reading is
 the reading column of `sense.tsv` (5 Oct re-transcription): all three letters build Spanish sentences there, with
