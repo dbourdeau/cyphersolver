@@ -102,10 +102,11 @@
     "human_role": "Craig Vander Galien directed the work and reviewed the reading.",
     "models": [
       "Google Gemini (transcription, key recovery and reading)",
-      "OpenAI Codex (internal review, refit, translation and preparation)"
+      "OpenAI Codex (internal review, refit, translation and preparation)",
+      "Gemini (Google Antigravity)"
     ],
     "first_date": "2026-12-13",
-    "last_date": "2026-12-13"
+    "last_date": "2027-01-01"
   },
   "solution": [
     {
@@ -169,6 +170,16 @@
         "other"
       ],
       "what": "Write-up pass: reproduced replay and statistical test; read the UNM rights field (CC BY-NC-ND 4.0, FAPECFT), so no crop of the scans is published; built the reveal from transcription.txt and key.tsv.",
+      "result": "worked"
+    },
+    {
+      "date": "2027-01-01",
+      "kind": "verification",
+      "technique": [
+        "statistical test",
+        "other"
+      ],
+      "what": "Independent blind verification by Jakub Frąckiewicz (kubafracek) with Gemini (Google Antigravity): transcribed all 220 cipher groups (8436: 127/127, 40 distinct; 8438: 93/93, 45 distinct; 55 combined types) blind from 300 DPI renders and line crops of UNM 6695 pp. 44–46 and UNM 6696 pp. 4–6 with 0 discrepancies; confirmed all six slip groups in 8438 at 3x zoom, PDF SHA-256 hashes, pre-edit SHA256SUMS.txt, and key.tsv (100 entries, OBKX); reproduced fit.py, replay.py (23/23 on 8436; 8/15 blind OBK- and 10/15 fitted OBKX on 8438), docs/_replay.py --check (33/38 exact words, 5 marked, 0 unmarked; 214/220 exact units), and docs/_validate.py (-2.283, z 8.7, pass). Model-assisted check; no human sign check claimed.",
       "result": "worked"
     }
   ],
