@@ -129,11 +129,12 @@
    "code.py (word count, alignment by segments, page model with shuffle control, brackets for m0001, comparison with the sibling codes)"
   ],
   "models": [
-   "AI language-model agents (WAINUT); a vision-capable language model for the transcription"
+   "AI language-model agents (WAINUT); a vision-capable language model for the transcription",
+   "Google Gemini in Antigravity (independent blind verification, 31 Dec 2026)"
   ],
   "sessions": 1,
   "first_date": "2026-10-27",
-  "last_date": "2026-12-23"
+  "last_date": "2026-12-31"
  },
  "solution": [
   {
@@ -237,6 +238,13 @@
    "technique": ["key matching"],
    "what": "Maintainers' review: all 50 different groups of both telegrams looked up on the pages of the book with a separate script for the rule; all agree. Livorno and contestar confirmed; 50554, 3707 and 49641 corrected, as Brice Dudout had proposed.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "verification",
+   "technique": ["manual reconstruction", "statistical test"],
+   "what": "Independent blind verification (kubafracek, with Google Gemini in Antigravity) of all 4 full-resolution DigitArq scans (PT-TT-CAM-M15_m0001..m0004.jpg via /api/rdigital/dissemination): blind transcript matched 29/29 groups on m0001 and 25/25 on m0003 (54/54, 100.0%) and the contemporary decode word for word. Noted minor strip punctuation/splice details (m0001 L1 colon, L4 no printed comma at crease, double-printed 55 in 55354, tape splice in 56840; m0003 L1 no visible =; overlined marginal 63276 violates label%3==1). Reran book.py --check (54/54, rule broken: never), code.py (75 and 46), and verify_dudout_20261114.py (rho 0.957/0.969/1.000, 0/500 shuffles). Google Books 1890 facsimile not re-fetched; no change to transcription, key, or reading.",
+   "result": "worked"
   }
  ],
  "outcome": {"validation": {"date": "2026-12-23", "verdict": "not applicable", "notes": "every group looked up in the printed code book"}, 
@@ -274,7 +282,8 @@
   "verification": [
    "contemporary decipherment",
    "matched control",
-   "key confirms"
+   "key confirms",
+   "independent verification"
   ],
   "provenance": "contributed",
   "credits": [
@@ -313,6 +322,12 @@
     "role": "verification",
     "note": "groups and decode re-read on the DigitArq images; independent decoder and page model; split of 50554, 3707 and 49641 and place-name block proposed, both confirmed by the book",
     "date": "2026-11-14"
+   },
+   {
+    "who": "kubafracek",
+    "role": "verification",
+    "note": "independent blind re-reading of all 4 DigitArq scans (PT/TT/CAM/M15 m0001-m0004; 29/29 + 25/25 = 54/54 groups match, contemporary decode checked), book.py --check, code.py, and verify_dudout_20261114.py rerun; no change to key or reading (with Gemini in Antigravity)",
+    "date": "2026-12-31"
    }
   ],
   "gaps": [],
