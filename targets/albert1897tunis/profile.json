@@ -1,0 +1,182 @@
+{
+ "schema_version": 1,
+ "target": "albert1897tunis",
+ "title": "15 AOUT, (signed Albert) in La Dépêche tunisienne, 13 July 1897",
+ "documents": [
+  {
+   "id": "1897-07-13",
+   "read": "read",
+   "shelfmark": "BnF, La Dépêche tunisienne (Tunis), Tuesday 13 July 1897 (Numéro 2580), p. 4, Petite Correspondance, headed 15 AOUT, (bpt6k579358v)",
+   "date": "13 July 1897",
+   "year": 1897,
+   "country": "Tunisia",
+   "language": "French",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 236,
+    "distinct": 21,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://gallica.bnf.fr/ark:/12148/bpt6k579358v/f4.item",
+    "image_quality": "good",
+    "notes": "Verified letter-by-letter at 4x zoom against the native BnF Gallica scan (bpt6k579358v f4; exact date Tuesday 13 July 1897, Numéro 2580 verified on f1). Five line-end hyphens rejoined."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "21-letter 1-to-1 monoalphabetic substitution over standard French spelling (word division kept).",
+  "symbol_kind": "letters",
+  "distinct_symbols": 21,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "random",
+  "word_division": "kept"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "found": "not found",
+   "used": false,
+   "where": "No earlier reading found in this repository, on Didier Müller's Le Figaro list, in open GitHub issues/PRs, or on the web. Previously logged as an unread OCR row (original_id = 10494) in research/audit_2026-12-13_french_shifts/review.tsv."
+  },
+  "attack": "ciphertext-only",
+  "inputs": [
+   "images",
+   "transcription",
+   "cleartext context"
+  ],
+  "human_role": "João Costa directed the scan verification, ciphertext-only key recovery, statistical controls, and packaging with Antigravity.",
+  "models": [
+   "Antigravity"
+  ],
+  "first_date": "2027-01-01",
+  "last_date": "2027-01-01"
+ },
+ "solution": [
+  {
+   "date": "2027-01-01",
+   "kind": "solver",
+   "what": "Recovered the complete 21-letter 1-to-1 monoalphabetic bijection from ciphertext-only and verified every printed character at 4x zoom against the native BnF Gallica scan (bpt6k579358v f4; date verified on f1).",
+   "result": "worked",
+   "technique": [
+    "simulated annealing",
+    "language-model scoring"
+   ]
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "verification",
+   "what": "Deterministic replay (check.py, replay.py: 43/43 exact cipher words, 236/236 exact letters, 0 holes) and statistical controls (control.py: Ctrl 1 z=+9.25 on fr-modern.o4.ns and z=+12.80 on fr-modern.o5.sp, 0/2000 beats; Ctrl 2 z=+34.33, 0/25 beats on fr-modern.o5.sp).",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "Single 21-letter 1-to-1 monoalphabetic bijection recovered from the 13 July 1897 notice alone reads all 43 cipher words (236 ciphertext letters) verbatim into connected standard French with 0 holes.",
+  "key_file": [
+   "key.json"
+  ],
+  "contribution": [
+   "key recovered",
+   "transcription"
+  ],
+  "fraction_read": 1.0,
+  "fraction_read_unit": "words",
+  "fraction_read_method": "measured",
+  "fraction_read_source": "43 of 43 cipher words (236 of 236 ciphertext letters) in transcription.txt and reading.md, 0 holes.",
+  "verification": [
+   "statistical test",
+   "matched control",
+   "historical consistency"
+  ],
+  "validation": {
+   "date": "2027-01-01",
+   "model": "fr-modern.o4.ns / fr-modern.o5.sp",
+   "file": "transcription.txt",
+   "tokens": 236,
+   "types": 21,
+   "tokens_per_type": 11.24,
+   "score": -1.8438,
+   "nulls": {
+    "random_key_o4_ns": {
+     "n": 2000,
+     "mean": -8.0958,
+     "sd": 0.6762,
+     "z": 9.25,
+     "p": 0.0
+    },
+    "random_key_o5_sp": {
+     "n": 2000,
+     "mean": -9.4579,
+     "sd": 0.6256,
+     "z": 12.8,
+     "p": 0.0
+    },
+    "matched_gibberish_sa_o5_sp": {
+     "n": 25,
+     "mean": -6.0863,
+     "sd": 0.1351,
+     "max": -5.852,
+     "z": 34.33,
+     "p": 0.0
+    }
+   },
+   "verdict": "pass",
+   "notes": "21-letter 1-to-1 bijection over 236 ciphertext letters (43/43 exact cipher words, 0 holes); real score o4.ns=-1.8438, o5.sp=-1.4482. Ctrl 1 (2000 random keys): o4.ns z=+9.25 (0/2000), o5.sp z=+12.80 (0/2000). Ctrl 2 (25 matched synthetic gibberish ciphertexts via SA on o5.sp): z=+34.33 (0/25)."
+  },
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "joaocpst-code",
+    "role": "new cipher with solution",
+    "date": "2027-01-01",
+    "source": "https://github.com/joaocpst-code",
+    "note": "4x BnF scan verification, ciphertext-only key recovery, reading, translation, and statistical controls, with Antigravity; CC BY 4.0 (data/docs) / MIT (scripts)."
+   }
+  ],
+  "gaps": [],
+  "texts": [
+   {
+    "doc": "1897-07-13",
+    "label": "13 July 1897",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "state": "read",
+    "language": "fr",
+    "cipher_words": 43,
+    "holes": 0,
+    "read_share": 1.0,
+    "clear_markup": "{}",
+    "summary": "Albert asks his beloved whether she reads the personal column and saw Saturday's notice, says he suffers from having no letter, suggests she pass him one in the crowd today or tomorrow (14 July festivities in Tunis), and asks whether she has changed since 12 May while professing his undying love."
+   }
+  ],
+  "first_break": true
+ }
+}
