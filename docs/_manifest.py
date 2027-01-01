@@ -887,11 +887,6 @@ PAGES = [
          blurb='A son&rsquo;s letter to his mother, from Egypt, has six lines that nobody could read. They were taken for a cipher. They are probably Berber in Hebrew letters. If so, he says that he has sent two pillows, to be kept until he comes.',
          quote='&ldquo;Take them to your place until I arrive, God willing.&rdquo;',
          rights='Images: Jewish Theological Seminary Library, ENA 4100.7b, via the Princeton Geniza Project'),
-    dict(slug='bnfarabe44', footer_date='December 2026', label='Irmiya&rsquo;s hidden signature, 1635', year='1635', y=1635, place='Egypt', st='solved', stt='ciphertext-only break',
-         title='A copyist signs a book of Psalms in secret signs, 1635 (Paris, Arabe 44)',
-         blurb='An Arabic book of Psalms from Egypt was catalogued as an anonymous copy. Its last leaf has five lines of invented signs. They are a prayer in the set words of copyists, and they name the man who wrote the book: Irmiya, or Jeremiah.',
-         quote='&ldquo;Remember, Lord, your poor servant, who is drowning in the sea of faults and sins &hellip; Irmiya, its writer.&rdquo;',
-         rights='Images: Biblioth&egrave;que nationale de France, via Gallica'),
     dict(slug='bnfarabe63', footer_date='December 2026', label='The copyist Ahmad ibn Ali&rsquo;s 17 signatures, 1340', year='1340', y=1340, place='Egypt', st='solved', stt='ciphertext-only break',
          title='A copyist hides his name seventeen times in the Epistles, 1340 (Paris, Arabe 63)',
          blurb='An Arabic book of the Epistles, copied in Egypt in 1340, was catalogued as an anonymous copy. But the copyist signed it seventeen times in invented signs. He is Ahmad ibn Ali al-Shatturi, and he asks God to pardon him.',
@@ -10031,6 +10026,7 @@ IMAGES['collins1862'] = None
 IMAGES['marburg22'] = None
 IMAGES['marcus1844'] = ('marcus1844_leaf13.jpg', 'The top of the first coded leaf: the key, a log entry and the note to Issabella', 'Providence Public Library, Nicholson Whaling Collection, Wh M322 1844J, leaf 0013, via the Internet Archive (journalofmarcuss00marc), CC BY 4.0; cropped')
 IMAGES['sudan1914'] = ('sudan1914_groups.jpg', 'The top of telegram 672: the dictionary words Aglossa and fistularia and the five cipher groups', 'Durham University Library, Abbas Hilmi II papers, HIL/65/1122, frame 310, via Durham IIIF (CC BY-NC-ND 4.0)')
+IMAGES['arabe44'] = ('arabe44_lead.jpg', 'F. 182r: five lines of cipher, ending in clear Arabic', 'Bibliothèque nationale de France, Arabe 44 f. 182r, via Gallica (btv1b11000425g, view 186)')
 IMAGES['arabe2828'] = ('arabe2828_lead.jpg', 'F. 82v: the question in clear, the answer in digits', 'Bibliothèque nationale de France, Arabe 2828 f. 82v, via Gallica (btv1b11001776g, view 83)')
 IMAGES['arabe2828signs'] = ('arabe2828signs_lead.jpg', 'F. 139r: &ldquo;take of&rdquo;, then sulphur in signs', 'Bibliothèque nationale de France, Arabe 2828 f. 139r, via Gallica (btv1b11001776g, view 137)')
 IMAGES['arabe1224'] = ('arabe1224_lead.jpg', 'F. 215v: the incense list in signs between clear words', 'Bibliothèque nationale de France, Arabe 1224 f. 215v, via Gallica (btv1b110011247, view 223)')
