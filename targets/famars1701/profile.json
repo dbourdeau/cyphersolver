@@ -144,7 +144,7 @@
    "result": "worked"
   }
  ],
- "outcome": {
+ "outcome": {"validation": {"date": "2027-01-01", "verdict": "not applicable", "notes": "shifting alphabets: a number has no fixed letter, so a token-by-token key cannot be tested; the clear copy in the register is the check"}, 
   "class": "read",
   "key": "partial",
   "method": "key recovered based on plaintext from external sources",
@@ -194,7 +194,7 @@
   ],
   "texts": [
    {
-    "doc": "famars1701",
+    "doc": "famars1701", "reading_review": {"grade": "A", "by": "PR review of #5801 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2027-01-01", "note": "Read whole: connected Dutch, 146 of 146 words, each given by the key or by the clear copy of the same resolution."},
     "label": "Secret resolution of the States General on Resident Famars, 23 April 1701",
     "transcription": "transcription/famars1701.txt",
     "decryption": "decryption/famars1701.txt",

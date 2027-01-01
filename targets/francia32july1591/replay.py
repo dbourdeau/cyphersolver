@@ -234,5 +234,33 @@ def replay():
     (HERE / "words.tsv").write_text("\n".join(ledger) + "\n")
 
 
+# Adapter for docs/_replay.py (maintainers, 1 January 2027)
+DIVIDED = False
+POLYPHONY = {}
+SOURCES = {"key": "key.tsv", "transcription": "transcription.txt", "reading": "reading.md"}
+
+
+def mechanical():
+    key, _grades = load_key()
+    out = []
+    for label, prefix, wlist in (("R5618-184v", "184v_", WORDS_184V), ("R5620-190r", "190r_", WORDS_190R)):
+        toks, _ = load_doc(prefix)
+        words, pos = [], 0
+        for _w, cnt, _note in wlist:
+            words.append([(c, key[c]) for _, c, _, _ in toks[pos:pos + cnt]])
+            pos += cnt
+        out.append((label, words))
+    return out
+
+
+def reading():
+    text = (HERE / "reading.md").read_text(encoding="utf-8")
+    out = {}
+    for label, head in (("R5618-184v", "## R5618"), ("R5620-190r", "## R5620")):
+        part = text.split(head, 1)[1].split("### Italian", 1)[1].split("### English", 1)[0]
+        out[label] = part.split("*(Cleartext", 1)[0]
+    return out
+
+
 if __name__ == "__main__":
     replay()

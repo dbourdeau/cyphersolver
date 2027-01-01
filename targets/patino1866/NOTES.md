@@ -15,6 +15,7 @@ Marín Villafuerte, *Historia de Trinidad*, PDF p. 31 (printed pp. 62-63), list 
 - 91 / 95 (L09.10) - read: 91 (p in capturarlos, the only p); checked: image, decode
 - overwritten group (L10) - read: as transcribed; checked: image, decode (lo = 56 54)
 - 19 20 (L06 end) - read: 19 20 (es of este); checked: image, decode
+- 14 / 54 (L08.14, L09.7, L10.4, L10.9) - read: 14 (o); checked: image (review of 1 Jan 2027, not blind), decode. The first figure has the hooked start of the 5 in 51 and 56 beside it, not the plain stroke of the 1 in 10 and 19, so 54 is likely. Both are o: the reading and the count stay, but 14 may not be a code of its own (24 codes, not 25).
 
 ## Escalation
 - [x] siblings: checked Quesada (2017) p. 25 and surrounding pages in the online PDF for telegrams no. 30/32 and Dulce's telegram of 3 January 1866; only no. 31 is reproduced in facsimile on p. 25.
@@ -26,6 +27,8 @@ Marín Villafuerte, *Historia de Trinidad*, PDF p. 31 (printed pp. 62-63), list 
 - [n/a] physical: 16 of 17 cipher words exact (`16/17 = 0.941`; the Morse slip `introducio[n]` counts as a hole, within the short-text floor); higher-resolution archive photography would only confirm the four blurred figures listed under Transcription doubts.
 
 ## Independent verification (31 December 2026)
+
+(Maintainers' note, 1 Jan 2027: this section is the contributor's account. The blind copy itself was not submitted, so the comparison cannot be repeated from the folder. The reading and the transcription were made by an AI model. In the review the facsimile was looked at, not blind: the four figures copied as 14 may be 54, see Transcription doubts. `control.py` reads `lang/lexicons/es.json.gz`, which was changed on 31 December 2026; with the present list it prints 0.5258 against 0.0427 and z 10.90. The figures below are those of the older list and were reproduced with it.)
 
 Performed an independent blind verification directly from the Quesada (2017) RAHF PDF (SHA-256 `452e446903a2cc9cda103d7a645b2c93e2990042b845ca4e76313efaf17cd37d`, 1,821,710 bytes). Extracted the native embedded JPEG from PDF p. 25 (`558×523` px, identical resolution to the contributor's extract), rendered p. 25 at 300 dpi and 4×/6× Lanczos crops, and froze `blind_transcription.txt` before opening any repository transcription, key, or reading files. All existing contributor files (`transcription.txt`, `key.tsv`, `decryption.txt`, `reading.md`, `reading_runs.tsv`, `translation.md`, `replay.*`, `control.py`, `SHA256SUMS.txt`) were left untouched.
 

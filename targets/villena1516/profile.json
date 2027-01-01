@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "letter",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Archivo Histórico de la Nobleza (Toledo), FRIAS,C.128,D.17 (PARES 3954500)",
    "date": "31 March - 22 April 1516",
    "year": 1516,
@@ -371,7 +371,7 @@
    "verdict": "underdetermined",
    "notes": "claimed per-occurrence score -1.953; polyphony 0.0; 545 unread tokens left out; annealer on the real text from random keys reached -1.78. The negative control, a made-up reading, gets the same verdict (underdetermined). The values of this code are whole words, and the letters inside a word are good Spanish wherever the word stands, so a model of letters cannot judge the order of the words. The solver on the same words in random order does (NOTES.md, Checks)."
   },
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
   "method_basis": "No key, sibling or clear text was used: the common covers come from a word solver with no crib, the graphic signs from the sentences, the rare covers from the sentence and the order of the list. The model that did the work knows the history of 1516 in general; no source on the events was opened before the first full draft. Two values (Diego, Gueldres) rest on printed sources and count as holes.",
@@ -402,6 +402,13 @@
     "date": "2026-10-28",
     "note": "Found the letter in his PARES sweep and described its code of ordinary words (catalogue 845).",
     "source": "catalogue.json, entry 845"
+   },
+   {
+    "who": "elloza",
+    "role": "solution",
+    "date": "2027-01-01",
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/5899",
+    "note": "Transcription, key, reading and translation, with Claude (AI)."
    }
   ],
   "gaps": [
@@ -445,20 +452,14 @@
     "reading": "reading.txt",
     "translation": "reading_en.md",
     "language": "es",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.927,
     "cipher_words": 4675,
     "holes": 342,
     "clear_markup": "*",
     "floor_used": false,
     "summary": "A Castilian at the court of the young Charles in Brussels tells his patrons how things stand after the death of King Ferdinand: the late king's ambassador keeps his place, Chièvres rules the king, Pero Vélez de Guevara challenges the ambassador, Palermo has risen against the viceroy, and France claims Naples. He advises them to win Cardinal Cisneros and to write to the king, to Chièvres and to the Emperor.",
-    "reading_review": {
-     "grade": "B",
-     "by": "Claude Fable 5.2, in a session that did not make the reading; not a person",
-     "reader_kind": "model",
-     "date": "2027-01-01",
-     "note": "Read twice as sentences, the Spanish text against the unedited output of the key, the transcription and the key; no images, no sources. The challenge of Vélez de Guevara, the portrait of Chièvres, the questions about the Queen, Adrian and the hat, Palermo, Girón and the closing advice read as connected Castilian. About ten short passages give no sense, chiefly 2L.11-22, 3L.5-12, 3R.1-5 and 4R.1-8 with the torn corner. Doubtful words are marked; a few unmarked ones remain uncertain."
-    }
+    "reading_review": {"grade": "B", "by": "PR review of #5899 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2027-01-01", "note": "Read whole: connected Castilian with names and events of 1516; about ten short passages give no sense. 4,333 of 4,675 words (92.7%), recounted with the scripts."}
    }
   ],
   "key_file": "key.json",

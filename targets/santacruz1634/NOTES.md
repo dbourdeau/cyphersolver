@@ -5,6 +5,8 @@ D.113 91 of 94, 96.8%; D.99 130 of 136, 95.6%; D.107 103 of 110, 93.6%; D.118 16
 of 1634-1635; the holes are codes no sibling decipherment values, plus two stained or inked groups in D.99. Written up
 (`docs/santacruz1634.html`).
 
+With the chapter from Turin of 1633 (59 of 59 words, from its decipherment of the time; `turin1633/`) the folder stands at 681 of 716 cipher words (95.1%) since 1 January 2027.
+
 Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
 
 30 December 2026: D.118 set to read by the rule of issue #4889 (words given by a clear copy of the same message count). 18 of 19 cipher words, by the short-text floor. Four of the six letters are read.
@@ -58,6 +60,17 @@ without the clear passages), clear date. The archive marks it undeciphered.
 
 Cardinal Albornoz has written how stripped of men the State of Milan was left by the troops the Cardinal-Infante
 Ferdinand took with him; Philip charges Santa Cruz to speed the passage of the levies and to succour the state.
+
+### A chapter from Turin, 1633 (`turin1633/`, issue #5956, 1 Jan 2027)
+
+Simancas, Archivo General, EST,LEG,3591,181,2 ([PARES 6174713](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/6174713)): a chapter of a letter from Turin, eight lines of cipher. Its decipherment of the time is EST,LEG,3591,183 ([PARES 3681402](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3681402)). Our vetting of 4 November 2026 had both (`research/vetting_2026-11-04/vet_arch22.json`, entry 2196). Carlos Ortega (coforfe), with Claude, found that it is in this key. Texts CC BY 4.0.
+
+- **What it says.** Louis XIII means to come to Lyon. The French make much noise about it, because their allies waver since the Cardinal-Infante came to Italy.
+- **Count.** 59 of 59 words with the decipherment of the time (rule of issue #4889): read from an existing decipherment. By the key of D.113 alone 31 of 59, with seven matches of drawn signs 40 (`sign_matches.tsv`), with 108 = *rey* from the key of D.145 41.
+- **Values it gives.** Already in other key files here: 108 *rey* (D.145, D.118), `ir` *fi* (D.118), `tun` *ru* (D.99, D.143, D.145). New: 36 *necesario*, 146 *señor cardenal*, `4r` *en*, `tar` *xa*, `tel` *se*, m without a bar *r*, β *n*, θ *f*, `pa` *la*. They rest on one place each and are not put into the key files.
+- **17** is *l* here (*del*, twice) and *v* in the keys of D.143, D.145 and D.118. Not settled.
+- **The date**, 1633, is the one in PARES; the leaf has none. If it is right, the key of 1634 was in use a year earlier.
+- Control test of the contributor: the key's output is 0.856 like the clear text, the best of 200 shuffled keys 0.353. Not repeated. The images were not opened here.
 
 ## The cipher and the key
 

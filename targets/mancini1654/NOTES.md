@@ -1,13 +1,13 @@
 # mancini1654: Francesco Mancini to Cardinal Francesco Barberini, Madrid, 7 and 11 November 1654
 
-Status: **read in part**
+Status: **read** (bar of 75% of 1 January 2027; before that read in part)
 Key state: recovered
 
 Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
 
 Not in the catalogue. No image is kept here.
 
-- 7 November 1654: [Biblioteca Apostolica Vaticana, Barb. lat. 9848, f. 143r](https://digi.vatlib.it/view/MSS_Barb.lat.9848/0289); 979 signs; 132 of 141 cipher words (93.6%): read in part
+- 7 November 1654: [Biblioteca Apostolica Vaticana, Barb. lat. 9848, f. 143r](https://digi.vatlib.it/view/MSS_Barb.lat.9848/0289); 979 signs; 132 of 141 cipher words (93.6%): read
 - 11 November 1654: [Biblioteca Apostolica Vaticana, Barb. lat. 9848, f. 149r and the duplicate f. 151r](https://digi.vatlib.it/view/MSS_Barb.lat.9848/0301); 1597 signs; 230 of 231 cipher words (99.6%): read
 
 Together 362 of 372 cipher words (97.3%). Words in clear on the page are not counted. A word counts only when the key gives it exactly; a word with a wrong, missing or supplied letter, or a number without a sure value, is a hole. Method: key recovered from adjacent plaintext. Key built by the contributor from letters of the same volume that have a decipherment of the time (cipher on ff. 139r, 155r, 163r, 179r, 201r), and extended for all five remaining open codes (125, 630, 652, 660, 725) from contemporary decipherments in Barb. lat. 9848 and Barb. lat. 9849 (652 and 725 first attested in Bryce Adams's #5386 addendum; 125, 630, and 660 resolved by Andrew Beling).

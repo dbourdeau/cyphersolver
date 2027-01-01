@@ -64,6 +64,42 @@
     "image_quality": "good",
     "notes": "Measured with the first clear lines skipped; the count still includes 19 '|' marks, some clear words of line 3 and 16 groups struck by the encipherer."
    }
+  },
+  {
+   "id": "ags_1420_213",
+   "read": "read in part",
+   "shelfmark": "Simancas, Archivo General, EST,LEG,1420,213 (PARES 3554365)",
+   "date": "31 December 1588",
+   "year": 1588,
+   "country": "Italy",
+   "route": "Loano -> Madrid",
+   "places": {
+    "from": "Loano",
+    "to": "Madrid"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment of this letter was found by the contributor."
+   },
+   "length": {
+    "tokens": 72,
+    "distinct": 56,
+    "unit": "mixed",
+    "measured": true,
+    "file": "doria1588/transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3554365",
+    "image_quality": "good",
+    "corrections": 0,
+    "notes": "One AI reader for the contributor, in the PARES viewer. No person has compared it with the image."
+   }
   }
  ],
  "system": {
@@ -171,12 +207,34 @@
    "kind": "verification",
    "what": "Full texts listed in outcome.texts (George Lasry's request of 22 Oct 2026): Cg.13 transcriptions f10_cipher.txt and f12_cipher.txt, the 1589 decipherer's fair copies f14_clear.txt and f76_clear.txt, and this project's readings copied from NOTES.md to texts/A_reading.md and texts/B_reading.md; key key_cg13_partial.tsv",
    "result": "worked"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "key from source",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Carlos Ortega (issue #5938): four letters of Pedro de Mendoza with their decipherments (Simancas, EST,LEG,1420-1421) add 27 code words and about twenty signs to Cg.13; dun, tum and cor confirmed.",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "sibling key",
+   "technique": [
+    "key matching"
+   ],
+   "what": "EST,LEG,1420,213 with the extended table: 33 of 47 words (70.2%, our count; 34 by the contributor). Thirteen code words rest on the sense only.",
+   "result": "partial"
   }
  ],
  "outcome": {
   "method": "read from existing decipherment",
   "method_basis": "Both letters are read from the 1589 decipherer's fair copies bound in the same volume (fr. 3641 ff. 14 and 76), aligned group by group with the cipher originals (ff. 10, 12); a partial Cg.13 table built from the alignment, checked against Tomokiyo's published fragment and Phelippes's f. 5, filled some of the blanks.",
-  "contribution": ["transcription", "key extended or corrected", "catalogue correction"],
+  "contribution": [
+   "transcription",
+   "key extended or corrected",
+   "catalogue correction"
+  ],
   "class": "already solved",
   "fraction_read": "unknown",
   "grades": "unknown",
@@ -187,13 +245,112 @@
   ],
   "notes": "Additions beyond the 1589 copies: several nomenclator readings and two copyist corrections; asterisked proposals unverified without the Simancas table.",
   "credits": [
-    {"who": "contemporary", "role": "key or decipherment used", "note": "1589 decipherer's fair copies ff. 14 and 76; Phelippes's interlinear readings f. 5", "date": "1589"},
-    {"who": "tomokiyo", "role": "key or decipherment used", "note": "published Cg.13 table fragment, used to check and fill the partial table", "source": "S. Tomokiyo, Thomas Phelippes' Deciphering of Spanish Ciphers Found in French Archives (cryptiana)"}
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "1589 decipherer's fair copies ff. 14 and 76; Phelippes's interlinear readings f. 5",
+    "date": "1589"
+   },
+   {
+    "who": "tomokiyo",
+    "role": "key or decipherment used",
+    "note": "published Cg.13 table fragment, used to check and fill the partial table",
+    "source": "S. Tomokiyo, Thomas Phelippes' Deciphering of Spanish Ciphers Found in French Archives (cryptiana)"
+   },
+   {
+    "who": "coforfe",
+    "role": "solution",
+    "date": "2027-01-01",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5938",
+    "note": "Carlos Ortega, with Claude: four pairs from Simancas, 27 code words and about twenty other signs attested by them; the letter of Juan Andrea Doria, EST,LEG,1420,213.",
+    "covers": "the letter of 1588 and the Simancas pairs"
+   }
   ],
   "texts": [
-   {"doc": "A_f10", "label": "Letter A, f. 10 (sent original) / f. 14 (the 1589 decipherer's copy), San Lorenzo, 7 Sept 1589", "transcription": "f10_cipher.txt", "decryption": ["f14_clear.txt", "texts/A_reading.md"], "summary": "Philip II to Bernardino de Mendoza, his ambassador in France: two papers smuggled out of England report that Manuel de Andrada, a Portuguese, has gone to France with letters for the King of France and the Prince of Béarn, and that Antonio de Goda, governor of a castle at the mouth of the harbour of Plymouth, might hand it over; Mendoza is to report what he learns.", "reading": "texts/A_reading.md", "translation": "texts/A_en.md", "language": "es", "read_share": 0.967},
-   {"doc": "B_f12", "label": "Letter B, f. 12 (sent original) / f. 76 (the 1589 decipherer's copy), San Lorenzo, 7 Sept 1589", "transcription": "f12_cipher.txt", "decryption": ["f76_clear.txt", "texts/B_reading.md"], "summary": "Philip II to Mendoza: receipt of his letters of July and August; the death of Henry III is a great pity; with France in confusion Mendoza is not to leave the kingdom without a new order, and is to send news of England's designs and of its plots with the Prince of Béarn.", "reading": "texts/B_full_reading.md", "translation": "texts/B_en.md", "language": "es", "read_share": 0.967}
+   {
+    "doc": "A_f10",
+    "label": "Letter A, f. 10 (sent original) / f. 14 (the 1589 decipherer's copy), San Lorenzo, 7 Sept 1589",
+    "transcription": "f10_cipher.txt",
+    "decryption": [
+     "f14_clear.txt",
+     "texts/A_reading.md"
+    ],
+    "summary": "Philip II to Bernardino de Mendoza, his ambassador in France: two papers smuggled out of England report that Manuel de Andrada, a Portuguese, has gone to France with letters for the King of France and the Prince of Béarn, and that Antonio de Goda, governor of a castle at the mouth of the harbour of Plymouth, might hand it over; Mendoza is to report what he learns.",
+    "reading": "texts/A_reading.md",
+    "translation": "texts/A_en.md",
+    "language": "es",
+    "read_share": 0.967,
+    "state": "read"
+   },
+   {
+    "doc": "B_f12",
+    "label": "Letter B, f. 12 (sent original) / f. 76 (the 1589 decipherer's copy), San Lorenzo, 7 Sept 1589",
+    "transcription": "f12_cipher.txt",
+    "decryption": [
+     "f76_clear.txt",
+     "texts/B_reading.md"
+    ],
+    "summary": "Philip II to Mendoza: receipt of his letters of July and August; the death of Henry III is a great pity; with France in confusion Mendoza is not to leave the kingdom without a new order, and is to send news of England's designs and of its plots with the Prince of Béarn.",
+    "reading": "texts/B_full_reading.md",
+    "translation": "texts/B_en.md",
+    "language": "es",
+    "read_share": 0.967,
+    "state": "read"
+   },
+   {
+    "doc": "ags_1420_213",
+    "label": "Juan Andrea Doria to Francisco de Idiáquez, Loano, 31 December 1588 (EST,LEG,1420,213)",
+    "transcription": "doria1588/transcription.txt",
+    "reading": "doria1588/reading.md",
+    "translation": "doria1588/translation.md",
+    "language": "es",
+    "state": "read in part",
+    "cipher_words": 47,
+    "holes": 14,
+    "read_share": 0.7021,
+    "summary": "A corsair offers to take Bugia. Doria thinks it necessary if the King wants to go against Algiers at once; otherwise the place could not be held against a fleet from the Levant.",
+    "note": "Holes: thirteen code words known only from the sense and the alphabetical order, and tengu for tengo.",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #5938 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2027-01-01",
+     "note": "The attested words make sense together, but 14 of 47 are open."
+    }
+   }
   ],
-  "key_file": "key_cg13_partial.tsv"
+  "key_file": [
+   "key_cg13_partial.tsv",
+   "doria1588/key_additions.tsv"
+  ],
+  "parts": [
+   {
+    "label": "Two letters of Philip II, 7 September 1589",
+    "method": "read from existing decipherment",
+    "extent": "complete"
+   },
+   {
+    "label": "Juan Andrea Doria, 31 December 1588 (EST,LEG,1420,213)",
+    "method": "read with known key",
+    "extent": "partial"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "EST,LEG,1420,213: thirteen code words known only from the sense and the alphabetical order",
+    "blocker": "workable",
+    "detail": "Other letters of Pedro de Mendoza of 1588-89 with a decipherment may have them."
+   },
+   {
+    "item": "EST,LEG,1420,213: tengu for tengo",
+    "blocker": "illegible",
+    "detail": "A slip of the clerk or a doubt of the copy."
+   },
+   {
+    "item": "Letters of 1589: nine code words",
+    "blocker": "no-key-material",
+    "detail": "fru, hon, gu, bu, com, Jam, lo, bem, par; the Simancas table (Devos 1950) was not seen."
+   }
+  ]
  }
 }

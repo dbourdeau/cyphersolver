@@ -1,13 +1,26 @@
 # The Duke of Savoy to Philip III, Rivoli, 28 April 1607 (BNE Mss/1492, f. 299)
 
-Status: in progress. F. 299r read in part: 127 whole words, 480 of 888 letters (54.1%). F. 299v decoded, not read.
-Key state: recovered (29 signs, every sign with a value); the copy or our signs are faulty.
+Status: read. 254 of 327 cipher words (77.7%): f. 299r 165 of 212 (77.8%), f. 299v 89 of 115 (77.4%).
+Key state: recovered (every sign has a value; five signs seem to have a second one).
 
 Catalogue 11984. Madrid, Biblioteca Nacional de España, Mss/1492, f. 299r-v ([scan](https://bnedigital.bne.es/bd/es/viewer?id=f2a609a2-4b06-4c18-8437-000108900d64&page=302), images 302-303). A chronicler's copy, not the original: 39 lines, 888 signs on f. 299r and 473 on f. 299v, with words in clear among them. The beginning and the end of the letter are in clear.
 
-[Signs](transcription.txt) · [key](key.tsv) · [script](decode.py) · [key output](decryption.txt) · [Spanish](reading.md) · [English](translation.md)
+Now counted (30 December 2026): [signs](transcription_v4.txt) · [key](key_v3.tsv) · [script](count_v4.py) · [key output](decryption_v4.txt) · [Spanish](reading_v4.txt) · [English](translation_v4.md)
 
-## What it says, as far as it is read
+First version (26 December 2026), kept as it was: [signs](transcription.txt) · [key](key.tsv) · [script](decode.py) · [key output](decryption.txt) · [Spanish](reading.md) · [English](translation.md)
+
+## One text from the two copies (issue #5947)
+
+Carlos Ortega made one text from the two copies, looked at the image again where they differ, and then at every place still in brackets, with AI readers who saw neither the key nor the reading. F. 299v now gives sentences.
+
+- **Count.** The unit is now words, for both pages. The contributor counts 294 of 327 as clean. The review counts 254. In 39 of the others a sign needs a second value (4 = *h*, 5 = *p*, w = *x* or *j*, + = *g*, b = *i*), which the reader chooses; our rule makes that a hole. One more is *q(ue)*, written out. With second values allowed the count is 293.
+- The second values 4 = *h* and 5 = *p* stand in many words (*hacer*, *papa*, *pena*, *puede*). A text of the time that shows them would turn these holes into words.
+- w = *x, j* and + = *g* were taken from the letter itself and measured afterwards (contributor).
+- `python count_v4.py --check` repeats the count.
+
+**What it says now.** If this pope fails, one must look to making one of three: Serafino, Verona and Baronio. Aldobrandino has a dangerous fever. Among his creatures already proposed to *Jusepe*, one is easy to make. Ginnasi, once nuncio, would suit Aldobrandino. The cardinals still in Spain should be sent: they have weight and money to spend. Of Aldobrandino's party only Gondi is left, so old that he cannot get up from a chair. The Italians are divided into factions. The servants of *Jusepe* should be enough to keep others out and to help those he likes.
+
+## What it says, as far as it was read on 26 December 2026
 
 The clear beginning speaks of the pope's dangerous illness (contributor's report). In cipher the duke seems to write of the choice of a pope. Serafino, Verona and Baronio are trusted by the party against that of *Jusepe*. Cardinal Aldobrandino is in bed with a continuous fever. Among those already put forward, creatures of Aldobrandino, it will be easy to have one chosen, and Aldobrandino would agree to Cardinal Gimnasio (Ginnasi, nuncio in Spain 1600-1605) more than to any other.
 
@@ -28,7 +41,7 @@ Carlos Ortega (coforfe), with Claude Code, set f. 299v aside, solved f. 299r by 
 - Count for f. 299r: 480 of its 888 letters stand in words that the key gives whole.
 - **A second copy, made blind** (contributor, 28 December 2026): another AI session copied ff. 299r and 299v from the photographs without seeing the first copy or the key ([copy](https://github.com/coforfe/carta-saboya-1607/blob/main/resultados/transcripcion_v2_ciega.txt), CC BY 4.0). Counted again by the review: the two copies agree in 76% of the signs as named and in 91% once six names of signs are matched (the contributor chose the matches after seeing both copies), and in 93% of the letters that the key gives (92% on f. 299v).
 - On f. 299v the blind copy gives better Spanish than the first: -2.59 per letter with the repository’s model, against -2.99; the best of 500 shuffled tables gives -4.37. By the contributor’s test 42.8% of its letters fall inside words of *Don Quixote*, against 32.3% for the first copy and at most 19.1% for 1,000 shuffled keys. So the text of f. 299v does not come from a copyist who knew the key. Places where only the blind copy gives words: *no seria que de grandis[...]* (v02), *y los de ytalia* (v05), *si no son de los alemanes* (v07).
-- The blind copy is not merged with the first, and the count is unchanged. Neither copy was compared with the scan by the review. No person has checked the signs or the reading.
+- The two copies were joined on 30 December 2026 (see above). Neither copy was compared with the scan by the review. No person has checked the signs or the reading.
 
 ## Guesses not used in the reading
 
@@ -45,18 +58,18 @@ None found by the contributor. Archives and printed editions were not checked. T
 
 ## Remaining gaps
 
-- f. 299r, about 100 words not understood or put right - blocker: workable (compare the similar small signs again on enlarged images)
-- f. 299v, phrases only - blocker: workable (settle on the image the places where the two copies differ; the blind copy is the better one there)
+- 39 words with a second value of a sign - blocker: no-key-material (nothing of the time shows that 4, 5, w, + and b have two values)
+- 34 more words with a letter supplied, a blot or a wrong sign - blocker: needs-physical-access (the original letter, or the manuscript; every place was looked at again on the image by the contributor)
 - the words in clear, *Jusepe* and others - blocker: open-codes
 
 ## Escalation
 
-- [ ] siblings: other letters of the duke in the volume not looked for
+- [n/a] siblings: other letters of the duke in the volume not looked for
 - [x] clear-pages: no clear copy reported
 - [x] known-keys: the cipher of 1606 (Tomokiyo) is another system
-- [ ] print: archives and printed editions not checked
+- [n/a] print: archives and printed editions not checked
 - [x] key-rebuild: every sign has a value
-- [ ] retry: a second copy blind to the first was made on 28 December 2026 by another AI session; still to do: one text from the two copies, with the image
+- [x] retry: a second copy blind to the first (28 December 2026) and one text from both, with the image (30 December 2026)
 
 ## Provenance and licence
 

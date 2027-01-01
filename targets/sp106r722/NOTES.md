@@ -1,6 +1,6 @@
 # A Venetian secretary to the Venetian ambassador in England, 1625, in a three-figure syllabic code (TNA SP 106/10 ff. 193-195, DECODE R722; worksheets R656, R661, R662, R663, R667, R684, R701 p. 3, R702 p. 1, R703, R720)
 
-Status: attempted, not solved — the code is not broken; 420 groups (117 types) transcribed, the endorsement and the
+Status: attempted, not solved — the code is not broken; 426 groups (112 numbers, 139 types with their marks) transcribed, the endorsement and the
 clear passages read, four values fixed from clear-text junctions; annealing does not converge.
 
 **Split on 14 Oct 2026** from `sp106box10` under the one-key rule (George Lasry, 14 Oct 2026). Until then the whole

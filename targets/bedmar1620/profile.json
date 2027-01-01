@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
  "target": "bedmar1620",
- "title": "Two cipher passages in the papers of the Count of Gondomar, Brussels, summer 1620 (BNE MSS/18421)",
+ "title": "Two cipher letters of the Marquis of Bedmar in the papers of the Count of Gondomar, Brussels, July and August 1620 (BNE MSS/18421)",
  "documents": [
   {
-   "id": "view152",
+   "id": "1620-07-21",
    "read": "read",
-   "shelfmark": "Madrid, Biblioteca Nacional de España, MSS/18421, view 152 (foot of a letter)",
-   "date": "summer 1620",
+   "shelfmark": "Madrid, Biblioteca Nacional de España, MSS/18421, views 152-153",
+   "date": "21 July 1620",
    "year": 1620,
    "country": "Spanish Netherlands",
    "route": "Brussels -> London",
@@ -24,17 +24,17 @@
     "partial": false
    },
    "length": {
-    "tokens": 151,
-    "distinct": 70,
+    "tokens": 207,
+    "distinct": 80,
     "unit": "code groups",
     "measured": true,
-    "file": "transcription_152.txt"
+    "file": "transcription_1620-07-21.txt"
    },
    "transcription": {
     "by": "llm from images",
     "source": "https://bnedigital.bne.es/bd/es/viewer?id=bf885291-2019-47d3-9417-42ee70347e93&page=152",
     "image_quality": "good",
-    "notes": "Copied by an AI session of Carlos Ortega; one copy; not compared with the image in the review."
+    "notes": "Two AI readers of Carlos Ortega, the second without the reading; they agree on 205 of 207 signs. Not compared with the image in the review."
    }
   },
   {
@@ -106,7 +106,7 @@
  "conditions": {
   "prior_solution": {
    "exists": "partial",
-   "where": "The letter of 5 August 1620 has its translation of the time in the volume (views 178-179). The key was reconstructed in print by José Luis Rodríguez Gómez, Avisos. Noticias de la Real Biblioteca 28, no. 98 (2022), pp. 6-8, from another letter. No reading of view 152 was found.",
+   "where": "The letter of 5 August 1620 has its translation of the time in the volume (views 178-179). The key was reconstructed in print by José Luis Rodríguez Gómez, Avisos. Noticias de la Real Biblioteca 28, no. 98 (2022), pp. 6-8, from another letter. No reading of the letter of 21 July was found.",
    "found": "during attempt",
    "used": true
   },
@@ -125,7 +125,7 @@
    "Claude (Claude Code), version not stated"
   ],
   "first_date": "unknown",
-  "last_date": "2026-12-28"
+  "last_date": "2026-12-30"
  },
  "solution": [
   {
@@ -168,17 +168,50 @@
    "what": "Three signs copied 4 are the crossed 4 (4t = l) on the photograph (contributor, version 2 of the copy; seen by the review on the contributor’s figure). 64 of 80 words.",
    "result": "worked"
   },
-  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
+  {
+   "date": "2027-01-01",
+   "kind": "verification",
+   "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "transcription",
+   "technique": [
+    "other"
+   ],
+   "what": "Views 152 and 153 copied again by two readers; the cipher goes on for three lines on view 153, with date and signature (contributor, issue #5947).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "reading",
+   "technique": [
+    "key matching"
+   ],
+   "what": "The whole letter of 21 July 1620 read with a table from the glosses of the volume, aligned again with the article of 2022 (contributor).",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Maintainers' recount (issue #5947): 97 of 100 words; nueuo, católica and underlined 22 are holes.",
+   "result": "worked"
+  }
  ],
  "outcome": {
   "class": "read",
   "key": "partial",
   "method": "read after matching with key from external sources",
-  "method_basis": "View 152 is read with the key printed in 2022, matched through a table that Carlos Ortega had built from the glosses of the volume; the letter of 5 August has its translation of the time.",
+  "method_basis": "The letter of 21 July is read with the key printed in 2022, matched through a table that Carlos Ortega had built from the glosses of the volume; the letter of 5 August has its translation of the time.",
   "first_break": false,
   "key_file": [
-   "key_152.tsv",
-   "table_v2.tsv"
+   "key_1620-07-21.tsv",
+   "table_v2.tsv",
+   "key_152.tsv"
   ],
   "key_evidence": "Two tables made apart from each other agree in 106 of 185 entries. Together they give 213 of 342 words of a letter whose translation neither had used (contributor's count).",
   "contribution": [
@@ -196,11 +229,11 @@
   },
   "parts": [
    {
-    "label": "View 152, foot of a letter",
-    "records": "view152",
+    "label": "Bedmar to Gondomar, 21 July 1620",
+    "records": "1620-07-21",
     "method": "read after matching with key from external sources",
     "extent": "complete",
-    "basis": "No gloss or translation found; 64 of 80 words."
+    "basis": "No gloss or translation found; 97 of 100 words."
    },
    {
     "label": "Bedmar to Philip III, 5 August 1620",
@@ -210,10 +243,10 @@
     "basis": "Clear translation of the time, views 178-179."
    }
   ],
-  "fraction_read": 0.8,
+  "fraction_read": 0.97,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "View 152: 64 of 80 words (decode.py --check). The letter of 5 August, known from its translation, is not counted.",
+  "fraction_read_source": "Letter of 21 July 1620: 97 of 100 words (letter_july.py --check). The letter of 5 August, known from its translation, is not counted.",
   "provenance": "contributed",
   "credits": [
    {
@@ -238,37 +271,37 @@
   ],
   "gaps": [
    {
-    "item": "view 152: 420, 22_, zu+, Z, sel and 105^",
+    "item": "nueuo and católica: marks on 137 and zu",
     "blocker": "open-codes",
-    "detail": "no value in either table, or one doubtful use"
+    "detail": "no gloss of the time shows the marked form"
    },
    {
-    "item": "view 152: the plain sign 4 in en[t]rada; de e de man; paz; nueu[o] edo; s[e]rá",
-    "blocker": "workable",
-    "detail": "only the signs 4 were looked at again on the image"
+    "item": "underlined 22",
+    "blocker": "open-codes",
+    "detail": "not in the glosses copied; estorbo is a guess"
    }
   ],
   "texts": [
    {
-    "doc": "view152",
-    "label": "Foot of a letter from Brussels, summer 1620 (view 152)",
-    "transcription": "transcription_152.txt",
-    "decryption": "decryption_152.txt",
-    "reading": "reading_152.md",
-    "translation": "translation_152.md",
+    "doc": "1620-07-21",
+    "label": "The Marquis of Bedmar to the Count of Gondomar, Brussels, 21 July 1620",
+    "transcription": "transcription_1620-07-21.txt",
+    "decryption": "decryption_1620-07-21.txt",
+    "reading": "reading_1620-07-21.md",
+    "translation": "translation_1620-07-21.md",
     "language": "es",
     "state": "read",
-    "read_share": 0.8,
-    "cipher_words": 80,
-    "holes": 16,
+    "read_share": 0.97,
+    "cipher_words": 100,
+    "holes": 3,
     "floor_used": false,
-    "summary": "The Duke of Bavaria has come to an arrangement with the Protestants of the Union, whose forces can now go to resist the king's new army.",
+    "summary": "The Duke of Bavaria has made a truce or peace with the Protestants of the Union. They can now go against the king's new army, and the undertaking will be much harder than was thought.",
     "reading_review": {
-     "grade": "B",
-     "by": "PR review of #4580 (AI agent, for the maintainers); not a person",
+     "grade": "A",
+     "by": "PR review of #5947 (AI agent, for the maintainers); not a person",
      "reader_kind": "model",
-     "date": "2026-12-28",
-     "note": "Two long Spanish sentences that hold together; 16 of 80 words are holes, and one stretch (de e de man) gives no sense."
+     "date": "2027-01-01",
+     "note": "Two full sentences that hold together, one word open."
     }
    }
   ]

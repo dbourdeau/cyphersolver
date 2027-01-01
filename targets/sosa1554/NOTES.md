@@ -4,7 +4,7 @@ Work by WAINUT (lccompany), 12 Nov 2026, with AI language-model agents viewing t
 checked the text. An independent AI language-model agent reviewed the work blind on 12 Nov 2026 (see "Independent
 review"); the changes made after it are listed there.
 
-Status: **read in part, open avenues** (letters 2-5: 3,913 of 4,056 cipher words, 96.5%, strict count, 30 Dec 2026). Letters 2, 3 and 5 are read, letter 4 is
+Status: **read in part, open avenues**. Letters 2-5 and the account of the Council of War of summer 1555: 4,517 of 4,666 cipher words (96.8%, strict count, 1 Jan 2027): letters 2-5 3,913 of 4,056, the account 604 of 610 (`guerra1555/`, catalogue 7043, PR #5943). Letters 2, 3 and 5 are read, letter 4 is
 read in part. Letter 1 is **decoded, not read**: the key is rebuilt from the clear copy and validated on held-out paragraphs, but the
 mechanical text does not build clean sentences. Letters 2-5 are the work of Carlos Ortega (coforfe, issue #5486); see "Letters 2-5" below.
 
@@ -153,6 +153,16 @@ Checked in the review (30 Dec 2026): our own decoder over all signs gives the po
 (protocol, table, copies of the test pages, test); `docs/_replay.py` reproduces letters 2-5. The new rule for two dots was tried on letter 1: 1,509 of 1,901 letters match
 against 1,524 of 1,948 before, which decides nothing.
 Not checked: the photographs (PARES answered 403 to one plain request, and we stopped); the Simancas draft; the contributor's tests, which we read but did not run. No person has checked the readings.
+
+## The Council of War's account, summer 1555 (`guerra1555/`, catalogue 7043, PR #5943, 1 Jan 2027)
+
+Work of Álvaro Lozano Murciego (elloza), with Claude; found by Brice Dudout (issue #1519). Simancas, Archivo General, Guerra y Marina, legajo 19, f. 118 ([PARES 4735509](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/4735509), images 366-369). It came as a target of its own and was moved here, because it is in the same cipher.
+
+- **What it is.** The list of what the Council of War gave the money to that four ships brought from New Spain in June 1555: 20 sums, 210,000 ducats. Of eleven of them it says that they are too small.
+- **The key was found a second time.** The contributor made it from the clear notes and figures in the margin, and then saw that it is the cipher of these letters. In 353 words that stand in both, 579 of 599 signs agree (96.7%). The two copies name the signs differently, so each keeps its own key file.
+- **Count.** 604 of 610 (99.0%): the contributor has 609; five words whose doubled vowel the signs do not give are holes here. The 20 sums written in cipher equal the 20 figures in the margin.
+- **Does it help with letters 1-5?** No gap of letters 2-5 closes: every sign there has a value, and the 80 words that miss are slips of the pen, cut margins and surnames. Letter 1 has to be copied again first. The account confirms independently the rule that two dots cancel a sign, and *V. M.*
+- Not compared with the images by us.
 
 ## Transcription doubts
 

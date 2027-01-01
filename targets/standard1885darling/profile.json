@@ -395,7 +395,7 @@
   },
   {
    "id": "1885-02-28",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "The Standard (London), Saturday 28 February 1885, no. 18,916, p. 1, col. 2 (Newspapers.com image 409508850)",
    "year": 1885,
    "date": "28 February 1885",
@@ -521,7 +521,7 @@
   }
  ],
  "outcome": {
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
   "method_basis": "Reciprocal 4x6-minus-XZ monoalphabetic substitution independently recovered from ciphertext alone via simulated annealing on the en-modern order-4 LM (derive_key.py); prior-art search subsequently confirmed that an anonymous London correspondent published the same key rule and deciphered 1 of the 14 notices (6 Feb 1885) on 7 Feb 1885, leaving 13 of 14 notices newly transcribed and read here.",
@@ -537,7 +537,7 @@
   "fraction_read": 0.9755,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "decode.py --check and docs/_replay.py --check: 1,395 of 1,430 cipher words (97.55%) and 5,967 of 5,999 cipher units (99.47%) exact across 14 notices (13 read, 1 read in part: 1885-02-28 at 41/44 = 93.2%) with 35 marked print/spelling slips and 0 unmarked differences (crisp image-only 1,365 of 1,430 words = 95.45%; 5,992/5,999 = 99.88% raw blind letter agreement).",
+  "fraction_read_source": "decode.py --check and docs/_replay.py --check: 1,395 of 1,430 cipher words (97.55%) and 5,967 of 5,999 cipher units (99.47%) exact across 14 notices (all 14 read; lowest 1885-02-28 at 41/44 = 93.2%) with 35 marked print/spelling slips and 0 unmarked differences (crisp image-only 1,365 of 1,430 words = 95.45%; 5,992/5,999 = 99.88% raw blind letter agreement).",
   "verification": [
    "key confirms",
    "statistical test"
@@ -545,6 +545,12 @@
   "provenance": "contributed",
   "first_break": false,
   "credits": [
+   {
+    "who": "contemporary",
+    "role": "prior solution",
+    "date": "1885-02-07",
+    "note": "London correspondent (not named) of the Bradford Daily Telegraph, 7 February 1885, p. 2: key rule and decipherment of the notice of 6 February 1885, printed also in other papers. Not used for the key here."
+   },
    {
     "who": "ajbeling",
     "role": "new cipher with solution",
@@ -571,7 +577,7 @@
   ],
   "texts": [
    {
-    "doc": "1884-12-17",
+    "doc": "1884-12-17", "reading_review": {"grade": "A", "by": "PR review of #5886 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2027-01-01", "note": "Read whole: clear English; 147 of 148 words exact."},
     "label": "The Standard, 17 December 1884 (28.)",
     "transcription": "transcription_1884-12-17.txt",
     "decryption": "decryption_1884-12-17.txt",
@@ -587,7 +593,7 @@
     "note": "147/148 cipher words exact (99.3%), 1 slip (tug), 627/628 units (99.8%); crisp image-only 141/148 (95.3%)."
    },
    {
-    "doc": "1884-12-26",
+    "doc": "1884-12-26", "reading_review": {"grade": "A", "by": "PR review of #5886 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2027-01-01", "note": "Read whole: clear English; 78 of 80 words exact."},
     "label": "The Morning Post, 26 December 1884 (28.)",
     "transcription": "transcription_1884-12-26.txt",
     "decryption": "decryption_1884-12-26.txt",
@@ -603,7 +609,7 @@
     "note": "78/80 cipher words exact (97.5%), 2 slips (EGMN, GCMB), 330/332 units (99.4%); crisp image-only 78/80 (97.5%)."
    },
    {
-    "doc": "1885-01-02",
+    "doc": "1885-01-02", "reading_review": {"grade": "A", "by": "PR review of #5886 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2027-01-01", "note": "Read whole: clear English; 144 of 146 words exact."},
     "label": "The Standard, 2 January 1885 (28.)",
     "transcription": "transcription_1885-01-02.txt",
     "decryption": "decryption_1885-01-02.txt",
@@ -619,7 +625,7 @@
     "note": "144/146 cipher words exact (98.6%), 2 slips (ktwoyckm, fcnnek), 627/628 units (99.8%); crisp image-only 136/146 (93.2%)."
    },
    {
-    "doc": "1885-01-09",
+    "doc": "1885-01-09", "reading_review": {"grade": "A", "by": "PR review of #5886 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2027-01-01", "note": "Read whole: clear English; 60 of 60 words exact."},
     "label": "The Standard, 9 January 1885 (28.)",
     "transcription": "transcription_1885-01-09.txt",
     "decryption": "decryption_1885-01-09.txt",
@@ -635,7 +641,7 @@
     "note": "60/60 cipher words exact (100.0%), 0 slips, 234/234 units (100.0%); crisp image-only 59/60 (98.3%)."
    },
    {
-    "doc": "1885-01-23",
+    "doc": "1885-01-23", "reading_review": {"grade": "A", "by": "PR review of #5886 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2027-01-01", "note": "Read whole: clear English; 212 of 214 words exact."},
     "label": "The Standard, 23 January 1885 (JGYFCTA)",
     "transcription": "transcription_1885-01-23.txt",
     "decryption": "decryption_1885-01-23.txt",
@@ -650,7 +656,7 @@
     "note": "212/214 cipher words exact (99.1%), 2 slips (lcymnykikgpkj, nbuon), 937/938 units (99.9%); crisp image-only 206/214 (96.3%)."
    },
    {
-    "doc": "1885-01-24",
+    "doc": "1885-01-24", "reading_review": {"grade": "A", "by": "PR review of #5886 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2027-01-01", "note": "Read whole: clear English; 48 of 50 words exact."},
     "label": "The Standard, 24 January 1885 (JGYFCTA, reader spoof)",
     "transcription": "transcription_1885-01-24.txt",
     "decryption": "decryption_1885-01-24.txt",
@@ -665,7 +671,7 @@
     "note": "48/50 cipher words exact (96.0%), 2 slips (etoq, qgmbita), 187/189 units (98.9%); crisp image-only 48/50 (96.0%)."
    },
    {
-    "doc": "1885-01-30",
+    "doc": "1885-01-30", "reading_review": {"grade": "A", "by": "PR review of #5886 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2027-01-01", "note": "Read whole: clear English; 228 of 236 words exact."},
     "label": "The Morning Post, 30 January 1885 (28.)",
     "transcription": "transcription_1885-01-30.txt",
     "decryption": "decryption_1885-01-30.txt",
@@ -681,7 +687,7 @@
     "note": "228/236 cipher words exact (96.6%), 8 slips, 1,009/1,016 units (99.3%); crisp image-only 226/236 (95.8%)."
    },
    {
-    "doc": "1885-02-06",
+    "doc": "1885-02-06", "reading_review": {"grade": "A", "by": "PR review of #5886 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2027-01-01", "note": "Read whole: clear English; 55 of 57 words exact."},
     "label": "The Standard, 6 February 1885 (SR jgyfcta)",
     "transcription": "transcription_1885-02-06.txt",
     "decryption": "decryption_1885-02-06.txt",
@@ -696,7 +702,7 @@
     "note": "55/57 cipher words exact (96.5%), 2 slips (sojb, wciefy), 217/219 units (99.1%); crisp image-only 53/57 (93.0%). Prior reading published 7 Feb 1885."
    },
    {
-    "doc": "1885-02-13",
+    "doc": "1885-02-13", "reading_review": {"grade": "A", "by": "PR review of #5886 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2027-01-01", "note": "Read whole: clear English; 211 of 217 words exact."},
     "label": "The Standard, 13 February 1885 (28.)",
     "transcription": "transcription_1885-02-13.txt",
     "decryption": "decryption_1885-02-13.txt",
@@ -712,7 +718,7 @@
     "note": "211/217 cipher words exact (97.2%), 6 slips, 892/898 units (99.3%); crisp image-only 209/217 (96.3%)."
    },
    {
-    "doc": "1885-02-20",
+    "doc": "1885-02-20", "reading_review": {"grade": "A", "by": "PR review of #5886 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2027-01-01", "note": "Read whole: clear English; 99 of 104 words exact."},
     "label": "The Standard, 20 February 1885 (28.)",
     "transcription": "transcription_1885-02-20.txt",
     "decryption": "decryption_1885-02-20.txt",
@@ -728,7 +734,7 @@
     "note": "99/104 cipher words exact (95.2%), 5 letter slips (415/420 units = 98.8%; crisp image-only 97/104 = 93.3%; 97/104 if colloquial sk = me and solid-set uliuoymk = ofcourse are also counted)."
    },
    {
-    "doc": "1885-02-25",
+    "doc": "1885-02-25", "reading_review": {"grade": "A", "by": "PR review of #5886 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2027-01-01", "note": "Read whole: clear English; 7 of 8 words exact. Short text, one slip."},
     "label": "The Standard, 25 February 1885 (28., reader spoof)",
     "transcription": "transcription_1885-02-25.txt",
     "decryption": "decryption_1885-02-25.txt",
@@ -744,7 +750,7 @@
     "note": "7/8 cipher words exact (87.5%, 1 slip Gtvtrsvom, meets <40-word floor), 31/33 units (93.9%)."
    },
    {
-    "doc": "1885-02-26a",
+    "doc": "1885-02-26a", "reading_review": {"grade": "A", "by": "PR review of #5886 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2027-01-01", "note": "Read whole: clear English; 6 of 7 words exact. Short text, one slip."},
     "label": "The Standard, 26 February 1885 (28., reply to spoof)",
     "transcription": "transcription_1885-02-26a.txt",
     "decryption": "decryption_1885-02-26a.txt",
@@ -760,7 +766,7 @@
     "note": "6/7 cipher words exact (85.7%, 1 slip Sgbk, meets <40-word floor), 32/33 units (97.0%)."
    },
    {
-    "doc": "1885-02-26b",
+    "doc": "1885-02-26b", "reading_review": {"grade": "A", "by": "PR review of #5886 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2027-01-01", "note": "Read whole: clear English; 59 of 59 words exact."},
     "label": "The Standard, 26 February 1885 (28., continuation)",
     "transcription": "transcription_1885-02-26b.txt",
     "decryption": "decryption_1885-02-26b.txt",
@@ -776,19 +782,19 @@
     "note": "59/59 cipher words exact (100.0%), 0 slips, 244/244 units (100.0%); crisp image-only 58/59 (98.3%)."
    },
    {
-    "doc": "1885-02-28",
+    "doc": "1885-02-28", "reading_review": {"grade": "A", "by": "PR review of #5886 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2027-01-01", "note": "Read whole: clear English; 41 of 44 words exact."},
     "label": "The Standard, 28 February 1885 (JGYFCTA.)",
     "transcription": "transcription_1885-02-28.txt",
     "decryption": "decryption_1885-02-28.txt",
     "reading": "reading_1885-02-28.md",
     "language": "en",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.9318,
     "cipher_words": 44,
     "holes": 3,
     "floor_used": false,
     "summary": "Claims to be closely watched, says the bankers in B. withhold money, and asks if 'your uncle at b-t-y' died intestate (possible hoax or reply).",
-    "note": "41/44 cipher words exact (93.2%, read in part: >=40 words), 3 slips (qgnibks, qcnbufj, ctuq), 185/187 units (98.9%); crisp image-only 41/44 (93.2%)."
+    "note": "41/44 cipher words exact (93.2%, read: the bar is 75% since 1 Jan 2027), 3 slips (qgnibks, qcnbufj, ctuq), 185/187 units (98.9%); crisp image-only 41/44 (93.2%)."
    }
   ],
   "validation": {

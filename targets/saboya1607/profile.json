@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "f299r",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Madrid, Biblioteca Nacional de España, Mss/1492, f. 299r",
    "date": "28 April 1607",
    "year": 1607,
@@ -25,22 +25,22 @@
     "partial": false
    },
    "length": {
-    "tokens": 888,
-    "distinct": 29,
+    "tokens": 891,
+    "distinct": 32,
     "unit": "symbols",
     "measured": true,
-    "file": "transcription.txt"
+    "file": "transcription_v4.txt"
    },
    "transcription": {
     "by": "llm from images",
     "source": "https://bnedigital.bne.es/bd/es/viewer?id=f2a609a2-4b06-4c18-8437-000108900d64&page=302",
     "image_quality": "fair",
-    "notes": "A chronicler's copy, not the original. One reader (a model). Small, similar signs; copying errors and misreadings cannot be told apart yet."
+    "notes": "A chronicler's copy, not the original. One text from two copies by AI readers, the second blind to the key, with a new look at the image where they differ."
    }
   },
   {
    "id": "f299v",
-   "read": "not read",
+   "read": "read",
    "shelfmark": "Madrid, Biblioteca Nacional de España, Mss/1492, f. 299v",
    "date": "28 April 1607",
    "year": 1607,
@@ -60,17 +60,17 @@
     "partial": false
    },
    "length": {
-    "tokens": 473,
-    "distinct": 26,
+    "tokens": 475,
+    "distinct": 29,
     "unit": "symbols",
     "measured": true,
-    "file": "transcription.txt"
+    "file": "transcription_v4.txt"
    },
    "transcription": {
     "by": "llm from images",
     "source": "https://bnedigital.bne.es/bd/es/viewer?id=f2a609a2-4b06-4c18-8437-000108900d64&page=302",
     "image_quality": "fair",
-    "notes": "A chronicler's copy, not the original. One reader (a model). Small, similar signs; copying errors and misreadings cannot be told apart yet."
+    "notes": "A chronicler's copy, not the original. One text from two copies by AI readers, the second blind to the key, with a new look at the image where they differ."
    }
   }
  ],
@@ -115,7 +115,7 @@
    "Claude (Claude Code), run by Carlos Ortega"
   ],
   "first_date": "2026-12-26",
-  "last_date": "2026-12-26"
+  "last_date": "2026-12-30"
  },
  "solution": [
   {
@@ -174,10 +174,29 @@
    ],
    "what": "Second copy of the signs by another AI session of the contributor, blind to the first copy and to the key (28 December 2026). Review: 91% of the signs agree once six sign names are matched, 93% of the letters. On f. 299v the blind copy scores -2.59 per letter, the first -2.99, the best of 500 shuffled tables -4.37.",
    "result": "worked"
-  }
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "transcription",
+   "technique": [
+    "other"
+   ],
+   "what": "One text from the two copies, the image looked at again where they differ and at every place in brackets, by AI readers without key or reading (contributor, issue #5947).",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Maintainers' recount of the new text (issue #5947): 254 of 327 words with the first value of each sign; 39 more need a second value and are holes.",
+   "result": "worked"
+  },
+  {"date": "2027-01-01", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 1362 tokens, 33 types, es-golden-age order 4: reading -2.248 per letter; random keys -4.747 (z 6.5); key annealed onto shuffled ciphertext best -3.244 (mean -3.283, z 39.7); annealer on the real text -2.249. Verdict: pass.", "result": "worked"}
  ],
- "outcome": {
-  "class": "read in part",
+ "outcome": {"validation": {"date": "2027-01-01", "model": "es-golden-age", "file": "validation.tsv", "tokens": 1362, "types": 33, "tokens_per_type": 41.27, "score": -2.248, "nulls": {"random keys": {"n": 200, "mean": -4.747, "sd": 0.382, "max": -3.963, "z": 6.5, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -3.283, "sd": 0.026, "max": -3.244, "z": 39.7, "p": 0.1429}}, "power": -2.249, "verdict": "pass", "notes": "claimed per-occurrence score -2.032; polyphony 0.052; 4 unread tokens left out; annealer on the real text from random keys reached -2.249"}, 
+  "class": "read",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
   "method_basis": "Solved from f. 299r by annealing over letter tables with a Spanish letter model, then checked sign by sign; tried on f. 299v.",
@@ -185,14 +204,11 @@
    "transcription",
    "key recovered"
   ],
-  "fraction_read": 0.541,
+  "fraction_read": 0.777,
   "fraction_read_method": "measured",
-  "fraction_read_unit": "tokens",
-  "fraction_read_source": "Counted in letters, f. 299r only: 480 of 888 letters stand in 127 words that the key gives whole. F. 299v (473 letters) is decoded, not read, and is not counted.",
-  "verification": [
-   "matched control",
-   "historical consistency"
-  ],
+  "fraction_read_unit": "words",
+  "fraction_read_source": "254 of 327 words, both pages, first value of each sign only (count_v4.py). Before: 480 of 888 letters of f. 299r.",
+  "verification": ["matched control", "historical consistency", "statistical test"],
   "provenance": "contributed",
   "credits": [
    {
@@ -204,21 +220,21 @@
    {
     "who": "coforfe",
     "role": "solution",
-    "note": "Transcription, key, reading and translation, with Claude Code; CC BY 4.0.",
+    "note": "Transcription, key, reading and translation, with Claude Code; CC BY 4.0; one text from two copies (issue #5947).",
     "date": "2026-12-26",
     "source": "https://github.com/dbourdeau/cyphersolver/issues/4274"
    }
   ],
   "gaps": [
    {
-    "item": "f. 299r: about 100 words not understood or put right",
-    "blocker": "workable",
-    "detail": "settle on enlarged images the places where the two copies differ"
+    "item": "39 words with a second value of a sign",
+    "blocker": "no-key-material",
+    "detail": "4 = h, 5 = p, w = x or j, + = g, b = i; nothing of the time shows them"
    },
    {
-    "item": "f. 299v: phrases only",
-    "blocker": "workable",
-    "detail": "the same; the key gives a value to every sign, but the text is too faulty to build sentences"
+    "item": "34 words with a letter supplied, a blot or a wrong sign",
+    "blocker": "needs-physical-access",
+    "detail": "a faulty copy; the original letter was not looked for"
    },
    {
     "item": "the words in clear (Jusepe, aumenta, a cuenta, azer, ples, quan)",
@@ -230,39 +246,54 @@
    {
     "doc": "f299r",
     "label": "f. 299r",
-    "transcription": "transcription.txt",
-    "decryption": "decryption.txt",
-    "reading": "reading.md",
-    "reading_section": "f. 299r",
-    "translation": "translation.md",
+    "transcription": "transcription_v4.txt",
+    "decryption": "decryption_v4.txt",
+    "reading": "reading_v4.txt",
+    "translation": "translation_v4.md",
     "language": "es",
-    "state": "read in part",
-    "read_share": 0.541,
+    "state": "read",
+    "read_share": 0.778,
     "floor_used": false,
-    "summary": "The duke seems to write about the choice of a pope: Serafino, Verona and Baronio are of the party against the king's. Cardinal Aldobrandino is in bed with a continuous fever. Among those put forward, creatures of Aldobrandino, one could easily be chosen, and Cardinal Ginnasi would have his support.",
+    "summary": "If this pope fails, one must look to one of three: Serafino, Verona and Baronio. Cardinal Aldobrandino has a dangerous fever. One of his creatures is easy to make pope, and Ginnasi would suit him. The cardinals in Spain should be sent.",
     "reading_review": {
      "grade": "B",
-     "by": "PR review of #4274 (AI agent, for the maintainers); not a person",
+     "by": "PR review of #5947 (AI agent, for the maintainers); not a person",
      "reader_kind": "model",
-     "date": "2026-12-26",
-     "note": "Connected Spanish in stretches, with cardinals of 1607 named in full; about half of the letters are in words put right or not understood."
+     "date": "2027-01-01",
+     "note": "Connected Spanish now, still a faulty copy."
     },
-    "note": "Share by letters: 480 of 888."
+    "note": "Before 1 January 2027 f. 299r was read in part (480 of 888 letters) and f. 299v decoded, not read.",
+    "cipher_words": 212,
+    "holes": 47
    },
    {
     "doc": "f299v",
     "label": "f. 299v",
-    "transcription": "transcription.txt",
-    "decryption": "decryption.txt",
-    "reading": "reading.md",
-    "reading_section": "f. 299v",
-    "translation": "translation.md",
+    "transcription": "transcription_v4.txt",
+    "decryption": "decryption_v4.txt",
+    "reading": "reading_v4.txt",
+    "translation": "translation_v4.md",
     "language": "es",
-    "state": "decoded, not read",
-    "summary": "Phrases only: so many interests, some who are not of the Germans, others of other factions."
+    "state": "read",
+    "summary": "The cardinals in Spain have weight and money. Gondi is too old to leave his chair, and the Italians are split into factions. The king's servants should be enough to shut others out and help those he likes.",
+    "read_share": 0.774,
+    "cipher_words": 115,
+    "holes": 26,
+    "floor_used": false,
+    "note": "Before 1 January 2027 f. 299r was read in part (480 of 888 letters) and f. 299v decoded, not read.",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #5947 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2027-01-01",
+     "note": "Reads in sentences; the clear word \"aumenta\" stays unexplained."
+    }
    }
   ],
-  "key_file": "key.tsv",
+  "key_file": [
+   "key_v3.tsv",
+   "key.tsv"
+  ],
   "notes": "No image in the repository. Contributor's repository: https://github.com/coforfe/carta-saboya-1607",
   "key_evidence": "The table made on f. 299r was tried once on f. 299v, set aside before: every sign had a value and the letters score as faulty Spanish, far above shuffled tables. The names Aldobrandino, Baronio, Serafino, Verona and Gimnasio are cardinals of 1607."
  }

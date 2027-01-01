@@ -182,6 +182,8 @@ Encinas, via Google Books.
 
 ## Independent verification (31 December 2026)
 
+(Maintainers' note, 1 Jan 2027: this section is the contributor's account. The blind copy itself was not submitted, so the comparison cannot be repeated from the folder. The reading and the transcription were made by an AI model. In the review p. 8 of the same PDF was compared with the transcription, not blind: all 131 groups agree.)
+
 Performed an independent blind verification directly from UNM FAPECFT item `507` PDF (SHA-256 `e8a5baee79318c9c0b8c084ffaa5e9fb922c784bdbc58e8f6e25163dd76772f6`, exact match to `sources.tsv`). PDF p. 8 (fol. 8) was rendered at 300 dpi (with a tight crop of the typed body and neighbor context pages 7 and 9 at 150 dpi), and a complete blind transcription was frozen before opening any repository transcription, key, or reading files. All existing contributor files (`transcription.txt`, `key.tsv`, `decryption.*`, `reading.md`, `translation.md`, `faults.*`, `fit.*`, `known_tables.*`, `replay.*`, `SHA256SUMS`, `sources.tsv`, `validation.tsv`) were left untouched.
 
 - **Cipher transcription (`131/131` exact match):** Every single two-digit group across all four cipher runs (`R1 = 40`, `R2 = 27`, `R3 = 30`, `R4 = 34`; `49` distinct types) matched `transcription.txt` verbatim with `0` discrepancies. Every typed fault (`12, 22, 20, 12, 46, 33, 33, 48`) and the overtyped `42` on line 9 group 14 are visually confirmed on the scan as genuine features of the received copy, not transcription errors. Minor spacing note in the clear text: the sheet prints `VD.PARA` without a space (`transcription.txt` prints `VD. PARA`); clear typos `SUPERIO`, `PARATICIPANDOLE`, and `CSLLES` match the scan.

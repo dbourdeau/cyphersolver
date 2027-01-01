@@ -142,6 +142,8 @@ The key, the reading of m0001 and its translation come from joaocpst-code, issue
 
 ## Independent verification (31 December 2026)
 
+(Maintainers' note, 1 Jan 2027: this section is the contributor's account. The blind copy itself was not submitted, so the comparison cannot be repeated from the folder. The reading and the transcription were made by an AI model. In the review the scripts gave the figures below; the scans were not opened.)
+
 Performed a true-blind independent verification (kubafracek, with Google Gemini in Antigravity) against all four original DigitArq scans of ANTT PT/TT/CAM/M15 (`70a181c91c944a74bed573252735928b`), fetched via the public DigitArq API (`/api/rdigital/dissemination`):
 
 - `PT-TT-CAM-M15_m0001.jpg` (`77220803`, `889,432` bytes, `3063x2331`, SHA-256 `ed0c63fa9f5b9519cdcc22673def9b4ebfd28f3335dcb01dbe9d0534962359fe`)

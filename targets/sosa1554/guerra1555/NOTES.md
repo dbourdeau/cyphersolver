@@ -1,7 +1,9 @@
 # guerra1555: what the Council of War did with the New Spain money of 1555
 
+Moved here on 1 January 2027 from `targets/guerra1555` (PR #5943), by the rule of one entry for each key. The text below is the contributor's; the profile sent with it is `profile_PR5943.json`. The scripts run from this folder as before. The count of the folder `sosa1554` is stricter: five words in which the reader doubled a vowel (*proveer*, *de España*, *cree* twice, *créese*) and *[?de]* are holes, so 604 of 610.
+
 Status: read. 609 of 610 cipher words are sure (99.8 %); one is probable, a slip of the writer. All the signs of the three pages and of the endorsement were copied.
-Key state: recovered here. Method: key recovered based on adjacent plaintext (the clerk's clear notes and figures in the margin). The same key was already in this repository, in [sosa1554](../sosa1554/letters2-5/key.tsv); we found that after our key was finished (see "The same cipher in sosa1554").
+Key state: recovered here. Method: key recovered based on adjacent plaintext (the clerk's clear notes and figures in the margin). The same key was already in this repository, in [sosa1554](../letters2-5/key.tsv); we found that after our key was finished (see "The same cipher in sosa1554").
 
 AGS, Guerra y Marina, legajo 19, f. 118 (GYM,LEG,19, [PARES 4735509](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/4735509), images 366-369 of 519); catalogue entry 7043. Found by Brice Dudout (issue #1519). Claimed in #5937. No image is republished here. The records of PARES allow images of public-domain documents to be used without prior permission if the Ministry of Culture and the source are named.
 
@@ -79,8 +81,8 @@ By Claude Opus 5.6, from enlarged images, in one session on 1 January 2027, with
 - **The key of other letters:** see "The same cipher in sosa1554": 96.7 % of 599 signs agree with a key made by others from other texts.
 - **Shuffled keys** (`controls/shuffled.py`): key −4.495, best of 1000 shuffled −5.444, mean −5.898. It does not test the word signs.
 - `python controls/check_reading.py`: the cipher words of `reading.md` and `words.tsv` are the same.
-- `docs/_check_reading.py guerra1555`: clean share 0.763, "readable".
-- `docs/_validate.py guerra1555`: pass. Reading −2.185 per letter; random keys −4.064 (best −3.435); keys fitted to shuffled text −2.659 (best −2.638). Its negative control (`--quick --control`) does not pass. Model es-modern; the period model could not be built here, because a download failed.
+- `docs/_check_reading.py guerra1555` (before the move): clean share 0.763, "readable".
+- `docs/_validate.py guerra1555` (before the move): pass. Reading −2.185 per letter; random keys −4.064 (best −3.435); keys fitted to shuffled text −2.659 (best −2.638). Its negative control (`--quick --control`) does not pass. Model es-modern; the period model could not be built here, because a download failed.
 - **Review:** a second Claude Opus 5.6 agent, which had not made the reading, read it as sentences against the translation (grade A) and checked five items, 423 signs, from image to reading: no wrong sign. Its corrections to these notes are in. It saw the reading before the comparison with sosa1554. It is a model review, made at the contributor's request.
 - No person has checked the transcription, the reading or the translation.
 

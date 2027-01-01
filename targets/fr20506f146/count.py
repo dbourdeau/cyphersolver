@@ -1,6 +1,6 @@
 """Check the word list against key + transcription, and count. usage: count.py [folder]"""
 import os,sys,re
-H=sys.argv[1] if len(sys.argv)>1 else os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+H=sys.argv[1] if len(sys.argv)>1 else os.path.dirname(os.path.abspath(__file__))
 def f(*n):
     for x in n:
         if os.path.exists(os.path.join(H,x)): return open(os.path.join(H,x),encoding='utf-8').read()

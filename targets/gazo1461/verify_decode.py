@@ -11,8 +11,10 @@ import re
 import sys
 from collections import Counter
 
-SRC = "/home/hatch/workspace/research_notes/decode-r5451/solution_pasted_2026-12-30.md"
-OUT = "/home/hatch/workspace/research_notes/decode-r5451/decode_my.txt"
+# Maintainers, 1 Jan 2027: local paths replaced. Input = the text of issue #5439, saved as a file.
+# Run: python verify_decode.py <file>
+SRC = sys.argv[1]
+OUT = __file__.replace("verify_decode.py", "decode_my.txt")
 TARGET_HASH = "9147c4d0ef08ca93478240ef32bec579016fba796a0abfaee640290502f017e5"
 
 text = open(SRC, encoding="utf-8").read()

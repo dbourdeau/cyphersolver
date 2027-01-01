@@ -110,6 +110,8 @@ readable as cipher).
 
 ## Independent verification (31 December 2026)
 
+(Maintainers' note, 1 Jan 2027: this section is the contributor's account. The blind copy itself was not submitted, so the comparison cannot be repeated from the folder. The reading and the transcription were made by an AI model. In the review both replay scripts ran; the scans were not opened.)
+
 Performed an independent blind verification (kubafracek, with Google Gemini in Antigravity) across all three postcards in the family before opening any repository transcription, key, reading, or notes files:
 
 - Scans downloaded and inspected blind:

@@ -30,7 +30,7 @@ The protocol was hashed before any image of 00003-007 was opened, with 會密 na
 | rule of item 00007-009 | 1 of 48 | 1 of 45 | 0 |
 | 革密, 新革密, 相密, 帷密, 集密, 平密, 參密, 達密; rules of 00007-002, -006, -010, -019, -020, -023, -039 | 0 | 0 | 0 |
 | candidates: 介密, 滌密, 禧密 (#5786), 學密 in two forms (#5787), 傑密 (#5793), 勝密 in two forms (#5794), 新演密, 須密 (#5796), 黨密 (#5785) | 0 | 0 | 0 |
-| four candidate rules from the same project, not yet published (A, B, C, D in `replay.py`) | 0, 0, 1, 1 of 92 | 0, 0, 0, 2 of 85 | 0 |
+| four candidate rules from the same project (A, B, C, D in `replay.py`; B is the rule of 新軍密, #5810, #5813, #5814) | 0, 0, 1, 1 of 92 | 0, 0, 0, 2 of 85 | 0 |
 | additive key 花落知多少 (`research/taiwan_0046_009`) | 0 | 0 | 0 |
 
 Every line but the first failed. The telegrams of 葉楚傖 (#5775), 唐生智 (#5791) and 何應欽 (#5797, #5800) bring no rule of their own.

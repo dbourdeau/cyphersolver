@@ -1,4 +1,42 @@
-# Falces to Villagarcía, Vienna, 1678–79
+# Don Juan José de Austria's office cipher, 1677–79: a letter to Flanders and six dispatches of Falces from Vienna
+
+Status: read in part, open avenues. One document is read: Don Juan José de Austria, 23 October 1677, 459 of 496 cipher words (92.5%).
+The six Vienna dispatches are decoded, not read; each has a Spanish decipherment of the time.
+Key state: partial. [key.tsv](key.tsv) is the table of December 2026 (180 numbers); [key_v2.tsv](key_v2.tsv) has the same values and 54 more.
+
+## Don Juan José de Austria, San Lorenzo, 23 October 1677
+
+Biblioteca Nacional de España, Mss/2415, ff. 73r–74v ([viewer](https://bnedigital.bne.es/bd/es/viewer?id=b3e43518-b2b7-46ed-8731-eb9fb1fcf117&page=78), images 78 right to 80 left). Found, copied and read by Carlos Ortega (coforfe) with Claude, issue #5923.
+[Signs](texts/1677-10-23/cipher.txt) · [key output](texts/1677-10-23/mechanical.txt) · [Spanish](texts/1677-10-23/reading.txt) · [English](texts/1677-10-23/translation.md) · [script](letter1677.py)
+
+Don Juan, first minister of Charles II, writes to a governor in Flanders. The volume and the subject point to the Duke of Villahermosa; the letter does not name him (inferred). The writer is known from the flourish at the end (inferred). The opening and the close are in clear.
+
+- The governor's leave is not decided yet. The Prince of Vaudemont is to command the cavalry.
+- The troops of the Emperor and of the Duke of Lorraine should take winter quarters on this side of the Rhine; a hundred thousand reales of eight are sent for it. On this rests "the rescue of this ship in the dangerous storm".
+- The Emperor has called away the commissary general Capeliers, whom the governor wanted to use.
+
+**How it was read.** The December table of this folder gave most of the text at once: the letter was read after matching with a key from outside it. Ortega added 49 values from this letter (the sense and the order of the table) and 5 from other letters of Don Juan in Mss/2415 with a decipherment of the time (334 *haviendo*, 387 *medio*, 431 *otro*, 464 *parece*, 471 *quenta*). 73 of the 1,035 numbers use a value taken from this letter. key_v2.tsv names the source of each value.
+
+**Count.** 459 of 496 words. The contributor has 463 of 498. The contributor's program counts two full stops as words, and two words are holes here: *entenderá*, where the cipher has en-te-n-ra, and *recivirá*, where it has re-ci-vi-ri-a. 129 stands twice where the sense needs *on* and the table has *un*: holes.
+
+**Tests.** On five lines of a letter of 10 March 1678 that were set aside (f. 18r), key v2 gives 95% of the letters of the decipherment of the time, the first key 92%, the best of 200 shuffled tables 37% (contributor's record, not run again). On the six Vienna dispatches key v2 changes little (`letter1677.py`, likeness of letters):
+
+| Dispatch | key.tsv | key_v2.tsv |
+|---|---:|---:|
+| 1678-06-05 | 0.955 | 0.956 |
+| 1678-06-12 | 0.939 | 0.939 |
+| 1678-06-19 | 0.923 | 0.922 |
+| 1678-08-21 | 0.928 | 0.928 |
+| 1678-11-27 | 0.946 | 0.947 |
+| 1679-02-05 | 0.796 | 0.814 |
+
+Values that come from the letter of 1677 and fit there: 278 *estado*, 334 *haviendo*, 48 and 58 *i* (Alemania), 14 *m* (alumbre), 431 *otro*. In the dispatch of 5 February 1679, 498 stands where the text has *Su Santidad*, next to 496 and 497: one place, proposed, not in the table.
+
+**Not checked.** No page image was opened by the maintainers. The numbers were copied once by an AI model. No person has checked the copy or the reading.
+
+**Next.** Six other letters of Don Juan in Mss/2415 (between ff. 9r and 41r) have decipherments of the time and would complete the table.
+
+# The six Vienna dispatches: Falces to Villagarcía, 1678–79
 
 **A partial numeric table for six Spanish dispatches.** Five dispatches from 1678
 supply the proposed readings. The 5 February 1679 cipher gives a separate comparison.
@@ -17,7 +55,7 @@ dispatch. Both the repetition and the unknown remain visible in the output.
 The Biblioteca Nacional de España preserves Spanish office decipherments alongside the cipher
 passages in [MSS/7942, volume 5 of Villagarcía’s correspondence][bne]. These inserts supply
 the comparison text. The proposed assignments come from matching the groups to the inserts.
-No historical key sheet was recovered. The output still has gaps, so every document is
+No historical key sheet was recovered. The output still has gaps, so each of these six documents is
 classified as **decoded, not read**.
 
 ## The documents
@@ -148,6 +186,14 @@ independence, the accuracy of each assignment or a probability of historical cor
 
 ## Transcription doubts
 
+Letter of 23 October 1677 (by the contributor):
+
+- 265? (f. 73v.09) - read: 26 5; checked: image, decode; a point stands between 26 and 5
+- line ends of f. 73v and f. 74v - read: covered by the binding, marked …; checked: image, decode; open
+- 8 before *Lorena* (f. 74r.15) - read: 8 (*que*), where the sense needs *de*; checked: image, decode; a clear 8, kept as a hole
+
+The six dispatches:
+
 The [slot index](doubts.tsv) lists 101 positions including unresolved codes.
 Below, source token (folio, coded line, slot) → output records the revised
 reading. Checks compare image enlargements, mechanical context and Opus’s
@@ -244,6 +290,13 @@ and `·` for punctuation.
 
 ## Remaining gaps
 
+- letter of 1677: 23 words at line ends in the binding - blocker: needs-physical-access
+- letter of 1677: 60, 149, 191, 354, 451, 454 - blocker: open-codes; once each, in none of six other letters with a text of the time, except 60, which stays ambiguous
+- letter of 1677: clerk's slips and 129 for *on* - blocker: no-key-material
+- the six dispatches - blocker: workable; run key v2 on them again and settle the provisional values
+
+Details for the six dispatches:
+
 - **Open codes.** The five 1678 texts have 26 unassigned slots. Twenty are
   unreadable. The other six are [listed separately](unresolved.tsv), including
   three fragments (`2?`, `14?`, `1200?`). Compare `48` at 161v L14.1 and 269v L10.12.
@@ -258,14 +311,16 @@ and `·` for punctuation.
 
 ## Escalation
 
-- [x] siblings - Compared six dispatches in MSS/7942. Other correspondence may add examples.
-- [x] clear-pages - Located all six office inserts. See the folio table above.
-- [ ] known-keys - Against the linked Carpio and Balbases reconstructions, the 176 nonempty numeric readings match 0 of 36 and 2 of 47 shared digit strings respectively. Other candidate tables remain unchecked.
-- [ ] print - Check editions for these specific dates. The earlier Genoa study gives context.
-- [x] key-rebuild - Built the partial numeric table from the five 1678 pairs. Preserve unresolved values.
-- [x] retry - Compared the two model readings and replayed both scripts. Remaining doubts are indexed above.
+- [x] siblings: Compared six dispatches in MSS/7942. Other correspondence may add examples.
+- [x] clear-pages: Located all six office inserts. See the folio table above.
+- [x] known-keys: the letter of 1677 was matched with this key. Against the linked Carpio and Balbases reconstructions, the 176 nonempty numeric readings match 0 of 36 and 2 of 47 shared digit strings respectively. Other candidate tables remain unchecked.
+- [n/a] print: no edition of the letter of 1677 was found by the contributor; editions for the dates of the dispatches were not checked. The earlier Genoa study gives context.
+- [x] key-rebuild: Built the partial numeric table from the five 1678 pairs. Preserve unresolved values.
+- [x] retry: Compared the two model readings and replayed both scripts. Remaining doubts are indexed above.
 
 ## Prior work and credit
+
+Brice Dudout found the Villahermosa correspondence, in which the letter of 1677 stands (lead 2253, issue #254). Carlos Ortega (coforfe) found the letter itself, copied it, added the values of key_v2.tsv and read it (issue #5923, CC BY 4.0, https://github.com/coforfe/carta-juan-jose-austria-1677). The contributor found no earlier reading of it.
 
 CypherSolver's [earlier search of the Villagarcía volumes][sweep] and work on
 [Carpio][carpio] and [Balbases][balbases] provide context for this reconstruction.

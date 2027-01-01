@@ -22,7 +22,7 @@ In Orléans, civil dissensions continue, threatening some notable harm.
 
 ## R5620 · f. 190r
 
-**Strict read share: 229 of 259 cipher words (88.4%, `read in part`; 881 of 1,074 code groups; 30 holes = 26 physical left-margin binding-gutter restorations `[...]` + 4 hapax Grade-M codes).** Including the 26 unambiguous 1–2 digit gutter restorations gives 255 of 259 Grade-I words (98.5%) and 259 of 259 words read in sense (100.0%).
+**Strict read share: 229 of 259 cipher words (88.4%, `read`; 881 of 1,074 code groups; 30 holes = 26 physical left-margin binding-gutter restorations `[...]` + 4 hapax Grade-M codes).** Including the 26 unambiguous 1–2 digit gutter restorations gives 255 of 259 Grade-I words (98.5%) and 259 of 259 words read in sense (100.0%).
 
 ### Italian
 

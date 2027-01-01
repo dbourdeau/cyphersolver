@@ -169,6 +169,13 @@
     "date": "2026-12-03",
     "source": "https://github.com/dbourdeau/cyphersolver/issues/1519",
     "note": "Found the document in the TAMIS sweep of PARES."
+   },
+   {
+    "who": "elloza",
+    "role": "solution",
+    "date": "2027-01-01",
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/5943",
+    "note": "Transcription, key, reading and translation, with Claude (AI)."
    }
   ],
   "gaps": [],
@@ -189,14 +196,7 @@
     "cipher_markup": "**",
     "summary": "What the Council of War assigned the money to that came from New Spain in June 1555, part of it taken from merchants and passengers: 20 sums, 210,000 ducats, for garrisons, galleys, fortresses and troops for Italy, eleven of them said to be too little.",
     "note": "609 of 610 cipher words are sure (COUNT.txt).",
-    "reading_review": {
-     "grade": "A",
-     "by": "Claude Opus 5.6 (Anthropic), a second agent that did not make the reading",
-     "date": "2027-01-01",
-     "reader_kind": "model",
-     "independent": false,
-     "note": "Made at the contributor's request before the pull request. Reading and translation read as sentences; five items (423 signs) checked from image to reading, no wrong sign. Changed after it: Su Magestad to Vuestra Magestad (two places), and the cancelled sign at 3.11. Not the maintainers' review."
-    }
+    "reading_review": {"grade": "A", "by": "PR review of #5943 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2027-01-01", "note": "Read whole: a list of 20 sums with their purposes, connected throughout; the sums equal the margin figures. 609 of 610 words."}
    }
   ]
  }

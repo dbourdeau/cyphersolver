@@ -160,7 +160,7 @@
     "notes": "Honestly classified as already solved because the 1863 War Department decipherment and captured six-alphabet key chart have been in print since Bates (1907). Mechanical replay verifies 96/96 enciphered words (92 alphabetic + 4 numeric; 81/92 alphabetic words exact under strict p. 77, 11 encipherment-slip words marked, 0 unmarked diffs; matched control in control.py / control_result.json using lang/lm.py en-modern), catches Bates's omitted cipher word 'The' before 12000 and unenciphered 'reaches you', and disproves Bates's p. 76 attribution of this code to thompson1864.",
     "texts": [
       {
-        "doc": "cammack-18dec1863",
+        "doc": "cammack-18dec1863", "reading_review": {"grade": "A", "by": "PR review of #5885 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2027-01-01", "note": "Read whole: clear English. 85 of 96 words come exactly from the key; the decipherment of 1863 gives the other 11, which hold slips. Compared with the facsimile and with the 1863 text."},
         "label": "J. H. Cammack to J. P. Benjamin (via Alex. Keith Jr.), 18 December 1863 (Bates 1907, p. 73)",
         "transcription": "transcription.txt",
         "decryption": "decryption.txt",

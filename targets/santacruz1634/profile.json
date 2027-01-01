@@ -182,6 +182,41 @@
     "image_quality": "good",
     "notes": "First visual reading frozen before decoding; independent blind transcription by Claude Opus, nine differences adjudicated on the image by the contributor. Not compared with the image here."
    }
+  },
+  {
+   "id": "ags_est_3591_181_2",
+   "read": "read",
+   "shelfmark": "Simancas, Archivo General, EST,LEG,3591,181,2 (PARES 6174713)",
+   "date": "1633 (PARES)",
+   "year": 1633,
+   "country": "Italy",
+   "route": "Turin -> Genoa",
+   "places": {
+    "from": "Turin",
+    "to": "Genoa"
+   },
+   "language": "Spanish",
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "separate folio",
+     "interlinear"
+    ],
+    "source": "EST,LEG,3591,183 (PARES 3681402), the decipherment of the time; another one between the lines, struck out."
+   },
+   "length": {
+    "tokens": 141,
+    "distinct": 72,
+    "unit": "symbols",
+    "measured": true,
+    "file": "turin1633/transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/6174713",
+    "image_quality": "fair",
+    "notes": "Thirteen groups corrected by shape on the image. One AI reader (Claude, for the contributor), in the PARES viewer. No person has compared it with the image."
+   }
   }
  ],
  "system": {
@@ -317,7 +352,21 @@
    "what": "Recounted under the PR #4889 / #4993 clear-copy rule (recount.py --check, clear_words_2026-12-30.tsv). On D.118 (5484), cartas (Vplain X) and relacion (117) stand verbatim in the clear passage of signed duplicate D.117 (vandergalien/5484/D117/transcription.txt:5), raising D.118 from 16 of 19 (84.2%, 3 holes) by the key alone to 18 of 19 (94.7%, 1 hole; qualifies for read under the <40-word floor) and the six-letter folder from 620 of 657 (94.4%, 37 holes) to 622 of 657 (94.7%, 35 holes). Word 10 of D.118 (18 6 tt = y g s vs D.117 clear vras) stays open. The other five letters have no clear copy and are unchanged. The D.117 scan was not re-opened for this recount. Transcription, key, decryption, state, and reading_review are unchanged.",
    "result": "worked"
   },
-  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 2 texts now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
+  {
+   "date": "2027-01-01",
+   "kind": "verification",
+   "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 2 texts now read; class read in part -> read. No word was read or counted again.",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "sibling key",
+   "technique": [
+    "key matching"
+   ],
+   "what": "EST,LEG,3591,181,2 (issue #5956), a chapter from Turin of 1633, is in this key: 31 of 59 words by the key of D.113, 40 with seven sign matches, 59 with the decipherment of the time.",
+   "result": "worked"
+  }
  ],
  "outcome": {
   "class": "read",
@@ -328,10 +377,10 @@
    "transcription",
    "key recovered"
   ],
-  "fraction_read": 0.947,
+  "fraction_read": 0.951,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "recount.py --check (30 Dec 2026, PR #4889 rule): 622 of 657 cipher words (94.7%, 35 holes) with signed duplicate D.117 (vandergalien/5484/D117/transcription.txt; clear_words_2026-12-30.tsv): 620 of 657 (94.4%, 37 holes) by the key alone (vandergalien/*/words.tsv, decode_1634.py: D.113 91/94, D.99 130/136, D.107 103/110, D.118 16/19, D.143 112/117, D.145 168/181) plus 2 words on D.118 (cartas, relacion -> D.118 18/19 = 94.7%, 1 hole; 18 6 tt = y g s vs vras kept open).",
+  "fraction_read_source": "681 of 716 cipher words: the six letters of the King, 622 of 657, and the chapter from Turin (turin1633), 59 of 59 with its decipherment of the time. recount.py --check (30 Dec 2026, PR #4889 rule): 622 of 657 cipher words (94.7%, 35 holes) with signed duplicate D.117 (vandergalien/5484/D117/transcription.txt; clear_words_2026-12-30.tsv): 620 of 657 (94.4%, 37 holes) by the key alone (vandergalien/*/words.tsv, decode_1634.py: D.113 91/94, D.99 130/136, D.107 103/110, D.118 16/19, D.143 112/117, D.145 168/181) plus 2 words on D.118 (cartas, relacion -> D.118 18/19 = 94.7%, 1 hole; 18 6 tt = y g s vs vras kept open).",
   "first_break": true,
   "verification": [
    "contemporary decipherment",
@@ -386,6 +435,21 @@
     "note": "The contributor credits Brice Dudout for the inventory of the Santa Cruz papers and key A (santacruz1630, issue #183).",
     "date": "2026-12-09",
     "source": "https://github.com/dbourdeau/cyphersolver/issues/1596"
+   },
+   {
+    "who": "coforfe",
+    "role": "identification",
+    "date": "2027-01-01",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5956",
+    "note": "Carlos Ortega, with Claude: found that the chapter from Turin is in this key; copy, comparison with the decipherment of the time, nine values.",
+    "covers": "the chapter of 1633"
+   },
+   {
+    "who": "contemporary",
+    "role": "prior solution",
+    "date": "1633",
+    "note": "Decipherment of the chapter, EST,LEG,3591,183.",
+    "covers": "the chapter of 1633"
    }
   ],
   "gaps": [
@@ -539,6 +603,28 @@
      "note": "Coherent letter; 13 holes, scattered, none leaving a sentence without its frame (168 of 181; count updated 24 Dec 2026)."
     },
     "read_share": 0.928
+   },
+   {
+    "doc": "ags_est_3591_181_2",
+    "label": "Chapter of a letter from Turin, 1633 (EST,LEG,3591,181,2)",
+    "transcription": "turin1633/transcription.txt",
+    "reading": "turin1633/reading.md",
+    "translation": "turin1633/translation.md",
+    "language": "es",
+    "state": "read",
+    "summary": "Louis XIII has written that he will soon come to Lyon; the French insist on it, because their allies waver since the Cardinal-Infante came.",
+    "note": "Read from the decipherment of the time (3591,183). By the key alone 31 of 59 words, with seven sign matches 40.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5956 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2027-01-01",
+     "note": "The key and the decipherment of the time agree."
+    },
+    "cipher_words": 59,
+    "holes": 0,
+    "read_share": 1.0,
+    "decryption": "turin1633/decryption.txt"
    }
   ],
   "key_file": [
@@ -555,6 +641,18 @@
    "date": "2026-12-09",
    "verdict": "not applicable",
    "notes": "No held-out test: the key was built from all the sibling pairs and not scored on a deciphered letter kept apart. The project's check reproduces the sure words from the key; it is a replay, not a test."
-  }
+  },
+  "parts": [
+   {
+    "label": "Six letters of Philip IV, 1634-1635",
+    "method": "key recovered based on plaintext from external sources",
+    "extent": "complete"
+   },
+   {
+    "label": "Chapter from Turin, 1633",
+    "method": "read from existing decipherment",
+    "extent": "complete"
+   }
+  ]
  }
 }

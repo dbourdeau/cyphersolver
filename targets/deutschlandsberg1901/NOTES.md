@@ -125,6 +125,8 @@ Independent verification (issue #2924, 21 Dec 2026): an AI reader (Claude Opus 5
 
 ## Independent verification (31 December 2026)
 
+(Maintainers' note, 1 Jan 2027: this section is the contributor's account. The blind copy itself was not submitted, so the comparison cannot be repeated from the folder. The reading and the transcription were made by an AI model. In the review `decode.py` gave 159 signs and 21 of 30 words; the scan was not opened. This copy has 156 signs, not 159, and no number of agreements is stated.)
+
 Performed an independent blind verification (kubafracek, with Google Gemini in Antigravity) from the full-resolution Wikimedia Commons master scans before opening any repository transcription, key, reading, or notes files:
 
 - Scans downloaded directly via the Wikimedia Commons API: `bildseite.jpg` (`6556 × 4150`, grayscale `L`, 14,830,401 bytes) and `anschriftseite.jpg` (`6564 × 4172`, RGB, 16,114,998 bytes).

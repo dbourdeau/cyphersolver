@@ -1,5 +1,7 @@
 # Notes — Famars 1701 (`NL-HaNA 1.01.02 inv. 4105 scan 396R`, Catalogue #12916)
 
+Status: **read** (1 January 2027): 146 of 146 cipher words; key recovered from plaintext from external sources (the clear entry in the secret register). Contributed by Feng-Yi (Hamilton) Wang (agp1p7), PR #5801.
+
 All line references `L1–L34` below denote the **1-based data lines** of `transcription/famars1701.txt` (excluding comment headers).
 
 ## Archival sources
@@ -41,6 +43,9 @@ Measured on `transcription/famars1701.txt` (single copy; duplicate root `transcr
   - `L28`: `111` (`f`) for `e` in *genegentheyt* (`41 111 6 21 37 23 2 46 47 27 82 97`)
   - `L29–L30`: `29, 111, 33, 37, 112, 12, 52, 63, 62, 31` (`deffnsiue`) for *defensiue*
   - `L31`: `201` for `101` (`t`) in *engagementen* (`37 22 51 108 53 41 14 113 16 201 39 87`); at 5× zoom on `4105_0396.jpg` the first digit has the clerk's curved-top, diagonal-stroke, flat-footed `2` (cf. `220, 228, 237, 238`), unlike the straight vertical `1` of genuine `101` in the `†` insertion (`L5`).
+
+## Transcription doubts
+- `201` (L31) - read: 201, a slip of the clerk for 101 (*t* in *engagementen*); checked: image, decode (enlarged five times by the contributor; the 2 is unlike the straight 1 of 101 on L5). The scan was not opened in the review.
 
 ## Remaining gaps
 - Three non-5k slots in `1..120` (`103, 106, 107`) do not occur in `famars1701` and are left open.

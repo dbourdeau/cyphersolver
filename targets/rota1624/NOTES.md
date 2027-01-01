@@ -85,8 +85,8 @@ through its clear text, and only 41 words carry a valued cipher token.
 
 Craig Vander Galien (with Gemini and OpenAI Codex as tools, all internal) compared lines L4-L20 of the leaf (the letter's own lines, Ricevo = L1) with `transcription.txt`: 143 cipher positions (104 two-digit groups and 39 signs, recounted here, the same count) agree, with three shapes he reads as possible alternatives on scan 469. A second look here could not settle them at the 1216 px size of the scan; they are doubts, not changes, and `transcription.txt`, `key.tsv`, `reading.txt` and the counts stay as they are.
 
-- L16, the mark on 51 near the line end (`51'` in the transcription): a bar above (51^) rather than a tick. The count of 25 code numbers and 144 tokens does not change.
-- L19, the sign before 34^ (`{c}`): perhaps e? rather than c, and the second `{c}` of the line (before 84') perhaps e too.
+- L16, the mark on 51 near the line end (`51'` in the transcription): a bar above (51^) rather than a tick. The count of 25 code numbers and 144 tokens does not change. A third AI reader (31 Dec 2026) and a look in the review of 1 Jan 2027 also see a bar, like the one on 34^ of L19; `51^` is the likelier copy.
+- L19, the sign before 34^ (`{c}`): perhaps e? rather than c, and the second `{c}` of the line (before 84') perhaps e too. A third AI reader and the look of 1 Jan 2027 also see e in both places.
 - L9, the three strokes before 34' (`{m}`): m or "in".
 - 70 = o stays tentative, as in the key.
 
@@ -134,6 +134,8 @@ camerarius1621 system; a fresh attack did not beat its shuffled-key control. Lea
 - `img/`: scans and crops (git-ignored).
 
 ## Independent verification (31 December 2026)
+
+(Maintainers' note, 1 Jan 2027: this section is the contributor's account. The blind copy itself was not submitted, so the comparison cannot be repeated from the folder. The reading and the transcription were made by an AI model. In the review scan 469 was looked at, not blind: the remarks on L16 and L19 look right, see the doubts above; the scripts gave the figures below.)
 
 Performed a true-blind independent verification (kubafracek, with Google Gemini in Antigravity) against BSB MDZ IIIF scan 469 of Clm 10398 n. 106, fol. 233r (`bsb00116447_00469.jpg`, `1216 x 1849` px, `287,368` bytes, SHA-256 `e11e38922a46438aa653e841b4f196ff2be7b2605b08d0a4bf044c3b4741a283`), using 3x full-line strips and 5x zoomed crops of disputed shapes.
 

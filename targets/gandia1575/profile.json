@@ -37,6 +37,40 @@
     "image_quality": "good",
     "notes": "One reader (a model), rechecked with the key known. The inner margin hides signs at most line ends of f. 612v."
    }
+  },
+  {
+   "id": "ags_est_1408_159",
+   "read": "read",
+   "shelfmark": "Simancas, Archivo General, EST,LEG,1408,159 (PARES 3580524)",
+   "date": "30 December 1576",
+   "year": 1576,
+   "country": "Italy",
+   "route": "Genoa -> Madrid",
+   "places": {
+    "from": "Genoa",
+    "to": "Madrid"
+   },
+   "language": "Spanish",
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment was found by the contributor."
+   },
+   "length": {
+    "tokens": 408,
+    "distinct": 93,
+    "unit": "code groups",
+    "measured": true,
+    "file": "mendoza1576/transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3580524",
+    "image_quality": "good",
+    "notes": "Version 2: five signs corrected on the image with the reading at hand. One AI reader (Claude, for the contributor), in the PARES viewer. No person has compared it with the image."
+   }
   }
  ],
  "system": {
@@ -137,7 +171,21 @@
    "what": "Maintainers' review: the key gives the contributor's 28 lines; his frozen table on the whole letter of 9 October gives 0.93 similarity to the text of the time, best of 100 shuffled tables 0.16.",
    "result": "worked"
   },
-  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
+  {
+   "date": "2027-01-01",
+   "kind": "verification",
+   "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "sibling key",
+   "technique": [
+    "key matching"
+   ],
+   "what": "EST,LEG,1408,159 (issue #5951): the contributor recovered a table from the ciphertext and found that it is this key. The review's script gives the same text with key.tsv: 158 of 164 words. ges = servicio added from the letter of 9 October 1575.",
+   "result": "worked"
+  }
  ],
  "outcome": {
   "class": "read",
@@ -148,10 +196,10 @@
    "transcription",
    "key recovered"
   ],
-  "fraction_read": 0.913,
+  "fraction_read": 0.9355,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "190 of 208 cipher words; letters lost in the margin and words from the sense are holes.",
+  "fraction_read_source": "348 of 372 cipher words: the letter of 1575, 190 of 208 (letters lost in the margin and words from the sense are holes); that of 1576, 158 of 164 (mendoza1576/count.py).",
   "verification": [
    "matched control",
    "key confirms",
@@ -176,6 +224,14 @@
     "note": "Transcription, key, reading and translation, with Claude Code; CC BY 4.0.",
     "date": "2026-12-26",
     "source": "https://github.com/dbourdeau/cyphersolver/issues/4171"
+   },
+   {
+    "who": "coforfe",
+    "role": "solution",
+    "date": "2027-01-01",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5951",
+    "note": "Carlos Ortega, with Claude: Mendoza's letter of 30 December 1576; table recovered from the ciphertext and then matched with this key.",
+    "covers": "the letter of 1576"
    }
   ],
   "gaps": [
@@ -188,6 +244,11 @@
     "item": "su magestad (twice), señoria, que for ve",
     "blocker": "no-key-material",
     "detail": "from the sense, or a slip of the writer"
+   },
+   {
+    "item": "mendoza1576: two words with a sign without a value, and V.M. four times",
+    "blocker": "open-codes",
+    "detail": "[130], a[8p]; tes = V.M. rests on the sense."
    }
   ],
   "texts": [
@@ -212,6 +273,28 @@
      "date": "2026-12-26",
      "note": "Whole Spanish sentences from beginning to end, with the events of October 1575 at Genoa. The holes are mostly single letters at line ends."
     }
+   },
+   {
+    "doc": "ags_est_1408_159",
+    "label": "Pedro de Mendoza to Philip II, Genoa, 30 December 1576 (EST,LEG,1408,159)",
+    "transcription": "mendoza1576/transcription.txt",
+    "reading": "mendoza1576/reading.md",
+    "translation": "mendoza1576/translation.md",
+    "language": "es",
+    "state": "read",
+    "summary": "The people of Finale fear to be given back to their marquis and would do anything to be rid of him. Mendoza has written to the Marquis of Almazán, so that the emperor does not hand it over without the King's knowledge.",
+    "note": "Holes: [130], a[8p] and V.M. four times.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5951 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2027-01-01",
+     "note": "A key from another letter gives continuous Spanish with six words open."
+    },
+    "cipher_words": 164,
+    "holes": 6,
+    "read_share": 0.9634,
+    "decryption": "mendoza1576/decryption.txt"
    }
   ],
   "key_file": "key.tsv",

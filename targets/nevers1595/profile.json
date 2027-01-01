@@ -241,7 +241,7 @@
     "contextual inference",
     "manual reconstruction"
    ],
-   "what": "Word signs, rare letters and the cuts between figures settled by hand from the sense; 133 of 183 words read after a second pass over the full-size images with the clear text.",
+   "what": "Word signs, rare letters and the cuts between figures settled by hand from the sense; 133 of 183 words read after a second pass over the full-size images with the clear text (126 in review, without the probable word signs).",
    "result": "partial"
   },
   {
@@ -275,10 +275,10 @@
    "statistical test",
    "historical consistency"
   ],
-  "fraction_read": 0.727,
+  "fraction_read": 0.689,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "reading.tsv: 133 of 183 cipher words; every word with a changed, supplied or unknown sign is a hole",
+  "fraction_read_source": "reading.tsv: 126 of 183 cipher words; every word with a changed, supplied or unknown sign, and the word signs que, plus, un and ie, are holes",
   "provenance": "mixed",
   "credits": [
    {
@@ -311,7 +311,7 @@
   ],
   "texts": [
    {
-    "doc": "f148",
+    "doc": "f148", "reading_review": {"grade": "B", "by": "PR review of #5962 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2027-01-01", "note": "Read whole with the clear text: coherent French about the relief of Cambrai, with gaps. 126 of 183 words (68.9%) once the word signs que, plus, un and ie are counted as holes."},
     "transcription": "ct.txt",
     "decryption": "decryption.txt",
     "reading": "reading.txt",
@@ -320,8 +320,8 @@
     "language": "fr",
     "summary": "Nevers tells Villeroy that Cambrai will be lost if the King does not relieve it very soon. Going near means camping between Le Catelet and Cambrai, without cover or forage, for one day at most. He fears being heavily engaged and very weak, and expects the blow within ten days.",
     "cipher_words": 183,
-    "holes": 50,
-    "read_share": 0.727,
+    "holes": 57,
+    "read_share": 0.689,
     "cipher_markup": "⟦⟧"
    }
   ],

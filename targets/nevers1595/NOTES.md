@@ -1,6 +1,6 @@
 # Nevers to Villeroy, Saint-Quentin, 16 August 1595 — BnF fr. 3993 no. 102, ff. 148r–149r
 
-Catalogue entry 277. Status: **read in part** (1 January 2027): 133 of 183 cipher words, key recovered from the
+Catalogue entry 277. Status: **read in part** (1 January 2027): 126 of 183 cipher words, key recovered from the
 ciphertext. Contributed by chikchikchak. An AI agent (Claude Opus 5.6) did the work on the contributor's behalf; no
 person has checked the transcription or the reading.
 
@@ -125,7 +125,7 @@ allow more than one word): WO "cavalerie" or "chevaux", XX "en", ZZ "end", R2 "e
 - [x] known-keys: fr. 3995 nos. 60, 65, 66, 68-76 and the Balagny alphabet (22 September); nos. 37, 35, 20, 19 (1 January)
 - [x] print: Memoires de Nevers (1665) t. 2 searched on 22 September, not printed there; Tomokiyo lists it undeciphered
 - [x] key-rebuild: done from the ciphertext, see above
-- [x] retry: solver rerun without values; second pass over all lines at full size with the clear text, 120 of 180 to 133 of 183 words
+- [x] retry: solver rerun without values; second pass over all lines at full size with the clear text, 120 of 180 to 133 of 183 words (126 in review, when the word signs que, plus, un and ie were counted as holes)
 
 ## Credits
 

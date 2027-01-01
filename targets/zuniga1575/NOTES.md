@@ -1,6 +1,6 @@
 # Diego de Zúñiga to Don John of Austria, Paris, 2 October 1575 (BNE Mss/783, f. 597)
 
-Status: read in part, open avenues. 410 of 456 words (89.9%); most holes are line ends lost in the inner margin.
+Status: **read**, with open avenues. Two letters, 670 of 781 cipher words (85.8%): Zúñiga, 2 October 1575, 410 of 456 (89.9%), most holes being line ends lost in the inner margin; Juan de Idiáquez, 20 September 1575, 260 of 325 (80.0%; `idiaquez1575/`, added on 1 January 2027).
 Key state: recovered for syllables; partial for the words written as one sign.
 
 Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
@@ -30,6 +30,17 @@ Zúñiga's letter of 3 October 1575 (ff. 599r-600r, [signs](letter_3oct_transcri
 
 No person has checked the signs or the reading.
 
+## Juan de Idiáquez to Diego de Zúñiga, Genoa, 20 September 1575 (`idiaquez1575/`, issue #5959, 1 Jan 2027)
+
+Simancas, Archivo General, EST,LEG,1405,119 ([PARES 3661947](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3661947)), a copy; in catalogue 754. Work of Carlos Ortega (coforfe) with Claude, CC BY 4.0.
+
+- **What it says.** While a compromise was being talked of, the nobles outside Genoa took La Spezia and Portovenere. Envoys are named to ask for help everywhere; whether also in France is not said in public. A courier goes to Lyon only to carry this letter.
+- **How.** The key of this folder, unchanged, with its own rule for signs not in the table. The copy is not blind.
+- **Count** (`idiaquez1575/count.py`): 260 of 325. The contributor has 265 of 324; six of those words are *V.m.* (`1x`), which rests on the sense, and one row of the table holds two words.
+- **The control margin is small.** By the contributor's test the key scores -2.843 for Spanish and the best of 200 shuffled keys -2.875. What speaks for the key is the running text: *han tomado la Especie y Portovenere*. We did not repeat the test.
+- **Possible gains**, not counted: `v` alone as *o*; `o-'` after `8+`; `pb` as *los*.
+- Not checked: the images; print (Pacini was not seen for this letter).
+
 ## Prior work
 
 No reading found by the contributor. The letter is not in Pacini, *Fonti spagnole sulla crisi genovese del 1575-1576*. Other editions and archives were not checked.
@@ -44,6 +55,9 @@ No reading found by the contributor. The letter is not in Pacini, *Fonti spagnol
 
 - line ends lost in the inner margin - blocker: needs-physical-access (a photograph with the volume opened wider)
 - words from the sense (*hay, agora, despues, pero, Venecia* and others) - blocker: no-key-material
+
+- idiaquez1575: 27 words not read, most of them numbers with a bar that have no value - blocker: open-codes
+- idiaquez1575: *V.m.* and about 30 words with a doubtful sign or another letter - blocker: workable; `v`, `o-'` and `pb` need a passage that supports them
 
 ## Open avenues
 

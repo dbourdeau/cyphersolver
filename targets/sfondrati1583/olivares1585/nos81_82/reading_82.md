@@ -1,0 +1,6 @@
+# The Count of Olivares to Juan de Idiáquez, Rome, 17 May 1585, duplicate (EST,LEG,1418,82)
+
+Read by Carlos Ortega (coforfe) with Claude (issue #5948, CC BY 4.0). No person has checked it. *Italics* = in clear. [..] = a hole: `him` [S.M.] and `som` [V.m.] have no published value, other words have a doubtful sign or supplied letters, [¿?] is not understood.
+*eleptión* and *respepto* are as the key prints them; sign 9 alone is c there (see NOTES.md), so the words are *electión* and *respecto*.
+
+*Las cartas de V.m. de 24 y 25 de Abril re[cibí], y las que en ella acusa de su M.d, a que respondo aquí; y embío el dupp.do de lo que llevó el correo que partió a 12. Y siempre estoy con la misma fee de que tenemos buen Papa.* La carta [de] [S.M.] para el gran Duque le [embié] conforme a lo que [V.m.] me escriue por [mandado] de [S.M.], y que escriuí lo que [V.m.] uerá por la copia que será con ésta. Y no puedo [negar] lo que [V.m.] dize, que se passa gran trauajo en templar el humor de ambos hermanos y procurar mostrar confianza dellos, no pudiéndose tener ninguna del de aquí, ni hauiendo quien haga tan malos officios, por lo dissimulado, como él y los que más profesan ser sus amigos. *Dios me saque a buen puerto deste golfo, y g[uarde] la muy Ill.e persona de V.m. como desseo. Roma 17 Mayo 1585. B.L.M. de V.m. [firma].*

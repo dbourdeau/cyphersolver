@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The papal envoy in starving Paris, July 1591 &mdash; key recovered from the ciphertext</title>
+<meta name="description" content="On 2 July 1591 Filippo Sega writes to Rome from Paris in cipher: the garrison has no pay and hardly any bread. Key recovered from the cipher alone; 240 of 270 words.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- site:nav -->
+<section class="hero">
+  <div class="cipherstrip" translate="no">14 43 31 27 42 55 q 57 43 94<br>i n o r l e a n s<br>In Orleans</div>
+  <p class="kicker">Paris &rarr; Rome &middot; numbers for letters &middot; 2 July 1591 &middot; key recovered from the ciphertext</p>
+  <h1>&ldquo;Much is suffered here&rdquo;: the pope&rsquo;s man in Paris, July 1591</h1>
+  <p class="sub">The soldiers have had no pay for days. The pope&rsquo;s man in Paris has no money, no orders and no news.</p>
+  <p class="meta">Daniel Bourdeau</p>
+</section>
+<main>
+<div class="callout glance">
+<p class="gl-top"><strong>At a glance</strong><span class="gl-res">Key recovered from the ciphertext &middot; 240 of 270 words</span></p>
+<dl>
+<dt>The papers</dt><dd>Filippo Sega, Bishop of Piacenza, to Paolo Emilio Sfondrati, the nephew of Pope Gregory XIV. A letter with three lines of cipher and the sheet in cipher that went with it. In Italian, Paris, 2 July 1591.</dd>
+<dt>Where</dt><dd>Archivio Apostolico Vaticano, Segreteria di Stato, Francia 32, ff. 184v and 190r (<a href="https://de-crypt.org/decrypt-web/RecordsView/5618" rel="noopener">DECODE R5618</a> and <a href="https://de-crypt.org/decrypt-web/RecordsView/5620" rel="noopener">DECODE R5620</a>). In entry 881 of our catalogue.</dd>
+<dt>The cipher</dt><dd>Two-figure numbers for letters, three for each vowel, with a few words. A crossed <i>q</i> means nothing.</dd>
+<dt>How it was deciphered</dt><dd>From the numbers alone. Ben Hammersley found a part of the key on small images; Kosuke Hatai read the full images and found the rest.</dd>
+<dt>What it says</dt><dd>No pay, little bread, couriers caught, and no news of the armies that are to help.</dd>
+<dt>Still open</dt><dd>26 words with figures hidden in the binding, and four rare codes.</dd>
+<dt>Credit</dt><dd>Kosuke Hatai (with Gemini), Ben Hammersley, Prabal Gupta (first transcription).</dd>
+</dl>
+</div>
+
+<h2 id="text">What Sega writes</h2>
+<p>Paris is held by the Catholic League against King Henry IV, and its garrison is paid with the pope&rsquo;s money. Or should be:</p>
+<blockquote lang="it" translate="no"><p>sono molti giorni che la soldatesca dela guarnigione non ha un soldo di tratenimento, et con gran dificolta se li prouede del pane</p></blockquote>
+<blockquote><p>for many days the soldiers of the garrison have not had a penny of pay, and only with great difficulty are they given bread</p></blockquote>
+<p>The rest of a payment of 15,000 scudi is stuck in Antwerp. The Duke of Mayenne, the head of the League, believes that Sega may pay out 60,000 scudi for four months. Sega knows nothing of it. His last letter from Rome is of 22 January. He has heard that three couriers from Lyon were caught in a few days.</p>
+<p>Two armies are to come to the rescue. Of the pope&rsquo;s, under the Duke of Montemarciano, he has no news. The one from Flanders is held up by &ldquo;the troubles in Friesland&rdquo;. So men fear what is coming, and waver. (<a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/francia32july1591/reading.md">Italian and English</a>)</p>
+<h2 id="key">Two rounds</h2>
+<p>In December 2026 Ben Hammersley worked from Prabal Gupta&rsquo;s copy of very small images. Ben Hammersley got a part of the key, but no sentences. Kosuke Hatai then copied both papers again from the full images. Many strange numbers turned out to be misreadings. What is left is a tidy key of 43 entries. Each vowel has exactly three numbers.</p>
+<p>The clear part of the letter gives the sender, the date and the place, and says that a sheet in cipher is enclosed.</p>
+<h2 id="sure">How sure is it?</h2>
+<ul>
+<li>240 of 270 cipher words are sure (88.9%): 11 of 11 in the letter and 229 of 259 on the sheet. A word with a figure hidden in the binding counts as a gap, also when the sense is plain.</li>
+<li>Four codes stand only once: 15, 19, 20 and 106. Their meanings (<i>que</i>, <i>quel</i>, His Holiness, the Duke of Parma) come from the sense.</li>
+<li>We ran the key again and got the same words. We did not open the images, which need a DECODE account. No person has checked the text.</li>
+</ul>
+<p>Sega&rsquo;s letters of the winter before are in another key: see <a href="sega1590.html">Sega to Rome, 1590&ndash;1591</a>.</p>
+<h2 id="sources">Sources</h2>
+<ul>
+<li>Archivio Apostolico Vaticano, Segreteria di Stato, Francia 32, ff. 183v&ndash;184v and 190r, through DECODE R5618 and R5620 (account needed; no image is shown).</li>
+<li>Kosuke Hatai (hatai), <a href="https://github.com/dbourdeau/cyphersolver/pull/5856" rel="noopener">pull request #5856</a>. Ben Hammersley, <a href="https://github.com/dbourdeau/cyphersolver/pull/2617" rel="noopener">pull request #2617</a>. Prabal Gupta, <a href="https://github.com/dbourdeau/cyphersolver/issues/823" rel="noopener">issue #823</a>.</li>
+</ul>
+
+<p class="muted">Transcription, key, readings, counts and notes: <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/francia32july1591"><code>targets/francia32july1591</code></a> in the repository.</p>
+</main>
+<!-- site:footer -->
+</body>
+</html>

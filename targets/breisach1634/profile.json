@@ -5,7 +5,7 @@
   "documents": [
     {
       "id": "215",
-      "read": "read in part",
+      "read": "read",
       "shelfmark": "München, Bayerische Staatsbibliothek, Clm 10406, n. 215, ff. 193r–198r, scans 697–707",
       "date": "1634-08-18",
       "year": 1634,
@@ -147,7 +147,7 @@
   ],
   "outcome": {
     "validation": {"date": "2026-12-31", "model": "es-golden-age", "file": "validation.tsv", "tokens": 2027, "types": 133, "tokens_per_type": 15.24, "score": -2.114, "nulls": {"random keys": {"n": 200, "mean": -4.113, "sd": 0.152, "max": -3.641, "z": 13.2, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -2.711, "sd": 0.015, "max": -2.693, "z": 38.7, "p": 0.1429}}, "power": -2.535, "verdict": "pass", "notes": "claimed per-occurrence score -2.114; polyphony 0.0; 500 unread tokens left out; annealer on the real text from random keys reached -2.535"},
-    "class": "read in part",
+    "class": "read",
     "key": "partial",
     "method": "key recovered from ciphertext-only",
     "method_basis": "The first fit received cipher numerals and run boundaries only. The second stage corrected the numerals from the images and the key from the alphabetical order of the table and the Spanish it gives, with the clear words around it as context. No crib, period key or parallel text.",
@@ -177,9 +177,9 @@
     "key_file": "aymeloglu/key.tsv",
     "texts": [
       {
-        "doc": "215",
+        "doc": "215", "reading_review": {"grade": "B", "by": "PR review of #5902 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2027-01-01", "note": "Read whole with the clear text: connected Spanish, broken by unknown codes and the binding. 692 of 878 words (78.8%)."},
         "label": "The whole letter, 18 August 1634",
-        "state": "read in part",
+        "state": "read",
         "language": "es",
         "transcription": "aymeloglu/transcription.txt",
         "decryption": "aymeloglu/decryption.txt",

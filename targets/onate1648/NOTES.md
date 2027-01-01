@@ -82,6 +82,23 @@ counted as one word each time). Clear prose is not counted (README, 16 Nov 2026)
 The clear prose is the contributor's provisional collation; [?Vilconde], [?vinamos] and the autograph valediction
 are marked as doubtful there and do not enter the count.
 
+## Two letters from Genoa, 26 March 1647 (`briceno1647/`, issue #5967, 1 Jan 2027)
+
+Carlos Ortega (coforfe), with Claude; CC BY 4.0. Antonio Briceño Ronquillo, interim ambassador in Genoa, to Philip IV. Each cipher duplicate has a clear copy of the time in the same bundle of Simancas.
+
+| | cipher | clear copy | words | key of this folder alone | with the contributor's values |
+|---|---|---|---|---|---|
+| Venice asks Genoa for its galleys | EST,LEG,3602,52 ([PARES 3685417](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3685417)) | 3602,51 | 223 | at least 147 (65.9%) | 205 (91.9%) |
+| news of France | EST,LEG,3602,84 ([PARES 3686097](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3686097)) | 3602,83 | 230 | at least 150 (65.2%) | 213 (92.6%) |
+
+- **How.** The contributor built a table from 52 and 51, and then saw that 71 of its 74 shared signs have the values of this key. The key is Craig Vander Galien's (#1477); Charles Bartenbach V had used it too (#1535). Before this, the key was known from Naples in 1648.
+- **Counts** are the review's, by an alignment with the clear copies. The contributor has 202 of 222 and 204 of 231. 34 values were added after the contributor's test, so the last column is an edition, not a test. The words that miss are holes here (`briceno1647/words.tsv`).
+- **The held-out test** of the contributor (84 against 83, table fixed before) gave 0.770, and 0.793 after one sign was corrected, under the 0.80 they had set; 200 shuffled keys give at most 0.307. Not repeated.
+- **Values that differ:** `7` is *o* in Genoa and *d* in Naples; `m` is *s* and *c*; `tac` is *haviendo* and *tra*. `17` is *j* in both (the contributor's first table had it wrong). They are recorded as variants in `briceno1647/key_additions.tsv`; `key.tsv` is unchanged. `321` and `240` are not read.
+- **Differences between cipher and clear copy** are in `briceno1647/differences.md`: *dé una tasa* against *más casa*, *4 baxeles con gente* against *quatro baxeles con galera*, and slips of the clerk in *intercedería*, *empleando*, *Iustiniano*, *dinero*, *declarada*.
+- **More pairs** in the bundle, not read: 3602,56/55 (noted by Brice Dudout in `targets/genes1643/NOTES.md`), 72/71, 74/73, 78/77.
+- Images not opened here. That Condé was expected at Tortosa is what the letter says; he besieged Lleida (contributor, from secondary sources).
+
 ## Integration review (8 Dec 2026)
 
 - **Replay.** `key.json` applied mechanically to the nine cipher lines gives `decryption.txt` exactly (140 tokens, no

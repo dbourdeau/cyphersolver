@@ -1,6 +1,6 @@
 # To the Duke of Milan in the cipher of Stefano de Forlivio, probably from Avignon, 1459 or later (DECODE R5442)
 
-Status: read in part: 99 of 125 cipher words (79.2%); every gap is blocked. Page: `docs/forlivio1459.html`.
+Status: read: 99 of 125 cipher words (79.2%); every gap is blocked. Page: `docs/forlivio1459.html`.
 Key state: recovered from ciphertext-only by the contributor, then confirmed by the key sheet of the time.
 
 Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
@@ -52,6 +52,6 @@ side: "Mediolani xv(?) maii MCCCCLVIIII. Zifra cum R.do d. Stefano de Forlivio a
 - [x] siblings: the key reads none of ten other letters of the series under the existing sign names (Dudout, issue #5599)
 - [x] clear-pages: no decipherment on the leaf or in the DECODE record, by the contributor
 - [x] known-keys: matched: Albertoni 97, DECODE R2853 P107 left
-- [x] print: contributor: *Dispacci sforzeschi da Napoli* I, II, V, VII by keyword and Kendall and Ilardi, *Dispatches* II in full text, no hit; one web search here, no hit. Not searched: *Dispacci sforzeschi* III and IV, Kendall and Ilardi I (Avignon on pp. 58, 120, 210)
+- [x] print: contributor: *Dispacci sforzeschi da Napoli* I, II, V, VII by keyword and Kendall and Ilardi, *Dispatches* II in full text, no hit; one web search here, no hit. Not searched: Kendall and Ilardi I (Avignon on pp. 58, 120, 210). *Dispacci sforzeschi* III (1460) is unpublished and IV covers 1461, by the contributor (PR #5931); not checked here
 - [x] key-rebuild: not needed, the sheet is known
 - [x] retry: the contributor went back to the marked signs after the review; 26 holes stay

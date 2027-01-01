@@ -21,6 +21,7 @@ W = [
 'm.i.n.t.e.n.e.n.t=maintenant (faire)',
 'n.e.s.t e.n d.e.n.g.e=danger de s.u.c.e.d.e.t=succeder',
 ]
+PROBABLE = ('(que)', '(plus)', '(un)', '(ie)')   # word signs fixed from the sense in one or two places: counted as holes
 rows = []; tot = ok = code = 0
 for i, (r, w) in enumerate(zip(R, W)):
     got = [val(s) for s in r if val(s)]
@@ -28,7 +29,7 @@ for i, (r, w) in enumerate(zip(R, W)):
     flat = [u for a, _ in words for u in a.split('.')]
     assert flat == got, (i, [(a, b) for a, b in zip(flat, got) if a != b][:3], len(flat), len(got))
     for a, b in words:
-        hole = bool(b); tot += 1; ok += not hole
+        hole = bool(b) or any(s in a for s in PROBABLE); tot += 1; ok += not hole
         rows.append((i, a.replace('.', ''), b[1:] if b else a.replace('.', '').strip('()'), 'hole' if hole else 'read'))
 with open(H/'reading.tsv', 'w', encoding='utf-8', newline='\n') as f:
     f.write('passage\tkey output\tword\tstatus\n'); f.writelines('\t'.join(map(str, x)) + '\n' for x in rows)

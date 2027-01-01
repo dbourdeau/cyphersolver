@@ -46,7 +46,7 @@ Combined, the contemporary 1908 pencil glosses on `p. 100` and `p. 114` directly
 
 Two independent blind AI vision passes transcribed `p. 109` and `p. 114`, and **both initial passes made the same three crossed-digit errors on `p. 114`** (reading crossed `27` as `24`, crossed `57` as `54`, and uncrossed `51` as `57`), which were caught in PR #3112 review and verified directly on 300 DPI renders of `p. 100` and `p. 114`. All visual checks here were performed by AI vision only (no independent human eye-check).
 
-- `p. 114` (`27`, `57`, `51` in *Palomas* and *no*) - read: `27` (`a`), `57` (`m`), `51` (`n`); checked: image (300 DPI `p. 114`), decode, transcription; the telegraphist crosses every `7` (`7.`, `27.`, `57.`), clearly distinguishing crossed `27` and `57` from uncrossed `51` (which matches `41` and `21`), eliminating spurious code `54` and proving `tenemos` on `p. 109` has no slip.
+- `p. 114` (`27`, `57`, `51` in *Palomas* and *no*) - read: `27` (`a`), `57` (`m`), `51` (`n`); checked: image (300 DPI `p. 114`), decode, transcription; the telegraphist crosses every `7` (`7.`, `27.`, `57.`), clearly distinguishing crossed `27` and `57` from uncrossed `51` (which matches `41` and `21`) (a later AI reader reports that not every 7 is crossed, see the verification of 31 December 2026), eliminating spurious code `54` and proving `tenemos` on `p. 109` has no slip.
 - `p. 100` (`el` after `41.` in `hoy [13 29 6 31 7 22 27 41] el [15 8 9 24 25 27 8 13 21] das`) - read: ink looks like `el` (likely cursive `en` for *tarde sal-en tres parti-das*); checked: image (300 DPI `p. 100`), decode; all 17 cipher groups and their pencil glosses (`t a r d e s a l` and `t r e s p a r t i`) are unambiguous.
 - `125` (`p. 109`, line 6, right margin after `20-`) - read: 125 (unmapped merged telegraph group for `s`+`p` in *tenemos por*); checked: image, decode, transcription; ink clearly shows `20-125.` with no separator inside `125`, matching `25=p` of *por* merged with a corrupted/truncated `s` token.
 - `18`/`20` (`p. 114`, header day `el __ de Julio`) - read: 18 or 20; checked: image, decode (not a cipher group: the day is part of the printed form, so the key says nothing), transcription; heavily inked over the printed form line (`JUL 21 1908` reception stamp at bottom).
@@ -64,6 +64,8 @@ Two independent blind AI vision passes transcribed `p. 109` and `p. 114`, and **
 - [x] replay: verified deterministically via `python3 targets/sapien1908/decode.py`.
 
 ## Independent verification (31 December 2026)
+
+(Maintainers' note, 1 Jan 2027: this section is the contributor's account. The blind copy itself was not submitted, so the comparison cannot be repeated from the folder. The reading and the transcription were made by an AI model. In the review `decode.py` gave the figures below; the scan was not opened.)
 
 Performed an independent blind verification (kubafracek, with Google Gemini in Antigravity) from 300 DPI renders of `SEDENA_AH_XI_481_4_14710.pdf` (53,836,283 bytes, 118 pages; MemoriaMexico) before opening any repository transcription, key, reading, or notes files:
 

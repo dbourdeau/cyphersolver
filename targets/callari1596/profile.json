@@ -203,6 +203,12 @@
     "role": "solution",
     "note": "Transcription, key, reading, translation, and audit with Gemini (Antigravity)",
     "date": "2027-01-01"
+   },
+   {
+    "who": "bourdeau",
+    "role": "new cipher",
+    "source": "catalogue.json, entry 469",
+    "note": "Listed from DECODE R7397 in the project's Medici (BIA) sweep (catalogue 469)."
    }
   ],
   "gaps": [
@@ -237,14 +243,7 @@
     "holes": 12,
     "clear_markup": "⟨⟩",
     "summary": "An intimate 16th-century Castilian Spanish private letter dated 15 July 1596 (tentatively from Cagliari, Sardinia) by an unnamed woman nearing childbirth to an absent beloved (possibly a clergyman, given her request to be remembered in his 'sacrifizios'), describing pressure from an unwanted suitor named Guerra, a Jesuit ('teatino'), a marchioness, and a viscountess.",
-    "reading_review": {
-     "grade": "A",
-     "by": "Gemini (independent adversarial audit session)",
-     "reader_kind": "model",
-     "independent": true,
-     "date": "2027-01-01",
-     "note": "Independent audit verified all 38 lines against 1:1 native tiles, separated mj (p) from uj (h), and confirmed coherent 16th-century Spanish prose across 295 of 307 cipher words (96.1%). Pending maintainer review on PR."
-    }
+    "reading_review": {"grade": "A", "by": "PR review of #5934 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2027-01-01", "note": "Read whole: connected Spanish of a private letter; 295 of 307 words (96.1%), recounted from the key output."}
    }
   ]
  }

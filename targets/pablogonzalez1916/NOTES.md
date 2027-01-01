@@ -1,18 +1,18 @@
 # Pablo González’s reports relayed by Ignacio L. Pesqueira: two telegrams in the JKGM table, 7 May 1916
 
-**Read in part.** 2 telegrams of Pablo González’s reports relayed through Pesqueira, all in one four-row table, JKGM. 16 of 24 cipher words are read (66.7%); the 8 holes are listed with their blockers under Remaining gaps.
+**Read in part.** 2 telegrams of Pablo González’s reports relayed through Pesqueira, all in one four-row table, JKGM. 18 of 24 cipher words are read (75.0%); the 6 holes are listed with their blockers under Remaining gaps.
 
-The repository's reading verdict for this folder is "not established": the statistical test is underdetermined (152 signs, 24 cipher words), as the contributor also states. The maintainers keep the label "read in part" (decision of 11 Dec 2026): the holes are marked and the Spanish reads as sense, but the key is not independently confirmed by the statistics.
+The repository's reading verdict for this folder is "not established": the statistical test is underdetermined (152 signs, 24 cipher words), as the contributor also states. The maintainers keep the label "read in part" (decision of 11 Dec 2026): the holes are marked and the Spanish reads as sense, but the key is not independently confirmed by the statistics. For the same reason 5757 (10 of 12 words, 83.3%) stays at "read in part" although it is over the 75% bar of 1 January 2027.
 
 | Telegram | Date | From → to | Cipher words | Holes | Read | English |
 |---|---|---|---:|---:|---:|---|
 | [5755](telegrams/5755/reading.md) | 1916-05-07 | Pablo González, relayed by Ignacio L. Pesqueira → Álvaro Obregón | 12 | 4 | 66.7% | [English](telegrams/5755/translation.md) |
-| [5757](telegrams/5757/reading.md) | 1916-05-07 | Pablo González, relayed by Ignacio L. Pesqueira → Álvaro Obregón | 12 | 4 | 66.7% | [English](telegrams/5757/translation.md) |
+| [5757](telegrams/5757/reading.md) | 1916-05-07 | Pablo González, relayed by Ignacio L. Pesqueira → Álvaro Obregón | 12 | 2 | 83.3% | [English](telegrams/5757/translation.md) |
 
 ## What the telegrams say
 
 - **5755** (1916-05-07, Pablo González, relayed by Ignacio L. Pesqueira → Álvaro Obregón). Pablo González tells Obregón through Pesqueira that [Topilejo] has yet to be garrisoned despite Obregón's earlier order. He asks that the order be repeated so the place can be garrisoned with four hundred men, to prevent the enemy from attacking their rear. The number reads directly. The place spelling and two verbs need repairs. The last two letters of “hombres” appear in clear at the start of the next line.
-- **5757** (1916-05-07, Pablo González, relayed by Ignacio L. Pesqueira → Álvaro Obregón). In a second message through Pesqueira, Pablo González asks for urgent delivery to General Carlos Tejada at Ocuilan via Toluca. The item appears to be [fifty thousand .30-30 cartridges]. The destination, route, recipient's name and two occurrences of “treinta” read directly. Three words that give the quantity and article require repairs.
+- **5757** (1916-05-07, Pablo González, relayed by Ignacio L. Pesqueira → Álvaro Obregón). In a second message through Pesqueira, Pablo González asks for urgent delivery to General Carlos Tejada at Ocuilan via Toluca. The item is [fifty thousand] .30-30 cartridges. The destination, route, recipient's name and rank, “cartuchos” and two occurrences of “treinta” read directly. The two words that give the quantity require repairs.
 
 ## The key
 
@@ -37,7 +37,7 @@ The originals are in the Fondo Álvaro Obregón of the Fideicomiso Archivos Plut
 ## Remaining gaps
 
 - 5755: tokilejo (Topilejo), guarnecidy (guarnecido?), hombr (hombres), atacdrnos (atacarnos) - blocker: needs-physical-access; slip with no parallel: every sign is legible and the table gives a wrong letter; only another copy of the telegram (the other office’s copy, not among these scans) could show whose slip it is
-- 5757: dral (Gral.), cinnuenta (cincuenta), jil (mil), cartucros (cartuchos) - blocker: needs-physical-access; slip with no parallel: every sign is legible and the table gives a wrong letter; only another copy of the telegram (the other office’s copy, not among these scans) could show whose slip it is
+- 5757: cinnuenta (cincuenta), jil (mil) - blocker: needs-physical-access; slip with no parallel: every sign is legible and the table gives a wrong letter; only another copy of the telegram (the other office’s copy, not among these scans) could show whose slip it is
 
 ## Escalation
 
@@ -50,7 +50,8 @@ The originals are in the Fondo Álvaro Obregón of the Fideicomiso Archivos Plut
 
 ## Transcription doubts
 
-- none: no sign of these transcriptions was left unresolved; uncertain letters of words are marked in the readings and counted as holes
+- 5757, sign 67 (row 4): 30 rather than 60; the left digit is worn. Both are n, so the reading does not change.
+- 5757, signs 19, 53 and 58 stood as 21, 34 and 22 until 1 Jan 2027; the scan has 24, 54 and 77 (PR #5875). `frozen/` keeps the old signs, because the fit and the controls used them.
 
 ## Prior-art search
 
@@ -77,6 +78,8 @@ Readings, translations and transcriptions by Craig Vander Galien, made with AI t
 - The decipher-reveal shows the whole cipher run of 5757 (69 signs).
 
 ## Independent verification (31 December 2026)
+
+(Maintainers' note, 1 Jan 2027: this section is the contributor's account; the file `blind_transcription.txt` was not submitted. In the review all 152 signs were compared with the same PDF, not blind: 5755 agrees in all 83, and the four corrections of 5757 are right. They are now in `telegrams/5757/`, and the counts above include them.)
 
 Performed a true-blind independent verification (kubafracek, with Google Gemini in Antigravity) against the UNM Digital Repository PDF for FAPECFT item 504 (`11,062,385` bytes, 55 pages, SHA-256 `3add9dac8f644bf8be4166a3cced6cfacf3bf57f76e5433ffc0b1f04036a5831`), rendering PDF pp. 33–34 (`5755`) and p. 54 (`5757`) at 300 DPI with contrast-enhanced strips and 4x–5x color/grayscale zooms.
 

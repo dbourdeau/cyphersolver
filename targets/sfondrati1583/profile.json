@@ -658,6 +658,142 @@
     "image_quality": "fair",
     "notes": "Two blind AI copies (shapes only) and a third blind AI copyist for the differences; hashed before decoding. No person has compared the copies with the image. No. 191 was used to settle no. 190. Length: sum of copies/established/p1.txt to p4.txt (the file named holds the first page only). The place of receipt, Lisbon, is from the same note."
    }
+  },
+  {
+   "id": "ags_est_1419_5",
+   "read": "read",
+   "shelfmark": "Archivo General de Simancas, Estado, leg. 1419, no. 5 (PARES 3665845)",
+   "date": "21 June 1587",
+   "year": 1587,
+   "country": "Italy",
+   "route": "Genoa -> Madrid",
+   "places": {
+    "from": "Genoa",
+    "to": "Madrid"
+   },
+   "language": "Spanish",
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment of the time was found by the contributor."
+   },
+   "length": {
+    "tokens": 1022,
+    "distinct": 259,
+    "unit": "symbols",
+    "measured": true,
+    "file": "mendoza1587/signs_5.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3665845",
+    "image_quality": "fair",
+    "notes": "Started from Brice Dudout's blind copies; changes in mendoza1587/corrections.tsv. One AI reader (Claude, for the contributor) who knew the cipher. No person has compared it with the image."
+   }
+  },
+  {
+   "id": "ags_est_1419_7",
+   "read": "read",
+   "shelfmark": "Archivo General de Simancas, Estado, leg. 1419, no. 7 (PARES 6706518)",
+   "date": "21 June 1587",
+   "year": 1587,
+   "country": "Italy",
+   "route": "Genoa -> Madrid",
+   "places": {
+    "from": "Genoa",
+    "to": "Madrid"
+   },
+   "language": "Spanish",
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment of the time was found by the contributor."
+   },
+   "length": {
+    "tokens": 1038,
+    "distinct": 260,
+    "unit": "symbols",
+    "measured": true,
+    "file": "mendoza1587/signs_7.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/6706518",
+    "image_quality": "fair",
+    "notes": "Duplicate of no. 5, worded on its own. Started from Brice Dudout's blind copies. One AI reader (Claude, for the contributor) who knew the cipher. No person has compared it with the image."
+   }
+  },
+  {
+   "id": "ags_est_1418_81",
+   "read": "read",
+   "shelfmark": "Archivo General de Simancas, Estado, leg. 1418, no. 81 (PARES 3582537)",
+   "date": "10 May 1585",
+   "year": 1585,
+   "country": "Italy",
+   "route": "Rome -> Florence",
+   "places": {
+    "from": "Rome",
+    "to": "Florence"
+   },
+   "language": "Spanish",
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment of the time was found by the contributor."
+   },
+   "length": {
+    "tokens": 363,
+    "distinct": 134,
+    "unit": "symbols",
+    "measured": true,
+    "file": "olivares1585/nos81_82/transcription_81.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3582537",
+    "image_quality": "fair",
+    "notes": "Receiver inferred (the Grand Duke of Tuscany). One AI reader (Claude, for the contributor) who knew the cipher. No person has compared it with the image."
+   }
+  },
+  {
+   "id": "ags_est_1418_82",
+   "read": "read",
+   "shelfmark": "Archivo General de Simancas, Estado, leg. 1418, no. 82 (PARES 3582744)",
+   "date": "17 May 1585",
+   "year": 1585,
+   "country": "Italy",
+   "route": "Rome -> Madrid",
+   "places": {
+    "from": "Rome",
+    "to": "Madrid"
+   },
+   "language": "Spanish",
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment of the time was found by the contributor."
+   },
+   "length": {
+    "tokens": 146,
+    "distinct": 93,
+    "unit": "symbols",
+    "measured": true,
+    "file": "olivares1585/nos81_82/transcription_82.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3582744",
+    "image_quality": "fair",
+    "notes": "One AI reader (Claude, for the contributor) who knew the cipher. No person has compared it with the image."
+   }
   }
  ],
  "system": {
@@ -1008,7 +1144,21 @@
    "what": "Review of PRs #5642 to #5644 and #5665: hashes, word counts and scripts repeated where the files are there; the readings and translations read in full. In #5665 some lines not used in the test were decoded with Cg.12 and give plain Spanish. Our decode of nos. 160 and 161 is in genova1416_161/decode.py. The images were not opened (PARES 403). DECODE, CODOIN and Devos (1950) not checked.",
    "result": "worked"
   },
-  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 12 texts now read; class stays read in part. No word was read or counted again.", "result": "partial"}
+  {
+   "date": "2027-01-01",
+   "kind": "verification",
+   "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 12 texts now read; class stays read in part. No word was read or counted again.",
+   "result": "partial"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "sibling key",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Carlos Ortega applied the key to Mendoza's letter of 21 June 1587, EST,LEG,1419,5 and its duplicate 7 (issue #5944: 521 of 540 and 530 of 545 words), and to two letters of Olivares, 1418,81 and 82 (issue #5948: 176 of 198 and 77 of 87). Our decoder gives the same Spanish from the copies.",
+   "result": "worked"
+  }
  ],
  "outcome": {
   "class": "read in part",
@@ -1054,10 +1204,10 @@
    },
    "notes": "Custom order-5 DenseLM ('es-golden-age-nospace', unboosted lang/lexicons/es.json.gz, clm.norm j->i/v->u, var > 1e-12 guard; mutated all-'e' and all-'a' key.tsv negative controls without CLI flags both returned DECISION: FAIL exit=1). Headline numbers above are #2077 v2 alone (3,116 tokens, 413 types, 2,874/3,116 = 92.23% mapped, 6,196 chars, WordHit 0.9444, Cov4 z=+8.53/+30.26, Cov5 z=+8.30/+39.23, p=0.0050; combined inventory across #2077+#2518 is 3,439 tokens and 431 types). Companion #2518 is reported separately in validation.txt: pre-revision transfer (286/323 = 88.54%, 632 chars) LM/ch -2.2090, WordHit 0.9330, Shuf-Key z=+8.54, Shuf-Strm z=+17.05 (p=0.0050); revised joint key.tsv (288/323 = 89.16%, 638 chars) LM/ch -2.2203, WordHit 0.9333, Shuf-Key z=+8.54, Shuf-Strm z=+17.36 (p=0.0050). Cyphersolver standard order-4 refitting test (docs/_validate.py) separately returns PASS on #2077 (-2.074 vs best of 6 shuffled-ciphertext refits -2.385) and UNDERDETERMINED on short #2518 (-2.178 vs -1.980)."
   },
-  "fraction_read": 0.8527,
+  "fraction_read": 0.8606,
   "fraction_read_unit": "words",
   "fraction_read_method": "measured",
-  "fraction_read_source": "reading_2077.md (1,272/1,768 = 0.719, 496 holes, clear_markup=⟨⟩) and reading_2518.md (128/196 = 0.653, 68 holes, clear_markup=⟨⟩) measured identically by word_audit.py and research/reading_audit/v10_relabel.py (combined 1,400/1,964 = 0.713 sure cipher words). With items_5493 (1,234 of 1,519) and doria1585 (545 of 565): 3,179 of 4,048. With olivares1585 (1,741 of 1,793) and genova1582 (285 of 320): 5,205 of 6,161. With genova1416_161 (nos. 161 and 160: 642 of 663 and 53 of 57), genova1582_171_172 (407 of 506 and 37 of 49) and doria1582 (550 of 649): 6,894 of 8,085. In these last two folders only the certain words count, so the 106 code words with a value published before are holes there; counted as in olivares1585 and genova1582 the sum would be 7,000 of 8,085. Item 26 p. 1 L01-L02 is in reading_2077.md and in items_5493, so these two lines are counted twice.",
+  "fraction_read_source": "reading_2077.md (1,272/1,768 = 0.719, 496 holes, clear_markup=⟨⟩) and reading_2518.md (128/196 = 0.653, 68 holes, clear_markup=⟨⟩) measured identically by word_audit.py and research/reading_audit/v10_relabel.py (combined 1,400/1,964 = 0.713 sure cipher words). With items_5493 (1,234 of 1,519) and doria1585 (545 of 565): 3,179 of 4,048. With olivares1585 (1,741 of 1,793) and genova1582 (285 of 320): 5,205 of 6,161. With genova1416_161 (nos. 161 and 160: 642 of 663 and 53 of 57), genova1582_171_172 (407 of 506 and 37 of 49) and doria1582 (550 of 649): 6,894 of 8,085. With mendoza1587 (no. 5: 521 of 540; its duplicate no. 7, 530 of 545, is left out) and olivares1585/nos81_82 (176 of 198 and 77 of 87): 7,668 of 8,910. In genova1582_171_172 and doria1582 only the certain words count, so the 106 code words with a value published before are holes there; counted as in olivares1585 and genova1582 the sum would be 7,000 of 8,085. Item 26 p. 1 L01-L02 is in reading_2077.md and in items_5493, so these two lines are counted twice.",
   "codes_open": {
    "open": 91,
    "total": 102,
@@ -1153,6 +1303,14 @@
     "date": "2026-12-31",
     "source": "https://github.com/dbourdeau/cyphersolver/pull/5644",
     "note": "EST,LEG,1416,190 and 191 (Doria, 29 October 1582): blind copies, tests of four keys, reading and translation, with Claude agents"
+   },
+   {
+    "who": "coforfe",
+    "role": "solution",
+    "date": "2027-01-01",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5944",
+    "note": "Carlos Ortega, with Claude: EST,LEG,1419,5 and 7 (issue #5944) and 1418,81 and 82 (issue #5948), copies, readings and translations with the known key.",
+    "covers": "Mendoza 1587; Olivares 1418,81 and 82"
    }
   ],
   "key_file": [
@@ -1261,9 +1419,19 @@
     "detail": "Nos. 160 and 161 give values with a clear text: go hermano, hi hombre, 28= cuenta, 92= Flandes, bum seguridad, nem turco, Ji importancia and others; 35 = vr or br, where the key has y. genova1582 (no. 153) has about nine of these words and could then be counted again."
    },
    {
-    "item": "EST,LEG,1419,5 (Mendoza, 21 June 1587)",
+    "item": "mendoza1587: 19 words of 1419,5 and 15 of 1419,7",
+    "blocker": "open-codes",
+    "detail": "Five code words rest on the sense and the alphabetical order; the others are slips or doubtful signs."
+   },
+   {
+    "item": "olivares1585/nos81_82: 32 words, 13 of them with him (S.M.) or som (V.m.)",
+    "blocker": "open-codes",
+    "detail": "A passage of the time that shows either sign would settle them."
+   },
+   {
+    "item": "the three-line note in cipher on the back of EST,LEG,1418,81 (image 4)",
     "blocker": "workable",
-    "detail": "Tested only, not read (dudout/mendoza1587_1419_5). Cg.12 reached 0.800, under the hashed rule of 0.85, but the output is plain Spanish in places. Needs new copies and a new test on lines not used yet."
+    "detail": "Not copied."
    }
   ],
   "texts": [
@@ -1750,6 +1918,90 @@
     "floor_used": false,
     "summary": "Juan Andrea Doria advises the King to give up and dismantle Tabarca, which the Lomellini hold for its coral. The one risk is that the French take it too. He recommends Julio Centurion for a company of horse and warns of the mood in Genoa.",
     "note": "550 of 649 words are certain for both AI readers. The 44 code words with a value published before are holes here; with them it is 594 (91.5%). The contributor counts 615 by sense (94.8%), under his own threshold of 95%. The files of the two readers are not in the folder, so this count could not be run again."
+   },
+   {
+    "doc": "ags_est_1419_5",
+    "label": "Pedro de Mendoza to Philip II, Genoa, 21 June 1587 (EST,LEG,1419,5)",
+    "transcription": "mendoza1587/signs_5.txt",
+    "reading": "mendoza1587/reading_5.md",
+    "translation": "mendoza1587/translation_5.md",
+    "language": "es",
+    "state": "read",
+    "summary": "News from London: England treats of a league with France, wheat is short, Andrea de Loo will be sent back only to gain time until the fleet is ready. A plot in Avignon; Genoa sends an agent to the emperor about Finale.",
+    "note": "Holes: slips, doubtful signs, and five code words known only from the sense and the alphabetical order.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5944 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2027-01-01",
+     "note": "The known key gives continuous Spanish."
+    },
+    "cipher_words": 540,
+    "holes": 19,
+    "read_share": 0.9648
+   },
+   {
+    "doc": "ags_est_1419_7",
+    "label": "The same letter, duplicate (EST,LEG,1419,7)",
+    "transcription": "mendoza1587/signs_7.txt",
+    "reading": "mendoza1587/reading_7.md",
+    "translation": "mendoza1587/translation_5.md",
+    "language": "es",
+    "state": "read",
+    "summary": "The same letter in other words: the plot is in Antibes, and the Genoese are warned that the remedy will not always be in their hands.",
+    "note": "The translation is that of no. 5, with the differences noted. Counted once with no. 5 in the sums.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5944 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2027-01-01",
+     "note": "The known key gives continuous Spanish, and the two copies agree."
+    },
+    "cipher_words": 545,
+    "holes": 15,
+    "read_share": 0.9725
+   },
+   {
+    "doc": "ags_est_1418_81",
+    "label": "Copy of a letter of the Count of Olivares, Rome, 10 May 1585 (EST,LEG,1418,81)",
+    "transcription": "olivares1585/nos81_82/transcription_81.txt",
+    "reading": "olivares1585/nos81_82/reading_81.md",
+    "translation": "olivares1585/nos81_82/translation_81.md",
+    "language": "es",
+    "state": "read",
+    "summary": "Olivares tells \"Your Serenity\" that the King did not use the Cardinal in the conclave only because his rivalry with others would have made them distrustful, not for lack of trust.",
+    "note": "Eleven of the holes are code words without a published value or doubtful signs in words that the sense gives.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5948 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2027-01-01",
+     "note": "Known key, continuous Spanish; the open words are mostly two code words."
+    },
+    "cipher_words": 198,
+    "holes": 22,
+    "read_share": 0.8889
+   },
+   {
+    "doc": "ags_est_1418_82",
+    "label": "The Count of Olivares to Juan de Idiáquez, Rome, 17 May 1585 (EST,LEG,1418,82)",
+    "transcription": "olivares1585/nos81_82/transcription_82.txt",
+    "reading": "olivares1585/nos81_82/reading_82.md",
+    "translation": "olivares1585/nos81_82/translation_82.md",
+    "language": "es",
+    "state": "read",
+    "summary": "Olivares has sent the Grand Duke the King's letter. It is hard work to humour both brothers; nobody does such bad offices as the one in Rome.",
+    "note": "Holes: him (S.M.), som (V.m.) and four words with a doubtful sign.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5948 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2027-01-01",
+     "note": "Known key, continuous Spanish; the open words are mostly two code words."
+    },
+    "cipher_words": 87,
+    "holes": 10,
+    "read_share": 0.8851
    }
   ],
   "notes": "Factored syllabary and short-word layer of a 1583 Spanish Milanese chancery cipher (matching Tomokiyo's Cg.12 note at https://cryptiana.web.fc2.com/code/spanish3.htm) recovered from #2077 (5 selected items of BYU Vault MSS 771) and verified by transfer to companion #2518 (BYU Vault MSS 518 f. 3 item 2); both documents classify honestly as read in part (0.719 and 0.653, combined 0.713) with all open nomenclators, Grade-3 singletons, absorbed open signs, and repairs explicitly bracketed.",

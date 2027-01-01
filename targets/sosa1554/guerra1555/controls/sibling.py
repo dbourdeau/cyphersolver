@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
-"""This cipher against targets/sosa1554/letters2-5 (AGI, INDIFERENTE,737,N.171), sign by sign. Standard library only.   python controls/sibling.py > controls/SIBLING.txt
+"""This cipher against ../letters2-5 (AGI, INDIFERENTE,737,N.171), sign by sign. Standard library only.   python controls/sibling.py > controls/SIBLING.txt
 Takes the words that stand in both texts, written with the same number of signs, and pairs their signs by position. The names of the shapes differ,
 because the two copies were made apart; the question is whether each of our signs always meets the same sign of theirs."""
 import collections, re, unicodedata
 from pathlib import Path
 H = Path(__file__).resolve().parent.parent
-S = H.parent / 'sosa1554' / 'letters2-5'
+S = H.parent / 'letters2-5'
 
 
 def norm(s):

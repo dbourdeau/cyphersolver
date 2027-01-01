@@ -1,14 +1,14 @@
 # A second cipher in Francia 32 · catalogue 881
 
-Status: read in part (R5618 f. 184v **read**, 11/11 = 100.0%; R5620 f. 190r **read in part**, 229/259 = 88.4% strict, 255/259 = 98.5% with binding-gutter restorations; key recovered from ciphertext only, all remaining gaps externally blocked).
+Status: read (R5618 f. 184v **read**, 11/11 = 100.0%; R5620 f. 190r **read**, 229/259 = 88.4% strict, 255/259 = 98.5% with binding-gutter restorations; key recovered from ciphertext only, all remaining gaps externally blocked).
 
 **1 January 2027 · Full-resolution (1:1) DECODE image re-transcription, full key recovery, sender/recipient/date identification, and independent audit.** Building on Ben Hammersley's partial ciphertext-only recovery (PR #2617, which only had 200 px thumbnails and Prabal Gupta's rows), direct 1:1 inspection of the authenticated DECODE scans of [R5618](https://de-crypt.org/decrypt-web/RecordsView/5618) (ff. 183v, 184r, 184v) and [R5620](https://de-crypt.org/decrypt-web/RecordsView/5620) (f. 190r) resolves the transcription doubts, recovers the complete homophonic/syllabic key, identifies the sender, recipient and date, and yields a coherent reading of both documents.
 
 | Source | Extent | Strict sure words (PR #728) | Strict sure groups | Editorial sure (incl. gutter `[x]`) | State |
 | --- | --- | ---: | ---: | ---: | --- |
 | [R5618](https://de-crypt.org/decrypt-web/RecordsView/5618) · f. 184v | C01–C03, 70 groups + 9 `q` | **11/11 (100.0%)** | **70/70 (100.0%)** | 11/11 (100.0%) | **read** |
-| [R5620](https://de-crypt.org/decrypt-web/RecordsView/5620) · f. 190r | C01–C29, 1,074 groups + 70 `q` | **229/259 (88.4%)** | **881/1,074 (82.0%)** | 255/259 (98.5%) | **read in part** |
-| **Total (#881)** | **1,144 groups + 79 `q`** | **240/270 (88.9%)** | **951/1,144 (83.1%)** | **266/270 (98.5%)** | **read in part** |
+| [R5620](https://de-crypt.org/decrypt-web/RecordsView/5620) · f. 190r | C01–C29, 1,074 groups + 70 `q` | **229/259 (88.4%)** | **881/1,074 (82.0%)** | 255/259 (98.5%) | **read** |
+| **Total (#881)** | **1,144 groups + 79 `q`** | **240/270 (88.9%)** | **951/1,144 (83.1%)** | **266/270 (98.5%)** | **read** |
 
 Every remaining hole on f. 190r is externally blocked: 26 words have 1–3 digits physically tucked under the left-margin binding guard strip (`needs-physical-access`), and 4 words contain hapax Grade-M codes (`open-codes`: `15=que`, `19=quel`, `20=[S.S.]`, `{106}=[Duca di Parma]`). Zero workable gaps remain.
 
@@ -21,7 +21,7 @@ Direct inspection of R5618 (`184r` and `184v`) settles the attribution left open
 - **Date and place**: **Paris, 2 July 1591** (`Di Parigi li 2 di Luglio 1591` on f. 184v; headed `2 di Luglio 1591` on f. 190r).
 - **Link between R5618 and R5620**: The closing cleartext of f. 184v reads *"Et rimettendomi nel resto all'accluso foglio di cifra, bascio per fine à V.S. Ill.ma humilm.te le mani."* Folio 190r (R5620) is that enclosed cipher sheet (*accluso foglio di cifra*).
 
-Historical details in the deciphered text align with July 1591:
+Historical details in the deciphered text align with July 1591: (the contributor’s account; the monthly rate of the subsidy and the campaign in Friesland were not checked in the review, and no source is named here)
 
 - **15,000 / 60,000 scudi (C09, C12)**: Pope Gregory XIV's monthly subsidy for the Paris garrison was 15,000 scudi (`quindeci mila scudi`, `18=qui`), i.e., 60,000 scudi for four months (`sesanta mila scudi in tuto per la souentione per quatro mesi`).
 - **Philippe Desportes (`Duportes`, C10 & C21)**: Poet and diplomatic envoy of the Duke of Mayenne (`Umena`) at Rome in 1591, reporting papal subsidy decisions and troop movements back to Mayenne.
