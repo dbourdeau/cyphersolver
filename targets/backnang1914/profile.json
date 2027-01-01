@@ -78,10 +78,11 @@
   ],
   "models": [
    "Anthropic Claude",
-   "OpenAI Codex"
+   "OpenAI Codex",
+   "Gemini (Google Antigravity)"
   ],
   "first_date": "2026-12-11",
-  "last_date": "2026-12-12"
+  "last_date": "2027-01-01"
  },
  "solution": [
   {
@@ -118,7 +119,8 @@
    "what": "Write-up pass: checked the museum record's image credit (CC BY SA 4.0, Museumsstiftung Post und Telekommunikation), which allows a crop of the message panel on the site with attribution; looked at the full IIIF image again and cut the crop. Removed first_break: the museum solved sibling card inv. 4.2019.873 and a prior reading of other cards of the series is possible, so the project does not claim a first break.",
    "result": "worked"
   },
-  {"date": "2026-12-14", "kind": "verification", "what": "Second-reader blind transcription of lines 1-4 and decode with the published key (Brice Dudout, a maintainer, with Claude Opus 5.5 drafting, issue 2341): plaintext and all nine key values agree; three new remarks (cut-off d of line 1, looped s of line 2, ch against g) recorded as doubts; lines 5-9 not checked; 54 tokens in lines 1-4 here against 51 in the issue (counted from transcription.txt). Image not re-opened here.", "result": "worked", "technique": ["other"]}
+  {"date": "2026-12-14", "kind": "verification", "what": "Second-reader blind transcription of lines 1-4 and decode with the published key (Brice Dudout, a maintainer, with Claude Opus 5.5 drafting, issue 2341): plaintext and all nine key values agree; three new remarks (cut-off d of line 1, looped s of line 2, ch against g) recorded as doubts; lines 5-9 not checked; 54 tokens in lines 1-4 here against 51 in the issue (counted from transcription.txt). Image not re-opened here.", "result": "worked", "technique": ["other"]},
+  {"date": "2027-01-01", "kind": "verification", "what": "Independent blind transcription of all 9 lines (116 sign positions) from the full 3000x1854 IIIF scan by Jakub Frąckiewicz (kubafracek) with Gemini (Google Antigravity; AI-assisted, no human sign check claimed): 112/116 exact token matches against transcription.txt; all 10 key values and the 25-word German message confirm; replay.py and docs/_replay.py --check reproduce 25/25 words and 72/72 digits. Full-frame 3x-4x zoom catches: L8 pos 16 d of und. is completely visible crossing the wavy divider (not cut off on the museum image); L2 pos 4 matches digit 0 rather than clear s; L5 pos 1 is capital K; L9 after K 5 shows two crowded 0-like ovals (0 0., Kuss) beneath the struck-out L8 sign, and L9 f touches L8 G rather than the card edge.", "result": "worked", "technique": ["other"]}
  ],
  "outcome": {
   "validation": {
