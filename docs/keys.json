@@ -71,6 +71,7 @@
   {"id": "k-trolope1680", "label": "Diego Trolope to Gerónimo Pérez Trigo, 1680–1681", "kind": "rebuilt here", "by": "Carlos Ortega (coforfe, with an AI agent)", "year": 1680, "note": "Letters and digits swapped by pairs. targets/trolope1680/key.tsv."},
   {"id": "k-wemetbychance", "label": "Confederate Vigenère keyword WEMETBYCHANCE, Texas, March 1865", "kind": "rebuilt here", "by": "Andrew Beling (with AI agents)", "year": 1865, "note": "targets/walker1865/key.tsv."},
   {"id": "k-ourkentuckyhome", "label": "Confederate Vigenère keyword OURKENTUCKYHOME, East Tennessee, August 1863", "kind": "rebuilt here", "by": "Andrew Beling (with AI agents)", "year": 1863, "note": "targets/buckner1863kentucky/key.tsv."},
+  {"id": "k-arabe44", "label": "Key to the prayer in BnF Arabe 44 (key.tsv)", "kind": "rebuilt here", "by": "Claude (AI model) for Daniel Bourdeau", "year": 1635, "note": "22 signs, one for each letter; one sign serves for d and dh. targets/arabe44/key.tsv."},
   {"id": "k-anne1711", "label": "British number code of 1711, instructions printed by Parke in 1798: partial table", "kind": "rebuilt here", "by": "Brice Dudout (with Claude agents)", "year": 1711, "note": "Rebuilt from the printed clear text; partial. targets/anne1711/key_from_print/."},
   {"id": "k-elle1899", "label": "Elle: alphabet without w moved six places, 1899", "kind": "rebuilt here", "by": "chikchikchak (with an AI agent)", "year": 1899, "note": "targets/elle1899/key.tsv."},
   {"id": "k-forlivio1459", "label": "Stefano de Forlivio with the Milan chancery, May 1459", "kind": "rebuilt here", "by": "Mikael Hammarlind, with Claude (issue #5599)", "year": 1459, "note": "Homophonic letters, word and name signs, two nulls; targets/forlivio1459/key.tsv. The sheet: Cremona, Albertoni 97, DECODE R2853 P107 left."},
@@ -11046,14 +11047,6 @@
    "note": "1-10, 20-100, 200-800 along the usual letter order; vowels left out. targets/cairobible218/key.tsv."
   },
   {
-   "id": "k-bnfarabe44",
-   "label": "The copyist Irmiya's signs, Paris: 22 signs",
-   "kind": "rebuilt here",
-   "by": "Claude (Anthropic), run by Daniel Bourdeau",
-   "year": 1635,
-   "note": "One sign for a letter. targets/bnfarabe44/key.tsv."
-  },
-  {
    "id": "k-bnfarabe63",
    "label": "The copyist Ahmad ibn Ali's signs, Paris: 19 letters",
    "kind": "rebuilt here",
@@ -11214,6 +11207,7 @@
   {"key": "k-trolope1680", "target": "trolope1680", "how": "rebuilt from", "note": "Two letters; 1,696 of 1,717 words."},
   {"key": "k-wemetbychance", "target": "walker1865", "how": "rebuilt from", "note": "Recovered from the ciphertext alone; 43 of 48 words."},
   {"key": "k-ourkentuckyhome", "target": "walker1865", "how": "rebuilt from", "note": "Recovered from the ciphertext with the help of KENTUCKY, a word of the published key MYOLDKENTUCKYHOME; 7 of 7 words."},
+  {"key": "k-arabe44", "target": "arabe44", "how": "rebuilt from", "note": "rebuilt from the signs, starting with the formula 'remember, O Lord, your servant'"},
   {"key": "k-anne1711", "target": "anne1711", "how": "rebuilt from", "note": "From the text printed in 1798. Partial."},
   {"key": "k-bourdeaux1799", "target": "r1944", "how": "partial", "note": "Berlin table applied to the clear copy: 66 of 115 groups have a value, 29 codes sure. Held-out test: 11 of 12 groups at their place."},
   {"key": "k-elle1899", "target": "elle1899", "how": "rebuilt from", "note": "Elle; 6.; 13.; 24., 12 April to 26 July 1899; 65 of 82 words."},
@@ -11634,7 +11628,6 @@
   {"key": "k-vatar168", "target": "vatar168", "how": "rebuilt from", "note": "From the signs themselves, with the usual closing words of a text."},
   {"key": "k-bnfarabe63", "target": "bnfarabe63", "how": "rebuilt from", "note": "From the signs themselves, with the set phrases of copyists."},
   {"key": "k-cairobible218", "target": "cairobible218", "how": "rebuilt from", "note": "From the numbers alone; four of 28 are one step too low."},
-  {"key": "k-bnfarabe44", "target": "bnfarabe44", "how": "rebuilt from", "note": "From the signs themselves, with the set phrases of copyists."},
   {"key": "k-mastuerzo1920", "target": "pesqueira1920", "how": "read unchanged", "note": "Thirteen passages of 10 to 23 November 1920; 1,543 of 1,743 words straight from the key."},
   {"key": "k-hernandez1876", "target": "hernandez1876", "how": "rebuilt from", "note": "Sixteen telegrams of August to October 1876; 224 of 288 cipher words in fifteen of them."},
   {"key": "k-ortega1876", "target": "hernandez1876", "how": "rebuilt from", "note": "Seven telegrams of August to November 1876; 106 of 114 cipher words in six of them."},
@@ -19182,6 +19175,7 @@
   {"source": "s-cyphersolver", "key": "k-trolope1680"},
   {"source": "s-cyphersolver", "key": "k-wemetbychance"},
   {"source": "s-cyphersolver", "key": "k-ourkentuckyhome"},
+  {"source": "s-cyphersolver", "key": "k-arabe44"},
   {"source": "s-cyphersolver", "key": "k-anne1711"},
   {"source": "s-cyphersolver", "key": "k-elle1899"},
   {"source": "s-cyphersolver", "key": "k-forlivio1459"},
@@ -23061,7 +23055,6 @@
    "source": "s-cyphersolver",
    "key": "k-arabe1224"
   },
-  {"source": "s-cyphersolver", "key": "k-bnfarabe44"},
   {"source": "s-cyphersolver", "key": "k-bnfsyr173"},
   {"source": "s-cyphersolver", "key": "k-vatar168"},
   {"source": "s-cyphersolver", "key": "k-bnfarabe63"},

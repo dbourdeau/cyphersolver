@@ -1,0 +1,229 @@
+[
+ {
+  "culture": "coptic",
+  "where": "example",
+  "item": "The monk Chael's name in three ciphers",
+  "match": "read here",
+  "field": "state",
+  "fix": "read before us",
+  "why": "targets/saqqara331/NOTES.md: \"The text itself was read before: Thompson 1912, and all three versions by Delattre 2023\"; only the table of the second alphabet was made here."
+ },
+ {
+  "culture": "coptic",
+  "where": "example",
+  "item": "The monk Chael's name in three ciphers",
+  "match": "about 700, undated",
+  "field": "date",
+  "fix": "undated; the year is only for sorting",
+  "why": "targets/saqqara331/NOTES.md: \"Not dated on the wall\"; profile.json: \"The year is a placeholder for the period of the monastery; the graffito has no date\"."
+ },
+ {
+  "culture": "coptic",
+  "where": "example",
+  "item": "Prayer to the saints at Bawit",
+  "match": "bawitxvii13_wall.jpg",
+  "field": "image",
+  "fix": "bawitxvii13_print.jpg",
+  "why": "targets/bawitxvii13/NOTES.md: pl. XLV shows the Baptism of Christ and gives \"no exact place for no. XIII, which is not visible there\"; the page leads with bawitxvii13_print.jpg (p. 85)."
+ },
+ {
+  "culture": "coptic",
+  "where": "example",
+  "item": "Prayer to the saints at Bawit",
+  "match": "J. Clédat, Le monastère et la nécropole de Baouît (1904), pl. XLV, via the Internet Archive",
+  "field": "credit",
+  "fix": "J. Clédat, Le monastère et la nécropole de Baouît (1904), p. 85, via the Internet Archive",
+  "why": "Goes with the image fix: docs/bawitxvii13.html credits the printed copy of the text to p. 85."
+ },
+ {
+  "culture": "coptic",
+  "where": "blocked",
+  "match": "The Wadi el-Natrun and Coptic Museum books have no pictures online, and the Hamuli books were seen only in small images.",
+  "field": "blocked",
+  "fix": "No pictures of the Wadi el-Natrun books were found online, and the Hamuli books were seen mostly in small images.",
+  "why": "research/sweep_2026-12-27_coptic/README.md item 25 says films of Coptic Museum books were looked at, and \"searched\" itself counts several hundred filmed Cairo books. (COVERAGE.md line 608 still says \"no images found\" for both.)"
+ },
+ {
+  "culture": "armenia",
+  "where": "example",
+  "item": "Alchemical recipes in a secret alphabet",
+  "match": "read here",
+  "field": "state",
+  "fix": "read in part",
+  "why": "targets/matenadaran9758/NOTES.md: \"Decipherment and partial reading\", 169 of 192 words; docs/sinaigr123.html: \"169 of 192 (88.0%) deciphered in part\"."
+ },
+ {
+  "culture": "armenia",
+  "where": "example",
+  "item": "Mixed signs on the Artsvanik cross-stone",
+  "match": "One damaged row is unread; five other passages on such stones have been read.",
+  "field": "what",
+  "fix": "One damaged row is unread; five other passages on the same stone have been read.",
+  "why": "catalogue.json 3774: \"Several unusual signs recur elsewhere on the stone. The five passages already read supply local comparisons.\""
+ },
+ {
+  "culture": "armenia",
+  "where": "searched",
+  "match": "We read eight printed volumes of scribes' notes and catalogues. No manuscript was seen in that search.",
+  "field": "what",
+  "fix": "We searched the scanned text of more than twenty printed volumes of scribes' notes and catalogues by word, and read one chapter on ciphers. No manuscript was seen in that search.",
+  "why": "research/sweep_2026-12-31_armenian/README.md: \"Printed volumes searched (scan text, for the Armenian cipher words ...)\" lists over 20; eight is the number of candidate rows. COVERAGE.md line 710 says \"8 printed colophon and catalogue volumes and Abrahamyan's chapter\", so the two sources disagree on the count; \"read\" is wrong by both."
+ },
+ {
+  "culture": "jewish-hebrew",
+  "where": "searched",
+  "match": "We searched 36,564 Princeton Geniza records and the machine-read text of 840,528 pages, looked at pictures of 3,630 Geniza documents and 2,369 Paris images of end notes. The machine text shows only letter-swap ciphers in ordinary letters.",
+  "field": "what",
+  "fix": "We searched 36,564 Princeton Geniza records and the machine-read text of 840,528 pages, looked at pictures of 3,630 Geniza documents and 2,369 images of pages from twelve Hebrew books in Paris. The machine text shows only letter-swap ciphers in ordinary letters.",
+  "why": "research/sweep_2026-12-31_hebrew_colophons/README.md: the table gives 2,369 images, several rows \"the whole book\". Also add research/sweep_2026-11-26_geniza_image_screen/README.md to the sources: the figure 3,630 is there, not in the named ones."
+ },
+ {
+  "culture": "jewish-hebrew",
+  "where": "example",
+  "item": "Recipe book in cipher from the Cairo Geniza",
+  "match": "Jewish Theological Seminary, ENA 3211.2, verso.",
+  "field": "credit",
+  "fix": "Jewish Theological Seminary, ENA 3211.2, verso; the two lines shown are ordinary writing, not the cipher.",
+  "why": "The target NOTES.md: \"The two lines beside the ENA diagram are ordinary Judeo-Arabic writing\"; the picture does not show the cipher."
+ },
+ {
+  "culture": "ethiopia",
+  "where": "searched",
+  "match": "We tested about 20,700 online records for backward and swapped words (only a minority carry any text), looked at about 2,300 images in a wide sample, and at the leaves of 41 Paris books.",
+  "field": "what",
+  "fix": "We tested about 20,700 online records for backward and swapped words (only a minority carry any text), looked at about 2,300 images in a wide sample, and at the first and last leaves of 41 Paris books.",
+  "why": "research/COVERAGE.md: \"last and first leaves of 41 BnF books\"; research/sweep_2026-12-29_ethiopic_deep/README.md: \"BnF end leaves\"."
+ },
+ {
+  "culture": "syriac",
+  "where": "example",
+  "item": "Rabban Iliya, written in trees",
+  "match": "after 1724",
+  "field": "date",
+  "fix": "1724 or later",
+  "why": "targets/smc37trees/NOTES.md: \"the signs were written in 1724 or later\"; the page says the same. (Minor.)"
+ },
+ {
+  "culture": "persia",
+  "where": "example",
+  "item": "Letter in cipher from Tehran to Bushire",
+  "match": "unread",
+  "field": "state",
+  "fix": "read before us",
+  "why": "research/leads.json 11390: \"The plaintext is known from the translation\"."
+ },
+ {
+  "culture": "persia",
+  "where": "example",
+  "item": "Letter in cipher from Tehran to Bushire",
+  "match": "A letter about a French mission; the British kept a translation in the same file, and we have not seen the original.",
+  "field": "what",
+  "fix": "A letter about a French mission, known to us only from the catalogue entry for its English translation; whether the cipher original survives in the file is not known.",
+  "why": "research/leads.json 11390: \"Translation of a letter sent in cypher\"; \"Whether the cipher original is in the file is unknown\"."
+ },
+ {
+  "culture": "persia",
+  "where": "example",
+  "item": "Persian envoy in Berlin",
+  "match": "Berlin, to Tehran",
+  "field": "place",
+  "fix": "Berlin, to Tehran by way of Bucharest (1916) and to Petrograd (1918)",
+  "why": "docs/nawab10796.html: the second telegram \"went to the chargé d'affaires in Petrograd\"; NOTES.md: \"sent for Assad Khan, the Persian charge d'affaires in Petrograd, through Berlin and Moscow\"."
+ },
+ {
+  "culture": "persia",
+  "where": "example",
+  "item": "Secrets for Qasim",
+  "match": "Iran (now Paris)",
+  "field": "place",
+  "fix": "place of copying not stated (now Paris)",
+  "why": "targets/bulacpers110/NOTES.md and docs/bulacpers110.html give no place for the book or the copy; Iran, and the map point, are not in the sources."
+ },
+ {
+  "culture": "ottoman",
+  "where": "blocked",
+  "match": "The state archive sits behind a login with a picture test.",
+  "field": "blocked",
+  "fix": "The state archive sits behind a login with a small sum to solve, and we could not sign in.",
+  "why": "research/sweep_2026-12-02_boa/README.md: \"a login page with an arithmetic CAPTCHA (\\\"1 × 6 =\\\")\"; it is not a picture test. (Minor.)"
+ },
+ {
+  "culture": "maghreb",
+  "where": "example",
+  "item": "A spy's report at Algiers",
+  "match": "A report on the Spanish fleet in a secret alphabet; the original is lost to us, but its key was printed.",
+  "field": "what",
+  "fix": "A report on the Spanish land and sea forces in a secret alphabet; the original is lost to us, but its key was printed.",
+  "why": "research/leads.json 11395: \"Spanish land and sea forces\". (Minor.)"
+ },
+ {
+  "culture": "andalus",
+  "where": "blocked",
+  "match": "The Escorial library was not searched, and the Spanish archive portals block our tools.",
+  "field": "blocked",
+  "fix": "Only printed catalogues of the Escorial library were searched, not its manuscripts, and the Spanish archive portals block our tools.",
+  "why": "research/sweep_2026-11-16_arabic_2/part_A.md: the Escorial catalogues of Derenbourg (I, II.1, II.2) and Casiri (I-II) were searched by word on archive.org, \"No hit\"."
+ },
+ {
+  "culture": "southern-africa",
+  "where": "example",
+  "item": "Telegrams of the Boer War",
+  "match": "British officers hid place names and troop movements in column ciphers.",
+  "field": "what",
+  "fix": "British officers with columns in the field hid place names and other telling words with a key-word alphabet.",
+  "why": "targets/carnarvon1901/NOTES.md: \"A key word, then the rest of the alphabet\"; \"column\" means the troops, not a column cipher, and the movements themselves are mostly in clear."
+ },
+ {
+  "culture": "southern-africa",
+  "where": "example",
+  "item": "Telegrams of the Boer War",
+  "match": "Edenburg, South Africa",
+  "field": "place",
+  "fix": "Carnarvon and Edenburg, South Africa",
+  "why": "The named source, targets/carnarvon1901/NOTES.md, and 14 of the 15 words read are the Carnarvon telegram; docs/boercolumns1901.html lists both places."
+ },
+ {
+  "culture": "southern-africa",
+  "where": "searched",
+  "match": "We searched 1,932 records of the British National Archives catalogue and read 216 printed texts by word. No page in an African archive was seen.",
+  "field": "what",
+  "fix": "We searched the British National Archives catalogue, which returned 1,932 records, and searched 216 printed texts by word. No page in an African archive was seen.",
+  "why": "research/sweep_2026-11-14_africa_british_southafrica/README.md: \"1,932 unique records\" is the number of hits harvested, and the 216 texts \"were grepped\", not read."
+ },
+ {
+  "culture": "sudan",
+  "where": "example",
+  "item": "Khartoum telegram 672",
+  "match": "read in part",
+  "field": "state",
+  "fix": "unread",
+  "why": "docs/sudan1914.html: \"The key is known, the text is not\"; \"none (key obtained, text not read)\"; NOTES.md: \"Key recovered; text decoded, not read\", 2 of 5 cipher words certain."
+ },
+ {
+  "culture": "sudan",
+  "where": "example",
+  "item": "Khartoum telegram 672",
+  "match": "Part of the hidden text reads \"re-examination. Stop.\"; two code words are still unread.",
+  "field": "what",
+  "fix": "The key to the five cipher groups was found and they seem to say \"Howell's re-examination. Stop.\"; two code words are unknown, so we do not count the message as read.",
+  "why": "Same source; the name Howell is uncertain there."
+ },
+ {
+  "culture": "sudan",
+  "where": "example",
+  "item": "The Sirdar to Cairo",
+  "match": "unread",
+  "field": "state",
+  "fix": "read in part",
+  "why": "targets/sirdar1909/NOTES.md (catalogue 2907): \"Read in part (5 of 10 cipher words sure, 0.50 ...)\"; the catalogue entry is out of date."
+ },
+ {
+  "culture": "sudan",
+  "where": "example",
+  "item": "The Sirdar to Cairo",
+  "match": "A telegram that ends in eight groups of five letters.",
+  "field": "what",
+  "fix": "A telegram that ends in eight groups of five letters, which probably say \"kindly wire me any remarks you may have to make\"; five of the ten words are sure.",
+  "why": "targets/sirdar1909/NOTES.md, Reading; the key itself did not pass its test there. Source should be targets/sirdar1909/NOTES.md."
+ }
+]

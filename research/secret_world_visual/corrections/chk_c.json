@@ -1,0 +1,632 @@
+[
+ {
+  "culture": "norse-runic",
+  "where": "example",
+  "match": "One of the oldest known cipher passages in runes; scholars had read it in print long before this project.",
+  "field": "what",
+  "fix": "A passage in cipher runes on the famous stone; scholars had read it in print long before this project.",
+  "why": "Neither docs/rok800.html nor its NOTES says \"one of the oldest known\"; unsupported.",
+  "title_of_item": "Rök runestone",
+  "page": "rok800.html"
+ },
+ {
+  "culture": "norse-runic",
+  "where": "example",
+  "match": "Gol stave church, seven rune groups",
+  "field": "title",
+  "fix": "Gol stave church, lines of initials",
+  "why": "docs/gol1200.html: four crosses \"divide the 61 runes into parts of 7, 15, 16 and 23\"; only the two short companions are seven runes.",
+  "title_of_item": "Gol stave church, seven rune groups",
+  "page": "gol1200.html"
+ },
+ {
+  "culture": "norse-runic",
+  "where": "example",
+  "match": "about 1200",
+  "field": "date",
+  "fix": "undated; church of about 1200",
+  "why": "docs/gol1200.html: \"the carving is not dated; the church is of about 1200\".",
+  "title_of_item": "Gol stave church, seven rune groups",
+  "page": "gol1200.html"
+ },
+ {
+  "culture": "carolingian-german",
+  "where": "example",
+  "match": "read before us",
+  "field": "state",
+  "fix": "read here",
+  "why": "docs/heidelberg597.html: \"About 900 of the 1,013 enciphered words have no printed plaintext in the sources seen\"; only samples were printed in 1869, the rest was deciphered here with the known alphabets.",
+  "title_of_item": "Cod. Pal. germ. 597",
+  "page": "heidelberg597.html"
+ },
+ {
+  "culture": "carolingian-german",
+  "where": "example",
+  "match": "An early German alchemical book whose compiler wrote many words in an alphabet of their own; the key was already in print.",
+  "field": "what",
+  "fix": "An early German alchemical book whose compiler wrote many words in three invented alphabets; the key and samples were printed in 1869, and the rest was deciphered here.",
+  "why": "docs/heidelberg597.html: \"Three simple alphabets of invented signs\".",
+  "title_of_item": "Cod. Pal. germ. 597",
+  "page": "heidelberg597.html"
+ },
+ {
+  "culture": "carolingian-german",
+  "where": "span",
+  "match": "Recipe and craft books in invented alphabets survive. In 84 volumes of printed German records no enciphered letter before 1450 was found.",
+  "field": "note",
+  "fix": "Recipe and craft books in invented alphabets survive. In 84 volumes of printed Hanseatic, Baltic, Polish-Lithuanian and Basel records no enciphered letter before 1450 was found.",
+  "why": "research/oldest/scan_2026-09-23/central_north.md: \"Hanse, Livonia, Lithuania, Poland, Basel: ... OCR of 84 volumes\"; the German imperial records (Reichstagsakten) were a separate 29 scans."
+ },
+ {
+  "culture": "france-medieval",
+  "where": "example",
+  "match": "A line of vowel code in a theological book, printed with its solution in 1961.",
+  "field": "what",
+  "fix": "A line of vowel code at the foot of a page of notes, printed with its solution in 1961.",
+  "why": "docs/latin2335.html: \"One faint line at the foot of an eleventh-century page\"; the page describes rhetoric and Cicero and never calls it a theological book.",
+  "title_of_item": "Latin 2335, a hidden line",
+  "page": "latin2335.html"
+ },
+ {
+  "culture": "france-medieval",
+  "where": "example",
+  "match": "Latin 3719, a page in vowel code",
+  "field": "title",
+  "fix": "Latin 3719, five lines in vowel code",
+  "why": "docs/latin3719.html: \"Five coded lines among pen trials on one page\".",
+  "title_of_item": "Latin 3719, a page in vowel code",
+  "page": "latin3719.html"
+ },
+ {
+  "culture": "france-medieval",
+  "where": "example",
+  "match": "The library catalogue gives the rule; this project deciphered the whole page with it.",
+  "field": "what",
+  "fix": "Five coded lines among pen trials; they were deciphered here, and the library catalogue was then found to give the rule.",
+  "why": "docs/latin3719.html: \"We worked it out from the page and found that entry afterwards.\"",
+  "title_of_item": "Latin 3719, a page in vowel code",
+  "page": "latin3719.html"
+ },
+ {
+  "culture": "italy-medieval",
+  "where": "example",
+  "match": "read here",
+  "field": "state",
+  "fix": "read in part",
+  "why": "docs/siena12.html: \"Extent: partial\"; \"reads at 87.7% of its words ... under the 95% a complete reading needs\". (NOTES status line says read, on Lasry's estimate of over 95%; the two differ.)",
+  "title_of_item": "A royal marriage offer to Sforza",
+  "page": "siena12.html"
+ },
+ {
+  "culture": "italy-medieval",
+  "where": "example",
+  "match": "A letter to Gianfrancesco Gonzaga deciphered from clear words next to the cipher.",
+  "field": "what",
+  "fix": "A letter to Gianfrancesco Gonzaga; someone at the time wrote the plain letter above each cipher sign, and the key was rebuilt from that.",
+  "why": "docs/mutiliana1428.html: \"A contemporary hand wrote the plaintext letter above each graphic sign\".",
+  "title_of_item": "Forlì to the lord of Mantua",
+  "page": "mutiliana1428.html"
+ },
+ {
+  "culture": "papacy-avignon",
+  "where": "example",
+  "match": "Instructions from Rome to the papal envoy after the Peace of Westphalia, with the key rebuilt from a partly clear text.",
+  "field": "what",
+  "fix": "Instructions from Rome to the papal envoy after the Peace of Westphalia; the key was rebuilt from a register that has the same letters in clear.",
+  "why": "docs/chigi1649.html: \"rebuilt by setting the digits against the nunciature's own register, which has the same letters in clear\".",
+  "title_of_item": "Panzirolo to Fabio Chigi",
+  "page": "chigi1649.html"
+ },
+ {
+  "culture": "papacy-avignon",
+  "where": "example",
+  "match": null,
+  "field": "credit",
+  "fix": "Contributed by William L. L. Williams V",
+  "why": "docs/chigi1649.html: contributor credit, missing here.",
+  "title_of_item": "Panzirolo to Fabio Chigi",
+  "page": "chigi1649.html"
+ },
+ {
+  "culture": "papacy-avignon",
+  "where": "span",
+  "match": "Nuncios’ letters in number ciphers survive in quantity, for example from Münster in 1649.",
+  "field": "note",
+  "fix": "Letters between Rome and its nuncios in number ciphers survive in quantity, for example those sent to Münster in 1649.",
+  "why": "docs/chigi1649.html: the letters go \"Rome → Münster\", from Panzirolo to Chigi, not from Münster."
+ },
+ {
+  "culture": "italy-early-modern",
+  "where": "example",
+  "match": "Two leaves wholly in cipher, solved without any clear text: 737 of 740 words make sense.",
+  "field": "what",
+  "fix": "Two leaves in cipher except the greeting, solved without any clear text: 737 of 740 words make sense.",
+  "why": "docs/alfonso1576.html: the salutation is in clear, so not \"wholly in cipher\".",
+  "title_of_item": "Duke of Ferrara to his agent at Venice",
+  "page": "alfonso1576.html"
+ },
+ {
+  "culture": "italy-early-modern",
+  "where": "example",
+  "match": null,
+  "field": "credit",
+  "fix": "Contributed by William L. L. Williams V",
+  "why": "docs/torniello1526.html: contributor credit, missing here.",
+  "title_of_item": "One hidden place name",
+  "page": "torniello1526.html"
+ },
+ {
+  "culture": "italy-early-modern",
+  "where": "example",
+  "match": "Two unsigned pages in numbers about fortifying a town for the French and a quarrel over a singer.",
+  "field": "what",
+  "fix": "Two unsigned pages in numbers about a town fortified at the urging of the French and a quarrel over a singer.",
+  "why": "docs/mantua1685.html: \"begun to fortify a place ... at the urging of the French\", not for the French.",
+  "title_of_item": "A frightened duke",
+  "page": "mantua1685.html"
+ },
+ {
+  "culture": "portugal-early-modern",
+  "where": "example",
+  "match": "Four letters on the Council of Trent and the marriage of Mary Tudor.",
+  "field": "what",
+  "fix": "One letter from the Council of Trent and three from Rome, on church reform and probably the marriage of Mary Tudor.",
+  "why": "docs/lencastre1553.html: \"Diogo da Silva, envoy at the Council of Trent, 31 March 1552. Afonso de Lencastre, ambassador in Rome, 18 November 1553 ...\"; \"'she' is most likely Mary Tudor. The cipher does not name her.\"",
+  "title_of_item": "Lencastre to João III",
+  "page": "lencastre1553.html"
+ },
+ {
+  "culture": "portugal-early-modern",
+  "where": "example",
+  "match": "Lencastre to João III",
+  "field": "title",
+  "fix": "Silva and Lencastre to João III",
+  "why": "docs/lencastre1553.html: the letter of 1552 is by Diogo da Silva.",
+  "title_of_item": "Lencastre to João III",
+  "page": "lencastre1553.html"
+ },
+ {
+  "culture": "portugal-early-modern",
+  "where": "example",
+  "match": "Rome to Lisbon",
+  "field": "place",
+  "fix": "Trent and Rome to Lisbon",
+  "why": "docs/lencastre1553.html: heading \"Trent and Rome → Lisbon\".",
+  "title_of_item": "Lencastre to João III",
+  "page": "lencastre1553.html"
+ },
+ {
+  "culture": "portugal-early-modern",
+  "where": "span",
+  "match": "Letters from Rome to King João III in 1552-1555 carry cipher that the editors of 1884 could not read.",
+  "field": "note",
+  "fix": "Letters from Trent and Rome to King João III in 1552-1555 carry cipher that the editors of 1884 could not read.",
+  "why": "docs/lencastre1553.html: the letter of 31 March 1552 is from Trent."
+ },
+ {
+  "culture": "portugal-early-modern",
+  "where": "example",
+  "match": "Lisbon to London",
+  "field": "place",
+  "fix": "Lisbon to Luís da Cunha",
+  "why": "docs/foyos1697.html: heading \"Lisbon → Luís da Cunha\"; \"Cunha's post at each date\" is \"background that the sources here do not carry and that was not checked\".",
+  "title_of_item": "Despatches to Luís da Cunha",
+  "page": "foyos1697.html"
+ },
+ {
+  "culture": "portugal-early-modern",
+  "where": "example",
+  "match": null,
+  "field": "credit",
+  "fix": "Contributed by Craig Vander Galien",
+  "why": "docs/foyos1697.html: \"Contributed by Craig Vander Galien\", missing here.",
+  "title_of_item": "Despatches to Luís da Cunha",
+  "page": "foyos1697.html"
+ },
+ {
+  "culture": "france-early-modern",
+  "where": "example",
+  "match": "read here",
+  "field": "state",
+  "fix": "read before us",
+  "why": "docs/richelieu.html: Avenel printed the text in 1858; the entry itself says so, and Latin 2335 is treated as read before us in the same case.",
+  "title_of_item": "Richelieu, two letters",
+  "page": "richelieu.html"
+ },
+ {
+  "culture": "france-early-modern",
+  "where": "example",
+  "match": null,
+  "field": "credit",
+  "fix": "Printed deciphered by Avenel, 1858",
+  "why": "docs/richelieu.html: Avenel 1858; no credit is given here.",
+  "title_of_item": "Richelieu, two letters",
+  "page": "richelieu.html"
+ },
+ {
+  "culture": "france-early-modern",
+  "where": "example",
+  "match": "Image: Bibliothèque nationale de France, Français 22225, f145v, via Gallica; crop from George Lasry’s report",
+  "field": "credit",
+  "fix": "Deciphered by George Lasry. Image: Bibliothèque nationale de France, Français 22225, f145v, via Gallica; crop from George Lasry’s report",
+  "why": "docs/villeneuve1737.html: \"Deciphered by George Lasry\"; the field credits only the picture.",
+  "title_of_item": "Villeneuve on Persia",
+  "page": "villeneuve1737.html"
+ },
+ {
+  "culture": "france-early-modern",
+  "where": "example",
+  "match": "Constantinople to France",
+  "field": "place",
+  "fix": "Constantinople to Jean Otter",
+  "why": "docs/villeneuve1737.html: \"Villeneuve, to Jean Otter, Constantinople, 29 June and 19 August 1737\"; Otter was sent to Persia (NOTES), not in France.",
+  "title_of_item": "Villeneuve on Persia",
+  "page": "villeneuve1737.html"
+ },
+ {
+  "culture": "britain-early-modern",
+  "where": "example",
+  "match": "The king cannot move his guns without horses and asks his nephew to come to him.",
+  "field": "what",
+  "fix": "The king cannot move his guns without horses and asks his nephew to be ready to help him, perhaps to come and fetch them.",
+  "why": "docs/rupert1645.html: \"asks Rupert to get ready to help him; Rupert may come and fetch it\".",
+  "title_of_item": "Charles I to Prince Rupert",
+  "page": "rupert1645.html"
+ },
+ {
+  "culture": "holy-roman-empire",
+  "where": "example",
+  "match": "Bavaria’s secret offer to Hesse",
+  "field": "title",
+  "fix": "A Bavarian chancellor to Hesse",
+  "why": "docs/eck1532.html: the letter reports that a French embassy offered Bavaria money; it contains no offer by Bavaria to Hesse.",
+  "title_of_item": "Bavaria’s secret offer to Hesse",
+  "page": "eck1532.html"
+ },
+ {
+  "culture": "holy-roman-empire",
+  "where": "example",
+  "match": "Image: Landesarchiv NRW Abt. Westfalen, W 004 (Manuskripte VI) Nr. 52, image 85",
+  "field": "credit",
+  "fix": "Solved by WAINUT. Image: Landesarchiv NRW Abt. Westfalen, W 004 (Manuskripte VI) Nr. 52, image 85",
+  "why": "docs/fuerstenberg1659.html: contributor WAINUT; the field credits only the picture.",
+  "title_of_item": "A promised verdict",
+  "page": "fuerstenberg1659.html"
+ },
+ {
+  "culture": "holy-roman-empire",
+  "where": "example",
+  "match": "Under a note to a nun stand a German verse in Greek letters and a prayer in a vowel code.",
+  "field": "what",
+  "fix": "Under a note to a \"sister Odilia\" stand a German verse in Greek letters and a request for prayer in a vowel code.",
+  "why": "docs/mainz410.html: \"two lines asking for prayer, below a plain note to 'schwester Odilia'\"; the page does not say nun.",
+  "title_of_item": "Susanna’s verse",
+  "page": "mainz410.html"
+ },
+ {
+  "culture": "austria-habsburg",
+  "where": "example",
+  "match": "read before us",
+  "field": "state",
+  "fix": "read here",
+  "why": "docs/malvezzi1548.html: \"Known key applied\"; NOTES: \"No decipherment of this manuscript was found on the web, and DECODE still carries it as only partially decrypted.\"",
+  "title_of_item": "Ferdinand I to his envoy Malvezzi",
+  "page": "malvezzi1548.html"
+ },
+ {
+  "culture": "austria-habsburg",
+  "where": "example",
+  "match": null,
+  "field": "credit",
+  "fix": "Solved by WAINUT",
+  "why": "docs/claudiamedici1646.html: contributor credit, missing here.",
+  "title_of_item": "Claudia de’ Medici to Piccolomini",
+  "page": "claudiamedici1646.html"
+ },
+ {
+  "culture": "austria-habsburg",
+  "where": "searched",
+  "match": "The Vienna state archive’s database was searched by word (2,090 records) and about 760 pages were viewed; the national library was searched with 111 terms.",
+  "field": "what",
+  "fix": "The Vienna state archive's database was searched by word (2,090 records) and about 760 catalogue entries were opened; the national library's catalogue was searched with cipher words.",
+  "why": "research/central_archives/README.md: \"2,090 unique items ... about 760 detail pages were fetched\": catalogue entries, not manuscript pages. \"111 terms\" is not in research/sweep_2026-11-15_oenb_deep/README.md or elsewhere in the named sources."
+ },
+ {
+  "culture": "hungary-transylvania",
+  "where": "example",
+  "match": "Image: Romanian National Archives, Sibiu, J. Benigni von Mindenberg collection, Benigni_07-01, via DECODE R4947",
+  "field": "credit",
+  "fix": "Solved by Andrew Beling. Image: Romanian National Archives, Sibiu, J. Benigni von Mindenberg collection, Benigni_07-01, via DECODE R4947",
+  "why": "docs/ebeni1662.html: contributor Andrew Beling; the field credits only the picture.",
+  "title_of_item": "Hungarian letters in invented signs",
+  "page": "ebeni1662.html"
+ },
+ {
+  "culture": "hungary-transylvania",
+  "where": "example",
+  "match": "read here",
+  "field": "state",
+  "fix": "read before us",
+  "why": "targets/vetesi1705/NOTES.md: \"Read at the time ... Nothing new was read here beyond correcting the date\".",
+  "title_of_item": "A newsletter for Rákóczi",
+  "page": "vetesi1705.html"
+ },
+ {
+  "culture": "hungary-transylvania",
+  "where": "example",
+  "match": "News from abroad under a cover name, matched to a key kept in the same archive.",
+  "field": "what",
+  "fix": "News from abroad under a cover name; someone at the time wrote the plain words over nearly every group.",
+  "why": "docs/vetesi1705.html: contemporary gloss over nearly every group.",
+  "title_of_item": "A newsletter for Rákóczi",
+  "page": "vetesi1705.html"
+ },
+ {
+  "culture": "poland-lithuania",
+  "where": "example",
+  "match": "The trapped garrison and townspeople beg the Lithuanian hetman for relief.",
+  "field": "what",
+  "fix": "The officials and citizens shut in the town beg the Lithuanian hetman for relief.",
+  "why": "docs/smolensk1633.html: \"it comes from the officials and citizens of the palatinate\", not the garrison.",
+  "title_of_item": "Besieged in Smolensk",
+  "page": "smolensk1633.html"
+ },
+ {
+  "culture": "poland-lithuania",
+  "where": "example",
+  "match": "1757",
+  "field": "date",
+  "fix": "1756-1757",
+  "why": "docs/branicki1757.html: \"four letters, one key\": 1756, 11 September 1756, 22 March 1757, 24 July 1757; the fund is in a letter of 1756.",
+  "title_of_item": "Branicki’s plans",
+  "page": "branicki1757.html"
+ },
+ {
+  "culture": "poland-lithuania",
+  "where": "example",
+  "match": "A hetman’s manifesto and a fund of 146,000 francs to buy deputies.",
+  "field": "what",
+  "fix": "Four letters with one key, on a planned manifesto and a fund of 146,000 francs for buying the Lithuanian local assemblies.",
+  "why": "docs/branicki1757.html: \"fund of the Lithuanian magnates to buy the dietines\": assemblies, not deputies, and not Branicki's own fund.",
+  "title_of_item": "Branicki’s plans",
+  "page": "branicki1757.html"
+ },
+ {
+  "culture": "czech-lands",
+  "where": "searched",
+  "match": "The Czech archives’ online finding aids gave 19 leads, all known from descriptions only.",
+  "field": "what",
+  "fix": "The Czech archives' online finding aids gave 19 leads known from descriptions only, and a second search gave six more, five of them seen on photographs.",
+  "why": "research/sweep_2026-11_czech_chrome/README.md: \"6 rows ... Five rows have ciphertext seen on photographs\"."
+ },
+ {
+  "culture": "czech-lands",
+  "where": "blocked",
+  "match": "None of the items found has images online.",
+  "field": "blocked",
+  "fix": "None of the 19 items found in the archive portals has images online; five found in a second search were seen on photographs.",
+  "why": "research/sweep_2026-11_czech_chrome/README.md: \"Five rows have ciphertext seen on photographs\"."
+ },
+ {
+  "culture": "sweden-denmark",
+  "where": "span",
+  "match": "A few early cipher letters survive, from Strängnäs in 1517 and from the French envoy at Copenhagen.",
+  "field": "note",
+  "fix": "A few early examples survive: a scribe's note of 1517 from Strängnäs in a book of chants, and letters of the French envoy at Copenhagen.",
+  "why": "docs/r4349.html: \"a Dominican sequentiary, has two ciphered pieces: a scribe's dating colophon ... and a six-sign signature\"; it is not a letter."
+ },
+ {
+  "culture": "nordic-baltic-rim",
+  "where": "example",
+  "match": null,
+  "field": "credit",
+  "fix": "Contributed by Viktor Kvant",
+  "why": "docs/lewenhaupt1707.html: contributor credit, missing here.",
+  "title_of_item": "Riga to Charles XII",
+  "page": "lewenhaupt1707.html"
+ },
+ {
+  "culture": "nordic-baltic-rim",
+  "where": "example",
+  "match": "The governor of Riga reports the Russian build-up, in a code of some 800 groups.",
+  "field": "what",
+  "fix": "General Lewenhaupt reports the Russian build-up from Riga, in a number code.",
+  "why": "docs/lewenhaupt1707.html: neither page nor NOTES calls Lewenhaupt governor of Riga; the page says \"the provincial governors refuse him help\".",
+  "title_of_item": "Riga to Charles XII",
+  "page": "lewenhaupt1707.html"
+ },
+ {
+  "culture": "nordic-baltic-rim",
+  "where": "example",
+  "match": "Scribes’ verses and names in alphabets that Icelandic books had taught.",
+  "field": "what",
+  "fix": "Scribes' verses and names in numbers, runes and Greek letters.",
+  "why": "docs/js61verse1849.html: \"a number alphabet, runes and Greek letters ... known alphabets matched\"; that Icelandic books taught them is not stated.",
+  "title_of_item": "Icelandic verses in secret letters",
+  "page": "js61verse1849.html"
+ },
+ {
+  "culture": "nordic-baltic-rim",
+  "where": "example",
+  "match": "read here",
+  "field": "state",
+  "fix": "read in part",
+  "why": "targets/anker1814/NOTES.md: \"read in part\" (47 of 64 words, 73.4%); page: \"Extent: partial\".",
+  "title_of_item": "A royal match for Norway",
+  "page": "anker1814.html"
+ },
+ {
+  "culture": "switzerland",
+  "where": "example",
+  "match": "The Swiss cardinal writes to England in Latin, half in cipher; it was printed in 1925.",
+  "field": "what",
+  "fix": "The Swiss cardinal writes to England in Latin with fourteen stretches in cipher; it was printed in 1925.",
+  "why": "docs/schiner1516.html: \"Fourteen stretches, from one word to a 28-word sentence, set into clear Latin\", not half.",
+  "title_of_item": "Cardinal Schiner to Henry VIII",
+  "page": "schiner1516.html"
+ },
+ {
+  "culture": "russia-1500-1914",
+  "where": "example",
+  "match": "Image: Russian State Archive of Ancient Acts (RGADA), folio unverified; digital copy from the Museum of Cryptography, published by Pavel Kanaev on Habr (Bastion)",
+  "field": "credit",
+  "fix": "Contributed by Andrew Beling. Image: Russian State Archive of Ancient Acts (RGADA), folio unverified; digital copy from the Museum of Cryptography, published by Pavel Kanaev on Habr (Bastion)",
+  "why": "docs/peter1721.html: \"Contributed by Andrew Beling\"; the field credits only the picture.",
+  "title_of_item": "Peter the Great to his envoy",
+  "page": "peter1721.html"
+ },
+ {
+  "culture": "russia-1500-1914",
+  "where": "example",
+  "match": "Also solved independently by Prizmic. Image: Gosudarstvennyi arkhiv Astrakhanskoi oblasti (GKUAO GAAO), f. 394 op. 1 dop. d. 11 l. 21, via Wikimedia Commons (public domain)",
+  "field": "credit",
+  "fix": "Contributed by Malcolm McBratney. Also solved independently by Prizmic. Image: Gosudarstvennyi arkhiv Astrakhanskoi oblasti (GKUAO GAAO), f. 394 op. 1 dop. d. 11 l. 21, via Wikimedia Commons (public domain)",
+  "why": "docs/ostermann1737.html: \"Contributed by Malcolm McBratney (solution, transcription)\".",
+  "title_of_item": "Instructions for Persia",
+  "page": "ostermann1737.html"
+ },
+ {
+  "culture": "russia-1500-1914",
+  "where": "example",
+  "match": "The book’s other cipher notes are solved in print; this one is not.",
+  "field": "what",
+  "fix": "A short run of signs beside a cipher signature that is solved in print; this one is not.",
+  "why": "catalogue.json 3730: \"Butskikh separately reports an unread inscription in an invented alphabet\", so not all the other notes are solved.",
+  "title_of_item": "An unread note in a chant book",
+  "page": null
+ },
+ {
+  "culture": "ukraine-belarus",
+  "where": "example",
+  "match": null,
+  "field": "credit",
+  "fix": "Solved by Craig Vander Galien",
+  "why": "docs/kravtsov1919.html: \"Contributed by Craig Vander Galien (solution)\".",
+  "title_of_item": "Underground appeal from Kharkiv",
+  "page": "kravtsov1919.html"
+ },
+ {
+  "culture": "ukraine-belarus",
+  "where": "example",
+  "match": "Contributed by Feng-Yi (Hamilton) Wang",
+  "field": "credit",
+  "fix": "Contributed by Feng-Yi (Hamilton) Wang and Andrew Beling",
+  "why": "docs/upa1945.html: \"Contributed by Feng-Yi (Hamilton) Wang (solution) and Andrew Beling (new cipher with solution)\".",
+  "title_of_item": "Papers of the insurgents",
+  "page": "upa1945.html"
+ },
+ {
+  "culture": "ukraine-belarus",
+  "where": "searched",
+  "match": "One Ukrainian archive site got a first pass and a few inventories were searched; most of the region’s archives were not.",
+  "field": "what",
+  "fix": "Two Kyiv state archives were sampled file by file and a large online archive of the liberation movement was listed and partly viewed; most of the region's archives were not.",
+  "why": "research/hunt_2026-12-22/ukraine_russia/README.md: \"avr.org.ua: 36,880 records harvested\"; files of the TsDAHOU and TsDAVO \"paged ... complete\"; more than one site and more than inventories."
+ },
+ {
+  "culture": "malta",
+  "where": "example",
+  "match": "The Italian exile writes to a Maltese friend, with secret words in a known key.",
+  "field": "what",
+  "fix": "The Italian exile writes to his agent on Malta, with an address hidden in numbers that count the letters of a famous poem.",
+  "why": "docs/mazzini1854sceberras.html: \"to Emilio Sceberras, his agent in Malta\"; friend is not stated.",
+  "title_of_item": "Mazzini to Sceberras",
+  "page": "mazzini1854sceberras.html"
+ },
+ {
+  "culture": "malta",
+  "where": "example",
+  "match": "April 1662",
+  "field": "date",
+  "fix": "about 1662, undated",
+  "why": "docs/nucheze1662.html: \"The second memoir ... is undated\"; April 1662 is the date of a letter next to the other text, on Alboran.",
+  "title_of_item": "Questions for the Grand Master",
+  "page": "nucheze1662.html"
+ },
+ {
+  "culture": "malta",
+  "where": "span",
+  "match": "The exile Mazzini wrote to a friend on Malta partly in cipher.",
+  "field": "note",
+  "fix": "The exile Mazzini wrote to his agent on Malta partly in cipher.",
+  "why": "docs/mazzini1854sceberras.html: \"his agent in Malta\"."
+ },
+ {
+  "culture": "greece-modern",
+  "where": "example",
+  "match": "A clear Greek telegram with number groups, and no solution on the page.",
+  "field": "what",
+  "fix": "A telegram in French with twelve number groups around two names and a few clear words; no solution is on the page.",
+  "why": "catalogue.json 7137: \"Twelve numeric groups around two names and a fragment of clear French\"; \"addressed in French\"; not Greek.",
+  "title_of_item": "Telegram from Crete",
+  "page": null
+ },
+ {
+  "culture": "europe-1800-1913",
+  "where": "example",
+  "match": "read here",
+  "field": "state",
+  "fix": "read in part",
+  "why": "docs/koelnische1846.html: \"Extent: partial\"; five groups in full, the notices of Tille and G. (46 of 54) in part.",
+  "title_of_item": "Strangers in a Cologne newspaper",
+  "page": "koelnische1846.html"
+ },
+ {
+  "culture": "europe-ww1",
+  "where": "example",
+  "match": "read here",
+  "field": "state",
+  "fix": "read before us",
+  "why": "targets/kz2208/NOTES.md: \"A contemporary typewritten decipherment ... confirms all four paragraphs\"; page: that copy \"supplied its full wording\".",
+  "title_of_item": "Headquarters to the navy",
+  "page": "kz2208.html"
+ },
+ {
+  "culture": "europe-ww1",
+  "where": "example",
+  "match": "German army messages damaged in transmission; nine of 22 decrypt with known keys.",
+  "field": "what",
+  "fix": "German army messages damaged in transmission; ten of 22 decrypt and three more in part.",
+  "why": "docs/adfgvx.html: \"22 messages, 10 decrypted, 3 partly decrypted, 9 open (9, 3 and 10 until page 217 was deciphered in September 2026)\".",
+  "title_of_item": "ADFGVX radio messages",
+  "page": "adfgvx.html"
+ },
+ {
+  "culture": "europe-1919-1945",
+  "where": "example",
+  "match": null,
+  "field": "credit",
+  "fix": "Solved by Craig Vander Galien, with a key contribution by tttzqw",
+  "why": "docs/zara1920.html: contributor credits, missing here.",
+  "title_of_item": "Intercepted near Minsk",
+  "page": "zara1920.html"
+ },
+ {
+  "culture": "europe-1919-1945",
+  "where": "example",
+  "match": null,
+  "field": "credit",
+  "fix": "Solved by Andrew Beling",
+  "why": "docs/nenagh1921.html: \"Contributed by Andrew Beling (new cipher with solution)\".",
+  "title_of_item": "The IRA could not read it",
+  "page": "nenagh1921.html"
+ },
+ {
+  "culture": "europe-1919-1945",
+  "where": "example",
+  "match": null,
+  "field": "credit",
+  "fix": "Solved by Craig Vander Galien",
+  "why": "docs/bucharest1940.html: \"Contributed by Craig Vander Galien (solution)\".",
+  "title_of_item": "Cloth for the legation",
+  "page": "bucharest1940.html"
+ },
+ {
+  "culture": "england-medieval",
+  "where": "searched",
+  "match": "Outer leaves were viewed of 108 of 366 early British Library books, 42 at Corpus Christi Cambridge and 17 at St John’s Oxford, and 11,122 Bodleian records were searched by word; no new unread cipher was found.",
+  "field": "what",
+  "fix": "Outer leaves were viewed of 108 of 366 early British Library books, 80 at Corpus Christi and 54 at Trinity College Cambridge, and 11,122 Bodleian records were searched by word; no new unread cipher was found.",
+  "why": "No source supports 17 books at St John's Oxford (17 is a shelfmark there, MS 17; research/sweep_2026-12-27_bodleian_munich_greek/books_seen.tsv lists two). Corpus Christi: 42 in sweep_2026-12-27_german_english_early plus 38 left over from it in sweep_2026-12-27_leiden_cambridge, which also has Trinity 54."
+ }
+]
