@@ -32,11 +32,11 @@ The grade is that of the review (an AI agent, not a person).
 
 ## How the cipher works
 
-A number that stands alone at the head of a passage, 1000 or 2000, names one of two letter tables: numbers 1 to about 180, several for each letter. A number with a small bar over it (written `b` here) is a whole word or name: 271b *het*, 377b *den Staat*. In `key.tsv` the letter numbers are written `1000:11` or `2000:30`, and the source of each word value is given. 81 word numbers occur once.
+A number that stands alone at the head of a passage, 1000 or 2000, names one of two letter tables: numbers 1 to about 180, several for each letter. A number with a small bar over it (written `b` here), or one from 200 up without a bar, is a whole word or name: 271b *het*, 377 *den Staat*. In `key.tsv` the letter numbers are written `1000:11` or `2000:30`, and the source of each word value is given. 81 word numbers occur once.
 
 ## Read at the time
 
-This is not a first reading. The office in The Hague deciphered all eleven pieces in the 1740s, and its copies lie with the letters. The contributor found both letter tables and 86 word numbers from the numbers alone, and then took 43 word numbers from those copies. They are marked `office decipherment` in `key.tsv`.
+This is not a first reading. The office in The Hague deciphered all eleven pieces in the 1740s, and its copies lie with the letters. The contributor found both letter tables and 86 word numbers from the numbers and the clear words around them, and then took 43 word numbers from those copies. They are marked `office decipherment` in `key.tsv`.
 
 ## What is in them
 
@@ -71,7 +71,7 @@ No key in this repository fits; compared by program with every `key*.tsv`. `mart
 - The key applied by script to 3,333 numbers gives the same letters as the contributor's reading in all eleven pieces.
 - Words: 804. A code that stands for two words (*den Staat*, *de Koning*) counts as one.
 - Scans compared by the review: E whole (6686 scan 128 right), the second page of K (6687 scan 178 left), A lines 1-12 (6685 scan 81 left): no difference. The office's copies beside E and K say the same.
-- Not checked: the other 17 scans, the office's copies of the nine other pieces (so 43 word values rest on the contributor's account of them), the time stamps of the sealed reading, and whether the letters are in print.
+- Not checked: the other 18 scans, the office's copies of the nine other pieces (so 43 word values rest on the contributor's account of them), the time stamps of the sealed reading, and whether the letters are in print.
 - `python decode.py --check`: 795 of 804 words, no unmarked difference. `docs/_replay.py marteville1742 --check` reproduces.
 
 ## Remaining gaps
