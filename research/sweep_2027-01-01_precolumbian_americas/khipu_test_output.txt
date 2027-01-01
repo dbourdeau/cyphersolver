@@ -1,0 +1,50 @@
+UR039 B: MI 0.111 null 0.069 p=0.113 | DUP 17 null 13.2 p=0.219
+UR039 M: MI 0.111 null 0.097 p=0.292 | DUP 17 null 17.4 p=0.585
+UR039 duplicate pairs within 2 cords: 1 of 17, chance 1.1, p=0.668
+UR039 longest repeats [(3, (5, 5, 4), [43, 52, 55, 81, 85, 86]), (3, (5, 4, 4), [24, 64]), (3, (4, 4, 4), [27, 32])]
+UR039 power {'LET MI/M': np.float64(0.1), 'WORD DUP/M': np.float64(0.35)}
+UR050 B: MI 0.123 null 0.055 p=0.003 | DUP 533 null 456.6 p=0.023
+UR050 M: MI 0.123 null 0.099 p=0.056 | DUP 533 null 483.7 p=0.037
+UR050 duplicate pairs within 2 cords: 15 of 533, chance 12.9, p=0.336
+UR050 longest repeats [(4, (6, 5, 5, 5), [44, 130]), (3, (5, 5, 5), [2, 5, 25, 26, 31, 45, 46, 56, 67, 69, 81, 83, 90, 106, 119, 122, 139, 145, 161]), (3, (5, 6, 6), [24, 35, 55, 58, 59, 70, 72, 97, 118, 128, 137, 140, 147, 156]), (3, (5, 5, 6), [4, 6, 28, 29, 30, 64, 66, 87, 111, 132, 143, 148, 155]), (3, (6, 6, 6), [3, 27, 32, 39, 61, 107, 112, 115, 136, 151, 160])]
+UR050 power {'LET MI/M': np.float64(0.25), 'WORD DUP/M': np.float64(0.95)}
+UR051 B: MI 0.466 null 0.373 p=0.090 | DUP 0 null 0.4 p=1.000
+UR051 M: MI 0.466 null 0.412 p=0.130 | DUP 0 null 0.3 p=1.000
+UR051 duplicate pairs within 2 cords: 0 of 0, chance 0.0, p=1.000
+UR051 longest repeats []
+UR051 power {'LET MI/M': np.float64(0.0), 'WORD DUP/M': np.float64(0.5)}
+UR052 B: MI 0.443 null 0.292 p=0.003 | DUP 6 null 4.4 p=0.282
+UR052 M: MI 0.443 null 0.377 p=0.030 | DUP 6 null 5.6 p=0.525
+UR052 duplicate pairs within 2 cords: 0 of 6, chance 0.2, p=1.000
+UR052 longest repeats [(4, (4, 5, 5, 4), [4, 24]), (4, (6, 6, 5, 6), [62, 80]), (3, (7, 7, 8), [5, 64]), (3, (5, 6, 7), [8, 70]), (3, (4, 5, 5), [23, 55])]
+UR052 power {'LET MI/M': np.float64(0.85), 'WORD DUP/M': np.float64(1.0)}
+UR054 B: MI 0.255 null 0.144 p=0.003 | DUP 84 null 47.6 p=0.003
+UR054 M: MI 0.255 null 0.190 p=0.010 | DUP 84 null 43.4 p=0.003
+UR054 duplicate pairs within 2 cords: 6 of 84, chance 3.2, p=0.096
+UR054 longest repeats [(3, (5, 5, 5), [31, 34, 51, 68, 76, 78, 92, 94, 113]), (3, (7, 6, 5), [18, 19, 71, 101, 103, 109]), (3, (4, 5, 5), [16, 32, 54, 58, 62]), (3, (5, 6, 6), [25, 64, 89, 99, 110]), (3, (6, 5, 6), [17, 59, 60, 79])]
+UR054 power {'LET MI/M': np.float64(0.35), 'WORD DUP/M': np.float64(0.95)}
+UR055 B: MI 0.138 null 0.134 p=0.349 | DUP 30 null 17.2 p=0.013
+UR055 M: MI 0.138 null 0.143 p=0.601 | DUP 30 null 17.2 p=0.010
+UR055 duplicate pairs within 2 cords: 2 of 30, chance 0.6, p=0.110
+UR055 longest repeats [(5, (7, 7, 7, 7, 6), [21, 54, 123, 166]), (5, (6, 7, 7, 7, 4), [56, 59, 113]), (5, (7, 7, 8, 7, 5), [3, 146]), (5, (7, 6, 6, 6, 6), [58, 149]), (4, (7, 7, 7, 5), [52, 93, 99, 158])]
+UR055 power {'LET MI/M': np.float64(1.0), 'WORD DUP/M': np.float64(1.0)}
+UR050 copied records (same turns, same positions): []
+UR050 clean M: DUP 533 null 487.8 sd 26.7 p=0.0585
+UR050 groups {"('', 'W')": 163, "('', None)": 1}
+UR050 clean M inside fibre/colour groups: DUP 533 null 486.2 sd 25.2 p=0.0440
+UR050 codebook of Spanish words would give DUP 647 (5-95%: 487-884); seen 533
+UR052 copied records (same turns, same positions): [(56, 57, ((4, 5), (18, 33.5)))]
+UR052 clean M: DUP 6 null 5.7 sd 2.1 p=0.5032
+UR052 groups {"('Type A', 'LK')": 23, "('', 'LK')": 44, "('Type B', 'LK')": 4, "('Type C', 'W')": 4, "('Type C', None)": 2, "('Type D', 'AB')": 14, "('', 'AB')": 4}
+UR052 clean M inside fibre/colour groups: DUP 6 null 5.7 sd 1.8 p=0.5095
+UR052 codebook of Spanish words would give DUP 88 (5-95%: 52-137); seen 6
+UR054 copied records (same turns, same positions): [(18, 19, ((7, 6, 5), (9, 32, 49.5))), (59, 60, ((6, 5, 6), (13.5, 29, 58))), (86, 87, ((7, 8), (22.5, 57)))]
+UR054 clean M: DUP 76 null 40.9 sd 5.8 p=0.0005
+UR054 groups {"('Fiber: A', 'DB')": 51, "('Fiber: hairy A', 'DB')": 1, "('Fiber: camelid A', 'DB')": 1, "('Fiber: B', 'DB')": 20, "('Fiber: C', 'DB')": 2, "('Fiber: D', 'DB')": 25, "('', 'DB')": 4, "('Fiber: not listed', 'DB')": 1, "('Fiber D', 'DB')": 2, "('Fiber: B ', 'DB')": 1, "('Fiber:A', 'DB')": 1, "('Fiber: B', None)": 1, "('Fiber D:', 'DB')": 1}
+UR054 clean M inside fibre/colour groups: DUP 76 null 40.5 sd 5.3 p=0.0010
+UR054 codebook of Spanish words would give DUP 129 (5-95%: 69-207); seen 76
+UR055 copied records (same turns, same positions): []
+UR055 clean M: DUP 30 null 18.0 sd 4.4 p=0.0115
+UR055 groups {"('', 'LK')": 169, "('', None)": 6}
+UR055 clean M inside fibre/colour groups: DUP 30 null 18.0 sd 4.5 p=0.0250
+UR055 codebook of Spanish words would give DUP 274 (5-95%: 186-369); seen 30
