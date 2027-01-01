@@ -1,6 +1,7 @@
 # CTTS loop pilot, January 2027
 
-Status: in progress. The protocol below was written on 1 January 2027, before any arm was scored.
+Status: first round finished 1 January 2027, with a model as corrector. The decision rule was not met. A round corrected by a person
+has not been run. The protocol below was written before any arm was scored; what was changed later is dated where it stands.
 
 George Lasry suggested the test: does a model read a cipher better end to end, or when it transcribes into a CTTS
 project, a person corrects a few signs there, and the model learns from those corrections? He reports that the
@@ -77,9 +78,88 @@ in at least four of the five documents, and the pooled difference is at least 2 
 (lines resampled) above zero. Otherwise the README's present wording stands. Five documents can show a large
 effect, not a small one.
 
+## Results, first round (1 January 2027)
+
+**The corrections did not show a benefit, and the rule was not met.** C was below D in three documents of five and level in the
+other two; the pooled difference was 1.4 points, under the 2 required. This round says nothing about a person's corrections.
+
+### 1. Sign error rate, lines 7-12 (`scores.tsv`)
+
+| | signs | A plain page | B first pass | C corrected lines | D uncorrected lines |
+|---|---|---|---|---|---|
+| Saint-Luc | 190 | 5.3% | 5.8% | 4.2% | 5.8% |
+| Espagnol 318 | 230 | 1.7% | 5.2% | 5.2% | 6.5% |
+| Sabran | 206 | 1.5% | 1.9% | 1.5% | 2.9% |
+| **pooled, Lasry's reference** | 626 | **2.7%** | 4.3% | 3.7% | 5.1% |
+| Mercoeur, own reference | 253 | 10.7% | 11.1% | 10.3% | 10.3% |
+| Visconti, own reference | 241 | 6.6% | 7.1% | 7.1% | 7.1% |
+
+Lasry's reference, 95% intervals from resampled lines: D minus C +1.4 points (+0.2 to +2.9); B minus C +0.6 (-0.6 to +2.0);
+B minus D -0.8 (-2.0 to +0.3); B minus A +1.6 (+0.3 to +2.9).
+
+- **The gain cannot be traced to the corrections.** In Saint-Luc it is three signs (two abbreviation marks, one `phi`), and no
+  correction concerned either shape. In Sabran the only correction was a name. The interval counts chance between lines, not
+  chance between runs, and each arm was run once.
+- **A second look without corrections did not help** (D is no better than B).
+- **The plain page did best** on Lasry's references. In Espagnol 318 the three box arms have 10 to 14 extra signs each, A has 2.
+- The Mercoeur and Visconti references (`refs_own/`) are this project's earlier transcriptions, made with the decipherment in
+  view and not checked by an outside person. They replace, for this round, the person's correction the protocol asked for.
+
+### 2. Decipherment: share of the known reading's letters recovered, lines 1-12 (`decipher_scores.tsv`)
+
+| | A | B | C | D |
+|---|---|---|---|---|
+| Saint-Luc | 60.4% | 0%; second run 89.1% | 85.5% | 88.6% |
+| Espagnol 318 | 97.7% | 98.8% | 97.7% | 97.9% |
+| Sabran | 91.3% | 92.7% | 95.7% | 94.9% |
+| Mercoeur | 89.0% | 87.1% | 90.9% | 91.1% |
+| Visconti | 95.8% | 95.0% | 96.2% | 95.6% |
+
+- **One run per arm is too few on a hard text.** The first run on Saint-Luc B found no language. B and D differ there in 9 of 378
+  signs, so a second run on the same B transcription was added, after that result was seen: 89.1%. Both are reported.
+- C and D are within about 3 points everywhere, in both directions.
+- In arm A one model both transcribed and deciphered, so its figures also carry that difference.
+- Measured otherwise than planned: letters of the known reading, not signs given the reference key's value and words read. The
+  notations differ by arm, and several decipherments have no word division. These figures are not the README read bar.
+- Known readings: Lasry's for the first three, this project's own for Mercoeur and Visconti.
+
+### 3. Plausibility / completeness, by blind readers (`reader_scores.tsv`)
+
+| | A | B | C | D |
+|---|---|---|---|---|
+| Saint-Luc | 12 / 15 | 91 / 88 (second run) | 58 / 62 | 68 / 62 |
+| Espagnol 318 | 93 / 92 | 92 / 88 | 82 / 78 | 82 / 82 |
+| Sabran | 94 / 95 | 94 / 95 | 95 / 96 | 93 / 92 |
+| Mercoeur | 77 / 74 | 70 / 75 | 90 / 92 | 88 / 88 |
+| Visconti | 68 / 75 | 62 / 62 | 64 / 66 | 66 / 68 |
+
+Four readers, five texts each, never two versions of one document, so differences between readers are mixed into a row. C and D
+are again about equal. A text that is 85% right scored 58 and one 89% right scored 91: how far the decipherer tidied the text
+(words divided, unread signs filled) weighs on the score as well as how right it is.
+
+### 4. Cost
+
+Corrections: 13 minutes with CTTS open, 19 signs changed, the review before them not timed. Model runs: 5 (A), 5 (B), 10 (C, D),
+16 decipherments, 4 readers.
+
+### Limits
+
+- The corrector was a model and not blind. Only 19 signs were changed, one each in three documents.
+- Every agent is given this repository's instructions and memory index automatically. They hold no keys, but name many documents.
+  The agents' logs were searched for any file opened outside their folder: none found.
+- All five letters had been deciphered before; the model may have met some of the texts.
+
+### What a second round needs
+
+A person correcting lines 1-6, ideally on documents where the first pass is worse than these (2 to 6% leaves little to correct);
+several runs of C and D per document; and a person's correction of lines 7-12 of Mercoeur and Visconti.
+
 ## Files
 
 `FIRST_PASS.md` prompt for arm B · `CORRECTING.md` what the person does · `score.py` the scorer, `test_score.py` its test ·
 `build.sh` how the boxes were made · `make_project.py` labels to CTTS project · `project_lines.py` CTTS project to lines · `review_sheet.py` sheets for the corrector ·
-`changes.py` what was changed, and that lines 7-12 were not · `corrected/` the changes and the corrected lines · `refs.py` Lasry's lines · `log.tsv` who did what, when. Images and CTTS projects are in
+`changes.py` what was changed, and that lines 7-12 were not · `corrected/` the changes and the corrected lines · `refs.py` Lasry's lines · `log.tsv` who did what, when ·
+`SECOND_PASS.md` prompt for arms C and D · `PLAIN_PASS.md` arm A · `DECIPHER.md` the decipherment test · `READER.md` the readers · `arm_folders.py`, `arm_lines.py`,
+`reader_folders.py` folders in and lines out · `arms/` each arm's lines 7-12 (`_A_all`: all twelve) · `score_arms.py`, `score_decipher.py` write the two score
+tables · `decipher/` every decipherment · `readers/`, `reader_key.json`, `reader_scores.tsv` the readers' scores. Images and CTTS projects are in
 `research/ctts/projects/pilot_*` (git-ignored); the labels are copied here under `labels/`.

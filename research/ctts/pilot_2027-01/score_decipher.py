@@ -30,7 +30,7 @@ t = re.sub(r'\[[^\]]*\]|\(\?\)', ' ', t)
 R['mercoeur'] = [norm(''.join(w + ' ' for w in re.split(r"[\s']+", t) if len(w.strip('.,;:')) and w.upper() == w))]
 out = ['document\tarm\tletters_right_pct\textra_letters\tof\tlines7_12_pct']
 for d in ('saintluc', 'esp318', 'sabran', 'mercoeur', 'visconti'):
-    for a in 'ABCD':
+    for a in ('A', 'B', 'B2', 'C', 'D'):
         f = H / 'decipher' / f'{d}_{a}.json'
         if not f.exists(): continue
         L = [norm(x) for x in json.load(open(f, encoding='utf-8'))['plaintext']]
