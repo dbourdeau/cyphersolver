@@ -118,6 +118,8 @@
 
 <section class="mapband" aria-label="Interactive visuals">
   <div class="mb-slides">
+  <a id="secret-world" href="secret-world/index.html"><img src="secret-world/preview.webp" width="1600" height="1000" alt="" loading="lazy" decoding="async">
+    <span class="vm-t"><small>83 cultures, 2000 BC to 1950</small><b role="heading" aria-level="2">Where does the world’s secret writing survive?</b><span class="vm-d">Spin a globe lit by 7,111 messages and watch them appear through history. Mist covers the places and times we have hardly searched, or not at all.</span><span class="vm-go">Explore the globe <span aria-hidden="true">&rarr;</span></span></span></a>
   <a id="arabic-pages" href="arabic-pages/index.html"><img src="arabic-pages/preview.webp" width="1600" height="1000" alt="" loading="lazy" decoding="async">
     <span class="vm-t"><small>1,459,534 pictures searched</small><b role="heading" aria-level="2">What is hidden in 7,127 Arabic manuscripts?</b><span class="vm-d">We searched the Arabic books of the national library of France for secret writing. See letters drawn as trees, ask a fortune-telling table, and try the signs still unread.</span><span class="vm-go">Explore the manuscripts <span aria-hidden="true">&rarr;</span></span></span></a>
   <a id="voynich-map" href="voynich-map/index.html"><img src="voynich-map/preview.webp" width="1600" height="800" alt="" loading="lazy" decoding="async">
@@ -125,7 +127,7 @@
   <a id="comma" href="comma/index.html"><img src="comma/preview.webp" width="1600" height="1000" alt="" loading="lazy" decoding="async">
     <span class="vm-t"><small>Inside the CoMMA database</small><b role="heading" aria-level="2">What is hidden in 32,763 medieval books?</b><span class="vm-d">CoMMA is a free database of manuscripts that computers learned to read. We searched it for hidden writing, the lost Ark of the Covenant, and texts that may survive in a single book.</span><span class="vm-go">Explore the database <span aria-hidden="true">&rarr;</span></span></span></a>
   </div>
-  <div class="mb-nav" hidden><button type="button" data-to="arabic-pages">Arabic manuscripts</button><button type="button" data-to="voynich-map">Voynich map</button><button type="button" data-to="comma">CoMMA database</button><button type="button" class="mb-p" aria-label="Stop the tiles changing">Pause</button></div>
+  <div class="mb-nav" hidden><button type="button" data-to="secret-world">World globe</button><button type="button" data-to="arabic-pages">Arabic manuscripts</button><button type="button" data-to="voynich-map">Voynich map</button><button type="button" data-to="comma">CoMMA database</button><button type="button" class="mb-p" aria-label="Stop the tiles changing">Pause</button></div>
   <script>(()=>{const band=document.querySelector('.mapband'),S=[...band.querySelectorAll('.mb-slides>a')],nav=band.querySelector('.mb-nav'),B=[...nav.querySelectorAll('[data-to]')],P=nav.querySelector('.mb-p'),calm=matchMedia('(prefers-reduced-motion:reduce)').matches;let n=0,stop=calm,over=false,seen=false,x0=null,t=0;
   const show=k=>{n=(k+S.length)%S.length;t=0;S.forEach((s,i)=>{s.classList.toggle('on',i===n);s.inert=i!==n});B.forEach((b,i)=>b.setAttribute('aria-pressed',i===n))},halt=v=>{stop=v;P.textContent=v?'Play':'Pause';P.setAttribute('aria-label',v?'Let the tiles change by themselves':'Stop the tiles changing')};
   band.classList.add('rot');nav.hidden=false;S.forEach(s=>s.querySelector('img').draggable=false);B.forEach((b,i)=>b.onclick=()=>{show(i);halt(true)});P.onclick=()=>halt(!stop);halt(stop);show(0);

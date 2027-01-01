@@ -1,0 +1,2449 @@
+[
+ {
+  "id": "india_ancient",
+  "name": "Ancient and medieval India",
+  "lat": 25.3,
+  "lon": 83.0,
+  "radius_km": 1300,
+  "spans": [
+   {
+    "from": -300,
+    "to": 200,
+    "status": "not_searched",
+    "note": "No sweep looked for surviving secret texts of this period."
+   },
+   {
+    "from": 200,
+    "to": 1300,
+    "status": "described",
+    "note": "Yashodhara's commentary on the Kamasutra gives rules for secret alphabets, but no message written in them has been found; the dates of this span are rough."
+   },
+   {
+    "from": 1300,
+    "to": 1525,
+    "status": "barely",
+    "note": "The Mahanubhava sect's sakala script survives and was solved in print in 1970; the repo saw one page of a manuscript in it and gives no date for that manuscript."
+   }
+  ],
+  "examples": [
+   {
+    "title": "The Kamasutra alphabets (Kautiliya, Muladeviya, Gudhalekhya)",
+    "year": 1200,
+    "date": "undated here; commentary of Yashodhara, year is a placeholder",
+    "place": "India",
+    "lat": 25.3,
+    "lon": 83.0,
+    "state": "read before us",
+    "page": null,
+    "catalogue_id": null,
+    "image": null,
+    "credit": "Yashodhara's commentary; Mysore Archaeological Report 1926-27",
+    "what": "Two of these alphabets swap letters in pairs and the third writes letters as class and place numbers; the only Muladeviya text found is an example in a report of 1926-27.",
+    "source": "research/sweep_2026-12-02_india/README.md"
+   },
+   {
+    "title": "A Mahanubhava manuscript in sakala script",
+    "year": 1500,
+    "date": "undated here; year is a placeholder",
+    "place": "Pune",
+    "lat": 18.52,
+    "lon": 73.86,
+    "state": "read before us",
+    "page": null,
+    "catalogue_id": null,
+    "image": null,
+    "credit": "Script solved by I. Raeside (1970); EAP023/1/1/479",
+    "what": "A sect wrote its religious texts in a substitution script; image 1400 of this digitised volume is in it.",
+    "source": "research/sweep_2026-12-02_india/README.md"
+   }
+  ],
+  "searched": {
+   "what": "88 phrases in Internet Archive full text, 2,792 Indic records at OPenn, 3,112 South Asian records at the Bodleian, and 43 or 44 catalogue scans re-read by machine (18,889 pages); almost no manuscripts were paged.",
+   "level": "catalogues",
+   "sources": [
+    "research/sweep_2026-12-02_india/README.md",
+    "research/sweep_2026-12-31_india/README.md",
+    "research/sweep_2026-12-27_central_east_asia/README.md"
+   ]
+  },
+  "blocked": "The large collections (Patan, Koba, the Nepal-German project, Rajasthan State Archives) were not searched, and machine reading of old Devanagari print is weak."
+ },
+ {
+  "id": "india_mughal_maratha",
+  "name": "Mughal, Rajput and Maratha India",
+  "lat": 26.9,
+  "lon": 75.8,
+  "radius_km": 900,
+  "spans": [
+   {
+    "from": 1526,
+    "to": 1592,
+    "status": "not_searched",
+    "note": "No sweep looked at this period separately."
+   },
+   {
+    "from": 1593,
+    "to": 1640,
+    "status": "found",
+    "note": "One Jain manuscript colophon of 1593/94 has about twelve signs nobody has read."
+   },
+   {
+    "from": 1641,
+    "to": 1712,
+    "status": "found",
+    "note": "Coded letters of the Jaipur court survive and have been read and printed by Metzger."
+   },
+   {
+    "from": 1713,
+    "to": 1818,
+    "status": "found",
+    "note": "Scattered pieces survive: a scribe's backwards note of 1763/64, and a Sikar letter of 1816 whose own register calls the code undeciphered."
+   }
+  ],
+  "examples": [
+   {
+    "title": "Coded letters of the Jaipur court",
+    "year": 1641,
+    "date": "1641-1712",
+    "place": "Jaipur",
+    "lat": 26.92,
+    "lon": 75.82,
+    "state": "read before us",
+    "page": null,
+    "catalogue_id": null,
+    "image": null,
+    "credit": "Read by Metzger",
+    "what": "Rajput officials put passages of their letters into simple letter swaps or number tables.",
+    "source": "research/sweep_2026-12-02_india/README.md"
+   },
+   {
+    "title": "Letter of Rao Raja Lachhman Singh of Sikar",
+    "year": 1816,
+    "date": "Chaitra Sudi 13, 1873 V.S. (catalogued as 1816)",
+    "place": "Sikar, Rajasthan",
+    "lat": 27.61,
+    "lon": 75.14,
+    "state": "unread",
+    "page": null,
+    "catalogue_id": 3953,
+    "image": null,
+    "credit": "National Register of Private Records, 1972",
+    "what": "A letter about a loan for Nawab Amir Khan; the 1972 register says part of it is in code that could not be deciphered.",
+    "source": "catalogue.json"
+   },
+   {
+    "title": "Signs in a Jain manuscript's colophon",
+    "year": 1593,
+    "date": "1593/94",
+    "place": "India (now Cambridge)",
+    "lat": 23.02,
+    "lon": 72.57,
+    "state": "unread",
+    "page": null,
+    "catalogue_id": null,
+    "image": null,
+    "credit": "Cambridge University Library, MS Add. 2255, f. 19v",
+    "what": "About twelve odd signs stand where a scribe's or place name is expected; the point on the map is only approximate.",
+    "source": "research/leads.json"
+   },
+   {
+    "title": "The King of Portugal to the Viceroy of India",
+    "year": 1667,
+    "date": "20 April 1667",
+    "place": "Lisbon to Goa",
+    "lat": 15.5,
+    "lon": 73.83,
+    "state": "read before us",
+    "page": "portugal1667.html",
+    "catalogue_id": null,
+    "image": "docs/lasry/portugal1667/leaf_1.jpg",
+    "credit": "Deciphered by George Lasry; image BnF, Portugais 33, via Gallica",
+    "what": "Secret negotiations with the Samorim over pepper, and a warning not to offend the Dutch.",
+    "source": "targets/portugal1667/NOTES.md"
+   }
+  ],
+  "searched": {
+   "what": "The printed letters and catalogues were searched by phrase, 72 of Metzger's pages were checked, and the National Archives of India index was searched; no state archive's own letters were paged.",
+   "level": "catalogues",
+   "sources": [
+    "research/sweep_2026-12-02_india/README.md",
+    "research/sweep_2026-12-02_india2/README.md",
+    "research/sweep_2026-12-31_india/README.md",
+    "research/asia_india/README.md"
+   ]
+  },
+  "blocked": "Rajasthan State Archives was not reached, and the cipher letters mentioned for Aurangzeb's reign were not located."
+ },
+ {
+  "id": "india_british",
+  "name": "British India and Ceylon",
+  "lat": 22.57,
+  "lon": 88.36,
+  "radius_km": 1500,
+  "spans": [
+   {
+    "from": 1600,
+    "to": 1729,
+    "status": "barely",
+    "note": "The British Library catalogue was searched by word only; nothing for India itself is recorded here before 1730."
+   },
+   {
+    "from": 1730,
+    "to": 1819,
+    "status": "found",
+    "note": "Company letters in cipher survive in quantity, from the Ostend Company in 1730 to Bombay in 1808, and many are unread."
+   },
+   {
+    "from": 1820,
+    "to": 1899,
+    "status": "barely",
+    "note": "Index titles were searched; most hits are about sending codes, not messages."
+   },
+   {
+    "from": 1900,
+    "to": 1943,
+    "status": "found",
+    "note": "Telegrams stopped by the Indian censor survive; one Chinese cabinet telegram of 1916 has been read."
+   }
+  ],
+  "examples": [
+   {
+    "title": "Watts and Scrafton to Robert Clive",
+    "year": 1757,
+    "date": "April to June 1757",
+    "place": "Murshidabad and Calcutta",
+    "lat": 24.18,
+    "lon": 88.27,
+    "state": "unread",
+    "page": null,
+    "catalogue_id": 1608,
+    "image": null,
+    "credit": "British Library, Mss Eur G37/8/4",
+    "what": "Cipher letters of the secret talks with Mir Jafar before the battle of Plassey; cipher lists survive in the same collection.",
+    "source": "catalogue.json"
+   },
+   {
+    "title": "Sir Harford Jones to Lord Minto",
+    "year": 1808,
+    "date": "28 April 1808",
+    "place": "Bombay",
+    "lat": 18.93,
+    "lon": 72.83,
+    "state": "read here",
+    "page": "morier1808.html",
+    "catalogue_id": null,
+    "image": null,
+    "credit": "Read by Brice Dudout; British Library, IOR/L/PS/9/67",
+    "what": "A letter in figures to the Governor General about Persia and the French; the key came from the cipher alone.",
+    "source": "targets/morier1808/NOTES.md"
+   },
+   {
+    "title": "The Chinese cabinet to Lu Hsing Chi",
+    "year": 1916,
+    "date": "6 June 1916",
+    "place": "Peking to Calcutta",
+    "lat": 22.57,
+    "lon": 88.36,
+    "state": "read here",
+    "page": "tangmi1916.html",
+    "catalogue_id": null,
+    "image": null,
+    "credit": "Key rebuilt by Andrew Beling; English translation of 1916 by Captain Jeffery; National Archives of India; printed text in Shen Bao, 8 June 1916",
+    "what": "The Indian censor stopped this telegram; its 59 enciphered characters match a circular printed in a Shanghai newspaper.",
+    "source": "targets/tangmi1916/NOTES.md"
+   },
+   {
+    "title": "Alexander Hume to Captain Perrenot",
+    "year": 1730,
+    "date": "4 October 1730",
+    "place": "Banquibazar, Bengal",
+    "lat": 22.82,
+    "lon": 88.35,
+    "state": "read before us",
+    "page": null,
+    "catalogue_id": null,
+    "image": null,
+    "credit": "Dutch East India Company clerks wrote in the meanings",
+    "what": "An Ostend Company letter with about twenty code numbers, copied and explained by its Dutch rivals.",
+    "source": "results.json"
+   }
+  ],
+  "searched": {
+   "what": "The National Archives of India index gave 4,507 titles with 'cypher'; 2,865 distinct ones were read and over 95% are routine. The British Library catalogue was searched with 42 queries (2,777 records).",
+   "level": "catalogues",
+   "sources": [
+    "research/asia_india/README.md",
+    "research/sweep_2026-11-11_asia/README.md",
+    "research/sweep_2026-12-02_india2/README.md",
+    "research/sweep_2026-12-06_500_india_secret/README.md",
+    "research/COVERAGE.md"
+   ]
+  },
+  "blocked": "Images at the National Archives of India need a login; the archives of Sri Lanka were not reached, so Ceylon is unsearched there."
+ },
+ {
+  "id": "tibet",
+  "name": "Tibet",
+  "lat": 29.65,
+  "lon": 91.12,
+  "radius_km": 700,
+  "spans": [
+   {
+    "from": 800,
+    "to": 1299,
+    "status": "searched_none",
+    "note": "Shallow: the Tibetan catalogue at the Bodleian and print on Dunhuang were searched by word; no manuscript was paged."
+   },
+   {
+    "from": 1300,
+    "to": 1900,
+    "status": "described",
+    "note": "Treasure texts in 'dakini script' are said to be readable only by their finder; no dated unread passage before 1500 was found."
+   },
+   {
+    "from": 1907,
+    "to": 1943,
+    "status": "found",
+    "note": "The surviving messages are telegrams to, from or about Tibet, kept by the British in India."
+   }
+  ],
+  "examples": [
+   {
+    "title": "Nanking to the 13th Dalai Lama",
+    "year": 1930,
+    "date": "September 1930",
+    "place": "Nanking to Lhasa",
+    "lat": 29.65,
+    "lon": 91.12,
+    "state": "read in part",
+    "page": "nanking1930.html",
+    "catalogue_id": null,
+    "image": null,
+    "credit": "Brice Dudout; National Archives of India",
+    "what": "Two telegrams from Chiang Kai-shek and Ma Fuxiang in the public Chinese telegraph code, copied on the Indian line.",
+    "source": "targets/nanking1930/NOTES.md"
+   },
+   {
+    "title": "The Dalai Lama's title restored",
+    "year": 1912,
+    "date": "October 1912",
+    "place": "Peking to the Tibet frontier",
+    "lat": 27.48,
+    "lon": 88.9,
+    "state": "read here",
+    "page": "peking1912.html",
+    "catalogue_id": null,
+    "image": null,
+    "credit": "Brice Dudout; National Archives of India",
+    "what": "British officials filed it as a telegram that could not be properly deciphered, though their staff made a rough translation; it is the public telegraph code, written in columns and read by rows. The map point is approximate.",
+    "source": "targets/peking1912/NOTES.md"
+   },
+   {
+    "title": "The Dalai Lama's own code-word telegrams",
+    "year": 1930,
+    "date": "1930",
+    "place": "Lhasa",
+    "lat": 29.65,
+    "lon": 91.12,
+    "state": "unread",
+    "page": null,
+    "catalogue_id": null,
+    "image": null,
+    "credit": "National Archives of India, Sikkim (Political) 1930, file 5-P",
+    "what": "The same file holds telegrams in another system, in code words, which have not been read.",
+    "source": "targets/nanking1930/NOTES.md"
+   }
+  ],
+  "searched": {
+   "what": "1,610 Tibetan catalogue files at the Bodleian and one printed catalogue were searched for cipher words, with no result; modern telegrams come from the Indian archive index.",
+   "level": "catalogues",
+   "sources": [
+    "research/sweep_2026-12-27_central_east_asia/README.md",
+    "research/asia_india/README.md"
+   ]
+  },
+  "blocked": "No Tibetan archive or monastery collection was reached."
+ },
+ {
+  "id": "silk_road",
+  "name": "Central Asia and the Silk Road",
+  "lat": 41.0,
+  "lon": 75.0,
+  "radius_km": 1800,
+  "spans": [
+   {
+    "from": 300,
+    "to": 1400,
+    "status": "searched_none",
+    "note": "Shallow: Dunhuang and Turfan texts were looked for in print, catalogues and on the web; two supposed ciphers turned out to be ordinary texts."
+   },
+   {
+    "from": 1401,
+    "to": 1885,
+    "status": "not_searched",
+    "note": "No sweep covers this period."
+   },
+   {
+    "from": 1886,
+    "to": 1919,
+    "status": "barely",
+    "note": "Archive titles mention secret ink from Kabul and seized Russian telegrams in Xinjiang; none has been seen."
+   },
+   {
+    "from": 1920,
+    "to": 1922,
+    "status": "found",
+    "note": "Polish listeners copied Soviet telegrams between Moscow and Tashkent; many have been read and some are open."
+   }
+  ],
+  "examples": [
+   {
+    "title": "The cipher 'Fatma' is compromised",
+    "year": 1921,
+    "date": "15 February 1921",
+    "place": "Moscow to Tashkent",
+    "lat": 41.31,
+    "lon": 69.24,
+    "state": "read in part",
+    "page": "fatma1921.html",
+    "catalogue_id": 6247,
+    "image": null,
+    "credit": "Craig Vander Galien; Central Military Archive, Warsaw",
+    "what": "Moscow warns Tashkent that a cipher is no longer safe, in a telegram written in that same cipher.",
+    "source": "targets/fatma1921/NOTES.md"
+   },
+   {
+    "title": "Karakhan to Gopner, no. 9342",
+    "year": 1920,
+    "date": "1920",
+    "place": "Moscow to Tashkent",
+    "lat": 41.31,
+    "lon": 69.24,
+    "state": "read before us",
+    "page": null,
+    "catalogue_id": 6529,
+    "image": null,
+    "credit": "Read by George Lasry, December 2026; Central Military Archive, Warsaw",
+    "what": "One of a run of Soviet foreign ministry telegrams to Tashkent; all 93 groups are deciphered.",
+    "source": "catalogue.json"
+   },
+   {
+    "title": "Karakhan to Gopner, no. 4100",
+    "year": 1921,
+    "date": "1921",
+    "place": "Moscow to Tashkent",
+    "lat": 41.31,
+    "lon": 69.24,
+    "state": "unread",
+    "page": null,
+    "catalogue_id": 6248,
+    "image": null,
+    "credit": "Central Military Archive, Warsaw",
+    "what": "A telegram of the same traffic that is still open as far as we have checked.",
+    "source": "catalogue.json"
+   }
+  ],
+  "searched": {
+   "what": "Searches in print and on the web covered Dunhuang, Turfan, Sogdian, Uighur, Tocharian, Khotanese and Tangut, and 1,217 catalogue files were searched; no manuscripts were paged.",
+   "level": "print only",
+   "sources": [
+    "research/sweep_2026-12-27_central_east_asia/README.md",
+    "research/asia_sinica/README.md",
+    "research/asia_india/README.md"
+   ]
+  },
+  "blocked": "The International Dunhuang Programme site refuses automated visits; local archives were not tried."
+ },
+ {
+  "id": "mongolia",
+  "name": "Mongolia",
+  "lat": 47.92,
+  "lon": 106.92,
+  "radius_km": 800,
+  "spans": [
+   {
+    "from": 1200,
+    "to": 1911,
+    "status": "not_searched",
+    "note": "Mongol sources appear only as a search word in one web search, which found nothing."
+   },
+   {
+    "from": 1912,
+    "to": 1924,
+    "status": "barely",
+    "note": "A catalogue in Taiwan lists registers with telegrams from Urga; they have not been opened, so it is not known whether any are in cipher."
+   }
+  ],
+  "examples": [],
+  "searched": {
+   "what": "Mongol was one search word in a web sweep of Central Asia; no Mongolian archive was tried.",
+   "level": "nothing",
+   "sources": [
+    "research/sweep_2026-12-27_central_east_asia/README.md",
+    "research/leads.json",
+    "research/asia_sinica/README.md"
+   ]
+  },
+  "blocked": "No catalogue of a Mongolian archive has been tried."
+ },
+ {
+  "id": "china_imperial",
+  "name": "Imperial China to 1860",
+  "lat": 34.3,
+  "lon": 108.9,
+  "radius_km": 1500,
+  "spans": [
+   {
+    "from": -300,
+    "to": 1043,
+    "status": "described",
+    "note": "The military book Liu Tao describes eight secret tallies whose length carries the message; the book's date is uncertain and no tally is known here."
+   },
+   {
+    "from": 1044,
+    "to": 1044,
+    "status": "described",
+    "note": "The Wujing zongyao gives a code of forty army messages hidden through a poem; no message in it is known."
+   },
+   {
+    "from": 1045,
+    "to": 1643,
+    "status": "not_searched",
+    "note": "No sweep covers this period separately."
+   },
+   {
+    "from": 1644,
+    "to": 1860,
+    "status": "searched_none",
+    "note": "Shallow: one catalogue of Grand Secretariat papers in Taiwan was searched by word, and every hit was in clear."
+   }
+  ],
+  "examples": [
+   {
+    "title": "The forty army messages of the Wujing zongyao",
+    "year": 1044,
+    "date": "1044",
+    "place": "Kaifeng",
+    "lat": 34.8,
+    "lon": 114.31,
+    "state": "read before us",
+    "page": null,
+    "catalogue_id": null,
+    "image": null,
+    "credit": "Zeng Gongliang, Ding Du and others",
+    "what": "Commanders shared a poem and marked one character of it to ask for arrows, food or troops; this is the rule, not a surviving message.",
+    "source": "research/wujing1044/NOTES.md"
+   },
+   {
+    "title": "The eight tallies of the Liu Tao",
+    "year": -250,
+    "date": "date uncertain; year is a placeholder",
+    "place": "China",
+    "lat": 34.27,
+    "lon": 108.95,
+    "state": "read before us",
+    "page": null,
+    "catalogue_id": null,
+    "image": null,
+    "credit": "Liu Tao, chapter 24",
+    "what": "The length of a stick told a general of victory, defeat or a call for help; this is the rule, not a surviving tally.",
+    "source": "research/wujing1044/NOTES.md"
+   }
+  ],
+  "searched": {
+   "what": "The Grand Secretariat database in Taiwan was searched with sixteen cipher words (for example 68 hits for one word for secret papers), all in clear; the military handbooks were read in online texts.",
+   "level": "catalogues",
+   "sources": [
+    "research/asia_sinica/README.md",
+    "research/wujing1044/NOTES.md",
+    "research/sweep_2026-12-27_central_east_asia/README.md"
+   ]
+  },
+  "blocked": "The catalogue of the First Historical Archives in Beijing was searched for one term only, and no papers in mainland Chinese archives were seen."
+ },
+ {
+  "id": "china_late_qing_republic",
+  "name": "Late Qing and Republican China",
+  "lat": 39.9,
+  "lon": 116.4,
+  "radius_km": 1500,
+  "spans": [
+   {
+    "from": 1861,
+    "to": 1899,
+    "status": "barely",
+    "note": "Only catalogue words were searched for these years."
+   },
+   {
+    "from": 1900,
+    "to": 1949,
+    "status": "found",
+    "note": "Telegrams in secret codes survive in number, from the Boxer crisis to the Nationalist armies; many have been read, and others resist."
+   }
+  ],
+  "examples": [
+   {
+    "title": "Telegrams to the Chinese minister in Berlin",
+    "year": 1901,
+    "date": "16 February to 30 May 1901",
+    "place": "China, St Petersburg, London and Paris to Berlin",
+    "lat": 39.9,
+    "lon": 116.4,
+    "state": "read in part",
+    "page": "codeb1901.html",
+    "catalogue_id": null,
+    "image": null,
+    "credit": "Andrew Sabo (key and reading), George Lasry (transcriptions and first values), Brice Dudout (check), Seitaro Nakagawa (print of the thirteenth telegram)",
+    "what": "Thirteen telegrams on the Boxer indemnity and the Russian agreement on Manchuria; the key was found from the ciphertext, though the minister had already printed twelve of them.",
+    "source": "results.json"
+   },
+   {
+    "title": "Lu Zhengxiang at The Hague",
+    "year": 1907,
+    "date": "1907-1910",
+    "place": "The Hague to Peking",
+    "lat": 39.91,
+    "lon": 116.39,
+    "state": "read in part",
+    "page": "luzhengxiang1907.html",
+    "catalogue_id": null,
+    "image": "docs/luzhengxiang1907_8569.jpg",
+    "credit": "Brice Dudout, cclodty and others named on the page; Image: First Historical Archives of China, via Wikimedia Commons",
+    "what": "Eight number telegrams of China's minister at The Hague in the Foreign Ministry's Hong code book.",
+    "source": "targets/luzhengxiang1907/NOTES.md"
+   },
+   {
+    "title": "The Rosamonde telegrams",
+    "year": 1915,
+    "date": "February 1915 to May 1916",
+    "place": "Tokyo and Shanghai",
+    "lat": 31.23,
+    "lon": 121.47,
+    "state": "read in part",
+    "page": "rosamonde1915.html",
+    "catalogue_id": null,
+    "image": "docs/rosamonde1915_lead.jpg",
+    "credit": "Brice Dudout; image Diplomatic Archives of Japan, JACAR B03050087600",
+    "what": "Sun Yat-sen and Soong Ching-ling wrote to each other in enciphered English, and the Japanese authorities kept copies.",
+    "source": "results.json"
+   },
+   {
+    "title": "Conger asks for fifty guards",
+    "year": 1900,
+    "date": "28 May 1900",
+    "place": "Peking to Tongku",
+    "lat": 39.9,
+    "lon": 116.39,
+    "state": "read in part",
+    "page": "conger1900.html",
+    "catalogue_id": null,
+    "image": null,
+    "credit": "George Lasry's transcription; key and reading credited to Brice Dudout",
+    "what": "As the Boxer rising nears Peking, the American minister asks an admiral for guards.",
+    "source": "targets/conger1900/NOTES.md"
+   }
+  ],
+  "searched": {
+   "what": "A search of Academia Sinica's catalogue with 27 words was planned, but a block stopped it after one word was collected in full and one in part; one series of printed facsimiles of Qing conference papers and dozens of telegrams of 1926-27 were looked at page by page.",
+   "level": "catalogues",
+   "sources": [
+    "research/asia_sinica/README.md",
+    "research/sweep_2026-12-07_500_qing_shanghai/README.md",
+    "research/README.md"
+   ]
+  },
+  "blocked": "Academia Sinica blocks our address and its images need an account; the Second Historical Archives in Nanjing was not reached."
+ },
+ {
+  "id": "korea",
+  "name": "Korea",
+  "lat": 37.57,
+  "lon": 126.98,
+  "radius_km": 350,
+  "spans": [
+   {
+    "from": 1392,
+    "to": 1875,
+    "status": "barely",
+    "note": "Royal library catalogues were searched with modern words for cipher; nothing earlier than 1876 is recorded."
+   },
+   {
+    "from": 1876,
+    "to": 1946,
+    "status": "found",
+    "note": "Messages from or about Korea survive, mostly in Japanese files."
+   }
+  ],
+  "examples": [
+   {
+    "title": "A Korean envoy in haste",
+    "year": 1876,
+    "date": "13 April 1876",
+    "place": "Nagasaki to Tokyo",
+    "lat": 32.75,
+    "lon": 129.88,
+    "state": "read here",
+    "page": "susinsa1876.html",
+    "catalogue_id": null,
+    "image": null,
+    "credit": "Found and read by Bryce Adams; Diplomatic Archives of Japan",
+    "what": "A Japanese official reports that Korea is sending an envoy and that the hire of a steamship is asked for.",
+    "source": "targets/susinsa1876/NOTES.md"
+   },
+   {
+    "title": "Letters of Park Yeong-hyo's men",
+    "year": 1900,
+    "date": "31 August to 5 September 1900",
+    "place": "Korea",
+    "lat": 35.18,
+    "lon": 129.08,
+    "state": "read in part",
+    "page": "parkyeonghyo1900.html",
+    "catalogue_id": null,
+    "image": null,
+    "credit": "Bryce Adams; National Institute of Korean History",
+    "what": "Conspirators hid words about a rebellion and dynamite in Japanese syllable signs; the seized key was sent to the Japanese legation on 24 September 1900.",
+    "source": "targets/parkyeonghyo1900/NOTES.md"
+   },
+   {
+    "title": "A message on the Heroic Corps",
+    "year": 1926,
+    "date": "30 May 1926",
+    "place": "Korea and China",
+    "lat": 37.57,
+    "lon": 126.98,
+    "state": "read here",
+    "page": "uiyeoldan1926.html",
+    "catalogue_id": null,
+    "image": null,
+    "credit": "Bryce Adams; National Institute of Korean History",
+    "what": "Korean letters written as sums and fractions say that Kim Won-bong's party has bombs and will enter Korea; it was also deciphered in 1926.",
+    "source": "targets/uiyeoldan1926/NOTES.md"
+   }
+  ],
+  "searched": {
+   "what": "One contributor searched ten or so Korean archives and libraries with about 1,375 requests and looked at 312 scans; the counts are the contributor's own.",
+   "level": "catalogues",
+   "sources": [
+    "research/sweep_2026-12-29_korea_bryceadams/README.md",
+    "research/sweep_2026-12-07_500_korea_legation/README.md"
+   ]
+  },
+  "blocked": "Three leads are known by title or one scan only, and 47 key and code-book references have not been opened by the project."
+ },
+ {
+  "id": "japan_premodern",
+  "name": "Japan before 1868",
+  "lat": 35.01,
+  "lon": 135.77,
+  "radius_km": 700,
+  "spans": [
+   {
+    "from": 700,
+    "to": 1867,
+    "status": "not_searched",
+    "note": "No sweep and no catalogue entry covers Japan before 1868; one web search named Japan among many regions."
+   }
+  ],
+  "examples": [],
+  "searched": {
+   "what": "Nothing was searched beyond one word in a web sweep.",
+   "level": "nothing",
+   "sources": [
+    "research/sweep_2026-12-27_central_east_asia/README.md",
+    "catalogue.json"
+   ]
+  },
+  "blocked": "No Japanese archive of this period has been tried."
+ },
+ {
+  "id": "japan_modern",
+  "name": "Modern Japan",
+  "lat": 35.68,
+  "lon": 139.76,
+  "radius_km": 800,
+  "spans": [
+   {
+    "from": 1868,
+    "to": 1873,
+    "status": "barely",
+    "note": "No message of these years is recorded, although the archives searched cover them."
+   },
+   {
+    "from": 1874,
+    "to": 1945,
+    "status": "found",
+    "note": "Army, navy and foreign ministry telegrams survive in quantity, and the national archives have been searched by word."
+   }
+  ],
+  "examples": [
+   {
+    "title": "Taiwan Office telegrams",
+    "year": 1874,
+    "date": "11 August to 11 November 1874",
+    "place": "Nagasaki to Tokyo",
+    "lat": 32.75,
+    "lon": 129.88,
+    "state": "read in part",
+    "page": "taiwanoffice1874.html",
+    "catalogue_id": null,
+    "image": "docs/taiwanoffice1874_lead.jpg",
+    "credit": "Andrew Beling; image National Archives of Japan",
+    "what": "Six telegrams to Okuma about the Taiwan expedition, in a code whose word table kept changing.",
+    "source": "targets/taiwanoffice1874/NOTES.md"
+   },
+   {
+    "title": "Troops from Kagoshima to the Ryukyus",
+    "year": 1879,
+    "date": "17 February to 1 March 1879",
+    "place": "Tokyo to Kagoshima",
+    "lat": 31.6,
+    "lon": 130.56,
+    "state": "read before us",
+    "page": "kagoshima1879.html",
+    "catalogue_id": null,
+    "image": null,
+    "credit": "Brice Dudout (transcription, tables and translation); army tables described by Satoshi Tomokiyo; Japan Center for Asian Historical Records",
+    "what": "Army drafts on sending troops in the weeks Japan took over the Ryukyu kingdom; the clerk wrote the clear text beside the signs.",
+    "source": "results.json"
+   },
+   {
+    "title": "Tokyo reads the State Department",
+    "year": 1932,
+    "date": "29 January to 28 September 1932",
+    "place": "Tokyo",
+    "lat": 35.68,
+    "lon": 139.76,
+    "state": "read before us",
+    "page": "tokyo1932.html",
+    "catalogue_id": null,
+    "image": null,
+    "credit": "Brice Dudout; Japanese Navy Minister's records",
+    "what": "About 850 American telegrams as Japanese navy codebreakers had recovered them.",
+    "source": "results.json"
+   },
+   {
+    "title": "A Japanese navy Dot Code message",
+    "year": 1936,
+    "date": "4 July 1936",
+    "place": "Intercepted from the Dutch East Indies",
+    "lat": -6.9,
+    "lon": 107.6,
+    "state": "unread",
+    "page": null,
+    "catalogue_id": 4692,
+    "image": null,
+    "credit": "Dutch intelligence papers",
+    "what": "One of a group of naval messages caught by Dutch listeners; no reading was found in the published material we checked, and the map point is approximate.",
+    "source": "catalogue.json"
+   }
+  ],
+  "searched": {
+   "what": "JACAR was searched with 28 terms (22,440 records) and 4,136 item pages were scanned, then 759 more priority records; most hits are about ciphers, not in them.",
+   "level": "pages",
+   "sources": [
+    "research/jacar/README.md",
+    "research/COVERAGE.md",
+    "research/sweep_2026-12-07_500_japan_naj/README.md"
+   ]
+  },
+  "blocked": "About 2,100 further JACAR records were only partly scanned."
+ },
+ {
+  "id": "vietnam",
+  "name": "Vietnam",
+  "lat": 21.03,
+  "lon": 105.85,
+  "radius_km": 500,
+  "spans": [
+   {
+    "from": 1000,
+    "to": 1885,
+    "status": "not_searched",
+    "note": "No sweep covers Vietnamese archives or manuscripts."
+   },
+   {
+    "from": 1886,
+    "to": 1950,
+    "status": "barely",
+    "note": "Two items only: a newspaper notice of 1896 and a catalogue entry for messages of 1948-50."
+   }
+  ],
+  "examples": [
+   {
+    "title": "A love letter in L'Avenir du Tonkin",
+    "year": 1896,
+    "date": "16 May 1896",
+    "place": "Hanoi",
+    "lat": 21.03,
+    "lon": 105.85,
+    "state": "read in part",
+    "page": "cocarde1892.html",
+    "catalogue_id": null,
+    "image": null,
+    "credit": "Bryce Adams; BnF, Gallica",
+    "what": "A private notice in cipher in a French colonial newspaper; the page covers it with forty-two others.",
+    "source": "targets/avenirtonkin1896/NOTES.md"
+   },
+   {
+    "title": "Vietnamese government messages kept by the French",
+    "year": 1948,
+    "date": "1948-1950",
+    "place": "Vietnam",
+    "lat": 21.03,
+    "lon": 105.85,
+    "state": "unread",
+    "page": null,
+    "catalogue_id": 11568,
+    "image": null,
+    "credit": "Archives nationales d'outre-mer, 6 HCI 40",
+    "what": "The French services caught these messages and marked them not deciphered; only the catalogue entry is known here.",
+    "source": "catalogue.json"
+   }
+  ],
+  "searched": {
+   "what": "No sweep was made; the two items came from a French newspaper and a French finding aid.",
+   "level": "nothing",
+   "sources": [
+    "catalogue.json",
+    "targets/avenirtonkin1896/NOTES.md"
+   ]
+  },
+  "blocked": "No Vietnamese archive has been tried, and the 1948-50 file is not online."
+ },
+ {
+  "id": "mainland_se_asia",
+  "name": "Thailand, Burma and Cambodia",
+  "lat": 15.0,
+  "lon": 101.0,
+  "radius_km": 900,
+  "spans": [
+   {
+    "from": 600,
+    "to": 1876,
+    "status": "not_searched",
+    "note": "Inscriptions of the region were only a search word in one web sweep."
+   },
+   {
+    "from": 1877,
+    "to": 1917,
+    "status": "barely",
+    "note": "One American telegram from Bangkok is known, and two Indian archive titles name court cipher telegrams nobody here has seen."
+   }
+  ],
+  "examples": [
+   {
+    "title": "Admiral Reynolds at Bangkok",
+    "year": 1877,
+    "date": "31 January 1877",
+    "place": "Bangkok",
+    "lat": 13.75,
+    "lon": 100.5,
+    "state": "read in part",
+    "page": "reynolds1877.html",
+    "catalogue_id": null,
+    "image": null,
+    "credit": "Andrew Beling; US National Archives",
+    "what": "The Navy Department could not decipher its own admiral's telegram; two letters lost and one added on the way had probably broken it.",
+    "source": "targets/reynolds1877/NOTES.md"
+   },
+   {
+    "title": "The court of Mandalay and its agents",
+    "year": 1879,
+    "date": "November 1879",
+    "place": "Mandalay",
+    "lat": 21.97,
+    "lon": 96.08,
+    "state": "unread",
+    "page": null,
+    "catalogue_id": null,
+    "image": null,
+    "credit": "National Archives of India, Secret Proceedings",
+    "what": "The Government of India watched cipher telegrams between the Burmese court and agents in Genoa; only the title is known here.",
+    "source": "research/leads.json"
+   },
+   {
+    "title": "Siamese government telegrams held at Rangoon",
+    "year": 1917,
+    "date": "1917",
+    "place": "Rangoon",
+    "lat": 16.8,
+    "lon": 96.15,
+    "state": "unread",
+    "page": null,
+    "catalogue_id": null,
+    "image": null,
+    "credit": "National Archives of India",
+    "what": "The wartime censor stopped Siam's cipher telegrams to its officials abroad; only the title is known here.",
+    "source": "research/leads.json"
+   }
+  ],
+  "searched": {
+   "what": "No sweep was made; these items turned up in American and Indian files.",
+   "level": "nothing",
+   "sources": [
+    "research/leads.json",
+    "research/sweep_2026-12-27_central_east_asia/README.md",
+    "targets/reynolds1877/NOTES.md"
+   ]
+  },
+  "blocked": "No Thai, Burmese or Cambodian archive has been tried."
+ },
+ {
+  "id": "indonesia_malay",
+  "name": "Indonesia and the Malay world",
+  "lat": -6.13,
+  "lon": 106.81,
+  "radius_km": 1600,
+  "spans": [
+   {
+    "from": 1300,
+    "to": 1599,
+    "status": "not_searched",
+    "note": "No sweep covers this period."
+   },
+   {
+    "from": 1600,
+    "to": 1622,
+    "status": "barely",
+    "note": "The computer-read Dutch East India Company papers were screened by word; the earliest cipher recorded is of 1623."
+   },
+   {
+    "from": 1623,
+    "to": 1643,
+    "status": "found",
+    "note": "The governors at Batavia put words of their letters home into a number cipher."
+   },
+   {
+    "from": 1644,
+    "to": 1799,
+    "status": "barely",
+    "note": "The same word screen covers these years, with secret orders and signals of 1737-1782 but few cipher letters from the islands."
+   },
+   {
+    "from": 1800,
+    "to": 1811,
+    "status": "found",
+    "note": "Letters in cipher to and from Batavia survive from the last years before the British landing."
+   },
+   {
+    "from": 1812,
+    "to": 1950,
+    "status": "barely",
+    "note": "Isolated telegrams are known, the clearest from 1947-48; a coded Malay text was noted and left aside."
+   }
+  ],
+  "examples": [
+   {
+    "title": "Batavia to the Dutch East India Company",
+    "year": 1643,
+    "date": "1623-1643",
+    "place": "Batavia",
+    "lat": -6.13,
+    "lon": 106.81,
+    "state": "read in part",
+    "page": "vocbatavia.html",
+    "catalogue_id": null,
+    "image": "docs/vocbatavia_1643_905.jpg",
+    "credit": "Malcolm McBratney; Nationaal Archief, The Hague",
+    "what": "Four letters hide cargoes, ships and plans in a number cipher; in three of them 73 of 136 cipher words are read.",
+    "source": "targets/vocbatavia/NOTES.md"
+   },
+   {
+    "title": "A secret letter to Prediger",
+    "year": 1800,
+    "date": "20 November 1800",
+    "place": "The Netherlands to Batavia",
+    "lat": -6.13,
+    "lon": 106.81,
+    "state": "read before us",
+    "page": "batavia1800.html",
+    "catalogue_id": null,
+    "image": null,
+    "credit": "Key rebuilt by Brice Dudout; Nationaal Archief, The Hague",
+    "what": "The clear draft lies beside the cipher, so the contents were known; the key is newly rebuilt.",
+    "source": "targets/batavia1800/NOTES.md"
+   },
+   {
+    "title": "Governor Janssens writes home",
+    "year": 1811,
+    "date": "22 June 1811",
+    "place": "Batavia",
+    "lat": -6.13,
+    "lon": 106.81,
+    "state": "read in part",
+    "page": "janssens1811.html",
+    "catalogue_id": null,
+    "image": null,
+    "credit": "Jacob Houtrouw; Nationaal Archief, The Hague",
+    "what": "The new governor of Java writes in a number code while a British landing is expected.",
+    "source": "targets/janssens1811/NOTES.md"
+   },
+   {
+    "title": "Code telegrams to 'Epidnation', Singapore",
+    "year": 1948,
+    "date": "1948",
+    "place": "Batavia",
+    "lat": -6.18,
+    "lon": 106.83,
+    "state": "unread",
+    "page": null,
+    "catalogue_id": 1381,
+    "image": null,
+    "credit": "National Archives of Indonesia",
+    "what": "The archive's inventory says the texts of these telegrams are not decoded; they may be disease reports in a published code.",
+    "source": "catalogue.json"
+   }
+  ],
+  "searched": {
+   "what": "Indonesia's national archive catalogue was searched with 41 and 46 terms (40,345 records); seven leads came from printed finding aids and the archive in The Hague, none a Dutch East India Company cipher; 3,350 Company volumes were screened by machine-read text.",
+   "level": "catalogues",
+   "sources": [
+    "research/asia_anri/README.md",
+    "research/sweep_2026-12-02_india2/README.md",
+    "targets/vocbatavia/NOTES.md"
+   ]
+  },
+  "blocked": "Malay and Javanese manuscripts themselves were not searched for secret writing."
+ },
+ {
+  "id": "philippines",
+  "name": "Philippines",
+  "lat": 14.6,
+  "lon": 120.98,
+  "radius_km": 700,
+  "spans": [
+   {
+    "from": 1565,
+    "to": 1852,
+    "status": "not_searched",
+    "note": "No sweep covers the Spanish period, and the national archives were not reached."
+   },
+   {
+    "from": 1853,
+    "to": 1854,
+    "status": "barely",
+    "note": "Two notebooks of Philippine papers in Chicago are in shorthand or something like it, not proven cipher."
+   },
+   {
+    "from": 1855,
+    "to": 1899,
+    "status": "not_searched",
+    "note": "No sweep covers these years."
+   },
+   {
+    "from": 1900,
+    "to": 1915,
+    "status": "found",
+    "note": "A word list in a private alphabet and an American officer's challenge cipher survive."
+   }
+  ],
+  "examples": [
+   {
+    "title": "A word list in a private alphabet",
+    "year": 1900,
+    "date": "July 1900 to February 1901",
+    "place": "Northern Luzon",
+    "lat": 17.57,
+    "lon": 120.39,
+    "state": "read in part",
+    "page": null,
+    "catalogue_id": null,
+    "image": null,
+    "credit": "Andrew Beling; US National Archives, microfilm M254",
+    "what": "Captured with Philippine army papers, it turned out to be a list of learned Spanish words.",
+    "source": "targets/luzon1901/NOTES.md"
+   },
+   {
+    "title": "Mauborgne's challenge cipher",
+    "year": 1915,
+    "date": "21 October 1915",
+    "place": "Manila",
+    "lat": 14.59,
+    "lon": 120.98,
+    "state": "read in part",
+    "page": "mauborgne1915.html",
+    "catalogue_id": null,
+    "image": null,
+    "credit": "Jacob Houtrouw with Claude Fable 5.2",
+    "what": "An American lieutenant sent his signal school a 499-letter cipher to solve; its key was text from an army field manual.",
+    "source": "targets/mauborgne1915/NOTES.md"
+   },
+   {
+    "title": "Saavedra's plan to chart the islands",
+    "year": 1854,
+    "date": "June to August 1854",
+    "place": "Madrid (about the Philippines)",
+    "lat": 40.42,
+    "lon": -3.7,
+    "state": "unread",
+    "page": "saavedra1854.html",
+    "catalogue_id": 3951,
+    "image": null,
+    "credit": "Newberry Library, Ayer MS 1425",
+    "what": "Drafts in a printed Spanish shorthand, so not a cipher; only phrases have been read.",
+    "source": "results.json"
+   }
+  ],
+  "searched": {
+   "what": "No sweep was made in the Philippines; the items come from American collections.",
+   "level": "nothing",
+   "sources": [
+    "research/COVERAGE.md",
+    "targets/luzon1901/NOTES.md",
+    "catalogue.json"
+   ]
+  },
+  "blocked": "The national archives of the Philippines have no open item search that we could find."
+ },
+ {
+  "id": "australia_nz",
+  "name": "Australia and New Zealand",
+  "lat": -33.87,
+  "lon": 151.21,
+  "radius_km": 2200,
+  "spans": [
+   {
+    "from": 1788,
+    "to": 1870,
+    "status": "searched_none",
+    "note": "Shallow: newspapers and library catalogues were searched by word, and no cipher of these years was reported; the counts are mostly a contributor's own."
+   },
+   {
+    "from": 1871,
+    "to": 1945,
+    "status": "found",
+    "note": "Private notices in newspapers, government telegrams and wartime cables survive."
+   }
+  ],
+  "examples": [
+   {
+    "title": "Evol and Oedipus",
+    "year": 1871,
+    "date": "9 November to 21 December 1871",
+    "place": "Sydney",
+    "lat": -33.87,
+    "lon": 151.21,
+    "state": "read in part",
+    "page": null,
+    "catalogue_id": null,
+    "image": null,
+    "credit": "Bryce Adams; The Sydney Morning Herald",
+    "what": "A lover writes in cipher in the newspaper, and a stranger answers in the same cipher that it is solved.",
+    "source": "targets/evoloedipus1871/NOTES.md"
+   },
+   {
+    "title": "Will to Myrtle",
+    "year": 1894,
+    "date": "14 to 18 June 1894",
+    "place": "Adelaide and Melbourne",
+    "lat": -34.93,
+    "lon": 138.6,
+    "state": "read here",
+    "page": null,
+    "catalogue_id": null,
+    "image": null,
+    "credit": "Bryce Adams; The Express and Telegraph and The Age",
+    "what": "Will asks Myrtle to say where she is, in an alphabet turned backwards.",
+    "source": "targets/willmyrtle1894/NOTES.md"
+   },
+   {
+    "title": "Strange wireless signals at Auckland",
+    "year": 1918,
+    "date": "18 February to 1 March 1918",
+    "place": "Auckland",
+    "lat": -36.85,
+    "lon": 174.76,
+    "state": "read in part",
+    "page": "auckland1918.html",
+    "catalogue_id": null,
+    "image": null,
+    "credit": "Brice Dudout; US National Archives",
+    "what": "An American consul and the navy discuss an unknown automatic transmitter, with the key FEBRUARY.",
+    "source": "targets/auckland1918/NOTES.md"
+   },
+   {
+    "title": "John Hall's telegram on Parihaka",
+    "year": 1881,
+    "date": "March to May 1881",
+    "place": "Wellington",
+    "lat": -41.28,
+    "lon": 174.78,
+    "state": "unread",
+    "page": null,
+    "catalogue_id": 8934,
+    "image": null,
+    "credit": "Alexander Turnbull Library, Rolleston papers",
+    "what": "A coded government telegram from the year troops marched on the Maori village; it has not been seen here.",
+    "source": "catalogue.json"
+   }
+  ],
+  "searched": {
+   "what": "The National Archives of Australia gave 3,553 hits, of which 1,260 titles were read and 18 kept; the Trove newspapers were searched by word for 1840-1945.",
+   "level": "catalogues",
+   "sources": [
+    "research/oceania_naa/README.md",
+    "research/sweep_2026-12-29_australia_bryceadams/README.md",
+    "research/sweep_2026-11_oceania_libraries/README.md"
+   ]
+  },
+  "blocked": "The State Library of New South Wales and New Zealand's national library and archives refuse automated visits."
+ },
+ {
+  "id": "pacific",
+  "name": "Pacific Islands",
+  "lat": -15.0,
+  "lon": -160.0,
+  "radius_km": 5000,
+  "spans": [
+   {
+    "from": 1400,
+    "to": 1845,
+    "status": "not_searched",
+    "note": "No sweep covers this period; Easter Island's rongorongo is an undeciphered script, not a cipher, and is mentioned only for that reason."
+   },
+   {
+    "from": 1846,
+    "to": 1850,
+    "status": "found",
+    "note": "An American despatch from Honolulu is read, and French governors' cipher despatches from Tahiti are catalogued but unseen."
+   },
+   {
+    "from": 1851,
+    "to": 1913,
+    "status": "not_searched",
+    "note": "No sweep covers these years."
+   },
+   {
+    "from": 1914,
+    "to": 1945,
+    "status": "found",
+    "note": "Wartime messages from island stations survive, among them unread telegrams of 1940."
+   }
+  ],
+  "examples": [
+   {
+    "title": "Ten Eyck insults the king's ministers",
+    "year": 1846,
+    "date": "21 December 1846",
+    "place": "Honolulu",
+    "lat": 21.31,
+    "lon": -157.86,
+    "state": "read here",
+    "page": "teneyck1846.html",
+    "catalogue_id": null,
+    "image": "docs/teneyck1846_p3.jpg",
+    "credit": "Andrew Beling; US National Archives, RG 59",
+    "what": "The American commissioner put only his opinions into code; he calls the attorney general an arrant impostor.",
+    "source": "targets/teneyck1846/NOTES.md"
+   },
+   {
+    "title": "Governor Lavaud's despatches from Tahiti",
+    "year": 1847,
+    "date": "1847-1850",
+    "place": "Papeete",
+    "lat": -17.54,
+    "lon": -149.57,
+    "state": "unread",
+    "page": null,
+    "catalogue_id": 1210,
+    "image": null,
+    "credit": "Archives nationales d'outre-mer",
+    "what": "The French catalogue lists despatches in cipher with a table of contents; they have not been seen here.",
+    "source": "catalogue.json"
+   },
+   {
+    "title": "Nauru and Ocean Island after the raiders",
+    "year": 1940,
+    "date": "9 to 15 December 1940",
+    "place": "Nauru",
+    "lat": -0.52,
+    "lon": 166.93,
+    "state": "unread",
+    "page": null,
+    "catalogue_id": 12037,
+    "image": null,
+    "credit": "US National Archives, RG 242",
+    "what": "Six British telegrams in figures, caught by the German ships that had attacked the islands and not deciphered by them.",
+    "source": "catalogue.json"
+   }
+  ],
+  "searched": {
+   "what": "No sweep was aimed at the islands; the items come from American, French, German and Australian files.",
+   "level": "nothing",
+   "sources": [
+    "catalogue.json",
+    "targets/teneyck1846/NOTES.md",
+    "docs/iceberg.html"
+   ]
+  },
+  "blocked": "Most items are known only by title."
+ },
+ {
+  "id": "mesoamerica",
+  "name": "Mesoamerica before 1521",
+  "lat": 17.5,
+  "lon": -92.0,
+  "radius_km": 900,
+  "spans": [
+   {
+    "from": -1000,
+    "to": 1520,
+    "status": "not_searched",
+    "note": "The repo has no sweep, source or note on secret writing in this region before the Spanish conquest."
+   }
+  ],
+  "examples": [],
+  "searched": {
+   "what": "Nothing was searched.",
+   "level": "nothing",
+   "sources": [
+    "research/COVERAGE.md",
+    "catalogue.json"
+   ]
+  },
+  "blocked": "No source on the question has been looked for yet."
+ },
+ {
+  "id": "andes",
+  "name": "The Andes before 1532",
+  "lat": -13.5,
+  "lon": -72.0,
+  "radius_km": 1000,
+  "spans": [
+   {
+    "from": -1000,
+    "to": 1531,
+    "status": "not_searched",
+    "note": "The repo has no sweep, source or note on secret messages here, and says nothing about knotted cords (khipu)."
+   }
+  ],
+  "examples": [],
+  "searched": {
+   "what": "Nothing was searched.",
+   "level": "nothing",
+   "sources": [
+    "research/COVERAGE.md",
+    "catalogue.json"
+   ]
+  },
+  "blocked": "No source on the question has been looked for yet."
+ },
+ {
+  "id": "new_spain",
+  "name": "Colonial New Spain and Central America",
+  "lat": 19.43,
+  "lon": -99.13,
+  "radius_km": 1100,
+  "spans": [
+   {
+    "from": 1521,
+    "to": 1526,
+    "status": "not_searched",
+    "note": "No sweep covers these years."
+   },
+   {
+    "from": 1527,
+    "to": 1527,
+    "status": "found",
+    "note": "A royal treasurer's letter in cipher from Leon, Nicaragua, survives in Seville."
+   },
+   {
+    "from": 1528,
+    "to": 1809,
+    "status": "barely",
+    "note": "Mexico's archive guide describes the colonial series only by volume, and the Spanish archives' search refused us."
+   },
+   {
+    "from": 1810,
+    "to": 1821,
+    "status": "found",
+    "note": "Papers of the independence war and a viceroy's despatch in cipher survive."
+   }
+  ],
+  "examples": [
+   {
+    "title": "Rodrigo del Castillo to Charles V",
+    "year": 1527,
+    "date": "12 May 1527",
+    "place": "Leon, Nicaragua",
+    "lat": 12.43,
+    "lon": -86.88,
+    "state": "read in part",
+    "page": null,
+    "catalogue_id": 4375,
+    "image": null,
+    "credit": "minimumnz with OpenAI Codex; Archivo General de Indias, Patronato 26",
+    "what": "The treasurer of Honduras reports on his voyage and on a governor who left with seventy horsemen; the work is unfinished.",
+    "source": "targets/castillo1527/NOTES.md"
+   },
+   {
+    "title": "Papers of Leona Vicario's circle",
+    "year": 1813,
+    "date": "about 1813 (undated)",
+    "place": "Mexico City",
+    "lat": 19.43,
+    "lon": -99.13,
+    "state": "read in part",
+    "page": "vicario1813.html",
+    "catalogue_id": null,
+    "image": null,
+    "credit": "Andrew Sabo (solution)",
+    "what": "A sad verse, a rhyme about a hunter and the start of a letter, in two invented alphabets.",
+    "source": "results.json"
+   },
+   {
+    "title": "Viceroy Apodaca to the Spanish minister",
+    "year": 1818,
+    "date": "30 April 1818",
+    "place": "Mexico City",
+    "lat": 19.43,
+    "lon": -99.13,
+    "state": "read before us",
+    "page": null,
+    "catalogue_id": 4412,
+    "image": null,
+    "credit": "Archivo General de Indias, Estado 32, N.10; studied by Roberto Narvaez",
+    "what": "A despatch with cipher passages; someone at the time wrote the letters above the cipher numbers.",
+    "source": "catalogue.json"
+   }
+  ],
+  "searched": {
+   "what": "Mexico's national archive guide was searched by single words and a few Seville inventories were read in print; no colonial volume was paged.",
+   "level": "catalogues",
+   "sources": [
+    "research/latam_mexico/README.md",
+    "research/sweep_2026-12-07_500_agi_independencia/README.md",
+    "research/sweep_2026-12-07_500_agi_lohmann/README.md",
+    "research/sweep_2026-11_pares_cifra/README.md"
+   ]
+  },
+  "blocked": "Spain's archive portal answered 'too many requests' to the cipher searches, so the main source is largely unsearched."
+ },
+ {
+  "id": "colonial_south_america",
+  "name": "Spanish South America and Panama to 1825",
+  "lat": -8.0,
+  "lon": -76.0,
+  "radius_km": 2200,
+  "spans": [
+   {
+    "from": 1532,
+    "to": 1553,
+    "status": "not_searched",
+    "note": "No sweep covers these years."
+   },
+   {
+    "from": 1554,
+    "to": 1555,
+    "status": "found",
+    "note": "Five cipher letters about the Tierra Firme treasure fleet survive in Seville."
+   },
+   {
+    "from": 1556,
+    "to": 1809,
+    "status": "barely",
+    "note": "National catalogues were searched by word and gave nothing for these years, but few describe single letters."
+   },
+   {
+    "from": 1810,
+    "to": 1825,
+    "status": "found",
+    "note": "Envoys and generals of the independence wars used ciphers, and several letters are read."
+   }
+  ],
+  "examples": [
+   {
+    "title": "The treasure fleet that broke up",
+    "year": 1554,
+    "date": "4 July 1554 to after 16 March 1555",
+    "place": "Nombre de Dios, Panama (first letter)",
+    "lat": 9.58,
+    "lon": -79.47,
+    "state": "read in part",
+    "page": "sosa1554.html",
+    "catalogue_id": 2192,
+    "image": null,
+    "credit": "WAINUT and Carlos Ortega; Archivo General de Indias, Indiferente 737",
+    "what": "Five letters follow the king's gold before and after a fleet was wrecked in January 1555; a clear copy of the first gave the key.",
+    "source": "targets/sosa1554/NOTES.md"
+   },
+   {
+    "title": "Sumter warns Poinsett",
+    "year": 1811,
+    "date": "15 April 1811",
+    "place": "Rio de Janeiro to Buenos Aires",
+    "lat": -34.6,
+    "lon": -58.38,
+    "state": "read in part",
+    "page": "sumter1811.html",
+    "catalogue_id": null,
+    "image": "docs/sumter1811_f0204.jpg",
+    "credit": "Joshua Farrow, with Anthropic Claude; US National Archives, M121",
+    "what": "An American minister tells a colleague in revolutionary Buenos Aires to be careful with Spain and with his own person.",
+    "source": "results.json"
+   },
+   {
+    "title": "Lopez Mendez to Simon Bolivar",
+    "year": 1819,
+    "date": "29 January 1819",
+    "place": "London to Venezuela",
+    "lat": 8.12,
+    "lon": -63.55,
+    "state": "read in part",
+    "page": "lopezmendez1819.html",
+    "catalogue_id": null,
+    "image": null,
+    "credit": "WAINUT; Archivo General de la Nacion, Bogota",
+    "what": "Bolivar's agent in London hides fifteen words, among them that he has been jailed five times.",
+    "source": "targets/lopezmendez1819/NOTES.md"
+   }
+  ],
+  "searched": {
+   "what": "Catalogues in Chile, Peru, Paraguay and Colombia were searched by word; about 1,330 Colombian records were sorted, mostly of the 19th century.",
+   "level": "catalogues",
+   "sources": [
+    "research/latam_southcone/README.md",
+    "research/latam_north/README.md",
+    "research/COVERAGE.md"
+   ]
+  },
+  "blocked": "Bolivia's archive and Peru's national library could not be reached, and the archive in Seville was barely searched."
+ },
+ {
+  "id": "brazil",
+  "name": "Brazil",
+  "lat": -15.0,
+  "lon": -47.0,
+  "radius_km": 1800,
+  "spans": [
+   {
+    "from": 1500,
+    "to": 1642,
+    "status": "not_searched",
+    "note": "No sweep covers these years in Brazil."
+   },
+   {
+    "from": 1643,
+    "to": 1648,
+    "status": "found",
+    "note": "Letters of the governor at Bahia with passages in cipher are catalogued in Lisbon but have not been seen here."
+   },
+   {
+    "from": 1649,
+    "to": 1814,
+    "status": "barely",
+    "note": "A sweep found nothing, because the colonial archives were blocked or have no list of single letters."
+   },
+   {
+    "from": 1815,
+    "to": 1827,
+    "status": "found",
+    "note": "Diplomatic letters to Rio and from Brazil's London legation are read."
+   },
+   {
+    "from": 1828,
+    "to": 1892,
+    "status": "barely",
+    "note": "The same sweep found nothing for these years, with the imperial archives unreachable."
+   },
+   {
+    "from": 1893,
+    "to": 1946,
+    "status": "found",
+    "note": "About thirty groups of army and political telegrams are catalogued, and a few have been read."
+   }
+  ],
+  "examples": [
+   {
+    "title": "The governor at Bahia writes to Lisbon",
+    "year": 1645,
+    "date": "1643-1648",
+    "place": "Salvador da Bahia",
+    "lat": -12.97,
+    "lon": -38.5,
+    "state": "unread",
+    "page": null,
+    "catalogue_id": 2268,
+    "image": null,
+    "credit": "Biblioteca Nacional de Portugal",
+    "what": "Letters from the time of the rising against the Dutch, with parts in cipher.",
+    "source": "catalogue.json"
+   },
+   {
+    "title": "Saldanha da Gama at the Congress of Vienna",
+    "year": 1815,
+    "date": "16 January and 20 May 1815",
+    "place": "Vienna to Rio de Janeiro",
+    "lat": -22.91,
+    "lon": -43.17,
+    "state": "read before us",
+    "page": "saldanha1815.html",
+    "catalogue_id": null,
+    "image": null,
+    "credit": "Deciphered in 1815; transcription, key and translation by Andrew Beling; Arquivo Distrital de Braga",
+    "what": "Two notes on English money, the slave trade and Guiana.",
+    "source": "targets/saldanha1815/NOTES.md"
+   },
+   {
+    "title": "Brazil's legation in London",
+    "year": 1824,
+    "date": "November 1824 to 1827",
+    "place": "London to Vienna",
+    "lat": 51.51,
+    "lon": -0.13,
+    "state": "read here",
+    "page": "gameiro1824.html",
+    "catalogue_id": null,
+    "image": null,
+    "credit": "Key rebuilt by Andrew Beling",
+    "what": "Four passages by the envoys who were seeking recognition of Brazil's independence; three had been printed deciphered in 1922-25, and the fourth was read with the rebuilt key.",
+    "source": "results.json"
+   },
+   {
+    "title": "The Juazeiro rising",
+    "year": 1914,
+    "date": "10 March to 20 May 1914",
+    "place": "Rio de Janeiro to Fortaleza",
+    "lat": -3.73,
+    "lon": -38.52,
+    "state": "read in part",
+    "page": "setembrino1914.html",
+    "catalogue_id": null,
+    "image": null,
+    "credit": "Brice Dudout; CPDOC/FGV",
+    "what": "The war minister's cipher telegrams to the officer sent to Ceara.",
+    "source": "results.json"
+   }
+  ],
+  "searched": {
+   "what": "Several Brazilian catalogues were searched by word and gave 30 candidates, all of 1893-1946; two were checked on the image.",
+   "level": "catalogues",
+   "sources": [
+    "research/latam_brazil/README.md",
+    "research/sweep_2026-12-07_500_brazil_ihgb/README.md",
+    "catalogue.json"
+   ]
+  },
+  "blocked": "The National Archive, National Library, Imperial Museum and Foreign Ministry archives were blocked, down or not catalogued by item."
+ },
+ {
+  "id": "latin_america_independent",
+  "name": "Independent Latin America",
+  "lat": -20.0,
+  "lon": -66.0,
+  "radius_km": 2800,
+  "spans": [
+   {
+    "from": 1826,
+    "to": 1899,
+    "status": "found",
+    "note": "Statesmen, exiles and armies used ciphers; letters of Chile and Paraguay are read, and Chile's archive lists many more."
+   },
+   {
+    "from": 1900,
+    "to": 1948,
+    "status": "found",
+    "note": "Consular and army telegrams survive, including the Colombian traffic of the Leticia conflict."
+   }
+  ],
+  "examples": [
+   {
+    "title": "Diego Portales to his envoy in Ecuador",
+    "year": 1836,
+    "date": "27 December 1836",
+    "place": "Santiago",
+    "lat": -33.45,
+    "lon": -70.67,
+    "state": "read here",
+    "page": "portales1836.html",
+    "catalogue_id": null,
+    "image": null,
+    "credit": "Craig Vander Galien (solution)",
+    "what": "Chile's strongman writes most of a letter in cipher at the start of a war; after the key was recovered, decipherments printed in 2001 and 2007 were found.",
+    "source": "results.json"
+   },
+   {
+    "title": "Machain to Godoi",
+    "year": 1878,
+    "date": "8 August 1878",
+    "place": "Montevideo to Buenos Aires",
+    "lat": -34.9,
+    "lon": -56.19,
+    "state": "read here",
+    "page": "machain1878.html",
+    "catalogue_id": null,
+    "image": null,
+    "credit": "Vincent Johansson (solution); University of California collection",
+    "what": "Two Paraguayans hide names, goods and a steamer.",
+    "source": "results.json"
+   },
+   {
+    "title": "The Leticia conflict",
+    "year": 1932,
+    "date": "September to November 1932",
+    "place": "Bogota and the Amazonas",
+    "lat": 0.5,
+    "lon": -76.5,
+    "state": "read here",
+    "page": "leticia1932.html",
+    "catalogue_id": null,
+    "image": null,
+    "credit": "Brice Dudout; Ministry of War papers, Colombia",
+    "what": "Colombia's war ministry and its commander plan in a cipher that changed with the day of the week.",
+    "source": "results.json"
+   },
+   {
+    "title": "Patricio Lynch to President Santa Maria",
+    "year": 1882,
+    "date": "29 May 1882",
+    "place": "Lima",
+    "lat": -12.05,
+    "lon": -77.04,
+    "state": "unread",
+    "page": null,
+    "catalogue_id": 1502,
+    "image": null,
+    "credit": "Archivo Nacional de Chile",
+    "what": "The commander of the Chilean occupation telegraphs from Lima; no transcription is noted in the catalogue.",
+    "source": "catalogue.json"
+   }
+  ],
+  "searched": {
+   "what": "Chile's archive gave about 195 records for the word \"clave\", 142 of them cipher telegrams with a transcription, and Colombia's about 1,330 records to sort; most other countries' catalogues were searched by word or not reached.",
+   "level": "catalogues",
+   "sources": [
+    "research/latam_southcone/README.md",
+    "research/latam_north/README.md",
+    "research/COVERAGE.md"
+   ]
+  },
+  "blocked": "The archives of Argentina, Uruguay, Venezuela and Bolivia could not be searched by item."
+ },
+ {
+  "id": "caribbean",
+  "name": "The Caribbean and the Guianas",
+  "lat": 17.0,
+  "lon": -68.0,
+  "radius_km": 1300,
+  "spans": [
+   {
+    "from": 1492,
+    "to": 1742,
+    "status": "not_searched",
+    "note": "No sweep was aimed at these years in the islands."
+   },
+   {
+    "from": 1743,
+    "to": 1790,
+    "status": "found",
+    "note": "French, Dutch and British colonial governors wrote in cipher, and several letters are read."
+   },
+   {
+    "from": 1791,
+    "to": 1865,
+    "status": "barely",
+    "note": "Few items of these years are recorded and no sweep was aimed at them."
+   },
+   {
+    "from": 1866,
+    "to": 1898,
+    "status": "found",
+    "note": "Spanish officials in Cuba sent many cipher telegrams, above all in the war of 1895-98."
+   }
+  ],
+  "examples": [
+   {
+    "title": "Can Suriname be held?",
+    "year": 1743,
+    "date": "28 December 1743 to November 1768",
+    "place": "Paramaribo",
+    "lat": 5.87,
+    "lon": -55.17,
+    "state": "read in part",
+    "page": "suriname1743.html",
+    "catalogue_id": null,
+    "image": "docs/suriname1743_muskets.jpg",
+    "credit": "Andrew Beling and Brice Dudout; Image: Nationaal Archief, The Hague (CC0)",
+    "what": "Officials count muskets and guns and report on the defence of the colony in its secret alphabet of 1739.",
+    "source": "results.json"
+   },
+   {
+    "title": "Curacao cannot defend itself",
+    "year": 1782,
+    "date": "25 May 1782",
+    "place": "Curacao",
+    "lat": 12.11,
+    "lon": -68.93,
+    "state": "read here",
+    "page": "lixraven1782.html",
+    "catalogue_id": null,
+    "image": "docs/lixraven1782_page.jpg",
+    "credit": "Andrew Beling (solution), Nithin Nagarajan (verification); Image: Nationaal Archief, The Hague",
+    "what": "The governor admits in cipher how weak the island is; the key was found from the cipher alone.",
+    "source": "results.json"
+   },
+   {
+    "title": "Trinidad answers Havana",
+    "year": 1866,
+    "date": "3 and 4 January 1866",
+    "place": "Trinidad, Cuba",
+    "lat": 21.8,
+    "lon": -79.98,
+    "state": "read here",
+    "page": "patino1866.html",
+    "catalogue_id": null,
+    "image": "docs/patino1866_lead.jpg",
+    "credit": "Feng-Yi (Hamilton) Wang (solution); Image: facsimile in Eugenio de Quesada (2017), via rahf.es",
+    "what": "A local governor promises in figures to guard the coast against slave landings.",
+    "source": "results.json"
+   },
+   {
+    "title": "General Weyler's telegrams",
+    "year": 1896,
+    "date": "31 December 1896 to 29 January 1897",
+    "place": "Cuba",
+    "lat": 22.5,
+    "lon": -80.5,
+    "state": "read in part",
+    "page": "toreno1897.html",
+    "catalogue_id": null,
+    "image": null,
+    "credit": "impossiblebearclaw (solution, transcription); Spanish nobility archive, Toreno papers",
+    "what": "Fifty-one army telegrams from the Cuban war, opened from the ciphertext alone.",
+    "source": "targets/toreno1897/NOTES.md"
+   }
+  ],
+  "searched": {
+   "what": "No sweep covered the region as a whole; letters came from Dutch and French colonial files, and one sweep looked for Cuba and Puerto Rico in catalogues.",
+   "level": "catalogues",
+   "sources": [
+    "research/latam_north/README.md",
+    "results.json",
+    "catalogue.json"
+   ]
+  },
+  "blocked": "Cuba's and other island archives have no open item search that we could find."
+ },
+ {
+  "id": "mexico_1860_1920",
+  "name": "Mexico from independence to 1920",
+  "lat": 23.6,
+  "lon": -102.5,
+  "radius_km": 1100,
+  "spans": [
+   {
+    "from": 1822,
+    "to": 1859,
+    "status": "found",
+    "note": "A military report of 1832 hides its vowels under marks; other letters of these years are catalogued."
+   },
+   {
+    "from": 1860,
+    "to": 1909,
+    "status": "found",
+    "note": "Generals and ministers of Juarez and Diaz used ciphers, and many are read."
+   },
+   {
+    "from": 1910,
+    "to": 1920,
+    "status": "found",
+    "note": "The revolution left many cipher telegrams."
+   }
+  ],
+  "examples": [
+   {
+    "title": "Diaz and the revolt in the north",
+    "year": 1910,
+    "date": "6 December 1910 to 4 March 1911",
+    "place": "Mexico City and Chihuahua",
+    "lat": 28.63,
+    "lon": -106.08,
+    "state": "read here",
+    "page": "diaz1911.html",
+    "catalogue_id": null,
+    "image": null,
+    "credit": "Bernardo Montalvo (solution); Mexican army archive (AHSEDENA)",
+    "what": "Twenty-three telegrams between President Diaz and his general as the revolution began.",
+    "source": "targets/diaz1911/NOTES.md"
+   },
+   {
+    "title": "A friend warns Escobedo",
+    "year": 1871,
+    "date": "6 August and 8 September 1871",
+    "place": "Mexico City",
+    "lat": 19.43,
+    "lon": -99.13,
+    "state": "read in part",
+    "page": "hernandez1871.html",
+    "catalogue_id": null,
+    "image": null,
+    "credit": "Feng-Yi (Hamilton) Wang (solution); Mexican army archive (AHSEDENA)",
+    "what": "Two letters hide the names of ministers in cipher.",
+    "source": "results.json"
+   },
+   {
+    "title": "Carranza's headquarters at Veracruz",
+    "year": 1915,
+    "date": "17 May to 9 June 1915",
+    "place": "Veracruz",
+    "lat": 19.17,
+    "lon": -96.13,
+    "state": "read in part",
+    "page": "carranza1915.html",
+    "catalogue_id": null,
+    "image": null,
+    "credit": "Prabal Gupta; CEHM-Carso",
+    "what": "Ten telegrams to generals and buying agents in two kinds of cipher.",
+    "source": "targets/carranza1915/NOTES.md"
+   },
+   {
+    "title": "A report with hidden vowels",
+    "year": 1832,
+    "date": "6 June 1832",
+    "place": "Puente Nacional, Veracruz",
+    "lat": 19.33,
+    "lon": -96.48,
+    "state": "read here",
+    "page": "puente1832.html",
+    "catalogue_id": null,
+    "image": "docs/puente1832_lead.jpg",
+    "credit": "Transcription checked by Craig Vander Galien; image: CEHM-Carso, Fondo I-2",
+    "what": "An officer's one-page report leaves the consonants clear and masks the vowels.",
+    "source": "results.json"
+   }
+  ],
+  "searched": {
+   "what": "571 volumes of the army archive's revolution series were screened by machine reading and 34 entries, one for each key, were added to our catalogue; the CEHM-Carso catalogue gave 1,063 records.",
+   "level": "pages",
+   "sources": [
+    "research/sweep_2026-12-27_ahsedena_4815/README.md",
+    "research/latam_mexico/README.md"
+   ]
+  },
+  "blocked": null
+ },
+ {
+  "id": "north_america_to_1860",
+  "name": "British America and the United States to 1860",
+  "lat": 39.95,
+  "lon": -75.17,
+  "radius_km": 1000,
+  "spans": [
+   {
+    "from": 1607,
+    "to": 1706,
+    "status": "not_searched",
+    "note": "No sweep was aimed at the first century of the colonies."
+   },
+   {
+    "from": 1707,
+    "to": 1774,
+    "status": "barely",
+    "note": "Two New England family letters are catalogued as partly in code; neither has been seen here."
+   },
+   {
+    "from": 1775,
+    "to": 1860,
+    "status": "found",
+    "note": "Generals, diplomats, politicians and whalers used ciphers, and many letters are read."
+   }
+  ],
+  "examples": [
+   {
+    "title": "Aaron Burr after the duel",
+    "year": 1804,
+    "date": "about 20 July 1804",
+    "place": "New York",
+    "lat": 40.71,
+    "lon": -74.01,
+    "state": "read here",
+    "page": "burr1804.html",
+    "catalogue_id": null,
+    "image": "docs/burr1804_cipher.jpg",
+    "credit": "Image: Gilder Lehrman Institute, GLC01523",
+    "what": "A week after killing Hamilton, Burr asks in cipher what follows if he is charged with murder.",
+    "source": "results.json"
+   },
+   {
+    "title": "Clinton and Carleton to Haldimand",
+    "year": 1782,
+    "date": "22 October 1779 to 25 September 1782",
+    "place": "New York to Quebec",
+    "lat": 40.71,
+    "lon": -74.01,
+    "state": "read in part",
+    "page": "carleton1782.html",
+    "catalogue_id": null,
+    "image": "docs/carleton1782_lead.jpg",
+    "credit": "Brice Dudout and Andrew Beling; Image: BL Add MS 21808 as transcribed by Library and Archives Canada, via Canadiana",
+    "what": "British headquarters spelled out words from the title page of the Army List.",
+    "source": "results.json"
+   },
+   {
+    "title": "A whaler writes home",
+    "year": 1844,
+    "date": "1844-1846",
+    "place": "The whaleship Marcus of Fairhaven",
+    "lat": 41.64,
+    "lon": -70.9,
+    "state": "read here",
+    "page": "marcus1844.html",
+    "catalogue_id": null,
+    "image": "docs/marcus1844_leaf13.jpg",
+    "credit": "William L. L. Williams V; Image: Providence Public Library, Nicholson Whaling Collection, CC BY 4.0",
+    "what": "A seaman put letters, a love note and songs into figures, and wrote his key at the top.",
+    "source": "targets/marcus1844/NOTES.md"
+   },
+   {
+    "title": "General Wilkinson, Agent 13",
+    "year": 1790,
+    "date": "1790-1795",
+    "place": "New Orleans and Kentucky",
+    "lat": 29.95,
+    "lon": -90.07,
+    "state": "unread",
+    "page": "wilkinson1789.html",
+    "catalogue_id": null,
+    "image": "docs/wilkinson1789_cipher.jpg",
+    "credit": "Image: AGI, Papeles de Cuba 2374, as printed in Chu, Valenti and Knight (2020)",
+    "what": "An American general in Spanish pay used two printed dictionaries that nobody has identified.",
+    "source": "targets/wilkinson1789/NOTES.md"
+   }
+  ],
+  "searched": {
+   "what": "Library of Congress records (1,948 items in full), the Clements and Huntington libraries and 7,227 logbook records were searched by catalogue word; some images were opened.",
+   "level": "catalogues",
+   "sources": [
+    "research/us_loc/README.md",
+    "research/us_clements/README.md",
+    "research/us_huntington/README.md",
+    "research/sweep_2026-12-24_whaling_logbooks/README.md"
+   ]
+  },
+  "blocked": "Large headquarters papers are described by volume, so a single cipher letter inside one can be missed."
+ },
+ {
+  "id": "us_civil_war",
+  "name": "United States Civil War",
+  "lat": 37.54,
+  "lon": -77.44,
+  "radius_km": 1000,
+  "spans": [
+   {
+    "from": 1861,
+    "to": 1865,
+    "status": "found",
+    "note": "Union word codes and Confederate alphabet ciphers survive in number, and most that can be named are read."
+   }
+  ],
+  "examples": [
+   {
+    "title": "The War Department's ledger",
+    "year": 1864,
+    "date": "23 March 1864 to 2 December 1865",
+    "place": "Washington",
+    "lat": 38.9,
+    "lon": -77.04,
+    "state": "read here",
+    "page": "eckertsent1864.html",
+    "catalogue_id": null,
+    "image": "docs/eckertsent1864_p353.jpg",
+    "credit": "Andrew Beling; Image: Huntington Library, Eckert Papers, mssEC 19",
+    "what": "Fifty-nine telegrams order arrests before an election and a search for Booth's papers.",
+    "source": "results.json"
+   },
+   {
+    "title": "Johnston to the Secretary of War",
+    "year": 1863,
+    "date": "16 June 1863",
+    "place": "Jackson, Mississippi",
+    "lat": 32.3,
+    "lon": -90.18,
+    "state": "read before us",
+    "page": "johnston1863.html",
+    "catalogue_id": null,
+    "image": "docs/johnston1863_lead.jpg",
+    "credit": "Image: US National Archives, RG 109",
+    "what": "During the siege of Vicksburg five words went in cipher; the Confederate War Department deciphered them.",
+    "source": "results.json"
+   },
+   {
+    "title": "Beauregard on a Union ironclad",
+    "year": 1862,
+    "date": "10 December 1862",
+    "place": "Charleston",
+    "lat": 32.78,
+    "lon": -79.93,
+    "state": "read here",
+    "page": "beauregard1862.html",
+    "catalogue_id": null,
+    "image": null,
+    "credit": "Andrew Beling; US National Archives, RG 109",
+    "what": "He reports that the ironclad Passaic is not seaworthy.",
+    "source": "results.json"
+   }
+  ],
+  "searched": {
+   "what": "The Huntington's Eckert ledgers, Library of Congress records and Confederate rolls at the National Archives were searched; one pass over Confederate records counted 12,099 machine-flagged frames.",
+   "level": "pages",
+   "sources": [
+    "research/us_wars/README.md",
+    "research/us_huntington/README.md",
+    "research/nara_triage_d/README.md"
+   ]
+  },
+  "blocked": null
+ },
+ {
+  "id": "canada",
+  "name": "Canada",
+  "lat": 46.81,
+  "lon": -71.21,
+  "radius_km": 1800,
+  "spans": [
+   {
+    "from": 1604,
+    "to": 1733,
+    "status": "barely",
+    "note": "A word search of the New France database recorded no cipher before 1734; the registers themselves were not paged."
+   },
+   {
+    "from": 1734,
+    "to": 1760,
+    "status": "found",
+    "note": "Governors and generals of New France wrote home in cipher until the colony fell."
+   },
+   {
+    "from": 1761,
+    "to": 1889,
+    "status": "barely",
+    "note": "British letters of 1779-82 and 1794-95 are known, and provincial archives gave nothing by catalogue search."
+   },
+   {
+    "from": 1890,
+    "to": 1918,
+    "status": "found",
+    "note": "Political and wartime telegrams survive."
+   }
+  ],
+  "examples": [
+   {
+    "title": "Vaudreuil before the fall of Canada",
+    "year": 1760,
+    "date": "April 1759 and 13 August 1760",
+    "place": "Montreal",
+    "lat": 45.5,
+    "lon": -73.55,
+    "state": "read in part",
+    "page": "vaudreuil1760.html",
+    "catalogue_id": null,
+    "image": "docs/vaudreuil1760_lead.jpg",
+    "credit": "Image: Archives nationales d'outre-mer, COL C11A 105, via New France Archives",
+    "what": "The last governor's letters, deciphered with his own table of 1757; the last of the four is read in part.",
+    "source": "targets/vaudreuil1760/NOTES.md"
+   },
+   {
+    "title": "Montcalm on the defence of Quebec",
+    "year": 1757,
+    "date": "4 November 1757",
+    "place": "Quebec",
+    "lat": 46.81,
+    "lon": -71.21,
+    "state": "read before us",
+    "page": "montcalm1757w.html",
+    "catalogue_id": null,
+    "image": "docs/montcalm1757w_annex.jpg",
+    "credit": "Andrew Beling; Image: Library and Archives Canada, via Canadiana Heritage",
+    "what": "Cipher passages on food and the defence of Quebec; the clear text was written between the lines at the time.",
+    "source": "results.json"
+   },
+   {
+    "title": "Macdonald to Bowell",
+    "year": 1890,
+    "date": "21 July 1890",
+    "place": "Canada",
+    "lat": 45.42,
+    "lon": -75.7,
+    "state": "read here",
+    "page": "macdonald1890.html",
+    "catalogue_id": null,
+    "image": "docs/macdonald1890_lead.jpg",
+    "credit": "Craig Vander Galien (solution), Brice Dudout and Matthew Brown (key); Image: Library and Archives Canada, Macdonald fonds",
+    "what": "The prime minister used a published telegraph code with a private number of 300.",
+    "source": "results.json"
+   }
+  ],
+  "searched": {
+   "what": "The New France database was searched with about a dozen words (58 records opened, 16 cipher despatches of 1734-1760); the provincial and university sweep gave none.",
+   "level": "catalogues",
+   "sources": [
+    "research/canada_lac/README.md",
+    "research/sweep_2026-11_canada_provincial/README.md",
+    "research/canada_latam/README.md"
+   ]
+  },
+  "blocked": "Library and Archives Canada's own search is behind a security check."
+ },
+ {
+  "id": "indigenous_north_america",
+  "name": "Indigenous North America",
+  "lat": 36.0,
+  "lon": -109.0,
+  "radius_km": 1800,
+  "spans": [
+   {
+    "from": 1000,
+    "to": 1915,
+    "status": "not_searched",
+    "note": "No sweep asked about secret writing among Indigenous peoples."
+   },
+   {
+    "from": 1916,
+    "to": 1916,
+    "status": "barely",
+    "note": "A federal case file on a Cherokee man lists a letter in cipher; it has not been seen and its writer is not known."
+   },
+   {
+    "from": 1918,
+    "to": 1918,
+    "status": "described",
+    "note": "Choctaw soldiers passed orders in their language by field telephone in October 1918."
+   },
+   {
+    "from": 1942,
+    "to": 1945,
+    "status": "described",
+    "note": "About four hundred Navajo Marines passed messages in a spoken code built on their language; the repo holds no message."
+   }
+  ],
+  "examples": [
+   {
+    "title": "The Navajo code talkers",
+    "year": 1942,
+    "date": "1942-1945",
+    "place": "The Pacific (Navajo Nation shown)",
+    "lat": 36.07,
+    "lon": -109.19,
+    "state": "read before us",
+    "page": "iceberg.html",
+    "catalogue_id": null,
+    "image": null,
+    "credit": "National WWII Museum; US Army Center of Military History",
+    "what": "A spoken code that the enemy never broke; the page only describes it.",
+    "source": "docs/iceberg.html"
+   },
+   {
+    "title": "A cipher letter in the Jack Downing file",
+    "year": 1916,
+    "date": "4 June 1916",
+    "place": "Leavenworth, Kansas",
+    "lat": 39.31,
+    "lon": -94.92,
+    "state": "unread",
+    "page": null,
+    "catalogue_id": 721,
+    "image": null,
+    "credit": "US National Archives, RG 75",
+    "what": "Only an index card is known; the place suggests a letter from the federal prison.",
+    "source": "catalogue.json"
+   }
+  ],
+  "searched": {
+   "what": "Nothing was searched for this question.",
+   "level": "nothing",
+   "sources": [
+    "docs/iceberg.html",
+    "catalogue.json"
+   ]
+  },
+  "blocked": "No community or tribal archive has been approached or searched."
+ },
+ {
+  "id": "us_1866_1945",
+  "name": "United States, 1866 to 1945",
+  "lat": 39.5,
+  "lon": -95.0,
+  "radius_km": 1900,
+  "spans": [
+   {
+    "from": 1866,
+    "to": 1945,
+    "status": "found",
+    "note": "Newspaper notices, consular telegrams, prison letters and criminal codes survive in number, many of them unread."
+   }
+  ],
+  "examples": [
+   {
+    "title": "Personal notices in the New York Herald",
+    "year": 1875,
+    "date": "1875-1879",
+    "place": "New York",
+    "lat": 40.71,
+    "lon": -74.01,
+    "state": "read here",
+    "page": "nyherald1875.html",
+    "catalogue_id": null,
+    "image": "docs/nyherald1875_1879.jpg",
+    "credit": "Jacob Houtrouw (solution); Image: New York Herald, Library of Congress, Chronicling America",
+    "what": "Lovers and strangers answer each other in cipher on the front page.",
+    "source": "results.json"
+   },
+   {
+    "title": "Troops for El Salvador",
+    "year": 1909,
+    "date": "15 to 25 February 1909",
+    "place": "Corinto, Nicaragua, to Managua",
+    "lat": 12.48,
+    "lon": -87.17,
+    "state": "read here",
+    "page": "corinto1909.html",
+    "catalogue_id": null,
+    "image": "docs/corinto1909_lead.jpg",
+    "credit": "Tarruck Wheeler; Image: US National Archives, RG 59",
+    "what": "An American consular agent reports Nicaraguan troop ships in cipher.",
+    "source": "results.json"
+   },
+   {
+    "title": "The consul at Kobe",
+    "year": 1918,
+    "date": "30 January to 9 February 1918",
+    "place": "Washington and Kobe",
+    "lat": 34.69,
+    "lon": 135.2,
+    "state": "read here",
+    "page": "kobe1918.html",
+    "catalogue_id": null,
+    "image": null,
+    "credit": "Code identified by Brice Dudout; US National Archives",
+    "what": "Washington asks about a newspaper article, in a State Department code already forty years old.",
+    "source": "results.json"
+   },
+   {
+    "title": "The Lima cipher note",
+    "year": 1916,
+    "date": "July 1916",
+    "place": "Lima, Ohio",
+    "lat": 40.74,
+    "lon": -84.11,
+    "state": "unread",
+    "page": null,
+    "catalogue_id": 7272,
+    "image": null,
+    "credit": "Lima Times-Democrat, 3 and 7 July 1916",
+    "what": "A newspaper printed a cipher note and a reader's guess at its key, which is still in doubt.",
+    "source": "catalogue.json"
+   }
+  ],
+  "searched": {
+   "what": "Many National Archives rolls and several libraries were searched, mostly by machine-read text and catalogue word; of the newspapers only a sample of 223 Herald personal columns was read by eye.",
+   "level": "catalogues",
+   "sources": [
+    "research/us_loc/README.md",
+    "research/nara_triage_a/README.md",
+    "research/sweep_2026-12-27_us_newspapers/README.md"
+   ]
+  },
+  "blocked": "The National Archives is far too large to page, and most newspapers are unsearched."
+ }
+]

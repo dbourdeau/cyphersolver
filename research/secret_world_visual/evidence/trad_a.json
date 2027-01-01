@@ -1,0 +1,1914 @@
+[
+ {
+  "id": "ancient-egypt",
+  "name": "Ancient Egypt",
+  "lat": 25.7,
+  "lon": 32.6,
+  "radius_km": 500,
+  "spans": [
+   {
+    "from": -1325,
+    "to": -1110,
+    "status": "found",
+    "note": "Borderline: royal tombs carry enigmatic writing, a learned way of playing with hieroglyphs that scholars have read, not a cipher in the strict sense."
+   },
+   {
+    "from": -1109,
+    "to": -301,
+    "status": "barely",
+    "note": "Only printed lists of monuments were searched; pieces listed without a drawing could not be judged."
+   },
+   {
+    "from": -300,
+    "to": -101,
+    "status": "barely",
+    "note": "One small ostracon is catalogued as \"Cryptogram(?)\", but its picture could not be opened."
+   }
+  ],
+  "examples": [
+   {
+    "title": "Enigmatic texts on the second shrine of Tutankhamun",
+    "year": -1325,
+    "date": "about 1325 BC",
+    "place": "Valley of the Kings",
+    "lat": 25.74,
+    "lon": 32.601,
+    "state": "read before us",
+    "page": null,
+    "catalogue_id": null,
+    "image": null,
+    "credit": null,
+    "what": "Enigmatic religious writing that was read by Egyptologists before us; it is borderline because it is learned play with signs rather than a cipher.",
+    "source": "targets/solarosirian/NOTES.md"
+   },
+   {
+    "title": "Enigmatic texts in the tomb of Ramesses IX",
+    "year": -1110,
+    "date": "about 1110 BC",
+    "place": "Valley of the Kings",
+    "lat": 25.74,
+    "lon": 32.602,
+    "state": "read before us",
+    "page": null,
+    "catalogue_id": null,
+    "image": null,
+    "credit": null,
+    "what": "A later royal example of the same learned writing, also read before us.",
+    "source": "targets/solarosirian/NOTES.md"
+   }
+  ],
+  "searched": {
+   "what": "We searched volumes 1 to 7 and the New Kingdom stelae of volume 8 of the standard list of Egyptian monuments, and 18 records of its digital version. Each text named there has a published reading or is only listed without a drawing.",
+   "level": "print only",
+   "sources": [
+    "research/sweep_2026-12-27_ancient_ciphers/README.md",
+    "targets/solarosirian/NOTES.md"
+   ]
+  },
+  "blocked": "Key studies by Drioton, Clère (1938) and Roberson (2020) were not opened, and some pieces are listed without any drawing."
+ },
+ {
+  "id": "mesopotamia",
+  "name": "Babylonia and Assyria",
+  "lat": 32.54,
+  "lon": 44.42,
+  "radius_km": 350,
+  "spans": [
+   {
+    "from": -3000,
+    "to": -701,
+    "status": "barely",
+    "note": "Only a search of typed transcriptions for runs of bare numbers; it cannot see other kinds of disguise."
+   },
+   {
+    "from": -700,
+    "to": -100,
+    "status": "found",
+    "note": "Babylonian scribes wrote some omens with numbers in place of word signs; the tablets are only roughly dated to the first millennium BC."
+   }
+  ],
+  "examples": [
+   {
+    "title": "Omens with numbers written for signs, with a table of numbers",
+    "year": -300,
+    "date": "first millennium BC; the year is only for sorting",
+    "place": "Babylon",
+    "lat": 32.54,
+    "lon": 44.42,
+    "state": "unread",
+    "page": null,
+    "catalogue_id": null,
+    "image": null,
+    "credit": null,
+    "what": "Star omens whose words are replaced by numbers, with what may be its own key at the foot of the tablet.",
+    "source": "research/sweep_2026-12-27_ancient_ciphers/README.md",
+    "lead_id": 12829
+   },
+   {
+    "title": "Omens of planets meeting, written only in numbers",
+    "year": -600,
+    "date": "first millennium BC; the year is only for sorting",
+    "place": "Babylon",
+    "lat": 32.54,
+    "lon": 44.42,
+    "state": "read in part",
+    "page": null,
+    "catalogue_id": null,
+    "image": null,
+    "credit": null,
+    "what": "The planets have been identified by scholars, but we found no explanation for some of the other numbers.",
+    "source": "research/sweep_2026-12-27_ancient_ciphers/README.md",
+    "lead_id": 12830
+   },
+   {
+    "title": "Eclipse and planet omens (BM 40475)",
+    "year": -300,
+    "date": "first millennium BC; the year is only for sorting",
+    "place": "Babylon",
+    "lat": 32.54,
+    "lon": 44.42,
+    "state": "unread",
+    "page": null,
+    "catalogue_id": null,
+    "image": null,
+    "credit": null,
+    "what": "Listed by scholars with the number omens; most of it is ordinary writing and the cipher groups have not been located.",
+    "source": "research/sweep_2026-12-27_ancient_ciphers/README.md",
+    "lead_id": 12832
+   }
+  ],
+  "searched": {
+   "what": "We searched 135,254 typed tablet transcriptions for runs of bare numbers, several smaller text collections for words about secret writing, and looked at 6 photographs.",
+   "level": "catalogues",
+   "sources": [
+    "research/sweep_2026-12-27_ancient_ciphers/README.md"
+   ]
+  },
+  "blocked": "The tablets need a reader of cuneiform, and the main study (Pearce, 1982) was not opened."
+ },
+ {
+  "id": "greek-roman",
+  "name": "Greek and Roman world",
+  "lat": 39.0,
+  "lon": 18.0,
+  "radius_km": 1500,
+  "spans": [
+   {
+    "from": -500,
+    "to": -1,
+    "status": "barely",
+    "note": "Large text collections were tested for simple ciphers, and the reversed Attic curse tablets found there were already read; the dates of most texts were not separated out."
+   },
+   {
+    "from": 1,
+    "to": 600,
+    "status": "found",
+    "note": "A Greek number cipher, in which letters trade places, appears on a few stones, on a colossus and in magical papyri; nearly all are read."
+   }
+  ],
+  "examples": [
+   {
+    "title": "Gravestone of Pompeis Hagnos",
+    "year": 350,
+    "date": "4th century by its editors, perhaps older",
+    "place": "Termini Imerese, Sicily",
+    "lat": 37.98,
+    "lon": 13.7,
+    "state": "read here",
+    "page": "termini321.html",
+    "catalogue_id": null,
+    "image": "termini321_notizie.jpg",
+    "credit": "Notizie degli Scavi di Antichità 1879, p. 20, via the Internet Archive",
+    "what": "\"To the gods below. Pompeis Hagnos lived 18 years\": a grave inscription that its editors called senseless.",
+    "source": "targets/termini321/NOTES.md"
+   },
+   {
+    "title": "Lucius for his wife Apollonarion, Colossus of Memnon no. 102",
+    "year": 150,
+    "date": "Roman period; the year is only for sorting",
+    "place": "Thebes, Egypt",
+    "lat": 25.7206,
+    "lon": 32.6104,
+    "state": "read before us",
+    "page": null,
+    "catalogue_id": null,
+    "image": null,
+    "credit": null,
+    "what": "A visitor's graffito uses the Greek number cipher.",
+    "source": "research/sweep_2026-12-27_ancient_ciphers/README.md"
+   },
+   {
+    "title": "Act of worship by Tkes, Medinet Madi",
+    "year": 150,
+    "date": "undated in our notes; the year is only for sorting",
+    "place": "Medinet Madi, Fayum",
+    "lat": 29.19,
+    "lon": 30.64,
+    "state": "read before us",
+    "page": null,
+    "catalogue_id": null,
+    "image": null,
+    "credit": null,
+    "what": "A temple graffito in the same number cipher, already read in print.",
+    "source": "research/sweep_2026-12-27_ancient_ciphers/README.md"
+   },
+   {
+    "title": "Scrambled graffito on the Colossus of Memnon",
+    "year": 150,
+    "date": "Roman period; the year is only for sorting",
+    "place": "Thebes, Egypt",
+    "lat": 25.7206,
+    "lon": 32.6104,
+    "state": "unread",
+    "page": null,
+    "catalogue_id": null,
+    "image": null,
+    "credit": null,
+    "what": "The first ten letters rearrange into the Greek for \"act of worship\"; the last twelve should hold a name but remain open.",
+    "source": "research/sweep_2026-12-27_ancient_ciphers/README.md"
+   }
+  ],
+  "searched": {
+   "what": "Simple ciphers were tested by machine on 159,611 Greek inscriptions, about 32,000 more from other collections, 62,054 papyri and 179,114 Latin inscriptions. No certain Latin cipher was found, and only the simplest systems were tried.",
+   "level": "catalogues",
+   "sources": [
+    "research/sweep_2026-12-27_ancient_ciphers/README.md",
+    "research/sweep_2026-12-27_papyri_remarks/README.md"
+   ]
+  },
+  "blocked": "Texts shorter than about 10 letters or damaged can be missed, and several editions were not opened."
+ },
+ {
+  "id": "jewish-hebrew",
+  "name": "Jewish and Hebrew writing",
+  "lat": 31.9,
+  "lon": 34.9,
+  "radius_km": 700,
+  "spans": [
+   {
+    "from": -200,
+    "to": 70,
+    "status": "found",
+    "note": "Several Dead Sea Scrolls are in secret alphabets; most of the signs have been read by scholars."
+   },
+   {
+    "from": 71,
+    "to": 999,
+    "status": "barely",
+    "note": "No dated example in our files; no sweep was aimed at these centuries."
+   },
+   {
+    "from": 1000,
+    "to": 1650,
+    "status": "found",
+    "note": "Cairo Geniza leaves and scribes' end notes hide names, recipes and private lines in ciphers."
+   },
+   {
+    "from": 1651,
+    "to": 1900,
+    "status": "barely",
+    "note": "Catalogue and machine-text searches reach these centuries, but none was aimed at them."
+   },
+   {
+    "from": 1936,
+    "to": 1949,
+    "status": "found",
+    "note": "Coded messages in Hebrew from Palestine survive and are unread in our files."
+   }
+  ],
+  "examples": [
+   {
+    "title": "Words of the Maskil to the Sons of Dawn (4Q298)",
+    "year": -50,
+    "date": "about the 1st century BC",
+    "place": "Qumran",
+    "lat": 31.741,
+    "lon": 35.459,
+    "state": "read before us",
+    "page": null,
+    "catalogue_id": null,
+    "image": null,
+    "credit": null,
+    "what": "A teacher's address written in a secret alphabet; a few damaged signs remain open.",
+    "source": "research/leads.json",
+    "lead_id": 3864
+   },
+   {
+    "title": "Letter to Halfon ben Netanel with three coded words",
+    "year": 1139,
+    "date": "1139",
+    "place": "al-Andalus (found in Cairo)",
+    "lat": 30.006,
+    "lon": 31.231,
+    "state": "read in part",
+    "page": null,
+    "catalogue_id": null,
+    "image": null,
+    "credit": null,
+    "what": "A letter by Yishaq ben Avraham Ibn Ezra hides three words in numbers; printed proposals for two of them are disputed.",
+    "source": "research/leads.json",
+    "lead_id": 2885
+   },
+   {
+    "title": "Recipe book in cipher from the Cairo Geniza",
+    "year": 1050,
+    "date": "probably 11th century",
+    "place": "Cairo (Fustat)",
+    "lat": 30.006,
+    "lon": 31.231,
+    "state": "read in part",
+    "page": "tsk2423.html",
+    "catalogue_id": null,
+    "image": "tsk2423_inscription.png",
+    "credit": "Jewish Theological Seminary, ENA 3211.2, verso; the two lines shown are ordinary writing, not the cipher.",
+    "what": "A book of magic recipes; one repeated cipher word belongs to the appeal \"quickly, quickly\". The key was published by Gideon Bohak.",
+    "source": "targets/tsk2423/NOTES.md"
+   },
+   {
+    "title": "Ishaq's practice sheet (T-S NS J479)",
+    "year": 1500,
+    "date": "about 1400 to 1650, estimated",
+    "place": "Cairo (Fustat)",
+    "lat": 30.006,
+    "lon": 31.231,
+    "state": "read in part",
+    "page": "tsnsj479.html",
+    "catalogue_id": null,
+    "image": null,
+    "credit": null,
+    "what": "A scribe's practice sheet in a home-made alphabet, with a famous poem, a signature and private lines; Alan Elbaum first mapped the signs.",
+    "source": "targets/tsnsj479/NOTES.md"
+   }
+  ],
+  "searched": {
+   "what": "We searched 36,564 Princeton Geniza records and the machine-read text of 840,528 pages, looked at pictures of 3,630 Geniza documents and 2,369 images of pages from twelve Hebrew books in Paris. The machine text shows only letter-swap ciphers in ordinary letters.",
+   "level": "pages",
+   "sources": [
+    "research/sweep_2026-11-25_geniza_thorough/README.md",
+    "research/sweep_2026-12-31_geniza_text/README.md",
+    "research/sweep_2026-12-31_hebrew_colophons/README.md",
+    "research/sweep_2026-11-22_qumran_passages/README.md"
+   ]
+  },
+  "blocked": "The National Library of Israel bars automatic access and the Friedberg Geniza site needs an account, so many images were not seen."
+ },
+ {
+  "id": "samaritan",
+  "name": "Samaritans",
+  "lat": 32.21,
+  "lon": 35.27,
+  "radius_km": 120,
+  "spans": [
+   {
+    "from": 1149,
+    "to": 1500,
+    "status": "found",
+    "note": "Borderline: scribes hid their names and dates in columns of letters inside the sacred text, to be found by the reader; no letter-swap cipher was found."
+   }
+  ],
+  "examples": [
+   {
+    "title": "Hidden scribe's note in a Samaritan Pentateuch roll",
+    "year": 1149,
+    "date": "1149",
+    "place": "Nablus area (community centre)",
+    "lat": 32.21,
+    "lon": 35.27,
+    "state": "read before us",
+    "page": null,
+    "catalogue_id": null,
+    "image": null,
+    "credit": null,
+    "what": "The scribe's name and date are spelled by letters set apart down the column; it was read by von Gall.",
+    "source": "research/sweep_2026-12-31_samaritan/README.md"
+   },
+   {
+    "title": "Hidden note in Bodleian Pocock 5",
+    "year": 1321,
+    "date": "1321",
+    "place": "Nablus area (community centre)",
+    "lat": 32.21,
+    "lon": 35.27,
+    "state": "read before us",
+    "page": null,
+    "catalogue_id": null,
+    "image": null,
+    "credit": null,
+    "what": "Another dated hidden note of the same kind, read more than a century ago.",
+    "source": "research/sweep_2026-12-31_samaritan/README.md"
+   },
+   {
+    "title": "Worn hidden note in Firkovich roll 17",
+    "year": 1400,
+    "date": "undated; the year is only for sorting",
+    "place": "Nablus area (community centre)",
+    "lat": 32.21,
+    "lon": 35.27,
+    "state": "unread",
+    "page": null,
+    "catalogue_id": null,
+    "image": null,
+    "credit": null,
+    "what": "Von Gall could not read it because the ink is worn, not because of a cipher.",
+    "source": "research/leads.json",
+    "lead_id": 13185
+   }
+  ],
+  "searched": {
+   "what": "We read the printed catalogues and von Gall's survey, and looked through three whole manuscripts, in Cambridge and the Vatican, which had no hidden note.",
+   "level": "print only",
+   "sources": [
+    "research/sweep_2026-12-31_samaritan/README.md"
+   ]
+  },
+  "blocked": "The Halle database could not be opened, and the worn roll in St Petersburg needs special photographs."
+ },
+ {
+  "id": "syriac",
+  "name": "Syriac churches",
+  "lat": 37.31,
+  "lon": 40.74,
+  "radius_km": 450,
+  "spans": [
+   {
+    "from": 500,
+    "to": 614,
+    "status": "described",
+    "note": "A secret alphabet named after Bardaisan is known from books of the 6th century, according to the scholar Duval."
+   },
+   {
+    "from": 615,
+    "to": 1299,
+    "status": "barely",
+    "note": "A line in secret signs stands in a Gospel book of 615, but the line is undated and unseen by us; a note in a book of 874 was read by the cataloguer Wright."
+   },
+   {
+    "from": 1300,
+    "to": 1899,
+    "status": "found",
+    "note": "Monks hid names, dates and prayers in tree signs, invented letters and number sums, mostly after 1500."
+   }
+  ],
+  "examples": [
+   {
+    "title": "Two monks' names in cipher",
+    "year": 1550,
+    "date": "16th century or later",
+    "place": "Syriac hymn book, now in Paris; place unknown",
+    "lat": 37.31,
+    "lon": 40.74,
+    "state": "read here",
+    "page": "bnfsyr173.html",
+    "catalogue_id": null,
+    "image": "bnfsyr173_trees.jpg",
+    "credit": "Bibliothèque nationale de France, via Gallica",
+    "what": "Two small ciphers, one drawn as trees, name the monks Abd al-Aziz and Abraham.",
+    "source": "targets/bnfsyr173/NOTES.md"
+   },
+   {
+    "title": "Rabban Iliya, written in trees",
+    "year": 1724,
+    "date": "1724 or later",
+    "place": "Jerusalem, St Mark's Monastery",
+    "lat": 31.776,
+    "lon": 35.23,
+    "state": "read here",
+    "page": "smc37trees.html",
+    "catalogue_id": null,
+    "image": "smc37trees_key.png",
+    "credit": "Drawing: Cyphersolver",
+    "what": "Every small tree is a letter; together they name Rabban Iliya, son of Amsih, from Mardin.",
+    "source": "targets/smc37trees/NOTES.md"
+   },
+   {
+    "title": "Farewell of a hand that will perish",
+    "year": 1633,
+    "date": "1632/33",
+    "place": "Mardin (home of the writer named nearby)",
+    "lat": 37.31,
+    "lon": 40.74,
+    "state": "read here",
+    "page": "vatar168.html",
+    "catalogue_id": null,
+    "image": "vatar168_key.png",
+    "credit": "Drawing: Cyphersolver, after the Vatican Library’s scan",
+    "what": "Nine lines in invented signs say that the writing will remain and the hand will perish; the language is Arabic.",
+    "source": "targets/vatar168/NOTES.md"
+   },
+   {
+    "title": "Line in a secret character in a Gospel book",
+    "year": 615,
+    "date": "book of 615; the line is undated",
+    "place": "Nisibis region",
+    "lat": 37.07,
+    "lon": 41.22,
+    "state": "unread",
+    "page": null,
+    "catalogue_id": null,
+    "image": null,
+    "credit": null,
+    "what": "One line on the edge of a page, known to us only from the library catalogue; it may be much later than the book.",
+    "source": "research/leads.json",
+    "lead_id": 3852
+   }
+  ],
+  "searched": {
+   "what": "We read printed catalogues, the ends of 29 Vatican books in about 155 images (nothing found), and looked through microfilms of books from Mosul and from St Mark's in Jerusalem, most of them whole.",
+   "level": "pages",
+   "sources": [
+    "research/sweep_2026-12-31_syriac/README.md"
+   ]
+  },
+  "blocked": "The British Library pages are not online, and most other collections were not seen."
+ },
+ {
+  "id": "coptic",
+  "name": "Coptic Egypt",
+  "lat": 27.2,
+  "lon": 31.0,
+  "radius_km": 450,
+  "spans": [
+   {
+    "from": 300,
+    "to": 599,
+    "status": "found",
+    "note": "The monastic letters of Pachomius use a letter code that scholars still argue about."
+   },
+   {
+    "from": 600,
+    "to": 999,
+    "status": "found",
+    "note": "Monks wrote names and prayers in the Greek number cipher and in invented alphabets on walls, pottery and papyrus."
+   },
+   {
+    "from": 1000,
+    "to": 1400,
+    "status": "found",
+    "note": "Scribes signed and prayed in cipher at the ends of church books."
+   },
+   {
+    "from": 1600,
+    "to": 1850,
+    "status": "found",
+    "note": "A few late church books still carry cipher notes, some in Arabic."
+   }
+  ],
+  "examples": [
+   {
+    "title": "Letter code of Pachomius",
+    "year": 340,
+    "date": "4th century",
+    "place": "Upper Egypt (Pbow)",
+    "lat": 26.15,
+    "lon": 32.5,
+    "state": "unread",
+    "page": null,
+    "catalogue_id": null,
+    "image": null,
+    "credit": null,
+    "what": "The oldest monastic letters with a letter code; there are proposed solutions, but we found none that is accepted.",
+    "source": "research/leads.json",
+    "lead_id": 12891
+   },
+   {
+    "title": "The monk Chael's name in three ciphers",
+    "year": 700,
+    "date": "undated",
+    "place": "Saqqara",
+    "lat": 29.871,
+    "lon": 31.216,
+    "state": "read before us",
+    "page": "saqqara331.html",
+    "catalogue_id": null,
+    "image": "saqqara331_cipher.jpg",
+    "credit": "J. E. Quibell, Excavations at Saqqara (1908-9, 1909-10) (1912), pl. VII, via the Internet Archive",
+    "what": "A monk wrote his name three times on a wall; the editors read the name, and the second alphabet was recovered here.",
+    "source": "targets/saqqara331/NOTES.md"
+   },
+   {
+    "title": "Prayer to the saints at Bawit",
+    "year": 700,
+    "date": "7th to 8th century",
+    "place": "Bawit",
+    "lat": 27.57,
+    "lon": 30.71,
+    "state": "read in part",
+    "page": "bawitxvii13.html",
+    "catalogue_id": null,
+    "image": "bawitxvii13_print.jpg",
+    "credit": "J. Clédat, Le monastère et la nécropole de Baouît (1904), p. 85, via the Internet Archive",
+    "what": "\"Apa Apollo, Apa Anoup, Apa Phib, all you saints, watch over me.\"",
+    "source": "targets/bawitxvii13/NOTES.md"
+   },
+   {
+    "title": "Remember the sinner Raphael",
+    "year": 1319,
+    "date": "1319",
+    "place": "Egypt",
+    "lat": 30.04,
+    "lon": 31.24,
+    "state": "read here",
+    "page": "bnfcopte70.html",
+    "catalogue_id": null,
+    "image": "bnfcopte70_note.jpg",
+    "credit": "Bibliothèque nationale de France, Copte 70, f. 334v, via Gallica",
+    "what": "A scribe asks God's reward for whoever remembers Raphael.",
+    "source": "targets/bnfcopte70/NOTES.md"
+   }
+  ],
+  "searched": {
+   "what": "We searched the text of about 1,000 books, about 83,000 papyri and 263 scribes' end notes, and looked at the ends of about 145 Paris books and at several hundred filmed Cairo books.",
+   "level": "pages",
+   "sources": [
+    "research/sweep_2026-12-27_coptic/README.md",
+    "research/sweep_2026-12-25_bnf_coptic/README.md",
+    "research/COVERAGE.md"
+   ]
+  },
+  "blocked": "No pictures of the Wadi el-Natrun books were found online, and the Hamuli books were seen mostly in small images."
+ },
+ {
+  "id": "nubia",
+  "name": "Christian Nubia",
+  "lat": 18.22,
+  "lon": 30.74,
+  "radius_km": 450,
+  "spans": [
+   {
+    "from": 600,
+    "to": 989,
+    "status": "barely",
+    "note": "Only a database of all known medieval Nubian texts was searched, and nothing certain was found for these centuries."
+   },
+   {
+    "from": 990,
+    "to": 1200,
+    "status": "found",
+    "note": "A series of secret numbers standing for holy names was written on walls and amulets as protection."
+   },
+   {
+    "from": 1201,
+    "to": 1500,
+    "status": "barely",
+    "note": "Only the text database was searched; some number names and one unpublished piece are not explained."
+   }
+  ],
+  "examples": [
+   {
+    "title": "The secret numbers of Old Dongola",
+    "year": 1113,
+    "date": "tomb of 1113; the oldest copy is of 992",
+    "place": "Old Dongola",
+    "lat": 18.22,
+    "lon": 30.74,
+    "state": "read in part",
+    "page": "nubiannames.html",
+    "catalogue_id": null,
+    "image": "nubiannames_page.jpg",
+    "credit": "E. A. W. Budge, Miscellaneous Coptic Texts, 1915, p. 520, via the Internet Archive",
+    "what": "Each number is the sum of the letters of a holy name; 11 of 24 have a name, eight of them read before us.",
+    "source": "targets/nubiannames/NOTES.md",
+    "lead_id": 12883
+   }
+  ],
+  "searched": {
+   "what": "We searched all 4,518 records of the Database of Medieval Nubian Texts. Most were seen as database records, not as pictures.",
+   "level": "catalogues",
+   "sources": [
+    "research/sweep_2026-12-27_coptic/README.md",
+    "targets/nubiannames/NOTES.md",
+    "research/COVERAGE.md"
+   ]
+  },
+  "blocked": "Several wall texts are unpublished."
+ },
+ {
+  "id": "ethiopia",
+  "name": "Ethiopia and Eritrea",
+  "lat": 12.0,
+  "lon": 38.5,
+  "radius_km": 500,
+  "spans": [
+   {
+    "from": 500,
+    "to": 1399,
+    "status": "barely",
+    "note": "Catalogue records were searched, but no sweep was aimed at this early period."
+   },
+   {
+    "from": 1400,
+    "to": 1599,
+    "status": "barely",
+    "note": "A backward note stands in a book of the 15th century, but the note is later and undated."
+   },
+   {
+    "from": 1600,
+    "to": 1900,
+    "status": "found",
+    "note": "Church scholars wrote prayers and remedies backwards, in numbers, in swapped letters or in the names of Hebrew letters."
+   }
+  ],
+  "examples": [
+   {
+    "title": "The traveller's backward prayer",
+    "year": 1650,
+    "date": "probably 17th century",
+    "place": "Ethiopia (now St Petersburg)",
+    "lat": 12.6,
+    "lon": 37.47,
+    "state": "read here",
+    "page": "ivef40.html",
+    "catalogue_id": null,
+    "image": "ivef40_print.png",
+    "credit": "B. A. Turaev, Zapiski Vostochnogo otdeleniya 13 (1901), p. 06, via the Institute of Oriental Manuscripts",
+    "what": "Read backwards, words once called meaningless name the nails of the Cross and the Trinity.",
+    "source": "targets/ivef40/NOTES.md"
+   },
+   {
+    "title": "Recipes spelled in Hebrew letter names",
+    "year": 1800,
+    "date": "17th century to 1877",
+    "place": "Ethiopia (now Paris)",
+    "lat": 12.6,
+    "lon": 37.47,
+    "state": "read in part",
+    "page": "ethiopien77.html",
+    "catalogue_id": null,
+    "image": "ethiopien77_recipes.jpg",
+    "credit": "Bibliothèque nationale de France, Éthiopien 77 f. 56v, via Gallica",
+    "what": "Five Amharic remedies have their instructions spelled in the names of Hebrew letters.",
+    "source": "targets/ethiopien77/NOTES.md"
+   },
+   {
+    "title": "Backward chant round the crosses",
+    "year": 1815,
+    "date": "1800 to 1830",
+    "place": "Ethiopia (now Princeton)",
+    "lat": 12.6,
+    "lon": 37.47,
+    "state": "read in part",
+    "page": "princeton56.html",
+    "catalogue_id": null,
+    "image": "princeton56_passage.jpg",
+    "credit": "Princeton University Library, Princeton Ethiopic MS 56, f. 22r-v",
+    "what": "A communion chant is written from right to left around a table of crosses.",
+    "source": "targets/princeton56/NOTES.md"
+   },
+   {
+    "title": "The letter from Enarya",
+    "year": 1839,
+    "date": "about 1839",
+    "place": "Limmu-Enarya",
+    "lat": 8.1,
+    "lon": 36.9,
+    "state": "unread",
+    "page": "enarya1840.html",
+    "catalogue_id": null,
+    "image": "enarya1840_facsimile.jpg",
+    "credit": "P. Bineteau, lithograph, 1842, Bulletin de la Société de Géographie.",
+    "what": "A painted scroll in unknown signs, said to be a letter; its signs do not behave like a letter in Oromo.",
+    "source": "targets/enarya1840/NOTES.md"
+   }
+  ],
+  "searched": {
+   "what": "We tested about 20,700 online records for backward and swapped words (only a minority carry any text), looked at about 2,300 images in a wide sample, and at the first and last leaves of 41 Paris books.",
+   "level": "pages",
+   "sources": [
+    "research/sweep_2026-12-29_ethiopic_deep/README.md",
+    "research/sweep_2026-12-29_ethiopic_wide/README.md",
+    "research/sweep_2026-12-27_ethiopic_numerals/README.md"
+   ]
+  },
+  "blocked": "The largest film collections bar automatic access, and nobody who reads Ge'ez has checked our readings."
+ },
+ {
+  "id": "armenia",
+  "name": "Armenia",
+  "lat": 40.2,
+  "lon": 44.5,
+  "radius_km": 350,
+  "spans": [
+   {
+    "from": 600,
+    "to": 699,
+    "status": "found",
+    "note": "An inscription at Avan swaps letters by their number value; it was read before us."
+   },
+   {
+    "from": 700,
+    "to": 999,
+    "status": "barely",
+    "note": "No dated example in our files for these centuries; only printed books were searched."
+   },
+   {
+    "from": 1000,
+    "to": 1499,
+    "status": "found",
+    "note": "Scribes and stone carvers hid names and prayers in number ciphers; most are read in print."
+   },
+   {
+    "from": 1500,
+    "to": 1820,
+    "status": "found",
+    "note": "Ciphers continue in church books and in books of alchemy."
+   }
+  ],
+  "examples": [
+   {
+    "title": "Deacon Ishkhan, receive this book",
+    "year": 1296,
+    "date": "1296",
+    "place": "Barbanj (now Yerevan)",
+    "lat": 40.192,
+    "lon": 44.521,
+    "state": "read in part",
+    "page": null,
+    "catalogue_id": null,
+    "image": null,
+    "credit": null,
+    "what": "The editor could not read it; the first line asks the deacon to remember the scribe, and the end of the second is open.",
+    "source": "research/leads.json",
+    "lead_id": 13173
+   },
+   {
+    "title": "This book is Saint Gregory's",
+    "year": 1295,
+    "date": "1295",
+    "place": "Daranaghi district (approximate)",
+    "lat": 39.6,
+    "lon": 39.0,
+    "state": "read in part",
+    "page": null,
+    "catalogue_id": null,
+    "image": null,
+    "credit": null,
+    "what": "A cipher at the end of a scribe's note; the last six letters are unread.",
+    "source": "research/leads.json",
+    "lead_id": 13174
+   },
+   {
+    "title": "Mixed signs on the Artsvanik cross-stone",
+    "year": 1000,
+    "date": "late 10th or early 11th century",
+    "place": "Artsvanik, Syunik",
+    "lat": 39.27,
+    "lon": 46.47,
+    "state": "unread",
+    "page": null,
+    "catalogue_id": 3774,
+    "image": null,
+    "credit": null,
+    "what": "One damaged row is unread; five other passages on the same stone have been read.",
+    "source": "catalogue.json"
+   },
+   {
+    "title": "Alchemical recipes in a secret alphabet",
+    "year": 1814,
+    "date": "1814",
+    "place": "Yerevan (where it is kept)",
+    "lat": 40.192,
+    "lon": 44.521,
+    "state": "read here",
+    "page": "sinaigr123.html",
+    "catalogue_id": null,
+    "image": null,
+    "credit": null,
+    "what": "A page of recipes treats sulphur and mercury; Mnatsakanyan introduced the book in 1974, and Abrahamyan printed a key that we have not seen.",
+    "source": "targets/matenadaran9758/NOTES.md"
+   }
+  ],
+  "searched": {
+   "what": "We searched the scanned text of more than twenty printed volumes of scribes' notes and catalogues by word, and read one chapter on ciphers. No manuscript was seen in that search.",
+   "level": "print only",
+   "sources": [
+    "research/sweep_2026-12-31_armenian/README.md"
+   ]
+  },
+  "blocked": "Pictures of the Matenadaran manuscripts are not open to us, and Abrahamyan's book of 1978 was not seen."
+ },
+ {
+  "id": "georgia",
+  "name": "Georgia",
+  "lat": 41.9,
+  "lon": 44.0,
+  "radius_km": 250,
+  "spans": [
+   {
+    "from": 940,
+    "to": 1199,
+    "status": "found",
+    "note": "Georgian scribes signed in several letter and number ciphers; every example we met was already read."
+   },
+   {
+    "from": 1200,
+    "to": 1549,
+    "status": "described",
+    "note": "A key to dotted figures survives from the 14th century; we noted no dated message from these years."
+   },
+   {
+    "from": 1550,
+    "to": 1864,
+    "status": "found",
+    "note": "Later books use ciphers too, one of them for a whole book of 1864; all were read before us."
+   }
+  ],
+  "examples": [
+   {
+    "title": "Note in the Jruchi Gospels",
+    "year": 940,
+    "date": "940",
+    "place": "Georgia",
+    "lat": 41.72,
+    "lon": 44.78,
+    "state": "read before us",
+    "page": null,
+    "catalogue_id": null,
+    "image": null,
+    "credit": null,
+    "what": "A scribe's note in cipher, read by Shanidze.",
+    "source": "research/sweep_2026-12-31_georgian/README.md"
+   },
+   {
+    "title": "Mikael Modrekili's hymn book (S-425)",
+    "year": 983,
+    "date": "978 to 988",
+    "place": "Georgia (now Tbilisi)",
+    "lat": 41.72,
+    "lon": 44.78,
+    "state": "read before us",
+    "page": null,
+    "catalogue_id": null,
+    "image": null,
+    "credit": null,
+    "what": "A famous hymn book with cipher notes that are read in print.",
+    "source": "research/sweep_2026-12-31_georgian/README.md"
+   },
+   {
+    "title": "Cipher of 1575 (Q-657)",
+    "year": 1575,
+    "date": "1575",
+    "place": "Georgia (now Tbilisi)",
+    "lat": 41.72,
+    "lon": 44.78,
+    "state": "read before us",
+    "page": null,
+    "catalogue_id": null,
+    "image": null,
+    "credit": null,
+    "what": "The oldest example of reversed writing that the handbook gives.",
+    "source": "research/sweep_2026-12-31_georgian/README.md"
+   }
+  ],
+  "searched": {
+   "what": "We used a printed handbook of 1997 that gives the tables of all five systems, and looked at every image of two Georgian books in the Vatican, where no cipher was found.",
+   "level": "print only",
+   "sources": [
+    "research/sweep_2026-12-31_georgian/README.md"
+   ]
+  },
+  "blocked": "The main study (Atanelishvili, 1982) was not seen, and the national library bars our tools."
+ },
+ {
+  "id": "byzantium",
+  "name": "Byzantium and Greek monasteries",
+  "lat": 39.5,
+  "lon": 26.0,
+  "radius_km": 900,
+  "spans": [
+   {
+    "from": 600,
+    "to": 999,
+    "status": "barely",
+    "note": "End pages of 56 entries for early Paris books were looked at without a certain cipher; other sources were not searched century by century."
+   },
+   {
+    "from": 1000,
+    "to": 1453,
+    "status": "found",
+    "note": "Greek scribes commonly hid prayers and names with a number cipher, and sometimes with invented signs."
+   },
+   {
+    "from": 1454,
+    "to": 1650,
+    "status": "found",
+    "note": "The habit continued among Greek scribes after the fall of Constantinople."
+   }
+  ],
+  "examples": [
+   {
+    "title": "A prayer in cipher, three times over",
+    "year": 1100,
+    "date": "undated note in a book of the 10th to 11th century",
+    "place": "Greek book, place unknown (now Paris)",
+    "lat": 41.01,
+    "lon": 28.98,
+    "state": "read in part",
+    "page": "coislin126.html",
+    "catalogue_id": null,
+    "image": "coislin126_signs.jpg",
+    "credit": "Bibliothèque nationale de France, Coislin 126 f. 86r, via Gallica",
+    "what": "\"We have you, Mother of God, as our hope and protection\", in plain letters, in number cipher and in invented signs.",
+    "source": "targets/coislin126/NOTES.md"
+   },
+   {
+    "title": "This book has forty-five homilies",
+    "year": 1300,
+    "date": "about 1300 or later",
+    "place": "Greek book, place unknown (now Oxford)",
+    "lat": 41.01,
+    "lon": 28.98,
+    "state": "read here",
+    "page": "barocci233.html",
+    "catalogue_id": null,
+    "image": "barocci233_note.jpg",
+    "credit": "Oxford, Bodleian Libraries, MS. Barocci 233, f. 379v, via Digital Bodleian (CC BY-NC 4.0)",
+    "what": "A prayer and a count of the sermons in the book, which is correct.",
+    "source": "targets/barocci233/NOTES.md"
+   },
+   {
+    "title": "From two to three: a note under Aristotle",
+    "year": 1350,
+    "date": "14th century",
+    "place": "Greek book, place unknown",
+    "lat": 41.01,
+    "lon": 28.98,
+    "state": "read here",
+    "page": "palgr385.html",
+    "catalogue_id": null,
+    "image": null,
+    "credit": null,
+    "what": "A reader hid a thought about the numbers two and three in private signs.",
+    "source": "targets/palgr385/NOTES.md"
+   },
+   {
+    "title": "Cipher in Vatican Greek 925",
+    "year": 1450,
+    "date": "about 1450",
+    "place": "Greek book, place unknown (now Vatican)",
+    "lat": 41.01,
+    "lon": 28.98,
+    "state": "unread",
+    "page": null,
+    "catalogue_id": 12806,
+    "image": null,
+    "credit": null,
+    "what": "One cipher-like word of eight letters that the library's cataloguer could not explain.",
+    "source": "catalogue.json"
+   }
+  ],
+  "searched": {
+   "what": "For the Paris Greek books we searched 4,428 descriptions and looked at the first and last images of 258 volumes, then 69 early ones. Samples from the Vatican, Oxford, Munich and Sinai were also seen.",
+   "level": "outer leaves",
+   "sources": [
+    "research/sweep_2026-12-25_bnf_greek/README.md",
+    "research/sweep_2026-12-27_bnf_greek_early/README.md",
+    "research/COVERAGE.md"
+   ]
+  },
+  "blocked": "The inside pages of most books were not seen."
+ },
+ {
+  "id": "arabic",
+  "name": "Early Islamic and Mamluk Egypt, Syria and Iraq",
+  "lat": 32.5,
+  "lon": 36.5,
+  "radius_km": 800,
+  "spans": [
+   {
+    "from": 640,
+    "to": 849,
+    "status": "barely",
+    "note": "Screened only through Arabic papyri in Vienna and large picture scans; this does not prove there is none."
+   },
+   {
+    "from": 850,
+    "to": 1199,
+    "status": "described",
+    "note": "Al-Kindi, about 850, and later authors explained how to break ciphers; no surviving text is shown here for this period, which does not mean that none exists."
+   },
+   {
+    "from": 1200,
+    "to": 1517,
+    "status": "found",
+    "note": "Secretaries, alchemists and copyists used invented alphabets; the richest source is a cipher book of the 14th century."
+   }
+  ],
+  "examples": [
+   {
+    "title": "A cipher expert's casebook, very probably Ibn al-Durayhim's",
+    "year": 1350,
+    "date": "about 1330 to 1361, copy of the 15th century",
+    "place": "Damascus and Cairo",
+    "lat": 33.51,
+    "lon": 36.31,
+    "state": "read in part",
+    "page": "ljs51corpus.html",
+    "catalogue_id": null,
+    "image": "ljs51corpus_trees.jpg",
+    "credit": "University of Pennsylvania, Kislak Center, LJS 51, f. 63v, via OPenn (image 0084_0131)",
+    "what": "A cipher expert's record of the secret letters he exchanged, most of them followed by their solution.",
+    "source": "targets/ljs51corpus/NOTES.md"
+   },
+   {
+    "title": "Ibn al-Qabaqibi's cipher verses",
+    "year": 1350,
+    "date": "about 1330 to 1370",
+    "place": "Syria",
+    "lat": 33.51,
+    "lon": 36.31,
+    "state": "read here",
+    "page": "qaysarani1350.html",
+    "catalogue_id": null,
+    "image": "qaysarani1350_cipher.jpg",
+    "credit": "University of Pennsylvania, Kislak Center, LJS 51, f. 106v, via OPenn (image 0084_0217)",
+    "what": "Two love verses about a sleepless night, whose solution was lost with the end of the manuscript.",
+    "source": "targets/qaysarani1350/NOTES.md"
+   },
+   {
+    "title": "Secret signs in a book of alchemy (LJS 455)",
+    "year": 1400,
+    "date": "about 1400",
+    "place": "Egypt, probably",
+    "lat": 30.04,
+    "lon": 31.24,
+    "state": "unread",
+    "page": "ljs455.html",
+    "catalogue_id": 12202,
+    "image": "ljs455_lead.jpg",
+    "credit": "University of Pennsylvania, Kislak Center, LJS 455 f. 60v, lines 19–21, via OPenn (public domain)",
+    "what": "Several recipes contain a passage in invented signs that nobody has read.",
+    "source": "targets/ljs455/NOTES.md"
+   },
+   {
+    "title": "Two lines of signs on a title page",
+    "year": 1217,
+    "date": "1217",
+    "place": "place unknown (now Berlin)",
+    "lat": 33.51,
+    "lon": 36.31,
+    "state": "unread",
+    "page": null,
+    "catalogue_id": 2886,
+    "image": null,
+    "credit": null,
+    "what": "A scribe put two lines of cipher signs on a book about reading the Quran; no reading is printed.",
+    "source": "catalogue.json"
+   }
+  ],
+  "searched": {
+   "what": "Image models looked at 1,459,534 pictures from 7,127 Arabic volumes in Paris, and 6,131 Arabic papyri in Vienna were screened. The models can miss ciphers made of ordinary letters.",
+   "level": "pages",
+   "sources": [
+    "research/arabic_pages_visual/README.md",
+    "research/sweep_2026-12-18_onb_arabic_papyri/README.md",
+    "research/sweep_2026-11-27_muslimheritage_cryptology/README.md"
+   ]
+  },
+  "blocked": "Cairo and most Istanbul manuscripts are not open online, and few readings were checked by an Arabic reader."
+ },
+ {
+  "id": "yemen",
+  "name": "Yemen",
+  "lat": 15.35,
+  "lon": 44.2,
+  "radius_km": 350,
+  "spans": [
+   {
+    "from": 900,
+    "to": 1579,
+    "status": "not_searched",
+    "note": "We ran no search aimed at Yemen in these centuries."
+   },
+   {
+    "from": 1580,
+    "to": 1890,
+    "status": "found",
+    "note": "Tayyibi Ismaili scholars used a secret script for names and doctrine; the known alphabet was read by scholars, but some passages are unread."
+   },
+   {
+    "from": 1891,
+    "to": 1902,
+    "status": "found",
+    "note": "Ottoman palace and army telegrams to Yemen were sent in number codes."
+   }
+  ],
+  "examples": [
+   {
+    "title": "Scribe's note in the Tayyibi secret script",
+    "year": 1580,
+    "date": "1580",
+    "place": "place not stated (now London)",
+    "lat": 15.35,
+    "lon": 44.2,
+    "state": "read before us",
+    "page": null,
+    "catalogue_id": null,
+    "image": null,
+    "credit": null,
+    "what": "A scribe's closing note in the community's secret script, read by François de Blois.",
+    "source": "research/sweep_2026-11-15_arabic/part_D.md"
+   },
+   {
+    "title": "Abdullah Pasha from Zebid",
+    "year": 1898,
+    "date": "18 December 1898",
+    "place": "Zabid",
+    "lat": 14.2,
+    "lon": 43.32,
+    "state": "read in part",
+    "page": "zebid1898.html",
+    "catalogue_id": null,
+    "image": null,
+    "credit": null,
+    "what": "A marshal warns that a campaign against a rebel would be doubtful and costly.",
+    "source": "targets/zebid1898/NOTES.md"
+   },
+   {
+    "title": "Palace telegrams to Yemen",
+    "year": 1899,
+    "date": "1898 to 1901",
+    "place": "Sanaa (sent from Istanbul)",
+    "lat": 15.35,
+    "lon": 44.2,
+    "state": "read in part",
+    "page": "hpbk1896.html",
+    "catalogue_id": null,
+    "image": null,
+    "credit": null,
+    "what": "Orders from the sultan's palace in numbers, about two thirds of the words sure.",
+    "source": "targets/hpbk1896/NOTES.md"
+   },
+   {
+    "title": "Passages in a Tayyibi treatise on the heavens",
+    "year": 1890,
+    "date": "late 19th century",
+    "place": "Indian copy of the Yemeni tradition; exact place unknown",
+    "lat": 15.35,
+    "lon": 44.2,
+    "state": "unread",
+    "page": null,
+    "catalogue_id": 2897,
+    "image": null,
+    "credit": null,
+    "what": "Parts of the treatise are in the secret alphabet; we know it only from the catalogue.",
+    "source": "catalogue.json"
+   }
+  ],
+  "searched": {
+   "what": "We read catalogues of Ismaili manuscripts and made single searches for ciphers of the Zaydi imams, which found nothing. No Ismaili manuscript page was seen.",
+   "level": "catalogues",
+   "sources": [
+    "research/sweep_2026-11-15_arabic/part_D.md"
+   ]
+  },
+  "blocked": "The Ismaili manuscripts are not online, and the Ottoman archive needs a login."
+ },
+ {
+  "id": "persia",
+  "name": "Persia and Iran",
+  "lat": 34.0,
+  "lon": 52.0,
+  "radius_km": 800,
+  "spans": [
+   {
+    "from": 900,
+    "to": 1499,
+    "status": "barely",
+    "note": "One web search for court ciphers found nothing, and general catalogues cover the period; no sweep was aimed at it."
+   },
+   {
+    "from": 1500,
+    "to": 1799,
+    "status": "found",
+    "note": "Books of magic and recipes hide words in secret alphabets or digits, mostly with a key in the book."
+   },
+   {
+    "from": 1800,
+    "to": 1921,
+    "status": "found",
+    "note": "Letters, religious books and embassy telegrams of the 19th and early 20th centuries use ciphers."
+   }
+  ],
+  "examples": [
+   {
+    "title": "Secrets for Qasim",
+    "year": 1808,
+    "date": "book of 1501-2; copy of 1808 or about 1834",
+    "place": "place of copying not stated (now Paris)",
+    "lat": 34.64,
+    "lon": 50.88,
+    "state": "read before us",
+    "page": "bulacpers110.html",
+    "catalogue_id": null,
+    "image": "bulacpers110_words.jpg",
+    "credit": "Paris, BULAC, MS.PERS.110, image n144, via the Internet Archive",
+    "what": "A preacher's book of tricks hides its ingredients in a secret alphabet, with the key on its last pages.",
+    "source": "targets/bulacpers110/NOTES.md"
+   },
+   {
+    "title": "Letter in cipher from Tehran to Bushire",
+    "year": 1807,
+    "date": "21 December 1807",
+    "place": "Tehran",
+    "lat": 35.69,
+    "lon": 51.39,
+    "state": "read before us",
+    "page": null,
+    "catalogue_id": null,
+    "image": null,
+    "credit": null,
+    "what": "A letter about a French mission, known to us only from the catalogue entry for its English translation; whether the cipher original survives in the file is not known.",
+    "source": "research/leads.json",
+    "lead_id": 11390
+   },
+   {
+    "title": "Persian envoy in Berlin",
+    "year": 1918,
+    "date": "4 February 1916 and 9 June 1918",
+    "place": "Berlin, to Tehran by way of Bucharest (1916) and to Petrograd (1918)",
+    "lat": 52.52,
+    "lon": 13.4,
+    "state": "read in part",
+    "page": "nawab10796.html",
+    "catalogue_id": null,
+    "image": null,
+    "credit": null,
+    "what": "Persia's minister in Berlin tells Tehran in 1916 that Germany is calm, and in 1918 explains his government's caution with a Soviet envoy.",
+    "source": "targets/nawab10796/NOTES.md"
+   },
+   {
+    "title": "Subh-i Azal's numbers",
+    "year": 1885,
+    "date": "about 1885",
+    "place": "Famagusta, Cyprus (exile)",
+    "lat": 35.12,
+    "lon": 33.94,
+    "state": "read here",
+    "page": "azal1885.html",
+    "catalogue_id": null,
+    "image": "azal1885_lead.jpg",
+    "credit": "E. G. Browne, Journal of the Royal Asiatic Society 1892, p. 493, via the Internet Archive.",
+    "what": "A religious leader closed his books with digits that he would not explain to a visitor.",
+    "source": "targets/azal1885/NOTES.md"
+   }
+  ],
+  "searched": {
+   "what": "We searched the big printed catalogues of Persian manuscripts in London, Oxford and India by word, and the online Gulf records of the British Library.",
+   "level": "catalogues",
+   "sources": [
+    "research/sweep_2026-12-20_arabic_swarm/README.md",
+    "research/sweep_2026-11_arabic/README.md"
+   ]
+  },
+  "blocked": "The Parliament library in Tehran could not be reached, and Iranian archives were not searched."
+ },
+ {
+  "id": "ottoman",
+  "name": "Ottoman Turkey",
+  "lat": 39.5,
+  "lon": 32.0,
+  "radius_km": 700,
+  "spans": [
+   {
+    "from": 1300,
+    "to": 1499,
+    "status": "barely",
+    "note": "Library records in Istanbul up to 1498 were searched and a small number of books opened, with no cipher found."
+   },
+   {
+    "from": 1500,
+    "to": 1799,
+    "status": "found",
+    "note": "An alchemical book of 1562 hides substances in digits; the great state archive was never searched."
+   },
+   {
+    "from": 1800,
+    "to": 1922,
+    "status": "found",
+    "note": "Notes and telegrams in secret signs and number codes survive up to the last Ottoman years."
+   }
+  ],
+  "examples": [
+   {
+    "title": "Al-Jildaki's substances in numerals",
+    "year": 1562,
+    "date": "1562",
+    "place": "Aleppo",
+    "lat": 36.2,
+    "lon": 37.16,
+    "state": "read here",
+    "page": "ljs441.html",
+    "catalogue_id": null,
+    "image": "ljs441_lead.jpg",
+    "credit": "University of Pennsylvania, Kislak Center, LJS 441, f. 33r, via OPenn",
+    "what": "A book of alchemy written in Ottoman Aleppo turns the names of its ingredients into digits.",
+    "source": "targets/ljs441/NOTES.md"
+   },
+   {
+    "title": "A Persian scroll in the palace",
+    "year": 1700,
+    "date": "undated; the year is only for sorting",
+    "place": "Istanbul, Topkapi Palace",
+    "lat": 41.013,
+    "lon": 28.984,
+    "state": "read in part",
+    "page": "ors1964.html",
+    "catalogue_id": null,
+    "image": "ors1964_lead.jpg",
+    "credit": "H. Örs, Belleten 28/109 (1964), plate 2, via DergiPark (CC BY-NC 4.0)",
+    "what": "Praise and prayer for a sultan; Hayrullah Örs broke the cipher and printed the key in 1964.",
+    "source": "targets/ors1964/NOTES.md"
+   },
+   {
+    "title": "Turkish embassy in Moscow to Ankara",
+    "year": 1922,
+    "date": "November to December 1922",
+    "place": "Moscow, to Ankara",
+    "lat": 39.93,
+    "lon": 32.86,
+    "state": "read in part",
+    "page": "aziz1922.html",
+    "catalogue_id": null,
+    "image": "aziz1922_lead.jpg",
+    "credit": "National Archives (US), RG 59, 861.9111, M316 roll 171 frame 0840, via the NARA catalogue",
+    "what": "Four radio messages speak of Russian arms, a Kurdish government and a disarmament conference.",
+    "source": "targets/aziz1922/NOTES.md"
+   }
+  ],
+  "searched": {
+   "what": "We searched 10,906 records of the Turkish manuscripts portal for books up to 1498 and opened only a small number. The catalogue of the Ottoman state archive has never been searched here.",
+   "level": "catalogues",
+   "sources": [
+    "research/sweep_2026-11-25_yek_massive/README.md",
+    "research/COVERAGE.md",
+    "research/sweep_2026-12-20_arabic_swarm/README.md"
+   ]
+  },
+  "blocked": "The state archive sits behind a login with a small sum to solve, and we could not sign in."
+ },
+ {
+  "id": "maghreb",
+  "name": "North Africa and the Maghreb",
+  "lat": 33.0,
+  "lon": 2.0,
+  "radius_km": 1000,
+  "spans": [
+   {
+    "from": 700,
+    "to": 1477,
+    "status": "barely",
+    "note": "Only general catalogues and the Paris picture scan reach this period; no sweep was aimed at it."
+   },
+   {
+    "from": 1478,
+    "to": 1599,
+    "status": "barely",
+    "note": "A Moroccan scribe of 1478 signed in a tangled way that may not be a cipher."
+   },
+   {
+    "from": 1600,
+    "to": 1799,
+    "status": "found",
+    "note": "A magic book, a graffito and reports use secret alphabets, and a key of the Saadian court is known."
+   },
+   {
+    "from": 1800,
+    "to": 1900,
+    "status": "found",
+    "note": "Two coded expressions survive in a letter from Kabylia, and the Moroccan court had a number code."
+   }
+  ],
+  "examples": [
+   {
+    "title": "Hidden words in a western magic book",
+    "year": 1650,
+    "date": "17th century",
+    "place": "western Arabic, probably of Morisco origin; place unknown",
+    "lat": 34.03,
+    "lon": -5.0,
+    "state": "read in part",
+    "page": "arabe1224.html",
+    "catalogue_id": null,
+    "image": "arabe1224_lead.jpg",
+    "credit": "Bibliothèque nationale de France, Arabe 1224 f. 215v, via Gallica (btv1b110011247, view 223, right page)",
+    "what": "Ingredients, victims and treasure places are hidden in invented signs in a pocket book.",
+    "source": "targets/arabe1224/NOTES.md"
+   },
+   {
+    "title": "Graffito on the amphitheatre of El Djem",
+    "year": 1757,
+    "date": "about 1756 to 1759",
+    "place": "El Djem",
+    "lat": 35.296,
+    "lon": 10.707,
+    "state": "unread",
+    "page": null,
+    "catalogue_id": null,
+    "image": null,
+    "credit": null,
+    "what": "Twenty signs in a western number cipher, left unread by the authors who printed it in 1856.",
+    "source": "research/leads.json",
+    "lead_id": 11389
+   },
+   {
+    "title": "A spy's report at Algiers",
+    "year": 1775,
+    "date": "1775",
+    "place": "Algiers",
+    "lat": 36.77,
+    "lon": 3.06,
+    "state": "read before us",
+    "page": null,
+    "catalogue_id": null,
+    "image": null,
+    "credit": null,
+    "what": "A report on the Spanish land and sea forces in a secret alphabet; the original is lost to us, but its key was printed.",
+    "source": "research/leads.json",
+    "lead_id": 11395
+   },
+   {
+    "title": "Two coded expressions in a Kabyle letter",
+    "year": 1850,
+    "date": "mid-19th century",
+    "place": "Kabylia, Algeria",
+    "lat": 36.72,
+    "lon": 4.05,
+    "state": "unread",
+    "page": null,
+    "catalogue_id": 3705,
+    "image": null,
+    "credit": null,
+    "what": "The writer put numbers into a readable letter, perhaps to hide a remedy or a purchase.",
+    "source": "catalogue.json"
+   }
+  ],
+  "searched": {
+   "what": "We searched 20 volumes of sources on Morocco, 107 volumes of the Revue africaine and the runs of other journals by word.",
+   "level": "print only",
+   "sources": [
+    "research/sweep_2026-12-20_arabic_swarm/README.md",
+    "research/sweep_2026-12-06_arabic_correspondence/morocco_followup.md"
+   ]
+  },
+  "blocked": "The Moroccan archives were not searched, and Tazi's study of the court ciphers was not opened."
+ },
+ {
+  "id": "andalus",
+  "name": "al-Andalus and the Moriscos",
+  "lat": 37.18,
+  "lon": -3.6,
+  "radius_km": 350,
+  "spans": [
+   {
+    "from": 711,
+    "to": 1099,
+    "status": "not_searched",
+    "note": "We ran no search aimed at these centuries."
+   },
+   {
+    "from": 1100,
+    "to": 1499,
+    "status": "found",
+    "note": "One letter of 1139 hides three words, and a book of 1394, perhaps from Andalusia, has a whole chapter in signs."
+   },
+   {
+    "from": 1500,
+    "to": 1614,
+    "status": "found",
+    "note": "The lead books of Granada include one in unread signs."
+   }
+  ],
+  "examples": [
+   {
+    "title": "The Secret of Secrets in cipher",
+    "year": 1394,
+    "date": "1394",
+    "place": "perhaps Andalusia",
+    "lat": 37.18,
+    "lon": -3.6,
+    "state": "read here",
+    "page": "ljs456.html",
+    "catalogue_id": null,
+    "image": "ljs456_lead.jpg",
+    "credit": "University of Pennsylvania, Kislak Center, LJS 456, p. 199, via OPenn",
+    "what": "Seven pages on alchemy, talismans and poison are written in 29 invented signs.",
+    "source": "targets/ljs456/NOTES.md"
+   },
+   {
+    "title": "Letter to Halfon ben Netanel with three coded words",
+    "year": 1139,
+    "date": "1139",
+    "place": "al-Andalus; town not checked",
+    "lat": 37.88,
+    "lon": -4.78,
+    "state": "read in part",
+    "page": null,
+    "catalogue_id": null,
+    "image": null,
+    "credit": null,
+    "what": "Three words are hidden in a number code, and scholars disagree about two of them.",
+    "source": "research/leads.json",
+    "lead_id": 2885
+   },
+   {
+    "title": "The Mute Book of the Sacromonte",
+    "year": 1597,
+    "date": "1597",
+    "place": "Granada, Sacromonte",
+    "lat": 37.182,
+    "lon": -3.583,
+    "state": "unread",
+    "page": null,
+    "catalogue_id": 2941,
+    "image": null,
+    "credit": null,
+    "what": "One of the forged lead books of Granada, in signs that are still unread in our files.",
+    "source": "targets/sacromonte17/NOTES.md"
+   }
+  ],
+  "searched": {
+   "what": "We searched 663 catalogue records of Arabic manuscripts in Madrid and looked at the first image of 74 items in Lisbon, all in clear. Studies of more than 200 Arabic letters in Barcelona describe none in cipher.",
+   "level": "catalogues",
+   "sources": [
+    "research/sweep_2026-11-16_arabic_2/README.md",
+    "research/sweep_2026-11-16_arabic_2/part_A.md",
+    "research/sweep_2026-11_arabic/README.md"
+   ]
+  },
+  "blocked": "Only printed catalogues of the Escorial library were searched, not its manuscripts, and the Spanish archive portals block our tools."
+ },
+ {
+  "id": "west-africa",
+  "name": "West Africa",
+  "lat": 13.5,
+  "lon": -3.0,
+  "radius_km": 1400,
+  "spans": [
+   {
+    "from": 1300,
+    "to": 1599,
+    "status": "barely",
+    "note": "Only a database that mostly holds later manuscripts was searched."
+   },
+   {
+    "from": 1600,
+    "to": 1959,
+    "status": "described",
+    "note": "Timbuktu catalogues list works on secret writing and magic; we know of no confirmed secret message."
+   }
+  ],
+  "examples": [
+   {
+    "title": "Verse that \"may contain coded esoteric messages\"",
+    "year": 1950,
+    "date": "undated; the year is only for sorting",
+    "place": "Kano, Nigeria",
+    "lat": 12.0,
+    "lon": 8.52,
+    "state": "unread",
+    "page": null,
+    "catalogue_id": null,
+    "image": null,
+    "credit": null,
+    "what": "A cataloguer's remark only; nobody here has seen the page, and it may not be a cipher.",
+    "source": "research/leads.json",
+    "lead_id": 11393
+   }
+  ],
+  "searched": {
+   "what": "We searched 76,174 records of the West African Arabic Manuscript Database with 33 words and found one weak lead. Nsibidi, Vai and Bamum are scripts, not ciphers, and are left out.",
+   "level": "catalogues",
+   "sources": [
+    "research/sweep_2026-12-20_arabic_swarm/README.md",
+    "research/sweep_2026-11-24_arabic_treatises/README.md",
+    "research/sweep_2026-11-14_africa_north_east_literature/README.md"
+   ]
+  },
+  "blocked": "Most manuscripts are described in a few words and their pages were not seen."
+ },
+ {
+  "id": "east-africa",
+  "name": "East Africa, Swahili coast and Comoros",
+  "lat": -8.0,
+  "lon": 41.5,
+  "radius_km": 1000,
+  "spans": [
+   {
+    "from": 1000,
+    "to": 1699,
+    "status": "not_searched",
+    "note": "We ran no search aimed at these centuries."
+   },
+   {
+    "from": 1700,
+    "to": 1841,
+    "status": "described",
+    "note": "A Paris manuscript from Zanzibar collects about 45 secret alphabets, but no message written in them."
+   },
+   {
+    "from": 1842,
+    "to": 1842,
+    "status": "found",
+    "note": "A copyist signed a book in 14 invented signs, probably in Madagascar or the Comoros."
+   },
+   {
+    "from": 1843,
+    "to": 1900,
+    "status": "barely",
+    "note": "One search for ciphers in the letters of the Zanzibar sultans found nothing; the archives there were not tried."
+   }
+  ],
+  "examples": [
+   {
+    "title": "A copyist's name in 14 signs",
+    "year": 1842,
+    "date": "August to September 1842",
+    "place": "probably Madagascar or the Comoros",
+    "lat": -12.2,
+    "lon": 44.3,
+    "state": "unread",
+    "page": "arabic-pages/index.html",
+    "catalogue_id": 13167,
+    "image": "arabic-pages/img/4940.webp",
+    "credit": "Bibliothèque nationale de France, Arabe 4940, via Gallica",
+    "what": "The first signs may say \"Abd al-Rahman son of\"; nothing outside the line confirms it.",
+    "source": "catalogue.json"
+   }
+  ],
+  "searched": {
+   "what": "We looked at the Arabic books in Paris picture by picture, found two books linked to this coast, and made one search for the Zanzibar sultans' letters.",
+   "level": "pages",
+   "sources": [
+    "research/sweep_2026-11-30_bnf_oriental/README.md",
+    "research/arabic_pages_visual/README.md"
+   ]
+  },
+  "blocked": "The Zanzibar archives were not searched."
+ },
+ {
+  "id": "southern-africa",
+  "name": "Southern and Central Africa",
+  "lat": -22.0,
+  "lon": 25.0,
+  "radius_km": 1600,
+  "spans": [
+   {
+    "from": 1000,
+    "to": 1799,
+    "status": "not_searched",
+    "note": "We ran no search for local secret writing in these regions."
+   },
+   {
+    "from": 1800,
+    "to": 1945,
+    "status": "found",
+    "note": "Only European and colonial ciphers were searched and found; this says nothing about African traditions."
+   }
+  ],
+  "examples": [
+   {
+    "title": "Telegrams of the Boer War",
+    "year": 1901,
+    "date": "December 1900 to January 1902, years uncertain",
+    "place": "Carnarvon and Edenburg, South Africa",
+    "lat": -29.74,
+    "lon": 25.93,
+    "state": "read in part",
+    "page": "boercolumns1901.html",
+    "catalogue_id": null,
+    "image": null,
+    "credit": null,
+    "what": "British officers with columns in the field hid place names and other telling words with a key-word alphabet.",
+    "source": "targets/carnarvon1901/NOTES.md"
+   },
+   {
+    "title": "Lourenço Marques telegraph service",
+    "year": 1917,
+    "date": "18 January 1917",
+    "place": "Maputo",
+    "lat": -25.97,
+    "lon": 32.57,
+    "state": "read here",
+    "page": "lmarques1917.html",
+    "catalogue_id": null,
+    "image": null,
+    "credit": null,
+    "what": "A Portuguese office asks for an urgent reply before its reorganisation is published.",
+    "source": "targets/lmarques1917/NOTES.md"
+   },
+   {
+    "title": "Portuguese consul in Cape Town",
+    "year": 1904,
+    "date": "1904",
+    "place": "Cape Town",
+    "lat": -33.92,
+    "lon": 18.42,
+    "state": "unread",
+    "page": null,
+    "catalogue_id": 404,
+    "image": null,
+    "credit": null,
+    "what": "A cipher telegram to Lisbon, known only from the archive catalogue.",
+    "source": "catalogue.json"
+   }
+  ],
+  "searched": {
+   "what": "We searched the British National Archives catalogue, which returned 1,932 records, and searched 216 printed texts by word. We also searched the online catalogues of the universities of Cape Town and Pretoria and found no cipher. No page in an African archive was seen.",
+   "level": "catalogues",
+   "sources": [
+    "research/sweep_2026-11-14_africa_british_southafrica/README.md",
+    "research/sweep_2026-11-14_africa_portugal/README.md"
+   ]
+  },
+  "blocked": "The national archives of South Africa and two other large collections there did not answer our tools."
+ },
+ {
+  "id": "sudan",
+  "name": "Sudan and the Mahdist period",
+  "lat": 15.6,
+  "lon": 32.5,
+  "radius_km": 600,
+  "spans": [
+   {
+    "from": 1500,
+    "to": 1883,
+    "status": "not_searched",
+    "note": "We ran no search aimed at these centuries after Christian Nubia."
+   },
+   {
+    "from": 1884,
+    "to": 1885,
+    "status": "found",
+    "note": "Gordon and the British exchanged number ciphers during the siege of Khartoum."
+   },
+   {
+    "from": 1886,
+    "to": 1898,
+    "status": "barely",
+    "note": "We met no cipher of the Mahdist state, but the main Sudanese sources were not open to us."
+   },
+   {
+    "from": 1899,
+    "to": 1914,
+    "status": "found",
+    "note": "Telegrams of the British-run government carry short cipher groups."
+   }
+  ],
+  "examples": [
+   {
+    "title": "Gordon to the governor of Dongola",
+    "year": 1884,
+    "date": "1884",
+    "place": "Khartoum",
+    "lat": 15.6,
+    "lon": 32.53,
+    "state": "read in part",
+    "page": "gordonmudir1884.html",
+    "catalogue_id": 2939,
+    "image": "gordonmudir1884_leaf.jpg",
+    "credit": "Durham University Library, Archives and Special Collections, Sudan Archive, Wingate Papers SAD.250/1/550, upper part, via Durham IIIF (n2t.durham.ac.uk/ark:/32150/t2mqj72p714z)",
+    "what": "A note from the siege; the letter key was recovered with a French translation printed in 1884.",
+    "source": "targets/gordonmudir1884/NOTES.md"
+   },
+   {
+    "title": "Khartoum telegram 672",
+    "year": 1914,
+    "date": "February 1914",
+    "place": "Khartoum",
+    "lat": 15.6,
+    "lon": 32.53,
+    "state": "unread",
+    "page": "sudan1914.html",
+    "catalogue_id": 2909,
+    "image": "sudan1914_groups.jpg",
+    "credit": "Durham University Library, Abbas Hilmi II papers, HIL/65/1122, frame 310, via Durham IIIF (Mohamed Ali Foundation and Durham University Library, CC BY-NC-ND 4.0)",
+    "what": "The key to the five cipher groups was found and they seem to say \"Howell's re-examination. Stop.\"; two code words are unknown, so we do not count the message as read.",
+    "source": "targets/sudan1914/NOTES.md"
+   },
+   {
+    "title": "The Sirdar to Cairo",
+    "year": 1909,
+    "date": "9 January 1909",
+    "place": "Khartoum",
+    "lat": 15.6,
+    "lon": 32.53,
+    "state": "read in part",
+    "page": null,
+    "catalogue_id": 2907,
+    "image": null,
+    "credit": null,
+    "what": "A telegram that ends in eight groups of five letters, which probably say \"kindly wire me any remarks you may have to make\"; five of the ten words are sure.",
+    "source": "catalogue.json"
+   }
+  ],
+  "searched": {
+   "what": "We looked at all 546 pictures of two files of telegrams in Durham, and searched books and the web for ciphers of the Mahdist state.",
+   "level": "pages",
+   "sources": [
+    "research/COVERAGE.md",
+    "research/sweep_2026-11-14_africa_north_east_literature/README.md"
+   ]
+  },
+  "blocked": "The Sudan Memory website was blocked, and Sudanese archives were not searched."
+ }
+]

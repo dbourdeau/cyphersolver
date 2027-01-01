@@ -1,0 +1,318 @@
+[
+ {
+  "culture": "india_ancient",
+  "where": "span",
+  "match": "Yashodhara's commentary on the Kamasutra explains letter-swapping alphabets, with a worked example but no message; the dates of this span are rough and the repo does not fix them.",
+  "field": "note",
+  "fix": "Yashodhara's commentary on the Kamasutra gives rules for secret alphabets, but no message written in them has been found; the dates of this span are rough.",
+  "why": "research/sweep_2026-12-02_india/README.md: \"The only Muladeviya text found is the report's own example\"; that is a report of 1926-27, not the commentary."
+ },
+ {
+  "culture": "india_ancient",
+  "where": "example",
+  "title": "The Kamasutra alphabets (Kautiliya, Muladeviya, Gudhalekhya)",
+  "match": "Rules for swapping letters in fixed pairs; the only text found in the Muladeviya alphabet is the report's own example.",
+  "field": "what",
+  "fix": "Two of these alphabets swap letters in pairs and the third writes letters as class and place numbers; the only Muladeviya text found is an example in a report of 1926-27.",
+  "why": "research/sweep_2026-12-31_india/README.md: Gudhalekhya is \"a class number, then the place in the class\", so not all three are pair swaps."
+ },
+ {
+  "culture": "india_mughal_maratha",
+  "where": "example",
+  "title": "The King of Portugal to the Viceroy of India",
+  "match": "read here",
+  "field": "state",
+  "fix": "read before us",
+  "why": "docs/portugal1667.html: \"Method: existing decipherment\"; \"Separate historical decipherment on f60r/PDF127 and copied text on f119r/PDF245\"."
+ },
+ {
+  "culture": "india_british",
+  "where": "example",
+  "title": "The Chinese cabinet to Lu Hsing Chi",
+  "match": "National Archives of India; printed text in Shen Bao, 8 June 1916",
+  "field": "credit",
+  "fix": "Key rebuilt by Andrew Beling; English translation of 1916 by Captain Jeffery; National Archives of India; printed text in Shen Bao, 8 June 1916",
+  "why": "docs/tangmi1916.html, Credit section: names Andrew Beling for the match and key and Captain Jeffery for the 1916 translation; the field names only the archive and the newspaper."
+ },
+ {
+  "culture": "india_british",
+  "where": "searched",
+  "match": [
+   "research/asia_india/README.md",
+   "research/sweep_2026-12-02_india2/README.md",
+   "research/sweep_2026-12-06_500_india_secret/README.md",
+   "research/COVERAGE.md"
+  ],
+  "field": "sources",
+  "fix": [
+   "research/asia_india/README.md",
+   "research/sweep_2026-11-11_asia/README.md",
+   "research/sweep_2026-12-02_india2/README.md",
+   "research/sweep_2026-12-06_500_india_secret/README.md",
+   "research/COVERAGE.md"
+  ],
+  "why": "The two figures are right but none of the listed sources holds them; research/sweep_2026-11-11_asia/README.md does: \"title=cypher (4,507 now)\" and \"2,865 distinct records have now been read\". research/asia_india/README.md says 4,505 and about 2,300."
+ },
+ {
+  "culture": "tibet",
+  "where": "example",
+  "title": "The Dalai Lama's title restored",
+  "match": "British officials filed it as impossible to decipher; it is the public telegraph code, written in columns and read by rows. The map point is approximate.",
+  "field": "what",
+  "fix": "British officials filed it as a telegram that could not be properly deciphered, though their staff made a rough translation; it is the public telegraph code, written in columns and read by rows. The map point is approximate.",
+  "why": "docs/peking1912.html: the file says it \"cannot be properly decyphered\", and the General Staff made an approximate translation on 8 October 1912, so \"impossible to decipher\" is too strong."
+ },
+ {
+  "culture": "mongolia",
+  "where": "span",
+  "match": "A catalogue in Taiwan lists registers with telegrams from Urga; they are not ciphertext, and no cipher from Mongolia has been seen.",
+  "field": "note",
+  "fix": "A catalogue in Taiwan lists registers with telegrams from Urga; they have not been opened, so it is not known whether any are in cipher.",
+  "why": "research/leads.json, lead 1378: \"see whether the file holds the cipher groups or only Chinese text\". \"They are not ciphertext\" is not established."
+ },
+ {
+  "culture": "china_imperial",
+  "where": "searched",
+  "match": "The Grand Secretariat database in Taiwan was searched with about a dozen cipher words (for example 68 hits for one word for secret papers), all in clear; the military handbooks were read in print.",
+  "field": "what",
+  "fix": "The Grand Secretariat database in Taiwan was searched with sixteen cipher words (for example 68 hits for one word for secret papers), all in clear; the military handbooks were read in online texts.",
+  "why": "research/asia_sinica/README.md lists sixteen terms; targets/wujing1044/NOTES.md: the text was \"read on 1 Dec 2026 as raw wikitext\", not in print."
+ },
+ {
+  "culture": "china_imperial",
+  "where": "blocked",
+  "match": "The First Historical Archives in Beijing and other Chinese archives were not reached.",
+  "field": "blocked",
+  "fix": "The catalogue of the First Historical Archives in Beijing was searched for one term only, and no papers in mainland Chinese archives were seen.",
+  "why": "research/wujing1044/NOTES.md: \"Qing catalogues of the First Historical Archives, the National Palace Museum (Taipei) ... were searched for 字驗 on 1 Dec 2026\", so \"not reached\" is wrong."
+ },
+ {
+  "culture": "china_late_qing_republic",
+  "where": "searched",
+  "match": "Academia Sinica's catalogue was searched with 27 words but only 2 were collected in full; one series of printed facsimiles of Qing conference papers and dozens of telegrams of 1926-27 were looked at page by page.",
+  "field": "what",
+  "fix": "A search of Academia Sinica's catalogue with 27 words was planned, but a block stopped it after one word was collected in full and one in part; one series of printed facsimiles of Qing conference papers and dozens of telegrams of 1926-27 were looked at page by page.",
+  "why": "research/asia_sinica/README.md: \"Only two terms were harvested\", 密碼 in full (1,148) and 密電 in part (225 of 581)."
+ },
+ {
+  "culture": "china_late_qing_republic",
+  "where": "example",
+  "title": "Telegrams to the Chinese minister in Berlin",
+  "match": "Thirteen telegrams on the Boxer indemnity and the Russian agreement on Manchuria, opened from the ciphertext alone.",
+  "field": "what",
+  "fix": "Thirteen telegrams on the Boxer indemnity and the Russian agreement on Manchuria; the key was found from the ciphertext, though the minister had already printed twelve of them.",
+  "why": "docs/codeb1901.html: \"The minister printed twelve of the telegrams himself; the key to the code is new.\""
+ },
+ {
+  "culture": "china_late_qing_republic",
+  "where": "example",
+  "title": "Telegrams to the Chinese minister in Berlin",
+  "match": "Contributors named on the page; George Lasry's transcription, key or decipherment used",
+  "field": "credit",
+  "fix": "Andrew Sabo (key and reading), George Lasry (transcriptions and first values), Brice Dudout (check), Seitaro Nakagawa (print of the thirteenth telegram)",
+  "why": "docs/codeb1901.html names them; \"Contributors named on the page\" credits nobody."
+ },
+ {
+  "culture": "china_late_qing_republic",
+  "where": "example",
+  "title": "Telegrams to the Chinese minister in Berlin",
+  "match": "China to Berlin",
+  "field": "place",
+  "fix": "China, St Petersburg, London and Paris to Berlin",
+  "why": "docs/codeb1901.html: \"China, St Petersburg, London, Paris → Berlin\"."
+ },
+ {
+  "culture": "korea",
+  "where": "example",
+  "title": "A Korean envoy in haste",
+  "match": "A Japanese official reports that Korea is sending an envoy and asks for a steamship.",
+  "field": "what",
+  "fix": "A Japanese official reports that Korea is sending an envoy and that the hire of a steamship is asked for.",
+  "why": "docs/susinsa1876.html: the telegram does not say who asks; the current wording makes the official or Korea the one asking."
+ },
+ {
+  "culture": "korea",
+  "where": "example",
+  "title": "Letters of Park Yeong-hyo's men",
+  "match": "Conspirators hid words about a rebellion and dynamite in Japanese syllable signs; the key was seized the same month.",
+  "field": "what",
+  "fix": "Conspirators hid words about a rebellion and dynamite in Japanese syllable signs; the seized key was sent to the Japanese legation on 24 September 1900.",
+  "why": "docs/parkyeonghyo1900.html gives the date the key was forwarded, 24 September 1900, not the month it was seized."
+ },
+ {
+  "culture": "japan_modern",
+  "where": "example",
+  "title": "Troops from Kagoshima to the Ryukyus",
+  "match": "Japan Center for Asian Historical Records; army tables described by Satoshi Tomokiyo",
+  "field": "credit",
+  "fix": "Brice Dudout (transcription, tables and translation); army tables described by Satoshi Tomokiyo; Japan Center for Asian Historical Records",
+  "why": "docs/kagoshima1879.html, Credit section: names Brice Dudout, who is missing here."
+ },
+ {
+  "culture": "japan_modern",
+  "where": "example",
+  "title": "A Japanese navy Dot Code message",
+  "match": "One of a group of naval messages caught by Dutch listeners and never read in print; the map point is approximate.",
+  "field": "what",
+  "fix": "One of a group of naval messages caught by Dutch listeners; no reading was found in the published material we checked, and the map point is approximate.",
+  "why": "catalogue.json entry 4692, status: no reading found in the material checked; \"never read in print\" claims more."
+ },
+ {
+  "culture": "mainland_se_asia",
+  "where": "example",
+  "title": "Admiral Reynolds at Bangkok",
+  "match": "The Navy Department could not decipher its own admiral's telegram; one lost letter had broken it.",
+  "field": "what",
+  "fix": "The Navy Department could not decipher its own admiral's telegram; two letters lost and one added on the way had probably broken it.",
+  "why": "docs/reynolds1877.html: \"one letter was lost in the third group, another ... twenty-second, and one was added in the twenty-fifth\"; not one lost letter."
+ },
+ {
+  "culture": "indonesia_malay",
+  "where": "example",
+  "title": "Batavia to the Dutch East India Company",
+  "match": "Four letters hide words about Japan and the north coast in numbers; 73 of 136 cipher words are read.",
+  "field": "what",
+  "fix": "Four letters hide cargoes, ships and plans in a number cipher; in three of them 73 of 136 cipher words are read.",
+  "why": "docs/vocbatavia.html: \"hide cargoes, ships and plans in one number cipher\"; \"73 of 136 cipher words, three letters\"."
+ },
+ {
+  "culture": "indonesia_malay",
+  "where": "example",
+  "title": "Governor Janssens writes home",
+  "match": "The new governor of Java writes in a number code weeks before the British land.",
+  "field": "what",
+  "fix": "The new governor of Java writes in a number code while a British landing is expected.",
+  "why": "docs/janssens1811.html expects the landing but does not date it, so \"weeks before the British land\" is not in the source."
+ },
+ {
+  "culture": "indonesia_malay",
+  "where": "example",
+  "title": "Code telegrams to 'Epidnation', Singapore",
+  "match": "The Dutch kept these telegrams and noted that the texts are not decoded.",
+  "field": "what",
+  "fix": "The archive's inventory says the texts of these telegrams are not decoded; they may be disease reports in a published code.",
+  "why": "catalogue.json entry 1381: the finding aid, not the Dutch of the time, says \"De teksten zijn niet gedecodeerd en volstrekt onbegrijpelijk\"."
+ },
+ {
+  "culture": "indonesia_malay",
+  "where": "searched",
+  "match": "Indonesia's national archive catalogue was searched with 41 and 46 terms (40,345 records) and gave seven leads, none a Dutch East India Company cipher; 3,350 Company volumes were screened by machine-read text.",
+  "field": "what",
+  "fix": "Indonesia's national archive catalogue was searched with 41 and 46 terms (40,345 records); seven leads came from printed finding aids and the archive in The Hague, none a Dutch East India Company cipher; 3,350 Company volumes were screened by machine-read text.",
+  "why": "research/asia_anri/README.md: \"2 held in Jakarta, 5 Hague items\"; of the finding aids, \"This is where the Jakarta finds came from\". The catalogue search itself did not give the seven."
+ },
+ {
+  "culture": "new_spain",
+  "where": "example",
+  "title": "Viceroy Apodaca to the Spanish minister",
+  "match": "A despatch with cipher passages that were deciphered when it arrived.",
+  "field": "what",
+  "fix": "A despatch with cipher passages; someone at the time wrote the letters above the cipher numbers.",
+  "why": "catalogue.json entry 4412: records the contemporary letters above the numbers, not when or where they were written, so \"when it arrived\" is unsupported."
+ },
+ {
+  "culture": "colonial_south_america",
+  "where": "example",
+  "title": "The treasure fleet that broke up",
+  "match": "Five letters count the king's gold after a fleet was wrecked; a clear copy of the first gave the key.",
+  "field": "what",
+  "fix": "Five letters follow the king's gold before and after a fleet was wrecked in January 1555; a clear copy of the first gave the key.",
+  "why": "docs/sosa1554.html: the first letter is of July 1554, before the wreck of January 1555."
+ },
+ {
+  "culture": "colonial_south_america",
+  "where": "example",
+  "title": "Sumter warns Poinsett",
+  "match": "warrofua with Anthropic Claude; US National Archives, M121",
+  "field": "credit",
+  "fix": "Joshua Farrow, with Anthropic Claude; US National Archives, M121",
+  "why": "docs/sumter1811.html, Credit section: gives the contributor's name as Joshua Farrow; warrofua is the user name."
+ },
+ {
+  "culture": "brazil",
+  "where": "example",
+  "title": "Saldanha da Gama at the Congress of Vienna",
+  "match": "Deciphered on arrival in 1815; see the page",
+  "field": "credit",
+  "fix": "Deciphered in 1815; transcription, key and translation by Andrew Beling; Arquivo Distrital de Braga",
+  "why": "docs/saldanha1815.html, Credit section: names Andrew Beling and the archive; \"see the page\" credits nobody."
+ },
+ {
+  "culture": "brazil",
+  "where": "example",
+  "title": "Brazil's legation in London",
+  "match": "Four passages by the envoys who were seeking recognition of Brazil's independence.",
+  "field": "what",
+  "fix": "Four passages by the envoys who were seeking recognition of Brazil's independence; three had been printed deciphered in 1922-25, and the fourth was read with the rebuilt key.",
+  "why": "docs/gameiro1824.html: \"three already printed in 1922–25, with two words missing, and three read with the rebuilt key\"; \"read here\" with no mention of the earlier print misleads."
+ },
+ {
+  "culture": "latin_america_independent",
+  "where": "example",
+  "title": "Diego Portales to his envoy in Ecuador",
+  "match": "Chile's strongman writes most of a letter in cipher at the start of a war.",
+  "field": "what",
+  "fix": "Chile's strongman writes most of a letter in cipher at the start of a war; after the key was recovered, decipherments printed in 2001 and 2007 were found.",
+  "why": "docs/portales1836.html reports the decipherments printed in 2001 and 2007; \"read here\" alone hides them."
+ },
+ {
+  "culture": "latin_america_independent",
+  "where": "searched",
+  "match": "Chile's archive gave about 195 cipher records (142 with a transcription) and Colombia's about 1,330 records to sort; most other countries' catalogues were searched by word or not reached.",
+  "field": "what",
+  "fix": "Chile's archive gave about 195 records for the word \"clave\", 142 of them cipher telegrams with a transcription, and Colombia's about 1,330 records to sort; most other countries' catalogues were searched by word or not reached.",
+  "why": "research/latam_southcone/README.md: 195 is the number of hits for \"clave\", with 142 cipher telegrams transcribed and about 20 without; not all 195 are cipher records."
+ },
+ {
+  "culture": "caribbean",
+  "where": "example",
+  "title": "Can Suriname be held?",
+  "match": "Governors count muskets and guns in the colony's secret alphabet of 1739.",
+  "field": "what",
+  "fix": "Officials count muskets and guns and report on the defence of the colony in its secret alphabet of 1739.",
+  "why": "docs/suriname1743.html: the papers include a clerk's lists and A. Dircks's report of 1768 on the defence; not all are by governors."
+ },
+ {
+  "culture": "mexico_1860_1920",
+  "where": "searched",
+  "match": "571 volumes of the army archive's revolution series were screened by machine reading and 34 documents promoted; the CEHM-Carso catalogue gave 1,063 records.",
+  "field": "what",
+  "fix": "571 volumes of the army archive's revolution series were screened by machine reading and 34 entries, one for each key, were added to our catalogue; the CEHM-Carso catalogue gave 1,063 records.",
+  "why": "research/sweep_2026-12-27_ahsedena_4815/README.md: 34 entries, one per key, each able to hold several documents; \"promoted\" is also internal wording."
+ },
+ {
+  "culture": "mexico_1860_1920",
+  "where": "example",
+  "title": "A report with hidden vowels",
+  "match": "Image: CEHM-Carso, Fondo I-2",
+  "field": "credit",
+  "fix": "Transcription checked by Craig Vander Galien; image: CEHM-Carso, Fondo I-2",
+  "why": "docs/puente1832.html, Credits section: names Craig Vander Galien, who is missing here."
+ },
+ {
+  "culture": "mexico_1860_1920",
+  "where": "span",
+  "match": "The revolution left the densest set of telegrams in the region.",
+  "field": "note",
+  "fix": "The revolution left many cipher telegrams.",
+  "why": "No listed source compares it with other periods or countries, so \"the densest set of telegrams in the region\" is unsupported."
+ },
+ {
+  "culture": "north_america_to_1860",
+  "where": "example",
+  "title": "Clinton and Carleton to Haldimand",
+  "match": "read here",
+  "field": "state",
+  "fix": "read in part",
+  "why": "targets/carleton1782/NOTES.md: \"Status: read in part\"; docs/carleton1782.html: \"Deciphered in part\"."
+ },
+ {
+  "culture": "us_civil_war",
+  "where": "example",
+  "title": "Johnston to the Secretary of War",
+  "match": "During the siege of Vicksburg five words went in cipher; the War Department deciphered them.",
+  "field": "what",
+  "fix": "During the siege of Vicksburg five words went in cipher; the Confederate War Department deciphered them.",
+  "why": "docs/johnston1863.html: it was the Confederate War Department; beside the example on the Union War Department's ledger the current wording misleads."
+ }
+]
