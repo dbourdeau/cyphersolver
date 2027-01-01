@@ -78,10 +78,11 @@
   ],
   "models": [
    "Anthropic Claude",
-   "OpenAI ChatGPT/Codex"
+   "OpenAI ChatGPT/Codex",
+   "Google Gemini in Antigravity (independent blind verification, 1 Jan 2027)"
   ],
   "first_date": "2026-12-10",
-  "last_date": "2026-12-17"
+  "last_date": "2027-01-01"
  },
  "solution": [
   {
@@ -130,6 +131,16 @@
    "kind": "verification",
    "what": "Recorded from the maintainers' review of PR #1893 (dbourdeau, 11 Dec 2026, written with an AI agent): the UNM scan p. 38 was compared with the transcription of 5756 and found to match, and 5756 decodes to Columbus and the contributor's reading. Not a person's check. Found by the claims review of 17 Dec; also, the catalogue entry calls the day faint in the header where NOTES has it blank.",
    "result": "worked"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "verification",
+   "technique": [
+    "manual reconstruction",
+    "statistical test"
+   ],
+   "what": "Independent blind verification (kubafracek, with Google Gemini in Antigravity) from UNM FAPECFT item 504 PDF (SHA-256 3add9dac...a5831, f. 38 / PDF p. 38 at 300 DPI): blind transcript matched 10/10 groups and 63/63 letters (100.0%) verbatim. Confirmed the header day/end of Mayo is physically obscured by a circular binder punch hole (neither blank nor merely faint), and confirmed middle initial G. in Andrés G. García. Verified reciprocal key (21 entries), SHA256SUMS.txt (10/10 LF), counts.py (9/9), replay.py --check, docs/_replay.py --check (9/9 words, 63/63 units), and docs/_validate.py (too short: -2.104, 63 tokens, 17 types). No change to transcription, key, or reading.",
+   "result": "worked"
   }
  ],
  "outcome": {"validation": {"date": "2026-12-17", "model": "es-modern", "file": "validation.tsv", "tokens": 63, "types": 17, "tokens_per_type": 3.71, "score": -2.104, "nulls": {}, "verdict": "too short", "notes": "claimed per-occurrence score -2.104; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached n/a"}, 
@@ -142,7 +153,7 @@
    "transcription",
    "key recovered"
   ],
-  "verification": ["matched control"],
+  "verification": ["matched control", "independent verification"],
   "fraction_read": 1.0,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
@@ -156,6 +167,12 @@
     "note": "Recovered the key from the ciphertext, transcribed, decoded, read and translated 5756 (with AI tools).",
     "covers": "5756",
     "source": "https://github.com/dbourdeau/cyphersolver/pull/1893"
+   },
+   {
+    "who": "kubafracek",
+    "role": "verification",
+    "date": "2027-01-01",
+    "note": "independent blind verification of f. 38 (UNM item 504, PDF p. 38; 10/10 groups, 63/63 letters match; punch hole over Mayo/day documented), reciprocal key check, SHA256SUMS, counts.py, replay.py, docs/_replay.py, and docs/_validate.py rerun; no change to key or reading (with Gemini in Antigravity)"
    }
   ],
   "key_file": "keys/garcia.json",
