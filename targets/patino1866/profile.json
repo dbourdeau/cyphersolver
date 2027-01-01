@@ -82,7 +82,8 @@
     "attack": "ciphertext-only",
     "human_role": "Feng-Yi (Hamilton) Wang (agp1p7) launched parallel cryptanalysis; AI agent extracted the native PDF image, proved completeness via the 128-Palabras official telegraph rule, cracked the 25-code homophonic table across all 99 groups, and verified global uniqueness via shuffled-key and split-half controls.",
     "models": [
-      "Gemini"
+      "Gemini",
+      "Google Gemini in Antigravity (independent blind verification, 31 Dec 2026)"
     ],
     "tools": [
       "Simulated annealing + Spanish homophonic solver",
@@ -92,7 +93,7 @@
     ],
     "sessions": 1,
     "first_date": "2026-12-19",
-    "last_date": "2026-12-19"
+    "last_date": "2026-12-31"
   },
   "solution": [
     {
@@ -120,6 +121,16 @@
       ],
       "what": "Verified 99/99 unit replay (16/17 exact words + 1 marked 1-dot Morse slip 20->10 in introducio[n], 0 unmarked differences), multiplicity-preserving shuffled-key control (0/2,000 exceedances, z > 8), and out-of-sample split-half validation (z = +5.26).",
       "result": "worked"
+    },
+    {
+      "date": "2026-12-31",
+      "kind": "verification",
+      "technique": [
+        "manual reconstruction",
+        "statistical test"
+      ],
+      "what": "Independent blind verification from RAHF Quesada (2017) p. 25 PDF (SHA-256 452e4469..., native 558x523 JPEG): 74/99 primary blind exact (86/99 incl. bracketed alternatives; 6x zooms confirmed L04.01-02 '2, 4', L06.01 '1' and L11.12 '3' nulls, L08.15 '20' Morse slip, L09.10 '91', and L10.08 interlinear '20' over '33'; Palabras 128 checksum exact). Re-ran replay.py (checksums match), docs/_replay.py patino1866 (16/17 words, 98/99 exact units, 0 unmarked), and control.py (0/2,000, z=7.38). Noted control.py docstring says 5,000 while running 2,000 trials and borderline 558 px digits (L04.08 53/54, L11.09 28/23).",
+      "result": "worked"
     }
   ],
   "outcome": {
@@ -140,7 +151,8 @@
     "verification": [
       "key confirms",
       "statistical test",
-      "historical consistency"
+      "historical consistency",
+      "independent verification"
     ],
     "validation": {
       "date": "2026-12-19",
@@ -200,6 +212,12 @@
         "who": "bourdeau",
         "role": "new cipher",
         "note": "Catalogued entry 5303."
+      },
+      {
+        "who": "kubafracek",
+        "role": "verification",
+        "date": "2026-12-31",
+        "note": "Independent blind verification of native 558x523 p. 25 facsimile (74/99 primary exact, 86/99 incl. bracketed alternatives; 6x zooms of key nulls, corrections, and Morse slip; Palabras 128 checksum), plus replay and shuffled-key control re-runs (with Gemini in Antigravity)."
       }
     ]
   }
