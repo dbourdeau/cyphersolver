@@ -77,10 +77,11 @@
    "Node.js search over the four starting letters, scored with Spanish quadgrams"
   ],
   "models": [
-   "Claude Fable 5.2 and Claude Opus 5.6, run by Bernardo Montalvo"
+   "Claude Fable 5.2 and Claude Opus 5.6, run by Bernardo Montalvo",
+   "Gemini (Google Antigravity)"
   ],
   "first_date": "2026-12-22",
-  "last_date": "2026-12-23"
+  "last_date": "2027-01-01"
  },
  "solution": [
   {
@@ -102,6 +103,17 @@
     "language-model scoring"
    ],
    "what": "Exhaustive search on the first 42 groups alone gives the same key; the other 42 groups score -1.632; best of 2000 keys with random starting letters -5.831, best of 2000 shuffled keys -6.399.",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "verification",
+   "technique": [
+    "exhaustive search",
+    "language-model scoring",
+    "manual reconstruction"
+   ],
+   "what": "Independent blind transcription of all 84 code groups (38 distinct) from the Memórica PDF p. 47 scan at 300 DPI by Gemini (Google Antigravity) for Jakub Frąckiewicz (kubafracek) matched transcriptions/73-p047.txt 84/84 (0 discrepancies); verified keys/73-p047.tsv (100 entries, 38 used), decryption and 20/20 reading words, and confirmed VOES at rank 1 across all 26^4 four-shift keys on all 84 groups (Spanish lexicon trigrams). No human symbol-by-symbol check.",
    "result": "worked"
   }
  ],
