@@ -68,8 +68,10 @@
     "models": [
       "OpenAI GPT-6.3 Astra",
       "Anthropic Claude Opus 5.5",
-      "OpenAI Codex"
-    ]
+      "OpenAI Codex",
+      "Gemini (Google Antigravity)"
+    ],
+    "last_date": "2027-01-01"
   },
   "solution": [
     {
@@ -96,6 +98,16 @@
       "date": "2026-12-12",
       "kind": "verification",
       "what": "Write-up pass: page written from NOTES and profile; no crop published because HCPortal's reuse terms for the scan were not verified (linked instead); the weak signs (C: 6 of 16 occurrences read b, M: 3 of 9 read u) stated on the page.",
+      "result": "worked"
+    },
+    {
+      "date": "2027-01-01",
+      "kind": "verification",
+      "technique": [
+        "statistical test",
+        "language-model scoring"
+      ],
+      "what": "Independent blind verification from the primary HCPortal scan by Jakub Frąckiewicz (kubafracek) with Gemini (Google Antigravity); no human sign check claimed. 178/178 cipher tokens on L1-L10 and L11 words 1-2 match transcription.txt; 8/8 SHA256SUMS, docs/_replay.py --check (26/41 exact words, 163/181 exact units) and docs/_validate.py (-2.362, z 7.3 / 13.6, pass) reproduce identically. Flagged L11 closing discrepancies (word 4 opens DH rather than HD and ends D[L] / rather than J-!; word 3 has an E-like hook between R and M) and graphic splits on L5 AKG (tall crescent on first glyph) and C (smooth b vs notched t).",
       "result": "worked"
     }
   ],
