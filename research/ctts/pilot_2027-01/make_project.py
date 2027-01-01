@@ -29,20 +29,21 @@ def once(lab, boxes):
     return n
 
 
-P, doc, d = Path(sys.argv[1]), sys.argv[2], sys.argv[3]
-here = Path(__file__).parent; pr = P / f'pilot_{doc}'; src = P / '_blind' / d / 'labels_first.json'
-a, b = pr / 'ctts/positions', pr / 'ctts_first/positions'
-if a.exists() and any(not filecmp.cmp(f, b / f.name, False) for f in a.glob('*.txt')):
-    sys.exit(f'{a} has been edited; not overwritten')
-L = json.load(open(src, encoding='utf-8')); B = json.load(open(pr / 'boxes.json', encoding='utf-8'))
-lost = [(k, x['n']) for k in B for x in B[k] if str(x['n']) not in L.get(k, {})]
-if lost:
-    sys.exit(f'{len(lost)} boxes without a label: {lost[:5]}')
-(here / 'labels').mkdir(exist_ok=True)
-shutil.copy(src, here / 'labels' / f'{doc}_first.json'); shutil.copy(src, pr / 'labels_first.json')
-print(doc, 'signs named twice, now once:', sum(once(L[k], B[k]) for k in B))
-json.dump(L, open(pr / 'labels_once.json', 'w', encoding='utf-8'), indent=1, ensure_ascii=False)
-for c in (['apply_flags.py', str(pr), str(pr / 'labels_once.json')],
-          ['to_ctts.py', str(pr), str(pr / 'labels_applied.json'), '--boxes', 'boxes_applied.json']):
-    subprocess.run([sys.executable, str(here.parent / c[0])] + c[1:], check=True)
-shutil.rmtree(pr / 'ctts_first', ignore_errors=True); shutil.copytree(pr / 'ctts', pr / 'ctts_first')
+if __name__ == '__main__':
+    P, doc, d = Path(sys.argv[1]), sys.argv[2], sys.argv[3]
+    here = Path(__file__).parent; pr = P / f'pilot_{doc}'; src = P / '_blind' / d / 'labels_first.json'
+    a, b = pr / 'ctts/positions', pr / 'ctts_first/positions'
+    if a.exists() and any(not filecmp.cmp(f, b / f.name, False) for f in a.glob('*.txt')):
+        sys.exit(f'{a} has been edited; not overwritten')
+    L = json.load(open(src, encoding='utf-8')); B = json.load(open(pr / 'boxes.json', encoding='utf-8'))
+    lost = [(k, x['n']) for k in B for x in B[k] if str(x['n']) not in L.get(k, {})]
+    if lost:
+        sys.exit(f'{len(lost)} boxes without a label: {lost[:5]}')
+    (here / 'labels').mkdir(exist_ok=True)
+    shutil.copy(src, here / 'labels' / f'{doc}_first.json'); shutil.copy(src, pr / 'labels_first.json')
+    print(doc, 'signs named twice, now once:', sum(once(L[k], B[k]) for k in B))
+    json.dump(L, open(pr / 'labels_once.json', 'w', encoding='utf-8'), indent=1, ensure_ascii=False)
+    for c in (['apply_flags.py', str(pr), str(pr / 'labels_once.json')],
+              ['to_ctts.py', str(pr), str(pr / 'labels_applied.json'), '--boxes', 'boxes_applied.json']):
+        subprocess.run([sys.executable, str(here.parent / c[0])] + c[1:], check=True)
+    shutil.rmtree(pr / 'ctts_first', ignore_errors=True); shutil.copytree(pr / 'ctts', pr / 'ctts_first')
