@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#070a14">
+<title>Where the world's secret writing survives · Cyphersolver</title>
+<meta name="description" content="A globe of secret writing through history: where messages survive, where we searched and found none, and where nobody on this project has looked yet.">
+<link rel="canonical" href="https://cyphersolver.com/secret-world/"><meta property="og:type" content="website"><meta property="og:title" content="Where the world's secret writing survives"><meta property="og:description" content="Lights are messages. Mist is where we have not looked."><meta property="og:image" content="https://cyphersolver.com/secret-world/preview.webp"><meta property="og:url" content="https://cyphersolver.com/secret-world/"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-16 -16 32 32'%3E%3Crect x='-16' y='-16' width='32' height='32' rx='6' fill='%23070a14'/%3E%3Ccircle r='11' fill='none' stroke='%238fbaff' stroke-width='2'/%3E%3Ccircle cx='3' cy='-3' r='4' fill='%23ffc55c'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="page.css"></head><body class="load">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><pattern id="ht" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="6" height="6" fill="#4a4866" fill-opacity=".35"/><rect width="2" height="6" fill="#a7a5c4" fill-opacity=".6"/></pattern></defs></svg>
+<div id="stage" aria-label="Globe"><canvas id="gl" aria-hidden="true"></canvas><div id="lab"></div></div><div id="when" aria-hidden="true"></div><div id="tip" hidden></div>
+<section id="side" class="panel"><h1>Where does the world’s secret writing survive?</h1><button class="mn" aria-label="Show or hide the menu" aria-expanded="false">☰</button><div id="sb">
+<p>Each light is a message. Mist covers the places and times we have hardly searched, or not at all.</p>
+<a class="go" href="#TOUR1">Take the tour</a>
+<button type="button" class="hq w" id="all"><b>See all of history at once</b><small>NCULT cultures, 2000 BC to 1950</small></button>
+<button type="button" class="hq" id="arch" aria-pressed="false"><b>Show where we searched</b><small>266 archives and libraries</small></button>
+<h2 class="s">The land</h2>
+<div class="lg"><i class="k found"></i><span>Secret writing found</span></div>
+<div class="lg"><i class="k described"></i><span>Described, but no example found</span></div>
+<div class="lg"><i class="k searched_none"></i><span>Searched, none found</span></div>
+<div class="lg"><i class="k not_searched"></i><span>Mist: not searched, or hardly</span></div>
+<h2 class="s">The messages</h2>
+<button type="button" class="lg" id="ur" aria-pressed="true"><i class="k found"></i><span>Read, in full or in part</span><em>NREAD</em></button>
+<button type="button" class="lg" id="uu" aria-pressed="true"><i class="k un"></i><span>Still unread</span><em>NOPEN</em></button>
+<h2 class="s"><label for="cs">Find a culture</label></h2><select id="cs"></select>
+<details><summary>What this can and cannot show</summary>
+<p>Mist does not mean there was no secret writing. It means we do not know.</p>
+<p>“Searched, none found” is often a light search. Many sweeps read only catalogues or the outer pages of books. Choose a culture to see how far we got.</p>
+<p>The lights are the 7,111 messages on this site that have both a date and a place we could map. Some dates and places are estimates, and a few lights stand where the paper is kept today. Messages still unread come from our catalogue, and some of those have only been described by an archive, not seen by us.</p>
+<p>Europe is bright partly because its archives are online and we searched them most. The area drawn for each culture is rough, and the outlines are today’s coasts.</p></details>
+<details><summary>Sources and credits</summary><p>Messages: the <a href="../atlas.html">Cipher Atlas</a> and the <a href="../catalogue.html">catalogue of unsolved ciphers</a>. Searches: our <a href="../coverage.html">search record</a>. Pictures are credited where they appear. Coasts, rivers and lakes: Natural Earth, public domain.</p></details></div></section>
+<aside id="card" class="panel shut" aria-live="polite"></aside>
+<section id="time" class="panel" aria-label="Time"><button type="button" id="play" aria-label="Play through history"></button><div id="yr"><b></b><span></span></div><div id="trk"><canvas aria-hidden="true"></canvas><input type="range" id="tr" min="0" max="1000" aria-label="Year"></div></section>
+<section id="tour" class="panel" aria-label="Tour" hidden><button type="button" class="x" id="tx" aria-label="Close the tour">×</button><div id="steps">
+STEPS
+</div><nav><button type="button" class="btn" id="bk">Back</button><div class="dots" id="dots"></div><button type="button" class="btn nx" id="nx">Next</button></nav></section>
+<div id="zoom" class="panel"><button type="button" id="zi" aria-label="Zoom in">+</button><button type="button" id="zo" aria-label="Zoom out">−</button><button type="button" id="zh" aria-label="Show the whole globe">⌂</button></div>
+<section id="wall" aria-label="All of history at once" hidden><button type="button" class="x" id="wx" aria-label="Close">×</button><header><div><h2>All of history at once</h2><p>Every culture we tracked. Choose a bar to go to that place and time. Where a row is blank, we made no entry.</p></div></header><div id="wkey"><span><i class="k found"></i>Secret writing found</span><span><i class="k described"></i>Described, no example found</span><span><i class="k searched_none"></i>Searched, none found</span><span><i class="k not_searched"></i>Not searched, or hardly</span></div></section>
+<div id="load">Lighting the globe…</div>
+<script src="cultures.js"></script><script src="gl.js"></script><script src="app.js"></script></body></html>
