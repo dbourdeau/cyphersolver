@@ -1,0 +1,31 @@
+# vazquez1923no937 key (CM_CFCE_0020_7107 pp. 13-15, 27 Dec 1923)
+# 3x10 shared-column coordinate matrix [1, 5, 7, 3, 9, 2, 0, 6, 4, 8]
+# Traditional 27-unit Spanish alphabet (with CH, LL, Ñ; omitting K and W):
+#   Row 1 (9x):    91=a  95=b  97=c  [93=ch] 99=d  92=e  90=f  96=g  94=h  98=i
+#   Row 2 (5x):    [51=j] 55=l  57=ll 53=m   59=n  52=ñ  50=o  56=p  54=q  58=r
+#   Row 3 (3x/4x): 31=s  35=t  [37=u] 33=v  [39=x] 32=y [30=z] (4x = 2nd Row-3 prefix: 45=t)
+# code	value	row_col	count	note
+31	s	Row 3 (3x), Col 1	11	
+32	y	Row 3 (3x), Col 6	1	
+33	v	Row 3 (3x), Col 4	2	
+35	t	Row 3 (3x), Col 2	13	
+37	u	Row 3 (3x), Col 3	2	
+45	t	Row 3 (4x), Col 2	2	second Row-3 tens prefix (4x), Col 2 (same col as 95=b, 55=l, 35=t); x2 in Vicente Cortes
+50	o	Row 2 (5x), Col 7	18	
+52	ñ	Row 2 (5x), Col 6	2	Row-2 Col-6 (Ñ) in campaña and [E]gañ[a]
+53	m	Row 2 (5x), Col 4	9	
+54	q	Row 2 (5x), Col 9	1	
+55	l	Row 2 (5x), Col 2	9	
+56	p	Row 2 (5x), Col 8	8	
+57	ll	Row 2 (5x), Col 3	1	true Row-2 Col-3 cell (LL); used once in L10 'collision' for 'comision' (1-cell slip from 53=m, Col 4)
+58	r	Row 2 (5x), Col 10	15	
+59	n	Row 2 (5x), Col 5	16	
+90	f	Row 1 (9x), Col 7	3	
+91	a	Row 1 (9x), Col 1	32	
+92	e	Row 1 (9x), Col 6	26	
+94	h	Row 1 (9x), Col 9	2	
+95	b	Row 1 (9x), Col 2	1	
+96	g	Row 1 (9x), Col 8	1	Row-1 Col-8 (G); smudged on p. 13, verified open-top 96 on p. 15 6x crop; Lgañ = [E]gañ[a]
+97	c	Row 1 (9x), Col 3	12	
+98	i	Row 1 (9x), Col 10	14	
+99	d	Row 1 (9x), Col 5	7	
