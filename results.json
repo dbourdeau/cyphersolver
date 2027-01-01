@@ -14,6 +14,14 @@
    ],
    "rows": [
     {
+     "target": "**Lezhava (Moscow) → Viktor Kopp (Berlin)**, SALAMBO dispatch 7796, signed Chicherin, CAW-WBH I.301.8.660/6, PDF p. 133 (catalogue 6703; Andrew Beling with AI agents)",
+     "date": "3 November 1920",
+     "landed": "12 Dec 2026",
+     "extent": "complete (20 of 24 words)",
+     "result": "**Key recovered from ciphertext-only**: a transposition of 15 columns, 155 letters; 1.64 per letter against at most 0.20 for 39 shuffled texts at the same width. The same order, unchanged, gives damaged Russian (35 of 87 words whole) on SALAMBO 737 of 14 December 1920 (`targets/kopp1920no737`). Lezhava asks by 10 November how the order with Baier or Bayer stands; the situation is critical. George Lasry reads the damaged word as dyes. Open: four words and who Baier is. Catalogue 6703 removed.",
+     "where": "[`targets/lezhava1920no7796/`](targets/lezhava1920no7796/) · [write-up](https://cyphersolver.com/lezhava1920no7796.html)"
+    },
+    {
      "target": "**Charles IX (Fontainebleau) → Gaspard de Schomberg**, BnF Cinq cents de Colbert 400, f. 110v (not in the catalogue; contributed by Alex4DB, issue #5972)",
      "date": "17 Mar 1573",
      "landed": "1 Jan 2027",
@@ -8332,6 +8340,22 @@
    ],
    "rows": [
     {
+     "target": "**Phipps (Khartoum) → Slatin (Cairo)**, telegram 499, Durham University Library, Abbas Hilmi II papers, HIL/65/157–160 (not in the catalogue; Andrew Beling with AI agents)",
+     "date": "12 May 1913",
+     "landed": "12 Dec 2026",
+     "extent": "complete (24 of 24 cipher words: 22 by the key, 2 by the clear copy)",
+     "result": "**Key recovered based on adjacent plaintext**: thirteen letter pairs from the clerk's clear copy of the same telegram (HIL/65/159–160). Twelve pairs fixed on the third passage match 63 of 66 letters of the other two (best of 2,000 random keys 31). Postings in the Sudan: Tokar, Dongola, the Red Sea, Talodi. Open: a few extra letters at the edges of the passages.",
+     "where": "[`targets/sudan1913/`](targets/sudan1913/) · [write-up](https://cyphersolver.com/sudan1913.html)"
+    },
+    {
+     "target": "**Captain Miguel Camargo Ibáñez (Ocampo) → General José María de la Vega, 2nd Military Zone, Chihuahua**, cipher telegram, SEDENA XI/481.4/14710, PDF pp. 5–7 (catalogue 11491; Brice Dudout with Claude agents, PR #3335)",
+     "date": "17 June 1908",
+     "landed": "22 Dec 2026",
+     "extent": "partial (33 of 39 cipher words)",
+     "result": "**Key recovered based on adjacent plaintext**: a computer search on two of the three forms with the clear words as context, then by hand; two-figure numbers in a table of three rows. The held-out third form scored 0.825 (best of 200 shuffled keys 0.550) and missed the margin set in advance, +0.275 against +0.30. George Lasry confirmed the reading. A rising planned for the 25th in Guerrero, Bravos and Sonora. Open: six words with a wrong number or a number that does not fit the table. Catalogue 11491 removed.",
+     "where": "[`targets/camargo1908/`](targets/camargo1908/) · [write-up](https://cyphersolver.com/camargo1908.html)"
+    },
+    {
      "target": "**A. López de Nava (Zacatecas) → the Minister of War**, one telegram, AHSEDENA XI/481.4/11565, PDF p. 26 (not in the catalogue; contributed by tox5tox5, issue #5882)",
      "date": "19 Feb 1876",
      "landed": "1 Jan 2027",
@@ -10800,7 +10824,7 @@
      "date": "11 Jan 1649 – 20 Sep 1651",
      "landed": "12 Nov 2026",
      "extent": "partial (212 of 250 cipher words certain, 244 with a value; 68 codes open)",
-     "result": "**Shift cipher with a shift per word (opener 24–39, k = −(opener mod 3), cyclic 23-letter alphabet) and a nomenclator; alphabet and rule recovered, codes not.** The shift-per-word system came from the gloss of the time on N. 319, a letter in Vibe's other cipher in the same unit; the old cipher's alphabet and rule were worked out on these letters, which have no gloss, and Vibe names the cipher in clear (image 62). **The one pre-registered test that included a letter in this cipher failed** (one table for the whole unit: M1 −3.068 against −3.281 for the best of 600 controls, margin 0.21, bar 0.30); the old-cipher rule never had a pre-registered test. Later controls at verification: the fixed rule −1.926 against −2.536 for the best of 200 random opener tables. 250 cipher words: 212 certain, 32 probable, 1 restored, 5 unresolved (97.6% given a value); with the 68 code tokens (22 numbers, none identified) as holes the read share is 244/318 = 66.7%. Court news of 1649–1651: who has the ear of #211, discontent over the revenues, a quarrel over an arrest and an alleged murder plot. Open: the codes, five words, no blind test, no human reading. The project re-ran the tests (same figures), split the target by key, and re-divided one word on image 62 (malcontant).",
+     "result": "**Shift cipher with a shift per word (opener 24–39, k = −(opener mod 3), cyclic 23-letter alphabet) and a nomenclator; alphabet and rule recovered, codes not.** The shift-per-word system came from the gloss of the time on N. 319, a letter in Vibe's other cipher in the same unit; the old cipher's alphabet and rule were worked out on these letters, which have no gloss, and Vibe names the cipher in clear (image 62). **The one pre-registered test that included a letter in this cipher failed** (one table for the whole unit: M1 −3.068 against −3.281 for the best of 600 controls, margin 0.21, bar 0.30); the old-cipher rule never had a pre-registered test. Later controls at verification: the fixed rule −1.926 against −2.536 for the best of 200 random opener tables. 250 cipher words: 212 certain, 32 probable, 1 restored, 5 unresolved (97.6% given a value); with the 68 code tokens (22 numbers, none identified) as holes the read share is 244/318 = 66.7%. Court news of 1649–1651: who has the ear of #211, discontent over the revenues, a quarrel over an arrest and an alleged murder plot. Open: the codes, five words, no blind test, no human reading. Page 115 of Juel's register (2 Sep 1648, to Vibe; PR #457) is also in this cipher and read in part with the rule unchanged (21 certain words of 25, nine code numbers open, not pre-registered), counted apart. The project re-ran the tests (same figures), split the target by key, and re-divided one word on image 62 (malcontant).",
      "where": "[`targets/vibejuel1649/`](targets/vibejuel1649/) · [write-up](https://cyphersolver.com/vibejuel1649.html)"
     },
     {
@@ -10856,7 +10880,7 @@
      "date": "Jan–Oct 1657",
      "landed": "12 Nov 2026",
      "extent": "complete",
-     "result": "**German number alphabet with a nomenclator of signs; the alphabet stands in a clerk's gloss of the time on image 132.** The project's sweep note had 19 letter values; Brice Dudout added six, gave about 25 sign values from the sense, and transcribed and decoded all 27 letters (the secret talks for a Danish–imperial alliance against Sweden, the cession of Bremen, the Emperor's death). Strict count with the signs: 6,267 of 6,573 tokens certain (95.3%); 12 letters under 95% (lowest 90.1%), so partial, key partial. His own figure, 99.7%, counts spelled words only. Held-out test passed by his record (−2.023 against −3.693); his scores could not be re-run (model not sent), own controls −2.615 against −6.861. L01, L18, L25 have clear copies of the time and L27 a full gloss. Open: 152 sign tokens by the sense and 44 open, 110 emended, restored or unresolved words, the archive's unscanned \"Sehested keys 1650–70\", a full translation, a human check of the transcription. Prior: Gigas's private decipherment (before 1894), never printed.",
+     "result": "**German number alphabet with a nomenclator of signs; the alphabet stands in a clerk's gloss of the time on image 132.** The project's sweep note had 19 letter values; Brice Dudout added six, gave about 25 sign values from the sense, and transcribed and decoded all 27 letters (the secret talks for a Danish–imperial alliance against Sweden, the cession of Bremen, the Emperor's death). Strict count with the signs: 6,268 of 6,574 tokens certain (95.3%); 12 letters under 95% (lowest 90.1%), so partial, key partial. His own figure, 99.7%, counts spelled words only. Held-out test passed by his record (−2.023 against −3.693); his scores could not be re-run (model not sent), own controls −2.615 against −6.861. L01, L18, L25 have clear copies of the time and L27 a full gloss. The sign X is Auersperg (the clear copies write the name; first given as Kurz, corrected on the images). Open: 152 sign tokens by the sense or a single attestation and 44 open, 110 emended, restored or unresolved words, the archive's unscanned \"Sehested keys 1650–70\", a full translation, a human check of the transcription. Prior: Gigas's private decipherment (before 1894), never printed.",
      "where": "[`targets/sehested1657/`](targets/sehested1657/) · [write-up](https://cyphersolver.com/sehested1657.html)"
     },
     {

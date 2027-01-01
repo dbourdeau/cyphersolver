@@ -121,14 +121,14 @@
    "result": "worked"
   },
   {
-   "date": "2026-12-12",
+   "date": "2026-12-31",
    "kind": "verification",
    "technique": [
     "statistical test",
     "language-model scoring"
    ],
-   "what": "Statistical validation (docs/_validate.py): 120 tokens, 25 types, en-modern order 4: reading -3.573 per letter; random keys -8.061 (z 7.0); key annealed onto shuffled ciphertext best -3.696 (mean -3.998, z 2.1); annealer on the real text -4.165. Verdict: weak.",
-   "result": "partial"
+   "what": "Statistical validation (docs/_validate.py): 120 tokens, 25 types, en-modern order 4: reading -3.156 per letter; random keys -8.056 (z 7.5); key annealed onto shuffled ciphertext best -3.765 (mean -3.94, z 6.1); annealer on the real text -4.071. Verdict: pass.",
+   "result": "worked"
   },
   {
    "date": "2026-12-31",
@@ -136,38 +136,62 @@
    "what": "George Lasry's requests of 31 December 2026 (research/ww1ciphers_lasry_2026-12-31/requests.md): 1 record(s) of this target copied into ww1ciphers_lasry.md with their credit lines and measured against our own decryption where we have one.",
    "result": "worked"
   },
-  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
+  {
+   "date": "2026-12-31",
+   "kind": "transcription",
+   "what": "A blind reading of all groups by an AI agent without key or clear copy corrected five groups (fvzzy, xomsw, jggjr, dnrxd, wsxnr).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "The same test with the corrected letters: 63/66 by longest common subsequence on the first two runs, best of 2,000 random keys 31. A recount after the key was known, not a new test.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Statistical validation (docs/_validate.py) with the corrected letters: reading -3.156 per letter; verdict pass (weak before).",
+   "result": "worked"
+  }
  ],
  "outcome": {
   "validation": {
-   "date": "2026-12-12",
+   "date": "2026-12-31",
    "model": "en-modern",
    "file": "validation.tsv",
    "tokens": 120,
    "types": 25,
    "tokens_per_type": 4.8,
-   "score": -3.573,
+   "score": -3.156,
    "nulls": {
     "random keys": {
      "n": 200,
-     "mean": -8.061,
-     "sd": 0.638,
-     "max": -6.362,
-     "z": 7.0,
+     "mean": -8.056,
+     "sd": 0.651,
+     "max": -6.305,
+     "z": 7.5,
      "p": 0.005
     },
     "shuffled refit": {
      "n": 6,
-     "mean": -3.998,
-     "sd": 0.198,
-     "max": -3.696,
-     "z": 2.1,
+     "mean": -3.94,
+     "sd": 0.129,
+     "max": -3.765,
+     "z": 6.1,
      "p": 0.1429
     }
    },
-   "power": -4.165,
-   "verdict": "weak",
-   "notes": "claimed per-occurrence score -3.573; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -4.165"
+   "power": -4.071,
+   "verdict": "pass",
+   "notes": "claimed per-occurrence score -3.156; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -4.071"
   },
   "class": "read",
   "key": "recovered",
@@ -181,7 +205,8 @@
   "verification": [
    "contemporary decipherment",
    "independent clear copy",
-   "matched control"
+   "matched control",
+   "statistical test"
   ],
   "provenance": "contributed",
   "credits": [
@@ -223,41 +248,36 @@
     "transcription": "ciphers/499.txt",
     "decryption": "decryptions/499.txt",
     "contemporary": "clear/499.txt",
-    "reading": "ww1ciphers_lasry_texts/499_reading.md",
+    "reading": "reading_page_499.md",
     "language": "en",
     "state": "read",
     "cipher_markup": ">",
     "summary": "Phipps seeks approval for a series of staff moves including a transfer to the Red Sea and a possible appointment at Talodi.",
-    "note": "17 sure cipher words of 24. Square brackets mark readings supplied or corrected from the separate clear copy. Edge letters are in the literal decode. These are diagnostics of the substitution against the clerk’s text. State and counts of 31 December 2026, after George Lasry's reading (https://www.ww1ciphers.com/m/4462) was compared with our decryption: before, decoded, not read, None; the earlier reading stays in reading_499.md.",
+    "note": "22 of 24 cipher words are the output of the key. Two (Wills, and the to before Talodi) come from the clerk's clear copy of the same telegram and stand in italics in the reading. Edge letters are in the literal decode.",
     "cipher_words": 24,
-    "holes": 6,
-    "read_share": 0.75,
+    "holes": 0,
+    "read_share": 1.0,
     "reading_review": {
-     "grade": "B",
+     "grade": "A",
      "by": "Claude Opus 5.6 (AI agent, for the maintainers); not a person",
      "date": "2026-12-31",
      "reader_kind": "model",
      "independent": false,
-     "note": "Read as sentences: George Lasry's text with every word that our decryption does not give letter for letter in brackets; 18 of 24 stand. The sense holds around the holes."
+     "note": "Read as sentences against the clerk's clear copy; the three passages are whole."
     }
    }
   ],
   "gaps": [
    {
-    "item": "499: Matthew, from, promotion, Wills, sending, Sea and the third run's opening to.",
-    "blocker": "workable",
-    "detail": "The separate clear copy supplies damaged or discrepant text. A further cipher witness could test whether the differences are in the copy or readings."
-   },
-   {
-    "item": "Unmatched letters at the boundaries and within run B",
+    "item": "edge letters Z, WPYZ (or WXYZ), QRS and one letter at the name Wills",
     "blocker": "too-short",
-    "detail": "A single message does not establish a padding rule. All letters are retained."
+    "detail": "Too few to show a rule."
    }
   ],
-  "notes": "Until 31 December 2026: Key reconstruction only. The separate contemporary copy supplies the prose. The key output has several discrepancies and no independent reading is claimed.",
-  "fraction_read": 0.75,
+  "notes": "Until 31 December 2026: key reconstruction only, then read in part (18 of 24 by the key alone, from a transcription with five wrong groups).",
+  "fraction_read": 1.0,
   "fraction_read_unit": "words",
   "fraction_read_method": "measured",
-  "fraction_read_source": "18 of 24 cipher words come out letter for letter; the clerk's clear copy supplies the rest and is not counted."
+  "fraction_read_source": "24 of 24 cipher words: 22 by the key, 2 by the clerk's clear copy of the same telegram (README Conventions: a word is read when the key gives it or the plain text beside it does)."
  }
 }
