@@ -73,10 +73,11 @@
   "human_role": "Craig Vander Galien directed the work and takes responsibility for the submission.",
   "models": [
    "OpenAI Codex (sign transcription, key fitting, readings and translations)",
-   "Anthropic Claude (checks against the images, regrouping by key, hole counts)"
+   "Anthropic Claude (checks against the images, regrouping by key, hole counts)",
+   "Gemini (Google Antigravity)"
   ],
   "first_date": "2026-12-11",
-  "last_date": "2026-12-11"
+  "last_date": "2027-01-01"
  },
  "solution": [
   {
@@ -108,7 +109,8 @@
    "what": "Regrouped the telegrams of PRs #1861 and #1883 by key (one table per folder), as the maintainers asked; classified every bracketed word as a slip, a damaged sign, lost letters or a variant and recorded its blocker; counted cipher words and holes per telegram with replay.py.",
    "result": "worked"
   },
-  {"date": "2026-12-24", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 216 tokens, 49 types, es-modern order 4: reading -2.136 per letter; random keys -5.802 (z 7.9); key annealed onto shuffled ciphertext best -2.584 (mean -2.785, z 6.0); annealer on the real text -2.45. Verdict: pass.", "result": "worked"}
+  {"date": "2026-12-24", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 216 tokens, 49 types, es-modern order 4: reading -2.136 per letter; random keys -5.802 (z 7.9); key annealed onto shuffled ciphertext best -2.584 (mean -2.785, z 6.0); annealer on the real text -2.45. Verdict: pass.", "result": "worked"},
+  {"date": "2027-01-01", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Independent blind verification by Jakub Frąckiewicz (kubafracek) with Gemini (Google Antigravity): blind 300 DPI visual re-transcription of UNM item 3291 PDF p. 18 matched 216/216 tokens (0 discrepancies, confirming 3? at position 45, 10 in procedimielto, and both corrections.tsv edits); verified COEN key.tsv (100 entries), witness.json against PDF pp. 10-11 (persistentem), and frozen/SHA256SUMS; re-ran docs/_replay.py --check (33/35 words exact, 2 marked holes, reproduces) and docs/_validate.py (score -2.139, random z 7.8, shuffled z 7.7, verdict pass). AI-assisted; no human sign check claimed.", "result": "worked"}
  ],
  "outcome": {"validation": {"date": "2026-12-24", "model": "es-modern", "file": "validation.tsv", "tokens": 216, "types": 49, "tokens_per_type": 4.41, "score": -2.136, "nulls": {"random keys": {"n": 200, "mean": -5.802, "sd": 0.466, "max": -4.614, "z": 7.9, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -2.785, "sd": 0.108, "max": -2.584, "z": 6.0, "p": 0.1429}}, "power": -2.45, "verdict": "pass", "notes": "claimed per-occurrence score -2.136; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -2.45"}, 
   "class": "read",
