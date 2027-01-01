@@ -91,6 +91,31 @@
   });
   host.append(wrap);
 })();
+// Community news: the read bar of 1 January 2027.
+(function(){
+  const KEY='notice-read-bar-2027-01-01';
+  try{ if(localStorage.getItem(KEY)==='off' || sessionStorage.getItem(KEY)==='seen') return; }catch(e){}
+  if(new URLSearchParams(location.search).has('nonotice')) return;
+  const host=document.querySelector('#project');
+  if(!host) return;
+  const wrap=document.createElement('details');
+  wrap.className='hc-notice';
+  wrap.innerHTML=`<summary>Community news &middot; What counts as &ldquo;read&rdquo; has changed</summary>
+    <p><strong>1 January 2027.</strong> A text now counts as <strong>read</strong> when at least 75% of its cipher words read as sense, and as <strong>read in part</strong> from 40%. The bar was 95% before, which was harsh, above all on code books. The new thresholds are the ones George Lasry uses for deciphered and partially deciphered.</p>
+    <p>One rule stays: the words must build coherent sentences. Loose words are &ldquo;decoded, not read&rdquo; at any percentage.</p>
+    <p>We applied the new bar to the counts already on record: 615 targets moved up to read, and 34 moved down to not read. No text was deciphered or counted again, and the percentages on the pages are the same as before. Where a page still mentions 95%, it says that this was the earlier bar. <a href="method.html#decoded-is-not-read">How we decide what is read</a>.</p>
+    <p>If the label on your contribution looks wrong, please <a href="https://github.com/dbourdeau/cyphersolver/issues" target="_blank" rel="noopener">open an issue</a>.</p>
+    <div class="row"><label><input type="checkbox"> Don't show this again</label><button class="ok" type="button">Close</button></div>
+`;
+  wrap.querySelector('.ok').addEventListener('click',()=>{
+    try{
+      if(wrap.querySelector('input').checked) localStorage.setItem(KEY,'off');
+      sessionStorage.setItem(KEY,'seen');
+    }catch(e){}
+    wrap.remove();
+  });
+  host.append(wrap);
+})();
 // Keep the community announcement available without covering the page.
 (function(){
   const KEY='notice-hc2027-v2';
