@@ -1,0 +1,184 @@
+{
+ "schema_version": 1,
+ "target": "pericard1593",
+ "title": "Pericard, Paris, 21 July 1593: intercepted note in figures and cover words (BnF fr. 3984 f. 152)",
+ "documents": [
+  {
+   "id": "f152",
+   "read": "read in part",
+   "shelfmark": "BnF, MS Français 3984, no. 73, f. 152r (Gallica btv1b9060633d f280)",
+   "date": "21 July 1593",
+   "year": 1593,
+   "country": "France",
+   "route": "Paris -> unnamed correspondent",
+   "language": "French",
+   "pages": 1,
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "none found; Memoires de Nevers (1665) not paged through",
+    "partial": false
+   },
+   "length": {
+    "tokens": 108,
+    "distinct": 31,
+    "unit": "mixed"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "BnF openapi IIIF",
+    "image_quality": "good"
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic",
+   "nomenclator"
+  ],
+  "summary": "One letter per sign: figures 1-20, and cover words (planets, money, others) as homophones for thirteen letters; four words of the Lord's Prayer stand for persons or powers.",
+  "symbol_kind": "digits and letters",
+  "distinct_symbols": 31,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "kinds": [
+    "names"
+   ]
+  },
+  "nulls": {
+   "present": false,
+   "count": 0
+  },
+  "key_order": "random",
+  "word_division": "none"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "Satoshi Tomokiyo, cryptiana league.htm, lists it as undeciphered",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "cleartext context"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Jakub Frackiewicz directed the work.",
+  "models": [
+   "Claude (Anthropic) through Claude Code"
+  ],
+  "tools": [
+   "decode.py",
+   "control.py"
+  ],
+  "first_date": "2027-01-01",
+  "last_date": "2027-01-01"
+ },
+ "solution": [
+  {
+   "date": "2027-01-01",
+   "kind": "reading",
+   "technique": [
+    "repeat/pattern analysis",
+    "contextual inference",
+    "manual reconstruction"
+   ],
+   "what": "Values found by hand from repeated figures and the clear sentences. Transcription and reading grew together; not blind.",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "sibling key",
+   "technique": [
+    "key matching"
+   ],
+   "what": "After hashing: the period key Pericard - St Laurin (fr. 3995 f. 91v) and Tomokiyo's key for Pericard to Mercoeur (fr. 3984 no. 69) are other ciphers.",
+   "result": "ruled out"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "control.py: 17 of 22 spelled words in the French word list; 20,000 shuffled keys 1.55 on average, 8 at best. Word limits are those of the reading.",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "literature search",
+   "what": "Tomokiyo's pages, project files and two web searches: no decipherment or printed text found.",
+   "result": "partial"
+  },
+  {"date": "2027-01-01", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 104 tokens, 27 types, fr-1600-letters order 4: reading -1.965 per letter; random keys -4.803 (z 5.3); key annealed onto shuffled ciphertext best -2.415 (mean -2.582, z 4.5); annealer on the real text -1.945. Verdict: pass.", "result": "worked"}
+ ],
+ "outcome": {"validation": {"date": "2027-01-01", "model": "fr-1600-letters", "file": "validation.tsv", "tokens": 104, "types": 27, "tokens_per_type": 3.85, "score": -1.965, "nulls": {"random keys": {"n": 200, "mean": -4.803, "sd": 0.533, "max": -3.378, "z": 5.3, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -2.582, "sd": 0.137, "max": -2.415, "z": 4.5, "p": 0.1429}}, "power": -1.945, "verdict": "pass", "notes": "claimed per-occurrence score -1.965; polyphony 0.0; 4 unread tokens left out; annealer on the real text from random keys reached -1.945"}, 
+  "class": "read in part",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "No key or clear copy was used; the clear sentences of the same slip gave context.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 0.769,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "20 of 26 cipher words sure; 'en' and 'emmenent' probable, four cover names not identified.",
+  "verification": ["matched control", "statistical test"],
+  "provenance": "contributed",
+  "key_file": "key.tsv",
+  "notes": "Short cipher (108 signs). Whether this is the first decipherment is not claimed: none was found.",
+  "gaps": [
+   {
+    "item": "cover names Adveniat, Regnum, Tuum, Fiat",
+    "blocker": "no-key-material",
+    "detail": "one use each; other letters in this cipher would be needed"
+   },
+   {
+    "item": "addressee",
+    "blocker": "no-key-material",
+    "detail": "not named on the slip"
+   }
+  ],
+  "credits": [
+   {
+    "who": "kubafracek",
+    "role": "solution",
+    "date": "2027-01-01",
+    "note": "Transcription, key, reading and translation, with Claude (Anthropic) through Claude Code."
+   },
+   {
+    "who": "tomokiyo",
+    "role": "pointer",
+    "note": "Listed the letter as undeciphered.",
+    "source": "cryptiana league.htm"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "f152",
+    "label": "Pericard, Paris, 21 July 1593, BnF fr. 3984 f. 152",
+    "language": "fr",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "state": "read in part",
+    "cipher_words": 26,
+    "holes": 6,
+    "read_share": 0.769,
+    "summary": "Paris is in turmoil; the League's weak forces have withdrawn to Flanders, Belin has left to renew the truce, and the ministers of two powers hidden under cover names say they will leave."
+   }
+  ]
+ }
+}
