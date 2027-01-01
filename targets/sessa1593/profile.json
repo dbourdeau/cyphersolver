@@ -95,6 +95,37 @@
     "image_quality": "fair",
     "notes": "sense.tsv: 21 cipher lines re-transcribed 5 Oct 2026 from a 3600-px crop, glosses read where legible; 510 groups"
    }
+  },
+  {
+   "id": "1424-43",
+   "read": "read in part",
+   "shelfmark": "AGS, EST,LEG,1424,43 (PARES 3645975)",
+   "date": "1592-06-25",
+   "year": 1592,
+   "country": "Italy",
+   "route": "Pedro de Mendoza, conde de Binasco, Genoa -> Philip II",
+   "language": "Spanish",
+   "pages": 3,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment filed with it (PARES description: 'Carta parcialmente cifrada', no 'Descifrada en' link, checked 28 Oct 2026).",
+    "partial": false
+   },
+   "length": {
+    "tokens": 729,
+    "unit": "mixed",
+    "measured": true,
+    "file": "binasco1592/transcription/t43_p1_cipher.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Claude (Opus) for Brice Dudout, 28 Oct 2026, one pass (binasco1592/transcription/t43_p1-3_cipher.txt)",
+    "image_quality": "good",
+    "notes": "729 units over three images (18 + 23 + 7 lines); no second blind pass yet."
+   }
   }
  ],
  "system": {
@@ -312,11 +343,31 @@
    "result": "failed"
   },
   {"date": "2026-10-24", "kind": "verification", "what": "Read bar applied per document (v10): 2 of 2 documents marked read measure under 95% of words read as sense (v2_score explicit holes) and are now read in part; read_share recorded for each.", "result": "partial"},
-  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 2 texts now read; class stays read in part. No word was read or counted again.", "result": "partial"}
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 2 texts now read; class stays read in part. No word was read or counted again.", "result": "partial"},
+  {
+   "date": "2027-01-01",
+   "kind": "verification",
+   "what": "Merged with binasco1592 under the one-key rule (Daniel Bourdeau's decision). Brice Dudout's table of 1592, rebuilt without the sheet, compared with key92.tsv: 56 of 57 attested syllables equal; 98 is xo there, xi here. The sheet gives Zim = lugar (4 places), rol = election, gim = fuerca and confirms mel = dinero in Binasco's letter; not yet counted.",
+   "result": "worked"
+  }
  ],
  "outcome": {
   "method": "read with known key",
   "method_basis": "Tomokiyo's cryptiana key image of the Spanish Cipher 1592-93 cites these folios (fr. 3983 ff. 98, 162), and the office's own key at BnF fr. 3995 f. 97 (DECODE R4076-R4077, returned by a search for these correspondents) supplied the nomenclator; the interlinear gloss on no. 47 checked it.",
+  "parts": [
+   {
+    "label": "Miranda and Sessa 1593",
+    "method": "read with known key",
+    "extent": "partial",
+    "basis": "The office's own key, BnF fr. 3995 f. 97, and Tomokiyo's table: 982 of 1,310 groups in the letters that read."
+   },
+   {
+    "label": "Binasco 1592",
+    "method": "key recovered based on adjacent plaintext",
+    "extent": "partial",
+    "basis": "Key rebuilt by Brice Dudout from sibling letters and their decipherments of the time, without the sheet: 342 of 399 cipher tokens sure. 56 of its 57 syllables equal the sheet f. 97."
+   }
+  ],
   "contribution": [
    "transcription",
    "key extended or corrected"
@@ -350,6 +401,21 @@
     "item": "no. 45 decoded, not read (0.50 clean sentences on explicit holes, verify v8 23 Oct 2026): open groups in the opening, the residence passage and the close",
     "blocker": "no-key-material",
     "detail": "nomenclature groups not on the f. 97 sheet (ʃo, 9̈4, ʒe, Val, ral, ʃep, pir) and unresolved syllables; no contemporary decipherment of no. 45"
+   },
+   {
+    "item": "Binasco 1592: validation on a fresh portion of 300+ units in the hand of 1424,78",
+    "blocker": "needs-physical-access",
+    "detail": "pairs online in legajo 1424 used up or struck through; original cipher of 1424,72 and originals of 1424,70/71/75 not found online"
+   },
+   {
+    "item": "Binasco 1592: Second blind transcription pass of AGS EST,LEG,1424,43",
+    "blocker": "needs-physical-access",
+    "detail": "PARES 3645975 returned HTTP 429 during review. Left open at the merge (decision by Daniel Bourdeau, 1 Dec 2026)."
+   },
+   {
+    "item": "Binasco 1592: codes ne, Jas, dir, tur, dis, Jee, qua(e)",
+    "blocker": "open-codes",
+    "detail": "not on the sheet f. 97, or its value does not fit (dis = alli). dir = mas and tur = oficio are proposed from the letter of 1595. Zim = lugar, rol = election and gim = fuerca are on the sheet since the merge of 1 Jan 2027, but are not yet in the count of 342 of 399."
    }
   ],
   "provenance": "mixed",
@@ -378,6 +444,13 @@
     "who": "contemporary",
     "role": "key or decipherment used",
     "note": "the office's own key at BnF fr. 3995 f. 97 (DECODE R4076-R4077) and the interlinear gloss on no. 47"
+   },
+   {
+    "who": "dudout",
+    "role": "solution",
+    "note": "Binasco's letter of 1592 (AGS EST,LEG,1424,43; PR #749): transcription, key rebuilt from decipherments of the time without the sheet, tests and reading (Claude for Brice Dudout).",
+    "date": "2026-11-17",
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/749"
    }
   ],
   "texts": [
@@ -446,8 +519,38 @@
     "read_share": 0.917,
     "state": "read",
     "note": "24 Oct 2026: 91.7% of the words of no47_reading.md read as sense (v2_score explicit holes); coherent sentences but under the 95% read bar, so read in part."
+   },
+   {
+    "doc": "1424-43",
+    "label": "Binasco to Philip II, Genoa, 25 June 1592, cipher parts",
+    "transcription": [
+     "binasco1592/transcription/t43_p1_cipher.txt",
+     "binasco1592/transcription/t43_p2_cipher.txt",
+     "binasco1592/transcription/t43_p3_cipher.txt"
+    ],
+    "decryption": [
+     "binasco1592/reading/t43_reading_es.txt"
+    ],
+    "summary": "A Corsican privateer recruiting in a Genoese port for Provence; Montmorency at Villeneuve treating with the consuls of neighbouring places to keep them loyal and to ask them for money to raise men, meaning to join the ‹digue› forces (perhaps Lesdiguières) and to recover places that Savoy seems to have taken from him; Lorraine, Béarn and the election; Genoa resolves to fortify Savona and La Spezia.",
+    "language": "es",
+    "reading": "binasco1592/reading/t43_reading_es.txt",
+    "translation": "binasco1592/reading/t43_reading_en.md",
+    "state": "read in part",
+    "read_share": 0.857,
+    "reading_review": {
+     "grade": "B",
+     "by": "Claude (AI agent) for Daniel Bourdeau, maintainer review",
+     "date": "2026-12-01",
+     "reader_kind": "model",
+     "independent": true,
+     "note": "Read as sentences against t43_reading_en.md: P1, P1b and P2 hold together as reports (the Corsican privateer and Binasco's protest to the Doge and Senate; Montmorency at Villeneuve via the vice-legate of Avignon; Lorraine, the election, the nobility leaning to Bearn), with unread codes marked in place in most sentences; P3 (Savona, La Spezia) is fragmentary. B: holes in many clauses, one transcription pass only, key not validated; images not seen by the reviewer."
+    },
+    "note": "Author note (the contributor's model review, not the reviewer's; moved here 1 Dec 2026): grade B by Codex (independent text review), 2026-11-29: Read the filed Spanish and English together. Connected passages report the Genoese privateer, Montmorency near Villeneuve and the Duke of Lorraine’s men at Nancy. The Genoese council passage fragments at Savona and La Spezia. The supplied money and men follow the recorded key glosses and remain probable. The archive image and held-out evidence were unavailable for this review."
    }
   ],
-  "key_file": "key92.tsv"
+  "key_file": [
+   "key92.tsv",
+   "binasco1592/key_v2.json"
+  ]
  }
 }

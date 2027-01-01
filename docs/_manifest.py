@@ -1512,11 +1512,6 @@ PAGES = [
          blurb='The governor of Louisiana writes openly that the warehouses are bare, and in cipher what is missing: guns, shirts, kettles and blankets. The key comes from another letter that the ministry&rsquo;s clerks deciphered in 1742. 5 of 7 cipher words. Contributed by Andrew Beling.',
          quote='among others guns, shirts, kettles and blankets',
          rights='Archives nationales d&rsquo;outre-mer, Aix-en-Provence (scan linked, not reproduced); transcription, key and reading by Andrew Beling, with AI agents (PR #4311)'),
-    dict(slug='binasco1592', label='Binasco to Philip II 1592', year='1592', y=1592.48, place='Genoa &rarr; Philip II', st='partial', stt='key from sibling decipherments, partial',
-         title='Pedro de Mendoza, conde de Binasco, to Philip II, Genoa, 25 June 1592',
-         blurb='A partly ciphered letter of Philip II&rsquo;s man at Genoa with no decipherment filed with it (AGS EST,LEG,1424,43). Claude, for Brice Dudout, learnt the key, a numeric syllabary in rows of five with a letter nomenclator, from sibling letters in the same hand and their decipherments of the time, and decoded it in part, 342 of 399 cipher tokens sure: a Corsican privateer recruiting for Provence, Montmorency at Villeneuve, Genoa fortifying Savona and La Spezia. The key stayed below the bar on its held-out tests (the contributor&rsquo;s record).',
-         quote='&ldquo;Haviendo venido a mi noticia que en este &lsaquo;Zim&rsaquo; ay un &lsaquo;ne&rsaquo; corso&rdquo;',
-         rights='Archivo General de Simancas (PARES), Estado, legajo 1424; transcription, key and reading by Brice Dudout with Claude'),
     dict(slug='lacroix1607', label='La Croix to Henri IV 1607', year='6 May 1607', footer_date='December 2026', y=1607.34, place='Turin &rarr; Henri IV', st='solved', stt='key from external plaintext',
          title='Jean de La Croix de Chevri&egrave;res to Henri IV, Turin, 6 May 1607',
          blurb='The cipher ending of a dispatch from the ambassador in Turin to Henri IV, with signs, syllables, short numbers and ordinary words used as cover names. A clerk wrote the French over the cipher of the dispatch signed 11 May; Craig Vander Galien, with AI tools, rebuilt the key from those glosses and tested it on a dispatch of 13 May (28 of 78 groups exact). 164 of 170 cipher groups are read, 150 of them by the glosses alone: a design concerning Geneva, the election to the Empire, the peace of Italy, L&eacute;opold&rsquo;s marriage, the Marquis of Castillon. With a clear copy of the passage, found in the same volume on 23 December 2026, it is 164 of 170.',
@@ -6396,7 +6391,7 @@ PAGES = [
     dict(slug='sessa1593', label='Miranda, Sessa 1593', year='1593', y=1593.2, place='Naples, Rome', st='partial', stt='key found, all three read in part',
          author='Arya Sanketbhai Patel',
          title='Spanish despatches of 1593 in the office cipher: Miranda, Sessa',
-         blurb='Three Spanish despatches of 1593 in the Spanish office cipher of 1592&ndash;93 (BnF fr. 3983 nos. 45, 79; fr. 3984 no. 47), with no published decipherment. Tomokiyo&rsquo;s reconstructed key lacked the code list; the Spanish office&rsquo;s own key, found through DECODE in BnF fr. 3995 f. 97, supplied it. 92.5% of the groups read as sense, checked against the 1593 gloss on no. 47. A fourth letter filed with them, in another cipher, has its own page.',
+         blurb='Three Spanish despatches of 1593 in the Spanish office cipher of 1592&ndash;93 (BnF fr. 3983 nos. 45, 79; fr. 3984 no. 47), with no published decipherment. Tomokiyo&rsquo;s reconstructed key lacked the code list; the Spanish office&rsquo;s own key, found through DECODE in BnF fr. 3995 f. 97, supplied it. 92.5% of the groups read as sense, checked against the 1593 gloss on no. 47. A fourth letter filed with them, in another cipher, has its own page. Two more letters in the same key are here: the count of Binasco to Philip II, 1592, whose key Brice Dudout rebuilt without the sheet, and Philip II to the Count of Fuentes, 1595.',
          quote='&ldquo;con este achaque, que siendo confidente &hellip; a costa de la bolsa&rdquo; &middot; Miranda to Feria, Naples, 25 February 1593',
          rights='Manuscript images: Biblioth&egrave;que nationale de France'),
     dict(slug='ibarra1593', label='Ibarra from Paris 1593', year='1593', y=1593.52, place='Paris', st='stuck', stt='key applied, not read',
@@ -9035,7 +9030,6 @@ IMAGES['blaufeldt1646'] = ('blaufeldt1646_lead.jpg', 'The cipher lines of inv. 2
 IMAGES['beuningen1656'] = ('beuningen1656_april.jpg', 'Van Beuningen to De Witt, 16 April 1656: the passage in numbers', 'Nationaal Archief, The Hague, 3.01.17 (Johan de Witt), inv. 1536, scan 32 (CC0)')
 IMAGES['fuensalida1688'] = None
 IMAGES['fermoy1921'] = None
-IMAGES['binasco1592'] = None
 IMAGES['bienville1742'] = None
 IMAGES['heinsberg1469'] = None
 IMAGES['hiroshima1894'] = None

@@ -61,7 +61,7 @@ With key v3 the first five learning letters score 0.98-1.00, but the four added 
 
 ## Prior art (23 December 2026)
 
-- This repository, pull requests and issues: nothing on Mss/8695 apart from #3283 (`vivas1610`, another cipher of the same volume). No target on Philip III's letters to Fuentes. The key tables of `sessa1593` (1592) and `binasco1592` were looked at: they are other ciphers. Other Spanish keys of the repository were not compared one by one.
+- This repository, pull requests and issues: nothing on Mss/8695 apart from #3283 (`vivas1610`, another cipher of the same volume). No target on Philip III's letters to Fuentes. The key tables of `sessa1593` (1592) and `sessa1593/binasco1592` were looked at: they are other ciphers. Other Spanish keys of the repository were not compared one by one.
 - Cryptiana `spanish4.htm` (Philip III): describes Cg.48 (1604-1618, from Devos), a general cipher whose nomenclator also uses numbers in the 200s and 400s. Its tables are not printed there, so we could not compare; Cg.48 may be this cipher or a relative. Cp.58 (1604) and Cg.47 (1604) are described as different in structure.
 - DECODE public list of records (metadata, checked the same day for #3283): no entry for Mss/8695 or the Count of Fuentes in 1605.
 - Not consulted: Devos 1950, the source of Cg.48. A comparison by someone with the book would settle whether this key is already printed.

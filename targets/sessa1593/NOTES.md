@@ -8,8 +8,9 @@ f. 97) recovered, all three leaves located on the images and read line by line, 
 open. Written up as `docs/sessa1593.html`.
 
 Same key, added 1 Jan 2027: [`fuentes1595/`](fuentes1595/NOTES.md), Philip II to the Count of Fuentes, 17 September 1595 (BNE Mss/775, issue #5975), read by
-Carlos Ortega (coforfe). [`binasco1592`](../binasco1592/NOTES.md) is in this key as well: Brice Dudout rebuilt the table there without the sheet. The two
-folders stay apart for now. Values from the letter of 1595 to try on the open codes here: `ner` *necessario* (no. 45 line 11), `dir` *más*, `xur` *para que*.
+Carlos Ortega (coforfe). [`binasco1592/`](binasco1592/NOTES.md), the conde de Binasco to Philip II, 25 June 1592 (AGS EST,LEG,1424,43, PR #749), is in this key as well: Brice
+Dudout rebuilt the table without the sheet, and 56 of his 57 syllables equal it (only 98 differs: *xo* there, *xi* here). Merged into this entry on
+1 Jan 2027 under the one-key rule (Daniel Bourdeau's decision); its row in `results.json` stays apart, because its key was found in another way. Values from the letter of 1595 to try on the open codes here: `ner` *necessario* (no. 45 line 11), `dir` *más*, `xur` *para que*.
 
 22 Oct 2026, reading audit (George Lasry's test: can sentences be built and translated?): the audit graded this D
 on the first-pass files `reading45.md`, `reading79.md`, `reading47.md`, which have `·` in most lines. The reading is
@@ -340,6 +341,8 @@ renamed no-key-material.
 - nos. 45, 79, 47: 22 code groups not on the f. 97 sheet (Val, ral, ʃep, ner, ʒe, pir, mil, is, xom, mal, rili, mos, ʃer, hir, hum, us, ho, yos, ∂ir, lir, xox, ru) - blocker: no-key-material; sheet re-read 5 Oct for them, each occurs once or twice
 - nos. 45, 79, 47: about 75 syllable groups of doubtful reading (slips, ambiguous hooks), listed per line in sense.tsv - blocker: no-key-material; no gloss or second copy settles them
 - no. 45 decoded, not read (v8 23 Oct 2026: 0.50 clean sentences on explicit holes) - blocker: no-key-material; open groups not on the f. 97 sheet, no decipherment of no. 45
+
+- Binasco 1592: see [`binasco1592/NOTES.md`](binasco1592/NOTES.md): codes ne, Jas, dir, tur, dis, Jee, qua(e) - blocker: open-codes; second blind transcription - blocker: needs-physical-access; recount with the values of the sheet (Zim *lugar*, rol *election*, gim *fuerça*) not yet made
 
 ## Escalation
 - [x] siblings: fr. 3995 ff. 94, 96, 98, 101 opened next to the key; no. 47 used as the crib for the others; open codes pooled across the three letters (xor, pal, ʃo, 4̈9 solved jointly)

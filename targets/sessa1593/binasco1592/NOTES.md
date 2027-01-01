@@ -2,10 +2,20 @@
 
 Status: read in part (342 of 399 cipher tokens secure (85.7%); key not validated at the programme's bar; the measured check of 14 Nov 2026 failed its criterion).
 
-Same key (noted 1 Jan 2027, review of issue #5975 by Carlos Ortega): this is the office cipher of 1592-1593 of [`sessa1593`](../sessa1593/NOTES.md),
-where the sheet of the time is (BnF fr. 3995 f. 97); only 98 differs (*xo* here, *xi* there). Philip II's letter to Fuentes of 17 September 1595
-([`sessa1593/fuentes1595`](../sessa1593/fuentes1595/NOTES.md)) was read with the table of this folder. The folders stay apart for now.
-Values to try on the open codes here: `tur` *oficio*, `xur` *para que*.
+Part of the entry [`sessa1593`](../NOTES.md) since 1 Jan 2027 (one key, one entry; Daniel Bourdeau's decision). The profile of this letter before the merge
+is `profile_before_merge.json`; its text and its gaps are now in `../profile.json`. Older paths `targets/binasco1592/` mean this folder.
+
+## The sheet of the time (added 1 Jan 2027)
+The key is the Spanish office cipher of 1592-1593. Its sheet survives: BnF fr. 3995 f. 97 (`../key92.tsv`). Compared by script:
+- **Syllables:** of the 57 values attested here, 56 equal the sheet. 98 is *xo* here, *xi* there. (104 *za* is written 04 with a mark on the sheet.)
+- **Code words on both:** ge *aqui*, Tas *Rey*, vos *Roma*, pa *carta*, mu *camino*, cer *manera*, dam *fin*, 61T *tiempo*, mel *dinero*.
+- **Open codes that the sheet gives:** `Zim` (ʒim) *lugar*, four places; `rol` *election*, one place; `gim` *fuerça*, one place. All fit: "en este lugar ay un ‹ne› corso",
+  "recobrar algunos lugares", "para la election de Rey", "y no huviere fuerças de V.M.".
+- **On the sheet, but it does not fit:** `dis` *alli* ("se van haziendo grandes ‹dis›").
+- **Proposed from the letter of 1595** ([`../fuentes1595`](../fuentes1595/NOTES.md)), not on the sheet: `dir` *más*, which fits both places ("no salga gente sin su licencia y más para", "no desvelandose ellos en más que en las cosas de sus negocios"); `tur` *oficio*; `xur` *para que*.
+
+These values are **not** yet in the reading file or in the count of 342 of 399. A slip to correct there: in "el dicho [Zim] corso" the transcription (T11) has `ne`, not `Zim`; so `Zim` stands four times, not five.
+The sheet is an outside check of the table: the remark "key not validated" below dates from before it was compared.
 
 Sibling of catalogue 754 (Spanish embassy in Genoa, 1565-1603). The 1424,79 row removed earlier as "existing" is the
 period decipherment of 1424,78 and serves here as key material only.
