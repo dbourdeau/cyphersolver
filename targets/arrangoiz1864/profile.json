@@ -87,10 +87,11 @@
    "docs/_validate.py"
   ],
   "models": [
-   "Claude Opus 5.6"
+   "Claude Opus 5.6",
+   "Gemini (Google Antigravity)"
   ],
   "first_date": "2026-12-21",
-  "last_date": "2026-12-21"
+  "last_date": "2027-01-01"
  },
  "solution": [
   {
@@ -145,6 +146,12 @@
    ],
    "what": "Statistical validation (docs/_validate.py): 72 tokens, 36 types, es-modern order 4: reading -2.286 per letter; Verdict: too short.",
    "result": "partial"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "verification",
+   "what": "Independent blind visual transcription of all 77 signs on CEHM-Carso IX-1.2-8.142.1 image 6 by Jakub Frąckiewicz (kubafracek) with Gemini (Google Antigravity), before viewing repository files: 77/77 token matches and 17/17 word-group matches (0 discrepancies), zoomed check of overwritten 7/3, 1/2 (over 7/4) and 2/4, independent key.tsv audit (41 types: 15 repeated/51 occ, 21 single/21 occ, 5 open/5 occ), plus replay.py, docs/_replay.py --check (72/72 units exact, 0 unmarked differences) and docs/_validate.py (score -2.286, verdict too short). AI-assisted; no human sign check.",
+   "result": "worked"
   }
  ],
  "outcome": {
