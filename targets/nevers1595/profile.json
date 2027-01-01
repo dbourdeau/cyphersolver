@@ -12,24 +12,24 @@
    "route": "Louis de Gonzague, duc de Nevers (Saint-Quentin) -> Nicolas de Neufville, seigneur de Villeroy (court); Nevers's file copy",
    "language": "French",
    "cleartext_in_document": "mostly clear",
-   "read": "not read",
+   "read": "read in part",
    "plaintext": {
     "location": [
      "none"
     ],
-    "source": "No decipherment on the copy; the Memoires de Nevers (1665) t. 2 does not print the letter (Gallica full-text search on its clear phrases)."
+    "source": "No decipherment on the copy; the Memoires de Nevers (1665) t. 2 does not print the letter (Gallica full-text search on its clear phrases, 22 September 2026)."
    },
    "length": {
-    "tokens": 753,
+    "tokens": 618,
     "unit": "mixed",
     "measured": true,
-    "file": "ct_f148r.txt"
+    "file": "ct.txt"
    },
    "transcription": {
     "by": "llm from images",
-    "source": "Gallica IIIF native resolution (7640 px spreads)",
+    "source": "BnF IIIF images of canvases 161 and 162",
     "image_quality": "good",
-    "notes": "First pass, one token per sign; the small circle (o) and the zero of '20' are not distinguished; marks over figures (dots) mostly not recorded. Lengths: 301 tokens on f. 148r (ct_f148r.txt) + 452 on ff. 148v-149r (ct_f148v_149r.txt)."
+    "notes": "New transcription of 1 January 2027 by an AI agent: signs that the first pass joined are separated, and two lines of f. 148v that it missed are added. No person has checked it. The first pass (ct_f148r.txt, ct_f148v_149r.txt) is kept for the record."
    }
   }
  ],
@@ -38,9 +38,9 @@
    "homophonic",
    "nomenclator"
   ],
-  "summary": "Clear letter with 17 inserted runs of mixed figures (1 and 2 dominate) and about 45 other signs (Greek-like letters, crossed signs, italic letters). Clear code number 72 in the text.",
+  "summary": "Clear letter with 14 cipher passages. Figures 1-27 and about 45 drawn signs stand for single letters, two signs for the syllables re and de, and a few signs for whole words (Roy, hommes, faire, nous, les, bien, un, et). 72 in the clear text stands for the enemy.",
   "symbol_kind": "digits and symbols",
-  "distinct_symbols": 54,
+  "distinct_symbols": 92,
   "diacritics": {
    "used": true
   },
@@ -48,13 +48,18 @@
    "used": true
   },
   "nomenclator": {
-   "present": true
+   "present": true,
+   "kinds": [
+    "syllables",
+    "common words"
+   ]
   },
   "nulls": {
    "present": false
   },
-  "key_order": "unknown",
-  "notes": "The sign family matches fr. 3995 no. 76 (ff. 142v-143r) and no. 66, but neither assignment reads."
+  "key_order": "random",
+  "word_division": "none",
+  "notes": "Nulls are possible (the sign u) but not shown. Figures are not separated on the page."
  },
  "conditions": {
   "prior_solution": {
@@ -69,18 +74,21 @@
    "sibling key"
   ],
   "attack": "ciphertext-only",
-  "human_role": "Target chosen by the user from the catalogue; no hand help.",
+  "human_role": "First session: target chosen by the user from the catalogue. Second session: an AI agent did the work on the contributor's behalf; no person has checked it.",
   "tools": [
    "curl",
    "PIL",
-   "lang n-gram models"
+   "lang n-gram models",
+   "solver.c",
+   "check.py"
   ],
   "models": [
-   "claude-opus-5-5"
+   "claude-opus-5-5",
+   "claude-opus-5-6"
   ],
-  "sessions": 1,
+  "sessions": 2,
   "first_date": "2026-09-22",
-  "last_date": "2026-09-22"
+  "last_date": "2027-01-01"
  },
  "solution": [
   {
@@ -97,13 +105,23 @@
   },
   {
    "date": "2026-09-22",
-   "kind": "statistics", "technique": ["frequency analysis", "repeat/pattern analysis"],
+   "kind": "statistics",
+   "technique": [
+    "frequency analysis",
+    "repeat/pattern analysis"
+   ],
    "what": "Sign counts: 1 (112), 2 (92), o (74); 1 is followed by another figure in 87% of cases; '2o' 33 times, '41' 14 times; few repeats longer than 4 signs.",
    "result": "partial"
   },
   {
    "date": "2026-09-22",
-   "kind": "solver", "technique": ["simulated annealing", "frequency analysis", "language-model scoring", "statistical test"],
+   "kind": "solver",
+   "technique": [
+    "simulated annealing",
+    "frequency analysis",
+    "language-model scoring",
+    "statistical test"
+   ],
    "what": "Homophonic anneal (fr-1600-letters, order 5), units = two-digit 1x/2x plus single signs; collapsed to 'iiii' (Roman numerals in the corpus), then with a letter-frequency penalty: no French (-2.5/unit). (anneal.py was later shown too weak: it fails its own control.)",
    "result": "failed"
   },
@@ -139,7 +157,10 @@
   },
   {
    "date": "2026-09-22",
-   "kind": "solver", "technique": ["simulated annealing"],
+   "kind": "solver",
+   "technique": [
+    "simulated annealing"
+   ],
    "what": "Anneal with every sign a unit (glyph mode): no French (-2.8/unit).",
    "result": "failed"
   },
@@ -163,7 +184,10 @@
   },
   {
    "date": "2026-09-22",
-   "kind": "solver", "technique": ["automated search (unspecified)"],
+   "kind": "solver",
+   "technique": [
+    "automated search (unspecified)"
+   ],
    "what": "hsolve.py on the letter under six unit models (every sign; 1x/2x pairs; every figure pair; 1+sign; decade collapse; no. 65 design with 10/20.. nulls and >=65 codes): best -2.54 to -3.13 per window, restarts disagree, no French.",
    "result": "failed"
   },
@@ -175,7 +199,10 @@
   },
   {
    "date": "2026-09-22",
-   "kind": "solver", "technique": ["automated search (unspecified)"],
+   "kind": "solver",
+   "technique": [
+    "automated search (unspecified)"
+   ],
    "what": "hsyl.py on the letter: no French (-2.16/char).",
    "result": "failed"
   },
@@ -184,27 +211,155 @@
    "kind": "sibling key",
    "what": "fr. 3995 no. 60 (Court cipher given to Nevers 1593, used with the secretary of state Revol) applied to the whole transcription with the nevers1593 decoder: scattered syllables, no French.",
    "result": "ruled out"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "transcription",
+   "what": "New transcription: 618 units, 92 signs, 14 passages. Plain, left-barred and right-barred rings, plain and barred c, reversed c, infinity signs and the ring joined to d kept apart; two missing lines of f. 148v added.",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "control",
+   "what": "solver.c on matched controls of 690 units and 88-96 signs (letters, syllables, nulls, word signs): read.",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "solver",
+   "technique": [
+    "simulated annealing",
+    "language-model scoring"
+   ],
+   "what": "solver.c on the new transcription: eight restarts with no value given; six agree with the final key on 64-70% of 537 letter units (blind_runs.txt).",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "reading",
+   "technique": [
+    "contextual inference",
+    "manual reconstruction"
+   ],
+   "what": "Word signs, rare letters and the cuts between figures settled by hand from the sense; 120 of 180 words read.",
+   "result": "partial"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "verification",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "check.py: the key scores -2.257 per letter, the same values shuffled among the signs -3.810 on average (sd 0.118), best of 2,000 -3.403.",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "sibling key",
+   "what": "Figures compared with fr. 3995 nos. 37, 35, 20 and 19 (issue #3021): no agreement in 8 to 13 compared figures per key.",
+   "result": "ruled out"
   }
  ],
  "outcome": {
-  "method": "not solved",
-  "method_basis": "753 signs transcribed from fr. 3993 ff. 148-149; every surviving Nevers key in fr. 3995 and the Balagny alphabet was ruled out, and homophonic and syllabic annealers that break matched controls gave no French.",
-  "contribution": ["transcription"],
-  "class": "not read",
-  "key": "none",
-  "verification": [
-   "matched control"
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "Homophonic annealing on a corrected transcription, then word signs and rare letters by hand from the sense of the passages and the clear text around them.",
+  "contribution": [
+   "transcription",
+   "key recovered"
   ],
-  "fraction_read": 0.0,
+  "class": "read in part",
+  "key": "partial",
+  "key_file": "key.tsv",
+  "verification": [
+   "matched control",
+   "statistical test",
+   "historical consistency"
+  ],
+  "fraction_read": 0.667,
   "fraction_read_method": "measured",
-  "fraction_read_source": "targets/nevers1595/ct_f148r.txt + ct_f148v_149r.txt: 0 of 753 signs read",
-  "gaps": [
+  "fraction_read_unit": "words",
+  "fraction_read_source": "reading.tsv: 120 of 180 cipher words; every word with a changed, supplied or unknown sign is a hole",
+  "provenance": "mixed",
+  "credits": [
    {
-    "item": "all 17 runs (753 signs)",
-    "blocker": "no-key-material",
-    "detail": "key not among fr. 3995 nos. 1-76; as-sent letter not located; syllabic nomenclator of this size beyond ciphertext-only attack (its matched control fails)"
+    "who": "chikchikchak",
+    "role": "solution",
+    "date": "2027-01-01"
    }
   ],
-  "notes": "Homophonic one-letter-per-sign readings are ruled out under six unit models by a matched control that solves."
+  "gaps": [
+   {
+    "item": "30 units of 22 signs without a value",
+    "blocker": "too-short",
+    "detail": "WO, q and u three times each, H and d2 twice, the rest once."
+   },
+   {
+    "item": "27 words that contain such a sign",
+    "blocker": "too-short",
+    "detail": "They fall with the signs."
+   },
+   {
+    "item": "33 words with every sign known but a letter off or missing",
+    "blocker": "needs-physical-access",
+    "detail": "The page shows these signs; only the letter as sent can tell a slip from another word."
+   },
+   {
+    "item": "two blotted signs before passage 7",
+    "blocker": "illegible",
+    "detail": "f. 148v, after 'Car an'."
+   },
+   {
+    "item": "the letter as sent",
+    "blocker": "needs-physical-access",
+    "detail": "Not located."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "f148",
+    "transcription": "ct.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.txt",
+    "translation": "translation_en.txt",
+    "state": "read in part",
+    "language": "fr",
+    "summary": "Nevers tells Villeroy that Cambrai will be lost if the King does not relieve it very soon. Going near means camping between Le Catelet and Cambrai, without cover or forage, for one day at most. He fears being heavily engaged and very weak, and expects the blow within ten days.",
+    "cipher_words": 180,
+    "holes": 60,
+    "read_share": 0.667,
+    "cipher_markup": "⟦⟧"
+   }
+  ],
+  "notes": "The September 2026 session concluded that the runs could not be broken without the key; its transcription had joined different signs.",
+  "validation": {
+   "date": "2027-01-01",
+   "model": "fr-1600-letters",
+   "file": "validation.tsv",
+   "tokens": 588,
+   "types": 70,
+   "tokens_per_type": 8.4,
+   "score": -2.266,
+   "nulls": {
+    "random keys": {
+     "n": 200,
+     "mean": -4.222,
+     "sd": 0.21,
+     "max": -3.659,
+     "z": 9.3,
+     "p": 0.005
+    },
+    "shuffled refit": {
+     "n": 6,
+     "mean": -2.675,
+     "sd": 0.036,
+     "max": -2.61,
+     "z": 11.4,
+     "p": 0.1429
+    }
+   },
+   "power": -2.587,
+   "verdict": "pass",
+   "notes": "claimed per-occurrence score -2.266; polyphony 0.0; 44 unread tokens left out; annealer on the real text from random keys reached -2.587"
+  }
  }
 }
