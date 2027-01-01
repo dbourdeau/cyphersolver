@@ -12,3 +12,7 @@ In this order:
 Codes starting with `?`, and codes with `!split` or `!part`, are where the model was unsure: start there.
 You need not fix everything. Do not use the known decipherment; judge by shape.
 When you finish, say so and give the minutes spent. The changes are read from the saved project.
+
+To start (PowerShell; change the last folder name for the other documents: `pilot_esp318`, `pilot_sabran`, `pilot_mercoeur`, `pilot_visconti`):
+
+    Set-Location C:\Users\dbour\cypher\research\ctts\projects\pilot_saintluc\ctts; & ..\..\..\tools\jdk-21.0.13.1+2-jre\bin\java.exe -jar ..\..\..\tools\ctts-3.7.0.jar
