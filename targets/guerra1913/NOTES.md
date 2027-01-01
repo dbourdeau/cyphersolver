@@ -27,3 +27,11 @@ Exhaustive partition search over the 9 active units digits `{0,1,2,3,4,5,6,7,9}`
 - [x] key-rebuild: verified 3×9 homophonic Polybius square (164/165 figures exact; `docs/_replay.py guerra1913 --check` reproduces) and 5,000-permutation control (`control.py`).
 - [x] retry: re-checked `65` (`[f?]`), overwritten `36` (L06), and struck group in L07 (`Vill[a]`).
 - [n/a] physical: both CEHM scans are clear; the single figure `65` (`[f?]`) and the two clerk slips are in the source itself.
+
+## Independent verification (1 January 2027)
+
+Independent blind verification by Jakub Frąckiewicz (`kubafracek`) with Gemini (Antigravity) against fresh downloads of both CEHM-Carso viewer JPEGs (`DLXXIII.1.32.21-41.0001.jpg` and `0002.jpg`), transcribed before opening `transcription.txt` or `key.tsv`:
+
+- **165 / 165 exact blind match (`100.0%`).** All 86 two-digit groups across 10 lines on p. 1 and all 79 groups across 8 lines on p. 2 match `transcription.txt` verbatim, along with every interspersed Spanish word, header (`Urgente =`, `De Lampazos el 22 de Nov. de 1913`, `Para Monterrey, N. L.`, `Sr. Teniente Coronel Ernesto Robert. Hotel Iturbide`), signature (`Coronel J Guerra`), and bottom pencil `21-41` on both leaves. Confirmed `65` before `dias`, overwritten `36` (`19-83-14-36-56-92`), and the heavily scribbled-out group between `30-32-` and `14-30-43-13-42-16` on p. 2 line 8 (where the missing `a` of `Vill[a]` falls).
+- **Replay & control reproduction (`python -B`).** `targets/guerra1913/control.py` reproduced identically (`real=-1315.67 vs null=-2212.27±65.31 (max=-1923.70), z=13.73, exceedances=0/5000`); `docs/_replay.py guerra1913 --check` reproduced cleanly (`165/165` units `100.0%`, `73/75` exact words + `2` marked, `0` unmarked). Existing transcription, key, reading, and replay files are left untouched.
+
