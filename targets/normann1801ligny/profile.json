@@ -55,18 +55,19 @@
     "location": [
      "separate folio"
     ],
-    "source": "clear of the time, \"ad No 3\", views 9 right, 10 and 11 left (november1801/no3_test)"
+    "source": "clear of the time, \"ad No 3\", views 9 right, 10 and 11 left, copied whole on 30 Dec 2026"
    },
    "length": {
-    "tokens": 492,
+    "tokens": 538,
     "unit": "mixed",
-    "measured": false
+    "measured": true,
+    "file": "november1801/no3_no4_no7/cipher_no3.txt"
    },
    "transcription": {
     "by": "llm from images",
     "source": "Landesarchiv Baden-Württemberg viewer",
     "image_quality": "good",
-    "notes": "one AI copy of the cipher, made without key or clear; the German in clear between the groups not copied"
+    "notes": "two AI copies of the cipher, each made without key or clear; every difference settled on the image by an agent who knew both; the German in clear copied; clear copied by another agent without the cipher"
    }
   },
   {
@@ -87,18 +88,19 @@
     "location": [
      "separate folio"
     ],
-    "source": "clear copy of the time, views 12 right"
+    "source": "clear of the time, views 12 right and 13, copied whole on 30 Dec 2026"
    },
    "length": {
-    "tokens": 701,
+    "tokens": 698,
     "unit": "mixed",
-    "measured": false
+    "measured": true,
+    "file": "november1801/no3_no4_no7/cipher_no4.txt"
    },
    "transcription": {
     "by": "llm from images",
     "source": "Landesarchiv Baden-Württemberg viewer",
     "image_quality": "good",
-    "notes": "one AI copy of the cipher, made without key or clear; the German in clear between the groups not copied; clear copied by another agent without the key"
+    "notes": "two AI copies of the cipher, each made without key or clear; every difference settled on the image by an agent who knew both; the German in clear copied; clear copied by another agent without the cipher"
    }
   },
   {
@@ -119,18 +121,19 @@
     "location": [
      "separate folio"
     ],
-    "source": "clear copy of the time, view 16 right, first page only"
+    "source": "clear of the time, views 16 right to 18 left, copied whole on 30 Dec 2026"
    },
    "length": {
-    "tokens": 1401,
+    "tokens": 1407,
     "unit": "mixed",
-    "measured": false
+    "measured": true,
+    "file": "november1801/no5_no11/cipher_no5.txt"
    },
    "transcription": {
     "by": "llm from images",
     "source": "Landesarchiv Baden-Württemberg viewer",
     "image_quality": "good",
-    "notes": "one AI copy of the cipher, made without key or clear; the German in clear between the groups not copied; clear copied by another agent without the key"
+    "notes": "two AI copies of the cipher, each made without key or clear; every difference settled on the image by an agent who knew both; the German in clear copied; clear copied by another agent without the cipher"
    }
   },
   {
@@ -183,18 +186,118 @@
     "location": [
      "separate folio"
     ],
-    "source": "clear of the time, \"ad No 7\", from view 32 right; first page used"
+    "source": "clear of the time, \"ad No 7\", views 32 right to 34, copied whole on 30 Dec 2026"
    },
    "length": {
-    "tokens": 992,
+    "tokens": 995,
     "unit": "mixed",
-    "measured": false
+    "measured": true,
+    "file": "november1801/no3_no4_no7/cipher_no7.txt"
    },
    "transcription": {
     "by": "llm from images",
     "source": "Landesarchiv Baden-Württemberg viewer",
     "image_quality": "good",
-    "notes": "one AI copy of the cipher, made without key or clear; most of the German in clear not copied"
+    "notes": "two AI copies of the cipher, each made without key or clear; every difference settled on the image by an agent who knew both; the German in clear copied; clear copied by another agent without the cipher"
+   }
+  },
+  {
+   "id": "dispatch9",
+   "read": "not read",
+   "shelfmark": "HStA Stuttgart, A 16 a Bü 710, views 35-36 (No 9)",
+   "date": "12 Nov 1801",
+   "year": 1801,
+   "country": "Germany",
+   "route": "Normann, envoy of Württemberg -> Duke of Württemberg",
+   "places": {
+    "from": "Paris",
+    "to": "Stuttgart"
+   },
+   "language": "German and French",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "clear of the time, \"ad No. 9\", view 37 right"
+   },
+   "length": {
+    "tokens": 214,
+    "unit": "mixed",
+    "measured": true,
+    "file": "november1801/no9_no10/cipher_no9_v2.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Landesarchiv Baden-Württemberg viewer",
+    "image_quality": "good",
+    "notes": "one AI copy of the cipher, made without key or clear, looked over once against the image after the test; the German in clear copied; clear copied by another agent without the cipher"
+   }
+  },
+  {
+   "id": "dispatch9b",
+   "read": "not read",
+   "shelfmark": "HStA Stuttgart, A 16 a Bü 710, view 40 right (No 9, enclosure B)",
+   "date": "10 Nov 1801",
+   "year": 1801,
+   "country": "Germany",
+   "route": "Normann, envoy of Württemberg -> Markov, envoy of Russia; copy sent to the Duke of Württemberg",
+   "places": {
+    "from": "Paris",
+    "to": "Stuttgart"
+   },
+   "language": "French",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "clear of the time, slip \"ad Lit. B\", view 39 right"
+   },
+   "length": {
+    "tokens": 69,
+    "unit": "mixed",
+    "measured": true,
+    "file": "november1801/no9_no10/cipher_piece40_v2.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Landesarchiv Baden-Württemberg viewer",
+    "image_quality": "good",
+    "notes": "as for No 9; only the ciphered sentence and the lines around it copied"
+   }
+  },
+  {
+   "id": "dispatch10",
+   "read": "not read",
+   "shelfmark": "HStA Stuttgart, A 16 a Bü 710, views 44-45 (No 10)",
+   "date": "14 Nov 1801",
+   "year": 1801,
+   "country": "Germany",
+   "route": "Normann, envoy of Württemberg -> Duke of Württemberg",
+   "places": {
+    "from": "Paris",
+    "to": "Stuttgart"
+   },
+   "language": "German and French",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "clear of the time, \"ad No. 10\", views 46 right and 47"
+   },
+   "length": {
+    "tokens": 513,
+    "unit": "mixed",
+    "measured": true,
+    "file": "november1801/no9_no10/cipher_no10_v2.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Landesarchiv Baden-Württemberg viewer",
+    "image_quality": "good",
+    "notes": "as for No 9"
    }
   },
   {
@@ -215,18 +318,19 @@
     "location": [
      "separate folio"
     ],
-    "source": "clear copy of the time, views 53 right and 54"
+    "source": "clear of the time, views 53 right and 54, copied whole on 30 Dec 2026"
    },
    "length": {
-    "tokens": 1009,
+    "tokens": 1006,
     "unit": "mixed",
-    "measured": false
+    "measured": true,
+    "file": "november1801/no5_no11/cipher_no11.txt"
    },
    "transcription": {
     "by": "llm from images",
     "source": "Landesarchiv Baden-Württemberg viewer",
     "image_quality": "good",
-    "notes": "one AI copy of the cipher, made without key or clear; the German in clear between the groups not copied; clear copied by another agent without the key"
+    "notes": "two AI copies of the cipher, each made without key or clear; every difference settled on the image by an agent who knew both; the German in clear copied; clear copied by another agent without the cipher"
    }
   }
  ],
@@ -403,6 +507,12 @@
    "kind": "verification",
    "what": "No 6 compared with its whole clear of the time (views 24-30, copied by an AI agent that had not seen the cipher), and its cipher checked against the images (november1801/no6_v2). Key of commit a6ad0401 against views 25-29, which had not been seen before: 2951 of 3090 letters from numbers agree (95.5%, best of 100 shuffled keys 45.1%), 133 of 218 letters of code words (61.0%, best 53.9%). Words: 858 of 1,006 by the key with the first copy, 909 of 1,004 by the key with version 2, 990 of 1,004 with the clear. A second AI agent copied one page of eleven from the images alone: 547 of 552 ciphered groups are the same. No person has checked version 2.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "verification",
+   "what": "Nos 3, 4, 5, 7, 9, 10 and 11 and enclosure B of No 9 compared with their whole clears of the time, copied by AI agents that had not seen the ciphers. Nos 9 and 10 and the enclosure, from which the key took no value, test it: 281 of 296 letters from numbers agree (94.9 %, best of 1000 shuffled keys 53.7 %) and 595 of 628 letters of code words (94.7 %, best 52.5 %); rule hashed before the clears were opened. Nos 3, 4, 5, 7 and 11: second copies of the ciphers, made without key or clear, compared group by group with the first and settled on the images by an agent who knew key and clear. Words counted in ledgers. All done by AI agents; no person has checked any of it.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -427,7 +537,7 @@
   "fraction_read": 0.99,
   "fraction_read_method": "measured",
   "fraction_read_unit": "tokens",
-  "fraction_read_source": "decryption.txt (No 1): 631 of 633 groups have a value in key.tsv. No 6 is read (30 Dec 2026). First count: a letter alignment of the reading with the decryption (review of PR #3596) finds about 923 cipher words, 80 of them with a letter corrected in the reading and 25 with a group without a value or a doubtful word, so 0.89; compared on 30 Dec 2026 with the whole clear of the time (november1801/no6_v2), 909 of 1,004 words by the key alone (0.905) and 990 of 1,004 with the clear (0.986); 5471 of 5642 groups have a value (0.97). The other November dispatches are decoded, not read: 4224 of 4595 groups have a value.",
+  "fraction_read_source": "decryption.txt (No 1): 631 of 633 groups have a value in key.tsv. No 6 is read (30 Dec 2026). First count: a letter alignment of the reading with the decryption (review of PR #3596) finds about 923 cipher words, 80 of them with a letter corrected in the reading and 25 with a group without a value or a doubtful word, so 0.89; compared on 30 Dec 2026 with the whole clear of the time (november1801/no6_v2), 909 of 1,004 words by the key alone (0.905) and 990 of 1,004 with the clear (0.986); 5471 of 5642 groups have a value (0.97). The other November dispatches are decoded, not read: 4224 of 4595 groups have a value. Their words were counted on 30 Dec 2026 against the whole clears (NOTES.md, section on Nos 3 to 11).",
   "codes_open": {
    "open": 2,
    "total": 204,
@@ -456,11 +566,11 @@
   ],
   "gaps": [
    {
-    "item": "cipher copied once, not second-read",
+    "item": "No 1: cipher copied once, not second-read; Nos 9 and 10: cipher copied once, looked over against the image",
     "blocker": "not-attempted"
    },
    {
-    "item": "3 numbers between 1 and 207 without a value (115, 183, 196)",
+    "item": "3 numbers between 1 and 207 without a value in key.tsv (115, 183, 196); 115 proposed as a null",
     "blocker": "no-key-material"
    },
    {
@@ -468,7 +578,11 @@
     "blocker": "open-codes"
    },
    {
-    "item": "dispatches of Bü 710 after view 53 and between views 33 and 50 not copied; view 33 (clear of No 7) not seen",
+    "item": "dispatches of Bü 710 after view 54 not copied",
+    "blocker": "not-attempted"
+   },
+   {
+    "item": "new values from Nos 3 to 11 and entries resting on misread groups listed, not yet carried into key.tsv",
     "blocker": "not-attempted"
    }
   ],
@@ -492,32 +606,50 @@
    {
     "doc": "dispatch3",
     "label": "Dispatch No 3, Paris, 2 Nov 1801",
-    "transcription": "november1801/frozen/Nr3-chiffre.txt",
-    "decryption": "november1801/decryption_nr3.txt",
+    "transcription": "november1801/no3_no4_no7/cipher_no3.txt",
+    "decryption": "november1801/no3_no4_no7/decryption_no3.txt",
     "language": "de",
     "state": "decoded, not read",
-    "note": "459 of 492 groups have a value. Already known in clear.",
-    "contemporary": "november1801/no3_test/Nr3-clair.txt"
+    "note": "Already known in clear. 224 of 231 words with the clear of the time at the same place; 219 of 231 if the letters given by the key must also fit the word; 200 of 231 (0.866) by the key alone, a fit, since the key was completed on this clear. 7 more words stand in the clear beside a small difference between the two texts and are not counted.",
+    "contemporary": "november1801/no3_no4_no7/clear_no3.txt",
+    "reading": "november1801/no3_no4_no7/reading.md",
+    "translation": "november1801/no3_no4_no7/translation.md",
+    "read_share": 0.97,
+    "cipher_words": 231,
+    "holes": 7,
+    "summary": "France has bound itself to no German prince over the indemnities; Markov has only a general clause in favour of the house of Württemberg and no promise of the electoral dignity. Normann lists the reasons why a separate treaty cannot be avoided, and asks after the released prisoners of the Asperg."
    },
    {
     "doc": "dispatch4",
     "label": "Dispatch No 4, Paris, 4 Nov 1801",
-    "transcription": "november1801/frozen/Nr4-chiffre.txt",
-    "decryption": "november1801/decryption_nr4.txt",
+    "transcription": "november1801/no3_no4_no7/cipher_no4.txt",
+    "decryption": "november1801/no3_no4_no7/decryption_no4.txt",
     "language": "de",
     "state": "decoded, not read",
-    "note": "652 of 701 groups have a value. Already known in clear.",
-    "contemporary": "november1801/frozen/Nr4-clair.txt"
+    "note": "Already known in clear. 209 of 210 words with the clear of the time at the same place; 206 of 210 if the letters given by the key must also fit the word; 175 of 210 (0.833) by the key alone, a fit, since the key was completed on this clear.",
+    "contemporary": "november1801/no3_no4_no7/clear_no4.txt",
+    "reading": "november1801/no3_no4_no7/reading.md",
+    "translation": "november1801/no3_no4_no7/translation.md",
+    "read_share": 0.995,
+    "cipher_words": 210,
+    "holes": 1,
+    "summary": "Announces the account of the conversation with Talleyrand (No 6). Normann is convinced that France is in earnest about the indemnities. It was feared in Paris that the Duke would side with Austria against the secularisations. Subsidies were not mentioned."
    },
    {
     "doc": "dispatch5",
     "label": "Dispatch No 5, Paris, 6 Nov 1801",
-    "transcription": "november1801/frozen/Nr5-chiffre.txt",
-    "decryption": "november1801/decryption_nr5.txt",
+    "transcription": "november1801/no5_no11/cipher_no5.txt",
+    "decryption": "november1801/no5_no11/decryption_no5.txt",
     "language": "de",
     "state": "decoded, not read",
-    "note": "1304 of 1401 groups have a value. Already known in clear.",
-    "contemporary": "november1801/frozen/Nr5-clair.txt"
+    "note": "Already known in clear. 365 of 373 words with the clear of the time at the same place; 362 of 373 if the letters given by the key must also fit the word; 293 of 373 (0.786) by the key alone, a fit, since the key was completed on this clear. 5 more words stand in the clear beside a small difference between the two texts and are not counted.",
+    "contemporary": "november1801/no5_no11/clear_no5.txt",
+    "reading": "november1801/no5_no11/reading.md",
+    "translation": "november1801/no5_no11/translation.md",
+    "read_share": 0.979,
+    "cipher_words": 373,
+    "holes": 8,
+    "summary": "Normann sets out how to keep the guarantee claimed by France out of the negotiation. He thinks France wants to win the consent of Austria through a union with the German princes, and reports a talk in French with Philipp Cobenzl on the end of the constitution of the Empire."
    },
    {
     "doc": "dispatch6",
@@ -539,22 +671,82 @@
    {
     "doc": "dispatch7",
     "label": "Dispatch No 7, Paris, 7 Nov 1801",
-    "transcription": "november1801/no6_no7/frozen/Nr7-chiffre.txt",
-    "decryption": "november1801/no6_no7/decryption_nr7.txt",
-    "contemporary": "november1801/no6_no7/frozen/Nr7-clair.txt",
+    "transcription": "november1801/no3_no4_no7/cipher_no7.txt",
+    "decryption": "november1801/no3_no4_no7/decryption_no7.txt",
+    "contemporary": "november1801/no3_no4_no7/clear_no7.txt",
     "language": "de",
     "state": "decoded, not read",
-    "note": "900 of 992 groups have a value. Already known in clear."
+    "note": "Already known in clear. 304 of 311 words with the clear of the time at the same place; 294 of 311 if the letters given by the key must also fit the word; 218 of 311 (0.701) by the key alone, a fit, since the key was completed on this clear. 2 more words stand in the clear beside a small difference between the two texts and are not counted.",
+    "reading": "november1801/no3_no4_no7/reading.md",
+    "translation": "november1801/no3_no4_no7/translation.md",
+    "read_share": 0.977,
+    "cipher_words": 311,
+    "holes": 7,
+    "summary": "A well-placed person explains the plan of France: solid states for the greater German princes, the ecclesiastical Electors removed, Tuscany moved to Germany, electoral dignities for Württemberg and Hesse-Kassel. Normann answers that France has yet to recognise him as envoy."
+   },
+   {
+    "doc": "dispatch9",
+    "label": "Dispatch No 9, Paris, 12 Nov 1801",
+    "transcription": "november1801/no9_no10/cipher_no9_v2.txt",
+    "decryption": "november1801/no9_no10/decryption_no9.txt",
+    "reading": "november1801/no9_no10/reading.md",
+    "translation": "november1801/no9_no10/translation.md",
+    "contemporary": "november1801/no9_no10/frozen/clear_no9.txt",
+    "language": "de",
+    "read_share": 0.978,
+    "cipher_words": 45,
+    "holes": 1,
+    "summary": "Business is held up by the peace festival and Cornwallis's arrival. Lucchesini speaks to Talleyrand for Württemberg; Talleyrand answers that what France asked was not done with good grace. Cornwallis has no instructions on continental affairs but promises to help once the King orders it.",
+    "note": "Already known in clear. 44 of 45 words with the clear of the time at the same place; 40 of 45 if the letters given by the key must also fit the word; 34 of 45 (0.756) by the key alone, a test, since the key took no value from this text.",
+    "state": "decoded, not read"
+   },
+   {
+    "doc": "dispatch9b",
+    "label": "No 9, enclosure B: Normann to Markov, 10 Nov 1801, one ciphered sentence",
+    "transcription": "november1801/no9_no10/cipher_piece40_v2.txt",
+    "decryption": "november1801/no9_no10/decryption_piece40.txt",
+    "reading": "november1801/no9_no10/reading.md",
+    "translation": "november1801/no9_no10/translation.md",
+    "contemporary": "november1801/no9_no10/frozen/clear_no9.txt",
+    "language": "fr",
+    "read_share": 1.0,
+    "cipher_words": 9,
+    "holes": 0,
+    "summary": "Normann tells the Russian envoy that the threats of citizen Massias left the Duke no choice but to give way and free the prisoners.",
+    "note": "Already known in clear. 9 of 9 words with the clear of the time at the same place; 7 of 9 if the letters given by the key must also fit the word; 4 of 9 (0.444) by the key alone, a test, since the key took no value from this text. Only 9 ciphered words.",
+    "state": "decoded, not read"
+   },
+   {
+    "doc": "dispatch10",
+    "label": "Dispatch No 10, Paris, 14 Nov 1801",
+    "transcription": "november1801/no9_no10/cipher_no10_v2.txt",
+    "decryption": "november1801/no9_no10/decryption_no10.txt",
+    "reading": "november1801/no9_no10/reading.md",
+    "translation": "november1801/no9_no10/translation.md",
+    "contemporary": "november1801/no9_no10/frozen/clear_no10.txt",
+    "language": "de",
+    "read_share": 0.94,
+    "cipher_words": 168,
+    "holes": 10,
+    "summary": "Markov says that Talleyrand and Bonaparte had often promised to further Württemberg's interest out of regard for the Emperor of Russia, and offers his support. Cobenzl asks whether the Duke has an indemnity to claim; Normann names abbeys and Ellwangen. Lucchesini backs Württemberg more seriously.",
+    "note": "Already known in clear. 158 of 168 words with the clear of the time at the same place; 153 of 168 if the letters given by the key must also fit the word; 97 of 168 (0.577) by the key alone, a test, since the key took no value from this text. 8 more words stand in the clear beside a small difference between the two texts and are not counted.",
+    "state": "decoded, not read"
    },
    {
     "doc": "dispatch11",
     "label": "Dispatch No 11, Paris, 16 Nov 1801",
-    "transcription": "november1801/frozen/Nr11-chiffre.txt",
-    "decryption": "november1801/decryption_nr11.txt",
+    "transcription": "november1801/no5_no11/cipher_no11.txt",
+    "decryption": "november1801/no5_no11/decryption_no11.txt",
     "language": "de",
     "state": "decoded, not read",
-    "note": "909 of 1009 groups have a value. Already known in clear.",
-    "contemporary": "november1801/frozen/Nr11-clair.txt"
+    "note": "Already known in clear. 228 of 231 words with the clear of the time at the same place; 223 of 231 if the letters given by the key must also fit the word; 152 of 231 (0.658) by the key alone, a fit, since the key was completed on this clear. 2 more words stand in the clear beside a small difference between the two texts and are not counted.",
+    "contemporary": "november1801/no5_no11/clear_no11.txt",
+    "reading": "november1801/no5_no11/reading.md",
+    "translation": "november1801/no5_no11/translation.md",
+    "read_share": 0.987,
+    "cipher_words": 231,
+    "holes": 3,
+    "summary": "A man who works on German affairs in Paris says that everything depends on the Duke. Normann fears that the unfinished peace of Lunéville will be a pretext against the indemnity of Württemberg. News of Lucien Bonaparte, Duroc and Lannes."
    }
   ],
   "key_file": "key.tsv",
