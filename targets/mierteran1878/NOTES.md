@@ -3,6 +3,8 @@
 Status: read in part since 31 December 2026: 184 of 203 cipher words (90.6%). The first five telegrams are read (121 of 125); that of 17 November 1878, with no clear copy, has 63 of 78. August 1878, no clear copies, under the floor for short texts: 22 of 25 cipher words straight from the key; 12 of 14 and 10 of 11. May 1879, clear copies in the file: 62 of 68 straight from the key, 5 more with a slip that the copies settle, 1 not settled. 15 November 1878, clear copy in the file: 28 of 32 straight from the key, 4 with a slip that the copy settles.
 **The key is that of [mierteran1879](../mierteran1879/NOTES.md): not a new key.** Found by tox5tox5 (issue #4350, 26 December 2026).
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 August 1878: [reading](reading.md) · [English](translation.md) · [word by word](words.tsv). May 1879: [reading](reading_1879.md) · [English](translation_1879.md) · [word by word](words_1879.tsv). [Key](key.tsv).
 
 ## The telegrams

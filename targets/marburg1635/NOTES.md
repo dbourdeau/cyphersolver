@@ -3,6 +3,8 @@
 Status: read in part (78 of 91 cipher words, 85.7%, strict count of 24 Dec 2026, with Landtstand counted a hole by
 maintainer decision the same day; see the last section).
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 24 Dec 2026, escalation pass of this project (period alphabet applied to both copies; strict recount).
 - **Strict recount first.** Lines 8-14 had been counted 46 of 46 from the normalised reading of the rebuilt key,
   which supplied letters at five places. With the period alphabet (`texts/key.md`) applied sign by sign

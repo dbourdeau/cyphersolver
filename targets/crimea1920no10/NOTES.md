@@ -2,6 +2,8 @@
 
 Status: in progress (29 Dec 2026: all five scan-check items from PR #3367 resolved against 300-dpi enlargements of p. 104; strict exact count is `8 / 22 = 36.4%` cipher words, with `146 / 153 = 95.4%` exact units and `0.0%` unmarked differences on `docs/_replay.py --check`, which reports `9 / 22 = 40.9%` exact words because its undivided aligner does not attach the trailing deleted `24 = д` of `юдинуд` to bracketed `[Юдину]`; 5,000-trial random permutation controls **`z = 11.85`** key-table and **`z = 8.70`** digit-shuffle, **`0 / 5,000` exceedances**; no write-up yet).
 
+Class since 1 Jan 2027: **decoded, not read (under 40% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 ## 1. Archival Witness and Cipher System
 
 - **Archive & shelfmark:** `Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), NDWP Division II, I.301.8.655 part 3, PDF p. 104, folio 343 (closing no. 10)`

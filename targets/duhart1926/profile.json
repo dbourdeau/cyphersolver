@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "DCXXI.13.1259.2",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Mexico City, CEHM-Carso, Fondo DCXXI (Archivo de Félix Díaz), DCXXI.13.1259.2",
    "date": "28 August 1926",
    "year": 1926,
@@ -41,7 +41,7 @@
   },
   {
    "id": "DCXXI.14.1412.2",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Mexico City, CEHM-Carso, Fondo DCXXI (Archivo de Félix Díaz), DCXXI.14.1412.2",
    "date": "15 May 1927",
    "year": 1927,
@@ -152,10 +152,11 @@
    "kind": "control",
    "what": "At the write-up: the holes compared again with the scans. The letters are as transcribed; three holes of the letter of 1926 come from a y taken for a clear word (muy, Maytorena). Not added to the count.",
    "result": "partial"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 2 texts now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
   "method_basis": "Pairs of letters found in the letter of 1927; the same key reads the letter of 1926, which exchanges M and X as well. No frozen held-out test.",
@@ -226,7 +227,7 @@
     "reading": "texts/DCXXI.13.1259.2_reading.md",
     "translation": "texts/DCXXI.13.1259.2_translation.md",
     "language": "es",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.867,
     "cipher_words": 105,
     "holes": 14,
@@ -249,7 +250,7 @@
     "reading": "texts/DCXXI.14.1412.2_reading.md",
     "translation": "texts/DCXXI.14.1412.2_translation.md",
     "language": "es",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.915,
     "cipher_words": 59,
     "holes": 5,

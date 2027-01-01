@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "ra-1133-07-4-r0000624-55",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Stockholm, Riksarkivet, Skrivelser till konungen, SE/RA/1133/1133.07/4 (C), image series R0000624, image 55",
    "date": "1631 (Nov.-Dec.; the leaf's own date not read)",
    "year": 1631,
@@ -36,7 +36,7 @@
   },
   {
    "id": "ra-1133-07-4-r0000624-56",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Stockholm, Riksarkivet, Skrivelser till konungen, SE/RA/1133/1133.07/4 (C), image series R0000624, image 56 (left page)",
    "date": "7 Dec 1631",
    "year": 1631,
@@ -202,10 +202,11 @@
    ],
    "what": "Blind shape plate of 14 Dec 2026 (sign_check_1412/), reported 27 Dec: Brice Dudout answered, AI agents built and scored; rule hashed first; 10 targets + 3 controls, 3/3. Seven figures confirmed (sein, wil, uerhanden, aufschlagen, uorath, aber on 56, nehmen); three contradicted: gewohnet 21 not 31, wo 14 not 84, geschehen 20 not 30. By the rule each lowers the count by one word: 84 -> 81 of 89 (0.910); 74 on glossed values alone.",
    "result": "partial"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
-  "class": "read in part",
+  "class": "read",
   "key": "partial",
   "method": "key recovered based on adjacent plaintext",
   "method_basis": "Key learned from the contemporary interlinear decipherment of image 57 (same writer, same file) and applied to the unglossed passages of images 55 and 56.",
@@ -292,7 +293,7 @@
     "reading": "reading.md",
     "translation": "translation.md",
     "language": "de",
-    "state": "read in part",
+    "state": "read",
     "summary": "Chemnitz advises the king that the new troops at Nuremberg could harass the enemy's quarters but are too green to risk, and that the arms and guns stored at Ansbach should be seized by force before the enemy takes them, since asking the margrave's government would betray the plan to the enemy.",
     "read_share": 0.91,
     "cipher_words": 89,

@@ -2,6 +2,8 @@
 
 Status: read in part. Key recovered from ciphertext-only (contributed). R5462 deciphered with a key that Jakub Frąckiewicz (KubaFracek, issue #2603, 17 Dec 2026) recovered from the ciphertext alone, with Claude; the review of #2603 re-ran the key recovery independently from the ciphertext and reached the same text. **93 of 103 cipher words read (90.3 %)**; the 10 holes are three name codes in four places (`Li` 2, `Lt`, `Le`) and six words where the cipher has no sign for a letter, or the wrong one (clerk's slips; the letter supplied is certain from the word). No key sheet was found in cart. 1597 or in Albertoni 97 (below). Folded in on 17 Dec 2026 by an intake agent for the maintainers; written up the same day.
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 **The folder name is the DECODE record number** (`r<id>`, as r1212 or r7475), because the leaf has no date. The contributor notes that the letters of cart. 1597 read so far are of the 1450s; that is a weak lead and does not date this leaf. The review of #2603 suggested a later date from the content (Orange, Basel); that is an unverified guess and was not used. `profile.json` keeps the year "unknown". *Lorengia* (Lorraine or Orange?) and *monsignore de Brosa* are not identified.
 
 **The reading comes from one AI-assisted reader** (the contributor, with Anthropic Claude, who made the sign list from the DECODE image). There is no blind second transcription. Rows 1, 2 and 6 were checked by eye on the image by the review of #2603.

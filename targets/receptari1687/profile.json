@@ -5,7 +5,7 @@
   "documents": [
     {
       "id": "ub-ms40",
-      "read": "read in part",
+      "read": "read",
       "shelfmark": "Universitat de Barcelona, CRAI Biblioteca de Fons Antic, Ms 40, BiPaDi item 89503, selected passages on pp. 97, 132, 169, 351 and 503–505",
       "date": "1687 (manuscript date)",
       "year": 1687,
@@ -111,7 +111,8 @@
       "kind": "verification",
       "what": "Replayed the published table and local pair, compared independent image readings and retained doubtful and unverified interpretations as gaps.",
       "result": "worked"
-    }
+    },
+    {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
   ],
   "outcome": {
     "validation": {
@@ -119,7 +120,7 @@
       "verdict": "not applicable",
       "notes": "digit key published by Luanco (1889), not recovered here; the local 7/8 exchange is checked on images and by replay"
     },
-    "class": "read in part",
+    "class": "read",
     "key": "partial",
     "method": "read with known key",
     "first_break": false,
@@ -193,7 +194,7 @@
         "decryption": "decryption.txt",
         "reading": "reading.md",
         "translation": "reading.md",
-        "state": "read in part",
+        "state": "read",
         "summary": "The selections include Catalan headings, two Spanish references to musk, and the partly enciphered Spanish version of Kircher's account of marbled paper. The manuscript closes that account by naming Kircher and referring to experience.",
         "read_share": 0.818627,
         "reading_review": {

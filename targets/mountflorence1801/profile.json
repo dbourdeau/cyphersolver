@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "mountflorence1801",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "NARA, RG 59, Despatches from US Consuls in Paris (T1), roll 1, frame 0097",
    "date": "18 March 1801",
    "year": 1801,
@@ -33,7 +33,7 @@
   },
   {
    "id": "pinckney1798",
-   "read": "read in part",
+   "read": "not read",
    "shelfmark": "NARA, RG 59, Despatches from U.S. Ministers to the Netherlands, vol. 3 (microfilm M42), reel 4, frames 0282-0283 (catalog naId 188770022)",
    "date": "13 October 1798",
    "year": 1798,
@@ -210,7 +210,8 @@
    "kind": "verification",
    "what": "Decision by Daniel Bourdeau, 1 Dec 2026 (issue #1038), applied by Claude (AI agent) for him: Andrew Beling's second letter in this code (Mountflorence to Pinckney, 13 Oct 1798, NARA M42 reel 4 frames 0282-0283) filed as a second document (transcription_1798.tsv, decode_1798.py, decryption_1798.txt, reading_1798.md), counted strictly with Brice Dudout's count: 6 sure, 31 probable, 3 unresolved of 40 cipher words (0.15), read in part. 438 = G (grade S) and 472 = K (grade U, binding) in key_addendum_1798.tsv; key.tsv unchanged (Brice Dudout's frozen test, pass but weak: L 1.000 vs best control 0.538). The 1801 letter's class and counts unchanged; its four place-fixed groups are not settled by the 1798 letter.",
    "result": "partial"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read, 1 text now decoded, not read; class stays read in part. No word was read or counted again.", "result": "partial"}
  ],
  "outcome": {
   "validation": {
@@ -295,7 +296,7 @@
     "summary": "Mountflorence reports, on Dupont's authority, that Spain has ceded to France not Florida but the Mississippi (Louisiana) with its dependencies, by secret articles at Luneville, in compensation for Tuscany given by France to Parma.",
     "language": "en",
     "read_share": 0.75,
-    "state": "read in part",
+    "state": "read",
     "transcription": "ciphertext.txt",
     "reading_review": {
      "grade": "A",
@@ -312,7 +313,7 @@
     "decryption": "decryption_1798.txt",
     "reading": "reading_1798.md",
     "language": "en",
-    "state": "read in part",
+    "state": "decoded, not read",
     "read_share": 0.15,
     "summary": "Mountflorence tells Pinckney that Murray has made him his secretary until another man arrives, that he can no longer write to the Secretary of State while in that post, that Logan's every move is watched, and that he could serve at Paris (a proposed value) in some post such as commissary of seamen; France still wishes to conciliate matters.",
     "note": "40 cipher words (62 groups; 668 'Secretary of State' counted as three): 6 sure, 31 probable (four spelled words on a new letter or a binding hole, at and but beside groups not read or only proposed, 25 word values from position and sense), 3 unresolved (501 twice, 524); counted by hand from decryption_1798.txt (Brice Dudout's strict count, issue #1038). Filed on Daniel Bourdeau's decision of 1 Dec 2026; found by Andrew Beling.",

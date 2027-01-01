@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "r1456",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Cambridge, Trinity College, MS R.14.56 (James 925), f. 3v and ff. 86r-87v",
    "date": "16th century",
    "year": 1580,
@@ -131,10 +131,11 @@
    "what": "Review: key applied to signs.tsv, 93 of 100 words whole; samples on ff. 86r, 87r and 87v compared with the images.",
    "result": "worked"
   },
-  {"date": "2026-12-29", "kind": "verification", "what": "Blind copy of f. 86r (margins and interlinear notes) by a Claude agent for Brice Dudout (issue #4988): 323 of 326 signs, 46 of 47 counted words agree. The bow of the first u of SUBLIMATUS at the foot is probably there; seen again on the image in review, kept as a hole.", "result": "worked"}
+  {"date": "2026-12-29", "kind": "verification", "what": "Blind copy of f. 86r (margins and interlinear notes) by a Claude agent for Brice Dudout (issue #4988): 323 of 326 signs, 46 of 47 counted words agree. The bow of the first u of SUBLIMATUS at the foot is probably there; seen again on the image in review, kept as a hole.", "result": "worked"},
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
   "method_basis": "The five words of the title were read from the recipe under them; the key from them reads the notes. Peter Forshaw had deciphered the script before (Timmermann 2013), without a printed key as far as known; that work was not used.",
@@ -214,7 +215,7 @@
     "reading": "reading.md",
     "translation": "reading.md",
     "language": "la",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.93,
     "cipher_words": 100,
     "holes": 7,

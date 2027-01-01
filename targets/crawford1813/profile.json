@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "crawford1813",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "NARA RG 59, Despatches from US Ministers to France vol. 17, M34 roll 17 (naId 188672892), frames 0027R-0029R (catalogue 652)",
    "date": "15 Aug 1813",
    "year": 1813,
@@ -263,10 +263,11 @@
    ],
    "what": "Joshua Farrow (warrofua), with Gemini: Enclosure No. 6 on frames 0213-0214 decoded with the code sheet; 944 groups, all with a value (issue #4124). Review: decode repeated by script, samples compared with the images, two groups corrected.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 2 texts now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
-  "class": "read in part",
+  "class": "read",
   "key": "partial",
   "method": "read with known key",
   "method_basis": "The JQA code table (../jqa/code_table.tsv), rebuilt in targets/jqa for JQA's 1811-1812 St Petersburg despatches, applied unchanged; 1264 = full stop and 713 = r carried over from the Ellis 1839 clear copy (../ellis1839); context words marked [?].",
@@ -384,7 +385,7 @@
     "decryption": "crawford1813_decryption.txt",
     "reading": "crawford1813_reading.md",
     "language": "en",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.915,
     "reading_review": {
      "grade": "A",
@@ -402,7 +403,7 @@
     "decryption": "dudout/decryption.txt",
     "reading": "dudout/reading.md",
     "language": "en",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.879,
     "reading_review": {
      "grade": "A",

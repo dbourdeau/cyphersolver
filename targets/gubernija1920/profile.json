@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "12237",
-   "read": "read in part",
+   "read": "not read",
    "shelfmark": "Warsaw, CAW-WBH, NDWP Division II, I.301.8.665, part 1, PDF p. 71 (L.dz. 1493; Third Army no. 585)",
    "date": "4 December 1920 (text); received 5 December 1920, 10:10",
    "year": 1920,
@@ -110,10 +110,11 @@
    "kind": "verification",
    "what": "Review re-implemented the table rule and the additives from the issue text and reproduced the contributor's decryption exactly; the rule also gives the bureau's Kursk table.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now decoded, not read; class read in part -> not read. No word was read or counted again.", "result": "partial"}
  ],
  "outcome": {
-  "class": "read in part",
+  "class": "not read",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
   "method_basis": "Additives 310542/245013 and the table rule from the Polish bureau's sheets; the keyword ГУБЕРНИЯ found by a lexicon search on this message alone.",
@@ -163,7 +164,7 @@
     "language": "ru",
     "transcription": "transcription.tsv",
     "decryption": "decryption.txt",
-    "state": "read in part",
+    "state": "decoded, not read",
     "reading": "reading.md",
     "translation": "translation.md",
     "cipher_words": 44,

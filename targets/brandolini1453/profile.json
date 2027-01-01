@@ -98,7 +98,7 @@
   },
   {
    "id": "R5504",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Archivio di Stato di Milano, Carteggio Visconteo-Sforzesco, cart. 1598 no. 30 (DECODE R5504)",
    "date": "18 January [1453], Fossa",
    "year": 1453,
@@ -129,7 +129,7 @@
   },
   {
    "id": "R5502",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Archivio di Stato di Milano, Carteggio Visconteo-Sforzesco, cart. 1598 no. 28 (DECODE R5502)",
    "date": "22 January [1453], Fossa",
    "year": 1453,
@@ -681,7 +681,8 @@
    ],
    "what": "Statistical validation (docs/_validate.py): 19462 tokens, 84 types, it-cinquecento order 4: reading -2.063 per letter; random keys -4.272 (z 7.4); key annealed onto shuffled ciphertext best -3.029 (mean -3.044, z 72.7); annealer on the real text -2.136. Verdict: pass.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 2 texts now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
   "validation": {
@@ -714,7 +715,7 @@
    "verdict": "pass",
    "notes": "claimed per-occurrence score -2.088; polyphony 0.0; 99 unread tokens left out; annealer on the real text from random keys reached -2.136"
   },
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
   "method_basis": "For nine letters the key was recovered here from the ciphertext in Nov-Dec 2026: CTTS found it from R5518 alone; fitted on R5518 and R5514 and corrected by hand, it decrypted the others out of sample. prabal-rje recovered it independently. The key sheet of the time was matched on 31 Dec 2026 (Mikael Hammarlind); it confirms the key and is the key of the present text. R5422, the tenth letter, was read with the sheet (outcome.parts).",
@@ -803,7 +804,7 @@
    {
     "doc": "R5504",
     "label": "R5504, cart. 1598 no. 30, 18 January [1453]",
-    "state": "read in part",
+    "state": "read",
     "language": "it",
     "transcription": "transcription_R5504.txt",
     "decryption": "decryption_R5504.txt",
@@ -825,7 +826,7 @@
    {
     "doc": "R5502",
     "label": "R5502, cart. 1598 no. 28, 22 January [1453]",
-    "state": "read in part",
+    "state": "read",
     "language": "it",
     "transcription": "transcription_R5502.txt",
     "decryption": "decryption_R5502.txt",
@@ -1040,7 +1041,7 @@
     "label": "Nine letters of cart. 1598 (R5502-R5506, R5514, R5515, R5517, R5518)",
     "records": "R5502-R5506, R5514, R5515, R5517, R5518",
     "method": "key recovered from ciphertext-only",
-    "extent": "partial",
+    "extent": "complete",
     "basis": "Key found from the ciphertext in Nov-Dec 2026; full text on 31 Dec 2026 with the key sheet. Seven read, R5504 and R5502 in part."
    },
    {

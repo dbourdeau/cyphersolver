@@ -2,6 +2,8 @@
 
 Status: read in part.
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 A provisional 26-column order for catalogue **6700** gives a Berlin transmission of Chicherin’s circular about diplomatic publicity and allegations of foreign support for armed opponents. The complete circular was published in **1959**. The fit and a separate projection-first reading preceded the match to that edition. The Warsaw body is **read in part**: 99 of 129 words. [Russian reading](reading_ru.md) · [English translation](translation_en.md) · [Projection](decryption.txt) · [Earlier publication](PRIOR_ART.md)
 
 ## Two dated witnesses

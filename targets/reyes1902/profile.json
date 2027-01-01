@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "cat_10748",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Mexico City, CEHM-Carso, Fondo DLI-1, DLI-1.39.19527",
    "date": "6 November 1902",
    "year": 1902,
@@ -134,10 +134,11 @@
    "what": "Internal review verified docs/_replay.py --check cleanly with all three emended words (Tul[u]m, co[n], ot[r]os) and both occurrences of 72 bracketed as holes. The context-only [p]or is also a hole.",
    "result": "worked"
   },
-  {"date": "2026-12-14", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 127 tokens, 34 types, es-modern order 4: reading -2.504 per letter; random keys -5.902 (z 8.0); key annealed onto shuffled ciphertext best -2.748 (mean -2.858, z 3.5); annealer on the real text -2.573. Verdict: pass.", "result": "worked"}
+  {"date": "2026-12-14", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 127 tokens, 34 types, es-modern order 4: reading -2.504 per letter; random keys -5.902 (z 8.0); key annealed onto shuffled ciphertext best -2.748 (mean -2.858, z 3.5); annealer on the real text -2.573. Verdict: pass.", "result": "worked"},
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {"validation": {"date": "2026-12-14", "model": "es-modern", "file": "validation.tsv", "tokens": 127, "types": 34, "tokens_per_type": 3.74, "score": -2.504, "nulls": {"random keys": {"n": 200, "mean": -5.902, "sd": 0.427, "max": -5.02, "z": 8.0, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -2.858, "sd": 0.102, "max": -2.748, "z": 3.5, "p": 0.1429}}, "power": -2.573, "verdict": "pass", "notes": "claimed per-occurrence score -2.504; polyphony 0.0; 3 unread tokens left out; annealer on the real text from random keys reached -2.573"},
-  "class": "read in part",
+  "class": "read",
   "key": "partial",
   "key_file": [
    "key.tsv",
@@ -179,7 +180,7 @@
     "reading": "reading_10748.md",
     "translation": "translation_10748.md",
     "language": "es",
-    "state": "read in part",
+    "state": "read",
     "summary": "Reyes proposes isolating General Ruiz by assigning him to […] of [Tulum?] while stressing the importance of the garrison.",
     "cipher_words": 25,
     "holes": 6,

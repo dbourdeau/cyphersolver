@@ -5,7 +5,7 @@
   "documents": [
     {
       "id": "young1871-tel",
-      "read": "read in part",
+      "read": "read",
       "shelfmark": "Church History Library, Salt Lake City, CR 1234 1, box 73, folder 34, frames 00030-00033",
       "date": "14 Dec 1871",
       "year": 1871,
@@ -149,10 +149,11 @@
       "kind": "verification",
       "what": "Verified historical context (Young in St George, Dec 1871; U.S. District Attorney George C. Bates; Camp Douglas; Young's 2 Jan 1872 arrest and McKean's bail refusal).",
       "result": "worked"
-    }
+    },
+    {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
   ],
   "outcome": {
-    "class": "read in part",
+    "class": "read",
     "key": "recovered",
     "method": "key recovered from ciphertext-only",
     "method_basis": "Independent re-solution: exact word-pattern search over four words without slips yields a unique 15-letter English bijection covering 88.0% of body letters (0/1,000 shuffled nulls); the remaining 7 letters follow from single-word completions, confirmed by header D. H. W. and signature B. Y.",
@@ -255,7 +256,7 @@
         "decryption": "decryption.txt",
         "reading": "reading.md",
         "language": "en",
-        "state": "read in part",
+        "state": "read",
         "read_share": 0.878,
         "cipher_words": 82,
         "holes": 10,

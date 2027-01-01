@@ -73,7 +73,7 @@
   },
   {
    "id": "56791",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Museu da Presidência da República, Lisbon, PT/MPR/AAJA/CX213/0055",
    "date": "29 June 1911",
    "year": 1911,
@@ -263,7 +263,8 @@
    ],
    "what": "Maintainers' review: the page rule in a separate script gives the stated page and line for every row of the contributor's tables; 16 of the 101 different groups with a value stand on pages of the book opened in the review, and all agree. The scans were not opened.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
   "validation": {
@@ -271,7 +272,7 @@
    "verdict": "not applicable",
    "notes": "the words come from a printed code book, not from a fitted key; 16 groups looked up in it"
   },
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
   "method": "read after matching with key from external sources",
   "method_basis": "The code book is printed (Lisbon, 1890) and was already known in this repository (joaocpst-code, issues #3314, #3315, #3318); the page numbering was found by Jacob Houtrouw.",
@@ -385,7 +386,7 @@
     "reading": "readings/56791.md",
     "translation": "translations/56791.md",
     "language": "pt",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.824,
     "cipher_words": 17,
     "holes": 3,

@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "t1",
-   "read": "read in part",
+   "read": "not read",
    "shelfmark": "Mexico City, CEHM-Carso, DLI-1.35.16965",
    "date": "25 March 1901",
    "year": 1901,
@@ -296,7 +296,8 @@
    ],
    "what": "By Tarruck Wheeler (issue #3934), after the sweep of 22 December had named the key: telegram DLI.33.6589.1 read with the table of 3 March 1900; 51 = f. The faint pencil decipherment on page 2 follows the end of the text.",
    "result": "partial"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now decoded, not read; class stays read in part. No word was read or counted again.", "result": "partial"}
  ],
  "outcome": {
   "class": "read in part",
@@ -381,7 +382,7 @@
     "reading": "texts/t1_reading.md",
     "translation": "texts/t1_translation.md",
     "language": "es",
-    "state": "read in part",
+    "state": "decoded, not read",
     "read_share": 0.333,
     "cipher_words": 3,
     "holes": 2,

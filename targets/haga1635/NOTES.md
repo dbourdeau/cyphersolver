@@ -5,6 +5,8 @@ letters as they came in, on a separate leaf or between the lines. For these four
 probably deciphered at the time all the same, and the clear copy is lost or filed elsewhere. The letter of 10 December 1633 was deciphered
 at the time; it is here because it was the blind test of the key.
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 Nationaal Archief, The Hague, 1.01.02 (Staten-Generaal), [inv. 6902](https://www.nationaalarchief.nl/onderzoeken/archief/1.01.02/invnr/6902)
 (Haga's letters, 1633-1636; old number "S.G. 7080"). "Scan" is the archive's image number.
 

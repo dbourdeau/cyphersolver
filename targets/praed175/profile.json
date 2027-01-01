@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "praed175",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Frankfurt am Main, Universitätsbibliothek Johann Christian Senckenberg, Ms. Praed. 175, ff. 14r and 22r-30v",
    "year": 1490,
    "date": "late 15th century",
@@ -105,10 +105,11 @@
    ],
    "what": "Statistical validation (docs/_validate.py): 657 read tokens, 27 types, la-letters: reading -2.962; random keys -5.679 (z 5.2, p 0.005); shuffled refit -3.280 (z 6.3); annealer power -2.783. Verdict: pass.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
   "method": "read with known key",
   "method_basis": "Applied the manuscript's own f. 14r five-vowel apothecary-weight key sheet mechanically to all 96 enciphered words on ff. 22r-30v (64 unglossed, 32 with period red rubricator glosses).",
@@ -222,7 +223,7 @@
     "reading": "reading.md",
     "translation": "translation.md",
     "language": "la",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.917,
     "cipher_words": 96,
     "holes": 8,

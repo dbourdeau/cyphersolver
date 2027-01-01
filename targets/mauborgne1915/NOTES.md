@@ -5,6 +5,8 @@ come out of the key with no correction = 91.8% by the README read bar; 8 words e
 Key recovered from the ciphertext alone, by the contributor's record. The order of events rests on his word: one issue,
 his own timestamps and screenshots, no outside timestamp seen here.
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 Contributed by Jacob Houtrouw (issue #487, who may be named; he writes as Jake Tschakka). Credit, as he asked for it (issue
 #487, 12 and 14 Nov 2026): "Jacob Houtrouw: direction, test design and verification. Claude Fable 5.2 (Anthropic): method
 and solution." Not in the catalogue (the catalogue's Mauborgne entry 664 is a different cipher, the 1917 one sent to MI-8).

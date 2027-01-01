@@ -12,6 +12,8 @@ Status: read in part (26 Dec 2026: No. 29 is at 745 of 772 words, 0.965, after t
 and 3 single code groups (1508, 1185, 570; 570 read as 500 on 17 Dec 2026, see "570 read as 500" below, so two remain).
 The second pass (earlier on 22 Sept) stood at 0.910; see section 5.
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 Same code, another copy (27 Oct 2026, contributed by WAINUT): Anthony Morris's despatches from Spain, 1813-15
 (catalogue 650), use this table with its sixteen blocks of 100 in reverse order (Morris 100i + r = JQA 100(15 - i) + r,
 each block keeping its inner order); see [`../morris1813`](../morris1813/NOTES.md). Nothing in this folder is changed.

@@ -2,6 +2,8 @@
 
 Status: read in part (14 Dec 2026; recounted 17 Dec 2026 with the five printings of issue #2576; recounted 20 Dec 2026 with c = b and t = g in `key.tsv`): 102 of 114 cipher words read from the key unchanged (0.895, strict count of the read bar); every one of the 12 holes has an outside blocker. The January pair alone 46 of 51 (0.902), its other 5 read after a marked one-letter correction of the print. Key recovered from ciphertext-only; key state: recovered (mixed substitution, `key.tsv`).
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 Two notices in the *Petite correspondance* column of *Le Matin* (Paris), page 4: catalogue 9646 (13 January 1895,
 headed "M. M.") and 9647 (19 January 1895, headed "M."). Both are almost wholly in cipher, with day numbers in clear,
 and both use one key, so they are one target (writeup skill, "One key, one entry"). The writer is a man ("Je suis

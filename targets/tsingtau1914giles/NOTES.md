@@ -2,6 +2,8 @@
 
 Status: in progress (14 of 17 numbers sure; the other messages on the roll and outside sources for the names are still to be checked).
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 NARA RG 242, T1022, roll 723 (NAID 336476100), image 919. Lead 12313. Found and transcribed by George Lasry (The WWI Cipher Repository), who already named the system: numbers of Giles, A Chinese-English Dictionary. His page lists the message as not decoded.
 
 ## Result

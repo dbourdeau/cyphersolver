@@ -5,6 +5,8 @@ this letter was found in the sources checked, and it has no contemporary deciphe
 reading does not meet the repository's bar unconditionally.
 Decipherment by **Feyseel Nur (with Claude and Codex)**; added 5 October 2026.
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 30 December 2026: the letters of 19 June, 11 September and 27 November 1674 set to read by the rule of issue #4889 (words written over the cipher at the time, or given by a clear copy of the same message, count).
 
 ## Document and key

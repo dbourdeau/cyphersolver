@@ -2,6 +2,8 @@
 
 Status: read in part, open avenues (two counts for the 52 words of the runs left bare, see the last section: 49, 94.2%, by a criterion fixed beforehand; 50, 96.2%, with a human reader's later look at one accent)
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 One letter of two pages in clear French with cipher runs. An old hand deciphered nearly all of f. 23r and about a third
 of f. 23v between the lines. The runs left bare are read here, and the last of them gives the place and date:
 **d'Espernay ce 5 janvier**, so 5 January 1652.

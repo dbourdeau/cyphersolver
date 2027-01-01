@@ -130,13 +130,14 @@
    "date": "2026-09-22"
   },
   {"date": "2026-10-11", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 57 tokens, 18 types, en-modern order 4: reading -2.88 per letter; Verdict: too short.", "result": "partial"},
-  {"date": "2026-10-22", "kind": "verification", "what": "Full texts listed in outcome.texts (George Lasry's request of 22 Oct 2026): ciphertext.txt and plaintext.txt (the five postscript runs); key key.tsv with the f. 72r crib alignment", "result": "worked"}
+  {"date": "2026-10-22", "kind": "verification", "what": "Full texts listed in outcome.texts (George Lasry's request of 22 Oct 2026): ciphertext.txt and plaintext.txt (the five postscript runs); key key.tsv with the f. 72r crib alignment", "result": "worked"},
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {"validation": {"date": "2026-10-11", "model": "en-modern", "file": "validation.tsv", "tokens": 57, "types": 18, "tokens_per_type": 3.17, "score": -2.88, "nulls": {}, "verdict": "too short", "notes": "claimed per-occurrence score -2.565; polyphony 0.035; 3 unread tokens left out; annealer on the real text from random keys reached n/a"}, 
   "method": "key recovered based on adjacent plaintext",
   "method_basis": "Stafford's letter key was rebuilt by aligning the f. 71 runs (R8501) with their contemporary decipherment on f. 72r and the glossed words on f. 73r (R8502), both in the same volume, Harley MS 1582.",
   "contribution": ["transcription", "key recovered", "sender or date identified"],
-  "class": "read in part",
+  "class": "read",
   "gaps": [{"item": "\"mayntayne\" in the f. 65v postscript, probable not certain", "blocker": "illegible", "detail": "the last signs of the run are faint"}],
   "fraction_read": 1.0,
   "key": "partial",
@@ -165,7 +166,7 @@
      "date": "2026-10-24",
      "note": "Rests on the key rebuilt from the glossed sibling letters (plaintext.txt): five short cipher runs inside a clear postscript (Junius sonne / from Cambraye / credit with Balagny / Balagny / mayntayne?). Each run reads as sense in its clear sentence (Junius' son came from Cambrai; his credit with Balagny; Stafford fears Balagny means them mischief), but the last run 'mayntayne' is probable only, two signs uncertain. v10 counts 1.0 because the doubt mark is not in (?) form; counted by hand 8 of 9 words certain, 0.889: read in part."
     },
-    "state": "read in part"
+    "state": "read"
    }
   ],
   "key_file": ["key.tsv", "alignment.txt"]

@@ -2,6 +2,8 @@
 
 Status: read in part, open avenues (25 Dec 2026): 151 of 184 cipher words (82.1%). The letter of 12 January alone is 105 of 138 (76.1%); the annex of 15 January, 46 of 46, has the ministry's own decipherment of 1808.
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 **Solved by Team CIARA (issue #3666, 24 Dec 2026, CC BY 4.0).** They found the ministry's decipherment of the annex in the
 same volume (scan 87 right) and thirteen more deciphered letters in the same code from the Dutch legation at Kassel
 (inv. 273 and 274, 1808-09), and rebuilt the code from them. No code book has been found.

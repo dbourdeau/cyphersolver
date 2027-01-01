@@ -2,6 +2,8 @@
 
 Status: read (95.5% of cipher words over the three letters, 15 Oct 2026: R9415 95.8% by `r9415/count.py`; R9411 95.5%, R9412 95.3% by `measure.py`, 5 Oct 2026)
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 Catalogue entry 163, "Cornelio Sperantio to …, 2 ciphertexts". DECODE R9411 (f.248r–v, 2 pp. of cipher) and
 R9412 (ff.250r–251r, 3 pp. of cipher, cover f.251v). Same key volume as `targets/kaa4591/` (catalogue 161) and
 `targets/kaa4591b/` (catalogue 162).

@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "letter",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Paris, BnF, Baluze 178, ff. 73r-74v (Gallica btv1b9001581s, views 178-181); DECODE R2765",
    "date": "9 May 1660 (S. Tomokiyo's date; none can be seen on the film. The letter was written on 4 May or later)",
    "year": 1660,
@@ -166,7 +166,8 @@
    "kind": "verification",
    "what": "Independent check by an AI agent that did not build the folder: 15 lines copied blind (304 signs, no error found in ours), the 15 proved values seen on the image, counts reproduced. It found the lost line at the top of f. 73v.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
   "validation": {
@@ -199,7 +200,7 @@
    "verdict": "pass",
    "notes": "claimed per-occurrence score -1.919; polyphony 0.0; 16 unread tokens left out; annealer on the real text from random keys reached -2.503"
   },
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
   "first_break": false,
   "method": "read with known key",
@@ -283,7 +284,7 @@
     "reading": "reading.md",
     "translation": "translation.md",
     "language": "fr",
-    "state": "read in part",
+    "state": "read",
     "reading_review": {
      "grade": "A",
      "by": "PR review of #3044 (AI agent, for the maintainers); not a person",

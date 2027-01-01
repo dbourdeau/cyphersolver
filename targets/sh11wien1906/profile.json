@@ -32,7 +32,7 @@
   },
   {
    "id": "1906-07-19",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Österreichische Nationalbibliothek, ANNO, Neues Wiener Journal (Vienna), 19 July 1906, p. 16",
    "date": "19 July 1906",
    "year": 1906,
@@ -358,7 +358,8 @@
    "kind": "verification",
    "what": "Key run by script and words counted again in the review; 132 of 144 words. 0 of 11 notice(s) compared with the page image.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class stays read in part. No word was read or counted again.", "result": "partial"}
  ],
  "outcome": {
   "class": "read in part",
@@ -466,7 +467,7 @@
     "decryption": "decryption.txt",
     "reading": "reading.md",
     "translation": "translation.md",
-    "state": "read in part",
+    "state": "read",
     "language": "de",
     "cipher_words": 21,
     "holes": 3,

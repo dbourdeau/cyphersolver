@@ -2,6 +2,8 @@
 
 Status: read in part; every gap is blocked from outside.
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, series XI/481.5.
 A shared folder for telegrams that use the same kind of table, each with a key file of its own.
 A key that reads several telegrams gets a folder of its own. The keys of the five telegrams added on 25 December 2026 read no other telegram found so far.

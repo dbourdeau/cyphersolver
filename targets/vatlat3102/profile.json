@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "f28r-28v",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Vatican City, Biblioteca Apostolica Vaticana, Vat. lat. 3102, ff. 28r (col. b) - 28v (old ff. 27r-27v)",
    "date": "14th century",
    "year": 1350,
@@ -117,7 +117,8 @@
    ],
    "what": "Statistical validation (docs/_validate.py): 247 tokens, 18 types, la-letters order 4: reading -2.100 per letter; random keys -6.585 (z 5.6); key annealed onto shuffled ciphertext best -3.568 (mean -3.697, z 15.9); annealer on the real text -2.358. Verdict: pass.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
   "validation": {
@@ -150,7 +151,7 @@
    "verdict": "pass",
    "notes": "claimed per-occurrence score -2.100; polyphony 0.0; 92 unread tokens left out; annealer on the real text from random keys reached -2.358"
   },
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
   "method_basis": "18-sign vowel-displacement substitution recovered directly from the 43 enciphered Latin words and their plain prose context on ff. 28r-28v.",
@@ -206,7 +207,7 @@
     "reading": "reading.md",
     "translation": "translation.md",
     "language": "la",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.814,
     "cipher_words": 43,
     "holes": 8,

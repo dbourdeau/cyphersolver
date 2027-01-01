@@ -2,6 +2,8 @@
 
 Status: written up 8 Dec 2026 (docs/jones1802.html), read in part: the 1802 letters 260 of 269 code words as written (0.967; after the manuscript check of 8 Dec 2026, see the last section); /212 204 of 210 (0.971), /217 alone 56 of 59 (0.949), under 95%: the three /217 holes are the coder's slips in whole-word groups, seen on the manuscript. Key recovered (Entick's New Spelling Dictionary).
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 British Library India Office Records, Political and Secret, IOR/L/PS/9/76: papers of Harford Jones, East India
 Company Resident at Baghdad. Free IIIF images on the Qatar Digital Library (found by the QDL sweep,
 `research/qdl/`). Viewed and transcribed 29 Oct 2026.

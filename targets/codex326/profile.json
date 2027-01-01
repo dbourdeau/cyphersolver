@@ -37,7 +37,7 @@
      "none"
     ]
    },
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Philadelphia, University of Pennsylvania, Oversize Ms. Codex 326, f. 399r",
    "transcription": {
     "by": "llm from images",
@@ -144,7 +144,7 @@
     "decryption": "decryption_399r.txt",
     "doc": "399r",
     "reading": "reading_399r.md",
-    "state": "read in part",
+    "state": "read",
     "transcription": "transcription_399r.txt",
     "translation": "translation_399r.md",
     "label": "Love letter, f. 399r",
@@ -238,7 +238,8 @@
    "kind": "verification",
    "result": "worked",
    "what": "Review of PR #4996 and issue #4956 (AI agent): the two separate transcriptions of f. 399r compared sign by sign (about 700 signs, 25 places differ) and each place settled on the OPenn master image; word ledger made; count 149 of 175 (was 150 of 175). f. 399v: five places corrected, 49 groups, 47 numbered."
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class stays read in part. No word was read or counted again.", "result": "partial"}
  ],
  "system": {
   "diacritics": {

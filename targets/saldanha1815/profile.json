@@ -40,7 +40,7 @@
   },
   {
    "id": "saldanha-1815-05-20",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Arquivo Distrital de Braga, PT/UM-ADB/FAM/FAA-AAA/002064 (item 1410592)",
    "date": "20 May 1815",
    "year": 1815,
@@ -169,10 +169,11 @@
    "kind": "literature search",
    "what": "Andrew Beling, with AI agents: no print or modern reading found in web searches; the terms compared with the convention of 21 and the treaty of 22 January 1815 in the London Gazette.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
-  "class": "read in part",
+  "class": "read",
   "key": "partial",
   "method": "read from existing decipherment",
   "first_break": false,
@@ -251,7 +252,7 @@
     "reading": "reading.md",
     "translation": "translation.md",
     "language": "pt",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.94,
     "cipher_words": 67,
     "holes": 4,

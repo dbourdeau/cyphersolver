@@ -2,6 +2,8 @@
 
 Status: read in part, open avenues
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 - **Strict word-level replay:** `173/202` cipher words exact (`85.6%`), `29` marked words (`holes: 29`), `0.0%` unmarked differences (`docs/_replay.py carrillo1869 --check`). Because strict word-level agreement is below the 95% read bar, this folder is classified as **`read in part`** (see below for the breakdown of the 29 marked words into 23 single-token one-digit slips vs 6 other errors, against Narváez's printed table).
 - **Token-level replay & control:** `1,082/1,097` cipher tokens (`98.63%`) mapped by the 27-entry numerical key (`1,064` exact in replay); 5,000-trial Spanish trigram permutation control: `Z = +9.22`, `0/5000`.
 

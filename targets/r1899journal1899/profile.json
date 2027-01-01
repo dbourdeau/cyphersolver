@@ -33,7 +33,7 @@
   },
   {
    "id": "1899-09-30",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "BnF JOD-220, Le Journal (Paris), 30 September 1899, p. 4, personal column (bpt6k7622634w)",
    "date": "30 September 1899",
    "year": 1899,
@@ -118,10 +118,11 @@
    "kind": "verification",
    "what": "Key run by script: 77 of 84 cipher words. The notice of 30 September 1899 was compared with the BnF scan by an AI agent; *rqjjl* was corrected (*comme*). The other was not.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
   "method_basis": "Each letter stands for another in a free order. One alphabet reads two notices of more than 200 letters together.",
@@ -191,7 +192,7 @@
     "decryption": "decryption.txt",
     "reading": "reading.md",
     "translation": "translation.md",
-    "state": "read in part",
+    "state": "read",
     "language": "fr",
     "cipher_words": 55,
     "holes": 5,

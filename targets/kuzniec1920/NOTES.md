@@ -3,6 +3,8 @@
 Status: read in part, open avenues. 55 of 67 cipher words read (82.1%), measured on `reading.md`, with the figures of
 two sendings; 53 of 67 from the sheet of 11 December alone.
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 Page: docs/kosa1920.html (group page of seven small Soviet keys of 1920).
 
 ## The document

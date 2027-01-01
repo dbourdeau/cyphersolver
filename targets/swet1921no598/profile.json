@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "11237",
-   "read": "read in part",
+   "read": "read",
    "date": "1921-07-04",
    "year": 1921,
    "shelfmark": "CAW-WBH, NDWP Division II, I.301.8.660, part 1, PDF p. 115 (f. 114, lower)",
@@ -118,10 +118,11 @@
    "kind": "literature search",
    "what": "Review of PR #4396: David Oranchak's page of 21 Dec 2026 has the same order and a summary of the message.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
   "first_break": false,
   "method": "key recovered from ciphertext-only",
@@ -178,7 +179,7 @@
    {
     "doc": "11237",
     "label": "Kopp to Chicherin, radiogram 598 (4 July 1921)",
-    "state": "read in part",
+    "state": "read",
     "transcription": "transcription.txt",
     "decryption": "decryption.txt",
     "reading": "reading.md",

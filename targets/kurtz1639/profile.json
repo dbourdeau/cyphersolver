@@ -28,7 +28,7 @@
     "source": "DECODE public images (14 files)",
     "image_quality": "good"
    },
-   "read": "read in part"
+   "read": "read"
   },
   {
    "id": "R3811",
@@ -55,7 +55,7 @@
     "source": "DECODE public images (6 files)",
     "image_quality": "good"
    },
-   "read": "read in part"
+   "read": "read"
   },
   {
    "id": "R3813",
@@ -82,7 +82,7 @@
     "source": "DECODE public images (20 files)",
     "image_quality": "good"
    },
-   "read": "read in part"
+   "read": "read"
   },
   {
    "id": "R3814",
@@ -109,7 +109,7 @@
     "source": "DECODE public images (5 files)",
     "image_quality": "good"
    },
-   "read": "read in part"
+   "read": "read"
   },
   {
    "id": "R3815",
@@ -136,7 +136,7 @@
     "source": "DECODE public images (4 files)",
     "image_quality": "good"
    },
-   "read": "read in part"
+   "read": "read"
   },
   {
    "id": "R4625",
@@ -163,7 +163,7 @@
     "source": "DECODE public images (7 files)",
     "image_quality": "good"
    },
-   "read": "read in part"
+   "read": "read"
   },
   {
    "id": "R4645",
@@ -190,7 +190,7 @@
     "source": "DECODE public images (9 files)",
     "image_quality": "good"
    },
-   "read": "read in part"
+   "read": "read"
   },
   {
    "id": "R4734",
@@ -217,7 +217,7 @@
     "source": "DECODE public images (5 files)",
     "image_quality": "good"
    },
-   "read": "read in part"
+   "read": "read"
   },
   {
    "id": "R4736",
@@ -244,7 +244,7 @@
     "source": "DECODE public images (3 files)",
     "image_quality": "good"
    },
-   "read": "read in part"
+   "read": "read"
   }
  ],
  "system": {
@@ -418,13 +418,14 @@
    "kind": "verification",
    "what": "fraction_read set from the cipher-words-only recount, pooled over the nine letters: sure cipher words read / cipher words (read words + holes counted by words) = (369+1106+1731+463+270+475+309+113+347) / (393+1227+1844+491+294+515+327+118+384) = 5,183 / 5,593 = 0.927. It was 1.0 (tokens of letters that build sentences), which no longer agrees with eight of nine letters under the bar.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 8 texts now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {"validation": {"date": "2026-12-05", "model": "de-1640s", "file": "validation.tsv", "tokens": 22671, "types": 134, "tokens_per_type": 169.19, "score": -2.288, "nulls": {"random keys": {"n": 200, "mean": -4.923, "sd": 0.357, "max": -4.166, "z": 7.4, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -3.22, "sd": 0.019, "max": -3.197, "z": 50.2, "p": 0.1429}}, "power": -2.851, "verdict": "pass", "notes": "claimed per-occurrence score -2.311; polyphony 0.0; 17 unread tokens left out; annealer on the real text from random keys reached -2.851"}, 
   "method": "key recovered based on adjacent plaintext",
   "method_basis": "The key was rebuilt from the contemporary interlinear decipherment on p. 1 of the 17 Jan 1639 letter (R3811) and extended by homophonic solving with a German LM across all nine letters.",
   "contribution": ["transcription", "key recovered", "sender or date identified"],
-  "class": "read in part",
+  "class": "read",
   "fraction_read": 0.927,
   "verification": ["contemporary decipherment", "key confirms", "historical consistency", "statistical test"],
   "notes": "Key complete; all nine letters deciphered (second transcription pass 21 Sept 2026). Re-read 22 Oct 2026 (batch b06): five key values corrected for all letters after kwic checks (38 = d, Δ = nu, #dot = su, #s-long = ti, m = a) and two polyphonic readings entered as relabelled signs (9v = vo, pv = vi); about 330 label and clear-text fixes on full-resolution crops; readings and translations built for all eight letters, six of which now read (R3811, R3812, R3815, R4625, R4645, R4736; with R4734 seven of nine); R3813 and R3814 stay decoded, not read. Checks: the R3811 interlinear glosses agree with the key; R3811 matches Mírka's 2012 summary; clear text continues the deciphered sense.",
@@ -471,7 +472,7 @@
    {
     "doc": "R3812",
     "label": "R3812, Hamburg, 3 Feb 1639",
-    "state": "read in part",
+    "state": "read",
     "language": "de",
     "transcription": [
      "tr/IMG_R3812_I23106_P.txt",
@@ -507,7 +508,7 @@
    {
     "doc": "R3811",
     "label": "R3811, Hamburg, 17 Jan 1639",
-    "state": "read in part",
+    "state": "read",
     "language": "de",
     "transcription": [
      "tr/IMG_R3811_I23099_P.txt",
@@ -536,7 +537,7 @@
    {
     "doc": "R3813",
     "label": "R3813, Hamburg, 27 Jan 1639",
-    "state": "read in part",
+    "state": "read",
     "language": "de",
     "transcription": [
      "tr/IMG_R3813_I23124_P1.txt",
@@ -578,7 +579,7 @@
    {
     "doc": "R3814",
     "label": "R3814, undated, 1639",
-    "state": "read in part",
+    "state": "read",
     "language": "de",
     "transcription": [
      "tr/IMG_R3814_I23145_P1.txt",
@@ -605,7 +606,7 @@
    {
     "doc": "R3815",
     "label": "R3815, Hamburg, 6 Feb 1639, to Ferdinand III",
-    "state": "read in part",
+    "state": "read",
     "language": "de",
     "transcription": [
      "tr/IMG_R3815_I27184_P1.txt",
@@ -632,7 +633,7 @@
    {
     "doc": "R4625",
     "label": "R4625, Hamburg, 10 Feb 1639, to Trauttmansdorff",
-    "state": "read in part",
+    "state": "read",
     "language": "de",
     "transcription": [
      "tr/IMG_R4625_I27189_P1.txt",
@@ -662,7 +663,7 @@
    {
     "doc": "R4645",
     "label": "R4645, Hamburg, 13 Feb 1639",
-    "state": "read in part",
+    "state": "read",
     "language": "de",
     "transcription": [
      "tr/IMG_R4645_I27398_P1.txt",
@@ -721,7 +722,7 @@
    {
     "doc": "R4736",
     "label": "R4736, Glückstadt, 14 Apr 1639",
-    "state": "read in part",
+    "state": "read",
     "language": "de",
     "transcription": [
      "tr/IMG_R4736_I27769_P1.txt",

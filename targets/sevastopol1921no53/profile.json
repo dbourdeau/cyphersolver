@@ -32,7 +32,7 @@
     "image_quality": "good",
     "notes": "48 six-digit groups; all compared with the scan 15 Dec 2026 and unchanged. The five-digit groups lower on the page are not part of this key and are not transcribed."
    },
-   "read": "read in part"
+   "read": "read"
   }
  ],
  "system": {
@@ -133,10 +133,11 @@
    "kind": "verification",
    "what": "The five-digit groups on the page were run as pairs under the table at all six column phases: values at about chance, so they are not a continuation in this key.",
    "result": "failed"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
-  "class": "read in part",
+  "class": "read",
   "key": "partial",
   "method": "read after matching with key from external sources",
   "first_break": false,
@@ -209,7 +210,7 @@
      "date": "2026-12-15",
      "note": "Read the Russian as sentences: a notice that the keys Avangard (indicator Nemedlenno) and Barrikada (indicator Prestuplenie) are in force and that the cipher Rekord was sent; holes marked; 18 of 24 words. Earlier review of issue #2457 also graded B."
     },
-    "state": "read in part",
+    "state": "read",
     "language": "ru",
     "transcription": "ciphertext.txt",
     "decryption": "decryption.txt",

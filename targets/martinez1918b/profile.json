@@ -75,7 +75,7 @@
   },
   {
    "id": "t3",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.5/77, part 1, PDF pp. 141-142",
    "date": "5 June 1918",
    "year": 1918,
@@ -183,10 +183,11 @@
    ],
    "what": "t3 added, 814 groups. S, Z is also the best of the 676 keys on it alone; the three score -2.262; best of 2000 shuffled keys -6.881.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
   "method_basis": "Search over the starting letters of the two rows in use, scored with Spanish letter sequences; repeated by the contributor on each telegram alone.",
@@ -283,7 +284,7 @@
     "reading": "texts/t3_reading.md",
     "translation": "texts/t3_translation.md",
     "language": "es",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.939,
     "cipher_words": 165,
     "holes": 10,

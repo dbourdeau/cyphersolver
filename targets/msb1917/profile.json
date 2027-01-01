@@ -133,7 +133,7 @@
   },
   {
    "id": "nara242-106",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "NARA, RG 242, T1022, roll 278, f. 399",
    "date": "11 March 1917",
    "year": 1917,
@@ -283,7 +283,8 @@
    ],
    "what": "Checked George Lasry's readings of No. 315, T. 1102 and T. 949 (ww1ciphers_lasry.md, list of 30 Dec 2026) against our transcription and the clear texts (frames 362, 364, 377; file index f. 266): 8 values verified by the clear texts and counted, 4 plausible, 4 garble values rejected, 13 groups with other digits or not in our transcription not counted. 93 -> 101 of 124 groups. lasry_verification.tsv.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class stays read in part. No word was read or counted again.", "result": "partial"}
  ],
  "outcome": {
   "class": "read in part",
@@ -446,7 +447,7 @@
     "reading_section": "## nara242-106",
     "translation": "translation.md",
     "language": "de",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.778,
     "cipher_words": 18,
     "holes": 4,

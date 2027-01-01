@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "smythe-ch11",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Diary of Percy Smythe, chapter 11, typed by Betty Smythe, smythe.id.au; original given to the Australian War Memorial, not seen",
    "date": "7-11 January 1918",
    "year": 1918,
@@ -112,7 +112,8 @@
    ],
    "what": "Review: cipher text compared with the family's page; key applied by script: 45 of 55 words exact, 42 without the doubtful ones.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
   "validation": {
@@ -123,7 +124,7 @@
    "verdict": "not applicable",
    "notes": "Polyphonic key (H stands for five letters); see control.py."
   },
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
   "method_basis": "A letter table fitted to the cipher words spelled the start of a known line of verse, which completed the key.",
@@ -170,7 +171,7 @@
     "label": "Percy Smythe's diary, coded sentences of 7, 9, 10 and 11 January 1918",
     "summary": "The cadet writes in code what he does in the evenings in Cambridge: he meets Flo Orton and her friend, offends Flo, comes back late over the fence, and meets a nurserymaid.",
     "language": "en",
-    "state": "read in part",
+    "state": "read",
     "cipher_words": 55,
     "holes": 13,
     "read_share": 0.764,

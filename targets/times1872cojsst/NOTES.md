@@ -3,6 +3,8 @@
 Status: **read in part**, 21 of 26 words (80.8%)
 Key state: recovered
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 Key recovered from ciphertext-only. Page: docs/times1872cojsst.html.
 
 ## The notice

@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "dli-1-7-4541",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "CEHM-Carso, Fondo DLI, DLI-1.7.4541",
    "date": "28 December 1891",
    "year": 1891,
@@ -128,7 +128,8 @@
    ],
    "what": "By the contributor (issue #3725): all pages of DLI.17.3297.1 against the translation, 272 of 278 numbers agree; 18 = m. The order of the alphabet gives 15, 55, 95 = ñ. The review saw 18 = m on page 2 and repeated the test of the order on garcia1900 (nine of nine values).",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
   "validation": {
@@ -136,7 +137,7 @@
    "verdict": "too short",
    "notes": "13 letter numbers. The key was not fitted to this text."
   },
-  "class": "read in part",
+  "class": "read",
   "key": "partial",
   "method": "key recovered based on plaintext from external sources",
   "method_basis": "Letter table from the period translation of another telegram of the same correspondent.",
@@ -194,7 +195,7 @@
     "reading": "reading.md",
     "translation": "translation.md",
     "language": "es",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.75,
     "cipher_words": 4,
     "holes": 1,

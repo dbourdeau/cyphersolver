@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "bnf-ital1590-f392",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "BnF, italien 1590, f. 392 (Gallica btv1b10037390v, view 393)",
    "date": "8 Sept 1464",
    "year": 1464,
@@ -40,7 +40,7 @@
   },
   {
    "id": "bnf-ital1590-ff283-284",
-   "read": "not read",
+   "read": "not applicable",
    "shelfmark": "BnF, italien 1590, ff. 283r-284r (Gallica views 284-285); contemporary translation ff. 281r-282r (views 282-283)",
    "date": "16 July 1464",
    "year": 1464,
@@ -282,10 +282,11 @@
    "what": "Maintainers' review: the key applied to the 401 signs gives the contributor's lines; reading compared letter by letter with the key output.",
    "result": "worked"
   },
-  {"date": "2026-12-26", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 401 tokens, 93 types, it-cinquecento order 4: reading -1.96 per letter; random keys -3.147 (z 11.2); key annealed onto shuffled ciphertext best -2.339 (mean -2.349, z 43.4); annealer on the real text -2.236. Verdict: pass.", "result": "worked"}
+  {"date": "2026-12-26", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 401 tokens, 93 types, it-cinquecento order 4: reading -1.96 per letter; random keys -3.147 (z 11.2); key annealed onto shuffled ciphertext best -2.339 (mean -2.349, z 43.4); annealer on the real text -2.236. Verdict: pass.", "result": "worked"},
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {"validation": {"date": "2026-12-26", "model": "it-cinquecento", "file": "validation.tsv", "tokens": 401, "types": 93, "tokens_per_type": 4.31, "score": -1.96, "nulls": {"random keys": {"n": 200, "mean": -3.147, "sd": 0.106, "max": -2.849, "z": 11.2, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -2.349, "sd": 0.009, "max": -2.339, "z": 43.4, "p": 0.1429}}, "power": -2.236, "verdict": "pass", "notes": "claimed per-occurrence score -1.96; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -2.236"}, 
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
   "method": "key recovered based on adjacent plaintext",
   "method_basis": "The values come from two leaves of the same writer in the same volume: the cipher letter of 16 July 1464 (f. 283r) with its translation of the time (ff. 281r-282r), and f. 285 with the values above the signs.",
@@ -355,7 +356,7 @@
     "reading": "caniatti_f392/reading.md",
     "translation": "caniatti_f392/translation.md",
     "language": "it",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.907,
     "cipher_words": 150,
     "holes": 14,

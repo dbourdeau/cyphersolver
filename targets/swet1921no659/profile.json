@@ -14,7 +14,7 @@
     ],
     "source": "Polish relay header, German service heading, and Kopp signature in clear; no decipherment on the intercept sheet."
    },
-   "read": "read in part",
+   "read": "read",
    "date": "1921-07-16",
    "year": 1921,
    "shelfmark": "CAW-WBH, NDWP Division II, I.301.8.660 part 2, PDF p. 15 (sheet 154, forwarding docket L.567)",
@@ -124,10 +124,11 @@
     "key matching",
     "statistical test"
    ]
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
   "first_break": false,
   "method": "read with known key",
@@ -190,7 +191,7 @@
     "reading_review": {"grade": "A", "by": "PR review of #4521 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-28", "note": "Decoded again with a separate script: the same text in both parts; 62 of 70 words whole (51 of 57 Russian, 11 of 13 German). Connected text in both languages. Sheet not compared."},
     "doc": "6339",
     "label": "Berlin to Moscow, Funkspruch Nr. 659 (16 July 1921, bilingual Russian -> German)",
-    "state": "read in part",
+    "state": "read",
     "transcription": "transcription.txt",
     "decryption": "decryption.txt",
     "reading": "reading.md",

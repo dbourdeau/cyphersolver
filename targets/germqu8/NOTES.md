@@ -1,5 +1,7 @@
 # Frankfurt am Main, UB, Ms. germ. qu. 8 (1482, ff. 125r, 125v, 126r, 130v, 224r)
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 ## Summary
 
 Thirty-six Latin alchemical and medical terms enciphered in a late-15th-century five-vowel Arabic-numeral substitution cipher (`1=a, 2=e, 3=i, 4=o, 5=u/v`) across five folios (ff. 125r, 125v, 126r, 130v, and 224r) of an alchemical and mining miscellany dated **1482** (Frankfurt am Main, Universitätsbibliothek Johann Christian Senckenberg, Ms. germ. qu. 8; open IIIF manifest `3650177`). The enciphered words conceal key headings and ingredients in recipes for *aqua martis* (iron water), fixing saltpeter, making verdigris (*viride aeris*), preparing silver-vitriol-sulfur amalgams, making cinnabar (*cinobrio*), purifying common salt, making "true gold" (*uerum aurum*), and a plague remedy attributed to Georg Swiczer (*Contra pestilenciam remedium et preseruatiuum*).

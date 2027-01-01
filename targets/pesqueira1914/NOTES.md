@@ -2,6 +2,8 @@
 
 Status: read in part. 60 of 67 cipher words (89.6%) follow from the key and the transcription (29 October 1914: 5 of 7; 3 November 1914: 55 of 60). An independent solution; the key was first recovered by Daniel Bourdeau on 23 December 2026 (see Prior work).
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 - **Catalogue:** `#13045`
 - **Archive:** Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares:
   - exp. XI/481.5/293, vol. 1, PDF pp. 256 and 262 (29 October 1914, Laredo / Douglas, Ariz.);

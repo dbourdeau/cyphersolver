@@ -2,6 +2,8 @@
 
 Status: read in part, open avenues.
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 30 December 2026: no. 39 set to read by the short-text floor of README Conventions (at most two holes in a text of under 40 cipher words). 7 of 8 words; the first sign of the ship group is illegible. No. 180 (9 of 10) stays read in part.
 
 Six dispatches from three National Archives of Japan files preserve code and contemporary readings. This candidate compares the clerks’ readings with the April numerical grid, the May 14 expansion, the August mixed table, the September circular, and selected cells of the October successor.

@@ -2,6 +2,8 @@
 
 Status: read in part, open avenues. Eight of the nine catalogued units meet the read bar, with 2,712 of 2,742 word tokens certain. The 24 June 1628 dispatch has a torn corner. Including the two separately counted dispatches of 30 July 1623 and 27 November 1627 gives 3,351 certain tokens out of 3,391. Both now have complete line-by-line transcriptions.
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 Leads and first keyed samples: Daniel Bourdeau, `research/sweep_2026-12-06_500_europe_haga*` (KEY_COMPARISON.md).
 Images: Nationaal Archief, The Hague, 1.01.02 (Staten-Generaal), inv. 6896, 6897, 6898, 6899, public IIIF scans (not reproduced
 here).

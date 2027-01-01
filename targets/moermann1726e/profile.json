@@ -73,7 +73,7 @@
   },
   {
    "id": "wien161-no67-29may1726",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "BayHStA, Gesandtschaft Wien 161, images 135 right-136 left (postscript)",
    "date": "29 May 1726",
    "year": 1726,
@@ -107,7 +107,7 @@
   },
   {
    "id": "wien161-no68-ps",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "BayHStA, Gesandtschaft Wien 161, images 137 right-141 left (postscript)",
    "date": "29-31 May 1726",
    "year": 1726,
@@ -282,7 +282,8 @@
    "kind": "verification",
    "what": "One person, Brice Dudout, matched letters written above the numbers in Wien 153, 160 and 161 to sample letters, without seeing the reading; four of five controls right (moermann1726d/verification/signs-dec29). 102 z, 825 niemahl, 857 obrist Camerer / grand chambellan. The one niemahl and the four places of 857 leave the braces; the second word of 857 had been counted as sure before by mistake. Now 465 sure, 21 probable, 7 supplied, 3 open of 496 cipher words; before: 460 sure. Frozen key and tests unchanged. Counted with moermann1726c/verification/whole-code/recount.py.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 2 texts now read; class stays read in part. No word was read or counted again.", "result": "partial"}
  ],
  "outcome": {
   "class": "read in part",
@@ -380,7 +381,7 @@
     "transcription": "transcription/wien161-no67-29may1726.txt",
     "decryption": "decryption/wien161-no67-29may1726.txt",
     "language": "de",
-    "state": "read in part",
+    "state": "read",
     "reading": "reading/wien161-no67-29may1726.md",
     "reading_review": {"grade": "A", "by": "PR review of #4033 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Connected German: the conferences should have been kept more secret; 32 of 36 words sure."},
     "translation": "reading/wien161-no67-29may1726_en.md",
@@ -397,7 +398,7 @@
     "transcription": "transcription/wien161-no68-ps.txt",
     "decryption": "decryption/wien161-no68-ps.txt",
     "language": "de",
-    "state": "read in part",
+    "state": "read",
     "reading": "reading/wien161-no68-ps.md",
     "reading_review": {"grade": "B", "by": "PR review of #4033 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Connected German on Plettenberg; 133 of 150 words sure, open words in several sentences."},
     "translation": "reading/wien161-no68-ps_en.md",

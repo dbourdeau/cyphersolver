@@ -4,6 +4,8 @@ Status: read in part. 12 of 16 cipher words (75.0%): 12 straight from the key; 4
 Found by tox5tox5 (issue #5719, December 2026). Method: key recovered from ciphertext-only.
 Catalogue: none.
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 The key was made from this one telegram. The clear drafts of the days before (10831 pp. 685-687) tell the same story (contributor), but there is no clear text of the telegram itself.
 
 [Reading](reading.md) · [English](translation.md) · [transcription](transcription.txt) · [key](key.tsv) · [word by word](words.tsv) · [check](decode.py) · [replay](replay.py)

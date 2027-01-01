@@ -1,5 +1,7 @@
 # Notes — Johan Fegraeus to Ludwig Camerarius, Helsingör, 11 & 21 July 1632 (`Clm 10406`)
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 ## Overview
 Two diplomatic dispatches from Johan Fegraeus (ennobled three days later as Strömfelt, 24 July 1632), Swedish resident at Helsingör, to Ludwig Camerarius in The Hague, dated 11 July 1632 (`Clm 10406`, n. 74, MDZ `bsb00116454` scans 283–284) and 21 July 1632 (`Clm 10406`, n. 77, scan 289; scan 290 is blank).
 

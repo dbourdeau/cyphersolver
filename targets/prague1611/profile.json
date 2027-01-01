@@ -303,7 +303,8 @@
    "kind": "verification",
    "what": "Review round 18 (PR #2905, AI agent review): words.py, open_places.py, the exam's summarise.py and docs/_replay.py rerun (all reproduce). Conservative count applied: in, ins and es (words 34, 62, 81; one blind AI reader, two short words and one read with context) put back to gloss_probable in scripts/letter3_judgement.py and reading/letter3_words_judged.tsv; disen and künftigen stand. Letter 3 89/104 (0.856), target 345/360 (0.958); German and English mark the fifteen holes. Letter 3 reading_review replaced with the round-18 grade B; credit line for PR #2905 added.",
    "result": "partial"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
   "validation": {
@@ -343,7 +344,7 @@
    "key recovered",
    "catalogue correction"
   ],
-  "class": "read in part",
+  "class": "read",
   "fraction_read": 0.9583,
   "fraction_read_method": "measured",
   "fraction_read_source": "reading/letter1_words.tsv, letter2_words.tsv, letter3_words.tsv (cipher words; read = given by the key, or by the decipherment beside it where that word is legible to a reader who had not seen the decode; scripts/words.py)",
@@ -463,7 +464,7 @@
     "cipher_words": 104,
     "holes": 15,
     "summary": "The Emperor receives little advice on what may be reconciliation with the King. An unidentified person (code 15) has obtained a fief in Savoy worth 70,000 gold scudi. Leuchtenberg reportedly conducts affairs alone, often without the Emperor's knowledge. The last sentence mentions the next diet. The proposed postponement of the union depends on a doubtful verb.",
-    "state": "read in part",
+    "state": "read",
     "reading_review": {
      "grade": "B",
      "by": "PR review of #2905 (AI agent, for the maintainers); not a person",

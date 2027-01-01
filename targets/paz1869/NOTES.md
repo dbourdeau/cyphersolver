@@ -2,6 +2,8 @@
 
 Status: **in progress** (read in part: 66 of 72 cipher words = 91.7% exact; every passage gives connected sense; 6 words have a slip of one number; 5,000-trial Spanish trigram permutation control on the first transcription: `Z = +8.58`, `0/5000`).
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 **Not a first break (`first_break: false`).** Daniel Bourdeau (21 December 2026) recovered this key from the ciphertext and noted a draft reading in `research/hunt_2026-12-21/digital/held.json`. The work in this folder was done without it.
 
 ## Provenance & Image Conditions

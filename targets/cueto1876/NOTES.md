@@ -2,6 +2,8 @@
 
 Status: **read in part, open avenues** (63 of 71 cipher words = 88.7% exact; 8 words with a telegraph slip are bracketed; 308 of 315 letters exact; 5,000-trial Spanish trigram permutation control: `Z = +15.53`, `0/5000`).
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 **Not a first break (`first_break: false`).** Daniel Bourdeau (23 December 2026) recovered this key from the ciphertext and noted a draft reading in `research/hunt_2026-12-23/mexico/held.json`. The work in this folder was done without it.
 
 **Same key as `martinez1876`** (catalogue 13041; 21 of 21 shared values). One key, one entry: the two folders belong together.

@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "f33r",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Madrid, Biblioteca Nacional de España, Mss/2043 (olim G. 85; BDH bdh0000042925), f. 33r",
    "date": "undated; about November 1675 (inferred from its place in the volume)",
    "year": 1675,
@@ -114,7 +114,7 @@
   },
   {
    "id": "f41r",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Madrid, Biblioteca Nacional de España, Mss/2043 (olim G. 85; BDH bdh0000042925), f. 41r",
    "date": "undated; about November 1675 (inferred from its place in the volume)",
    "year": 1675,
@@ -236,7 +236,8 @@
    ],
    "what": "F. 39r, seen after the test, is the clear copy of f. 40r: 51 of 66 cipher words had come out right.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 2 texts now read; class stays already solved. No word was read or counted again.", "result": "partial"}
  ],
  "outcome": {
   "class": "already solved",
@@ -306,7 +307,7 @@
    {
     "doc": "f33r", "reading_review": {"grade": "B", "by": "PR review of #5359 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-30", "note": "Read the note beside its margin: coherent Spanish, with the count's name and three other words open. 44 of 48 words with the margin, 42 by the key alone."},
     "label": "Note, f. 33r, about November 1675",
-    "state": "read in part",
+    "state": "read",
     "language": "es",
     "transcription": "transcription.txt",
     "decryption": "decryption.txt",
@@ -360,7 +361,7 @@
    {
     "doc": "f41r", "reading_review": {"grade": "B", "by": "PR review of #5359 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-30", "note": "Read the three cipher lines: the first sentence is complete, the end is open. 22 of 25 words with the clear line, 21 by the key alone."},
     "label": "Cipher lines of a note, f. 41r, about November 1675",
-    "state": "read in part",
+    "state": "read",
     "language": "es",
     "transcription": "transcription.txt",
     "decryption": "decryption.txt",

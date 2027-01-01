@@ -2,6 +2,8 @@
 
 Status: read in part (24 Dec 2026: two letters in K2; the letter of 24 July 1648 is read, the Oñate letter of 20 October 1648 is read in part; 180 of 189 cipher words sure, 95.2% — 24 July 1648 129/133 = 97.0%, 20 Oct 1648 51/56 strict; previously 8 Dec 2026: 177 of 189, 93.7%, after 74 = como and 124 = ello were found glossed in the Oñate dispatches of OSUNA,CT.8,D.5; the 20 October 1648 Oñate letter, catalogue 4139, added from issue #1478 by Craig Vander Galien, 51 of 56. Before: 18 Nov 2026, recounted over cipher words, sure words only: 123 of 134, 91.8%). Was read (Brice Dudout, 28 Oct 2026; 353 of 359 cipher groups read, about 97% certain, about 1% probable, 6 unresolved (4 of them code signs); restored groups not counted separately; counted in groups, not words; Daniel Bourdeau's 95% rule). A third letter in K2, catalogue 4138 (Oñate to Albornoz, Naples, 20 Oct 1648, old item 80), is filed as work in progress and not counted (9 Dec 2026, round 32; section "Third letter in K2: catalogue 4138").
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 Contributed by Brice Dudout (Europe chiffrée), 28 Oct 2026. Published write-up:
 https://bdudout.github.io/europe-chiffree/en/documents.html#albornoz-1648
 

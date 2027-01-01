@@ -5,7 +5,7 @@
   "documents": [
     {
       "id": "6178",
-      "read": "read in part",
+      "read": "not read",
       "shelfmark": "Le Figaro (Paris), Correspondances personnelles, 1895-07-11, unique AF notice, facsimile 18950711-AF",
       "year": 1895,
       "date": "1895-07-11",
@@ -101,10 +101,11 @@
       "kind": "verification",
       "what": "Review round 21 (PR #2957, AI agent review): crop hash matched, transcription compared with the crop (no difference), replay (3 of 11 words, 27 of 32 units) and control (z 4.55, 0 exceedances) reproduced.",
       "result": "worked"
-    }
+    },
+    {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now decoded, not read; class read in part -> not read. No word was read or counted again.", "result": "partial"}
   ],
   "outcome": {
-    "class": "read in part",
+    "class": "not read",
     "key": "recovered",
     "method": "read from existing decipherment",
     "method_basis": "Caesar shift +1 (each ciphertext letter advances one place in the 26-letter alphabet) following clear header A.F., with three lowercase cursive h->k compositor misreadings.",
@@ -144,7 +145,7 @@
         "doc": "6178",
         "reading_review": {"grade": "B", "by": "PR review of #2957 (AI agent, for the maintainers); not a person", "date": "2026-12-21", "note": "Heavily abbreviated; the key output supports the sense, but 8 of 11 words are expansions."},
         "language": "fr",
-        "state": "read in part",
+        "state": "decoded, not read",
         "summary": "A.F. Letter makes me mad with joy; I long for tender kisses.",
         "read_share": 0.2727,
         "cipher_words": 11,

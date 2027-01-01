@@ -2,6 +2,8 @@
 
 Status: no write-up (record in results.json only: deciphered at the time) · read in part · 37 of 40 cipher words (92.5%), with the notes of the time between the lines.
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 **Who read it before us.** Notes of the time between the lines give nearly every cipher word. What is new here: the copy of the signs, the key taken from the notes, and the English. All of it is by Tarruck Wheeler with Claude (Anthropic), issue #4782, CC BY 4.0. Not an independent solution.
 
 ## The letter

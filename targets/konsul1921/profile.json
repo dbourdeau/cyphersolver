@@ -5,7 +5,7 @@
   "documents": [
     {
       "id": "A",
-      "read": "read in part",
+      "read": "not read",
       "shelfmark": "Warsaw, CAW-WBH, NDWP Division II, I.301.8.664/5 PDF pp.77–82, fols. 636–641.",
       "date": "19 April 1921",
       "year": 1921,
@@ -174,10 +174,11 @@
       "kind": "literature search",
       "what": "George Lasry's requests of 31 December 2026 (research/ww1ciphers_lasry_2026-12-31/requests.md): 1 record(s) of this target copied into ww1ciphers_lasry.md with their credit lines and measured against our own decryption where we have one.",
       "result": "worked"
-    }
+    },
+    {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now decoded, not read; class read in part -> not read. No word was read or counted again.", "result": "partial"}
   ],
   "outcome": {
-    "class": "read in part",
+    "class": "not read",
     "key": "recovered",
     "key_file": "key.json",
     "method": "read after matching with key from external sources",
@@ -219,7 +220,7 @@
         "doc": "A",
         "label": "A · Lwów 641, relay 1875 · 19 April 1921",
         "language": "ru",
-        "state": "read in part",
+        "state": "decoded, not read",
         "transcription": "texts/A/tape.txt",
         "decryption": "texts/A/decode.tsv",
         "reading": "texts/A/ru.txt",

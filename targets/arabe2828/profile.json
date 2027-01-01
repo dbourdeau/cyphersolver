@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "f82v",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Paris, Bibliotheque nationale de France, Arabe 2828, f. 82v (Gallica btv1b11001776g, view 83, right page)",
    "date": "15th century (BnF catalogue)",
    "year": "unknown",
@@ -33,7 +33,7 @@
   },
   {
    "id": "f80v",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Paris, Bibliotheque nationale de France, Arabe 2828, f. 80v (view 81, right page)",
    "date": "15th century (BnF catalogue)",
    "year": "unknown",
@@ -200,10 +200,11 @@
    "kind": "verification",
    "what": "A separate AI agent copied the digits and dots of the 1366 copy without seeing ours: no difference in the digits. It showed that a sign read as 3 on f. 80v is a closing 9: 'the back' is complete and 'his saddle' keeps only its last digit. Still 42 words exact and 8 corrected.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 2 texts now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
-  "class": "read in part",
+  "class": "read",
   "key": "not applicable",
   "method": "read after matching with key from external sources",
   "method_basis": "The abjad values are common knowledge and the same table without zeros stands in BnF Arabe 2702; it was matched to these digits, and the letter for each digit was chosen by the sense.",
@@ -247,7 +248,7 @@
     "decryption": "decryption.txt",
     "reading": "reading_82v.md",
     "translation": "translation_82v.md",
-    "state": "read in part",
+    "state": "read",
     "language": "ar",
     "cipher_words": 31,
     "holes": 5,
@@ -262,7 +263,7 @@
     "decryption": "decryption.txt",
     "reading": "reading_80v.md",
     "translation": "translation_80v.md",
-    "state": "read in part",
+    "state": "read",
     "language": "ar",
     "cipher_words": 19,
     "holes": 3,

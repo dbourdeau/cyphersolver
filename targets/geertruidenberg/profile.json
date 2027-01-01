@@ -33,7 +33,7 @@
     "notes": "Cipher on f.38v (17 lines), f.40r, f.40v, f.41r; f.38r-38v clear; struck groups omitted. Values 1-823."
    },
    "route": "Versailles -> Geertruidenberg",
-   "read": "read in part"
+   "read": "read"
   }
  ],
  "system": {
@@ -215,7 +215,8 @@
    "kind": "reading",
    "what": "Reading of the passage in figures (reading_torcy.md, strict marking) and English (english_torcy.txt) by prinz-ai; measured 398 words read, 57 holes, read_share 0.875 (v10_relabel measure_text, reproduced in review). Read in part, open avenues.",
    "result": "partial"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
   "method": "key recovered based on plaintext from external sources",
@@ -226,7 +227,7 @@
    "sender or date identified",
    "catalogue correction"
   ],
-  "class": "read in part",
+  "class": "read",
   "key": "partial",
   "fraction_read": 0.875,
   "fraction_read_method": "measured",
@@ -274,7 +275,7 @@
    {
     "doc": "torcy",
     "label": "R8755 · 3 Apr 1710",
-    "state": "read in part",
+    "state": "read",
     "reading_review": {
      "grade": "A",
      "by": "review of issue #2665 (AI agent, for the maintainers); not a person",

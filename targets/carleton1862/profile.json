@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "carleton-1862-12-16",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "National Archives (US), RG 107, M492 (Letters Received by the Secretary of War, Irregular Series, 1861-1866), roll 24, NAID 450684326, frames 0094-0095 (Exhibit C)",
    "date": "16 Dec 1862 (fair copy dated 16 Dec 1863)",
    "year": 1862,
@@ -113,11 +113,12 @@
    "what": "Checked Official Records ser. 1 vol. 15 and vol. 50 pt 2 plus web searches; Exhibit C is omitted from OR vol. 15 while West's 3 Jan 1863 instructions corroborate both the San Antonio spies and Elsberg & Amberg.",
    "result": "worked"
   },
-  {"date": "2026-12-29", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 92 tokens, 21 types, en-modern order 4: reading -2.53 per letter; random keys -7.098 (z 7.4); key annealed onto shuffled ciphertext best -3.347 (mean -3.5, z 8.6); annealer on the real text -3.153. Verdict: pass.", "result": "worked"}
+  {"date": "2026-12-29", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 92 tokens, 21 types, en-modern order 4: reading -2.53 per letter; random keys -7.098 (z 7.4); key annealed onto shuffled ciphertext best -3.347 (mean -3.5, z 8.6); annealer on the real text -3.153. Verdict: pass.", "result": "worked"},
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {"validation": {"date": "2026-12-29", "model": "en-modern", "file": "validation.tsv", "tokens": 92, "types": 21, "tokens_per_type": 4.38, "score": -2.53, "nulls": {"random keys": {"n": 200, "mean": -7.098, "sd": 0.617, "max": -5.214, "z": 7.4, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -3.5, "sd": 0.113, "max": -3.347, "z": 8.6, "p": 0.1429}}, "power": -3.153, "verdict": "pass", "notes": "claimed per-occurrence score -2.53; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -3.153"}, 
   "provenance": "contributed",
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
   "key_file": "key.tsv",
   "method": "key recovered from ciphertext-only",
@@ -160,7 +161,7 @@
     "decryption": "decryption.txt",
     "reading": "reading.md",
     "language": "en",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.864,
     "cipher_words": 22,
     "holes": 3,

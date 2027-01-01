@@ -1,5 +1,7 @@
 # Vaudreuil to the minister (Berryer), four cipher letters in his 1757 table, Montréal, Apr 1759 and Aug 1760
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 The four letters were written in Montréal. The April 1759 letters (catalogue 1388–1390) reach the project's word threshold, at 0.996, 0.987 and 0.988. Vaudreuil's report of 13 August 1760 (1391) is **read in part**, at 0.930 after the 12 December word recount. Across the four letters 7,534 of 7,631 numerical groups give sense as written. The group counts follow the review of 11 December 2026.
 
 ## The merge (24 Nov 2026)

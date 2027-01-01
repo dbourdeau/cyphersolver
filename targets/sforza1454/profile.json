@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "asf-map-11-c201",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Archivio di Stato di Firenze, Mediceo avanti il Principato, filza XI, modern c. 201r-v (old ink foliation 202 on recto; ASF IIIF canvases A0000403.ptif and A0000404.ptif; catalogue 2945)",
    "date": "Tuesday 25 June 1454, hora 22 (Dat[a] Laude die martis xxv Junij MccccLiiij° hor[a] 22)",
    "year": 1454,
@@ -193,10 +193,11 @@
    "what": "Compiled zero-edit literal decryption (c201r_c201v_decryption.md), zero-brace Italian reading counting every emended word, nomenclator expansion, and sized gap as explicit holes (c201r_c201v_reading.md, v10_relabel share = 0.808, 442 sure / 105 holes across 83 spans -> read in part), and complete English translation (c201r_c201v_translation.md).",
    "result": "partial"
   },
-  {"date": "2026-12-05", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 2175 tokens, 70 types, it-renaissance-only order 4: reading -2.325 per letter; random keys -5.203 (z 6.8); key annealed onto shuffled ciphertext best -3.34 (mean -3.378, z 51.8); annealer on the real text -2.782. Verdict: pass.", "result": "worked"}
+  {"date": "2026-12-05", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 2175 tokens, 70 types, it-renaissance-only order 4: reading -2.325 per letter; random keys -5.203 (z 6.8); key annealed onto shuffled ciphertext best -3.34 (mean -3.378, z 51.8); annealer on the real text -2.782. Verdict: pass.", "result": "worked"},
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {"validation": {"date": "2026-12-05", "model": "it-renaissance-only", "file": "validation.tsv", "tokens": 2175, "types": 70, "tokens_per_type": 31.07, "score": -2.325, "nulls": {"random keys": {"n": 200, "mean": -5.203, "sd": 0.425, "max": -4.1, "z": 6.8, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -3.378, "sd": 0.02, "max": -3.34, "z": 51.8, "p": 0.1429}}, "power": -2.782, "verdict": "pass", "notes": "claimed per-occurrence score -2.325; polyphony 0.0; 23 unread tokens left out; annealer on the real text from random keys reached -2.782"}, 
-  "class": "read in part",
+  "class": "read",
   "key": "partial",
   "method": "key recovered from ciphertext-only",
   "method_basis": "PROVISIONAL (ruled 6 Dec 2026 by the maintainer's delegate, pending George Lasry): the key was rebuilt by simulated annealing (solve_sforza.c -> stageA_solver_key.txt) on the ciphertext of c. 201r with an Italian 5-gram model and checked on c. 201v. The clear Italian on the leaf was not given to the solver and is not a decipherment; no plaintext, existing key or sibling key was used (the clear passages served to correct the transcription). The contributor filed it as adjacent plaintext; that category needs plaintext used to recover the key, which did not happen here.",
@@ -252,7 +253,7 @@
     "reading": "c201r_c201v_reading.md",
     "translation": "c201r_c201v_translation.md",
     "language": "it",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.808,
     "clear_markup": "⟨⟩",
     "summary": "Secret instructions written at Lodi on Tuesday 25 June 1454 (22nd hour) by Francesco Sforza, Duke of Milan, and countersigned Cichus (Cicco Simonetta), sending his formal power of attorney (mandato) to conclude post-Peace of Lodi treaty and league negotiations with Venice alongside the Florentine Signoria. Sforza instructs his negotiator (1) to draft the mutual-defense quota so Milan remains free to keep larger forces beyond that quota in view of Venetian ambition ('the [?dog] scalded by hot water is afraid of the cold'); (2) to ensure the non-occupation and place-reservation articles allow Milan to recover Bassignana, Valenza, and other core Visconti lands occupied after 1447 by the [?Duke of Savoy] and an unnamed friendly power [ent1], without naming them openly lest the [?Venetians] make merchandise of Milan's affairs; (3) not to let talks stall over the money demand; and (4) to refuse any conclusion unless Venice restores Brivio, La Bastia di Rivolta, Abbadia Cerreto, and Valsassina (or at least the third of Valsassina bordering the Riviera of Lake Como, so Venice cannot put a fleet on Lake Como).",

@@ -5,7 +5,7 @@
   "documents": [
     {
       "id": "6167",
-      "read": "read in part",
+      "read": "not read",
       "shelfmark": "Le Figaro, Paris, 1889-11-08, classified notices, Y7; Müller crop 18891108-Y7.jpg",
       "year": 1889,
       "date": "1889-11-08",
@@ -31,7 +31,7 @@
     },
     {
       "id": "6168",
-      "read": "read in part",
+      "read": "not read",
       "shelfmark": "Le Figaro, Paris, 1889-11-11, classified notices, Y7.; Müller crop 18891111-Y7.jpg",
       "year": 1889,
       "date": "1889-11-11",
@@ -57,7 +57,7 @@
     },
     {
       "id": "6169",
-      "read": "read in part",
+      "read": "not read",
       "shelfmark": "Le Figaro, Paris, 1889-11-15, classified notices, Y7.; Müller crop 18891115-Y7.jpg",
       "year": 1889,
       "date": "1889-11-15",
@@ -154,10 +154,11 @@
       "kind": "verification",
       "what": "Review round 22 (PR #2971, AI agent review): control.py path fixed and the three controls re-run (z = 4.50, 8.07, 7.53, 0/5,000); Plaine corrected to plains in the 6169 notes and translation; expansions bracketed in the 6167 and 6168 readings; initials and names in braces counted as holes (16 of 52).",
       "result": "worked"
-    }
+    },
+    {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 3 texts now decoded, not read; class read in part -> not read. No word was read or counted again.", "result": "partial"}
   ],
   "outcome": {
-    "class": "read in part",
+    "class": "not read",
     "key": "recovered",
     "method": "read from existing decipherment",
     "method_basis": "25-letter Caesar shift omitting W (encrypt +11 / decrypt +14 mod 25), with cursive ciphertext m (= plaintext b) consistently typeset as digit 3 across #6167–#6169 (confirmed by amp=obe in #6169 vs a3pt=obei in #6168).",
@@ -202,7 +203,7 @@
         "doc": "6167",
         "reading_review": {"grade": "B", "by": "PR review of #2971 (AI agent, for the maintainers); not a person", "date": "2026-12-22", "note": "Abbreviated; the sense is clear except ppl and [moi?], which are left open."},
         "language": "fr",
-        "state": "read in part",
+        "state": "decoded, not read",
         "summary": "Beg you to come at the appointed hour; knowing you there without me; adore you.",
         "read_share": 0.25,
         "cipher_words": 12,
@@ -216,7 +217,7 @@
         "doc": "6168",
         "reading_review": {"grade": "B", "by": "PR review of #2971 (AI agent, for the maintainers); not a person", "date": "2026-12-22", "note": "Long abbreviated notice; the sentences follow, but 16 of 28 words are expansions and PT and Jun are open."},
         "language": "fr",
-        "state": "read in part",
+        "state": "decoded, not read",
         "summary": "Very sad to know you obeyed except the ball; abstain from compromising imprudence; leave afterwards; ardent wish, sad anniversary; dare not send flowers; a thousand tender kisses.",
         "read_share": 0.321429,
         "cipher_words": 28,
@@ -230,7 +231,7 @@
         "doc": "6169",
         "reading_review": {"grade": "B", "by": "PR review of #2971 (AI agent, for the maintainers); not a person", "date": "2026-12-22", "note": "Abbreviated; the opening and close are clear; T, plains and B are left open."},
         "language": "fr",
-        "state": "read in part",
+        "state": "decoded, not read",
         "summary": "Thought I pleased you; T obeyed, furious, ... plains [open], B. I adore you.",
         "read_share": 0.333333,
         "cipher_words": 12,

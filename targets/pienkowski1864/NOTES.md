@@ -2,6 +2,8 @@
 
 Status: read in part · 57 of 69 words and word signs (82.6 %) · 51 of 55 spelled words · every letter of the alphabet used is known
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 A Russian military commission of inquiry in Warsaw kept a certified copy of a letter in unknown signs. Its heading says, in Russian: copy of an unread letter found in the papers of Adolf Pieńkowski, taken at the arrest of Władysław Bogusławski.
 W. Polański printed a facsimile in 1925 among the ciphers of the January Uprising. The text is German: a recipe for shortcrust pastry and one for puff pastry. Nothing in it speaks of the uprising.
 Whether it is a household note, an exercise or a cover is not known.

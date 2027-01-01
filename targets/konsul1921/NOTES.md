@@ -1,5 +1,7 @@
 # Konsul wtoroj · Crimea, 19 and 26 April 1921
 
+Class since 1 Jan 2027: **decoded, not read (under 40% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 **Read in part.** On 19 April a report from the 3rd Kazan Rifle Division describes a regiment concentrating and lists unit positions. It names Dzhankoy, a regimental school, Neumann and the divisional chief of staff, Sergeyev. The 26 April heading names the Kazan division and Feodosiya. After its first stop the narrative and signature are **decoded, not read**. Neither a report of no change nor any name in that signature is secure.
 
 | Dispatch | Intercept | Literal decryption | Reading | Translation |

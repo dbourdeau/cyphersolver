@@ -2,6 +2,8 @@
 
 Status: in progress. Read in part so far: 1,260 of 1,402 cipher words (89.9%) in seven texts, counted on the key alone; the postscript is read, the others stand at 85.4% to 91.6%. With the clear copy of 11 July made at the time, both copies of that letter are complete, and with all the words of the time the count is 1,305 of 1,402 (last section). Open before a write-up: the fully deciphered letter of 8 July and the search in print (`## Escalation`).
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 30 December 2026: the letter of 11 July 1676 and its duplicate set to read by the rule of issue #4889 (words given by a clear copy of the same message count). 143 of 143 in each; by the key alone 123 and 131. The other four letters stay read in part.
 
 Stockholm, Riksarkivet, SE/RA/1134/12/1/7, image series R0003389 (the volume of catalogue 5786 and 5787). Transcriptions,

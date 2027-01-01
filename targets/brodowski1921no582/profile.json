@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "no582",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Warsaw, CAW-WBH, NDWP Division II, I.301.8.660, part 3, PDF pp. 73-75 and 45",
    "date": "29 June 1921",
    "year": 1921,
@@ -34,7 +34,7 @@
   },
   {
    "id": "no586",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Warsaw, CAW-WBH, NDWP Division II, I.301.8.660, part 3, PDF pp. 66 and 44",
    "date": "29 June 1921",
    "year": 1921,
@@ -149,10 +149,11 @@
    "technique": [
     "key matching"
    ]
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 2 texts now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
   "key_file": [
    "key.tsv",
@@ -210,7 +211,7 @@
     "reading": "reading-582.md",
     "translation": "translation-582.md",
     "language": "ru",
-    "state": "read in part",
+    "state": "read",
     "cipher_words": 116,
     "holes": 12,
     "read_share": 0.8966,
@@ -234,7 +235,7 @@
     "reading": "reading-586.md",
     "translation": "translation-586.md",
     "language": "ru",
-    "state": "read in part",
+    "state": "read",
     "cipher_words": 37,
     "holes": 8,
     "read_share": 0.7838,

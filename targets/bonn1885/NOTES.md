@@ -2,6 +2,8 @@
 
 Status: read in part (29 Dec 2026). One notice, 31 cipher words, 167 cipher letters. From the native scan alone, 28 of 31 cipher words (90.3%) — and 164 of 167 cipher letters (98.2%) — are exactly what the key gives; the remaining three words each contain a single clear hot-metal Fraktur typesetting slip (`slips.tsv`). Key state: recovered from the ciphertext alone. No earlier reading was found.
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 ## The notice
 
 | Issue | Place | Type | Words | Exact from the scan alone | Holes | Read before us |

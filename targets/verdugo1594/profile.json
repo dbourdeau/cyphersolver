@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "1594-06-17_verdugo",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Groningen, Groninger Archieven, toegang 2100, inv. 1462.491, scan 1",
    "date": "17 June 1594",
    "year": 1594,
@@ -305,7 +305,8 @@
    ],
    "what": "Review: key applied by script to all six pieces and lined up with the readings: 637 of 642 words whole; four words of the 1594 passage and one of Van den Berg's have supplied letters.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
   "validation": {
@@ -316,7 +317,7 @@
    "verdict": "not applicable",
    "notes": "Held-back signs, the Hague key sheet and the clerks' texts of the time; see NOTES.md, Checks"
   },
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
   "method_basis": "Nineteen letters came from the passage of 17 June 1594 alone, before the key sheet and the letters with a decipherment were opened.",
@@ -379,7 +380,7 @@
     "translation": "1594-06-17_verdugo/translation.md",
     "language": "nl",
     "cipher_markup": "⟨⟩",
-    "state": "read in part",
+    "state": "read",
     "cipher_words": 32,
     "holes": 4,
     "read_share": 0.875,

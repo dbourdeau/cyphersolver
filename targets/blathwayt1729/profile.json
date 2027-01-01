@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "huntington-mssbla-191-p5",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "The Huntington Library, William Blathwayt papers (Addenda), mssBLA 191, p. 5",
    "date": "summer 1729 (forwarded 8 August 1729)",
    "year": 1729,
@@ -121,10 +121,11 @@
    "what": "141 groups read with K2; 17 probable words from the alphabetical place in the code book and the sense.",
    "result": "worked"
   },
-  {"date": "2026-11-18", "kind": "verification", "what": "Read share recounted over cipher words only, sure words only (README rule of PR #728), from the reading's own count: 88 of 108 certain (0.815); class read -> read in part.", "result": "partial"}
+  {"date": "2026-11-18", "kind": "verification", "what": "Read share recounted over cipher words only, sure words only (README rule of PR #728), from the reading's own count: 88 of 108 certain (0.815); class read -> read in part.", "result": "partial"},
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
   "method": "read with known key",
   "method_basis": "Code table rebuilt from contemporary decipherments of sister pieces in the same collection, validated on a held-out glossed piece.",
@@ -158,7 +159,7 @@
     "reading": "reading.md",
     "translation": "translation.md",
     "language": "fr",
-    "state": "read in part",
+    "state": "read",
     "summary": "The informer thanks Milord, complains that Mr Keene does not like him nor thank him for past services, and asks for orders for his conduct during the accommodation.",
     "reading_review": {
      "grade": "A",

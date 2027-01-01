@@ -33,7 +33,7 @@
     "image_quality": "fair",
     "notes": "Claude agents from 2-3x crops; shape-only split passes (q, g, oo, h, 8, 6) and two rounds of image repairs. 41 isolated disagreements with the minute listed in transcription/suspects.md, not yet checked on the image. Length: p1-p4.txt together (docs/_check_profile.py --measure on the four files joined, labels and clear brackets dropped): 3,185 legible tokens + 14 lost (??) = 3,199; 76 labels."
    },
-   "read": "read in part",
+   "read": "read",
    "places": {
     "from": "Milan",
     "to": "Buda"
@@ -368,7 +368,8 @@
    "kind": "verification",
    "what": "Decrypt audit, repair round: no word needed a mark (0 unmarked departures). The header line of reading/latin.md and of reading/p1.md-p4.md said the text is 'under key.json'; 11 read words take qA = i/t or y = 200,000, which key.json does not hold, so the line now reads 'under key.json and the extended values of key_supplement.md (qA = i/t, y = 200,000)'. No letter of the text changed. measure.py still carries the old header strings and was not edited; docs/buda1490.html shows the headers in its generated texts block and was left for the rebuild.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
   "validation": {
@@ -407,7 +408,7 @@
    "transcription",
    "key recovered"
   ],
-  "class": "read in part",
+  "class": "read",
   "fraction_read": 0.899,
   "fraction_read_method": "measured",
   "fraction_read_source": "measure.py -> measure.txt (30 Oct 2026, after the retry pass): 561 of 624 words of the cipher letter read as Latin sense under key.json and the extended values (exact 519, spelling 21, wording 14, added 7); not read: 8 on signs ambiguous on the image, 20 on unvalued or one-off signs, 24 no fitting word (writer departures), 12 with damage. Before the retry 544 (87.2%). Strict agreement with the minute: tokens 95.2%, words 81.7%.",
@@ -494,7 +495,7 @@
     "reading": "reading/latin.md",
     "translation": "reading/english.md",
     "language": "la",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.899,
     "summary": "Maffeo da Treviglio reports to Bishop Tamás Bakócz that Duke Gian Galeazzo Sforza welcomes the marriage alliance ('affinity') with the new king of Hungary, Vladislas II, through his sister Bianca Maria; on the dowry he moves from 150,000 to 200,000 ducats, in jewels or money, 10,000 for the bride's trousseau, and asks for envoys with a mandate or the new king's answer by the courier.",
     "reading_review": {

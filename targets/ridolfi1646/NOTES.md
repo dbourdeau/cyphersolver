@@ -2,6 +2,8 @@
 
 Status: read in part (Brice Dudout, 11 Nov 2026; 396 of 431 words = 91.9% by the README read bar, which leaves out the 5 unresolved codes, the 9 restored words and the 21 nomenclator values given by the sense alone; 5 nomenclator codes open; key validated on held-out page 5 by the contributor's pre-registered test, COV 0.817 vs 0.487 / 0.600). Before the blind re-reading on the images the same count gave 384/431 = 89.1%. The contributor's own count, which takes the 21 sense-only code values as read, is 417/431 = 96.8% (integration check of 12 Nov 2026 below).
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 Contributed by Brice Dudout (Europe chiffrée). Key proposed by Claude Fable 5.2 (Anthropic) from pages 1-4; held-out
 validation, page 5 reading and write-up by Claude Opus 5.5 agents. Catalogue entry **748** (PARES sweep, "Not in the repo");
 this target is the third item of that entry, D.107. No decipherment of the time, no edition found (see profile.json).

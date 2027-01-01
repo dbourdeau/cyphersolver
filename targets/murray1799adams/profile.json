@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "murray21aug1799",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Library of Congress, William Vans Murray Papers",
    "date": "21 August 1799",
    "year": 1799,
@@ -117,7 +117,7 @@
   },
   {
    "id": "murray_private",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "National Archives, RG 59, Despatches from US Ministers to the Netherlands, M42 roll 4, frames 0327R-0329L",
    "date": "14 April 1798",
    "year": 1798,
@@ -145,7 +145,7 @@
   },
   {
    "id": "murray_no44",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "National Archives, RG 59, Despatches from US Ministers to the Netherlands, M42 roll 4, frames 0364R-0373R",
    "date": "28 May 1798",
    "year": 1798,
@@ -173,7 +173,7 @@
   },
   {
    "id": "murray_no97",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "National Archives, RG 59, Despatches from US Ministers to the Netherlands, M42 roll 5, frames 0238-0240",
    "date": "1 October 1799",
    "year": 1799,
@@ -293,7 +293,8 @@
    ],
    "what": "The later lists of warrofua (issue #3781: clerk values with film frames, and rows of WE025) applied to the letter to Adams by script: 420 of 447 words whole, before 376. Four frames of M42 roll 4 and three of M34 roll 17 viewed; the values looked up there agree.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 4 texts now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
   "validation": {
@@ -304,7 +305,7 @@
    "verdict": "not applicable",
    "notes": "Short text; see NOTES.md, Checks"
   },
-  "class": "read in part",
+  "class": "read",
   "key": "partial",
   "method": "read after matching with key from external sources",
   "method_basis": "The code was matched with other coded despatches of Murray, where a clerk of the State Department wrote the words above the numbers (National Archives, M42 rolls 4 and 5).",
@@ -372,7 +373,7 @@
     "reading": "reading.md",
     "translation": "translation.md",
     "language": "en",
-    "state": "read in part",
+    "state": "read",
     "cipher_words": 447,
     "holes": 27,
     "read_share": 0.94,
@@ -456,7 +457,7 @@
     "decryption": "pickering/decryption.txt",
     "reading": "pickering/reading_private.md",
     "language": "en",
-    "state": "read in part",
+    "state": "read",
     "cipher_words": 358,
     "holes": 64,
     "read_share": 0.821,
@@ -477,7 +478,7 @@
     "decryption": "pickering/decryption.txt",
     "reading": "pickering/reading_no44.md",
     "language": "en",
-    "state": "read in part",
+    "state": "read",
     "cipher_words": 365,
     "holes": 22,
     "read_share": 0.94,
@@ -498,7 +499,7 @@
     "decryption": "pickering/decryption.txt",
     "reading": "pickering/reading_no97.md",
     "language": "en",
-    "state": "read in part",
+    "state": "read",
     "cipher_words": 99,
     "holes": 13,
     "read_share": 0.869,

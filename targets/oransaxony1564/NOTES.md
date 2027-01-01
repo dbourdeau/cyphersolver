@@ -3,6 +3,8 @@
 Status: read in part. 47 of the 50 cipher words come from the key (94.0%). The three others are slips of the writer; the sense is complete.
 Key state: known from sibling letters. WVO 98 (1563), 124 (1564) and 153 (1566) are in the same key and have decipherments of the time.
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 Catalogue 11565. Solved by OrjanLax345 (issue #3181).
 
 ## The passage

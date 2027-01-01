@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "p525-526",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "BnF Cinq Cents de Colbert 398 pp. 524 end-526 (Gallica f558-f560), Gallica ark:/12148/btv1b525218133",
    "date": "22 Oct 1577",
    "year": 1577,
@@ -35,7 +35,7 @@
   },
   {
    "id": "p539",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "BnF Cinq Cents de Colbert 398 p. 539 (f573), Gallica ark:/12148/btv1b525218133",
    "date": "2 Nov 1577",
    "year": 1577,
@@ -65,7 +65,7 @@
   },
   {
    "id": "p561-563",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "BnF Cinq Cents de Colbert 398 pp. 561-563 (f595-f597), Gallica ark:/12148/btv1b525218133",
    "date": "14 Dec 1577",
    "year": 1577,
@@ -95,7 +95,7 @@
   },
   {
    "id": "p565",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "BnF Cinq Cents de Colbert 398 p. 565 (f599), Gallica ark:/12148/btv1b525218133",
    "date": "21 Dec 1577",
    "year": 1577,
@@ -285,7 +285,8 @@
   },
   {"date": "2026-10-22", "kind": "verification", "what": "Full texts listed in outcome.texts (George Lasry's request of 22 Oct 2026): linked Harumi-Matsuba's contributed/transcription/p*.txt, contributed/decoded/p*.txt (unsegmented key output) and contributed/READING.en.md (word-divided reading of all passages), with the contributor's key.tsv (Tomokiyo's table plus additions).", "result": "worked"},
   {"date": "2026-10-23", "kind": "control", "technique": ["statistical test"], "what": "v3 verification: the four contributed-reading entries were scored on the table file READING.en.md / raw decoded page (0.178-0.2). The reading column put into running text (research/reading_audit/v3a_ancel_write.py -> texts/<doc>_reading.md): explicit-hole 0.857 (p525-526), 0.75 (p539, p561-563, p565); plain 0.79/0.75/0.68/0.58. All four keep read; reading fields added.", "result": "worked"},
-  {"date": "2026-10-24", "kind": "verification", "what": "Read bar applied per document (v10): 1 of 4 documents marked read measure under 95% of words read as sense (v2_score explicit holes) and are now read in part; read_share recorded for each.", "result": "partial"}
+  {"date": "2026-10-24", "kind": "verification", "what": "Read bar applied per document (v10): 1 of 4 documents marked read measure under 95% of words read as sense (v2_score explicit holes) and are now read in part; read_share recorded for each.", "result": "partial"},
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
   "method": "read with known key",
@@ -293,7 +294,7 @@
   "contribution": [
    "transcription"
   ],
-  "class": "read in part",
+  "class": "read",
   "fraction_read": 0.984,
   "fraction_read_method": "measured",
   "fraction_read_source": "measure.txt (measure.py): symbols with a key value plus margin-checked code words, over all cipher tokens (symbols and plain-letter groups) of the seven pages, 4,316/4,385.",
@@ -370,7 +371,7 @@
   "texts": [
    {"doc": "p525-526", "label": "22 Oct 1577, pp. 524 end-526", "transcription": ["contributed/transcription/p525.txt", "contributed/transcription/p526.txt"], "decryption": ["contributed/READING.en.md", "contributed/decoded/p525.txt", "contributed/decoded/p526.txt"], "summary": "Ancel on Archduke Matthias's flight to the Low Countries: he thinks the Emperor [saturnus] will deny any part in it, since the young prince could hardly step out of his room without his brother's leave or leave the castle, shut at night (contributor's summary).", "reading_review": {"grade": "B", "by": "Claude Opus 5.5", "date": "2026-10-23", "note": "v3 verification 23 Oct 2026: the sweep scored the contributed table (contributed/READING.en.md, key output and reading columns together, 0.178) or the raw key output, a false alarm. The contributor's reading column, put into running text in texts/p525-526_reading.md (probable nulls dropped, code words confirmed by margin decipherments written as resolved codes, supplied letters bracketed as holes), scores 0.857 explicit-hole (24/28 sentences; plain 0.786); sentences hold. Rests on the contributed reading with Tomokiyo's key; not checked by a human against the images (contributed/OPEN.en.md section 5)."}, "reading": "texts/p525-526_reading.md", "state": "read", "translation": "texts/p525-526_en.md", "language": "fr", "read_share": 0.968},
    {"doc": "p539", "label": "2 Nov 1577, p. 539", "transcription": "contributed/transcription/p539.txt", "decryption": ["contributed/READING.en.md", "contributed/decoded/p539.txt"], "summary": "The Emperor does all he can to persuade the Spaniards that Matthias's departure happened without his knowledge (contributor's summary).", "reading_review": {"grade": "B", "by": "Claude Opus 5.5", "date": "2026-10-23", "note": "v3 verification 23 Oct 2026: the sweep scored the contributed table (contributed/READING.en.md, key output and reading columns together, 0.178) or the raw key output, a false alarm. The contributor's reading column, put into running text in texts/p539_reading.md (probable nulls dropped, code words confirmed by margin decipherments written as resolved codes, supplied letters bracketed as holes), scores 0.75 explicit-hole (3/4 sentences; plain 0.75); sentences hold. Rests on the contributed reading with Tomokiyo's key; not checked by a human against the images (contributed/OPEN.en.md section 5)."}, "reading": "texts/p539_reading.md", "state": "read", "translation": "texts/p539_en.md", "language": "fr", "read_share": 0.964},
-   {"doc": "p561-563", "label": "14 Dec 1577, pp. 561-563", "transcription": ["contributed/transcription/p561.txt", "contributed/transcription/p562.txt", "contributed/transcription/p563.txt"], "decryption": ["contributed/READING.en.md", "contributed/decoded/p561.txt", "contributed/decoded/p562.txt", "contributed/decoded/p563.txt"], "summary": "Varambon, sent by Don John, has waited three weeks for leave to levy troops; Borgia says the Emperor must back his brother in earnest, as the Catholic King will defend his right; the Estates will hardly grant extraordinary aid (contributor's summary).", "reading_review": {"grade": "B", "by": "Claude Opus 5.5", "date": "2026-10-23", "note": "v3 verification 23 Oct 2026: the sweep scored the contributed table (contributed/READING.en.md, key output and reading columns together, 0.178) or the raw key output, a false alarm. The contributor's reading column, put into running text in texts/p561-563_reading.md (probable nulls dropped, code words confirmed by margin decipherments written as resolved codes, supplied letters bracketed as holes), scores 0.75 explicit-hole (30/40 sentences; plain 0.675); sentences hold. Rests on the contributed reading with Tomokiyo's key; not checked by a human against the images (contributed/OPEN.en.md section 5)."}, "reading": "texts/p561-563_reading.md", "state": "read in part", "translation": "texts/p561-563_en.md", "language": "fr", "read_share": 0.948, "note": "24 Oct 2026: 94.8% of the words of texts/p561-563_reading.md read as sense (v2_score explicit holes); coherent sentences but under the 95% read bar, so read in part."},
+   {"doc": "p561-563", "label": "14 Dec 1577, pp. 561-563", "transcription": ["contributed/transcription/p561.txt", "contributed/transcription/p562.txt", "contributed/transcription/p563.txt"], "decryption": ["contributed/READING.en.md", "contributed/decoded/p561.txt", "contributed/decoded/p562.txt", "contributed/decoded/p563.txt"], "summary": "Varambon, sent by Don John, has waited three weeks for leave to levy troops; Borgia says the Emperor must back his brother in earnest, as the Catholic King will defend his right; the Estates will hardly grant extraordinary aid (contributor's summary).", "reading_review": {"grade": "B", "by": "Claude Opus 5.5", "date": "2026-10-23", "note": "v3 verification 23 Oct 2026: the sweep scored the contributed table (contributed/READING.en.md, key output and reading columns together, 0.178) or the raw key output, a false alarm. The contributor's reading column, put into running text in texts/p561-563_reading.md (probable nulls dropped, code words confirmed by margin decipherments written as resolved codes, supplied letters bracketed as holes), scores 0.75 explicit-hole (30/40 sentences; plain 0.675); sentences hold. Rests on the contributed reading with Tomokiyo's key; not checked by a human against the images (contributed/OPEN.en.md section 5)."}, "reading": "texts/p561-563_reading.md", "state": "read", "translation": "texts/p561-563_en.md", "language": "fr", "read_share": 0.948, "note": "24 Oct 2026: 94.8% of the words of texts/p561-563_reading.md read as sense (v2_score explicit holes); coherent sentences but under the 95% read bar, so read in part."},
    {"doc": "p565", "label": "21 Dec 1577, p. 565", "transcription": "contributed/transcription/p565.txt", "decryption": ["contributed/READING.en.md", "contributed/decoded/p565.txt"], "summary": "Varambon is back from Archduke Charles's court with nothing; the Emperor waits for the King of Spain's [Juno] answer (contributor's summary).", "reading_review": {"grade": "B", "by": "Claude Opus 5.5", "date": "2026-10-23", "note": "v3 verification 23 Oct 2026: the sweep scored the contributed table (contributed/READING.en.md, key output and reading columns together, 0.178) or the raw key output, a false alarm. The contributor's reading column, put into running text in texts/p565_reading.md (probable nulls dropped, code words confirmed by margin decipherments written as resolved codes, supplied letters bracketed as holes), scores 0.75 explicit-hole (9/12 sentences; plain 0.583); sentences hold. Rests on the contributed reading with Tomokiyo's key; not checked by a human against the images (contributed/OPEN.en.md section 5)."}, "reading": "texts/p565_reading.md", "state": "read", "translation": "texts/p565_en.md", "language": "fr", "read_share": 0.973}
   ],
   "key_file": "contributed/key.tsv"

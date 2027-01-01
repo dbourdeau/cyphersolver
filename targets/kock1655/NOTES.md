@@ -3,6 +3,8 @@
 Status: read in part (51 of 59 cipher words, 0.864; key recovered based on adjacent plaintext); written up 9 Dec 2026
 (docs/kock1655.html; claims review owed)
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 Stockholm, Riksarkivet, *Diplomatica Polonica, Kommissarien Johan Kock, Brev till Kungl. Maj:t*, SE/RA/2115/II/3/249
 (image series R0003208, Public Domain Mark). Viewer https://sok.riksarkivet.se/bildvisning/R0003208_00297. Clear Swedish
 letters of the Swedish commissioner in Danzig with short runs of dot-separated numbers; no gloss on these three:

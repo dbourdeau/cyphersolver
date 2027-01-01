@@ -73,7 +73,7 @@
   },
   {
    "id": "catalogue_5704",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Stockholm, Riksarkivet, Kollegiers m.fl., landshövdingars, hovrätters och konsistoriers skrivelser till Kungl. Maj:t, Skåne, Halland och Blekinge, SE/RA/1134/12/1/8 (image series R0003390), image 00361R (doublet)",
    "date": "1678-06-22",
    "year": 1678,
@@ -343,7 +343,8 @@
    ],
    "what": "Recount after PR #4889 (clear_words_2026-12-30.tsv, recount.py --check): 8 open words of malmo_16770822 stand in the Swedish royal chancery's interlinear decipherment above the numbers (71 of 71 = 1.000; 63 of 71 = 0.887 by key alone), and 9 open words of catalogue_5665 stand in the contemporary clear copy R0003390_00010R (205 of 205 = 1.000; 196 of 205 = 0.956 by key alone). Across all four letters: 328 of 332 (0.988), or 319 of 332 (0.961) with interlinear glosses alone, beside 311 of 332 (0.937) by the key alone. Catalogue 5704 has no clear copy and stays 44 of 48 (0.917).",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class stays read in part. No word was read or counted again.", "result": "partial"}
  ],
  "outcome": {
   "validation": {
@@ -515,7 +516,7 @@
     "reading": "reading_5704.txt",
     "translation": "translation_5704.txt",
     "language": "sv",
-    "state": "read in part",
+    "state": "read",
     "clear_markup": "⟨⟩",
     "read_share": 0.917,
     "summary": "That the King is said to have broken camp with his army and to be on the way to Malmö, and that intelligence runs uncertain because enemy parties roam the roads.",

@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "316_1-p081",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.5/316, vol. I, PDF p. 81",
    "date": "15 February 1916",
    "year": 1916,
@@ -289,10 +289,11 @@
    "kind": "verification",
    "what": "Another AI agent read the five sheets from the scans alone: 637 groups, no difference.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
   "method_basis": "Search over the starting letters of the four runs, scored with Spanish letter sequences, on each telegram alone; repeated by the contributor on the first half of the groups for all but 316_1-p081.",
@@ -358,7 +359,7 @@
     "reading": "texts/316_1-p081_reading.md",
     "translation": "texts/316_1-p081_translation.md",
     "language": "es",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.75,
     "cipher_words": 12,
     "reading_review": {

@@ -5,7 +5,7 @@
   "documents": [
     {
       "id": "f15",
-      "read": "read in part",
+      "read": "read",
       "shelfmark": "BnF français 3315 ff. 15-16 (Gallica btv1b90600800 images f17-f18)",
       "date": "16 Sep [1574]",
       "year": 1574,
@@ -115,13 +115,14 @@
       "result": "worked"
     },
     {"date": "2026-11-14", "kind": "verification", "technique": ["other"], "what": "Project check of PR #572 (Brice Dudout): his script re-run (942/978, 637/781, 587/620 collapsed signs agree with the reading enciphered back). The two usages checked in f15_signs.tsv: 0 8 2 for gou- in the five occurrences of gouvernement (15r ll. 8, 10, 15; 15v l. 23; 16r l. 12) and b for u/v at 15r ll. 2, 8, 26; added to f15_key.md under 'Homophones and traps' as usages, not table values. v10_relabel.measure 0.941 as recorded; read in part stands. Gallica f17 fetched; ll. 2 and 8 not read again here.", "result": "worked"},
-    {"date": "2026-11-14", "kind": "transcription", "technique": ["other"], "what": "Fetched Gallica image f23 (openapi.bnf.fr IIIF) and transcribed the 16 cipher lines of the slip pasted on f. 21r sign by sign (f21_slip_signs.tsv). The slip is in the cipher of ff. 15-16 with a French interlinear decipherment; it is not a cipher of Birago's Italian letter, as the notes had assumed. Decoded with f15_key.md: 151 words, all agree with the interlinear (f21_slip_decryption.md, reading and English added).", "result": "worked"}
+    {"date": "2026-11-14", "kind": "transcription", "technique": ["other"], "what": "Fetched Gallica image f23 (openapi.bnf.fr IIIF) and transcribed the 16 cipher lines of the slip pasted on f. 21r sign by sign (f21_slip_signs.tsv). The slip is in the cipher of ff. 15-16 with a French interlinear decipherment; it is not a cipher of Birago's Italian letter, as the notes had assumed. Decoded with f15_key.md: 151 words, all agree with the interlinear (f21_slip_decryption.md, reading and English added).", "result": "worked"},
+    {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
   ],
   "outcome": {
     "method": "read from existing decipherment",
     "method_basis": "f. 15 (with its continuation on f. 16r) and the cipher slip pasted on f. 21r were read from their contemporary interlinear decipherments, checked against a mechanical decode with the alphabet rebuilt from gloss-sign alignment on f. 15 (close to, but not, the 1584 Nevers no. 2 alphabet: e=F, q and s=9, d=b-shape, m=+, t=4, a doubling sign, name signs for Roy, Royne mere, Royne). Birago's Italian letter on f. 21 is in clear; it is not a copy of the slip's text (corrected 14 Nov 2026).",
     "contribution": ["catalogue correction", "transcription", "key recovered"],
-    "class": "read in part",
+    "class": "read",
     "fraction_read": 0.93,
     "fraction_read_method": "measured",
     "fraction_read_source": "14 Nov 2026, cipher words only: f. 15-16 572 of 626 tokens read (f15_reading.md, 54 [...] holes, as measured 22 Oct 2026); the f. 21 slip 151 of 151 words (f21_slip_decryption.md). (572 + 151) / (626 + 151) = 0.93. Birago's clear Italian letter (271 words) is no longer counted: it is not a cipher text. Withdrawn: 0.94 (22 Oct 2026, counted the clear letter as the reading of f. 21); 0.3 (page-weighted estimate of the reading audit).",
@@ -148,7 +149,7 @@
       {
         "doc": "f15",
         "label": "Henriette de Clèves to the duke of Nevers, Lyon, 16 Sept [1574], ff. 15-16",
-        "state": "read in part",
+        "state": "read",
         "language": "fr",
         "decryption": "f15_reading.md",
         "summary": "The duchess tells her husband that Pignerol and Savillan have been handed to the Duke of Savoy, to the contentment of the King and the Queen Mother, so that Nevers is left without his government; her exchange with the Queen Mother (who first approves warning him, then says he does not lose his government) and her tears; a report to the King that Nevers had written of a league of four or five near the King; promises of the next vacant government (Picardy, Languedoc); his friends say he would harm himself by keeping the reduced government. Cipher continues on f. 16r (19 lines), then a clear closing: it is midnight, she would rather be in paradise.",

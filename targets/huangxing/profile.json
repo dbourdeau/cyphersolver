@@ -34,7 +34,7 @@
     },
     {
       "id": "t1-0520",
-      "read": "read in part",
+      "read": "read",
       "shelfmark": "JACAR B03050089100 (Gaimusho 1.6.1.4-2-1-2 vol. 3), frames 0076-0078, groups 0-107; second copy B03050731100 images 24-26",
       "date": "20 May 1916",
       "year": 1916,
@@ -63,7 +63,7 @@
     },
     {
       "id": "t2-0520",
-      "read": "read in part",
+      "read": "read",
       "shelfmark": "JACAR B03050089100, frames 0076-0078, groups 108-228; second copy B03050731100 images 24-26",
       "date": "20 May 1916",
       "year": 1916,
@@ -163,7 +163,8 @@
     {"date": "2026-12-08", "kind": "verification", "technique": ["key matching"], "what": "Wang Kan's telegram (B03050731200 view 30): pre-registered, timestamped test of the three-kana formula on a blind transcription. Failed by its bar (0 of 4 expected terms; 31 of 55 triples with a character): the bar expected full names and the decoder had no rule for 'yi'. Verdict kept.", "result": "failed"},
     {"date": "2026-12-08", "kind": "reading", "what": "Same telegram read afterwards with 'yi' = i and the circle before the inserted row = o: 53 of 53 triples have a character and the text reads (texts/wangkan-0523_reading.md), one conjecture ([?併]). A second independent transcription agrees on all 33 typed groups.", "result": "worked"},
     {"date": "2026-12-08", "kind": "verification", "what": "Maintainer review of PR #1481 (round 23): RFC 3161 tokens re-read with openssl (imprints match PREREG-731200.sha256 01:21:42, GEL-731200.sha256 01:24:05, RESULTAT-731200.txt 01:24:06 GMT; chain not verified); decoder re-run (strict 31 of 55, default 53 of 53); the test's 'same code' branch needed 60 triples, more than the telegram has, so only 'other code' or 'indeterminate' were reachable; holes recounted strictly: 內 (circle convention) and [?併] are unread, the 7 'yi' characters read under a stated romanisation: 51 of 53 (0.962), document read; target total 317 of 328.", "result": "worked"},
-    {"date": "2026-12-08", "kind": "verification", "what": "Owner's decision (8 Dec 2026): the read bar applied strictly to the 87 grade-M groups. Each group's kana were aligned to the raw romaji (sankana/romaji_raw.txt + corrections.csv): 39 of the stream's 86 M groups have their kana as written; 47 M groups and 2 groups graded as written depend on a spelling change. JACAR scans fetched and read by an AI agent: B03050089100 fr. 0076-0078 (first copy), B03050731100 fr. 0030-0032 (second copy), B03050731500 fr. 0246 (reply). Reply: the typed form reads KONUCHIKE, so the correction is a misreading made here. Stream: 11 changed groups read as written in the second copy or on the image of both copies (31, 38, 78, 82, 95, 105, 195, 197, 220, 222, 224); 38 are emendations of what both copies carry; none meets the 14 Nov one-digit-slip rule (each group is a whole word). Recount: telegram 1 85/108, telegram 2 97/121, target 279/328 (0.851), read in part (mcheck_2026-12-08.csv).", "result": "worked"}
+    {"date": "2026-12-08", "kind": "verification", "what": "Owner's decision (8 Dec 2026): the read bar applied strictly to the 87 grade-M groups. Each group's kana were aligned to the raw romaji (sankana/romaji_raw.txt + corrections.csv): 39 of the stream's 86 M groups have their kana as written; 47 M groups and 2 groups graded as written depend on a spelling change. JACAR scans fetched and read by an AI agent: B03050089100 fr. 0076-0078 (first copy), B03050731100 fr. 0030-0032 (second copy), B03050731500 fr. 0246 (reply). Reply: the typed form reads KONUCHIKE, so the correction is a misreading made here. Stream: 11 changed groups read as written in the second copy or on the image of both copies (31, 38, 78, 82, 95, 105, 195, 197, 220, 222, 224); 38 are emendations of what both copies carry; none meets the 14 Nov one-digit-slip rule (each group is a whole word). Recount: telegram 1 85/108, telegram 2 97/121, target 279/328 (0.851), read in part (mcheck_2026-12-08.csv).", "result": "worked"},
+    {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 2 texts now read; class stays read in part. No word was read or counted again.", "result": "partial"}
   ],
   "outcome": {
     "class": "read in part",
@@ -235,7 +236,7 @@
         "reading": "texts/t1-0520_reading.md",
         "translation": "texts/t1-0520_en.md",
         "language": "zh",
-        "state": "read in part",
+        "state": "read",
         "read_share": 0.787,
         "cipher_words": 108,
         "holes": 23
@@ -255,7 +256,7 @@
         "reading": "texts/t2-0520_reading.md",
         "translation": "texts/t2-0520_en.md",
         "language": "zh",
-        "state": "read in part",
+        "state": "read",
         "read_share": 0.8,
         "cipher_words": 120,
         "holes": 24

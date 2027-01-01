@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "c16v",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Biblioteca Estense Universitaria, Modena, Autografoteca Campori, Ercole II d'Este, sfasc. I, cc. 16-17; cipher on c. 16v, 8 lines (IIIF manifest 89e1bdc6-a46d-4627-9770-efbd17e544fb)",
    "date": "Ferrara, 8 January 1547 (date line 'Ferrariae viij Jan. 1547' on c. 16v)",
    "year": 1547,
@@ -262,7 +262,8 @@
    "what": "Integration review of PR #933 (AI agent, for the maintainers; not a person), grade B: read as sentences, one period on the Genoa rising of Jan 1547; Claudio to learn its causes and how a person in code (probably the Emperor) means to punish it and keep Genoa, Spain's ladder into Italy, from the French. 76 of 97 sure words (first pass of record); second frozen pass on the image 80 of 97 (0.825), not the figure of record. Unread stretch l.4 end to l.5 start. Doubts 1, 9, 12, the l.4 end and 'icciate' checked on the Estense image by the reviewer; FREEZE_v2.txt hashes match. Brice Dudout's grade-B review (27 Nov 2026) recorded as the reading_review, share corrected from 0.786 to 0.784.",
    "result": "worked"
   },
-  {"date": "2026-12-15", "kind": "verification", "what": "Independent AI blind transcription and decode of all 8 lines of c. 16v from the Estense IIIF scan (minimumnz with Gemini 4 Neon, issue 2432): agrees with DECODE_v2 except l.2 importanza (S01^7 po against S01^s pe) and l.5 rimediare (S04^\\ me against t). Both recorded in Transcription doubts as a third reader's alternative, not adopted (three earlier passes read pe and t); counts unchanged at 76/97. Not checked against the image here. The key was known to the verifier, so lines 7-8 are no second validation. No person checked the scans.", "result": "partial", "technique": ["other"]}
+  {"date": "2026-12-15", "kind": "verification", "what": "Independent AI blind transcription and decode of all 8 lines of c. 16v from the Estense IIIF scan (minimumnz with Gemini 4 Neon, issue 2432): agrees with DECODE_v2 except l.2 importanza (S01^7 po against S01^s pe) and l.5 rimediare (S04^\\ me against t). Both recorded in Transcription doubts as a third reader's alternative, not adopted (three earlier passes read pe and t); counts unchanged at 76/97. Not checked against the image here. The key was known to the verifier, so lines 7-8 are no second validation. No person checked the scans.", "result": "partial", "technique": ["other"]},
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
   "validation": {
@@ -295,7 +296,7 @@
    "verdict": "pass",
    "notes": "claimed per-occurrence score -1.985; polyphony 0.0; 3 unread tokens left out; annealer on the real text from random keys reached -2.271"
   },
-  "class": "read in part",
+  "class": "read",
   "key": "partial",
   "method": "key recovered from ciphertext-only",
   "method_basis": "The key was recovered from cipher lines 1-6 alone (annealing fixed the vowel figures; a pattern word in the cipher, 'intendere', opened the consonants), frozen, and then decoded the held-out lines 7-8 to Italian on the first pass. Caveat: 'intendere' also stands in the clear lines of the same letter, which the solver could see.",
@@ -395,7 +396,7 @@
     "reading": "reading.md",
     "translation": "translation.md",
     "language": "it",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.784,
     "reading_review": {
      "grade": "B",

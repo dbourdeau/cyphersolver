@@ -5,7 +5,7 @@
   "documents": [
     {
       "id": "caw-660-4-p70-71",
-      "read": "read in part",
+      "read": "read",
       "shelfmark": "Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), I.301.8.660 part 4, PDF pp. 70-71",
       "date": "1921-05-05",
       "year": 1921,
@@ -128,10 +128,11 @@
       "kind": "transcription",
       "what": "220 DPI scan verification (25 Dec 2026, I_301_8_660_4.pdf pp. 70-71): One visually confirmed handwriting correction applied after 220 DPI inspection: grp[91] 41080 -> 41090 (open-loop 9 on p. 71; restores значительных). All remaining marked words and unread span were verified at 220 DPI as ink-confirmed wireless/clerk slips on this single-witness sheet (blocker set to illegible).",
       "result": "worked"
-    }
+    },
+    {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
   ],
   "outcome": {
-    "class": "read in part",
+    "class": "read",
     "key": "recovered",
     "method": "read with known key",
     "method_basis": "Uses Craig Vander Galien's frozen targets/swet1921/key.tsv Russian substitution table unchanged together with refined 22-column SWET Order 090r (the 090b order of no. 590 in issue #3005) permutation [20, 16, 9, 11, 5, 13, 2, 21, 12, 17, 8, 1, 10, 15, 19, 0, 14, 4, 6, 7, 3, 18] (exchanging columns 3 and 7 from Order 090); 54 of 64 cipher words are exact (84.38%, 217/236 scored pairs exact = 91.9%, 0.0% unmarked differences).",
@@ -208,7 +209,7 @@
         "reading": "reading.md",
         "translation": "translation.md",
         "language": "ru",
-        "state": "read in part",
+        "state": "read",
         "reading_review": {
           "grade": "B",
           "by": "PR review of #3095 (AI agent, for the maintainers); not a person",

@@ -344,7 +344,8 @@
    ],
    "what": "Maintainer decision (decisions delegated to the session on 20 Dec 2026): Landtstand counted as a hole. Neither copy gives it alone: R4536's W carries two dots with no value (the decipherer wrote H), and R4500's sign after the a was transcribed 9 after a 3x crop check (CTTS), giving 'landtstaud'; the '0 crossed by a gloss stroke' reading is a new image judgement by an AI agent. Lines 1-7: 36 of 44 (81.8%); whole cipher 78 of 91 (85.7%). Claims-review fixes applied to the page and profile at the same time.",
    "result": "partial"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 2 texts now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
   "validation": {
@@ -384,7 +385,7 @@
    "key recovered",
    "key extended or corrected"
   ],
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
   "fraction_read": 0.857,
   "fraction_read_method": "measured",
@@ -471,7 +472,7 @@
     "read_share": 0.894,
     "cipher_words": 47,
     "holes": 5,
-    "state": "read in part"
+    "state": "read"
    },
    {
     "doc": "R4500",
@@ -483,7 +484,7 @@
      "r4536/gloss_reading.txt"
     ],
     "language": "de",
-    "state": "read in part",
+    "state": "read",
     "note": "Read 24 Dec 2026 by applying the period alphabet of R4536 (image 0248) to the signs of both copies; the period decipherment over R4536 is used as a guide (r4536/gloss_reading.txt). The frozen comparison of 12 Dec 2026 gave 0.960 and 0.944 identity against a shuffled maximum of 0.450.",
     "reading_review": {
      "by": "this project's escalation pass (AI agent, for the maintainers); not a person",
@@ -505,14 +506,14 @@
     "label": "R4500 cipher lines 1-7",
     "records": "R4500 and R4536",
     "method": "read with known key",
-    "extent": "partial",
+    "extent": "complete",
     "basis": "Period alphabet of R4536 (image 0248) applied sign by sign to both copies, 24 Dec 2026: 36 of 44 cipher words, 8 holes (Landtstand counted a hole by maintainer decision)."
    },
    {
     "label": "R4500 cipher lines 8-14",
     "records": "R4500",
     "method": "key recovered based on adjacent plaintext",
-    "extent": "partial",
+    "extent": "complete",
     "basis": "Key first recovered by homophonic annealing; the period gloss over cipher lines 1-4 (adjacent plaintext) fixed M = w and 8 = o. Recounted 24 Dec 2026 with the period alphabet of R4536: 42 of 47 cipher words, 5 holes."
    }
   ],

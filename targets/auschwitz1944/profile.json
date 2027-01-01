@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "auschwitz-1944-09-04",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Auschwitz-Birkenau State Museum, 'A fragment of a secret message sent from Auschwitz' (no shelfmark published); https://artsandculture.google.com/asset/a-fragment-of-a-secret-message-sent-from-auschwitz/CgGwLMf2NO_MsA",
    "date": "4 September 1944 (museum description)",
    "year": 1944,
@@ -163,7 +163,8 @@
    "technique": [
     "other"
    ]
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
   "validation": {
@@ -171,7 +172,7 @@
    "verdict": "weak",
    "notes": "PREREG 2 passed on G1-G19 (88 numbers; -2.766 vs best control -4.073), but the portion is small and had been seen decoded under wrong keys before PREREG 2; PREREG 1 failed and is reported."
   },
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
   "method": "read from existing decipherment",
   "method_basis": "Key rebuilt from the hymn before the printed decoding was found (Paczyńska 2013 p. 439, via Sadzikowska 2022); recorded under the existing decipherment, perwich1670 precedent (owner, 27 Nov 2026).",
@@ -246,7 +247,7 @@
     "decryption": "decryption.txt",
     "reading": "reading.md",
     "language": "pl",
-    "state": "read in part",
+    "state": "read",
     "summary": "30 of 34 cipher words sure (0.882), 4 holes, read in part under the short-text floor (at most 2 holes); with probable words 1.0. The camp resistance asks about Paprzyca's route for larger consignments; whether Jasia of the TWL at Rajsko works in the service of the SS next to the Gärtnerei and has contact with the camp through Józek the gardener, and what contact she can have with them; it asks for the press and whether explosives are ready.",
     "translation": "translation.md",
     "cipher_markup": "**",

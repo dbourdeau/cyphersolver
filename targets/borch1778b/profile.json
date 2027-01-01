@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "borch-1778-08-07",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Lviv, Vasyl Stefanyk National Scientific Library of Ukraine, fond 13 (Archiwum Borchów z Warklan), rkps 90, fols. 345r-v (Ossolineum DE-22283, facsimile pp. 633-634)",
    "date": "7 August [1778]",
    "year": 1778,
@@ -183,7 +183,8 @@
    ],
    "what": "Maintainer review (round 25) on the Ossolineum facsimile: pp. 633-634 compared line by line with transcription_v1.txt (no digit changed; the 5 marked places and the blotted groups seen; p634_L13 tok 7 read 26, a 0 not excluded, crossed by the descender of 591 above); the interlinear glosses of the 22 July 1777 letter (pp. 518-519) read for the open codes: 588 is glossed ep (668.14.588.10.823.14 = bo e ep o qu e), which gives excepté in Monsieur Ennin exc-ep-té; none of the other open codes occurs there. 250 of 272 cipher words read (0.919): read in part, every gap without key material.",
    "result": "partial"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
   "validation": {
@@ -216,7 +217,7 @@
    "verdict": "pass",
    "notes": "claimed per-occurrence score -1.894; polyphony 0.0; 17 unread tokens left out; annealer on the real text from random keys reached -2.476"
   },
-  "class": "read in part",
+  "class": "read",
   "key": "partial",
   "method": "read after matching with key from external sources",
   "method_basis": "Sibling key from borch1778 (#4554, PR #1496; key recovered there from the adjacent wrapper decipherment) applied to this letter. Of the 695 groups, 551 take their value unchanged from the sibling key frozen before these pages were transcribed (key_v2, RFC 3161 stamp, holdout H2); 122 depend on values chosen on this letter itself (72 nulls of the 7-prefix family, 29 groups whose sibling value was corrected, 21 groups of new codes), 5 come from the 1777 crib (314=Monsieur, 662=gi, and 588=ep, read on the facsimile in round 25), 17 stay unvalued. The corrections are checked on the sibling, where each also gives sense; the nulls and the new codes are fitted here. Review of 8 Dec 2026 added 10=o, 12=jo, 189=y, 505=os, 651=lui (two to five contexts across both letters).",
@@ -287,7 +288,7 @@
     "decryption": "decode_v2.txt",
     "reading": "reading.md",
     "translation": "translation.md",
-    "state": "read in part",
+    "state": "read",
     "language": "fr",
     "cipher_markup": "⟦⟧",
     "cipher_words": 272,

@@ -32,7 +32,7 @@
     "image_quality": "no images",
     "notes": "No image in the project's hands; the photographs are Pillon's and not shareable. Tomokiyo's digits re-fetched 14 Nov 2026 agree with the contributor's apart from the five insertions. Length: 1,726 digits (symbols); 407 units in the contributor's parse (units.txt)."
    },
-   "read": "read in part"
+   "read": "read"
   }
  ],
  "system": {
@@ -139,7 +139,8 @@
   },
   {"date": "2026-12-23", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 365 tokens, 232 types, de-1740s order 4: reading -1.84 per letter; random keys -2.443 (z 13.6); key annealed onto shuffled ciphertext best -1.828 (mean -1.846, z 0.5); annealer on the real text -1.801. Verdict: underdetermined.", "result": "partial"},
   {"date": "2026-12-23", "kind": "verification", "what": "Maintainers' review of PR #3444: counts reproduced. DECODE R1698 could not be opened (login), so the six words that rest on its alphabetical lists are entered as holes: 176 of 190 = 92.6%, read in part.", "result": "partial"},
-  {"date": "2026-12-23", "kind": "literature search", "what": "Siblings and print: partly ciphered letters to Orsini-Rosenberg (HHStA Spanien Varia 58-1-1) and to Starhemberg (Frankreich Varia 27-17, 31-5) are not online; Arneth, Geschichte Maria Theresias, vol. 5 (OCR text) and one web search: this letter not found in print.", "result": "failed"}
+  {"date": "2026-12-23", "kind": "literature search", "what": "Siblings and print: partly ciphered letters to Orsini-Rosenberg (HHStA Spanien Varia 58-1-1) and to Starhemberg (Frankreich Varia 27-17, 31-5) are not online; Arneth, Geschichte Maria Theresias, vol. 5 (OCR text) and one web search: this letter not found in print.", "result": "failed"},
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {"validation": {"date": "2026-12-23", "model": "de-1740s", "file": "validation.tsv", "tokens": 365, "types": 232, "tokens_per_type": 1.57, "score": -1.84, "nulls": {"random keys": {"n": 200, "mean": -2.443, "sd": 0.044, "max": -2.342, "z": 13.6, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -1.846, "sd": 0.013, "max": -1.828, "z": 0.5, "p": 0.5714}}, "power": -1.801, "verdict": "underdetermined", "notes": "claimed per-occurrence score -1.791; polyphony 0.052; 6 unread tokens left out; annealer on the real text from random keys reached -1.801"}, 
   "method": "read after matching with key from external sources",
@@ -148,7 +149,7 @@
    "decipherment with ambiguous key",
    "transcription"
   ],
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
   "provenance": "contributed",
   "fraction_read": 0.926,
@@ -194,7 +195,7 @@
     "decryption": "decryption.txt",
     "reading": "reading.md",
     "translation": "translation.md",
-    "state": "read in part",
+    "state": "read",
     "language": "de",
     "read_share": 0.926,
     "summary": "Starhemberg hopes the memorandum given to Wall will bring Spain into the war or towards an honourable peace, reads the matching statements of Farinelli and Wall as a sign that the cession of Minorca would bring Spain in against England and Prussia, and tells the envoy to keep working on Wall until the courier Zinner arrives.",

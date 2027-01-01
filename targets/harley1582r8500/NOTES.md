@@ -1,5 +1,7 @@
 # Sir Edward Stafford (Paris) to [Walsingham], 20 August 1586 (BL Harley MS 1582 ff. 65-66; DECODE R8500)
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 DECODE refill catalogue entry 119 "... to unknown recipient", 20 Aug 1586 (rule-scored class C). Worked 22 Sept 2026.
 
 Outcome: **read.** All five cipher runs read with the letter key of Stafford's Walsingham cipher, rebuilt here from

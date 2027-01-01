@@ -577,7 +577,8 @@
    "kind": "verification",
    "what": "Claims review of the write-up: sigla given as settled only where NOTES ## Sigla settles them (S, Q, P, Y); the second-figure rule corrected (0 occurs as second figure in 10, 20, 30, 40, 60, 90); DECODE's birth year 1701 given beside the Saechsische Biografie's 1707; DECODE's date of R2078 (24 Dec 1754) given beside the copy's heading (23 Dec); unsourced stream statistics cut; three, not four, flagged doubts settled; the earlier stored read_share range is 0.904-0.986.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 7 texts now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
   "validation": {
@@ -616,7 +617,7 @@
    "transcription",
    "key recovered"
   ],
-  "class": "read in part",
+  "class": "read",
   "fraction_read": 0.893,
   "grades": "unknown",
   "verification": [
@@ -650,7 +651,7 @@
      "note": "v5 check 23 Oct 2026 (1754-56 French: plain share is a bar too): the sweep scored read/R2078.txt whole, its heading line, the English summaries of the clear passages and the key notes included (plain 0.463, explicit 0.778). The French cipher text written out alone, read/R2078_reading.md: plain 0.618 (21/34), explicit 0.794 (27/34); the failing sentences carry the unread name codes ([...]) of the States, towns and courts. Keeps read."
     },
     "reading": "read/R2078_reading.md",
-    "state": "read in part",
+    "state": "read",
     "translation": "read/R2078_en.md",
     "read_share": 0.859,
     "note": "24 Oct 2026: 93.6% of the words of read/R2078_reading.md read as sense (v2_score explicit holes); coherent sentences but under the 95% read bar, so read in part.",
@@ -719,7 +720,7 @@
     "read_share": 0.88,
     "cipher_words": 409,
     "holes": 49,
-    "state": "read in part"
+    "state": "read"
    },
    {
     "doc": "R1959",
@@ -736,7 +737,7 @@
     "read_share": 0.949,
     "cipher_words": 138,
     "holes": 7,
-    "state": "read in part",
+    "state": "read",
     "reading_review": {
      "grade": "A",
      "by": "PR review of #2838 (AI agent, for the maintainers); not a person",
@@ -761,7 +762,7 @@
     "read_share": 0.916,
     "cipher_words": 308,
     "holes": 26,
-    "state": "read in part"
+    "state": "read"
    },
    {
     "doc": "R2082", "reading_review": {"grade": "B", "by": "PR review of #5470 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-30", "note": "I read the whole letter: coherent diplomatic French on the augmentation of the troops and the court of France. 138 of 144 cipher words. The sigla for persons and courts are clear signs, identified from context only."},
@@ -796,7 +797,7 @@
     "read_share": 0.947,
     "cipher_words": 227,
     "holes": 12,
-    "state": "read in part",
+    "state": "read",
     "note": "30 Dec 2026: 215 of 227, 12 holes, by the key alone after a look at the DECODE images (image_check_2026-12-30/).",
     "reading_review": {
      "grade": "B",
@@ -821,7 +822,7 @@
     ],
     "summary": "Holland's deliberation on Yorke's requisition and d'Affry's memorial stays suspended until France has answered; the arguments for granting England the 6,000 men (a refusal would be a breach with England, which would take revenge on Dutch trade; Dutch money in the English funds; the neutrality party would collapse); d'Affry fears the 'republican' party could not stop further demands and wants a formal declaration from the King of Great Britain that he will ask no more.",
     "language": "fr",
-    "state": "read in part",
+    "state": "read",
     "note": "Round 30, 20 Dec 2026: read in part (was decoded, not read). Written word by word from key.json applied to trans/R1954_r30.txt (the b29 digits with seven group boundaries marked where decode.py had put a stray digit inside a word); every letter the key does not give is marked. 518 of 591 cipher words read (0.876); the holes are the unread runs of f. 2 and f. 4, code 21 standing where inte is wanted four times, and one-digit look-alikes not adopted (no image in this session).",
     "reading": "read/R1954_reading.md",
     "cipher_words": 591,
@@ -854,7 +855,7 @@
      "note": "v5 check 23 Oct 2026 (1754-56 French: plain share is a bar too): the sweep scored read/R1043.txt whole, its heading line, the English summaries of the clear passages and the key notes included (plain 0.513, explicit 0.641). The French cipher text written out alone, read/R1043_reading.md: plain 0.6 (15/25), explicit 0.68 (17/25); at the bar: the first sentence and the middle passage on the Spanish ambassador carry several unread name codes; the rest holds. Keeps read."
     },
     "reading": "read/R1043_reading.md",
-    "state": "read in part",
+    "state": "read",
     "translation": "read/R1043_en.md",
     "read_share": 0.804,
     "note": "24 Oct 2026: 90.4% of the words of read/R1043_reading.md read as sense (v2_score explicit holes); coherent sentences but under the 95% read bar, so read in part.",

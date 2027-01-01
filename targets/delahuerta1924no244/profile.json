@@ -5,7 +5,7 @@
   "documents": [
     {
       "id": "11468",
-      "read": "read in part",
+      "read": "read",
       "date": "1924-02-29",
       "year": 1924,
       "shelfmark": "FAPECFT, Archivo Plutarco Elías Calles, El Colegio de México, MX CM_CFCE_0020_0810, PDF p. 56",
@@ -116,10 +116,11 @@
       ],
       "what": "Verified mechanical replay (0 unmarked differences), 100-shuffle equal-budget SA refit control (z = 4.46, 0/100), and 5,000-trial random-key lexicon control (control.py, 0/5000).",
       "result": "worked"
-    }
+    },
+    {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
   ],
   "outcome": {
-    "class": "read in part",
+    "class": "read",
     "key": "recovered",
     "first_break": true,
     "method": "key recovered from ciphertext-only",
@@ -172,7 +173,7 @@
       {
         "doc": "11468",
         "label": "Catalogue 11468 · 1924-02-29 · Adolfo de la Huerta (Frontera, Tabasco) → Villegas (New Orleans)",
-        "state": "read in part",
+        "state": "read",
         "reading_review": {"grade": "B", "by": "PR review of #3772 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-25", "note": "One coherent Spanish sentence that names Licenciado Zubarán, who signs a clear telegram in the same file. 10 of 13 cipher words come whole from the key; tratar, anoche and llegado are each one letter off and are marked. The 15 groups were compared with the scan (PDF p. 56) and agree. The clear opening breaks off ('Sus mensajes fl...'), so the start of the sentence is uncertain."},
         "clear_markup": ">",
         "language": "es",

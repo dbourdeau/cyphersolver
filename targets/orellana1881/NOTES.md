@@ -3,6 +3,8 @@
 Status: read in part. Letter of 27 September: 19 of 22 cipher words straight from the key (86%); three words have a slip in the numbers. The telegram of 8 November was deciphered at the time and gives the key.
 Found by tox5tox5 (issue #4380, 26 December 2026). Method: key recovered based on adjacent plaintext.
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 [Reading](reading.md) · [English](translation.md) · [key](key.tsv) · [word by word](words.tsv)
 
 ## The texts

@@ -5,7 +5,7 @@
   "documents": [
     {
       "id": "caw-660-3-p88-89-cat9059",
-      "read": "read in part",
+      "read": "read",
       "shelfmark": "Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), I.301.8.660 part 3, PDF pp. 88-89",
       "date": "1921-06-24",
       "year": 1921,
@@ -133,10 +133,11 @@
       "kind": "transcription",
       "what": "Follow-up 250 DPI scan check (#3850): reverted grp[82] on p. 88 from 16570 back to 16580 (closed figure-8 beneath the detached top flag of 5) and re-verified replay (50/63 exact words = 79.37%, 236/251 exact pairs = 94.0%, 0.0% unmarked) and 5,000-trial controls (all 0/5000).",
       "result": "worked"
-    }
+    },
+    {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
   ],
   "outcome": {
-    "class": "read in part",
+    "class": "read",
     "key": "not applicable",
     "method": "read with known key",
     "method_basis": "Uses Craig Vander Galien's frozen targets/swet1921/key.tsv substitution table unchanged together with 28-column SWET Order 048 permutation [2, 4, 12, 27, 3, 18, 7, 9, 22, 24, 11, 26, 1, 16, 21, 10, 19, 25, 17, 20, 6, 0, 8, 15, 23, 13, 14, 5]; 50 of 63 cipher words are exact (79.37%, 236/251 scored pairs exact = 94.0%, 0.0% unmarked differences).",
@@ -212,7 +213,7 @@
         "reading": "reading.md",
         "translation": "translation.md",
         "language": "Russian",
-        "state": "read in part",
+        "state": "read",
         "reading_review": {
           "grade": "B",
           "by": "PR review of #3143 (AI agent, for the maintainers); not a person",

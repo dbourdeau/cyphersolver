@@ -31,7 +31,7 @@
     },
     {
       "id": "6112",
-      "read": "read in part",
+      "read": "not read",
       "shelfmark": "Le Figaro, Paris, 1893-09-23, classified notices, MI; Müller crop 18930923-MI.jpg",
       "year": 1893,
       "date": "1893-09-23",
@@ -180,7 +180,8 @@
       "kind": "verification",
       "what": "Review round 22 (PR #2968, AI agent review): control.py path fixed and both controls re-run (z = 7.26 and 6.53, 0/5,000); je added to the 6088 notes; 8424 marked decoded, not read throughout; Reinhard added as prior reader; siquid counted as a hole.",
       "result": "worked"
-    }
+    },
+    {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now decoded, not read; class stays read in part. No word was read or counted again.", "result": "partial"}
   ],
   "outcome": {
     "class": "read in part",
@@ -247,7 +248,7 @@
         "doc": "6112",
         "reading_review": {"grade": "B", "by": "PR review of #2968 (AI agent, for the maintainers); not a person", "date": "2026-12-22", "note": "Three abbreviated words; the sense rests on the expansions, which agree with the earlier reading."},
         "language": "fr",
-        "state": "read in part",
+        "state": "decoded, not read",
         "summary": "MI — Bar — Dra de sam — hope for news, letter — Bran.",
         "read_share": 0.0,
         "cipher_words": 3,

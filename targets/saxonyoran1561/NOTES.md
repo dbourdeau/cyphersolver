@@ -3,6 +3,8 @@
 Status: read in part. 56 of the 61 cipher words come from signs whose values are confirmed (91.8%). The five others hold a sign that rests on the sense only; the sense is complete.
 Key state: recovered from the cipher text by OrjanLax345, and confirmed from outside: WVO 58 and 74 are in the same key and have decipherments of the time (ajbeling, issue #3182).
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 Catalogue 11566. Solved by OrjanLax345 (issue #3182).
 
 ## The passage

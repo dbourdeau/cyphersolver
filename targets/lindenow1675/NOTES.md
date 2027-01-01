@@ -2,6 +2,8 @@
 
 Status: read in part, open avenues
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 ## Prior work on `main` and relationship to `targets/biermann1675`
 
 These four cipher-bearing letters belong to **Conrad Biermann's 1675 copybook** of outgoing dispatches from the Danish German Chancery (Tyske Kancelli, Udenrigske Afdeling) to Danish envoys abroad: Rigsarkivet (Copenhagen), TKUA Almindelig del, *Conrad Biermanns kopibog over udgående skrivelser til danske ministre i udlandet 1675* (Daisy `heid 2130515`, unit `S-1418`; Arkivalieronline `epid 15552891`, images `48573952–48574206`).

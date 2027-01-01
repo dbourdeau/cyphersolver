@@ -107,7 +107,7 @@
     },
     {
       "id": "98",
-      "read": "read in part",
+      "read": "read",
       "shelfmark": "Lithuanian Central State Archives, fonds 671, inventory 1, file 88, f. 18, viewer scan 20",
       "date": "9 October 1930",
       "year": 1930,
@@ -258,7 +258,8 @@
       ],
       "what": "Andrew Beling, with AI agents: recounted under the PR #4889 clear-copy/interlinear rule against the contemporary legation reading sheets on scans 2-3 (evidence/period.md; clear_words_2026-12-30.tsv, recount.py --check). Five single-word holes are mended by the legation sheets (No. 6 šįryt, No. 8 kurjeriu, No. 14 kitą, No. 98 kalbėjai, No. 99 tuomet): 37 of 43 slots (0.860; Nos. 6 4/4, 8 4/4, 14 5/5, 98 10/11, 99 14/19). Six slots garbled on the period sheets themselves stay holes (No. 98 vgvuki; No. 99 pspchozoauka, stvf, tvrcikelkgaproaingo). Strict key-alone count (32 of 43, 0.744) unchanged. No person has checked this recount.",
       "result": "worked"
-    }
+    },
+    {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class stays read in part. No word was read or counted again.", "result": "partial"}
   ],
   "outcome": {
     "class": "read in part",
@@ -383,7 +384,7 @@
       {
         "doc": "98",
         "label": "No. 98 · 9 October 1930",
-        "state": "read in part",
+        "state": "read",
         "language": "lt",
         "transcription": "cipher/98.txt",
         "decryption": "cipher/98-literal.txt",

@@ -8,6 +8,8 @@
 - **Status:** read in part, open avenues (190 of 218 cipher words exact = 87.2%; 27 words with a wrong, missing or extra letter, nine of them without a bracket in the aligned text (`replay.json` does not see these); 1 word with the open sign `9/2`; 1,401 of 1,402 tokens valued)
 - **Not a first break:** Daniel Bourdeau (22 December 2026) recovered this key and noted a draft reading in `research/hunt_2026-12-22/avr2/held.json`, with a transcription (`research/hunt_2026-12-22/avr2/readings/n11512.txt`, the same 1,402 tokens) and a key (`key_11512.json`). That key has other values for about 31 of the 95 signs, nearly all rare ones; they have not been settled one by one. The work in this folder was done without it.
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 > **The names.** The people in this file stand under cover names, which are kept, and no private person is named, so nothing was masked here (looked through by the maintainers, 31 December 2026).
 
 ## Cipher System

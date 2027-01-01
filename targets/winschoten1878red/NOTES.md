@@ -2,6 +2,8 @@
 
 Status: read in part (29 Dec 2026). Two editorial responses in *Winschoter courant* (Winschoten, Groningen) — the 1 May 1878 `Correspondentie.` notice (p. 5, col. 3; 20 cipher words, 106 letters) and three enciphered phrases embedded in the 8 May 1878 editorial footnote to H. J. W. Booms's letter (p. 3, col. 2; 8 cipher words, 46 letters) — totalling 28 cipher words (152 cipher letters). Under standard 26-letter ROT13 (`a-m` <-> `n-z`, with `d <-> q` and `k <-> x` active), **24 of 28 cipher words (85.7%)** and **148 of 152 cipher letters (97.4%)** come out verbatim from the native scans alone. All four remaining word holes are single-letter letterpress typesetting slips verified at 3x native magnification: three compositor turned-`n` sorts (printing `u` for `n` in `xua`, `junebz`, and `zunxg` on 1 May) and one wrong letter (`r` for `v` in letter-spaced `f b h f  c y r` on 8 May). Key state: recovered from the ciphertext alone. No earlier published reading was found.
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 Related folder (different key): these two editorial replies directly answer the anonymous 20 April 1878 French personal advertisement `SENAF.` (`targets/winschoten1878/`), which used a **modified** ROT13 leaving `d` and `q` fixed (`d -> d`, `q -> q`) and encoding `l` as `ij`/`y`. Because the editor used **standard** 26-letter ROT13 (`d <-> q`, `k <-> x`), the two keys are packaged in separate folders linked both ways.
 
 ## The notices

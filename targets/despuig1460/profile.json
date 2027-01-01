@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "r5582low",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Archivio di Stato di Milano, Carteggio Visconteo-Sforzesco, Potenze sovrane, Cancelleria segreta, Chiavi e cifrari, cart. 1598, no. 108, lower slip (stamp 164); DECODE R5582",
    "date": "undated; after the key sheet of October 1459, probably 1460 (inferred)",
    "year": 1460,
@@ -124,10 +124,11 @@
    "what": "Review (AI agent): decode.py applies the table to the sign list; the reading follows the key at every unmarked place. 169 of 186 cipher words have no mark. Image not opened.",
    "result": "worked"
   },
-  {"date": "2026-12-29", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 734 tokens, 67 types, it-cinquecento order 4: reading -2.199 per letter; random keys -4.3 (z 9.2); key annealed onto shuffled ciphertext best -2.864 (mean -2.907, z 23.0); annealer on the real text -2.521. Verdict: pass.", "result": "worked"}
+  {"date": "2026-12-29", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 734 tokens, 67 types, it-cinquecento order 4: reading -2.199 per letter; random keys -4.3 (z 9.2); key annealed onto shuffled ciphertext best -2.864 (mean -2.907, z 23.0); annealer on the real text -2.521. Verdict: pass.", "result": "worked"},
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {"validation": {"date": "2026-12-29", "model": "it-cinquecento", "file": "validation.tsv", "tokens": 734, "types": 67, "tokens_per_type": 10.96, "score": -2.199, "nulls": {"random keys": {"n": 200, "mean": -4.3, "sd": 0.227, "max": -3.755, "z": 9.2, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -2.907, "sd": 0.031, "max": -2.864, "z": 23.0, "p": 0.1429}}, "power": -2.521, "verdict": "pass", "notes": "claimed per-occurrence score -2.199; polyphony 0.0; 1 unread tokens left out; annealer on the real text from random keys reached -2.521"}, 
-  "class": "read in part",
+  "class": "read",
   "method": "key recovered from ciphertext-only",
   "method_basis": "Letter values solved from the signs with a language model and frozen; the period key sheet was found afterwards and its values replace them. For 48 signs of rows 6 and 7 the first key was not independent.",
   "key": "recovered",
@@ -187,7 +188,7 @@
     "translation": "translation.md",
     "language": "it",
     "cipher_markup": "**",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.909,
     "cipher_words": 186,
     "holes": 17,

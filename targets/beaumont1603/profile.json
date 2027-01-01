@@ -5,7 +5,7 @@
   "documents": [
     {
       "id": "fr7131-f256r-1603feb08",
-      "read": "read in part",
+      "read": "read",
       "shelfmark": "BnF Francais 7131, f. 256r-v (Gallica ark:/12148/btv1b10509420g, canvases 523-524)",
       "date": "8 February 1603",
       "year": 1603,
@@ -120,7 +120,8 @@
       "kind": "verification",
       "what": "Andrew Beling, with AI agents: ran decode.py --check, docs/_replay.py --check (86/90 valued words exact = 95.6%, 296/297 valued units exact = 99.7%, 0 unmarked diffs), control.py (fr-1600-letters, N=2,000, real -1.9865 vs null mean -3.9971, z = +11.03, 0/2000 exceed), and docs/_validate.py (fr-1600-letters, z = +11.4 vs random keys, z = +15.9 vs shuffled refit, verdict: pass).",
       "result": "worked"
-    }
+    },
+    {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
   ],
   "outcome": {
     "validation": {
@@ -153,7 +154,7 @@
       "verdict": "pass",
       "notes": "claimed per-occurrence score -1.995; polyphony 0.0; 4 non-static tokens left out (control signs 4_x, pi_c, cancelled la_x, illegible ?BLOT); annealer on the real text from random keys reached -2.423"
     },
-    "class": "read in part",
+    "class": "read",
     "key": "recovered",
     "first_break": true,
     "method": "read with known key",
@@ -211,7 +212,7 @@
       {
         "doc": "fr7131-f256r-1603feb08", "reading_review": {"grade": "B", "by": "PR review of #5341 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-30", "note": "86 of 91 words; clear French, 5 holes"},
         "label": "Christophe de Harlay, comte de Beaumont to Jacques Bongars, London, 8 February 1603 (BnF Francais 7131, f. 256r)",
-        "state": "read in part",
+        "state": "read",
         "language": "fr",
         "transcription": "transcription.txt",
         "decryption": "decryption.txt",

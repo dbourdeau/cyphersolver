@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "suriname-1743",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Nationaal Archief, The Hague, 1.05.03 (Sociëteit van Suriname), inv. 274, scans 113-117 (ff. 99-103)",
    "date": "28 Dec 1743",
    "year": 1743,
@@ -74,7 +74,7 @@
   },
   {
    "id": "suriname-1744",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Nationaal Archief, The Hague, 1.05.03 (Sociëteit van Suriname), inv. 274, scan 770 right (f. 745) and scan 771 left (f. 746)",
    "date": "Dec 1744",
    "year": 1744,
@@ -109,7 +109,7 @@
   },
   {
    "id": "suriname-1744-nov",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Nationaal Archief, The Hague, 1.05.03 (Sociëteit van Suriname), inv. 274, scans 772 right and 773 left (ff. 747-748)",
    "date": "12 Nov (year not written; bound among the papers of Dec 1744)",
    "year": 1744,
@@ -143,7 +143,7 @@
   },
   {
    "id": "suriname-1768",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Nationaal Archief, The Hague, 1.05.03 (Sociëteit van Suriname), inv. 337, scans 137 right to 144 right",
    "date": "Nov 1768",
    "year": 1768,
@@ -301,10 +301,11 @@
    ],
    "what": "Brice Dudout, with Claude agents: a blind shape test of 8, $, q, g and 9 in the report of 1768 (shape_test_2712/), rule fixed beforehand. 67 of 68 decided held-back signs as transcribed. 12 words gained, 2 lost (aps, no Dutch word). 1768: 3449 of 3581; all five documents 4383 of 4608 (0.951).",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 3 texts now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
   "method": "read with known key",
   "method_basis": "Read with the period key sheet of 2 December 1739 sent to Governor de Schepper (inv. 86, scan 3), already printed by De Leeuw (1997) and on DECODE (record 8049). This is not an independent solution. Words are counted against a word list from the archive's own machine-read text; only words the key gives count.",
@@ -440,7 +441,7 @@
     "reading_review": {"grade": "A", "by": "PR review of #4069 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "A list of stores that reads item by item; holes marked. Counts reproduce. Scan not opened."}, "reading": "1743_reading.md",
     "translation": "1743_translation.md",
     "language": "nl",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.917,
     "cipher_words": 605,
     "holes": 50,
@@ -470,7 +471,7 @@
     "reading_review": {"grade": "A", "by": "PR review of #4069 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "A list of batteries and guns that reads item by item, with a closing sentence; holes marked. Counts reproduce. Scan not opened."}, "reading": "1744_reading.md",
     "translation": "1744_translation.md",
     "language": "nl",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.904,
     "cipher_words": 218,
     "holes": 21,
@@ -485,7 +486,7 @@
     "reading_review": {"grade": "A", "by": "PR review of #4069 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "A list of batteries and guns that reads item by item; the t/d words stay open. Counts reproduce. Scan not opened."}, "reading": "nov12_reading.md",
     "translation": "nov12_translation.md",
     "language": "nl",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.861,
     "cipher_words": 144,
     "holes": 20,

@@ -2,6 +2,8 @@
 
 Status: read in part
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 The writer hopes for a reply, asks whether the last letter offended Anny and asks her not to be cross about this card. The strict count is 17 of 21 cipher words.
 [Source photograph](https://cache.willhaben.at/mmo/1/125/522/0151_-1597887780.jpg). Images are linked; reuse terms for republication were not verified.
 The [German reading](reading.md), [English translation](translation.md), [transcription](transcription.txt)

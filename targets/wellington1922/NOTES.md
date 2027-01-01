@@ -5,6 +5,8 @@ Contributed by Andrew Beling, working with AI agents, 23 Nov 2026. No human pala
 Status: in progress (read in part; the runs where the typist slipped in the key cycle are read only post hoc; not
 written up on the site).
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 Read in part, 23 Nov 2026. This **completes Roberto Narváez's reading** of the letter: he found the key 313 and printed
 the decipherment of folio 1's two runs, folio 2's second paragraph and one run of its third, and said that all the other runs
 decode with the same key, printing none of them (Narváez 2015, pp. 126-127; 2019, pp. 364-369). Here the 60 other

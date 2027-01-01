@@ -211,7 +211,7 @@
     "image_quality": "good",
     "notes": "Image 0101 transcribed before the key tables were opened, 0102-0106 after the decode of 0101 had been seen. Three corrections in verification_kubafracek/corrections_019.tsv."
    },
-   "read": "read in part"
+   "read": "read"
   }
  ],
  "system": {
@@ -425,7 +425,8 @@
    ],
    "what": "Claude (Anthropic) through Claude Code, directed by Jakub Frackiewicz (KubaFracek): front of despatch 001 (groups 0-625) transcribed by shape and tested against its decipherment ZbPop 421 item 088. 1791 key alone 377 of 481 groups exact (0.784; best of 500 shuffles 0.065); as merged with K4 and our additions 432 of 579 (0.746; 0.051); values of groups 626-2201 alone 357 of 420 (0.850; 0.100). groups_001.txt differs at 151 places in 861 groups, mostly 9 read as 4. 51 values added in a separate file, among them 483 = kra and 1490 = tz; despatch 019 now 1,167 of 1,285 words sure (1,153 with those two alone).",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class stays already solved. No word was read or counted again.", "result": "partial"}
  ],
  "outcome": {
   "method": "read from existing decipherment",
@@ -579,7 +580,7 @@
     "doc": "ZbPop5-019",
     "label": "Despatch 019, 8 Mar 1791 (cipher ZbPop 5; no clear copy known)",
     "summary": "Deboli praises the project submitted by the Vice-Chancellor and advises on the Sejm, the Deputations and the royal sanction; Rosenkrantz's news of Sistova is unconfirmed; Bernstorff writes that Prussia, England and Holland mean to obtain Danzig from Poland; a postscript on Potemkin's entry to Moscow and on Goltz.",
-    "state": "read in part",
+    "state": "read",
     "language": "pl",
     "transcription": "transcription/zbpop5_019.txt",
     "decryption": "verification_kubafracek/001_front/decoded_019_v2.txt",

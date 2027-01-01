@@ -5,7 +5,7 @@
   "documents": [
     {
       "id": "126",
-      "read": "read in part",
+      "read": "read",
       "shelfmark": "SRE, Acervo Histórico Diplomático Genaro Estrada, AEMCHI-1-3, ff. 271–272 (PDF pp. 428, 430). Worksheets ff. 273–274 (pp. 432–433).",
       "date": "22 January 1948",
       "year": 1948,
@@ -159,7 +159,8 @@
       "kind": "verification",
       "result": "partial",
       "what": "Collated ff. 271–274 with the PDF and matched the lower part of f. 273 to telegram 127. The sheets gloss 17 positions directly. The 18 repeated positions in the quotation were already read. None of the 15 restorations or 3 conjectural groups occurs with a gloss. Their accuracy cannot be measured here."
-    }
+    },
+    {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
   ],
   "outcome": {
     "validation": {
@@ -192,7 +193,7 @@
       "verdict": "underdetermined",
       "notes": "claimed per-occurrence score -2.073; polyphony 0.0; 5 unread tokens left out; annealer on the real text from random keys reached -1.907"
     },
-    "class": "read in part",
+    "class": "read",
     "key": "partial",
     "method": "key recovered based on adjacent plaintext",
     "method_basis": "The embassy’s worksheets and parallel clear copies in AEMCHI-1-3 supply code values. The Santiago sheets give the frame of 126. Code order and syntax suggest restorations inside the omitted quotation.",
@@ -283,7 +284,7 @@
         "decryption": "decryption.tsv",
         "reading": "reading_es.md",
         "translation": "translation_en.md",
-        "state": "read in part",
+        "state": "read",
         "language": "es",
         "cipher_markup": ">",
         "cipher_words": 107,

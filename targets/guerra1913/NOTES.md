@@ -2,6 +2,8 @@
 
 Status: read in part (32 of 35 cipher words read, `read_share: 0.914`; until 22 Dec 2026 given as 35 of 38, which counted cipher segments and so counted *vengan*, *caballos* and *apenas* twice, issue #3094; 3 holes: the open single figure `65` = `[f?]` and the clerk slips `s[e]` (L06) and `Vill[a]` (L07), counted as holes).
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 [Spanish reading](reading.md) · [English translation](translation.md) · [Key table](key.tsv) · [Prior art](PRIOR_ART.md)
 
 ## Cryptanalysis

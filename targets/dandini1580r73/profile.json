@@ -156,7 +156,8 @@
    "kind": "reading",
    "what": "From issue #1650 (Jason Alan Merchant): R73_reading.md 'de [?secretezza]' corrected to 'dese credenza' (Lasry's letter values d e s e c r e d e n z a after 300^); 866^ = come and 766^ = quando placed from the alignment of R72's parse with its contemporary decipherment (targets/dandini1580), marked [come], [quando] as supplied. Read share 0.885 -> 0.891 (v10_relabel).",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
   "method": "read from existing decipherment",
@@ -164,7 +165,7 @@
   "contribution": [
    "sender or date identified"
   ],
-  "class": "read in part",
+  "class": "read",
   "key": "partial",
   "fraction_read": 0.961,
   "fraction_read_method": "measured",
@@ -230,7 +231,7 @@
     "reading": "texts/R73_reading.md",
     "translation": "texts/R73_en.md",
     "language": "it",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.891,
     "note": "24 Oct 2026: 88.5% of the words of texts/R73_reading.md read as sense (v2_score explicit holes); coherent sentences but under the 95% read bar, so read in part. 9 Dec 2026 (issue #1650, Jason Alan Merchant): 'de [?secretezza]' replaced by 'dese credenza', which Lasry's letter values give (groups after 300^); 866^ and 766^ placed as [come] and [quando] from R72's contemporary decipherment (same nomenclator), still marked as supplied. Recounted with v10_relabel: 278 words, 34 holes, 0.891."
    }

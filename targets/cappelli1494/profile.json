@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "map49-223",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Archivio di Stato di Firenze, Mediceo avanti il Principato, filza XLIX, doc. 223, c. 362r",
    "date": "1494-08-01",
    "year": 1494,
@@ -120,10 +120,11 @@
    "kind": "verification",
    "what": "Targeted sibling image screen for code 30: a GPT-6 image screen, independently checked by GPT-6.2 Sol, compared the numbers on August no. 223 c. 362r with the cipher-bearing scans of no. 232 c. 380v (A0000732) and the slip filed with no. 234, c. 391bis recto (A0000747). In no. 232 the gloss del regalo di Dionigi falls over a phrase ending in 29. No securely aligned 30 and plaintext were found on either image. No screen output or alignment table was filed with the pull request, so this step cannot be reproduced from the repository.",
    "result": "failed"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {"validation": {"date": "2026-12-13", "verdict": "not applicable", "notes": "Too short for the letter-model test: 16 read cipher words, under 80 letters. The key comes from an external contemporary gloss and was tested on that gloss (verification/, retrospective 35 of 39 sign instances against a best of 21 in 999 permutations), not recovered from this text."}, 
-  "class": "read in part",
+  "class": "read",
   "key": "partial",
   "method": "key recovered based on adjacent plaintext",
   "method_basis": "The alphabet was rebuilt from the contemporary interlinear decipherment of a sibling letter of the same writer in the same filza (XLIX 228, 5 May 1494) and applied to the bare August letter; an earlier table built from the August text alone failed its planned test and is not used.",
@@ -166,7 +167,7 @@
     "reading": "reading.md",
     "translation": "reading.md",
     "language": "it",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.8,
     "summary": "Cappelli tells Piero that he hears strange things from day to day about 29 (Dionigi) and 31 (Maestrino), and urges him to get the whole matter clear from 30, without so many scruples.",
     "reading_review": {

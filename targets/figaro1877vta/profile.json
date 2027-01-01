@@ -324,7 +324,7 @@
   },
   {
    "id": "cat-5631",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Le Figaro, 1877-10-03, catalogue 5631",
    "date": "1877-10-03",
    "year": 1877,
@@ -411,7 +411,7 @@
   },
   {
    "id": "cat-5643",
-   "read": "read in part",
+   "read": "not read",
    "shelfmark": "Le Figaro, 1877-12-07, catalogue 5643",
    "date": "1877-12-07",
    "year": 1877,
@@ -554,7 +554,8 @@
    "kind": "verification",
    "what": "Review round 20 (PR #2937, AI agent review): checked the six added notices against the replay; Status kept as no write-up, count convention stated (150/183 replay, 141/183 per-notice), new slips listed under Remaining gaps with blocker too-short, 5626 set to read under the short-text floor, duplicate comparisons 5640 and 5644 dropped (README.md stands), Navarro Leiva and Reinhard credited on 5627, reading reviews recorded.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read, 1 text now decoded, not read; class stays read in part. No word was read or counted again.", "result": "partial"}
  ],
  "outcome": {
   "validation": {
@@ -914,7 +915,7 @@
     "reading": "notices/5631/reading.txt",
     "translation": "notices/5631/english.txt",
     "language": "en",
-    "state": "read in part",
+    "state": "read",
     "cipher_words": 41,
     "holes": 4,
     "read_share": 0.902439,
@@ -959,7 +960,7 @@
     "reading": "notices/5643/reading.txt",
     "translation": "notices/5643/english.txt",
     "language": "en",
-    "state": "read in part",
+    "state": "decoded, not read",
     "cipher_words": 18,
     "holes": 12,
     "read_share": 0.333333,

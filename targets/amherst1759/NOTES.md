@@ -5,6 +5,8 @@ decipherment on the copy: 180 of 203 cipher words read (0.887), 23 holes. The ci
 Prideaux to Amherst, 8 June 1759, whose two cipher passages carry a decipherment of the time in the margin. Two frozen
 tests, stamped by FreeTSA before they were run, passed (below). Amherst's own journal gives the same news in clear; it fits the reading.
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 **Not claimed as a first reading.** Amherst's outgoing letters of June-August 1759 are in TNA WO 34/80, which is not
 online and was not checked. A clear copy of the 29 June letter may be there. Until it is seen, this reading is ours
 but may not be the first.

@@ -2,6 +2,8 @@
 
 Status: read in part; every gap is blocked from outside. Filed 24 Dec 2026 (Zenodo, then this pull request) on Malcolm McBratney's standing filing say-so: Prof. Megyesi's reply of 23 Dec 2026 allows text results citing DECODE and the archive (no images); TNA's terms allow publishing transcriptions of Crown copyright public records under the Open Government Licence (checked 24 Dec 2026). Page: docs/maryligons1577.html. Reading state: the 129-sign passage is read in part (coherent English, modern English rendering in reading.md, 26/31 words); the rest of the letter is not re-deciphered here and is not claimed.
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 Zenodo deposit: https://doi.org/10.5281/zenodo.25586182 (CC BY-NC 4.0, 24 Dec 2026).
 
 Licence of the files in this repository: CC BY 4.0 for text and MIT for code (Malcolm McBratney, PR #3484, 24 Dec 2026).

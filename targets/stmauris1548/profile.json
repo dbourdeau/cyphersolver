@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "jan10",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Modena, Biblioteca Estense Universitaria, Autografoteca Campori, Lettera S, Saint Mauris (de), Jean, cc. 3r-4r",
    "date": "10 January 1548",
    "year": 1548,
@@ -321,7 +321,8 @@
    ],
    "what": "Integration of PR #983 (maintainers, AI agent): the review re-ran the decode of O5 with key.tsv on both merged transcriptions (215 and 98 unknown, as stated) and checked all 119 hashes. Owner decisions applied: the 95 ∞ tokens named w stay probable (the naming rests on the contributor's decision after sheet 2511, not on a sheet that met its rule); places settled between look-alike signs by the arbitrating agent are probable; the O2-O5 decodes and the two O5 readings (AI readers, no non-author reading_review) stay solution steps and do not enter outcome.texts. Target stays in progress; class and fraction unchanged.",
    "result": "partial"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class stays read in part. No word was read or counted again.", "result": "partial"}
  ],
  "outcome": {
   "class": "read in part",
@@ -384,7 +385,7 @@
     "reading": "reading_l2.md",
     "translation": "reading_l2.md",
     "language": "fr",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.812,
     "summary": "Pignatelli and a reprisal; a courier from Dorsey and Gonzaga's enterprise against Mirandola, whose count has added a hundred arquebusiers to his guard; the French fear a castle; about 1,500 soldiers sent from La Rochelle to Scotland; some hope of peace, and advice to temporise.",
     "note": "Words 256: 208 verbatim (81.2%), 30 with marked repairs, 4 proposed, 14 holes. Key: key.tsv, built on this letter.",

@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "wien138-2mar1720",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "BayHStA, Gesandtschaft Wien 138, images 030 right-032 left",
    "date": "2 Mar 1720",
    "year": 1720,
@@ -39,7 +39,7 @@
   },
   {
    "id": "wien138-6mar1720",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "BayHStA, Gesandtschaft Wien 138, images 032 right-035 left",
    "date": "6 Mar 1720",
    "year": 1720,
@@ -73,7 +73,7 @@
   },
   {
    "id": "wien138-9mar1720",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "BayHStA, Gesandtschaft Wien 138, images 035 right-037 left",
    "date": "9 Mar 1720",
    "year": 1720,
@@ -273,7 +273,8 @@
    ],
    "what": "Words written above the numbers in Wien 156 (moermann1725b, torring1726) and Wien 160 (moermann1726d) carried over: 72 is ss, 267 at. Four words leave the braces (succession twice, declaration, renuntiationen). Now 286 sure, 51 probable, 7 supplied, 0 open of 344 cipher words; before: 282 sure. Frozen key and tests unchanged. Counted with moermann1726c/verification/whole-code/recount.py.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 3 texts now read; class stays read in part. No word was read or counted again.", "result": "partial"}
  ],
  "outcome": {"validation": {"date": "2026-12-25", "verdict": "not applicable", "notes": "The code is syllabic with word numbers and the reading was tested on syllables written above the numbers at the time: 888 of 909 with the key taken unchanged from mirandola1723 (best shuffled key 0.059), and 368 of 388 on another volume with the completed key."}, 
   "class": "read in part",
@@ -347,7 +348,7 @@
     "transcription": "transcription/wien138-2mar1720.txt",
     "decryption": "decryption/wien138-2mar1720.txt",
     "language": "de",
-    "state": "read in part",
+    "state": "read",
     "reading": "reading/wien138-2mar1720.md",
     "reading_review": {"grade": "A", "by": "PR review of #3960 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Connected chancery German: the confessor on a prince from Portugal or Lorraine for the eldest princess and on the succession. Numbers and values agree with the committed key."},
     "translation": "reading/wien138-2mar1720_en.md",
@@ -364,7 +365,7 @@
     "transcription": "transcription/wien138-6mar1720.txt",
     "decryption": "decryption/wien138-6mar1720.txt",
     "language": "de",
-    "state": "read in part",
+    "state": "read",
     "reading": "reading/wien138-6mar1720.md",
     "reading_review": {"grade": "A", "by": "PR review of #3960 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Connected German: the Hungarian Estates will not declare the Archduchess hereditary princess. Confessor, Hungary and Estates rest on context, but fit each of their many places. First page (image 032 right) compared with the scan: all numbers agree."},
     "translation": "reading/wien138-6mar1720_en.md",
@@ -381,7 +382,7 @@
     "transcription": "transcription/wien138-9mar1720.txt",
     "decryption": "decryption/wien138-9mar1720.txt",
     "language": "de",
-    "state": "read in part",
+    "state": "read",
     "reading": "reading/wien138-9mar1720.md",
     "reading_review": {"grade": "A", "by": "PR review of #3960 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Connected German: the Estates to receive the renunciations; a prince of Lorraine nearer to the crown than one of Portugal."},
     "translation": "reading/wien138-9mar1720_en.md",

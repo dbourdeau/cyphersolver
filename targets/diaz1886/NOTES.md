@@ -2,6 +2,8 @@
 
 Status: read in part, open avenues
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 Forty-five telegrams and one letter in one number code, from the archive of General Reyes (CEHM-Carso, Fondos DLI and DLI-1; part of catalogue 1460). 40 of the 46 documents are read and 6 are read in part: 1509 of 1576 (95.7%) cipher words.
 
 - 1886, nine telegrams: 203 of 213 (95.3%)

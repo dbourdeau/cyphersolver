@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "anom-c8a-76-f196",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "ANOM, COL C8 A 76, fol. 196 (images 0309-0317)",
    "date": "4 August 1779",
    "year": 1779,
@@ -160,10 +160,11 @@
    "kind": "verification",
    "what": "Review of PR #4172. The pencil glosses of the 1779 letters are modern (signed note, C8 A 78 image 0006). 501 = occasions and 396 = avant rest on them alone and are outside the tested key: marked restored. 1,158 -> 1,156 of 1,223 = 0.945.",
    "result": "partial"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
   "method": "read with known key",
   "method_basis": "Bouillé's key rebuilt from glossed sibling letters and contemporary cipher/plain pairs, validated on a held-out pair.",
@@ -206,7 +207,7 @@
     "reading": "reading.md",
     "translation": "translation.md",
     "language": "fr",
-    "state": "read in part",
+    "state": "read",
     "summary": "A small mobile squadron (8 ships, 2,500 men) based at Martinique to guard the islands in winter and strike the British elsewhere, from Florida to Newfoundland; Bouillé to command on land, especially if Grasse commands at sea.",
     "reading_review": {
      "grade": "B",

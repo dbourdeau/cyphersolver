@@ -5,7 +5,7 @@
   "documents": [
     {
       "id": "caw-660-2-p72-73-cat9183",
-      "read": "read in part",
+      "read": "read",
       "shelfmark": "Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), I.301.8.660 part 2, PDF pp. 72-73",
       "date": "1921-08-02",
       "year": 1921,
@@ -127,10 +127,11 @@
       "kind": "transcription",
       "what": "Scan-verification pass (25 Dec 2026, 220 DPI crop of p. 72): `61805` has a handwritten `6` with an ink blot near the top of the loop (`61865`), resolving `вал[ю]ты` → `валюты` (65/83 exact words = 78.3%, 330/357 exact pairs = 92.4%) — read: blotted `6` confirmed on scan; checked: image, decode.",
       "result": "worked"
-    }
+    },
+    {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
   ],
   "outcome": {
-    "class": "read in part",
+    "class": "read",
     "key": "not applicable",
     "method": "read with known key",
     "method_basis": "Uses Craig Vander Galien's frozen targets/swet1921/key.tsv substitution table unchanged together with 28-column SWET Order 032 permutation [1, 13, 26, 6, 16, 17, 14, 0, 7, 15, 18, 5, 8, 11, 19, 22, 4, 24, 2, 3, 12, 21, 23, 9, 25, 10, 20, 27]; 65 of 83 cipher words are exact (78.31%, 330/357 scored pairs exact = 92.4%, 0.0% unmarked differences).",
@@ -206,7 +207,7 @@
         "reading": "reading.md",
         "translation": "translation.md",
         "language": "Russian",
-        "state": "read in part",
+        "state": "read",
         "reading_review": {
           "grade": "B",
           "by": "PR review of #3153 (AI agent, for the maintainers); not a person",

@@ -2,6 +2,8 @@
 
 Status: read in part.
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 The note for Milanova asks her to press for a prisoner exchange. Fainberg asks about a letter to his wife, then asks for size 38 boots. The note asks Litvinov to buy stationery and sealing wax and ends with the signature Ioehel.
 
 [Russian reading](reading_ru.md) · [English translation](translation_en.md) · [Mechanical decryption](decryption.txt) · [Alignment and word counts](alignment.tsv).

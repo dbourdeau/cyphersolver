@@ -2,6 +2,8 @@
 
 Status: read in part. 42 of 55 cipher words (76.4%) follow from the key for the text as typed, without the doubtful ones; 229 of 240 letters agree. What is open needs the original diary.
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 Key and reading by Andrew Sabo with Anthropic Claude (issue #4137, 26 December 2026, text CC BY 4.0, code MIT). The issue says that the Smythe family was told first and agreed to the reading being shared.
 
 ## The document

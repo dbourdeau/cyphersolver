@@ -2,6 +2,8 @@
 
 Status: read in part.
 
+Class since 1 Jan 2027: **decoded, not read (under 40% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 A wireless telegram from the People's Commissariat for Foreign Affairs in Budapest to Christian Rakovsky in Kiev,
 intercepted and typed by Polish Field Radio Station No. 6, reads as German under a single columnar transposition of
 19 columns and 9 rows. The key was recovered from the cipher groups alone. The sentences read up to the last seven

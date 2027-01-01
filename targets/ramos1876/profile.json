@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "10830 pp. 447-448",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.4/10830, PDF pp. 447-448",
    "date": "1876-11-05",
    "year": 1876,
@@ -462,7 +462,7 @@
   },
   {
    "id": "10833 pp. 595-596",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.4/10833, PDF pp. 595-596",
    "date": "1876-11-21",
    "year": 1876,
@@ -1002,7 +1002,8 @@
    ],
    "what": "Statistical validation (docs/_validate.py): 1151 tokens, 38 types, es-modern order 4: reading -2.683 per letter; random keys -5.875 (z 6.9); key annealed onto shuffled ciphertext best -3.611 (mean -3.646, z 25.0); annealer on the real text -2.687. Verdict: pass.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 2 texts now read; class stays read in part. No word was read or counted again.", "result": "partial"}
  ],
  "outcome": {
   "validation": {
@@ -1113,7 +1114,7 @@
    {
     "doc": "10830 pp. 447-448",
     "label": "5 November 1876, Sagredo: a defeat near Pozo Salado",
-    "state": "read in part",
+    "state": "read",
     "language": "es",
     "transcription": "transcription.txt",
     "decryption": "decryption.txt",
@@ -1369,7 +1370,7 @@
    {
     "doc": "10833 pp. 595-596",
     "label": "21 November 1876, Ramos: the fight with Jícama's band",
-    "state": "read in part",
+    "state": "read",
     "language": "es",
     "transcription": "transcription.txt",
     "decryption": "decryption.txt",

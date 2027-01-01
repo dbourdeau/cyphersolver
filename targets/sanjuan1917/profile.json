@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "m1085-302-0442",
-   "read": "read in part",
+   "read": "not read",
    "shelfmark": "NARA, RG 65, M1085, roll 302, frame 0442",
    "date": "17 April 1917",
    "year": 1917,
@@ -121,7 +121,8 @@
    "kind": "literature search",
    "what": "George Lasry's requests of 31 December 2026 (research/ww1ciphers_lasry_2026-12-31/requests.md): 1 record(s) of this target copied into ww1ciphers_lasry.md with their credit lines and measured against our own decryption where we have one.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now decoded, not read; class read in part -> not read. No word was read or counted again.", "result": "partial"}
  ],
  "outcome": {
   "validation": {
@@ -129,7 +130,7 @@
    "verdict": "not applicable",
    "notes": "All values keep the alphabetical order, but the doubtful ones were chosen with this order in view."
   },
-  "class": "read in part",
+  "class": "not read",
   "key": "partial",
   "method": "read after matching with key from external sources",
   "method_basis": "The Department of Justice word code, partly rebuilt by the WWI Cipher Repository from other telegrams.",
@@ -198,7 +199,7 @@
     "decryption": "decryption.txt",
     "reading": "reading.md",
     "language": "en",
-    "state": "read in part",
+    "state": "decoded, not read",
     "read_share": 0.242,
     "cipher_words": 62,
     "holes": 47,

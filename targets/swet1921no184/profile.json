@@ -14,7 +14,7 @@
     ],
     "source": "Heading and closing date/serial/signature in clear; no decipherment on the sheet."
    },
-   "read": "read in part",
+   "read": "read",
    "date": "1921-05-08",
    "year": 1921,
    "shelfmark": "NARA, RG 59, M316, roll 42, frame 0611",
@@ -130,10 +130,11 @@
    "technique": [
     "key matching"
    ]
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
   "first_break": false,
   "method": "read with known key",
@@ -200,7 +201,7 @@
    {
     "doc": "12683",
     "label": "Moscow to Berlin, radiogram 184 (8 May 1921)",
-    "state": "read in part",
+    "state": "read",
     "transcription": "transcription.txt",
     "decryption": "decryption.txt",
     "reading": "reading.md",

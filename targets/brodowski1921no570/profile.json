@@ -5,7 +5,7 @@
   "documents": [
     {
       "id": "caw-660-3-p89-90-cat9060",
-      "read": "read in part",
+      "read": "read",
       "shelfmark": "Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), I.301.8.660 part 3, PDF pp. 89-90",
       "date": "1921-06-24",
       "year": 1921,
@@ -121,10 +121,11 @@
       "technique": [
         "statistical test"
       ]
-    }
+    },
+    {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
   ],
   "outcome": {
-    "class": "read in part",
+    "class": "read",
     "key": "not applicable",
     "method": "read with known key",
     "method_basis": "Uses Craig Vander Galien's frozen targets/swet1921/key.tsv substitution table unchanged together with 19-column SWET Order 082 permutation [5, 0, 2, 6, 17, 18, 3, 10, 11, 14, 9, 15, 1, 7, 8, 13, 16, 12, 4]; 40 of 51 cipher words are exact (78.43%, 204/215 scored pairs exact = 94.9%, 0.0% unmarked differences).",
@@ -200,7 +201,7 @@
         "reading": "reading.md",
         "translation": "translation.md",
         "language": "Russian",
-        "state": "read in part",
+        "state": "read",
     "reading_review": {"grade": "B", "by": "PR review of #3143 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-25", "note": "Connected text on the visas for Maffi, Riboldi and Lazzari. 40 of 51 words exact, the rest repaired in brackets."},
         "read_share": 0.784314,
         "cipher_words": 51,

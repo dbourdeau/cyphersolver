@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "9920-50",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.4/9920, PDF p. 50-51",
    "date": "10 Jun 1878",
    "year": 1878,
@@ -40,7 +40,7 @@
   },
   {
    "id": "9922-16",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.4/9922, PDF p. 21",
    "date": "16 May 1878",
    "year": 1878,
@@ -580,7 +580,8 @@
    "kind": "verification",
    "what": "1 more telegram(s) (issue #5676) run through the key by script: 7 of 8 cipher words straight from the key, 1 more from the clear texts of the time, 0 holes.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 2 texts now read; class stays read in part. No word was read or counted again.", "result": "partial"}
  ],
  "outcome": {
   "class": "read in part",
@@ -726,7 +727,7 @@
     "language": "es",
     "summary": "Treviño waits for news of Naranjo and the filibusters, and has no money: the officers ask every day, and the pay of May will come in July. 36 of 38 cipher words without a slip.",
     "translation": "texts/translation_9920-50.md",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.947,
     "cipher_words": 38,
     "holes": 2
@@ -746,7 +747,7 @@
     "reading": "texts/reading_9922-16.md",
     "translation": "texts/translation_9922-16.md",
     "language": "es",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.889,
     "cipher_words": 45,
     "holes": 5,

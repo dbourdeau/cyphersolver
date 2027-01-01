@@ -9,7 +9,7 @@
    "year": 1550,
    "country": "Italy",
    "language": "Latin",
-   "read": "read in part",
+   "read": "read",
    "cleartext_in_document": "interspersed",
    "plaintext": {
     "location": [
@@ -33,7 +33,7 @@
    "year": 1550,
    "country": "Italy",
    "language": "Latin",
-   "read": "read in part",
+   "read": "read",
    "cleartext_in_document": "interspersed",
    "plaintext": {
     "location": [
@@ -104,10 +104,11 @@
    "kind": "verification",
    "what": "Page review: the page now states the key and a worked example, the translation and context. The extent chip is measured on cipher letters (1,128 of 1,138 valued) and the 84% is given as a word share (199 of 237 sure words). The two document entries are shown as one text.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
   "method_basis": "A one-step Caesar shift over the 23-letter alphabet was identified from the ciphertext.",
@@ -153,7 +154,7 @@
     ],
     "transcription": "aligned.tsv",
     "decryption": "aligned.tsv",
-    "state": "read in part",
+    "state": "read",
     "summary": "A Latin love-binding conjuration addressed to a rota, enciphered by a one-letter shift: the main text on ff. 76r-76v and a cancelled first version of its opening on f. 75r.",
     "reading": "reading.md",
     "read_share": 0.8397,

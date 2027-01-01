@@ -9,7 +9,7 @@
    "year": 1920,
    "country": "Ireland",
    "language": "English",
-   "read": "read in part",
+   "read": "read",
    "cleartext_in_document": "none",
    "plaintext": {
     "location": [
@@ -104,10 +104,11 @@
    "kind": "literature search",
    "what": "Andrew Beling with AI agents: G.H.Q. Intelligence's letters to Tipperary No. 1 Brigade of 22 Jan and 26 Feb 1921 (Collins Papers IE-MA-CP-05-02-18, PDF pp. 6 and 14) say the first three and last three letters of the police letter cipher are dummies; Mulcahy (BMH WS 1468 p. 8) says the first three were always 'dead'; in targets/nenagh1921 (16 May 1921) the end triples give no words. The rule is stated for 1921; applied here it makes the opening and closing groups dummies. Count left to the maintainers.",
    "result": "partial"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
   "method_basis": "Reciprocal table recovered from the damaged ciphertext using a dictionary and historically informed substitution design.",
@@ -148,7 +149,7 @@
     "doc": "gowna",
     "transcription": "transcription.tsv",
     "decryption": "literal.tsv",
-    "state": "read in part",
+    "state": "read",
     "summary": "Police telegram, said to date from 12 May 1920, describing two motor vehicles connected with the burning of Gowna barracks: a large dark open Ford, apparently old, and a grey covered van about the size of a police van. Three copies: Longford and Granard (190 letters each) and a damaged sheet (148 letters).",
     "reading": "reading.md",
     "read_share": 0.9333333333333333,

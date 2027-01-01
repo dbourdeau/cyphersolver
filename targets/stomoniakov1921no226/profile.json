@@ -5,7 +5,7 @@
   "documents": [
     {
       "id": "caw-660-3-p128-129-cat9199",
-      "read": "read in part",
+      "read": "read",
       "shelfmark": "Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), I.301.8.660 part 3, PDF pp. 128-129",
       "date": "1921-04-13",
       "year": 1921,
@@ -127,10 +127,11 @@
       "kind": "transcription",
       "what": "220 DPI scan verification (25 Dec 2026, I_301_8_660_3.pdf pp. 128-129): Seven visually confirmed handwriting corrections applied after 220 DPI inspection of clerk Zymarski's hand: grp[2] 83720 -> 83770 (barred 7; restores дешевле), grp[14] 10816 -> 10876 (barred 7; restores включению), grp[18] 62570 -> 62510 (unbarred 1; restores распоряжении), grp[26] 10572 -> 10512 (unbarred 1; restores германских), grp[29] 98345 -> 98545 (flat top-bar 5; restores бу[маж]ном), grp[87] 21457 -> 21451 (unbarred 1; restores п[о]лучить), and grp[116] 08532 -> 08552 (matching double 5; restores запрашивали). All remaining 13 marked words were checked at 220 DPI and confirmed as original wireless/clerk slips on this single-witness sheet (blocker set to illegible).",
       "result": "worked"
-    }
+    },
+    {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
   ],
   "outcome": {
-    "class": "read in part",
+    "class": "read",
     "key": "not applicable",
     "method": "read with known key",
     "method_basis": "Uses Craig Vander Galien's frozen targets/swet1921/key.tsv substitution table unchanged together with 24-column SWET Order 060 permutation [5, 7, 21, 14, 1, 11, 12, 18, 20, 0, 10, 13, 15, 17, 19, 16, 4, 2, 8, 3, 23, 6, 9, 22]; 64 of 77 cipher words are exact (83.12%, 359/374 scored pairs exact = 96.0%, 0.0% unmarked differences).",
@@ -206,7 +207,7 @@
         "reading": "reading.md",
         "translation": "translation.md",
         "language": "Russian",
-        "state": "read in part",
+        "state": "read",
         "reading_review": {
           "grade": "B",
           "by": "PR review of #3146 (AI agent, for the maintainers); not a person",

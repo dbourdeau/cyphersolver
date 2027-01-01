@@ -5,7 +5,7 @@
   "documents": [
     {
       "id": "cat-7187",
-      "read": "read in part",
+      "read": "read",
       "shelfmark": "HCPortal 1172, cpc_1915-11-02_HU_Mezokovesd_HU_Szomolya_szomolya-04",
       "date": "1915-11-02",
       "year": 1915,
@@ -153,10 +153,11 @@
       "kind": "verification",
       "what": "Review round 20 (PR #2931, AI agent review): stray 1. in 7187 L07 written as an unread hole; replay rerun, 28/32 words; fraction_read, Status, the 7187 texts entry and Remaining gaps brought into line; L03 doubts entry corrected; reading reviews recorded.",
       "result": "worked"
-    }
+    },
+    {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
   ],
   "outcome": {
-    "class": "read in part",
+    "class": "read",
     "key": "recovered",
     "method": "read from existing decipherment",
     "first_break": false,
@@ -214,7 +215,7 @@
         "reading": "cards/7187/reading.md",
         "translation": "cards/7187/translation.md",
         "language": "hu",
-        "state": "read in part",
+        "state": "read",
         "cipher_words": 26,
         "holes": 4,
         "read_share": 0.8462,

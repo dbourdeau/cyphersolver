@@ -2,6 +2,8 @@
 
 Status: read (23 Oct 2026, re-reading): R483 written out in reading order from the clerk's interlinear decipherment and the clear passages, checked with the rebuilt key (`R483_reading.md`, grade B).
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 **23 Oct 2026, re-reading** (REREAD_BRIEF batch b33; log `R483_reread_log.md`): the letter is written out as one
 running Latin text (`R483_reading.md`, English `R483_en.md`): the clerk's interlinear stretches and the clear passages
 interleaved as they stand in each line (`research/reading_audit/b33_rk_merge.py`), every clear word and every doubtful

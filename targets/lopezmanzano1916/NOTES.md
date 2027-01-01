@@ -2,6 +2,8 @@
 
 Status: read in part (every gap is blocked from outside). 80 of 89 cipher words come straight from the key. Nine have a slip (últimamente (first time), Hernández, Lechuga, Carvallo, he, tenido, por, y, individuos); all but the first are confirmed by Tejeda's own telegram, deciphered at the time (PDF pp. 156-159). All 436 numbers have a value. Permutation control: `Z = +8.76`, `0/5000`.
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 - **Catalogue:** `#13044`
 - **Archive:** Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.5/317, vol. 1, PDF p. 171 (Memórica México).
 - **Parallel contemporary decipherment in the same volume:** Col. Adalberto Tejeda's original telegram from Chicontepec to Gen. A. Millán (stamped Veracruz, 14 February 1916; López Manzano's 16 Feb relay calls it "telegrama de ayer") is filed in the same volume on **PDF pp. 156–159** (stamped 148–151), enciphered in a different number key with contemporary handwritten plaintext letters written above the numbers. Located by Tarruck Wheeler (`@Tarrucks`, issue `#4746`, CC BY 4.0) and visually inspected on pp. 156–159 to confirm `97 = jefes` (p. 156: *varios gefes reaccionarios*), `13 = ll` (p. 157: *carvallo*), and `de que po[r] Lucero [y] por conducto de los citados individuos` (p. 159: *de que por [lusirua] y por conducto de los citados individuos*).

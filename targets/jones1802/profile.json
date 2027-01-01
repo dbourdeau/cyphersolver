@@ -62,7 +62,7 @@
         "image_quality": "good",
         "notes": "Measured with --digits, which also counts clear numbers (20th, 6th, 12000); apply.py counts 580 code groups."
       },
-      "read": "read in part"
+      "read": "read"
     },
     {
       "id": "217",
@@ -93,7 +93,7 @@
         "image_quality": "good",
         "notes": "Measured with --digits, which also counts clear numbers (8000, 12000, 400); apply.py counts 128 code groups."
       },
-      "read": "read in part"
+      "read": "read"
     }
   ],
   "system": {
@@ -370,7 +370,8 @@
       "kind": "control",
       "what": "Manuscript check on the Qatar Digital Library IIIF images (opened in Chrome; the Cloudflare check passed on its own; region crops at full resolution; one reader who knew the proposed values, not blind). /217 ff. 1r-1v compared group by group: every group as transcribed. /212: the nine open groups are written as transcribed; 188,31 confirmed (two looped 8s, January); 106,71 at f. 3v line 23 corrected from the blind 166,71 (middle 0 heavily inked). Column-b counting (line n of column b = page line n+39) tried on the 8 open groups with n <= 39: two exact fits, 237,18 Messenger and 295,2 ing Procure, counted read (final.py basis 'column'). Read share 260 of 269 (0.967): /212 204 of 210 (0.971), /217 56 of 59 (0.949); /217 stays under 95%, its three holes the coder's slips in whole-word groups.",
       "result": "worked"
-    }
+    },
+    {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
   ],
   "outcome": {
     "validation": {
@@ -403,7 +404,7 @@
       "verdict": "underdetermined",
       "notes": "claimed per-occurrence score -2.664; polyphony 0.005; 1112 unread tokens left out; annealer on the real text from random keys reached -2.003"
     },
-    "class": "read in part",
+    "class": "read",
     "key": "recovered",
     "method": "key recovered based on plaintext from external sources",
     "first_break": "unknown",
@@ -492,7 +493,7 @@
         "decryption": "reading_217_entick.txt",
         "reading": "reading_217_final.txt",
         "language": "en",
-        "state": "read in part",
+        "state": "read",
         "summary": "Karapet's second letter from Erzeroum: 8,000 troops have joined the 12,000 at Pambak under a commander called Altoon Iaak, 'golden leg'; 200 troops have seized a Patriarch at Etchmiadzin; the Russian General asks the Khan of Erivan why he took a bribe of 400 tomans, and the Khan offers to give up his city; the other Patriarch is at Erzeroum, to be escorted to Etchmiadzin.",
         "note": "reading_217_entick.txt is the book applied group by group (entick.py, 15 Nov 2026), nothing corrected. reading_217_final.txt (final.py, 8 Dec 2026) marks the cipher words in ⟦ ⟧ and gives in {braces} the words not read as written (khan by sound, an adjacent line, one figure read otherwise, or context), each with its evidence in cipher_words_217_final.tsv. The digits are ct_217.txt as transcribed 29 Oct 2026, not re-read. An earlier review (10 Nov 2026, grade B) was of reading_217.txt, the 29 Oct proposals, not of this reading.",
         "cipher_markup": "⟦⟧",

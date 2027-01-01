@@ -3,6 +3,8 @@
 Status: read in part, open avenues. 136 of 150 cipher words of f. 392 (90.7%).
 Key state: recovered; four values rest on this letter alone.
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 ## 26 December 2026: f. 392 in sentences (issue #4041, Davide Caniatti)
 
 Davide Caniatti (AndreottiVIII), with Claude Opus 5.6, read the signs again from the scan before opening the key, told apart shapes that had one label here, and took the values from two leaves of the same writer

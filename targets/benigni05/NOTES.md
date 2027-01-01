@@ -3,6 +3,8 @@
 Status: read in part. 48 of 52 cipher words by the strict count (92.3%). Catalogue 11321. Every figure has a value and every word is understood; the four holes are three slips of the writer and one figure used once, and nothing here can lift them.
 Key state: recovered from the ciphertext alone. 33 figures for 23 letters (ö and ü counted apart), one to four figures a letter; no nulls or code words.
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 ## How the cipher works
 Figures stand for single letters, one figure (up to 90) for one letter; the sign *m* is used as a figure too. Common letters have several figures to choose from: *e* is 3, 88 or m, and *a* is 19, 20 or 40, so that counting the commonest figure does not give the letter away. Most have only one: *t* is always 2.
 

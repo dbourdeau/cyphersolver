@@ -2,6 +2,8 @@
 
 Status: read in part. 65 of 72 cipher words come straight from the key (90.3%). Six words have a wrong number on the sheet and one has a number blacked out.
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 ## Identification
 - **Catalogue ID:** 13013
 - **Archive & shelfmark:** Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.5/134, PDF pp. 53–55.

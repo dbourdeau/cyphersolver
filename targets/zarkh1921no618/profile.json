@@ -5,7 +5,7 @@
   "documents": [
     {
       "id": "caw-660-2-p65-cat6343",
-      "read": "read in part",
+      "read": "read",
       "shelfmark": "Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), I.301.8.660 part 2, PDF p. 65",
       "date": "1921-07-08",
       "year": 1921,
@@ -128,10 +128,11 @@
       "kind": "reading",
       "what": "Moved Block 1 lost-group placeholder in key.json from raw 50 to raw 48 (before 76566; transcription, key tables and Order 098 unchanged), raising docs/_replay.py exact words from 41/64 (64.1%) to 48/64 (75.0%: L01 Russian 24/33, L02 German 24/31; 244/254 exact pairs = 96.1%, 0.0% unmarked; control.py z = 3.96 / 4.68 / 4.71, 0/5000 on 955-word disjoint NOTES.md snapshot, up from z = 3.56 / 4.21 / 4.22 at raw 50, though the Russian-only table control over bilingual L01+L02 can fall below its 3.5 limit on larger repository checkouts) (issue #4946).",
       "result": "worked"
-    }
+    },
+    {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
   ],
   "outcome": {
-    "class": "read in part",
+    "class": "read",
     "key": "not applicable",
     "method": "read with known key",
     "method_basis": "Uses Craig Vander Galien's frozen targets/swet1921/key.tsv (L01 Russian: 24/33 exact) and targets/swet1921_latin/key.tsv (L02 German: 24/31 exact) unchanged together with 22-column SWET Order 098 permutation [8, 20, 17, 10, 13, 3, 4, 18, 15, 7, 5, 2, 6, 14, 0, 19, 16, 1, 11, 12, 9, 21]; 48 of 64 cipher words are exact (75.0%, 244/254 scored pairs exact = 96.1%, 0.0% unmarked differences).",
@@ -208,7 +209,7 @@
         "reading": "reading.md",
         "translation": "translation.md",
         "language": "Russian",
-        "state": "read in part",
+        "state": "read",
     "reading_review": {"grade": "B", "by": "PR review of #3146 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-25", "note": "Connected text on the searchlights, then two German messages. 41 of 64 words exact, the rest repaired in brackets."},
         "read_share": 0.75,
         "cipher_words": 64,

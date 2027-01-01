@@ -15,7 +15,7 @@
         "partial": false,
         "source": "Radio heading, inline clear punctuation marks (tczk, zpt, skoba) and station sign-off in clear; no decipherment or gloss on the sheets."
       },
-      "read": "read in part",
+      "read": "read",
       "date": "1921-11-13 / 1921-11-14",
       "year": 1921,
       "shelfmark": "Warsaw, CAW-WBH, Oddział II NDWP, I.301.8.657, part 1, PDF pp. 47-50 (folios 46-49, V/460-VII/460) collated with US NARA RG 59, M316 roll 47, frames 0185-0190 (NAID 604709981, catalogue 12703/12704)",
@@ -249,7 +249,8 @@
       "kind": "transcription",
       "what": "Fetched NARA M316 roll 47 frames 0185-0191, read them blind twice across all carbon impressions before collation, collated group by group with Polish CAW 657/1 receptions (collation.tsv: 597 groups for 9594, 101 for 9593), recomputed strict counts on Polish-alone, American-alone, and collated bases, re-examined weak rows (61 and 04 newly fixed; 35, ф, щ still weak), adopted and credited George Lasry's 9593 signature division, and verified zero American copies of 657_1_p117 or 10644 across all 2,880 frames of M316 rolls 46-47.",
       "result": "worked"
-    }
+    },
+    {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class stays read in part. No word was read or counted again.", "result": "partial"}
   ],
   "outcome": {
     "class": "read in part",
@@ -381,7 +382,7 @@
       {
         "doc": "9594", "reading_review": {"grade": "B", "by": "PR review of #5469 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-30", "note": "The whole text was read: a report on the fight against the bands of Ivanov, Pogorelov and Fedorov, November 1921. Clear Russian throughout; 198 of 253 words exact. George Lasry read it before from the American sheets."},
         "label": "Catalogue 9594 (collated A+B) · CAW I.301.8.657/1 pp. 47-50 & NARA M316 r47 f0185-0190 (cat. 12703/12704) · 1921-11-13/14",
-        "state": "read in part",
+        "state": "read",
         "transcription": "texts/9594/transcription.txt",
         "decryption": "texts/9594/decryption.txt",
         "reading": "texts/9594/reading.md",

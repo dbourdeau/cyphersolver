@@ -71,7 +71,7 @@
   },
   {
    "id": "jacar-c10071951300",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "JACAR C10071951300 (NIDS, Army Ministry records), frames 0712-0713",
    "date": "22 October 1874",
    "year": 1874,
@@ -173,10 +173,11 @@
    "kind": "verification",
    "what": "Integration check of PR #402: decryption_2.txt re-derived from transcription_2.txt with key.tsv (55 = コ, 33 = レ; identical); word counts recounted from reading_2.md (24 certain + 4 probable of 29 = 0.966; target 20 + 28 + 18 = 66 of 72 = 0.917); telegram 2 measured at 100 pairs (the profile said 102).",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
-  "class": "read in part",
+  "class": "read",
   "key": "not applicable",
   "method": "read with known key",
   "method_basis": "The key is the army's 1-7 coordinate square of 1874, already described by Nagata (1989), Ohno (2010) and Tomokiyo (2014, meijiarmy1). We re-found it independently as an a-priori hypothesis (28 Oct 2026) before knowing these works, and do not claim it. Telegrams 1-2 were first deciphered by Ohno (2010); telegram 3 is read here for the first time, to our knowledge.",
@@ -294,7 +295,7 @@
     "reading": "reading_3.md",
     "translation": "translation_3.md",
     "language": "ja",
-    "state": "read in part",
+    "state": "read",
     "summary": "Letter from Beijing: Okubo ... the Chinese must answer by the 20th; then he will probably withdraw. 18/23 words certain or probable (22/23 with restored words that depend on two declared clerk corrections). Not in Ohno 2010.",
     "read_share": 0.783,
     "reading_review": {
@@ -333,7 +334,7 @@
     "label": "Telegram 3 (C10071951300)",
     "records": "JACAR C10071951300",
     "method": "read with known key",
-    "extent": "partial",
+    "extent": "complete",
     "basis": "Same published key applied; no earlier reading known (not in Ohno 2010): first reading here, 18/23 words, two readings confirmed by Satoshi Tomokiyo."
    }
   ]

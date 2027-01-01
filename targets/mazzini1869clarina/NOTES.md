@@ -4,6 +4,8 @@ Status: read in part. 14 of 17 cipher words read with nothing supplied; 50 of 58
 (docs/_replay.py). VMMMMCCIII (3/3) is read; 11064 (11/14) is read in part: three holes, one over the short-text floor of two: two place names the numbers do not give as printed,
 and one misprinted line number (Gen[ova]).
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 ## What it is
 
 A letter from Lugano, May 1869, to a committee the edition leaves unnamed ("A .........", "Fratelli"). The autograph is in

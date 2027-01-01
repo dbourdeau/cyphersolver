@@ -153,7 +153,7 @@
   },
   {
    "id": "m0011",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "ANTT, Documentos de D. Carlos, D. Amélia e D. Manuel II, mct. 9 (PT/TT/CAM/M09), images m0011 and m0012; decode of the time in pencil above the groups",
    "date": "27 Nov 1909",
    "year": 1909,
@@ -431,10 +431,11 @@
    "what": "Brice Dudout (Claude Opus 5.5): independent decoder (verify_dudout_20261114.py) reading only code_values.tsv and the eight m*_transcription.txt: 409 code items, same groups in the same order as the m*_decryption.txt files, 409/409 values equal to the published glosses. Read bar recounted: the recorded read_share is items glossed / items (e.g. m0011 97/101); v10_relabel on m*_reading.md gives 0.868-0.973 because it counts 31 editorial supplements ([o], [a], [da], [Lima], Pres[idente da], G[rã-]C[ruz da] [de Honra]) and doubt marks written [?] after glossed words as holes. With the supplements not counted: m0001 1.0, m0005 1.0, m0007 0.991, m0009 0.970, m0011 0.937, m0014 1.0, m0018 0.981, m0020 0.963; m0011 alone stays under 0.95 (4 open groups and Hen[daya?]). Class left to the maintainer; images not re-read.",
    "result": "worked"
   },
-  {"date": "2026-11-14", "kind": "verification", "technique": ["key matching"], "what": "Project check of PR #570 (Brice Dudout): his decode re-run (409 of 409 code items equal to the glosses). The recorded read_share values were shares of code items; recounted on the words of the reading files with the 31 editorial supplements (words that stand for no code group) left out of words and holes: m0001 1.0, m0005 1.0, m0007 0.991, m0009 0.970, m0011 0.937, m0014 1.0, m0018 0.981, m0020 0.963. m0011 changed to read in part and the target class to read in part; read_share now holds the word figures. With the supplements counted as holes (v10_relabel as it stands) m0009, m0014, m0018 and m0020 would also fall under 0.95; not applied. Scans not re-read.", "result": "worked"}
+  {"date": "2026-11-14", "kind": "verification", "technique": ["key matching"], "what": "Project check of PR #570 (Brice Dudout): his decode re-run (409 of 409 code items equal to the glosses). The recorded read_share values were shares of code items; recounted on the words of the reading files with the 31 editorial supplements (words that stand for no code group) left out of words and holes: m0001 1.0, m0005 1.0, m0007 0.991, m0009 0.970, m0011 0.937, m0014 1.0, m0018 0.981, m0020 0.963. m0011 changed to read in part and the target class to read in part; read_share now holds the word figures. With the supplements counted as holes (v10_relabel as it stands) m0009, m0014, m0018 and m0020 would also fall under 0.95; not applied. Scans not re-read.", "result": "worked"},
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
-  "class": "read in part",
+  "class": "read",
   "key": "partial",
   "method": "read from existing decipherment",
   "first_break": false,
@@ -450,14 +451,14 @@
     "label": "The eight coded telegrams (decodes above the groups)",
     "records": "m0001, m0005, m0007, m0009, m0011, m0014, m0018, m0020",
     "method": "read from existing decipherment",
-    "extent": "partial",
+    "extent": "complete",
     "basis": "One rule for all eight: a telegram is read when at least 95% of its words read as sense. Counted on the words of the readings (14 Nov 2026), seven are at 96.3% or above and m0011 is at 93.7%, read in part; 9 of 409 code items stay open (no-key-material or illegible), and faint glosses leave one clause unclear in m0009, m0011 and m0020."
    },
    {
     "label": "Lima's two-part code, 261 values",
     "records": "code_values.tsv",
     "method": "key recovered based on adjacent plaintext",
-    "extent": "partial",
+    "extent": "complete",
     "basis": "Groups paired with the interlinear glosses; repeated groups agree."
    }
   ],
@@ -600,7 +601,7 @@
     "reading": "m0011_reading.md",
     "translation": "m0011_en.md",
     "language": "pt",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.937,
     "summary": "Lima proposes the return route: the 7.40 pm night train from Paris to Medina del Campo and a special train to Lisbon, cutting out the stop at Luso.",
     "reading_review": {"grade": "B", "by": "Claude Opus 5.5 (PR review on merge)", "date": "2026-10-27", "note": "Coherent overall; about five groups unread or doubtful in the train arrangements (the Hendaye passage)."}

@@ -5,7 +5,7 @@
   "documents": [
     {
       "id": "1580-alum",
-      "read": "read in part",
+      "read": "read",
       "shelfmark": "Sächsisches Staatsarchiv, Hauptstaatsarchiv Dresden, 10024 Geheimer Rat (Geheimes Archiv), Loc. 8485/4, fol. 61r (frame 0073)",
       "date": "c. 1580 (contributor's estimate from an unsourced lease date of the Schwemsal alum works, 1 Jan 1580; the leaf is undated)",
       "year": 1580,
@@ -146,10 +146,11 @@
       "kind": "verification",
       "what": "Two signs corrected on frame 0073 enlarged (Brice Dudout, with Claude agents; rule written first): L18 W71 2nd sign TL1 to TL0, so the key gives werden (hole closed); L13 W52 2nd sign BR1 to BR0, so the key gives naeder (hole added). The other four slips are on the leaf as transcribed. Count unchanged at 68/73; no key value changed.",
       "result": "worked"
-    }
+    },
+    {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
   ],
   "outcome": {
-    "class": "read in part",
+    "class": "read",
     "key": "recovered",
     "method": "key recovered from ciphertext-only",
     "first_break": true,
@@ -226,7 +227,7 @@
         "reading": "reading_1580.md",
         "translation": "translation_1580.md",
         "language": "de",
-        "state": "read in part",
+        "state": "read",
         "summary": "Wolff Rauchhaupt (as he signs) endorses an Elector's idea of buying up all the alum of Bohemia and of the Elector's own lands, so that merchants could get alum only from the Netherlands and the trading houses would have to buy it from the Elector at a raised price. The contributor identifies the writer as the lessee of the Schwemsal alum works from 1580 and the Elector as August of Saxony; that identification has no cited source and was not checked.",
         "read_share": 0.9315,
         "cipher_words": 73,

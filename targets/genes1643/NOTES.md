@@ -2,6 +2,8 @@
 
 Status: read in part (Brice Dudout; Remaining gaps and Escalation written 5 Nov 2026 from these notes; recounted 5 Nov 2026 under the strict 95% rule: 119 of 137 words read = 86.9%, 115 certain + 4 probable; 16 restored from the sense no longer count as read, 98.5% with them; 2 unresolved).
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 Contributed by Brice Dudout (Europe chiffrée), 28 Oct 2026. Write-up prepared for:
 https://bdudout.github.io/europe-chiffree/en/documents.html#genes-1643
 

@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "no23",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "NARA RG 360, Papers of the Continental Congress, item 89 vol. 2 (M247), naId 502963402, MS p. 730 (digital object 315); triplicate, docketed 'Tript. No. 23'",
    "date": "6 Apr 1783 (O.S.) = 17 Apr 1783 (N.S.)",
    "year": 1783,
@@ -274,7 +274,8 @@
    "kind": "verification",
    "what": "Retry and reading review. 29 and the four words with an error of Dana's run again with the full table and the clerk's numbers: same numbers, no new value; all five stay holes. Key replay (replay.py, docs/_replay.py): key.txt applied to the 215 numbers gives 48 of the 52 words of reading.md letter for letter, 4 differ with a mark ([I]n, [i]s, an[y], influ[e]nce), none without; the replay has the two key-column events written in (29 uses one column; one column skipped before the le of irresistable). reading.md read as sentences against decryption.txt and against a second decryption by Dana's rule with nothing corrected: four complete English sentences; 52 words, 5 holes, 0.904; above the short-text floor, so read in part. reading_review grade A recorded; it replaces the review of 14 Nov 2026, made before the file was rewritten.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 2 texts now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
   "first_break": true,
@@ -308,7 +309,7 @@
    "verdict": "pass",
    "notes": "claimed per-occurrence score -1.921; polyphony 0.0; 8 unread tokens left out; annealer on the real text from random keys reached -2.786"
   },
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
   "method_basis": "The WIN table was recovered from the eight cipher lines alone (period and alphabet size by index of coincidence, shifts by scoring). The three word codes 31, 137 and 168 are not from the ciphertext: they are read with the writer's own key, Dana's table of October 1782 found in the same volume (PCC 89 vol. II p. 656, Brice Dudout; viewed 24 Nov 2026; clerk's copy in PCC item 109, Andrew Beling), whose three alphabets are the ones recovered. 29 stays without value: it is not in the table.",
@@ -400,7 +401,7 @@
     ],
     "reading": "reading.md",
     "language": "en",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.904,
     "summary": "Dana, waiting in vain for the Russian court to receive him, explains why he cannot predict the outcome: in an Administration not guided by settled principles or system nothing can be counted on, what the Minister adopt in this hour may be opposed by another influence in the next, and properly speaking there is no Minister here. One group (29) is open.",
     "note": "Recounted 24 Nov 2026: 52 words, 5 holes (In, from the open group 29; is, any, irresistable, influence, each with a letter Dana enciphered wrongly or after a skipped key position, bracketed in reading.md). Administration and Minister are read from Dana's own table (key.txt). The seven numbers cut or missing on the triplicate are taken from the clerk's transcript in PCC item 109 (transcription_item109.txt, the second transcription file) and are not marked. Dana's spelling kept. Two decryption files: decryption_item109.txt is key.txt applied to the clerk's 215 numbers with nothing corrected (python replay.py; the two key-column events are stated in its header); decryption.txt is the output of decrypt.py on the triplicate, of 27 Oct 2026, which prints the letters after the corrections and lists each correction under the lines.",
@@ -418,7 +419,7 @@
     "decryption": "dudout/decryption.txt",
     "reading": "dudout/reading.md",
     "language": "en",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.827,
     "summary": "Brice Dudout's reading of the same eight lines with Dana's own table (PCC 89 vol. II p. 656): the three word codes read as Administration and Minister.",
     "note": "His files are kept as he sent them on 27 Oct 2026. State set to read in part on 24 Nov 2026 so that it follows the same README rule as the first entry (a word with a corrected or supplied letter is a hole): by his own marks 9 of the 52 words carry such a letter (‹I›n, ‹i›{s}, an‹y›, {o}r, me{a}sure, {m}ay, in{f}lu‹e›nce, proper{l}y, he{n}ce), 43 of 52 = 0.827, counted by hand; the house counter does not know his marks. The seven letters in { } are since given by the clerk's copy (transcription_item109.txt), which leaves the same places as in the first entry. His own figure is about 98% (209 of his 213 groups would be 0.981; how he counted is not stated in his files).",

@@ -3,6 +3,8 @@
 Status: in progress; read in part. Read with the period key sheet of 1739, already in this repository (`targets/suriname1743`); this is not an independent
 solution. 811 of the 919 cipher words that carry no gloss are sure (0.882), under the 95% bar. The open words are listed below.
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 **Result.** Eight pages in cipher, bound among the papers of the Sociëteit van Suriname. The heading names "de heer L. Spengler, voerende het
 lands fregat de Theetis". He sets out how to bar the two rivers to an enemy with floating cables:
 

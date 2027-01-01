@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "rigsarkivet-tkua-chiffer-260610-126",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Rigsarkivet (Copenhagen), TKUA Almindelig del 3 nr. 112 'Chiffer', Arkivalieronline unit 260610, image 126 right (api image 48691601)",
    "date": "17 Mar 1647",
    "year": 1647,
@@ -199,10 +199,11 @@
    "what": "The two signs on which the blind copies were divided were read by a person (Brice Dudout) on a picture sheet, without the wanted reading, by a rule hashed beforehand: line 01 sign g (yqfhpq to ygfhpq, bnoder) and line 11 sign h (xkkp to xhkp, adle). broder and alle stay holes; the count stays 67 of 74. docs/_validate.py not run again.",
    "result": "worked"
   },
-  {"date": "2026-12-23", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 342 tokens, 23 types, da-modern order 4: reading -3.023 per letter; random keys -7.129 (z 5.5); key annealed onto shuffled ciphertext best -3.932 (mean -4.002, z 16.4); annealer on the real text -3.391. Verdict: pass.", "result": "worked"}
+  {"date": "2026-12-23", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 342 tokens, 23 types, da-modern order 4: reading -3.023 per letter; random keys -7.129 (z 5.5); key annealed onto shuffled ciphertext best -3.932 (mean -4.002, z 16.4); annealer on the real text -3.391. Verdict: pass.", "result": "worked"},
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {"validation": {"date": "2026-12-25", "model": "da-modern", "file": "validation.tsv", "tokens": 342, "types": 23, "tokens_per_type": 14.87, "score": -3.091, "nulls": {"random keys": {"n": 200, "mean": -7.125, "sd": 0.746, "max": -5.353, "z": 5.4, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -3.99, "sd": 0.069, "max": -3.929, "z": 13.1, "p": 0.1429}}, "power": -3.589, "verdict": "pass", "notes": "claimed per-occurrence score -3.091; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -3.589; run again after the signs g and h of 23 Dec 2026 (before: -3.023)"}, 
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
   "first_break": false,
   "method": "key recovered from ciphertext-only",
@@ -276,7 +277,7 @@
     "reading": "reading.md",
     "translation": "translation.md",
     "language": "da",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.905,
     "reading_review": {
      "grade": "B",

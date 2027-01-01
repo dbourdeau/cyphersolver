@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "ff75r92r",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Universitätsbibliothek Kassel, 4° Ms. chem. 59, ff. 75r, 75v, 80v, 81v, 82v, 83r, 83v, 85r, 85v, 87r, 88v, 89r, 89v, 90r, 90v, 91r, 91v, 92r; key f. 94r (ORKA record 1322646825019)",
    "year": 1585,
    "date": "1585 to 1586",
@@ -102,10 +102,11 @@
    "kind": "verification",
    "what": "Maintainers' review: words and pages counted again (61 on 18 pages), signs written back from the issue and the key applied. Signs not compared with the scan.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
-  "class": "read in part",
+  "class": "read",
   "key": "not applicable",
   "method": "read with known key",
   "method_basis": "The key stands in the volume, on f. 94r.",
@@ -159,7 +160,7 @@
     "reading": "reading.md",
     "translation": "translation.md",
     "language": "la",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.934,
     "cipher_words": 61,
     "holes": 4,

@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "6209",
-   "read": "read in part",
+   "read": "not read",
    "date": "1921-04-18",
    "year": 1921,
    "shelfmark": "CAW-WBH, NDWP Division II, I.301.8.660, part 1, PDF p. 50 (f. 49)",
@@ -112,10 +112,11 @@
    ],
    "what": "5,000 random orders, 5,000 random tables, 20 searches on shuffled text: none reaches the score of the solution (control_results.json).",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now decoded, not read; class read in part -> not read. No word was read or counted again.", "result": "partial"}
  ],
  "outcome": {
-  "class": "read in part",
+  "class": "not read",
   "key": "partial",
   "first_break": true,
   "method": "key recovered from ciphertext-only",
@@ -164,7 +165,7 @@
    {
     "doc": "6209",
     "label": "Kopp to Chicherin, radiogram 243 (18 April 1921)",
-    "state": "read in part",
+    "state": "decoded, not read",
     "transcription": "transcription.txt",
     "decryption": "decryption.txt",
     "reading": "reading.md",

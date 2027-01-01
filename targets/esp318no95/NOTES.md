@@ -1,5 +1,7 @@
 # BnF Espagnol 318 no. 95: an unaddressed Spanish cipher letter, 8 Jan 1497 — George Lasry's alphabet
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 Split on 14 Oct 2026 from `esp318` (the whole volume, catalogue no. 9) under the one-key rule (George Lasry,
 14 Oct 2026). This letter is the only one in the volume in Lasry's 2022 alphabet; the other ciphered letters of
 Espagnol 318 are different ciphers, each with its own entry and page: [`targets/esp318/`](../esp318/NOTES.md)

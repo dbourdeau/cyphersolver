@@ -1,5 +1,7 @@
 Status: read in part. 23 of 27 cipher words sure (85.2%), 3 probable, 1 open. Key and first seven words: Brice Dudout (PR #1591, 9 Dec 2026). Thirteen more words, 4 = i and the hook = a: Joshua Farrow (warrofua) with Claude, issue #4240, 26 Dec 2026, CC BY 4.0. Three more on ff. 158r and 172r: Joshua Farrow with Antigravity (Gemini), issue #5497, 30 Dec 2026. No person has checked the reading.
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 # HM 64 (catalogue 835): astrological and medical compilation with cipher words
 
 Huntington Library mssHM 64, English, c. 1485-1499, 196 paper leaves, Latin and English, secretary script. The catalogue

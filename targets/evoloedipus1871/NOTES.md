@@ -2,6 +2,8 @@
 
 Status: read in part (29 Dec 2026). 47 of 53 cipher words (88.7%). Key state: recovered. Not in the catalogue.
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 Two notices by *Evol* (love, backwards) to an unnamed person, and between them a notice by *Oedipus*, two days after the first. *Oedipus* writes in the same cipher that it is solved, so the first notice was broken at the time. The solution itself was not printed there.
 
 An advertisement in the *Herald* of 29 December 1871 (Trove 13250008) names a piece *The Cipher Deciphered* in *Sydney Punch*, reported by Bryce Adams. That issue is not online and was not seen. It may hold a reading of 1871.

@@ -2,6 +2,8 @@
 
 Status: read in part. 18 of 22 cipher words are sure (81.8%); four are probable and count as holes.
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 Colegio de México, Archivo Plutarco Elías Calles, MX CM_CFCE_0020_2821, PDF pp. 2-6 (catalogue 11472). Cipher on pp. 5-6 ([scan](https://repositorio.colmex.mx/downloads/44558h98g?locale=es#page=5)), in faint pencil. Linked, not copied (CC BY-NC-ND 4.0). [Spanish](reading.md) · [English](translation.md)
 
 ## What it says

@@ -4,6 +4,8 @@ Status: in progress. Nine letters of catalogue 11853 are deciphered: 492 of 517 
 Method: key recovered based on adjacent plaintext.
 Catalogue: 11853 (stays open for images 196-198).
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 International Institute of Social History (IISG), Amsterdam, Partija Socialistov-Revoljucionerov Archives, ARCH01038, [inv. 257](https://hdl.handle.net/10622/ARCH01038.257). The scans are linked, not copied. Only draft № 45 carries the year (1910); the other years are inferred.
 
 | letter | images | key page | cipher words | numbers | words not given by the key | read |

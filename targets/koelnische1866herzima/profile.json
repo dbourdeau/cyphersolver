@@ -35,7 +35,7 @@
   },
   {
    "id": "1866-08-07",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Kölnische Zeitung (Cologne), 7 August 1866, p. 6 (ULB Bonn, zeitpunkt.nrw)",
    "year": 1866,
    "date": "7 August 1866",
@@ -152,10 +152,11 @@
    ],
    "what": "Statistical validation (docs/_validate.py): 174 tokens, 21 types, de-modern order 4: reading -3.084 per letter; random keys -7.22 (z 9.4); key annealed onto shuffled ciphertext best -4.484 (mean -4.632, z 9.0); annealer on the real text -3.635. Verdict: pass.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
-  "class": "read in part",
+  "class": "read",
   "first_break": true,
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
@@ -231,7 +232,7 @@
     "reading": "reading_1866-08-07.md",
     "translation": "translation_1866-08-07.md",
     "language": "de",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.7692,
     "cipher_words": 13,
     "holes": 3,

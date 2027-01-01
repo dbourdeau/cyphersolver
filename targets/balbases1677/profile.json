@@ -229,7 +229,8 @@
    "result": "partial"
   },
   {"date": "2026-10-24", "kind": "verification", "what": "Read bar applied per document (v10): 1 of 10 documents marked read measure under 95% of words read as sense (v2_score explicit holes) and are now read in part; read_share recorded for each.", "result": "partial"},
-  {"date": "2026-11-14", "kind": "key from source", "what": "Code group al = despues added to key.json after Brice Dudout's pointer (PR #601): the R986 margin glosses it twice ('despues que franceses', 'y despues de haver hecho'), and so do ronquillo1676 R980 and R981. No reading changes.", "result": "worked"}
+  {"date": "2026-11-14", "kind": "key from source", "what": "Code group al = despues added to key.json after Brice Dudout's pointer (PR #601): the R986 margin glosses it twice ('despues que franceses', 'y despues de haver hecho'), and so do ronquillo1676 R980 and R981. No reading changes.", "result": "worked"},
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class stays read in part. No word was read or counted again.", "result": "partial"}
  ],
  "outcome": {
   "validation": {
@@ -326,7 +327,7 @@
     "reading": "read/R986_reading.md",
     "translation": "read/R986_en.md",
     "read_share": 0.946,
-    "state": "read in part"
+    "state": "read"
    },
    {
     "doc": "margined",

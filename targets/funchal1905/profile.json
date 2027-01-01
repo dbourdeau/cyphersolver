@@ -145,7 +145,7 @@
   },
   {
    "id": "doc06",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Torre do Tombo, José Luciano de Castro papers, PT/TT/JLC/005/00083, telegram 6, images m0015-m0019",
    "date": "12 MAR 1905",
    "year": 1905,
@@ -425,7 +425,7 @@
   },
   {
    "id": "doc15",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Torre do Tombo, José Luciano de Castro papers, PT/TT/JLC/005/00083, telegram 15, images m0039-m0041",
    "date": "24 FEV 1906",
    "year": 1906,
@@ -460,7 +460,7 @@
   },
   {
    "id": "doc16",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Torre do Tombo, José Luciano de Castro papers, PT/TT/JLC/005/00083, telegram 16, images m0042",
    "date": "28 FEV 1906",
    "year": 1906,
@@ -655,11 +655,12 @@
    ],
    "what": "The maintainers identified the printed book and the page rule; Claude looked up the 49 open page-rows on Google Books and checked the rule on 76 groups with known entries.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 3 texts now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
   "validation": {"date": "2026-12-31", "verdict": "not applicable", "notes": "a printed code book read at page and row; the letter n-gram test does not apply to code groups"},
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
   "method": "read from existing decipherment",
   "method_basis": "The clerks' interlinear decodes for the decoded forms; the printed code book (Diccionario Cryptographico, Lisbon 1890) at page and row for every other group.",
@@ -782,7 +783,7 @@
     "reading": "reading.md",
     "translation": "translation.md",
     "language": "pt",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.833,
     "cipher_words": 24,
     "holes": 4,
@@ -896,7 +897,7 @@
     "reading": "reading.md",
     "translation": "translation.md",
     "language": "pt",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.923,
     "cipher_words": 26,
     "holes": 2,
@@ -910,7 +911,7 @@
     "reading": "reading.md",
     "translation": "translation.md",
     "language": "pt",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.778,
     "cipher_words": 9,
     "holes": 2,

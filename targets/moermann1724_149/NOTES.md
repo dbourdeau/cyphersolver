@@ -2,6 +2,8 @@
 
 Status: in progress; read in part. No page yet: the rest of the volume must first be searched for pages with words written above the numbers. Two whole drafts, 186 cipher words: 154 sure, 15 probable, 15 supplied, 2 open.
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 Contributed by Brice Dudout, with Claude agents. No person has checked the copies against the images.
 
 ## Documents

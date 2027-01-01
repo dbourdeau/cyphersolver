@@ -1,5 +1,7 @@
 # A letter to Duke Wilhelm V of Bavaria, 12 June 1583, in a Latin-letter cipher (BayHStA KAA 4591 ff.274–277, DECODE R9424)
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 Split on 15 Oct 2026 from `targets/kaa4591/` under the one-key rule (George Lasry, 14 Oct 2026). Catalogue entry 161
 grouped fourteen ciphertexts of the Munich key volume KAA 4591 in at least six systems; this letter is in a cipher of
 its own. **Key recovered from ciphertext-only by Ryan Xu (ry-xu, issue #89, 23 Oct 2026); read in part (92.8% of words) after a re-reading on the images, 23 Oct 2026** (block below). The other letters are different ciphers, each with its own page: System A′

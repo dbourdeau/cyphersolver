@@ -114,7 +114,7 @@
   },
   {
    "id": "DCXXI.10.1001.1",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Mexico City, CEHM-Carso, Fondo DCXXI (Archivo de Félix Díaz), DCXXI.10.1001.1",
    "date": "5 February 1924",
    "year": 1924,
@@ -216,10 +216,11 @@
    "what": "derive_key.py searched all 8 block orientations (A-E, 1-9, 11-22) and all step-2 odd-number homophone shifts + W assignments on transcription.txt using es-modern 4-grams, uniquely recovering Espinosa's table including 13=q, 20=x, and clear ñ (-2.2700 vs runner-up -2.4914).",
    "result": "worked"
   },
-  {"date": "2026-12-29", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 685 tokens, 29 types, es-modern order 4: reading -2.473 per letter; random keys -7.359 (z 9.1); key annealed onto shuffled ciphertext best -4.213 (mean -4.331, z 22.8); annealer on the real text -2.473. Verdict: pass.", "result": "worked"}
+  {"date": "2026-12-29", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 685 tokens, 29 types, es-modern order 4: reading -2.473 per letter; random keys -7.359 (z 9.1); key annealed onto shuffled ciphertext best -4.213 (mean -4.331, z 22.8); annealer on the real text -2.473. Verdict: pass.", "result": "worked"},
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {"validation": {"date": "2026-12-29", "model": "es-modern", "file": "validation.tsv", "tokens": 685, "types": 29, "tokens_per_type": 23.62, "score": -2.473, "nulls": {"random keys": {"n": 200, "mean": -7.359, "sd": 0.539, "max": -6.035, "z": 9.1, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -4.331, "sd": 0.082, "max": -4.213, "z": 22.8, "p": 0.1429}}, "power": -2.473, "verdict": "pass", "notes": "claimed per-occurrence score -2.473; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -2.473"}, 
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
   "first_break": false,
   "method": "read with known key",
@@ -361,7 +362,7 @@
     "reading": "reading_1001.md",
     "translation": "translation_1001.md",
     "language": "es",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.921,
     "cipher_words": 38,
     "holes": 3,

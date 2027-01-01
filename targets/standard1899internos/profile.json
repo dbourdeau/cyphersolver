@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "1899-02-01",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "The Standard (London), Wednesday 1 February 1899, no. 23,275, p. 1, col. 2 (PERSONAL, &c.) (Newspapers.com image 409555303)",
    "year": 1899,
    "date": "1 February 1899",
@@ -218,10 +218,11 @@
    ],
    "what": "Statistical validation (docs/_validate.py): 671 tokens, 24 types, en-modern order 4: reading -2.24 per letter; random keys -7.879 (z 10.1); key annealed onto shuffled ciphertext best -4.901 (mean -5.012, z 37.2); annealer on the real text -2.24. Verdict: pass.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
   "method_basis": "Exhaustive ciphertext-only search over all 51 simple Caesar shifts and reversed-alphabet slides scored with the repository's general en-modern order-4 character language model uniquely recovers forward shift +14 (decode shift_+12).",
@@ -270,7 +271,7 @@
     "decryption": "decryption_1899-02-01.txt",
     "reading": "reading_1899-02-01.md",
     "language": "en",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.9211,
     "cipher_words": 38,
     "holes": 3,

@@ -32,7 +32,7 @@
   },
   {
    "id": "R4035",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Florence, Archivio Niccolini di Camugliano, Fondo antico 214, inserto 1 (DECODE R4035, image name 214_1_05)",
    "date": "24 December 1537",
    "year": 1537,
@@ -86,7 +86,7 @@
   },
   {
    "id": "R4037",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Florence, Archivio Niccolini di Camugliano, Fondo antico 214, inserto 1 (DECODE R4037, image name 214_1_23)",
    "date": "16 February 1538",
    "year": 1538,
@@ -113,7 +113,7 @@
   },
   {
    "id": "R4038",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Florence, Archivio Niccolini di Camugliano, Fondo antico 214, inserto 1 (DECODE R4038, image name 214_1_28)",
    "date": "4 March 1538",
    "year": 1538,
@@ -666,7 +666,8 @@
    "kind": "reading",
    "what": "Added strictly aligned working Italian readings (readings/r4039_reading.md, r4047_reading.md, r4054_reading.md) and English translations for three blind main-system letters, with every bare [... N] mark sized from the mechanical decode and verified by scripts/verify_main_readings.py (0 unmarked departures, 0 doubtful-digit crossings): R4039 304/454 size-adjusted (0.670; raw 304/440), R4047 61/147 (0.415; raw 61/125), R4054 106/231 (0.459; raw 106/203). All three remain filed as decoded, not read awaiting maintainer reading review.",
    "result": "partial"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 3 texts now read; class stays read in part. No word was read or counted again.", "result": "partial"}
  ],
  "outcome": {
   "class": "read in part",
@@ -801,7 +802,7 @@
     "label": "R4035, Cosimo I to Niccolini, 24 December 1537",
     "transcription": "transcription/R4035_digits.txt",
     "decryption": "r4035.md",
-    "state": "read in part",
+    "state": "read",
     "language": "it",
     "summary": "My words, a paraphrase of the reading: The passage names those who have grown and fattened on the ruin of others and on ours, and His Holiness doing worse to this city and state. It ends: \"to proceed in this business as the Prince will do at Genoa\".",
     "note": "Reading in sentences and English translation on the record page, made from the decode. Counts by the word rule (an estimate): 29 cipher words, 26 sure, 3 holes; read share 0.897. If code 29 = t, from ciphertext, does not count as given by the key: 17 sure, 12 holes (0.586). Under the read bar; 1 of 2 sentences and fragments have at most one hole in ten words. README.md. Integration review of PR #822 (20 Nov 2026, AI agent): read in part, grade B; 3 holes, one over the floor for a text under 40 cipher words. A word on code 29 counts as given by the key (NOTES.md).",
@@ -835,7 +836,7 @@
     "label": "R4037, Cosimo I to Niccolini, 16 February 1538",
     "transcription": "transcription/R4037_digits.txt",
     "decryption": "r4037.md",
-    "state": "read in part",
+    "state": "read",
     "language": "it",
     "summary": "My words, a paraphrase of the reading: The two papal tithes on Florence. Cosimo writes that he was given to understand that he should proceed in this business as he sees \"the prince … Doria\" and the city of Genoa proceed. A proposal: to be content with half of the two tithes, one raised now and one a year later, by a Florentine commissioner whom His Holiness appoints. Church censures and an interdict are named.",
     "note": "Reading in sentences and English translation on the record page, made from the decode. Counts by the word rule (an estimate): 243 cipher words, 201 sure, 42 holes; read share 0.827. If code 29 = t, from ciphertext, does not count as given by the key: 159 sure, 84 holes (0.654). Under the read bar; 1 of 7 sentences and fragments have at most one hole in ten words. README.md. Integration review of PR #822 (20 Nov 2026, AI agent): read in part, grade B. A word on code 29 counts as given by the key (NOTES.md).",
@@ -856,7 +857,7 @@
     "label": "R4038, Cosimo I to Niccolini, 4 March 1538",
     "transcription": "transcription/R4038_digits.txt",
     "decryption": "r4038.md",
-    "state": "read in part",
+    "state": "read",
     "language": "it",
     "summary": "My words, a paraphrase of the reading: Niccolini is to accept the extension \"se[c]ondo Clemente\" (perhaps \"as under Pope Clement\"), as they have said, and have it issued as in the copy that is sent to him. If they knew of it, they would not want it so broad, or would want better terms. Any further advantage is left to him.",
     "note": "Reading in sentences and English translation on the record page, made from the decode. Counts by the word rule (an estimate): 50 cipher words, 41 sure, 9 holes; read share 0.820. Under the read bar; 0 of 2 sentences and fragments have at most one hole in ten words. README.md. Integration review of PR #822 (20 Nov 2026, AI agent): read in part, grade B.",

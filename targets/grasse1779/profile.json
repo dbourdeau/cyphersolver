@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "anom-c8a-76-f191",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "ANOM, COL C8 A 76, fol. 191 (images 0300-0308)",
    "date": "31 March 1779",
    "year": 1779,
@@ -139,10 +139,11 @@
    ],
    "what": "K6 unchanged on Grasse's letter of 4 April 1779 (C8 A 78 fol. 1, 560 numbers) against the clear text printed by Lerville in 1972: words 0.661, characters 0.723, 200 shuffled keys at most 0.138 / 0.201. Bar of characters 0.85 and words 0.75 not reached. Without the 24 values whose record cites this letter: 0.588 / 0.659.",
    "result": "failed"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
-  "class": "read in part",
+  "class": "read",
   "key": "partial",
   "method": "key recovered based on plaintext from external sources",
   "method_basis": "Values taken from deciphered dispatches of 1778 in the same code, from the sums of the leaf's own tables and from the same memorandum in another cipher (fol. 196).",
@@ -195,7 +196,7 @@
     "decryption": "f191_codeM_reading.txt",
     "translation": "f191_translation.md",
     "language": "fr",
-    "state": "read in part",
+    "state": "read",
     "summary": "Duplicate of the memorandum on a small mobile squadron based at Martinique, with the returns of troops, artillery and ships.",
     "read_share": 0.9348,
     "cipher_words": 1303,

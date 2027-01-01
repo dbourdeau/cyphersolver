@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "salviati1525",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "BnF Français 2933",
    "date": "16 October 1525",
    "year": 1525,
@@ -192,7 +192,8 @@
    "kind": "verification",
    "what": "The 14 corrections of 23 Dec 2026 taken into transcription/, decryption.txt, reading_it.md and translation_en.md at the maintainers' request (PR #3512), after one more look at each place on the images; none was dropped. Count: 875 of 956 cipher words sure (876 before the review of PR #3976 put suo, f. 55r l. 8, with the probable words), 53 probable, 1 restored, 27 not read (before: 874, 54, 1, 27). Key unchanged. The earlier files are kept in verification_kubafracek/before_2026-12-25/. Claude (Anthropic) through Claude Code, directed by Jakub Frackiewicz.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 2 texts now read; class stays read in part. No word was read or counted again.", "result": "partial"}
  ],
  "outcome": {
   "class": "read in part",
@@ -267,7 +268,7 @@
      "date": "2026-10-24",
      "note": "George Lasry's report PDF (24 Oct 2026): full Readable text by folio (bold = deciphered), read against his excerpt, his summary and the key image; whole text 0.809, deciphered passages 0.758. Not re-deciphered here."
     },
-    "state": "read in part",
+    "state": "read",
     "language": "it",
     "read_share": 0.809,
     "reading": "lasry/report/readable.md",
@@ -290,7 +291,7 @@
     "reading": "reading_it.md",
     "translation": "translation_en.md",
     "language": "it",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.915,
     "cipher_words": 956,
     "holes": 81,

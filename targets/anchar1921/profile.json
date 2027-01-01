@@ -5,7 +5,7 @@
   "documents": [
     {
       "id": "ARAP177",
-      "read": "read in part",
+      "read": "read",
       "shelfmark": "NARA RG 59, 861.00 · M316-042-0952 · CAW-WBH I.301.8.660/1 pp. 44–45",
       "date": "5 May 1921",
       "year": 1921,
@@ -104,7 +104,7 @@
     },
     {
       "id": "N454",
-      "read": "read in part",
+      "read": "read",
       "shelfmark": "NARA RG 59, 861.00 · M316-044-1071",
       "date": "16 August 1921",
       "year": 1921,
@@ -137,7 +137,7 @@
     },
     {
       "id": "N838d",
-      "read": "read in part",
+      "read": "read",
       "shelfmark": "NARA RG 59, 861.00 · M316-044-1067",
       "date": "16 August 1921",
       "year": 1921,
@@ -170,7 +170,7 @@
     },
     {
       "id": "M45-0627_03",
-      "read": "read in part",
+      "read": "read",
       "shelfmark": "NARA RG 59, 861.00 · M316-045-0627",
       "date": "14 September 1921",
       "year": 1921,
@@ -269,7 +269,7 @@
     },
     {
       "id": "N1141",
-      "read": "read in part",
+      "read": "not read",
       "shelfmark": "NARA RG 59, 861.00 · M316-046-1126",
       "date": "17 October 1921",
       "year": 1921,
@@ -302,7 +302,7 @@
     },
     {
       "id": "N1142",
-      "read": "read in part",
+      "read": "read",
       "shelfmark": "NARA RG 59, 861.00 · M316-046-1128",
       "date": "17 October 1921",
       "year": 1921,
@@ -522,7 +522,8 @@
       "kind": "verification",
       "what": "AI-assisted blind verification (Gemini Helium High, orchestrated by Gemini Neon; no human palaeographer check) of the CAW-WBH witness of ARAP177 (I.301.8.660/1, PDF pp. 44–45): 379/382 (99.21%) mutually known digits match witness.txt, 198/205 decoded pairs match; found g47 probably reads 03313 (not 03318; extra ink at the left of the last digit, witness.txt not changed), matching NARA and restoring pair 141 = 32 (и in италии), plus 5 additional ink readings for witness-masked digits (g22 7 -> бо, g27 5 -> \", g05 1, g08 3, g85 1:). Blind order rests on contributor record.",
       "result": "worked"
-    }
+    },
+    {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 5 texts now read, 1 text now decoded, not read; class stays read in part. No word was read or counted again.", "result": "partial"}
   ],
   "outcome": {
     "key": "partial",
@@ -597,7 +598,7 @@
         "cipher_words": 53,
         "holes": 11,
         "read_share": 0.792453,
-        "state": "read in part"
+        "state": "read"
       },
       {
         "doc": "N224d",
@@ -690,7 +691,7 @@
         "cipher_words": 60,
         "holes": 12,
         "read_share": 0.8,
-        "state": "read in part"
+        "state": "read"
       },
       {
         "doc": "N838d",
@@ -720,7 +721,7 @@
         "cipher_words": 78,
         "holes": 13,
         "read_share": 0.833333,
-        "state": "read in part"
+        "state": "read"
       },
       {
         "doc": "M45-0627_03",
@@ -750,7 +751,7 @@
         "cipher_words": 71,
         "holes": 16,
         "read_share": 0.774648,
-        "state": "read in part"
+        "state": "read"
       },
       {
         "doc": "N534d46",
@@ -841,7 +842,7 @@
         "cipher_words": 95,
         "holes": 63,
         "read_share": 0.336842,
-        "state": "read in part"
+        "state": "decoded, not read"
       },
       {
         "doc": "N1142",
@@ -871,7 +872,7 @@
         "cipher_words": 92,
         "holes": 20,
         "read_share": 0.782609,
-        "state": "read in part"
+        "state": "read"
       },
       {
         "doc": "M43-0438_02",

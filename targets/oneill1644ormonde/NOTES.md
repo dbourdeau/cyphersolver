@@ -2,6 +2,8 @@
 
 Status: no write-up. 175 of 200 cipher words come whole from the key (87.5%). The letter was printed with a decipherment in 1879. This folder adds three words the edition leaves in numbers, and lists the slips.
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 Contributed by warrofua (issue #4125; CC BY 4.0 as stated there).
 
 ## What it is

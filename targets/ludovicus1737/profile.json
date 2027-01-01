@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "Codex 508",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "University of Pennsylvania, Kislak Center, Ms. Codex 508, cipher words on ff. 1r-10r, 14r, 16r, 18r-v, 53v, 54v-59r and 75r",
    "date": "1737",
    "year": 1737,
@@ -126,10 +126,11 @@
    ],
    "what": "Statistical validation (docs/_validate.py): 1891 tokens, 34 types, de-1740s order 4: reading -2.676 per letter; random keys -5.854 (z 5.4); key annealed onto shuffled ciphertext best -3.701 (mean -3.745, z 35.5); annealer on the real text -3.397. Verdict: pass.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
   "method_basis": "No key in the volume. The way in was the word pattern of a heading; the English copy of one recipe was found after the reading.",
@@ -161,7 +162,7 @@
    {
     "doc": "Codex 508",
     "label": "A pocket book of alchemy, 1737: the cipher words with their sentences",
-    "state": "read in part",
+    "state": "read",
     "language": "de",
     "transcription": "transcription.txt",
     "decryption": "decryption.txt",

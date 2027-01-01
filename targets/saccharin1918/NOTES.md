@@ -2,6 +2,8 @@
 
 Status: read in part, open avenues. 99 of 119 cipher words sure (83.2%); 19 probable, 1 not read. The key is not ours: it is written on the board.
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 ## The document
 
 Forum Polizeigeschichte Sachsen, Dresden, inv. 8-9: a one-page letter pasted on a teaching board of the former Dresden Kriminalmuseum (1894-1945). The board says "Ein in Geheimschrift geschriebener Brief eines Süßstoffschmugglers" and gives the key. The museum notes that the decipherment is missing. Credit: Forum Polizeigeschichte Sachsen, inv. 8-9, https://sachsen.museum-digital.de/object/10501 (record and image; rights: "RR-F", rights reserved, free access; no image is in this folder).

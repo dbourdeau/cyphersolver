@@ -77,7 +77,7 @@
     },
     {
       "id": "1682-12-06-p301",
-      "read": "read in part",
+      "read": "read",
       "shelfmark": "Riksarkivet, Diplomatica Polonica, SE/RA/2115/I/19/100 (R0003594), images 301 right (19 cipher lines), 302 left (10), 302 right (25), 303 left (19) and 304 left (26): the five other pages with cipher of the despatch of Kraków, 6 December 1682, dated on image 305 left; catalogue 1772",
       "date": "1682-12-06",
       "year": 1682,
@@ -617,7 +617,7 @@
     },
     {
       "id": "1683-03-05-p327",
-      "read": "read in part",
+      "read": "read",
       "shelfmark": "Riksarkivet, Diplomatica Polonica, SE/RA/2115/I/19/100 (R0003594), images 326 left (23 cipher lines), 327 left (10) and 327 right (2): the first and third of the three pages with cipher in the despatch of Warsaw, 5 March 1683, and two short lines on its last page; catalogue 1772",
       "date": "1683-03-05",
       "year": 1683,
@@ -830,7 +830,7 @@
     },
     {
       "id": "1697-storren-D2",
-      "read": "read in part",
+      "read": "read",
       "shelfmark": "Riksarkivet, Diplomatica Polonica, SE/RA/2115/I/21/107 (R0003658), image 00037R (dated 00038L)",
       "date": "8 / 18 June 1697",
       "year": 1697,
@@ -932,7 +932,7 @@
     },
     {
       "id": "1697-storren-D5",
-      "read": "read in part",
+      "read": "read",
       "shelfmark": "Riksarkivet, Diplomatica Polonica, SE/RA/2115/I/21/107 (R0003658), images 00101R-00102L",
       "date": "24 August / 3 September 1697",
       "year": 1697,
@@ -1406,7 +1406,8 @@
       "kind": "reading",
       "what": "Added six enciphered 1697 Warsaw dispatches of Resident J. H. von Storren (R0003658, May-Oct 1697) decoded with parent key.tsv + key_corrections.tsv via storren1697/verify_storren1697.py (556 groups, 0 unmapped; 109/125 cipher words = 87.2% overall; D4 read, D3 & D6 read via short-text floor, D1/D2/D5 read in part). Corrected all six double dates, 30R clear text ('Ew. Königl. Maytt.'), 102L ('deß 8', '351'), and gloss notes ('gemelte drey', 'zur neuen').",
       "result": "worked"
-    }
+    },
+    {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 4 texts now read; class stays read in part. No word was read or counted again.", "result": "partial"}
   ],
   "outcome": {
     "class": "read in part",
@@ -1681,7 +1682,7 @@
           "note": "Read the German as sentences against the decryption and the English. Image 302 right construes without a gap (Zierowski's letter: no ambassador, so as not to alarm the French and Brandenburg). The four pages at the binding construe with many marked holes, most of them filled from the clerk's line. Counts replayed: 307 of 373. About twelve of the 25 lines of image 302 right compared with the Riksarkivet scan; no difference found."
         },
         "language": "de",
-        "state": "read in part",
+        "state": "read",
         "summary": "The first half of the despatch. The Imperial resident Zierowski presses for a secret alliance of the Emperor, Sweden and Poland. In a letter of 24 November from Lemberg, which Dörffler copies, he wants no Swedish ambassador sent, because it would alarm the French and Brandenburg: conclude in secret first, solemnities later. Dörffler believes the many reports of such an alliance are spread on purpose from the court and from Danzig, and names two of the King's closest ministers as having exaggerated the Swedish war preparations against Moscow.",
         "read_share": 0.823,
         "cipher_words": 373,
@@ -2012,7 +2013,7 @@
           "note": "Read the German as sentences against the decryption and the English: it construes (the Königsberg mail, the Treasurer's letter in cipher, the Brandenburgers' complaint), with holes marked at the binding. Counts replayed: 193 of 224. All ten lines of image 327 left compared with the Riksarkivet scan; no difference found."
         },
         "language": "de",
-        "state": "read in part",
+        "state": "read",
         "summary": "How the affair of the burned cipher began. The King had the Königsberg mail searched and found a letter to France by the Crown Treasurer Morstin, mostly in cipher; the Treasurer read it aloud until he came to the cipher, then said he could not go on and would send home for the key. The last page has the answer given to the Brandenburg ambassador, the Brandenburgers' complaint about the searching of their mail, and the Voivode of Posen as head of their faction.",
         "read_share": 0.862,
         "cipher_words": 224,
@@ -2131,7 +2132,7 @@
         "reading": "storren1697/reading_1697.md",
         "translation": "storren1697/translation_1697.md",
         "language": "de",
-        "state": "read in part",
+        "state": "read",
         "cipher_words": 21,
         "holes": 5,
         "read_share": 0.7619,
@@ -2177,7 +2178,7 @@
         "reading": "storren1697/reading_1697.md",
         "translation": "storren1697/translation_1697.md",
         "language": "de",
-        "state": "read in part",
+        "state": "read",
         "cipher_words": 37,
         "holes": 5,
         "read_share": 0.8649,

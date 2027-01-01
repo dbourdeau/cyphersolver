@@ -2,6 +2,8 @@
 
 Status: read in part
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 Serristori, Cosimo I's envoy at the court of Charles V, reports in cipher that he told Granvelle that Cosimo had heard, through a man of the papal nuncio and from elsewhere, that the Emperor had resolved to spare the life of a person written as the barred group 49. Granvelle flew into a rage and began to say that the nuncio's man and the others were lying (*mentiuano*) that [64] had taken any decision. The last cipher passage, on the verso, says Serristori will not fail to remind the Emperor, in the city's name, of "the matters of the wife and of the fortresses" and of the matter of Fatio. The barred 49 is probably Filippo Strozzi, the exiles' leader captured at Montemurlo in August 1537, but this is not proven.
 
 The figure key comes from outside the letter. Francesco Caglioti (2012, note 165) prints seven figure strings with their Italian from Serristori's dispatch of 16 October 1537 and its copy. Six of them fit one table and only one: the figures 0, 1 and 2 stand alone and every other leading figure takes a second figure, giving 16 letters. That table alone turns long runs of both pages into Italian, for example *s'era resoluta di saluare la uita a* [49]. Seven more values were added from repeated contexts on the recto, and three single-context values are marked as tentative.

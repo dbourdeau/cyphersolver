@@ -4,6 +4,8 @@ Status: read. Key recovered and the five letters deciphered by Angus Robinson (G
 16 Oct 2026), from cribs on an adjacent deciphered leaf plus simulated annealing and manual correction; checked
 here 18 Oct 2026. Outcome method: key recovered based on adjacent plaintext (contributed).
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 His files, kept verbatim and not edited here: `SOLUTION.txt` (summary), `KEY.svg` (the sign shapes) and
 `KEY_AND_DECRYPTION.txt` (the key and every transcribed position with its output, by manuscript row). His
 walkthrough, with continuous French readings and English translations:

@@ -2,6 +2,8 @@
 
 Status: read in part, open avenues (`L42` read: 42/43 = 97.7% strictly unbracketed cipher words, 132/132 tokens = 100.0%; German dispatches read in part: 515/609 = 84.6% strictly unbracketed cipher words — `L41` 196/212 = 92.5%, `L43` 32/47 = 68.1%, `L44` 102/146 = 69.9%, `L46` 185/204 = 90.7% — with all five contemporary archival clear copies in `A0073642` collated; combined 557/652 = 85.4% strictly unbracketed cipher words, 2,194/2,208 = 99.4% intact numeric cipher tokens decoded mechanically)
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 ## Document and archival source
 
 - **Archive:** Stockholm, Riksarkivet, *Kungliga arkiv, Skrivelser till Ulrika Eleonora d.y. i kvart*, `SE/RA/710003/02/007/d/2/K 238` (`A0073642`, *Hessen-Kassel, Karl, 1714–1720*), Public Domain Mark 1.0 (`https://lbiiif.riksarkivet.se/arkis!A0073642/manifest`, 198 images).

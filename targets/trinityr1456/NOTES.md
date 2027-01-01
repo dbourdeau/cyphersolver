@@ -3,6 +3,8 @@
 Status: read in part, open avenues. 93 of 100 cipher words (93%) by the key alone.
 Key state: recovered, 20 letters (k, y and z do not occur).
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 [Signs, word by word](signs.tsv) · [key](key.tsv) · [script](decode.py) · [key output](decryption.txt) · [all notes as posted](contributor_reading.md) · [reading and English](reading.md)
 
 Key and words contributed by Joshua Farrow with Claude, the word-by-word copy of the signs with Gemini (issue #4233, CC BY 4.0). No person has checked the reading.

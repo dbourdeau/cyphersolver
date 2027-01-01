@@ -2,6 +2,8 @@
 
 Status: in progress, partial decipherment. The open-avenues tier is not claimed: its print step is unfinished. Written up 26 Dec 2026 (docs/grassebouille1779.html). Fol. 196, Bouillé's code, text and tables: 1,156 of 1,223 words written in cipher are sure (94.5%); 12 probable, 43 restored, 12 unresolved. Under the 95% read bar. The print search is not finished (see Escalation). The first count, of 28 Oct 2026 (1,252 of 1,266, 98.9%), took probable and restored words as read.
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 Fol. 191, the same memorandum in another cipher (the "cipher of 1777"), is a separate entry since 26 Dec 2026: targets/grasse1779 (one key, one entry; Lasry, 14 Oct 2026).
 
 Contributed by Brice Dudout (Europe chiffrée), 28 Oct 2026. Not in the catalogue. The contributor's French write-up is at https://bdudout.github.io/europe-chiffree/en/documents.html#grasse-bouille-1779.

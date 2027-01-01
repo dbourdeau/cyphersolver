@@ -73,7 +73,7 @@
   },
   {
    "id": "catalogue_5518",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Stockholm, Riksarkivet, Kollegiers m.fl., landshövdingars, hovrätters och konsistoriers skrivelser till Kungl. Maj:t, Skåne, Halland och Blekinge, SE/RA/1134/12/1/9 (image series R0003391), images 00015R-00016L (doublet; cipher on 16L)",
    "date": "1678-07-13",
    "year": 1678,
@@ -479,7 +479,8 @@
    ],
    "what": "Recount of the letters of 8 and 10 July 1678 after Daniel Bourdeau's decision in PR #4889: a word that the chancery wrote over the cipher counts as read. 40 of 40 (37 by the key alone) and 39 of 41 (35). No key value, transcription or reading changed; no image opened.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
   "validation": {
@@ -512,7 +513,7 @@
    "verdict": "pass",
    "notes": "claimed per-occurrence score -2.35; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -2.743"
   },
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
   "method": "read after matching with key from external sources",
   "method_basis": "Viktor Kvant matched the three bare letters to Carl Bonde's Paris number table of 1674-1676 under a shift of 13, 12 or 11 row by row (checked here against Malcolm McBratney's independent Bonde key: 101 of 116 values agree), confirmed the shifts on the chancery's interlinear decipherments of two later Sperling dispatches in the volume (00019L, 00020R), and applied the shifted table to the letters.",
@@ -650,7 +651,7 @@
     "reading": "reading_5518.txt",
     "translation": "translation_5518.txt",
     "language": "sv",
-    "state": "read in part",
+    "state": "read",
     "clear_markup": "⟨⟩",
     "read_share": 0.932,
     "floor_used": false,

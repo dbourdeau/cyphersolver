@@ -3,6 +3,8 @@
 Status: read (George Lasry's estimate: "more than 95 % of the text reads"); key recovered from ciphertext-only by
 George Lasry with CTTS and Claude, 15-17 Oct 2026. Contributed; this project filed it and checked the record history.
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 Split on 18 Oct 2026 from `targets/siena1421/` (catalogue 336, the bundle) under the one-key rule. George Lasry's
 consolidated report of 17 Oct 2026 groups the fascicle by key; no. 12 is the only piece under its heading ("B. A
 Neapolitan court cipher of 1413"), so it is its own entry. Nos. 20 and 23 of the same spring (Ladislaus's campaign

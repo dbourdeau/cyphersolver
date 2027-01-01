@@ -2,6 +2,8 @@
 
 Status: read in part (17 Dec 2026). New target from issue #2526; written up 17 Dec 2026 (docs/polyak80263.html; claims review owed). The open-avenues tier of the intake was closed by the full-resolution image pass of the write-up (below): every remaining hole is a slip on the sheet itself.
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 ## Source
 
 Slovenský národný archív, Bratislava, Ministerstvo zahraničných vecí, box 42; Polyák (Slovak Foreign Ministry, Bratislava) to the Slovak missions abroad, typewritten five-letter groups under a numerical heading. Scans are the HCPortal photographs of the Slovak National Archives (not copied here; page and photograph links below).

@@ -2,6 +2,8 @@
 
 Status: finished (27 Dec 2026): read in part, every gap needs the wall or a photograph.
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 Monastery of Apa Apollo at Bawit, Middle Egypt; chapel XVII, east wall; painted in red; undated. Printed by Jean Clédat, *Le monastère et la nécropole de Baouît*, MIFAO 12 (1904), p. 85, no. XIII
 ([Internet Archive](https://archive.org/details/MIFAO12et13), leaf n49), with the words "Tracé en rouge" and no other remark: he does not say that it is a cipher and gives no decipherment. In his second volume
 (MIFAO 39, 1916, p. 35, no. XXXVII) he calls another text a "cryptogramme" and transcribes it.

@@ -2,6 +2,8 @@
 
 Status: read in part (96 of 99 bare cipher words read, 97.0% combined — Letter 1 66/67 = 98.5% read, Letter 2 30/32 = 93.8% read in part; 720 of 720 bare tokens decoded; all 3 holes are confirmed scribal slips; `docs/_validate.py` `verdict: pass`, `la-letters`, `z = 11.3` vs random keys, `z = 24.6` vs shuffled refit).
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 Contributed by Viktor Kvant (GitHub `Precatio`, with AI agents; Zenodo `10.5281/zenodo.25375076`, CC BY 4.0). Not in the catalogue or leads; no DECODE record.
 
 ## Documents

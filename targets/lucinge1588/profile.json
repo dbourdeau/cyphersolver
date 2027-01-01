@@ -165,7 +165,8 @@
    "kind": "verification",
    "what": "Letter of Paris, 22 June 1588 (ff. 126r-130r): its first four pages, ff. 126r-127v, transcribed a second time from the BnF images before the first transcription was opened (126r on 23 Dec, the others on 25 Dec). Agreement 0.989 (126r), 0.895 (126v), 0.924 (127r) and 0.911 (127v); most differences fall in eight classes where the first copy names one shape for two; these are renamed in the v2 files (a blind check of 48 places went 46 for the blind copy, the 2 others in the class S1|0, which is therefore not renamed on 127v). On 127v the other 188 differences were judged on line crops: 81 for the blind copy, 68 for the first, 39 open (settled_127v.tsv); on 126v and 127r 256 differences are still open and marked '?'. Divided into words with George Lasry's key unchanged: 2,480 cipher words, 2,141 sure, 258 probable (including every word with an unsettled sign), 36 unread, 45 code numbers; English translation added. The letter reports Lucinge's talks with the Archbishop of Lyon, copies the answer of {42} (the Duke of Guise?) to the Duke's articles for a secret union and a note to the archbishop, and gives news of the fall of {47} (the Duke of Epernon, by the context of f. 127v). Shuffled-key control: true key 0.431 (126r-127r) and 0.406 (127v), at most 0.019 with 200 shuffled keys. ff. 128r-130r not done. By Claude (Anthropic) through Claude Code, directed by Jakub Frackiewicz (KubaFracek).",
    "result": "partial"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 3 texts now read; class stays read in part. No word was read or counted again.", "result": "partial"}
  ],
  "outcome": {
   "class": "read in part",
@@ -222,7 +223,7 @@
     "translation": "lasry/report/translation_excerpt.md",
     "language": "fr",
     "read_share": 0.923,
-    "state": "read in part",
+    "state": "read",
     "note": "George Lasry's report PDF (24 Oct 2026), extracted to lasry/report/ (lasry_pdf_extract.py): his full Readable text by folio is the reading; he gives a translation of the excerpt only (lasry/report/translation_excerpt.md), no full translation. Report status: 7/30 pages transcribed; 1 more in part; 7/30 pages deciphered; 1 more in part. Measured 24 Oct 2026: whole text 0.923 (v10_relabel.measure, 3889 words); deciphered passages alone 0.93 (3538 words, 241 unread groups, 24 doubtful words; a bare ? counted as unread). State: read in part.",
     "reading_review": {
      "grade": "B",
@@ -270,7 +271,7 @@
     "reading": "verification_kubafracek/reading_139r-139v.txt",
     "translation": "verification_kubafracek/translation_139r-139v_en.md",
     "language": "fr",
-    "state": "read in part",
+    "state": "read",
     "cipher_words": 546,
     "holes": 71,
     "read_share": 0.87,
@@ -292,7 +293,7 @@
     "reading": "verification_kubafracek/reading_126r-127r.txt",
     "translation": "verification_kubafracek/translation_126r-127r_en.md",
     "language": "fr",
-    "state": "read in part",
+    "state": "read",
     "cipher_words": 2480,
     "holes": 339,
     "read_share": 0.863,

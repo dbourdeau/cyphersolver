@@ -3,6 +3,8 @@
 Status: read in part. The telegram of 29 January (catalogue 11831) has its clear draft in the same file. Seven more telegrams of the same key had no reading: 246 of 272 words are read (90.4%); a word with a supplied letter counts as a hole.
 Key state: recovered, one table of ten rows ([table.tsv](table.tsv)).
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 ## The seven telegrams of issue #3651
 
 Archivo Plutarco Elías Calles, file "Elías, Arturo M. (1926-1927)", scans at El Colegio de México: [CFCE_2141](https://repositorio.colmex.mx/concern/archival_documents/ht24wp618), [CFCE_2142](https://repositorio.colmex.mx/concern/archival_documents/m613n2563), [CFCE_2143](https://repositorio.colmex.mx/concern/archival_documents/vx021j773). The file name gives the number of the scan file and the PDF page.

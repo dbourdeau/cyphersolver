@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "letter",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Madrid, Biblioteca Nacional de España, Mss/2364, ff. 68r-69r",
    "date": "4 June 1632 (the day is retouched)",
    "year": 1632,
@@ -122,10 +122,11 @@
    "what": "Maintainers' review: the key gives the contributor's output on all 52 lines; repository model es-golden-age-nospace: -2.40 per letter on the 24 lines, best of 500 shuffled tables -4.91.",
    "result": "worked"
   },
-  {"date": "2026-12-26", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 1151 tokens, 28 types, es-golden-age-nospace order 4: reading -2.102 per letter; random keys -5.83 (z 6.6); key annealed onto shuffled ciphertext best -3.325 (mean -3.36, z 34.1); annealer on the real text -2.1. Verdict: pass.", "result": "worked"}
+  {"date": "2026-12-26", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 1151 tokens, 28 types, es-golden-age-nospace order 4: reading -2.102 per letter; random keys -5.83 (z 6.6); key annealed onto shuffled ciphertext best -3.325 (mean -3.36, z 34.1); annealer on the real text -2.1. Verdict: pass.", "result": "worked"},
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {"validation": {"date": "2026-12-26", "model": "es-golden-age-nospace", "file": "validation.tsv", "tokens": 1151, "types": 28, "tokens_per_type": 41.11, "score": -2.102, "nulls": {"random keys": {"n": 200, "mean": -5.83, "sd": 0.566, "max": -4.279, "z": 6.6, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -3.36, "sd": 0.037, "max": -3.325, "z": 34.1, "p": 0.1429}}, "power": -2.1, "verdict": "pass", "notes": "claimed per-occurrence score -2.102; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -2.1"}, 
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
   "method_basis": "Solved from 28 of the 52 lines through short repeated words, then tried on the other 24 lines.",
@@ -176,7 +177,7 @@
     "reading": "reading.md",
     "translation": "translation.md",
     "language": "es",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.904,
     "cipher_words": 280,
     "holes": 27,

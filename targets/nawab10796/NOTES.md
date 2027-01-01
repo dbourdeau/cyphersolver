@@ -4,6 +4,8 @@ Status: read in part, open avenues. Telegram no. 338 of 9 June 1918 (document b)
 catalogue 10796). Both were sent by Hussein Kuli Khan Nawab, Persian minister in Berlin, and passed through the
 German Foreign Office, which kept copies (PAAA, RZ 201). Readings in `reading_a.md` and `reading_b.md`.
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 ## What they say
 
 **1916 (a).** Hussein Kuli Khan writes, by way of the Persian legation in Bucharest, to correct reports about Germany

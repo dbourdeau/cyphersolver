@@ -5,7 +5,7 @@
   "documents": [
     {
       "id": "caw-660-3-p49-cat9022",
-      "read": "read in part",
+      "read": "read",
       "shelfmark": "Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), I.301.8.660 part 3, PDF p. 49",
       "date": "1921-07-12",
       "year": 1921,
@@ -121,10 +121,11 @@
       "technique": [
         "statistical test"
       ]
-    }
+    },
+    {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
   ],
   "outcome": {
-    "class": "read in part",
+    "class": "read",
     "key": "not applicable",
     "method": "read with known key",
     "method_basis": "Uses Craig Vander Galien's frozen targets/swet1921/key.tsv substitution table unchanged together with 27-column SWET Order 034 permutation [12, 7, 4, 10, 2, 26, 1, 16, 21, 3, 11, 14, 17, 22, 19, 23, 25, 24, 5, 15, 6, 9, 18, 8, 13, 20, 0]; 109 of 121 cipher words are exact (90.08%, 480/499 scored pairs exact = 96.2%, 0.0% unmarked differences).",
@@ -200,7 +201,7 @@
         "reading": "reading.md",
         "translation": "translation.md",
         "language": "ru",
-        "state": "read in part",
+        "state": "read",
         "reading_review": {"grade": "B", "by": "PR review of #3102 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-24", "note": "Connected Russian in two messages to Lezhava and Krasin on Daimler engines and flax; small repairs in names and endings. 109 of 121 words exact, the rest repaired in brackets."},
         "read_share": 0.900826,
         "cipher_words": 121,

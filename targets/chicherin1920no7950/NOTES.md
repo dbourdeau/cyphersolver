@@ -2,6 +2,8 @@
 
 Status: in progress. Read in part: 61 of 76 words (80.3%) stand whole in the preferred layout, 52 (68.4%) in every near-tied layout.
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 Georgy Chicherin’s provisional reading tells Viktor Kopp that three cipher telegrams sent to Nauen for Leandrov, Berlin, were intended for onward transmission to Belgrade. Chicherin says a telegram in the clear is being sent to cover the matter. Roza Mavrikievna Radek asks to have a relative sent to Moscow urgently. The ending reports trouble with one cipher telegram and successful deciphering of another. [Literal projection](decryption.txt) · [Russian reading](reading-ru.md) · [English translation](translation.md)
 
 ## Witness and transcription doubts

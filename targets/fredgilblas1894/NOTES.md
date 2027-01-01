@@ -3,6 +3,8 @@
 Status: **read in part**
 Key state: recovered
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 Not in the catalogue. Gil Blas (Paris), personal column, BnF JOD-209. No image is kept here.
 
 - 24 February 1894, p. 4, [bpt6k7522295z](https://gallica.bnf.fr/ark:/12148/bpt6k7522295z/f4.item): 17 of 22 cipher words, read in part

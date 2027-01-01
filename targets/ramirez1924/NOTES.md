@@ -2,6 +2,8 @@
 
 Status: read in part: 16 of 19 cipher words (84.2%) come straight from the key.
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 FAPECFT, Archivo Plutarco Elías Calles, El Colegio de México, [folder 0020_0810](https://repositorio.colmex.mx/concern/archival_documents/8w32r9319?locale=es) and [folder 0020_1739](https://repositorio.colmex.mx/concern/archival_documents/cf95jg201?locale=es). The government radio station at Torreón (F. L. Pineda) took down radio messages of the de la Huerta rebels and sent copies to Calles.
 
 | text | date | from and to | place | cipher words read |

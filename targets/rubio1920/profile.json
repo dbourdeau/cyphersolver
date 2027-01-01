@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "t1",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.5/134, PDF p. 53-55",
    "date": "17 or 18 April 1920 (received stamp 17 April)",
    "year": 1920,
@@ -110,10 +110,11 @@
    "kind": "verification",
    "what": "Review by an AI agent for the maintainers: the key was run over the transcription by a separate script; the numbers were compared with issue #4683 and, where the two differ, with the scan (PDF pp. 53-55).",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
   "first_break": true,
@@ -172,7 +173,7 @@
     "reading": "reading.md",
     "translation": "translation.md",
     "language": "es",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.9028,
     "cipher_words": 72,
     "holes": 7,

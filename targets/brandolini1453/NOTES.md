@@ -3,6 +3,8 @@
 Status: read in part, open avenues. Eight of the ten letters are read; R5504 (92.8%) and R5502 (94.7%) are read in part. Page: `docs/brandolini1453.html`.
 Key state: recovered from ciphertext-only (nine letters, 8 Dec 2026), then confirmed by the key sheet of the time (31 Dec 2026). R5422 was read with that sheet.
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 Catalogue 2630 (family C of 1311). R5422 was in catalogue 2405 until 31 Dec 2026: same key, so it belongs here.
 The texts of record are the transcriptions, readings and translations of Mikael Hammarlind (issues #5622-#5668, 31 Dec 2026, CC BY 4.0).
 

@@ -1,5 +1,7 @@
 # Jerome de Montholon to the Duke of Nevers, Tours, October-November 1589 (BnF Francais 4715, nos. 27, 58, 60)
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 ## Summary
 
 This folder covers the three bare, unglossed cipher dispatches written from Tours in late October and November 1589 by Jerome de Montholon, sieur de Perousseaux, to Louis de Gonzague, duc de Nevers, preserved in **BnF Francais 4715** (Gallica `ark:/12148/btv1b52509819x`):

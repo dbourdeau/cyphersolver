@@ -2,6 +2,8 @@
 
 Status: read in part (round 25 of 8 Dec 2026, after the check on the facsimile: two letters in one key. The Naples letter of 17 Feb 1778, pp. 585-587, 282 of 294 cipher words read, 0.959, its middle also deciphered on the wrapper of the time; the leaf p. 588 is a separate letter written at Turin, 94 of 99 cipher words, 0.949, five single codes open. Together 376 of 393, 0.957. Every gap without key material. Written up: docs/borch1778.html.)
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 ## Summary and Provenance Separation
 This 4-page French numerical cipher letter (`Lviv, Vasyl Stefanyk National Scientific Library of Ukraine, fond 13, rkps 90, fols. 317-320v`, Ossolineum DE-22283, facsimile `pp. 585-590`) contains two separated provenance layers:
 1. **Wrapper-deciphered section (`p. 585 L14-L18`, `p. 586`, `p. 587`):** Deciphered by the contemporary recipient on the inside of the torn address wrapper (`fol. 320r`, `p. 589`), cited by Jarosław Kurkowski (*Analecta* R. XXX: 2021, z. 2, p. 260 n. 170). Credited as `read from existing decipherment` (`494/495 = 99.80%` aligned).

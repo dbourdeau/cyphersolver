@@ -2,6 +2,8 @@
 
 Status: read in part (29 Dec 2026). Six connected notices, 156 cipher words, 690 cipher letters (23 distinct letters). From the native scans alone, 144 of 156 cipher words (92.3%) and 679 of 690 units (98.4%; 677/691 positional letters = 98.0%) decode verbatim under the recovered Caesar +3 shift; three of the six notices individually meet the read bar (14 February 17/18 = 94.4% under the short-text floor, 5 March 36/37 = 97.3%, and 5 April 27/27 = 100.0%), while all 12 remaining holes are single-character compositor or author slips (including three drop-cap `J` for `I` substitutions in `JORUD` for `IORUD` = *FLORA*). Key state: recovered from the ciphertext alone. No earlier reading was found; we welcome corrections if an earlier reading is known.
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 ## The notices
 
 | Issue | Place | Type | Cipher words | Exact from scan alone | Holes | State | Read before us |

@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "11036",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Mazzini, Scritti, Edizione Nazionale LXXXIX, letter VMMMMXCVIII, pp. 21-22; autograph in the Ginori-Conti collection, Florence (edition note)",
    "date": "[Genoa], 25 February 1870",
    "year": 1870,
@@ -134,10 +134,11 @@
    ],
    "what": "Maintainers' review: the key text compared with the page image, all 111 numbers with the images of pp. 21-22, and the key applied: 109 of 111 numbers give the letter of the reading. Of the 55 positions 52 agree; best of 5,000 keys with the letters of each line shuffled: 14.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
   "method_basis": "55 positions of the key were rebuilt from the numbers and the clear sentences around them; the printed page was found afterwards and confirmed 52 of them.",
@@ -190,7 +191,7 @@
     "reading": "reading.md",
     "translation": "translation.md",
     "language": "it",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.76,
     "cipher_words": 25,
     "holes": 6,

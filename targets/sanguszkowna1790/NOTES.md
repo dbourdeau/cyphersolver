@@ -3,6 +3,8 @@
 Status: in progress (decoded by a key completed after the registered tests missed; 106 of 141 cipher words are sure).
 Catalogue 446. The strict share is under 80%, the gaps are still workable, and the reading awaits review by a person.
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 **What missed comes first.** No registered decipherment test passed.
 - The Sanguszko alphabet key R7460/R7461, applied unchanged by sign shape, missed: it reads 3 of 143 words (bar 50%).
 - The first registered ciphertext-only round missed. Its word share was 0.331 against shuffled controls of 0.288-0.367

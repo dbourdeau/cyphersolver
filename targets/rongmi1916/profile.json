@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "rongmi-1916",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "JACAR B03050089200, B03050089300, B03050089400, B03050089500, B03050089900 (特定人ノ発受郵便物取調): N11, N12, N14, N19b, N21, N28, N36, V4B, N02, N08, N19a, N24, N25, V4D (prefix 1369 1378 = 容密)",
    "date": "8 June - c. 30 June 1916",
    "year": 1916,
@@ -184,10 +184,11 @@
    "result": "worked"
   },
   {"date": "2026-11-18", "kind": "verification", "what": "Read share recounted with sure codes only (README rule of PR #728) from the status column of decryption.txt: 1198 of 1306 codes (0.917); 6 of 14 telegrams under 95%; class read -> read in part.", "result": "partial"},
-  {"date": "2026-12-14", "kind": "verification", "what": "Issue #2176 (Jason Yao, 14 Dec 2026): ten digit re-reads of the JACAR scans proposed (N02 #21, #27, #62, #69, #70; N12 #3, #10, #11, #31; N08 #4), each re-cropped at 3.5x by the contributor; he withdrew an eleventh (N02 #30, where the scan reads 2317 as Dudout had it). The maintainers' review recomputed all ten under the key (2249 -> 3127, 4603 -> 5502 twice, 1550 -> 2480, 8764 -> 0668, 8813 -> 0712, 8654 -> 0578, 1926 -> 2894, 2081 -> 2949, 1880 -> 2750; the arithmetic is exact) and found that the old rows are exactly what the files held. The ten rows are applied to transcription.txt and decryption.txt but kept `douteux`: every change moves toward the expected word, some change two or more digits (1155 -> 1550, 0864 -> 8764, 4651 -> 8654), the re-read was made with the decoding in view (Dudout's was blind), and we have not opened the crops. A second reader must check the ten crops before the rows count as sure (then N02 would be 90/93, N12 82/82, N08 46/46, rongmi1916 1208/1306, 92.5%, and 5 of 14 telegrams under 95%). Measured share unchanged: 1198/1306.", "result": "partial"}
+  {"date": "2026-12-14", "kind": "verification", "what": "Issue #2176 (Jason Yao, 14 Dec 2026): ten digit re-reads of the JACAR scans proposed (N02 #21, #27, #62, #69, #70; N12 #3, #10, #11, #31; N08 #4), each re-cropped at 3.5x by the contributor; he withdrew an eleventh (N02 #30, where the scan reads 2317 as Dudout had it). The maintainers' review recomputed all ten under the key (2249 -> 3127, 4603 -> 5502 twice, 1550 -> 2480, 8764 -> 0668, 8813 -> 0712, 8654 -> 0578, 1926 -> 2894, 2081 -> 2949, 1880 -> 2750; the arithmetic is exact) and found that the old rows are exactly what the files held. The ten rows are applied to transcription.txt and decryption.txt but kept `douteux`: every change moves toward the expected word, some change two or more digits (1155 -> 1550, 0864 -> 8764, 4651 -> 8654), the re-read was made with the decoding in view (Dudout's was blind), and we have not opened the crops. A second reader must check the ten crops before the rows count as sure (then N02 would be 90/93, N12 82/82, N08 46/46, rongmi1916 1208/1306, 92.5%, and 5 of 14 telegrams under 95%). Measured share unchanged: 1198/1306.", "result": "partial"},
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {"validation": {"date": "2026-11-05", "verdict": "not applicable", "notes": "plaintext is Chinese telegraph code numbers, no Chinese letter model in lang; the contributor's verify.py random-key and digit-shuffle nulls were rerun here instead on 2026-10-20 (see solution steps)"}, 
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
   "method_basis": "Key search scored with a telegraph-code language model, without cribs or plaintext; only the form dates served as checks (key.md, NOTES.md).",
@@ -247,7 +248,7 @@
     "reading": "reading.md",
     "translation": "translation.md",
     "language": "zh",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.917,
     "summary": "Zhang Xiaozhun and Huang Xing in Tokyo, the Yin Ruli-Huang Fu-Ge Jing'en group in Shanghai: about 10,000 rifles, mountain guns and machine guns bought in Japan for Zhejiang (Governor Lü Gongwang), payment before 30 June, a one-million loan and tobacco taxes as security; Japan will not lend to Beijing before North and South are unified; \"no legal solution without armed force\"; the meeting at Tang's house; late June, Duan back to three delegates per province.",
     "reading_review": {

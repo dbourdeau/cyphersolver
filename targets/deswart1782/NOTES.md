@@ -2,6 +2,8 @@
 
 Status: in progress. Read in part (23 Oct 2026, b19: R1036 and the 1765-key segment of R1040 read; the first 2,259 groups of R1040, in a missing code, not read).
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 **23 Oct 2026, re-read (REREAD_BRIEF, batch b19): R1036 and R1040's 1765-key segment read.** Nothing new on DECODE
 (each record's only attachment is its ciphertext transcription; no decipherment on any image) and nothing online at
 the Nationaal Archief (1.01.02 inv. 7408, 3.01.25 inv. 610, 1.02.13 inv. 114 and 158 not scanned). The 30 Sept

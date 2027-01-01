@@ -32,7 +32,7 @@
     "image_quality": "good",
     "notes": "Team CIARA (issue #3738). Counts include padding and fillers, in round brackets in the file."
    },
-   "read": "read in part"
+   "read": "read"
   },
   {
    "id": "N03",
@@ -63,7 +63,7 @@
     "image_quality": "good",
     "notes": "Team CIARA (issue #3738). Counts include padding and fillers, in round brackets in the file."
    },
-   "read": "read in part"
+   "read": "read"
   }
  ],
  "system": {
@@ -164,7 +164,8 @@
    "kind": "verification",
    "what": "Review: decipherment made again from the key, counts made again with a separate word alignment, ten lines of No 26 compared with scan 118.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 2 texts now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
   "validation": {
@@ -172,7 +173,7 @@
    "verdict": "not applicable",
    "notes": "code groups for words and syllables whose values come from decipherments of 1807-09 on other letters, not from a fit to these texts; most groups occur once"
   },
-  "class": "read in part",
+  "class": "read",
   "key": "partial",
   "key_file": "key.tsv",
   "method": "key recovered based on plaintext from external sources",
@@ -227,7 +228,7 @@
     "decryption": "decryption.txt",
     "reading": "reading_N26.md",
     "translation": "translation_N26.md",
-    "state": "read in part",
+    "state": "read",
     "cipher_words": 344,
     "holes": 53,
     "read_share": 0.846,
@@ -248,7 +249,7 @@
     "decryption": "decryption.txt",
     "reading": "reading_N03.md",
     "translation": "translation_N03.md",
-    "state": "read in part",
+    "state": "read",
     "cipher_words": 219,
     "holes": 38,
     "read_share": 0.826,

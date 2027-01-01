@@ -104,7 +104,7 @@
     },
     {
       "id": "0509",
-      "read": "read in part",
+      "read": "read",
       "shelfmark": "Biblioteca Nacional de España, Mss/2408, ff. 156-157; images 160 R, 161",
       "date": "9 May 1674",
       "year": 1674,
@@ -203,7 +203,7 @@
     },
     {
       "id": "04xx",
-      "read": "read in part",
+      "read": "read",
       "shelfmark": "Biblioteca Nacional de España, Mss/2408, f. 337r-v by stamp; images 340 R, 341 L",
       "date": "April 1674, probably 27th",
       "year": 1674,
@@ -236,7 +236,7 @@
     },
     {
       "id": "09xx_f247",
-      "read": "read in part",
+      "read": "read",
       "shelfmark": "Biblioteca Nacional de España, Mss/2408, f. 247r-v; images 251 R, 252 L",
       "date": "September 1674, day lost",
       "year": 1674,
@@ -302,7 +302,7 @@
     },
     {
       "id": "undated_343R",
-      "read": "read in part",
+      "read": "read",
       "shelfmark": "Biblioteca Nacional de España, Mss/2408, f. 340r-v by stamp, images 343 R, 344 L (the end of the letter; two continuation lines on 344 L read by one reader and not counted)",
       "date": "29 Apr 1674 (date on image 344 L)",
       "year": 1674,
@@ -884,7 +884,8 @@
       "kind": "verification",
       "what": "A second AI agent, which had built none of it, checked the finished folder against the scripts, the Spanish and some images. It transcribed the May page (335R) again before seeing our groups: 68 of 69 agree, the other has the same value, and all 32 words hold. It found that dias (April, 341L l6) also rests on the sense, so five counted words do, not four; that some points called new were in the earlier English; and that some supplied words were not marked. All are corrected. Where the two blind readers differed but had one sign in common, the script that joined the readings had first settled two words against the hashed rule; this was found before posting, and both are now holes.",
       "result": "partial"
-    }
+    },
+    {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 4 texts now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
   ],
   "outcome": {
     "provenance": "contributed",
@@ -918,7 +919,7 @@
       "verdict": "pass",
       "notes": "claimed per-occurrence score -2.111; polyphony 0.0; 41 unread tokens left out; annealer on the real text from random keys reached -2.277"
     },
-    "class": "read in part",
+    "class": "read",
     "key": "partial",
     "method": "key recovered based on adjacent plaintext",
     "method_basis": "Key rebuilt by alignment with the decipherments, clear copies and translations of the time in the same volume (30 Mar, 8 Apr; then 27 Sep, 7 Sep, 6 Sep and 2 Apr; then 16 Sep), and tested before use on letters it was not built from: H1 (8 Apr, key v1), H2 (27 Sep, key v2), H3 (the second 2 Apr letter, key v3, 0.9041), H4 and H5 (16 Sep, keys v3 and v4) and H6 (23 Sep copy 2 against its clear, key v5 from the Spanish letters only: char 0.8622 against a best shuffled control of 0.2296). Key v5 passed H6. Key v6, the counted key since 26 Dec 2026, comes from a new alignment of the same letters; the values of its look-alike signs were predicted, hashed and tested by blind readers on translated pages. It was not tested on a new letter.",
@@ -1087,7 +1088,7 @@
         "reading": "reading/0509_keyv6_reading.md",
         "translation": "translation/0509.md",
         "language": "es",
-        "state": "read in part",
+        "state": "read",
         "read_share": 0.94,
         "summary": "The Prince of Condé has reached Tournai with many men and camps towards \"the bridge of Needra\" (not identified; piedra, stone, is possible), threatening every side. So Monterrey has sent a Dutch regiment to Ghent and the cavalry to this town, and asks Villahermosa to come and command it, by Antwerp, so as to be better covered. The Viscount of Cibourg, the Marquis of Conflans and the governors are to help one another. Bellefonds is passing to «Maastricht» (the name is doubtful). Aluelda writes that Vaudémont has the defence of Besançon and Bourgomayne that of Dole, and that he himself holds the open country. The trench would not be opened before the fourth, so the Duke of Lorraine should have time to enter the province.",
         "note": "read_share = strict words 237 / 252 (15 holes), each word judged against key v6 by scripts/judge.py from the image alone (python3 -I scripts/count_keyv6.py). Transcription = the blind readings of 26 Dec 2026 joined with the earlier one by a written rule (transcription/reread_2026-12-26/README.md). No clear of the time is known; every counted word rests on our key. The reading_review below is of an earlier reading, since replaced.",
@@ -1145,7 +1146,7 @@
         "reading": "reading/04xx_keyv6_reading.md",
         "translation": "translation/04xx.md",
         "language": "es",
-        "state": "read in part",
+        "state": "read",
         "read_share": 0.856,
         "summary": "Last night Monterrey sent four ways to the duke, urging him on, and to the prince, with news that the King has made him general of the cavalry; Aluelda is maestre de campo general and \"Bourgomayne\" general de batalla. The imperial army will be on this side of the Rhine on 1 May under General Souches. Grana comes tomorrow to settle the operations of the campaign. The Prince of Orange will come soon to Mechelen, and his «troops», of good quality, arrive every day. Regiments go to Mons, to Cambrai and probably to Valenciennes («» = supplied).",
         "note": "read_share = strict words 125 / 146 (21 holes), each word judged against key v6 by scripts/judge.py from the image alone (python3 -I scripts/count_keyv6.py). Transcription = the blind readings of 26 Dec 2026 joined with the earlier one by a written rule (transcription/reread_2026-12-26/README.md). No clear of the time is known; every counted word rests on our key. The reading_review below is of an earlier reading, since replaced.",
@@ -1161,7 +1162,7 @@
         "reading": "reading/09xx_f247_keyv6_reading.md",
         "translation": "translation/09xx_f247.md",
         "language": "es",
-        "state": "read in part",
+        "state": "read",
         "read_share": 0.911,
         "summary": "Monterrey forwards two letters from the Duke of Arschot. The Prince of Condé was at Tournai, and his quick movement makes Monterrey fear for a stronghold of Flanders, above all Ypres. The Prince of Orange has not detached the five thousand men he spoke of for a flying camp, and the «provision» is reduced to «six» squadrons of cavalry («» = supplied). Villahermosa is to press the Prince to keep his first resolution and to hurry the men to Ghent, where Monterrey will pass if the reports on Condé «ask» it. The second letter is about soldiers left wounded in a town; the Prince should say what he wants done with them.",
         "note": "read_share = strict words 277 / 304 (27 holes), each word judged against key v6 by scripts/judge.py from the image alone (python3 -I scripts/count_keyv6.py). Transcription = the blind readings of 26 Dec 2026 joined with the earlier one by a written rule (transcription/reread_2026-12-26/README.md). No clear of the time is known; every counted word rests on our key. The reading_review below is of an earlier reading, since replaced.",
@@ -1207,7 +1208,7 @@
         "reading": "reading/undated_343R_keyv6_reading.md",
         "translation": "translation/undated_343R.md",
         "language": "es",
-        "state": "read in part",
+        "state": "read",
         "read_share": 0.881,
         "summary": "The Marquis of Grana arrived last night, sent by the Emperor to settle the operations of this campaign. Monterrey has sent a courier to \"Salinas\" to ask the Prince of Orange to tell him the fixed day of his coming. The text runs on to image 344 L, whose two cipher lines were read by one reader and are not counted.",
         "note": "read_share = strict words 37 / 42 (5 holes), each word judged against key v6 by scripts/judge.py from the image alone (python3 -I scripts/count_keyv6.py). Transcription = the blind readings of 26 Dec 2026 joined with the earlier one by a written rule (transcription/reread_2026-12-26/README.md). No clear of the time is known; every counted word rests on our key. The reading_review below is of an earlier reading, since replaced.",

@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "1876-09-30",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Kungliga biblioteket, data.kb.se, Göteborgsposten (Gothenburg), 30 September 1876, p. 3 (data.kb.se dark-7060804)",
    "date": "30 September 1876",
    "year": 1876,
@@ -148,10 +148,11 @@
    "kind": "verification",
    "what": "Key run by script and words counted again in the review; 86 of 93 words. 1 of 3 notice(s) compared with the page image.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
   "method_basis": "Key found on the notices alone. One table gives connected Swedish in three notices, and one of them was written by another person who had found the same key.",
@@ -209,7 +210,7 @@
     "decryption": "decryption.txt",
     "reading": "reading.md",
     "translation": "translation.md",
-    "state": "read in part",
+    "state": "read",
     "language": "sv",
     "cipher_words": 26,
     "holes": 5,

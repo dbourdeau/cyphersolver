@@ -2,6 +2,8 @@
 
 Status: in progress (17 Dec 2026). A key recovered from the ciphertext alone (122 entries as sent; 120 after the contributor dropped 60 and 663 on 17 Dec 2026) was sent in issue #2537 (Vincent Johansson, OrjanLax345, 16 Dec 2026) and filed here: applied to our transcription it decodes 463 of 520 groups (89.0%) into coherent Spanish about the arms and munitions shortage in Sicily (section "A key from the ciphertext alone" below). It is **not** confirmed: the contributor's zero-seed held-out test (issue #2704, 18 Dec 2026) did not converge on the third page, 34 of the 120 entries in use are singletons, and the historical context was known. On 25 Dec 2026 a new held-out test gave a partial signal (Stouffer +2.78 against the order-preserving null after applying 8 scan-confirmed corrections to `ciphertext.tsv`; Feng-Yi (Hamilton) Wang, PR #3595); the key is still not confirmed. Not written up; no page.
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 The despatch was unread until this key; the catalogue entry (355) still reads "attempted, open" and is to be corrected.
 
 ## The document

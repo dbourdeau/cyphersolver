@@ -1,5 +1,7 @@
 # Göran Sperling (Malmö) to Charles XI, July 1678: Carl Bonde's 1676 number table shifted (Riksarkivet R0003391; catalogue 5517, 5518, 5519)
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 Catalogue 5517, 5518, 5519.
 
 Stockholm, Riksarkivet, *Kollegiers m.fl., landshövdingars, hovrätters och konsistoriers skrivelser till Kungl. Maj:t, Skåne,

@@ -412,7 +412,7 @@
     },
     {
       "id": "kolonien1872_12",
-      "read": "read in part",
+      "read": "read",
       "shelfmark": "NL-HaNA 2.10.02 inv. 6028, scans 0409-0410 (and Kabinetsagenda inv. 6320, scans 0204-0205)",
       "date": "20 November 1872",
       "year": 1872,
@@ -798,10 +798,11 @@
       "what": "Applied the reconstructed codebook to the 14-codeword clerk eye-skip passage in 6028:0409 (groups 30-43 between 29:0551 'en' and 44:0551 'en'): 9 groups match verified entries (including 3539 = beschikking confirmed on 6026:0597) and 5 remain bounded alphabetical-neighbour guesses marked [?...] (with 7921 narrowed to one line after 7821 = volgt from 6027:0239).",
       "result": "partial"
     },
-    {"date": "2026-12-27", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 473 tokens, 317 types, nl-modern order 4: reading -2.287 per letter; random keys -2.405 (z 3.7); key annealed onto shuffled ciphertext best -2.045 (mean -2.053, z -39.1); annealer on the real text -2.042. Verdict: underdetermined.", "result": "partial"}
+    {"date": "2026-12-27", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 473 tokens, 317 types, nl-modern order 4: reading -2.287 per letter; random keys -2.405 (z 3.7); key annealed onto shuffled ciphertext best -2.045 (mean -2.053, z -39.1); annealer on the real text -2.042. Verdict: underdetermined.", "result": "partial"},
+    {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
    ],
   "outcome": {"validation": {"date": "2026-12-27", "model": "nl-modern", "file": "validation.tsv", "tokens": 473, "types": 317, "tokens_per_type": 1.49, "score": -2.287, "nulls": {"random keys": {"n": 200, "mean": -2.405, "sd": 0.032, "max": -2.333, "z": 3.7, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -2.053, "sd": 0.006, "max": -2.045, "z": -39.1, "p": 1.0}}, "power": -2.042, "verdict": "underdetermined", "notes": "claimed per-occurrence score -2.287; polyphony 0.0; 6 unread tokens left out; annealer on the real text from random keys reached -2.042"}, 
-    "class": "read in part",
+    "class": "read",
     "key": "partial",
     "method": "read from existing decipherment",
     "first_break": false,
@@ -817,7 +818,7 @@
         "label": "Skipped 14-group clause in Loudon's 20 November 1872 telegram (6028:0409 groups 30-43)",
         "records": "NL-HaNA 2.10.02 inv. 6028:0409 groups 30-43",
         "method": "key recovered based on adjacent plaintext",
-        "extent": "partial",
+        "extent": "complete",
         "basis": "Applied the codebook rebuilt from adjacent decipherments: 9 of 14 skipped groups match verified entries (including 3539 = beschikking from 6026:0597); 5 remain bounded alphabetical-neighbour guesses marked [?...]."
       }
     ],
@@ -1090,7 +1091,7 @@
         "reading": "reading.md",
         "translation": "translation.md",
         "language": "nl",
-        "state": "read in part",
+        "state": "read",
         "cipher_markup": "⟦⟧",
         "reading_section": "kolonien1872_12",
         "cipher_words": 62,

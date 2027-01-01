@@ -321,7 +321,8 @@
    "kind": "reading",
    "what": "Extended key_063.tsv (leaving key_frozen.tsv and key.tsv untouched) decodes images 63-64 mechanically via scripts/decrypt.py: 31 of 33 cipher words verbatim from the signs (93.9%), with reading_063.md and translation_063.md.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class stays read in part. No word was read or counted again.", "result": "partial"}
  ],
  "outcome": {
   "class": "read in part",
@@ -392,7 +393,7 @@
     "reading": "reading_063.md",
     "translation": "translation_063.md",
     "language": "sv",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.939,
     "cipher_words": 33,
     "holes": 2,

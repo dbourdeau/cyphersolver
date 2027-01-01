@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "1900-10-20",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "The Standard (London), Saturday 20 October 1900, no. 23,812, p. 1, col. 2, PERSONAL, &c. (Newspapers.com image 409766782)",
    "year": 1900,
    "date": "20 October 1900",
@@ -184,7 +184,8 @@
    ],
    "what": "Statistical validation (docs/_validate.py): 321 tokens, 24 types, en-modern order 4: reading -2.492 per letter; random keys -7.710 (z 8.7); key annealed onto shuffled ciphertext best -4.487 (mean -4.571, z 37.4); annealer on the real text -2.492. Verdict: pass.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
   "validation": {
@@ -217,7 +218,7 @@
    "verdict": "pass",
    "notes": "claimed per-occurrence score -2.492; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -2.492"
   },
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
   "method_basis": "Forward Caesar shift by 1 (cipher - 1 mod 26), recovered directly from the pooled cipher words of the three connected notices without any key sheet or crib.",
@@ -261,7 +262,7 @@
     "decryption": "decryption_1900-10-20.txt",
     "reading": "reading_1900-10-20.md",
     "language": "en",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.8333,
     "cipher_words": 30,
     "holes": 5,

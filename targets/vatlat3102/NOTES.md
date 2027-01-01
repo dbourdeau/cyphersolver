@@ -2,6 +2,8 @@
 
 Status: read in part (key recovered; every remaining gap is blocked from outside on the single surviving copy).
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 **Count: 35 of 43 cipher words (81.4%) come straight from the key verbatim (247 of 296 cipher signs in exact words; 295 of 296 signs mapped across 18 distinct signs).** From the image shapes alone before resolving two context-disambiguated signs (`serenisimam` sign 6, `distillato` sign 5), 33 of 43 words (76.7%) read verbatim (or 32 of 43, 74.4%, if the expuncted `h` correction in `28v-01 animatio` is also treated as doubtful). All eight remaining words are blocked from outside on this unique 14th-century witness: five clear scribal omissions or slips (`a[l]bugo`, `arb[o]ris`, `genera[t]ur` twice, `[a]lbus`), one suspended medieval abbreviation (`sereniss[ima]`), one uncertain four-sign form (`sies`, likely `s[c]ies`), and one unresolved six-sign word (`g 3 t ? d l`). `python3 decode.py --check` reproduces every count and file.
 
 [Reading](reading.md) · [English](translation.md) · [Key](key.tsv) · [Word by word](words.tsv) · [Transcription](transcription.txt) · [Key output](decryption.txt)

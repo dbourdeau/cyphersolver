@@ -296,9 +296,24 @@
    "what": "Maintainer decision (Daniel Bourdeau's delegation of 20 Dec 2026, applied as on marburg1635, ballesteros1908, spinelli1512): a word is sure only if sure on the frozen transcription.txt or on an independent transcription (marcelolacanna's, issue #3198); a word resting on a figure changed or a struck/doubtful group admitted by an AI agent on the scan after the decode was known is a hole. T3 holes added: Juan (24 frozen, 84 on the re-read), ayudante (63 -> 53), Antonio, Suárez, Agüero, capitán before Juan Manuel (struck groups admitted 24 Dec), Jefe and Jacinto (84? settled on the image; 24 in marcelolacanna's). The supplied 'en' in T3 is not in the cipher (58 82 91 | 61 12 58 61 = tán este) and leaves the count. Recount: T3 79 of 112 (was 87 of 113); all 151 of 196 cipher words, 0.770 (was 159 of 197, 0.807; 151 of 197, 0.766, with 'en' as a hole). Under the open-avenues floor of 80%: status in progress, class read in part; page and ledger entries withdrawn. Claims-review fixes recorded in NOTES (header count, K2 cells, T2 floor, slip list, roles, dates, tools). marcelolacanna's T3 was never collated with the frozen one: open avenue.",
    "result": "partial"
   },
-    {"date": "2026-12-26", "kind": "transcription", "what": "Issue #4024 (warrofua, with Anthropic Claude): blind AI copy of the four telegrams, filed in verification/blind_copy_4024 with its hashes. Review: hashes recomputed, copy decoded with key_K2.tsv. It would raise the sure words from 151 to 155 (cautious) or 161 (every word without a doubt mark) of 196. Maintainer decision of 26 Dec 2026: the copy counts as independent, cautious count 155 of 196 (0.791), T3 83 of 112; under the 80% floor, status in progress.", "result": "partial"},
-    {"date": "2026-12-26", "kind": "transcription", "what": "Issue #4024 (warrofua): a person, the contributor, read the six left-out words of T3 on enlarged pictures of the scan without the figures of any copy. siete and Suárez agree with the second copy and give the word: sure. Agüero, diez, Gutiérrez and ayudante stay holes. 157 of 196 (0.801), T3 85 of 112.", "result": "partial"},
-    {"date": "2026-12-27", "kind": "transcription", "what": "Issue #4024 (warrofua, with Gemini): the copy of T3 in issue #3198 compared with the frozen transcription, 609 of 644 groups equal (count repeated in the review), every difference looked at on the scan. The 19 before Lorenzo is 12 in both later copies, so an unread word disappears: 157 of 195 (0.805), T3 85 of 111. Then the contributor in person looked at seven places on crops, not blind: 12 confirmed, no other count changed.", "result": "worked"}
+  {
+   "date": "2026-12-26",
+   "kind": "transcription",
+   "what": "Issue #4024 (warrofua, with Anthropic Claude): blind AI copy of the four telegrams, filed in verification/blind_copy_4024 with its hashes. Review: hashes recomputed, copy decoded with key_K2.tsv. It would raise the sure words from 151 to 155 (cautious) or 161 (every word without a doubt mark) of 196. Maintainer decision of 26 Dec 2026: the copy counts as independent, cautious count 155 of 196 (0.791), T3 83 of 112; under the 80% floor, status in progress.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "transcription",
+   "what": "Issue #4024 (warrofua): a person, the contributor, read the six left-out words of T3 on enlarged pictures of the scan without the figures of any copy. siete and Suárez agree with the second copy and give the word: sure. Agüero, diez, Gutiérrez and ayudante stay holes. 157 of 196 (0.801), T3 85 of 112.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "transcription",
+   "what": "Issue #4024 (warrofua, with Gemini): the copy of T3 in issue #3198 compared with the frozen transcription, 609 of 644 groups equal (count repeated in the review), every difference looked at on the scan. The 19 before Lorenzo is 12 in both later copies, so an unread word disappears: 157 of 195 (0.805), T3 85 of 111. Then the contributor in person looked at seven places on crops, not blind: 12 confirmed, no other count changed.",
+   "result": "worked"
+  }
  ],
  "outcome": {
   "validation": {
@@ -357,13 +372,13 @@
     "note": "Issue #3534: José Suárez Agüero, igualándolos con los, the crossed-out groups as marks of the decipherer, and the link with the officers of the 25th Battalion shot in June 1879. Made with Claude.",
     "date": "2026-12-24"
    },
-      {
-        "who": "warrofua",
-        "role": "transcription",
-        "note": "Issue #4024: with Anthropic Claude, a blind second copy of the four telegrams, and the persons Miguel Cuesta and Jacinto Robleda.",
-        "date": "2026-12-25",
-        "source": "https://github.com/dbourdeau/cyphersolver/issues/4024"
-      }
+   {
+    "who": "warrofua",
+    "role": "transcription",
+    "note": "Issue #4024: with Anthropic Claude, a blind second copy of the four telegrams, and the persons Miguel Cuesta and Jacinto Robleda.",
+    "date": "2026-12-25",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4024"
+   }
   ],
   "gaps": [
    {
@@ -420,7 +435,8 @@
      "independent": false,
      "date": "2026-12-24",
      "note": "Read as sentences against decryption_v2_T1.txt: coherent from end to end, every hole marked, hence B. 27 of 34 cipher words sure. No person has read it."
-    }
+    },
+    "note": "At or over the 75% bar, kept at read in part: the key failed its validation test."
    },
    {
     "doc": "9925-T2",
@@ -492,7 +508,8 @@
      "independent": false,
      "date": "2026-12-24",
      "note": "Read as sentences against decryption_v2_T4.txt: coherent from end to end, every hole marked, hence B. 24 of 27 cipher words sure. No person has read it."
-    }
+    },
+    "note": "At or over the 75% bar, kept at read in part: the key failed its validation test."
    }
   ],
   "key_evidence": "The decipherment of the time of Mier y Terán's telegram of 8 Apr 1879 in the same file (PDF p. 31-32) gives K0 (40 values) and fixes the table of three alphabetical rows; 24 of the 28 values later found on the training telegrams are cells of that table. The pre-registered held-out test on the telegram of 16 Apr 1879 scored 0.806 against 0.477 for the best of 200 shuffled keys and missed its absolute bar of 0.85 (K1). K2 is not covered by it. The same table opens two telegrams of August 1878 that were not used to make it (mierteran1878, issue #4350).",

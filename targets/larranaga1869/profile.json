@@ -199,10 +199,11 @@
    "kind": "verification",
    "what": "2 more telegram(s) (issues #5685 and #5735) run through the key by script: 124 of 143 cipher words straight from the key, 19 more from the clear texts of the time, 0 holes.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
   "first_break": "unpublished prior",
   "method": "read with known key",
@@ -319,7 +320,7 @@
    {
     "doc": "13019",
     "label": "Catalogue 13019 · 1869-06-26 to 1870-01-11 · Gen. Manuel Larrañaga & Gen. Mariano Escobedo -> Minister of War",
-    "state": "read in part",
+    "state": "read",
     "language": "es",
     "transcription": [
      "transcription.txt"

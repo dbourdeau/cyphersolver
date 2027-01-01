@@ -2,6 +2,8 @@
 
 Status: read in part (214 of 230 cipher words, 0.930; key recovered based on adjacent plaintext)
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 ## Archival source & how to obtain the scans
 
 - **Repository & shelfmark:** Uppsala University Library (*Uppsala universitetsbibliotek*, Carolina Rediviva), Handskriftsavdelningen, **MS `E 472`** (*Konung Karl XI:s egenhändiga brev till Rutger von Ascheberg m.fl.*, 1677–1678; fols. `79r`, `98r–100v`, `113`, `156r–159v`).

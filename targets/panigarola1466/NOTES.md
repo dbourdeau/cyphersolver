@@ -2,6 +2,8 @@
 
 Status: in progress. Deciphered from a decipherment of the time written on the same leaf: **14 of 15 cipher words** (two closing signs without a value count as one unread word). Before a write-up, the printed edition of Panigarola's dispatches (Mandrot and Samaran, vol. IV) must be opened: it may print this sheet.
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 Split from `targets/galeazzo1466` in the review of PR #4554 (28 Dec 2026), because the two pieces have different keys (one key, one entry). Work by Brice Dudout with Claude agents, 27 Dec 2026.
 
 **Result first.** The cipher hides one phrase: "porci Venetiani, li quali ha lui molto sul stomacho, nanche da altre natione Italiane". **It is not without a clear text:** a note in lighter ink at the foot of the same leaf deciphers it. Our work is the transcription, the alignment and the key.

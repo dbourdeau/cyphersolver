@@ -2,6 +2,8 @@
 
 Status: read in part (19 of 22 cipher words, 86.4%, and 89 of 92 cipher letters, 96.7%, from image-allowed shapes under the Caesar +1 key, with 3 single-letter fair-copy clerk slips `of`, `ovtjoftt`, `Bucvsh` counted as holes; strict ink-preferred shapes alone give 17 of 22 words, 77.3%, and 87 of 92 letters, 94.6%).
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 ## The document
 
 National Archives (US), Record Group 107, Microfilm Publication M492 (*Letters Received by the Secretary of War, Irregular Series, 1861-1866*), roll 24, NAID 450684326, frames 0094-0095. Public domain scans retrieved from `catalog.archives.gov`; linked in `sources.tsv` and not included here.

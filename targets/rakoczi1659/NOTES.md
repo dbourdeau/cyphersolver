@@ -1,5 +1,7 @@
 # George II Rákóczi to Charles X Gustav, 30 December 1659
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 Read in part, 84.9% of words (62 of 73 cipher words). The transcription covers all 418 groups in the cipher paragraph on frame 62. Frame 61 contains the opening and address. The lines written entirely in clear fall outside this submission.
 
 [Frame 61](https://sok.riksarkivet.se/bildvisning/R0003533_00061) · [Frame 62](https://sok.riksarkivet.se/bildvisning/R0003533_00062) · [1891 edition](https://archive.org/details/erdlysazsz02sziluoft) · [Word count](contributor_vandergalien/words.tsv)

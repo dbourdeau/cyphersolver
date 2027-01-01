@@ -4,6 +4,8 @@ Status: **read in part, open avenues**
 Key state: recovered
 Method: key recovered from ciphertext-only.
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 Part of catalogue 2401, which held four letters in four keys. The address names "Ciccho de Calabria", that is Cicco Simonetta, secretary of the Sforza. The writer signs "Angelus"; he is not identified. The year is not known; 1455 in the profile stands for the middle of the century. "These lands of the Pope" is taken as Avignon, and Provence points to René of Anjou: inferences, not checked.
 
 - R5417, Archivio di Stato di Milano, Carteggio Sforzesco, cart. 1597 no. 117 (DECODE R5417): 109 of 119 cipher words, read in part

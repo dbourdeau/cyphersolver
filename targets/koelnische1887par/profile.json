@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "1887-10-01",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Kölnische Zeitung (Cologne), 1 October 1887, p. 8 (ULB Bonn, zeitpunkt.nrw)",
    "year": 1887,
    "date": "1 October 1887",
@@ -722,7 +722,8 @@
    ],
    "what": "Statistical validation (docs/_validate.py): 719 tokens, 23 types, de-modern order 4: reading -2.93 per letter; random keys -7.615 (z 8.9); key annealed onto shuffled ciphertext best -4.86 (mean -5.037, z 18.9); annealer on the real text -3.684. Verdict: pass.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class stays read in part. No word was read or counted again.", "result": "partial"}
  ],
  "outcome": {
   "class": "read in part",
@@ -784,7 +785,7 @@
     "reading": "reading_1887-10-01.md",
     "translation": "translation_1887-10-01.md",
     "language": "de",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.8,
     "cipher_words": 15,
     "holes": 3,

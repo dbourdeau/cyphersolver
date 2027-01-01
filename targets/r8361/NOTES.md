@@ -5,6 +5,8 @@ Catalogue item 125 (removed 27 Dec 2026). Sessions 2026-09-22 and 2026-12-27.
 Status: read in part (27 Dec 2026). Ten of the eleven cipher items have a value. The run on f. 367r is the name
 **Maisonfleur**. The name codes were set from passages that Conyers Read printed deciphered in 1925 and 1960. The letter H is open.
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 ## What the record is
 
 DECODE R8361 ("BL_Harley_MS_260_367", "Unknown sender to unknown recipient", Nov 1572, 6 pp., "Short parts

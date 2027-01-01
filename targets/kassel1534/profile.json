@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "hstam-3-1491-kassel",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Hessisches Staatsarchiv Marburg, Best. 3 (Politisches Archiv Landgraf Philipp) Nr. 1491, images 0019 to 0022, cipher on 0021 and 0022",
    "date": "13 May 1534",
    "year": 1534,
@@ -142,7 +142,8 @@
    "kind": "reading",
    "what": "Andrew Beling, with AI agents: 37 of 46 words from the image alone, 43 with a doubtful sign settled by the sentence, the other 3 from the note of the time; English translation.",
    "result": "partial"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class stays already solved. No word was read or counted again.", "result": "partial"}
  ],
  "outcome": {
   "class": "already solved",
@@ -223,7 +224,7 @@
     "reading": "reading.md",
     "translation": "translation.md",
     "language": "de",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.804,
     "cipher_words": 46,
     "holes": 9,

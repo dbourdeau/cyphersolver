@@ -1,5 +1,7 @@
 # Enrique Colunga to Álvaro Obregón, Gobernación 17, 8 November 1923
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 **Read in part.** On 8 November 1923 Enrique Colunga forwarded a question from the Procurador, who lacked a key. Should the Procurador take up an allegation against the garrison commander, or should the War Department refer it to military judicial authorities? Colunga concurs with the official’s preference for the second course. The message reports an allegation. It neither establishes a plot nor names the two officials.
 
 **113/124 firm cipher words.** The 635 pairs give 625 matching letters on the provisional 79 reading. Ten words require repairs, including a supplied *i* in the second *militar*. The eleventh hole is *funcionario*, whose last pair could be 79 or 89. The standard replay reports 114 exact words because it mechanically uses 79. Only 113 are secure. It also separates the i/y difference in *recybido* from other changes. All ten repaired words remain excluded here.

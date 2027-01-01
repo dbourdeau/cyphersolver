@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "nr107-f114r",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Landesarchiv Thüringen - Staatsarchiv Altenburg, Schönbergische Sammlung (1-99-0023), Nr. 107 (Acta Reiffenbergica), fol. 114r (image 0233)",
    "date": "early Dec 1665",
    "year": 1665,
@@ -126,10 +126,11 @@
    "what": "Repair round of the decrypt audit: one header line added to reading_0233.md stating that umlauts and capitals are added in the reading and u/v printed by sense. Nothing to mark; no letter of the reading changed.",
    "result": "worked"
   },
-  {"date": "2026-12-26", "kind": "verification", "technique": ["other"], "what": "Recount against the README read bar (only sure words count as read). The 29/32 = 90.6% filed on 9 Nov 2026 counted the 4 probable words ({Erfordensibus}, behü{ten}, {seinen}, Zeu{gen}) as read. Sure words: 25/32 = 78.1%; holes 7 (4 probable, 2 restored, 1 unresolved). ih[n] stays counted (expansion of an abbreviation stroke). Class unchanged (read in part); key, transcription and reading text unchanged.", "result": "partial"}
+  {"date": "2026-12-26", "kind": "verification", "technique": ["other"], "what": "Recount against the README read bar (only sure words count as read). The 29/32 = 90.6% filed on 9 Nov 2026 counted the 4 probable words ({Erfordensibus}, behü{ten}, {seinen}, Zeu{gen}) as read. Sure words: 25/32 = 78.1%; holes 7 (4 probable, 2 restored, 1 unresolved). ih[n] stays counted (expansion of an abbreviation stroke). Class unchanged (read in part); key, transcription and reading text unchanged.", "result": "partial"},
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
   "method_basis": "Simple substitution solved from the cipher alone on the learning lines; measured once on the held-out lines (partial); the key is regular and was completed from its pattern.",
@@ -178,7 +179,7 @@
     "reading": "reading_0233.md",
     "translation": "reading_0233.md",
     "language": "de",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.781,
     "summary": "Boyneburg says a great deal: the Elector is said to have obtained 30,000 thalers 'pro iuribus Erfordensibus' (for the Erfurt rights); he swore to his people 'may the devil take me' and called people to witness it.",
     "reading_review": {

@@ -4,6 +4,8 @@ Cyphersolver 4507 (Exeter EUL MS 215/12/11, no. 75, pp. 136–137; undated lette
 
 **Status: read in part.** The writer makes allegations. The letter does not establish that anyone acted as a spy. Ṣiyāḥ Bey, ʿAql[…], Barjas and “His Highness” remain unidentified. The [opening leaf](https://humanities-collections.exeter.ac.uk/dame/files/original/461ee6c71427a7d2073f6bb7d8cb2852a6ac3cce.pdf#page=136) bears no. 75. The [next leaf](https://humanities-collections.exeter.ac.uk/dame/files/original/461ee6c71427a7d2073f6bb7d8cb2852a6ac3cce.pdf#page=137) contains the nine runs. Its close may read ١٤ ذي الحجة, 14 Dhū al-Ḥijja, with no certain year. The catalogue uses 1939 only to sort the record.
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 ## Comparing the rules
 
 An unconstrained substitution search gave no convincing result. On A–H, the reader then tried the modern Arabic alphabet and traditional eastern abjad in both directions and all 28 rotations. The original trial forced 12 to take each of the 28 letters in turn and wrapped 81 round the alphabet. This gave 1,568 trials per alphabet. Scores sum weighted log frequencies for sequences of one to four letters in al-Jāḥiẓ. Higher is better.

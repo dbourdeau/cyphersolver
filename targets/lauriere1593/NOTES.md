@@ -7,6 +7,8 @@ full (85/86 groups; 64 of 66 cipher words, 97.0%; identified by setsunaatto, iss
 words (88.6%); fr. 3985 f. 58 (Poissy, 12 Aug 1593) 235 of 248 tokens (94.8%), 109 of 117 cipher words (93.2%), under
 the read bar, which counts cipher words (16 Nov 2026). Together 320 of 334 counted tokens (95.8%).
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 Split on 14 Oct 2026 from `champagne1590` under the one-key rule (George Lasry, 14 Oct 2026). Until then these letters
 were filed with the Champagne news-letters of 1590–91 (catalogue item 30), which use other codes:
 [`targets/champagne1590/`](../champagne1590/NOTES.md) (nos. 24/25/60, a two-digit alphabet) and

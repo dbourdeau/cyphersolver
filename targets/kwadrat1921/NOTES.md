@@ -1,5 +1,7 @@
 # A demobilisation telegram for Kremenchug
 
+Class since 1 Jan 2027: **decoded, not read (under 40% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 On 16 December 1921 at 06.00 RAK sent radio 681 to 6 PB. The Kiev Military District staff lists demobilised men for boarding at Kremenchug station in December. The list includes specialists, cavalrymen, militia personnel and escort detachments. The signature block gives Седачев and Самодуров. The four-figure address, exact classes of birth, days and filing number remain uncertain. The reading is partial.
 
 Read [the Russian](681-ru.md) alongside [the translation](681-en.md). [The transcription](681.txt) places the three receptions side by side, once per transmitted field. [The raw decryption](681-raw.tsv) gives the output for the edited column and for each copy before word division. The day, month and hour in the heading are clear. The date inside the cipher is a separate question.

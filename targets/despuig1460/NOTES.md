@@ -2,6 +2,8 @@
 
 Status: read in part, open avenues · 169 of 186 cipher words (90.9 %) · letter key recovered from ciphertext-only, then confirmed by the period key sheet
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 Despuig reminds the Duke that he had advised an agreement with the late King (Alfonso) on Genoa, so that a person chosen by both would govern there. It was not done. Now a change of the government of Genoa would be the best help for King Ferrante. The bishop of Elna will tell the rest.
 
 ## Source

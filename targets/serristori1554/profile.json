@@ -11,7 +11,7 @@
       "country": "Italy",
       "route": "Rome → Florence",
       "language": "Italian",
-      "read": "read in part",
+      "read": "read",
       "cleartext_in_document": "interspersed",
       "plaintext": {
         "location": [
@@ -149,7 +149,8 @@
       "kind": "reading",
       "what": "Extended strict edition and English translation to all five cipher-bearing folios (c. 193r 317/392, cc. 192v/194r/195r 50/60, c. 193v unchanged 292/363; combined 659/815, 80.86%), applying blind-confirmed 193r:L11 9^ = su (sul) and 193r:L21 85 = n (tanta), while keeping 193r:L20 [efetuassi] and singleton table-B values [ocasione] and [burle] bracketed. Revalidated whole text (-2.016, pass).",
       "result": "partial"
-    }
+    },
+    {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 3 texts now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
   ],
   "outcome": {
     "validation": {
@@ -182,7 +183,7 @@
       "verdict": "pass",
       "notes": "claimed per-occurrence score -2.016; polyphony 0.0; 74 unread tokens left out; annealer on the real text from random keys reached -2.481"
     },
-    "class": "read in part",
+    "class": "read",
     "key": "partial",
     "method": "key recovered based on adjacent plaintext",
     "method_basis": "Recovered seed values from the interlinear gloss in a separate 1552 insert (MdP 410 c. 1006r); extended them from the 1554 figures.",
@@ -257,7 +258,7 @@
         "reading": "reading_193v.md",
         "translation": "translation_193v.md",
         "language": "it",
-        "state": "read in part",
+        "state": "read",
         "cipher_words": 363,
         "holes": 71,
         "read_share": 0.804408,
@@ -283,7 +284,7 @@
          "note": "Read in full: connected Italian about intercepting French money near Montefiascone, with many bracketed words and gaps: 317 of 392 sure. Images not opened."
         },
         "language": "it",
-        "state": "read in part",
+        "state": "read",
         "cipher_words": 392,
         "holes": 75,
         "read_share": 0.808673,
@@ -305,7 +306,7 @@
          "note": "Three short passages: cc. 192v and 195r read as sentences or phrases, c. 194r has gaps at both ends: 50 of 60 sure. Images not opened."
         },
         "language": "it",
-        "state": "read in part",
+        "state": "read",
         "cipher_words": 60,
         "holes": 10,
         "read_share": 0.833333,

@@ -2,6 +2,8 @@
 
 Status: **read in part** (22 of 25 cipher words, 88.0%; 3 single-digit typist slips on the scan: *condadq*, *terreños*, *deckdido*). Image-only count matches the main count: 22 of 25 cipher words (147 tokens, zero transcription doubts). Not a first break: Daniel Bourdeau recovered the 37-circle `A = 19` date-rule key on 23 December 2026 (`research/hunt_2026-12-23/mexico5/README.md` and `felicista_keys.py`).
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 Mexico City, Centro de Estudios de Historia de México Carso (CEHM-Carso), Fondo DCXXI (Archivo de Félix Díaz), [DCXXI.5.485.1, pp. 1-2](https://visor.cehm.org.mx/assets/docx/fondos/jzd/DCXXI/5/485/1/DCXXI.5.485.1.0001.jpg). Page 1 is a typed letter with eleven bare cipher runs and zero margin notes; page 2 is an enclosed contact list pairing four Hidalgo County, Texas supporters (true names in cipher) with assumed names and post-office boxes.
 
 [Reading](reading.md) · [English](translation.md) · [key](key.tsv) · [transcription](transcription.txt) · [decryption](decryption.txt) · [sources](sources.tsv)

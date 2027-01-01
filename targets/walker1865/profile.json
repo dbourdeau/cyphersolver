@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "137-0061-170",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "National Archives and Records Administration (US), RG 109, War Department Collection of Confederate Records, Chapter II, Volume 137 (NAID 19085416), frame 0061, MS p. 116, Telegram #170",
    "date": "11 Mar 1865",
    "year": 1865,
@@ -230,11 +230,12 @@
    "kind": "literature search",
    "what": "Searched Official Records Ser. I Vol. 48 Pt. 1 (Archive.org warofrebellion481unit) full text: prints Kirby Smith's incoming 11 March 1865 telegram to Walker on pp. 1419-1420 ordering Forney's division from Natchitoches to Huntsville despite high water, and omits all four Walker cipher telegrams. Web search pointed to a Heritage Auctions listing (Auction 6264 Lot #60029, 30 Nov 2022) for a contemporary clear copy of #170, but the lot page returned HTTP 403 behind an anti-bot gate and could not be opened directly; it is kept in NOTES.md as an unchecked lead and excluded from the count. No prior reading was found for #174, #175, #177 or the keyword WEMETBYCHANCE.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
   "provenance": "contributed",
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
   "key_file": "key.tsv",
   "method": "key recovered from ciphertext-only",
@@ -287,7 +288,7 @@
     "reading": "reading/137-0061-170.md",
     "translation": "translation/137-0061-170.md",
     "language": "en",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.864,
     "cipher_words": 22,
     "holes": 3,

@@ -5,7 +5,7 @@
   "documents": [
     {
       "id": "caw-660-4-p99",
-      "read": "read in part",
+      "read": "read",
       "shelfmark": "Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), I.301.8.660 part 4, PDF p. 99",
       "date": "1921-05-09",
       "year": 1921,
@@ -127,10 +127,11 @@
       "kind": "transcription",
       "what": "220 DPI scan verification (25 Dec 2026, I_301_8_660_4.pdf p. 99): Seven visually confirmed handwriting corrections applied after 220 DPI inspection of p. 99: grp[8] 57106 -> 51106 (unbarred 1; restores срока, removing the erroneous reading Брока / Brock), grp[10] 53624 -> 55624 (double 5; restores приостановить), grp[12] 94388 -> 94308 (clear 0; restores Для), grp[14] 25729 -> 25129 (unbarred 1; restores получения), grp[17] 55706 -> 55106 (unbarred 1; restores двадц[а]ть), grp[23] 72211 -> 42211 (open 4; restores решено), and grp[44] 80990 -> 00990 (double 0; restores временно). Exact cipher-word share rises from 31/39 (79.5%) to 36/39 (92.3%, 174/178 units = 97.8%); remaining 3 marked words are ink-confirmed slips on p. 99 (blocker set to illegible).",
       "result": "worked"
-    }
+    },
+    {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
   ],
   "outcome": {
-    "class": "read in part",
+    "class": "read",
     "key": "not applicable",
     "method": "read with known key",
     "method_basis": "Uses Craig Vander Galien's frozen targets/swet1921/key.tsv Russian substitution table unchanged together with 22-column SWET Order 091 permutation [4, 10, 14, 2, 11, 1, 18, 16, 3, 0, 7, 9, 17, 8, 13, 15, 21, 5, 6, 12, 20, 19]; 36 of 39 cipher words are exact (92.31%, 174/178 scored pairs exact = 97.8%, 0.0% unmarked differences).",
@@ -199,7 +200,7 @@
         "reading": "reading.md",
         "translation": "translation.md",
         "language": "ru",
-        "state": "read in part",
+        "state": "read",
         "reading_review": {
           "grade": "B",
           "by": "PR review of #3097 (AI agent, for the maintainers); not a person",

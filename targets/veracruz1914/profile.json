@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "clave99",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Centro de Estudios de Historia de México (CEHM-Carso), Fondo DLXXIII, DLXXIII.2.41.1-41",
    "date": "1914-04-28",
    "year": 1914,
@@ -36,7 +36,7 @@
   },
   {
    "id": "huerta",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Centro de Estudios de Historia de México (CEHM-Carso), Fondo DLXXIII, DLXXIII.2.41.19-41",
    "date": "1914-04-28",
    "year": 1914,
@@ -171,10 +171,11 @@
    "what": "Readings made from the decryptions into sentences, cipher in ⟦⟧, with the corrections marked: Clave nº 99 16 of 19 cipher words (holes [..]pla[..], d[o]s, [..]), the presidential table 26 of 32 (tuviero[n], ca[ba]llería, m[u]ertos, [..]pla[..], colu[m]na, [..]). Both under 40 cipher words with more than two holes: read in part, not read by the floor.",
    "result": "partial"
   },
-  {"date": "2026-12-17", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 231 tokens, 85 types, es-modern order 4: reading -2.078 per letter; random keys -4.654 (z 6.8); key annealed onto shuffled ciphertext best -2.062 (mean -2.095, z 0.5); annealer on the real text -1.866. Verdict: underdetermined.", "result": "partial"}
+  {"date": "2026-12-17", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 231 tokens, 85 types, es-modern order 4: reading -2.078 per letter; random keys -4.654 (z 6.8); key annealed onto shuffled ciphertext best -2.062 (mean -2.095, z 0.5); annealer on the real text -1.866. Verdict: underdetermined.", "result": "partial"},
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 2 texts now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {"validation": {"date": "2026-12-17", "model": "es-modern", "file": "validation.tsv", "tokens": 231, "types": 85, "tokens_per_type": 2.72, "score": -2.078, "nulls": {"random keys": {"n": 200, "mean": -4.654, "sd": 0.377, "max": -3.714, "z": 6.8, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -2.095, "sd": 0.032, "max": -2.062, "z": 0.5, "p": 0.5714}}, "power": -1.866, "verdict": "underdetermined", "notes": "claimed per-occurrence score -2.078; polyphony 0.0; 41 unread tokens left out; annealer on the real text from random keys reached -1.866"}, 
-  "class": "read in part",
+  "class": "read",
   "key": "partial",
   "method": "key recovered based on plaintext from external sources",
   "method_basis": "Each telegram's table was recovered from the clear words of the other telegram, which carries the same report in another table: a parallel plaintext outside the document.",
@@ -232,7 +233,7 @@
    {
     "doc": "clave99",
     "label": "DLXXIII.2.41.1-41 · to the Secretary of War and Navy, Clave nº 99",
-    "state": "read in part",
+    "state": "read",
     "language": "es",
     "transcription": "clave99-transcription.txt",
     "decryption": "clave99-decryption.tsv",
@@ -255,7 +256,7 @@
    {
     "doc": "huerta",
     "label": "DLXXIII.2.41.19-41 · Tamarindo, 28 Apr 1914, to President Huerta, the presidential table",
-    "state": "read in part",
+    "state": "read",
     "language": "es",
     "transcription": "huerta-transcription.txt",
     "decryption": "huerta-decryption.tsv",

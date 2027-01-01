@@ -2,6 +2,8 @@
 
 Status: read in part, open avenues (26 Dec 2026). 178 of 216 code words have a value fixed by grammar or repetition (82.4%); it was 142 (65.7%) on 25 December.
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 Contributed by Andrew Sabo, Sydney, with AI tools (issue #3681, 24 Dec 2026, CC BY 4.0). Elizabeth W. Marvick read the first sentence and two closing formulas of the 1635 letter in 1991 (see Prior art).
 
 ## The letters

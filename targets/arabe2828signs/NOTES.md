@@ -2,6 +2,8 @@
 
 Status: read in part (15 of 19 cipher words, 79%, given by the key and sure; two more are corrected, one is a suggestion, and one has a joined sign that occurs once). Not checked by a reader of Arabic.
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 The digits on ff. 80v and 82v of the same volume are a different cipher with its own folder: `targets/arabe2828/` (description of the volume, author and copies there).
 
 ## What it is

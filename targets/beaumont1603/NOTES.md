@@ -5,6 +5,8 @@
 **Address (f. 256v):** *"A Monsieur / Monsieur de Bongars / A Francfort"*.
 **Status:** **Read in part** — **86 of 91 cipher words (94.5%, 5 holes)** on the strict count (86 of 90 valued words exact verbatim = 95.6%, 296 of 297 valued units exact = 99.7%, 0 unmarked diffs in `docs/_replay.py`). Five words count as holes because they contain a supplied or missing letter: four one-letter scribal omissions or slips (`[l]aisser`, `cest[e]`, `esco[n]duict`, `esp[e]rances`) and one struck-through ink erasure (`t[..]y`, `?BLOT`, ~2–3 signs on line 12). *(Secondary note: **90 of 91 words (98.9%) are understood** once the four one-letter scribal slips are supplied from context; only the single ink erasure `t[..]y` cannot be read.)*
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 ## How the cipher works
 
 The key sheet on BnF Français 7131, f. 243r sets out a 22-letter homophonic alphabet (`A`–`Z`, omitting `J`, `K`, `V`, `W`) with three homophones per letter (Arabic figures, Latin and Greek letters, and simple graphic signs), followed by overlined two-digit codes for sovereigns and princes (`=14` *le Roy d'Espaigne*, `=22` *l'Archiduc*), multi-letter flourishes for diplomatic nouns (`eebn` *paix*), graphic symbols for high-frequency French words (`m_b` *de*, `pi3` *du*, `5_b` *la*, `4_b` *le*, `3_t` *se*, `w_h` *et*, `H_s` *en*, `ss` *est*, `la_x` *ce*, `la` *luy*, `oq` *que*, `oo` *qui*, `iii` *re*, `prp` *faire*, `go` *son*), and six nulls (*Nullis*, none used in this dispatch).

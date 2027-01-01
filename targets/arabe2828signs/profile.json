@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "ff76v-142v",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Paris, Bibliotheque nationale de France, Arabe 2828, ff. 76v, 139r, 141r, 141v, 142r and 142v (Gallica btv1b11001776g, views 77, 137, 139, 140, 141)",
    "date": "15th century (BnF catalogue)",
    "year": "unknown",
@@ -141,10 +141,11 @@
    "kind": "verification",
    "what": "After B. Dudout's comparison with the copy of 1366 (Chester Beatty Ar 5655): same words in the same signs; the two letters supplied here stand there, and the shrub has seven separate signs, six of which fit al-kakanj (the sixth looks like another alif where nun is needed).",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {"validation": {"date": "2026-12-24", "model": "ar-mamluk", "file": "validation.tsv", "tokens": 100, "types": 29, "tokens_per_type": 3.45, "score": -3.337, "nulls": {"random keys": {"n": 200, "mean": -4.503, "sd": 0.394, "max": -3.536, "z": 3.0, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -2.506, "sd": 0.064, "max": -2.39, "z": -12.9, "p": 1.0}}, "power": -2.284, "verdict": "underdetermined", "notes": "claimed per-occurrence score -2.982; polyphony 0.09; 1 unread tokens left out; annealer on the real text from random keys reached -2.284"}, 
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
   "method": "key recovered based on adjacent plaintext",
   "method_basis": "No key or gloss stands in the volume; the values came from guessing sulphur, yellow and the other ingredients from the clear recipe around them, before another copy was opened. 'People' and the shrub al-kakanj came from the clear copies.",
@@ -176,7 +177,7 @@
     "decryption": "decryption.txt",
     "reading": "reading.md",
     "translation": "translation.md",
-    "state": "read in part",
+    "state": "read",
     "language": "ar",
     "cipher_words": 19,
     "holes": 4,

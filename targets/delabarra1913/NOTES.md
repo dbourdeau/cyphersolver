@@ -1,5 +1,7 @@
 # delabarra1913: Francisco León de la Barra, New York, to Relaciones Exteriores, 11 August 1913 (catalogue 1463)
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 WAINUT, 12 Nov 2026. Work done with AI language-model agents viewing the CEHM images; no human palaeographer has
 checked the text. An independent AI language-model agent reviewed the reading from the scans (below).
 

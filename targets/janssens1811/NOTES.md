@@ -4,6 +4,8 @@ Status: **read in part**
 Key state: partial
 Method: key recovered based on adjacent plaintext.
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 Not in the catalogue. The letter is wholly in numbers. The ministry deciphered nos. 2 to 5 of the same code; for no. 1 no decipherment is in the volume. Scans: [inv. 12](https://www.nationaalarchief.nl/onderzoeken/archief/2.01.27.05/invnr/12), [inv. 26](https://www.nationaalarchief.nl/onderzoeken/archief/2.01.27.05/invnr/26). Copy B has the date in cipher, which copy A leaves out; the finding aid gives 20 June, the date of another letter. Catalogue 2784 (Kew, ADM 1/1808/193) lists three cipher letters of the same governor, probably copies of nos. 1 to 3; nobody here has seen them, so that entry stays open. [batavia1800](../batavia1800/NOTES.md) names the same file.
 
 - No. 1, Batavia, 22 June 1811, Nationaal Archief, The Hague, 2.01.27.05 (Dutch division of the Ministry of the Navy and Colonies), copy B: inv. 26, scans 10 right and 11 left; copy A: inv. 12, scan 188 right: 88 of 116 cipher words, read in part

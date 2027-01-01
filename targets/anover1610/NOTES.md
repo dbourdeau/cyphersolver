@@ -2,6 +2,8 @@
 
 Status: read in part, codes open (Alberto Garvía García, issue #499, 12 Nov 2026; checked here 13 and 14 Nov 2026; written up 14 Nov 2026 by the owner's decision). The ten ciphered lines of f. 53r are read from a key rebuilt from the sibling letters: by the README word rule 80 of 89 words are sure (89.9%; 77 before 23 Dec 2026), under the 95% bar; key partial. The reading reproduces from the contributor's transcription and key table; the project has not compared it with the manuscript (Memoria de Madrid refuses scripted requests; page 2 was seen once in a browser at the catalogue sweep of 2 Nov 2026, no copy kept), and the open codes are still workable from letters of the series of which no transcription has reached the project (see Remaining gaps). 17 Dec 2026: three further leaves of catalogue 1988 (I 242,35, 59 and 60) were filed here from issue #2529 (see "Three further leaves" below): I 242,59/60 about 95% of the words, I 242,35 about 87%, transcribed from screenshots and not checked against the manuscript; the page and the headline share of I 242,29 are unchanged.
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 Catalogue 1988 (Philip III's real cédulas in cipher to Rodrigo Niño Laso, conde de Añover, Consejo de Guerra; four leaves of the series have no decipherment bound in, and I 242,29 is one). Language Spanish. The catalogue's own route was: read the glossed siblings for a key, then apply it to I 242,29 (Hispana idBib 58678726, Memoria de Madrid 424541).
 
 ## What was submitted

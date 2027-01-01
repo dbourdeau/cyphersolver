@@ -29,7 +29,7 @@
     "image_quality": "fair",
     "notes": "MM. notice, 24 cipher groups (93 letters), crop 103,6373,906,316 (issue #2576). The group printed 'a a' (before ne Aepejv) is probably non with its middle letter dropped; the last group reads yil on the crop (yfl = toi is wanted)."
    },
-   "read": "read in part"
+   "read": "read"
   },
   {
    "id": "1894-11-29",
@@ -57,7 +57,7 @@
     "image_quality": "fair",
     "notes": "The 28 November notice printed again, crop 103,3986,906,320 (issue #2576); differs only in 'u a' for 'a a'. Not counted separately."
    },
-   "read": "read in part"
+   "read": "read"
   },
   {
    "id": "1894-12-19",
@@ -85,7 +85,7 @@
     "image_quality": "fair",
     "notes": "M. M. notice, 17 cipher groups (60 letters), crop 107,5794,883,394 (issue #2576). Re-read on the crop by the PR review: kev (not key), vfltae (f, not l, as second letter); the second initial is faint."
    },
-   "read": "read in part"
+   "read": "read"
   },
   {
    "id": "1894-12-26",
@@ -141,7 +141,7 @@
     "image_quality": "poor",
     "notes": "M. M. notice at the foot of column 3, under the envelope cut, 22 cipher groups (73 letters), crop 1510,6650,760,510 (issue #2576). Re-read on the crop by the PR review: srfzj ey oe (not oy), sre (not src); the e of p?zu is obscured; the ? after yz is a question mark."
    },
-   "read": "read in part"
+   "read": "read"
   },
   {
    "id": "1895-01-13",
@@ -197,7 +197,7 @@
     "image_quality": "good",
     "notes": "M. notice, 26 cipher groups (109 letters) with the numbers 3 and 13 in clear. The BnF OCR reads 3 and 13 as \"1\" and \"18\", osaplej as \"osaplei\", ljsl as \"Jjsl\"; the facsimile is clear. An unsigned clear notice follows in the next paragraph (Pas dimanche ... Punition. M'ennuie à mourir ...), not counted."
    },
-   "read": "read in part"
+   "read": "read"
   }
  ],
  "system": {
@@ -385,7 +385,8 @@
    ],
    "what": "Statistical validation rerun with c = b and t = g in key.tsv (docs/_validate.py): 538 tokens, 21 types, fr-modern order 4: reading -2.114 per letter; random keys -6.895 (z 6.5); key annealed onto shuffled ciphertext best -4.035 (mean -4.192, z 22.2); annealer on the real text -2.114. Verdict: pass.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
   "validation": {
@@ -418,7 +419,7 @@
    "verdict": "pass",
    "notes": "claimed per-occurrence score -2.114; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -2.114"
   },
-  "class": "read in part",
+  "class": "read",
   "method": "key recovered from ciphertext-only",
   "method_basis": "The key came from the cipher groups alone: osaplej after a day number gave janvier, the pattern of yfxofxjv gave toujours, and the remaining letters followed word by word. No plaintext or existing key was used.",
   "key": "recovered",
@@ -472,7 +473,7 @@
     "reading": "reading.md",
     "translation": "translation.md",
     "language": "fr",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.895,
     "cipher_words": 114,
     "holes": 12,

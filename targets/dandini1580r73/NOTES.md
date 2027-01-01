@@ -7,6 +7,8 @@ entry: [`targets/dandini1580/`](../dandini1580/NOTES.md), page `dandini1580.html
 
 Status: read (Lasry 2020; 96.1% of groups have a value in his file, measured 14 Oct 2026).
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 **Outcome: read from existing decipherment.** George Lasry recovered the key (DECODE attachment D3190, 24 Oct 2020)
 and decrypted the whole enclosure (D3191, from KaJo's 2017 transcription D1789). This project adds no reading: it
 measured his decryption and, on 14 Oct 2026, found that the record's own attachments date the enclosure and hold a

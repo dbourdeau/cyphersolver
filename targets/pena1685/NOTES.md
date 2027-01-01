@@ -3,6 +3,8 @@
 Status: **read in part, open avenues** (319 of 337 cipher words, 94.7%, strict count: 22 August 96 of 101 and 5 September 135 of 141 are read; 19 September 88 of 95 is read in part)
 Key state: recovered; two signs without a value
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 Archivo Histórico de la Nobleza (Toledo), OSUNA,CT.80, [D.10](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3920970), [D.11](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3920971) and [D.12](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3920972). Spanish, mostly in clear, with cipher between the sentences. The addressee is called only "Excelencia"; the archive suggests the Duke of Béjar.
 
 Method: key recovered from ciphertext-only.

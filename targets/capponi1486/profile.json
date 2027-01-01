@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "pos_030",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Archivio di Stato di Firenze, Mediceo avanti il Principato, filza XLIII, doc. 8, c. 18r (image position 30, complete: 27 cipher lines)",
    "date": "22 June 1486",
    "year": 1486,
@@ -65,7 +65,7 @@
   },
   {
    "id": "pos_032",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Archivio di Stato di Firenze, Mediceo avanti il Principato, filza XLIII, doc. 8, c. 19r (image position 32, complete: 20 cipher lines + 7 clear lines)",
    "date": "22 June 1486",
    "year": 1486,
@@ -240,7 +240,8 @@
    "what": "Viktor Kvant: full 4-page transcription and decode of all 79 cipher lines (pos_030-033, 4,981 tokens) plus 10 clear lines using Gabbrielli key 21 (a=b, C=t replacing c=z, M=l, S_I2/I=i, nulls N_33/N_100/S_TTT) and doc. 13 glosses (S_DIV=nn, S_DUCA=duca). Original 13 lines rise from 79.9% to 96.0% strict (192/200); pos_031 full page reaches 95.7% strict (376/393); overall 4-page letter reaches 92.5% strict (1,055/1,141; 94.3% incl. minor scribal slips; 0 replay mismatches).",
    "result": "worked"
   },
-  {"date": "2026-12-26", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 4956 tokens, 42 types, it-cinquecento order 4: reading -2.135 per letter; random keys -4.635 (z 5.5); key annealed onto shuffled ciphertext best -3.001 (mean -3.013, z 94.3); annealer on the real text -2.138. Verdict: pass.", "result": "worked"}
+  {"date": "2026-12-26", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 4956 tokens, 42 types, it-cinquecento order 4: reading -2.135 per letter; random keys -4.635 (z 5.5); key annealed onto shuffled ciphertext best -3.001 (mean -3.013, z 94.3); annealer on the real text -2.138. Verdict: pass.", "result": "worked"},
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 2 texts now read; class stays read in part. No word was read or counted again.", "result": "partial"}
  ],
  "outcome": {"validation": {"date": "2026-12-26", "model": "it-cinquecento", "file": "validation.tsv", "tokens": 4956, "types": 42, "tokens_per_type": 118.0, "score": -2.135, "nulls": {"random keys": {"n": 200, "mean": -4.635, "sd": 0.456, "max": -3.646, "z": 5.5, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -3.013, "sd": 0.009, "max": -3.001, "z": 94.3, "p": 0.1429}}, "power": -2.138, "verdict": "pass", "notes": "claimed per-occurrence score -2.135; polyphony 0.0; 25 unread tokens left out; annealer on the real text from random keys reached -2.138"}, 
   "class": "read in part",
@@ -291,7 +292,7 @@
     "reading": "reading_full_pos_030.txt",
     "translation": "translation_full_pos_030_en.txt",
     "language": "it",
-    "state": "read in part",
+    "state": "read",
     "cipher_words": 406,
     "holes": 48,
     "read_share": 0.882,
@@ -333,7 +334,7 @@
     "reading": "reading_full_pos_032.txt",
     "translation": "translation_full_pos_032_en.txt",
     "language": "it",
-    "state": "read in part",
+    "state": "read",
     "cipher_words": 291,
     "holes": 21,
     "read_share": 0.928,

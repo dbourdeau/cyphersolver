@@ -5,7 +5,7 @@
   "documents": [
     {
       "id": "9210",
-      "read": "read in part",
+      "read": "not read",
       "shelfmark": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.660/7, PDF pp. 68–70, reception 2891",
       "date": "22 November 1920",
       "year": 1920,
@@ -120,7 +120,8 @@
       "kind": "reading",
       "what": "The election passage can be followed. The early text and the attribution remain damaged.",
       "result": "partial"
-    }
+    },
+    {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now decoded, not read; class read in part -> not read. No word was read or counted again.", "result": "partial"}
   ],
   "outcome": {
     "validation": {
@@ -128,7 +129,7 @@
       "verdict": "not applicable",
       "notes": "Single columnar transposition. The whole-text position test in validate_columns.py uses this validator’s annealer on equal-length columns. See NOTES.md for refits."
     },
-    "class": "read in part",
+    "class": "not read",
     "key": "partial",
     "method": "key recovered from ciphertext-only",
     "method_basis": "Transposition fitted on cipher letters with the length suggested by the indicator. Two absent columns can trade places.",
@@ -240,7 +241,7 @@
         "translation": "translation.md",
         "language": "ru",
         "summary": "The Berlin mission expects Piłsudski to fall short of a majority in an election by the Sejm and Senate. The following allegation is uncorroborated.",
-        "state": "read in part",
+        "state": "decoded, not read",
         "cipher_words": 140,
         "holes": 117,
         "read_share": 0.16428571,

@@ -36,7 +36,7 @@
     "from": "Santiago",
     "to": "Washington"
    },
-   "read": "read in part"
+   "read": "read"
   },
   {
    "id": "1814-06-14",
@@ -321,10 +321,11 @@
    ],
    "what": "Proposals, not checked against the scans: 137 for 127? in the Duplicate (B.4 position 102), the raised s on 971, 338 and 485 as already rereadings, 737/618; note pointing to the two published rereadings added; no file or count changed (issue #2354, Craig Vander Galien, an AI-assisted check by his own account; not counted as a second human reader).",
    "result": "partial"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
-  "class": "read in part",
+  "class": "read",
   "key": "partial",
   "method": "read after matching with key from external sources",
   "contribution": [
@@ -347,7 +348,7 @@
     "label": "20 Feb 1813, Santiago (catalogue 639)",
     "records": "M37 roll 2 frames 0092-0094",
     "method": "read after matching with key from external sources",
-    "extent": "partial",
+    "extent": "complete",
     "basis": "The printed table WE025 (Weber 1979), by the contributor's record frozen before decoding: 385 of 437 groups read from the first frozen reading (0.881), 406 with the choices (0.929); 248 of 294 coded word places read (0.844); all nine coded passages join Manning's clear text (beling/reading_1813-02-20.md)."
    },
    {
@@ -369,7 +370,7 @@
     "decryption": "beling/decryption_1813-02-20.txt",
     "reading": "beling/reading_1813-02-20.md",
     "language": "en",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.844,
     "summary": "Writing from Santiago while the Carreras governed Chile and Lima's cruisers blockaded Valparaiso and Conception (Manning's clear text), Poinsett reports in code that he has taken a part in the revolution beyond his instructions, that a small naval force with five thousand stand of arms would insure the fall of Lima, that his journey to Arauco is really to leave the militia in patriot hands before independence is declared, and that the new governor of the bishopric, proposed by him, is at his disposal.",
     "note": "Contributed by Andrew Beling with AI agents (beling/README.md). read_share is the strict count of the coded words only: 248 of 294 word places (292 words and the supplied be and the) whose every group is a first frozen reading used as the table gives it; choice, reread, assumed-misread, hole and supplied words are not counted (264 with the 16 choice words). The contributor's 0.916 also counts Manning's clear words. The reading file marks the reread and assumed-misread words [?word]; the 16 choice words are listed in NOTES (Integration check). The decryption is laid out against Daniel Bourdeau's transcription.tsv. P0 (frame 0092) not read.",

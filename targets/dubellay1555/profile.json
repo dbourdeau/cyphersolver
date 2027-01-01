@@ -95,7 +95,8 @@
     {"date": "2026-10-24", "kind": "reading", "what": "George Lasry's report PDF (24 Oct 2026) received and extracted to lasry/report/ (summary, key image, excerpt and translation, full Readable text by folio); outcome.texts now points at his full text. Read share 0.869 (whole), 0.784 (deciphered passages); state read in part.", "result": "partial"},
     {"date": "2026-11-29", "kind": "reading", "technique": ["plaintext matching"], "what": "Brice Dudout (with Claude Opus 5.5): the contemporary decipherment ff. 62r-v (Gallica btv1b9060320r, views 65-66) copies the whole memorandum in plain text, clear and cipher parts. Transcribed (dudout/decipherment-62rv.md); the clear parts of ff. 60r-61r read on the Gallica images; the nine cipher passages aligned word by word, letter by letter where the signs are legible (dudout/alignment.md); no conflict. Most of Lasry's [?] were clear text left unread, not cipher; clear-text corrections: 'le decanat appartenoyt aux presentz' (not 'le dernier ... aux presbitres'), 'Je croy que le cardinal' (not 'car le cardinal'). Full reading dudout/reading.md: 324 words, 309 sure, 7 probable, 8 unresolved (0.954 sure, 0.975 sure + probable), as of 29 Nov 2026, before blind plate 127 (five letter shapes of the clear hands, answers pending).", "result": "partial"},
     {"date": "2026-11-29", "kind": "verification", "technique": ["other"], "what": "Lecture lettre par lettre, Brice Dudout, planche 142 (dubellay1555-lettres-2911): five letters of the clear hands, one red-framed letter per question, options drawn from an alphabet of the same hand, neighbours blurred, no whole word shown; selection rule hashed before the thumbnails and the answers; hidden controls 3/3. 60v initial of 'Pirart' = p (sure); 62r letter after 'ad' = j, 62r reads 'adjousté' (the 60v word, another hand, unresolved -> probable); 62r 'Tirad' begins with t (copyist's spelling); word after 'on se' begins with M only (stays unresolved); 62v initial of 'peyne' = I/J with a low loop, not p ('peyne' stays probable). Count after the plate: 324 words, 310 sure, 7 probable, 7 unresolved (0.957 sure, 0.978 sure + probable); before: 309 / 7 / 8.", "result": "partial"},
-    {"date": "2026-11-29", "kind": "key from source", "technique": ["plaintext matching"], "what": "Key in two layers from the alignment with ff. 62r-v (dudout/key.md): Lasry's 17 letter signs all confirmed (a c d e i l n o p r r s s t u v y); added, inferred from one passage each: f, g, m, q, x. The gap blocker 'no-key-material' did not hold: the key material is f. 62r-v.", "result": "partial"}
+    {"date": "2026-11-29", "kind": "key from source", "technique": ["plaintext matching"], "what": "Key in two layers from the alignment with ff. 62r-v (dudout/key.md): Lasry's 17 letter signs all confirmed (a c d e i l n o p r r s s t u v y); added, inferred from one passage each: f, g, m, q, x. The gap blocker 'no-key-material' did not hold: the key material is f. 62r-v.", "result": "partial"},
+    {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class stays read in part. No word was read or counted again.", "result": "partial"}
   ],
   "outcome": {
     "class": "read in part",
@@ -143,7 +144,7 @@
         "translation": "lasry/report/translation_excerpt.md",
         "language": "fr",
         "read_share": 0.869,
-        "state": "read in part",
+        "state": "read",
         "reading_review": {
           "grade": "B",
           "by": "Claude Opus 5.5",

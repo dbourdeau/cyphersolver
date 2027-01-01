@@ -3,6 +3,8 @@
 Status: **read in part**
 Key state: recovered
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 Not in the catalogue. La Lanterne (Paris), personal notices, BnF JOD-54. No image is kept here.
 
 - 24 March 1895, 16., p. 4: [bpt6k7506297g](https://gallica.bnf.fr/ark:/12148/bpt6k7506297g/f4.item); 128 signs; 27 of 29 cipher words read (93.1%, short-text floor): read

@@ -104,7 +104,7 @@
   },
   {
    "id": "map18-211",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "ASF, Mediceo avanti il Principato, XVIII doc. 211 (marked 242; recto image id 20865), not XVII doc. 211 as lead 2312 has it",
    "date": "undated (s. d. in the inventory); about 1492-94 by the context, not checked",
    "year": "unknown",
@@ -319,7 +319,8 @@
    "kind": "verification",
    "what": "A third agent read lines 2 and 7 sign by sign blind: 56 of 56 and 37 of 38 signs agree (the second sign of line 7: ss or a null). Review round 29 re-ran replay.py (same output), looked at the leaf (filza XVIII image A0000485, foliated 242, 'f. 18' top left) and confirmed the clear words between the runs; noticed that the clear text names 'el Pontano', which points to a recipient at Naples rather than the French court of the inventory (not followed up).",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now decoded, not read, 1 text now read; class stays read in part. No word was read or counted again.", "result": "partial"}
  ],
  "outcome": {
   "method": "read after matching with key from external sources",
@@ -423,7 +424,7 @@
     "reading": "aaymeloglu/ridolfi-reading.md",
     "translation": "aaymeloglu/ridolfi-reading.md",
     "language": "it",
-    "state": "read in part",
+    "state": "decoded, not read",
     "read_share": 0.367,
     "summary": "Ridolfi reports from Milan as Charles VIII comes through Lombardy: the King received at Pavia castle by the Duchess Bona; the Pavia citizens' protest against the milling duty; on the day the death of Gian Galeazzo was announced, the King's night visit to Bona and Duchess Isabella's refusal to appear; opinion in Milan that Florence cannot resist the French.",
     "note": "Reader's note (the project, 14 Nov 2026): Read the Italian and the English of the three letters as sentences: they hold together and fit the dated events. But only 104 of 283 cipher words are free of a choice between sign values, 85 were chosen by sense, and the contributor's own blind calibration got 74% of glossed words right; A connected proposal with a small secure part.",
@@ -488,7 +489,7 @@
     "reading": "piero2312/reading.md",
     "translation": "piero2312/reading.md",
     "language": "it",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.87,
     "summary": "The writer reports that Virginio has been engaged for five years at thirty thousand ducats a year, plus salt and hearth revenues he reckons at six thousand; a great expense, since Virginio could find no other employer in Italy and the King has nothing to fear from the pope.",
     "reading_review": {

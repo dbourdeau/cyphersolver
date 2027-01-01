@@ -5,7 +5,7 @@
   "documents": [
     {
       "id": "7227",
-      "read": "read in part",
+      "read": "not read",
       "shelfmark": "Le Figaro, Correspondances personnelles, 1899-10-14, 18991014-P.jpg",
       "year": 1899,
       "date": "1899-10-14",
@@ -101,10 +101,11 @@
       "kind": "verification",
       "what": "Review round 21 (PR #2957, AI agent review): crop hash matched, transcription compared with the crop (no difference), replay (3 of 13 words, 33 of 34 units) and control (z 5.69, 0 exceedances) reproduced; Reinhard's reading of 29 Nov 2026 credited.",
       "result": "worked"
-    }
+    },
+    {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now decoded, not read; class read in part -> not read. No word was read or counted again.", "result": "partial"}
   ],
   "outcome": {
-    "class": "read in part",
+    "class": "not read",
     "key": "recovered",
     "method": "read from existing decipherment",
     "method_basis": "Caesar shift -5 (each ciphertext letter shifts back five places in the 26-letter alphabet) over dot-separated abbreviated French groups ending with clear initial P.",
@@ -150,7 +151,7 @@
         "doc": "7227",
         "reading_review": {"grade": "B", "by": "PR review of #2957 (AI agent, for the maintainers); not a person", "date": "2026-12-21", "note": "Heavily abbreviated; 10 of 13 words are expansions and 'ce tai' is uncertain."},
         "language": "fr",
-        "state": "read in part",
+        "state": "decoded, not read",
         "summary": "Love you [or S., love]; send at once what I asked of you along with news of your health, a thousand kisses. P.",
         "read_share": 0.2308,
         "cipher_words": 13,

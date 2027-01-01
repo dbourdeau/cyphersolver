@@ -8,6 +8,8 @@ Nathan, was folded in on 18 Dec 2026 (pull request #2695, Feng-Yi (Hamilton) Wan
 single numbers, one disagreement between the English text and the editors' Italian translation, and two short
 groups in 11039 that are not read.
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 ## What it is
 
 In 1870 Mazzini, hidden in Genoa and Lugano, was preparing a republican rising. The spring attempts (a band in Lombardy,

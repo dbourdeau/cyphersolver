@@ -101,7 +101,7 @@
   },
   {
    "id": "11061",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Mazzini, Scritti, Ed. Naz. LXXIX, letter VMMDCII, pp. 228-230",
    "date": "[London], 28 November [1864]",
    "year": 1864,
@@ -649,7 +649,8 @@
    ],
    "what": "control.py over all sixteen letters: 115 of 115 checkable words with the real key; 2000 shuffles of the letters inside each key line give mean 0.24, max 3.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class stays read in part. No word was read or counted again.", "result": "partial"}
  ],
  "outcome": {
   "validation": {
@@ -846,7 +847,7 @@
     "reading": "reading.md",
     "translation": "translation.md",
     "language": "it",
-    "state": "read in part",
+    "state": "read",
     "cipher_words": 13,
     "holes": 3,
     "read_share": 0.769,

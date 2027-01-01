@@ -5,7 +5,7 @@
   "documents": [
     {
       "id": "caw-660-4-p71-72",
-      "read": "read in part",
+      "read": "read",
       "shelfmark": "Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), I.301.8.660 part 4, PDF pp. 71-72",
       "date": "1921-05-05",
       "year": 1921,
@@ -127,10 +127,11 @@
       "kind": "transcription",
       "what": "220 DPI scan verification (25 Dec 2026, I_301_8_660_4.pdf pp. 71-72): Four visually confirmed handwriting corrections applied after 220 DPI inspection: grp[23] 16572 -> 16512 (dotted unbarred 1 on p. 71; restores Третьим), grp[54] 34232 -> 34732 (barred 7 on p. 72), grp[57] 16429 -> 16479 (barred 7 on p. 72; restores же[л]ал replacing prior и[ск]ал), and grp[96] 03200 -> 03700 (barred 7 on p. 72). All remaining 12 marked words were verified at 220 DPI as ink-confirmed slips on this single-witness sheet (blocker set to illegible).",
       "result": "worked"
-    }
+    },
+    {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
   ],
   "outcome": {
-    "class": "read in part",
+    "class": "read",
     "key": "not applicable",
     "method": "read with known key",
     "method_basis": "Uses Craig Vander Galien's frozen targets/swet1921/key.tsv Russian substitution table unchanged together with 26-column SWET Order 011 permutation [4, 12, 19, 23, 25, 10, 0, 14, 21, 1, 15, 7, 18, 24, 3, 11, 8, 9, 22, 6, 17, 16, 2, 5, 13, 20]; 40 of 52 cipher words are exact (76.92%, 220/238 scored pairs exact = 92.4%, 0.0% unmarked differences).",
@@ -206,7 +207,7 @@
         "reading": "reading.md",
         "translation": "translation.md",
         "language": "ru",
-        "state": "read in part",
+        "state": "read",
         "reading_review": {
           "grade": "B",
           "by": "PR review of #3095 (AI agent, for the maintainers); not a person",

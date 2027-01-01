@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "RES/261/58",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Madrid, BNE, RES/261/58 (BNE Digital, id 29736cc9-91f0-4f84-b38e-93bb5f93f932)",
    "date": "14 Apr 1680",
    "year": 1680,
@@ -216,7 +216,8 @@
    "technique": ["other"],
    "what": "Eleven lines copied blind by two model readers (Claude Opus 5.6, told neither document, language, key nor reading; rule hashed beforehand): 134 of 134 groups not under review agree with the folder in each copy. Contested signs then chosen by a person (Brice Dudout) on a picture sheet. 13.14 128 to 123 (negociare) and 17.11 13 to 43 (yr) read; 11.14 75? to 45 and 14.6 45? to 46 move two key rows; semeiante becomes a hole (15.3 read three ways). Read word slots 94 to 95 of 107. docs/_validate.py not run again.",
    "result": "partial"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {"validation": {"date": "2026-12-23", "model": "es-golden-age-nospace", "file": "validation.tsv", "tokens": 236, "types": 73, "tokens_per_type": 3.23, "score": -1.934, "nulls": {"random keys": {"n": 200, "mean": -3.272, "sd": 0.143, "max": -2.962, "z": 9.4, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -2.121, "sd": 0.021, "max": -2.099, "z": 8.8, "p": 0.1429}}, "power": -2.088, "verdict": "pass", "notes": "claimed per-occurrence score -1.934; polyphony 0.0; 14 unread tokens left out; annealer on the real text from random keys reached -2.088"}, 
   "method": "key recovered based on adjacent plaintext",
@@ -224,7 +225,7 @@
   "contribution": [
     "none"
   ],
-  "class": "read in part",
+  "class": "read",
   "key": "partial",
   "fraction_read": 0.944,
   "fraction_read_method": "measured",
@@ -274,7 +275,7 @@
    {
     "doc": "RES/261/58",
     "label": "RES/261/58 · 14 Apr 1680",
-    "state": "read in part",
+    "state": "read",
     "reading_review": {"grade": "B", "by": "PR review of #3416 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-23", "note": "Connected seventeenth-century Spanish: 95 of 107 word slots are given by the key, 12 are holes and are marked. The English agrees. BNE image opened at five of the changed or doubtful places: 11.14 = 45, 13.14 = 123, 14.6 = 46 and 17.11 = 43 are supported; 15.3 is struck out and cannot be read."},
     "language": "es",
     "transcription": "transcription.txt",

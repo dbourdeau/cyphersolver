@@ -1,5 +1,7 @@
 # Ciphered colophon of the Strängnäs Sequentiarium, 1517 (Uppsala UB C 513 f. 19v; DECODE R4349) — NOTES
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 **Verdict: the manuscript holds two ciphered pieces. The long one is read in full (already in print). The six-sign one,
 which is what DECODE's note describes, is not read: it is too short.**
 

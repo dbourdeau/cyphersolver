@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "annex a, end",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "BayHStA, Gesandtschaft Paris 1447, images 136-137",
    "date": "sent 17 Jun 1799",
    "year": 1799,
@@ -308,7 +308,8 @@
    ],
    "what": "Exploratory, after the fact: best overall match in order instead of first match, same six images: key_1797.tsv 0.940, key_2.tsv 0.927, best of 200 permuted keys 0.155. The declared results stand (0.884 passed, 0.786 failed).",
    "result": "partial"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class stays read in part. No word was read or counted again.", "result": "partial"}
  ],
  "outcome": {
   "class": "read in part",
@@ -387,7 +388,7 @@
     "language": "fr",
     "reading": "reading/annex_a_end.md",
     "translation": "reading/annex_a_end_en.md",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.754,
     "summary": "The people of Berg bear the war patiently, but the rebuilding of Düsseldorf's fortifications caused such discontent that the French general turned cannon on the town; the writer asks for Berg to be put inside the line of demarcation, or for the works to be demolished."
    },

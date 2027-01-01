@@ -2,6 +2,8 @@
 
 **Status:** read in part (`15/19` sure cipher words = `78.9%`; `98/100` cipher tokens decoded mechanically by the exact 3×10 homophonic coordinate table; ciphertext-only first break, Catalogue `11463`).
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 ## Document
 
 - **Archive:** FAPECFT, Archivo Plutarco Elías Calles (El Colegio de México), `MX CM_CFCE_0020_0810`, PDF p. 28 (Estación Radio en Torreón, Coah., intercept report no. 3, 24 February 1924, sheet `(2)`).

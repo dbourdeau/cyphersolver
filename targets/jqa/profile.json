@@ -95,7 +95,7 @@
   },
   {
    "id": "no85-three-lines",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "NARA M35 reel 3 frame 0197 left (duplicate of No. 85); Ford 4:339 '[here three lines of cypher not decyphered]'",
    "date": "27 May 1812",
    "year": 1812,
@@ -125,7 +125,7 @@
   },
   {
    "id": "no85-foot",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "NARA M35 reel 3 frame 0196 left, code block lines 11-16 (duplicate of No. 85); not in Ford (4:338 ends at 'dominions.')",
    "date": "27 May 1812",
    "year": 1812,
@@ -644,7 +644,8 @@
    ],
    "what": "No. 29: blind check of the 85 disputed numbers (Andrew Beling, PR #904). Two AI agents read them from the film separately, from a list of places by Joshua Farrow, without the key and without issue #4123: they agree with each other at 79 and give our number at 78 of these. Andrew Beling looked at 13 places by eye and read another number at 1, 2, 20, 36, 46 and 75. 73 places settled, 12 open (1, 2, 14, 15, 20, 23, 27, 36, 40, 46, 67, 75): 745 of 772 words (0.965). The two copies of November had another number at all 85.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 3 texts now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
   "provenance": "mixed",
@@ -684,7 +685,7 @@
    "transcription",
    "key recovered"
   ],
-  "class": "read in part",
+  "class": "read",
   "key": "partial",
   "key_evidence": "A surviving State Department code sheet (NARA M97 roll 13, frames 1056-1057, Weber's WE028) agrees with the clerk's interlinear decodes at 0.932 (shuffled keys at most 0.044) and, on a check written down first, with the clerk's decipherment of Nos. 85 and 74 at 0.911 to 0.935 (controls at most 0.131).",
   "fraction_read_method": "measured",
@@ -885,7 +886,7 @@
     },
     "language": "en",
     "reading": "texts/no88_remainder_reading.md",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.932,
     "cipher_words": 177,
     "holes": 12,
@@ -920,7 +921,7 @@
     "decryption": "texts/no85_three_lines_decryption.md",
     "reading": "texts/no85_three_lines_reading.md",
     "language": "en",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.826,
     "cipher_words": 23,
     "holes": 4,
@@ -941,7 +942,7 @@
     "decryption": "texts/no85_foot_decryption.md",
     "reading": "texts/no85_foot_reading.md",
     "language": "en",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.909,
     "cipher_words": 55,
     "holes": 5,

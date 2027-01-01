@@ -32,7 +32,7 @@
     "image_quality": "good",
     "notes": "Nine lines, 183 columns of 78 types, 39 of them bracket-L code words; counted from t1519.txt by script (lines R1128). The 183 and the 78 types come from that first transcription (Daniel Bourdeau, t1519.txt); the full transcription dudout/R1128_transcription.txt (Brice Dudout, 3 Dec 2026) has 286 columns, and length.tokens was not updated."
    },
-   "read": "read in part"
+   "read": "not read"
   }
  ],
  "system": {
@@ -217,7 +217,8 @@
    ],
    "what": "Reading of R1128 (dudout/R1128_reading.md): readable part 75 words, 51 sure, 6 probable, 4 restored, 14 unresolved; whole letter about 169 words. In maintainer review the decryption was re-made from key and transcription (identical), and quale and sempre, which the contributor had moved to sure on the agreement of pass B and Fable's pass F, were returned to probable (a reading by Fable never moves a word to sure; the 25 Nov rule needs a blind human call): read share 51/169, about 0.302 (estimated word count); readable part 0.680. Read in part.",
    "result": "partial"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now decoded, not read; class read in part -> not read. No word was read or counted again.", "result": "partial"}
  ],
  "outcome": {
   "method": "key recovered based on plaintext from external sources",
@@ -226,7 +227,7 @@
    "transcription",
    "key recovered"
   ],
-  "class": "read in part",
+  "class": "not read",
   "key": "partial",
   "fraction_read": 0.302,
   "fraction_read_method": "estimated",
@@ -278,7 +279,7 @@
     "reading": "dudout/R1128_reading.md",
     "translation": "dudout/R1128_reading.md",
     "language": "it",
-    "state": "read in part",
+    "state": "decoded, not read",
     "read_share": 0.302,
     "summary": "The cipher block of Caprile's letter: he has let a matter run on longer than he wished, mentions his lawsuit ({lite}) against an adversary and a messer [Ioanni] {Bornamissa}, and closes with the subscription of a most devoted servant and an offer of service; the right half is faded.",
     "note": "Whole letter about 169 words (estimate): 51 sure, 10 probable, 4 restored, about 104 unresolved, most in the faded zone; readable left part 51 of 75 sure. {et} {contra} (line 1) rest on Fable's pass F alone; {quale} and {sempre} stay probable in maintainer review (two model passes agreeing is not a blind human call).",

@@ -20,6 +20,8 @@ The heading specifies *Clave Enrique*. The six runs use Daniel Bourdeau’s publ
 
 **Status: read in part.** Álvaro Obregón to Fernando Torreblanca for Ing. Francisco A. Salido, Nogales, Sonora, 30 April 1927, telegram no. 30. [FAPECFT, Archivo Fernando Torreblanca, Fondo Álvaro Obregón, inv. 827 (2), ff. 72–77, UNM 6761 pp. 26–31](https://econtent.unm.edu/digital/api/collection/fapecft/id/6761/download#page=26).
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 **Read with known key.** This is the first modern reading of the enciphered passages of no. 30 found in the [sources checked](PRIOR_ART.md). Priority remains unknown. The office had deciphered the message by the evening of 30 April. [Torreblanca’s acknowledgement on p. 32](https://econtent.unm.edu/digital/api/collection/fapecft/id/6761/download#page=32) says he was sending it to Pancho Salido. No copy of that decipherment turned up in the files checked.
 
 [Spanish](reading.md) · [English](translation.md) · [Transcription](TRANSCRIPTION.txt) · [Literal decryption by run](decryption.txt) · [Key](KEY.tsv)

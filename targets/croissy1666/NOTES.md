@@ -3,6 +3,8 @@
 Status: read in part, 3,444 of the 3,796 cipher words (90.7%). The French runs on without a break. Of the 352 holes, 255 are misspellings by the clerk who enciphered. In 162 holes the prints of 1865 and 1905 have the word; it is shown there, marked, and not counted.
 Key state: S. Tomokiyo's published key ("Colbert-Croissy Cipher (1666)", Cryptiana), with the values that the ministry's own decipherments of sister letters in the same volume prove.
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 **These texts were known before.** B. E. Simson printed most of the letters of 11 and 12 February in French in 1865, from the archive of the foreign ministry in Paris, and gave the letter of 20 February mostly as a German summary. G. Pagès printed more pieces in 1905. S. Tomokiyo found the enciphered copies in the Colbert papers, listed them as not deciphered, and published the key that opens them. New here are the full text of the cipher copies, their translation, and the passages whose French we did not find in the books we searched (15 passages, 3,010 words, printed in full below).
 
 Three figures, kept apart:

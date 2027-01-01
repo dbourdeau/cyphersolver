@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "f218-219",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "BnF fr. 15572 ff. 218r-219r (Gallica btv1b9061879d, views 225 right and 226)",
    "date": "May 1586",
    "year": 1586,
@@ -257,7 +257,8 @@
   },
   {"date": "2026-10-24", "kind": "verification", "what": "Read bar applied per document (v10): 1 of 1 documents marked read measure under 95% of words read as sense (v2_score explicit holes) and are now read in part; read_share recorded for each.", "result": "partial"},
   {"date": "2026-11-12", "kind": "verification", "technique": ["key matching", "contextual inference"], "what": "Brice Dudout (Claude Opus 5.5): f. 120 r c15-c19, c24-c31, v c03-c05 re-read sign by sign on Gallica views 246-247 (full resolution), transcription frozen by SHA-256 before decoding: 8 signs changed (w -> w2 'il m'est', 9 -> q+ 'spe[ci]alement', ls -> S 'au ser[v]ice', B -> 6b, two v-with-bar signs, an 8-shaped g), 13 doubtful signs listed. One pre-registered measure on the 16 lines (453 tokens, key unchanged): 0.903 vs 0.909 for the earlier transcription, every one of 400 controls below (permuted keys max 0.428, shuffled text max 0.695): the second pre-registered criterion (re-read >= earlier transcription) FAILED, the corrections rest on the sign forms and not on a score. Reading counted with the 95% rule: 88.3% -> 90.0% of letters sure or probable (89.4% sure only; both under 95%) (dudout/README.md). Integration check 12 Nov 2026: measure and counts reproduced; line r28 spot-checked on the Gallica image.", "result": "partial"},
-  {"date": "2026-11-26", "kind": "verification", "technique": ["manual reconstruction", "contextual inference"], "what": "Brice Dudout (with an AI agent; the reader is not independent of the reading): blind shape plate on Gallica views 246-247, nine doubtful forms of f. 120 plus three hidden controls (3 of 3 passed); selection rule and frames hashed 25 Nov before any vignette, answers one pass. Six forms confirmed, three changed (r c09 #15 r -> vbar, r c31 #6 curlo -> 6b, v c03 last lambda -> delta). Transcription frozen by SHA-256, decoded with the key unchanged, no value added to the key. Reading counted with the 95% rule: 90.0% -> 91.6% of letters sure or probable (1,355 sure, 16 probable, 55 restored, 71 unresolved of 1,497; sure only 90.5%), still under 95%, so f. 120 stays decoded, not read (dudout/READING-2511.md). Counts reproduced at integration with dudout/scripts/count95.py.", "result": "partial"}
+  {"date": "2026-11-26", "kind": "verification", "technique": ["manual reconstruction", "contextual inference"], "what": "Brice Dudout (with an AI agent; the reader is not independent of the reading): blind shape plate on Gallica views 246-247, nine doubtful forms of f. 120 plus three hidden controls (3 of 3 passed); selection rule and frames hashed 25 Nov before any vignette, answers one pass. Six forms confirmed, three changed (r c09 #15 r -> vbar, r c31 #6 curlo -> 6b, v c03 last lambda -> delta). Transcription frozen by SHA-256, decoded with the key unchanged, no value added to the key. Reading counted with the 95% rule: 90.0% -> 91.6% of letters sure or probable (1,355 sure, 16 probable, 55 restored, 71 unresolved of 1,497; sure only 90.5%), still under 95%, so f. 120 stays decoded, not read (dudout/READING-2511.md). Counts reproduced at integration with dudout/scripts/count95.py.", "result": "partial"},
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class stays read in part. No word was read or counted again.", "result": "partial"}
  ],
  "outcome": {
   "method": "read with known key",
@@ -413,7 +414,7 @@
     "reading": "f218_219_harumi/f218_219_reading.md",
     "translation": "f218_219_harumi/f218_219_en.md",
     "read_share": 0.922,
-    "state": "read in part",
+    "state": "read",
     "note": "24 Oct 2026: 92.2% of the words of f218_219_harumi/f218_219_reading.md read as sense (v2_score explicit holes); coherent sentences but under the 95% read bar, so read in part."
    },
    {

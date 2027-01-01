@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "t1",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.5/156, tomo II, PDF pp. 16-19, 22",
    "date": "16-21 April 1920",
    "year": 1920,
@@ -112,10 +112,11 @@
    "kind": "verification",
    "what": "Review by an AI agent for the maintainers: the key was run over the transcription by a separate script. Compared with the scan (exp. 156, tomo II, PDF pp. 16-19 and 22): seven places corrected; seven bracketed words become whole.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
   "method_basis": "41 letter codes covering 490 of 498 numeric tokens recovered via SA and homophone-structure analysis; 8 single-use nomenclator codes left open.",
@@ -159,7 +160,7 @@
     "reading": "reading.md",
     "translation": "translation.md",
     "language": "es",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.8235,
     "cipher_words": 102,
     "holes": 18,

@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "4203",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Centro de Estudios de Historia de México Carso, Fondo XXI-4, Telegramas del Primer Jefe del Ejército Constitucionalista, April 1915 (seen in the Museo Soumaya reproduction)",
    "date": "20 [April 1915]",
    "year": 1915,
@@ -110,7 +110,8 @@
    ],
    "what": "control.py: 85% of the decoded letters fall in Spanish words of 3+ letters (repository lexicon); 2000 random keys over the same 18 letters: mean 24%, max 72%, none as high.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
   "validation": {
@@ -121,7 +122,7 @@
    "verdict": "not applicable",
    "notes": "Short text; control.py is the test"
   },
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
   "method_basis": "No key or decipherment exists for this telegram; the substitution was solved from its own 80 groups.",
@@ -177,7 +178,7 @@
     "reading": "reading.md",
     "translation": "translation.md",
     "language": "es",
-    "state": "read in part",
+    "state": "read",
     "cipher_words": 12,
     "holes": 3,
     "read_share": 0.75,

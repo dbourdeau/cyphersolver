@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "garnet19nov1594",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Stonyhurst, Anglia, no. 82 (as cited in print); Foley, Records IV (1878), p. 49",
    "date": "19 November 1594",
    "year": 1594,
@@ -101,7 +101,8 @@
    ],
    "what": "Review: signs compared with the page images and decoded again by script.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
   "validation": {
@@ -112,7 +113,7 @@
    "verdict": "not applicable",
    "notes": "Short text; see NOTES.md, Checks"
   },
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
   "method": "read from existing decipherment",
   "method_basis": "Foley (1878) prints an old decipherment above the numbers; two of its words are corrected here.",
@@ -168,7 +169,7 @@
     "reading": "reading.md",
     "translation": "translation.md",
     "language": "en",
-    "state": "read in part",
+    "state": "read",
     "cipher_words": 44,
     "holes": 5,
     "read_share": 0.886,

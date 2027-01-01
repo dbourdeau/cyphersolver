@@ -2,6 +2,8 @@
 
 Status: read in part
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 Catalogue: "Palm (Germany) to Visconti / Staremberg, 2 ciphertexts" (DECODE R7927, R7930). Karl Joseph von Palm was
 the Emperor Charles VI's resident in London; he was expelled in 1727. Staremberg is presumably Count Konrad Sigmund
 Starhemberg, Imperial envoy (d. 1727). Session 21 Sept 2026.

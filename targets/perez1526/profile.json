@@ -151,7 +151,7 @@
   },
   {
    "id": "letter 6",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Biblioteca Nacional de España, MSS/20214/6, letter 6 (Biblioteca Digital Hispánica 0000186702)",
    "date": "parts of about 1, 9 and 11 February 1527",
    "year": 1527,
@@ -187,7 +187,7 @@
   },
   {
    "id": "letter 11",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Biblioteca Nacional de España, MSS/20214/6, letter 11 (Biblioteca Digital Hispánica 0000186702)",
    "date": "12 October 1527",
    "year": 1527,
@@ -316,10 +316,11 @@
    "what": "1,237 of 1,281 cipher words read by the strict count; letters 2-5 read, 6 and 11 read in part.",
    "result": "partial"
   },
-  {"date": "2026-12-24", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 2324 tokens, 249 types, es-golden-age order 4: reading -1.846 per letter; random keys -3.153 (z 8.8); key annealed onto shuffled ciphertext best -2.254 (mean -2.265, z 39.2); annealer on the real text -1.986. Verdict: pass.", "result": "worked"}
+  {"date": "2026-12-24", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 2324 tokens, 249 types, es-golden-age order 4: reading -1.846 per letter; random keys -3.153 (z 8.8); key annealed onto shuffled ciphertext best -2.254 (mean -2.265, z 39.2); annealer on the real text -1.986. Verdict: pass.", "result": "worked"},
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 2 texts now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {"validation": {"date": "2026-12-24", "model": "es-golden-age", "file": "validation.tsv", "tokens": 2324, "types": 249, "tokens_per_type": 9.33, "score": -1.846, "nulls": {"random keys": {"n": 200, "mean": -3.153, "sd": 0.148, "max": -2.826, "z": 8.8, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -2.265, "sd": 0.011, "max": -2.254, "z": 39.2, "p": 0.1429}}, "power": -1.986, "verdict": "pass", "notes": "claimed per-occurrence score -1.846; polyphony 0.0; 40 unread tokens left out; annealer on the real text from random keys reached -1.986"}, 
-  "class": "read in part",
+  "class": "read",
   "key": "partial",
   "key_evidence": "The Sessa key, taken from other letters, gives 95.8% matching letters against the chancery decipherment of letter 5 (best of 200 shuffled keys 29%).",
   "method": "read with known key",
@@ -498,7 +499,7 @@
     "reading": "reading_L6_es.md",
     "translation": "translation_L6_en.md",
     "language": "es",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.947,
     "cipher_words": 302,
     "holes": 16,
@@ -514,7 +515,7 @@
     "reading": "reading_L11_es.md",
     "translation": "translation_L11_en.md",
     "language": "es",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.868,
     "cipher_words": 76,
     "holes": 10,

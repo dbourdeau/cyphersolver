@@ -2,6 +2,8 @@
 
 Status: read in part. All five cipher letters of 1730 in this file are decoded with the code book of the time: 489 of 499 cipher words (98.0%). Four of the letters are over 95%; the shortest (17 August, 17 words) has three open words.
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 Gelders Archief (Arnhem), 0613 Familie Bentinck / Aldenburg Bentinck, inv. 3889, 79 scans.
 Permalink: https://proxy.archieven.nl/0/9F5C2770E8A342E0A4384AC604A46608. No scan is in this folder.
 

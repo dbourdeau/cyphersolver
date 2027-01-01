@@ -63,7 +63,7 @@
     "image_quality": "fair",
     "notes": "Numbers written out as Syriac words. Macomber's inventory also prints the text."
    },
-   "read": "read in part"
+   "read": "not read"
   }
  ],
  "system": {
@@ -149,7 +149,8 @@
    "kind": "literature search",
    "what": "Macomber's inventory and web searches: no solution found.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now decoded, not read; class stays read in part. No word was read or counted again.", "result": "partial"}
  ],
  "outcome": {
   "class": "read in part",
@@ -203,7 +204,7 @@
     "reading": "reading_b.txt",
     "translation": "translation.txt",
     "language": "syr",
-    "state": "read in part",
+    "state": "decoded, not read",
     "cipher_words": 4,
     "holes": 3,
     "read_share": 0.25,

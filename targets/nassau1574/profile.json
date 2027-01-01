@@ -110,7 +110,7 @@
   },
   {
    "id": "4616",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "The Hague, Koninklijk Huisarchief, A 11/XIV D/13a (WVO 4616)",
    "date": "12 April 1574",
    "year": 1574,
@@ -382,7 +382,8 @@
    ],
    "what": "Statistical validation (docs/_validate.py): 3322 tokens, 166 types, fr-1600-letters order 4: reading -2.047 per letter; random keys -5.735 (z 17.2); key annealed onto shuffled ciphertext best -3.523 (mean -3.554, z 52.3); annealer on the real text -3.1. Verdict: pass.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class stays read in part. No word was read or counted again.", "result": "partial"}
  ],
  "outcome": {
   "validation": {
@@ -581,7 +582,7 @@
     "reading": "reading_4616.md",
     "translation": "translation_4616.md",
     "language": "fr",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.938,
     "cipher_words": 65,
     "holes": 4,

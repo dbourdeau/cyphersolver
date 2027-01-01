@@ -85,7 +85,7 @@
     "image_quality": "poor",
     "notes": "Found and transcribed by minimumnz (issue #2577, AI transcription with OpenAI Codex, no person); checked on the crop by the PR review of 17 Dec 2026. The first letter of each of the last two groups is blotted (Yt or Vi; ipxbt or jpxbt) and is marked ? in transcription.txt."
    },
-   "read": "read in part"
+   "read": "read"
   },
   {
    "id": "1895-03-16",
@@ -365,7 +365,7 @@
     "image_quality": "good",
     "notes": "Transcribed from the facsimile; the BnF Europeana OCR of the column was used only to find the notice and differs from the print in several groups (NOTES.md, Transcription doubts)."
    },
-   "read": "read in part"
+   "read": "read"
   },
   {
    "id": "1895-06-11",
@@ -421,7 +421,7 @@
     "image_quality": "good",
     "notes": "Transcribed from the facsimile; the BnF Europeana OCR of the column was used only to find the notice and differs from the print in several groups (NOTES.md, Transcription doubts)."
    },
-   "read": "read in part"
+   "read": "read"
   },
   {
    "id": "1895-06-22",
@@ -505,7 +505,7 @@
     "image_quality": "good",
     "notes": "Transcribed from the facsimile; the BnF Europeana OCR of the column was used only to find the notice and differs from the print in several groups (NOTES.md, Transcription doubts)."
    },
-   "read": "read in part"
+   "read": "read"
   },
   {
    "id": "1895-08-03",
@@ -769,11 +769,12 @@
    "kind": "verification",
    "what": "PR #2303 (minimumnz with Gemini 4 Neon, an AI transcription, no person): ten of the notices (catalogue 9648-9657) were transcribed independently from the Gallica page-4 facsimiles (openapi.bnf.fr IIIF, view f4) and read with the Caesar shift 15 key of this folder. The maintainers found the ten transcriptions identical, group for group, to those already here; the PR was closed as a duplicate of this folder (one key, one entry). Recorded as an independent transcription check of those ten notices; no reading or count changes.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
   "validation": {"date": "2026-12-17", "model": "fr-modern", "file": "validation.tsv", "tokens": 492, "types": 24, "tokens_per_type": 20.5, "score": -2.529, "nulls": {"random keys": {"n": 200, "mean": -7.932, "sd": 0.739, "max": -5.608, "z": 7.3, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -4.458, "sd": 0.116, "max": -4.316, "z": 16.6, "p": 0.1429}}, "power": -2.529, "verdict": "pass", "notes": "claimed per-occurrence score -2.529; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -2.529"},
-  "class": "read in part",
+  "class": "read",
   "method": "key recovered from ciphertext-only",
   "method_basis": "The key came from pattern words in the cipher groups of the correspondence itself (idjydjgh = toujours, yt ipxbt = je t'aime), not from any plaintext or existing key.",
   "key": "recovered",
@@ -819,7 +820,7 @@
     "reading": "reading.md",
     "translation": "translation.md",
     "language": "fr",
-    "state": "read in part",
+    "state": "read",
     "summary": "A courtship carried on in Le Matin's personal column: a soldier (on duty, confined to barracks, on manoeuvres) and a young woman arrange meetings, beg for letters, seek an uncle's, a mother's and the parents' consent, and in August plan to be at Auffay.",
     "read_share": 0.796,
     "cipher_words": 93,

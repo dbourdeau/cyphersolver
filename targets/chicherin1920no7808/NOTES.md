@@ -2,6 +2,8 @@
 
 Status: in progress. Read in part: 62 of 74 words (83.8%) stand whole in the key output; 12 are corrected. The column order is confirmed on two other telegrams (karakhan1920no340, salambo1920no05395).
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 The Warsaw copy carries 538 alphabetic cipher positions in 108 groups across two leaves. A fitted order for 25 ragged columns gives a provisional reading. The cipher body has a separate address to Brodovsky from Tsentrokrest, in reply to no. 342. It reports the rejection of a draft decree about supporting citizens of the Russian Soviet Federative Socialist Republic abroad, followed by instructions about relief and about requesting an allocation. [Article](WRITEUP.md) · [Literal projection](decryption.txt) · [Russian](reading-ru.md) · [English](translation.md)
 
 ## Witness and transcription doubts

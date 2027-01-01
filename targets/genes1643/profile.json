@@ -170,10 +170,11 @@
    "kind": "verification",
    "what": "Marking round of the decrypt audit: in reading.md the two unmarked emendations bracketed without changing a letter (man[da]r, [ne]gocio), and the Conventions line extended (V. M. for code 270, b/v modernised). Hole rate (v2_score.py, text only) 0.094 before, 0.105 after. The count 115 certain / 16 restored was not redone.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
   "method": "key recovered based on plaintext from external sources",
   "method_basis": "Key learned from other letters of the same cipher with their contemporary plain originals, validated on a held-out pair, then applied to 3598,44.",
@@ -219,7 +220,7 @@
     "reading": "reading.md",
     "translation": "translation.md",
     "language": "es",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.869,
     "summary": "January 1643: Tortona has just been retaken, the war with France weighs on the Milanese, and Madrid is pressing the Italian princes bound to Spain to send troops. The ambassador at Genoa, Juan de Eraso, has forwarded the King’s letter to Grand Duke Ferdinand II de’ Medici. The answer comes back: the Grand Duke refers the matter to his resident in Madrid. Eraso tells the King, in cipher, that this is a way of playing for time.",
     "reading_review": {

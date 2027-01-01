@@ -3,6 +3,8 @@
 Status: read in part (contributed by Andrew Beling, with AI agents). Every leaf of the series without a running decipherment
 (ff. 324-539) is read; the holes and what would close them are under "Remaining gaps".
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 30 December 2026: letters 18, 19, 25 and 27 set to read: 98 of 102, 379 of 393, 153 of 154 and 259 of 269. 18, 19 and 27 count words written over the figures at the time (issue #4889); 18, 19 and 25 count figures that a person confirmed on enlarged images. Fifteen of the 28 texts are read.
 
 Holder: University of Pennsylvania Libraries, Kislak Center for Special Collections, Oversize Ms. Codex 534 (despatches of the

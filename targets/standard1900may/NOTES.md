@@ -2,6 +2,8 @@
 
 Status: read in part (29 Dec 2026). One notice, 65 cipher words, 252 cipher characters (24 distinct printed symbols: 23 genuine cipher symbols plus 1 single-occurrence slip `c`). Counting the worn `f` in the first `fy` (narrowed by the image to `{f, i, t}`, settled by the key established across 22 other occurrences of `f`), 58 of 65 cipher words (89.2%) and 245 of 252 units (97.2%) match the recovered key exactly; from the image alone without that worn glyph, 57 of 65 words (87.7%) match. All 7 remaining words have single-character compositor or author slips preserved verbatim as holes. Key state: recovered from the ciphertext alone. No earlier reading was found.
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 ## The notice
 
 | Issue | Place | Type | Cipher words | Exact | Image-only exact | Holes | Read before us |

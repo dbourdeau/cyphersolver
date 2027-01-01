@@ -5,6 +5,8 @@ Status: in progress. Read in part: **1,439 of 1,627 cipher words (88.4%)**, 188 
 cuts of the transcription, a word counted only if its groups give it letter for letter. An AI reviewer read the French as
 sentences (grade B); no person has. The class is for the maintainers to confirm. No page yet: workable gaps are left.
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 **Count of 21 December 2026** (words.tsv, not changed): 1,629 cipher words; sure 1,302 (79.9%), probable 252 (15.5%), restored
 33 (2.0%), unresolved 36 (2.2%), "Q" 5 (0.3%), the four-digit group 2529 not resolved 1 (0.1%). Recount after review
 (PR #2927): the earlier 1,624 words and 80.2% left out the 5 Q words and counted 2529 as sure.

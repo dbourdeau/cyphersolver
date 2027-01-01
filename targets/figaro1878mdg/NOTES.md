@@ -2,6 +2,8 @@
 
 Status: no write-up (read from existing decipherment; by Daniel Navarro Leiva). Measured: read in part (35/40 words = 87.5% across 4 notices, 5 holes; the replay counts 36 exact or i/y, because the unresolved [ursane] is plain key output; `#5710`, `#5711`, `#5713` pass the short-text read rule while `#5834` is `read in part` due to 3 holes including the unresolved passage `MTARTUESURSANEASMIRNE`).
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 ## Overview
 - **Series**: Four dated *Le Figaro* personal notices headed `G. D. M. P.`, `M. D. G.`, or `G. D. M.` sharing the same prefix-free decimal monoalphabetic substitution (`1–9` and `10, 30, 40, 50, 60, 80, 90`, where `0` terminates a two-digit multiple of ten).
 - **Prior art**: Daniel Navarro Leiva published prior readings of all four notices (`Dani-Navarr0/Ciphers`, `1878-1879 M. D. G. family/`). Reinhard's repository (`aureleindicia/figaro-cryptogrammes`) only lists them in its inventory, marked unsolved (`non-resolus`); no reading by Reinhard was found. One root `key.tsv` and one root `replay.py` drive all four notices.

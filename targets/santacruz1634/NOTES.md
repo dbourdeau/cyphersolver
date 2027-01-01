@@ -5,6 +5,8 @@ D.113 91 of 94, 96.8%; D.99 130 of 136, 95.6%; D.107 103 of 110, 93.6%; D.118 16
 of 1634-1635; the holes are codes no sibling decipherment values, plus two stained or inked groups in D.99. Written up
 (`docs/santacruz1634.html`).
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 30 December 2026: D.118 set to read by the rule of issue #4889 (words given by a clear copy of the same message count). 18 of 19 cipher words, by the short-text floor. Four of the six letters are read.
 
 Contributed by Craig Vander Galien (GitHub @CraigVG, ORCID 0009-0002-7714-2210): issue #1548 (D.113, round 27, 9 Dec

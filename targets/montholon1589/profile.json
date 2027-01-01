@@ -5,7 +5,7 @@
   "documents": [
     {
       "id": "fr4715-f50r-1589oct30",
-      "read": "read in part",
+      "read": "read",
       "shelfmark": "BnF Francais 4715, no. 27, f. 50r (Gallica ark:/12148/btv1b52509819x, canvas 115)",
       "date": "30 October 1589",
       "year": 1589,
@@ -193,7 +193,8 @@
       "kind": "verification",
       "what": "Andrew Beling, with AI agents: ran decode.py --check, docs/_replay.py --check (1,251/1,277 valued words exact = 98.0%, 4,411/4,457 valued units exact = 99.0%, 0 unmarked diffs), control.py (fr-1600-letters, N=2,000, real -1.8897 vs null mean -4.2726, z = +6.34, 0/2000 exceed), and docs/_validate.py (fr-1600-letters, z = +7.3 vs random keys, z = +145.4 vs shuffled refit, verdict: pass).",
       "result": "worked"
-    }
+    },
+    {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
   ],
   "outcome": {
     "validation": {
@@ -226,7 +227,7 @@
       "verdict": "pass",
       "notes": "claimed per-occurrence score -1.888; polyphony 0.0; 4 unread open-code tokens left out; annealer on the real text from random keys reached -1.891"
     },
-    "class": "read in part",
+    "class": "read",
     "key": "recovered",
     "first_break": false,
     "method": "read with known key",
@@ -290,7 +291,7 @@
       {
         "doc": "fr4715-f50r-1589oct30", "reading_review": {"grade": "B", "by": "PR review of #5325 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-30", "note": "Read whole. Most of it is good French news from Tours, but lines on Champagne, La Trimoule and the arrest are broken by open codes and slips: 370 of 390 words (94.9%)."},
         "label": "Jerome de Montholon to the Duke of Nevers, Tours, 30 October 1589 (no. 27, f. 50r)",
-        "state": "read in part",
+        "state": "read",
         "language": "fr",
         "transcription": "transcription_1589oct30.txt",
         "decryption": "decryption_1589oct30.txt",

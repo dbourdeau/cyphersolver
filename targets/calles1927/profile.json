@@ -75,7 +75,7 @@
   },
   {
    "id": "cfce-2141-p28",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "FAPECFT, Archivo Plutarco Elías Calles, \"Elías, Arturo M. (1926-1927)\", El Colegio de México MX CM_CFCE_0020_2141, PDF p. 28",
    "date": "29 January 1927",
    "year": 1927,
@@ -245,7 +245,7 @@
   },
   {
    "id": "cfce-2143-p35",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "FAPECFT, Archivo Plutarco Elías Calles, \"Elías, Arturo M. (1926-1927)\", El Colegio de México MX CM_CFCE_0020_2143, PDF p. 35-36",
    "date": "19 March 1927",
    "year": 1927,
@@ -395,10 +395,11 @@
    ],
    "what": "Maintainers' review: decode.py gives the printed lines for all 1,450 letters; the table contains all 67 cells of key.tsv; the 63 cells predicted in #3557 are all right; eight rows are the one sequence slid, as stated. Scans not opened.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 2 texts now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
   "method": "key recovered based on adjacent plaintext",
   "method_basis": "Key from the sender's clear draft (first telegram) and from office decipherments of sixteen other telegrams in the same files (table of ten rows).",
@@ -522,7 +523,7 @@
     "reading": "readings/cfce-2141-p28.md",
     "translation": "translations/cfce-2141-p28.md",
     "language": "es",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.786,
     "cipher_words": 14,
     "holes": 3,
@@ -628,7 +629,7 @@
     "reading": "readings/cfce-2143-p35.md",
     "translation": "translations/cfce-2143-p35.md",
     "language": "es",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.887,
     "cipher_words": 186,
     "holes": 21,

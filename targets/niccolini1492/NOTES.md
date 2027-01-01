@@ -3,6 +3,8 @@
 Status: **read in part**
 Key state: recovered
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 Catalogue 2380. No image is kept here.
 
 - 3 August 1492 (doc. 42): [Archivio di Stato di Firenze, Mediceo avanti il Principato (MAP), LXXIV, doc. 42, c. 90r](https://archiviodistatofirenze.cultura.gov.it/map/riproduzione/?id=81477); 94 signs; 26 of 30 cipher words (86.7%): read in part

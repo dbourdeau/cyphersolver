@@ -3,6 +3,8 @@
 Status: **read in part**
 Key state: recovered
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 Not in the catalogue. Aftonbladet (Stockholm), personal notices, Kungliga biblioteket, data.kb.se. No image is kept here.
 
 - 30 September 1873, p. 4: [dark-99901](https://data.kb.se/dark-99901/part/1/page/4); 119 signs; 18 of 22 cipher words (81.8%): read in part

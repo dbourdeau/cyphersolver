@@ -2,6 +2,8 @@
 
 Status: read in part.
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 ## Document
 Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.657, part 1, PDF p. 126, lower half: Radio 157/ch, Lwów intercept 690, sent 14 February 1922, 43 groups announced (41 on the sheet with the address). Typescript, no gloss. Scan: `I_301_8_657_1.pdf` of wbh.wp.mil.pl, read in the Wayback Machine copy of 3 July 2020. No image is included.
 

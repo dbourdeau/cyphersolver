@@ -4,6 +4,8 @@ Status: read in part (9 Dec 2026, round 27): three letters in key B, 1,089 of 1,
 D.61 648 of 788 (82.2%), D.75 363 of 451 (80.5%), D.80 78 of 98 (79.6%). Key B rebuilt by the contributor from
 contemporary decipherments of sibling letters in the same unit; written up (`docs/santacruz1632.html`).
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 Contributed by Craig Vander Galien (GitHub @CraigVG, ORCID 0009-0002-7714-2210), issues #1545 (catalogue 4395),
 #1546 (4396) and #1547 (4398), 9 Dec 2026. Edition: https://github.com/CraigVG/santa-cruz-1632-1634-ciphers
 (commit c3084da), copied into `vandergalien/` unchanged (text and key CC BY 4.0, code MIT, per its LICENSE). The fourth

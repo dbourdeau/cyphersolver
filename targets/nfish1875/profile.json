@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "berlin-1875-12-07",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "National Archives (US), RG 59, M44 roll 28 (Despatches from U.S. Ministers to Germany, Vol. 10), NAID 188823121, frame 0247 (Enclosure 4 to No. 220)",
    "date": "7 Dec 1875",
    "year": 1875,
@@ -124,11 +124,12 @@
    "kind": "literature search",
    "what": "Checked NARA M44 roll 28 adjacent frames, outgoing Department instructions to Germany (M77), FRUS (1875-1876), and web sources for Nicholas Fish's 7 December 1875 cable; no printed clear text found, while Despatch No. 220 (8 December 1875) corroborates the exact meeting with von Bulow and ad referendum response.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
   "provenance": "contributed",
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
   "key_file": "key.tsv",
   "method": "key recovered from ciphertext-only",
@@ -180,7 +181,7 @@
     "decryption": "decryption/berlin-1875-12-07.txt",
     "reading": "reading/berlin-1875-12-07.md",
     "language": "en",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.774,
     "cipher_words": 53,
     "holes": 12,

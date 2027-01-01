@@ -3,6 +3,8 @@
 Status: read in part. 9 of 12 cipher words read with nothing supplied; 3 more with letters supplied where an
 overtyped or smudged group cannot be read. 74 of 80 groups legible; the key gives the reading's letter at all 74.
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 ## What it is
 
 A telegram form of the Telégrafos Nacionales, received at the Palacio Nacional, Mexico City: "12 Tetela de Ocampo 20

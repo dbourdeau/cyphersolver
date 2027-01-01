@@ -5,7 +5,7 @@
   "documents": [
     {
       "id": "santa-cruz-c50-d213",
-      "read": "read in part",
+      "read": "read",
       "shelfmark": "AHNOB, SANTA CRUZ,C.50,D.213 (PARES 12877198), images 32-38",
       "date": "6 December 1630",
       "year": 1630,
@@ -72,7 +72,7 @@
     },
     {
       "id": "santa-cruz-c50-d214",
-      "read": "read in part",
+      "read": "read",
       "shelfmark": "AHNOB, SANTA CRUZ,C.50,D.214 (PARES 12877198), image 40 (cipher), 41 (docket); catalogue 4745",
       "date": "Madrid, [day blank] September 1631 (docket: 15 September 1631)",
       "year": 1631,
@@ -106,7 +106,7 @@
     },
     {
       "id": "santa-cruz-c51-d60",
-      "read": "read in part",
+      "read": "read",
       "shelfmark": "AHNOB, SANTA CRUZ,C.51,D.60 (PARES 12877418), images 50-52; catalogue 4394",
       "date": "Madrid, 4 June 1632",
       "year": 1632,
@@ -140,7 +140,7 @@
     },
     {
       "id": "santa-cruz-c50-d104",
-      "read": "read in part",
+      "read": "read",
       "shelfmark": "AHNOB, SANTA CRUZ,C.50,D.104 (PARES 12876939), image 22 (cipher), 23 (docket); catalogue 5483",
       "date": "Madrid, 30 June 1627",
       "year": 1627,
@@ -170,7 +170,7 @@
     },
     {
       "id": "santa-cruz-c51-d6",
-      "read": "read in part",
+      "read": "read",
       "shelfmark": "AHNOB, SANTA CRUZ,C.51,D.6 (PARES 12742545), image 13 (cipher), 14 (docket); catalogue 5482",
       "date": "Madrid, 29 June 1631 (the duplicate)",
       "year": 1631,
@@ -383,10 +383,11 @@
       "kind": "verification",
       "what": "Added 4 D.48/D.50 attestations for SL=z/c in 4745/key.json; upgraded fur=du (D.7/D.8 Dunquerque) and 17=o (D.48/D.49 alojado) to Grade D in 4394/key.json (+5 sure: duda, duque, duplicado, o x2; 463/528 codex, 473/528 reconciled via decode_1634.py / replay.check_new); restored 9 literal key_K6A.tsv words (+6 slots) in D.213 reading_marked.md (1,066/1,178). Five-letter total: 1,815 of 2,044 sure (88.8%).",
       "result": "partial"
-    }
+    },
+    {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 5 texts now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
   ],
   "outcome": {
-    "class": "read in part",
+    "class": "read",
     "key": "recovered",
     "method": "key recovered based on plaintext from external sources",
     "method_basis": "Key rebuilt from contemporary cipher/decipherment pairs of the same correspondence, validated on a held-out pair, then applied to an undeciphered letter. D.214 and D.60 (round 29): the same key, extended by values aligned on further cipher/decipherment pairs of the same correspondence (PARES 12877418). D.104 and D.6 (round 31): the same key, extended by pairs of the same fonds including D.7/D.8 (1631) and D.96/D.97 (1627).",
@@ -471,7 +472,7 @@
         "reading": "reading.md",
         "translation": "translation.md",
         "language": "es",
-        "state": "read in part",
+        "state": "read",
         "summary": "October 1630: before besieged Casale, the French and Spanish armies are about to fight when a young papal envoy, Giulio Mazarini, rides between the lines and wrests an agreement. On 6 December Philip IV answers his governor of Milan, the Marquis of Santa Cruz, in cipher: he approves the agreement, which “restored the reputation” of a discredited Emperor, wants a peace concluded before March, orders a secret inquiry into the army’s unreadiness, insists that Casale and Mantua stay guarded by the Emperor and that the Milanese be fortified — “and above all do not spend a single real badly”.",
         "reading_review": {
           "grade": "A",
@@ -498,7 +499,7 @@
         "reading": "vandergalien/4745/reading_es.md",
         "translation": "vandergalien/4745/translation_en.md",
         "language": "es",
-        "state": "read in part",
+        "state": "read",
         "read_share": 0.813,
         "summary": "The King asks the Infanta Isabel Clara Eugenia in Brussels, and her [ministers], for their opinion on the design the Marquis of Santa Cruz proposes, if the passage for the [relief] can be kept secure, and hopes for Don Antonio de Oquendo's success; a better position would allow a good [peace]. The day is blank in the copy; the docket gives 15 September 1631. Words in brackets are holes of the reading.",
         "reading_review": {
@@ -518,7 +519,7 @@
         "reading": "vandergalien/4394/reading_es.md",
         "translation": "vandergalien/4394/translation_en.md",
         "language": "es",
-        "state": "read in part",
+        "state": "read",
         "read_share": 0.877,
         "summary": "The King explains to the Infanta Isabel Clara Eugenia that his despatch of 7 April on raising troops in Alsace was too short: he has provided [600] thousand [?ducats] for a diversion against France, [200] thousand each in Flanders, [?Milan] and Germany, to be used as she decides with Gonzalo de Córdoba, Santa Cruz and Aytona, for Monsieur, Lorraine or Pappenheim, or against Holland or the Swede. Words in brackets are holes of the reading.",
         "reading_review": {
@@ -538,7 +539,7 @@
         "reading": "vandergalien/5483/reading_es.md",
         "translation": "vandergalien/5483/translation_en.md",
         "language": "es",
-        "state": "read in part",
+        "state": "read",
         "read_share": 0.87,
         "summary": "The King tells Santa Cruz, then captain general of the galleys of Sicily, that the Count-Duke is writing to the Marquis of [?Castañeda] about the journey to Turin of the bishop of [?Ventimiglia]: the King will neither ask for the bishop to come nor [?prevent] it, and if the Duke of Savoy sends him and he asks for a galley, Santa Cruz is to give it and no more [?assistance]. Words in brackets are holes of the reading.",
         "reading_review": {
@@ -558,7 +559,7 @@
         "reading": "vandergalien/5482/reading_es.md",
         "translation": "vandergalien/5482/translation_en.md",
         "language": "es",
-        "state": "read in part",
+        "state": "read",
         "read_share": 0.885,
         "summary": "Two cipher runs inside a clear letter to Santa Cruz in Flanders: the King charges him to watch [?how] what costs so much is spent, and encloses a copy of what is written to Necolalde about the Duke of Orléans, so that Santa Cruz knows what he has [?ordered] and can give his opinion. Words in brackets are holes of the reading.",
         "reading_review": {

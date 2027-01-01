@@ -8,6 +8,8 @@
 
 Status: no write-up (one of the SWET radiograms; see targets/swet1921). Read in part: 50 of 61 words stand whole (82%).
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 Prior solution: David Oranchak published the same order 041, a transcript and an English summary of this message on 21 December 2026 (https://doranchak.github.io/misc-crypto-mysteries/cyphersolver-6254-radiogram/#swetopen). The notes of the contributor did not mention that page, and it is not known whether it was seen. This folder adds the Russian text, the translation and the controls.
 
 [Transcription](transcription.txt) · [Recovered Order 041](order_041.txt) · [Unedited Decryption](decryption.txt) · [Russian Reading](reading.md) · [English Translation](translation.md) · [Replay Script](replay.py) · [Control Results](control_results.json) · [SHA-256 Manifest](SHA256SUMS.txt)

@@ -4,6 +4,8 @@ Status: read in part (27 read of 30 cipher words, 0.90; the three holes are the 
 *Lauderdale*). Contributed by Andrew Beling (PR #1582, filed as `research/bowdoin_jefferson_1806_08_22/`; moved here at
 maintainer review, 9 Dec 2026, as a target: one letter, one key). Write-up: `docs/bowdoin1806.html`.
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 **Result.** The three code groups that the Jefferson Papers early-access text prints as figures, with no
 decipherment, read in the State Department code in which 1385 = the (Weber's WE028, the code Erving called
 "Mr. Monroe's cypher"), with the historical table unchanged:

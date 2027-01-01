@@ -2,6 +2,8 @@
 
 Status: read in part, open avenues (154 of 182 cipher words, 84.6%).
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 Contributed by Jacob Houtrouw (TheLightningCount), with Claude (issue #3760, CC BY 4.0). Images: Bibliothèque nationale de France, Gallica btv1b10721731w, view 152 (f. 100r) and view 60 (f. 38r).
 
 ## Prior work

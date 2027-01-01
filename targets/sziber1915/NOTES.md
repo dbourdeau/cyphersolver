@@ -2,6 +2,8 @@
 
 Status: read in part (28 of 32 cipher words = `0.875` exact in replay across both cards; cat. 7187 has 3 marked slips and 1 stray sign unread, cat. 7188 is 6/6 exact).
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 ## 1. Prior work & differences from Pavuk
 - **Prior solution:** Tomáš Pavuk published earlier readings of both cards in `JOPPA5/hcsolve` (`ciphers/hcp-1172` for cat. 7187 and `ciphers/hcp-1173` for cat. 7188). Both cards are therefore recorded here with `first_break: false` and `outcome.method: "read from existing decipherment"`.
 - **Key & transcription corrections:** On the scans (linked in `sources.tsv`; `crops/` removed), plain `1` is `i`, `.1` (dot on the left) is `u`, `:1` (colon on the left) is `ű` (in `hű`, cat. 7188), `1.` (low dot) is `a`, and `1'` (high dot) is `á`. Earlier draft transcriptions added commas after `1`; both cards are now transcribed faithfully to the marks on the paper.

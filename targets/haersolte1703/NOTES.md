@@ -3,6 +3,8 @@
 Status: read in part. 1 of 8 cipher words is given by the key alone (12.5%); six more are chosen or corrected by sense, one is open.
 Key state: recovered. His key survives in The Hague.
 
+Class since 1 Jan 2027: **decoded, not read (under 40% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 Catalogue 11837. Key found and passages read by Tarruck Wheeler with Claude Opus 5.6 (issue #3539, 24 Dec 2026, 13:18 UTC).
 
 Nationaal Archief, The Hague, 3.01.19 (Heinsius), inv. 841, printed in Briefwisseling Heinsius [2 no. 1017](https://resources.huygens.knaw.nl/retroboeken/heinsius/#source=2&page=405&view=imagePane) and no. 341. The numbers come from the print; the letters are not scanned.

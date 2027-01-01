@@ -32,7 +32,7 @@
     "image_quality": "fair",
     "notes": "Two readings by the contributor's AI agents (his NOTES name them), reconciled by scripts/consensus.py from cipher-only extracts of the two readings that are not in the pull request (the committed readings include the clear text and number the f. 890v lines one apart, so the script run on them does not give this file; the count was confirmed by an independent counter). 465 groups: 440 identical in both readings (94.6%), 23 with a candidate set and 2 kept as {A | B} blocks; 22 are real digit disagreements. Reading B says f. 891v and f. 892 were read from low-resolution views only. No image has been seen by the project or by the verifier: the figure is agreement between two readings, not accuracy. Distinct: 229 different numbers among the 440 firm groups, plus 23 candidate sets and blocks (252 different tokens as written)."
    },
-   "read": "read in part"
+   "read": "read"
   },
   {
    "id": "n130",
@@ -248,7 +248,8 @@
    ],
    "what": "minimumnz (issue #4898): nos. 170 and 130 aligned by hand with their decipherments; about twenty corrections to key v3 and 62 values from context. In the review the alignment of no. 170 follows no. 171 in 4,120 of 4,129 letters, and 314 of the 315 values marked as attested stand in the alignments. No. 131: 240 of 305 words.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class stays read in part. No word was read or counted again.", "result": "partial"}
  ],
  "outcome": {
   "method": "key recovered based on plaintext from external sources",
@@ -416,7 +417,7 @@
     "transcription": "transcriptions/n131_consensus.txt",
     "decryption": "n131_2026-12-29/n131_decode.txt",
     "language": "fr",
-    "state": "read in part",
+    "state": "read",
     "summary": "The allied envoys seem to believe that an army, probably theirs, is to halt. Baggage and artillery on the Dijon road were ordered back towards Langres. A man sent to Langres reports infantry and cuirassiers moving on Chaumont, no movement from there towards a place that may be Vesoul, and that the Emperor of Austria was expected at Langres.",
     "note": "62 of the 465 groups take their value from this letter alone. No digit checked against an image.",
     "reading": "n131_2026-12-29/reading.md",

@@ -2,6 +2,8 @@
 
 Status: in progress, **81 of 89 cipher words (91.0%)** since 27 Dec 2026: our blind plate of 14 Dec contradicted three words counted as sure (*geschehen*, *wo*, *gewohnet*); see "Blind shape plate 14 Dec 2026". Before that (maintainer review of 10 Dec 2026, round 33, PR #1679: Viktor Kvant's key table and reading give 84 of 89 cipher words (94.4%) with values from the row structure, 76 of 89 (85.4%) on glossed values alone (13 Dec 2026 update, PR #2174; 83 and 75 if sein on 00056 L2 stays siin as in the blind plate); under the bar either way, and his 18 relabels of the blind transcription are not yet checked on the images here, except the three signs on 00058L L3 checked on 13 Dec. Catalogue lead 2570 stays open.)
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 **Contributor's status: partial reading** (the outcome class in profile.json says the same). 89 cipher words in the two bare passages of images 55
 and 56: 68 sure, 11 probable, 10 on values restored from the sense. Sure + probable = 79/89 = 88.8 %, under the
 95 % bar, so the entry is not marked "read". Image 55: 37/40 (92.5 %); image 56: 42/49 (85.7 %). (These are the 13 Nov figures; after the plate of 27 Nov: 72 sure, 7 probable, 10 restored.)

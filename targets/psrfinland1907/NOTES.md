@@ -3,6 +3,8 @@
 Status: read in part (50 of 62 words, 80.6%). Eleven words have a slip of the writer, and one struck line cannot be read.
 Key recovered from ciphertext-only by Lance Skarada (issue #4631, 28 December 2026), CC BY 4.0. Catalogue 11850.
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 [Transcription](transcription.txt) · [key](key.tsv) · [output of the key](decryption.txt) · [Russian](reading.md) · [English](translation.md) · [words](words.tsv) · [script](decode.py)
 
 ## The strip

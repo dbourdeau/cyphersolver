@@ -2,6 +2,8 @@
 
 Status: read in part.
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 **24 Dec 2026, escalation pass (this project).** Goal: the read bar. Result: **171 of 185 cipher words (0.924)**, up from
 168 of 191 (0.880); R2785 **read** (128 of 132, 0.970), R2786 read in part (43 of 53, 0.811). Class stays *read in part*:
 R2786 is under the bar and its residue has no key value. Credits unchanged (Tomokiyo's key; the contemporary decipherer).

@@ -2,6 +2,8 @@
 
 Status: **read in part** (three letters read, one read in part; 105 of 109 cipher words clean across four letters, 96.3%, 685 tokens; 104 of 109, 95.4%, even if abbreviated *Raf.* is excluded; three letters read at 97.5%–100.0% and one at 92.1% due to three typist slips). Image-only count matches the main count: 105 of 109 cipher words. Not a first break: Daniel Bourdeau recovered the bulk of the table on 23 December 2026 (`research/hunt_2026-12-23/mexico5/held.json`), and partial pencil notes of 1922–1924 stand in the margins of some pages. This folder adds the complete four-letter transcription, automated ciphertext-only recovery (`derive_key.py`), full readings and translations, statistical validation, and **three signs marked unseen in `held.json`**: `13 = q` (*tabasqueño*), `20 = x` (*de México*), and unenciphered `ñ` (*tabasqueño*).
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 Mexico City, Centro de Estudios de Historia de México Carso (CEHM-Carso), Fondo DCXXI (Archivo de Félix Díaz), four typed letters in clear Spanish with names, titles, places, and key actions in hyphenated mixed letters and numbers.
 
 [key](key.tsv) · [transcription](transcription.txt) · [sources](sources.tsv) · Readings & translations: [6 Oct 1922](reading_625.md) ([EN](translation_625.md)) · [11 May 1923](reading_848.md) ([EN](translation_848.md)) · [1 Sep 1923](reading_920.md) ([EN](translation_920.md)) · [5 Feb 1924](reading_1001.md) ([EN](translation_1001.md))

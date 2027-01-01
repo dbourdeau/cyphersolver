@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "R4284",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Riksarkivet, Chifferklaver låda II:114, DECODE R4284",
    "date": "18 Nov 1627 (from the 1888 print; no dateline on R4284; the day 18 is the editors', from the register; filed 'bref för 1628')",
    "year": 1627,
@@ -174,7 +174,8 @@
    ],
    "what": "Direct inspection of IMG_R4284_I25750 scans (ovre.jpg, nedre.jpg) corrected 11 missed commas and digit misreadings in moulekhi2026/reviewed_transcription.txt (including all three points flagged by Beling: 208->108 åhr, 26->36 efterlåta + 19->1,9 flera, 30/104->36/64 fulkomligen; plus 64 941->61 9 41 denna, 19->9 retentione, 965->96 5 än af, 934->9 34 åtminstonne moste, 336->33 6 icke, 649->64 9 allenast, 15->13 sin, 244->2 44 futuris). R4325 word lists (s04-s08) checked and confirmed not to contain R4284's 1627 Swedish word codes (347-1493). Deterministic replay (verify_replay.py) maps 743/761 tokens (97.6%) and reads 127/158 cipher words strictly (80.4%, 31 holes; zero values borrowed from the 1888 print); segmented Swedish/Latin reading.md and English translation_en.md added.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
   "validation": {
@@ -213,7 +214,7 @@
    "transcription",
    "key extended or corrected"
   ],
-  "class": "read in part",
+  "class": "read",
   "key": "partial",
   "key_evidence": "The alphabet strip of DECODE R4325, an archival key sheet found apart from this letter, gives 743 of 761 cipher tokens; the 1888 print of another copy (AOSB II:1 no. 296) carries the same text.",
   "fraction_read": 0.804,
@@ -270,7 +271,7 @@
     "doc": "R4284",
     "label": "Gustav II Adolf to Axel Oxenstierna, 18 November 1627, last part (R4284)",
     "language": "sv",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.804,
     "cipher_words": 158,
     "holes": 31,

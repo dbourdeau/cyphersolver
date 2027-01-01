@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "colmex-0020-2821",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "El Colegio de México, Archivo Plutarco Elías Calles, MX CM_CFCE_0020_2821, PDF pp. 2-6 (cipher on pp. 5-6)",
    "date": "April [1920]",
    "year": 1920,
@@ -113,10 +113,11 @@
    "what": "Blind reading of the enhanced lines by a GPT model with no key: no cipher word read exactly as here.",
    "result": "failed"
   },
-  {"date": "2026-12-23", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 89 tokens, 19 types, es-modern order 4: reading -2.214 per letter; random keys -7.317 (z 5.7); key annealed onto shuffled ciphertext best -3.306 (mean -3.497, z 7.0); annealer on the real text -2.497. Verdict: pass.", "result": "worked"}
+  {"date": "2026-12-23", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 89 tokens, 19 types, es-modern order 4: reading -2.214 per letter; random keys -7.317 (z 5.7); key annealed onto shuffled ciphertext best -3.306 (mean -3.497, z 7.0); annealer on the real text -2.497. Verdict: pass.", "result": "worked"},
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {"validation": {"date": "2026-12-23", "model": "es-modern", "file": "validation.tsv", "tokens": 89, "types": 19, "tokens_per_type": 4.68, "score": -2.214, "nulls": {"random keys": {"n": 200, "mean": -7.317, "sd": 0.899, "max": -4.938, "z": 5.7, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -3.497, "sd": 0.184, "max": -3.306, "z": 7.0, "p": 0.1429}}, "power": -2.497, "verdict": "pass", "notes": "claimed per-occurrence score -2.214; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -2.497"}, 
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
   "method": "read after matching with key from external sources",
   "method_basis": "A typed key sheet in another file of the same archive, headed with the two correspondents' names. The catalogue had the sender as Gámez.",
@@ -173,7 +174,7 @@
     "reading": "reading.md",
     "translation": "translation.md",
     "language": "es",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.818,
     "cipher_words": 22,
     "holes": 4,

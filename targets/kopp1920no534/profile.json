@@ -5,7 +5,7 @@
   "documents": [
     {
       "id": "6895",
-      "read": "read in part",
+      "read": "read",
       "date": "1920-11-20",
       "year": 1920,
       "shelfmark": "CAW-WBH I.301.8.660/7, PDF pp. 21 and 24, folios 861 and 864, radiogram 534.",
@@ -103,10 +103,11 @@
       "kind": "reading",
       "what": "Replayed the full text and aligned a Russian reading and English translation with open words marked.",
       "result": "worked"
-    }
+    },
+    {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
   ],
   "outcome": {
-    "class": "read in part",
+    "class": "read",
     "key": "recovered",
     "method": "key recovered from ciphertext-only",
     "method_basis": "Recovered the order on the 166 written typescript positions and used it unchanged on the separately transcribed manuscript reception.",
@@ -153,7 +154,7 @@
       {
         "doc": "6895",
         "label": "Catalogue 6895 · 1920-11-20 · dispatch 534 · Viktor Kopp (Berlin) → Georgy Chicherin (Moscow)",
-        "state": "read in part",
+        "state": "read",
         "clear_markup": ">",
         "language": "ru",
         "transcription": [

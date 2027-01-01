@@ -2,6 +2,8 @@
 
 Status: read in part (No. 13 read; No. 14, 26 of 32 words)
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 Edwin De Leon was the Confederate government's press agent in France. Two of his despatches to Secretary of State Judah P. Benjamin have words in cipher.
 
 **What is new is in No. 14 only (20 January 1864): 21 words that No. 13 does not have. We read 17 of them.** The cipher of No. 13 (23 December 1863) was read in Richmond in February 1864 by the writer's brother, T. C. De Leon. His translation is filed with the letter, and it supplies 17 of the 20 sign values used here. We added three (h, u, w) from No. 14.

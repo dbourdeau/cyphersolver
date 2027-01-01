@@ -3,6 +3,8 @@
 Status: read in part, open avenues. 851 of 878 code words (96.9%). The texts of 1808, 1809 and 1810 are read; the seven letters of 1806-07 are at 91.5%. The 95% bar is applied to each year. Taken alone, the journal sent with No. 8 (21 September to 24 October 1808, 0684R-0687R) has 35 of 40 words, 87.5%. With the Department's own decipherments as the only source it is 842 (95.9%). All 257 film frames of Davis's papers were looked at.
 Key state: rebuilt from decipherments of the time. No key sheet is known.
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 | text | code words | deciphered on the page at the time | read here with those values | read from letters enclosed in clear | holes | read |
 |---|---|---|---|---|---|---|
 | 1806-07, seven letters | 117 | 73 | 34 | 0 | 10 | 107 (91.5%), read in part |

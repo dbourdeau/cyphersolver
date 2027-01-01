@@ -2,6 +2,8 @@
 
 Status: read in part (full 24-symbol `LEXICOGRAPHIE STRATÉGIQUE` key phrase recovered from ciphertext alone across three cyclic shifts; 533 of 582 cipher words = 91.6% decoded verbatim with `i`/`j` folded; 49 holes from 1 ink blot, 3 off-table symbols, and 45 manuscript writer slips where no surviving key sheet or contemporary decipherment confirms the mended letter externally).
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 ## Provenance and image rights
 
 - **Archive:** Academy of Athens, Research Centre for the Study of Modern Greek History (KEINE), Rizos Rangavis Family Archive (`Αρχείο Οικογένειας Ρίζου Ραγκαβή`, `2. 27 ΑΡ/Αλ1`), Folder 32-02 (`Φάκ. 32: Έγγραφα 1874–1880`):

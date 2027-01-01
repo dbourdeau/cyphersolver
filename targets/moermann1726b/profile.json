@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "wien159-06apr1726",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "BayHStA, Gesandtschaft Wien 159, images 019 right-028 right",
    "date": "6 Apr 1726",
    "year": 1726,
@@ -39,7 +39,7 @@
   },
   {
    "id": "wien159-13apr1726",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "BayHStA, Gesandtschaft Wien 159, images 036 right-039 left",
    "date": "13 Apr 1726",
    "year": 1726,
@@ -107,7 +107,7 @@
   },
   {
    "id": "wien159-apr1726-pages",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "BayHStA, Gesandtschaft Wien 159, images 033 left, 034 left, 042 right, 043 right, 047 right-050 left",
    "date": "10, 17 and 20 Apr 1726",
    "year": 1726,
@@ -257,7 +257,8 @@
    "kind": "verification",
    "what": "One person, Brice Dudout, matched letters written above the numbers in Wien 153, 160 and 161 to sample letters, without seeing the reading; four of five controls right (moermann1726d/verification/signs-dec29). 102 z. Three words leave the braces (allianz twice, conferenz). Now 572 sure, 49 probable, 16 supplied, 8 open of 645 cipher words; before: 569 sure. Frozen key and tests unchanged. Counted with moermann1726c/verification/whole-code/recount.py.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 3 texts now read; class stays read in part. No word was read or counted again.", "result": "partial"}
  ],
  "outcome": {
   "class": "read in part",
@@ -324,7 +325,7 @@
     "transcription": "transcription/wien159-06apr1726.txt",
     "decryption": "decryption/wien159-06apr1726.txt",
     "language": "de",
-    "state": "read in part",
+    "state": "read",
     "reading": "reading/wien159-06apr1726.md",
     "reading_review": {"grade": "B", "by": "PR review of #4009 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Connected chancery German on two negotiations; 418 of 482 words sure, open words leave gaps in some sentences."},
     "translation": "reading/wien159-06apr1726_en.md",
@@ -341,7 +342,7 @@
     "transcription": "transcription/wien159-13apr1726.txt",
     "decryption": "decryption/wien159-13apr1726.txt",
     "language": "de",
-    "state": "read in part",
+    "state": "read",
     "reading": "reading/wien159-13apr1726.md",
     "reading_review": {"grade": "A", "by": "PR review of #4009 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Nearly all clear text; the enciphered names fit; 23 of 26 words sure."},
     "translation": "reading/wien159-13apr1726_en.md",
@@ -375,7 +376,7 @@
     "transcription": "transcription/wien159-apr1726-pages.txt",
     "decryption": "decryption/wien159-apr1726-pages.txt",
     "language": "de",
-    "state": "read in part",
+    "state": "read",
     "reading": "reading/wien159-apr1726-pages.md",
     "reading_review": {"grade": "A", "by": "PR review of #4009 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Single pages, cut at their edges; the cipher joins the clear German; 59 of 64 words sure."},
     "translation": "reading/wien159-apr1726-pages_en.md",

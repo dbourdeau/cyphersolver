@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "santa-cruz-c51-d61",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "AHNOB, SANTA CRUZ,C.51,D.61 (PARES 12877458, frames 1-5)",
    "date": "24 June 1632",
    "year": 1632,
@@ -35,7 +35,7 @@
   },
   {
    "id": "santa-cruz-c51-d75",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "AHNOB, SANTA CRUZ,C.51,D.75 (PARES 12877458, frames 36-38)",
    "date": "[blank] July 1632 (16 July in CCE II no. 1909)",
    "year": 1632,
@@ -65,7 +65,7 @@
   },
   {
    "id": "santa-cruz-c51-d80",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "AHNOB, SANTA CRUZ,C.51,D.80 (PARES 12877458, frame 48, docket 49)",
    "date": "30 September 1632",
    "year": 1632,
@@ -224,10 +224,11 @@
    ],
    "what": "Project: the 29 marked figures of D.61's cost passage read as plain numbers close arithmetically (200,000 x 10 = 2 million; (40,000 + 30,000) x 10 = 700,000; 3,400,000 - 2,700,000 = 700,000). Not counted (marks not attested in a pair).",
    "result": "partial"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 3 texts now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
-  "class": "read in part",
+  "class": "read",
   "key": "partial",
   "method": "key recovered based on plaintext from external sources",
   "method_basis": "Key B rebuilt by the contributor from contemporary cipher/decipherment pairs of other letters in the same unit (D.66-71, D.76), then applied to three undeciphered letters; values found on the letters themselves are not counted.",
@@ -248,17 +249,17 @@
    {
     "label": "D.61, 24 June 1632 (catalogue 4395): 648 of 788 words",
     "method": "key recovered based on plaintext from external sources",
-    "extent": "partial"
+    "extent": "complete"
    },
    {
     "label": "D.75, July 1632, to Quiroga (catalogue 4396): 363 of 451 words",
     "method": "key recovered based on plaintext from external sources",
-    "extent": "partial"
+    "extent": "complete"
    },
    {
     "label": "D.80, 30 September 1632 (catalogue 4398): 78 of 98 words",
     "method": "key recovered based on plaintext from external sources",
-    "extent": "partial"
+    "extent": "complete"
    }
   ],
   "credits": [
@@ -312,7 +313,7 @@
     "reading": "vandergalien/4395/reading_es.md",
     "translation": "vandergalien/4395/translation_en.md",
     "language": "es",
-    "state": "read in part",
+    "state": "read",
     "summary": "The commanders of the army of Flanders dispute each other's offices and will not obey one another; Philip orders that custom be kept until the new military ordinances arrive, that pay begin with the common soldier, and sets out what the army should cost against what it receives.",
     "reading_review": {
      "grade": "A",
@@ -331,7 +332,7 @@
     "reading": "vandergalien/4396/reading_es.md",
     "translation": "vandergalien/4396/translation_en.md",
     "language": "es",
-    "state": "read in part",
+    "state": "read",
     "summary": "With the Dutch besieging Maastricht, Philip asks Quiroga to work for imperial troops to be sent against Holland and for the restoration of the Duke of Lorraine, and to coordinate with the Infanta, Santa Cruz, Aytona and don Gonzalo de Cordoba. Calendared in CCE II no. 1909.",
     "reading_review": {
      "grade": "A",
@@ -350,7 +351,7 @@
     "reading": "vandergalien/4398/reading_es.md",
     "translation": "vandergalien/4398/translation_en.md",
     "language": "es",
-    "state": "read in part",
+    "state": "read",
     "summary": "After the loss of Maastricht Philip has the reform of the army of Flanders treated at court and asks Santa Cruz for returns of men and costs and for his opinion.",
     "reading_review": {
      "grade": "B",

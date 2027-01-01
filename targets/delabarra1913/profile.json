@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "X-1.4.310.1",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "CEHM-Carso, Fondo X-1 (Manuscritos de Francisco León de la Barra), X-1.4.310.1",
    "date": "11 Aug 1913",
    "year": 1913,
@@ -153,7 +153,8 @@
    "what": "Integration check (12 Nov 2026): image X-1.4.310.1.0001 (pencil copy) fetched from the CEHM viewer and compared line by line on the images with transcription_310.txt: all groups agree (number of letters compared not recorded). The typed copy (0002) was fetched and not re-compared letter by letter. Read share recounted strictly: 24 of 27 = 0.889, read in part confirmed.",
    "result": "worked"
   },
-  {"date": "2026-12-28", "kind": "verification", "what": "The Pereyra telegram of 28 July 1913 (targets/pereyra1913, PR #4675) is in the same key: 19 of 20 shared cipher letters have the same value. It writes mayor with RR for y, as Bryan here, and has S = x in Mexico and L = f in California. Two gaps closed; the strict count is unchanged.", "result": "worked"}
+  {"date": "2026-12-28", "kind": "verification", "what": "The Pereyra telegram of 28 July 1913 (targets/pereyra1913, PR #4675) is in the same key: 19 of 20 shared cipher letters have the same value. It writes mayor with RR for y, as Bryan here, and has S = x in Mexico and L = f in California. Two gaps closed; the strict count is unchanged.", "result": "worked"},
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
   "validation": {
@@ -186,7 +187,7 @@
    "verdict": "pass",
    "notes": "claimed per-occurrence score -2.284; polyphony 0.005; 2 unread tokens left out; annealer on the real text from random keys reached -2.194"
   },
-  "class": "read in part",
+  "class": "read",
   "key": "partial",
   "key_file": [
    "key.tsv",
@@ -238,7 +239,7 @@
     "reading": "reading_310.md",
     "translation": "translation_310.md",
     "language": "es",
-    "state": "read in part",
+    "state": "read",
     "summary": "\"Señor Long, jefe sección asuntos latino-americanos departamento estado\" (identified as Boaz W. Long by the contributor), came from Washington to see De la Barra, surely sent by Wilson and Bryan; De la Barra would confer with them on a formal invitation, otherwise he leaves for Europe on Saturday or Wednesday; the ministry should press the case for immediate recognition.",
     "note": "27 cipher words: 24 verbatim (88.9%), 3 marked repairs (vv for W twice, rr for y in Bryan); 26 of 27 if vv for W is taken as the encoder's spelling. No holes. Reading checker on reading_310_sentences.txt: clean share 0.5 (3 of 6 sentences; the holes are names and modern words missing from the period word list).",
     "reading_review": {

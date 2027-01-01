@@ -3,6 +3,8 @@
 Status: **read in part**
 Key state: recovered
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 Not in the catalogue. L'Avenir du Tonkin (Hanoi), personal notices, BnF, Gallica bpt6k2762176t. No image is kept here.
 
 - 16 May 1896, p. 3: [bpt6k2762176t](https://gallica.bnf.fr/ark:/12148/bpt6k2762176t/f3.item); 311 signs; 47 of 61 cipher words (77.0%): read in part

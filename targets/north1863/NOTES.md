@@ -2,6 +2,8 @@
 
 Status: read in part (four letters read; No. 30, No. 18 and its enclosure under 95% by the number alone)
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 Six letters between Commander James H. North, C.S.N., in Britain and Stephen R. Mallory, Secretary of the Navy, Richmond, and an enclosure by a third person. Text: *Official Records of the
 Union and Confederate Navies*, series II, vol. 2 (Washington, 1921), cited ORN. The manuscripts were not seen; the numbers are those the 1921 editors printed.
 

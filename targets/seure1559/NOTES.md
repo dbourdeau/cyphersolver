@@ -1,5 +1,7 @@
 # Michel de Seure to Henri II, Lisbon, early 1559 (BnF NAF 6638, nos. 4 and 5): seure1558 key family, read in part
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 Lead 7045 (our TAMIS report, issue #1519). Work of 9 Dec 2026 (Brice Dudout, with AI agents). Status: in progress; No. 5
 read in part, 79.4 % (26 Dec 2026; see the last section, which corrects the older ones). The clear text of both cipher passages is in the volume
 itself (images 41-46). The sections down to the last one are kept as written on 9 and 21-22 Dec 2026.

@@ -5,7 +5,7 @@
   "documents": [
     {
       "id": "caw-660-2-p24-cat9180",
-      "read": "read in part",
+      "read": "read",
       "shelfmark": "Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), I.301.8.660 part 2, PDF p. 24",
       "date": "1921-07-06",
       "year": 1921,
@@ -128,10 +128,11 @@
       "kind": "reading",
       "what": "Recorded adjacent-group swap repair in key.json replace_raw_groups (raw 9 <-> 10: 34874 34260 -> 34260 34874; transcription.txt kept verbatim as inked), restoring early length indicator 086/262 -> 086/248 (= late 248 = payload 248) and raising docs/_replay.py exact words from 19/29 (65.5%) to 22/29 (75.9%; 118/124 exact pairs = 95.2%, 0.0% unmarked; control.py z = 4.89 / 5.48 / 5.55, 0/5000 on 955-word disjoint NOTES.md snapshot) (issue #4946).",
       "result": "worked"
-    }
+    },
+    {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
   ],
   "outcome": {
-    "class": "read in part",
+    "class": "read",
     "key": "not applicable",
     "method": "read with known key",
     "method_basis": "Uses Craig Vander Galien's frozen targets/swet1921/key.tsv substitution table unchanged together with 19-column SWET Order 086 permutation [1, 12, 15, 6, 9, 8, 14, 18, 2, 10, 17, 3, 4, 5, 7, 11, 16, 0, 13] and the raw 9 <-> 10 swap repair in key.json; 22 of 29 cipher words are exact (75.9%, 118/124 scored pairs exact = 95.2%, 0.0% unmarked differences).",
@@ -214,7 +215,7 @@
         "reading": "reading.md",
         "translation": "translation.md",
         "language": "Russian",
-        "state": "read in part",
+        "state": "read",
         "reading_review": {"grade": "B", "by": "PR review of #3153 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-24", "note": "Connected Russian on the note to the Netherlands about Jung; small repairs. 19 of 29 words exact, the rest repaired in brackets."},
         "read_share": 0.758621,
         "cipher_words": 29,

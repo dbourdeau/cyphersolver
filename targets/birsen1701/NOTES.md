@@ -1,5 +1,7 @@
 # birsen1701 — Treaty of Birsen (Biržai), Peter I and Augustus II, March 1701: Danish cipher copy
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 Brice Dudout with Claude (Opus 5.5 agents), 1 Dec 2026. Status: **read in part**; independent text review by a Claude agent that had not made the reading: grade **B** (1 Dec 2026).
 
 ## Documents

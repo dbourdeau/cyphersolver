@@ -2,6 +2,8 @@
 
 Status: read in part (41 of 53 plaintext words exact = 77.4%, 12 holes for words containing a corrected clerk-copy letter; 53 of 53 words understood in context; 234 of 247 ciphertext letters = 94.7% exact after reconciling 8 cursive ink alternatives listed by the blind reader, 226 of 247 = 91.5% exact from blind first-choice shapes alone, with 13 single-letter Berlin clerk copy slips across 12 words preserved verbatim in the transcription and bracket-marked in the reading).
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 ## The document
 
 This folder holds one unglossed U.S. diplomatic cipher cable preserved in National Archives Record Group 59, microfilm publication M44 (*Despatches from U.S. Ministers to Germany*, roll 28, Vol. 10, Oct. 25 - Dec. 31, 1875), NAID 188823121, frame 0247 (digital object 188823368, right page). Headed `Enclosure 4. to No. 220. / Mr. N. Fish to Secretary of State Decr. 7. 1875 / Copy. Cipher-telegram.` and addressed `Fish, Secretary Washington D.C.`, it is signed `Fish Chargé` (Nicholas Fish, U.S. Chargé d'Affaires in Berlin and son of Secretary of State Hamilton Fish) and consists of 49 five-letter cipher groups plus a 2-letter closing group (`tj`), 247 letters in all. Although Despatch No. 220 (8 December 1875) lists Enclosure 4 as `"with translation of the same"`, no translation page is filed or filmed on M44 roll 28.

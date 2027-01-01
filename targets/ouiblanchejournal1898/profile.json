@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "1898-03-19",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "BnF JOD-220, Le Journal (Paris), 19 March 1898, personal column (bpt6k76182239)",
    "date": "19 March 1898",
    "year": 1898,
@@ -33,7 +33,7 @@
   },
   {
    "id": "1898-03-26",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "BnF JOD-220, Le Journal (Paris), 26 March 1898, p. 6, personal column (bpt6k7618230f)",
    "date": "26 March 1898",
    "year": 1898,
@@ -118,10 +118,11 @@
    "kind": "verification",
    "what": "Key run by script: 65 of 75 cipher words. The notice of 26 March 1898 was compared with the BnF scan by an AI agent: no difference. The other was not; *Qu0i* and *t0uj* there may be printed with a plain o. Only words with a digit are counted.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 2 texts now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
   "method_basis": "Ten letters are written as digits; the others stay. The ten digits spell *oui, Blanche* and read two long notices.",
@@ -169,7 +170,7 @@
     "decryption": "decryption.txt",
     "reading": "reading.md",
     "translation": "translation.md",
-    "state": "read in part",
+    "state": "read",
     "language": "fr",
     "cipher_words": 47,
     "holes": 5,
@@ -190,7 +191,7 @@
     "decryption": "decryption.txt",
     "reading": "reading.md",
     "translation": "translation.md",
-    "state": "read in part",
+    "state": "read",
     "language": "fr",
     "cipher_words": 28,
     "holes": 5,

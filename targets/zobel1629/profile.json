@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "tkua-frankrig-b31-241",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Copenhagen, Rigsarkivet, TKUA Speciel del, Frankrig B.31 (Gesandtskabsrelationer fra Johan Zobel 1627-31), unit 261292, images 241 (right page) and 242 (left page); Arkivalieronline epid 19852643",
    "date": "20 Sept 1629 (new style)",
    "year": 1629,
@@ -151,10 +151,11 @@
    "what": "Integration after an independent check from the issue text: own decoder from the four stated alphabet rules reproduces all 19 words and the 134-figure count; both images compared at full size (api.rigsarkivet.dk): all index figures and letter figures agree with the table; German language model puts the decode first, 0 of 2,000 random letter relabellings reach it. Not re-run: the contributor's own scorer (not sent).",
    "result": "worked"
   },
-  {"date": "2026-11-12", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 133 tokens, 90 types, de-1500s order 4: reading -2.655 per letter; random keys -5.542 (z 9.2); key annealed onto shuffled ciphertext best -2.14 (mean -2.17, z -15.3); annealer on the real text -2.238. Verdict: underdetermined.", "result": "partial"}
+  {"date": "2026-11-12", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 133 tokens, 90 types, de-1500s order 4: reading -2.655 per letter; random keys -5.542 (z 9.2); key annealed onto shuffled ciphertext best -2.14 (mean -2.17, z -15.3); annealer on the real text -2.238. Verdict: underdetermined.", "result": "partial"},
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {"validation": {"date": "2026-11-12", "model": "de-1500s", "file": "validation.tsv", "tokens": 133, "types": 90, "tokens_per_type": 1.48, "score": -2.655, "nulls": {"random keys": {"n": 200, "mean": -5.542, "sd": 0.312, "max": -4.845, "z": 9.2, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -2.17, "sd": 0.032, "max": -2.14, "z": -15.3, "p": 1.0}}, "power": -2.238, "verdict": "underdetermined", "notes": "claimed per-occurrence score -2.655; polyphony 0.0; 1 unread tokens left out; annealer on the real text from random keys reached -2.238"}, 
-  "class": "read in part",
+  "class": "read",
   "key": "partial",
   "method": "key recovered from ciphertext-only",
   "method_basis": "Key found by the contributor from the ciphertext of the letter itself (repeated words ZOBEL, KRIEG, rule tests over 48 alphabets, word fits), with no decipherment on or beside the leaf; the clear text around the cipher words and the history (Stralsund, Wallenstein's investiture with Mecklenburg) are context, not a parallel text. Two tables are rule-fixed and explain nine words; the other two rest on single words.",
@@ -223,7 +224,7 @@
     "reading": "reading.md",
     "translation": "translation.md",
     "language": "de",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.789,
     "summary": "Johan Zobel, Danish resident in Paris, tells Christian IV in cipher that 'D.' has an eye on 'H.', whose arms are fortunate; that he handed over the letters on the protection of the town of Stralsund; that the king should call Zobel home for a talk; that the investiture of Wallenstein with Mecklenburg cannot please the king; and that good people would risk a black eye to put Duke Frederick back in his bishoprics. Written four months after the peace of Lubeck; the cover letters are not solved.",
     "reading_review": {

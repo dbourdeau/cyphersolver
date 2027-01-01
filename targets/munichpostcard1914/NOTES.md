@@ -2,6 +2,8 @@
 
 Status: no write-up
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 The writer thanks Vera for a card, promises to write to “Mutti” tomorrow and complains of the cold. The news is of the Törring (or Dörring) children and of the Brunswick couple's arrival on Saturday. The writer mentions a *Herzneurose* of many years and signs with a nickname in quotation marks. Its article, *die*, suggests a woman. Every cipher group now has a reading. We count 95 of 111 as sure and mark 16 as doubtful.
 
 **The card was already solved in public in May 2022.** Klaus Schmeh posted it on [Cipherbrain](https://scienceblogs.de/klausis-krypto-kolumne/2022/05/19/eine-verschluesselte-postkarte-aus-dem-jahr-1914/) on 19 May 2022. On 20 May Norbert found *viele Bussis* and *Mein Verl*, Armin Krauß gave nearly the whole text, and Thomas supplied *Einzug der Braunschweig's*. We found that page on 15 December 2026, after this reading was complete. The first version of this folder wrongly presented EINZUG and HERZNEUROSE as new.

@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "1572-01-03",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Simancas, Archivo General, EST,LEG,1402,259, images 1-2 (PARES 4638894)",
    "date": "3 January 1572",
    "year": 1572,
@@ -119,10 +119,11 @@
    "kind": "verification",
    "what": "Review: the table, written again as rules in our own script, gives 110 of 116 cipher words whole (94.8%). On the letter of 1571 it gives 830 of 851 letters of the decipherment of the time (97.5%).",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
   "method_basis": "The rule and the first table came from the signs of three lines and the clear words beside them, before the letter of 10 December 1571 with its decipherment was found. That letter then gave the signs that were missing.",
@@ -176,7 +177,7 @@
     "decryption": "decryption.txt",
     "reading": "reading.md",
     "translation": "translation.md",
-    "state": "read in part",
+    "state": "read",
     "language": "es",
     "cipher_words": 116,
     "holes": 6,

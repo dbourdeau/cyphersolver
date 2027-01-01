@@ -207,7 +207,7 @@
     "image_quality": "good",
     "notes": "12 body lines plus 2 margin lines, transcribed by an agent from the image; 2 doubtful numbers."
    },
-   "read": "read in part",
+   "read": "read",
    "places": {
     "from": "Martinique",
     "to": "Versailles"
@@ -645,7 +645,8 @@
    "kind": "control",
    "what": "Key replay added (replay.py, docs/_replay.py): key_bouille.tsv applied to the five transcribed letters (f. 88, f. 101, f. 19, f. 70, f. 114; make_decryptions.py's rule, second values of 'a/b' declared as polyphony), each against its read/<doc>_reading.md as one run. Before: 888 of 1,126 words the key's output, 131 differing with no mark (normalised endings, -ai- for -oi-, modern word forms, left-out syllables). 141 brackets added from the replay's alignment (f. 88 10, f. 101 4, f. 19 9, f. 70 10, f. 114 108), no letter changed; headers updated (f. 88 and f. 101 given one). Now every difference is marked (replay: reproduces; 907 of 1,107 words exact).",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class stays read in part. No word was read or counted again.", "result": "partial"}
  ],
  "outcome": {
   "validation": {
@@ -720,7 +721,7 @@
     "translation": "read/f19_en.md",
     "language": "fr",
     "read_share": 0.936,
-    "state": "read in part",
+    "state": "read",
     "reading_review": {
      "grade": "B",
      "by": "Claude (claude-sonnet-5-5), not checked by a person",

@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "image91",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "IISG, Amsterdam, ARCH01038, inv. 743, image 91",
    "date": "undated, about 1907",
    "year": 1907,
@@ -172,10 +172,11 @@
    "kind": "verification",
    "what": "All 448 numbers were looked up on the typed key page: 44 of 44 lines give the contributor's output. Five of the 64 words have a wrong or a missing letter, so 59.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
   "method_basis": "The numbers were broken by probable words (yunkerami, Vladivostok, saper, artil); the letters found, set out by line, were print, and led to page 166 of Morozov's book.",
@@ -225,7 +226,7 @@
     "decryption": "decryption.txt",
     "reading": "reading.md",
     "translation": "translation.md",
-    "state": "read in part",
+    "state": "read",
     "language": "ru",
     "cipher_words": 23,
     "holes": 4,

@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "1896-10-31",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "The Daily Northern Argus (Rockhampton), 31 October 1896, p. 1 (Trove 213471661)",
    "year": 1896,
    "date": "1896-10-31",
@@ -34,7 +34,7 @@
   },
   {
    "id": "1896-11-03",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "The Daily Northern Argus (Rockhampton), 3 November 1896, p. 1 (Trove 213470883)",
    "year": 1896,
    "date": "1896-11-03",
@@ -126,7 +126,8 @@
    ],
    "what": "decode.py applies the rule to every copy: 38 of 48 cipher words, 10 holes.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 2 texts now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
   "validation": {
@@ -134,7 +135,7 @@
    "verdict": "not applicable",
    "notes": "The key is a fixed rule with one of 26 shifts, or the reversed alphabet; nothing else to choose."
   },
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
   "method_basis": "A fixed alphabet found from the notices alone.",
@@ -172,7 +173,7 @@
    {
     "doc": "1896-10-31",
     "label": "The Daily Northern Argus (Rockhampton), 31 October 1896",
-    "state": "read in part",
+    "state": "read",
     "language": "en",
     "transcription": "transcription_1896-10-31.txt",
     "decryption": "decryption_1896-10-31.txt",
@@ -194,7 +195,7 @@
    {
     "doc": "1896-11-03",
     "label": "The Daily Northern Argus (Rockhampton), 3 November 1896",
-    "state": "read in part",
+    "state": "read",
     "language": "en",
     "transcription": "transcription_1896-11-03.txt",
     "decryption": "decryption_1896-11-03.txt",

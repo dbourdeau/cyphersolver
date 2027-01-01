@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "no186",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Archivio di Stato di Milano, Carteggio Visconteo-Sforzesco, Potenze sovrane, Galeazzo Maria Sforza, scatola 1458, no. 186r",
    "date": "undated on the leaf; winter of 1465-66, from its place in the box",
    "year": 1466,
@@ -102,10 +102,11 @@
    "kind": "verification",
    "what": "Review of PR #4554: alignment script rerun (52 of 55, best control 26). Split from targets/galeazzo1466, because the key is another one.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
-  "class": "read in part",
+  "class": "read",
   "method": "key recovered based on adjacent plaintext",
   "method_basis": "The key comes from the decipherment of the time written on the same leaf.",
   "contribution": [
@@ -166,7 +167,7 @@
      "translation_en.md"
     ],
     "language": "it",
-    "state": "read in part",
+    "state": "read",
     "summary": "One phrase in cipher: fear of blame from the 'Venetian swine', who lie heavy on his stomach, and from other Italian nations. Deciphered at the time on the same leaf.",
     "cipher_words": 15,
     "holes": 1,

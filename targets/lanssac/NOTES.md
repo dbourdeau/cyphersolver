@@ -1,5 +1,7 @@
 # Lanssac to Charles IX, Warsaw, 26 April 1573 — BnF fr. 4735 no. 51, f. 124 — NOTES
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 **Verdict (16 Nov 2026): read in part.** Counted by cipher words, sure words only (section "Read share over cipher words only"), f. 124 is 22 of 24 (0.917), the letter to Anjou 162 of 171 (0.947), the letter to Catherine 220 of 249 (0.884), and only the May letters ff. 160-174 meet the bar (106 of 108, 0.981). The sign figures below are unchanged.
 
 **Verdict before 16 Nov 2026: read. Every cipher letter of Lanssac's in fr. 4735 is over the read bar, measured per letter in signs (session 3, section 9): f. 124 96 %, to Anjou 24 Apr (ff. 154r-v) 97.5 %, to Catherine 24 Apr (ff. 156r-v) 95.8 %, f. 160 100 %, f. 164 98.1 %, f. 174 100 %; the 65 open tokens are gutter-cut, single signs or one unkeyed word sign. Key: recovered (key.tsv), one word sign open. The 9 May letters ff. 182-189 are in clear.** Both cipher passages of the letter are recovered, 96 of the 100 signs. The key is a homophonic

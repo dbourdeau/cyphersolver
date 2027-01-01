@@ -14,7 +14,7 @@
     ],
     "source": "Polish/German routing header and kopp signature in clear; no decipherment on the sheet."
    },
-   "read": "read in part",
+   "read": "read",
    "date": "1921-07-21",
    "year": 1921,
    "shelfmark": "CAW-WBH, NDWP Division II, I.301.8.660, part 2, PDF p. 13 (lowest message, Funkspruch no. 690, relay 252)",
@@ -114,10 +114,11 @@
    "technique": [
     "statistical test"
    ]
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
   "first_break": false,
   "method": "read with known key",
@@ -215,7 +216,7 @@
    {
     "doc": "6337",
     "label": "Kopp (relaying Zarkh) to Chicherin (for Lezhava), SWET radiogram 690 (21 July 1921)",
-    "state": "read in part",
+    "state": "read",
     "transcription": "transcription.txt",
     "decryption": "decryption.txt",
     "reading": "reading.md",

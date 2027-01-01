@@ -2,6 +2,8 @@
 
 Status: read in part (10 of 13 cipher words exact, strict count; 76.9%; 3 single-letter telegraph/handwriting slips bracketed).
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 - **Document**: Adolfo de la Huerta (Frontera, Tabasco) to Sr. Villegas (New Orleans), cipher message no. 244 of 29 February 1924 (Catalogue 11468)
 - **Archive Source**: FAPECFT, Archivo Plutarco Elías Calles, El Colegio de México, `MX CM_CFCE_0020_0810`, PDF p. 56 ([scan](https://repositorio.colmex.mx/downloads/qv33s157g?locale=es#page=56))
 - **System & Key**: Bijective monoalphabetic simple substitution (`18` distinct cipher letters mapped to `18` Spanish plaintext letters; `74` letters in `15` groups, `IC = 0.0700`).

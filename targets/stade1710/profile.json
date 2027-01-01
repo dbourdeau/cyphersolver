@@ -39,7 +39,7 @@
   },
   {
    "id": "stade-rep5a-670-f100-101",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Niedersächsisches Landesarchiv, Abt. Stade, Rep. 5a Nr. 670 (old shelfmark Fach 76 Nr. 38), fols. 100r–101r (aufn_0101–0102)",
    "date": "6 November 1710",
    "year": 1710,
@@ -274,7 +274,8 @@
    "kind": "verification",
    "what": "The King's letter of 6 Nov 1710 copied again from the images by AI agents, because fol. 79v of the first transcription does not match the page (groups differ on eight lines, one whole line missing) and one word was counted read with a code that had no value (735). 14 values taken from period decipherments of the same table (gyllenstierna_king_v2/key_additions.tsv). 723 of 748 cipher words, 25 holes; the first count, corrected, is 692 of 729. A second AI agent that saw only the image of fol. 79v read 540 of its 542 groups the same (gyllenstierna_king_v2/blind_reading_79v.txt); the other pages have no second reading, and no person has checked it.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 2 texts now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
   "validation": {
@@ -307,7 +308,7 @@
    "verdict": "underdetermined",
    "notes": "claimed per-occurrence score -2.596; polyphony 0.002; 2 unread tokens left out; annealer on the real text from random keys reached -2.24"
   },
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
   "method": "key recovered based on adjacent plaintext",
   "method_basis": "Key rebuilt from a ciphered troop list in the same file whose clear draft survives, then frozen and validated on unseen letters.",
@@ -427,7 +428,7 @@
     "reading": "reading.md",
     "translation": "translation.md",
     "language": "sv",
-    "state": "read in part",
+    "state": "read",
     "summary": "A refugee at Bender, on Ottoman soil, since Poltava, Charles XII learns of the rout of the Danish army at Helsingborg. In a chancery letter whose sensitive passages are in cipher, he declares himself ready to make peace with Denmark under the mediation of England and the United Provinces, and gives the Council a “free hand” to negotiate and to conclude an armistice, “even for a whole year”. Two ciphered copies, received by the Swedish government of Bremen-Verden, are kept at Stade.",
     "reading_review": {
      "grade": "A",
@@ -446,7 +447,7 @@
     "reading": "reading_gyllenstierna_mullern.md",
     "translation": "translation_gyllenstierna_mullern.md",
     "language": "de",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.932,
     "cipher_words": 44,
     "holes": 3,

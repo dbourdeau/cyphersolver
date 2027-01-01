@@ -5,7 +5,7 @@
   "documents": [
     {
       "id": "agad-ar-172-pp194-195",
-      "read": "read in part",
+      "read": "read",
       "shelfmark": "Archiwum Glowne Akt Dawnych (AGAD, Warsaw), Archiwum Warszawskie Radziwillow, 1/354/0/35/172, pp. 194-195 (unit 25262847, scans 101-102; catalogue 4833)",
       "date": "1 August 1733",
       "year": 1733,
@@ -42,7 +42,7 @@
     },
     {
       "id": "agad-ar-172-pp197-198",
-      "read": "read in part",
+      "read": "read",
       "shelfmark": "Archiwum Glowne Akt Dawnych (AGAD, Warsaw), Archiwum Warszawskie Radziwillow, 1/354/0/35/172, pp. 197-198 (unit 25262847, scans 103-104; catalogue 4834)",
       "date": "15 August 1733 (after 15 August 1733 Warsaw letter)",
       "year": 1733,
@@ -193,7 +193,8 @@
       "kind": "verification",
       "what": "Project review of PR #1692 (round 33). verify_4834.py PASS; _check_profile valid; _replay --check reproduces (1109 of 1119 valued units exact, 10 marked, 18 open codes); tools/holdout/check.py valid for v1 and v2 (RFC 3161 order; TSA chain not verified here); _validate pass (fr-modern). Transcription spot-checked against the contributor's crop of scans 101-102 (p194_L01-L04, p195_L01-L05): figures agree. destem (p194_L02) marked a hole: 273 of 307 cipher words (88.9%). Prior art: catalogue vetting of 8 Dec 2026 found no reading; nothing new found. reading_review A for both letters, key_evidence recorded (held-out p. 198), gaps reclassified for the read-in-part, open-avenues tier. The scans could not be opened from this session.",
       "result": "worked"
-    }
+    },
+    {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 2 texts now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
   ],
   "outcome": {
     "validation": {
@@ -226,7 +227,7 @@
       "verdict": "pass",
       "notes": "claimed per-occurrence score -2.284; polyphony 0.0; 18 unread tokens left out; annealer on real text reached -2.284"
     },
-    "class": "read in part",
+    "class": "read",
     "key": "recovered",
     "method": "key recovered from ciphertext-only",
     "method_basis": "Recovered a 20-letter French numerical key from p. 197 ciphertext alone, validated on held-out p. 198 (H1: lex 0.7033, z 25.97, 0/9,999); the second held-out test on Cat. 4833 (H2: lex 0.5093, z 24.73) fell under its own 0.55 bar; unified under the 23-code key.tsv (1119/1137 tokens assigned; 273 of 307 cipher words read).",
@@ -291,7 +292,7 @@
         "reading": "reading.md",
         "reading_section": "Cat. 4833 (pp. 194-195, 1 August 1733)",
         "translation": "translation.md",
-        "state": "read in part",
+        "state": "read",
         "language": "fr",
         "cipher_markup": "⟦⟧",
         "cipher_words": 112,
@@ -314,7 +315,7 @@
         "reading": "reading.md",
         "reading_section": "Cat. 4834 (pp. 197-198, 15 August 1733)",
         "translation": "translation.md",
-        "state": "read in part",
+        "state": "read",
         "language": "fr",
         "cipher_markup": "⟦⟧",
         "cipher_words": 195,

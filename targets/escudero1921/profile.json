@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "DCXXI.3.247.2",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "CEHM-Carso, Fondo DCXXI, DCXXI.3.247.2, p. 1",
    "date": "13 October 1921",
    "year": 1921,
@@ -124,10 +124,11 @@
    ],
    "what": "docs/_validate.py scored 72 tokens (31 types, 2.32 tok/type) at -2.526 (verdict too short due to two interleaved alphabets in one short letter).",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
   "method": "read with known key",
   "first_break": false,
@@ -195,7 +196,7 @@
     "reading": "reading.md",
     "translation": "translation.md",
     "language": "es",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.818,
     "cipher_words": 11,
     "holes": 2,

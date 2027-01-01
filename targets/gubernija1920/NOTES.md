@@ -2,6 +2,8 @@
 
 Status: in progress. Read in part: 13 of 44 cipher words read as the figures stand (30%), measured on `reading.md`.
 
+Class since 1 Jan 2027: **decoded, not read (under 40% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 ## The document
 
 One handwritten reception on squared paper: CAW-WBH, NDWP Division II, I.301.8.665, part 1, PDF p. 71 (L.dz. 1493;

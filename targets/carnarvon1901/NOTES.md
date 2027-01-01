@@ -3,6 +3,8 @@
 Status: **read in part**
 Key state: recovered
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 A telegram on a form or slip in a private collection (Graham Bradbury), shown on the [Anglo-Boer War forum, topic 28181](https://www.angloboerwar.com/forum/2-introductions/28181-playfair-intelligence-cipher) ([photograph](https://www.angloboerwar.com/media/kunena/attachments/2609/image1.jpg)). It is also in George Lasry's WWI Cipher Repository as [m/1288](https://www.ww1ciphers.com/m/1288), though it belongs to the South African War of 1899-1902. Not in our catalogue. The photograph is linked, not copied.
 
 14 of 17 cipher words (82.4%). Words in clear are not counted. A word counts only when the key gives it exactly.

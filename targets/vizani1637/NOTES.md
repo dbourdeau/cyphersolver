@@ -1,5 +1,7 @@
 # Fra Guglielmo Vizani to the Comte de Césy, Prinkipo 8 Oct 1637 (BnF Français 16158 ff. 292-294). READ (outside key, 1 Oct 2026)
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 TARGETS.md listed "Fra Guglielmo Vizani (1637) - no transcriptions" (from Cryptiana's unsolved list). On 1 Oct 2026 Satoru (satoru.net, with Claude Opus 5.5
 under his direction) emailed a transcription, key and reading and published them at https://satoru.net/crypt/vizani/. Nothing here predates it: the first
 work on this target is the verification below.

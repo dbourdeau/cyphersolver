@@ -2,6 +2,8 @@
 
 Status: read in part, open avenues. 145 of 164 cipher words are clean. **There was no frozen held-out test**; the key of one letter reads the other, checked after the fact.
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 CEHM-Carso, Fondo DCXXI (Archivo de Félix Díaz). Typed letters from Brooklyn, with long runs of cipher letters between clear words.
 
 [Transcription](transcription.txt) · [key](key.tsv) · [checks](verification/README.md) · readings and English in [texts/](texts/)

@@ -2,6 +2,8 @@
 
 Status: no write-up (one of the Soviet radiograms of 1921, listed on the page of targets/swet1921). Read in part: 72 of 84 cipher words stand whole on the two copies together, with the 80-value table (85.7%).
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 Contributor's summary, on the American copy alone: **First reading of catalogue 12679**, **first application of Russian SWET column order `059` (`targets/swet1921/pool.tsv`, w=23) to `SWET-Latin`**, and **independent second-witness confirmation** of two previously unextended `SWET-Latin` cells (`62=fi` in *offizioese*, `93=x` in *Felix*) plus three cells of `extended_key.tsv` (`27=ph` ×2, `30=im`, `75=su`).
 
 - **Frozen 80-cell `targets/swet1921_latin/key.tsv`:** **65 / 84 cipher words stand whole verbatim (77.4%, 19 holes)** across the full message (`399 / 408` pairs mapped, `9` unmapped); **64 / 80 (80.0%, 16 holes)** on the German body excluding the 4-word Russian continuation prefix (`Prod. dwa dewjat nol.`).

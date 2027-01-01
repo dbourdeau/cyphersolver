@@ -2,6 +2,8 @@
 
 Status: **read in part, open avenues** (48 of 56 cipher words = 85.7% exact; in 5 words on vol. 10 p. 65 and 3 words on vol. 11 p. 23 the writer put another sign for *e*, *i*, or *v*; all previously omitted faint words on vol. 11 p. 23 and the name on vol. 10 p. 66 are now transcribed from 300 dpi scans; 5,000-trial Spanish character-trigram permutation control: `Z = +7.99`, `0/5000`).
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 **Not a first break (`first_break: false`).** Daniel Bourdeau (23 December 2026) recovered this key from the ciphertext and noted a draft reading in `research/hunt_2026-12-23/mexico2/held.json`. The work in this folder was done without it.
 
 ## Provenance & Image Conditions

@@ -2,6 +2,8 @@
 
 Status: read in part (every gap blocked by the image: high-contrast microfilm, no other image online)
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 - **Holder:** Hessisches Staatsarchiv Marburg (HStAM), Best. 3 (Politisches Archiv Landgraf Philipp) Nr. 3054,
   "Herzog Ulrich von Württemberg", 1518-1531. The report is ff. 45r-46r (images 0058 right, 0059 left and right), its
   address is f. 46v (image 0060 left). Images: `https://digitalisate-he.arcinsys.de/hstam/3/3054/hstam_3_nr_3054_00NN.jpg`

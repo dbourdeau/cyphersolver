@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "p1",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "The National Archives, Kew, SP 95/136, letter of 25 February 1755, page 1",
    "date": "25 Feb 1755",
    "year": 1755,
@@ -34,7 +34,7 @@
   },
   {
    "id": "p2",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "The National Archives, Kew, SP 95/136, letter of 25 February 1755, page 2",
    "date": "25 Feb 1755",
    "year": 1755,
@@ -63,7 +63,7 @@
   },
   {
    "id": "p3",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "The National Archives, Kew, SP 95/136, letter of 25 February 1755, page 3",
    "date": "25 Feb 1755",
    "year": 1755,
@@ -92,7 +92,7 @@
   },
   {
    "id": "p4",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "The National Archives, Kew, SP 95/136, letter of 25 February 1755, page 4",
    "date": "25 Feb 1755",
    "year": 1755,
@@ -121,7 +121,7 @@
   },
   {
    "id": "p5",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "The National Archives, Kew, SP 95/136, letter of 25 February 1755, page 5",
    "date": "25 Feb 1755",
    "year": 1755,
@@ -150,7 +150,7 @@
   },
   {
    "id": "p6",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "The National Archives, Kew, SP 95/136, letter of 25 February 1755, page 6",
    "date": "25 Feb 1755",
    "year": 1755,
@@ -179,7 +179,7 @@
   },
   {
    "id": "p7",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "The National Archives, Kew, SP 95/136, letter of 25 February 1755, page 7",
    "date": "25 Feb 1755",
    "year": 1755,
@@ -316,10 +316,11 @@
    "kind": "verification",
    "what": "The key was put to the 2,388 numbers of pages 1 to 7 and set against the contributor's French word by word. 326 words are guesses, completed from the sense or not read, so 1,359 of 1,685 words are read, 80.7%. Among the read words are 227 where the number stands for another form or spelling of the word (the key has *ordre*, the sentence needs *ordres*); they stand in plain brackets in `reading.md`. The replay script counts in another way and finds 1,313 of 1,662 words exact, 79.0%.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 7 texts now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
   "method": "key recovered based on plaintext from external sources",
   "method_basis": "The clear copies stand in another volume. The numbers of 27 letters were lined up with that French by program; the key is the list of what each number stands for.",
@@ -386,7 +387,7 @@
     "decryption": "transcription.tsv",
     "reading": "reading.md",
     "translation": "translation.md",
-    "state": "read in part",
+    "state": "read",
     "language": "fr",
     "cipher_words": 225,
     "holes": 35,
@@ -407,7 +408,7 @@
     "decryption": "transcription.tsv",
     "reading": "reading.md",
     "translation": "translation.md",
-    "state": "read in part",
+    "state": "read",
     "language": "fr",
     "cipher_words": 251,
     "holes": 54,
@@ -428,7 +429,7 @@
     "decryption": "transcription.tsv",
     "reading": "reading.md",
     "translation": "translation.md",
-    "state": "read in part",
+    "state": "read",
     "language": "fr",
     "cipher_words": 232,
     "holes": 46,
@@ -449,7 +450,7 @@
     "decryption": "transcription.tsv",
     "reading": "reading.md",
     "translation": "translation.md",
-    "state": "read in part",
+    "state": "read",
     "language": "fr",
     "cipher_words": 245,
     "holes": 46,
@@ -470,7 +471,7 @@
     "decryption": "transcription.tsv",
     "reading": "reading.md",
     "translation": "translation.md",
-    "state": "read in part",
+    "state": "read",
     "language": "fr",
     "cipher_words": 225,
     "holes": 46,
@@ -491,7 +492,7 @@
     "decryption": "transcription.tsv",
     "reading": "reading.md",
     "translation": "translation.md",
-    "state": "read in part",
+    "state": "read",
     "language": "fr",
     "cipher_words": 264,
     "holes": 50,
@@ -512,7 +513,7 @@
     "decryption": "transcription.tsv",
     "reading": "reading.md",
     "translation": "translation.md",
-    "state": "read in part",
+    "state": "read",
     "language": "fr",
     "cipher_words": 243,
     "holes": 49,
@@ -532,7 +533,7 @@
    {
     "label": "pages 1 to 7 of 25 February 1755",
     "method": "key recovered based on plaintext from external sources",
-    "extent": "partial"
+    "extent": "complete"
    },
    {
     "label": "27 letters of 1748 to 1750 and page 8 of 25 February 1755",

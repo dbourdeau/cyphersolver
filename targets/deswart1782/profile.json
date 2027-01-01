@@ -62,7 +62,7 @@
     "image_quality": "good",
     "notes": "The first 1,928 groups use a different, missing key. The switch is at group 180 of image 5459. 1,928 groups in the first (missing) code, images 5453-5458 and the first 179 groups of 5459; 5,956 in the 1765 key, group 180 of 5459 to 5474"
    },
-   "read": "read in part"
+   "read": "read"
   }
  ],
  "system": {
@@ -249,7 +249,8 @@
    "what": "R1036 and R1040 part 2 normalised group by group into readings with the figures' spelling and DECODE's constant key-transcription letter confusions corrected (R1038_key_misreadings.tsv: hot hof, chi che, cerd eerd, ock ook, hetten hebben ...); every unbracketed word checked as carried (b19_wordcheck.py). Clean-sentence share on the bodies: checker's modern Dutch list 0.09 and 0.038; explicit holes only 0.769 and 0.666. Both set read (grade B); the French quotations of R1040 and the first 2,259 groups stay open.",
    "result": "worked"
   },
-  {"date": "2026-10-24", "kind": "verification", "what": "Read bar applied per document (v10): 2 of 2 documents marked read measure under 95% of words read as sense (v2_score explicit holes) and are now read in part; read_share recorded for each.", "result": "partial"}
+  {"date": "2026-10-24", "kind": "verification", "what": "Read bar applied per document (v10): 2 of 2 documents marked read measure under 95% of words read as sense (v2_score explicit holes) and are now read in part; read_share recorded for each.", "result": "partial"},
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 2 texts now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
   "method": "read after matching with key from external sources",
@@ -257,7 +258,7 @@
   "contribution": [
    "key extended or corrected"
   ],
-  "class": "read in part",
+  "class": "read",
   "fraction_read": 0.765,
   "grades": "unknown",
   "verification": [
@@ -324,7 +325,7 @@
     ],
     "summary": "Johan Isaac de Swart, Dutch resident at St Petersburg, reports to the Grand Pensionary Pieter van Bleiswijk on the French and Spanish answers to the Austro-Russian mediation proposal, Catherine II's Greek project (Grand Duke Constantine taught Greek and given Greek attendants), and Prussia's accession to the Armed Neutrality. Token-level decipherment with the 1765 Croiset key (R1038); 56 groups unread, listed in R1036_unknowns.txt.",
     "language": "nl",
-    "state": "read in part",
+    "state": "read",
     "reading": "R1036_reading.md",
     "translation": "R1036_en.md",
     "reading_review": {
@@ -346,7 +347,7 @@
     ],
     "summary": "De Swart's despatch of 29 November 1787, coded with two codebooks. The 1765-key segment (image 5459 from group 180 to image 5473, 5,625 groups) reports evidence of an Austrian-French alliance, the attention of the Prussian and British representatives at St Petersburg, Kaunitz, the Bavarian exchange and the Duke of Zweibruecken, the German League, the fleet and the Turkish war. The first 1,928 groups and image 5474 (331 groups, 2,259 in all) use a missing Rechteren-family code and are not deciphered.",
     "language": "nl",
-    "state": "read in part",
+    "state": "read",
     "reading": "R1040_part2_reading.md",
     "translation": "R1040_part2_en.md",
     "reading_review": {

@@ -5,7 +5,7 @@
   "documents": [
     {
       "id": "2335",
-      "read": "read in part",
+      "read": "read",
       "shelfmark": "Archivio di Stato di Firenze, Mediceo del Principato 335, c. 132r-v (cipher passages) and c. 139 (clear postscript)",
       "date": "23 Mar 1538",
       "year": 1538,
@@ -199,11 +199,12 @@
       "kind": "verification",
       "what": "Scan re-inspection of ASF MdP 335 c. 132r-v confirmed r07:29 5 (volonta), v02:33 7 (come), r10:34 4 (aprova), and r13:4 3 (mentivano); marked barred nomenclator pairs on r03 (~17~), r05 (~28~ ~29~ 37 ~3?~, adding Grade B et) and r09 (53 74 ~14~, adding Grade A di); separated Grade A per at r07:3-7 and r08:15-19; split r11 [?b...l...] into [?b...] [?l...]; corrected 132v clear Carbone to Cecchone de' Pazzi; and identified Grade A+B Fatio (v05:33-41) from Serristori's parallel deciphered dispatch ASF MdP 1a c. 248r (28 March 1538, Cap.no Fatio). Strict words 76 (recto 51, cross 1, verso 24); whole text 97 of 128 (0.758).",
       "result": "worked"
-    }
+    },
+    {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
   ],
   "outcome": {
     "validation": {"date": "2026-12-24", "model": "it-cinquecento", "file": "validation.tsv", "tokens": 424, "types": 23, "tokens_per_type": 18.43, "score": -1.93, "nulls": {"random keys": {"n": 200, "mean": -4.203, "sd": 0.321, "max": -3.387, "z": 7.1, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -2.967, "sd": 0.023, "max": -2.936, "z": 44.7, "p": 0.1429}}, "power": -1.93, "verdict": "pass", "notes": "claimed per-occurrence score -1.93; polyphony 0.0; 34 unread tokens left out; annealer on the real text from random keys reached -1.93"},
-    "class": "read in part",
+    "class": "read",
     "key": "partial",
     "method": "key recovered based on plaintext from external sources",
     "method_basis": "The 16-letter core of the key was rebuilt from figure strings and their Italian printed by Caglioti (2012) from Serristori's dispatch of 16 October 1537, then extended from the recto of this letter.",
@@ -233,7 +234,7 @@
         "reading": "reading_it.md",
         "translation": "translation_en.md",
         "language": "it",
-        "state": "read in part",
+        "state": "read",
         "cipher_markup": "**",
         "read_share": 0.758,
         "cipher_words": 128,

@@ -1,5 +1,7 @@
 # Munich, BSB, Cgm 399 (nine folios: ff. 13r, 13v, 54v, 125r, 128r, 129v, 132r, 133r, and inserted slip after f. 134)
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 ## Summary
 
 One hundred and fifteen Bavarian Early New High German and Latin words (586 glyphs) written in 21-sign Ashkenazi semi-cursive Hebrew secret writing across nine folios of Hans Sänftl's Munich recipe miscellany (Bayerische Staatsbibliothek, Cgm 399; open IIIF scans `bsb00122140_00027`, `_00028`, `_00224`, `_00433`, `_00448`, `_00451`, `_00462`, `_00464`, and `_00470`, plus clear parallel `_00132`). The hidden passages conceal pyrotechnic mixtures for a fire-pot (*Feuerhafen*), fire-ball (*Feuerkugel*), and inextinguishable fire-lance (`ff. 13r–13v`), an attributed frogspawn fly repellent for horses (`f. 54v`: heading `ETENHOFER` and three coded lines), six metallurgical, gilding, steel-etching, ink, and heat-developed invisible-ink recipes (`f. 128r`), six named recipe attributions (`ff. 125r, 129v, 132r`, and the inserted slip after `f. 134`), and a protective Good Friday silver-ring wound-charm on John 19:36 (*Os non comminuetis ex eo*) accompanied by two variant spellings of the medieval ring inscription *Ananizapta* (`f. 133r`).

@@ -2,6 +2,8 @@
 
 Status: read in part. Villaseñor (#12995): read, all 25 cipher words come from the key. Larraga (#12989): 21 of 27 cipher words (77.8%), five numbers used once each are open. The word codes 05/15 (*orden*) and 35/55 (*fuerzas*, or *tropas*) are fixed by sense.
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 - **Catalogue:** `#12995` (previously listed as unsolved by Bernardo Montalvo, Zenodo 10.5281/zenodo.25595075, v4).
 - **Archive:** Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.5/223, PDF p. 206 (Memórica México).
 - **Correspondents:** Gen. Pedro Villaseñor (5th Division, Cholula, Puebla) → Gen. Pablo González (Commander-in-Chief, Army Corps of the East, Tacubaya, D.F.).

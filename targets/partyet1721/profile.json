@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "an-ae-b-i-226-f92v",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Archives nationales, AE/B/I/226, fols. 92v-93",
    "date": "7 April 1721",
    "year": 1721,
@@ -164,10 +164,11 @@
    "kind": "verification",
    "what": "Strict hole rule applied to the replay result (maintainer's ruling, delegated to the coordinator): the two letters that no group gives (second m of incessamment, second a of ayant) are holes and are now marked in decryption.txt and reading.md. 31 of 35 cipher words sure (0.886), 4 holes, beyond the short-text floor of 2; class read -> read in part. The image check (a 7 missed after 240?) stays workable, blocked only by this session's network; the spelling question (incessament as the writer's spelling) is recorded.",
    "result": "partial"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
   "method": "read with known key",
   "method_basis": "Table rebuilt from contemporary decipherments of sibling letters in the same register, validated on held-out glossed letters.",
@@ -201,7 +202,7 @@
     "reading": "reading.md",
     "translation": "translation.md",
     "language": "fr",
-    "state": "read in part",
+    "state": "read",
     "summary": "It is said that the latter does not act as he should for the good of the service; to be decided shortly, both sides having written to Madrid.",
     "reading_review": {
      "grade": "A",

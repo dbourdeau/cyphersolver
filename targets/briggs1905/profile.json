@@ -73,7 +73,7 @@
   },
   {
    "id": "paso1908",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Nicholas Gessler’s Duke-hosted collection, item O (https://people.duke.edu/~ng46/collections/crypto-paper.htm)",
    "date": "31 May 1908",
    "year": 1908,
@@ -218,7 +218,8 @@
    "kind": "reading",
    "what": "Counted 16 of 22 Ormond Beach words and 28 of 30 Paso Robles words as exact. Context-assisted wording is marked in the reading files.",
    "result": "partial"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class stays read in part. No word was read or counted again.", "result": "partial"}
  ],
  "outcome": {"validation": {"date": "2026-12-11", "verdict": "not applicable", "notes": "the cipher replaces only nine letters and leaves the others in clear: the test refits one value per cipher sign over an all-cipher text and cannot hold the 48 clear letters fixed; the key replays on all 34 cipher words, and the contributor's pattern check against Norvig's word lists finds one joint key"}, 
   "class": "read in part",
@@ -388,7 +389,7 @@
     "read_share": 0.9333333333333333,
     "cipher_words": 30,
     "holes": 2,
-    "state": "read in part",
+    "state": "read",
     "clear_markup": "⟨⟩",
     "note": "Square brackets flag uncertain words counted as holes in later_cards/word_counts.tsv. The word to-day counts once. The provisional clear numeral (286), date and uncertain sign-off are outside the word count."
    }

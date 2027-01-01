@@ -2,6 +2,8 @@
 
 Status: read (96.5% of words, measured). Key recovered (key.md). Written up 22 Sept 2026 as `docs/harley286.html`.
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 ## What it is
 
 - DECODE R7759: "Unknown sender to unknown recipient, 1635, Non-decrypted, cipher type unknown", BL Harley MS 286

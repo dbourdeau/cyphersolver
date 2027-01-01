@@ -2,6 +2,8 @@
 
 Status: no write-up (read in part from existing decipherment; 16 of 52 cipher words sure = 30.8%)
 
+Class since 1 Jan 2027: **decoded, not read (under 40% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 Count: the replay gives 22 of 52 words equal to the key output and 30 marked. Six of the 22 are initials or names in braces ({ppl}, P, T, {Jun}; {T}, {B}) and are holes: 16 of 52 (`#6167` 3 of 12, `#6168` 9 of 28, `#6169` 4 of 12). Of the 147 symbols, 145 agree with the reading.
 
 ## Overview

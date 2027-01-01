@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "DCXXI.5.485.1",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Mexico City, CEHM-Carso, Fondo DCXXI (Archivo de Félix Díaz), DCXXI.5.485.1",
    "date": "19 May 1922",
    "year": 1922,
@@ -107,10 +107,11 @@
    "what": "derive_key.py searched all 37 circular starts on bare page 1 alone using es-modern 4-grams, uniquely recovering A=19 (-2.4940 vs runner-up -5.8736), which then decoded page 2 cleanly.",
    "result": "worked"
   },
-  {"date": "2026-12-29", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 147 tokens, 25 types, es-modern order 4: reading -2.95 per letter; random keys -7.763 (z 6.8); key annealed onto shuffled ciphertext best -3.546 (mean -3.807, z 5.9); annealer on the real text -2.78. Verdict: pass.", "result": "worked"}
+  {"date": "2026-12-29", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 147 tokens, 25 types, es-modern order 4: reading -2.95 per letter; random keys -7.763 (z 6.8); key annealed onto shuffled ciphertext best -3.546 (mean -3.807, z 5.9); annealer on the real text -2.78. Verdict: pass.", "result": "worked"},
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {"validation": {"date": "2026-12-29", "model": "es-modern", "file": "validation.tsv", "tokens": 147, "types": 25, "tokens_per_type": 5.88, "score": -2.95, "nulls": {"random keys": {"n": 200, "mean": -7.763, "sd": 0.711, "max": -5.754, "z": 6.8, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -3.807, "sd": 0.145, "max": -3.546, "z": 5.9, "p": 0.1429}}, "power": -2.78, "verdict": "pass", "notes": "claimed per-occurrence score -2.95; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -2.78"}, 
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
   "first_break": false,
   "method": "read with known key",
@@ -185,7 +186,7 @@
     "reading": "reading.md",
     "translation": "translation.md",
     "language": "es",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.88,
     "cipher_words": 25,
     "holes": 3,

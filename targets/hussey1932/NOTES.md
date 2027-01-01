@@ -5,6 +5,8 @@ Complete Phrase Code after a letter substitution (reciprocal, 13 pairs). Submitt
 the tool is not named in the part of the issue read here); integrated from the issue and a reproduction by the PR review
 (an AI agent, for the maintainers). Page: docs/hussey1932.html (16 Dec 2026).
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 ## The document
 
 One receiving form, Columbia University RBML, V. K. Wellington Koo papers (4078997), KOO-0023-015, telegram R29, Peiping

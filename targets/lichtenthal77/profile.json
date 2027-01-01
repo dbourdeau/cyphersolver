@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "lichtenthal77",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Karlsruhe, Badische Landesbibliothek, Cod. Lichtenthal 77, f. 246v",
    "year": 1450,
    "date": "15th century (the book is of about 1430)",
@@ -109,10 +109,11 @@
    ],
    "what": "Line 1: 26 signs compared one by one with the enlarged scan, all agree. A word-pattern search over 58,540 German word forms of 1470-1610 finds the contributor's proposal 'du liebest mir und dir ein ander' in second place after the same line with 'wir', the next verb 6 lower. Control: 150 real lines of the same word lengths, 984 of 1,050 words right, 43 of 43 lines right at a lead of 5 or more; 200 shuffles score far lower.",
    "result": "partial"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
   "method_basis": "The vowel rule was tried directly on line 2 and fits every word. Line 1 was worked by hand from its word pattern by the contributor and supported by a word-pattern search with controls.",
@@ -159,7 +160,7 @@
     "reading": "reading.md",
     "translation": "translation.md",
     "language": "de",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.812,
     "cipher_words": 16,
     "holes": 3,

@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "1877-02-02",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "The Daily Telegraph (London), Friday 2 February 1877, p. 8, col. 8 (personal column, George to Flora; Newspapers.com image 811822421)",
    "year": 1877,
    "date": "2 February 1877",
@@ -35,7 +35,7 @@
   },
   {
    "id": "1877-02-05",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "The Daily Telegraph (London), Monday 5 February 1877, p. 8, col. 8 (personal column, George to Flora; Newspapers.com image 811822511)",
    "year": 1877,
    "date": "5 February 1877",
@@ -155,7 +155,7 @@
   },
   {
    "id": "1877-05-07",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "The Daily Telegraph (London), Monday 7 May 1877, p. 8, col. 8 (personal column, George to Flora; Newspapers.com image 811825522)",
    "year": 1877,
    "date": "7 May 1877",
@@ -274,7 +274,8 @@
    ],
    "what": "Statistical validation (docs/_validate.py): 690 tokens, 23 types, en-modern order 4: reading -2.279 per letter; random keys -7.795 (z 8.9); shuffled refit best -4.856 (mean -4.908, z 50.8); annealer on real text -3.803. Verdict: pass.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 3 texts now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
   "validation": {
@@ -307,7 +308,7 @@
    "verdict": "pass",
    "notes": "claimed per-occurrence score -2.279; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -3.803"
   },
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
   "method_basis": "Forward Caesar shift by 3 (cipher - 3 mod 26), recovered directly from the pooled ciphertext of all six notices without any key sheet or crib.",
@@ -351,7 +352,7 @@
     "decryption": "decryption_1877-02-02.txt",
     "reading": "reading_1877-02-02.md",
     "language": "en",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.8889,
     "cipher_words": 27,
     "holes": 3,
@@ -366,7 +367,7 @@
     "decryption": "decryption_1877-02-05.txt",
     "reading": "reading_1877-02-05.md",
     "language": "en",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.8696,
     "cipher_words": 23,
     "holes": 3,
@@ -426,7 +427,7 @@
     "decryption": "decryption_1877-05-07.txt",
     "reading": "reading_1877-05-07.md",
     "language": "en",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.8333,
     "cipher_words": 24,
     "holes": 4,

@@ -141,7 +141,7 @@
   },
   {
    "id": "4513",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Fundação Mário Soares e Maria Barroso, Casa Comum, Arquivo Rodrigo José Rodrigues, 09515.007.008",
    "date": "28 March 1913",
    "year": 1913,
@@ -175,7 +175,7 @@
   },
   {
    "id": "4514",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Fundação Mário Soares e Maria Barroso, Casa Comum, Arquivo Rodrigo José Rodrigues, 09515.007.009",
    "date": "29 March 1913",
    "year": 1913,
@@ -501,10 +501,11 @@
    ],
    "what": "Maintainers' review: the rule in a separate script gives the stated page and row for every group with a value; 131 groups looked up on the pages of the book, all agree (one label corrected: 98336 is Prompto). The images were not seen.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 2 texts now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {"validation": {"date": "2026-12-23", "verdict": "not applicable", "notes": "the words come from a printed code book, not from a fitted key; 131 groups looked up in it"}, 
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
   "method": "read after matching with key from external sources",
   "method_basis": "The code book is a printed one of 1890; the page rule was found from the groups and gives sense in all 12 telegrams.",
@@ -643,7 +644,7 @@
     "reading": "readings/4513.md",
     "translation": "translations/4513.md",
     "language": "pt",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.926,
     "cipher_words": 27,
     "holes": 2,
@@ -664,7 +665,7 @@
     "reading": "readings/4514.md",
     "translation": "translations/4514.md",
     "language": "pt",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.75,
     "cipher_words": 8,
     "holes": 2,

@@ -34,7 +34,7 @@
     },
     {
       "id": "6183",
-      "read": "read in part",
+      "read": "read",
       "shelfmark": "Stockholm, Riksarkivet, Diplomatica Polonica, Kommissarien Johan Kock, Brev till Kungl. Maj:t, SE/RA/2115/II/3/249 (image series R0003208), image 289L",
       "date": "Danzig, 8 Sep 1655",
       "year": 1655,
@@ -63,7 +63,7 @@
     },
     {
       "id": "6181",
-      "read": "read in part",
+      "read": "read",
       "shelfmark": "Stockholm, Riksarkivet, Diplomatica Polonica, Kommissarien Johan Kock, Brev till Kungl. Maj:t, SE/RA/2115/II/3/249 (image series R0003208), images 297L-298R (frames 296R-298R)",
       "date": "Danzig, 22 Sep 1655",
       "year": 1655,
@@ -223,7 +223,8 @@
     ],
     "what": "297L L01-L07 (66 groups) transcribed blind from the full-size image and deciphered with key.tsv; 64 of 66 groups agree. L02 group 7 reads 23 (transcribed 73) and L05 group 1 reads 162 (transcribed 102) on the image; a third AI view at 2-3x agrees. Recorded as doubts (Kvant's transcription file left as contributed), both words counted as holes: 51 of 59. A sign after 179 in L04 reads as letters, not 611 (null either way).",
     "result": "partial"
-   }
+   },
+    {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 2 texts now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
   ],
   "outcome": {
     "validation": {
@@ -256,7 +257,7 @@
       "verdict": "underdetermined",
       "notes": "claimed per-occurrence score -3.374; polyphony 0.0; 3 unread tokens left out; annealer on the real text from random keys reached -3.13"
     },
-    "class": "read in part",
+    "class": "read",
     "key": "recovered",
     "method": "key recovered based on adjacent plaintext",
     "method_basis": "The letter table was rebuilt from the interlinear glosses on other letters of Kock in the same volume and applied to three letters that carry no gloss.",
@@ -341,7 +342,7 @@
         "reading": "reading_6183.txt",
         "translation": "translation_6183.txt",
         "language": "sv",
-        "state": "read in part",
+        "state": "read",
         "read_share": 0.833,
         "clear_markup": "⟨⟩",
         "summary": "Kock warns that the town of Danzig, above all its magistrate, supplies Putzig with powder and lead.",
@@ -362,7 +363,7 @@
         "reading": "reading_6181.txt",
         "translation": "translation_6181.txt",
         "language": "sv",
-        "state": "read in part",
+        "state": "read",
         "read_share": 0.86,
         "clear_markup": "⟨⟩",
         "summary": "Kock reports that the Elector of Brandenburg is drawing the estates of Royal Prussia to himself through the Calvinist burghers, Weiher and the Dohnas, has summoned them to Marienburg and wants 10,000 men for his army; an Elbing councillor tells him that Toruń, Elbing and Danzig are moving to parley.",

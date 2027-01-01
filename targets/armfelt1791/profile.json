@@ -60,7 +60,7 @@
     "image_quality": "good",
     "notes": "Two passes by the same AI reader, with the glosses in view; not independent. Three groups checked by Nithin Nagarajan, one left unsure."
    },
-   "read": "read in part"
+   "read": "read"
   }
  ],
  "system": {
@@ -266,7 +266,8 @@
    "kind": "verification",
    "what": "Merge of PR #3967 and PR #4185: words of the letter of 29 July counted by the source of their values (count_words.py): 46 of 85 sure (54.1%), 38 probable, 1 open; 42 sure without the values that the letter of 21 June and the second copy of 19 July support.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class stays read in part. No word was read or counted again.", "result": "partial"}
  ],
  "outcome": {
   "class": "read in part",
@@ -357,7 +358,7 @@
     "reading": "nagarajan/test_21jun1791/reading.md",
     "translation": "nagarajan/test_21jun1791/reading.md",
     "language": "fr",
-    "state": "read in part",
+    "state": "read",
     "summary": "Armfelt defends his calculation of the subsidies Russia was to give for the regeneration of France, and says he kept silent about French affairs to the successor of 392, who dislikes anything that might lead Sweden to help the so-called aristocrats.",
     "note": "Decoded with key v3, which takes eight values from the glosses of this page. The held-out test with key v2 failed (66.7 %). 24 of 27 cipher words; 486 and 392 are open, the first group of à aider is doubtful.",
     "reading_review": {

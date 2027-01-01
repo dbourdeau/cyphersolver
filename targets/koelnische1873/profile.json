@@ -65,7 +65,7 @@
   },
   {
    "id": "1873-03-29",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Kölnische Zeitung (Cologne), 29 March 1873, p. 8 (ULB Bonn, zeitpunkt.nrw)",
    "year": 1873,
    "date": "29 March 1873",
@@ -95,7 +95,7 @@
   },
   {
    "id": "1873-03-31",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Kölnische Zeitung (Cologne), 31 March 1873, p. 8 (ULB Bonn, zeitpunkt.nrw)",
    "year": 1873,
    "date": "31 March 1873",
@@ -275,7 +275,7 @@
   },
   {
    "id": "1873-04-08c",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Kölnische Zeitung (Cologne), 8 April 1873 (3), p. 8 (ULB Bonn, zeitpunkt.nrw)",
    "year": 1873,
    "date": "8 April 1873 (3)",
@@ -305,7 +305,7 @@
   },
   {
    "id": "1873-04-08d",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Kölnische Zeitung (Cologne), 8 April 1873 (4), p. 8 (ULB Bonn, zeitpunkt.nrw)",
    "year": 1873,
    "date": "8 April 1873 (4)",
@@ -395,7 +395,7 @@
   },
   {
    "id": "1873-04-10a",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Kölnische Zeitung (Cologne), 10 April 1873 (1), p. 8 (ULB Bonn, zeitpunkt.nrw)",
    "year": 1873,
    "date": "10 April 1873 (1)",
@@ -542,7 +542,8 @@
    ],
    "what": "Statistical validation (docs/_validate.py): 2187 tokens, 23 types, de-modern order 4: reading -2.483 per letter; random keys -7.423 (z 9.2); key annealed onto shuffled ciphertext best -5.147 (mean -5.206, z 54.1); annealer on the real text -2.483. Verdict: pass.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 5 texts now read; class stays read in part. No word was read or counted again.", "result": "partial"}
  ],
  "outcome": {
   "class": "read in part",
@@ -637,7 +638,7 @@
     "reading": "reading_1873-03-29.md",
     "translation": "translation_1873-03-29.md",
     "language": "de",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.8396,
     "cipher_words": 106,
     "holes": 17,
@@ -660,7 +661,7 @@
     "reading": "reading_1873-03-31.md",
     "translation": "translation_1873-03-31.md",
     "language": "de",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.8966,
     "cipher_words": 29,
     "holes": 3,
@@ -791,7 +792,7 @@
     "reading": "reading_1873-04-08c.md",
     "translation": "translation_1873-04-08c.md",
     "language": "de",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.8125,
     "cipher_words": 16,
     "holes": 3,
@@ -814,7 +815,7 @@
     "reading": "reading_1873-04-08d.md",
     "translation": "translation_1873-04-08d.md",
     "language": "de",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.84,
     "cipher_words": 25,
     "holes": 4,
@@ -883,7 +884,7 @@
     "reading": "reading_1873-04-10a.md",
     "translation": "translation_1873-04-10a.md",
     "language": "de",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.8,
     "cipher_words": 25,
     "holes": 5,

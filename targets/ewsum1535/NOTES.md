@@ -1,5 +1,7 @@
 # Catalogue 2533: the cipher opening in Johan van Ewsum's register (Groninger Archieven 696 inv. 595)
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 Contributor: lccompany (WAINUT), 12 Nov 2026. Work by AI language-model agents under WAINUT's rules; no human
 palaeographer has checked the text.
 

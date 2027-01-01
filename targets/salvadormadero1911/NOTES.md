@@ -4,6 +4,8 @@ Status: read in part. 26 of 30 cipher words exact; 4 holes.
 Found by Tarruck Wheeler (issue #5461, December 2026). Method: key recovered from ciphertext-only.
 Catalogue: none.
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 [Reading](reading.md) · [English](translation.md) · [key](key.tsv) · [word by word](words.tsv) · [check](decode.py) · [replay](replay.py) · [page](../../docs/maderotelegrams1911.html)
 
 ## The telegram

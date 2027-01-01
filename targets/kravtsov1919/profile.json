@@ -5,7 +5,7 @@
   "documents": [
     {
       "id": "A",
-      "read": "read in part",
+      "read": "read",
       "shelfmark": "TsDAHOU, Kyiv, f. 1, op. 18, spr. 48, ff. 6, 6v, 9, viewer 10, 11, 16",
       "date": "[1919?], undated, filed with papers of 1919–20",
       "year": 1919,
@@ -37,7 +37,7 @@
     },
     {
       "id": "B",
-      "read": "read in part",
+      "read": "read",
       "shelfmark": "TsDAHOU, Kyiv, f. 1, op. 18, spr. 48, ff. 7–8v, viewer 12, 13, 14, 15",
       "date": "[1919?], undated, filed with papers of 1919–20",
       "year": 1919,
@@ -184,10 +184,11 @@
       "kind": "control",
       "what": "Ran the retrospective whole-text test on both messages in the same substitution. Its fake control failed.",
       "result": "worked"
-    }
+    },
+    {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 2 texts now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
   ],
   "outcome": {
-    "class": "read in part",
+    "class": "read",
     "key": "recovered",
     "key_file": "key.tsv",
     "method": "key recovered from ciphertext-only",
@@ -255,7 +256,7 @@
         "doc": "A",
         "label": "A · Kravtsov to the Communist comrades",
         "language": "ru",
-        "state": "read in part",
+        "state": "read",
         "transcription": "A.txt",
         "decryption": "A-raw.tsv",
         "reading": "A-ru.md",
@@ -272,7 +273,7 @@
         "doc": "B",
         "label": "B · Alexander Tucha to F. Latyshov [?]",
         "language": "ru",
-        "state": "read in part",
+        "state": "read",
         "transcription": "B.txt",
         "decryption": "B-raw.tsv",
         "reading": "B-ru.md",

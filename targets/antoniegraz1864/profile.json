@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "1864-07-16",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Österreichische Nationalbibliothek, ANNO, Tagespost (Graz), 16 July 1864, p. 5 (ANNO gpt18640716)",
    "date": "16 July 1864",
    "year": 1864,
@@ -87,10 +87,11 @@
    "kind": "verification",
    "what": "Key run by script and words counted again in the review; 22 of 25 words. 0 of 1 notice(s) compared with the page image.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
  ],
  "outcome": {
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
   "method_basis": "Key found on the notices alone. Most consonants are in clear, and the figures follow the order of the alphabet.",
@@ -138,7 +139,7 @@
     "decryption": "decryption.txt",
     "reading": "reading.md",
     "translation": "translation.md",
-    "state": "read in part",
+    "state": "read",
     "language": "de",
     "cipher_words": 25,
     "holes": 3,

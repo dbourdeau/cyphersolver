@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "1",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "FAPECFT, Archivo Plutarco Elías Calles, El Colegio de México, MX CM_CFCE_0020_0810, PDF p. 38",
    "year": 1924,
    "date": "27 February 1924",
@@ -160,7 +160,8 @@
    "kind": "verification",
    "what": "Maintainers: key applied again by script (decode.py --check), words counted again, pages opened as stated for each text.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class stays read in part. No word was read or counted again.", "result": "partial"}
  ],
  "outcome": {
   "class": "read in part",
@@ -221,7 +222,7 @@
     "reading": "reading.md",
     "translation": "translation.md",
     "language": "es",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.817,
     "cipher_words": 60,
     "holes": 11,

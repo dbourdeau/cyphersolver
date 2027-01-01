@@ -39,7 +39,7 @@
   },
   {
    "id": "wien153-27jan1725-part",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "BayHStA, Gesandtschaft Wien 153, images 248-249",
    "date": "27 Jan 1725",
    "year": 1725,
@@ -73,7 +73,7 @@
   },
   {
    "id": "wien153-2feb1725",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "BayHStA, Gesandtschaft Wien 153, images 251 right-253",
    "date": "2 Feb 1725",
    "year": 1725,
@@ -107,7 +107,7 @@
   },
   {
    "id": "wien153-17feb1725",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "BayHStA, Gesandtschaft Wien 153, images 254 right-261 left",
    "date": "17 Feb 1725",
    "year": 1725,
@@ -141,7 +141,7 @@
   },
   {
    "id": "wien153-4apr1725",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "BayHStA, Gesandtschaft Wien 153, images 280 right-284 left",
    "date": "4 Apr 1725",
    "year": 1725,
@@ -294,7 +294,8 @@
    "kind": "verification",
    "what": "One person, Brice Dudout, matched letters written above the numbers in Wien 153, 160 and 161 to sample letters, without seeing the reading; four of five controls right (moermann1726d/verification/signs-dec29). 102 z, 825 niemahl (open here before), 857 obrist Camerer (was obristlieutenant). Two words become sure (conferenz, niemahl). Now 375 sure, 52 probable, 16 supplied, 9 open of 452 cipher words; before: 373 sure. Frozen key and tests unchanged. Counted with moermann1726c/verification/whole-code/recount.py.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 4 texts now read; class stays read in part. No word was read or counted again.", "result": "partial"}
  ],
  "outcome": {
   "class": "read in part",
@@ -385,7 +386,7 @@
     "transcription": "transcription/wien153-27jan1725-part.txt",
     "decryption": "decryption/wien153-27jan1725-part.txt",
     "language": "de",
-    "state": "read in part",
+    "state": "read",
     "reading": "reading/wien153-27jan1725-part.md",
     "reading_review": {"grade": "B", "by": "PR review of #3965 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Part of a draft; the sentences connect, one word open (607)."},
     "translation": "reading/wien153-27jan1725-part_en.md",
@@ -402,7 +403,7 @@
     "transcription": "transcription/wien153-2feb1725.txt",
     "decryption": "decryption/wien153-2feb1725.txt",
     "language": "de",
-    "state": "read in part",
+    "state": "read",
     "reading": "reading/wien153-2feb1725.md",
     "reading_review": {"grade": "A", "by": "PR review of #3965 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Connected German: the Empress, the Emperor and Countess Batthyany on the Cifuentes affair."},
     "translation": "reading/wien153-2feb1725_en.md",
@@ -419,7 +420,7 @@
     "transcription": "transcription/wien153-17feb1725.txt",
     "decryption": "decryption/wien153-17feb1725.txt",
     "language": "de",
-    "state": "read in part",
+    "state": "read",
     "reading": "reading/wien153-17feb1725.md",
     "reading_review": {"grade": "A", "by": "PR review of #3965 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Long connected report of an audience with the Empress; 827 and the person 1083 stay open."},
     "translation": "reading/wien153-17feb1725_en.md",
@@ -436,7 +437,7 @@
     "transcription": "transcription/wien153-4apr1725.txt",
     "decryption": "decryption/wien153-4apr1725.txt",
     "language": "de",
-    "state": "read in part",
+    "state": "read",
     "reading": "reading/wien153-4apr1725.md",
     "reading_review": {"grade": "B", "by": "PR review of #3965 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Connected German on the marriage of the Emperor's daughters; seven open words, two of them (825, 830) at points where the sense turns."},
     "translation": "reading/wien153-4apr1725_en.md",

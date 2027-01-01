@@ -2,6 +2,8 @@
 
 Status: read in part (28 Dec 2026). The key stands on the page; five words read, four of them checked by the clear word beside them. Two short words and the faded right edge are open. Not checked by a person who reads Ge'ez.
 
+Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+
 Colour photographs: Gallica btv1b525002774, view 5 (f. 2r), fetched through openapi.bnf.fr: <https://gallica.bnf.fr/ark:/12148/btv1b525002774/f5.item>.
 The book: *Hatata qeddest*, questions and answers of Athanasius and Antiochus and others, parchment, 15 x 11 cm, 151 leaves, 16th century (Chaîne). The notes are by later hands and undated. Date (29 Dec 2026): after the book was written (one part is dated 1556 in its colophon) and before 1848: d'Abbadie got the book in Ethiopia between 1840 and 1848 (Beta maṣāḥǝft record) and described it in 1859. The record dates the hands of the two slips bound in, ff. 83-84, to the 18th or 19th century; it gives no date for this leaf, and the hand is too rough to date by eye.
 
