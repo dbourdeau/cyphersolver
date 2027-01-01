@@ -61038,86 +61038,6 @@
    "repository": "middlebury"
   },
   {
-   "id": 2109,
-   "counted": true,
-   "year": 1322,
-   "date": "1322 (manuscript)",
-   "title": "Cryptogram on folio 96a of the Terter Gospels",
-   "correspondents": "Unidentified writer",
-   "place": "Hilandar Monastery, Mount Athos (OSU microfilm)",
-   "language": "Bulgarian Church Slavonic",
-   "region": "Other",
-   "period": "unknown",
-   "shelfmark": "Ohio State University Libraries, SPEC.HM.SMS.18, f. 96a",
-   "folio_note": "One cryptogram on the same leaf as the note naming the royal patron. The record gives no sign count.",
-   "cls": "B",
-   "status": "Ohio State explicitly describes the cryptogram as unresolved. The microfilm has been identified; the inscription itself still needs to be photographed or transcribed.",
-   "why": "Tabakova-Busheva identifies the note on f. 96 naming Georgi Terter II as patron. Her linguistic study supplies no reading of the cryptogram. The manuscript was previously numbered 7.",
-   "importance": 2,
-   "solvability": 1,
-   "difficulty": 4,
-   "score_note": "Assessment based on the identified microfilm and the archive description. The inscription's length and legibility have not been checked on film.",
-   "verify": "Identify the boundaries of the cryptogram beside the royal commission note before attempting a transcription.",
-   "links": [
-    {
-     "label": "Hilandar 18 microfilm catalogue record",
-     "href": "https://search.library.osu.edu/permalink/01OHIOLINK_OSU/2g3e0k/alma991060969059708507"
-    },
-    {
-     "label": "Hilandar Research Library microfilm access",
-     "href": "https://library.osu.edu/hrl/research-support"
-    },
-    {
-     "label": "Study of the Terter Gospels",
-     "href": "https://usb-smolyan.eu/wp-content/uploads/2021/09/Scientific-papers_The-Man-and-the-Universe_2011_USB-Smolyan.pdf"
-    }
-   ],
-   "seen": "catalogue",
-   "source": "Ohio State Hilandar Research Library manuscript catalogue sweep, 22 November 2026",
-   "prior_art": "open as far as checked (3 Nov 2026: known.py on names and shelfmark; archive description says nothing of a decipherment; no edition compared)",
-   "needs_archive_scan": "yes",
-   "access_note": "Microfilm available at Ohio State, SPEC.HM.SMS.18.",
-   "decode_ids": [],
-   "ark": "",
-   "access": "archive",
-   "vetting": {
-    "date": "2026-11-22",
-    "by": "Codex (GPT-6), catalogue research",
-    "verdict": "open",
-    "seen": {
-     "kind": "not online",
-     "where": "Ohio State University Libraries, SPEC.HM.SMS.18, f. 96a. Ohio State item record inspected via its public discovery service. https://search.library.osu.edu/permalink/01OHIOLINK_OSU/2g3e0k/alma991060969059708507",
-     "extent": "One cryptogram on the same leaf as the note naming the royal patron. The record gives no sign count.",
-     "cipher": "The manuscript catalogue records: “Includes unsolved cryptogram on leaf 96a.”. No expansion of the target passage is supplied."
-    },
-    "prior_art": {
-     "decode": "No DECODE hit for Hilandar and Chilandar in the search for Hilandar 18.",
-     "tomokiyo": "No reference to Hilandar 18 under the collection name in the local Cryptiana unsolved index.",
-     "lasry": "The local GL.htm index has no entry under the collection name for Hilandar 18.",
-     "edition": "Tabakova-Busheva identifies the note on f. 96 naming Georgi Terter II as patron. Her linguistic study supplies no reading of the cryptogram. The manuscript was previously numbered 7.",
-     "literature": "The linguistic study identifies the patron in the readable note on the same leaf. Located studies of the manuscript and its production, with no expansion identified for the cryptogram."
-    },
-    "key_check": "No key or verified expansion for Hilandar 18 f. 96a in the sources inspected. Identify the boundaries of the cryptogram beside the royal commission note before attempting a transcription.",
-    "duplicates": "The collection name and manuscript identifier were checked in both ledgers and against open project work. Earlier lead 2109 grouped several manuscripts. This record identifies the 1322 Gospel alone; the distinct psalter inscription is 3678.",
-    "searches": [
-     {
-      "query": "OSU library catalogue: SPEC.HM.SMS.18 (991060969059708507)",
-      "result": "The manuscript description explicitly locates the cryptogram at f. 96a."
-     },
-     {
-      "query": "Terter Gospel 1322 Hilandar 18 cryptogram deciphered scribe colophon",
-      "result": "The linguistic study identifies the patron in the readable note on the same leaf."
-     },
-     {
-      "query": "Георги Тертер евангелие Хилендар 18 тайнопис 96а разчетен криптограма",
-      "result": "Located studies of the manuscript and its production, with no expansion identified for the cryptogram."
-     }
-    ]
-   },
-   "scored": "vetted",
-   "repository": "unidentified"
-  },
-  {
    "id": 2111,
    "counted": true,
    "year": 1769,
@@ -111485,7 +111405,8 @@
    "outcome": "attempted, open",
    "known": "targets/cambridge_k5_7 (no page; class not read, method not solved): the border reads with Bohak's sign alphabet from T-S K24.19 (four alephs and YHWH, prior work). The interior was transcribed with a register of the lower marks (30 of 98 cells clear, 35 tentative, 33 unclassified) and tested: a model with one complete Hebrew alphabet per row needs at least eight cell substitutions, and the tested grid routes and second substitutions did not recover the seven-consonant sequence of T-S Misc.22.218. No interior plaintext recovered.",
    "open": "The rule of the interior and its language and purpose: a reading must explain the repeated upper consonants, account for the lower marks and predict interior cells beyond the shared opening of rows 2 and 4. No outside blocker recorded.",
-   "as_of": "2026-11-27"
+   "as_of": "2026-11-27",
+   "reserved": "Unsolved Hebrew: left for George Lasry, do not solve here (Daniel Bourdeau, 31 Dec 2026)."
   },
   {
    "id": 3760,
@@ -116497,7 +116418,8 @@
    "ark": "",
    "scored": "vetted",
    "repository": "unidentified",
-   "correction_note": "Corrected 7 Dec 2026 (round 20, PR #1422): the verso is no longer classed as mostly cipher: Proverbs 3:13 (Hebrew text correct) and plain Judaeo-Arabic are reported on the Manchester photograph, which was not re-opened here; it replaces the 26 Nov 2026 count of 100 to 130 ring signs; importance, solvability and difficulty were scored on that earlier count and have not been re-scored"
+   "correction_note": "Corrected 7 Dec 2026 (round 20, PR #1422): the verso is no longer classed as mostly cipher: Proverbs 3:13 (Hebrew text correct) and plain Judaeo-Arabic are reported on the Manchester photograph, which was not re-opened here; it replaces the 26 Nov 2026 count of 100 to 130 ring signs; importance, solvability and difficulty were scored on that earlier count and have not been re-scored",
+   "reserved": "Unsolved Hebrew: left for George Lasry, do not solve here (Daniel Bourdeau, 31 Dec 2026)."
   },
   {
    "id": 3862,
@@ -513632,7 +513554,8 @@
     ]
    },
    "hunt_lane": "commonwealth_asia",
-   "repository": "yadtabenkin"
+   "repository": "yadtabenkin",
+   "reserved": "Unsolved Hebrew: left for George Lasry, do not solve here (Daniel Bourdeau, 31 Dec 2026)."
   },
   {
    "id": 11460,
@@ -513701,7 +513624,8 @@
     ]
    },
    "hunt_lane": "commonwealth_asia",
-   "repository": "yadtabenkin"
+   "repository": "yadtabenkin",
+   "reserved": "Unsolved Hebrew: left for George Lasry, do not solve here (Daniel Bourdeau, 31 Dec 2026)."
   },
   {
    "id": 11461,
@@ -513774,7 +513698,8 @@
     ]
    },
    "hunt_lane": "commonwealth_asia",
-   "repository": "jabotinsky"
+   "repository": "jabotinsky",
+   "reserved": "Unsolved Hebrew: left for George Lasry, do not solve here (Daniel Bourdeau, 31 Dec 2026)."
   },
   {
    "id": 11462,
@@ -513839,7 +513764,8 @@
     ]
    },
    "hunt_lane": "commonwealth_asia",
-   "repository": "yadtabenkin"
+   "repository": "yadtabenkin",
+   "reserved": "Unsolved Hebrew: left for George Lasry, do not solve here (Daniel Bourdeau, 31 Dec 2026)."
   },
   {
    "id": 11464,
