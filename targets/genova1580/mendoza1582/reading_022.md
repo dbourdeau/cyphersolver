@@ -1,0 +1,9 @@
+# Pedro de Mendoza to Philip II, Genoa, 11 February 1582 (AGS, EST,LEG,1416, no. 22): reading, Spanish
+
+{clear text}, read loosely or summarised, and not counted. [word] = a hole: the key gives something else there (words_022.txt), and the word is the one the sense or the clerk's decipherment wants. The spelling is the cipher's; punctuation, capitals, accents, v, j, ç and ñ are added.
+
+{Since writing the letter that goes with this,} me ha mostrado Gerónimo Asereto [un] capítulo de carta que escrive de la Tercera a 2 del passado su primo Blasio a un hermano que tiene aquí, en que le dize que la isla queda proveyda de vituallas y municiones, y de hasta 1000 arcabuzes y 35 pieças de artillería, y de [algunos] soldados ingleses y franceses, y la tiera reparada y casi puesta en defensa. Pero que aguardavan con deseo a don [...] Manuel de Silva con el socoro que don Antonio les ha prometido, sin el qual no se podrán defender de las [fuerças] de V. Md., siendo la gente de la isla floxa y muy de poco.
+
+Asereto está tan puesto en servir a V. Md. en esto que concure en el gasto que haze el hermano de [Blasio] que ha ydo para desviarle del servicio de don Antonio, y a procurar que se ocupe en el de V. Md. Hele dado las gracias de su buena voluntad, y encargádole que continúe la buena obra, que tal será para el dicho [Blasio] si haze cosa que lo merezca. Dízenme que es [hombre] de [servicio], y que dará buena cuenta de lo que le encargaren, y sus deudos no desean cosa tanto como que en esta ocassión sirva a V. M., y assí lo procuran con toda diligencia.
+
+He buelto ha hablar al capitán Juan Justo, el que escrive a V. Md. y que en otra mía va [nombrado]. Hállole algo ligero y variable en [sus] [pláticas]. Handa dessavenido con el Duque de Saboya, y no muy [satisfecho] del de Umena. No saco [dél] [aún] cosa de sostancia, que lo dexa, según dize, para quando llege la respuesta de V. Md.

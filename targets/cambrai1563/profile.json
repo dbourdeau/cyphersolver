@@ -1,0 +1,244 @@
+{
+ "schema_version": 1,
+ "target": "cambrai1563",
+ "title": "The Bishop of Cambrai to Cardinal Granvelle, Valenciennes, about 30 September 1563: German extract in cipher, with a covering note",
+ "documents": [
+  {
+   "id": "letter",
+   "read": "read in part",
+   "shelfmark": "Hessisches Hauptstaatsarchiv Wiesbaden, Abt. 171 Nr. K 569, scans 144 and 145",
+   "date": "about 30 Sep 1563 (the French letter; the German extract is later)",
+   "year": 1563,
+   "country": "Nassau",
+   "route": "not stated",
+   "language": "German",
+   "pages": 2,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "printed edition"
+    ],
+    "partial": true,
+    "source": "The French original of the letter: Arnoldi, Historische Denkwürdigkeiten, 1817, no. 42; Groen van Prinsterer, Archives, 1st series, vol. 1, no. LXII; WVO 4456. The German text and the note were not found in print."
+   },
+   "length": {
+    "tokens": 1382,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://digitalisate-he.arcinsys.de/hhstaw/171/k_569/00144.jpg",
+    "image_quality": "fair",
+    "notes": "Two copies from the scans by the contributor's AI agents, the second without key or text; 1,488 of 1,546 signs the same; the differences were settled on enlarged pictures (contributor's figures). The scans were not opened in the review."
+   }
+  },
+  {
+   "id": "note",
+   "read": "read in part",
+   "shelfmark": "Hessisches Hauptstaatsarchiv Wiesbaden, Abt. 171 Nr. K 569, scan 142",
+   "date": "undated, 1563 or later",
+   "year": 1563,
+   "country": "Nassau",
+   "route": "not stated",
+   "language": "German",
+   "pages": 1,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "printed edition"
+    ],
+    "partial": true,
+    "source": "The French original of the letter: Arnoldi, Historische Denkwürdigkeiten, 1817, no. 42; Groen van Prinsterer, Archives, 1st series, vol. 1, no. LXII; WVO 4456. The German text and the note were not found in print."
+   },
+   "length": {
+    "tokens": 160,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://digitalisate-he.arcinsys.de/hhstaw/171/k_569/00144.jpg",
+    "image_quality": "fair",
+    "notes": "Two copies from the scans by the contributor's AI agents, the second without key or text; 1,488 of 1,546 signs the same; the differences were settled on enlarged pictures (contributor's figures). The scans were not opened in the review."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic",
+   "nomenclator"
+  ],
+  "summary": "Mostly three signs for each letter, 21 for o; numbers for persons (31 the King, 71 the Cardinal). The letter has word spaces, the note has none.",
+  "symbol_kind": "symbols",
+  "distinct_symbols": 87,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "random",
+  "word_division": "kept"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in print",
+   "found": "after reading",
+   "used": false,
+   "where": "The French original has been in print since 1817 (Arnoldi, no. 42; Groen, vol. 1, no. LXII; WVO 4456). By the contributor it was found after the key was written down. The German version and its cipher were not known."
+  },
+  "attack": "ciphertext-only",
+  "inputs": [
+   "images"
+  ],
+  "human_role": "Jacob Houtrouw directed the work of an AI agent. No person has checked the signs or the reading.",
+  "models": [
+   "contributor's AI agent (named in the issue)"
+  ],
+  "first_date": "2026-12-30",
+  "last_date": "2026-12-31"
+ },
+ "solution": [
+  {
+   "date": "2026-12-31",
+   "kind": "hypothesis",
+   "what": "The word spaces are kept: short words such as man, die and mit in many spellings tie signs together.",
+   "result": "worked",
+   "technique": [
+    "repeat/pattern analysis",
+    "manual reconstruction"
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "control",
+   "what": "The note on scan 142 was copied after the key was written down: 156 of 160 signs right.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "literature search",
+   "what": "The French original found in print (Arnoldi 1817, Groen). It confirms the reading.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "verification",
+   "what": "All 1,544 signs were put through the key: the 64 lines come out as printed by the contributor. The words were counted from the reading. Groen, vol. 1, no. LXII was opened: the French text stands there and says the same in the same order.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "By hand, from the word spaces of the letter: the short words come back in ever new spellings, and each ties signs together.",
+  "key_evidence": "The note was held back until the key was written down: 156 of its 160 signs give the letter wanted (contributor's figure). The French print says the same in the same order.",
+  "key_file": [
+   "key.tsv"
+  ],
+  "contribution": [
+   "key recovered",
+   "transcription"
+  ],
+  "fraction_read": 0.8478,
+  "fraction_read_unit": "words",
+  "fraction_read_method": "measured",
+  "fraction_read_source": "273 of 322 cipher words (replay.tsv; holes in square brackets in reading.md).",
+  "verification": [
+   "matched control",
+   "independent clear copy"
+  ],
+  "validation": {
+   "date": "2026-12-31",
+   "verdict": "pass",
+   "notes": "The note, held back, reads with the key unchanged. The French print, opened in the review, follows the German text point by point and confirms the King and the Cardinal."
+  },
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "houtrouw",
+    "role": "new cipher with solution",
+    "date": "2026-12-31",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5743",
+    "note": "Jacob Houtrouw (writing as Jake Tschakka), with an AI agent: transcription, key, reading and translation."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "ends of lines B1, B6, B7, B11, B16, B17, B20 and B23",
+    "blocker": "illegible",
+    "detail": "hidden in the fold; a photograph of the volume pressed open would show them"
+   },
+   {
+    "item": "signs that stand only once (ten words)",
+    "blocker": "no-key-material",
+    "detail": "the key or another letter in this cipher is not known"
+   },
+   {
+    "item": "20 words with a letter left out or mistaken by the writer",
+    "blocker": "illegible",
+    "detail": "slips of the writer"
+   },
+   {
+    "item": "*abst* (A25) and the unknown signs gx, hs",
+    "blocker": "workable",
+    "detail": "to be tried again with a second text"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "letter",
+    "label": "The extract",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "state": "read in part",
+    "language": "de",
+    "cipher_words": 289,
+    "holes": 45,
+    "read_share": 0.8443,
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5743 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-31",
+     "note": "Coherent German that follows the French print point by point. No person has checked it."
+    },
+    "summary": "In Valenciennes the whole business is out; he would strike fast at the greatest and foremost, but people already call the clergy bloodthirsty."
+   },
+   {
+    "doc": "note",
+    "label": "The covering note",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "state": "read in part",
+    "language": "de",
+    "cipher_words": 33,
+    "holes": 4,
+    "read_share": 0.8788,
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5743 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-31",
+     "note": "One coherent sentence. No person has checked it."
+    },
+    "summary": "From the enclosed copy one sees with what hearts these loose people are devoted to the Empire."
+   }
+  ],
+  "first_break": true
+ }
+}

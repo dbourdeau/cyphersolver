@@ -1,0 +1,9 @@
+# Reading of R5424 (Italian)
+
+By Mikael Hammarlind, with an AI agent, issue #5798, CC BY 4.0; marks set in the review. **Bold** = from the signs, the rest is in clear.
+[ ] = a hole: a letter left out or mistaken, a blot, or a doubtful word. S.V. stands as s.u. in cipher; the clear line at the foot is a formula of respect.
+
+## R5424
+<!-- R5424 -->
+
+**segnore mio io dubito che la su non sia inganata uedo e conosco che questi diceno uno e fano un altro e dubito non segui scandalo in breue [..?]eo iohane e andato a n[?]poli per fare quello che si uede per effecto che le [fortolie?] e li principali lochi de la chiesia uadeno in mane de catelani e lo patriarcha non dorme fra tanto monstrano d auere differentia el patre con lo figlio e dano a mio iudicio parole a li u[?]stri de le qualle se non si dechiareno e uadino tempor[e]ando serano menati per ciancie pratanto uerra la primauer[a] e poi se dira d altro ogni homo dubita del fine de costui e saffretano de tore cio che pono hano mutata la guardia al pelatio et hano uoluto torre el castello sancto angelo stano con sollicita diligentia armati in palacio se la su non ha altra intellige[n]tia secreta questa chos[a] ua pur come diceua io da pri[n]cipio che catelani se uogli[o]no far signori de questo stato non speri tanto la su in parentati che questi sono astutissimi e non dano se non parole se per opra de la su io hauesse adito dal papa quando li uano li uostri et etiamdio quando non sono [?]ua mi confido non seguiria tanto errore e non seria suspecta la su se li tenesse uno suo subdito come io sono e secretario [gi?]a cinque anni i[?] corte de roma quando el re li tene uno de li sui che non fu mai secretario e questo modo potreue essere utile a la su stasendo quiet et etiamdio a mi proprio altramente non e possibele li possa perseuerare a roma adi uinte sei di nouembre** Eiusdem dominationis vestre seruus fidelis cum recommendatione

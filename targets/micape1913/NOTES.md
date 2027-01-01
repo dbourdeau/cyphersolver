@@ -1,6 +1,6 @@
 # C. to Micape in El Liberal, Madrid, 21 August and 3 September 1913
 
-Status: read in part (29 Dec 2026). 52 of 57 cipher words (91.2%) in 2 notices. Key state: recovered. No earlier reading was found.
+Status: read in part (29 Dec 2026). 54 of 58 cipher words (93.1%) in 2 notices. Key state: recovered. No earlier reading was found.
 
 Two long letters in instalments (eight and seven notices in a column). Most of the text is in clear; only some words are in cipher.
 
@@ -14,18 +14,20 @@ Notices to Micape of 27 July and 4 September 1913 are wholly in clear.
 
 | Notice | Cipher words | Holes | Read | State | Subject |
 |---|---|---|---|---|---|
-| 21 August 1913 | 47 | 5 | 89.4% | read in part | A letter in instalments to Micape: jealousy, complaints and an embrace |
+| 21 August 1913 | 48 | 4 | 91.7% | read in part | A letter in instalments to Micape: jealousy, complaints and an embrace |
 | 3 September 1913 | 10 | 0 | 100.0% | read | Another letter to Micape: he fears she wants to break it off |
 
 ## Transcription doubts
 
-- `2st2` (21 August 1913) - read: este; checked: image (by Carlos Ortega, not opened in this project), decode; hard to see on the page, counted as a hole
-- `q52r32nd4t2` (second time) (21 August 1913) - read: queriéndote; checked: image (by Carlos Ortega, not opened in this project), decode; hard to see on the page, counted as a hole
+- `2st3` (21 August 1913) - read: este; checked: image (by Carlos Ortega twice, not opened in this project), decode; a misprint, counted as a hole
+- `q52r32nd4 t5` (21 August 1913) - read: queriendo tú; checked: image (by Carlos Ortega twice, not opened in this project), decode
+
+In the copy, 21 August 1913 has 48 cipher words since 31 December 2026: Carlos Ortega looked at the page again, enlarged (issue #5771). Line 9 prints `q52r32nd4` at the end of one line and `t5?` at the start of the next, so *queriendo tú*, not *queriéndote*; and line 7 prints `2st3`, a misprint for *este*.
 
 ## Remaining gaps
 
-- `4r4` is not read; `2st2` and the second `q52r32nd4t2` are doubtful - blocker: illegible.
-- `d3r3g3rm3`, `q52r2s`: misprints - blocker: no-key-material.
+- `4r4` is not read - blocker: illegible.
+- `d3r3g3rm3`, `q52r2s`, `2st3`: misprints - blocker: no-key-material.
 
 ## Escalation
 

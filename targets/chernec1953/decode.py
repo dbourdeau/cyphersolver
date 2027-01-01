@@ -9,6 +9,9 @@ import sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 
+# Four passages of the postscript, about a private relative: read, but not printed.
+MASKED = {"C215", "C216", "C217", "C218"}
+
 
 def load_key():
     key = {}
@@ -46,7 +49,8 @@ def decode_doc(key):
                 else:
                     valued += 1
                     dec.append(v)
-            out.append(f"{sid}\t{pg}\t{''.join(dec)}")
+            text = "(private, left out)" if sid in MASKED else "".join(dec)
+            out.append(f"{sid}\t{pg}\t{text}")
     out.append("")
     out.append(f"# Total: {total} fraction tokens, {valued} valued ({valued/total:.2%}), {total - valued} open.")
     return "\n".join(out) + "\n"

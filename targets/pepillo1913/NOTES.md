@@ -18,7 +18,7 @@ Three words are taken as misprints: `90` for 95, the first 3 of `q33832718` for 
 
 ## Transcription doubts
 
-- none: Carlos Ortega's copy marks no doubtful sign; the scan was not opened in this project.
+- none: Carlos Ortega's copy marks no doubtful sign. He compared the three misprints with the page again (issue #5771, 31 December 2026): `90`, the first 3 of `q33832718` and the last 6 of `h17316` are in print. This project did not open the scan.
 
 ## Remaining gaps
 

@@ -7,7 +7,7 @@ transcription_5097.txt holds the 24 tables of the oracle book, one after another
 """
 import os, collections
 H = os.path.dirname(os.path.abspath(__file__))
-STEP = {'2684': 6, '4839': 5, '2631a': 5, '2631b': 10, '2631c': 9, '6998': 9, '2732n': 7, '2732s': 7, '3571': 5, '2562a': 7, '2562b': 9, '5437': 10, '6919': 5, '5097': 5}
+STEP = {'2684': 6, '4839': 5, '2631a': 5, '2631b': 10, '2631c': 9, '6998': 9, '2732n': 7, '2732s': 7, '3571': 5, '2562a': 7, '2562b': 9, '5437': 10, '6919': 5, '4941': 5, '5097': 5}
 def cells(n):
     return open(os.path.join(H, 'transcription_%s.txt' % n), encoding='utf8').read().split()
 def answers(n):

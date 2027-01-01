@@ -182,6 +182,13 @@ The 14 December 2026 review compared the scans with the mechanical output and Ho
 
 - (issue #4783, tox5tox5): `targets/guadalajara1886` has another edition of this code, the same table with 255 added to every number, with clear texts in the same file. It gives 7614 *doscientos*, and clear texts for 7307 *García de la Cadena* and 6355 *Zacatecas*, listed below as open or known from context only. 46 values new to this table are in `guadalajara1886/key.tsv`. The frozen key here is not changed.
 
+## Two editions of 1910: San Luis Potosí and Guerrero (Brice Dudout, 31 December 2026)
+
+Twenty-one telegrams of 1910 in the Archivo Porfirio Díaz (UDLAP), whose texts UDLAP prints: pairs for the key, not new readings, and not in the counts above. Every number of 1886 has a constant added that changes by steps.
+
+- San Luis Potosí: +961 (up to 1334), +960 (1341 to 4722), +951 (from 5407). Seven telegrams. Hashed test on folio 2877 met, 84 of 85; an earlier one (10 of 11) not met. `dudout/udlap1910-slp-gro` (pull requests #5680, #5691, #5697, #5705, #5740).
+- Guerrero: +1706, short steps between, +1835. Fourteen telegrams. First hashed test not met (14 of 14, control too high); second met at its smallest size (12 of 12, seven different numbers). `dudout/udlap1910-guerrero` (#5727), `dudout/udlap1910-guerrero2` (#5744).
+
 ## Remaining gaps
 
 - Numbers with no clear text found yet: 699, 7614, 2059, 4093 (1886); 5600, 3182, 1251, 1498, 2879, 2123, 4654, 1651, 4610, 1242, 2174, 1971 (1889-1909); 5953, 4113, 5725, 1434, 1399, 5527, 2271, 4125 (further documents) - blocker: workable. The expected word is in braces in each reading. Other telegrams of the archive with a clerk’s text may have the number.

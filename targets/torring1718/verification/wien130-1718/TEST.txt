@@ -1,0 +1,18 @@
+Test of protocol point 4 (outils/jonctions.py, unchanged; output in French). Key: cle-1718-AB.tsv. All views with numbers except 107.
+The outputs were made again with the same inputs for this file, because a full disk had destroyed the first record; every figure is the one seen the first time.
+
+## Run 1, void: input in the wrong order
+The second copy had been written from the last view to the first. The script lines the copies up in order, so it compared only 78 numbers.
+corpus 19834 lettres ; nombres dans des suites 78 ; jonctions 59
+score -2.349 sur 104 trigrammes ; temoins moyenne -3.357 ecart type 0.225 (z 4.5) ; meilleur par graine [-2.733, -2.73, -2.629, -2.745, -2.694] ; temoins egaux ou meilleurs 0 sur 5000
+ECHEC
+
+## Run 2: the same copies, the second one sorted by view (copies/c2-net.txt); nothing else changed
+corpus 19834 lettres ; nombres dans des suites 259 ; jonctions 199
+score -2.494 sur 353 trigrammes ; temoins moyenne -3.357 ecart type 0.142 (z 6.1) ; meilleur par graine [-2.968, -2.9, -2.889, -2.89, -2.936] ; temoins egaux ou meilleurs 0 sur 5000
+REUSSITE
+
+## No bar: the table in The Hague added for the numbers that the key lacks (first value of each)
+corpus 19834 lettres ; nombres dans des suites 292 ; jonctions 240
+score -2.566 sur 431 trigrammes ; temoins moyenne -3.416 ecart type 0.134 (z 6.4) ; meilleur par graine [-2.952, -2.967, -2.986, -3.045, -2.999] ; temoins egaux ou meilleurs 0 sur 5000
+REUSSITE

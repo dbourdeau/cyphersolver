@@ -46,7 +46,7 @@ KIND_NOTES = {
 
 # Folders the rules below cannot place from their name.
 OVERRIDE = {
-    'voynich_byproducts_2026-12-27': CROSS, 'comma_pilot_2026-12-28': CROSS, 'harness': 'tooling', 'sweep_2026-12-18_qalamos': CROSS, 'sweep_2026-12-24_penn_ljs455': US, 'sweep_2026-12-27_openn_diaries': US, 'sweep_2026-12-25_bnf_greek': FR, 'sweep_2026-12-24_whaling_logbooks': US, 'sweep_2026-12-27_whaling_journals': US,
+    'voynich_byproducts_2026-12-27': CROSS, 'comma_pilot_2026-12-28': CROSS, 'comma_visual_2026-12-31': 'analysis', 'harness': 'tooling', 'sweep_2026-12-18_qalamos': CROSS, 'sweep_2026-12-24_penn_ljs455': US, 'sweep_2026-12-27_openn_diaries': US, 'sweep_2026-12-25_bnf_greek': FR, 'sweep_2026-12-24_whaling_logbooks': US, 'sweep_2026-12-27_whaling_journals': US,
     'archive_sweep_2026-10': 'tooling',
     'catalogue_review_20261020': 'vetting', 'sweep_2026-11-22_catalogue_review_pr910': CROSS, 'frame_check_2026-10': 'vetting', 'latam_vetting': 'vetting',
     'verify_2026-10': 'vetting',

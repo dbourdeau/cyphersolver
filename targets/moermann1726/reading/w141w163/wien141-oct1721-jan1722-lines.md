@@ -1,0 +1,7 @@
+# To Baron Mallknecht, Vienna: the lines around the numbers in two letters, 29 October 1721 and 28 January 1722 (BayHStA, Gesandtschaft Wien 141, images 055 left, 056 left, 030 right)
+
+**Bold** = in cipher. {word} = probable: it needs a value given from the context (grade D). Spelling as in the draft; punctuation, joined words and paragraphs are ours. Cancelled words are left out; insertions are put in their place. The letter is in French; numbers that stand for German words of the code are kept in German.
+
+29 October 1721. [054 right] Si le bref d'eligibilité ne rencontre [055 left] pas quelque opposition à Rome de la part de **Kaiser** ce seroit une marque, qu'il ne nous est point contraire en cette affaire, car pour la traverser il faudroit qu'il commencat par la, sachant bien que ce bref est le premier degré pour nous faire monter à cette coadjutorerie. [...] [056 left, margin] que l'Emp: et la plus grande partie des Ministres voudroient n'avoir pas eté si vite à deffendre la Cour au Resident de Prusse et à prendre cet Impegno, mais etant pris l'Empereur le soutiendra; c'est ainsi que dernierement **Eugeni** m'a parlé [?en demi lieu].
+
+28 January 1722. [030 right] Pour repondre à ce que V. E. me fait l'honneur de me mander par sa lettre de main propre du 20. de ce mois touchant l'affaire de **Cölln**. Je ne scaurois mieux faire, que de me remettre à ma relation Allemande [...]

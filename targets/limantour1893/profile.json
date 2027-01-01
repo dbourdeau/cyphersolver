@@ -1,0 +1,229 @@
+{
+  "schema_version": 1,
+  "target": "limantour1893",
+  "title": "Limantour to Herzberg, Effectenbank, Frankfurt, 7 July 1893 (catalogue 11956): partial decipherment (6/14 numeric codewords recovered via the 8 July 1893 Frankfurter Zeitung cable, CEHM Libro1.183, and 1903 sibling serials)",
+  "documents": [
+    {
+      "id": "11956",
+      "read": "not read",
+      "shelfmark": "CEHM-Carso, CDLIV.Copiadores.Ministro-I.1.Libro1.187 (record 248108)",
+      "date": "7 July 1893",
+      "year": 1893,
+      "country": "Mexico",
+      "route": "José Yves Limantour, Mexico City -> Herzberg, Deutsche Effecten- und Wechsel-Bank, Frankfurt am Main",
+      "language": "English",
+      "pages": 1,
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "separate folio",
+          "printed edition"
+        ],
+        "source": "Frankfurter Zeitung und Handelsblatt, Nr. 187, Abendblatt, 8 July 1893, p. 3 (UB Frankfurt pagetext/13214027), reprinted in Münchner Neueste Nachrichten Nr. 313, 11 July 1893, p. 4 (bsb00129660); plus Limantour's signed Spanish fiscal breakdown to Sir Spenser Saint John, 5 July 1893, CEHM CDLIV.Copiadores.Ministro-I.1.Libro1.183.0001-0003.",
+        "partial": true
+      },
+      "length": {
+        "tokens": 14,
+        "distinct": 13,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "CEHM viewer JPEG scan (visor.cehm.org.mx); pixel audit against unblurred nearest-neighbor crops and high-pass ink enhancement",
+        "corrections": 0,
+        "image_quality": "good",
+        "notes": "Builds on the project's existing 22 December 2026 catalogue transcription (vetting lane cehm, which already gave all 48 words and flagged adducing/abducing, facing, and expenses). Pixel audit confirmed faint facing and expenses. and compared word 3 letter 2 geometrically against d in reduction (line 8, end), finding a shared left baseline bowl, mid-stem transfer void, and detached upper-right hook distinct from b in opobalsam/budget; both abducing and adducing remain active."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "code"
+    ],
+    "summary": "Two-part English banking dictionary-word code reusing an expanded Frank Miller (1882) 14,000-word 6-to-10-letter Webster cipher-word column: Part 1 topical banking tables (A-Pa, incl. numerals at Oa-Or and 1/8-step quotations at Lo-Ma) and Part 2 strictly alphabetical general phrases (Po-Z).",
+    "symbol_kind": "letters",
+    "distinct_symbols": 13,
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": true,
+      "entries": 14000,
+      "kinds": [
+        "common words",
+        "names",
+        "phrases"
+      ]
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "partly alphabetical",
+    "word_division": "kept",
+    "sibling_key": "CDLIV.2a.1903.9.90 and 9.91 (H. Scherer & Co. and Limantour, May-June 1903): 54 distinct types (all 6-10 letters); 23/30 known and 20/24 unread types match Frank Miller (1882) directly (21/24 incl. detached-column 03237 Discompose). Part 1 topical anchors (looming=23 5/8, loosely=24; oatcake=1,000, obeisance=1,500; opinionist=500,000, opopanax=800,000; overwise=May 27th; pathless=100,000) and Part 2 monotone phrases (15/15 ordered from 10585 poplar to victualers).",
+    "notes": "All 13 distinct codewords of Libro1.187 (14 tokens) match Frank Miller (1882) once two Google Books OCR typos (09837 Opsiometer, Promenado) are accounted for. The 1903 anchors are incompatible with a single constant modular shift K mod 14000 of Miller's printed 1882 phrase column (residues 7739, 7741, 9201). HathiTrust All-Items search (70/70 incl. 23 Limited volumes) found Miller (1882) to be the only pre-1894 codebook in the searched digitized collections carrying all four rare words (opinionist, opopanax, opobalsam, quirpele)."
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "no",
+      "where": "Checked CEHM Libro1.001-400 (top-35% header contact sheets plus full opens), Libro2.001-045, 19 digitized codebooks, HathiTrust All Items (70/70), Google Books (0 hits), IA FTS, Delpher, and European/Mexican/US press. Contemporary press dispatch FZ 8 July 1893 and Libro1.183 are parallel external plaintext (documents[0].plaintext), not prior cryptanalytic decipherments.",
+      "found": "not found",
+      "used": false
+    },
+    "inputs": [
+      "images",
+      "cleartext context"
+    ],
+    "attack": "ciphertext-only",
+    "human_role": "Selected catalogue 11956, directed local archival persistence and paleographic audit, supplied manual HathiTrust checks (Harvey 1881/1885, Sutherland 1888, Cornforth 1886, Bloomer 1886, All Items = 70), Google Books manual anchor checks (0 hits), HNDM El Economista Mexicano (0 Limantour hits), The Two Republics PDFs, 5 Chronicling America PDFs, BSB/ONB press PDFs, and UB Frankfurt Frankfurter Zeitung 8-11 July 1893 scans.",
+    "tools": [
+      "reproduce_controls.py",
+      "verify_limantour1893.py",
+      "replay.py"
+    ],
+    "models": [
+      "Gemini"
+    ],
+    "first_date": "2026-12-29",
+    "last_date": "2026-12-31"
+  },
+  "solution": [
+    {
+      "date": "2026-12-29",
+      "kind": "access",
+      "what": "Fetched CEHM primary scan Libro1.187, neighbours Libro1.184-192, and 18 scans of 1903 siblings CDLIV.2a.1903.9.90 and 9.91; confirmed zero open-PR collision on catalogue 11956.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-30",
+      "kind": "transcription",
+      "what": "Audited Libro1.187 against the 22 December 2026 catalogue transcription using unblurred nearest-neighbor and high-pass ink-enhanced crops, then re-checked word 3 letter 2 purely geometrically against d in reduction (line 8, end), keeping both abducing and adducing active.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-30",
+      "kind": "literature search",
+      "what": "Ran deduplicated scan of 13 pre-1894 and 6 post-1893 digitized codebooks plus manual HathiTrust checks (Harvey 1881/1885, Sutherland K.K. 1888, Cornforth 1886, Bloomer 1886, All Items = 70) and Google Books manual anchor queries (0 hits incl. Snippet View). Frank Miller (1882) is the only pre-1894 codebook found in the searched digitized collections carrying all four rare words.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-30",
+      "kind": "sibling key",
+      "technique": [
+        "key matching",
+        "key-structure hypothesis"
+      ],
+      "what": "Re-audited all 18 1903 scans (54 distinct 6-10 letter types) and established the two-part macro-architecture (Part 1 topical A-Pa; Part 2 strictly alphabetical Po-Z, 15/15 monotone). Checked 9 remote Mexican sibling targets (0 shared codewords).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-30",
+      "kind": "key from source",
+      "technique": [
+        "plaintext matching",
+        "contextual inference"
+      ],
+      "what": "Screened CEHM Libro1.001-400 (27 June - 18 July 1893) and Libro2.001-045 (19-21 July 1893) via top-35% recipient-header contact sheets, opening candidate leaves in full. Found no volume index and no further letters headed to Herzberg, Effectenbank, Sonnemann, Bleichröder, Scherer, or Speyer; found Libro1.183.0001-0003 (5 July 1893 signed Spanish breakdown: $3,650,000 + $4,000,000 = $7,650,000), Libro1.003 & Libro1.018 (Caslob/Cassel, separate polyglot code), Libro1.107 (Communications cuts), Libro1.121 (Eco de México), Libro1.259 (10 July 1893 Camacho letter), and Libro1.378 (Noetzlin/Gloner in Mexico City).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-31",
+      "kind": "key from source",
+      "technique": [
+        "plaintext matching"
+      ],
+      "what": "Located and visually verified the original dispatch in Frankfurter Zeitung Nr. 187 Abendblatt, 8 July 1893, p. 3 (UB Frankfurt 13214027; plus 30 follow-up pages 13214031-13214061), Münchner Neueste Nachrichten Nr. 313, 11 July 1893, p. 4 (bsb00129660), 8 unique The Two Republics (Mexico City) July 1893 pages, 5 Chronicling America July 1893 PDFs, IA FTS exact-number queries, and Delpher SRU.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-31",
+      "kind": "control",
+      "technique": [
+        "statistical test"
+      ],
+      "what": "Ran post hoc binomial and Monte Carlo (n=10,000) O/P and op..or clustering tests, constant-shift residue check (7739, 7741, 9201), and compound numeral arithmetic check (oppressing 3,000,000 + opobalsam 600,000 + opsiometer 4,000,000 = oracular 7,000,000 + opobalsam 600,000).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-31",
+      "kind": "reading",
+      "what": "Recorded strictly the 6 anchored numeric cipher tokens (opobalsam x2, oppressing, opsiometer, oracular, macrouran = 6/14 = 0.4286) in key.tsv and reading.md; kept 8 remaining tokens open (no printed banking phrase column located).",
+      "result": "partial"
+    }
+  ],
+  "outcome": {
+    "class": "not read",
+    "key": "partial",
+    "key_file": "key.tsv",
+    "method": "key recovered based on plaintext from external sources",
+    "method_basis": "All 6 anchored numeric cipher tokens (6/14 = 0.4286) come directly from the 8 July 1893 Frankfurter Zeitung dispatch (Doll. 3,600,000, 4,000,000, 7,600,000, 44 Mill.), corroborated by Libro1.183 ($3,650,000, $4,000,000, $7,650,000) for the tax/economy figures and the 1892-93 Presupuesto (43,683,340 pesos) for 44 million, and consistent with 1903 sibling serial steps.",
+    "key_evidence": "Per-token sourcing: opobalsam = 600,000 (x2) is directly interpolated between 1903 anchors 09320 opinionist=500,000 and 09323 opopanax=800,000; oppressing (09333) = 3,000,000 and opsiometer (09337) = 4,000,000 match +250,000 steps from 09325=1,000,000; oracular (09348) = 7,000,000 matches under +1 assumed Webster insertion (or +500k step above 6M); macrouran (07673) = 44 matches FZ Doll. 44 Mill. and 1892-93 Presupuesto (43,683,340 pesos) under +5 assumed Webster insertions above 07518 loosely=24.",
+    "contribution": [
+      "transcription",
+      "key recovered"
+    ],
+    "fraction_read": 0.4286,
+    "fraction_read_method": "measured",
+    "fraction_read_unit": "tokens",
+    "fraction_read_source": "transcription.txt and key.tsv: 6/14 cipher tokens anchored (5/13 distinct types); 34 pre-existing clear English/German words excluded.",
+    "verification": [
+      "independent clear copy",
+      "historical consistency"
+    ],
+    "provenance": "contributed",
+    "texts": [
+      {
+        "doc": [
+          "11956"
+        ],
+        "label": "Limantour to Herzberg, Effectenbank, 7 July 1893 (CEHM Libro1.187)",
+        "transcription": "transcription.txt",
+        "decryption": "decryption.txt",
+        "reading": "reading.md",
+        "language": "en",
+        "state": "decoded, not read",
+        "cipher_words": 14,
+        "holes": 8,
+        "read_share": 0.4286,
+        "summary": "Six anchored numeric cipher tokens (3,000,000, 600,000 x2, 4,000,000, 7,000,000, 44) recovered via the 8 July 1893 Frankfurter Zeitung cable, corroborated by CEHM Libro1.183 and the 1892-93 Presupuesto, and consistent with 1903 sibling serials; eight tokens remain open."
+      }
+    ],
+    "credits": [
+      {
+        "who": "impossiblebearclaw",
+        "role": "solution",
+        "note": "partial decipherment (6/14 numeric tokens via FZ 8 Jul 1893, Libro1.183, and 1903 serials); paleographic pixel audit, deduplicated 19-codebook + HathiTrust All-Items=70 search, two-part architecture, with Gemini.",
+        "date": "2026-12-31"
+      },
+      {
+        "who": "bourdeau",
+        "role": "pointer",
+        "note": "catalogue entry 11956, initial 22 Dec 2026 scan transcription (vetting lane cehm), and hunt_2026-12-23/mexico4 sibling pointer",
+        "date": "2026-12-22"
+      }
+    ],
+    "gaps": [
+      {
+        "item": "8 open cipher tokens of Libro1.187 (abducing/adducing, oxgoad, promenade, packsaddle, profligacy, homilies, unspotted, toryism)",
+        "blocker": "no-key-material",
+        "detail": "The printed or private banking phrase column mapped onto an expanded Frank Miller (1882) 14,000-word Webster list is absent from 19 digitized codebooks tested locally, from HathiTrust All Items (70/70 incl. 23 Limited volumes), from Google Books (0 codebook hits incl. Snippet View), and from CEHM Libro1.001-400 / Libro2.001-045 header sheets. Unspotted aligns strongly with FZ ausreichend (sufficient) but is left uncounted without the phrase table."
+      },
+      {
+        "item": "Un-digitized private banking codebook (Effectenbank / H. Scherer & Co. / Speyer & Co. adaptation of Miller 1882) and 1893 incoming CEHM folders",
+        "blocker": "needs-physical-access",
+        "detail": "Physical banking archives or un-digitized CDLIV 1893 incoming folders (1a/2a 1893 paths returned HTTP 404 on visor.cehm.org.mx; CEHM record 248108 notes texto al reverso without digitized reverse image)."
+      }
+    ],
+    "notes": "Pre-existing clear text (34 words) is excluded from fraction_read. docs/_validate.py is not applicable (14 tokens < MIN_TOKENS=40); statistical test omitted from outcome.verification. Unspotted=sufficient is documented as a strong contextual/bracket match in NOTES.md but excluded from the conservative 6/14 count.",
+    "validation": {
+      "date": "2026-12-31",
+      "verdict": "not applicable",
+      "notes": "too short (14 cipher tokens < 40 minimum)"
+    }
+  }
+}

@@ -1,38 +1,53 @@
 {
  "folder": "genova1580",
  "sources": {
-  "key": "mendoza1581/key.tsv, mendoza1581/key-additions.tsv",
-  "transcription": "mendoza1581/transcription_NNN.txt",
-  "reading": "mendoza1581/reading_NNN.md"
+  "key mendoza1580": "mendoza1581/key.tsv, mendoza1581/key-additions.tsv, mendoza1582/key-additions.tsv",
+  "transcription mendoza1580": "mendoza1580/transcription_NNN.txt",
+  "reading mendoza1580": "mendoza1580/reading_NNN.md",
+  "key mendoza1581": "mendoza1581/key.tsv, mendoza1581/key-additions.tsv",
+  "transcription mendoza1581": "mendoza1581/transcription_NNN.txt",
+  "reading mendoza1581": "mendoza1581/reading_NNN.md",
+  "key mendoza1582": "mendoza1581/key.tsv, mendoza1581/key-additions.tsv, mendoza1582/key-additions.tsv",
+  "transcription mendoza1582": "mendoza1582/transcription_NNN.txt",
+  "reading mendoza1582": "mendoza1582/reading_NNN.md",
+  "key sfondrato1581 idiaquez1577": "idiaquez1577/sfondrato1581/key.tsv",
+  "transcription sfondrato1581 idiaquez1577": "idiaquez1577/sfondrato1581/transcription.txt",
+  "reading sfondrato1581 idiaquez1577": "idiaquez1577/sfondrato1581/reading.md",
+  "key doria1577 idiaquez1577": "idiaquez1577/doria1577/key.tsv",
+  "transcription doria1577 idiaquez1577": "idiaquez1577/doria1577/transcription_137.txt, idiaquez1577/doria1577/transcription_138.txt, idiaquez1577/doria1577/transcription_139.txt",
+  "reading doria1577 idiaquez1577": "idiaquez1577/doria1577/reading_137.md, idiaquez1577/doria1577/reading_138.md, idiaquez1577/doria1577/reading_139.md",
+  "key farnese1580": "farnese1580/key.tsv",
+  "transcription farnese1580": "farnese1580/transcription.txt",
+  "reading farnese1580": "farnese1580/reading.md"
  },
  "word_basis": "words of the reading in the cipher passages",
  "words": {
-  "exact": 7227,
+  "exact": 22105,
   "i/y": 0,
   "polyphony": 0,
-  "marked": 203,
+  "marked": 669,
   "silent": 0,
   "dropped": 0,
   "unread": 0,
-  "no-value": 7,
-  "added": 0,
-  "counted": 7430,
-  "exact_pct": 97.3,
-  "exact_iy_pct": 97.3,
-  "exact_iy_polyphony_pct": 97.3,
+  "no-value": 48,
+  "added": 8,
+  "counted": 22774,
+  "exact_pct": 97.1,
+  "exact_iy_pct": 97.1,
+  "exact_iy_polyphony_pct": 97.1,
   "unmarked_pct": 0.0
  },
  "units": {
-  "exact": 14072,
+  "exact": 42599,
   "i/y": 0,
   "polyphony": 0,
   "marked": 0,
   "silent": 0,
   "dropped": 0,
-  "unread": 9,
-  "no-value": 7,
+  "unread": 41,
+  "no-value": 48,
   "added": 0,
-  "counted": 14081,
+  "counted": 42640,
   "exact_pct": 99.9,
   "exact_iy_pct": 99.9,
   "exact_iy_polyphony_pct": 99.9,
@@ -41,9 +56,31 @@
  "lines_without_reading": [],
  "reading_lines_without_transcription": [],
  "declared_polyphony": {},
- "values_read_per_sign": {},
- "most_values_on_one_sign": 1,
- "values_read_per_sign_3_times_or_more": {},
- "most_values_on_one_sign_3_times_or_more": 1,
+ "values_read_per_sign": {
+  "y": {
+   "y": 913,
+   "i": 57
+  },
+  "28": {
+   "y": 451,
+   "i": 34
+  },
+  "2": {
+   "z": 15,
+   "f": 1
+  }
+ },
+ "most_values_on_one_sign": 2,
+ "values_read_per_sign_3_times_or_more": {
+  "y": {
+   "y": 913,
+   "i": 57
+  },
+  "28": {
+   "y": 451,
+   "i": 34
+  }
+ },
+ "most_values_on_one_sign_3_times_or_more": 2,
  "folding": "case, accents, punctuation dropped; u=v, i=j; i/y counted apart"
 }

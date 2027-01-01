@@ -1,0 +1,231 @@
+{
+ "schema_version": 1,
+ "target": "martinez1876b",
+ "title": "General Pedro Martínez, Buena Vista, to the Minister of War, 25 October 1876",
+ "documents": [
+  {
+   "id": "11364 p. 189",
+   "read": "read in part",
+   "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.4/11364, PDF p. 189",
+   "date": "1876-10-25",
+   "year": 1876,
+   "country": "Mexico",
+   "route": "Buena Vista -> Mexico City",
+   "places": {
+    "from": "Buena Vista",
+    "to": "Mexico City"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false
+   },
+   "length": {
+    "tokens": 188,
+    "distinct": 22,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11364.pdf#page=189",
+    "image_quality": "good",
+    "notes": "Copied from the image by the contributor's agent. Compared with the public scan in the review by an AI agent: the sheet. No person has checked it."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "One sign for one letter; near the alphabet shifted, with figures for d, e, g and o.",
+  "symbol_kind": "digits and letters",
+  "distinct_symbols": 22,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "partly alphabetical",
+  "word_division": "none"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "unpublished",
+   "where": "A partial key in the hunt notes of this repository; no clear text was found in the file (contributor). The printed literature and DECODE were not searched further.",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "cleartext context"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "tox5tox5 directed the work and posted it; the model found, copied and read the sheets. No person has checked the texts.",
+  "tools": [
+   "decode.py"
+  ],
+  "models": [
+   "Claude (Anthropic), version not stated"
+  ],
+  "first_date": "2026-12-31",
+  "last_date": "2026-12-31"
+ },
+ "solution": [
+  {
+   "date": "2026-12-23",
+   "kind": "solver",
+   "technique": [
+    "automated search (unspecified)"
+   ],
+   "what": "The key, or a part of it, in the hunt notes of this repository, before the contributor.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "crib",
+   "technique": [
+    "repeat/pattern analysis",
+    "crib testing"
+   ],
+   "what": "Contributor: No clear text. A partial key from the cipher stands in the hunt notes of this repository; the contributor corrected and completed it.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "verification",
+   "what": "Repeated in the review by script: 30 of 41 cipher words straight from the key, 0 more from clear texts of the time, 11 holes.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Statistical validation (docs/_validate.py): 188 tokens, 22 types, es-modern order 4: reading -2.478 per letter; random keys -7.429 (z 6.0); key annealed onto shuffled ciphertext best -3.646 (mean -3.863, z 8.4); annealer on the real text -2.739. Verdict: pass.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "validation": {
+   "date": "2026-12-31",
+   "model": "es-modern",
+   "file": "validation.tsv",
+   "tokens": 188,
+   "types": 22,
+   "tokens_per_type": 8.55,
+   "score": -2.478,
+   "nulls": {
+    "random keys": {
+     "n": 200,
+     "mean": -7.429,
+     "sd": 0.824,
+     "max": -5.502,
+     "z": 6.0,
+     "p": 0.005
+    },
+    "shuffled refit": {
+     "n": 6,
+     "mean": -3.863,
+     "sd": 0.165,
+     "max": -3.646,
+     "z": 8.4,
+     "p": 0.1429
+    }
+   },
+   "power": -2.739,
+   "verdict": "pass",
+   "notes": "claimed per-occurrence score -2.478; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -2.739"
+  },
+  "class": "read in part",
+  "key": "partial",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "No clear text. A partial key from the cipher stands in the hunt notes of this repository; the contributor corrected and completed it.",
+  "first_break": false,
+  "key_file": "key.tsv",
+  "key_evidence": "The sentences, and the places named: Matehuala, Guadalcázar, Negritos, La Hincada, Tula.",
+  "contribution": [
+   "transcription",
+   "key extended or corrected"
+  ],
+  "verification": [
+   "historical consistency",
+   "statistical test"
+  ],
+  "fraction_read": 0.7317,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "decode.py --check: 30 of 41 cipher words; 30 straight from the key, 0 more from clear texts of the time, 11 holes.",
+  "provenance": "mixed",
+  "credits": [
+   {
+    "who": "bourdeau",
+    "role": "key or decipherment used",
+    "date": "2026-12-23",
+    "note": "A partial key, in the hunt notes (research/hunt_2026-12-23/mexico3/held.json)."
+   },
+   {
+    "who": "tox5tox5",
+    "role": "solution",
+    "date": "2026-12-31",
+    "note": "The readings and the key. With Claude (Anthropic); CC BY 4.0.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5730"
+   },
+   {
+    "who": "tox5tox5",
+    "role": "transcription",
+    "date": "2026-12-31",
+    "note": "Copies of the telegrams. With Claude (Anthropic); CC BY 4.0.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5730"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "11364 p. 189",
+    "label": "25 October 1876, Martínez: where the forces are to stand",
+    "state": "read in part",
+    "language": "es",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "reading_section": "## 25 October 1876, Martínez: where the forces are to stand",
+    "cipher_markup": "**",
+    "translation": "translation.md",
+    "summary": "He gives the places where the forces are to stand and goes himself to La Hincada.",
+    "cipher_words": 41,
+    "holes": 11,
+    "read_share": 0.732,
+    "note": "30 of 41 cipher words straight from the key, 11 holes.",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #5730 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-31",
+     "note": "Read in Spanish, clear and cipher together: the sense is clear, with gaps or doubtful words. Compared with the public scan in the review by an AI agent: the sheet. No person has checked it."
+    }
+   }
+  ],
+  "notes": "No image in the repository; the scans are linked.",
+  "gaps": [
+   {
+    "item": "11364 p. 189: 11 of 41 cipher words",
+    "blocker": "illegible",
+    "detail": "garbled on the only copy known; no clear text of the time was found for them"
+   }
+  ]
+ }
+}

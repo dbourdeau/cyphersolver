@@ -2,6 +2,8 @@
 
 Status: **read in part · 60 of 71 cipher words from the image alone (84.5%); 63 of 71 (88.7%) with 3 signs settled by context.** Five telegrams, one of them received twice and counted once. 10 of the 63 are given by the clear copy of the time of s0830 where the form has faults, and 1 (*Palacios*) by the second received copy of s1021; 52 come from the key (3 of them on a c/e shape settled by the key and the sentence). 7 holes and 1 word we cannot read. By telegram: s0830 is read with its clear copy; s1020, s1021 and s1021b are read under the floor for short texts; s0907 (8 of 12) is read in part.
 
+31 December 2026: 2 more telegrams (issues #5683 and #5730; 1 read, 1 decoded, not read), in the section "Two more telegrams, October and November 1876".
+
 The key was recovered from s0907 with Escobedo's clear reply on the same form as a crib, confirmed on s0830 and its clear copy, and applied unchanged to the three October telegrams. This repository's hunt of 23 Dec 2026 had already named that clear copy (p. 63) and said that Ortega's other telegrams of exp. 11631 are in the same key. These are all the Ortega telegrams in this key that the hunt of 23 Dec 2026 lists, with s0907 besides.
 
 [Transcription](transcription.txt) · [key](key.tsv) · [key output](decryption.txt) · [reading](reading.md) · [English](translation.md) · [decode.py](decode.py) · [sources](sources.tsv) · Hernández's telegrams of the same weeks, in another key: [hernandez1876](../hernandez1876/NOTES.md)
@@ -101,9 +103,36 @@ python docs/_validate.py ortega1876             # pass (above)
 
 s0830: the clerks of the Ministry of War, 1876 (clear copy, p. 63). The others: us (Andrew Beling, with AI agents), 26-27 Dec 2026. This repository's hunt of 23 Dec 2026 lists Ortega's telegrams of exp. 11631 (pp. 61-62, 100, 103-105) among the held items, names the clear copy of the first on p. 63 and says the rest are in the same key ("Pablo P. Ortega, Saltillo, August-October 1876": `research/hunt_2026-12-23/mexico/held.json`); it does not mention s0907 and did not write out the key or a reading. Nothing else was found in this repository (gh search code and pull requests, 27 Dec 2026; the catalogue has no entry).
 
+## Two more telegrams, October and November 1876 (issues #5683 and #5730)
+
+Added on 31 December 2026 from issues #5683 and #5730 (tox5tox5, with Claude, CC BY 4.0). [Reading](reading_5683-5730.md) · [English](translation_5683-5730.md) · [transcription](transcription_5683-5730.txt) · [word by word](words_5683-5730.tsv) · [check](decode_5683-5730.py) · [new signs](key_5683-5730.tsv)
+
+That of 15 October has a clear copy (pp. 127-128) and is badly garbled: 23 of 43 words come straight from the key. That of 2 November has none; it was read in part in the hunt notes of 21 December 2026 (research/hunt_2026-12-21/digital/held.json) and is decoded only here. *f* is not in the key; it stands for itself in *falta* and *fondos*, a value taken from the sentence.
+
+| page | from, to | place, date | clear text of the time | signs | cipher words | from the key | from the clear text | holes | state |
+|---|---|---|---|---|---|---|---|---|---|
+| [11364 pp. 125-126](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11364.pdf#page=125) | Col. Pablo P. Ortega to the Minister of War | Saltillo, 15 October 1876 | pp. 127-128 | 235 | 43 | 23 | 20 | 0 | read |
+| [11632 p. 30](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11632.pdf#page=30) | Col. P. P. Ortega to the Minister of War | Saltillo, 2 November 1876 | none | 127 | 24 | 12 | 0 | 12 | decoded, not read |
+
+Together: 362 signs, 67 cipher words, 35 from the key, 20 more from a clear text of the time, 12 holes (55 of 67, 82.1%).
+
+Words that the signs do not give exactly (in brackets what the key gives):
+
+- 11364 pp. 125-126: *guardas* (gzardas), *de* (ye), *sección* (seccixn), *venía* (benhaa), *de* (se), *escoltar* (escclñllaco), *familia* (facilfa), *familia* (famili), *á* (e), *exigir* (eoijir), *garantías* (aarantias), *que* (eue), *socorre* (sxcxrre), *fuerza* (fuerza), *tenerla* (nterla), *pagada* (pjagas), *plagado* (plagad), *de* (xa), *hasta* (vasta), *defeccionen* (sefeccionen); signs left over: ll m t e c t e h (spñgrñgn), b (a), p (m)
+- 11632 p. 30: *chusmas* (chlsñas) hole, *de* (ae) hole, *cuatrocientos* (cuatvociemtos) hole, *columna* (colmnl) hole, *trescientos* (unescientxs) hole, *hombres* (oxmbnes) hole, *Rosales* (roslles) hole, *[?]* (dol) hole, *Parras* (panras) hole, *falta* (faltg) hole, *fondos* (fondcs) hole, *no* (mo) hole
+
+Checks:
+
+- The key was run over all the signs by script (decode_5683-5730.py --check): the counts are in the table. A word with a wrong, missing or supplied letter is a hole, unless a clear text of the time gives it.
+- The scans were not compared in the review; the transcription is the contributor's.
+- No person has checked the images or the texts. The printed literature and DECODE were not searched for these telegrams.
+
+Credit: tox5tox5, with Claude (Anthropic) (issues #5683 and #5730): the copies, the readings and the translations. Images: AHSEDENA, Memórica México (linked, not copied).
+
 ## Remaining gaps
 
 - s0907 *pueden, conseguirse, aunque, puedo*; s1020 *un*; s1021 *han*; s1021b *sobre* and one unread word - blocker: needs-physical-access; wrong or missing signs on the received forms and no clear copy; Ortega's copies as sent (his copybook at Saltillo) or decipherments in other files of the Ministry would settle them.
+- 11632 p. 30: 12 of 24 cipher words: not sure or not read. Blocker: illegible; garbled on the only copy known; no clear text of the time was found.
 
 ## Escalation
 

@@ -1,0 +1,9 @@
+# Pedro de Mendoza to Philip II, Genoa, 11 February 1582 (AGS, EST,LEG,1416, no. 22): English translation
+
+{clear text}, read loosely or summarised. [word] = a hole in the Spanish, given here by the sense or the clerk's decipherment.
+
+{Since writing the letter that goes with this,} Geronimo Assereto has shown me [a] passage of a letter that his cousin Biagio writes from Terceira on the 2nd of last month to a brother he has here. He says the island is now supplied with food and munitions, with up to 1,000 arquebuses and 35 pieces of artillery, and with [some] English and French soldiers, and that the land is repaired and almost ready for defence. But they were anxiously awaiting Dom [...] Manuel da Silva with the relief Dom António has promised them. Without it they will not be able to defend themselves against Your Majesty's [forces], the people of the island being slack and of very little worth.
+
+Assereto is so set on serving Your Majesty in this that he shares the expenses of [Biagio's] brother, who has gone to draw him away from Dom António's service and get him to work in Your Majesty's. I have thanked him for his good will, and charged him to go on with the good work, for so it will prove for [Biagio] if he does something to deserve it. They tell me he is a [man] of [service], who will give a good account of whatever he is charged with. His kinsmen want nothing so much as that he should serve Your Majesty on this occasion, and are working for it with all diligence.
+
+I have spoken again with Captain Juan Justo, the one who writes to Your Majesty and who is [named] in another letter of mine. I find him somewhat light and changeable in [his] [talk]. He has fallen out with the Duke of Savoy, and is not very [satisfied] with the Duke of Mayenne. I still get nothing of substance [out] [of him], for he leaves that, he says, until Your Majesty's answer comes.

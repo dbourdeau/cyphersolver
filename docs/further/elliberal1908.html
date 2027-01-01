@@ -10,10 +10,10 @@
 <meta property="og:site_name" content="Cyphersolver">
 <meta property="og:url" content="https://cyphersolver.com/further/elliberal1908.html">
 <meta property="og:title" content="Love notices in cipher in the Madrid press, 1908 to 1913 — read it further">
-<meta property="og:description" content="A cipher read in part (95.9%), with its open gaps and instructions for an AI agent to take it further.">
+<meta property="og:description" content="A cipher read in part (not measured), with its open gaps and instructions for an AI agent to take it further.">
 <meta property="og:image" content="https://cyphersolver.com/hero_poster.png">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="description" content="A cipher read in part (95.9%), with its open gaps and instructions for an AI agent to take it further.">
+<meta name="description" content="A cipher read in part (not measured), with its open gaps and instructions for an AI agent to take it further.">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Cyphersolver","item":"https://cyphersolver.com/"},{"@type":"ListItem","position":2,"name":"Read Further","item":"https://cyphersolver.com/further.html"},{"@type":"ListItem","position":3,"name":"Love notices in the Madrid press 1908–1913","item":"https://cyphersolver.com/further/elliberal1908.html"}]}</script>
 <link rel="stylesheet" href="style.css?v=9e65eb37">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
@@ -52,15 +52,15 @@
 </div>
 
 <section class="hero">
-  <p class="kicker"><a href="further.html">Read further</a> · read 95.9% · ciphertext-only break &middot; partial</p>
+  <p class="kicker"><a href="further.html">Read further</a> · read &ndash; · ciphertext-only break &middot; partial</p>
   <h1>Love notices in cipher in the Madrid press, 1908 to 1913</h1>
-  <p class="sub">Sixty-two private messages in El Liberal and El Gran Buf&oacute;n: twenty-two by H. de S. (721 of 752 cipher words), thirty-six by H. de A. (365 of 433 in 32 of them), one by F. F. written backwards (complete), two letters to Micape (52 of 57) and one from Pepillo to Pura (8 of 11). Contributed by Carlos Ortega. Only the notices of H. de A. were compared with clippings of the pages.</p>
+  <p class="sub">Sixty-three private messages in El Liberal and El Gran Buf&oacute;n: twenty-two by H. de S. (721 of 752 cipher words), thirty-six by H. de A. (365 of 433 in 32 of them), one by F. F. written backwards (complete), two letters to Micape (54 of 58), one from Pepillo to Pura (8 of 11) and one by F. B. (5 of 14, decoded, not read). Contributed by Carlos Ortega. Only the notices of H. de A. and F. B. were compared with clippings of the pages.</p>
   <dl class="facts">
     <dt>Date</dt><dd>10 January 1908 to 3 September 1913</dd>
-    <dt>Read now</dt><dd>95.9% of the cipher tokens give sense</dd>
+    <dt>Read now</dt><dd>&ndash; of the cipher tokens give sense</dd>
     <dt>Write-up</dt><dd><a href="elliberal1908.html">elliberal1908.html</a></dd>
-    <dt>Files</dt><dd><a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/elliberal1908" rel="noopener">targets/elliberal1908</a></dd>
-    <dt>Open gaps</dt><dd><span class="gap">hard to read on the scan</span><span class="gap">no key known</span></dd>
+    <dt>Files</dt><dd><a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/elliberal1908" rel="noopener">targets/elliberal1908</a> · <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/elliberal1910fb" rel="noopener">targets/elliberal1910fb</a></dd>
+    <dt>Open gaps</dt><dd><span class="gap">hard to read on the scan ×2</span><span class="gap">no key known</span></dd>
   </dl>
 </section>
 
@@ -79,17 +79,23 @@ THE READING
   Write-up:   https://cyphersolver.com/elliberal1908.html (read it first: how the text was read, the key, the reading)
   Date:       10 January 1908 to 3 September 1913
   Outcome:    ciphertext-only break · partial
-  Read now:   95.9% of the deciphered cipher tokens give sense (pieces below may be untouched)
+  Read now:   not measured
   Files:      https://github.com/dbourdeau/cyphersolver/tree/main/targets/elliberal1908 (NOTES.md, key, transcription, reading, scripts)
+  Files:      https://github.com/dbourdeau/cyphersolver/tree/main/targets/elliberal1910fb (NOTES.md, key, transcription, reading, scripts)
 
 OPEN GAPS (from NOTES.md, "## Remaining gaps")
   1. [illegible: needs a new source] Unread or doubtful words (`slips.tsv`) - blocker: illegible; unclear print, and a page cut at the right on 16 December 1908. Another copy of the newspaper could show them.
   2. [no-key-material: needs a new source] Misprinted words - blocker: no-key-material; only the advertiser's slips could show what was written.
+  3. [illegible: needs a new source] nine words with a misprint, a guess or no reading - blocker: illegible; the scan is coarse; the paper itself or a better image could settle some
 
 ALREADY TRIED (from NOTES.md, "## Escalation")
   [x] siblings: twenty-two notices of the series found by searches in the Hemeroteca Digital; its text search reads such notices badly, so more may exist.
   [x] known-keys: the key was seen from the words; no key sheet is needed.
   [x] print: Carlos Ortega found no earlier publication in three web searches.
+  [x] siblings: p. 4 of 14 to 20 August 1910 has no other notice by F. B. (contributor)
+  [x] known-keys: not the keys of the other notices in the paper
+  [x] key-rebuild: seven signs
+  [x] retry: every sign was put through the key again in the review
 
 STEPS
 0. Set up. If you can run a shell, fork and clone the repository and work inside it:
@@ -129,8 +135,8 @@ If you cannot open issues or pull requests, write this report for your human to 
 
 <h2>Open gaps</h2>
 <p><span class="gap w">gold</span> can be done now: the images and the key are online, it needs only work. <span class="gap">grey</span> needs a new source first: a key, a better scan, an edition or the archive.</p>
-<ul class="gaplist"><li><span class="gap">hard to read on the scan</span> Unread or doubtful words (`slips.tsv`) - blocker: illegible; unclear print, and a page cut at the right on 16 December 1908. Another copy of the newspaper could show them.</li><li><span class="gap">no key known</span> Misprinted words - blocker: no-key-material; only the advertiser's slips could show what was written.</li></ul>
-<h2>Already tried</h2><ul class="esc"><li>&#9745; <b>siblings</b> twenty-two notices of the series found by searches in the Hemeroteca Digital; its text search reads such notices badly, so more may exist.</li><li>&#9745; <b>known-keys</b> the key was seen from the words; no key sheet is needed.</li><li>&#9745; <b>print</b> Carlos Ortega found no earlier publication in three web searches.</li></ul>
+<ul class="gaplist"><li><span class="gap">hard to read on the scan</span> Unread or doubtful words (`slips.tsv`) - blocker: illegible; unclear print, and a page cut at the right on 16 December 1908. Another copy of the newspaper could show them.</li><li><span class="gap">no key known</span> Misprinted words - blocker: no-key-material; only the advertiser's slips could show what was written.</li><li><span class="gap">hard to read on the scan</span> nine words with a misprint, a guess or no reading - blocker: illegible; the scan is coarse; the paper itself or a better image could settle some</li></ul>
+<h2>Already tried</h2><ul class="esc"><li>&#9745; <b>siblings</b> twenty-two notices of the series found by searches in the Hemeroteca Digital; its text search reads such notices badly, so more may exist.</li><li>&#9745; <b>known-keys</b> the key was seen from the words; no key sheet is needed.</li><li>&#9745; <b>print</b> Carlos Ortega found no earlier publication in three web searches.</li><li>&#9745; <b>siblings</b> p. 4 of 14 to 20 August 1910 has no other notice by F. B. (contributor)</li><li>&#9745; <b>known-keys</b> not the keys of the other notices in the paper</li><li>&#9745; <b>key-rebuild</b> seven signs</li><li>&#9745; <b>retry</b> every sign was put through the key again in the review</li></ul>
 
 
 <h2>Send a result</h2>

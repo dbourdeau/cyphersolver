@@ -16,6 +16,12 @@ Status: read in part (every gap is blocked from outside). 80 of 89 cipher words 
 - **Tarruck Wheeler (`@Tarrucks`, issue `#4746`, CC BY 4.0):** Located Tejeda's contemporarily deciphered telegram on PDF pp. 156–159 of the same volume, settling `97 = jefes`, `13 = ll` (*Carvallo*), the 14 Feb 1916 date on Tejeda's sheet, and `por … [y] por conducto`.
 - **Brice Dudout (`@bdudout`, PR `#4703` review):** Noted the `de que po[r] Lucero [y] por conducto` reading, and the prior work in catalogue `#13044`.
 
+## Two more telegrams in Clave 43
+
+`jara1916/` holds two telegrams of General Heriberto Jara to General Cándido Aguilar, 4 and 6 May 1916, in the same key (Brice Dudout, pull request #5776). They were deciphered at the time.
+`key_clave43.tsv` is the one table for all texts of the folder; `key.tsv` stays the table of the telegram on p. 171. The new telegrams change 43 and 83 to *para* and add 41 and 81 (x), 25 (ñ), 21 (j), 23 (ll) and 52 (q).
+Here 83 = *para* would give *pertrechos para volverse a levantar*, which is better Spanish than *pertrechos y volverse*. In *parque [83] pertrechos* and *individu[43]s* the new values do not help. The reading was not changed, because nobody has looked at the image again.
+
 ## Coverage and verification
 
 - **Transcription & key:** 436 two-digit cipher numbers across 5 runs, 54 distinct numbers; all 54/54 distinct numbers mapped (`436/436` tokens = 100%).
