@@ -30,7 +30,7 @@ in Sperm Whale Vocalisations"). Not copied here: the repository has no licence f
 ## Tone
 
 From audio: the Dominica Sperm Whale Project set (`huggingface.co/datasets/orrp/DSWP`, 1,501 files, CC BY 4.0; Paradise et al.,
-NeurIPS 2025). The files name no whale, date or order. Tone here is the click spectrum between 2 and 10 kHz with the file's
+NeurIPS 2025). The files name no whale, date or order (one recording's were recovered, below). Tone here is the click spectrum between 2 and 10 kHz with the file's
 noise subtracted: its centre, and whether it has one peak or more. Begus et al. describe this contrast as the coda vowels a (one
 peak) and i (two); their labels were not available here, so "one" and "two" below are this script's own measure.
 
@@ -44,8 +44,26 @@ peak) and i (two); their labels were not available here, so "one" and "two" belo
 | Does tone glide within a coda? | Median fall of 0.02 octaves, 61% falling; drift 0.09 octaves against 0.05 with clicks reordered | holds, small |
 
 So tone adds up to about 0.8 bits per coda beyond rhythm. That is capacity, not meaning, and some of it must be which whale was
-calling and how the recording was made: louder codas show fewer second peaks (rho = -0.42), and whale identity cannot be controlled here.
+calling and how the recording was made: louder codas show fewer second peaks (rho = -0.42), and whale identity is not controlled in this table.
 Results are in `tone_results.json`; a stricter detection floor (`FLOOR=8`) gives the same conclusions.
+
+### Do whales answer each other's tone?
+
+**No sign of it, in one recording.** The DSWP files carry no metadata, but their click timings match rows of
+`sperm-whale-dialogues.csv` to a median of 0.025 ms, which gives each file its whale, time and place in the exchange
+(`match_audio.py`, `tone_dialogue.py`). The 120 kHz files are the tag recording sw061b001: 165 of its 207 codas with four clicks or
+more were placed. Across all files and channels there were 455 matches, against 20 from 5 altered decoys per coda.
+
+| Tone (centre frequency) compared with | Pairs | Correlation | Expected from slow drift alone |
+|---|---|---|---|
+| the other whale's coda just before (under 10 s) | 67 | 0.07 | 0.30 |
+| the same, each exchange's average removed | 67 | 0.00 (95% interval -0.13 to 0.22), p = 0.46 | -0.01 |
+| the whale's own coda just before | 80 | 0.86 | 0.72 |
+| the same, each exchange's average removed | 80 | 0.52, p = 0.28 | 0.41 |
+
+The one-peak or two-peak measure gives the same answer (0.05, p = 0.44). A whale's tone stays steady from one of its codas to the next and
+does not follow its partner's. Simulated samples of this size detect a true correlation of 0.3 in 79% of cases and 0.5 in all, so strong
+copying is ruled out here and weak copying is not. Nearly all pairs are between two whales, one of them wearing the tag.
 
 ![Click spectra of one-peak and two-peak codas](tone.png)
 
@@ -61,8 +79,10 @@ known language had outside evidence, such as names or a bilingual. The equivalen
 
 ## Limits
 
-One population (Dominica), one species, and timing and tone come from different files, so tone could not be tested in
-conversation order or against known whales. The
+One population (Dominica), one species, and tone in conversation order comes from a single recording.
+The larger set (3,948 codas with speaker and hand-labelled vowel, Begus et al., OSF 9T6QU and A32KE) was not used: OSF answers this
+cloud server with 403 on its site, API and file host. Figshare c.8383586 lists only a PDF supplement. Downloading the OSF files in a
+browser would allow the same test on many more exchanges. The
 tests were not corrected for their number. Individual labels cover 2,081 codas.
 
 ## Rerun
@@ -71,3 +91,5 @@ tests were not corrected for their number. Individual labels cover 2,081 codas.
     python analyze.py <data dir> results.json <pg1342.txt>
     python robustness.py <data dir> <pg1342.txt> asym|lag|unit
     python tone.py <DSWP wav dir> <DominicaCodas.csv> tone_results.json tone.png
+    python match_audio.py <DSWP wav dir> <data dir> match.csv
+    python tone_dialogue.py <DSWP wav dir> <data dir> tone_dialogue.json
