@@ -1,6 +1,6 @@
 # To Cartwright, Ottawa, Library and Archives Canada, C-795, image 376, 16 August 1902
 
-Regarding [bridge] obligation subsidy [should] be voted next session [c?nnounding] do not advise [diverting] [faved] subsidy alet [previous] sanction of [feel]. L
+Regarding [bridge] obligation subsidy [should] be voted next session [c?nnounding] do not advise [diverting] [faved] subsidy […] alet [previous] sanction of [feel]. L
 
 ## Source
 

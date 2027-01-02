@@ -238745,7 +238745,7 @@
   },
   {
    "id": 6545,
-   "counted": true,
+   "counted": false,
    "year": 1921,
    "date": "1921-05-18",
    "title": "Soviet cipher radiogram no. 385, Berlin to Moscow, 18 May 1921",
@@ -238757,7 +238757,7 @@
    "shelfmark": "CAW-WBH, NDWP Division II, I.301.8.660, part 5, original radiogram 385, relay 219, Toruń file 3539",
    "folio_note": "PDF p. 40. First ciphertext on p. 40, signed separately above the heading of no. 388.",
    "cls": "B",
-   "status": "Read in part, less than half: Modern decryption by George Lasry, December 2026, with the Russian table of Craig Vander Galien and transposition order 062 of João Costa; reading completed by George Lasry, January 2027 (about 8% of the words of his text without brackets), on The WWI Cipher Repository (https://www.ww1ciphers.com/m/15617; George Lasry's requests of 2 January 2027, research/ww1ciphers_lasry_2027-01-02). The rest is open. Earlier: Original archival intercept visually verified. No exact reading located in the sources checked.",
+   "status": "Modern decryption by George Lasry, December 2026, with the Russian table of Craig Vander Galien and transposition order 062 of João Costa; reading completed by George Lasry, January 2027 (49 of 55 groups), on The WWI Cipher Repository (https://www.ww1ciphers.com/m/15617; George Lasry's requests of 2 January 2027, research/ww1ciphers_lasry_2027-01-02). Earlier: Original archival intercept visually verified. No exact reading located in the sources checked.",
    "why": "An original number, date, routing header and identifiable ciphertext distinguish this diplomatic dispatch from adjacent messages.",
    "importance": 3,
    "solvability": 2,
@@ -238818,7 +238818,9 @@
    },
    "ark": "",
    "scored": "vetted",
-   "repository": "unidentified"
+   "repository": "unidentified",
+   "outcome": "read elsewhere: a modern decryption by George Lasry, in George Lasry's WWI Cipher Repository (read from existing decipherment)",
+   "note": "Read on George Lasry's WWI Cipher Repository (George Lasry's requests of 2 January 2027). Not counted; the reading is his, or the named solver's, and is linked, not copied."
   },
   {
    "id": 6547,
@@ -243068,7 +243070,7 @@
     "seen": {
      "kind": "scan",
      "where": "https://web.archive.org/web/20200703135346id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_5.pdf#page=36",
-     "extent": "PDF pp. 36–37, original serial 182, relay pair 13/144, Toruń file 3402. P. 36 sends the message to Lutovinov, Maassenstrasse 9, Berlin. P. 37 gives Karakhan and 7 May 1921. Uses the original closing date, separate from the Polish reception date.",
+     "extent": "PDF pp. 36–37, original serial 187, relay 113 w 144 (corrected 2 Jan 2027, George Lasry), Toruń file 3402. P. 36 sends the message to Lutovinov, Maassenstrasse 9, Berlin. P. 37 gives Karakhan and 7 May 1921. Uses the original closing date, separate from the Polish reception date.",
      "cipher": "SWET preamble. Distinct early numeric groups include 24680 91909 41240."
     },
     "prior_art": {
@@ -243186,7 +243188,7 @@
    "shelfmark": "CAW-WBH, NDWP Division II, I.301.8.660, part 5, original radiogram 532, Berlin relay on WBH ff. 607–609",
    "folio_note": "PDF pp. 48–50. The faint manuscript opens in the upper third of p. 48, continues through p. 49 and closes at the Lutovinov signature before the separate no. 533 on p. 50.",
    "cls": "B",
-   "status": "Modern decryption by George Lasry, December 2026, with the Russian table of Craig Vander Galien and transposition order 060 (182 of 196 groups), on The WWI Cipher Repository (https://www.ww1ciphers.com/m/15619; George Lasry's requests of 2 January 2027, research/ww1ciphers_lasry_2027-01-02).",
+   "status": "Modern decryption by George Lasry, December 2026, with the Russian table of Craig Vander Galien and transposition order 060 (182 of 196 groups), on The WWI Cipher Repository (https://www.ww1ciphers.com/m/15619; George Lasry's requests of 2 January 2027, research/ww1ciphers_lasry_2027-01-02). Earlier: Read in part, less than half: Modern decryption by George Lasry, December 2026, with transposition order 060 from the Cyphersolver order list and the Russian table of Craig Vander Galien (about 37% of the words of his text without brackets), first on The WWI Cipher Repository in December 2026 (https://www.ww1ciphers.com/m/15619; George Lasry's requests of 31 Dec 2026, research/ww1ciphers_lasry_2026-12-31). The rest is open. Earlier: Original archival intercept visually verified. No exact reading located in the sources checked.",
    "why": "An original number, date, routing header and identifiable ciphertext distinguish this diplomatic dispatch from adjacent messages.",
    "importance": 3,
    "solvability": 2,
@@ -271867,7 +271869,7 @@
   },
   {
    "id": 7081,
-   "counted": false,
+   "counted": true,
    "year": 1920,
    "date": "8 April 1920 (Równe docket)",
    "title": "Unannotated cipher lines in Soviet intercept forwarded as Równe relay 563, April 1920",
@@ -271886,7 +271888,7 @@
    "access": "image",
    "needs_archive_scan": "no",
    "seen": "image",
-   "status": "Handwritten annotations on the intercept (about 100% of the words of his text without brackets), on The WWI Cipher Repository (https://www.ww1ciphers.com/m/2057; George Lasry's requests of 2 January 2027, research/ww1ciphers_lasry_2027-01-02). Earlier: Open residual as far as checked. The earliest preserved digits have isolated letter annotations. Issue #3502 (24 Dec 2026, Vincent Johansson) proposes that the middle digit of each group is added to the two pairs beside it; taken off, 88 pairs give 43 different values. Our control over 800 similar rules gives p = 0.016 for this, so it is a hypothesis; no word is read.",
+   "status": "Three pairs of letters are annotated on the first strips, as George Lasry's record shows (https://www.ww1ciphers.com/m/2057; George Lasry's requests of 2 January 2027, research/ww1ciphers_lasry_2027-01-02); the two lines of this entry are unread. Earlier: Open residual as far as checked. The earliest preserved digits have isolated letter annotations. Issue #3502 (24 Dec 2026, Vincent Johansson) proposes that the middle digit of each group is added to the two pairs beside it; taken off, 88 pairs give 43 different values. Our control over 800 similar rules gives p = 0.016 for this, so it is a hypothesis; no word is read.",
    "why": "The first two surviving cipher strips have a few small red letter annotations. This target covers the two following full lines, without interlinear. They start `23787 06629 10950 48316 21094 17710 34143 91143 97773` and `24033 48730 34117 20647 10529 29425 49120 27336 39514`.",
    "verify": "Compare the date, serial and extended cipher groups against other contemporary copies, readings and keys.",
    "links": [
@@ -271948,9 +271950,7 @@
    },
    "ark": "",
    "scored": "vetted",
-   "repository": "unidentified",
-   "outcome": "read elsewhere: a contemporary decryption on record, in George Lasry's WWI Cipher Repository (read from existing decipherment)",
-   "note": "Read on George Lasry's WWI Cipher Repository (George Lasry's requests of 2 January 2027). Not counted; the reading is his, or the named solver's, and is linked, not copied."
+   "repository": "unidentified"
   },
   {
    "id": 7082,
@@ -282440,7 +282440,7 @@
    "seen": "transcription",
    "source": "WWI Cipher Repository",
    "access": "online",
-   "status": "Modern decryption by Prilep and George Lasry, December 2026, with the code table of João Costa (24 December 2026) (106 of 106 groups), on The WWI Cipher Repository (https://www.ww1ciphers.com/m/12177; George Lasry's requests of 2 January 2027, research/ww1ciphers_lasry_2027-01-02).",
+   "status": "Modern decryption by Prilep and George Lasry, December 2026, with the code table of João Costa (24 December 2026) (106 of 106 groups), on The WWI Cipher Repository (https://www.ww1ciphers.com/m/12177; George Lasry's requests of 2 January 2027, research/ww1ciphers_lasry_2027-01-02). Earlier: Listed as undeciphered by the WWI Cipher Repository. The code is known in part: joaocpst-code (issue #3320, December 2026) matched it to the deciphered telegrams of 1914-1916 in the Arquivo Sidónio Pais; 464 of the 951 groups of catalogue 7440-7449 have a value. Work in progress (targets/pais1915, PR #3473).",
    "why": "Communication · 108 codegroups · 5-figure",
    "repository": "paaa",
    "links": [
@@ -282480,7 +282480,7 @@
    "seen": "transcription",
    "source": "WWI Cipher Repository",
    "access": "online",
-   "status": "Modern decryption by Prilep and George Lasry, December 2026, with the code table of João Costa (24 December 2026) (15 of 15 groups), on The WWI Cipher Repository (https://www.ww1ciphers.com/m/12178; George Lasry's requests of 2 January 2027, research/ww1ciphers_lasry_2027-01-02).",
+   "status": "Modern decryption by Prilep and George Lasry, December 2026, with the code table of João Costa (24 December 2026) (15 of 15 groups), on The WWI Cipher Repository (https://www.ww1ciphers.com/m/12178; George Lasry's requests of 2 January 2027, research/ww1ciphers_lasry_2027-01-02). Earlier: Listed as undeciphered by the WWI Cipher Repository. The code is known in part: joaocpst-code (issue #3320, December 2026) matched it to the deciphered telegrams of 1914-1916 in the Arquivo Sidónio Pais; 464 of the 951 groups of catalogue 7440-7449 have a value. Work in progress (targets/pais1915, PR #3473).",
    "why": "Communication · 15 codegroups · 5-figure",
    "repository": "paaa",
    "links": [
@@ -282520,7 +282520,7 @@
    "seen": "transcription",
    "source": "WWI Cipher Repository",
    "access": "online",
-   "status": "Modern decryption by Prilep and George Lasry, December 2026, with the code table of João Costa (24 December 2026) (23 of 23 groups), on The WWI Cipher Repository (https://www.ww1ciphers.com/m/12179; George Lasry's requests of 2 January 2027, research/ww1ciphers_lasry_2027-01-02).",
+   "status": "Modern decryption by Prilep and George Lasry, December 2026, with the code table of João Costa (24 December 2026) (23 of 23 groups), on The WWI Cipher Repository (https://www.ww1ciphers.com/m/12179; George Lasry's requests of 2 January 2027, research/ww1ciphers_lasry_2027-01-02). Earlier: Listed as undeciphered by the WWI Cipher Repository. Incomplete ciphertext. The code is known in part: joaocpst-code (issue #3320, December 2026) matched it to the deciphered telegrams of 1914-1916 in the Arquivo Sidónio Pais; 464 of the 951 groups of catalogue 7440-7449 have a value. Work in progress (targets/pais1915, PR #3473).",
    "why": "Telegram quoted in a letter · 24 codegroups · 5-figure",
    "repository": "paaa",
    "links": [
@@ -282560,7 +282560,7 @@
    "seen": "transcription",
    "source": "WWI Cipher Repository",
    "access": "online",
-   "status": "Modern decryption by Prilep and George Lasry, December 2026, with the code table of João Costa (24 December 2026) (6 of 6 groups), on The WWI Cipher Repository (https://www.ww1ciphers.com/m/12184; George Lasry's requests of 2 January 2027, research/ww1ciphers_lasry_2027-01-02).",
+   "status": "Modern decryption by Prilep and George Lasry, December 2026, with the code table of João Costa (24 December 2026) (6 of 6 groups), on The WWI Cipher Repository (https://www.ww1ciphers.com/m/12184; George Lasry's requests of 2 January 2027, research/ww1ciphers_lasry_2027-01-02). Earlier: Listed as undeciphered by the WWI Cipher Repository. Incomplete ciphertext. The code is known in part: joaocpst-code (issue #3320, December 2026) matched it to the deciphered telegrams of 1914-1916 in the Arquivo Sidónio Pais; 464 of the 951 groups of catalogue 7440-7449 have a value. Work in progress (targets/pais1915, PR #3473). George Lasry and Prilep read this fragment with the code table of João Costa, all but one of its groups (https://www.ww1ciphers.com/m/12184; copied in targets/pais1915/ww1ciphers_lasry.md; George Lasry's requests of 31 Dec 2026).",
    "why": "Opening of a telegram quoted in a letter · 6 codegroups · 5-figure",
    "repository": "paaa",
    "links": [
@@ -282600,7 +282600,7 @@
    "seen": "transcription",
    "source": "WWI Cipher Repository",
    "access": "online",
-   "status": "Modern decryption by Prilep and George Lasry, December 2026, with the code table of João Costa (24 December 2026) (76 of 76 groups), on The WWI Cipher Repository (https://www.ww1ciphers.com/m/12182; George Lasry's requests of 2 January 2027, research/ww1ciphers_lasry_2027-01-02).",
+   "status": "Modern decryption by Prilep and George Lasry, December 2026, with the code table of João Costa (24 December 2026) (76 of 76 groups), on The WWI Cipher Repository (https://www.ww1ciphers.com/m/12182; George Lasry's requests of 2 January 2027, research/ww1ciphers_lasry_2027-01-02). Earlier: Listed as undeciphered by the WWI Cipher Repository. The code is known in part: joaocpst-code (issue #3320, December 2026) matched it to the deciphered telegrams of 1914-1916 in the Arquivo Sidónio Pais; 464 of the 951 groups of catalogue 7440-7449 have a value. Work in progress (targets/pais1915, PR #3473).",
    "why": "Telegram · 76 codegroups · 5-figure",
    "repository": "paaa",
    "links": [
@@ -282640,7 +282640,7 @@
    "seen": "transcription",
    "source": "WWI Cipher Repository",
    "access": "online",
-   "status": "Modern decryption by Prilep and George Lasry, December 2026, with the code table of João Costa (24 December 2026) (105 of 105 groups), on The WWI Cipher Repository (https://www.ww1ciphers.com/m/12183; George Lasry's requests of 2 January 2027, research/ww1ciphers_lasry_2027-01-02).",
+   "status": "Modern decryption by Prilep and George Lasry, December 2026, with the code table of João Costa (24 December 2026) (105 of 105 groups), on The WWI Cipher Repository (https://www.ww1ciphers.com/m/12183; George Lasry's requests of 2 January 2027, research/ww1ciphers_lasry_2027-01-02). Earlier: Listed as undeciphered by the WWI Cipher Repository. The code is known in part: joaocpst-code (issue #3320, December 2026) matched it to the deciphered telegrams of 1914-1916 in the Arquivo Sidónio Pais; 464 of the 951 groups of catalogue 7440-7449 have a value. Work in progress (targets/pais1915, PR #3473).",
    "why": "Telegram · 105 codegroups · 5-figure",
    "repository": "paaa",
    "links": [
@@ -282681,7 +282681,7 @@
    "seen": "transcription",
    "source": "WWI Cipher Repository",
    "access": "online",
-   "status": "Modern decryption by Prilep and George Lasry, December 2026, with the code table of João Costa, 24 December 2026 (224 of 224 groups), on The WWI Cipher Repository (https://www.ww1ciphers.com/m/11652; George Lasry's requests of 2 January 2027, research/ww1ciphers_lasry_2027-01-02).",
+   "status": "Modern decryption by Prilep and George Lasry, December 2026, with the code table of João Costa, 24 December 2026 (224 of 224 groups), on The WWI Cipher Repository (https://www.ww1ciphers.com/m/11652; George Lasry's requests of 2 January 2027, research/ww1ciphers_lasry_2027-01-02). Earlier: Listed as undeciphered by the WWI Cipher Repository. The code is known in part: joaocpst-code (issue #3320, December 2026) matched it to the deciphered telegrams of 1914-1916 in the Arquivo Sidónio Pais; 464 of the 951 groups of catalogue 7440-7449 have a value. Work in progress (targets/pais1915, PR #3473).",
    "why": "Letter and enclosed telegram · 225 codegroups · Ciphertext",
    "repository": "paaa",
    "links": [
@@ -282721,7 +282721,7 @@
    "seen": "transcription",
    "source": "WWI Cipher Repository",
    "access": "online",
-   "status": "Modern decryption by Prilep and George Lasry, December 2026, with the code table of João Costa (24 December 2026) (243 of 243 groups), on The WWI Cipher Repository (https://www.ww1ciphers.com/m/12180; George Lasry's requests of 2 January 2027, research/ww1ciphers_lasry_2027-01-02).",
+   "status": "Modern decryption by Prilep and George Lasry, December 2026, with the code table of João Costa (24 December 2026) (243 of 243 groups), on The WWI Cipher Repository (https://www.ww1ciphers.com/m/12180; George Lasry's requests of 2 January 2027, research/ww1ciphers_lasry_2027-01-02). Earlier: Listed as undeciphered by the WWI Cipher Repository. The code is known in part: joaocpst-code (issue #3320, December 2026) matched it to the deciphered telegrams of 1914-1916 in the Arquivo Sidónio Pais; 464 of the 951 groups of catalogue 7440-7449 have a value. Work in progress (targets/pais1915, PR #3473).",
    "why": "Telegram · 244 codegroups · 5-figure",
    "repository": "paaa",
    "links": [
@@ -282761,7 +282761,7 @@
    "seen": "transcription",
    "source": "WWI Cipher Repository",
    "access": "online",
-   "status": "Modern decryption by Prilep and George Lasry, December 2026, with the code table of João Costa (24 December 2026) (109 of 109 groups), on The WWI Cipher Repository (https://www.ww1ciphers.com/m/12181; George Lasry's requests of 2 January 2027, research/ww1ciphers_lasry_2027-01-02).",
+   "status": "Modern decryption by Prilep and George Lasry, December 2026, with the code table of João Costa (24 December 2026) (109 of 109 groups), on The WWI Cipher Repository (https://www.ww1ciphers.com/m/12181; George Lasry's requests of 2 January 2027, research/ww1ciphers_lasry_2027-01-02). Earlier: Listed as undeciphered by the WWI Cipher Repository. The code is known in part: joaocpst-code (issue #3320, December 2026) matched it to the deciphered telegrams of 1914-1916 in the Arquivo Sidónio Pais; 464 of the 951 groups of catalogue 7440-7449 have a value. Work in progress (targets/pais1915, PR #3473).",
    "why": "Letter partly in code · 109 codegroups · Ciphertext",
    "repository": "paaa",
    "links": [
@@ -282801,7 +282801,7 @@
    "seen": "transcription",
    "source": "WWI Cipher Repository",
    "access": "online",
-   "status": "Modern decryption by Prilep and George Lasry, December 2026, with the code table of João Costa (24 December 2026) (39 of 39 groups), on The WWI Cipher Repository (https://www.ww1ciphers.com/m/12185; George Lasry's requests of 2 January 2027, research/ww1ciphers_lasry_2027-01-02).",
+   "status": "Modern decryption by Prilep and George Lasry, December 2026, with the code table of João Costa (24 December 2026) (39 of 39 groups), on The WWI Cipher Repository (https://www.ww1ciphers.com/m/12185; George Lasry's requests of 2 January 2027, research/ww1ciphers_lasry_2027-01-02). Earlier: Listed as undeciphered by the WWI Cipher Repository. The code is known in part: joaocpst-code (issue #3320, December 2026) matched it to the deciphered telegrams of 1914-1916 in the Arquivo Sidónio Pais; 464 of the 951 groups of catalogue 7440-7449 have a value. Work in progress (targets/pais1915, PR #3473).",
    "why": "Telegram · 39 codegroups · 5-figure",
    "repository": "paaa",
    "links": [
@@ -406342,7 +406342,7 @@
    "shelfmark": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.660, part 3, PDF 33, Funkspruch 419",
    "folio_note": "Polish intercept, PDF 33, inspected at 1500 pixels across. No interlinear decipherment or associated reading identified. Urgent Moscow relay 118 w137. First row includes 09969 76260. The body ends 56502 05350, followed by 7/8 1921 and Litwinow. The relay line appears to read 7/7. Date follows the signed closing.",
    "cls": "C",
-   "status": "Read in part, less than half: Modern decryption by George Lasry, December 2026, with the Latin table of Craig Vander Galien and transposition order 071 of David Oranchak; checked against the Polish copy (transcription by David Oranchak) by George Lasry, January 2027 (about 49% of the words of his text without brackets), on The WWI Cipher Repository (https://www.ww1ciphers.com/m/9724; George Lasry's requests of 2 January 2027, research/ww1ciphers_lasry_2027-01-02). The rest is open. Earlier: Urgent Moscow relay 118 w137. First row includes 09969 76260. The body ends 56502 05350, followed by 7/8 1921 and Litwinow. The relay line appears to read 7/7. Date follows the signed closing. No reading for Moscow wire 419 found in searches by date and number, HistoCrypt, Cryptologia or project issues. Issue 2013 concerns 534 of November 1920. With no. 419 of NARA M316-044-0824 (order 071); five of its groups fill the gap there. Not yet read.",
+   "status": "Read in part, less than half: Modern decryption by George Lasry, December 2026, with the Latin table of Craig Vander Galien and transposition order 071 of David Oranchak; checked against the Polish copy (transcription by David Oranchak) by George Lasry, January 2027 (about 49% of the words of his text without brackets), on The WWI Cipher Repository (https://www.ww1ciphers.com/m/9724; George Lasry's requests of 2 January 2027, research/ww1ciphers_lasry_2027-01-02). The rest is open. His record gives a full German text and calls it deciphered; many of its words are supplied by him and stand in brackets. Earlier: Urgent Moscow relay 118 w137. First row includes 09969 76260. The body ends 56502 05350, followed by 7/8 1921 and Litwinow. The relay line appears to read 7/7. Date follows the signed closing. No reading for Moscow wire 419 found in searches by date and number, HistoCrypt, Cryptologia or project issues. Issue 2013 concerns 534 of November 1920. With no. 419 of NARA M316-044-0824 (order 071); five of its groups fill the gap there. Not yet read.",
    "why": "Separate heading after the 8 August fragment above. A new relay 120 begins below the signature. No group match identified.",
    "importance": 2,
    "solvability": 2,
@@ -429652,7 +429652,7 @@
   },
   {
    "id": 9547,
-   "outcome": "attempted, open: read in part (targets/kaspij1921no4op)",
+   "outcome": "attempted, open: decoded in part, not read (targets/kaspij1921no4op)",
    "counted": true,
    "year": 1921,
    "date": "4 January 1921",
@@ -432878,7 +432878,7 @@
   },
   {
    "id": 9583,
-   "counted": false,
+   "counted": true,
    "year": 1920,
    "date": "27 December 1920",
    "title": "Berlin mission to Georgy Chicherin, UTES cipher radio no. 846, 27 December 1920",
@@ -432890,7 +432890,7 @@
    "shelfmark": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.653, part 4, PDF 16,18, radio 846, Berlin UTES",
    "folio_note": "PDF 16,18 checked by overview, 1500-pixel-wide details and full-sheet line-spacing analysis. No interlinear or accompanying plaintext identified. Five-digit groups opening 76055 33553 39041. Berlin 364, tally 258/137, with UTES circled. The rows shift from five to six figures. The continuation marked 100 on p. 18 ends 781618 792611 284791 128438. Serial read as 846 from the handwriting and sequence. Date from the German Funkspruch line.",
    "cls": "C",
-   "status": "Modern decryption by George Lasry, December 2026 (about 75% of the words of his text without brackets), on The WWI Cipher Repository (https://www.ww1ciphers.com/m/15558; George Lasry's requests of 2 January 2027, research/ww1ciphers_lasry_2027-01-02). Earlier: Five-digit groups opening 76055 33553 39041. Berlin 364, tally 258/137, with UTES circled. The rows shift from five to six figures. The continuation marked 100 on p. 18 ends 781618 792611 284791 128438. Serial read as 846 from the handwriting and sequence. No matching reading of Berlin UTES no. 846 identified in project records, HistoCrypt, Cryptologia or searches by archive, correspondents and groups.",
+   "status": "Only a line is read (8 words; the message has about 117 groups): Modern decryption by George Lasry, December 2026, on The WWI Cipher Repository (https://www.ww1ciphers.com/m/15558; George Lasry's requests of 2 January 2027, research/ww1ciphers_lasry_2027-01-02). The rest is open. Earlier: Five-digit groups opening 76055 33553 39041. Berlin 364, tally 258/137, with UTES circled. The rows shift from five to six figures. The continuation marked 100 on p. 18 ends 781618 792611 284791 128438. Serial read as 846 from the handwriting and sequence. No matching reading of Berlin UTES no. 846 identified in project records, HistoCrypt, Cryptologia or searches by archive, correspondents and groups.",
    "why": "Compared catalogue, leads, issues and target notes by route, serial and numeric groups. No existing match for 76055 33553 39041. The 21 December Berlin intercept 9232 has a different serial and opening. The intervening scan is the distinct 825 with another tally. The sender is inferred only to mission level.",
    "importance": 2,
    "solvability": 2,
@@ -432982,13 +432982,11 @@
     ]
    },
    "repository": "print",
-   "scored": "vetted",
-   "outcome": "read elsewhere: a modern decryption by George Lasry, in part, in George Lasry's WWI Cipher Repository (read from existing decipherment)",
-   "note": "Read on George Lasry's WWI Cipher Repository (George Lasry's requests of 2 January 2027). Not counted; the reading is his, or the named solver's, and is linked, not copied."
+   "scored": "vetted"
   },
   {
    "id": 9584,
-   "counted": false,
+   "counted": true,
    "year": 1920,
    "date": "25 December 1920",
    "title": "Viktor Kopp to Georgy Chicherin, UTES cipher radio no. 825, 25 December 1920",
@@ -433000,7 +432998,7 @@
    "shelfmark": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.653, part 4, PDF 19,17, radio 825, Berlin UTES",
    "folio_note": "PDF 19,17 checked by overview, 1500-pixel-wide details and full-sheet line-spacing analysis. No interlinear or accompanying plaintext identified. Five-digit groups opening 33357 75740 51798. Berlin 328, tally 132, folio 406. UTES before the first group at the end of the address line. Five-figure columns with 85736 98435 95628 above the crossed foliation and 07283 61752 87040 20304 before Kopp. Date from the German Funkspruch line.",
    "cls": "C",
-   "status": "Modern decryption by George Lasry, January 2027 (about 50% of the words of his text without brackets), on The WWI Cipher Repository (https://www.ww1ciphers.com/m/15559; George Lasry's requests of 2 January 2027, research/ww1ciphers_lasry_2027-01-02). Earlier: Five-digit groups opening 33357 75740 51798. Berlin 328, tally 132, folio 406. UTES before the first group at the end of the address line. Five-figure columns with 85736 98435 95628 above the crossed foliation and 07283 61752 87040 20304 before Kopp. No matching reading of Berlin UTES no. 825 identified in project records, HistoCrypt, Cryptologia or searches by archive, correspondents and groups.",
+   "status": "Only a line is read (4 words; the message has about 126 groups): Modern decryption by George Lasry, January 2027, on The WWI Cipher Repository (https://www.ww1ciphers.com/m/15559; George Lasry's requests of 2 January 2027, research/ww1ciphers_lasry_2027-01-02). The rest is open. Earlier: Five-digit groups opening 33357 75740 51798. Berlin 328, tally 132, folio 406. UTES before the first group at the end of the address line. Five-figure columns with 85736 98435 95628 above the crossed foliation and 07283 61752 87040 20304 before Kopp. No matching reading of Berlin UTES no. 825 identified in project records, HistoCrypt, Cryptologia or searches by archive, correspondents and groups.",
    "why": "Compared catalogue, leads, issues and target notes by route, serial and numeric groups. No existing match for 33357 75740 51798. The 21 December Berlin intercept 9232 has a different serial and opening. Page 17 repeats the handwriting, crossed number and groups on p. 19, but crops the closing. One message.",
    "importance": 2,
    "solvability": 2,
@@ -433092,9 +433090,7 @@
     ]
    },
    "repository": "print",
-   "scored": "vetted",
-   "outcome": "read elsewhere: a modern decryption by George Lasry, in part, in George Lasry's WWI Cipher Repository (read from existing decipherment)",
-   "note": "Read on George Lasry's WWI Cipher Repository (George Lasry's requests of 2 January 2027). Not counted; the reading is his, or the named solver's, and is linked, not copied."
+   "scored": "vetted"
   },
   {
    "id": 9586,
@@ -433206,7 +433202,7 @@
   },
   {
    "id": 9587,
-   "counted": false,
+   "counted": true,
    "year": 1920,
    "date": "20 November 1920",
    "title": "Unidentified Soviet diplomatic stations, UTES cipher radio no. 521 (fragment), 20 November 1920",
@@ -433218,7 +433214,7 @@
    "shelfmark": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.653, part 4, PDF 30,31, no. 521",
    "folio_note": "PDF 30,31 checked by overview, 1500-pixel-wide details and full-sheet line-spacing analysis. No interlinear or accompanying plaintext identified. Six-digit groups, first visible run 231310 357524 342759. Folio 417 gives no. 521, the date and UTES. Six-digit groups with stop after 488816 and numerical corrections. The next sheet marked as a continuation carries 2830, opens with 721402 120105 and ends with 997192 102112. No signature or destination visible. Date from the German heading.",
    "cls": "C",
-   "status": "Modern decryption by George Lasry, December 2026 (about 89% of the words of his text without brackets), on The WWI Cipher Repository (https://www.ww1ciphers.com/m/15562; George Lasry's requests of 2 January 2027, research/ww1ciphers_lasry_2027-01-02). Earlier: Six-digit groups, first visible run 231310 357524 342759. Folio 417 gives no. 521, the date and UTES. Six-digit groups with stop after 488816 and numerical corrections. The next sheet marked as a continuation carries 2830, opens with 721402 120105 and ends with 997192 102112. No signature or destination visible. No matching reading of dispatch no. 521 identified in project records, HistoCrypt, Cryptologia or searches by archive, possible correspondents and groups.",
+   "status": "Only a line is read (9 words; the message has about 90 groups): Modern decryption by George Lasry, December 2026, on The WWI Cipher Repository (https://www.ww1ciphers.com/m/15562; George Lasry's requests of 2 January 2027, research/ww1ciphers_lasry_2027-01-02). The rest is open. Earlier: Six-digit groups, first visible run 231310 357524 342759. Folio 417 gives no. 521, the date and UTES. Six-digit groups with stop after 488816 and numerical corrections. The next sheet marked as a continuation carries 2830, opens with 721402 120105 and ends with 997192 102112. No signature or destination visible. No matching reading of dispatch no. 521 identified in project records, HistoCrypt, Cryptologia or searches by archive, possible correspondents and groups.",
    "why": "Compared catalogue, leads, issues and target notes by docket, serial and numeric groups. No existing match for 231310 357524 342759. The same docket 2830 appears in I.301.8.660 part 7 on the 20 November Berlin transmission 532 (6898). That signed item carries SALAMBO and letter groups. No. 534 (6895) also uses SALAMBO. The December Station 5 relay 521 (9543) has different digits and date.",
    "importance": 2,
    "solvability": 2,
@@ -433310,9 +433306,7 @@
     ]
    },
    "repository": "print",
-   "scored": "vetted",
-   "outcome": "read elsewhere: a modern decryption by George Lasry, in part, in George Lasry's WWI Cipher Repository (read from existing decipherment)",
-   "note": "Read on George Lasry's WWI Cipher Repository (George Lasry's requests of 2 January 2027). Not counted; the reading is his, or the named solver's, and is linked, not copied."
+   "scored": "vetted"
   },
   {
    "id": 9588,
@@ -438075,7 +438069,7 @@
    "region": "Scandinavia",
    "period": "1901-1950",
    "shelfmark": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.653, part 3, PDF p. 57",
-   "folio_note": "PDF p. 57, pencil leaf 316. Station 6. The OXE de PTG header reads 28/2 at 11:15. The closing appears to say February seventh 1920 and Tschitscherin. The operator questions the reception. Use the transmission date, leaving the conflicting dispatch date unresolved. The closing reads \"february seventh 1920\", now taken as the date of the dispatch; 28 February is the transmission (George Lasry's requests of 2 January 2027; not compared with the scan here.)",
+   "folio_note": "PDF p. 57, pencil leaf 316. Station 6. The OXE de PTG header reads 28/2 at 11:15. The closing appears to say February seventh 1920 and Tschitscherin. The operator questions the reception. The closing reads \"february seventh 1920\", now taken as the date of the dispatch; 28 February is the transmission (George Lasry's requests of 2 January 2027; not compared with the scan here.)",
    "cls": "C",
    "status": "The Litwinoff address and number twohundred eighty fourt precede a circled ROSSIA and a damaged grid containing KEXOE CERIA and YQNRD KDGYN. Some strings run across cells and the final line includes struck or corrected letters. No interlinear reading visible. No matching reading for Chicherin to Litvinov in Copenhagen, series 284, transmitted 28 February 1920 located in dated web searches or the HistoCrypt and Cryptologia indexes.",
    "why": "Compare the preceding serial 283 on pp. 58–59 at 10:53, which opens BEHAL KAVTY and has a different ending. #6218 is series 286 with a March transmission. No matching project entry or open claim found.",
@@ -449574,7 +449568,7 @@
   },
   {
    "id": 10792,
-   "counted": false,
+   "counted": true,
    "year": 1918,
    "date": "9 October 1918",
    "title": "PAAA RZ 201/14384, A 42601, telegram No. 509, October 1918",
@@ -449587,7 +449581,7 @@
    "seen": "transcription",
    "source": "WWI Cipher Repository",
    "access": "online",
-   "status": "Modern decryption by George Lasry, December 2026; page addition found by Vincent Johansson, December 2026 (96 of 96 groups), on The WWI Cipher Repository (https://www.ww1ciphers.com/m/10879; George Lasry's requests of 2 January 2027, research/ww1ciphers_lasry_2027-01-02).",
+   "status": "A word is proposed for each of the 96 groups, but the text does not form sentences, so the entry stays open: Modern decryption by George Lasry, December 2026; page addition found by Vincent Johansson, December 2026, on The WWI Cipher Repository (https://www.ww1ciphers.com/m/10879; George Lasry's requests of 2 January 2027, research/ww1ciphers_lasry_2027-01-02). Earlier: Undeciphered according to the WWI Cipher Repository. Superencipherment layer removed by Vincent Johansson (issue #2647, 17 Dec 2026), checked here on 18 Dec 2026: put the figures of each group back in the order 1 3 5 2 4 and subtract 23200 modulo 100000. All 89 intact groups then fall in 02173-48394, the range of the Bulgarian code; six of them (48342, 48355, 48367, 48376, 48383, 48390) occur in No. 511 of the same day as restored by his 4 1 2 3 5 transposition, and two (48342, 48390) in the Bulgarian telegram of 2 October 1918 to Bern. The Bulgarian code itself is not read.",
    "why": "Telegram · 95 codegroups Bulgarian 5-figure",
    "repository": "paaa",
    "links": [
@@ -449609,9 +449603,7 @@
    "difficulty": 4,
    "scored": "rule",
    "score_note": "Source reports 95 groups. Provisional score based on message length.",
-   "needs_archive_scan": "no",
-   "outcome": "read elsewhere: a modern decryption by George Lasry, in George Lasry's WWI Cipher Repository (read from existing decipherment)",
-   "note": "Read on George Lasry's WWI Cipher Repository (George Lasry's requests of 2 January 2027). Not counted; the reading is his, or the named solver's, and is linked, not copied."
+   "needs_archive_scan": "no"
   },
   {
    "id": 10793,

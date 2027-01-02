@@ -1,6 +1,6 @@
 # Perley, London, to Prime Minister, Ottawa, 9 October 1914
 
-Secret could not [see] Churchill today secretary State Colonies does not approve publishing secret memorandum and […] expressing opinion evidently considers war [inopportune] time for elections. Perley.
+Secret could not [see] […] Churchill today secretary State Colonies does not approve publishing secret memorandum […] and […] expressing opinion evidently considers war [inopportune] time for elections. Perley.
 
 ## Source
 

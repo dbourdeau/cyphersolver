@@ -315,7 +315,7 @@
     },
     {
       "id": "9546",
-      "read": "read",
+      "read": "read in part",
       "shelfmark": "CAW-WBH, Division II NDWP, I.301.8.665/2, PDF 88, f. 227, Catalogue 9546 · radio 140, station 14",
       "date": "13 December [1920], 20.00",
       "year": 1920,
@@ -912,7 +912,7 @@
       "key_additions.tsv"
     ],
     "method": "key recovered based on adjacent plaintext",
-    "method_basis": "25 pair values in key.tsv rebuilt unchanged from Polish Cipher Bureau Russian interlinears in CAW-WBH I.301.8.665, plus five consonant pairs in key_additions.tsv (08=ч, 14=ф, 48=ш, 65=ь, 86=щ) established in agp1p7's sibling Kaspij targets and attested in Bureau glosses, 14 08 punctuation and the 66-XX figure code. Applied unchanged across all 15 documents. Radio 126 (22/31) and 9546 (10/14) reach read in part.",
+    "method_basis": "25 pair values in key.tsv rebuilt unchanged from Polish Cipher Bureau Russian interlinears in CAW-WBH I.301.8.665, plus five consonant pairs in key_additions.tsv (08=ч, 14=ф, 48=ш, 65=ь, 86=щ) established in agp1p7's sibling Kaspij targets and attested in Bureau glosses, 14 08 punctuation and the 66-XX figure code. Applied unchanged across all 15 documents. Radio 126 (22/31) and 9546 (10/14) reach read in part. Since 2 January 2027 4 texts are read in part.",
     "key_evidence": "I.301.8.665/2 p. 13, /3 pp. 113–114 and 119, /4 p. 1. Comparison on /3 p. 90.",
     "contribution": [
       "transcription",
@@ -1010,10 +1010,10 @@
         "note": "Fuller readings on the WWI Cipher Repository of 6 message(s): m/15211: Modern decryption by Craig Vander Galien, 13 December 2026; completed by George Lasry, December 2026; m/15212: Modern decryption by Craig Vander Galien, 13 December 2026; completed by George Lasry, December 2026; m/15229: Modern decryption by Craig Vander Galien, 13 December 2026; completed by George Lasry, December 2026; m/15411: Modern decryption by George Lasry, December 2026; m/15686: Modern decryption by George Lasry, December 2026; m/16443: Modern decryption by George Lasry, January 2027. Copied into ww1ciphers_lasry.md; our counts are not raised by them unless a document says so."
       }
     ],
-    "fraction_read": 0.711111,
+    "fraction_read": 0.61,
     "fraction_read_unit": "words",
     "fraction_read_method": "measured",
-    "fraction_read_source": "Measured by replay.py under the strict letter-only exactness rule (no и/й/ы or у/ю folding; 66-XX figure tokens counted as holes). Across the two documents classed 'read in part' (126: 22/31 = 71.0%; 9546: 10/14 = 71.4%), 32 of 45 cipher words are exact (71.11%). Across the first 15 scored documents (including the 13 'decoded, not read' drafts), 318 of 787 cipher words are strict letter-only exact (40.41%). George Lasry's reading of 9546 (ww1ciphers m/15411) was checked on 30 Dec 2026 (lasry_verification.tsv): 2 of its words are key-verified on our station-5 witness. The eight messages of more_2026-12 are decoded, not read (55 of 142 words) and not counted.",
+    "fraction_read_source": "Words that stand in the texts read in part: 8530-14 19/35; 126 22/31; 9546 10/14; 9562 13/25 (2 January 2027; 4 texts).",
     "texts": [
       {
         "doc": "61-II",
@@ -1200,31 +1200,24 @@
         "doc": "9546",
         "reading_review": {
           "grade": "B",
-          "by": "PR review of #6203 (AI agent, for the maintainers); not a person",
+          "by": "PR review of #5373 (AI agent, for the maintainers); not a person",
           "reader_kind": "model",
-          "independent": false,
-          "date": "2027-01-02",
-          "note": "Connected sentences, broken at the bracketed words, which are holes, not readings."
+          "date": "2026-12-30",
+          "note": "The whole text was read: firm contact made with Sevastopol, copy to the naval radio staff. One clear sentence, 10 of 14 words exact; the figures are damaged or guessed."
         },
         "label": "Catalogue 9546 · radio 140, station 14 · 13 December [1920]",
         "language": "ru",
-        "state": "read",
+        "state": "read in part",
         "transcription": "9546.txt",
         "decryption": "9546-raw.tsv",
-        "reading": [
-          "ww1ciphers_9546.md",
-          "9546-ru.md"
-        ],
-        "translation": [
-          "ww1ciphers_9546_en.md",
-          "9546-en.md"
-        ],
+        "reading": "9546-ru.md",
+        "translation": "9546-en.md",
         "cipher_markup": "⟦⟧",
         "summary": "Copy to Glavradus staff reporting that on [13?] December firm communication was established with Sevastopol (No. [125]/op), signed in clear by Volynets and Yablonsky.",
         "note": "10/14 strict letter-only exact words (71.4%); 80/80 valid cipher pairs. Period-glossed [125] and header-corroborated [13?] remain holes in the strict letter-only count.",
-        "cipher_words": 11,
-        "holes": 2,
-        "read_share": 0.818
+        "cipher_words": 14,
+        "holes": 4,
+        "read_share": 0.714286
       },
       {
         "doc": "9546-lwow",

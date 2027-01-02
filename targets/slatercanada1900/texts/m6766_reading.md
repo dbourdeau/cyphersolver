@@ -1,6 +1,6 @@
 # Anderson to Sir Clifford Sifton, 27 June 1903
 
-If [you] can manage [intimating] think [intimating] would [fasthless] settlement necessity of reference makes diplomatic treatment [slow] and matter should be [settled] as soon as [premier ship] Anderson
+If [you] can manage [intimating] think [intimating] would [fasthless] settlement necessity of reference makes diplomatic treatment [slow] and matter should be [settled] as soon as [premier ship] […] Anderson
 
 ## Source
 

@@ -27,7 +27,7 @@ George Lasry's requests of 2 January 2027 (research/ww1ciphers_lasry_2027-01-02/
 | R0014 | [m/1405](https://www.ww1ciphers.com/m/1405) | catalogue 6316 | Read elsewhere, in part. |
 | R0015 | [m/1613](https://www.ww1ciphers.com/m/1613) | catalogue 7006 | Read elsewhere. |
 | R0016 | [m/1742](https://www.ww1ciphers.com/m/1742) | catalogue 6495 | Read elsewhere. |
-| R0017 | [m/2057](https://www.ww1ciphers.com/m/2057) | catalogue 7081 | Read elsewhere. |
+| R0017 | [m/2057](https://www.ww1ciphers.com/m/2057) | catalogue 7081 | Only a line or a few letters are read, stays open. |
 | R0018 | [m/2058](https://www.ww1ciphers.com/m/2058) | catalogue 7076 | Under half read, stays open. |
 | R0019 | [m/2285](https://www.ww1ciphers.com/m/2285) | catalogue 6844 | Read elsewhere. |
 | R0020 | [m/2289](https://www.ww1ciphers.com/m/2289) | catalogue 6846 | Read elsewhere. |
@@ -47,7 +47,7 @@ George Lasry's requests of 2 January 2027 (research/ww1ciphers_lasry_2027-01-02/
 | R0034 | [m/9724](https://www.ww1ciphers.com/m/9724) | catalogue 9039 | Under half read, stays open. |
 | R0035 | [m/9929](https://www.ww1ciphers.com/m/9929) | catalogue 8525 | Read elsewhere. |
 | R0036 | [m/9934](https://www.ww1ciphers.com/m/9934) | catalogue 12069 | Read elsewhere, in part. |
-| R0037 | [m/10879](https://www.ww1ciphers.com/m/10879) | catalogue 10792 | Read elsewhere. |
+| R0037 | [m/10879](https://www.ww1ciphers.com/m/10879) | catalogue 10792 | Values for all groups, but the text does not form sentences, stays open. |
 | R0038 | [m/11254](https://www.ww1ciphers.com/m/11254) | catalogue 12351 | Read elsewhere. |
 | R0039 | [m/15012](https://www.ww1ciphers.com/m/15012) | catalogue 6279 | Under half read, stays open. |
 | R0040 | [m/15021](https://www.ww1ciphers.com/m/15021) | catalogue 9500 | Status and link, held by a target of ours. |
@@ -77,9 +77,9 @@ George Lasry's requests of 2 January 2027 (research/ww1ciphers_lasry_2027-01-02/
 | R0064 | [m/15501](https://www.ww1ciphers.com/m/15501) | catalogue 9081 | Read elsewhere. |
 | R0065 | [m/15517](https://www.ww1ciphers.com/m/15517) | catalogue 12234 | Read elsewhere, in part. |
 | R0066 | [m/15544](https://www.ww1ciphers.com/m/15544) | catalogue 6280 | Under half read, stays open. |
-| R0067 | [m/15558](https://www.ww1ciphers.com/m/15558) | catalogue 9583 | Read elsewhere, in part. |
-| R0068 | [m/15559](https://www.ww1ciphers.com/m/15559) | catalogue 9584 | Read elsewhere, in part. |
-| R0069 | [m/15562](https://www.ww1ciphers.com/m/15562) | catalogue 9587 | Read elsewhere, in part. |
+| R0067 | [m/15558](https://www.ww1ciphers.com/m/15558) | catalogue 9583 | Only a line or a few letters are read, stays open. |
+| R0068 | [m/15559](https://www.ww1ciphers.com/m/15559) | catalogue 9584 | Only a line or a few letters are read, stays open. |
+| R0069 | [m/15562](https://www.ww1ciphers.com/m/15562) | catalogue 9587 | Only a line or a few letters are read, stays open. |
 | R0070 | [m/15582](https://www.ww1ciphers.com/m/15582) | catalogue 9596 | Read elsewhere. |
 | R0071 | [m/15592](https://www.ww1ciphers.com/m/15592) | catalogue 11248 | Read elsewhere. |
 | R0072 | [m/15603](https://www.ww1ciphers.com/m/15603) | catalogue 9068 | Read elsewhere. |
@@ -88,7 +88,7 @@ George Lasry's requests of 2 January 2027 (research/ww1ciphers_lasry_2027-01-02/
 | R0075 | [m/15608](https://www.ww1ciphers.com/m/15608) | catalogue 9074 | Read elsewhere, in part. |
 | R0076 | [m/15611](https://www.ww1ciphers.com/m/15611) | catalogue 9104 | Read elsewhere, in part. |
 | R0077 | [m/15614](https://www.ww1ciphers.com/m/15614) | catalogue 9107 | Read elsewhere. |
-| R0078 | [m/15617](https://www.ww1ciphers.com/m/15617) | catalogue 6545 | Under half read, stays open. |
+| R0078 | [m/15617](https://www.ww1ciphers.com/m/15617) | catalogue 6545 | Read elsewhere. |
 | R0079 | [m/15618](https://www.ww1ciphers.com/m/15618) | catalogue 6625 | Read elsewhere. |
 | R0080 | [m/15619](https://www.ww1ciphers.com/m/15619) | catalogue 6626 | Read elsewhere. |
 | R0081 | [m/15621](https://www.ww1ciphers.com/m/15621) | catalogue 6670 | Status and link, held by a target of ours. |
@@ -123,7 +123,7 @@ George Lasry's requests of 2 January 2027 (research/ww1ciphers_lasry_2027-01-02/
 | R0110 | [m/15321](https://www.ww1ciphers.com/m/15321) | chicherin1920no360, 6908 | 46% of the words of his text stand without brackets. Our own key on our own transcription gives 45% letter for letter. State kept: too many brackets in his own text to follow it. |
 | R0111 | [m/15546](https://www.ww1ciphers.com/m/15546) | chicherin1920no378, 9490 | 97% of the words of his text stand without brackets. Our own key on our own transcription gives 49% letter for letter. State kept: no more sure words than ours. |
 | R0112 | [m/15029](https://www.ww1ciphers.com/m/15029) | chicherin1920no577, caw-653-4-p12-13-cat10634 | 18% of the words of his text stand without brackets. Our own key on our own transcription gives 18% letter for letter. State kept. |
-| R0113 | [m/2750](https://www.ww1ciphers.com/m/2750) | chicherin1920no6953, 6911 | State raised from "decoded, not read" to "read in part": our own key gives 16 of the 35 words letter for letter ([ww1ciphers_6911.md](ww1ciphers_6911.md)). |
+| R0113 | [m/2750](https://www.ww1ciphers.com/m/2750) | chicherin1920no6953, 6911 | 80% of the words of his text stand without brackets. Our own key on our own transcription gives 46% letter for letter. State kept: the words that stand do not build followable sentences. |
 | R0114 | [m/2753](https://www.ww1ciphers.com/m/2753) | chicherin1920no6993, 6701 | 58% of the words of his text stand without brackets. Our own key on our own transcription gives 56% letter for letter. State kept: no more sure words than ours. |
 | R0115 | [m/15307](https://www.ww1ciphers.com/m/15307) | chicherin1920no7276, 6889 | 35% of the words of his text stand without brackets. Our own key on our own transcription gives 30% letter for letter. State kept. |
 | R0116 | [m/15306](https://www.ww1ciphers.com/m/15306) | chicherin1920no7422, 6887 | 50% of the words of his text stand without brackets. Our own key on our own transcription gives 31% letter for letter. State kept. |
@@ -188,9 +188,9 @@ George Lasry's requests of 2 January 2027 (research/ww1ciphers_lasry_2027-01-02/
 | R0175 | [m/2747](https://www.ww1ciphers.com/m/2747) | karakhan1920no8550, 6862 | State raised from "decoded, not read" to "read in part": our own key gives 27 of the 43 words letter for letter ([ww1ciphers_6862.md](ww1ciphers_6862.md)). |
 | R0176 | [m/15225](https://www.ww1ciphers.com/m/15225) | karmen1922, 329 | 87% of the words of his text stand without brackets. Our own key on our own transcription gives 57% letter for letter. State kept: no higher state by our count. |
 | R0177 | [m/15211](https://www.ww1ciphers.com/m/15211) | kaspij1920, 8530-14 | State raised from "decoded, not read" to "read in part": our own key gives 19 of the 35 words letter for letter ([ww1ciphers_8530-14.md](ww1ciphers_8530-14.md)). |
-| R0178 | [m/15212](https://www.ww1ciphers.com/m/15212) | kaspij1920, 8533-14 | Our own key on our own transcription gives 62% of his words letter for letter. State kept: the folder keeps this copy outside its count, because a translation of the time exists. |
+| R0178 | [m/15212](https://www.ww1ciphers.com/m/15212) | kaspij1920, 8533-14 | 76% of the words of his text stand without brackets. Our own key on our own transcription gives 62% letter for letter. State kept: the folder keeps this copy outside its count, because a translation of the time exists. |
 | R0179 | [m/15229](https://www.ww1ciphers.com/m/15229) | kaspij1920, 9559 | 56% of the words of his text stand without brackets. Our own key on our own transcription gives 44% letter for letter. State kept: too many brackets in his own text to follow it. |
-| R0180 | [m/15411](https://www.ww1ciphers.com/m/15411) | kaspij1920, 9546 | State raised from "read in part" to "read": our own key gives 9 of the 11 words letter for letter ([ww1ciphers_9546.md](ww1ciphers_9546.md)). |
+| R0180 | [m/15411](https://www.ww1ciphers.com/m/15411) | kaspij1920, 9546 | 91% of the words of his text stand without brackets. Our own key on our own transcription gives 82% letter for letter. State kept: two figures that our own reading marks as doubtful are not counted here; with them it is 9 of 13. |
 | R0181 | [m/15686](https://www.ww1ciphers.com/m/15686) | kaspij1920, 9562 | State raised from "decoded, not read" to "read in part": our own key gives 13 of the 25 words letter for letter ([ww1ciphers_9562.md](ww1ciphers_9562.md)). |
 | R0182 | [m/16443](https://www.ww1ciphers.com/m/16443) | kaspij1920, 9579 | 55% of the words of his text stand without brackets. Our own key on our own transcription gives 45% letter for letter. State kept: no more sure words than ours. |
 | R0183 | [m/15220](https://www.ww1ciphers.com/m/15220) | kaspij1920no1066, cat11287 | State raised from "decoded, not read" to "read in part": our own key gives 14 of the 19 words letter for letter ([ww1ciphers_cat11287.md](ww1ciphers_cat11287.md)). |
@@ -202,7 +202,7 @@ George Lasry's requests of 2 January 2027 (research/ww1ciphers_lasry_2027-01-02/
 | R0189 | [m/15222](https://www.ww1ciphers.com/m/15222) | kaspij1920no99, cat11288 | 50% of the words of his text stand without brackets. Our own key on our own transcription gives 50% letter for letter. State kept: too many brackets in his own text to follow it. |
 | R0190 | [m/15219](https://www.ww1ciphers.com/m/15219) | kaspij1921, 8541 | 62% of the words of his text stand without brackets. Our own key on our own transcription gives 62% letter for letter. State kept: no higher state by our count. |
 | R0191 | [m/15687](https://www.ww1ciphers.com/m/15687) | kaspij1921no20, 9564 | 57% of the words of his text stand without brackets. Our own key on our own transcription gives 29% letter for letter. State kept. |
-| R0192 | [m/15215](https://www.ww1ciphers.com/m/15215) | kaspij1921no4op, cat9547 | State raised from "decoded, not read" to "read in part": our own key gives 11 of the 23 words letter for letter ([ww1ciphers_cat9547.md](ww1ciphers_cat9547.md)). |
+| R0192 | [m/15215](https://www.ww1ciphers.com/m/15215) | kaspij1921no4op, cat9547 | 87% of the words of his text stand without brackets. Our own key on our own transcription gives 48% letter for letter. State kept: the words that stand do not build followable sentences; nearly every verb is in brackets. |
 | R0193 | [m/15581](https://www.ww1ciphers.com/m/15581) | kharkov1921, 10644 | 59% of the words of his text stand without brackets. Our own key on our own transcription gives 3% letter for letter. State kept. |
 | R0194 | [m/15210](https://www.ww1ciphers.com/m/15210) | kiwer1921, 305 | 88% of the words of his text stand without brackets. Our own key on our own transcription gives 40% letter for letter. State kept: the document has no text of its own in our profile. |
 | R0195 | [m/15209](https://www.ww1ciphers.com/m/15209) | klub1920no158, cat8527 | 57% of the words of his text stand without brackets. Our own key on our own transcription gives 56% letter for letter. State kept: no higher state by our count. |
@@ -395,23 +395,23 @@ George Lasry's requests of 2 January 2027 (research/ww1ciphers_lasry_2027-01-02/
 | R0377 | [m/2259](https://www.ww1ciphers.com/m/2259) | kodst1920c, m2259 | New document, decoded, not read: 40 of 68 words stand. |
 | R0378 | [m/2263](https://www.ww1ciphers.com/m/2263) | kodst1920c, m2263 | New document, read in part: 74 of 100 words stand. |
 | R0379 | [m/2268](https://www.ww1ciphers.com/m/2268) | kodst1920c, m2268 | New document, read: 50 of 66 words stand. |
-| R0380 | [m/2273](https://www.ww1ciphers.com/m/2273) | kodst1920c, m2273 | New document, read in part: 45 of 83 words stand. |
+| R0380 | [m/2273](https://www.ww1ciphers.com/m/2273) | kodst1920c, m2273 | New document, decoded, not read: 45 of 83 words stand. |
 | R0381 | [m/2278](https://www.ww1ciphers.com/m/2278) | kodst1920c, m2278 | New document, read in part: 57 of 84 words stand. |
 | R0382 | [m/2284](https://www.ww1ciphers.com/m/2284) | kodst1920c, m2284 | New document, read in part: 27 of 39 words stand. |
 | R0383 | [m/7443](https://www.ww1ciphers.com/m/7443) | lima1909 | Not held here before. His reading, copied; it is not replayed here, not a document of profile.json and not in our counts. |
 | R0384 | [m/7444](https://www.ww1ciphers.com/m/7444) | lima1909 | Not held here before. His reading, copied; it is not replayed here, not a document of profile.json and not in our counts. |
 | R0385 | [m/6756](https://www.ww1ciphers.com/m/6756) | slatercanada1900, m6756 | New document, read: 12 of 14 words stand. |
 | R0386 | [m/6757](https://www.ww1ciphers.com/m/6757) | slatercanada1900, m6757 | New document, read: 263 of 300 words stand. |
-| R0387 | [m/6761](https://www.ww1ciphers.com/m/6761) | slatercanada1900, m6761 | New document, read in part: 22 of 36 words stand. |
+| R0387 | [m/6761](https://www.ww1ciphers.com/m/6761) | slatercanada1900, m6761 | New document, decoded, not read: 22 of 36 words stand. |
 | R0388 | [m/6763](https://www.ww1ciphers.com/m/6763) | slatercanada1900, m6763 | New document, read in part: 8 of 11 words stand. |
 | R0389 | [m/6765](https://www.ww1ciphers.com/m/6765) | slatercanada1900, m6765 | New document, read in part: 15 of 23 words stand. |
-| R0390 | [m/6766](https://www.ww1ciphers.com/m/6766) | slatercanada1900, m6766 | New document, read in part: 19 of 27 words stand. |
+| R0390 | [m/6766](https://www.ww1ciphers.com/m/6766) | slatercanada1900, m6766 | New document, decoded, not read: 19 of 27 words stand. |
 | R0391 | [m/6768](https://www.ww1ciphers.com/m/6768) | slatercanada1900, m6768 | New document, read: 15 of 19 words stand. |
 | R0392 | [m/6769](https://www.ww1ciphers.com/m/6769) | slatercanada1900, m6769 | New document, read: 22 of 24 words stand. |
 | R0393 | [m/6772](https://www.ww1ciphers.com/m/6772) | slatercanada1900, m6772 | New document, read: 8 of 8 words stand. |
 | R0394 | [m/6773](https://www.ww1ciphers.com/m/6773) | slatercanada1900, m6773 | New document, read: 16 of 16 words stand. |
 | R0395 | [m/6776](https://www.ww1ciphers.com/m/6776) | slatercanada1900, m6776 | New document, read: 117 of 136 words stand. |
-| R0396 | [m/6778](https://www.ww1ciphers.com/m/6778) | slatercanada1900, m6778 | New document, read in part: 14 of 28 words stand. |
+| R0396 | [m/6778](https://www.ww1ciphers.com/m/6778) | slatercanada1900, m6778 | New document, decoded, not read: 14 of 28 words stand. |
 | R0397 | [m/6779](https://www.ww1ciphers.com/m/6779) | slatercanada1900, m6779 | New document, read: 24 of 30 words stand. |
 | R0398 | [m/6784](https://www.ww1ciphers.com/m/6784) | slatercanada1900, m6784 | New document, read: 15 of 17 words stand. |
 | R0399 | [m/6785](https://www.ww1ciphers.com/m/6785) | slatercanada1900, m6785 | New document, read: 14 of 17 words stand. |
@@ -428,7 +428,7 @@ George Lasry's requests of 2 January 2027 (research/ww1ciphers_lasry_2027-01-02/
 | R0410 | [m/6808](https://www.ww1ciphers.com/m/6808) | slatercanada1900, m6808 | New document, read: 98 of 107 words stand. |
 | R0411 | [m/6809](https://www.ww1ciphers.com/m/6809) | slatercanada1900, m6809 | New document, read: 60 of 68 words stand. |
 | R0412 | [m/6810](https://www.ww1ciphers.com/m/6810) | slatercanada1900, m6810 | New document, read in part: 44 of 62 words stand. |
-| R0413 | [m/6812](https://www.ww1ciphers.com/m/6812) | slatercanada1900, m6812 | New document, read in part: 8 of 11 words stand. |
+| R0413 | [m/6812](https://www.ww1ciphers.com/m/6812) | slatercanada1900, m6812 | New document, decoded, not read: 8 of 11 words stand. |
 | R0414 | [m/6813](https://www.ww1ciphers.com/m/6813) | slatercanada1900, m6813 | New document, read: 77 of 97 words stand. |
 | R0415 | [m/6814](https://www.ww1ciphers.com/m/6814) | slatercanada1900, m6814 | New document, read: 24 of 25 words stand. |
 | R0416 | [m/6816](https://www.ww1ciphers.com/m/6816) | slatercanada1900, m6816 | New document, read: 12 of 16 words stand. |
@@ -462,7 +462,7 @@ George Lasry's requests of 2 January 2027 (research/ww1ciphers_lasry_2027-01-02/
 | R0444 | [m/6882](https://www.ww1ciphers.com/m/6882) | slatercanada1900, m6882 | New document, read in part: 7 of 10 words stand. |
 | R0445 | [m/6886](https://www.ww1ciphers.com/m/6886) | slatercanada1900, m6886 | New document, read: 16 of 18 words stand. |
 | R0446 | [m/6890](https://www.ww1ciphers.com/m/6890) | slatercanada1900, m6890 | New document, read: 12 of 14 words stand. |
-| R0447 | [m/6894](https://www.ww1ciphers.com/m/6894) | slatercanada1900, m6894 | New document, read in part: 14 of 22 words stand. |
+| R0447 | [m/6894](https://www.ww1ciphers.com/m/6894) | slatercanada1900, m6894 | New document, decoded, not read: 14 of 22 words stand. |
 | R0448 | [m/6895](https://www.ww1ciphers.com/m/6895) | slatercanada1900, m6895 | New document, read: 56 of 67 words stand. |
 | R0449 | [m/6898](https://www.ww1ciphers.com/m/6898) | slatercanada1900, m6898 | New document, read: 99 of 119 words stand. |
 | R0450 | [m/6900](https://www.ww1ciphers.com/m/6900) | slatercanada1900, m6900 | New document, read: 42 of 48 words stand. |
@@ -483,25 +483,25 @@ George Lasry's requests of 2 January 2027 (research/ww1ciphers_lasry_2027-01-02/
 | R0465 | [m/6931](https://www.ww1ciphers.com/m/6931) | slatercanada1900, m6931 | New document, read: 40 of 46 words stand. |
 | R0466 | [m/6933](https://www.ww1ciphers.com/m/6933) | slatercanada1900, m6933 | New document, read: 4 of 4 words stand. |
 | R0467 | [m/6934](https://www.ww1ciphers.com/m/6934) | slatercanada1900, m6934 | New document, read: 4 of 4 words stand. |
-| R0468 | [m/6935](https://www.ww1ciphers.com/m/6935) | slatercanada1900, m6935 | New document, read in part: 5 of 12 words stand. |
-| R0469 | [m/6936](https://www.ww1ciphers.com/m/6936) | slatercanada1900, m6936 | New document, read: 31 of 37 words stand. |
-| R0470 | [m/6937](https://www.ww1ciphers.com/m/6937) | slatercanada1900, m6937 | New document, decoded, not read: 10 of 20 words stand. |
+| R0468 | [m/6935](https://www.ww1ciphers.com/m/6935) | slatercanada1900, m6935 | New document, read in part: 5 of 8 words stand. |
+| R0469 | [m/6936](https://www.ww1ciphers.com/m/6936) | slatercanada1900, m6936 | New document, read: 31 of 33 words stand. |
+| R0470 | [m/6937](https://www.ww1ciphers.com/m/6937) | slatercanada1900, m6937 | New document, read in part: 10 of 20 words stand. |
 | R0471 | [m/6938](https://www.ww1ciphers.com/m/6938) | slatercanada1900, m6938 | New document, read: 29 of 32 words stand. |
 | R0472 | [m/6939](https://www.ww1ciphers.com/m/6939) | slatercanada1900, m6939 | New document, read: 45 of 49 words stand. |
 | R0473 | [m/6941](https://www.ww1ciphers.com/m/6941) | slatercanada1900, m6941 | New document, read: 6 of 6 words stand. |
-| R0474 | [m/6943](https://www.ww1ciphers.com/m/6943) | slatercanada1900, m6943 | New document, read in part: 11 of 17 words stand. |
-| R0475 | [m/6944](https://www.ww1ciphers.com/m/6944) | slatercanada1900, m6944 | New document, read in part: 75 of 111 words stand. |
-| R0476 | [m/6946](https://www.ww1ciphers.com/m/6946) | slatercanada1900, m6946 | New document, decoded, not read: 5 of 11 words stand. |
+| R0474 | [m/6943](https://www.ww1ciphers.com/m/6943) | slatercanada1900, m6943 | New document, decoded, not read: 11 of 17 words stand. |
+| R0475 | [m/6944](https://www.ww1ciphers.com/m/6944) | slatercanada1900, m6944 | New document, decoded, not read: 75 of 111 words stand. |
+| R0476 | [m/6946](https://www.ww1ciphers.com/m/6946) | slatercanada1900, m6946 | New document, read in part: 5 of 11 words stand. |
 | R0477 | [m/6948](https://www.ww1ciphers.com/m/6948) | slatercanada1900, m6948 | New document, read: 18 of 19 words stand. |
 | R0478 | [m/6949](https://www.ww1ciphers.com/m/6949) | slatercanada1900, m6949 | New document, read: 13 of 16 words stand. |
 | R0479 | [m/6951](https://www.ww1ciphers.com/m/6951) | slatercanada1900, m6951 | New document, read: 15 of 15 words stand. |
 | R0480 | [m/6952](https://www.ww1ciphers.com/m/6952) | slatercanada1900, m6952 | New document, read: 36 of 48 words stand. |
-| R0481 | [m/6955](https://www.ww1ciphers.com/m/6955) | slatercanada1900, m6955 | New document, read in part: 13 of 21 words stand. |
+| R0481 | [m/6955](https://www.ww1ciphers.com/m/6955) | slatercanada1900, m6955 | New document, decoded, not read: 13 of 21 words stand. |
 | R0482 | [m/6956](https://www.ww1ciphers.com/m/6956) | slatercanada1900, m6956 | New document, read: 103 of 120 words stand. |
 | R0483 | [m/6957](https://www.ww1ciphers.com/m/6957) | slatercanada1900, m6957 | New document, read in part: 20 of 30 words stand. |
 | R0484 | [m/6959](https://www.ww1ciphers.com/m/6959) | slatercanada1900, m6959 | New document, read: 12 of 13 words stand. |
 | R0485 | [m/6960](https://www.ww1ciphers.com/m/6960) | slatercanada1900, m6960 | New document, read: 6 of 8 words stand. |
-| R0486 | [m/6961](https://www.ww1ciphers.com/m/6961) | slatercanada1900, m6961 | New document, read in part: 22 of 37 words stand. |
+| R0486 | [m/6961](https://www.ww1ciphers.com/m/6961) | slatercanada1900, m6961 | New document, read: 20 of 24 words stand. |
 | R0487 | [m/6963](https://www.ww1ciphers.com/m/6963) | slatercanada1900, m6963 | New document, read: 12 of 15 words stand. |
 | R0488 | [m/6973](https://www.ww1ciphers.com/m/6973) | slatercanada1900, m6973 | New document, read: 9 of 9 words stand. |
 
@@ -513,7 +513,7 @@ George Lasry's requests of 2 January 2027 (research/ww1ciphers_lasry_2027-01-02/
 | R0490 | [m/15554](https://www.ww1ciphers.com/m/15554) | catalogue 10620 | Corrected. |
 | R0491 | [m/15584](https://www.ww1ciphers.com/m/15584) | catalogue 6915 | Corrected. |
 | R0492 | [m/7383](https://www.ww1ciphers.com/m/7383) | colonias1916, 11685 | Date corrected. |
-| R0493 | [m/2975](https://www.ww1ciphers.com/m/2975) | moroz1922, 12174 | Date corrected. |
+| R0493 | [m/2975](https://www.ww1ciphers.com/m/2975) | moroz1922, 12174 | Sending date 17 February added. 15 February stays as the date of the text, as in our catalogue entry; the scan was not looked at again. |
 | R0494 | [m/15949](https://www.ww1ciphers.com/m/15949) | servin1923/diaz_letters_1921_1922, DCXXI.7.697.1 | Date corrected. |
 
 ## E. Groups

@@ -1,6 +1,6 @@
 # A. P. Collier to C. A. Young, M.P.P., Winnipeg, Man., 22 January 1902
 
-Turriff gone [west] to attend to F O L E Y [Foley]. [See] him. Smith's cypher. A. P. Collier.
+Turriff gone [west] to attend to [F O L E Y] [Foley]. [See] him. Smith's cypher. A. P. Collier.
 
 ## Source
 

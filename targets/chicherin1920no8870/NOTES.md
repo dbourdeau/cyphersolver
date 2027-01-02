@@ -2,7 +2,7 @@
 
 Status: in progress
 
-The Warsaw intercept preserves **984 letters in 197 written groups**. A provisional 33-column order yields an editorial reading in which Chicherin discusses the press report of Kopp’s interview with Pinsker, requests a public refutation, turns to cipher personnel and asks about French naval activity. The profile records the text as `decoded, not read`. [Article](WRITEUP.md) · [Literal output](decryption.txt) · [Russian reading](reading-ru.md) · [English translation](translation.md)
+The Warsaw intercept preserves **984 letters in 197 written groups**. A provisional 33-column order yields an editorial reading in which Chicherin discusses the press report of Kopp’s interview with Pinsker, requests a public refutation, turns to cipher personnel and asks about French naval activity. The profile records the text as `decoded, not read` (read in part since 2 January 2027, with the fuller text in `ww1ciphers_6699.md`). [Article](WRITEUP.md) · [Literal output](decryption.txt) · [Russian reading](reading-ru.md) · [English translation](translation.md)
 
 ## Witness and transcription doubts
 

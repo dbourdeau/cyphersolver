@@ -1,6 +1,6 @@
 # White, Acting Prime Minister, Ottawa, to Perley, Dominion, London, 13 November 1918
 
-Kindly advise Hughes, Australia House, that his cable tenth received an [lieize] Borden's departure stop Suggest he supply copy direct on arrival as text would appear to be obscure in certain particular. WHITE. Acting Prime Minister.
+Kindly advise Hughes, Australia House, that his cable tenth received […] an [lieize] Borden's departure stop Suggest he supply copy direct on arrival as text would appear to be obscure in certain particular. WHITE. Acting Prime Minister.
 
 ## Source
 

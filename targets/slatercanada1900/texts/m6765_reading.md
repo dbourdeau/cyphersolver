@@ -1,6 +1,6 @@
 # Anderson to Sifton, Ottawa, 26 June 1903
 
-Understand [Antartic] [Fid] suggested [you] should [see] [Ant[…]ntagion] [Aluminium] personally about extension. Can [you] [Abunder] this or should matter be pursued through diplomacy. Anderson
+Understand [Antartic] [Fid] suggested [you] should [see] [Ant[…] […]ntagion] [Aluminium] personally about extension. Can [you] [Abunder] this or should matter be pursued through diplomacy. Anderson
 
 ## Source
 

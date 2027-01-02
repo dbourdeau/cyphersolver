@@ -1,6 +1,6 @@
 # Borden, London, to Blount, Prime Minister’s Office, Ottawa, 30 April 1917
 
-For [zornwaist] please cable total forces sent [overseas] up to fifteenth May according to present arrangements stop how is recruiting of home defence forces progressing. Borden.
+ […]For [zornwaist] please cable total forces sent [overseas] up to fifteenth May according to present arrangements stop how is recruiting of home defence forces progressing. Borden.
 
 ## Source
 

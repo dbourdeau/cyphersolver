@@ -1,6 +1,6 @@
 # Yates, Ottawa, to Borden, Astoria Hotel, Paris, 21 January 1919
 
-For Buskard. Paris telegrams coming by [Zimwag] in worse shapped than those from [London] by [Zimwail] any good reason for change. YATES.
+For Buskard. Paris telegrams coming by [Zimwag] in worse shapped than those from [London] […] by [Zimwail] any good reason for change. YATES.
 
 ## Source
 

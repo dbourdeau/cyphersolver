@@ -5,7 +5,7 @@
   "documents": [
     {
       "id": "6911",
-      "read": "read in part",
+      "read": "not read",
       "shelfmark": "Central Military Archive of the Military Historical Bureau, Warsaw, Division II, I.301.8.660 part 6, folio 825, PDF p. 125, and part 7, folio 906, PDF p. 66 lower",
       "date": "26 October 1920",
       "year": 1920,
@@ -128,7 +128,7 @@
     }
   ],
   "outcome": {
-    "class": "read in part",
+    "class": "not read",
     "key": "partial",
     "method": "key recovered from ciphertext-only",
     "method_basis": "A provisional order was fitted on two different 249-position reductions. Both underlying copies, the full-length failures, the different orders and the fixed-rank same-message comparison remain available.",
@@ -206,32 +206,11 @@
           "typescript.txt"
         ],
         "decryption": "decryption.txt",
-        "state": "read in part",
+        "state": "decoded, not read",
         "language": "ru",
-        "note": "The file is the literal projection of the handwritten ROCEI omission. The English sense and both frozen segmentations appear as annotated evidence.",
-        "reading": [
-          "ww1ciphers_6911.md"
-        ],
-        "translation": [
-          "ww1ciphers_6911_en.md"
-        ],
-        "cipher_words": 35,
-        "holes": 19,
-        "read_share": 0.457,
-        "reading_review": {
-          "grade": "B",
-          "by": "PR review of #6203 (AI agent, for the maintainers); not a person",
-          "reader_kind": "model",
-          "independent": false,
-          "date": "2027-01-02",
-          "note": "Connected sentences, broken at the bracketed words, which are holes, not readings."
-        }
+        "note": "The file is the literal projection of the handwritten ROCEI omission. The English sense and both frozen segmentations appear as annotated evidence."
       }
     ],
-    "provenance": "contributed",
-    "fraction_read": 0.457,
-    "fraction_read_unit": "words",
-    "fraction_read_method": "measured",
-    "fraction_read_source": "16 of 35 words of ww1ciphers_6911.md stand without brackets (George Lasry's requests of 2 January 2027 (research/ww1ciphers_lasry_2027-01-02/requests.md))."
+    "provenance": "contributed"
   }
 }

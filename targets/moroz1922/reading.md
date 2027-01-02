@@ -6,7 +6,7 @@ Modern spelling. [ ]: letters corrected or supplied, and doubtful words. The let
 
 Есть в моём распоряжении два моторно-парусных судна, могущих заходить во все закордонные порты ⟨gromowoj⟩ Черн. моря ⟨точка⟩ Если есть люди к переправе и поручения, сообщите. За[д]ержу отход.
 
-## No. 300, 17 February 1922, Moroz to Kharkiv (3 of 10 words exact)
+## No. 300, 15 February 1922, Moroz to Kharkiv (3 of 10 words exact)
 
 Сего [ч]исла [тщ В. Зевров] п[е]р[еп]рав[л]ен [ч]ере[з] Синоп в Ко[нст]ант[и]нополь.
 

@@ -5,7 +5,7 @@
   "documents": [
     {
       "id": "cat9547",
-      "read": "read in part",
+      "read": "not read",
       "shelfmark": "Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), I.301.8.665 part 2, PDF p. 90",
       "date": "1921-01-04",
       "year": 1921,
@@ -125,7 +125,7 @@
     "last_date": "2026-12-23"
   },
   "outcome": {
-    "class": "read in part",
+    "class": "not read",
     "key": "partial",
     "key_file": [
       "key.tsv",
@@ -149,10 +149,10 @@
       "verdict": "pass",
       "notes": "Passed docs/_check_profile.py (valid, 0 unknown fields), docs/_replay.py --check (9/21 exact words = 42.9%, 0.0% unmarked, reproduces), docs/_check_reading.py, and two 5,000-trial controls in control.py (z = 8.67 / 5.23, 0/5000 exceedances)."
     },
-    "fraction_read": 0.478,
+    "fraction_read": 0.428571,
     "fraction_read_unit": "words",
     "fraction_read_method": "measured",
-    "fraction_read_source": "11 of 23 words of ww1ciphers_cat9547.md stand without brackets (George Lasry's requests of 2 January 2027 (research/ww1ciphers_lasry_2027-01-02/requests.md)).",
+    "fraction_read_source": "Measured by docs/_replay.py over reading.md against the 30-pair key.tsv (published 25-pair KASPIJ table plus 5 values added here): 9 of 21 cipher words exact (42.86%), 12 marked, 0 unread, 0 unmarked.",
     "texts": [
       {
         "doc": "cat9547",
@@ -161,28 +161,14 @@
           "transcription.txt"
         ],
         "decryption": "decryption.txt",
-        "reading": [
-          "ww1ciphers_cat9547.md",
-          "reading.md"
-        ],
-        "translation": [
-          "ww1ciphers_cat9547_en.md",
-          "translation.md"
-        ],
+        "reading": "reading.md",
+        "translation": "translation.md",
         "language": "Russian",
-        "state": "read in part",
-        "read_share": 0.478,
-        "cipher_words": 23,
+        "state": "decoded, not read",
+        "read_share": 0.428571,
+        "cipher_words": 21,
         "holes": 12,
-        "summary": "Report when you will submit the full report for the second half of December [1920] and on what date the new staffing tables took effect, and also send copies of the orders.",
-        "reading_review": {
-          "grade": "B",
-          "by": "PR review of #6203 (AI agent, for the maintainers); not a person",
-          "reader_kind": "model",
-          "independent": false,
-          "date": "2027-01-02",
-          "note": "Connected sentences, broken at the bracketed words, which are holes, not readings."
-        }
+        "summary": "Report when you will submit the full report for the second half of December [1920] and on what date the new staffing tables took effect, and also send copies of the orders."
       }
     ],
     "gaps": [

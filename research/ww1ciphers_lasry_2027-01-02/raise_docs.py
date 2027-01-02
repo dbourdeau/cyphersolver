@@ -9,6 +9,10 @@ KA.running = lambda rec: rec.get('german') or ''
 R = {x['no']: x for x in ME.R}; M = inp('matched.json'); V = inp('measure.json'); LV = {'read': 2, 'read in part': 1}
 ENV = {**os.environ, 'PYTHONUTF8': '1', 'PYTHONDONTWRITEBYTECODE': '1'}
 LOCK = threading.Lock()
+HOLDDOC = {('kaspij1920', '9546'): 'two figures that our own reading marks as doubtful are not counted here; with them it is 9 of 13',
+           ('kaspij1920', '8533-14'): 'the folder keeps this copy outside its count, because a translation of the time exists',
+           ('kaspij1921no4op', 'cat9547'): 'the words that stand do not build followable sentences; nearly every verb is in brackets',
+           ('chicherin1920no6953', '6911'): 'the words that stand do not build followable sentences'}
 def text(x):
     if x in ME.KOD: return KA.merged(x['record'], ME.kodstream(ME.G(x)))
     ours, _ = O.ourtext(M[x['no']]['folder'], M[x['no']]['doc']); ru = bool(re.search('[а-я]', x['record']['german']))
@@ -28,7 +32,7 @@ def folder(t, ks):
         e = next((y for y in p['outcome']['texts'] if doc in (y['doc'] if isinstance(y['doc'], list) else [y['doc']])), None)
         ow = (e.get('cipher_words') or 0) if e else 0; osure = ow - (e.get('holes') or 0) if e else 0
         why = None
-        if t in HOLD: why = HOLD[t]
+        if t in HOLD or (t, doc) in HOLDDOC: why = HOLD.get(t) or HOLDDOC[t, doc]
         elif not e or isinstance(e['doc'], list): why = 'the document has no text of its own in our profile'
         elif not st or LV[st] <= LV.get(e.get('state'), 0): why = 'no higher state by our count'
         elif ow and not .7 <= n / ow <= 1.3: why = 'his record covers another part of the document, or cuts it differently'

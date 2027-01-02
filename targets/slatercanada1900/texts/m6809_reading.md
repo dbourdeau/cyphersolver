@@ -1,6 +1,6 @@
 # Churchill, London, to Borden, Ottawa, 11 February 1914
 
-private secret personal all [is] well cabinet to [day] assented to acceleration of two ships as [proposed] in my last telegram to you this covers you for [another] [year] am grateful to you for your message which was most useful in a very severe discussion earnestly trust your health is [quite] restored and that we shall carry our joint naval policy into full effect [next] [year] am writing Churchill.
+private secret personal all is well cabinet to [day] assented to acceleration of two ships as [proposed] in my last telegram to you this covers you for [another] [year] am grateful to you for your message which was most useful in a very severe discussion earnestly trust your health [is] [quite] restored and that we shall carry our joint naval policy into full effect [next] [year] am writing Churchill.
 
 ## Source
 

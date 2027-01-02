@@ -40,4 +40,4 @@ His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with thei
 
 His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2027-01-02/measure27.py`.
 
-- [Chicherin, Moscow, to Kopp, Berlin, 26 October 1920](https://www.ww1ciphers.com/m/2750). State raised from "decoded, not read" to "read in part": our own key gives 16 of the 35 words letter for letter ([ww1ciphers_6911.md](ww1ciphers_6911.md)).
+- [Chicherin, Moscow, to Kopp, Berlin, 26 October 1920](https://www.ww1ciphers.com/m/2750). 80% of the words of his text stand without brackets. Our own key on our own transcription gives 46% letter for letter. State kept: the words that stand do not build followable sentences.

@@ -1,6 +1,6 @@
 # J. H. Ross to F. W. Newlands, Dawson, Y.T., 28 February 1902
 
-Arrange Congdon [and] Wilson to defray coming. Am satisfied can [get] things arranged in connection with Treadgold and all concessions. If I fail will wire before leaving Ottawa. Would be blunder to commenced at this time. J. H. Ross.
+Arrange Congdon and Wilson to defray coming. Am satisfied can [get] things arranged in connection with Treadgold [and] […] all concessions. If I fail will wire before leaving Ottawa. Would be blunder to commenced at this time. J. H. Ross.
 
 ## Source
 

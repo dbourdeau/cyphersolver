@@ -1,6 +1,6 @@
 # Clifford Sifton, Ottawa, to Sir Wilfrid Laurier, Halifax, 21 October 1901
 
-[Fears] expressed dunsmuir may resign and that lieutenant [governor] not [lathered] situation may be persuaded to [call] on [charts] [apogue] [gusped] dissolution result would be serious confusion. Believe considerable majority support bodwell who can [carry] on [government] without new election can you [communicate] with [governor]. No commitment to bodwell policy involved. Clifford Sifton
+[Fears] expressed dunsmuir may resign and that lieutenant [governor] not [lathered] situation may be persuaded to [call] on [charts] [apogue] [gusped] dissolution result would be serious confusion. Believe considerable majority support bodwell who can [carry] […] on [government] without new election can you [communicate] with [governor]. No commitment to bodwell policy involved. Clifford Sifton
 
 ## Source
 

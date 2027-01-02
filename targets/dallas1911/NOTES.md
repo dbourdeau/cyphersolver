@@ -214,3 +214,7 @@ printed passages and both leaves (500-px scan) with the transcription, by an AI 
 His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2027-01-02/measure27.py`.
 
 - [José Garibaldi, Madera, to Francisco I. Madero, Bustillos, 5 April 1911](https://www.ww1ciphers.com/m/15730). 95% of the words of his text stand without brackets. Our own key on our own transcription gives 48% letter for letter. State kept: no more sure words than ours.
+
+## Catalogue 7281 (2 January 2027)
+
+The letter of 15 December 1910 (catalogue 7281), listed above as decoded, not read, is recorded as read on The WWI Cipher Repository (https://www.ww1ciphers.com/m/7147) by Tarruck Wheeler, and independently by George Lasry, in December 2026 with the card of the "clave de Dallas"; minimumnz identified the letter (R0012). The catalogue entry is closed on that record. The reading itself was not in the list and was not checked here.

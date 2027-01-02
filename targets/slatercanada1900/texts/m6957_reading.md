@@ -1,6 +1,6 @@
 # Laurier, Paris, to Lelièvre, 4–5 September 1902
 
-Consperator [inserted above: market] Edwards sister Cam[…]on died lately. Am sailing Saturday by lalorraine [La Lorraine]. Edwards she would [not] travel alone [lackered] circumstance have published accordingly. [Fear] [fall] [friend] might [imprisoning] other cause for unexpected [rivaled] [reproval] Quellive boudreau Laurier
+Consperator [inserted above: market] Edwards sister Cam[…]on died lately. Am sailing Saturday by lalorraine [La Lorraine]. Edwards she would [not] […] travel alone [lackered] circumstance have published accordingly. [Fear] [fall] [friend] might [imprisoning] […] other cause for unexpected [rivaled] [reproval] Quellive boudreau Laurier
 
 ## Source
 

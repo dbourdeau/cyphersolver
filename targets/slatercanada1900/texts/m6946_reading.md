@@ -1,6 +1,6 @@
 # Sir Wilfrid Laurier to Hon. Wm. Templeman, 19 September 1900
 
-Smith must run for [Dominion Labour] man [attach] [wordly] [friend] [anxious] he does. Please communicate with Dr McKenzie and Mr Robbins. Wiring Sifton to give you number if you have any with him. Who has one with you here. Wilfrid Laurier.
+Smith must run for [Dominion Labour] […] […] man [attach] [wordly] [friend] [anxious] he [does. Please] communicate with Dr McKenzie and Mr Robbins. Wiring Sifton to give you number if you have any with him. Who has one with you here. Wilfrid Laurier.
 
 ## Source
 

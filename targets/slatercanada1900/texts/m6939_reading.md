@@ -1,6 +1,6 @@
 # Clifford Sifton to Sir Wilfrid Laurier, Ottawa, 17 April 1903
 
-A rumour reaches me that Scot is [likely] to succeed Mowat soon. I respectfully suggest that a western man should be appointed to vacancy when [it] occur. Sifton.
+A rumour reaches me that Scot is [likely] to succeed Mowat soon. I respectfully suggest that a western man should be appointed to vacancy when [it] occur […] […]. Sifton.
 
 ## Source
 

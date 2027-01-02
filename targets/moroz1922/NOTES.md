@@ -10,7 +10,7 @@ Polish intercepts, Central Military Archive, Warsaw (CAW-WBH), NDWP Division II,
 | No. | Date | From and to | Copies | Groups |
 |---|---|---|---|---:|
 | 283 | 12 February 1922 | Moroz, Sevastopol (REG), to the intelligence directorate, Kharkiv (HRK) | part 2 [p. 21](https://web.archive.org/web/20200704052004id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_665_2.pdf#page=21), [p. 22](https://web.archive.org/web/20200704052004id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_665_2.pdf#page=22); part 3 [p. 77](https://web.archive.org/web/20200703170113id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_665_3.pdf#page=77) | 50 |
-| 300 (cat. 12174) | 17 February 1922 | the same | part 3 [p. 74](https://web.archive.org/web/20200703170113id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_665_3.pdf#page=74), [p. 75](https://web.archive.org/web/20200703170113id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_665_3.pdf#page=75), [p. 76](https://web.archive.org/web/20200703170113id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_665_3.pdf#page=76); part 2 [p. 23](https://web.archive.org/web/20200704052004id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_665_2.pdf#page=23), [p. 24](https://web.archive.org/web/20200704052004id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_665_2.pdf#page=24), [p. 25](https://web.archive.org/web/20200704052004id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_665_2.pdf#page=25) | 20 |
+| 300 (cat. 12174) | 15 February 1922 | the same | part 3 [p. 74](https://web.archive.org/web/20200703170113id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_665_3.pdf#page=74), [p. 75](https://web.archive.org/web/20200703170113id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_665_3.pdf#page=75), [p. 76](https://web.archive.org/web/20200703170113id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_665_3.pdf#page=76); part 2 [p. 23](https://web.archive.org/web/20200704052004id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_665_2.pdf#page=23), [p. 24](https://web.archive.org/web/20200704052004id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_665_2.pdf#page=24), [p. 25](https://web.archive.org/web/20200704052004id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_665_2.pdf#page=25) | 20 |
 | 227 (cat. 12175) | 18 January 1922 | Guskov, commissar of the communications service (FIV), to Novorossiysk, for Moroz (FIK) | part 3 [p. 78](https://web.archive.org/web/20200703170113id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_665_3.pdf#page=78) | 38 |
 
 [Transcription](transcription.txt) · [key](key.tsv) · [output](decryption.txt) · [words](reading.txt) · [reading](reading.md) · [English](translation.md)
@@ -71,6 +71,6 @@ His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with thei
 
 - [Station reg to Kharkov, 17 February 1922](https://www.ww1ciphers.com/m/2975). 60% of the words of his text stand without brackets. Our own key on our own transcription gives 60% letter for letter. State kept: the document has no text of its own in our profile.
 
-## Date corrected (2 January 2027)
+## Date of no. 300 (2 January 2027)
 
-12174 is dated 17 February 1922, not "15 February 1922": the header reads "17/2 1525" (sent 17 February, 15.25) (George Lasry, R0493; not compared with the scan here).
+George Lasry (R0493) asks for 17 February 1922: the heading reads "17/2 1525", sent 17 February at 15.25. The catalogue entry (12174) has the text dated Sevastopol 15 February and sent on 17-18 February. Both are given now; the scan was not looked at again.

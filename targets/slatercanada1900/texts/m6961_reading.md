@@ -1,6 +1,6 @@
 # Wilfrid Laurier to Hon. C. Fitzpatrick, Quebec, 12 October 1904
 
-Great pressure brought contest nicolet which we can win without doubt. [Attaché] you have no candidate in D O R C H E S T E R why not pair [torrent] Send answer to Guelph. Latter with L E V I S. Wilfrid Laurier.
+Great pressure brought contest nicolet which we can win without doubt. [Attaché] you have no candidate in [D O R C H E S T E R] why not pair [torrent] Send answer to Guelph. Latter with [L E V I S]. Wilfrid Laurier.
 
 ## Source
 

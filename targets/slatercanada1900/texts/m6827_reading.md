@@ -1,6 +1,6 @@
 # Borden, London, to Acting Prime Minister, Ottawa, 2 March 1917
 
-Secret Owing to delay in arrival of South [African], Indian and Australian representatives War Conference which [met] for first time to day [considers] it imperative that deliberations should continue until thirtieth April stop Hughes will not arrive until ninth April stop mean time regular sessions of conference will begin about twentieth March and in the interval we will attend sessions of War Cabinet and otherwise deal with many important matters stop under this arrangement I must postpone my departure until about first May and I propose doing so unless cabinet see overwhelming objection stop please [answer] [immediately] as Colonial Secretary must cable Hughes to [nostrom] Saturday Borden
+Secret Owing to delay in arrival of South [African], Indian and Australian representatives War Conference which [met] for first time to day [considers] […] it imperative that deliberations should continue until thirtieth April stop Hughes will not arrive until ninth April stop mean time regular sessions of conference will begin about twentieth March and in the interval we will attend sessions of War Cabinet and otherwise deal with many important matters stop under this arrangement I must postpone my departure until about first May and I propose doing so unless cabinet see overwhelming objection stop please [answer] [immediately] as Colonial Secretary must cable Hughes to [nostrom] Saturday Borden
 
 ## Source
 

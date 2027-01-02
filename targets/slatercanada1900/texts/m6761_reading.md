@@ -1,6 +1,6 @@
 # F. W. Borden, S.S. Virginian, to Mackenzie King, Ottawa, 14 May 1911
 
-The colonel has [byodinamies] [folyears] an officer of the [aggravand] [medish] and member [over flowing] the [active] [medish] I have asked [him] to [sween] the [methods] of rifle shooting in use in England and in the continent and may with [him] on [purely] [term] matter. F W Borden
+The colonel has [byodinamies] [folyears] an officer […] […] of the [aggravand] [medish] and member [over flowing] the [active] [medish] […] I have asked [him] to [sween] the [methods] of rifle shooting in use in England and in the continent and may with [him] on [purely] [term] matter. F W Borden
 
 ## Source
 

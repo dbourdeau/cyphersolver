@@ -1,6 +1,6 @@
 # Arthur Meighen, Toronto, to Hon. F. B. McCurdy, Truro, N. S., 2 December 1921
 
-Is county [cramped] judgeship [vaunt]? Stop. If so feel [brasier] nominate Margeson. Stop. Please advise [impelled] if [vaunt]. Stop. Can [lending] supreme [cramped] judgeship if you desire but [southern] what [undeserving] whether appointment [cap] be [ream] after or not. Stop. [Vaulted] up [perjuring] house can be [fitness] as you request on Monday nineteen. Arthur Meighen.
+Is county [cramped] […] judgeship [vaunt]? Stop. If so feel [brasier] nominate […] Margeson. Stop. Please advise [impelled] if [vaunt]. Stop. Can [lending] supreme [cramped] […] judgeship if you desire but [southern] what [undeserving] whether appointment [cap] be [ream] after […] or not. Stop. [Vaulted] up [perjuring] house […] can be [fitness] as you request on Monday nineteen. Arthur Meighen.
 
 ## Source
 

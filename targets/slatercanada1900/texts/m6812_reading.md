@@ -1,6 +1,6 @@
 # Borden, Ottawa, to Perley, Dominion, London, 9 July 1914
 
-confidential your as to [visit] naval [expert] approved am Churchill
+confidential your as to [visit] naval [expert] approved am […] Churchill
 
 ## Source
 
