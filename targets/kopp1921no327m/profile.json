@@ -1,0 +1,197 @@
+{
+ "schema_version": 1,
+ "target": "kopp1921no327m",
+ "title": "Moscow to Kopp in Berlin, SWET wire 327, relay 160 (11 July 1921), catalogue 11217: attempted, transcription only (CAW-WBH I.301.8.660 part 1, p. 107 lower)",
+ "documents": [
+  {
+   "id": "caw-660-1-p107-lower",
+   "read": "not read",
+   "shelfmark": "Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), I.301.8.660 part 1, PDF p. 107 lower, no. 327",
+   "date": "1921-07-11",
+   "year": 1921,
+   "country": "Soviet Russia",
+   "route": "Moscow -> Berlin",
+   "places": {
+    "from": "Moscow",
+    "to": "Berlin"
+   },
+   "language": "Russian (probable)",
+   "pages": 1,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false,
+    "source": "No contemporary decipherment or Polish Cipher Bureau worksheet accompanies PDF p. 107 in I_301_8_660_1.pdf."
+   },
+   "length": {
+    "tokens": 52,
+    "distinct": 52,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://web.archive.org/web/20200703132533id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_1.pdf#page=107 (original embedded JPEG p. 107, 2715x3439; local copy I_301_8_660_1.pdf supplied by obtim)",
+    "image_quality": "fair",
+    "notes": "52 five-digit group tokens, 13 per line, read from the original embedded JPEG of p. 107 (sharper than the 3x render). Counters at tokens 26 (00025) and 52 (00050). Token 6 is the damaged group printed 4...; ? marks unclear/faint digits: ?1197, ?1431, 8?521, ?05??. Measured with docs/_check_profile.py --measure transcription.txt (52 tokens, 52 distinct)."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic",
+   "transposition",
+   "superencipherment"
+  ],
+  "summary": "SWET Russian two-digit/dinome substitution table superenciphered by a mixed-column transposition, five-digit groups, opener, 25-group counters 00025 and 00050, early and late decimal indicators. Family identified from the heading swet and structure; the order and payload length for this dispatch remain unresolved.",
+  "symbol_kind": "digits",
+  "distinct_symbols": 10,
+  "digit_groups": {
+   "separation": "spaces"
+  },
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": true
+  },
+  "nulls": {
+   "present": true
+  },
+  "key_order": "random",
+  "word_division": "none",
+  "sibling_key": "Known family table targets/swet1921/key.tsv (85 pair rows, 00-84; 00 and 61 unassigned) and order bank pool.tsv/pool_added.tsv plus 053a, 056, 057, 057b were tested; no order is confirmed for this dispatch."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "No published reading of this Moscow radio no. 327 found in catalogue 11217 vetting, targets/swet1921/PRIOR_ART.md, DVP IV, Moskva-Berlin I, DECODE, Cryptiana, Lasry, Polish print index, or web queries on opening 17935 42188 (2 Jan 2027). TNA HW 12, RG 457 NR 1894 and Soviet copies unchecked.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "cleartext context",
+   "sibling key"
+  ],
+  "attack": "sibling key",
+  "human_role": "obtim supplied the local PDF I_301_8_660_1.pdf and directed the work.",
+  "tools": [
+   "pypdfium2 / pypdf / Pillow (page render and original embedded JPEG extraction)",
+   "check_swet.py (indicator-label check and candidate decode over known SWET orders)",
+   "RapidOCR (cross-check only; not used as transcription authority)"
+  ],
+  "models": [
+   "DeepSeek V4.1 Flash (OpenCode)"
+  ],
+  "sessions": 1,
+  "first_date": "2027-01-02",
+  "last_date": "2027-01-02"
+ },
+ "solution": [
+  {
+   "date": "2027-01-02",
+   "kind": "access",
+   "what": "Used the local PDF I_301_8_660_1.pdf, p. 107 lower (catalogue 11217); extracted the original embedded JPEG p. 107 (2715x3439) and cropped the lower telegram.",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-02",
+   "kind": "literature search",
+   "what": "Checked catalogue 11217 vetting, targets/swet1921/PRIOR_ART.md, and web queries for opening 17935 42188, shelfmark, correspondents and 11 July 1921; no prior published reading found.",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-02",
+   "kind": "transcription",
+   "what": "Transcribed 52 five-digit groups in four lines from the original embedded JPEG, with clear counters 00025/00050 and ? marks for the damaged group 4... and faint digits.",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-02",
+   "kind": "hypothesis",
+   "technique": [
+    "key-structure hypothesis",
+    "frequency analysis"
+   ],
+   "what": "Identified SWET family from the heading, 5-digit groups, 25-group counters and early/late decimal indicators; early third-digit indicators gave 1500?/27254 labels 05?/054, while late groups gave 686/116 or 443/686, not a matching order+length pair.",
+   "result": "failed"
+  },
+  {
+   "date": "2027-01-02",
+   "kind": "solver",
+   "technique": [
+    "exhaustive search",
+    "key matching"
+   ],
+   "what": "Applied targets/swet1921/key.tsv with all pool orders, pool_added orders and 053a/056/057/057b, with counters kept/skipped, last-two/before-last/no late groups, fills 0-5 and damaged-group length variants; also tested the Latin SWET table. No coherent Russian reading.",
+   "result": "failed"
+  }
+ ],
+ "outcome": {
+  "class": "not read",
+  "key": "none",
+  "method": "not solved",
+  "method_basis": "The SWET family and Russian key table are known, but this dispatch has a damaged first-line group, inconsistent early/late indicators, and no confirmed order/length; all known SWET orders and framing variants gave no coherent Russian text.",
+  "contribution": [
+   "transcription"
+  ],
+  "fraction_read": 0,
+  "fraction_read_method": "measured",
+  "fraction_read_source": "transcription.txt: 52 group tokens; no coherent reading file, 0 tokens read as sense.",
+  "verification": [
+   "none"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "bourdeau",
+    "role": "new cipher",
+    "date": "2026-12-16",
+    "note": "Catalogue entry 11217 (vetting by Codex)."
+   },
+   {
+    "who": "obtim",
+    "role": "transcription",
+    "date": "2027-01-02",
+    "note": "Transcription from the original embedded JPEG of p. 107 and negative SWET order checks, with OpenCode (DeepSeek V4.1 Flash). CC BY 4.0.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/6290"
+   },
+   {
+    "who": "vandergalien",
+    "role": "key or decipherment used",
+    "date": "2026-12",
+    "note": "SWET Russian substitution table targets/swet1921/key.tsv, tested without a confirmed order.",
+    "source": "https://github.com/dbourdeau/cyphersolver/tree/main/targets/swet1921"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "Damaged first-line group 4... (line 1, group 6), hiding an indicator/payload digit",
+    "blocker": "illegible",
+    "detail": "Printed as 4... with no full digit sequence; a clearer scan or second copy is needed."
+   },
+   {
+    "item": "Order and length indicators (early 05?/054 vs late 686/116 or 443/686) and possibly truncated ending after counter 00050",
+    "blocker": "needs-physical-access",
+    "detail": "Check whether Moscow radio no. 327 continues beyond p. 107 and compare another reception/worksheet in CAW-WBH I.301.8.660 or M316."
+   },
+   {
+    "item": "Coherent reading with the known SWET family key and order bank",
+    "blocker": "no-key-material",
+    "detail": "All known orders tested without a coherent reading; check TNA HW 12, RG 457 NR 1894 and AVP RF/RGASPI for a period key/reading."
+   },
+   {
+    "item": "Uncertain digits marked ? (?1197, ?1431, 8?521, ?05??)",
+    "blocker": "illegible",
+    "detail": "Settle against a better scan or second reception before further cryptanalysis."
+   }
+  ]
+ }
+}
