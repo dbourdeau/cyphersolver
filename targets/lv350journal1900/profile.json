@@ -1,0 +1,272 @@
+{
+ "schema_version": 1,
+ "target": "lv350journal1900",
+ "title": "L. V. 350. in Le Journal (Dec 1900 – Oct 1901, three notices)",
+ "documents": [
+  {
+   "id": "1900-12-24",
+   "read": "read",
+   "shelfmark": "BnF, Le Journal (Paris), 24 December 1900, p. 6, Petite Correspondance, headed L. V. 350. (bpt6k7623365q)",
+   "date": "24 December 1900",
+   "year": 1900,
+   "country": "France",
+   "language": "French",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 100,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://gallica.bnf.fr/ark:/12148/bpt6k7623365q/f6.item",
+    "image_quality": "good",
+    "notes": "Verified visually at 2x zoom against native BnF Gallica IIIF scan (bpt6k7623365q/f6)."
+   }
+  },
+  {
+   "id": "1901-01-18",
+   "read": "read",
+   "shelfmark": "BnF, Le Journal (Paris), 18 January 1901, p. 6, Petite Correspondance, headed L. V. 350, (bpt6k7628687w)",
+   "date": "18 January 1901",
+   "year": 1901,
+   "country": "France",
+   "language": "French",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 58,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://gallica.bnf.fr/ark:/12148/bpt6k7628687w/f6.item",
+    "image_quality": "good",
+    "notes": "Verified visually at 2x zoom against native BnF Gallica IIIF scan (bpt6k7628687w/f6)."
+   }
+  },
+  {
+   "id": "1901-10-11",
+   "read": "read",
+   "shelfmark": "BnF, Le Journal (Paris), 11 October 1901, p. 5, Petite Correspondance, headed L. V. 350. Merc. l. (bpt6k7624217m)",
+   "date": "11 October 1901",
+   "year": 1901,
+   "country": "France",
+   "language": "French",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 57,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://gallica.bnf.fr/ark:/12148/bpt6k7624217m/f5.item",
+    "image_quality": "good",
+    "notes": "Verified visually at 2x zoom against native BnF Gallica IIIF scan (bpt6k7624217m/f5)."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "25-letter French-alphabet shift (+18 / -7 mod 25, omitting w) over telegraphic French spelling (word division kept).",
+  "symbol_kind": "letters",
+  "distinct_symbols": 20,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "word_division": "kept"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "found": "not found",
+   "used": false,
+   "where": "No earlier reading found in this repository, on Didier Müller's Le Figaro list, in GitHub issues/PRs, or on the web. Previously logged as unread rows (10433, 10021, 10280) in research/audit_2026-12-13_french_shifts/review.tsv."
+  },
+  "attack": "ciphertext-only",
+  "inputs": [
+   "images",
+   "transcription",
+   "cleartext context"
+  ],
+  "human_role": "João Costa directed the scan verification, ciphertext-only key recovery, statistical controls, and packaging with Antigravity.",
+  "models": [
+   "Antigravity"
+  ],
+  "first_date": "2027-01-01",
+  "last_date": "2027-01-01"
+ },
+ "solution": [
+  {
+   "date": "2027-01-01",
+   "kind": "solver",
+   "what": "Recovered the 25-letter French-alphabet shift (-7 mod 25, omitting w) from ciphertext-only and visually verified all three L. V. 350. notices against native BnF Gallica IIIF scans.",
+   "result": "worked",
+   "technique": [
+    "simulated annealing",
+    "language-model scoring"
+   ]
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "verification",
+   "what": "Deterministic replay (check.py, docs/_replay.py --check: 55/57 exact words = 96.5%, 211/215 exact letters = 98.1%, 0 unmarked diffs) and statistical controls (control.py: Ctrl 1 z=+10.54, 0/2000; Ctrl 2 z=+17.84, 0/25 on fr-modern.o5.sp).",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "Single 25-letter French-alphabet shift (-7 mod 25, omitting w) recovered from the three L. V. 350. notices together decodes 55 of 57 cipher words verbatim (96.5%, 211/215 letters = 98.1%) into connected telegraphic French signed Moumi.",
+  "key_file": [
+   "key.json"
+  ],
+  "contribution": [
+   "key recovered",
+   "transcription"
+  ],
+  "fraction_read": 0.9649,
+  "fraction_read_unit": "words",
+  "fraction_read_method": "measured",
+  "fraction_read_source": "55 of 57 cipher words exact (22/22 on 1900-12-24, 16/16 on 1901-01-18, 17/19 on 1901-10-11; 0 unmarked diffs).",
+  "verification": [
+   "statistical test",
+   "matched control"
+  ],
+  "validation": {
+   "date": "2027-01-01",
+   "model": "fr-modern.o4.ns / fr-modern.o5.sp",
+   "file": "transcription.txt",
+   "tokens": 215,
+   "types": 20,
+   "tokens_per_type": 10.75,
+   "score": -3.4737,
+   "nulls": {
+    "random_key_o4_ns": {
+     "n": 2000,
+     "mean": -7.975,
+     "sd": 0.629,
+     "z": 7.16,
+     "p": 0.0
+    },
+    "random_key_o5_sp": {
+     "n": 2000,
+     "mean": -8.8287,
+     "sd": 0.5531,
+     "z": 10.54,
+     "p": 0.0
+    },
+    "matched_gibberish_sa_o5_sp": {
+     "n": 25,
+     "mean": -6.0369,
+     "sd": 0.1704,
+     "max": -5.6494,
+     "z": 17.84,
+     "p": 0.0
+    }
+   },
+   "verdict": "pass",
+   "notes": "25-letter French-alphabet shift (-7 mod 25, omitting w) over 215 ciphertext letters (55/57 exact cipher words, 0 unmarked diffs); Ctrl 1 (2000 random keys) o4.ns z=+7.16 (0/2000), o5.sp z=+10.54 (0/2000); Ctrl 2 (25 matched synthetic gibberish SA on o5.sp) z=+17.84 (0/25)."
+  },
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "joaocpst-code",
+    "role": "new cipher with solution",
+    "date": "2027-01-01",
+    "source": "https://github.com/joaocpst-code",
+    "note": "BnF scan verification, ciphertext-only key recovery, readings, translations, and statistical controls, with Antigravity; CC BY 4.0 (data/docs) / MIT (scripts)."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "Mi (Tp) and ay. (hf.) in 1901-10-11",
+    "blocker": "illegible",
+    "detail": "two-letter abbreviations or printed slips inferred as [Mi] and [af.] from context"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "1900-12-24",
+    "label": "24 December 1900",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "state": "read",
+    "language": "fr",
+    "cipher_words": 22,
+    "holes": 0,
+    "read_share": 1.0,
+    "clear_markup": "{}",
+    "summary": "Moumi thanks their correspondent for a letter, expresses happiness after suffering, mentions a long letter written Monday, and sends ardent kisses."
+   },
+   {
+    "doc": "1901-01-18",
+    "label": "18 January 1901",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "state": "read",
+    "language": "fr",
+    "cipher_words": 16,
+    "holes": 0,
+    "read_share": 1.0,
+    "clear_markup": "{}",
+    "summary": "All thoughts, sadnesses, madness, and desires belong to Moumi; everything comes from adored Jane/Jan."
+   },
+   {
+    "doc": "1901-10-11",
+    "label": "11 October 1901",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "state": "read",
+    "language": "fr",
+    "cipher_words": 19,
+    "holes": 2,
+    "read_share": 0.8947,
+    "clear_markup": "{}",
+    "summary": "Thanks for a letter, asks forgiveness for a bitter letter, and affirms sincere friendship, esteem, and love."
+   }
+  ],
+  "first_break": true
+ }
+}
