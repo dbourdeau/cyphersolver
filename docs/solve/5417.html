@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <base href="../">
-<title>No. 5417: General Ahumada through the Infantry Subinspection cipher telegram no. 9 from Havana, 3 January 1897 — help solve it</title>
+<title>No. 5417: General Ahumada through the Infantry Subinspection cipher telegram no. 9 from Havana, 3 January 1897</title>
 <link rel="canonical" href="https://cyphersolver.com/solve/5417.html">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Cyphersolver">
@@ -53,7 +53,7 @@
 </div>
 
 <section class="hero solve">
-  <p class="kicker"><a href="catalogue.html">Unsolved Catalogue</a> · no. 5417 · class B · priority 5.0 · open</p>
+  <p class="kicker"><a href="catalogue.html">Unsolved Catalogue</a> · no. 5417 · class B · priority 5.0 · solved</p>
   <h1>General Ahumada through the Infantry Subinspection cipher telegram no. 9 from Havana, 3 January 1897</h1>
   <p class="sub">The digitized wire preserves secret traffic sent to the Spanish authorities in Havana during Cuba’s War of Independence.</p>
   <dl class="facts">
@@ -91,19 +91,20 @@ THE CIPHER
     - Related archive series for telegraph keys: https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/6051253
 
 WHAT IS KNOWN
-  Status: The original was visually checked. No exact decipherment was located.
-  Outcome so far: not yet attempted by the project
+  Status: Deciphered by Carlos Ortega (issue #6019), targets/trinidad1897: 4 of 4 cipher words; the nine groups are 1741 4715 7012 5523 1154 7333 3731 8168 1200. Key "Clave comandantes militares", two figures for a letter, recovered from the ciphertext.
+  Outcome so far: solved: key recovered from ciphertext-only, 4 of 4 cipher words (targets/trinidad1897, 2 Jan 2027)
   Check first: Open PARES gallery image 100, stamped forms 166, service no. 9. Preserve leading zeroes and compare other traffic using the same key label.
   Class B: part of a key or a known cipher family of the same office is in print or on DECODE.
+  Project notes (read these before anything else; they record what was tried and ruled out): https://github.com/dbourdeau/cyphersolver/blob/main/targets/trinidad1897/NOTES.md
 
 STEPS
 0. Set up. If you can run a shell, fork and clone the repository and work inside it:
      git clone https://github.com/dbourdeau/cyphersolver.git
    Then read, in this order: CONTRIBUTING.md (how a contribution is sent and credited); README.md, sections
-   "Repository layout" and "Conventions" (how readings are measured and named); and
-   lang/README.md (shared language models).
-   Put all your work in targets/&lt;writer&gt;&lt;year&gt;/ (a new folder, e.g. sega1593): transcription, key, decipherment, scripts. Write a NOTES.md that says
-   what the document is, the system, the key, the reading, and what is open and why. Keep WORKLOG.md there too:
+   "Repository layout" and "Conventions" (how readings are measured and named); targets/trinidad1897/NOTES.md (everything
+   already tried on this cipher, with the files it used); and lang/README.md (shared language models).
+   Put all your work in targets/trinidad1897/: transcription, key, decipherment, scripts. Add your findings to its NOTES.md
+   under a dated heading, without rewriting what is there. Keep WORKLOG.md there too:
    one dated line per step (transcription, hypothesis, solver run, crib, key found, control), failures included.
    Do not edit docs/ (the site is generated and rebuilt on merge) and do not commit large images: link them.
    If you cannot run a shell, do the same work in files you keep and send them with the issue below.
@@ -143,7 +144,7 @@ STEPS
      - not applicable: Not a cipher (clear text, shorthand, a key sheet, instructions), or the item could not be reached.
 
 REPORT BACK
-With a clone: open a pull request with your targets/&lt;writer&gt;&lt;year&gt;/ folder. Say in the description how you want to be
+With a clone: open a pull request with your targets/trinidad1897/ folder. Say in the description how you want to be
   credited (name, initials or handle, and a link) and include the same points as the issue below.
 Without one: open an issue: https://github.com/dbourdeau/cyphersolver/issues/new?template=solution.yml&amp;title=Solution%3A+catalogue+5417&amp;target=catalogue+5417
 (other kinds of contribution: https://github.com/dbourdeau/cyphersolver/issues/new/choose). Include:
@@ -160,11 +161,11 @@ If you cannot open issues or pull requests, write this report for your human to 
 <p class="frame confirmed"><b>Cipher located and confirmed.</b> four-digit numerical groups. A distinct cipher run starts 1741 4713 7012 5523 1154 7333 2751. (https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/4036122; checked 2026-12-08 by dbourdeau with Codex) <a href="https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/4036122" rel="noopener">open that page</a></p>
 <h2>What is known</h2>
 
-
-<p><b>Status and prior art.</b> The original was visually checked. No exact decipherment was located.</p>
-<p><b>Outcome so far.</b> Not yet attempted by the project.</p>
+<p><span class="ko"><i class="k">written up</i> <a href="trinidad1897.html" title="Spanish army in Cuba, Clave comandantes militares (Trinidad ↔ Havana), four telegrams of Antonio Cano and General Ahumada, AHNOB Toledo, TORENO,C.7,D.1-2 (PARES 4036120, 4036122)">trinidad1897</a></span></p>
+<p><b>Status and prior art.</b> Deciphered by Carlos Ortega (issue #6019), targets/trinidad1897: 4 of 4 cipher words; the nine groups are 1741 4715 7012 5523 1154 7333 3731 8168 1200. Key "Clave comandantes militares", two figures for a letter, recovered from the ciphertext.</p>
+<p><b>Outcome so far.</b> solved: key recovered from ciphertext-only, 4 of 4 cipher words (targets/trinidad1897, 2 Jan 2027)</p>
 <p><b>Check first.</b> Open PARES gallery image 100, stamped forms 166, service no. 9. Preserve leading zeroes and compare other traffic using the same key label.</p>
-
+<ul><li><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/trinidad1897/NOTES.md" rel="noopener">targets/trinidad1897/NOTES.md</a>: what was tried and ruled out (<a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/trinidad1897" rel="noopener">the folder</a>)</li></ul>
 
 
 <h2>Scores</h2>
@@ -187,7 +188,7 @@ If you cannot open issues or pull requests, write this report for your human to 
 </div></footer>
 <script>(function(){var b=document.querySelector('.agentbox .copy'),p=document.getElementById('agent');if(!b||!p)return;
 b.addEventListener('click',function(){var t=p.textContent;(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy';},1600);},function(){var r=document.createRange();r.selectNodeContents(p);var s=getSelection();s.removeAllRanges();s.addRange(r);});});})();</script>
-<script src="catalogue-data.js?v=278fd632"></script>
+<script src="catalogue-data.js?v=d1211ca7"></script>
 <script src="site.js?v=2ada649c"></script>
 </body>
 </html>
