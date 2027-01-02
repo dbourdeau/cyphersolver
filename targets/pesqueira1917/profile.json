@@ -1,18 +1,18 @@
 {
  "schema_version": 1,
  "target": "pesqueira1917",
- "title": "Roberto V. Pesqueira Morales to Venustiano Carranza, 27 April 1917 (sheet 2)",
+ "title": "Roberto V. Pesqueira Morales to Venustiano Carranza, 27 April 1914 (captioned 1917 by Museo Soumaya)",
  "documents": [
   {
    "id": "4202",
    "read": "read in part",
-   "shelfmark": "Centro de Estudios de Historia de México, CONDUMEX, Fondo MXV, Miscelánea de noticias (as cited by Museo Soumaya), form numbered 2",
-   "date": "1917-04-27",
-   "year": 1917,
+   "shelfmark": "Centro de Estudios de Historia de México, CONDUMEX (CEHM-Carso), Fondo MXV, Miscelánea de noticias (reproduced in Museo Soumaya magazine, December 2004, PDF pp. 2–3)",
+   "date": "1914-04-27",
+   "year": 1914,
    "country": "Mexico",
-   "route": "Ciudad Juárez → Chihuahua (according to the museum)",
+   "route": "Ciudad Juárez → Chihuahua",
    "language": "Spanish",
-   "pages": 1,
+   "pages": 2,
    "cleartext_in_document": "interspersed",
    "plaintext": {
     "location": [
@@ -21,16 +21,16 @@
     "source": "The magazine quotes parts of the telegram, leaving the numbers in cipher."
    },
    "length": {
-    "tokens": 115,
+    "tokens": 300,
     "unit": "code groups",
     "measured": true,
     "file": "transcription.txt"
    },
    "transcription": {
     "by": "llm from images",
-    "source": "https://www.museosoumaya.org/multimedia/2004/2004-12Diciembre/2004-12Diciembre.pdf#page=3",
+    "source": "https://www.museosoumaya.org/multimedia/2004/2004-12Diciembre/2004-12Diciembre.pdf#page=2",
     "image_quality": "poor",
-    "notes": "Entire facsimile on printed p. 2. The CEHM original was not located online. Five partial pairs in line 2. The printed transcription differs in line 9."
+    "notes": "Two-sheet Telégrafos Nacionales Modelo C-2 form reproduced in coarse magazine halftone on PDF pp. 2–3 (185 cipher pairs on sheet 1, 115 on sheet 2; 19 pairs have an unread digit marked _)."
    },
    "places": {
     "from": "Ciudad Juárez",
@@ -42,7 +42,7 @@
   "types": [
    "homophonic"
   ],
-  "summary": "Four cyclic rows of A–Z starting at E, M, C and tentatively K for 01, 27, 53 and 79. The table runs through 99. No 00 seen.",
+  "summary": "Four cyclic rows of A–Z starting at E, M, C and K for 01, 27, 53 and 79. The table runs through 99. No 00 seen.",
   "symbol_kind": "digits",
   "digit_groups": {
    "width": "2",
@@ -88,7 +88,7 @@
    "OpenAI Codex (internal review, image recheck, replay, translation and preparation)"
   ],
   "first_date": "2026-12-13",
-  "last_date": "2026-12-15"
+  "last_date": "2027-01-01"
  },
  "solution": [
   {
@@ -129,16 +129,7 @@
    "what": "Rechecked the enlarged form without overlays. Left a digit unresolved in each of five pairs in line 2. Retained the other doubtful pairs with marks. Both transcriptions give EMCA on the upper runs.",
    "result": "partial"
   },
-  {
-   "date": "2026-12-13",
-   "kind": "verification",
-   "technique": [
-    "statistical test",
-    "language-model scoring"
-   ],
-   "what": "Statistical validation (docs/_validate.py): 110 tokens, 44 types, es-modern order 4: reading -2.134 per letter; random keys -6.253 (z 7.8); key annealed onto shuffled ciphertext best -2.474 (mean -2.593, z 4.7); annealer on the real text -2.368. Verdict: pass.",
-   "result": "worked"
-  },
+  {"date": "2027-01-01", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 281 tokens, 59 types, es-modern order 4: reading -2.227 per letter; random keys -7.109 (z 9.9); key annealed onto shuffled ciphertext best -2.881 (mean -2.982, z 12.5); annealer on the real text -2.9. Verdict: pass.", "result": "worked"},
   {
    "date": "2026-12-15",
    "kind": "reading",
@@ -147,55 +138,33 @@
    ],
    "what": "Write-up retry: divided the output of the first four runs into words (lo rodea lo hace ve[r]; amenaza; tremenda mala voluntad ya se ha exteriorizado). Words needing a supplied or changed digit are marked. The scan was not reopened.",
    "result": "worked"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Located sheet 1 of the same telegram on PDF p. 2 of the December 2004 Museo Soumaya issue, correcting the date from 27 April 1917 to 27 April 1914 (Núm. 26 De Juarez el 27 de Ab 1914, Recibido en Chih). On the 171 undoubted figure pairs of sheet 1 alone, an exhaustive 456,976-key search ranked EMCK first and none of 1,000 within-run shuffles reached its score across the 26 fourth-row shifts, upgrading row 4 from grade M to grade I. Decoding both sheets together gives 25 of 39 cipher words on sheet 1 and 21 of 25 on sheet 2 (46 of 64 = 71.9% overall, read in part).",
+   "result": "worked"
   }
  ],
  "outcome": {
-  "validation": {
-   "date": "2026-12-13",
-   "model": "es-modern",
-   "file": "validation.tsv",
-   "tokens": 110,
-   "types": 44,
-   "tokens_per_type": 2.5,
-   "score": -2.134,
-   "nulls": {
-    "random keys": {
-     "n": 200,
-     "mean": -6.253,
-     "sd": 0.531,
-     "max": -4.793,
-     "z": 7.8,
-     "p": 0.005
-    },
-    "shuffled refit": {
-     "n": 6,
-     "mean": -2.593,
-     "sd": 0.098,
-     "max": -2.474,
-     "z": 4.7,
-     "p": 0.1429
-    }
-   },
-   "power": -2.368,
-   "verdict": "pass",
-   "notes": "claimed per-occurrence score -2.134; polyphony 0.0; 5 unread tokens left out; annealer on the real text from random keys reached -2.368"
-  },
+  "validation": {"date": "2027-01-01", "model": "es-modern", "file": "validation.tsv", "tokens": 281, "types": 59, "tokens_per_type": 4.76, "score": -2.227, "nulls": {"random keys": {"n": 200, "mean": -7.109, "sd": 0.491, "max": -5.87, "z": 9.9, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -2.982, "sd": 0.06, "max": -2.881, "z": 12.5, "p": 0.1429}}, "power": -2.9, "verdict": "pass", "notes": "claimed per-occurrence score -2.227; polyphony 0.0; 19 unread tokens left out; annealer on the real text from random keys reached -2.9"},
   "class": "read in part",
-  "key": "partial",
+  "key": "recovered",
   "method": "key recovered from ciphertext-only",
-  "method_basis": "No crib or paired clear in the shift search. The upper groups give EMC. K is a contextual proposal using the lower name; the write-up's word division of line 1 (rodea) depends on the same row.",
+  "method_basis": "No crib or paired clear in the shift search. Sheet 2's upper runs give EMC; sheet 1 (PDF p. 2 of the same Museo Soumaya issue) independently selects EMCK first out of all 456,976 four-row tables on its 171 undoubted pairs alone, with none of 1,000 within-run shuffles reaching its score across the 26 fourth-row shifts.",
   "contribution": [
    "transcription",
    "key recovered"
   ],
-  "verification": [
-   "statistical test"
-  ],
+  "verification": ["statistical test"],
   "key_file": "key.tsv",
-  "fraction_read": 0.72,
+  "fraction_read": 0.7188,
   "fraction_read_unit": "words",
   "fraction_read_method": "measured",
-  "fraction_read_source": "replay.py counts the marked cipher portions in reading.md: 18 of 25 cipher words. Words resting on the grade-M fourth row (rodea, voluntad), words that need a digit supplied or changed, the unread stretch of run 3 (one word, extent unknown) and the probable name count as holes.",
+  "fraction_read_source": "replay.py counts the marked cipher portions across both sheets in reading.md: 46 of 64 cipher words (71.88%, 18 holes: 25 of 39 on sheet 1 and 21 of 25 on sheet 2). Every word containing a period digit slip or an unread halftone digit (_) counts as a hole.",
   "provenance": "contributed",
   "credits": [
    {
@@ -208,7 +177,7 @@
   "texts": [
    {
     "doc": "4202",
-    "label": "4202 · Museo Soumaya facsimile of sheet 2",
+    "label": "4202 · Museo Soumaya facsimile of sheets 1 and 2 (27 April 1914)",
     "state": "read in part",
     "language": "es",
     "transcription": "transcription.txt",
@@ -216,9 +185,9 @@
     "reading": "reading.md",
     "translation": "translation.md",
     "cipher_markup": "⟦⟧",
-    "cipher_words": 25,
-    "holes": 7,
-    "read_share": 0.72,
+    "cipher_words": 64,
+    "holes": 18,
+    "read_share": 0.7188,
     "reading_review": {
      "grade": "B",
      "by": "Claude (write-up review)",
@@ -227,35 +196,25 @@
      "independent": false,
      "note": "Read reading.md as Spanish against decryption.txt: the sheet reads as running sentences with one unread stretch and three words resting on supplied or changed digits and two on the grade-M fourth row. The word division of the first four runs was done at this review; the scan was not opened."
     },
-    "summary": "Pesqueira reports that something makes a man see a group as a threat, that he bears great ill will and that this state of affairs has now shown itself. Someone, the name probably Villa, says that on arriving he will ask to retire.",
-    "note": "Sheet 2 only. Three words (ver, amenaza, mala) rest on supplied or changed digits and are not counted; rodea and voluntad, which depend on the grade-M fourth row, are not counted either. The upper runs were divided into words at the write-up without reopening the scan."
+    "summary": "Writing urgently from Ciudad Juárez to Carranza in Chihuahua on 27 April 1914, Pesqueira reports long interviews with a man, by sheet 2 Villa, who is upset: he complains that Chao is supported over him, that somebody wanted to divide his men by sending five thousand with Pablo [González], and that a telegram about his statements has agitated him. The people around him feed his ill will. Villa says that on arriving he will ask to retire.",
+    "note": "Complete two-sheet telegram: 25 of 39 cipher words read on sheet 1 (14 holes) and 21 of 25 on sheet 2 (4 holes), totalling 46 of 64 (71.88%, read in part). Every open word is listed in gaps.tsv."
    }
   ],
   "gaps": [
    {
-    "item": "Lines 1–3, ver and amenaza",
-    "blocker": "illegible",
-    "detail": "One digit in the last pair of the first run and four in the second are not legible in the reproduction; the words fit the surviving digits but are conjectures."
-   },
-   {
-    "item": "Lines 3–4, first eight groups of the third run",
-    "blocker": "illegible",
-    "detail": "The groups give CONURTHA with faint digits; no word division makes sense."
-   },
-   {
-    "item": "Line 5, mala",
-    "blocker": "illegible",
-    "detail": "Needs a faint group, transcribed ?39, to stand for M."
-   },
-   {
-    "item": "Lines 10–11, probable name",
-    "blocker": "too-short",
-    "detail": "The fourth row is sampled at only four places on the sheet (83 and 98 in faint line 1, 98 in line 6, 80 in the name)."
-   },
-   {
-    "item": "The opening of the message",
+    "item": "Sheet 1 period digit slips: [se] (VE), [dividirlo] (DIVIDIRTO), [mandando] (MANDAVDO), [González] (GONZAL_Z, 29=O)",
     "blocker": "needs-physical-access",
-    "detail": "Sheet 1 is not reproduced and was not located online."
+    "detail": "The figures written on sheet 1 yield wrong letters under EMCK; no sending copy is known."
+   },
+   {
+    "item": "Sheet 1 halftone and check-mark losses: [entrevistas], [Villa], [alterado], [que] (line 6), [usted], [mil], [telegrama], [que] (line 13), [le], [declaraciones]",
+    "blocker": "illegible",
+    "detail": "Digits washed out by glare, broken by the magazine halftone screen, or crossed by contemporary pencil check marks on PDF p. 2; the archival original in CEHM Fondo MXV is not digitized online."
+   },
+   {
+    "item": "Sheet 2 halftone losses and faint groups: [ver], [amenaza], run 10 CONURTHA ([…]), [mala] (?39=Y)",
+    "blocker": "illegible",
+    "detail": "Five digits in [ver] and [amenaza] are lost in the magazine print, eight faint groups yield CONURTHA, and ?39 gives Y where [mala] needs M; the CEHM original is not digitized online."
    }
   ]
  }
