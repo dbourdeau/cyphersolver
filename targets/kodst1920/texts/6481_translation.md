@@ -4,4 +4,4 @@ Translation of 6481_reading.md (catalogue 6481, 31739/II, 24 Jul 1920). Square b
 
 ## Translation
 
-In reply to [your] No. [107?], report the [conditions?] for [Belgian?] officers and [soldiers?] […]ing […] to the [Polish] [army].
+In reply to [your] No. [107?], report the [conditions?] for Belgian officers and soldiers […]ing […] to the [Polish] [army].

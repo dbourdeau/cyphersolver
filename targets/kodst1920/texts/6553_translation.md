@@ -4,4 +4,4 @@ Translation of 6553_reading.md (catalogue 6553, disp. 37503, 21 Aug 1920). Squar
 
 ## Translation
 
-The Romanian authorities [have] stopped at [Niepołokowce] a transport [of] 42 [former] officers of Wrangel's army, of [Polish] […], […] to the country. [Intervene] so that it is […] [as] [quickly] as possible. Details by post
+The Romanian authorities [have] stopped at [Niepołokowce] a transport [of] 42 [former] officers of Wrangel's army, of [Polish] […], […] to the country. [Intervene] so that it is […] [as] quickly as possible. Details by post

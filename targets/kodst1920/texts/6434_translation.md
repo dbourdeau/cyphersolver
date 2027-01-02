@@ -4,4 +4,4 @@ Translation of 6434_reading.md (catalogue 6434, disp. 22607, 7 Jun 1920). Square
 
 ## Translation
 
-Repeat the [name?] of the [Ukrainian] colonel given in [your] telegram no. [16] of [29] May
+Repeat the name of the [Ukrainian] colonel given in [your] telegram no. [16] of [29] May

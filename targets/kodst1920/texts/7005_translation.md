@@ -4,4 +4,4 @@ Translation of 7005_reading.md (catalogue 7005, disp. 24833, 14 Jun 1920). Squar
 
 ## Translation
 
-Check with the Polish [military] [circles] […] and […] of the [11]th [Bolshevik] army, which is [heading] […] for our front. Communicate the [result] at once
+Check with the Polish military [circles] […] and […] of the [11]th [Bolshevik] army, which is [heading] […] for our front. Communicate the [result] at once

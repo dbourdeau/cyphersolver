@@ -2,7 +2,7 @@
 
 ## Reading
 
-[Łączność] bezpośrednia z Łotwą i Estonja przez Dźwińsk została [...] ofensywy bolszewickiej […na]. Konieczne […enie] [łączności] przy [pomocy] […ów]. Należy [uzyskać] zgodę władz [łotewskich] na ten sposób [łączności] i [zawarć] dokładnie […e] szczegóły. [Wynik] [...]. [Zawiadomić] kapitana [Bogusławskiego]. W Dźwińsku zostaje oficer [łącznikowy] [1] [Armji] przy dowództwie [łotewskim]. Od [...] [szyfr]. Depeszę [tamtejszy] nr [14…] z 13 lipca sprawdzić i powtórzyć
+[Łączność] bezpośrednia z Łotwą i Estonja przez Dźwińsk została [...] ofensywy bolszewickiej […na]. Konieczne […enie] [łączności] przy [pomocy] […ów]. Należy [uzyskać] zgodę władz [łotewskich] na ten sposób [łączności] i [zawarć] dokładnie […e] szczegóły. [Wynik] [...]. [Zawiadomić] kapitana [Bogusławskiego]. W Dźwińsku zostaje oficer [łącznikowy] [1] [Armji] przy dowództwie [łotewskim]. Od [...] szyfr. Depeszę [tamtejszy] nr [14…] z 13 lipca sprawdzić i powtórzyć
 
 ## Source of this reading
 

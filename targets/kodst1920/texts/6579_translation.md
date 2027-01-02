@@ -4,4 +4,4 @@ Translation of 6579_reading.md (catalogue 6579, disp. 39688, 3 Sep 1920). Square
 
 ## Translation
 
-Bolshevik [sources] report an [advance] on [Perekop] and a [raid] of the 2nd cavalry [Red] army on Melito[p]ol. […] and […] the state of things [on] Wrangel's [front], giving [his] intentions. Give the Bolshevik groupings […] Crimean […]. For the [future], […] and quickly [report] [changes …] in the situation and in the grouping wskiej (literally w + skiej, "in" and an adjective ending -skiej whose stem is not sent or not read; left untranslated) and […] Crimean […]
+Bolshevik sources report an advance on [Perekop] and a [raid] of the 2nd cavalry [Red] army on Melito[p]ol. […] and […] the state of things [on] Wrangel's [front], giving [his] intentions. Give the Bolshevik groupings […] Crimean […]. For the future, […] and quickly [report] [changes …] in the situation and in the grouping wskiej (literally w + skiej, "in" and an adjective ending -skiej whose stem is not sent or not read; left untranslated) and […] Crimean […]

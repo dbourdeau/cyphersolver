@@ -2,7 +2,7 @@
 
 ## Translation
 
-A dispatch from […] of [25] January reports that the Council […] [notified] […] Romanian […] [that] […] [inter-Allied] commission for Romanian affairs […] [that] in the future [Bessarabia] […] Romania, […] Supreme […].
+A dispatch from […] of [25] January reports that the Council […] [notified] […] Romanian […] that […] [inter-Allied] commission for Romanian affairs […] [that] in the future [Bessarabia] […] Romania, […] Supreme […].
 
 George Lasry's translation of his full text (https://www.ww1ciphers.com/m/2182). It also renders words that stand in square brackets, as unconfirmed, in the Polish.
 

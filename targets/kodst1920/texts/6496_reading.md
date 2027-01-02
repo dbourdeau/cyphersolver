@@ -2,4 +2,4 @@
 
 ## Reading
 
-[…] z […]ski[m] [dotychczas] nie przyjechał. Odpowiedzi[e]ć na tutejszy nr […] [15] […]/2, [kiedy] […]n
+[…] z […]ski[m] [dotychczas] nie przyjechał. Odpowiedzi[e]ć na tutejszy nr […] [15] […]/2, kiedy […]n

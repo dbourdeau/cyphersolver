@@ -4,4 +4,4 @@ Translation of 6267_reading.md (catalogue 6267, disp. 51860, 8 Nov 1920). Square
 
 ## Translation
 
-[I am leaving] for [Riga] […] […]a. It is necessary to z[…]ać the […] and […] [supply] of Soviet newspapers from Reval to Ri[ga] […] […] and środ[…] […] transport[…] them to [Warsaw].
+[I am leaving] for [Riga] […] […]a. It is necessary to z[…]ać the […] and […] [supply] of Soviet newspapers from Reval to Riga […] […] and środ[…] […] transport[…] them to [Warsaw].

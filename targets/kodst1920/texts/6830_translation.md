@@ -4,4 +4,4 @@ Translation of 6830_reading.md (catalogue 6830, Ew/6 9152/II, 29 Feb 1920). Squa
 
 ## Translation
 
-[Come] to [Warsaw] with a […] [military] [delegate] of the Romanian government for the [conference] to be held in Warsaw on the […] of [March]
+[Come] to [Warsaw] with a […] [military] delegate of the Romanian government for the [conference] to be held in Warsaw on the […] of March

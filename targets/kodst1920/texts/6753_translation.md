@@ -2,7 +2,7 @@
 
 ## Translation
 
-In reply to [your] report of 14/1 1920 in the matter of the [departure] of a Romanian liaison officer to […], to determine [further] and the character of [the same], after which instructions will be sent; at present the [liaison] officer [at] […] is [Major] Cont[…]ine[sc]u. O jego wy[…] […] […] wiadomości (information about his wy[…], with the object incomplete).
+In reply to [your] report of 14/1 1920 in the matter of the departure of a Romanian liaison officer to […], to determine [further] and the character of [the same], after which instructions will be sent; at present the [liaison] officer [at] […] is [Major] Cont[…]ine[sc]u. O jego wy[…] […] […] wiadomości (information about his wy[…], with the object incomplete).
 
 George Lasry's translation of his full text (https://www.ww1ciphers.com/m/2185). It also renders words that stand in square brackets, as unconfirmed, in the Polish.
 

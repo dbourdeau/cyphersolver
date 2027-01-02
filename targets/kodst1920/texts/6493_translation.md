@@ -4,4 +4,4 @@ Translation of 6493_reading.md (catalogue 6493, disp. 31746, 28 Jul 1920). Squar
 
 ## Translation
 
-In reply to [your] Nos. 15[..] and [...]: Colonel Smirnov is to [await] further orders, [...ing] the detachment further (dalej) (cz[ek]ać: the middle unit rests on this telegram alone, see Notes). [...] Polish [...] maintaining them [...] from the funds of [the Legation?].
+In reply to [your] Nos. 15[..] and [...]: Colonel Smirnov is to await further orders, [...ing] the detachment further (dalej). [...] Polish [...] maintaining them [...] from the funds of [the Legation?].
