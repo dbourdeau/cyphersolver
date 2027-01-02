@@ -25,6 +25,7 @@ studies most likely to hold one have not been seen, so none is called new.
 | 7 Dots, acrostics | top 60 dotted rows are music, calendars, alphabets. Acrostics: 79 real rows hold a common name or word against 65 in shuffled controls; the clear ones are author or dedication acrostics, not ciphers |
 | 7 Single coded words | `wordscan.py` finished on all 33 files: nothing new. The longer vowel+1 words and every page with 3 or more coded words were looked at in machine text. They are books already on our list (Latin 7299A, 7497, 13090, 14167, 7161, Phill. 1689, Troyes 1182) or misreadings and Roman numerals. The other keys give about as many pages as the wrong control keys, or read as plain Latin and French with misread vowels |
 | 7 Syllables in reverse order | `sylscan.py`, `rank_syl.py` finished on all 33 files: nothing found. 12 lines hold three or more turned words, against 14 for the control (letters turned inside each syllable). Passages of six lines with four or more: 49 against 40. The ones read in context are badly misread pages or ordinary text. Planted lines (`recall_syl.py`): six turned lines show four or more words in 87%, 76% and 51% of cases with 0%, 5% and 10% of letters misread. One turned line, or one word, is mostly missed |
+| 7 Words written backwards | `backscan.py`, `rank_back.py` finished on all 33 files (1 Jan 2027, later the same day): nothing new. The scan follows, letter by letter, how much better a page reads from right to left, so wrong word breaks and misread letters cost little; it covers turned words, turned lines, and both with the vowels moved one on. 202,885 stretches; the best 45 of two rankings were read in the list, nine in context. Two are real, both found without being looked for: the Lord's Prayer backwards in BnF Latin 7161 f. 88v (5th in the ranking; already in the December list), and the heading of a poison recipe in BnF Francais 640 f. 55r, *Venin orrible tuant si on marche sur une table ou estrieu* (known: printed in the Making and Knowing edition, whose translation turns the English round too). The rest are Greek, upside-down or ruined pages, calendars, letter diagrams and the chant letters *aeuia*. The `reversed` rows of `wordscan.py` were also grouped by line and page: only Latin 7161 stands out. Munich Clm 13501 view 180 (*aitneipas*) was looked at on the image: ink showing through the leaf. With moved vowels as well, the real key gives no more than the wrong keys |
 | 7 Number ciphers | `numscan.py`, `rank_num.py` finished on all 33 files: nothing new. Runs of six or more numbers (figures, Roman numerals, ordinals) were turned into letters with six alphabets: 12,320 runs, 1,738 after calendars and counting are taken out, 83 above the margin. All 83 were looked at in the list and 19 pages in context: calendars, chronicle and lunar tables, indexes, accounts. Two are real and long known, Bede's example *caute age* (3 1 20 19 5 1 7 5, in De temporum ratione) in Valenciennes 174 f. 45v and Oxford, St John's College 17 f. 67r, found without being looked for. Planted texts pass the filter and the margin in 75% of cases at 12 numbers and 98% at 40 (63% and 94% with one number in ten misread); at 8 numbers about half. Not covered: numbers mixed with words, one number for a whole word, keys with several numbers for a letter |
 | Recall test with planted ciphers | run on page images, see below. Not run in text alone |
 
@@ -63,6 +64,20 @@ into its book and scored with the sweep's own code. Passages found among the fir
 `rank_runs.py` was written after seeing 11 of the pages; on the 14 others it finds 75% of lines and 100% of three-line passages. The raw line
 scan flags 100% of whole coded lines and 36% of single coded words. The word scan finds the right key for 4% of single words (backwards: 12%).
 
+**Backwards words, second scan** (`scripts/recall_back.py`, 1 Jan 2027): planted in machine text, not in images, in 300 pages. Share of planted passages
+strong enough to have been read in the list (strength 30, or 26 with about half the longer words turned):
+
+| Planted (each word turned) | 0% misread | 10% | 20% | 30% |
+|---|---|---|---|---|
+| two words | 0% | 0% | 0% | 0% |
+| four words | 11% | 1% | 0% | 1% |
+| one line | 50% | 20% | 8% | 1% |
+| three lines | 98% | 89% | 57% | 30% |
+
+Whole lines turned give the same within a few points. Coded words on page images are misread more often than plain ones, so the right-hand columns are
+the safer guide. The lists also keep at most three pages a book and stop at 45 rows. The 0% in the table above is for the older rankings, not this scan.
+For backwards words with moved vowels the list was not read down to strength 30, so no share is given.
+
 **Single words** (`scripts/recall_img.py`, lines read one by one, 25 pages, 509 words): read exactly 6% coded, 32% when the same letters are
 pasted in again. Where that paste came back perfect (162 words): 8% of the coded twins (4-13% over pages). A first run on images at 60% of
 the size gave the same 6%. Two readers (CATMuS 1.6.0 and 1.5.0) differ on 77% of coded words, 44% of pastes, 10% of untouched words.
@@ -84,7 +99,7 @@ Write-ups: `targets/saintomer1413` and `targets/vowelnotes` (Arras, Troyes 1182,
 *Nec mapa tu terge nasum occulosque fluentes*, twice (do not wipe nose and eyes with the cloth). Written up in `targets/clairvauxfool` and `targets/vowelnotes`. Troyes shows a weakness of the scans: where x is misread as r, the words
 do not decipher, and the line ranks low.
 
-**Done since:** reversed syllables and number ciphers, both with nothing new (table above). Use `rank_runs.py` for anything longer than one line.
+**Done since:** reversed syllables, number ciphers and words written backwards, all with nothing new (table above). Use `rank_runs.py` for anything longer than one line.
 Images: IRHT does not want bots, so open its pages singly in a browser; BnF's openapi.bnf.fr caps an image at 1,500 px high.
 
 Digits for vowels (1,577 rows): 1-5 read as a e i o u gives 16 common words, wrong orders 17 on average; nothing. The 18 acrostic pages: the
