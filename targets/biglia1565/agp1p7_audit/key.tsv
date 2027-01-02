@@ -1,0 +1,26 @@
+cipher_code	type	plaintext_value	confidence	notes
+0	paired_letter	g,m	sure	10-digit paired-letter (Meister 1906 Key 26 family; non usare doppie)
+1	paired_letter	c,p	sure	Consonant-only pair (0 multi-digit word endings)
+2	paired_letter	e,s	sure	Vowel e + s
+3	paired_letter	l,u,v	sure	Vowel u/v + l
+4	paired_letter	i,t	sure	Vowel i + t
+5	paired_letter	a,n	sure	Vowel a + n
+6	paired_letter	d,f	sure	Consonant-only pair (0 multi-digit word endings)
+7	paired_letter	o,r	sure	Vowel o + r
+8	paired_letter	b,z	sure	Consonant-only pair (b + z / northern Italian soft c: Zasio, senza, prudenza, sforzo)
+9	paired_letter	q,h	sure	Standalone 9 = et/e (39x); inside words rare
+00	nulla_separator	<WORD_SPACE>	sure	Placed after every word & Sinonimo except line start/end (Meister Key 26 rule)
+9'7	syllable_or_sinonimo	che/chi	sure	Overhead dot on 9; used standalone (68x) and medially (suplichi, manchera)
+5'9	syllable_or_sinonimo	qua	sure	Overhead dot on 5; used standalone and medially (quattro, quanto, quali, quale)
+6'9	syllable_or_sinonimo	que	sure	Overhead dot on 6; proves 1456'9=cinque (5 Dec 1565), 6356'9=dunque, 6'937=quello, 6'934=quelli
+1'9	sinonimo	per	sure	Overhead dot on 1 (also written 19)
+4'9	sinonimo	non	sure	Overhead dot on 4 (23x)
+30' / 3'0	sinonimo	questo	sure	Overhead dot; followed by 00 Nulla produces '000' (11x)
+40' / 4'0	sinonimo	quel/quello	sure	Overhead dot; followed by 00 Nulla produces '000' (12x)
+1'1	sinonimo	N.S. / Sua Santita / Papa	sure	Overhead dot on first 1 (19x); Pope Pius IV (corrects Dudout's S.M. inversion)
+2'1	sinonimo	Imperatore / S.M.	sure	Overhead dot on 2 (19x); Emperor Maximilian II (corrects Dudout's 'se' misreading in Letter 2)
+8'7	sinonimo	connubio	sure	Overhead dot on 8 (clerical marriage negotiation)
+1'5	sinonimo	Turco	sure	Overhead dot on 1
+9'4	sinonimo	pace	sure	Overhead dot on 9
+4'5	sinonimo	V.S.	probable	Overhead dot on 4 (recipient in Rome)
+1886 / 10869	terminal_nulls	<END_CONSONANT_NULLS>	sure	Meister 1906 rule: 4-5 pure consonant digits (1,0,8,6,9 = 0 vowels) appended at end of cipher body & date
