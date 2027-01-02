@@ -36,9 +36,10 @@ Strict: a word corrected from the code book alone is a hole.
 
 ## Transcription doubts
 
-- 20 September, hour - read: 3:11 p.m.?; checked: image; the archive has a.m.; not part of the cipher.
 - 2 October, *refreshful* - read: refreshful; checked: image, decode; the contributor has refreshfully. The book has Refreshful.
 - 2 October, *innpeepers* - read: as on the form, underlined there (contributor); checked: image, decode, typed sheet; hole.
+
+The hour of the telegram of 20 September is clear text, not cipher. On the image it looks like 3:11 p.m.; the archive has a.m. This is not settled.
 
 ## Verification
 
