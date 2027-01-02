@@ -40,10 +40,10 @@ Et di Fiandra non ho letere del [Duca di Parma] piu fr[e]sche che deli uenticin[
 
 The hope of human help is indeed very long delayed, and in the meantime there is much suffering here, and the disorders and confusions written of at other [times] continue; and among other things, for many days now the [soldiers] of the garrison have not had a single soldo [of] pay, and only with great difficulty are they [supplied] with bread.
 
-No word comes of the [acceptance] of the bill of exchange in Antwerp so as to [recover] the balance of the fifteen thousand scudi; and what is [worse], on the report of Desportes, Mayenne presumes — and writes [it] to me — that I hold from Rome the order [for] sixty thousand scudi in all for the [subsidy] for four months of the garrison, upon which he places great [reliance].
+No word comes of the [acceptance] of the bill of exchange in Antwerp so as to [recover] the balance of the fifteen thousand scudi; and what is [worse], on the report of Duportes, Mayenne presumes — and writes [it] to me — that I hold from Rome the order [for] sixty thousand scudi in all for the [subsidy] for four months of the garrison, upon which he places great [reliance].
 
 And I, who have no other letters from you than that of [22] January, have nothing to answer him, except that I understand three couriers from Lyon have been intercepted within a few [days], with whom letters were [perhaps] coming to me, while in the meantime I have no [order] whatsoever concerning this.
 
-And it adds to our [distress] that by no route whatever can we even ascertain, since the dispatch from Desportes, what progress the [forces] of [His Holiness] led by the Lord Duke of [Montemarciano] are making on their way.
+And it adds to our [distress] that by no route whatever can we even ascertain, since the dispatch from Duportes, what progress the [forces] of [His Holiness] led by the Lord Duke of [Montemarciano] are making on their way.
 
 And from Flanders I have no letters from [the Duke of Parma] more [recent] than [25] April, and from [those] he writes to [Mayenne] it seems that the troubles in Friesland are likely to [impede] or at least delay his coming into [France]; things which consequently add to our present [suffering] suspicions and fear of the [future], and keep men's minds greatly wavering.
