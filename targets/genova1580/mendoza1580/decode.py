@@ -1,4 +1,4 @@
-"""Pedro de Mendoza to Philip II, Genoa, February to December 1580: cipher Cp.30. Standard library only.
+"""Pedro de Mendoza to Philip II, Genoa, January to December 1580: cipher Cp.30. Standard library only.
 The key is that of the letters of 1581 (../mendoza1581/key.tsv and key-additions.tsv) with those added for 1582
 (../mendoza1582/key-additions.tsv); nothing is added here. The functions are those of ../mendoza1581/decode.py, which also explains the file formats.
 python decode.py          writes decryption_NNN.txt, the key's output line by line, nothing corrected
@@ -13,7 +13,9 @@ _s = importlib.util.spec_from_file_location('decode_mendoza1581_for_1580', HERE.
 base = importlib.util.module_from_spec(_s)
 _s.loader.exec_module(base)
 _key1581 = base.load_key()
-LETTERS = ('117', '123', '127', '129', '131', '138', '144', '157', '159', '162', '171', '172', '173', '185', '187', '235', '237', '239')
+LETTERS = ('108', '110', '117', '119', '123', '125', '127', '129', '131', '134', '136', '138', '140',
+           '141', '144', '150', '157', '159', '162', '164', '171', '172', '173', '185', '187', '235',
+           '237', '239')
 
 
 def load_key():

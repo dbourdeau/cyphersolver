@@ -1,4 +1,4 @@
-# Pedro de Mendoza to Philip II, Genoa, 23 December 1581 (AGS, EST,LEG,1414, no. 177): English translation
+# Pedro de Mendoza to Philip II, Genoa, 23 December 1580, dated 1581 on this copy by a slip (AGS, EST,LEG,1414, no. 177): English translation
 
 {clear text}, read loosely or summarised. [word] = a hole in the Spanish, given here by the sense or the clerk's decipherment.
 

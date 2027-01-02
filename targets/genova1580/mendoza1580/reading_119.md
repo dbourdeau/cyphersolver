@@ -1,0 +1,7 @@
+# Pedro de Mendoza to Philip II, Genoa, 19 February 1580 (AGS, EST,LEG,1413, no. 119): reading, Spanish
+
+{clear text}, read loosely or summarised, and not counted. [word] = a hole: the key gives something else there (words_119.txt), and the word is the one the sense or the clerk's decipherment wants. The spelling is the cipher's; punctuation, capitals, accents, v, j, ç and ñ are added.
+
+{Después he rescebido una carta del señor de Cucarelo, y me ha pedido que lo suplique a V. Md.} Dize bien que [el] Duque de Saboya, como tiene fin de hazer salida a la marina por sus tieras, no dexará de yr sienpre tentando a él y a los [demás] de aquel contorno hasta salir con su intento, porque le será de [gran] beneficio [a] su estado, y que me dará aviso de lo que se entendiere en esta materia.
+
+El Conde Juan Coconato me ha enbiado a dezir que quiere hazer algunos servicios a V. Md. de mucha qualidad, como más particularmente dirá al Marqués de [Ayamonte], a quien he advertido que mire cómo trata con él, porque miente y sirve a [ratos] [de] [espía] doble. Ofrésceme traer al servicio de V. Md. al Fragoso, y que le hará venir con su galera [a] do yo le señalare. [Respondíle] con el que me habló en su nonbre que, buelto que sea del Marqués de Ayamonte, a quien dará tan bien parte desto, que después hablaremos, y quiçá con más commodidad, pues no se assegura al presente entrar en el lugar por el mal contagioso.
