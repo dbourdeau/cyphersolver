@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "target": "abbott1907",
-  "title": "W. Abbott coded postcards, April–November 1907 (HCPortal 1372, 1385, 1389, 1391, 1394, 1396; catalogues 7198, 7200–7204)",
+  "title": "W. Abbott coded postcards, April–November 1907 (HCPortal 1372, 1385, 1389, 1391, 1394, 1396; catalogues 7198, 7200–7204), and a card the other way, 15 February 1908 (HCPortal 1400)",
   "documents": [
     {
       "id": "7200",
@@ -170,6 +170,34 @@
         "by": "mixed",
         "source": "Visual transcription from HCPortal 1372 scan (pc_hcp_53_adr-large.jpg, rotated 90 deg CCW; see sources.tsv), resolving L03 vtvbm (usual) and verifying L05 M. & L.t: gspn. and L06 zpvs. (your)."
       }
+    },
+    {
+      "id": "hcp1400",
+      "read": "read in part",
+      "shelfmark": "Historical Cryptology Portal 1400, pc_hcp_81 (not in the catalogue)",
+      "date": "1908-02-15",
+      "year": 1908,
+      "country": "England",
+      "language": "English",
+      "route": "Chudleigh to Miss D., Gaunts House, Wimborne, Dorset",
+      "cleartext_in_document": "none",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "No cleartext copy; prior partial reading in JOPPA5/hcsolve ciphers/hcp-1400 (October 2026)."
+      },
+      "length": {
+        "tokens": 51,
+        "distinct": 21,
+        "unit": "letters",
+        "measured": true,
+        "file": "cards/hcp1400/transcription.txt"
+      },
+      "transcription": {
+        "by": "mixed",
+        "source": "Bryce Adams (issue #6199) from the HCPortal scan, corrected in two words by the review (dbset, ljoe); the corrections are not yet confirmed by the contributor. The four initials inside the text are counted (h or L is doubtful in each pair); S. F. above the text is left out as a header."
+      }
     }
   ],
   "system": {
@@ -197,7 +225,7 @@
     "prior_solution": {
       "exists": "online",
       "found": "before attempt",
-      "where": "JOPPA5/hcsolve (ciphers/hcp-1372, hcp-1385, hcp-1389, hcp-1391, hcp-1394, hcp-1396; 30 October 2026) by pavuk, establishing the Caesar -1 key and prior readings for all six cards.",
+      "where": "JOPPA5/hcsolve (ciphers/hcp-1372, hcp-1385, hcp-1389, hcp-1391, hcp-1394, hcp-1396; 30 October 2026) by pavuk, establishing the Caesar -1 key and prior readings for all six cards. Card HCPortal 1400: ciphers/hcp-1400 (October 2026), key and body of the text.",
       "used": true
     },
     "inputs": [
@@ -234,13 +262,24 @@
       "what": "Added card 7198 (HCPortal 1372, 1907-07-22) under cards/7198/ after review of PR #3795: resolved L03 vtvbm (usual), corrected L05 M. & L.t: gspn. and L06 zpvs. (your), treated L04 N. - L. (key M. K., read L. K.) as two holes as on card 7204 (20/22 words = 90.9%), cited pavuk hcsolve hcp-1372 (30 Oct 2026), reran replay across all 6 cards (117/124 words = 94.4%, 0 unmarked), and reran the 5,000-trial shuffled-key English trigram control on 7198 (56 letters, 22 words: z = +6.729, 0/5,000 exceedances, p = 0.0002).",
       "result": "worked"
     },
-    {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
+    {
+      "date": "2027-01-01",
+      "kind": "verification",
+      "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.",
+      "result": "worked"
+    },
+    {
+      "date": "2027-01-02",
+      "kind": "reading",
+      "what": "Seventh card added (HCPortal 1400, 15 Feb 1908, Chudleigh to Wimborne; Bryce Adams, issue #6199): the same Caesar key, published for this card by Pavuk in October 2026. Two words corrected on the full-size scan (dbset = cards, ljoe = kind), not yet confirmed by the contributor. 10 of 16 words, with the four initials inside the text counted as holes; replay across 7 cards 127 of 140.",
+      "result": "worked"
+    }
   ],
   "outcome": {
-    "class": "read",
+    "class": "read in part",
     "key": "recovered",
     "method": "read from existing decipherment",
-    "method_basis": "Applied and verified the Caesar -1 shift established in JOPPA5/hcsolve across all three 1907 W. Abbott postcards, completing the readings of 7200 and 7203 and preserving the unresolved 3-letter group on 7204.",
+    "method_basis": "Applied and verified the Caesar -1 shift established in JOPPA5/hcsolve across all three 1907 W. Abbott postcards, completing the readings of 7200 and 7203 and preserving the unresolved 3-letter group on 7204. Card HCPortal 1400 (1908): the same key, published for it by Pavuk in October 2026.",
     "contribution": [
       "transcription"
     ],
@@ -257,19 +296,31 @@
       {
         "who": "pavuk",
         "role": "solution",
-        "note": "Established the Caesar -1 key and prior readings in JOPPA5/hcsolve (hcp-1372, 1385, 1389, 1391, 1394, 1396; 30 October 2026)."
+        "note": "Established the Caesar -1 key and prior readings in JOPPA5/hcsolve (hcp-1372, 1385, 1389, 1391, 1394, 1396; 30 October 2026), and hcp-1400, key and body of the text, October 2026."
       },
       {
         "who": "agp1p7",
         "role": "transcription",
         "note": "Visual transcriptions completing 7198 (resolving L03 vtvbm = usual), 7200, 7201, 7202, and 7203, verification of 7204, consolidated key table, and mechanical replay (with AI assistance (Gemini)).",
         "date": "2026-12-25"
+      },
+      {
+        "who": "bryceadams",
+        "role": "transcription",
+        "note": "HCPortal 1400 (issue #6199): transcription, and the greeting and closing (My ... Girl, your ... Boy), which the earlier partial reading does not have. Two words corrected by the review.",
+        "date": "2027-01-02",
+        "source": "https://github.com/dbourdeau/cyphersolver/issues/6199"
       }
     ],
     "texts": [
       {
         "doc": "7200",
-        "reading_review": {"grade": "B", "by": "PR review of #2941 (AI agent, for the maintainers); not a person", "date": "2026-12-21", "note": "Plain English love-card messages under Caesar -1; 7200 lines 1-2 and 7204 L03 checked on the 1024 px scans; 7200 L04 (Tea trips / Pa. trust) and 7204 N. & L. (read L. K.) are second readings counted as holes; 7204 yef open."},
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #2941 (AI agent, for the maintainers); not a person",
+          "date": "2026-12-21",
+          "note": "Plain English love-card messages under Caesar -1; 7200 lines 1-2 and 7204 L03 checked on the 1024 px scans; 7200 L04 (Tea trips / Pa. trust) and 7204 N. & L. (read L. K.) are second readings counted as holes; 7204 yef open."
+        },
         "language": "en",
         "state": "read",
         "summary": "My Own Dearest, I cant say I am in favour with {Tea trips}. L. K. from your L. Girl.",
@@ -286,7 +337,12 @@
       },
       {
         "doc": "7201",
-        "reading_review": {"grade": "B", "by": "PR review of #2941 (AI agent, for the maintainers); not a person", "date": "2026-12-21", "note": "Plain English love-card messages under Caesar -1; 7200 lines 1-2 and 7204 L03 checked on the 1024 px scans; 7200 L04 (Tea trips / Pa. trust) and 7204 N. & L. (read L. K.) are second readings counted as holes; 7204 yef open."},
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #2941 (AI agent, for the maintainers); not a person",
+          "date": "2026-12-21",
+          "note": "Plain English love-card messages under Caesar -1; 7200 lines 1-2 and 7204 L03 checked on the 1024 px scans; 7200 L04 (Tea trips / Pa. trust) and 7204 N. & L. (read L. K.) are second readings counted as holes; 7204 yef open."
+        },
         "language": "en",
         "state": "read",
         "summary": "My Dearest, how strange we are both alike with this Interior. Thanks for yours. L. K. own L. Girl.",
@@ -302,7 +358,12 @@
       },
       {
         "doc": "7202",
-        "reading_review": {"grade": "B", "by": "PR review of #2941 (AI agent, for the maintainers); not a person", "date": "2026-12-21", "note": "Plain English love-card messages under Caesar -1; 7200 lines 1-2 and 7204 L03 checked on the 1024 px scans; 7200 L04 (Tea trips / Pa. trust) and 7204 N. & L. (read L. K.) are second readings counted as holes; 7204 yef open."},
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #2941 (AI agent, for the maintainers); not a person",
+          "date": "2026-12-21",
+          "note": "Plain English love-card messages under Caesar -1; 7200 lines 1-2 and 7204 L03 checked on the 1024 px scans; 7200 L04 (Tea trips / Pa. trust) and 7204 N. & L. (read L. K.) are second readings counted as holes; 7204 yef open."
+        },
         "language": "en",
         "state": "read",
         "summary": "My Own Dearest, Many thanks for card. I only have this one to send. \"Hard Times.\" L. K. s from your own L. Girl.",
@@ -318,7 +379,12 @@
       },
       {
         "doc": "7203",
-        "reading_review": {"grade": "B", "by": "PR review of #2941 (AI agent, for the maintainers); not a person", "date": "2026-12-21", "note": "Plain English love-card messages under Caesar -1; 7200 lines 1-2 and 7204 L03 checked on the 1024 px scans; 7200 L04 (Tea trips / Pa. trust) and 7204 N. & L. (read L. K.) are second readings counted as holes; 7204 yef open."},
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #2941 (AI agent, for the maintainers); not a person",
+          "date": "2026-12-21",
+          "note": "Plain English love-card messages under Caesar -1; 7200 lines 1-2 and 7204 L03 checked on the 1024 px scans; 7200 L04 (Tea trips / Pa. trust) and 7204 N. & L. (read L. K.) are second readings counted as holes; 7204 yef open."
+        },
         "language": "en",
         "state": "read",
         "summary": "My own Dearest, what a nice change to the usual this morning. Many thanks. L. K. from your own K. Girl.",
@@ -334,7 +400,12 @@
       },
       {
         "doc": "7204",
-        "reading_review": {"grade": "B", "by": "PR review of #2941 (AI agent, for the maintainers); not a person", "date": "2026-12-21", "note": "Plain English love-card messages under Caesar -1; 7200 lines 1-2 and 7204 L03 checked on the 1024 px scans; 7200 L04 (Tea trips / Pa. trust) and 7204 N. & L. (read L. K.) are second readings counted as holes; 7204 yef open."},
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #2941 (AI agent, for the maintainers); not a person",
+          "date": "2026-12-21",
+          "note": "Plain English love-card messages under Caesar -1; 7200 lines 1-2 and 7204 L03 checked on the 1024 px scans; 7200 L04 (Tea trips / Pa. trust) and 7204 N. & L. (read L. K.) are second readings counted as holes; 7204 yef open."
+        },
         "language": "en",
         "state": "read",
         "summary": "My Own D. K. Boy, very wet night {xde?}. My {L. K.} from your Own D. K. Girl.",
@@ -354,8 +425,14 @@
         "state": "read",
         "summary": "My Own L. K. Boy, I will try for Usual \"Thursday\" — {L. K.}. L. & K.s from your Own L. K. Girl.",
         "read_share": 0.9091,
-    "floor_used": true,
-    "reading_review": {"grade": "B", "by": "PR review of #3795 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Plain English love card under Caesar -1, in the same words as the sister cards; 20 of 22 words come whole from the key. The initials after Thursday (key M. K., read L. K.) are two holes. Short-text rule: under 40 words, two holes."},
+        "floor_used": true,
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #3795 (AI agent, for the maintainers); not a person",
+          "reader_kind": "model",
+          "date": "2026-12-26",
+          "note": "Plain English love card under Caesar -1, in the same words as the sister cards; 20 of 22 words come whole from the key. The initials after Thursday (key M. K., read L. K.) are two holes. Short-text rule: under 40 words, two holes."
+        },
         "cipher_words": 22,
         "holes": 2,
         "transcription": [
@@ -364,15 +441,38 @@
         "decryption": "cards/7198/decryption.txt",
         "reading": "cards/7198/reading.md",
         "translation": "cards/7198/translation.md"
+      },
+      {
+        "doc": "hcp1400",
+        "label": "Card from Chudleigh to Wimborne, 15 February 1908 (HCPortal 1400)",
+        "language": "en",
+        "state": "read in part",
+        "summary": "My [initials] Girl, please excuse {this} cards, only kind I {have}. Your [initials] Boy.",
+        "read_share": 0.625,
+        "cipher_words": 16,
+        "holes": 6,
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #6199 (AI agent, for the maintainers); not a person",
+          "reader_kind": "model",
+          "date": "2027-01-02",
+          "note": "A short natural message in plain English; 10 of 16 words. Two words are doubtful, and the four initials inside the text are open."
+        },
+        "transcription": [
+          "cards/hcp1400/transcription.txt"
+        ],
+        "decryption": "cards/hcp1400/decryption.txt",
+        "reading": "cards/hcp1400/reading.md",
+        "translation": "cards/hcp1400/translation.md"
       }
     ],
     "key_file": [
       "key.tsv"
     ],
-    "fraction_read": 0.9435,
+    "fraction_read": 0.9071,
     "fraction_read_method": "measured",
     "fraction_read_unit": "words",
-    "fraction_read_source": "117 of 124 cipher words exact in replay.tsv across 6 cards (7 unread: yef on 7204, and the second readings Tea trips on 7200, L. K. on 7204, and L. K. on 7198, counted as holes; 7200 is 17/19, read under the short-text floor; 7204 is 15/18 = 83.3%; 7198 is 20/22 = 90.9%).",
+    "fraction_read_source": "127 of 140 cipher words exact in replay.tsv across 7 cards (117 of 124 on the six cards of 1907; 10 of 16 on HCPortal 1400). Holes: yef on 7204; the second readings Tea trips on 7200, L. K. on 7204 and L. K. on 7198; [this], [have] and the four initials on HCPortal 1400. 7200 is 17/19, 7204 is 15/18 = 83.3%, 7198 is 20/22 = 90.9%. S. F. above the text of HCPortal 1400 is a header and is not counted. The class is read in part because HCPortal 1400 has 62.5%.",
     "gaps": [
       {
         "item": "7204 L03 w1 (yef -> xde)",
@@ -393,6 +493,16 @@
         "item": "7198 L04 w2-w3 (N. - L.)",
         "blocker": "too-short",
         "detail": "The card has N. - L.; the key gives M. K.; read L. K. by analogy with the sister cards (as on card 7204); counted as two holes."
+      },
+      {
+        "item": "HCPortal 1400 L03 w1 and L04 w4 (uijt, ibwf)",
+        "blocker": "illegible",
+        "detail": "One letter of each is not clear on the scan; [this] and [have] are counted as holes."
+      },
+      {
+        "item": "HCPortal 1400 L01 w2-w3 and L05 w2-w3 (the initials E. h. and S. h.)",
+        "blocker": "too-short",
+        "detail": "The second letter of each pair is h or L. Counted as four holes."
       }
     ],
     "first_break": false,

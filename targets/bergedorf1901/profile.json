@@ -1,0 +1,218 @@
+{
+ "schema_version": 1,
+ "target": "bergedorf1901",
+ "title": "Postcard in private signs from Sande bei Bergedorf to Lütjenburg, 22 February 1901 (HCPortal 897 and 1181)",
+ "documents": [
+  {
+   "id": "1901-02-22",
+   "read": "read",
+   "shelfmark": "Postcard collection of Tobias Schrödel, HCPortal cryptograms 897 and 1181 (one card, scanned twice)",
+   "date": "22 February 1901",
+   "year": 1901,
+   "country": "Germany",
+   "route": "Sande bei Bergedorf -> Lütjenburg",
+   "places": {
+    "from": "Sande bei Bergedorf",
+    "to": "Lütjenburg"
+   },
+   "language": "German",
+   "pages": 1,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No clear copy is known. Place and date are in clear above the text."
+   },
+   "length": {
+    "tokens": 201,
+    "distinct": 22,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://api.hcportal.eu/media/2751/conversions/cpc_1901-02-23_DE_Bergedorf_DE_Lutjenburg-in-Ostholstein__pic-large.jpg",
+    "image_quality": "good",
+    "notes": "Bryce Adams with AI tools (issue #6157). All four lines compared with the full-size scan by an AI agent of the maintainers; no difference."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "One private sign for each letter, 22 signs; ch has its own sign, ü is u with two dots, and one tall slash stands for both d and s.",
+  "symbol_kind": "symbols",
+  "distinct_symbols": 22,
+  "diacritics": {
+   "used": true
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "random",
+  "word_division": "kept",
+  "doubled_letters": "written twice",
+  "sibling_key": "None known.",
+  "notes": "The double slash value (d in 9 places, s in 5) is decided by the sense."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "hcsolve hcp-897 (Tomáš Pavuk, 3 Nov 2026) tried the card and read nothing. Schrödel's books were not checked.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "unknown",
+  "tools": [
+   "a Python script of the contributor (issue #6157)"
+  ],
+  "models": [
+   "Antigravity / Gemini (the contributor's statement in issue #6157)"
+  ],
+  "first_date": "2027-01-02",
+  "last_date": "2027-01-02"
+ },
+ "solution": [
+  {
+   "date": "2027-01-02",
+   "kind": "transcription",
+   "what": "Bryce Adams transcribed the four lines from enlarged crops of the portal's scan: 201 signs, 41 words.",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-02",
+   "kind": "solver",
+   "technique": [
+    "repeat/pattern analysis",
+    "language-model scoring"
+   ],
+   "what": "The sign table was recovered from word patterns and a German letter model, without outside text (the contributor's account).",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-02",
+   "kind": "reading",
+   "what": "The table gives 35 of 41 words letter for letter; in five more the tall slash is s, not d; one word has a supplied i.",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-02",
+   "kind": "verification",
+   "what": "The review compared all four lines with the full-size scan and found HCPortal 1181 to be a second scan of the same card. The build recounted the signs and corrected five counts of the key table.",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-02",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Statistical validation (docs/_validate.py): 201 tokens, 22 types, de-modern order 4: reading -2.244 per letter; random keys -6.994 (z 7.8); key annealed onto shuffled ciphertext best -4.147 (mean -4.307, z 22.6); annealer on the real text -2.227. Verdict: pass.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "Recovered from the card alone; no clear copy and no other text in these signs is known.",
+  "key_evidence": "22 signs give connected German in all four lines; 40 of 41 words with nothing supplied.",
+  "contribution": [
+   "key recovered",
+   "transcription"
+  ],
+  "provenance": "contributed",
+  "verification": [
+   "independent verification",
+   "statistical test"
+  ],
+  "fraction_read": 0.9756,
+  "fraction_read_unit": "words",
+  "fraction_read_method": "measured",
+  "fraction_read_source": "replay.tsv: 40 of 41 cipher words (35 exact, 5 with the second value of the tall slash); 1 hole, Nachm[i]ttag",
+  "key_file": "key.tsv",
+  "gaps": [
+   {
+    "item": "L1 word 8, the i of Nachmittag",
+    "blocker": "illegible",
+    "detail": "A fleck of ink may be a crowded i; it is supplied in the reading."
+   }
+  ],
+  "credits": [
+   {
+    "who": "bryceadams",
+    "role": "solution",
+    "date": "2027-01-02",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/6157",
+    "note": "Bryce Adams, https://bryce.se: transcription, key, reading and translation (issue #6157, CC BY 4.0), with AI tools."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "1901-02-22",
+    "label": "Postcard from Sande bei Bergedorf, 22 February 1901",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.txt",
+    "translation": "translation.txt",
+    "language": "de",
+    "state": "read",
+    "read_share": 0.9756,
+    "cipher_words": 41,
+    "holes": 1,
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #6157 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2027-01-02",
+     "note": "Connected, natural German love card; one letter open."
+    },
+    "summary": "Thanks for a card that came in the afternoon; the writer hopes for a favourable answer from a third person, promises a letter on Sunday, and sends greetings and a kiss."
+   }
+  ],
+  "validation": {
+   "date": "2027-01-02",
+   "model": "de-modern",
+   "file": "validation.tsv",
+   "tokens": 201,
+   "types": 22,
+   "tokens_per_type": 9.14,
+   "score": -2.244,
+   "nulls": {
+    "random keys": {
+     "n": 200,
+     "mean": -6.994,
+     "sd": 0.612,
+     "max": -5.677,
+     "z": 7.8,
+     "p": 0.005
+    },
+    "shuffled refit": {
+     "n": 6,
+     "mean": -4.307,
+     "sd": 0.091,
+     "max": -4.147,
+     "z": 22.6,
+     "p": 0.1429
+    }
+   },
+   "power": -2.227,
+   "verdict": "pass",
+   "notes": "claimed per-occurrence score -2.119; polyphony 0.025; 0 unread tokens left out; annealer on the real text from random keys reached -2.227"
+  }
+ }
+}
