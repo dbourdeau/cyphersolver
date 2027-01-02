@@ -488,6 +488,7 @@ The best value from the context, not good enough to count as read: `[?word]` in 
 | `fuco` | cure | 1.43 |
 | `fuidor` | concertar | 3R.31, 4R.34 |
 | `gadus` | dignos | 1.37 |
+| `galga` | diga | 1.19 |
 | `gar` | de lo | 4R.15 |
 | `gordete` | descontento | 2L.45 |
 | `gre` | desta | 4L.39 |
