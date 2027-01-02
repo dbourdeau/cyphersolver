@@ -27,10 +27,11 @@ Spaces are often missing in the print (*zovdone*, *zovteene*), so the cut into 5
 
 ## Transcription doubts
 
-- *zovte[e]ne*, *gsi[e]oet*, *a[e]wesuitioh*: the letter in [ ] can be c or e on the scan. Only e gives a word (*see*, *friends*, *advertising*). These are the three words left out of the count from the image alone.
-- *Rm*: R, K, B or H.
-- A second AI reader copied the notice without the key or the reading ([blind_copy.txt](blind_copy.txt)). The two copies agree letter for letter except at the three places above, where the second has c, with e as the other possibility. It also lists the letters whose print is weak. At each of them the key gives a word with the letter as copied, except in *Rm*, *me*, *das* and *tedoeu*.
-- *Jdas eo*: there is a clear space before *eo*, so the words are *I ca[n] do*, not *I care*.
+- *zovte[e]ne*, *gsi[e]oet*, *a[e]wesuitioh* - read: e; checked: image, decode, transcription; the letter in [ ] can be c or e on the scan, and only e gives a word (*see*, *friends*, *advertising*). These are the three words left out of the count from the image alone.
+- *Rm* - read: open; checked: image, decode, transcription; the first letter can be R, K, B or H.
+- *Jdas eo* - read: I ca[n] do; checked: image, decode, transcription; there is a clear space before *eo*, so the words are not *I care*.
+
+A second AI reader copied the notice without the key or the reading ([blind_copy.txt](blind_copy.txt)). The two copies agree letter for letter except at the first three places above, where the second has c, with e as the other possibility. It also lists the letters whose print is weak. At each of them the key gives a word with the letter as copied, except in *Rm*, *me*, *das* and *tedoeu*. The review of 2 January 2027 did not open the image.
 
 ## Remaining gaps
 

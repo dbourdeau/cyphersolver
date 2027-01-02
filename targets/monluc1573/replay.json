@@ -1,41 +1,41 @@
 {
  "folder": "monluc1573",
  "sources": {
-  "key": "key_A.tsv, key_B.tsv",
-  "transcription": "transcription.txt",
-  "reading": "reading.txt"
+  "key": "key_A.tsv, key_B.tsv, key_C.tsv",
+  "transcription": "transcription.txt, transcription_C.txt, transcription_D.txt",
+  "reading": "reading.txt, reading_C.txt, reading_D.txt"
  },
  "word_basis": "words of the reading in the cipher passages",
  "words": {
-  "exact": 210,
-  "i/y": 0,
+  "exact": 1744,
+  "i/y": 4,
   "polyphony": 0,
-  "marked": 9,
+  "marked": 250,
   "silent": 0,
   "dropped": 0,
   "unread": 0,
   "no-value": 0,
-  "added": 2,
-  "counted": 219,
-  "exact_pct": 95.9,
-  "exact_iy_pct": 95.9,
-  "exact_iy_polyphony_pct": 95.9,
+  "added": 52,
+  "counted": 1998,
+  "exact_pct": 87.3,
+  "exact_iy_pct": 87.5,
+  "exact_iy_polyphony_pct": 87.5,
   "unmarked_pct": 0.0
  },
  "units": {
-  "exact": 975,
-  "i/y": 0,
+  "exact": 7895,
+  "i/y": 4,
   "polyphony": 0,
-  "marked": 6,
+  "marked": 68,
   "silent": 0,
   "dropped": 0,
   "unread": 0,
   "no-value": 0,
   "added": 0,
-  "counted": 981,
-  "exact_pct": 99.4,
-  "exact_iy_pct": 99.4,
-  "exact_iy_polyphony_pct": 99.4,
+  "counted": 7967,
+  "exact_pct": 99.1,
+  "exact_iy_pct": 99.1,
+  "exact_iy_polyphony_pct": 99.1,
   "unmarked_pct": 0.0
  },
  "lines_without_reading": [],
@@ -43,35 +43,127 @@
  "declared_polyphony": {},
  "values_read_per_sign": {
   "y": {
-   "u": 65,
-   "o": 1
+   "u": 541,
+   "m": 3,
+   "o": 1,
+   "t": 1
+  },
+  "al": {
+   "e": 39,
+   "a": 1
+  },
+  "w": {
+   "a": 168,
+   "i": 1
+  },
+  "ll": {
+   "l": 276,
+   "i": 1
+  },
+  "b": {
+   "p": 211,
+   "b": 2,
+   "r": 1
+  },
+  "th": {
+   "i": 359,
+   "y": 2,
+   "f": 1
+  },
+  "rho": {
+   "i": 146,
+   "u": 1
   },
   "g": {
-   "n": 44,
-   "a": 22
+   "a": 452,
+   "n": 44
+  },
+  "S": {
+   "e": 521,
+   "a": 1
   },
   "m4": {
-   "m": 20,
+   "m": 138,
+   "n": 2,
    "s": 1
   },
+  "q": {
+   "d": 227,
+   "n": 4,
+   "e": 1,
+   "u": 1
+  },
+  "s": {
+   "s": 321,
+   "r": 1,
+   "u": 1,
+   "p": 1
+  },
+  "ph": {
+   "h": 47,
+   "t": 1
+  },
+  "d": {
+   "r": 441,
+   "d": 1,
+   "t": 1
+  },
   "n9": {
-   "n": 23,
-   "l": 1
+   "n": 481,
+   "l": 2,
+   "o": 1
   },
   "o~": {
    "o": 6,
    "m": 1
   },
+  "h": {
+   "c": 97,
+   "u": 1
+  },
+  "K": {
+   "s": 176,
+   "t": 1
+  },
   "D": {
-   "d": 2,
+   "d": 67,
    "b": 1
+  },
+  "E": {
+   "u": 46,
+   "x": 5,
+   "e": 1
+  },
+  "ss~": {
+   "i": 54,
+   "n": 1
+  },
+  "x~": {
+   "x": 10,
+   "z": 3
   }
  },
- "most_values_on_one_sign": 2,
+ "most_values_on_one_sign": 4,
  "values_read_per_sign_3_times_or_more": {
+  "y": {
+   "u": 541,
+   "m": 3
+  },
   "g": {
-   "n": 44,
-   "a": 22
+   "a": 452,
+   "n": 44
+  },
+  "q": {
+   "d": 227,
+   "n": 4
+  },
+  "E": {
+   "u": 46,
+   "x": 5
+  },
+  "x~": {
+   "x": 10,
+   "z": 3
   }
  },
  "most_values_on_one_sign_3_times_or_more": 2,

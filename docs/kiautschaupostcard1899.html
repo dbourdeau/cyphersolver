@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>No moonlight for Djoko: a rhymed card from 1899</title>
+<meta name="description" content="A comic card of the German colony Kiautschou, sent to a schoolboy in 1899. In invented signs his friend Milan teases him in rhyme for loving picture postcards.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- site:nav -->
+<section class="hero">
+  <div class="cipherstrip" translate="no">F V2 P &nbsp; M3 O N2 D S C H E I N2 &nbsp; S C H W A2 P M3 S T &nbsp; D V &nbsp; N2 I C H T<br>f ü r &nbsp; M o n d s c h e i n &nbsp; s c h w ä r m s t &nbsp; D u &nbsp; n i c h t</div>
+  <p class="kicker">Vienna &#8594; Indija, Syrmia &#183; invented alphabet &#183; 21 January 1899 &#183; key from the ciphertext</p>
+  <h1>No moonlight for Djoko: a rhymed card from 1899</h1>
+  <p class="sub">Milan&#8217;s friend does not care for moonlight. He cares for picture postcards, so he gets one more.</p>
+  <p class="meta">Daniel Bourdeau</p>
+</section>
+<main>
+<div class="callout glance">
+<p class="gl-top"><strong>At a glance</strong><span class="gl-res">Key from the ciphertext &#183; partial (24 of 33 cipher words)</span></p>
+<dl>
+<dt>The card</dt><dd>&#8220;Gruss aus Kiautschau&#8221;, a comic card of the new German colony in China. It went to Georg Wojnović junior, a grammar-school pupil in Indija, Syrmia.</dd>
+<dt>Where</dt><dd>HCPortal, cryptogram 1493 (pc_hcp_174); our catalogue no. 11656.</dd>
+<dt>The cipher</dt><dd>One invented sign for each letter, 20 signs, with the words divided. The language is German.</dd>
+<dt>How the key was found</dt><dd>A computer search on the signs alone, without a guessed word. The address, with the name Georg, had been seen.</dd>
+<dt>How much</dt><dd>24 of 33 words come straight from the key. That is 72.7%, just under our bar of 75%.</dd>
+<dt>Still open</dt><dd>Nine words. Three lack a letter or have a wrong one; the others are faint, smeared or at the edge of the print.</dd>
+<dt>Credit</dt><dd>Andrew Beling, with AI agents, for the copy, the key, the reading and the date (<a href="https://github.com/dbourdeau/cyphersolver/pull/6168" rel="noopener">pull request #6168</a>). Tomáš Pavuk described the signs earlier.</dd>
+</dl>
+</div>
+
+<h2 id="rhyme"><span class="num">01</span> A friend who collects cards</h2>
+<figure class="creveal" data-src="reveal/kiautschaupostcard1899.json"></figure>
+<p>The message stands in pencil or pale ink beside the picture. Letters in [ ] are not on the card as the key needs them; [&hellip;] is not read.</p>
+<blockquote lang="de" translate="no"><p>Lieber Djoko!<br>Für Mondschein schwärmst Du nicht, ach nein,<br>doch Karten, lieber Djoko, im Mon[d]enschein,<br>die ma[c]hen unendliche Freude Dir,<br>drum se[n]d ich Di[r] [h]eut eine solche [&hellip;] [&hellip;]ier.<br>Dein Milan, [stud]. [med].</p></blockquote>
+<blockquote><p>Dear Djoko! You are not one to swoon over moonlight, oh no; but cards, dear Djoko, in the moonlight, those give you endless joy, and so I am sending you one such today [&hellip;]. Your Milan, [student of medicine?].</p></blockquote>
+<p>Djoko is a short form of Đorđe, the Serbian form of George. The address has Georg. So the name in the cipher fits the name in clear.</p>
+
+<h2 id="date"><span class="num">02</span> Not 1901</h2>
+<p>Our catalogue had the card at about 1901, because it took the stamp for one of 2 heller. Andrew Beling reads the stamp as 2 kreuzer, and the Vienna postmark as 21.1.9., with the last figure worn. Germany leased Kiautschou in March 1898, so the year is 1899. We did not check the postmark.</p>
+
+<h2 id="key"><span class="num">03</span> The key is on the card</h2>
+<p>The first search failed: it read the signs in the wrong direction. The last line stops short with a full stop and a dash, and that gave the true direction. Then German stood far ahead of Croatian, Serbian and Hungarian.</p>
+<p>Run again on the final copy, with the word breaks taken out, the search gives 16 of its 18 values right. F and K come from the words <i>für, Freude, Karten</i> and <i>Djoko</i>. The two signs with dots, ä and ü, come from <i>schwärmst</i> and <i>für</i>.</p>
+<p>After the key had been written down and fixed, a faint row of signs up the left margin was understood: it is the alphabet in order, a to r, before it goes under the printed boat. It agrees with all 14 values that occur there. Three of its signs, h, k and l, are weak.</p>
+<p>An earlier description said that about half of the text lies hidden under the picture. That is not so: each line runs on into the next, as in <i>sch-wärmst</i>.</p>
+
+<h2 id="open"><span class="num">04</span> What is open, and what was checked</h2>
+<ul>
+<li><b>Nine words.</b> <i>Mon[d]enschein</i>: the writer left out the d. <i>se[n]d</i> and the second <i>Di[r]</i> have a wrong sign. <i>ma[c]hen</i> and <i>[h]eut</i> have a curl and a smear. <i>[stud]</i> and <i>[med]</i> are very faint. Two words at the end of the rhyme are not read; <i>hier</i> would fit the last.</li>
+<li><b><i>stud</i>.</b> Shape and sense together support it. With it the count is 25 of 33, just over the bar. Three faint signs should not decide that, so the card counts as deciphered in part.</li>
+<li><b>The copies.</b> A second AI reader, without the values, copied the card again and agrees in 151 of 162 places.</li>
+<li><b>The review.</b> For the maintainers an AI agent ran the key again and counted the words. It did not open the scan, so no sign was compared with the image by us. No person has checked the signs or the reading.</li>
+<li><b>Earlier readings.</b> We found none. HCPortal lists the card as not solved. DECODE was not searched.</li>
+<li><b>The image.</b> HCPortal does not allow copies on other sites, so the card is linked and not shown.</li>
+</ul>
+
+<h2 id="sources">Sources</h2>
+<ul>
+<li>HCPortal, <a href="https://crypto.hcportal.eu/dashboard/cryptograms/1493" rel="noopener">cryptogram 1493</a>, with both sides of the card.</li>
+<li>Tomáš Pavuk, <a href="https://github.com/JOPPA5/hcsolve/tree/b337736c70b04e3783a591e6f2c44d5ebb21bf00/ciphers/hcp-1493" rel="noopener">hcsolve, hcp-1493</a>, October 2026: a description of the signs.</li>
+<li>Andrew Beling, with AI agents, <a href="https://github.com/dbourdeau/cyphersolver/pull/6168" rel="noopener">pull request #6168</a>, January 2027.</li>
+</ul>
+<p class="muted">Transcription, key, output of the key, reading, translation and notes: <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/kiautschaupostcard1899"><code translate="no">targets/kiautschaupostcard1899</code></a>.</p>
+</main>
+<!-- site:footer -->
+</body>
+</html>

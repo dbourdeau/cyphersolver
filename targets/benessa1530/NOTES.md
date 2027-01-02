@@ -86,6 +86,24 @@ The cipher is a simple alphabet: one sign for each letter, one sign for *qu*, wo
 
 Independent AI check: pages drawn by lot, 771 of the 1,639 cipher words (47%), were copied again without the key or the reading. No key word was refuted and the counts are the same. No person has compared the readings with the scans.
 
+## Transcription doubts
+
+The review of 2 January 2027 did not open the image; the checks named here are the contributor's.
+
+The full list, sign by sign, is [doubts.tsv](doubts.tsv). The places that leave a hole, and three that the clear text settles:
+
+- DOCAVLDA (September, line 32 of page 1) - read: impendi[...]; checked: image, decode, transcription; the word is not complete
+- P I J D (18 September, line 1.02) - read: [...]ubi; checked: image, decode, transcription; the first sign is a thin stroke standing apart
+- XSVIGAD (18 September, line 2.29) - read: conu[...]; checked: image, decode, transcription; the A joins the bar of the D
+- XSOOAQFDSAX (18 September, line 2.32) - read: commertio[...]; checked: image, decode, transcription; the last two signs are small and stand in the fold
+- TMEMFS (25 November, line 1.04) - read: l[...]gato; checked: image, decode; the second sign is filled with ink
+- IVEMQD? (25 November, line 1.11), GSBF? (1.18), DVRABFDQAO (1.21) and the word after it - read: ungari[...], host[...], infest[...]rem, [...]; checked: image, decode; torn or repaired paper
+- DVAQFD? (11 December, line 1.03), BMOMVLQVA (1.07), JLDVAABD (1.08), XMFMRQMXF?QI? (2.06) - read: inerti[...], samandr[...], bdine[...], catafract[...]; checked: image, decode; torn edge or fold
+- QMLMXFMO (11 December, line 2.16) and LATTS (3.21) - read: r[...]dactam, [...]ello; checked: image, decode; slips or a hard gloss
+- OMTTSQ (September, line 1.11) - read: [f]allor; checked: image, decode, transcription; the first sign is small and square; the clear text has the word
+- OMFIQD? (September, line 1.05) - read: maturi[us]; checked: image, decode, transcription; the last sign is a light curve at the edge; the clear text has the word
+- QA (September, line 1.07) - read: [t]e; checked: image, decode, transcription; the clear text has the word
+
 ## Remaining gaps
 
 - Fol. 5v and 6r of the letter of 1 October. Blocker: needs-physical-access. The archive's series goes from fol. 5r (scan 05) to fol. 6v (scan 06). A scan of that opening would settle it. What the pages say is known from the clear version.

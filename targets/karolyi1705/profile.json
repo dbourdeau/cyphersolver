@@ -1,0 +1,184 @@
+{
+ "schema_version": 1,
+ "target": "karolyi1705",
+ "title": "Sándor Károlyi to his wife Krisztina Barkóczy, 7 March 1705 (MNL OL P 396 no. 699)",
+ "documents": [
+  {
+   "id": "no699",
+   "read": "read",
+   "shelfmark": "MNL OL (National Archives of Hungary), P 396, series 1, no. 699",
+   "date": "7 March 1705",
+   "year": 1705,
+   "country": "Hungary",
+   "route": "Szentivány (place by the archive's record) -> his wife; her place is not recorded",
+   "places": {
+    "from": "Szentivány",
+    "to": "unknown"
+   },
+   "language": "Hungarian",
+   "pages": 2,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No clear copy is known. By the archive's record, the edition of 1994 leaves out the parts in cipher."
+   },
+   "length": {
+    "tokens": 144,
+    "distinct": 23,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "mixed",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/6206",
+    "image_quality": "unknown",
+    "notes": "Gábor Gyurák with AI tools, from the images on eleveltar.hu. Not compared with the images by us. Two words agree with a separate copy in issue #1100. One clear passage is left out."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "One number from 1 to 24 for each letter, a fixed shift of a 24-letter alphabet (12 = a, 24 = n, 1 = o, 11 = z); ö stays in clear.",
+  "symbol_kind": "digits",
+  "digit_groups": {
+   "width": "1-2",
+   "separation": "dots"
+  },
+  "distinct_symbols": 24,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "word_division": "kept",
+  "doubled_letters": "written twice",
+  "sibling_key": "None used. Nos. 378, 379 and 9250 of the same archive have keys of their own (issue #6207).",
+  "notes": "The key is drawn at the foot of the letter as numbers over pieces of a 3 x 3 grid with no, one or two dots (contributor; the drawing was not seen by us)."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "None found by the contributor. The edition of 1994 and Révay's books of 1974 and 1978 were not seen.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "cleartext context",
+   "key from archive"
+  ],
+  "attack": "key from archive",
+  "human_role": "unknown",
+  "tools": [
+   "a short Python script of the contributor (verify.py, Zenodo)"
+  ],
+  "models": [
+   "Claude Opus 5.6 and Claude Fable 5.2 (the contributor's statement in issue #6206)"
+  ],
+  "first_date": "2026-11-30",
+  "last_date": "2027-01-02"
+ },
+ "solution": [
+  {
+   "date": "2026-11-30",
+   "kind": "access",
+   "what": "Andrew Aymeloglu found the two images on eleveltar.hu and copied two cipher words (issue #1100).",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-02",
+   "kind": "key from source",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Gábor Gyurák read the key from the row of numbers 1 to 24 over a dotted grid at the foot of the letter.",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-02",
+   "kind": "reading",
+   "what": "All 144 signs deciphered with that table: 26 words, with no value fitted to the text.",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-02",
+   "kind": "verification",
+   "what": "The review applied the table with a script of its own: the same 26 words. Two words agree with the copy in issue #1100.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read",
+  "key": "recovered",
+  "method": "read with known key",
+  "method_basis": "The key is drawn in the letter itself; nothing was recovered from the ciphertext.",
+  "key_evidence": "The row of numbers and the dotted grid at the foot of the letter give the whole table (contributor's description; not seen by us).",
+  "contribution": [
+   "transcription",
+   "catalogue correction"
+  ],
+  "first_break": false,
+  "provenance": "contributed",
+  "verification": [
+   "key confirms",
+   "historical consistency"
+  ],
+  "fraction_read": 1.0,
+  "fraction_read_unit": "words",
+  "fraction_read_method": "measured",
+  "fraction_read_source": "transcription.txt and decryption.txt: 26 of 26 cipher words, no holes",
+  "key_file": "key.tsv",
+  "credits": [
+   {
+    "who": "gyurakgabor",
+    "role": "solution",
+    "date": "2027-01-02",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/6206",
+    "note": "Gábor Gyurák, https://doi.org/10.5281/zenodo.25902346 (CC BY 4.0): transcription, key, reading and translation (issue #6206)."
+   },
+   {
+    "who": "aymeloglu",
+    "role": "pointer",
+    "date": "2026-11-30",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/1100",
+    "note": "Found the images of the letter on eleveltar.hu and copied two cipher words."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "no699",
+    "label": "Sándor Károlyi to Krisztina Barkóczy, 7 March 1705",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.txt",
+    "translation": "translation.txt",
+    "language": "hu",
+    "state": "read",
+    "read_share": 1.0,
+    "cipher_words": 26,
+    "holes": 0,
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #6206 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2027-01-02",
+     "note": "Short clear Hungarian sentences; 26 of 26 cipher words."
+    },
+    "summary": "Heister has gone towards Trencsén; there is no enemy on this side yet, and the country people will not take up arms. He has heard that the King had the Palatine's son Mihály killed, and doubts it."
+   }
+  ]
+ }
+}

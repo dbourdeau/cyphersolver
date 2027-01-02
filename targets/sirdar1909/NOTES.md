@@ -52,7 +52,7 @@ terms not checked).
 
 ## Escalation
 
-- [x] siblings: HIL/64/402 = 403 and HIL/64/239-240 = 118-119 used (key and held-out); HIL/64/214 = 62 is in another alphabet
+- [x] siblings: HIL/64/402 = 403 and HIL/64/239-240 = 118-119 used (key and held-out); HIL/64/214 = 62 is in another alphabet: it is now deciphered in `targets/katfia1908` (keyword FLAMINGO, PR #6185)
 - [x] clear-pages: all 546 frames of HIL/64 and HIL/65 looked at by the wave 16 sweep; no clear copy of HIL/64/400
 - [x] known-keys: no published key for the Sudan Government letter alphabet of 1908-09 found
 - [ ] print: the Sudan Archive (Wingate papers, Durham SAD) not searched for the telegram or its clear copy

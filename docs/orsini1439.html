@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Men-at-arms for Cosimo: a captain&#8217;s postscript, 1439</title>
+<meta name="description" content="A captain writes to Cosimo de&#8217; Medici in clear. Then he adds three lines in cipher: he can hire the soldiers of great commanders. Shall he?">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- site:nav -->
+<section class="hero">
+  <div class="cipherstrip" translate="no">4 II Dw G U T .. N SL Dn TO = C Dw SL 88 P N I S d Dn U<br>i o &nbsp; h o &nbsp; i n &nbsp; p r a t i c a &nbsp; h a v e r &nbsp; m o l t i</div>
+  <p class="kicker">Meldola &#8594; Florence &#183; signs for letters &#183; 8 July 1439 &#183; key from the ciphertext</p>
+  <h1>Men-at-arms for Cosimo: a captain&#8217;s postscript, 1439</h1>
+  <p class="sub">Pietro Giampaolo Orsini wants to take on other men&#8217;s soldiers. He puts that part in cipher.</p>
+  <p class="meta">Daniel Bourdeau</p>
+</section>
+<main>
+<div class="callout glance">
+<p class="gl-top"><strong>At a glance</strong><span class="gl-res">Key from the ciphertext &#183; partial (23 of 30 cipher words)</span></p>
+<dl>
+<dt>The letter</dt><dd>Pietro Giampaolo Orsini, count of Manoppello, to Cosimo de&#8217; Medici, from Meldola, 8 July 1439. The letter is in clear; the postscript has three lines of cipher.</dd>
+<dt>Where</dt><dd>Archivio di Stato di Firenze, Mediceo avanti il Principato, filza XI, doc. 298; our catalogue no. 2948.</dd>
+<dt>The cipher</dt><dd>107 signs of 39 kinds, not divided into words. Several letters have two or three signs; a few signs seem to mean nothing.</dd>
+<dt>How the key was found</dt><dd>A computer search with a model of old Italian words. Nine signs were then set by hand from the sentence.</dd>
+<dt>How much</dt><dd>23 of 30 words are forced by the signs. Four more are only probable and count as gaps.</dd>
+<dt>How sure</dt><dd>The count is over our bar of 75%, but the key rests on little text. So we call it deciphered in part.</dd>
+<dt>Credit</dt><dd>Andrew Beling, with AI agents (<a href="https://github.com/dbourdeau/cyphersolver/pull/6170" rel="noopener">pull request #6170</a>).</dd>
+</dl>
+</div>
+
+<h2 id="offer"><span class="num">01</span> The offer</h2>
+<figure class="creveal" data-src="reveal/orsini1439.json"></figure>
+<p>In the clear letter Orsini complains. A <i>miss(er) Jacomo Candola</i>, probably Jacopo Caldora, threatens his brothers, and he asks Cosimo to step in. At the foot he adds a postscript. The words in italics are in clear; [&hellip;] is not read:</p>
+<blockquote lang="it" translate="no"><p><i>Insuper</i> io ho in pratica haver molti de questi homini d&#8217;arme del [&hellip;] [&hellip;] de conducteri grossi. <i>Advisetem(e)</i> se volete ce actenda a h[ave]rli, o voglete, per voi o per me <i>300 deli fanti de Micheletto, uno deli mey che noviter vien dal Reame dice non esserse anchora messo.</i></p></blockquote>
+<blockquote><p><i>Moreover</i>, I am in negotiation to have many of these men-at-arms of [&hellip;] [&hellip;] of great condottieri. <i>Let me know</i> whether you want me to see to getting them, or whether you want, for yourself or for me, <i>300 of the infantry of Micheletto, one of my men who is newly come from the Kingdom says not yet to have set out.</i></p></blockquote>
+<p>The end is not clear. <i>Messo</i> is singular, so it may be Micheletto himself who has not set out. He is probably Micheletto degli Attendoli. The Kingdom is Naples.</p>
+
+<h2 id="search"><span class="num">02</span> How the key was found</h2>
+<p>A search with a model of letters alone found nothing better in the signs than in shuffled signs. With a model of Italian words added, 2 of 128 starts gave most of the text. The clear words around the cipher were not given to the search, and the sentence joins them.</p>
+<p>A second AI agent had the signs copied again and wrote its own solver. It found the same text in 6 of 1,200 starts.</p>
+<p>The keys of two other Medici letters of these years, <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/gonzaga1439">gonzaga1439</a> and <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/pucci1438">pucci1438</a>, do not fit.</p>
+
+<h2 id="sure"><span class="num">03</span> Why only in part</h2>
+<ul>
+<li><b>Nine values were set by hand</b>, among them o, a and <i>per</i>. Several of these signs stand only once.</li>
+<li><b>Four words are only probable:</b> <i>per</i> twice, <i>voglete</i> and <i>grossi</i>. A probable word is a gap in our count. With them the count would be 27 of 30.</li>
+<li><b>Groups at the edges.</b> Three groups of signs beside the clear words are taken as stop marks. If they are words, the count is 23 of 33 (69.7%).</li>
+<li><b>The test.</b> Our statistical test gives &#8220;weak&#8221;: with so few signs it cannot tell this key from one that was fitted. In a trial on 30 made-up messages, a wrong but fluent text won once.</li>
+</ul>
+<p>Another letter in this cipher, or the key sheet, would settle it. Orsini&#8217;s four other letters of July 1439 in the volume are in clear.</p>
+
+<h2 id="open"><span class="num">04</span> What is open, and what was checked</h2>
+<ul>
+<li>Two signs after <i>homini d&#8217;arme del</i> stand only once. They may name a person or a place.</li>
+<li>The last sign of line 2, in <i>h[ave]rli</i>, is squeezed at the edge of the page.</li>
+<li>For the maintainers an AI agent ran the key again and counted the words. It did not open the scan, so no sign was compared with the image by us. No person has checked the signs or the reading. The search was not repeated; its texts are not in the folder.</li>
+<li>We found no earlier reading.</li>
+</ul>
+
+<h2 id="sources">Sources</h2>
+<ul>
+<li>Archivio di Stato di Firenze, Mediceo avanti il Principato, filza XI, doc. 298: <a href="https://archiviodistatofirenze.cultura.gov.it/iipsrv/iipsrv.fcgi?IIIF=/data/iip-data/asfi/mediceo_avanti_principato/00100011/A0000599.ptif/full/full/0/default.jpg" rel="noopener">image 599</a> of the archive&#8217;s site.</li>
+<li>Andrew Beling, with AI agents, <a href="https://github.com/dbourdeau/cyphersolver/pull/6170" rel="noopener">pull request #6170</a>, January 2027.</li>
+</ul>
+<p class="muted">Transcription, key, output of the key, reading, translation and notes: <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/orsini1439"><code translate="no">targets/orsini1439</code></a>.</p>
+</main>
+<!-- site:footer -->
+</body>
+</html>

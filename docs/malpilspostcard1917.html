@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Too quick to taste love: a Latvian card of 1917</title>
+<meta name="description" content="A rifleman teases a young woman in Livonia. Four pairs of letters change places. Somebody had already pencilled the answer over part of it.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- site:nav -->
+<section class="hero">
+  <div class="cipherstrip" translate="no">g k &nbsp; j u s &nbsp; o g t v j u &nbsp; z d o t d n d s<br>a k &nbsp; j ū s &nbsp; l a t v j u &nbsp; z e l t e n e s</div>
+  <p class="kicker">Field post &#8594; Lemburg (Mālpils), Livonia &#183; four letter pairs &#183; 8 June 1917 &#183; key from the pencil letters</p>
+  <h1>Too quick to taste love: a Latvian card of 1917</h1>
+  <p class="sub">&#8220;Ah, you Latvian maidens!&#8221; A soldier&#8217;s card in a small cipher, with a torn edge.</p>
+  <p class="meta">Daniel Bourdeau</p>
+</section>
+<main>
+<div class="callout glance">
+<p class="gl-top"><strong>At a glance</strong><span class="gl-res">Key from adjacent plaintext &#183; partial (14 of 19 cipher words)</span></p>
+<dl>
+<dt>The card</dt><dd>A card by field post to the Lemburg post office in Livonia, to a Miss E.; the surname has faded. The postmark is 8 June 1917, presumably by the Russian calendar.</dd>
+<dt>Where</dt><dd>Šiauliai Aušros Museum, Lithuania, F20-AP3-B2-L321.</dd>
+<dt>The cipher</dt><dd>Four pairs of letters change places: a and g, d and e, i and r, l and o. All other letters stay. The language is Latvian in the old spelling.</dd>
+<dt>How the key was found</dt><dd>From letters that an unknown reader wrote in pencil over about 25 of the cipher letters.</dd>
+<dt>How much</dt><dd>14 of 19 words come from the key (73.7%), just under our bar of 75%.</dd>
+<dt>Still open</dt><dd>Five words: torn paper, pale signs, a smudge, and a slip at the start.</dd>
+<dt>Credit</dt><dd>The unknown reader with the pencil; Andrew Beling, with AI agents, for finding the card, the key as a rule, the copy and the reading (<a href="https://github.com/dbourdeau/cyphersolver/pull/6171" rel="noopener">pull request #6171</a>).</dd>
+</dl>
+</div>
+
+<h2 id="tease"><span class="num">01</span> The teasing</h2>
+<figure class="creveal" data-src="reveal/malpilspostcard1917.json"></figure>
+<p>Letters in [ ] are not given by the card or the key; [&hellip;] is not read.</p>
+<blockquote lang="lv" translate="no"><p>Sv[ei]ka tauteet!!!<br>Ak, Jūs latvju zeltenes!<br>Un tik asi, asi veen steidzatees ar kree[vi]nee[m] izbaudit [&hellip;] mīlibu.<br>[&hellip;]tle strēln[ee]ks</p></blockquote>
+<blockquote><p>Hello, countryman!!! Ah, you Latvian maidens! And just in haste, in haste you hurry off with the Russian l[ads] to taste [&hellip;] love. [&hellip;] rifle[man].</p></blockquote>
+<p>The first line has <i>tauteet</i>, the masculine form, though the card goes to a young woman. It may be a slip or a set phrase. The &#8220;Russian lads&#8221; are a guess: the paper is torn after <i>kree</i>, and <i>ar krieviņiem</i> fits.</p>
+
+<h2 id="pencil"><span class="num">02</span> The key in pencil</h2>
+<p>Somebody wrote plain letters in grey-green pencil over the purple ink. They give a value for each of the six changed letters that occur, and seven of the 14 words outright. So this key was not found from the cipher alone. New here are the rule, the words that the pencil does not give, and the sense of the whole.</p>
+<p>The ink was also tested without the pencil. The best set of letter swaps is then the same four pairs, and 20 shuffled texts do not come near it. But a second search on the 13 clearest words did not find the pair i and r. That pair leans on doubtful words and on the pencil.</p>
+<p>The writer forgot the cipher in places and mended it: in <i>asi, asi</i> a plain i has a small mark above it, taken as the cipher letter r.</p>
+
+<h2 id="open"><span class="num">03</span> What is open, and what was checked</h2>
+<ul>
+<li><b>Two AI copies.</b> Only 6 of the 19 words are the same in both by first choice. In the other eight counted words a sign was settled by the sentence or by the writer&#8217;s habits.</li>
+<li><b>A weak spot.</b> If the mark in <i>asi</i> is a hook on the s, both words are lost and the count is 12 of 19. That would still be a partial decipherment.</li>
+<li><b>The review.</b> For the maintainers an AI agent ran the key again and counted the words. It did not open the scan, so no sign was compared with the image by us. No person has checked the signs or the reading. No Latvian speaker has read it.</li>
+<li><b>Earlier readings.</b> We found none in print. The museum calls the text &#8220;ciphered (?) or corrected&#8221;. DECODE and HCPortal were not searched.</li>
+</ul>
+
+<h2 id="sources">Sources</h2>
+<ul>
+<li>Šiauliai Aušros Museum, F20-AP3-B2-L321, LIMIS record 884832725: <a href="https://www.limis.lt/api/media/image/884832725/884832743/false" rel="noopener">the written side</a>.</li>
+<li>Andrew Beling, with AI agents, <a href="https://github.com/dbourdeau/cyphersolver/pull/6171" rel="noopener">pull request #6171</a>, January 2027.</li>
+</ul>
+<p class="muted">Transcription, key, output of the key, reading, translation and notes: <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/malpilspostcard1917"><code translate="no">targets/malpilspostcard1917</code></a>.</p>
+</main>
+<!-- site:footer -->
+</body>
+</html>

@@ -1,6 +1,6 @@
 # A Ferrarese ambassador's secret, enciphered twice for Florence: the offer of Mary Tudor's hand, February 1547
 
-Status: **already solved**: the same text in clear lies beside the cipher (c. 628). New here are the key and the reading of the cipher itself. Copy 1 (c. 626): 593 of 657 words (90.3%) come out of the key letter for letter, 559 (85.1%) without any word that has a doubtful figure. Copy 2 (c. 627): 511 (77.8%) and 495 (75.3%).
+Status: no write-up (the text was known in clear in its own time; [nucci1549](../nucci1549/NOTES.md) points here). Class: **already solved**: the same text in clear lies beside the cipher (c. 628). New here are the key and the reading of the cipher itself. Copy 1 (c. 626): 593 of 657 words (90.3%) come out of the key letter for letter, 559 (85.1%) without any word that has a doubtful figure. Copy 2 (c. 627): 511 (77.8%) and 495 (75.3%).
 
 Archivio di Stato di Firenze, Mediceo del Principato 413, cc. 626r-627v: two encipherments of one text, in figures without a break. The text is a summary of letters that Giulio Alvarotti, ambassador of Ferrara at the French court, wrote to his Duke, Ercole II, on 9, 10 and 11 February, two weeks after the death of Henry VIII. The Venetian Francesco Bernardo has come post from England. He says that twelve commissioners govern there under the Earl of Hertford (Henry's will named sixteen executors). They fear that the Emperor will ask for Princess Mary for Philip of Spain, and would rather marry her to the Duke's son. All is to be kept from the King of France and the Emperor. The papers are those of Duke Cosimo of Florence, so somebody passed him the ambassador's news; who did so the leaf does not say.
 
@@ -55,6 +55,19 @@ A word counts when the figures that belong to it give exactly its letters. [word
 - **Damage.** The line ends of c. 626v.
 
 *Viuala*, to whom "the [..] of Lorraine" is to go, is written out letter for letter in both copies; probably Aumale (François de Guise), with the strokes of *Umala* misread.
+
+## Transcription doubts
+
+The review of 2 January 2027 did not open the image; the checks named here are the contributor's.
+
+Words with a doubtful figure are marked in [words_626.tsv](words_626.tsv) (34 words) and [words_627.tsv](words_627.tsv); the second count of each copy leaves them out.
+
+- 5 or 8 after a 2 (c. 626, e.g. *capo*, L06; *conspirato*, L13) - read: 25, p; checked: image, decode, transcription; the older copy has some 28; both values are p
+- 17 (everywhere) - read: m or f by the sense; checked: image, decode, transcription; a reader of the scan saw no steady difference between the two
+- 77 23 0 and 77 23 8 (626r L06, L28, L30) - read: quali, quale; checked: image, decode, transcription; a figure is doubtful, copy 2 has the same text
+- line ends of c. 626v - read: as far as the figures show; checked: image, decode, transcription; they run into the fold
+- c. 627r L03-L09 and L16-L18 - read: as in transcription_627.txt; checked: image, decode, transcription; smeared and a little out of focus; two blind copies, settled by a third reader
+- two places of c. 627 - read: corrected; checked: image, decode, transcription; after a further blind copy of eight lines that agreed in 761 of 766 figures
 
 ## Remaining gaps
 

@@ -1,6 +1,6 @@
 # A telegram on the Katfia rebels, Khartoum to Cairo, 26 September 1908
 
-Status: **already solved**: a copy in clear lies in the same file. New here: the cipher is solved from its letters alone, its keyword is FLAMINGO, and it corrects that copy. 43 of 49 cipher words (87.8%) come out exactly, 38 (77.6%) without any word that has a doubtful letter.
+Status: no write-up (a clear copy of the time lies in the file; a line stands on the page of [sudan1914](../sudan1914/NOTES.md), which has the same kind of key). Class: **already solved**: a copy in clear lies in the same file. New here: the cipher is solved from its letters alone, its keyword is FLAMINGO, and it corrects that copy. 43 of 49 cipher words (87.8%) come out exactly, 38 (77.6%) without any word that has a doubtful letter.
 
 Durham University Library, Abbas Hilmi II papers, HIL/64/214, telegram no. 1054, from Khartoum to *Mulki*, Cairo. The clear copy is signed *Kanuni*, Khartoum, and ends "Wire Wingate"; both names look like office addresses. The first half is in clear: a court has tried seven "Katfia rebels" and sentenced two to death. Then 47 groups of five letters follow:
 
@@ -39,6 +39,18 @@ That FLAMINGO makes this alphabet was found by us on 13 December 2026, from a ta
 ## Words that are not exact
 
 *gmo* (tws) for *two*: s and o changed over with the next word's first letter. *recmmmended*: o left out and one m too many. *gourt* for *court*. *fiev* for *five* the second time. *sentenced* twice with a letter a, once where q belongs and once where u belongs. All are clear on the scan, except the last letter of word 25.
+
+## Transcription doubts
+
+The review of 2 January 2027 did not open the image; the checks named here are the contributor's.
+
+
+- g or y (*to*, words 10 and 42) - read: gs = to; checked: image, decode, transcription; y would give no word
+- v or u (*again*, word 16) - read: xtxvu = again; checked: image, decode, transcription; the clear copy has the word
+- k, d or a (*were*, word 44) - read: mkbk = were; checked: image, decode, transcription; written over another letter
+- q or g, f or t (*charged*, word 46) - read: qhxbtkp = charged; checked: image, decode, transcription; the clear copy has the word
+- t or p (first letter of a group in *sentenced*, word 25) - read: not counted; checked: image, decode, transcription
+- a or q (line 7) - read: a; checked: image, decode, transcription; one copy has q, four have a; enlarged, the letter has no tail
 
 ## Remaining gaps
 

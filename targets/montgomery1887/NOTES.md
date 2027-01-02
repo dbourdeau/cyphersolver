@@ -1,6 +1,6 @@
 # montgomery1887: a husband's farewell in a reversed alphabet, Anniston, Alabama, January 1887
 
-Status: already solved. The key and a translation stand in the court file. 28 of 31 cipher words (90.3%) come out letter for letter; the other three have one wrong letter each, a slip of the writer.
+Status: no write-up (the key and a translation stand in the court file). Class: already solved. The key and a translation stand in the court file. 28 of 31 cipher words (90.3%) come out letter for letter; the other three have one wrong letter each, a slip of the writer.
 
 [reading](reading.md) · [decryption](decryption.txt) · [transcription](transcription.txt) · [key](key.tsv) · [slips](slips.tsv)
 

@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "target": "monluc1573",
- "title": "Jean de Monluc, bishop of Valence, to Charles IX and to Brulart, Konin, 5 February 1573 (BnF fr. 4735, ff. 84-87)",
+ "title": "Jean de Monluc, bishop of Valence, to Charles IX, Catherine de’ Medici and Brulart, Konin and Warsaw, 5 February to 28 April 1573 (BnF fr. 4735, ff. 84-87, 132, 135, 138)",
  "documents": [
   {
    "id": "fr4735-f84-king",
@@ -76,6 +76,78 @@
     "image_quality": "unknown",
     "notes": "Copied sign by sign by the contributor, with Claude Opus 5.6. Counted by replay.py. The review did not open the images."
    }
+  },
+  {
+   "id": "fr4735-f132-king",
+   "read": "read",
+   "shelfmark": "BnF, Français 4735, ff. 132r-v and 135r-v (Gallica btv1b9060724s)",
+   "date": "26 April 1573",
+   "year": 1573,
+   "country": "France",
+   "route": "Warsaw (Poland) -> Charles IX",
+   "places": {
+    "from": "Warsaw",
+    "to": "France"
+   },
+   "language": "French",
+   "pages": 4,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "partial": true,
+    "source": "Decipherment of the time on ff. 133r-134r. It leaves out a part and shortens the end (contributor)."
+   },
+   "length": {
+    "tokens": 4996,
+    "distinct": 80,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription_C.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Gallica images, btv1b9060724s",
+    "image_quality": "unknown",
+    "notes": "Copied sign by sign by the contributor, with Claude Opus 5.6. Counted by replay.py. The review did not open the images."
+   }
+  },
+  {
+   "id": "fr4735-f138-queen",
+   "read": "read",
+   "shelfmark": "BnF, Français 4735, ff. 138r-139v, cipher on f. 138r-v (Gallica btv1b9060724s)",
+   "date": "28 April 1573",
+   "year": 1573,
+   "country": "France",
+   "route": "Warsaw (Poland) -> Catherine de' Medici",
+   "places": {
+    "from": "Warsaw",
+    "to": "France"
+   },
+   "language": "French",
+   "pages": 4,
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "partial": true,
+    "source": "Decipherment of the time on f. 140r-v (contributor)."
+   },
+   "length": {
+    "tokens": 1999,
+    "distinct": 66,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription_D.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Gallica images, btv1b9060724s",
+    "image_quality": "unknown",
+    "notes": "Copied sign by sign by the contributor, with Claude Opus 5.6. Counted by replay.py. The review did not open the images."
+   }
   }
  ],
  "system": {
@@ -85,7 +157,7 @@
   ],
   "summary": "Letters by one to five signs each, a few signs for double letters, Latin words as nulls and month, planet and ordinal names as jargon for persons and words.",
   "symbol_kind": "digits and symbols",
-  "distinct_symbols": 70,
+  "distinct_symbols": 80,
   "diacritics": {
    "used": "unknown"
   },
@@ -94,7 +166,7 @@
   },
   "nomenclator": {
    "present": true,
-   "entries": 7,
+   "entries": 16,
    "kinds": [
     "common words",
     "titles",
@@ -104,16 +176,16 @@
   },
   "nulls": {
    "present": true,
-   "count": 5
+   "count": 7
   },
   "key_order": "unknown",
   "word_division": "none",
-  "sibling_key": "S. Tomokiyo, Monluc's Cipher 1 (Cryptiana); used. Same cipher on ff. 132, 136, 138 of the volume."
+  "sibling_key": "S. Tomokiyo, Monluc's Cipher 1 (Cryptiana); used. He also lists f. 136, which is not transcribed. The letter of July 1573, f. 209, has another key: targets/monluc1573b."
  },
  "conditions": {
   "prior_solution": {
    "exists": "in archive",
-   "where": "Decipherment of the time between the lines and in the margins of both letters, partly lost in the binding. S. Tomokiyo published the key and lists the letters. No print of the letters was found by the contributor (Noailles III, Tamizey de Larroque).",
+   "where": "Decipherments of the time: between the lines and in the margins of the two letters of February, on separate leaves for the two of April. S. Tomokiyo published the key and lists the letters. No print of the letters was found by the contributor (Noailles III, Tamizey de Larroque).",
    "found": "before attempt",
    "used": true
   },
@@ -157,13 +229,28 @@
    "kind": "verification",
    "what": "The review applied one key table per letter to all signs: the posted raw text comes out in every line, all use counts right. Strict count: 130 of 140 and 102 of 106 cipher words. The replay has no unmarked difference.",
    "result": "worked"
+  },
+  {
+   "date": "2027-01-02",
+   "kind": "key from source",
+   "technique": [
+    "key matching"
+   ],
+   "what": "The same key applied by Alex4DB to the letters of 26 and 28 April 1573 (issue #6138). False names added: adhuc = le Moscovite, venim = le Roy de Suede, plus = le Turc, may = vostre, Apuril = nostre, No.bre = quant, Aost = estre, Et = le Palatin Lasqui; signs for tt, ee, cc, ff, com; nulls Nihil and melius.",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-02",
+   "kind": "verification",
+   "what": "The review applied key_C.tsv to all 6,995 signs of the two letters: the posted raw text comes out. It put brackets round 129 letters that the key does not give and the thread had not marked. Strict count: 1,160 of 1,406 and 474 of 551 cipher words. The sign t= is z: 36 uses, and only z fits. Mares (24 uses), Juillet (6) and Sep.bre (8) are confirmed.",
+   "result": "worked"
   }
  ],
  "outcome": {
   "class": "read",
   "key": "recovered",
   "method": "read with known key",
-  "method_basis": "S. Tomokiyo's published key (Monluc's Cipher 1) applied to every sign; the decipherment of the time in the margins is partly lost and served as a check and for five jargon words.",
+  "method_basis": "S. Tomokiyo's published key (Monluc's Cipher 1) applied to every sign; the decipherments of the time served as a check, for some false names and for lost line ends.",
   "key_evidence": "Tomokiyo made the key from letters of the volume with a decipherment of the time.",
   "contribution": [
    "transcription",
@@ -176,16 +263,16 @@
    "contemporary decipherment",
    "historical consistency"
   ],
-  "fraction_read": 0.9431,
+  "fraction_read": 0.847,
   "fraction_read_unit": "words",
   "fraction_read_method": "measured",
-  "fraction_read_source": "counts.tsv (replay.py): 232 of 246 cipher words in the two letters; 14 holes.",
+  "fraction_read_source": "counts.tsv (replay.py): 1,866 of 2,203 cipher words in the four letters; 337 holes.",
   "key_file": "key_A.tsv",
   "credits": [
    {
     "who": "contemporary",
     "role": "key or decipherment used",
-    "note": "Decipherment of the time between the lines and in the margins."
+    "note": "Decipherments of the time: between the lines and in the margins (February), on ff. 133-134 and 140 (April)."
    },
    {
     "who": "tomokiyo",
@@ -200,6 +287,13 @@
     "date": "2027-01-02",
     "source": "https://github.com/dbourdeau/cyphersolver/issues/6130",
     "note": "Alex4DB, with Claude Opus 5.6: transcription, six jargon words and five nulls added to the key, whole text and translation of both letters."
+   },
+   {
+    "who": "alex4db",
+    "role": "solution",
+    "date": "2027-01-02",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/6138",
+    "note": "Alex4DB, with Claude Opus 5.6: transcription of the two letters of April, eight more false names, the value z for the sign t=, whole text and translation."
    }
   ],
   "gaps": [
@@ -209,9 +303,19 @@
     "detail": "Lost in the binding: empesch[er qu'il], negocie[r rien]."
    },
    {
-    "item": "mares, Juillet, Sep.bre, Quintus, Tertius",
+    "item": "many line ends of ff. 132v, 135v and 138v",
+    "blocker": "needs-physical-access",
+    "detail": "Lost in the binding. Supplied in brackets from the decipherment of the time or by sense."
+   },
+   {
+    "item": "Quintus (1 use), Tertius (2), Satius (1), Jan.. (1)",
     "blocker": "no-key-material",
-    "detail": "One use each; ff. 132, 136 and 138 in the same key may confirm them."
+    "detail": "Too few uses to confirm the meaning."
+   },
+   {
+    "item": "the end of the letter of 26 April",
+    "blocker": "needs-physical-access",
+    "detail": "The letter breaks off at the foot of f. 135v; the next leaf was not found."
    }
   ],
   "texts": [
@@ -256,6 +360,48 @@
      "note": "Clear sentences that join the clear text; one slip for the name Balagny."
     },
     "summary": "The same request, more openly: La Noue should put the blame for the massacre on the house of Guise. Then why Monluc believes that he alone can win the election."
+   },
+   {
+    "doc": "fr4735-f132-king",
+    "label": "Monluc to Charles IX, Warsaw, 26 April 1573, ff. 132 and 135",
+    "transcription": "transcription_C.txt",
+    "decryption": "decryption_C.txt",
+    "reading": "reading_C.txt",
+    "translation": "translation_C.txt",
+    "language": "French",
+    "state": "read",
+    "read_share": 0.825,
+    "cipher_words": 1406,
+    "holes": 246,
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #6138 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2027-01-02",
+     "note": "Coherent sentences; many line ends of ff. 132v and 135v are lost and supplied."
+    },
+    "summary": "The night visits to Laski and the Lithuanian lords, the printed speech that was given away in 900 copies, who is for whom a few days before the election, and the fear of a civil war. The end is missing."
+   },
+   {
+    "doc": "fr4735-f138-queen",
+    "label": "Monluc to Catherine de' Medici, Warsaw, 28 April 1573, ff. 138r-139v",
+    "transcription": "transcription_D.txt",
+    "decryption": "decryption_D.txt",
+    "reading": "reading_D.txt",
+    "translation": "translation_D.txt",
+    "language": "French",
+    "state": "read",
+    "read_share": 0.8603,
+    "cipher_words": 551,
+    "holes": 77,
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #6138 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2027-01-02",
+     "note": "Coherent sentences; holes are mostly line ends."
+    },
+    "summary": "What the servants of the Emperor say, what the Muscovite and the Turk write, and that the duke of Anjou should think of the road to Danzig and of ready money."
    }
   ]
  }

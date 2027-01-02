@@ -57,6 +57,21 @@ The row was recognised as an alphabet only after the key was frozen. It had been
 | [stud]. | faint; settled by shape and sentence (see Checks), counted only in the second figure |
 | [med]. | the faintest part of the card. The blind copyist read m, e, d, all but e weak |
 
+## Transcription doubts
+
+The review of 2 January 2027 did not open the image; the checks named here are the contributor's.
+
+
+- ? (line 6, ma-?hen) - read: [c]; checked: image, decode, transcription; only a small curl, both copies have no sign there that can be named
+- D (line 6, fifth sign of Freude) - read: d; checked: image, decode, transcription; the second copy has a weak I and allows D
+- M3 (line 7, semd) - read: m, for n in the sentence; checked: image, decode, transcription; the bar has more than two strokes in both copies
+- T (line 7, second Dit) - read: t, for r in the sentence; checked: image, decode, transcription; the sign has the shape of a t
+- ? (line 8, before eut) - read: [h]; checked: image, decode, transcription; a dark smear; the first copy thought of an H
+- ? I ? (line 8, last word) - read: open; checked: image, decode, transcription; the second copy has L1 I N2, all weak
+- A1 (bottom line, fourth sign of Milan) - read: a; checked: image, decode, transcription; the second copy has a weak I and allows A1
+- S T ? ? (bottom line, third word) - read: [stud]; checked: image, decode, transcription; a third reader of single signs named s, t, u, d, each "probable"
+- ? E ? (bottom line, fourth word) - read: [med]; checked: image, decode, transcription; the second copy has M3 E D, all but E weak
+
 ## Remaining gaps
 
 - The words above - blocker: needs-physical-access. Only the watermarked scan of 1785 by 1175 pixels is public. The card itself, or a larger scan without the watermark, would settle the faint signs. It would not change the three slips (*Monenschein, semd, Dit*) if they are the writer's own.
@@ -68,3 +83,5 @@ The row was recognised as an alphabet only after the key was frozen. It had been
 - [x] clear-pages - The address side is in clear and has no message.
 - [x] known-keys - The key is the row in the margin, as far as it can be seen.
 - [x] print - No printed or posted reading found (PRIOR_ART.md).
+- [x] key-rebuild - f, k and the two dotted signs were set from words after the search; the row in the margin confirms 14 values.
+- [x] retry - The faint signs were looked at again by a second and a third AI reader (see Transcription doubts); nine words stay open.

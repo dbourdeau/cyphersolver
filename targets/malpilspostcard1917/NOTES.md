@@ -49,6 +49,20 @@ The pencil agrees with the key in every place but one: over *trk* the reader wro
 | [...]tle | a large capital, or two, then a tear, then t, o, d. It may be two words |
 | strēln[ee]ks | two pale signs between n and k, which do not show the expected d d. *Strēlneeks* is the only dictionary word that fits |
 
+## Transcription doubts
+
+The review of 2 January 2027 did not open the image; the checks named here are the contributor's.
+
+
+- t r k (line 3) - read: tik; checked: image, decode, transcription; two strokes stand between t and k, perhaps one letter more
+- g s r (line 3, twice) - read: asi; checked: image, decode, transcription; a small mark over a plain i, taken as the cipher letter r; it could be the hook of š
+- v d d n (line 3) - read: veen; checked: image, decode, transcription; the second copy has i n for the last letter and allows n
+- r e z (line 4, stdrezgtdds) - read: idz (*steidzatees*); checked: image, decode, transcription; the second copy has r d and allows our shapes
+- g k (line 2) - read: ak; checked: image, decode, transcription; the second copy has y and allows g; the pencil has a
+- r z (line 5, rzbguert) - read: iz; checked: image, decode, transcription; the second copy saw the z as a long stroke; the same stroke is z in line 4
+- s v r i k g (line 1) - read: Sv[ei]ka; checked: image, decode, transcription; the sign for e is missing and the next two do not fit
+- ? ? (line 6, between n and k) - read: [ee]; checked: image, decode, transcription; two pale signs that do not show d d
+
 ## Remaining gaps
 
 - The five words above - blocker: needs-physical-access. The museum's largest public scan (2577 by 1627 pixels) was used. The torn paper is lost; the two pale signs, the sign under the smudge and the ends of two strokes below the last line might show under another light.
@@ -59,3 +73,5 @@ The pencil agrees with the key in every place but one: over *trk* the reader wro
 - [x] clear-pages - The address side is in clear and has no message. The other side is a printed picture.
 - [x] known-keys - The key is the four pairs; the pencil letters agree with it.
 - [x] print - No printed or posted reading found (PRIOR_ART.md).
+- [x] key-rebuild - The key is a rule of four pairs; the other letters stay as they are.
+- [x] retry - The doubtful letters were copied again by a second and a third AI reader (see Transcription doubts); five words stay open.

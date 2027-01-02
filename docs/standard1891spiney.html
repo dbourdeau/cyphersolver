@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>To the Spiney: a secret in the newspaper, 1891</title>
+<meta name="description" content="A notice in a London paper asks &#8220;the Spiney&#8221; to come and talk. The vowels stay, and every other letter moves one place on. The printer made a mess of it.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- site:nav -->
+<section class="hero">
+  <div class="cipherstrip" translate="no">X i y &nbsp; c o o u &nbsp; z o v &nbsp; d o n e &nbsp; &amp; &nbsp; u a m l<br>W h y &nbsp; [d] o n&#8217;t &nbsp; y o u &nbsp; c o m e &nbsp; &amp; &nbsp; t a l k</div>
+  <p class="kicker">The Standard, London &#183; vowels stay, other letters move one on &#183; 20 June 1891 &#183; key from the ciphertext</p>
+  <h1>To the Spiney: a secret in the newspaper, 1891</h1>
+  <p class="sub">&#8220;This absurd advertising is a secret.&#8221; It stood on the front page.</p>
+  <p class="meta">Daniel Bourdeau</p>
+</section>
+<main>
+<div class="callout glance">
+<p class="gl-top"><strong>At a glance</strong><span class="gl-res">Key from the ciphertext &#183; complete (45 of 54 cipher words)</span></p>
+<dl>
+<dt>The notice</dt><dd>A personal notice headed <i>UOUIE TQIOEY.</i>, in cipher throughout but for the sign &amp;: five lines, 211 letters.</dd>
+<dt>Where</dt><dd><i>The Standard</i>, London, 20 June 1891, page 1, column 2.</dd>
+<dt>The cipher</dt><dd>Vowels stay. Every other letter becomes the next letter of the alphabet. So a printed e, i, o or u can mean two letters.</dd>
+<dt>How the key was found</dt><dd>75 simple rules were tried on the cipher text, and this one stands far ahead.</dd>
+<dt>How much</dt><dd>45 of 54 words come out exactly as printed (83.3%). In three of them a letter can be c or e.</dd>
+<dt>Still open</dt><dd>Nine words with a wrong, missing or broken letter. Who the Spiney was.</dd>
+<dt>Credit</dt><dd>Andrew Beling, with AI agents (<a href="https://github.com/dbourdeau/cyphersolver/pull/6172" rel="noopener">pull request #6172</a>).</dd>
+</dl>
+</div>
+
+<h2 id="notice"><span class="num">01</span> The notice</h2>
+<figure class="creveal" data-src="reveal/standard1891spiney.json"></figure>
+<p>Letters in [ ] are not in the print; [..] is not read.</p>
+<blockquote><p>To the Spiney. Why [d]on&#8217;t you come &amp; talk when you see me. I trust [t]o you (remember that) never [t]o make slig[h]test try at mes&#8212;&#8212;m. I like you &amp; want to be friends. I&#8217;ve utterly &amp; completely forgotten [the] past. [..] this absurd advertising is a secret &amp; I ca[n] do what [many] can&#8217;t: keep a sec[r]et.</p></blockquote>
+<p><i>Mes&#8212;&#8212;m</i> is printed like that, with a long dash. It is probably <i>mesmerism</i>, a word for hypnosis. <i>Spiney</i> is a name for the person addressed. Its third letter could also be h and its fourth o, because of the letters with two values.</p>
+
+<h2 id="key"><span class="num">02</span> The cipher: four letters with two meanings</h2>
+<p>The consonants d, h, n and t move onto a vowel. So <i>o</i> can be o or n, and <i>u</i> can be u or t:</p>
+<p class="ct" translate="no">Xiy coou zovdone &amp; uaml xieo zovteene.</p>
+<p>The printer often left out the spaces, so the cut into 54 words is ours. The sense decides between the two values. If one always takes the first value, 29 of the 54 words are right.</p>
+<p>The search scored every shift of the alphabet, every shift with the vowels left alone, and every shift of the reversed alphabet. This rule scores &#8722;2.35 per letter, the next best &#8722;4.63.</p>
+
+<h2 id="open"><span class="num">03</span> What is open, and what was checked</h2>
+<ul>
+<li><b>Nine words</b> are not exact. Examples: <i>so</i> stands twice where <i>uo</i> is needed, <i>das</i> for <i>dao</i> (can), <i>me</i> for <i>uie</i> (the). <i>Rm</i> is not read; the sense wants <i>All</i>.</li>
+<li><b>Without doubtful letters</b> the count is 42 of 54 (77.8%). If <i>mes&#8212;&#8212;m</i> is also left out, 41 of 54 (75.9%).</li>
+<li><b>The review.</b> For the maintainers an AI agent ran the key again and counted the words. It did not open the scan, so no sign was compared with the image by us. No person has checked the signs or the reading.</li>
+<li><b>Earlier readings.</b> We found none. Jean Palmer&#8217;s <i>The Agony Column Codes &amp; Ciphers</i> (2005) prints many such notices and was not compared, so an older solution may exist there.</li>
+</ul>
+<p>More notices from the same paper are on <a href="standard1878.html">our page about enciphered personal notices</a>. None of them has this key.</p>
+
+<h2 id="sources">Sources</h2>
+<ul>
+<li><i>The Standard</i>, London, 20 June 1891, p. 1, col. 2. Newspapers.com, image 409757709 (needs a subscription; not reproduced).</li>
+<li>Andrew Beling, with AI agents, <a href="https://github.com/dbourdeau/cyphersolver/pull/6172" rel="noopener">pull request #6172</a>, January 2027.</li>
+</ul>
+<p class="muted">Transcription, key, output of the key, reading, translation and notes: <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/standard1891spiney"><code translate="no">targets/standard1891spiney</code></a>.</p>
+</main>
+<!-- site:footer -->
+</body>
+</html>
