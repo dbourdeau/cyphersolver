@@ -6,7 +6,7 @@ Contributed by Mikael Hammarlind (AI-assisted): [issue #6153](https://github.com
 
 ## The text
 
-DB-0797, Brienne Collection, Sound and Vision, The Hague. The first page is shown in the [Letterlocking exhibit](https://letterlocking.org/exhibit-room-4-black-chamber), which asks its visitors to decipher it. The site is under CC BY-NC 4.0: the scan is linked, not copied. Writer and addressee are not named on the page; "mon cher Frere" is a friend, not a brother ("nous sommes Pylade et Oreste").
+DB-0797, Brienne Collection, Sound and Vision, The Hague (the number is that of the contributor and of the image file, DB-0797.jpg; the caption of the exhibit prints "DB-XOXO"). The first page is shown in the [Letterlocking exhibit](https://letterlocking.org/exhibit-room-4-black-chamber), which asks its visitors to decipher it. The site is under CC BY-NC 4.0: the scan is linked, not copied. Writer and addressee are not named on the page; "mon cher Frere" is a friend, not a brother ("nous sommes Pylade et Oreste").
 
 The folders `brienne5160` and `brienne1067` are not of this collection: they are letters of the secretary of state Loménie de Brienne in the BnF, with other ciphers.
 

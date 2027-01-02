@@ -189,6 +189,8 @@ Mikael Hammarlind, with Claude, read the whole letter and posted it as connected
 
 **Not the same as `dudout/`.** The counts there (73.4% sure, 78.7% with probable words) are of an earlier decode with another test; they stay as they are.
 
+**Changed against section 5.** In his text *yim* is arçobispo (the Archbishop of Bari, not the Duke), from R9840 compared with R9841; his key table calls it tentative and in conflict with KS4 (duque). *gam* is quanto, not como.
+
 **Not checked.** The DECODE images; the values from R9787, R9836 and R9841 against those records; about 11 words whose value rests on the sense alone (*leh* muerte, *3im* aun, *fih* respondi-, *sat* determina-). Ff. 144r and 147r are almost wholly clear and are not in the reading. The letter has no decipherment of its time that is known, and is not in CSP Spain 2; the first copy has not been found.
 
 ## Transcription doubts
