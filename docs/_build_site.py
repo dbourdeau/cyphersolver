@@ -247,9 +247,7 @@ def outcome_html(p):
     if not m: return ''
     ext = {'complete': 'complete', 'partial': 'partial', 'none': 'text not obtained', 'n/a': ''}[p['extent']]
     if p.get('frac') and (p['extent'] == 'partial' or p['extent'] == 'complete' and p['frac'] < 0.95):   # complete starts at 75%: show the share
-        pct = 100 * p['frac']
-        # a partial reading must not round up to the bar or to 100% (74.7% shown as 75%, 99.5% as 100%)
-        shown = f'{pct:.1f}' if round(pct) != int(pct) and (round(pct) >= 75 > pct or round(pct) == 100 > pct) else (f'{pct:.1f}' if abs(pct * 2 - round(pct * 2)) < 1e-6 and round(pct * 2) % 2 == 1 else str(round(pct)))
+        shown = OP.share(p['frac'])
         # the chip is a token, group or line measure (fraction_coherent / fraction_read), not the read share over
         # cipher words that decides the class (README Conventions, 16 Nov 2026): say what it measures
         ext += (f' ({shown}% of the cipher coherent by tokens or lines, not the word count)' if p.get('frac_src') == 'coherent'

@@ -81,6 +81,12 @@ HOW = {
     M.DECIPH:  'The text comes from an existing decipherment',
 }
 
+def share(frac):
+    """A share as a percentage. It must not round up to the bar or to 100% (74.7% shown as 75%, 99.5% as 100%)."""
+    pct = 100 * frac
+    if round(pct) != int(pct) and (round(pct) >= 75 > pct or round(pct) == 100 > pct): return f'{pct:.1f}' if f'{pct:.1f}' != '100.0' else '99.9'
+    return f'{pct:.1f}' if abs(pct * 2 - round(pct * 2)) < 1e-6 and round(pct * 2) % 2 == 1 else str(round(pct))
+
 def verdict(page, outcome):
     """One sentence on how much of the text is out, one on how. The figure is the outcome line's own, never counted again."""
     m, ext = page.get('method'), page.get('extent')
@@ -88,7 +94,11 @@ def verdict(page, outcome):
     if page.get('parts') and len({x[1] for x in page['parts']}) > 1: much, how = 'Several texts, each with its own outcome', ''
     elif m == M.NOT: much, how = 'Not solved', ''
     elif M.key_only(m, ext): much, how = 'The key is known, the text is not', HOW[m]
-    elif ext == 'complete': much, how = 'Deciphered in full', HOW[m]
+    elif ext == 'complete':
+        # complete starts at 75% of the words: "in full" only when every cipher word is sure, and no claim where words were not counted
+        frac = page.get('frac') if page.get('frac_unit') == 'words' and page.get('frac_src') == 'read' else None
+        much = 'Deciphered' if frac is None else 'Deciphered in full' if frac >= 1 else f'Deciphered: {share(frac)}% of the cipher words are sure'
+        how = HOW[m]
     elif ext == 'partial': much, how = 'Deciphered in part', HOW[m]
     else: much, how = 'Text not obtained', ''
     pct = re.search(r'\(([\d.]+)% of cipher words sure', outcome)
