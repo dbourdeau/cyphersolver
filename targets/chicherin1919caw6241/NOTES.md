@@ -1,6 +1,6 @@
 # Chicherin to Litvinov, 17 December 1919 · Copenhagen series 82
 
-Status: read in part (one radio fragment in the opening and both continuations). Key recovered from ciphertext-only.
+Status: decoded, not read as a whole (114 of 316 estimated cipher words, 36.1%, below the 40% read-in-part bar; partial readings of both continuations and one radio fragment in the opening). Key recovered from ciphertext-only.
 
 The opening gives the radio call sign **MSK** and the word **только** (“only”). The damaged passage mentions a radio station, metres, a damped signal and call signs. Neither the wavelength nor what the station could do is secure in the opening. The earlier isolated words before this passage remain tentative. No connected reading of the first twenty rows is claimed.
 
@@ -76,14 +76,14 @@ Scoring only complete four-letter windows had favoured eight swaps in the earlie
 
 ## Word counts
 
-| Part | Exact | Corrected | Unread or doubtful | Total |
+| Part | Exact | Corrected | Unread or doubtful (est.) | Total (est.) |
 |---|---:|---:|---:|---:|
-| Opening, fragments | 5 | 10 | 17 | 32 |
+| Opening, fragments | 5 | 10 | 91 | 106 |
 | First continuation | 75 | 13 | 8 | 96 |
-| Second continuation | 34 | 47 | 28 | 109 |
-| Whole dispatch | 114 | 70 | 53 | 237 |
+| Second continuation | 34 | 47 | 33 | 114 |
+| Whole dispatch | 114 | 70 | 132 | 316 |
 
-The whole-text count includes isolated words in damaged passages. Three stops, MSK and tolko are exact in the opening. The former stop at 547–550 now needs a letter. The last gap of the earlier edition is now divided at cell 566 and the radio units are counted separately. The 123 holes include each bracketed word and each unsegmented loss, counted once because its word extent is unknown. This is a minimum estimate of losses. The alignment gives one-based inclusive cell ranges by part, with the first continuation labelled body. A word is exact only if each letter occurs at that cell in at least one copy and the interpretation is secure. Separators and clear text are excluded. The replay declares differing received letters as alternatives for the same position. Square brackets in the evidence column mark individual supplies, braces mark doubtful interpretations.
+The whole-text count includes isolated words in damaged passages. Three stops, MSK and tolko are exact in the opening. The former stop at 547–550 now needs a letter. The last gap of the earlier edition is now divided at cell 566 and the radio units are counted separately. The 202 estimated holes include 70 corrected words, 19 doubtful [?word] readings, 27 shorter unsegmented gaps of 1–16 cells counted as one word each (extent unknown where words run together), and estimated word counts [… 3], [… 15], [… 12], [… 16], [… 26], [… 8] and [… 6] (86 estimated unread words in place of 7 bare marks) across the seven multi-word unread stretches of 20–160 cells (opening 10–29, 39–134, 144–215, 226–328, 333–492, 497–546; final 1–38), rounded from cell length divided by 6.26 (the mean cell length 1,270 / 203 of the dispatch's segmented words). Sizing those seven multi-word gaps moves the whole-dispatch count from 114 of 237 (48.1%) to 114 of 316 estimated words (36.1%, below the 40% read-in-part threshold; sizing only the 365 received non-? cells in those seven stretches likewise gives ~114 of 288, 39.6%). The alignment gives one-based inclusive cell ranges by part, with the first continuation labelled body. A word is exact only if each letter occurs at that cell in at least one copy and the interpretation is secure. Separators and clear text are excluded. The replay declares differing received letters as alternatives for the same position. Square brackets in the evidence column mark individual supplies, braces mark doubtful interpretations.
 
 ## Remaining gaps
 
