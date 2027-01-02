@@ -107,9 +107,10 @@
    "kind": "verification",
    "what": "Maintainers: taken out of filipinas1897civil into a folder of its own, because it has its own key. Numbers, key, reading and counts unchanged.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-02", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 143 tokens, 21 types, es-modern order 4: reading -2.33 per letter; random keys -6.529 (z 6.8); key annealed onto shuffled ciphertext best -3.414 (mean -3.531, z 9.3); annealer on the real text -2.654. Verdict: pass.", "result": "worked"}
  ],
- "outcome": {
+ "outcome": {"validation": {"date": "2027-01-02", "model": "es-modern", "file": "validation.tsv", "tokens": 143, "types": 21, "tokens_per_type": 6.81, "score": -2.33, "nulls": {"random keys": {"n": 200, "mean": -6.529, "sd": 0.62, "max": -4.751, "z": 6.8, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -3.531, "sd": 0.129, "max": -3.414, "z": 9.3, "p": 0.1429}}, "power": -2.654, "verdict": "pass", "notes": "claimed per-occurrence score -2.33; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -2.654"}, 
   "class": "read",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
@@ -118,9 +119,7 @@
    "transcription",
    "key recovered"
   ],
-  "verification": [
-   "historical consistency"
-  ],
+  "verification": ["historical consistency", "statistical test"],
   "provenance": "contributed",
   "credits": [
    {
