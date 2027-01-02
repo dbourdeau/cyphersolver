@@ -1,8 +1,44 @@
 {
  "schema_version": 1,
  "target": "calmette1753",
- "title": "Charles François Bosc de la Calmette, Dutch minister in Lisbon, to Griffier Fagel, 28 August 1753: a paragraph in cipher, read with his code book of 1752",
+ "title": "Charles François Bosc de la Calmette, Dutch minister in Lisbon, 6 March and 28 August 1753: passages in cipher, read with his code book of 1752",
  "documents": [
+  {
+   "id": "calmette-1753mar6",
+   "read": "read",
+   "shelfmark": "Nationaal Archief, The Hague, 1.10.29 (Fagel family), inv. 4203, scans 1, 2, 6 and 7 (signed letter to Griffier Fagel, torn at the top)",
+   "date": "6 Mar 1753",
+   "year": 1753,
+   "country": "Dutch Republic",
+   "route": "Lisbon -> The Hague",
+   "places": {
+    "from": "Lisbon",
+    "to": "The Hague"
+   },
+   "language": "Dutch",
+   "pages": 2,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "Clear text of the whole letter in the writer's register, 1.01.02 inv. 8781, scans 98 right and 99, no. 46 (clear_text_march.txt); found after the numbers had been read.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 402,
+    "distinct": 235,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Nationaal Archief open scans, 5000 px",
+    "image_quality": "fair",
+    "notes": "Two copies without the code book agree in 397 of 404 signs (two of them single figures at a tear, left out of the count). Lines at the top of the last page are torn away."
+   }
+  },
   {
    "id": "calmette-1753aug28",
    "read": "read",
@@ -52,7 +88,7 @@
    "width": "1-3",
    "separation": "mixed"
   },
-  "distinct_symbols": 214,
+  "distinct_symbols": 372,
   "diacritics": {
    "used": true,
    "note": "bar, double bar, accent, curve, caret; stroke after the number. The register draws curve and caret alike."
@@ -82,7 +118,7 @@
  "conditions": {
   "prior_solution": {
    "exists": "in archive",
-   "where": "Clear text of the same letter in the same register, 1.01.02 inv. 8781, scans 146 right, 147 left, 148 right (clear_text.txt); partly other words than the cipher.",
+   "where": "Clear text of both letters in the writer's register, 1.01.02 inv. 8781: 6 March on scans 98 and 99, 28 August on scans 146 to 148. That of August was known before the attempt and used; that of March was found after the reading had been fixed.",
    "found": "before attempt",
    "used": true
   },
@@ -92,7 +128,7 @@
    "key from archive"
   ],
   "attack": "key from archive",
-  "human_role": "Andrew Beling directed the search of the Dutch registers; AI agents found the letter, matched it with the code book, copied and compared. No person has compared the readings with the scans.",
+  "human_role": "Andrew Beling directed the search of the Dutch registers; AI agents found the letters, matched them with the code book, copied and compared. No person has compared the readings with the scans.",
   "tools": [
    "decode.py",
    "count.py",
@@ -116,13 +152,13 @@
   {
    "date": "2026-12-25",
    "kind": "transcription",
-   "what": "Andrew Beling, with AI agents: two copies of the 281 numbers, one of them without the code book or the clear text: 279 agree.",
+   "what": "Andrew Beling, with AI agents (letter of August): two copies of the 281 numbers, one of them without the code book or the clear text: 279 agree.",
    "result": "worked"
   },
   {
    "date": "2027-01-02",
    "kind": "transcription",
-   "what": "Andrew Beling, with AI agents: a third copy without the code book or the clear text agrees in every sign; clear text copied twice; date and addressee read on scans 146 and 148.",
+   "what": "Andrew Beling, with AI agents (letter of August): a third copy without the code book or the clear text agrees in every sign; clear text copied twice; date and addressee read on scans 146 and 148.",
    "result": "worked"
   },
   {
@@ -131,7 +167,7 @@
    "technique": [
     "key matching"
    ],
-   "what": "Andrew Beling, with AI agents: every value used was read on the code book scans (key.tsv).",
+   "what": "Andrew Beling, with AI agents (letter of August): every value used was read on the code book scans (key.tsv).",
    "result": "worked"
   },
   {
@@ -140,7 +176,7 @@
    "technique": [
     "key matching"
    ],
-   "what": "Andrew Beling, with AI agents: 169 of 211 cipher words from the numbers as written; 31 numbers with a wrong or missing mark or figure listed in slips.tsv.",
+   "what": "Andrew Beling, with AI agents (letter of August): 169 of 211 cipher words from the numbers as written; 31 numbers with a wrong or missing mark or figure listed in slips.tsv.",
    "result": "partial"
   },
   {
@@ -149,7 +185,32 @@
    "technique": [
     "statistical test"
    ],
-   "what": "Andrew Beling, with AI agents: compare.py: 133 words of the clear text in the same order in the cipher as written, against 62 on average and 73 at most in 500 shuffled word lists.",
+   "what": "Andrew Beling, with AI agents (letter of August): compare.py: 133 words of the clear text in the same order in the cipher as written, against 60 on average and 69 at most in 500 shuffled word lists.",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-02",
+   "kind": "transcription",
+   "what": "Andrew Beling, with AI agents (letter of March): two copies of the numbers without the code book agree in 397 of 404 signs.",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-02",
+   "kind": "reading",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Andrew Beling, with AI agents (letter of March): read with the code book alone and fixed by checksum before the clear pages were read through: one word wrong, six slips put right by proposal.",
+   "result": "partial"
+  },
+  {
+   "date": "2027-01-02",
+   "kind": "verification",
+   "technique": [
+    "plaintext matching",
+    "statistical test"
+   ],
+   "what": "Andrew Beling, with AI agents (letter of March): the register's clear text, found afterwards, confirms every sentence and all six proposals, and corrects one word (schijnd, not die; not counted as read). compare.py: 223 words in the same order as written; 500 shuffled word lists give 82 at most. 247 of 302 cipher words read, 49 torn or with a mark not settled, 6 with a slip.",
    "result": "worked"
   }
  ],
@@ -157,35 +218,35 @@
   "class": "already solved",
   "key": "recovered",
   "method": "read after matching with key from external sources",
-  "method_basis": "The code book made for the writer in March 1752 survives (1.10.29 inv. 1251); the clear text of the letter stands in the same register.",
+  "method_basis": "The code book made for the writer in March 1752 survives (1.10.29 inv. 1251). The March letter was read with it alone; the writer's register has both letters in clear.",
   "contribution": [
    "transcription",
    "key recovered"
   ],
   "first_break": false,
-  "fraction_read": 0.801,
+  "fraction_read": 0.811,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "count.py: 169 of 211 cipher words from the numbers as the register writes them. 42 words (30 numbers) are holes, because a mark or a figure is not the one the code book asks for; with these put right from the code book and the clear text all words come out.",
+  "fraction_read_source": "count.py: 416 of 513 cipher words from the numbers as they are written (March 247 of 302, August 169 of 211). Holes: numbers with a wrong or missing mark or figure, and 49 words of the letter of March torn or with a mark not settled, counted in the clear text of the register.",
   "verification": [
    "historical consistency",
    "key confirms",
    "matched control"
   ],
   "provenance": "contributed",
-  "key_evidence": "The surviving code book of the writer. compare.py: 133 clear words in order, 500 shuffled word lists give at most 73.",
+  "key_evidence": "The surviving code book of the writer. compare.py: March 223 clear words in order, 500 shuffled word lists give at most 82; August 133, at most 69. The March reading was fixed by checksum before its clear text was found.",
   "credits": [
    {
     "who": "contemporary",
     "role": "prior solution",
     "date": "1753",
-    "note": "The clear text in Calmette's register."
+    "note": "The clear text of both letters in Calmette's register."
    },
    {
     "who": "ajbeling",
     "role": "new cipher",
     "date": "2026-12-25",
-    "note": "Andrew Beling, with AI agents: letter found in 1.01.02 inv. 8781 and matched with 1.10.29 inv. 1251."
+    "note": "Andrew Beling, with AI agents: letter found in 1.01.02 inv. 8781 and matched with 1.10.29 inv. 1251. Letter of 6 March found in 1.10.29 inv. 4203 on 2 January 2027."
    },
    {
     "who": "ajbeling",
@@ -196,7 +257,17 @@
   ],
   "gaps": [
    {
-    "item": "30 numbers (42 words) with a wrong or missing mark or figure",
+    "item": "49 words of the letter of March torn away, or with part of the number or its mark lost or not settled",
+    "blocker": "needs-physical-access",
+    "detail": "The paper is gone. The register gives their sense; the numbers could only come from the twin letter to Steyn, not located."
+   },
+   {
+    "item": "6 numbers (6 words) of the letter of March with a wrong, lost or damaged mark or figure",
+    "blocker": "needs-physical-access",
+    "detail": "The register shows what was meant; the fault is in the letter as sent, or in a fold of the paper."
+   },
+   {
+    "item": "30 numbers (42 words) with a wrong or missing mark or figure (August)",
     "blocker": "needs-physical-access",
     "detail": "The image shows the marks as they are. We take the fault to be in the register copy, but it may have stood in the letter as sent. That letter to Fagel, or its twin to Steyn, would show it; it is not in 1.10.29 inv. 4203 (all 15 scans seen) and has not been located."
    }
@@ -205,6 +276,23 @@
    "key.tsv"
   ],
   "texts": [
+   {
+    "doc": "calmette-1753mar6",
+    "label": "Calmette (Lisbon) to Griffier Fagel, 6 March 1753, no. 46",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "nl",
+    "state": "read",
+    "read_share": 0.818,
+    "cipher_words": 302,
+    "holes": 55,
+    "cipher_markup": "⟦⟧",
+    "summary": "The charter of the French merchant Grenier is the work of Mr Mendoza, who shares in it with courtiers and the King's favourite servant. The Portuguese merchants, set on by the Jesuits and backed by Mr Carvalho, have petitioned the King, who kept the petition himself. Affairs are decided on the word of interested persons; the King's finances are in confusion.",
+    "note": "Read with the code book alone; the clear text in the writer's register was found afterwards and confirms it. The top of the last page is torn away.",
+    "contemporary": "clear_text_march.txt"
+   },
    {
     "doc": "calmette-1753aug28",
     "label": "Calmette (Lisbon) to Griffier Fagel, 28 August 1753, no. 71",

@@ -10,7 +10,9 @@ import re
 import sys
 
 HERE = pathlib.Path(__file__).resolve().parent
-SWITCH = "146'"                       # written in line 10; the lines before it are in table 353
+SWITCH = {"146'": 'T146', "570'": 'T353', '910-': 'T910'}   # numbers that call a letter table
+# letter -> (page halves, table in force before the first switch)
+DOCS = {'calmette-1753aug28': (('147R',), 'T353'), 'calmette-1753mar6': (('6R', '7L'), None)}
 
 
 def load_key():
@@ -18,29 +20,34 @@ def load_key():
         return {(r['code'], r['table']): r['value'] for r in csv.DictReader(f, delimiter='\t')}
 
 
-def lines():
+def lines(doc):
     for raw in (HERE / 'transcription.txt').read_text(encoding='utf-8').splitlines():
-        m = re.match(r'(147R\.\d\d): (.*)$', raw)
-        if m:
-            yield m[1], re.findall(r'"[^"]*"|\S+', m[2])
+        m = re.match(r'((\w+)\.\d\d): (.*)$', raw)
+        if m and m[2] in DOCS[doc][0]:
+            yield m[1], re.findall(r'"[^"]*"|\S+', m[3])
 
 
-def words():
-    """-> [(line, [(line, code, value), ...], ends_word)]; clear text is (line, None, text); the switch is left out."""
-    key, table, out, run = load_key(), 'T353', [], []
-    for label, toks in lines():
+def words(doc):
+    """-> [(kind, [(line, code, value), ...])]; kind: word, clear, torn (part of the word or its mark is lost), gap (tear; value = words
+    lost, counted in the clear text of the register). The switch numbers are left out."""
+    key, table, out, run = load_key(), DOCS[doc][1], [], []
+    for label, toks in lines(doc):
         for t in toks:
             if t[0] == '"':
-                out.append([(label, None, t.strip('"'))])
+                out.append(('clear', [(label, None, t.strip('"'))]))
                 continue
-            if t == SWITCH:
-                table = 'T146'
+            if t[0] == '[':
+                out.append(('gap', [(label, None, int(t[1:-1]))]))
                 continue
+            if t in SWITCH:
+                table = SWITCH[t]
+                continue
+            kind, t = ('torn', t[1:-1]) if t[0] == '<' else ('word', t)
             for c in t.rstrip(',').split(','):
-                number, letters = c.rstrip('_'), re.fullmatch(r'\d+_?', c) and int(c.rstrip('_')) <= 240
-                run.append((label, c, key[(number, table)] if letters else key[(c, 'code book')]))
+                letters = re.fullmatch(r'\d+_?', c) and int(c.rstrip('_')) <= 240
+                run.append((label, c, key[(c.rstrip('_'), table)] if letters else key[(c, 'code book')]))
             if not t.endswith(','):
-                out.append(run)
+                out.append((kind, run))
                 run = []
     assert not run
     return out
@@ -48,18 +55,19 @@ def words():
 
 def render():
     got = {}
-    for w in words():
-        by = []
-        for label, code, value in w:
-            if not by or by[-1][0] != label:
-                by.append([label, '', code is None])
-            by[-1][1] += value
-        for i, (label, text, clear) in enumerate(by):
-            if clear:
-                text = '{' + text + '}'
-            got.setdefault(label, []).append(text + ('-' if i < len(by) - 1 else ''))
+    for doc in DOCS:
+        for kind, w in words(doc):
+            by = []
+            for label, code, value in w:
+                if not by or by[-1][0] != label:
+                    by.append([label, ''])
+                by[-1][1] += str(value)
+            for i, (label, text) in enumerate(by):
+                text = {'clear': '{%s}', 'torn': '<%s>', 'gap': '[torn %s]', 'word': '%s'}[kind] % text
+                got.setdefault(label, []).append(text + ('-' if i < len(by) - 1 else ''))
     head = ('# What the signs of transcription.txt give in key.tsv, unedited; | between words, {...} clear text, - a word that goes on in the\n'
-            '# next line. Wrong words come from marks or figures that are wrong or missing: see slips.tsv.\n')
+            '# next line, <...> what is left of a torn word, [torn n] n words lost in a tear.\n'
+            '# Wrong words come from marks or figures that are wrong or missing: see slips.tsv.\n')
     return head + ''.join(f"{l}: {' | '.join(v)}\n" for l, v in got.items())
 
 

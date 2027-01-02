@@ -1,259 +1,474 @@
-code	table	value	mark	scan	times_used	note
-15-	code book	aen	bar	3R	0	only as the number meant in slips.tsv
-64-	code book	afdoeninge	bar	3R	1	as written
-111-	code book	alhier	bar	3R	1	as written
-132-	code book	alreeds	bar	3R	1	as written
-136-	code book	als dan	bar	3R	1	as written
-140-	code book	als ik	bar	3R	0	only as the number meant in slips.tsv
-157-	code book	altoos	bar	3R	0	only as the number meant in slips.tsv
-172-	code book	ander	bar	3R	0	only as the number meant in slips.tsv
-181-	code book	antwoorden	bar	3R	1	as written
-368-	code book	blijven	bar	4L	2	as written
-389-	code book	brief	bar	4R	1	as written
-391-	code book	buiten	bar	4R	1	as written
-402-	code book	bij	bar	4R	1	as written
-437-	code book	bijzonder	bar	4R	0	only as the number meant in slips.tsv
-457-	code book	capitael	bar	4R	1	as written
-566-	code book	consideratie	bar	4R	1	as written
-632-	code book	daer	bar	5L	1	as written
-666-	code book	dat	bar	5L	1	as written
-779-	code book	dewijl	bar	5R	0	only as the number meant in slips.tsv
-780-	code book	die	bar	5R	2	as written
-782-	code book	die	bar	5R	1	as written
-794-	code book	dienstig	bar	5R	1	as written
-812-	code book	direct	bar	5R	1	as written
-839-	code book	dit	bar	5R	1	as written
-887-	code book	door zijn	bar	5R	1	as written
-916-	code book	een	bar	5R	2	as written
-917-	code book	een	bar	5R	1	as written
-918-	code book	een	bar	5R	1	as written
-925-	code book	eenige	bar	5R	1	as written
-958-	code book	effect	bar	5R	1	as written
-965-	code book	eigen	bar	6L	0	only as the number meant in slips.tsv
-989-	code book	en	bar	6L	0	only as the number meant in slips.tsv
-241_	code book	enkele	no mark	6L	1	as written; enkel + stroke (rule on scan 3)
-330	code book	extraordinaris	no mark	6L	1	as written
-353	code book	table switch	no mark	13R	0	"only as the number meant in slips.tsv; letter table headed ""353 of 570 [accent]""; the number is left out in the word list, scan 6L"
-383	code book	fideliteit	no mark	6L	1	as written
-402	code book	fortificeeren	no mark	6R	1	as written
-440	code book	gageeren	no mark	6R	1	as written
-459	code book	gedagten	no mark	6R	1	as written
-464	code book	geen	no mark	6R	1	as written
-466	code book	geene	no mark	6R	1	as written
-496	code book	gelove	no mark	6R	1	as written
-521	code book	genegentheit	no mark	6R	1	as written
-539	code book	gering	no mark	6R	1	as written
-542	code book	gerugte	no mark	6R	1	as written
-555	code book	geven	no mark	6R	1	as written
-560	code book	gewaer worden	no mark	6R	2	as written
-562	code book	geweest is	no mark	6R	1	as written
-574	code book	gewoonelijk	no mark	6R	1	as written
-600	code book	goedvinden	no mark	7L	1	as written
-662	code book	haer Ho: Mo:	no mark	7L	1	as written
-665_	code book	haer Ho: Mo:	no mark	7L	1	as written; haer Ho: Mo: + stroke (rule on scan 3)
-692	code book	hangen	no mark	7L	1	as written
-708	code book	ik	no mark	7L	2	as written
-713	code book	heb	no mark	7L	2	as written
-779	code book	heet	no mark	7R	1	as written
-804	code book	het	no mark	7R	1	as written
-886	code book	Hof	no mark	7R	1	as written
-940	code book	ik	no mark	7R	1	as written
-941	code book	ik	no mark	7R	1	as written
-965	code book	iegelijk	no mark	8L	1	as written
-989	code book	in	no mark	8L	1	as written
-7'	code book	in het	accent	8L	0	only as the number meant in slips.tsv
-34'	code book	indien	accent	8L	0	only as the number meant in slips.tsv
-61'	code book	ingevalle	accent	8L	1	as written
-140'	code book	is	accent	8L	0	only as the number meant in slips.tsv
-146'	code book	table switch	accent	11R	1	"as written; letter table headed ""146 [accent] of 1019 [caret]""; the number is left out in the word list, scan 8L"
-161'	code book	kennisse	accent	8R	0	only as the number meant in slips.tsv
-199'	code book	komen	accent	8R	1	as written
-202'	code book	konnen	accent	8R	1	as written
-205'	code book	Koning	accent	8R	2	as written
-382'	code book	zijne Majt	accent	9L	1	as written
-423'	code book	men	accent	9L	2	as written
-489'	code book	middel	accent	9L	1	as written
-521'	code book	Ministers	accent	9L	0	only as the number meant in slips.tsv
-538'	code book	mogen	accent	9L	1	as written
-542'	code book	mogelijk	accent	9L	0	only as the number meant in slips.tsv
-560'	code book	mij	accent	9R	0	only as the number meant in slips.tsv
-562'	code book	mijne	accent	9R	0	only as the number meant in slips.tsv
-574'	code book	na de	accent	9R	0	only as the number meant in slips.tsv
-665'_	code book	genomen	accent	9R	0	only as the number meant in slips.tsv; nemen + stroke (rule on scan 3)
-676'	code book	niet	accent	9R	1	as written
-745'	code book	noyt	accent	11L	1	as written
-799'	code book	of	accent	11L	1	as written
-15~	code book	onverbreekelijk	curve	19R	1	as written
-82~_	code book	oogen	curve	19R	0	only as the number meant in slips.tsv; oog + stroke (rule on scan 3)
-157~	code book	opzenden	curve	20L	1	as written
-169~	code book	ordonneeren	curve	20L	1	as written
-172~	code book	ostentatie	curve	20L	1	as written
-181~	code book	over	curve	20L	0	only as the number meant in slips.tsv
-205~	code book	overblijven	curve	20L	1	as written
-300~	code book	perfectioneeren	curve	20L	1	as written
-380~	code book	tot zijn	curve	22R	0	only as the number meant in slips.tsv
-425~	code book	van	curve	22R	2	as written
-440~	code book	van het	curve	22R	0	only as the number meant in slips.tsv
-444~	code book	van mij	curve	22R	1	as written
-497~	code book	verders	curve	22R	1	as written
-543~	code book	verkrijgen	curve	23L	1	as written
-551~	code book	verliezen	curve	23L	1	as written
-559~	code book	vermaenen	curve	23L	1	as written
-563~	code book	vermeerderen	curve	23L	1	as written
-598~	code book	vertoonen	curve	23L	1	as written
-674~	code book	voor	curve	23L	2	as written
-717~	code book	voorhouden	curve	23L	1	as written
-730~	code book	voorschrijven	curve	23R	1	as written
-730~_	code book	voorgeschreven	curve	23R	0	only as the number meant in slips.tsv; voorschrijven + stroke (rule on scan 3)
-731~	code book	voorsz:	curve	23R	1	as written
-742~	code book	voorval	curve	23R	1	as written
-779~	code book	vrugteloos	curve	23R	1	as written
-781~	code book	vrijheit	curve	23R	1	as written
-793~	code book	uit	curve	23R	1	as written
-917~	code book	wanneer	curve	24L	1	as written
-976~	code book	wederroepen	curve	24L	1	as written
-995~	code book	wel	curve	24L	1	as written
-998~	code book	welken	curve	24L	1	as written
-106=	code book	zaaken	double bar	24L	3	as written
-126=	code book	zekerlijk	double bar	24R	1	as written
-157=	code book	zo lang	double bar	24R	1	as written
-208=	code book	zulks	double bar	24R	1	as written
-235=	code book	zal	double bar	24R	2	as written
-253=	code book	zoude	double bar	24R	1	as written
-255=	code book	zouden	double bar	24R	1	as written
-256=	code book	zoude zijn	double bar	24R	2	as written
-271=	code book	zijnde	double bar	24R	1	as written
-406=	code book	presseeren	double bar	20R	1	as written
-425=	code book	prins	double bar	20R	1	as written
-461=	code book	proponeeren	double bar	20R	1	as written
-628=_	code book	representatien	double bar	21L	1	as written; representatie + stroke (rule on scan 3)
-651=	code book	resolutie	double bar	21L	2	as written
-878=	code book	sterk	double bar	21R	1	as written
-941=	code book	te	double bar	22L	2	as written
-551^	code book	de Hr Carvalho	caret	28R	0	only as the number meant in slips.tsv
-563^	code book	's Konings Envoyé in 's Hage	caret	28R	0	only as the number meant in slips.tsv
-976^	code book	den	caret	30R	0	only as the number meant in slips.tsv
-998^	code book	te	caret	30R	0	only as the number meant in slips.tsv
-2	T353	p	no mark	13R	1	as written
-3	T353	n	no mark	13R	1	as written
-5	T353	t	no mark	13R	1	as written
-7	T353	n	no mark	13R	3	as written
-13	T353	a	no mark	13R	1	as written
-15	T353	k	no mark	13R	3	as written
-16	T353	aen	no mark	13R	1	as written
-20	T353	het	no mark	13R	1	as written
-22	T353	t	no mark	13R	2	as written
-24	T353	u	no mark	13R	1	as written
-27	T353	r	no mark	13R	1	as written
-32	T353	e	no mark	13R	2	as written
-38	T353	o	no mark	13R	1	as written
-40	T353	i	no mark	13R	1	as written
-49	T353	e	no mark	13R	1	as written
-53	T353	e	no mark	13R	1	as written
-58	T353	d	no mark	13R	2	as written
-63	T353	i	no mark	13R	2	as written
-64	T353	e	no mark	13R	1	as written
-69	T353	g	no mark	13R	1	as written
-71	T353	r	no mark	13R	1	as written
-73	T353	e	no mark	13R	1	as written
-77	T353	t	no mark	13R	1	as written
-80	T353	l	no mark	13R	1	as written
-90	T353	m	no mark	13R	2	as written
-93	T353	ij	no mark	13R	2	as written
-94	T353	g	no mark	13R	2	as written
-103	T353	die	no mark	13R	1	as written
-131	T353	en	no mark	13R	0	only as the number meant in slips.tsv
-133	T353	e	no mark	13R	1	as written
-135	T353	m	no mark	13R	1	as written
-140	T353	de	no mark	13R	1	as written
-146	T353	b	no mark	13R	2	as written
-154	T353	e	no mark	13R	2	as written
-161	T353	d	no mark	13R	2	as written
-163	T353	en	no mark	13R	0	only as the number meant in slips.tsv
-183	T353	e	no mark	13R	1	as written
-184	T353	s	no mark	13R	1	as written
-203	T353	o	no mark	13R	1	as written
-209	T353	of	no mark	13R	1	as written
-214	T353	e	no mark	13R	2	as written
-215	T353	g	no mark	13R	1	as written
-1	T146	bij	no mark	11R	1	as written
-5	T146	m	no mark	11R	1	as written
-6	T146	o	no mark	11R	1	as written
-8	T146	z	no mark	11R	2	as written
-9	T146	t	no mark	11R	2	as written
-10	T146	de	no mark	11R	3	as written
-13	T146	t	no mark	11R	1	as written
-14	T146	ij	no mark	11R	1	as written
-15	T146	v	no mark	11R	1	as written
-17	T146	is	no mark	11R	2	as written
-18	T146	e	no mark	11R	1	as written
-19	T146	d	no mark	11R	1	as written
-21	T146	n	no mark	11R	1	as written
-22	T146	e	no mark	11R	1	as written
-23	T146	n	no mark	11R	1	as written
-24	T146	en	no mark	11R	1	as written
-25	T146	g	no mark	11R	1	as written
-26	T146	t	no mark	11R	1	as written
-27	T146	om	no mark	11R	2	as written
-29	T146	ss	no mark	11R	1	as written
-31	T146	den	no mark	11R	2	as written
-32	T146	ik	no mark	11R	1	as written
-33	T146	t	no mark	11R	1	as written
-34	T146	ll	no mark	11R	1	as written
-41	T146	n	no mark	11R	1	as written
-42	T146	t	no mark	11R	1	as written
-44	T146	b	no mark	11R	1	as written
-48	T146	m	no mark	11R	1	as written
-52	T146	de	no mark	11R	2	as written
-55	T146	i	no mark	11R	1	as written
-57	T146	r	no mark	11R	1	as written
-61	T146	s	no mark	11R	1	as written
-63	T146	l	no mark	11R	1	as written
-65	T146	i	no mark	11R	1	as written
-66	T146	en	no mark	11R	1	as written
-71	T146	i	no mark	11R	1	as written
-75	T146	d	no mark	11R	1	as written
-76	T146	l	no mark	11R	1	as written
-79	T146	e	no mark	11R	1	as written
-80	T146	ee	no mark	11R	1	as written
-82	T146	t	no mark	11R	2	as written
-84	T146	u	no mark	11R	1	as written
-85	T146	d	no mark	11R	1	as written
-86	T146	dat	no mark	11R	1	as written
-88	T146	e	no mark	11R	1	as written
-93	T146	de	no mark	11R	1	as written
-96	T146	i	no mark	11R	1	as written
-97	T146	die	no mark	11R	3	as written
-98	T146	r	no mark	11R	1	as written
-99	T146	n	no mark	11R	1	as written
-100	T146	i	no mark	11R	1	as written
-104	T146	in	no mark	11R	2	as written
-106	T146	m	no mark	11R	3	as written
-107	T146	r	no mark	11R	1	as written
-109	T146	eeren	no mark	11R	1	as written
-116	T146	a	no mark	11R	1	as written
-117	T146	i	no mark	11R	1	as written
-123	T146	n	no mark	11R	1	as written
-127	T146	ee	no mark	11R	1	as written
-133	T146	niet	no mark	11R	1	as written
-136	T146	g	no mark	11R	1	as written
-140	T146	n	no mark	11R	1	as written
-143	T146	en	no mark	11R	2	as written
-144	T146	aen	no mark	11R	2	as written
-149	T146	a	no mark	11R	1	as written
-154	T146	p	no mark	11R	1	as written
-167	T146	e	no mark	11R	1	as written
-168	T146	r	no mark	11R	1	as written
-170	T146	e	no mark	11R	1	as written
-178	T146	e	no mark	11R	1	as written
-185	T146	qu	no mark	11R	1	as written
-190	T146	e	no mark	11R	1	as written
-191	T146	het	no mark	11R	2	as written
-193	T146	of	no mark	11R	1	as written
-196	T146	g	no mark	11R	1	as written
-199	T146	van	no mark	11R	2	as written
-202	T146	e	no mark	11R	1	as written
-203	T146	s	no mark	11R	1	as written
-206	T146	s	no mark	11R	1	as written
-210	T146	k	no mark	11R	2	as written
-212	T146	te	no mark	11R	4	as written
+code	table	value	mark	scan	used_aug	used_mar	note
+15-	code book	aen	bar	3R	0	2	as written
+64-	code book	afdoeninge	bar	3R	1	0	as written
+111-	code book	alhier	bar	3R	1	0	as written
+132-	code book	alreeds	bar	3R	1	0	as written
+136-	code book	als dan	bar	3R	1	0	as written
+140-	code book	als ik	bar	3R	0	0	only as the number meant in slips.tsv
+157-	code book	altoos	bar	3R	0	0	only as the number meant in slips.tsv
+172-	code book	ander	bar	3R	0	0	only as the number meant in slips.tsv
+181-	code book	antwoorden	bar	3R	1	0	as written
+368-	code book	blijven	bar	4L	2	1	as written
+389-	code book	brief	bar	4R	1	0	as written
+391-	code book	buiten	bar	4R	1	0	as written
+402-	code book	bij	bar	4R	1	0	as written
+437-	code book	bijzonder	bar	4R	0	0	only as the number meant in slips.tsv
+457-	code book	capitael	bar	4R	1	0	as written
+566-	code book	consideratie	bar	4R	1	0	as written
+632-	code book	daer	bar	5L	1	2	as written
+666-	code book	dat	bar	5L	1	0	as written
+779-	code book	dewijl	bar	5R	0	0	only as the number meant in slips.tsv
+780-	code book	die	bar	5R	2	0	as written
+782-	code book	die	bar	5R	1	0	as written
+794-	code book	dienstig	bar	5R	1	0	as written
+812-	code book	direct	bar	5R	1	0	as written
+839-	code book	dit	bar	5R	1	0	as written
+887-	code book	door zijn	bar	5R	1	1	as written
+916-	code book	een	bar	5R	2	2	as written
+917-	code book	een	bar	5R	1	0	as written
+918-	code book	een	bar	5R	1	1	as written
+925-	code book	eenige	bar	5R	1	1	as written
+958-	code book	effect	bar	5R	1	0	as written
+965-	code book	eigen	bar	6L	0	0	only as the number meant in slips.tsv
+989-	code book	en	bar	6L	0	0	only as the number meant in slips.tsv
+241_	code book	enkele	no mark	6L	1	0	as written; enkel + stroke (rule on scan 3)
+330	code book	extraordinaris	no mark	6L	1	0	as written
+353	code book	table switch	no mark	13R	0	0	"only as the number meant in slips.tsv; letter table headed ""353 of 570 [accent]""; the number is left out in the word list, scan 6L"
+383	code book	fideliteit	no mark	6L	1	0	as written
+402	code book	fortificeeren	no mark	6R	1	0	as written
+440	code book	gageeren	no mark	6R	1	0	as written
+459	code book	gedagten	no mark	6R	1	0	as written
+464	code book	geen	no mark	6R	1	1	as written
+466	code book	geene	no mark	6R	1	2	as written
+496	code book	gelove	no mark	6R	1	0	as written
+521	code book	genegentheit	no mark	6R	1	0	as written
+539	code book	gering	no mark	6R	1	0	as written
+542	code book	gerugte	no mark	6R	1	0	as written
+555	code book	geven	no mark	6R	1	1	as written
+560	code book	gewaer worden	no mark	6R	2	0	as written
+562	code book	geweest is	no mark	6R	1	0	as written
+574	code book	gewoonelijk	no mark	6R	1	0	as written
+600	code book	goedvinden	no mark	7L	1	0	as written
+662	code book	haer Ho: Mo:	no mark	7L	1	0	as written
+665_	code book	haer Ho: Mo:	no mark	7L	1	0	as written; haer Ho: Mo: + stroke (rule on scan 3)
+692	code book	hangen	no mark	7L	1	0	as written
+708	code book	ik	no mark	7L	2	0	as written
+713	code book	heb	no mark	7L	2	0	as written
+779	code book	heet	no mark	7R	1	0	as written
+804	code book	het	no mark	7R	1	0	as written
+886	code book	Hof	no mark	7R	1	0	as written
+940	code book	ik	no mark	7R	1	0	as written
+941	code book	ik	no mark	7R	1	0	as written
+965	code book	iegelijk	no mark	8L	1	0	as written
+989	code book	in	no mark	8L	1	1	as written
+7'	code book	in het	accent	8L	0	0	only as the number meant in slips.tsv
+34'	code book	indien	accent	8L	0	0	only as the number meant in slips.tsv
+61'	code book	ingevalle	accent	8L	1	0	as written
+140'	code book	is	accent	8L	0	0	only as the number meant in slips.tsv
+146'	code book	table switch	accent	11R	1	0	"as written; letter table headed ""146 [accent] of 1019 [caret]""; the number is left out in the word list, scan 8L"
+161'	code book	kennisse	accent	8R	0	0	only as the number meant in slips.tsv
+199'	code book	komen	accent	8R	1	0	as written
+202'	code book	konnen	accent	8R	1	2	as written
+205'	code book	Koning	accent	8R	2	4	as written
+382'	code book	zijne Majt	accent	9L	1	0	as written
+423'	code book	men	accent	9L	2	0	as written
+489'	code book	middel	accent	9L	1	0	as written
+521'	code book	Ministers	accent	9L	0	1	as written
+538'	code book	mogen	accent	9L	1	0	as written
+542'	code book	mogelijk	accent	9L	0	0	only as the number meant in slips.tsv
+560'	code book	mij	accent	9R	0	0	only as the number meant in slips.tsv
+562'	code book	mijne	accent	9R	0	0	only as the number meant in slips.tsv
+574'	code book	na de	accent	9R	0	0	only as the number meant in slips.tsv
+665'_	code book	genomen	accent	9R	0	0	only as the number meant in slips.tsv; nemen + stroke (rule on scan 3)
+676'	code book	niet	accent	9R	1	0	as written
+745'	code book	noyt	accent	11L	1	0	as written
+799'	code book	of	accent	11L	1	0	as written
+15~	code book	onverbreekelijk	curve	19R	1	0	as written
+82~_	code book	oogen	curve	19R	0	0	only as the number meant in slips.tsv; oog + stroke (rule on scan 3)
+157~	code book	opzenden	curve	20L	1	0	as written
+169~	code book	ordonneeren	curve	20L	1	0	as written
+172~	code book	ostentatie	curve	20L	1	0	as written
+181~	code book	over	curve	20L	0	1	as written
+205~	code book	overblijven	curve	20L	1	0	as written
+300~	code book	perfectioneeren	curve	20L	1	0	as written
+380~	code book	tot zijn	curve	22R	0	0	only as the number meant in slips.tsv
+425~	code book	van	curve	22R	2	0	as written
+440~	code book	van het	curve	22R	0	0	only as the number meant in slips.tsv
+444~	code book	van mij	curve	22R	1	0	as written
+497~	code book	verders	curve	22R	1	0	as written
+543~	code book	verkrijgen	curve	23L	1	0	as written
+551~	code book	verliezen	curve	23L	1	0	as written
+559~	code book	vermaenen	curve	23L	1	0	as written
+563~	code book	vermeerderen	curve	23L	1	0	as written
+598~	code book	vertoonen	curve	23L	1	0	as written
+674~	code book	voor	curve	23L	2	0	as written
+717~	code book	voorhouden	curve	23L	1	0	as written
+730~	code book	voorschrijven	curve	23R	1	0	as written
+730~_	code book	voorgeschreven	curve	23R	0	0	only as the number meant in slips.tsv; voorschrijven + stroke (rule on scan 3)
+731~	code book	voorsz:	curve	23R	1	0	as written
+742~	code book	voorval	curve	23R	1	0	as written
+779~	code book	vrugteloos	curve	23R	1	0	as written
+781~	code book	vrijheit	curve	23R	1	0	as written
+793~	code book	uit	curve	23R	1	0	as written
+917~	code book	wanneer	curve	24L	1	0	as written
+976~	code book	wederroepen	curve	24L	1	0	as written
+995~	code book	wel	curve	24L	1	2	as written
+998~	code book	welken	curve	24L	1	0	as written
+106=	code book	zaaken	double bar	24L	3	1	as written
+126=	code book	zekerlijk	double bar	24R	1	0	as written
+157=	code book	zo lang	double bar	24R	1	0	as written
+208=	code book	zulks	double bar	24R	1	0	as written
+235=	code book	zal	double bar	24R	2	0	as written
+253=	code book	zoude	double bar	24R	1	1	as written
+255=	code book	zouden	double bar	24R	1	0	as written
+256=	code book	zoude zijn	double bar	24R	2	0	as written
+271=	code book	zijnde	double bar	24R	1	0	as written
+406=	code book	presseeren	double bar	20R	1	0	as written
+425=	code book	prins	double bar	20R	1	0	as written
+461=	code book	proponeeren	double bar	20R	1	0	as written
+628=_	code book	representatien	double bar	21L	1	0	as written; representatie + stroke (rule on scan 3)
+651=	code book	resolutie	double bar	21L	2	0	as written
+878=	code book	sterk	double bar	21R	1	0	as written
+941=	code book	te	double bar	22L	2	1	as written
+551^	code book	de Hr Carvalho	caret	28R	0	2	as written
+563^	code book	's Konings Envoyé in 's Hage	caret	28R	0	0	only as the number meant in slips.tsv
+976^	code book	den	caret	30R	0	0	only as the number meant in slips.tsv
+998^	code book	te	caret	30R	0	1	as written
+2	T353	p	no mark	13R	1	0	as written
+3	T353	n	no mark	13R	1	0	as written
+5	T353	t	no mark	13R	1	3	as written
+7	T353	n	no mark	13R	3	0	as written
+13	T353	a	no mark	13R	1	0	as written
+15	T353	k	no mark	13R	3	1	as written
+16	T353	aen	no mark	13R	1	0	as written
+20	T353	het	no mark	13R	1	0	as written
+22	T353	t	no mark	13R	2	0	as written
+24	T353	u	no mark	13R	1	0	as written
+27	T353	r	no mark	13R	1	0	as written
+32	T353	e	no mark	13R	2	0	as written
+38	T353	o	no mark	13R	1	0	as written
+40	T353	i	no mark	13R	1	0	as written
+49	T353	e	no mark	13R	1	0	as written
+53	T353	e	no mark	13R	1	0	as written
+58	T353	d	no mark	13R	2	0	as written
+63	T353	i	no mark	13R	2	0	as written
+64	T353	e	no mark	13R	1	0	as written
+69	T353	g	no mark	13R	1	0	as written
+71	T353	r	no mark	13R	1	0	as written
+73	T353	e	no mark	13R	1	0	as written
+77	T353	t	no mark	13R	1	0	as written
+80	T353	l	no mark	13R	1	0	as written
+90	T353	m	no mark	13R	2	0	as written
+93	T353	ij	no mark	13R	2	0	as written
+94	T353	g	no mark	13R	2	0	as written
+103	T353	die	no mark	13R	1	1	as written
+131	T353	en	no mark	13R	0	0	only as the number meant in slips.tsv
+133	T353	e	no mark	13R	1	0	as written
+135	T353	m	no mark	13R	1	0	as written
+140	T353	de	no mark	13R	1	0	as written
+146	T353	b	no mark	13R	2	0	as written
+154	T353	e	no mark	13R	2	0	as written
+161	T353	d	no mark	13R	2	0	as written
+163	T353	en	no mark	13R	0	0	only as the number meant in slips.tsv
+183	T353	e	no mark	13R	1	0	as written
+184	T353	s	no mark	13R	1	0	as written
+203	T353	o	no mark	13R	1	0	as written
+209	T353	of	no mark	13R	1	1	as written
+214	T353	e	no mark	13R	2	0	as written
+215	T353	g	no mark	13R	1	0	as written
+1	T146	bij	no mark	11R	1	1	as written
+5	T146	m	no mark	11R	1	0	as written
+6	T146	o	no mark	11R	1	2	as written
+8	T146	z	no mark	11R	2	1	as written
+9	T146	t	no mark	11R	2	2	as written
+10	T146	de	no mark	11R	3	1	as written
+13	T146	t	no mark	11R	1	1	as written
+14	T146	ij	no mark	11R	1	1	as written
+15	T146	v	no mark	11R	1	3	as written
+17	T146	is	no mark	11R	2	0	as written
+18	T146	e	no mark	11R	1	0	as written
+19	T146	d	no mark	11R	1	2	as written
+21	T146	n	no mark	11R	1	1	as written
+22	T146	e	no mark	11R	1	0	as written
+23	T146	n	no mark	11R	1	2	as written
+24	T146	en	no mark	11R	1	2	as written
+25	T146	g	no mark	11R	1	0	as written
+26	T146	t	no mark	11R	1	0	as written
+27	T146	om	no mark	11R	2	1	as written
+29	T146	ss	no mark	11R	1	0	as written
+31	T146	den	no mark	11R	2	1	as written
+32	T146	ik	no mark	11R	1	0	as written
+33	T146	t	no mark	11R	1	0	as written
+34	T146	ll	no mark	11R	1	0	as written
+41	T146	n	no mark	11R	1	0	as written
+42	T146	t	no mark	11R	1	0	as written
+44	T146	b	no mark	11R	1	3	as written
+48	T146	m	no mark	11R	1	0	as written
+52	T146	de	no mark	11R	2	1	as written
+55	T146	i	no mark	11R	1	3	as written
+57	T146	r	no mark	11R	1	0	as written
+61	T146	s	no mark	11R	1	1	as written
+63	T146	l	no mark	11R	1	5	as written
+65	T146	i	no mark	11R	1	0	as written
+66	T146	en	no mark	11R	1	0	as written
+71	T146	i	no mark	11R	1	0	as written
+75	T146	d	no mark	11R	1	0	as written
+76	T146	l	no mark	11R	1	1	as written
+79	T146	e	no mark	11R	1	0	as written
+80	T146	ee	no mark	11R	1	0	as written
+82	T146	t	no mark	11R	2	0	as written
+84	T146	u	no mark	11R	1	0	as written
+85	T146	d	no mark	11R	1	0	as written
+86	T146	dat	no mark	11R	1	2	as written
+88	T146	e	no mark	11R	1	0	as written
+93	T146	de	no mark	11R	1	0	as written
+96	T146	i	no mark	11R	1	0	as written
+97	T146	die	no mark	11R	3	2	as written
+98	T146	r	no mark	11R	1	0	as written
+99	T146	n	no mark	11R	1	0	as written
+100	T146	i	no mark	11R	1	0	as written
+104	T146	in	no mark	11R	2	1	as written
+106	T146	m	no mark	11R	3	0	as written
+107	T146	r	no mark	11R	1	0	as written
+109	T146	eeren	no mark	11R	1	0	as written
+116	T146	a	no mark	11R	1	0	as written
+117	T146	i	no mark	11R	1	0	as written
+123	T146	n	no mark	11R	1	0	as written
+127	T146	ee	no mark	11R	1	0	as written
+133	T146	niet	no mark	11R	1	0	as written
+136	T146	g	no mark	11R	1	0	as written
+140	T146	n	no mark	11R	1	0	as written
+143	T146	en	no mark	11R	2	0	as written
+144	T146	aen	no mark	11R	2	0	as written
+149	T146	a	no mark	11R	1	0	as written
+154	T146	p	no mark	11R	1	1	as written
+167	T146	e	no mark	11R	1	1	as written
+168	T146	r	no mark	11R	1	0	as written
+170	T146	e	no mark	11R	1	1	as written
+178	T146	e	no mark	11R	1	0	as written
+185	T146	qu	no mark	11R	1	0	as written
+190	T146	e	no mark	11R	1	0	as written
+191	T146	het	no mark	11R	2	1	as written
+193	T146	of	no mark	11R	1	0	as written
+196	T146	g	no mark	11R	1	0	as written
+199	T146	van	no mark	11R	2	1	as written
+202	T146	e	no mark	11R	1	0	as written
+203	T146	s	no mark	11R	1	0	as written
+206	T146	s	no mark	11R	1	0	as written
+210	T146	k	no mark	11R	2	2	as written
+212	T146	te	no mark	11R	4	3	as written
+29	T910	de	no mark	14R	0	3	as written
+94	T910	z	no mark	14R	0	2	as written
+77	T910	ae	no mark	14R	0	2	as written
+86	T910	k	no mark	14R	0	1	as written
+84	T910	van	no mark	14R	0	2	as written
+21	T910	d	no mark	14R	0	3	as written
+771	code book	heer	no mark	7R	0	1	as written
+15	T910	g	no mark	14R	0	4	as written
+12	T910	r	no mark	14R	0	3	as written
+165	T910	e	no mark	14R	0	1	as written
+27	T910	n	no mark	14R	0	3	as written
+40	T910	i	no mark	14R	0	3	as written
+3	T910	e	no mark	14R	0	7	as written
+60	T910	r	no mark	14R	0	1	as written
+74	T910	is	no mark	14R	0	3	as written
+127	T910	het	no mark	14R	0	1	as written
+9=	code book	werk	double bar	24L	0	1	as written
+1000^	code book	van	caret	30R	0	1	as written
+549^	code book	de Hr Mendoza	caret	28R	0	1	as written
+26	T910	die	no mark	14R	0	3	as written
+78	T910	men	no mark	14R	0	2	as written
+5	T910	s	no mark	14R	0	5	as written
+31	T910	u	no mark	14R	0	3	as written
+38	T910	s	no mark	14R	0	1	as written
+35	T910	t	no mark	14R	0	2	as written
+47	T910	in	no mark	14R	0	1	as written
+113	T910	eert	no mark	14R	0	1	as written
+10	T910	n	no mark	14R	0	3	as written
+7	T910	e	no mark	14R	0	4	as written
+16	T910	v	no mark	14R	0	3	as written
+6	T910	en	no mark	14R	0	3	as written
+721~	code book	voornaem	curve	23R	0	1	as written
+171	T910	e	no mark	14R	0	2	as written
+4	T910	h	no mark	14R	0	2	as written
+49	T910	o	no mark	14R	0	1	as written
+17	T910	v	no mark	14R	0	2	as written
+19	T910	e	no mark	14R	0	3	as written
+8	T910	l	no mark	14R	0	2	as written
+89	T910	g	no mark	14R	0	2	as written
+75	T910	en	no mark	14R	0	4	as written
+887'	code book	onder	accent	11L	0	3	as written
+174-	code book	anderen	bar	3R	0	1	as written
+369	code book	favorit	no mark	6L	0	1	as written
+210	T910	d	no mark	14R	0	1	as written
+50	T910	o	no mark	14R	0	1	as written
+2	T910	m	no mark	14R	0	1	as written
+232	T910	s	no mark	14R	0	2	as written
+147	T910	t	no mark	14R	0	1	as written
+18	T910	i	no mark	14R	0	3	as written
+64	T910	qu	no mark	14R	0	1	as written
+423~	code book	van	curve	22R	0	1	as written
+129	T910	den	no mark	14R	0	3	as written
+32	T910	p	no mark	14R	0	1	as written
+9	T910	o	no mark	14R	0	1	as written
+23	T910	a	no mark	14R	0	1	as written
+183	T910	o	no mark	14R	0	1	as written
+96	T910	n	no mark	14R	0	1	as written
+53	T910	o	no mark	14R	0	1	as written
+636-	code book	daer bij	bar	5L	0	2	as written
+118=	code book	zeer	double bar	24R	0	3	as written
+99'_	code book	geinteresseert	accent	8L	0	3	as written; interesseeren + stroke (rule on scan 3)
+219=	code book	zijn	double bar	24R	0	2	as written
+942	code book	ik ben	no mark	7R	0	1	as written
+985^	code book	in	caret	30R	0	1	as written
+24	T910	t	no mark	14R	0	3	as written
+124=	code book	zeker	double bar	24R	0	1	as written
+73	T910	t	no mark	14R	0	1	as written
+686-	code book	dat voor	bar	5L	0	1	as written
+994~	code book	weinig	curve	24L	0	1	as written
+660-_	code book	dagen	bar	5L	0	2	as written; dag + stroke (rule on scan 3)
+353~	code book	tot	curve	22R	0	3	as written
+576^	code book	Salvaterra	caret	28R	0	1	as written
+466~	code book	veel	curve	22R	0	2	as written
+284'	code book	leven	accent	8R	0	1	as written
+130~	code book	opkomen	curve	19R	0	1	as written
+144	T910	ss	no mark	14R	0	1	as written
+221	T910	c	no mark	14R	0	1	as written
+15^	code book	twee	caret	26L	0	2	as written
+867=	code book	staet	double bar	21R	0	2	as written
+561	code book	geweest	no mark	6R	0	1	as written
+174	T910	de	no mark	14R	0	2	as written
+517^	code book	Portugeesche	caret	28R	0	1	as written
+213'	code book	koop	accent	8R	0	1	as written
+52	T910	i	no mark	14R	0	1	as written
+132	T910	aen	no mark	14R	0	1	as written
+169	T910	e	no mark	14R	0	1	as written
+869-	code book	door de	bar	5R	0	1	as written
+116	T910	i	no mark	14R	0	1	as written
+20	T910	te	no mark	14R	0	2	as written
+36	T910	n	no mark	14R	0	1	as written
+120	T910	u	no mark	14R	0	1	as written
+866-	code book	door	bar	5R	0	2	as written
+716	code book	hebben	no mark	7L	0	1	as written
+90=	code book	wijtloopig	double bar	24L	0	1	as written
+636=	code book	requeste	double bar	21L	0	1	as written
+970^	code book	aen	caret	30R	0	1	as written
+400=_	code book	gepresenteert	double bar	20R	0	1	as written; presenteeren + stroke (rule on scan 3)
+292=	code book	zijne Majt:	double bar	24R	0	1	as written
+43	T910	niet	no mark	14R	0	1	as written
+173-	code book	andere	bar	3R	0	2	as written
+573	code book	gewoonte	no mark	6R	0	1	as written
+161	T910	heeft	no mark	14R	0	1	as written
+180~	code book	over	curve	20L	0	1	as written
+358'	code book	maer	accent	9L	0	1	as written
+572'	code book	na	accent	9R	0	1	as written
+110	T910	z	no mark	14R	0	1	as written
+225	T910	g	no mark	14R	0	1	as written
+909	code book	houden	no mark	7R	0	1	as written
+143=	code book	zo dat	double bar	24R	0	1	as written
+700'	code book	nieuwsgierig	accent	9R	0	1	as written
+44=	code book	weten	double bar	24L	0	1	as written
+965~	code book	wat	curve	24L	0	1	as written
+105=	code book	zaake	double bar	24L	0	1	as written
+14=	code book	werden	double bar	24L	0	2	as written
+55	T910	zal	no mark	14R	0	1	as written
+797~	code book	uit de	curve	23R	0	1	as written
+169	T353	z	no mark	13R	0	1	as written
+14	T353	e	no mark	13R	0	2	as written
+70	T353	ae	no mark	13R	0	1	as written
+75	T353	l	no mark	13R	0	1	as written
+8	T353	i	no mark	13R	0	1	as written
+170	T353	s	no mark	13R	0	1	as written
+180	T353	zal	no mark	13R	0	1	as written
+1008^	code book	UWel Ed: Gestr:	caret	30R	0	1	as written
+308'	code book	ligt	accent	8R	0	2	as written
+74-	code book	afneemen	bar	3R	0	1	as written
+862	code book	hoe de	no mark	7R	0	1	as written
+411'	code book	meeste	accent	9L	0	2	as written
+150-	code book	althans	bar	3R	0	1	as written
+833	code book	hier	no mark	7R	0	1	as written
+531~_	code book	verhandelt	curve	23L	0	1	as written; verhandelen + stroke (rule on scan 3)
+48'_	code book	inductien	accent	8L	0	1	as written; inductie + stroke (rule on scan 3)
+432~	code book	van deze	curve	22R	0	1	as written
+23	T353	en	no mark	13R	0	1	as written
+155	T353	ij	no mark	13R	0	1	as written
+88	T353	d	no mark	13R	0	1	as written
+538-_	code book	geconcludeert	bar	4R	0	1	as written; concludeeren + stroke (rule on scan 3)
+179=	code book	zonder	double bar	24R	0	1	as written
+159-	code book	alvorens	bar	3R	0	1	as written
+234	T353	op	no mark	13R	0	1	as written
+774-	code book	dezelve	bar	5R	0	2	as written
+907_	code book	gehoort	no mark	7R	0	1	as written; hooren + stroke (rule on scan 3)
+51	T353	te	no mark	13R	0	1	as written
+707	code book	hebben	no mark	7L	0	2	as written
+977^	code book	die	caret	30R	0	1	as written
+802	code book	het	no mark	7R	0	1	as written
+43-	code book	aengaen	bar	3R	0	1	as written
+4	T146	men	no mark	11R	0	1	as written
+7	T146	e	no mark	11R	0	8	as written
+50	T146	ae	no mark	11R	0	1	as written
+60	T146	g	no mark	11R	0	1	as written
+11	T146	t	no mark	11R	0	1	as written
+101	T146	g	no mark	11R	0	2	as written
+102-	code book	alle	bar	3R	0	1	as written
+696'_	code book	nieuwe	accent	9R	0	1	as written; nieuw + stroke (rule on scan 3)
+454-_	code book	capabele	bar	4R	0	1	as written; capabel + stroke (rule on scan 3)
+395_	code book	geformeert	no mark	6L	0	1	as written; formeeren + stroke (rule on scan 3)
+940-	code book	eerder	bar	5R	0	1	as written
+56	T146	u	no mark	11R	0	2	as written
+782=	code book	schijnen	double bar	21R	0	1	as written
+117-	code book	alleen	bar	3R	0	1	as written
+498	code book	gelt	no mark	6R	0	1	as written
+18-	code book	aen de	bar	3R	0	1	as written
+35	T146	r	no mark	11R	0	2	as written
+128	T146	c	no mark	11R	0	1	as written
+3	T146	h	no mark	11R	0	1	as written
+72	T146	a	no mark	11R	0	2	as written
+218	T146	f	no mark	11R	0	2	as written
+16	T146	en	no mark	11R	0	2	as written
+134-	code book	als	bar	3R	0	1	as written
+509	code book	gemeene best	no mark	6R	0	1	as written
+942=	code book	te	double bar	22L	0	1	as written
+102	T146	b	no mark	11R	0	1	as written
+756~	code book	vorderen	curve	23R	0	1	as written
+633-	code book	daer aen	bar	5L	0	1	as written
+151'	code book	kan	accent	8L	0	2	as written
+387_	code book	finantien	no mark	6L	0	1	as written; finantie + stroke (rule on scan 3)
+578-	code book	continuatie	bar	5L	0	1	as written
+38	T146	r	no mark	11R	0	1	as written
+129	T146	w	no mark	11R	0	1	as written
+175	T146	r	no mark	11R	0	1	as written
+105	T146	op	no mark	11R	0	2	as written
+871'	code book	onbedenkelijk	accent	11L	0	1	as written
+86=	code book	wijze	double bar	24L	0	1	as written
+320-	code book	best	bar	4L	0	1	as written
+30	T146	oo	no mark	11R	0	1	as written
+46	T146	en	no mark	11R	0	1	as written
+75=	code book	worden	double bar	24L	0	1	as written
+861-	code book	dog	bar	5R	0	1	as written
+723~	code book	voornamentlijk	curve	23R	0	1	as written
+342	code book	eijgen	no mark	6L	0	1	as written
+111	T146	z	no mark	11R	0	1	as written
+110	T146	t	no mark	11R	0	1	as written
+91	T146	t	no mark	11R	0	1	as written
+78	T146	e	no mark	11R	0	1	as written
+781=	code book	schijn	double bar	21R	0	1	one or two bars, not settled by the image; not counted
+577=	code book	regeringsform	double bar	21L	0	1	as written
+1027=	code book	ten	double bar	22L	0	1	as written
+441	code book	gantsch	no mark	6R	0	1	as written
+49	T146	d	no mark	11R	0	1	as written
+765-	code book	des te meer	bar	5R	0	1	as written
+636	code book	groot	no mark	7L	0	1	as written
+74	T146	a	no mark	11R	0	1	as written
+108	T146	p	no mark	11R	0	1	as written
+228	T146	a	no mark	11R	0	1	as written
+557=	code book	redres	double bar	21L	0	1	as written
+218=	code book	is	double bar	24R	0	1	as written
+872-	code book	door dien	bar	5R	0	1	as written
+138=	code book	zo	double bar	24R	0	1	as written
+1018^	code book	zijn	caret	30R	0	1	as written
+651~	code book	voet	curve	23L	0	1	as written
+134=	code book	zien	double bar	24R	0	1	as written
+579-	code book	continueeren	bar	5L	0	1	as written
+454=_	code book	projecten	double bar	20R	0	0	only as the number meant in slips.tsv; project + stroke (rule on scan 3)
+101-	code book	alle	bar	3R	0	0	only as the number meant in slips.tsv
