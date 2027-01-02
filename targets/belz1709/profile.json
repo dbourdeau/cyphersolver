@@ -1,0 +1,219 @@
+{
+ "schema_version": 1,
+ "target": "belz1709",
+ "title": "Augustus II to the palatine of Belz, Dresden, 2 January 1709 (Czartoryski 2734 IV, no. 161)",
+ "documents": [
+  {
+   "id": "no161",
+   "read": "read",
+   "shelfmark": "Kraków, Czartoryski Library, Rkps 2734 IV, pp. 663-664, no. 161 (Polona b36a0134-0a1f-4fa2-9fe9-5997d3c6c9c1, canvases 665-666)",
+   "date": "2 January 1709",
+   "year": 1709,
+   "country": "Poland",
+   "route": "Augustus II, Dresden -> the palatine of Belz",
+   "language": "French",
+   "pages": 2,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "interlinear"
+    ],
+    "source": "decipherment of the time between the lines, over every cipher passage",
+    "partial": false
+   },
+   "length": {
+    "tokens": 158,
+    "distinct": 83,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Polona IIIF",
+    "image_quality": "good",
+    "notes": "Figures and interlinear text copied into separate files from the same image; not blind."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "syllabic",
+   "homophonic",
+   "nomenclator"
+  ],
+  "summary": "French syllabary in alphabetical order: two alphabets of letters 16-40 and 41-65, exactly 25 apart; syllables and short words 76-417; names 487-697.",
+  "symbol_kind": "digits",
+  "digit_groups": {
+   "width": "2-3",
+   "separation": "spaces"
+  },
+  "distinct_symbols": 83,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "entries": 4,
+   "kinds": [
+    "names"
+   ]
+  },
+  "nulls": {
+   "present": "unknown"
+  },
+  "key_order": "alphabetical",
+  "word_division": "none"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "where": "the decipherment of the time between the lines",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "images"
+  ],
+  "attack": "archive decipherment",
+  "human_role": "Jakub Frackiewicz directed the work.",
+  "models": [
+   "Claude (Anthropic) through Claude Code"
+  ],
+  "tools": [
+   "decode.py",
+   "check_key.py"
+  ],
+  "first_date": "2027-01-01",
+  "last_date": "2027-01-01"
+ },
+ "solution": [
+  {
+   "date": "2027-01-01",
+   "kind": "transcription",
+   "what": "Figures and interlinear decipherment copied from canvases 665-666 into two files.",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "reading",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Key of 83 groups built by setting the interlinear text against the figures; six places where the figures differ from the decipherment. 67 of 69 cipher words sure.",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "check_key.py: 3 of 1653 syllable pairs out of alphabetical order, 553 at best in 20,000 random deals; all 10 letter pairs 25 apart agree, 5 at most at random.",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "docs/_validate.py: reading -1.950; random keys -2.997 at best; shuffled refit -2.025 at best. Verdict: pass, small margin at 1.9 tokens per type.",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "sibling key",
+   "technique": [
+    "other"
+   ],
+   "what": "Search for other letters in this key: 2734 IV, and 2764, 2765 and 2776 IV on small images. None found.",
+   "result": "partial"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "literature search",
+   "what": "Two web searches: no printed text found. Printed letters of Augustus II not gone through.",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "validation": {
+   "date": "2027-01-01",
+   "model": "fr-1600-letters",
+   "file": "validation.tsv",
+   "tokens": 158,
+   "types": 83,
+   "tokens_per_type": 1.9,
+   "score": -1.95,
+   "nulls": {
+    "random keys": {
+     "n": 200,
+     "mean": -3.431,
+     "sd": 0.142,
+     "max": -2.997,
+     "z": 10.4,
+     "p": 0.005
+    },
+    "shuffled refit": {
+     "n": 6,
+     "mean": -2.092,
+     "sd": 0.04,
+     "max": -2.025,
+     "z": 3.6,
+     "p": 0.1429
+    }
+   },
+   "power": -2.066,
+   "verdict": "pass",
+   "notes": "1.9 tokens per type: small margin over the shuffled refit; the key rests on the interlinear decipherment, not on this test"
+  },
+  "class": "read",
+  "key": "partial",
+  "method": "key recovered based on adjacent plaintext",
+  "method_basis": "Key rebuilt from the decipherment of the time between the lines.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 0.971,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "67 of 69 cipher words in reading.md; the two marked [?..] are not counted.",
+  "verification": [
+   "contemporary decipherment",
+   "statistical test"
+  ],
+  "provenance": "contributed",
+  "key_file": "key.tsv",
+  "notes": "Deciphered at the time between the lines. Values of 204, 228 and 258 are doubtful.",
+  "credits": [
+   {
+    "who": "kubafracek",
+    "role": "new cipher with solution",
+    "date": "2027-01-01",
+    "note": "Found the letter, deciphered at the time between the lines; transcription, key rebuilt from the interlinear decipherment, corrections to it and translation, with Claude (Anthropic) through Claude Code."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "no161",
+    "label": "Augustus II to the palatine of Belz, 2 January 1709",
+    "language": "fr",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "state": "read",
+    "cipher_words": 69,
+    "holes": 2,
+    "read_share": 0.971,
+    "summary": "Augustus sends back the palatine's aide-de-camp Mier, puts off the execution of his intention only until he has finished with the Tsar's envoys at Leipzig, denies that the delays are intended, and asks for one more moment of patience."
+   }
+  ]
+ }
+}
