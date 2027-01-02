@@ -1,0 +1,328 @@
+{
+ "schema_version": 1,
+ "target": "psrriga1912",
+ "title": "Three drafts of the Socialist Revolutionary transport network, 1911-1912, in a railway-timetable cipher (IISG, ARCH01038, inv. 262 and 263)",
+ "documents": [
+  {
+   "id": "n14k",
+   "read": "read",
+   "shelfmark": "Amsterdam, International Institute of Social History, ARCH01038, inv. 263, images 50 and 51",
+   "date": "26 April [1912]",
+   "year": 1912,
+   "country": "Russia",
+   "route": "unsigned draft, probably from abroad -> a correspondent in Russia",
+   "language": "Russian",
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No solution on the sheets.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 89,
+    "distinct": 70,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "image_quality": "fair",
+    "source": "IISG images, copied by Claude for the contributor",
+    "notes": "Two blind helper copies of the same model agree in all 89 fractions. No person has checked the figures."
+   }
+  },
+  {
+   "id": "n6",
+   "read": "not read",
+   "shelfmark": "Amsterdam, International Institute of Social History, ARCH01038, inv. 262, images 10 to 13",
+   "date": "15 November [1911]",
+   "year": 1911,
+   "country": "Russia",
+   "route": "unsigned draft, probably from abroad -> a correspondent in Russia",
+   "language": "Russian",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "interlinear"
+    ],
+    "source": "Letters inked over or under some fractions on images 11 and 12.",
+    "partial": true
+   },
+   "length": {
+    "tokens": 409,
+    "distinct": 298,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "image_quality": "fair",
+    "source": "IISG images, copied by Claude for the contributor",
+    "notes": "One copy, gone over once against the scans. No person has checked the figures."
+   }
+  },
+  {
+   "id": "n7",
+   "read": "not read",
+   "shelfmark": "Amsterdam, International Institute of Social History, ARCH01038, inv. 262, images 6 and 7",
+   "date": "20 November [1911]",
+   "year": 1911,
+   "country": "Russia",
+   "route": "unsigned draft, probably from abroad -> a correspondent in Russia",
+   "language": "Russian",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No solution on the sheets.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 272,
+    "distinct": 212,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "image_quality": "fair",
+    "source": "IISG images, copied by Claude for the contributor",
+    "notes": "One copy, gone over once against the scans. No person has checked the figures."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic"
+  ],
+  "summary": "A book cipher: each letter is a fraction, line over letter, on one page of the passenger rules in the official Russian railway timetable; the page is the day of the month.",
+  "symbol_kind": "digits",
+  "digit_groups": {
+   "width": "line/letter fractions",
+   "separation": "spaces"
+  },
+  "distinct_symbols": 580,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "not applicable",
+  "word_division": "none",
+  "notes": "580 counts a fraction once per page: 70 on page 26, 298 on page 15, 212 on page 20. The writer puts и for й and mostly leaves out the final hard sign."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "No solution found in the files, this repository or on the web (1-2 January 2027). Some letters are inked over the numbers of № 6/1, and the writer's letters stand over another letter of the same file.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "cleartext context",
+   "known plaintext"
+  ],
+  "attack": "known plaintext",
+  "human_role": "The contributor directed the work and sent it. No person has compared the figures with the scans or checked the reading.",
+  "tools": [
+   "decode.py (this folder)",
+   "control programs of the contributor (not in the folder)"
+  ],
+  "models": [
+   "Claude Opus 5.6 (claude-opus-5-6)"
+  ],
+  "first_date": "2027-01-01",
+  "last_date": "2027-01-02"
+ },
+ "solution": [
+  {
+   "date": "2027-01-01",
+   "kind": "crib",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "The writer's own letters over the numbers of letter 13/К (26 March, inv. 263, image 117) and the address on a slip (images 119-120) set at line a, letter b: 61 of the 89 letters of 14/К.",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "hypothesis",
+   "technique": [
+    "contextual inference"
+   ],
+   "what": "The other 28 letters of 14/К (25 different fractions) filled in from the sense and written down before the book was known.",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "key from source",
+   "technique": [
+    "key matching"
+   ],
+   "what": "The pieces of lines led to the rules for the carriage of dogs in the official railway timetable, issue 15, winter 1901-02.",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "prediction",
+   "technique": [
+    "key matching"
+   ],
+   "what": "With the lines placed by the writer's letters alone, 22 of the 25 guessed fractions have one possible place, and all 22 agree with print; 11% on 300 random passages.",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "control",
+   "technique": [
+    "exhaustive search"
+   ],
+   "what": "Free line breaks given to every other text: the dog page matches 125 of 126 fractions, the rest of the volume at most 61, two other railway guides 58 and 57, shuffled key letters at most 53 in 1000 trials.",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "reading",
+   "technique": [
+    "key matching",
+    "contextual inference"
+   ],
+   "what": "№ 6/1 and № 7/2 with pages 15 and 20 of the same rules. Several lines had to be moved, and many lines are not the 1901 text.",
+   "result": "partial"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "№ 7/2 with every line free to shift: other orders of the lines score as well, so the letter is held at decoded, not read.",
+   "result": "failed"
+  },
+  {
+   "date": "2027-01-02",
+   "kind": "solver",
+   "technique": [
+    "beam/DP decoding",
+    "language-model scoring"
+   ],
+   "what": "The four unread letters run against every page of the 1901-02 rules; no page stands out.",
+   "result": "failed"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "partial",
+  "method": "key recovered based on adjacent plaintext",
+  "method_basis": "The key page was found from the writer's own letters over another letter of the same file and day number.",
+  "key_evidence": "The printed page confirms the writer's letters and 25 letters guessed before it was found; the lines were placed by the writer's letters alone.",
+  "key_file": "key.tsv",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "verification": [
+   "key confirms",
+   "matched control",
+   "historical consistency"
+  ],
+  "provenance": "contributed",
+  "fraction_read": 0.944,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "words_n14k.tsv: 17 of 18 enciphered words of letter 14/К. № 6/1 and № 7/2 are decoded, not read, and left out.",
+  "credits": [
+   {
+    "who": "astronomer-alkor",
+    "role": "new cipher with solution",
+    "date": "2027-01-02",
+    "note": "The letters, the key book, transcription, reading and translation, with Claude."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "Дмит[р]енко in letter 14/К",
+    "blocker": "no-key-material",
+    "detail": "The key gives Дмитпенко, probably the writer's slip (12/1 for 12/2)."
+   },
+   {
+    "item": "№ 6/1: 55 of 86 words, 23 of them without any reading",
+    "blocker": "no-key-material",
+    "detail": "25 lines of page 15 could not be matched with the 1901-02 issue; the issue of about winter 1911-12 is needed."
+   },
+   {
+    "item": "№ 7/2: 30 of 52 words, 19 of them without any reading",
+    "blocker": "no-key-material",
+    "detail": "Lines 20 to 39 of page 20 could not be matched with the 1901-02 issue; the same later issue is needed."
+   },
+   {
+    "item": "№ 8/3, 9, 11/ж and 12/ж (inv. 262), 598 fractions",
+    "blocker": "no-key-material",
+    "detail": "Copied in unread_letters.txt. No page of the 1901-02 rules fits them."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "n14k",
+    "label": "14/К, 26 April [1912] (inv. 263, images 50 and 51)",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "ru",
+    "state": "read",
+    "cipher_markup": "**",
+    "read_share": 0.944,
+    "cipher_words": 18,
+    "holes": 1,
+    "summary": "Go to Riga, where something will be laid by. Three poods were delivered to Kiev and St Petersburg in the last month; some gets through to Baku and Odessa. The goods are not named."
+   },
+   {
+    "doc": "n6",
+    "label": "№ 6/1, 15 November [1911] (inv. 262, images 10 to 13)",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "ru",
+    "state": "decoded, not read",
+    "cipher_markup": "**",
+    "read_share": 0.36,
+    "cipher_words": 86,
+    "holes": 55,
+    "summary": "An address at Stolbovaya 99, an unchanged password, one-word telegrams as answers, and a plan to leave something for safekeeping and send the receipt.",
+    "note": "31 of about 86 words are sure and 26 probable. The total is an estimate, since unread stretches have no word division."
+   },
+   {
+    "doc": "n7",
+    "label": "№ 7/2, 20 November [1911] (inv. 262, images 6 and 7)",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "ru",
+    "state": "decoded, not read",
+    "cipher_markup": "**",
+    "read_share": 0.423,
+    "cipher_words": 52,
+    "holes": 30,
+    "summary": "Something from Riga handed in as luggage, a receipt sent by post, Kharkov, and an address in Moscow.",
+    "note": "Over 40% by count, but only 4 of its 22 sure words stand on printed lines that did not have to be moved, so it is held a state lower."
+   }
+  ]
+ }
+}
