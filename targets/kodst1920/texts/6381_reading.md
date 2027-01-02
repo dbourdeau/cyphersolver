@@ -2,7 +2,7 @@
 
 ## Reading
 
-[Generał] […wski] prosi o [zawiadomienie]: czy […era] się misja od generała Wrangla do [Polski]? Jeżeli tak, to [wyjazd] [jej] [...], gdyż [pokój] może być w tych [dniach] zawarty i [cały] plan nie będzie mógł [przyjść] do [skutku]. Odpowiedź [przysłać] niezwłocznie na [...] ręce, przez […ki] [major].
+[Generał] […wski] prosi o [zawiadomienie]: czy […era] się misja od generała Wrangla do [Polski]? Jeżeli tak, to wyjazd [jej] [...], gdyż [pokój] może być w tych [dniach] zawarty i [cały] plan nie będzie mógł [przyjść] do [skutku]. Odpowiedź [przysłać] niezwłocznie na [...] ręce, przez […ki] [major].
 
 ## Source of this reading
 

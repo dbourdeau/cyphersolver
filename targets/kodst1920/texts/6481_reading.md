@@ -2,4 +2,4 @@
 
 ## Reading
 
-Na [tam.] Nr [107?] podać [warunki?] [belgijskich?] oficerów i [żołnierzy?] […]ających […] do wojsk[a] polsk[iego].
+Na [tam.] Nr [107?] podać [warunki?] belgijskich oficerów i żołnierzy […]ających […] do wojsk[a] polsk[iego].

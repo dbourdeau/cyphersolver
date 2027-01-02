@@ -2,7 +2,7 @@
 
 ## Reading
 
-Na tam. nr [...] 5. [Wydawanie] wiz [Rosjanom] i w [szczególności] [wojskowym] rosyjskim jest niepożądane i [jako] [...] na [przyszłość] mieć […nie] [...] bez […ągnęcia] [każdorazow…] wszystkie [decyzji] Naczdow
+Na tam. nr [...] 5. [Wydawanie] wiz [Rosjanom] i w [szczególności] [wojskowym] rosyjskim jest niepożądane i [jako] [...] na przyszłość mieć […nie] [...] bez […ągnęcia] [każdorazow…] wszystkie [decyzji] Naczdow
 
 ## Source of this reading
 

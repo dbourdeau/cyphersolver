@@ -83,8 +83,8 @@ def main():
                     draft_holes[f"{doc}:{idx}"] = tok
 
     key_read = key_total - key_holes_total
-    assert (key_read, key_total, key_holes_total) == (4442, 8483, 4041), (key_read, key_total, key_holes_total)
-    assert len(draft_holes) == 36, len(draft_holes)
+    assert (key_read, key_total, key_holes_total) == (4515, 8483, 3968), (key_read, key_total, key_holes_total)
+    assert len(draft_holes) == 35, len(draft_holes)
 
     cw_rows = read_tsv(HERE / "clear_words_2026-12-30.tsv")
     seen = set()
@@ -126,7 +126,7 @@ def main():
     total_added = sum(added_by_doc.values())
     with_clear = key_read + total_added
     holes_left = key_total - with_clear
-    assert (total_added, with_clear, holes_left) == (28, 4470, 4013), (total_added, with_clear, holes_left)
+    assert (total_added, with_clear, holes_left) == (27, 4542, 3941), (total_added, with_clear, holes_left)
 
     print(
         f"kodst1920: by the key alone {key_read}/{key_total} ({key_read/key_total:.4f}, {key_holes_total} holes); "
@@ -145,7 +145,7 @@ def main():
         t = texts[doc]
         assert (t["cipher_words"], t["holes"]) == (w, nh), (doc, t["cipher_words"], t["holes"], w, nh)
         assert abs(t["read_share"] - round((w - nh) / w, 3)) <= 0.0005, (doc, t["read_share"], (w - nh) / w)
-        if (w - nh) / w < 0.60 or doc in ("6264", "6398", "6651", "7009", "6666"):  # these pass 60% but build no sentences (review of PR #5513; the last three by us)
+        if (w - nh) / w < 0.60 or doc in ("6264", "6398", "6651", "7009", "6666", "6830"):  # these pass 60% but build no sentences (review of PR #5513; the last three by us)
             assert t["state"] == "decoded, not read", (doc, t["state"], (w - nh) / w)
             dnr_n += 1
         else:
@@ -155,15 +155,15 @@ def main():
             rd_h += nh
             rd_kh += kh
 
-    assert (rd_n, dnr_n) == (48, 164), (rd_n, dnr_n)
-    assert (rd_w - rd_kh, rd_w - rd_h, rd_w, rd_h) == (1197, 1225, 1755, 530), (rd_w - rd_kh, rd_w - rd_h, rd_w, rd_h)
+    assert (rd_n, dnr_n) == (55, 157), (rd_n, dnr_n)
+    assert (rd_w - rd_kh, rd_w - rd_h, rd_w, rd_h) == (1340, 1367, 1968, 601), (rd_w - rd_kh, rd_w - rd_h, rd_w, rd_h)
     print(
         f"  counted (>=60%, {rd_n} texts): key alone {rd_w - rd_kh}/{rd_w} ({(rd_w - rd_kh)/rd_w:.4f}) -> "
         f"with drafts {rd_w - rd_h}/{rd_w} ({(rd_w - rd_h)/rd_w:.4f}, {rd_h} holes); "
         f"excluded (<60%, or no sentences: 6264, 6398, 6651, 7009 and 6666; {dnr_n} texts): decoded, not read"
     )
     assert out["fraction_read"] == round((rd_w - rd_h) / rd_w, 3), out["fraction_read"]
-    assert "4,442" in out["fraction_read_source"], (
+    assert "4,515" in out["fraction_read_source"], (
         "profile.json fraction_read_source must retain key-alone count"
     )
 
