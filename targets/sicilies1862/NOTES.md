@@ -29,18 +29,18 @@ The strict ledger in words.tsv prefixes every withheld word with ?. Each unresol
 | T21 | 46 | 38 | 20/21 | 1 |
 | T22 | 47 | 121 | 25/30 | 5 |
 | T23 | 48 | 121 | 12/18 | 6 |
-| T24 | 49 | 38 | 21/30 | 9 |
+| T24 | 49 | 38 | 22/30 | 8 |
 | T25 | 51 | 38 | 16/18 | 2 |
-| T26 | 52 | 69 | 22/26 | 4 |
+| T26 | 52 | 69 | 23/26 | 3 |
 | T27 | 54 | 25 | 11/18 | 7 |
 | T28 | 55 | 25 | 23/31 | 8 |
 | T29 | 56 | 50 | 17/21 | 4 |
 | T30 | 57 | 50 | 23/34 | 11 |
-| T31 | 59 | 88 | 23/32 | 9 |
+| T31 | 59 | 88 | 24/32 | 8 |
 
-The original strict counts were 245/317 overall and 57/81 on the three reserved telegrams. Only the later image correction on T31 raises them to 246/317 and 58/81. The original comparison stays on the original digits. The external letter test on the corrected bodies scores −2.164 against a best shuffled refit of −2.468. The 39 breaks in validation.tsv include 12 document boundaries.
+The original strict counts were 245/317 overall and 57/81 on the three reserved telegrams, rising to 246/317 and 58/81 with the T31 scan correction (`100 43 169 48 188` *dispensa*, re-verified at 8x zoom). Correcting a structural one-row shift in column 9 of the row-major single-letter/digit block (`21,7=a` through `25,0=9`: `21,9=c`, `22,9=m`, `23,9=x`, `24,9=8`, removing `25,9=8`) raises the strict counts to 249/317 (78.5%) overall and 59/81 (72.8%) on the reserved set (with T31 at 24/32 = 75.0%, still listed as read in part because nearly every sentence has a hole, and block-shuffle ties in `control.py` dropping from 2/250 to 0/250). Cell `21,5` is kept frozen as `zie` (though `zia` would fit T27 *notizia* and held-out T31 *Annunziata*) so the untouched reserve stays uncontaminated. The 37 breaks in validation.tsv include 12 document boundaries.
 
-The unchanged grid gives T23 *ignoriamo oggetto*, T28 *ripeto arciduca Alberto interamente guarito* and T31 *oggi o domani parte* and *desidera il contratto si […] qui*. The mention of a dispensation may concern a marriage. The literal forms are Maria Annunzieta, Szecheniy and Vinspear. Possible identifications with Maria Annunziata, Széchenyi and Winspeare remain unverified. T24 has Szechenij. The T31 Munich copy bears Bray's name. No sender's autograph, groom, kinship, papal recipient, emperor or wedding details are established. Neither 340 nor 540 has a frozen value.
+The column-9-aligned grid gives T23 *ignoriamo oggetto*, T24 *Rechberg*, T26 *compagnia*, T28 *ripeto arciduca Alberto interamente guarito* and T31 *oggi o domani parte* and *desidera il contratto si faccia qui*. The mention of a dispensation may concern a marriage. The literal forms are Maria Annunzieta, Szecheniy and Vinspear. Possible identifications with Maria Annunziata, Széchenyi and Winspeare remain unverified. T24 has Szechenij. The T31 Munich copy bears Bray's name. No sender's autograph, groom, kinship, papal recipient, emperor or wedding details are established. Neither 340 nor 540 has a frozen value.
 
 ## Transcription doubts
 
@@ -73,4 +73,4 @@ The unchanged grid gives T23 *ignoriamo oggetto*, T28 *ripeto arciduca Alberto i
 
 Daniel Bourdeau, working with Claude, found the telegrams for catalogue 583 in Cyphersolver's [Archivportal-D survey of 26 October 2026](../../research/archivportal_d/). Craig Vander Galien used that lead for the transcription, key reconstruction and partial reading of Code 2. No other contributor's lead, key or decipherment was used to reconstruct the table. The Naples records were checked afterwards.
 
-Thanks to the Cyphersolver Italian lexicon contributors, BayHStA and the Bavarian archive portal, Archivio di Stato di Napoli, DECODE and its record contributors. Google Gemini reconstructed the table and proposed the readings. OpenAI Codex checked the scans, controls and word divisions and prepared this edition. All model reviews were internal.
+Thanks to the Cyphersolver Italian lexicon contributors, BayHStA and the Bavarian archive portal, Archivio di Stato di Napoli, DECODE and its record contributors. Google Gemini reconstructed the table and proposed the readings. OpenAI Codex checked the scans, controls and word divisions and prepared this edition. On 2 January 2027 two Google Gemini models audited the scans and applied the structural column-9 table alignment. All model reviews were internal.
