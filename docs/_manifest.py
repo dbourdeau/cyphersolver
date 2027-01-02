@@ -2916,6 +2916,11 @@ PAGES = [
          blurb='A Swedish letter from Constantinople in a code of numbers and drawn signs. A clerk of the time wrote the plain words above the lines, and the text comes from there. New are the rebuilt key, which gives 145 of 147 cipher words, the full letter and a translation. The envoys plan to put an earlier date on their answer to R&aacute;k&oacute;czi. Contributed by Jakub Frąckiewicz.',
          quote='&ldquo;alt f&ouml;r godh &ouml;sterikisk&rdquo;',
          rights='Text only: scans of Riksarkivet, Stockholm (SE/RA/2119/2119.1/I/2/2, series 40008933) are linked; transcription, key, reading and translation by Jakub Frąckiewicz with Claude (PR #3525)'),
+    dict(slug='sande1660', footer_date='January 2027', label='Letters from Holland 1657&ndash;58', year='30 November 1657 and the winter after', y=1657.915, place='Holland &rarr; London (probable)', st='solved', stt='key from the ciphertext',
+         title='Three cipher letters from Holland, probably to Francisco de Melo, winter 1657&ndash;58',
+         blurb='Three unsigned Portuguese letters in numbers from the first months of the Dutch war on Portugal (ANTT, Lu&iacute;s de Miranda Pereira liv. 1), probably from Jer&oacute;nimo Nunes da Costa, agent in Amsterdam, and probably to Francisco de Melo in London. WAINUT found the cipher pages and recovered the letter key from the ciphertext alone; Andrew Beling, with AI agents, transcribed the remaining lines and read the whole twice: 1,782 of 1,901 cipher words. The Dutch are set on war, France offers to mediate, and the writer, whose own mail is opened, begs for an ambassador from Lisbon and for the help of Cromwell.',
+         quote='&ldquo;essa rep&uacute;blica &eacute; a manilha deste jogo&rdquo;',
+         rights='Scans: Arquivo Nacional da Torre do Tombo, PT/TT/LMP/0001, linked, not copied'),
     dict(slug='lockhart1658', footer_date='December 2026', label='Lockhart to Thurloe 1658', year='31 March / 10 April 1658', y=1658.25, place='Paris &rarr; London', st='solved', stt='external key matched',
          title='Lockhart to Thurloe, Paris, 1658: London and Barrier, the figures the Calendar left in cipher',
          blurb='A Paris report to Secretary Thurloe, attributed by the editor to Ambassador Lockhart, printed in the Calendar of State Papers, Domestic 1657-8 (p. 352) with six figures, five of them distinct, &ldquo;undecyphered&rdquo;: 486 twice and 23, 150, 222, 264. Each figure is printed with its decipherment in Lockhart&rsquo;s own letters in Birch&rsquo;s Thurloe State Papers, so the three cipher words read London, Barrier and London. Contributed by William L. L. Williams V.',
@@ -10475,6 +10480,7 @@ IMAGES['champagney1595'] = None
 IMAGES['curiel1578'] = None
 IMAGES['pericard1593'] = None
 IMAGES['schomberg1573'] = None
+IMAGES['sande1660'] = None
 IMAGES['breukelman1796'] = None
 IMAGES['colonna1522'] = None
 IMAGES['desmottes1679'] = None

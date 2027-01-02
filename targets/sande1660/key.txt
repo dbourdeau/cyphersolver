@@ -1,43 +1,58 @@
 # Cipher A, ANTT LMP liv. 1 (catalogue 390), scans m0265-m0273: key recovered from the ciphertext.
-# Simple substitution with a few homophones; numbers 1-41 stand for letters. Words are separated by gaps.
-# Numbers of 60 and up are code groups (nomenclator); none has a value yet.
+# Simple substitution with homophones; numbers below 60 stand for letters. Words are separated by gaps.
+# Numbers of 60 and up are code groups or empty signs.
 
+# 1. Letters recovered by WAINUT (Oct 2026), unchanged
 a  3, 24
 b  9
 c  15
 d  6
-e  1, 27     (27 is written as a 2 with a reversed hook; the hook alone is 7)
+e  1, 27
 f  12
 g  8
 h  14
 i  5
-j  10        (also i/y at the start of a word: 10.7.11... = jmposiuel)
+j  10
 l  21, 36
 m  7
 n  18
 o  2
 p  11
-q  16        (16 alone = "que")
+q  16
 r  20, 30
-s  13, 41    (also for c and z, in the writer's spelling: fransa, rela sao)
+s  13, 41
 t  19
 u/v 4
 x  22
+# 27 is a 2 with a reversed hook; the hook alone is 7. 16 alone = que. 13 and 41 also serve for c and z.
 
-Not seen: k, w, y as separate signs; z and c-cedilla are spelled with 13 (s).
-Not used in the transcribed lines: 17, 23, 25, 26, 28, 29, 31-35, 37-40.
-(The round-1 values "17", "28" and "29" were misreadings of 12, 20 and 2.9; see transcription.txt.)
+# 2. Further homophones (written down 20 Dec 2026 or before; places in the settled text in brackets)
++o  31
++m  38
++e  46
++u  48
++i  49
++d  39
++h  42
++a  47
+# 31 (8), 38 (8), 46 (5), 48 (3), 49 (3), 39 (2), 42 (2), 47 (2). The last three are the weakest.
+# No value given: 17 and 28 (twice each, one clean word each), 23, 25, 26, 32 (once each).
 
-Code groups seen in the transcribed lines (no value; counts are occurrences there):
-61   four times; behaves like a short word or punctuation (also in the m0268 line: "nao firme [61] suas cartas")
-62   six times; after a clause end in m0266.04, but also inside "vosa 62 exelesia" (m0268) and mid-phrase in
-     m0265.02 and in the close: perhaps a null or separator rather than a full stop. Not settled.
-63   twice (once joined to "o dito": 63.2.6.5.19.2)
-64   twice
-65   once
-79   once, m0269.05 ("os [79] arepesos")
-102  once, m0266.02 ("terras do [102]")
-128  once, m0265.04 ("a chegada dos [128]")
-132  four times; hypothesis "embaixador" (m0269.10 "o [132] de fransa"; m0265.16 "cominges [132] [64] de fransa";
-     m0266.04 "o dito [132] escreveu ... a monsiur de bordeus"). Not proven.
-341  once, m0265.02
+# 3. Code groups with two or more places that fit (from context; no key sheet)
+=132 embaixador
+=72  Majestade
+=102 Brasil
+=115 paz
+=137 ministros
+=117 guerra
+=122 armada
+=131 naus
+=73  França
+# 132 (15 places), 72 (18, always after "sua" but for one that gives no sense), 137 (4), 102, 115, 117, 122, 73 (3 each), 131 (2).
+
+# 4. Empty signs: they stand between or inside words and change nothing (e62stao, se62mpre, na66o, reso63es)
+~null 61, 62, 63, 64, 65, 66, 69
+
+# 5. Open
+# 79 (9 places): the Dutch or their States; either word fits. 128 (4): "commissioners" fits three places, not m0271.11.
+# 134, 95 (once each). Not codes: 341 is 3.41, 138 is a stroke and 38, 123 is 12.3, 98 is probably 38, 70 is 20, 164 is 16.4.

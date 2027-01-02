@@ -1,7 +1,7 @@
 """sande1660 cipher B (m0063): build a letter table from the glosses of the time ("full construction") and say how
 much it reads.
 
-    python3 -I scripts/cipherB_glosses.py     (run from beling/; writes results/cipherB_m0063.txt)
+    python3 -I table.py     (writes table.txt)
 
 Rule: a gloss is aligned one group to one letter only when, after doubled letters are made single and spaces
 removed (v written as u, as the cipher does), it has exactly as many letters as the run has groups (9xx end marks and '#' left out). Each aligned run adds
@@ -14,7 +14,7 @@ import os
 import re
 import sys
 
-HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+HERE = os.path.dirname(os.path.abspath(__file__))
 
 
 def load(path):
@@ -51,7 +51,7 @@ def decode(toks, table):
 
 
 def main():
-    runs = load(os.path.join(HERE, 'cipherB', 'm0063_runs.txt'))
+    runs = load(os.path.join(HERE, 'm0063_runs.txt'))
     aligned, other = [], []
     for rid, toks, gloss in runs:
         if gloss and len(letters(gloss)) == len(toks):
@@ -59,7 +59,7 @@ def main():
         else:
             other.append((rid, toks, gloss))
     table, conflicts = build(aligned)
-    out = ['# Cipher B, m0063: letter table from the glosses (see scripts/cipherB_glosses.py)', '']
+    out = ['# Cipher B, m0063: letter table from the glosses (see table.py)', '']
     out.append('Aligned runs (gloss letters = groups): ' + ', '.join(r for r, _, _ in aligned))
     out.append('Not aligned: ' + ', '.join('%s (%s)' % (r, g or 'no gloss') for r, _, g in other))
     out.append('')
@@ -91,9 +91,9 @@ def main():
     for rid, toks, gloss in other:
         out.append('  %-4s %-40s -> %s   (gloss: %s)' % (rid, '.'.join(map(str, toks)), decode(toks, table), gloss))
     out.append('')
-    out.append('Check on m0062 (cipherB/m0062_runs.txt; glossed runs read after the table was built; not used to build it):')
+    out.append('Check on m0062 (m0062_runs.txt; glossed runs read after the table was built; not used to build it):')
     tot = right = known = 0
-    for rid, toks, gloss in load(os.path.join(HERE, 'cipherB', 'm0062_runs.txt')):
+    for rid, toks, gloss in load(os.path.join(HERE, 'm0062_runs.txt')):
         lets = letters(gloss)
         d = decode(toks, table)
         same_len = len(lets) == len(toks)
@@ -106,7 +106,7 @@ def main():
             rid, '.'.join(map(str, toks)), d, lets, k, len(toks), r))
     out.append('  total: %d groups, %d in the m0063 table, %d agree with the m0062 glosses (%.2f of all groups)'
                % (tot, known, right, right / tot))
-    with open(os.path.join(HERE, 'results', 'cipherB_m0063.txt'), 'w', encoding='utf-8') as fh:
+    with open(os.path.join(HERE, 'table.txt'), 'w', encoding='utf-8') as fh:
         fh.write('\n'.join(out) + '\n')
     print('\n'.join(out))
 
