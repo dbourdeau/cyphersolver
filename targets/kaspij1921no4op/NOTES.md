@@ -1,6 +1,6 @@
 # kaspij1921no4op: Baku Kaspij Radiogram Nr 4/op (Station 14), 4 January 1921: Request for the second-half December 1920 report, staffing-table transition date, and copies of orders (CAW-WBH I.301.8.665/2 p. 90, catalogue 9547)
 
-Status: decoded, not read (`9 / 21 = 42.86%` exact cipher words on `docs/_replay.py --check` with `0.0%` unmarked differences; 5,000-trial random permutation controls `z = 8.67` key-table and `z = 5.23` digit-shuffle, `0 / 5,000` exceedances).
+Status: in progress. Read in part since 2 January 2027: 11 of the 23 words of George Lasry's text stand on our own key ([ww1ciphers_cat9547.md](ww1ciphers_cat9547.md)). Before: decoded, not read (`9 / 21 = 42.86%` exact cipher words on `docs/_replay.py --check` with `0.0%` unmarked differences; 5,000-trial random permutation controls `z = 8.67` key-table and `z = 5.23` digit-shuffle, `0 / 5,000` exceedances).
 
 ## 1. Archival Witness and Cipher System
 
@@ -55,3 +55,9 @@ Status: decoded, not read (`9 / 21 = 42.86%` exact cipher words on `docs/_replay
 His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2026-12-31/measure.py`.
 
 - [CAW-WBH, I.301.8.665/2, p. 90, 4 January 1921](https://www.ww1ciphers.com/m/15215) (his count: 47 of 47 (deciphered)). 87% of his words stand without brackets; our key on our transcription gives 48% letter for letter. The rest depends on corrections or values we do not have from our own copy. State kept (decoded, not read).
+
+## Readings on ww1ciphers.com, from George Lasry's requests of 2 January 2027
+
+His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2027-01-02/measure27.py`.
+
+- [CAW-WBH, I.301.8.665/2, p. 90, 4 January 1921](https://www.ww1ciphers.com/m/15215). State raised from "decoded, not read" to "read in part": our own key gives 11 of the 23 words letter for letter ([ww1ciphers_cat9547.md](ww1ciphers_cat9547.md)).

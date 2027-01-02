@@ -57,3 +57,9 @@ Performed a true-blind independent verification (kubafracek, with Google Gemini 
 - **Key & statistical replay (`python -B`):**
   - `key.tsv` usage counts match `transcription.txt` with `0` mismatches (`21` complete distinct pairs + `1?` and `3?`).
   - `verify.py lang/lexicons/es.json.gz` reproduced verbatim: `116 numbers, 22 groups; 20 words, 14 spelled by the key: en mexico puse asunto manos club martin estan vd quinientos hombres armados m roman`; `groups of 4 or more letters that can be a dictionary word: 9 of 16; 300 keys with the letters permuted: mean 0.1, best 2`.
+
+## Readings on ww1ciphers.com, from George Lasry's requests of 2 January 2027
+
+His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2027-01-02/measure27.py`.
+
+- [Gerónimo G. Álvarez to Trinidad Mastache, 22 April 1920](https://www.ww1ciphers.com/m/15242). 70% of the words of his text stand without brackets. Our own key on our own transcription gives 0% letter for letter. State kept.

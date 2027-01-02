@@ -114,3 +114,10 @@ William L. L. Williams V directed the work; Anthropic Claude transcribed, read a
 His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2026-12-31/measure.py`.
 
 - [Mexico City to Chihuahua, 27 June 1908](https://www.ww1ciphers.com/m/4038) (his count: 15 of 15 (deciphered)). Already read in part; his text does not mark which words were in clear, so the share is not recounted.
+
+## Readings on ww1ciphers.com, from George Lasry's requests of 2 January 2027
+
+His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2027-01-02/measure27.py`.
+
+- [Mexico City to Chihuahua, 27 June 1908](https://www.ww1ciphers.com/m/4038). 83% of the words of his text stand without brackets. Our own key on our own transcription gives 81% letter for letter. State kept: his record covers another part of the document, or cuts it differently.
+- [Mexico City to Chihuahua, 4 July 1908](https://www.ww1ciphers.com/m/4043). 50% of the words of his text stand without brackets. Our own key on our own transcription gives 38% letter for letter. State kept: no higher state by our count.

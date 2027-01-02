@@ -64,3 +64,22 @@ Cave search […] day no luck. Watch Private Smith F. number one Coy. Is he givi
 **Notes on the record**
 
 1. Andrew Beling published a partial reading with the keyword YAPOCK; Daniel Bourdeau published the text.
+
+<!-- requests of 2027-01-02 -->
+
+# From his requests of 2 January 2027
+
+Copied from George Lasry's requests of 2 January 2027 (research/ww1ciphers_lasry_2027-01-02/requests.md). Each record below is as ww1ciphers.com publishes it; the
+reading is by the person named in its credit line, and the page there is the authority. Counts are his.
+
+## /m/3880: Mullinahone, 5 February 1921
+
+- Record: https://www.ww1ciphers.com/m/3880
+- Date: 5 February 1921
+- From → to: "TROOPS. MULLINAHONE." → ?
+- Archive reference: Military Archives of Ireland, Collins Papers, IE-MA-CP-05-02-12, IV, PDF p. 4 ([archive image](https://www.militaryarchives.ie/uploads/MAC-002/IE_MA_CP_05_02_12.pdf#page=4))
+- Key: British Army Playfair cipher, keyword YAPOCK: square Y A P O C / K B D E F / G H I L M / N Q R S T / U V W X Z; I and J as one letter
+- Credit: Modern decryption by Andrew Beling, 22 December 2026, and, independently, by George Lasry, December 2026; Andrew Beling's partial reading used the keyword YAPOCK.
+- State there: deciphered
+- Groups (cipher = reading): "YPXBX=CAVES LPQAM=EARCH LSOBP=[…]DA KUES=YNOL ZYFUZ=UCKZ aaa=— VPZFI=WATCH AWRAB=PRIVA SFTLM=TESMI RMBUY=THFNU FFDSY=MBERO SFOCA=NECOY L=IS LBH=HEG LWHUN=IVING PVPAG=AWAYI RECTI=NFORM CQL=ATI T=ON UZSTX.=ZXTSZ TROOPS.=TROOPS MULLINAHONE."=MULLINAHONE
+- Reading: Cave search […] day no luck. Watch Private Smith F. number one Coy. Is he giving away information?

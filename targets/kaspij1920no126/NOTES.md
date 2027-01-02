@@ -36,3 +36,9 @@ Status: in progress (so far read in part: `8 / 13 = 61.5%` exact words under pub
 - [x] key-rebuild: Kept the published `kaspij1920` key unchanged; additional values are withheld pending a separate evidence-backed proposal to `targets/kaspij1920/`.
 - [x] retry: Re-verified all cipher groups against the published table with `0.0%` unmarked differences on `docs/_replay.py --check`.
 - [ ] physical: Companion Polish Cipher Bureau translation files (`I.301.8.655/1-3`, `I.301.8.632`) and physical archive inspection remain unconsulted offline.
+
+## Readings on ww1ciphers.com, from George Lasry's requests of 2 January 2027
+
+His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2027-01-02/measure27.py`.
+
+- [CAW-WBH, I.301.8.665/3, p. 41, 18 December 1920](https://www.ww1ciphers.com/m/15223). 50% of the words of his text stand without brackets. Our own key on our own transcription gives 50% letter for letter. State kept: no higher state by our count.

@@ -125,3 +125,23 @@ reading is by the person named in its credit line, and the page there is the aut
 
 1. Daniel Bourdeau catalogued the document. Bernardo Montalvo transcribed it.
 2. Key by Bernardo Montalvo on Cyphersolver and [Zenodo](https://doi.org/10.5281/zenodo.25546104); the reading parque 30-30 is from the Cyphersolver review.
+
+<!-- requests of 2027-01-02 -->
+
+# From his requests of 2 January 2027
+
+Copied from George Lasry's requests of 2 January 2027 (research/ww1ciphers_lasry_2027-01-02/requests.md). Each record below is as ww1ciphers.com publishes it; the
+reading is by the person named in its credit line, and the page there is the authority. Counts are his.
+
+## /m/15262: R. N. Galindo to A. Millán, January 1915
+
+- Record: https://www.ww1ciphers.com/m/15262
+- Date: January 1915
+- From → to: R. N. Galindo → A. Millán
+- Archive reference: Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.5/316, vol. I, PDF p. 61-62 ([archive image](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_5_316_1.pdf#page=61))
+- Key: Ciphers of the Mexican generals: four alphabets of numbers, key letters N H V Y (1 n, 27 h, 53 v, 79 y)
+- Credit: Modern decryption by Bernardo Montalvo, December 2026.
+- State there: deciphered
+- Groups (cipher = reading): 20=g 08=u 14=a 37=r 71=n 22=i 16=c 66=i 72=o 01=n 48=c 58=a 05=r 85=e 60=c 18=e 83=p 81=a 75=r 95=q 78=u 62=e 30=30 30=30 31?=h 14=a 44=y 06=s 72=o 25=l 17=d 14=a 46=d 02=o 60=c 34=o 71=n 84=d 22=i 50=e 13=z 83=c 46=a 05=r 77=t 48=u 83=c 31?=h 34=o 06=s
+- Reading: **Guarnición carece (p)ar(q)ue 30-30 (h)ay sol(d)ado con diez cart(u)c(h)os.** Lo que comunico a Ud. para su conocimiento a fin de que se sirva ordenar lo conveniente. Salúdolo. El Coronel J. D. de A. R. N. Galindo
+- Translation: **The garrison lacks .30-30 ammunition; there are soldiers with ten cartridges.** I report this to you for your information, so that you may be pleased to order what is suitable. Greetings. Colonel R. N. Galindo, J. D. de A

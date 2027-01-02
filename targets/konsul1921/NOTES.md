@@ -81,3 +81,10 @@ Craig Vander Galien reviewed this reading. Google Gemini transcribed the message
 His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2026-12-31/measure.py`.
 
 - [CAW-WBH, I.301.8.664/5, p. 67, 26 April 1921](https://www.ww1ciphers.com/m/15206) (his count: 62 of 75 (deciphered)). 78% of his words stand without brackets; our key on our transcription gives 38% letter for letter. The rest depends on corrections or values we do not have from our own copy. State kept (decoded, not read).
+
+## Readings on ww1ciphers.com, from George Lasry's requests of 2 January 2027
+
+His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2027-01-02/measure27.py`.
+
+- [CAW-WBH, I.301.8.664/5, p. 67, 26 April 1921](https://www.ww1ciphers.com/m/15206). 78% of the words of his text stand without brackets. Our own key on our own transcription gives 34% letter for letter. State kept.
+- [CAW-WBH, I.301.8.664/5, p. 80, 19 April 1921](https://www.ww1ciphers.com/m/15207). 83% of the words of his text stand without brackets. Our own key on our own transcription gives 38% letter for letter. State kept: no higher state by our count.

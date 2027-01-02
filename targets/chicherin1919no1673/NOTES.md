@@ -36,3 +36,9 @@ People's Commissar Georgy Chicherin in Moscow to Soviet chief negotiator Adolf I
 - [x] key-rebuild: Verified `MIR Key 10 (16 cols, 272 cells)` with dual 5,000-trial random permutation controls (`0/5,000` exceedances) on a disjoint Russian corpus.
 - [x] retry: Re-inspected 2.2x page renders for missing lines, Hughes tape gaps, and repeated groups, achieving `0.0%` unmarked differences on `docs/_replay.py --check`.
 - [ ] physical: Companion Polish Cipher Bureau translation/gloss files (`I.301.8.655/1-3`, `I.301.8.632`) and outgoing NKID file copies remain unconsulted offline.
+
+## Readings on ww1ciphers.com, from George Lasry's requests of 2 January 2027
+
+His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2027-01-02/measure27.py`.
+
+- [Chicherin, Moscow, to Ioffe, Reval, 27 December 1919](https://www.ww1ciphers.com/m/2302). 33% of the words of his text stand without brackets. Our own key on our own transcription gives 29% letter for letter. State kept.

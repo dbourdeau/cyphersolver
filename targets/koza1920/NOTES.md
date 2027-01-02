@@ -83,3 +83,10 @@ His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with thei
 - [Station 7üa to Station 5rb, 25 September 1920](https://www.ww1ciphers.com/m/2952) (his count: 83 of 90 (deciphered)). 79% of his words stand without brackets; our key on our transcription gives 66% letter for letter. This folder counts words in its own words.tsv, where a word on a rare or probable cell is a hole, and its replay holds the profile to that count. State kept.
 - [Station 7üa to Station 5rb, 26 September 1920](https://www.ww1ciphers.com/m/2946) (his count: 45 of 51 (deciphered)). 78% of his words stand without brackets; our key on our transcription gives 48% letter for letter. The rest depends on corrections or values we do not have from our own copy. State kept (read in part).
 - [Station 7üa to Station 5rb, 27 September 1920](https://www.ww1ciphers.com/m/2945) (his count: 55 of 68 (deciphered)). 80% of his words stand without brackets; our key on our transcription gives 40% letter for letter. The rest depends on corrections or values we do not have from our own copy. State kept (read in part).
+
+## Readings on ww1ciphers.com, from George Lasry's requests of 2 January 2027
+
+His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2027-01-02/measure27.py`.
+
+- [Station 7üa to Station 5rb, 27 September 1920](https://www.ww1ciphers.com/m/2945). 80% of the words of his text stand without brackets. Our own key on our own transcription gives 40% letter for letter. State kept: the folder's own checks hold it to its own count.
+- [Station 7üa to Station 5rb, 26 September 1920](https://www.ww1ciphers.com/m/2946). 82% of the words of his text stand without brackets. Our own key on our own transcription gives 50% letter for letter. State kept: no higher state by our count.

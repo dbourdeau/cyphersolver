@@ -117,7 +117,18 @@
    "what": "Tarruck Wheeler (follow-up on issue #3615): final groups in 33 under 310542 read as two letters and a filler (eight groups), 385933 as ин and a filler by the cross-check with 9603, 431617 with its last pair taken off alone, 363333 under 245013; the 121 typed groups checked again on the scan. Review: applied in rules.tsv and decode.py, reading re-marked; 26 of 67 words.",
    "result": "partial"
   },
-  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now decoded, not read; class read in part -> not read. No word was read or counted again.", "result": "partial"}
+  {
+   "date": "2027-01-01",
+   "kind": "verification",
+   "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now decoded, not read; class read in part -> not read. No word was read or counted again.",
+   "result": "partial"
+  },
+  {
+   "date": "2027-01-02",
+   "kind": "literature search",
+   "what": "George Lasry's requests of 2 January 2027 (research/ww1ciphers_lasry_2027-01-02/requests.md): 1 record(s) of this target copied into ww1ciphers_lasry.md with their credit lines and measured against our own decryption where we have one.",
+   "result": "worked"
+  }
  ],
  "outcome": {
   "class": "not read",
@@ -152,6 +163,14 @@
     "role": "identification",
     "date": "2026-12",
     "note": "Catalogued the message (catalogue survey of CAW-WBH I.301.8)."
+   },
+   {
+    "who": "lasry",
+    "role": "solution",
+    "date": "2026-12",
+    "covers": "ww1ciphers readings, requests of 2 Jan 2027",
+    "source": "https://www.ww1ciphers.com/m/4293",
+    "note": "Fuller readings on the WWI Cipher Repository of 1 message(s): m/4293: Modern decryption by Tarruck Wheeler, December 2026; further readings by George Lasry, December 2026; identification by Daniel Bourdeau. Copied into ww1ciphers_lasry.md; our counts are not raised by them unless a document says so."
    }
   ],
   "texts": [

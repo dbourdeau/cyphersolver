@@ -103,3 +103,23 @@ Pass the following to Bronsky in Vienna, colon. On behalf of Comrade Trotsky I a
 
 1. Group divisions follow the published table. Line wrapping is editorial.
 2. Russian written in Latin letters: q stands for the soft sign, j for ж, c for ц, sh for ш, ch for ч, sc for щ, h for х, y for ы, w for ю, ia for я; x marks the start and end of names and stops. The copy has 268 letter positions. The group PIGVA is written twice and is read once; the six-letter group SKESEB is read as SKESB; one letter is missing in each of the four-letter groups ?WAJ, XUKI, KR IO and TKNM (read ?WA?J, XUK?I, KRI?O, TK?NM). Many letters of the copy are garbled, so that about one letter in four of the decoding is corrected in the reading. The decoding rows give the rectangle in reading order, cut into pieces matching the groups; the transposition does not keep the letters of one group together.
+
+<!-- requests of 2027-01-02 -->
+
+# From his requests of 2 January 2027
+
+Copied from George Lasry's requests of 2 January 2027 (research/ww1ciphers_lasry_2027-01-02/requests.md). Each record below is as ww1ciphers.com publishes it; the
+reading is by the person named in its credit line, and the page there is the authority. Counts are his.
+
+## /m/15307: Georgy Chicherin to Viktor Kopp, 1 November 1920
+
+- Record: https://www.ww1ciphers.com/m/15307
+- Date: 1 November 1920
+- From → to: Georgy Chicherin → Viktor Kopp
+- Archive reference: Warsaw, CAW-WBH, NDWP Division II, I.301.8.660, part 6, f. 712, PDF p. 12 upper ([archive image](https://web.archive.org/web/20200704131729id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_6.pdf#page=12))
+- Key: Columnar transposition of Russian in Latin letters (SALAMBO): 21 columns, 266 letters (21 × 12 + 14), read-out order 4 7 13 19 1 16 5 15 2 9 8 10 6 18 12 14 0 3 11 17 20
+- Credit: Modern decryption by Andrew Beling, December 2026.
+- State there: deciphered
+- Groups (cipher = reading): DKPXT=pered VIBAK=antes IINTU=ledur OOCPI=sceey OSOAC=brons RUUNX=k…muv PISOR=xyenu EQQXY=z…voo TAUIE=tochi ATUAO=epopo TEOHS=ruchc AOMQY=niwoo OAEXC=va…is VOMOA=caxtr PEXLI=ockog ?A?OT=oxpam IUBLN=shuoz ?AUTS=aeoti ?WAJ=tch…a OEMAA=otpc… RRNIC=okoix ESUBS=moskv IQDKS=uxpri XUKI=nadio TEUVS=jae…e MVEVR=iemud CHROT=iblio KR=te IO=pis LYCOA=topsh NEKRI=ascqb TKNM=iblio PRTXL=tekin I?THS=ojeeb OEOVH=ytgvy O?HYK=slan… VSSDN=skurg COTDI=…romx N?YLZ=skurk BRZIP=oixk… COTJO=torvi BNEPR=vyeba CIZME=lkvam CVKEL=eaqni PESEA=ahais OKDIL=talqn XNUAE=aiaso EHGOA=sledu PIGVA=iusc… PIGVA=— UCEOO=mkuzq SKESEB=er…ms SKAMB=topxk O?OXI=antor SGRMS=ov…cb O=x
+- Reading: Переда[й]те следу[ю]щее Бронск[о]му в [В]ену, [дв]оеточие. По поруч[е]нию [т]ова[р]ища Троцкого [пр]ошу оза[б]отит[ься] отп[ра]вкой [в] Москву принад[ле]жа[щ]ей ему [б]иблиоте[к]и. Стоп. [Ч]аст[ь] библиотеки [м]ож[ет] бы[ть] выслан[а] с ку[рье]ром Скуркой, к[о]тор[ы]й вые[х]ал к вам [н]а [д]нях, а [о]стальная со следующ[и]м ку[р]ь[е]ром. Стоп. Канторов[ич]
+- Translation: Pass the following to Bronsky in Vienna, colon. On behalf of Comrade Trotsky I ask you to see to the dispatch to Moscow of the library belonging to him. Stop. Part of the library can be sent with the courier Skurka, who left for you a few days ago, and the rest with the next courier. Stop. Kantorovich

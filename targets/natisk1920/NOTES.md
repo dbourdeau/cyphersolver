@@ -120,3 +120,11 @@ Polish radio-intelligence personnel supplied the intercepts and the glosses. G. 
 His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2026-12-31/measure.py`.
 
 - [CAW-WBH, I.301.8.671/1, p. 131, 17–18 July 1920](https://www.ww1ciphers.com/m/15238) (his count: 77 of 81 (deciphered)). 27% of his words stand without brackets; our key on our transcription gives 27% letter for letter. Under the 60% of sure words that "read in part" needs. State kept (decoded, not read).
+
+## Readings on ww1ciphers.com, from George Lasry's requests of 2 January 2027
+
+His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2027-01-02/measure27.py`.
+
+- [CAW-WBH, I.301.8.671/1, p. 131, 17–18 July 1920](https://www.ww1ciphers.com/m/15238). 27% of the words of his text stand without brackets. Our own key on our own transcription gives 27% letter for letter. State kept.
+- [CAW-WBH, I.301.8.672/3, p. 10, 2–3 August 1920](https://www.ww1ciphers.com/m/15239). 35% of the words of his text stand without brackets. Our own key on our own transcription gives 21% letter for letter. State kept.
+- [CAW-WBH, I.301.8.672/3, p. 22, 11–12 August 1920](https://www.ww1ciphers.com/m/15240). 59% of the words of his text stand without brackets. Our own key on our own transcription gives 59% letter for letter. State kept: too many brackets in his own text to follow it.

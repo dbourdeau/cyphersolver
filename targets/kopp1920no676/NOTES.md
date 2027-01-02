@@ -39,3 +39,9 @@ The width-26 fit of the first prepared stream scored **0.575376**, against **−
 - [x] print. Saved catalogue vetting searched the diplomatic editions for the same serial and date.
 - [x] key-rebuild. Searched alternative layouts and widths, then checked fixed-order alternatives and selected-width shuffled refits.
 - [ ] retry. The prices, technical details and several positions remain workable.
+
+## Readings on ww1ciphers.com, from George Lasry's requests of 2 January 2027
+
+His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2027-01-02/measure27.py`.
+
+- [Kopp, Berlin, to Chicherin, Moscow, 7 December 1920](https://www.ww1ciphers.com/m/2768). 51% of the words of his text stand without brackets. Our own key on our own transcription gives 35% letter for letter. State kept: no higher state by our count.

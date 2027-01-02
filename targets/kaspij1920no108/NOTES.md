@@ -110,3 +110,9 @@ This target remains **`decoded, not read`** by key alone (**10 / 17 = 58.82%** e
   - `65=ь`: *весь* (4/op), *должность*, *прибыть*, *Дьяков* (1850), *повторить* (15/op), *радиосвязь* (111, 145), *связь* (108), *Архангельск*, *удовлетворительно* (145)
   - `86=щ`: *приемщиков* (90), *сообщить* (108), *сообщаю* (111), *сообщите* (4/op)
 - In this wire: `08=ч` (*срочно*, *начрадио*), `65=ь` (*связь*, *Астрахань*), `86=щ` (*сообщить*); `14=ф` and `48=ш` do not occur here.
+
+## Readings on ww1ciphers.com, from George Lasry's requests of 2 January 2027
+
+His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2027-01-02/measure27.py`.
+
+- [Wołyniec and Jabłoński to the Caspian Sea communications commissar, 26 November 1920](https://www.ww1ciphers.com/m/2981). 42% of the words of his text stand without brackets. Our own key on our own transcription gives 37% letter for letter. State kept: no higher state by our count.

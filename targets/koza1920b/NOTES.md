@@ -79,3 +79,9 @@ Credit the Polish intercept staff and Cipher Bureau, CAW-WBH, the Internet Archi
 His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2026-12-31/measure.py`.
 
 - [Station 2chp to Station 3fb, 29 September 1920](https://www.ww1ciphers.com/m/2948) (his count: 66 of 77 (deciphered)). 76% of his words stand without brackets; our key on our transcription gives 33% letter for letter. The rest depends on corrections or values we do not have from our own copy. State kept (read in part).
+
+## Readings on ww1ciphers.com, from George Lasry's requests of 2 January 2027
+
+His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2027-01-02/measure27.py`.
+
+- [Station 2chp to Station 3fb, 29 September 1920](https://www.ww1ciphers.com/m/2948). 76% of the words of his text stand without brackets. Our own key on our own transcription gives 33% letter for letter. State kept.

@@ -35,3 +35,9 @@ Run `python3 -IB replay.py` for the exact mechanical replay, or use the numerica
 His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2026-12-31/measure.py`.
 
 - [Chicherin, Moscow, to Kopp, Berlin, 26 October 1920](https://www.ww1ciphers.com/m/2750) (his count: deciphered). 80% of his words stand without brackets; our key on our transcription gives 46% letter for letter. The rest depends on corrections or values we do not have from our own copy. State kept (decoded, not read).
+
+## Readings on ww1ciphers.com, from George Lasry's requests of 2 January 2027
+
+His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2027-01-02/measure27.py`.
+
+- [Chicherin, Moscow, to Kopp, Berlin, 26 October 1920](https://www.ww1ciphers.com/m/2750). State raised from "decoded, not read" to "read in part": our own key gives 16 of the 35 words letter for letter ([ww1ciphers_6911.md](ww1ciphers_6911.md)).

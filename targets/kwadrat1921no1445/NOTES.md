@@ -82,3 +82,8 @@ by pair: `decode.py` and `key.tsv` on our `transcription.txt` (`lasry_verificati
 - Counts: ours 61 of 72 pairs with a value, no words read; his claim 36 of 41 groups; verified 2 pairs more (63 of 72).
   The output still does not make sentences, so the wire stays decoded, not read; there is no fraction_read to raise.
 
+## Readings on ww1ciphers.com, from George Lasry's requests of 2 January 2027
+
+His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2027-01-02/measure27.py`.
+
+- [CAW-WBH, I.301.8.664/3, p. 109, 19 November 1921](https://www.ww1ciphers.com/m/2926). 50% of the words of his text stand without brackets. Our own key on our own transcription gives 12% letter for letter. State kept.

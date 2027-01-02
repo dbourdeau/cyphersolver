@@ -354,7 +354,18 @@
    "what": "Independent check by a separate AI agent (Claude Opus 5.5): reproduced the collation, K5, the stamped tests and the structure results; found the count script took reader A's reading where readers disagreed and counted three 7142 holes, overstated the K4 errors as one-place slips, and that 1853 rests on a disputed digit. All corrected; shares re-measured: K1 alone 456 (35.3%), K1 and K5 743 of 1,291 (57.6%); 7142 232 of 247.",
    "result": "worked"
   },
-  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class stays read in part. No word was read or counted again.", "result": "partial"}
+  {
+   "date": "2027-01-01",
+   "kind": "verification",
+   "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class stays read in part. No word was read or counted again.",
+   "result": "partial"
+  },
+  {
+   "date": "2027-01-02",
+   "kind": "literature search",
+   "what": "George Lasry's requests of 2 January 2027 (research/ww1ciphers_lasry_2027-01-02/requests.md): 4 record(s) of this target copied into ww1ciphers_lasry.md with their credit lines and measured against our own decryption where we have one.",
+   "result": "worked"
+  }
  ],
  "outcome": {
   "class": "read in part",
@@ -414,6 +425,14 @@
     "role": "verification",
     "note": "independent audit of the Wu readings: unflagged slips in 7152, its dispatch date (18 Feb 1909) and the Shenbao roster of 1 Feb 1909 (issues #2182, #2190); held in yao_2026-12-14/ and nothing was adopted",
     "date": "2026-12-14"
+   },
+   {
+    "who": "lasry",
+    "role": "solution",
+    "date": "2026-12",
+    "covers": "ww1ciphers readings, requests of 2 Jan 2027",
+    "source": "https://www.ww1ciphers.com/m/4332",
+    "note": "Fuller readings on the WWI Cipher Repository of 4 message(s): m/4332: Partial modern decryption by Andrew Beling, with the key of code K1 he recovered (December 2026); further numbers by George Lasry, December 2026; verification by Jason Yao and Luxia; identification by Daniel Bourdeau; m/4333: Partial modern decryption by Andrew Beling, with the key of code K1 he recovered (December 2026); further numbers by George Lasry, December 2026; verification by Jason Yao and Luxia; identification by Daniel Bourdeau; m/4334: Partial modern decryption by Andrew Beling, with the key of code K1 he recovered (December 2026); further numbers by George Lasry, December 2026 and January 2027; verification by Jason Yao and Luxia; identification by Daniel Bourdeau; m/6984: Partial decryption by Andrew Beling, with his key K1, December 2026; revised by George Lasry, December 2026. Copied into ww1ciphers_lasry.md; our counts are not raised by them unless a document says so."
    }
   ],
   "gaps": [

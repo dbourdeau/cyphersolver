@@ -245,3 +245,10 @@ not read. 8571 is under 60 %; 8567, 8568 and 8573 are between 60 and 75 %, under
 - 8573 g13 (13290) - read: 13[32]90; checked: image, decode, transcription; [ab] = both figures possible, the first is used (28 Dec 2026, issue #4586)
 - 8573 g16 (42298) - read: [43]229[18]; checked: image, decode, transcription; [ab] = both figures possible, the first is used (28 Dec 2026, issue #4586)
 - 8573 g18 (67403) - read: 6740[38]; checked: image, decode, transcription; [ab] = both figures possible, the first is used (28 Dec 2026, issue #4586)
+
+## Readings on ww1ciphers.com, from George Lasry's requests of 2 January 2027
+
+His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2027-01-02/measure27.py`.
+
+- [Lu Zhengxiang, Chinese minister at The Hague, to Ministry of Foreign Affairs, 1909](https://www.ww1ciphers.com/m/4201). 50% of the words of his text stand without brackets. Not measured against our own text: there is none of this message, or it does not align. State kept.
+- [Lu Zhengxiang, Chinese minister at The Hague, to Ministry of Foreign Affairs, 1910](https://www.ww1ciphers.com/m/4202). 50% of the words of his text stand without brackets. Not measured against our own text: there is none of this message, or it does not align. State kept.

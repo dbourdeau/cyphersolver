@@ -404,6 +404,18 @@
    ],
    "what": "Checked George Lasry's readings of nos. 572, 560 and 565 (ww1ciphers_lasry.md, list of 30 Dec 2026) against our transcription (groups agree), key.tsv, the nine telegrams and the file index: of 31 open groups he reads, 1 verified (52903 beschossen, file index f. 267), 30 plausible (one telegram only); 55963 nach against our probable Motorboot left open. lasry_verification.tsv.",
    "result": "partial"
+  },
+  {
+   "date": "2027-01-02",
+   "kind": "literature search",
+   "what": "George Lasry's requests of 2 January 2027 (research/ww1ciphers_lasry_2027-01-02/requests.md): 6 record(s) of this target copied into ww1ciphers_lasry.md with their credit lines and measured against our own decryption where we have one.",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-02",
+   "kind": "verification",
+   "what": "Credits corrected at George Lasry's request of 2 January 2027 (R0013): Brice Dudout is credited with the solution of 23 December 2026 (proposed partial key of the code, most of five telegrams decoded, pull request #3384).",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -439,7 +451,7 @@
    },
    {
     "who": "dudout",
-    "role": "transcription",
+    "role": "solution",
     "note": "Direction; transcription and proposed key made with a Claude agent (Opus 5.6).",
     "date": "2026-12-23"
    },
@@ -464,6 +476,14 @@
     "date": "2026-12-30",
     "note": "Found the entry of 21 May 1917 in the diary of the Admiralty Staff (NARA RG 242, T1022, roll 459, frame 260) and proposed five words of no. 572 from it and from the alphabet (53598, 55754, 55897, 52903, 52879), entered here as proposed, not checked by us; reported George Lasry's reading (issue #5283).",
     "source": "https://github.com/dbourdeau/cyphersolver/issues/5283"
+   },
+   {
+    "who": "lasry",
+    "role": "solution",
+    "date": "2026-12",
+    "covers": "ww1ciphers readings, requests of 2 Jan 2027",
+    "source": "https://www.ww1ciphers.com/m/8078",
+    "note": "Fuller readings on the WWI Cipher Repository of 6 message(s): m/8078: Modern decryption by Brice Dudout and George Lasry, December 2026 (10 of 10 groups); m/8079: Modern decryption by Brice Dudout and George Lasry, December 2026 (31 of 31 groups); m/8085: Modern decryption by Brice Dudout and George Lasry, December 2026 (16 of 16 groups); m/8086: Modern decryption by Brice Dudout and George Lasry, December 2026 (7 of 7 groups); m/8087: Modern decryption by Brice Dudout and George Lasry, December 2026 (9 of 9 groups); partial key by Brice Dudout, 23 December 2026; m/8092: Modern decryption by Brice Dudout and George Lasry, December 2026 (13 of 13 groups). Copied into ww1ciphers_lasry.md; our counts are not raised by them unless a document says so."
    }
   ],
   "gaps": [

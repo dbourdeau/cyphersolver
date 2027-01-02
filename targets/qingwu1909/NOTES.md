@@ -349,3 +349,12 @@ Public code table: Unicode Unihan (kTaiwanTelegraph, kMainlandTelegraph), data/c
   the same volume). For 7142 the text itself is the Ministry's decipherment (item 10); when written up, 7142's entry
   should say so.
 - Wikimedia Commons scans were not opened at review; transcriptions are AI readers' only.
+
+## Readings on ww1ciphers.com, from George Lasry's requests of 2 January 2027
+
+His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2027-01-02/measure27.py`.
+
+- [Liu Yulin and colleagues to Foreign Ministry, 10 February 1909](https://www.ww1ciphers.com/m/4332). 50% of the words of his text stand without brackets. Not measured against our own text: there is none of this message, or it does not align. State kept.
+- [Liu Yulin and colleagues to Foreign Ministry, 13 February 1909](https://www.ww1ciphers.com/m/4333). 51% of the words of his text stand without brackets. Not measured against our own text: there is none of this message, or it does not align. State kept.
+- [Duanfang to Anti-opium ministers, Foreign Ministry and Revenue Ministry, 19 February 1909](https://www.ww1ciphers.com/m/4334). 50% of the words of his text stand without brackets. Not measured against our own text: there is none of this message, or it does not align. State kept.
+- [anti-opium commissioners 禁烟專員, Shanghai, to Waiwubu 外務部, Peking, 28 January 1909](https://www.ww1ciphers.com/m/6984). 50% of the words of his text stand without brackets. Not measured against our own text: there is none of this message, or it does not align. State kept.

@@ -243,3 +243,23 @@ To the commander of the [1st] Rifle Division […] Latvian, 51st, 52nd […] The
 
 1. Read with the square of figure pairs 02 to 46 that also serves the key word КАВАЛЕРИЯ (not the table of the key word КОМАНДИР in the heading), with the two additives 047580 and 008574 alternating. The group rows give the pairs after the additive is subtracted and their letters; … is a pair with no value.
 2. 17/11 14.00, message time, relay 17/11, received 18/11.
+
+<!-- requests of 2027-01-02 -->
+
+# From his requests of 2 January 2027
+
+Copied from George Lasry's requests of 2 January 2027 (research/ww1ciphers_lasry_2027-01-02/requests.md). Each record below is as ww1ciphers.com publishes it; the
+reading is by the person named in its credit line, and the page there is the authority. Counts are his.
+
+## /m/2916: CAW-WBH, I.301.8.664/3, p. 21, 17 November 1920
+
+- Record: https://www.ww1ciphers.com/m/2916
+- Date: 17 November 1920
+- From → to: Soviet station ('ukr iz 6 ow'), intercepted by Polish station Nr 11 (plut. Markowski) → Nacz. Dow. WP Oddział II Sekcja Szyfrowa, via Dow. gr. płdn (1250)
+- Archive reference: CAW-WBH, I.301.8.664, part 3, PDF p. 21 ([archive image](https://web.archive.org/web/20200703162619id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_664_3.pdf#page=21))
+- Key: Red Army key-word ciphers, key word КОМАНДИР
+- Credit: Modern decryption by Bryce Adams, December 2026, with George Lasry.
+- State there: deciphered
+- Groups (cipher = reading): ≡138=? 14=? 17/11=? 1400=? ..=? 319720=н а ч 409706=д и в 138980=у п м 37.182=? 041106=с т р 198082=л к о 0268795=? .358726=? 037070=о … … 158195=а м л 160084=а т п 241076=я т о 409711=д и н 050899=п я т 481206=ь д в 118810=а о д 260684=и н п 05899=? 068191=о м а 322216=н д ю 288082=ж к о 069705=о и т 408712=д а р 069006=о ф в 258091=и к а 129749=з а … 089212=п е р 268740=б а … 170786=з р м 330186=р е з 330186=р е з 210806=е р в 050206=п е р 308922=в у ю 231795=б р и 488716=г а д 139990=у ф е 370182=р в о 218999=и п т 369195=р е л 370700=д и в 370792=р р з 291785=ж ю к 299705=т и т 442195=ь д и 309692=в и з 222800=и ю в 297812=т о р 030176=о е о 500741=х н … 320799=н б т 479796=ь б е 360218=ц е г 509212=ч е р 318818=н о г 068182=о м о 330876=р я о 299924=т я г 031739=о н … 261085=и ц к 122976=а г о 168695=з а л 271185=б д к 299712=т и р 173089=е х л 209811=е б н 120878=а я п 369683=р и с 259705=и и т 477885=ь с к 030785=о б а 410191=д в а 050899=п я т 480196=ь в е 328899=р с т 471992=ю г з 119705=а а н 459711=ш и н 218879=и с к 069791=о б а 269089=в к л 172201=з ч и 260289=т … л 480682=ь н о 36.790=? 301896=т ь е 271977=в ы с 198705=л а т 441785=ь р а 169192=з е з 372010=д ы д 199884=л я п 269795=б б л 199206=л е в 042976=с г о 189091=ф л а 322985=н г а 409706=д и в 219795=и з и 257926=и с ч 118899=а с т 278201=я м и 159699=л а т 409606=д … в 329895=р у и 076690=м … е 029790=о з е 368700=р а … 119185=а м а 201883=л ь с 058740=… а … 048789=п о л 182196=у ч е 320690=н и е 090785=п р к 119786=а з з 257996=и п е 170085=з т к 360714=н н ы 461785=ш ю к 077981=с п … 330838=р б … 210702=е н б 243110=я х д 071196=о д е 041095=с т и 319715=н а ш 298712=т а р 072690=м ш е 081203=с д я 258779=т о к 160796=а р е 268879=в с к 207796=е о е 319072=н п … 107093=к … у 130180=з е м 078110=с к … 211222=е д ю 168/=? /813/0=? 11=? 18/11=? 0655=?
+- Reading: Начдиву [первой] стрелковой […] Латышской, пятьдесят один, пятьдесят два […] Командарм приказал: первое — […] в резерв первую бригаду первой стрелдив […]; второе — охранять берег Черного моря от Ягорлыцкого залива тире Хлебная пристань (скоба: двадцать пять верст юго-[западнее], скоба) включительно; […] выслать разъезды для связи левого фланга дивизии с частями Латдив […] озера […]. О получении приказа и переданных распоряжениях донести. Наштарм шесть Токаревский, […] Земсков
+- Translation: To the commander of the [1st] Rifle Division […] Latvian, 51st, 52nd […] The army commander has ordered: first, […] the 1st Brigade of the 1st Rifle Division into reserve […]; second, to guard the Black Sea coast from Yagorlyk Bay to Khlebnaya Pristan (25 versts south-west) inclusive; […] to send out patrols to link the left flank of the division with the units of the Latvian Division […] lake […]. Report receipt of the order and of the instructions passed on. Chief of staff of the 6th Army Tokarevsky, […] Zemskov

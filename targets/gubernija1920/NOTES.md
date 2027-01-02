@@ -65,3 +65,9 @@ read. With the contributor's corrections the text reads almost throughout.
 Tarruck Wheeler (issue #3599, CC BY 4.0 for the transcription, reading and translation): keyword, transcription
 and reading, with Claude (Anthropic). The Polish cipher bureau of 1920: additives and the table rule. CAW-WBH: the
 scans (not licensed with this folder).
+
+## Readings on ww1ciphers.com, from George Lasry's requests of 2 January 2027
+
+His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2027-01-02/measure27.py`.
+
+- [Station 9DR to Station 9ZZ, 4 December 1920](https://www.ww1ciphers.com/m/4048). 71% of the words of his text stand without brackets. Our own key on our own transcription gives 12% letter for letter. State kept.

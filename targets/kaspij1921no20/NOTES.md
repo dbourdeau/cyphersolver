@@ -48,3 +48,9 @@ unchanged. `python decode.py` cuts the figures into pairs and writes `decryption
 Tarruck Wheeler (issue #5311): transcription, reading, translation, with Claude (Anthropic). Craig Vander Galien: the
 Kaspij table. Feng-Yi (Hamilton) Wang: the five added pairs. Polish Cipher Bureau: the 1921 translation. George Lasry:
 the December 2026 reading. CAW-WBH: the scan (not licensed with this folder).
+
+## Readings on ww1ciphers.com, from George Lasry's requests of 2 January 2027
+
+His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2027-01-02/measure27.py`.
+
+- [CAW-WBH, I.301.8.665/1, p. 115, 22 January 1921](https://www.ww1ciphers.com/m/15687). 57% of the words of his text stand without brackets. Our own key on our own transcription gives 29% letter for letter. State kept.

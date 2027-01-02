@@ -35,3 +35,9 @@ His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with thei
 
 - [Álvaro Obregón, Mexico City, to Adolfo de la Huerta, Hermosillo, 8 May 1920](https://www.ww1ciphers.com/m/4612) (his count: 11 of 11 (deciphered)). State raised on this list: see the reading named in profile.json (words our key does not give letter for letter stay in brackets).
 - [Salvador Alvarado, Hermosillo, to Álvaro Obregón, Mexico City, 19 May 1920](https://www.ww1ciphers.com/m/4476) (his count: 194 of 194 (deciphered)). The table T-G-U-Z gives a garbled text on our transcription; he restores many letters. State kept.
+
+## Readings on ww1ciphers.com, from George Lasry's requests of 2 January 2027
+
+His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2027-01-02/measure27.py`.
+
+- [Salvador Alvarado, Hermosillo, to Álvaro Obregón, Mexico City, 19 May 1920](https://www.ww1ciphers.com/m/4476). 56% of the words of his text stand without brackets. Not measured against our own text: there is none of this message, or it does not align. State kept.

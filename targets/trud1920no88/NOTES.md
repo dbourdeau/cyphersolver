@@ -53,3 +53,9 @@ Evaluated with zero newly inferred key cells (strictly using the 35 confirmed od
 - [x] retry — Re-inspected 3x zoom crops of `pp. 35–36`, correcting `57202` to `50202` (`воен[к]ом`) and merging post-`1886` lines into a single unbroken offset-0 segment.
 - [x] parallels — Checked neighboring folios of `I.301.8.667/2`; no duplicate reception of radiogram 88 survives in the bundle.
 - [ ] physical — Outgoing 1st Cavalry Army Field Staff archive copies (RGVA) and any unfilmed Polish Cipher Bureau working sheets remain unconsulted offline.
+
+## Readings on ww1ciphers.com, from George Lasry's requests of 2 January 2027
+
+His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2027-01-02/measure27.py`.
+
+- [Station PRIMA to Station KWINTA, 2 July 1920](https://www.ww1ciphers.com/m/2992). 41% of the words of his text stand without brackets. Our own key on our own transcription gives 41% letter for letter. State kept: no more sure words than ours.

@@ -1,6 +1,6 @@
 # kodst1920b: 113 Additional Polish General Staff Kod St I Telegrams (January–December 1920, CAW-WBH I.301.8.640 & I.301.8.652)
 
-Status: read in part (3,903 of 6,816 words, 57.3%, by the word count of `replay.py` across 113 dispatches: `97` read in part, `16` decoded, not read; `docs/_replay.py kodst1920b --check` finds no unmarked difference). Counts of 31 December 2026, after George Lasry's fuller readings of 25 dispatches were adopted (last section).
+Status: read in part (3,937 of 6,830 words, 57.6%, across 113 dispatches: 2 read, 97 read in part, 14 decoded, not read). Counts of 2 January 2027, after George Lasry's texts of 6726 and 6790 were taken in (last section); `docs/_replay.py kodst1920b --check` finds no unmarked difference.
 
 ## 1. Scope and Consolidation
 
@@ -100,3 +100,15 @@ The requests for his other Kod St I telegrams that raised nothing by this count,
 ## More messages from George Lasry's requests of 31 December 2026
 
 The 181 Kod St I telegrams of that list that neither this folder nor its sibling holds are in [targets/kodst1920c](../kodst1920c/NOTES.md), in George Lasry's reading, with every value compared with `targets/kodst1920/key.tsv`. They are not counted here.
+
+## Readings on ww1ciphers.com, from George Lasry's requests of 2 January 2027
+
+His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2027-01-02/measure27.py`.
+
+- [Warsaw to Vienna, 6 November 1920 (No. 51291)](https://www.ww1ciphers.com/m/1409). 90% of the words of his text stand without brackets. Our own key on our own transcription gives 79% letter for letter. State kept.
+- [Warsaw to Riga, 27 December 1920 (No. 60002)](https://www.ww1ciphers.com/m/1453). 70% of the words of his text stand without brackets. Our own key on our own transcription gives 66% letter for letter. State kept.
+- [Warsaw to Paris, 18 October 1920 (No. 48763)](https://www.ww1ciphers.com/m/1567). 68% of the words of his text stand without brackets. Our own key on our own transcription gives 68% letter for letter. State kept.
+- [Warsaw to Vienna, 16 July 1920 (No. 29614)](https://www.ww1ciphers.com/m/1707). 62% of the words of his text stand without brackets. Our own key on our own transcription gives 56% letter for letter. State kept.
+- [Warsaw to Bucharest, 19 January 1920 (No. 48/V-20)](https://www.ww1ciphers.com/m/2120). State raised from "decoded, not read" to "read in part": our own key gives 30 of the 41 words letter for letter ([ww1ciphers_6726.md](ww1ciphers_6726.md)).
+- [Warsaw to Budapest, 12 February 1920 (No. 3893/II)](https://www.ww1ciphers.com/m/2195). State raised from "decoded, not read" to "read in part": our own key gives 47 of the 67 words letter for letter ([ww1ciphers_6790.md](ww1ciphers_6790.md)).
+- [Warsaw to Budapest, 27 February 1920 (No. 8562/II)](https://www.ww1ciphers.com/m/2237). 53% of the words of his text stand without brackets. Our own key on our own transcription gives 53% letter for letter. State kept: his record covers another part of the document, or cuts it differently.

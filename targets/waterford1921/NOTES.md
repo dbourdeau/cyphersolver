@@ -97,3 +97,9 @@ Two other ciphers in the same run gave nothing: Mallow (IE-MA-CP-05-02-08 p. 12)
 His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2026-12-31/measure.py`.
 
 - [East Waterford Brigade, enclosure of 7 February 1921](https://www.ww1ciphers.com/m/3881) (his count: 24 of 24 (deciphered)). 90% of his words stand without brackets; our key on our transcription gives 30% letter for letter. The rest depends on corrections or values we do not have from our own copy. State kept (decoded, not read).
+
+## Readings on ww1ciphers.com, from George Lasry's requests of 2 January 2027
+
+His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2027-01-02/measure27.py`.
+
+- [East Waterford Brigade, enclosure of 7 February 1921](https://www.ww1ciphers.com/m/3881). 90% of the words of his text stand without brackets. Our own key on our own transcription gives 30% letter for letter. State kept.

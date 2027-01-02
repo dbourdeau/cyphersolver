@@ -65,3 +65,9 @@ Claude agents for Brice Dudout copied the first two cipher lines of page 1 from 
 ## Provenance and licence
 
 Licence: Tarruck Wheeler's transcription, key table, reading and translation are under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), stated in issue #3565. This does not cover the archive's images; none are in this folder. The work was made with Claude (Anthropic, Opus 5.6). No person has checked it.
+
+## Readings on ww1ciphers.com, from George Lasry's requests of 2 January 2027
+
+His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2027-01-02/measure27.py`.
+
+- [Bernardo Reyes to Victoriano Huerta, 11 May 1901](https://www.ww1ciphers.com/m/4064). 92% of the words of his text stand without brackets. Our own key on our own transcription gives 34% letter for letter. State kept.

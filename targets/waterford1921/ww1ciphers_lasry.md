@@ -66,3 +66,22 @@ ENM. Report names managers and employers creameries […] cooperative stores who
 
 1. The telegram itself is undated. The covering letter of the East Waterford Brigade to Dublin is dated 7 February 1921.
 2. I and J as one letter.
+
+<!-- requests of 2027-01-02 -->
+
+# From his requests of 2 January 2027
+
+Copied from George Lasry's requests of 2 January 2027 (research/ww1ciphers_lasry_2027-01-02/requests.md). Each record below is as ww1ciphers.com publishes it; the
+reading is by the person named in its credit line, and the page there is the authority. Counts are his.
+
+## /m/3881: East Waterford Brigade, enclosure of 7 February 1921
+
+- Record: https://www.ww1ciphers.com/m/3881
+- Date: February 1921
+- From → to: "D. I." (place not stated) → ?
+- Archive reference: Military Archives of Ireland, Collins Papers, IE-MA-CP-05-02-12, IV, PDF p. 4 ([archive image](https://www.militaryarchives.ie/uploads/MAC-002/IE_MA_CP_05_02_12.pdf#page=4))
+- Key: Royal Irish Constabulary letter cipher, keyword ORANGES: alphabet O R A N G E S B C D F H I K L M P Q T U V W X Y Z, each letter exchanged with its mirror letter (O–Z, R–Y, A–X, N–W, G–V, E–U, S–T, B–Q, C–P, D–M, F–L, H–K), I unchanged
+- Credit: Modern decryption by George Lasry, December 2026, with the keyword ORANGES found by Brice Dudout, 22 December 2026.
+- State there: deciphered
+- Groups (cipher = reading): "UWDYE=ENMRE CLYSW=PORTN XSUTD=AMESM XWYXVU=ANAGE YTXWM=RSAND MCEZ?=EMPLO RUYTP=YERSC (YOXLU)?=REAME XIOTK=RIES[…] V?WZZ=[…]COO CUYXS=PERAT IG??Y=IVEST ZXOTN=ORESW YZXYD=HOARE DUDQU=MEMBE YTZYI=RSOFI YXVN?=RA[…] YYXWH=[…]RANK TXW?M=SANDD USXIE=ETAIL TGNML.=SVWDF FROM=FROM D.=D. I."=I.
+- Reading: ENM. Report names managers and employers creameries […] cooperative stores who are members of IRA […] ranks and details. VWDF

@@ -457,7 +457,18 @@
    "what": "Statistical validation (docs/_validate.py): 1687 tokens, 52 types, ar-mamluk order 4: reading -3.409 per letter; random keys -4.894 (z 3.7); key annealed onto shuffled ciphertext best -2.976 (mean -3.017, z -13.0); annealer on the real text -2.784. Verdict: underdetermined.",
    "result": "partial"
   },
-  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class stays read in part. No word was read or counted again.", "result": "partial"}
+  {
+   "date": "2027-01-01",
+   "kind": "verification",
+   "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class stays read in part. No word was read or counted again.",
+   "result": "partial"
+  },
+  {
+   "date": "2027-01-02",
+   "kind": "literature search",
+   "what": "George Lasry's requests of 2 January 2027 (research/ww1ciphers_lasry_2027-01-02/requests.md): 1 record(s) of this target copied into ww1ciphers_lasry.md with their credit lines and measured against our own decryption where we have one.",
+   "result": "worked"
+  }
  ],
  "outcome": {
   "validation": {
@@ -528,6 +539,14 @@
     "covers": "catalogue 6915",
     "date": "2026-12-08",
     "note": "Found and catalogued 6915 (telegram 285, CAW I.301.8.658/1 pp. 54, 56, 58) in the WBH 658 sweep."
+   },
+   {
+    "who": "lasry",
+    "role": "solution",
+    "date": "2026-12",
+    "covers": "ww1ciphers readings, requests of 2 Jan 2027",
+    "source": "https://www.ww1ciphers.com/m/15584",
+    "note": "Fuller readings on the WWI Cipher Repository of 1 message(s): m/15584: Partial modern decryption by Craig Vander Galien, with the transcription of yrasool, December 2026; readings improved by George Lasry, January 2027. Copied into ww1ciphers_lasry.md; our counts are not raised by them unless a document says so."
    }
   ],
   "texts": [
@@ -575,7 +594,13 @@
    },
    {
     "doc": "A-2244",
-    "reading_review": {"grade": "B", "by": "PR review of #5148 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-29", "note": "Normal official Ottoman in one connected sentence; 3 holes of 16, the start is lost."},
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #5148 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-29",
+     "note": "Normal official Ottoman in one connected sentence; 3 holes of 16, the start is lost."
+    },
     "label": "A-2244 · 658/1 p. 74 · telegram 2244/sk (27 Mar 1921)",
     "state": "read",
     "language": "ota",

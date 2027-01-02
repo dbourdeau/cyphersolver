@@ -250,7 +250,18 @@
    "what": "Issue #5407 (Tarruck Wheeler, with Claude): two more messages in the same card, Madero to his wife, 15 December 1910 (catalogue 7281), and José Garibaldi to Madero, 5 April 1911 (BNM Ms.M/79). Full of slips: 0 of 4 and 10 of 21 cipher words exact.",
    "result": "partial"
   },
-  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class stays read in part. No word was read or counted again.", "result": "partial"}
+  {
+   "date": "2027-01-01",
+   "kind": "verification",
+   "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class stays read in part. No word was read or counted again.",
+   "result": "partial"
+  },
+  {
+   "date": "2027-01-02",
+   "kind": "literature search",
+   "what": "George Lasry's requests of 2 January 2027 (research/ww1ciphers_lasry_2027-01-02/requests.md): 1 record(s) of this target copied into ww1ciphers_lasry.md with their credit lines and measured against our own decryption where we have one.",
+   "result": "worked"
+  }
  ],
  "outcome": {
   "class": "read in part",
@@ -304,6 +315,14 @@
     "date": "2026-12-10",
     "note": "Reported the letter of 15 December 1910 and backed Ojinaga from other letters (issue #1678), with OpenAI Codex.",
     "source": "https://github.com/dbourdeau/cyphersolver/issues/1678"
+   },
+   {
+    "who": "lasry",
+    "role": "solution",
+    "date": "2026-12",
+    "covers": "ww1ciphers readings, requests of 2 Jan 2027",
+    "source": "https://www.ww1ciphers.com/m/15730",
+    "note": "Fuller readings on the WWI Cipher Repository of 1 message(s): m/15730: Modern decryption by Tarruck Wheeler, December 2026; independently by George Lasry, January 2027. Copied into ww1ciphers_lasry.md; our counts are not raised by them unless a document says so."
    }
   ],
   "texts": [

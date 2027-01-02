@@ -193,3 +193,47 @@ Wireless message to Zonguldak: the steamer Patmos is to sail as ordered for yest
 
 1. Paired with the diary entry (https://catalog.archives.gov/id/336016970?objectPage=215) by Tarruck Wheeler, December 2026: The diary enters its only message to Zonguldak that evening at 7.12 p.m., the log this one at 7.08 p.m. Call sign ol is Zonguldak: message 1620 from ol is “F.T. von Sunguldak” in the diary. The diary also notes on 3 April that the sailing of Patmos was put off, and on 5 April that Patmos has sailed.
 2. The third text group töpw is the book group bgsä, als Hilfskreuzer: the wireless text has “als Hilfskreuzer” where the diary names the steamer Patmos.
+
+<!-- requests of 2027-01-02 -->
+
+# From his requests of 2 January 2027
+
+Copied from George Lasry's requests of 2 January 2027 (research/ww1ciphers_lasry_2027-01-02/requests.md). Each record below is as ww1ciphers.com publishes it; the
+reading is by the person named in its credit line, and the page there is the authority. Counts are his.
+
+## /m/8161: Station OX to Station UX, 4 April 1916
+
+- Record: https://www.ww1ciphers.com/m/8161
+- Date: 4 April 1916, 4.30 p.m.
+- From → to: Call sign ox → Call sign ux
+- Archive reference: NARA, RG 242, T1022, roll 380, frames 0063–0064 ([archive image](https://catalog.archives.gov/id/336158224?objectPage=63))
+- Key: FVB (Funkspruchverkehrsbuch), four-letter groups under a letter substitution
+- Credit: Contemporary clear text in the war diary of the Mittelmeer-Division, NARA, RG 242, T1022, roll 185, frames 0215–0216 (paired with this message by Tarruck Wheeler, December 2026); book groups read by George Lasry, December 2026.
+- Groups (cipher = reading): ingo=Kenngruppe grüf=französisch äboä=Torpedoboot (s. Häufigkeitstafeln) äboä=Torpedoboot (s. Häufigkeitstafeln) ykij=und lägc=Lotsendampfer grqc=gai füzf=ret ykpn=stehen (bei, in) tägw=heute nacht lakv=auf der Linie füjf=Rumili K. Lcht.-Tm. glia=Anatoli K. ßfl=? acin=10
+- Reading: F.T. an Breslau: (franz.) Torpedoboot und Lotsendampfer „Gairet“ steht heute Nacht in der Linie Rumeli-Anatoli-Fener
+- Translation: Wireless message to Breslau: (French) torpedo boat and the pilot steamer Gairet will be on the line from Rumeli Fener to Anadolu Fener tonight
+
+## /m/8164: Station DÄ to Station OL, 4 April 1916
+
+- Record: https://www.ww1ciphers.com/m/8164
+- Date: 4 April 1916, 7.06 p.m.
+- From → to: Call sign dä → Call sign ol
+- Archive reference: NARA, RG 242, T1022, roll 380, frame 0065 ([archive image](https://catalog.archives.gov/id/336158224?objectPage=65))
+- Key: FVB (Funkspruchverkehrsbuch), four-letter groups under a letter substitution
+- Credit: Modern decryption by George Lasry, December 2026.
+- State there: deciphered
+- Groups (cipher = reading): ingo=Kenngruppe mäbo=240 lcuä=mit mflq=dort, dortig lfij=Mittel agüt=reparieren lvcö=melden sobald fertig yß=separator cipä=?
+- Reading: 240 mit dortigen Mitteln reparieren, melden sobald fertig
+- Translation: Repair 240 with the means there; report as soon as ready
+
+## /m/8165: Station DÄ to Station OL, 4 April 1916
+
+- Record: https://www.ww1ciphers.com/m/8165
+- Date: 4 April 1916, 7.08 p.m.
+- From → to: Call sign dä → Call sign ol
+- Archive reference: NARA, RG 242, T1022, roll 380, frame 0065 ([archive image](https://catalog.archives.gov/id/336158224?objectPage=65))
+- Key: FVB (Funkspruchverkehrsbuch), four-letter groups under a letter substitution
+- Credit: Contemporary clear text in the war diary of the Mittelmeer-Division, NARA, RG 242, T1022, roll 185, frames 0215–0216 (paired with this message by Tarruck Wheeler, December 2026); book groups read by George Lasry, December 2026.
+- Groups (cipher = reading): ingo=Kenngruppe mcvr=Dampfer (Klassen) yübt=er, sie, es soll, sie sollen töpw=als Hilfskreuzer mkyz=wie gestern mcpw=nach (meinem) Dafürhalten (der, des) möxw=auslaufen (nach) mapv=? täuc=? mflq=dort, dortig yhva=sicher ßfl=?
+- Reading: F.T. an Sunguldak: Dampfer „Patmos“ soll auslaufen wie für gestern befohlen, wenn Lage dort sicher
+- Translation: Wireless message to Zonguldak: the steamer Patmos is to sail as ordered for yesterday, if the situation there is safe

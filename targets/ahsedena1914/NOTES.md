@@ -351,3 +351,9 @@ The slips are marked as holes in the reading:
 The eight telegrams: tox5tox5, [issue #6128](https://github.com/dbourdeau/cyphersolver/issues/6128), with Claude (Anthropic): transcription, readings and translations.
 
 By the contributor’s statement the keys D Q U H, V M Q F and E L Q P stood in Bernardo Montalvo’s index before. Daniel Bourdeau’s sweep of 23 December 2026 had noted E L Q P from a telegram of 1917.
+
+## Readings on ww1ciphers.com, from George Lasry's requests of 2 January 2027
+
+His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2027-01-02/measure27.py`.
+
+- [Túxpam to Veracruz, 15 February 1916](https://www.ww1ciphers.com/m/15241). 98% of the words of his text stand without brackets. Our own key on our own transcription gives 90% letter for letter. State kept: no higher state by our count.

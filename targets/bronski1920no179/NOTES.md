@@ -25,3 +25,9 @@ Applying the same rank and edits to the second ink stream shifts only five proje
 - Clear parallel or repeat key use — blocker: needs-physical-access. The held catalogues have no exact clear reply, same-message plaintext or separate-message confirmation of this order.
 
 The Polish staff made the original copy. Daniel Bourdeau catalogued the dispatch. Andrew Beling directed the contribution with AI agents. **GPT-6.3 Astra (high)** ran the column searches and controls. **GPT-6.2 Sol (high)** produced the image transcriptions and separate frozen linguistic reading, and built and replayed the package. Related SALAMBO work by Craig Vander Galien and collaborators and the Stomoniakov corpus, transliteration and solver precedent by tttzqw with Gemini 4 Carbon are credited separately. No exact earlier reading was located. [Prior record and methods](PRIOR_ART.md) · [Sources](sources.tsv)
+
+## Readings on ww1ciphers.com, from George Lasry's requests of 2 January 2027
+
+His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2027-01-02/measure27.py`.
+
+- [Mieczysław Broński to Soviet representation in Reval, for Georgy Chicherin, 13 December 1920](https://www.ww1ciphers.com/m/15311). 79% of the words of his text stand without brackets. Our own key on our own transcription gives 49% letter for letter. State kept: no more sure words than ours.

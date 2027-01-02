@@ -208,3 +208,9 @@ The pair `li` = y is on the card and not in `key.tsv`; Garibaldi's sheet has it 
 
 These messages do not change the count of the main letter. They do show the typing and copying slips that its 22 open words suppose. The review compared both
 printed passages and both leaves (500-px scan) with the transcription, by an AI agent. No person has checked them.
+
+## Readings on ww1ciphers.com, from George Lasry's requests of 2 January 2027
+
+His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2027-01-02/measure27.py`.
+
+- [José Garibaldi, Madera, to Francisco I. Madero, Bustillos, 5 April 1911](https://www.ww1ciphers.com/m/15730). 95% of the words of his text stand without brackets. Our own key on our own transcription gives 48% letter for letter. State kept: no more sure words than ours.

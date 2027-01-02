@@ -1,0 +1,7 @@
+# cat9547: CAW-WBH, I.301.8.665/2, p. 90, 4 January 1921
+
+[Сообщите], [куда] [представить] весь отчет [за] [вторую] половину [декабря] 1920 года и какого [числа] перешли [шта…о…]; также [вышлите] [копию] приказа [фх]
+
+## Source
+
+https://www.ww1ciphers.com/m/15215. Modern decryption by Feng-Yi Wang, 25 December 2026, with the Kaspij table of Craig Vander Galien; revised by George Lasry, December 2026. Copied at George Lasry's request of 2 January 2027. A word in [ ] is open or supplied in his text, or has a letter that our own key on our own transcription does not give. 11 of 23 words stand.

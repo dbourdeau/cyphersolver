@@ -60,3 +60,9 @@ Using the frozen pure-Wikipedia Russian transliteration corpus (`targets/stomoni
 - **Researcher**: Joao Costa (`joaocpst-code`, https://github.com/joaocpst-code), Independent Researcher, with Antigravity (Gemini Neon).
 - **Method & corpus provenance**: Frozen Russian Wikipedia corpus (`targets/stomoniakov1921/ru_wiki_corpus.txt.gz`, CC BY-SA 4.0) from `tttzqw` with Gemini 4 Carbon (`targets/stomoniakov1921`).
 - **License**: Data and documentation under CC BY 4.0; scripts (`replay.py`, `control.py`) under MIT.
+
+## Readings on ww1ciphers.com, from George Lasry's requests of 2 January 2027
+
+His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2027-01-02/measure27.py`.
+
+- [Chicherin, Moscow, to Kopp, Berlin, 19 October 1920](https://www.ww1ciphers.com/m/2610). 47% of the words of his text stand without brackets. Our own key on our own transcription gives 47% letter for letter. State kept: no more sure words than ours.

@@ -143,3 +143,23 @@ To Lejava. Yesterday I received notice from Solomon of the transfer of ten milli
 1. SALAMBO in the clear preamble is the name of the key series; the five figures after it, 36284, are the indicator: 36 names the key and 284 is the number of letters. ccc 50 ccc, between the groups aioma and goson, is a telegraph insertion and not part of the cipher text. The same key 36 enciphers [p. 125](https://www.ww1ciphers.com/message/caw-wbh-i301-8-660-6-p125). The decoding rows give the decrypted text in reading order, cut into as many pieces as there are groups; the transposition does not keep the letters of one group together.
 2. Russian written in Latin letters: q stands for the soft sign, j for ж, c for ц, sc for щ, ch for ч, h for х, sh for ш, y for ы, iu or w for ю, ia for я; x marks the start and end of names and abbreviations; punctuation is spelled out (stop, dvoetochie = colon). Letters and words in square brackets are corrected or supplied. The decrypted text reads xlejovexpoluchilvcherauvcdomlenieotxsolomonaxoperevodenamoeimiadesiattmillionovgermarokstopdookonchatelqnogovyiasnemiiafinalsovogovoprosasxcttoxproshurasporiaditsiaoejenedelgnomperevodedesiatinillionouovnarokstotvetusunmumevhodiatzatrebovanmxeujesoroknillionovnaujesovershenmyezakutki. Where [стоп] is supplied the decrypted letters are sxcttox; десяти [м]иллионов [м]арок is decrypted desiatinillionouovnarok.
 3. Repeat sent 5 January 1921.
+
+<!-- requests of 2027-01-02 -->
+
+# From his requests of 2 January 2027
+
+Copied from George Lasry's requests of 2 January 2027 (research/ww1ciphers_lasry_2027-01-02/requests.md). Each record below is as ww1ciphers.com publishes it; the
+reading is by the person named in its credit line, and the page there is the authority. Counts are his.
+
+## /m/2744: Kopp, Berlin, to Chicherin, Moscow, 29 October 1920
+
+- Record: https://www.ww1ciphers.com/m/2744
+- Date: 29 October 1920
+- From → to: Kopp, Berlin → Chicherin, Moscow
+- Archive reference: CAW-WBH, I.301.8.660, part 6, PDF p. 101 ([archive image](https://web.archive.org/web/20200704131729id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_6.pdf#page=101))
+- Key: Columnar transposition of Russian in Latin letters (SALAMBO), key 36: 23 columns, 284 letters (23 × 12 + 8), read-out order 6 19 2 22 9 3 16 13 15 5 10 1 8 14 21 7 20 0 17 18 4 12 11
+- Credit: Modern decryption by George Lasry, December 2026.
+- State there: deciphered
+- Groups (cipher = reading): nr=— 25=— bln=— 76=— 5=— 2,30=— —=— tschitscherin=— moskau=— —=— wiederholung=— funkspruch=— nummer=— 409=— vom=— 29=— oktober=— 1920=— salambo=— 3=— 6=— 2=— 8=— 4=— stop=— eedoh=xlejo npete=vexpo ovken=luchi staoa=lvche endoe=rauvc edrik=domle itaet=nieot tiauo=xsolo tdest=monax dotiy=opere oeave=voden ssdis=amoei nujoe=miade loato=siatt sorok=milli voaov=onovg oopuv=ermar srhsi=oksto mogan=pdook ouuol=oncha lirov=telqn pmoee=ogovy evloi=iasne cixja=miiaf vbotl=inals omglo=ovogo helum=vopro jlcem=sasxc oicid=ttoxp salzp=roshu inotl=raspo oenua=riadi aioma=tsiao ccc=— 50=— ccc=— goson=ejene mjvax=delgn apnai=omper oranm=evode xnena=desia arnit=tinil vnira=liono iossd=uovna vaikn=rokst xvpto=otvet mxsek=usunm zlecm=umevh dkypr=odiat eohos=zatre hoesi=bovan rirvo=mxeuj rhomv=esoro lnfoe=knill itenu=ionov cxern=nauje orgim=sover esuto=shenm eqvul=yezak lnxe=utki 36284=— —=— kopp=— ar=—
+- Reading: Леж[а]ве. Получил вчера ув[е]домление от Соломона о переводе на мое имя десят[ь] миллионов гермарок. Стоп. До окончательного выясне[н]ия фина[н]сового вопроса [стоп] прошу распорядиться о еженедел[ь]ном переводе десяти [м]иллионов [м]арок. Сто[п]. В эту су[м]му [н]е входят затребован[н]ые уже сорок [м]иллионов на уже совершен[н]ые заку[п]ки
+- Translation: To Lejava. Yesterday I received notice from Solomon of the transfer of ten million German marks in my name. Stop. Until the financial question is finally settled, please order a weekly transfer of ten million marks. Stop. This sum does not include the forty million already requested for purchases already made

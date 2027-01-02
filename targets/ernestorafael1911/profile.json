@@ -134,9 +134,54 @@
    "what": "Repeated in the review by script: 1 of 18 cipher words straight from the key, 0 more from a clear text of the time, 17 holes.",
    "result": "worked"
   },
-  {"date": "2026-12-30", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 131 tokens, 21 types, es-modern order 4: reading -4.668 per letter; random keys -7.504 (z 3.9); key annealed onto shuffled ciphertext best -3.865 (mean -4.185, z -2.7); annealer on the real text -3.576. Verdict: underdetermined.", "result": "partial"}
+  {
+   "date": "2026-12-30",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Statistical validation (docs/_validate.py): 131 tokens, 21 types, es-modern order 4: reading -4.668 per letter; random keys -7.504 (z 3.9); key annealed onto shuffled ciphertext best -3.865 (mean -4.185, z -2.7); annealer on the real text -3.576. Verdict: underdetermined.",
+   "result": "partial"
+  },
+  {
+   "date": "2027-01-02",
+   "kind": "literature search",
+   "what": "George Lasry's requests of 2 January 2027 (research/ww1ciphers_lasry_2027-01-02/requests.md): 1 record(s) of this target copied into ww1ciphers_lasry.md with their credit lines and measured against our own decryption where we have one.",
+   "result": "worked"
+  }
  ],
- "outcome": {"validation": {"date": "2026-12-30", "model": "es-modern", "file": "validation.tsv", "tokens": 131, "types": 21, "tokens_per_type": 6.24, "score": -4.668, "nulls": {"random keys": {"n": 200, "mean": -7.504, "sd": 0.727, "max": -5.315, "z": 3.9, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -4.185, "sd": 0.181, "max": -3.865, "z": -2.7, "p": 1.0}}, "power": -3.576, "verdict": "underdetermined", "notes": "claimed per-occurrence score -4.668; polyphony 0.0; 1 unread tokens left out; annealer on the real text from random keys reached -3.576"}, 
+ "outcome": {
+  "validation": {
+   "date": "2026-12-30",
+   "model": "es-modern",
+   "file": "validation.tsv",
+   "tokens": 131,
+   "types": 21,
+   "tokens_per_type": 6.24,
+   "score": -4.668,
+   "nulls": {
+    "random keys": {
+     "n": 200,
+     "mean": -7.504,
+     "sd": 0.727,
+     "max": -5.315,
+     "z": 3.9,
+     "p": 0.005
+    },
+    "shuffled refit": {
+     "n": 6,
+     "mean": -4.185,
+     "sd": 0.181,
+     "max": -3.865,
+     "z": -2.7,
+     "p": 1.0
+    }
+   },
+   "power": -3.576,
+   "verdict": "underdetermined",
+   "notes": "claimed per-occurrence score -4.668; polyphony 0.0; 1 unread tokens left out; annealer on the real text from random keys reached -3.576"
+  },
   "class": "not read",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
@@ -147,7 +192,9 @@
    "transcription",
    "key recovered"
   ],
-  "verification": ["historical consistency"],
+  "verification": [
+   "historical consistency"
+  ],
   "fraction_read": 0.056,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",

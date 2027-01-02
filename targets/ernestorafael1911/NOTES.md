@@ -87,3 +87,9 @@ The word, and in brackets what the key gives:
 ## Credit
 
 Tarruck Wheeler, with Claude (Anthropic) (issue #5461): the find, the copy, the key and the reading. Counts and checks: the review (AI agent).
+
+## Readings on ww1ciphers.com, from George Lasry's requests of 2 January 2027
+
+His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2027-01-02/measure27.py`.
+
+- [Francisco I. Madero to Ernesto Madero, México, D.F., 30 May 1911](https://www.ww1ciphers.com/m/15295). 100% of the words of his text stand without brackets. Our own key on our own transcription gives 0% letter for letter. State kept.

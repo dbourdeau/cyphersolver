@@ -74,3 +74,23 @@ Plot to assassinate Madero-
 **Notes on the record**
 
 1. The pencil word “Madero” appears above the second line. A separate handwritten text occupies the lower margin. The message is distinct from the [telegram signed Manuel Duron](https://www.ww1ciphers.com/message/cs-duron1911-cmxv-18-1777-1) sent the same day. The pencil decipherment of the time has “Balatayud”; the cipher letters give Calatayud. The telegram opens with two letters, hx, before the text.
+
+<!-- requests of 2027-01-02 -->
+
+# From his requests of 2 January 2027
+
+Copied from George Lasry's requests of 2 January 2027 (research/ww1ciphers_lasry_2027-01-02/requests.md). Each record below is as ww1ciphers.com publishes it; the
+reading is by the person named in its credit line, and the page there is the authority. Counts are his.
+
+## /m/3356: Elisa, Mexico City, to Federico González Garza, El Paso, 20 May 1911
+
+- Record: https://www.ww1ciphers.com/m/3356
+- Date: 20 May 1911
+- From → to: Elisa → William Olliphant
+- Archive reference: Centro de Estudios de Historia de México, Archivo Federico González Garza, CMXV.18.1777.2-6, item 12917 ([archive image](https://visor.cehm.org.mx/assets/docx/fondos/jzd/CMXV/18/1777/2-6/CMXV.18.1777.2-6.0001.jpg))
+- Key: Mexican single ciphers: shifted alphabet of 28 signs with ll and ñ, telegram signed “Elisa”, 1911
+- Credit: Handwritten Spanish text; the shift was first given with Brice Dudout’s reading of the telegram of Manuel Durón of the same day, 12 November 2026; modern decryption by George Lasry, December 2026.
+- State there: deciphered
+- Groups (cipher = reading): Phmqllnvnqwoybqfnbkllktkdkiemeboncnzkwicvkntbnincbndkwkncdkmyvkiybltkw-=Díceme Ing. Rivera Calatayud urge sepan Ismael Reyes Retana, Estado Mayor Blan- llyncrnnnllyvztydkcncqwkbyvmnby.=co, es jefe complot asesinar Madero
+- Reading: Díceme Ing. Rivera Calatayud urge sepan Ismael Reyes Retana, Estado Mayor Blanco, es jefe Complot asesinar Madero-
+- Translation: Ing. Rivera Calatayud tells me it is urgent that you know Ismael Reyes Retana, of Blanco's Staff, is head of the Plot to assassinate Madero-

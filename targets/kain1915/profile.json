@@ -171,7 +171,16 @@
    "what": "India Office Records on the Qatar Digital Library: Consul Sistan's telegram 152 C. of 28 Jul 1915 (IOR/L/PS/10/473 ff. 84r-v) names the sender 'Fischer' and the destination Isfahan; Vice-Consul New's report (IOR/L/PS/10/490 ff. 217r-221r) gives one cipher telegram to Isfahan and a Russian party of 80 Cossacks. Same NAI file: p. 62 (771-S, 4 Aug) and p. 69 (859 S., 21 Aug) name Fischer; p. 71 (189-C, 24 Aug) reports a partial Russian decipherment, gist only, which fits the reading in part (Cossacks) but reports a query not in our reading. Kelly 2013 (abstract), van Kampen and Lasry 2026: no reading of this message found.",
    "result": "worked"
   },
-  {"date": "2026-12-12", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 147 tokens, 21 types, de-modern order 4: reading -2.229 per letter; random keys -7.312 (z 9.8); key annealed onto shuffled ciphertext best -4.075 (mean -4.313, z 16.2); annealer on the real text -2.82. Verdict: pass.", "result": "worked"},
+  {
+   "date": "2026-12-12",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Statistical validation (docs/_validate.py): 147 tokens, 21 types, de-modern order 4: reading -2.229 per letter; random keys -7.312 (z 9.8); key annealed onto shuffled ciphertext best -4.075 (mean -4.313, z 16.2); annealer on the real text -2.82. Verdict: pass.",
+   "result": "worked"
+  },
   {
    "date": "2026-12-12",
    "kind": "verification",
@@ -184,13 +193,50 @@
   {
    "date": "2026-12-12",
    "kind": "verification",
-   "technique": ["plaintext matching"],
+   "technique": [
+    "plaintext matching"
+   ],
    "what": "Write-up pass: key replay (docs/_replay.py, replay.py): key.tsv applied to transcription.txt with the two red-ink corrections, against reading.md with the three unread words sized to their letters. 147 of 167 cells and 21 of 27 words are the key output exactly; ZWISCHAL, EINGETROFEN and TELEGRAM differ only inside marked brackets; 20 cells (EDE, HAHHAH, DJEFALSADEH) are unread; no unmarked difference.",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-02",
+   "kind": "literature search",
+   "what": "George Lasry's requests of 2 January 2027 (research/ww1ciphers_lasry_2027-01-02/requests.md): 1 record(s) of this target copied into ww1ciphers_lasry.md with their credit lines and measured against our own decryption where we have one.",
    "result": "worked"
   }
  ],
  "outcome": {
-  "validation": {"date": "2026-12-12", "model": "de-modern", "file": "validation.tsv", "tokens": 147, "types": 21, "tokens_per_type": 7.0, "score": -2.229, "nulls": {"random keys": {"n": 200, "mean": -7.312, "sd": 0.518, "max": -5.891, "z": 9.8, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -4.313, "sd": 0.129, "max": -4.075, "z": 16.2, "p": 0.1429}}, "power": -2.82, "verdict": "pass", "notes": "claimed per-occurrence score -2.229; polyphony 0.0; 20 unread tokens left out; annealer on the real text from random keys reached -2.82"},
+  "validation": {
+   "date": "2026-12-12",
+   "model": "de-modern",
+   "file": "validation.tsv",
+   "tokens": 147,
+   "types": 21,
+   "tokens_per_type": 7.0,
+   "score": -2.229,
+   "nulls": {
+    "random keys": {
+     "n": 200,
+     "mean": -7.312,
+     "sd": 0.518,
+     "max": -5.891,
+     "z": 9.8,
+     "p": 0.005
+    },
+    "shuffled refit": {
+     "n": 6,
+     "mean": -4.313,
+     "sd": 0.129,
+     "max": -4.075,
+     "z": 16.2,
+     "p": 0.1429
+    }
+   },
+   "power": -2.82,
+   "verdict": "pass",
+   "notes": "claimed per-occurrence score -2.229; polyphony 0.0; 20 unread tokens left out; annealer on the real text from random keys reached -2.82"
+  },
   "method": "key recovered from ciphertext-only",
   "method_basis": "The grid key was found by a frozen hill-climbing solver from the 167 cells alone, after the tool recovered 12 of 12 plants; two weakly fixed cells (15, 18) were then changed by reading, and the words resting on them count as probable. A partial Russian decipherment of 1915, known only by its gist, was not used.",
   "contribution": [
@@ -209,7 +255,11 @@
    "total": 23,
    "tokens_open": 0
   },
-  "verification": ["key confirms", "historical consistency", "statistical test"],
+  "verification": [
+   "key confirms",
+   "historical consistency",
+   "statistical test"
+  ],
   "key_evidence": "The two red-ink figure corrections on the British copy, withheld from the solver, each turn a non-word into German (ACHTZIG, VORGERUCKT); a British telegram of 28 Jul 1915 (IOR/L/PS/10/473 f. 84v) says the sender signed himself Fischer, as the decrypt's last words FISCHER KAIN read; a British report (IOR/L/PS/10/490) gives the Russian party as 80 Cossacks.",
   "notes": "Frozen solver key and reading key both printed by decode.py, with and without the red-ink corrections. Unread: EDE, HAHHAH (garbled names?), DJEFALSADEH (a name ending -zade).",
   "gaps": [
@@ -296,6 +346,14 @@
     "date": "1915-08-24",
     "note": "the Russian authorities deciphered this telegram partly in August 1915 (from a copy given by Vice-Consul New to the officer Samsonoff); known only by its gist in Consul Sistan's telegram 189-C; not found and not used",
     "source": "National Archives of India, Cypher Confidential 1915, File 101/134 (PR_000004052138), p. 71"
+   },
+   {
+    "who": "lasry",
+    "role": "solution",
+    "date": "2026-12",
+    "covers": "ww1ciphers readings, requests of 2 Jan 2027",
+    "source": "https://www.ww1ciphers.com/m/4075",
+    "note": "Fuller readings on the WWI Cipher Repository of 1 message(s): m/4075: Partial modern decryption by Andrew Beling, December 2026; readings improved by George Lasry, January 2027. Copied into ww1ciphers_lasry.md; our counts are not raised by them unless a document says so."
    }
   ]
  }

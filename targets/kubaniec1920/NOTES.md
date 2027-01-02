@@ -72,3 +72,9 @@ The paired columns, Russian alignment and count are checked directly. The reposi
 The entire base text enters validation. Of 299 positions, 289 have assigned letters. The remaining ten break the stream, including the interference and end markers. The 269 overlapping four-letter windows give −3.215 against a best random key of −5.589 and a best shuffled refit of −4.351. The fake control fails. Six shuffled refits give limited resolution. This retrospective result does not test the editorial repairs.
 
 AI disclosure. OpenAI Codex assisted with transcription, collation, reconstruction, reading, translation and testing. Google Gemini supplied a blind transcription of p. 84 and an internal review of the gloss-based reading. All model reviews were internal.
+
+## Readings on ww1ciphers.com, from George Lasry's requests of 2 January 2027
+
+His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2027-01-02/measure27.py`.
+
+- [CAW-WBH, I.301.8.664/4, p. 84, 2 December 1920](https://www.ww1ciphers.com/m/15203). 72% of the words of his text stand without brackets. Our own key on our own transcription gives 35% letter for letter. State kept.

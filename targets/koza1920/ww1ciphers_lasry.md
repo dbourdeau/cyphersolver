@@ -444,3 +444,36 @@ stop.
 **Notes on the record**
 
 1. Message "2709. 0100", received 27/9 12.30.
+
+<!-- requests of 2027-01-02 -->
+
+# From his requests of 2 January 2027
+
+Copied from George Lasry's requests of 2 January 2027 (research/ww1ciphers_lasry_2027-01-02/requests.md). Each record below is as ww1ciphers.com publishes it; the
+reading is by the person named in its credit line, and the page there is the authority. Counts are his.
+
+## /m/2945: Station 7üa to Station 5rb, 27 September 1920
+
+- Record: https://www.ww1ciphers.com/m/2945
+- Date: 27 September 1920
+- From → to: station 7üa → station 5rb
+- Archive reference: CAW-WBH, I.301.8.664, part 5, PDF p. 24 ([archive image](https://web.archive.org/web/20200704063054id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_664_5.pdf#page=24))
+- Key: Soviet KOZA cipher; no designation on the copy
+- Credit: Modern decryption by Craig Vander Galien, December 2026; extended by George Lasry, December 2026.
+- State there: deciphered
+- Groups (cipher = reading): 3450.-=? 27/9.-=? 12.30=? 40/N.=? 14.=? 57gr.=? 2709.=? 0100≡=? 5650=— filler 8303=н а 7253=р — 8273=п — 8184=р с 4681=тчк р 0393=а ц 1699=и я 8205=п р 1988=о п 8116=р и 0094=б ы 1503=л а 9681=к р 3801=о г 0390=а ч 0708=е в 1005=е р 7367=— — 0853=в — 3090=— ч 6608=тчк в 8607=м е 8487=с т 0788=е п 3845=о с 0798=е ш 8703=т а 8186=р м 8086=о м 6688=тчк п 0781=е р 0796=е х 8004=о д 8009=о ж 1604=и д 0311=а е 8784=т с 9981=я р 0302=а з 8408=с в 1187=е т 8086=о м 6686=тчк м 0381=а р 9881=ш р 9887=ш т 8311=н е 1402=и з 0807=в е 8487=с т 0783=е н 4658=тчк о 1503=л а 0203=з а 8107=р е 0835=в filler ≡98.=? 2709=? 00.35=?
+- Reading: […] нар[…]п[…]рс. Рация про прибыла к Рогачев ер[…]в[…]ч. Вместе полештармом. Переход ожидается разсветом. Маршрут неизвестен. О Лазарев
+- Translation: … The radio station про has arrived at Rogachev … at … o’clock, together with the field army staff. The move is expected at dawn. Route unknown. Lazarev
+
+## /m/2946: Station 7üa to Station 5rb, 26 September 1920
+
+- Record: https://www.ww1ciphers.com/m/2946
+- Date: 26 September 1920
+- From → to: station 7üa (reading of the heading "5rb ä 7üa": addressed to 5rb from 7üa, p. 35 "5rb iz 7üa") → station 5rb
+- Archive reference: CAW-WBH, I.301.8.664, part 5, PDF p. 25 ([archive image](https://web.archive.org/web/20200704063054id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_664_5.pdf#page=25))
+- Key: Soviet KOZA cipher; designation on the copy – koza
+- Credit: Modern decryption by Craig Vander Galien, December 2026; extended by George Lasry, December 2026.
+- State there: deciphered
+- Groups (cipher = reading): 67-51-2609-2335≡=? 5982=о п 5105=е р 8480=с о 8000=о б 9116=щ и 8711=т е 0104=г д 1193=е ц 0396=а х 8004=о д 1487=и т 8.37=— я 8118=р а 9314=ц и 9982=я п 0519=р о 7608=filler в 1218=к а 1280=к о 0708=е в 8107=р е 8677=м я 3871=о — 0383=а н 0811=в е 8183=р н 8915=у л 9260=ь — 1238=к о 0104=г д 0239=з о 0916=ж и 0418=д а 1187=е т 8437=с я 8087=о т 7511=ъ е 0204=з д 8838=п о 1511=л е 9886=ш м 3.11=— е 8619=м о 1401=и г 7138=— о 5041=? 14/rs=? 66=? 26.9=? 2130=?
+- Reading: Опер. Сообщите, где находится рация про, в какое время о[…]ан вернуль[…], когда ожидается отъезд полешм[…]емоиг[…]о
+- Translation: Operational. Report where the radio station про is, at what time о…ан returned, and when the departure of the field staff (полешм…) is expected …

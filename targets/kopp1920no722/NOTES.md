@@ -23,3 +23,9 @@ Class since 1 Jan 2027: **decoded, not read (under 40% of the cipher words)**, b
 ## Escalation
 
 - [ ] Collate against a second receiving station's intercept of Berlin relay 174 (dispatch 722, 11 Dec 1920) to resolve the 11 corrupted spans.
+
+## Readings on ww1ciphers.com, from George Lasry's requests of 2 January 2027
+
+His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2027-01-02/measure27.py`.
+
+- [Viktor Kopp to Georgy Chicherin, 11 December 1920](https://www.ww1ciphers.com/m/15173). 34% of the words of his text stand without brackets. Not measured against our own text: there is none of this message, or it does not align. State kept.

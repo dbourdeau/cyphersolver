@@ -198,3 +198,15 @@ by the session's proxy), so this is the OCR, not the page image. What it gives (
 So the issue's citations are right: in the days of T35 (25 June) Roman Galán at Múzquiz is linked with Bentley (planning with him, by
 Conine's telegram) and is Ludlow's correspondent. That supports the identification; it does not prove the reading (the Spanish
 original of T35 is still not known), so Román, Galán and y stay probable and the counts and class do not change.
+
+## Readings on ww1ciphers.com, from George Lasry's requests of 2 January 2027
+
+His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2027-01-02/measure27.py`.
+
+- [Guajardo to Cárdenas, 19 July 1906](https://www.ww1ciphers.com/m/3968). 100% of the words of his text stand without brackets. Our own key on our own transcription gives 100% letter for letter. State kept: our document holds nine telegrams and is counted as a whole.
+- [Guajardo to Rivas, 27 July 1906](https://www.ww1ciphers.com/m/3969). 91% of the words of his text stand without brackets. Our own key on our own transcription gives 91% letter for letter. State kept: our document holds nine telegrams and is counted as a whole.
+- [Guajardo to Cárdenas, 25 June 1906](https://www.ww1ciphers.com/m/3970). 100% of the words of his text stand without brackets. Our own key on our own transcription gives 41% letter for letter. State kept: our document holds nine telegrams and is counted as a whole.
+- [Cárdenas to Guajardo, 25 June 1906](https://www.ww1ciphers.com/m/3971). 100% of the words of his text stand without brackets. Our own key on our own transcription gives 97% letter for letter. State kept: our document holds nine telegrams and is counted as a whole.
+- [Guajardo to Cárdenas, 30 June 1906](https://www.ww1ciphers.com/m/3972). 97% of the words of his text stand without brackets. Our own key on our own transcription gives 89% letter for letter. State kept: our document holds nine telegrams and is counted as a whole.
+- [Guajardo to Cárdenas, 2 July 1906](https://www.ww1ciphers.com/m/3974). 100% of the words of his text stand without brackets. Our own key on our own transcription gives 84% letter for letter. State kept: our document holds nine telegrams and is counted as a whole.
+- [Conine to Guajardo, 17 July 1906](https://www.ww1ciphers.com/m/3975). 92% of the words of his text stand without brackets. Our own key on our own transcription gives 92% letter for letter. State kept: our document holds nine telegrams and is counted as a whole.

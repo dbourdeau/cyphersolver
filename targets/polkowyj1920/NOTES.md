@@ -61,3 +61,9 @@ translation. No person has checked the reading.
 His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2026-12-31/measure.py`.
 
 - [CAW-WBH, I.301.8.664/3, p. 21, 17 November 1920](https://www.ww1ciphers.com/m/2916) (his count: 134 of 149 (deciphered)). 85% of his words stand without brackets; our key on our transcription gives 42% letter for letter. The rest depends on corrections or values we do not have from our own copy. State kept (decoded, not read).
+
+## Readings on ww1ciphers.com, from George Lasry's requests of 2 January 2027
+
+His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2027-01-02/measure27.py`.
+
+- [CAW-WBH, I.301.8.664/3, p. 21, 17 November 1920](https://www.ww1ciphers.com/m/2916). 85% of the words of his text stand without brackets. Our own key on our own transcription gives 42% letter for letter. State kept: no more sure words than ours.

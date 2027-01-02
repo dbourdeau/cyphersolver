@@ -295,7 +295,7 @@
    "id": "DCXXI.7.697.1",
    "read": "read in part",
    "shelfmark": "Mexico City, CEHM-Carso, Fondo DCXXI (Archivo de Félix Díaz), DCXXI.7.697.1, page 1",
-   "date": "16 December [year not on the page]",
+   "date": "15 December [1922]",
    "year": "unknown",
    "country": "Mexico",
    "route": "unsigned on page 1 -> \"81\" (the Chief)",
@@ -469,6 +469,12 @@
    ],
    "what": "Not blind: the copyist had seen the clear around the cipher, the notes of the time and the typed clear of 7.667.1, and the fit of this key to two other letters. The criterion (letters only, words as boundaries; 200 controls shuffling letters and 200 shuffling all values, words included) was written and hashed before the key was applied to these pages. All pages together: 0.523 against 0.096 and 0.057, passed; without 7.667.1 (not in the protocol) 0.515 against 0.104 and 0.059. Passed alone: 2.132.2, 3.245.2, 7.667.1, 7.720.2. Failed alone: 6.597.1 (0.372) and 6.609.1 (0.412), mostly short names. The pages under 40 groups cannot pass alone. Typed clear of 7.667.1: 320 of 329 groups agree (0.973).",
    "result": "partial"
+  },
+  {
+   "date": "2027-01-02",
+   "kind": "verification",
+   "what": "George Lasry's requests of 2 January 2027 (research/ww1ciphers_lasry_2027-01-02/requests.md) (R0494): date of DCXXI.7.697.1 corrected from \"16 December [year not on the page]\" to \"15 December [1922]\".",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -558,7 +564,13 @@
     "translation": "texts/DCXXI.7.667.1_translation.md",
     "language": "es",
     "state": "read in part",
-    "reading_review": {"grade": "A", "by": "PR review of #4432 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-27", "note": "85 of 86 cipher words. Continuous Spanish that agrees with the typed clear of the time, apart from the differences listed in NOTES.md. Page 1 only."},
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4432 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-27",
+     "note": "85 of 86 cipher words. Continuous Spanish that agrees with the typed clear of the time, apart from the differences listed in NOTES.md. Page 1 only."
+    },
     "read_share": 0.988,
     "cipher_words": 86,
     "holes": 1,
@@ -575,7 +587,13 @@
     "translation": "texts/DCXXI.2.132.2_translation.md",
     "language": "es",
     "state": "read",
-    "reading_review": {"grade": "A", "by": "PR review of #4432 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-27", "note": "21 of 21 cipher words. Coherent Spanish."},
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4432 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-27",
+     "note": "21 of 21 cipher words. Coherent Spanish."
+    },
     "read_share": 1.0,
     "cipher_words": 21,
     "holes": 0,
@@ -592,7 +610,13 @@
     "translation": "texts/DCXXI.3.245.2_translation.md",
     "language": "es",
     "state": "read in part",
-    "reading_review": {"grade": "B", "by": "PR review of #4432 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-27", "note": "9 of 9 cipher words, all names and titles; they fit the clear sentences. Page 1 only."},
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #4432 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-27",
+     "note": "9 of 9 cipher words, all names and titles; they fit the clear sentences. Page 1 only."
+    },
     "read_share": 1.0,
     "cipher_words": 9,
     "holes": 0,
@@ -609,7 +633,13 @@
     "translation": "texts/DCXXI.3.246.1_translation.md",
     "language": "es",
     "state": "read",
-    "reading_review": {"grade": "B", "by": "PR review of #4432 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-27", "note": "3 of 3 cipher words, a name and a title with a name. Very short."},
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #4432 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-27",
+     "note": "3 of 3 cipher words, a name and a title with a name. Very short."
+    },
     "read_share": 1.0,
     "cipher_words": 3,
     "holes": 0,
@@ -626,7 +656,13 @@
     "translation": "texts/DCXXI.6.597.1_translation.md",
     "language": "es",
     "state": "read in part",
-    "reading_review": {"grade": "B", "by": "PR review of #4432 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-27", "note": "27 of 28 cipher words, mostly names; they fit the clear sentences and the notes of the time. The page fails its own test."},
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #4432 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-27",
+     "note": "27 of 28 cipher words, mostly names; they fit the clear sentences and the notes of the time. The page fails its own test."
+    },
     "read_share": 0.964,
     "cipher_words": 28,
     "holes": 1,
@@ -643,7 +679,13 @@
     "translation": "texts/DCXXI.6.605.1_translation.md",
     "language": "es",
     "state": "read in part",
-    "reading_review": {"grade": "B", "by": "PR review of #4432 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-27", "note": "5 of 5 cipher words. Very short; the name Bodi is not explained. Page 1 only."},
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #4432 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-27",
+     "note": "5 of 5 cipher words. Very short; the name Bodi is not explained. Page 1 only."
+    },
     "read_share": 1.0,
     "cipher_words": 5,
     "holes": 0,
@@ -660,7 +702,13 @@
     "translation": "texts/DCXXI.6.609.1_translation.md",
     "language": "es",
     "state": "read in part",
-    "reading_review": {"grade": "B", "by": "PR review of #4432 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-27", "note": "12 of 13 cipher words; one number (84) has no value in this key. The page fails its own test."},
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #4432 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-27",
+     "note": "12 of 13 cipher words; one number (84) has no value in this key. The page fails its own test."
+    },
     "read_share": 0.923,
     "cipher_words": 13,
     "holes": 1,
@@ -677,7 +725,13 @@
     "translation": "texts/DCXXI.7.669.1_translation.md",
     "language": "es",
     "state": "read",
-    "reading_review": {"grade": "B", "by": "PR review of #4432 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-27", "note": "2 of 2 cipher words, both names. Very short."},
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #4432 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-27",
+     "note": "2 of 2 cipher words, both names. Very short."
+    },
     "read_share": 1.0,
     "cipher_words": 2,
     "holes": 0,
@@ -687,14 +741,20 @@
    },
    {
     "doc": "DCXXI.7.697.1",
-    "label": "DCXXI.7.697.1, 16 December [year not on the page]",
+    "label": "DCXXI.7.697.1, 15 December [1922]",
     "transcription": "transcription.txt",
     "decryption": "texts/DCXXI.7.697.1_decryption.txt",
     "reading": "texts/DCXXI.7.697.1_reading.md",
     "translation": "texts/DCXXI.7.697.1_translation.md",
     "language": "es",
     "state": "read in part",
-    "reading_review": {"grade": "B", "by": "PR review of #4432 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-27", "note": "5 of 5 cipher words. Very short; they fit the clear sentences. Probably page 1 only."},
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #4432 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-27",
+     "note": "5 of 5 cipher words. Very short; they fit the clear sentences. Probably page 1 only."
+    },
     "read_share": 1.0,
     "cipher_words": 5,
     "holes": 0,
@@ -711,7 +771,13 @@
     "translation": "texts/DCXXI.7.698.1_translation.md",
     "language": "es",
     "state": "read",
-    "reading_review": {"grade": "A", "by": "PR review of #4432 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-27", "note": "21 of 21 cipher words. Coherent Spanish with the clear around it."},
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4432 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-27",
+     "note": "21 of 21 cipher words. Coherent Spanish with the clear around it."
+    },
     "read_share": 1.0,
     "cipher_words": 21,
     "holes": 0,
@@ -728,7 +794,13 @@
     "translation": "texts/DCXXI.7.720.2_translation.md",
     "language": "es",
     "state": "read in part",
-    "reading_review": {"grade": "B", "by": "PR review of #4432 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-27", "note": "9 of 10 cipher words, mostly names; Maria stands where the note of the time has Mario."},
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #4432 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-27",
+     "note": "9 of 10 cipher words, mostly names; Maria stands where the note of the time has Mario."
+    },
     "read_share": 0.9,
     "cipher_words": 10,
     "holes": 1,

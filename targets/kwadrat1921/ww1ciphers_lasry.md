@@ -557,3 +557,23 @@ Kiev, 18 November 1921. In view of the intensive and strenuous work of restoring
 
 1. Read with the table of the key word КВАДРАТ of Craig Vander Galien (Cyphersolver). The sheet holds two receptions of the first part (na 1 castx); the second, on p. 56, has 13 other groups before 207898 (… начопер … Соколов). The day 18 has the pair that the table gives as с; the bureau wrote 18 for the same pair on I.301.8.664/4, p. 6. The group rows give the letters of the table; … is a pair with no value.
 2. Message time 08.10, intercepts 16.12 and 16.51; dated in the cipher Kiev, 18 November 1921.
+
+<!-- requests of 2027-01-02 -->
+
+# From his requests of 2 January 2027
+
+Copied from George Lasry's requests of 2 January 2027 (research/ww1ciphers_lasry_2027-01-02/requests.md). Each record below is as ww1ciphers.com publishes it; the
+reading is by the person named in its credit line, and the page there is the authority. Counts are his.
+
+## /m/2920: CAW-WBH, I.301.8.664/3, p. 72, 16 December 1921
+
+- Record: https://www.ww1ciphers.com/m/2920
+- Date: 16 December 1921
+- From → to: Soviet station, intercepted by Polish goniometric station K-1 (przyjął Migut) → Sztab Gen. (via station log, nr 74/p)
+- Archive reference: CAW-WBH, I.301.8.664, part 3, PDF p. 72-73 ([archive image](https://web.archive.org/web/20200703162619id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_664_3.pdf#page=72))
+- Key: Red Army key-word ciphers, key word КВАДРАТ
+- Credit: Modern decryption and translation by Craig Vander Galien, December 2026, with the table of the key word КВАДРАТ rebuilt by him.
+- State there: deciphered
+- Groups (cipher = reading): 681=? 141=? 1612=? 0600=? 1090=? 4095=? 0738=? 6166=? 2873=? 7318=? 4556=? 6371=? 0555=? 9098=? 1152=? 0314=? 8166=? 0095=? 2160=? 1152=? 137776=ки 605771=ав 420707=1я 323185=…1 830713=2… 164907=21 805433=го 040206=ад 450550=са 139365=дк 236451=ад 214384=ем 174134=об 060519=ил 194483=из 350255=уе 563009=мы 525721=хк 244361=ра 125045=сн 170250=оа 574651=рм 213843=еи 670511=це 906730=в1 873263=е9 000220=8г 272472=5у 239344=ас 041911=пе 016609=ти 676131=ал 512611=ис 128711=то 676430=в1 883263=89 490313=2… 530577=18 043000=98 464583=ка 121595=ва 435344=ле 132709=ри 204333=ис 018611=то 676430=в1 883363=8ж 062140=4м 287786=ил 513612=иц 192711=ио 659500=не 022699=ро 567341=в1 883263=89 024654=…и 137396=кр 238333=ас 109700=но 675830=ар 237133=ме 172201=иц 109259=ев 137766=ко 761882=нв 391921=ои 547098=ны 748954=хк 621751=ом 129034=ан 139985=д1 883263=89 407335=4… 753700=18 043000.=? 127247=ст 234189=ан 124765=ци 750909=ик 137044=ре 013999=ме 103794=нч 680875=уг 205652=19 404903=и2 538677=ис 100320=ег 282462=од 430610=ек 236201=аб 022329=ря 101004=кя 943436=22 590227=93 351507.=? (p.73)=? 283243=об 128240=ьм 174134=об 029254=ук 435516=на 170295=чм 174134=об 025400=уп 468575=рш 129272=та 136215=кв 171211=ос 091251=ед 239894=ач 655715=ев 017611=во 656576=ел 893322=…5 015111=мс 457562=ам 174384=од 249484=уд 283393=ов 1696/o=? 16/XII.21r.=? 1222=? 74/p=?
+- Reading: Киев, […] декабря 21 года. Посадка демобилизуемых красноармейцев […] года, специалистов […], кавалеристов […], милиционеров […] и красноармейцев конвойных команд […] на станции Кременчуг 19 и […] сего декабря. […] дробь мобук. Начмобупр штакво Седачев, военком Самодуров
+- Translation: Kiev, […] December 1921. Boarding of the demobilised Red Army men of the class of […], specialists of […], cavalrymen of […], militiamen of […] and Red Army men of the escort detachments of […] at Kremenchug station on the 19th and […] of this December. […] stroke mobuk. Chief of the mobilisation directorate of the staff of the Kiev Military District Sedachev, commissar Samodurov

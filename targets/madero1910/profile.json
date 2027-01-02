@@ -222,6 +222,18 @@
       "kind": "control",
       "what": "Maintainers' review (round 33, 10 Dec 2026): the 2331 cycle re-applied by an independent script reproduces Narváez's two worked examples (SALIO -> UDÑJQ, FELIXDIAZ -> DBIHVAFZX) and the literal decryptions of 4437, 4438a and 4440; a docs/_replay.py adapter was added to replay.py (phase taken from the forward alignment): 474 of 511 printed letters exact, 37 marked, 0 unmarked; 50 of 79 words exact, the reading brackets 31 (48 of 79 counted read).",
       "result": "worked"
+    },
+    {
+      "date": "2027-01-02",
+      "kind": "literature search",
+      "what": "George Lasry's requests of 2 January 2027 (research/ww1ciphers_lasry_2027-01-02/requests.md): 2 record(s) of this target copied into ww1ciphers_lasry.md with their credit lines and measured against our own decryption where we have one.",
+      "result": "worked"
+    },
+    {
+      "date": "2027-01-02",
+      "kind": "verification",
+      "what": "Credits corrected at George Lasry's request of 2 January 2027 (R0012): the letter of 15 December 1910 (catalogue 7281) was read by Tarruck Wheeler, and independently by George Lasry, in December 2026 with the card of the \"clave de Dallas\"; minimumnz identified the letter. The entry is closed.",
+      "result": "worked"
     }
   ],
   "outcome": {
@@ -260,6 +272,30 @@
         "role": "solution",
         "date": "2026-12-10",
         "note": "Matched and reconstructed the family keys and partial readings with OpenAI Codex."
+      },
+      {
+        "who": "lasry",
+        "role": "solution",
+        "date": "2026-12",
+        "covers": "ww1ciphers readings, requests of 2 Jan 2027",
+        "source": "https://www.ww1ciphers.com/m/4206",
+        "note": "Fuller readings on the WWI Cipher Repository of 2 message(s): m/4206: Partial modern decryption by minimumnz, December 2026; earlier work by Roberto Narváez; readings completed by George Lasry, January 2027; m/4209: Partial modern decryption by minimumnz, December 2026; earlier work by Roberto Narváez; readings completed by George Lasry, January 2027. Copied into ww1ciphers_lasry.md; our counts are not raised by them unless a document says so."
+      },
+      {
+        "who": "tarruckwheeler",
+        "role": "solution",
+        "date": "2026-12",
+        "covers": "catalogue 7281",
+        "source": "https://www.ww1ciphers.com/m/7147",
+        "note": "Read with the card of the \"clave de Dallas\"; letter identified by minimumnz."
+      },
+      {
+        "who": "lasry",
+        "role": "solution",
+        "date": "2026-12",
+        "covers": "catalogue 7281",
+        "source": "https://www.ww1ciphers.com/m/7147",
+        "note": "Independent reading."
       }
     ],
     "texts": [

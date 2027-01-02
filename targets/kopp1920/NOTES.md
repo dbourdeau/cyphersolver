@@ -98,3 +98,10 @@ For the three counted readings, AI tools (Codex, Claude, Gemini) were used under
 His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2026-12-31/measure.py`.
 
 - [Viktor Kopp to Georgy Chicherin, 17 December 1920](https://www.ww1ciphers.com/m/15313) (his count: 53 of 53 (deciphered)). 36% of his words stand without brackets; our key on our transcription gives 36% letter for letter. Under the 60% of sure words that "read in part" needs. State kept (decoded, not read).
+
+## Readings on ww1ciphers.com, from George Lasry's requests of 2 January 2027
+
+His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2027-01-02/measure27.py`.
+
+- [Viktor Kopp to Georgy Chicherin, 17 December 1920](https://www.ww1ciphers.com/m/15312). 38% of the words of his text stand without brackets. Our own key on our own transcription gives 31% letter for letter. State kept.
+- [Viktor Kopp to Georgy Chicherin, 17 December 1920](https://www.ww1ciphers.com/m/15313). 36% of the words of his text stand without brackets. Our own key on our own transcription gives 36% letter for letter. State kept: no higher state by our count.

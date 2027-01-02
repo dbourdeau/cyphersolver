@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "6893",
-   "read": "not read",
+   "read": "read in part",
    "shelfmark": "Central Military Archive of the Military Historical Bureau, Warsaw, Polish High Command Division II, I.301.8.660 part 6, f. 801, PDF p. 101",
    "date": "29 October 1920",
    "year": 1920,
@@ -209,7 +209,18 @@
    "what": "George Lasry's requests of 31 December 2026 (research/ww1ciphers_lasry_2026-12-31/requests.md): 1 record(s) of this target copied into ww1ciphers_lasry.md with their credit lines and measured against our own decryption where we have one.",
    "result": "worked"
   },
-  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class stays read in part. No word was read or counted again.", "result": "partial"}
+  {
+   "date": "2027-01-01",
+   "kind": "verification",
+   "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class stays read in part. No word was read or counted again.",
+   "result": "partial"
+  },
+  {
+   "date": "2027-01-02",
+   "kind": "literature search",
+   "what": "George Lasry's requests of 2 January 2027 (research/ww1ciphers_lasry_2027-01-02/requests.md): 1 record(s) of this target copied into ww1ciphers_lasry.md with their credit lines and measured against our own decryption where we have one.",
+   "result": "worked"
+  }
  ],
  "outcome": {
   "class": "read in part",
@@ -284,6 +295,14 @@
     "covers": "ww1ciphers readings, requests of 31 Dec 2026",
     "source": "https://www.ww1ciphers.com/m/2744",
     "note": "First or fuller readings on the WWI Cipher Repository of 1 message(s): Kopp, Berlin, to Chicherin, Moscow, 29 October 1920 (https://www.ww1ciphers.com/m/2744): \"Modern decryption by George Lasry, December 2026\". Copied into ww1ciphers_lasry.md; our counts are not raised by them unless a document says so."
+   },
+   {
+    "who": "lasry",
+    "role": "solution",
+    "date": "2026-12",
+    "covers": "ww1ciphers readings, requests of 2 Jan 2027",
+    "source": "https://www.ww1ciphers.com/m/2744",
+    "note": "Fuller readings on the WWI Cipher Repository of 1 message(s): m/2744: Modern decryption by George Lasry, December 2026. Copied into ww1ciphers_lasry.md; our counts are not raised by them unless a document says so."
    }
   ],
   "gaps": [
@@ -318,13 +337,30 @@
     "doc": "6893",
     "label": "Kopp's SALAMBO dispatch 409, surviving Warsaw repeat",
     "language": "ru",
-    "state": "decoded, not read",
+    "state": "read in part",
     "transcription": "ciphertext.txt",
     "decryption": "decryption.txt",
-    "reading": "reading-ru.md",
-    "translation": "translation.md",
+    "reading": [
+     "ww1ciphers_6893.md",
+     "reading-ru.md"
+    ],
+    "translation": [
+     "ww1ciphers_6893_en.md",
+     "translation.md"
+    ],
     "summary": "Kopp reports notice of a transfer in his name, requests weekly funds, and distinguishes an earlier request for purchases already made.",
-    "note": "The preferred provisional segmentation gives 26 exact lexical spans, 15 repaired and three unresolved. Seven marker spans are excluded. This diagnostic is outside the reading extent."
+    "note": "The preferred provisional segmentation gives 26 exact lexical spans, 15 repaired and three unresolved. Seven marker spans are excluded. This diagnostic is outside the reading extent.",
+    "cipher_words": 43,
+    "holes": 18,
+    "read_share": 0.581,
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #6203 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "independent": false,
+     "date": "2027-01-02",
+     "note": "Connected sentences, broken at the bracketed words, which are holes, not readings."
+    }
    },
    {
     "doc": "36171",

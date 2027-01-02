@@ -66,3 +66,9 @@ The text was built again with another script and agrees letter for letter. The r
 - [x] known keys: both Latin tables, unchanged.
 - [x] prior art: see the top of this page.
 - [ ] a second copy of the message has not been found.
+
+## Readings on ww1ciphers.com, from George Lasry's requests of 2 January 2027
+
+His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2027-01-02/measure27.py`.
+
+- [Maxim Litvinov to Viktor Kopp, 27 July 1921](https://www.ww1ciphers.com/m/15074). 31% of the words of his text stand without brackets. Our own key on our own transcription gives 19% letter for letter. State kept.

@@ -5,7 +5,7 @@
   "documents": [
     {
       "id": "cat8526",
-      "read": "not read",
+      "read": "read in part",
       "shelfmark": "Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), I.301.8.665 part 1, PDF pp. 32-33",
       "date": "1921-11-25",
       "year": 1921,
@@ -91,6 +91,12 @@
       "technique": [
         "statistical test"
       ]
+    },
+    {
+      "date": "2027-01-02",
+      "kind": "literature search",
+      "what": "George Lasry's requests of 2 January 2027 (research/ww1ciphers_lasry_2027-01-02/requests.md): 1 record(s) of this target copied into ww1ciphers_lasry.md with their credit lines and measured against our own decryption where we have one.",
+      "result": "worked"
     }
   ],
   "conditions": {
@@ -114,7 +120,7 @@
     "last_date": "2026-12-23"
   },
   "outcome": {
-    "class": "not read",
+    "class": "read in part",
     "key": "partial",
     "key_file": [
       "key.tsv",
@@ -138,10 +144,10 @@
       "verdict": "pass",
       "notes": "Passed docs/_check_profile.py (valid, 0 unknown fields), docs/_replay.py --check (33/86 exact words = 38.4%, 0.0% unmarked, reproduces), docs/_check_reading.py, and two 5,000-trial controls in control.py (z = 9.41 / 14.53, 0/5000 exceedances)."
     },
-    "fraction_read": 0.383721,
+    "fraction_read": 0.488,
     "fraction_read_unit": "words",
     "fraction_read_method": "measured",
-    "fraction_read_source": "Measured by docs/_replay.py over reading.md against published targets/kwadrat1921/key.tsv unchanged: 33 of 86 cipher words exact (38.37%), 53 marked, 0 unread, 0 unmarked.",
+    "fraction_read_source": "41 of 84 words of ww1ciphers_cat8526.md stand without brackets (George Lasry's requests of 2 January 2027 (research/ww1ciphers_lasry_2027-01-02/requests.md)).",
     "texts": [
       {
         "doc": "cat8526",
@@ -150,14 +156,28 @@
           "transcription.txt"
         ],
         "decryption": "decryption.txt",
-        "reading": "reading.md",
-        "translation": "translation.md",
+        "reading": [
+          "ww1ciphers_cat8526.md",
+          "reading.md"
+        ],
+        "translation": [
+          "ww1ciphers_cat8526_en.md",
+          "translation.md"
+        ],
         "language": "Russian",
-        "state": "decoded, not read",
-        "read_share": 0.383721,
-        "cipher_words": 86,
-        "holes": 53,
-        "summary": "[... after] overnight bivouac on the morning of 18 October the partisan band departed from the Golubovichi area toward Bominki, twelve versts [north of] Golubovichi. The brigade at 8 o'clock on 18 October, from the Torovsk–Krasishovka–Olizarovka area two versts [west of] the village where it had bivouacked overnight, set out at a variable cavalry gait over heavy roads into the Bominki area, where it arrived by midday of the same date and ascertained that the band, without entering Bominki, had passed along forest roads past [the village three] versts from Bominki; at half past fourteen hours on 18 October the Third Brigade approached Domomiro just at the moment when the band was filing out of the aforesaid village."
+        "state": "read in part",
+        "read_share": 0.488,
+        "cipher_words": 84,
+        "holes": 43,
+        "summary": "[... after] overnight bivouac on the morning of 18 October the partisan band departed from the Golubovichi area toward Bominki, twelve versts [north of] Golubovichi. The brigade at 8 o'clock on 18 October, from the Torovsk–Krasishovka–Olizarovka area two versts [west of] the village where it had bivouacked overnight, set out at a variable cavalry gait over heavy roads into the Bominki area, where it arrived by midday of the same date and ascertained that the band, without entering Bominki, had passed along forest roads past [the village three] versts from Bominki; at half past fourteen hours on 18 October the Third Brigade approached Domomiro just at the moment when the band was filing out of the aforesaid village.",
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #6203 (AI agent, for the maintainers); not a person",
+          "reader_kind": "model",
+          "independent": false,
+          "date": "2027-01-02",
+          "note": "Connected sentences, broken at the bracketed words, which are holes, not readings."
+        }
       }
     ],
     "gaps": [

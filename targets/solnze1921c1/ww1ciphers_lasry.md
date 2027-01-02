@@ -160,3 +160,23 @@ Reconstruction
 Reconstruction
 [нил] после до[о]клада приехавшего [из] праги сотру[дн]ика сч[и]таю сведения о викторе мистификациеи тчк для проверки сотрудник выезжает [в п]ариж подробности письменно [рж?]
 - Translation: [нил] After the report of a staff member who arrived from Prague, I consider the information about Viktor to be a mystification. STOP. For verification, a staff member is leaving for [P]aris. Details in writing. [рж?]
+
+<!-- requests of 2027-01-02 -->
+
+# From his requests of 2 January 2027
+
+Copied from George Lasry's requests of 2 January 2027 (research/ww1ciphers_lasry_2027-01-02/requests.md). Each record below is as ww1ciphers.com publishes it; the
+reading is by the person named in its credit line, and the page there is the authority. Counts are his.
+
+## /m/15104: Berlin to Moscow, 23 June 1921
+
+- Record: https://www.ww1ciphers.com/m/15104
+- Date: 23 June 1921
+- From → to: Berlin → Moscow
+- Archive reference: Warsaw, CAW-WBH, I.301.8.660/3 pp. 23–24 (cat #9025) ([archive image](https://web.archive.org/web/20200703190748id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_3.pdf#page=23))
+- Key: SOLNZE C1
+- Credit: Modern decryption by Craig Vander Galien, December 2026.
+- State there: deciphered
+- Groups (cipher = reading): 9210=б 8576=д 2541=о 0349=е 7564=с 6278=в 7557=о 6954=с 7263=т 0128=р 7401=о 8688=в 6475=е 6978=в 6498=в 7601=о 7450=л 3633=ы 8604=н 1554=с 6271=к 6867=о 8546=и 6477=г 6262=у 1540=б 7254=с 6762=у 7436=щ 5709=е 8564=с 1553=т 9488=в 5252=у 6429=е 1753=т 8481=к 6801=о 6288=в 4633=ы 7538=ч 9691=к 7426=и 5781=к 7452=у 6760=л 8635=ь 7263=т 6452=у 1428=р 7504=н 5601=о 7422=п 4548=р 5921=о 5654=с 6298=в 7685=е 7463=т 6406=и 7453=т 1795=е 7460=л 3135=ь 7445=н 1233=ы 7216=и 5891=к 7255=р 4652=у 7474=ж 7595=е 7481=к 2581=к 8401=о 3788=в 7233=ы 1638=ч 7591=к 2626=и 8471=к 5957=о 6273=з 0306=и 7559=м 4609=е 8549=е 7153=т 8402=п 1557=о 8564=с 5963=т 7401=о 2531=я 6244=н 0125=н 6452=у 1632=ю 6454=с 1698=в 8631=я 6483=з 8635=ь 7464=с 7262=у 4791=к 8428=р 2503=а 7476=д 2445=н 6221=о 4736=щ 7264=с 5004=н 6401=о 5358=н 7464=с 5952=у 7403=а 1015=н 7439=ц 0790=а 8559=м 4672=и 8406=и 7554=с 6264=с 7554=с 1691=к 7482=и 5669=м 8512=п 4628=р 7423=а 0798=в 8692=и 1553=т 7485=е 0950=л 7536=щ 6864=с 7553=т 9688=в 6457=о 6969=м 8563=т 5738=ч 7691=к 4698=в 7457=о 2073=з 8688=в 1543=а 7245=н 6192=и 8431=я 0776=д 7485=е 6958=н 9435=ь 0697=г 7582=и 3116=и 7426=и 5825=н 6454=с 5663=т 8528=р 4962=у 8471=к 5839=ц 8516=и 2582=и 7496=д 7550=л 8431=я 4656=п 7467=о 5898=в 7454=с 1663=т 8403=а 6805=н 7439=ц 2585=е 6498=в 1692=и 7486=д 5752=у 6463=т 0738=ч 8675=е 4655=р 7495=е 8683=з 9682=и 4530=х 8602=п 1641=о 7454=с 6862=у 7495=е 6886=д 7504=н 1116=и 7438=ч 0719=е 5454=с 5263=т 5888=в 5701=о 6404=н 7548=р 6463=т 8455=р 2606=и 7463=т 1755=р 7406=и 8576=д 5241=о 7654=с 1564=с
+- Reading: ⟨1921-06-24/25 · Grudziądz L. dz. 1258 · Msp dr Poz - / r berlin nr 265 w 239. 24 1,10 pm - tschitscherin moskau - funkspruch nr 558 vom 23. juni 1921. solo -⟩ […] В Острове в Волынскои [губернии] существует [кавычки] [культурно-просветительныи] [кружок] [кавычки], [которыи] имеет постоянную связь с […] [правительством]. [Воззвания], деньги и инструкции для повстанцев идут через их [посредничество]. № три три. […] ⟨- lutowinoff ar⟩
+- Translation: ⟨1921-06-24/25 · Grudziądz L. dz. 1258 · Msp dr Poz - / r berlin nr 265 w 239. 24 1,10 pm - tschitscherin moskau - funkspruch nr 558 vom 23. juni 1921. solo -⟩ […] In Ostrov in Volhynia [province] there is a [quote] [cultural and educational] [circle] [unquote], [which] maintains permanent contact with […] [government]. [Proclamations], money and instructions for the insurgents pass through their [mediation]. No. three three. […] ⟨- lutowinoff ar⟩

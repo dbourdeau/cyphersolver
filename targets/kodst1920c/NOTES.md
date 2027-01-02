@@ -12,7 +12,7 @@ These messages are not counted in `kodst1920` or `kodst1920b`.
 
 ## Messages
 
-181 message(s): 82 decoded, not read, 96 read in part, 3 read. 7,160 of 11,364 words stand (63.0%).
+208 message(s): 91 read in part, 89 decoded, not read, 28 read. 8,127 of 12,827 words stand (63.4%). 27 of them were added on 2 January 2027 (George Lasry's requests of 2 January 2027 (research/ww1ciphers_lasry_2027-01-02/requests.md)); their states follow the read bar of 1 January 2027 (75% read, 40% read in part).
 
 | Record | Message | Words | State | Remark |
 |---|---|---|---|---|
@@ -197,6 +197,33 @@ These messages are not counted in `kodst1920` or `kodst1920b`.
 | [m1438](https://www.ww1ciphers.com/m/1438) | Warsaw to Washington, 18 December 1920 | 3 of 6 | decoded, not read |  |
 | [m1429](https://www.ww1ciphers.com/m/1429) | Warsaw to Bucharest, 28 December 1920 (No. 57345) | 9 of 17 | decoded, not read |  |
 | [m1498](https://www.ww1ciphers.com/m/1498) | Warsaw to Berne, undated (No. 44901) | 15 of 33 | decoded, not read |  |
+| [m2117](https://www.ww1ciphers.com/m/2117) | Polish General Staff circular to 11 addressees, 11 January 1920 (No. 22/II) | 52 of 63 | read |  |
+| [m2121](https://www.ww1ciphers.com/m/2121) | Warsaw to Paris, 15 January 1920 (No. 61/II) | 10 of 16 | decoded, not read |  |
+| [m2130](https://www.ww1ciphers.com/m/2130) | Warsaw to Paris, 18 January 1920 (No. 89/II) | 47 of 62 | read |  |
+| [m2134](https://www.ww1ciphers.com/m/2134) | Warsaw to Wilno, 10 January 1920 (No. 211/III) | 51 of 73 | read in part |  |
+| [m2137](https://www.ww1ciphers.com/m/2137) | Warsaw to Paris, 21 January 1920 (No. 269/II) | 64 of 80 | read |  |
+| [m2140](https://www.ww1ciphers.com/m/2140) | Warsaw to Rome, 21 January 1920 (No. 279/II) | 4 of 11 | decoded, not read |  |
+| [m2154](https://www.ww1ciphers.com/m/2154) | Bucharest to the 6th Army command, 3 May 1920 | 12 of 30 | decoded, not read |  |
+| [m2157](https://www.ww1ciphers.com/m/2157) | Warsaw to Paris, 9 January 1920 (No. 1303/II) | 47 of 68 | read in part |  |
+| [m2166](https://www.ww1ciphers.com/m/2166) | Warsaw to Paris, 26 January 1920 (No. 1369/II) | 16 of 31 | decoded, not read |  |
+| [m2177](https://www.ww1ciphers.com/m/2177) | Polish General Staff circular to 12 addressees, 2 February 1920 (No. 2693/II) | 42 of 69 | read in part |  |
+| [m2179](https://www.ww1ciphers.com/m/2179) | Warsaw to Riga, 1 February 1920 (No. 2693/II, p. 110) | 43 of 70 | read in part |  |
+| [m2180](https://www.ww1ciphers.com/m/2180) | Warsaw to Riga, 1 February 1920 (No. 2693/II, p. 111) | 41 of 69 | read in part |  |
+| [m2188](https://www.ww1ciphers.com/m/2188) | Warsaw to Paris, 25 January 1920 (No. 3817/II) | 33 of 62 | decoded, not read |  |
+| [m2196](https://www.ww1ciphers.com/m/2196) | Warsaw to three front commands and the 7th Infantry Division, 19 March 1920 (No. 3897A/II) | 15 of 20 | read |  |
+| [m2197](https://www.ww1ciphers.com/m/2197) | Warsaw to Yekaterinodar, 23 January 1920 (No. 4002/II) | 34 of 61 | decoded, not read |  |
+| [m2199](https://www.ww1ciphers.com/m/2199) | Warsaw to Tarnopol, 4 February 1920 (No. 5215/II) | 40 of 55 | read in part |  |
+| [m2216](https://www.ww1ciphers.com/m/2216) | Polish General Staff circular to 12 addressees, 16 February 1920 (No. 7317/II) | 18 of 26 | read in part |  |
+| [m2224](https://www.ww1ciphers.com/m/2224) | Warsaw to Constantinople, 19 February 1920 (No. 7762/II) | 34 of 55 | read in part |  |
+| [m2228](https://www.ww1ciphers.com/m/2228) | Polish General Staff circular to 12 addressees, 23 February 1920 (No. 8081/II) | 23 of 38 | read in part |  |
+| [m2233](https://www.ww1ciphers.com/m/2233) | Warsaw to Paris, 26 February 1920 (No. 8097/II) | 10 of 13 | read |  |
+| [m2255](https://www.ww1ciphers.com/m/2255) | Polish General Staff circular, 4 March 1920 (No. 9986/II) | 38 of 51 | read in part |  |
+| [m2259](https://www.ww1ciphers.com/m/2259) | Warsaw to Paris, 22 March 1920 (No. 10112/II) | 40 of 68 | decoded, not read |  |
+| [m2263](https://www.ww1ciphers.com/m/2263) | Polish General Staff circular to 12 addressees, 8 March 1920 (No. 10189/II) | 74 of 100 | read in part |  |
+| [m2268](https://www.ww1ciphers.com/m/2268) | Polish General Staff circular to 11 addressees, 12 March 1920 (No. 10719/II) | 50 of 66 | read |  |
+| [m2273](https://www.ww1ciphers.com/m/2273) | Polish General Staff circular to 12 addressees, 15 March 1920 (No. 10985/II) | 45 of 83 | read in part |  |
+| [m2278](https://www.ww1ciphers.com/m/2278) | Warsaw to Berne and Stockholm, 18 March 1920 (No. 11269/II) | 57 of 84 | read in part |  |
+| [m2284](https://www.ww1ciphers.com/m/2284) | Polish General Staff circular to 14 addressees, 21 March 1920 (No. 11972/II) | 27 of 39 | read in part |  |
 
 ## Remaining gaps
 

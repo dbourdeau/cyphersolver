@@ -38,3 +38,9 @@ The unchanged [first-pass record](../sudan1913/evidence/first-input.json) has 49
 ## Replication
 
 Run `python3 -IB replay.py` and `python3 -IB recheck.py` here. The latter uses the [original December 6 routine](../sudan1913/verification/key_test.py), preserved once in the companion dossier. Its earlier unsuccessful February 1914 transfer remains recorded there. From the repository root run `python3 docs/_replay.py sudan1913no286 --check` and `python3 docs/_validate.py sudan1913no286`. The two May alphabets have no observed letter pair in common.
+
+## Readings on ww1ciphers.com, from George Lasry's requests of 2 January 2027
+
+His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2027-01-02/measure27.py`.
+
+- [Governor-General’s office to Stack, 16 May 1913](https://www.ww1ciphers.com/m/4403). His record gives no running text to count. Not measured against our own text: there is none of this message, or it does not align. State kept.

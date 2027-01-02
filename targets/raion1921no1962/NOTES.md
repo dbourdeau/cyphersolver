@@ -58,3 +58,9 @@ Companion to **Catalogue `#12111`** (`RAION 410`, 28 April 1921, `14/14` columns
 python replay.py /path/to/cyphersolver/targets/swet1921
 ```
 Verifies exact 62-letter unwrapping, unique optimality among all `6! = 720` permutations, byte-for-byte `decryption.txt` reproduction, and external DVP 4-gram score (`-3.64920`), exiting with status `0`.
+
+## Readings on ww1ciphers.com, from George Lasry's requests of 2 January 2027
+
+His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2027-01-02/measure27.py`.
+
+- [Pyotr Voikov to Boris Stomonyakov, Berlin, copy to Kopp, 29 April 1921](https://www.ww1ciphers.com/m/15126). 23% of the words of his text stand without brackets. Our own key on our own transcription gives 23% letter for letter. State kept.

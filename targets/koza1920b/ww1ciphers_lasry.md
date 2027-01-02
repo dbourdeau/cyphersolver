@@ -174,3 +174,23 @@ przejął dn.30 września o godz.0935.telegr.Wróblewski.Pol.st.rdt.Nr.5.
 
 1. Before the table is used, the first figure of each pair is changed: 3 → 9, 4 → 0, 6 → 8, 7 → 1; pairs beginning with 1, 8 or 9 are read unchanged. Example: 3067 6040 3440 3467 (4 groups) → 90 87 80 00 94 00 94 87, ч т о б ы б ы т (чтобы быть). The pairs 28, 29 (twice), 22 and 17 are not in the table and are not read. The first group 0795 is not read. The last two groups, 0600 9216, give е б ь и and do not continue the text.
 2. Per message "2909", received 30, typed over, September 09.35.
+
+<!-- requests of 2027-01-02 -->
+
+# From his requests of 2 January 2027
+
+Copied from George Lasry's requests of 2 January 2027 (research/ww1ciphers_lasry_2027-01-02/requests.md). Each record below is as ww1ciphers.com publishes it; the
+reading is by the person named in its credit line, and the page there is the authority. Counts are his.
+
+## /m/2948: Station 2chp to Station 3fb, 29 September 1920
+
+- Record: https://www.ww1ciphers.com/m/2948
+- Date: 29 September 1920
+- From → to: station 2chp → station 3fb
+- Archive reference: CAW-WBH, I.301.8.664, part 5, PDF p. 27 ([archive image](https://web.archive.org/web/20200704063054id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_664_5.pdf#page=27))
+- Key: Soviet KOZA cipher, first figure of each pair changed 3 → 9, 4 → 0, 6 → 8, 7 → 1; designation on the copy – koza
+- Credit: Modern decryption by Craig Vander Galien, December 2026; extended by George Lasry, December 2026.
+- State there: deciphered
+- Groups (cipher = reading): Oddz.11.=? 93=? Nr.980=? 68=? 8000=? 2909=? 0795=? 6029=о — 1648=и в 4460=д о 6828=п — 7563=л н 7163=е н 7647=и е 7282=к п 2960=— о 8361=н р 6468=с п 6176=р и 7278=к а 4234=з ы 4843=в а 3748=ю в 7866=а м 4834=в ы 7136=е х 4367=а т 3274=ь и 4265=з ф 4334=а ы 6760=т о 4843=в а 6467=с т 4372=а к 7666=и м 4178=г а 4264=з с 3071=ч е 6760=т о 6686=м м 3067=ч т 6040=о б 3440=ы б 3467=ы т 3248=ь в 4071=б е 7560=л о 7322=й — 7161=е р 7248=к в 7670=и е 6072=о к 6739=т я 4061=б р 3917=я — 4472=д к 7640=и б 6944=у д 7167=е т 6861=п р 6074=о и 4248=з в 7144=е д 4765=е ф 6040=о б 6647=м е 6344=н д 4869=в у 7260=к о 7560=л о 7296=к х 0600=е б 9216=ь и 31=? 99=? dn.30=? godz.0935.telegr.Wróblewski.Pol.st.rdt.Nr.5.=?
+- Reading: […] в дополнение к п[…]о нр с приказываю вам выехать из Фа[с]това с таким [р]азсчетом м чтобы быть в Белой [Ц]еркви е октября […]дки будет произведе[н] обмен двуколок х[…]
+- Translation: … In addition to … No. …, I order you to leave Fastov so as to be at Belaya Tserkov on … October; … the exchange of two-wheeled carts will be carried out …

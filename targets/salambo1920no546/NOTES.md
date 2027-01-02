@@ -80,3 +80,9 @@ PDF page, cipher line and group within line start at one. Coordinates are approx
 ## Credit and AI disclosure
 
 Daniel Bourdeau located and catalogued this intercept. Polish radio staff preserved it and CAW-WBH supplied the scans. Earlier SALAMBO work by Andrew Beling and Craig Vander Galien concerns other orders. The Stomoniakov solver and Russian corpus from tttzqw with Gemini 4 Carbon and Wikipedia contributors underlie the controls. Craig Vander Galien directed the work. OpenAI Codex recovered the order and prepared the reading and replay. Google Gemini reviewed the scans, proposed corrections and tested the order. All model reviews were internal.
+
+## Readings on ww1ciphers.com, from George Lasry's requests of 2 January 2027
+
+His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2027-01-02/measure27.py`.
+
+- [Berlin mission to Georgy Chicherin, 22 November 1920](https://www.ww1ciphers.com/m/15322). 39% of the words of his text stand without brackets. Our own key on our own transcription gives 25% letter for letter. State kept.

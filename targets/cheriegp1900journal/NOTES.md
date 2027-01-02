@@ -58,3 +58,10 @@ Both notices were visually verified at 2x zoom against the native BnF Gallica II
 
 - João Costa (`joaocpst-code`, https://github.com/joaocpst-code), Independent Researcher, with Antigravity: discovery, 2x BnF scan verification, ciphertext-only key recovery, readings, translations, and replay/control scripts (CC BY 4.0 for data/docs; MIT for scripts); pull request #6058.
 - The project's review of 13 December 2026 (PR #2206): the shift and the machine text.
+
+## Readings on ww1ciphers.com, from George Lasry's requests of 2 January 2027
+
+His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2027-01-02/measure27.py`.
+
+- [G.P., Le Journal, 27 October 1900](https://www.ww1ciphers.com/m/16559). 100% of the words of his text stand without brackets. Our own key on our own transcription gives 73% letter for letter. State kept: no higher state by our count.
+- [P. G., Le Journal, 23 February 1901](https://www.ww1ciphers.com/m/16560). 74% of the words of his text stand without brackets. Our own key on our own transcription gives 63% letter for letter. State kept: no higher state by our count.

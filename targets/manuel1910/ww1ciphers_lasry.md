@@ -181,3 +181,36 @@ Most confidential. I received the **following** telegram of […] […] Most con
 
 1. Analysis by WAINUT, without a reading. Transcription by WAINUT. Earlier material by João Costa. Identification by WAINUT.
 2. The readings of 93608 Rei d'Inglaterra, 43658 da, 71768 definitivamente are from the codebook of the Cyphersolver edition manuel1910 (analysis by WAINUT; table of code values compiled by João Costa, Cyphersolver).
+
+<!-- requests of 2027-01-02 -->
+
+# From his requests of 2 January 2027
+
+Copied from George Lasry's requests of 2 January 2027 (research/ww1ciphers_lasry_2027-01-02/requests.md). Each record below is as ww1ciphers.com publishes it; the
+reading is by the person named in its credit line, and the page there is the authority. Counts are his.
+
+## /m/4216: Bussaco to Pena, Sintra, 8 August 1910
+
+- Record: https://www.ww1ciphers.com/m/4216
+- Date: 8 August 1910
+- From → to: Bussaco → Pena (Sintra)
+- Archive reference: ANTT, Documentos de D. Carlos, D. Amélia e D. Manuel II, mct. 13 (PT/TT/CAM/M13), images m0015 and m0017 (backs m0016, m0018)
+- Key: Portuguese royal code, numbering of 1910: the first two figures of a codegroup give the line, the last three the page
+- Credit: Partial decoding by João Costa, with his table of code values (23 December 2026); further groups read by George Lasry, December 2026; analysis, transcription and identification by WAINUT.
+- State there: partial
+- Groups (cipher = reading): 36508=Confidencialissimo 50178=Recebi o telegramma 37708=seguinte 97183=do 39644=? 05=? 36508=Confidencialissimo 06=. (full stop) 79295=? 46658=? 80185=? 06065=? 97183=do 93608=Rei d'Inglaterra 93843=e 43658=da 67808=? 46520=? 57845=? 93843=e 71768=definitivamente 83837=? 43513=? 41521=? 21528=? 06=. (full stop) 57453=? 11784?=? 18147=? 86961=? 23725=? 06=. (full stop) 89531=? 77693=? 13584=? 06=. (full stop)
+- Reading: Confidencialissimo. Recebi o telegramma **seguinte** do […] […] Confidencialissimo. […] do **Rei d'Inglaterra** e **da** […] e **definitivamente** […]. […]. […]
+- Translation: Most confidential. I received the **following** telegram of […] […] Most confidential. […] of the King of England and of the […] and definitively […]. […]. […]
+
+## /m/4218: Bussaco to Pena, Sintra, 2 August 1910
+
+- Record: https://www.ww1ciphers.com/m/4218
+- Date: 2 August 1910
+- From → to: Bussaco → Pena (Sintra)
+- Archive reference: ANTT, Documentos de D. Carlos, D. Amélia e D. Manuel II, mct. 13 (PT/TT/CAM/M13), images m0021 and m0022
+- Key: Portuguese royal code, numbering of 1910: the first two figures of a codegroup give the line, the last three the page
+- Credit: Partial modern decryption by João Costa, with his table of code values (23 December 2026); further groups read by George Lasry, December 2026; analysis, transcription and identification by WAINUT.
+- State there: partial
+- Groups (cipher = reading): 49105=? 37708=seguinte 89864?=? 47183?=do 39644=? 06=. (full stop) 93608=Rei d'Inglaterra 28423=? 79624=? 50990?=? 41877=Principe / Principes 71754=Luiz 74115=? 25753=Vossa Magestade 13718=? 06=. (full stop) 05584?=S. Magestade 14194=? 30654=lhe 39134=o seu 99004=mais 10053=? 27773?=desejos 05678=de 78133=uma 49234=? 57710=? 05825=? 03815=-ando 09774=? 07724=? 29134=? 70790=? 42331=? 06=. (full stop) 41877=Principe / Principes 65554?=? 28657=que 61538?=se 20075?=? 32085=? 90315=ainda 86150=? 41648=? 71394=me 67800=? 54500=? 11961=-ou 61023=? 45777=? 71394=me 06=. (full stop) 39644=? 06=. (full stop)
+- Reading: […] **seguinte** […] **do** […]. **Rei d'Inglaterra** […] **Principe Luiz** […] Vossa Magestade […]. **S. Magestade** […] **lhe o seu mais** […] **desejos** de uma […]**-ando** […]. **Principe** […] que **se** […] **ainda** […] me […]**-ou** […] me. […]
+- Translation: […] **following** […] of […]. King of England […] Prince Luiz […] Your Majesty […]. His Majesty […] to him his most […] wishes of a […] […]. Prince […] that […] still […] me […] […] me. […]

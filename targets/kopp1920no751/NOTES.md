@@ -57,3 +57,9 @@ The first 77 letters and about 80 letters near the end give no words, and 11 let
 ## Credit
 
 Bryce Adams with Antigravity (Gemini): transcription, key 34, reading and translation (issue #4645, CC BY 4.0). Catalogue 6894: the same contributor, issue #4813, CC BY 4.0. Daniel Bourdeau: catalogue 6891 and 6894.
+
+## Readings on ww1ciphers.com, from George Lasry's requests of 2 January 2027
+
+His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2027-01-02/measure27.py`.
+
+- [Georgy Chicherin, Moscow, to Viktor Kopp, Berlin, 21 October 1920](https://www.ww1ciphers.com/m/2745). 86% of the words of his text stand without brackets. Our own key on our own transcription gives 36% letter for letter. State kept: no higher state by our count.

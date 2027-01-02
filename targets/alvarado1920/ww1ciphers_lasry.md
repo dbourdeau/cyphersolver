@@ -196,3 +196,23 @@ I have just received a telegram from a friendly and important person in the Pale
 
 1. The thirteen pairs of the table are a j, b u, c v, d w, e n, f x, g y, h z, i p, k l, m s, o t, q r.
 2. The letters give “washiqpton”, “leatned”, “confideaially”, “onfis way”, “prtsidenteve ct obrepgon”, “ocreyo”, “piveh”, “outuiving”, “pozicy ofm s…ico”, “srcially”, “artcle”, “twentyeene”, “gue etl”, “obrego”, “hagaj”, “senob”, “decidzra”, “reconbimiento”. The four letters after Estados Unidos give “npue”. The clear text has “itiis”, “int” and “taked”.
+
+<!-- requests of 2027-01-02 -->
+
+# From his requests of 2 January 2027
+
+Copied from George Lasry's requests of 2 January 2027 (research/ww1ciphers_lasry_2027-01-02/requests.md). Each record below is as ww1ciphers.com publishes it; the
+reading is by the person named in its credit line, and the page there is the authority. Counts are his.
+
+## /m/4477: Salvador Alvarado, Mexico City, to Álvaro Obregón, Ciudad Juárez, 8 October 1920
+
+- Record: https://www.ww1ciphers.com/m/4477
+- Date: 8 October 1920
+- From → to: Salvador Alvarado, Palacio Nacional, México D.F.; quoting a telegram in 'clave palermo' from a 'persona amiga e importante', Consulado El Paso → Gral. A. Obregón (received at Ciudad Juárez)
+- Archive reference: FAPECFT, Archivo Fernando Torreblanca, Fondo Álvaro Obregón, inventory 2046 (UNM item 2522, PDF p. 18) ([archive image](https://econtent.unm.edu/digital/api/collection/fapecft/id/2522/download#page=18))
+- Key: Ciphers of the Mexican generals: pairs of letters, table “clave palermo”, 1920
+- Credit: Modern decryption by Allen Matheson, December 2026; reading completed by George Lasry, December 2026.
+- State there: deciphered
+- Groups (cipher = reading): wnnmo=deest jwtmb=adosu epwtm=nidos eibn=npue pssnw=immed pjonk=iatel gozjo=ythat pdjmp=iwasi edjmz=nwash priot=iqpto egnmo=nyest nqwjg=erday jewkn=andle joenw=atned vtexp=confi wnjp=deai jkkgo=allyt zjoyn=hatge tqynv=orgec qnokp=retli mtexp=sonfi mdjgo=swayt tsnfp=omexi vtotp=cotoi eonqe=ntern pndiq=iewpr ompwn=tside eoncn=nteve votuq=ctobr niyte=epgon ozjot=thato vqngt=creyo mnnz=seeh psjew=imand ipcnz=piveh psjep=imani eonqe=ntern pndtb=iewou obpcp=tuivi ey=ng xbobq=futur nithp=epozi vgtxs=cyofm m?pvt=sico otdjq=towar wmozn=dsthe bepon=unite wmojo=dstat nmte=eson uggtb=byyou jewsg=andmy mnkxm=selfs qvpj=rcia kkgjy=llyag jpemo=ainst oznqn=there oqtjv=troac opcpo=tivit gtxjq=yofar ovkn=tcle odneo=twent gnnen=yeene wnkjm=delas wnvkj=decla qjvpt=racio enmyb=nesgu nnokyn=eetlge enqjk=neral tuqny=obreg tknz=oleh jyjaw=agajd pvztm=ichos netuw=enobd nvpwh=ecidz qjmnq=raser nvte=econ upspn=bimie eotyt=ntogo upnqet.=bierno.
+- Reading: Acabo de recibir de recibir telegrama de persona amiga e importante de clave palermo, Consulado El Paso, **de Estados Unidos […]**, dice lo siguiente: “Please advise presidente elect Obregón **immediately that I was in Washi(ng)ton yesterday and lea(r)ned confide(nt)ially that George Creel is on (h)is way to Mexico to interview pr(e)sidente (el)ect Obre(g)on**. It is absolutely essential **that O(b)re(g)o(n) see him and (g)ive him an interview out(l)i(n)ing** in favorable words the **future po(l)icy of M(ex)ico towards the United States on** the lines ta(l)ked over **by you and myself (spe)cially against the retroactivity of art(i)cle twenty-(seven)**”, e agregando que **de las declaraciones (q)ue e(l) general Obreg(ón) le haga (a) dicho señ(o)r (d)ecid(i)rá se reco(no)cimiento gobierno**. Salúdolo afectuosamente. Salvador Alvarado
+- Translation: I have just received a telegram from a friendly and important person in the Palermo key, Consulate El Paso, **of the United States […]**; it says the following: “Please advise President-elect Obregón **immediately that I was in Washington yesterday and learned confidentially that George Creel is on his way to Mexico to interview President-elect Obregón**. It is absolutely essential **that Obregón see him and give him an interview outlining** in favorable words the **future policy of Mexico towards the United States on** the lines talked over **by you and myself, specially against the retroactivity of Article 27**”, and adding that **the declarations that General Obregón makes to the said gentleman will decide the recognition of the government**. I greet you affectionately. Salvador Alvarado

@@ -114,3 +114,10 @@ His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with thei
 
 - [Bussaco to Pena, Sintra, 2 August 1910](https://www.ww1ciphers.com/m/4218) (his count: 26 of 54 (partially deciphered)). João Costa and George Lasry read about half of the groups; under the 60% needed for "read in part". The lccompany entry is no longer a "solution".
 - [Bussaco to Pena, Sintra, 8 August 1910](https://www.ww1ciphers.com/m/4216) (his count: 15 of 36 (partially deciphered)). João Costa and George Lasry read about half of the groups; under the 60% needed for "read in part". The lccompany entry is no longer a "solution".
+
+## Readings on ww1ciphers.com, from George Lasry's requests of 2 January 2027
+
+His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2027-01-02/measure27.py`.
+
+- [Bussaco to Pena, Sintra, 8 August 1910](https://www.ww1ciphers.com/m/4216). 42% of the words of his text stand without brackets. Not measured against our own text: there is none of this message, or it does not align. State kept.
+- [Bussaco to Pena, Sintra, 2 August 1910](https://www.ww1ciphers.com/m/4218). 53% of the words of his text stand without brackets. Not measured against our own text: there is none of this message, or it does not align. State kept.

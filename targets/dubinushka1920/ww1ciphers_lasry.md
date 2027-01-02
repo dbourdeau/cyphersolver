@@ -119,3 +119,23 @@ After Tarruck Wheeler. Clear and cipher words together.
 **Notes on the record**
 
 1. Earlier material by Polish Cipher Bureau (1920). Identification by Daniel Bourdeau.
+
+<!-- requests of 2027-01-02 -->
+
+# From his requests of 2 January 2027
+
+Copied from George Lasry's requests of 2 January 2027 (research/ww1ciphers_lasry_2027-01-02/requests.md). Each record below is as ww1ciphers.com publishes it; the
+reading is by the person named in its credit line, and the page there is the authority. Counts are his.
+
+## /m/4018: Sevastopol, CAW-WBH, I.301.8.665/1, p. 114, 28 December 1920
+
+- Record: https://www.ww1ciphers.com/m/4018
+- Date: 28 December 1920
+- From → to: Nikolaev → Sevastopol
+- Archive reference: Warsaw, CAW-WBH, NDWP Division II, I.301.8.665, part 1, PDF p. 114 (folio 53), handwritten copy no. 673
+- Key: Red Army key-word ciphers, monoalphabetic, superencipherment
+- Credit: Modern decryption by Tarruck Wheeler, December 2026; further readings by George Lasry, December 2026; identification by Daniel Bourdeau.
+- State there: deciphered
+- Groups (cipher = reading): 188847=о д б 409227=с к о 253333=д — ц 300334=с е в 309545=а с т 189038=о п о 439436=л е б 301143=с т ь 439411=л б — 180138=ч к о 438728=л г а 348839=и д а 368535=м а к 158754=п — и 409641=с ы л 269465=к а 420946=н и к 299828=о л а 288965=е в 138249=? 478523=т а в 270934=к и в 287950=ч д н 297950=о д н 320035=х м п 320235=у т к 258938=м в о 249438=д е с 299545=с у м 308830=а р г 291644=е н ц 398027=е в о 349740=и р у 249623=д ы в 190245=о б м 400750=е н н 199541=а у г 299832=о л ь 159754=п р и 389623=б ы в 201236=а ю щ 460050=и и н 199461=а а н 329843=г л и 350446=и с к 299124=о м п 199739=а р а 428412=х ч — 283333=б — д
+- Reading: > Севастополь срочного точка Ока № 3 сведениям Од[е]ском > окружном отделении Севастополе [е]сть [ледо]кол Гаидамак > точка Прошу на … п[р]исылка > гор. Николаев > для [до]ставки в[одн][ы]м пут[е]м в Одессу марг[а]нцевои руды в обмен на уголь прибывающии на англииском парох[од]е > точка № 3303/оп/948/ш [Степанов] [Мостыка]
+- Translation: Clear and cipher words together. > Sevastopol, urgent. … No. 3. According to the information of the Odessa district office, there is an icebreaker, > Gaidamak, at Sevastopol. I request … sending it to the town of Nikolaev, to carry manganese ore by water to Odessa, in > exchange for coal arriving on an English steamer. No. 3303/op/948/sh. [For the head of the administrative department, Stepanov; military commissar Mostyka.]

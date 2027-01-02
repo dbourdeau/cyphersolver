@@ -1,6 +1,6 @@
 # kaspij1920no1066: Chief of Information-Cipher Section Balandin and Commissar Usupov, 10 December 1920: Kaspij Radiogram Nr 1066 (ref. 152/op, Third Army Relay 954) restricting Zhemchug cipher to top-secret ship traffic and assigning Kaspij to routine traffic (CAW-WBH I.301.8.665/3 p. 28, catalogue 11287)
 
-Status: decoded, not read (`10 / 22 = 45.5%` exact words under published `targets/kaspij1920/key.tsv` unchanged, `0.0%` unmarked differences).
+Status: in progress. Read in part since 2 January 2027: 14 of the 19 words of George Lasry's text stand on our own key ([ww1ciphers_cat11287.md](ww1ciphers_cat11287.md)). Before: decoded, not read (`10 / 22 = 45.5%` exact words under published `targets/kaspij1920/key.tsv` unchanged, `0.0%` unmarked differences).
 
 ## 1. Archival Witness and Cipher System
 
@@ -34,3 +34,9 @@ Status: decoded, not read (`10 / 22 = 45.5%` exact words under published `target
 - [x] key-rebuild: Kept the published `kaspij1920` key unchanged; additional values are withheld pending a separate evidence-backed proposal to `targets/kaspij1920/`.
 - [x] retry: Re-verified all cipher groups against the published table with `0.0%` unmarked differences on `docs/_replay.py --check`.
 - [ ] physical: Companion Polish Cipher Bureau translation files (`I.301.8.655/1-3`, `I.301.8.632`) and physical archive inspection remain unconsulted offline.
+
+## Readings on ww1ciphers.com, from George Lasry's requests of 2 January 2027
+
+His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2027-01-02/measure27.py`.
+
+- [CAW-WBH, I.301.8.665/3, p. 28, 10 December 1920](https://www.ww1ciphers.com/m/15220). State raised from "decoded, not read" to "read in part": our own key gives 14 of the 19 words letter for letter ([ww1ciphers_cat11287.md](ww1ciphers_cat11287.md)).

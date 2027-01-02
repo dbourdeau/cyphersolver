@@ -57,3 +57,9 @@ Torres letter were not checked one by one. No person has checked anything. The T
 - [x] print: nothing found on 22 December 2026; Narváez 2019 not seen.
 - [x] key-rebuild: no more numbers to use.
 - [x] retry: the open runs were read again with the names.
+
+## Readings on ww1ciphers.com, from George Lasry's requests of 2 January 2027
+
+His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2027-01-02/measure27.py`.
+
+- [Jesús D. Ibarra to Javier, 23 December 1922](https://www.ww1ciphers.com/m/4065). 100% of the words of his text stand without brackets. Our own key on our own transcription gives 67% letter for letter. State kept: no higher state by our count.

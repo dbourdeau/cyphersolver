@@ -134,3 +134,23 @@ In reply to 3249. The Special Department of the VChK transmits the following: fo
 1. SALAMBO in the clear preamble is the name of the key series; the five figures after it, 36249, are the indicator: 36 names the key and 249 is the number of letters. The group olqnt, the 43rd, is not part of the cipher text; without it the text has 249 letters. The same key 36 enciphers [p. 101](https://www.ww1ciphers.com/message/caw-wbh-i301-8-660-6-p101). The decoding rows give the decrypted text in reading order, cut into as many pieces as there are groups; the transposition does not keep the letters of one group together.
 2. Russian written in Latin letters: q stands for the soft sign, j for ж, c for ц, sc for щ, ch for ч, h for х, sh for ш, y for ы, iu or w for ю, ia for я; x marks the start and end of names and abbreviations; punctuation is spelled out (stop, dvoetochie = colon). Letters and words in square brackets are corrected or supplied. The decrypted text reads votvettridvachetyredeviatqosobyiotdelxvxchxkxporedaetslevuiusceedvoetochiedliaavtomachicheskoitelefonnoistanciinadvanolqnolqnomerovneobhodimsamoraspredelitelqxzelebettauhlerxdliakontrolqnoistabciinapiatqnolqnomerovnlobhodimtolqkorontrolqnyikomutator.
 3. Copy headed Moscow 27.10, radio.
+
+<!-- requests of 2027-01-02 -->
+
+# From his requests of 2 January 2027
+
+Copied from George Lasry's requests of 2 January 2027 (research/ww1ciphers_lasry_2027-01-02/requests.md). Each record below is as ww1ciphers.com publishes it; the
+reading is by the person named in its credit line, and the page there is the authority. Counts are his.
+
+## /m/2750: Chicherin, Moscow, to Kopp, Berlin, 26 October 1920
+
+- Record: https://www.ww1ciphers.com/m/2750
+- Date: 26 October 1920
+- From → to: Chicherin, Moscow → Kopp, Berlin
+- Archive reference: CAW-WBH, I.301.8.660, part 6, PDF p. 125 ([archive image](https://web.archive.org/web/20200704131729id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_6.pdf#page=125))
+- Key: Columnar transposition of Russian in Latin letters (SALAMBO), key 36: 23 columns, 249 letters (23 × 10 + 19), read-out order 6 19 2 22 9 3 16 13 15 5 10 1 8 14 21 7 20 0 17 18 4 12 11
+- Credit: Modern decryption by Andrew Beling, December 2026; reading by George Lasry, December 2026.
+- State there: deciphered
+- Groups (cipher = reading): Kopp-Berlin.=— moscou=— 27.10.=— (radio)=— nummer=— 266=— salambo=— tri=— schest=— dva=— tschetyre=— deviat=— ≡=— tbtlf=votve oratv=ttrid qdxvh=vache nbqnn=tyred qtqeh=eviat tosbn=qosob mtipt=yiotd kvdeo=elxvx qrdoe=chxkx annpl=pored coivo=aetsl diela=evuiu eoery=sceed xehcn=voeto taatt=chied hlumt=liaav redad=tomac utvcc=hiche nviii=skoit matoe=elefo denot=nnois solvt=tanci vvoor=inadv eibko=anolq trcin=nolqn meqon=omero iilan=vneob qshbl=hodim yexsa=samor aollp=aspre itvxe=delit sdozr=elqxz lorys=elebe iolau=ttauh annek=lerxd oeahx=liako tokva=ntrol oooai=qnois llnor=tabci ceiie=inapi ektoo=atqno ehdci=lqnom olqnt=— oloql=erovn resae=lobho lqmti=dimto rocei=lqkor osedx=ontro nomad=lqnyi utime=komut riho=ator ≡=— 36249=— ≡=— 26.=— oktober=— 1920.≡=— no.=— 6953=— ≡=— tschitcherin=— ≡=—
+- Reading: В ответ три два четыре девять. Особый отдел ВЧК п[е]редает сле[д]ующее двоеточие: для автома[т]ической телефонной станции на два ноль ноль номеров необходим самораспределитель (zelebettauhler), для контрольной ста[н]ции на пять ноль номеров н[е]обходим только [к]онтрольный ком[м]утатор
+- Translation: In reply to 3249. The Special Department of the VChK transmits the following: for the automatic telephone exchange of 200 numbers a self-distributor (zelebettauhler, German Selbstwähler) is needed; for the control exchange of 50 numbers only a control switchboard is needed

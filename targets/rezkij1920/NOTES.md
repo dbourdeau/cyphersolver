@@ -74,3 +74,9 @@ Latvian Division is one word, not two, and обе after латышской is co
 Bryce Adams, with Antigravity / Gemini (issue #5429; text CC BY 4.0, scripts MIT): transcription, key, reading and
 translation. The Polish cipher bureau of 1920: the additives and the table rule. Daniel Bourdeau: the catalogue entry.
 No person has checked the reading.
+
+## Readings on ww1ciphers.com, from George Lasry's requests of 2 January 2027
+
+His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2027-01-02/measure27.py`.
+
+- [CAW-WBH, I.301.8.665/1, p. 40, 17 November 1920](https://www.ww1ciphers.com/m/15681). 92% of the words of his text stand without brackets. Our own key on our own transcription gives 55% letter for letter. State kept: no higher state by our count.

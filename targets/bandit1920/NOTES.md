@@ -93,3 +93,9 @@ message; pp. 31-32 are other traffic. No print search was made.
 His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2026-12-31/measure.py`.
 
 - [Deputy chairman of a field commission for combating desertion to chairman of the commission, 29 November 1920](https://www.ww1ciphers.com/m/3932) (his count: 219 of 226 (deciphered)). 70% of his words stand without brackets; our key on our transcription gives 34% letter for letter. The rest depends on corrections or values we do not have from our own copy. State kept (decoded, not read).
+
+## Readings on ww1ciphers.com, from George Lasry's requests of 2 January 2027
+
+His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2027-01-02/measure27.py`.
+
+- [Deputy chairman of a field commission for combating desertion to chairman of the commission, 29 November 1920](https://www.ww1ciphers.com/m/3932). 68% of the words of his text stand without brackets. Our own key on our own transcription gives 36% letter for letter. State kept: no higher state by our count.

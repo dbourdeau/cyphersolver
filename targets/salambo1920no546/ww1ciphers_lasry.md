@@ -1,0 +1,21 @@
+# George Lasry's readings on the WWI Cipher Repository: salambo1920no546
+
+<!-- requests of 2027-01-02 -->
+
+# From his requests of 2 January 2027
+
+Copied from George Lasry's requests of 2 January 2027 (research/ww1ciphers_lasry_2027-01-02/requests.md). Each record below is as ww1ciphers.com publishes it; the
+reading is by the person named in its credit line, and the page there is the authority. Counts are his.
+
+## /m/15322: Berlin mission to Georgy Chicherin, 22 November 1920
+
+- Record: https://www.ww1ciphers.com/m/15322
+- Date: 22 November 1920
+- From → to: Berlin mission → Georgy Chicherin
+- Archive reference: Warsaw, CAW-WBH, NDWP Division II, I.301.8.660/7, PDF pp. 68–70, reception 2891 ([archive image](https://web.archive.org/web/20200703130939id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_7.pdf#page=68))
+- Key: Columnar transposition (SALAMBO), 26 columns, 997 letters (26 × 38 + 9), read-out order 1 3 18 21 16 4 13 23 0 25 7 15 20 5 11 24 10 14 17 2 9 12 22 8 6 19
+- Credit: Modern decryption by Craig Vander Galien, December 2026; further passages read by George Lasry, January 2027.
+- State there: partial
+- Groups (cipher = reading): rpmio=? ciawe=? hooop=? iatef=? bboov=? jioty=? absou=? kward=? bekhw=? xkpit=? gliii=? evecl=? leptz=? eccao=? ldaao=? rodoa=? lisov=? atuma=? bsaio=? svcsa=? totpv=? yeeea=? axxxx=? aexpg=? aktas=? otgvi=? kaagx=? ostok=? wttve=? hrect=? okiin=? iuiat=? cmoaw=? wvolm=? svagn=? oigxp=? iielt=? tvnax=? pfcim=? kansg=? aedoo=? oiose=? sipia=? veoir=? ionen=? kniga=? ltsoi=? stkee=? posto=? xinsx=? evact=? mimax=? eipgj=? eksvo=? vmuni=? ntuiu=? iwkio=? cktok=? pisyd=? tptob=? eipic=? oniyh=? oipxt=? tgswh=? ukepp=? zokrs=? poxoa=? soipi=? svnta=? ipliv=? ptome=? wyxee=? sxwivg=? smoxo=? imion=? oxiii=? eisse=? anixe=? oocoi=? aason=? xwosu=? xoxvv=? eruvp=? vokpi=? iimwa=? vrdon=? xveuu=? snsic=? kriok=? plysi=? isaso=? actio=? iikos=? iveww=? agnym=? oriki=? dusdc=? liope=? covsk=? moacp=? rkxpo=? uvkso=? sblxe=? kdiao=? omerk=? xetii=? sanax=? snaxu=? tolix=? nviuk=? zpuik=? lowos=? vkraa=? iotom=? cbidv=? malvl=? daoaw=? omwsy=? xmuua=? nipil=? xesra=? kanmr=? shmad=? vebjp=? iejbr=? iixrr=? asuul=? loxth=? inkng=? ieuzu=? tirst=? iesov=? tzeeo=? tpreh=? feunx=? caeic=? vpxrl=? dnito=? vsndi=? skoro=? rxiss=? ytmnr=? tglnp=? ezsbi=? oinis=? nnrvi=? uokoi=? exciu=? sxhil=? svrmt=? oriai=? exiin=? entgp=? laaid=? awili=? uopnv=? tuil=? aoeea=? selem=? messe=? kospv=? aoiko=? wwaow=? moito=? tuaii=? xxzmr=? keted=? saota=? esepg=? nebrr=? awigs=? sbmso=? kirsi=? osegb=? oomun=? iyzsd=? nrkiu=?
+- Reading: […] [антирусским] [затеям] [Пилсудского] стоп. По [словам] […] Пилсудский [перевёл] [значительное] число [офицеров] [в] [отряды] [Петлюры] и [Балаховича] и не спешит с [демобилизацией] [армии] и [заботится] о [реорганизации]. Стоп. Вопрос о [Пилсудском] всё [более] [становится] в [центре] [политической] жизни [Польши] стоп. [Борьба] ППС в сейме против [введения] [сената] имеет главным своим [источником] убеждение, [что] при [выборах] [президента] [сеймом] и [сенатом] [Пилсудский] не [получит] [большинства] стоп. На [тайном] [заседании] [сеймовой] [фракции] [национал-демократов] [известный] депутат [Лютославский] [призывал] к [государственному] [покушению] [против] [Пилсудского] и [добивался] [проведения] [кампании] […] [Продолжение] [следует]
+- Translation: […] [anti-Russian] [schemes] [of Piłsudski]. Stop. According to […], Piłsudski [has transferred] [a considerable] number [of officers] [to] [the detachments] [of Petliura] and [Bułak-Bałachowicz], is in no hurry to [demobilize] [the army] and [is concerned] with [reorganizing] it. Stop. The question of [Piłsudski] is [more and more] [becoming] the [centre] of [the political] life [of Poland]. Stop. [The struggle] of the PPS in the Sejm against [the introduction] [of a Senate] has as its main [source] the conviction [that] at [an election] [of the president] [by the Sejm] and [the Senate], [Piłsudski] will not [obtain] [a majority]. Stop. At [a secret] [meeting] [of the parliamentary] [group] [of the National Democrats], [the well-known] deputy [Lutosławski] [called] for [a state-related] [attempt] [against] [Piłsudski] and [sought] [the conduct] [of a campaign] […] [To be continued]

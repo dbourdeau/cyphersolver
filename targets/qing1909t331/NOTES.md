@@ -318,3 +318,12 @@ Rows: `lasry_verification.tsv`; summary: `lasry_verification.md`.
 His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2026-12-31/measure.py`.
 
 - [Chen Yifan, Qing chargé in London, to Qing Ministry of Foreign Affairs, Peking, 16 August 1907](https://www.ww1ciphers.com/m/6996) (his count: partially deciphered). Not measured by letters (Chinese); half of the characters stand without brackets in his text. State kept.
+
+## Readings on ww1ciphers.com, from George Lasry's requests of 2 January 2027
+
+His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2027-01-02/measure27.py`.
+
+- [Liu Yulin and fellow delegates, Shanghai, to Ministry of Foreign Affairs, Peking, 26 February 1909](https://www.ww1ciphers.com/m/4330). 75% of the words of his text stand without brackets. Not measured against our own text: there is none of this message, or it does not align. State kept.
+- [anti-opium commissioners 禁烟專員, Shanghai, to Waiwubu 外務部, Peking, 1 February 1909](https://www.ww1ciphers.com/m/6986). 100% of the words of his text stand without brackets. Not measured against our own text: there is none of this message, or it does not align. State kept.
+- [Liu Shixun to the Waiwupu, 1 June 1909](https://www.ww1ciphers.com/m/6997). 52% of the words of his text stand without brackets. Not measured against our own text: there is none of this message, or it does not align. State kept.
+- [Yinchang, Berlin, to Qing Foreign Ministry, Peking, 6 June 1909](https://www.ww1ciphers.com/m/15333). 0% of the words of his text stand without brackets. Not measured against our own text: there is none of this message, or it does not align. State kept.

@@ -41,3 +41,9 @@ Status: decoded, not read (`35 / 79 = 44.30%` exact cipher words on `docs/_repla
 His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2026-12-31/measure.py`.
 
 - [Station AB to Baku, 9 February 1921](https://www.ww1ciphers.com/m/15901) (his count: partially deciphered). Not held here before. His reading, copied; it is not replayed here, not a document of profile.json and not in our counts.
+
+## Readings on ww1ciphers.com, from George Lasry's requests of 2 January 2027
+
+His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2027-01-02/measure27.py`.
+
+- [Station ala to Station bak, 15 January 1921](https://www.ww1ciphers.com/m/2583). 37% of the words of his text stand without brackets. Our own key on our own transcription gives 37% letter for letter. State kept: no higher state by our count.

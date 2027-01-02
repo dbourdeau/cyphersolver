@@ -138,3 +138,23 @@ Transmit to Tsentroevak, to Eiduk and to the Admiralty, Petrograd. Stop. The ste
 **Notes on the record**
 
 1. The indicator 27445 gives key 27 and 445 letters. The copy has 435 letters; the two groups missing after the group eipro are counted as unread. Russian written in Latin letters: q or g stands for the soft sign, j for ж, c for ц, ch for ч, h for х, y for ы, w for ю, ia for я; x marks the start and end of names and stops. The decoding rows give the decrypted text in reading order, cut into as many pieces as there are groups; the transposition does not keep the letters of one group together.
+
+<!-- requests of 2027-01-02 -->
+
+# From his requests of 2 January 2027
+
+Copied from George Lasry's requests of 2 January 2027 (research/ww1ciphers_lasry_2027-01-02/requests.md). Each record below is as ww1ciphers.com publishes it; the
+reading is by the person named in its credit line, and the page there is the authority. Counts are his.
+
+## /m/15184: Viktor Kopp to Georgy Chicherin, 12 November 1920
+
+- Record: https://www.ww1ciphers.com/m/15184
+- Date: 12 November 1920
+- From → to: Viktor Kopp → Georgy Chicherin
+- Archive reference: Warsaw, CAW-WBH, I.301.8.660, part 6, PDF p. 114, Berlin dispatch 480 ([archive image](https://web.archive.org/web/20200704131729id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_6.pdf#page=114))
+- Key: Columnar transposition of Russian in Latin letters (SALAMBO), key 27: 30 columns, 445 letters (30 × 14 + 25), read-out order 8 23 18 9 20 10 27 0 11 22 2 5 12 14 17 6 13 15 7 16 24 1 4 21 28 19 25 26 29 3
+- Credit: Modern decryption by Feng-Yi Wang, December 2026, with the key of Craig Vander Galien.
+- State there: deciphered
+- Groups (cipher = reading): cenvn=perea orosi=aitcx goron=eentr idygc=oevak gviie=xxeid ynolo=nkrxi artin=admir avtgo=oktei mexio=stvnx xigpt=pefro togor=yradx atopo=stopp xynry=aroho shavt=aerng urxgu=csrop escoe=apito shrvo=nvmyk uyhad=aiyer royot=xotos lneyr=srtvp tkerp=ouede aaxia=hgnik hravu=rosgm khtse=ogono tsure=iabri vatts=igint sorne=ernir amsim=rvann tamot=ymica fthtr=nita… motbi=amise sigro=m…sot rasia=sengd oasim=esiat ???ii=semge ovaan=helv… vrenn=hrsto odryi=…paro tsoar=hvobu xperd=oetve uxdat=hetvc prosv=rgna… finai=rtixp tatde=…trog trmei=radix kerg?=piatg ptosa=acaia lpart=taev… nodig=atggr binia=…onso oatro=vtrnd pahre=oatgd opova=vemin taatt=utys… trtis=verno arnkt=iskir gaive=otyia epgvs=vadoa eiaav=tqoem exord=ggra… xkmae=usovp canmo=iatga ypipe=usiat droam=avemi rttes=u…tyo rreka=osto… rosie=krria oprop=olgot airpx=ystop rvome=teteg eceq?=rofny osssx=ipkw… penav=hraai avsao=vparo wisko=hosar oknte=axrxg gdaig=xstop gvhns=snei… aonhr=tesgr tugoi=aaiop stkti=aroto giega=aomiv tgspn=gshli eipro=ters… ?????=skiip ?????=arvno eihor=dnars stxgn=treoh viagi=ustop
+- Reading: Переда[йте] Центроэвак[у], Эйд[у]к[у] и Адми[ра]лтейств[у] Пе[т]ро[г]рад стоп. Пароход […] в поне[д]ел[ь]ник [во]с[ь]мого ноября с интерн[ир]ованными [с]анитар[а]ми, сем[ь]сот [с]е[м]ьдесят сем[ь] […] стоп. Пароход [б]удет в [ч]етвер[г] […] Петроград […] пят[ь][де]сят [д]е[в]ять гр[ад]усов т[ри]д[ц]ать две минуты с[е]верной [ш]ироты, [дв]адцать [с]ем[ь] гра[д]усов пят[ьдес]ят [д]ве ми[н]уты [в]осто[чной] [д]олготы стоп. Телег[р]афный […] парохо[да] […] стоп. С ней […] стоп
+- Translation: Transmit to Tsentroevak, to Eiduk and to the Admiralty, Petrograd. Stop. The steamer […] on Monday, 8 November, with interned medical orderlies, seven hundred and seventy-seven […]. Stop. The steamer will be on Thursday […] Petrograd […] fifty-nine degrees thirty-two minutes north latitude, twenty-seven degrees fifty-two minutes east longitude. Stop. Telegraph […] of the steamer […]. Stop. With it […]. Stop

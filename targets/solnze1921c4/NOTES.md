@@ -114,3 +114,9 @@ Human review: Craig Vander Galien reviewed this reading.
 - Headline share (15 Dec 2026): 6 of 49 estimated cipher words (12.2%), the documents then counted as read in part only. Since 1 Jan 2027 all four documents are decoded, not read, and `profile.json` carries the all-texts decoded share, 8 of 76 (10.5%).
 - replay.py no longer hashes profile.json or NOTES.md (ledger files that change after the edition); the other hashes are kept.
 - M316-041-0778 opened and the page crop cut from it. No image of the CAW pages is published.
+
+## Readings on ww1ciphers.com, from George Lasry's requests of 2 January 2027
+
+His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2027-01-02/measure27.py`.
+
+- [Viktor Kopp to Georgy Chicherin, 2 May 1921](https://www.ww1ciphers.com/m/15302). 82% of the words of his text stand without brackets. Our own key on our own transcription gives 29% letter for letter. State kept.

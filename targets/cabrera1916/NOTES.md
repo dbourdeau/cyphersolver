@@ -305,3 +305,9 @@ and translation and prepared this folder; Google Gemini (gemini-4-neon) and Open
 image-only witness transcriptions; OpenAI Codex (GPT-6.3 Astra) reviewed the reading against the scans and the key. No
 person has checked the reading against the images. Responsibility for the reading rests with Craig Vander Galien.
 Facsimile: FAPECFT via the University of New Mexico.
+
+## Readings on ww1ciphers.com, from George Lasry's requests of 2 January 2027
+
+His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2027-01-02/measure27.py`.
+
+- [Luis Cabrera, Mexico City, to Juan N. Amador, Ciudad Juárez, 8 May 1916](https://www.ww1ciphers.com/m/4530). 90% of the words of his text stand without brackets. Our own key on our own transcription gives 84% letter for letter. State kept: no higher state by our count.

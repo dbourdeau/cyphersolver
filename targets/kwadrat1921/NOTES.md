@@ -106,3 +106,9 @@ His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with thei
 
 - [Lwów, CAW-WBH, I.301.8.664/3, p. 136, 20 November 1921](https://www.ww1ciphers.com/m/2927) (his count: 50 of 87 (partially deciphered)). Not held here before. His reading, copied; it is not replayed here, not a document of profile.json and not in our counts.
 - [Lwów, CAW-WBH, I.301.8.664/3, p. 55, 19 November 1921](https://www.ww1ciphers.com/m/2919) (his count: 139 of 155 (partially deciphered)). Not held here before. His reading, copied; it is not replayed here, not a document of profile.json and not in our counts.
+
+## Readings on ww1ciphers.com, from George Lasry's requests of 2 January 2027
+
+His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2027-01-02/measure27.py`.
+
+- [CAW-WBH, I.301.8.664/3, p. 72, 16 December 1921](https://www.ww1ciphers.com/m/2920). 77% of the words of his text stand without brackets. Our own key on our own transcription gives 51% letter for letter. State kept: his record covers another part of the document, or cuts it differently.

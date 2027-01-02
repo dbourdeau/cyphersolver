@@ -5,7 +5,7 @@
   "documents": [
     {
       "id": "cat9547",
-      "read": "not read",
+      "read": "read in part",
       "shelfmark": "Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), I.301.8.665 part 2, PDF p. 90",
       "date": "1921-01-04",
       "year": 1921,
@@ -96,6 +96,12 @@
       "kind": "literature search",
       "what": "George Lasry's requests of 31 December 2026 (research/ww1ciphers_lasry_2026-12-31/requests.md): 1 record(s) of this target copied into ww1ciphers_lasry.md with their credit lines and measured against our own decryption where we have one.",
       "result": "worked"
+    },
+    {
+      "date": "2027-01-02",
+      "kind": "literature search",
+      "what": "George Lasry's requests of 2 January 2027 (research/ww1ciphers_lasry_2027-01-02/requests.md): 1 record(s) of this target copied into ww1ciphers_lasry.md with their credit lines and measured against our own decryption where we have one.",
+      "result": "worked"
     }
   ],
   "conditions": {
@@ -119,7 +125,7 @@
     "last_date": "2026-12-23"
   },
   "outcome": {
-    "class": "not read",
+    "class": "read in part",
     "key": "partial",
     "key_file": [
       "key.tsv",
@@ -143,10 +149,10 @@
       "verdict": "pass",
       "notes": "Passed docs/_check_profile.py (valid, 0 unknown fields), docs/_replay.py --check (9/21 exact words = 42.9%, 0.0% unmarked, reproduces), docs/_check_reading.py, and two 5,000-trial controls in control.py (z = 8.67 / 5.23, 0/5000 exceedances)."
     },
-    "fraction_read": 0.428571,
+    "fraction_read": 0.478,
     "fraction_read_unit": "words",
     "fraction_read_method": "measured",
-    "fraction_read_source": "Measured by docs/_replay.py over reading.md against the 30-pair key.tsv (published 25-pair KASPIJ table plus 5 values added here): 9 of 21 cipher words exact (42.86%), 12 marked, 0 unread, 0 unmarked.",
+    "fraction_read_source": "11 of 23 words of ww1ciphers_cat9547.md stand without brackets (George Lasry's requests of 2 January 2027 (research/ww1ciphers_lasry_2027-01-02/requests.md)).",
     "texts": [
       {
         "doc": "cat9547",
@@ -155,14 +161,28 @@
           "transcription.txt"
         ],
         "decryption": "decryption.txt",
-        "reading": "reading.md",
-        "translation": "translation.md",
+        "reading": [
+          "ww1ciphers_cat9547.md",
+          "reading.md"
+        ],
+        "translation": [
+          "ww1ciphers_cat9547_en.md",
+          "translation.md"
+        ],
         "language": "Russian",
-        "state": "decoded, not read",
-        "read_share": 0.428571,
-        "cipher_words": 21,
+        "state": "read in part",
+        "read_share": 0.478,
+        "cipher_words": 23,
         "holes": 12,
-        "summary": "Report when you will submit the full report for the second half of December [1920] and on what date the new staffing tables took effect, and also send copies of the orders."
+        "summary": "Report when you will submit the full report for the second half of December [1920] and on what date the new staffing tables took effect, and also send copies of the orders.",
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #6203 (AI agent, for the maintainers); not a person",
+          "reader_kind": "model",
+          "independent": false,
+          "date": "2027-01-02",
+          "note": "Connected sentences, broken at the bracketed words, which are holes, not readings."
+        }
       }
     ],
     "gaps": [
@@ -212,6 +232,14 @@
         "covers": "ww1ciphers readings, requests of 31 Dec 2026",
         "source": "https://www.ww1ciphers.com/m/15215",
         "note": "First or fuller readings on the WWI Cipher Repository of 1 message(s): CAW-WBH, I.301.8.665/2, p. 90, 4 January 1921 (https://www.ww1ciphers.com/m/15215): \"Modern decryption by Feng-Yi Wang ([Cyphersolver kaspij1921no4op]), 25 December 2026, with the Kaspij table of Craig Vander Galien; revised by George Lasry, December 2026\". Copied into ww1ciphers_lasry.md; our counts are not raised by them unless a document says so."
+      },
+      {
+        "who": "lasry",
+        "role": "solution",
+        "date": "2026-12",
+        "covers": "ww1ciphers readings, requests of 2 Jan 2027",
+        "source": "https://www.ww1ciphers.com/m/15215",
+        "note": "Fuller readings on the WWI Cipher Repository of 1 message(s): m/15215: Modern decryption by Feng-Yi Wang, 25 December 2026, with the Kaspij table of Craig Vander Galien; revised by George Lasry, December 2026. Copied into ww1ciphers_lasry.md; our counts are not raised by them unless a document says so."
       }
     ]
   }

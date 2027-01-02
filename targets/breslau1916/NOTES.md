@@ -94,3 +94,11 @@ His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with thei
 - [Station OX to Station UX, 4 April 1916](https://www.ww1ciphers.com/m/8161) (his count: 10 of 15). George Lasry identifies the four-letter groups as the naval FVB (Funkspruchverkehrsbuch) under a letter substitution. We hold no copy of the FVB or of the substitution, so his groups cannot be replayed here; the identification is credited and the state is kept.
 - [Station DÄ to Station OL, 4 April 1916](https://www.ww1ciphers.com/m/8164) (his count: 7 of 8 (deciphered)). George Lasry identifies the four-letter groups as the naval FVB (Funkspruchverkehrsbuch) under a letter substitution. We hold no copy of the FVB or of the substitution, so his groups cannot be replayed here; the identification is credited and the state is kept.
 - [Station DÄ to Station OL, 4 April 1916](https://www.ww1ciphers.com/m/8165) (his count: 7 of 12). George Lasry identifies the four-letter groups as the naval FVB (Funkspruchverkehrsbuch) under a letter substitution. We hold no copy of the FVB or of the substitution, so his groups cannot be replayed here; the identification is credited and the state is kept.
+
+## Readings on ww1ciphers.com, from George Lasry's requests of 2 January 2027
+
+His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2027-01-02/measure27.py`.
+
+- [Station OX to Station UX, 4 April 1916](https://www.ww1ciphers.com/m/8161). 100% of the words of his text stand without brackets. Not measured against our own text: there is none of this message, or it does not align. State kept.
+- [Station DÄ to Station OL, 4 April 1916](https://www.ww1ciphers.com/m/8164). 100% of the words of his text stand without brackets. Not measured against our own text: there is none of this message, or it does not align. State kept.
+- [Station DÄ to Station OL, 4 April 1916](https://www.ww1ciphers.com/m/8165). 100% of the words of his text stand without brackets. Not measured against our own text: there is none of this message, or it does not align. State kept.

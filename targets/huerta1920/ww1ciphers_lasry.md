@@ -390,3 +390,23 @@ Roberto Pesqueira tells me the following: “I beg you to tell Gen. Obregón tha
 
 1. The numbers give “lonmigo”, “asunzo”, “zos”, “pntroleros”, “dr”, “rnpresentantes”, “compagias”, “qsnen”, “costumbrn”, “ro” after “nanansz”, “agentn”, “figancinro”. The number 72 gives n where e is wanted in most of these words.
 2. The telegram names the key “Clave de la Huerta”.
+
+<!-- requests of 2027-01-02 -->
+
+# From his requests of 2 January 2027
+
+Copied from George Lasry's requests of 2 January 2027 (research/ww1ciphers_lasry_2027-01-02/requests.md). Each record below is as ww1ciphers.com publishes it; the
+reading is by the person named in its credit line, and the page there is the authority. Counts are his.
+
+## /m/4476: Salvador Alvarado, Hermosillo, to Álvaro Obregón, Mexico City, 19 May 1920
+
+- Record: https://www.ww1ciphers.com/m/4476
+- Date: 19 May 1920
+- From → to: Salvador Alvarado, Hermosillo; forwarding a message from Roberto Pesqueira → A. Obregón, received at México, D.F
+- Archive reference: FAPECFT, Archivo Fernando Torreblanca, Fondo Álvaro Obregón, inventory 2046 (UNM item 2522, PDF pp. 1–2) ([archive image](https://econtent.unm.edu/digital/api/collection/fapecft/id/2522/download#page=1))
+- Key: Ciphers of the Mexican generals: four alphabets of numbers, key letters T G U Z
+- Credit: Contemporary Spanish clear text filed with the telegram (UNM 2522 p. 3); modern decryption by George Lasry, December 2026, with the table T G U Z found on this telegram by Brice Dudout, December 2026.
+- State there: deciphered
+- Groups (cipher = reading): [p.=[p. 1]=1] 18.=k 29.=i 72.=n 27.=g 28.=h 08.=a 48.=b 32.=l 22.=o 70.=l 35.=o 72.=n 20.=m 29.=i 65.=g 35.=o 7?=7 65.=g 25.=r 08.=a 32.=l 70.=l 72.=n 26.=s 77.=s 22.=o 09.=b 38.=r 12.=e 80.=a 98.=s 02.=u 34.=n 07.=z 73.=o 76.=r 20.=m 23.=p 47.=a 72.=n 39.=s 07.=z 22.=o 77.=s 23.=p 72.=n 40.=t 25.=r 22.=o 70.=l 51.=e 97.=r 22.=o 26=s 20.=m 02.=u 06.=y 33.=m 35.=o 72.=n 42.=v 51.=e 52.=f 76.=r 63.=e 93.=n 01.=t 84.=e 11.=d 76.=r 65.=g 80.=a 47.=a 25.=r 72.=n 36.=p 25.=r 84.=e 26.=s 12.=e 93.=n 01.=t 80.=a 93.=n 40.=t 84.=e 26=s [p.=[p. 2]=2] 10.=c 35.=o 20.=m 23.=p 08.=a 27.=g 67.=i 47.=a 26=s 36.=p 47.=a 74.=p 22=o 39.=s 75.=q 80.=a 19.=l 08.=a 24.=q 26.=s 72.=n 51.=e 34.=n 93.=n 02.=u 12.=e 03.=v 47.=a 06.=y 73.=o 25.=r 18=k 50=d 12.=e 10.=c 22.=o 26.=s 40.=t 02.=u 20.=m 48.=b 25.=r 72.=n 47=a 34.=n 47.=a 72.=n 26.=s 07.=z 38.=r 22.=o 08.=a 27.=g 51.=e 34.=n 40.=t 72.=n 13.=f 29.=i 27.=g 47.=a 72.=n 49.=c 29.=i 72.=n 25.=r 22=o 19.=l 51.=e 38.=r 12.=e 20.=m 27.=g 07.=z 67.=i 38.=r 72.=n 77.=s 67.=i 82.=c 15.=h 22.=o 26.=s 73.=o 73.=o 27.=g 77.=s 94.=o 39.=s 23.=p 35.=o 38.=r 73.=o 51.=e 25.=r 38.=r 27.=g 70.=l 59.=a 25.=r 76.=r 67.=i 19"=l
+- Reading: Roberto Pesqueira me dice lo siguiente: “Ruégole comunicar Gral. Obregón que **King habló (c)onmigo**. 7 **Gral. lns sobre asun(t)o rmpansz(o)s p(e)troleros**, que es **muy monve frente d(e) rgaa (re)presentantes** Sr. **compa(ñ)ías**, que los **paposqalaqs (e)n Nueva York**, como **de costumbr(e) nanansz r(o) agent(e) fi(n)anci(e)ro**, y que después **leremgzirnsichosoogsosporoerrglarril**.” Salúdolo. Clave de la Huerta. Salvador Alvarado
+- Translation: Roberto Pesqueira tells me the following: “I beg you to tell Gen. Obregón that **King spoke with me**. 7 **Gen. (“lns”) on the (“rmpansz”) oil question**, which is **very (“monve”) before (“rgaa”) representatives** Mr. **companies**, that the (“paposqalaqs”) **in New York**, as **usual (“nanansz”) financial agent**, and that afterwards (“leremgzirnsichosoogsosporoerrglarril”).” Greetings. Key of De la Huerta. Salvador Alvarado

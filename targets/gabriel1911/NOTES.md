@@ -54,3 +54,9 @@ An AI agent compared every coded letter with the CEHM image: 74 letters, no diff
 ## Credit
 
 Oakly Herrington (directed the work; decoded by Claude): key, reading and translation, issue #5200. Daniel Jalkut: transcription (PR #831). Counts and comparison with the image: the review (AI agent).
+
+## Readings on ww1ciphers.com, from George Lasry's requests of 2 January 2027
+
+His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2027-01-02/measure27.py`.
+
+- [Gabriel, San Antonio, to Federico González Garza, El Paso, 27 April 1911](https://www.ww1ciphers.com/m/3349). 88% of the words of his text stand without brackets. Our own key on our own transcription gives 24% letter for letter. State kept.

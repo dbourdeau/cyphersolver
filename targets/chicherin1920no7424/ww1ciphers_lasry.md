@@ -89,3 +89,23 @@ Reading:
 Translation:
 
 > Broido, the son of our staff member, […] is absent and in […] in Germany […] month […] leave. Stop. […] that Broido has probably stayed on to continue his studies at military courses. Stop. […] please report […] his […] flight. Stop. Yakubovich.
+
+<!-- requests of 2027-01-02 -->
+
+# From his requests of 2 January 2027
+
+Copied from George Lasry's requests of 2 January 2027 (research/ww1ciphers_lasry_2027-01-02/requests.md). Each record below is as ww1ciphers.com publishes it; the
+reading is by the person named in its credit line, and the page there is the authority. Counts are his.
+
+## /m/15629: Georgy Chicherin, Moscow, to Viktor Kopp, Berlin, 31 October 1920
+
+- Record: https://www.ww1ciphers.com/m/15629
+- Date: 31 October 1920
+- From → to: Georgy Chicherin, Moscow → Viktor Kopp, Berlin
+- Archive reference: Warsaw, CAW-WBH, I.301.8.660, part 6, PDF p. 14, Moscow dispatch 7296 ([archive image](https://web.archive.org/web/20200704131729id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_6.pdf#page=14))
+- Key: Columnar transposition of Russian in Latin letters (SALAMBO), key 02: 24 columns, 226 letters (24 × 9 + 10), read-out order 7 11 0 9 17 5 13 2 4 16 6 22 23 19 10 12 18 1 3 15 8 14 21 20
+- Credit: Modern decryption by Bryce Adams, December 2026; revised reading by George Lasry, December 2026.
+- State there: partial
+- Groups (cipher = reading): soir?oa=? tai...=? [...]=? d??i=? ...=? truoo=? nstdp=? nstdp=? eegnn=? kvo?p=? enair=? serkt=? ijvat=? ekiku=? marah=? ibgpe=? ptrnb=? soats=? aoiao=? vutwh=? ier?h=? daikd=? nsako=? oahbo=? hioni=? ehtai=? chayp=? k...=? thinvs=? xd?cv=? bis?n=? shte=? oavam=? exchu=? eagt?=? peogs=? hvaas=? truch=? svoca=? oobra=? icoju=? ectdn=? trlkt=?
+- Reading: Бройдо, с[ы]н [н]а[ш]его сотрудника, […] [от]сутствует и в […] в Германии […] меся[ца] […] отпуск. Тчк. […] что Бройдо, [на]верно, ос[т]а[л]ся [дл]я продолжен[ия] [з]анят[и]й [на в]оен[н]ых курс[ах]. Тчк. […] [пр]ошу сообщите […] его […] бегство. Тчк. [Я]кубович
+- Translation: Broido, the son of our staff member, […] is absent and in […] in Germany […] month […] leave. Stop. […] that Broido has probably stayed on to continue his studies at military courses. Stop. […] please report […] his […] flight. Stop. Yakubovich

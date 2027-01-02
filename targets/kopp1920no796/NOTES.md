@@ -60,3 +60,9 @@ His reading of 6720 (m/15164) was checked word by word against our key output. H
   restorations as our bracketed words. One word is rejected: не, where the key gives ей exactly.
 - **Counts.** 19/83 → 20/84 exact words (0.229 → 0.238). The state stays "decoded, not read" and the class "not read".
 - **Files.** [lasry_verification.tsv](lasry_verification.tsv) and [lasry_verification.md](lasry_verification.md).
+
+## Readings on ww1ciphers.com, from George Lasry's requests of 2 January 2027
+
+His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2027-01-02/measure27.py`.
+
+- [Viktor Kopp to Georgy Chicherin, 20 December 1920](https://www.ww1ciphers.com/m/15164). 78% of the words of his text stand without brackets. Our own key on our own transcription gives 24% letter for letter. State kept.

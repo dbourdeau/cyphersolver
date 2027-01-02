@@ -656,11 +656,31 @@
    "what": "The maintainers identified the printed book and the page rule; Claude looked up the 49 open page-rows on Google Books and checked the rule on 76 groups with known entries.",
    "result": "worked"
   },
-  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 3 texts now read; class read in part -> read. No word was read or counted again.", "result": "worked"},
-  {"date": "2027-01-02", "kind": "verification", "what": "Issue #6071 (diogovalada), an independent reading with the same book and shifts: five corrections, each confirmed on the scans m0008, m0009, m0010, m0022 and m0042. 303 -> 305 groups; telegram 16 whole.", "result": "worked"}
+  {
+   "date": "2027-01-01",
+   "kind": "verification",
+   "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 3 texts now read; class read in part -> read. No word was read or counted again.",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-02",
+   "kind": "verification",
+   "what": "Issue #6071 (diogovalada), an independent reading with the same book and shifts: five corrections, each confirmed on the scans m0008, m0009, m0010, m0022 and m0042. 303 -> 305 groups; telegram 16 whole.",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-02",
+   "kind": "verification",
+   "what": "Credits corrected at George Lasry's request of 2 January 2027 (R0007, R0008, R0009, R0010): George Lasry is credited with the modern decryption of doc04, doc05, doc06 and doc16 in December 2026, before William L. L. Williams V read further groups of them from the printed code book.",
+   "result": "worked"
+  }
  ],
  "outcome": {
-  "validation": {"date": "2026-12-31", "verdict": "not applicable", "notes": "a printed code book read at page and row; the letter n-gram test does not apply to code groups"},
+  "validation": {
+   "date": "2026-12-31",
+   "verdict": "not applicable",
+   "notes": "a printed code book read at page and row; the letter n-gram test does not apply to code groups"
+  },
   "class": "read",
   "key": "recovered",
   "method": "read from existing decipherment",
@@ -694,6 +714,14 @@
     "date": "2027-01-02",
     "source": "https://github.com/dbourdeau/cyphersolver/issues/6071",
     "note": "independent reading of the seven telegrams with groups that no clerk deciphered; corrected the Minister of Finance, Catanho, Fevereiro and the date of telegram 3; read Reid and chantage"
+   },
+   {
+    "who": "lasry",
+    "role": "solution",
+    "date": "2026-12",
+    "covers": "doc04, doc05, doc06, doc16",
+    "source": "https://www.ww1ciphers.com/m/504",
+    "note": "Modern decryption of four telegrams on The WWI Cipher Repository; the remaining groups read from the printed code book by William L. L. Williams V."
    }
   ],
   "key_file": "codebook.tsv",
@@ -722,7 +750,14 @@
   ],
   "texts": [
    {
-    "doc": "doc02", "reading_review": {"grade": "A", "by": "PR review of #5569 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-31", "note": "Read whole: coherent Portuguese; clerk's words and five groups from the printed book. 21 of 21 cipher groups read, 0 holes. Scan not compared."},
+    "doc": "doc02",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5569 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-31",
+     "note": "Read whole: coherent Portuguese; clerk's words and five groups from the printed book. 21 of 21 cipher groups read, 0 holes. Scan not compared."
+    },
     "label": "Telegram 2 (m0006-m0007), 15 FEV 1905, to Exmo Ministro Justiça",
     "transcription": "transcription.txt",
     "decryption": "decryption.txt",
@@ -736,7 +771,14 @@
     "summary": "Deputy Pereira asks that the clerk of Ponta do Sol under prosecution not be moved: they want the post for a friend who has done them great services."
    },
    {
-    "doc": "doc03", "reading_review": {"grade": "A", "by": "PR review of #5569 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-31", "note": "Read whole: coherent Portuguese; clerk's words and three groups from the printed book. 14 of 14 cipher groups read, 0 holes. Scan not compared."},
+    "doc": "doc03",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5569 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-31",
+     "note": "Read whole: coherent Portuguese; clerk's words and three groups from the printed book. 14 of 14 cipher groups read, 0 holes. Scan not compared."
+    },
     "label": "Telegram 3 (m0008-m0010), 15 FEV 1905, to Exmo Presidente do Conselho",
     "transcription": "transcription.txt",
     "decryption": "decryption.txt",
@@ -750,7 +792,14 @@
     "summary": "The Governor asks the Prime Minister to press the Minister of Finance to grant the Encarnação convent to the Bishop for the seminary."
    },
    {
-    "doc": "doc04", "reading_review": {"grade": "A", "by": "PR review of #5569 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-31", "note": "Read whole: coherent Portuguese; all from the printed book, same matter as telegram 5. 14 of 15 cipher groups read, 1 hole. Scan not compared."},
+    "doc": "doc04",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5569 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-31",
+     "note": "Read whole: coherent Portuguese; all from the printed book, same matter as telegram 5. 14 of 15 cipher groups read, 1 hole. Scan not compared."
+    },
     "label": "Telegram 4 (m0011), 2 MAR 1905, to Exmo Ministro Reino",
     "transcription": "transcription.txt",
     "decryption": "decryption.txt",
@@ -765,7 +814,14 @@
     "floor_used": true
    },
    {
-    "doc": "doc05", "reading_review": {"grade": "A", "by": "PR review of #5569 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-31", "note": "Read whole: coherent Portuguese; all from the printed book. 16 of 16 cipher groups read, 0 holes. Scan not compared."},
+    "doc": "doc05",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5569 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-31",
+     "note": "Read whole: coherent Portuguese; all from the printed book. 16 of 16 cipher groups read, 0 holes. Scan not compared."
+    },
     "label": "Telegram 5 (m0012-m0014), 2 MAR 1905, to Exmo Presidente Conselho",
     "transcription": "transcription.txt",
     "decryption": "decryption.txt",
@@ -779,7 +835,14 @@
     "summary": "The same request to the Prime Minister: the dismissal of the secretary of the emigration police, to keep the promise made to the whole district."
    },
    {
-    "doc": "doc06", "reading_review": {"grade": "B", "by": "PR review of #5569 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-31", "note": "Read whole: coherent Portuguese; all from the printed book; the name of one party is open. 20 of 24 cipher groups read, 4 holes. Scan not compared."},
+    "doc": "doc06",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #5569 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-31",
+     "note": "Read whole: coherent Portuguese; all from the printed book; the name of one party is open. 20 of 24 cipher groups read, 4 holes. Scan not compared."
+    },
     "label": "Telegram 6 (m0015-m0019), 12 MAR 1905, to Exmo Ministro da Fazenda",
     "transcription": "transcription.txt",
     "decryption": "decryption.txt",
@@ -793,7 +856,14 @@
     "summary": "Politicians press him to register a sugar factory (Ribeiro Secco) under the 1895 decree; he thinks it illegal, the customs director agrees; someone tried to extort Hinton, owner of the great sugar factory, of 1,500,000 réis."
    },
    {
-    "doc": "doc07", "reading_review": {"grade": "A", "by": "PR review of #5569 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-31", "note": "Read whole: coherent Portuguese; clerk's words. 14 of 14 cipher groups read, 0 holes. Scan not compared."},
+    "doc": "doc07",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5569 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-31",
+     "note": "Read whole: coherent Portuguese; clerk's words. 14 of 14 cipher groups read, 0 holes. Scan not compared."
+    },
     "label": "Telegram 7 (m0020-m0021), 31 MAR 1905, to Exmo Presidente do Conselho de Ministros",
     "transcription": "transcription.txt",
     "decryption": "decryption.txt",
@@ -807,7 +877,14 @@
     "summary": "Pereira's election annulled; the Governor asks for instructions on the candidate for the by-election."
    },
    {
-    "doc": "doc08", "reading_review": {"grade": "A", "by": "PR review of #5569 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-31", "note": "Read whole: coherent Portuguese; clerk's words. 11 of 11 cipher groups read, 0 holes. Scan not compared."},
+    "doc": "doc08",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5569 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-31",
+     "note": "Read whole: coherent Portuguese; clerk's words. 11 of 11 cipher groups read, 0 holes. Scan not compared."
+    },
     "label": "Telegram 8 (m0022), 6 ABR 1905, to Exmo Presidente do Conselho",
     "transcription": "transcription.txt",
     "decryption": "decryption.txt",
@@ -821,7 +898,14 @@
     "summary": "By-election set for 7 May; Pereira cannot stand before 1 June."
    },
    {
-    "doc": "doc09", "reading_review": {"grade": "A", "by": "PR review of #5569 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-31", "note": "Read whole: coherent Portuguese; both from the printed book, the rest is clear text. 2 of 2 cipher groups read, 0 holes. Scan not compared."},
+    "doc": "doc09",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5569 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-31",
+     "note": "Read whole: coherent Portuguese; both from the printed book, the rest is clear text. 2 of 2 cipher groups read, 0 holes. Scan not compared."
+    },
     "label": "Telegram 9 (m0023), 7 ABR 1905, to Exmo Ministro das Obras Publicas",
     "transcription": "transcription.txt",
     "decryption": "decryption.txt",
@@ -835,7 +919,14 @@
     "summary": "Asks the Minister of Public Works to authorise a payment."
    },
    {
-    "doc": "doc10", "reading_review": {"grade": "A", "by": "PR review of #5569 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-31", "note": "Read whole: coherent Portuguese; clerk's words; part of a name is open. 12 of 13 cipher groups read, 1 hole. Scan not compared."},
+    "doc": "doc10",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5569 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-31",
+     "note": "Read whole: coherent Portuguese; clerk's words; part of a name is open. 12 of 13 cipher groups read, 1 hole. Scan not compared."
+    },
     "label": "Telegram 10 (m0024-m0025), 14 ABR 1905, to Exmo Ministro do Reino",
     "transcription": "transcription.txt",
     "decryption": "decryption.txt",
@@ -850,7 +941,14 @@
     "floor_used": true
    },
    {
-    "doc": "doc11", "reading_review": {"grade": "A", "by": "PR review of #5569 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-31", "note": "Read whole: coherent Portuguese; clerk's words. 25 of 27 cipher groups read, 2 holes. Scan not compared."},
+    "doc": "doc11",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5569 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-31",
+     "note": "Read whole: coherent Portuguese; clerk's words. 25 of 27 cipher groups read, 2 holes. Scan not compared."
+    },
     "label": "Telegram 11 (m0026-m0028), 28 ABR 1905, to Exmo Presidente do Conselho",
     "transcription": "transcription.txt",
     "decryption": "decryption.txt",
@@ -865,7 +963,14 @@
     "floor_used": true
    },
    {
-    "doc": "doc12", "reading_review": {"grade": "A", "by": "PR review of #5569 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-31", "note": "Read whole: coherent Portuguese; clerk's words. 44 of 46 cipher groups read, 2 holes. Scan not compared."},
+    "doc": "doc12",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5569 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-31",
+     "note": "Read whole: coherent Portuguese; clerk's words. 44 of 46 cipher groups read, 2 holes. Scan not compared."
+    },
     "label": "Telegram 12 (m0029-m0033), 30 ABR 1905, to Exmo Presidente do Conselho",
     "transcription": "transcription.txt",
     "decryption": "decryption.txt",
@@ -879,7 +984,14 @@
     "summary": "His subordinates want him out before the elections so that Pereira can be governor; he will leave with his family."
    },
    {
-    "doc": "doc13", "reading_review": {"grade": "A", "by": "PR review of #5569 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-31", "note": "Read whole: coherent Portuguese; clerk's words. 38 of 38 cipher groups read, 0 holes. Scan not compared."},
+    "doc": "doc13",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5569 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-31",
+     "note": "Read whole: coherent Portuguese; clerk's words. 38 of 38 cipher groups read, 0 holes. Scan not compared."
+    },
     "label": "Telegram 13 (m0034-m0037), 3 MAI 1905, to Exmo Presidente do Conselho",
     "transcription": "transcription.txt",
     "decryption": "decryption.txt",
@@ -893,7 +1005,14 @@
     "summary": "He cannot leave his family exposed to insult by handing over to the deputy; asks leave to hand over to the military commander."
    },
    {
-    "doc": "doc15", "reading_review": {"grade": "B", "by": "PR review of #5569 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-31", "note": "Read whole: coherent Portuguese; clerk's words; part of a name is open. 24 of 26 cipher groups read, 2 holes. Scan not compared."},
+    "doc": "doc15",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #5569 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-31",
+     "note": "Read whole: coherent Portuguese; clerk's words; part of a name is open. 24 of 26 cipher groups read, 2 holes. Scan not compared."
+    },
     "label": "Telegram 15 (m0039-m0041), 24 FEV 1906, to Ex Snr Presidente do Concelho",
     "transcription": "transcription.txt",
     "decryption": "decryption.txt",
@@ -907,7 +1026,14 @@
     "summary": "Asks for Caetano Barbeito's appointment as court accountant, and an extension of the tax deadline because of the wine crisis."
    },
    {
-    "doc": "doc16", "reading_review": {"grade": "A", "by": "PR review of #6071 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2027-01-02", "note": "Read whole: coherent Portuguese; one whole sentence, all from the printed book. 9 of 9 cipher groups read, 0 holes. Scan m0042 compared."},
+    "doc": "doc16",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #6071 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2027-01-02",
+     "note": "Read whole: coherent Portuguese; one whole sentence, all from the printed book. 9 of 9 cipher groups read, 0 holes. Scan m0042 compared."
+    },
     "label": "Telegram 16 (m0042), 28 FEV 1906, to Exmo Ministro dos Estrangeiros",
     "transcription": "transcription.txt",
     "decryption": "decryption.txt",
@@ -921,7 +1047,14 @@
     "summary": "To the Foreign Minister: Pereira spoke to Reid; the answer is due the day after tomorrow and probably unfavourable."
    },
    {
-    "doc": "doc17", "reading_review": {"grade": "A", "by": "PR review of #5569 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-31", "note": "Read whole: coherent Portuguese; clerk's words and one group from the printed book. 21 of 21 cipher groups read, 0 holes. Scan not compared."},
+    "doc": "doc17",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5569 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-31",
+     "note": "Read whole: coherent Portuguese; clerk's words and one group from the printed book. 21 of 21 cipher groups read, 0 holes. Scan not compared."
+    },
     "label": "Telegram 17 (m0043-m0046), 2 MAR 1906, to Lapa [Presidente do Conselho]",
     "transcription": "transcription.txt",
     "decryption": "decryption.txt",
@@ -935,7 +1068,14 @@
     "summary": "Hinton asks for more Bank of Portugal credit to pay the cane growers in cash."
    },
    {
-    "doc": "doc19", "reading_review": {"grade": "A", "by": "PR review of #5569 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-31", "note": "Read whole: coherent Portuguese; clerk's words and one group from the printed book. 20 of 20 cipher groups read, 0 holes. Scan not compared."},
+    "doc": "doc19",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5569 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-31",
+     "note": "Read whole: coherent Portuguese; clerk's words and one group from the printed book. 20 of 20 cipher groups read, 0 holes. Scan not compared."
+    },
     "label": "Telegram 19 (m0048-m0049), [1906], to [Ministro do Reino]",
     "transcription": "transcription.txt",
     "decryption": "decryption.txt",

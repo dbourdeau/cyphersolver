@@ -191,7 +191,7 @@
     },
     {
       "id": "8530-14",
-      "read": "not read",
+      "read": "read in part",
       "shelfmark": "CAW-WBH, Division II NDWP, I.301.8.665/1 p. 118, station 14 receipt 966, Catalogue 8530 · no. 139 · station 14 · 13 December [1920]",
       "date": "13 December [1920]",
       "year": 1920,
@@ -315,7 +315,7 @@
     },
     {
       "id": "9546",
-      "read": "read in part",
+      "read": "read",
       "shelfmark": "CAW-WBH, Division II NDWP, I.301.8.665/2, PDF 88, f. 227, Catalogue 9546 · radio 140, station 14",
       "date": "13 December [1920], 20.00",
       "year": 1920,
@@ -377,7 +377,7 @@
     },
     {
       "id": "9562",
-      "read": "not read",
+      "read": "read in part",
       "shelfmark": "CAW-WBH, Division II NDWP, I.301.8.665/1, PDF 107, f. 106, Catalogue 9562 · radio 137 · Third Army 951, L.dz. 1549",
       "date": "10 December [1920], reception at 21.05",
       "year": 1920,
@@ -896,6 +896,12 @@
       "kind": "literature search",
       "what": "George Lasry's requests of 31 December 2026 (research/ww1ciphers_lasry_2026-12-31/requests.md): 5 record(s) of this target copied into ww1ciphers_lasry.md with their credit lines and measured against our own decryption where we have one.",
       "result": "worked"
+    },
+    {
+      "date": "2027-01-02",
+      "kind": "literature search",
+      "what": "George Lasry's requests of 2 January 2027 (research/ww1ciphers_lasry_2027-01-02/requests.md): 6 record(s) of this target copied into ww1ciphers_lasry.md with their credit lines and measured against our own decryption where we have one.",
+      "result": "worked"
     }
   ],
   "outcome": {
@@ -994,6 +1000,14 @@
         "covers": "ww1ciphers readings, requests of 31 Dec 2026",
         "source": "https://www.ww1ciphers.com/m/15221",
         "note": "First or fuller readings on the WWI Cipher Repository of 5 message(s): CAW-WBH, I.301.8.665/3, p. 29, 3 December 1920 (https://www.ww1ciphers.com/m/15221): \"Modern decryption by Craig Vander Galien ([Cyphersolver kaspij1920]), 13 December 2026; completed by George Lasry, December 2026\"; CAW-WBH, I.301.8.665/1, p. 107, 10 December 1920 (https://www.ww1ciphers.com/m/15686): \"Modern decryption by George Lasry, December 2026\"; CAW-WBH, I.301.8.665/2, p. 111, 19 December 1920 (https://www.ww1ciphers.com/m/15217): \"Modern decryption by Craig Vander Galien ([Cyphersolver kaspij1920]), 13 December 2026; completed by George Lasry, December 2026\"; CAW-WBH, I.301.8.665/1, p. 128, 28 December 1920 (https://www.ww1ciphers.com/m/15212): \"Modern decryption by Craig Vander Galien ([Cyphersolver kaspij1920]), 13 December 2026; completed by George Lasry, December 2026\"; CAW-WBH, I.301.8.665/4, p. 35, 14 January 1921 (https://www.ww1ciphers.com/m/15229): \"Modern decryption by Craig Vander Galien ([Cyphersolver kaspij1920]), 13 December 2026; completed by George Lasry, December 2026\". Copied into ww1ciphers_lasry.md; our counts are not raised by them unless a document says so."
+      },
+      {
+        "who": "lasry",
+        "role": "solution",
+        "date": "2026-12",
+        "covers": "ww1ciphers readings, requests of 2 Jan 2027",
+        "source": "https://www.ww1ciphers.com/m/15211",
+        "note": "Fuller readings on the WWI Cipher Repository of 6 message(s): m/15211: Modern decryption by Craig Vander Galien, 13 December 2026; completed by George Lasry, December 2026; m/15212: Modern decryption by Craig Vander Galien, 13 December 2026; completed by George Lasry, December 2026; m/15229: Modern decryption by Craig Vander Galien, 13 December 2026; completed by George Lasry, December 2026; m/15411: Modern decryption by George Lasry, December 2026; m/15686: Modern decryption by George Lasry, December 2026; m/16443: Modern decryption by George Lasry, January 2027. Copied into ww1ciphers_lasry.md; our counts are not raised by them unless a document says so."
       }
     ],
     "fraction_read": 0.711111,
@@ -1101,17 +1115,31 @@
         "doc": "8530-14",
         "label": "Catalogue 8530 · no. 139 · station 14 · 13 December [1920]",
         "language": "ru",
-        "state": "decoded, not read",
+        "state": "read in part",
         "transcription": "8530-14.txt",
         "decryption": "8530-14-raw.tsv",
-        "reading": "8530-14-ru.md",
-        "translation": "8530-14-en.md",
+        "reading": [
+          "ww1ciphers_8530-14.md",
+          "8530-14-ru.md"
+        ],
+        "translation": [
+          "ww1ciphers_8530-14_en.md",
+          "8530-14-en.md"
+        ],
         "cipher_markup": "⟦⟧",
         "summary": "A radio station appears to ask where to apply for instructions. The place, offices and reporting arrangements require repairs. Two receptions of the same dispatch.",
         "note": "13/37 strict letter-only exact words (35.1%).",
-        "cipher_words": 37,
-        "holes": 24,
-        "read_share": 0.351351
+        "cipher_words": 35,
+        "holes": 16,
+        "read_share": 0.543,
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #6203 (AI agent, for the maintainers); not a person",
+          "reader_kind": "model",
+          "independent": false,
+          "date": "2027-01-02",
+          "note": "Connected sentences, broken at the bracketed words, which are holes, not readings."
+        }
       },
       {
         "doc": "8530-lwow",
@@ -1172,24 +1200,31 @@
         "doc": "9546",
         "reading_review": {
           "grade": "B",
-          "by": "PR review of #5373 (AI agent, for the maintainers); not a person",
+          "by": "PR review of #6203 (AI agent, for the maintainers); not a person",
           "reader_kind": "model",
-          "date": "2026-12-30",
-          "note": "The whole text was read: firm contact made with Sevastopol, copy to the naval radio staff. One clear sentence, 10 of 14 words exact; the figures are damaged or guessed."
+          "independent": false,
+          "date": "2027-01-02",
+          "note": "Connected sentences, broken at the bracketed words, which are holes, not readings."
         },
         "label": "Catalogue 9546 · radio 140, station 14 · 13 December [1920]",
         "language": "ru",
-        "state": "read in part",
+        "state": "read",
         "transcription": "9546.txt",
         "decryption": "9546-raw.tsv",
-        "reading": "9546-ru.md",
-        "translation": "9546-en.md",
+        "reading": [
+          "ww1ciphers_9546.md",
+          "9546-ru.md"
+        ],
+        "translation": [
+          "ww1ciphers_9546_en.md",
+          "9546-en.md"
+        ],
         "cipher_markup": "⟦⟧",
         "summary": "Copy to Glavradus staff reporting that on [13?] December firm communication was established with Sevastopol (No. [125]/op), signed in clear by Volynets and Yablonsky.",
         "note": "10/14 strict letter-only exact words (71.4%); 80/80 valid cipher pairs. Period-glossed [125] and header-corroborated [13?] remain holes in the strict letter-only count.",
-        "cipher_words": 14,
-        "holes": 4,
-        "read_share": 0.714286
+        "cipher_words": 11,
+        "holes": 2,
+        "read_share": 0.818
       },
       {
         "doc": "9546-lwow",
@@ -1211,17 +1246,31 @@
         "doc": "9562",
         "label": "Catalogue 9562 · radio 137 · 10 December [1920]",
         "language": "ru",
-        "state": "decoded, not read",
+        "state": "read in part",
         "transcription": "9562.txt",
         "decryption": "9562-raw.tsv",
-        "reading": "9562-ru.md",
-        "translation": "9562-en.md",
+        "reading": [
+          "ww1ciphers_9562.md",
+          "9562-ru.md"
+        ],
+        "translation": [
+          "ww1ciphers_9562_en.md",
+          "9562-en.md"
+        ],
         "cipher_markup": "⟦⟧",
         "summary": "Nizhny Novgorod report to Uprasvyaz stating that per the commission's findings repair is necessary (act no. 779 sent) and requesting urgent permission to carry out the repair (clear close nr 121/op, Volynets and Yablonsky).",
         "note": "10/24 strict letter-only exact words (41.7%); passes standalone validate_ru.py shuffled refit.",
-        "cipher_words": 24,
-        "holes": 14,
-        "read_share": 0.416667
+        "cipher_words": 25,
+        "holes": 12,
+        "read_share": 0.52,
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #6203 (AI agent, for the maintainers); not a person",
+          "reader_kind": "model",
+          "independent": false,
+          "date": "2027-01-02",
+          "note": "Connected sentences, broken at the bracketed words, which are holes, not readings."
+        }
       },
       {
         "doc": "9563",

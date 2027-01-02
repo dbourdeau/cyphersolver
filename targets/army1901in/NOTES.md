@@ -122,3 +122,9 @@ read in part (91, 91, 69), so the class stays read in part. The image has not be
 ## Files
 - `ct_<JACAR>.txt`: digit runs with the translation's kana (contributor's `data/telegrams1901.tsv`; `ct_C09122810200.txt` from commit 12d2730, added 1 Dec 2026)
 - `decode.py`, `decode_out.txt`, `control_out.txt`; `texts/<JACAR>_reading.md`, `_en.md`, `texts/key.md`
+
+## Readings on ww1ciphers.com, from George Lasry's requests of 2 January 2027
+
+His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2027-01-02/measure27.py`.
+
+- [Major-General Manabe, Hiroshima, to Major-General Tamura, Tokyo, 18 February 1901](https://www.ww1ciphers.com/m/3898). 100% of the words of his text stand without brackets. Not measured against our own text: there is none of this message, or it does not align. State kept.

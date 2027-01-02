@@ -93,3 +93,18 @@ is verified: 52903 *beschossen* in no. 572, confirmed by the file index ("Beschi
 one telegram only and are plausible. His 55963 *nach* (no. 565) would replace our *Motorboot* (probable); a value
 against our key is not counted here: a decision for the maintainer. Ours before / his claim / verified: 572 7/30/1,
 560 4/5/0, 565 7/14/0. No fraction_read is kept here and no text changes state.
+
+## Readings on ww1ciphers.com, from George Lasry's requests of 2 January 2027
+
+His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2027-01-02/measure27.py`.
+
+- [Naval attaché, Sofia, to Minensonderkommando Bulgarien, Drama, 25 May 1917](https://www.ww1ciphers.com/m/8078). 100% of the words of his text stand without brackets. Our own key on our own transcription gives 83% letter for letter. State kept: the key is proposed, not validated.
+- [Minensonderkommando Bulgarien to naval attaché, Sofia, 25 May 1917](https://www.ww1ciphers.com/m/8079). 100% of the words of his text stand without brackets. Our own key on our own transcription gives 93% letter for letter. State kept: the key is proposed, not validated.
+- [Minensonderkommando Bulgarien to naval attaché, Sofia, 18 May 1917](https://www.ww1ciphers.com/m/8085). 88% of the words of his text stand without brackets. Our own key on our own transcription gives 38% letter for letter. State kept: the key is proposed, not validated.
+- [Minensonderkommando Bulgarien to German General Staff officer, 2nd Bulgarian Army, 18 May 1917](https://www.ww1ciphers.com/m/8086). 100% of the words of his text stand without brackets. Our own key on our own transcription gives 100% letter for letter. State kept: the key is proposed, not validated.
+- [German General Staff officer, 2nd Bulgarian Army, to Minensonderkommando Bulgarien, Kavala, 14 May 1917](https://www.ww1ciphers.com/m/8087). 100% of the words of his text stand without brackets. Our own key on our own transcription gives 60% letter for letter. State kept: the key is proposed, not validated.
+- [Minensonderkommando Bulgarien to naval attaché, Sofia, 13 May 1917](https://www.ww1ciphers.com/m/8092). 100% of the words of his text stand without brackets. Our own key on our own transcription gives 86% letter for letter. State kept: the key is proposed, not validated.
+
+## Credit order (2 January 2027)
+
+At George Lasry's request (R0013 of `research/ww1ciphers_lasry_2027-01-02/requests.md`): Brice Dudout is credited with the solution of 23 December 2026 (proposed partial key of the code, most of five telegrams decoded, pull request #3384).

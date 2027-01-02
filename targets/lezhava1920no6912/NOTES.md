@@ -1,6 +1,6 @@
 # SALAMBO 6912 and Lezhava’s message 396
 
-**Provisional key recovery.** Two width-13 fits on the same surviving Warsaw intercept preserve Solomon, Lezhava and the inner number **396**. The 128-position trial supports a proposal involving reinforcement or replenishment and says that special support is being sent. The object projected as `KAS` remains open. The document is **decoded, not read**. [Normalized projection](decryption.txt) · [127-letter projection](evidence/literal-projection.txt) · [Tentative translation](translation.md)
+**Provisional key recovery.** Two width-13 fits on the same surviving Warsaw intercept preserve Solomon, Lezhava and the inner number **396**. The 128-position trial supports a proposal involving reinforcement or replenishment and says that special support is being sent. The object projected as `KAS` remains open. The document was **decoded, not read**; since 2 January 2027 it is **read in part**, with George Lasry's fuller text ([ww1ciphers_6910.md](ww1ciphers_6910.md)). [Normalized projection](decryption.txt) · [127-letter projection](evidence/literal-projection.txt) · [Tentative translation](translation.md)
 
 ## Witness
 
@@ -19,3 +19,9 @@ The width-13 order fitted to 128 positions is the width-13 order fitted to 127 l
 - **People and provenance.** Solomon’s role, the function of the internal number 396 and the identity of any original clear copy are unresolved. [Prior work](PRIOR_ART.md)
 
 Daniel Bourdeau’s catalogue review identified the exact original dispatch. The Polish radio staff preserved the ciphertext witness. Andrew Beling with AI agents contributes the 127-letter transcription, paired provisional orders and diagnostic interpretation. A projection-first Sol high reading froze the initial segmentation and translation before reviewing the image and comparing the original-layout fit. [Attribution](PRIOR_ART.md)
+
+## Readings on ww1ciphers.com, from George Lasry's requests of 2 January 2027
+
+His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2027-01-02/measure27.py`.
+
+- [Chicherin, Moscow, to Kopp, Berlin, 26 October 1920](https://www.ww1ciphers.com/m/2754). State raised from "decoded, not read" to "read in part": our own key gives 17 of the 20 words letter for letter ([ww1ciphers_6910.md](ww1ciphers_6910.md)), STOP and the spelled number included; the order is provisional and the words that say who is supported, and with what, are open, so it is not called read.

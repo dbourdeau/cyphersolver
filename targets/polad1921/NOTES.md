@@ -55,3 +55,9 @@ The contributor's search over widths and phrases was not run again. No person ha
 ## Provenance and licence
 
 Transcription, key and reading: Andrew Sabo, with Claude, issue #4302, CC BY 4.0. `decode.py` was written by the review.
+
+## Readings on ww1ciphers.com, from George Lasry's requests of 2 January 2027
+
+His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2027-01-02/measure27.py`.
+
+- ["Forker", Limerick, to "Polad", Dublin, December 1921](https://www.ww1ciphers.com/m/15282). 74% of the words of his text stand without brackets. Our own key on our own transcription gives 74% letter for letter. State kept: no higher state by our count.

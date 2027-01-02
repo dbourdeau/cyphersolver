@@ -70,3 +70,8 @@ Jakub Frąckiewicz with Gemini (Antigravity) performed an independent blind tran
   - Capital `V` (opening null) and capital `B` in groups 3, 4, 6, and 8 are clearly visible on the scan.
 - **Decoder check:** Independently re-ran `python decode_400.py`; reproduces `decryption_400.txt` (`·kigdlywiremeagyremarksyoumayha‹z›etomake·`) verbatim. Existing transcription, key, and reading files left unchanged.
 
+## Readings on ww1ciphers.com, from George Lasry's requests of 2 January 2027
+
+His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2027-01-02/measure27.py`.
+
+- [Sirdar to Herbert, 9 January 1909](https://www.ww1ciphers.com/m/4396). His record gives no running text to count. Not measured against our own text: there is none of this message, or it does not align. State kept.

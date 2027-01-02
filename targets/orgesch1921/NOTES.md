@@ -45,3 +45,9 @@ Columnar transposition, 17 columns, key sentence **DER MAI IST GEKOMMEN**. Equal
 ## Credit
 
 Vincent Johansson, with Google Gemini (issue #4774, MIT licence): transcription, texts, translation. This project: find of the messages and of the key in the file. No person has checked the reading. The scans are not licensed with this folder.
+
+## Readings on ww1ciphers.com, from George Lasry's requests of 2 January 2027
+
+His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2027-01-02/measure27.py`.
+
+- [Orgesch to Heidelberg, Chi: 105, 31 May 1921](https://www.ww1ciphers.com/m/15755). 41% of the words of his text stand without brackets. Our own key on our own transcription gives 41% letter for letter. State kept: no higher state by our count.

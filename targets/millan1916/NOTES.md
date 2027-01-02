@@ -99,3 +99,9 @@ Four figure readings on 5758 fols. 20–21 (`r6.16=15`, `r7.5=29`, `r8.2=41`, `r
 His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2026-12-31/measure.py`.
 
 - [Agustín Millán, Mexico City, to Álvaro Obregón, Ciudad Juárez, 8 May 1916](https://www.ww1ciphers.com/m/4525) (his count: 68 of 68 (deciphered)). 82% of his words stand without brackets; our key on our transcription gives 71% letter for letter. The folder has a stricter count of its own (a word on a rare, probable or corrected cell is a hole), which its replay holds the profile to. State kept (read in part) on 31 December 2026.
+
+## Readings on ww1ciphers.com, from George Lasry's requests of 2 January 2027
+
+His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2027-01-02/measure27.py`.
+
+- [Agustín Millán, Mexico City, to Álvaro Obregón, Ciudad Juárez, 8 May 1916](https://www.ww1ciphers.com/m/4525). 82% of the words of his text stand without brackets. Our own key on our own transcription gives 79% letter for letter. State kept: no higher state by our count.

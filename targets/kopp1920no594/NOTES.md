@@ -49,3 +49,10 @@ Counting rule as in kopp1920no745. 11182: 10 of 18 words as received (55.6%), 8 
 ## Credit
 
 Bryce Adams with Antigravity (Gemini): transcription, SALAMBO key 86, width 19, reading and translation (issue #4807, CC BY 4.0). Daniel Bourdeau: catalogue 11182 and 6632.
+
+## Readings on ww1ciphers.com, from George Lasry's requests of 2 January 2027
+
+His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2027-01-02/measure27.py`.
+
+- [Kopp, Berlin, to Chicherin, Moscow, 27 November 1920](https://www.ww1ciphers.com/m/2622). 56% of the words of his text stand without brackets. Our own key on our own transcription gives 44% letter for letter. State kept: no more sure words than ours.
+- [Viktor Kopp, Berlin, to Georgy Chicherin, Moscow, 8 December 1920](https://www.ww1ciphers.com/m/15623). 26% of the words of his text stand without brackets. Our own key on our own transcription gives 21% letter for letter. State kept.

@@ -97,3 +97,10 @@ He also reads catalogue 6998 (29 May 1920) with this book; that message is not i
 `texts/<entry>_reading.md`, `texts/<entry>_translation.md` (for the messages with a translation), `profile.json`, `WORKLOG.md`.
 
 Work done by an AI agent (Claude Code, Claude Opus 5.6) on behalf of chikchikchak, 28 and 31 December 2026. No person has checked the readings.
+
+## Readings on ww1ciphers.com, from George Lasry's requests of 2 January 2027
+
+His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2027-01-02/measure27.py`.
+
+- [Station 8 UG to Station 7 OV, 16 July 1920](https://www.ww1ciphers.com/m/3011). 93% of the words of his text stand without brackets. Our own key on our own transcription gives 87% letter for letter. State kept: his record covers another part of the document, or cuts it differently.
+- [CAW-WBH, I.301.8.666/1, p. 38, 24 May 1920](https://www.ww1ciphers.com/m/15413). 83% of the words of his text stand without brackets. Our own key on our own transcription gives 61% letter for letter. State kept: no higher state by our count.

@@ -149,3 +149,7 @@ counted at first, because his robots.txt asked AI agents not to use the site (`a
 harvest. On 31 Dec 2026 George Lasry gave written leave to retrieve his pages to compare readings and allowed the match:
 fetched again, 28355 = *1* stands in 18 other decrypted VB messages, 12 of them contemporary decryptions. It is counted
 (consistency): 5 of 8 groups (0.625). Our guess of an *ab-* word there was wrong.
+
+## Credit order (2 January 2027)
+
+At George Lasry's request (R0006 of `research/ww1ciphers_lasry_2027-01-02/requests.md`): Daniel Bourdeau is credited with the first solution of 13 December 2026 (key 720 and four groups); George Lasry read the other four groups.

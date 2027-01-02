@@ -129,17 +129,72 @@
    "what": "Reading review of 5663 by an AI agent for the maintainers: each reading and translation read as sentences and graded B (coherent, raw literal normalised); scans not opened.",
    "result": "worked"
   },
-  {"date": "2026-12-17", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 95 tokens, 16 types, es-modern order 4: reading -2.101 per letter; random keys -5.889 (z 6.8); key annealed onto shuffled ciphertext best -3.286 (mean -3.44, z 9.6); annealer on the real text -2.101. Verdict: pass.", "result": "worked"},
+  {
+   "date": "2026-12-17",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Statistical validation (docs/_validate.py): 95 tokens, 16 types, es-modern order 4: reading -2.101 per letter; random keys -5.889 (z 6.8); key annealed onto shuffled ciphertext best -3.286 (mean -3.44, z 9.6); annealer on the real text -2.101. Verdict: pass.",
+   "result": "worked"
+  },
   {
    "date": "2026-12-17",
    "kind": "verification",
    "what": "Escalation re-run before the write-up (round 12): catalogue.json and research/leads.json searched for other telegrams in this key (none); the El Colegio de México digitisation is reported by the catalogue vetting of 5663 to carry the same ciphertext, so it cannot settle the two b-for-d places, which the contributor read on the image as transmitted; not opened here. Class kept: read in part, 13 of 16 cipher words, every gap with an outside blocker. Written up as docs/washington1916.html.",
    "result": "partial"
   },
-  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"},
-  {"date": "2027-01-01", "kind": "verification", "what": "kubafracek (with Gemini, Google Antigravity; no human sign check): independent blind visual transcription of UNM item 502 p. 48 rendered at 300/600 DPI matched transcription_5663.txt 95/95 (19 five-letter groups, 16 distinct letters, 0 discrepancies); 600 DPI zoom confirmed the cancelled mark after DXWPM and that both b-for-d anomalies (QBPQB, PJBJO) are clearly typed B on the sheet; verified 11/11 SHA256SUMS.txt hashes, 24-letter reciprocal key keys/washington.json, counts.py (13/16 cipher words, 3 holes, 81.2%), replay.py --check, docs/_replay.py --check (93/95 exact, 2 marked, 0 unmarked), and docs/_validate.py (pass, score -2.101, random keys z 6.8, shuffled refit z 9.6).", "result": "worked"}
+  {
+   "date": "2027-01-01",
+   "kind": "verification",
+   "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "verification",
+   "what": "kubafracek (with Gemini, Google Antigravity; no human sign check): independent blind visual transcription of UNM item 502 p. 48 rendered at 300/600 DPI matched transcription_5663.txt 95/95 (19 five-letter groups, 16 distinct letters, 0 discrepancies); 600 DPI zoom confirmed the cancelled mark after DXWPM and that both b-for-d anomalies (QBPQB, PJBJO) are clearly typed B on the sheet; verified 11/11 SHA256SUMS.txt hashes, 24-letter reciprocal key keys/washington.json, counts.py (13/16 cipher words, 3 holes, 81.2%), replay.py --check, docs/_replay.py --check (93/95 exact, 2 marked, 0 unmarked), and docs/_validate.py (pass, score -2.101, random keys z 6.8, shuffled refit z 9.6).",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-02",
+   "kind": "literature search",
+   "what": "George Lasry's requests of 2 January 2027 (research/ww1ciphers_lasry_2027-01-02/requests.md): 1 record(s) of this target copied into ww1ciphers_lasry.md with their credit lines and measured against our own decryption where we have one.",
+   "result": "worked"
+  }
  ],
- "outcome": {"validation": {"date": "2026-12-17", "model": "es-modern", "file": "validation.tsv", "tokens": 95, "types": 16, "tokens_per_type": 5.94, "score": -2.101, "nulls": {"random keys": {"n": 200, "mean": -5.889, "sd": 0.556, "max": -4.161, "z": 6.8, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -3.44, "sd": 0.139, "max": -3.286, "z": 9.6, "p": 0.1429}}, "power": -2.101, "verdict": "pass", "notes": "claimed per-occurrence score -2.101; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -2.101"}, 
+ "outcome": {
+  "validation": {
+   "date": "2026-12-17",
+   "model": "es-modern",
+   "file": "validation.tsv",
+   "tokens": 95,
+   "types": 16,
+   "tokens_per_type": 5.94,
+   "score": -2.101,
+   "nulls": {
+    "random keys": {
+     "n": 200,
+     "mean": -5.889,
+     "sd": 0.556,
+     "max": -4.161,
+     "z": 6.8,
+     "p": 0.005
+    },
+    "shuffled refit": {
+     "n": 6,
+     "mean": -3.44,
+     "sd": 0.139,
+     "max": -3.286,
+     "z": 9.6,
+     "p": 0.1429
+    }
+   },
+   "power": -2.101,
+   "verdict": "pass",
+   "notes": "claimed per-occurrence score -2.101; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -2.101"
+  },
   "class": "read",
   "key": "partial",
   "method": "key recovered from ciphertext-only",
@@ -149,7 +204,11 @@
    "transcription",
    "key recovered"
   ],
-  "verification": ["matched control", "statistical test", "independent verification"],
+  "verification": [
+   "matched control",
+   "statistical test",
+   "independent verification"
+  ],
   "fraction_read": 0.8125,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
@@ -164,7 +223,21 @@
     "covers": "5663",
     "source": "https://github.com/dbourdeau/cyphersolver/pull/1893"
    },
-   {"who": "kubafracek", "role": "verification", "date": "2027-01-01", "source": "https://github.com/dbourdeau/cyphersolver/pull/5989", "note": "Blind transcription of the 19 groups (95 letters) (Gemini, Google Antigravity); as reported, the blind copy is not in the repository. No person checked the signs."}
+   {
+    "who": "kubafracek",
+    "role": "verification",
+    "date": "2027-01-01",
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/5989",
+    "note": "Blind transcription of the 19 groups (95 letters) (Gemini, Google Antigravity); as reported, the blind copy is not in the repository. No person checked the signs."
+   },
+   {
+    "who": "lasry",
+    "role": "solution",
+    "date": "2026-12",
+    "covers": "ww1ciphers readings, requests of 2 Jan 2027",
+    "source": "https://www.ww1ciphers.com/m/4522",
+    "note": "Fuller readings on the WWI Cipher Repository of 1 message(s): m/4522: Modern decryption by Allen Matheson, December 2026; reading revised by George Lasry, December 2026; verification by Jakub Frąckiewicz. Copied into ww1ciphers_lasry.md; our counts are not raised by them unless a document says so."
+   }
   ],
   "key_file": "keys/washington.json",
   "texts": [

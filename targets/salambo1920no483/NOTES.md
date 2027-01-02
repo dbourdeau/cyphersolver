@@ -34,3 +34,9 @@ Class since 1 Jan 2027: **decoded, not read (under 40% of the cipher words)**, b
 His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2026-12-31/measure.py`.
 
 - [Kopp, Berlin, to Chicherin, Moscow, 13 November 1920](https://www.ww1ciphers.com/m/2765) (his count: deciphered). 39% of his words stand without brackets; our key on our transcription gives 30% letter for letter. State kept (read in part).
+
+## Readings on ww1ciphers.com, from George Lasry's requests of 2 January 2027
+
+His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2027-01-02/measure27.py`.
+
+- [Kopp, Berlin, to Chicherin, Moscow, 13 November 1920](https://www.ww1ciphers.com/m/2765). 39% of the words of his text stand without brackets. Our own key on our own transcription gives 30% letter for letter. State kept.

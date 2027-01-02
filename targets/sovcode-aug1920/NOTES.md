@@ -69,3 +69,9 @@ Not tried: a search of other volumes for more traffic of early August 1920.
 `texts/<entry>_reading.md`, `texts/<entry>_translation.md` (6976 and the 651/2 sheet), `profile.json`, `WORKLOG.md`.
 
 Work done by an AI agent (Claude Code, Claude Opus 5.6) on behalf of chikchikchak, 28 and 31 December 2026. No person has checked the readings.
+
+## Readings on ww1ciphers.com, from George Lasry's requests of 2 January 2027
+
+His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2027-01-02/measure27.py`.
+
+- [Station NG to Station KP, 2 August 1920](https://www.ww1ciphers.com/m/3012). 86% of the words of his text stand without brackets. Our own key on our own transcription gives 64% letter for letter. State kept: his record covers another part of the document, or cuts it differently.

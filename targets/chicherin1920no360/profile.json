@@ -40,7 +40,7 @@
     },
     {
       "id": "6692",
-      "read": "not read",
+      "read": "read in part",
       "shelfmark": "Central Military Archive of the Military Historical Bureau, Warsaw, Polish High Command Division II, I.301.8.660 part 6, f. 704, PDF p. 4",
       "date": "10 December 1920",
       "year": 1920,
@@ -156,10 +156,16 @@
       "kind": "literature search",
       "what": "George Lasry's requests of 31 December 2026 (research/ww1ciphers_lasry_2026-12-31/requests.md): 1 record(s) of this target copied into ww1ciphers_lasry.md with their credit lines and measured against our own decryption where we have one.",
       "result": "worked"
+    },
+    {
+      "date": "2027-01-02",
+      "kind": "literature search",
+      "what": "George Lasry's requests of 2 January 2027 (research/ww1ciphers_lasry_2027-01-02/requests.md): 2 record(s) of this target copied into ww1ciphers_lasry.md with their credit lines and measured against our own decryption where we have one.",
+      "result": "worked"
     }
   ],
   "outcome": {
-    "class": "not read",
+    "class": "read in part",
     "key": "partial",
     "method": "key recovered from ciphertext-only",
     "method_basis": "A rank was fitted to the first transcription under an inferred 620-cell layout. The layout requires setting aside one visible letter and supplying ten unknown positions. The extent, placement and deletion are unresolved.",
@@ -254,11 +260,28 @@
         "doc": "6692",
         "label": "Conditional reuse on Kopp dispatch 711",
         "language": "ru",
-        "state": "decoded, not read",
+        "state": "read in part",
         "transcription": "evidence-711/evidence/first/6692.txt",
         "decryption": "evidence-711/evidence/reading/projection.frozen.txt",
         "summary": "The sender appears to request a missing equipment list and a transfer of funds.",
-        "note": "The unchanged order failed on the literal tape. Two passes give 361 positions. There is ordinary spacing where the proposed 364-position layout inserts a group. The service group is 12364 at both ends. See evidence-711/README.md for the separate editorial interpretation."
+        "note": "The unchanged order failed on the literal tape. Two passes give 361 positions. There is ordinary spacing where the proposed 364-position layout inserts a group. The service group is 12364 at both ends. See evidence-711/README.md for the separate editorial interpretation.",
+        "reading": [
+          "ww1ciphers_6692.md"
+        ],
+        "translation": [
+          "ww1ciphers_6692_en.md"
+        ],
+        "cipher_words": 54,
+        "holes": 28,
+        "read_share": 0.481,
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #6203 (AI agent, for the maintainers); not a person",
+          "reader_kind": "model",
+          "independent": false,
+          "date": "2027-01-02",
+          "note": "Connected sentences, broken at the bracketed words, which are holes, not readings."
+        }
       }
     ],
     "provenance": "contributed"

@@ -40,3 +40,9 @@ Status: decoded, not read (`5 / 15 = 33.3%` exact words under published `targets
 His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2026-12-31/measure.py`.
 
 - [CAW-WBH, I.301.8.665/3, p. 34, 15 December 1920](https://www.ww1ciphers.com/m/15222) (his count: 33 of 34 (deciphered)). 50% of his words stand without brackets; our key on our transcription gives 50% letter for letter. Under the 60% of sure words that "read in part" needs. State kept (decoded, not read).
+
+## Readings on ww1ciphers.com, from George Lasry's requests of 2 January 2027
+
+His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2027-01-02/measure27.py`.
+
+- [CAW-WBH, I.301.8.665/3, p. 34, 15 December 1920](https://www.ww1ciphers.com/m/15222). 50% of the words of his text stand without brackets. Our own key on our own transcription gives 50% letter for letter. State kept: too many brackets in his own text to follow it.

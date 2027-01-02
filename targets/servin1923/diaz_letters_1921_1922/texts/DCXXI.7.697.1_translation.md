@@ -1,4 +1,4 @@
-# DCXXI.7.697.1, unsigned on page 1 -> "81" (the Chief), 16 December [year not on the page]: English of the cipher words
+# DCXXI.7.697.1, unsigned on page 1 -> "81" (the Chief), 15 December [1922]: English of the cipher words
 
 [ ] = not sure, or added by us.
 

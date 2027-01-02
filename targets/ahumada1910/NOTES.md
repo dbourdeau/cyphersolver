@@ -105,3 +105,9 @@ Image-alone count is identical to the main figure (**151 of 152 cipher words, 99
 
 - Folio `4646` (20 November 1910), word 5 (`[movimiento]`) - blocker: illegible; the bare outgoing *Modelo C-1* scan clearly writes `93 58 09 41 19 37 88 85 00` (`mavimiento`), a single-group encipherer slip of `93` (`ma`) for `mo`, counted as 1 strict hole.
 - Four unattested letter cells (`{0,1,3}` col 3, `{2,5,6}` col 1, `{4,8}` cols 0 and 2) and three unattested nomenclator slots (`71`, `74`, `91`) - blocker: no-key-material; none of those seven slots occurs in the enciphered runs of the 13 digitized 1910 Díaz–Ahumada cipher telegrams transcribed here.
+
+## Readings on ww1ciphers.com, from George Lasry's requests of 2 January 2027
+
+His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2027-01-02/measure27.py`.
+
+- [Miguel Ahumada to Porfirio Díaz, Guadalajara, 11 June 1910](https://www.ww1ciphers.com/m/16066). Not held here before. His reading, copied; it is not replayed here, not a document of profile.json and not in our counts.
