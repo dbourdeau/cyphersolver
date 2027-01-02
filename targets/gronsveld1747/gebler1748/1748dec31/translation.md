@@ -1,0 +1,8 @@
+# Gebler, secretary of the Dutch legation at Berlin, 31 December 1748: English translation of the pages with numbers
+# In [square brackets]: words not counted as read; they are given from the office's sheet of the time. "..." = the page begins or breaks off here.
+
+I have just learnt from the Minister of Saxony a fact that seems to confirm the opinion of those who are persuaded that there is no great desire here to come to the actual payment of the debts of Silesia. This Minister having recommended to Count Munchow the interests of a certain Silesian gentleman, at present in the service of Saxony, received for answer that this cavalier, like the other creditors, could at any time withdraw [his] money, but on the following conditions: first, that he should declare on oath that he had no other property in the world than his claim; secondly, that, renouncing the interest, he should content himself [with the] capital [alone]; and thirdly and lastly, that he should give sureties that the money would not go out of the country.
+
+I found these conditions so extraordinary that, if the said Minister had not assured me so ...
+
+... the great work of the liquidation. The dispatches that the courier who arrived yesterday from Vienna brought are said to turn mainly on the same affair. I flatter myself that I shall draw this very week, from a certain place, several explanations about [the] affairs of commerce, of which I shall not fail to make my most humble report by the next post. It is very likely that they are directing their views here towards the Levant. Your Excellency will kindly permit me that ...

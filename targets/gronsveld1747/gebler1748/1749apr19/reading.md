@@ -1,0 +1,7 @@
+# Gebler, secretary of the Dutch legation at Berlin, 19 April 1749
+# Source: NL-HaNA 1.01.02 (States General), inv. 6687, scans 416L, 418R (the office's decipherment: 416R, 417L, in clear_copy.txt)
+# ⟦ ⟧ = written in cipher, read with key.tsv. Outside ⟦ ⟧ = in clear in the letter. Only the pages with numbers are given; the whole letter is in clear_copy.txt.
+# [^814] = a number without a value; [word] = not counted as read: misspelt as the numbers stand, or the office has another word, or a value that rests on one place only (words.tsv says which).
+# Spelling is that of the numbers, without accents. The code's word list is Dutch; its words are given here by the French word they stand for. Apostrophes and j or v for i or u are ours. Nothing is filled in from the office's sheet.
+
+de cette semaine, s'il a été levé depuis, c'est ce que je ne sais pas. On ⟦[nout] en veut faire accroire que ces vaisseaux ne sont destines qu'a chercher de l'avoine de Prusse⟧ ce qui pourtant n'est point du tout vraisemblable, ⟦la cherte de cette denree n'etant⟧ pas ⟦assez grande pour qu'on eut besoin dinterrompre⟧ à ce sujet ⟦tout le commerce de plusieurs ports de mer⟧ De sorte que nous voilà toujours dans la même incertitude par rapport ⟦aux veritables desseins de la cour⟧ On dit, que ⟦le Roi qui a paru toujours inquiet⟧ et ⟦chagrin depuis le [commencemement] de ces troubles [est] a present de la [meilceure] humeur du monde⟧ ce que nos politiques prennent pour un bon signe.

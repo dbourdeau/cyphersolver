@@ -1,0 +1,7 @@
+# Gebler, secretary of the Dutch legation at Berlin, 18 March 1749
+# Source: NL-HaNA 1.01.02 (States General), inv. 6687, scans 385R, 386L (the office's decipherment: 386R, in clear_copy.txt)
+# ⟦ ⟧ = written in cipher, read with key.tsv. Outside ⟦ ⟧ = in clear in the letter. Only the pages with numbers are given; the whole letter is in clear_copy.txt.
+# [^814] = a number without a value; [word] = not counted as read: misspelt as the numbers stand, or the office has another word, or a value that rests on one place only (words.tsv says which).
+# Spelling is that of the numbers, without accents. The code's word list is Dutch; its words are given here by the French word they stand for. Apostrophes and j or v for i or u are ours. Nothing is filled in from the office's sheet.
+
+Je fus hier chez Mr. ⟦le Comte de keijzerling⟧ où j'ai apris encore une particularité de la conversation, qu'il a eue ces jours passés avec ⟦le Comte de podewils⟧ Savoir, que ⟦ce Ministre aijant pris occasion de parler des affaires de Suede⟧ S'etoit fort étendu à demontrer, que ⟦les interets du Roi par rapport a lintroduction de la souverainete dans ce [Royaume] se trouvoient⟧ entiérement ⟦conformes a ceux de l'Imperatrice de Russie et qu'on etoit⟧ très ⟦eloigne ici de vouloir contribuer en facon du monde a un changement qui pourroit faire revivre⟧ Dans la Suite ⟦des charles gustaves⟧ et ⟦des charles [XI] et [XII]⟧ Il est vrai, que ⟦tout cela ne fut dit que par maniere de discours familier⟧ mais on comprend bien que ⟦le Ministre nen auroit pas tant fait sans des ordres superieurs⟧
