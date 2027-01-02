@@ -170,7 +170,7 @@
  "conditions": {
   "prior_solution": {
    "exists": "in archive",
-   "where": "Clear copy of the second telegram in the same file. The printed literature and DECODE were not searched.",
+   "where": "Clear copy of the second telegram in the same file. The printed literature and DECODE were not searched. Mark Vladimir Prizmic published three telegrams of this folder (9873 p. 30, 9873 p. 33 and 9877 p. 89) on Zenodo on 29 December 2026 (https://doi.org/10.5281/zenodo.25750149), before they came here on 1 January 2027. Found on 2 January 2027, after the readings.",
    "found": "before attempt",
    "used": true
   },
@@ -215,6 +215,12 @@
    ],
    "what": "Statistical validation (docs/_validate.py): 73 tokens, 18 types, es-modern order 4: reading -2.732 per letter; Verdict: too short.",
    "result": "partial"
+  },
+  {
+   "date": "2027-01-02",
+   "kind": "literature search",
+   "what": "Zenodo searched: M. V. Prizmic had published three telegrams of this folder (9873 p. 30, 9873 p. 33 and 9877 p. 89) on 29 December 2026. No sign and no count changed.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -267,6 +273,13 @@
     "who": "contemporary",
     "role": "key or decipherment used",
     "note": "Clear copies and decipherments of the time in the files, for 9877 p. 89."
+   },
+   {
+    "who": "prizmic",
+    "role": "prior solution",
+    "date": "2026-12-29",
+    "note": "Published three of the four telegrams (9873 p. 30, 9873 p. 33 and 9877 p. 89) first.",
+    "source": "https://doi.org/10.5281/zenodo.25750149"
    }
   ],
   "texts": [

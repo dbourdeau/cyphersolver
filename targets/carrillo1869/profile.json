@@ -170,7 +170,7 @@
    "exists": "unpublished",
    "found": "after reading",
    "used": false,
-   "where": "Roberto Narváez (Historia Mexicana 65/2, 2015, p. 854, https://doi.org/10.24201/hm.v65i2.3164) prints Carrillo's numerical key table (24 of our 27 values, including 88=j; 29=ñ, 45=ll, 58=j are not in his table) and reports delivering decipherments of 16 of the 18 telegrams of exp. 9288 to the SEDENA archive on 7 December 2013 (likely including Telegrams 3, 6, and 8 here; unpublished and not seen). Catalogue #13020 also notes an unpublished screening draft from 21 Dec 2026."
+   "where": "Roberto Narváez (Historia Mexicana 65/2, 2015, p. 854, https://doi.org/10.24201/hm.v65i2.3164) prints Carrillo's numerical key table (24 of our 27 values, including 88=j; 29=ñ, 45=ll, 58=j are not in his table) and reports delivering decipherments of 16 of the 18 telegrams of exp. 9288 to the SEDENA archive on 7 December 2013 (likely including Telegrams 3, 6, and 8 here; unpublished and not seen). Catalogue #13020 also notes an unpublished screening draft from 21 Dec 2026. Mark Vladimir Prizmic published three telegrams of this folder (9871 p. 13, pp. 41-42 and p. 99) on Zenodo on 29 December 2026 (https://doi.org/10.5281/zenodo.25750149), before they came here on 1 January 2027. Found on 2 January 2027, after the readings."
   },
   "inputs": [
    "images",
@@ -226,6 +226,12 @@
    "kind": "verification",
    "what": "3 more telegram(s) (issue #5896) run through the key by script: 12 of 12 cipher words straight from the key, 0 more from the clear texts of the time, 0 holes.",
    "result": "worked"
+  },
+  {
+   "date": "2027-01-02",
+   "kind": "literature search",
+   "what": "Zenodo searched: M. V. Prizmic had published three telegrams of this folder (9871 p. 13, pp. 41-42 and p. 99) on 29 December 2026. No sign and no count changed.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -279,6 +285,13 @@
     "date": "2027-01-01",
     "note": "Copies of the telegrams. With Claude (Anthropic); CC BY 4.0.",
     "source": "https://github.com/dbourdeau/cyphersolver/issues/5896"
+   },
+   {
+    "who": "prizmic",
+    "role": "prior solution",
+    "date": "2026-12-29",
+    "note": "Published three telegrams of exp. 9871 (p. 13, pp. 41-42 and p. 99) first.",
+    "source": "https://doi.org/10.5281/zenodo.25750149"
    }
   ],
   "fraction_read": 0.8645,

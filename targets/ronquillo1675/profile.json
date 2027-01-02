@@ -313,6 +313,12 @@
    "kind": "control",
    "what": "An original key sheet (AGR Brussels, SEG 2560; private images) transcribed twice by AI agents for Brice Dudout and compared with the system A keys: 110 of 138 shared signs agree with the 4028 key (79.7%), 74 of 100 with key.tsv; the bar of 80% fixed in advance was not met, the best other sheet of the bundle has 3 of 86 (PR #5012). Not applied to the letters.",
    "result": "partial"
+  },
+  {
+   "date": "2027-01-02",
+   "kind": "reading",
+   "what": "Letter of 6 April 1675 counted again by Craig Vander Galien (issue #6149) on the frozen transcription: a value counts only if it stands at two or more sure places in the letters of 9 March and 21 June or on the Brussels sheet. Nine words lowered, 38 raised; two words that had been taken off twice came back and one unread word was added. 451 of 611 became 482 of 612 (78.8%); the three letters 2,810 of 3,214 (87.4%). Held at read in part: no look-alike signs compared with the image, the held-out tests missed their bars, the clear copy (images 92-97) not compared. No image was opened.",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -383,6 +389,13 @@
     "note": "letters of 9 March 1675 (catalogue 4027, issue #1479) and 21 June 1675 (catalogue 4028, issue #1480): System A key rebuilt from five deciphered siblings, transcriptions, partial readings and English translations (editions github.com/CraigVG/ronquillo-1675-4027-cipher and -4028-cipher)",
     "source": "https://github.com/dbourdeau/cyphersolver/issues/1479",
     "date": "2026-12-08"
+   },
+   {
+    "who": "vandergalien",
+    "role": "solution",
+    "date": "2027-01-02",
+    "note": "letter of 6 April 1675 counted again with the values of the two later letters and the Brussels sheet: 38 words raised, nine lowered",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/6149"
    }
   ],
   "provenance": "contributed",

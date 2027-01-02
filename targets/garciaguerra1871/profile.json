@@ -169,10 +169,10 @@
  },
  "conditions": {
   "prior_solution": {
-   "exists": "no",
-   "found": "not found",
+   "exists": "partial",
+   "found": "after reading",
    "used": false,
-   "where": "No decipherment found: repository (main c2583d09dda, open pull requests, issues and contributor branches, 22 Dec 2026); catalogue vetting of 21 Dec 2026 (DECODE dump, local copies of Cryptiana unsolved.htm and GL.htm, Narváez 2015). The live DECODE, HCPortal and the thematic pages of Cryptiana were not searched, so this is not conclusive."
+   "where": "No decipherment found: repository (main c2583d09dda, open pull requests, issues and contributor branches, 22 Dec 2026); catalogue vetting of 21 Dec 2026 (DECODE dump, local copies of Cryptiana unsolved.htm and GL.htm, Narváez 2015). The live DECODE, HCPortal and the thematic pages of Cryptiana were not searched, so this is not conclusive. Mark Vladimir Prizmic published two telegrams of this folder (9875 p. 25 and p. 50) on Zenodo on 29 December 2026 (https://doi.org/10.5281/zenodo.25750149), before they came here on 1 January 2027. Found on 2 January 2027, after the readings."
   },
   "inputs": [
    "images"
@@ -238,6 +238,12 @@
    ],
    "what": "Contributor: the clear text in the margin of 9875 p. 50 set against the cipher. 17 letters agree with the key; 16 = f and 76 = b correct it; 74 = m and 96 = ñ are new. The two telegrams of 1871 run again: 27 of 33 cipher words.",
    "result": "worked"
+  },
+  {
+   "date": "2027-01-02",
+   "kind": "literature search",
+   "what": "Zenodo searched: M. V. Prizmic had published two telegrams of this folder (9875 p. 25 and p. 50) on 29 December 2026. No sign and no count changed.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -291,6 +297,13 @@
     "who": "contemporary",
     "role": "key or decipherment used",
     "note": "Clear copies and decipherments of the time in the files, for 9875 p. 50."
+   },
+   {
+    "who": "prizmic",
+    "role": "prior solution",
+    "date": "2026-12-29",
+    "note": "Published the two telegrams of May 1870 (9875 p. 25 and p. 50) first.",
+    "source": "https://doi.org/10.5281/zenodo.25750149"
    }
   ],
   "gaps": [
