@@ -5,7 +5,7 @@
   "documents": [
     {
       "id": "R7532",
-      "read": "read in part",
+      "read": "read",
       "shelfmark": "Archiwum Narodowe w Krakowie, Archiwum Sanguszków, teka 408/17, ff. 247–249, cipher and pencil on f. 249 spread; DECODE R7532",
       "date": "Undated on inspected leaves",
       "year": 1765,
@@ -34,7 +34,7 @@
     },
     {
       "id": "R7533",
-      "read": "read in part",
+      "read": "read",
       "shelfmark": "Archiwum Narodowe w Krakowie, Archiwum Sanguszków, teka 408/17, ff. 307–309, cipher on f. 309; DECODE R7533",
       "date": "13 July, year unstated",
       "year": 1765,
@@ -87,12 +87,12 @@
     },
     "key_order": "not applicable",
     "word_division": "separator symbol",
-    "notes": "The working key has 23 entries. Two further sign types d and 14 are open in R7533. Some slashes enclose joined words."
+    "notes": "The working key has 24 entries; the sign g stands for both m and b. The sign d is open. Some slashes enclose joined words. In R7467, a third letter in this cipher, b and m are two signs (Prizmic); here they are drawn alike."
   },
   "conditions": {
     "prior_solution": {
       "exists": "partial",
-      "where": "R7532 facing pencil decipherment in the manuscript. Brice Dudout identified that annotation and the shared cipher system on 29 October 2026. No earlier R7533 plaintext was located.",
+      "where": "R7532 facing pencil decipherment in the manuscript. Brice Dudout identified that annotation and the shared cipher system on 29 October 2026. No earlier R7533 plaintext was located. Mark Vladimir Prizmic published four words of R7533 with b for m (w Lubowli, odebrano, zabrali, przebiera) on Zenodo on 25 December 2026 (https://zenodo.org/records/25639999), after our key of 12 December and before our correction of 1 January 2027; found on 2 January 2027.",
       "found": "during attempt",
       "used": true
     },
@@ -111,7 +111,7 @@
       "Python key replay and four-gram permutation controls"
     ],
     "first_date": "2026-12-12",
-    "last_date": "2026-12-12"
+    "last_date": "2027-01-02"
   },
   "solution": [
     {
@@ -150,30 +150,92 @@
       "what": "The independent image reading and first reading yield the same twelve consecutive connected groups in the close.",
       "result": "worked"
     },
-    {"date": "2026-12-12", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 364 tokens, 21 types, pl-1790 order 4: reading -2.44 per letter; random keys -5.172 (z 9.9); key annealed onto shuffled ciphertext best -3.75 (mean -3.88, z 17.0); annealer on the real text -2.44. Verdict: pass.", "result": "worked"}
-   ],
-  "outcome": {"validation": {"date": "2026-12-12", "model": "pl-1790", "file": "validation.tsv", "tokens": 364, "types": 21, "tokens_per_type": 17.33, "score": -2.44, "nulls": {"random keys": {"n": 200, "mean": -5.172, "sd": 0.277, "max": -4.415, "z": 9.9, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -3.88, "sd": 0.085, "max": -3.75, "z": 17.0, "p": 0.1429}}, "power": -2.44, "verdict": "pass", "notes": "claimed per-occurrence score -2.44; polyphony 0.0; 5 unread tokens left out; annealer on the real text from random keys reached -2.44"}, 
-    "class": "read in part",
+    {
+      "date": "2027-01-01",
+      "kind": "verification",
+      "technique": [
+        "statistical test",
+        "language-model scoring"
+      ],
+      "what": "Statistical validation (docs/_validate.py): 368 tokens, 22 types, pl-1790 order 4: reading -2.461 per letter; random keys -5.223 (z 10.3); key annealed onto shuffled ciphertext best -3.841 (mean -3.863, z 64.2); annealer on the real text -2.533. Verdict: pass.",
+      "result": "worked"
+    },
+    {
+      "kind": "key from source",
+      "date": "2027-01-01",
+      "technique": [
+        "plaintext matching"
+      ],
+      "what": "Read the pencil page again with raised contrast. The pencil reader corrected m to b in bydz, l to g in gdyz and gave figurą. Applied g = b, 1 = f and 14 = ł to both letters. 73 to 88 of 99 groups.",
+      "result": "worked"
+    },
+    {
+      "kind": "verification",
+      "date": "2027-01-01",
+      "what": "Independent AI check: another agent had both letters copied afresh from the images without key or reading. The copy agrees with the transcription in every group, or gives the used shape among its alternatives. No person has compared the readings with the scans.",
+      "result": "worked"
+    },
+    {
+      "kind": "verification",
+      "date": "2027-01-02",
+      "what": "Compared the key with Mark Vladimir Prizmic's key of DECODE R7467, a third letter in the same cipher (https://zenodo.org/records/25639999, 25 December 2026): 19 values agree with the key of 12 December, and it has b for the looped 9, 14 = ł and 1 = f (the last two marked probable). Compared the sign g in 8 groups with b and at 18 places with m on the images, knowing the reading: no steady difference. Counts unchanged.",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "validation": {
+      "date": "2027-01-01",
+      "model": "pl-1790",
+      "file": "validation.tsv",
+      "tokens": 368,
+      "types": 22,
+      "tokens_per_type": 16.73,
+      "score": -2.461,
+      "nulls": {
+        "random keys": {
+          "n": 200,
+          "mean": -5.223,
+          "sd": 0.268,
+          "max": -4.447,
+          "z": 10.3,
+          "p": 0.005
+        },
+        "shuffled refit": {
+          "n": 6,
+          "mean": -3.863,
+          "sd": 0.022,
+          "max": -3.841,
+          "z": 64.2,
+          "p": 0.1429
+        }
+      },
+      "power": -2.533,
+      "verdict": "pass",
+      "notes": "claimed per-occurrence score -2.461; polyphony 0.0; 1 unread tokens left out; annealer on the real text from random keys reached -2.533"
+    },
+    "class": "read",
     "key": "partial",
     "method": "key recovered based on adjacent plaintext",
-    "method_basis": "The partial facing pencil decipherment supplied the working key on R7532, and the same values were applied unchanged to R7533.",
-    "key_evidence": "R7532's independent manuscript pencil text and the same 12-group R7533 plaintext under two image transcriptions. The local permutation rank is 1/1000 in both.",
+    "method_basis": "The facing pencil decipherment supplied the key on R7532; the same table was applied to R7533.",
+    "key_evidence": "R7532's pencil text, read again on the full-size image: its writer changed mydz to bydz (g also = b) and wrote figu[rą] (1 = f). The second value of g agrees with seven other groups, which DATE.md had already listed; this is not a blind test. 14 = ł rests on four groups that agree. Outside witness: Mark Vladimir Prizmic's separate key of a third letter, DECODE R7467 (https://zenodo.org/records/25639999), has 19 values of the December key, b for the looped 9, and as probable 14 = ł and 1 = f.",
     "contribution": [
       "transcription",
       "key recovered",
       "catalogue correction"
     ],
-    "fraction_read": 0.737374,
+    "fraction_read": 0.888889,
     "fraction_read_unit": "words",
     "fraction_read_method": "measured",
-    "fraction_read_source": "reading_R7532.txt and reading_R7533.txt, one entry per slash group, # means unread.",
-    "verification": ["statistical test", "independent verification"],
+    "fraction_read_source": "replay.py on reading_R7532.txt and reading_R7533.txt, one entry per slash group: 88 of 99 groups are the key's own output, nine of them with the second value g = b (79 without it; 76 with no value added since 12 Dec 2026). Nine groups with a writer's slip, four of them corrected by the pencil reader, and 2 unread groups are not counted.",
+    "verification": [
+      "statistical test"
+    ],
     "provenance": "contributed",
     "credits": [
       {
         "who": "contemporary",
         "role": "prior solution",
-        "note": "Partial pencil reading of R7532 on the right page below the French closing.",
+        "note": "Pencil reading of R7532 on the right page below the French closing; it runs to the end of the passage.",
         "source": "DECODE R7532, f. 249"
       },
       {
@@ -182,6 +244,13 @@
         "date": "2026-10-29",
         "note": "Identified R7532's partial facing decipherment and the shared cipher in R7533.",
         "source": "research/dudout_2026-10-29/CORRECTIONS-FOR-DANIEL-2026-10-29.txt, catalogue 444"
+      },
+      {
+        "who": "prizmic",
+        "role": "key corrected",
+        "date": "2026-12-25",
+        "note": "Published first that the sign we read as m is also b, from DECODE R7467, a third letter in this cipher, and corrected four words of R7533 with it.",
+        "source": "https://zenodo.org/records/25639999"
       },
       {
         "who": "ajbeling",
@@ -194,6 +263,12 @@
         "role": "transcription",
         "date": "2026-12-12",
         "note": "Supplied independently checked transcriptions of the two cipher passages."
+      },
+      {
+        "who": "ajbeling",
+        "role": "solution",
+        "date": "2027-01-01",
+        "note": "Read the whole pencil text on the full-size image and from it the second value of g, sign 1 and, from R7533, sign 14; directed AI agents."
       }
     ],
     "texts": [
@@ -201,45 +276,50 @@
         "doc": "R7532",
         "label": "DECODE R7532",
         "language": "pl",
-        "state": "read in part",
+        "state": "read",
         "transcription": "R7532.txt",
         "decryption": "decryption_R7532.txt",
         "reading": "reading_R7532.txt",
         "translation": "translation_R7532.md",
-        "read_share": 0.677419,
+        "read_share": 0.83871,
         "cipher_words": 31,
-        "holes": 10,
-        "summary": "Part of the passage asks about going to Warsaw two weeks before the Sejm and how to join with honour.",
-        "note": "Slash-delimited cipher groups are the measured word units, including joined spellings. # marks an unresolved group.",
+        "holes": 5,
+        "summary": "He wants to be in Warsaw two weeks before the Sejm, to discuss what to do and how to join with honour, and asks how grand an appearance to make.",
+        "note": "Slash-delimited cipher groups are the measured word units, including joined spellings. [...] marks an unread group; other square brackets mark a writer's slip put right, counted as a hole.",
         "contemporary": "pencil_R7532.txt"
       },
       {
         "doc": "R7533",
         "label": "DECODE R7533",
         "language": "pl",
-        "state": "read in part",
+        "state": "read",
         "transcription": "R7533.txt",
         "decryption": "decryption_R7533.txt",
         "reading": "reading_R7533.txt",
         "translation": "translation_R7533.md",
-        "read_share": 0.764706,
+        "read_share": 0.911765,
         "cipher_words": 68,
-        "holes": 16,
-        "summary": "The writer reports movements and troop numbers, then asks when to come to Warsaw.",
-        "note": "Slash-delimited cipher groups are the measured word units, including joined spellings. # marks an unresolved group."
+        "holes": 6,
+        "summary": "Friends gathered in Lubowla, Ołyka taken, two thousand infantry and the cannon lost: he asks whether any hope is left and when to come to Warsaw.",
+        "note": "Slash-delimited cipher groups are the measured word units, including joined spellings. [...] marks an unread group; other square brackets mark a writer's slip put right, counted as a hole."
       }
     ],
     "key_file": "key.tsv",
     "gaps": [
       {
-        "item": "Unmapped d and 14 in R7533",
+        "item": "R7533, first group (d b 8 23)",
         "blocker": "open-codes",
-        "detail": "Context suggests 14 = ł, omitted from the frozen key. d is open."
+        "detail": "The sign d occurs once and has no value. The group ends in -iek. The third letter in this cipher, R7467, does not have the sign; the key sheet or a further letter would settle it."
       },
       {
-        "item": "Unresolved wording and uncertain glyphs",
-        "blocker": "illegible",
-        "detail": "R7532 has a faint pencil and a disputed overwritten sign in cipher line 7. R7533 has a disputed sign and possible divider at the line 3 edge, and unresolved place names and grammar."
+        "item": "R7533, group 5 (zwawosc)",
+        "blocker": "open-codes",
+        "detail": "The signs are clear and the table gives zwawosc, żwawość, liveliness. 'There is a stir in Spiš' is possible, but the first word of the sentence is the one with the unread sign d, so the sense cannot be checked and the word is not counted."
+      },
+      {
+        "item": "Nine groups with a writer's slip",
+        "blocker": "no-key-material",
+        "detail": "Corrected by the pencil reader: pros[z]ę, cosięi[e]y, [oznaymiec], [g]dyz. Corrected only by us: i[oba]czenia, um[kn]ął, w[g]ury, [i]ezeli, utr[z]ymywała. The sense is clear, but the cipher does not spell these words, so they stay outside the count."
       }
     ],
     "notes": "The integer year 1765 is the catalogue's index value for the approximate c. 1760–1781 range. It does not date either manuscript."

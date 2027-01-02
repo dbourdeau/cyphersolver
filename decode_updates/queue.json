@@ -26025,6 +26025,43 @@
   },
   "zuno1924": {
    "skip": "The contributor’s search of DECODE, if any, is not stated; not searched again by us. HOLD: do not send until the contributor agrees (#6177, Andrew Beling)."
+  },
+  "sanguszko444": {
+   "writeup": "https://cyphersolver.com/sanguszko444.html",
+   "key": {
+    "file": "targets/sanguszko444/key.tsv",
+    "lang": "pl",
+    "how": "rebuilt from the undated pencil decipherment on R7532 f. 249; g stands for m and b (b first published by M. V. Prizmic from R7467, zenodo.org/records/25639999), 14 = ł from R7533; the sign d has no value"
+   },
+   "cite": null,
+   "fields": {
+    "cipher_types": "simple substitution of letters by letters and one- or two-digit numbers, words divided by slashes; g stands for two letters",
+    "symbol_sets": "Alphabetical, numerical",
+    "plaintext_lang": "Polish",
+    "date": "R7532 undated on the leaves seen; R7533 '13 Juli', year not written, probably 1764"
+   },
+   "records": {
+    "R7532": {
+     "decode_status": "N/A (catalogue 444; DECODE metadata, 2026)",
+     "proposed": "Partially decrypted",
+     "note": "An undated decipherment in pencil stands on the facing page (f. 249 right, below the French closing). 26 of 31 cipher words are the output of the key rebuilt from it; five carry a slip of the writer. The son wants to be in Warsaw two weeks before the Sejm to take counsel how to join with honour. Clear text above the closing: the prince voivode of Vilnius is at Mohylów.",
+     "reading": "decode_updates/decryptions/R7532.txt",
+     "transcription": [
+      "targets/sanguszko444/R7532.txt"
+     ],
+     "sent": false
+    },
+    "R7533": {
+     "decode_status": "N/A (catalogue 444; DECODE metadata, 2026)",
+     "proposed": "Partially decrypted",
+     "note": "Same cipher as R7532, no decipherment on the leaf. 62 of 68 cipher words with the key rebuilt from R7532; two words unread, four with a slip of the writer. Friends in Lubowla, Ołyka taken, two thousand infantry and the cannon lost; asks when to come to Warsaw.",
+     "reading": "decode_updates/decryptions/R7533.txt",
+     "transcription": [
+      "targets/sanguszko444/R7533.txt"
+     ],
+     "sent": false
+    }
+   }
   }
  }
 }
