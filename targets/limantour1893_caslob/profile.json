@@ -1,0 +1,242 @@
+{
+  "schema_version": 1,
+  "target": "limantour1893_caslob",
+  "title": "Limantour to \"Caslob\" (Ernest Cassel), London, 27-28 June 1893 (ABC 4th ed. shifted cipher, cat. #12927 + Libro1.18)",
+  "documents": [
+    {
+      "id": "Libro1.3",
+      "read": "read in part",
+      "shelfmark": "CEHM-Carso, Mexico City, Fondo CDLIV, CDLIV.Copiadores.Ministro-I.1.Libro1.3",
+      "date": "27 Jun 1893",
+      "year": 1893,
+      "country": "Mexico",
+      "route": "Mexico City -> London",
+      "language": "English",
+      "pages": 1,
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "none"
+        ]
+      },
+      "length": {
+        "tokens": 24,
+        "distinct": 21,
+        "unit": "code groups",
+        "measured": false,
+        "file": "transcription/limantour1893_caslob.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/CDLIV/Copiadores/Ministro-I/1/Libro1/3/CDLIV.Copiadores.Ministro-I.1.Libro1.3.0001.jpg",
+        "corrections": 0,
+        "image_quality": "good",
+        "notes": "24 enciphered code tokens (excluding opening shift indicator Edwin); 21/24 decoded exactly; 3 open holes (montagne x2, chantage x1)."
+      }
+    },
+    {
+      "id": "Libro1.18",
+      "read": "read in part",
+      "shelfmark": "CEHM-Carso, Mexico City, Fondo CDLIV, CDLIV.Copiadores.Ministro-I.1.Libro1.18",
+      "date": "28 Jun 1893",
+      "year": 1893,
+      "country": "Mexico",
+      "route": "Mexico City -> London",
+      "language": "English",
+      "pages": 1,
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "none"
+        ]
+      },
+      "length": {
+        "tokens": 13,
+        "distinct": 12,
+        "unit": "code groups",
+        "measured": false,
+        "file": "transcription/limantour1893_caslob.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/CDLIV/Copiadores/Ministro-I/1/Libro1/18/CDLIV.Copiadores.Ministro-I.1.Libro1.18.0001.jpg",
+        "corrections": 0,
+        "image_quality": "good",
+        "notes": "13 enciphered code tokens (excluding opening shift indicator Charles); 10/13 decoded exactly; 3 open holes (cendre x2, citation x1)."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "code",
+      "superencipherment"
+    ],
+    "summary": "ABC Universal Commercial Electric Telegraphic Code (4th ed., 1881) with a per-cable constant serial shift selected by an opening Christian-name indicator (Edwin = -200, Charles = +50, Henry = -100, Alfred = +90), plus a small private supplement.",
+    "symbol_kind": "letters",
+    "distinct_symbols": 33,
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": true,
+      "entries": 3,
+      "kinds": [
+        "common words",
+        "names",
+        "phrases"
+      ],
+      "unread_groups": 3
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "alphabetical",
+    "word_division": "kept",
+    "sibling_key": "Same Caslob indicator-shift system used in Libro2.420 (12 Aug 1893, Henry = -100), Libro2.426 (14 Aug 1893, Alfred = +90), and Libro6.412 (1 Feb 1894, Charles = +50)."
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "no",
+      "found": "not found",
+      "used": false
+    },
+    "inputs": [
+      "images",
+      "cleartext context",
+      "published key"
+    ],
+    "attack": "ciphertext-only",
+    "human_role": "None; catalogue pointer noted ABC 4th ed. as a candidate book to test with a shift.",
+    "tools": [
+      "Archive.org abcuniversalco00clau XML parser",
+      "shift sweep scripts",
+      "control.py"
+    ],
+    "models": [
+      "Gemini"
+    ],
+    "sessions": 1,
+    "first_date": "2027-01-02",
+    "last_date": "2027-01-02"
+  },
+  "solution": [
+    {
+      "date": "2027-01-02",
+      "kind": "access",
+      "what": "Downloaded primary scan Libro1.3, companion Libro1.18, and sibling Caslob cables Libro2.420, Libro2.426, and Libro6.412 from CEHM-Carso.",
+      "result": "worked"
+    },
+    {
+      "date": "2027-01-02",
+      "kind": "transcription",
+      "what": "Transcribed all five Caslob cables from zoomed horizontal strips; identified opening English Christian-name indicators (Edwin, Charles, Henry, Alfred, Charles).",
+      "result": "worked"
+    },
+    {
+      "date": "2027-01-02",
+      "kind": "hypothesis",
+      "technique": [
+        "key matching"
+      ],
+      "what": "Matched 55/66 (83.3%) cipher-word occurrences across all five cables to ABC Telegraphic Code 4th ed. (1881, abcuniversalco00clau) vs 12/66 (18.2%) in 5th ed. (1901).",
+      "result": "worked"
+    },
+    {
+      "date": "2027-01-02",
+      "kind": "solver",
+      "technique": [
+        "exhaustive search",
+        "key-structure hypothesis"
+      ],
+      "what": "Ran serial-shift sweeps across ABC 4th ed. (1881) recovering Edwin = -200 (Libro1.3), Charles = +50 (Libro1.18 and Libro6.412), and Henry = -100 (Libro2.420).",
+      "result": "worked"
+    },
+    {
+      "date": "2027-01-02",
+      "kind": "verification",
+      "what": "Verified every source and target ABC 4th entry visually against Archive.org page scans (including Sterling table pp. 430-431: £100,000 + £90,000 + £3,000 + £312 = £193,312).",
+      "result": "worked"
+    },
+    {
+      "date": "2027-01-02",
+      "kind": "control",
+      "what": "Ran standalone non-circular structural headword-length control (control.py) across all valid shifts with zero target words and zero manual OCR fixes: Z=+12.35 (Libro1.3, rank 1/13638), Z=+2.26 / mw Z=+2.11 (Libro1.18, raw OCR), Z=+5.40 (Libro2.420, rank 1/14496), Z=+4.08 (Libro2.426, rank 5/15201), Z=+4.64 (Libro6.412, rank 4/14990).",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "class": "read in part",
+    "key": "partial",
+    "method": "key recovered from ciphertext-only",
+    "method_basis": "Recovered Christian-name serial shifts on ABC 4th ed. (1881) directly from ciphertext-only exhaustive shift sweeps; replicated Charles = +50 on 1 Feb 1894 Libro6.412, Henry = -100 on 12 Aug 1893 Libro2.420, and Alfred = +90 on 14 Aug 1893 Libro2.426.",
+    "key_evidence": "Sterling-table arithmetic sum (£100,000 + £90,000 + £3,000 + £312 = £193,312) on Libro1.18, June 20/30 dates on a 28 June cable, and blind standalone headword-length Z=+12.35 (Libro1.3), Z=+5.40 (Libro2.420), Z=+4.08 (Libro2.426), Z=+4.64 (Libro6.412).",
+    "contribution": [
+      "transcription",
+      "key recovered",
+      "sender or date identified"
+    ],
+    "fraction_read_method": "measured",
+    "fraction_read_source": "key.tsv + transcription/limantour1893_caslob.txt: 31/37 code tokens decoded (excl. 2 opening shift indicators); 6 holes (montagne x2, chantage x1, cendre x2, citation x1).",
+    "fraction_read_unit": "words",
+    "fraction_read": 0.8378,
+    "codes_open": {
+      "open": 4,
+      "total": 33,
+      "tokens_open": 6
+    },
+    "verification": [
+      "matched control",
+      "key confirms",
+      "historical consistency"
+    ],
+    "credits": [
+      {
+        "who": "agp1p7",
+        "role": "solution",
+        "note": "Recovered ABC 4th ed. (1881) name-indicated serial shifts (Edwin=-200, Charles=+50, Henry=-100)",
+        "date": "2027-01-02"
+      }
+    ],
+    "gaps": [
+      {
+        "item": "montagne (2x, Libro1.3), chantage (1x, Libro1.3), cendre (2x, Libro1.18; 2x, Libro2.420)",
+        "blocker": "no-key-material",
+        "detail": "French words absent from ABC 4th ed. (1881); fixed private supplement between Limantour and Cassel."
+      },
+      {
+        "item": "citation (1x, Libro1.18)",
+        "blocker": "open-codes",
+        "detail": "ABC 4th 03104 + 50 = 03154 Clergy prints 'South coast', incompatible with payee slot; likely private override or slip."
+      }
+    ],
+    "key_file": "key.tsv",
+    "texts": [
+      {
+        "doc": "Libro1.3",
+        "transcription": "transcription/limantour1893_caslob.txt",
+        "decryption": "decryption/limantour1893_caslob.txt",
+        "state": "read in part",
+        "language": "en",
+        "cipher_words": 24,
+        "holes": 3,
+        "read_share": 0.875,
+        "summary": "27 June 1893 cable from Limantour to Ernest Cassel ('Caslob') on export duty on silver after India closed its mints (26 June 1893), Asia's annual demand, and influence on their settlement agreement."
+      },
+      {
+        "doc": "Libro1.18",
+        "transcription": "transcription/limantour1893_caslob.txt",
+        "decryption": "decryption/limantour1893_caslob.txt",
+        "state": "read in part",
+        "language": "en",
+        "cipher_words": 13,
+        "holes": 3,
+        "read_share": 0.7692,
+        "summary": "28 June 1893 payment instruction under clause 2 of the 20 June contract for £193,312 due 30 June."
+      }
+    ],
+    "notes": "Primary #12927 (Libro1.3) plus companion Libro1.18. Sister cables Libro2.420 (Henry=-100), Libro2.426 (Alfred=+90), and Libro6.412 (Charles=+50) corroborate the system and are documented in NOTES.md without inflating the #12927 counts."
+  }
+}
