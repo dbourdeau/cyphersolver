@@ -140,7 +140,7 @@
   "human_role": "The contributor directed the work and sent it. No person has compared the figures with the scans or checked the reading.",
   "tools": [
    "decode.py (this folder)",
-   "control programs of the contributor (not in the folder)"
+   "control.py (this folder)"
   ],
   "models": [
    "Claude Opus 5.6 (claude-opus-5-6)"
@@ -191,7 +191,7 @@
    "technique": [
     "exhaustive search"
    ],
-   "what": "Free line breaks given to every other text: the dog page matches 125 of 126 fractions, the rest of the volume at most 61, two other railway guides 58 and 57, shuffled key letters at most 53 in 1000 trials.",
+   "what": "Free line breaks given to every other text: the dog page matches 125 of 126 fractions, the rest of the volume at most 61, two other railway guides 58 and 57, shuffled key letters at most 54 in 200 trials.",
    "result": "worked"
   },
   {

@@ -1,0 +1,192 @@
+{
+ "schema_version": 1,
+ "target": "psrbakunote1911",
+ "title": "A note smuggled out of the prison of Baku to A. A. Argunov, c. 1911 (IISG, ARCH01038, inv. 262, image 164)",
+ "documents": [
+  {
+   "id": "iisg262-164",
+   "read": "read",
+   "shelfmark": "Amsterdam, International Institute of Social History, Partija Socialistov-Revoljucionerov Archives, ARCH01038, inv. 262, image 164",
+   "date": "c. 1911",
+   "year": 1911,
+   "country": "Russia",
+   "route": "a prisoner in Baku, held as \"V. P.\" -> Andrei Aleksandrovich Argunov",
+   "language": "Russian",
+   "cleartext_in_document": "mostly clear",
+   "pages": 1,
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "The recipient's solution in pencil, on the sheet before the note (image 163).",
+    "partial": false
+   },
+   "length": {
+    "tokens": 129,
+    "distinct": 70,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "IISG image, copied by Claude for Aliaksei Karatynski; a second copy by the same model family, made without the first",
+    "image_quality": "fair",
+    "notes": "129 signs in both copies, two differences, both at struck-over figures. No person has checked the figures."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic"
+  ],
+  "summary": "A table of 12 rows, each an alphabet of 28 letters begun at a letter of the key word ВОЗДЕРЖИВАЮС[Ь]. Each letter is a fraction, row over place.",
+  "symbol_kind": "digits",
+  "digit_groups": {
+   "width": "row/place fractions",
+   "separation": "spaces"
+  },
+  "distinct_symbols": 70,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "keyword-derived",
+  "word_division": "none"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "where": "The recipient's pencilled solution, image 163 of the same file. No publication was found (web and this repository, 1 January 2027).",
+   "found": "before attempt",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "cleartext context"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Aliaksei Karatynski directed the work and sent it. No person has compared the figures with the scan or checked the reading.",
+  "tools": [
+   "solve.py (this folder)",
+   "decode.py (this folder)"
+  ],
+  "models": [
+   "Claude Opus 5.6 (claude-opus-5-6)"
+  ],
+  "first_date": "2027-01-01",
+  "last_date": "2027-01-02"
+ },
+ "solution": [
+  {
+   "date": "2027-01-01",
+   "kind": "solver",
+   "technique": [
+    "hill climbing",
+    "language-model scoring"
+   ],
+   "what": "A search for the 12 first letters on the fractions alone, scored with four-letter frequencies of 30 Russian novels. The first run, with seven trial alphabets, gave nearly the true key; with the alphabet corrected it gives the key word. The solution on image 163 had been seen, and was not given to the program.",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "The same search on the signs in 200 random orders; best -3.21 against -2.35 for the true order.",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "verification",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "The reading compared with the recipient's pencilled solution.",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-02",
+   "kind": "control",
+   "technique": [
+    "hill climbing",
+    "statistical test"
+   ],
+   "what": "solve.py: the search repeated with a small model made from a file of this repository. 11 of 12 rows from all signs; 9 of 12 from the address alone; 200 random orders, best -3.442 against -2.967.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "validation": {
+   "date": "2027-01-02",
+   "verdict": "pass",
+   "notes": "The contributor's own test (solve.py 200): the search finds 11 of the 12 rows, and scores 7.2 sd above its mean on the same signs in random order."
+  },
+  "class": "read",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "The key was found by a search on the fractions alone; the recipient's solution was known to the contributor's assistant but not given to the program.",
+  "key_evidence": "The twelve first letters make one Russian word, which the search was not told to look for, and the output agrees with the recipient's solution.",
+  "key_file": "key.tsv",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "verification": [
+   "key confirms",
+   "contemporary decipherment",
+   "matched control"
+  ],
+  "provenance": "contributed",
+  "fraction_read": 0.875,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "21 of 24 enciphered words (words.tsv); one word is cut off by a blot, one has a blotted figure, one has a slip of the writer.",
+  "credits": [
+   {
+    "who": "astronomer-alkor",
+    "role": "new cipher with solution",
+    "date": "2027-01-02",
+    "note": "The note, its key, transcription, reading and translation, with Claude."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "The word after Бакинск, and one figure of Персидской",
+    "blocker": "illegible",
+    "detail": "Under ink on the sheet."
+   },
+   {
+    "item": "The writer's real name",
+    "blocker": "no-key-material",
+    "detail": "He says that he has not been identified and signs \"the minor\"."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "iisg262-164",
+    "label": "Note from the prison of Baku, c. 1911",
+    "transcription": "transcription.txt",
+    "decryption": "decryption_shown.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "ru",
+    "state": "read",
+    "cipher_markup": "**",
+    "read_share": 0.875,
+    "cipher_words": 24,
+    "holes": 3,
+    "summary": "A prisoner in Baku tells Argunov that he is charged under article 132, that he is held under a name not his own and so is cut off from his family, and gives an address for harmless letters."
+   }
+  ]
+ }
+}

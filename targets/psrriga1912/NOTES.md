@@ -45,10 +45,10 @@ The writer had a later edition, about winter 1911-12, which was not found. In th
 
 - `python decode.py --check`: the decryption is the same; every value marked as print is on its printed line; every value marked as the writer's letter is in `period_letters.txt`; the words are counted again.
 - Guessed before, printed after: with the lines placed by the writer's letters alone, 22 of the 25 guessed fractions fall on lines that have one possible place, and all 22 agree with print. The other 3 also fit. On 300 random passages from other pages of the rules the same test gives 11%, and never more than 4 agreeing letters.
-- Control for free line breaks: with the start of the page and all line breaks left free, the dog page matches 125 of the 126 known fractions of page 26 (four slips of the writer corrected; 121 as he wrote them). The best place elsewhere in the same 1901 volume (975,000 letters) gives 61, two other railway guides 58 and 57, and the dog page with the key letters shuffled at most 53 in 1000 trials.
+- Control for free line breaks: with the start of the page and all line breaks left free, the dog page matches 125 of the 126 known fractions of page 26 (four slips of the writer corrected; 121 as he wrote them). The best place elsewhere in the same 1901 volume (975,000 letters) gives 61, two other railway guides 58 and 57, and the dog page with the key letters shuffled at most 54 in 200 trials.
 - № 6/1: letters inked on the sheets in the period («…ли ѣдет немедля», «получил», «не поѣдет») fall eight times on lines that begin as in 1901, and all eight agree. These letters had been seen before the page was placed, so this is not a blind test.
 - № 7/2: if every line may shift freely, other orders of the lines score as well as the true one. So only the long words and the unmoved lines support this letter.
-- The programs for the controls are not in the folder; the figures above are the contributor's.
+- `python control.py` (numpy, about ten seconds) repeats both controls on [the dog page](page26_1901.txt) and on [other pages of the same rules](rules_1901.txt); give it the machine-read text of the whole volume for the first one. Not in the folder: the two other railway guides and the test of № 7/2.
 - **Not checked:** no person has compared the figures with the scans or gone over the reading, and no historian or archivist has seen it. All of it was done by Claude and helper agents of the same model, directed by the contributor.
 
 ## Prior art
