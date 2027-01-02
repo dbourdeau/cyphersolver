@@ -18,9 +18,9 @@ CLERK = {
     "552": "Hulf", "706": "Capitain", "746": "Obristen", "747": "Obristen",
     "754": "Ordre", "774": "Paderborn", "775": "Paderborn", "790": "Pferdt",
     "798": "Pferdt", "850": "Rath", "856": "Reuterey", "860": "Regiment",
-    "861": "Regiment", "882": "ruhort", "904": "Ruden", "905": "Ruden",
+    "861": "Regiment", "882": "Rehnen", "904": "Ruden", "905": "Ruden",
     "974": "Stücke", "1060": "Volck", "1061": "Volck",
-    "XX": "Werlen", "B": "Cosfelt", "D": "Lippstat", "hook": "Lippstad",
+    "XX": "Werlen", "B": "Cosfelt", "D": "Lipstat", "hook": "Lipstad",
 }
 
 
@@ -53,8 +53,8 @@ def position_word(group):
     if token is None:
         return "~", True
     token = {
-        (10, "860"): "Regiments", (10, "240"): "Compagnie",
-        (19, "240"): "Compagnie", (23, "974"): "Stück",
+        (10, "860"): "Regiments", (10, "240"): "Compagnie", (5, "240"): "Compagnie",
+        (19, "240"): "Compagnie", (23, "974"): "Stück", (20, "974"): "Stück",
     }.get((page, sign), token)
     uncertain = sign in {"XX", "882"} or (page, sign) in {
         (20, "974"), (22, "850"),
@@ -103,6 +103,7 @@ if __name__ == "__main__":
     args = parser.parse_args()
     edition = {int(r["image"]): r["german"] for r in read("readings/editorial-pages.tsv")}
     groups = read("verification/agreement.tsv")
+    settled = {(int(r["image"]), r["word"]) for r in read("verification/image-check.tsv")}
     out = io.StringIO()
     writer = csv.writer(out, delimiter="\t", lineterminator="\n")
     writer.writerow(("text", "image", "editorial_word", "flags"))
@@ -111,7 +112,8 @@ if __name__ == "__main__":
         flags = sum(bool(row[2]) for row in assessed)
         print(f"{label}: {flags} flags in {len(assessed)} editorial word places")
         for page, word, flag in assessed:
-            assert not flag or word.startswith("[?"), (page, word, flag)
+            # A flag on an unmarked word must have been settled on the image (verification/image-check.tsv).
+            assert not flag or word.startswith("[?") or {(page, word), (page - 1, word)} & settled, (page, word, flag)
             writer.writerow((label, f"{page:04d}", word, flag))
     target = ROOT / "verification/word-audit.tsv"
     if args.write:
