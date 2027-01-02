@@ -14,6 +14,22 @@
    ],
    "rows": [
     {
+     "target": "**UPA tactical sector 14 \"Asfalt\"**, 16 monthly returns of sub-units 39, 40 and 41, ЦДВР Lviv acdvr-31-12-001 to -019 (avr.org.ua; not a catalogue entry)",
+     "date": "Apr – Aug 1946",
+     "landed": "30 Dec 2026",
+     "extent": "complete",
+     "result": "**Key recovered from the ciphertext alone** by Andrew Beling (PR #5353, with AI agents): one false digit before and one after every figure. 813 of 824 figures; 31 of the 33 columns with a gain or a loss balance, at most 6 in 5,000 random sets; the losses of an ambush told in clear on 29 July 1946 stand in its tables. 11 figures illegible. Two entries of the archive's catalogue corrected.",
+     "where": "[`targets/asfalt1946/`](targets/asfalt1946/) · [write-up](https://cyphersolver.com/asfalt1946.html)"
+    },
+    {
+     "target": "**UPA unit \"Zhubry\"**, return of strength and ammunition in two copies, Western Ukraine, ЦДВР Lviv acdvr-31-12-021 and -022 (catalogue 13075)",
+     "date": "15 Apr – 3 May 1945",
+     "landed": "28 Dec 2026",
+     "extent": "complete",
+     "result": "**Key recovered from the ciphertext alone** by Feng-Yi Wang (PR #4715, with Gemini), after an unpublished note of the same rule here on 23 Dec 2026: three false digits stand before every figure. 104 of 104 figures; 18 of 19 columns balance, none of 5,000 random sets as well. Two figures doubtful (4 or 7). Column headings are numbers only.",
+     "where": "[`targets/zhubry1945/`](targets/zhubry1945/) · [write-up](https://cyphersolver.com/zhubry1945.html)"
+    },
+    {
      "target": "**Slips of the Socialist Revolutionary Party with contacts, lodgings and passwords**, IISG Amsterdam ARCH01038 inv. 743, images 92–97, 99–110 and 130–139 (catalogue 11849; Brice Dudout with Claude agents, PR #3176; figures by Tarruck Wheeler, issue #5175)",
      "date": "December 1907",
      "landed": "22 Dec 2026",
@@ -8348,6 +8364,14 @@
    ],
    "rows": [
     {
+     "target": "**Marqués de Falces → Marqués de Villagarcía**, Prague, Linz and Vienna, three letters, BNE MSS/7942 ff. 555–559, 599–602, 757–760 (not a catalogue entry)",
+     "date": "27 Apr 1680 – 10 Aug 1681",
+     "landed": "14 Dec 2026",
+     "extent": "complete",
+     "result": "**Key recovered based on adjacent plaintext**: the office decipherments bound beside the letters gave a table of 185 of 190 signs (fauxnatty, PRs #2410 and #2585; extended and tested by Brice Dudout, PRs #3711, #5008, #5457). Frozen test on f. 760r: 0.8832, best shuffled table 0.2570. 995 of 1,006 words, 942 by the rebuilt table alone. The Duke of Mantua and France, the anger of the Empress Leonor, Messinese plots. The content was known from the office. Open: five signs without a value, no check by a person.",
+     "where": "[`targets/falces1680/`](targets/falces1680/) · [write-up](https://cyphersolver.com/falces1680.html)"
+    },
+    {
      "target": "**Phipps (Khartoum) → Slatin (Cairo)**, telegram 499, Durham University Library, Abbas Hilmi II papers, HIL/65/157–160 (not in the catalogue; Andrew Beling with AI agents)",
      "date": "12 May 1913",
      "landed": "12 Dec 2026",
@@ -13802,6 +13826,14 @@
    ],
    "rows": [
     {
+     "target": "**Dalkovsky, cipher section of the Kyiv Military District → First Cavalry Corps, no. 157/ch**, CAW-WBH NDWP Division II, I.301.8.657 part 1, PDF p. 126 (catalogue 9598)",
+     "date": "13 Feb 1922",
+     "landed": "22 Dec 2026",
+     "extent": "complete",
+     "result": "**Read with known key**: the Series G square of Craig Vander Galien (seriesg1922) applied unchanged by Brice Dudout with Claude (PR #3160); 32 of 36 words sure, two probable, two address codes (7116, 6116) open. The clerk asks for garbled telegrams nos. 82/Sh and 234/Sh to be repeated.",
+     "where": "[`targets/kyiv1922no157/`](targets/kyiv1922no157/) · [write-up](https://cyphersolver.com/seriesg1922.html)"
+    },
+    {
      "target": "**The Lord's Prayer written backwards**, Paris, BnF, Latin 7161, f. 88v (CoMMA sweep; not a catalogue entry)",
      "date": "15th century",
      "landed": "1 Jan 2027",
@@ -16624,6 +16656,14 @@
     "Where"
    ],
    "rows": [
+    {
+     "target": "**Árpád → Margitka Sziber**, two Hungarian postcards with lines in digits, Mezőkövesd → Szomolya, Tobias Schrödel collection, HCPortal 1172 and 1173 (catalogue 7187 and 7188)",
+     "date": "2 Nov 1915 and 25 Nov 1916",
+     "landed": "19 Dec 2026",
+     "extent": "complete",
+     "result": "**Read from existing decipherment**: Tomáš Pavuk (JOPPA5/hcsolve, hcp-1172 and hcp-1173) read both cards first. New transcription mark by mark and key table by Feng-Yi Wang (PR #2931, with Gemini); *te is írjál* improved. 28 of 32 cipher words. \"You too should always write in numbers, so that no one can read it!\" We read the date of the second card as 25 November 1916; HCPortal has 25 May. Open: three slips, one stray sign, two signs under a printed mark.",
+     "where": "[`targets/sziber1915/`](targets/sziber1915/) · [write-up](https://cyphersolver.com/sziber1915.html)"
+    },
     {
      "target": "**Soviet liaison delegate (Slonim) → council of the 16th Army**, no. 119/k.d., keyword КУЗНЕЦ, three sendings, CAW-WBH I.301.8.664/4 pp. 51–52 and 665/1 pp. 19–24 (not in the catalogue; contributed by Tarruck Wheeler, issue #5808)",
      "date": "9–13 Dec 1920",

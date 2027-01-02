@@ -1,6 +1,6 @@
 # No. 157/ch, Kyiv, 13 February 1922 (lead 9598)
 
-Status: read in part.
+Status: read (32 of 36 words; "read in part" under the bar before 1 Jan 2027).
 
 Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
 
@@ -30,6 +30,13 @@ On 235/ch the reading was made before its gloss was found, and agrees with it.
 ## Prior work (searched 22 December 2026)
 - Part 2 of the file, all 140 pages at overview size: no copy of 157/ch seen. Other parts and other files were not searched, so a period reading may exist.
 - `research/leads.json`: 9598 only. DECODE public list (10,106 rows): nothing from this archive. Cryptiana (index, unsolved page): nothing. HCPortal AI register (2,184 entries): nothing.
+
+## Transcription doubts
+- `459356` (six-digit line, group 17) - read: ри-мь; checked: image, decode; the typed figure is clear, 459536 would give *повторить*; kept as typed, the word is marked probable.
+- `т` after "нр два" - read: т; checked: image, decode; a stray letter or a number broken off; marked probable.
+
+## Write-up
+Written up on 1 Jan 2027 as a section of the Series G page, `docs/seriesg1922.html#kyiv157`.
 
 ## Remaining gaps
 - 7116 and 6116 in the address - blocker: open-codes.

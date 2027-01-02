@@ -73,8 +73,9 @@
 <dt>The cipher</dt><dd>Each three-digit number from 001 to 900 stands for two Russian letters, found at the row and column of cell <em>n</em>&minus;1 in a row-major 30 &times; 30 square. A six-digit group holds two numbers. A thirtieth symbol, written &laquo;&#1101;&raquo;, often divides words.</dd>
 <dt>How it was deciphered</dt><dd>The square follows the Polish analysts&rsquo; gloss on message no. 32/ch of the same file, which reproduces 25 calibration values and eight separate letter pairs on its last line. The end of the alphabet was partly inferred on message 6959.</dd>
 <dt>What it says</dt><dd>Shklyar asks to have his division commander replaced; another order says that seed-grain trains for Soviet Russia are being robbed on the way and asks for guards and three-person commissions at the junctions.</dd>
+<dt>Added later</dt><dd>A fifth message in the same code, no. 157/ch of 13 February 1922, is in <a href="#kyiv157">its own section</a>. It is not part of the counts above.</dd>
 <dt>Still open</dt><dd>Damaged digits, the signatures of the Kyiv report, the missing opening of 6963 and the letter pairs at the end of the alphabet. No part reaches 80%.</dd>
-<dt>Credit</dt><dd>Craig Vander Galien (pull requests #1868 and #1891) directed AI tools (Codex, Claude, Gemini) that made the transcriptions, the key and the readings. The Polish analysts who glossed no. 32/ch supplied the calibration.</dd>
+<dt>Credit</dt><dd>Brice Dudout, with Claude, for the fifth message. For the rest, Craig Vander Galien (pull requests #1868 and #1891) directed AI tools (Codex, Claude, Gemini) that made the transcriptions, the key and the readings. The Polish analysts who glossed no. 32/ch supplied the calibration.</dd>
 </dl>
 </div>
 
@@ -123,6 +124,13 @@
 <li>The readings leave out telegraphic punctuation words and correct some slips without brackets: the project&rsquo;s key replay lists 78 of 669 words that differ from the key&rsquo;s output without a mark, mostly in 6962. This is a marking fault of the reading files, not a gap in the cipher.</li>
 </ul>
 <p>Each of these has an outside blocker, so the target is closed as a partial decipherment (53.8% of words) and not as a workable partial. Siblings, the glosses, known keys, print and a key rebuild were all done (NOTES.md, Escalation).</p>
+
+<h2 id="kyiv157">A fifth message: Kyiv, 13 February 1922</h2>
+<p>Another file of the same archive, I.301.8.657, part 1, holds one more message in this code: no. 157/ch, on PDF page 126, sent on 14 February 1922 and heard at Lw&oacute;w. Brice Dudout, working with Claude, transcribed it and applied Craig Vander Galien&rsquo;s square unchanged. 32 of its 36 words are sure (88.9%), two are probable and two are address codes without a value.</p>
+<blockquote><p>[&hellip;] [&hellip;] of the First Cavalry Corps. Kyiv, 13 February 22. Owing to garbling, please urgently [repeat?] no. 82/Sh, no. 2 [t?], no. 234/Sh. Acting head of the cipher section, staff of the Kyiv Military District, Dalkovsky.</p></blockquote>
+<p lang="ru" translate="no">&#1042;&#1074;&#1080;&#1076;&#1091; &#1080;&#1089;&#1082;&#1072;&#1078;&#1077;&#1085;&#1080;&#1103; &#1087;&#1088;&#1086;&#1096;&#1091; &#1089;&#1088;&#1086;&#1095;&#1085;&#1086; [?&#1087;&#1086;&#1074;&#1090;&#1086;&#1088;&#1080;&#1090;&#1100;] &#1085;&#1088; &#1074;&#1086;&#1089;&#1077;&#1084;&#1100; &#1076;&#1074;&#1072; &#1096;, &#1090;&#1095;&#1082;, &#1085;&#1088; &#1076;&#1074;&#1072; [?&#1090;], &#1085;&#1088; &#1076;&#1074;&#1072; &#1090;&#1088;&#1080; &#1095;&#1077;&#1090;&#1099;&#1088;&#1077; &#1076;&#1088;&#1086;&#1073;&#1100; &#1096;.</p>
+<p>So a cipher clerk is asking, in cipher, for garbled cipher telegrams to be sent again. The message has slips of its own: the word for &ldquo;repeat&rdquo; comes out as <em translate="no">&#1087;&#1086;&#1074;&#1090;&#1086;&#1088;&#1080;&#1084;&#1100;</em>, with an &#1084; where there should be a &#1090;, and a stray letter follows &ldquo;no. 2&rdquo;. The address is in a different code of four digits. Four of its six groups have a value in the Polish gloss on another telegram, no. 235/ch; 7116 and 6116 have none.</p>
+<p>One AI reader made the transcription and no person has checked it. Other parts of the file were not searched, so a reading from the time may exist. Transcription, decryption and test: <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/kyiv1922no157">targets/kyiv1922no157</a>.</p>
 
 <h2 id="ww1ciphers-readings">Readings on the WWI Cipher Repository</h2>
 <p>George Lasry reads these 4 messages further on the WWI Cipher Repository (ww1ciphers.com) than this page does, or reads them where this page had no reading. He asked on 30 December 2026 for them to be recorded here with his credit. His readings are copied, with the credit lines, in <a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/seriesg1922/ww1ciphers_lasry.md">ww1ciphers_lasry.md</a>; the counts are his. The share given on this page counts only the words that our own transcription and the square give; 107 of them were found with the help of his readings.</p>
@@ -689,13 +697,13 @@ George Lasry&#x27;s translation of his reading (ww1ciphers_lasry.md). It covers 
 <p class="muted">Transcriptions, key, readings and replay: <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/seriesg1922">targets/seriesg1922/</a> in the repository.</p>
 <!-- cite:start -->
 <details class="cite" id="cite"><summary>Cite this page</summary>
-<p class="citetext">Craig Vander Galien and George Lasry, “Four Soviet Series G radiograms, Ukraine, 1922”, Cyphersolver, posted 11 December 2026, updated 1 January 2027, repository commit 06d284d5f4, https://cyphersolver.com/seriesg1922.html.</p>
-<p class="citebtns"><button type="button" data-copy="Craig Vander Galien and George Lasry, “Four Soviet Series G radiograms, Ukraine, 1922”, Cyphersolver, posted 11 December 2026, updated 1 January 2027, repository commit 06d284d5f4, https://cyphersolver.com/seriesg1922.html.">Copy citation</button><button type="button" data-copy="@misc{cyphersolver-seriesg1922,
+<p class="citetext">Craig Vander Galien and George Lasry, “Four Soviet Series G radiograms, Ukraine, 1922”, Cyphersolver, posted 11 December 2026, updated 1 January 2027, repository commit 17dddd62a9, https://cyphersolver.com/seriesg1922.html.</p>
+<p class="citebtns"><button type="button" data-copy="Craig Vander Galien and George Lasry, “Four Soviet Series G radiograms, Ukraine, 1922”, Cyphersolver, posted 11 December 2026, updated 1 January 2027, repository commit 17dddd62a9, https://cyphersolver.com/seriesg1922.html.">Copy citation</button><button type="button" data-copy="@misc{cyphersolver-seriesg1922,
   author = {Craig Vander Galien and George Lasry},
   title = {Four Soviet Series G radiograms, Ukraine, 1922},
   year = {2026},
   howpublished = {Cyphersolver},
-  note = {posted 11 December 2026, updated 1 January 2027, repository commit 06d284d5f4},
+  note = {posted 11 December 2026, updated 1 January 2027, repository commit 17dddd62a9},
   url = {https://cyphersolver.com/seriesg1922.html}
 }">Copy BibTeX</button></p>
 </details>

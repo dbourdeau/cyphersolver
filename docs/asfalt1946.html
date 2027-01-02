@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Disguised strength returns of the UPA sector "Asfalt", 1946</title>
+<meta name="description" content="Sixteen monthly returns of men, weapons and ammunition from three sub-units of the Ukrainian Insurgent Army, April to August 1946. Every figure carries a false digit in front and another behind.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- site:nav -->
+<section class="hero">
+  <div class="cipherstrip" aria-hidden="true" translate="no">3259 &minus; 319 = 3249 &rarr; 25 &minus; 1 = 24</div>
+  <p class="kicker">Western Ukraine &middot; figures between two false digits &middot; April to August 1946 &middot; key recovered from the ciphertext alone</p>
+  <h1>Twenty-Five Men, Less One</h1>
+  <p class="sub">Monthly returns of a Ukrainian insurgent sector hide each number of men, weapons and rounds between two false digits.</p>
+  <p class="meta">Daniel Bourdeau</p>
+</section>
+
+<main>
+<div class="callout glance">
+<p class="gl-top"><strong>At a glance</strong><span class="gl-res">Key from the ciphertext alone &middot; 813 of 824 figures</span></p>
+<dl>
+  <dt>The documents</dt><dd>16 monthly returns of sub-units 39, 40 and 41 of the Ukrainian Insurgent Army (UPA), tactical sector 14 &ldquo;Asfalt&rdquo;, April to August 1946.</dd>
+  <dt>Where</dt><dd>Centre for Research of the Liberation Movement, Lviv, acdvr-31-12-001 to 019, sixteen of the nineteen numbers; scans in its electronic archive.</dd>
+  <dt>The cipher</dt><dd>Each figure in the tables has one false digit in front and one behind. 3249 means 24.</dd>
+  <dt>How it was deciphered</dt><dd>The tables are accounts. Once the two false digits are taken away, opening stock plus gains minus losses gives the closing stock in 31 of the 33 columns that record a gain or a loss.</dd>
+  <dt>What they say</dt><dd>Units of about twenty men, their weapons and rounds, and the losses of one ambush on 8 July 1946.</dd>
+  <dt>Still open</dt><dd>11 figures under ink blots or folds. The columns have numbers but no names, so most items cannot be named.</dd>
+  <dt>Credit</dt><dd>Andrew Beling found the returns, transcribed them, recovered the rule and built the tests, with AI agents.</dd>
+</dl>
+</div>
+
+<h2 id="ambush"><span class="num">01</span> One ambush, told twice</h2>
+<figure data-credit="Centre for Research of the Liberation Movement, Lviv, acdvr-31-12-006, via the Electronic Archive of the Ukrainian Liberation Movement (avr.org.ua, record 28212)"><img src="asfalt1946_table.jpg" alt="A typed table with numbers filled in by hand in violet ink: 3129, 339, 369 and so on, in rows marked a, b, v and g" loading="lazy"><figcaption>The weapons table of sub-unit 39, platoon 133, 29 July 1946. Rows: opening stock, received, lost, closing stock. In the column headed 17, 3129 less 319 leaves 3119: 12 less 1 is 11.</figcaption></figure>
+<p>The report of 29 July 1946 begins in clear. On 8 July a few riflemen were staying in a wood near the village of Berezyna. Three came up from their bunker and left their weapons inside. Soviet soldiers who had come for hay saw them and opened fire. One man was killed and two got away. The soldiers took a machine gun with 300 rounds, a submachine gun and a rifle.</p>
+<p>The disguised tables of the same report record the loss again:</p>
+<table>
+<tr><th>Column</th><th>Opening</th><th>Lost</th><th>Closing</th><th>True figures</th></tr>
+<tr><td>Men, 1</td><td translate="no">3259</td><td translate="no">319</td><td translate="no">3249</td><td>25 &minus; 1 = 24</td></tr>
+<tr><td>Weapons, 17</td><td translate="no">3129</td><td translate="no">319</td><td translate="no">3119</td><td>12 &minus; 1 = 11</td></tr>
+<tr><td>Weapons, 110</td><td translate="no">369</td><td translate="no">319</td><td translate="no">359</td><td>6 &minus; 1 = 5</td></tr>
+<tr><td>Weapons, 115</td><td translate="no">319</td><td translate="no">319</td><td>none</td><td>1 &minus; 1 = 0</td></tr>
+<tr><td>Weapons, 337</td><td translate="no">310509</td><td translate="no">33509</td><td translate="no">37009</td><td>1050 &minus; 350 = 700</td></tr>
+<tr><td>Weapons, 340</td><td translate="no">36209</td><td translate="no">31009</td><td translate="no">35209</td><td>620 &minus; 100 = 520</td></tr>
+</table>
+<p>One man and three weapons are missing in both accounts. The rounds do not match exactly: the story has 300 for the machine gun, the table 350 in one column and 100 in another. The table may include other rounds, but the report does not say.</p>
+
+<h2 id="key"><span class="num">02</span> The false digits</h2>
+<figure class="creveal" data-src="reveal/asfalt1946.json"></figure>
+<p>Sub-unit 39 was careless. It framed nearly all its figures with its own number, a 3 in front and a 9 behind. Sub-units 40 and 41 changed the false digits from figure to figure, which hides them better. The rule is the same in all three.</p>
+<p>In May 1946 the clerk of sub-unit 40 forgot it twice and wrote the total strength as a plain 24. The disguised figures beside it add up to 24. A month later the same total stands as <span translate="no">7248</span>.</p>
+
+<h2 id="checks"><span class="num">03</span> How sure it is</h2>
+<ul>
+<li><strong>The sums.</strong> With one digit removed at each end, 31 of the 33 columns with a gain or a loss balance. Any other way of cutting the figures balances at most 6. In 5,000 sets of random figures of the same lengths, never more than 6 did.</li>
+<li><strong>A test across units.</strong> The rule learned from sub-unit 39 alone balances 15 of 17 columns of the other two. Learned from those two, it balances all 16 of sub-unit 39.</li>
+<li><strong>From month to month.</strong> The closing figure of one month is the opening figure of the next in 270 of 279 cases.</li>
+<li><strong>Two readings of the scans.</strong> Every return was transcribed twice by AI agents, the second time by one that did not know the rule. Differences were settled on enlarged scans. No person has checked the figures against the scans.</li>
+</ul>
+<p>The two columns that do not balance look like slips of the clerk. In one, 7 men are added and the total stays at 5. In the other, a gain of 1 stands in the row for losses.</p>
+<p>337 more columns have only an opening and a closing figure, and in 336 the two agree. The exception is in the June return of platoon 134. One group of men falls from 13 to 12 there, and the clerk entered the loss only in the total.</p>
+
+<h2 id="strength"><span class="num">04</span> What the figures show</h2>
+<ul>
+<li><strong>Sub-unit 39, platoon 133:</strong> 24 men in May, 25 in June, 24 after the ambush in July, and 24 in August.</li>
+<li><strong>Sub-unit 39, platoon 134:</strong> 19 men in May, then 18 from June to August.</li>
+<li><strong>Sub-unit 40:</strong> 24 men in May, 21 by the end of June, and 21 in July and August.</li>
+<li><strong>Sub-unit 41:</strong> 22 men in every month from May to August.</li>
+</ul>
+<p>The headings on two scans also correct the archive&rsquo;s online catalogue. Record 28216 is from platoon 134, not 133. Record 28220 runs to 31 July 1946, not 31 August.</p>
+
+<h2 id="open"><span class="num">05</span> What is still open</h2>
+<p>Eleven figures are hidden by blots, folds or overwriting. Parts of two more rows are folded under or cut off in the scans. The columns are numbered after a printed or agreed form that we have not seen, so the tables give amounts and not the names of the weapons. We found no earlier decipherment of these returns.</p>
+
+<h2 id="sources"><span class="num">06</span> Sources</h2>
+<ul>
+<li>Electronic Archive of the Ukrainian Liberation Movement: the 16 returns are records 28207, 28208, 28210 to 28213, 28215, 28216, 28218 to 28220 and 28222 to 28226, for example <a href="https://avr.org.ua/viewDoc/28212">28212</a> (the ambush), <a href="https://avr.org.ua/viewDoc/28218">28218</a> (the forgotten disguise) and <a href="https://avr.org.ua/viewDoc/28216">28216</a>.</li>
+<li>Andrew Beling, <a href="https://github.com/dbourdeau/cyphersolver/pull/5353">pull request 5353</a>.</li>
+<li>A return from the same collection with three false digits in front: <a href="zhubry1945.html">the unit &ldquo;Zhubry&rdquo;, 1945</a>.</li>
+</ul>
+<p class="muted">All 824 figures, both readings, the scripts and the tests are in <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/asfalt1946">targets/asfalt1946</a>.</p>
+</main>
+<!-- site:footer -->
+</body>
+</html>

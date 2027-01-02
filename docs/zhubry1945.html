@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Disguised returns of the UPA unit "Zhubry", April 1945</title>
+<meta name="description" content="A return of strength and ammunition from the Ukrainian insurgent unit Zhubry, 15 April to 1 May 1945, in two copies. Three false digits stand in front of every figure.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- site:nav -->
+<section class="hero">
+  <div class="cipherstrip" aria-hidden="true" translate="no">99220 &minus; 69118 &rarr; 20 &minus; 18</div>
+  <p class="kicker">Western Ukraine &middot; three false digits before each figure &middot; 15 April to 1 May 1945 &middot; key recovered from the ciphertext alone</p>
+  <h1>Three False Digits</h1>
+  <p class="sub">A platoon of the Ukrainian insurgent unit &ldquo;Zhubry&rdquo; counted its stock in the last weeks of the war, with three false digits before every number.</p>
+  <p class="meta">Daniel Bourdeau</p>
+</section>
+
+<main>
+<div class="callout glance">
+<p class="gl-top"><strong>At a glance</strong><span class="gl-res">Key from the ciphertext alone &middot; 104 of 104 figures</span></p>
+<dl>
+  <dt>The document</dt><dd>A return of strength and ammunition of the unit &ldquo;Zhubry&rdquo;, 2nd company, 2nd platoon, for 15 April to 1 May 1945, dated 3 May. Two handwritten copies survive.</dd>
+  <dt>Where</dt><dd>Centre for Research of the Liberation Movement, Lviv, acdvr-31-12-021 and 022; scans in its electronic archive.</dd>
+  <dt>The cipher</dt><dd>Three false digits stand in front of each true figure. 99220 means 20.</dd>
+  <dt>How it was deciphered</dt><dd>The tables are accounts. Without the first three digits, 18 of the 19 columns that can be checked add up.</dd>
+  <dt>What it says</dt><dd>Small stocks coming in and going out. The columns have numbers but no names, so the items cannot be named.</dd>
+  <dt>Still open</dt><dd>Two figures that could end in 4 or 7, and one sum that is wrong on both copies.</dd>
+  <dt>Credit</dt><dd>Feng-Yi Wang solved it and wrote it up, with Gemini, independently of a note of the same rule made for this project five days earlier. Joshua Farrow read both copies a second time.</dd>
+</dl>
+</div>
+
+<h2 id="return"><span class="num">01</span> The return</h2>
+<figure data-credit="Centre for Research of the Liberation Movement, Lviv, acdvr-31-12-021, via the Electronic Archive of the Ukrainian Liberation Movement (avr.org.ua, record 28227)"><img src="zhubry1945_tables.jpg" alt="Two hand-drawn tables on brown folded paper, filled with small numbers of four to six digits" loading="lazy"><figcaption>Two of the seven tables on the first copy, III-a above and III-b below; the edge of III-d is at the right. The rows are marked a, b, v and g: opening stock, received, used, left.</figcaption></figure>
+<p>Two people signed the sheet, the commander and the sergeant-major. Seven tables fill it. Their headings are numbers only, which the reader had to look up in a form that we have not seen.</p>
+
+<h2 id="key"><span class="num">02</span> Finding the false digits</h2>
+<figure class="creveal" data-src="reveal/zhubry1945.json"></figure>
+<p>The rows give the rule away. What was there at the start, plus what came in, minus what was used, must equal what is left. The raw figures do not add up. Without their first three digits they do:</p>
+<table>
+<tr><th>Table, column</th><th>Opening</th><th>Received</th><th>Used</th><th>Left</th><th>True figures</th></tr>
+<tr><td>III-a, 2</td><td>none</td><td translate="no">35880</td><td translate="no">79565</td><td translate="no">87015</td><td>80 &minus; 65 = 15</td></tr>
+<tr><td>III-a, 10</td><td translate="no">5064</td><td translate="no">99220</td><td translate="no">69118</td><td translate="no">4106</td><td>4 + 20 &minus; 18 = 6</td></tr>
+<tr><td>III-b, 1</td><td translate="no">27822</td><td>none</td><td translate="no">93718</td><td translate="no">5764</td><td>22 &minus; 18 = 4</td></tr>
+<tr><td>III-d, 3</td><td translate="no">327500</td><td>none</td><td translate="no">400300</td><td translate="no">467200</td><td>500 &minus; 300 = 200</td></tr>
+</table>
+<p>18 of 19 columns balance this way. Cutting any other number of digits balances at most 7. None of 5,000 sets of random figures of the same lengths did as well.</p>
+
+<h2 id="open"><span class="num">03</span> What is doubtful</h2>
+<ul>
+<li><strong>A wrong sum.</strong> In table III-d, column 2, both copies have 3 less 2.5, and 1.50 left. That should be 0.5. The clerk made a mistake in one of the three figures.</li>
+<li><strong>Two figures.</strong> The last digit of table III-v, column 32, and of table III-b, column 16, could be a 4 or a 7. We read 7. No sum controls them. In the other 102 figures a second reading by Joshua Farrow agrees with ours.</li>
+<li><strong>The transcription.</strong> It was made with AI from the scans. A review on 29 December 2026 corrected seven figures, and two of those corrections change a value.</li>
+<li><strong>The false digits.</strong> In a few places the two copies differ, but only in the false digits. The true figure is the same.</li>
+</ul>
+
+<h2 id="sources"><span class="num">04</span> Sources</h2>
+<ul>
+<li>Electronic Archive of the Ukrainian Liberation Movement, records <a href="https://avr.org.ua/viewDoc/28227">28227</a> and <a href="https://avr.org.ua/viewDoc/28228">28228</a>.</li>
+<li>Feng-Yi Wang, <a href="https://github.com/dbourdeau/cyphersolver/pull/4715">pull request 4715</a>. The project&rsquo;s own note of the rule dates from 23 December 2026 and was not published on this site. Joshua Farrow, <a href="https://github.com/dbourdeau/cyphersolver/issues/5564">number 5564</a>.</li>
+<li>Returns from the same collection with one false digit at each end: <a href="asfalt1946.html">the sector &ldquo;Asfalt&rdquo;, 1946</a>.</li>
+</ul>
+<p class="muted">All 104 figures, the scripts and the test are in <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/zhubry1945">targets/zhubry1945</a>.</p>
+</main>
+<!-- site:footer -->
+</body>
+</html>

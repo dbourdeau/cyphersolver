@@ -218,9 +218,10 @@
    ],
    "what": "Recount after Daniel Bourdeau's rule in #4889: a word that a clear copy of the same message gives counts as read. Rebuilt table 942 of 1,006 words, with the original key sheet 943 (86 = auiso), with the office inserts 995. Criterion and holes hashed before the decisions, not blind. dudout/count-3012.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-01", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 2248 tokens, 185 types, es-golden-age-nospace order 4: reading -2.063 per letter; random keys -3.395 (z 11.9); key annealed onto shuffled ciphertext best -2.466 (mean -2.478, z 60.9); annealer on the real text -2.362. Verdict: pass.", "result": "worked"}
  ],
- "outcome": {
+ "outcome": {"validation": {"date": "2027-01-01", "model": "es-golden-age-nospace", "file": "validation.tsv", "tokens": 2248, "types": 185, "tokens_per_type": 12.15, "score": -2.063, "nulls": {"random keys": {"n": 200, "mean": -3.395, "sd": 0.112, "max": -3.156, "z": 11.9, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -2.478, "sd": 0.007, "max": -2.466, "z": 60.9, "p": 0.1429}}, "power": -2.362, "verdict": "pass", "notes": "claimed per-occurrence score -2.048; polyphony 0.004; 9 unread tokens left out; annealer on the real text from random keys reached -2.362"}, 
   "class": "read",
   "key": "partial",
   "method": "key recovered based on adjacent plaintext",
@@ -231,9 +232,7 @@
    "key recovered",
    "key extended or corrected"
   ],
-  "verification": [
-   "contemporary decipherment"
-  ],
+  "verification": ["contemporary decipherment", "statistical test"],
   "texts": [
    {
     "doc": "1680-04-27",
@@ -351,9 +350,9 @@
   ],
   "gaps": [
    {
-    "item": "Line ends lost in the binding, most of the 64 holes",
+    "item": "Line ends, many lost in the binding, most of the 64 holes",
     "blocker": "illegible",
-    "detail": "Mainly 757v and 760v. The insert has the words."
+    "detail": "45 of the 64 holes are at line ends, above all on ff. 558v, 757v and 760v. The insert has the words."
    },
    {
     "item": "Signs without a value: 304, 390, ahf, o, M",

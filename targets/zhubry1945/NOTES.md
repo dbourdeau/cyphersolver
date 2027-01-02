@@ -5,7 +5,7 @@
 ## Document & Source
 - **Archive & shelfmark:** Centre for Research of the Liberation Movement (ЦДВР), Lviv, `acdvr-31-12-021` and `acdvr-31-12-022`.
 - **Online scans:** Electronic Archive of the Ukrainian Liberation Movement (`avr.org.ua`), records [28227](https://avr.org.ua/viewDoc/28227) (copy 1) and [28228](https://avr.org.ua/viewDoc/28228) (copy 2) — two manuscript copies of the same strength and ammunition return.
-- **Date & unit:** Covering 15 April to 1 May 1945 (`за час від 15/IV до 1/V 1945 р.`), billet 3 May 1945 (`Постій, 3/V 1945 р.`), UPA unit **"Zhubry"**, 2nd company, 2nd squad (`Відділ "Жубри", 2 сотня, 2 чота`), signed by Commander and Sergeant-Major (*Bunchuzhnyi*).
+- **Date & unit:** Covering 15 April to 1 May 1945 (`за час від 15/IV до 1/V 1945 р.`), billet 3 May 1945 (`Постій, 3/V 1945 р.`), UPA unit **"Zhubry"**, 2nd company, 2nd platoon (`Відділ "Жубри", 2 сотня, 2 чота`), signed by Commander and Sergeant-Major (*Bunchuzhnyi*).
 
 ## Prior Work
 - D. Bourdeau noted the 3-dummy-digit prefix rule on 23 December 2026 in `research/hunt_2026-12-23/east_db/held.json` (catalogue #13075). This folder is an independent re-solution and full write-up (`first_break: false`).
@@ -27,6 +27,12 @@ All 52 uncontrolled single-row cells (tables `III-в`, `III-б` cols. 7–29, `I
 - **Table `III-г`:** Row 3 (`5976` -> `6`) stands in column `б` on both copies; row 6 (`7887` -> `7`) stands in column `а`.
 - **Table `V`:** Row 2 col. `а` reads `5783` (`3`): the last figure is open on the left on copy 2, and on copy 1 it differs from the `8` before it.
 - Because the document consists strictly of numbered columns without verbal column headings (keyed to a separate UPA quartermaster form), `texts[0].state` is marked `"not prose"`.
+
+## Transcription doubts
+- `3997` (III-в 32а) - read: `7`; checked: image, decode, transcription; the last figure can be 4 or 7, no sum controls it; second reading by Joshua Farrow (#5564) differs; stays doubtful.
+- `6317` (III-б 16а) - read: `7`; checked: image, decode, transcription; as above; stays doubtful.
+- `7687` (III-д 13г) - read: `7`; checked: image, decode, transcription; first figure, a false one, hard to read; 8 - 1 = 7.
+- `330[...]` (III-в 33а) - read: `3`; checked: image, decode, transcription; clipped by the fold on copy 1, clear as `3303` on copy 2.
 
 ## Verification
 - **Replay:** `docs/_replay.py zhubry1945 --check` confirms 104/104 cells exact (100.0%), 0.0% unmarked.
