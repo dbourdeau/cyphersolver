@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
-"""Word-level read-share counter for gronsveld1747 (NL-HaNA 1.10.29 inv. 3940).
+"""Word-level read-share counter for gronsveld1747 (NL-HaNA 1.10.29 inv. 3940 and 3994, and 1.01.02 inv. 6687).
 
 Counts every word inside ⟦ ⟧ in each *_reading.md file. Any word containing
 square-bracket markup ([word] or partial-word emendation like ordr[e]) is
 counted strictly as a hole (matching the conservative v2_score.py convention
-used by profile.json outcome.texts). Writes *_words.tsv and verifies that
-every document meets the 0.95 read bar.
+used by profile.json outcome.texts). Writes *_words.tsv. The letters of 1747 and of
+1748 (read with the 1747 key unchanged) are also totalled apart.
 """
 import argparse
 import pathlib
@@ -21,6 +21,19 @@ DOCS = [
     ("1747dec23", "gronsveld-1747dec23"),
     ("1747dec26", "gronsveld-1747dec26"),
     ("1747dec28", "gronsveld-1747dec28"),
+    ("1748jan02", "gronsveld-1748jan02"),
+    ("1748jan09", "gronsveld-1748jan09"),
+    ("1748jan13", "gronsveld-1748jan13"),
+    ("1748jan19", "gronsveld-1748jan19"),
+    ("1748jan29", "gronsveld-1748jan29"),
+    ("1748feb10", "gronsveld-1748feb10"),
+    ("1748mar02", "gronsveld-1748mar02"),
+    ("1748apr16", "gronsveld-1748apr16"),
+    ("1748apr23", "gronsveld-1748apr23"),
+    ("1748jun25", "gronsveld-1748jun25"),
+    ("1748jun29", "gronsveld-1748jun29"),
+    ("1748undated", "gronsveld-1748undated"),
+    ("1748jul07", "gronsveld-1748jul07"),
 ]
 
 # Split cipher text into word tokens while keeping [...] attached to its word
@@ -88,6 +101,10 @@ def main():
             dst.write_text(out_txt, encoding="utf-8")
 
     print("-" * 52)
+    for year in ("1747", "1748"):
+        rows = [st for d, _ in DOCS if d.startswith(year) for _, st in count_doc(d)]
+        r = rows.count("read")
+        print(f"{'all ' + year:12s} {len(rows):12d} {len(rows) - r:6d} {r:6d} {r / len(rows):10.3f}")
     print(f"{'TOTAL':12s} {tot_w:12d} {tot_h:6d} {tot_w - tot_h:6d} {(tot_w - tot_h) / tot_w:10.3f}")
     sys.exit(0 if ok else 1)
 

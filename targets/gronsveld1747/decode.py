@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Mechanical decoder for gronsveld1747 (NL-HaNA 1.10.29 inv. 3940, Oct-Dec 1747).
+"""Mechanical decoder for gronsveld1747 (NL-HaNA 1.10.29 inv. 3940, Oct-Dec 1747, and inv. 3994, 1748).
 
 Applies key.tsv mechanically to each *_transcription.txt file in this folder
 and writes *_decryption.txt. With --check, verifies exact byte-for-byte
@@ -20,9 +20,22 @@ DOCS = [
     "1747dec23",
     "1747dec26",
     "1747dec28",
+    "1748jan02",
+    "1748jan09",
+    "1748jan13",
+    "1748jan19",
+    "1748jan29",
+    "1748feb10",
+    "1748mar02",
+    "1748apr16",
+    "1748apr23",
+    "1748jun25",
+    "1748jun29",
+    "1748undated",
+    "1748jul07",
 ]
 
-TOKEN_RE = re.compile(r"\{[^}]+\}|[_^]?\d+|/:|:/|[,.;:!?]+|\S+")
+TOKEN_RE = re.compile(r"\{[^}]+\}|[_^¯]?\d+|/:|:/|[,.;:!?]+|\S+")
 
 
 def load_key(path=None):
@@ -43,7 +56,7 @@ def decode_line(body, key, series):
         if tok.startswith("{") and tok.endswith("}"):
             out.append(" " + tok + " ")
             continue
-        if re.fullmatch(r"[_^]?\d+", tok):
+        if re.fullmatch(r"[_^¯]?\d+", tok):
             if tok in key:
                 s = series[tok]
                 v = key[tok]
