@@ -7,6 +7,8 @@ Archivo Histórico Nacional, Madrid, ULTRAMAR,5339,Exp.49, "Telegramas a Filipin
 
 [Transcription](transcription.txt) · [code groups](key.tsv) · [key output](decryption.txt) · [reading](reading.md) · [English](translation.md) · [order test](order_test/order_test.json)
 
+Three telegrams of 1883 in the same book, with other numbers: [manila1883](manila1883/NOTES.md).
+
 ## What happened
 
 On 10 June 1895 the Minister of Ultramar sent two telegrams to the Governor General of the Philippines, mostly in clear, with the telling words in four-digit groups. One asks how many Mexican pesos the treasuries hold. The other asks about the steam engine of the Manila Mint and whether its staff can assemble the new presses.
