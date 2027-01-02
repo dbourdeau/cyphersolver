@@ -1,0 +1,10 @@
+# States General to Marselis and De Larrey, 27 February 1749: English translation of the part in cipher
+# Words in brackets in 1749feb27res_reading.md are translated from the clear text of the time.
+
+[in cipher] And that they, Messrs Marselis and de Larrey, are in that case authorised to establish again the said treaty of commerce of 1739 for the number of years it still has to run, and to have it put into effect; but if this could not be done so quickly, and some time should still be needed for it, that they shall then see to it at once and without loss of time that there be obtained for the present, separately and by a special act or declaration, the abolition of the fifty sols per ton (of one last) which at present is paid by this nation alone, although it has been freed from it for ever, not only by the said treaty of commerce but also by separate articles of the treaties of commerce of 11 April 1713 and 20 September 1697; and, as long as this charge remains, it cannot possibly go on sailing to France.
+
+Also exemption from the four sols per livre, which was not only stipulated in the said treaty of commerce but had been promised before in a separate act or declaration of 4 January 1717, without any relation to a temporary treaty of commerce and without any limit of time, together with the conclusion of the treaty of alliance between France, Great Britain and the State of the same 4 January 1717. That treaty has lately been renewed by the definitive treaty of peace concluded at Aix-la-Chapelle, so that there should be all the less objection to continuing the last-named exemption, (#) and other [securities] that since the signing of the preliminaries, or at least since the peace, have already been paid or given.
+
+And since these two matters are each a very great and daily burden on the commerce and navigation of these lands, they need not tie the one of these interim points to the other, but may press for and accept each separately.
+
+(#) [inserted at the sign] at least also for the time that the said treaty of commerce still has to run; both, if possible, with repayment of the money and release of the securities that for the one

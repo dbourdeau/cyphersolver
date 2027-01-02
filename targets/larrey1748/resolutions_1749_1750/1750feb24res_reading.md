@@ -1,0 +1,5 @@
+# States General to De Larrey, Paris, resolution of 24 February 1750, the part in cipher (NL-HaNA 1.01.02 inv. 4413, scan 244 right)
+# ⟦ ⟧ = written in numbers; the whole sheet is. The words stand as the code book gives them, in its spelling (resolutions.py).
+# [ ] = a word that the numbers, as written, do not give; it is taken from the clear text of the time (1750feb24res_clear_copy.txt). See slips.tsv. Punctuation and paragraphs are ours.
+
+⟦So men den oorlog met de Staat reekent begonnen te Sijn met de denuntiatie door de abt de la ville in den hage gedaen, dat zijne Aller Chr:e Majesteit de Staat voortaen niet meer Soude menagieeeren, daer in voor haer Ho: Mo: [geen] nadeel is, dat de prijzen voor die tijd genomen werden gerestitueert, en hij Heer de larreij in So verre daer toe Sal konnen komen om ook te spreeken over de prijzen voor den oorlog gemaekt; dog bij al dien men in Vrankrijk Soude willen rekenen van den dag der publicqatie van haer Ho: Mo: placaten tot het neemen van alle Fransche Schepen.⟧
