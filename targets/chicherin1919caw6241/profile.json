@@ -5,7 +5,7 @@
   "documents": [
     {
       "id": "6241",
-      "read": "read in part",
+      "read": "not read",
       "date": "1919-12-17",
       "year": 1919,
       "shelfmark": "CAW-WBH I.301.8.653/2, PDF pp. 20–21, 69–70, 107–108, 114–116. Radio 228, Copenhagen series 82.",
@@ -131,7 +131,7 @@
     }
   ],
   "outcome": {
-    "class": "read in part",
+    "class": "not read",
     "key": "recovered",
     "method": "key recovered from ciphertext-only",
     "method_basis": "The search fitted the ciphertext to transliterated Russian, varying width and column order. A separate adjacency beam search reproduced D27 without a crib. Published parallels entered after recovery.",
@@ -140,10 +140,10 @@
       "transcription",
       "key recovered"
     ],
-    "fraction_read": 0.481013,
+    "fraction_read": 0.360759,
     "fraction_read_method": "measured",
     "fraction_read_unit": "words",
-    "fraction_read_source": "114 of 237 cipher words across all three parts, including three isolated stops, MSK and tolko in the opening. Each corrected or doubtful word and each unsegmented loss of unknown word extent counts as one hole. Excludes clear text and separators.",
+    "fraction_read_source": "114 of 316 estimated cipher words across all three parts, including three isolated stops, MSK and tolko in the opening. Seven multi-word unread stretches of 20–160 cells carry estimated word counts [… N] rounded from cell length / 6.26 (the mean length of the 203 segmented words; 86 estimated unread words in place of 7 bare marks). Shorter 1–16 cell gaps (extent unknown where words run together) and corrected or doubtful words count as one hole each. Excludes clear text and separators.",
     "verification": [
       "key confirms",
       "statistical test"
@@ -193,7 +193,7 @@
       {
         "doc": "6241",
         "label": "Catalogue 6241 · 1919-12-17 · Chicherin → Litvinov, series 82",
-        "state": "read in part",
+        "state": "decoded, not read",
         "language": "ru",
         "clear_markup": ">",
         "transcription": [
@@ -205,10 +205,10 @@
         "reading": "reading_ru.md",
         "translation": "translation_en.md",
         "summary": "The opening preserves the call sign MSK and tolko (“only”) in a damaged radio passage. Two million was sent to Reich through Osipov and six hundred [thousand] through Rotkegel. Gruzenberg took one million in roubles and five hundred thousand each in Austrian crowns and valuables. The Swedes owe considerable sums, to be passed to the Dutch bureau. Money for France is to go via [Reich?], with notice to Holland. The Comintern favours admitting the German Independents without their right, Kautskyan wing, but for now takes a waiting position for fear of complications among the German Communists, and will answer the Independents after their official declaration. Neither the party, the Romanian committee nor Rakovsky gave [Kibich?] and Kagan any authority. The second continuation permits food and medicines across the [Finnish?] border and cites the Helsingfors paper Rassvet on Danish volunteers [going] to Murman. In English it gives a wavelength of 5,000 m, antenna power of 70 to 100-odd kW, damped spark and a 100 m antenna. The hours for sending press news abroad in Middle European time are unread. It asks for books, journals and stationery.",
-        "cipher_words": 237,
-        "holes": 123,
-        "read_share": 0.481013,
-        "note": "The maintainer review from #2079 applies to the earlier edition (113/221), before the opening was realigned. Both continuations are unchanged. The new radio fragment awaits review. Each gap of unknown extent counts once.",
+        "cipher_words": 316,
+        "holes": 202,
+        "read_share": 0.360759,
+        "note": "Whole-dispatch share is 114 of 316 estimated cipher words (36.1%, below the 40% read-in-part threshold) once the seven multi-word unread stretches of 20–160 cells carry estimated word counts [… N] (86 estimated words instead of 7 bare marks; shorter 1–16 cell gaps count once, extent unknown where words run together; sizing only the 365 received letters in those seven stretches likewise gives ~114/288, 39.6%). The maintainer review from #2079 applied to the earlier 113/221 count.",
         "reading_review": {
           "grade": "B",
           "by": "PR review of #2079 (AI agent, for the maintainers); not a person",

@@ -1,6 +1,6 @@
 # Hyde de Neuville to Guillemin, Washington, 26 January 1820 · 6155
 
-**Status: read in part.** The contemporary decipherment gives the core of the argument.
+**Status: read (102 of 114 cipher words, 89.5%; bar of 75% since 1 January 2027).** The contemporary decipherment gives the core of the argument.
 Hyde asks whether counsel could suggest, as his own idea, that Spain might give a large territory
 to France. Would France still decline advantages that could offend the United States if denied
 a right she considered indisputable? The clear pages concern French commercial privileges under
@@ -86,8 +86,8 @@ a mechanical lookup at 153 of 169 positions. The statistical result is **underde
 Refitting the key to shuffled groups scored better than the proposed assignments. The test adds
 no support to the archival reading. No held-out result is claimed.
 
-The strict count is **90 of 114 cipher words (78.9%)** by the repository’s word counter.
-All 24 holes are included, even words supplied by the contemporary note if the key gives
+The strict count is **86 of 114 cipher words (75.4%)** by the repository’s word counter.
+All 28 holes are included, even words supplied by the contemporary note if the key gives
 something different or the figures are doubtful. The counter splits on apostrophes and hyphens. Both readers saw Louisiane, but the marked 345? keeps it out of this count.
 The gap at the turn is charged once without adding a cipher group. The length of the five final
 groups in words is unknown. One bare mark counts the minimum of one word. Clear passages, dates,
@@ -95,8 +95,8 @@ signature and enclosures are excluded. The share measures different units from t
 
 **Clear-copy recount (30 December 2026, PR #4889 / #4993):** counting words that stand inline on
 the contemporary working decipherment of f. 86r (`contemporary.txt`, AMAE 340PO/A/144) brings
-the count from **90 of 114 (78.9%, 24 holes)** by the key alone to **103 of 114 cipher words
-(90.4%, 11 holes)** — still `read in part` (< 95%). All 24 key-alone holes are listed in
+the count from **86 of 114 (75.4%, 28 holes)** by the key alone to **102 of 114 cipher words
+(89.5%, 12 holes)**. All 28 key-alone holes are listed in
 [clear_words_2026-12-30.tsv](clear_words_2026-12-30.tsv) and verified by [recount.py](recount.py)
 (`python3 targets/hyde1818/recount.py --check`): 13 tokens across 12 inline places are counted
 (*avocat*, *Louisiane*, *une*, *Européenne*, *très*, *vraisemblable*, *parfaite*, *avantage*,

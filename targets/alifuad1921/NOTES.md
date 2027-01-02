@@ -1,6 +1,6 @@
 # alifuad1921: key B of the Ankara embassy letter cipher, Moscow 1921 (Polish intercepts, CAW I.301.8.658)
 
-Status: decoded, not read (key recovered; 154 of 463 cipher words, 33%, read with nothing supplied, holes in most
+Status: decoded, not read (key recovered; 148 of 463 cipher words, 32%, read with nothing supplied, holes in most
 sentences; not reviewed by a reader of Ottoman Turkish). Method: **key recovered from ciphertext-only**. Catalogue:
 **7003** (and four sheets of the same report that are not in the catalogue). Relabelled on 12 Dec 2026 by the
 maintainers from "read in part" to "decoded, not read"; the counts are unchanged.
@@ -101,7 +101,7 @@ Four reading files, one per stretch of the report; B-0327 and 7003 are read toge
 | `reading/B-0327_7003.md` | B-0327, 7003 | 167 | 128 | 0.2335 |
 | `reading/B-0330.md` | B-0330 | 82 | 42 | 0.4878 |
 | `reading/B-0331.md` | B-0331 | 151 | 97 | 0.3576 |
-| all | | 463 | 309 | 0.3326 |
+| all | | 463 | 315 | 0.3197 |
 
 Each `reading/*.md` has the Reading in Ottoman script, a Transliteration in modern Turkish letters and an English
 Translation with the same holes. The Reading is the edited text aligned letter by letter to the key's output

@@ -7,7 +7,7 @@ A numerical alphabet dominated by steps of five, with larger codes for unresolve
 | [Azul 554, ff. 42–43](https://biblioteca.acad-ciencias.pt/pacweb/files/ma0554_md.pdf#page=45), 30 March 1701 | 17 | [Reading](letters/17010330/reading.md) | [Translation](letters/17010330/translation.md) |
 | [Azul 554, ff. 46–47](https://biblioteca.acad-ciencias.pt/pacweb/files/ma0554_md.pdf#page=49), 6 April 1701 | 25 | [Reading](letters/17010406/reading.md) | [Translation](letters/17010406/translation.md) |
 | [Azul 554, ff. 225–226](https://biblioteca.acad-ciencias.pt/pacweb/files/ma0554_md.pdf#page=228), 26 April 1702 | 9 | [Reading](letters/17020426/reading.md) | [Translation](letters/17020426/translation.md) |
-| [Azul 554, ff. 272–273](https://biblioteca.acad-ciencias.pt/pacweb/files/ma0554_md.pdf#page=275), 31 July 1702 | 11 | [Reading](letters/17020731/reading.md) | [Translation](letters/17020731/translation.md) |
+| [Azul 554, ff. 272–273](https://biblioteca.acad-ciencias.pt/pacweb/files/ma0554_md.pdf#page=275), 31 July 1702 | 10 | [Reading](letters/17020731/reading.md) | [Translation](letters/17020731/translation.md) |
 
 ## Tests and counts
 
@@ -23,11 +23,11 @@ Strict words exclude the original clear writing. They count accepted historical 
 
 ## Remaining gaps
 
-Whole letters: 62 of 75 word slots are strict words (0.827; 61 before 22 December 2026, when the second sign of 31 July 1702 was corrected from 56 to 36 on the scan, so *nim* became *nam*). The word table divides every cipher group of each letter into word slots, and `replay.py` measures the share. Per letter: 30 March 1701: 17 of 23; 6 April 1701: 25 of 28; 26 April 1702: 9 of 13; 31 July 1702: 11 of 11. This is a lower bound: a word that reads only with a value settled after the test counts as a hole.
+Whole letters: 61 of 75 word slots are strict words (0.813; slot 6 of 31 July 1702, `boa`, gives `coa` under the pre-fit table `A.PHASE1_FROZEN_KEY.json` before `31 = b` was established, and is withheld alongside `bombas`; 61 before 22 December 2026, when the second sign of 31 July 1702 was corrected from 56 to 36 on the scan, so *nim* became *nam*). The word table divides every cipher group of each letter into word slots, and `replay.py` measures the share. Per letter: 30 March 1701: 17 of 23; 6 April 1701: 25 of 28; 26 April 1702: 9 of 13; 31 July 1702: 11 of 11. This is a lower bound: a word that reads only with a value settled after the test counts as a hole.
 
 - Code groups without a value: 8 word slots (the larger codes for names or powers, such as 139, 166, 169 and 170) - blocker: open-codes; the Fonte Arcada key has not been found (see Escalation); a value guessed from context would still count as a hole.
 - 26 April 1702: 61 and 91, in que and dezeia, unseen in the training letters (tentatively q and z) - blocker: no-key-material; two occurrences only; a clear copy or the key would confirm them.
-- Spelling under the frozen table: 3 word slots (liga twice and bombas, which read with 51 = l and 31 = b found after the fit) - blocker: no-key-material; 51 = l and 31 = b rest on these same letters; a clear copy (BNP COD. 9595–9599 or BnF Portugais 18) or the Fonte Arcada key would let them count.
+- Spelling under the frozen table: 4 word slots (liga twice, bombas, and boa, which read with 51 = l and 31 = b found after the fit) - blocker: no-key-material; 51 = l and 31 = b rest on these same letters; a clear copy (BNP COD. 9595–9599 or BnF Portugais 18) or the Fonte Arcada key would let them count.
 
 ## Escalation
 

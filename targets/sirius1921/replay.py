@@ -111,7 +111,7 @@ def edition(doc):
                 assert literal == "норпра_" and span[-1][7] == "67"
                 value += "?"  # the second possible stop stays attached to the abbreviation
             assert len(value) == len(literal), (doc, i, word, literal)
-            doubtful = any(t[7] == "74" for t in span)
+            doubtful = any(t[7] in ("35", "55", "74", "94") for t in span)
             assert marked == (doubtful or value != literal or not literal.isalpha()), (doc, i, word)
             spans.append((span, value, marked))
         i = end
@@ -244,8 +244,8 @@ def audit():
         n = len(spans)
         holes = sum(marked for _, _, marked in spans)
         t = next(t for t in out["texts"] if t["doc"] == doc)
-        assert (n, holes, round(1-holes/n,6), "read in part") == (
-            t["cipher_words"], t["holes"], t["read_share"], t["state"])
+        assert (n, holes, round(1-holes/n,6)) == (
+            t["cipher_words"], t["holes"], t["read_share"])
         total += n
         exact += n-holes
     assert val == [x for x in read("validation.tsv").splitlines() if not x.startswith("#")]

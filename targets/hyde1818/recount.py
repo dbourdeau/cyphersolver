@@ -61,7 +61,7 @@ def main():
     total = len(tokens)
     holes = {str(idx): tok for idx, (tok, st) in enumerate(tokens, 1) if st == "hole"}
     key_read = total - len(holes)
-    assert total == 114 and key_read == 90 and len(holes) == 24, (total, key_read, len(holes))
+    assert total == 114 and key_read == 86 and len(holes) == 28, (total, key_read, len(holes))
 
     cont_lines = (HERE / "contemporary.txt").read_text(encoding="utf-8").splitlines()
     cw_rows = read_tsv(HERE / "clear_words_2026-12-30.tsv")
@@ -95,7 +95,7 @@ def main():
 
     assert seen == set(holes), f"missing holes: {sorted(set(holes) - seen)}"
     with_clear = key_read + counted
-    assert with_clear == 103 and kept_open == 11, (with_clear, kept_open)
+    assert with_clear == 102 and kept_open == 12, (with_clear, kept_open)
 
     print(
         f"hyde1818: by the key alone {key_read}/{total} ({key_read/total:.4f}, {len(holes)} holes); "
@@ -105,7 +105,7 @@ def main():
     prof = json.loads((HERE / "profile.json").read_text(encoding="utf-8"))
     out = prof["outcome"]
     assert abs(out["fraction_read"] - with_clear / total) < 1e-5, out["fraction_read"]
-    assert "90" in out["fraction_read_source"], "profile.json fraction_read_source must retain key-alone count"
+    assert "86" in out["fraction_read_source"], "profile.json fraction_read_source must retain key-alone count"
     t = out["texts"][0]
     assert (t["cipher_words"], t["holes"]) == (total, kept_open), t
     assert abs(t["read_share"] - with_clear / total) < 1e-5, t

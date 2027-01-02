@@ -124,6 +124,8 @@ def verify():
     cipher, plain, shown, stations = [], [], [], []
     audit = rows('alignment.tsv')
     assert set(r['part'] for r in audit) == set(PARTS)
+    seg_lengths = [int(r['end']) - int(r['start']) + 1 for r in audit if r['latin'] not in ('-', 'x')]
+    mean_word_len = sum(seg_lengths) / len(seg_lengths)
     counts = {}
     poly, mechanical, readings = {}, [], {}
     for part, (ct, copies) in streams().items():
@@ -163,8 +165,11 @@ def verify():
                     supplied.append(ch if ch in values else '['+ch+']')
             words.append(cells)
             evidence = ''.join(supplied).replace('][', '')
+            words_here = 1
             if latin == '-':
-                assert state == 'unread' and label == r['evidence'] == '[…]'
+                words_here = round((b - a) / mean_word_len) if b - a >= 20 else 1
+                expected_gap = f'[… {words_here}]' if words_here > 1 else '[…]'
+                assert state == 'unread' and label == r['evidence'] == expected_gap
                 marked.append('#' * (b-a))
             elif state == 'unread':
                 assert label.startswith('[?') and r['evidence'] == '{'+evidence+'?}'
@@ -177,14 +182,14 @@ def verify():
                 assert label == '—'
             else:
                 assert (state == 'exact') == ('[' not in label)
-                counts[part][state] += 1
-                shown.append(label)
+                counts[part][state] += words_here
+                shown.extend(label.split())
         assert end == len(ct)
         mechanical.append((part, words))
         readings[part] = ' '.join(marked)
-    assert counts['opening'] == Counter(exact=5, corrected=10, unread=17)
+    assert counts['opening'] == Counter(exact=5, corrected=10, unread=91)
     assert counts['body'] == Counter(exact=75, corrected=13, unread=8)
-    assert counts['final'] == Counter(exact=34, corrected=47, unread=28)
+    assert counts['final'] == Counter(exact=34, corrected=47, unread=33)
     lost = sum(int(r['end'])-int(r['start'])+1 for r in audit
                if r['part'] == 'final' and r['status'] == 'unread')
     assert lost == 194
