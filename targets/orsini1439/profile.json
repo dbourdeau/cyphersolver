@@ -203,7 +203,7 @@
    "verdict": "weak",
    "notes": "claimed per-occurrence score -2.272; polyphony 0.0; 3 unread tokens left out; annealer on the real text from random keys reached -2.355"
   },
-  "class": "read",
+  "class": "read in part",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
   "method_basis": "Annealing on the signs with letter and word models of old Italian, no crib; nine signs, several of them seen once, were then set by hand from the sentence. The clear words around the cipher had been seen but were not given to the search.",
@@ -216,10 +216,10 @@
    "transcription",
    "key recovered"
   ],
-  "fraction_read": 0.9,
+  "fraction_read": 0.7667,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "27 of 30 cipher words exact under the key (decode.py --check). 23 are forced by the signs (77%); four are probable (per twice, voglete, grossi). Not counted: two single signs and h[ave]rli. The signs taken as nulls are not proved; if the three groups at the edges were words the count would be 27 of 33.",
+  "fraction_read_source": "23 of 30 cipher words (76.7%): decode.py --check prints 27, but four of these are probable only (per twice, voglete, grossi), and a probable word is a hole. Also not counted: two single signs and h[ave]rli. The signs taken as nulls are not proved; if the three groups at the edges were words the count would be 23 of 33 (69.7%).",
   "verification": [
    "historical consistency"
   ],
@@ -246,20 +246,20 @@
   ],
   "texts": [
    {
-    "doc": "1439-07-08",
+    "doc": "1439-07-08", "reading_review": {"grade": "B", "by": "PR review of #6170 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2027-01-02", "note": "Read whole. The Italian fits the clear words around the cipher; 23 of 30 words are forced by the signs, four more are probable, and the last clause is open."},
     "label": "Orsini to Cosimo de' Medici, 8 July 1439, postscript",
     "transcription": "transcription.txt",
     "decryption": "decryption.txt",
     "reading": "reading.txt",
     "translation": "translation.md",
     "language": "it",
-    "state": "read",
-    "read_share": 0.9,
+    "state": "read in part",
+    "read_share": 0.7667,
     "cipher_words": 30,
-    "holes": 3,
+    "holes": 7,
     "floor_used": false,
     "summary": "Orsini is negotiating to have many men-at-arms of great condottieri. He asks Cosimo whether he should see to getting them, and whether they are for Cosimo or for himself. One of his men, back from the Kingdom, reports on 300 of Micheletto's infantry or on Micheletto himself: not yet set out.",
-    "note": "27 of 30 cipher words exact under the key (decode.py --check). 23 are forced by the signs (77%); four are probable (per twice, voglete, grossi). Not counted: two single signs and h[ave]rli. The signs taken as nulls are not proved; if the three groups at the edges were words the count would be 27 of 33."
+    "note": "23 of 30 cipher words (76.7%): decode.py --check prints 27, but four of these are probable only (per twice, voglete, grossi), and a probable word is a hole. Also not counted: two single signs and h[ave]rli. The signs taken as nulls are not proved; if the three groups at the edges were words the count would be 23 of 33 (69.7%). Held at read in part, one state under its count: nine of the key's values were set by hand from the sentence, and docs/_validate.py gives \"weak\"."
    }
   ]
  }

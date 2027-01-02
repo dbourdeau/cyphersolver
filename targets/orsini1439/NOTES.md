@@ -1,6 +1,6 @@
 # Pietro Giampaolo Orsini to Cosimo de' Medici, Meldola, 8 July 1439: cipher postscript (catalogue 2948)
 
-Status: read. 27 of 30 cipher words (90%) come exactly from the key. 23 of them (77%) are forced by the signs; four are probable: *per* twice, *voglete* and *grossi*. The signs taken as nulls are not proved. If the three groups at the edges of the cipher (OO V, 9 8t and 9) were words, the count would be 27 of 33 (82%).
+Status: read in part. 23 of 30 cipher words (76.7%) are forced by the signs. `decode.py --check` prints 27, because four more words come from the key but are probable only (*per* twice, *voglete* and *grossi*) and are counted here as holes. The signs taken as nulls are not proved. If the three groups at the edges of the cipher (OO V, 9 8t and 9) were words, the count would be 23 of 33 (69.7%). The text is held one state under its count, because nine values of the key were set by hand from the sentence and the statistical test of the repository gives "weak".
 
 Orsini, count of Manoppello, is negotiating to take on men-at-arms from great condottieri, and asks Cosimo whether he should go ahead, and for whom.
 
