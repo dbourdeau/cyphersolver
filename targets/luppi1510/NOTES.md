@@ -8,6 +8,9 @@ third mission to France, from a Florentine chancery correspondent who signs "Lup
 gives the day and the year only (Florentiae xiiij 1510). [*Lettere*, II, p. 815, on the mission](https://machiavelli.sputnikdns.it/wp-content/uploads/2024/10/Lettere_Tomo-2.pdf#page=255)
 
 ## What is known (20 Nov 2026)
+- **Key and collation published first by Mark Vladimir Prizmic**, *La lettera cifrata di Luppi a Machiavelli (14 agosto 1510)*, Zenodo, 14 November 2026
+  (https://doi.org/10.5281/zenodo.24233381): the key, and a collation of all 40 cipher lines with the print. The date,
+  14 August, is Fachard's (2011). Found here on 2 January 2027.
 - **Printed deciphered.** Denis Fachard, ed., *Legazioni. Commissarie. Scritti di governo*, VI (Rome, 2011),
   document 269, pp. 490-492, prints the Italian and cites I/3, c. 1r and its attached copy. The note on p. 571 explains
   the asterisks around passages the editors deciphered. The edition supplies the month: "[14 agosto 1510]" (p. 492

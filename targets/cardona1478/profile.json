@@ -64,8 +64,8 @@
  },
  "conditions": {
   "prior_solution": {
-   "exists": "partial",
-   "where": "Glosses of the time on the leaf itself (partial). No modern reading found: García Larragan's post of 16 July 2026 covers catalogue 2854 only; web search 28 Nov 2026 found nothing. The sweep by Gemini 4 Carbon (via @tttzqw) (PR #1021) noted the glosses, without a reading.",
+   "exists": "online",
+   "where": "Glosses of the time on the leaf itself (partial). Mark Vladimir Prizmic published the key and a decipherment on Zenodo on 16 Nov 2026 (https://doi.org/10.5281/zenodo.24276851), before our work of 28 Nov 2026; found on 2 Jan 2027. García Larragan's post of 16 July 2026 covers catalogue 2854 only. The sweep by @tttzqw (PR #1021) noted the glosses, without a reading.",
    "found": "before attempt",
    "used": true
   },
@@ -230,6 +230,7 @@
   },
   "class": "read in part",
   "key": "partial",
+  "first_break": false,
   "method": "key recovered based on adjacent plaintext",
   "method_basis": "The key was rebuilt from the partial glosses of the time on lines L10-L17 and the clear Catalan around them, then tested on lines L01-L09 against the glosses there (held-out test passed). Every word counted as read is given by the key. Of the 70, 31 also stand under a gloss of the time that agrees (4 of them only under the head gloss read after the test); Camarata (three times) and pactat stand under glosses that write them otherwise (Ramacara, pagar), and the decode is given; the rest are given by the key where no gloss word stands. No word is counted as read from a gloss alone.",
   "contribution": [
@@ -278,6 +279,13 @@
    "key_after_test.tsv"
   ],
   "credits": [
+   {
+    "who": "prizmic",
+    "role": "prior solution",
+    "date": "2026-11-16",
+    "note": "Published the key, rebuilt from the same glosses, and the decipherment first; names the writer, Joan Ramon Folc de Cardona, Count of Prades, viceroy of Sicily.",
+    "source": "https://doi.org/10.5281/zenodo.24276851"
+   },
    {
     "who": "ajbeling",
     "role": "solution",

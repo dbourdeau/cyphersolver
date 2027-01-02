@@ -63,8 +63,8 @@
  },
  "conditions": {
   "prior_solution": {
-   "exists": "in archive",
-   "where": "f. 322r of BnF italien 1591 has the two passages in clear; it corrected three doubtful words. Mazzatinti 1887 'in cifre'; catalogue 1321 found no decipherment. Not seen: Ilardi (ed.), Dispatches ... of Milanese Ambassadors in France III (11 March - 29 June 1466; 1981), which covers this date, and Mandrot IV (1465-1466; 1923).",
+   "exists": "online",
+   "where": "f. 322r of BnF italien 1591 has the two passages in clear; it corrected three doubtful words. fofr published a decipherment of all 18 cipher lines on Zenodo on 17 Nov 2026 (https://doi.org/10.5281/zenodo.24317359), before our work of 12 Dec 2026; found on 2 Jan 2027. Mazzatinti 1887 'in cifre'; catalogue 1321 found no decipherment. Not seen: Ilardi (ed.), Dispatches ... of Milanese Ambassadors in France III (11 March - 29 June 1466; 1981), which covers this date, and Mandrot IV (1465-1466; 1923).",
    "found": "after reading",
    "used": true
   },
@@ -171,6 +171,7 @@
  ],
  "outcome": {
   "provenance": "contributed",
+  "first_break": false,
   "method": "read with known key",
   "method_basis": "The key in Cremona, ms. Albertoni 97, f. 150v (DECODE R10067), headed for Giovanni Bianco and dated 31 Aug 1465, matched to the letter by Andrew Beling. Three values and one sign were corrected from the text in clear on f. 322r.",
   "contribution": [
@@ -205,6 +206,13 @@
    }
   ],
   "credits": [
+   {
+    "who": "fofr",
+    "role": "prior solution",
+    "date": "2026-11-17",
+    "note": "Published a decipherment of all 18 cipher lines first, with the key of the same date in Tranchedino's register at Vienna (ÖNB Cod. 2398, f. 47r).",
+    "source": "https://doi.org/10.5281/zenodo.24317359"
+   },
    {
     "who": "contemporary",
     "role": "key or decipherment used",

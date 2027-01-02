@@ -253,7 +253,10 @@ Cardona's in the same cipher (none found in C_CRAR/000001).
 
 ## Prior work
 
-No reading of this letter found: García Larragan's post of 16 July 2026 covers 0024 (catalogue 2854) only; a web
+**Published first by Mark Vladimir Prizmic**, *A Ciphered Letter of the Count of Prades, Viceroy of Sicily, to John II of Aragon*, Zenodo,
+16 November 2026 (https://doi.org/10.5281/zenodo.24276851). He rebuilds the key from the same glosses, reads the opening without glosses, and
+names the writer as Joan Ramon Folc de Cardona, Count of Prades. Our work is of 28 November 2026, as far as our notes show
+without sight of his paper. We found it only on 2 January 2027: our search had not covered Zenodo. García Larragan's post of 16 July 2026 covers 0024 (catalogue 2854) only; a web
 search on 28 Nov 2026 (Cardona 1478, Juan II, cifra) found nothing. The sweep by Gemini 4 Carbon (via @tttzqw) (PR #1021) noted the glosses and
 the Catalan; it did not transcribe or read the letter.
 

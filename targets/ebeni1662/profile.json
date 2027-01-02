@@ -124,8 +124,8 @@
  },
  "conditions": {
   "prior_solution": {
-   "exists": "partial",
-   "where": "A modern pencil hand on the originals glossed the greeting of R4947 and named the writer of R4945 and R4946; no full reading found (catalogue vetting 18 Dec 2026; web searches; Láng, Real Life Cryptology, 2018). Erdélyi országgyűlési emlékek XIII searched in full: not printed there. Teleki Mihály levelezése I-VIII (1656-1679) searched 21 Dec 2026: not printed there.",
+   "exists": "online",
+   "where": "Mark Vladimir Prizmic published transcriptions, decipherments and the key of all three letters on Zenodo on 13 and 14 Nov 2026 (https://doi.org/10.5281/zenodo.24204983 and https://doi.org/10.5281/zenodo.24233444), before our work of 21 Dec 2026; found on 2 Jan 2027. Before him, a modern pencil hand on the originals glossed the greeting of R4947 and named the writer of R4945 and R4946. Erdélyi országgyűlési emlékek XIII and Teleki Mihály levelezése I-VIII searched: not printed there.",
    "found": "during attempt",
    "used": false
   },
@@ -222,6 +222,7 @@
   "validation": {"date": "2026-12-21", "model": "hu-modern", "file": "validation.tsv", "tokens": 3888, "types": 26, "tokens_per_type": 149.54, "score": -2.366, "nulls": {"random keys": {"n": 200, "mean": -6.39, "sd": 0.463, "max": -4.945, "z": 8.7, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -4.732, "sd": 0.015, "max": -4.706, "z": 156.6, "p": 0.1429}}, "power": -2.366, "verdict": "pass", "notes": "claimed per-occurrence score -2.366; polyphony 0.0; 7 unread tokens left out; annealer on the real text from random keys reached -2.366"},
   "class": "read",
   "key": "recovered",
+  "first_break": false,
   "method": "key recovered from ciphertext-only",
   "method_basis": "Annealing on R4947 and R4945 without cribs gave the same 23 values from all eight starts, after ten plants and five shuffles; three rare signs from context; the frozen key then read the held-out R4946.",
   "contribution": [
@@ -257,6 +258,13 @@
    }
   ],
   "credits": [
+   {
+    "who": "prizmic",
+    "role": "prior solution",
+    "date": "2026-11-13",
+    "note": "Published transcriptions, decipherments and key of the three letters first (data 13 Nov, article preprint 14 Nov 2026, 10.5281/zenodo.24233444).",
+    "source": "https://doi.org/10.5281/zenodo.24204983"
+   },
    {
     "who": "bourdeau",
     "role": "new cipher",

@@ -58,9 +58,10 @@
  },
  "conditions": {
   "prior_solution": {
-   "exists": "no",
-   "found": "not found",
-   "used": false
+   "exists": "online",
+   "found": "after reading",
+   "used": false,
+   "where": "Muhammed Nazeem published the key and a reading, 138 of 140 words by his count, on Zenodo on 21 Oct 2026 (https://doi.org/10.5281/zenodo.23530452), before our work of 11 Dec 2026; found on 2 Jan 2027."
   },
   "inputs": [
    "images",
@@ -159,6 +160,7 @@
   "class": "read",
   "key": "partial",
   "key_file": "key/key_posttest.json",
+  "first_break": false,
   "method": "key recovered from ciphertext-only",
   "method_basis": "Two registered ciphertext-only annealing rounds missed their bars. The second yielded Polish fragments, and the key was then completed by hand on the same letter without a key sheet, decipherment or clear copy. The stamped blind prediction (40 of 43) checks the three tall sign shapes only. The later Polish statistical validation passed on the fitted text; held-out confirmation in the same alphabet and review of the reading by a person remain open.",
   "contribution": [
@@ -172,6 +174,13 @@
   "provenance": "contributed",
   "verification": ["statistical test"],
   "credits": [
+   {
+    "who": "nazeem",
+    "role": "prior solution",
+    "date": "2026-10-21",
+    "note": "Published the key and a reading of 138 of the 140 cipher words (his count) first.",
+    "source": "https://doi.org/10.5281/zenodo.23530452"
+   },
    {
     "who": "ajbeling",
     "role": "solution",

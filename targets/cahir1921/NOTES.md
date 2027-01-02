@@ -6,7 +6,9 @@ We call the message O4, its label in our plan of 14 Dec 2026. Two other messages
 
 ## Who read it before
 
-No reading is in the file, and none is known. The intelligence officer of the 2nd Southern Division, I.R.A., typed the message, with four others, into his despatch No. L 54 to G.H.Q. of 20 Dec 1921 ("during my absence, the following messages arrived"), without a reading. Mulcahy (Bureau of Military History WS 1468, p. 8) says of 1920-21 that "the military used playfair code ... almost impossible to decipher without the key". In this repository, oxfords1921 has mentioned the message since 14 Dec 2026 as fragments under PALSTER; no other reading is known.
+**Published first by Drew Carlson, *Police and army ciphers of the Irish War of Independence, 1920-1921*, version 1.0, Zenodo, 11 December 2026 (https://doi.org/10.5281/zenodo.25100937)**, who lists this message as read with certainty, in a second square. Our first version is of 22 December 2026, as far as our notes show without sight of his paper: a second, separate solution. We found it only on 2 January 2027: our search had not covered Zenodo.
+
+No reading is in the file. The intelligence officer of the 2nd Southern Division, I.R.A., typed the message, with four others, into his despatch No. L 54 to G.H.Q. of 20 Dec 1921 ("during my absence, the following messages arrived"), without a reading. Mulcahy (Bureau of Military History WS 1468, p. 8) says of 1920-21 that "the military used playfair code ... almost impossible to decipher without the key". In this repository, oxfords1921 has mentioned the message since 14 Dec 2026 as fragments under PALSTER.
 
 ## Document
 

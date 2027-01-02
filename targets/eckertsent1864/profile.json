@@ -161,9 +161,9 @@
  },
  "conditions": {
   "prior_solution": {
-   "exists": "no",
-   "where": "No clear text found in print or online. Clear drafts may lie in the War Department's press copies (National Archives, RG 107, M473) and T13 in Edwards and Steers (2009); neither was searched. The volunteers' transcript leaves the code words in.",
-   "found": "not found",
+   "exists": "partial",
+   "where": "At least 45 of the 59 telegrams were public before our work of 22 Dec 2026: 26 by cipher-lab (github.com/NoAutopilot/cipher-lab, by 10 Oct 2026), 14 by undeciphered.ca (github.com/prabal-rje/undeciphered-canada, 24 Nov 2026), 8 by Drew Carlson on Zenodo (11 and 14 Dec 2026, https://doi.org/10.5281/zenodo.25096062 and https://doi.org/10.5281/zenodo.25178391); two (T07, T08) by more than one. Listed in NOTES.md, compared on 2 Jan 2027. In print: part of T07 in a relay, OR I/39/3 p. 678. Clear drafts may lie in the War Department's press copies (National Archives, RG 107, M473) and T13 in Edwards and Steers (2009); neither was searched.",
+   "found": "after reading",
    "used": false
   },
   "inputs": [
@@ -224,6 +224,7 @@
  "outcome": {
   "class": "read",
   "key": "recovered",
+  "first_break": false,
   "method": "read with known key",
   "method_basis": "The War Department's own code books Nos. 1, 2, 5 and 9 survive filled in; each telegram's book is fixed by the number written over it or by its time and day words, which agree with the hour in clear.",
   "key_evidence": "The books themselves; the time words agree with the hours in clear, and the date words of No. 5 with the heading.",
@@ -333,8 +334,29 @@
   "provenance": "contributed",
   "credits": [
    {
+    "who": "noautopilot",
+    "role": "prior solution",
+    "date": "2026-10-10",
+    "note": "cipher-lab, ciphers/eckert-1864: 26 of the 59 telegrams, public by 10 Oct 2026 (list in NOTES.md).",
+    "source": "https://github.com/NoAutopilot/cipher-lab"
+   },
+   {
+    "who": "prabal",
+    "role": "prior solution",
+    "date": "2026-11-24",
+    "note": "undeciphered.ca: 14 of the 59 telegrams at least, public on 24 Nov 2026 (list in NOTES.md).",
+    "source": "https://github.com/prabal-rje/undeciphered-canada"
+   },
+   {
+    "who": "carlson",
+    "role": "prior solution",
+    "date": "2026-12-14",
+    "note": "Published 8 of the 59 before this folder: the arrest orders of 5 Nov 1864 (T07-T09; v1.0, 11 Dec 2026), and in v1.2 of 14 Dec 2026 T13, T16, T17, T54 and T59; also the vocabulary of Book No. 5.",
+    "source": "https://doi.org/10.5281/zenodo.25178391"
+   },
+   {
     "who": "ajbeling",
-    "role": "new cipher with solution",
+    "role": "solution",
     "date": "2026-12-22",
     "note": "Andrew Beling with AI agents: choice of the telegrams, readings on the images, the words of Book No. 5, search in print"
    },
