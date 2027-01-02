@@ -337,3 +337,83 @@ What would break it:
 
 Reproduce the controls: `dt/idp6.exe exhaustplant dt/plain_es.txt 5000 615 19 8 12 1 11` (from `dt/`), and
 the lag scan with the Python block recorded in the session (statistics against `corpus/es_2000.txt`).
+
+## Fifth session (1–2 Jan 2027): GPU double-columnar extensions, boundary/concatenation tests, alternative families, and statistical audit
+
+*Contributed by Álvaro Lozano Murciego (`elloza`), using five local NVIDIA GPUs (2× RTX 4090, 3× RTX 3090) with CUDA kernels (`exhaust2`, `exhaust2b`, `exhaust2_mix`, `dt_k1`), CPU solvers, and multi-model review (Gemini Neon, Claude Opus 5.5, local Qwen via OpenCode, Crux-Alpha). Still **not solved**; brute-force search is stopped here in favour of archival leads.*
+
+### 1. Calibration and extra-group blindness (why length matters)
+
+Both telegrams end in a group beginning `REF`: T1 `...FTULX REFLX`, T2 `...SATOB REFUD` (three aligned letters agreeing by chance roughly once in 1,000–3,000). On `telegram1.jpg`, group 113 (`RBEEP`, positions `560..564`) also carries a red ink stroke from the marginal `Aufgeber:` annotation. If an external group sits outside the transposition, column lengths of the second rectangle shift and an IDP search at `n = 615` loses power completely.
+
+Before claiming exclusions, power was calibrated directly against 40 Spanish prose plants per cell across 9 representative first-key widths (`w1 = 15..41`) at `w2 = 12` and `w2 = 13` (power = fraction of planted true keys beating the real telegram's best IDP score across all `w2!` permutations):
+
+| `w1` | `n=615` `w2=12` real / plant med (power) | `n=615` `w2=13` real / plant med (power) | `n=610` `w2=12` real / plant med (power) | `n=610` `w2=13` real / plant med (power) | `n=615` extra-group `w2=12` / `w2=13` power |
+|---:|---|---|---|---|---|
+| 15 | 2.9 / 235.4 (**1.000**) | 5.1 / 259.2 (**1.000**) | 8.2 / 216.3 (**1.000**) | 9.7 / 235.0 (**1.000**) | **0.000** / **0.000** |
+| 20 | 44.4 / 203.5 (**1.000**) | 50.0 / 213.7 (**1.000**) | 47.4 / 178.8 (**1.000**) | 53.0 / 216.6 (**1.000**) | **0.000** / **0.000** |
+| 25 | 83.8 / 192.4 (**0.950**) | 88.2 / 172.7 (**0.975**) | 86.8 / 199.3 (**1.000**) | 89.8 / 200.8 (**1.000**) | **0.000** / **0.000** |
+| 28 | 110.1 / 242.0 (**0.975**) | 113.0 / 240.8 (**1.000**) | 108.2 / 202.2 (**1.000**) | 119.6 / 161.7 (**0.875**) | **0.000** / **0.000** |
+| 31 | 129.0 / 223.5 (**1.000**) | 130.0 / 220.3 (**0.975**) | 127.2 / 196.0 (**0.950**) | 132.8 / 216.9 (**0.975**) | **0.000** / **0.000** |
+| 34 | 141.4 / 226.1 (**0.975**) | 153.4 / 228.9 (**0.975**) | 147.6 / 228.5 (**0.975**) | 156.5 / 226.6 (**0.900**) | **0.000** / **0.000** |
+| 37 | 163.7 / 178.7 (**0.675**) | 171.5 / 208.9 (**0.775**) | 167.0 / 216.2 (**0.850**) | 170.5 / 190.0 (**0.700**) | **0.000** / **0.000** |
+| 39 | 178.7 / 199.9 (**0.800**) | 183.9 / 204.5 (**0.750**) | 180.0 / 197.1 (**0.625**) | 181.8 / 197.5 (**0.700**) | **0.000** / **0.000** |
+| 41 | 190.9 / 257.9 (**0.950**) | 191.3 / 252.3 (**1.000**) | 187.1 / 211.4 (**0.825**) | 193.6 / 213.4 (**0.750**) | **0.000** / **0.000** |
+
+Two consequences follow directly from the calibration:
+1. **Extra-group plants (610-letter plant + 5 random letters, scored at 615) had `0.000` power in all 18 sampled cells (0/40 everywhere).** Earlier `n = 615` runs would have been completely blind if a trailing or interior five-letter group was outside the transposition.
+2. **At `w1 = 37–41`, wrong keys approach the true-key IDP band** (power drops to `0.625–0.850`, and in `n = 615` at the complete `15 × 41` rectangle a wrong key scored 267.4 against a plant's 271.3). Accordingly, exclusions at large `w1` are probabilistic with the per-cell power above, not absolute.
+
+### 2. Exhaustive GPU second-key searches (over 19,200 width/length/convention cells, 0 hits)
+
+All CUDA kernels match `dt/Idp2.cs` conventions: `MODE 0` = forward double columnar (`F.F`), `MODE 2` = columns-then-rows (`G.F`), `MODE 3` = rows-then-columns (`F.G`). Every variant passed planted controls (`rank 0 FOUND`) before sweeping:
+
+- **Controls (`w1 = 20, w2 = 11` unless noted):**
+  - `n = 610` `MODE 0` (`20 × 12`): `TOP 0 = 168.12`, next `87.86`, `rank 0 FOUND`.
+  - `n = 605` `MODE 0`: `223.55` (gap `62.44`); `n = 610` `MODE 2`: `252.45` (gap `3.59`, a near-duplicate key, so `MODE 2` detection relies on absolute score); `n = 610` `MODE 3`: `226.77` (gap `4.92`) — all `rank 0 FOUND`.
+  - `RBEEP` control: 610-letter plant + 5-letter insert at position 560 fails at `n = 615` (`TOP 0 = 46.85`, truth `rank −1`) and recovers at `n = 610` with pos `560..564` deleted (`TOP 0 = 207.00`, gap `90.25`, `rank 0 FOUND`).
+  - Concatenation control: 775-letter plant truncated to its 615-letter prefix fails (`TOP 0 = 37.75`, truth `rank 941,218`), and recovers on the full 775 letters in `MODE 0` (`272.98`, gap `107.71`), `MODE 2` (`340.40`, gap `179.45`), and `MODE 3` (`346.76`, gap `52.01`), all `rank 0 FOUND`.
+
+| Sweep | Ciphertext variant(s) | Convention / language | Coverage | Cells | Result |
+|---|---|---|---|---:|---|
+| Forward `n = 615` | `ct1.txt` (615) | `MODE 0`, Spanish | `w2 = 12–13 × w1 = 2–41` | 80 | No plant-like IDP score (`TOP 0` 190.9 / 191.3 at `w1 = 41`, smooth growth with `w1`). |
+| Forward `n = 610` (no `REFLX`) | `t1m5` (610) | `MODE 0`, Spanish | `w2 = 2–13 × w1 = 2–41` | 480 | No hit; max gap for `w2 ≥ 5` is 19.81 (`5 × 5`, `TOP 0 = −167.11`). |
+| Mixed `MODE 2` (`G.F`) | 615, 610 (`−REFLX`), 605 (`−FTULX REFLX`) | `MODE 2`, Spanish | `w2 = 2–13 × w1 = 2–61` | 2,160 | All `TOP 0 ≤ −126.6` (vs plant `+252.45`); flagged small-`w2` keys rank 18–555 on `T2`. |
+| Trimmed `MODE 0` (`F.F`) | 605 (`−FTULX REFLX`), 600 (groups 1, 3, 5 deleted) | `MODE 0`, Spanish | `w2 = 2–12 × w1 = 2–41` | 880 | Max gap 23.21 (`cat600 11 × 8`); `dt_k1` triage `perq ≤ −5.68`. |
+| Mixed `MODE 3` (`F.G`) | 610 (`w2 = 2–12`), 615 (`w2 = 11–12`) | `MODE 3`, Spanish | `w1 = 2–41` | 520 | Max gap 18.71 (`11 × 8`), max `TOP 0 = 182.77` (`41 × 12`). |
+| Romance languages | 615 and 610 | `MODE 0`, Italian, French, Portuguese, Latin (`lang/lexicons/`) | `w2 = 2–11 × w1 = 2–41` | 3,200 | Max gap 33.94 (`4 × 8`, Latin); `dt_k1` triage `perq ≤ −6.41`. |
+| Group 113 (`RBEEP`) deleted | `t1_norbeep` (610), `t1_norbeep_m5` (605) | `MODE 0/3` (`w2 = 2–12`, `w1 = 2–41`), `MODE 2` (`w2 = 2–13`, `w1 = 2–61`) | Full grid | 3,200 | At `20 × 11`: `33.2–38.3` (`MODE 0/3`), `−183.4/−212.7` (`MODE 2`) vs controls `207.0/252.5/226.8`; triage `perq ≤ −5.51`. |
+| `T1`/`T2` concatenations | `T1‖T2` and `T2‖T1` at 775 and 765 (without `REF..`) | `MODE 0/3` (`w2 = 2–12`, `w1 = 2–41`), `MODE 2` (`w2 = 2–13`, `w1 = 2–61`) | Full grid | 6,400 | At `20 × 11`: `−7.6..+12.0` (`MODE 0/3`), `−250.6..−229.2` (`MODE 2`) vs controls `273.0/340.4/346.8`; triage `perq ≤ −5.77`. |
+| `T2` head stripped | `T2[10:]` (150), `T2[12:]` (148), `T2[10:-5]` (145) | `MODE 0, 2, 3`, Spanish | `w2 = 2–10 × w1 = 2–30` | 2,349 | Max gap `≤ 10.17`; `TOP 0` follows short-column noise floor (`≤ 100.8` at 5 rows). |
+
+**First-key annealing on high-`w1` `TOP 5` `K2` candidates (`dt_k1.cu`).** A streaming GPU annealer with post-annealing cyclic-rotation scan and swap polish recovered planted `K1` at 100 % exact accuracy on `big35` (`−4.002`, `1M × 2`), `big38` (`−4.048`, `1M × 2`), and `big41` (`−4.087`, `2M × 1`). At the faster sweep budget (`100k × 2`), `big41` scored `perq = −4.371` without recovering the exact `K1` (`rank −1`), still >1.0 perq above noise. Across 893 `TOP 5 K2` candidates (`798` at `n = 610`, `w2 = 2–13 × w1 = 28–41`; `95` at `n = 615`, `w2 = 12 × w1 = 28–41` and `w2 = 13 × w1 = 37–41`), no candidate reached the `−4.90` re-run bar: best `perq = −5.425` (`n = 610`) and `−5.460` (`n = 615`). Because `big41` did not recover exact `K1` at `100k × 2`, this records **no plant-like quadgram score among the `TOP 5` `K2` sets**, rather than a universal `K1` exclusion.
+
+### 3. Additional non-double-columnar families tested on CPU (all with planted controls, 0 hits)
+
+- **Multi-language diagonal/lag checks:** Spanish, Italian, French, Portuguese, Latin, and Catalan (`z = −0.7..+1.4`); indicator-group trims (`a = 0..4` from start × `b = 0..4` from end, `max lag z ≤ 3.83`); `T2` head trims and regular periodic null deletions (`every k-th letter`, `k = 2..12`, all phases) — all noise.
+- **Polyalphabetic (`p = 2..30`) and monoalphabetic substitution + reversed columnar (`d = 1..300`):** flat column IC and alphabet-invariant bigram mutual information at shuffle level.
+- **Alternative transpositions (all validated on planted Spanish controls):**
+  - *Boustrophedon and disrupted single columnar* (`w ≤ 25`): noise.
+  - *Keyed Redefence* (`r = 3..15`): plant `+0.383`, real `−0.33..−0.61`.
+  - *Myszkowski with ties* (`w = 6..16`): plant `+0.383`, real `−0.33..−0.47`.
+  - *Turning Grille* (joint `T1 + T2`, sizes `6 × 6..14 × 14`): plant `+0.13..+0.40`, real `−0.21..−0.45`.
+  - *Nihilist transposition* (joint `T1 + T2`, `5 × 5..12 × 12`, both read orders): plant `+0.16..+0.40`, real `−0.36..−0.53`.
+  - *AMSCO* (`w = 5..15`, both 1-2 / 2-1 cell phases): plant `+0.10..+0.38`, real `−0.37..−0.57`.
+  - *Lane/parity pre-transforms* (273 inverse decimation `d = 2, 3, 4`, rail `3, 4`, width-`2/4` column transforms and segmented cuts across `T1`): none restores Spanish CV alternation or yields a columnar signal.
+
+### 4. Statistical audit of the two telegrams and codebook ruling
+
+- **Shared strings between `T1` and `T2` (Bean, issue #37) are the only solid statistical anomaly, and they are confined to the opening 12 letters of `T2`.** Against shuffles of the telegrams' own letters, ≥9 shared 4-grams has `p = 0.0017` and a shared 6-gram (`APMOEP`) has `p = 0.0077` (the two shared 5-grams lie inside `APMOEP` and are not independent). The seven independent anchors are `NOCU` (`T1[17]` / `T2[0]`), `OEPM` (`42` / `8`), `RAEA` (`164` / `128`), `APMOEP` (`263` / `5`), `TRSP` (`274` / `87`), `ISEE` (`464` / `138`), and `LNDN` (`569` / `38`). Three of them (`NOCU`, `APMOEP`, `OEPM`) pack into `T2[0:12] = NOCUOAPMOEPM` (`0/300` in stratified shuffles). **Once `T2[0:12]` is removed, only 4 shared 4-grams remain (`p = 0.15`, shuffle level).** No constant or affine modular alignment links the positions in `T1` and `T2`.
+- **Exploratory patterns that do not survive multiple-testing correction:**
+  - A local vowel/consonant period-4 alternation in `T1[56:272]` (including 15/15 vowels at stride 4 in `T1[91..147]`) has `p < 1/300` when testing mod 4 alone, but **`p ≈ 0.09` (27/300)** against shuffles when accounting for searching moduli `m = 2..12` across windows `W = 104, 156, 208`. It should not be treated as a proven structural feature.
+  - All 6 `X`s in `T1` fall in `T1[362..614]` (`~0.5 %` uncorrected), which is unremarkable once other letters and cut points are accounted for.
+- **Commercial codebooks (1937) are ruled out by the letter statistics:** superenciphered codes drop IC to `0.04–0.05` (observed `0.0695–0.071`); artificial 5-letter codewords produce flat consonants (~15 `W`s expected in 775 letters, observed **0 `W`**); English dictionary codes (ABC, Lieber) contradict `O = 11.2 %`; and unenciphered Spanish dictionary words would score as Spanish under the solvers already run.
+
+### 5. Updated status and archival next steps
+
+Exhaustive GPU search is concluded. Double columnar transposition with `w2 ≥ 14` (and non-dictionary keys) remains beyond practical ciphertext-only reach on 615 letters without depth or a crib (`w2 = 14` alone would take roughly two weeks on 5 GPUs while wrong-key IDP scores already approach the true band at large `w1`). The highest-value next steps are archival rather than computational:
+
+1. **The 2020 decipherment attempt** by Peter Heinzmann, Carlo Matteotti, Patrick Liniger, and Kandiah Viveksanth (cited in Bochsler, *Nylon und Napalm*, note 44) — contact Bochsler or the authors to check what methods or background material they had.
+2. **Additional Swiss Federal Archives (`E4320B`) dossiers** on Viktor/Werner Oswald, Hovag, or Emser Werke (the PTT routinely copied suspicious cables; a third ciphertext or parallel clear telegram could exist in a sibling file).
+3. **Nationalist headquarters telegram registers (Salamanca, January 1937)** at the Archivo General Militar de Ávila, and commercial registries identifying the holder of the telegraphic address **`BLUME` in Salamanca**.
+4. **William Higinbotham's transcription/comment** on Klaus Schmeh's Facebook post (confirming whether any context or notes accompany the transcription).
