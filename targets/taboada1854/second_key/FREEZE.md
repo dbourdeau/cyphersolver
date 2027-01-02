@@ -1,0 +1,7 @@
+# Freeze, taboada1854, 1 January 2027, before any blind copy was made
+Starting count (positional.tsv, verify_positions.py): 123 of 196 exact, 39 mismatches, 34 holes.
+Evidence used to write key v3: the printed photograph at 3x. Both earlier readers wrote one label "5" for two shapes, and merged 6 with b, 0 with others, l with b, g with 9 in places. No text was changed to fit; three signs get a value for the first time (6, 0, l), each fixed by two or more words.
+Test: two AI copyists, each alone, copy all 21 rows by shape from the image strips, with examples of shapes but no value, no language and no reading. They name any shape not in the examples themselves.
+Rule: a sign stands when both blind copies agree, or when one of them agrees with the cold reader's frozen copy of 12 December (where that copy's label can tell the shapes apart: not for 5/s). A word is READ when every sign stands and key v3 spells it. b/v is one sign: words with it are read, and are also counted apart. Everything else is a hole. The number of words each copyist gives alone is reported too.
+Word list: the 196 positions of positional.tsv, with these wordings declared now, before the copies: 49 esa -> ella; 74 Graca -> Grana (with n tilde); 160 Craves -> Chaves. 113 piezas, 132 Urqui-a, 179 (after Aqui) and 36 Pa- stay holes whatever the copies give.
+Control: key v3 with the values of the new and split signs (5, s, 6, 0, l, g, v) shuffled among themselves.

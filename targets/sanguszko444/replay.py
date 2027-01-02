@@ -15,8 +15,8 @@ if hasattr(sys.stdout, "reconfigure"):
     sys.stdout.reconfigure(encoding="utf-8")
 RECORDS = ("R7532", "R7533")
 DIVIDED = True
-POLYPHONY = {}
-SOURCES = {"key": "key.tsv", "transcription": ["R7532.txt", "R7533.txt"],
+POLYPHONY = {'g': ['b']}
+SOURCES = {"key": ["key.tsv", "key_second_value.tsv"], "transcription": ["R7532.txt", "R7533.txt"],
            "reading": ["reading_R7532.txt", "reading_R7533.txt"]}
 
 
@@ -25,8 +25,10 @@ def cipher_words(record, base=HERE):
     return [re.findall(r"[a-z0-9]+", group) for group in text.split("/") if group.strip()]
 
 
-def load_key():
-    return dict(line.split() for line in (HERE / "key.tsv").read_text(encoding="utf-8").splitlines())
+def load_key(path=None):
+    # the scored runs of 12 December 2026 keep the key they were run with
+    path = path or HERE / "key.tsv"
+    return dict(line.split() for line in path.read_text(encoding="utf-8").splitlines())
 
 
 def decisions(record):
@@ -102,7 +104,7 @@ def main():
     parser.add_argument("--corpus", type=Path, help="Directory of the eight hashed Gutenberg files")
     args = parser.parse_args()
     base = HERE if args.version == "working" else HERE / "evidence" / f"{args.version}-frozen"
-    key = load_key()
+    key = load_key() if args.version == "working" else load_key(HERE / "evidence/first-frozen/key-R7532.tsv")
     for rid in RECORDS:
         words = cipher_words(rid, base)
         body = decode(words, key)
@@ -115,9 +117,18 @@ def main():
             assert body == expected, rid
             marks = decisions(rid)
             assert len(marks) == len(words), rid
-            assert all(mark == "#" or mark == literal
-                       for mark, literal in zip(marks, body.split())), rid
-            print("sure", len(words) - marks.count("#"), "/", len(words))
+            exact = slips = 0
+            for mark, literal in zip(marks, body.split()):
+                if mark == "[...]":
+                    continue
+                if "[" in mark:
+                    slips += 1
+                    continue
+                # g stands for both m and b (POLYPHONY); everything else must be the table's own output
+                assert len(mark) == len(literal) and all(
+                    x == y or (y == "m" and x == "b") for x, y in zip(mark, literal)), (rid, mark, literal)
+                exact += 1
+            print("exact from the table", exact, "corrected slips, not counted", slips, "unread", marks.count("[...]"), "/", len(words))
     if args.corpus:
         controls(cipher_words("R7533", base), key, args.corpus)
 

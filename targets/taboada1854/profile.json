@@ -5,7 +5,7 @@
   "documents": [
     {
       "id": "aht-rojo-ii-f152",
-      "read": "read in part",
+      "read": "read",
       "shelfmark": "Archivo Histórico de Tucumán, Colección Anselmo Rojo, vol. II, f. 152, stamp 000153. Facundo Nanni, Andes 35(1), 2024, p. 98 fig. 3.",
       "date": "18 July 1854 (Nanni’s caption)",
       "year": 1854,
@@ -27,7 +27,7 @@
       },
       "transcription": {
         "by": "llm from images",
-        "source": "Two separate Sol high transcriptions of Nanni’s figure 3. Both froze the 21 visible baselines before reading the other pass.",
+        "source": "Two separate Sol high transcriptions of Nanni’s figure 3. Both froze the 21 visible baselines before reading the other pass. The count of 1 January 2027 uses two further blind copies by shape (second_key/).",
         "image_quality": "fair",
         "notes": "Short connected strokes and the handwritten corrections are sometimes indistinct. The caption date differs from the body’s stated weekday."
       }
@@ -37,9 +37,9 @@
     "types": [
       "monoalphabetic"
     ],
-    "summary": "A letter substitution using digit-like and cursive forms. The two label inventories differ for short and joined forms.",
+    "summary": "A letter substitution of 21 digit-like and cursive signs; b and v share one sign, ll and ñ have their own.",
     "symbol_kind": "digits and symbols",
-    "distinct_symbols": "unknown",
+    "distinct_symbols": 21,
     "diacritics": {
       "used": "unknown"
     },
@@ -72,7 +72,7 @@
       "Sol high"
     ],
     "first_date": "2026-12-12",
-    "last_date": "2026-12-12"
+    "last_date": "2027-01-01"
   },
   "solution": [
     {
@@ -109,25 +109,71 @@
       "kind": "verification",
       "what": "Replay all 196 positions with the frozen cold mapping. Mark 39 previously unbracketed mismatches and retain the 34 pre-existing holes.",
       "result": "partial"
+    },
+    {
+      "kind": "verification",
+      "what": "Separate merged shapes on the enlarged photograph, freeze the key, have two copyists copy the page by shape without values, decode both copies and count.",
+      "result": "worked"
+    },
+    {
+      "date": "2027-01-01",
+      "kind": "verification",
+      "technique": [
+        "statistical test",
+        "language-model scoring"
+      ],
+      "what": "Statistical validation (docs/_validate.py): 873 tokens, 21 types, es-modern order 4: reading -2.188 per letter; random keys -7.089 (z 6.1); key annealed onto shuffled ciphertext best -4.381 (mean -4.444, z 61.7); annealer on the real text -2.188. Verdict: pass.",
+      "result": "worked"
     }
   ],
   "outcome": {
-    "class": "read in part",
-    "key": "partial",
+    "validation": {
+      "date": "2027-01-01",
+      "model": "es-modern",
+      "file": "validation.tsv",
+      "tokens": 873,
+      "types": 21,
+      "tokens_per_type": 41.57,
+      "score": -2.188,
+      "nulls": {
+        "random keys": {
+          "n": 200,
+          "mean": -7.089,
+          "sd": 0.805,
+          "max": -5.018,
+          "z": 6.1,
+          "p": 0.005
+        },
+        "shuffled refit": {
+          "n": 6,
+          "mean": -4.444,
+          "sd": 0.037,
+          "max": -4.381,
+          "z": 61.7,
+          "p": 0.1429
+        }
+      },
+      "power": -2.188,
+      "verdict": "pass",
+      "notes": "claimed per-occurrence score -2.188; polyphony 0.0; 2 unread tokens left out; annealer on the real text from random keys reached -2.188"
+    },
+    "class": "read",
+    "key": "recovered",
     "method": "key recovered from ciphertext-only",
     "method_basis": "Both partial maps were developed from repeated ciphertext on the photographed face and probable Spanish words.",
-    "key_evidence": "The title and surname repeat on a separate lower stretch of the same face. The exact-crib-exclusion control supports the partial map within f. 152. The printed Urquiza comparison does not establish a full transfer.",
+    "key_evidence": "The title and surname repeat on a separate lower stretch of the same face. The exact-crib-exclusion control supports the partial map within f. 152. The printed Urquiza comparison does not establish a full transfer. The key of 1 January 2027 was frozen before two blind copies were made; both spell 182 of the 196 words (11 of them with b for v), against 104 on average when the values of the new and split signs are shuffled.",
     "contribution": [
       "transcription",
       "decipherment with ambiguous key",
       "key recovered"
     ],
-    "fraction_read": 0.6275510204081632,
+    "fraction_read": 0.872449,
     "fraction_read_method": "measured",
     "fraction_read_unit": "words",
-    "fraction_read_source": "positional.tsv and verify_positions.py count 123 exact frozen-cold matches and 73 holes across 196 editorial word positions.",
+    "fraction_read_source": "replay.py: 171 of 196 word positions spelled by the key of 1 Jan 2027 in both of two blind copies (154 with no sign marked doubtful); 11 more with b written for v are not counted; 123 with the cold key of 12 Dec 2026.",
     "verification": [
-      "matched control"
+      "matched control",
+      "statistical test"
     ],
     "provenance": "contributed",
     "credits": [
@@ -157,22 +203,22 @@
         "who": "ajbeling",
         "role": "transcription",
         "date": "2026-12-12",
-        "note": "Andrew Beling with AI agents, two frozen image transcriptions and a line-by-line collation."
+        "note": "Andrew Beling with AI agents: two frozen image transcriptions and a collation on 12 December 2026, two blind copies by shape on 1 January 2027."
       },
       {
         "who": "ajbeling",
         "role": "solution",
         "date": "2026-12-12",
-        "covers": "partial reconstruction of the photographed face",
-        "note": "Two partial readings, tested substitutions, and a conservative translation with numbered gaps. Historical priority remains unresolved."
+        "covers": "key and reading of the photographed page",
+        "note": "Two partial readings on 12 December 2026; the completed key, tested on two blind copies, on 1 January 2027. Historical priority remains unresolved."
       }
     ],
-    "key_file": "frozen/cold/INDEPENDENT_KEY.tsv",
+    "key_file": "key.tsv",
     "gaps": [
       {
-        "item": "Several short signs, joins and names on the visible face",
-        "blocker": "workable",
-        "detail": "The 39 new cold mismatches and 34 editorial holes are marked in Spanish and English. Positional replay gives the literal cold readings."
+        "item": "fourteen word positions",
+        "blocker": "illegible",
+        "detail": "listed in NOTES.md; six need a better photograph, the others are as the writer wrote or abbreviated them"
       },
       {
         "item": "Unphotographed context, possible adjacent leaves and sibling ciphertext",
@@ -181,7 +227,7 @@
       },
       {
         "item": "García Soriano’s exact-leaf coverage and the key’s identification",
-        "blocker": "workable",
+        "blocker": "needs-physical-access",
         "detail": "Compare the 1954 article and a dated sibling ciphertext before assigning historical priority or a key letter."
       }
     ],
@@ -189,19 +235,19 @@
       {
         "doc": "aht-rojo-ii-f152",
         "transcription": [
-          "frozen/first/literal.tsv",
-          "frozen/cold/COLD.txt"
+          "second_key/copy_1.txt",
+          "second_key/copy_2.txt"
         ],
         "decryption": "positional.tsv",
         "reading": "reading.txt",
         "translation": "translation.md",
         "language": "es",
-        "state": "read in part",
-        "read_share": 0.6275510204081632,
+        "state": "read",
+        "read_share": 0.872449,
         "cipher_words": 196,
-        "holes": 73,
-        "summary": "Manuel Taboada’s letter contains references to a general, the masorqueros, collecting a debt, and writing to Buenos Aires. Several words in those passages remain open under the frozen cold key.",
-        "note": "The source follows 21 baselines and 196 editorial word positions. Every original or new hole has one numbered English marker."
+        "holes": 25,
+        "summary": "Manuel Taboada confirms what Rojo told him of mazorqueros gathering in the littoral. He has asked General Alvarado for cannon powder for the forts, has written to Fragueiro and another man, perhaps Urquiza, to collect a debt, and waits for Chaves before writing to Buenos Aires.",
+        "note": "196 word positions on 21 rows; 14 open and 11 with b for v, bracketed in the Spanish and numbered in the English."
       }
     ]
   }

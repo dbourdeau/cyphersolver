@@ -1,13 +1,13 @@
 # English translation of the photographed face
 
-Each marker such as `[?1]` is an English gap keyed to the numbered Spanish position in the [full replay](positional.tsv). The earlier provisional translations of these gaps remain available in the [contextual edition](evidence/editorial-en.md).
+Words in square brackets are not counted as read; the number is that of the word in [positional.tsv](positional.tsv). Eleven of them (20, 27, 69, 80, 106, 107, 125, 143, 160, 190, 192) are spelled out by the signs with b where Spanish writes v, so their sense is not in doubt. Not checked by a person.
 
-**Rows 1–4.** [?1] [?2]. Carol and the others [?6] and pass through today, Monday. I have [?12] the [?15] discretion with [?17]. I have [?19] [?20] [?21] to the first, for General [?27]. I will [?28] directions to your [?32] for General [?36].
+**Rows 1-4.** [?1, perhaps July] [?2, perhaps fifteenth]. Carol and the others arrived, and pass through today, Monday. I have kept the discretion indicated with them. I have [?19, given] [20, various] errands to the first for General [27, Alvarado]. I will give directions for your letter to General [?36].
 
-**Rows 4–8.** I will [?38] your [?40] [?41] reading [?45] the [?47] [?48] [?49] well, which will be today [?53]. [?54] that [?57] tell me is quite [?62] [?63] the mazorqueros who are [?69] gathering in the [?73].
+**Rows 4-8.** That [?38, I will give] your letter after reading well all the [?47, points] in it, which will be today. Everything you tell me is very true about the mazorqueros who [69, are] gathering in the littoral.
 
-**Rows 8–11.** [?74] has not [?77] here. To [?80] I have given the [?85] of [?87] the [?89] to Córdoba. The [?96] has [?93] well with him and [?100].
+**Rows 8-11.** Graña has not [?77, come in] here. To [80, Varcena] I have given the idea of bringing the chambers to Córdoba ... the idea has taken well with him and Bustamante.
 
-**Rows 11–16.** I have asked [?103] General [?106] for [?107] for [?109] and some [?112] [?113] for the [?116]. … [?117] and [?119] [?120] in the [?123]. I will [?125] them crazy with [?128]. I have [?130] to [?132] and [?134], collecting the debt of a [?140] and more. [?143] has [?146] me [?147].
+**Rows 11-16.** I have now asked General [106, Alvarado] for cannon [107, powder] and a [?112, few] [?113, pieces] for the forts ... [?117, horses] and [?119, tools] are part of the request. I [125, will drive] them mad with requests. I have written to [?132, Urquiza] and Fragueiro, collecting the debt of a year and more. [143, Usandivaras] has pleased me greatly.
 
-**Rows 16–21.** I do not know what the [?149] are, including the senator. I am waiting for [?160] before writing to Buenos Aires, in addition to [?169] I have [?172] [?173] to [?175] the situation. Here [?179] [?180] [?181] of wretched schemes in [?185] [?186]. Each [?189] we [?190] [?191] [?192] [?193] of [?195] class.
+**Rows 16-21.** I do not know what the others are, including the senator. I am waiting for [160, Chaves] before writing to Buenos Aires, besides those I have sent before to [?175, describe] the field. Here [?179] other news of wretched speculations in every sense ... Every day we [190, go on] making [192, new] acquisitions of this kind.
