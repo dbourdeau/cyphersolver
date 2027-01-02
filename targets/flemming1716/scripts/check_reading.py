@@ -77,7 +77,8 @@ def check(doc):
         if not re.fullmatch(pattern(cipher), target, flags=re.S):
             bad.append((m.group(1), cipher, target))
         seen.update(rns)
-    missing = sorted(set(dec) - seen, key=int)
+    # a run that is only groups inked out on the page (a clear name stands above) needs no line in the reading
+    missing = sorted((r for r in set(dec) - seen if not re.fullmatch(r'(\[\?struck[^\]]*\])+', dec[r])), key=int)
     return bad, missing
 
 

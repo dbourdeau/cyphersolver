@@ -60,6 +60,8 @@ Duplicat runs 2-8 against first-copy runs 1-7, `collate.py`) (`collation/03-0321
   the P.S. was written out differently in the two copies). At two groups the Duplicat stays open and the first copy has
   a clear reading: 107 (run 4, Duplicat {107|102}) and 87 (run 8, Duplicat {87|82}). They are listed here, not used: the
   settled file was frozen before this collation.
+- **1 Jan 2027: 03-0377 re-made with key v3 and counted**: 57 of 72 cipher words (0.792), `reading/03-0377.md`; the figures in the table above are
+  those of key v1.
 - **03-0377 is a second copy of the Loss letter read in `../loss-aug1716/` as 03-0399** (file 0399, the chancery copy
   of PR #1585), enciphered afresh: only 24 of about 250 groups line up (`collation/03-0377_vs_03-0399_groups.txt`), yet
   the two decodes give the same French where both have cipher ("peu de fond à faire sur l'amitié de [196]",

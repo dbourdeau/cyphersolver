@@ -46,7 +46,8 @@ if __name__ == '__main__':
     print('doc\tgroups\tdoubtful\tcipher_words\tholes\tread_share\trepo_measure')
     for p in sorted((HERE / 'reading').glob('*.md')):
         doc = p.stem
-        g, d = groups(HERE / 'transcription' / (doc + '_settled.tsv'))
+        src = HERE / 'transcription' / (doc + '_settled.tsv')
+        g, d = groups(src if src.exists() else next(HERE.glob('*/transcription/' + doc + '_settled.tsv')))
         text = p.read_text(encoding='utf-8')
         w, h = own_count(text)
         repo = ''
