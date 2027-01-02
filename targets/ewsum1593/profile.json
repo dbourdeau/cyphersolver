@@ -177,7 +177,7 @@
    },
    "length": {
     "tokens": 460,
-    "distinct": 48,
+    "distinct": 49,
     "unit": "symbols",
     "measured": true,
     "file": "8929.txt"
@@ -336,38 +336,39 @@
    "what": "Issue #5207 (Vincent Johansson with Gemini): the disputed signs of 8924, 8925, 8926 and 8928 looked at again on the scans, both earlier transcriptions known: 291 of 302 words firm. The review ran key and counts; the image server refused the scans, so the counts of the folder stay.",
    "result": "partial"
   },
-  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 5 texts now read; class stays read in part. No word was read or counted again.", "result": "partial"}
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 5 texts now read; class stays read in part. No word was read or counted again.", "result": "partial"},
+  {"date": "2027-01-02", "kind": "transcription", "what": "Blind 4x scan re-read of 8929 cross-checked against Andrew Aymeloglu's second blind transcription (aaymeloglu/8929.words.txt): 3 merged gaps split (77 -> 80 words), 11 words raised, 3 words lowered ([wy?], [bregt], [ganilyck]), keeping [h?]ebben and [erholden?] open: 8929 49/77 -> 57/80 (0.7125, read in part); folder 403/481 -> 411/484 (0.849174).", "result": "worked"}
  ],
  "outcome": {
   "validation": {
-   "date": "2026-12-13",
+   "date": "2027-01-02",
    "model": "nl-1600",
    "file": "validation.tsv",
-   "tokens": 2957,
+   "tokens": 2956,
    "types": 47,
-   "tokens_per_type": 62.91,
-   "score": -2.221,
+   "tokens_per_type": 62.89,
+   "score": -2.224,
    "nulls": {
     "random keys": {
      "n": 200,
      "mean": -7.228,
-     "sd": 0.739,
-     "max": -5.324,
-     "z": 6.8,
+     "sd": 0.742,
+     "max": -5.312,
+     "z": 6.7,
      "p": 0.005
     },
     "shuffled refit": {
      "n": 6,
-     "mean": -4.601,
-     "sd": 0.023,
-     "max": -4.57,
-     "z": 103.6,
+     "mean": -4.625,
+     "sd": 0.031,
+     "max": -4.59,
+     "z": 76.4,
      "p": 0.1429
     }
    },
-   "power": -2.221,
+   "power": -2.224,
    "verdict": "pass",
-   "notes": "claimed per-occurrence score -2.221; polyphony 0.0; 52 unread tokens left out; annealer on the real text from random keys reached -2.221"
+   "notes": "claimed per-occurrence score -2.224; polyphony 0.0; 53 unread tokens left out; annealer on the real text from random keys reached -2.224"
   },
   "class": "read in part",
   "key": "partial",
@@ -378,7 +379,7 @@
    "transcription"
   ],
   "provenance": "contributed",
-  "fraction_read": 0.837838,
+  "fraction_read": 0.849174,
   "fraction_read_method": "measured",
   "fraction_read_source": "words.tsv covers every cipher run. Only intact unbracketed alphabetic words count. Hole sizes in unspaced stretches are editorial minima.",
   "fraction_read_unit": "words",
@@ -409,6 +410,13 @@
     "who": "vandergalien",
     "role": "solution",
     "note": "Transcription, application of the period key and bilingual edition with AI assistance."
+   },
+   {
+    "who": "aymeloglu",
+    "role": "transcription",
+    "date": "2026-12-23",
+    "note": "Second blind transcription of the seven letters (aaymeloglu/), agreeing on all 11 newly confirmed words in 8929.",
+    "source": "https://github.com/aaymeloglu/unsolved-ciphers/tree/main/nassau-ewsum-1593"
    },
    {
     "who": "johansson",
@@ -455,9 +463,9 @@
     "detail": "Torn paper, smears and faint strokes interrupt the supply, convoy and quarter clauses."
    },
    {
-    "item": "8929 L08, L11–13",
+    "item": "8929 L11–13",
     "blocker": "too-short",
-    "detail": "The isolated altosi, gesin and the fragment ending erholden kende lack a parallel to settle the division or intended wording."
+    "detail": "The isolated gesin and the fragment [seasswyn?] [erholden?] [kende?] lack a parallel to settle the division or intended wording."
    },
    {
     "item": "8929 L05, L09–10 and 8930 L07, L10 and PS02",
@@ -607,9 +615,9 @@
     "state": "read in part",
     "language": "nl",
     "summary": "Hold Gramsbergen for supplies. Razing it is an alternative under discussion. The intervening argument breaks off.",
-    "cipher_words": 77,
-    "holes": 28,
-    "read_share": 0.636364,
+    "cipher_words": 80,
+    "holes": 23,
+    "read_share": 0.7125,
     "reading_review": {
      "grade": "B",
      "by": "PR review of #2229 (AI agent, for the maintainers); not a person",
