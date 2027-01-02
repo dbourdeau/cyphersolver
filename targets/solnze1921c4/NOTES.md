@@ -1,6 +1,6 @@
 # SOLNZE C4 · Kopp and the Moscow return traffic, April–May 1921 (669, 6482, 9226)
 
-Status: in progress (decoded, not read as a whole: 6 of 49 words on the strict count; not written up, 15 December 2026)
+Status: decoded, not read (8 of 76 words, 10.5%, across all four decoded, not read telegrams on the strict count)
 
 Class since 1 Jan 2027: **decoded, not read (under 40% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
 
@@ -111,6 +111,6 @@ Human review: Craig Vander Galien reviewed this reading.
 
 ## Write-up check (15 Dec 2026)
 
-- Headline share: 6 of 49 estimated cipher words (12.2%), the documents counted as read in part only (README, "A reading must read"). The 8 of 76 above includes the documents marked decoded, not read.
+- Headline share (15 Dec 2026): 6 of 49 estimated cipher words (12.2%), the documents then counted as read in part only. Since 1 Jan 2027 all four documents are decoded, not read, and `profile.json` carries the all-texts decoded share, 8 of 76 (10.5%).
 - replay.py no longer hashes profile.json or NOTES.md (ledger files that change after the edition); the other hashes are kept.
 - M316-041-0778 opened and the page crop cut from it. No image of the CAW pages is published.

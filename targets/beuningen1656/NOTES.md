@@ -1,6 +1,6 @@
 # Coenraad van Beuningen to Johan de Witt, 1656–1657
 
-Three Copenhagen dispatches of 15 March 1656, 16 April 1656, and 9 December 1657 carry unglossed cipher passages; 31 of 35 cipher words are read verbatim from the key (16 of 17, 4 of 4, and 11 of 14; the four holes are one-group slips).
+Three Copenhagen dispatches of 15 March 1656, 16 April 1656, and 9 December 1657 carry unglossed cipher passages; 31 of 35 cipher words are read verbatim from the key (16 of 17, 4 of 4, and 11 of 14; the four holes are one-group slips). With the 10/20 February 1656 supplement below (37 of 38), all four counted letters total 68 of 73 cipher words (93.2%).
 On 16 April 1656, Van Beuningen reports that Cromwell promised a reply to Frederick III's letter about Sweden's alliance overture to Denmark and affairs in the Baltic.
 On 15 March 1656, he warns that Dutch moves will arouse jealousy in Copenhagen and deter Danish armaments; on 9 December 1657, Lord High Steward Gersdorff reads English envoy Meadowe's hint as referring to his proposed Anglo-Danish alliance (correcting Becker's 1847 paraphrase, which named Sweden).
 

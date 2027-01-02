@@ -674,7 +674,7 @@ def audit():
         sure = sum(ok for _, _, ok in spans)
         assert (n, n - sure, round(sure/n, 6)) == (text["cipher_words"], text["holes"], text["read_share"])
         result.append(f"{d}: {sure}/{n}, {n-sure} holes")
-        if text["state"] == "read in part":
+        if text["state"] in ("read", "read in part"):
             counted += sure
             total += n
         if val:

@@ -228,17 +228,22 @@ def main():
         measured[str(doc)] = measure(selected, words)
     measured['6978'] = check_6978()
     profile = json.loads((TARGET / 'profile.json').read_text())
-    counted = read = 0
+    counted = read = all_words = all_read = 0
     for t in profile['outcome']['texts']:
         n, h = measured[t['doc']]
         assert (t['cipher_words'], t['holes']) == (n, h), (t['doc'], n, h)
+        all_words += n
+        all_read += n - h
         if t['state'] != 'decoded, not read':
             counted += n
             read += n - h
         print(f"{t['doc']}: {n - h}/{n} cipher words read ({t['state']})")
+    assert (all_read, all_words) == (167, 506)
     out = profile['outcome']
-    assert out['fraction_read_unit'] == 'words' and out['fraction_read'] == round(read / counted, 6)
-    print(f'{read} of {counted} cipher words read in the counted telegrams ({read / counted:.1%}).')
+    expected = round(read / counted, 6) if counted else round(all_read / all_words, 6)
+    assert out['fraction_read_unit'] == 'words' and out['fraction_read'] == expected
+    if counted:
+        print(f'{read} of {counted} cipher words read in the counted telegrams ({read / counted:.1%}).')
 
 def measure(streams, words, skip=()):
     """(cipher words, holes) of one telegram's unglossed pair streams. Each exact word is one read word. Letters outside

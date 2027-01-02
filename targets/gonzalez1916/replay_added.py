@@ -235,7 +235,7 @@ def verify():
     expected = [l for l in (HERE / "validation.tsv").read_text(encoding="utf-8").splitlines() if not l.startswith("#")]
     if pairs != expected[-len(pairs):]:
         raise ValueError("validation.tsv differs from the transcriptions and the key")
-    every = profile["outcome"]["texts"]
+    every = [t for t in profile["outcome"]["texts"] if t.get("state") != "decoded, not read"]
     words = sum(t["cipher_words"] for t in every)
     if round(profile["outcome"]["fraction_read"], 4) != round((words - sum(t["holes"] for t in every)) / words, 4):
         raise ValueError("outcome.fraction_read differs from the recorded counts")

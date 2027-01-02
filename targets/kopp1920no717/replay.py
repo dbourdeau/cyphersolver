@@ -175,7 +175,10 @@ def check_all(print_grid: bool = False):
         assert (tx["cipher_words"], tx["holes"]) == (m["total"], m["holes"]), (doc, tx, m)
         assert tx["read_share"] == m["share"], (doc, tx["read_share"], m["share"])
 
-    assert prof["outcome"]["fraction_read"] == results["6634"]["share"]
+    counted = [results[doc] for doc in DOCS if text_by_doc[doc].get("state") != "decoded, not read"]
+    pool = counted if counted else list(results.values())
+    expected_fr = round(sum(m["read"] for m in pool) / sum(m["total"] for m in pool), 6)
+    assert prof["outcome"]["fraction_read"] == expected_fr
 
     sums = HERE / "SHA256SUMS.txt"
     if sums.exists():

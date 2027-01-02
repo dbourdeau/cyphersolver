@@ -1,6 +1,6 @@
 # SOLNZE C5 · Berlin–Moscow four-figure traffic, February–March 1921 (9219, 663/2 p. 15)
 
-Status: in progress (read in part: 17 of 50 strict words in 9219; no person has checked these readings yet, 28 December 2026)
+Status: decoded, not read (17 of 56 strict words, 30.4%, across both decoded, not read documents: 17 of 50 in 9219 and 0 of 6 in 663-2-p15; no person has checked these readings yet)
 
 Class since 1 Jan 2027: **decoded, not read (under 40% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
 
@@ -20,7 +20,7 @@ Polish military listening sheets in the Centralne Archiwum Wojskowe (CAW-WBH), W
 | 9219 | [663_2 p. 135–136](https://web.archive.org/web/20200706011032id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_663_2.pdf#page=135) | train | 17/50 | 33 | read in part | Kopp reports destroyers and cruisers sailing from Copenhagen toward Reval and `[?Kronstadt]`, expected naval reinforcements, and `[?provisions]` `[?support]` from `[?Finland]`. |
 | 663-2-p15 | [663_2 p. 15 mid](https://web.archive.org/web/20200706011032id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_663_2.pdf#page=15) | blind holdout | 0/6 | 6 | decoded, not read | Headless closing fragment signed Stepanov concerning a transport of `[?prisoners of war]`. |
 
-Across the complete edition **17 of 56 estimated cipher words** (30.4%), 39 holes (17 of 50, 34.0%, in the read-in-part text 9219). On the unchanged blind transcription of 9219 before post-key ink checks, `replay.py` gives 15 of 50 strict under the edition training counts (17 of 50 under the blind transcription's own counts), 25 selected literal words, and 32 of 48 exact content words.
+Across the complete edition **17 of 56 estimated cipher words** (30.4%), 39 holes (17 of 50, 34.0%, in 9219; 0 of 6 in 663-2-p15; both decoded, not read). On the unchanged blind transcription of 9219 before post-key ink checks, `replay.py` gives 15 of 50 strict under the edition training counts (17 of 50 under the blind transcription's own counts), 25 selected literal words, and 32 of 48 exact content words.
 
 ## Key and method
 

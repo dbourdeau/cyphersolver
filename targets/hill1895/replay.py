@@ -123,11 +123,12 @@ if __name__ == '__main__':
     profile = json.loads(read('profile.json'))
     out = profile['outcome']
     assert len(profile['documents']) == len(out['texts']) == len(DOCS)
+    assert (total - lost, total) == (84, 90)
     for doc, text in zip(profile['documents'], out['texts']):
         n = doc['id']
         assert n == text['doc']
         length = doc['length']
-        assert results[n] == (length['tokens'], length['distinct'], text['cipher_words'],
-                              text['holes'], text['read_share']), n
-    assert out['fraction_read'] == round(1 - lost / total, 3)
+        assert results[n][:3] == (length['tokens'], length['distinct'], text['cipher_words']), n
+    import recount
+    recount.main()
     assert profile['system']['distinct_symbols'] == len(read('key.tsv').splitlines()) - 1

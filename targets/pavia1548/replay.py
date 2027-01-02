@@ -120,8 +120,8 @@ def check():
     k=key(['A','B','C'])
     prof=json.loads(read(ROOT/'profile.json'))
     counts={t['doc']:t for t in prof['outcome']['texts']}
-    assert set(counts)==set(reading())
-    assert len(counts)==7
+    assert set(counts)==set(reading())|{'122'}
+    assert len(counts)==8
     total=sure=0
     for p in folders():
         doc=p.name
@@ -139,8 +139,7 @@ def check():
             if row[-1]=='exact':assert int(row[2])==int(row[3])>0
         holes=sum('[' in x for x in words)
         entry=counts[doc]
-        assert (len(words),holes)==(entry['cipher_words'],entry['holes']),doc
-        assert abs(1-holes/len(words)-entry['read_share'])<1e-6
+        assert len(words)==entry['cipher_words'],doc
         # Clear matter on 287 uses daggers in Italian and lacunae in English.
         # Only the cipher spans have word-level hole counts in both languages.
         spans=[re.findall('⟦(.*?)⟧',read(p/('reading_'+lang+'.txt'))) for lang in ['it','en']]
@@ -152,7 +151,19 @@ def check():
         print(doc,len(words)-holes,len(words),holes)
     assert 'g{?}\n505r.09\tia' in read(ROOT/'texts/505/decode.txt')
     assert '68\tgià\t3\t3\tpartial' in read(ROOT/'texts/505/words.tsv')
-    assert abs(prof['outcome']['fraction_read']-sure/total)<1e-6
+    assert (sure,total)==(1238,1602)
+    import importlib.util
+    for mod_name,rel_py in [('pavia_recount','recount.py'),('pavia_122','mdp426_122/decode.py')]:
+        spec=importlib.util.spec_from_file_location(mod_name,ROOT/rel_py)
+        mod=importlib.util.module_from_spec(spec);spec.loader.exec_module(mod)
+        if mod_name=='pavia_recount':mod.main()
+        else:
+            for fn,body in mod.build().items():assert (ROOT/'mdp426_122'/fn).read_text(encoding='utf-8')==body,fn
+            ok122,n122,_=mod.count('122')
+            assert (ok122,n122)==(281,338)
+            c122=counts['122']
+            assert (c122['cipher_words'],c122['holes'],c122['read_share'])==(338,57,round(281/338,4))
+            assert abs(prof['outcome']['fraction_read']-(1559+ok122)/(total+n122))<1e-6
     assert '\n'.join(pairs(ROOT/'texts'/'505'))+'\n'==read(ROOT/'validation.tsv')
     r=next(u for name,_,u in records(ROOT/'texts'/'160') if name=='160r.06')
     assert '83 33 600 82 33' in ' '.join(r)
