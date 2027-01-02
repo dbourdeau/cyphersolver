@@ -1,0 +1,315 @@
+{
+  "schema_version": 1,
+  "target": "trinityo11_1577",
+  "title": "Alchemical recipe cipher in Trinity College Cambridge MS O.1.1 (1577, #3770)",
+  "documents": [
+    {
+      "id": "f10r",
+      "read": "read",
+      "shelfmark": "Trinity College Cambridge, MS O.1.1, f. 10r",
+      "date": "1577",
+      "year": 1577,
+      "country": "Germany",
+      "language": "Latin",
+      "pages": 1,
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "none"
+        ]
+      },
+      "length": {
+        "tokens": 17,
+        "distinct": 11,
+        "unit": "symbols",
+        "measured": true,
+        "file": "transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://mss-cat.trin.cam.ac.uk:8183/iiif/2/O.1.1%2F008_O.1.1_f009v-f010r.jp2/full/1500,/0/default.jpg",
+        "image_quality": "good",
+        "notes": "Verified directly against Trinity College Cambridge IIIF scan (f. 10r)."
+      }
+    },
+    {
+      "id": "f52r",
+      "read": "read",
+      "shelfmark": "Trinity College Cambridge, MS O.1.1, f. 52r",
+      "date": "1577",
+      "year": 1577,
+      "country": "Germany",
+      "language": "German",
+      "pages": 1,
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "none"
+        ]
+      },
+      "length": {
+        "tokens": 41,
+        "distinct": 13,
+        "unit": "symbols",
+        "measured": true,
+        "file": "transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://mss-cat.trin.cam.ac.uk:8183/iiif/2/O.1.1%2F042_O.1.1_f051v-f052r.jp2/full/1500,/0/default.jpg",
+        "image_quality": "good",
+        "notes": "Verified directly against Trinity College Cambridge IIIF scan (f. 52r)."
+      }
+    },
+    {
+      "id": "f56r",
+      "read": "read",
+      "shelfmark": "Trinity College Cambridge, MS O.1.1, f. 56r",
+      "date": "1577",
+      "year": 1577,
+      "country": "Germany",
+      "language": "German",
+      "pages": 1,
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "none"
+        ]
+      },
+      "length": {
+        "tokens": 17,
+        "distinct": 10,
+        "unit": "symbols",
+        "measured": true,
+        "file": "transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://mss-cat.trin.cam.ac.uk:8183/iiif/2/O.1.1%2F046_O.1.1_f055v-f056r.jp2/full/1500,/0/default.jpg",
+        "image_quality": "good",
+        "notes": "Verified directly against Trinity College Cambridge IIIF scan (f. 56r)."
+      }
+    },
+    {
+      "id": "f60r",
+      "read": "read",
+      "shelfmark": "Trinity College Cambridge, MS O.1.1, f. 60r",
+      "date": "1577",
+      "year": 1577,
+      "country": "Germany",
+      "language": "German",
+      "pages": 1,
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "none"
+        ]
+      },
+      "length": {
+        "tokens": 31,
+        "distinct": 11,
+        "unit": "symbols",
+        "measured": true,
+        "file": "transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://mss-cat.trin.cam.ac.uk:8183/iiif/2/O.1.1%2F050_O.1.1_f059v-f060r.jp2/full/1500,/0/default.jpg",
+        "image_quality": "good",
+        "notes": "Verified directly against Trinity College Cambridge IIIF scan (f. 60r)."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "monoalphabetic"
+    ],
+    "summary": "19-sign 1-to-1 alchemical monoalphabetic substitution alphabet (modified Greek, Hebrew, and numeral-like glyphs) used across ff. 10r, 52r, 56r, and 60r of Trinity College Cambridge MS O.1.1 (catalogue #3770).",
+    "symbol_kind": "symbols",
+    "distinct_symbols": 19,
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "random",
+    "word_division": "kept"
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "no",
+      "found": "not found",
+      "used": false,
+      "where": "Catalogue #3770 (Trinity College Cambridge MS O.1.1, Timmermann inventory items 52-56): listed as open with no published decipherment."
+    },
+    "attack": "ciphertext-only",
+    "inputs": [
+      "images",
+      "transcription",
+      "cleartext context"
+    ],
+    "human_role": "João Costa directed the archival image inspection, sign transcription, ciphertext-only key recovery across all 4 folios, statistical controls, and packaging with Antigravity.",
+    "models": [
+      "Antigravity"
+    ],
+    "first_date": "2027-01-02",
+    "last_date": "2027-01-02"
+  },
+  "solution": [
+    {
+      "date": "2027-01-02",
+      "kind": "solver",
+      "what": "Recovered the 19-sign 1-to-1 alchemical substitution alphabet from ff. 56r and 60r (berberis, eierschale, augen, calaminaris, tutia) and confirmed it held-out on ff. 10r and 52r (olium diaforeticum, preparatio spiritus vini, balneo, sege spene, kalte), with three plain-text internal echoes on the same pages.",
+      "result": "worked",
+      "technique": [
+        "repeat/pattern analysis",
+        "crib testing",
+        "contextual inference"
+      ]
+    },
+    {
+      "date": "2027-01-02",
+      "kind": "verification",
+      "what": "Deterministic replay (check.py, replay.py: 12/15 exact cipher words, 80.0%; 106/106 exact units, 100.0%; 0 unmarked diffs) and statistical controls (control.py on de-modern: Ctrl 1 z=+6.03 on o4.ns and z=+7.33 on o5.sp, 0/2000 beats; Ctrl 2 z=+7.43, 0/25 beats on o5.sp).",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "class": "read",
+    "key": "recovered",
+    "method": "key recovered from ciphertext-only",
+    "method_basis": "Single 19-sign 1-to-1 monoalphabetic substitution alphabet reads all 15 enciphered words across 4 folios (ff. 10r, 52r, 56r, 60r; 106/106 units exact = 100.0%, 12/15 words exact = 80.0%), independently confirmed by plain-text echoes (olium, kalte, tutia) on the same folios.",
+    "key_file": [
+      "key.json"
+    ],
+    "contribution": [
+      "key recovered",
+      "transcription"
+    ],
+    "fraction_read": 0.8,
+    "fraction_read_unit": "words",
+    "fraction_read_method": "measured",
+    "fraction_read_source": "12 of 15 cipher words exact (80.0%; 3 marked orthography/omission slips); 106 of 106 cipher signs exact (100.0%); 0 unmarked diffs.",
+    "verification": [
+      "statistical test",
+      "matched control",
+      "historical consistency",
+      "key confirms"
+    ],
+    "validation": {
+      "date": "2027-01-02",
+      "model": "de-modern.o4.ns / de-modern.o5.sp",
+      "file": "transcription.txt",
+      "tokens": 106,
+      "types": 19,
+      "tokens_per_type": 5.58,
+      "score": -3.6343,
+      "nulls": {
+        "random_key_o4_ns": {
+          "n": 2000,
+          "mean": -8.2319,
+          "sd": 0.7624,
+          "z": 6.03,
+          "p": 0.0
+        },
+        "random_key_o5_sp": {
+          "n": 2000,
+          "mean": -8.7929,
+          "sd": 0.6373,
+          "z": 7.33,
+          "p": 0.0
+        },
+        "matched_gibberish_sa_o5_sp": {
+          "n": 25,
+          "mean": -5.0896,
+          "sd": 0.1301,
+          "max": -4.7778,
+          "z": 7.43,
+          "p": 0.0
+        }
+      },
+      "verdict": "pass",
+      "notes": "19-sign alchemical monoalphabetic substitution over 106 signs across 4 folios (ff. 10r, 52r, 56r, 60r; 12/15 exact words, 106/106 exact signs); real score de-modern o4.ns=-3.6343, o5.sp=-4.1231. Ctrl 1 (2000 random keys): o4.ns z=+6.03 (0/2000), o5.sp z=+7.33 (0/2000). Ctrl 2 (25 matched synthetic gibberish ciphertexts via SA on o5.sp): z=+7.43 (0/25)."
+    },
+    "provenance": "contributed",
+    "credits": [
+      {
+        "who": "joaocpst-code",
+        "role": "solution",
+        "date": "2027-01-02",
+        "note": "Direct IIIF scan transcription, ciphertext-only key recovery across 4 folios (#3770), reading, translation, and statistical controls, with Antigravity; CC BY 4.0 (data/docs) / MIT (scripts)."
+      }
+    ],
+    "gaps": [],
+    "texts": [
+      {
+        "doc": "f10r",
+        "label": "Folio 10r",
+        "transcription": "transcription.txt",
+        "decryption": "decryption.txt",
+        "reading": "reading.md",
+        "translation": "translation.md",
+        "state": "read",
+        "language": "la",
+        "cipher_words": 2,
+        "holes": 0,
+        "read_share": 1.0,
+        "clear_markup": "{}",
+        "summary": "Heading for Olium diaforeticum (diaphoretic oil from gold and tin)."
+      },
+      {
+        "doc": "f52r",
+        "label": "Folio 52r",
+        "transcription": "transcription.txt",
+        "decryption": "decryption.txt",
+        "reading": "reading.md",
+        "translation": "translation.md",
+        "state": "read",
+        "language": "de",
+        "cipher_words": 7,
+        "holes": 0,
+        "read_share": 0.714,
+        "clear_markup": "{}",
+        "summary": "Preparatio spiritus vini using a balneo filled with sege spene (sawdust) for a kalte (cold) distillation."
+      },
+      {
+        "doc": "f56r",
+        "label": "Folio 56r",
+        "transcription": "transcription.txt",
+        "decryption": "decryption.txt",
+        "reading": "reading.md",
+        "translation": "translation.md",
+        "state": "read",
+        "language": "de",
+        "cipher_words": 2,
+        "holes": 0,
+        "read_share": 0.5,
+        "clear_markup": "{}",
+        "summary": "Headings for Sucus berberis (barberry juice) and eierschale (eggshell)."
+      },
+      {
+        "doc": "f60r",
+        "label": "Folio 60r",
+        "transcription": "transcription.txt",
+        "decryption": "decryption.txt",
+        "reading": "reading.md",
+        "translation": "translation.md",
+        "state": "read",
+        "language": "de",
+        "cipher_words": 4,
+        "holes": 0,
+        "read_share": 0.75,
+        "clear_markup": "{}",
+        "summary": "Augenwasser (eye water) recipe using calaminaris (calamine, twice) and tutia (tutty)."
+      }
+    ],
+    "first_break": true
+  }
+}
