@@ -710,7 +710,7 @@ Thirty-five folders over about eight hours, oldest material first. Library books
 
 - **Armenian** (`armenian`, 8 rows): 8 printed colophon and catalogue volumes and Abrahamyan's chapter on ciphers. One line of Yerevan 1028 (1296) read. **Left:** Matenadaran and New Julfa images, Abrahamyan 1978.
 - **Georgian** (`georgian`, 0): no unread cipher in print; the tables of all five letter and number systems (handbook of 1997); Vat. iber. 1 and 4 (all images). **Left:** Atanelishvili 1982.
-- **Hebrew books** (`hebrew_colophons`, 0): Paris volumes above; 1,737 Bodleian records. **Left:** SfarData and the Israeli catalogue, by a person.
+- **Hebrew books** (`hebrew_colophons`, 0): Paris volumes above; 1,737 Bodleian records. SfarData and the Israeli catalogue: see `sweep_2027-01-02_hebrew_wide`.
 - **Geniza and Firkovich text** (`geniza_text`, 4 rows): machine transcription of the National Library of Israel's images, 20 letter systems. **Left:** images of the four finds, by a person at Ktiv. Unsolved Hebrew (13183, 13184, 13185) is left for George Lasry, not to be solved here.
 - **South Slavic** (`south_slavic`, 7 rows, all after 1400): all 38 files of the *Glasnik* of the Serbian Learned Society searched on 1 Jan 2027; every secret note in it but one (text not printed) has been read in print. **Left:** Kostić 1913, Yatsimirskij 1921, Conev II.
 - **Syriac** (`syriac`, 1 row; the printed riddle seen, 1372/73 proposed for the date) and **Samaritan** (`samaritan`, 1 row): Barb. or. 1 and Vat. sam. 2 seen whole. **Left:** the Halle Samaritan database (its server answers with another site's certificate), and an ultraviolet photograph of St Petersburg roll 17.
@@ -721,3 +721,8 @@ Thirty-five folders over about eight hours, oldest material first. Library books
 
 - **Seen:** about 200 views of fr. 3985 and 3986 (League papers, August to October 1593), looking for cipher the BnF inventory does not mention; samples of fr. 16125 and 16117 (glossed wherever opened). One new entry (13195, fr. 3985 f. 89v) and one older lead promoted (12927).
 - **Left:** the other views of fr. 3985 and 3986; the same check on fr. 3984 and 3987-3991; fr. 16125 from view 215; fr. 16114 and 16115. Exact views in the sweep README.
+
+## Hebrew-script ciphertext, wide sweep (2 Jan 2027, `sweep_2027-01-02_hebrew_wide`)
+
+- **Seen:** the National Library of Israel and Ktiv catalogues by exact Hebrew terms, in Chrome; Jabotinsky Institute catalogue by cipher terms, and 14 of its files page by page or in part; Darmstadt D 4 Nr. 76/6 (28 views); SfarData notes; Cambridge Digital Library, e-codices, Kedem and Kestenbaum by terms; about 17 printed catalogues, Richler 2008, Scholem 1930, OPenn. 18 rows.
+- **Left:** Gotha Chart. A 1014 (security check, by a person); Darmstadt D 4 Nr. 75/9 (photograph); the sibling Delek files at the Jabotinsky Institute; Yad Vashem, Haganah and Palmach archives, JDC, Israel State Archives; Ktiv full-text tab. Full list in the sweep README. Unsolved Hebrew is left for George Lasry.

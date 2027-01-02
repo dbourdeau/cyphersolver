@@ -1,6 +1,8 @@
-# Unsolved Hebrew ciphers, for George Lasry (31 Dec 2026)
+# Unsolved Hebrew ciphers, for George Lasry (31 Dec 2026, corrected 2 Jan 2027)
 
-14 items: 5 with images online, 2 signatures read in part, 4 that need an archive, and 3 that may not be ciphers. We are not working on any of them; they are yours if you want them.
+13 items: 4 with images online, 2 signatures read in part, 4 that need an archive, and 3 that may not be ciphers. We are not working on any of them; they are yours if you want them.
+
+**Correction, 2 January 2027:** the Irgun slip of 28 July 1947 (no. 11461) has been removed from section A. It was already solved when this list was made; see "Solved" below.
 
 ## A. Images online, worth an attempt
 
@@ -17,13 +19,6 @@
 - **What:** Recto line 11 (five signs) and line 12 (three signs); verso line 5 (about eleven signs, some doubtful).
 - **So far:** Gil and Fleischer (2001) proposed readings for the two words on the recto by two different methods. The 2013 edition (India Book IV B, no. 41) leaves the matter open. Nothing is proposed for the verso. One fixed substitution did not explain both recto words. Not checked: the chapter on this letter in Martinez Delgado and Ashur, "Encriptando mensajes".
 - **Links:** [Recto](https://images.lib.cam.ac.uk/iiif/MS-TS-00013-J-00018-00019-000-00001.jp2/full/full/0/default.jpg) · [Verso](https://images.lib.cam.ac.uk/iiif/MS-TS-00013-J-00018-00019-000-00002.jp2/full/full/0/default.jpg) · [Princeton record](https://geniza.princeton.edu/en/documents/9097/) · [Our notes](https://cyphersolver.com/ibnezra1139.html)
-
-### Irgun intelligence slip, 28 July 1947 (no. 11461)
-
-- **Where:** Jabotinsky Institute, Etzel collection, IL-JI-ARC-111070.
-- **What:** A typed slip with about nine enciphered words, a name and an address, inside clear Hebrew.
-- **So far:** We tried all shifts, the same reversed, and atbash: no result. The scan is coarse. About 14 of the 43 images were opened, so there may be more slips. The same archive has the Irgun's own booklet on codes, only partly opened by us; its record lists a code book.
-- **Links:** [Record and images](https://www.nli.org.il/en/archives/NNL_ARCHIVE_AL997009630253105171/NLI) ¹ · [Irgun booklet on codes, 98 images](https://www.nli.org.il/en/archives/NNL_ARCHIVE_AL997009630114305171/NLI) ¹
 
 ### Family letter with a possible cipher on the back (no. 3860)
 
@@ -109,6 +104,16 @@ Both come from a machine transcription of the National Library of Israel's image
 - **What:** Six number words in a Judaeo-Arabic note.
 - **So far:** Taken as letters it gives makarim ("favours", or a name), but only if the blotted fourth number was cancelled. Not certain.
 - **Links:** [Image](https://images.lib.cam.ac.uk/iiif/MS-TS-AS-00148-00187-000-00001.jp2/full/!2000,2600/0/default.jpg) · [Princeton record](https://geniza.princeton.edu/en/documents/34788/)
+
+## Solved: taken off the list
+
+### Irgun intelligence slip, 28 July 1947 (no. 11461)
+
+- **Where:** Jabotinsky Institute, Etzel collection, IL-JI-ARC-111070.
+- **Read by:** Mark Vladimir Prizmic, 26 December 2026. We missed the paper when we made this list.
+- **Reading:** Sarah Cohen; Pinhas Cohen; Yefet Street, house of Shabtai the mukhtar, Nahalat Ahim. Prizmic takes it to be the agent's own name and address.
+- **Cipher:** One fixed alphabet, with every fourth letter of a word a dummy. The key comes from a clear list in the same file. We re-ran it: all 43 words in the paper come out as printed.
+- **Links:** [Prizmic's paper, with the key](https://zenodo.org/records/25671125)
 
 ## Keys that may help
 
