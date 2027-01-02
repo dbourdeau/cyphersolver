@@ -1,10 +1,28 @@
 # Twenty minutes, thirteen incomplete ones and nine small pieces of the Bavarian legation in Vienna, 1720 (BayHStA, Gesandtschaft Wien 139): the code of 1718 tested and still in use, read in part
 
-Status: in progress; **read in part.** The minutes of 1720 use the code of [torring1718](../torring1718/NOTES.md), not that of 1721. The key was frozen before the tests and none of its values comes from this volume. **Counted by the rule of this repository, where a probable word is a hole, 6035 of 8112 words are sure (0.743), and every piece is read in part** (state set in the review of #4037, 26 December 2026). With probable words counted as well, the share is 0.929, and six complete minutes pass 95% (28 February, 6 and 9 March, 24 July, 26 September, 2 October). All is given in [French](decryption/reading_fr.md) and [English](decryption/reading_en.md).
+Status: in progress; **read in part.** The minutes of 1720 use the code of [torring1718](../torring1718/NOTES.md), not that of 1721. The key was frozen before the tests and none of its values comes from this volume. **Counted by the rule of this repository, where a probable word is a hole, 6354 of 8112 words are sure (0.783)**, 6035 (0.743) before 1 January 2027; 27 of the 34 pieces reach 75%, seven do not, and the minute of 12 June is not read, so the whole stays read in part. Two blind copies alone give 6068 (0.748), just under 75%: the third copy of the next section carries the figure over it. With probable words counted as well, the share is 0.929, and six complete minutes pass 95% (28 February, 6 and 9 March, 24 July, 26 September, 2 October). All is given in [French](decryption/reading_fr.md) and [English](decryption/reading_en.md).
 
 **Three tests of the key failed, and one piece stands below its controls.** Test 9 failed on views 339-345 and the minute of 6 January; test 10 failed on views 335-338, the head of the same minute of 3 August to the Elector; the test on the minute of 12 June failed, so that minute is not claimed as read and is not counted. The April fragment (view 151), taken alone, scores below its shuffled keys, on 7 joints only. See Tests.
 
 Contributed by Brice Dudout, with Claude agents. No person has checked the readings against the images.
+
+## Third blind copy and two names (1 January 2027)
+
+Work of Andrew Beling with AI agents, on the folder of Brice Dudout, who solved these minutes. The key and the settled numbers are his and were not changed.
+
+| Step | Sure words of 8112 | Share |
+|---|---|---|
+| Before | 6035 | 0.743 |
+| 789 and 785 named from clear letters | 6068 | 0.748 |
+| Third blind copy of 45 page sides, a number counting when two of three copies have it | **6354** | **0.783** |
+
+- **Names.** 789 is Count Sinzendorf (27 places) and 785 Count Nesselrode (6): clear letters of June 1718 in Wien 130, read by Brice Dudout (torring1718, 31 December 2026).
+- **Third copy.** The 45 page sides were chosen for yield: those with most words where just one of the two copies has the settled number. Three copyists (AI agents) had bands cut from the full-size images and the original instruction only, no key and no reading. The rule was written and hashed before any image was opened (`verification/third/FREEZE.md`, hash kept locally). It can only add words: with the third copies laid on the wrong pages it adds 26 to 33, with the right pages 286. Of 388 numbers on these sides that only one older copy had, the third copy confirms 373.
+- **Independent AI check.** Another agent, without the reading or the change list, had 13 of the 45 sides copied a fourth time, drawn by seed. All 95 changed words on them are supported (183 numbers), and 347 of 350 unchanged ones; on the wrong pages 6 of 95. That copy is not in this folder. No person has compared the readings with the scans.
+- **Left out of the count.** 750 as the King of England (57 places): a proposal only, see Persons. Old spellings of the sheet (*nostre, tems, costé*; 28 words): the freeze allowed them, but that would change the counting rule of this folder.
+- `changes_2027-01-01.tsv` lists the 319 words whose status changed, with the copies that have each number.
+
+`python3 verification/tools/minutes-2.py <sheet> -v --third` gives `verification/COMPTES-3.txt`; without `--third` the count with two copies. `verification/COMPTES-3-sure.txt` has the sure words of each piece. The tables below are those of the earlier count.
 
 ## Counts
 
@@ -51,7 +69,7 @@ One word = the numbers written for one word. Shares are cut after three decimals
 
 Probable words included: 7540 of 8112 words (0.929) with no name from the context alone; 7627 (0.940) with 750 and 728 open; 7719 (0.951) with every name.
 
-The first three share columns leave persons out. The last three count all words, with the persons that are named. In the first versions the state followed the column in bold; it now follows the sure words, so every piece is "in part". The names that rest on the context alone are 724, 727, 728, 733, 742, 750 and 785 (see Persons).
+The first three share columns leave persons out. The last three count all words, with the persons that are named. In the first versions the state followed the column in bold; it now follows the sure words, so every piece is "in part". The names that rest on the context alone are 724, 727, 728, 733, 742, 750 and, until 1 January 2027, 785 (see Persons).
 
 The rule is stricter than in the first two versions of this folder, which only left 750 and 728 open. **6 January is therefore now "read in part"** (0.946; 0.968 before). 8 May (0.942, 0.978 with every name), 11 May (0.937, 0.959), 21 July (0.939, 0.956), 3 August to de Wilhelm (0.929, 0.951) and 21 August (0.944, 0.955) pass 95% only with such names, and are read in part too.
 
@@ -146,10 +164,10 @@ Names come from torring1718, from [Beling's list](https://github.com/dbourdeau/c
 
 **Named from the context alone, and left out of the column in bold:**
 
-- 750, the King of England: a match "that could give umbrage to 750 and to the English nation" (21 July); "His Britannic Majesty" in the letter of 750 (view 034 left). Left open in the readings.
+- 750, the King of England: a proposal. A match "that could give umbrage to 750 and to the English nation" (21 July); "sa majesté Britannique" in the sentence on the letter of 750 (view 034 left). Those words are themselves in cipher there (566.374, 109.312.604.414.425.522), so they are our decoding and not a clear text of the time. Left open in the readings and in the count.
 - 728, the archduchess whose marriage is negotiated: 725 is "the mother of 728" (view 036 right). Left open in the readings. The minute of 3 August to the Elector calls her, or so it seems, the Emperor's niece. With the elder sister given to Saxony this points to Maria Amalia; the family facts are from general knowledge and were not looked up.
 - 727, the elder archduchess: "was given to Saxony" (view 040 left), asked "for the Electoral Prince of Saxony" (view 186). With child in June 1720 (views 211, 217).
-- 785, the bishop of Fünfkirchen: his quarrel with the provost over the revenues of that bishopric (views 041-042). torring1718 had "M. de Nesselrot?" for the same number, less firm.
+- 785, the bishop of Fünfkirchen, Count Nesselrode (named by clear letters since 1 January 2027, see above): his quarrel with the provost over the revenues of that bishopric (views 041-042). torring1718 had "M. de Nesselrot?" for the same number, less firm.
 - 733, the Elector, and 742, the Duke of Savoy, in agreement with earlier work. At view 340 right 733 may be the addressee himself, to be read "Y. H. E.".
 - 724, the dowager Empress Eleonore: the minute of 17 January speaks in clear of the Empress in convulsions, right after "the illness of 724".
 - 788, a sum or a coin, after *cent* and *cent mille*; ducats is a guess. Never counted as read.
@@ -194,7 +212,7 @@ Added in this version. **January to May:** on 13 January the letter of 750 to th
 - Missing beginnings and ends: views 043-046, 053-054, 084, 093, 126, 150, 168 and 180 were not at hand for the spring pieces, nor those after 226, before 295 and before 373 for the summer pieces, nor the end of 15 September after view 383 - blocker: workable; the views have to be taken.
 - The rest of the minute of 11 September (views 361-362) - blocker: workable; images at 2,000 pixels are at hand.
 - 12 June, 6 January and 3 August to the Elector: a new test on other grounds than letter triples - blocker: workable.
-- Spring pieces: a third blind copy where both copyists misread the lying knot (views 038-041, 192-197) - blocker: workable.
+- About 1,250 words that are probable: most because one blind copy differs - blocker: workable; a third copy of the page sides that have two.
 - Views 374 right, 375 left and 377 right: another code - blocker: no-key-material.
 - De Wilhelm's letters with pencil glosses (047-051, 317-321): copied, not read here - blocker: workable; a larger image of the pencil would help.
 
