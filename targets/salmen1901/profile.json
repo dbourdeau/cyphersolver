@@ -20,7 +20,7 @@
     "partial": true
    },
    "length": {
-    "tokens": 271,
+    "tokens": 270,
     "unit": "symbols",
     "measured": true,
     "file": "validation.tsv",
@@ -31,7 +31,7 @@
     "source": "https://api.hcportal.eu/media/3315/cpc_1901-02-08_DE_Dortmund_DE_Dortmund_fritzsalmen-16_pic.jpg",
     "image_quality": "fair"
    },
-   "read": "read in part"
+   "read": "read"
   },
   {
    "id": "cat-7175",
@@ -257,42 +257,43 @@
    "what": "Review round 21 (PR #2929, AI agent review): the four sibling cards (7175, 7178, 7179, 7180) replayed and their counts recomputed (176 of 201 words over five cards; 7178 is 45 of 48); three leftover glosses and counts corrected in the card notes.",
    "result": "worked"
   },
-  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class stays read in part. No word was read or counted again.", "result": "partial"}
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class stays read in part. No word was read or counted again.", "result": "partial"},
+  {"date": "2027-01-02", "kind": "transcription", "what": "Blind scan re-check of cat. 7176 with two independent HCPortal watermark-removal templates: 11 words confirmed across R10–15 (including R15 131438 noch for [doch]), 3 ambiguous 4/9 words kept bracketed ([wir], [sagt], [mir]), and 2 words lowered (R4 [?Ich], R15 41313 d[a]nn): 41/62 -> 50/62 (0.8065, read); 5-card folder 176/201 -> 185/201 (0.9204).", "result": "worked"}
  ],
  "outcome": {
   "validation": {
-   "date": "2026-12-12",
+   "date": "2027-01-02",
    "model": "de-modern",
    "file": "validation.tsv",
-   "tokens": 271,
+   "tokens": 270,
    "types": 23,
-   "tokens_per_type": 11.78,
-   "score": -1.913,
+   "tokens_per_type": 11.74,
+   "score": -2.003,
    "nulls": {
     "random keys": {
      "n": 200,
      "mean": -7.182,
-     "sd": 0.501,
-     "max": -6.137,
-     "z": 10.5,
+     "sd": 0.505,
+     "max": -6.073,
+     "z": 10.3,
      "p": 0.005
     },
     "shuffled refit": {
      "n": 6,
-     "mean": -4.383,
-     "sd": 0.103,
-     "max": -4.229,
-     "z": 24.1,
+     "mean": -4.479,
+     "sd": 0.057,
+     "max": -4.387,
+     "z": 43.5,
      "p": 0.1429
     }
    },
-   "power": -3.426,
+   "power": -2.003,
    "verdict": "pass",
-   "notes": "claimed per-occurrence score -1.913; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -3.426"
+   "notes": "claimed per-occurrence score -2.003; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -2.003"
   },
-  "class": "read in part",
+  "class": "read",
   "method": "read with known key",
-  "method_basis": "Read with known key. Applied the published Salmen alphabet to cuts within each number group. The endings 745 and 38 support würde mich in R11. The note runs up the left edge and across the top.",
+  "method_basis": "Read with known key. Applied the published Salmen alphabet to cuts within each number group. Sibling-card watermark removal across R10–16 confirms würde mich and R15 noch (131438), while open-topped 4/9 shapes in [wir], [sagt] and [mir] stay bracketed. The note runs up the left edge and across the top.",
   "key": "recovered",
   "verification": [
    "statistical test"
@@ -333,14 +334,14 @@
   "key_file": "key.tsv",
   "gaps": [
    {
-    "item": "R4 and R10–16",
+    "item": "R4 ([?Ich], [gar], [nicht]) and R14/R16 ([wir], [sagt], [mir])",
     "blocker": "illegible",
-    "detail": "Overwriting and the portal watermark obscure digits. Seeing the original would test the uncertain portions of würde mich and especially sagt mir."
+    "detail": "R4 begins with a Kurrent capital I/J and heavy overwriting obscures gar and nicht; in R14 [wir] and R16 [sagt], [mir] an open-topped 9 overlaps in shape with the writer's open 4."
    },
    {
-    "item": "LIEBSTE and SOEBE",
+    "item": "R15 d[a]nn, R17 Liebste[r], and L1 Soebe[n]",
     "blocker": "too-short",
-    "detail": "No visible r or n respectively. The endings are grammatical supplements. No parallel copy resolves either isolated ending."
+    "detail": "No visible 1 (a) in 41313, 17 (r) after LIEBSTE, or 13 (n) after SOEBE. No parallel copy resolves the omitted letters."
    },
    {
     "item": "F1 and the end of R17",
@@ -353,10 +354,10 @@
     "detail": "A smudge and the printed background prevent a secure reading of the marked digits, especially the question above the street."
    }
   ],
-  "fraction_read": 0.8756,
+  "fraction_read": 0.9204,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "176 of 201 cipher words read across 5 cards (1901-02-08: 41/62; #7175: 40/41; #7178: 45/48 with 3 watermark-obscured holes; #7179: 29/29; #7180: 21/21).",
+  "fraction_read_source": "185 of 201 cipher words read across 5 cards (1901-02-08: 50/62; #7175: 40/41; #7178: 45/48 with 3 watermark-obscured holes; #7179: 29/29; #7180: 21/21).",
   "texts": [
    {
     "doc": "1901-02-08",
@@ -366,11 +367,11 @@
     "reading": "reading.md",
     "translation": "translation.md",
     "language": "de",
-    "state": "read in part",
+    "state": "read",
     "summary": "The writer asks whether Fritz is coming over and adds that there is skating again. The card shows Dortmund’s Betenstraße. It gives no secure skating venue or time.",
-    "read_share": 0.6612903225806451,
+    "read_share": 0.8064516129032258,
     "cipher_words": 62,
-    "holes": 21,
+    "holes": 12,
     "reading_review": {
      "grade": "B",
      "by": "PR review of #2064 (AI agent, for the maintainers); not a person",
