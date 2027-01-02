@@ -38,6 +38,15 @@ Cipher: i j k l m n o p q r s t u v x y z a b c d e f g h
 
 Both notices were visually verified at 2x zoom against native BnF Gallica IIIF crops (`bpt6k579439v/f4`, `bpt6k5795272/f4`), restoring exact headings (`18 juin. —` / `18 JUIN. —`), clear initials (`R. I. E.`), the trailing editorial rate notice in 12 March 1898, word-separating stops, and rejoining hyphenated line-breaks.
 
+## Transcription doubts
+
+- `idrjamb` (4 November 1897) - read: *aujbres*, for *auprès*, open; checked: image (by the contributor, at two times enlargement), decode; the letters stand so on the sheet; not compared again in our review.
+- `mcaibomab` (4 November 1897) - read: *etrasgers*, for *étrangers*, open; checked: image (by the contributor, at two times enlargement), decode; the letters stand so on the sheet; not compared again in our review.
+- `iqmvcxc` (4 November 1897, fold line) - read: *aientot*, for *bientôt*, open; checked: image (by the contributor, at two times enlargement), decode; the letters stand so on the sheet; not compared again in our review.
+- `zdm'zdmb` (12 March 1898) - read: *que'ques*, for *quelques*, open; checked: image (by the contributor, at two times enlargement), decode; the letters stand so on the sheet; not compared again in our review.
+- `bxdémvc` (12 March 1898) - read: *souéent*, for *souvent*, open; checked: image (by the contributor, at two times enlargement), decode; the letters stand so on the sheet; not compared again in our review.
+- `ei b` (12 March 1898) - read: *va s*, for *vais*, open; checked: image (by the contributor, at two times enlargement), decode; the letters stand so on the sheet; not compared again in our review.
+
 ## Remaining gaps
 
 - 4 November 1897: *idrjamb* (*aujbres* for *auprès*), *mcaibomab* (*etrasgers* for *étrangers*), *iqmvcxc* (*aientot* for *bientôt* on the bottom fold line) - blocker: illegible; wrong letters on the sheet, printed once.

@@ -33,6 +33,11 @@ Cipher: s t u v x y z a b c d e f g h i j k l m n o p q r
 - **Control 2 (25 matched synthetic gibberish ciphertexts solved by SA on `fr-modern.o5.sp`):**
   - `fr-modern.o5.sp`: real = `-2.9966`, synthetic SA mean = `-6.0369 ± 0.1704` (max `-5.6494`), `z = +17.84`, `0/25` beats.
 
+## Transcription doubts
+
+- `Tp` (11 October 1901) - read: *Mi*, open; checked: image (by the contributor, at two times enlargement), decode; the letters stand so on the sheet; not compared again in our review.
+- `hf.` (11 October 1901) - read: *ay.*, perhaps *af.*, open; checked: image (by the contributor, at two times enlargement), decode; the letters stand so on the sheet; not compared again in our review.
+
 ## Remaining gaps
 
 - `Mi` (`Tp`) and `ay.` (`hf.`) in 11 October 1901 - blocker: too-short; two-letter abbreviations or printed slips, guessed from the context (`Mi` / `af.`).

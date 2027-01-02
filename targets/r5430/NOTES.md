@@ -73,7 +73,7 @@ These are guesses and are not counted.
 
 ## Escalation
 
-- [ ] siblings: R5425 to R5429 (the rest of catalogue 2399) are in the same key by Prabal Gupta's tests, and he has published sign rows of them. They have not been tried with this key. They may fix the open name signs.
+- [ ] siblings: R5425 to R5429 (the rest of catalogue 2399) are in the same key by Prabal Gupta's tests, and he has published sign rows of them. The contributor sent readings of them on 1 January 2027 (PR #6054, second commit); they are not reviewed yet. They may fix the open name signs.
 - [x] clear-pages: the letter has no clear text, and no decipherment is known.
 - [x] known-keys: by the notes of catalogue 2399 no key sheet in cart. 1597 uses these signs. The register in Cremona, Albertoni 97 (DECODE R2853), was not compared.
 - [x] print: the text was searched in Mandrot's *Dépêches* (vols. 1 to 3), Gingins-la-Sarra's *Dépêches* (two vols.), Schlecht, Google Books and the Internet Archive, and not found. The *Calendar of State Papers, Milan* was not searched.
