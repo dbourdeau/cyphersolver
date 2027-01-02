@@ -67,7 +67,7 @@
     "key_order": "random",
     "word_division": "none",
     "doubled_letters": "none observed (0/257 adjacent repeats across p. 45 and k=65/66 aligned p. 46; likely avoided via homophone choice)",
-    "sibling_key": "Same-day, same-recipient PDF p. 46 (catalogue 11465, no. 223, corrected 92607, Part 2 ditto 08572 removed, L3->L4 ditto 55314 removed at k=65/66 -> 105 clean codes) shares 8 repeated joint bigrams, beats k=104 by +0.0794 under homo3, and opens with 44/45 codes in 05..49 (a 38-code run, emp p = 0.0004). Different keys from delahuerta1924no134 (0810 p. 28, 3x10), delahuerta1924no407 (PR #4309, 1739 pp. 23-24, 4-row BTXZ, collapsed IC 0.07221), garciavigil1924 (PR #4451, 0858 pp. 8-9, 14-16, random 01..99 homophonic), and Federal Clave Calles (2939 pp. 21-29, 4-row O-Y-Y-Y [14,24,24,24], IC 0.04007 on catalogue 11464+11465); and vazquez1923no937 (7107 pp. 13-15, 3x10 shared-col [1,5,7,3,9,2,0,6,4,8], only 48/262 = 18.3% token overlap).",
+    "sibling_key": "Same-day, same-recipient PDF p. 46 (catalogue 11465, no. 223, corrected 92607, Part 2 ditto 08572 removed, L3->L4 ditto 55314 removed at k=65/66 -> 105 clean codes; plain-text stream in transcription_11465_p46.txt) shares 8 repeated joint bigrams, beats k=104 by +0.0794 under homo3, and opens with 44/45 codes in 05..49 (a 38-code run, emp p = 0.0004). Different keys from delahuerta1924no134 (0810 p. 28, 3x10), delahuerta1924no407 (PR #4309, 1739 pp. 23-24, 4-row BTXZ, collapsed IC 0.07221), garciavigil1924 (PR #4451, 0858 pp. 8-9, 14-16, random 01..99 homophonic), and Federal Clave Calles (2939 pp. 21-29, 4-row O-Y-Y-Y [14,24,24,24], IC 0.04007 on catalogue 11464+11465); and vazquez1923no937 (7107 pp. 13-15, 3x10 shared-col [1,5,7,3,9,2,0,6,4,8], only 48/262 = 18.3% token overlap).",
     "notes": "Two clear Spanish phrases appear inside p. 45 ('aunque creo', 'ya ha salido'); p. 46 contains 'punto' and 'a que haya lugar'. No 00 or 99 occurs across all 262 joint tokens."
   },
   "conditions": {
@@ -85,7 +85,7 @@
     "attack": "ciphertext-only",
     "human_role": "Supplied catalogue target specification and audit feedback on p. 46 k=65/66 realignment, expanded Colmex sweeps, upstream solver benchmarking, and maintainer pre-submission polish; all fetching, transcription, and tests performed automatically.",
     "tools": [
-      "reproduce_controls.py (pure-stdlib structural diagnostics, k=65/66 alignment, Num 407 BTXZ reproduction, and Models A-F controls)",
+      "reproduce_controls.py (pure-stdlib structural diagnostics, k=65/66 alignment cross-asserted against transcription_11465_p46.txt, Num 407 BTXZ reproduction, and Models A-F controls)",
       "verify_delahuerta1924no20.py (bundle checksum, LF, auto-link, and numeric parity verifier)"
     ],
     "models": [
@@ -105,7 +105,7 @@
     {
       "date": "2026-12-31",
       "kind": "transcription",
-      "what": "Dual-pass 3x-6x pixel verification of PDF p. 45 (catalogue 11464: 157 codes 01..98, V=70) and PDF p. 46 (catalogue 11465, no. 223: 29x5+2085=149 before punto, 13x5+92=67 raw after punto, 42 total; 92607; Part 2 ditto 08572 removed -> 31 codes; L3->L4 ditto 55314 removed at k=65/66 -> 74 Part 1 codes, 105 clean p. 46 codes, 262 joint; secondary k=104 logged).",
+      "what": "Dual-pass 3x-6x pixel verification of PDF p. 45 (catalogue 11464: 157 codes 01..98, V=70) and PDF p. 46 (catalogue 11465, no. 223: 29x5+2085=149 before punto, 13x5+92=67 raw after punto, 42 total; 92607; Part 2 ditto 08572 removed -> 31 codes; L3->L4 ditto 55314 removed at k=65/66 -> 74 Part 1 codes, 105 clean p. 46 codes, 262 joint; secondary k=104 logged). Corrected p. 46 stream also published in plain text as transcription_11465_p46.txt (105 codes, 53 distinct).",
       "result": "worked"
     },
     {

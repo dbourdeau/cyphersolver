@@ -36,6 +36,7 @@ High-zoom blue-ink/red-channel audit (3x-6x) confirmed four corrections:
 4. **Primary Part 1 ditto-duplication at `k = 65`/`66`** (`37261[5]53142` at the L3->L4 wrap, deleting one `5` from `55314`): yields `74 + 31 =` **`105` clean `p. 46` tokens** (`[74, 31]`, `p1_IC = 0.01925`, `p46_IC = 0.01667`, `p1 corr(d1) = 0.1176`, `cross-IC(p45, p1) = 0.01463`, `cross-IC(p1, p2) = 0.01482`).
    - Next 12 tokens on Line 4 (`31 42 39 22 23 13 49 26 07 22 14 21`) are all strictly `<= 49` (`(49/98)^12 = 1/4096 = 0.000244`).
    - Extends the Half-1 (`01..49`) run from `26` to **`38` consecutive tokens** (`toks[7:45]`, `05..49`; `p = 0.00000` uniform, `p = 0.0004` shuffled `p. 46`), with **`44/45` opening tokens `<= 49`** (interrupted only by `96` at index 6: `27.96.13.31`).
+   - **Plain-text file:** All 105 corrected two-digit codes (`74` + inline clear `punto` + `31`, `53` distinct), the diplomatic header/closing, and the raw 5-digit handwritten groups are stored in **`transcription_11465_p46.txt`** (cross-asserted by `reproduce_controls.py`).
    - *Secondary even-index comparison (`k = 104`, `960712[8]203926`, L4->L5 wrap):* `max_run49 = 26`, `p1_IC = 0.01740`, `joint_IC = 0.01342`, `cr45 = 0.01455`, `crP2 = 0.01439`, `9` repeated bigrams (adds `14.88`).
 
 ## 3. Structural Diagnostics (`p. 45` & `k = 65/66` Joint `N = 262`)
