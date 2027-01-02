@@ -42,11 +42,11 @@ Possible, not established:
 
 | Manuscript | Date | Where | Text | Image seen | Note |
 |---|---|---|---|---|---|
-| Troyes, BM, 1380 | s. XII | margin lines 740-741 | `dbnt sibubes q nel nf celfut pl / druf q nbfut uftbfnt` = dant ...; not read | no | machine text only (IRHT) |
+| Troyes, BM, 1380 | s. XII | f. 15r, top margin | `tbnt pmft q nxl nf crfkt / mbnbcf q nxl nf crkfnt / dxnf q nkfnt rftkfnt / fpl` = Old French saying on the fool who promises, threatens and gives too much | yes | read 1 Jan 2027, see `comma_deep_2027-01-01/finds.json` |
 | Paris, BnF, NAL 241 | s. X-XI | Gallica view 191 | `plxgfntb` = plugenta, gloss to *uernantes* | yes | known: printed with the solution in Steinmeyer and Sievers II (1882) |
 | Troyes, BM, 1182 | c. 1250-1300 | margin lines 751-752 | `nxmfrp ... spfcbe` = numero ... specie (?) | no | machine text only (IRHT); may be misread Latin |
 | Le Puy-en-Velay, BM, 4 | s. XV | text line 36817 | `Nphb̃nfs df pfrfrhp` = [i]ohannes de pere... (a name) | no | machine text only (IRHT) |
-| Paris, BnF, Latin 15105 | s. XV | last lines, 13598-13601 | `efmplxm dp libulisslrmf / Asc mbpbt of nbsxm pecxlpo pp / obiede fghilel muopqr setuxy` = not read; the third line is an alphabet | no | machine text only (IRHT) |
+| Paris, BnF, Latin 15105 | s. XV | last leaf, view 233 | `Hfc mbpb tx tfrgf nbsxm pcxlps quf flxfntfs` = Hec mapa tu terge nasum oculosque fluentes | yes | read 1 Jan 2027, pen trial, see `comma_deep_2027-01-01/finds.json` |
 
 Prior art: Latin 3719 (rule and two verses in the BnF notice), Latin 6943 (solved 1979), Latin 5294 (1839), Latin 17868 (1923), the address in Latin 14167 (1946, 1976), Latin 8318, Phill. 1689, Valenciennes 59, Français 571 and
 St John's 17 are published as cipher. A wider search on 29 Dec 2026 (Google Books, HathiTrust, web, specialist books; details in `targets/bnfvowels/NOTES.md`) added Latin 17848 (Marco Ponzi 2023), Latin 12711 (coded words in Tessier's edition) and

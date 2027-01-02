@@ -5,10 +5,10 @@ machine text of 32,763 manuscripts, kept outside the repo in `C:\Users\dbour\com
 
 ## Finds so far
 
-`finds.json` holds eleven entries. Ten are places in the vowel-to-next-consonant cipher; the eleventh is a string of single letters in a
+`finds.json` holds thirteen entries. Twelve are places in the vowel-to-next-consonant cipher; the other is a string of single letters in a
 printed Sidonius (Troyes 2471), in print since 1856 and with no explanation found. All but Le Mans 157 (machine text only) were checked on
 the page image. Known before: Francais 344 (read by others), Berlin Phill. 1689 (Rose 1893), Latin 8307 (as a gloss manuscript). Latin 16505
-has the same sentence in clear. For Latin 10600, Saint-Omer 248 bis, Arras 890, Troyes 1182 and Le Puy 4 no earlier reading was found, but the
+has the same sentence in clear. For Latin 10600, Saint-Omer 248 bis, Arras 890, Troyes 1182, Le Puy 4, Troyes 1380 and Latin 15105 no earlier reading was found, but the
 studies most likely to hold one have not been seen, so none is called new.
 
 ## Steps
@@ -78,6 +78,11 @@ decipher. Known cases stand at the top (Latin 7299A, 7497, 6943, 16505, 15105, F
 `finds.json`: Saint-Omer 248 bis (a note on 4 August 1413), Arras 890, Troyes 1182, Le Puy 4, and Berlin Phill. 1689 (solved by Rose in 1893).
 No earlier reading of the first four was found; the specialist literature on them has not been seen.
 Write-ups: `targets/saintomer1413` and `targets/vowelnotes` (Arras, Troyes, Le Puy, Latin 10600, Latin 16505).
+
+**The last two possibles of the pilot, checked on the image on 1 January 2027: both are cipher.** Troyes 1380, f. 15r: an Old French saying,
+*Qui tant promet que nul ne creit, manace que nul ne crient, dune que nient retient: fol*. BnF Latin 15105, last leaf: pen trials with the verse
+*Hec mapa tu terge nasum oculosque fluentes*, twice. Not written up. Troyes shows a weakness of the scans: where x is misread as r, the words
+do not decipher, and the line ranks low.
 
 **Done since:** reversed syllables and number ciphers, both with nothing new (table above). Use `rank_runs.py` for anything longer than one line.
 Images: IRHT does not want bots, so open its pages singly in a browser; BnF's openapi.bnf.fr caps an image at 1,500 px high.
