@@ -1,8 +1,92 @@
 {
  "schema_version": 1,
  "target": "inydanarodni1907",
- "title": "Inyda Schhr: seven Czech notices in Národní listy, June and July 1907",
+ "title": "Inyda Schhr: eleven Czech notices in Národní listy, May to July 1907",
  "documents": [
+  {
+   "id": "1907-05-07",
+   "read": "read",
+   "shelfmark": "Moravská zemská knihovna, digitalniknihovna.cz, Národní listy (Prague), 7 May 1907, p. 7 (MZK 263f1060)",
+   "date": "7 May 1907",
+   "year": 1907,
+   "country": "Bohemia, Austria-Hungary",
+   "language": "Czech",
+   "pages": 1,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 86,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://www.digitalniknihovna.cz/mzk/view/uuid:ae876087-435d-11dd-b505-00145e5790ea?page=uuid:263f1060-75e5-11dc-9c6c-000d606f5dc6",
+    "image_quality": "good",
+    "notes": "Copied twice from the page image by AI agents, the second time without sight of the first copy, the key or the reading; a third copy was made for a later check. One letter is doubtful: Ovnyz (first and third copy) or Ovnvz (second copy). One stop was settled on the image."
+   }
+  },
+  {
+   "id": "1907-05-21",
+   "read": "read",
+   "shelfmark": "Moravská zemská knihovna, digitalniknihovna.cz, Národní listy (Prague), 21 May 1907, p. 3 (MZK df5fc410)",
+   "date": "21 May 1907",
+   "year": 1907,
+   "country": "Bohemia, Austria-Hungary",
+   "language": "Czech",
+   "pages": 1,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 45,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://www.digitalniknihovna.cz/mzk/view/uuid:ae876087-435d-11dd-b505-00145e5790ea?page=uuid:df5fc410-75e8-11dc-b60c-000d606f5dc6",
+    "image_quality": "good",
+    "notes": "Copied twice from the page image by AI agents, the second time without sight of the first copy, the key or the reading. The copies agree."
+   }
+  },
+  {
+   "id": "1907-05-25",
+   "read": "read",
+   "shelfmark": "Moravská zemská knihovna, digitalniknihovna.cz, Národní listy (Prague), 25 May 1907, p. 7 (MZK dfe08cd0)",
+   "date": "25 May 1907",
+   "year": 1907,
+   "country": "Bohemia, Austria-Hungary",
+   "language": "Czech",
+   "pages": 1,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 49,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://www.digitalniknihovna.cz/mzk/view/uuid:ae876087-435d-11dd-b505-00145e5790ea?page=uuid:dfe08cd0-75e8-11dc-8055-000d606f5dc6",
+    "image_quality": "good",
+    "notes": "Copied twice from the page image by AI agents, the second time without sight of the first copy, the key or the reading. The copies agree."
+   }
+  },
   {
    "id": "1907-06-01",
    "read": "read",
@@ -198,6 +282,34 @@
     "image_quality": "good",
     "notes": "Contributor's agent; compared with the page image by an AI agent. No person has checked it."
    }
+  },
+  {
+   "id": "1907-07-28",
+   "read": "read",
+   "shelfmark": "Moravská zemská knihovna, digitalniknihovna.cz, Národní listy (Prague), 28 July 1907, p. 6 (MZK 138a56b0)",
+   "date": "28 July 1907",
+   "year": 1907,
+   "country": "Bohemia, Austria-Hungary",
+   "language": "Czech",
+   "pages": 1,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 118,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://www.digitalniknihovna.cz/mzk/view/uuid:ae876087-435d-11dd-b505-00145e5790ea?page=uuid:138a56b0-7729-11dc-91c7-000d606f5dc6",
+    "image_quality": "good",
+    "notes": "Copied twice from the page image by AI agents, the second time without sight of the first copy, the key or the reading. The copies agree."
+   }
   }
  ],
  "system": {
@@ -240,7 +352,7 @@
    "Gemini (Google), through Antigravity"
   ],
   "first_date": "2026-12-30",
-  "last_date": "2026-12-30"
+  "last_date": "2027-01-02"
  },
  "solution": [
   {
@@ -258,7 +370,18 @@
    "what": "Key run by script and words counted again in the review; 95 of 105 words. 7 of 7 notice(s) compared with the page image.",
    "result": "worked"
   },
-  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
+  {
+   "date": "2027-01-01",
+   "kind": "verification",
+   "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-02",
+   "kind": "reading",
+   "what": "4 further notices found in the library's page text with the published key, copied from the page images twice (the second copy without sight of the first, the key or the reading) and decoded with key.json unchanged.",
+   "result": "worked"
+  }
  ],
  "outcome": {
   "class": "read",
@@ -272,10 +395,10 @@
    "key recovered",
    "transcription"
   ],
-  "fraction_read": 0.9048,
+  "fraction_read": 0.8883,
   "fraction_read_unit": "words",
   "fraction_read_method": "measured",
-  "fraction_read_source": "95 of 105 cipher words in the counted texts (reading.md, holes in square brackets).",
+  "fraction_read_source": "159 of 179 cipher words in the counted texts (reading.md, holes in square brackets): 95 of 105 in the seven notices of issue #5202 and 64 of 74 in the four added ones. Of the 64, eight are cut so short that their sense is uncertain; without them 56 of 74.",
   "verification": [
    "historical consistency"
   ],
@@ -292,9 +415,31 @@
     "date": "2026-12-30",
     "source": "https://github.com/dbourdeau/cyphersolver/issues/5202",
     "note": "Transcription, key, reading and translation, with Antigravity (Gemini); CC BY 4.0 (issue #5202)."
+   },
+   {
+    "who": "ajbeling",
+    "role": "transcription",
+    "date": "2027-01-02",
+    "source": "targets/inydanarodni1907/NOTES.md",
+    "note": "Found, copied and read the notices of 7 May 1907, 21 May 1907, 25 May 1907, 28 July 1907 with AI agents. The key is that of issue #5202, unchanged."
    }
   ],
   "gaps": [
+   {
+    "item": "7 May 1907: [..] (printed Veg, which gives rak), zdrá[v] (printed a where the key needs u)",
+    "blocker": "illegible",
+    "detail": "the print is clear; wrong signs as printed, and the notice was found in one printing only, so nothing can prove the correction"
+   },
+   {
+    "item": "21 May 1907: [J]aroměř, [J]osef (capital J printed in clear for I), [..] (printed Yve, which gives sra)",
+    "blocker": "illegible",
+    "detail": "the print is clear; wrong signs as printed, and the notice was found in one printing only, so nothing can prove the correction"
+   },
+   {
+    "item": "25 May 1907: Kam[p]a (printed u for o, as on 7 June)",
+    "blocker": "illegible",
+    "detail": "the print is clear; wrong sign as printed, and the notice was found in one printing only"
+   },
    {
     "item": "7 June 1907: [J]aroměř, Kam[p]a",
     "blocker": "illegible",
@@ -303,7 +448,7 @@
    {
     "item": "5 July 1907: [M]atilda, [m]ě",
     "blocker": "illegible",
-    "detail": "wrong, missing or worn signs; the notice was printed once, so nothing can prove the correction"
+    "detail": "wrong, missing or worn signs; the notice was printed twice, in the afternoon edition (p. 4) and the morning edition (p. 7), by issue #5202; second printing not compared"
    },
    {
     "item": "17 July 1907: [Dop], nem[á]m",
@@ -319,9 +464,58 @@
     "item": "27 July 1907: [M]ilován, je[d], js[e]m",
     "blocker": "illegible",
     "detail": "wrong, missing or worn signs; the notice was printed once, so nothing can prove the correction"
+   },
+   {
+    "item": "28 July 1907: pole[d]ne, přise[d]neš (e printed for c), k[t]erá (a letter left out), Pi[š] (s printed for y)",
+    "blocker": "illegible",
+    "detail": "the print is clear; wrong or missing signs as printed, and the notice was found in one printing only, so nothing can prove the correction"
    }
   ],
   "texts": [
+   {
+    "doc": "1907-05-07",
+    "label": "7 May 1907",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "state": "read",
+    "language": "cs",
+    "cipher_words": 24,
+    "holes": 2,
+    "read_share": 0.9167,
+    "summary": "An address at the teachers' institute in Prague.",
+    "note": "22 of 24 cipher words come from the key, shortened words included, as in the other notices of this folder. Five of them (D., j., r., bal., b.) are cut so short that their sense is uncertain; counting only words of certain sense it is 17 of 24 (70.8%), under the 75% bar."
+   },
+   {
+    "doc": "1907-05-21",
+    "label": "21 May 1907",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "state": "read",
+    "language": "cs",
+    "cipher_words": 12,
+    "holes": 3,
+    "read_share": 0.75,
+    "summary": "A letter waits at Jaroměř; a meeting is impossible.",
+    "note": "9 of 12 cipher words (75.0%, just at the bar) come from the key, shortened words included, as in the other notices of this folder. One of them (b.) is cut so short that its sense is uncertain; counting only words of certain sense it is 8 of 12 (66.7%), under the 75% bar."
+   },
+   {
+    "doc": "1907-05-25",
+    "label": "25 May 1907",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "state": "read",
+    "language": "cs",
+    "cipher_words": 10,
+    "holes": 1,
+    "read_share": 0.9,
+    "summary": "The Kampa address for the first time; somebody is ill."
+   },
    {
     "doc": "1907-06-01",
     "label": "1 June 1907",
@@ -472,6 +666,20 @@
      "note": "9 of 12 cipher words from the key; the sense is clear, with cut or damaged words. No person has checked it."
     },
     "summary": "She is crushed: not one letter came."
+   },
+   {
+    "doc": "1907-07-28",
+    "label": "28 July 1907",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "state": "read",
+    "language": "cs",
+    "cipher_words": 28,
+    "holes": 4,
+    "read_share": 0.8571,
+    "summary": "A plan to meet on a train, with a scarf at the window as the sign."
    }
   ]
  }
