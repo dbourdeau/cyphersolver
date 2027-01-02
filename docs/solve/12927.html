@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <base href="../">
-<title>No. 12927: Limantour to "Caslob", London, 27 June 1893: English cable with about 25 code words — help solve it</title>
+<title>No. 12927: Limantour to "Caslob", London, 27 June 1893: English cable with about 25 code words</title>
 <link rel="canonical" href="https://cyphersolver.com/solve/12927.html">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Cyphersolver">
@@ -53,7 +53,7 @@
 </div>
 
 <section class="hero solve">
-  <p class="kicker"><a href="catalogue.html">Unsolved Catalogue</a> · no. 12927 · class B · priority 2.5 · open</p>
+  <p class="kicker"><a href="catalogue.html">Unsolved Catalogue</a> · no. 12927 · class B · priority 2.5 · solved</p>
   <h1>Limantour to "Caslob", London, 27 June 1893: English cable with about 25 code words</h1>
   <p class="sub">Early Limantour debt negotiations.</p>
   <dl class="facts">
@@ -90,11 +90,12 @@ THE CIPHER
     - Page image: https://visor.cehm.org.mx/assets/docx/fondos/jzd/CDLIV/Copiadores/Ministro-I/1/Libro1/3/CDLIV.Copiadores.Ministro-I.1.Libro1.3.0001.jpg
 
 WHAT IS KNOWN
-  Status: Not attempted. Code book not identified.
-  Outcome so far: not yet attempted by the project
+  Status: Deciphered by Feng-Yi (Hamilton) Wang (PR #6197), targets/limantour1893_caslob: 21 of 24 code words. ABC Code, 4th ed. (1881), with a shift given by the Christian name at the start.
+  Outcome so far: solved: read after matching with key from external sources, 21 of 24 code words (targets/limantour1893_caslob, 2 Jan 2027)
   Prior-art check: open as far as checked (27 Dec 2026: catalogue.json, research/leads.json, targets/, research/, SOLVED_CATALOGUE.md on main c7cf1dd8 and the open pull requests, by shelfmark and names). Not searched for this row: DECODE, Cryptiana, printed editions, the web.
   Check first: Compare with the code books tried on the neighbouring copybooks (issue #2976).
   Class B: part of a key or a known cipher family of the same office is in print or on DECODE.
+  Project notes (read these before anything else; they record what was tried and ruled out): https://github.com/dbourdeau/cyphersolver/blob/main/targets/limantour1893_caslob/NOTES.md
   Project notes (read these before anything else; they record what was tried and ruled out): https://github.com/dbourdeau/cyphersolver/blob/main/targets/limantour1893/NOTES.md
   Project notes (read these before anything else; they record what was tried and ruled out): https://github.com/dbourdeau/cyphersolver/blob/main/targets/nunez1899/NOTES.md
 
@@ -102,9 +103,9 @@ STEPS
 0. Set up. If you can run a shell, fork and clone the repository and work inside it:
      git clone https://github.com/dbourdeau/cyphersolver.git
    Then read, in this order: CONTRIBUTING.md (how a contribution is sent and credited); README.md, sections
-   "Repository layout" and "Conventions" (how readings are measured and named); targets/limantour1893/NOTES.md (everything
+   "Repository layout" and "Conventions" (how readings are measured and named); targets/limantour1893_caslob/NOTES.md (everything
    already tried on this cipher, with the files it used); and lang/README.md (shared language models).
-   Put all your work in targets/limantour1893/: transcription, key, decipherment, scripts. Add your findings to its NOTES.md
+   Put all your work in targets/limantour1893_caslob/: transcription, key, decipherment, scripts. Add your findings to its NOTES.md
    under a dated heading, without rewriting what is there. Keep WORKLOG.md there too:
    one dated line per step (transcription, hypothesis, solver run, crib, key found, control), failures included.
    Do not edit docs/ (the site is generated and rebuilt on merge) and do not commit large images: link them.
@@ -145,7 +146,7 @@ STEPS
      - not applicable: Not a cipher (clear text, shorthand, a key sheet, instructions), or the item could not be reached.
 
 REPORT BACK
-With a clone: open a pull request with your targets/limantour1893/ folder. Say in the description how you want to be
+With a clone: open a pull request with your targets/limantour1893_caslob/ folder. Say in the description how you want to be
   credited (name, initials or handle, and a link) and include the same points as the issue below.
 Without one: open an issue: https://github.com/dbourdeau/cyphersolver/issues/new?template=solution.yml&amp;title=Solution%3A+catalogue+12927&amp;target=catalogue+12927
 (other kinds of contribution: https://github.com/dbourdeau/cyphersolver/issues/new/choose). Include:
@@ -162,11 +163,11 @@ If you cannot open issues or pull requests, write this report for your human to 
 <p class="frame confirmed"><b>Cipher located and confirmed.</b> Code words inside plain English: 'Edwin jabler to Camacho and reuters amethyst idioticon will timidity ... embalm on fervour montagne and wetshod chantage session next slipshod ... anatomist'. No decipherment on the page. The 28 June page: 'Charles accablant cherub second contexture signed jocose ... pospongano 312 Lbs. joker next', also bare. (https://visor.cehm.org.mx/assets/docx/fondos/jzd/CDLIV/Copiadores/Ministro-I/1/Libro1/3/CDLIV.Copiadores.Ministro-I.1.Libro1.3.0001.jpg; checked 2027-01-02 by Daniel Bourdeau, with Claude Opus 5.6 (sweep of 2 Jan 2027)) <a href="https://visor.cehm.org.mx/assets/docx/fondos/jzd/CDLIV/Copiadores/Ministro-I/1/Libro1/3/CDLIV.Copiadores.Ministro-I.1.Libro1.3.0001.jpg" rel="noopener">open that page</a></p>
 <h2>What is known</h2>
 
-
-<p><b>Status and prior art.</b> Not attempted. Code book not identified.</p>
-<p><b>Outcome so far.</b> Not yet attempted by the project. Prior-art check: open as far as checked (27 Dec 2026: catalogue.json, research/leads.json, targets/, research/, SOLVED_CATALOGUE.md on main c7cf1dd8 and the open pull requests, by shelfmark and names). Not searched for this row: DECODE, Cryptiana, printed editions, the web..</p>
+<p><span class="ko"><i class="k">written up</i> <a href="limantour1893_caslob.html" title="José Y. Limantour (Mexico City) → “Caslob”, Sir Ernest Cassel (London), five cables in code words, CEHM-Carso, CDLIV.Copiadores.Ministro-I.1.Libro1.3, Libro1.18, Libro2.420, Libro2.426 and Ministro-I.2.Libro6.412">limantour1893_caslob</a></span></p>
+<p><b>Status and prior art.</b> Deciphered by Feng-Yi (Hamilton) Wang (PR #6197), targets/limantour1893_caslob: 21 of 24 code words. ABC Code, 4th ed. (1881), with a shift given by the Christian name at the start.</p>
+<p><b>Outcome so far.</b> solved: read after matching with key from external sources, 21 of 24 code words (targets/limantour1893_caslob, 2 Jan 2027) Prior-art check: open as far as checked (27 Dec 2026: catalogue.json, research/leads.json, targets/, research/, SOLVED_CATALOGUE.md on main c7cf1dd8 and the open pull requests, by shelfmark and names). Not searched for this row: DECODE, Cryptiana, printed editions, the web..</p>
 <p><b>Check first.</b> Compare with the code books tried on the neighbouring copybooks (issue #2976).</p>
-<ul><li><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/limantour1893/NOTES.md" rel="noopener">targets/limantour1893/NOTES.md</a>: what was tried and ruled out (<a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/limantour1893" rel="noopener">the folder</a>)</li><li><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/nunez1899/NOTES.md" rel="noopener">targets/nunez1899/NOTES.md</a>: what was tried and ruled out (<a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/nunez1899" rel="noopener">the folder</a>)</li></ul>
+<ul><li><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/limantour1893_caslob/NOTES.md" rel="noopener">targets/limantour1893_caslob/NOTES.md</a>: what was tried and ruled out (<a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/limantour1893_caslob" rel="noopener">the folder</a>)</li><li><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/limantour1893/NOTES.md" rel="noopener">targets/limantour1893/NOTES.md</a>: what was tried and ruled out (<a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/limantour1893" rel="noopener">the folder</a>)</li><li><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/nunez1899/NOTES.md" rel="noopener">targets/nunez1899/NOTES.md</a>: what was tried and ruled out (<a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/nunez1899" rel="noopener">the folder</a>)</li></ul>
 
 
 <h2>Scores</h2>
@@ -189,7 +190,7 @@ If you cannot open issues or pull requests, write this report for your human to 
 </div></footer>
 <script>(function(){var b=document.querySelector('.agentbox .copy'),p=document.getElementById('agent');if(!b||!p)return;
 b.addEventListener('click',function(){var t=p.textContent;(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy';},1600);},function(){var r=document.createRange();r.selectNodeContents(p);var s=getSelection();s.removeAllRanges();s.addRange(r);});});})();</script>
-<script src="catalogue-data.js?v=373c6963"></script>
+<script src="catalogue-data.js?v=c4bc329a"></script>
 <script src="site.js?v=2ada649c"></script>
 </body>
 </html>

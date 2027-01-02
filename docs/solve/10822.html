@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <base href="../">
-<title>No. 10822: Limantour to Caslob, coded copy of 14 August 1893 — help solve it</title>
+<title>No. 10822: Limantour to Caslob, coded copy of 14 August 1893</title>
 <link rel="canonical" href="https://cyphersolver.com/solve/10822.html">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Cyphersolver">
@@ -53,7 +53,7 @@
 </div>
 
 <section class="hero solve">
-  <p class="kicker"><a href="catalogue.html">Unsolved Catalogue</a> · no. 10822 · class B · priority 4.0 · open</p>
+  <p class="kicker"><a href="catalogue.html">Unsolved Catalogue</a> · no. 10822 · class B · priority 4.0 · solved</p>
   <h1>Limantour to Caslob, coded copy of 14 August 1893</h1>
   <p class="sub">The line naming Camacho and the relay signature can be compared with the other London copies.</p>
   <dl class="facts">
@@ -91,19 +91,20 @@ THE CIPHER
     - CEHM catalogue 248636: https://www.cehm.org.mx/Buscador/FichaBasica/248636?Tipo=A
 
 WHAT IS KNOWN
-  Status: Open as far as checked. No full reading found for CDLIV.Copiadores.Ministro-I.1.Libro2.426.
-  Outcome so far: not yet attempted by the project
+  Status: Deciphered by Feng-Yi (Hamilton) Wang (PR #6201), targets/limantour1893_caslob: 8 of 9 code words. ABC Code, 4th ed. (1881), with a shift given by the Christian name at the start.
+  Outcome so far: solved: read after matching with key from external sources, 8 of 9 code words (targets/limantour1893_caslob, 2 Jan 2027)
   Check first: Compared selected legible words in the scan against the working and frozen tables for Núñez 1899 and Speyer 1905. No exact match in either project key family. The August 1893 key correspondence in CEHM 248659 and 248787 concerns Ventura Barrera in Chihuahua, a different route. No. 420 opens Henry. No. 427 on the same day uses a different language, heading and body. Check for a forwarded version before assuming the underlying topics differ.
   Class B: part of a key or a known cipher family of the same office is in print or on DECODE.
+  Project notes (read these before anything else; they record what was tried and ruled out): https://github.com/dbourdeau/cyphersolver/blob/main/targets/limantour1893_caslob/NOTES.md
 
 STEPS
 0. Set up. If you can run a shell, fork and clone the repository and work inside it:
      git clone https://github.com/dbourdeau/cyphersolver.git
    Then read, in this order: CONTRIBUTING.md (how a contribution is sent and credited); README.md, sections
-   "Repository layout" and "Conventions" (how readings are measured and named); and
-   lang/README.md (shared language models).
-   Put all your work in targets/&lt;writer&gt;&lt;year&gt;/ (a new folder, e.g. sega1593): transcription, key, decipherment, scripts. Write a NOTES.md that says
-   what the document is, the system, the key, the reading, and what is open and why. Keep WORKLOG.md there too:
+   "Repository layout" and "Conventions" (how readings are measured and named); targets/limantour1893_caslob/NOTES.md (everything
+   already tried on this cipher, with the files it used); and lang/README.md (shared language models).
+   Put all your work in targets/limantour1893_caslob/: transcription, key, decipherment, scripts. Add your findings to its NOTES.md
+   under a dated heading, without rewriting what is there. Keep WORKLOG.md there too:
    one dated line per step (transcription, hypothesis, solver run, crib, key found, control), failures included.
    Do not edit docs/ (the site is generated and rebuilt on merge) and do not commit large images: link them.
    If you cannot run a shell, do the same work in files you keep and send them with the issue below.
@@ -143,7 +144,7 @@ STEPS
      - not applicable: Not a cipher (clear text, shorthand, a key sheet, instructions), or the item could not be reached.
 
 REPORT BACK
-With a clone: open a pull request with your targets/&lt;writer&gt;&lt;year&gt;/ folder. Say in the description how you want to be
+With a clone: open a pull request with your targets/limantour1893_caslob/ folder. Say in the description how you want to be
   credited (name, initials or handle, and a link) and include the same points as the issue below.
 Without one: open an issue: https://github.com/dbourdeau/cyphersolver/issues/new?template=solution.yml&amp;title=Solution%3A+catalogue+10822&amp;target=catalogue+10822
 (other kinds of contribution: https://github.com/dbourdeau/cyphersolver/issues/new/choose). Include:
@@ -160,11 +161,11 @@ If you cannot open issues or pull requests, write this report for your human to 
 <p class="frame confirmed"><b>Cipher located and confirmed.</b> The image supplies Caslob and London where the record omits a named recipient. Five lines begin “Alfred swingingly” and end with “weepingly confer with you”. No complete reading or aligned translation on the inspected form. (https://visor.cehm.org.mx/assets/docx/fondos/jzd/CDLIV/Copiadores/Ministro-I/1/Libro2/426/CDLIV.Copiadores.Ministro-I.1.Libro2.426.0001.jpg; checked 2026-12-16 by dbourdeau with Codex (GPT-6)) <a href="https://visor.cehm.org.mx/assets/docx/fondos/jzd/CDLIV/Copiadores/Ministro-I/1/Libro2/426/CDLIV.Copiadores.Ministro-I.1.Libro2.426.0001.jpg" rel="noopener">open that page</a></p>
 <h2>What is known</h2>
 
-
-<p><b>Status and prior art.</b> Open as far as checked. No full reading found for CDLIV.Copiadores.Ministro-I.1.Libro2.426.</p>
-<p><b>Outcome so far.</b> Not yet attempted by the project.</p>
+<p><span class="ko"><i class="k">written up</i> <a href="limantour1893_caslob.html" title="José Y. Limantour (Mexico City) → “Caslob”, Sir Ernest Cassel (London), five cables in code words, CEHM-Carso, CDLIV.Copiadores.Ministro-I.1.Libro1.3, Libro1.18, Libro2.420, Libro2.426 and Ministro-I.2.Libro6.412">limantour1893_caslob</a></span></p>
+<p><b>Status and prior art.</b> Deciphered by Feng-Yi (Hamilton) Wang (PR #6201), targets/limantour1893_caslob: 8 of 9 code words. ABC Code, 4th ed. (1881), with a shift given by the Christian name at the start.</p>
+<p><b>Outcome so far.</b> solved: read after matching with key from external sources, 8 of 9 code words (targets/limantour1893_caslob, 2 Jan 2027)</p>
 <p><b>Check first.</b> Compared selected legible words in the scan against the working and frozen tables for Núñez 1899 and Speyer 1905. No exact match in either project key family. The August 1893 key correspondence in CEHM 248659 and 248787 concerns Ventura Barrera in Chihuahua, a different route. No. 420 opens Henry. No. 427 on the same day uses a different language, heading and body. Check for a forwarded version before assuming the underlying topics differ.</p>
-
+<ul><li><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/limantour1893_caslob/NOTES.md" rel="noopener">targets/limantour1893_caslob/NOTES.md</a>: what was tried and ruled out (<a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/limantour1893_caslob" rel="noopener">the folder</a>)</li></ul>
 
 
 <h2>Scores</h2>
@@ -187,7 +188,7 @@ If you cannot open issues or pull requests, write this report for your human to 
 </div></footer>
 <script>(function(){var b=document.querySelector('.agentbox .copy'),p=document.getElementById('agent');if(!b||!p)return;
 b.addEventListener('click',function(){var t=p.textContent;(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy';},1600);},function(){var r=document.createRange();r.selectNodeContents(p);var s=getSelection();s.removeAllRanges();s.addRange(r);});});})();</script>
-<script src="catalogue-data.js?v=373c6963"></script>
+<script src="catalogue-data.js?v=c4bc329a"></script>
 <script src="site.js?v=2ada649c"></script>
 </body>
 </html>
