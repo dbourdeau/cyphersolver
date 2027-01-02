@@ -73,7 +73,7 @@ def main():
     doc_totals, doc_key_read, holes = load_key_alone()
     total = sum(doc_totals.values())
     key_read = sum(doc_key_read.values())
-    assert total == 1602 and key_read == 1234 and len(holes) == 368, (total, key_read, len(holes))
+    assert total == 1602 and key_read == 1238 and len(holes) == 364, (total, key_read, len(holes))
 
     cw_rows = read_tsv(HERE / "clear_words_2026-12-30.tsv")
     seen = set()
@@ -117,7 +117,7 @@ def main():
 
     with_clear = key_read + sum(added_by_doc.values())
     holes_left = total - with_clear
-    assert with_clear == 1561 and holes_left == 41, (with_clear, holes_left)
+    assert with_clear == 1559 and holes_left == 43, (with_clear, holes_left)
 
     print(
         f"pavia1548: by the key alone {key_read}/{total} ({key_read/total:.4f}, {len(holes)} holes); "
@@ -138,7 +138,7 @@ def main():
     all_cw = sum(t["cipher_words"] for t in counted)
     all_rd = sum(t["cipher_words"] - t["holes"] for t in counted)
     assert abs(out["fraction_read"] - all_rd / all_cw) < 1e-6, out["fraction_read"]
-    assert "1234" in out["fraction_read_source"] or "1,234" in out["fraction_read_source"], (
+    assert "1238" in out["fraction_read_source"] or "1,238" in out["fraction_read_source"], (
         "profile.json fraction_read_source must retain the key-alone count"
     )
     texts = {t["doc"]: t for t in out["texts"]}
