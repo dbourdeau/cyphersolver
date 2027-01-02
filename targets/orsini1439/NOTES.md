@@ -18,7 +18,7 @@ The letter itself is about *miss(er) Jacomo Candola*, who is threatening Orsini'
 
 ## The cipher
 
-A letter cipher with two or three signs for several letters (e, o, a, i, u, d), a few signs for more than one letter (*con, per, ss*) and signs that seem to stand for nothing. These last stand mostly where cipher meets clear writing, so they may be stop marks, or even words. Words are not divided.
+A letter cipher with two or three signs for several letters (e, o, a, i, u, g), a few signs for more than one letter (*con, per, ss*) and signs that seem to stand for nothing. These last stand mostly where cipher meets clear writing, so they may be stop marks, or even words. Words are not divided.
 
 ## How it was read
 
