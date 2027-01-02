@@ -19,6 +19,13 @@ Conger asks for fifty guards at once, says that permission to land is not needed
 ## Printed sources
 We found no printed text of this telegram: not in the China section of FRUS 1900, nor in two web searches. The Navy Department's reports and Kempff's papers were not searched, so it may be in print. Its substance is known. Conger wired Washington the same day that the legations had ordered guards ([FRUS 1900, d112](https://history.state.gov/historicaldocuments/frus1900/d112)). The guards arrived on the same train as the others, and Conger counts 50 marines ([d114](https://history.state.gov/historicaldocuments/frus1900/d114)). Neither text was used to find the key.
 
+Kempff's own reports give the naval side of the sequence. In the [War Department's China Relief Expedition
+correspondence, vol. 1, opening telegrams from Tong Ku](https://history.army.mil/portals/143/Images/Publications/catalog/70-28-p1.pdf#page=419),
+the dispatch received on 30 May reports 100 men landed and sent to Tientsin, with 50 due to go on to Peking.
+The dispatch received on 3 June gives 56 for 31 May. [Conger's 2 June report](https://history.state.gov/historicaldocuments/frus1900/d114)
+counts 50 marines arriving the previous evening. The sources leave the difference in headcounts unexplained.
+Both naval messages report subsequent movements and neither reproduces Conger's request of 28 May.
+
 ## Transcription doubts
 - group 2, letter 1 - read: N, the key wants V (situation); checked: decode (image not seen by the project)
 - group 15, letter 1 - read: W, the key wants X (advise); checked: decode (image not seen by the project)

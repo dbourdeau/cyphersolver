@@ -8,6 +8,15 @@ The National Archives of India, Foreign and Political Department, Confidential B
 
 [Shen Bao, 8 June 1916, issue 15560](https://archive.org/details/shenbao-1916.06-154), printed page 3, 公電, 六日國務院通電, 電二, gives the Chinese circular of 6 June. The [OCR text](https://zh.wikisource.org/wiki/申報/1916/06/08#公電) located it. Two readers compared the printed scan. The printed heading and 電二 are outside the passage. The circular describes the ceremony on the morning of the seventh. The English on scan 5 says noon. It is unsafe to substitute that hour in the Chinese.
 
+## The addressee in Calcutta
+
+Lu Hsing Chi (Loo Hsing Chi in the catalogue) was probably **Lu Xingqi 陸興祺**. The name, city and office agree.
+The [1 April 1916 issue of 稅務月刊, no. 28, p. 18](https://upload.wikimedia.org/wikipedia/commons/5/56/NLC404-01J001651-46591_稅務月刊_1916年28期.pdf#page=26)
+names him as 護理駐藏辦事長官 (acting commissioner for Tibet) in two entries on office expenses.
+[Xu Qixuan's report on Zhu Lishuang's paper, 國史研究通訊 3, PDF p. 2](https://www.drnh.gov.tw/var/file/3/1003/img/10/419081533.pdf#page=2)
+gives the spelling Lu Xingqi and places him in Calcutta. This supports the identification of the intended
+recipient. The file records an instruction to stop delivery.
+
 ## How the witnesses fit
 
 Join the eight lines of transcription.txt (53 five-digit groups, 51 distinct). Reading in fours from the first digit gives 66 groups with a zero left over. In the standard Chinese telegraph code the first six read 辦事長官堂密. The last two characters look like a code designation. The terminal 0603 reads 印, corresponding to “Sealed” on scan 5. The 59 intervening groups run from 現 through 麻. No digit has been added, dropped inside the stream or reordered.

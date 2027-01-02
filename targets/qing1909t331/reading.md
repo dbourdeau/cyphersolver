@@ -24,8 +24,8 @@ colleagues, [...] following the [instructions] of the heads of the Ministry, cho
 articles: first, that opium dens be prohibited in all the foreign settlements; second, that the sale of opium pills
 mixed with morphine be prohibited in all the settlements; third, that penal statutes against smuggling morphine and
 hypodermic instruments be fixed jointly. All were agreed to. Tomorrow the business of the conference ends. [This] time
-the American president, Brent, gave his help with all his strength; he is now about to reach Peking. When you receive
-him, please show him appreciation, to answer his kindness. We first report the outline and [beg you] to pass it on to the heads of
+Brent, the American chair of the commission, gave his help with all his strength. He is now about to reach Peking.
+When you receive him, please show him appreciation, to answer his kindness. We first report the outline and [beg you] to pass it on to the heads of
 the Ministry. The rest will follow in a collected report. Yulin and colleagues [...].
 
 ## Notes on the reading
@@ -34,6 +34,9 @@ the Ministry. The rest will follow in a collected report. Yulin and colleagues [
   the last session was on the 7th day (直至初七日為末次會議), the day of this telegram.
 - 美主席布倫德: Bishop Charles Brent, president of the International Opium Commission. Item 143 calls him
   本會主席美國議員布倫德 and says he "尤能竭力維持" China's proposals.
+  The [State Department letter of 22 October 1908](https://history.state.gov/historicaldocuments/frus1908/d93)
+  names him among the US commissioners. In a [telegram from Shanghai, 1 February 1909](https://history.state.gov/historicaldocuments/frus1909/d112),
+  published in paraphrase (FRUS 1909, p. 99, file 774/562), Brent reported his unanimous election as chairman.
 - 到京接見時請慰勞: the American and British delegates went to Peking via Hankou (item 139: 英美議員十四早由漢口附車往京;
   item 143: 英美兩國議員已於初八日取道漢口來京，會晤時尚望慰勞).
 - 現將到京 and 以答其意 (10 Dec 2026 review): 1026 將, 4152 現 and 5893 答 are the values of the independent key from

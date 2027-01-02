@@ -19,6 +19,16 @@ Six dispatches from three National Archives of Japan files preserve code and con
 
 The 08:00 coded and 08:10 clear relays of 156 cover the same underlying telegram attributed to Ōkubo. The four November clear versions are companion witnesses to their coded forms. The August 11 packet also contains an August 14–15 reply with a different heading. The Shinagawa reply after the November dispatches is another document.
 
+## Historical context for no. 156
+
+The [Nagasaki relay of 20 August](https://www.jacar.archives.go.jp/das/meta/A03030221500) mentions Charles W. Le Gendre (李仙得).
+[US consular telegrams](https://history.state.gov/historicaldocuments/frus1874/d165) record the order to arrest him on 5 August and
+Henderson’s report from Amoy on 6 August that he was in custody (FRUS 1874, no. 163, p. 331).
+Seward ordered his release on 15 August and reported on 19 August that Le Gendre had been freed on arrival in Shanghai on 16 August
+([no. 168, enclosures 5 and 7 in dispatch 811, p. 343](https://history.state.gov/historicaldocuments/frus1874/d170)).
+The relay may refer to the end of his detention. Diplomatic correspondence continued after his release, as Shinagawa’s
+letter of 18 August shows (enclosure 3, pp. 342–343).
+
 ## Reproduction
 
 The commands use `-X utf8` because `-I` ignores the PYTHONUTF8 environment variable, and without UTF-8 mode the scripts that print kana fail on a cp1252 (Windows) console.

@@ -32,6 +32,16 @@ Four figures for one character, sent run together in groups of five. The code is
 
 `reading.md` marks the 138 groups that are read only with a printed text, and the 51 slips. `classes.txt` has the class of every group. `python decode.py --counts` gives the table.
 
+## From proposal to bond
+
+The annual sum of 20 million taels discussed on 7 May (18444, image 35) was a financing proposal.
+For Sheng's report received on 29 May (image 66), compare the [bond enclosed with Conger's dispatch no. 776,
+FRUS 1901, pp. 129–130](https://history.state.gov/historicaldocuments/frus1901/d93).
+The bond itself dates the imperial edict accepting a principal of **450 million Haikwan taels** to **29 May**.
+It cites Article VI of the protocol signed on 7 September and specifies 4 per cent annual interest
+and repayment over 39 years. Conger reported on 14 October that the bond had been delivered the day before.
+The later schedule should be distinguished from the May proposals.
+
 ## The contents were already known
 
 - Lü Hai-huan (呂海寰), who received the telegrams, printed 12 of them in 庚子海外紀事, juan 2 ([Internet Archive 02082053.cn](https://archive.org/details/02082053.cn)). The telegram of image 160 is not there.

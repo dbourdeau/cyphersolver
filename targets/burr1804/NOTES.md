@@ -48,6 +48,27 @@ band" of his supporters in New York at about 20,000. He left New York on 21 July
 Measured: 132 cipher signs, 132 read (100%). One word is uncertain: "pleant" (V 10 1 5 III IX), one sign off
 "pliant"; the third sign is clearly the e-sign (1). Grade C (read in context; the spelling may be Burr's).
 
+## What Burr told Joseph Alston and Theodosia
+
+The letters printed in M. L. Davis, *Memoirs of Aaron Burr*, vol. 2, distinguish three questions:
+leaving New York, going to Europe, and the journey Burr actually made.
+
+- [18 July, to Joseph Alston](https://www.gutenberg.org/cache/epub/7851/pg7851.html#id02015).
+  Burr was waiting for the jury and said he had decided nothing. In GLC01523 (dated above to 18–21 July)
+  he put Europe to Alston as one possible response to a murder finding. The date range overlaps 18 July,
+  so the sequence of the two letters is uncertain.
+- [20 July, to Theodosia](https://www.gutenberg.org/cache/epub/7851/pg7851.html#id02020).
+  He expected to travel within days but gave her no destination. On
+  [3 August](https://www.gutenberg.org/cache/epub/7851/pg7851.html#id02046) he expected her to have heard
+  from Alston about the proceedings in New York. Neither letter says that Alston told her of the European option.
+- [11 August, to Theodosia](https://www.gutenberg.org/cache/epub/7851/pg7851.html#id02050).
+  Burr was about to embark for St. Simons. [To Alston that day](https://www.gutenberg.org/cache/epub/7851/pg7851.html#id02057)
+  he also discussed a projected visit to the Floridas. His [28 August letter](https://www.gutenberg.org/cache/epub/7851/pg7851.html#id02065)
+  places him at Hampton, St. Simon's, Georgia.
+
+By 21 July at the latest Burr had written to ask Alston about Europe. These letters
+leave open when Burr first considered it and who else knew.
+
 ## Prior work
 
 - Not deciphered before, as far as found: Gilder Lehrman (catalogue, AMDigital record, Hamilton Education Program)
