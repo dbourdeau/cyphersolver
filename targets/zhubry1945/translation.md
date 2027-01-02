@@ -1,4 +1,4 @@
-# Strength and Ammunition Return of UPA Unit "Zhubry" (2nd Company, 2nd Squad), 15 April – 1 May 1945
+# Strength and Ammunition Return of UPA Unit "Zhubry" (2nd Company, 2nd Platoon), 15 April – 1 May 1945
 
 Billet, 3 May 1945. Commander / Sergeant-Major.
 

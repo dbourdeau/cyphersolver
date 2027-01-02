@@ -26,6 +26,10 @@ No earlier reading was found; we welcome corrections if an earlier reading is kn
 - **Main count:** **813 / 824 (98.7%)** disguised cells decoded verbatim under `raw[1:-1]` (`0` unmarked differences; `11` physically damaged cells left open as `[...]`).
 - **Image-only clear count:** **706 / 824 (85.7%)** `clear` on the scan alone without contextual inference (**685 / 824 = 83.1%** both `clear` and identical across both blind readers on first pass, plus **21** first-pass disagreements settled unambiguously on 300–350 DPI zooms); an additional **107** faint, fold-crossed, or framing-digit-uncertain cells (`doubtful` in `work/readers.tsv`: 73 first-pass agreed, 34 zoom-settled) were confirmed on 300–350 DPI zooms.
 
+## Correction of 1 January 2027 (claims review of the page)
+- The 33 "active" columns of `control.py` are those with an entry in row b or v. 337 more legible columns have only an opening and a closing figure: 336 agree. The exception is `28211` (platoon 134, June 1946), personnel col. 6: `3139` [13] to `3129` [12] with no loss entered, while col. 1 of the same table enters it (`3199` - `319` = `3189`). A third slip of the clerk, or a figure misread; not checked on the scan.
+- The eleventh column heading of the weapons table in `28212` looks like 342 on the scan, not 442 as in `transcription.txt` and below; `28215` has 342. The values do not change. Left as transcribed by the contributor.
+
 ## Transcription doubts
 - `3249` (`28207_P_c9_a`) - read: `24`; checked: image, decode, transcription; R1=`3249`, R2=`32?9`, 300/350-DPI zoom: R1=3249, R2=32?9; heavy ink overwrite on 3rd digit, matches g=3249.
 - `329` (`28208_W_c114_a`) - read: `2`; checked: image, decode, transcription; R1=`329`, R2=`3?9`, 300/350-DPI zoom: R1=329, R2=3?9; faint typed 2 clearly visible on 300-DPI zoom.

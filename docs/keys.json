@@ -278,6 +278,7 @@
   {"id": "k-cgm399", "label": "Hans Sänftl’s German in Hebrew letters (Munich, Cgm 399)", "kind": "contemporary key", "by": "the usual Yiddish sound of the Hebrew letters; recognised by Luca Di Santo (issue #3457), table by Andrew Beling (with AI agents)", "year": 1500, "note": "21 signs, mostly left to right; b also stands for w. The year stands for the late 15th to early 16th century. targets/cgm399/key.tsv."},
   {"id": "k-germqu8", "label": "1 2 3 4 5 for a e i o u (Frankfurt, Ms. germ. qu. 8), 1482", "kind": "rebuilt here", "by": "Andrew Beling (with AI agents)", "year": 1482, "note": "The consonants stay in clear. targets/germqu8/key.tsv."},
   {"id": "k-vatlat3102", "label": "Quaestiones Bernardi: a e i o u written c d l r 8 (Vat. lat. 3102)", "kind": "rebuilt here", "by": "Andrew Beling (with AI agents)", "year": 1350, "note": "c, d, l, r and s have signs of their own; 18 signs. The year stands for the 14th century. Not known if Manly gave the key in 1931. targets/vatlat3102/key.tsv."},
+  {"id": "k-latin7161", "label": "“Pater noster inuersum”: the whole text backwards (BnF Latin 7161)", "kind": "contemporary key", "by": "a note in the margin of the page", "year": 1450, "note": "targets/backwardspater/key.tsv."},
   {"id": "k-pallat1329", "label": "Ad album: words backwards, signs for a e i u (Pal. lat. 1329)", "kind": "rebuilt here", "by": "Andrew Beling (with AI agents)", "year": 1430, "note": "targets/pallat1329/key.tsv."},
   {"id": "k-dwwien1913", "label": "D. W.: vowels as 1 to 5, and the words read from both ends in turn, 1913", "kind": "rebuilt here", "by": "Bryce Adams (with Antigravity, Gemini)", "year": 1913, "note": "targets/dwwien1913/key.json."},
   {"id": "k-clara1876", "label": "Clara and Cuno: numbers 1 to 25, the alphabet backwards in groups of five, 1876", "kind": "rebuilt here", "by": "Bryce Adams (with Antigravity, Gemini)", "year": 1876, "note": "targets/clara1876/key.json."},
@@ -9457,6 +9458,10 @@
    "year": 1920,
    "note": "Recovered from the ciphertext with the Stomoniakov solver, no crib."
   },
+  {"id": "k-falces1680", "label": "Falces–Villagarcía table, 1680–81 (key_extended.tsv)", "kind": "rebuilt here", "by": "fauxnatty and Brice Dudout, with AI agents", "year": 1680, "note": "Rebuilt from the office decipherments in BNE MSS/7942; 185 of 190 signs. Passed a frozen test on f. 760r at 0.8832. 116 of the 132 signs of its first form shared with the original key sheet AGR Brussels SEG 2560 have the same value."},
+  {"id": "k-sziber1915", "label": "Árpád’s digits with dots and commas (Sziber postcards)", "kind": "scholar's key", "by": "Tomáš Pavuk; transcribed again by Feng-Yi Wang", "year": 1915, "note": "JOPPA5/hcsolve, hcp-1172 and hcp-1173; table in targets/sziber1915/key.tsv."},
+  {"id": "k-zhubry1945", "label": "Three false digits in front (UPA unit Zhubry)", "kind": "rebuilt here", "by": "Feng-Yi Wang", "year": 1945, "note": "targets/zhubry1945/key.tsv; 18 of 19 columns balance."},
+  {"id": "k-asfalt1946", "label": "One false digit at each end (UPA sector Asfalt)", "kind": "rebuilt here", "by": "Andrew Beling, with AI agents", "year": 1946, "note": "targets/asfalt1946/key.tsv; 31 of 33 columns balance."},
   {
    "id": "k-seriesg1922",
    "label": "Series G 30 x 30 digraph square, 1922 (frozen/key.json)",
@@ -11998,6 +12003,10 @@
   {"key": "k-abjad-eastern", "target": "azal1885", "how": "adapted", "note": "the same values with the zeros left out, so each digit stands for three or four letters; written in digits from right to left"},
   {"key": "k-latin3719-second-letter", "target": "latin3719", "how": "rebuilt from", "note": "All 147 letters; c g l q stand for themselves in 13 places."},
   {"key": "k-medieval-next-letter-alphabet", "target": "latin6943", "how": "read unchanged", "note": "All 87 letters."},
+  {"key": "k-latin7161", "target": "backwardspater", "how": "read unchanged", "note": "All 50 words; two slips of the scribe."},
+  {"key": "k-medieval-next-letter-vowels", "target": "clairvauxfool", "how": "read unchanged", "note": "All 13 words, in Old French."},
+  {"key": "k-medieval-next-letter-vowels", "target": "saintomer1413", "how": "read unchanged", "note": "All 23 words; two slips of the scribe."},
+  {"key": "k-medieval-next-letter-vowels", "target": "vowelnotes", "how": "read unchanged", "note": "All 48 words in six manuscripts; one name lacks its beginning."},
   {"key": "k-medieval-next-letter-vowels", "target": "bnfvowels", "how": "read unchanged", "note": "427 of 432 words in nine manuscripts."},
   {"key": "k-medieval-next-letter-vowels", "target": "latin2335", "how": "read unchanged", "note": "All 33 letters; one f stands for itself."},
   {"key": "k-uiyeoldan1926", "target": "uiyeoldan1926", "how": "rebuilt from", "note": "One message, with the Japanese translation of 1926 in the file; 18 of 19 cipher words."},
@@ -18124,11 +18133,15 @@
    "how": "rebuilt from",
    "note": "Telegram 6714. Recovered from the ciphertext by the Stomoniakov solver."
   },
+  {"key": "k-falces1680", "target": "falces1680", "how": "rebuilt from", "note": "942 of 1,006 words by the table alone, 995 with the office decipherments."},
+  {"key": "k-sziber1915", "target": "sziber1915", "how": "read unchanged", "note": "28 of 32 words on two cards."},
+  {"key": "k-zhubry1945", "target": "zhubry1945", "how": "rebuilt from", "note": "104 of 104 figures."},
+  {"key": "k-asfalt1946", "target": "asfalt1946", "how": "rebuilt from", "note": "813 of 824 figures."},
   {
    "key": "k-seriesg1922",
    "target": "seriesg1922",
    "how": "rebuilt from",
-   "note": "337 of 814 cipher words in four 1922 radiograms; calibrated on the contemporary gloss of no. 32/ch (25 values and eight separate letter pairs reproduced)"
+   "note": "337 of 814 cipher words in four 1922 radiograms; calibrated on the contemporary gloss of no. 32/ch (25 values and eight separate letter pairs reproduced); also read no. 157/ch of 13 February 1922 unchanged, 32 of 36 words (kyiv1922no157)"
   },
   {
    "key": "k-obregon1916-lfvc",
@@ -22891,6 +22904,9 @@
    "source": "s-cyphersolver",
    "key": "k-violet1920-6714"
   },
+  {"source": "s-cyphersolver", "key": "k-falces1680"},
+  {"source": "s-cyphersolver", "key": "k-zhubry1945"},
+  {"source": "s-cyphersolver", "key": "k-asfalt1946"},
   {
    "source": "s-cyphersolver",
    "key": "k-seriesg1922"

@@ -14,6 +14,22 @@
    ],
    "rows": [
     {
+     "target": "**UPA tactical sector 14 \"Asfalt\"**, 16 monthly returns of sub-units 39, 40 and 41, ЦДВР Lviv acdvr-31-12-001 to -019 (avr.org.ua; not a catalogue entry)",
+     "date": "Apr – Aug 1946",
+     "landed": "30 Dec 2026",
+     "extent": "complete",
+     "result": "**Key recovered from the ciphertext alone** by Andrew Beling (PR #5353, with AI agents): one false digit before and one after every figure. 813 of 824 figures; 31 of the 33 columns with a gain or a loss balance, at most 6 in 5,000 random sets; the losses of an ambush told in clear on 29 July 1946 stand in its tables. 11 figures illegible. Two entries of the archive's catalogue corrected.",
+     "where": "[`targets/asfalt1946/`](targets/asfalt1946/) · [write-up](https://cyphersolver.com/asfalt1946.html)"
+    },
+    {
+     "target": "**UPA unit \"Zhubry\"**, return of strength and ammunition in two copies, Western Ukraine, ЦДВР Lviv acdvr-31-12-021 and -022 (catalogue 13075)",
+     "date": "15 Apr – 3 May 1945",
+     "landed": "28 Dec 2026",
+     "extent": "complete",
+     "result": "**Key recovered from the ciphertext alone** by Feng-Yi Wang (PR #4715, with Gemini), after an unpublished note of the same rule here on 23 Dec 2026: three false digits stand before every figure. 104 of 104 figures; 18 of 19 columns balance, none of 5,000 random sets as well. Two figures doubtful (4 or 7). Column headings are numbers only.",
+     "where": "[`targets/zhubry1945/`](targets/zhubry1945/) · [write-up](https://cyphersolver.com/zhubry1945.html)"
+    },
+    {
      "target": "**Vyacheslav Molotov, Central Committee (Moscow) → the Turkestan Bureau of the Party (Tashkent)**, No. 1071/CH, NARA RG 59 861.727/4, M316 roll 141 frame 106, upper message (not in the catalogue; contributed by prinz-ai, issue #6195, combined in #6273)",
      "date": "1922 (American sheet of 4 Apr)",
      "landed": "2 Jan 2027",
@@ -8692,6 +8708,14 @@
    ],
    "rows": [
     {
+     "target": "**Marqués de Falces → Marqués de Villagarcía**, Prague, Linz and Vienna, three letters, BNE MSS/7942 ff. 555–559, 599–602, 757–760 (not a catalogue entry)",
+     "date": "27 Apr 1680 – 10 Aug 1681",
+     "landed": "14 Dec 2026",
+     "extent": "complete",
+     "result": "**Key recovered based on adjacent plaintext**: the office decipherments bound beside the letters gave a table of 185 of 190 signs (fauxnatty, PRs #2410 and #2585; extended and tested by Brice Dudout, PRs #3711, #5008, #5457). Frozen test on f. 760r: 0.8832, best shuffled table 0.2570. 995 of 1,006 words, 942 by the rebuilt table alone. The Duke of Mantua and France, the anger of the Empress Leonor, Messinese plots. The content was known from the office. Open: five signs without a value, no check by a person.",
+     "where": "[`targets/falces1680/`](targets/falces1680/) · [write-up](https://cyphersolver.com/falces1680.html)"
+    },
+    {
      "target": "**Governor José G. Zuno of Jalisco, with Presidents Obregón and Calles**, three telegrams, El Colegio de México, Biblioteca Daniel Cosío Villegas, Fondo Fernando Torreblanca, record hq37vq84x and pk02cc84b (not in the catalogue; contributed by Andrew Beling, PR #6177)",
      "date": "23 August 1924 – 24 November 1925",
      "landed": "2 Jan 2027",
@@ -12435,6 +12459,30 @@
    ],
    "rows": [
     {
+     "target": "**Six notes in the common vowel cipher**, Arras 890 f. 27r; Paris, BnF, Latin 10600 f. 160r, Latin 15105 last leaf and Latin 16505; Troyes 1182; Le Puy 4 f. 288v (CoMMA sweep; not catalogue entries)",
+     "date": "9th to 15th century (the books)",
+     "landed": "1 Jan 2027",
+     "extent": "complete",
+     "result": "The common medieval vowel cipher applied unchanged, 48 words: a remark about a Master James, a provost who read Boethius (start of his name lost), a scribe's prayer, a theological note, the name Iohannes de Pererio (two letters emended), and a line of table manners written twice as a pen trial. Latin 16505 has nearly the same sentence in clear on the page; for the other five no earlier reading was found, but most of the literature was not seen. No first reading is claimed.",
+     "where": "[`targets/vowelnotes/`](targets/vowelnotes/) · [write-up](https://cyphersolver.com/vowelnotes.html)"
+    },
+    {
+     "target": "**An Old French saying about a fool in the common vowel cipher**, Troyes, Médiathèque Jacques-Chirac, Ms. 1380, f. 15r, from Clairvaux (CoMMA sweep; not a catalogue entry)",
+     "date": "12th century (the book)",
+     "landed": "1 Jan 2027",
+     "extent": "complete",
+     "result": "The common medieval vowel cipher (a e i o u = b f k p x; Bischoff 1954, no. 11a) applied unchanged, 13 words: Qui tant promet que nul ne creit, manace que nul ne crient, dune que nient retient: fol. It stands above Proverbs 12:18, Est qui promittit. Not in Morawski's proverbs (machine text); the 1997 catalogue of the Clairvaux Bibles was not seen, so no first reading is claimed.",
+     "where": "[`targets/clairvauxfool/`](targets/clairvauxfool/) · [write-up](https://cyphersolver.com/clairvauxfool.html)"
+    },
+    {
+     "target": "**A note on 4 August 1413 in the common vowel cipher**, Saint-Omer, Bibliothèque d'agglomération, Ms. 248 bis, f. 64v (CoMMA sweep; not a catalogue entry)",
+     "date": "1413",
+     "landed": "1 Jan 2027",
+     "extent": "complete",
+     "result": "The common medieval vowel cipher (a e i o u = b f k p x; Bischoff 1954, no. 11a) applied unchanged to three lines, 23 words: on 4 August 1413, the morrow of Stephen, the lord duke of Aquitaine overcame many who wanted to destroy the kingdom of France. The day is given twice and agrees. No earlier reading found; the 2016 exhibition catalogue that describes the book was not seen, so no first reading is claimed.",
+     "where": "[`targets/saintomer1413/`](targets/saintomer1413/) · [write-up](https://cyphersolver.com/saintomer1413.html)"
+    },
+    {
      "target": "**Duke of Nevers → “Mr de Gievre” (Gesvres)**, cipher postscript, BnF fr. 3985, no. 53, f. 89v (catalogue 13195; contributed by Feng-Yi (Hamilton) Wang, PR #6202)",
      "date": "21 August 1593",
      "landed": "2 Jan 2027",
@@ -14345,6 +14393,22 @@
     "Where"
    ],
    "rows": [
+    {
+     "target": "**Dalkovsky, cipher section of the Kyiv Military District → First Cavalry Corps, no. 157/ch**, CAW-WBH NDWP Division II, I.301.8.657 part 1, PDF p. 126 (catalogue 9598)",
+     "date": "13 Feb 1922",
+     "landed": "22 Dec 2026",
+     "extent": "complete",
+     "result": "**Read with known key**: the Series G square of Craig Vander Galien (seriesg1922) applied unchanged by Brice Dudout with Claude (PR #3160); 32 of 36 words sure, two probable, two address codes (7116, 6116) open. The clerk asks for garbled telegrams nos. 82/Sh and 234/Sh to be repeated.",
+     "where": "[`targets/kyiv1922no157/`](targets/kyiv1922no157/) · [write-up](https://cyphersolver.com/seriesg1922.html)"
+    },
+    {
+     "target": "**The Lord's Prayer written backwards**, Paris, BnF, Latin 7161, f. 88v (CoMMA sweep; not a catalogue entry)",
+     "date": "15th century",
+     "landed": "1 Jan 2027",
+     "extent": "complete",
+     "result": "The whole text runs backwards, letter by letter, as the margin note *pater noster inuersum* says; 50 of 50 words, two with a slip of the scribe. It stands between a charm against fever and a charm for a prisoner, without a stated use. No earlier mention was found; Corbett's catalogue of 1939 was not seen. No first reading is claimed.",
+     "where": "[`targets/backwardspater/`](targets/backwardspater/) · [write-up](https://cyphersolver.com/backwardspater.html)"
+    },
     {
      "target": "**Jean de Monluc, bishop of Valence (Leipzig) → Charles IX**, BnF Français 4735, ff. 209–210 (not a catalogue entry; listed by S. Tomokiyo; contributed by Alex4DB, issue #6139)",
      "date": "July 1573",
@@ -17264,6 +17328,14 @@
     "Where"
    ],
    "rows": [
+    {
+     "target": "**Árpád → Margitka Sziber**, two Hungarian postcards with lines in digits, Mezőkövesd → Szomolya, Tobias Schrödel collection, HCPortal 1172 and 1173 (catalogue 7187 and 7188)",
+     "date": "2 Nov 1915 and 25 Nov 1916",
+     "landed": "19 Dec 2026",
+     "extent": "complete",
+     "result": "**Read from existing decipherment**: Tomáš Pavuk (JOPPA5/hcsolve, hcp-1172 and hcp-1173) read both cards first. New transcription mark by mark and key table by Feng-Yi Wang (PR #2931, with Gemini); *te is írjál* improved. 28 of 32 cipher words. \"You too should always write in numbers, so that no one can read it!\" We read the date of the second card as 25 November 1916; HCPortal has 25 May. Open: three slips, one stray sign, two signs under a printed mark.",
+     "where": "[`targets/sziber1915/`](targets/sziber1915/) · [write-up](https://cyphersolver.com/sziber1915.html)"
+    },
     {
      "target": "**Charles H. Montgomery (Anniston, Alabama) → his wife Key Montgomery**, Exhibit A in Montgomery v. Montgomery, Calhoun County court records, FamilySearch (not in the catalogue; contributed by Andrew Beling, PR #6187)",
      "date": "28 Jan 1887",

@@ -18,16 +18,16 @@ reading was reached, which sources the model saw, and what remains uncertain.
 ## Results
 
 <!-- glance:start -->
-**2,529** entries report a full or partial reading; in 73 more the key was obtained but the text does not read. The site has **2,114** [write-ups](https://cyphersolver.com/writeups.html) and **7,688** [open targets](https://cyphersolver.com/catalogue.html).
+**2,538** entries report a full or partial reading; in 73 more the key was obtained but the text does not read. The site has **2,122** [write-ups](https://cyphersolver.com/writeups.html) and **7,685** [open targets](https://cyphersolver.com/catalogue.html).
 
 | Outcome | Entries | Complete | Partial | Key only |
 |---|---:|---:|---:|---:|
-| [Key recovered from ciphertext-only](RESULTS.md#key-recovered-from-ciphertext-only) | 952 | 665 | 262 | 25 |
+| [Key recovered from ciphertext-only](RESULTS.md#key-recovered-from-ciphertext-only) | 954 | 667 | 262 | 25 |
 | [Key recovered based on plaintext from external sources](RESULTS.md#key-recovered-based-on-plaintext-from-external-sources) | 129 | 95 | 31 | 3 |
-| [Key recovered based on adjacent plaintext](RESULTS.md#key-recovered-based-on-adjacent-plaintext) | 466 | 292 | 159 | 15 |
-| [Read after matching with key from external sources](RESULTS.md#read-after-matching-with-key-from-external-sources) | 237 | 156 | 71 | 10 |
-| [Read with known key](RESULTS.md#read-with-known-key) | 363 | 259 | 91 | 13 |
-| [Read from existing decipherment](RESULTS.md#read-from-existing-decipherment) | 455 | 410 | 38 | 7 |
+| [Key recovered based on adjacent plaintext](RESULTS.md#key-recovered-based-on-adjacent-plaintext) | 467 | 293 | 159 | 15 |
+| [Read after matching with key from external sources](RESULTS.md#read-after-matching-with-key-from-external-sources) | 240 | 159 | 71 | 10 |
+| [Read with known key](RESULTS.md#read-with-known-key) | 365 | 261 | 91 | 13 |
+| [Read from existing decipherment](RESULTS.md#read-from-existing-decipherment) | 456 | 411 | 38 | 7 |
 | [Not solved](RESULTS.md#not-solved) | 90 | &mdash; | &mdash; | &mdash; |
 | [Not applicable](RESULTS.md#not-applicable) | 36 | &mdash; | &mdash; | &mdash; |
 | [In progress](RESULTS.md#in-progress) | 14 | &mdash; | &mdash; | &mdash; |

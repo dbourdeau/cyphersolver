@@ -36,17 +36,17 @@ by word for part of them are in `readings/`, checked with `scripts/check_reading
 | Paris, BnF, Latin 6943 | 30 August 1326 | f. 107v (view 218) | `fu ipd gxku ef boop dxssfouf nkmmfyknp usfdfoufyknp xkhftknp tftp ekf tbcbuk qfsxmuknp nfotkt bxhxtuk` = et hoc fuit de anno currente milleximo trecenteximo vigesimo seso die sabati perultimo mensis augusti | yes | known: solved in Colophons de manuscrits occidentaux V (1979); coded lines printed unsolved by P. Arnauldet, Le Bibliographe moderne 12 (1908), no. 845; targets/latin6943 |
 | Paris, BnF, Francais 571 | s. XIV, before c. 1326-1330 | f. 122r (view 247) | `Mkchbxs df brkfpfkl cbnpnnfs df sbknt Gfrk df Vblfnchkfnfs mfscrksk. Prkkfs ppxr lxk. Et kl prkfrb ppxr vpxs b dkfx` = Michaus de Arieoeil canonnes de Saint Geri de Valenchienes m'escrisi. Priies pour lui. Et il priera pour vous a Dieu | yes | known: read by Paulin Paris (Brieoeil) and quoted by Mangeart 1860; a later hand wrote the reading above the lines |
 | Munich, BSB, Clm 14499 | s. XIV | f. 1r (image 3), margin, twice | `pbtfr npstfr` = pater noster | yes | pen trial or note beside verses; the coded Pater noster is a stock formula, printed from other manuscripts by Hickes 1705 and Levison 1946; no mention of this copy found |
-| Paris, BnF, Latin 7161 | s. XV | f. 88v (view 91) | `anunger taineuda miuit nemon rutecifitnas silecui se iuq retson retap` = pater noster qui es in celis sanctificetur nomen tuum adveniat regnum ... | yes | the whole Lord's Prayer backwards, margin note "pater noster inversum", in a charm to be said three times a day, among alchemical recipes; the BnF notice does not mention it; prior-print check of 29 Dec 2026 found nothing |
+| Paris, BnF, Latin 7161 | s. XV | f. 88v (view 91) | `anunger taineuda miuit nemon rutecifitnas silecui se iuq retson retap` = pater noster qui es in celis sanctificetur nomen tuum adveniat regnum ... | yes | the whole Lord's Prayer backwards, margin note "pater noster inversum", between a charm against fever and one for a prisoner, among alchemical recipes (corrected 1 Jan 2027: "three times a day" belongs to the prisoner's charm); written up in `targets/backwardspater`; the BnF notice does not mention it; prior-print check of 29 Dec 2026 found nothing |
 
 Possible, not established:
 
 | Manuscript | Date | Where | Text | Image seen | Note |
 |---|---|---|---|---|---|
-| Troyes, BM, 1380 | s. XII | margin lines 740-741 | `dbnt sibubes q nel nf celfut pl / druf q nbfut uftbfnt` = dant ...; not read | no | machine text only (IRHT) |
-| Paris, BnF, NAL 241 | s. X-XI | margin line 1750 | `plxgfntb` = plugenta (?) | no | one word beside Prudentius; page not located |
+| Troyes, BM, 1380 | s. XII | f. 15r, top margin | `tbnt pmft q nxl nf crfkt / mbnbcf q nxl nf crkfnt / dxnf q nkfnt rftkfnt / fpl` = Old French saying on the fool who promises, threatens and gives too much | yes | read 1 Jan 2027, see `comma_deep_2027-01-01/finds.json` |
+| Paris, BnF, NAL 241 | s. X-XI | Gallica view 191 | `plxgfntb` = plugenta, gloss to *uernantes* | yes | known: printed with the solution in Steinmeyer and Sievers II (1882) |
 | Troyes, BM, 1182 | c. 1250-1300 | margin lines 751-752 | `nxmfrp ... spfcbe` = numero ... specie (?) | no | machine text only (IRHT); may be misread Latin |
 | Le Puy-en-Velay, BM, 4 | s. XV | text line 36817 | `Nphb̃nfs df pfrfrhp` = [i]ohannes de pere... (a name) | no | machine text only (IRHT) |
-| Paris, BnF, Latin 15105 | s. XV | last lines, 13598-13601 | `efmplxm dp libulisslrmf / Asc mbpbt of nbsxm pecxlpo pp / obiede fghilel muopqr setuxy` = not read; the third line is an alphabet | no | machine text only (IRHT) |
+| Paris, BnF, Latin 15105 | s. XV | last leaf, view 233 | `Nfc mbpb tx tfrgf nbsxm pccxlps quf flxfntfs` = Nec mapa tu terge nasum occulosque fluentes | yes | read 1 Jan 2027, pen trial, see `comma_deep_2027-01-01/finds.json` |
 
 Prior art: Latin 3719 (rule and two verses in the BnF notice), Latin 6943 (solved 1979), Latin 5294 (1839), Latin 17868 (1923), the address in Latin 14167 (1946, 1976), Latin 8318, Phill. 1689, Valenciennes 59, Français 571 and
 St John's 17 are published as cipher. A wider search on 29 Dec 2026 (Google Books, HathiTrust, web, specialist books; details in `targets/bnfvowels/NOTES.md`) added Latin 17848 (Marco Ponzi 2023), Latin 12711 (coded words in Tessier's edition) and

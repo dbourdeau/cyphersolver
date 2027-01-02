@@ -7,6 +7,21 @@ lasry-bnf markers. It was part of _build_site.py until 10 Nov 2026.
 """
 # slug, nav label, year label, sort year, place, status class, status text, title, blurb, quote, rights
 PAGES = [
+    dict(slug='clairvauxfool', footer_date='January 2027', label='A coded French saying, Clairvaux', year='12th-century book', y=1150, place='Troyes (Clairvaux)', st='solved', stt='read',
+         title='A coded French saying about a fool, in a Bible from Clairvaux',
+         blurb='In the margin of the Book of Proverbs, in a 12th-century copy from the abbey of Clairvaux, someone wrote an Old French saying in the common cipher of medieval scribes: a fool is the man who promises, threatens and gives too much. It stands above the verse &ldquo;there is one who promises&rdquo;. All 13 coded words are read. The note is not dated, and no first reading is claimed.',
+         quote='&ldquo;Threatens so much that no one fears him&rdquo;',
+         rights='M&eacute;diath&egrave;que Jacques-Chirac, Troyes, Ms. 1380, via ARCA (IRHT-CNRS), CC BY-NC 3.0'),
+    dict(slug='vowelnotes', footer_date='January 2027', label='Six coded notes in medieval books', year='9th&ndash;15th century', y=1250, place='Arras, Paris, Troyes, Le Puy', st='solved', stt='read',
+         title='Six coded notes in medieval books: a teacher, a provost and four more',
+         blurb='Six short notes in the common cipher of medieval scribes, each in another book: a remark about a teacher in Arras, a provost who read Boethius, a scribe&rsquo;s prayer, a point of theology in Troyes, a name in red in Le Puy and a rule of table manners in Paris. All 48 coded words are read; one name lacks its beginning. No first reading is claimed.',
+         quote='&ldquo;Master James never puts a question&rdquo;',
+         rights='M&eacute;diath&egrave;que Saint-Vaast, Arras, 890; M&eacute;diath&egrave;que Jacques-Chirac, Troyes, 1182; Biblioth&egrave;que municipale, Le Puy-en-Velay, 4 (ARCA, IRHT-CNRS, CC BY-NC 3.0); Biblioth&egrave;que nationale de France, Latin 10600, 15105, 16505 (Gallica)'),
+    dict(slug='saintomer1413', footer_date='January 2027', label='Saint-Omer note on 4 August 1413', year='1413', y=1413, place='Saint-Omer', st='solved', stt='read',
+         title='A coded note on 4 August 1413, in a book from Saint-Bertin',
+         blurb='Three coded lines in a book against summoning demons, from the abbey of Saint-Bertin. They say that on 4 August 1413 the duke of Aquitaine overcame many who wanted to destroy the kingdom of France. The cipher is the common one of medieval scribes, each vowel written as the next letter. Who wrote the note is not known; no earlier reading was found, but the exhibition catalogue that describes the book was not seen.',
+         quote='&ldquo;Many who wanted to destroy the kingdom of France&rdquo;',
+         rights='Biblioth&egrave;que d&rsquo;agglom&eacute;ration du Pays de Saint-Omer, Ms. 248 bis, via ARCA (IRHT-CNRS), CC BY-NC 3.0'),
     dict(slug='bergedorf1901', footer_date='January 2027', label='Bergedorf postcard 1901', year='22 February 1901', y=1901.14, place='Sande bei Bergedorf &rarr; L&uuml;tjenburg', st='solved', stt='ciphertext-only break',
          title='&#8220;So endlessly loving&#8221;: a cipher postcard from Sande bei Bergedorf, 1901',
          blurb='A man writes to his sweetheart on an open postcard and hides every word in signs of his own. Bryce Adams recovered the key from the card alone: 40 of 41 words.',
@@ -210,6 +225,11 @@ PAGES = [
          blurb='Two men are sent to count the food in a fortress on the Rhine. They find empty cellars, angry officers and 515 stolen cows, and report it in numbers. Key recovered from the numbers alone by Craig Vander Galien and Andrew Aymeloglu: 692 of 878 words.',
          quote='Estos son los personaxes que representan en esta farsa',
          rights='Bayerische Staatsbibliothek, Clm 10406 (Public Domain Mark 1.0, via MDZ); key by Craig Vander Galien and Andrew Aymeloglu, reading by Andrew Aymeloglu, with AI tools'),
+    dict(slug='falces1680', footer_date='January 2027', label='Falces to Villagarc&iacute;a 1680&ndash;81', year='27 April 1680 to 10 August 1681', y=1680.3, place='Prague, Linz, Vienna &rarr; Villagarc&iacute;a', st='solved', stt='key from adjacent plaintext',
+         title='Falces to Villagarc&iacute;a: three cipher letters from the Emperor&rsquo;s court, 1680&ndash;81',
+         blurb='The Marqu&eacute;s de Falces writes from Prague, Linz and Vienna about the Duke of Mantua&rsquo;s talks with France and the anger of his aunt, the Empress Leonor. A Spanish office deciphered the letters at the time. The table of the cipher was rebuilt from its slips by fauxnatty and Brice Dudout, and passed a test on a page kept aside. 995 of 1,006 cipher words.',
+         quote='&ldquo;Your Excellency and I wash our hands in this water, as clear for us as it is muddy for the King&rdquo;',
+         rights='Biblioteca Nacional de Espa&ntilde;a, MSS/7942, via BNE Digital, CC BY 4.0'),
     dict(slug='brochado1713', footer_date='January 2027', label='Brochado on Oxford 1713', year='22 December 1713', y=1713.97, place='London &rarr; Utrecht', st='partial', stt='key rebuilt from deciphered passages in the same volume; 11 of 15 words',
          title='&ldquo;This rogue&rdquo;: Brochado on Lord Treasurer Oxford, London, 22 December 1713',
          blurb='The Portuguese envoy in London writes two lines in cipher on Lord Treasurer Oxford: this rogue may have meant to delay our peace. By William L. L. Williams V.',
@@ -220,6 +240,11 @@ PAGES = [
          blurb='Among the cipher keys of the Medici in Florence lay a private letter in Spanish. A woman about to give birth writes to the man she loves, and tells him how she refused a gold jewel from another. Key recovered from the signs alone, 295 of 307 words. Contributed by Kosuke Hatai.',
          quote='Vuestra hasta la muerte',
          rights='Archivio di Stato di Firenze, through DECODE R7397 (not reproduced); transcription, key and reading by Kosuke Hatai with Gemini (PR #5934, CC BY 4.0)'),
+    dict(slug='sziber1915', footer_date='January 2027', label='&Aacute;rp&aacute;d&rsquo;s number postcards 1915&ndash;16', year='2 November 1915 and 25 November 1916', y=1915.84, place='Mez&#337;k&ouml;vesd &rarr; Szomolya', st='solved', stt='read from existing decipherment',
+         title='Always write in numbers: two postcards to Margitka Sziber, 1915&ndash;16',
+         blurb='Two Hungarian love postcards with lines in digits, dots and commas. &Aacute;rp&aacute;d asks Margitka to write in numbers too, so that no one can read it. Tom&aacute;&scaron; Pavuk deciphered them first; Feng-Yi Wang transcribed them again. 28 of 32 cipher words. We read the date of the second card as November 1916, not May.',
+         quote='&ldquo;You too should always write in numbers, so that no one can read it!&rdquo;',
+         rights='Collection Tobias Schr&ouml;del, via HCPortal'),
     dict(slug='calles1923', footer_date='January 2027', label='Three telegrams of Calles 1923', year='13, 22 and 27 December 1923', y=1923.97, place='Mexico City, San Luis Potos&iacute;, Villahermosa', st='partial', stt='two keys from clear texts beside the cipher; two telegrams read, one read in part',
          title='Money for Calles, and calm in Veracruz: three cipher telegrams of December 1923',
          blurb='In the first month of the De la Huerta rebellion Calles wires that Veracruz will be calm in ten days, the governor of Tabasco reports an attack and a lack of arms, and the committee of Calles has found a man with money. Two ciphers. Contributed by impossiblebearclaw.',
@@ -427,6 +452,11 @@ PAGES = [
          blurb='Kharkov, Kiev, Moscow, Warsaw, Vladivostok: the Socialist Revolutionary Party lists officers by town. The key is a page of a book on the Apocalypse. 59 of 64 cipher words. Contributed by Jacob Houtrouw.',
          quote='&#1091; &#1085;&#1077;&#1075;&#1086; &#1089;&#1074;&#1103;&#1079;&#1080;',
          rights='Text only: scans of the IISG, Amsterdam, are linked, not reproduced; copy, key and reading by Jacob Houtrouw (writing as Jake Tschakka), with an AI agent (issue #5779, CC BY 4.0)'),
+    dict(slug='backwardspater', footer_date='January 2027', label='The Our Father backwards', year='15th century', y=1450, place='Paris (recipes from Naples)', st='solved', stt='read',
+         title='The Lord&rsquo;s Prayer written backwards in a book of alchemy',
+         blurb='On a page of charms in a 15th-century book of alchemical recipes, the whole Our Father is written backwards, from amen to pater. A note in the margin says so: pater noster inuersum. Above it stands a charm against fever with a drawn sword, below it one for a prisoner. All 50 words are read. What the backwards prayer was for is not said, and no first reading is claimed.',
+         quote='&ldquo;retson retap&rdquo;: <i>pater noster</i>',
+         rights='Biblioth&egrave;que nationale de France, Latin 7161, via Gallica'),
     dict(slug='rome1455', footer_date='December 2026', label='Letters from Rome to the Sforza 1455', year='1455', y=1455.9, place='Rome and Avignon(?) &rarr; Milan', st='partial', stt='keys recovered from the ciphertext, one letter complete',
          folders=['rome1455', 'angelussimonetta'],
          title='&ldquo;They give nothing but words&rdquo;: cipher letters to the Sforza from Rome, 1455',
@@ -508,6 +538,16 @@ PAGES = [
          blurb='A health officer in the Azores keeps the American school ship Itasca out of port. What the sender thinks of him is in code: a printed Portuguese book of 1890, with a page rule found from other telegrams of the ministry. 14 of 15 code groups. Contributed by agp1p7.',
          quote='I must add that the health officer acted arbitrarily',
          rights='Text only: the scans of the Museu da Presid&ecirc;ncia da Rep&uacute;blica are linked, not reproduced; copy, page rule and reading by agp1p7 (PR #5594)'),
+    dict(slug='zhubry1945', footer_date='January 2027', label='The unit Zhubry 1945', year='15 April to 1 May 1945', y=1945.29, place='Western Ukraine', st='solved', stt='key from ciphertext alone',
+         title='Three false digits: a return of the UPA unit &ldquo;Zhubry&rdquo;, April 1945',
+         blurb='A return of strength and ammunition of a Ukrainian insurgent platoon, in two copies, with three false digits before every figure. Without them 18 of the 19 columns that can be checked add up. Solved by Feng-Yi Wang; all 104 figures.',
+         quote='',
+         rights='Centre for Research of the Liberation Movement, Lviv, acdvr-31-12-021 and 022, via avr.org.ua'),
+    dict(slug='asfalt1946', footer_date='January 2027', label='The sector Asfalt 1946', year='April to August 1946', y=1946.3, place='Western Ukraine', st='solved', stt='key from ciphertext alone',
+         title='Twenty-five men, less one: returns of the UPA sector &ldquo;Asfalt&rdquo;, 1946',
+         blurb='Sixteen monthly returns of men, weapons and rounds from the Ukrainian Insurgent Army, with a false digit at each end of every figure. One report tells of an ambush in clear, and its disguised tables record the same losses. Found and solved by Andrew Beling; 813 of 824 figures.',
+         quote='',
+         rights='Centre for Research of the Liberation Movement, Lviv, acdvr-31-12-001 to 019, via avr.org.ua'),
     dict(slug='jozka1950', footer_date='December 2026', label='Czech agent radio 1950', year='19 January 1950', y=1950.05, place='Czechoslovakia', st='partial', stt='key recovered from ciphertext-only, partial',
          title='Our agents will cross the border: two Czech radio messages, 19 January 1950',
          blurb='Two messages in numbers from a file in Prague. Agents are to cross the border near a hill called Buchberg; five hours later a second message says that agents have crossed and have lodging. How many, and when, is still open. 22 of 34 cipher words. Contributed by Bryce Adams.',
@@ -7226,9 +7266,9 @@ PAGES = [
          rights='Images: CEHM-Carso, Fondo DCXXI (Archivo de F&eacute;lix D&iacute;az), via visor.cehm.org.mx; transcription and application of the key by WAINUT'),
     dict(slug='seriesg1922', label='Four Series G radiograms 1922', year='1922', footer_date='December 2026', y=1922.1, place='Ukraine', st='partial', stt='key from adjacent plaintext, partial',
          title='Four Soviet Series G radiograms, Ukraine, 1922',
-         blurb='Four Soviet wireless messages of January and February 1922, heard by Polish radio intelligence, in one numerical code: each three-digit number stands for two Russian letters in a 30 &times; 30 square, rebuilt from a contemporary Polish gloss on a fifth message. 444 of 826 cipher words read exactly: Shklyar&rsquo;s request to replace his division commander, an order to guard seed-grain trains, a Kyiv loss report and the end of a complaint about recruits.',
+         blurb='Four Soviet wireless messages of January and February 1922, heard by Polish radio intelligence, in one numerical code: each three-digit number stands for two Russian letters in a 30 &times; 30 square, rebuilt from a contemporary Polish gloss on a fifth message. 444 of 826 cipher words read exactly: Shklyar&rsquo;s request to replace his division commander, an order to guard seed-grain trains, a Kyiv loss report and the end of a complaint about recruits. A fifth message in the same code, from the Kyiv cipher section, was added in January 2027.',
          quote='',
-         rights='Centralne Archiwum Wojskowe (CAW-WBH), public PDF, linked in Sources; transcriptions, key and readings by Craig Vander Galien with AI tools (PR #1891)'),
+         rights='Centralne Archiwum Wojskowe (CAW-WBH), public PDF, linked in Sources; transcriptions, key and readings by Craig Vander Galien with AI tools (PR #1891); no. 157/ch by Brice Dudout with Claude (PR #3160)'),
     dict(slug='wellington1922b', label='Wellington letters 1922', year='1922', y=1922.8, place='&ldquo;J.W.Wellington&rdquo; &rarr; unknown recipient', st='solved', stt='read',
          title='&ldquo;J.W.Wellington&rdquo;: three letters in number-letter groups, October&ndash;November 1922',
          blurb='Three typed letters of the Wellington network, filed in F&eacute;lix D&iacute;az&rsquo;s archive, 1922, hide names and sentences in hyphenated groups of numbers and letters, one sign per letter; the third also has 19 runs of red letters in a 4-3-2 shift. Pencil slips filed with the letters give the plain text of most groups: the key was rebuilt from the slips of two letters and, in a test frozen and timestamped before it ran, read the third against its own slip (98.8% of 258 signs). 225 of 258 cipher words come out clean (87%); the rest are the encipherer&rsquo;s typing slips, three unread signs, doubtful names and one run that gives no words. All the work is by AI agents, and no person has checked it.',
@@ -10421,6 +10461,14 @@ IMAGES['reims1269'] = ('reims1269_catalogue.jpg', 'The cipher lines as printed i
 IMAGES['moermann1726c'] = None
 IMAGES['latin3719'] = ('latin3719_lines.jpg', 'The five coded lines of f. 109r', 'Biblioth&egrave;que nationale de France, Latin 3719 f. 109r, via Gallica')
 IMAGES['latin6943'] = ('latin6943_colophon.jpg', 'The closing notes of f. 107v, the last three lines in cipher', 'Biblioth&egrave;que nationale de France, Latin 6943 f. 107v, via Gallica')
+IMAGES['clairvauxfool'] = ('clairvauxfool_note.jpg', 'The coded saying, Troyes 1380, f. 15r', 'M&eacute;diath&egrave;que Jacques-Chirac, Troyes, Ms. 1380 f. 15r, via ARCA (IRHT-CNRS), CC BY-NC 3.0')
+IMAGES['falces1680'] = ('falces1680_cipher.jpg', 'Cipher lines of the letter from Linz, f. 599r', 'Biblioteca Nacional de Espa&ntilde;a, MSS/7942, f. 599r, via BNE Digital, CC BY 4.0')
+IMAGES['asfalt1946'] = ('asfalt1946_table.jpg', 'The weapons table of 29 July 1946', 'Centre for Research of the Liberation Movement, Lviv, acdvr-31-12-006, via the Electronic Archive of the Ukrainian Liberation Movement')
+IMAGES['zhubry1945'] = ('zhubry1945_tables.jpg', 'Two tables of the return', 'Centre for Research of the Liberation Movement, Lviv, acdvr-31-12-021, via the Electronic Archive of the Ukrainian Liberation Movement')
+IMAGES['sziber1915'] = ('sziber1915_card1.jpg', 'The message side of the card of 2 November 1915', 'Collection Tobias Schr&ouml;del, via HCPortal, record 1172')
+IMAGES['backwardspater'] = ('backwardspater_prayer.jpg', 'The prayer written backwards, BnF Latin 7161, f. 88v', 'Biblioth&egrave;que nationale de France, Latin 7161 f. 88v, via Gallica')
+IMAGES['saintomer1413'] = ('saintomer1413_note.jpg', 'The three coded lines, Saint-Omer 248 bis, f. 64v', 'Biblioth&egrave;que d&rsquo;agglom&eacute;ration du Pays de Saint-Omer, Ms. 248 bis f. 64v, via ARCA (IRHT-CNRS), CC BY-NC 3.0')
+IMAGES['vowelnotes'] = ('vowelnotes_arras890.jpg', 'The remark about Master James, Arras 890, f. 27r', 'M&eacute;diath&egrave;que de l&rsquo;Abbaye Saint-Vaast, Arras, Ms. 890 f. 27r, via ARCA (IRHT-CNRS), CC BY-NC 3.0')
 IMAGES['bnfvowels'] = ('bnfvowels_17848.jpg', 'The recipe with four coded words, Latin 17848', 'Biblioth&egrave;que nationale de France, Latin 17848, Gallica view 37')
 IMAGES['berlinertageblatt1885'] = ('berlinertageblatt1885_lead.jpg', 'The cipher notice to A. E., 13 September 1885', 'Berliner Tageblatt, 13 September 1885, no. 463, p. 12, Staatsbibliothek zu Berlin, via ZEFYS. Public domain')
 IMAGES['carmenteplitz1883'] = None

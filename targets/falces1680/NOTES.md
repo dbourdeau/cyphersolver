@@ -103,14 +103,21 @@ and a question mark records doubt. The output uses `×` for cancellations and `?
 unknowns. Each output file has one item per input slot. Short strings such as `eh`
 label shapes in the handwriting. They do not quote plaintext letters.
 
-- April has 41 questioned positions. The edges at 571L01, 04 and 05 run into the gutter.
-  The short 571L06 could be a catchword. Both occurrences of `304` at the 573R23–24
-  boundary remain in place. A small raised curl may distinguish several `os` forms.
-- August has 25 questioned positions, including one apparent cancellation. The table
-  leaves 82 active groups unknown. The insert sometimes abbreviates or paraphrases the
-  message. A mismatch can arise from either transcription or from the proposed key.
-- The image review used enlargements. Attributions of cancellations and divisions of
-  compound signs remain provisional. No independent human sign check is claimed.
+April has 41 questioned positions. The edges at 571L01, 04 and 05 run into the gutter.
+The short 571L06 could be a catchword. Both occurrences of `304` at the 573R23–24
+boundary remain in place. A small raised curl may distinguish several `os` forms.
+
+August has 25 questioned positions, including one apparent cancellation. The table
+leaves 82 active groups unknown. The insert sometimes abbreviates or paraphrases the
+message. A mismatch can arise from either transcription or from the proposed key.
+
+- `[ao?]` (573R02.13) - read: *sa*, active; checked: image, decode, insert; not struck, `pa sa`, insert *passa* (choices.tsv, 25 Dec 2026).
+- `zt` (0782R08.4) - read: struck; checked: image, decode, insert; 31 with a bar through it, insert *conferencias* (choices.tsv).
+- `eb?` (574L18.6) - read: left open; checked: image, decode, insert; the image does not settle it.
+- `ahf?` (573R01.19) - read: no value; checked: image, decode; looks like two signs, *da* and a cut *s*.
+
+The image review used enlargements. Attributions of cancellations and divisions of
+compound signs remain provisional. No independent human sign check is claimed.
 
 ## An original key sheet compared, 29 December 2026
 
@@ -122,7 +129,7 @@ The sign was probably given the wrong name on one side. The other proposals are 
 
 ## Remaining gaps
 
-- Binding of 757v and 760v, and other line ends, most of the 64 holes - blocker: illegible. The last sign or two is lost in the gutter. The insert has the words.
+- Line ends, 45 of the 64 holes, many lost in the binding, above all on ff. 558v, 757v and 760v (16 of them on 757v and 760v, 15 on 558v) - blocker: illegible. The last sign or two is lost in the gutter. The insert has the words.
 - Signs without a value: `304` (twice), `390`, `ahf`, `o` (four times), and the opening `M` of 1681 - blocker: workable. `ahf` looks like two signs, *da* and a cut *s*.
 - Single signs that still disagree, such as `15` or `17` in *j[u]ycio* and *[una]*, and the sign transcribed `eb` before *l* at 574L18 - blocker: workable. The images do not settle them.
 - Signs in words that already read - blocker: workable. Only signs that broke a word were checked on the images, so an independent reading of every cipher sign is still missing.

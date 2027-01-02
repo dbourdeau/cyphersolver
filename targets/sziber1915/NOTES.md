@@ -12,11 +12,15 @@ Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thre
   - **L04**: `szere[t]-e` — card writes bare `2` where `8,` (`t`) is expected; marked as a slip.
   - **L05**: `8, 1: 1 7, 1 3, 6 1' 5,` reads *te is írjál* ("you write too"), improving on Pavuk's tentative reading of that span.
   - **L07**: `8, .1 3 6 1. 7, 1: 7 1 1. 0 5, 3. 1. 7,` agrees sign-for-sign with Pavuk (`hcp-1172`, uncertainty 3): `tudja se[n]ki [a] olvas-` (*seki* for *senki* plus a stray `1.` before *olvasni*).
-- **Struck-through clear opening on cat. 7187:** Above L01 sits a struck-through clear Hungarian opening reading *"Kedves Angyika! Tisztelettel értesítem ... / hogy már [... ...]"*; `"hogy már"` is legible at the start of the third line, leaving only the two struck-out words after it as the gap and recorded under `## Remaining gaps`.
+- **Corrections of 1 January 2027 (write-up, one AI reader, from the enlarged HCPortal scans; no person has checked them):**
+  - **The second card is from 25 November 1916, not 25 May.** The writer's own date after *(Mezőkövesd)* reads `1916 XI 25`; the month of the postmark is faint but fits XI; the clear text says the mud was frozen hard (*jól meg volt fagyva a sár*). A second AI reader who had not seen this reading put November at about 90% and May as excluded. HCPortal and its file name have 1916-05-25; the record name is kept here as an identifier.
+  - **The struck-through opening of the first card** reads *Kedves Angyika! Tisztelettel értesítem, hogy már van szén [Pótá?]nál* ("Dear Angyika! I respectfully inform you that there is coal now at ..."). The name in the last word is uncertain; *van* and *szén* are fairly sure. *Ángyika* is an aunt or a brother's wife; no accent is seen on the A.
+  - **The clear text of the second card** was read: home safely at ten past six, no cart, no living soul on the way, writing at a quarter to ten at night, and four lines of verse (*Itt, benn e szívbe lész te zárva / S itt senki másnak nincs helye, / Hő szerelmem sugarába / Senki más nem fürödhete*).
+- **Struck-through clear opening on cat. 7187 (earlier state):** Above L01 sits a struck-through clear Hungarian opening reading *"Kedves Angyika! Tisztelettel értesítem ... / hogy már [... ...]"*; `"hogy már"` is legible at the start of the third line, leaving only the two struck-out words after it as the gap and recorded under `## Remaining gaps`.
 
 ## Remaining gaps
 - Cat. 7187 L09 `?` (2 signs obscured by the green circular `(C)` publisher trademark before `672/3 Printed in Saxony`) - blocker: illegible; circular print overlaps the cipher marks in `cs[ók]ollak`.
-- Cat. 7187 struck-through clear opening (*"Kedves Angyika! Tisztelettel értesítem ... / hogy már [two struck words]"*, remainder cancelled by heavy ink strokes) - blocker: illegible; physical inspection or multispectral imaging would be required to read the cancelled lines.
+- Cat. 7187 struck-through clear opening, the name in its last word (*[Pótá?]nál*) - blocker: illegible; heavy ink strokes. The rest was read on 1 January 2027.
 - Cat. 7187 marked slips k[é]r (L03), szere[t]-e (L04), se[n]ki (L07) and the stray `1.` before *olvas-* (L07, unread) - blocker: too-short; isolated clerk slips in short postcard prose.
 
 ## Transcription doubts
