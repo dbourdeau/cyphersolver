@@ -5,7 +5,7 @@
   "documents": [
     {
       "id": "r4452",
-      "read": "read in part",
+      "read": "read",
       "shelfmark": "Hessisches Staatsarchiv Marburg, 4 d Nr. 1218, Arcinsys 0003–0009 (DECODE R4452)",
       "date": "[16 Feb 1634?], pencilled on shared wrapper beside ink 1633",
       "year": 1634,
@@ -35,7 +35,7 @@
     },
     {
       "id": "r4453",
-      "read": "read in part",
+      "read": "read",
       "shelfmark": "Hessisches Staatsarchiv Marburg, 4 d Nr. 1218, Arcinsys 0010–0014 (DECODE R4453)",
       "date": "[16 Feb 1634?], pencilled on shared wrapper beside ink 1633",
       "year": 1634,
@@ -65,7 +65,7 @@
     },
     {
       "id": "r4454",
-      "read": "read in part",
+      "read": "read",
       "shelfmark": "Hessisches Staatsarchiv Marburg, 4 d Nr. 1218, Arcinsys 0015–0023 (DECODE R4454)",
       "date": "[16 Feb 1634?], pencilled on shared wrapper beside ink 1633",
       "year": 1634,
@@ -204,6 +204,12 @@
       "kind": "verification",
       "what": "Review round 18 (PR #2245, AI agent review): replay.py --legacy and word-audit.py rerun (832/865 word places: 295/307, 164/166, 373/392; the 38 blind files match their freezes; INPUTS.sha256 all OK); reading_review A, A, B recorded on Texts I-III (an AI agent's review; the person's review promised on 14 Dec is still owed); marburg1635 (same volume, DECODE R4536) noted as a sibling in the Escalation; DECODE queue entry for R4452-R4454 and the lead 11316 duplicate pointer queued for the maintainers.",
       "result": "worked"
+    },
+    {
+      "date": "2027-01-01",
+      "kind": "verification",
+      "what": "All 33 words marked doubtful looked at again on the full-size archive images, and six rows of key 92 read again (790 Pferdt, 850 Rahtt, 882 Reihne, 904 Rüiden, 856 Retterey, xx Werlen). 30 settled, 3 stay holes; auch became a hole (the clerk has auoh); Leutenante seilents is Leutenant es eilents. A second AI agent then compared all 866 words with the images, with the word list open: 851 the same, the other 15 dealt with in NOTES. Count 832/865 before, 862/866 now; 702/866 by the keys alone. No person has compared the readings with the scans.",
+      "result": "worked"
     }
   ],
   "outcome": {
@@ -212,10 +218,10 @@
     "contribution": [
       "transcription"
     ],
-    "class": "read in part",
-    "fraction_read": 0.96185,
+    "class": "already solved",
+    "fraction_read": 0.995381,
     "fraction_read_method": "measured",
-    "fraction_read_source": "readings/editorial-pages.tsv, by verification/replay.py. 832 of 865 visible enciphered prose word places in editorial division. Each doubtful or supplied word is a hole. Cancelled or detached marks are outside this count.",
+    "fraction_read_source": "readings/editorial-pages.tsv, by verification/replay.py. 862 of 866 visible enciphered prose word places in editorial division, with the clerk's letters; 702 of 866 (0.811) by the two key sheets alone (verification/key-only-count.py). Each doubtful or supplied word is a hole. Cancelled or detached marks are outside this count.",
     "key": "partial",
     "key_evidence": "Key 23 survives at HStAM 4 d Nr. 1218 Part 1 image 0091, and key 92 survives on Arcinsys 0314–0324. Key 23 gives 358/361 strict shared alphabet positions; key 92 supplies the recurring word pairs, with differences stated in the apparatus.",
     "verification": [
@@ -224,16 +230,20 @@
     ],
     "gaps": [
       {
-        "item": "Doubtful words and place readings marked in the three texts",
-        "blocker": "workable"
+        "item": "Acht (0005 line 9): the last letter is torn off",
+        "blocker": "illegible"
       },
       {
-        "item": "Exact relationship of the two keys to the packet and disputed or unlisted word codes",
-        "blocker": "open-codes"
+        "item": "auch, welchen, thun: the encipherer wrote a wrong figure or left one out, and nothing more stands on the leaf",
+        "blocker": "illegible"
       },
       {
-        "item": "Attribution, recipient, date and relationship between the texts",
-        "blocker": "workable"
+        "item": "Writer, recipients, dates of the single texts and their order: not stated in the texts",
+        "blocker": "needs-physical-access"
+      },
+      {
+        "item": "How key 23 (letters) and key 92 (words) belong together: the sheet the clerk used is not known",
+        "blocker": "no-key-material"
       }
     ],
     "credits": [
@@ -274,12 +284,12 @@
         "contemporary": "ct/a-clerk.tsv",
         "reading": "readings/a-de.txt",
         "translation": "readings/a-en.md",
-        "state": "read in part",
+        "state": "read",
         "language": "de",
         "summary": "The writer orders the safe arrival of cavalry and the transfer of infantry companies to relieve the Green Regiment at Paderborn.",
         "cipher_words": 307,
-        "holes": 12,
-        "read_share": 0.960912,
+        "holes": 2,
+        "read_share": 0.993485,
         "reading_review": {
           "grade": "A",
           "by": "PR review of #2245 (AI agent, for the maintainers); not a person",
@@ -295,12 +305,12 @@
         "contemporary": "ct/b-clerk.tsv",
         "reading": "readings/b-de.txt",
         "translation": "readings/b-en.md",
-        "state": "read in part",
+        "state": "read",
         "language": "de",
         "summary": "A related opening repeats the intended relief of Paderborn, adds the Münster quarters and orders secrecy over the Green Regiment’s withdrawal.",
         "cipher_words": 166,
-        "holes": 2,
-        "read_share": 0.987952,
+        "holes": 0,
+        "read_share": 1.0,
         "reading_review": {
           "grade": "A",
           "by": "PR review of #2245 (AI agent, for the maintainers); not a person",
@@ -316,12 +326,12 @@
         "contemporary": "ct/c-clerk.tsv",
         "reading": "readings/c-de.txt",
         "translation": "readings/c-en.md",
-        "state": "read in part",
+        "state": "read",
         "language": "de",
         "summary": "Seckendorf returns from Frankfurt with news of concentration in the Westerwald. The order calls for the same relief of Paderborn and discusses supplies, garrisons and the writer’s communications.",
-        "cipher_words": 392,
-        "holes": 19,
-        "read_share": 0.951531,
+        "cipher_words": 393,
+        "holes": 2,
+        "read_share": 0.994911,
         "reading_review": {
           "grade": "B",
           "by": "PR review of #2245 (AI agent, for the maintainers); not a person",
