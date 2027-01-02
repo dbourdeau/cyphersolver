@@ -1,0 +1,30 @@
+{
+ "kind": "map",
+ "explanation": "24-letter 1-to-1 monoalphabetic substitution recovered from ciphertext-only across three linked personal notices in Le Supplément (La Lanterne, Paris), 29 November, 2 December, and 11 December 1902. Follows the deterministic 25-letter French multiplicative affine formula C = A[(3*P + 2) mod 25] over A = abcdefghijklmnopqrstuvxyz (w omitted; plaintext k -> ciphertext h does not occur in the three notices). Distinct from the shifted affine variant C = A[(3*P + 3) mod 25] (zero letter overlap).",
+ "key": {
+  "a": "q",
+  "b": "i",
+  "c": "a",
+  "d": "r",
+  "e": "j",
+  "f": "b",
+  "g": "s",
+  "i": "c",
+  "j": "t",
+  "k": "l",
+  "l": "d",
+  "m": "u",
+  "n": "m",
+  "o": "e",
+  "p": "v",
+  "q": "n",
+  "r": "f",
+  "s": "x",
+  "t": "o",
+  "u": "g",
+  "v": "y",
+  "x": "p",
+  "y": "h",
+  "z": "z"
+ }
+}
