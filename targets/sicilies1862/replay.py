@@ -32,7 +32,7 @@ def fold(w):
     return ''.join(c for c in unicodedata.normalize('NFD',w.lower()) if c.isascii() and c.isalnum())
 
 if __name__=='__main__':
-    assert hashlib.sha256(read('key.json').encode()).hexdigest()=='c46f7f07a89a1f5a59b425d7838774e9cd609ceb6352cb6ba4f7f0906b575841'
+    assert hashlib.sha256(read('key.json').encode()).hexdigest()=='f3f025c017cd2e8dd76b54878a544ee1fb68525a307213fb165f8aa3bfceb791'
     assert [v for c,v in stream('T31',True)[40:45]]==['si','n','pe','u','sa']
     assert [v for c,v in stream('T31')[40:45]]==['di','s','pe','n','sa']
     assert [i for i,(a,b) in enumerate(zip(body('T31')[1],body('T31',True)[1],strict=True),1) if a!=b]==[41,42,44]
@@ -73,7 +73,7 @@ if __name__=='__main__':
             groups+=len(stream(n,True))
         print(n,len(w)-holes,len(w),holes)
     assert pairs[:-1]==[r for r in read('validation.tsv').splitlines() if not r.startswith('#')]
-    assert (good,total,secure,test,mapped,groups)==(246,317,58,81,198,210)
+    assert (good,total,secure,test,mapped,groups)==(249,317,59,81,199,210)
     assert abs(o['fraction_read']-good/total)<1e-6
     print('Locked:',good-1,total,secure-1,test,'mapped',mapped,groups)
     print('With the three later scan changes:',good,total,secure,test)

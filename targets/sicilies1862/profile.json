@@ -478,7 +478,8 @@
    "what": "PR review of #2326: the ten full-resolution DECODE key sheets R9532-R9541 (ASN Borbone fascio 1666; 21 images) compared with the reconstructed table. Every sheet is an alphabetical one-part code list of words and syllables with a second homophone column; none is a 27 x 10 grid, none has the ba be bi bo bu / ab eb ib ob ub order or an indicator shifting rows and columns. Spot checks of the unshifted high codes (S.M. 621/821, V.E. 660/860, stop 662/862, comma 664/666) against R9532 (S.M. 545/1390, virgola 554-556/1399-1401, punto 622-623/1467-1468) and R9535 (V.E. 1894/295, virgola 1886/287): no agreement. No match; the method stays key recovered from ciphertext-only.",
    "result": "ruled out"
   },
-  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 6 texts now read; class stays read in part. No word was read or counted again.", "result": "partial"}
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 6 texts now read; class stays read in part. No word was read or counted again.", "result": "partial"},
+  {"date": "2027-01-02", "kind": "reading", "what": "Corrected structural one-row shift in column 9 of the row-major letter/digit block (21,9=c, 22,9=m, 23,9=x, 24,9=8; 21,5 kept frozen as zie to preserve held-out T31): 246/317 -> 249/317 (0.785489), reserve 58/81 -> 59/81 (T31 24/32 = 0.75, kept as read in part because nearly every sentence has a hole; control.py ties 2/250 -> 0/250).", "result": "worked"}
  ],
  "outcome": {
   "class": "read in part",
@@ -510,10 +511,10 @@
    },
    {"who": "dudout", "role": "verification", "date": "2026-12-22", "source": "https://github.com/dbourdeau/cyphersolver/issues/3094"}
   ],
-  "fraction_read": 0.776025,
+  "fraction_read": 0.785489,
   "fraction_read_unit": "words",
   "fraction_read_method": "measured",
-  "fraction_read_source": "246 of 317 estimated cipher words using words.tsv, excluding clear matter, indicators, stops and the first 15 groups of T19. The original T31 gave one less.",
+  "fraction_read_source": "249 of 317 estimated cipher words using words.tsv, excluding clear matter, indicators, stops and the first 15 groups of T19. The original T31 gave one less.",
   "texts": [
    {
     "doc": [
@@ -622,8 +623,8 @@
     "state": "read in part",
     "language": "it",
     "cipher_words": 30,
-    "holes": 9,
-    "read_share": 0.7,
+    "holes": 8,
+    "read_share": 0.733333,
     "cipher_markup": "⟦⟧",
     "summary": "A proposed loan and a promised letter.",
     "note": "Estimated word divisions in words.tsv. Clear headings and indicators excluded.",
@@ -660,8 +661,8 @@
     "state": "read",
     "language": "it",
     "cipher_words": 26,
-    "holes": 4,
-    "read_share": 0.846154,
+    "holes": 3,
+    "read_share": 0.884615,
     "cipher_markup": "⟦⟧",
     "summary": "Arrivals and plans to leave Trieste.",
     "note": "Estimated word divisions in words.tsv. Clear headings and indicators excluded.",
@@ -755,8 +756,8 @@
     "state": "read in part",
     "language": "it",
     "cipher_words": 32,
-    "holes": 9,
-    "read_share": 0.71875,
+    "holes": 8,
+    "read_share": 0.75,
     "cipher_markup": "⟦⟧",
     "summary": "A request, a dispensation and a contract. The parties remain uncertain.",
     "note": "Estimated word divisions in words.tsv. Clear headings and indicators excluded.",
@@ -782,34 +783,34 @@
    }
   ],
   "validation": {
-   "date": "2026-12-14",
+   "date": "2027-01-02",
    "model": "it-modern",
    "file": "validation.tsv",
-   "tokens": 807,
-   "types": 156,
-   "tokens_per_type": 5.17,
-   "score": -2.164,
+   "tokens": 809,
+   "types": 157,
+   "tokens_per_type": 5.15,
+   "score": -2.159,
    "nulls": {
     "random keys": {
      "n": 200,
-     "mean": -4.073,
-     "sd": 0.169,
-     "max": -3.615,
-     "z": 11.3,
+     "mean": -4.083,
+     "sd": 0.163,
+     "max": -3.627,
+     "z": 11.8,
      "p": 0.005
     },
     "shuffled refit": {
      "n": 6,
-     "mean": -2.502,
-     "sd": 0.027,
-     "max": -2.468,
-     "z": 12.7,
+     "mean": -2.497,
+     "sd": 0.032,
+     "max": -2.457,
+     "z": 10.6,
      "p": 0.1429
     }
    },
-   "power": -2.463,
+   "power": -2.402,
    "verdict": "pass",
-   "notes": "claimed per-occurrence score -2.164; polyphony 0.0; 39 unread tokens left out; annealer on the real text from random keys reached -2.463"
+   "notes": "claimed per-occurrence score -2.159; polyphony 0.0; 37 unread tokens left out; annealer on the real text from random keys reached -2.402"
   }
  }
 }
