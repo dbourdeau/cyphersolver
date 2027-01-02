@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "target": "standard1891bara",
- "title": "Three personal notices headed BARA in The Standard and The Morning Post (London), 1891",
+ "title": "Four personal notices headed BARA in The Standard and The Morning Post (London), 1891 and 1892",
  "documents": [
   {
    "id": "1891-05-16",
@@ -92,15 +92,45 @@
     "image_quality": "good",
     "notes": "Two AI transcriptions from a 2x grayscale crop of the native 3950 x 4760 px scan, the second completely blind (61/62 raw agreement; blind Pass 2 corrected Pass 1 jwlmjfwr to jwlmjfwv, verified crisp at 4x zoom; work/readers.tsv)."
    }
+  },
+  {
+   "id": "1892-09-10",
+   "read": "read",
+   "shelfmark": "The Standard (London), Saturday 10 September 1892, no. 21,274, p. 1, col. 2 (Newspapers.com image 409749886)",
+   "year": 1892,
+   "date": "10 September 1892",
+   "country": "United Kingdom",
+   "route": "personal notice (BARA)",
+   "language": "English",
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment printed with the notice or found elsewhere."
+   },
+   "length": {
+    "tokens": 102,
+    "distinct": 57,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription_1892-09-10.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Newspapers.com Publisher Extra scan, image 409749886 (3819 x 5091 px; sources.tsv)",
+    "image_quality": "good",
+    "notes": "Two AI copies, the second blind; they agree in every letter. Letters with more than one possible shape are listed in work/readers.tsv."
+   }
   }
  ],
  "system": {
   "types": [
    "polyalphabetic"
   ],
-  "summary": "Word-length-shifted polyalphabetic cipher: every letter of a word of length L is shifted backward by L places in the 26-letter alphabet (c = p - L mod 26; decode p = c + L mod 26). Across word lengths 1 to 8 this yields 8 active Caesar alphabets (99 attested length-indexed letter pairs in key.tsv). Only the heading BARA. stands in clear text; word division, capitalization, and punctuation are kept.",
+  "summary": "Word-length-shifted polyalphabetic cipher: every letter of a word of length L is shifted backward by L places in the 26-letter alphabet (c = p - L mod 26; decode p = c + L mod 26). Across word lengths 1 to 8 this yields 8 active Caesar alphabets (109 attested length-indexed letter pairs in key.tsv). Only the heading BARA. stands in clear text; word division, capitalization, and punctuation are kept.",
   "symbol_kind": "letters",
-  "distinct_symbols": 99,
+  "distinct_symbols": 109,
   "diacritics": {
    "used": false
   },
@@ -141,7 +171,7 @@
    "AI agents (search, first transcription, blind second transcription, ciphertext-only key recovery, reading and verification)"
   ],
   "first_date": "2026-12-30",
-  "last_date": "2026-12-30"
+  "last_date": "2027-01-01"
  },
  "solution": [
   {
@@ -188,6 +218,22 @@
    ],
    "what": "Statistical validation (docs/_validate.py): 244 tokens, 99 types, en-modern order 4: reading -1.982 per letter; random keys -6.483 (z 11.9); key annealed onto shuffled ciphertext best -2.594 (mean -2.691, z 9.7); annealer on the real text -2.518. Verdict: pass.",
    "result": "worked"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "transcription",
+   "what": "Fourth notice, The Standard, 10 September 1892 (image 409749886): two AI copies, the second blind, no difference between them.",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "verification",
+   "what": "The rule found from the notices of 1891 reads the notice of 1892: 21 of 24 cipher words exact, 3 with one wrong letter in the print. All four notices: 79 of 82 words, 343 of 346 letters, 0 unmarked differences (decode.py --check, docs/_replay.py --check). derive_key.py run on all 346 letters gives the same rule (-2.1172, next -4.0114).",
+   "result": "worked",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ]
   }
  ],
  "outcome": {
@@ -195,7 +241,7 @@
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
   "method_basis": "Word-length-shifted polyalphabetic rule (p = c + len(word) mod 26) recovered from ciphertext alone via exhaustive search over all 1,351 non-trivial linear and reversed word-length shift rules scored by the repository's general en-modern order-4 LM.",
-  "key_evidence": "All 58 cipher words across three dated notices in two London newspapers (244 cipher letters, 99 attested length-indexed letter types across word lengths 1 to 8) decode verbatim to coherent English prose with zero print slips.",
+  "key_evidence": "79 of 82 cipher words across four dated notices in two London newspapers (346 cipher letters, 109 attested length-indexed letter types across word lengths 1 to 8) decode exactly to connected English; the other three have one misprinted letter each.",
   "key_file": [
    "key.tsv"
   ],
@@ -203,10 +249,10 @@
    "transcription",
    "key recovered"
   ],
-  "fraction_read": 1.0,
+  "fraction_read": 0.9634,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "decode.py --check and docs/_replay.py --check: 58 of 58 cipher words (100.0%) and 244 of 244 cipher units (100.0%) exact across the three notices (51 of 58 words = 87.9% crisp image-only with zero visual doubt).",
+  "fraction_read_source": "decode.py --check and docs/_replay.py --check: 79 of 82 cipher words (96.3%) and 343 of 346 cipher units (99.1%) exact across the four notices (63 of 82 words from the image alone).",
   "verification": [
    "key confirms",
    "statistical test"
@@ -218,19 +264,31 @@
     "who": "ajbeling",
     "role": "new cipher with solution",
     "date": "2026-12-30",
-    "note": "Andrew Beling, with AI agents: discovery on Newspapers.com, blind-checked transcription, ciphertext-only key recovery, reading and verification."
+    "note": "Andrew Beling, with AI agents: discovery on Newspapers.com, blind-checked transcription, ciphertext-only key recovery, reading and verification. Fourth notice (10 September 1892) added 1 January 2027."
    }
   ],
   "gaps": [
    {
-    "item": "109 unattested (word-length, letter) cells across lengths 1 to 8 (out of 208 cells in key.tsv)",
+    "item": "Fynnvl, ncygg and ylr (10 September 1892), one wrong letter each in the print",
+    "blocker": "too-short",
+    "detail": "What was meant (letter, shall, you) is plain from the sense; only a second printing of the notice would correct them."
+   },
+   {
+    "item": "99 unattested (word-length, letter) cells across lengths 1 to 8 (out of 208 cells in key.tsv)",
     "blocker": "no-key-material",
-    "detail": "99 length-indexed cipher-letter pairs appear in the 244 cipher tokens; the remaining 109 cells follow directly from the uniform rule p = c + L mod 26."
+    "detail": "109 length-indexed cipher-letter pairs appear in the 346 cipher tokens; the remaining 99 cells follow directly from the uniform rule p = c + L mod 26."
    }
   ],
   "texts": [
    {
-    "doc": "1891-05-16", "reading_review": {"grade": "A", "by": "PR review of #5501 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-30", "note": "Connected English without punctuation. 32 of 32 cipher words."},
+    "doc": "1891-05-16",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5501 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-30",
+     "note": "Connected English without punctuation. 32 of 32 cipher words."
+    },
     "label": "The Standard, 16 May 1891 (BARA)",
     "transcription": "transcription_1891-05-16.txt",
     "decryption": "decryption_1891-05-16.txt",
@@ -246,7 +304,14 @@
     "note": "32 of 32 cipher words (100.0%) and 127 of 127 cipher units exact; 0 print slips (26 of 32 words crisp with zero visual doubt; 5 agreed soft-ink letters plus cfu caught by blind Pass 2, all settled by the rule)."
    },
    {
-    "doc": "1891-09-22", "reading_review": {"grade": "A", "by": "PR review of #5501 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-30", "note": "Three short sentences. 13 of 13 cipher words."},
+    "doc": "1891-09-22",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5501 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-30",
+     "note": "Three short sentences. 13 of 13 cipher words."
+    },
     "label": "The Morning Post, 22 September 1891 (BARA)",
     "transcription": "transcription_1891-09-22.txt",
     "decryption": "decryption_1891-09-22.txt",
@@ -262,7 +327,14 @@
     "note": "13 of 13 cipher words (100.0%) and 55 of 55 cipher units exact; 0 print slips (12 of 13 words crisp with zero visual doubt)."
    },
    {
-    "doc": "1891-09-26", "reading_review": {"grade": "A", "by": "PR review of #5501 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-30", "note": "Two short sentences. 13 of 13 cipher words."},
+    "doc": "1891-09-26",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5501 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-30",
+     "note": "Two short sentences. 13 of 13 cipher words."
+    },
     "label": "The Morning Post, 26 September 1891 (BARA)",
     "transcription": "transcription_1891-09-26.txt",
     "decryption": "decryption_1891-09-26.txt",
@@ -276,37 +348,53 @@
     "clear_markup": "{}",
     "summary": "Repeats that all is right again now, asks BARA to write to the usual address, and asks whether they have returned home yet.",
     "note": "13 of 13 cipher words (100.0%) and 62 of 62 cipher units exact; 0 print slips (13 of 13 words crisp at 4x zoom)."
+   },
+   {
+    "doc": "1892-09-10",
+    "label": "The Standard, 10 September 1892 (BARA)",
+    "transcription": "transcription_1892-09-10.txt",
+    "decryption": "decryption_1892-09-10.txt",
+    "reading": "reading_1892-09-10.md",
+    "language": "en",
+    "state": "read",
+    "read_share": 0.875,
+    "cipher_words": 24,
+    "holes": 3,
+    "floor_used": false,
+    "clear_markup": "{}",
+    "summary": "A letter has come but too late to answer; the writer will be back about the twenty-sixth, and BARA can write then unless they hear again.",
+    "note": "21 of 24 cipher words (87.5%) and 99 of 102 letters exact; 3 words with one misprinted letter each; 12 of 24 words from the image alone."
    }
   ],
   "validation": {
-   "date": "2026-12-30",
+   "date": "2027-01-01",
    "model": "en-modern",
    "file": "validation.tsv",
-   "tokens": 244,
-   "types": 99,
-   "tokens_per_type": 2.46,
-   "score": -1.982,
+   "tokens": 346,
+   "types": 109,
+   "tokens_per_type": 3.17,
+   "score": -2.117,
    "nulls": {
     "random keys": {
      "n": 200,
-     "mean": -6.483,
-     "sd": 0.378,
-     "max": -5.545,
-     "z": 11.9,
+     "mean": -6.778,
+     "sd": 0.355,
+     "max": -5.802,
+     "z": 13.1,
      "p": 0.005
     },
     "shuffled refit": {
      "n": 6,
-     "mean": -2.691,
-     "sd": 0.073,
-     "max": -2.594,
-     "z": 9.7,
+     "mean": -3.009,
+     "sd": 0.083,
+     "max": -2.91,
+     "z": 10.8,
      "p": 0.1429
     }
    },
-   "power": -2.518,
+   "power": -2.907,
    "verdict": "pass",
-   "notes": "claimed per-occurrence score -1.982; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -2.518"
+   "notes": "claimed per-occurrence score -2.117; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -2.907"
   }
  }
 }

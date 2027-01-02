@@ -1,0 +1,262 @@
+{
+ "schema_version": 1,
+ "target": "standard1880observer",
+ "title": "Two personal notices headed OBSERVER in The Standard (London), January and February 1880",
+ "documents": [
+  {
+   "id": "1880-01-07",
+   "read": "read in part",
+   "shelfmark": "The Standard (London), Wednesday 7 January 1880, no. 17,305, p. 1, col. 2 (Newspapers.com image 409729978)",
+   "year": 1880,
+   "date": "7 January 1880",
+   "country": "United Kingdom",
+   "route": "personal notice (OBSERVER)",
+   "language": "English",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment printed with the notice or found elsewhere."
+   },
+   "length": {
+    "tokens": 50,
+    "distinct": 19,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription_1880-01-07.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Newspapers.com scan, image 409729978 (3922 x 5063 px; sources.tsv)",
+    "image_quality": "fair",
+    "notes": "Two AI copies, the second blind; they agree in every letter. Letters with more than one possible shape are listed in work/readers.tsv."
+   }
+  },
+  {
+   "id": "1880-02-04",
+   "read": "read",
+   "shelfmark": "The Standard (London), Wednesday 4 February 1880, no. 17,329, p. 1, col. 2 (Newspapers.com image 409737538)",
+   "year": 1880,
+   "date": "4 February 1880",
+   "country": "United Kingdom",
+   "route": "personal notice (OBSERVER)",
+   "language": "English",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment printed with the notice or found elsewhere."
+   },
+   "length": {
+    "tokens": 59,
+    "distinct": 19,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription_1880-02-04.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Newspapers.com scan, image 409737538 (3929 x 5047 px; sources.tsv)",
+    "image_quality": "fair",
+    "notes": "Two AI copies, the second blind; they agree in every letter. Letters with more than one possible shape are listed in work/readers.tsv."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "Caesar shift: every plain letter is moved one letter forward. Word division, capitals and punctuation are kept; some words stand in clear.",
+  "symbol_kind": "letters",
+  "distinct_symbols": 21,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "word_division": "kept",
+  "doubled_letters": "written twice"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "Searched this repository's targets, catalogue and pull requests and the web for the cipher words and the deciphered phrases on 1 January 2027; no earlier reading found. The neighbouring issues of the newspaper were not searched for further notices. Not compared: J. Palmer (Tony Gaffney), The Agony Column Codes & Ciphers (2005), which prints many solved Victorian newspaper notices.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Andrew Beling set the task and evidence rules and provided Newspapers.com access. AI agents found the notices, copied them from the scans (the second copy blind), recovered the key and ran the checks. No person has compared the letters with the scan.",
+  "tools": [
+   "Newspapers.com Publisher Extra",
+   "derive_key.py (this folder)",
+   "decode.py (this folder)",
+   "control.py (this folder)",
+   "docs/_replay.py",
+   "docs/_validate.py"
+  ],
+  "models": [
+   "AI agents (search, first transcription, blind second transcription, ciphertext-only key recovery, reading and verification)"
+  ],
+  "first_date": "2026-12-29",
+  "last_date": "2027-01-01"
+ },
+ "solution": [
+  {
+   "date": "2026-12-30",
+   "kind": "literature search",
+   "what": "Full-text search of Newspapers.com for shifted English words in personal columns found the notices.",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "transcription",
+   "what": "Two AI copies from the archived scans, the second blind; no difference between them (work/readers.tsv).",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "hypothesis",
+   "what": "Search of all 25 shifts and 26 reversed alphabets on the cipher letters alone: shift_+25 at -2.8273 per letter, next revslide_23 at -6.3454 (derive_key.py).",
+   "result": "worked",
+   "technique": [
+    "exhaustive search",
+    "language-model scoring"
+   ]
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "verification",
+   "what": "22 of 27 cipher words exact; 0 unmarked differences (decode.py --check, docs/_replay.py --check). 5000 random keys: z 6.78, p 0.0002 (control.py). docs/_validate.py: pass.",
+   "result": "worked",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ]
+  }
+ ],
+ "outcome": {
+  "class": "read",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "Exhaustive search over all shifts and reversed alphabets on the cipher letters alone, scored with the en-modern letter model.",
+  "key_evidence": "22 of 27 cipher words decode exactly to connected English.",
+  "key_file": [
+   "key.tsv"
+  ],
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 0.8148,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "22 of 27 cipher words exact under the key (decode.py --check, docs/_replay.py --check); 6 of 27 from the image alone.",
+  "verification": [
+   "key confirms",
+   "statistical test"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "ajbeling",
+    "role": "new cipher with solution",
+    "date": "2027-01-01",
+    "note": "Andrew Beling, with AI agents: found the notices, blind-checked copy, key from the ciphertext alone, reading and checks."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "LJOLNMBO (7 January 1880), a surname that the key gives as Kinkmlan",
+    "blocker": "too-short",
+    "detail": "Both readers saw these letters. The name is not a known one, so a letter may be misprinted. An 1880 directory or the 1881 census for 52 Corunna Road, Battersea, would settle it."
+   },
+   {
+    "item": "XSJTFUP, FP, IQPVOE and CSPODLJUJT, four words with one wrong letter in the print",
+    "blocker": "too-short",
+    "detail": "The intended words (write to, do, a pound, bronchitis) are plain from the sense, and two of them stand correctly in the other notice. A second printing of the same notice would settle them."
+   },
+   {
+    "item": "5 cipher letters that do not occur",
+    "blocker": "no-key-material",
+    "detail": "Their values follow from the one shift rule."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "1880-01-07",
+    "label": "The Standard, 7 January 1880 (OBSERVER)",
+    "transcription": "transcription_1880-01-07.txt",
+    "decryption": "decryption_1880-01-07.txt",
+    "reading": "reading_1880-01-07.md",
+    "language": "en",
+    "state": "read in part",
+    "read_share": 0.6,
+    "cipher_words": 10,
+    "holes": 4,
+    "floor_used": false,
+    "clear_markup": "{}",
+    "summary": "Thanks for yours; asks OBSERVER to write to a Mrs Kinkmlan (name uncertain) at 52 Corunna Road, Battersea Park, and to send a pound.",
+    "note": "6 of 10 cipher words exact under the key (60.0%); 1 of 10 if only words fixed by the image alone are counted."
+   },
+   {
+    "doc": "1880-02-04",
+    "label": "The Standard, 4 February 1880 (OBSERVER)",
+    "transcription": "transcription_1880-02-04.txt",
+    "decryption": "decryption_1880-02-04.txt",
+    "reading": "reading_1880-02-04.md",
+    "language": "en",
+    "state": "read",
+    "read_share": 0.9412,
+    "cipher_words": 17,
+    "holes": 1,
+    "floor_used": false,
+    "clear_markup": "{}",
+    "summary": "Ill again with bronchitis; asks OBSERVER to send a pound or two to go on, and to write soon.",
+    "note": "16 of 17 cipher words exact under the key (94.1%); 5 of 17 if only words fixed by the image alone are counted."
+   }
+  ],
+  "validation": {
+   "date": "2027-01-01",
+   "model": "en-modern",
+   "file": "validation.tsv",
+   "tokens": 109,
+   "types": 21,
+   "tokens_per_type": 5.19,
+   "score": -2.827,
+   "nulls": {
+    "random keys": {
+     "n": 200,
+     "mean": -6.992,
+     "sd": 0.619,
+     "max": -5.548,
+     "z": 6.7,
+     "p": 0.005
+    },
+    "shuffled refit": {
+     "n": 6,
+     "mean": -3.792,
+     "sd": 0.12,
+     "max": -3.588,
+     "z": 8.0,
+     "p": 0.1429
+    }
+   },
+   "power": -3.519,
+   "verdict": "pass",
+   "notes": "claimed per-occurrence score -2.827; polyphony 0.0; 0 unread tokens left out"
+  }
+ }
+}
