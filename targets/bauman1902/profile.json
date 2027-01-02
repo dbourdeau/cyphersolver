@@ -1,0 +1,181 @@
+{
+ "schema_version": 1,
+ "target": "bauman1902",
+ "title": "Three cipher words in an Iskra letter, Munich to Moscow, February 1902 (catalogue 11928)",
+ "documents": [
+  {
+   "id": "letter",
+   "read": "read",
+   "shelfmark": "Nikolai Ernestovich Bauman (collection, Moscow, 1937), pp. 55-56; police file TsGAOR (GARF), f. DP, OO, 1901, d. 825, ch. 3, ll. 150-150v (as printed in Perepiska, 1969, doc. 318)",
+   "date": "1902-02-05 (new style) / 1902-01-23 (old style)",
+   "year": 1902,
+   "country": "Germany (written); Russia (received)",
+   "route": "Munich to Moscow",
+   "language": "Russian",
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "printed edition"
+    ],
+    "source": "Perepiska V. I. Lenina i redaktsii gazety \"Iskra\" ..., vol. 1 (Moscow, 1969), doc. 318, pp. 418-419: the three cipher words are printed in italics, with the Department of Police reading in footnotes."
+   },
+   "length": {
+    "tokens": 17,
+    "distinct": 17,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "published",
+    "source": "Perepiska ... (1969), vol. 1, pp. 418-419 (segmentation of the fractions); the same figures as printed in 1937, pp. 55-56 (transcription_1937.txt), checked against the local page scans."
+   },
+   "places": {
+    "from": "Munich",
+    "to": "Moscow"
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic",
+   "other"
+  ],
+  "summary": "Homophonic coordinate cipher on a 10 x 12 poem square (Bauman's Iskra key): row.column fractions; tens may be added to either figure (15.5 = 5.5), so a letter has several equivalent signs.",
+  "symbol_kind": "digits",
+  "distinct_symbols": 17,
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "word_division": "none",
+  "diacritics": {
+   "used": false
+  },
+  "key_order": "random"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in print",
+   "where": "Perepiska ... (1969), vol. 1, doc. 318, pp. 418-419, footnotes: the Department of Police decipherment",
+   "found": "during attempt",
+   "used": true
+  },
+  "inputs": [
+   "transcription",
+   "published key",
+   "published reading"
+  ],
+  "attack": "none",
+  "human_role": "obtim supplied the local copy of the 1937 collection and directed the work.",
+  "tools": [
+   "verify.py"
+  ],
+  "models": [
+   "DeepSeek V4.1 Flash (OpenCode)"
+  ],
+  "sessions": 1,
+  "first_date": "2027-01-02",
+  "last_date": "2027-01-02"
+ },
+ "solution": [
+  {
+   "date": "2027-01-02",
+   "kind": "transcription",
+   "what": "Transcribed the three cipher groups from the 1937 collection (pp. 55-56) and their segmentation into 17 fractions from the 1969 edition (doc. 318, pp. 418-419).",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-02",
+   "kind": "literature search",
+   "technique": [
+    "other"
+   ],
+   "what": "Found the same letter printed as doc. 318 in Perepiska ... (1969), vol. 1, pp. 418-419: the three words are printed in italics and the footnotes give the Department of Police reading and the fraction pairs.",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-02",
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Decoded all 17 fractions with Bauman's poem square (Sinelnikov, Shifry i revoliutsionery Rossii, ch. 3): димки, бакун, комитет, letter for letter as in the 1969 footnotes.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read",
+  "key": "recovered",
+  "method": "read from existing decipherment",
+  "method_basis": "The 1969 edition of the Iskra correspondence prints the three words and gives the cipher-to-word pairs in footnotes, crediting the Department of Police; the text was transcribed and checked against Bauman's published poem square.",
+  "first_break": false,
+  "contribution": [
+   "transcription"
+  ],
+  "provenance": "contributed",
+  "verification": [
+   "contemporary decipherment",
+   "key confirms"
+  ],
+  "fraction_read": 1.0,
+  "fraction_read_unit": "tokens",
+  "fraction_read_method": "measured",
+  "fraction_read_source": "transcription.txt: 17 fractions, 17 given a letter; reading.md: 3 of 3 cipher words read (verify.py, verification/verify_output.txt).",
+  "credits": [
+   {
+    "who": "bourdeau",
+    "role": "new cipher",
+    "date": "2026-12-21",
+    "note": "Catalogue entry 11928."
+   },
+   {
+    "who": "obtim",
+    "role": "transcription",
+    "date": "2027-01-02",
+    "note": "Transcription and check, with OpenCode (DeepSeek V4.1 Flash). CC BY 4.0.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/6237"
+   },
+   {
+    "who": "contemporary",
+    "role": "prior solution",
+    "date": "1969",
+    "source": "Perepiska V. I. Lenina i redaktsii gazety \"Iskra\" ..., vol. 1 (Moscow, 1969), doc. 318, pp. 418-419",
+    "note": "The Department of Police reading printed in the edition footnotes."
+   },
+   {
+    "who": "sinelnikov",
+    "role": "key or decipherment used",
+    "date": "2019",
+    "source": "http://hrono.ru/libris/lib_s/shifr18.html",
+    "note": "Bauman's poem-square key (Shifry i revoliutsionery Rossii, ch. 3)."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "letter",
+    "label": "N. K. Krupskaya to N. E. Bauman, 5 February (23 January) 1902 (Perepiska, 1969, doc. 318)",
+    "state": "read",
+    "transcription": [
+     "transcription.txt",
+     "transcription_1937.txt"
+    ],
+    "contemporary": "texts/edition_1969.txt",
+    "decryption": "texts/decipherment.txt",
+    "reading": "texts/reading.md",
+    "translation": "texts/reading_en.md",
+    "language": "ru",
+    "read_share": 1.0,
+    "cipher_words": 3,
+    "holes": 0,
+    "note": "The cipher gives three words (димки, бакун, комитет); two grammatical endings are supplied in brackets by the 1969 editors."
+   }
+  ],
+  "notes": "Existing decipherment in print (1969); not a first break. The 1937 collection prints the cipher as unread."
+ }
+}

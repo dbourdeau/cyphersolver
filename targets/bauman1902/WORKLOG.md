@@ -1,0 +1,9 @@
+# WORKLOG - catalogue 11928 (bauman1902)
+
+2027-01-02 claim: opened issue #6237 "Working on: catalogue 11928".
+2027-01-02 images: user's local copy of archive.org item nikolajernestovichbauman86 (Bauman collection, 1937); printed pp. 55-56 are files ...00063.jpg and ...00064.jpg (file = printed page + 8). Read the police survey: the letter received by M. M. Meerson in Moscow on 5 February 1902 (new style), written in invisible ink in Munich, signed "Катя"; three cipher groups each marked "(шифр не разобран)".
+2027-01-02 transcription: three groups as printed in 1937: 9.5.5.5.2.53.1.15.5; 4.17.45.41.48.1; 15.4.6.3.16.6.4.18.15.1.4.13.14.6 (dots between all figures; 29 figures).
+2027-01-02 literature search: found A. V. Sinelnikov, "Shifry i revoliutsionery Rossii", chapter 3 (hrono.ru/libris/lib_s/shifr18.html): Bauman's Iskra cipher is a poem square (10 x 12), coordinates row.column with tens allowed; the chapter quotes this letter (from the 1937 collection) and says the 1969 edition prints its cipher as read in the Department of Police (note 66: Perepiska, vol. 1, p. 418).
+2027-01-02 edition: downloaded the 1969 edition *Perepiska V. I. Lenina i redaktsii gazety "Iskra" ...*, vol. 1 (djvu.online file igCaZkJlUJSXS; images 424-425 = printed pp. 418-419). Doc. 318 is "Н. К. Крупская — Н. Э. Бауману в Москву, 5 февраля (23 января) 1902 г."; the three words are printed in italics and the footnotes give the police decipherment: Димки — из 9.5 5.5 2.5 3.1 15.5; бакун[иным] — из 4.1 7.4 5.4 2.4 8.1; комитет[ом] — из 15.4 6.3 16.6 4.18 15.1 4.13 14.6.
+2027-01-02 key and check: transcribed Bauman's square from Sinelnikov into key.tsv; verify.py decodes all 17 fractions (row.column, tens reduced mod 10) to димки, бакун, комитет, matching the 1969 footnotes letter for letter (17/17 fractions, 3/3 words).
+2027-01-02 result: read (complete), method read from existing decipherment; first break no; texts and verification saved in this folder.
