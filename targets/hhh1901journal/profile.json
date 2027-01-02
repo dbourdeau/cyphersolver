@@ -1,0 +1,182 @@
+{
+  "schema_version": 1,
+  "target": "hhh1901journal",
+  "title": "H. H. H. in Le Journal, 27 March 1901",
+  "documents": [
+    {
+      "id": "1901-03-27",
+      "read": "read",
+      "shelfmark": "BnF JOD-220, Le Journal (Paris), Wednesday 27 March 1901, p. 6, Petite Correspondance, headed H. H. H. (bpt6k76287558)",
+      "date": "27 March 1901",
+      "year": 1901,
+      "country": "France",
+      "language": "French",
+      "pages": 1,
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "none"
+        ]
+      },
+      "length": {
+        "tokens": 97,
+        "distinct": 19,
+        "unit": "letters",
+        "measured": true,
+        "file": "transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://gallica.bnf.fr/ark:/12148/bpt6k76287558/f6.item",
+        "image_quality": "good",
+        "notes": "Verified letter-by-letter against the native BnF Gallica IIIF scan (bpt6k76287558/f6). Two line-end hyphens rejoined (Fs-ggvpt -> Fsggvpt, Fufjvrc-ju -> Fufjvrcju)."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "monoalphabetic",
+      "transposition"
+    ],
+    "summary": "Word-reversed Caesar shift (+1 mod 26): each plaintext word is reversed and shifted forward by 1 letter (a->b, ..., z->a; word division kept).",
+    "symbol_kind": "letters",
+    "distinct_symbols": 19,
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "alphabetical",
+    "word_division": "kept"
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "no",
+      "found": "not found",
+      "used": false,
+      "where": "Absent from targets/ and catalogue.json. Previously logged as an unread OCR row (original_id = 9864) in research/audit_2026-12-13_french_shifts/review.tsv, which tested only forward shifts and produced reversed gibberish (erehc erehc eima ej..., score 3.92). The only other word-reversed shift target in targets/ (mejournal1901) uses a -2 shift over a 25-letter alphabet."
+    },
+    "attack": "ciphertext-only",
+    "inputs": [
+      "images",
+      "transcription",
+      "cleartext context"
+    ],
+    "human_role": "João Costa directed the archival discovery, native scan verification, ciphertext-only key recovery, statistical controls, and packaging with Antigravity.",
+    "models": [
+      "Antigravity"
+    ],
+    "first_date": "2027-01-02",
+    "last_date": "2027-01-02"
+  },
+  "solution": [
+    {
+      "date": "2027-01-02",
+      "kind": "solver",
+      "what": "Recovered the word-reversed Caesar +1 shift from ciphertext-only and verified every letter against the native BnF Gallica IIIF scan.",
+      "result": "worked",
+      "technique": [
+        "key-structure hypothesis",
+        "language-model scoring"
+      ]
+    },
+    {
+      "date": "2027-01-02",
+      "kind": "verification",
+      "what": "Deterministic replay (check.py, replay.py: 21/23 exact cipher words, 91.3%; 95/97 exact units, 97.9%; 0 unmarked diffs) and statistical controls (control.py: Ctrl 1 z=+6.98 on fr-modern.o4.ns and z=+9.33 on fr-modern.o5.sp, 0/2000 beats; Ctrl 2 z=+10.97, 0/25 beats on fr-modern.o5.sp).",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "class": "read",
+    "key": "recovered",
+    "method": "key recovered from ciphertext-only",
+    "method_basis": "Word-reversed Caesar +1 shift recovered from ciphertext-only reads 21 of 23 cipher words exact (91.3%) and 95 of 97 cipher letters exact (97.9%), with 2 marked single-letter slips.",
+    "key_file": [
+      "key.json"
+    ],
+    "contribution": [
+      "key recovered",
+      "transcription"
+    ],
+    "fraction_read": 0.913,
+    "fraction_read_unit": "words",
+    "fraction_read_method": "measured",
+    "fraction_read_source": "21 of 23 cipher words exact (91.3%); 95 of 97 cipher letters exact (97.9%); 2 marked slips, 0 unmarked diffs.",
+    "verification": [
+      "statistical test",
+      "matched control",
+      "key confirms"
+    ],
+    "validation": {
+      "date": "2027-01-02",
+      "model": "fr-modern.o4.ns / fr-modern.o5.sp",
+      "file": "transcription.txt",
+      "tokens": 97,
+      "types": 19,
+      "tokens_per_type": 5.11,
+      "score": -2.343,
+      "nulls": {
+        "random_key_o4_ns": {
+          "n": 2000,
+          "mean": -8.1054,
+          "sd": 0.8259,
+          "z": 6.98,
+          "p": 0.0
+        },
+        "random_key_o5_sp": {
+          "n": 2000,
+          "mean": -9.1604,
+          "sd": 0.7626,
+          "z": 9.33,
+          "p": 0.0
+        },
+        "matched_gibberish_sa_o5_sp": {
+          "n": 25,
+          "mean": -4.7402,
+          "sd": 0.2459,
+          "max": -4.1363,
+          "z": 10.97,
+          "p": 0.0
+        }
+      },
+      "verdict": "pass",
+      "notes": "Word-reversed Caesar +1 shift over 97 ciphertext letters (21/23 exact cipher words, 91.3%; 95/97 exact units, 97.9%); real score o4.ns=-2.3430, o5.sp=-2.0425. Ctrl 1 (2000 random keys): o4.ns z=+6.98 (0/2000), o5.sp z=+9.33 (0/2000). Ctrl 2 (25 matched synthetic gibberish ciphertexts via SA on o5.sp): z=+10.97 (0/25)."
+    },
+    "provenance": "contributed",
+    "credits": [
+      {
+        "who": "joaocpst-code",
+        "role": "new cipher with solution",
+        "date": "2027-01-02",
+        "note": "Archival discovery, native BnF scan verification, ciphertext-only key recovery, reading, translation, and statistical controls, with Antigravity; CC BY 4.0 (data/docs) / MIT (scripts)."
+      }
+    ],
+    "gaps": [],
+    "texts": [
+      {
+        "doc": "1901-03-27",
+        "label": "27 March 1901",
+        "transcription": "transcription.txt",
+        "decryption": "decryption.txt",
+        "reading": "reading.md",
+        "translation": "translation.md",
+        "state": "read",
+        "language": "fr",
+        "cipher_words": 23,
+        "holes": 0,
+        "read_share": 0.913,
+        "clear_markup": "{}",
+        "summary": "Affectionate personal notice expressing love, sympathy for the recipient's sorrow, and regret at not having been able to come yesterday."
+      }
+    ],
+    "first_break": true
+  }
+}
