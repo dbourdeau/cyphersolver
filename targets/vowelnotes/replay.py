@@ -8,5 +8,5 @@ SOURCES = {'key': 'key.tsv', 'transcription': 'words.tsv', 'reading': 'words.tsv
 G = collections.OrderedDict()
 for w in d.W: G.setdefault(w['ms'], []).append(w)
 def mechanical(): return [(m, [[(c, d.K.get(c, c)) for c in w['letters']] for w in L]) for m, L in G.items()]
-WIDE = {'[con]ueniunt': 'ueniunt', '{i}ohan[n]es': '[iohannes]'}  # con is an abbreviation sign, not a cipher letter; the name has two odd letters and is bracketed whole
+WIDE = {'[con]ueniunt': 'ueniunt', 'p[ro]met': '[promet]', '{i}ohan[n]es': '[iohannes]'}  # con is an abbreviation sign, not a cipher letter; the name has two odd letters and is bracketed whole
 def reading(): return {m: ' '.join(WIDE.get(w['reading'], w['reading']).replace('{', '[').replace('}', ']') for w in L) for m, L in G.items()}

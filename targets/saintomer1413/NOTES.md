@@ -5,7 +5,7 @@ Status: finished (23 of 23 coded words read; write-up `docs/saintomer1413.html`,
 Saint-Omer, Bibliothèque d'agglomération du Pays de Saint-Omer, Ms. 248 bis: Nicolas Eymeric, *Tractatus contra demonum invocationes*, on paper, 65 leaves, from the abbey of Saint-Bertin. Three lines at the top of f. 64v are in cipher.
 Found 1 Jan 2027 by the deeper search of CoMMA (`research/comma_deep_2027-01-01/`), read on the IRHT image (canvas index 69, image 70, of https://api.irht.cnrs.fr/ark:/63955/fba4f79zzup0/manifest.json, image vnu92kxiakmm).
 
-**The cipher.** The common medieval vowel cipher: a e i o u = b f k p x, other letters unchanged (Bischoff 1954, MIÖG 62, p. 4, no. 11a). b f k p x can also stand for themselves: 4 times in 127 letters. The same key as `bnfvowels` and `vowelnotes`.
+**The cipher.** The common medieval vowel cipher: a e i o u = b f k p x, other letters unchanged (Bischoff 1954, MIÖG 62, p. 4, no. 11a). b f k p x can also stand for themselves: 4 times in 127 letters. The same key as `bnfvowels`, `vowelnotes` and `clairvauxfool`.
 
 **Text.** *Die quarta mensis augusti, anno Domini millesimo cccc° xiij°, in crastino Stephani, dominus dux Acquitanie supeditauit multos volentes destruere regnum Francie, etc.*
 On the fourth day of August 1413, on the morrow of Stephen, the lord duke of Aquitaine overcame many who wanted to destroy the kingdom of France, etc.

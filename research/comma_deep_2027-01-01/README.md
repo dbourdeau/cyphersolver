@@ -77,11 +77,11 @@ grade of the new lines is assumed to be "Good". Our reading differs from the CoM
 decipher. Known cases stand at the top (Latin 7299A, 7497, 6943, 16505, 15105, Francais 571). Five more, checked on the image, are in
 `finds.json`: Saint-Omer 248 bis (a note on 4 August 1413), Arras 890, Troyes 1182, Le Puy 4, and Berlin Phill. 1689 (solved by Rose in 1893).
 No earlier reading of the first four was found; the specialist literature on them has not been seen.
-Write-ups: `targets/saintomer1413` and `targets/vowelnotes` (Arras, Troyes, Le Puy, Latin 10600, Latin 16505).
+Write-ups: `targets/saintomer1413` and `targets/vowelnotes` (Arras, Troyes 1182, Le Puy, Latin 10600, 15105, 16505) and `targets/clairvauxfool` (Troyes 1380).
 
 **The last two possibles of the pilot, checked on the image on 1 January 2027: both are cipher.** Troyes 1380, f. 15r: an Old French saying,
 *Qui tant promet que nul ne creit, manace que nul ne crient, dune que nient retient: fol*. BnF Latin 15105, last leaf: pen trials with the verse
-*Hec mapa tu terge nasum oculosque fluentes*, twice. Not written up. Troyes shows a weakness of the scans: where x is misread as r, the words
+*Nec mapa tu terge nasum occulosque fluentes*, twice (do not wipe nose and eyes with the cloth). Written up in `targets/clairvauxfool` and `targets/vowelnotes`. Troyes shows a weakness of the scans: where x is misread as r, the words
 do not decipher, and the line ranks low.
 
 **Done since:** reversed syllables and number ciphers, both with nothing new (table above). Use `rank_runs.py` for anything longer than one line.

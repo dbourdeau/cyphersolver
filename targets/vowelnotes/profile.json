@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "target": "vowelnotes",
- "title": "Five notes in the medieval vowel cipher, in books at Paris, Troyes, Arras and Le Puy",
+ "title": "Six notes in the medieval vowel cipher, in books at Paris, Troyes, Arras and Le Puy",
  "documents": [
   {
    "id": "latin10600",
@@ -162,6 +162,38 @@
     "image_quality": "good",
     "notes": "One transcription, read again enlarged during the write-up; no blind second one was made."
    }
+  },
+  {
+   "id": "latin15105",
+   "read": "read",
+   "shelfmark": "Paris, BnF, Latin 15105, last leaf, numbered 221 (Gallica btv1b9076820m, view 233)",
+   "date": "1402 (the book, BnF notice); hand of the note not dated",
+   "year": 1402,
+   "country": "unknown",
+   "language": "Latin",
+   "pages": 1,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "Pen trials on the last leaf of a schoolbook from Saint-Victor in Paris: a heading, and a line of table manners written twice, against wiping nose and eyes with the cloth. The heading addresses a dear friend.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 93,
+    "distinct": 17,
+    "unit": "letters",
+    "measured": true,
+    "file": "words.tsv"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Gallica IIIF",
+    "corrections": 5,
+    "image_quality": "fair",
+    "notes": "One transcription, read again enlarged during the write-up; no blind second one was made."
+   }
   }
  ],
  "system": {
@@ -170,7 +202,7 @@
   ],
   "summary": "The common medieval vowel cipher: each vowel written as the next letter of the alphabet (a e i o u = b f k p x), other letters unchanged.",
   "symbol_kind": "letters",
-  "distinct_symbols": 18,
+  "distinct_symbols": 19,
   "diacritics": {
    "used": false
   },
@@ -187,12 +219,12 @@
   "word_division": "kept",
   "doubled_letters": "kept",
   "sibling_key": "none",
-  "notes": "b f k p x also stand for themselves, 13 times in 190 letters; the cipher does not mark it."
+  "notes": "b f k p x also stand for themselves, 20 times in 283 letters; the cipher does not mark it."
  },
  "conditions": {
   "prior_solution": {
    "exists": "partial",
-   "where": "Latin 16505 has nearly the same sentence in clear on the page. For the other four no earlier reading was found in what was searched (archive.org full text, web; catalogue entries for Arras 890 and, in part, Latin 10600); specialist literature not seen.",
+   "where": "Latin 16505 has nearly the same sentence in clear on the page. For the other five no earlier reading was found in what was searched (archive.org full text, web; catalogue entries for Arras 890, Latin 15105 and, in part, Latin 10600); specialist literature not seen.",
    "found": "after reading",
    "used": false
   },
@@ -217,7 +249,7 @@
   {
    "date": "2027-01-01",
    "kind": "access",
-   "what": "Found in the machine-read text of the CoMMA database (32,763 medieval manuscripts); research/comma_deep_2027-01-01/. The coded words in Troyes 1182 had been noted, unconfirmed, in the first search (research/comma_pilot_2026-12-28/).",
+   "what": "Found in the machine-read text of the CoMMA database (32,763 medieval manuscripts); research/comma_deep_2027-01-01/. The coded words in Troyes 1182 and Latin 15105 had been noted, unconfirmed, in the first search (research/comma_pilot_2026-12-28/).",
    "result": "worked"
   },
   {
@@ -227,13 +259,13 @@
     "exhaustive search",
     "language-model scoring"
    ],
-   "what": "Lines that become Latin when b f k p x are read as a e i o u, ranked by a program that adds up neighbouring lines; an earlier ranking found the two Paris books.",
+   "what": "Lines that become Latin when b f k p x are read as a e i o u, ranked by a program that adds up neighbouring lines; an earlier ranking found Latin 10600 and Latin 16505.",
    "result": "worked"
   },
   {
    "date": "2027-01-01",
    "kind": "transcription",
-   "what": "29 coded words read on the library images, 190 letters.",
+   "what": "48 coded words read on the library images, 283 letters.",
    "result": "worked"
   },
   {
@@ -251,13 +283,13 @@
    "technique": [
     "plaintext matching"
    ],
-   "what": "Latin 16505: nearly the same sentence in clear, abbreviated, just below the coded one. No such check for the other four.",
+   "what": "Latin 16505: nearly the same sentence in clear, abbreviated, just below the coded one. Latin 15105: the verse stands twice and the plain alphabet beside it. No such check for the other four.",
    "result": "partial"
   },
   {
    "date": "2027-01-01",
    "kind": "literature search",
-   "what": "Latin 16505 has nearly the same sentence in clear on the page. For the other four no earlier reading was found in what was searched (archive.org full text, web; catalogue entries for Arras 890 and, in part, Latin 10600); specialist literature not seen.",
+   "what": "Latin 16505 has nearly the same sentence in clear on the page. For the other five no earlier reading was found in what was searched (archive.org full text, web; catalogue entries for Arras 890, Latin 15105 and, in part, Latin 10600); specialist literature not seen.",
    "result": "partial"
   }
  ],
@@ -276,7 +308,7 @@
   ],
   "fraction_read": 1.0,
   "fraction_read_method": "measured",
-  "fraction_read_source": "words.tsv with key.tsv, 29 of 29 words; decode.py",
+  "fraction_read_source": "words.tsv with key.tsv, 48 of 48 words; decode.py",
   "fraction_read_unit": "words",
   "verification": [
    "key confirms",
@@ -387,6 +419,23 @@
      "by": "Claude",
      "date": "2027-01-01",
      "note": "A name; two letters emended."
+    }
+   },
+   {
+    "doc": "latin15105",
+    "label": "Latin 15105",
+    "transcription": "latin15105_cipher.txt",
+    "decryption": "latin15105_decrypt.txt",
+    "reading": "latin15105_reading.txt",
+    "state": "read",
+    "language": "Latin",
+    "translation": "latin15105_translation.txt",
+    "summary": "Pen trials on the last leaf of a schoolbook from Saint-Victor in Paris: a heading, and a line of table manners written twice, against wiping nose and eyes with the cloth. The heading addresses a dear friend.",
+    "reading_review": {
+     "grade": "A",
+     "by": "Claude",
+     "date": "2027-01-01",
+     "note": "A heading and one complete sentence, twice; the r of karissime and the first letter of the verse, N, are read with some doubt."
     }
    }
   ]

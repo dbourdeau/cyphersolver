@@ -7,11 +7,16 @@ lasry-bnf markers. It was part of _build_site.py until 10 Nov 2026.
 """
 # slug, nav label, year label, sort year, place, status class, status text, title, blurb, quote, rights
 PAGES = [
-    dict(slug='vowelnotes', footer_date='January 2027', label='Five coded notes in medieval books', year='9th&ndash;15th century', y=1250, place='Arras, Paris, Troyes, Le Puy', st='solved', stt='read',
-         title='Five coded notes in medieval books: a teacher, a provost and three more',
-         blurb='Five short notes in the common cipher of medieval scribes, each in another book: a remark about a teacher in Arras, a provost who read Boethius, a scribe&rsquo;s prayer, a point of theology in Troyes and a name in red in Le Puy. All 29 coded words are read; one name lacks its beginning. No first reading is claimed.',
+    dict(slug='clairvauxfool', footer_date='January 2027', label='A coded French saying, Clairvaux', year='12th-century book', y=1150, place='Troyes (Clairvaux)', st='solved', stt='read',
+         title='A coded French saying about a fool, in a Bible from Clairvaux',
+         blurb='In the margin of the Book of Proverbs, in a 12th-century copy from the abbey of Clairvaux, someone wrote an Old French saying in the common cipher of medieval scribes: a fool is the man who promises, threatens and gives too much. It stands above the verse &ldquo;there is one who promises&rdquo;. All 13 coded words are read. The note is not dated, and no first reading is claimed.',
+         quote='&ldquo;Threatens so much that no one fears him&rdquo;',
+         rights='M&eacute;diath&egrave;que Jacques-Chirac, Troyes, Ms. 1380, via ARCA (IRHT-CNRS), CC BY-NC 3.0'),
+    dict(slug='vowelnotes', footer_date='January 2027', label='Six coded notes in medieval books', year='9th&ndash;15th century', y=1250, place='Arras, Paris, Troyes, Le Puy', st='solved', stt='read',
+         title='Six coded notes in medieval books: a teacher, a provost and four more',
+         blurb='Six short notes in the common cipher of medieval scribes, each in another book: a remark about a teacher in Arras, a provost who read Boethius, a scribe&rsquo;s prayer, a point of theology in Troyes, a name in red in Le Puy and a rule of table manners in Paris. All 48 coded words are read; one name lacks its beginning. No first reading is claimed.',
          quote='&ldquo;Master James never puts a question&rdquo;',
-         rights='M&eacute;diath&egrave;que Saint-Vaast, Arras, 890; M&eacute;diath&egrave;que Jacques-Chirac, Troyes, 1182; Biblioth&egrave;que municipale, Le Puy-en-Velay, 4 (ARCA, IRHT-CNRS, CC BY-NC 3.0); Biblioth&egrave;que nationale de France, Latin 10600, 16505 (Gallica)'),
+         rights='M&eacute;diath&egrave;que Saint-Vaast, Arras, 890; M&eacute;diath&egrave;que Jacques-Chirac, Troyes, 1182; Biblioth&egrave;que municipale, Le Puy-en-Velay, 4 (ARCA, IRHT-CNRS, CC BY-NC 3.0); Biblioth&egrave;que nationale de France, Latin 10600, 15105, 16505 (Gallica)'),
     dict(slug='saintomer1413', footer_date='January 2027', label='Saint-Omer note on 4 August 1413', year='1413', y=1413, place='Saint-Omer', st='solved', stt='read',
          title='A coded note on 4 August 1413, in a book from Saint-Bertin',
          blurb='Three coded lines in a book against summoning demons, from the abbey of Saint-Bertin. They say that on 4 August 1413 the duke of Aquitaine overcame many who wanted to destroy the kingdom of France. The cipher is the common one of medieval scribes, each vowel written as the next letter. Who wrote the note is not known; no earlier reading was found, but the exhibition catalogue that describes the book was not seen.',
@@ -10268,6 +10273,7 @@ IMAGES['reims1269'] = ('reims1269_catalogue.jpg', 'The cipher lines as printed i
 IMAGES['moermann1726c'] = None
 IMAGES['latin3719'] = ('latin3719_lines.jpg', 'The five coded lines of f. 109r', 'Biblioth&egrave;que nationale de France, Latin 3719 f. 109r, via Gallica')
 IMAGES['latin6943'] = ('latin6943_colophon.jpg', 'The closing notes of f. 107v, the last three lines in cipher', 'Biblioth&egrave;que nationale de France, Latin 6943 f. 107v, via Gallica')
+IMAGES['clairvauxfool'] = ('clairvauxfool_note.jpg', 'The coded saying, Troyes 1380, f. 15r', 'M&eacute;diath&egrave;que Jacques-Chirac, Troyes, Ms. 1380 f. 15r, via ARCA (IRHT-CNRS), CC BY-NC 3.0')
 IMAGES['saintomer1413'] = ('saintomer1413_note.jpg', 'The three coded lines, Saint-Omer 248 bis, f. 64v', 'Biblioth&egrave;que d&rsquo;agglom&eacute;ration du Pays de Saint-Omer, Ms. 248 bis f. 64v, via ARCA (IRHT-CNRS), CC BY-NC 3.0')
 IMAGES['vowelnotes'] = ('vowelnotes_arras890.jpg', 'The remark about Master James, Arras 890, f. 27r', 'M&eacute;diath&egrave;que de l&rsquo;Abbaye Saint-Vaast, Arras, Ms. 890 f. 27r, via ARCA (IRHT-CNRS), CC BY-NC 3.0')
 IMAGES['bnfvowels'] = ('bnfvowels_17848.jpg', 'The recipe with four coded words, Latin 17848', 'Biblioth&egrave;que nationale de France, Latin 17848, Gallica view 37')
