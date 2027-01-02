@@ -43,7 +43,7 @@ if __name__ == '__main__':
     corpus = ' '.join(p.read_text(encoding='utf-8') for p in files)
     folded = corpus.upper().translate(str.maketrans('ÁÉÍÓÚÜ','AEIOUU'))
     bg = Counter(w[i:i+2] for w in re.findall('[A-Z]+', folded) for i in range(len(w)-1))
-    sheet = [[int(x) if x.isdigit() else None for x in seq] for seq in runs()]
+    sheet = [[int(x) if x.isdigit() else None for x in seq] for seq in runs(2)]
     initial = [int(s.split()[0]) for s in text('conjectures.tsv').splitlines() if not s.startswith('#')]
     assert len(initial) == sum(map(len,sheet))
     assert all(x is None or x == y for x,y in zip(sum(sheet, []),initial))
