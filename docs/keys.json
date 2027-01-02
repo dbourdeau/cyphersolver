@@ -1,5 +1,22 @@
 {
  "keys": [
+  {"id": "k-alvarotti1547", "label": "Alvarotti’s news for Florence, 1547: figures without breaks, with word signs", "kind": "rebuilt here", "by": "Andrew Beling, with AI agents", "year": 1547, "note": "62 signs: single figures for vowels, two figures for other letters and for words, dotted signs for persons. Not the key of nucci1549. targets/alvarotti1547/key.tsv."},
+  {"id": "k-benessa1530", "label": "Benessa (“Angelus Caraphus”), Ragusa 1530: one sign for each letter", "kind": "rebuilt here", "by": "Andrew Beling, with AI agents", "year": 1530, "note": "One sign for each letter, one for qu. Five letters, HHStA Türkei I 1-5-1, 1-5-13, 1-5-20. Not the key of ferducci1532. targets/benessa1530/key.tsv."},
+  {"id": "k-brienne1700", "label": "A friend to his “Brother”, Paris 1700: Vigenère, keyword MUET", "kind": "rebuilt here", "by": "Mikael Hammarlind, with AI assistance", "year": 1700, "note": "24 signs (no j, v, w; a sign like 4 at the end), shifts 12, 20, 5, 19, starting anew at each piece of cipher. targets/brienne1700/."},
+  {"id": "k-tomokiyo-esneval1586", "label": "D'Esneval and Courcelles, Scotland 1586 (Tomokiyo, Cryptiana, henryiii)", "kind": "scholar's key", "by": "Satoshi Tomokiyo", "year": 1586, "note": "Signs for letters, made from BnF fr. 4736 ff. 320, 322, 363, 403. Signs for double letters and words added by Alex4DB: targets/esneval1586/key.tsv. Not tried on lead 948 (Courcelles to Châteauneuf, 5 October 1586)."},
+  {"id": "k-filipinas1897army", "label": "Spanish army in the Philippines 1897-98: alphabet sliding over columns of numbers", "kind": "rebuilt here", "by": "Andrew Beling, with AI agents", "year": 1897, "note": "28 columns of two-figure numbers, two tables; the heading gives the position. targets/filipinas1897/key.tsv."},
+  {"id": "k-filipinas1897disk", "label": "Spanish governors in the Philippines 1896-98: disk with 38 numbers", "kind": "rebuilt here", "by": "Andrew Beling, with AI agents", "year": 1896, "note": "Ring 1-21, 38-22 under a ring of letters; 26 of 38 steps have a letter. targets/filipinas1897civil/key_disk.tsv."},
+  {"id": "k-nuevaecija1888", "label": "Governor of Nueva Ecija 1888: two-figure numbers with homophones", "kind": "rebuilt here", "by": "Andrew Beling, with AI agents", "year": 1888, "note": "Partial; on 7 March 1888 every letter moves four places. targets/filipinas1897civil/nuevaecija1888/key.tsv."},
+  {"id": "k-filipinas1897clave17", "label": "Batangas telegram 1897, \"M en 17\": numbers 1 to 28 for letters", "kind": "rebuilt here", "by": "Andrew Beling, with AI agents", "year": 1897, "note": "One telegram. targets/filipinas1897civil/clave17/key.tsv."},
+  {"id": "k-karolyi1705", "label": "Károlyi to his wife, 1705: numbers 1 to 24, 12 = a", "kind": "contemporary key", "by": "drawn at the foot of the letter, hand not identified; found by Gábor Gyurák", "year": 1705, "note": "Alphabet of 24 letters (i and j one, u and v two, no w) as a row of numbers with pieces of a dotted 3 x 3 grid. MNL OL P 396 no. 699. targets/karolyi1705/key.tsv."},
+  {"id": "k-katfia1908-flamingo", "label": "Khartoum telegram 1054, 1908: reciprocal alphabet on FLAMINGO", "kind": "rebuilt here", "by": "Andrew Beling, with AI agents", "year": 1908, "note": "Keyword row folded in half, I and J as one, H for itself; the construction of k-sudan1914-windsor with another word. Not the key of sirdar1909. targets/katfia1908/key.tsv."},
+  {"id": "k-kiautschaupostcard1899", "label": "Milan’s card to Djoko: 20 invented signs, 1899", "kind": "rebuilt here", "by": "Andrew Beling, with AI agents", "year": 1899, "note": "One sign for each letter; the alphabet a to r stands in the margin of the card. targets/kiautschaupostcard1899/key.tsv."},
+  {"id": "k-slater1888-macdonald-galt100", "label": "Slater's Telegraphic Code (London, 1888) with the private number 100, Macdonald to Galt, 6 February 1891", "kind": "rebuilt here", "by": "Mikael Hammarlind, with AI assistance; Matthew Brown identified the code book", "year": 1891, "note": "Code number = plain number + 100; found by a search of 25,000 numbers on five code words, so weak. targets/macdonald1891_galt/."},
+  {"id": "k-malpilspostcard1917", "label": "Latvian card to Lemburg: a-g, d-e, i-r, l-o change places, 1917", "kind": "rebuilt here", "by": "Andrew Beling, with AI agents", "year": 1917, "note": "From the pencil letters of an unknown reader on the card. targets/malpilspostcard1917/key.tsv."},
+  {"id": "k-tomokiyo-monluc1573-2", "label": "Monluc's Cipher 2, Leipzig 1573 (Tomokiyo, Cryptiana, henryiii)", "kind": "scholar's key", "by": "Satoshi Tomokiyo", "year": 1573, "note": "The alphabet of 23 letters written backwards; the rule, and with it g = r and x = c, by Alex4DB. BnF fr. 4735 f. 209. targets/monluc1573b/key.tsv."},
+  {"id": "k-turennenevers1593", "label": "Turenne–Nevers cipher (BnF fr. 3633, no. 3): signs with homophones and nulls", "kind": "scholar's key", "by": "Satoshi Tomokiyo", "year": 1593, "note": "Rebuilt table on Cryptiana (NeversTurenne.png). Not one of the keys of BnF fr. 3995. The signs used in fr. 3985 f. 89v are in targets/nevers1593_gesvres/key.tsv."},
+  {"id": "k-orsini1439", "label": "Orsini to Cosimo de’ Medici, Meldola 1439: signs with homophones", "kind": "rebuilt here", "by": "Andrew Beling, with AI agents", "year": 1439, "note": "39 signs, three of them without a value; nine values set by hand from the sentence. Not the key of gonzaga1439 or pucci1438. targets/orsini1439/key.tsv."},
+  {"id": "k-standard1891spiney", "label": "To the Spiney: vowels stay, other letters move one on, 1891", "kind": "rebuilt here", "by": "Andrew Beling, with AI agents", "year": 1891, "note": "e, i, o and u have two values each. targets/standard1891spiney/key.tsv."},
   {"id": "k-tomokiyo-acqs1572", "label": "The bishop of Dax at Constantinople, 1571-1574 (Tomokiyo, Cryptiana, henryiii)", "kind": "scholar's key", "by": "Satoshi Tomokiyo", "year": 1572, "note": "Invented signs, several for each letter, with word signs and nulls; rebuilt from the letters of BnF fr. 16142 that have a decipherment (ff. 109-253). Not the key of noailles1558. targets/acqs1572/key.tsv names the 78 signs of two letters, six of them added and one corrected by Alex4DB."},
   {"id": "k-ahsedena1914-120p008", "label": "Pesqueira to Siurob, 6 March 1916: four alphabets starting A, Y, A", "kind": "rebuilt here", "by": "tox5tox5 (with Claude)", "year": 1916, "note": "Numbers 1-26, 27-52, 53-78 and 79-100, each a to z in order; fourth run not used. targets/ahsedena1914/keys/120-p008.tsv."},
   {"id": "k-ahsedena1914-128p188", "label": "Robles Domínguez to Carranza, 29 December 1914: four alphabets starting A, A, K, A", "kind": "rebuilt here", "by": "tox5tox5 (with Claude)", "year": 1914, "note": "Numbers 1-26, 27-52, 53-78 and 79-100, each a to z in order. targets/ahsedena1914/keys/128_2-p188.tsv."},
@@ -22,12 +39,12 @@
   {"id": "k-bolivarsantander1822", "label": "Colombian government cipher, Bolívar and Santander, about 1821-1824: one letter for one letter, a = space", "kind": "contemporary key", "by": "printed by Simón B. O’Leary, Memorias III, p. 538; recovered from ciphertext alone by WAINUT (revenga1822)", "year": 1822, "note": "The printed key has 19 letters and three mistakes; mended from Gual’s letter of 19 Feb 1822 (O’Leary XIX, pp. 191-192) and revenga1822. targets/colombia1824/key.tsv, targets/revenga1822/key.txt."},
   {"id": "k-nantes1900journal", "label": "S., Le Journal: alphabet without W moved 14 places, 1900", "kind": "rebuilt here", "by": "João Costa (joaocpst-code), with a local Qwen model and Antigravity", "year": 1900, "note": "targets/nantes1900journal/key.json."},
   {"id": "k-gabbrielli-5", "label": "Gabbrielli’s key 5: Bindaccio Fibindacci da Ricasoli, 1430 (Florentine style)", "kind": "scholar's key", "by": "Pietro Domenico Gabbrielli", "year": 1431, "found": 1863, "note": "Volume 1 of his keys, 1863-64; DECODE R5691; Yale, Ilardi microfilm 58, doi:10.60600/YU/XKVOWE. His keys 6 and 7 (Fieschi; DECODE R5692, R5693) are the same table. targets/fibindacci1431/key.tsv."},
-  {"id": "k-moreing1891-meserve", "label": "Moreing and Neal, The New General and Mining Telegraph Code, 1891, with four private words of a mining company in Korea", "kind": "contemporary key", "by": "C. Algernon Moreing and Thomas Neal; private words from papers of 1900, found by Mikael Hammarlind", "year": 1891, "note": "archive.org newgeneralmining00morerich. targets/meserve1900/key.tsv."},
+  {"id": "k-moreing1891-meserve", "label": "Moreing and Neal, The New General and Mining Telegraph Code, 1891, with private words of a mining company in Korea", "kind": "contemporary key", "by": "C. Algernon Moreing and Thomas Neal; private words from papers of 1900, found by Mikael Hammarlind", "year": 1891, "note": "archive.org newgeneralmining00morerich. targets/meserve1900/key.tsv."},
   {"id": "k-angloamerican1891-allen", "label": "The Anglo-American Telegraphic Code, 1891, with the private words of Horace N. Allen, 1896", "kind": "contemporary key", "by": "Horace N. Allen (private words, letter of 9 May 1896); found by Mikael Hammarlind", "year": 1891, "note": "archive.org angloamericante00yorkgoog. targets/allen1896/key.tsv and allen_list_1896-05-09.txt."},
   {"id": "k-abc4-1881", "label": "The A B C Universal Commercial Electric Telegraphic Code, 4th edition, 1881", "kind": "contemporary key", "by": "William Clauson-Thue", "year": 1881, "note": "archive.org abcuniversalco00clau. targets/bostwick1897/key.tsv."},
   {"id": "k-fetunis1897", "label": "F.; E., La Dépêche tunisienne: reversed alphabet without W, 1897", "kind": "rebuilt here", "by": "João Costa (joaocpst-code), with Antigravity; the alphabet first in this project’s review of 13 December 2026", "year": 1897, "note": "targets/fetunis1897/key.json."},
   {"id": "k-lanterne1902affine", "label": "4.13.23., Le Supplément: every third letter of the alphabet, from D, 1902", "kind": "rebuilt here", "by": "João Costa (joaocpst-code), with Antigravity", "year": 1902, "note": "targets/lanterne1902affine/key.json."},
-  {"id": "k-tomokiyo-monluc1573", "label": "Monluc's Cipher 1, Poland 1573 (Tomokiyo, Cryptiana, henryiii)", "kind": "scholar's key", "by": "Satoshi Tomokiyo", "year": 1573, "note": "Signs for letters, Latin words as nulls, false names for common words. BnF fr. 4735 ff. 84, 87, 132, 136, 138. targets/monluc1573/key_A.tsv and key_B.tsv, with six false names added or corrected and five nulls added by Alex4DB. Not the key of lanssac."},
+  {"id": "k-tomokiyo-monluc1573", "label": "Monluc's Cipher 1, Poland 1573 (Tomokiyo, Cryptiana, henryiii)", "kind": "scholar's key", "by": "Satoshi Tomokiyo", "year": 1573, "note": "Signs for letters, Latin words as nulls, false names for common words. BnF fr. 4735 ff. 84, 87, 132, 136, 138. targets/monluc1573/key_A.tsv, key_B.tsv and key_C.tsv, with fourteen false names added or corrected and seven nulls added by Alex4DB. Not the key of lanssac."},
   {"id": "k-pezuela1818", "label": "Pezuela to Casa Flores, Lima 1818: one letter for one letter", "kind": "rebuilt here", "by": "Andrew Beling, with AI agents", "year": 1818, "note": "24 cipher letters; z = n and ñ = z. targets/pezuela1818/key.tsv."},
   {"id": "k-psrguide1911", "label": "Official Russian railway guide, rules for passengers, about winter 1911–12: line and letter, page = day", "kind": "rebuilt here", "by": "astronomer-alkor, with Claude", "year": 1912, "note": "Page 26 complete for letter 14/К; pages 15 and 20 in part. Found in issue 15, winter 1901-02. targets/psrriga1912/key.tsv. Not the poem of psrodessa1912."},
   {"id": "k-tomokiyo-fr3053b", "label": "Strozzi's cipher, Rome 1556 (Tomokiyo's second table of BnF fr. 3053, Cryptiana, francis)", "kind": "scholar's key", "by": "Satoshi Tomokiyo", "year": 1556, "note": "Signs for letters, five nulls, signs for cardinal de Lorraine and pape. Also in BnF fr. 3126 no. 18. Completed by Alex4DB: targets/r4248/key.tsv. Not Mascon's cipher."},
@@ -88,7 +105,7 @@
   {"id": "k-famars1701", "label": "States General and the resident in Lisbon, 1701: shifting alphabet and two word lists", "kind": "rebuilt here", "by": "Feng-Yi (Hamilton) Wang (agp1p7)", "year": 1701, "note": "Each multiple of five sets the shift; 61 numbers with a stroke and 12 with a double mark are words. targets/famars1701/key.tsv."},
   {"id": "k-fr20506f146", "label": "Letters in Scots, 12 and 20 April (fr. 20506 f. 146, fr. 2988 f. 1)", "kind": "scholar's key", "by": "Torbjörn Andersson (2017) and Satoshi Tomokiyo; rebuilt independently by Brice Dudout (with Claude agents)", "year": 1584, "note": "The year is a hypothesis. targets/fr20506f146/key.tsv."},
   {"id": "k-francia32july1591", "label": "Filippo Sega, Paris, July 1591: numbers for letters, three for each vowel", "kind": "rebuilt here", "by": "Kosuke Hatai (with Gemini), after Ben Hammersley", "year": 1591, "note": "43 entries; not Meister 65, the key of sega1590. targets/francia32july1591/key.tsv."},
-  {"id": "k-gronsveld1747", "label": "Count Gronsveld, Berlin 1747: three series of numbers", "kind": "rebuilt here", "by": "Andrew Beling (with AI agents)", "year": 1747, "note": "464 values. Not the key of 1754. targets/gronsveld1747/key.tsv."},
+  {"id": "k-gronsveld1747", "label": "Count Gronsveld, Berlin 1747: three series of numbers", "kind": "rebuilt here", "by": "Andrew Beling (with AI agents)", "year": 1747, "note": "464 values from 1747; 144 more or corrected from 1748 in new_values_1748.tsv. Not the key of 1754. targets/gronsveld1747/key.tsv."},
   {"id": "k-jalisco1916senas", "label": "Signals for a patrol, Jalisco, 1916 or 1917: numbers with paired tens", "kind": "rebuilt here", "by": "tox5tox5 (with Claude)", "year": 1916, "note": "27 numbers for 14 letters; 17 stand once. Not Clave 43. targets/jalisco1916senas/key.tsv."},
   {"id": "k-kristianstad1887", "label": "Kristianstadsbladet, 1887–93: signatures backwards", "kind": "rebuilt here", "by": "Jacob Houtrouw (with Claude Opus 5.6)", "year": 1887, "note": "targets/kristianstad1887/key.tsv."},
   {"id": "k-klan1923", "label": "Ku Klux Klan, 1923: five alphabets, a new one after every five letters", "kind": "rebuilt here", "by": "Jacob Houtrouw (with Claude Opus 5.6); system by C. A. Deavours, 1989", "year": 1923, "note": "108 values, from two telegrams. Deavours’s article was not seen. targets/klan1923/key.tsv."},
@@ -1234,7 +1251,7 @@
    "kind": "rebuilt here",
    "by": "Brice Dudout (with Claude Opus 5.6 agents)",
    "year": 1879,
-   "note": "Tens 2-4 a to j, 1/5/7 k to r, 6/8/9 s to z. targets/enriquez1879/key.tsv."
+   "note": "Tens 2-4 a to j, 1/5/7 k to r, 6/8/9 s to z. 60, 80 and 90 very probably question marks (Andrew Beling). targets/enriquez1879/key.tsv."
   },
   {
    "id": "k-diezgutierrez1878",
@@ -4748,7 +4765,7 @@
    "kind": "rebuilt here",
    "by": "cyphersolver",
    "year": 1420,
-   "note": "Italian substitution with a few homophones and code signs, recovered from the letter's own ciphertext; before 1439, year a placeholder."
+   "note": "Italian substitution with a few homophones and code signs, recovered from the letter's own ciphertext; before 1439, year a placeholder. Three values new or changed on 2 January 2027 (PR #6173), from the same letter: small r = b, bar with a dot = e, cross = i."
   },
   {
    "id": "k-borghesi1456",
@@ -4902,7 +4919,7 @@
    "kind": "rebuilt here",
    "by": "Craig Vander Galien with Google Gemini and OpenAI Codex",
    "year": 1862,
-   "note": "Recovered from the ciphertext alone (PR #2326): row and column shifted separately by the first group of each telegram; groups from 300 fixed, several in pairs 200 apart. Fixed before a test on T23, T28 and T31. targets/sicilies1862/key.json."
+   "note": "Recovered from the ciphertext alone (PR #2326): row and column shifted separately by the first group of each telegram; groups from 300 fixed, several in pairs 200 apart. Fixed before a test on T23, T28 and T31; four single letters in the last column moved up one row on 2 January 2027 (PR #6147). targets/sicilies1862/key.json."
   },
   {
    "id": "k-r8497",
@@ -8394,7 +8411,7 @@
    "kind": "archive key",
    "by": "the Fagel chancery; matched by Jacob Houtrouw (with Claude Opus 5.6)",
    "year": 1678,
-   "note": "Nationaal Archief, The Hague, 1.10.29 inv. 1208, 35 scans: letters 2–99, common words from about 100 to 236, an alphabetical word list from 237 with prefixes a, b, c, d and f, places and English names. Only the numbers used in the three letters are in targets/beuningen1678 (key.tsv, april1678/key_additions.tsv). The same book reads two texts that have no page: a resolution to Jacob Hop of 11 April 1689 (targets/hop1689, 1,148 of 1,180 cipher words, known in clear since 1689) and three letters of Coenraad van Heemskerck of 1681 (targets/heemskerck1681: 58 of 72, 97 of 99 and 93 of 97 words, deciphered at the time)."
+   "note": "Nationaal Archief, The Hague, 1.10.29 inv. 1208, 35 scans: letters 2–99, common words from about 100 to 236, an alphabetical word list from 237 with prefixes a, b, c, d and f, places and English names. In use by 20 July 1677. Only the numbers used in the three letters and in a resolution are in targets/beuningen1678 (key.tsv, april1678/key_additions.tsv, july1677/key_additions.tsv). The same book reads two texts that have no page: a resolution to Jacob Hop of 11 April 1689 (targets/hop1689, 1,148 of 1,180 cipher words, known in clear since 1689) and three letters of Coenraad van Heemskerck of 1681 (targets/heemskerck1681: 58 of 72, 97 of 99 and 93 of 97 words, deciphered at the time)."
   },
   {"id": "k-fruin-dewitt1653", "label": "Johan de Witt’s number table of 1653, 1–66 in alphabetical order, as printed by Fruin (key.tsv)", "kind": "scholar's key", "by": "Robert Fruin, Brieven van Johan de Witt I (1906), p. 72, as quoted by warrofua", "year": 1653, "note": "The page of 1906 was not seen. The same table as k-chu-beuningen1653, rebuilt from interlinear words: 51 numbers agree, none differs. targets/beverningk1653/key.tsv."},
   {
@@ -9601,7 +9618,7 @@
    "kind": "rebuilt here",
    "by": "Craig Vander Galien (with AI tools)",
    "year": 1697,
-   "note": "Several numbers per letter, nulls and unexplained whole-word codes. A Portuguese letter model gave the first table on the dispatch of 7 October 1697; later dispatches extended it in stages (the 1698 tables, local June and July tables, reviewed table with 38 as m); the 1706 slip uses the June 1698 table. Versions in targets/foyos1697/keys/. Not the Brochado, Sousa Pacheco or Infante tables of the same correspondence."
+   "note": "Several numbers per letter, nulls and unexplained whole-word codes. A Portuguese letter model gave the first table on the dispatch of 7 October 1697; later dispatches extended it in stages (the 1698 tables, local June and July tables, reviewed table with 38 as m); two letters of April and August 1698 and the 1706 slip use the June 1698 table. Versions in targets/foyos1697/keys/. Not the Brochado, Sousa Pacheco or Infante tables of the same correspondence."
   },
   {
    "id": "k-brochado1701a",
@@ -11253,6 +11270,24 @@
   }
  ],
  "links": [
+  {"key": "k-alvarotti1547", "target": "nucci1549", "how": "explained", "note": "ff. 626-627 of the same volume, by another writer in another key (targets/alvarotti1547); one sentence on this page."},
+  {"key": "k-benessa1530", "target": "benessa1530", "how": "rebuilt from", "note": "1,624 of about 1,829 cipher words in five letters."},
+  {"key": "k-brienne1700", "target": "brienne1700", "how": "rebuilt from", "note": "87 of 90 cipher words."},
+  {"key": "k-tomokiyo-esneval1586", "target": "esneval1586", "how": "adapted", "note": "2,837 of 3,050 cipher words in four letters; signs added by Alex4DB."},
+  {"key": "k-filipinas1897army", "target": "filipinas1897", "how": "rebuilt from", "note": "76 telegrams, 1,362 of 1,485 cipher words."},
+  {"key": "k-filipinas1897disk", "target": "filipinas1897", "how": "rebuilt from", "note": "19 telegrams, 358 of 417 cipher words."},
+  {"key": "k-nuevaecija1888", "target": "filipinas1897", "how": "rebuilt from", "note": "Two telegrams, 24 of 60 cipher words."},
+  {"key": "k-filipinas1897clave17", "target": "filipinas1897", "how": "rebuilt from", "note": "One telegram, 27 of 27 cipher words."},
+  {"key": "k-karolyi1705", "target": "karolyi1705", "how": "read unchanged", "note": "26 of 26 cipher words."},
+  {"key": "k-katfia1908-flamingo", "target": "sudan1914", "how": "explained", "note": "Telegram 1054 of 26 September 1908 (targets/katfia1908), 43 of 49 cipher words; told in one paragraph on this page."},
+  {"key": "k-kiautschaupostcard1899", "target": "kiautschaupostcard1899", "how": "rebuilt from", "note": "24 of 33 cipher words."},
+  {"key": "k-abc4-1881", "target": "limantour1893_caslob", "how": "adapted", "note": "Five cables, 55 of 65 code words; each word moved by a number that a Christian name gives (Edwin -200, Charles +50, Henry -100, Alfred +90)."},
+  {"key": "k-slater1888-macdonald-galt100", "target": "macdonald1891_galt", "how": "rebuilt from", "note": "4 of 5 cipher words; one cable only"},
+  {"key": "k-malpilspostcard1917", "target": "malpilspostcard1917", "how": "rebuilt from", "note": "14 of 19 cipher words."},
+  {"key": "k-tomokiyo-monluc1573-2", "target": "monluc1573", "how": "read unchanged", "note": "The letter of July 1573 (targets/monluc1573b): 197 of 199 cipher words."},
+  {"key": "k-turennenevers1593", "target": "nevers1593_gesvres", "how": "partial", "note": "40 of 86 signs; some signs of the letter are not in the table."},
+  {"key": "k-orsini1439", "target": "orsini1439", "how": "rebuilt from", "note": "23 of 30 cipher words."},
+  {"key": "k-standard1891spiney", "target": "standard1891spiney", "how": "rebuilt from", "note": "45 of 54 cipher words."},
   {"key": "k-tomokiyo-acqs1572", "target": "acqs1572", "how": "adapted", "note": "379 of 400 cipher words; six signs added, one corrected."},
   {"key": "k-ahsedena1914-120p008", "target": "ahsedena1914", "how": "rebuilt from", "note": "Pesqueira to Siurob, 6 March 1916: key recovered from the ciphertext alone; 23 of 26 cipher words."},
   {"key": "k-ahsedena1914-128p188", "target": "ahsedena1914", "how": "rebuilt from", "note": "Robles Domínguez to Carranza, 29 December 1914: key recovered from the ciphertext alone; 24 of 24 cipher words."},
@@ -11275,13 +11310,13 @@
   {"key": "k-bolivarsantander1822", "target": "colombia1824", "how": "adapted", "note": "Two letters, 41 of 79 cipher words."},
   {"key": "k-nantes1900journal", "target": "elbiar31journal1900", "how": "rebuilt from", "note": "S., 20 October 1900; 16 of 16 words."},
   {"key": "k-gabbrielli-5", "target": "fibindacci1431", "how": "read unchanged", "note": "759 of 794 words in three letters."},
-  {"key": "k-moreing1891-meserve", "target": "koreatelegrams1892", "how": "read unchanged", "note": "64 of 67 code words in three telegrams of Meserve, 1900."},
+  {"key": "k-moreing1891-meserve", "target": "koreatelegrams1892", "how": "read unchanged", "note": "161 of 166 code words in nine telegrams of Meserve and Barstow, 1900 and 1901."},
   {"key": "k-angloamerican1891-allen", "target": "koreatelegrams1892", "how": "read unchanged", "note": "14 of 15 code words in two telegrams, 1896."},
   {"key": "k-abc4-1881", "target": "koreatelegrams1892", "how": "read unchanged", "note": "4 of 4 code words, 13 October 1897."},
-  {"key": "k-redcipher1876", "target": "koreatelegrams1892", "how": "read unchanged", "note": "3 of 3 code words, 11 May 1892; the telegram sends the words of the book, not its numbers."},
+  {"key": "k-redcipher1876", "target": "koreatelegrams1892", "how": "read unchanged", "note": "7 of 8 code words in two telegrams, 1 April and 11 May 1892; they send the words of the book, not its numbers."},
   {"key": "k-fetunis1897", "target": "lanterne1895", "how": "rebuilt from", "note": "F.; E., 16 September 1897; 11 of 11 words."},
   {"key": "k-lanterne1902affine", "target": "lanterne1895", "how": "rebuilt from", "note": "4.13.23., 27 December 1902; 17 of 20 words."},
-  {"key": "k-tomokiyo-monluc1573", "target": "monluc1573", "how": "adapted", "note": "232 of 246 cipher words in two letters; jargon words added or corrected by Alex4DB."},
+  {"key": "k-tomokiyo-monluc1573", "target": "monluc1573", "how": "adapted", "note": "1,866 of 2,203 cipher words in four letters; jargon words added or corrected by Alex4DB."},
   {"key": "k-pezuela1818", "target": "pezuela1818", "how": "rebuilt from", "note": "139 of 206 cipher words; the plain text was printed in 1910."},
   {"key": "k-psrguide1911", "target": "psrriga1912", "how": "rebuilt from", "note": "Letter 14/К, 17 of 18 words; two more letters decoded, not read."},
   {"key": "k-tomokiyo-fr3053b", "target": "r4248", "how": "adapted", "note": "714 signs, 143 of 147 cipher words; the text was already deciphered on f. 86."},
@@ -11338,7 +11373,7 @@
   {"target": "famars1701", "key": "k-famars1701", "how": "rebuilt from", "note": "From the clear entry in the secret register (inv. 4610 scan 219); 146 of 146 words."},
   {"key": "k-fr20506f146", "target": "fr20506f146", "how": "rebuilt from", "note": "One page; 223 of 277 words sure."},
   {"target": "francia32july1591", "key": "k-francia32july1591", "how": "rebuilt from", "note": "From the two papers alone; 240 of 270 words."},
-  {"key": "k-gronsveld1747", "target": "gronsveld1747", "how": "rebuilt from", "note": "Six dispatches with their clear copies; 1,708 of 1,760 words."},
+  {"key": "k-gronsveld1747", "target": "gronsveld1747", "how": "rebuilt from", "note": "Six dispatches of 1747 with their clear copies, 1,708 of 1,760 words; unchanged on the letters of 1748, 2,007 of 2,311 words."},
   {"key": "k-jalisco1916senas", "target": "jalisco1916senas", "how": "rebuilt from", "note": "From the clear words around the cipher; 7 of 7 cipher words."},
   {"key": "k-kristianstad1887", "target": "karlshamn1881", "how": "rebuilt from", "note": "13 of 13 words."},
   {"key": "k-klan1923", "target": "klan1923", "how": "rebuilt from", "note": "53 of 66 words."},
@@ -11653,7 +11688,7 @@
   {"key": "k-gordon1725", "target": "gordon1725", "how": "rebuilt from", "note": "The texts read with it."},
   {"key": "k-haloaftenposten1913", "target": "haloaftenposten1913", "how": "rebuilt from", "note": "Halo!, 25 July to 10 August 1913; 89 of 95 words."},
   {"key": "k-ibarra1922", "target": "ibarra1922", "how": "rebuilt from", "note": "4 of 6 cipher words."},
-  {"key": "k-inydanarodni1907", "target": "inydanarodni1907", "how": "rebuilt from", "note": "Inyda Schhr (Josef Tichý), 1 June to 27 July 1907; 95 of 105 words."},
+  {"key": "k-inydanarodni1907", "target": "inydanarodni1907", "how": "rebuilt from", "note": "Inyda Schhr (Josef Tichý), 7 May to 28 July 1907; 159 of 179 words."},
   {"key": "k-jr99echo1901", "target": "llm10echo1901", "how": "rebuilt from", "note": "J. R. 99., 11 November 1901; 5 of 5 words."},
   {"key": "k-katyiwien1892", "target": "inydanarodni1907", "how": "rebuilt from", "note": "Katyi, 4 March 1892; 5 of 5 words."},
   {"key": "k-llm10echo1901", "target": "llm10echo1901", "how": "rebuilt from", "note": "L. L. M. 10., 31 May, 27 September and 27 October 1901; 66 of 69 words."},
@@ -12519,7 +12554,7 @@
    "key": "k-enriquez1879",
    "target": "enriquez1879",
    "how": "rebuilt from",
-   "note": "Key recovered from the ciphertext alone; 8 of 10 words on the held-out telegram; 333 of 340 letters in four telegrams with clear copies."
+   "note": "Key recovered from the ciphertext alone; 8 of 10 words on the held-out telegram; 333 of 340 letters in four telegrams with clear copies. In use from 9 January 1879 (exp. 12146: 135 of 147 words)."
   },
   {
    "key": "k-dioikitikon1925",
@@ -13101,7 +13136,7 @@
    "key": "k-sicilies1862-code2",
    "target": "sicilies1862",
    "how": "rebuilt from",
-   "note": "246 of 317 cipher words of thirteen telegrams"
+   "note": "249 of 317 cipher words of thirteen telegrams"
   },
   {
    "key": "k-dorotheum1903",
@@ -14406,8 +14441,8 @@
   {
    "key": "k-sessa",
    "target": "sessa1523",
-   "how": "read unchanged",
-   "note": "pass-15 key"
+   "how": "adapted",
+   "note": "key KS4, with values from R9787, R9836 and R9841: R9660, 1,702 of 1,990 cipher words (Mikael Hammarlind)"
   },
   {
    "key": "k-lope1523",
@@ -17258,7 +17293,7 @@
    "key": "k-citters1678",
    "target": "beuningen1678",
    "how": "read unchanged",
-   "note": "165 of 173 cipher words in three letters (81 of 83 in February, 84 of 90 in April); the match rests on three other letters of the same weeks as the first, with a clerk’s words over the numbers."
+   "note": "165 of 173 cipher words in three letters (81 of 83 in February, 84 of 90 in April); the match rests on three other letters of the same weeks as the first, with a clerk’s words over the numbers. Also 116 of the 119 words of a resolution of 20 July 1677, known in clear."
   },
   {"key": "k-fruin-dewitt1653", "target": "beverningk1653", "how": "read unchanged", "note": "16 of 19 cipher words; the other three have one misprinted number each"},
   {
@@ -19346,6 +19381,22 @@
   }
  ],
  "source_links": [
+  {"source": "s-cyphersolver", "key": "k-alvarotti1547"},
+  {"source": "s-cyphersolver", "key": "k-benessa1530"},
+  {"source": "s-cyphersolver", "key": "k-brienne1700"},
+  {"source": "s-tomokiyo", "key": "k-tomokiyo-esneval1586"},
+  {"source": "s-cyphersolver", "key": "k-filipinas1897army"},
+  {"source": "s-cyphersolver", "key": "k-filipinas1897disk"},
+  {"source": "s-cyphersolver", "key": "k-nuevaecija1888"},
+  {"source": "s-cyphersolver", "key": "k-filipinas1897clave17"},
+  {"source": "s-cyphersolver", "key": "k-katfia1908-flamingo"},
+  {"source": "s-cyphersolver", "key": "k-kiautschaupostcard1899"},
+  {"source": "s-cyphersolver", "key": "k-slater1888-macdonald-galt100"},
+  {"source": "s-cyphersolver", "key": "k-malpilspostcard1917"},
+  {"source": "s-tomokiyo", "key": "k-tomokiyo-monluc1573-2"},
+  {"source": "s-tomokiyo", "key": "k-turennenevers1593"},
+  {"source": "s-cyphersolver", "key": "k-orsini1439"},
+  {"source": "s-cyphersolver", "key": "k-standard1891spiney"},
   {"source": "s-tomokiyo", "key": "k-tomokiyo-acqs1572"},
   {"source": "s-cyphersolver", "key": "k-ahsedena1914-120p008"},
   {"source": "s-cyphersolver", "key": "k-ahsedena1914-128p188"},
