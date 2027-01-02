@@ -1,0 +1,5 @@
+# In modern English
+
+The letter is in English. In today's words:
+
+Although this Government [of the United States] gave its assurance that it would be stopped, numbers of British seamen who are [prisoners] of war are being enticed into the American service. When they are asked for in exchange they are not handed over, and the fact is denied. This must be remedied. I therefore ask you not to let any Americans go back to the States on parole. That will soon bring this Government and its citizens to reason, for I shall see that the reason is made public. Besides, three out of four of those you release on parole go straight back into the service. I have made the same request to the Commissioners for Prisoners in London, and to Admiral Warren, to be passed on to all the agents in the ports under his command. This Government has sent huge quantities of goods to the Indians this year, to win over those who are friendly to His Majesty. Please answer my letter, of which the above is a duplicate.
