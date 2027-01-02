@@ -13,7 +13,7 @@ Charles has heard from Germany that the Emperor Maximilian is very ill. If news 
 
 ## The cipher
 
-Most of the letter is in clear, with 19 passages in cipher: 832 cipher signs. Signs stand for letters, with several signs for the common ones (a, e, i, o, s, d, r). A stroke over a sign adds n. Groups of three letters stand for words: *mox* que, *sin* de, *sex* el, *xaz* Alemaña, *sic* emperador, *mod* papa. Some groups also serve as syllables. The first letter of a group follows the alphabet of the words.
+Most of the letter is in clear, with 19 passages in cipher: 832 cipher signs. Signs stand for letters, with several signs for the common ones (a, e, i, s, d, r). A stroke over a sign adds n. Groups of three letters stand for words: *mox* que, *sin* de, *sex* el, *xaz* Alemaña, *sic* emperador, *mod* papa. Some groups also serve as syllables. The first letter of a group follows the alphabet of the words.
 
 `key.tsv` has 106 signs and groups; 93 have a value that the clear text of the time supports. 30 of the 832 cipher signs have no value.
 

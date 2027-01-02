@@ -58813,136 +58813,6 @@
    "repository": "morgan"
   },
   {
-   "id": 2077,
-   "counted": true,
-   "year": 1583,
-   "date": "14 Aug - 26 Sep 1583",
-   "title": "Terranova to Paolo Sfondrati, August–September 1583: remaining cipher passages in BYU Vault MSS 771",
-   "correspondents": "Carlo d'Aragona Tagliavia, duke of Terranova → Paolo Sfondrati",
-   "place": "Milan",
-   "language": "Spanish",
-   "region": "Spain",
-   "period": "1560-1589",
-   "shelfmark": "Brigham Young University, L. Tom Perry Special Collections, Vault MSS 771",
-   "folio_note": "Items 7, 9, 12, 13, 14, 18 and 25, plus item 26 from p. 1 L03 through p. 2",
-   "cls": "C",
-   "status": "Open for a filed reading. The published selection in targets/sfondrati1583 covers items 6, 16 and 21, cipher passages from item 19, and item 26 p. 1 L01–L02. PR #1017 reports key-assisted applications on items 9, 12 and 14. Item 25 passed a frozen blind key test on its two p. 2 cipher blocks (lexical coverage 0.829, best shuffled control 0.515).",
-   "why": "A pope's family papers in cipher, unstudied as far as found.",
-   "importance": 4,
-   "solvability": 4,
-   "difficulty": 3,
-   "score_note": "Scored from the archive description during the Nov 2026 US blocked-sources sweep (research/sweep_2026-11_us_blocked/); not viewed",
-   "verify": "Open the BYU record in Chrome; see whether images are online.",
-   "links": [
-    {
-     "label": "ArchiveGrid record",
-     "href": "https://researchworks.oclc.org/archivegrid/collection/data/122536438"
-    },
-    {
-     "label": "BYU Sfondrati collection",
-     "href": "https://lib.byu.edu/collections/sfondrati-family-papers/"
-    },
-    {
-     "label": "Item 6, 14 Aug 1583 (most in cipher)",
-     "href": "https://cdm15999.contentdm.oclc.org/digital/collection/SCMisc/id/50211"
-    },
-    {
-     "label": "Item 6 page 1 (IIIF)",
-     "href": "https://cdm15999.contentdm.oclc.org/digital/iiif/SCMisc/50207/full/1200,/0/default.jpg"
-    },
-    {
-     "label": "BYU CONTENTdm search: Sfondrati",
-     "href": "https://cdm15999.contentdm.oclc.org/digital/collection/SCMisc/search/searchterm/Vault%20MSS%20771"
-    },
-    {
-     "label": "Frozen Item 25 test result",
-     "href": "https://github.com/dbourdeau/cyphersolver/issues/1023#issuecomment-7241295424"
-    },
-    {
-     "label": "Source PR and follow-up report",
-     "href": "https://github.com/dbourdeau/cyphersolver/pull/1017"
-    }
-   ],
-   "seen": "image",
-   "source": "ArchiveGrid sweep",
-   "prior_art": "open as far as checked (3 Nov 2026: known.py on names and shelfmark; archive description says nothing of a decipherment; no edition compared)",
-   "needs_archive_scan": "no",
-   "access_note": "Images open on cdm15999.contentdm.oclc.org (IIIF, no login)",
-   "decode_ids": [],
-   "ark": "",
-   "scored": "vetted",
-   "vetting": {
-    "date": "2026-11-03",
-    "by": "claude leads review batch r02 (audit of b02)",
-    "seen": {
-     "kind": "scan",
-     "where": "BYU CONTENTdm SCMisc, the 12 compound objects listed in \"items\" (46 pages), all downloaded at 900 px and viewed on contact sheets; item 6 p. 1 (page 50207) read at full size",
-     "extent": "about 30 pages with cipher; item 6 alone is 2.5 pages of solid cipher (22 lines on p. 1)",
-     "cipher": "Spanish chancery cipher: numbers, letter signs with dots and strokes, two-letter groups and three-letter code words (hom, sim, cem, vil, hol, gal, roe). Letters open \"Muy Illustre Señor\" and are dated \"De Milan\"; addressed to the ambassador with the duke of Savoy. No marginal or interlinear decipherment on any page seen."
-    },
-    "searches": [
-     {
-      "query": "BYU Vault MSS 771 Sfondrati letters 1583 code Aragona Tagliavia",
-      "result": "No page for MSS 771 found; only unrelated BL Add MS 28418 (Paolo Sfondrati, ambassador at Turin, deciphered copies 1580-85, a different person's correspondence to Philip II)."
-     },
-     {
-      "query": "Carlo d'Aragona Tagliavia Paolo Sfondrati lettere 1583 cifra decifrate",
-      "result": "Biographies of Carlo d'Aragona and an Italian study chapter on baron Paolo Sfondrati between Milan, Turin and Madrid; nothing on cipher letters to Sfondrati or a decipherment."
-     },
-     {
-      "query": "Sfondrati family papers BYU digital collection letters cipher deciphered",
-      "result": "BYU collection description (legal documents, land records, 1494-1900), no cipher mention; DECRYPT/HistoCrypt hits are other papal ciphers (1721 etc.), none touch these letters."
-     },
-     {
-      "query": "Carlo d'Aragona Tagliavia governatore Milano 1583 lettere cifrate Sfondrati Simancas decifrado",
-      "result": "Only governorship dates (Milan 1583-84), a Morgan Library 1591 letter and a BL Milan file; no cipher edition or decipherment."
-     },
-     {
-      "query": "BYU Vault MSS 771 letters 1583 Carlo d'Aragona Paolo Sfondrati Gregory XIV partially or entirely in code",
-      "result": "No record for MSS 771 surfaced; other Sfondrati letters only; no decipherment."
-     },
-     {
-      "query": "WebSearch: Sfondrati family letters 1583 Carlo d'Aragona Tagliavia Paolo Sfondrati cipher \"Vault MSS 771\" OR \"Brigham Young\" deciphered",
-      "result": "Nothing on the BYU letters: hits were Mary Stuart, Ferdinand of Aragon (CNI 2018), Valle de la Cerda and other unrelated decipherments."
-     },
-     {
-      "query": "WebSearch: duque de Terranova gobernador de Milán 1583 cartas cifradas Paolo Sfondrato embajador Saboya Turín cifra descifrado",
-      "result": "Scalisi, \"La correspondencia del duque de Terranova\" (Libros de la Corte, 2023: his government 1580-86, Escorial papers) and a 1583 instruction by Scipio di Castro; no decipherment of letters to Sfondrati. The Scalisi PDF sits behind an Anubis bot check on revistas.uam.es and was not opened."
-     },
-     {
-      "query": "WebSearch: \"Paolo Sfondrati correspondence\" BYU \"Vault MSS 518\" Carlo d'Aragona Tagliavia letter 1583 October code",
-      "result": "Only the SNAC stub for BYU \"Paolo Sfondrati correspondence\" and a CCFr record of a copy of Sfondrato to Philip II, 13 Dec 1582; no study, transcription or decipherment of the 5 Oct 1583 letter."
-     },
-     {
-      "query": "WebSearch: \"Add MS 28418\" Sfondrato embajador Saboya Felipe II cartas descifradas 1583 Terranova cifra",
-      "result": "BL Add MS 28418: \"copies and decipherings of letters from Paolo Sfondrato, Count of Riviera, Spanish ambassador at Turin, to Philip II and Juan de Idiaquez\", 1580-85. That is Sfondrati's own outgoing mail in the royal cipher, not Terranova's letters to him; a place to look for the same cipher, no reading of this letter."
-     },
-     {
-      "query": "DECODE RecordsList search (curl, cmd=search): Sfondrati; Terranova; Tagliavia; Brigham",
-      "result": "Sfondrati 0, Tagliavia 0, Brigham 0. Terranova 1: R9318, a key headed \"Duca di Terranova\" in Munich, BayHStA Kurbayern Äußeres Archiv 4591 f. 95 (no ciphertext, not these letters)."
-     },
-     {
-      "query": "cryptiana.web.fc2.com: spanish2, spanish2A-C, spanish3, savoy, savoy2, italian .htm fetched and grepped for Terranova / Sfondrat",
-      "result": "No occurrence of either name on any of the eight pages."
-     }
-    ],
-    "prior_art": {
-     "decode": "known.py (harvested DECODE dump) on 'Sfondrati', 'Aragona Tagliavia' returned only this lead's own row and the sweep README; no DECODE record.",
-     "tomokiyo": "Web search for Aragona Tagliavia / Sfondrati with cipher found no Cryptiana page for these letters.",
-     "lasry": "Searches (Lasry, DECRYPT, GL.htm terms with Sfondrati) found no Lasry decipherment of these letters; the DECRYPT hits concern other papal ciphers.",
-     "edition": "No edition or calendar of the BYU 1583 letters found by web or Internet Archive full-text search. Not opened: BYU's finding aid for Vault MSS 771 and ArchiveGrid (both 403); it is a finding aid, and nothing suggests an edition of Tagliavia's letters to the Sfondrati covers them.",
-     "literature": "Searched Cryptologia/HistoCrypt phrasing with the two names: nothing; the 1583 Milan-Turin Sfondrati correspondence in print is Spanish-ambassador material, not this set."
-    },
-    "key_check": "No key found for this set in BYU description, DECODE dump or print; contemporary Milan/Spanish nomenclators in the repo were not tried on images since none was reached.",
-    "duplicates": "known.py on shelfmark, 'Sfondrati', 'Aragona Tagliavia', Gregory XIV: only this lead; no catalogue entry or target on the same letters.",
-    "verdict": "open",
-    "note": "Corrected 11 Nov 2026 (cloud sweep us_uk_leftovers): images are online and were viewed; fields corrected. The earlier block called BL Add MS 28418 \"a different person's correspondence\": it is the same Paolo Sfondrati (ambassador at Turin), his letters to Philip II with decipherings, so it is a source for the cipher. DECODE R9318 is a \"Duca di Terranova\" key (Munich). Searches and prior_art as in this sweep's MSS 518 row."
-   },
-   "repository": "byu",
-   "outcome": "attempted, open: read in part (targets/sfondrati1583). Items 12, 13, 14, 18, 25 and 26 filed 30 Dec 2026 (Craig Vander Galien, issue #5493, 1,234 of 1,519 words). Field open: items 7, 9 and 15 of MSS 771; the open code words.",
-   "open": "File the transcriptions and readings for items 9, 12 and 14. File the Item 25 test artifacts and prepare a reading. Transcribe and read items 7, 13 and 18 and the remaining cipher in item 26."
-  },
-  {
    "id": 2078,
    "counted": true,
    "year": 1780,
@@ -69398,87 +69268,6 @@
    "repository": "aspa"
   },
   {
-   "id": 2399,
-   "counted": true,
-   "year": 1450,
-   "date": "15th century (DECODE gives the placeholder 1450)",
-   "title": "Sforza chancery letters in cipher, ASMi Carteggio Sforzesco cart. 1597, sign family A (5 records)",
-   "correspondents": "unknown (Sforza ambassadors and agents → the Duke of Milan, to be identified from addresses)",
-   "place": "unknown",
-   "language": "Italian",
-   "region": "Italy",
-   "period": "15th century",
-   "shelfmark": "Archivio di Stato di Milano, Carteggio Visconteo-Sforzesco, cart. 1597 (Chiavi e cifrari), nos. 125, 126, 127, 128, 129 (DECODE R5425, R5426, R5427, R5428, R5429)",
-   "folio_note": "Sign hand: dense full-page letters in one cursive Greek-looking hand (signs W, a barred divide, x, a lambda, 7), no word division, 12-20 lines each. Whole letters in cipher; R5430 (cart. 130) repeats one 8-sign string four times, a name or title; R5425 and R5426 are the densest. UPDATE 7 Nov 2026: with the sensitive sign detector (targets/sforza1597/signreader.py) the six letters R5425-R5430 (about 13,500 signs, all one alphabet: page similarity 0.80-0.95) give a CTTS Italian score 1.64 times the shuffled signs (no signal with the first reader) and 6.1% of the decryption in 5+ letter words (shuffled 1.9%); key refinement does not help (11.2% to 10.2%). Signal present, not read. R5430 left this entry on 2 Jan 2027 (targets/r5430, deciphered).",
-   "cls": "A",
-   "status": "Split from catalogue 1310 on 6 Nov 2026 (targets/sforza1597/): the 59 cart. 1597 cipher records are not one cipher. Grouped here by sign hand on the full-page DECODE PDFs; the groups are a proxy for keys, not proven keys, and may split further once a key sheet is matched. DECODE: status N/A, no metadata, no decipherment on the leaves.",
-   "why": "A large body of unread 15th-century Milanese diplomatic ciphers filed with the keys that should read them.",
-   "importance": 4,
-   "solvability": 4,
-   "difficulty": 3,
-   "score_note": "Scored from full-page PDFs of every record in the family, viewed 6 Nov 2026 (targets/sforza1597/)",
-   "verify": "Review the readings of R5425 to R5429 that Andrew Aymeloglu sent on 1 January 2027 (PR #6054), made with the key of R5430 (targets/r5430; Prabal Gupta published sign rows and one key for R5425 to R5430 in November 2026). Earlier test: compared with the cart. 1597 key sheets (all 114 viewed at contact-sheet scale: none uses these signs). Sibling pool: catalogue 1311 (cart. 1598 and 1591).",
-   "links": [
-    {
-     "label": "DECODE R5425",
-     "href": "https://de-crypt.org/decrypt-web/RecordsView/5425"
-    },
-    {
-     "label": "DECODE R5426",
-     "href": "https://de-crypt.org/decrypt-web/RecordsView/5426"
-    },
-    {
-     "label": "DECODE R5427",
-     "href": "https://de-crypt.org/decrypt-web/RecordsView/5427"
-    },
-    {
-     "label": "DECODE R5428",
-     "href": "https://de-crypt.org/decrypt-web/RecordsView/5428"
-    }
-   ],
-   "seen": "image",
-   "source": "DECODE Venice/Milan sweep",
-   "prior_art": "open (checked 6 Nov 2026: DECODE N/A, no reading found in web search, Cerioni 1970 edits the keys only; the Milan inventory was not retrievable)",
-   "decode_ids": [
-    5425,
-    5426,
-    5427,
-    5428,
-    5429
-   ],
-   "needs_archive_scan": "no",
-   "access_note": "scans on DECODE (free login)",
-   "ark": "",
-   "access": "online",
-   "vetting_note": "Vetted 6 Nov 2026 on full DECODE PDFs (account cookie): ciphertext seen, all 115 cart. 1597 key sheets viewed, prior art searched; no key matched to this family yet.",
-   "vetting": {
-    "date": "2026-11-06",
-    "by": "claude, split of catalogue 1310 and vetting pass",
-    "seen": {
-     "kind": "scan",
-     "where": "DECODE R5425, R5426, R5427, R5428, R5429, R5430: full-resolution PDFs fetched and viewed 6 Nov 2026 (login cookie)",
-     "extent": "6 records, 6 letters or slips of 1-4 pp.; dense full-page letters in one cursive Greek-looking hand (signs W, a barred divide, x, a lambda, 7), no word division, 12-20 lines each",
-     "cipher": "Sign-cipher text on the leaf; no decipherment written on or with it (the clear-text leaves in the box, R5421, R5423, R5468, are letters, not decipherments)."
-    },
-    "prior_art": {
-     "decode": "DECODE R5380-R5474 (owner Mark Knowles): status N/A, no metadata, no decipherment on the leaves or records; opened 6 Nov 2026 with the account cookie. Not Decrypted or Partially decrypted.",
-     "tomokiyo": "Not found: web searches of 6 Nov 2026 (Sforza cart. 1597, Chiavi e cifrari; Tomokiyo, Sforza, Simonetta) returned only Simonetta's rules, the Tranchedino codex and Cipher Mysteries pages; no reading of these letters.",
-     "lasry": "No Lasry reading of cart. 1597 letters found (web search 6 Nov 2026; his Sforza work is on BnF ital. 1583, repo targets/it1583, a different box).",
-     "edition": "Cerioni, La diplomazia sforzesca nella seconda meta del Quattrocento e i suoi cifrari segreti (1970), edits the keys and uses the 'Chiavi e cifrari' series (scatt. 1591, 1597-1598); no edition or reading of these cipher letters known. Not seen here.",
-     "literature": "Pelling, Cipher Mysteries 28 Jun 2011 ('Milanese enciphered letters: call for help') names scatt. 1597-1598 as a possible home of Sforza cipher letters, unconfirmed, and reports no reading; Meister 1902 cites 'Pot. Est. Cifre' bundles, not these. The Archivio di Stato di Milano inventory (Potenze sovrane e altre voci, VS 2-1) could not be fetched on 6 Nov 2026 (connection reset), so its description of cart. 1597 is unchecked."
-    },
-    "key_check": "All 115 key sheets of the same cartella (DECODE R5301-R5414, R5469-R5471) fetched and viewed as contact sheets (headers and alphabets) on 6 Nov 2026. They are copies of Sforza chancery keys of the 1450s-1480s headed with correspondent names (Cosimo de Medici, Ottone del Carretto, Bartolomeo da Recanati, Matteo di Capua 1461, Prothonotario Trincio, Francesco Tranchedino and others): a letter alphabet with homophones, doubled letters, nulls, a nomenclator list and in places a syllable table, all in geometric bar-and-cross signs. None uses the Greek-looking signs of the R5425-R5430 and cursive-letter families; for the geometric families a shape-by-shape match to a named key has not been made, so none is claimed.",
-    "duplicates": "Split from catalogue 1310 (retired). DECODE R5380-R5474 are in no other entry; known.py not rerun for the split. Sforza ciphers of BnF ital. 1583 (targets/it1583, visconti1446, tranchedini1446) use different alphabets and are separate entries.",
-    "verdict": "open",
-    "key_in_volume": "cart. 1597 nos. 1-114 and 169-171 (DECODE R5301-R5414, R5469-R5471); all viewed, none matched or tested against these letters yet."
-   },
-   "repository": "asmi",
-   "scored": "vetted",
-   "known": "R5430, the sixth letter of the family, is deciphered (targets/r5430, PR #6054, Andrew Aymeloglu, 270 of 298 words). Prabal Gupta published one key for R5425 to R5430 from the ciphertext alone, with sign rows, in November 2026 (github.com/prabal-rje/branicki-1757, folder sforza-1597). By his tests the five letters here are in that key.",
-   "open": "Readings in sentences of R5425 to R5429. Put the key of targets/r5430 on his sign rows first; the letters may also settle its ten name signs.",
-   "as_of": "2027-01-02"
-  },
-  {
    "id": 2400,
    "counted": true,
    "year": 1450,
@@ -69810,13 +69599,13 @@
    "shelfmark": "Archivio di Stato di Milano, Carteggio Visconteo-Sforzesco, cart. 1597 (Chiavi e cifrari), nos. 136, 146, 152, 161, 172, 173, 174 (DECODE R5436, R5446, R5452, R5461, R5472, R5473, R5474)",
    "folio_note": "Sign hand: letters in clear Italian with cipher passages in several sign hands (geometric signs in R5461; letters-and-numerals in R5472-R5474); clear text around the signs gives running cribs, and R5436 carries a clear text marked \"da cifra\". R5436 is a clear leaf headed as a decipherment; R5472-R5474 are multi-page (3-4 pp.), the last two bound as register openings.",
    "cls": "A",
-   "status": "Split from catalogue 1310 on 6 Nov 2026 (targets/sforza1597/): the 59 cart. 1597 cipher records are not one cipher. Grouped here by sign hand on the full-page DECODE PDFs; the groups are a proxy for keys, not proven keys, and may split further once a key sheet is matched. DECODE: status N/A, no metadata, no decipherment on the leaves. 30 Dec 2026: R5451 (no. 151), formerly in this entry, is read in targets/gazo1461 with the key of Antonio Gazo, 13 January 1461 (Albertoni 97, DECODE R2853 P125 right; issue #5439). It does not read R5461 (19 of 150 signs have a value; Mikael Hammarlind with Muse, issues #5439 and #6020). 31 Dec 2026: R5440 (no. 140) is read in targets/antici1458 (issue #5549, Mikael Hammarlind): Bartolomeo Antici da Recanati to Francesco Sforza, [30 August 1458], in print from the chancery's decipherment (Senatore 2004, no. 36). By his tests the key of R5440 reads none of R5422, R5442, R5446, R5452, R5472, R5473 and R5474, and the Gazo key does not read R5461: the family is not one cipher. 31 Dec 2026: R5422 (no. 122) is in targets/brandolini1453: Tiberto Brandolini to Francesco Sforza, 6 February [1453], key of 21 December 1452 (Albertoni 97, DECODE R2853 P58; issue #5622, Mikael Hammarlind). R5442 (no. 142) is in targets/forlivio1459: key of Stefano de Forlivio, May 1459 (R2853 P107; issue #5599, Mikael Hammarlind). By Brice Dudout's tests the Forlivio key gives no agreement on ten other pieces under the existing sign names.",
+   "status": "Split from catalogue 1310 on 6 Nov 2026 (targets/sforza1597/): the 59 cart. 1597 cipher records are not one cipher. Grouped here by sign hand on the full-page DECODE PDFs; the groups are a proxy for keys, not proven keys, and may split further once a key sheet is matched. DECODE: status N/A, no metadata, no decipherment on the leaves. 30 Dec 2026: R5451 (no. 151), formerly in this entry, is read in targets/gazo1461 with the key of Antonio Gazo, 13 January 1461 (Albertoni 97, DECODE R2853 P125 right; issue #5439). It does not read R5461 (19 of 150 signs have a value; Mikael Hammarlind with Muse, issues #5439 and #6020). 31 Dec 2026: R5440 (no. 140) is read in targets/antici1458 (issue #5549, Mikael Hammarlind): Bartolomeo Antici da Recanati to Francesco Sforza, [30 August 1458], in print from the chancery's decipherment (Senatore 2004, no. 36). By his tests the key of R5440 reads none of R5422, R5442, R5446, R5452, R5472, R5473 and R5474, and the Gazo key does not read R5461: the family is not one cipher. 31 Dec 2026: R5422 (no. 122) is in targets/brandolini1453: Tiberto Brandolini to Francesco Sforza, 6 February [1453], key of 21 December 1452 (Albertoni 97, DECODE R2853 P58; issue #5622, Mikael Hammarlind). R5442 (no. 142) is in targets/forlivio1459: key of Stefano de Forlivio, May 1459 (R2853 P107; issue #5599, Mikael Hammarlind). By Brice Dudout's tests the Forlivio key gives no agreement on ten other pieces under the existing sign names. 2 Jan 2027: R5446 (no. 146) is not the cipher of the clear leaf R5436; six keys of Albertoni 97 (R2853 P25 left, P27 right, P71 right, P99 left, both of P107 right) and a homophonic solver give no text. R5452 (no. 152) has only 24 cipher groups, mostly figures, and no sign set in common with R5473 (Mikael Hammarlind with Muse, issues #6074 and #6114; not checked on the images).",
    "why": "A large body of unread 15th-century Milanese diplomatic ciphers filed with the keys that should read them.",
    "importance": 4,
    "solvability": 4,
    "difficulty": 3,
    "score_note": "Scored from full-page PDFs of every record in the family, viewed 6 Nov 2026 (targets/sforza1597/)",
-   "verify": "Decide for each passage which sign family it belongs to, then use the clear text as cribs; test R5436 against its cipher twin. Sibling pool: catalogue 1311 (cart. 1598 and 1591).",
+   "verify": "Decide for each passage which sign family it belongs to, then use the clear text as cribs; R5436 is not the twin of R5446; compare the others. Sibling pool: catalogue 1311 (cart. 1598 and 1591).",
    "links": [
     {
      "label": "DECODE R5436",
@@ -499481,7 +499270,7 @@
    "importance": 2,
    "solvability": 1,
    "difficulty": 5,
-   "status": "No decipherment on the slip.",
+   "status": "No decipherment on the slip. Transcribed by obtim (PR #6119), targets/psrslip1907: 38 groups, 36 different. Page 10 of two books used in the same folder and the keyword cipher of entry 11850 do not open it. Group 36 is 16/5 in that copy and 16/3 in our vetting note; not settled.",
    "why": "A complete short cipher message or address from the party's clandestine papers.",
    "score_note": "Only 38 groups, so it can be read only with a key.",
    "verify": "Try any key found for the longer items in this folder.",
@@ -499535,7 +499324,8 @@
     "since": "2027-01-01",
     "until": "2027-01-15",
     "kind": "claim"
-   }
+   },
+   "outcome": "attempted, open: transcribed, no key found (targets/psrslip1907, 2 Jan 2027)"
   },
   {
    "id": 11853,

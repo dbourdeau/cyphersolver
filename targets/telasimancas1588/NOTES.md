@@ -32,7 +32,7 @@ The contributor counts the first two rows together: 285 of 314 (90.8%). `words.t
 
 ## How much this proves
 
-- The text runs in whole sentences from the first line to the last and tells one story, with 18 values and no exceptions.
+- The text runs in whole sentences from the first line to the last and tells one story, with one value for each of the 18 signs; 28 words need a letter supplied or corrected.
 - `docs/_validate.py`, model it-cinquecento (2 January 2027): reading -2.259 per letter; best of 200 random keys -3.720; keys fitted to shuffled text -3.328 at best. A search from a random start on the real text reaches the same score as the reading, -2.259. Verdict: pass, with 69 signs per value.
 - The contributor's tests (their statement; the files are not here): another AI agent copied the cloth from the same photo without key, reading or language, and a search without hints on that copy gave 17 of the 18 values in 7 of 7 runs. Shuffled copies stay far behind. The two copies agree at 92.0% of 1,264 places. The list of shapes for that agent was made after the reading.
 - On coforfe's first copy the key beats 5,000 shuffled keys only just. That is weak support.

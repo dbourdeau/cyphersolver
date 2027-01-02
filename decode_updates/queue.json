@@ -6288,7 +6288,8 @@
   "r4248": {
    "writeup": "https://cyphersolver.com/r4248.html",
    "key": {
-    "none": "read from the contemporary clear decipherment on f. 86 of the same volume; the cipher matches Tomokiyo's second fr. 3053 table (nulls 30, the triple-barred cross, 22), not tabulated here"
+    "file": "targets/r4248/key.tsv",
+    "note": "Tomokiyo's second fr. 3053 table, completed by Alex4DB (issue #6118)"
    },
    "cite": "Tomokiyo, cryptiana francis.htm (second fr. 3053 table; 'deciphered on f. 86')",
    "fields": {},
@@ -6299,7 +6300,7 @@
      "note": "Not in the cardinal de Mâcon's cipher (Mascon's cipher gives nonsense) but a second fr. 3053 cipher; read at the time: the full clear decipherment is f. 86, agreeing with every clear link on f. 85. Sender Piero Strozzi, dated Stabbia, 30 January 1555 (1556 new style), signed at the end (Alex4DB, issue #6118). Split from the rome1536 entry on 14 Oct 2026.",
      "reading": [
       {
-       "file": "targets/r4248/R4248.md"
+       "file": "targets/r4248/reading.txt"
       }
      ],
      "sent": false
@@ -25738,7 +25739,7 @@
   },
   "r5430": {
    "writeup": "https://cyphersolver.com/r5430.html",
-   "skip": "Record R5430 (ASMi cart. 1597 no. 130): deciphered, 270 of 298 words; 22 April, probably 1479. The transcription and reading in targets/r5430/ are not sent yet. HOLD: do not send until the contributor agrees (#6054, aaymeloglu)."
+   "skip": "Records R5425 to R5430 (ASMi cart. 1597 nos. 125 to 130): deciphered, 3,245 of 3,411 words; Graz, 16 March to 22 April, 1479 by the contents; one key. The transcriptions and readings in targets/r5430/ are not sent yet. HOLD: do not send until the contributor agrees (#6054, aaymeloglu)."
   },
   "belz1709": {
    "skip": "No DECODE record is named in the notes, and DECODE was not searched. HOLD: do not send until the contributor agrees (#6034, KubaFracek)."
@@ -25797,6 +25798,135 @@
   },
   "paques1902journal": {
    "skip": "No DECODE record is named in the notes, and DECODE was not searched. HOLD: do not send until the contributor agrees (#6050, joaocpst-code)."
+  },
+  "acqs1572": {
+   "writeup": "https://cyphersolver.com/acqs1572.html",
+   "skip": "DECODE was not searched for this text. HOLD: do not send until the contributor agrees (#5973, Alex4DB)."
+  },
+  "allen1896": {
+   "writeup": "https://cyphersolver.com/koreatelegrams1892.html",
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched. HOLD: do not send until the contributor agrees (#6099, #6100, Mikael Hammarlind)."
+  },
+  "anglesey1663": {
+   "writeup": "https://cyphersolver.com/anglesey1663.html",
+   "skip": "DECODE was not searched for this text. HOLD: do not send until the contributor agrees (#5940, Alex4DB)."
+  },
+  "arrieta1917": {
+   "writeup": "https://cyphersolver.com/ahsedena1914.html",
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched. HOLD: do not send until the contributor agrees (#6124, tox5tox5)."
+  },
+  "barclay1813": {
+   "writeup": "https://cyphersolver.com/barclay1813.html",
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched. HOLD: do not send until the contributor agrees."
+  },
+  "bostwick1897": {
+   "writeup": "https://cyphersolver.com/koreatelegrams1892.html",
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched. HOLD: do not send until the contributor agrees (#6093, Mikael Hammarlind)."
+  },
+  "calvertroe1622": {
+   "writeup": "https://cyphersolver.com/calvertroe1622.html",
+   "skip": "DECODE was not searched for this text. HOLD: do not send until the contributor agrees (#5958, Alex4DB)."
+  },
+  "chihuahua1911": {
+   "writeup": "https://cyphersolver.com/ahsedena1914.html",
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched. HOLD: do not send until the contributor agrees (#6124, tox5tox5)."
+  },
+  "colombia1824": {
+   "writeup": "https://cyphersolver.com/colombia1824.html",
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched. HOLD: do not send until the contributor agrees."
+  },
+  "dun1892": {
+   "writeup": "https://cyphersolver.com/koreatelegrams1892.html",
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched. HOLD: do not send until the contributor agrees (#6094, Mikael Hammarlind)."
+  },
+  "escudero1911": {
+   "writeup": "https://cyphersolver.com/ahsedena1914.html",
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched. HOLD: do not send until the contributor agrees (#6128, tox5tox5)."
+  },
+  "fetunis1897": {
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched. HOLD: do not send until the contributor agrees."
+  },
+  "lanterne1902affine": {
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched. HOLD: do not send until the contributor agrees."
+  },
+  "llorente1912": {
+   "writeup": "https://cyphersolver.com/ahsedena1914.html",
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched. HOLD: do not send until the contributor agrees (#6129, tox5tox5)."
+  },
+  "meserve1900": {
+   "writeup": "https://cyphersolver.com/koreatelegrams1892.html",
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched. HOLD: do not send until the contributor agrees (#6089, #6090, #6134, Mikael Hammarlind)."
+  },
+  "monluc1573": {
+   "writeup": "https://cyphersolver.com/monluc1573.html",
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched. HOLD: do not send until the contributor agrees (#6130, Alex4DB)."
+  },
+  "nantes1900journal": {
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched. HOLD: do not send until the contributor agrees."
+  },
+  "pezuela1818": {
+   "writeup": "https://cyphersolver.com/pezuela1818.html",
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched. HOLD: do not send until the contributor agrees."
+  },
+  "psrriga1912": {
+   "writeup": "https://cyphersolver.com/psrriga1912.html",
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched. HOLD: do not send until the contributor agrees."
+  },
+  "psrslip1907": {
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched. HOLD: do not send until the contributor agrees (#6119, obtim)."
+  },
+  "sancy1617": {
+   "writeup": "https://cyphersolver.com/sancy1617.html",
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched. HOLD: do not send until the contributor agrees (#5994, #6006, #6125, Alex4DB)."
+  },
+  "sande1664": {
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched. HOLD: do not send until the contributor agrees."
+  },
+  "seguin1917": {
+   "writeup": "https://cyphersolver.com/ahsedena1914.html",
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched. HOLD: do not send until the contributor agrees (#6124, tox5tox5)."
+  },
+  "standard1880observer": {
+   "writeup": "https://cyphersolver.com/standard1878.html",
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched. HOLD: do not send until the contributor agrees."
+  },
+  "standard1887amy": {
+   "writeup": "https://cyphersolver.com/standard1878.html",
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched. HOLD: do not send until the contributor agrees."
+  },
+  "standard1899tt": {
+   "writeup": "https://cyphersolver.com/standard1878.html",
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched. HOLD: do not send until the contributor agrees."
+  },
+  "telasimancas1588": {
+   "writeup": "https://cyphersolver.com/telasimancas1588.html",
+   "skip": "No DECODE record: coforfe went through the 23 records that the search gives for Simancas on 1 January 2027, and none is this cloth. HOLD: do not send until the contributor agrees (#6117, Dragynrain)."
+  },
+  "vich1519": {
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched. HOLD: do not send until the contributor agrees (#6113, coforfe)."
+  },
+  "villars1703": {
+   "writeup": "https://cyphersolver.com/villars1703.html",
+   "skip": "DECODE was not searched for this text. HOLD: do not send until the contributor agrees (#5919, Alex4DB)."
+  },
+  "wilkinson1792": {
+   "writeup": "https://cyphersolver.com/wilkinson1792.html",
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched. HOLD: do not send until the contributor agrees (#6078, aaymeloglu)."
+  },
+  "babbi1555": {
+   "writeup": "https://cyphersolver.com/babbi1555.html",
+   "skip": "Records R6095 and R6062 (Gabbrielli’s table of 1865, key only). R6095 is the key of ASF Mediceo del Principato 445 cc. 368 and 386, 444 cc. 113 and 127, 402 A c. 675 and 427 cc. 48 and 237; 43 of 48 values agree with the key rebuilt from these pages, and R6062, headed “Anonimo”, is the same table. Our transcription: targets/babbi1555/round4/gabbrielli_r6095.tsv. HOLD: do not send until the contributor agrees (PR #6081, ajbeling)."
+  },
+  "fibindacci1431": {
+   "writeup": "https://cyphersolver.com/fibindacci1431.html",
+   "skip": "Records R3764 (4 March 1431, Bindaccio Fibindacci at Pontremoli to the Dieci di Balìa; 612 of 630 words), R3767 (undated, 98 of 112 words) and R3768 (21 April, 49 of 52 words; DECODE marks it not deciphered), key R5691 (the same table as R5692 and R5693). The transcriptions and readings in targets/fibindacci1431/ are not sent yet. HOLD: do not send until the contributor agrees (PR #6080, ajbeling)."
+  },
+  "sande1660": {
+   "writeup": "https://cyphersolver.com/sande1660.html",
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched. HOLD: do not send until the contributor agrees."
+  },
+  "bunkerhill1899": {
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched. HOLD: do not send until the contributor agrees (#6083, mikaelhammarlind)."
   }
  }
 }
