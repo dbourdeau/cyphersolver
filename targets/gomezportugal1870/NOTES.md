@@ -1,6 +1,8 @@
 # gomezportugal1870: Governor J. Gómez Portugal, Aguascalientes, to the Minister of War, four short telegrams, January 1870
 
 Status: read in part. 4 telegrams: 3 read, 1 decoded, not read. 13 of 15 cipher words (86.7%): 10 straight from the key, 3 from a clear text of the time; 2 holes. Without the one decoded only: 12 of 13.
+
+Published first: Mark Vladimir Prizmic put three telegrams of this folder (9873 p. 30, 9873 p. 33 and 9877 p. 89) on Zenodo on 29 December 2026 (*Twenty-two cipher telegrams of the Mexican War Ministry, 1868-1880*, nos. 7-9, https://doi.org/10.5281/zenodo.25750149). They came here on 1 January 2027; his paper was found on 2 January.
 Found by tox5tox5 (issue #5896, 1 January 2027). Method: key recovered based on adjacent plaintext.
 Catalogue: none.
 

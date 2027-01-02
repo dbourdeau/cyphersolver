@@ -2,6 +2,8 @@
 
 Status: read in part, open avenues
 
+Published first: Mark Vladimir Prizmic put three telegrams of this folder (9871 p. 13, pp. 41-42 and p. 99) on Zenodo on 29 December 2026 (*Twenty-two cipher telegrams of the Mexican War Ministry, 1868-1880*, nos. 4-6, https://doi.org/10.5281/zenodo.25750149). They came here on 1 January 2027; his paper was found on 2 January.
+
 1 January 2027: 3 more telegrams (issue #5896; 3 read), in the section "Three more telegrams, January 1870". All 4 texts of the folder: 4 read; 185 of 214 cipher words (86.4%).
 
 Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.

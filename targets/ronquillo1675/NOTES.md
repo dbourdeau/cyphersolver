@@ -9,7 +9,7 @@ December 1675) is not touched.
 **Status in one line: a probable key that reads one letter in part; two pre-registered held-out tests missed their
 bars; nothing here is claimed as solved.**
 
-Status: in progress (8 Dec 2026: two more system A letters added from issues #1479 and #1480 by Craig Vander Galien, 9 March 1675 at 1,807 of 2,018 and 21 June 1675 at 521 of 584 cipher words sure, both under the bar; three letters together 2,779 of 3,213 = 0.865. Integration review, 7 Dec 2026: read in part, 451 of 611 words sure = 0.738 by the strict count
+Status: in progress (8 Dec 2026: two more system A letters added from issues #1479 and #1480 by Craig Vander Galien, 9 March 1675 at 1,807 of 2,018 and 21 June 1675 at 521 of 584 cipher words sure, both under the bar; three letters together 2,779 of 3,213 = 0.865. 2 January 2027: the letter of 6 April counted again, 482 of 612 (issue #6149); three letters together 2,810 of 3,214 = 0.874. Integration review, 7 Dec 2026: read in part, 451 of 611 words sure = 0.738 by the strict count
 below, under the 95% read bar; no write-up yet. Three escalation steps are open and one of them can close most of the
 holes: the sweep of 6 Dec 2026 reports a clear contemporary copy of this letter on PARES 3688100 images 92-97. Lead 4019
 points to this folder.)
@@ -70,6 +70,18 @@ are supplied, not keyed, and the second held-out test did not measure them, so t
 + 2 = 27 words (counted from the transcription; 20_ at line 62 and L at line 57 are already marked). Sure words
 451 of 611 = **0.738**; with every doubtful word granted 0.936 (unchanged). The contributor's 0.782 stands in
 `reading_1675-04-06_img88-89.md` as his measure; this folder's figure is 0.738.
+
+**Recount of 2 January 2027 (issue #6149, Craig Vander Galien).** 482 of 612 words (78.8%), 130 holes. Nine words that the
+signs do not give became holes (*mas*, *obrar*, *a* twice, *puede*, *diversion*, *las*, *efectivos* once, *tiene*). 38 words were
+raised: their values stand at two or more sure places of the other two letters or on the Brussels sheet: 19_ duque, ax señor,
+uy hombre, im emperador, 123 proyecto, od campaña, ot lorena, em embaxada, 73 go, 121 obliga, 122 otro, 129 principe,
+60_ resolucion, C quenta, ru Munster, si particular, and the rules for TT (repeats the sign before it) and 23 (o for a final a).
+129 is the weakest: the sheet has 124 for *principe* and 129 for *Paris*. His figure is 480 of 611. The review found two
+words taken off twice in the count of 7 December: *[?Elector]* and *[?buen]* already had a mark (25 supplied words, not 27).
+One unread word before *particularmente* (signs `100 85 X a_`) had no place in the count. That gives 482 of 612.
+Twelve values stay proposals: 20_, of, 69, H1, L, 71, 116, 76, 29, c_, Bc, fo_.
+The letter is above 75%, but it is held at "read in part": no look-alike pair of signs was ever compared with the image, both
+held-out tests missed their bars, and the clear copy in the same volume (images 92-97) was not compared with the text.
 
 Subject, as far as it is read: Ronquillo answers Balbases on the rumour that Charles II of England meant to repudiate
 the Queen, and says he will open no talk of it; he fears the allied campaign will lose the best of the season in delays;

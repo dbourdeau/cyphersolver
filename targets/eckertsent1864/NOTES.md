@@ -179,17 +179,17 @@ Five values of No. 1 do not come straight from its key file:
 
 ## Who read them before us
 
-**At least 45 of the 59 were public before this folder (22 December 2026).** The folder did not say so until 2 January 2027, when they were compared by ledger image, date and wording.
+**At least 47 of the 59 were public before this folder (22 December 2026).** The folder did not say so until 2 January 2027, when they were compared by ledger image, date and wording.
 
 | who | when | telegrams |
 |---|---|---|
 | cipher-lab ([NoAutopilot/cipher-lab](https://github.com/NoAutopilot/cipher-lab), `ciphers/eckert-1864`) | by 10 October 2026 | 26: T01, T04, T05, T06, T08, T19, T20, T21, T22, T23, T24, T25, T27, T28, T29, T32, T34, T35, T36, T37, T38, T39, T42, T43, T44, T45 |
-| undeciphered.ca ([prabal-rje/undeciphered-canada](https://github.com/prabal-rje/undeciphered-canada)) | 24 November 2026 | 14: T02, T07, T08, T10, T15, T30, T40, T41, T46, T47, T48, T49, T50, T58 |
-| Drew Carlson, *War Department sent-cipher ledgers, 1862-1866*, Zenodo | 11 December 2026 (https://doi.org/10.5281/zenodo.25096062), 14 December 2026 (https://doi.org/10.5281/zenodo.25178391) | 8: T07, T08, T09, T13, T16, T17, T54, T59 |
+| undeciphered.ca ([prabal-rje/undeciphered-canada](https://github.com/prabal-rje/undeciphered-canada)) | 24 November 2026 | 26: T02, T04, T05, T07, T08, T10, T15, T20, T29, T30, T31, T32, T33, T35, T36, T37, T39, T40, T41, T44, T46, T47, T48, T49, T50, T58 |
+| Drew Carlson, *War Department sent-cipher ledgers, 1862-1866*, Zenodo | 11 December 2026 (https://doi.org/10.5281/zenodo.25096062), 14 December 2026 (https://doi.org/10.5281/zenodo.25178391) | 9: T07, T08, T09, T13, T16, T17, T47, T54, T59 |
 
-For Carlson, T09 rests only on his description of the orders of 5 November. T08 stands in all three lists and T07 in two. Not every page of undeciphered.ca was opened, so 45 is a lower bound. cipher-lab gives the gist of T18 only; it is not counted. Carlson's version 1.2 also has the complete vocabulary of Book No. 5.
+For Carlson, T09 rests only on his description of the orders of 5 November. T08 stands in all three lists, and many others in two. The data file of undeciphered.ca (first commit, 24 November 2026) was compared with our texts by script for runs of five words, so a text worded very differently can be missed and 47 is a lower bound. cipher-lab gives the gist of T18 only; it is not counted. Carlson's version 1.2 also has the complete vocabulary of Book No. 5.
 
-No earlier reading found for T03, T11, T12, T14, T18, T26, T31, T33, T51, T52, T53, T55, T56, T57 (T03 is in clear).
+No earlier reading found for T03, T11, T12, T14, T18, T26, T51, T52, T53, T55, T56, T57 (T03 is in clear).
 
 ## In print or not
 

@@ -2,6 +2,8 @@
 
 Status: read. Four telegrams. Since 1 January 2027 the key rests on a clear text of the time: the telegram of 8 May 1870 has one in its margin (issue #5896). It corrects two values (16 = f, 76 = b), and with them the two telegrams of 1871 were counted again: 23 of 27 cipher words on 6 June and 4 of 6 on 17-18 March 1871 (floor for short texts). [Reading](reading_1871.md) · [English](translation_1871.md) · [word by word](words_1871.tsv) · [check](decode_1871.py). No person has checked the images or the reading.
 
+Published first: Mark Vladimir Prizmic put two telegrams of this folder (9875 p. 25 and p. 50) on Zenodo on 29 December 2026 (*Twenty-two cipher telegrams of the Mexican War Ministry, 1868-1880*, nos. 10 and 11, https://doi.org/10.5281/zenodo.25750149). They came here on 1 January 2027; his paper was found on 2 January.
+
 1 January 2027: 2 more telegrams (issue #5896; 2 read), in the section "Two more telegrams in this key, May 1870: a clear copy". All 4 texts of the folder: 4 read; 62 of 68 cipher words (91.2%).
 
 The state until then (22 December 2026), kept for the record: decoded, not read; held-out test failed, key proposed, not validated. There is no reading_review. 29 of 33 cipher words come from the key without a slip (88%); counting words with one wrong number, as the table does, gives 31 of 33, 2 probable. The held-out test **did not meet** its criterion (0.514; best of 200 shuffled keys 0.432). No person has checked the images or the reading. The files in `texts/` and the tables below are of that state.
