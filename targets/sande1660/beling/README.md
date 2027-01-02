@@ -1,5 +1,8 @@
 # Sande 1660: cipher A transcribed in full and tested against the frozen key; a start on cipher B from its glosses
 
+**1 Jan 2027:** the cipher B files named below (`cipherB/`, `scripts/cipherB_glosses.py`, `results/cipherB_m0063.txt`) are now in
+`targets/sande1664/`, because cipher B has another key. The run files are unchanged; the script (now `table.py`) has new paths only.
+
 Contributed by Andrew Beling, with AI agents, 11-12 November 2026.
 This folder adds to `targets/sande1660/`. It changes nothing in WAINUT's files (`key.txt`, `transcription.txt`,
 `decrypt.py`, `reading.md`, `translation.md`). The NOTES.md and profile.json edits that go with it are in the same pull

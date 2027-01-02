@@ -7131,6 +7131,7 @@ Feuquières and Catinat); **B** partial key in print (Tomokiyo) or known family;
 
 ## Read or resolved here, and removed
 
+- **390 — Cipher letters in the papers of Francisco de Melo, marquês de Sande, ANTT Luís de Miranda Pereira liv. 1 (PT/TT/LMP/0001)**: cipher A (three letters from Holland, winter 1657–58) read, 1,782 of 1,901 cipher words, key recovered from the ciphertext by WAINUT; 1 Jan 2027. Cipher B (Rome, 1664) is not read: [`targets/sande1664/`](targets/sande1664/). See [`targets/sande1660/`](targets/sande1660/) and the [write-up](https://cyphersolver.com/sande1660.html).
 - **11849 — Slips in Cyrillic letter substitution, Socialist Revolutionary Party, IISG Amsterdam ARCH01038 inv. 743, December 1907**: read in part (254 of 375 cipher words); removed 1 Jan 2027. See [`targets/srslips1907/`](targets/srslips1907/) and the [write-up](https://cyphersolver.com/srslips1907.html).
 - **11491 — Captain Miguel Camargo Ibáñez (Ocampo) → General José María de la Vega, 2nd Military Zone, Chihuahua, cipher telegram, SEDENA XI/481.4/14710, PDF pp. 5–7, 17 June 1908**: partial (33 of 39 cipher words); removed 31 Dec 2026. See [`targets/camargo1908/`](targets/camargo1908/) and the [write-up](https://cyphersolver.com/camargo1908.html).
 - **6703 — Lezhava (Moscow) → Viktor Kopp (Berlin), SALAMBO dispatch 7796, signed Chicherin, CAW-WBH I.301.8.660/6, PDF p. 133, 3 November 1920**: read (20 of 24 words); removed 31 Dec 2026. See [`targets/lezhava1920no7796/`](targets/lezhava1920no7796/) and the [write-up](https://cyphersolver.com/lezhava1920no7796.html).

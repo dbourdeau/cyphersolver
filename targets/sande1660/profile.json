@@ -1,16 +1,17 @@
 {
  "schema_version": 1,
  "target": "sande1660",
- "title": "Marquês de Sande's papers (ANTT, Luís de Miranda Pereira, liv. 1): cipher A, Portuguese letters in a numerical substitution from the Dutch Republic, c. 1657 (key recovered, read in part); cipher B, Rome 1664 (located, not solved)",
+ "title": "Marquês de Sande's papers (ANTT, Luís de Miranda Pereira, liv. 1): cipher A, three Portuguese letters from Holland, winter 1657-58, probably by Jerónimo Nunes da Costa and probably to Francisco de Melo in London (read)",
  "documents": [
   {
    "id": "A",
    "read": "read",
    "shelfmark": "ANTT, Luís de Miranda Pereira, liv. 1 (PT/TT/LMP/0001), DigitArq scans m0265-m0273 (m0268 and m0270 blank apart from one line on m0268)",
-   "date": "undated in the letters; a line on m0268 has '[...] 30 Nov[embr]o 165[?7]' in clear; the content fits 1657-59",
+   "date": "30 November 1657 in clear in the margin of the second letter; the first and third undated, winter 1657-58 by content",
    "year": 1657,
    "country": "Portugal",
-   "route": "unidentified Portuguese writer in the Dutch Republic -> 'Vossa Excelência' (unidentified)",
+   "route": "probably Jerónimo Nunes da Costa, Amsterdam -> Francisco de Melo e Torres, London (inference; no signature or address)",
+   "places": {"from": "Amsterdam", "to": "London"},
    "language": "Portuguese",
    "pages": 7,
    "cleartext_in_document": "separate passages",
@@ -18,51 +19,22 @@
     "location": [
      "none"
     ],
-    "source": "No gloss, clear copy or printed decipherment found. The only clear words seen are the date on m0268, a few words on m0269 ('de Fran[cis]co Mendes en Casado') and 'Ds gde' at the end of m0269.",
+    "source": "No gloss, clear copy or printed decipherment found. Clear words: the date on the margin of m0269 (seen on m0268), 'de Fran[cis]co Mendes en casa do mestre ...' and 'Ds gde' on m0269, a cut heading on m0271.",
     "partial": false
    },
    "length": {
-    "tokens": 7630,
-    "distinct": 67,
+    "tokens": 7753,
+    "distinct": 60,
     "unit": "mixed",
     "measured": true,
-    "file": "beling/transcription"
+    "file": "full/transcription_full.txt"
    },
    "transcription": {
     "by": "llm from images",
-    "source": "DigitArq JPEGs of PT/TT/LMP/0001, scans m0265, m0266, m0268, m0269, m0273",
+    "source": "DigitArq JPEGs of PT/TT/LMP/0001, scans m0265-m0273",
     "corrections": 7,
     "image_quality": "fair",
-    "notes": "Partial: about 45 of roughly 290 cipher lines (m0265 lines 1-18, m0266 lines 2-5, the m0268 line, m0269 lines 2-12 and its last line, m0273 last 12 lines). m0269 lines 3-12 were transcribed by a second reader who never saw the first reading; seven tokens of the first reading were corrected against the scan (listed in transcription.txt). The m0268 line, the end of m0269.02 and the last line of m0269 were read once; the second group of that last line (1.2.7.27.13.7.2, 'e o mesmo') was filled in at review. Counts are of the transcribed lines only, made by splitting transcription.txt on '.' and '|' (not with --measure, which counts dot-joined words): 1,338 tokens, of them 1,336 numbers and 2 blotted signs; 23 code-group tokens. Re-measured at the merge review (27 Oct 2026): `python docs/_check_profile.py --measure <file> --digits` on a copy of transcription.txt with the line labels dropped and '.' and '|' turned into spaces gives 1,336 tokens, 36 distinct (1,338 without --digits, the 2 blots counted). 12 Nov 2026 (Andrew Beling, beling/): all 250 lines transcribed (beling/transcription/ plus transcription.txt): m0271 twice (first reader knew the key; second blind, 0.981 agreement); 168 further lines once each by blind AI readers given only the scans. length counts transcription.txt and beling/transcription/ (m0271 once, m0269.12 once, clear words left out); 27 distinct code groups."
-   }
-  },
-  {
-   "id": "B",
-   "read": "not read",
-   "shelfmark": "ANTT, Luís de Miranda Pereira, liv. 1 (PT/TT/LMP/0001), DigitArq scans m0059-m0063 (probably also m0055-56, m0065, m0069-75, m0098, m0113, m0116-117; m0170 upside down)",
-   "date": "m0063: 'Roma em 21 de Janeiro de 1664'",
-   "year": 1664,
-   "country": "Portugal",
-   "route": "Rome -> unknown",
-   "language": "Portuguese",
-   "cleartext_in_document": "interspersed",
-   "plaintext": {
-    "location": [
-     "interlinear",
-     "margin"
-    ],
-    "source": "Interlinear and marginal glosses of the time on m0063 over some groups ('do Cardeal', 'da Casa', 'ninguem', 'nosso' ...).",
-    "partial": true
-   },
-   "length": {
-    "tokens": "unknown",
-    "unit": "symbols",
-    "measured": false
-   },
-   "transcription": {
-    "by": "llm from images",
-    "image_quality": "fair",
-    "notes": "Not transcribed. Located and described from the scans only; the glossed groups were noted, not counted. 12 Nov 2026 (Andrew Beling, beling/cipherB/): the glossed runs of m0063 and six glossed runs of m0062 transcribed; they give a homophonic letter table (beling/results/cipherB_m0063.txt). The other pages not transcribed."
+    "notes": "All 250 lines, each read twice by separate AI readers (Oct 2026 to Jan 2027) and every difference looked at on the scan; line ends hidden by the binding read on the facing scans. full/transcription_full.txt; earlier layers in transcription.txt and beling/. No person has compared the readings with the scans."
    }
   }
  ],
@@ -72,13 +44,13 @@
    "homophonic",
    "nomenclator"
   ],
-  "summary": "Cipher A: numbers 1-41 for letters, with homophones for a (3, 24), e (1, 27), l (21, 36), r (20, 30) and s (13, 41); word division kept; numbers of 60 and up are code groups (61, 62, 63, 64, 65, 79, 102, 128, 132, 341 seen), none with a value. Cipher B (Rome 1664) is a different numerical system, not worked out.",
+  "summary": "Cipher A: numbers below 60 for letters, with homophones for a, d, e, h, i, l, m, o, r, s and u; word division kept; numbers of 60 and up are code groups (132 embaixador, 72 Majestade, 102 Brasil and others) or empty signs (61-66, 69).",
   "symbol_kind": "digits",
   "digit_groups": {
    "width": "1-3",
    "separation": "dots"
   },
-  "distinct_symbols": 36,
+  "distinct_symbols": 60,
   "diacritics": {
    "used": false
   },
@@ -89,22 +61,24 @@
    "present": true,
    "entries": "unknown",
    "kinds": [
-    "titles"
+    "titles",
+    "places",
+    "common words"
    ],
-   "unread_groups": 10
+   "unread_groups": 4
   },
   "nulls": {
-   "present": "unknown"
+   "present": true
   },
   "key_order": "random",
   "word_division": "kept",
   "doubled_letters": "written twice",
-  "notes": "distinct_symbols counts the numbers seen in the transcribed lines of cipher A: 26 letter values and 10 code groups. nomenclator.kinds 'titles' rests only on the hypothesis 132 = embaixador. 62 stands after a clause end once, but also inside 'vosa 62 exelesia' and mid-phrase: it may be a null or separator rather than a full stop. doubled_letters: written twice, sometimes with both homophones (terras 19.27.20.30.3.13, nesessa 18.27.13.27.13.13.3). key_order: the letter values follow no visible order (a 3, b 9, c 15, d 6, e 1)."
+  "notes": "distinct_symbols counts the numbers in full/transcription_full.txt. 61-66 and 69 stand inside words (e62stao, na66o) and change nothing. Open codes: 79, 128, 134, 95. Doubled letters written twice. The letter values follow no visible order."
  },
  "conditions": {
   "prior_solution": {
    "exists": "no",
-   "where": "None found: no gloss or clear copy in the codex for cipher A; the catalogue entry notes no decipherment; no hit in the repository; one web search (27 Oct 2026) on the archive and Sande found no edition or decipherment. E. Prestage's studies of Portuguese diplomacy 1640-68 and the published Sande correspondence were not checked.",
+   "where": "None found: no gloss or clear copy in the codex for cipher A, no edition. Thurloe's State Papers VI, J. Israel (BMGN 98, 1983) and J.A.K. Haas on Teles de Faro read for late 1657: none prints or cites these letters. Prestage (1928) and the published Sande correspondence not seen.",
    "found": "not found",
    "used": false
   },
@@ -122,9 +96,9 @@
   "models": [
    "AI language-model agents (WAINUT); a vision-capable language model for the transcription"
   ],
-  "sessions": 2,
+  "sessions": 3,
   "first_date": "2026-10-27",
-  "last_date": "2026-11-12"
+  "last_date": "2027-01-01"
  },
  "solution": [
   {
@@ -213,15 +187,6 @@
   },
   {
    "date": "2026-10-27",
-   "kind": "hypothesis",
-   "technique": [
-    "repeat/pattern analysis"
-   ],
-   "what": "Cipher B (Rome 1664): numerical, two-digit multiples of 5, small numbers, three-digit groups and 9xx groups closing each passage; glosses of the time over some groups on m0063. The groups do not line up one-to-one with the glossed letters (nine groups for 'ninguem'). Not attacked.",
-   "result": "failed"
-  },
-  {
-   "date": "2026-10-27",
    "kind": "literature search",
    "what": "Repository history (400 commits on origin/main) has nothing on catalogue 390, LMP/0001 or Sande's LMP papers; the nearest is miranda1660 (catalogue 389, CPN/0019 and the MMCG 3L keys, not digitised). One web search found no edition or decipherment. Prestage and the published Sande correspondence not checked.",
    "result": "failed"
@@ -303,15 +268,6 @@
   },
   {
    "date": "2026-11-12",
-   "kind": "key from source",
-   "technique": [
-    "plaintext matching"
-   ],
-   "what": "Cipher B: every run on m0063 read with its gloss; aligned one group per letter they give a homophonic substitution table (26 groups, 18 letters, 9xx end marks, no conflicts; beling/results/cipherB_m0063.txt). Leave-one-out 47/47 known groups right; six glossed runs on m0062 read afterwards: 48 of 53 groups in the table, all 48 agree with the glosses. (Andrew Beling, beling/)",
-   "result": "partial"
-  },
-  {
-   "date": "2026-11-12",
    "kind": "verification",
    "technique": [
     "statistical test"
@@ -320,15 +276,48 @@
    "result": "worked"
   },
   {
-   "date": "2026-11-14",
+   "date": "2027-01-01",
    "kind": "verification",
-   "what": "Full-texts audit: cipher B (document B) listed in outcome.texts with the run transcriptions of m0063 and m0062 and the gloss table and decode already in beling/ (results/cipherB_m0063.txt), state not prose (glossed names and phrases). No file changed; the other cipher B pages remain untranscribed.",
+   "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class stays read in part. No word was read or counted again.",
+   "result": "partial"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "transcription",
+   "what": "Second reading of the 168 single-reader lines and the rest of their pages by three AI readers without key or decoding, hashed before comparison; line ends hidden by the binding read on the facing scans (m0267 for m0266, m0273 for m0272); 239 difference places looked at on the scan (full/).",
    "result": "worked"
   },
-  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class stays read in part. No word was read or counted again.", "result": "partial"}
+  {
+   "date": "2027-01-01",
+   "kind": "verification",
+   "what": "Strict word count: 1,782 of 1,901 words read (0.937); 1,710 image alone; 1,700 with the first key only; 1,534 in the transcription and key published before. One AI agent went through every word and its corrections were applied; a second, new to the work, copied 40 lines blind (1,236 of 1,260 signs the same), wrote its own count with the same totals and found three reading errors, now corrected.",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "reading",
+   "technique": [
+    "contextual inference"
+   ],
+   "what": "Homophones 31, 38, 39, 42, 46, 47, 48, 49 and nine code groups put into key.txt; no clean test on text that did not suggest them. Full reading and translation.",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "literature search",
+   "what": "Writer: brothers-in-law Dias Jorge and a Jacob Abas in the letters match the Abas (Dias Jorge) family of Ribca Abas, given by a family-history page as wife of Jerónimo Nunes da Costa, agent in Amsterdam, who was told to write to Melo in London and was watched by de Witt in November 1657 (Israel). That page contradicts itself, and Israel dates his work with de Thou and the towns to summer 1658. Probable, not proved.",
+   "result": "partial"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "reading",
+   "what": "Cipher B (Rome 1664), another key, moved to targets/sande1664.",
+   "result": "worked"
+  },
+  {"date": "2027-01-01", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 7095 tokens, 48 types, pt-modern order 4: reading -2.317 per letter; random keys -6.22 (z 4.7); key annealed onto shuffled ciphertext best -3.344 (mean -3.393, z 33.4); annealer on the real text -2.558. Verdict: weak.", "result": "partial"}
  ],
- "outcome": {
-  "class": "read in part",
+ "outcome": {"validation": {"date": "2027-01-01", "model": "pt-modern", "file": "validation.tsv", "tokens": 7095, "types": 48, "tokens_per_type": 147.81, "score": -2.317, "nulls": {"random keys": {"n": 200, "mean": -6.22, "sd": 0.823, "max": -3.998, "z": 4.7, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -3.393, "sd": 0.032, "max": -3.344, "z": 33.4, "p": 0.1429}}, "power": -2.558, "verdict": "weak", "notes": "claimed per-occurrence score -2.309; polyphony 0.0; 610 unread tokens left out; annealer on the real text from random keys reached -2.558"}, 
+  "class": "read",
   "key": "partial",
   "method": "key recovered from ciphertext-only",
   "method_basis": "The letter values of cipher A were recovered from the transcribed cipher alone, with no gloss, clear copy or key sheet; they decrypt the second reader's m0269 lines, which were not used to build them, unchanged.",
@@ -339,18 +328,15 @@
   ],
   "first_break": true,
   "fraction_read_method": "measured",
-  "fraction_read_source": "12 Nov 2026 integration recount from the transcription files (transcription.txt for the build lines, beling/transcription/ for the rest): 7,630 tokens; 7,374 take a letter from key.txt; of these at least 127 carry a doubtful mark (*) in the blind files and count as holes, so 7,247 of 7,630 = 0.950 (0.9498). The other holes: 134 code-group tokens, 40 numbers below 60 the key lacks and 82 unread signs. This counts tokens that take a letter, not words read as sense (the writer's spelling, gutter losses and one blind reader per new page are not measured); the sentence check gives a clean share of 0.535 (beling/results/round2_reading.md). The contributor's own figure, 0.966, counts every token that takes a letter. Before: 1,313 of 1,338 tokens on about 45 lines, put at 0.15 of the whole.",
-  "fraction_read": 0.95,
+  "fraction_read_unit": "words",
+  "fraction_read_source": "1 Jan 2027: 1,782 of 1,901 words (full/count.py, full/word_table.tsv). A word with an unread, slipped or supplied letter or an open code is not read. Image alone 1,710 (0.900); first key only 1,700 (0.894). Before, counted the same way: 1,534 (0.807).",
+  "fraction_read": 0.937,
   "codes_open": {
-   "open": 27,
-   "total": 27,
-   "tokens_open": 134
+   "open": 4,
+   "total": 13,
+   "tokens_open": 15
   },
-  "verification": [
-   "independent verification",
-   "matched control",
-   "historical consistency"
-  ],
+  "verification": ["matched control", "historical consistency"],
   "provenance": "contributed",
   "credits": [
    {
@@ -385,90 +371,72 @@
    },
    {
     "who": "ajbeling",
-    "role": "key corrected",
-    "note": "cipher B letter table from the m0063 glosses, checked on m0062; 31 = o and 38 = m shown missing from the cipher A key",
-    "date": "2026-11-12"
+    "role": "transcription",
+    "note": "second reading of every cipher A line, settled on the scans; hidden line ends from the facing scans",
+    "date": "2027-01-01"
+   },
+   {
+    "who": "ajbeling",
+    "role": "solution",
+    "note": "full reading and translation of cipher A, eight homophones, nine code groups, writer proposed",
+    "date": "2027-01-01"
    }
   ],
   "gaps": [
    {
-    "item": "cipher A: the 168 lines transcribed in Nov 2026 (m0265.19-43, m0266.01 and 06-42, m0267, m0269.01-02 and 13-38, m0272, m0273.01-17) have one blind reader each",
-    "blocker": "not-attempted",
-    "detail": "second reading not done; 180 doubtful and 76 unread signs, most unread at the binding. m0271 has two readings; 4 differences open (beling/, 12 Nov 2026)"
+    "item": "cipher A: 43 words with an unread sign",
+    "blocker": "needs-physical-access",
+    "detail": "33 in the fold of m0266 and m0272, the rest blots or a worn edge; the facing-page strips are used up; a photograph with the gutter opened would settle most"
    },
    {
-    "item": "cipher A: code groups 128, 64, 134, 63, 65, 66, 98, 123, 138, 341, and the choice for 73 (France or England) and 72 (group or '7.2')",
-    "blocker": "open-codes",
-    "detail": "no key sheet found. Proposed with 2+ places (beling/results/code_groups_round2.md): 132 embaixador, 72 Majestade, 79 the Dutch, 102 Brasil, 115 paz, 137 ministros; fair: 117 Inglaterra, 122 armada, 131 naus; 61, 62, 69 separators or nulls. None promoted into key.txt"
+    "item": "cipher A: 44 words misspelled in cipher, 15 that make no sense as written",
+    "blocker": "illegible",
+    "detail": "plain on the image; only a clear copy or a period decipherment could show what was meant"
    },
    {
-    "item": "cipher A: numbers below 60 not in key.txt",
-    "blocker": "open-codes",
-    "detail": "31 = o shown (8 places); 38 = m probable; 25 and 42 open (beling/results/unkeyed_numbers.md); key.txt not yet amended"
+    "item": "cipher A: code groups 79, 128, 134, 95 and the numbers 17, 23, 25, 26, 28, 32",
+    "blocker": "no-key-material",
+    "detail": "79 is the Dutch or their States; 128 perhaps commissioners; no key sheet known"
    },
    {
-    "item": "cipher A: writer, addressee and exact date",
-    "blocker": "not-attempted",
-    "detail": "candidates (Ulhoa; Francisco de Melo; the 30 Nov 165? line on m0268, last digit 7 or 2) untested against clear letters of the codex and the catalogue 389 / MMCG 3L material; reviewer's lead (27 Oct 2026): Fernando Teles de Faro, Portuguese envoy at The Hague 1657-59, catalogue 385 12 Nov 2026 (beling/results/round2_reading.md, inference): addressee probably in England (Francisco de Melo, London); date autumn-winter 1657 from the content; the writer an unaccredited agent near The Hague. Leads not checked: J.A.K. Haas on the Teles de Faro embassy 1658-59 (BMGN); Bodleian MS. Rawl. A. 61/2."
-   },
-   {
-    "item": "cipher B (Rome 1664): the pages other than the glossed runs of m0063 and m0062 (m0055-m0062, m0065, m0069-75, m0098, m0113, m0116-117, m0170)",
-    "blocker": "not-attempted",
-    "detail": "the table from the m0063 glosses reads the glossed runs on m0062 (beling/results/cipherB_m0063.txt); the other pages are not transcribed"
+    "item": "cipher A: proof of the writer; dates of letters 1 and 3",
+    "blocker": "needs-physical-access",
+    "detail": "Melo's registers and Nunes da Costa's letters at the Torre do Tombo are not digitised"
    }
   ],
   "texts": [
    {
     "doc": "A",
-    "label": "Cipher A, LMP liv. 1 scans m0265-m0273: the transcribed passages",
+    "label": "Cipher A, LMP liv. 1 scans m0265-m0273: three letters, all lines transcribed",
     "transcription": [
-     "transcription.txt",
-     "beling/transcription/m0265_rest.txt",
-     "beling/transcription/m0266_rest.txt",
-     "beling/transcription/m0267.txt",
-     "beling/transcription/m0269_rest.txt",
-     "beling/transcription/m0271.txt",
-     "beling/transcription/m0271_r2.txt",
-     "beling/transcription/m0272.txt",
-     "beling/transcription/m0273_top.txt"
+     "full/transcription_full.txt"
     ],
     "decryption": [
-     "decryption.txt",
-     "beling/results/decode_all.txt"
+     "full/decryption_full.txt"
     ],
     "reading": [
-     "reading.md",
-     "beling/results/m0271_reading.md",
-     "beling/results/round2_reading.md"
+     "reading.md"
     ],
     "translation": "translation.md",
     "language": "pt",
     "state": "read",
-    "read_share": 0.873,
-    "summary": "A Portuguese agent in the Dutch Republic, probably in 1657-59, reports that the Dutch are inflamed against Portugal and that the French ambassador de Thou is friendly and is working for a French mediation, with Comminges in Lisbon and Bordeaux in London; a confidant says the Dutch regret the war but must keep it up for reputation; the writer asks Your Excellency for advice and says only an envoy from the King, to treat of a settlement, can calm this fury. A cipher line on m0268 tells the addressee not to sign his letters. Ten code groups are open.",
+    "read_share": 0.937,
+    "summary": "Three letters from Holland, one dated 30 November 1657, probably from Jerónimo Nunes da Costa, Portuguese agent in Amsterdam, and probably to Francisco de Melo in London. The Dutch have turned to war with Portugal since the return of certain persons, probably their commissioners sent to Lisbon; the Brazil fleet has been met at sea. The French ambassador de Thou works for a mediation. The writer begs for an ambassador with powers from Lisbon and for the Protector's help. His letters are opened, he fears expulsion, and he asks for cipher and a cover address at his brothers-in-law, Francisco and Manuel Dias Jorge.",
     "reading_review": {
      "grade": "A",
      "by": "Claude Opus 5.5 (PR review on merge)",
      "date": "2026-10-27",
      "note": "Read as sentences against an independent decode of transcription.txt. Passages 1 (m0265.01-18, after the chego fix), 3 (m0268 line), 4 (m0269.02-12), 5 (m0269 last line) and 6 (m0273 last 12 lines) A; passage 2 (m0266.02-05, four lines, two fragments, a cut word) B. Covers only the ~45 transcribed lines (about 15% of cipher A)."
     },
-    "note": "Only about 45 of some 290 cipher lines are transcribed; the reading covers those lines. read_share is 1 - hole rate of research/reading_audit/v2_score.py on reading.md. The sentence check (docs/_check_reading.py) is low because the open code groups and names (Thou, Comminges, Bordeaux) and words outside the period Portuguese word list count as holes. m0265.02 'chego' (first person: the writer has come from The Hague) corrected from 'chegou' at the merge review, 27 Oct 2026. 12 Nov 2026 (Andrew Beling, beling/): all 250 lines now transcribed and decoded (beling/results/decode_all.txt); m0271 and the round-2 pages read in beling/results/m0271_reading.md and round2_reading.md, without a translation or a reading_review. read_share 0.873 is still that of reading.md."
-   },
-   {
-    "doc": "B",
-    "label": "Cipher B, Rome 1664: the glossed cipher runs of scans m0063 and m0062",
-    "transcription": ["beling/cipherB/m0063_runs.txt", "beling/cipherB/m0062_runs.txt"],
-    "decryption": "beling/results/cipherB_m0063.txt",
-    "language": "pt",
-    "state": "not prose",
-    "summary": "Short enciphered words and phrases inside clear Portuguese letters from Rome, each with a gloss of the time: do Papa, do Cardeal, ninguem, enemigo, nosso, publico, filho de hum ferreiro, protector. No connected text.",
-    "note": "Names and short phrases, not a text: every cipher run of m0063 (11 runs) and the six glossed runs of m0062, each with the gloss of the time, read by one reader. The decryption file is the letter table built from the m0063 glosses, its leave-one-out check and the decode of the runs (m0062 as a check: 48 of 53 groups known, all agree). The other cipher B pages (m0055-m0062 beyond these runs, m0065, m0069-75, m0098, m0113, m0116-117, m0170) are not transcribed. Cipher B is not counted in fraction_read."
+    "note": "Word count 1,782 of 1,901 (full/count.py). The reading_review below is of 27 Oct 2026 and covers only the first 45 or so lines; a new review is for the maintainers.",
+    "cipher_words": 1901,
+    "holes": 119
    }
   ],
   "key_file": [
-   "key.txt",
-   "beling/results/cipherB_m0063.txt"
+   "key.txt"
   ],
-  "notes": "Contributed by WAINUT (catalogue 390). Cipher A's key was recovered here from the ciphertext; the letters are read in part, and most of their lines are not yet transcribed. No earlier decipherment was found, but the search was light (Prestage and the published Sande correspondence not checked), so first_break = true stands until those are checked. If cipher A turns out to share a key with the MMCG 3L keys of catalogue 389 (miranda1660), that would bear on that target. 11-12 Nov 2026 (Andrew Beling, beling/): all 250 lines of cipher A transcribed (7,630 tokens) and two pre-registered held-out tests of key.txt passed (margins 0.416 and 0.317); cipher B is a homophonic letter substitution, its table built from the m0063 glosses and checked on m0062."
+  "notes": "Key and first lines by WAINUT (Oct 2026); all lines transcribed by Andrew Beling with AI agents (Nov 2026), read a second time, settled and counted (Jan 2027). Cipher B of the same volume has another key and is targets/sande1664.",
+  "key_evidence": "The first key was made from about 45 lines; two tests written down first (Nov 2026, beling/) decode 133 other lines with it, far above 200 shuffled keys, and it alone reads 1,700 of 1,901 words."
  }
 }
