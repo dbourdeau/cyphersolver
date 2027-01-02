@@ -1,11 +1,11 @@
 {
  "schema_version": 1,
  "target": "babbi1555",
- "title": "Francesco Babbi's figure cipher, Ferrara to Cosimo I, 1551-55 (lead 2347): key partly rebuilt from two decipherments of the time and tested twice under FreeTSA-stamped plans; the bare pages 445 c. 386 and 402 A c. 675 decoded, not read",
+ "title": "Francesco Babbi's figure cipher, Ferrara to Cosimo I, 1551-55 (leads 2347 and 2330): key rebuilt from decipherments of the time; the avviso of April 1555 and the page on Corsica read",
  "documents": [
   {
    "id": "445_386",
-   "read": "not read",
+   "read": "read",
    "shelfmark": "Archivio di Stato di Firenze, Mediceo del Principato, 445, c. 386r",
    "date": "[c. 14 Apr 1555]",
    "year": 1555,
@@ -19,16 +19,16 @@
    "pages": 1,
    "cleartext_in_document": "none",
    "length": {
-    "tokens": 626,
+    "tokens": 652,
     "unit": "symbols",
     "measured": false,
-    "file": "freeze/transcripts/S_445_386.txt"
+    "file": "round4/transcription_445_386.txt"
    },
    "transcription": {
     "by": "llm from images",
     "source": "ASF PAD viewer, IIIF full/max 2000 px, fetched by curl 28 Nov 2026",
     "image_quality": "good",
-    "notes": "Two blind AI transcriptions (helpers A and B, 69 disagreements by helper C's count), settled on the image by a third (helper C); 6 places open. Length is in written figures (symbols here), counted by count_words.py (every written figure or open place once; _check_profile.py --measure does not parse the dot notation)."
+    "notes": "Round 4: copied blind by an AI agent that saw neither key nor reading (round4/blind/), settled with the 4/9 shape rule found on the glossed pages; doubtful figures marked ?. Compared with the line images by a second agent. Length in written figures of the blind copy. The copies of 28 Nov 2026 stay in freeze/transcripts/."
    },
    "plaintext": {
     "location": [
@@ -39,7 +39,7 @@
   },
   {
    "id": "402A_675",
-   "read": "not read",
+   "read": "read",
    "shelfmark": "Archivio di Stato di Firenze, Mediceo del Principato, 402 A, c. 675r",
    "date": "[1553-1555?] (filed 9 May 1551)",
    "year": "unknown",
@@ -53,16 +53,16 @@
    "pages": 1,
    "cleartext_in_document": "none",
    "length": {
-    "tokens": 822,
+    "tokens": 857,
     "unit": "symbols",
     "measured": false,
-    "file": "freeze/transcripts/S_402A_675.txt"
+    "file": "round4/transcription_402A_675.txt"
    },
    "transcription": {
     "by": "llm from images",
     "source": "ASF PAD viewer, IIIF full/max 2000 px, fetched by curl 28 Nov 2026",
     "image_quality": "poor",
-    "notes": "Dark page. Two blind AI transcriptions (97 disagreements by helper C's count), settled by a third; 14 places open. Length is in written figures (symbols here), counted by count_words.py (every written figure or open place once; _check_profile.py --measure does not parse the dot notation)."
+    "notes": "Round 4: copied blind by an AI agent that saw neither key nor reading (round4/blind/), settled with the 4/9 shape rule found on the glossed pages; doubtful figures marked ?. Compared with the line images by a second agent. Length in written figures of the blind copy. The copies of 28 Nov 2026 stay in freeze/transcripts/."
    },
    "plaintext": {
     "location": [
@@ -247,9 +247,9 @@
    "homophonic",
    "nomenclator"
   ],
-  "summary": "A figure cipher in which a figure with a dot below is a one-figure letter symbol and undotted figures pair into two-figure symbols in alphabetical order (10 c ... 19 r), with a few homophones and word signs (92 che, 5y di, 66 questo).",
+  "summary": "A figure cipher told apart by dots: a figure with a dot below is one letter; other figures go in pairs, either letters in alphabetical order (10 c, 11 f, 12 g, 13 h, 14 l ... 19 r, with 20 e, 21 a, 24 l, 30 i, 40 o as second values) or words (42 che, 54 Duca, 67 with a dot above quel); a pair with a dot above each figure is a null.",
   "symbol_kind": "digits",
-  "distinct_symbols": 28,
+  "distinct_symbols": 48,
   "diacritics": {
    "used": true
   },
@@ -260,16 +260,16 @@
    "present": true
   },
   "nulls": {
-   "present": "unknown"
+   "present": true
   },
   "key_order": "alphabetical",
   "word_division": "none",
-  "notes": "Dots below are part of the sign. Two written shapes (y, u) are not settled as digits. 18 = q, 3. 8. = non and a dotted 2 = per are seen but not in the tables. 28 is the round-2 table's symbol count, not a count of the system."
+  "notes": "Dots below and above are part of the sign (52 with a dot above per, without cap.no). The shape labels y and u of rounds 1 and 2 are the figures 9 and 15. distinct_symbols is the number of rows of round4/key.tsv, not a count of the system."
  },
  "conditions": {
   "prior_solution": {
    "exists": "partial",
-   "where": "Decipherments of the time on separate slips for two other pages (445 c. 367r, 444 c. 126r) and interlinear words on 444 c. 113r; none for 445 c. 386 or 402 A c. 675. Catalogue entry 2564 mentions a 'Babbi KEY_v2' held by the maintainers' project (12 Nov 2026), not in the repository and not seen here; learned of only in the upstream recheck of about 22:45 UTC, after both tests.",
+   "where": "Decipherments of the time on separate slips for two other pages (445 c. 367r, 444 c. 126r) and interlinear words on 444 c. 113r; none for 445 c. 386 or 402 A c. 675. Catalogue entry 2564 mentions a 'Babbi KEY_v2' held by the maintainers' project (12 Nov 2026), not in the repository and not seen here; learned of only in the upstream recheck of about 22:45 UTC, after both tests. P. D. Gabbrielli's table of 1865 for Babbi (ASF; DECODE R6095, R6062) was seen only after the readings of 1 Jan 2027.",
    "found": "before attempt",
    "used": true
   },
@@ -289,7 +289,7 @@
    "claude-opus-5-5"
   ],
   "first_date": "2026-11-28",
-  "last_date": "2026-11-28"
+  "last_date": "2027-01-01"
  },
  "solution": [
   {
@@ -380,57 +380,104 @@
    "what": "67 = quel(lo), proposed by Jason Alan Merchant (issue #1650), checked against the repository's alignments: under 'che con quel cap.no' in align_445_368.txt L01 (20 92 93 67 52), and inside a quel/quello of the 126 slip at all four places of 67 in align_444_127.txt; 445 c. 386 L01 '[67] che scrissi hiero' fits 'quel che scrissi hieri'. The frozen tables are not changed.",
    "result": "worked"
   },
-  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class stays not read. No word was read or counted again.", "result": "partial"}
+  {
+   "date": "2027-01-01",
+   "kind": "verification",
+   "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class stays not read. No word was read or counted again.",
+   "result": "partial"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "key from source",
+   "technique": [
+    "plaintext matching",
+    "manual reconstruction"
+   ],
+   "what": "Round 4: the three glossed pages read again from the images with dots below and above and the figures 4, 9 and 15 kept apart; a new table with every value under a word of the time. Hashed before the blind copies were decoded (no outside stamp); two values withdrawn or split later, both lowering the count. Most of its values had been published by Jason Alan Merchant on 10 Dec 2026 and were known.",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "verification",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Table set against Jason Alan Merchant's alignment of 456 c. 281r, not used to build it: 241 of 249 signs agree, none disagree, 8 not in the table; best of 1,000 shuffled tables 81. The alignment is not checked on the image and its values were known beforehand. Planned letter 4-gram test of the bare pages: both above 1,000 shuffled tables, by a narrow margin.",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "transcription",
+   "what": "445 c. 386 and 402 A c. 675 copied again, blind to key and reading, by an AI agent; settled, and compared with all 32 line images by another agent.",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "reading",
+   "technique": [
+    "contextual inference"
+   ],
+   "what": "Both pages decoded with the round-4 table and read: 106 of 116 and 167 of 175 words (image alone 101 and 135; 105 and 161 with Jason Alan Merchant's published values and the round-2 table alone). Words recounted by an agent that did not build the work. No person has checked them.",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "verification",
+   "what": "Gabbrielli's table of 1865 for Babbi (DECODE R6095, twin R6062) compared after the readings were posted: 43 of 48 values agree, 5 differ or lack a dot, none changes a count. It fills nine open signs (112 of 116 and 172 of 175 words with it). A confirmation, not a proof: the table may be rebuilt from the letters.",
+   "result": "worked"
+  }
  ],
  "outcome": {
-  "class": "not read",
+  "class": "read in part",
   "key": "partial",
   "method": "key recovered based on adjacent plaintext",
-  "method_basis": "The table was rebuilt from two cipher pages of the same system and their decipherments of the time (445 cc. 368/367 by hand, 444 cc. 127/126 by EM alignment) and tested on held-out pages against decipherments of the time (444 c. 127 against slip c. 126; 444 c. 113 against its interlinear words); it was then applied unchanged to the bare pages 445 c. 386 and 402 A c. 675, which decode into phrases but not sentences.",
+  "method_basis": "The table was rebuilt from cipher pages of the same system and their decipherments of the time (445 cc. 368/367, 444 cc. 127/126, 444 c. 113) and agrees with a published alignment of another glossed page, 456 c. 281r, that was not used; it was then applied to the bare pages.",
   "contribution": [
    "transcription",
    "key recovered"
   ],
   "provenance": "contributed",
-  "fraction_read": "unknown",
+  "fraction_read": 0.883,
   "fraction_coherent": "unknown",
   "codes_open": {
-   "open": "unknown",
+   "open": 13,
    "total": "unknown",
    "tokens_open": "unknown"
   },
   "verification": [
    "contemporary decipherment"
   ],
-  "notes": "Decoded, not read. Strict count (count_words.py): 445 c. 386 75 of 120 words straight from the key (45 holes), 402 A c. 675 109 of 175 (66 holes); words decided by the two tied symbols (67, y.) are holes. Aside, superseded: the registered round-2 hand count was about 60 words of 3+ letters and 20 / 24 holes. Readings rest on one model reader. Probable dating, not a catalogue correction: 402 A c. 675 most likely of 1553-55, so probably misfiled under May 1551 (medium confidence). No person has checked any of it.",
+  "notes": "Strict count by words (round4/round4.py): 445 c. 386 106 of 116, 402 A c. 675 167 of 175; image alone 101 and 135; with the round-2 table and the values Jason Alan Merchant published on 10 Dec 2026 alone 105 and 161; with the round-2 table alone 76 and 119. With lead 2330's leaves on their recorded counts (91 of 101, 126 of 163, not counted again) 490 of 555 words; with 237r on the stricter recount (95 of 157) 459 of 549. Class read in part because 427 c. 237r is decoded, not read. With Gabbrielli's table of 1865 (DECODE R6095), seen after the readings: 112 of 116 and 172 of 175 (round4/with_gabbrielli.py); all shares recorded here are without it. codes_open counts the signs without a value in our key on the two bare pages and 427 c. 48r; with the table only 17^ is left. Probable dating, not a catalogue correction: 402 A c. 675 most likely of 1553-55, so probably misfiled under May 1551 (medium confidence). No person has checked any of it.",
   "texts": [
    {
     "doc": "445_386",
     "label": "445 c. 386r, avviso in cifra, [c. 14 Apr 1555]",
-    "transcription": "freeze/transcripts/S_445_386.txt",
-    "decryption": "freeze/babbi/round2/decode_445_386_round2.txt",
-    "reading": "reading/reading_445_386.md",
-    "state": "decoded, not read",
+    "transcription": "round4/transcription_445_386.txt",
+    "decryption": "round4/decryption_445_386.txt",
+    "reading": "round4/reading/reading_445_386.md",
+    "state": "read",
     "language": "it",
-    "cipher_words": 120,
-    "holes": 45,
-    "read_share": 0.625,
-    "summary": "News from Ferrara: the creation of the new [pope] (Marcellus II, elected 9 Apr 1555?) has been received with displeasure (the phrases suggest; 'maggior' is a hole); after the creation things are desperate. Phrases only; 'papa' is not in the decode.",
-    "note": "read_share is the share of words straight from the key (count_words.py), not a reading share."
+    "cipher_words": 116,
+    "holes": 10,
+    "read_share": 0.914,
+    "summary": "Babbi corrects his report of the day before: Ercole II d'Este is not pleased but deeply displeased by the election of the new {Pope} (probably Marcellus II, elected 9 April 1555). He had wanted his brother (probably Cardinal Ippolito d'Este) or someone who would follow the King's wishes, and has heard that Cosimo had a large part in the choice.",
+    "note": "Our key alone: 106 of 116 words; the counts in this entry are those. With Gabbrielli's table of 1865 (DECODE R6095), whose words stand in braces: 112 of 116. The sense of 'si e racapitulato' and 'senza alcun respetto' is not certain.",
+    "translation": "Notwithstanding what I wrote yesterday of the pleasure this Duke had felt at the creation of the new {Pope}, let Your Excellency believe quite the contrary, and that he has had the greatest displeasure in the world. {Because} besides that it has been gone over again that his brother ought to be it in any case, or another who would go along with the wishes of the King, without any scruple, it displeases him all the more {the more} he has heard that this one was created with much participation of Your Excellency, and that you [?there] are to have great influence with him, and he himself none, having no familiarity with him. And I see that since the creation of the {Pope} he holds the affairs of {Siena} as [?desperate], for {the French}, which weigh upon him to the very soul."
    },
    {
     "doc": "402A_675",
     "label": "402 A c. 675r, undated, filed 9 May 1551",
-    "transcription": "freeze/transcripts/S_402A_675.txt",
-    "decryption": "freeze/babbi/round2/decode_402A_675_round2.txt",
-    "reading": "reading/reading_402A_675.md",
-    "state": "decoded, not read",
+    "transcription": "round4/transcription_402A_675.txt",
+    "decryption": "round4/decryption_402A_675.txt",
+    "reading": "round4/reading/reading_402A_675.md",
+    "state": "read",
     "language": "it",
     "cipher_words": 175,
-    "holes": 66,
-    "read_share": 0.623,
-    "summary": "Talk of fifty thousand scudi and the 'impresa di Corsica', and of a man the writer watches; most likely of 1553-55 (the French-Ottoman attack on Corsica began in August 1553), misfiled under May 1551.",
-    "note": "read_share is the share of words straight from the key (count_words.py), not a reading share."
+    "holes": 8,
+    "read_share": 0.954,
+    "summary": "Babbi passes on what 'il Sala' told a friend in secret: that this Duke (Ercole II d'Este) has three times helped the King (of France, by Gabbrielli's table), in all with 150,000 scudi, in affairs that would otherwise have been lost, 50,000 of them for the Corsican enterprise, and that he is consulted daily by the {cardinal} and by Monsignor de Termes; he warns Cosimo that helping the Emperor would be reported everywhere. Most likely of 1553-55, misfiled under May 1551.",
+    "note": "Our key alone: 167 of 175 words; the counts in this entry are those. With Gabbrielli's table of 1865 (DECODE R6095), whose words stand in braces: 172 of 175. 'This man' (costui) and the person who advises are taken to be the Duke; the text could also mean il Sala.",
+    "translation": "Il Sala, as I wrote, came back from {France}; he has told a friend of his in secret that this Duke has on three occasions served the King with a hundred and fifty thousand scudi for these affairs of {Italy}, which would have been lost had it not been for this money, nor would the enterprise of Corsica have been undertaken, for which the Duke paid out fifty thousand scudi. And it is a good while since I noticed that this man was serving with money, but he does his business so cautiously that a man like me cannot so easily watch for it or guess it. He does not for all that fail to show that this ambition of {the French} does not displease him, but I know for certain that he nowadays advises on everything, and neither the {cardinal} nor Monsignor de Termes moves a step without his counsel. If Your Excellency did such a thing, or at this [?time] served [?] the Emperor, to whom you have many obligations of money or otherwise, and it came to the notice of this {lord}, he would not fail to give notice of it everywhere that he thought he could harm you."
    },
    {
     "doc": "427_48",
@@ -451,7 +498,7 @@
      "date": "2026-12-10",
      "note": "Read as sentences against the decode re-derived here from the Pass-2 cut; the reading follows the decode except at its ten marked holes. 91 read of 101 total cipher words on the contributor's marks; about 50% if every word resting on a sign outside the frozen round-2 table is counted as a hole. Transcription and added values not checked on the image."
     },
-    "note": "Jason Alan Merchant (issue #1650), with Gemini and Claude. Decoded with the round-2 table plus untested values (18, 30, 40, 11, 22, 50 from his 456 c. 281r alignment, 9u = o) and word signs (38 non, 52 per, 53 come, 67 quel, 68 quale, 72 qua, 84 Duca, 93 con, y3 il, 23 et)."
+    "note": "Jason Alan Merchant (issue #1650), with Gemini and Claude. Decoded with the round-2 table plus untested values (18, 30, 40, 11, 22, 50 from his 456 c. 281r alignment, 9u = o) and word signs (38 non, 52 per, 53 come, 67 quel, 68 quale, 72 qua, 84 Duca, 93 con, y3 il, 23 et). 1 Jan 2027: round 4 and Gabbrielli's table fill 52 capitano, 36^ Marchese, 72^ Qui (twice), 73^ Quando and 69 Francesi: 97 of 101 words. The entry keeps the count of 10 Dec."
    },
    {
     "doc": "427_237",
@@ -465,10 +512,13 @@
     "holes": 37,
     "read_share": 0.773,
     "summary": "Intelligence from Ferrara: spies set by this Duke, the restitution of something he held in this state, Sebastiano dal Bagnio, Vergilio dalla Riva, couriers three times a day to the bishop of Lodève (phrases; many restorations).",
-    "note": "Jason Alan Merchant (issue #1650). Counted here on his line-by-line reading: 37 holes of 163 words, 24 of them one-figure restorations or doubts; he gives about 90%. The raw decode needs many one-figure emendations."
+    "note": "Jason Alan Merchant (issue #1650). Counted here on his line-by-line reading: 37 holes of 163 words, 24 of them one-figure restorations or doubts; he gives about 90%. The raw decode needs many one-figure emendations. Recounted on 1 Jan 2027 with the round-4 key and every restored letter a hole: 95 of 157 (round4/recount_427_237r.py); the entry keeps the count of 10 Dec. With Gabbrielli's table 100 of 157."
    }
   ],
-  "key_file": "key.tsv",
+  "key_file": [
+   "round4/key.tsv",
+   "round4/gabbrielli_r6095.tsv"
+  ],
   "credits": [
    {
     "who": "ajbeling",
@@ -481,6 +531,12 @@
     "role": "transcription",
     "note": "Andrew Beling, with AI agents: two blind transcriptions of five cipher pages, settled on the images",
     "date": "2026-11-28"
+   },
+   {
+    "who": "ajbeling",
+    "role": "solution",
+    "note": "Andrew Beling, with AI agents: round 4: both pages copied again with the figures 4, 9 and 15 told apart; values danari, Re, Imperatore, Monsignor, qua, Venetia, Mirandola; readings and translations of 445 c. 386 and 402 A c. 675",
+    "date": "2027-01-01"
    },
    {
     "who": "contemporary",
@@ -502,6 +558,12 @@
    },
    {
     "who": "jasonm-ai",
+    "role": "key or decipherment used",
+    "note": "Jason Alan Merchant, issue #1650 and gist, 10 Dec 2026: the dots-above rules and the values q, i (30), o (40), f, z, u (50), non, per, come, più, quel, quale, V. Ecc.a, con, il, et, Duca, published before round 4; with the round-2 table they alone give 266 of the 291 words of 445 c. 386 and 402 A c. 675",
+    "date": "2026-12-10"
+   },
+   {
+    "who": "jasonm-ai",
     "role": "solution",
     "note": "Jason Alan Merchant, with Google Gemini and Anthropic Claude: lead 2330 (427 cc. 48r, 237r) decoded in the round-2 table with added values; 67 = quel; the 456 c. 281r addendum (issue #1650)",
     "date": "2026-12-10"
@@ -511,29 +573,47 @@
     "role": "transcription",
     "note": "Jason Alan Merchant, with Google Gemini: 427 cc. 48r and 237r, and the 456 c. 281r alignment",
     "date": "2026-12-10"
+   },
+   {
+    "who": "gabbrielli",
+    "role": "key or decipherment used",
+    "note": "Pietro Domenico Gabbrielli, Alfabeti delle Cifre del Carteggio Universale di Cosimo I (ASF, 1865), table 'Babbi Francesco': fills nine signs, counted apart",
+    "date": "1865"
+   },
+   {
+    "who": "decode",
+    "role": "pointer",
+    "note": "DECODE, records R6095 and R6062 (photographs of the table); transcription shared with DECODE's permission, Beáta Megyesi, 10 Dec 2026",
+    "date": "2027-01-01"
    }
   ],
   "gaps": [
    {
-    "item": "445 c. 386 and 402 A c. 675: the holes marked in reading/ (45 and 66 words)",
-    "blocker": "needs-physical-access",
-    "detail": "symbols with no value (77, 87, 7. on 675; 77, 27 on 386); 'non', 'per' and 18 = q seen but not in the tables; the ASF key register (Cifrari, F. III) is not online; the 'Babbi KEY_v2' named in catalogue 2564 is untried (learned of after both tests)"
+    "item": "445 c. 386: 4 words (10 with our key alone)",
+    "blocker": "illegible",
+    "detail": "Two first figures of lines hidden in the binding; two words written with a letter missing or wrong. No other image."
    },
    {
-    "item": "402 A c. 675: 14 open places in the settled transcription",
+    "item": "402 A c. 675: 3 words (8 with our key alone)",
     "blocker": "illegible",
-    "detail": "dark page, spread ink, no other image"
+    "detail": "Two blots, and 17 with one dot at the very end, which is in no table. No other image."
+   },
+   {
+    "item": "The nine signs filled only from Gabbrielli's table of 1865",
+    "blocker": "no-key-material",
+    "detail": "The table may be rebuilt from these letters; no period key is known to us."
    },
    {
     "item": "402 A c. 675: the date",
     "blocker": "no-key-material",
-    "detail": "rests on two decoded phrases; no outside source found"
+    "detail": "Corsica, the King's war and Monsignor de Termes point to 1553-55; no outside source found."
    },
    {
-    "item": "lead 2330, 427 cc. 48r and 237r: open signs, added values outside the frozen table, 37 holes on 237r",
+    "item": "lead 2330: 427 c. 237r, 57 to 62 holes of 157 words on the strict count; 427 c. 48r, four words with a wrong letter",
     "blocker": "workable",
-    "detail": "A third frozen round with 67 = quel, 18 = q and the 281r values, tested on a glossed page not used to build it; an image check of the Gemini transcriptions (the PAD images are public; only this session's network refused the archive host)."
+    "detail": "Only the images are missing (ASF PAD ids 579478 and 579100; the server did not answer on 1 Jan 2027, no copy held). c. 237r gives 95 of 157 words with our key and 100 with Gabbrielli's table on Merchant's transcription."
    }
-  ]
+  ],
+  "key_evidence": "Every value in round4/key.tsv stands under a word of the time on 444 c. 127, 445 c. 368 or 444 c. 113, not on the pages read; 241 of 249 signs of the alignment of 456 c. 281r agree and none disagree. Gabbrielli's table of 1865 (DECODE R6095), seen after the readings, has the same value for 43 of 48 signs; it may itself be rebuilt from these letters."
  }
 }
