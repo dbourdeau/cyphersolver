@@ -55,3 +55,14 @@ Written 11 Dec 2026 by the main agent from the shapes on Gabbrielli's key 5 page
 | `phi3` | a phi-like loop followed by a 3 (φ3) |
 
 Clear Italian words between cipher signs: write them in curly braces, `{e}`.
+
+## Corrections, 2 Jan 2027 (after the two blind shape readings, `verification/shapes/`)
+
+The table above is the list the first readers used and is kept as it was. Three descriptions in it misled them:
+
+| name | what Gabbrielli's page (1863-64) and the letters show |
+|---|---|
+| `hbar` | a stem standing on two arched legs, like a λ with curved feet; not an h with a bar. The hand does not keep it apart from `lambda` |
+| `lambda` | the same kind of fork with straight legs; the two are close in this hand |
+| `8` | often written with a gap in the upper loop, so that it looks like an open S (`NEW:S` in the first transcriptions) |
+| `phook` | in R3767 laid flat, the stroke passing over the loop (`otail` in the first transcription of R3767) |
