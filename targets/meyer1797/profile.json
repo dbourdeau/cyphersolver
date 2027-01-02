@@ -1,8 +1,43 @@
 {
  "schema_version": 1,
  "target": "meyer1797",
- "title": "Casparus Meyer, Batavian minister in Paris, to The Hague: 22 cipher letters, August 1796 to November 1797, in a code of numbers with marks (NL-HaNA 2.01.08, inv. 206, 207 and 208)",
+ "title": "The Batavian ministers in Paris, Meyer and (once) Blauw, to The Hague: 23 cipher letters, April 1796 to November 1797, in a code of numbers with marks (NL-HaNA 2.01.08, inv. 205 to 208)",
  "documents": [
+  {
+   "id": "96N1",
+   "read": "read",
+   "shelfmark": "Nationaal Archief, The Hague, 2.01.08 (Ministerie van Buitenlandse Zaken), inv. 205, scans 0060R-0061L, 0063R-0064L, N° 1",
+   "date": "4 April 1796",
+   "year": 1796,
+   "country": "Netherlands",
+   "route": "Jacobus Blauw and Casparus Meyer, ministers in Paris -> the President of the National Assembly, The Hague",
+   "places": {
+    "from": "Paris",
+    "to": "The Hague"
+   },
+   "language": "Dutch",
+   "pages": 4,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "Clear copy of the time, inv. 205, scan 0061R-0063L"
+   },
+   "length": {
+    "tokens": 720,
+    "distinct": 513,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Nationaal Archief, open scans of 2.01.08, inv. 205",
+    "image_quality": "good",
+    "notes": "Two copies, the second by an agent that saw only the scans (transcription_second.txt)."
+   }
+  },
   {
    "id": "96N2",
    "read": "read",
@@ -786,7 +821,7 @@
    "width": "1-4",
    "separation": "dots"
   },
-  "distinct_symbols": 1717,
+  "distinct_symbols": 1869,
   "diacritics": {
    "used": true,
    "note": "The mark over the number is part of the sign."
@@ -821,12 +856,13 @@
    "known plaintext"
   ],
   "attack": "known plaintext",
-  "human_role": "Andrew Beling set the task and the rules. AI agents found the letters, copied them, rebuilt the code, tested it and wrote the folder. An independent AI check, in two parts, covered all 22 letters. No person has compared the readings with the scans.",
+  "human_role": "Andrew Beling set the task and the rules. AI agents found the letters, copied them, rebuilt the code, tested it and wrote the folder. An independent AI check, in three parts, covered all 23 letters. No person has compared the readings with the scans.",
   "tools": [
    "Python (alignment by expectation maximisation)",
    "docs/_replay.py",
    "docs/_validate.py",
-   "targets/meyer1797/heldout.py"
+   "targets/meyer1797/heldout.py",
+   "targets/meyer1797/score_n1.py"
   ],
   "models": [
    "claude-opus-5-6"
@@ -838,7 +874,7 @@
   {
    "date": "2027-01-01",
    "kind": "literature search",
-   "what": "Repository (targets, catalogue, leads, pull requests, issues), DataCite and a web search: no entry for Meyer's cipher letters. Colenbrander, Gedenkstukken II (1906), searched in its machine-read text on 2 January 2027: none of the 22 letters found. Its note on p. 553 cites Meyer's ordinary letter in clear of 20 October 1797 (N° 213, inv. 208, scan 0408R), so Colenbrander knew that volume.",
+   "what": "Repository (targets, catalogue, leads, pull requests, issues), DataCite and a web search: no entry for Meyer's cipher letters. Colenbrander, Gedenkstukken II (1906), searched in its machine-read text on 2 January 2027: none of the 23 letters found. Its note on p. 553 cites Meyer's ordinary letter in clear of 20 October 1797 (N° 213, inv. 208, scan 0408R), so Colenbrander knew that volume.",
    "result": "worked"
   },
   {
@@ -865,7 +901,7 @@
    "technique": [
     "statistical test"
    ],
-   "what": "heldout.py, letters of 1797. N° 5 with a key that had not seen it: 74 of the 79 signs that had a value were right (1,000 shuffled keys: 9 at most). N° 11, whose clear copy had not been found: 109 of 121 right (10 at most).",
+   "what": "heldout.py, letters of 1797. N° 5 with a key that had not seen it: 73 of the 79 signs that had a value were right (1,000 shuffled keys: 9 at most). N° 11, whose clear copy had not been found: 109 of 121 right (10 at most).",
    "result": "worked"
   },
   {
@@ -889,25 +925,34 @@
    "technique": [
     "statistical test"
    ],
-   "what": "Each letter left out in turn and read with a key made from the others, with no cut set by hand: 1819 of 2949 words (61.7%) wholly right. This is the fair figure for the key; the share the full key gives only measures its fit to its own letters.",
+   "what": "Each letter left out in turn and read with a key made from the others, with no cut set by hand: 2229 of 3497 words (63.7%) wholly right. This is the fair figure for the key; the share the full key gives only measures its fit to its own letters.",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-02",
+   "kind": "verification",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "N° 1 of 1796, found last. Our cipher copy and a reading with the table of the other 22 letters, with guesses, were hashed before the clear copy was opened (our own machine, no outside time stamp; one line of the clear copy had been in sight). After that, by script with no cut or spelling chosen (score_n1.py), against the 567 words of the clear copy: table of the other 22 letters 333 right, 59 wrong, 175 open; frozen table of N° 2 to 12 of 1797 285 right, 47 wrong, 235 open; shuffled tables at most 37. The hashed reading: 380 right, 105 wrong, 82 open.",
    "result": "worked"
   },
   {
    "date": "2027-01-02",
    "kind": "transcription",
-   "what": "Second copy of all 22 cipher texts from the scans alone: 3,932 of 3,936 signs the same; the others were looked at again. The clear copies were also typed a second time from the scans alone.",
+   "what": "Second copy of all 23 cipher texts from the scans alone: 4,652 of 4,656 signs the same; the others were looked at again. The clear copies were also typed a second time from the scans alone.",
    "result": "worked"
   },
-  {"date": "2027-01-02", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 3935 tokens, 1717 types, nl-modern order 4: reading -2.418 per letter; random keys -2.801 (z 11.3); key annealed onto shuffled ciphertext best -2.284 (mean -2.29, z -29.0); annealer on the real text -2.291. Verdict: underdetermined.", "result": "partial"}
+  {"date": "2027-01-02", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 4655 tokens, 1869 types, nl-modern order 4: reading -2.411 per letter; random keys -2.832 (z 11.9); key annealed onto shuffled ciphertext best -2.292 (mean -2.303, z -11.5); annealer on the real text -2.305. Verdict: underdetermined.", "result": "partial"}
  ],
- "outcome": {"validation": {"date": "2027-01-02", "model": "nl-modern", "file": "validation.tsv", "tokens": 3935, "types": 1717, "tokens_per_type": 2.29, "score": -2.418, "nulls": {"random keys": {"n": 200, "mean": -2.801, "sd": 0.034, "max": -2.705, "z": 11.3, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -2.29, "sd": 0.004, "max": -2.284, "z": -29.0, "p": 1.0}}, "power": -2.291, "verdict": "underdetermined", "notes": "claimed per-occurrence score -2.386; polyphony 0.061; 1 unread tokens left out; annealer on the real text from random keys reached -2.291"}, 
+ "outcome": {"validation": {"date": "2027-01-02", "model": "nl-modern", "file": "validation.tsv", "tokens": 4655, "types": 1869, "tokens_per_type": 2.49, "score": -2.411, "nulls": {"random keys": {"n": 200, "mean": -2.832, "sd": 0.035, "max": -2.745, "z": 11.9, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -2.303, "sd": 0.009, "max": -2.292, "z": -11.5, "p": 1.0}}, "power": -2.305, "verdict": "underdetermined", "notes": "claimed per-occurrence score -2.388; polyphony 0.058; 1 unread tokens left out; annealer on the real text from random keys reached -2.305"}, 
   "class": "already solved",
   "key": "partial",
   "first_break": false,
   "method": "read from existing decipherment",
-  "method_basis": "All 22 letters have a clear copy of the time. The code was rebuilt from them.",
+  "method_basis": "All 23 letters have a clear copy of the time. The code was rebuilt from them.",
   "key_file": "key.tsv",
-  "key_evidence": "Letters the key had not seen: 326 of 556 words wholly right with a frozen table (six letters); 1819 of 2949 words (61.7%) with each letter left out in turn; shuffled keys give next to nothing.",
+  "key_evidence": "Letters the key had not seen: 326 of 556 words wholly right with a frozen table (six letters); 2229 of 3497 words (63.7%) with each letter left out in turn; shuffled keys give next to nothing.",
   "contribution": [
    "transcription",
    "key recovered"
@@ -915,7 +960,7 @@
   "fraction_read": 1.0,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "The clear copies give all 2949 words. The rebuilt key gives 2724 of them (92.4%) by itself, which only measures the fit to its own letters; 1819 of 2949 words (61.7%) with a key that has not seen the letter; 1990 (67.5%) use only values that are found in another letter as well.",
+  "fraction_read_source": "The clear copies give all 3497 words. The rebuilt key gives 3247 of them (92.9%) by itself, which only measures the fit to its own letters; 2229 of 3497 words (63.7%) with a key that has not seen the letter; 2451 (70.1%) use only values that are found in another letter as well.",
   "verification": ["independent clear copy", "key confirms"],
   "provenance": "contributed",
   "credits": [
@@ -923,13 +968,13 @@
     "who": "contemporary",
     "role": "prior solution",
     "date": "1796-1797",
-    "note": "Clear copies in inv. 206, 207 and 208, some headed 'van den Minister Meyer'."
+    "note": "Clear copies in inv. 205 to 208, some headed 'van den Minister Meyer'."
    },
    {
     "who": "colenbrander",
     "role": "pointer",
     "date": "1906",
-    "note": "Used inv. 208 for Gedenkstukken II (p. 553 cites Meyer's ordinary letter of 20 October 1797) and may have read the clear copies there. None of the 22 letters was found printed."
+    "note": "Used inv. 208 for Gedenkstukken II (p. 553 cites Meyer's ordinary letter of 20 October 1797) and may have read the clear copies there. None of the 23 letters was found printed there."
    },
    {
     "who": "ajbeling",
@@ -940,14 +985,9 @@
   ],
   "gaps": [
    {
-    "item": "N° 1 of 1796, before 8 August",
-    "blocker": "needs-physical-access",
-    "detail": "Not in inv. 206; all scans of inv. 206, 207 and 208 were looked through. Meyer's own papers (Nationaal Archief 1.02.14, inv. 598 and others) may hold a draft; they are not scanned."
-   },
-   {
     "item": "Values found in one letter only, and the exact split of some words into syllables (grade B and C in key.tsv)",
     "blocker": "open-codes",
-    "detail": "More letters in this code, or the code book, would settle them."
+    "detail": "More letters in this code, or the code book, would settle them. Meyer's own papers (Nationaal Archief 1.02.14, inv. 598 and others) may hold the book; they are not scanned."
    },
    {
     "item": "The first seven signs of N° 11",
@@ -956,6 +996,22 @@
    }
   ],
   "texts": [
+   {
+    "doc": "96N1",
+    "label": "N° 1, 4 April 1796",
+    "state": "read",
+    "language": "nl",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "contemporary": "contemporary.txt",
+    "summary": "A French landing in Ireland is being prepared at Brest; Blauw and Meyer fear that the fleet the Batavians are asked to pay for will serve it, and still advise bringing together the three millions.",
+    "cipher_words": 548,
+    "holes": 0,
+    "read_share": 1.0,
+    "note": "Known in clear at the time. The key gives 530 of 548 words by itself; 375 of them with values that are all found in another letter too. Read with a key made from the other letters only, 326 of 548 words come out right."
+   },
    {
     "doc": "96N2",
     "label": "N° 2, 8 August 1796",
@@ -970,7 +1026,7 @@
     "cipher_words": 154,
     "holes": 0,
     "read_share": 1.0,
-    "note": "Known in clear at the time. The key gives 147 of 154 words by itself; 105 of them with values that are all found in another letter too. Read with a key made from the other letters only, 101 of 154 words come out right."
+    "note": "Known in clear at the time. The key gives 145 of 154 words by itself; 110 of them with values that are all found in another letter too. Read with a key made from the other letters only, 101 of 154 words come out right."
    },
    {
     "doc": "96N3",
@@ -986,7 +1042,7 @@
     "cipher_words": 151,
     "holes": 0,
     "read_share": 1.0,
-    "note": "Known in clear at the time. The key gives 139 of 151 words by itself; 106 of them with values that are all found in another letter too. Read with a key made from the other letters only, 102 of 151 words come out right."
+    "note": "Known in clear at the time. The key gives 137 of 151 words by itself; 109 of them with values that are all found in another letter too. Read with a key made from the other letters only, 104 of 151 words come out right."
    },
    {
     "doc": "96N4",
@@ -1002,7 +1058,7 @@
     "cipher_words": 87,
     "holes": 0,
     "read_share": 1.0,
-    "note": "Known in clear at the time. The key gives 81 of 87 words by itself; 58 of them with values that are all found in another letter too. Read with a key made from the other letters only, 56 of 87 words come out right."
+    "note": "Known in clear at the time. The key gives 80 of 87 words by itself; 59 of them with values that are all found in another letter too. Read with a key made from the other letters only, 59 of 87 words come out right."
    },
    {
     "doc": "96N5",
@@ -1018,7 +1074,7 @@
     "cipher_words": 44,
     "holes": 0,
     "read_share": 1.0,
-    "note": "Known in clear at the time. The key gives 41 of 44 words by itself; 32 of them with values that are all found in another letter too. Read with a key made from the other letters only, 31 of 44 words come out right."
+    "note": "Known in clear at the time. The key gives 40 of 44 words by itself; 33 of them with values that are all found in another letter too. Read with a key made from the other letters only, 32 of 44 words come out right."
    },
    {
     "doc": "96N6",
@@ -1034,7 +1090,7 @@
     "cipher_words": 211,
     "holes": 0,
     "read_share": 1.0,
-    "note": "Known in clear at the time. The key gives 200 of 211 words by itself; 151 of them with values that are all found in another letter too. Read with a key made from the other letters only, 136 of 211 words come out right."
+    "note": "Known in clear at the time. The key gives 200 of 211 words by itself; 158 of them with values that are all found in another letter too. Read with a key made from the other letters only, 145 of 211 words come out right."
    },
    {
     "doc": "96N7",
@@ -1050,7 +1106,7 @@
     "cipher_words": 62,
     "holes": 0,
     "read_share": 1.0,
-    "note": "Known in clear at the time. The key gives 57 of 62 words by itself; 38 of them with values that are all found in another letter too. Read with a key made from the other letters only, 37 of 62 words come out right."
+    "note": "Known in clear at the time. The key gives 55 of 62 words by itself; 39 of them with values that are all found in another letter too. Read with a key made from the other letters only, 39 of 62 words come out right."
    },
    {
     "doc": "96N8",
@@ -1066,7 +1122,7 @@
     "cipher_words": 45,
     "holes": 0,
     "read_share": 1.0,
-    "note": "Known in clear at the time. The key gives 42 of 45 words by itself; 38 of them with values that are all found in another letter too. Read with a key made from the other letters only, 34 of 45 words come out right."
+    "note": "Known in clear at the time. The key gives 42 of 45 words by itself; 40 of them with values that are all found in another letter too. Read with a key made from the other letters only, 38 of 45 words come out right."
    },
    {
     "doc": "96N9",
@@ -1082,7 +1138,7 @@
     "cipher_words": 247,
     "holes": 0,
     "read_share": 1.0,
-    "note": "Known in clear at the time. The key gives 231 of 247 words by itself; 161 of them with values that are all found in another letter too. Read with a key made from the other letters only, 145 of 247 words come out right."
+    "note": "Known in clear at the time. The key gives 233 of 247 words by itself; 168 of them with values that are all found in another letter too. Read with a key made from the other letters only, 152 of 247 words come out right."
    },
    {
     "doc": "N1",
@@ -1098,7 +1154,7 @@
     "cipher_words": 58,
     "holes": 0,
     "read_share": 1.0,
-    "note": "Known in clear at the time. The key gives 55 of 58 words by itself; 46 of them with values that are all found in another letter too. Read with a key made from the other letters only, 43 of 58 words come out right."
+    "note": "Known in clear at the time. The key gives 54 of 58 words by itself; 47 of them with values that are all found in another letter too. Read with a key made from the other letters only, 43 of 58 words come out right."
    },
    {
     "doc": "N2",
@@ -1114,7 +1170,7 @@
     "cipher_words": 110,
     "holes": 0,
     "read_share": 1.0,
-    "note": "Known in clear at the time. The key gives 100 of 110 words by itself; 80 of them with values that are all found in another letter too. Read with a key made from the other letters only, 69 of 110 words come out right."
+    "note": "Known in clear at the time. The key gives 101 of 110 words by itself; 83 of them with values that are all found in another letter too. Read with a key made from the other letters only, 73 of 110 words come out right."
    },
    {
     "doc": "N3",
@@ -1130,7 +1186,7 @@
     "cipher_words": 274,
     "holes": 0,
     "read_share": 1.0,
-    "note": "Known in clear at the time. The key gives 258 of 274 words by itself; 193 of them with values that are all found in another letter too. Read with a key made from the other letters only, 172 of 274 words come out right."
+    "note": "Known in clear at the time. The key gives 255 of 274 words by itself; 203 of them with values that are all found in another letter too. Read with a key made from the other letters only, 184 of 274 words come out right."
    },
    {
     "doc": "N4",
@@ -1146,7 +1202,7 @@
     "cipher_words": 123,
     "holes": 0,
     "read_share": 1.0,
-    "note": "Known in clear at the time. The key gives 114 of 123 words by itself; 76 of them with values that are all found in another letter too. Read with a key made from the other letters only, 66 of 123 words come out right."
+    "note": "Known in clear at the time. The key gives 113 of 123 words by itself; 81 of them with values that are all found in another letter too. Read with a key made from the other letters only, 70 of 123 words come out right."
    },
    {
     "doc": "N5",
@@ -1162,7 +1218,7 @@
     "cipher_words": 95,
     "holes": 0,
     "read_share": 1.0,
-    "note": "Known in clear at the time. The key gives 88 of 95 words by itself; 69 of them with values that are all found in another letter too. Read with a key made from the other letters only, 64 of 95 words come out right."
+    "note": "Known in clear at the time. The key gives 88 of 95 words by itself; 71 of them with values that are all found in another letter too. Read with a key made from the other letters only, 66 of 95 words come out right."
    },
    {
     "doc": "N6",
@@ -1178,7 +1234,7 @@
     "cipher_words": 226,
     "holes": 0,
     "read_share": 1.0,
-    "note": "Known in clear at the time. The key gives 202 of 226 words by itself; 136 of them with values that are all found in another letter too. Read with a key made from the other letters only, 127 of 226 words come out right."
+    "note": "Known in clear at the time. The key gives 202 of 226 words by itself; 150 of them with values that are all found in another letter too. Read with a key made from the other letters only, 138 of 226 words come out right."
    },
    {
     "doc": "N6PS",
@@ -1194,7 +1250,7 @@
     "cipher_words": 51,
     "holes": 0,
     "read_share": 1.0,
-    "note": "Known in clear at the time. The key gives 46 of 51 words by itself; 34 of them with values that are all found in another letter too. Read with a key made from the other letters only, 32 of 51 words come out right."
+    "note": "Known in clear at the time. The key gives 47 of 51 words by itself; 35 of them with values that are all found in another letter too. Read with a key made from the other letters only, 33 of 51 words come out right."
    },
    {
     "doc": "N7",
@@ -1210,7 +1266,7 @@
     "cipher_words": 122,
     "holes": 0,
     "read_share": 1.0,
-    "note": "Known in clear at the time. The key gives 109 of 122 words by itself; 91 of them with values that are all found in another letter too. Read with a key made from the other letters only, 81 of 122 words come out right."
+    "note": "Known in clear at the time. The key gives 110 of 122 words by itself; 91 of them with values that are all found in another letter too. Read with a key made from the other letters only, 83 of 122 words come out right."
    },
    {
     "doc": "N8",
@@ -1226,7 +1282,7 @@
     "cipher_words": 187,
     "holes": 0,
     "read_share": 1.0,
-    "note": "Known in clear at the time. The key gives 174 of 187 words by itself; 123 of them with values that are all found in another letter too. Read with a key made from the other letters only, 115 of 187 words come out right."
+    "note": "Known in clear at the time. The key gives 175 of 187 words by itself; 131 of them with values that are all found in another letter too. Read with a key made from the other letters only, 122 of 187 words come out right."
    },
    {
     "doc": "N9",
@@ -1242,7 +1298,7 @@
     "cipher_words": 139,
     "holes": 0,
     "read_share": 1.0,
-    "note": "Known in clear at the time. The key gives 124 of 139 words by itself; 86 of them with values that are all found in another letter too. Read with a key made from the other letters only, 75 of 139 words come out right."
+    "note": "Known in clear at the time. The key gives 123 of 139 words by itself; 88 of them with values that are all found in another letter too. Read with a key made from the other letters only, 81 of 139 words come out right."
    },
    {
     "doc": "N10",
@@ -1258,7 +1314,7 @@
     "cipher_words": 106,
     "holes": 0,
     "read_share": 1.0,
-    "note": "Known in clear at the time. The key gives 95 of 106 words by itself; 69 of them with values that are all found in another letter too. Read with a key made from the other letters only, 65 of 106 words come out right."
+    "note": "Known in clear at the time. The key gives 94 of 106 words by itself; 70 of them with values that are all found in another letter too. Read with a key made from the other letters only, 65 of 106 words come out right."
    },
    {
     "doc": "N11",
@@ -1274,7 +1330,7 @@
     "cipher_words": 188,
     "holes": 0,
     "read_share": 1.0,
-    "note": "Known in clear at the time. The key gives 176 of 188 words by itself; 116 of them with values that are all found in another letter too. Read with a key made from the other letters only, 107 of 188 words come out right."
+    "note": "Known in clear at the time. The key gives 174 of 188 words by itself; 123 of them with values that are all found in another letter too. Read with a key made from the other letters only, 110 of 188 words come out right."
    },
    {
     "doc": "N12",
@@ -1290,7 +1346,7 @@
     "cipher_words": 169,
     "holes": 0,
     "read_share": 1.0,
-    "note": "Known in clear at the time. The key gives 150 of 169 words by itself; 119 of them with values that are all found in another letter too. Read with a key made from the other letters only, 107 of 169 words come out right."
+    "note": "Known in clear at the time. The key gives 154 of 169 words by itself; 123 of them with values that are all found in another letter too. Read with a key made from the other letters only, 106 of 169 words come out right."
    },
    {
     "doc": "N13",
@@ -1306,7 +1362,7 @@
     "cipher_words": 100,
     "holes": 0,
     "read_share": 1.0,
-    "note": "Known in clear at the time. The key gives 95 of 100 words by itself; 63 of them with values that are all found in another letter too. Read with a key made from the other letters only, 54 of 100 words come out right."
+    "note": "Known in clear at the time. The key gives 95 of 100 words by itself; 64 of them with values that are all found in another letter too. Read with a key made from the other letters only, 59 of 100 words come out right."
    }
   ],
   "notes": "No first reading is claimed. No image in the repository."
