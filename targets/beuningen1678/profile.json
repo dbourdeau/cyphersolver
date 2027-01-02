@@ -110,6 +110,42 @@
     "image_quality": "good",
     "notes": "Transcribed by AI agents from scan crops; doubtful digits checked on tight zooms. No person has checked the images."
    }
+  },
+  {
+   "id": "1677-07-20",
+   "read": "read",
+   "shelfmark": "Nationaal Archief (The Hague), Staten-Generaal, NL-HaNA 1.01.02 inv. 3967, scans 0069 (right) and 0070 (left)",
+   "date": "1677-07-20",
+   "year": 1677,
+   "country": "Netherlands",
+   "route": "States General (The Hague) -> Coenraad van Beuningen (ambassador extraordinary, London)",
+   "places": {
+    "from": "The Hague",
+    "to": "London"
+   },
+   "language": "Dutch",
+   "pages": 2,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "margin"
+    ],
+    "source": "The draft in clear stands beside the numbers; register copy in clear, 1.01.02 inv. 4583, scan 0335.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 177,
+    "distinct": 112,
+    "unit": "code groups",
+    "measured": true,
+    "file": "july1677/transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Nationaal Archief IIIF scans (1.01.02 inv. 3967, scans 0069-0070)",
+    "image_quality": "good",
+    "notes": "Two copies by AI agents, the second from cut-outs of the margin: 177 of 177 numbers the same. No person has checked the images."
+   }
   }
  ],
  "system": {
@@ -204,6 +240,15 @@
    ],
    "what": "The two letters of April 1678 found in the copies that Fagel received (3.01.18 inv. 251, scans 157-158 and 165-166), with a clerk's decipherment over the numbers. The clerk wrote maeken, syn, natie, ontrent, coon and tractaet at the six places where the code book gives another word. With these words 51 of 51 and 39 of 39 count as read (rule of PR #4889); 48 and 36 by the code book alone. Where the other glosses were compared they agree with the reading. No key value, transcription or reading changed.",
    "result": "worked"
+  },
+  {
+   "date": "2027-01-02",
+   "kind": "verification",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Resolution of the States General of 20 July 1677, whose draft stands in clear beside the numbers (1.01.02 inv. 3967, scans 69-70). With the values already in this folder 53 of its 119 cipher words have a value and 52 agree; with 44 more words and the letter row looked up in the code book 116 agree. Two others are slips of the clerk, one is a figure written over. The page shows the code book in use by July 1677.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -211,7 +256,7 @@
   "fraction_read": 0.9884,
   "fraction_read_unit": "words",
   "fraction_read_method": "measured",
-  "fraction_read_source": "171 of 173 cipher words: 81 of 83 (15 Feb), 51 of 51 (16 Apr) and 39 of 39 (19 Apr), with six words that a clerk wrote over the numbers of the letters Fagel received (issue #4889). By the code book alone (0.9538): decode.py and april1678/decode.py: 165 of 173 cipher groups given whole by the code book (81/83 Feb 15, 48/51 Apr 16, 36/39 Apr 19).",
+  "fraction_read_source": "171 of 173 cipher words: 81 of 83 (15 Feb), 51 of 51 (16 Apr) and 39 of 39 (19 Apr), with six words that a clerk wrote over the numbers of the letters Fagel received (issue #4889). By the code book alone (0.9538): decode.py and april1678/decode.py: 165 of 173 cipher groups given whole by the code book (81/83 Feb 15, 48/51 Apr 16, 36/39 Apr 19). The resolution of 20 July 1677 (119 words, added 2 January 2027) is not counted here: its words stand in clear beside its numbers.",
   "key": "recovered",
   "key_file": "key.tsv",
   "method": "read after matching with key from external sources",
@@ -298,6 +343,21 @@
     },
     "note": "39 of 39 (rule of PR #4889): 36 by the code book alone (0.9231) and three words that a clerk wrote over the numbers of the letter Fagel received (3.01.18 inv. 251, scan 166): ontrent (143, geen in the book), coon (114:, buyten in the book) and tractaet (d344, tractabel in the book).",
     "summary": "Van Beuningen tells Wallenstein and Borgomanero that the Governor of the Spanish Netherlands has consented to peace below treaty terms, while the French ambassador claims Spain will yield Valenciennes, Tournai, and Condé."
+   },
+   {
+    "doc": "1677-07-20",
+    "transcription": "july1677/transcription.txt",
+    "decryption": "july1677/decryption.txt",
+    "reading": "july1677/reading.md",
+    "translation": "july1677/translation.md",
+    "language": "nl",
+    "cipher_markup": "*",
+    "state": "read",
+    "cipher_words": 119,
+    "holes": 0,
+    "read_share": 1.0,
+    "note": "Already solved: known in clear at the time: the draft stands beside the numbers. The code book alone gives 116 of 119 words (july1677/decode.py); 53 words had a value before this page, 52 of them right.",
+    "summary": "The States General are glad that Charles II will send Sir William Temple to the Prince of Orange about the peace; Van Beuningen is to see that nobody else gets the task."
    }
   ],
   "credits": [
@@ -334,6 +394,12 @@
     "role": "transcription",
     "date": "2026-12-29",
     "note": "Andrew Beling, with AI agents: added the two bare April 1678 dispatches (NL-HaNA 1.01.02 inv. 8590, scans 0023-0024 and 0037-0038) and 49 code-book entries from 1.10.29 inv. 1208; b670 was added in the review."
+   },
+   {
+    "who": "ajbeling",
+    "role": "transcription",
+    "date": "2027-01-02",
+    "note": "Andrew Beling, with AI agents: the resolution of 20 July 1677, its numbers and 44 more codes from the code book."
    }
   ],
   "notes": "Reads the three Westminster dispatches (5/15 Feb, 6/16-8/18 Apr, and 9/19 Apr 1678) with the surviving code book (1.10.29 inv. 1208); key.tsv holds the letters and 50 word codes of the February sheet, and april1678/key_additions.tsv adds 50 further code-book entries for the April dispatches."
