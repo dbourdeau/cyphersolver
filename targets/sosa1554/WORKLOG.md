@@ -23,3 +23,4 @@ The steps were made on 1 January 2027 (local time, Spain) by Claude Opus 5.6 in 
 | 17 | verification | 116 disagreements of the second network in letters 2-5 looked at on the photographs: two more errors of the copy, 11.14 *resumido* (not *resomido*) and 19.22 *defunto* (not *difunto*). | worked |
 | 18 | control | 1,350 wrong signs planted in the copy of letters 2-5, in three runs: 77% stood in the part of the list that had been looked at, 98% showed as some disagreement. | worked |
 | 19 | verification | Notes, profile and this log written; the project's checkers run. | worked |
+| 20 | verification | 2 Jan 2027 (Gemini Neon): added the 17 transcription lines noted at the merge of #6064 to `letters2-5/corrections.tsv` (12 `DR` → `rd u` notation updates and 5 per-line entries for line-spanning `a + b` changes); verified 0/112 changed lines missing. | worked |
