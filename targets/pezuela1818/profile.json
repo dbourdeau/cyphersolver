@@ -1,0 +1,180 @@
+{
+ "schema_version": 1,
+ "target": "pezuela1818",
+ "title": "Viceroy Pezuela (Lima) to the Conde de Casa Flores, 26 August 1818: letter printed wholly in cipher with its plain text (Archivo de San Martín V, pp. 211-212)",
+ "documents": [
+  {
+   "id": "pezuela-1818-08-26",
+   "read": "read in part",
+   "shelfmark": "Documentos del Archivo de San Martín, tomo V (Buenos Aires, 1910), pp. 211-212 (Internet Archive archivodesanmartin, Volumen 5, n218-n219)",
+   "date": "26 August 1818",
+   "year": 1818,
+   "country": "Peru",
+   "route": "Joaquín de la Pezuela, Lima -> Conde de Casa Flores, Spanish ambassador at Rio de Janeiro",
+   "places": {
+    "from": "Lima",
+    "to": "Rio de Janeiro"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "printed edition"
+    ],
+    "partial": false,
+    "source": "Printed under the cipher as 'Significación de la antecedente', pp. 211-212; it has words and one sentence that the cipher lacks."
+   },
+   "length": {
+    "tokens": 943,
+    "distinct": 24,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://archive.org/details/archivodesanmartin",
+    "image_quality": "good",
+    "corrections": 1,
+    "notes": "Two independent copies from the page image; they differ in one letter, settled on the image."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "One letter for one letter, word division kept. 24 cipher letters occur (a, p, w do not).",
+  "symbol_kind": "letters",
+  "distinct_symbols": 24,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "random",
+  "word_division": "kept"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in print",
+   "found": "before attempt",
+   "used": true,
+   "where": "Plain text printed under the cipher, Archivo de San Martín V (1910), pp. 211-212. No key printed."
+  },
+  "inputs": [
+   "images",
+   "known plaintext"
+  ],
+  "attack": "known plaintext",
+  "human_role": "Andrew Beling chose the field of search and runs the agents. AI agents searched, transcribed, recovered the key, counted and wrote up. No person has checked the transcription or the reading.",
+  "models": [
+   "AI agents (large language models) run by Andrew Beling"
+  ],
+  "tools": [
+   "Python 3"
+  ],
+  "first_date": "2027-01-01",
+  "last_date": "2027-01-02"
+ },
+ "solution": [
+  {
+   "date": "2027-01-01",
+   "kind": "transcription",
+   "what": "First copy from the page image, hashed; second copy by a helper without key or plain text. One letter differs, settled on the image.",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "solver",
+   "technique": [
+    "simulated annealing"
+   ],
+   "what": "Run after the printed plain text had been seen, without using it: 8 of 8 random starts reach the same key (-2.627 per 4-gram), which is key.tsv.",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "The same search on 6 texts with the letters shuffled reaches -5.633 at best.",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "verification",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "206 cipher words against the printed plain text: 139 given in full by the key (0.675); 67 have a wrong or missing letter in the print and are marked.",
+   "result": "worked"
+  },
+  {"date": "2027-01-02", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 943 tokens, 24 types, es-golden-age-nospace order 4: reading -2.71 per letter; random keys -6.188 (z 7.0); key annealed onto shuffled ciphertext best -3.751 (mean -3.787, z 34.2); annealer on the real text -2.655. Verdict: pass.", "result": "worked"}
+ ],
+ "outcome": {"validation": {"date": "2027-01-02", "model": "es-golden-age-nospace", "file": "validation.tsv", "tokens": 943, "types": 24, "tokens_per_type": 39.29, "score": -2.71, "nulls": {"random keys": {"n": 200, "mean": -6.188, "sd": 0.495, "max": -4.792, "z": 7.0, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -3.787, "sd": 0.031, "max": -3.751, "z": 34.2, "p": 0.1429}}, "power": -2.655, "verdict": "pass", "notes": "claimed per-occurrence score -2.71; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -2.655"}, 
+  "class": "already solved",
+  "key": "recovered",
+  "method": "read from existing decipherment",
+  "first_break": false,
+  "method_basis": "The plain text is printed under the cipher in the edition of 1910. The edition gives no key; the key was recovered here and agrees with that text.",
+  "key_evidence": "A search on the cipher alone, made after the plain text had been seen, gives the same key from 8 of 8 starts; the plain text confirms every value.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "verification": ["matched control", "statistical test", "contemporary decipherment"],
+  "fraction_read": 0.675,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "reading.md counted by replay.py: 206 cipher words, 67 with a letter the key does not give.",
+  "key_file": "key.tsv",
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "plain text printed under the cipher, Archivo de San Martín V (1910), pp. 211-212; its writer is not named",
+    "date": "1910"
+   },
+   {
+    "who": "ajbeling",
+    "role": "new cipher",
+    "note": "Andrew Beling, with AI agents: the letter found in print, transcription, key recovered, comparison with the printed plain text, translation",
+    "date": "2027-01-01"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "67 words with a wrong or missing letter in the print",
+    "blocker": "needs-physical-access",
+    "detail": "The manuscript (San Martín's papers, Museo Mitre, Buenos Aires) would show whether the faults are the clerk's or the printer's."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "pezuela-1818-08-26",
+    "label": "Pezuela to Casa Flores, 26 August 1818",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "summary": "The viceroy of Peru reports a conspiracy discovered in Lima and Callao, expects an attack from Chile by sea and land, has fewer than five thousand men to meet it, and fears for the safety of his letters.",
+    "language": "es",
+    "state": "read in part",
+    "cipher_words": 206,
+    "holes": 67,
+    "read_share": 0.675
+   }
+  ]
+ }
+}
