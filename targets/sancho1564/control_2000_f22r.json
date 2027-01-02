@@ -1,0 +1,24 @@
+{
+  "input": "transcription_f22r.txt",
+  "input_sha256": "5863e664e35653396a563744af4ed85bac1be91db01ffa1d99f0f4942bcf3ce6",
+  "mode": "tokens",
+  "total_tokens": 1539,
+  "letter_only_tokens": 1539,
+  "distinct_letter_symbols": 24,
+  "corpus_chars": 2809099,
+  "corpus_files": 2,
+  "corpus_sources": [
+    "es-quijote.txt",
+    "es-vasto-memorias.txt"
+  ],
+  "trials": 2000,
+  "seed": 20261230,
+  "true_ll_per_char": -2.25389,
+  "null_mean": -4.14574,
+  "null_sd": 0.08854,
+  "null_max": -3.75537,
+  "z_score": 21.368,
+  "exceedances": 0,
+  "p_value_upper": 0.0005,
+  "verdict": "PASS"
+}

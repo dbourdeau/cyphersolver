@@ -26,6 +26,13 @@ old key stays in use with the Court Chancellery. He adds that the later letters 
 (n. 40–41). His figures 12–13 show the two-part Reichshofrat nomenclator of about 1720. He does not print any
 decryption, and none was found elsewhere (web search, 19 Sept 2026).
 
+**An earlier partial reading, reported by its author (issue #6025, 1 Jan 2027).** Mikael Hammarlind reports that on 28 May 2026, in
+private correspondence, he applied the key R5017 to R5019 and gave seven values: 890 Tractaten, 967 zwischen, 543 Franckreich,
+513 Duc d'Anjou, 545 Frieden, 878 Sardinien, 586 Herzog v. Lothringen, and the phrase "zwischen ... gemachte Tractaten
+geändert" (passage R). Checked here: `key5017_nomenclator.tsv` has the same words for the first six; 586 is *Hertzog* alone, and
+*Lothringen* is 652 (passage S). The letters were not seen, so the date rests on his report. He claims neither the full reading nor
+the key. The reading of all 26 passages is that of 19 September 2026.
+
 ## Keys
 
 - **R5017** is the *Ziffer Schlüssel mit der geheimen Hof-Canzley*, a two-part nomenclator (the decipher half). The first leaf gives single

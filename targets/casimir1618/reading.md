@@ -15,7 +15,7 @@ The clear text of the letter around each run is in «guillemets»; letters in `[
 (see Doubts), so three bracketed words count as holes until the scan is checked. `[soldaten]` is not a change: the
 word sign for *soldaat* written twice (S32 S32) is the plural, and it counts as read.
 
-1. «dat ghij bis» den lezten Iunii u behelpen kont «welckes ons»
+1. «dat ghij bis» den lesten Iunii u behelpen kont «welckes ons»
 2. «diewiel men des» vochtigen weders halven dat velt nit so seer vroe sal konnen gebruiken «ock der heeren»
 3. «ock der heeren» Staten kriegsvolck voor maio nit «verdick is»
 4. «mij dat» deser soldaat ons bericht «als soldt»

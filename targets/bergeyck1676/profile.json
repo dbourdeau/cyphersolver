@@ -1,0 +1,243 @@
+{
+ "schema_version": 1,
+ "target": "bergeyck1676",
+ "title": "The baron of Bergeyck, Madrid, to the Duke of Villahermosa, June to November 1676: five letters with their clear copies of the time, and the key (BNE Mss/2413)",
+ "documents": [
+  {
+   "id": "1676-10-22",
+   "read": "read",
+   "shelfmark": "Biblioteca Nacional de España, Mss/2413, ff. 208r-212r",
+   "date": "22 October 1676",
+   "year": 1676,
+   "country": "Spain",
+   "route": "Baron of Bergeyck -> Duke of Villahermosa, governor of the Spanish Netherlands",
+   "places": {
+    "from": "El Escorial",
+    "to": "unknown"
+   },
+   "language": "French",
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "Clear copy of the time, ff. 204r-207r"
+   },
+   "length": {
+    "tokens": 1804,
+    "distinct": 162,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription_1676-10-22.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "BNE Digital viewer, seen by the contributor",
+    "image_quality": "fair",
+    "notes": "One AI transcription, made with the clear copy of the time already seen. The parts in cipher only. No person checked the signs."
+   }
+  },
+  {
+   "id": "1676-07-01",
+   "read": "read",
+   "shelfmark": "Biblioteca Nacional de España, Mss/2413, f. 75r and after",
+   "date": "1 July 1676",
+   "year": 1676,
+   "country": "Spain",
+   "route": "Baron of Bergeyck -> Duke of Villahermosa, governor of the Spanish Netherlands",
+   "places": {
+    "from": "Madrid",
+    "to": "unknown"
+   },
+   "language": "French",
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "Clear copy of the time, f. 107r and after"
+   },
+   "length": {
+    "tokens": 175,
+    "distinct": 87,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription_1676-07-01.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "BNE Digital viewer, seen by the contributor",
+    "image_quality": "fair",
+    "notes": "One AI transcription, made with the clear copy of the time already seen. The parts in cipher only, two passages. No person checked the signs."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic",
+   "syllabic",
+   "nomenclator"
+  ],
+  "summary": "Numbers in rows of five for syllables, pairs of letters for one letter, numbers from 154 to 282 for words and names.",
+  "symbol_kind": "digits and letters",
+  "distinct_symbols": 199,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "kinds": [
+    "names",
+    "titles",
+    "common words"
+   ]
+  },
+  "nulls": {
+   "present": "unknown"
+  },
+  "word_division": "none",
+  "key_order": "partly alphabetical"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "where": "Clear copies of the time in the same volume: ff. 5r-9r, 107r and after, 204r-207r, 262r and after, and beside the last letter.",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "known plaintext"
+  ],
+  "attack": "known plaintext",
+  "human_role": "Carlos Ortega chose the letters and directed the work; an AI agent copied, aligned and tested.",
+  "models": [
+   "Claude (Anthropic), run by Carlos Ortega"
+  ],
+  "tools": [
+   "decode.py"
+  ],
+  "first_date": "2026-12-31",
+  "last_date": "2027-01-02"
+ },
+ "solution": [
+  {
+   "date": "2026-12-31",
+   "kind": "transcription",
+   "what": "The parts in cipher of the letter of 22 October 1676 copied with the clear copy of the time beside them (contributor).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "crib",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Table made from that letter and its clear copy, with the names that Bergeyck gives in the margin of f. 107r; closed (contributor).",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "The closed table applied to two passages of 1 July 1676: 234 of 244 letters in the same order in the clear copy; best of 1,000 shuffled tables 47.8% (contributor; not counted again).",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-02",
+   "kind": "verification",
+   "what": "Review of issue #6033: lines of ff. 208r and 76r followed by eye against the clear copies; key.tsv written with a status for each value, and its output written by decode.py.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "already solved",
+  "key": "partial",
+  "method": "key recovered based on adjacent plaintext",
+  "method_basis": "Table made from the letter of 22 October 1676 and its clear copy of the time, ff. 204r-207r.",
+  "first_break": false,
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read_source": "Not measured: the texts are the clear copies of the time, and only parts of two of the five letters are copied.",
+  "verification": [
+   "contemporary decipherment",
+   "matched control"
+  ],
+  "validation": {
+   "date": "2027-01-02",
+   "verdict": "not applicable",
+   "notes": "The text is known from the time; the contributor's held-out test is in NOTES.md."
+  },
+  "provenance": "contributed",
+  "key_file": "key.tsv",
+  "credits": [
+   {
+    "who": "contemporary",
+    "role": "prior solution",
+    "date": "1676",
+    "note": "Clear copies in the same volume."
+   },
+   {
+    "who": "coforfe",
+    "role": "new cipher",
+    "date": "2027-01-01",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/6033",
+    "note": "Carlos Ortega, with Claude: the five letters found, two copied in part, the key made and tested. Texts CC BY 4.0, programs MIT."
+   },
+   {
+    "who": "dudout",
+    "role": "pointer",
+    "note": "Brice Dudout found the correspondence of the Duke of Villahermosa in cipher (borja1675)."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "The letter of 3 June, the two of November and the rest of 1 July are not copied",
+    "blocker": "workable",
+    "detail": "Each has its clear copy of the time."
+   },
+   {
+    "item": "Line ends hidden in the binding",
+    "blocker": "needs-physical-access"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "1676-07-01",
+    "label": "Two passages of the letter of 1 July 1676, ff. 75v-76r",
+    "language": "fr",
+    "transcription": "transcription_1676-07-01.txt",
+    "decryption": "key_output_1676-07-01.txt",
+    "contemporary": "clear_1676-07-01.txt",
+    "translation": "translation_1676-07-01.md",
+    "state": "read",
+    "summary": "Bergeyck writes of the danger to Brabant and Flanders and sends a copy of his memorial to the King.",
+    "note": "The text is the clear copy of the time. It is not counted as a new reading.",
+    "reading_review": {
+     "grade": "B",
+     "by": "builder of the write-up (AI agent, for the maintainers), not a separate reviewer; not a person",
+     "reader_kind": "model",
+     "date": "2027-01-02",
+     "note": "I read the output of the key beside the clear copy of the time: the same text. Two words of the copy are not understood (lentiere, consecance)."
+    }
+   },
+   {
+    "doc": "1676-10-22",
+    "label": "The parts in cipher of the letter of 22 October 1676, ff. 208r-212r",
+    "language": "fr",
+    "transcription": "transcription_1676-10-22.txt",
+    "decryption": "key_output_1676-10-22.txt",
+    "contemporary": "clear_1676-10-22.txt",
+    "state": "decoded, not read",
+    "note": "The text is the clear copy of the time. Not translated, and its words are not counted."
+   }
+  ]
+ }
+}

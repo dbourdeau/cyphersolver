@@ -20,12 +20,11 @@ come from public images; I would send text only and no image files.
   any leaf, and I found no edition or study.
 - Images: BNE Digital, https://bnedigital.bne.es/bd/es/card?oid=0000173169 (public domain).
 - What I have: a sign-by-sign transcription of the four cipher blocks, and a key recovered from the ciphertext alone
-  (no crib). Two historical names confirm it (Borghese Petrucci, 1517; Giampaolo Baglioni, beheaded June 1520). About 75%
-  of the plaintext letters read as sense and about half the sentences have no hole, so I would call it
-  **Partially decrypted**, not Decrypted. 22 code types still have no value and 12 are doubtful.
+  (no crib), corrected on 1 January 2027 by Carlos Ortega (issue #6046). 762 of 827 cipher words are sure (92.1%), so I
+  would call it **Decrypted**. 8 of 131 code groups still have no value and 6 are doubtful. Ask Carlos Ortega before sending.
 - Related, not compared: BRAH 9/15 ff. 1-6 (your R9815-R9820, Galende Díaz 1994), a candidate key family whose
   images need an account with access.
-- Files: `targets/cardona1517/transcription/` (four files), `key/key.tsv`, `decryption/decode.txt`. Write-up and
+- Files: `targets/cardona1517/transcription/` (four files), `key.tsv`, `decryption/`. Write-up and
   data: https://github.com/dbourdeau/cyphersolver (`targets/cardona1517/`; PR 264 by Michael Brackx, who recovered the
   key and is credited in the profile).
 

@@ -1,0 +1,25 @@
+# Work log: sosa1554, work of 1 January 2027 (issue #6017)
+
+The steps were made on 1 January 2027 (local time, Spain) by Claude Opus 5.6 in Claude Code, directed by Álvaro Lozano Murciego (elloza), who did not check the readings. A local model (Qwen, through OpenCode) programmed and ran steps 16 and 18 and wrote the script that updates profile.json; Claude checked its work. Steps that failed are kept. The earlier work on this target (WAINUT, Brice Dudout, Carlos Ortega) is told in [NOTES.md](NOTES.md). The figures are those of the hour; the present ones are in NOTES.md.
+
+| step | kind | what | result |
+|---|---|---|---|
+| 1 | access | Images 8-9 (second cipher copy) and 5 (second clear copy) of PARES 381859, and the 18 images of letters 2-5 of PARES 300401, opened in a browser and saved at 864 px, the largest size served. PARES is slow to answer and gives empty images when the session expires: one reload was enough. | worked |
+| 2 | transcription | A local language model (Qwen, through OpenCode) asked to name the shapes of letter 1 from pictures: about half of the names right. Not used. | failed |
+| 3 | transcription | Letter 1 copied anew from the two cipher copies, sign by sign, from enlarged strips, with the list of shapes of `guerra1555/`. The reader knew the key and had the clear text. | worked |
+| 4 | sibling key | The key of `guerra1555/` over both copies: 46 of 54 values are in it. Seven new values and one other value for a word sign, each from words that stand in both copies or in the clear text. | worked |
+| 5 | reading | Letter 1, strict count: copy A 494 of 504 words, copy B 486 of 506; each word is given by clear signs in at least one copy. Spanish text and English translation written. | worked |
+| 6 | control | `letter1/controls/clear.py`: copy A has 97.8% of the letters of the first clear copy and 97.0% of the second one; copy B 96.3% and 95.5%; the best of 1,000 shuffled keys 48.2%. Every difference in wording is listed. Not a blind test. | worked |
+| 7 | control | `docs/_validate.py` on copy A: pass (−2.038 per letter; random keys −4.265; keys fitted to shuffled text −2.777, best −2.747). Negative control (`--quick --control`): *underdetermined*, so it does not pass, as it should. | worked |
+| 8 | verification | The 143 doubtful words of letters 2-5 looked at one by one on enlarged photographs. 93 settled, 45 open (four of them on the backs, which had not been seen yet), and the other 5 are words of the margin notes of page 14, which were copied again. New rule for the key: `DR` is two signs, `X` is one sign with its vowel apart, and the clerk's `gr` has its own sign. | worked |
+| 9 | verification | The 18 pages of letters 2-5 looked over for cipher text that had not been copied: only the margin notes of pages 13 and 14. That of page 13 was first taken for a new find. It is not: Carlos Ortega has it in note 6 of his edition. It was only missing in the transcription and in the count. | worked |
+| 10 | control | Each sign compared with the most similar pictures of other signs: 72 to 83% the same name. Too weak to find errors of the copy. | failed |
+| 11 | control | A small neural network, trained for each page on the other pages: 75 to 88% the same sign and mark as the copy in letters 2-5; on letter 1, trained on letters 2-5 only, 84.9% (copy A) and 81.5% (copy B). | worked |
+| 12 | verification | The 44 places of letters 2-5 where the network was sure and differed from the copy, looked at on the photographs: ten errors of the copy, corrected. In the others the copy is right; most of those signs had been cut out a little to one side. | worked |
+| 13 | transcription | A blind second copy of letter 1 and of pages of letters 2-5 by Gemini agents, with the list of shapes and without the key: the four tasks ended for lack of quota before they copied anything. | failed |
+| 14 | verification | The backs of letters 2 to 5 (images 8, 12, 16, 28): *flota*, *cada uno* and *que trae* are sure, and the torn end of image 12 is *sobrello*, one word. With them 96 of the 143 words are settled and 42 stay open. | worked |
+| 15 | verification | `replay.py` now covers letter 1 (copy A) as well: `docs/_replay.py sosa1554 --check` reproduces both readings, with every difference marked. | worked |
+| 16 | control | The network trained again, after every sign had been cut anew where it stood out best, with the copy in hand: 89 to 94% in letters 2-5, 91.3% (copy A), 88.6% (copy B). A little too high, because the cut was chosen to suit the copy. | worked |
+| 17 | verification | 116 disagreements of the second network in letters 2-5 looked at on the photographs: two more errors of the copy, 11.14 *resumido* (not *resomido*) and 19.22 *defunto* (not *difunto*). | worked |
+| 18 | control | 1,350 wrong signs planted in the copy of letters 2-5, in three runs: 77% stood in the part of the list that had been looked at, 98% showed as some disagreement. | worked |
+| 19 | verification | Notes, profile and this log written; the project's checkers run. | worked |

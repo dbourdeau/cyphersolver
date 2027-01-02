@@ -1,0 +1,7 @@
+# Pedro de Mendoza to Philip II, Genoa, 4 January 1582 (AGS, EST,LEG,1416, no. 2): English translation
+
+{clear text}, read loosely or summarised. [word] = a hole in the Spanish, given here by the sense or the clerk's decipherment.
+
+{A courier is on his way back from Rome, and the King's dispatches go on. Genoa was very glad of the taking of Tournai. The Senate has argued over Nicolò Fabiano, the King's new postmaster, and has settled to wait and see him.}
+
+[The] Signoria has already [appointed] a house for the Bishop of Novara, who comes from His Holiness to make a visitation of this church, as I have reported to Your Majesty. Those who want this [traffic] with Rome show themselves glad of his coming. They hope that on this occasion or another like it the Roman way of doing things can be brought in, or as they say tamed, and to press the [novelty] on people they hold up the trouble the [Popes] can make, and what they suffered in their late affliction of plague for taking no account of His Holiness. As this is now the talk of the town, in the [sense] I say, I [thought it right] to put it here, more than because I believe they mean to ask for a nuncio now, for Prince Gian Andrea (Doria) left that matter in good order, and many people see how ill it would suit them, and how little Your Majesty would like it. I [shall keep] an eye on how the [Bishop] proceeds, and those here with him, and Your Majesty [will be] told of everything, so that you may order what suits your royal service.

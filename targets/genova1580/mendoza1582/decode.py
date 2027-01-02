@@ -13,7 +13,8 @@ _s = importlib.util.spec_from_file_location('decode_mendoza1581_for_1582', HERE.
 base = importlib.util.module_from_spec(_s)
 _s.loader.exec_module(base)
 _key1581 = base.load_key()
-LETTERS = ('015', '017', '018', '022', '037', '043', '045', '053', '058', '062', '068', '073', '079', '080', '081', '084', '088', '091')
+LETTERS = ('002', '005', '008', '011', '013', '015', '017', '018', '022', '037', '043', '045', '049',
+           '053', '058', '062', '068', '071', '073', '079', '080', '081', '084', '086', '088', '091')
 
 
 def load_key():

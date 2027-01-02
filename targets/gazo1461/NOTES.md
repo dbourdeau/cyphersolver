@@ -47,7 +47,7 @@ Cremona, Biblioteca Statale, ms. Albertoni 97 (register of keys of the Milan cha
 
 ## Escalation
 
-- [x] siblings: the other ten records of catalogue 2405 (R5422, R5436, R5440, R5442, R5446, R5452, R5461, R5472-R5474) were not tried with this key. R5461 has geometric signs too and is the first to try.
+- [x] siblings: the other ten records of catalogue 2405 (R5422, R5436, R5440, R5442, R5446, R5452, R5461, R5472-R5474): R5461 was tried by the contributor with Muse (issue #5439, 31 December 2026) and the key does not read it: 19 of 150 signs have a value, and 134 of 200 shuffled keys score better. The others were not tried here.
 - [x] clear-pages: the clear words of the letter are part of the reading; no decipherment is known.
 - [x] known-keys: the sheet of 13 January 1461 in Albertoni 97 is the key.
 - [ ] print: the printed Sforza correspondence and Cerioni (1970) were not searched.

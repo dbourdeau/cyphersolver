@@ -21,7 +21,7 @@ Status: read in part (1 of 7 documents read at 100% [#5414], 6 read in part at 7
   - `lex = 0.5423` vs. controls `mean = 0.0263`, `best = 0.2391`, `z = 15.58`, `0/9999` controls at or above, verdict **`VALIDATED`**.
 
 ## Cross-Screening of Remaining 14 January 1897 Toreno Entries
-- **Track A Core (`#5338, #5339, #5340, #5417`):** 4-digit `Clave comandantes militares` (`10..99` 2-digit homophonic blocked in 4s with `00` padding, `IC = 0.0205`). Tested negative against `toreno1897` `master_base.tsv` and `campos1897`; underdetermined ciphertext-only and excluded.
+- **Track A Core (`#5338, #5339, #5340, #5417`):** 4-digit `Clave comandantes militares` (`10..99` 2-digit homophonic blocked in 4s with `00` padding, `IC = 0.0205`). Tested negative against `toreno1897` `master_base.tsv` and `campos1897`; excluded here. Since read: coforfe (Carlos Ortega), with Claude, recovered the key from the ciphertext of all four (issue #6019, 1 January 2027): see `../trinidad1897`.
 - **Track A 4-Digit Codebook (`#5326, #5345, #5415`):** `Clave primero enero numero dos` (shared 4-digit codewords `4741, 4863, 5199`); excluded.
 - **Track C Diplomatic / Ministerial (`#5409, #5411, #5412, #5423, #5424, #5425, #5426`):** 3-digit diplomatic and 3-4 digit Ultramar codebooks; excluded.
 

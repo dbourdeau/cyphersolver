@@ -1,0 +1,10 @@
+# R5416 (cart. 1597 no. 116), April
+
+Voi mi dicesti che [v]oglando meser Ludovico contractare cum lo segnore, Firentini se {na} contenterano. Ieronimo da Forli per aviso vostro ha {referto} a meser Ludovico per parte de {Diotesalve} che voglando metere la {vvla} et {Risana} in guardia de la sua comunità, farà che serano aceptadi, e che voglando [a]lienare il resto li farà fare bon partito de consentimento del signore. Sì che queste cose et altre speranze {te dano vita} in Italia fano stare lo amico in suspeso, e tanto più quanto che da Tomasino e da la madre è mo[l]to confortato ad aspectar tempo. El non vole intendere el periculo de Tomasino, el quale è povero, animoso e desideroso de {seguitore}, cognoscendo poco l'avaricia, instabilità sua e poca demostratione de amore; se confida in el figliolo ma[i]or, sì male misura il tempo. Le pratiche {ferarese} al mio parere sono sopite. Altro non ho al presente che scrivere, se non che le {lice} non sta b[e]ne a questo modo. {Es} Sar[z]ana, di[e] {i} Aprilis.
+
+## Notes
+- Transcription, word limits and first reading: Mikael Hammarlind with ChatGPT; image check of 41 places by Muse (Meta AI): issue #6061, Zenodo 10.5281/zenodo.25883956, CC BY 4.0. Key: `keyB2.json`, unchanged. An earlier key and partial reading of this letter from the ciphertext alone: Prabal Gupta, PRs #825 and #928.
+- 760 signs, 7 without a value (row 1 sign 16, row 5 sign 29, row 8 sign 29, row 12 sign 1, row 14 signs 2, 21 and 27). Six marks at the end of row 14 have no value, may not be letters, and are left out of the transcription.
+- *referto* (row 3, sign 13) and *ferarese* (row 12, sign 33): the transcription has the sign for f; the contributor's own image check reads the sign for i in the first and cannot decide the second. Both are holes here, so 146 of 166 words, where the contributor counts 148.
+- `{ }` = the key's letters, doubtful or not understood; `[ ]` = a sign without a value, letter supplied. All are holes: 20 of 166 words.
+- "1 April" rests on one sign, *i*, and is doubtful.

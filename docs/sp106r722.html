@@ -63,7 +63,7 @@
   <p class="sub">An intercepted Italian letter, half clear and half in a syllabic code, with the worksheets of the English codebreaker who failed to break it; its clear text is transcribed, the code is not broken.</p>
   <!-- op --><p class="op-verdict v-open"><b>Not solved.</b></p></div><figure class="op-fig"><img class="op-side-img" src="sp106r722_lead.jpg" width="1100" height="427" decoding="async" srcset="thumbs/sp106r722_lead-480.webp 480w, thumbs/sp106r722_lead-800.webp 800w, sp106r722_lead.jpg 1100w" sizes="(max-width: 1000px) 100vw, 620px" alt="R722, lines 1&ndash;3: three-figure groups, the clear words una di questi matine, and the codebreaker&rsquo;s struck-out trial syllables" fetchpriority="high"><figcaption><span class="credit">Image: The National Archives, Kew, SP 106/10 ff. 193&ndash;195, image p. 2, via DECODE R722.</span></figcaption></figure><div class="op-record"><!-- /op --><p class="meta">Daniel Bourdeau &middot; posted <time datetime="2026-10-15">15 October 2026</time> &middot; updated <time datetime="2027-01-01">1 January 2027</time></p>
 <p class="outcome">Method: <a href="glossary.html#notsolved" title="not solved">not solved</a> &middot; Extent: text not obtained</p><!-- /outcome -->
-<p class="credits">With <a href="contributors.html#hatai">Kosuke Hatai</a> (transcription) &middot; Also credited &middot; <a href="contributors.html#contemporary">Contemporary key or decipherment</a> (key or decipherment used)</p><!-- /credits -->
+<p class="credits">With <a href="contributors.html#hatai">Kosuke Hatai</a> (transcription) &middot; Also credited &middot; <a href="contributors.html#hammarlind">Mikael Hammarlind</a> (pointer to a source) &middot; <a href="contributors.html#contemporary">Contemporary key or decipherment</a> (key or decipherment used)</p><!-- /credits -->
 <!-- op --></div><!-- /op --></section>
 <main>
 <nav class="toc" aria-label="On this page"><span>On this page</span><a href="#letter">The letter</a><a href="#worksheets">The codebreaker’s worksheets on it</a><a href="#key">His partial key, and the cribs</a><a href="#tried">What was tried, and why it failed</a><a href="#open">What remains</a><a href="#sources">Sources</a></nav>
@@ -76,7 +76,7 @@
   <dt>How it was tried</dt><dd>The codebreaker&rsquo;s partial key and a few cribs at the edges of the clear passages, then simulated annealing of the rest against an Italian model, in four set-ups.</dd>
   <dt>Why it resists</dt><dd>Most of the 112 numbers stay without a value in a letter of 426 groups; every run gives different Italian-sounding nonsense. The codebreaker did not break it either.</dd>
   <dt>Still open</dt><dd>The whole code text. There was a second letter in the same code; only 22 pieces of it are known, from the worksheets.</dd>
-  <dt>Credit</dt><dd>Kosuke Hatai, with Gemini: the new copy, the count of all groups, the pieces of the second letter and a second attack.</dd>
+  <dt>Credit</dt><dd>Kosuke Hatai, with Gemini: the new copy, the count of all groups, the pieces of the second letter and a second attack. Mikael Hammarlind: more pieces of the second letter reported.</dd>
 </dl>
 </div>
 <p>The letter is part of one English codebreaker&rsquo;s file of Italian intercepts, which holds several ciphers; each has its own page (a different cipher in each): the &ldquo;Venetian Cifer&rdquo; of two earlier letters, built the same way with another table (<a href="sp106box10.html">sp106box10</a>), the two-figure nomenclator of his key sheet R725 (<a href="sp106r725.html">sp106r725</a>), and a letter-and-figure syllabary (<a href="sp106r704.html">sp106r704</a>).</p>
@@ -110,7 +110,7 @@
 <p>Kosuke Hatai went through all eleven records again and found more to work with:</p>
 <ul>
 <li><strong>A count of every group.</strong> R684 p. 2 is the missing last page of the count on R667. Together they count 138 groups and 631 uses, in this letter and in a second one.</li>
-<li><strong>A second letter.</strong> The codebreaker worked on another letter in the same code and marked it &phi;. The letter itself is not in the images, but his sheets quote 22 pieces of it.</li>
+<li><strong>A second letter.</strong> The codebreaker worked on another letter in the same code and marked it &phi;. The letter itself is not in the images, but his sheets quote 22 pieces of it. Mikael Hammarlind reports 32 pieces on another set of worksheets, <a href="sp106r725.html">R657</a> (<a href="https://github.com/dbourdeau/cyphersolver/issues/6018" rel="noopener">issue #6018</a>). Five sequences that he gives agree with pieces already known; by his count most of the others are new. The rest is not posted yet, so we did not check it.</li>
 <li><strong>More values.</strong> His sheets also give 444&ndash;447 <em>ta te ti to</em> and 544&ndash;547 <em>tra tre tri tro</em>. In the second letter <code translate="no">459 445 211 210 244</code> stands before a clear <em>il</em>; <em>viver&agrave; il</em> would fit there, which supports 209&ndash;213 <em>va&hellip;vu</em> and 244 <em>ra</em>. That is good support, not proof.</li>
 </ul>
 <p>The marks above the numbers are probably not empty signs: groups with a bar come back in the same order. A stronger program was then run on both letters together. The real text scored better than a shuffled one, but the twelve runs still did not agree on the free groups. The code is not broken.</p>
@@ -136,13 +136,13 @@
 <p class="muted">The transcriptions (<code translate="no">hatai/r722_diacritics.txt</code>; first copy <code translate="no">r722_groups.txt</code>) and the solvers are in <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/sp106r722">targets/sp106r722/</a>. Images from DECODE are not committed.</p>
 <!-- cite:start -->
 <details class="cite" id="cite"><summary>Cite this page</summary>
-<p class="citetext">Kosuke Hatai, “A Venetian secretary to the Venetian ambassador in England, 1625”, Cyphersolver, posted 15 October 2026, updated 1 January 2027, repository commit e07fad135a, https://cyphersolver.com/sp106r722.html.</p>
-<p class="citebtns"><button type="button" data-copy="Kosuke Hatai, “A Venetian secretary to the Venetian ambassador in England, 1625”, Cyphersolver, posted 15 October 2026, updated 1 January 2027, repository commit e07fad135a, https://cyphersolver.com/sp106r722.html.">Copy citation</button><button type="button" data-copy="@misc{cyphersolver-sp106r722,
+<p class="citetext">Kosuke Hatai, “A Venetian secretary to the Venetian ambassador in England, 1625”, Cyphersolver, posted 15 October 2026, updated 1 January 2027, repository commit 04fa47d0eb, https://cyphersolver.com/sp106r722.html.</p>
+<p class="citebtns"><button type="button" data-copy="Kosuke Hatai, “A Venetian secretary to the Venetian ambassador in England, 1625”, Cyphersolver, posted 15 October 2026, updated 1 January 2027, repository commit 04fa47d0eb, https://cyphersolver.com/sp106r722.html.">Copy citation</button><button type="button" data-copy="@misc{cyphersolver-sp106r722,
   author = {Kosuke Hatai},
   title = {A Venetian secretary to the Venetian ambassador in England, 1625},
   year = {2026},
   howpublished = {Cyphersolver},
-  note = {posted 15 October 2026, updated 1 January 2027, repository commit e07fad135a},
+  note = {posted 15 October 2026, updated 1 January 2027, repository commit 04fa47d0eb},
   url = {https://cyphersolver.com/sp106r722.html}
 }">Copy BibTeX</button></p>
 </details>

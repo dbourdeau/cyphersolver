@@ -27,3 +27,7 @@ In V5, V6 and V8 the frozen files complete words cut in the gutter without sayin
 - **Key: none.** The values of `key.tsv` were set by hand (`build_key.py`), and the ones the wrong words touch (43 te, yan otro, 45 to, la ma, 58 fe, lo mo, nu lu, 73^ ll) were already right. `learn.py`, run again on the corrected V6 and V8, gives no reason to change a value: la is now aligned with *ma* 17 times out of 17 (15 before), 58 with *fe* twice out of twice (once before).
 - **Test: not run again.** The 0.866 was measured against the frozen `V5_clear.txt`, which lacks the six words above. A score against the corrected text would not be a test, so none is given.
 - Cipher: the five lines drawn (122 groups) had no difference. The other cipher lines were not checked again.
+
+# Erratum, 2 January 2027: 22 is c, not s
+
+`key.tsv` has `22` = *s*, "probable", seen once in the learning letters. Carlos Ortega (issue #6015) found `22 36 17` beside *Cruz* in a letter of March 1615 with its decipherment (BNE Mss/1031, ff. 71-73), and *c* fits everywhere in `hinojosa1615/`. So the value is *c*. The frozen row is not changed, and the test was not run again: `22` stands once in V5 too, at a line end cut by the gutter (l. 6). The correct value is in `hinojosa1615/key.tsv`.

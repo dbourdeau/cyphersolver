@@ -1,9 +1,9 @@
-"""The three letters of Jose de Mendieta: key v9d applied to the copies, and the count of words.
+"""The three letters of Jose de Mendieta and the unsigned sheet Mss/2409 f. 66: key v9d applied to the copies, and the count of words.
     python scripts/mendieta.py            write decryption/<doc>_keyv9d.txt and print the counts
     python scripts/mendieta.py --check    compare with the files"""
 import pathlib, re, sys
 H = pathlib.Path(__file__).resolve().parents[1]
-DOCS = ['2414n088', '2414n090', '2413f139']
+DOCS = ['2414n088', '2414n090', '2413f139', '2409n045']
 K = {}
 for l in (H / 'verification/key_v9d.tsv').read_text(encoding='utf-8').splitlines():
     p = l.split('\t')
@@ -50,4 +50,4 @@ if __name__ == '__main__':
         else: f.write_text(s, encoding='utf-8', newline='\n')
         ok, h = count(d); a += ok; b += ok + h
         print(f'{d}: {ok} of {ok + h} words ({100 * ok / (ok + h):.1f}%), {h} holes')
-    print(f'all three: {a} of {b}'); print('DIFFERS' if bad else 'same'); sys.exit(bad)
+    print(f'all four: {a} of {b}'); print('DIFFERS' if bad else 'same'); sys.exit(bad)

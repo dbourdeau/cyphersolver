@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "target": "sarzana1477",
- "title": "Sforza informer at Sarzana, eight cipher letters on Tomasino Campofregoso, messer Ludovico and Corsica (ASMi cart. 1598; undated, probably 1464-1468)",
+ "title": "Sforza informer at Sarzana, ten cipher letters on Tomasino Campofregoso, messer Ludovico and Corsica (ASMi cart. 1597 and 1598; undated, probably 1464-1468)",
  "documents": [
   {
    "id": "R5562",
@@ -31,7 +31,7 @@
     "image_quality": "good",
     "notes": "Look-alike signs (rr4/r4, 5/S) checked on the image at flagged positions."
    },
-   "read": "read in part"
+   "read": "read"
   },
   {
    "id": "R5572",
@@ -61,7 +61,7 @@
     "image_quality": "good",
     "notes": "Look-alike signs (rr4/r4, 5/S) checked on the image at flagged positions."
    },
-   "read": "read in part"
+   "read": "read"
   },
   {
    "id": "R5573",
@@ -91,7 +91,7 @@
     "image_quality": "good",
     "notes": "Look-alike signs (rr4/r4, 5/S) checked on the image at flagged positions."
    },
-   "read": "read in part"
+   "read": "read"
   },
   {
    "id": "R5573b",
@@ -121,7 +121,7 @@
     "image_quality": "good",
     "notes": "Row 7 (du[b]itare: the crossed t, p) checked on the image by the PR review, 17 Dec 2026; the rest not compared with the image here."
    },
-   "read": "read in part"
+   "read": "read"
   },
   {
    "id": "R5575",
@@ -151,7 +151,7 @@
     "image_quality": "good",
     "notes": "Look-alike signs (rr4/r4, 5/S) checked on the image at flagged positions."
    },
-   "read": "read in part"
+   "read": "read"
   },
   {
    "id": "R5576",
@@ -181,7 +181,7 @@
     "image_quality": "good",
     "notes": "Look-alike signs (rr4/r4, 5/S) checked on the image at flagged positions."
    },
-   "read": "read in part"
+   "read": "read"
   },
   {
    "id": "R5577",
@@ -211,7 +211,7 @@
     "image_quality": "good",
     "notes": "Look-alike signs (rr4/r4, 5/S) checked on the image at flagged positions."
    },
-   "read": "read in part"
+   "read": "read"
   },
   {
    "id": "R5586",
@@ -242,6 +242,64 @@
     "notes": "Look-alike signs (rr4/r4, 5/S) checked on the image at flagged positions."
    },
    "read": "read in part"
+  },
+  {
+   "id": "R5416",
+   "shelfmark": "Archivio di Stato di Milano, Carteggio Visconteo-Sforzesco, cart. 1597 no. 116 (DECODE R5416)",
+   "date": "April (the day is doubtful); undated, probably 1464-1468 (inference from the other letters)",
+   "year": "unknown",
+   "country": "Italy",
+   "route": "Sarzana -> Milan",
+   "language": "Italian",
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "Deciphered here with the key of the other letters; an earlier partial reading by Prabal Gupta (PRs #825, #928)."
+   },
+   "length": {
+    "tokens": 760,
+    "distinct": 32,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription_R5416.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "sign rows by Mikael Hammarlind with ChatGPT, flagged places checked on the image by Muse (Meta AI): issue #6061, Zenodo 10.5281/zenodo.25883956, CC BY 4.0",
+    "notes": "Made with the key and the earlier decode in sight, so not blind. Not compared with the DECODE image by the maintainers."
+   },
+   "read": "read"
+  },
+  {
+   "id": "R5456",
+   "shelfmark": "Archivio di Stato di Milano, Carteggio Visconteo-Sforzesco, cart. 1597 no. 156 (DECODE R5456)",
+   "date": "11 September; undated, probably 1464-1468 (inference from the other letters)",
+   "year": "unknown",
+   "country": "Italy",
+   "route": "Sarzana -> Milan",
+   "language": "Italian",
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "Deciphered here with the key of the other letters; an earlier partial reading by Prabal Gupta (PRs #825, #928)."
+   },
+   "length": {
+    "tokens": 633,
+    "distinct": 32,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription_R5456.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "sign rows by Mikael Hammarlind with ChatGPT, flagged places checked on the image by Muse (Meta AI): issue #6045, Zenodo 10.5281/zenodo.25879648, CC BY 4.0",
+    "notes": "Made with the key and the earlier decode in sight, so not blind. Not compared with the DECODE image by the maintainers."
+   },
+   "read": "read"
   }
  ],
  "system": {
@@ -269,9 +327,9 @@
  },
  "conditions": {
   "prior_solution": {
-   "exists": "no",
-   "where": "No decipherment on the leaves or in DECODE; no matching key among the 208 key sheets of ASMi cart. 1597/1598 scanned for the related family C.",
-   "found": "not found",
+   "exists": "partial",
+   "where": "Two of the ten letters, R5416 and R5456: keys from the ciphertext alone and partial readings by Prabal Gupta (PRs #825, 20 Nov 2026, and #928, 24 Nov 2026), known to the contributor of the new readings. The eight letters of cart. 1598: none. No decipherment on the leaves or in DECODE; no matching key among the 208 key sheets of ASMi cart. 1597/1598 scanned for the related family C.",
+   "found": "before attempt",
    "used": false
   },
   "inputs": [
@@ -284,11 +342,12 @@
    "Python"
   ],
   "models": [
-   "claude-opus-5-5"
+   "claude-opus-5-5",
+   "ChatGPT and Muse (Meta AI), by the contributor of R5416 and R5456"
   ],
   "sessions": 1,
   "first_date": "2026-11-15",
-  "last_date": "2026-12-17"
+  "last_date": "2027-01-02"
  },
  "solution": [
   {
@@ -343,7 +402,16 @@
    "what": "Names checked against reference works (Ludovico Sforza at Pisa 1477-79, Bona of Savoy regency, Tommasino Campofregoso of Sarzana, Milanese Corsica to 1481, Nicodemo Tranchedini at Genoa 1478, DBI).",
    "result": "partial"
   },
-  {"date": "2026-12-17", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 4324 tokens, 32 types, it-cinquecento order 4: reading -2.26 per letter; random keys -4.409 (z 6.6); key annealed onto shuffled ciphertext best -3.163 (mean -3.173, z 105.0); annealer on the real text -2.258. Verdict: pass.", "result": "worked"},
+  {
+   "date": "2026-12-17",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Statistical validation (docs/_validate.py): 4324 tokens, 32 types, it-cinquecento order 4: reading -2.26 per letter; random keys -4.409 (z 6.6); key annealed onto shuffled ciphertext best -3.163 (mean -3.173, z 105.0); annealer on the real text -2.258. Verdict: pass.",
+   "result": "worked"
+  },
   {
    "date": "2026-12-17",
    "kind": "reading",
@@ -370,23 +438,79 @@
    "kind": "verification",
    "what": "Read share re-measured with measure.py (key output vs reading by docs/_replay.py compare; unmarked departures, braces, [?] and supplied letters are holes): 872 of 1044 words, 0.835; R5573b 69 of 76.",
    "result": "partial"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "reading",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Outside (issues #6045 and #6061, Mikael Hammarlind): R5456 and R5416 of cart. 1597 transcribed again and read with keyB2.json unchanged. Prabal Gupta had his own keys and partial readings of both (98 of 136 and 131 of 166 words).",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-02",
+   "kind": "verification",
+   "what": "Review: our copy of the key applied to his signs gives his text (629 of 633 and 753 of 760 signs have a value). Strict count 128 of 139 (R5456) and 146 of 166 (R5416; he counts 148, two words his own image check does not support are holes here). Ten letters: 1,146 of 1,349 words.",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-02",
+   "kind": "verification",
+   "what": "The eight letters of cart. 1598 re-read as sentences under the bar of 1 January 2027: seven (85% to 91% of the words) are connected Italian and move from read in part to read; R5586 (68%) stays read in part. No count changed.",
+   "result": "worked"
   }
  ],
  "outcome": {
-  "validation": {"date": "2026-12-17", "model": "it-cinquecento", "file": "validation.tsv", "tokens": 4324, "types": 32, "tokens_per_type": 135.12, "score": -2.26, "nulls": {"random keys": {"n": 200, "mean": -4.409, "sd": 0.328, "max": -3.612, "z": 6.6, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -3.173, "sd": 0.009, "max": -3.163, "z": 105.0, "p": 0.1429}}, "power": -2.258, "verdict": "pass", "notes": "claimed per-occurrence score -2.26; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -2.258"},
+  "validation": {
+   "date": "2026-12-17",
+   "model": "it-cinquecento",
+   "file": "validation.tsv",
+   "tokens": 4324,
+   "types": 32,
+   "tokens_per_type": 135.12,
+   "score": -2.26,
+   "nulls": {
+    "random keys": {
+     "n": 200,
+     "mean": -4.409,
+     "sd": 0.328,
+     "max": -3.612,
+     "z": 6.6,
+     "p": 0.005
+    },
+    "shuffled refit": {
+     "n": 6,
+     "mean": -3.173,
+     "sd": 0.009,
+     "max": -3.163,
+     "z": 105.0,
+     "p": 0.1429
+    }
+   },
+   "power": -2.258,
+   "verdict": "pass",
+   "notes": "claimed per-occurrence score -2.26; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -2.258"
+  },
   "class": "read in part",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
-  "method_basis": "The key was annealed from R5562 alone and then read the six other letters unchanged; the second slip of R5573 (f. 149), found by the contributor, reads with the same key.",
+  "method_basis": "The key was annealed from R5562 alone and then read the six other letters unchanged; the second slip of R5573 (f. 149) and the two letters of cart. 1597 (R5416, R5456), found or sent by contributors, read with the same key.",
   "contribution": [
    "transcription",
    "key recovered",
    "sender or date identified"
   ],
-  "fraction_read": 0.835,
+  "fraction_read": 0.85,
   "fraction_read_method": "measured",
-  "fraction_read_source": "measure.py (17 Dec 2026): each reading aligned with keyB2.json applied to its transcription (docs/_replay.py compare), words counted over the reading; holes are words in { }, [?] and [...], words with a letter in [ ], and words departing from the key output without a mark (most of them: h/v and o/m look-alike corrections of 15 Nov not marked). 872 of 1044 words. Replaces 0.897 (letters in dictionary words by a segmenter, 15 Nov).",
-  "verification": ["matched control", "key confirms", "historical consistency", "statistical test"],
+  "fraction_read_unit": "words",
+  "fraction_read_source": "measure.py (2 Jan 2027, ten letters): each reading aligned with keyB2.json applied to its transcription (docs/_replay.py compare), words counted over the reading; holes are words in { }, [?] and [...], words with a letter in [ ], and words departing from the key output without a mark (most of them: h/v and o/m look-alike corrections of 15 Nov 2026 not marked). 1,146 of 1,349 words; 994 of 1,126 in the nine letters that are read, 152 of 223 in R5586. Before the two letters of cart. 1597: 872 of 1,044 (0.835, 17 Dec 2026).",
+  "verification": [
+   "matched control",
+   "key confirms",
+   "historical consistency",
+   "statistical test"
+  ],
   "key_file": "keyB2.json",
   "texts": [
    {
@@ -397,12 +521,14 @@
     "reading": "reading_R5562.md",
     "translation": "translation_R5562.md",
     "language": "it",
-    "state": "read in part",
+    "state": "read",
     "reading_review": {
      "grade": "B",
-     "by": "Claude (model); review by Brice Dudout requested",
-     "date": "2026-11-15",
-     "note": "Coherent sentences with a few open words per letter; R5586 second half damaged."
+     "by": "Re-read for the maintainers (AI agent); not a person",
+     "reader_kind": "model",
+     "independent": false,
+     "date": "2027-01-02",
+     "note": "{Si s'gain} is not understood; the rest runs on as Italian sentences. Moved from read in part to read under the bar of 1 January 2027 (75% of the words in connected sentences). First graded B on 2026-11-15."
     },
     "summary": "The writer reports on a stay in Florence: Iovan Galeazmo was there seeking arrangements with the Florentines, with a man of the archbishop's; he warns that any deal with messer Ludovico should be guaranteed through Tomasino, who means to settle Corsican affairs, and mentions a Venetian envoy going to Florence and Rome.",
     "cipher_words": 146,
@@ -416,12 +542,14 @@
     "reading": "reading_R5572.md",
     "translation": "translation_R5572.md",
     "language": "it",
-    "state": "read in part",
+    "state": "read",
     "reading_review": {
      "grade": "B",
-     "by": "Claude (model); review by Brice Dudout requested",
-     "date": "2026-11-15",
-     "note": "Coherent sentences with a few open words per letter; R5586 second half damaged."
+     "by": "Re-read for the maintainers (AI agent); not a person",
+     "reader_kind": "model",
+     "independent": false,
+     "date": "2027-01-02",
+     "note": "Connected Italian from end to end; the holes are spellings that differ from the key output. Moved from read in part to read under the bar of 1 January 2027 (75% of the words in connected sentences). First graded B on 2026-11-15."
     },
     "summary": "Messer Ludovico has sent the Genoese Bartolomeo Borela to Genoa, hoping to be made governor of Genoa by the duchess, she keeping the Castelletto, working through Piero de Cosmo, Andreoto dal Maino and others; Tomasino is sending one Marcelino to raise the Corsicans, but would settle with Madonna on honest terms.",
     "cipher_words": 81,
@@ -435,12 +563,14 @@
     "reading": "reading_R5573.md",
     "translation": "translation_R5573.md",
     "language": "it",
-    "state": "read in part",
+    "state": "read",
     "reading_review": {
      "grade": "B",
-     "by": "Claude (model); review by Brice Dudout requested",
-     "date": "2026-11-15",
-     "note": "Coherent sentences with a few open words per letter; R5586 second half damaged."
+     "by": "Re-read for the maintainers (AI agent); not a person",
+     "reader_kind": "model",
+     "independent": false,
+     "date": "2027-01-02",
+     "note": "Connected Italian; one word lost and {vala} not understood, both in one sentence. Moved from read in part to read under the bar of 1 January 2027 (75% of the words in connected sentences). First graded B on 2026-11-15."
     },
     "summary": "Tomasino's messenger is back from Corsica and found things quiet, but Iocante (Giocante, the contributor's identification) is thinking of moving for his own advantage; the writer will come to Milan after Easter.",
     "cipher_words": 62,
@@ -454,14 +584,14 @@
     "reading": "reading_R5573b.md",
     "translation": "translation_R5573b.md",
     "language": "it",
-    "state": "read in part",
+    "state": "read",
     "reading_review": {
      "grade": "B",
-     "by": "PR review of #2605 (AI agent, for the maintainers); not a person",
+     "by": "Re-read for the maintainers (AI agent); not a person",
      "reader_kind": "model",
      "independent": false,
-     "date": "2026-12-17",
-     "note": "Coherent sentences; three du[b]ita (the writer's p for b) and ser che, tacetendo, u not understood. Sign list by the contributor, one row checked on the image."
+     "date": "2027-01-02",
+     "note": "Connected Italian; ser che, tacetendo and u are not understood, the sentences hold round them. Moved from read in part to read under the bar of 1 January 2027 (75% of the words in connected sentences). First graded B on 2026-12-17."
     },
     "summary": "The lord need not doubt Tomasino over Corsica; messer Ludovico makes a show of not caring for the council's dignity, fears being called to Milan on that pretext and losing favour in Florence, where he has complained of Torino del Fiesco's obstinacy; the writer has encouraged him, but he follows his nature.",
     "cipher_words": 76,
@@ -475,12 +605,14 @@
     "reading": "reading_R5575.md",
     "translation": "translation_R5575.md",
     "language": "it",
-    "state": "read in part",
+    "state": "read",
     "reading_review": {
      "grade": "B",
-     "by": "Claude (model); review by Brice Dudout requested",
-     "date": "2026-11-15",
-     "note": "Coherent sentences with a few open words per letter; R5586 second half damaged."
+     "by": "Re-read for the maintainers (AI agent); not a person",
+     "reader_kind": "model",
+     "independent": false,
+     "date": "2027-01-02",
+     "note": "Connected Italian; one word, {coqesum}, is not understood. Moved from read in part to read under the bar of 1 January 2027 (75% of the words in connected sentences). First graded B on 2026-11-15."
     },
     "summary": "Nicodemo has encouraged messer Ludovico, whose suspicions of his own people led the writer to take the chancellorship of Volterra as cover; he passes on Iovan Galeazo's news of a letter from Iovan Coscia and an envoy, Piero del Cerreto, a man of the archbishop's.",
     "cipher_words": 224,
@@ -494,12 +626,14 @@
     "reading": "reading_R5576.md",
     "translation": "translation_R5576.md",
     "language": "it",
-    "state": "read in part",
+    "state": "read",
     "reading_review": {
      "grade": "B",
-     "by": "Claude (model); review by Brice Dudout requested",
-     "date": "2026-11-15",
-     "note": "Coherent sentences with a few open words per letter; R5586 second half damaged."
+     "by": "Re-read for the maintainers (AI agent); not a person",
+     "reader_kind": "model",
+     "independent": false,
+     "date": "2027-01-02",
+     "note": "Connected Italian; {pro} is doubtful. Moved from read in part to read under the bar of 1 January 2027 (75% of the words in connected sentences). First graded B on 2026-11-15."
     },
     "summary": "Messer Ludovico weighs a place on the ducal council; a relative from Florence reports that count Guido Rangone is to come, sent by the duke of Modena, and the writer suspects a plot.",
     "cipher_words": 106,
@@ -513,12 +647,14 @@
     "reading": "reading_R5577.md",
     "translation": "translation_R5577.md",
     "language": "it",
-    "state": "read in part",
+    "state": "read",
     "reading_review": {
      "grade": "B",
-     "by": "Claude (model); review by Brice Dudout requested",
-     "date": "2026-11-15",
-     "note": "Coherent sentences with a few open words per letter; R5586 second half damaged."
+     "by": "Re-read for the maintainers (AI agent); not a person",
+     "reader_kind": "model",
+     "independent": false,
+     "date": "2027-01-02",
+     "note": "Connected Italian; promesso stands for the key's promqso. Moved from read in part to read under the bar of 1 January 2027 (75% of the words in connected sentences). First graded B on 2026-11-15."
     },
     "summary": "Messer Ludovico and Tomasino are at odds and their distrust grows; the writer's courier route through Ponzano has failed, he will go to Volterra in September, and he asks the duchess and duke for forty ducats.",
     "cipher_words": 126,
@@ -537,11 +673,51 @@
      "grade": "B",
      "by": "Claude (model); review by Brice Dudout requested",
      "date": "2026-11-15",
-     "note": "Coherent sentences with a few open words per letter; R5586 second half damaged."
+     "note": "Coherent sentences in the first half; second half damaged, 68% of the words: read in part under the bar of 1 January 2027."
     },
     "summary": "From Florence: no Florentine dealings on Ludovico's behalf that he knows of; he has urged Ludovico to leave Florentine lands and believes neither the Florentines nor the duke of Modena will act without the duke's consent; Iovan Galeazo seeks Ludovico's leave through him.",
     "cipher_words": 223,
     "holes": 71
+   },
+   {
+    "doc": "R5416",
+    "label": "R5416, cart. 1597 no. 116, April",
+    "transcription": "transcription_R5416.txt",
+    "decryption": "decryption_R5416.txt",
+    "reading": "reading_R5416.md",
+    "translation": "translation_R5416.md",
+    "language": "it",
+    "state": "read",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #6061 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2027-01-02",
+     "note": "Coherent Italian with a key that came from other letters; the 20 holes are marked."
+    },
+    "summary": "Ieronimo da Forli has told messer Ludovico that he can put places of his in the keeping of his own community and sell the rest on good terms, with the lord's consent. Such hopes keep him in suspense; Tomasino and his mother tell him to wait, and he does not see the danger from Tomasino.",
+    "cipher_words": 166,
+    "holes": 20
+   },
+   {
+    "doc": "R5456",
+    "label": "R5456, cart. 1597 no. 156, 11 September",
+    "transcription": "transcription_R5456.txt",
+    "decryption": "decryption_R5456.txt",
+    "reading": "reading_R5456.md",
+    "translation": "translation_R5456.md",
+    "language": "it",
+    "state": "read",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #6045 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2027-01-02",
+     "note": "Coherent Italian with a key that came from other letters; the 11 holes are marked."
+    },
+    "summary": "A man sent to Genoa has won over a citizen, Nicolosio de' Leonardi, who offers the lord a profit of ten thousand ducats; Angelo Acciaioli could send for him. Messer Ludovico has been encouraged to go to Florence in person if the castles are not soon given back.",
+    "cipher_words": 139,
+    "holes": 11
    }
   ],
   "gaps": [
@@ -559,9 +735,19 @@
     "item": "open words: si s-gain (R5562); vala (R5573); promqso (R5577); ser che, tacetendo, u (R5573b)",
     "blocker": "open-codes",
     "detail": "the key's letters, not understood here or by the second reader (issue #2605)"
+   },
+   {
+    "item": "R5416 and R5456: 11 signs without a value (folds, blots, a tear, a hole, scratched or stamped places)",
+    "blocker": "illegible",
+    "detail": "read on the image by the contributor's tools"
+   },
+   {
+    "item": "R5416: na, vvla, Risana, te dano vita, lice; R5456: a word of one lost sign, fucto",
+    "blocker": "open-codes",
+    "detail": "the key's letters, doubtful or not understood"
    }
   ],
-  "notes": "Split from catalogue 1311 / targets/sforza1598 family B (one key, one entry). Further reading by Jakub Frackiewicz (issue #2605, 17 Dec 2026). The folder name sarzana1477 keeps the working date of 15 Nov 2026 (1477-1479); the letters are now dated undated, probably 1464-1468 (inference).",
+  "notes": "Split from catalogue 1311 / targets/sforza1598 family B (one key, one entry). Further reading by Jakub Frackiewicz (issue #2605, 17 Dec 2026). The folder name sarzana1477 keeps the working date of 15 Nov 2026 (1477-1479); the letters are now dated undated, probably 1464-1468 (inference). R5416 and R5456 (cart. 1597, catalogue 2402) joined on 2 Jan 2027: same key.",
   "provenance": "mixed",
   "credits": [
    {
@@ -571,7 +757,32 @@
     "note": "further reading (issue #2605), with Anthropic Claude for the transcription and reading help: found and read the second cipher slip of R5573 (f. 149, 23 May); g = z (Genoa, not Siena, in R5572); che Iocante era, Andreoto, famiglio, passeno (passano with our sign list), Sarzane; the 1464-1468 dating; a second transcription of six letters",
     "source": "https://github.com/dbourdeau/cyphersolver/issues/2605",
     "published": true
+   },
+   {
+    "who": "hammarlind",
+    "role": "solution",
+    "date": "2027-01-01",
+    "note": "R5456 and R5416: reading and translation with this key, unchanged (with ChatGPT; image check by Muse, Meta AI)",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/6045",
+    "published": true
+   },
+   {
+    "who": "hammarlind",
+    "role": "transcription",
+    "date": "2027-01-02",
+    "note": "R5456 and R5416: new sign rows from the DECODE images (issues #6045 and #6061)",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/6061",
+    "published": true
+   },
+   {
+    "who": "prabal",
+    "role": "prior solution",
+    "date": "2026-11-19",
+    "note": "R5416 and R5456: his own keys from the ciphertext alone and partial readings, before these (PRs #825 and #928; targets/sforza1597/outside_prabal-rje_2026-11-19/)",
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/928",
+    "published": true
    }
-  ]
+  ],
+  "key_evidence": "The key of R5562 reads nine other letters unchanged. Prabal Gupta's keys of R5416 and R5456, recovered from the ciphertext of those letters alone, give the same text."
  }
 }

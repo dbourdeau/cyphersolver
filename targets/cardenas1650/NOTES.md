@@ -36,6 +36,10 @@ Carlos Ortega (coforfe), with Claude; CC BY 4.0. Both letters have a clear copy 
 - **39 values for table B.** Added to `key_B.tsv` with their grade (firm, probable, once). On letters 11-37 the places without a value fall from 423 to 238 and the words given exactly rise from 4,234 to 4,412 (62.8% to 65.4%). `OT` *aviso* is weak: the copy joins several signs under this name, and 5 of 30 places fit.
 - **Images** not opened here.
 
+## Two letters from Genoa in table A (`laura1650/`, issue #6037, 2 Jan 2027)
+
+Carlos Ortega (coforfe), with Claude; CC BY 4.0. Diego de Laura, secretary of the embassy in Genoa, to Pedro Coloma, 18 March 1650: AGS EST,LEG,3605,103 and 107, duplicates in cipher. No. 103 has its clear copy of the time (no. 102): table A alone gives 78 of 169 words, and the contributor's own table, made from that text, 163. No. 107 is decoded, not read; its clear copy, no. 106, was not opened. His table stays in that folder, and `key_A.tsv` is not changed. These two letters are in none of the counts here.
+
 ## The two tables
 
 Both have written syllables that stand for another syllable with the same vowel, two-figure numbers in rows of five (the place gives a, e, i, o, u), single letters, and signs for whole words.

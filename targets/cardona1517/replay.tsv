@@ -1,0 +1,23 @@
+# key replay (docs/_replay.py): every word where the reading is not the key output
+line	cipher	key_output	reading	class
+A	zes	ia	ya	i/y
+A	zis	io	yo	i/y
+A	nuf	{nuf}	#	no-value
+A	nuf	{nuf}	#	no-value
+A	zes	ia	ya	i/y
+A	ter	{ter}	#	no-value
+A	zes	ia	ya	i/y
+C	fuy	{fuy}	#	no-value
+C	o2 c2 u1 s2 o3 s1	ocusos	[ocu][sosos]	marked
+C	zes	ia	y	i/y
+C	?? u1 u2 o1	{??}uuo	[huuo]	marked
+C	nif zis	suio	[suyos]	marked
+C	nif zes	suia	suya	i/y
+D	fel	{fel}	#	no-value
+D	nuf	{nuf}	#	no-value
+D	fel	{fel}	#	no-value
+D	zuc	{zuc}	#	no-value
+D	nir	{nir}	#	no-value
+D	per	{per}	#	no-value
+D	po b1 a4 d1 o1	fuebado	[acabado]	marked
+D	zis	io	yo	i/y

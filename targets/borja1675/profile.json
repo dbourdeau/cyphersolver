@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "target": "borja1675",
- "title": "Francisco de Borja's cipher, 1675-1678: four letters to the Duke of Villahermosa and the petition of the baron of Bergeyck (BNE Mss/2410, 2413, 2414)",
+ "title": "Francisco de Borja's cipher, 1675-1678: six letters to the Duke of Villahermosa and the petition of the baron of Bergeyck (BNE Mss/2410, 2413, 2414)",
  "documents": [
   {
    "id": "1676-bergeyck",
@@ -135,6 +135,76 @@
    "transcription": {
     "by": "llm from images",
     "source": "BNE viewer, by the contributor",
+    "image_quality": "good",
+    "notes": "Copied once by a model and rechecked by it in doubtful lines. The binding hides signs at the line ends of the verso pages. Tokens: signs seen, by decode.py."
+   }
+  },
+  {
+   "id": "1675-08-28",
+   "read": "read",
+   "shelfmark": "Madrid, Biblioteca Nacional de España, Mss/2410 ff. 171r-174r",
+   "date": "28 August 1675",
+   "year": 1675,
+   "country": "Spain",
+   "route": "Madrid -> Brussels",
+   "places": {
+    "from": "Madrid",
+    "to": "Brussels"
+   },
+   "language": "Spanish",
+   "pages": 7,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false
+   },
+   "length": {
+    "tokens": 1078,
+    "distinct": 110,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription/1675-08-28.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "BNE Digital viewer, by the contributor",
+    "image_quality": "good",
+    "notes": "Copied once by a model and rechecked by it in doubtful lines. The binding hides signs at the line ends of the verso pages. Tokens: signs seen, by decode.py."
+   }
+  },
+  {
+   "id": "1675-09-11",
+   "read": "read",
+   "shelfmark": "Madrid, Biblioteca Nacional de España, Mss/2410 ff. 129r-135r",
+   "date": "11 September 1675",
+   "year": 1675,
+   "country": "Spain",
+   "route": "Madrid -> Brussels",
+   "places": {
+    "from": "Madrid",
+    "to": "Brussels"
+   },
+   "language": "Spanish",
+   "pages": 13,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false
+   },
+   "length": {
+    "tokens": 3097,
+    "distinct": 130,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription/1675-09-11.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "BNE Digital viewer, by the contributor",
     "image_quality": "good",
     "notes": "Copied once by a model and rechecked by it in doubtful lines. The binding hides signs at the line ends of the verso pages. Tokens: signs seen, by decode.py."
    }
@@ -298,14 +368,63 @@
    "what": "Maintainers' review: the table applied to all signs with another script gives the contributor's text. Strict count 4,119 of 4,646 words.",
    "result": "worked"
   },
-  {"date": "2027-01-01", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 3430 tokens, 133 types, es-golden-age order 4: reading -2.048 per letter; random keys -4.235 (z 10.3); key annealed onto shuffled ciphertext best -2.822 (mean -2.835, z 52.0); annealer on the real text -2.603. Verdict: pass.", "result": "worked"}
+  {
+   "date": "2027-01-01",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Statistical validation (docs/_validate.py): 3430 tokens, 133 types, es-golden-age order 4: reading -2.048 per letter; random keys -4.235 (z 10.3); key annealed onto shuffled ciphertext best -2.822 (mean -2.835, z 52.0); annealer on the real text -2.603. Verdict: pass.",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-02",
+   "kind": "reading",
+   "technique": [
+    "key matching",
+    "contextual inference"
+   ],
+   "what": "Two more letters, 28 August and 11 September 1675, read with the published table, not changed: 389 of 435 and 1,032 of 1,172 words (Brice Dudout, with Claude). The copyists had seen the key. None of 1,000 tables shuffled inside their classes comes near on either letter.",
+   "result": "worked"
+  }
  ],
- "outcome": {"validation": {"date": "2027-01-01", "model": "es-golden-age", "file": "validation.tsv", "tokens": 3430, "types": 133, "tokens_per_type": 25.79, "score": -2.048, "nulls": {"random keys": {"n": 200, "mean": -4.235, "sd": 0.213, "max": -3.761, "z": 10.3, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -2.835, "sd": 0.015, "max": -2.822, "z": 52.0, "p": 0.1429}}, "power": -2.603, "verdict": "pass", "notes": "claimed per-occurrence score -2.048; polyphony 0.0; 109 unread tokens left out; annealer on the real text from random keys reached -2.603"}, 
+ "outcome": {
+  "validation": {
+   "date": "2027-01-01",
+   "model": "es-golden-age",
+   "file": "validation.tsv",
+   "tokens": 3430,
+   "types": 133,
+   "tokens_per_type": 25.79,
+   "score": -2.048,
+   "nulls": {
+    "random keys": {
+     "n": 200,
+     "mean": -4.235,
+     "sd": 0.213,
+     "max": -3.761,
+     "z": 10.3,
+     "p": 0.005
+    },
+    "shuffled refit": {
+     "n": 6,
+     "mean": -2.835,
+     "sd": 0.015,
+     "max": -2.822,
+     "z": 52.0,
+     "p": 0.1429
+    }
+   },
+   "power": -2.603,
+   "verdict": "pass",
+   "notes": "claimed per-occurrence score -2.048; polyphony 0.0; 109 unread tokens left out; annealer on the real text from random keys reached -2.603"
+  },
   "class": "read",
   "first_break": false,
   "key": "recovered",
   "codes_open": {
-   "open": 6,
+   "open": 8,
    "total": 147
   },
   "method": "key recovered from ciphertext-only",
@@ -316,11 +435,16 @@
    "key recovered",
    "key extended or corrected"
   ],
-  "fraction_read": 0.887,
+  "fraction_read": 0.886,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "4,119 of 4,646 cipher words in five documents (decode.py); covered, corrected, doubtful and supplied signs and names from the sense are holes; clear words are left out.",
-  "verification": ["contemporary decipherment", "key confirms", "historical consistency", "statistical test"],
+  "fraction_read_source": "5,540 of 6,253 cipher words in seven documents (decode.py); covered, corrected, doubtful and supplied signs and names from the sense are holes; clear words are left out.",
+  "verification": [
+   "contemporary decipherment",
+   "key confirms",
+   "historical consistency",
+   "statistical test"
+  ],
   "provenance": "contributed",
   "credits": [
    {
@@ -345,6 +469,13 @@
     "source": "https://github.com/dbourdeau/cyphersolver/issues/5897"
    },
    {
+    "who": "dudout",
+    "role": "transcription",
+    "note": "The letters of 28 August and 11 September 1675, copied, read and translated with Claude and the published key.",
+    "date": "2027-01-02",
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/6051"
+   },
+   {
     "who": "muthana03",
     "role": "pointer",
     "note": "Listed the four letters by folio, as Borja letters with no translation named, from the printed inventory.",
@@ -365,13 +496,13 @@
     "detail": "most of the holes"
    },
    {
-    "item": "code names 123, 125, 132, 158, M, N",
+    "item": "code names 121, 123, 125, 132, 158, 166, M, N",
     "blocker": "no-key-material"
    },
    {
     "item": "B, D, 122, 175, known from the sense only",
     "blocker": "no-key-material",
-    "detail": "19 words; about thirty other Borja letters have a translation of the time"
+    "detail": "19 words in the first five documents; about thirty other Borja letters have a translation of the time"
    },
    {
     "item": "an amount struck out, 3 July 1675, f. 311v",
@@ -467,6 +598,36 @@
      "date": "2027-01-01",
      "note": "Connected argument from start to end; the holes are short and mostly at line ends."
     }
+   },
+   {
+    "doc": "1675-08-28", "reading_review": {"grade": "A", "by": "PR review of #6051 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2027-01-02", "note": "Read from start to end: a connected letter on Demotes, the governorships, the money, Orange and the armada. 389 of 435 cipher words recounted with decode.py; the holes are short and mostly at line ends; one word (esfor...issima) and code names 121, 125, D and N stay open."},
+    "label": "Borja to the Duke of Villahermosa, 28 August 1675",
+    "transcription": "transcription/1675-08-28.txt",
+    "decryption": "decryption/1675-08-28.txt",
+    "reading": "reading/1675-08-28.md",
+    "translation": "translation/1675-08-28.md",
+    "language": "es",
+    "state": "read",
+    "read_share": 0.894,
+    "cipher_words": 435,
+    "holes": 46,
+    "floor_used": false,
+    "summary": "The ministers in Madrid hold a man called Demotes to be French, and Borja advises the duke to help him only with much caution. They distrust the Dutch and the prince of Orange and fear that his not acting is treason. Borja presses several ministers for the money for Flanders."
+   },
+   {
+    "doc": "1675-09-11", "reading_review": {"grade": "A", "by": "PR review of #6051 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2027-01-02", "note": "Read from start to end: a long connected report on the million from the town, the new maestre de campo general, Ruiter and Puigcerda. 1,032 of 1,172 cipher words recounted with decode.py; three places stay open in sense (idolo, se...mil, paguistas) and five code names have no value."},
+    "label": "Borja to the Duke of Villahermosa, 11 September 1675",
+    "transcription": "transcription/1675-09-11.txt",
+    "decryption": "decryption/1675-09-11.txt",
+    "reading": "reading/1675-09-11.md",
+    "translation": "translation/1675-09-11.md",
+    "language": "es",
+    "state": "read",
+    "read_share": 0.881,
+    "cipher_words": 1172,
+    "holes": 140,
+    "floor_used": false,
+    "summary": "Borja has shown the duke's dispatches to the ministers and presses for money: a million is to be raised from the town and 130,000 escudos went by the last courier. The Council of State is to propose a new maestre de campo general. De Ruyter's squadron is late, and the French army marches on Puigcerdà."
    },
    {
     "doc": "1678-06-15",

@@ -37,16 +37,16 @@ All 18 additional January 1897 Toreno catalogue entries plus the 4 unlabeled Mad
 | 5332 | 1897-01-22 Manzanillo -> Havana | 1-2 digits | 6 | 0/3 / 0/2 | 0.0000 | Private Campos-Gamundi `Cifra especial` |
 | 5333 | 1897-01-25 Manzanillo -> Havana | 1-2 digits | 8 | 0/4 / 0/3 | 0.0000 | Private Campos-Gamundi `Cifra especial` |
 | 5335 | 1897-01-26 Manzanillo -> Havana | 1-2 digits | 10 | 0/5 / 0/4 | 0.0000 | Private Campos-Gamundi `Cifra especial` |
-| 5338 | 1897-01-14 Trinidad -> Havana | 4-digit | 8 | 0/4 / 2/3 | 0.0000 | 4-digit `Clave comandantes militares` (Antonio Cano -> Subinspection) |
-| 5339 | 1897-01-16 Trinidad -> Havana | 4-digit (17 gps) | 68 | 0/34 / 4/30 | 0.1562 | Full form 91 (`img048`): 4-digit `Clave comandantes militares` |
-| 5340 | 1897-01-18 Trinidad -> Havana | 4-digit (37 gps) | 148 | 0/74 / 6/67 | 0.0597 | Full form 92 (`img048`): 4-digit `Clave comandantes militares` |
+| 5338 | 1897-01-14 Trinidad -> Havana | 4-digit | 8 | 0/4 / 2/3 | 0.0000 | 4-digit `Clave comandantes militares` (Antonio Cano -> Subinspection). Read since, in its own key: `../trinidad1897` |
+| 5339 | 1897-01-16 Trinidad -> Havana | 4-digit (17 gps) | 68 | 0/34 / 4/30 | 0.1562 | Full form 91 (`img048`): 4-digit `Clave comandantes militares`. Read since: `../trinidad1897` |
+| 5340 | 1897-01-18 Trinidad -> Havana | 4-digit (37 gps) | 148 | 0/74 / 6/67 | 0.0597 | Full form 92 (`img048`): 4-digit `Clave comandantes militares`. Read since: `../trinidad1897` |
 | 5345 | 1897-01-25 Santiago -> Havana | 4-digit | 24 | 0/12 / 2/11 | 0.3636 | 4-digit codebook (gibberish `l?pbcy?ruiz`) |
 | 5409 | 1897-01-01 Havana -> Washington | 3-digit (8 gps) | 24 | 1/12 / 1/10 | 0.0000 | Unlabeled diplomatic 3-digit codebook (mid-run `09`) |
 | 5411 | 1897-01-04 Havana -> Madrid | 3-digit (54 gps) | 162 | 2/80 / 7/77 | 0.0519 | Unlabeled diplomatic 3-digit codebook (mid-run `00..09`, gibberish) |
 | 5412 | 1897-01-06 Havana -> Madrid | 3-4 digits | 15 | 2/7 / 0/7 | 0.0000 | Variable-width 3/4-digit Ministry of Overseas Affairs cipher |
 | 5414 | 1897-01-28 Havana -> Manzanillo | 1-2 digits | 14 | 0/7 / 0/6 | 0.5714 | Private Gamundi-Campos `Cifra especial` (single digits 6, 8) |
 | 5415 | 1897-01-08 Havana -> Santiago | 4-digit | 24 | 0/12 / 1/11 | 0.3636 | `Clave primero enero numero dos` (4-digit consular/governor cipher) |
-| 5417 | 1897-01-03 Havana -> Trinidad | 4-digit | 28 | 0/14 / 1/13 | 0.3077 | 4-digit `Clave comandantes militares` (Subinspection -> Col. Lara) |
+| 5417 | 1897-01-03 Havana -> Trinidad | 4-digit | 28 | 0/14 / 1/13 | 0.3077 | 4-digit `Clave comandantes militares` (Subinspection -> Col. Lara). Read since: `../trinidad1897`. The nine groups are 1741 4715 7012 5523 1154 7333 3731 8168 1200; our old copy had seven and two faults |
 | 5423 | 1897-01-07 Havana -> Washington | 3-digit (17 gps) | 51 | 1/24 / 2/22 | 0.3636 | Unlabeled diplomatic 3-digit codebook (mid-run `01`, `06`) |
 | 5424 | 1897-01-08 Havana -> Madrid | 4-digit | 24 | 0/12 / 1/11 | 0.6667 | 4-digit treasury codebook (all 6 groups clustered in `3647..3668`) |
 | 5425 | 1897-01-08 Havana -> Madrid | 3-digit (44 gps) | 132 | 1/65 / 4/61 | 0.1311 | Unlabeled diplomatic 3-digit codebook (mid-run `01`, `02`) |

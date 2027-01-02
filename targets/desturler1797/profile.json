@@ -1,0 +1,198 @@
+{
+  "schema_version": 1,
+  "target": "desturler1797",
+  "title": "De Sturler, Berlin, to the Committee of Foreign Affairs in The Hague, Dispatch N° 92 (22 April 1797) and surviving 1796 cipher booklet (NL-HaNA 2.01.08 inv. 252 and inv. 253)",
+  "documents": [
+    {
+      "id": "dispatch-no92-0420R-0421L",
+      "read": "read",
+      "shelfmark": "Nationaal Archief, The Hague, 2.01.08 (Ministerie van Buitenlandse Zaken 1796-1810), inv. 253, scans 0420 (recto) and 0421 (verso), Dispatch N° 92, with a clear slip on 0421 (right)",
+      "date": "22 April 1797",
+      "year": 1797,
+      "country": "Netherlands",
+      "route": "Berlin -> The Hague",
+      "places": {
+        "from": "Berlin",
+        "to": "The Hague"
+      },
+      "language": "French",
+      "pages": 3,
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "interlinear"
+        ]
+      },
+      "length": {
+        "tokens": 37,
+        "distinct": 30,
+        "unit": "mixed",
+        "measured": true,
+        "file": "transcription_no92.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "Nationaal Archief IIIF 3000px scans NL-HaNA_2.01.08_253_0420 and 0421; key from inv. 252 scans 0344-0347, 0352-0353 (see sources.tsv)",
+        "image_quality": "good",
+        "notes": "Two passes over native-3000px 1-bit strips (including a blind second pass on opaque copies) plus targeted native-3000px zooms. Contemporary faint pencil glosses by a 1797 Hague clerk are visible at 3000px and recorded separately from the ink ciphertext. Bottom-right catchword on 0420R (Marguillier 225.) is excluded from cipher-word counts."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "homophonic",
+      "nomenclator"
+    ],
+    "summary": "Two-part French espionage cipher combining a 3-column homophonic numeric spelling table (7-78 = 24-letter French alphabet with I/J and V/W merged, three homophones per letter, with worked example Dresden = 10.71.35.24.34.59.19) and a 400+ entry numbered cover-name nomenclator pairing each diplomatic person, state, or term with both a number and one or more literary or geographic cover names.",
+    "symbol_kind": "digits and letters",
+    "digit_groups": {
+      "width": "variable",
+      "separation": "dots"
+    },
+    "distinct_symbols": 93,
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": true,
+      "max_per_vowel": 3,
+      "max_per_consonant": 3
+    },
+    "nomenclator": {
+      "present": true,
+      "entries": 21,
+      "kinds": [
+        "names",
+        "places",
+        "titles",
+        "common words"
+      ],
+      "unread_groups": 1
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "alphabetical",
+    "word_division": "kept",
+    "doubled_letters": "none",
+    "sibling_key": "none"
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "in archive",
+      "where": "Faint contemporary pencil interlinear glosses written by a 1797 Hague Foreign Affairs clerk directly on NL-HaNA 2.01.08 inv. 253 scans 0420R-0421L; surviving physical key booklet in inv. 252 scans 0344-0347, 0352-0353 (inventoried in inv. 443 scan 0006). No modern transcription, key edition, or published reading was found across Cyphersolver targets, PRs, issues, DECODE, Colenbrander Gedenkstukken, or web searches.",
+      "found": "during attempt",
+      "used": true
+    },
+    "inputs": [
+      "images",
+      "cleartext context",
+      "key from archive",
+      "known plaintext"
+    ],
+    "attack": "key from archive",
+    "human_role": "No person has compared the transcriptions or readings with the scans.",
+    "tools": [
+      "Nationaal Archief IIIF 3000px downloads",
+      "1-bit local-threshold strip slicer (PIL)",
+      "deterministic decoder (decode.py)",
+      "external-LM permutation control (control.py)"
+    ],
+    "models": [],
+    "sessions": 2,
+    "first_date": "2026-12-31",
+    "last_date": "2027-01-01"
+  },
+  "solution": [
+    {
+      "date": "2026-12-31",
+      "kind": "literature search",
+      "what": "Checked Cyphersolver targets (confirming bourdeaux1799 covers only Bourdeaux and never De Sturler), open PRs, issues, DECODE, Colenbrander Gedenkstukken, and scholarly literature; located contemporary inventory entry in NL-HaNA 2.01.08 inv. 443 scan 0006 ('van Sturler Correspond.t te Berlyn. Cijffer voor voorn.e Correspondent').",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-31",
+      "kind": "key from source",
+      "technique": [
+        "key matching"
+      ],
+      "what": "Located De Sturler's surviving 1796 physical cipher booklet in NL-HaNA 2.01.08 inv. 252 scans 0344-0347 and 0352-0353 and transcribed the 3-column homophonic spelling table (7-78 = 24-letter French alphabet with I/J and V/W merged: 26/50/74 = U, 27/51/75 = V) and the nomenclator entries appearing in Dispatch N° 92 (including 203 Finance - Fresques. Peintures. and 377 Roi - Rose).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-31",
+      "kind": "transcription",
+      "what": "Downloaded native-3000px scans of inv. 253 scans 0420-0421 (Dispatch N° 92, 22 April 1797), sliced into 1-bit strips, reconciled Pass 1 with a blind Pass 2 transcription on opaque strip copies, preserved paired cover words and numbers verbatim, excluded the 0420R bottom-right catchword (Marguillier 225.), and confirmed faint contemporary pencil clerk glosses across the manuscript.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-31",
+      "kind": "reading",
+      "what": "Applied key.json mechanically via decode.py (35/37 = 94.6% resolved, 31/37 = 83.8% from the inv. 252 booklet alone; figures after the recount of 2027-01-01), verified the spelling table against 2,000 random 24-row permutations using lang/lm.py (z = +3.91 to +3.99, p = 0.0005).",
+      "result": "worked"
+    },
+    {
+      "date": "2027-01-01",
+      "kind": "reading",
+      "what": "Compared every line of scans 0420R and 0421L and the booklet entries used again with the images. Corrected unique (clear word, read before as the cover word Eveque), the clerk gloss France on L20 (no clerk slip), croit in the last sentence, and Juliana; recognised Canards (438 Florins) and poulardes (440 Louis) as cover words, which closed the former open code 340 as a number slip for 440. Counted Carlovingien (L05) as an open cover word, read exercices for ecuries, and added the clear slip headed 'by N° 92' on scan 0421.",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "class": "already solved",
+    "key": "partial",
+    "method": "read with known key",
+    "method_basis": "Dispatch N° 92 carries faint contemporary pencil interlinear glosses by a 1797 Hague clerk and decodes mechanically from De Sturler's surviving 1796 physical key booklet in NL-HaNA 2.01.08 inv. 252 (scans 0344-0347, 0352-0353), with blank expansion slot 367 (Marmontel) attested as Prince Royal by the 1797 clerk gloss.",
+    "contribution": [
+      "transcription"
+    ],
+    "fraction_read_method": "measured",
+    "fraction_read_unit": "words",
+    "fraction_read": 0.946,
+    "fraction_read_source": "transcription_no92.txt decoded mechanically by decode.py: 35/37 cipher words resolved (94.6%; 31/37 = 83.8% from the inv. 252 booklet alone; 27/37 = 73.0% from the image alone, leaving out all 8 words with a doubtful digit). The two holes are Carlovingien, a cover word not in the booklet, and poulardes 340, a number slip for 440 Louis.",
+    "codes_open": {
+      "open": 1,
+      "total": 21,
+      "tokens_open": 1
+    },
+    "verification": [
+      "key confirms",
+      "historical consistency"
+    ],
+    "provenance": "contributed",
+    "credits": [
+      {
+        "who": "contemporary",
+        "role": "key or decipherment used",
+        "date": "1797-05-01",
+        "note": "De Sturler's surviving 1796 cipher booklet (NL-HaNA 2.01.08 inv. 252 scans 0344-0347, 0352-0353) and the 1797 Batavian Foreign Affairs clerk's faint pencil interlinear glosses on inv. 253 scans 0420R-0421L"
+      },
+      {
+        "who": "ajbeling",
+        "role": "new cipher",
+        "date": "2026-12-31",
+        "note": "Located surviving key booklet in inv. 252 (0344-0347, 0352-0353) via inv. 443 scan 0006, blind-double-transcribed Dispatch N° 92 at 3000px, verified mechanical replay and external-LM control, and supplied English translation.",
+        "source": "https://github.com/dbourdeau/cyphersolver/pull/5872"
+      }
+    ],
+    "key_file": "key.json",
+    "notes": "Honestly classified as already solved because the 1797 Batavian Foreign Affairs clerk penciled interlinear glosses across Dispatch N° 92 (visible at native 3000px). Mechanical replay against key.json resolves 35/37 cipher words (94.6%). The remaining two are Carlovingien, a cover word that is not in the booklet, and poulardes 340, a number slip for entry 440 (Louis), which the clerk gloss confirms.",
+    "texts": [
+      {
+        "doc": "dispatch-no92-0420R-0421L", "reading_review": {"grade": "A", "by": "PR review of #5872 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2027-01-02", "note": "Connected French; 35 of 37 cipher words. Both pages were compared with the scan; the clerk of 1797 agrees."},
+        "label": "Dispatch N° 92 (Berlin, 22 April 1797, inv. 253 scans 0420R-0421L)",
+        "transcription": "transcription_no92.txt",
+        "decryption": [
+          "reading_no92.md"
+        ],
+        "translation": "reading_no92_en.md",
+        "language": "fr",
+        "state": "read",
+        "cipher_words": 37,
+        "holes": 2,
+        "read_share": 0.946,
+        "summary": "Berlin covert intelligence report by De Sturler transmitting financial plans for Minister Hoym, profiling Prussian military-court power brokers (Generals Zastrow, Bischoffswerder, Mollendorf, and Crown Prince Adjutant-General Köckritz), assessing French minister Caillard's concern over Tsar Paul I's Russian policy toward France, and reporting King Frederick William II's failing health."
+      }
+    ]
+  }
+}

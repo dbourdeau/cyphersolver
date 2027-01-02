@@ -34,15 +34,19 @@ The writers put one letter where German has two (*donerstag*, *nenen*) and write
 
 The key was run by our own script (check.py) and the words were counted again. None of the notices was compared with the page: ANNO showed a security check to our request, and we stopped there. The signs are those of the contributor. The contributor's own test scripts were looked at but not run. No person has checked the signs or the reading.
 
+## The open words compared with the scan (issue #6067, 1 January 2027)
+
+Mikael Hammarlind compared every notice with an open word with the newspaper scans on ANNO; the page readings were made with Muse (Meta AI), without the transcription in hand. The four open words are misprints of the paper: 23 February *Br[i]ef* is 4,10,1,24,6 (1 for 9) and *Dei[n]e* lacks the 14; 2 March *erw[a]rte* has 24 for 8; 11 March *fa[h]re* has 24 for 12. The transcription is right and the count stays 103 of 107. His report says that his single readings differ from the transcription in a few other places, all of which he puts down to his reading; he gives no list. We checked that each printed group he quotes stands in `transcription.txt`. We did not see the scans: ANNO showed a security check again on 2 January 2027.
+
 ## Transcription doubts
 
 - none beyond the misprinted words listed below - read: as printed; checked: decode
 
 ## Remaining gaps
 
-- 23 February 1890: Br[i]ef, Dei[n]e - blocker: illegible; wrong, missing or worn signs; the notice was printed once, so nothing can prove the correction
-- 2 March 1890: erw[a]rte - blocker: illegible; wrong, missing or worn signs; the notice was printed once, so nothing can prove the correction
-- 11 March 1890: fa[h]re - blocker: illegible; wrong, missing or worn signs; the notice was printed once, so nothing can prove the correction
+- 23 February 1890: Br[i]ef, Dei[n]e - blocker: illegible; misprint: the scan has the same signs (issue #6067); the notice was printed once, so nothing can prove the correction
+- 2 March 1890: erw[a]rte - blocker: illegible; misprint: the scan has the same signs (issue #6067); the notice was printed once, so nothing can prove the correction
+- 11 March 1890: fa[h]re - blocker: illegible; misprint: the scan has the same signs (issue #6067); the notice was printed once, so nothing can prove the correction
 
 ## Escalation
 

@@ -1,0 +1,416 @@
+{
+ "schema_version": 1,
+ "target": "trinidad1897",
+ "title": "Four telegrams in the \"Clave comandantes militares\", Trinidad and Havana, Cuba, 3 to 17 January 1897 (catalogue 5338, 5339, 5340, 5417)",
+ "documents": [
+  {
+   "id": "5417",
+   "read": "read",
+   "shelfmark": "Archivo Histórico de la Nobleza (Toledo), TORENO,C.7,D.2, PARES 4036122, form 166, image 100",
+   "date": "3 January 1897",
+   "year": 1897,
+   "country": "Spain",
+   "route": "Havana to Trinidad, Cuba",
+   "places": {
+    "from": "Havana",
+    "to": "Trinidad, Cuba"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false
+   },
+   "length": {
+    "tokens": 18,
+    "distinct": 17,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcriptions/5417.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "PARES viewer",
+    "image_quality": "fair",
+    "notes": "Copied once by the contributor's AI system; the number of groups of four agrees with the telegraph clerk's. Tokens are two-figure signs, 00 included."
+   }
+  },
+  {
+   "id": "5338",
+   "read": "read",
+   "shelfmark": "Archivo Histórico de la Nobleza (Toledo), TORENO,C.7,D.1, PARES 4036120, form 90, image 47",
+   "date": "14 January 1897",
+   "year": 1897,
+   "country": "Spain",
+   "route": "Trinidad, Cuba to Havana",
+   "places": {
+    "from": "Trinidad, Cuba",
+    "to": "Havana"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false
+   },
+   "length": {
+    "tokens": 96,
+    "distinct": 47,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcriptions/5338.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "PARES viewer",
+    "image_quality": "fair",
+    "notes": "Copied once by the contributor's AI system; the number of groups of four agrees with the telegraph clerk's. Tokens are two-figure signs, 00 included."
+   }
+  },
+  {
+   "id": "5339",
+   "read": "read",
+   "shelfmark": "Archivo Histórico de la Nobleza (Toledo), TORENO,C.7,D.1, PARES 4036120, form 91, image 48",
+   "date": "16 January 1897",
+   "year": 1897,
+   "country": "Spain",
+   "route": "Trinidad, Cuba to Havana",
+   "places": {
+    "from": "Trinidad, Cuba",
+    "to": "Havana"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false
+   },
+   "length": {
+    "tokens": 34,
+    "distinct": 25,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcriptions/5339.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "PARES viewer",
+    "image_quality": "fair",
+    "notes": "Copied once by the contributor's AI system; the number of groups of four agrees with the telegraph clerk's. Tokens are two-figure signs, 00 included."
+   }
+  },
+  {
+   "id": "5340",
+   "read": "read",
+   "shelfmark": "Archivo Histórico de la Nobleza (Toledo), TORENO,C.7,D.1, PARES 4036120, form 92, image 48",
+   "date": "17 January 1897, received 18 January",
+   "year": 1897,
+   "country": "Spain",
+   "route": "Trinidad, Cuba to Havana",
+   "places": {
+    "from": "Trinidad, Cuba",
+    "to": "Havana"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false
+   },
+   "length": {
+    "tokens": 74,
+    "distinct": 41,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcriptions/5340.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "PARES viewer",
+    "image_quality": "fair",
+    "notes": "Copied once by the contributor's AI system; the number of groups of four agrees with the telegraph clerk's. Tokens are two-figure signs, 00 included."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic"
+  ],
+  "summary": "Two figures for one letter, 57 signs, one to five for a letter; 00 fills the last group of a run. Sent in groups of four figures.",
+  "symbol_kind": "digits",
+  "distinct_symbols": 58,
+  "digit_groups": {
+   "separation": "spaces"
+  },
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": true
+  },
+  "key_order": "random",
+  "word_division": "partial"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "found": "not found",
+   "used": false,
+   "where": "toreno1897 and campos1897 had listed the four as unread, in another key. No reading found in this repository or by one web search on 2 January 2027; other literature not checked."
+  },
+  "inputs": [
+   "images",
+   "cleartext context"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Carlos Ortega directed the work. No person has checked the figures.",
+  "tools": [
+   "Python scripts"
+  ],
+  "models": [
+   "Claude (Anthropic), run by Carlos Ortega"
+  ],
+  "first_date": "2027-01-01",
+  "last_date": "2027-01-01"
+ },
+ "solution": [
+  {
+   "date": "2026-12-21",
+   "kind": "sibling key",
+   "technique": [
+    "key matching"
+   ],
+   "what": "impossiblebearclaw tried the tables of toreno1897 and campos1897 on the four telegrams: no Spanish. He noted that they share another key.",
+   "result": "failed"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "transcription",
+   "technique": [
+    "other"
+   ],
+   "what": "The four forms copied from the PARES viewer; 9, 48, 17 and 37 groups, as the forms state.",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "solver",
+   "technique": [
+    "contextual inference",
+    "manual reconstruction"
+   ],
+   "what": "After the clear word coronel stand four signs, twice; sign 92 falls on both a's of Lara, the addressee of the first telegram. These letters give 'coronel Lara que' in the fourth telegram, and the rest follows word by word.",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "verification",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Telegram 5408 (toreno1897) speaks in clear of Stillman, the burned cane and the permission to grind, three days after 5338. It changed one letter of the first reading: sign 14, seen once, m and not v (moler, not volver).",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-02",
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Maintainers' review with its own script: 211 letters, 57 signs, no sign with two values, 39 of 39 words. An older partial copy in toreno1897 agrees in 5339, in 5340 and in the one run of 5338 it has; in 5417 it was faulty.",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Statistical validation (docs/_validate.py): 222 tokens, 58 types, es-modern order 4: reading -1.956 per letter; random keys -5.909 (z 9.0); key annealed onto shuffled ciphertext best -2.321 (mean -2.418, z 5.3); annealer on the real text -2.301. Verdict: pass.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "validation": {
+   "date": "2027-01-01",
+   "model": "es-modern",
+   "file": "validation.tsv",
+   "tokens": 222,
+   "types": 58,
+   "tokens_per_type": 3.83,
+   "score": -1.956,
+   "nulls": {
+    "random keys": {
+     "n": 200,
+     "mean": -5.909,
+     "sd": 0.441,
+     "max": -4.724,
+     "z": 9.0,
+     "p": 0.005
+    },
+    "shuffled refit": {
+     "n": 6,
+     "mean": -2.418,
+     "sd": 0.088,
+     "max": -2.321,
+     "z": 5.3,
+     "p": 0.1429
+    }
+   },
+   "power": -2.301,
+   "verdict": "pass",
+   "notes": "claimed per-occurrence score -1.956; polyphony 0.0; 21 unread tokens left out; annealer on the real text from random keys reached -2.301"
+  },
+  "class": "read",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "No key and no known text was used. The way in was the clear word coronel before a name of four signs, and the name Lara, which stands in clear on the first telegram.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 1.0,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "39 of 39 cipher words (python targets/trinidad1897/replay.py). 16 of them have a sign that occurs only once in the four telegrams; without these words 23 of 39 stay.",
+  "verification": [
+   "key confirms",
+   "historical consistency",
+   "statistical test"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "coforfe",
+    "role": "solution",
+    "note": "Transcription, key, readings and translation, with Claude. Text and tables CC BY 4.0, code MIT.",
+    "date": "2027-01-01",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/6019"
+   },
+   {
+    "who": "impossiblebearclaw",
+    "role": "pointer",
+    "note": "Found that the four telegrams share a key that is not that of the others in the file (toreno1897, campos1897).",
+    "date": "2026-12-21",
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/2962"
+   }
+  ],
+  "gaps": [],
+  "texts": [
+   {
+    "doc": "5417",
+    "label": "5417: Havana to Trinidad, 3 January 1897",
+    "transcription": "transcriptions/5417.txt",
+    "decryption": "decryptions/5417.txt",
+    "reading": "readings/5417.md",
+    "translation": "translations/5417.md",
+    "state": "read",
+    "language": "es",
+    "cipher_markup": "⟦⟧",
+    "clear_markup": "{}",
+    "cipher_words": 4,
+    "holes": 0,
+    "read_share": 1.0,
+    "summary": "General Ahumada, through the Infantry Subinspection, asks Colonel Lara whether the command of the Regiment Alfonso XIII suits him.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #6019 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2027-01-02",
+     "note": "One whole sentence; every sign also stands in the other three telegrams."
+    }
+   },
+   {
+    "doc": "5338",
+    "label": "5338: Trinidad to Havana, 14 January 1897",
+    "transcription": "transcriptions/5338.txt",
+    "decryption": "decryptions/5338.txt",
+    "reading": "readings/5338.md",
+    "translation": "translations/5338.md",
+    "state": "read",
+    "language": "es",
+    "cipher_markup": "⟦⟧",
+    "clear_markup": "{}",
+    "cipher_words": 16,
+    "holes": 0,
+    "read_share": 1.0,
+    "summary": "Cane was burned on the farms of a sugar mill; the fire was soon out. Cano does not think it is the work of insurgents. He has allowed Stillman to send an alarming telegram that asks for permission to grind.",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #6019 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2027-01-02",
+     "note": "The sense is clear and telegram 5408 supports it, but 11 of 16 words have a sign that occurs only once."
+    }
+   },
+   {
+    "doc": "5339",
+    "label": "5339: Trinidad to Havana, 16 January 1897",
+    "transcription": "transcriptions/5339.txt",
+    "decryption": "decryptions/5339.txt",
+    "reading": "readings/5339.md",
+    "translation": "translations/5339.md",
+    "state": "read",
+    "language": "es",
+    "cipher_markup": "⟦⟧",
+    "clear_markup": "{}",
+    "cipher_words": 7,
+    "holes": 0,
+    "read_share": 1.0,
+    "summary": "The irregulars were already coming back with cattle; they spend the night at Guáimaro.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #6019 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2027-01-02",
+     "note": "One whole sentence; one word has a sign that occurs only once."
+    }
+   },
+   {
+    "doc": "5340",
+    "label": "5340: Trinidad to Havana, 17 January 1897",
+    "transcription": "transcriptions/5340.txt",
+    "decryption": "decryptions/5340.txt",
+    "reading": "readings/5340.md",
+    "translation": "translations/5340.md",
+    "state": "read",
+    "language": "es",
+    "cipher_markup": "⟦⟧",
+    "clear_markup": "{}",
+    "cipher_words": 12,
+    "holes": 0,
+    "read_share": 1.0,
+    "summary": "Cano goes out on operations by order of the general of Las Villas and takes position at Condado. Volunteers and a few soldiers defend Trinidad; Valcárcel takes over the command.",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #6019 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2027-01-02",
+     "note": "The sense is clear; four words have a sign that occurs only once, and a few clear letters are not understood."
+    }
+   }
+  ],
+  "key_file": "key.tsv",
+  "key_evidence": "No sign changes its value in 211 letters. Letters whose sign also stands in one of the other three telegrams: 5417 17 of 17, 5338 75 of 92, 5339 31 of 32, 5340 65 of 70.",
+  "notes": "No image in the repository."
+ }
+}

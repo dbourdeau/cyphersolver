@@ -1,8 +1,19 @@
-# vivas1610: Don Juan Vivas, Spanish ambassador in Turin, to the Count of Fuentes, governor of Milan, June 1610 (BNE Mss/8695, vol. 1): key rebuilt from the decipherments of the time
+# vivas1610: the cipher of Juan Vivas and the governors of Milan: four letters to the Count of Fuentes, Turin, June 1610 (BNE Mss/8695, vol. 1), and the Marquis of la Hinojosa to Vivas, Milan, March 1615 (BNE Mss/1031)
+
+Status: read. One key, two groups of letters:
+
+| letters | state | method |
+|---|---|---|
+| Vivas to Fuentes, June 1610, four letters | already solved at the time; the key was rebuilt from the decipherments and tested | key recovered based on adjacent plaintext |
+| Hinojosa to Vivas, 8 [March] 1615 | read: 525 of 569 cipher words (92.3%) | read with known key |
+
+The letter of 1615 is in `hinojosa1615/` ([notes](hinojosa1615/NOTES.md)), read by Carlos Ortega (issue #6015). Only it enters the count of this entry. Page: https://cyphersolver.com/vivas1610.html. The rest of this file is about the letters of 1610 and the key.
+
+## The letters of 1610
 
 **Already solved at the time.** Each letter has a clear leaf beside it in the volume, apparently Fuentes's chancery deciphering it. The text is theirs; no new reading is claimed. What this folder adds is the key, tested once on a letter kept aside, and transcriptions.
 
-**Corrected on 23 December 2026, after the test:** five wrong words in the frozen clear text of V8, six words missing at the end of a paragraph of V5, and cut line ends completed without a mark. See `ERRATA.md`; read the clear leaves in `transcriptions/*_clear_reread.txt`. The key does not change. The test was not run again.
+**Corrected on 23 December 2026, after the test:** five wrong words in the frozen clear text of V8, six words missing at the end of a paragraph of V5, and cut line ends completed without a mark. See `ERRATA.md`; read the clear leaves in `transcriptions/*_clear_reread.txt`. The key does not change. The test was not run again. On 2 January 2027 one value was corrected beside the key (22 = *c*, not *s*): `ERRATA.md`, last section.
 
 ## Documents
 
@@ -62,3 +73,38 @@ Nine groups of V5 had no value. Their meaning from the clear leaf is in `key_add
 ## Another cipher in the same volume: the Añover key
 
 The king's letter to Fuentes of 5 March 1610 (PDF 42-43, f. 40) is in the cipher of `anover1610`. On five lines of it, `targets/anover1610/key.tsv` gives a value to 85 of 97 groups and runs as Spanish (*... lo avisareis ... de todas partes entendereis se preuen...*). A look, not a measure; the line ends are cut. That key is already here, so nothing was rebuilt. The clear leaves beside that letter, and beside others in the volume that look alike, could settle open codes of `anover1610`.
+
+The English of the four letters (`transcriptions/V*_translation.md`) was made from the clear leaves in the review of issue #6015; no person has checked it. `decode_1610.py` writes the output of the tested table on the four letters (`transcriptions/V*_key_output.txt`).
+
+## Transcription doubts
+
+- Letters of 1610: line ends of V5, V6 and V8 lost in the gutter, marked `?` - read: as in the clear leaf; checked: image (contributor), decode, transcription (five cipher lines by a second agent).
+- Letter of 1615: `80 fir*`, `80*`, `ba*`, `43*`, `le?`, `30?`, `14?`, `po?`, `68*`, `21*`, `32*`, `pe?` - read: the word of the sense, each word a hole; checked: image (contributor), decode; listed in `hinojosa1615/NOTES.md`.
+
+## Remaining gaps
+
+- Hinojosa 1615: 26 words partly or wholly hidden by the binding of f. 63v - blocker: needs-physical-access; the volume would have to be opened, or a better image made.
+- Hinojosa 1615: ten words with a doubtful sign or a slip of the clerk, such as *abtidentes* for *accidentes* - blocker: illegible; the words are clear from the sentence.
+- Hinojosa 1615: eight words with a value known only from the sentence, or with no value (`gol`, `Zol`, 87 and 88 with a hook, `fe`, `he`, 32 with a small cross) - blocker: workable; ff. 71-76 of the same volume have the cipher with its decipherment and are not copied whole.
+- Letters of 31 May 1610 (PDF 104-107) and 26 June 1610 (PDF 835-837) not transcribed - blocker: workable; both have clear leaves.
+- Letters of 1610: one transcription of the cipher - blocker: workable.
+
+## Escalation
+
+- [x] siblings: the letter of 1615 came out of this step. Not done: ff. 71-76 of Mss/1031, and the two letters of 1610 named above.
+- [x] clear-pages: the clear leaves of 1610 are used and reread; passages of ff. 71-76 are used for fifteen values.
+- [x] known-keys: the key is this one.
+- [x] print: no print or earlier reading of either group was found (Prior art above; the contributor's search for 1615).
+- [ ] key-rebuild: the decipherments of ff. 71-76 would test the values of 1615 and add more.
+- [ ] retry: a second, blind copy of the letter of 1615.
+
+## Open avenues
+
+1. Copy ff. 71-76 of Mss/1031 with their decipherments. We asked the contributor for them.
+2. Copy the letters of 31 May and 26 June 1610 and test the key on them.
+
+## Credits
+
+- Brice Dudout, with Claude agents: the letters of 1610, the key and its test.
+- Carlos Ortega (coforfe), with Claude: the letter of 1615, the correction of 22, fifteen values (issue #6015, CC BY 4.0).
+- Decipherments of the time: the clear leaves of 1610 and those of ff. 71-76 of Mss/1031.

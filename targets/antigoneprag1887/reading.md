@@ -4,7 +4,7 @@ By Bryce Adams with Antigravity (Gemini), issue #5522, CC BY 4.0; punctuation, c
 
 ## 20 February 1887 <!-- 1887-02-20 -->
 
-{Antigone 18.} Bin ruhe[l]os, erfreuen Sie mich mit Brief, bin {26 und 27} zu Hause.
+{Antigone 18.} Bin ruhelos, erfreuen Sie mich mit Brief, bin {26 und 27} zu Hause.
 
 ## 8 March 1887 <!-- 1887-03-08 -->
 

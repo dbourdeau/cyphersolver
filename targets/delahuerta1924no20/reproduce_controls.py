@@ -970,7 +970,21 @@ def compute_full_controls() -> dict:
     }
 
 
+
+def _load_and_verify_p46_plaintext() -> None:
+    """Cross-assert P46_P1_K65 and P46_P2_DEDUP against transcription_11465_p46.txt."""
+    import pathlib, re
+    p = pathlib.Path(__file__).resolve().parent / "transcription_11465_p46.txt"
+    if not p.exists():
+        return
+    raw_lines = [ln for ln in p.read_text(encoding="utf-8").splitlines() if ln.strip() and not ln.lstrip().startswith("#")]
+    toks = [int(t) for ln in raw_lines for t in re.findall(r"\d{2}", ln)]
+    if toks != P46_ALL:
+        raise AssertionError(f"transcription_11465_p46.txt mismatch: {len(toks)} vs {len(P46_ALL)}")
+
+
 def main() -> int:
+    _load_and_verify_p46_plaintext()
     args = set(sys.argv[1:])
     payload = compute_core()
     if "--full" in args:
