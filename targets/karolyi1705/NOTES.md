@@ -27,7 +27,8 @@ The contributor found the key at the foot of the second image: a row of the numb
 
 ## Other ciphers in the same archive
 
-- **No. 379** was linked in catalogue 1902 as the key of this letter. It is not a key. The contributor reads it as a short message in another cipher ([issue #6207](https://github.com/dbourdeau/cyphersolver/issues/6207)). That issue has three more texts of the same archive (nos. 378, 379 and 9250), each in a key of its own. They are not in this folder.
+- **No. 379** was linked in catalogue 1902 as the key of this letter. It is not a key. It is a short message in another cipher ([issue #6207](https://github.com/dbourdeau/cyphersolver/issues/6207)).
+- Nos. 378, 379 and 9250 (Gábor Gyurák, issue #6207) each have a key of their own, so each has a folder: [bercsenyi1704](../bercsenyi1704/NOTES.md), [karolyislip1704](../karolyislip1704/NOTES.md), [bercsenyi1710](../bercsenyi1710/NOTES.md). They stand on the same page, karolyi1705.html.
 - [bercsenyi1711](../bercsenyi1711/NOTES.md) is another system.
 
 - **Worth trying:** catalogue 10712, Károlyi to his wife, 13 April 1706 (P 398 no. 35409), has one unread line in drawn signs. The dotted grid at the foot of this letter pairs such signs with the same alphabet. We have no copy of that line, so nothing was tested.

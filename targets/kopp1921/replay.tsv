@@ -1,0 +1,36 @@
+# key replay (docs/_replay.py): every word where the reading is not the key output
+line	cipher	key_output	reading	class
+kopp 1-9	8050 9050 1208 9100 1230 1140 1204 1220 7060	ckclbrbpbmapbnblap	[bpckclbrbpbmapboblap]	marked
+kopp 35-40	9019 1211 5060 8040 1307 5023	amclbpbrakak	[amclbpbrakdn]	marked
+kopp 55-60	1102 9030 1016 6012 1201 1104	anbrakbobkap	[anbrakbobkcpap]	marked
+kopp 132-136	7310 1016 8050 0806 1107	dnakckclbk	[cqakckclbk]	marked
+kopp 188-198	9030 7010 8050 1114 1260 1230 9010 9024 7060 1150 1304	brakckbqbpbmbpaqapaqdl	[brakckbqbpbmbpaqapbodl]	marked
+kopp 228-232	1270 1207 1203 1202 1318	bqbqbmblbm	[bqbpbmblbk]	marked
+kopp 233-234	1211 1223	clak	[clcq]	marked
+kopp 297-303	1131 1104 8010 8050 6600 5010 0810	alapbockarbkbo	[alapboaoarbkbo]	marked
+kopp 304-311	1116 1206 1116 1250 9010 1101 1321 1340	ckbpckbobpambodl	[ckbpckbobpamcpdl]	marked
+kopp 320-324	1270 1207 1203 1202 1318	bqbqbmblbm	[bqbpbmblbk]	marked
+kopp 325-330	1320 1104 ??25 1211 1206 1???	crap{??25}clbp{1???}	[crapckclbpbk]	marked
+kopp 331-333	???? 1201 1101	{????}bkam	[aobkam]	marked
+kopp 354-361	9010 1209 1101 1104 1250 1331 5001 0510	bpckamapbocpbkbk	[bpckamapbocpbkbn]	marked
+kopp 408-411	9800 1207 1203 1104	cobqbmap	[ckbkbmaparbkbk]	marked
+kopp 444-448	1131 1104 9040 5050 4028	alapckbobo	[alapboaoarbkbo]	marked
+kopp 449-454	3104 4019 5030 1217 1201 1104	alaobmcrbkap	[albpbmcrbkap]	marked
+kopp 465-473	1202 1206 1101 9017 1203 1104 9030 1316 9026	blbpamakbmapbrbkbk	[blakamakbmapbrbkbk]	marked
+kopp 476-480	1202 1322 1111 2026 3026	blbpbnakbo	[blbpbnakboao]	marked
+kopp 481-486	1328 1208 1112 1211 1206 1204	cnbrboclbpbn	[cnbrbpboclbpbn]	marked
+kopp 519-522	1016 2012 5040 6070	akbrbnbk	[akbrbnbkbk]	marked
+kopp 538-545	1127 9010 4016 5080 9010 1225 8020 1109	dmbpalbrbpambpbm	[aobpalbrbpambpbm]	marked
+kopp 551-562	9001 7020 8040 1129 1231 8020 1017 1016 5050 5500 6026 2025	bpalbrakarbpalakbobodldn	[bpalbrakarbpamakbobodldn]	marked
+kopp 563-570	8022 2026 5030 6090 7060 1115 1205 1111	anakbmbmapbrbobn	[anakbmbmapbrbpbn]	marked
+kopp 583-594	8050 9600 1303 1228 1116 9050 7030 4040 7029 1301 1201 1104	ckcmdkapckclamcmdmcqbkap	[ckcmdkapckclamcmdmdkbkap]	marked
+kopp 598-603	1202 1322 1204 9031 1340 1313	blbpbnbodlap	[blbpbobodlap]	marked
+417 1-1	9603	{9603}	#	no-value
+417 10-17	1209 1101 1313 8023 9023 1112 1201 1307	ckamapaoapbobkak	[ckamapaoapbobkdn]	marked
+417 34-37	1309 1206 1116 9027	ambpckbl	[ambpbkckbl]	marked
+417 50-63	9020 9030 1313 1227 8030 6013 9028 1109 7040 5023 7060 1111 1304 1204	bqbrapaobqbpbmbmanakapbndlbn	[bqbrapaobqbpbmakanakapbndlbn]	marked
+417 64-72	1225 1322 8050 9050 6029 5050 2040 1023 5040	ambpckclakbobkaqbn	[ambpckckclakbobkapbn]	marked
+417 77-83	7040 1223 1318 9017 1080 5010 7090	anakbmakcpbkbk	[anakbmbkcpbkbk]	marked
+417 108-114	1304 7060 4020 1040 7014 1219 1070	dlapckclbodlco	[bnapckclbodlco]	marked
+417 115-127	1018 7028 8050 4030 2055 4031 7012 1109 1313 6012 5010 7031 8090	amdlckcl{2055}bqbmbmapbobkdnco	[amdlckclcmbqbmapbobkdnco]	marked
+417 137-145	4020 2020 5040 6012 9017 6030 1215 1223 9050	ckaqbnboakaocpakcl	[ckapbnboakaocpakcl]	marked

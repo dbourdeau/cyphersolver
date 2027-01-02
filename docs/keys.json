@@ -1,5 +1,11 @@
 {
  "keys": [
+  {"id": "k-bergedorf1901", "label": "Postcard from Sande bei Bergedorf, 1901: 22 private signs", "kind": "rebuilt here", "by": "Bryce Adams", "year": 1901, "note": "One sign for each letter, a sign for ch, one tall slash for d and s. targets/bergedorf1901/key.tsv."},
+  {"id": "k-bercsenyi1704", "label": "Bercsényi and Károlyi, July 1704: shifts of 13 and 14", "kind": "rebuilt here", "by": "Gábor Gyurák", "year": 1704, "note": "A 24-letter alphabet moved by 14 places (two closing lines) or 13 (a passage with a decipherment of the time). MNL OL P 396 no. 378. targets/bercsenyi1704/key.tsv."},
+  {"id": "k-karolyislip1704", "label": "Slip about the password, 1704: shift of 5 on 29 signs", "kind": "rebuilt here", "by": "Gábor Gyurák", "year": 1704, "note": "24 letters and ï ë ö ü ß; the order of these five is not certain. MNL OL P 396 no. 379. targets/karolyislip1704/key.tsv."},
+  {"id": "k-bercsenyi1710", "label": "Bercsényi, November 1710: middle digit and mark", "kind": "rebuilt here", "by": "Gábor Gyurák", "year": 1710, "note": "Three rows of nine: plain, underlined, curved mark above. Key list no. 11345 has the same three groups (contributor). MNL OL P 396 no. 9250. targets/bercsenyi1710/key.tsv."},
+  {"id": "k-kopp1921", "label": "Soviet mission in Berlin, 1921: twelve alphabets, keyword ПЕТР ИВАНОВИЧ", "kind": "rebuilt here", "by": "prinz / GPT-6.3 Astra", "year": 1921, "note": "One four-figure group for each Russian letter: row and place in a turned alphabet of 28 letters. Not the tables of krassin1921 or solnze1921c3. targets/kopp1921/key.tsv."},
+  {"id": "k-molotov1922", "label": "Moscow to Tashkent, 1922: two figures, in the order of the Russian alphabet", "kind": "rebuilt here", "by": "prinz / GPT-6.3 Astra", "year": 1922, "note": "67 codes seen: letters, pairs of letters, comma and stop; from 53 (А) round to 52 (Я). Code 23 open. targets/molotov1922/key.tsv."},
   {"id": "k-alvarotti1547", "label": "Alvarotti’s news for Florence, 1547: figures without breaks, with word signs", "kind": "rebuilt here", "by": "Andrew Beling, with AI agents", "year": 1547, "note": "62 signs: single figures for vowels, two figures for other letters and for words, dotted signs for persons. Not the key of nucci1549. targets/alvarotti1547/key.tsv."},
   {"id": "k-benessa1530", "label": "Benessa (“Angelus Caraphus”), Ragusa 1530: one sign for each letter", "kind": "rebuilt here", "by": "Andrew Beling, with AI agents", "year": 1530, "note": "One sign for each letter, one for qu. Five letters, HHStA Türkei I 1-5-1, 1-5-13, 1-5-20. Not the key of ferducci1532. targets/benessa1530/key.tsv."},
   {"id": "k-brienne1700", "label": "A friend to his “Brother”, Paris 1700: Vigenère, keyword MUET", "kind": "rebuilt here", "by": "Mikael Hammarlind, with AI assistance", "year": 1700, "note": "24 signs (no j, v, w; a sign like 4 at the end), shifts 12, 20, 5, 19, starting anew at each piece of cipher. targets/brienne1700/."},
@@ -11270,6 +11276,12 @@
   }
  ],
  "links": [
+  {"key": "k-bergedorf1901", "target": "bergedorf1901", "how": "rebuilt from", "note": "40 of 41 words."},
+  {"key": "k-bercsenyi1704", "target": "karolyi1705", "how": "rebuilt from", "note": "No. 378: 9 of 10 words."},
+  {"key": "k-karolyislip1704", "target": "karolyi1705", "how": "rebuilt from", "note": "No. 379: 14 of 18 words."},
+  {"key": "k-bercsenyi1710", "target": "karolyi1705", "how": "partial", "note": "No. 9250: a probable reading only."},
+  {"key": "k-kopp1921", "target": "kopp1921", "how": "rebuilt from", "note": "Recovered by the contributor from the ciphertext alone. Nr 417: 13 of 23 cipher words. Kopp’s sheet: decoded, not read."},
+  {"key": "k-molotov1922", "target": "molotov1922", "how": "rebuilt from", "note": "Recovered by the contributor from the ciphertext alone; 58 of 68 cipher words."},
   {"key": "k-alvarotti1547", "target": "nucci1549", "how": "explained", "note": "ff. 626-627 of the same volume, by another writer in another key (targets/alvarotti1547); one sentence on this page."},
   {"key": "k-benessa1530", "target": "benessa1530", "how": "rebuilt from", "note": "1,624 of about 1,829 cipher words in five letters."},
   {"key": "k-brienne1700", "target": "brienne1700", "how": "rebuilt from", "note": "87 of 90 cipher words."},
@@ -19381,6 +19393,8 @@
   }
  ],
  "source_links": [
+  {"source": "s-cyphersolver", "key": "k-kopp1921"},
+  {"source": "s-cyphersolver", "key": "k-molotov1922"},
   {"source": "s-cyphersolver", "key": "k-alvarotti1547"},
   {"source": "s-cyphersolver", "key": "k-benessa1530"},
   {"source": "s-cyphersolver", "key": "k-brienne1700"},
@@ -23503,7 +23517,6 @@
   "witham1250": "Not solved: no key exists (an initials / abbreviation invocation); the sibling blades' published readings (Wagner et al. 2009) were used only to measure family membership (letter order), not to read it.",
   "alphen1200": "Not solved: no key exists (an invocation in abbreviations); the sibling blades' published readings (Wagner et al. 2009) were used for a formula-level parse only.",
   "rok800": "Cipher runes read by Bugge (1878) and Wessen (1958); the three keys are re-derived here from the stone's own text but not stored as a key table.",
-  "kopp1921": "Not solved: no key recovered or identified.",
   "milroy": "Stager Cipher No. 7 route grid published by Richard Bean (cryptiana, 2026); two runs checked here, no key file rebuilt or reused",
   "duben1764": "Not read: no key found for the May 1764 letter. Key table 219 (targets/duben1764/payne2026/key219.txt) is not this letter's key; it decodes the cipher groups of Schück's printed letter 143 (February 1771), see payne2026/KEY219_PROVENANCE.md (PR #185).",
   "carlos1903": "deciphered from the decodes of the time (the card m0060 and the ink decode on m0058); no key: only four group values follow from the repeats, and the codebook was not found",

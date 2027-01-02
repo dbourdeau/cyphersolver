@@ -1,0 +1,199 @@
+{
+ "schema_version": 1,
+ "target": "karolyislip1704",
+ "title": "A slip in cipher in Bercsényi's letter to Károlyi, July 1704 (MNL OL P 396 no. 379)",
+ "documents": [
+  {
+   "id": "no379",
+   "shelfmark": "MNL OL (National Archives of Hungary), P 396, series 1, no. 379",
+   "date": "July 1704 (in the letter of 14 July)",
+   "year": 1704,
+   "country": "Hungary",
+   "route": "unknown writer; enclosed in Bercsényi's letter to Károlyi",
+   "places": {
+    "from": "unknown",
+    "to": "unknown"
+   },
+   "language": "Hungarian",
+   "pages": 1,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No clear copy is known."
+   },
+   "length": {
+    "tokens": 78,
+    "distinct": 23,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "mixed",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/6207",
+    "image_quality": "unknown",
+    "notes": "Gábor Gyurák with AI tools, from the image on eleveltar.hu. Not compared with the image by us."
+   },
+   "read": "read"
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "A fixed shift of 5 on a ring of 29 signs: 24 letters and ï ë ö ü ß.",
+  "symbol_kind": "letters",
+  "distinct_symbols": 29,
+  "diacritics": {
+   "used": true
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "word_division": "none",
+  "doubled_letters": "written twice",
+  "sibling_key": "None.",
+  "notes": "The order of the five extra signs is not certain."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "None found by the contributor. Thaly printed the text unsolved in 1868. Révay's books of 1974 and 1978 were not seen.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "The contributor went back to the images after the review (issue #6207).",
+  "tools": [
+   "a short Python script of the contributor (verify.py, Zenodo)"
+  ],
+  "models": [
+   "Claude Opus 5.6 and Claude Fable 5.2 (the contributor's statement in issue #6207)"
+  ],
+  "first_date": "2027-01-02",
+  "last_date": "2027-01-02"
+ },
+ "solution": [
+  {
+   "date": "2027-01-02",
+   "kind": "solver",
+   "technique": [
+    "exhaustive search",
+    "key-structure hypothesis"
+   ],
+   "what": "Shifts on a ring of 24 letters and five extra signs; 5 gives Hungarian (the contributor's account).",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-02",
+   "kind": "reading",
+   "what": "All 78 signs decode by one rule. First word division: kïgem, oido, ïgh, eo open.",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-02",
+   "kind": "reading",
+   "what": "After the review the contributor divided the start again: o, idoïgh, eo; the last two probably ideig (for a time) and ő (he). 14 of 18 words by the strict count, 16 with the probable ones.",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-02",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Statistical validation (docs/_validate.py): 78 tokens, 23 types, hu-modern order 4: reading -2.834 per letter; Verdict: too short.",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "class": "read",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "The shift was found on the slip itself.",
+  "key_evidence": "One shift gives all 78 signs and a connected sentence.",
+  "contribution": [
+   "key recovered",
+   "transcription",
+   "catalogue correction"
+  ],
+  "provenance": "contributed",
+  "verification": [
+   "historical consistency"
+  ],
+  "fraction_read": 0.7778,
+  "fraction_read_unit": "words",
+  "fraction_read_method": "measured",
+  "fraction_read_source": "reading.txt: 14 of 18 words; 4 holes (kïgem, o, idoïgh, eo), two of them probable",
+  "key_file": "key.tsv",
+  "gaps": [
+   {
+    "item": "kïgem, o, idoïgh, eo",
+    "blocker": "too-short",
+    "detail": "They decode, but their sense is not certain; idoïgh (ideig) and eo (ő) are probable."
+   },
+   {
+    "item": "order of ï ë ö ü ß",
+    "blocker": "too-short",
+    "detail": "Other orders give nearly the same text."
+   }
+  ],
+  "credits": [
+   {
+    "who": "gyurakgabor",
+    "role": "solution",
+    "date": "2027-01-02",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/6207",
+    "note": "Gábor Gyurák, https://doi.org/10.5281/zenodo.25902346 (CC BY 4.0): transcription, key, reading and translation (issue #6207)."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "no379",
+    "label": "Slip in the letter of 14 July 1704",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.txt",
+    "translation": "translation.txt",
+    "language": "hu",
+    "state": "read",
+    "read_share": 0.7778,
+    "cipher_words": 18,
+    "holes": 4,
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #6207 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2027-01-02",
+     "note": "A good connected sentence; four open words at the start, two of them probable."
+    },
+    "summary": "Someone else should give out the password until the writer goes to Forgách; he should not ask the writer for it blindly."
+   }
+  ],
+  "validation": {
+   "date": "2027-01-02",
+   "model": "hu-modern",
+   "file": "validation.tsv",
+   "tokens": 78,
+   "types": 23,
+   "tokens_per_type": 3.39,
+   "score": -2.834,
+   "nulls": {},
+   "verdict": "too short",
+   "notes": "claimed per-occurrence score -2.834; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached n/a"
+  }
+ }
+}

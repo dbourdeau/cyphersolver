@@ -1,0 +1,166 @@
+{
+ "schema_version": 1,
+ "target": "bercsenyi1710",
+ "title": "A passage in numbers in Bercsényi's letter to Károlyi, 14 November 1710 (MNL OL P 396 no. 9250)",
+ "documents": [
+  {
+   "id": "no9250",
+   "shelfmark": "MNL OL (National Archives of Hungary), P 396, series 1, no. 9250",
+   "date": "14 November 1710",
+   "year": 1710,
+   "country": "Hungary",
+   "route": "Ungvár -> Sándor Károlyi; his place is not recorded",
+   "places": {
+    "from": "Ungvár",
+    "to": "unknown"
+   },
+   "language": "Hungarian",
+   "pages": 1,
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No clear copy is known."
+   },
+   "length": {
+    "tokens": 22,
+    "distinct": 12,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "mixed",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/6207",
+    "image_quality": "unknown",
+    "notes": "Gábor Gyurák with AI tools, from the image on eleveltar.hu; one digit blotted. Not compared with the image by us."
+   },
+   "read": "not read"
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "Three-digit numbers; the middle digit and a mark (none, underlined, curved mark above) give one of 24 letters.",
+  "symbol_kind": "digits and symbols",
+  "digit_groups": {
+   "width": "3",
+   "separation": "spaces"
+  },
+  "distinct_symbols": 24,
+  "diacritics": {
+   "used": true
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "word_division": "none",
+  "sibling_key": "Key list P 396 no. 11345 has the same three groups, with the hundreds digit for the letter (found afterwards, by the contributor)."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "None found by the contributor. Thaly printed the text unsolved in 1868. Révay's books of 1974 and 1978 were not seen.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "cleartext context"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "The contributor went back to the images after the review (issue #6207).",
+  "tools": [
+   "a short Python script of the contributor (verify.py, Zenodo)"
+  ],
+  "models": [
+   "Claude Opus 5.6 and Claude Fable 5.2 (the contributor's statement in issue #6207)"
+  ],
+  "first_date": "2027-01-02",
+  "last_date": "2027-01-02"
+ },
+ "solution": [
+  {
+   "date": "2027-01-02",
+   "kind": "hypothesis",
+   "technique": [
+    "key-structure hypothesis"
+   ],
+   "what": "The middle digit carries the letter and the marks choose one of three rows of nine (the contributor's account). The first digit gives only a, k and t, as in the old attempt above the numbers.",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-02",
+   "kind": "reading",
+   "what": "charit perseralni akaria: probably Charírt persequálni akarja. Two of three words need a correction.",
+   "result": "partial"
+  },
+  {
+   "date": "2027-01-02",
+   "kind": "verification",
+   "what": "The contributor looked at the blotted digit again (two closed light spots): 8, h. The review holds the text at decoded, not read, for lack of evidence.",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "class": "not read",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "The rule was found on the numbers and their marks; the key list no. 11345 was found afterwards and supports the three groups.",
+  "contribution": [
+   "key recovered",
+   "transcription"
+  ],
+  "provenance": "contributed",
+  "verification": [
+   "none"
+  ],
+  "fraction_read": 0.3333,
+  "fraction_read_unit": "words",
+  "fraction_read_method": "measured",
+  "fraction_read_source": "replay.tsv: 1 of 3 words with nothing corrected",
+  "key_file": "key.tsv",
+  "gaps": [
+   {
+    "item": "charit, perseralni",
+    "blocker": "too-short",
+    "detail": "Probably Charírt and persequálni; each needs a correction that only the sense supports."
+   }
+  ],
+  "credits": [
+   {
+    "who": "gyurakgabor",
+    "role": "solution",
+    "date": "2027-01-02",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/6207",
+    "note": "Gábor Gyurák, https://doi.org/10.5281/zenodo.25902346 (CC BY 4.0): transcription, key and probable reading (issue #6207)."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "no9250",
+    "label": "Bercsényi to Károlyi, 14 November 1710: the passage in numbers",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.txt",
+    "translation": "translation.txt",
+    "language": "hu",
+    "state": "decoded, not read",
+    "read_share": 0.3333,
+    "cipher_words": 3,
+    "holes": 2,
+    "note": "Held below the short-text floor: 22 signs, one blotted digit, one sign that must be a slip. Probable reading: that the enemy wants to pursue Charír.",
+    "summary": "Probably: that the enemy wants to pursue Charír, a commander in Rákóczi's army."
+   }
+  ]
+ }
+}

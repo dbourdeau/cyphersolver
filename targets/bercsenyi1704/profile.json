@@ -1,0 +1,206 @@
+{
+ "schema_version": 1,
+ "target": "bercsenyi1704",
+ "title": "Two lines in cipher at the end of Bercsényi's letter to Károlyi, 14 July 1704 (MNL OL P 396 no. 378)",
+ "documents": [
+  {
+   "id": "no378",
+   "shelfmark": "MNL OL (National Archives of Hungary), P 396, series 1, no. 378",
+   "date": "14 July 1704",
+   "year": 1704,
+   "country": "Hungary",
+   "route": "Miklós Bercsényi -> Sándor Károlyi; places not recorded here",
+   "places": {
+    "from": "unknown",
+    "to": "unknown"
+   },
+   "language": "Hungarian",
+   "pages": 1,
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No clear copy. Another passage of the same letter has a decipherment of the time (shift of 13)."
+   },
+   "length": {
+    "tokens": 50,
+    "distinct": 19,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "mixed",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/6207",
+    "image_quality": "unknown",
+    "notes": "Gábor Gyurák with AI tools, from the image on eleveltar.hu; the places at the tear looked at a second time. Not compared with the image by us."
+   },
+   "read": "read"
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "A fixed shift of 14 in a 24-letter alphabet (a is written p).",
+  "symbol_kind": "letters",
+  "distinct_symbols": 24,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "word_division": "kept",
+  "doubled_letters": "written twice",
+  "sibling_key": "A passage of the same letter has a shift of 13 with a decipherment of the time."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "None found by the contributor. Thaly printed the text unsolved in 1868. Révay's books of 1974 and 1978 were not seen.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "cleartext context"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "The contributor went back to the images after the review (issue #6207).",
+  "tools": [
+   "a short Python script of the contributor (verify.py, Zenodo)"
+  ],
+  "models": [
+   "Claude Opus 5.6 and Claude Fable 5.2 (the contributor's statement in issue #6207)"
+  ],
+  "first_date": "2027-01-02",
+  "last_date": "2027-01-02"
+ },
+ "solution": [
+  {
+   "date": "2027-01-02",
+   "kind": "sibling key",
+   "technique": [
+    "key matching"
+   ],
+   "what": "The shift of 13 of the glossed passage of the same letter was the starting point; it does not open the two closing lines.",
+   "result": "partial"
+  },
+  {
+   "date": "2027-01-02",
+   "kind": "solver",
+   "technique": [
+    "exhaustive search"
+   ],
+   "what": "All shifts of the 24-letter alphabet; 14 gives Hungarian (the contributor's account).",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-02",
+   "kind": "reading",
+   "what": "First version: two holes in the paper, 7 of 10 words by the review.",
+   "result": "partial"
+  },
+  {
+   "date": "2027-01-02",
+   "kind": "reading",
+   "what": "The contributor looked at the tear again: the words on both sides are whole (ha|rom, valo|semmi), no letter supplied. 9 of 10 words; toeo for toto is the hole.",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-02",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Statistical validation (docs/_validate.py): 50 tokens, 19 types, hu-modern order 4: reading -2.415 per letter; Verdict: too short.",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "class": "read",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "The shift of 14 was found on the two lines; a glossed passage of the same letter with a shift of 13 showed the kind of cipher.",
+  "key_evidence": "The glossed passage of the same letter has the same alphabet with a shift of 13 (102 of 102 letters).",
+  "contribution": [
+   "key recovered",
+   "transcription"
+  ],
+  "provenance": "contributed",
+  "verification": [
+   "historical consistency"
+  ],
+  "fraction_read": 0.9,
+  "fraction_read_unit": "words",
+  "fraction_read_method": "measured",
+  "fraction_read_source": "replay.tsv: 9 of 10 cipher words; 1 hole, toeo for toto",
+  "key_file": "key.tsv",
+  "gaps": [
+   {
+    "item": "L1 word 2, toeo for toto",
+    "blocker": "too-short",
+    "detail": "A slip of one sign in the original or the copy."
+   },
+   {
+    "item": "possible lost word between valo and semmi",
+    "blocker": "illegible",
+    "detail": "The sheet is torn in two here."
+   }
+  ],
+  "credits": [
+   {
+    "who": "gyurakgabor",
+    "role": "solution",
+    "date": "2027-01-02",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/6207",
+    "note": "Gábor Gyurák, https://doi.org/10.5281/zenodo.25902346 (CC BY 4.0): transcription, key, reading and translation (issue #6207)."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "no378",
+    "label": "Bercsényi to Károlyi, 14 July 1704: the two closing lines",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.txt",
+    "translation": "translation.txt",
+    "language": "hu",
+    "state": "read",
+    "read_share": 0.9,
+    "cipher_words": 10,
+    "holes": 1,
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #6207 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2027-01-02",
+     "note": "A clear short sentence; the sheet is torn between two words."
+    },
+    "summary": "The strength of a force, three thousand in all, and that there is nothing on this side of the Danube."
+   }
+  ],
+  "validation": {
+   "date": "2027-01-02",
+   "model": "hu-modern",
+   "file": "validation.tsv",
+   "tokens": 50,
+   "types": 19,
+   "tokens_per_type": 2.63,
+   "score": -2.415,
+   "nulls": {},
+   "verdict": "too short",
+   "notes": "claimed per-occurrence score -2.415; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached n/a"
+  }
+ }
+}

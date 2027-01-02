@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "target": "kopp1921",
-  "title": "Kopp and Lutovinov to Chicherin, figure table, Berlin to Moscow, April-May 1921 (NARA M316 rolls 41-42; catalogue 669)",
+  "title": "Kopp and Lutovinov to Moscow, one-letter figure table (key ПЕТР ИВАНОВИЧ), Berlin, April-May 1921 (NARA M316 rolls 41-42; part of catalogue 669)",
   "documents": [
     {
-      "id": "kopp-16apr-p1",
-      "shelfmark": "NARA RG 59, 861.00, microfilm M316 roll 41, frame 0876",
+      "id": "kopp-16apr",
+      "shelfmark": "NARA RG 59, 861.00/8575, microfilm M316 roll 41, frames 0876-0877",
       "date": "16 Apr 1921",
       "year": 1921,
       "country": "Soviet Russia",
@@ -14,66 +14,33 @@
         "from": "Berlin",
         "to": "Moscow"
       },
-      "language": "unknown",
-      "pages": 1,
+      "language": "Russian",
+      "pages": 2,
       "cleartext_in_document": "separate passages",
       "plaintext": {
         "location": [
           "none"
         ],
-        "source": "No decipherment in the file; Bristol reports none."
+        "source": "None in the file. None found elsewhere."
       },
       "length": {
-        "tokens": 379,
-        "distinct": 151,
+        "tokens": 606,
+        "distinct": 198,
         "unit": "code groups",
         "measured": true,
-        "file": "kopp0876_ct.txt"
+        "file": "kopp_ct.txt"
       },
       "transcription": {
-        "by": "llm from images",
-        "source": "NARA M316 frame, RG 64 digital copy",
+        "by": "mixed",
+        "source": "The contributor's transcription from the NARA images (issue #6194), compared with the copy of the WWI Cipher Repository. The project's own of 2 November 2026 (kopp0876_ct.txt, kopp0877_ct.txt, 572 groups) is kept and agrees for 452 groups.",
         "image_quality": "poor",
-        "notes": "Blurred carbon; 3/5/6/8 uncertain; one partial last line not transcribed."
-      }
-    },
-    {
-      "id": "kopp-16apr-p2",
-      "shelfmark": "NARA RG 59, 861.00, microfilm M316 roll 41, frame 0877",
-      "date": "16 Apr 1921",
-      "year": 1921,
-      "country": "Soviet Russia",
-      "route": "Berlin -> Moscow",
-      "places": {
-        "from": "Berlin",
-        "to": "Moscow"
+        "notes": "Blurred carbon; 3, 5, 6 and 8 are uncertain. 80 groups were chosen with help from the sense (context_groups.txt). The start is lost, and three or four groups between the frames."
       },
-      "language": "unknown",
-      "pages": 1,
-      "cleartext_in_document": "separate passages",
-      "plaintext": {
-        "location": [
-          "none"
-        ],
-        "source": "No decipherment in the file; Bristol reports none."
-      },
-      "length": {
-        "tokens": 193,
-        "distinct": 101,
-        "unit": "code groups",
-        "measured": true,
-        "file": "kopp0877_ct.txt"
-      },
-      "transcription": {
-        "by": "llm from images",
-        "source": "NARA M316 frame, RG 64 digital copy",
-        "image_quality": "poor",
-        "notes": "Page 2 of the same telegram, signed Kopp; three or four groups lost at the start per the typist."
-      }
+      "read": "not read"
     },
     {
       "id": "lutovinov-417",
-      "shelfmark": "NARA RG 59, 861.00, microfilm M316 roll 42, frame 0953",
+      "shelfmark": "NARA RG 59, 861.00/8742, microfilm M316 roll 42, frame 0953, upper message",
       "date": "23 May 1921",
       "year": 1921,
       "country": "Soviet Russia",
@@ -82,14 +49,14 @@
         "from": "Berlin",
         "to": "Moscow"
       },
-      "language": "unknown",
+      "language": "Russian",
       "pages": 1,
       "cleartext_in_document": "separate passages",
       "plaintext": {
         "location": [
           "none"
         ],
-        "source": "No decipherment in the file; Bristol reports none."
+        "source": "None in the file. None found elsewhere."
       },
       "length": {
         "tokens": 145,
@@ -103,57 +70,65 @@
         "source": "NARA M316 frame, RG 64 digital copy",
         "image_quality": "good",
         "notes": "Funkspruch Nr 417, signed Lutowinoff; sharp type; first group overstruck and left out."
-      }
+      },
+      "read": "read in part"
     }
   ],
   "system": {
     "types": [
-      "undetermined"
+      "homophonic"
     ],
-    "summary": "A 4-figure table with literal phrase repeats, so no additive on it: first pair in 01-09, 10-13, 15, or round 20-90; second in 01-31 or round 40-90. No value of any group is known. Larger 4- and 5-figure traffic in the same file is unread too.",
+    "summary": "One four-figure group for each Russian letter. The first pair names one of 12 rows, the second a place in that row; each row is the 28-letter alphabet begun at a letter of ПЕТР ИВАНОВИЧ. Zeros fill the pairs, so a pair can be written in more than one way.",
     "symbol_kind": "digits",
-    "distinct_symbols": "unknown",
+    "digit_groups": {
+      "width": "4",
+      "separation": "spaces"
+    },
+    "distinct_symbols": 229,
     "diacritics": {
       "used": false
     },
     "homophones": {
-      "used": "unknown"
+      "used": true
     },
     "nomenclator": {
-      "present": "unknown"
+      "present": false
     },
     "nulls": {
-      "present": "unknown"
+      "present": false
     },
-    "key_order": "unknown",
-    "word_division": "unknown",
-    "doubled_letters": "unknown",
-    "sibling_key": "unknown"
+    "key_order": "keyword-derived",
+    "word_division": "none",
+    "doubled_letters": "written twice",
+    "sibling_key": "none known; the tables of Nr 451 and Nr 523 and of Nr 461 are other systems"
   },
   "conditions": {
     "prior_solution": {
       "exists": "unknown",
-      "where": "GC&CS read other Soviet links in 1921 (Tiltman); HW 12 and RG 457 6707N not seen; no reading of these messages found",
+      "where": "No earlier reading found by us or by the contributor (14 December 2026). HW 12 and RG 457 6707N, which may hold one, were not seen.",
       "found": "not found",
       "used": false
     },
     "inputs": [
-      "images"
+      "images",
+      "transcription"
     ],
     "attack": "ciphertext-only",
-    "human_role": "Named the target.",
+    "human_role": "Project: named the target. Contribution: prinz directed the work and gave Russian readings and place names; the search, the comparison of figures and the edition were made with GPT-6.3 Astra (the contributor's account).",
     "tools": [
       "NARA OCR text",
       "NARA catalogue OCR and images",
       "simulated annealing",
-      "shared language engine with a Russian corpus from ru.wikipedia"
+      "shared language engine with a Russian corpus from ru.wikipedia",
+      "the contributor's search programs (C and Python), not seen in the repository of the edition"
     ],
     "models": [
-      "claude-opus-5-5"
+      "claude-opus-5-5",
+      "GPT-6.3 Astra (the contributor's credit line)"
     ],
     "sessions": 1,
     "first_date": "2026-11-02",
-    "last_date": "2026-11-02"
+    "last_date": "2027-01-02"
   },
   "solution": [
     {
@@ -298,20 +273,163 @@
       ],
       "what": "Searched the cached OCR of M316 rolls 40-48 for any parallel copy of kopp0876, kopp0877 and lutowinoff417 (runs of three consecutive 4-digit groups, I/l read as 1). Each text matches only its own frame (041-0876, 041-0877, 042-0953); no cleaner duplicate in these reels.",
       "result": "failed"
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "solver",
+      "technique": [
+        "key-structure hypothesis",
+        "language-model scoring",
+        "automated search (unspecified)"
+      ],
+      "what": "Contributor: twelve independently turned Russian alphabets, scored with Russian letter statistics on the ciphertext alone. Nr 417 alone gave ПНЫРИВАНОВИЧ, which suggested ПЕТРИВАНОВИЧ. A later run on Kopp's sheet with no name given found all twelve letters. Not repeated by the project.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-14",
+      "kind": "transcription",
+      "what": "Contributor: Kopp's two frames transcribed again from the images, 606 groups, compared with the copy of the WWI Cipher Repository; some figures chosen with help from the sense.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-14",
+      "kind": "reading",
+      "technique": [
+        "contextual inference"
+      ],
+      "what": "Contributor: both telegrams divided into words, repaired, and translated into English.",
+      "result": "partial"
+    },
+    {
+      "date": "2027-01-02",
+      "kind": "verification",
+      "technique": [
+        "key matching"
+      ],
+      "what": "The key applied unchanged to the project's own transcriptions of 2 November 2026, made before the key was known: for Nr 417 the contributor started from that transcription and kept all 145 groups, so this is not an independent check; Kopp's sheet agrees in 452 of 572 groups and gives the same letter in 443. Nineteen of Kopp's 58 sure words stand there in full.",
+      "result": "worked"
+    },
+    {
+      "date": "2027-01-02",
+      "kind": "verification",
+      "what": "Words counted by script, every repaired or supplied letter a hole. Nr 417: 13 of 23. Kopp: 58 of 91 on the contributor's figures, but 30 of these words have a figure chosen with help from the sense and are not in our older transcription; counted as holes they leave 28 of 91 (30.8%), so Kopp's sheet is decoded, not read.",
+      "result": "partial"
     }
   ],
   "outcome": {
-    "method": "not solved",
-    "method_basis": "Ciphertext-only attempts gave no group value; every hypothesis failed its control and no code book or plaintext was found.",
+    "class": "read in part",
+    "key": "recovered",
+    "method": "key recovered from ciphertext-only",
+    "method_basis": "The contributor recovered the twelve turned alphabets from the ciphertext alone with Russian letter statistics; no plaintext or key was used. The project's own attempts of November 2026 failed.",
+    "key_evidence": "The key gives the same Russian on the project's own transcriptions, made two months before the key reached it: 452 of 572 groups of Kopp's sheet agree. For Nr 417 the contributor started from that transcription and kept all 145 groups, so this is not an independent check.",
     "contribution": [
       "transcription",
+      "key recovered",
       "catalogue correction"
     ],
-    "class": "not read",
-    "fraction_read": 0,
-    "key": "none",
-    "verification": [],
-    "notes": "Blocked on a code book, a matching plaintext or the HW 12 / RG 457 papers. The letter traffic in the same file is split off by key: lejava1921, voikov1921, voikov1921b, stomoniakov1921; karakhan1921 is a different table.",
-    "credits": []
+    "provenance": "mixed",
+    "verification": [
+      "key confirms"
+    ],
+    "fraction_read": 0.5652,
+    "fraction_read_unit": "words",
+    "fraction_read_method": "measured",
+    "fraction_read_source": "words_417.tsv, counted by apply_key.py: 13 of 23 words of Nr 417. Kopp's sheet is decoded, not read, and leaves the count: 28 of 91 words (counted_kopp.txt); 58 of 91 on the contributor's figures.",
+    "key_file": "key.tsv",
+    "validation": {
+      "date": "2027-01-02",
+      "verdict": "not applicable",
+      "notes": "no Russian model in lang/; the agreement with the older transcription stands in for it"
+    },
+    "credits": [
+      {
+        "who": "prinz-ai",
+        "role": "solution",
+        "date": "2027-01-02",
+        "source": "https://github.com/dbourdeau/cyphersolver/issues/6194",
+        "note": "Credited as 'prinz / GPT-6.3 Astra': key, transcription of Kopp's sheet, readings and English of both telegrams (issue #6194; edition at prinz-ai/historical-ciphers, commit fd6f7376941d)."
+      },
+      {
+        "who": "lasry",
+        "role": "pointer",
+        "date": "2027-01-02",
+        "source": "https://github.com/dbourdeau/cyphersolver/issues/6194",
+        "note": "The earlier copy of Kopp's sheet in the WWI Cipher Repository, which the contributor used for comparison. Not the transcription of this text."
+      }
+    ],
+    "gaps": [
+      {
+        "item": "Kopp's sheet: 24 words with a wrong, lost or repaired letter",
+        "blocker": "illegible",
+        "detail": "blurred carbon and copying errors on the only copy known"
+      },
+      {
+        "item": "Kopp's sheet: 8 words that need the second padding rule and nothing else, and ПОЧ at the end",
+        "blocker": "too-short",
+        "detail": "the rule rests on 16 groups; ПОЧ stands once"
+      },
+      {
+        "item": "Kopp's sheet: the lost start, and three or four groups lost between the two frames",
+        "blocker": "no-key-material",
+        "detail": "not in the copy"
+      },
+      {
+        "item": "Kopp's sheet: 30 words with figures chosen with help from the sense (words_to_recheck.tsv)",
+        "blocker": "illegible",
+        "detail": "blurred carbon; a second reading of those groups on the NARA image by someone who does not see the decryption would settle them"
+      },
+      {
+        "item": "Nr 417: two groups at the start and eight words with a wrong or lost letter",
+        "blocker": "illegible",
+        "detail": "errors of sending or typing"
+      },
+      {
+        "item": "HW 12 and RG 457 6707N",
+        "blocker": "needs-physical-access",
+        "detail": "not online; not seen"
+      }
+    ],
+    "texts": [
+      {
+        "doc": "kopp-16apr",
+        "label": "Kopp (Berlin) to Moscow, American sheet of 16 April 1921",
+        "transcription": "kopp_ct.txt",
+        "decryption": "decryption_kopp.txt",
+        "reading": [
+          "counted_kopp.txt",
+          "reading_kopp.txt"
+        ],
+        "translation": "translation_kopp.txt",
+        "language": "ru",
+        "state": "decoded, not read",
+        "read_share": 0.3077,
+        "cipher_words": 91,
+        "holes": 63,
+        "summary": "By the contributor's text, which is not counted as read here, Kopp reports Polish divisions near Upper Silesia, transports from the eastern front by way of Kraków, and a command for Józef Haller. The start is lost.",
+        "note": "28 of 91 words count. On the contributor's figures it is 58 of 91; 30 of those words rest on figures chosen with help from the sense, and nobody has compared them with the image without knowing the text. reading_kopp.txt and translation_kopp.txt are the contributor's fuller text, not counted."
+      },
+      {
+        "doc": "lutovinov-417",
+        "label": "Lutovinov (Berlin) to Chicherin (Moscow), Nr 417, 23 May 1921",
+        "transcription": "lutowinoff417_ct.txt",
+        "decryption": "decryption_417.txt",
+        "reading": "reading_417.txt",
+        "translation": "translation_417.txt",
+        "language": "ru",
+        "state": "read in part",
+        "read_share": 0.5652,
+        "cipher_words": 23,
+        "holes": 10,
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #6194 (AI agent, for the maintainers); not a person",
+          "reader_kind": "model",
+          "date": "2027-01-02",
+          "note": "Short; the sense is clear; the place of the name Petrushevych in the sentence is open."
+        },
+        "summary": "Lutovinov tells Chicherin that Polish troops are gathering near Kraków in connection with a rising in Eastern Galicia, which he links with Petrushevych. Whether the report was true was not checked."
+      }
+    ],
+    "notes": "Read in part for Nr 417 only. Our older attempts are kept in NOTES.md and in the scripts. The other figure traffic of catalogue 669 is in other systems and stays open there."
   }
 }

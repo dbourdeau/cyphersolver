@@ -1,8 +1,8 @@
-# W. Abbott coded postcards, 1907 (Catalogues #7198, #7200–#7204)
+# W. Abbott coded postcards, 1907, and a card the other way, 1908 (Catalogues #7198, #7200–#7204; HCPortal 1400)
 
-Status: no write-up (read in part from existing decipherment, with completions; 117/124 words = 94.4% exact in replay across 6 cards; 7204 is 15/18 = 83.3% with the unread group yef and the second reading L. K. counted as holes; 7198 is 20/22 = 90.9% with L04 N. - L. counted as two holes; whether the folder gets a page is Daniel's choice)
+Status: no write-up (read from existing decipherment, with completions; 127/140 words = 90.7% exact in replay across 7 cards: 117/124 on the six cards of 1907, 10/16 on HCPortal 1400 (read in part); 7204 is 15/18 = 83.3% with the unread group yef and the second reading L. K. counted as holes; 7198 is 20/22 = 90.9% with L04 N. - L. counted as two holes; whether the folder gets a page is Daniel's choice)
 
-Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+Class since 2 Jan 2027: **read in part**, because one of the seven cards (HCPortal 1400, 10/16 words = 62.5%) is under 75% of the cipher words. The six cards of 1907 are each read (at least 75%), by the thresholds of README Conventions; their counts are unchanged. Lines that cite the 95% bar are older.
 
 ## Overview
 Six 1907 English postcards addressed to *Mr. W. Abbott, Stokelake Farm, Chudleigh, Devon* (all postmarked Wimborne) using the same Caesar `+1` encryption (`-1` decryption, `B->a .. A->z`), consolidated into one target per `#2495`:
@@ -14,6 +14,18 @@ Six 1907 English postcards addressed to *Mr. W. Abbott, Stokelake Farm, Chudleig
 - **`7204`** (HCPortal 1385, `pc_hcp_66`, 1907-11-21): 46 letters, 15/18 words read: 1 unresolved 3-letter group and the second reading `L. K.` (card `N. & L.`, key `M. K.`).
 
 Source scans are linked with SHA-256 hashes in `sources.tsv` and not redistributed.
+
+- **`hcp1400`** (HCPortal 1400, `pc_hcp_81`, 1908-02-15; added 2 Jan 2027, [issue #6199](https://github.com/dbourdeau/cyphersolver/issues/6199), Bryce Adams): 51 letters, 10/16 words read (`62.5%`, read in part; four of the six holes are initials). See "The card of 15 February 1908".
+
+## The card of 15 February 1908 (HCPortal 1400)
+Posted at Chudleigh to Miss D. at Gaunts House, Wimborne: the other direction. The six cards of 1907 went from Wimborne to Chudleigh. That the two are one pair of writers is our inference, from the places, the key and the phrases (*your ... Boy*, *your ... Girl*). HCPortal 1399, to the same address, is its twin; it is solved (Pavuk) and is not transcribed here.
+
+> My [initials] Girl, please excuse {this} cards, only kind I {have}. Your [initials] Boy.
+
+- **Who did what.** Tomáš Pavuk published the key and the body of this card first (`hcsolve`, `hcp-1400`, October 2026; partial). Bryce Adams transcribed the whole card (issue #6199); the greeting and the closing are new.
+- **Corrected by us on the full-size scan, and not yet confirmed by the contributor:** the second word of the fifth line is `ljoe` (*kind*), where the contributor has `poe`, "one" with a slip by the writer. The second word of the fourth line is `dbset` (*cards*), where the contributor has `dbse`. Pavuk also has *kind*.
+- **Initials.** The four initials inside the text are counted, as on the other cards; each pair has an unclear letter, so they are four holes, as on 7204 and 7198. `S. F.` (or `S. V.`) above the text is left out, like the headers of the other cards. Before *Girl*: `E. h.` (key D. G.) in the review, `E. L.` (D. K.) by the contributor. Before *Boy*: `S. h.` (R. G.) or `S. L.` (R. K.). Card 7204 has `E. L.` = D. K. twice, which speaks for L.
+- The contributor's script was read, not run; the statistics are not checked.
 
 ## Prior art (`JOPPA5/hcsolve`)
 All six cards were previously analysed by `pavuk` in `JOPPA5/hcsolve` (`hcp-1372`, `1385`, `1389`, `1391`, `1394`, `1396`; 30 October 2026), establishing the Caesar `-1` key across the W. Abbott series. Our transcriptions build on and compare directly against those notes:
@@ -35,7 +47,15 @@ All six cards were previously analysed by `pavuk` in `JOPPA5/hcsolve` (`hcp-1372
 - `vtvbm` (7198 L03 w2) - read: `Usual`; checked: image, decode (matches `vtvbm` = `usual` on sister card `7203`; left unread in `hcsolve/hcp-1372`).
 - `M. & L.t: gspn.` / `zpvs.` (7198 L05–L06) - read: `L. K. s from` / `your`; checked: image, decode (ampersand and colon are clear punctuation; L06 begins with cipher `zpvs.` = `your` with this writer's `2`-shaped `z`, matching `7201` L05 `zpvst`).
 
+- `ljoe` (HCPortal 1400 L04 w2) - read: `kind`; checked: image, decode (tall l and j with a long tail; the contributor has `poe`; Pavuk has *kind*; not yet confirmed by the contributor).
+- `dbset` (HCPortal 1400 L03 w2) - read: `cards`; checked: image, decode (a t at the end; the contributor has `dbse`; not yet confirmed by the contributor).
+- `uijt` (HCPortal 1400 L03 w1) - read: `[..]` (key gives *this*; Pavuk has *two*); checked: image, decode (two dots, last letter unclear), counted as a hole.
+- `ibwf` (HCPortal 1400 L04 w4) - read: `[..]` (key gives *have*); checked: image, decode (third letter unclear), counted as a hole.
+- `E. h.` and `S. h.` (HCPortal 1400 L01 w2-w3, L05 w2-w3) - read: `[..] [..]` each (key gives D. G. and R. G.; with L for h, D. K. and R. K.); checked: image, decode (the second letter is h or L), counted as four holes.
+
 ## Remaining gaps
+- `HCPortal 1400 L03 w1 and L04 w4` (*this*, *have*): one letter of each is not clear on the scan (blocker: illegible).
+- `HCPortal 1400 L01 w2-w3 and L05 w2-w3` (the initials before *Girl* and *Boy*): the second letter of each pair is h or L, counted as four holes (blocker: too-short).
 - `7204 L03 w1 (yef -> xde)` — 3-letter cursive group does not yield a standard English word under Caesar -1; possibly an abbreviation or miswritten letter (blocker: too-short).
 - `7200 L04 w1-w2 (Ufb usjqt)`: second reading `Tea trips` against Pavuk's `Pa. trust`, counted as two holes (blocker: too-short).
 - `7204 L03 w3-w4 (N. & L.)`: the key gives `M. K.`; `L. K.` by analogy with the sister cards, counted as two holes (blocker: too-short).
@@ -47,4 +67,4 @@ All six cards were previously analysed by `pavuk` in `JOPPA5/hcsolve` (`hcp-1372
 - [x] known-keys: Applied shared Caesar `-1` key across all six cards.
 - [x] print: Cross-checked `JOPPA5/hcsolve` (`hcp-1372`, `1385`, `1389`, `1391`, `1394`, `1396`; 30 Oct 2026) and credited `pavuk`.
 - [x] key-rebuild: All 26 letters of the Caesar `-1` shift are fixed; 7204 L03 w1 `yef` (`xde`) is an unresolved 3-letter cursive group.
-- [x] retry: Re-verified all 6 cards via `replay.py` and `docs/_replay.py --check`.
+- [x] retry: Re-verified all 7 cards via `replay.py` and `docs/_replay.py --check`.
