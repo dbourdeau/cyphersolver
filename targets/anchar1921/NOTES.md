@@ -2,7 +2,7 @@
 
 One reconstructed Russian syllabary accounts for eleven diplomatic radiograms and an unheaded fragment. In No. 280 Chicherin relays an urgent request for delegates’ credentials. No. 297 asks how quickly Comintern press summaries reach Berlin. No. 582 warns of alleged forgeries. The circular headed ARAP lists the missions already using a cipher whose name appears to be Анчар. It asks them to discontinue another, possibly Ольга.
 
-**Key recovered from ciphertext-only. Overall extent is read in part.** The strict count gives 448 of 624 estimated cipher words across eleven messages (71.79%). The upstream total was 627; 3 of those words never existed because of a wrong gap split in N534d46 (`и`, `то` and trailing `ин`), and the share over the old total is 448/627 (71.45%). Only 297 and 582 qualify as read. The other nine are read in part. A further October fragment is decoded, not read. It is excluded from both totals. The allegations in the messages remain the writers’ own.
+**Key recovered from ciphertext-only. Overall extent is read in part.** The strict count gives 447 of 624 estimated cipher words across eleven messages (71.63%). The upstream total was 627; 3 of those words never existed because of a wrong gap split in N534d46 (`и`, `то` and trailing `ин`), and the share over the old total is 447/627 (71.29%). Only 297 and 582 qualify as read. The other nine are read in part. A further October fragment is decoded, not read. It is excluded from both totals. The allegations in the messages remain the writers’ own.
 
 ## Documents
 

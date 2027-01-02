@@ -166,13 +166,13 @@ def audit():
         for r in lex_rows
         if int(r["end_pair"]) <= 370 or int(r["start_pair"]) >= 463
     )
-    assert (w_strict, w_folded, w_no_shifts, w_tot) == (72, 79, 63, 113)
+    assert (w_strict, w_folded, w_no_shifts, w_tot) == (68, 75, 60, 113)
 
     prof = json.loads((ROOT / "profile.json").read_text(encoding="utf-8"))
     out_p = prof["outcome"]
     t0 = out_p["texts"][0]
-    assert (t0["cipher_words"], t0["holes"]) == (113, 41)
-    assert t0["read_share"] == round(72 / 113, 6)
+    assert (t0["cipher_words"], t0["holes"]) == (113, 45)
+    assert t0["read_share"] == round(68 / 113, 6)
     assert out_p["fraction_read"] == t0["read_share"]
 
     return lex_rows, rd_toks, key
@@ -224,9 +224,9 @@ def main():
         n_sha = check_hashes()
         print(
             "OK: 710 pairs decoded deterministically; "
-            "72/113 (63.7%) strict orthographic exact words, "
-            "79/113 (69.9%) folded (и/й, е/э + literal воздерживаетесь), "
-            f"63/113 strict without the two pairing shifts; {n_sha} SHA-256 entries verified."
+            "68/113 (60.2%) strict orthographic exact words, "
+            "75/113 (66.4%) folded (и/й, е/э + literal воздерживаетесь), "
+            f"60/113 strict without the two pairing shifts; {n_sha} SHA-256 entries verified."
         )
     else:
         grps = load_groups()

@@ -1,6 +1,6 @@
 # Moscow (Lev Karakhan) to Tashkent, cipher "Fatma" dispatch no. 385, 15 February 1921 (catalogue 6247)
 
-Status: read in part. **72 of 113 words (63.7%)** stand verbatim in strict modern spelling from `key.tsv` (`41` holes). **79 of 113 (69.9%)** hold when telegraphic `и/й` and `е/э` are taken as one sign (counting six folded spellings plus the literal 2pl indicative `воздерживаетесь`), and **63 of 113** remain without the two radio-fade pairing shifts (`70` folded).
+Status: read in part. **68 of 113 words (60.2%)** stand verbatim in strict modern spelling from `key.tsv` (`45` holes). **75 of 113 (66.4%)** hold when telegraphic `и/й` and `е/э` are taken as one sign (counting six folded spellings plus the literal 2pl indicative `воздерживаетесь`), and **60 of 113** remain without the two radio-fade pairing shifts (`67` folded).
 Key state: recovered (96 of 100 pairs occur; `47`, `73`, `74`, `89` do not occur).
 
 Polish intercept, Central Military Archive, Warsaw (CAW-WBH), NDWP Division II, I.301.8.653, part 2, PDF pp. [12](https://web.archive.org/web/20200703160304id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_653_2.pdf#page=12), [13](https://web.archive.org/web/20200703160304id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_653_2.pdf#page=13), [14](https://web.archive.org/web/20200703160304id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_653_2.pdf#page=14), and [15](https://web.archive.org/web/20200703160304id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_653_2.pdf#page=15) (Polish foliation 141–144 / 123–126): 288 five-digit groups on a typewritten Hughes relay copy from `Stała Stacja Lwów` (Nr 298, 22 February 1921, 16:00, Sgt. Piotuch). The scans are linked, not copied.
@@ -39,9 +39,9 @@ Method: **key recovered from ciphertext-only**.
 
 ## Word count
 
-- **72 of 113 words (63.7%)** match strict modern spelling verbatim from `key.tsv` (`41` holes); excluding abbreviation `тов` and initial `к` gives `70/113` (`61.9%`), or `71/113` if counting the valid 2pl indicative verb `воздерживаетесь`.
-- **79 of 113 (69.9%)** hold when `и/й` and `е/э` are taken as one sign (six telegraphic spellings: `подписнои`, `открытои`, `ето`, `строгои`, `краине`, `сведении`, plus verbatim `воздерживаетесь`).
-- **63 of 113** strict (**70** folded) remain without the two radio-fade pairing shifts (and without swapping `00591 68225`).
+- **68 of 113 words (60.2%)** match strict modern spelling verbatim from `key.tsv` (`45` holes); excluding abbreviation `тов` and initial `к` gives `66/113` (`58.4%`), or `67/113` if counting the valid 2pl indicative verb `воздерживаетесь`.
+- **75 of 113 (66.4%)** hold when `и/й` and `е/э` are taken as one sign (six telegraphic spellings: `подписнои`, `открытои`, `ето`, `строгои`, `краине`, `сведении`, plus verbatim `воздерживаетесь`).
+- **60 of 113** strict (**67** folded) remain without the two radio-fade pairing shifts (and without swapping `00591 68225`).
 - `docs/_replay.py fatma1921 --check` reproduces all 113 words with **72 exact, 41 marked, and 0 unmarked**.
 
 ## Transcription doubts
