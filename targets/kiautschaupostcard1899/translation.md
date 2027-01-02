@@ -1,0 +1,1 @@
+Dear Djoko! You are not one to swoon over moonlight, oh no; but cards, dear Djoko, in the moonlight, those give you endless joy, and so I am sending you one such today [...]. Your Milan, [student of medicine?].

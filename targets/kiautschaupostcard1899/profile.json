@@ -1,0 +1,205 @@
+{
+ "schema_version": 1,
+ "target": "kiautschaupostcard1899",
+ "title": "Cipher postcard \"Gruss aus Kiautschau\" to Georg Wojnović, Indija, 21 January 1899",
+ "documents": [
+  {
+   "id": "1899-01-21",
+   "read": "read in part",
+   "shelfmark": "HCPortal collection, pc_hcp_174 (HCPortal cryptogram 1493)",
+   "date": "1899-01-21",
+   "year": 1899,
+   "country": "Austria-Hungary",
+   "route": "Vienna to Indija",
+   "language": "German",
+   "pages": 1,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "Only the address is in clear."
+   },
+   "length": {
+    "tokens": 160,
+    "distinct": 20,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://api.hcportal.eu/media/4539/pc_hcp_174_pic.JPG",
+    "image_quality": "poor",
+    "notes": "Two AI copies, the second blind; differences in work/readers.tsv. The portal's watermark lies over the text; it was removed by computer for one of the two views used."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "One invented sign for each letter, words divided; ä and ü are a and u with two dots, i and j share a sign.",
+  "symbol_kind": "symbols",
+  "distinct_symbols": 20,
+  "diacritics": {
+   "used": true
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "random",
+  "word_division": "kept",
+  "doubled_letters": "none occur"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "found": "not found",
+   "used": false,
+   "where": "See PRIOR_ART.md: portal record and AI register, JOPPA5/hcsolve, Zenodo, this repository, web."
+  },
+  "inputs": [
+   "images"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Andrew Beling set the task and the evidence rules. AI agents copied the card (the second copy blind), recovered the key and ran the checks. No person has compared the signs with the scan.",
+  "tools": [
+   "derive_key.py (this folder)",
+   "decode.py (this folder)",
+   "lang/lm.py",
+   "docs/_replay.py",
+   "docs/_validate.py"
+  ],
+  "models": [
+   "AI agents (two transcriptions, key recovery, reading)"
+  ],
+  "first_date": "2027-01-02",
+  "last_date": "2027-01-02"
+ },
+ "solution": [
+  {
+   "date": "2027-01-02",
+   "kind": "solver",
+   "what": "Word-list annealing on a provisional copy read in the wrong direction, in German, Croatian, Serbian and Hungarian.",
+   "result": "failed",
+   "technique": [
+    "simulated annealing",
+    "language-model scoring"
+   ]
+  },
+  {
+   "date": "2027-01-02",
+   "kind": "solver",
+   "what": "The same with the direction reversed: German far ahead of the other three. The values were then set by hand from the image and hashed (work/freeze.md).",
+   "result": "worked",
+   "technique": [
+    "simulated annealing",
+    "language-model scoring"
+   ]
+  },
+  {
+   "date": "2027-01-02",
+   "kind": "transcription",
+   "what": "Full copy of ten lines from the scan, then a second copy by a reader who had the sign names but neither values nor reading: 151 of 162 places agree.",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-02",
+   "kind": "verification",
+   "what": "The row of signs up the left margin is the alphabet in order from a to r; it agrees with all 14 values it covers. It had been on screen before the key was frozen but was not understood until after; h, k and l are weak there.",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-02",
+   "kind": "control",
+   "what": "derive_key.py on the final copy: 16 of 18 values from the letters alone, score -2.347; 20 shuffled texts reach at most -3.465.",
+   "result": "worked",
+   "technique": [
+    "simulated annealing",
+    "statistical test",
+    "language-model scoring"
+   ]
+  },
+  {
+   "date": "2027-01-02",
+   "kind": "literature search",
+   "what": "Portal, AI register, hcsolve, DataCite, this repository and the web: no earlier reading.",
+   "result": "worked"
+  },
+  {"date": "2027-01-02", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 151 tokens, 20 types, de-modern order 4: reading -2.471 per letter; random keys -6.643 (z 7.0); key annealed onto shuffled ciphertext best -3.864 (mean -3.938, z 19.3); annealer on the real text -2.94. Verdict: pass.", "result": "worked"}
+ ],
+ "outcome": {"validation": {"date": "2027-01-02", "model": "de-modern", "file": "validation.tsv", "tokens": 151, "types": 20, "tokens_per_type": 7.55, "score": -2.471, "nulls": {"random keys": {"n": 200, "mean": -6.643, "sd": 0.596, "max": -5.018, "z": 7.0, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -3.938, "sd": 0.076, "max": -3.864, "z": 19.3, "p": 0.1429}}, "power": -2.94, "verdict": "pass", "notes": "claimed per-occurrence score -2.471; polyphony 0.0; 9 unread tokens left out; annealer on the real text from random keys reached -2.94"}, 
+  "class": "read in part",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "Simulated annealing on the signs, with a German word list and then with the repository's German letter model; no crib. The letters alone give 16 of 18 values (derive_key.py); f and k were set from the words für, Freude, Karten and Djoko, and the dotted signs from für and schwärmst. The address side, with the name Georg, had been seen.",
+  "first_break": true,
+  "key_evidence": "The margin of the card has the alphabet in order, a to r; it agrees with all 14 values it covers. It had been on screen before the key was frozen but was not understood until after; h, k and l are weak there. The name Djoko in the text is a short form of the addressee's name, Georg.",
+  "key_file": [
+   "key.tsv"
+  ],
+  "contribution": [
+   "transcription",
+   "key recovered",
+   "sender or date identified"
+  ],
+  "fraction_read": 0.7273,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "24 of 33 cipher words exact under the key (decode.py --check); 25 of 33 with stud, whose three faint signs are settled by shape and sentence. Those three signs alone would carry it over the bar, so the class stays read in part. Image alone: 22 of 33, counting only words whose signs both copies name alike.",
+  "verification": ["key confirms", "statistical test"],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "ajbeling",
+    "role": "solution",
+    "date": "2027-01-02",
+    "note": "Andrew Beling, with AI agents: transcription with a blind second copy, key from the ciphertext alone, reading, translation and the date."
+   },
+   {
+    "who": "pavuk",
+    "role": "pointer",
+    "date": "2026-10-30",
+    "note": "Earlier description of the signs; noticed that lines 1 and 4 end in the same group.",
+    "source": "https://github.com/JOPPA5/hcsolve/tree/b337736c70b04e3783a591e6f2c44d5ebb21bf00/ciphers/hcp-1493"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "Nine words: Mon[d]enschein, ma[c]hen, se[n]d, Di[r], [h]eut, the last word of line 8, [...]ier, [stud], [med]",
+    "blocker": "needs-physical-access",
+    "detail": "Only a small scan under a watermark is public. The card or a clean larger scan would settle the faint signs, though not the writer's own slips."
+   },
+   {
+    "item": "Signs for s to z in the margin",
+    "blocker": "needs-physical-access",
+    "detail": "They fall on the printed boat. A clean scan might show them and would test s, t, u and w."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "1899-01-21",
+    "label": "Cipher postcard to Georg Wojnović, Indija, 21 January 1899 (catalogue 11656)",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.txt",
+    "translation": "translation.md",
+    "language": "de",
+    "state": "read in part",
+    "read_share": 0.7273,
+    "cipher_words": 33,
+    "holes": 9,
+    "floor_used": false,
+    "summary": "Milan teases Djoko in rhyme: moonlight leaves him cold, but picture postcards give him endless joy, so here is another.",
+    "note": "24 of 33 cipher words exact under the key (decode.py --check); 25 of 33 with stud, whose three faint signs are settled by shape and sentence. Those three signs alone would carry it over the bar, so the class stays read in part. Image alone: 22 of 33, counting only words whose signs both copies name alike."
+   }
+  ]
+ }
+}
