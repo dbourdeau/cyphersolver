@@ -1,8 +1,8 @@
 # Paris, BnF, Éthiopien 77, ff. 56r-56v: five Amharic recipes spelled in part in Hebrew letter names
 
 Status: read in part, open avenues (30 Dec 2026). Eight of the nine words spelled in letter names read as Amharic (one
-of them with a slip of the writer corrected, see below); the ninth (ዮድ ቤት ዋው ሳሜድ) holds a name that is no letter
-name and stays unread. Read from the Gallica images. Not checked by a person who reads Amharic.
+of them with a slip of the writer corrected, see below); the ninth is spelled ዮድ ቤት ዋው ላሜድ (Y B W L; its last name was
+first misread as ሳሜድ, corrected 2 Jan 2027) and the word is not recognised. Read from the Gallica images. Not checked by a person who reads Amharic.
 
 Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
 
@@ -56,7 +56,7 @@ here, ሜም in the spelling ሚም (f. 56r).
     f. 56v
     ቤት ዋው ሔት                      B W Ḥ        በውሐ     in water              (recipe 4, lines 7-8)
     አሌፍ ዳሌጥ ሬስ ጋ[ሜ]ል              ʾ D R G      አድርግ    put!                  (lines 8-9)
-    ዮድ ቤት ዋው ሳሜድ                  Y B W ?      [...]    not read              (lines 9-10)
+    ዮድ ቤት ዋው ላሜድ                  Y B W L      [...]    not read              (lines 9-10)
     ዳሌጥ ቆፍ ሳን                      D Q S        ደቁስ     pound!                (recipe 5, line 12)
     ቤት ዋው ሔት                      B W Ḥ        በውሐ     in water              (line 13)
     ታው ቆፍ ቤት አሌፍ                  T Q B ʾ      ተቀባ     anoint yourself!      (lines 13-14)
@@ -75,7 +75,7 @@ would be 7 of 9 (78%).
 
 ## Checks
 
-- `decode.py`: 6 runs, 34 names, 33 of them known letter names (ሚም counted as ሜም); the unknown one is ሳሜድ.
+- `decode.py`: 6 runs, 34 names, all of them known letter names (ሚም counted as ሜም).
 - The readings fit the recipes: every list of materials ends in an instruction for using it. The same word is spelled
   the same way where it recurs: ቤት ዋው ሔት, "in water", in recipes 4 and 5; ዮድ ሚም ጤት ጤት, "let him suck", in
   recipes 2 and 3.
@@ -96,8 +96,9 @@ would be 7 of 9 (78%).
 
 - f. 56v line 8-9, ጋ[ሜ]ል - read: ጋሜል; checked: image (Gallica, max size, enlarged), decode; a blot covers about two
   signs at the start of line 9, the ል after it fits ጋ|ሜል; the value ገ comes from ጋ on line 8
-- f. 56v line 9-10, ሳ-ሜድ - read: ሳሜድ; checked: image (enlarged), decode; no such letter name; perhaps ላሜድ (ለ) with
-  ሳ for ላ, or ሳምኬት (ሰ) begun and finished as ላሜድ
+- f. 56v line 9-10, ላ-ሜድ - read: ላሜድ; checked: image (2 Jan 2027, 2.5x to 9x), decode; first read ሳሜድ, which is no letter name.
+  This hand puts a slanting tick, set apart from the arch, on every ሰ of the page (ሰበር, ፈረስ, ሬስ, ሳን) and a cap joined
+  to the arch on every ለ (ቅጠል, ፍየል, አሌፍ, ዳሌጥ); the sign at the end of line 9 has the cap, and the longer right leg of ላ
 - f. 56r line 5, ቤት - read: ቤት (B), the writer's slip for ጤት; checked: image (4x), decode; one arch against two in
   the ጤት of line 6 and of recipes 2 and 3
 - f. 56r, ሚም - read: ሚም, the spelling of ሜም; checked: image (4x), decode; three times, always ሚም
@@ -107,10 +108,12 @@ would be 7 of 9 (78%).
 
 ## Remaining gaps
 
-- recipe 4 (f. 56v), the last run ዮድ ቤት ዋው ሳሜድ (one word) - blocker: workable; Y B W and an unknown name. On f. 56r
-  ዮድ opens the jussive (ይ-, "let him ..."), so this is probably a jussive too. With ላሜድ it gives Y B W L, with ሳምኬት
-  Y B W S; neither gave an Amharic word we could recognise. The reader agent's guess ይበስል, "let it boil", needs ዋው
-  dropped and is not taken. A reader of Amharic may know the word.
+- recipe 4 (f. 56v), the last run ዮድ ቤት ዋው ላሜድ (one word, Y B W L) - blocker: workable; all four letters are now certain,
+  the word is not. Proposals, none counted as read: (a) ይዋል, "let it stay the day", with ቤት written by mistake from the
+  ቤት ዋው of the line before: fits "put them in water", but needs an extra letter; (b) the ዮድ taken with the word before,
+  አድርጊ በውል, "put (them) in properly", addressed to a woman, where recipe 5 speaks to a man; (c) a verb በወለ or ቦለ:
+  none found as "urinate" in Leslau 1987 (full text searched). The guess ይበስል, "let it boil", is now out: the letter is not S.
+  Not checked: Kane's Amharic dictionary. A reader of Amharic may know the word.
 
 ## Escalation
 
@@ -119,8 +122,8 @@ would be 7 of 9 (78%).
   texts in letter names: none.
 - [x] clear-pages: the plant names of all five recipes are in clear; the list of f. 15v in ordinary writing shares
   four of them; the other Amharic additions of the book (ff. 1v, 2r, 15v, 62v) read, none in letter names.
-- [x] known-keys: the letter names of the Psalm 118 headings (BL Orient. 816); ሳሜድ is not among them.
+- [x] known-keys: the letter names of the Psalm 118 headings (BL Orient. 816); all the names used are in it (ላሜድ corrected 2 Jan 2027).
 - [x] print: Zotenberg 1877; the Beta maṣāḥǝft record; Bosc-Tiessé and Wion 1998 not seen (cited for the decoration).
-- [ ] key-rebuild: ሳሜድ open.
+- [x] key-rebuild: ሳሜድ was a misreading of ላሜድ (2 Jan 2027); no unknown name is left.
 - [x] retry: every name compared with the enlarged images again on 30 Dec 2026 (corrected: the plant names የድግጸ and
   የደንጊ, first read የዶግጸ and የድንጊ).

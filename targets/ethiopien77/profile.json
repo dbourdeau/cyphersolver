@@ -166,7 +166,18 @@
    "what": "Zotenberg 1877 (pp. 83b-84a) and the Beta maṣāḥǝft record list the Amharic recipes on f. 56 'added afterwards'; nothing on letter names. Dated between the 17th-century book and 1877.",
    "result": "worked"
   },
-  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
+  {
+   "date": "2027-01-01",
+   "kind": "verification",
+   "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-02",
+   "kind": "transcription",
+   "what": "The unknown name ሳሜድ corrected to ላሜድ by comparing every S and L on f. 56v: the last run is Y B W L. No Amharic word settled; Leslau 1987 has no verb bwl \"urinate\".",
+   "result": "partial"
+  }
  ],
  "outcome": {
   "validation": {
@@ -245,9 +256,9 @@
   "fraction_read_source": "8 of 9 words spelled in letter names (one with the writer's slip corrected; 7 of 9 counted strictly); decode.py and reading.txt.",
   "gaps": [
    {
-    "item": "recipe 4 (f. 56v), the last run ዮድ ቤት ዋው ሳሜድ (one word)",
+    "item": "recipe 4 (f. 56v), the last run ዮድ ቤት ዋው ላሜድ (one word)",
     "blocker": "workable",
-    "detail": "Y B W and the unknown name ሳሜድ, probably a jussive (ዮድ = ይ- on f. 56r); with ላሜድ Y B W L, with ሳምኬት Y B W S; no Amharic word recognised"
+    "detail": "Y B W L, all four letter names certain since 2 Jan 2027 (ሳሜድ was a misreading of ላሜድ); the Amharic word is not recognised. Proposals not counted: ይዋል with an extra B; አድርጊ በውል."
    }
   ],
   "key_file": "key.txt"
