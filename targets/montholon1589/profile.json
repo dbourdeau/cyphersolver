@@ -26,8 +26,8 @@
         "partial": true
       },
       "length": {
-        "tokens": 1287,
-        "distinct": 74,
+        "tokens": 1274,
+        "distinct": 89,
         "unit": "symbols",
         "measured": true,
         "file": "transcription_1589oct30.txt"
@@ -36,7 +36,7 @@
         "by": "llm from images",
         "source": "BnF Gallica open IIIF viewer (ark:/12148/btv1b52509819x, canvas 115, native 4079x5720 crop); not reproduced",
         "image_quality": "good",
-        "notes": "Line-by-line transcription of the 22-line bare cipher block (1,287 tokens, 74 distinct signs) from the native-resolution Gallica scan; 12 lines checked blind by a second reader and audited on zoomed 1-bit strips by a cold verifier (work/readers.tsv)."
+        "notes": "Line-by-line transcription of the 22-line bare cipher block (1,274 tokens, 89 distinct signs) from the native-resolution Gallica scan; every line copied a second time by a reader who saw neither key nor text, each difference settled on the enlarged image (work/second_copy_2027-01-02.tsv). Independent AI check; no person has compared the signs with the scan."
       }
     },
     {
@@ -62,8 +62,8 @@
         "partial": true
       },
       "length": {
-        "tokens": 2415,
-        "distinct": 72,
+        "tokens": 2413,
+        "distinct": 73,
         "unit": "symbols",
         "measured": true,
         "file": "transcription_1589nov08.txt"
@@ -72,7 +72,7 @@
         "by": "llm from images",
         "source": "BnF Gallica open IIIF viewer (ark:/12148/btv1b52509819x, canvas 177, native 4079x5720 crop); not reproduced",
         "image_quality": "good",
-        "notes": "Line-by-line transcription of the 39-line bare cipher block (2,415 tokens, 72 distinct signs) from the native-resolution Gallica scan; 20 lines (the unread lower half) checked blind by a second reader (work/readers.tsv)."
+        "notes": "Line-by-line transcription of the 39-line bare cipher block (2,413 tokens, 73 distinct signs) from the native-resolution Gallica scan; every line copied a second time by a reader who saw neither key nor text, each difference settled on the enlarged image (work/second_copy_2027-01-02.tsv). Independent AI check; no person has compared the signs with the scan."
       }
     },
     {
@@ -94,12 +94,12 @@
         "location": [
           "none"
         ],
-        "source": "15-line bare unglossed ciphertext on f. 83r (bound inverted); Satoshi Tomokiyo published a draft reading leaving 11 nomenclator codes unresolved and several transcription errors (corrected here against the native scan).",
+        "source": "15-line bare unglossed ciphertext on f. 83r (bound inverted); Satoshi Tomokiyo published a draft reading leaving 11 nomenclator codes unresolved.",
         "partial": true
       },
       "length": {
-        "tokens": 759,
-        "distinct": 55,
+        "tokens": 753,
+        "distinct": 53,
         "unit": "symbols",
         "measured": true,
         "file": "transcription_1589nov.txt"
@@ -108,7 +108,7 @@
         "by": "llm from images",
         "source": "BnF Gallica open IIIF viewer (ark:/12148/btv1b52509819x, canvas 181, native 4079x5720 crop rotated 180 deg); not reproduced",
         "image_quality": "good",
-        "notes": "Line-by-line transcription of all 15 lines (759 tokens, 55 distinct signs); all 15 lines checked blind by a second reader (709/759 = 93.4% raw exact token agreement; work/readers.tsv)."
+        "notes": "Line-by-line transcription of the 15 lines (753 tokens, 53 distinct signs) from the native-resolution Gallica scan; every line copied a second time by a reader who saw neither key nor text, each difference settled on the enlarged image (work/second_copy_2027-01-02.tsv). Independent AI check; no person has compared the signs with the scan."
       }
     }
   ],
@@ -117,9 +117,9 @@
       "homophonic",
       "nomenclator"
     ],
-    "summary": "Vieuville-Nevers 1589 numerical homophonic nomenclator: 28 plain 1- to 2-digit figures and two graphic signs (inverted triangle X = x, looped symbol S = s) for letters and qu, plus three diacritic code classes: single-dot figures ('NN) for common words in two alphabetical blocks, double-dot figures (''NN) for titles, military terms, and places, and overbarred figures (~NN) for persons and political actors. Word divisions are suppressed.",
+    "summary": "Vieuville-Nevers 1589 numerical homophonic nomenclator: 30 plain signs, 1- to 2-digit figures and two graphic signs (inverted triangle X = x, looped symbol S = s) for letters and qu, plus three diacritic code classes: single-dot figures ('NN) for common words in two alphabetical blocks, double-dot figures (''NN) for titles, military terms, and places, and overbarred figures (~NN) for persons and political actors. Word divisions are suppressed.",
     "symbol_kind": "digits and symbols",
-    "distinct_symbols": 89,
+    "distinct_symbols": 99,
     "diacritics": {
       "used": true
     },
@@ -128,7 +128,7 @@
     },
     "nomenclator": {
       "present": true,
-      "entries": 61,
+      "entries": 69,
       "kinds": [
         "common words",
         "names",
@@ -155,7 +155,7 @@
       "cleartext context"
     ],
     "attack": "published key",
-    "human_role": "Andrew Beling directed the project and review; AI agents transcribed the Gallica scans, expanded and verified the nomenclator from contemporarily glossed sibling folios in BnF Francais 4715, produced the readings and translations, ran a blind second transcription check on 47 lines plus a cold-verifier strip audit, and executed the mechanical and statistical checks. No person has compared the signs against the images.",
+    "human_role": "Andrew Beling directed the project and review; AI agents transcribed the Gallica scans, expanded and verified the nomenclator from contemporarily glossed sibling folios in BnF Francais 4715, produced the readings and translations, ran a blind second transcription check on 47 lines and then a second full copy of all 76 lines, and executed the mechanical and statistical checks. No person has compared the signs against the images.",
     "tools": [
       "decode.py",
       "replay.py (docs/_replay.py)",
@@ -167,7 +167,7 @@
     ],
     "sessions": 1,
     "first_date": "2026-12-29",
-    "last_date": "2026-12-30"
+    "last_date": "2027-01-02"
   },
   "solution": [
     {
@@ -194,54 +194,65 @@
       "what": "Andrew Beling, with AI agents: ran decode.py --check, docs/_replay.py --check (1,251/1,277 valued words exact = 98.0%, 4,411/4,457 valued units exact = 99.0%, 0 unmarked diffs), control.py (fr-1600-letters, N=2,000, real -1.8897 vs null mean -4.2726, z = +6.34, 0/2000 exceed), and docs/_validate.py (fr-1600-letters, z = +7.3 vs random keys, z = +145.4 vs shuffled refit, verdict: pass).",
       "result": "worked"
     },
-    {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
+    {
+      "date": "2027-01-01",
+      "kind": "verification",
+      "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.",
+      "result": "worked"
+    },
+    {
+      "date": "2027-01-02",
+      "kind": "verification",
+      "what": "Andrew Beling, with AI agents: corrected the clear postscript of f. 50r, which as first published was an extract with three phrases that are not on the page, and four codes of the key with a wrong name: ~15 is Vendosme (not Conti; fairly sure), ~19 perhaps Lenoncourt (doubtful; not Soissons), ~21 prince de C..., read as Conti (not princes du sang), ~50 Chancelier (not garde des sceaux). Readers who had not seen our text or key copied the clear lines and listed the glosses on 13 leaves; each difference was settled on the image. Three more readers copied all 76 cipher lines a second time without the key: 159 of the 4,461 published signs were wrong, left out or not on the page (87 on f. 50r) and were corrected on the image (work/second_copy_2027-01-02.tsv). The reader who settled the signs saw the decoded text beside them; a later blind copy of 15 lines found no certain error in 910 signs. 1,258 of 1,301 words (96.7%); before, 1,251 of 1,281. Independent AI check; no person has compared the readings with the scans.",
+      "result": "worked"
+    }
   ],
   "outcome": {
     "validation": {
-      "date": "2026-12-30",
+      "date": "2027-01-02",
       "model": "fr-1600-letters",
       "file": "validation.tsv",
-      "tokens": 4457,
-      "types": 85,
-      "tokens_per_type": 52.44,
-      "score": -1.888,
+      "tokens": 4425,
+      "types": 86,
+      "tokens_per_type": 51.45,
+      "score": -1.875,
       "nulls": {
         "random keys": {
           "n": 200,
-          "mean": -4.275,
-          "sd": 0.328,
-          "max": -3.151,
-          "z": 7.3,
+          "mean": -4.193,
+          "sd": 0.364,
+          "max": -3.289,
+          "z": 6.4,
           "p": 0.005
         },
         "shuffled refit": {
           "n": 6,
-          "mean": -2.859,
-          "sd": 0.007,
-          "max": -2.848,
-          "z": 145.4,
+          "mean": -2.831,
+          "sd": 0.005,
+          "max": -2.824,
+          "z": 182.8,
           "p": 0.1429
         }
       },
-      "power": -1.891,
+      "power": -1.892,
       "verdict": "pass",
-      "notes": "claimed per-occurrence score -1.888; polyphony 0.0; 4 unread open-code tokens left out; annealer on the real text from random keys reached -1.891"
+      "notes": "claimed per-occurrence score -1.875; polyphony 0.0; 15 unread open-code tokens left out; annealer on the real text from random keys reached -1.892"
     },
     "class": "read",
     "key": "recovered",
     "first_break": false,
     "method": "read with known key",
-    "method_basis": "The homophonic letter alphabet and ~16 common-word/title codes of the Vieuville-Nevers 1589 cipher were published by Satoshi Tomokiyo from contemporarily glossed sibling letters (BnF fr. 3633 f. 22 and fr. 4715). Here we extend the nomenclator to 57 resolved codes (48 directly attested by contemporary interlinear glosses across 12 sibling folios of BnF fr. 4715, the f. 50r clear-text glosses, and BnF fr. 3633 f. 22—including ~2 Espagne on f. 78r/f. 62r, ~5 Savoye on f. 78r, and ~14 Cardinal de Bourbon on f. 62r—plus 9 deduced from bare-text context and alphabetical/succession order: '29 lon, '49 sa, '51 ses, '84 jours, '87 Ligue, '94 quoy, '96 ruine, ''84 Cardinal, and ~15 Conti) and apply it to read the three bare unglossed Montholon letters (ff. 50r, 81r, 83r).",
+    "method_basis": "The homophonic letter alphabet and ~16 common-word/title codes of the Vieuville-Nevers 1589 cipher were published by Satoshi Tomokiyo from contemporarily glossed sibling letters (BnF fr. 3633 f. 22 and fr. 4715). Here we extend the nomenclator to 58 resolved codes (47 attested by contemporary interlinear glosses across 12 sibling folios of BnF fr. 4715, the f. 50r clear-text glosses, and BnF fr. 3633 f. 22—including ~2 Espagne on f. 78r/f. 62r, ~5 Savoye on f. 78r, and ~14 Cardinal de Bourbon on f. 62r—~15 Vendosme on f. 78r/f. 77r, and ~50 Chancelier on f. 78r; 3 with a doubtful gloss, ~19 Lenoncourt, ~21 prince de Conti and '83 intelligence; 8 deduced from bare-text context and alphabetical order: '29 lon, '49 sa, '51 ses, '84 jours, '87 Ligue, '94 quoy, '96 ruine, and ''84 Cardinal) and apply it to read the three bare unglossed Montholon letters (ff. 50r, 81r, 83r).",
     "key_file": "key.tsv",
-    "key_evidence": "key.tsv (89 signs: 28 letter/digraph signs, 57 resolved nomenclator codes, 4 open codes) decodes 4,461 cipher tokens across the three bare dispatches with 4,411/4,457 valued units exact (99.0%) and 1,251/1,277 valued words exact verbatim (98.0%, 0 unmarked edits in docs/_replay.py). Permutation control (control.py, fr-1600-letters, n=2,000) scores real -1.8897 vs null mean -4.2726 (sd 0.3759, max -3.1142, z = +6.34, 0/2000 exceed); docs/_validate.py passes with z = +7.3 vs random keys and z = +145.4 vs shuffled refit.",
+    "key_evidence": "key.tsv (99 signs: 28 letter/digraph signs, 58 resolved nomenclator codes, 13 open signs) decodes 4,440 cipher tokens across the three bare dispatches with 4,418/4,425 valued units exact (99.8%) and 1,258/1,289 valued words exact verbatim (97.6%, 0 unmarked edits in docs/_replay.py). Permutation control (control.py, fr-1600-letters, n=2,000) scores real -1.8784 vs null mean -4.1900 (sd 0.3483, max -3.1837, z = +6.64, 0/2000 exceed); docs/_validate.py passes with z = +6.4 vs random keys and z = +182.8 vs shuffled refit.",
     "contribution": [
       "transcription",
       "key extended or corrected"
     ],
-    "fraction_read": 0.9766,
+    "fraction_read": 0.967,
     "fraction_read_method": "measured",
     "fraction_read_unit": "words",
-    "fraction_read_source": "docs/_replay.py montholon1589: 1,251 of 1,281 total cipher words exact verbatim including the 4 open-code occurrences (97.7%; 1,251/1,277 = 98.0% over valued words; per letter: f. 50r 370/390 = 94.9%, f. 81r 665/674 = 98.7%, f. 83r 216/217 = 99.5%). Strict gloss/image-only count excluding the 9 context-only nomenclator entries ('29, '49, '51, '84, '87, '94, '96, ''84, ~15; 37 token occurrences, 36 exact reading words) is 1,215/1,281 (94.8%).",
+    "fraction_read_source": "1,258 of 1,301 total cipher words exact verbatim including 12 words that are an open code (96.7%; 1,258/1,289 = 97.6% over valued words; docs/_replay.py montholon1589 prints 1,259 because it takes expedit[i]ons, f. 50r-21, as exact where the signs give expedititons; per letter: f. 50r 380/402 = 94.5%, f. 81r 671/685 = 98.0%, f. 83r 207/214 = 96.7%). From the image alone, without the words on 35 doubtful signs, 1,229/1,301 (94.5%). Without the 8 context-only codes ('29, '49, '51, '84, '87, '94, '96, ''84) and the 3 with a doubtful gloss (~19, ~21, '83), 1,212/1,301 (93.2%).",
     "verification": [
       "key confirms",
       "historical consistency",
@@ -267,29 +278,36 @@
         "who": "ajbeling",
         "role": "solution",
         "date": "2026-12-30",
-        "note": "Andrew Beling, with AI agents: full transcription of the three bare Montholon letters (ff. 50r, 81r, 83r) with 47-line blind second check and cold-verifier strip audit, expanded 57-entry nomenclator verified against 12 glossed sibling folios, complete Middle French readings (including the previously unread lines 4-22 of f. 50r and lines 17-39 of f. 81r and corrected f. 83r), English translations, replay, and statistical validation."
+        "note": "Andrew Beling, with AI agents: full transcription of the three bare Montholon letters (ff. 50r, 81r, 83r) with a second full copy of 2 January 2027, expanded 58-entry nomenclator verified against 12 glossed sibling folios, complete Middle French readings (including the previously unread lines 4-22 of f. 50r and lines 17-39 of f. 81r and corrected f. 83r), English translations, replay, and statistical validation."
       }
     ],
     "gaps": [
       {
-        "item": "Four open nomenclator codes (4 occurrences total): ~24 (f. 50r-20, claimant eyeing Champagne, possibly Lorraine), ~44 (f. 50r-13), ''51 (f. 50r-12, likely Picardie), and ''41 (f. 83r-03, a stop on the Legate's route)",
+        "item": "Eleven open nomenclator codes: '61 (f. 50r-16, f. 81r-36; afin fits), '76, '80, ~44, ''55 (f. 50r-13), '82 (f. 50r-06; heretiques fits), ''89 and ''51 (f. 50r-12), ''96 (f. 50r-09), ~24 (f. 50r-20, claimant eyeing Champagne), ''41 (f. 83r-03, a stop on the Legate's route)",
         "blocker": "no-key-material",
-        "detail": "None of these four code numbers appeared with an interlinear gloss on the 12 sibling folios inspected in BnF Francais 4715; locating the original 1589 Vieuville-Nevers key sheet (absent from BnF fr. 3995) or a glossed occurrence elsewhere in the Nevers papers would settle them."
+        "detail": "~44 has a gloss on ff. 51r and 70r that we cannot read; none was found for the others on the sibling folios of BnF Francais 4715. The original 1589 Vieuville-Nevers key sheet (absent from BnF fr. 3995) or another glossed Nevers dispatch would settle them."
       },
       {
-        "item": "Five short illegible or corrupted digit clusters across f. 50r (3 clusters: lines 10, 14) and f. 81r (2 clusters: line 17 'en [..]', line 34 'foloyseauurlabanohe')",
+        "item": "Thirty words with a sign the clerk left out or changed, or lost at the edge or in a blot; each marked with [ ] in the readings",
         "blocker": "needs-physical-access",
-        "detail": "The ink on the native-resolution Gallica scans is cramped, blotted, or contains an encipherer slip; physical inspection of the manuscript or a draft copy of Montholon's letters would be needed to resolve them."
+        "detail": "The manuscript would show the edges and the corrected number on f. 50r-07; the clerk's own slips only a draft or second copy of the letters could mend."
       },
       {
-        "item": "Nine bare-context nomenclator entries ('29 lon, '49 sa, '51 ses, '84 jours, '87 Ligue, '94 quoy, '96 ruine, ''84 Cardinal, ~15 Conti; 37 tokens, 36 exact words) lack a direct interlinear gloss on the inspected sibling folios",
+        "item": "Eight nomenclator entries without a gloss ('29 lon, '49 sa, '51 ses, '84 jours, '87 Ligue, '94 quoy, '96 ruine, ''84 Cardinal; 33 tokens)",
         "blocker": "no-key-material",
-        "detail": "Each is constrained by multiple bare occurrences plus the cipher's strict alphabetical ordering ('28 luy -> '29 lon; '48 quil -> '49 sa -> '50 se -> '51 ses -> '52 si; '84 jours -> '87 Ligue -> '94 quoy -> '96 ruine -> '97 rien) or Bourbon succession order (~13 Navarre, ~14 Cardinal de Bourbon [glossed f. 62r], ~15 Conti, ~19 Soissons); the original key sheet would provide direct attestation."
+        "detail": "Each is constrained by several occurrences and by the alphabetical order of the cipher; the original key sheet would attest them directly."
       }
     ],
     "texts": [
       {
-        "doc": "fr4715-f50r-1589oct30", "reading_review": {"grade": "B", "by": "PR review of #5325 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-30", "note": "Read whole. Most of it is good French news from Tours, but lines on Champagne, La Trimoule and the arrest are broken by open codes and slips: 370 of 390 words (94.9%)."},
+        "doc": "fr4715-f50r-1589oct30",
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #5325 (AI agent, for the maintainers); not a person",
+          "reader_kind": "model",
+          "date": "2026-12-30",
+          "note": "Read whole. Most of it is good French news from Tours, but lines on Champagne, La Trimoule and the arrest are broken by open codes and slips: 370 of 390 words (94.9%)."
+        },
         "label": "Jerome de Montholon to the Duke of Nevers, Tours, 30 October 1589 (no. 27, f. 50r)",
         "state": "read",
         "language": "fr",
@@ -298,14 +316,21 @@
         "reading": "reading_1589oct30.md",
         "translation": "translation_1589oct30.md",
         "cipher_markup": "⟦⟧",
-        "cipher_words": 390,
-        "holes": 20,
-        "read_share": 0.9487,
+        "cipher_words": 402,
+        "holes": 22,
+        "read_share": 0.9453,
         "floor_used": false,
-        "summary": "Montholon reports from Tours that no news of Henri IV has arrived for eighteen days, Pope Sixtus V is banding with the League, urging Ferrara, Florence, and Mantua to join, and favoring Spain and Savoy while Cardinal Caetani arrives as Legate to issue a papal declaration sent to the Parlement of Grenoble, the Parlement of Paris has decreed Henri incapable of succeeding under the Fundamental Laws, Mayenne has seized La Fere with Saint-Quentin wavering, La Tremoille disputes with Montigny over a Protestant minister while Lavardin besieges Thouars, an unnamed claimant (~24) eyes Champagne, and Bordeaux refuses to recognize Navarre."
+        "summary": "Montholon reports from Tours that no news of Henri IV has arrived for eighteen days, that Pope Sixtus V is banding with the League and urging Ferrara, Florence, and Mantua to join, and that Cardinal Caetani is coming to favor the League. The Parlement of Paris has decreed Henri incapable of succeeding. The Duke of Savoy has sent to the Parlement of Grenoble and put a garrison into Aix, and is thought to have an understanding with the League, which has received money and ten thousand men. Mayenne has seized La Fere, La Tremoille disputes with Montigny over a Protestant minister while Lavardin besieges Thouars, an unnamed claimant (~24) eyes Champagne, and Bordeaux does not recognize Navarre."
       },
       {
-        "doc": "fr4715-f81r-1589nov08", "reading_review": {"grade": "A", "by": "PR review of #5325 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-30", "note": "Read whole. A long, connected report on Vendome, Conti, the legate and the succession; about 10 marked holes in 674 words. A few phrases near the end are hard to follow."},
+        "doc": "fr4715-f81r-1589nov08",
+        "reading_review": {
+          "grade": "A",
+          "by": "PR review of #5325 (AI agent, for the maintainers); not a person",
+          "reader_kind": "model",
+          "date": "2026-12-30",
+          "note": "Read whole. A long, connected report on Vendome, Conti, the legate and the succession; about 10 marked holes in 674 words. A few phrases near the end are hard to follow."
+        },
         "label": "Jerome de Montholon to the Duke of Nevers, Tours, 8 November 1589 (no. 58, f. 81r)",
         "state": "read",
         "language": "fr",
@@ -314,14 +339,21 @@
         "reading": "reading_1589nov08.md",
         "translation": "translation_1589nov08.md",
         "cipher_markup": "⟦⟧",
-        "cipher_words": 674,
-        "holes": 9,
-        "read_share": 0.9866,
+        "cipher_words": 685,
+        "holes": 14,
+        "read_share": 0.9796,
         "floor_used": false,
-        "summary": "Montholon reports a conversation with the Cardinal de Vendome on claiming the crown if the Legate does not absolve Henri IV, then details the secret succession plan of the Prince de Conti at Tours: recognizing the imprisoned Cardinal de Bourbon as King and declaring Conti Regent to prevent Spain, Savoy, and the League from ruining the House of Bourbon. He criticizes Conti's choice of Councillor Jacques Gillot as envoy to the Legate, reports that Henri IV has had new royal seals made, and asks Nevers to vouch for the former Keeper of the Seals Francois II de Montholon."
+        "summary": "Montholon reports a conversation with the Cardinal de Vendome, who means to claim the crown if the Legate does not absolve Henri IV. Until then Vendome wants the imprisoned Cardinal de Bourbon recognised as King and himself declared Regent, to prevent Spain, Savoy and the League from ruining the House of Bourbon. Montholon criticizes his choice of Councillor Jacques Gillot as envoy to the Legate, reports that Henri IV has had other seals made, and asks Nevers to speak for the Chancellor, who gave up his office."
       },
       {
-        "doc": "fr4715-f83r-1589nov", "reading_review": {"grade": "A", "by": "PR review of #5325 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-30", "note": "Read whole. Clear French on the legate, Conti and Soissons; one open code and two supplied small words in 217 words."},
+        "doc": "fr4715-f83r-1589nov",
+        "reading_review": {
+          "grade": "A",
+          "by": "PR review of #5325 (AI agent, for the maintainers); not a person",
+          "reader_kind": "model",
+          "date": "2026-12-30",
+          "note": "Read whole. Clear French on the legate, Conti and Soissons; one open code and two supplied small words in 217 words."
+        },
         "label": "Jerome de Montholon to the Duke of Nevers, [Tours], November 1589 (no. 60, f. 83r)",
         "state": "read",
         "language": "fr",
@@ -330,11 +362,11 @@
         "reading": "reading_1589nov.md",
         "translation": "translation_1589nov.md",
         "cipher_markup": "⟦⟧",
-        "cipher_words": 217,
-        "holes": 1,
-        "read_share": 0.9954,
+        "cipher_words": 214,
+        "holes": 7,
+        "read_share": 0.9673,
         "floor_used": false,
-        "summary": "Montholon warns Nevers that Cardinal Caetani is near and will do nothing for Navarre, prompting Conti and Soissons to send envoys to Nevers within two days to draw him publicly into their camp. He adds that the Keeper of the Seals (Francois II de Montholon), Julien de Saint-Germain (Abbot of Chaalis), and others plan to withdraw to Blois because of rumors that an oath will be demanded of the leading men, which the clergy refuse to take."
+        "summary": "Montholon warns Nevers that Cardinal Caetani is near and will do nothing for Navarre, prompting the Cardinals de Vendome and (a doubtful name) de Lenoncourt to send envoys to Nevers within two days to draw him publicly into their camp. He adds that the Chancellor, Julien de Saint-Germain (Abbot of Chaalis), and others plan to withdraw to Blois because of rumors that an oath will be demanded of the leading men, which the clergy refuse to take."
       }
     ]
   }

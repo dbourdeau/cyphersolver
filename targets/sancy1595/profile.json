@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
   "target": "sancy1595",
-  "title": "Nicolas de Harlay de Sancy to Jacques Bongars, Paris, 15 December 1595 (BnF Francais 7126, ff. 85r-86v)",
+  "title": "Nicolas de Harlay de Sancy to Jacques Bongars, Paris, 14 December 1595 (BnF Francais 7126, ff. 85r-86v)",
   "documents": [
     {
       "id": "fr7126-f85-1595dec",
       "read": "read",
       "shelfmark": "BnF Francais 7126, ff. 85r-86v (Gallica ark:/12148/btv1b8571076p, canvases 175-178); contemporary clear copy ff. 140r-141r (canvases 285-287)",
-      "date": "15 December 1595",
+      "date": "14 December 1595",
       "year": 1595,
       "country": "France",
       "route": "Nicolas de Harlay de Sancy -> Jacques Bongars",
@@ -75,7 +75,7 @@
   "conditions": {
     "prior_solution": {
       "exists": "in print",
-      "where": "A complete contemporary clear copy / retained draft of the letter survives in the same volume (BnF Francais 7126, ff. 140r-141r, dated 'Du xve Decembre 1595'), and L. Anquez, Henri IV et l'Allemagne d'apres les memoires et la correspondance de Jacques Bongars (Paris, 1887), p. 44, printed part of the f. 86r Landsknechts passage from f. 140. Original contemporary key sheets also survive in BnF Francais 7131, f. 241r (Cryptiana no. 15) and f. 259r (no. 26), with Tomokiyo mentioning f. 85 parenthetically. Neither Anquez (1887) nor ff. 140r-141r was consulted during our cipher decipherment of ff. 85r-86v; both were inspected afterward in review to verify the date (15 December 1595) and the 3 strict ciphertext holes.",
+      "where": "A complete contemporary clear copy / retained draft of the letter survives in the same volume (BnF Francais 7126, ff. 140r-141r, dated 'Du xve Decembre 1595'), and L. Anquez, Henri IV et l'Allemagne d'apres les memoires et la correspondance de Jacques Bongars (Paris, 1887), p. 44, printed part of the f. 86r Landsknechts passage from f. 140. Original contemporary key sheets also survive in BnF Francais 7131, f. 241r (Cryptiana no. 15) and f. 259r (no. 26), with Tomokiyo mentioning f. 85 parenthetically. Neither Anquez (1887) nor ff. 140r-141r was consulted during our cipher decipherment of ff. 85r-86v; both were inspected afterward in review to check the 3 strict ciphertext holes; the clear copy is dated 15 December, the sent letter 14 December (xiiii^e, f. 86v).",
       "found": "after reading",
       "used": false
     },
@@ -115,13 +115,19 @@
     {
       "date": "2026-12-30",
       "kind": "reading",
-      "what": "Andrew Beling, with AI agents: decoded all 65 bare cipher passages mechanically using key.tsv (strict count 153/156 cipher words exact = 98.1%, 3 holes: a[u] on 85r-26, gutter-clipped desdai[gne] on 85v-35b, [lieu]tenant on 86r-15; 471/473 = 99.6% units exact; 0 unmarked diffs), produced the full French reading and English translation, and subsequently inspected BnF fr. 7126 ff. 140r-141r (contemporary clear copy cited by Anquez 1887, p. 44), which confirms the date 15 December 1595 (Du xve Decembre 1595) and all three strict holes verbatim (156/156 = 100.0% beside the clear copy under PR #4889).",
+      "what": "Andrew Beling, with AI agents: decoded all 65 bare cipher passages mechanically using key.tsv (strict count 153/156 cipher words exact = 98.1%, 3 holes: a[u] on 85r-26, gutter-clipped desdai[gne] on 85v-35b, [lieu]tenant on 86r-15; 471/473 = 99.6% units exact; 0 unmarked diffs), produced the full French reading and English translation, and subsequently inspected BnF fr. 7126 ff. 140r-141r (contemporary clear copy cited by Anquez 1887, p. 44), which confirms all three strict holes verbatim (156/156 = 100.0% beside the clear copy under PR #4889).",
       "result": "worked"
     },
     {
       "date": "2026-12-30",
       "kind": "verification",
       "what": "Andrew Beling, with AI agents: ran decode.py --check, docs/_replay.py --check (153/156 words exact = 98.1%, 471/473 units exact = 99.6%, 3 marked, 0 holes, 0 unmarked diffs), control.py (fr-1600-letters, N=2,000, real -1.9532 vs null mean -3.6186, z = +11.48, 0/2000 exceed), and docs/_validate.py (fr-1600-letters, reading -1.960 vs random keys -3.625 z = +11.2 p = 0.005, vs shuffled refit -2.452 z = +19.3; verdict: pass).",
+      "result": "worked"
+    },
+    {
+      "date": "2027-01-02",
+      "kind": "verification",
+      "what": "Andrew Beling, with AI agents: corrected the plain French around the cipher. As first published it had words and phrases supplied by us that are not on the page (125 places differ: 63 in spelling only, 50 wrong words, 8 phrases not on the page, 4 phrases left out), among them five sums, the distance and the day of the date. Two readers who had not seen our text copied all four pages from enlarged images; each difference was settled on the image, with the clear copy ff. 140r-141r as a check. Date of the sent letter: 14 December 1595 (xiiii^e), not 15. No cipher value, word division or count changed (153/156). Independent AI check; no person has compared the readings with the scans.",
       "result": "worked"
     }
   ],
@@ -208,7 +214,7 @@
     "texts": [
       {
         "doc": "fr7126-f85-1595dec", "reading_review": {"grade": "A", "by": "PR review of #5349 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-30", "note": "153 of 156 words; clear connected French"},
-        "label": "Nicolas de Harlay de Sancy to Jacques Bongars, Paris, 15 December 1595 (BnF Francais 7126, ff. 85r-86v)",
+        "label": "Nicolas de Harlay de Sancy to Jacques Bongars, Paris, 14 December 1595 (BnF Francais 7126, ff. 85r-86v)",
         "state": "read",
         "language": "fr",
         "transcription": "transcription.txt",
