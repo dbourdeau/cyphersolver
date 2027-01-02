@@ -148,6 +148,13 @@ scan 6 ("Clave Madero, letras más frecuentes") agrees. Checked here, 14 Nov 202
    that rested on structure or context. Pointer to the card: Brice Dudout. Dudout's offered card JSON and comparison
    script were not needed (the card is transcribed here from the image).
 
+## Two more letters in this key (2 January 2027)
+
+- [gonzalezgarza_30mar1911_beling/](gonzalezgarza_30mar1911_beling/NOTES.md): González Garza to Madero, 30 March 1911, CMXV.15.1440.1, page 3: read, 10 of 12 cipher words exact with the period card.
+- [olliphant_8mar1911_beling/](olliphant_8mar1911_beling/NOTES.md): the same to the same, 8 March 1911, known from print only: decoded, not read, 0 of 6.
+
+Not in the counts of the main letter. The carbon of the first has two typing slips in 74 pairs, so the sender's own typing can be the cause of slips like those supposed above. By Andrew Beling, with AI agents.
+
 ## Remaining gaps
 
 One line per open piece, with its blocker type.
