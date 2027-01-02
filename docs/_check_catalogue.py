@@ -127,7 +127,7 @@ def collisions(e, entries):
     return out
 
 
-WW1_URL = re.compile(r'https://www\.ww1ciphers\.com/message/[a-z0-9]+(?:-[a-z0-9]+)*')
+WW1_URL = re.compile(r'https://www\.ww1ciphers\.com/(?:m/\d+|message/[a-z0-9]+(?:-[a-z0-9]+)*)')
 
 
 def entry_problems(e):

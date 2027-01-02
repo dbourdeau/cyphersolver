@@ -50,6 +50,7 @@ OVERRIDE = {
     'sweep_2026-12-31_armenian': ASIA, 'sweep_2026-12-31_georgian': ASIA, 'sweep_2026-12-31_geniza_text': ASIA, 'sweep_2026-12-31_samaritan': ASIA, 'sweep_2026-12-31_syriac': ASIA, 'sweep_2026-12-31_india': ASIA, 'sweep_2026-12-31_south_slavic': EAST, 'sweep_2026-12-31_hebrew_colophons': CROSS, 'sweep_2026-12-31_chanceries14': CROSS, 'sweep_2026-12-31_requests': CROSS,
     'voynich_byproducts_2026-12-27': CROSS, 'comma_pilot_2026-12-28': CROSS, 'comma_visual_2026-12-31': 'analysis', 'harness': 'tooling', 'sweep_2026-12-18_qalamos': CROSS, 'sweep_2026-12-24_penn_ljs455': US, 'sweep_2026-12-27_openn_diaries': US, 'sweep_2026-12-25_bnf_greek': FR, 'sweep_2026-12-24_whaling_logbooks': US, 'sweep_2026-12-27_whaling_journals': US,
     'archive_sweep_2026-10': 'tooling',
+    'ww1_sync': 'tooling',
     'catalogue_review_20261020': 'vetting', 'sweep_2026-11-22_catalogue_review_pr910': CROSS, 'frame_check_2026-10': 'vetting', 'latam_vetting': 'vetting',
     'verify_2026-10': 'vetting',
     'dudout_2026-10-29': 'contributed', 'dudout_sarmiento_ms2093': 'contributed', 'dudout_dorffler1773': 'contributed',

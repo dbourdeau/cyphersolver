@@ -13,7 +13,7 @@ Two notices, each sent once per pull request or issue (claims, attempt notes and
               folder, as recorded on main. For an issue: when it is closed as completed, which is not always an
               acceptance, and the notice says so
 
-What counts as World War I: a ww1ciphers.com/message/ link in the text, a target folder whose name ends in 1914-1918, a
+What counts as World War I: a ww1ciphers.com/m/ or /message/ link in the text, a target folder whose name ends in 1914-1918, a
 catalogue number (in the title, or the solution form's Target field) whose entry is dated 1914-1918 or comes from his
 repository, or the label "ww1ciphers" put on by hand. An issue needs one of these too.
 
@@ -50,7 +50,7 @@ SENT = 'ww1-emailed-{}'
 MARK = '<!-- ww1-notify:{} -->'     # in the comments that carried the notices until 26 Dec 2026
 YEARS = range(1914, 1919)
 
-MESSAGE = re.compile(r'https?://(?:www\.)?ww1ciphers\.com/message/([a-z0-9]+(?:-[a-z0-9]+)*)', re.I)
+MESSAGE = re.compile(r'https?://(?:www\.)?ww1ciphers\.com/(m/\d+|message/[a-z0-9]+(?:-[a-z0-9]+)*)', re.I)
 FOLDER = re.compile(r'^targets/([A-Za-z0-9_-]*191[4-8])/')
 CAT = re.compile(r'\bcat(?:alogues?)?\b\.?\s*(?:nos?\.?\s*)?(#?\d+(?:\s*(?:,|and|&|to|[-\u2013])\s*#?\d+)*)', re.I)
 TARGET_FIELD = re.compile(r'^###\s*Target\s*$(.*?)(?=^###\s|\Z)', re.I | re.M | re.S)
@@ -90,7 +90,7 @@ def match(item, files, ww1):
     title, body = item.get('title') or '', item.get('body') or ''
     field = ' '.join(TARGET_FIELD.findall(body))
     ids = sorted(n for n in catalogue_numbers(title + '\n' + field) if n in ww1)
-    pages = {'https://www.ww1ciphers.com/message/' + s.lower() for s in MESSAGE.findall(title + '\n' + body)}
+    pages = {'https://www.ww1ciphers.com/' + s.lower() for s in MESSAGE.findall(title + '\n' + body)}
     pages |= {ww1[n] for n in ids if ww1[n]}
     folders = {m.group(1) for f in files for m in [FOLDER.match(f)] if m}
     return {'pages': sorted(pages), 'folders': sorted(folders), 'catalogue': ids}

@@ -1,4 +1,7 @@
-"""Bring the catalogue's WWI Cipher Repository entries into step with George Lasry's site.
+"""SUPERSEDED on 31 Dec 2026 by tools/ww1_poll.py, which uses the wording functions below. His Undeciphered page and the
+/message/<slug> addresses this script reads are gone (pages are /m/<id> now), so running it stops with "only 0 messages found".
+
+Bring the catalogue's WWI Cipher Repository entries into step with George Lasry's site.
 
 His Undeciphered page (https://www.ww1ciphers.com/messages/undeciphered) lists every message he counts as unread, so one
 request answers most of it. He invited this by e-mail in December 2026 ("establish a process to poll ww1ciphers.com for new unsolved
