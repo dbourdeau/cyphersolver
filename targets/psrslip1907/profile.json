@@ -30,7 +30,7 @@
     "by": "llm from images",
     "source": "https://hdl.handle.net/10622/ARCH01038.743",
     "image_quality": "unknown",
-    "notes": "Copied by the contributor's model. Group 36 is 16/5 here and 16/3 in the vetting note of catalogue 11852 (21 Dec 2026); not settled."
+    "notes": "Copied by the contributor's model. Group 36 is 16/5 on the scan and 16/3 in the vetting note of catalogue 11852 (21 Dec 2026); 16/5 kept after the high-resolution check (flat top stroke of 5, as 13/5, 30/5, 23/5)."
    }
   }
  ],
@@ -73,7 +73,10 @@
   "attack": "ciphertext-only",
   "human_role": "obtim directed the work.",
   "tools": [
-   "test_keys.py"
+   "test_keys.py",
+   "test_candidates.py",
+   "legacy/sweep_keys.py",
+   "legacy/anneal.py"
   ],
   "models": [
    "DeepSeek V4.1 Flash (OpenCode)"
@@ -122,6 +125,15 @@
     "key matching"
    ],
    "what": "Review: 38 groups and 36 different fractions counted again; test_keys.py run again on the three typed pages (the output file of the pull request had damaged Cyrillic and was made again): no Russian text.",
+   "result": "failed"
+  },
+  {
+   "date": "2027-01-02",
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Contributor: page-giver rule of 11847 (last group of the filler row sums to the page; the text starts after it) tried on every split of line 1: Znanie XIII pp. 10, 23, 36, 33, 39, 43, 32, every line start, both orders, reversed line order, letters from the end; pages 21 and 216 also tried. No Russian text. Pages typed and corrected from a clean scan; group 36 confirmed as 16/5.",
    "result": "failed"
   }
  ],
