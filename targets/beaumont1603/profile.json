@@ -121,7 +121,8 @@
       "what": "Andrew Beling, with AI agents: ran decode.py --check, docs/_replay.py --check (86/90 valued words exact = 95.6%, 296/297 valued units exact = 99.7%, 0 unmarked diffs), control.py (fr-1600-letters, N=2,000, real -1.9865 vs null mean -3.9971, z = +11.03, 0/2000 exceed), and docs/_validate.py (fr-1600-letters, z = +11.4 vs random keys, z = +15.9 vs shuffled refit, verdict: pass).",
       "result": "worked"
     },
-    {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
+    {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"},
+    {"date": "2027-01-02", "kind": "verification", "what": "Andrew Beling, with AI agents: corrected the plain French around the cipher after a reader who had not seen our text copied the page from enlarged images (5 places differ: 3 in spelling only, 1 wrong word, 'Comme' for 'dont', and 1 doubtful figure given as sure). Three small letters above the first cipher signs (p r o, line 4) agree with the key. No cipher value, word division or count changed (86/91). Independent AI check; no person has compared the readings with the scans.", "result": "worked"}
   ],
   "outcome": {
     "validation": {

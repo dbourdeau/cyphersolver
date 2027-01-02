@@ -26,6 +26,12 @@ Decoded groups (scan 0530 left, lines 14–17):
 
 In June 1674, during the Franco-Dutch War, French forces had just taken Besançon in Franche-Comté. Malapert, Dutch Resident in Zurich, forwards a cordial reply from the Three Leagues of the Grisons offering to raise troops for the Dutch Republic. He observes that moving the levies is feasible while Imperial forces hold the Rhine, and proposes sending a considerable body of men southward from the Grisons through the Spanish-held **Milanese** territory to the Spanish Ligurian port of **Finale** (reached in a few days) to be **embarked** there. All details come directly from scans 0529–0530.
 
+The rest of the letter, in clear, speaks against an alliance with the Three Leagues alone, for a levy there on better terms than those made with Count von Dohna, and of the fears of Bern, Constance and the Forest Towns. That day Malapert was to entertain the Council of Zurich in memory of the peace with Great Britain.
+
+## Correction of 2 January 2027
+
+As first published, `reading_nl.md` and `translation_en.md` left out more than half of the clear text of the letter; the translation marked three such places with `[...]`, the reading marked none. An AI reader who had not seen our text copied the whole letter from scans 0529 and 0530. The nine missing paragraphs and the note in the margin are now given. Two words are doubtful and marked `(?)`: *veele* (or *vaele*) and *exclusie* (or *excusie*). In the part published before only a few spellings changed. The date (5 June 1674), the cipher numbers and the count are the same. No person has compared the text with the scans.
+
 ## Checks and reproduction
 
 - `python3 targets/malapert1674/derive_key.py` tests every forward and reversed shift of the 20-letter alphabet (`start = 1..24`) from ciphertext alone using a generic Dutch/French 3-gram model built from `lang/lexicons/{nl,fr}.json.gz` and recovers `u = 12 .. a = 31` uniquely as the top solution (margin > 140 log-likelihood units over #2).

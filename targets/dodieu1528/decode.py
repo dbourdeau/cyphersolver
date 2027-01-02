@@ -11,7 +11,7 @@ HERE = pathlib.Path(__file__).resolve().parent
 
 DOCS = [
     ("transcription_1528jul26.txt", "decryption_1528jul26.txt",
-     "# Mechanical decode of BnF Français 20506, ff. 49r-50r (26 July 1528) using key.tsv (unedited)."),
+     "# Mechanical decode of BnF Français 20506, ff. 49r-50r (27 July 1528) using key.tsv (unedited)."),
     ("transcription_1529jun15.txt", "decryption_1529jun15.txt",
      "# Mechanical decode of BnF Français 20506, ff. 52r-53r (15 June 1529) using key.tsv (unedited)."),
 ]
