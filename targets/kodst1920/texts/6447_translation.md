@@ -4,4 +4,4 @@ Translation of 6447_reading.md (catalogue 6447, disp. 38570, 6 Oct 1920). Square
 
 ## Translation
 
-[…]tem […owym] […ch] military [plans] […] […] will be from 20 [October] […] […]t Pol[…]n. The purchasing mission is holding back […] [mil…ch]. [Notify] the authorit[ies] [there].
+[…]tem […owym] […ch] military [plans] […] […] will be from 20 [October] […] […]t Pol[…]n. The [purchasing] mission is holding back […] [mil…ch]. [Notify] the authorit[ies] [there].

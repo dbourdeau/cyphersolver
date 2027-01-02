@@ -2,4 +2,4 @@
 
 ## Reading
 
-Sprawdzić […]ną […] wiadomość […] z Rewla [przybył] do […]· pułkownik Wo[…]l dla […]cia […] […] […] sztabu generaln[…] […]ski, [celem] […]ia […] z Polsc·.
+Sprawdzić […]ną […] wiadomość […] z Rewla [przybył] do […]· pułkownik Wo[…]l dla […]cia […] […] […] sztabu generaln[…] […]ski, [celem] […]ia […] z [Polsc]·.

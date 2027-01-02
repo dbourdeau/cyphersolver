@@ -4,4 +4,4 @@ Translation of 6393_reading.md (catalogue 6393, disp. 45760, 5 Oct 1920). Square
 
 ## Translation
 
-A Polish press officer, […]colm […]laren […], aged […], is leaving Warsaw for [Riga], sent by Captain […] […]la. […] […]ka no. N. C, […] […]. Polish visa no. [24…79]. […]ony not […].
+A Polish press officer, […]colm […]laren […], aged […], is leaving Warsaw for [Riga], sent by Captain […] […]la. […] […]ka no. N. C, […] […]. [Polish] visa no. [24…79]. […]ony not […].
