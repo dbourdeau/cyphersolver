@@ -1,0 +1,170 @@
+{
+ "schema_version": 1,
+ "target": "brienne1700",
+ "title": "An unnamed friend to his \"Brother\", Paris, 5 November 1700 (Brienne Collection, DB-0797), first page, with passages in a Vigenère cipher",
+ "documents": [
+  {
+   "id": "db0797",
+   "read": "read",
+   "shelfmark": "Brienne Collection, DB-0797 (Sound and Vision, The Hague), letter of Paris, 5 November 1700, first page",
+   "date": "5 November 1700",
+   "year": 1700,
+   "country": "France",
+   "route": "Paris -> unknown",
+   "places": {
+    "from": "Paris",
+    "to": "unknown"
+   },
+   "language": "French",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment on the archive page was seen."
+   },
+   "length": {
+    "tokens": 430,
+    "distinct": 24,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Unlocking History / Letterlocking exhibit page for DB-0797",
+    "image_quality": "good",
+    "notes": "Whole page copied; six corrections to the contributor's copy of the cipher were made on the image at the review."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "polyalphabetic"
+  ],
+  "symbol_kind": "letters",
+  "distinct_symbols": 24,
+  "word_division": "none",
+  "key_order": "alphabetical",
+  "homophones": {
+   "used": false
+  },
+  "diacritics": {
+   "used": false
+  },
+  "nulls": {
+   "present": false,
+   "count": 0
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "summary": "Vigenère cipher with the keyword MUET (French: mute) over 24 signs, a to z without j, v and w, and the sign 4. The keyword starts anew at each of the 22 pieces."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "unknown",
+   "found": "not found",
+   "used": false,
+   "where": "The exhibit asks its visitors to decipher it. No decipherment was found in one web search and in this repository."
+  },
+  "inputs": [
+   "images",
+   "cleartext context"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Mikael Hammarlind directed the work.",
+  "models": [
+   "unknown"
+  ],
+  "tools": [
+   "decode.py"
+  ]
+ },
+ "solution": [
+  {
+   "date": "2027-01-02",
+   "kind": "solver",
+   "technique": [
+    "frequency analysis"
+   ],
+   "what": "Contributor: four shifts, 12, 20, 5 and 19, starting anew at each piece of cipher.",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-02",
+   "kind": "verification",
+   "what": "Review: the whole page copied from the image; six signs corrected; the four shifts spell the keyword MUET; all 22 pieces decrypted. decode.py --check: 87 of 90 words.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {"validation": {"date": "2027-01-02", "verdict": "not applicable", "notes": "a polyalphabetic cipher (four shifts from a keyword); the test takes one value for one sign. The evidence is the French that continues the clear sentences, and that the four shifts spell a word."}, 
+  "class": "read",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "The four shifts were found from the cipher (contributor). No key or decipherment came with the page.",
+  "key_evidence": "Four shifts decrypt 430 letters into French that continues the clear sentences, and they spell a French word, muet.",
+  "contribution": [
+   "key recovered",
+   "key extended or corrected",
+   "transcription"
+  ],
+  "fraction_read": 0.9667,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "87 of 90 cipher words of the one page shown (decode.py --check).",
+  "verification": [
+   "historical consistency",
+   "key confirms"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "hammarlind",
+    "role": "solution",
+    "date": "2027-01-02",
+    "note": "The four shifts and the first decryption (AI-assisted); DOI 10.5281/zenodo.25900326, CC BY 4.0.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/6153"
+   }
+  ],
+  "key_file": "key.tsv",
+  "gaps": [
+   {
+    "item": "[l]a, n[y] and querel[l]e",
+    "blocker": "illegible",
+    "detail": "Two slips of the writer and one blotted letter; the sense is clear."
+   },
+   {
+    "item": "the rest of the letter",
+    "blocker": "needs-physical-access",
+    "detail": "The exhibit shows only the first page."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "db0797",
+    "label": "Letter of Paris, 5 November 1700, first page",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "language": "fr",
+    "state": "read",
+    "cipher_words": 90,
+    "holes": 3,
+    "read_share": 0.9667,
+    "cipher_markup": "⟦⟧",
+    "summary": "A friend urges his \"Brother\" not to hide after an affront but to seek a second duel, offers to fight the enemy himself, and plans to go with him to Poland or Muscovy.",
+    "note": "The first page only; it ends in the middle of a sentence.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #6153 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2027-01-02",
+     "note": "Coherent French from first to last piece, and it joins the clear sentences."
+    },
+    "translation": "translation.md"
+   }
+  ]
+ }
+}

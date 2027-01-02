@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Instruct Elliot: Macdonald&rsquo;s five secret words to London, 1891</title>
+<meta name="description" content="Canada&rsquo;s prime minister cables Sir Alexander Galt that Parliament is dissolved, and adds five code words. They hide an order to give, and to give freely. Slater&rsquo;s code plus 100.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- site:nav -->
+<section class="hero">
+  <div class="cipherstrip" translate="no">Intermediate &middot; Jupiter &middot; transact &middot; cook(?) &middot; linen<br>instruct &middot; Elliot &middot; to &middot; [contribute] &middot; liberally</div>
+  <p class="kicker">Macdonald &rarr; Galt, London &middot; Slater&rsquo;s Telegraphic Code plus 100 &middot; 6 February 1891 &middot; key from the ciphertext</p>
+  <h1>Instruct Elliot: Macdonald&rsquo;s five secret words to London, 1891</h1>
+  <p class="sub">Parliament is dissolved. The prime minister of Canada cables the news to London in clear, and then he wants something, in code.</p>
+  <p class="meta">Daniel Bourdeau</p>
+</section>
+<main>
+<div class="callout glance">
+<p class="gl-top"><strong>At a glance</strong><span class="gl-res">Key from the ciphertext &middot; partial (80% of cipher words sure, not the sign count)</span></p>
+<dl>
+<dt>The cable</dt><dd>Sir John A. Macdonald to Sir Alexander Galt, London, 6 February 1891. Four clear words, then five code words.</dd>
+<dt>Where</dt><dd>Library and Archives Canada, Sir John A. Macdonald fonds (MG 26 A), vol. 530, letterbook 27: a faint press copy, image e008466365.</dd>
+<dt>The code</dt><dd>Robert Slater&rsquo;s <i>Telegraphic Code</i> (London, 1888), a list of 25,000 numbered words. The sender moves every word down the list by a secret number. Here the number is 100.</dd>
+<dt>How the number was found</dt><dd>The code book was known. Mikael Hammarlind tried all 25,000 numbers on the five words.</dd>
+<dt>How much</dt><dd>4 of 5 code words (80%). We still call it deciphered in part, because the number rests on these five words alone.</dd>
+<dt>Still open</dt><dd>The fourth word is hard to read. And we know of no second cable with the same number.</dd>
+<dt>Credit</dt><dd>Mikael Hammarlind, with AI assistance (<a href="https://github.com/dbourdeau/cyphersolver/issues/6158" rel="noopener">issue #6158</a>). Prabal Gupta (<a href="https://undeciphered.ca/ciphers/w3-s3-1891-feb06-macdonald-galt-parliament-dissolved-codebook/" rel="noopener"><span data-term-ok>Undeciphered.ca</span></a>), for the first transcription and the open challenge. Matthew Brown, who found in 2021 that Macdonald used Slater&rsquo;s book.</dd>
+</dl>
+</div>
+
+<h2 id="cable"><span class="num">01</span> The cable</h2>
+<p>Anyone at the telegraph office could read how it began:</p>
+<p class="ct" translate="no" data-term-ok>No trouble. Parliament dissolved.<br>Intermediate. Jupiter. transact. cook(?). linen.<br>Macdonald</p>
+<p>The second line means nothing unless one owns the right book and knows the right number. Slater&rsquo;s book puts a number before every word. Take 100 away from the number of each code word, and look up what stands there:</p>
+<table>
+<tr><th>Code word</th><th>Number</th><th>Minus 100</th><th>Plain word</th></tr>
+<tr><td>Intermediate</td><td>12127</td><td>12027</td><td>instruct</td></tr>
+<tr><td>Jupiter</td><td>24321</td><td>24221</td><td>Elliot</td></tr>
+<tr><td>transact</td><td>22584</td><td>22484</td><td>to</td></tr>
+<tr><td>cook (doubtful)</td><td>05480</td><td>05380</td><td>[contribute]</td></tr>
+<tr><td>linen</td><td>13346</td><td>13246</td><td>liberally</td></tr>
+</table>
+<blockquote lang="en"><p>No trouble. Parliament dissolved. <b>Instruct Elliot to [contribute] liberally.</b> Macdonald.</p></blockquote>
+<p>The cable does not say what Elliot should give, or for what. Hammarlind points to Elliott Galt, the son and business partner of the man who got the cable. Slater&rsquo;s book has the name with one t only.</p>
+
+<h2 id="sure"><span class="num">02</span> How sure is it?</h2>
+<p>Five words are very few. If one tries 25,000 numbers, some wrong ones will also give something like English. Hammarlind had a computer score every result, and 100 came only fourth. So the score does not decide it. Three things speak for 100: the sentence makes sense, the name fits the family, and the number is round. In July 1890 Macdonald used <a href="macdonald1890.html">300 in a telegram to Mackenzie Bowell</a>.</p>
+<p>The fourth word is the other weak point. The ink is faint. Hammarlind&rsquo;s three AI readers saw <i>cook</i>, <i>cost</i>, and <i>cork</i> or <i>cost</i>. <i>Cook</i> gives &ldquo;contribute&rdquo;. <i>Cost</i> would give &ldquo;cordial&rdquo; and <i>cork</i> &ldquo;convert&rdquo;, which fit badly. The old transcription on <span data-term-ok>Undeciphered.ca</span>, made before anyone had the key, has <i>cook</i>. So did the AI agent that opened the page for us, and another AI check that Hammarlind sent later; both knew the candidates. It is probably right, but we count it as open.</p>
+<p>Macdonald had other secret numbers for other people. See his telegrams <a href="macdonald1890_caron.html">to Caron</a>, <a href="macdonald1891_tupper.html">to Tupper</a>, <a href="macdonald1891_vanhorne.html">to Van Horne</a> and <a href="macdonald1891_scarth.html">to Scarth</a>, which was sent the day after this one.</p>
+
+<h2 id="checked"><span class="num">03</span> What was checked</h2>
+<ul>
+<li>For the maintainers an AI agent opened the press copy and compared the five pairs of numbers with our index of Slater&rsquo;s book. No person has checked the reading for this project.</li>
+<li>Not checked: the page images of the book, the scores of the 25,000 numbers, and what Elliott Galt did.</li>
+<li>We found no earlier decipherment here or on <span data-term-ok>Undeciphered.ca</span>, where the cable stood as open. We did not look elsewhere.</li>
+<li>The copy that reached London could settle the fourth word. We do not know where it is.</li>
+</ul>
+
+<h2 id="sources">Sources</h2>
+<ul>
+<li>Library and Archives Canada, MG 26 A, vol. 530, letterbook 27, <a href="https://central.bac-lac.gc.ca/.item/?app=fonandcol&amp;op=img&amp;id=e008466365" rel="noopener">e008466365</a>.</li>
+<li>Robert Slater, <i>Telegraphic Code, to Ensure Secresy in the Transmission of Telegrams</i>, London, 1888: <a href="https://archive.org/details/telegraphiccodet00slatuoft" rel="noopener">Internet Archive</a>.</li>
+<li><span data-term-ok>Undeciphered.ca</span>, <a href="https://undeciphered.ca/ciphers/w3-s3-1891-feb06-macdonald-galt-parliament-dissolved-codebook/" rel="noopener">Macdonald to Galt, 6 February 1891</a>.</li>
+<li>Mikael Hammarlind, <a href="https://github.com/dbourdeau/cyphersolver/issues/6158" rel="noopener">issue #6158</a>, 2 January 2027; data: <a href="https://zenodo.org/records/25900925" rel="noopener">Zenodo, DOI 10.5281/zenodo.25900925</a> (CC BY 4.0). On Elliott Galt he cites the <a href="https://www.biographi.ca/en/bio/galt_elliott_torrance_15E.html" rel="noopener">Dictionary of Canadian Biography</a>.</li>
+</ul>
+<p class="muted">Transcription, key, reading and notes: <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/macdonald1891_galt"><code translate="no">targets/macdonald1891_galt</code></a>.</p>
+</main>
+<!-- site:footer -->
+</body>
+</html>

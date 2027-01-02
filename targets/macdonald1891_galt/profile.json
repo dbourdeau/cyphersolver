@@ -1,0 +1,177 @@
+{
+ "schema_version": 1,
+ "target": "macdonald1891_galt",
+ "title": "Sir John A. Macdonald to Sir Alexander Galt, London, 6 February 1891, in Slater's Telegraphic Code",
+ "documents": [
+  {
+   "id": "galt-1891-02-06",
+   "read": "read in part",
+   "date": "6 February 1891",
+   "year": 1891,
+   "country": "Canada",
+   "route": "Sir John A. Macdonald → Sir Alexander Galt, London",
+   "shelfmark": "Library and Archives Canada, Sir John A. Macdonald fonds (MG 26 A), vol. 530, letterbook 27, press copy, image e008466365",
+   "language": "English",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 5,
+    "distinct": 5,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription_galt.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://central.bac-lac.gc.ca/.item/?app=fonandcol&op=img&id=e008466365",
+    "image_quality": "poor",
+    "notes": "Whole press-copy message transcribed. See NOTES.md for the collation and doubtful words."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "code"
+  ],
+  "symbol_kind": "letters",
+  "distinct_symbols": 5,
+  "word_division": "kept",
+  "key_order": "alphabetical",
+  "homophones": {
+   "used": false
+  },
+  "diacritics": {
+   "used": false
+  },
+  "nulls": {
+   "present": false,
+   "count": 0
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "summary": "Robert Slater’s Telegraphic Code (1888). The sender adds 100 to the number of the plain word; the reader subtracts 100."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "unknown",
+   "found": "not found",
+   "used": false,
+   "where": "Undeciphered.ca lists the telegram as open and reports that a search of 25,000 Slater shifts failed. No decipherment was found here. The copy received in London was not available."
+  },
+  "inputs": [
+   "images",
+   "published key",
+   "cleartext context"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Mikael Hammarlind directed the work.",
+  "models": [
+   "unknown"
+  ],
+  "tools": [
+   "Slater 1888 page images and index",
+   "sweep of 25,000 shifts"
+  ]
+ },
+ "solution": [
+  {
+   "date": "2027-01-02",
+   "kind": "transcription",
+   "what": "Five code words read from the press copy. Three independent model readings (contributor) differ on the fourth: cook, cost, cork.",
+   "result": "partial"
+  },
+  {
+   "date": "2027-01-02",
+   "kind": "solver",
+   "technique": [
+    "exhaustive search",
+    "language-model scoring"
+   ],
+   "what": "All 25,000 shifts of Slater's book tried. Shift 100 gives the only text that fits; the contributor's language model ranks it fourth.",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-02",
+   "kind": "verification",
+   "what": "Review: press copy opened, fourth word also read as cook; the five pairs of numbers checked in the index of hill1893.",
+   "result": "worked"
+  },
+  {"date": "2027-01-02", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 4 tokens, 4 types, en-modern order 4: reading -1.982 per letter; Verdict: too short.", "result": "partial"}
+ ],
+ "outcome": {"validation": {"date": "2027-01-02", "model": "en-modern", "file": "validation.tsv", "tokens": 4, "types": 4, "tokens_per_type": 1.0, "score": -1.982, "nulls": {}, "verdict": "too short", "notes": "claimed per-occurrence score -1.982; polyphony 0.0; 1 unread tokens left out; annealer on the real text from random keys reached n/a"}, 
+  "class": "read in part",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "The code book was already known for Macdonald's telegrams (Brown, 2021). The private number for Galt was not; it was found by trying every shift on the five code words.",
+  "key_evidence": "Shift 100 gives \"Instruct Elliot to contribute liberally\". Five words only, so the evidence is the sense, and the round number. Galt's son was Elliott Galt (not checked here).",
+  "contribution": [
+   "key recovered"
+  ],
+  "fraction_read": 0.8,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "reading_galt.md: words inside ⟦⟧; the bracketed word is a hole (replay.py).",
+  "verification": ["historical consistency"],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "hammarlind",
+    "role": "solution",
+    "date": "2027-01-02",
+    "note": "Private number and reading (AI-assisted); DOI 10.5281/zenodo.25900925, CC BY 4.0.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/6158"
+   },
+   {
+    "who": "prabal",
+    "role": "transcription",
+    "note": "Undeciphered.ca published the earlier transcription, with cook, and the open challenge.",
+    "source": "https://undeciphered.ca/ciphers/w3-s3-1891-feb06-macdonald-galt-parliament-dissolved-codebook/"
+   },
+   {
+    "who": "brown",
+    "role": "identification",
+    "date": "2021",
+    "note": "Identified Slater's code book in Macdonald's telegrams.",
+    "source": "https://docs.google.com/spreadsheets/d/11pTqYziadc-C-Qvfzzqve-0Ho_ifUOAdGVIhZy5-lFo/edit#gid=0"
+   }
+  ],
+  "key_file": "key.tsv",
+  "gaps": [
+   {
+    "item": "[?contribute]",
+    "blocker": "illegible",
+    "detail": "The press copy does not settle cook against cost or cork. The copy received in London could."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "galt-1891-02-06",
+    "label": "Sir John A. Macdonald to Sir Alexander Galt, London, 6 February 1891",
+    "transcription": "transcription_galt.txt",
+    "decryption": "decryption_galt.txt",
+    "reading": "reading_galt.md",
+    "state": "read in part",
+    "language": "en",
+    "cipher_markup": "⟦⟧",
+    "cipher_words": 5,
+    "holes": 1,
+    "read_share": 0.8,
+    "summary": "Macdonald tells Galt that Parliament is dissolved and, in code, to instruct Elliot to contribute liberally. One word is doubtful.",
+    "note": "4 of 5 words, above the 75% bar, but held at read in part: the private number rests on these five words alone.",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #6158 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2027-01-02",
+     "note": "One coherent sentence; one doubtful word and a key that rests on five words."
+    }
+   }
+  ]
+ }
+}
