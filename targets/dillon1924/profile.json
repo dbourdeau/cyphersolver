@@ -1,0 +1,289 @@
+{
+ "schema_version": 1,
+ "target": "dillon1924",
+ "title": "President Obregón to Dr E. Dillon and to Consul Carrillo, London, 23 August 1924: \"Clave Dillon\"",
+ "documents": [
+  {
+   "id": "SP.F.1285",
+   "read": "read",
+   "shelfmark": "El Colegio de México, Biblioteca Daniel Cosío Villegas, Fondo Fernando Torreblanca, 2.10 Telegramas, MX CM_FCE 0009_2_2.10_0795_2_2, PDF p. 7 (clear draft p. 6)",
+   "date": "23 August 1924",
+   "year": 1924,
+   "country": "Mexico",
+   "route": "Gral. Álvaro Obregón, Chapultepec -> Dr E. Dillon, \"Savax Hotel\", London",
+   "places": {
+    "from": "Mexico City",
+    "to": "London"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "Typed clear draft, PDF p. 6."
+   },
+   "length": {
+    "tokens": 70,
+    "distinct": 18,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://repositorio.colmex.mx/concern/archival_documents/hq37vq84x",
+    "image_quality": "poor",
+    "notes": "Two copies, the second without sight of the first, the key or a reading (transcription_second.txt, doubts.tsv)."
+   }
+  },
+  {
+   "id": "SP.F.1284",
+   "read": "read",
+   "shelfmark": "El Colegio de México, Biblioteca Daniel Cosío Villegas, Fondo Fernando Torreblanca, 2.10 Telegramas, MX CM_FCE 0009_2_2.10_0795_2_2, PDF p. 12 (clear draft p. 11)",
+   "date": "23 August 1924",
+   "year": 1924,
+   "country": "Mexico",
+   "route": "Gral. Álvaro Obregón, Chapultepec -> Alejandro P. Carrillo, Mexican Consul, London",
+   "places": {
+    "from": "Mexico City",
+    "to": "London"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "Typed clear draft, PDF p. 11."
+   },
+   "length": {
+    "tokens": 165,
+    "distinct": 22,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://repositorio.colmex.mx/concern/archival_documents/hq37vq84x",
+    "image_quality": "poor",
+    "notes": "Two copies, the second without sight of the first, the key or a reading (transcription_second.txt, doubts.tsv)."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "Reciprocal alphabet of 13 pairs: A-X B-S C-G D-I E-N F-H J-T K-U L-V M-O P-W Q-Y R-Z. R (= Z) fills up the last group of a passage.",
+  "symbol_kind": "letters",
+  "distinct_symbols": 22,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "random",
+  "word_division": "none"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "found": "before attempt",
+   "used": false,
+   "where": "The sender's own clear drafts in the same file, PDF pp. 6 and 11. On 27 December 2026 another session of this project had opened the whole August 1924 file, the clear copies included (not posted). It noted which page repeats which message and where the clear drafts are, and made no key. The session that found this key, on 1-2 January 2027, had read those notes. It opened the drafts only after it had frozen the key."
+  },
+  "inputs": [
+   "images",
+   "cleartext context",
+   "known plaintext"
+  ],
+  "attack": "known plaintext",
+  "human_role": "Andrew Beling set the task and the rules. An AI agent downloaded the file in his own browser, with his leave. AI agents copied the telegrams, found the keys, tested them and wrote the folder. No person has compared the readings with the scans.",
+  "tools": [
+   "targets/dillon1924/decode.py",
+   "docs/_replay.py",
+   "docs/_validate.py"
+  ],
+  "models": [
+   "claude-opus-5-6"
+  ],
+  "first_date": "2027-01-01",
+  "last_date": "2027-01-02"
+ },
+ "solution": [
+  {
+   "date": "2026-12-27",
+   "kind": "access",
+   "what": "An AI agent downloaded the August 1924 PDF in Andrew Beling's own Chrome browser, with his permission.",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "transcription",
+   "what": "Two copies of both pages; the second copy does not know the key. Many doubtful letters (doubts.tsv).",
+   "result": "partial"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "crib",
+   "what": "13 reciprocal pairs from p. 12, with the clear words of p. 14.",
+   "result": "worked",
+   "technique": [
+    "manual reconstruction"
+   ]
+  },
+  {
+   "date": "2027-01-02",
+   "kind": "verification",
+   "what": "The frozen key reads p. 7; then the drafts on pp. 6 and 11 were opened: same text.",
+   "result": "worked",
+   "technique": [
+    "key matching",
+    "plaintext matching"
+   ]
+  },
+  {
+   "date": "2027-01-02",
+   "kind": "reading",
+   "what": "decode.py --check: 41 of 46 cipher words straight from the key, 46 of 46 with the clear text of the time.",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-02",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Statistical validation (docs/_validate.py): 235 tokens, 22 types, es-modern order 4: reading -2.211 per letter; random keys -7.364 (z 6.8); key annealed onto shuffled ciphertext best -4.046 (mean -4.171, z 19.9); annealer on the real text -2.84. Verdict: pass.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "already solved",
+  "key": "recovered",
+  "first_break": false,
+  "method": "key recovered based on adjacent plaintext",
+  "method_basis": "Worked out by hand from the letters of SP.F.1284, with the words in clear of the same message sent again in another cipher three days later (carrillo1924). This session froze the key before it opened the clear drafts.",
+  "key_file": "key.tsv",
+  "key_evidence": "Nine of the 13 pairs are seen both ways, four one way only (H, P, T and U do not occur in the cipher). 41 of 46 words use only values also seen in another word. The key made from SP.F.1284 reads SP.F.1285, and both drafts agree.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 1.0,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "decode.py --check: 46 of 46 cipher words, 41 of them straight from the key and 5 with a slip that the clear text of the time shows. With only the shapes the first copy preferred: 33 of 46. Key words that hold no doubtful shape: 10.",
+  "verification": [
+   "independent clear copy",
+   "key confirms",
+   "statistical test"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "ajbeling",
+    "role": "new cipher with solution",
+    "date": "2027-01-02",
+    "note": "Andrew Beling, with AI agents: found the file, two copies, key, tests, reading, translation."
+   },
+   {
+    "who": "contemporary",
+    "role": "prior solution",
+    "date": "1924",
+    "note": "The sender's own clear drafts in the same file, PDF pp. 6 and 11."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "The letters that differ from the key",
+    "blocker": "needs-physical-access",
+    "detail": "They are typed so on the only known copy. The sending form, or the sender's own copy, would show whose slip each one is. Neither was found in the files seen."
+   },
+   {
+    "item": "The doubtful letters of the two carbon copies, from the image alone",
+    "blocker": "illegible",
+    "detail": "The typing is very faint. A better scan of PDF pp. 7 and 12, or the cables delivered in London, would settle them."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "SP.F.1285",
+    "label": "SP.F.1285, 23 August 1924",
+    "state": "read",
+    "language": "es",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "contemporary": "contemporary.txt",
+    "summary": "Obregón tells Dillon that he is passing his cable on to Calles, so that Calles may know his good disposition.",
+    "cipher_words": 13,
+    "holes": 0,
+    "read_share": 1.0,
+    "clear_markup": "{}",
+    "note": "Known in clear at the time. 11 of 13 words straight from the key, 2 more with a slip that the clear text of the time shows."
+   },
+   {
+    "doc": "SP.F.1284",
+    "label": "SP.F.1284, 23 August 1924",
+    "state": "read",
+    "language": "es",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "contemporary": "contemporary.txt",
+    "summary": "Obregón rebukes the consul in London for not finding Dillon and orders him to send the papers to the Savax Hotel.",
+    "cipher_words": 33,
+    "holes": 0,
+    "read_share": 1.0,
+    "clear_markup": "{}",
+    "note": "Known in clear at the time. 30 of 33 words straight from the key, 3 more with a slip that the clear text of the time shows."
+   }
+  ],
+  "notes": "No first reading is claimed. No image in the repository; the scan is linked.",
+  "validation": {
+   "date": "2027-01-02",
+   "model": "es-modern",
+   "file": "validation.tsv",
+   "tokens": 235,
+   "types": 22,
+   "tokens_per_type": 10.68,
+   "score": -2.211,
+   "nulls": {
+    "random keys": {
+     "n": 200,
+     "mean": -7.364,
+     "sd": 0.758,
+     "max": -5.336,
+     "z": 6.8,
+     "p": 0.005
+    },
+    "shuffled refit": {
+     "n": 6,
+     "mean": -4.171,
+     "sd": 0.098,
+     "max": -4.046,
+     "z": 19.9,
+     "p": 0.1429
+    }
+   },
+   "power": -2.84,
+   "verdict": "pass",
+   "notes": "claimed per-occurrence score -2.095; polyphony 0.03; 0 unread tokens left out; annealer on the real text from random keys reached -2.84"
+  }
+ }
+}

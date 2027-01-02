@@ -1,0 +1,5 @@
+# English translation. { } = in clear on the page; [ ] = added for the sense
+
+## 23 Aug 1924
+
+I have just received from Doctor Dillon {the following message: "I thank you infinitely for your two cablegrams. I have just} visited French and Spanish statesmen. {I am returning to London} to put myself at the orders of Calles, if he {will allow me. I telegraphed him} in care of the Mexican Consulate {in London on the fifteenth of August, informing him} that I would arrive on the seventeenth at the Savax Hotel. {I will introduce him} with pleasure to McDonald, who will by then be {in Scotland, and to} other European statesmen. {The Mexican Consul received data from the Ministry of Foreign Affairs} for me, but did not hand them to me, {saying} that he did not know my whereabouts. {If the said data} are those promised, meant for McDonald, {I beg you kindly} to send them to me in London, to my bank, {as always." And I have answered what I copy below: "I am already passing it on to} General Calles, so that he may know your good {disposition."}

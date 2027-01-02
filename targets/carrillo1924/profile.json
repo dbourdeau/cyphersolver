@@ -1,0 +1,236 @@
+{
+ "schema_version": 1,
+ "target": "carrillo1924",
+ "title": "President Obregón to Consul A. P. Carrillo, London, 26 August 1924: five alphabets in turn (code word Veintiuno)",
+ "documents": [
+  {
+   "id": "26 Aug 1924",
+   "read": "read",
+   "shelfmark": "El Colegio de México, Biblioteca Daniel Cosío Villegas, Fondo Fernando Torreblanca, 2.10 Telegramas, MX CM_FCE 0009_2_2.10_0795_2_2, PDF p. 14",
+   "date": "26 August 1924",
+   "year": 1924,
+   "country": "Mexico",
+   "route": "Gral. Álvaro Obregón, Palacio Nacional -> Alejandro P. Carrillo, Mexican Consul, London",
+   "places": {
+    "from": "Mexico City",
+    "to": "London"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "The message is SP.F.1284 of 23 August again; its clear draft is PDF p. 11."
+   },
+   "length": {
+    "tokens": 85,
+    "distinct": 24,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://repositorio.colmex.mx/concern/archival_documents/hq37vq84x",
+    "image_quality": "good",
+    "notes": "Two copies, the second without sight of the first, the key or a reading (transcription_second.txt, doubts.tsv)."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "polyalphabetic"
+  ],
+  "summary": "Five mixed alphabets used in turn, one for each letter, starting again after each passage in clear. The code word Veintiuno at the end names the key. None of the five is among the twelve alphabets of ferreira1924.",
+  "symbol_kind": "letters",
+  "distinct_symbols": 24,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "random",
+  "word_division": "none"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "found": "before attempt",
+   "used": false,
+   "where": "The clear draft of the same message, PDF p. 11 (SP.F.1284). On 27 December 2026 another session of this project had opened the whole August 1924 file, the clear copies included (not posted). It noted that p. 14 repeats the message of p. 12 in another cipher, and made no key. The session that found this key, on 1-2 January 2027, had read those notes. It opened the clear draft only after the first comparison."
+  },
+  "inputs": [
+   "images",
+   "cleartext context",
+   "known plaintext"
+  ],
+  "attack": "known plaintext",
+  "human_role": "Andrew Beling set the task and the rules. An AI agent downloaded the file in his own browser, with his leave. AI agents copied the telegrams, found the keys, tested them and wrote the folder. No person has compared the readings with the scans.",
+  "tools": [
+   "targets/carrillo1924/decode.py",
+   "docs/_replay.py",
+   "docs/_validate.py",
+   "targets/carrillo1924/control.py"
+  ],
+  "models": [
+   "claude-opus-5-6"
+  ],
+  "first_date": "2027-01-01",
+  "last_date": "2027-01-02"
+ },
+ "solution": [
+  {
+   "date": "2026-12-27",
+   "kind": "access",
+   "what": "An AI agent downloaded the August 1924 PDF in Andrew Beling's own Chrome browser, with his permission.",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "transcription",
+   "what": "Two copies of the 85 letters: same preferred letters; M, N and H often doubtful.",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "crib",
+   "what": "Six passages set against our reading of SP.F.1284: five alphabets; 78 of 83 letters agree, with EN of 14.07 taken for a clear word.",
+   "result": "worked",
+   "technique": [
+    "plaintext matching"
+   ]
+  },
+  {
+   "date": "2027-01-02",
+   "kind": "verification",
+   "what": "The clear draft of 23 August (PDF p. 11) was opened afterwards: EN is cipher too, the passages are 23, 12, 10, 20, 10 and 10 letters long in both, and 84 of 85 letters agree.",
+   "result": "worked",
+   "technique": [
+    "plaintext matching"
+   ]
+  },
+  {
+   "date": "2027-01-02",
+   "kind": "reading",
+   "what": "decode.py --check: 18 of 19 cipher words straight from the key, 19 of 19 with the clear text of the time.",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-02",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Statistical validation (docs/_validate.py): 85 tokens, 56 types, es-modern order 4: reading -2.495 per letter; random keys -5.426 (z 7.5); key annealed onto shuffled ciphertext best -2.074 (mean -2.144, z -4.9); annealer on the real text -1.996. Verdict: underdetermined.",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "class": "already solved",
+  "key": "recovered",
+  "first_break": false,
+  "method": "key recovered based on adjacent plaintext",
+  "method_basis": "The six cipher passages have the same lengths as the matching stretches of SP.F.1284 in our own reading (dillon1924). Set against it, the letters fall into five alphabets.",
+  "key_file": "key.tsv",
+  "key_evidence": "84 of 85 letters fit five alphabets: of 29 letters that come back, 28 keep their value. With any other number of alphabets from 1 to 9 at least 7 do not; with the text shuffled, 1,000 times, at least 22 (control.py). Only 4 of 19 words use values that are all seen in another word: the text is short.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 1.0,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "decode.py --check: 19 of 19 cipher words, 18 of them straight from the key and 1 with a slip that the clear text of the time shows. With only the shapes the first copy preferred: 18 of 19. Key words that hold no doubtful shape: 8.",
+  "verification": [
+   "independent clear copy",
+   "key confirms"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "ajbeling",
+    "role": "new cipher with solution",
+    "date": "2027-01-02",
+    "note": "Andrew Beling, with AI agents: found the file, two copies, key, tests, reading, translation."
+   },
+   {
+    "who": "contemporary",
+    "role": "prior solution",
+    "date": "1924",
+    "note": "The clear draft of the same message, PDF p. 11 (SP.F.1284)."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "The letters that differ from the key",
+    "blocker": "needs-physical-access",
+    "detail": "They are typed so on the only known copy. The sending form, or the sender's own copy, would show whose slip each one is. Neither was found in the files seen."
+   },
+   {
+    "item": "The letters of the five alphabets that this telegram does not use",
+    "blocker": "too-short",
+    "detail": "85 letters use about half of each alphabet. Another telegram with the code word Veintiuno would fill them in."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "26 Aug 1924",
+    "label": "26 Aug 1924, 26 August 1924",
+    "state": "read",
+    "language": "es",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "contemporary": "contemporary.txt",
+    "summary": "The rebuke of 23 August again, in the consulate's own cipher, after Carrillo had answered that he had no key for the first.",
+    "cipher_words": 19,
+    "holes": 0,
+    "read_share": 1.0,
+    "clear_markup": "{}",
+    "note": "Known in clear at the time. 18 of 19 words straight from the key, 1 more with a slip that the clear text of the time shows."
+   }
+  ],
+  "notes": "No first reading is claimed. No image in the repository; the scan is linked.",
+  "validation": {
+   "date": "2027-01-02",
+   "model": "es-modern",
+   "file": "validation.tsv",
+   "tokens": 85,
+   "types": 56,
+   "tokens_per_type": 1.52,
+   "score": -2.495,
+   "nulls": {
+    "random keys": {
+     "n": 200,
+     "mean": -5.426,
+     "sd": 0.39,
+     "max": -4.518,
+     "z": 7.5,
+     "p": 0.005
+    },
+    "shuffled refit": {
+     "n": 6,
+     "mean": -2.144,
+     "sd": 0.072,
+     "max": -2.074,
+     "z": -4.9,
+     "p": 1.0
+    }
+   },
+   "power": -1.996,
+   "verdict": "underdetermined",
+   "notes": "claimed per-occurrence score -2.385; polyphony 0.012; 0 unread tokens left out; annealer on the real text from random keys reached -1.996"
+  }
+ }
+}

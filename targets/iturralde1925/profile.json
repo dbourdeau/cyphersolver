@@ -1,0 +1,236 @@
+{
+ "schema_version": 1,
+ "target": "iturralde1925",
+ "title": "José María Iturralde, Governor of Yucatán, to President Calles, Mérida, 2 November 1925: \"Clave Disco Presidencial con Gobierno\"",
+ "documents": [
+  {
+   "id": "2 Nov 1925",
+   "read": "read",
+   "shelfmark": "El Colegio de México, Biblioteca Daniel Cosío Villegas, Fondo Fernando Torreblanca, 2.10 Telegramas, MX CM_FCE 0009_2_2.10_0810, PDF pp. 2-4",
+   "date": "2 November (1925: the file holds November 1925)",
+   "year": 1925,
+   "country": "Mexico",
+   "route": "J. Iturralde, Governor of Yucatán, Mérida -> Gral. P. E. Calles, President of the Republic",
+   "places": {
+    "from": "Mérida",
+    "to": "Mexico City"
+   },
+   "language": "Spanish",
+   "pages": 3,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "interlinear"
+    ],
+    "source": "Pencil letters written above every number on the form, hand unknown."
+   },
+   "length": {
+    "tokens": 427,
+    "distinct": 67,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://repositorio.colmex.mx/concern/archival_documents/pk02cc84b",
+    "image_quality": "good",
+    "notes": "Two copies, the second without sight of the first, the key or a reading (transcription_second.txt, doubts.tsv)."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic"
+  ],
+  "summary": "Number disk: 01-26, 27-52, 53-78 and 79-00 each carry the alphabet A-Z, shifted so that 01 = D, 27 = E, 53 = D, 79 = H. Four numbers for each letter. Clear words stand between the cipher passages.",
+  "symbol_kind": "digits",
+  "distinct_symbols": 67,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "partly alphabetical",
+  "word_division": "none",
+  "digit_groups": {
+   "width": "2",
+   "separation": "mixed"
+  }
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "found": "before attempt",
+   "used": false,
+   "where": "Written in pencil between the lines of the received form. A session of ours that sorted the file on 26 December 2026 saw that the numbers have pencil letters over them and noted the heading, sender and date. It made no key and noted no text. The session that solved the telegram had those notes, and the pencil stayed covered until the key was frozen."
+  },
+  "inputs": [
+   "images",
+   "cleartext context"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Andrew Beling set the task and the rules and obtained the file. AI agents copied the telegrams, found the keys, tested them and wrote the folder. No person has compared the readings with the scans.",
+  "tools": [
+   "targets/iturralde1925/decode.py",
+   "docs/_replay.py",
+   "docs/_validate.py",
+   "targets/iturralde1925/solve.py"
+  ],
+  "models": [
+   "claude-opus-5-6"
+  ],
+  "first_date": "2027-01-01",
+  "last_date": "2027-01-02"
+ },
+ "solution": [
+  {
+   "date": "2026-12-26",
+   "kind": "access",
+   "what": "Andrew Beling opened the record himself and saved the PDF by hand.",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "transcription",
+   "what": "Two copies of the 427 numbers; the second from images with the pencil decipherment covered. No difference in the preferred figures; 19 doubtful places.",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "solver",
+   "what": "solve.py: all 26^4 settings of a four-band disk. Best -2.240 (shifts 3, 4, 3, 7); best of 20 shuffles -3.903.",
+   "result": "worked",
+   "technique": [
+    "exhaustive search",
+    "language-model scoring"
+   ]
+  },
+  {
+   "date": "2027-01-02",
+   "kind": "verification",
+   "what": "Key frozen, then the pencil decipherment opened: same letters, except that the pencil mends atropellos.",
+   "result": "worked",
+   "technique": [
+    "plaintext matching"
+   ]
+  },
+  {
+   "date": "2027-01-02",
+   "kind": "reading",
+   "what": "decode.py --check: 71 of 76 cipher words straight from the key, 72 of 76 with the clear text of the time.",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-02",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Statistical validation (docs/_validate.py): 427 tokens, 67 types, es-modern order 4: reading -2.129 per letter; random keys -6.644 (z 12.3); key annealed onto shuffled ciphertext best -3.343 (mean -3.455, z 15.4); annealer on the real text -2.694. Verdict: pass.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "already solved",
+  "key": "recovered",
+  "first_break": false,
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "All four shifts were found from the numbers alone (solve.py), with the pencil letters covered, and the key was frozen before the pencil was read. That the system is a disk with four bands of 26 was tried first because the heading calls it a disk and this repository has solved others of that kind.",
+  "key_file": "key.tsv",
+  "key_evidence": "The best of all 456,976 settings scores -2.240; the next with other first bands is far lower and the best of 20 shuffles of the same numbers is -3.903. The pencil letters agree with the key.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 0.947,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "decode.py --check: 72 of 76 cipher words, 71 of them straight from the key and 1 with a slip that the clear text of the time shows. With only the shapes the first copy preferred: 71 of 76. Key words that hold no doubtful shape: 53.",
+  "verification": [
+   "contemporary decipherment",
+   "key confirms",
+   "statistical test"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "ajbeling",
+    "role": "new cipher with solution",
+    "date": "2027-01-02",
+    "note": "Andrew Beling, with AI agents: found the file, two copies, key, tests, reading, translation."
+   },
+   {
+    "who": "contemporary",
+    "role": "prior solution",
+    "date": "1925",
+    "note": "Written in pencil between the lines of the received form."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "con, Miguel, Centro, elecciones: one letter each differs from the key",
+    "blocker": "needs-physical-access",
+    "detail": "The figures are plain on the received form and the pencil decipherment keeps the wrong letters. The form handed in at Mérida would settle them."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "2 Nov 1925",
+    "label": "2 Nov 1925, 2 November (1925: the file holds November 1925)",
+    "state": "read",
+    "language": "es",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "contemporary": "contemporary.txt",
+    "summary": "Iturralde reports that Ancona Albertos and Miguel Cantón hold the Centro Cantonista with armed men, that General Ortega sides with them, and asks Calles for orders that avoid friction with the military command.",
+    "cipher_words": 76,
+    "holes": 4,
+    "read_share": 0.947,
+    "clear_markup": "{}",
+    "note": "Known in clear at the time. 71 of 76 words straight from the key, 1 more with a slip that the clear text of the time shows."
+   }
+  ],
+  "notes": "No first reading is claimed. No image in the repository; the scan is linked.",
+  "validation": {
+   "date": "2027-01-02",
+   "model": "es-modern",
+   "file": "validation.tsv",
+   "tokens": 427,
+   "types": 67,
+   "tokens_per_type": 6.37,
+   "score": -2.129,
+   "nulls": {
+    "random keys": {
+     "n": 200,
+     "mean": -6.644,
+     "sd": 0.368,
+     "max": -5.707,
+     "z": 12.3,
+     "p": 0.005
+    },
+    "shuffled refit": {
+     "n": 6,
+     "mean": -3.455,
+     "sd": 0.086,
+     "max": -3.343,
+     "z": 15.4,
+     "p": 0.1429
+    }
+   },
+   "power": -2.694,
+   "verdict": "pass",
+   "notes": "claimed per-occurrence score -2.077; polyphony 0.012; 0 unread tokens left out; annealer on the real text from random keys reached -2.694"
+  }
+ }
+}
