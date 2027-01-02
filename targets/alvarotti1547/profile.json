@@ -1,0 +1,279 @@
+{
+ "schema_version": 1,
+ "target": "alvarotti1547",
+ "title": "Summary of letters of Giulio Alvarotti on a marriage for Mary Tudor, in figure cipher, twice, February 1547 (ASF, Mediceo del Principato 413, cc. 626-627)",
+ "documents": [
+  {
+   "id": "413-626",
+   "read": "read",
+   "shelfmark": "ASF, Mediceo del Principato 413, c. 626r-v",
+   "year": 1547,
+   "date": "February 1547 (letters of 9, 10 and 11 February)",
+   "country": "Florence (Duchy of Florence)",
+   "route": "summary of letters of Giulio Alvarotti, Ferrarese ambassador in France, to the Duke of Ferrara; sent in cipher to Florence, sender not named",
+   "language": "Italian",
+   "pages": 2,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "The same text in clear on c. 628r-v (clear_628.txt); not word for word."
+   },
+   "length": {
+    "tokens": 3881,
+    "distinct": 10,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription_626.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://archiviodistatofirenze.cultura.gov.it/archividigitali/riproduzione/?id=560562&ua=1005",
+    "image_quality": "good",
+    "notes": "Blind copy of 2 January 2027; line ends of c. 626v run into the fold."
+   }
+  },
+  {
+   "id": "413-627",
+   "read": "read",
+   "shelfmark": "ASF, Mediceo del Principato 413, c. 627r-v",
+   "year": 1547,
+   "date": "February 1547 (letters of 9, 10 and 11 February)",
+   "country": "Florence (Duchy of Florence)",
+   "route": "summary of letters of Giulio Alvarotti, Ferrarese ambassador in France, to the Duke of Ferrara; sent in cipher to Florence, sender not named",
+   "language": "Italian",
+   "pages": 2,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "The same text in clear on c. 628r-v (clear_628.txt); not word for word."
+   },
+   "length": {
+    "tokens": 3804,
+    "distinct": 10,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription_627.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://archiviodistatofirenze.cultura.gov.it/archividigitali/riproduzione/?id=560564&ua=1005",
+    "image_quality": "fair",
+    "notes": "Two blind copies settled by a third reader, 28 November 2026; 304 places checked again blind on 25 December 2026. Slightly out of focus, some smeared lines."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic",
+   "nomenclator"
+  ],
+  "summary": "0, 8 and 9 stand for i, e, o; the figures 1-7 open two-figure signs for the other letters, some with two signs; word signs include the row 81-93; signs with a dot between two figures are persons and places.",
+  "symbol_kind": "digits and symbols",
+  "digit_groups": {
+   "width": "1-2",
+   "separation": "contiguous"
+  },
+  "distinct_symbols": 62,
+  "diacritics": {
+   "used": true,
+   "note": "a dot or tick between two figures marks a sign for a person or place"
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "entries": 36,
+   "kinds": [
+    "common words",
+    "titles",
+    "names",
+    "places"
+   ],
+   "unread_groups": 7
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "partly alphabetical",
+  "word_division": "none",
+  "doubled_letters": "written once",
+  "notes": "distinct_symbols = signs in key.tsv. 17 is both m and f. An 8 or 9 is a letter or opens a word sign; the sense decides."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "where": "The same text in clear on c. 628r-v beside the cipher, unsigned. No edition or study found.",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "cleartext context"
+  ],
+  "attack": "known plaintext",
+  "human_role": "Andrew Beling set the task and the evidence rules. AI agents copied the leaves, found the key, read and checked. No person has compared the readings with the scans.",
+  "tools": [
+   "align.py, decode.py, sign_test.py (this folder)",
+   "annealing solver for homophonic keys with a 4-gram Italian model",
+   "docs/_replay.py"
+  ],
+  "models": [
+   "AI agents (transcriptions, key, reading and checks)"
+  ],
+  "first_date": "2026-11-28",
+  "last_date": "2027-01-02"
+ },
+ "solution": [
+  {
+   "date": "2026-11-28",
+   "kind": "transcription",
+   "what": "Two blind copies of each leaf, settled by a third reader.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "hypothesis",
+   "what": "Homophonic key searched from copy 1 alone over every way to cut the figures; frozen as key_cipher_only.json.",
+   "result": "partial",
+   "technique": [
+    "simulated annealing",
+    "language-model scoring"
+   ]
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "hypothesis",
+   "what": "Word signs and persons from the clear page c. 628.",
+   "result": "partial",
+   "technique": [
+    "plaintext matching",
+    "contextual inference"
+   ]
+  },
+  {
+   "date": "2027-01-02",
+   "kind": "hypothesis",
+   "what": "8 and 9 followed by a figure are word signs (81-93), and the dot belongs between two figures.",
+   "result": "worked",
+   "technique": [
+    "key-structure hypothesis"
+   ]
+  },
+  {
+   "date": "2027-01-02",
+   "kind": "transcription",
+   "what": "Fresh blind copy of c. 626 by a reader who had seen neither key nor reading; it is the one counted.",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-02",
+   "kind": "control",
+   "what": "sign_test.py: 16 word signs learned on c. 626r alone give 162 of 196 words on c. 626v and 145 on the same words of c. 627; without them 93 and 84; at best 115 and 104 in 100 shuffles of the values.",
+   "result": "worked",
+   "technique": [
+    "statistical test"
+   ]
+  }
+ ],
+ "outcome": {
+  "class": "already solved",
+  "key": "recovered",
+  "method": "key recovered based on adjacent plaintext",
+  "method_basis": "The cut of the figures and the letters were found from the ciphertext alone (56.3% of the words of copy 1); the word signs and the signs for persons come from the clear page beside the cipher.",
+  "key_evidence": "Two separate encipherments of one text both come out; word signs learned on one leaf hold on the next.",
+  "key_file": [
+   "key.tsv"
+  ],
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 0.9026,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "c. 626: 593 of 657 words exact (decode.py --check), 559 (85.1%) without a doubtful figure; c. 627: 511 (77.8%) and 495 (75.3%).",
+  "verification": [
+   "key confirms",
+   "contemporary decipherment",
+   "matched control"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "ajbeling",
+    "role": "solution",
+    "date": "2026-12-25",
+    "note": "Andrew Beling, with AI agents: transcription, key, reading and checks."
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "date": "1547",
+    "note": "The writer of the clear page, c. 628r-v."
+   },
+   {
+    "who": "bourdeau",
+    "role": "new cipher",
+    "date": "2026-11-06",
+    "note": "Lead 2325 (Florence sweep), whose range 413 cc. 624-627 includes these leaves.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/969"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "signs without a value: 30, 40, 1^4, 5^4, 39, 57, 67, the heading and the close",
+    "blocker": "no-key-material",
+    "detail": "The key sheet from the cipher office in Florence, or a second letter in this key, would settle them."
+   },
+   {
+    "item": "words at the fold of c. 626v and in the smeared lines of c. 627r",
+    "blocker": "needs-physical-access",
+    "detail": "A sharper image or the leaf itself."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "413-626",
+    "label": "c. 626r-v, copy 1",
+    "transcription": "transcription_626.txt",
+    "decryption": "decryption_626.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "it",
+    "state": "read",
+    "read_share": 0.9026,
+    "cipher_words": 657,
+    "holes": 64,
+    "floor_used": false,
+    "summary": "Ferrara's ambassador in France reports that Francesco Bernardo, come from England, offers the hand of Princess Mary for the Duke's son on behalf of the commissioners who rule for Edward VI, and asks for secrecy.",
+    "note": "593 of 657 words exact; 559 (85.1%) without a doubtful figure. Clear slips of the encipherer are marked and not counted."
+   },
+   {
+    "doc": "413-627",
+    "label": "c. 627r-v, copy 2",
+    "transcription": "transcription_627.txt",
+    "decryption": "decryption_627.txt",
+    "reading": "reading_627.md",
+    "translation": "translation.md",
+    "language": "it",
+    "state": "read",
+    "read_share": 0.7778,
+    "cipher_words": 657,
+    "holes": 146,
+    "floor_used": false,
+    "summary": "Ferrara's ambassador in France reports that Francesco Bernardo, come from England, offers the hand of Princess Mary for the Duke's son on behalf of the commissioners who rule for Edward VI, and asks for secrecy.",
+    "note": "511 of 657 words exact (77.8%); 495 (75.3%) without a doubtful figure."
+   }
+  ],
+  "validation": {
+   "date": "2027-01-02",
+   "verdict": "not applicable",
+   "notes": "17 stands for m and f and eight word signs change their ending; sign_test.py is the test used instead."
+  }
+ }
+}
