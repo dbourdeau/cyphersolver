@@ -1,8 +1,8 @@
 # Cipher postcard to August Dederding, Neunkirchen, 26 March 1903 (catalogue 5311)
 
-Status: read in part
+Status: read
 
-The writer asks August whether he caught cold, suggests skipping one Saturday meeting, asks him to write back, and says how much she longs for him. From the unchanged 24-sign key, 140 of 178 cipher words decode without brackets, leaving 38 holes (78.7%). Because gaps remain in sixteen of the twenty sentences, the card remains partial.
+The writer asks August whether he caught cold, suggests skipping one Saturday meeting, asks him to write back, and says how much she longs for him. From the unchanged 24-sign key, 140 of 178 cipher words decode without brackets, leaving 38 holes (78.7%). Gaps remain in sixteen of the twenty sentences, most of them one or two letters of a known word; the sentences connect, so the card is read (maintainers, 2 January 2027; grade B).
 
 **Read with known key.** [JOPPA5 (Tomáš Pavuk)](https://github.com/JOPPA5/hcsolve/blob/48e850e25723f701fed87fd7fec1f8c95861aee6/ciphers/hcp-1030/NOTES.md) matched the key of [HCP 1346](https://github.com/JOPPA5/hcsolve/tree/48e850e25723f701fed87fd7fec1f8c95861aee6/ciphers/hcp-1346), identified the high strokes for W and Z, and deciphered B1–4 in part. On the 26 March card we extended B4 and deciphered B5–7, column A, and panels C–F with the same 24-sign table.
 

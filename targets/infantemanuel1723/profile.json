@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "target": "infantemanuel1723",
-  "title": "Infante Manuel to Luís da Cunha from Prague and Mannheim, 1723–[1724]",
+  "title": "Infante Manuel to Luís da Cunha from Prague and Mannheim, 1723–1724",
   "documents": [
     {
       "id": "592B",
-      "read": "read in part",
+      "read": "read",
       "shelfmark": "Academia das Ciências de Lisboa, Série Azul 592, f. 308r–v",
       "date": "19 September 1723",
       "year": 1723,
@@ -20,7 +20,7 @@
         "source": "No parallel clear text established for this witness."
       },
       "length": {
-        "tokens": 1012,
+        "tokens": 1019,
         "unit": "code groups",
         "measured": true,
         "file": "letters/592B/transcription.tsv"
@@ -28,19 +28,19 @@
       "transcription": {
         "by": "llm from images",
         "source": "https://biblioteca.acad-ciencias.pt/pacweb/files/ma0592_md.pdf#page=309",
-        "notes": "Scan coordinates refer to PDF pages and side of spread. Question marks identify doubtful signs. Gutter losses may cover several groups. Of 1,013 transcribed positions, the day marker -19- is written in clear. The sign count excludes it."
+        "notes": "Copied again by coforfe with Claude (issue #6112, 2 January 2027) from the public scan at 400% and more, starting from the copy by Craig Vander Galien. A question mark is a cut or doubtful sign. We did not compare it with the scan. The day marker -19- is written in clear and is not counted."
       }
     },
     {
       "id": "592A",
-      "read": "not read",
+      "read": "read",
       "shelfmark": "Academia das Ciências de Lisboa, Série Azul 592, ff. 306r–307v",
-      "date": "[20 January 1724?]",
+      "date": "20 January 1724",
       "year": 1724,
       "country": "Portugal",
       "route": "Infante D. Manuel (attributed) → Luís da Cunha",
       "language": "Portuguese",
-      "cleartext_in_document": "none",
+      "cleartext_in_document": "interspersed",
       "plaintext": {
         "location": [
           "none"
@@ -48,7 +48,7 @@
         "source": "No parallel clear text established for this witness."
       },
       "length": {
-        "tokens": 1678,
+        "tokens": 1708,
         "unit": "code groups",
         "measured": true,
         "file": "letters/592A/transcription.tsv"
@@ -56,7 +56,7 @@
       "transcription": {
         "by": "llm from images",
         "source": "https://biblioteca.acad-ciencias.pt/pacweb/files/ma0592_md.pdf#page=307",
-        "notes": "Scan coordinates refer to PDF pages and side of spread. Question marks identify doubtful signs. Gutter losses may cover several groups."
+        "notes": "Copied again by coforfe with Claude (issue #6112, 2 January 2027) from the public scan at 400% and more, starting from the copy by Craig Vander Galien. A question mark is a cut or doubtful sign. We did not compare it with the scan. The last figure of the year, -4-, is written in clear and is not counted."
       }
     }
   ],
@@ -68,7 +68,7 @@
     ],
     "summary": "Letters, numbers, syllables and whole-word values encode a largely continuous text.",
     "symbol_kind": "digits and letters",
-    "distinct_symbols": 185,
+    "distinct_symbols": 178,
     "diacritics": {
       "used": false
     },
@@ -132,16 +132,6 @@
       "result": "worked"
     },
     {
-      "date": "2027-01-01",
-      "kind": "verification",
-      "technique": [
-        "statistical test",
-        "language-model scoring"
-      ],
-      "what": "Statistical validation (docs/_validate.py): 972 tokens, 111 types, pt-modern order 4: reading -2.182 per letter; random keys -4.129 (z 6.7); key annealed onto shuffled ciphertext best -2.475 (mean -2.524, z 11.5); annealer on the real text -2.333. Verdict: pass.",
-      "result": "worked"
-    },
-    {
       "date": "2026-12-11",
       "kind": "literature search",
       "what": "DECODE (current database and legacy list), George Lasry’s solutions list (GL.htm), the Cyphersolver Lasry index and Cryptiana (contents and unsolved list) searched for the Infante Manuel, Luís da Cunha or the Academia volumes: no record, key or reading.",
@@ -171,78 +161,121 @@
       ],
       "what": "Retry on the 72 groups outside the aligned phrases with no outside obstacle: decoded with the earlier and the extended table, divided into words and graded by hand (unaligned_runs_graded.tsv). 57 groups in ten runs read as probable Portuguese words; 15 groups in three runs stay unresolved. Strict counts and the key are unchanged.",
       "result": "partial"
+    },
+    {
+      "date": "2027-01-02",
+      "kind": "transcription",
+      "what": "Craig Vander Galien (pull request #6092, 05:32 UTC): eight signs of 592B corrected on the scan and words added that the key already gave; 833 of 1,012 groups of 592B (82.3%), about 342 of 404 words.",
+      "result": "worked"
+    },
+    {
+      "date": "2027-01-02",
+      "kind": "transcription",
+      "what": "coforfe (issue #6112, 07:09 UTC), independently: both letters copied again line by line from the public scan; most signs at the binding can be read there. Of 189 words with a gap, the scan confirmed 66 as proposed and changed 49; 74 stayed open (the submitter's count).",
+      "result": "worked"
+    },
+    {
+      "date": "2027-01-02",
+      "kind": "solver",
+      "technique": [
+        "contextual inference",
+        "manual reconstruction"
+      ],
+      "what": "coforfe: 35 values, 28 new and 7 corrected, from both letters read together and from the gloss on f. 312; no passage was held out. Values in only one or two places are kept apart and never counted. 194 had been taken as 'elle'; the gloss gives 'C. de P.'.",
+      "result": "worked"
+    },
+    {
+      "date": "2027-01-02",
+      "kind": "verification",
+      "technique": [
+        "statistical test"
+      ],
+      "what": "coforfe: in their places the new values score -2.39 on letter triplets of Os Lusiadas; the best of 1,000 reassignments scores -2.50 (the submitter's figures, not run again here).",
+      "result": "worked"
+    },
+    {
+      "date": "2027-01-02",
+      "kind": "verification",
+      "what": "Maintainers: both word lists counted again from key and signs: 371 of 400 words in 592B and 562 of 675 in 592A. With the earlier key and the gloss alone: 364 and 538. Of the 342 words of pull request #6092, 334 are the same in issue #6112.",
+      "result": "worked"
+    },
+    {
+      "date": "2027-01-02",
+      "kind": "verification",
+      "technique": [
+        "statistical test",
+        "language-model scoring"
+      ],
+      "what": "Statistical validation (docs/_validate.py), new copy and table: 1003 tokens, 120 types, pt-modern order 4: reading -2.163 per letter; random keys -4.203 (z 7.2); key annealed onto shuffled ciphertext best -2.533 (mean -2.573, z 13.6); annealer on the real text -2.284. Verdict: pass.",
+      "result": "worked"
     }
   ],
   "outcome": {
     "validation": {
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "model": "pt-modern",
       "file": "validation.tsv",
-      "tokens": 972,
-      "types": 111,
-      "tokens_per_type": 8.76,
-      "score": -2.182,
+      "tokens": 1003,
+      "types": 120,
+      "tokens_per_type": 8.36,
+      "score": -2.163,
       "nulls": {
         "random keys": {
           "n": 200,
-          "mean": -4.129,
-          "sd": 0.288,
-          "max": -3.418,
-          "z": 6.7,
+          "mean": -4.203,
+          "sd": 0.282,
+          "max": -3.539,
+          "z": 7.2,
           "p": 0.005
         },
         "shuffled refit": {
           "n": 6,
-          "mean": -2.524,
+          "mean": -2.573,
           "sd": 0.03,
-          "max": -2.475,
-          "z": 11.5,
+          "max": -2.533,
+          "z": 13.6,
           "p": 0.1429
         }
       },
-      "power": -2.333,
+      "power": -2.284,
       "verdict": "pass",
-      "notes": "claimed per-occurrence score -2.182; polyphony 0.0; 42 unread tokens left out; annealer on the real text from random keys reached -2.333"
+      "notes": "claimed per-occurrence score -2.163; polyphony 0.0; 18 unread tokens left out; annealer on the real text from random keys reached -2.284; the table was corrected from the gloss and from these letters, so this is not a held-out test"
     },
     "provenance": "contributed",
     "key": "partial",
     "method": "key recovered from ciphertext-only",
-    "method_basis": "The alphabet was fitted on the first two pages of A. The rest of A and letter B tested alphabet transfer. Context supplied additional values before a different sheet with an interlinear decipherment was compared. The expanded table includes subsequent corrections from that gloss. Since 24 December 2026 the counts use the table with the gloss values. Readings also use values confirmed or amended from sheet D.",
-    "key_evidence": "The alphabet mapped 459 letters on reserved f. 307 and 567 on B. Each segment exceeded all 1,000 matched shuffles. The planted test recovered 452/470. Of 56 distinct pre-gloss predictions also legible in the different sheet D, 46 agreed. Since 24 December 2026 the strict word counts use the table with the values of the contemporary gloss, on editorially selected runs.",
-    "fraction_read": 0.654,
-    "fraction_read_unit": "tokens",
+    "method_basis": "The alphabet was fitted on the first two pages of 592A by Craig Vander Galien and tested on the rest of it and on 592B. Context gave more values before the sheet with a gloss of the time, f. 312, was compared; the table was then corrected from it. On 2 January 2027 coforfe added 28 values and corrected 7, from the sense of both letters and from the gloss.",
+    "key_evidence": "The alphabet mapped 459 letters on reserved f. 307 and 567 on 592B; each beat all 1,000 matched shuffles. The planted test recovered 452/470. Of 56 values predicted before the gloss and legible on f. 312, 46 agreed. With the earlier key and the gloss alone, 364 of 400 words of 592B and 538 of 675 of 592A are whole.",
+    "fraction_read": 0.868,
+    "fraction_read_unit": "words",
     "fraction_read_method": "measured",
-    "fraction_read_source": "Cipher groups inside counted words over all cipher groups, 1760 of 2690 = 0.654 (the clear day marker -19- is excluded). Counted by read_share() in targets/foyos1697/edition.py using the contemporary Sheet D gloss (ff. 313r-314v: 13, 18, 26, 36, 43, 113, 126, 128, 132, 296, 329, 341, 360, 364, z, x, 10, t, 290, 32), multi-word and sibling-letter verified values (313, 27, 213, 127, 182, 279, 115, 348, 335), and 300-DPI scan checks on Azul 592 (592A 307R.07 pos 12 = 113; 592B 309R.23 pos 14 = z, 310L.05 pos 12 = 39, 310L.12 pos 16 = 43, 310L.15 pos 12 = 3, 310L.16 pos 5 = 39, 310L.16 pos 17 = 120, 310L.19 pos 11 = 12, 310L.21 pos 18 = 201, 310L.25 pos 20 = 153). Per letter: 592A 927/1678 groups (406 words); 592B 833/1012 groups (82.3%; 342 of ~404 words = 84.7%).",
+    "fraction_read_source": "933 of 1,075 words of both letters: 592B 371 of 400 (92.8%), 592A 562 of 675 (83.3%). A word counts only when every sign is sure and its value comes from the earlier key, the gloss on f. 312, or three or more places. Counted by replay.py from letters/*/words.tsv. Until 2 January 2027 the unit was the code group (1,760 of 2,690, pull request #6092).",
     "gaps": [
       {
-        "item": "592A (Mannheim), the whole letter: the binding hides the first or last signs of nearly every line; 582 of its 732 groups outside the aligned words lie in runs with a doubtful sign",
-        "blocker": "needs-physical-access",
-        "detail": "The letter decodes in fragments and does not build continuous sentences (decoded, not read). Only the physical volume may show the gutter."
+        "item": "592A (Mannheim): 113 of 675 words: 91 with a cut, doubtful or unknown sign, 22 on a value seen in only one or two places",
+        "blocker": "no-key-material",
+        "detail": "Signs really cut off at the binding are marked with a question mark. A second glossed letter or the key would settle the rare values."
       },
       {
-        "item": "592B (Prague), the line ends of the second page (scan 310L): 87 of its 152 groups outside the aligned words lie in runs with a doubtful sign",
-        "blocker": "needs-physical-access",
-        "detail": "Signs right in the central binding fold on 310L are foreshortened or obscured on the public scan."
+        "item": "592B (Prague): 29 of 400 words: 19 with a cut, doubtful or unknown sign, 10 on a value seen in only one or two places",
+        "blocker": "no-key-material",
+        "detail": "The same causes."
       },
       {
-        "item": "Codes without a value even in the extended table: 144 groups outside the aligned words (97 in 592A, 47 in 592B), for example 175, 218, 244 and 252",
+        "item": "27 codes have no value (the submitter's count), among them 141, 245, 252, 272, 318, 323, 355 and 368",
         "blocker": "open-codes",
-        "detail": "The glossed sheet f. 312 gives 74 signs and not these; no key was found in DECODE or the BNP catalogue."
+        "detail": "The sheet f. 312 does not give them; no key was found in DECODE or the BNP catalogue."
       },
       {
-        "item": "Word slots inside the aligned phrases: 13 with a sign absent from the counted table (73, 118, 179, 289, 300, 337, 355, 194; 5 in 592A, 8 in 592B)",
-        "blocker": "no-key-material",
-        "detail": "Context values with fewer than three corroborating words have no outside confirmation; a second glossed letter or the surviving key table is needed."
-      },
-      {
-        "item": "71 unaligned groups outside the doubtful and open-code runs (54 with no key obstacle: 51 in 592A, 3 in 592B; 17 using values held outside the counted table: 2 in 592A, 15 in 592B)",
-        "blocker": "no-key-material",
-        "detail": "Short fragments next to gutter breaks or open codes where word boundaries or single-occurrence values lack external confirmation."
+        "item": "The persons C. de P., P., F. and D. C. are written as initials in the gloss of the time; 'meu sogro' is not explained",
+        "blocker": "open-codes",
+        "detail": "That F. is Louis XV and D. C. the Duke of Chartres is an inference of the submitter."
       }
     ],
     "contribution": [
       "transcription",
-      "key recovered"
+      "key recovered",
+      "key extended or corrected"
     ],
     "verification": [
       "matched control",
@@ -254,48 +287,88 @@
         "who": "vandergalien",
         "role": "new cipher with solution",
         "date": "2026-12-11",
-        "note": "Craig Vander Galien directed the transcription, recovery and checks with AI tools."
+        "note": "Craig Vander Galien directed the transcription, the recovery of the key and the checks with AI tools; the key and the first reading are theirs.",
+        "source": "pull request #1867"
+      },
+      {
+        "who": "vandergalien",
+        "role": "solution",
+        "date": "2027-01-02",
+        "source": "https://github.com/dbourdeau/cyphersolver/pull/6092",
+        "note": "fuller reading of the Prague letter (592B), posted first, 05:32 UTC"
+      },
+      {
+        "who": "coforfe",
+        "role": "solution",
+        "date": "2027-01-02",
+        "source": "https://github.com/dbourdeau/cyphersolver/issues/6112",
+        "note": "both letters copied again and read, 07:09 UTC, with Claude. Text CC BY 4.0."
+      },
+      {
+        "who": "coforfe",
+        "role": "key corrected",
+        "date": "2027-01-02",
+        "source": "https://github.com/dbourdeau/cyphersolver/issues/6112",
+        "note": "28 new and 7 corrected values, with Claude"
       }
     ],
     "texts": [
       {
         "doc": "592B",
         "language": "pt",
-        "state": "read in part",
+        "state": "read",
         "transcription": "letters/592B/transcription.tsv",
         "decryption": "letters/592B/decryption.tsv",
         "reading": "letters/592B/reading.md",
         "translation": "letters/592B/translation.md",
         "clear_markup": "*",
-        "summary": "The writer, in Prague, hopes that Dom Luís will come to court and recover what was lost, mentions the Empress's pregnancy, regrets that his sister does not marry, and does not understand a clash between the viceroy of India and the English.",
+        "summary": "From Prague: the writer hopes that Dom Luís will come to the court and make the King think of the writer's interests at the Emperor's coronation. The Empress is pregnant, the writer's sister is not to marry, and Dom Luís and Tarouca have been called to the congress but may not be admitted. The writer cannot understand the quarrel of the viceroy of India with the English.",
         "reading_review": {
-          "grade": "B",
-          "by": "PR review of #1867 (AI agent, for the maintainers); not a person",
-          "date": "2026-12-11",
+          "grade": "A",
+          "by": "PR review of #6112 (AI agent, for the maintainers); not a person",
+          "date": "2027-01-02",
           "reader_kind": "model",
           "independent": true,
-          "note": "Connected sentences with gaps; 592A is decoded, not read, and needs no review."
+          "note": "A whole letter in connected Portuguese, 29 of 400 words open. The scan was not opened."
         },
-        "read_share": 0.823123,
-        "note": "833 of 1012 cipher groups (82.3%) lie in 342 exact words; dividing the whole letter into words gives 342 of 404 cipher words (84.7%; 380 words divided directly plus 23.81 estimated across 58 groups in nine open-code stretches at 2.436 groups per word). Two AI models worked on this update; no person has checked the reading."
+        "read_share": 0.9275,
+        "note": "371 of 400 words. Text of issue #6112; 334 of the 342 words of pull request #6092 are the same. No person has checked the reading.",
+        "cipher_words": 400,
+        "holes": 29,
+        "floor_used": false
       },
       {
         "doc": "592A",
         "language": "pt",
-        "state": "decoded, not read",
+        "state": "read",
         "transcription": "letters/592A/transcription.tsv",
         "decryption": "letters/592A/decryption.tsv",
         "reading": "letters/592A/reading.md",
         "translation": "letters/592A/translation.md",
         "clear_markup": "*",
-        "summary": "… the Prince of Lorraine already lodged at court … [218] thought it was not good that I … should be in Vienna …",
-        "note": "Individually intelligible phrases. The binding conceals the starts and ends of lines; a continuous paragraph cannot be reconstructed."
+        "summary": "From Mannheim: the writer is with the Elector Palatine, because the Prince of Lorraine is lodged at the court of Vienna and the two cannot both be there. The writer proposes two marriages: a niece with F., and a sister with the Duke of Bourbon; asks Dom Luís to put them forward as from himself; and begs him not to show that he knows of the plan with the Elector.",
+        "note": "562 of 675 words. Text of issue #6112. Until 2 January 2027 this letter was decoded, not read. No person has checked the reading.",
+        "read_share": 0.8326,
+        "cipher_words": 675,
+        "holes": 113,
+        "floor_used": false,
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #6112 (AI agent, for the maintainers); not a person",
+          "date": "2027-01-02",
+          "reader_kind": "model",
+          "independent": true,
+          "note": "Connected, and clear in its main business; 113 of 675 words open, some of them at the point of a sentence. The scan was not opened."
+        }
       }
     ],
     "key_file": [
+      "keys/key.tsv",
+      "keys/COUNTED_KEY.json",
+      "keys/READING_KEY.json",
       "keys/592_PREGLOSS_KEY.json",
       "keys/EXTENDED_STRICT_KEY.json"
     ],
-    "class": "read in part"
+    "class": "read"
   }
 }

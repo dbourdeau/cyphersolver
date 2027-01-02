@@ -32,6 +32,15 @@ Two AI copies were made from the archived page scan. The second reader saw only 
 
 - 6 cipher letters that do not occur - blocker: no-key-material. Their values follow from the one shift rule.
 
+## Escalation
+
+- [x] siblings: this repository was searched; the neighbouring issues of the newspaper were not.
+- [n/a] clear-pages: no clear copy is known.
+- [x] known-keys: not needed; the key comes from the ciphertext alone.
+- [x] print: this repository and the web were searched on 1 January 2027; no earlier reading was found. Palmer (2005) was not compared.
+- [x] key-rebuild: the key is one rule (`derive_key.py --check`).
+- [n/a] retry: every word is given by the key.
+
 ## Prior art
 
 Searched this repository's targets, catalogue and pull requests and the web for the cipher words and the deciphered phrases on 1 January 2027; no earlier reading found. The neighbouring issues of the newspaper were not searched for further notices. Not compared: J. Palmer (Tony Gaffney), The Agony Column Codes & Ciphers (2005), which prints many solved Victorian newspaper notices.
@@ -47,4 +56,4 @@ Searched this repository's targets, catalogue and pull requests and the web for 
 
 ## Credit
 
-Andrew Beling, with AI agents, 29 December 2026 to 1 January 2027.
+Andrew Beling, with AI agents, 29 December 2026 to 1 January 2027 (pull request #6088).

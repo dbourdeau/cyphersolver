@@ -1,6 +1,6 @@
 # psrslip1907: six-line slip in fraction cipher, Socialist Revolutionary Party, c. 1907
 
-Status: **not solved** (transcription done; key not found; text not read).
+Status: attempted, open (transcription done; key not found; text not read).
 Method: not solved. What was learned is recorded below.
 Catalogue: 11852.
 
@@ -13,6 +13,8 @@ The same hand writes catalogue 11850 (target [psrfinland1907](../psrfinland1907/
 ## The transcription
 
 `transcription.txt`: 38 groups, 36 different fractions. Only two fractions repeat: 9/1 (groups 1 and 29) and 29/2 (groups 10 and 17). No illegible figure; 25/18 is read with slight hesitation (18, not 78).
+Group 36 is 16/5 here; the vetting note of catalogue 11852 (21 Dec 2026) has 16/3 at this place. Not settled: the maintainers could not open the scan
+(certificate error on the image host, 2 Jan 2027).
 
 ```
 9/1 19/4 34/2 32/1 33/6 25/18 23/9
@@ -48,7 +50,8 @@ Under the numbering used for 11847, key line 1 is the 7th printed line: a 36-lin
 
 - `transcription.txt` - the 38 groups.
 - `znanie_p10.txt`, `morozov_2ed_p10.txt`, `morozov_1ed_p10.txt` - candidate key pages typed from the scans.
-- `test_keys.py`, `tests_output.txt` - look-up of the slip on those pages, every line start, both orders.
+- `test_keys.py`, `tests_output.txt` - look-up of the slip on those pages, every line start, both orders (the output file came with damaged Cyrillic; made again in UTF-8 by the maintainers on 2 Jan 2027).
+  It covers only the three pages above. The tests on the 14 pages of 11846/11847, the keyword tests and the annealing have no script here.
 
 ## Credit
 

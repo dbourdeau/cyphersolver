@@ -1,6 +1,6 @@
-# "Clave Saturno": Villaseñor to González, 14 March 1917, and Larraga to the War Ministry, 2 February 1917 (`villasenor1917`)
+# "Clave Saturno": Villaseñor to González, 14 March 1917, Larraga to the War Ministry, 2 February 1917, and Villaseñor to Castro, 6 July [1918] (`villasenor1917`)
 
-Status: read in part. Villaseñor (#12995): read, all 25 cipher words come from the key. Larraga (#12989): 21 of 27 cipher words (77.8%), five numbers used once each are open. The word codes 05/15 (*orden*) and 35/55 (*fuerzas*, or *tropas*) are fixed by sense.
+Status: read in part. Villaseñor (#12995): read, all 25 cipher words come from the key. Larraga (#12989): 21 of 27 cipher words (77.8%), five numbers used once each are open. The word code 05/15 (*orden*) is fixed by sense. Villaseñor to Castro, added on 2 January 2027: 11 of 12 (91.7%); its letters over the numbers confirm 55 = *fuerzas* and 73/93 = *parque*. All three: 57 of 64 (89.1%).
 
 Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
 
@@ -31,10 +31,34 @@ Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thre
 - **Mechanical replay:** `replay.py` reproduces all 15 runs with 0.0% unmarked differences.
 - **Statistical control:** `control.py` runs 5,000 length-preserving random permutations of the 39 mapped codes in `key.tsv` against `es-modern` 4-gram LM: real = -1.187554, null mean = -3.714755 (sd = 0.420320), z = +6.01, 0/5000 exceedances, p = 0.000200.
 
+## Added on 2 January 2027 (issue #6129)
+
+Villaseñor again, more than a year later if the year is right, in the same key.
+
+| Telegram | Signs | Cipher words | Sure | Open | Texts |
+|---|---|---|---|---|---|
+| 6 July [1918], Gen. Pedro Villaseñor, Atencingo, to Gen. Cesáreo Castro, Puebla, XI/481.5/224, PDF pp. 177-180 | 51 | 12 | 11 | 1 | [signs](transcription_224-p177.txt), [reading](reading_224-p177.md), [English](translation_224-p177.md), [scan](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_5_224.pdf#page=177) |
+
+**224-p177.** 6 July [1918], Gen. Pedro Villaseñor, Atencingo, to Gen. Cesáreo Castro, Puebla; XI/481.5/224, PDF pp. 177-180. The train from Atlixco to Puebla was blown up: four dead and nine wounded soldiers. A post was attacked and lacked ammunition. Letters are written over the numbers. Open: the word before *nerse*. The year is an inference of the contributor.
+
+**Five more values**, in [key_added.tsv](key_added.tsv): 20 = *de*, 21 = *f*, 62 = *h*, 67 = *l* and 53 = *x*. The first four are the twins, twenty lower, of 40, 41, 82 and 87. 53 rests on one word, *auxilio*. With the older values alone only 4 of the 12 words come whole. The letters over the numbers also confirm 55 = *fuerzas* and 73/93 = *parque*, which stood here by the sense (the contributor’s statement).
+
+The numbers, the readings and the English are tox5tox5’s, made with an AI model ([issue #6129](https://github.com/dbourdeau/cyphersolver/issues/6129)). Here the key was applied again by program and every word was counted again (`verification/words_6129.tsv`). A word is *sure* only when every sign gives its letter with the key; a clear text of the time does not fill a hole here. No person has checked these texts. The sheets were not opened here.
+
+## Transcription doubts
+- none: the contributor marked no sign as doubtful. The sheet was not opened here, so no sign was checked against the image.
+
+The slips are marked as holes in the reading:
+
+| Telegram | Word | The key gives |
+|---|---|---|
+| 224-p177 | *[..]nerse* | nerse |
+
 ## Remaining gaps
 
 - Larraga: 99, 10, 34, 31, 80 - blocker: no-key-material; each stands once and no code list is known. 99 may be *hombres*, 31 *armas*.
 - Larraga: avan[z]a - blocker: no-key-material; the sheet has 88 (m) for 58 (z), clearly.
+- the word before *nerse* (224-p177) - blocker: no-key-material; only its end is in cipher, 81 48 17 18 28, and the clear part is not known
 
 ## Escalation
 
@@ -47,4 +71,4 @@ Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thre
 
 ## Credit
 
-Feng-Yi (Hamilton) Wang (PR #4719): the Villaseñor telegram and the first key. Tarruck Wheeler, with Claude (Anthropic) (issue #4744, CC BY 4.0): the Larraga telegram, the name of the key and the added values. Files of the second text and counts: the review (AI agent).
+Feng-Yi (Hamilton) Wang (PR #4719): the Villaseñor telegram and the first key. Tarruck Wheeler, with Claude (Anthropic) (issue #4744, CC BY 4.0): the Larraga telegram, the name of the key and the added values. Files of the second text and counts: the review (AI agent). The telegram of 6 July [1918]: tox5tox5, [issue #6129](https://github.com/dbourdeau/cyphersolver/issues/6129), with Claude (Anthropic): transcription, readings and translations.

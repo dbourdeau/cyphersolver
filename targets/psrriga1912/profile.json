@@ -224,7 +224,7 @@
    "result": "failed"
   }
  ],
- "outcome": {
+ "outcome": {"validation": {"date": "2027-01-02", "verdict": "not applicable", "notes": "Line and letter on a printed page: the key is a text and not a table of signs, so it cannot be shuffled sign by sign; the 89 fractions have 70 different places. The contributor's controls on the printed page stand in NOTES.md, Checks."}, 
   "class": "read in part",
   "key": "partial",
   "method": "key recovered based on adjacent plaintext",
@@ -255,9 +255,9 @@
   ],
   "gaps": [
    {
-    "item": "Дмит[р]енко in letter 14/К",
+    "item": "Д. in letter 14/К",
     "blocker": "no-key-material",
-    "detail": "The key gives Дмитпенко, probably the writer's slip (12/1 for 12/2)."
+    "detail": "The surname has п for р, probably the writer's slip (12/1 for 12/2)."
    },
    {
     "item": "№ 6/1: 55 of 86 words, 23 of them without any reading",
@@ -277,10 +277,10 @@
   ],
   "texts": [
    {
-    "doc": "n14k",
+    "doc": "n14k", "reading_review": {"grade": "A", "by": "PR review of #6132 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2027-01-02", "note": "Read whole: go to Riga in two weeks, three poods delivered to Kiev and St Petersburg, some gets through to Baku and Odessa. 17 of 18 words come from the key page; the hole is a surname with one wrong letter."},
     "label": "14/К, 26 April [1912] (inv. 263, images 50 and 51)",
     "transcription": "transcription.txt",
-    "decryption": "decryption.txt",
+    "decryption": "decryption_shown.txt",
     "reading": "reading.md",
     "translation": "translation.md",
     "language": "ru",
@@ -295,7 +295,7 @@
     "doc": "n6",
     "label": "№ 6/1, 15 November [1911] (inv. 262, images 10 to 13)",
     "transcription": "transcription.txt",
-    "decryption": "decryption.txt",
+    "decryption": "decryption_shown.txt",
     "reading": "reading.md",
     "translation": "translation.md",
     "language": "ru",
@@ -311,7 +311,7 @@
     "doc": "n7",
     "label": "№ 7/2, 20 November [1911] (inv. 262, images 6 and 7)",
     "transcription": "transcription.txt",
-    "decryption": "decryption.txt",
+    "decryption": "decryption_shown.txt",
     "reading": "reading.md",
     "translation": "translation.md",
     "language": "ru",

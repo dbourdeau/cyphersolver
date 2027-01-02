@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Ali Fuad's report from Moscow to Ankara (1921) — key recovered from ciphertext-only, text not read</title><!-- title: Ali Fuad's report from Moscow to Ankara (1921) #4a05ad -->
-<meta name="description" content="Polish radio operators copied a long cipher report that Ali Fuad, the Ankara government's ambassador in Moscow, sent home in March 1921." data-full="Polish radio operators copied a long cipher report that Ali Fuad, the Ankara government's ambassador in Moscow, sent home in March 1921. The key is recovered from the ciphertext alone, but only 154 of 463 cipher words decode cleanly (33%), and no reader of Ottoman Turkish has checked them.">
+<meta name="description" content="Polish radio operators copied a long cipher report that Ali Fuad, the Ankara government's ambassador in Moscow, sent home in March 1921." data-full="Polish radio operators copied a long cipher report that Ali Fuad, the Ankara government's ambassador in Moscow, sent home in March 1921. The key is recovered from the ciphertext alone, but only 148 of 463 cipher words decode cleanly (32%), and no reader of Ottoman Turkish has checked them.">
 <link rel="stylesheet" href="style.css?v=2ada649c">
 <meta name="date" content="2026-12-12">
 <meta name="last-modified" content="2027-01-01">
@@ -78,7 +78,7 @@
   <dt>The cipher</dt><dd>One three-digit group for each letter of the Ottoman alphabet in Arabic script. The commonest letters have two or three groups, and the word divider has four. No code words. The key has 42 groups.</dd>
   <dt>How it was decoded</dt><dd>The key was found by computer search on the intercepts alone, using a model of Ottoman letters, then corrected by hand. It was tested on a held-out sheet and by a second solver of another AI provider that worked inside this project. The printed text of the report was found only after the key was found.</dd>
   <dt>What it says</dt><dd>No alliance, because the Soviet side was about to sign a trade agreement with Britain; a talk about the Armenians; Gumri to be evacuated; military matters to be settled within two days. The wording of several passages is uncertain.</dd>
-  <dt>Still open</dt><dd>309 of 463 cipher words have a hole, mostly because about one group in nine was wrongly received in a single Polish copy. Every sentence has gaps, so the text is decoded, not read. A reader of Ottoman Turkish has not checked it.</dd>
+  <dt>Still open</dt><dd>315 of 463 cipher words have a hole, mostly because about one group in nine was wrongly received in a single Polish copy. Every sentence has gaps, so the text is decoded, not read. A reader of Ottoman Turkish has not checked it.</dd>
   <dt>Credit</dt><dd>Craig Vander Galien (pull request #1978), working with AI models under his direction: transcription, key, readings and translation. Daniel Bourdeau found and catalogued sheet 7003. The report is printed in modernised Turkish in Ali Fuat Cebesoy's memoir <em>Moskova H&acirc;t&#305;ralar&#305;</em> (1955), which was found after the key.</dd>
 </dl>
 </div>
@@ -101,11 +101,11 @@
 <h2 id="the-cipher"><span class="num">02</span> The cipher: key B</h2>
 <p>Every letter of the Ottoman alphabet in Arabic script is one three-digit group, and no group of key B contains a 0 (three received groups written with a 0 are treated as slips). The commonest letters have two or three groups (alif and ye three each, vav and nun two each). The word divider has four groups (127, 591, 625 and 452). The lam-alif ligature and the hamza each have one group. There are no code words, no syllable signs and no nulls. A doubled letter is written twice. The whole key has 42 groups for 33 letters and signs.</p>
 <table>
-<thead><tr><th>Letter</th><th>Name</th><th>Groups (* = grade &ldquo;probable&rdquo; in the key table: 887, 756, 173 and 842 have five places or fewer; 835 has 33 places but the lower grade)</th></tr></thead>
+<thead><tr><th>Letter</th><th>Name</th><th>Groups (* = grade &ldquo;probable&rdquo; in the key table: 887, 756, 173 and 842 have five places or fewer)</th></tr></thead>
 <tbody>
 <tr><td lang="ota" dir="rtl" translate="no">(space)</td><td>word divider</td><td>127 591 625 452</td></tr>
 <tr><td lang="ota" dir="rtl" translate="no">ا</td><td>alif</td><td>345 897 887*</td></tr>
-<tr><td lang="ota" dir="rtl" translate="no">ی</td><td>ye</td><td>935 684 835*</td></tr>
+<tr><td lang="ota" dir="rtl" translate="no">ی</td><td>ye</td><td>935 684 835</td></tr>
 <tr><td lang="ota" dir="rtl" translate="no">و</td><td>vav</td><td>729 572</td></tr>
 <tr><td lang="ota" dir="rtl" translate="no">ن</td><td>nun</td><td>463 321</td></tr>
 <tr><td lang="ota" dir="rtl" translate="no">ه</td><td>he</td><td>327</td></tr>
@@ -171,18 +171,18 @@
 <p>&hellip; and to our question whether an Armenian question would or would not be discussed, [the answer was] something like: &ldquo;You have eaten up the Armenians and finished them; go on eating(?); but let us know by when you will finish the meal&rdquo;&hellip;</p>
 </blockquote>
 <p>The wording of this remark, who speaks it and in what tone, and the imperative &ldquo;go on eating&rdquo; are not certain, because one group is damaged. Its sense was not found in the printed snippets searched.</p>
-<p>Taken over all four edited files, 154 of 463 cipher words are given by the key with nothing supplied (33%). A word counts as clean only when the received groups give it with no letter supplied or corrected. A word with any bracketed letter, any sign left out, or a doubt mark is a hole, and an unread stretch <code translate="no">[... N]</code> counts as N unread words. <code translate="no">replay.py</code> in the repository makes the count, and it agrees with the profile.</p>
+<p>Taken over all four edited files, 148 of 463 cipher words are given by the key with nothing supplied (32%). A word counts as clean only when the received groups give it with no letter supplied or corrected. A word with any bracketed letter, any sign left out, or a doubt mark is a hole, and an unread stretch <code translate="no">[... N]</code> counts as N unread words. <code translate="no">replay.py</code> in the repository makes the count, and it agrees with the profile.</p>
 <table>
 <thead><tr><th>Edited text</th><th>Sheets</th><th>Cipher words</th><th>Holes</th><th>Decode cleanly</th></tr></thead>
 <tbody>
-<tr><td>B-0325</td><td>B-0325</td><td>63</td><td>42</td><td>21 (33.3%)</td></tr>
+<tr><td>B-0325</td><td>B-0325</td><td>63</td><td>43</td><td>20 (31.7%)</td></tr>
 <tr><td>B-0327 and 7003</td><td>both receptions, collated</td><td>167</td><td>128</td><td>39 (23.4%)</td></tr>
-<tr><td>B-0330</td><td>B-0330</td><td>82</td><td>42</td><td>40 (48.8%)</td></tr>
-<tr><td>B-0331</td><td>B-0331</td><td>151</td><td>97</td><td>54 (35.8%)</td></tr>
-<tr><td><b>All</b></td><td></td><td><b>463</b></td><td><b>309</b></td><td><b>154 (33.3%)</b></td></tr>
+<tr><td>B-0330</td><td>B-0330</td><td>82</td><td>45</td><td>37 (45.1%)</td></tr>
+<tr><td>B-0331</td><td>B-0331</td><td>151</td><td>99</td><td>52 (34.4%)</td></tr>
+<tr><td><b>All</b></td><td></td><td><b>463</b></td><td><b>315</b></td><td><b>148 (32.0%)</b></td></tr>
 </tbody>
 </table>
-<p><b>Why this is called decoded, not read.</b> The reading bar of this site needs 75% of words to read as sense, and &ldquo;read in part&rdquo; needs 40%. Here every sheet is far below that, and most sentences carry holes. The key itself is well supported by the tests above, so the result is a recovered key, and the text stays &ldquo;decoded, not read&rdquo;. No reader of Ottoman Turkish has looked at the edited texts or graded them (no review grade is recorded), and no palaeographer has checked the transcription. Anyone who reads Ottoman Turkish is invited to look at the four files <code translate="no">reading/B-0325.md</code>, <code translate="no">reading/B-0327_7003.md</code>, <code translate="no">reading/B-0330.md</code> and <code translate="no">reading/B-0331.md</code>.</p>
+<p><b>Why this is called decoded, not read.</b> The reading bar of this site needs 75% of words to read as sense, and &ldquo;read in part&rdquo; needs 40%. Here three of the four texts are under 40%, B-0330 has 45%, and most sentences carry holes. The key itself is well supported by the tests above, so the result is a recovered key, and the text stays &ldquo;decoded, not read&rdquo;. No reader of Ottoman Turkish has looked at the edited texts or graded them (no review grade is recorded), and no palaeographer has checked the transcription. Anyone who reads Ottoman Turkish is invited to look at the four files <code translate="no">reading/B-0325.md</code>, <code translate="no">reading/B-0327_7003.md</code>, <code translate="no">reading/B-0330.md</code> and <code translate="no">reading/B-0331.md</code>.</p>
 
 <h2 id="what-it-says"><span class="num">05</span> What the report seems to say</h2>
 <p>These summaries come from the project's working translations and carry the same uncertainty:</p>

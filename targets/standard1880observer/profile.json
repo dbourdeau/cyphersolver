@@ -148,7 +148,7 @@
   }
  ],
  "outcome": {
-  "class": "read",
+  "class": "read in part",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
   "method_basis": "Exhaustive search over all shifts and reversed alphabets on the cipher letters alone, scored with the en-modern letter model.",
@@ -174,7 +174,8 @@
     "who": "ajbeling",
     "role": "new cipher with solution",
     "date": "2027-01-01",
-    "note": "Andrew Beling, with AI agents: found the notices, blind-checked copy, key from the ciphertext alone, reading and checks."
+    "note": "Andrew Beling, with AI agents: found the notices, blind-checked copy, key from the ciphertext alone, reading and checks.",
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/6088"
    }
   ],
   "gaps": [
@@ -197,6 +198,13 @@
   "texts": [
    {
     "doc": "1880-01-07",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #6088 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2027-01-02",
+     "note": "Read whole: thanks, an address in Battersea and a request for a pound. Coherent, but 4 of 10 words have a wrong letter or are an unproved surname."
+    },
     "label": "The Standard, 7 January 1880 (OBSERVER)",
     "transcription": "transcription_1880-01-07.txt",
     "decryption": "decryption_1880-01-07.txt",
@@ -213,6 +221,13 @@
    },
    {
     "doc": "1880-02-04",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #6088 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2027-01-02",
+     "note": "Read whole: ill again with bronchitis, asks for a pound or two and an early answer. 16 of 17 words come from the key."
+    },
     "label": "The Standard, 4 February 1880 (OBSERVER)",
     "transcription": "transcription_1880-02-04.txt",
     "decryption": "decryption_1880-02-04.txt",

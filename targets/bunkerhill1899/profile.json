@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "target": "bunkerhill1899",
- "title": "Bunker Hill and Sullivan Mining Co., coded telegrams of May-August 1899 in McNeill's Code (University of Idaho, MG 367; catalogue 5468-5472)",
+ "title": "Bunker Hill and Sullivan Mining Co., coded telegrams of May-August 1899 in McNeill's Code (University of Idaho, MG 367; catalogue 5468-5472, and bunkerhill246 without a number)",
  "documents": [
   {
    "id": "5468",
@@ -164,6 +164,34 @@
     "source": "University of Idaho PDFs; two blind AI readers (Viktor Kvant's agents); not checked against the forms here (host refused)",
     "image_quality": "unknown"
    }
+  },
+  {
+   "id": "bunkerhill246",
+   "read": "read",
+   "shelfmark": "University of Idaho Library, Special Collections, Bunker Hill Company records MG 367, item bunkerhill246 (MG367_84_031)",
+   "date": "2 May 1899",
+   "year": 1899,
+   "country": "United States",
+   "route": "Frederick Burbidge, Spokane -> Alex Granger",
+   "language": "English",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment on the form; the code word has a pencil gloss of the time on bunkerhill200."
+   },
+   "length": {
+    "tokens": 1,
+    "unit": "code groups",
+    "measured": true,
+    "file": "alignment_246.tsv"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "University of Idaho PDF, transcribed by Mikael Hammarlind's AI agents; compared with the form at the review.",
+    "image_quality": "good"
+   }
   }
  ],
  "system": {
@@ -172,7 +200,7 @@
   ],
   "summary": "Commercial code words from McNeill's Code (1895) for phrases, numbers and sums, mixed with clear English, plus words of a private company addenda list for names of people, companies and places.",
   "symbol_kind": "letters",
-  "distinct_symbols": 56,
+  "distinct_symbols": 57,
   "diacritics": {
    "used": false
   },
@@ -208,7 +236,7 @@
    "OpenAI Codex (August source comparison)"
   ],
   "first_date": "2026-12-10",
-  "last_date": "2026-12-11"
+  "last_date": "2027-01-02"
  },
  "solution": [
   {
@@ -263,16 +291,28 @@
   {
    "date": "2026-12-29",
    "kind": "hypothesis",
-   "technique": ["key-structure hypothesis", "contextual inference"],
+   "technique": [
+    "key-structure hypothesis",
+    "contextual inference"
+   ],
    "what": "Issue #4915 (Vincent Johansson with Google Gemini): the 13 private words glossed after 18 May 1899 and their names are in the same alphabetical order; this places the six words without a gloss (Annatestic Carlin, Consolations Heyburn, Dumah McBride, Edward Miles, Hannibal Shoshone, Judah Summit). Order rechecked at review and seven forms seen on the images. The values are inferred, so the count stays 48 of 59.",
    "result": "partial"
+  },
+  {
+   "date": "2027-01-02",
+   "kind": "key from source",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Mikael Hammarlind (issue #6083): bunkerhill246, 2 May 1899; Auranus = Detective Pinkerton from the pencil gloss on bunkerhill200. Both forms opened at the review. Folder 49 of 60.",
+   "result": "worked"
   }
  ],
  "outcome": {
   "class": "read in part",
   "key": "partial",
   "method": "read with known key",
-  "method_basis": "The telegrams use the published McNeill's Code of 1895, applied entry by entry; three private addenda words come from period glosses in the same collection.",
+  "method_basis": "The telegrams use the published McNeill's Code of 1895, applied entry by entry; four private addenda words come from period glosses in the same collection.",
   "first_break": true,
   "contribution": [
    "transcription",
@@ -281,10 +321,10 @@
   "verification": [
    "contemporary decipherment"
   ],
-  "fraction_read": 0.814,
+  "fraction_read": 0.817,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "alignment_*.tsv: 59 code words in the five catalogue items; 48 read, including Naimonetes supported by bunkerhill93 and erkundigem by bunkerhill284 (period-attested corrections counted as read; garbles corrected only from the codebook and unglossed addenda words are holes).",
+  "fraction_read_source": "alignment_*.tsv: 60 code words in the five catalogue items (59) and bunkerhill246 (1); 49 read, including Naimonetes supported by bunkerhill93 and erkundigem by bunkerhill284 (period-attested corrections counted as read; garbles corrected only from the codebook and unglossed addenda words are holes).",
   "provenance": "contributed",
   "credits": [
    {
@@ -308,6 +348,13 @@
     "date": "2026-12-29",
     "note": "alphabetical order of the private list and probable values for six words without a gloss; McNeill entries read on the page images; assisted by Google Gemini",
     "source": "https://github.com/dbourdeau/cyphersolver/issues/4915"
+   },
+   {
+    "who": "hammarlind",
+    "role": "new cipher with solution",
+    "date": "2027-01-02",
+    "note": "bunkerhill246, telegram of 2 May 1899, read with the key recorded by Viktor Kvant (with AI assistance)",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/6083"
    }
   ],
   "gaps": [

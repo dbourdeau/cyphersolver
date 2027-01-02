@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "target": "villasenor1917",
-  "title": "\"Clave Saturno\": General Pedro Villaseñor to General Pablo González, 14 March 1917, and General M. C. Larraga to the War Ministry, 2 February 1917",
+  "title": "\"Clave Saturno\": General Pedro Villaseñor to General Pablo González, 14 March 1917, General M. C. Larraga to the War Ministry, 2 February 1917, and Villaseñor to General Cesáreo Castro, 6 July [1918]",
   "documents": [
     {
       "id": "ahsedena-481-5-223-p206",
@@ -68,6 +68,40 @@
         "measured": true,
         "file": "ciphertext_larraga.txt"
       }
+    },
+    {
+      "id": "224-p177",
+      "read": "read",
+      "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.5/224, PDF pp. 177-180",
+      "date": "6 July [1918]",
+      "year": 1918,
+      "country": "Mexico",
+      "places": {
+        "from": "Atencingo, Puebla",
+        "to": "Puebla"
+      },
+      "language": "Spanish",
+      "pages": 4,
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "interlinear"
+        ],
+        "source": "Letters are written over the numbers.",
+        "partial": false
+      },
+      "length": {
+        "tokens": 51,
+        "distinct": 28,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcription_224-p177.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_5_224.pdf#page=177",
+        "notes": "Copied by tox5tox5 with an AI model."
+      }
     }
   ],
   "system": {
@@ -75,9 +109,9 @@
       "homophonic",
       "nomenclator"
     ],
-    "summary": "Two-digit homophonic substitution (01-88) with twin-row homophones (+10 in 0x/1x, +20 in 2x/4x, 3x/5x, 6x/8x) plus nomenclator codes (05/15=orden, 35/55=fuerzas, 40=de, 84=que), interleaved with clear Spanish. The Larraga telegram names it \"Clave Saturno\" and adds 42=a, 49=g and the word numbers 45, 73/93, 74/94.",
+    "summary": "Two-digit homophonic substitution (01-88) with twin-row homophones (+10 in 0x/1x, +20 in 2x/4x, 3x/5x, 6x/8x) plus nomenclator codes (05/15=orden, 35/55=fuerzas, 40=de, 84=que), interleaved with clear Spanish. The Larraga telegram names it \"Clave Saturno\" and adds 42=a, 49=g and the word numbers 45, 73/93, 74/94. The telegram of July [1918] adds 20=de, 21=f, 53=x, 62=h, 67=l.",
     "symbol_kind": "digits",
-    "distinct_symbols": 51,
+    "distinct_symbols": 56,
     "homophones": {
       "used": true
     },
@@ -105,7 +139,7 @@
     ],
     "attack": "ciphertext-only",
     "first_date": "2026-12-28",
-    "last_date": "2026-12-28",
+    "last_date": "2027-01-02",
     "human_role": "Target selection and quality standards; AI agent visually transcribed the scan, recovered the twin-row homophonic+nomenclator key, and ran statistical and mechanical replay controls.",
     "models": [
       "Gemini (Antigravity)"
@@ -159,7 +193,18 @@
       "what": "Contributor (issue #4744): the Larraga telegram was solved from its own numbers by a program; its table is the one of the Villaseñor telegram. Joined in the review.",
       "result": "worked"
     },
-    {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
+    {
+      "date": "2027-01-01",
+      "kind": "verification",
+      "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.",
+      "result": "worked"
+    },
+    {
+      "date": "2027-01-02",
+      "kind": "reading",
+      "what": "1 telegram added from issue #6129 (tox5tox5): 11 of 12 cipher words, with five values added to the key from the letters over the numbers; without them 4 of 12.",
+      "result": "worked"
+    }
   ],
   "outcome": {
     "class": "read",
@@ -170,9 +215,9 @@
       "transcription",
       "key recovered"
     ],
-    "fraction_read": 0.8846,
+    "fraction_read": 0.891,
     "fraction_read_method": "measured",
-    "fraction_read_source": "46 of 52 cipher words: Villaseñor 25 of 25, Larraga 21 of 27. Word codes by the sense.",
+    "fraction_read_source": "57 of 64 cipher words: Villaseñor to González 25 of 25, Larraga 21 of 27, Villaseñor to Castro 11 of 12.",
     "first_break": true,
     "verification": [
       "statistical test",
@@ -203,6 +248,13 @@
         "date": "2026-12-28",
         "source": "https://github.com/dbourdeau/cyphersolver/issues/4744",
         "note": "The Larraga telegram in the same key: transcription, own key from its numbers, the match, the name \"Clave Saturno\", seven more values, reading. With Claude (Anthropic); CC BY 4.0."
+      },
+      {
+        "who": "tox5tox5",
+        "role": "new cipher with solution",
+        "date": "2027-01-02",
+        "note": "The telegram of 6 July [1918]: transcription, reading and translation; 20, 21, 53, 62 and 67. With Claude (Anthropic).",
+        "source": "https://github.com/dbourdeau/cyphersolver/issues/6129"
       }
     ],
     "texts": [
@@ -248,11 +300,36 @@
           "date": "2026-12-28",
           "note": "Read in Spanish: clear and cipher together. 21 of 27 cipher words come from the key; five numbers, each used once, are not read, and enemigo, parque and con rest on the sense. Compared with the scan by an AI agent. No person has checked it."
         }
+      },
+      {
+        "doc": "224-p177",
+        "label": "Telegram, 6 July [1918], XI/481.5/224, PDF pp. 177-180",
+        "transcription": "transcription_224-p177.txt",
+        "decryption": "decryption_224-p177.txt",
+        "reading": "reading_224-p177.md",
+        "translation": "translation_224-p177.md",
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #6129 (AI agent, for the maintainers); not a person",
+          "reader_kind": "model",
+          "date": "2027-01-02",
+          "note": "11 of 12 cipher words. Short cipher pieces in a clear letter; one word is not read. The key was applied again by program to the contributor’s signs. The sheet was not compared with the transcription by this reader. No person has checked it."
+        },
+        "language": "es",
+        "state": "read",
+        "read_share": 0.917,
+        "cipher_words": 12,
+        "holes": 1,
+        "floor_used": false,
+        "cipher_markup": "⟦⟧",
+        "summary": "The train from Atlixco to Puebla was blown up: four dead and nine wounded soldiers. A post was attacked and lacked ammunition.",
+        "note": "Letters are written over the numbers."
       }
     ],
     "key_file": [
       "key.tsv",
-      "key_larraga.tsv"
+      "key_larraga.tsv",
+      "key_added.tsv"
     ],
     "provenance": "contributed",
     "fraction_read_unit": "words",
@@ -288,6 +365,11 @@
         "item": "Larraga: avan[z]a",
         "blocker": "no-key-material",
         "detail": "the sheet has 88 (m) for 58 (z), clearly."
+      },
+      {
+        "item": "the word before nerse (224-p177)",
+        "blocker": "no-key-material",
+        "detail": "Only the end of the word is in cipher."
       }
     ]
   }

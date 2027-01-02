@@ -3,7 +3,7 @@
 Status: read in part, open avenues. Since 1 Jan 2027 the two bare pages read as sentences: 445 c. 386, 106 of 116 words (91.4%), and
 402 A c. 675, 167 of 175 (95.4%), with the round-4 key in `round4/`. **Most of the key values that made this possible were first published by Jason Alan Merchant** (issue #1650, 10 Dec 2026,
 `lead2330/`): with the round-2 table and those values alone, on the corrected copies, 266 of the 291 words read; the values added here bring it to 273. Merchant published no reading of these two pages. Gabbrielli's table of 1865 (DECODE R6095), seen only afterwards, agrees with 43 of the 48 values and fills nine open signs: with it 284 of the 291 words read (97.6%). The two counts are kept apart. Of the two leaves of lead 2330 (Jason Alan Merchant), 427 c. 48r is read and
-c. 237r is decoded, not read. Start with `round4/NOTES_round4.md`; the sections below, written on 28 Nov and 10 Dec 2026, describe rounds 1 and 2
+c. 237r is decoded, not read. The three counted texts together: 364 of 392 words (92.9%). Page: https://cyphersolver.com/babbi1555.html. Start with `round4/NOTES_round4.md`; the sections below, written on 28 Nov and 10 Dec 2026, describe rounds 1 and 2
 and keep their own counts (75 of 120 and 109 of 175 words). Independent AI check; no person has compared the readings with the scans.
 
 Rounds 1 and 2: key partly recovered from the decipherments of the time (445 cc. 367/368, 444 cc. 126/127) and
@@ -278,7 +278,8 @@ Remaining gaps and next steps for these files are listed under Remaining gaps an
 - lead 2330, 427 c. 237r: 37 holes of 163 words on the count of 10 Dec; 62 of 157 when every restored letter is a hole, 57 with Gabbrielli's table (`round4/recount_427_237r.py`, `with_gabbrielli.py`) - blocker: workable;
   the transcription is checked on the image for seven lines only, by the contributor. The figures need copying again with the dots and with 4, 9 and 15 kept apart
   (`round4/NOTES_round4.md`); only the image is missing (PAD id 579478); the archive's image server did not answer on 1 Jan 2027.
-- lead 2330: 426 c. 160 (decipherment of the time at c. 159) - blocker: not-attempted.
+
+426 c. 160, also named in lead 2330, is not in Babbi's key: the Pavia table reads it (note of 12 Dec 2026 on the lead, PR #2087, targets/pavia1548).
 
 ## Escalation
 
@@ -288,7 +289,7 @@ Remaining gaps and next steps for these files are listed under Remaining gaps an
   Babbi's covering letter, clear.
 - [x] known-keys: Gabbrielli's table of 1865 for Babbi (DECODE R6095, twin R6062) compared on 1 Jan 2027, after the readings: 43 of 48 values agree (`round4/NOTES_round4.md`). No period key is known to us. The "Babbi KEY_v2" named in catalogue
   2564 is not in the repository. The Pagni, Nucci, Serristori and Pavia keys of the same filze were compared: none shares this table.
-- [ ] print: no edition found in the lead's search; not searched again.
+- [x] print: no edition of Babbi's letters found in the lead's search, nor in two web searches of 2 Jan 2027. The printed correspondence of Dominique du Gabre, the King's treasurer at Ferrara from 1552 (A. Vitalis, *Correspondance politique*), may name the same money; it was not opened.
 - [x] key-rebuild: round 4 (1 Jan 2027) reads the three glossed pages again with the dots and the true figures; checked against the published
   alignment of 456 c. 281r, which did not build it (241 of 249 signs agree, none disagree).
 - [x] retry: both bare pages copied again blind and decoded with the round-4 key.
@@ -306,25 +307,21 @@ Remaining gaps and next steps for these files are listed under Remaining gaps an
 
 ## Transcription doubts
 
-- 445 c. 386 and 402 A c. 675, round 4: every figure marked `?` in `round4/transcription_*.txt` - read: the option given; checked: image (enlarged, by two
-  agents), decode, blind copy; `round4/blind/` lists the other shapes the ink allows. Words that depend on one are marked `context` in `round4/words_*.tsv`.
+- 445 c. 386 and 402 A c. 675, round 4: every figure marked `?` in `round4/transcription_*.txt` - read: the option given; checked: image (enlarged, by two agents), decode, blind copy; `round4/blind/` lists the other shapes the ink allows. Words that depend on one are marked `context` in `round4/words_*.tsv`.
 - 675 L11, the figure after 3 (8 or 0) - read: 8, "non"; checked: image, decode, blind copy (0); 8 is likelier on the image, not certain.
 - 675 L14 end and L15, blots - read: open; checked: image, decode, blind copy; "tempo" by the sense, the next figure not readable.
 - 675 L18 end, 17^ - read: open; checked: image, decode; one dot only, so not written as the other nulls are.
-- The entries below are those of rounds 1 and 2.
-- 402 A c. 675, 14 places (`[a/b]` and `[?]` in `freeze/transcripts/S_402A_675.txt`) - read: open; checked: image (helper
-  C), decode; dark page with spread ink. The independent check drew 20 figures (seed 1551) and agreed on 20, three of
+
+The entries below are those of rounds 1 and 2.
+
+- 402 A c. 675, 14 places (`[a/b]` and `[?]` in `freeze/transcripts/S_402A_675.txt`) - read: open; checked: image (helper C), decode; dark page with spread ink. The independent check drew 20 figures (seed 1551) and agreed on 20, three of
   them only medium sure (L05 token 35, L18 tokens 3 and 27).
 - 445 c. 386, 6 places - read: open; checked: image (helper C), decode; the independent check drew 20 figures (seed
   1555), 20 agree.
-- 445 c. 368, 3 places; 444 c. 127, 6; 444 c. 113, 5 - read: open; checked: image (helper C), transcription (A and B).
-- The shapes `y` and `u` - read: kept as labels, not digits; checked: image (helper C), both transcriptions; see
-  `S_GLYPHS.md`.
-- Dots: several attachments on 675 (L02, L04, L08, L17) were judged from blurred crops; a dot above the 1 before the
-  dotted 7 on L02 is taken as the 1's own i-dot.
-- lead 2330, 427 c. 48r and c. 237r - read: Gemini's settled transcriptions (48r Pass 1 blind, Pass 2 after decoding);
-  checked: image for 48r L04 and 237r L01, L06, L08, L10, L11, L18, L19, by the contributor only; not checked here (archive
-  host refused by this session's network). Open on 237r: one extra sign in "Se?bastiano", the "-nare" vowel, the blotted 24
+- 445 c. 368, 3 places; 444 c. 127, 6; 444 c. 113, 5 - read: open; checked: image (helper C), decode, transcription (A and B).
+- The shapes `y` and `u` - read: kept as labels, not digits; checked: image (helper C), decode, both transcriptions; see `S_GLYPHS.md`. Round 4 takes them as figures.
+- Dots: several attachments on 675 (L02, L04, L08, L17) - read: as in the settled copy; checked: image (blurred crops), decode; a dot above the 1 before the dotted 7 on L02 is taken as the 1's own i-dot.
+- lead 2330, 427 c. 48r and c. 237r - read: the contributor's settled transcriptions (48r Pass 1 blind, Pass 2 after decoding); checked: image (48r L04 and 237r L01, L06, L08, L10, L11, L18, L19, by the contributor only), decode; not checked here (the archive's server did not answer). Open on 237r: one extra sign in "Se?bastiano", the "-nare" vowel, the blotted 24
   of "fore?sterie" and "Lodeua", the opening of L19.
 
 ## Checks
@@ -335,7 +332,9 @@ Remaining gaps and next steps for these files are listed under Remaining gaps an
   outputs are byte-identical to the stored ones. With `--tsa-certs <folder>` (FreeTSA's `cacert.pem` and `tsa.crt`,
   from https://freetsa.org) it also checks both tokens: "Verification: OK" four times, stamp times 18:25:47 and
   19:36:28 UTC.
-- `docs/_validate.py` was not run: the readings are decoded, not read, and the held-out tests above are the checks.
+- `replay.py` (`python docs/_replay.py babbi1555`) applies `round4/key.tsv` to the two pages of round 4, without Gabbrielli's table; 427 c. 48r is not replayed.
+- `docs/_validate.py babbi1555` (2 Jan 2027, `validation.tsv`: the two pages of round 4 with our key alone): pass. The reading scores -1.916 per letter; 200 random keys reach at most -3.180, keys refitted to shuffled text at most -2.817.
+- `docs/_validate.py` was not run in rounds 1 and 2: the readings are decoded, not read, and the held-out tests above are the checks.
 - `docs/_check_reading.py babbi1555` (28 Nov 2026, after the cold-check fixes): `reading/reading_445_386.md`
   "marginal", score 0.585 (31 of 53 sentences), holes 0.172; `reading/reading_402A_675.md` "not a reading", score 0.321 (17 of 53 sentences), holes 0.281; both decodes "not a reading"; every text is
   "decoded, not read".

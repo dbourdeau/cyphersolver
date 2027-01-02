@@ -144,7 +144,8 @@
     "who": "ajbeling",
     "role": "new cipher with solution",
     "date": "2027-01-01",
-    "note": "Andrew Beling, with AI agents: found the notices, blind-checked copy, key from the ciphertext alone, reading and checks."
+    "note": "Andrew Beling, with AI agents: found the notices, blind-checked copy, key from the ciphertext alone, reading and checks.",
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/6088"
    }
   ],
   "gaps": [
@@ -157,6 +158,13 @@
   "texts": [
    {
     "doc": "1887-11-11",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #6088 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2027-01-02",
+     "note": "Read whole: a love notice in three plain sentences. 15 of 15 words come from the key."
+    },
     "label": "The Standard, 11 November 1887 (AMY)",
     "transcription": "transcription_1887-11-11.txt",
     "decryption": "decryption_1887-11-11.txt",

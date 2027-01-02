@@ -1,0 +1,251 @@
+{
+ "schema_version": 1,
+ "target": "allen1896",
+ "title": "Horace N. Allen, Seoul, and New York, two telegrams of July and October 1896 on the Korean railways, in the Anglo-American Telegraphic Code with Allen's own list",
+ "documents": [
+  {
+   "id": "1896-07",
+   "read": "read",
+   "shelfmark": "New York Public Library, Horace Newton Allen papers (MssCol 49), R3-L4-01-088; Academy of Korean Studies, AKS-2016-KFR-1230009_DES@1328",
+   "date": "July 1896",
+   "year": 1896,
+   "country": "Korea",
+   "route": "Seoul -> New York",
+   "places": {
+    "from": "Seoul",
+    "to": "New York"
+   },
+   "language": "English",
+   "pages": 1,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment on the archive page was seen."
+   },
+   "length": {
+    "tokens": 9,
+    "distinct": 8,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription_1896-07.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://waks.aks.ac.kr/extdata/project/2016/AKS-2016-KFR-1230009/AKS-2016-KFR-1230009_DES/pdf/R3-L4-01-088.pdf",
+    "image_quality": "good",
+    "notes": "Compared with the PDF at the review: agrees. The day is blank or illegible; 3 July is probable (contributor)."
+   }
+  },
+  {
+   "id": "1896-10-10",
+   "read": "read",
+   "shelfmark": "NARA RG 84, Records of Foreign Service Posts, Korea; open-port telegram archive (jeonbo.omeka.net), item 207",
+   "date": "10 October 1896",
+   "year": 1896,
+   "country": "United States",
+   "route": "New York -> Seoul",
+   "places": {
+    "from": "New York",
+    "to": "Seoul"
+   },
+   "language": "English",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment on the archive page was seen."
+   },
+   "length": {
+    "tokens": 6,
+    "distinct": 6,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription_1896-10-10.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://jeonbo.omeka.net/items/show/207",
+    "image_quality": "good",
+    "notes": "Compared with the page image at the review: agrees. larcspur stands so on the form. Sender not identified."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "code"
+  ],
+  "summary": "Words of the Anglo-American Telegraphic Code (1891), each for a phrase. Blank words of its p. 428 were given meanings by Allen in a letter of 9 May 1896 (railways, legations, persons).",
+  "symbol_kind": "letters",
+  "distinct_symbols": 14,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": true
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "word_division": "kept"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "unknown",
+   "where": "No earlier reading was found in this repository or on the archive pages; other places were not searched at the review. The contributor quotes the Academy's catalogue that the July telegram is unread (not looked up at the review).",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "published key",
+   "key from archive",
+   "cleartext context"
+  ],
+  "attack": "published key",
+  "human_role": "Mikael Hammarlind sent the result, made with AI assistance. AI agents checked it against images and wrote it up. No person is known to have checked it for this project.",
+  "tools": [
+   "decode.py (this folder)",
+   "docs/_replay.py"
+  ],
+  "models": [
+   "AI assistants of the contributor, as named in the issues",
+   "AI agent (review for the maintainers)"
+  ],
+  "first_date": "2027-01-02",
+  "last_date": "2027-01-02"
+ },
+ "solution": [
+  {
+   "date": "2027-01-02",
+   "kind": "key from source",
+   "what": "Contributor: code words matched to the Anglo-American Telegraphic Code (1891); three private words found in Allen's letter of 9 May 1896 (NYPL R3-L4-01-065), the fourth, accustom, through Allen's letter of 8 October 1896 (R3-L5-01-057).",
+   "result": "worked",
+   "technique": [
+    "key matching"
+   ]
+  },
+  {
+   "date": "2027-01-02",
+   "kind": "verification",
+   "what": "Review: both telegrams and both letters opened. The letter of 9 May 1896 lists 16 private words, among them \"Accustom - Russian Minister at Seoul\", a direct source for the fourth word. Values looked up on page images (Rye, Subduct, Larkspur) and in the scanned text.",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-02",
+   "kind": "reading",
+   "what": "Two readings written; decode.py --check and docs/_replay.py: 14 of 15 code words.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read",
+  "key": "recovered",
+  "method": "read after matching with key from external sources",
+  "method_basis": "A printed commercial code book was matched, and its blank words were filled from a list that Allen himself wrote.",
+  "key_evidence": "Anglo-American Telegraphic Code 1891 (archive.org angloamericante00yorkgoog); Allen to J. R. Morse, 9 May 1896 (NYPL R3-L4-01-065, pp. 3-4).",
+  "key_file": [
+   "key.tsv"
+  ],
+  "contribution": [
+   "transcription"
+  ],
+  "fraction_read": 0.9333,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "14 of 15 code words in the two telegrams (decode.py --check).",
+  "verification": [
+   "key confirms",
+   "historical consistency"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "hammarlind",
+    "role": "new cipher with solution",
+    "date": "2027-01-02",
+    "note": "Telegram of 10 October 1896: found, transcribed and deciphered (AI-assisted research and verification).",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/6099"
+   },
+   {
+    "who": "hammarlind",
+    "role": "new cipher with solution",
+    "date": "2027-01-02",
+    "note": "Telegram of July 1896 and Allen's list of 9 May 1896: found, transcribed and deciphered (AI-assisted research).",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/6100"
+   },
+   {
+    "who": "allen-horace",
+    "role": "key or decipherment used",
+    "note": "His letter of 9 May 1896 gives the meanings of 16 blank words of the code.",
+    "source": "https://waks.aks.ac.kr/extdata/project/2016/AKS-2016-KFR-1230009/AKS-2016-KFR-1230009_DES/pdf/R3-L4-01-065.pdf"
+   },
+   {
+    "who": "jeonbo",
+    "role": "pointer",
+    "note": "Scan of the telegram of 10 October 1896.",
+    "source": "https://jeonbo.omeka.net/items/show/207"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "larcspur (10 October)",
+    "blocker": "no-key-material",
+    "detail": "Corrected to Larkspur from the code book alone; no clear copy of this telegram is known here."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "1896-07",
+    "label": "Allen to New York, July 1896",
+    "transcription": "transcription_1896-07.txt",
+    "decryption": "decryption_1896-07.txt",
+    "reading": "reading_1896-07.md",
+    "language": "en",
+    "state": "read",
+    "cipher_words": 9,
+    "holes": 0,
+    "read_share": 1.0,
+    "cipher_markup": "⟦⟧",
+    "summary": "Allen cables that a contract for the French railway to the north has been signed, on the terms of the Seoul-Chemulpo line.",
+    "note": "9 of 9 code words. \"Their\" is one of two printed choices (his, their).",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #6100 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2027-01-02",
+     "note": "Coherent message on the French railway contract, all words from the book or from Allen's own list."
+    }
+   },
+   {
+    "doc": "1896-10-10",
+    "label": "New York to Allen, 10 October 1896",
+    "transcription": "transcription_1896-10-10.txt",
+    "decryption": "decryption_1896-10-10.txt",
+    "reading": "reading_1896-10-10.md",
+    "language": "en",
+    "state": "read",
+    "cipher_words": 6,
+    "holes": 1,
+    "read_share": 0.8333,
+    "cipher_markup": "⟦⟧",
+    "summary": "New York asks Allen to tell the Russian Minister that the rumours are false. Success is almost certain next month, and an engineer is on his way.",
+    "note": "5 of 6 code words; larcspur is corrected from the book alone and is open.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #6099 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2027-01-02",
+     "note": "Three coherent statements that answer a known telegram; one corrected word."
+    }
+   }
+  ]
+ }
+}

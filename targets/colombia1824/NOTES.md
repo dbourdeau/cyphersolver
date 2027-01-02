@@ -2,6 +2,8 @@
 
 Status: read in part (every gap blocked from outside)
 
+Page: https://cyphersolver.com/colombia1824.html (it also covers [revenga1822](../revenga1822/NOTES.md), the same key; that letter is decoded, not read, and not counted)
+
 Two dispatches in *Memorias del General O'Leary*, tomo XXII (Caracas, 1884), are printed with passages in a letter cipher
 and no decipherment. Both are in the Colombian government's cipher, whose key the same series prints in tomo III, p. 538.
 

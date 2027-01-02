@@ -1,0 +1,183 @@
+{
+  "schema_version": 1,
+  "target": "escudero1911",
+  "title": "Antonio M. Escudero, Hacienda de San Lorenzo, to the General commanding the Zone, Chihuahua, 29 January 1911 (AHSEDENA, exp. XI/481.5/62, part 1, p. 208)",
+  "documents": [
+    {
+      "id": "62_1-p208",
+      "read": "read",
+      "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.5/62, part 1, PDF p. 208",
+      "date": "29 January 1911",
+      "year": 1911,
+      "country": "Mexico",
+      "places": {
+        "from": "Hacienda de San Lorenzo, Chihuahua",
+        "to": "Chihuahua"
+      },
+      "language": "Spanish",
+      "pages": 1,
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "separate folio"
+        ],
+        "source": "A typed “Traducción” stands on PDF p. 209.",
+        "partial": false
+      },
+      "length": {
+        "tokens": 592,
+        "distinct": 49,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcriptions/62_1-p208.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_5_62_1.pdf#page=208",
+        "notes": "Copied by tox5tox5 with an AI model."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "homophonic"
+    ],
+    "summary": "Two-figure numbers for letters, with two or three numbers for the common ones and one for ch.",
+    "symbol_kind": "digits",
+    "word_division": "none",
+    "distinct_symbols": 48,
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": true
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "partly alphabetical"
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "in archive",
+      "where": "Typed “Traducción” on PDF p. 209. Part of the key was in research/hunt_2026-12-23/mexico4/held.json (23 December 2026).",
+      "found": "before attempt",
+      "used": true
+    },
+    "inputs": [
+      "images",
+      "known plaintext",
+      "sibling key"
+    ],
+    "attack": "known plaintext",
+    "human_role": "tox5tox5 directed the work; no person has checked the signs or the readings.",
+    "tools": [
+      "own script"
+    ],
+    "models": [
+      "unknown"
+    ],
+    "first_date": "2027-01-02",
+    "last_date": "2027-01-02"
+  },
+  "solution": [
+    {
+      "date": "2026-12-23",
+      "kind": "solver",
+      "technique": [
+        "automated search (unspecified)"
+      ],
+      "what": "Part of the key found in this project’s sweep from the cipher of another telegram (exp. 62, part 1, PDF pp. 223-224); three of its values were wrong.",
+      "result": "partial"
+    },
+    {
+      "date": "2027-01-02",
+      "kind": "key from source",
+      "what": "The key completed and corrected by the contributor from the “Traducción” on PDF p. 209: 73 = f, 10 = z, 40 = y.",
+      "result": "worked"
+    },
+    {
+      "date": "2027-01-02",
+      "kind": "reading",
+      "what": "72 of 83 cipher words. The key was applied again by program to the contributor’s signs and the words counted again.",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "class": "read",
+    "key": "recovered",
+    "method": "key recovered based on adjacent plaintext",
+    "method_basis": "The typed “Traducción” on the next page (p. 209); part of the key was known from the cipher of another telegram.",
+    "first_break": false,
+    "contribution": [
+      "none"
+    ],
+    "fraction_read": 0.867,
+    "fraction_read_method": "measured",
+    "fraction_read_unit": "words",
+    "fraction_read_source": "72 of 83 cipher words, every letter from the key and the transcription.",
+    "verification": [
+      "contemporary decipherment"
+    ],
+    "validation": {
+      "date": "2027-01-02",
+      "verdict": "not applicable",
+      "notes": "The key comes from a clear text of the time, or agrees with one; no statistical test was made here."
+    },
+    "provenance": "contributed",
+    "credits": [
+      {
+        "who": "tox5tox5",
+        "role": "new cipher with solution",
+        "date": "2027-01-02",
+        "note": "Transcription, completed key, reading and translation. With Claude (Anthropic).",
+        "source": "https://github.com/dbourdeau/cyphersolver/issues/6129"
+      },
+      {
+        "who": "bourdeau",
+        "role": "pointer",
+        "date": "2026-12-23",
+        "note": "The lead and part of the key, from the sweep of 23 December 2026.",
+        "source": "research/hunt_2026-12-23/mexico4/held.json"
+      }
+    ],
+    "gaps": [
+      {
+        "item": "Carmen, Mojina, batallon, enemigo, estos, caballos, varios, enemigo, cabecillas, Buenaventura, dicho (62_1-p208)",
+        "blocker": "no-key-material",
+        "detail": "The signs as copied do not give the word; most are slips of the sender or doubtful figures."
+      }
+    ],
+    "texts": [
+      {
+        "doc": "62_1-p208",
+        "label": "Telegram, 29 January 1911, XI/481.5/62, part 1, PDF p. 208",
+        "transcription": "transcriptions/62_1-p208.txt",
+        "decryption": "texts/62_1-p208_decryption.txt",
+        "reading": "texts/62_1-p208_reading.md",
+        "translation": "texts/62_1-p208_translation.md",
+        "reading_review": {
+          "grade": "A",
+          "by": "PR review of #6129 (AI agent, for the maintainers); not a person",
+          "reader_kind": "model",
+          "date": "2027-01-02",
+          "note": "72 of 83 cipher words. A long report in full sentences; eleven slips are marked. The key was applied again by program to the contributor’s signs. The sheet was not compared with the transcription by this reader. No person has checked it."
+        },
+        "language": "es",
+        "state": "read",
+        "read_share": 0.867,
+        "cipher_words": 83,
+        "holes": 11,
+        "floor_used": false,
+        "cipher_markup": "⟦⟧",
+        "summary": "After the fight at La Mojina, near El Carmen: twenty-eight dead of the troops and some seventy to eighty of the enemy, among them Pascual Orozco the father. The rebels besiege San Buenaventura.",
+        "note": "A typed “Traducción” stands on PDF p. 209."
+      }
+    ],
+    "key_file": "key.tsv",
+    "notes": "No image in the repository. The scans are linked."
+  }
+}

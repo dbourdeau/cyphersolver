@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "target": "macdonald1890_caron",
- "title": "Sir John A. Macdonald to Sir Adolphe Caron, coded telegram probably of 21 July 1890, in Slater's telegraphic code (new lead; near catalogue 5299)",
+ "title": "Two telegrams in Slater's telegraphic code with the private number 1000 + the day: Sir John A. Macdonald to Sir Adolphe Caron, probably 21 July 1890, and Victor Chateauvert to Macdonald, 1 March 1891 (new leads; near catalogue 5299)",
  "documents": [
   {
    "id": "macdonald-caron-1890-07-21",
@@ -33,15 +33,50 @@
     "image_quality": "poor",
     "notes": "Faint press copy on microfilm. Seven words agree across the initial readings. A separate blind witness supports two more. Two are doubtful (NOTES.md, Transcription doubts). The day of the date reads 21 or 20."
    }
+  },
+  {
+   "id": "chateauvert-macdonald-1891-03-01",
+   "read": "read",
+   "shelfmark": "Library and Archives Canada, Sir John A. Macdonald fonds (MG 26 A), vol. 498, f. 249665, LAC ID 518785; image e008635907 (verso e008635908)",
+   "date": "1 March 1891",
+   "year": 1891,
+   "country": "Canada",
+   "route": "Victor Chateauvert, Quebec -> Macdonald, Ottawa (to be forwarded)",
+   "places": {
+    "from": "Quebec",
+    "to": "Ottawa"
+   },
+   "language": "English",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "None for this telegram. The same sender's telegram of 28 February 1891 (e008635799-800) has a clear copy of the time (e008635801) and was used as a control."
+   },
+   "length": {
+    "tokens": 4,
+    "distinct": 4,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription_chateauvert.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "LAC public image e008635907",
+    "image_quality": "good",
+    "notes": "Compared with the image at the review. The last word is read lessom; the contributor has bessom."
+   }
   }
  ],
  "system": {
   "types": [
    "code"
   ],
-  "summary": "Robert Slater's Telegraphic Code (London, 1888 edition; archive.org telegraphiccodet00slatuoft): a numbered vocabulary of 25 000 English words and names (00001-25000), used word for word with a private additive: code number = plain number + K (mod 25000). Here K = 1021 = 1000 + the day of the month, a rule attested for Caron and Colville. One clear sentence precedes the code words.",
+  "summary": "Robert Slater's Telegraphic Code (London, 1888 edition; archive.org telegraphiccodet00slatuoft): a numbered vocabulary of 25 000 English words and names (00001-25000), used word for word with a private additive: code number = plain number + K (mod 25000). K = 1000 + the day of the month, a rule attested for Caron and Colville: 1021 for the telegram of 21 July 1890, 1001 for that of 1 March 1891. Clear sentences precede the code words.",
   "symbol_kind": "letters",
-  "distinct_symbols": 11,
+  "distinct_symbols": 15,
   "diacritics": {
    "used": false
   },
@@ -57,12 +92,12 @@
   },
   "key_order": "alphabetical",
   "word_division": "kept",
-  "notes": "distinct_symbols counts the distinct code words of the document. The additive is the method of Example I in Slater's own introduction."
+  "notes": "distinct_symbols counts the distinct code words of the two documents. The additive is the method of Example I in Slater's own introduction."
  },
  "conditions": {
   "prior_solution": {
    "exists": "unknown",
-   "where": "No reading located in the listed sources (searched 2026-12-11, rechecked 2026-12-12). See PRIOR_ART.md for access limits.",
+   "where": "No reading located in the listed sources (searched 2026-12-11, rechecked 2026-12-12). See PRIOR_ART.md for access limits. Telegram of 1 March 1891: Undeciphered.ca lists it as unsolved, 0% (contributor, 2 January 2027; the page was not opened at the review).",
    "found": "not found",
    "used": false
   },
@@ -72,7 +107,7 @@
    "cleartext context"
   ],
   "attack": "ciphertext-only",
-  "human_role": "Craig Vander Galien directed the work. AI tools transcribed and checked the images and prepared the readings.",
+  "human_role": "Craig Vander Galien directed the work. AI tools transcribed and checked the images and prepared the readings. Mikael Hammarlind sent the telegram of 1891 (issue #6127), made with AI agents.",
   "tools": [
    "curl (LAC image server, Heritage Canadiana IIIF, archive.org page images)",
    "archive.org OCR layout of Slater 1888 (number table), page images of Slater 1888 (row checks by eye)",
@@ -88,7 +123,7 @@
   ],
   "sessions": 3,
   "first_date": "2026-12-11",
-  "last_date": "2026-12-12"
+  "last_date": "2027-01-02"
  },
  "solution": [
   {
@@ -145,27 +180,45 @@
    "what": "Statistical validation (docs/_validate.py): 9 tokens, 9 types, en-modern order 4: reading -1.642 per letter; Verdict: too short.",
    "result": "partial"
   },
-   {
-    "date": "2026-12-12",
-    "kind": "verification",
-    "what": "Write-up for the site: cropped the cipher snip from the LAC image e008465999 (greyscale, 815 x 330 px), built the word-by-word reveal from key.tsv and the transcription, and re-read every figure on the page against NOTES.md and this profile. No new reading or key change; the Brown source row for the two 1891 Caron wires was not rechecked.",
-    "result": "worked"
-   }
+  {
+   "date": "2026-12-12",
+   "kind": "verification",
+   "what": "Write-up for the site: cropped the cipher snip from the LAC image e008465999 (greyscale, 815 x 330 px), built the word-by-word reveal from key.tsv and the transcription, and re-read every figure on the page against NOTES.md and this profile. No new reading or key change; the Brown source row for the two 1891 Caron wires was not rechecked.",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-02",
+   "kind": "key from source",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Mikael Hammarlind (issue #6127): the rule 1000 + day applied to Chateauvert's telegram of 1 March 1891 gives 1001. Evidence: the same sender's telegram of 28 February 1891 begins 'Read with Sir A. P. Caron cypher telegram', and its clear copy fits 1028.",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-02",
+   "kind": "verification",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Review: images e008635907, e008635799 and e008635801 opened; the three values seen on the page images of Slater 1888. 16 words of the telegram of 28 February, looked up in the hill1893 index at 1028, agree with its clear copy. The last word is read lessom, not bessom: Lissom gives 'it', a correction, kept as a hole.",
+   "result": "worked"
+  }
  ],
  "outcome": {
   "class": "read",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
-  "method_basis": "The codebook was known (Matthew Brown, 2021). The private number 1021 was found by trying all 25 000 additives on the seven code words read before any key, and turned out to be Caron's rule 1000 + day.",
-  "key_evidence": "1021 = 1000 + the probable day (21). The same rule reads Macdonald's telegrams to Caron of 2 January and 13 February 1891 (Brown's list) and two telegrams to Colville of July 1889 whose plain text Joseph Pope wrote down in the same letterbook (LAC e008465406, e008465428).",
+  "method_basis": "The codebook was known (Matthew Brown, 2021). The private number 1021 was found by trying all 25 000 additives on the seven code words read before any key, and turned out to be Caron's rule 1000 + day. The telegram of 1 March 1891 was then deciphered with this known rule (1001); see parts.",
+  "key_evidence": "1021 = 1000 + the probable day (21). The same rule reads Macdonald's telegrams to Caron of 2 January and 13 February 1891 (Brown's list) and two telegrams to Colville of July 1889 whose plain text Joseph Pope wrote down in the same letterbook (LAC e008465406, e008465428). For 1891: the telegram of 28 February 1891 from the same sender, with its clear copy of the time, fits 1028 in 16 words looked up.",
   "contribution": [
    "transcription",
    "key recovered"
   ],
   "fraction_read_method": "measured",
-  "fraction_read_source": "reading_caron.md: words inside the cipher marks; a word carrying [ ] is a hole (counted by replay.py)",
+  "fraction_read_source": "reading_caron.md and reading_chateauvert.md: words inside the cipher marks; a word carrying [ ] is a hole (counted by replay.py): 9 of 11 and 3 of 4, 12 of 15.",
   "fraction_read_unit": "words",
-  "fraction_read": 0.818,
+  "fraction_read": 0.8,
   "verification": [
    "key confirms",
    "historical consistency"
@@ -195,8 +248,15 @@
     "who": "prabal",
     "role": "pointer",
     "date": "2026-11",
-    "note": "Undeciphered.ca gives Joseph Pope's contemporary plain texts of Macdonald's telegrams to Colville of 5 and 10 July 1889, which show the same 1000 + day rule (1005, 1010).",
+    "note": "Undeciphered.ca gives Joseph Pope's contemporary plain texts of Macdonald's telegrams to Colville of 5 and 10 July 1889, which show the same 1000 + day rule (1005, 1010). The site also lists the Chateauvert telegram of 1 March 1891 as an open challenge.",
     "source": "https://undeciphered.ca/ciphers/macdonald-colville-1889-jul05-lac555945/"
+   },
+   {
+    "who": "hammarlind",
+    "role": "new cipher with solution",
+    "date": "2027-01-02",
+    "note": "Chateauvert's telegram of 1 March 1891 deciphered with the rule 1000 + day, and the control telegram of 28 February 1891 (with OpenAI AI agents).",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/6127"
    }
   ],
   "key_file": "key.tsv",
@@ -215,6 +275,11 @@
     "item": "The subject and the election are not identified",
     "blocker": "needs-physical-access",
     "detail": "No initiating message was located. The available correspondence on Héritage did not resolve the question."
+   },
+   {
+    "item": "[?it]: the last code word of 1 March 1891 (lessom)",
+    "blocker": "no-key-material",
+    "detail": "Not in the book as written; Lissom, one letter away, gives 'it'. No clear copy or reply is known."
    }
   ],
   "texts": [
@@ -240,6 +305,28 @@
     "read_share": 0.818,
     "floor_used": true,
     "summary": "The subject will go to Parliament next session. The election is said to offer no better chance of success. Nine of eleven cipher words read. [?say] and [?opponent] remain uncertain."
+   },
+   {
+    "doc": "chateauvert-macdonald-1891-03-01",
+    "label": "Victor Chateauvert to Macdonald, 1 March 1891",
+    "transcription": "transcription_chateauvert.txt",
+    "decryption": "decryption_chateauvert.txt",
+    "reading": "reading_chateauvert.md",
+    "state": "read",
+    "language": "en",
+    "cipher_markup": "⟦⟧",
+    "cipher_words": 4,
+    "holes": 1,
+    "read_share": 0.75,
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #6127 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2027-01-02",
+     "note": "Three words make good sense and the key is certain, but the end of the sentence is open."
+    },
+    "summary": "Chateauvert asks whether his cipher message has arrived. He waits for an answer and cannot work without [it].",
+    "note": "3 of 4 code words, exactly the bar of 75%. The last word is corrected from the book and is open."
    }
   ],
   "notes": "Short text qualifying under the floor (eleven cipher words, two holes). Claude Fable 5.2 prepared the reading. Gemini 4 Hydrogen screened pages and Gemini 4 Neon supplied blind transcriptions. OpenAI GPT-6.2 Sol supplied blind readings and review. OpenAI GPT-6.3 Astra reviewed and packaged the work under Craig Vander Galien’s direction. Claude Opus 5.5 rechecked prior art, ran the gates and opened the pull request. No human image check is claimed.",
@@ -254,6 +341,22 @@
    "nulls": {},
    "verdict": "too short",
    "notes": "claimed per-occurrence score -1.642; polyphony 0.0; 2 unread tokens left out; annealer on the real text from random keys reached n/a"
-  }
+  },
+  "parts": [
+   {
+    "label": "Macdonald to Caron, probably 21 July 1890",
+    "records": "e008465999",
+    "method": "key recovered from ciphertext-only",
+    "extent": "complete",
+    "basis": "1021 found by trying all 25,000 numbers on seven code words. 9 of 11 code words."
+   },
+   {
+    "label": "Chateauvert to Macdonald, 1 March 1891",
+    "records": "e008635907",
+    "method": "read with known key",
+    "extent": "complete",
+    "basis": "The rule 1000 + day was known from Brown's list and from the telegram of 1890. 3 of 4 code words."
+   }
+  ]
  }
 }

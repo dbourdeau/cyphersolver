@@ -1,4 +1,13 @@
-# Macdonald to Sir Adolphe Caron, probably 21 July 1890
+# Two telegrams in Slater's code with the private number 1000 + the day: Macdonald to Sir Adolphe Caron, probably 21 July 1890, and Victor Chateauvert to Macdonald, 1 March 1891
+
+Status: read (second telegram added 2 Jan 2027). 12 of 15 code words (80%) in 2 telegrams: 9 of 11 (1890) and 3 of 4 (1891).
+
+| Telegram | Image | Private number | Code words | Read | Holes | Method | Contributed by |
+|---|---|---|---|---|---|---|---|
+| Macdonald to Caron, probably 21 July 1890 | e008465999 | 1021 | 11 | 9 | 2 | key recovered from ciphertext-only | Craig Vander Galien, PR #1984 |
+| Chateauvert to Macdonald, 1 March 1891 | e008635907 | 1001 | 4 | 3 | 1 | read with known key | Mikael Hammarlind, issue #6127 |
+
+## Macdonald to Caron, probably 21 July 1890
 
 > Subject will be submitted to Parliament next session. ⟦You can [?say] election of [?opponent] will not improve chance⟧ of ⟦success⟧.
 
@@ -16,6 +25,20 @@ The rule emerged after the sweep. Matthew Brown’s list gives 1002 for the [2 J
 
 Joseph Pope’s confirmations for Captain Colville give two checks on 1000 plus the day. The [5 July 1889 telegram](https://central.bac-lac.gc.ca/.item/?app=fonandcol&op=img&id=e008465405) and [Pope’s accompanying text](https://central.bac-lac.gc.ca/.item/?app=fonandcol&op=img&id=e008465406) give 1005. [Pope’s second copy](https://central.bac-lac.gc.ca/.item/?app=fonandcol&op=img&id=e008465428) quotes the code and plaintext together and gives 1010. See Prabal Gupta’s [first comparison](https://undeciphered.ca/ciphers/macdonald-colville-1889-jul05-lac555945/) and [second comparison](https://undeciphered.ca/ciphers/macdonald-colville-1889-jul11-lac555988/). This folder is for that key: other telegrams in it would belong here. The telegram to Bowell (5299) uses a fixed 300 and has its own folder, `macdonald1890`.
 
+## Victor Chateauvert to Macdonald, 1 March 1891
+
+> Have you received my cypher message? Awaiting answer. ⟦Can't work without [?it]⟧.
+
+Contributed by Mikael Hammarlind, with OpenAI AI agents ([issue #6127](https://github.com/dbourdeau/cyphersolver/issues/6127), 2 January 2027). Library and Archives Canada, MG 26 A, vol. 498, f. 249665, [e008635907](https://central.bac-lac.gc.ca/.item?app=fonandcol&id=e008635907&op=jpg), Quebec, 6 pm, to Ottawa, to be forwarded. Undeciphered.ca (Prabal Gupta) lists it as unsolved, according to the contributor.
+
+**The key.** 1000 + the day, so 1001. The same sender's telegram of 28 February 1891 ([e008635799](https://central.bac-lac.gc.ca/.item?app=fonandcol&id=e008635799&op=jpg)-800) begins "Read with Sir A.P. Caron cypher telegram" and has a clear copy of the time ([e008635801](https://central.bac-lac.gc.ca/.item?app=fonandcol&id=e008635801&op=jpg), f. 249560-61). The contributor matched five words of it at 1028. The review looked up 16 words at 1028 in the `hill1893` index, and all agree with the clear copy: suffuse Sir, attachment aid, imbecility grand, wholly trunk, cock Canadian, poignant Pacific, blower assistance, disobey damage, refiner prospect, chide bright, cobalt campaign, rome written, raphael unqualified, stupidity signed, mountainous made, abrenunciation Hector. That telegram was deciphered in 1891; it is a control here, not a reading. Its subject is government aid for the Quebec bridge (contributor).
+
+**The code words.** Coemption 04481 - 1001 = 03480 cant; Cologne 24866 - 1001 = 23865 work; Belgrade 24830 - 1001 = 23829 without. All three were seen on the page images of the 1888 printing.
+
+**The last word** is not in the book as written. The contributor reads *bessom* and leaves it open. At the review the first letter looked like l, not like the b of *belgrade* in the same line: *lessom*. *Lissom* is then one letter away (in Morse e is one dot, i is two). Lissom 13386 - 1001 = 12385 "it": "Can't work without it". This is probable, but it is a correction of a whole word from the book, so it is a hole. 3 of 4 code words is exactly the bar of 75%.
+
+Not checked at the review: the last word by a blind reader; the page images for Lissom and It; the page at Undeciphered.ca; Brown's sheet.
+
 ## Transcription doubts
 
 - Day (line 1) — read: 21(?) July, checked: image, decode, transcription. 20 is possible. One reader also suggested 28. The offset and sequence favour 21.
@@ -23,11 +46,13 @@ Joseph Pope’s confirmations for Captain Colville give two checks on 1000 plus 
 - Third code word — read: sluttish(?) → [?say], checked: image, decode, transcription. Blind readings included shuttle, shuttlecock and shuttled. Sluttish was chosen with the offset known.
 - Sixth code word — read: pieced(?) → [?opponent], checked: image, decode, transcription. The alternatives are *pieced* and *pierced*. The latter gives *opportunity*. The sense favours *opponent* but the ink cannot decide.
 - Last code word — read: unbrotherly, checked: image, decode, transcription. A blind reader chose it with high confidence. The initial reading also considered unbrokenly. The combination *chance of success* fits the clear “of”.
+- 1 March 1891, last code word — read: lessom → [?it], checked: image, decode, transcription. The contributor reads bessom. Hole.
 
 ## Remaining gaps
 
 - **illegible** — positions three and six need a clearer impression or a contemporary reading.
 - **needs-physical-access** — the initiating message, election and subject have not been identified. A received copy or incoming Caron letter could resolve these questions.
+- **no-key-material** — the last code word of 1 March 1891 (*lessom*): not in the book as written, and no clear copy or reply is known.
 
 ## Escalation
 
@@ -40,7 +65,7 @@ Joseph Pope’s confirmations for Captain Colville give two checks on 1000 plus 
 
 ## Prior work and credit
 
-Matthew Brown identified Macdonald's use of Slater and published both 1891 Caron parallels. Prabal Gupta's Undeciphered.ca records Joseph Pope's contemporary Colville readings. The reproducibility check uses Brice Dudout's hill1893 index and corrections and the Cyphersolver English lexicon. Library and Archives Canada supplied the telegram images. The Internet Archive hosts the University of Toronto Slater copy. Craig Vander Galien contributes this telegram and reading.
+Matthew Brown identified Macdonald's use of Slater and published both 1891 Caron parallels. Prabal Gupta's Undeciphered.ca records Joseph Pope's contemporary Colville readings. The reproducibility check uses Brice Dudout's hill1893 index and corrections and the Cyphersolver English lexicon. Library and Archives Canada supplied the telegram images. The Internet Archive hosts the University of Toronto Slater copy. Craig Vander Galien contributes the telegram of 1890 and its reading. Mikael Hammarlind contributes the telegram of 1 March 1891 (issue #6127).
 
 ## AI disclosure
 

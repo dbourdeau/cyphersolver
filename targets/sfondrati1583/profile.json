@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "byu-vault-mss-771",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Brigham Young University, L. Tom Perry Special Collections, Vault MSS 771 (Sfondrati Family Papers, 5 selected items: Items 6, 16, 21 + inline transitions of Item 19 + 2-line excerpt of Item 26; catalogue 2077)",
    "date": "14 Aug - 26 Sep 1583",
    "year": 1583,
@@ -41,7 +41,7 @@
   },
   {
    "id": "byu-vault-mss-518-f3-i2",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Brigham Young University, L. Tom Perry Special Collections, Vault MSS 518 (Paolo Sfondrati correspondence), Folder 3, Item 2 (catalogue 2518)",
    "date": "5 Oct 1583",
    "year": 1583,
@@ -197,7 +197,7 @@
   },
   {
    "id": "byu-771-item25",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Brigham Young University, L. Tom Perry Special Collections, Vault MSS 771, item 25 (SCMisc 50288-50291; catalogue 2077)",
    "date": "15 September 1583",
    "year": 1583,
@@ -794,6 +794,108 @@
     "image_quality": "fair",
     "notes": "One AI reader (Claude, for the contributor) who knew the cipher. No person has compared it with the image."
    }
+  },
+  {
+   "id": "byu-771-item07",
+   "read": "read",
+   "shelfmark": "Brigham Young University, L. Tom Perry Special Collections, Vault MSS 771, item 7 (SCMisc 50676-50678; catalogue 2077)",
+   "date": "20 August 1583",
+   "year": 1583,
+   "country": "Italy",
+   "language": "Spanish",
+   "pages": 3,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 238,
+    "distinct": 113,
+    "unit": "code groups",
+    "measured": true,
+    "file": "items_7_9_15/transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://cdm15999.contentdm.oclc.org/digital/collection/SCMisc/id/50676",
+    "image_quality": "good",
+    "notes": "Two copies by the same model and a partial copy (all 16 cipher lines of item 7, lines 1-12 of p. 2 of item 9, 20 cipher lines of item 15, and 80 spot checks) by a second model; every difference and open word checked on the scans. No person has checked the reading."
+   },
+   "route": "Milan → Turin",
+   "places": {
+    "from": "Milan",
+    "to": "Turin"
+   }
+  },
+  {
+   "id": "byu-771-item09",
+   "read": "read",
+   "shelfmark": "Brigham Young University, L. Tom Perry Special Collections, Vault MSS 771, item 9 (SCMisc 50680-50683; catalogue 2077)",
+   "date": "29 August 1583",
+   "year": 1583,
+   "country": "Italy",
+   "language": "Spanish",
+   "pages": 4,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 1406,
+    "distinct": 299,
+    "unit": "code groups",
+    "measured": true,
+    "file": "items_7_9_15/transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://cdm15999.contentdm.oclc.org/digital/collection/SCMisc/id/50680",
+    "image_quality": "good",
+    "notes": "Two copies by the same model and a partial copy (all 16 cipher lines of item 7, lines 1-12 of p. 2 of item 9, 20 cipher lines of item 15, and 80 spot checks) by a second model; every difference and open word checked on the scans. No person has checked the reading."
+   },
+   "route": "Milan → Turin",
+   "places": {
+    "from": "Milan",
+    "to": "Turin"
+   }
+  },
+  {
+   "id": "byu-771-item15",
+   "read": "read",
+   "shelfmark": "Brigham Young University, L. Tom Perry Special Collections, Vault MSS 771, item 15 (SCMisc 50239-50242; catalogue 2077)",
+   "date": "2 September 1583",
+   "year": 1583,
+   "country": "Italy",
+   "language": "Spanish",
+   "pages": 4,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 650,
+    "distinct": 198,
+    "unit": "code groups",
+    "measured": true,
+    "file": "items_7_9_15/transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://cdm15999.contentdm.oclc.org/digital/collection/SCMisc/id/50239",
+    "image_quality": "good",
+    "notes": "Two copies by the same model and a partial copy (all 16 cipher lines of item 7, lines 1-12 of p. 2 of item 9, 20 cipher lines of item 15, and 80 spot checks) by a second model; every difference and open word checked on the scans. No person has checked the reading."
+   },
+   "route": "Milan → Turin",
+   "places": {
+    "from": "Milan",
+    "to": "Turin"
+   }
   }
  ],
  "system": {
@@ -1158,10 +1260,16 @@
    ],
    "what": "Carlos Ortega applied the key to Mendoza's letter of 21 June 1587, EST,LEG,1419,5 and its duplicate 7 (issue #5944: 521 of 540 and 530 of 545 words), and to two letters of Olivares, 1418,81 and 82 (issue #5948: 176 of 198 and 77 of 87). Our decoder gives the same Spanish from the copies.",
    "result": "worked"
+  },
+  {
+   "date": "2027-01-02",
+   "kind": "transcription",
+   "what": "Issues #6073 and #6082 (Craig Vander Galien, with Gemini and Claude): item 25 copied twice more without the key; code words that are sure in merged folders put into all readings (reading_2077.md 1,504/1,820, reading_2518.md 159/204, items_5493 1,298/1,511); items 7, 9 and 15 copied and deciphered (1,064/1,290). Counts and key output confirmed by the reviewer's own script.",
+   "result": "worked"
   }
  ],
  "outcome": {
-  "class": "read in part",
+  "class": "read",
   "key": "partial",
   "method": "key recovered from ciphertext-only",
   "method_basis": "The factored syllabary and short-word layer were recovered from the cipher token stream of #2077 via assisted SA (f=e seeded; no clear passages used as solver cribs, with inline clear framing checked afterward for context) and manual/scan refinement, and confirmed by blind pre-revision transfer to held-out companion #2518 (88.54% mapped; 89.16% under revised joint key.tsv). The letters of items_5493, doria1585, olivares1585, genova1582, genova1416_161, genova1582_171_172 and doria1582 were deciphered with this key.",
@@ -1204,10 +1312,10 @@
    },
    "notes": "Custom order-5 DenseLM ('es-golden-age-nospace', unboosted lang/lexicons/es.json.gz, clm.norm j->i/v->u, var > 1e-12 guard; mutated all-'e' and all-'a' key.tsv negative controls without CLI flags both returned DECISION: FAIL exit=1). Headline numbers above are #2077 v2 alone (3,116 tokens, 413 types, 2,874/3,116 = 92.23% mapped, 6,196 chars, WordHit 0.9444, Cov4 z=+8.53/+30.26, Cov5 z=+8.30/+39.23, p=0.0050; combined inventory across #2077+#2518 is 3,439 tokens and 431 types). Companion #2518 is reported separately in validation.txt: pre-revision transfer (286/323 = 88.54%, 632 chars) LM/ch -2.2090, WordHit 0.9330, Shuf-Key z=+8.54, Shuf-Strm z=+17.05 (p=0.0050); revised joint key.tsv (288/323 = 89.16%, 638 chars) LM/ch -2.2203, WordHit 0.9333, Shuf-Key z=+8.54, Shuf-Strm z=+17.36 (p=0.0050). Cyphersolver standard order-4 refitting test (docs/_validate.py) separately returns PASS on #2077 (-2.074 vs best of 6 shuffled-ciphertext refits -2.385) and UNDERDETERMINED on short #2518 (-2.178 vs -1.980)."
   },
-  "fraction_read": 0.8606,
+  "fraction_read": 0.8836,
   "fraction_read_unit": "words",
   "fraction_read_method": "measured",
-  "fraction_read_source": "reading_2077.md (1,272/1,768 = 0.719, 496 holes, clear_markup=⟨⟩) and reading_2518.md (128/196 = 0.653, 68 holes, clear_markup=⟨⟩) measured identically by word_audit.py and research/reading_audit/v10_relabel.py (combined 1,400/1,964 = 0.713 sure cipher words). With items_5493 (1,234 of 1,519) and doria1585 (545 of 565): 3,179 of 4,048. With olivares1585 (1,741 of 1,793) and genova1582 (285 of 320): 5,205 of 6,161. With genova1416_161 (nos. 161 and 160: 642 of 663 and 53 of 57), genova1582_171_172 (407 of 506 and 37 of 49) and doria1582 (550 of 649): 6,894 of 8,085. With mendoza1587 (no. 5: 521 of 540; its duplicate no. 7, 530 of 545, is left out) and olivares1585/nos81_82 (176 of 198 and 77 of 87): 7,668 of 8,910. In genova1582_171_172 and doria1582 only the certain words count, so the 106 code words with a value published before are holes there; counted as in olivares1585 and genova1582 the sum would be 7,000 of 8,085. Item 26 p. 1 L01-L02 is in reading_2077.md and in items_5493, so these two lines are counted twice.",
+  "fraction_read_source": "reading_2077.md (1,272/1,768 = 0.719, 496 holes, clear_markup=⟨⟩) and reading_2518.md (128/196 = 0.653, 68 holes, clear_markup=⟨⟩) measured identically by word_audit.py and research/reading_audit/v10_relabel.py (combined 1,400/1,964 = 0.713 sure cipher words). With items_5493 (1,234 of 1,519) and doria1585 (545 of 565): 3,179 of 4,048. With olivares1585 (1,741 of 1,793) and genova1582 (285 of 320): 5,205 of 6,161. With genova1416_161 (nos. 161 and 160: 642 of 663 and 53 of 57), genova1582_171_172 (407 of 506 and 37 of 49) and doria1582 (550 of 649): 6,894 of 8,085. With mendoza1587 (no. 5: 521 of 540; its duplicate no. 7, 530 of 545, is left out) and olivares1585/nos81_82 (176 of 198 and 77 of 87): 7,668 of 8,910. In genova1582_171_172 and doria1582 only the certain words count, so the 106 code words with a value published before are holes there; counted as in olivares1585 and genova1582 the sum would be 7,000 of 8,085. Item 26 p. 1 L01-L02 is in reading_2077.md and in items_5493, so these two lines are counted twice. After the fuller readings of issue #6073 (reading_2077.md 1,504 of 1,820, reading_2518.md 159 of 204, items_5493 1,298 of 1,511): 7,995 of 8,962. With items_7_9_15 (items 7, 9 and 15 of MSS 771: 116 of 136, 639 of 799 and 309 of 355 = 1,064 of 1,290): 9,059 of 10,252.",
   "codes_open": {
    "open": 91,
    "total": 102,
@@ -1311,6 +1419,13 @@
     "source": "https://github.com/dbourdeau/cyphersolver/issues/5944",
     "note": "Carlos Ortega, with Claude: EST,LEG,1419,5 and 7 (issue #5944) and 1418,81 and 82 (issue #5948), copies, readings and translations with the known key.",
     "covers": "Mendoza 1587; Olivares 1418,81 and 82"
+   },
+   {
+    "who": "vandergalien",
+    "role": "solution",
+    "date": "2027-01-02",
+    "note": "Craig Vander Galien, with Gemini and Claude: items 7, 9 and 15 of MSS 771, copies, readings and translations with the known key (following Brice Dudout's first decodings of items 7 and 9 and test of N = m on item 15 in #1017).",
+    "covers": "Vault MSS 771 items 7, 9 and 15"
    }
   ],
   "key_file": [
@@ -1326,7 +1441,7 @@
    {
     "item": "Unglossed semantic nomenclators and literal numerals (91 open types: 242 mechanical tokens in #2077, 35 mechanical tokens in #2518, total 277)",
     "blocker": "open-codes",
-    "detail": "Tier-A/Tier-B codes ({sim?}, {hom?}, {him?}, {58=?}, {cem?}, {98e=^?}, {ful?}, {sa?}, {95?}, {Si?}, {xol?}, {hol?}, {Co?}, {71=^?}, {21=?}, {38=?}, {48=?}, etc.) and literal-numeral overbars (~) remain explicitly bracketed pending an archival key sheet or contemporary decipherment (such as BYU Vault MSS 518 f. 4 item 24, pointer 54152, or DECODE R9318)."
+    "detail": "Counts of the first edition. sim, hom, him, 58=, cem, ful, sa, 95, Si, hol, Co and 48= have since been read from other letters; {xol?}, {71=^?}, {21=?}, {38=?} and others, and literal-numeral overbars (~), stay bracketed pending a key sheet or a contemporary decipherment (such as BYU Vault MSS 518 f. 4 item 24, pointer 54152, or DECODE R9318)."
    },
    {
     "item": "Three bleached water-stain lacunae on #2518 p. 1 L01-L03 ([stain]) and ambiguous cursive strokes / graphic collisions (268 repaired words + 30 uncertain spans)",
@@ -1339,9 +1454,14 @@
     "detail": "Brice Dudout's frozen test of o = n on MSS 771 items 7, 13, 18 (29 Nov 2026) had no power (0 occurrences); looped l = d is in key_addendum_2026-12-01.tsv graded probable (3 of 4 through restorations). N = m (18/24 on held-out item 15) and bare N = me are in the key since 1 Dec 2026."
    },
    {
-    "item": "items_5493: 285 words",
+    "item": "items_5493: 213 words; reading_2077.md: 316; reading_2518.md: 45",
     "blocker": "open-codes",
-    "detail": "code words without a known meaning, slips of the clerk, one sign for o and da, and the second clerk’s own signs in item 25; the alphabetical order found on the Doria letter narrows the code words"
+    "detail": "Each is in items_5493/gaps.tsv with its signs and the reason."
+   },
+   {
+    "item": "items_7_9_15: 226 words",
+    "blocker": "open-codes",
+    "detail": "Each is in items_7_9_15/gaps.tsv: 86 need a sign value the key does not give, 74 are doubtful on the scan, 34 are written so by the clerk, 20 are open code words, 12 need l = d, only probable."
    },
    {
     "item": "doria1585: 9 words on a doubtful sign or a code word that is only probable, and the code ne",
@@ -1441,20 +1561,21 @@
     "transcription": "transcript_2077_v2.txt",
     "reading_review": {
      "grade": "B",
-     "by": "OpenAI Codex (AI text review)",
-     "date": "2026-11-28",
-     "note": "Across the selected MSS 771 passages the dealings at Asti, the instructions about Montmorency, and the timing of a remittance can be followed. The identities behind {sim?} and {hom?} and the amounts behind unresolved groups remain open. The Milan dates in clear do not contribute to the cipher reading. Compared the filed decryption, reading and translation; no manuscript image check."
+     "by": "PR review of #6073 and #6082 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2027-01-02",
+     "note": "Whole letters can now be followed, with sim, hom and him read as Vuestra Señoria, Su Alteza and Su Majestad; scattered open code words, slips and amounts remain. Compared with the key output by script; no manuscript image check. No person has checked it."
     },
     "decryption": "decryption_2077.txt",
     "reading": "reading_2077.md",
     "translation": "translation_2077.md",
     "language": "es",
-    "state": "read in part",
-    "read_share": 0.719,
+    "state": "read",
+    "read_share": 0.8264,
     "clear_markup": "⟨⟩",
-    "summary": "Governor of Milan Terranova writes to Ambassador Sfondrati in Turin across Aug-Sep 1583 on the arrival of Anne, Duc de Joyeuse (independently in clear in Item 7) and news of the Duke of Nevers, reinforcing Turin's garrison with infantry, refuting Asti troop rumors while confirming secret contingency plans in case of Duke Charles Emmanuel I's death, expressing astonishment at a reported offer of 100,000 [ducados] of income to Marshal Henri de Montmorency (corroborated by Joan Davies, AGS Estado 1258 ff. 165-166, Alessandro Constantino and Ferrante Pagano), and proposing to send the original Montmorency draft and signed note to Philip II via Gian Andrea Doria's {ca^?} and Terranova's son Don Pedro de Aragón (including the restored clause on Ferrante traveling in Don Pedro's company) while querying an Italian marginal clause on 2-3 maritime fortresses.",
-    "cipher_words": 1768,
-    "holes": 496
+    "summary": "Governor of Milan Terranova writes to Ambassador Sfondrati in Turin across Aug-Sep 1583 on the arrival of Anne, Duc de Joyeuse (independently in clear in Item 7) and news of the Duke of Nevers, reinforcing Turin's garrison with infantry, refuting Asti troop rumors while confirming secret contingency plans in case of Duke Charles Emmanuel I's death, expressing astonishment at a reported offer of 100,000 [ducados] of income to Marshal Henri de Montmorency (corroborated by Joan Davies, AGS Estado 1258 ff. 165-166, Alessandro Constantino and Ferrante Pagano), and proposing to send the original Montmorency draft and signed note to Philip II via Prince Doria's {ca^?} and Terranova's son Don Pedro de Aragón (including the restored clause on Ferrante traveling in Don Pedro's company) while querying an Italian marginal clause on 2-3 maritime fortresses.",
+    "cipher_words": 1820,
+    "holes": 316
    },
    {
     "doc": "byu-vault-mss-518-f3-i2",
@@ -1462,20 +1583,21 @@
     "transcription": "transcript_2518.txt",
     "reading_review": {
      "grade": "B",
-     "by": "OpenAI Codex (AI text review)",
-     "date": "2026-11-28",
-     "note": "The cipher passage says that it was impossible to advance the timing and refers to someone being safe. The intended sender, bearer and amount are obscured by unresolved codes. The itinerary via St Gotthard and the October date come from the clear framing. They do not establish additional key values. Compared the filed decryption, reading and translation; no manuscript image check."
+     "by": "PR review of #6073 and #6082 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2027-01-02",
+     "note": "The passage builds sentences from beginning to end; the amount, the word for the messenger and a few code words stay open, and three places are lost in a stain. Compared with the key output by script; no manuscript image check. No person has checked it."
     },
     "decryption": "decryption_2518.txt",
     "reading": "reading_2518.md",
     "translation": "translation_2518.md",
     "language": "es",
-    "state": "read in part",
-    "read_share": 0.653,
+    "state": "read",
+    "read_share": 0.7794,
     "clear_markup": "⟨⟩",
-    "summary": "Held out blind during #2077 recovery (88.54% pre-revision transfer; 89.16% revised joint key.tsv), Terranova coordinates 5,000 currency units by 10 October, explains why urgent royal matters delayed dispatching the courier to [Madrid] with the [packet], and writes to Genoa to [Ambassador] Don Pedro de [Mendoza] so the frigate is [captained] by a trustworthy {hol?}; a clear postscript cites Pompeo della Croce on a traveler crossing the St. Gotthard Pass toward Varese.",
-    "cipher_words": 196,
-    "holes": 68
+    "summary": "Held out blind during #2077 recovery (88.54% pre-revision transfer; 89.16% revised joint key.tsv), Terranova coordinates 5,000 currency units by 10 October, explains why urgent royal matters delayed dispatching the courier to [Madrid] with the [packet], and writes to Genoa to [Ambassador] Don Pedro de [Mendoza] so the frigate is [captained] by a person of the same qualities; a clear postscript cites Pompeo della Croce on a traveler crossing the St. Gotthard Pass toward Varese.",
+    "cipher_words": 204,
+    "holes": 45
    },
    {
     "doc": "byu-771-item12",
@@ -1486,9 +1608,9 @@
     "translation": "items_5493/translation.md",
     "state": "read",
     "language": "es",
-    "cipher_words": 422,
-    "holes": 92,
-    "read_share": 0.782,
+    "cipher_words": 417,
+    "holes": 66,
+    "read_share": 0.8417,
     "floor_used": false,
     "reading_review": {
      "grade": "B",
@@ -1508,9 +1630,9 @@
     "translation": "items_5493/translation.md",
     "state": "read",
     "language": "es",
-    "cipher_words": 64,
-    "holes": 15,
-    "read_share": 0.7656,
+    "cipher_words": 63,
+    "holes": 12,
+    "read_share": 0.8095,
     "floor_used": false,
     "reading_review": {
      "grade": "B",
@@ -1530,9 +1652,9 @@
     "translation": "items_5493/translation.md",
     "state": "read",
     "language": "es",
-    "cipher_words": 588,
-    "holes": 81,
-    "read_share": 0.8622,
+    "cipher_words": 585,
+    "holes": 69,
+    "read_share": 0.8821,
     "floor_used": false,
     "reading_review": {
      "grade": "B",
@@ -1553,8 +1675,8 @@
     "state": "read",
     "language": "es",
     "cipher_words": 66,
-    "holes": 10,
-    "read_share": 0.8485,
+    "holes": 9,
+    "read_share": 0.8636,
     "floor_used": false,
     "reading_review": {
      "grade": "B",
@@ -1572,20 +1694,20 @@
     "decryption": "items_5493/decryption.txt",
     "reading": "items_5493/reading.md",
     "translation": "items_5493/translation.md",
-    "state": "read in part",
+    "state": "read",
     "language": "es",
-    "cipher_words": 201,
-    "holes": 61,
-    "read_share": 0.6965,
+    "cipher_words": 202,
+    "holes": 32,
+    "read_share": 0.8416,
     "floor_used": false,
     "reading_review": {
      "grade": "B",
-     "by": "PR review of #5493 (AI agent, for the maintainers); not a person",
+     "by": "PR review of #6073 and #6082 (AI agent, for the maintainers); not a person",
      "reader_kind": "model",
-     "date": "2026-12-30",
-     "note": "Sentences hold together, with open code words and restored words in between. No person has checked it."
+     "date": "2027-01-02",
+     "note": "Coherent from sentence to sentence; open words are scattered. The sign read as que was seen on the scan. No person has checked it."
     },
-    "summary": "Constantino’s report, and troops said to be raised in a place that is not read; the news is not sure."
+    "summary": "Constantino’s report, and troops said to be raised in a place that may be Burgundy; the news is not sure."
    },
    {
     "doc": "byu-771-item26",
@@ -1597,8 +1719,8 @@
     "state": "read",
     "language": "es",
     "cipher_words": 178,
-    "holes": 26,
-    "read_share": 0.8539,
+    "holes": 25,
+    "read_share": 0.8596,
     "floor_used": false,
     "reading_review": {
      "grade": "B",
@@ -2006,9 +2128,54 @@
     "cipher_words": 87,
     "holes": 10,
     "read_share": 0.8851
+   },
+   {
+    "doc": "byu-771-item07", "reading_review": {"grade": "B", "by": "PR review of #6082 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2027-01-02", "note": "Coherent sentences; one name (dim) and a few words open. No person has checked it."},
+    "label": "Vault MSS 771 item 7, 20 August 1583",
+    "transcription": "items_7_9_15/transcription.txt",
+    "decryption": "items_7_9_15/decryption.txt",
+    "reading": "items_7_9_15/reading.md",
+    "translation": "items_7_9_15/translation.md",
+    "state": "read",
+    "language": "es",
+    "cipher_words": 136,
+    "holes": 20,
+    "read_share": 0.8529,
+    "floor_used": false,
+    "summary": "Don Carlo d'Aragona asks what the Duke of Savoy wants done while La Valette's lieutenant is there with troops, notes that the person announced by Don Bernardino de Mendoza, who comes from 'that Queen' about a prisoner of the Inquisition at Milan, has not arrived, and reports that Doctor Rizzi has been given 5,000 [escudos] and will depart at once."
+   },
+   {
+    "doc": "byu-771-item09", "reading_review": {"grade": "B", "by": "PR review of #6082 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2027-01-02", "note": "A long letter that can be followed throughout; 160 open words are scattered, most of them common words with a doubtful sign. No person has checked it."},
+    "label": "Vault MSS 771 item 9, 29 August 1583",
+    "transcription": "items_7_9_15/transcription.txt",
+    "decryption": "items_7_9_15/decryption.txt",
+    "reading": "items_7_9_15/reading.md",
+    "translation": "items_7_9_15/translation.md",
+    "state": "read",
+    "language": "es",
+    "cipher_words": 799,
+    "holes": 160,
+    "read_share": 0.7997,
+    "floor_used": false,
+    "summary": "Don Carlo d'Aragona replies to seven letters of 21-28 August on the Duke of Savoy's illness, the death of chamber servant Domingo, talks with the Duke of Joyeuse over the Lorraine marriage and Montmorency, Constantino's delay, watching Lyon, a note from [Captain] [Antonio] [Caresana], Doctor Rizzi's arrival, the Englishman who came about the imprisoned man, and Isunza's passage to Genoa."
+   },
+   {
+    "doc": "byu-771-item15", "reading_review": {"grade": "B", "by": "PR review of #6082 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2027-01-02", "note": "Coherent sentences; open words are scattered. No person has checked it."},
+    "label": "Vault MSS 771 item 15, 2 September 1583",
+    "transcription": "items_7_9_15/transcription.txt",
+    "decryption": "items_7_9_15/decryption.txt",
+    "reading": "items_7_9_15/reading.md",
+    "translation": "items_7_9_15/translation.md",
+    "state": "read",
+    "language": "es",
+    "cipher_words": 355,
+    "holes": 46,
+    "read_share": 0.8704,
+    "floor_used": false,
+    "summary": "Don Carlo d'Aragona rejoices at His Highness's recovery, urges securing Asti for His Majesty without raising arms while making quiet preparations in case of a bad outcome, welcomes the arrangement for Constantino to come in disguise and asks that secret papers be burned if needed, and in a cipher postscript asks what security can be had in Asti."
    }
   ],
-  "notes": "Factored syllabary and short-word layer of a 1583 Spanish Milanese chancery cipher (matching Tomokiyo's Cg.12 note at https://cryptiana.web.fc2.com/code/spanish3.htm) recovered from #2077 (5 selected items of BYU Vault MSS 771) and verified by transfer to companion #2518 (BYU Vault MSS 518 f. 3 item 2); both documents classify honestly as read in part (0.719 and 0.653, combined 0.713) with all open nomenclators, Grade-3 singletons, absorbed open signs, and repairs explicitly bracketed.",
+  "notes": "Factored syllabary and short-word layer of a 1583 Spanish Milanese chancery cipher (matching Tomokiyo's Cg.12 note at https://cryptiana.web.fc2.com/code/spanish3.htm) recovered from #2077 (5 selected items of BYU Vault MSS 771) and verified by transfer to companion #2518 (BYU Vault MSS 518 f. 3 item 2); in the first edition 0.719 and 0.653 of the words, since 2 January 2027 0.826 and 0.779, with all open nomenclators, Grade-3 singletons, absorbed open signs, and repairs explicitly bracketed.",
   "key_evidence": "The key was made on Terranova's letters of 1583 (MSS 771) and then opened letters it was not made from: MSS 518 f. 3 item 2 (88.5% of signs before any revision), item 25 of MSS 771 in a blind test, and letters of three other writers at Simancas (Doria, Olivares, Mendoza). On each letter of olivares1585 and genova1582 it scores above every one of 200 shuffled tables. On no. 161 of leg. 1416 the decode agrees with the clear copy of 1582 at 0.750 of the letters with the published key alone and at 0.904 with values learnt on other paragraphs of the same letter (best of 200 shuffled keys 0.375)."
  }
 }

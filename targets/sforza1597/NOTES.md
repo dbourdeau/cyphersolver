@@ -249,7 +249,7 @@ The write-up page (`docs/sforza1597.html`) covers R5464; it now names the contri
 ## Contributed readings (PR #928, merged 24 Nov 2026)
 24 Nov 2026: PR #928 (prabal-rje) added strictly aligned Italian readings with English translations of R5416, R5439, R5453 and R5456 (`outside_prabal-rje_2026-11-19/readings/`), on his keys from the ciphertext of 19 Nov (family D: R5416, R5456; J: R5439; I: R5453 pp. 1-2). Our review recounted them with its own aligner against `key/*_decode.txt`: R5439 145 words, 122 sure, 23 holes; R5453 158, 131, 27; R5416 166, 131, 35; R5456 136, 98, 38 (482 of 605 in all), no unmarked departure; with each bare [...] sized from the decode (an estimate) 122 of 157, 131 of 167, 131 of 167 and 98 of 139. All four read as coherent Italian sentences (the reviewer's grade B for each; a model's reading, the rows not checked against the DECODE images). `profile.json` is not yet updated: the four texts stay "decoded, not read" and the class, method and parts are unchanged, because the readings stand on three keys (D, I, J; catalogue 2402, 2407, 2408), and whether to fold them as parts of this box-level target or split each family into a target of its own is an owner decision under the one-key rule, to be taken with the two keys of `targets/sforza1598` (PR #929).
 
-2 Jan 2027: **R5416 and R5456 are read and have moved to `targets/sarzana1477`**. Mikael Hammarlind (issues #6045 and #6061) read them with the Sarzana key `keyB2.json`, unchanged: 146 of 166 and 128 of 139 cipher words. Family D (catalogue 2402) is therefore the key of catalogue 2629, without R5419, which has its own key (`targets/r5419`, read, 1 Jan 2027). R5430 of family A (catalogue 2399) is read in `targets/r5430` (PR #6054, 270 of 298 words). The decodes of these letters in this folder are Prabal Gupta's earlier work and stay here under his name.
+2 Jan 2027: **R5416 and R5456 are read and have moved to `targets/sarzana1477`**. Mikael Hammarlind (issues #6045 and #6061) read them with the Sarzana key `keyB2.json`, unchanged: 146 of 166 and 128 of 139 cipher words. Family D (catalogue 2402) is therefore the key of catalogue 2629, without R5419, which has its own key (`targets/r5419`, read, 1 Jan 2027). The six letters of family A (catalogue 2399, R5425 to R5430) are read in `targets/r5430` (Andrew Aymeloglu, PR #6054, 3,245 of 3,411 words; first key and partial readings by Prabal Gupta, November 2026). The decodes of these letters in this folder are Prabal Gupta's earlier work and stay here under his name.
 
 ## 12 Dec 2026. Parallel manuscript text on R5391
 
@@ -386,7 +386,7 @@ His files, unchanged (MIT): `outside_KubaFracek_2026-12-17/r5464/` (commit 47801
 - the sign before *Quanto* (1.46; the sheet gives z, no sense) and a faint stroke in 1.02, left out - blocker: illegible; two marks with no readable value on the DECODE image
 - the 10 marked places (*[l<h]a*, *h[a<l]rà* and eight supplied letters; *[r]eferire* under a hole) - blocker: illegible; the clerk's slips and a hole, the cipher has no other sign there
 - sign list by one AI-assisted reader who knew the earlier text (four rows corrected and re-checked by him) - blocker: workable; a blind second transcription of a sample of rows on the DECODE image
-- the box's other letters (R5415, R5421, R5432, R5439, R5445, R5453 decoded, not read; R5416, R5419, R5430 and R5456 are read in their own folders, `sarzana1477`, `r5419` and `r5430`; the rest unread) - blocker: workable; each key family is owed its own entry and reading
+- the box's other letters (R5415, R5421, R5432, R5439, R5445, R5453 decoded, not read; R5416, R5419, R5425 to R5430 and R5456 are read in their own folders, `sarzana1477`, `r5419` and `r5430`; the rest unread) - blocker: workable; each key family is owed its own entry and reading
 - the printed volumes not opened (*Dispacci sforzeschi da Napoli* II, ed. Senatore, 4 July 1458 - 30 Dec 1459; Cerioni 1970; Federico's published letters): an edition or calendar of R5464, or a dispatch that dates it - blocker: needs-physical-access; not online in full (web search of 17 Dec 2026 found none of them)
 
 ## Escalation (R5464)
@@ -468,3 +468,23 @@ His reports, not checked on the image (DECODE needs a login) and with no transcr
   of R5460) gives 21 of 133 groups by shape and no text.
 - By eye no other record of catalogue 2405 has the four-sign group. That does not exclude a shared key.
 Next: one agreed sign list, posted as a file, then the key sheets of Albertoni 97 with geometric signs.
+
+## 2 Jan 2027: R5446 and R5452 (catalogue 2405), tests by Mikael Hammarlind, no reading (issues #6074 and #6114)
+
+His reports (work by Muse, Meta AI), not checked on the image (DECODE needs a login) and with no transcription posted:
+- **R5446** (no. 146, clear text and cipher mixed; verso with the address only). He describes it as a letter of Bianca Maria Visconti to Francesco
+  Sforza; DECODE gives no names and the ground is not stated. Transcription of 1,095 signs in 51 forms, 3 illegible, SHA-256
+  `a598e7d8e474ce252421d4efc82302a6e8f14d495f1826290554b9d7ce22549e`.
+- R5436 (no. 136, clear, headed "da cifra") is not its plain text: none of 16 clear segments of three words or more occurs in it, and the matter differs.
+- Six keys of Albertoni 97 (DECODE R2853), matched by the shape of the signs, give no text: P25 left ("Cum Ill.ma dna Blanchamaria Vicecomite"; value for
+  79.6% of the signs), P27 right (Francesco Sforza, 26.6%), P99 left (31 January 1459, 63.9%), P71 right (1460, 46.9%), and the two keys of P107 right
+  (King Ferdinand, 51.3% and 27.7%). In each test a shuffled key does better. Between 19 and 38 of the 51 forms had no partner on the sheet, so
+  these tests are strong evidence against the keys only as far as the two sign lists were matched rightly. P107 left is the key of `targets/forlivio1459`.
+- A homophonic solver that read a made-up text of the same size (47 of 51 signs) found nothing: 14.4% of the signs in words. He suggests that the common signs are words or names.
+- **R5452** (no. 152): only 24 cipher groups (107 characters, 21 different, 89 of them figures or +) in lines 2, 4 and 5 of a clear page of 261 words, which begins
+  and ends in mid-sentence. SHA-256 `1fa74c2b84db7eb905255336c6d5326ca4e9baac3d51f62f3df667f46ab04123`. The words between the lines are the writer's own additions,
+  not a decipherment. One group (2e) occurs twice. The Sarzana key he calls B2 (cart. 1598) gives values to 9 of 21 signs and no text.
+- None of the 24 groups occurs in R5473 (5,965 signs): that letter uses cursive letters, no figures. So R5452 and R5472-R5474 do not share a sign set, which is a reason to
+  separate R5452 from the "letters-and-numerals" group; a common key is not excluded.
+- In his labels for R5473, kz and k3 are one sign (159 places).
+Next: the two transcriptions posted as files; for R5446 a solver that allows signs for whole words.

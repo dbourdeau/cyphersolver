@@ -6,6 +6,8 @@ Repeats the figures of MEASURE.txt from the files in ../transcriptions.
 Run:  python key_test.py quijote.txt
   quijote.txt  Don Quijote, Project Gutenberg #2000, plain text UTF-8 (the same
                file is in the Zenodo record 10.5281/zenodo.25595075)
+Only t1 to t3, which use the numbers 01 to 52. t4 to t6, added on 2 January 2027, give the
+other two rows (A, V) and are not in this test.
 Needs numpy. Takes less than a minute.
 """
 import itertools, re, sys, unicodedata
@@ -68,7 +70,7 @@ def name(key):
 
 def main():
     lm = model(sys.argv[1])
-    files = sorted((Path(__file__).resolve().parent.parent / "transcriptions").glob("t*.txt"), key=lambda f: int(f.stem[1:]))
+    files = sorted((Path(__file__).resolve().parent.parent / "transcriptions").glob("t[1-3].txt"), key=lambda f: int(f.stem[1:]))
     w = {f.stem: windows(f) for f in files}
     key = [ord(c) - 65 for c in KEY[:ROWS]]
     assert all(v.max() < 26 * ROWS for v in w.values() if len(v))

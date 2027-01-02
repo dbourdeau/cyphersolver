@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "target": "diaz1911",
- "title": "President Porfirio Díaz and General Juan A. Hernández, Chihuahua, twenty-six telegrams, 6 December 1910 to 4 March 1911 (AHSEDENA, exp. XI/481.5/59 to 63): two-figure cipher, twenty-five read and one read in part",
+ "title": "President Porfirio Díaz and General Juan A. Hernández, Chihuahua, twenty-seven telegrams, 6 December 1910 to 4 March 1911 (AHSEDENA, exp. XI/481.5/59 to 63): two-figure cipher, twenty-six read and one read in part",
  "documents": [
   {
    "id": "t1",
@@ -909,6 +909,40 @@
     "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_5_60_3.pdf#page=86",
     "notes": "Copied by tox5tox5 with an AI model. Guzmán’s own telegram stands in clear on PDF pp. 87-88; it gives \"en cedal torax\"."
    }
+  },
+  {
+   "id": "t27",
+   "read": "read",
+   "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.5/60, part 2, PDF p. 21",
+   "date": "14 December 1910, no. 762",
+   "year": 1910,
+   "country": "Mexico",
+   "places": {
+    "from": "Chihuahua",
+    "to": "Mexico City"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "separate paragraph"
+    ],
+    "source": "The cipher words are written out by hand at the foot of the sheet.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 116,
+    "distinct": 46,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcriptions/t27.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_5_60_2.pdf#page=21",
+    "notes": "Copied by tox5tox5 with an AI model."
+   }
   }
  ],
  "system": {
@@ -953,7 +987,7 @@
    "Claude Fable 5.2 and Claude Opus 5.6, run by Bernardo Montalvo"
   ],
   "first_date": "2026-12-22",
-  "last_date": "2026-12-26"
+  "last_date": "2027-01-02"
  },
  "solution": [
   {
@@ -1007,6 +1041,12 @@
    "kind": "reading",
    "what": "2 telegrams added from issue #5914 (tox5tox5) with the known key: 41 of 43 cipher words. The key was applied again by program and the words counted again.",
    "result": "worked"
+  },
+  {
+   "date": "2027-01-02",
+   "kind": "reading",
+   "what": "1 telegram added from issue #6129 (tox5tox5) with the known key: 21 of 22 cipher words. The key was applied again by program and the words counted again.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -1017,10 +1057,10 @@
   "contribution": [
    "none"
   ],
-  "fraction_read": 0.979,
+  "fraction_read": 0.978,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "744 of 760 cipher words in twenty-six telegrams: every letter from the key as written, or the word given by a clear text of the time of the same message.",
+  "fraction_read_source": "765 of 782 cipher words in twenty-seven telegrams: every letter from the key as written, or, in t24 to t26, the word given by a clear text of the time of the same message.",
   "verification": [
    "key confirms"
   ],
@@ -1063,6 +1103,13 @@
     "role": "pointer",
     "date": "2027-01-01",
     "note": "The leads in the sweeps of 23 and 27 December 2026."
+   },
+   {
+    "who": "tox5tox5",
+    "role": "new cipher with solution",
+    "date": "2027-01-02",
+    "note": "One telegram (t27): transcription, readings and translations. With Claude (Anthropic).",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/6129"
    }
   ],
   "gaps": [
@@ -1095,6 +1142,11 @@
     "item": "trenes, nacionalidad (t25)",
     "blocker": "no-key-material",
     "detail": "The numbers as copied do not give the word; most are slips of the sender or doubtful figures."
+   },
+   {
+    "item": "cabecilla (t27)",
+    "blocker": "no-key-material",
+    "detail": "The signs as copied do not give the word; most are slips of the sender or doubtful figures."
    }
   ],
   "texts": [
@@ -1696,6 +1748,30 @@
     "floor_used": false,
     "cipher_markup": "⟦⟧",
     "summary": "The list of the officers wounded at Mal Paso, as sent to the Secretary of War in the other key."
+   },
+   {
+    "doc": "t27",
+    "label": "Telegram, 14 December 1910, no. 762, XI/481.5/60, part 2, PDF p. 21",
+    "transcription": "transcriptions/t27.txt",
+    "decryption": "texts/t27_decryption.txt",
+    "reading": "texts/t27_reading.md",
+    "translation": "texts/t27_translation.md",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #6129 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2027-01-02",
+     "note": "21 of 22 cipher words. Connected Spanish that joins the clear words; one slip. The key was applied again by program to the contributor’s signs. The sheet was not compared with the transcription by this reader. No person has checked it."
+    },
+    "language": "es",
+    "state": "read",
+    "read_share": 0.955,
+    "cipher_words": 22,
+    "holes": 1,
+    "floor_used": false,
+    "cipher_markup": "⟦⟧",
+    "summary": "Pedro Gómez makes for the border of Durango with Chihuahua, Baca and Herrera for the north of Parral; he has sent troops after them.",
+    "note": "The cipher words are written out by hand at the foot of the sheet."
    }
   ],
   "key_file": "key.tsv",

@@ -1,0 +1,323 @@
+{
+  "schema_version": 1,
+  "target": "calvertroe1622",
+  "title": "Sir Thomas Roe and Secretary Calvert, three letters with cipher, November 1622 to April 1623 (Roe's Negotiations, 1740, pp. 105, 129, 141-143)",
+  "documents": [
+    {
+      "id": "1622-11-calvert",
+      "read": "read",
+      "shelfmark": "Printed in The Negotiations of Sir Thomas Roe, in his Embassy to the Ottoman Porte (London, 1740), p. 105 (image n187); the manuscript was not seen",
+      "date": "November 1622 (postscript 6 December)",
+      "year": 1622,
+      "country": "England",
+      "route": "Sir George Calvert -> Sir Thomas Roe, Constantinople",
+      "places": {
+        "from": "England",
+        "to": "Constantinople"
+      },
+      "language": "English",
+      "pages": "unknown",
+      "cleartext_in_document": "mostly clear",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "partial": false,
+        "source": "The edition of 1740 gives no decipherment for this letter."
+      },
+      "length": {
+        "tokens": 23,
+        "distinct": 13,
+        "unit": "mixed",
+        "measured": true,
+        "file": "ciphertext.tsv"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "Page images of the 1740 print, https://archive.org/details/bim_eighteenth-century_the-negotiations-of-sir-_roe-sir-thomas_1740",
+        "image_quality": "good",
+        "notes": "Cipher words and the code on p. 105. Compared with the image in the review."
+      }
+    },
+    {
+      "id": "1623-02-10-roe",
+      "read": "not read",
+      "shelfmark": "Printed in The Negotiations of Sir Thomas Roe, in his Embassy to the Ottoman Porte (London, 1740), p. 129 (image n211); the manuscript was not seen",
+      "date": "10/20 February 1622/3",
+      "year": 1623,
+      "country": "Ottoman Empire",
+      "route": "Sir Thomas Roe, Constantinople -> Sir George Calvert",
+      "places": {
+        "from": "Constantinople",
+        "to": "England"
+      },
+      "language": "English",
+      "pages": "unknown",
+      "cleartext_in_document": "mostly clear",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "partial": false,
+        "source": "The edition of 1740 gives no decipherment for this letter."
+      },
+      "length": {
+        "tokens": 127,
+        "distinct": 31,
+        "unit": "mixed",
+        "measured": true,
+        "file": "ciphertext.tsv"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "Page images of the 1740 print, https://archive.org/details/bim_eighteenth-century_the-negotiations-of-sir-_roe-sir-thomas_1740",
+        "image_quality": "good",
+        "notes": "Cipher words and codes on p. 129. Compared with the image in the review."
+      }
+    },
+    {
+      "id": "1623-04-05-roe",
+      "read": "not read",
+      "shelfmark": "Printed in The Negotiations of Sir Thomas Roe, in his Embassy to the Ottoman Porte (London, 1740), pp. 141-143 (image n223 for p. 141); the manuscript was not seen",
+      "date": "5 April 1623 (date as in Tomokiyo)",
+      "year": 1623,
+      "country": "Ottoman Empire",
+      "route": "Sir Thomas Roe, Constantinople -> Sir George Calvert",
+      "places": {
+        "from": "Constantinople",
+        "to": "England"
+      },
+      "language": "English",
+      "pages": "unknown",
+      "cleartext_in_document": "mostly clear",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "partial": false,
+        "source": "The edition of 1740 gives no decipherment for this letter."
+      },
+      "length": {
+        "tokens": 34,
+        "distinct": 16,
+        "unit": "mixed",
+        "measured": true,
+        "file": "ciphertext.tsv"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "Page images of the 1740 print, https://archive.org/details/bim_eighteenth-century_the-negotiations-of-sir-_roe-sir-thomas_1740",
+        "image_quality": "good",
+        "notes": "Cipher words on p. 141, compared with the image in the review; the codes of p. 142 were checked on the image by the contributor, those of p. 143 only in the OCR text."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "homophonic",
+      "polyphonic",
+      "nomenclator"
+    ],
+    "summary": "A table of 5 by 5 with the rows n, u, n, c, t and the columns u, a, r, e, s: each letter is a pair of letters, and a pair with n has two values. Numbers stand for names.",
+    "symbol_kind": "letters and symbols",
+    "distinct_symbols": 35,
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": true,
+      "entries": "unknown",
+      "kinds": [
+        "names",
+        "titles"
+      ],
+      "unread_groups": 14
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "partly alphabetical",
+    "word_division": "kept",
+    "sibling_key": "The same key is in letters on pp. 57, 107-108, 113 and 292-293 of the volume (S. Tomokiyo); they are not in this folder yet."
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "partial",
+      "where": "S. Tomokiyo (Cryptiana, strafford.htm) prints the key, found by \"tonybaloney\", and reads most of the cipher words of p. 129. The article leaves p. 141 open and does not mention p. 105.",
+      "found": "before attempt",
+      "used": true
+    },
+    "inputs": [
+      "images",
+      "published key",
+      "cleartext context"
+    ],
+    "attack": "published key",
+    "human_role": "unknown",
+    "tools": [
+      "Python scripts"
+    ],
+    "models": [
+      "Claude Opus 5.6 (the contributor's credit line)"
+    ],
+    "first_date": "2027-01-01",
+    "last_date": "2027-01-02"
+  },
+  "solution": [
+    {
+      "date": "2027-01-01",
+      "kind": "key from source",
+      "technique": [
+        "key matching"
+      ],
+      "what": "Alex4DB took the published table and applied it to the cipher words of pp. 105, 129 and 141.",
+      "result": "worked"
+    },
+    {
+      "date": "2027-01-01",
+      "kind": "reading",
+      "technique": [
+        "contextual inference"
+      ],
+      "what": "New words: fowle conspiracy against (p. 105), S[ai]nt Steph[a]n[o] (p. 129), bass[a] of Agria (p. 141).",
+      "result": "worked"
+    },
+    {
+      "date": "2027-01-02",
+      "kind": "transcription",
+      "what": "The contributor listed all 23 cipher words and 40 number codes of the three letters and marked what S. Tomokiyo had read before.",
+      "result": "worked"
+    },
+    {
+      "date": "2027-01-02",
+      "kind": "verification",
+      "what": "The review applied the table to all 23 words: the contributor's pairs are right. Strict count with the codes: 3 of 4, 13 of 33 and 5 of 26 words.",
+      "result": "partial"
+    },
+    {
+      "date": "2027-01-02",
+      "kind": "verification",
+      "what": "Support for p. 141 found in the same volume: a dispatch in clear speaks of a commission to the bassa of Agria as generall, in name 20000. P. 141 has the same commission and the same number.",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "class": "read in part",
+    "key": "partial",
+    "method": "read with known key",
+    "method_basis": "The letter table was found by \"tonybaloney\" and printed by S. Tomokiyo. The values of 151 and 179 come from the decipherment printed on pp. 292-293 of the same volume.",
+    "key_evidence": "The decipherment printed on pp. 292-293 of the volume (1 October 1624) confirms the table.",
+    "contribution": [
+      "transcription"
+    ],
+    "first_break": false,
+    "provenance": "contributed",
+    "verification": [
+      "key confirms",
+      "historical consistency"
+    ],
+    "fraction_read": 0.3333,
+    "fraction_read_unit": "words",
+    "fraction_read_method": "measured",
+    "fraction_read_source": "counts.tsv: 21 of 63 cipher words and codes in the three letters (3 of 4, 13 of 33, 5 of 26). The cipher words alone: 15 of 23. Only the first letter is counted as read.",
+    "codes_open": {
+      "open": 14,
+      "total": 16,
+      "tokens_open": 34
+    },
+    "key_file": "key.tsv",
+    "credits": [
+      {
+        "who": "tonybaloney",
+        "role": "key or decipherment used",
+        "source": "https://cryptiana.web.fc2.com/code/strafford.htm",
+        "note": "Found the letter table (forum name, as credited by S. Tomokiyo).",
+        "published": true
+      },
+      {
+        "who": "tomokiyo",
+        "role": "key or decipherment used",
+        "source": "https://cryptiana.web.fc2.com/code/strafford.htm",
+        "note": "Printed the key with the number codes, and read most of the cipher words of p. 129, and pp. 57 and 107-108.",
+        "published": true
+      },
+      {
+        "who": "alex4db",
+        "role": "solution",
+        "date": "2027-01-02",
+        "source": "https://github.com/dbourdeau/cyphersolver/issues/5958",
+        "note": "Alex4DB, with Claude Opus 5.6: fowle conspiracy against (p. 105), S[ai]nt Steph[a]n[o] (p. 129), bass[a] of Agria (p. 141), and the full list of words and codes (issue #5958)."
+      }
+    ],
+    "gaps": [
+      {
+        "item": "The codes 102, 88, 119, 50, 116, 136, 181, 152, 202",
+        "blocker": "workable",
+        "detail": "The context suggests a value for each. The editor's summaries at the front of the volume and the clear dispatches in it may prove some; they were not searched for this."
+      },
+      {
+        "item": "The codes 180, 183, 210, 213, 214",
+        "blocker": "open-codes",
+        "detail": "No value is printed and the contributor has no suggestion."
+      },
+      {
+        "item": "Eight cipher words with a wrong or missing pair: agent, captayne, secular, Saint, Stephano, the second presents, Naples, bassa",
+        "blocker": "needs-physical-access",
+        "detail": "Slips of the writer or of the print of 1740. The sense is clear; the manuscripts were not seen."
+      }
+    ],
+    "texts": [
+      {
+        "doc": "1622-11-calvert",
+        "label": "Calvert to Roe, November 1622, p. 105",
+        "transcription": "ciphertext.tsv",
+        "decryption": "decryption.txt",
+        "reading": "reading.txt",
+        "language": "en",
+        "state": "read",
+        "read_share": 0.75,
+        "cipher_words": 4,
+        "holes": 1,
+        "reading_review": {
+          "grade": "A",
+          "by": "PR review of #5958 (AI agent, for the maintainers); not a person",
+          "reader_kind": "model",
+          "date": "2027-01-02",
+          "note": "Three exact words; the sense is certain. The code 136 is open."
+        },
+        "summary": "Calvert writes that the King detests the foul conspiracy against a person named only by the number 136, and praises Roe for finding it out."
+      },
+      {
+        "doc": "1623-02-10-roe",
+        "label": "Roe to Calvert, 10/20 February 1622/3, p. 129",
+        "transcription": "ciphertext.tsv",
+        "decryption": "decryption.txt",
+        "reading": "reading.txt",
+        "language": "en",
+        "state": "decoded, not read",
+        "read_share": 0.3939,
+        "cipher_words": 33,
+        "holes": 20,
+        "note": "18 cipher words with 7 holes, and 15 number codes of which 13 are open. The sentences can be followed, but most names are missing. Most of the words were read by S. Tomokiyo.",
+        "summary": "Roe reports an agent with a captain and a Franciscan friar who has come with presents from a grand duchess, and doubts that trade is his real business."
+      },
+      {
+        "doc": "1623-04-05-roe",
+        "label": "Roe to Calvert, 5 April 1623, pp. 141-143",
+        "transcription": "ciphertext.tsv",
+        "decryption": "decryption.txt",
+        "reading": "reading.txt",
+        "language": "en",
+        "state": "decoded, not read",
+        "read_share": 0.1923,
+        "cipher_words": 26,
+        "holes": 21,
+        "note": "2 cipher words with 1 hole, and 24 number codes of which 20 are open. Only the sentence of p. 141 with the two words is in the reading.",
+        "summary": "Roe has sent a copy of the Sultan's commission to his general, the bassa of Agria."
+      }
+    ]
+  }
+}

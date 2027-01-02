@@ -1,0 +1,5 @@
+# 6 July [1918], Gen. Pedro Villaseñor, Atencingo, to Gen. Cesáreo Castro, Puebla
+
+⟦ ⟧ cipher, { } word with a letter supplied or corrected (a hole in the count), [..] not read. Spelling as sent.
+
+Honrome participar a Ud. las novedades ocurridas durante las ultimas 24 horas en la linea de mi mando como informé a Ud ayer el tren mixto Atlixco a Puebla ⟦fue volado⟧ el resultado un teniente y tres soldados ⟦muertos⟧ y nueve ⟦heridos⟧ asi como tres paisanos. Al tener noticias de acontecimiento dispuse que de Cholula y Atlixco salieran ⟦fuerzas⟧ al dar ⟦auxilio⟧ asi como que de aqui saliera el coronel Morales con infanteria para batir al enemigo. Al llegar a "La Leona" esta fuerza enemigo habia retirado pues era muy corto su numero. Jefe de las armas en Cholula comunicame que fue ⟦atacado⟧ destacamento [..]nerse en dicho punto por ⟦falta de parque⟧ 30.30 ruegole se sirva ordenar se me facilite de ese ⟦parque⟧ por necesitarlo con urgencia. El resto de las fuerzas sin novedad. Muy respetuosamente el Gral. Pedro Villaseñor

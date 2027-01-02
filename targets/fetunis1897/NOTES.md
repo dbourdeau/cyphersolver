@@ -3,15 +3,15 @@
 Status: **read**
 Key state: recovered
 
-Not in the catalogue. Previously logged as an unread OCR row (`original_id = 10483`) in `research/audit_2026-12-13_french_shifts/review.tsv`. *La Dépêche tunisienne* (Tunis), *Petite Correspondance*, BnF. No archival scan is redistributed here.
+Not in the catalogue. Listed with near-readable machine text as row 10483 of `research/audit_2026-12-13_french_shifts/review.tsv`. *La Dépêche tunisienne* (Tunis), *Petite Correspondance*, BnF. No archival scan is redistributed here.
 
 - 16 September 1897, p. 4, [bpt6k579406p](https://gallica.bnf.fr/ark:/12148/bpt6k579406p/f4.item): 11 of 11 cipher words exact (100.0%), 47 of 47 ciphertext letters exact (100.0%), read
 
-11 of 11 cipher words read verbatim from the recovered key (100.0%), 0 holes, 0 unmarked diffs. Method: key recovered from ciphertext-only (`first_break: true`).
+11 of 11 cipher words read verbatim from the recovered key (100.0%), 0 holes, 0 unmarked diffs. Method: key recovered from ciphertext-only (`first_break: false`, see Found before).
 
 ## Found before
 
-No earlier reading was found in this repository, on Didier Müller's *Le Figaro* list, in GitHub issues/PRs, or on the web. Previously logged as an unread row (`10483`) in `research/audit_2026-12-13_french_shifts/review.tsv`.
+This project's review of French newspaper notices (13 December 2026, PR #2206) lists the notice as row 10483 with the reversed alphabet and the machine text *tzurzi je le aonheur de poser sur voslevres un douw aziser*. Its alphabet of 26 letters turned *a*, *b* and *x* into wrong letters; the rest is plain. It has no copy from the scan and no translation. No other earlier reading was found.
 
 ## The key
 
@@ -31,6 +31,10 @@ Cipher: z y x v u t s r q p o n m l k j i h g f e d c b a
 - **Control 2 (25 matched synthetic gibberish ciphertexts solved by SA on `fr-modern.o5.sp`):**
   - `fr-modern.o5.sp`: real = `-1.8708`, synthetic SA mean = `-4.0230 ± 0.2007` (max `-3.6374`), `z = +10.72`, `0/25` beats.
 
+## Transcription doubts
+
+- none: the contributor's agent compared all 47 letters with the scan at 5x and lists no doubtful sign; the review did not open the scan.
+
 ## Remaining gaps
 
 - None: every cipher word and letter is reproduced verbatim by the key.
@@ -46,4 +50,4 @@ Cipher: z y x v u t s r q p o n m l k j i h g f e d c b a
 
 ## Credit
 
-- João Costa (`joaocpst-code`, https://github.com/joaocpst-code), Independent Researcher, with Antigravity: 5x BnF scan verification, ciphertext-only key recovery, reading, translation, replay/control scripts (CC BY 4.0 for data/docs; MIT for scripts).
+- João Costa (`joaocpst-code`, https://github.com/joaocpst-code), Independent Researcher, with Antigravity: 5x BnF scan verification, ciphertext-only key recovery, reading, translation, replay/control scripts (CC BY 4.0 for data/docs; MIT for scripts); pull request #6085.

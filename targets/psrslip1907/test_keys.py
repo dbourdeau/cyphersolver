@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """Test the slip against the candidate key pages transcribed from the scans.
-Line numbering: key line a = text line (a + start - 1). Prints every decode that has no '?'.
+Line numbering: key line a = text line (a + start - 1). Prints every decode with at most four '?'.
 Usage: python test_keys.py"""
 import sys, os
 sys.stdout.reconfigure(encoding='utf-8')

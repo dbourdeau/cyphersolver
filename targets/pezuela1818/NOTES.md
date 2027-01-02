@@ -2,6 +2,8 @@
 
 Status: already solved (the plain text is printed under the cipher); key recovered here
 
+Page: https://cyphersolver.com/pezuela1818.html
+
 The Viceroy of Peru, Joaquín de la Pezuela, to the Conde de Casa Flores, Spanish ambassador
 at Rio de Janeiro. *Documentos del Archivo de San Martín*, tomo V (Buenos
 Aires, 1910), prints the letter in cipher on p. 211 and under it, pp. 211-212, a "Significación de la antecedente". It gives no key.

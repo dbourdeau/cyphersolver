@@ -41,6 +41,10 @@ The six readings contain 76 of 79 cipher words. The ledger counts each lexical w
 - No. 156's isolated ト before ニテ has `blocker: workable`. Its spelling is sure. The separate relay inserts 上海 and still leaves the function of ト uncertain.
 - No. 39's head before 一 has `blocker: illegible` on the available scan. October キ1 fits the separate clear copy. A sharper facsimile or parallel coded sheet could decide it.
 
+## Context of no. 156: Le Gendre
+
+From issue #6137 (logic2027, 2 Jan 2027), checked on history.state.gov the same day. George F. Seward, consul-general at Shanghai, ordered Le Gendre's arrest at Amoy on 5 August 1874; consul Henderson reported him under arrest on the 6th (FRUS 1874, no. 163, inclosure, p. 331). Seward's order of release to Phoenix is dated 15 August (no. 168, inclosure 5, p. 343). On 19 August he wrote to Williams that Le Gendre arrived on the 16th and was released at once (inclosure 7, p. 343). On 18 August the Japanese consul-general Shinagawa still asked for a copy of the order (inclosure 3, pp. 342-343). So 李仙得ノヿスデニトケテ in the relay of 20 August may mean the end of the detention. The telegram does not say so, and no reading or count changes.
+
 The English readings distinguish code from clause additions in the office witnesses, including the Shanghai insertion in 156, the explicit alternatives in 35 and ship-name suffixes in 19 and 12.
 
 ## Transcription doubts

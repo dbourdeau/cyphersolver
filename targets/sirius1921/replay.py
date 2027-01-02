@@ -246,8 +246,9 @@ def audit():
         t = next(t for t in out["texts"] if t["doc"] == doc)
         assert (n, holes, round(1-holes/n,6)) == (
             t["cipher_words"], t["holes"], t["read_share"])
-        total += n
-        exact += n-holes
+        if t["state"] != "decoded, not read":
+            total += n
+            exact += n-holes
     assert val == [x for x in read("validation.tsv").splitlines() if not x.startswith("#")]
     assert out["fraction_read"] == round(exact/total, 6)
     hits, tail = seal_test(cells("7098"))

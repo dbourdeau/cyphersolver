@@ -156,7 +156,7 @@
     "who": "joaocpst-code",
     "role": "new cipher with solution",
     "date": "2027-01-02",
-    "source": "https://github.com/joaocpst-code",
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/6111",
     "note": "Native BnF scan verification, ciphertext-only key recovery (local Qwen 4 35B), reading, translation, and statistical controls, with Antigravity; CC BY 4.0 (data/docs) / MIT (scripts)."
    }
   ],
@@ -164,6 +164,13 @@
   "texts": [
    {
     "doc": "1900-10-20",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #6111 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2027-01-02",
+     "note": "Read whole: a short message from Nantes that asks for a date and news. 16 of 16 words come from the key, one of them and the signature cut short by the writer."
+    },
     "label": "20 October 1900",
     "transcription": "transcription.txt",
     "decryption": "decryption.txt",
@@ -174,7 +181,6 @@
     "cipher_words": 16,
     "holes": 0,
     "read_share": 1.0,
-    "floor_used": true,
     "clear_markup": "{}",
     "summary": "Reports being in Nantes with M., always thinking of the recipient, asks them to write with a specific date, says they suffer from having no news, and signs X. Madel[eine]."
    }

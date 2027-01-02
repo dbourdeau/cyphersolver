@@ -9,8 +9,8 @@ one are the earlier record and are left as they were.
 Cipher B of the same volume (Rome, 1664) has another key and is now a target of its own, `targets/sande1664/` (one folder for each key).
 This folder holds cipher A alone. WAINUT found both ciphers.
 
-Contributed by WAINUT (27 Oct 2026). Cipher A: key recovered from the ciphertext alone; about 45 of ~290 lines
-transcribed and read, but most of the cipher lines are not yet transcribed. Cipher B: see `targets/sande1664/`.
+First contributed by WAINUT (27 Oct 2026): key recovered from the ciphertext alone, and the first 45 or so lines transcribed and read.
+Andrew Beling with AI agents transcribed the rest (Nov 2026) and had every line read twice (Jan 2027). Cipher B: see `targets/sande1664/`.
 Page: `docs/sande1660.html` (1 Jan 2027).
 
 Catalogue 390. Contributed by WAINUT (https://github.com/WAINUTAI). The work was done with AI language-model agents.
@@ -79,7 +79,7 @@ On m0268-m0269 one can only say that the margin line stands beside letter 2.
 2. Francisco de Melo, sent to London in 1657, was told to correspond with him (J. Israel, BMGN 98, 1983, pp. 167-190, at p. 176).
 3. Israel, p. 177: on the outbreak of war de Witt had him watched and part of his mail intercepted (de Witt to Obdam, 16 Nov 1657). The
    letters say their writer is held suspect and his mail opened.
-4. The leaf bound just before (m0264) is a clear letter of his, Amsterdam, 22 Nov 1658.
+4. The leaf bound just before (m0264) ends a clear letter signed with his name ("Jmo Nunes da Costa"), Amsterdam, 22 Nov 1658.
 Against or open:
 - Israel also has him travel to The Hague and to town magistrates for peace and work closely with de Thou, as the writer does, but dates this to the summer of 1658, not to 1657. So
   it shows the same man at the same work later; it is no proof for 1657. It does not date the letters either: letter 2 has its own date, and for

@@ -1,0 +1,282 @@
+{
+  "schema_version": 1,
+  "target": "acqs1572",
+  "title": "François de Noailles, bishop of Dax (Acqs), Constantinople, 1572: cipher passages that Charrière did not print (BnF fr. 16142, ff. 134 and 200)",
+  "documents": [
+    {
+      "id": "fr16142-f134-1572apr25",
+      "read": "read",
+      "shelfmark": "BnF, Français 16142, f. 134r-v (Gallica btv1b9060927q)",
+      "date": "25 April 1572",
+      "year": 1572,
+      "country": "Ottoman Empire",
+      "route": "Constantinople -> the duke of Anjou",
+      "places": {
+        "from": "Constantinople",
+        "to": "France"
+      },
+      "language": "French",
+      "pages": 2,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "printed edition"
+        ],
+        "partial": true,
+        "source": "Charrière printed the rest of the letter in clear (Négociations de la France dans le Levant, III, 1853); the passages here are not in his text. No decipherment beside them was seen by the contributor."
+      },
+      "length": {
+        "tokens": 1287,
+        "distinct": 71,
+        "unit": "symbols",
+        "measured": true,
+        "file": "transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "Gallica black-and-white images, https://gallica.bnf.fr/ark:/12148/btv1b9060927q",
+        "image_quality": "unknown",
+        "notes": "Signs by name, line by line, by the contributor (issue #5973). In lines A1 and B1 the signs before the bar are in Charrière already. The review did not open the images."
+      }
+    },
+    {
+      "id": "fr16142-f200-1572sep06",
+      "read": "read",
+      "shelfmark": "BnF, Français 16142, ff. 200r-v, end of the letter (Gallica btv1b9060927q)",
+      "date": "6 September 1572",
+      "year": 1572,
+      "country": "Ottoman Empire",
+      "route": "Constantinople -> Charles IX",
+      "places": {
+        "from": "Constantinople",
+        "to": "France"
+      },
+      "language": "French",
+      "pages": 2,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "printed edition"
+        ],
+        "partial": true,
+        "source": "Charrière printed the rest of the letter in clear (Négociations de la France dans le Levant, III, 1853); the passages here are not in his text. No decipherment beside them was seen by the contributor."
+      },
+      "length": {
+        "tokens": 291,
+        "distinct": 48,
+        "unit": "symbols",
+        "measured": true,
+        "file": "transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "Gallica black-and-white images, https://gallica.bnf.fr/ark:/12148/btv1b9060927q",
+        "image_quality": "unknown",
+        "notes": "As above; in line C0 the signs before the bar are in Charrière already. Someone wrote plain letters over some of these signs later; the contributor used them only as a check."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "homophonic",
+      "nomenclator"
+    ],
+    "summary": "Invented signs, one or more for each letter, with signs for common words and titles and about ten nulls.",
+    "symbol_kind": "symbols",
+    "distinct_symbols": 78,
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": true
+    },
+    "nomenclator": {
+      "present": true,
+      "entries": "unknown",
+      "kinds": [
+        "common words",
+        "word parts",
+        "titles",
+        "places"
+      ],
+      "unread_groups": 3
+    },
+    "nulls": {
+      "present": true
+    },
+    "key_order": "random",
+    "word_division": "none",
+    "sibling_key": "Not the key of noailles1558, the same man's Venice cipher of 1558."
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "partial",
+      "where": "S. Tomokiyo (Cryptiana, henryiii.htm) rebuilt the key from the letters of this volume that have a decipherment (ff. 109-253). The contributor did not find the passages in Charrière III or in Noailles, Henri de Valois et la Pologne. Charrière used a clear copy (Harlay papers), which was not seen and may hold them.",
+      "found": "before attempt",
+      "used": true
+    },
+    "inputs": [
+      "images",
+      "published key",
+      "cleartext context"
+    ],
+    "attack": "published key",
+    "human_role": "unknown",
+    "tools": [
+      "Python scripts"
+    ],
+    "models": [
+      "Claude Opus 5.6 (the contributor's credit line)"
+    ],
+    "first_date": "2027-01-01",
+    "last_date": "2027-01-02"
+  },
+  "solution": [
+    {
+      "date": "2027-01-01",
+      "kind": "key from source",
+      "technique": [
+        "key matching"
+      ],
+      "what": "Alex4DB took S. Tomokiyo's key and compared the two letters with Charrière's print to find the parts left out.",
+      "result": "worked"
+    },
+    {
+      "date": "2027-01-01",
+      "kind": "reading",
+      "technique": [
+        "contextual inference",
+        "plaintext matching"
+      ],
+      "what": "The passages were deciphered and signs not in the table were valued: pour, est, plus, Venise, faire and the flat 2 for h.",
+      "result": "worked"
+    },
+    {
+      "date": "2027-01-01",
+      "kind": "verification",
+      "what": "The contributor corrected one word: Seigneurie, not ambassadeur, from the same sign in the letter of 7 July 1574 and Charrière's print of it.",
+      "result": "worked"
+    },
+    {
+      "date": "2027-01-02",
+      "kind": "transcription",
+      "what": "The contributor read all signs again and posted them line by line with one name for each shape; a second sign for dict was found and supported by three places in Charrière.",
+      "result": "worked"
+    },
+    {
+      "date": "2027-01-02",
+      "kind": "verification",
+      "what": "The review applied the key table to the 49 lines: the contributor's decryption in all of them, with no sign missing from the table. Strict count: 312 of 330 and 67 of 70 words.",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "class": "read",
+    "key": "recovered",
+    "method": "read with known key",
+    "method_basis": "The key is S. Tomokiyo's, made from letters of the same volume with a decipherment. The contributor added a few signs.",
+    "key_evidence": "The key was made from other letters of the volume, whose text is known.",
+    "contribution": [
+      "transcription",
+      "key extended or corrected"
+    ],
+    "first_break": false,
+    "provenance": "contributed",
+    "verification": [
+      "key confirms",
+      "historical consistency"
+    ],
+    "fraction_read": 0.9475,
+    "fraction_read_unit": "words",
+    "fraction_read_method": "measured",
+    "fraction_read_source": "reading.txt and counts.tsv: 379 of 400 cipher words (312 of 330 and 67 of 70). With the nine words that have an l written like an a as holes too: 370 of 400 (92.5%).",
+    "codes_open": {
+      "open": 3,
+      "total": 78,
+      "tokens_open": 3
+    },
+    "key_file": "key.tsv",
+    "credits": [
+      {
+        "who": "tomokiyo",
+        "role": "key or decipherment used",
+        "source": "https://cryptiana.web.fc2.com/code/henryiii.htm",
+        "note": "Rebuilt the cipher from the letters of fr. 16142 that have a decipherment (ff. 109-253).",
+        "published": true
+      },
+      {
+        "who": "alex4db",
+        "role": "solution",
+        "date": "2027-01-02",
+        "source": "https://github.com/dbourdeau/cyphersolver/issues/5973",
+        "note": "Alex4DB, with Claude Opus 5.6: found the passages that Charrière left out; transcription, added signs, reading and translation (issue #5973)."
+      }
+    ],
+    "gaps": [
+      {
+        "item": "Three signs that are not read: after France (A2), the verb after necessité les (B11), before tiendres (V9)",
+        "blocker": "open-codes",
+        "detail": "Each stands once in these passages. The first is in S. Tomokiyo's table as a mark for a double letter, which gives no sense here."
+      },
+      {
+        "item": "Two signs under ink blots (the i of icy; the word after ce)",
+        "blocker": "illegible",
+        "detail": "A3 and A7; two more blots are harmless or inside doibt."
+      },
+      {
+        "item": "engasse (6 September)",
+        "blocker": "illegible",
+        "detail": "Clear letters without sense; two struck signs in a small box follow."
+      },
+      {
+        "item": "Words with a letter that the writer left out",
+        "blocker": "needs-physical-access",
+        "detail": "The writer's slips: verité, grandeur, occupations and others. A clear copy (Harlay papers) could confirm them."
+      }
+    ],
+    "texts": [
+      {
+        "doc": "fr16142-f134-1572apr25",
+        "label": "The bishop of Dax to the duke of Anjou, Constantinople, 25 April 1572, f. 134r-v",
+        "transcription": "transcription.txt",
+        "decryption": "decryption.txt",
+        "reading": "reading.txt",
+        "translation": "translation.txt",
+        "language": "fr",
+        "state": "read",
+        "read_share": 0.9455,
+        "cipher_words": 330,
+        "holes": 18,
+        "reading_review": {
+          "grade": "A",
+          "by": "PR review of #5973 (AI agent, for the maintainers); not a person",
+          "reader_kind": "model",
+          "date": "2027-01-02",
+          "note": "Long, coherent passages."
+        },
+        "summary": "The bishop tells Anjou about Mahumet, held prisoner in Venice on his way to France, and about the Ottoman empire, which is too heavy to be shaken soon. The best time to do business with the Turks is when their own business goes badly. The Holy League will only prepare the way for those who come to play the last hand."
+      },
+      {
+        "doc": "fr16142-f200-1572sep06",
+        "label": "The bishop of Dax to Charles IX, 6 September 1572, ff. 200r-v",
+        "transcription": "transcription.txt",
+        "decryption": "decryption.txt",
+        "reading": "reading.txt",
+        "translation": "translation.txt",
+        "language": "fr",
+        "state": "read",
+        "read_share": 0.9571,
+        "cipher_words": 70,
+        "holes": 3,
+        "reading_review": {
+          "grade": "A",
+          "by": "PR review of #5973 (AI agent, for the maintainers); not a person",
+          "reader_kind": "model",
+          "date": "2027-01-02",
+          "note": "Coherent, with one unclear verb."
+        },
+        "summary": "He will wait for his secretary and then set out before the winter, and asks the King to excuse him if he is as long in coming home as he was in going out."
+      }
+    ]
+  }
+}

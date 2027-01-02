@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "target": "dieguez1919",
- "title": "General Manuel M. Diéguez, Chihuahua, to the Treasury office, Torreón, telegram no. 1350, 16 August 1919",
+ "title": "A letter key of pairs: General Manuel M. Diéguez, Chihuahua, 16 August 1919, and the treasury office at Guadalajara, 10 April 1917, two telegrams",
  "documents": [
   {
    "id": "t1",
@@ -37,16 +37,50 @@
     "image_quality": "good",
     "notes": "Typed telegram carbon copy, fully legible; 56 ciphertext letters in 11 words across 2 runs."
    }
+  },
+  {
+   "id": "153_1-p040",
+   "read": "read",
+   "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.5/153, part 1, PDF p. 40",
+   "date": "10 April 1917, no. 4290",
+   "year": 1917,
+   "country": "Mexico",
+   "places": {
+    "from": "Guadalajara",
+    "to": "unknown"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "separate paragraph"
+    ],
+    "source": "The same sheet has a “Traducción” in clear.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 178,
+    "distinct": 21,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription_153_1-p040.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_5_153_1.pdf#page=40",
+    "notes": "Copied by tox5tox5 with an AI model."
+   }
   }
  ],
  "system": {
   "types": [
    "monoalphabetic"
   ],
-  "summary": "Reciprocal pair-swap letter substitution (involution) with word breaks preserved: a<->g, c<->d, e<->y, f<->j, h<->o, i<->m, k<->u, l<->v, n<->s, p<->t, r<->x.",
+  "summary": "Reciprocal pair-swap letter substitution (involution) with word breaks preserved: a<->g, c<->d, e<->y, f<->j, h<->o, i<->m, k<->u, l<->v, n<->s, p<->t, r<->x. Added in the telegram of 1917: b<->w, and q<->z (probable).",
   "symbol_kind": "letters",
   "word_division": "kept",
-  "distinct_symbols": 20,
+  "distinct_symbols": 24,
   "diacritics": {
    "used": false
   },
@@ -81,7 +115,7 @@
    "Gemini"
   ],
   "first_date": "2026-12-28",
-  "last_date": "2026-12-28"
+  "last_date": "2027-01-02"
  },
  "solution": [
   {
@@ -103,6 +137,12 @@
    ],
    "what": "2,000 shuffled-key trials in control.py; real key strongly separates from null (p <= 0.0005).",
    "result": "worked"
+  },
+  {
+   "date": "2027-01-02",
+   "kind": "reading",
+   "what": "1 telegram added from issue #6124 (tox5tox5): 21 of 28 cipher words with w = b (sure) and z = q (probable) added to the key; 18 of 28 without them.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -114,7 +154,7 @@
    "transcription",
    "key recovered"
   ],
-  "fraction_read": 1.0,
+  "fraction_read": 0.821,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
   "verification": [
@@ -146,6 +186,13 @@
     "date": "2026-12-27",
     "source": "research/sweep_2026-12-27_ahsedena_4815/candidates.json",
     "note": "Recovered the key from the ciphertext and noted a draft reading."
+   },
+   {
+    "who": "tox5tox5",
+    "role": "new cipher with solution",
+    "date": "2027-01-02",
+    "note": "The telegram of 10 April 1917: transcription, reading and translation; w = b and z = q. With Claude (Anthropic).",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/6124"
    }
   ],
   "texts": [
@@ -170,12 +217,45 @@
      "date": "2026-12-28",
      "note": "All 56 letters on PDF p. 219 were compared: no difference. 11 of 11 words follow from the key."
     }
+   },
+   {
+    "doc": "153_1-p040",
+    "label": "Telegram, 10 April 1917, no. 4290, XI/481.5/153, part 1, PDF p. 40",
+    "transcription": "transcription_153_1-p040.txt",
+    "decryption": "decryption_153_1-p040.txt",
+    "reading": "reading_153_1-p040.md",
+    "translation": "translation_153_1-p040.md",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #6124 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2027-01-02",
+     "note": "21 of 28 cipher words. The sense is clear; seven slips, and two key values that are new here. The key was applied again by program to the contributor’s signs. The sheet was not compared with the transcription by this reader. No person has checked it."
+    },
+    "language": "es",
+    "state": "read",
+    "read_share": 0.75,
+    "cipher_words": 28,
+    "holes": 7,
+    "floor_used": false,
+    "cipher_markup": "⟦⟧",
+    "summary": "The director of the Military Workshops has thrown the treasury’s inspectors into the street; he asks that the authorities support his office.",
+    "note": "The same sheet has a “Traducción” in clear."
    }
   ],
-  "key_file": "key.tsv",
+  "key_file": [
+   "key.tsv",
+   "key_added.tsv"
+  ],
   "notes": "No image in the repository; linked to Memórica México scan.",
-  "fraction_read_source": "11 of 11 cipher words follow from key.tsv and the transcription; a word with a corrected or supplied letter counts as a hole.",
+  "fraction_read_source": "32 of 39 cipher words in two telegrams follow from key.tsv, key_added.tsv and the transcriptions (11 of 11 and 21 of 28); a word with a corrected or supplied letter counts as a hole.",
   "first_break": false,
-  "gaps": []
+  "gaps": [
+   {
+    "item": "opuesto, vergonzosamente, apoyen, procedimientos, que, disposiciones, hacendarias (153_1-p040)",
+    "blocker": "no-key-material",
+    "detail": "The signs as copied do not give the word; most are slips of the sender or doubtful figures."
+   }
+  ]
  }
 }

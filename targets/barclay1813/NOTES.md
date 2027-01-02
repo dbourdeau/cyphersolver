@@ -2,6 +2,8 @@
 
 Status: read. 164 of 165 cipher words come whole from the code book of the time (99.4%). Two of them rest on a figure that is blotted; from the image alone the count is 162 of 165 (98.2%).
 
+Page: https://cyphersolver.com/barclay1813.html
+
 Found, copied and read by Andrew Beling with AI agents, 1 January 2027.
 
 ## What it is

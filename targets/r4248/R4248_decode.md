@@ -1,5 +1,7 @@
 # R4248, f. 85r-v: the cipher decoded sign by sign (14 Nov 2026)
 
+**Older version (14 Nov 2026).** `key.tsv`, `decryption.txt` and `reading.txt` (issue #6118) settle what is open here.
+
 Made from `R4248_transcription.txt` (the signs as written, read on the Gallica scans of BnF fr. 3053, views 157-158)
 with one value per sign label. The values are those of S. Tomokiyo's second fr. 3053 table (`img/francisMacon2.png`)
 where a sign could be matched to it, fixed on the contemporary decipherment of f. 86 where it could not. A single AI

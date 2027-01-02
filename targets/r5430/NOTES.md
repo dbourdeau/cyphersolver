@@ -4,6 +4,8 @@ Status: read (1 Jan 2027). 3,245 of 3,411 cipher words (95.1%) are exactly what 
 
 Contributed by [Andrew Aymeloglu](https://github.com/aaymeloglu) with Claude Opus 5.6.
 
+**Earlier partial readings.** Prabal Gupta published one key for R5425 to R5430, recovered from the ciphertext alone, with partial readings of all six letters in short passages ([branicki-1757, `sforza-1597`](https://github.com/prabal-rje/branicki-1757/tree/main/sforza-1597), 13 November 2026; sign rows 19 November). His is the first break; these are the first continuous readings. The contributor says that his files were not seen before the solve (PR #6054, 2 January 2027); the review found them. His copies and key were made apart from ours, so they test the text: of the 12,963 letters that his decode shows, 11,932 (92.0%) stand in the same order in the decryptions here (longest common subsequence, each letter between 90.6% and 92.3%); with our letters shuffled it is 44% to 46%.
+
 ## The letters
 
 Archivio di Stato di Milano, Carteggio Visconteo-Sforzesco, cart. 1597 nos. 125 to 130; DECODE [R5425](https://de-crypt.org/decrypt-web/RecordsView/5425) to [R5430](https://de-crypt.org/decrypt-web/RecordsView/5430) (images with a login). This is all of catalogue 2399, sign family A. Whole letters in cipher without word division; R5425 has an account of ducats in clear near the end. R5425 and R5426 keep an address leaf.
@@ -90,7 +92,7 @@ Every place where a name sign stands counts as a hole (140 of the 166). Twelve a
 
 ## Escalation
 
-- [x] siblings: all six records of catalogue 2399 are read here.
+- [x] siblings: all six records of catalogue 2399 are read here. Prabal Gupta's sign rows of the same six were compared in the review.
 - [x] clear-pages: the letters have no decipherment. The only clear text is the account at the end of R5425 and two address leaves.
 - [x] known-keys: by the notes of catalogue 2399 no key sheet in cart. 1597 uses these signs. The register in Cremona, Albertoni 97 (DECODE R2853), was not compared.
 - [x] print: searched on 1 January 2027 in Google Books and the Internet Archive, and inside *Ticino ducale* vol. III (1476-1480), which prints Milanese papers on the Swiss of these months: not found. R5430 also in Mandrot's *Dépêches* (vols. 1 to 3), Gingins-la-Sarra's *Dépêches* (two vols.) and Schlecht. The *Calendar of State Papers, Milan* was not searched.

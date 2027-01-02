@@ -1,6 +1,6 @@
 # Two personal notices headed OBSERVER in The Standard (London), January and February 1880 (`standard1880observer`)
 
-Status: read (1 Jan 2027). Two notices, 27 cipher words, 109 cipher letters. The key gives 22 of 27 words exactly (81.5%). Counting only words in which the image alone fixes every letter, 6 of 27. Key state: recovered from the ciphertext alone. No earlier reading was found.
+Status: read in part (1 Jan 2027): the notice of 4 February is read, that of 7 January is read in part. Two notices, 27 cipher words, 109 cipher letters. The key gives 22 of 27 words exactly (81.5%). Counting only words in which the image alone fixes every letter, 6 of 27. Key state: recovered from the ciphertext alone. No earlier reading was found.
 
 ## The notices
 
@@ -42,6 +42,15 @@ Two AI copies were made from the archived page scan. The second reader saw only 
 - XSJTFUP, FP, IQPVOE and CSPODLJUJT, four words with one wrong letter in the print - blocker: too-short. The intended words (write to, do, a pound, bronchitis) are plain from the sense, and two of them stand correctly in the other notice. A second printing of the same notice would settle them.
 - 5 cipher letters that do not occur - blocker: no-key-material. Their values follow from the one shift rule.
 
+## Escalation
+
+- [x] siblings: the two notices under this heading are both here; the neighbouring issues were not searched.
+- [n/a] clear-pages: no clear copy is known.
+- [x] known-keys: not needed; the key comes from the ciphertext alone.
+- [x] print: this repository and the web were searched on 1 January 2027; no earlier reading was found. Palmer (2005) was not compared.
+- [x] key-rebuild: the key is one rule (`derive_key.py --check`).
+- [x] retry: the five open words were checked again on the enlarged scan and by a blind second copy.
+
 ## Prior art
 
 Searched this repository's targets, catalogue and pull requests and the web for the cipher words and the deciphered phrases on 1 January 2027; no earlier reading found. The neighbouring issues of the newspaper were not searched for further notices. Not compared: J. Palmer (Tony Gaffney), The Agony Column Codes & Ciphers (2005), which prints many solved Victorian newspaper notices.
@@ -57,4 +66,4 @@ Searched this repository's targets, catalogue and pull requests and the web for 
 
 ## Credit
 
-Andrew Beling, with AI agents, 29 December 2026 to 1 January 2027.
+Andrew Beling, with AI agents, 29 December 2026 to 1 January 2027 (pull request #6088).

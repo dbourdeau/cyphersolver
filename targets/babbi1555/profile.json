@@ -425,9 +425,10 @@
    "kind": "verification",
    "what": "Gabbrielli's table of 1865 for Babbi (DECODE R6095, twin R6062) compared after the readings were posted: 43 of 48 values agree, 5 differ or lack a dot, none changes a count. It fills nine open signs (112 of 116 and 172 of 175 words with it). A confirmation, not a proof: the table may be rebuilt from the letters.",
    "result": "worked"
-  }
+  },
+  {"date": "2027-01-02", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 1036 tokens, 49 types, it-cinquecento order 4: reading -1.916 per letter; random keys -4.2 (z 6.0); key annealed onto shuffled ciphertext best -2.817 (mean -2.833, z 56.3); annealer on the real text -1.91. Verdict: pass.", "result": "worked"}
  ],
- "outcome": {
+ "outcome": {"validation": {"date": "2027-01-02", "model": "it-cinquecento", "file": "validation.tsv", "tokens": 1036, "types": 49, "tokens_per_type": 21.14, "score": -1.916, "nulls": {"random keys": {"n": 200, "mean": -4.2, "sd": 0.378, "max": -3.18, "z": 6.0, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -2.833, "sd": 0.016, "max": -2.817, "z": 56.3, "p": 0.1429}}, "power": -1.91, "verdict": "pass", "notes": "claimed per-occurrence score -1.916; polyphony 0.0; 16 unread tokens left out; annealer on the real text from random keys reached -1.91"}, 
   "class": "read in part",
   "key": "partial",
   "method": "key recovered based on adjacent plaintext",
@@ -437,20 +438,28 @@
    "key recovered"
   ],
   "provenance": "contributed",
-  "fraction_read": 0.883,
+  "fraction_read": 0.9286,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "364 of 392 cipher words in the three documents that count: 106 of 116, 167 of 175 (round4/round4.py) and 91 of 101 (427 c. 48r, count of 10 Dec 2026). 427 c. 237r is decoded, not read and is left out; with it 490 of 555.",
   "fraction_coherent": "unknown",
   "codes_open": {
    "open": 13,
    "total": "unknown",
    "tokens_open": "unknown"
   },
-  "verification": [
-   "contemporary decipherment"
-  ],
+  "verification": ["contemporary decipherment", "statistical test"],
   "notes": "Strict count by words (round4/round4.py): 445 c. 386 106 of 116, 402 A c. 675 167 of 175; image alone 101 and 135; with the round-2 table and the values Jason Alan Merchant published on 10 Dec 2026 alone 105 and 161; with the round-2 table alone 76 and 119. With lead 2330's leaves on their recorded counts (91 of 101, 126 of 163, not counted again) 490 of 555 words; with 237r on the stricter recount (95 of 157) 459 of 549. Class read in part because 427 c. 237r is decoded, not read. With Gabbrielli's table of 1865 (DECODE R6095), seen after the readings: 112 of 116 and 172 of 175 (round4/with_gabbrielli.py); all shares recorded here are without it. codes_open counts the signs without a value in our key on the two bare pages and 427 c. 48r; with the table only 17^ is left. Probable dating, not a catalogue correction: 402 A c. 675 most likely of 1553-55, so probably misfiled under May 1551 (medium confidence). No person has checked any of it.",
   "texts": [
    {
     "doc": "445_386",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #6081 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2027-01-02",
+     "note": "Read whole: an avviso on the Duke of Ferrara’s displeasure at the new pope, in connected Italian. 106 of 116 words come from the key (recounted); the ten holes are marked signs without a value and damaged places."
+    },
     "label": "445 c. 386r, avviso in cifra, [c. 14 Apr 1555]",
     "transcription": "round4/transcription_445_386.txt",
     "decryption": "round4/decryption_445_386.txt",
@@ -462,10 +471,17 @@
     "read_share": 0.914,
     "summary": "Babbi corrects his report of the day before: Ercole II d'Este is not pleased but deeply displeased by the election of the new {Pope} (probably Marcellus II, elected 9 April 1555). He had wanted his brother (probably Cardinal Ippolito d'Este) or someone who would follow the King's wishes, and has heard that Cosimo had a large part in the choice.",
     "note": "Our key alone: 106 of 116 words; the counts in this entry are those. With Gabbrielli's table of 1865 (DECODE R6095), whose words stand in braces: 112 of 116. The sense of 'si e racapitulato' and 'senza alcun respetto' is not certain.",
-    "translation": "Notwithstanding what I wrote yesterday of the pleasure this Duke had felt at the creation of the new {Pope}, let Your Excellency believe quite the contrary, and that he has had the greatest displeasure in the world. {Because} besides that it has been gone over again that his brother ought to be it in any case, or another who would go along with the wishes of the King, without any scruple, it displeases him all the more {the more} he has heard that this one was created with much participation of Your Excellency, and that you [?there] are to have great influence with him, and he himself none, having no familiarity with him. And I see that since the creation of the {Pope} he holds the affairs of {Siena} as [?desperate], for {the French}, which weigh upon him to the very soul."
+    "translation": "round4/reading/translation_445_386.md"
    },
    {
     "doc": "402A_675",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #6081 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2027-01-02",
+     "note": "Read whole: four connected sentences on the Duke’s money for the King, the Corsican enterprise and a warning to Cosimo. 167 of 175 words come from the key (recounted); 32 of them rest on a figure settled with the sentence."
+    },
     "label": "402 A c. 675r, undated, filed 9 May 1551",
     "transcription": "round4/transcription_402A_675.txt",
     "decryption": "round4/decryption_402A_675.txt",
@@ -477,7 +493,7 @@
     "read_share": 0.954,
     "summary": "Babbi passes on what 'il Sala' told a friend in secret: that this Duke (Ercole II d'Este) has three times helped the King (of France, by Gabbrielli's table), in all with 150,000 scudi, in affairs that would otherwise have been lost, 50,000 of them for the Corsican enterprise, and that he is consulted daily by the {cardinal} and by Monsignor de Termes; he warns Cosimo that helping the Emperor would be reported everywhere. Most likely of 1553-55, misfiled under May 1551.",
     "note": "Our key alone: 167 of 175 words; the counts in this entry are those. With Gabbrielli's table of 1865 (DECODE R6095), whose words stand in braces: 172 of 175. 'This man' (costui) and the person who advises are taken to be the Duke; the text could also mean il Sala.",
-    "translation": "Il Sala, as I wrote, came back from {France}; he has told a friend of his in secret that this Duke has on three occasions served the King with a hundred and fifty thousand scudi for these affairs of {Italy}, which would have been lost had it not been for this money, nor would the enterprise of Corsica have been undertaken, for which the Duke paid out fifty thousand scudi. And it is a good while since I noticed that this man was serving with money, but he does his business so cautiously that a man like me cannot so easily watch for it or guess it. He does not for all that fail to show that this ambition of {the French} does not displease him, but I know for certain that he nowadays advises on everything, and neither the {cardinal} nor Monsignor de Termes moves a step without his counsel. If Your Excellency did such a thing, or at this [?time] served [?] the Emperor, to whom you have many obligations of money or otherwise, and it came to the notice of this {lord}, he would not fail to give notice of it everywhere that he thought he could harm you."
+    "translation": "round4/reading/translation_402A_675.md"
    },
    {
     "doc": "427_48",
@@ -491,7 +507,7 @@
     "holes": 10,
     "read_share": 0.901,
     "summary": "The writer has the letter about captain Gabriello, who lives at Modena; he will not use him to get close to Achille de Lodron; Lodron, once favoured by this Duke (Ercole II), is now out of favour and under suspicion.",
-    "translation": "I have received the letter of [3^6] about that [?captain] Gabriello. He lives at Modena and not [?here], coming and going; he acts as a mouthpiece, since I would not trust myself to do it in order to get in with Signor Achille [de] Lodron. He [?here], I believe, would not fail to tell me all he knew of [Lodron's] doings. But he knows nothing, being under suspicion rather than otherwise. [7^3] used to serve [69] this Duke, who made much of him; now he no longer speaks to him at all. Still I shall not fail to speak to him to see whether I can get any service out of him, but I do not believe so. (Jason Alan Merchant's translation.)",
+    "translation": "lead2330/translation_427_48r.md",
     "reading_review": {
      "grade": "A",
      "by": "Claude Opus 5.5 (maintainer review, round 35)",
@@ -513,6 +529,36 @@
     "read_share": 0.773,
     "summary": "Intelligence from Ferrara: spies set by this Duke, the restitution of something he held in this state, Sebastiano dal Bagnio, Vergilio dalla Riva, couriers three times a day to the bishop of Lodève (phrases; many restorations).",
     "note": "Jason Alan Merchant (issue #1650). Counted here on his line-by-line reading: 37 holes of 163 words, 24 of them one-figure restorations or doubts; he gives about 90%. The raw decode needs many one-figure emendations. Recounted on 1 Jan 2027 with the round-4 key and every restored letter a hole: 95 of 157 (round4/recount_427_237r.py); the entry keeps the count of 10 Dec. With Gabbrielli's table 100 of 157."
+   },
+   {
+    "doc": "445_368",
+    "label": "445 c. 368r, key page, deciphered at the time on c. 367r",
+    "transcription": "freeze/transcripts/S_445_368.txt",
+    "decryption": "slips/slip_445_367r.txt",
+    "state": "not prose",
+    "language": "it",
+    "summary": "Key page: its plain text was written out at the time, and the key was rebuilt from it.",
+    "note": "Key material, not counted. The file under decryption is the clear text of the time, as read on the slip or between the lines."
+   },
+   {
+    "doc": "444_127",
+    "label": "444 c. 127r, key page, deciphered at the time on c. 126r",
+    "transcription": "freeze/transcripts/S_444_127.txt",
+    "decryption": "slips/slip_444_126r.txt",
+    "state": "not prose",
+    "language": "it",
+    "summary": "Key page: its plain text was written out at the time, and the key was rebuilt from it.",
+    "note": "Key material, not counted. The file under decryption is the clear text of the time, as read on the slip or between the lines."
+   },
+   {
+    "doc": "444_113",
+    "label": "444 c. 113r, key page, words of the time between the lines",
+    "transcription": "freeze/transcripts/S_444_113.txt",
+    "decryption": "slips/gloss_444_113r.txt",
+    "state": "not prose",
+    "language": "it",
+    "summary": "Key page: its plain text was written out at the time, and the key was rebuilt from it.",
+    "note": "Key material, not counted. The file under decryption is the clear text of the time, as read on the slip or between the lines."
    }
   ],
   "key_file": [

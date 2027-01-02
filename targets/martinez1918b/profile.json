@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "target": "martinez1918b",
- "title": "Gen. Eugenio Martínez to Col. J. Gonzalo Escobar, three telegrams, June 1918 (AHSEDENA, exp. XI/481.5/77): shifted alphabets starting at S and Z, read (one telegram in part)",
+ "title": "Gen. Eugenio Martínez and Col. J. Gonzalo Escobar, six telegrams, June and September 1918 (AHSEDENA, exp. XI/481.5/71 and 77): shifted alphabets starting at S, Z, A and V, read",
  "documents": [
   {
    "id": "t1",
@@ -107,16 +107,118 @@
     "image_quality": "good",
     "notes": "Typed, two sheets, with a typed signature; office notes and strokes in pencil. The sheet does not name the key. Groups struck out by the typist are not counted. No letters over or under the numbers."
    }
+  },
+  {
+   "id": "t4",
+   "read": "read",
+   "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.5/71, PDF p. 24",
+   "date": "10 [September 1918], no. 91",
+   "year": 1918,
+   "country": "Mexico",
+   "places": {
+    "from": "Parral, Chihuahua",
+    "to": "Chihuahua"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "interlinear"
+    ],
+    "source": "Letters are written over the numbers.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 53,
+    "distinct": 31,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcriptions/t4.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_5_71.pdf#page=24",
+    "notes": "Copied by tox5tox5 with an AI model. All numbers were compared with the scan by eye by an AI agent in the review: no difference seen."
+   }
+  },
+  {
+   "id": "t5",
+   "read": "read",
+   "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.5/71, PDF pp. 18-19",
+   "date": "14 September [1918], no. 130",
+   "year": 1918,
+   "country": "Mexico",
+   "places": {
+    "from": "Parral, Chihuahua",
+    "to": "Chihuahua"
+   },
+   "language": "Spanish",
+   "pages": 2,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "A typed clear copy stands on PDF p. 17, and letters are written over the numbers.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 239,
+    "distinct": 61,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcriptions/t5.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_5_71.pdf#page=18",
+    "notes": "Copied by tox5tox5 with an AI model."
+   }
+  },
+  {
+   "id": "t6",
+   "read": "read",
+   "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.5/71, PDF p. 25",
+   "date": "14 September [1918], no. 131",
+   "year": 1918,
+   "country": "Mexico",
+   "places": {
+    "from": "Parral, Chihuahua",
+    "to": "Chihuahua"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "interlinear"
+    ],
+    "source": "Letters are written over the numbers.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 115,
+    "distinct": 47,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcriptions/t6.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_5_71.pdf#page=25",
+    "notes": "Copied by tox5tox5 with an AI model. All numbers were compared with the scan by eye by an AI agent in the review: no difference seen."
+   }
   }
  ],
  "system": {
   "types": [
    "homophonic"
   ],
-  "summary": "Runs of the alphabet a to z over 1-26 and 27-52, starting at s and z. The numbers above 52 do not occur in these telegrams.",
+  "summary": "Four runs of the alphabet a to z over 1-26, 27-52, 53-78 and 79-100, starting at s, z, a and v. The telegrams of June 1918 use only 1 to 52.",
   "symbol_kind": "digits",
   "word_division": "none",
-  "distinct_symbols": 42,
+  "distinct_symbols": 74,
   "diacritics": {
    "used": false
   },
@@ -150,7 +252,7 @@
    "Claude Fable 5.2 and Claude Opus 5.6, run by Bernardo Montalvo"
   ],
   "first_date": "2026-12-23",
-  "last_date": "2026-12-29"
+  "last_date": "2027-01-02"
  },
  "solution": [
   {
@@ -184,20 +286,31 @@
    "what": "t3 added, 814 groups. S, Z is also the best of the 676 keys on it alone; the three score -2.262; best of 2000 shuffled keys -6.881.",
    "result": "worked"
   },
-  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
+  {
+   "date": "2027-01-01",
+   "kind": "verification",
+   "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-02",
+   "kind": "reading",
+   "what": "3 telegrams of Escobar (t4 to t6) from issue #6128 (tox5tox5): 67 of 69 cipher words. The contributor found the key S, Z, A, V from the numbers; S and Z are the two rows already known here, A and V fill the two that were open.",
+   "result": "worked"
+  }
  ],
  "outcome": {
   "class": "read",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
-  "method_basis": "Search over the starting letters of the two rows in use, scored with Spanish letter sequences; repeated by the contributor on each telegram alone.",
+  "method_basis": "Search over the starting letters, scored with Spanish letter sequences: the first two rows on t1 to t3 (repeated by the contributor on each telegram alone), all four on t4 to t6.",
   "contribution": [
    "none"
   ],
-  "fraction_read": 0.951,
+  "fraction_read": 0.956,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "195 of 205 cipher words in three telegrams with every letter from the key as written: 40 of 40 in t1 and t2, 155 of 165 in t3.",
+  "fraction_read_source": "262 of 274 cipher words in six telegrams with every letter from the key as written: 40 of 40 in t1 and t2, 155 of 165 in t3, 67 of 69 in t4 to t6.",
   "verification": [
    "statistical test"
   ],
@@ -213,18 +326,30 @@
     "role": "new cipher with solution",
     "note": "Issue #3298: found the telegrams; transcription, key and readings, made with Claude. Zenodo 10.5281/zenodo.25595075, CC BY 4.0. t3: 10.5281/zenodo.25734115.",
     "date": "2026-12-23"
+   },
+   {
+    "who": "tox5tox5",
+    "role": "new cipher with solution",
+    "date": "2027-01-02",
+    "note": "Three telegrams (t4 to t6): transcription, readings and translations; the third and fourth rows of the key. With Claude (Anthropic).",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/6128"
    }
   ],
   "gaps": [
    {
-    "item": "the rows 53-78 and 79-00",
-    "blocker": "no-key-material",
-    "detail": "no number of these rows in the three telegrams"
-   },
-   {
     "item": "ten words of t3 with a letter wrong, missing or not explained",
     "blocker": "workable",
     "detail": "The slips are on the sheet, the sender's copy; both copies of the numbers agree on them."
+   },
+   {
+    "item": "Santa (t4)",
+    "blocker": "no-key-material",
+    "detail": "The signs as copied do not give the word; most are slips of the sender or doubtful figures."
+   },
+   {
+    "item": "hora (t5)",
+    "blocker": "no-key-material",
+    "detail": "The signs as copied do not give the word; most are slips of the sender or doubtful figures."
    }
   ],
   "texts": [
@@ -277,7 +402,14 @@
     }
    },
    {
-    "doc": "t3", "reading_review": {"grade": "A", "by": "PR review of #5209 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-30", "note": "The whole message was read: the orders for the attack on Zaragoza on 8 June at four in the morning. Correct, connected Spanish; 155 of 165 cipher words exact, ten open and marked. A script written for this review gives the same letters."},
+    "doc": "t3",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5209 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-30",
+     "note": "The whole message was read: the orders for the attack on Zaragoza on 8 June at four in the morning. Correct, connected Spanish; 155 of 165 cipher words exact, ten open and marked. A script written for this review gives the same letters."
+    },
     "label": "Telegram, 5 June 1918, XI/481.5/77, part 1, PDF pp. 141-142",
     "transcription": "transcriptions/t3.txt",
     "decryption": "texts/t3_decryption.txt",
@@ -292,6 +424,78 @@
     "cipher_markup": "⟦⟧",
     "summary": "Martínez orders General Ernesto García, through Escobar, to attack Zaragoza at four in the morning of 8 June 1918, with columns from Camargo and under General Rueda Quijano.",
     "note": "155 of 165 cipher words with every letter from the key. 9 of them hold a number that is typed over, blotted, cut or beside a hole; 146 of 165 without them."
+   },
+   {
+    "doc": "t4",
+    "label": "Telegram, 10 [September 1918], no. 91, XI/481.5/71, PDF p. 24",
+    "transcription": "transcriptions/t4.txt",
+    "decryption": "texts/t4_decryption.txt",
+    "reading": "texts/t4_reading.md",
+    "translation": "texts/t4_translation.md",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #6128 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2027-01-02",
+     "note": "11 of 12 cipher words. Short; the sense is clear and one word has a slip. The key was applied again by program to the contributor’s signs. All numbers were compared with the scan by eye by an AI agent in the review: no difference seen. No person has checked it."
+    },
+    "language": "es",
+    "state": "read",
+    "read_share": 0.917,
+    "cipher_words": 12,
+    "holes": 1,
+    "floor_used": false,
+    "cipher_markup": "⟦⟧",
+    "summary": "The head of the men of Olivos is leaving for Santa Cruz de Herrera to help General Bernabé González, who is fighting the enemy there.",
+    "note": "Letters are written over the numbers."
+   },
+   {
+    "doc": "t5",
+    "label": "Telegram, 14 September [1918], no. 130, XI/481.5/71, PDF pp. 18-19",
+    "transcription": "transcriptions/t5.txt",
+    "decryption": "texts/t5_decryption.txt",
+    "reading": "texts/t5_reading.md",
+    "translation": "texts/t5_translation.md",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #6128 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2027-01-02",
+     "note": "38 of 39 cipher words. Connected Spanish that joins the clear words; one slip. The key was applied again by program to the contributor’s signs. The sheet was not compared with the transcription by this reader. No person has checked it."
+    },
+    "language": "es",
+    "state": "read",
+    "read_share": 0.974,
+    "cipher_words": 39,
+    "holes": 1,
+    "floor_used": false,
+    "cipher_markup": "⟦⟧",
+    "summary": "Two trusted men saw Villa with some four hundred men at the Hacienda Pichahui and heard an hour of firing; there is no news of General Favela.",
+    "note": "A typed clear copy stands on PDF p. 17, and letters are written over the numbers."
+   },
+   {
+    "doc": "t6",
+    "label": "Telegram, 14 September [1918], no. 131, XI/481.5/71, PDF p. 25",
+    "transcription": "transcriptions/t6.txt",
+    "decryption": "texts/t6_decryption.txt",
+    "reading": "texts/t6_reading.md",
+    "translation": "texts/t6_translation.md",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #6128 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2027-01-02",
+     "note": "18 of 18 cipher words. Connected Spanish that joins the clear words; every cipher word comes from the key. The key was applied again by program to the contributor’s signs. All numbers were compared with the scan by eye by an AI agent in the review: no difference seen. No person has checked it."
+    },
+    "language": "es",
+    "state": "read",
+    "read_share": 1.0,
+    "cipher_words": 18,
+    "holes": 0,
+    "floor_used": false,
+    "cipher_markup": "⟦⟧",
+    "summary": "Messengers are out to find General Favela; two stragglers tell of a first skirmish on the eighth.",
+    "note": "Letters are written over the numbers."
    }
   ],
   "key_file": "key.tsv",

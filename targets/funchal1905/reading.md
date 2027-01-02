@@ -21,11 +21,11 @@ m0005: muito inferior aquella a que tem direito os syndicantes = marquez governa
 m0006: Deputado Pereira pede V. Ex.a com o maior empenho não consinta que escrivão do segundo officio da comarca da Ponta do Sol Carlos Alberto Viana a quem está sendo instaurado processo por haver roubado a Fazenda Nacional em custas de processos e sellos
 m0007: s permute com qualquer outro escrivão pois deseja aquella Vaga para um Amigo que nos tem Prestado Relevante s Serviço s = marquez governador civil
 
-### Doc 3 (m0008–m0010), 19 FEV 1905, Funchal -> Exmo Presidente do Conselho, Lisboa (n.º 208, 63 p., Base +0):
+### Doc 3 (m0008–m0010), 15 FEV 1905, Funchal -> Exmo Presidente do Conselho, Lisboa (n.º 208, 63 p., Base +0):
 
 m0008: Consta me exmo ministro da fazenda hesita em conceder Convento da Encarnação desta
-m0009: cidade ao Bispo Funchal para ahi ser installado seminario em vista parecer dado por Campos Magalhães Como este assumpto foi tratado com v exca pelo pereira e balenha?
-m0010: peço v exca sua intervenção junto Ministro do Reino? para que seja Feito a Concessão que v exca achou justissima = marquez governador civil
+m0009: cidade ao Bispo Funchal para ahi ser installado seminario em vista parecer dado por Campos Magalhães Como este assumpto foi tratado com v exca pelo pereira e Catanho
+m0010: peço v exca sua intervenção junto Ministro da fazenda para que seja Feito a Concessão que v exca achou justissima = marquez governador civil
 
 ### Doc 4 (m0011), 2 MAR 1905, Funchal -> Exmo Ministro Reino, Lisboa (n.º 197, 42 p., UNDECIPHERED, Base +0):
 
@@ -52,7 +52,7 @@ m0021: informando v exca que Pereira pediu exoneração da commissão que exerci
 
 ### Doc 8 (m0022), 6 ABR 1905, Funchal -> Exmo Presidente do Conselho, Lisboa (47 p., Base +0):
 
-m0022: Recebi telegrama do Ferreira dizendo estar designado dia 7 maio para eleição supplementar n este caso impossivel apresentação candidatura Pereira somente de 1 de junho em diante sera elegivel = Marquez gov civil
+m0022: Recebi telegrama do Fevereiro dizendo estar designado dia 7 maio para eleição supplementar n este caso impossivel apresentação candidatura Pereira somente de 1 de junho em diante sera elegivel = Marquez gov civil
 
 ### Doc 9 (m0023), 7 ABR 1905, Funchal -> Exmo Ministro das Obras Publicas, Lisboa (n.º 263, 33 p., UNDECIPHERED, Base +0):
 
@@ -96,7 +96,7 @@ m0041: anno passado parece me justa e indispensavel prorogacao e muito convenien
 
 ### Doc 16 (m0042), 28 FEV 1906, Funchal -> Exmo Ministro dos Estrangeiros, Lbon (n.º 171, 22 p., UNDECIPHERED, Additive +11200):
 
-m0042: Pereira fallou [?rei] [?D] que ficou Dar Resposta Depois de Amanhã Suppondo não sera Favoravel = Governador civil
+m0042: Pereira fallou Reid que ficou Dar Resposta Depois de Amanhã Suppondo não sera Favoravel = Governador civil
 
 ### Doc 17 (m0043–m0046), 2 MAR 1906, Funchal -> Lapa [Presidente do Conselho], Lisboa (45 p., Additive +11200):
 

@@ -1,0 +1,232 @@
+{
+  "schema_version": 1,
+  "target": "chihuahua1911",
+  "title": "Two telegrams to the 2nd Military Zone, Chihuahua, May 1911 (AHSEDENA, exp. XI/481.5/65): Col. Alberto Dorantes, 17 or 18 May, and Brig. Gen. Joaquín Téllez, 29 May, in two keys of one build",
+  "documents": [
+    {
+      "id": "65_2-p061",
+      "read": "read",
+      "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.5/65, part 2, PDF p. 61",
+      "date": "17 or 18 May 1911",
+      "year": 1911,
+      "country": "Mexico",
+      "places": {
+        "from": "San Sóstenes, Chihuahua",
+        "to": "Chihuahua"
+      },
+      "language": "Spanish",
+      "pages": 1,
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "separate folio"
+        ],
+        "source": "The telegraph office’s copy on PDF p. 60 has letters written over the numbers.",
+        "partial": false
+      },
+      "length": {
+        "tokens": 83,
+        "distinct": 34,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcriptions/65_2-p061.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_5_65_2.pdf#page=61",
+        "notes": "Copied by tox5tox5 with an AI model."
+      }
+    },
+    {
+      "id": "65_2-p169",
+      "read": "read",
+      "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.5/65, part 2, PDF p. 169",
+      "date": "29 May 1911",
+      "year": 1911,
+      "country": "Mexico",
+      "places": {
+        "from": "Rosales, Chihuahua",
+        "to": "Chihuahua"
+      },
+      "language": "Spanish",
+      "pages": 1,
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "interlinear"
+        ],
+        "source": "The text of the time is written in clear below the numbers.",
+        "partial": false
+      },
+      "length": {
+        "tokens": 138,
+        "distinct": 46,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcriptions/65_2-p169.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_5_65_2.pdf#page=169",
+        "notes": "Copied by tox5tox5 with an AI model."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "homophonic"
+    ],
+    "summary": "Two keys of one build: three alphabets of thirty places, each laid over three tens; the last figure gives the place in the row. In the second a single 8 stands for que.",
+    "symbol_kind": "digits",
+    "word_division": "none",
+    "distinct_symbols": 80,
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": true
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "alphabetical"
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "in archive",
+      "where": "Letters over the numbers of the telegraph copy (exp. 65, part 2, PDF p. 60) and clear text below the numbers (PDF p. 169).",
+      "found": "before attempt",
+      "used": true
+    },
+    "inputs": [
+      "images",
+      "known plaintext"
+    ],
+    "attack": "known plaintext",
+    "human_role": "tox5tox5 directed the work; no person has checked the signs or the readings.",
+    "tools": [
+      "own script"
+    ],
+    "models": [
+      "unknown"
+    ],
+    "first_date": "2027-01-02",
+    "last_date": "2027-01-02"
+  },
+  "solution": [
+    {
+      "date": "2027-01-02",
+      "kind": "key from source",
+      "what": "Key A from the letters over the numbers on PDF p. 60, key B from the clear text below the numbers on PDF p. 169 (the contributor’s work).",
+      "result": "worked"
+    },
+    {
+      "date": "2027-01-02",
+      "kind": "reading",
+      "what": "33 of 37 cipher words. The key was applied again by program to the contributor’s signs and the words counted again.",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "class": "read",
+    "key": "recovered",
+    "method": "key recovered based on adjacent plaintext",
+    "method_basis": "Key A from the letters written over the numbers of the telegraph copy on p. 60; key B from the clear text below the numbers on p. 169.",
+    "first_break": false,
+    "contribution": [
+      "none"
+    ],
+    "fraction_read": 0.892,
+    "fraction_read_method": "measured",
+    "fraction_read_unit": "words",
+    "fraction_read_source": "33 of 37 cipher words (65_2-p061 9 of 12, 65_2-p169 24 of 25), every letter from the key and the transcription.",
+    "verification": [
+      "contemporary decipherment"
+    ],
+    "validation": {
+      "date": "2027-01-02",
+      "verdict": "not applicable",
+      "notes": "The key comes from a clear text of the time, or agrees with one; no statistical test was made here."
+    },
+    "provenance": "contributed",
+    "credits": [
+      {
+        "who": "tox5tox5",
+        "role": "new cipher with solution",
+        "date": "2027-01-02",
+        "note": "Both telegrams: transcription, two keys, readings and translations. With Claude (Anthropic).",
+        "source": "https://github.com/dbourdeau/cyphersolver/issues/6124"
+      }
+    ],
+    "gaps": [
+      {
+        "item": "ochocientos, ordenes, marcha (65_2-p061)",
+        "blocker": "no-key-material",
+        "detail": "The signs as copied do not give the word; most are slips of the sender or doubtful figures."
+      },
+      {
+        "item": "carro (65_2-p169)",
+        "blocker": "no-key-material",
+        "detail": "The signs as copied do not give the word; most are slips of the sender or doubtful figures."
+      }
+    ],
+    "texts": [
+      {
+        "doc": "65_2-p061",
+        "label": "Telegram, 17 or 18 May 1911, XI/481.5/65, part 2, PDF p. 61",
+        "transcription": "transcriptions/65_2-p061.txt",
+        "decryption": "texts/65_2-p061_decryption.txt",
+        "reading": "texts/65_2-p061_reading.md",
+        "translation": "texts/65_2-p061_translation.md",
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #6124 (AI agent, for the maintainers); not a person",
+          "reader_kind": "model",
+          "date": "2027-01-02",
+          "note": "9 of 12 cipher words. Twelve words with a clear sense; three slips are marked. The key was applied again by program to the contributor’s signs. The sheet was not compared with the transcription by this reader. No person has checked it."
+        },
+        "language": "es",
+        "state": "read",
+        "read_share": 0.75,
+        "cipher_words": 12,
+        "holes": 3,
+        "floor_used": false,
+        "cipher_markup": "⟦⟧",
+        "summary": "General Luque’s column has 1,600 men, with families from Ojinaga and Coyame, eight hundred animals and eighty carts; Dorantes asks for orders to march on.",
+        "note": "The telegraph office’s copy on PDF p. 60 has letters written over the numbers."
+      },
+      {
+        "doc": "65_2-p169",
+        "label": "Telegram, 29 May 1911, XI/481.5/65, part 2, PDF p. 169",
+        "transcription": "transcriptions/65_2-p169.txt",
+        "decryption": "texts/65_2-p169_decryption.txt",
+        "reading": "texts/65_2-p169_reading.md",
+        "translation": "texts/65_2-p169_translation.md",
+        "reading_review": {
+          "grade": "A",
+          "by": "PR review of #6124 (AI agent, for the maintainers); not a person",
+          "reader_kind": "model",
+          "date": "2027-01-02",
+          "note": "24 of 25 cipher words. Whole sentences; one slip. The key was applied again by program to the contributor’s signs. The sheet was not compared with the transcription by this reader. No person has checked it."
+        },
+        "language": "es",
+        "state": "read",
+        "read_share": 0.96,
+        "cipher_words": 25,
+        "holes": 1,
+        "floor_used": false,
+        "cipher_markup": "⟦⟧",
+        "summary": "Téllez comes by land with the garrison of Hidalgo district because bridges and water tanks are burnt; the armoured car has been burnt by General Escudero.",
+        "note": "The text of the time is written in clear below the numbers."
+      }
+    ],
+    "key_file": [
+      "key_A.tsv",
+      "key_B.tsv"
+    ],
+    "notes": "No image in the repository. The scans are linked."
+  }
+}

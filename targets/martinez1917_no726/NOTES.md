@@ -1,6 +1,6 @@
 # martinez1917_no726 (Catalogue #13009)
 
-Status: read. 58 of 66 cipher words (87.9%) in three telegrams follow from the key and the transcription: 24 of 30 in no. 726, 18 of 18 in that of 21 February 1917 and 16 of 18 in that of 22 May 1918.
+Status: read. 84 of 94 cipher words (89.4%) in four telegrams follow from the key and the transcription: 24 of 30 in no. 726, 18 of 18 in that of 21 February 1917, 16 of 18 in that of 22 May 1918 and 26 of 28 in that of 30 [December 1917?].
 
 Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
 
@@ -40,9 +40,32 @@ Two more telegrams in this key, of 21 February 1917 and 22 May 1918, so the key 
 
 Transcription, readings and English: tox5tox5, [issue #5911](https://github.com/dbourdeau/cyphersolver/issues/5911), with Claude (Anthropic), CC BY 4.0. The telegrams were on the sweep list of Daniel Bourdeau. Here the key was applied again by program, every word was counted again (`verification/words_5911.tsv`), and accents, capitals and punctuation were added to the Spanish. No person has checked these texts.
 
+## Added on 2 January 2027 (issue #6128)
+
+Murguía at Ojinaga to Martínez, in the same key, perhaps of the same day as no. 726.
+
+| Telegram | Signs | Cipher words | Sure | Open | Texts |
+|---|---|---|---|---|---|
+| 30 [December 1917?], Gen. José C. Murguía, Ojinaga, to Gen. Eugenio Martínez, Chihuahua, XI/481.5/71, PDF pp. 14-15 | 141 | 28 | 26 | 2 | [signs](transcription_71-p014.txt), [reading](reading_71-p014.md), [English](translation_71-p014.md), [scan](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_5_71.pdf#page=14) |
+
+**71-p014.** 30 [December 1917?], Gen. José C. Murguía, Ojinaga, to Gen. Eugenio Martínez, Chihuahua; XI/481.5/71, PDF pp. 14-15. The telegraph line lacks forty kilometres, and the American guard fired on ours yesterday at five. Letters are written over the numbers. Open: algunos, americanos. The sheet gives the day; the month and the year are an inference of the contributor.
+
+The key, M, M, W, Z, is also in Bernardo Montalvo’s index (Zenodo), by the contributor’s statement; this was not checked here. The numbers, the readings and the English are tox5tox5’s, made with an AI model ([issue #6128](https://github.com/dbourdeau/cyphersolver/issues/6128)). Here the key was applied again by program and every word was counted again (`verification/words_6128.tsv`). A word is *sure* only when every sign gives its letter with the key; a clear text of the time does not fill a hole here. No person has checked these texts.
+
+## Transcription doubts
+- none: the contributor marked no sign as doubtful. The sheet was not opened here, so no sign was checked against the image.
+
+The slips are marked as holes in the reading:
+
+| Telegram | Word | The key gives |
+|---|---|---|
+| 71-p014 | *algunos* | almuios |
+| 71-p014 | *americanos* | amerccanos |
+
 ## Remaining gaps
 - San Sosten[es], d[i]cho, prov[i]siones, forra[j]es, e[m]barcar, fon[d]os - blocker: no-key-material; one letter or syllable each; the figures on the sheet are clear and do not give the word
 - agradeceré, movimiento (22 May 1918, no. 776) - blocker: no-key-material; the signs as copied do not give the word
+- algunos, americanos (30 [December 1917?]) - blocker: no-key-material; the numbers as copied do not give the word
 
 ## Escalation
 - [x] siblings - the key was compared with the keys of the other Mexican telegram folders of the repository: none is the same

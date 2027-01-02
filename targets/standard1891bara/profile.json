@@ -265,6 +265,13 @@
     "role": "new cipher with solution",
     "date": "2026-12-30",
     "note": "Andrew Beling, with AI agents: discovery on Newspapers.com, blind-checked transcription, ciphertext-only key recovery, reading and verification. Fourth notice (10 September 1892) added 1 January 2027."
+   },
+   {
+    "who": "ajbeling",
+    "role": "solution",
+    "date": "2027-01-01",
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/6088",
+    "note": "The fourth notice, 10 September 1892, with AI agents; CC BY 4.0."
    }
   ],
   "gaps": [
@@ -351,6 +358,13 @@
    },
    {
     "doc": "1892-09-10",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #6088 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2027-01-02",
+     "note": "Read whole: letter received, back about the twenty-sixth. 21 of 24 words come from the rule fixed on the notices of 1891; three have one wrong letter in the print."
+    },
     "label": "The Standard, 10 September 1892 (BARA)",
     "transcription": "transcription_1892-09-10.txt",
     "decryption": "decryption_1892-09-10.txt",

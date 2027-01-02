@@ -56,10 +56,10 @@
  },
  "conditions": {
   "prior_solution": {
-   "exists": "no",
-   "found": "not found",
+   "exists": "partial",
+   "found": "after reading",
    "used": false,
-   "where": "No earlier reading found in this repository, on Didier Müller's Le Figaro list, in GitHub issues/PRs, or on the web. Previously logged as an unread OCR row (original_id = 10483) in research/audit_2026-12-13_french_shifts/review.tsv."
+   "where": "The project's review of French newspaper notices (13 Dec 2026) lists the notice as row 10483 of research/audit_2026-12-13_french_shifts/review.tsv with the reversed alphabet and the near-readable machine text 'tzurzi je le aonheur de poser sur voslevres un douw aziser'. No copy from the scan and no translation there. The contributor says the work was done from the ciphertext alone."
   },
   "attack": "ciphertext-only",
   "inputs": [
@@ -149,10 +149,17 @@
   "provenance": "contributed",
   "credits": [
    {
+    "who": "bourdeau",
+    "role": "prior solution",
+    "date": "2026-12-13",
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/2206",
+    "note": "The project's review of French newspaper notices: reversed alphabet and near-readable machine text (row 10483 of research/audit_2026-12-13_french_shifts/review.tsv)."
+   },
+   {
     "who": "joaocpst-code",
     "role": "new cipher with solution",
     "date": "2027-01-01",
-    "source": "https://github.com/joaocpst-code",
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/6085",
     "note": "5x BnF scan verification, ciphertext-only key recovery, reading, translation, and statistical controls, with Antigravity; CC BY 4.0 (data/docs) / MIT (scripts)."
    }
   ],
@@ -160,6 +167,13 @@
   "texts": [
    {
     "doc": "1897-09-16",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #6085 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2027-01-02",
+     "note": "Read whole: one question, \"Aurai-je le bonheur de poser sur vos lèvres un doux baiser\". 11 of 11 words come from the key."
+    },
     "label": "16 September 1897",
     "transcription": "transcription.txt",
     "decryption": "decryption.txt",
@@ -174,6 +188,6 @@
     "summary": "Brief affectionate note from E. to F. asking whether they will have the happiness of placing a sweet kiss on F.'s lips."
    }
   ],
-  "first_break": true
+  "first_break": false
  }
 }

@@ -12,15 +12,17 @@ International Institute of Social History (IISG), Amsterdam, Partija Socialistov
 
 The word totals of № 6/1 and № 7/2 are estimates: the sheets have no word division, and unread stretches are counted at 5.5 fractions per word. № 7/2 is over 40% by count but is held a state lower: only 4 of its 22 sure words stand on printed lines that did not have to be moved (see Checks).
 
-[Transcription](transcription.txt) · [key](key.tsv) · [printed lines](lines.tsv) · [the writer's own letters](period_letters.txt) · [key output](decryption.txt) · [reading](reading.md) · [English](translation.md) · [look-up and checks](decode.py)
+[Transcription](transcription.txt) · [key](key.tsv) · [printed lines](lines.tsv) · [the writer's own letters](period_letters.txt) · [key output](decryption.txt) · [reading](reading.md) · [English](translation.md) · [look-up and checks](decode.py) · [replay](replay.py)
+
+Page: https://cyphersolver.com/psrriga1912.html. People are given by initials on the page and in the reading. `decryption_shown.txt`, which the page shows, is `decryption.txt` with the letters of names as ■ (`replay.py --masked`); the key output, the word tables and `period_letters.txt` keep them, because the checks need them.
 
 ## What they say
 
-**14/К.** The writer, probably abroad, tells someone in Russia to go to Riga in two weeks, where something will be laid by; the addresses are as before. In the last month three poods (49 kg) were delivered to Kiev and St Petersburg. By other routes some gets through to Baku and Odessa. Dmit[r]enko is back. The letter never says what weighed three poods. Party literature is likely from the file it lies in, but that is an inference.
+**14/К.** The writer, probably abroad, tells someone in Russia to go to Riga in two weeks, where something will be laid by; the addresses are as before. In the last month three poods (49 kg) were delivered to Kiev and St Petersburg. By other routes some gets through to Baku and Odessa. D. is back. The letter never says what weighed three poods. Party literature is likely from the file it lies in, but that is an inference.
 
 The answer lies in the same file, in clear (images [110](https://access.iisg.amsterdam/iiif/image/598FF1BC-5EFA-4E12-B2D1-8F56B5914787/full/full/0/default.jpg) and 111, 3 May): she has had "both your letters, of 26 and 7", cannot use the offer herself and will pass it to a friend. It does not name Riga. The year 1912 comes from receipt marks on letters beside it in the file.
 
-**№ 6/1** gives an address (Stolbovaya 99, flat 7, ask for M[?]ller), says the password is unchanged, and sets one-word telegrams as answers. **№ 7/2** speaks of something from Riga handed in as luggage, a receipt sent by post, Kharkov, and an address in Moscow. Stolbovaya is probably Stabu iela in Riga; the read part of the letter does not name the town.
+**№ 6/1** gives an address (Stolbovaya 99, flat 7, ask for M.), says the password is unchanged, and sets one-word telegrams as answers. **№ 7/2** speaks of something from Riga handed in as luggage, a receipt sent by post, Kharkov, and an address in Moscow. Stolbovaya is probably Stabu iela in Riga; the read part of the letter does not name the town.
 
 ## Cipher and key
 
@@ -47,7 +49,7 @@ The writer had a later edition, about winter 1911-12, which was not found. In th
 - № 6/1: letters inked on the sheets in the period («…ли ѣдет немедля», «получил», «не поѣдет») fall eight times on lines that begin as in 1901, and all eight agree. These letters had been seen before the page was placed, so this is not a blind test.
 - № 7/2: if every line may shift freely, other orders of the lines score as well as the true one. So only the long words and the unmoved lines support this letter.
 - The programs for the controls are not in the folder; the figures above are the contributor's.
-- **Not checked:** no person has compared the figures with the scans or gone over the reading, and no historian or archivist has seen it. All of it was done by Claude Opus 5.6 (claude-opus-5-6) and helper agents of the same model, directed by the contributor.
+- **Not checked:** no person has compared the figures with the scans or gone over the reading, and no historian or archivist has seen it. All of it was done by Claude and helper agents of the same model, directed by the contributor.
 
 ## Prior art
 
@@ -59,7 +61,7 @@ Neighbours here with other keys: `../psrodessa1912` (inv. 261), `../psrtransport
 
 - All 89 fractions of 14/К (263/50-51) - read: as in `transcription.txt`; checked: image, decode, transcription; two helper copies of the same model agree in all 89.
 - Day of the month on 14/К (263/50) - read: 26, written over another figure; checked: image, decode; the key page is 26 and the answer names a letter "of 26".
-- 12/1 in *Дмитпенко* (263/51.1) - read: 12/1 (п); checked: image, decode, transcription; р would be 12/2, so the slip is probably the writer's.
+- 12/1 in *Д.* (263/51.1) - read: 12/1 (п); checked: image, decode, transcription; р would be 12/2, so the slip is probably the writer's.
 - 34/5 in № 6/1 (262/11.10) - read: 34/5, blotted; checked: image, decode; the inked letter over it is ѣ, while 34/5 is п elsewhere. It stays a hole.
 - 29/7 in № 6/1 (262/11.12) - read: 29/7; checked: image, decode; the inked letters and the print both give и.
 - 35/2 in № 6/1 (262/11.12) - read: 35/2, written over 33/2; checked: image, decode; gives л in *получил*.
@@ -67,7 +69,7 @@ Neighbours here with other keys: `../psrodessa1912` (inv. 261), `../psrtransport
 
 ## Remaining gaps
 
-- *Дмит[р]енко* in 14/К - blocker: no-key-material; the key gives *Дмитпенко*, and nothing else names the person.
+- *Д.* in 14/К - blocker: no-key-material; the writer set 12/1 (п) for 12/2 (р) in the surname, and nothing else names the person.
 - № 6/1, 55 words, 23 of them without any reading - blocker: no-key-material; on page 15, lines 1 to 10, 12 to 17 and 31 to 39 could not be matched with the 1901 text.
 - № 7/2, 30 words, 19 of them without any reading - blocker: no-key-material; on page 20, lines 20 to 39 could not be matched with the 1901 text.
 - № 8/3, 9, 11/ж and 12/ж (inv. 262, 598 fractions, pages 24, 13, 6 and 8), copied once in `unread_letters.txt` - blocker: no-key-material; no page of the 1901-02 rules fits them.

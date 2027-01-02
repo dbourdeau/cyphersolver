@@ -1,0 +1,172 @@
+{
+  "schema_version": 1,
+  "target": "llorente1912",
+  "title": "Llorente, El Paso, by way of Ciudad Juárez, to the President, 21 November [1912] (AHSEDENA, exp. XI/481.5/98, part 2, p. 14): the fall of Palomas",
+  "documents": [
+    {
+      "id": "98_2-p014",
+      "read": "read",
+      "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.5/98, part 2, PDF p. 14",
+      "date": "21 November [1912]",
+      "year": 1912,
+      "country": "Mexico",
+      "places": {
+        "from": "El Paso",
+        "to": "Mexico City"
+      },
+      "language": "Spanish",
+      "pages": 1,
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "interlinear"
+        ],
+        "source": "Letters are written in pencil over the cipher.",
+        "partial": false
+      },
+      "length": {
+        "tokens": 394,
+        "distinct": 24,
+        "unit": "letters",
+        "measured": true,
+        "file": "transcriptions/98_2-p014.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_5_98_2.pdf#page=14",
+        "notes": "Copied by tox5tox5 with an AI model. The sheet was opened by an AI agent in the review and agrees with the transcription."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "monoalphabetic"
+    ],
+    "summary": "One letter for one letter; twenty-four letters have a value.",
+    "symbol_kind": "letters",
+    "word_division": "none",
+    "distinct_symbols": 24,
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "random"
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "in archive",
+      "where": "Letters written in pencil over the cipher on the sheet.",
+      "found": "before attempt",
+      "used": true
+    },
+    "inputs": [
+      "images",
+      "known plaintext"
+    ],
+    "attack": "known plaintext",
+    "human_role": "tox5tox5 directed the work; no person has checked the signs or the readings.",
+    "tools": [
+      "own script"
+    ],
+    "models": [
+      "unknown"
+    ],
+    "first_date": "2027-01-02",
+    "last_date": "2027-01-02"
+  },
+  "solution": [
+    {
+      "date": "2027-01-02",
+      "kind": "key from source",
+      "what": "The key taken by the contributor from the pencil letters over the cipher.",
+      "result": "worked"
+    },
+    {
+      "date": "2027-01-02",
+      "kind": "verification",
+      "what": "The sheet was opened by an AI agent in the review: it agrees with the transcription. WSGW O JOHXGKDOJWI settled as ocho o diez heridos; diez has one wrong letter and counts as a hole.",
+      "result": "worked"
+    },
+    {
+      "date": "2027-01-02",
+      "kind": "reading",
+      "what": "49 of 63 cipher words. The key was applied again by program to the contributor’s signs and the words counted again.",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "class": "read",
+    "key": "recovered",
+    "method": "key recovered based on adjacent plaintext",
+    "method_basis": "Letters of the time written in pencil over the cipher on the same sheet.",
+    "first_break": false,
+    "contribution": [
+      "none"
+    ],
+    "fraction_read": 0.778,
+    "fraction_read_method": "measured",
+    "fraction_read_unit": "words",
+    "fraction_read_source": "49 of 63 cipher words, every letter from the key and the transcription.",
+    "verification": [
+      "contemporary decipherment"
+    ],
+    "validation": {
+      "date": "2027-01-02",
+      "verdict": "not applicable",
+      "notes": "The key comes from a clear text of the time, or agrees with one; no statistical test was made here."
+    },
+    "provenance": "contributed",
+    "credits": [
+      {
+        "who": "tox5tox5",
+        "role": "new cipher with solution",
+        "date": "2027-01-02",
+        "note": "Transcription, key, reading and translation. With Claude (Anthropic).",
+        "source": "https://github.com/dbourdeau/cyphersolver/issues/6129"
+      }
+    ],
+    "gaps": [
+      {
+        "item": "nombre, Palomas, fue, tomada, numero, Cano, hubo, diez, comandante, tuvieron, muertos, americanas, Columbus, permitieron (98_2-p014)",
+        "blocker": "no-key-material",
+        "detail": "The signs as copied do not give the word; most are slips of the sender or doubtful figures."
+      }
+    ],
+    "texts": [
+      {
+        "doc": "98_2-p014",
+        "label": "Telegram, 21 November [1912], XI/481.5/98, part 2, PDF p. 14",
+        "transcription": "transcriptions/98_2-p014.txt",
+        "decryption": "texts/98_2-p014_decryption.txt",
+        "reading": "texts/98_2-p014_reading.md",
+        "translation": "texts/98_2-p014_translation.md",
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #6129 (AI agent, for the maintainers); not a person",
+          "reader_kind": "model",
+          "date": "2027-01-02",
+          "note": "49 of 63 cipher words. The sense is clear with the pencil letters; fourteen slips are marked. The key was applied again by program to the contributor’s signs. The sheet was opened by an AI agent in the review and agrees with the transcription. No person has checked it."
+        },
+        "language": "es",
+        "state": "read",
+        "read_share": 0.778,
+        "cipher_words": 63,
+        "holes": 14,
+        "floor_used": false,
+        "cipher_markup": "⟦⟧",
+        "summary": "Palomas has fallen to three hundred rebels under Salazar, Roque Gómez and Cano; the Americans let the wounded of both sides cross at Columbus, New Mexico.",
+        "note": "Letters are written in pencil over the cipher."
+      }
+    ],
+    "key_file": "key.tsv",
+    "notes": "No image in the repository. The scans are linked."
+  }
+}

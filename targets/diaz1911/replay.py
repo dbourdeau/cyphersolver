@@ -1,4 +1,4 @@
-"""Adapter for docs/_replay.py: the key applied to the telegrams added on 1 January 2027 (t24, t25, t26), against
+"""Adapter for docs/_replay.py: the key applied to the telegrams added in January 2027 (t24 to t27), against
 their readings. The older telegrams of this folder are not replayed here.
 
 The cipher runs on without word division, so words are counted over the reading. A word restored by sense ({ }) or
@@ -11,8 +11,9 @@ DIVIDED = False
 POLYPHONY = {}
 KEYS = {'t24': 'key.tsv',
         't25': 'key.tsv',
-        't26': 'key.tsv'}
-SOURCES = {'key': 'key.tsv', 'transcription': 'transcriptions/t24-t26.txt', 'reading': 'texts/t24-t26_reading.md'}
+        't26': 'key.tsv',
+        't27': 'key.tsv'}
+SOURCES = {'key': 'key.tsv', 'transcription': 'transcriptions/t24-t27.txt', 'reading': 'texts/t24-t27_reading.md'}
 
 
 def key(name):

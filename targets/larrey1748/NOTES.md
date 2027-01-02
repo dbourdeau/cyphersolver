@@ -1,6 +1,6 @@
 # De Larrey in Paris and the griffier Fagel, 1748 to 1750: twenty-eight letters in one numbered code
 
-Status: read in part (state left to the maintainers). All 28 letters now pass the 95% read bar: 27 pass by the code book alone, and 13 March 1749 reaches 221 of 222 (0.995; 206 of 222, 0.928, by the code book alone) with the contemporary office clear copy of the same letter (see "Recount of 30 December 2026"). All 28 letters together: 4,310 of 4,370 cipher words (0.986), 4,295 of 4,370 (0.983) by the code book alone.
+Status: read (state set by the maintainers, 2 January 2027, by the 75% bar). All 28 letters also pass the older 95% bar: 27 pass by the code book alone, and 13 March 1749 reaches 221 of 222 (0.995; 206 of 222, 0.928, by the code book alone) with the contemporary office clear copy of the same letter (see "Recount of 30 December 2026"). All 28 letters together: 4,310 of 4,370 cipher words (0.986), 4,295 of 4,370 (0.983) by the code book alone.
 **27 of the 28 were already read at the time**: a clear text of each lies in the same archive. **For the letter of 4 and 5 March 1750 no clear text is known, as far as we have looked.**
 It was very probably deciphered too when it came in, since Fagel answered its contents on 20 March 1750.
 The code book survives (Nationaal Archief 1.10.29 inv. 1241), and all the readings here are made from it.

@@ -42,18 +42,18 @@ done, and search with `research/archive_sweep_2026-10/known.py` before starting.
 | Braidense, Trivulziana | See the sweep | `milan_archives` |
 | NLS, National Library of Wales | Cloudflare challenge | `uk_libraries` |
 | TCD | Security check, 403 | `uk_libraries` |
-| Lambeth | No longer blocked: the CalmView catalogue answers scripts and was searched on "cipher" (`sweep_2026-11_uk_ireland`), "cypher" (`sweep_2026-11_uk_retest`) and nine more terms (`sweep_2026-11-13_lambeth`, 13 Nov 2026). No manuscript images are online; left: "in code", "characters", "figures", old spellings | `sweep_2026-11-13_lambeth` |
+| Lambeth | No longer blocked: the CalmView catalogue answers scripts and was searched on "cipher" (`sweep_2026-11_uk_ireland`), "cypher" (`sweep_2026-11_uk_retest`) and nine more terms (`sweep_2026-11-13_lambeth`, 13 Nov 2026). "In code", "characters", "figures", "alphabet", "secret writing" and old spellings followed on 1 Jan 2027 (`sweep_2027-01-01_lambeth_terms`). No manuscript images are online; left: the Carew, Bacon and Shrewsbury series by paging, which needs images | `sweep_2026-11-13_lambeth`, `sweep_2027-01-01_lambeth_terms` |
 | PRONI, NAI, NRS Jacobite catalogue | Bot wall, 403 or not tried | `uk_tna` |
 | manuscripta.at, ÖNB Primo, Vaud | manuscripta.at no longer 403: it renders in Chrome and its Detailsuche (`bibliotheken_detailsearch.php`, field `anmerkung`) answers; term searches (Geheimschrift, chiffriert, Geheimzeichen ...) swept 19 Dec 2026, one ÖNB lead, Cod. 3064 f. 93v (`sweep_2026-12-19_aut_manuscripta`); other non-correspondence records in the hits not paged. ÖNB Primo and Vaud: 403 in both browsers (2 Nov 2026); ÖNB Digital and Basel were swept in a browser pass (two Basel leads) | `swiss_austrian`, `browser_pass_oenb_basel_geneva`, `sweep_2026-12-19_aut_manuscripta` |
 | Hispana, BVPB | HTTP 429; not tried in the Chrome pass, nor was BDCyL | `bne_hispana`, `chrome_pass_2026-11` |
 | Biblissima, CCFr | Anubis; redirect to an authentication page | `calames_biblissima` |
 | Alvin | Anubis; five searches only | `scandinavia` |
 | HathiTrust full text and catalogue | Blocked; that sweep's "single biggest gap" | `hathitrust` |
-| New-York Historical (NYU finding-aid search), Maryland Center (site search returns nothing) | Human check; site fault. Reached only through ArchiveGrid | `sweep_2026-11_us_blocked` |
+| New-York Historical (NYU finding-aid search), Maryland Center (site search works since 1 Jan 2027: `sweep_2027-01-01_mchc_archivesspace`, 0 leads; its library catalogue and digital collections still refuse) | Human check; 503 and 403. Reached only through ArchiveGrid | `sweep_2026-11_us_blocked` |
 | Benson finding aids in TARO | API ignores the query | `sweep_2026-11_us_blocked` |
 | BYU CONTENTdm images (`cdm15999.contentdm.oclc.org`) | Times out from this network; holds the Sfondrati letters | `sweep_2026-11_us_blocked` |
 | NYC, other: NYPL archives catalogue, Hispanic Society, Center for Jewish History, Brooklyn Public Library; Columbia terms beyond cipher/cypher/cryptogram | N-YHS/Brooklyn History (NYU search) and Columbia finding aids were searched 4 Nov 2026 for cipher/cypher/cryptogram; the others not touched | `nyc_sweep` |
-| Morgan Library (`themorgan.org` record pages, `corsair.themorgan.org` catalogue) | Cloudflare checkbox that returns after 2 to 4 requests; owner clears it in Chrome. Record pages add nothing to ArchiveGrid and show no images. CORSAIR keyword search works (206 records for cipher/cypher/cryptogram); chiffre, cifra, decipher and 11 bib ids unread | `nyc_sweep` |
+| Morgan Library (`themorgan.org` record pages, `corsair.themorgan.org` catalogue) | Cloudflare checkbox that returns after 2 to 4 requests; owner clears it in Chrome. Record pages add nothing to ArchiveGrid and show no images. CORSAIR keyword search works (206 records for cipher/cypher/cryptogram); chiffre, decipher, cifra, "in cipher" and the 11 bib ids read since (`sweep_2026-11-14_us_gaps`, `sweep_2027-01-01_morgan_corsair`); left: "secret writing", Geheimschrift, chiffré | `nyc_sweep`, `sweep_2027-01-01_morgan_corsair` |
 | LAC collection search | Cloudflare; `nouvelle-france.org` is the working route | `canada_lac` |
 | AGN Argentina, national libraries of Peru, Argentina and Colombia, dLOC | Unreachable or JS-only | `canada_latam` |
 | ABNB (Bolivia) | Cloudflare | `latam_southcone` |
@@ -97,7 +97,8 @@ digitised Diplomatica volume was sheeted 5-6 Nov 2026, `sweep_2026-11_riksarkive
 105 Stedingk volumes and the Barthelemy, De la Gardie, Tessin and Reuterholm papers were not), the Oxenstiernska
 samlingen and the Kanslikollegium series, and Rigsarkivet TKUA envoy reports (`scandinavia`); TNA State Papers (`uk_tna`);
 AGATHA's envoy series (`belgium_lux`); Torre do Tombo's Colecção de São Vicente (liv. 1, 1540-1557, paged in full on 11 Dec 2026
-with no cipher seen, `sweep_2026-12-11_antt_csv1`; liv. 2-26 and later not looked at; liv. 3, 6, 7, 8 and 10, 1499-1568, are digitised),
+with no cipher seen, `sweep_2026-12-11_antt_csv1`; liv. 3, 5, 7-10, 12, 13, 15, 17-20 and 22-24 paged since, `sweep_2026-12-29_antt_csv5`
+and `sweep_2027-01-01_antt_csv7_9_20`; left: liv. 2, 4, 6, 11, 14, 16, 21, 25, 26),
 Corpo Cronológico, Gavetas and Cartas Missivas (`torre_do_tombo`).
 
 ## Needs Daniel

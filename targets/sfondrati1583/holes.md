@@ -1,5 +1,7 @@
 # Hole Ledger & Word-Sense Audit — Terranova -> Sfondrati (Cat. Nos. 2077 & 2518)
 
+**First edition (November 2026).** The readings were filled further on 2 January 2027 (issue #6073: 1,504 of 1,820 and 159 of 204); the words open now are in `items_5493/gaps.tsv`.
+
 Every bracketed token (`{tok?}`, `{N~?}`, `{stain?}`, `[word]`, `[?word]`) in `reading_2077.md` and `reading_2518.md` is counted as an explicit hole by `word_audit.py` and Cyphersolver's `research/reading_audit/v10_relabel.py` (`clear_markup=⟨⟩`), which agree to the exact integer across both documents (0 doubtful words, 0 undeclared marks).
 
 ## Summary Totals (Cipher Words Only, Clear Framing Excluded)

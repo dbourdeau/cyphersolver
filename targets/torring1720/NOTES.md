@@ -6,6 +6,8 @@ Status: in progress; **read in part.** The minutes of 1720 use the code of [torr
 
 Contributed by Brice Dudout, with Claude agents. No person has checked the readings against the images.
 
+**No page yet** (maintainers, 2 January 2027). The gaps are workable: more views of the same volume can be copied, and persons can still be named from clear letters. The folder of the key, torring1718, is open too. One page for the Bavarian legation, 1718 to 1720, is due when these folders close.
+
 ## Third blind copy and two names (1 January 2027)
 
 Work of Andrew Beling with AI agents, on the folder of Brice Dudout, who solved these minutes. The key and the settled numbers are his and were not changed.

@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "target": "dieguez1917",
- "title": "Gen. Manuel M. Diéguez to President Carranza, seven telegrams, Saltillo 1917, Irapuato 1918 and Chihuahua 1919 (AHSEDENA, exp. XI/481.5/34, 78 and 122): four shifted alphabets starting at L, T, R and L, read",
+ "title": "Gen. Manuel M. Diéguez to President Carranza, eight telegrams, Saltillo 1917, Irapuato 1918 and Chihuahua 1919 (AHSEDENA, exp. XI/481.5/34, 78 and 122): four shifted alphabets starting at L, T, R and L, read",
  "documents": [
   {
    "id": "t1",
@@ -245,6 +245,40 @@
     "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_5_122.pdf#page=3",
     "notes": "Copied by tox5tox5 with an AI model."
    }
+  },
+  {
+   "id": "t8",
+   "read": "read",
+   "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.5/122, PDF pp. 17-18",
+   "date": "5 March 1918, no. 95",
+   "year": 1918,
+   "country": "Mexico",
+   "places": {
+    "from": "Irapuato",
+    "to": "unknown"
+   },
+   "language": "Spanish",
+   "pages": 2,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "A typed clear copy stands on PDF p. 16. The contributor opened it after the decipherment.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 332,
+    "distinct": 65,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcriptions/t8.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_5_122.pdf#page=17",
+    "notes": "Copied by tox5tox5 with an AI model."
+   }
   }
  ],
  "system": {
@@ -288,7 +322,7 @@
    "Claude Fable 5.2 and Claude Opus 5.6, run by Bernardo Montalvo"
   ],
   "first_date": "2026-12-23",
-  "last_date": "2026-12-25"
+  "last_date": "2027-01-02"
  },
  "solution": [
   {
@@ -317,6 +351,12 @@
    "kind": "reading",
    "what": "1 telegram added from issue #5913 (tox5tox5) with the known key: 12 of 15 cipher words. The key was applied again by program and the words counted again.",
    "result": "worked"
+  },
+  {
+   "date": "2027-01-02",
+   "kind": "reading",
+   "what": "1 telegram added from issue #6124 (tox5tox5) with the known key: 57 of 70 cipher words. The key was applied again by program and the words counted again.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -327,10 +367,10 @@
   "contribution": [
    "none"
   ],
-  "fraction_read": 0.951,
+  "fraction_read": 0.928,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "330 of 347 cipher words in seven telegrams: every letter from the key as written, or the word given by a clear text of the time of the same message.",
+  "fraction_read_source": "387 of 417 cipher words in eight telegrams: every letter from the key as written, or, in t7, the word given by a clear text of the time of the same message.",
   "verification": [
    "statistical test"
   ],
@@ -359,6 +399,13 @@
     "role": "pointer",
     "date": "2027-01-01",
     "note": "The leads in the sweeps of 23 and 27 December 2026."
+   },
+   {
+    "who": "tox5tox5",
+    "role": "new cipher with solution",
+    "date": "2027-01-02",
+    "note": "One telegram (t8): transcription, readings and translations. With Claude (Anthropic).",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/6124"
    }
   ],
   "gaps": [
@@ -376,6 +423,11 @@
     "item": "procuro, planes, enemigo (t7)",
     "blocker": "no-key-material",
     "detail": "The numbers as copied do not give the word; most are slips of the sender or doubtful figures."
+   },
+   {
+    "item": "Ricaut, delicada, indica, pero, es, mas, no, aseguremos, golpes, intervencion, asunto, aquel, presencia (t8)",
+    "blocker": "no-key-material",
+    "detail": "The signs as copied do not give the word; most are slips of the sender or doubtful figures."
    }
   ],
   "texts": [
@@ -539,6 +591,30 @@
     "floor_used": false,
     "cipher_markup": "⟦⟧",
     "summary": "He no longer commands the troops of Coahuila, but will check the Governor’s news and act against the enemy’s plans."
+   },
+   {
+    "doc": "t8",
+    "label": "Telegram, 5 March 1918, no. 95, XI/481.5/122, PDF pp. 17-18",
+    "transcription": "transcriptions/t8.txt",
+    "decryption": "texts/t8_decryption.txt",
+    "reading": "texts/t8_reading.md",
+    "translation": "texts/t8_translation.md",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #6124 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2027-01-02",
+     "note": "57 of 70 cipher words. A long coherent text; thirteen slips are marked. The key was applied again by program to the contributor’s signs. The sheet was not compared with the transcription by this reader. No person has checked it."
+    },
+    "language": "es",
+    "state": "read",
+    "read_share": 0.814,
+    "cipher_words": 70,
+    "holes": 13,
+    "floor_used": false,
+    "cipher_markup": "⟦⟧",
+    "summary": "The situation in Tamaulipas is delicate and Ricaut asks for him, but he wants to strike the bandit García Chávez first and asks to be spared the journey.",
+    "note": "A typed clear copy stands on PDF p. 16. The contributor opened it after the decipherment."
    }
   ],
   "key_file": "key.tsv",

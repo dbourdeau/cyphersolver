@@ -31,9 +31,18 @@ Cipher: d g j m p s v z c f i l o r u y b e h k n q t a x
 - **Control 2 (25 matched synthetic gibberish ciphertexts solved by SA on `fr-modern.o5.sp`):**
   - `fr-modern.o5.sp`: real = `-2.4280`, synthetic SA mean = `-5.5618 ± 0.2700` (max `-4.9952`), `z = +11.60`, `0/25` beats.
 
+## Related notices
+
+The alphabet is that of [`no142lanterne1901`](../no142lanterne1901/NOTES.md) (every third letter, from C) started one letter later, from D. Three notices in that key stand in the same column between 29 November and 11 December 1902. *Zi* stands here (*vu ma zi*) and in the notice of 11 December (*douces caresse zi bien aime*). The writers may be the same pair; this is a guess and no proof.
+
+## Transcription doubts
+
+- `qcprnedh`, `cdch`, `gdkhp` - read: as printed; checked: image (by the contributor's agent, 4x), decode; each has one wrong letter in the print (*viendras*, *mais*, *baise*). The review did not open the scan.
+
 ## Remaining gaps
 
-- `qcprnedh` (`vienuras` for `viendras`), `cdch` (`iais` for `mais`), `gdkhp` (`batse` for `baise`) — blocker: three isolated single-letter compositor slips (`n` for `m`, `c` for `o`, `k` for `c`).
+- `qcprnedh` (`vienuras` for `viendras`), `cdch` (`iais` for `mais`), `gdkhp` (`batse` for `baise`) - blocker: illegible; one wrong letter each in the print (`n` for `m`, `c` for `o`, `k` for `c`); the notice was printed once, so nothing can prove the correction.
+- *champ juillet* and *crains crampon* come out of the key exactly, but what they mean is not clear.
 
 ## Escalation
 
@@ -46,4 +55,4 @@ Cipher: d g j m p s v z c f i l o r u y b e h k n q t a x
 
 ## Credit
 
-- João Costa (`joaocpst-code`, https://github.com/joaocpst-code), Independent Researcher, with Antigravity: 4x BnF scan verification, ciphertext-only key recovery, reading, translation, replay/control scripts (CC BY 4.0 for data/docs; MIT for scripts).
+- João Costa (`joaocpst-code`, https://github.com/joaocpst-code), Independent Researcher, with Antigravity: 4x BnF scan verification, ciphertext-only key recovery, reading, translation, replay/control scripts (CC BY 4.0 for data/docs; MIT for scripts); pull request #6086.

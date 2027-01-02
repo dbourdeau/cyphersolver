@@ -1,0 +1,3 @@
+# 6 March 1916, Gen. I. L. Pesqueira, War Department, to Col. José Siurob, Guanajuato
+
+From Salvatierra I have received the following information: "For many days a gang of thieves led by Bernardino Rico, alias El Zurdo, was prowling about here. He was pardoned, and some days ago he rose again, carrying off arms and men. I have news that the said Zurdo opened some caverns on the land at the corner belonging to the Hacienda of San José del Carmen, the property of the Llamosa family, and in those caverns stores of arms and ammunition are being laid up, under the immediate care of the said Zurdo." I tell you this for your information and for any action it calls for.

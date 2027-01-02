@@ -2,7 +2,7 @@
 
 Status: in progress. Contributed by WAINUT (27 Oct 2026). Key recovered from the ciphertext alone; the text is
 deciphered in part on a first-pass transcription (a dozen holes and doubtful words, about 110 slips corrected from the
-sense and listed in corrections.md). Section 7 reports the second transcription of all four frames and the check of the z sign. The site page and the ledger rows are left to the maintainer.
+sense and listed in corrections.md). Section 7 reports the second transcription of all four frames and the check of the z sign. The letter is named on the page of [colombia1824](../colombia1824/NOTES.md) (https://cyphersolver.com/colombia1824.html, 2 January 2027), whose two letters are in the same cipher; it is not counted there and has no row of its own.
 
 **Reading status after the second pass.** The review of 14 November gave the first-pass Spanish reading grade B and reported 0.868 across clear and cipher text. Its profile estimated 0.82 for the cipher passages. The 19 November audit below identifies 129 sure cipher-word occurrences in that reading. Missing text and unresolved word boundaries leave the whole-letter fraction unknown. The owner accepted the state “decoded, not read” under the sure-word rule. The original grade-B assessment is recorded below.
 

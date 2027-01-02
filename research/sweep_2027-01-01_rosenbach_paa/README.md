@@ -79,7 +79,7 @@ Fallback swept cleanly: **Philadelphia Area Archives** (https://findingaids.libr
 
 ## Finds (Claude's reading)
 
-- **No cipher target.** `candidates.json` is `[]`. All terms returned 0 in the 12 Rosenbach finding aids on
-  Philadelphia Area Archives. Rosenbach's own catalogues (Rosy, Phil) stopped at the first request (bot check, 403).
+- **No cipher target.** `candidates.json` is `[]`. In the 12 Rosenbach finding aids on
+  Philadelphia Area Archives, 19 of the 21 terms returned 0; "decipher" (1) and "key to" (2) are noise (section 4). Rosenbach's own catalogues (Rosy, Phil) stopped at the first request (bot check, 403).
   The known Rosenbach cipher material (the Maury-Taylor telegrams, AMs 434/16) is already in `targets/maury1864/` and
   `targets/maury1864b/`.

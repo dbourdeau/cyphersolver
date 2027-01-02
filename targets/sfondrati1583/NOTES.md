@@ -1,6 +1,6 @@
 # sfondrati1583: Carlo d'Aragona Tagliavia, Duke of Terranova (Governor of Milan) to Baron Paolo Sfondrati (Ambassador in Savoy), Aug-Oct 1583 (BYU Vault MSS 771, catalogue 2077, and Vault MSS 518 f. 3 item 2, catalogue 2518)
 
-Status: read in part, open avenues (all texts together 7,668 of 8,910 cipher words, 86.1%, 1 Jan 2027, each letter counted once; 6,894 of 8,085 until 31 Dec 2026). (`#2077`: `read_share = 0.719`, 1,272 sure cipher words and 496 explicit holes of 1,768 cipher words with `clear_markup=⟨⟩`; companion `#2518`: `read_share = 0.653`, 128 sure cipher words and 68 explicit holes of 196 cipher words; combined `1,400/1,964 = 0.713`, measured identically by `word_audit.py` and `research/reading_audit/v10_relabel.py`). The factored syllabary and short-word layer of this 1583 Spanish Milanese chancery cipher were recovered from the ciphertext of `#2077` (`2,874/3,116 = 92.23%` mapped) and confirmed on held-out companion `#2518` (`286/323 = 88.54%` pre-revision transfer; `288/323 = 89.16%` revised joint `key.tsv`), while unglossed semantic nomenclators, literal numerals, Grade-3 singletons, and editorial repairs remain explicitly bracketed. **30 Dec 2026:** six more letters of MSS 771 are read in part (1,234 of 1,519 words, `items_5493/`, issue #5493), and Doria's letter of 21 December 1585 is read (545 of 565 words, `doria1585/`, issue #5498); with the first edition 3,179 of 4,048 (78.5%). **31 Dec 2026:** six more letters from Simancas by Brice Dudout. Three of the Count of Olivares, Rome, 17 May 1585, are read (1,479 of 1,508 words) and two of Juan Andrea Doria are read in part (262 of 285; `olivares1585/`, PR #5546). One of Pedro de Mendoza, Genoa, 28 November 1582, is read in part (285 of 320; `genova1582/`, PR #5547). The same day, four more messages of 1582 by Brice Dudout: Mendoza, 1 December, read beside its clear copy (642 of 663; `genova1416_161/`, PR #5642); Mendoza, 19 December and 28 November, in part (407 of 506 and 37 of 49; `genova1582_171_172/`, PR #5643); Doria, 29 October, in part (550 of 649; `doria1582/`, PR #5644).
+Status: read (all texts together 9,059 of 10,252 cipher words, 88.4%, 2 Jan 2027, each letter counted once, every text at 75% or more; 7,668 of 8,910 until 1 Jan 2027). **2 Jan 2027** (Craig Vander Galien): `reading_2077.md` now 1,504 of 1,820, `reading_2518.md` 159 of 204, `items_5493/` 1,298 of 1,511 (issue #6073), and items 7, 9 and 15 added, 1,064 of 1,290 (`items_7_9_15/`, issue #6082). First edition: (`#2077`: `read_share = 0.719`, 1,272 sure cipher words and 496 explicit holes of 1,768 cipher words with `clear_markup=⟨⟩`; companion `#2518`: `read_share = 0.653`, 128 sure cipher words and 68 explicit holes of 196 cipher words; combined `1,400/1,964 = 0.713`, measured identically by `word_audit.py` and `research/reading_audit/v10_relabel.py`). The factored syllabary and short-word layer of this 1583 Spanish Milanese chancery cipher were recovered from the ciphertext of `#2077` (`2,874/3,116 = 92.23%` mapped) and confirmed on held-out companion `#2518` (`286/323 = 88.54%` pre-revision transfer; `288/323 = 89.16%` revised joint `key.tsv`), while unglossed semantic nomenclators, literal numerals, Grade-3 singletons, and editorial repairs remain explicitly bracketed. **30 Dec 2026:** six more letters of MSS 771 (1,234 of 1,519 words at that time, `items_5493/`, issue #5493), and Doria's letter of 21 December 1585 is read (545 of 565 words, `doria1585/`, issue #5498); with the first edition 3,179 of 4,048 (78.5%). **31 Dec 2026:** six more letters from Simancas by Brice Dudout. Three of the Count of Olivares, Rome, 17 May 1585, are read (1,479 of 1,508 words) and two of Juan Andrea Doria are read in part (262 of 285; `olivares1585/`, PR #5546). One of Pedro de Mendoza, Genoa, 28 November 1582, is read in part (285 of 320; `genova1582/`, PR #5547). The same day, four more messages of 1582 by Brice Dudout: Mendoza, 1 December, read beside its clear copy (642 of 663; `genova1416_161/`, PR #5642); Mendoza, 19 December and 28 November, in part (407 of 506 and 37 of 49; `genova1582_171_172/`, PR #5643); Doria, 29 October, in part (550 of 649; `doria1582/`, PR #5644).
 
 Leads: catalogue **2077** (`BYU Vault MSS 771`, vetted 3 Nov 2026) and companion catalogue **2518** (`BYU Vault MSS 518`, Folder 3, Item 2, vetted 11 Nov 2026 with the note *"it belongs with catalogue 2077 and should be worked with it"*). No manuscript images are committed; full studio color IIIF scans are public on BYU CONTENTdm (`https://cdm15999.contentdm.oclc.org/digital/collection/SCMisc/id/50211` for `#2077` Item 6, and `https://cdm15999.contentdm.oclc.org/digital/collection/SCMisc/id/53906` for `#2518`).
 
@@ -78,11 +78,12 @@ No prior decipherment or edition of `BYU Vault MSS 771` (`#2077`) or `Vault MSS 
 
 ## Remaining gaps
 
-- **Unglossed semantic nomenclators and literal numerals (`91` open types: `242` mechanical tokens in `#2077`, `35` mechanical tokens in `#2518`, total `277`)** - blocker: open-codes; Tier-A/Tier-B codes (`{sim?}`, `{hom?}`, `{him?}`, `{58=?}`, `{cem?}`, `{ful?}`, `{sa?}`, `{95?}`, `{Si?}`, `{xol?}`, `{hol?}`, `{Co?}`, `{71=^?}`, `{21=?}`, `{38=?}`, `{48=?}`, etc.) and overbarred numerals require an archival key sheet or a contemporary decipherment (such as `BYU Vault MSS 518` f. 4 item 24, pointer `54152`, or DECODE `R9318`) to fix exact Spanish headwords.
+- **Unglossed semantic nomenclators and literal numerals (`91` open types: `242` mechanical tokens in `#2077`, `35` mechanical tokens in `#2518`, total `277`)** - blocker: open-codes; the counts are those of the first edition; `sim`, `hom`, `him`, `58=`, `cem`, `ful`, `sa`, `95`, `Si`, `hol`, `Co` and `48=` have since been read from other letters, while `{xol?}`, `{71=^?}`, `{21=?}`, `{38=?}` and others and overbarred numerals require an archival key sheet or a contemporary decipherment (such as `BYU Vault MSS 518` f. 4 item 24, pointer `54152`, or DECODE `R9318`) to fix exact Spanish headwords.
 - **Three bleached water-stain lacunae on `#2518 p. 1 L01-L03` (`[stain]`) and ambiguous cursive strokes / graphic collisions (`268` repaired words + `30` uncertain spans)** - blocker: illegible; ink is bleached out at the three `#2518` stain spots on the scan, and cross-bearing `11+/11|` vs. `14+/14|`, `32+` vs. `34`, graphic collisions (`21`, `16`, `26`), and Grade-3 singletons stay bracketed in `reading_2077.md` and `reading_2518.md`.
 - **The small loop sign ("o") and its marked forms (o+, o-, o°, o-^, o., oe) untested; the large looped ℓ = d only probable** - blocker: open-codes; Brice Dudout's frozen test of "o" = n on MSS 771 items 7, 13, 18 (29 Nov 2026) had no power (0 occurrences), ℓ = d is in the key graded probable only (3 of 4 through restorations); the next step he names is to count each form on unread letters, freeze, and measure once. N = m (18/24 on held-out item 15) and bare N = me are in the key since 1 Dec 2026 (`key_addendum_2026-12-01.tsv`).
 
-- **items_5493: 285 words** - blocker: open-codes; code words without a known meaning, slips, one sign for o and da, and the second clerk's own signs in item 25.
+- **items_5493: 213 words, reading_2077.md 316, reading_2518.md 45** - blocker: open-codes; each is in `items_5493/gaps.tsv` with its signs and the reason: open code words, slips, doubtful signs, `b = a` in item 25.
+- **items_7_9_15: 226 words** - blocker: open-codes; each is in `items_7_9_15/gaps.tsv`: a sign value the key does not give (86), doubtful on the scan (74), written so by the clerk (34), open code words (20), `ℓ = d` only probable (12).
 - **doria1585: 9 words on a doubtful sign or a code word that is only probable, and the code `ne`** - blocker: open-codes; each stands once or twice.
 - **doria1585: 10 words with a slip** - blocker: illegible; the cipher has another letter than the word.
 - **olivares1585: code words and two syllables with a value only proposed there** (*galeras*, *copia*, *Señoria*, *particular*, *quantas*, *tiempo*, *franceses*, *quanto*, *hombre*, *platica*, *Cardenales*, *auiso*, *Jaen*, *enojado*, *Inglaterra*) - blocker: open-codes; most stand at one place.
@@ -105,7 +106,8 @@ No prior decipherment or edition of `BYU Vault MSS 771` (`#2077`) or `Vault MSS 
 
 The first edition covers MSS 771 items 6, 16 and 21, the cipher in item 19, item 26 p. 1 L01–L02, and the MSS 518 companion. Items 12, 13, 14, 18, 25 and 26 were filed on 30 Dec 2026 (next section).
 
-- MSS 771 items 7, 9 and 15 still await a filed transcription and reading. Brice Dudout reported decoding items 7 and 9 and a test on item 15 in [PR #1017](https://github.com/dbourdeau/cyphersolver/pull/1017). Item 22 has no cipher, by Craig Vander Galien's report.
+- MSS 771 items 7, 9 and 15 are in `items_7_9_15/` (Craig Vander Galien, with Gemini and Claude, 2 January 2027): 1,064 of 1,290 cipher words. Every open word is in `items_7_9_15/gaps.tsv`. Brice Dudout decoded items 7 and 9 first and tested a value on item 15 in [PR #1017](https://github.com/dbourdeau/cyphersolver/pull/1017). Item 22 has no cipher, by Craig Vander Galien's report.
+- With these three every item named in catalogue entry 2077 has a reading, so the entry left `catalogue.json` on 2 January 2027. In its BYU numbering it listed items 7, 9, 12, 13, 14, 18, 25 and the rest of 26; it did not name item 15.
 
 ## Six more letters of MSS 771 (`items_5493/`, Craig Vander Galien, issue #5493, 30 Dec 2026)
 
@@ -113,21 +115,28 @@ Terranova to Sfondrati, 31 August to 26 September 1583. The key is used unchange
 
 | Item | Date | Cipher words that come out exactly |
 |---|---|---|
-| 12 | 31 August 1583 | 330 of 422 (78.2%) |
-| 13 | 31 August 1583 | 49 of 64 (76.6%) |
-| 14 | 31 August 1583 | 507 of 588 (86.2%) |
-| 18 | 8 September 1583 | 56 of 66 (84.8%) |
-| 25 | 15 September 1583 | 140 of 201 (69.7%) |
-| 26 | 26 September 1583 | 152 of 178 (85.4%) |
+| 12 | 31 August 1583 | 351 of 417 (84.2%) |
+| 13 | 31 August 1583 | 51 of 63 (81.0%) |
+| 14 | 31 August 1583 | 516 of 585 (88.2%) |
+| 18 | 8 September 1583 | 57 of 66 (86.4%) |
+| 25 | 15 September 1583 | 170 of 202 (84.2%) |
+| 26 | 26 September 1583 | 153 of 178 (86.0%) |
 
-- The contributor's own count, made with `word_audit.py`, is 1,206 of 1,467 (82.2%). Ours takes the words from the reading and counts 21 more words as holes, where a letter differs without a mark.
+- The table has the counts of issue #6073 (2 Jan 2027), 1,298 of 1,511. On 30 December 2026 we had 1,234 of 1,519, with 21 words counted as holes for a letter that differed without a mark; the new files have no such word. The contributor's first count, 1,206 of 1,467, took the two-word codes (`sim`, `hom`, `him`, `gal`) as one word.
 - 26 code words, each in at least three places in at least two letters. Thirteen were already proposed in sfondrato1582 or genova1418 and seven in `holes.md`; six are new: gel parte, 40 agora, gal para que, yul Saboya, 40= después, cel ocasión.
-  They rest on the sense. Carlos Ortega's order of the table (next section) supports them: 324 of 325 pairs are in alphabetical order, by his count. They are used in `items_5493/` and not yet in the older readings.
-  By the contributor's count they would lift reading_2077.md from 1,272 to 1,423 words and reading_2518.md from 128 to 154.
+  They rest on the sense. Carlos Ortega's order of the table (next section) supports them: 324 of 325 pairs are in alphabetical order, by his count. Since 2 January 2027 they are in the older readings too.
 - Item 25 is dated 15 September 1583 on its third page; the library's list has 25 September. We opened that page and saw the date.
 - Images opened in the review: https://cdm15999.contentdm.oclc.org/digital/iiif/SCMisc/50234/0,300,1721,900/1721,/0/default.jpg (item 14, p. 1, no sign-by-sign comparison) and
   https://cdm15999.contentdm.oclc.org/digital/iiif/SCMisc/50290/full/1000,/0/default.jpg (item 25, p. 3).
 - Not checked: the signs against the scans; the contributor's test with shuffled keys. No person has checked the reading.
+
+### Second pass and items 7, 9 and 15 (Craig Vander Galien, issues #6073 and #6082, 2 Jan 2027)
+
+- Item 25 was copied twice more from the scan without the key, by two AI models. In eleven places the copies had `xe`; the sign is `re` by the rule of the next letter, *que* (*la gente que se leuanta*). We opened the page (SCMisc 50289): the sign is large, with a loop at the top, and is not the small `2e` of the same page. The sense takes *que* in all eleven. Without them item 25 is 159 of 202 (78.7%).
+- Items 7, 9 and 15: 116 of 136, 639 of 799, 309 of 355. Brice Dudout decoded 7 and 9 first and tested N = m on 15 (#1017). The large `Xe` (*que*) stands beside the small `re` (*manera*) in item 15.
+- Checked in the review with our own script: every word without a mark is what the signs give under the folder's `key.tsv` in all nine letters, and every added code word stands in another merged folder of this cipher (some here with a capital, `Lim`, `Sa`, `Co`, `Xa`, `Xal`); the single letters follow the rule of the next letter. Words in `reading_2077.md` and `reading_2518.md` compared with the key output in the same way.
+- Some values stand at one place only in the folder they come from (`vil` *resolucion*, `pim` *uerdad*, `48=` *dinero*, `49=` *dios*, `gil` *particular*).
+- Not checked: the signs of items 7, 9 and 15 against the scans. No person has checked the readings. Run on 2 January 2027 when the files were put in: `docs/_replay.py sfondrati1583 --check` (no unmarked difference) and `decode.py --check` in `items_5493/` and `items_7_9_15/` (both pass).
 
 ## Juan Andrea Doria to Philip II, Loano, 21 December 1585 (`doria1585/`, Carlos Ortega, issue #5498, 30 Dec 2026)
 
@@ -293,4 +302,5 @@ manifests and scripts (`followup_dudout/`) are not in the repository. The N, bar
 - [x] clear-pages (31 Dec 2026): no. 160 of leg. 1416 is a clear copy of no. 161; read beside it (`genova1416_161/`).
 - [ ] key-rebuild (31 Dec 2026): make the addendum from nos. 160 and 161, then count no. 153 again.
 - [ ] siblings (31 Dec 2026): 1416,183 and Doria's other letter of 29 October 1582; 1419,5 and its duplicate 1419,7, done on 1 January 2027 (`mendoza1587/`).
-- [ ] key-rebuild (30 Dec 2026): put the 26 code words and the alphabetical order of issue #5498 into the readings of items 6, 16, 19, 21 and of #2518, and recount.
+- [x] key-rebuild (30 Dec 2026, done 2 Jan 2027, issue #6073): the code words that are sure in the merged folders are in the readings of items 6, 16, 19, 21 and of #2518: 1,504 of 1,820 and 159 of 204. Values that only the alphabetical order suggests stay in brackets.
+- [x] siblings (2 Jan 2027, issue #6082): items 7, 9 and 15 of MSS 771 (`items_7_9_15/`); every item of MSS 771 known to have cipher now has a reading (thirteen: the list of twelve under Documents leaves out item 15).

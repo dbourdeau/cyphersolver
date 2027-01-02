@@ -1,0 +1,308 @@
+{
+ "schema_version": 1,
+ "target": "supplement1902affine",
+ "title": "Le Supplément (La Lanterne) affine series (1327, 1330, 139), Nov–Dec 1902 (three notices)",
+ "documents": [
+  {
+   "id": "1902-11-29",
+   "read": "read",
+   "shelfmark": "BnF JOD-54, Le Supplément (Grand Journal Littéraire Illustré — La Lanterne, Paris), Saturday 29 November 1902 (Dix-neuvième année, N° 2076), p. 4, Petite Correspondance, headed 1327. Pas let. (bpt6k75083160)",
+   "date": "29 November 1902",
+   "year": 1902,
+   "country": "France",
+   "language": "French",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 96,
+    "distinct": 20,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://gallica.bnf.fr/ark:/12148/bpt6k75083160/f4.item",
+    "image_quality": "good",
+    "notes": "Verified letter-by-letter at native and 2x zoom against the BnF Gallica IIIF scan (bpt6k75083160 f4; exact date Saturday 29 November 1902, N° 2076 verified on f1)."
+   }
+  },
+  {
+   "id": "1902-12-02",
+   "read": "read",
+   "shelfmark": "BnF JOD-54, Le Supplément (Grand Journal Littéraire Illustré — La Lanterne, Paris), Tuesday 2 December 1902 (Dix-neuvième année, N° 2077), p. 4, Petite Correspondance, headed 1330. — (bpt6k7508317d)",
+   "date": "2 December 1902",
+   "year": 1902,
+   "country": "France",
+   "language": "French",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 102,
+    "distinct": 19,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://gallica.bnf.fr/ark:/12148/bpt6k7508317d/f4.item",
+    "image_quality": "good",
+    "notes": "Verified letter-by-letter at native and 2x zoom against the BnF Gallica IIIF scan (bpt6k7508317d f4; exact date Tuesday 2 December 1902, N° 2077 verified on f1). One line-end hyphen rejoined (yom-doms -> yomdoms); two printed compositor slips preserved verbatim (oqrbp, utq)."
+   }
+  },
+  {
+   "id": "1902-12-11",
+   "read": "read",
+   "shelfmark": "BnF JOD-54, Le Supplément (Grand Journal Littéraire Illustré — La Lanterne, Paris), Thursday 11 December 1902 (Dix-neuvième année, N° 2081), p. 4, Petite Correspondance, headed 139. — Rec. let. (bpt6k75083219)",
+   "date": "11 December 1902",
+   "year": 1902,
+   "country": "France",
+   "language": "French",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 205,
+    "distinct": 24,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://gallica.bnf.fr/ark:/12148/bpt6k75083219/f4.item",
+    "image_quality": "good",
+    "notes": "Verified letter-by-letter at native, 2x, and 4x zoom against the BnF Gallica IIIF scan (bpt6k75083219 f4; exact date Thursday 11 December 1902, N° 2081 verified on f1). Four printed compositor slips preserved verbatim (kbntuo, comlb, jedfog, zb)."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "24-letter 1-to-1 monoalphabetic substitution following the deterministic 25-letter French multiplicative affine formula C = A[(3*P + 2) mod 25] over A = abcdefghijklmnopqrstuvxyz (w omitted; word division kept).",
+  "symbol_kind": "letters",
+  "distinct_symbols": 24,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "partly alphabetical",
+  "word_division": "kept"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "partial",
+   "found": "after reading",
+   "used": false,
+   "where": "The key and short readings from all three notices are in research/audit_2026-12-13_supplement_key/README.md (PR #2206, 13 Dec 2026; former ids 10485, 10470 and 10484), with 15 more notices of Le Supplément of 1902 in the same key. The same table was published by Bryce Adams for the notices headed 142. (issue #5014, targets/no142lanterne1901). No full reading of these three notices was found. The contributor says the work was done from the ciphertext alone."
+  },
+  "attack": "ciphertext-only",
+  "inputs": [
+   "images",
+   "transcription",
+   "cleartext context"
+  ],
+  "human_role": "João Costa directed the BnF Gallica sweep, native scan verification, ciphertext-only key recovery, statistical controls, and packaging with Antigravity.",
+  "models": [
+   "Antigravity"
+  ],
+  "first_date": "2027-01-02",
+  "last_date": "2027-01-02"
+ },
+ "solution": [
+  {
+   "date": "2027-01-02",
+   "kind": "solver",
+   "what": "Recovered the shared 24-letter 1-to-1 multiplicative affine bijection C = A[(3*P + 2) mod 25] over A = abcdefghijklmnopqrstuvxyz (no w) from ciphertext-only using vectorized affine/language-model scoring on fr-modern.o4.ns and verified all three notices visually against native BnF Gallica IIIF scans.",
+   "result": "worked",
+   "technique": [
+    "language-model scoring",
+    "key-structure hypothesis"
+   ]
+  },
+  {
+   "date": "2027-01-02",
+   "kind": "verification",
+   "what": "Deterministic replay (check.py, replay.py: 77/85 exact cipher words, 90.6%; 396/403 exact letters, 98.3%) and statistical controls (control.py: Ctrl 1 z=+8.79 on fr-modern.o4.ns and z=+11.76 on fr-modern.o5.sp, 0/2000 beats; Ctrl 2 z=+44.40, 0/25 beats on fr-modern.o5.sp). Calendar and Southwest France itinerary (Tarbes, Agen Tue 16 Dec, Aurillac Wed 17 Dec, Limoges Thu 18 Dec 1902) independently confirm the reading.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "Single 24-letter 1-to-1 multiplicative affine bijection C = A[(3*P + 2) mod 25] over the 25-letter French alphabet without w recovered from three linked November–December 1902 notices reads 77 of 85 cipher words (90.6%; 403 ciphertext letters across three issues) with six printed compositor slips.",
+  "key_file": [
+   "key.json"
+  ],
+  "contribution": [
+   "key recovered",
+   "transcription"
+  ],
+  "fraction_read": 0.9059,
+  "fraction_read_unit": "words",
+  "fraction_read_method": "measured",
+  "fraction_read_source": "77 of 85 cipher words: 22 of 23 (29 Nov), 18 of 21 (2 Dec), and 37 of 41 (11 Dec); 8 holes: kb (li., pet name/abbreviation, twice), oqrbp (enfiv for enfin), utq (gon for ton), kbntuo (limoge for Limoges), comlb (aeudi for jeudi), jedfog (tjrbes for Tarbes), zb (zi for si).",
+  "verification": [
+   "statistical test",
+   "matched control",
+   "key confirms"
+  ],
+  "validation": {
+   "date": "2027-01-02",
+   "model": "fr-modern.o4.ns / fr-modern.o5.sp",
+   "file": "transcription.txt",
+   "tokens": 403,
+   "types": 24,
+   "tokens_per_type": 16.79,
+   "score": -2.3433,
+   "nulls": {
+    "random_key_o4_ns": {
+     "n": 2000,
+     "mean": -8.1107,
+     "sd": 0.6563,
+     "z": 8.79,
+     "p": 0.0
+    },
+    "random_key_o5_sp": {
+     "n": 2000,
+     "mean": -9.3266,
+     "sd": 0.6163,
+     "z": 11.76,
+     "p": 0.0
+    },
+    "matched_gibberish_sa_o5_sp": {
+     "n": 25,
+     "mean": -6.3408,
+     "sd": 0.096,
+     "max": -6.0477,
+     "z": 44.4,
+     "p": 0.0
+    }
+   },
+   "verdict": "pass",
+   "notes": "Joint 24-letter multiplicative affine bijection over 403 ciphertext letters (77/85 exact cipher words, 90.6%); real score o4.ns=-2.3433, o5.sp=-2.0793. Ctrl 1 (2000 random keys): o4.ns z=+8.79 (0/2000), o5.sp z=+11.76 (0/2000). Ctrl 2 (25 matched synthetic gibberish ciphertexts via SA on o5.sp): z=+44.40 (0/25)."
+  },
+  "provenance": "contributed",
+  "credits": [
+   {"who": "bourdeau", "role": "prior solution", "date": "2026-12-13", "source": "https://github.com/dbourdeau/cyphersolver/pull/2206", "note": "The key from machine text and short readings of these three notices (research/audit_2026-12-13_supplement_key)."},
+   {"who": "bryceadams", "role": "prior solution", "date": "2026-12-28", "source": "https://github.com/dbourdeau/cyphersolver/issues/5014", "note": "The same key, from the notices headed 142. of February 1901 (targets/no142lanterne1901), with Antigravity (Gemini)."},
+   {
+    "who": "joaocpst-code",
+    "role": "new cipher with solution",
+    "date": "2027-01-02",
+    "source": "https://github.com/joaocpst-code",
+    "note": "Fresh BnF Gallica sweep, native scan verification, ciphertext-only affine key recovery, readings, translations, and statistical controls, with Antigravity; CC BY 4.0 (data/docs) / MIT (scripts)."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "*kb* (li.)",
+    "blocker": "illegible",
+    "detail": "short pet name or abbreviation appearing in both the 29 November and 2 December 1902 notices"
+   },
+   {
+    "item": "*oqrbp* (enfiv for enfin)",
+    "blocker": "illegible",
+    "detail": "printed p (v) for q (n) in the 2 December 1902 notice"
+   },
+   {
+    "item": "*utq* (gon for ton)",
+    "blocker": "illegible",
+    "detail": "printed u (g) for j (t) in the 2 December 1902 notice"
+   },
+   {
+    "item": "*kbntuo* (limoge for Limoges)",
+    "blocker": "illegible",
+    "detail": "final s omitted in the 11 December 1902 notice"
+   },
+   {
+    "item": "*comlb* (aeudi for jeudi)",
+    "blocker": "illegible",
+    "detail": "printed c (a) for e (j) in the 11 December 1902 notice"
+   },
+   {
+    "item": "*jedfog* (tjrbes for Tarbes)",
+    "blocker": "illegible",
+    "detail": "printed e (j) for c (a) in the 11 December 1902 notice"
+   },
+   {
+    "item": "*zb* (zi for si)",
+    "blocker": "illegible",
+    "detail": "printed z (z) for g (s) in the 11 December 1902 notice"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "1902-11-29", "reading_review": {"grade": "A", "by": "PR review of #6091 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2027-01-02", "note": "Read whole: will come soon, where to meet. 22 of 23 words by the contributor’s strict count."},
+    "label": "29 November 1902",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.txt",
+    "state": "read",
+    "language": "fr",
+    "cipher_words": 23,
+    "holes": 1,
+    "read_share": 0.9565,
+    "clear_markup": "{}",
+    "summary": "Notes no letter received, promises to come soon, asks the recipient to read every Supplément and say where to meet (at Marie's or Félix's room) since a carriage is too awkward."
+   },
+   {
+    "doc": "1902-12-02", "reading_review": {"grade": "A", "by": "PR review of #6091 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2027-01-02", "note": "Read whole: a meeting on the Aixe road on Friday at half past four. 18 of 21 words."},
+    "label": "2 December 1902",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.txt",
+    "state": "read",
+    "language": "fr",
+    "cipher_words": 21,
+    "holes": 3,
+    "read_share": 0.8571,
+    "clear_markup": "{}",
+    "summary": "Sets a rendezvous on the route d'Aixe (Limoges) on Friday at 4:30, asks for a quick reply if another rendezvous is preferred, and expresses affectionate anticipation."
+   },
+   {
+    "doc": "1902-12-11", "reading_review": {"grade": "A", "by": "PR review of #6091 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2027-01-02", "note": "Read whole: a changed journey with dates that fit December 1902. 37 of 41 words."},
+    "label": "11 December 1902",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.txt",
+    "state": "read",
+    "language": "fr",
+    "cipher_words": 41,
+    "holes": 4,
+    "read_share": 0.9024,
+    "clear_markup": "{}",
+    "summary": "Acknowledges a letter, reports a changed travel schedule (Limoges only Thursday 18 Dec, route d'Aixe 4:30), gives forwarding towns (Tarbes until 15th, Agen Tue 16th, Aurillac Wed 17th), and closes with affectionate remarks."
+   }
+  ],
+  "first_break": false
+ }
+}

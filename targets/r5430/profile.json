@@ -237,9 +237,9 @@
  },
  "conditions": {
   "prior_solution": {
-   "exists": "no",
-   "where": "Searched on 1 January 2027: this repository, Google Books and the Internet Archive, and inside Ticino ducale vol. III (1476-1480), which prints Milanese papers on the Swiss of these months. For R5430 also Mandrot, Gingins-la-Sarra and Schlecht 1903.",
-   "found": "not found",
+   "exists": "partial",
+   "where": "Prabal Gupta (prabal-rje), github.com/prabal-rje/branicki-1757, folder sforza-1597, 13 November 2026 (sign rows 19 November): one key from the ciphertext alone for R5425 to R5430 and partial readings of all six in short passages. Found by the review of PR #6054; the contributor says it was not seen before the solve. In print nothing found; searched on 1 January 2027: Google Books and the Internet Archive, and inside Ticino ducale vol. III (1476-1480), which prints Milanese papers on the Swiss of these months. For R5430 also Mandrot, Gingins-la-Sarra and Schlecht 1903.",
+   "found": "after reading",
    "used": false
   },
   "inputs": [
@@ -322,7 +322,7 @@
  ],
  "outcome": {"validation": {"date": "2027-01-01", "model": "it-cinquecento", "file": "validation.tsv", "tokens": 14769, "types": 62, "tokens_per_type": 238.21, "score": -2.086, "nulls": {"random keys": {"n": 200, "mean": -4.803, "sd": 0.413, "max": -3.688, "z": 6.6, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -2.938, "sd": 0.012, "max": -2.925, "z": 70.4, "p": 0.1429}}, "power": -2.151, "verdict": "pass", "notes": "claimed per-occurrence score -2.092; polyphony 0.0; 161 unread tokens left out; annealer on the real text from random keys reached -2.151"}, 
   "class": "read",
-  "first_break": true,
+  "first_break": false,
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
   "method_basis": "Solved from the signs of R5430 alone, without a key sheet; the same key read the other five letters.",
@@ -347,6 +347,13 @@
     "date": "2027-01-01",
     "note": "Andrew Aymeloglu, with Claude Opus 5.6: transcription, key, reading and translation.",
     "source": "https://github.com/aaymeloglu"
+   },
+   {
+    "who": "prabal",
+    "role": "prior solution",
+    "date": "2026-11-13",
+    "note": "One key for R5425 to R5430 from the ciphertext alone and partial readings of the six, published before this work. Compared in the review only.",
+    "source": "https://github.com/prabal-rje/branicki-1757/tree/main/sforza-1597"
    }
   ],
   "gaps": [
@@ -368,7 +375,7 @@
   },
   "texts": [
    {
-    "doc": "r5427",
+    "doc": "r5427", "reading_review": {"grade": "A", "by": "PR review of #6054 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2027-01-02", "note": "Read whole with the English: Italian with Latin clauses, connected from first line to date. 481 of 495 cipher words as the key gives them; nearly all holes are signs for names, marked. An earlier decode by another person, from his own copy and key, shows the same text (90.6 to 92.3% of his letters in the same order)."},
     "label": "No. 127, 16 March 1479, probably to Cicco Simonetta",
     "transcription": "transcription_r5427.txt",
     "decryption": "decryption_r5427.txt",
@@ -383,7 +390,7 @@
     "note": "481 of 495 cipher words as the key gives them."
    },
    {
-    "doc": "r5428",
+    "doc": "r5428", "reading_review": {"grade": "A", "by": "PR review of #6054 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2027-01-02", "note": "Read whole with the English: connected report of an audience and the answer given. 484 of 510 cipher words as the key gives them; nearly all holes are signs for names, marked. An earlier decode by another person, from his own copy and key, shows the same text (90.6 to 92.3% of his letters in the same order)."},
     "label": "No. 128, 16 March 1479, to the duke and duchess of Milan",
     "transcription": "transcription_r5428.txt",
     "decryption": "decryption_r5428.txt",
@@ -398,7 +405,7 @@
     "note": "484 of 510 cipher words as the key gives them."
    },
    {
-    "doc": "r5425",
+    "doc": "r5425", "reading_review": {"grade": "A", "by": "PR review of #6054 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2027-01-02", "note": "Read whole with the English: the longest letter; connected, with reported speech; a few clauses garbled by the writer. 947 of 986 cipher words as the key gives them; nearly all holes are signs for names, marked. An earlier decode by another person, from his own copy and key, shows the same text (90.6 to 92.3% of his letters in the same order)."},
     "label": "No. 125, 28 March 1479, to Cicco Simonetta",
     "transcription": "transcription_r5425.txt",
     "decryption": "decryption_r5425.txt",
@@ -413,7 +420,7 @@
     "note": "947 of 986 cipher words as the key gives them."
    },
    {
-    "doc": "r5426",
+    "doc": "r5426", "reading_review": {"grade": "A", "by": "PR review of #6054 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2027-01-02", "note": "Read whole with the English: connected; three proposals, the answers, and the second audience follow in order. 806 of 847 cipher words as the key gives them; nearly all holes are signs for names, marked. An earlier decode by another person, from his own copy and key, shows the same text (90.6 to 92.3% of his letters in the same order)."},
     "label": "No. 126, 28 March 1479, to the duke and duchess of Milan",
     "transcription": "transcription_r5426.txt",
     "decryption": "decryption_r5426.txt",
@@ -428,7 +435,7 @@
     "note": "806 of 847 cipher words as the key gives them."
    },
    {
-    "doc": "r5429",
+    "doc": "r5429", "reading_review": {"grade": "A", "by": "PR review of #6054 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2027-01-02", "note": "Read whole with the English: connected news letter. 257 of 275 cipher words as the key gives them; nearly all holes are signs for names, marked. An earlier decode by another person, from his own copy and key, shows the same text (90.6 to 92.3% of his letters in the same order)."},
     "label": "No. 129, 22 April 1479, to the duke and duchess of Milan",
     "transcription": "transcription_r5429.txt",
     "decryption": "decryption_r5429.txt",
@@ -443,7 +450,7 @@
     "note": "257 of 275 cipher words as the key gives them."
    },
    {
-    "doc": "r5430",
+    "doc": "r5430", "reading_review": {"grade": "A", "by": "PR review of #6054 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2027-01-02", "note": "Read whole (round 56, again in round 57): coherent Italian with Latin clauses; 270 of 298 cipher words, 23 of the 28 holes are signs for names. An earlier decode by another person, from his own copy and key, shows the same text (1,014 of his 1,100 letters in the same order)."},
     "label": "No. 130, 22 April 1479, to Cicco Simonetta, by the title",
     "transcription": "transcription_r5430.txt",
     "decryption": "decryption_r5430.txt",

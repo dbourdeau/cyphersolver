@@ -4,4 +4,4 @@ Translation of 6754_reading.md (catalogue 6754, Ew/1 3312/II, 21 Jan 1920). Squa
 
 ## Translation
 
-Has Colonel Res[paldi]za arrived [?] [Report] […] [departure] from Warsaw, why […] did not take place by the [shortest] route through Gdańsk, [whether] a [meeting] with [General] […]nkowski took place in [Warsaw].
+Has Colonel Res[paldi]za arrived [?] [Report] […] departure from Warsaw, why […] did not take place by the [shortest] route through Gdańsk, [whether] a [meeting] with [General] […]nkowski took place in [Warsaw].

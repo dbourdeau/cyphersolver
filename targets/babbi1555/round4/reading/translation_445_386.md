@@ -1,0 +1,5 @@
+# English translation: 445 c. 386r, avviso in cifra, [c. 14 Apr 1555]
+
+Translation made by an AI agent from the reading (PR #6081). { } = a word that only Gabbrielli's table of 1865 gives; [ ] = supplied or not certain. No person has checked it.
+
+Notwithstanding what I wrote yesterday of the pleasure this Duke had felt at the creation of the new {Pope}, let Your Excellency believe quite the contrary, and that he has had the greatest displeasure in the world. {Because} besides that it has been gone over again that his brother ought to be it in any case, or another who would go along with the wishes of the King, without any scruple, it displeases him all the more {the more} he has heard that this one was created with much participation of Your Excellency, and that you [?there] are to have great influence with him, and he himself none, having no familiarity with him. And I see that since the creation of the {Pope} he holds the affairs of {Siena} as [?desperate], for {the French}, which weigh upon him to the very soul.

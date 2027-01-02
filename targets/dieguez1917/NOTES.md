@@ -1,8 +1,8 @@
-# dieguez1917: General M. M. Diéguez to President Carranza, seven telegrams, December 1917, February 1918 and August to December 1919
+# dieguez1917: General M. M. Diéguez to President Carranza, eight telegrams, December 1917, February and March 1918 and August to December 1919
 
 Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.5/34, 78 and 122. Not catalogue entries. The scans are linked, not copied.
 
-**Read.** 330 of 347 cipher words are sure (95.1 %), in seven telegrams with one key. Each telegram passes the bar of 75 % by itself; t7, with 12 of 15, is the lowest.
+**Read.** 387 of 417 cipher words are sure (92.8 %), in eight telegrams with one key. Each telegram passes the bar of 75 % by itself; t7, with 12 of 15, is the lowest, and t8 has 57 of 70.
 
 | | Telegram | Groups | Cipher words | Sure | Restored or not read | Texts |
 |---|---|---|---|---|---|---|
@@ -13,6 +13,7 @@ Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Op
 | t5 | 13 August 1919, Gen. M. M. Diéguez, commanding (Jefatura de Operaciones del Norte), C. Jiménez, to Venustiano Carranza, President, Mexico City, urgent, XI/481.5/78, PDF p. 204 | 338 | 66 | 65 | 1 | [reading](texts/t5_reading.md), [English](texts/t5_translation.md), [scan](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_5_78.pdf#page=204) |
 | t6 | 2 December 1919, Gen. M. M. Diéguez, commanding (Jefatura de Operaciones del Norte), Camargo station, to Venustiano Carranza, President, Mexico City, XI/481.5/78, PDF pp. 244 and 245 | 84 | 16 | 16 | 0 | [reading](texts/t6_reading.md), [English](texts/t6_translation.md), [scan](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_5_78.pdf#page=244) |
 | t7 | 12 [February 1918], no. 408, Gen. M. M. Diéguez, Irapuato, to Venustiano Carranza, President, XI/481.5/122, PDF p. 3 | 84 | 15 | 12 | 3 | [reading](texts/t7_reading.md), [English](texts/t7_translation.md), [scan](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_5_122.pdf#page=3) |
+| t8 | 5 March 1918, no. 95, Gen. M. M. Diéguez, Irapuato, to Venustiano Carranza, President, XI/481.5/122, PDF pp. 17-18 | 332 | 70 | 57 | 13 | [reading](texts/t8_reading.md), [English](texts/t8_translation.md), [scan](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_5_122.pdf#page=17) |
 
 A word is *sure* when every group in it gives the word with the letter in key.tsv. Words are counted as sent, with the spelling of the sender (*defeciono*, *gutierriztas*). Part of a word that the sheet completes in clear counts as a word. t2, t3 have fewer than 40 cipher words and one or two holes, so the short-text floor of the README is used for them.
 
@@ -74,17 +75,27 @@ One telegram from Irapuato, read with the key of this folder by tox5tox5. The sh
 
 The numbers, the readings and the English are tox5tox5’s, made with an AI model. Here the key was applied again by program, every word was counted again (`verification/words_5913.tsv`) and accents, capitals and punctuation were added to the Spanish. A word is *sure* when every number gives its letter with the key, or when a clear text of the time of the same message gives the word. No person has checked these texts.
 
+## Added on 2 January 2027 (issue #6124)
+
+A second telegram from Irapuato in the key of this folder, three weeks after t7.
+
+**t8.** 5 March 1918, no. 95, Gen. M. M. Diéguez, Irapuato, to Venustiano Carranza, President; XI/481.5/122, PDF pp. 17-18. The situation in Tamaulipas is delicate and Ricaut asks for him, but he wants to strike the bandit García Chávez first and asks to be spared the journey. A typed clear copy stands on PDF p. 16. The contributor opened it after the decipherment. Open: Ricaut, delicada, indica, pero, es, mas, no, aseguremos, golpes, intervencion, asunto, aquel, presencia.
+
+The numbers, the readings and the English are tox5tox5’s, made with an AI model ([issue #6124](https://github.com/dbourdeau/cyphersolver/issues/6124)). Here the key was applied again by program and every word was counted again (`verification/words_6124.tsv`). A word is *sure* only when every sign gives its letter with the key; a clear text of the time does not fill a hole here. No person has checked these texts.
+
 ## Limits
 - The groups were read from the scans by an AI model. Another agent then read the sheets from the scans alone and differed in three groups of 1633 (t1, t2 and t3, one each; see Transcription doubts). Both are models of the same family, so they can share an error. The author made a partial visual review of the six telegrams against the scans, covering about half of the material; it was not a group-by-group collation. No other person has checked the transcriptions or the readings.
 - t3 says that the rebellion "no fue secundada". The negative rests on one group that is typed over, 08 or 03; the rest of the sentence asks for it.
 - t1 has no name on the sheets; the head of the office is named on t2 and t3. The order of its three sheets (272, 274, 273) is taken from the numbers in pencil and the edges of the paper.
 - The persons and places are as the texts give them, and were not looked up.
 - t7 (added 1 January 2027): the numbers were copied by the contributor with an AI model and no person has checked them. The sheet was not opened here.
+- t8 (added 2 January 2027): the numbers were copied by the contributor with an AI model and no person has checked them. Neither the sheet nor the clear copy on p. 16 was opened here.
 
 ## Remaining gaps
 - Ciénegas (twice), cien (twice), kilómetros, Fierros, enemigo (t1); corriente, acontecimientos (t2); rebelión, no (t3); Jefatura (t4); manden (t5) - blocker: no-key-material; one or two letters each; the figures on the sheets do not give the word
 - the number of men, last run of t1 - blocker: no-key-material; 76 60 give oy, which is no number; 60 may stand for itself
 - procuro, planes, enemigo (t7) - blocker: no-key-material; the numbers as copied do not give the word
+- Ricaut, delicada, indica, pero, es, mas, no, aseguremos, golpes, intervencion, asunto, aquel, presencia (t8) - blocker: no-key-material; the numbers as copied do not give the word
 
 ## Escalation
 - [x] siblings - version 4 of the Zenodo record has ten more telegrams in this key in XI/481.5/34, 78 and 297; they have more slips in the cipher and stay as leads. One of them, 297 pp. 123-125, was read by the maintainers' sweep of 23 December
@@ -101,3 +112,5 @@ Searched on 24 Dec 2026 in this repository: the shelfmarks in targets/ and resea
 Bernardo Montalvo (0xmontalvo), issue #3298: found the telegrams, transcription, key and readings, made with Claude (Anthropic). Zenodo, https://doi.org/10.5281/zenodo.25595075, CC BY 4.0.
 
 t7: tox5tox5, [issue #5913](https://github.com/dbourdeau/cyphersolver/issues/5913), with Claude (Anthropic), CC BY 4.0: transcription, readings and translations. The key is Bernardo Montalvo’s. The lead was on the list of Daniel Bourdeau’s sweep of 27 December 2026.
+
+t8: tox5tox5, [issue #6124](https://github.com/dbourdeau/cyphersolver/issues/6124), with Claude (Anthropic): transcription, readings and translations. The key is Bernardo Montalvo’s.

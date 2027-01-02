@@ -46,6 +46,7 @@ KIND_NOTES = {
 
 # Folders the rules below cannot place from their name.
 OVERRIDE = {
+    'sweep_2027-01-01_morgan_corsair': US, 'sweep_2027-01-01_hsp_catalogue': US, 'sweep_2027-01-01_vmhc_arvas': US, 'sweep_2027-01-01_jcb_riamco': US, 'sweep_2027-01-01_mchc_archivesspace': US, 'sweep_2027-01-01_rosenbach_paa': US, 'sweep_2027-01-01_lilly_archives_iu': US, 'sweep_2027-01-01_antt_csv7_9_20': ES,
     'sweep_2026-12-31_armenian': ASIA, 'sweep_2026-12-31_georgian': ASIA, 'sweep_2026-12-31_geniza_text': ASIA, 'sweep_2026-12-31_samaritan': ASIA, 'sweep_2026-12-31_syriac': ASIA, 'sweep_2026-12-31_india': ASIA, 'sweep_2026-12-31_south_slavic': EAST, 'sweep_2026-12-31_hebrew_colophons': CROSS, 'sweep_2026-12-31_chanceries14': CROSS, 'sweep_2026-12-31_requests': CROSS,
     'voynich_byproducts_2026-12-27': CROSS, 'comma_pilot_2026-12-28': CROSS, 'comma_visual_2026-12-31': 'analysis', 'harness': 'tooling', 'sweep_2026-12-18_qalamos': CROSS, 'sweep_2026-12-24_penn_ljs455': US, 'sweep_2026-12-27_openn_diaries': US, 'sweep_2026-12-25_bnf_greek': FR, 'sweep_2026-12-24_whaling_logbooks': US, 'sweep_2026-12-27_whaling_journals': US,
     'archive_sweep_2026-10': 'tooling',

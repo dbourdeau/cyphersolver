@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Standalone zero-dependency verifier for targets/bunkerhill1899 (#5468-#5472)."""
+"""Standalone zero-dependency verifier for targets/bunkerhill1899 (#5468-#5472 and bunkerhill246)."""
 import pathlib
 import sys
 
@@ -34,6 +34,7 @@ def main() -> int:
         ("5471", "bunkerhill262 (3 Jul 1899)"),
         ("5472", "bunkerhill280/268 (21 May 1899)"),
         ("5472_sister268", "bunkerhill268/285 sister wire (21 May 1899)"),
+        ("246", "bunkerhill246 (2 May 1899), no catalogue no."),
     ]
 
     mismatches = 0
@@ -92,7 +93,7 @@ def main() -> int:
         f"[exact={cat_w}, morse/corr={cat_wm}, holes={cat_hole}]"
     )
     print(
-        f"Grand total (incl. bunkerhill268 sister wire): "
+        f"Grand total (incl. bunkerhill268 sister wire and bunkerhill246): "
         f"{tot_w + tot_wm}/{tot_code} ({100.0*(tot_w+tot_wm)/tot_code:.1f}%) pure W "
         f"[exact={tot_w}, morse/corr={tot_wm}, holes={tot_hole}]"
     )

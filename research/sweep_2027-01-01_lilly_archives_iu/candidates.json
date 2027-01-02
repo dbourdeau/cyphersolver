@@ -13,20 +13,21 @@
   "cls": "B",
   "status": "lead: digitised (23 images); the covering letter is in clear; the 1 p. cipher dispatch not yet seen",
   "why": "British naval intelligence from Bermuda in the last year of the War of 1812; the Barclay copy is a possible clear text for a cipher system that the cipher dispatch may also use",
-  "importance": "medium",
-  "solvability": "unknown until seen",
-  "difficulty": "unknown",
-  "score_note": "",
+  "importance": 3,
+  "solvability": 2,
+  "difficulty": 4,
+  "score_note": "Scored by the maintainers from the catalogue description; the cipher page has not been seen",
   "verify": "Open the rest of the 23 images (from image 6 on) to find the 1 p. cipher dispatch and the Barclay copy; then check TNA ADM 1 / NMM for the same dispatch",
   "links": [
-   "https://archives.iu.edu/catalog/InU-Li-VAC1213_aspace_VAC1213-01508",
-   "https://digitalcollections.iu.edu/concern/archival_materials/r207v756g",
-   "https://digitalcollections.iu.edu/concern/archival_materials/r207v756g/manifest"
+   {"label": "Finding aid, item VAC1213-01508", "href": "https://archives.iu.edu/catalog/InU-Li-VAC1213_aspace_VAC1213-01508"},
+   {"label": "Scans, 23 images", "href": "https://digitalcollections.iu.edu/concern/archival_materials/r207v756g"},
+   {"label": "IIIF manifest", "href": "https://digitalcollections.iu.edu/concern/archival_materials/r207v756g/manifest"}
   ],
-  "seen": "images 1-5 of 23, 2027-01-02: a typed cover note (the letter discusses 'the political effects of the blockade; the raid on New London, Connecticut; and spy money') and the covering letter, in clear, which opens 'I enclose your Lordship a Despatch in Cypher'. The image server (iiif.uits.iu.edu) then stopped answering; one retry later also failed, so images 6-23 were not seen",
+  "seen": "catalogue",
+  "seen_note": "images 1-5 of 23, 2027-01-02: a typed cover note (the letter discusses 'the political effects of the blockade; the raid on New London, Connecticut; and spy money') and the covering letter, in clear, which opens 'I enclose your Lordship a Despatch in Cypher'. The image server (iiif.uits.iu.edu) then stopped answering; one retry later also failed, so images 6-23 were not seen",
   "source": "archives.iu.edu (Gemini search, Claude check)",
   "prior_art": "none found in catalogue.json, research/leads.json, RESULTS.md or targets/ (searched Cochrane, Melville, VAC1213, 'War of 1812 mss.'; Barclay hits are Jefferson's Barclay, unrelated). Printed editions and Cryptiana not searched",
-  "needs_archive_scan": false,
+  "needs_archive_scan": "no",
   "access_note": "digitised: IIIF manifest with 23 canvases on digitalcollections.iu.edu; images from iiif.uits.iu.edu",
   "decode_ids": []
  }

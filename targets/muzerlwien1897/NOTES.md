@@ -47,9 +47,9 @@ Two AI agents copied both notices from the full-size scans. A third, who saw onl
 - 6 June 1897: the second letter of *Rsbys* is blotted; *nfwqy* gives *zrick*, which may be the spoken form *z'rück* - read: as in transcription.txt; checked: image, decode
 - 20 June 1897: *psgsf*, fourth letter s, a or e - read: s; checked: image, decode
 - 20 June 1897: the first *gcb*, third letter b or h - read: b, as in the second *gcb*; checked: image, decode
-- 1 July 1897: *Dafynsb*, second letter a or s - read: a; checked: image; not read either way
+- 1 July 1897: *Dafynsb*, second letter a or s - read: a; checked: image, decode; not read either way
 - 1 July 1897: *Ghfoggsbavist*, seventh and ninth letters s or a; *Gfwhhs* and *ghszzs*, last letter s, a or e - read: as in transcription.txt; checked: image, decode
-- 1 July 1897: *Dafy* and *nsb* stand on two lines without a hyphen - read: one word; checked: image
+- 1 July 1897: *Dafy* and *nsb* stand on two lines without a hyphen - read: one word; checked: image, decode (*Pmrk* and *zen* give no words apart either)
 
 ## Remaining gaps
 
@@ -69,4 +69,4 @@ Two AI agents copied both notices from the full-size scans. A third, who saw onl
 
 ## Credit
 
-6 June: Bryce Adams (https://bryce.se), with Antigravity (Gemini): transcription, key, reading and translation (issue #5218, CC BY 4.0), the first to post this key. 20 June and 1 July: Andrew Beling (ajbeling), with AI agents: transcription, readings and translations (CC BY 4.0). Counts of 6 June, comparison with the page images where named, and files: the review (AI agent).
+6 June: Bryce Adams (https://bryce.se), with Antigravity (Gemini): transcription, key, reading and translation (issue #5218, CC BY 4.0), the first to post this key. 20 June and 1 July: Andrew Beling (ajbeling), with AI agents: transcription, readings and translations (pull request #6084, CC BY 4.0). Counts of 6 June, comparison with the page images where named, and files: the review (AI agent).

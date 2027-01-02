@@ -1,4 +1,59 @@
-# Unsigned letter to Montmorency, 1536, in the second fr. 3053 cipher (BnF fr. 3053 ff. 85-87; DECODE R4248)
+# Piero Strozzi to Montmorency, Stabbia, 30 January 1556, in the second fr. 3053 cipher (BnF fr. 3053 ff. 85-88; DECODE R4248)
+
+**2 Jan 2027 (Alex4DB, issue #6118):** the letter is signed "Pietro Strozi" and dated Stabbia, "XXXe jour de janvier 1555" (1556 new style).
+The older sections below were written before this was known and still say "1536" and "writer not identified".
+
+Status: read (the whole letter; 143 of 147 cipher words, 97.3%). Method unchanged: read from the decipherment of its own time (f. 86).
+
+## 2 Jan 2027: sender, date, key table and the whole letter (Alex4DB, issue #6118)
+
+Source: [issue #6118](https://github.com/dbourdeau/cyphersolver/issues/6118). The contributor did not know our entry and came to the letter from S. Tomokiyo's page.
+
+**Who and when.** Signed "Pietro Strozi". Stabbia, 30 January 1555, which is 1556 in the new style. The cardinal is Carlo Carafa ("Domp Carles", don Carlo). The text fits that winter: the treaty of the cardinal of Lorraine with the pope.
+Our "1536" came only from the place in the volume and was wrong. The addressee, Montmorency, stands.
+
+**Earlier work.** The decipherment of the time, f. 86. S. Tomokiyo made the key table from "one fragment on f. 85", without a sender or a date. L. Romier, *Les origines politiques des guerres de religion*, vol. II, printed extracts with the addressee and said that the letter was in cipher (from the contributor; not checked here).
+
+**The key.** `key.tsv`: Tomokiyo's second fr. 3053 table under the contributor's names for the shapes, with these additions:
+
+- the four-lobed sign is *le cardinal de Lorraine* (twice, f. 85v); f. 86 has the name;
+- X° is *pape*;
+- z is the looped sign without a cross-stroke (*voz*, *praticz*); with a cross-stroke it is x (*mieulx*);
+- X is f.
+
+This settles what the 14 Nov 2026 block left open: our label `CL`; the "ringed x" that was i, x and *pape* under one name; and "aaiette", which is *Gayette* (Gaeta): one sign is g, not a.
+
+**Count.** 714 signs in 11 cipher passages (our own transcription of 14 Nov 2026 has 712). Every sign has a value. 147 cipher words, 4 holes: *estoie[n]t*, *vouloie[n]t*, *passe[n]t*, *chose[s]* lack a letter in the cipher. 143 of 147 = 97.3%.
+The review had counted 3 holes; *chose[s]* was found in the build. The clerk's own spellings are kept in the reading: *adreser*, *remettrre*, *jugemennt*, *home*, *acordé*, *commme*, *mesmmes*.
+`python docs/_replay.py r4248 --check` reproduces: 141 words exact, 4 marked, none unmarked (it counts the two signs for a name by letters, so its total is 145).
+
+**The nine differences of 14 Nov 2026** between our transcription of f. 86 and our decode of the cipher are settled for the cipher: the contributor's reading has the cipher's text in all nine places, and the contributor says that it follows f. 86. So `reading.txt` and `translation.txt` replace `R4248.md` and `R4248_en.md`, which stay as the older version.
+
+**A second letter in this cipher:** BnF fr. 3126, no. 18 (Gallica btv1b9060172s), Strozzi, Rome, 6 February 1556. It is printed in full in *Archivio storico italiano*, 1st series, XII (1847), pp. 386-387 (from the contributor, not checked here). It has signs for *Roy*, *je*, *cardinal Caraffe* and double letters. Its signs are not in the issue.
+
+Credits: decipherment of the time; S. Tomokiyo (key); L. Romier (extracts, addressee); Alex4DB (sender, place and date; key additions; transcription; whole text and translation).
+
+## Transcription doubts
+
+- ⌸ (f. 85v, passages 7 and 10) - read: mm; checked: decode; the words come out as *commme* and *mesmmes*, one m too many; perhaps only one m
+- the two places with a blot on f. 85r - read: nothing lost; checked: decode; the words around them are whole
+
+## Remaining gaps
+
+Nothing is open in the cipher: the four missing letters were left out by the writer.
+
+- none. In the clear text one word near the end, "ceulx [?] des munitions", is doubtful to the contributor; it was not looked at here.
+
+## Escalation
+
+- [x] siblings: fr. 3126 no. 18 has the same cipher
+- [x] clear-pages: f. 86
+- [x] known-keys: Tomokiyo's second fr. 3053 table
+- [x] print: Romier II; *Archivio storico italiano* XII (by the contributor)
+- [x] key-rebuild: `key.tsv`
+- [x] retry: a new transcription of all 714 signs
+
+Not checked here: the scan, the signature, Romier, *Archivio storico italiano*, fr. 3126. No person has checked the signs or the reading.
 
 Read in the session of 21 Sept 2026 under `targets/rome1536/` (catalogue item 180).
 
@@ -21,7 +76,7 @@ volume. Writer not identified.
 The glyph set (ǂ, W, ~, α, ∞, Ɛ, ꝗ, looped ʃ, φ, #, 11, z, k, 30) is not Mâcon's; with Mâcon's key it decodes to
 nonsense. It matches **Tomokiyo's second fr. 3053 table** (nulls 30, ǂ, 22; I/J = ~; L = 7/11; R = W; O = 3; U = α;
 P = ʃ), and Tomokiyo notes that the f. 85 fragment is "deciphered on f. 86". After *et partant* the cipher
-"ꭓ m Ɛ 3 30 11 ǂ" starts JE LE CO[NSEILLOIS], as in the decipherment. The table was not rebuilt.
+"ꭓ m Ɛ 3 30 11 ǂ" starts JE LE CO[NSEILLOIS], as in the decipherment. The table was not rebuilt then; `key.tsv` (issue #6118) has it now.
 
 ## Reading (from the f. 86 decipherment)
 
@@ -40,7 +95,7 @@ Doubtful words of the decipherment: *Carafe*, *[pouvoir?]*, *[Roy?]*, *partir [?
 - The key could be tabulated by aligning f. 85 against f. 86 (the plaintext is complete); not needed for the reading.
   (14 Nov 2026: the values used to check the transcription are listed in `R4248_decode.md`.)
 - f. 86 (Gallica view 159) should be re-read against the cipher decode: nine differences, see the 14 Nov 2026 block.
-- The writer and the cardinal ("Carafe"?) are not identified.
+- Settled 2 Jan 2027 (issue #6118): the writer is Piero Strozzi, the cardinal is Carlo Carafa.
 
 ## Assumptions for George's review
 

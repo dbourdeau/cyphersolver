@@ -249,7 +249,7 @@ def audit(write=False):
         assert all(t[key] == c[key] for key in ("cipher_words", "holes", "read_share"))
         assert d["id"] == k
         assert d["length"]["tokens"] == len(fields(k)) + len(WIRES[k]["omit"])
-    counted = [t for t in o["texts"] if t["doc"] != "M46-1127_B"]
+    counted = [t for t in o["texts"] if t["state"] != "decoded, not read"]
     total = sum(t["cipher_words"] for t in counted)
     holes = sum(t["holes"] for t in counted)
     assert round(1-holes/total, 6) == o["fraction_read"]

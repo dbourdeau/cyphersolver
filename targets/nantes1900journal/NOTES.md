@@ -1,4 +1,7 @@
-# Notes: `nantes1900journal`
+# Notes: `nantes1900journal`: S.— in Le Journal, 20 October 1900
+
+Status: **read** (16 of 16 cipher words, 69 of 69 letters)
+Key state: recovered
 
 ## Discovery & Provenance
 - **Source:** BnF Gallica, *Le Journal* (Paris), Saturday 20 October 1900 (Neuvième Année, N° 2942), p. 8, *Petite Correspondance*, headed `S.—`: `https://gallica.bnf.fr/ark:/12148/bpt6k7623300c/f8.item`.
@@ -14,6 +17,23 @@
 - Standard 1900 telegraphic French phrasing: *Suis [à] Nantes avec M. Pense touj[ours] à toi ; écris, précise date ; souffre [de ne] pas [avoir de] nouvelles, — X. Madel[eine].*
 - Both `B.` (`M.`) and `L.` (`X.`) are enciphered under the same `+14` shift (`L` -> `X`, the standard anonymous initial *X.*, followed by *Madel[eine]*).
 
+## Transcription doubts
+
+- none: the contributor's agent compared every letter with the scan at 2x and lists no doubtful sign; the review did not open the scan.
+
+## Remaining gaps
+
+- none: every cipher word is given by the key. Which name *Madel.* stands for is the writer's abbreviation; *Madeleine* is a completion and is not counted.
+
+## Escalation
+
+- [x] siblings: no other notice with this key was found in the list of 13 December 2026 or in the folders.
+- [n/a] clear-pages: no clear copy is known.
+- [x] known-keys: compared with the key.json files of the other folders; none is the same.
+- [x] print: no earlier reading was found.
+- [x] key-rebuild: the key is a rule.
+- [n/a] retry: nothing is open.
+
 ## Credits & License
-- **Author:** João Costa (`joaocpst-code`, `https://github.com/joaocpst-code`), Independent Researcher, with Qwen 4 35B and Antigravity.
+- **Author:** João Costa (`joaocpst-code`, `https://github.com/joaocpst-code`), Independent Researcher, with Qwen 4 35B and Antigravity; pull request #6111.
 - **License:** CC BY 4.0 (data and documentation), MIT (scripts).
