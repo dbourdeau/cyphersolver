@@ -279,6 +279,11 @@ PAGES = [
          blurb='Kharkov, Kiev, Moscow, Warsaw, Vladivostok: the Socialist Revolutionary Party lists officers by town. The key is a page of a book on the Apocalypse. 59 of 64 cipher words. Contributed by Jacob Houtrouw.',
          quote='&#1091; &#1085;&#1077;&#1075;&#1086; &#1089;&#1074;&#1103;&#1079;&#1080;',
          rights='Text only: scans of the IISG, Amsterdam, are linked, not reproduced; copy, key and reading by Jacob Houtrouw (writing as Jake Tschakka), with an AI agent (issue #5779, CC BY 4.0)'),
+    dict(slug='backwardspater', footer_date='January 2027', label='The Our Father backwards', year='15th century', y=1450, place='Paris (recipes from Naples)', st='solved', stt='read',
+         title='The Lord&rsquo;s Prayer written backwards in a book of alchemy',
+         blurb='On a page of charms in a 15th-century book of alchemical recipes, the whole Our Father is written backwards, from amen to pater. A note in the margin says so: pater noster inuersum. Above it stands a charm against fever with a drawn sword, below it one for a prisoner. All 50 words are read. What the backwards prayer was for is not said, and no first reading is claimed.',
+         quote='&ldquo;retson retap&rdquo;: <i>pater noster</i>',
+         rights='Biblioth&egrave;que nationale de France, Latin 7161, via Gallica'),
     dict(slug='rome1455', footer_date='December 2026', label='Letters from Rome to the Sforza 1455', year='1455', y=1455.9, place='Rome and Avignon(?) &rarr; Milan', st='partial', stt='keys recovered from the ciphertext, one letter complete',
          folders=['rome1455', 'angelussimonetta'],
          title='&ldquo;They give nothing but words&rdquo;: cipher letters to the Sforza from Rome, 1455',
@@ -10274,6 +10279,7 @@ IMAGES['moermann1726c'] = None
 IMAGES['latin3719'] = ('latin3719_lines.jpg', 'The five coded lines of f. 109r', 'Biblioth&egrave;que nationale de France, Latin 3719 f. 109r, via Gallica')
 IMAGES['latin6943'] = ('latin6943_colophon.jpg', 'The closing notes of f. 107v, the last three lines in cipher', 'Biblioth&egrave;que nationale de France, Latin 6943 f. 107v, via Gallica')
 IMAGES['clairvauxfool'] = ('clairvauxfool_note.jpg', 'The coded saying, Troyes 1380, f. 15r', 'M&eacute;diath&egrave;que Jacques-Chirac, Troyes, Ms. 1380 f. 15r, via ARCA (IRHT-CNRS), CC BY-NC 3.0')
+IMAGES['backwardspater'] = ('backwardspater_prayer.jpg', 'The prayer written backwards, BnF Latin 7161, f. 88v', 'Biblioth&egrave;que nationale de France, Latin 7161 f. 88v, via Gallica')
 IMAGES['saintomer1413'] = ('saintomer1413_note.jpg', 'The three coded lines, Saint-Omer 248 bis, f. 64v', 'Biblioth&egrave;que d&rsquo;agglom&eacute;ration du Pays de Saint-Omer, Ms. 248 bis f. 64v, via ARCA (IRHT-CNRS), CC BY-NC 3.0')
 IMAGES['vowelnotes'] = ('vowelnotes_arras890.jpg', 'The remark about Master James, Arras 890, f. 27r', 'M&eacute;diath&egrave;que de l&rsquo;Abbaye Saint-Vaast, Arras, Ms. 890 f. 27r, via ARCA (IRHT-CNRS), CC BY-NC 3.0')
 IMAGES['bnfvowels'] = ('bnfvowels_17848.jpg', 'The recipe with four coded words, Latin 17848', 'Biblioth&egrave;que nationale de France, Latin 17848, Gallica view 37')
