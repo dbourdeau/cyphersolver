@@ -35,5 +35,16 @@ Opportunity 15542, the neighbouring reading of the sixth word.
    Joseph Pope wrote down in the same letterbook (LAC images e008465405-6 and e008465428; read on Undeciphered.ca).
    The number was found by the sweep; the rule was recognised afterwards.
 
+**The telegram of 1 March 1891** (Victor Chateauvert to Macdonald) has the same rule with the day 1, so 1001:
+
+| code word | number | minus 1001 | plain word |
+|---|---|---|---|
+| Coemption | 04481 | 03480 | cant |
+| Cologne | 24866 | 23865 | work |
+| belgrade | 24830 | 23829 | without |
+| lessom (nearest word Lissom) | 13386 | 12385 | [?it] |
+
+The day before, the same sender used 1028; that telegram has a clear copy of the time (NOTES.md).
+
 **Files.** `key.tsv`; `sweep.py` and `sweep_out.txt`; `replay.py` (self-check). `sweep.py` uses the Slater index of
 `targets/hill1893` with the rows of `key.tsv` laid over it; the 1888 OCR error *Argon* at 12424 is resolved by the printed *Jargon*.

@@ -1,6 +1,6 @@
 # Bunker Hill and Sullivan Mining Co., coded telegrams of May-August 1899 in McNeill's Code (University of Idaho, MG 367; catalogue 5468, 5469, 5470, 5471, 5472)
 
-Status: in progress. The 11 December source check confirms all eight code words of #5469 and “interests” in #5471, bringing the total to **48/59 (81.4%)**. See [the August witnesses](august_witnesses.md) for the manuscript decoding, the Carlin correspondence and the two proceedings in #5470.
+Status: in progress. The 11 December source check confirms all eight code words of #5469 and “interests” in #5471, bringing the total to **48/59 (81.4%)**. A sixth telegram, bunkerhill246 of 2 May 1899, was added on 2 January 2027: **49/60 (81.7%)** for the folder. See [the August witnesses](august_witnesses.md) for the manuscript decoding, the Carlin correspondence and the two proceedings in #5470.
 
 At the round-33 review (10 Dec 2026): The five telegrams decode with McNeill's Code (1895) and three
 glossed words of the company's private addenda; by the read bar four are read (three of them under the short-text
@@ -54,8 +54,9 @@ rule does not cover a group that stands for a whole word). Unglossed private add
 | 5471 (bunkerhill262) | 17 | 1 | 16 | despasajas remains open. Burbidge restates “remaining interests” (erkundigem) in the same sentence that confirms the amount. vermifugel -> vermifugal read ($10,000 in the clear letter bunkerhill284). Short-text floor. |
 | 5472 (bunkerhill280) | 8 | 0 | 8 | decolletea -> Decolleter read (typed so in the cover letter bunkerhill268). |
 | 5472 sister wire (bunkerhill268) | 3 | 0 | 3 | |
+| no catalogue number (bunkerhill246, 2 May 1899) | 1 | 0 | 1 | Auranus = Detective Pinkerton, pencil gloss on bunkerhill200. Issue #6083. |
 
-The five catalogue items have 48 of 59 code words read (81.4%). Round 33 counted 46. The original key replay accepts three additional spelling corrections by similarity.
+The five catalogue items have 48 of 59 code words read (81.4%). With bunkerhill246 the folder has 49 of 60 (81.7%); the sister wire bunkerhill268 is in neither total. Round 33 counted 46. The original key replay accepts three additional spelling corrections by similarity.
 
 ## Checked at the review
 
@@ -114,3 +115,13 @@ The five catalogue items have 48 of 59 code words read (81.4%). Round 33 counted
   Taken from the folder or the issue: bunkerhill13, 92, 267, 282.
 - The count stays 48 of 59 (81.4%) and 5470 stays at 10 of 18: the six values are inferred, not glossed. If they counted, the total would be 56 of 59 and 5470 17 of 18.
 - The contributor also reports the 43 McNeill entries read on the page images of the 1895 New York issue, all as in `key.tsv`. Not repeated here.
+
+## Telegram of 2 May 1899, bunkerhill246 (2 Jan 2027, issue #6083, Mikael Hammarlind)
+
+> Yes, still want ⟦Detective Pinkerton⟧ as per letter (of the) 27th, but want Grangeville man recalled. Suit postponed. Frederick Burbidge.
+
+- University of Idaho MG367_84_031, Spokane, 2 May 1899, no. 280, Frederick Burbidge to Alex Granger. One code word, Auranus. 1 of 1.
+- The value is the pencil gloss "Detective Pinkerton" over Auranus on bunkerhill200 (20 April 1899), already in `KEY.md` (Viktor Kvant). Both forms were opened at the review.
+- New: `alignment_246.tsv`, `transcription_246.txt`, `decryption_246.txt`, `reading_246.md`, one row in `key.tsv`.
+- Auranus belongs to the list before 18 May 1899, so the order in `KEY.md`, section 4 does not change.
+- Not checked: the letter of 27 April that the telegram mentions; other copies of the telegram.

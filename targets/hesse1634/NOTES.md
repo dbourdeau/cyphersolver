@@ -1,6 +1,14 @@
 # Hesse-Kassel orders with a period decipherment
 
-Status: read in part, open avenues. One archival packet with three linked texts and two different key witnesses. The period decipherer's wording is the basis of the reading. Hessisches Staatsarchiv Marburg, Best. 4 d Nr. 1218, images 0003–0023, corresponding to DECODE R4452–R4454. [Archive description](https://arcinsys.hessen.de/arcinsys/showArchivalDescriptionDetails?archivalDescriptionId=1923393) · [All leaves](sources.md) · [Article](ARTICLE.md)
+Status: already solved. **Who read it before us:** a clerk of the time, who wrote the plain letters and words under the figures of all three texts. We transcribed, checked and edited his reading. With his letters 862 of 866 word places (99.5%) are read; by the two surviving keys alone 702 (81.1%), so 160 words rest on the clerk. Method: read from existing decipherment. Independent AI check; no person has compared the readings with the scans. Four words stay holes, each for a cause on the leaf. One archival packet with three linked texts and two different key witnesses. The period decipherer's wording is the basis of the reading. Hessisches Staatsarchiv Marburg, Best. 4 d Nr. 1218, images 0003–0023, corresponding to DECODE R4452–R4454. [Archive description](https://arcinsys.hessen.de/arcinsys/showArchivalDescriptionDetails?archivalDescriptionId=1923393) · [All leaves](sources.md) · [Article](ARTICLE.md)
+
+## How the cipher works
+
+Each letter is written as a two-digit number, and each letter has three to five numbers to choose from: *e* can be 32, 56 or 80, *n* can be 18, 42 or 66. The numbers run in a fixed pattern through the alphabet (a 16, b 20, c 24, d 28 … and again 24 and 48 higher). Whole words and place names have a number of their own, set between dots: .240. is *Compagnie*, .774. *Paderborn*, .860. *Regiment*. A few places have a sign, such as xx for *Werlen*. The clerk who received the orders wrote the letter under each number and the word under each code, so the text can be read straight from the leaf. Two key sheets in the same volume give the letters (key 23) and the words (key 92).
+
+## What was happening
+
+In the winter of 1633/34 Landgrave Wilhelm V of Hesse-Kassel, an ally of Sweden, held a chain of garrisons in Westphalia. These orders, probably from him or his chancery, plan a march: troops are to be pulled out of Westphalia for a junction of forces in the Westerwald, settled with the Rhinegrave and the council at Frankfurt, which is to carry the war over the Rhine. To free the Green Regiment at Paderborn, companies of Colonel Geisen's regiment are to come from Rüthen and Werl and take its place; before the troops leave, the town of Rüthen itself is to be razed completely, so that nobody can hold it or fall back on it. Everything is to be kept secret. A local history has the Hessians in Rüthen in strength in 1632/33, and imperial troops trying to storm it with ladders in February 1634, in bitter cold (*Unser Kirchspiel* 53, 2006, p. 2, citing *Geschichte der Stadt Rüthen*; [PDF](https://epflicht.ulb.uni-muenster.de/download/pdf/1013756)). That fits the pencilled date of 16 February 1634 on the wrapper but does not prove it.
 
 ## The three texts
 
@@ -12,7 +20,7 @@ Status: read in part, open avenues. One archival packet with three linked texts 
 
 I arranges the relief of the Green Regiment at Paderborn and orders the cavalry to join the writer safely. The flourish and blank space at the end of 0009 mark its close. II opens anew on 0010, adds the Münster quarters, and orders secrecy. It closes on 0014 after five lines. III reports Seckendorf's return from Frankfurt and the planned concentration in the Westerwald. It renews orders for the infantry exchange and discusses Beckom, Cosfelt, Dorsten and other posts. The last leaf mentions artillery pieces, a captain and wagons.
 
-The wrapper records 1633 in ink with a pencilled “1634 (16. Febr.)”. Neither secures a date for each text. Wilhelm V of Hesse-Kassel or his chancery, Colonel Johann Geyso, modern Rüthen for *Ruden* and Werl for the uncertain *Werlen* are editorial identifications. The recipients and exact relationships between the texts remain open. [Wrapper](https://digitalisate-he.arcinsys.de/hstam/4_d/1218/hstam_4_d_nr_1218_0002.jpg)
+The wrapper records 1633 in ink with a pencilled “1634 (16. Febr.)”. Neither secures a date for each text. Wilhelm V of Hesse-Kassel or his chancery, Colonel Johann Geyso, modern Rüthen for *Ruden*, Werl for *Werlen* and Rheine for *Rehnen* are editorial identifications. Text III opens with two words in clear, *Edler p.* (“Noble, etc.”), so its recipient was addressed as a nobleman; the earlier files did not mention them. The recipients and exact relationships between the texts remain open. [Wrapper](https://digitalisate-he.arcinsys.de/hstam/4_d/1218/hstam_4_d_nr_1218_0002.jpg)
 
 ## Alphabet and word codes
 
@@ -22,11 +30,22 @@ Key 92, Arcinsys 0314–0324, supplies the five pairs used to identify the word 
 
 ## Earlier results and extension
 
-The opening pass read **88/90** cipher words on images 0003–0004 in its own division. Its two holes were the first 904 place name and the interrupted *ver…*. The next image starts *ordnet*. The current edition joins the word and keeps a question on the first 904, where the period gloss is harder to read. The [earlier record](verification/legacy/NOTES.md) preserves the original 88/90 reading and its two frozen tests. Their key 23 matches were 201/208 and 176/180, with best shuffled scores .221 and .261. The first key was chosen while screening the manuscript. The second run applied it unchanged to the next page. Both check letter assignments against the clerk.
+The opening pass read **88/90** cipher words on images 0003–0004 in its own division. Its two holes were the first 904 place name and the interrupted *ver…*. The next image starts *ordnet*. The current edition joins the word, and the first 904 is *Ruden* as at the other places (1 January 2027). The [earlier record](verification/legacy/NOTES.md) preserves the original 88/90 reading and its two frozen tests. Their key 23 matches were 201/208 and 176/180, with best shuffled scores .221 and .261. The first key was chosen while screening the manuscript. The second run applied it unchanged to the next page. Both check letter assignments against the clerk.
 
 For the 19 additional images, the two readings per image agree on **3,518/3,623 literal numeric positions**, including 3,454 alphabetic groups and 64 larger numbers. This is agreement on raw figures. The rest include alternative digits, uncertain signs, cancellations and other marks. The [collation](verification/agreement.tsv) preserves both numeric readings, the literal alphabetic output, editorial amendments and their reasons. The mechanical comparison has a separate role and reproduces such word-list readings as *Commando*, *Musterplatz* and *Pommern* when the clerk supplied other words.
 
-Counting the current marked editorial prose gives **295/307**, **164/166** and **373/392**, or **832/865** word places overall. Every bracketed doubtful or supplied word counts as a hole, and the English files keep the same holes. Page-split words are joined, compounds count as one word, and cancelled and nonprose marks are excluded. The denominator measures visible enciphered prose under this editorial division. It makes no estimate for possible obscured writing outside it. This is an editorial count, with a maintainer reading review still open. [Page record](readings/editorial-pages.tsv) · [Word trace](verification/word-audit.tsv)
+### Count of 1 January 2027
+
+| | word places | read, with the clerk's letters | holes | by the keys alone | by the keys, other endings allowed |
+|---|---|---|---|---|---|
+| Text I | 307 | 305 (99.3%) | 2 | 230 (74.9%) | 238 (77.5%) |
+| Text II | 166 | 166 (100%) | 0 | 139 (83.7%) | 141 (84.9%) |
+| Text III | 393 | 391 (99.5%) | 2 | 333 (84.7%) | 343 (87.3%) |
+| all | 866 | **862 (99.5%)** | 4 | **702 (81.1%)** | 722 (83.4%) |
+
+A word is read when the clerk's letters or the key give every letter of it. The count of December 2026 was 832 of 865, with 33 words marked doubtful. Each of the 33 was looked at again on the archive's full-size images: 30 can be read on the leaf, and three stay holes. The [list](verification/image-check.tsv) gives the clerk's letters and the key's for each. One more word became a hole (*auch*, which the clerk has as *auoh*), and a wrong word division was put right: *Leutenante seilents* is *Leutenant es eilents*, “the Lieutenant General should carry it out with all speed”. That adds one word. The keys alone are counted on the filed figures, where any figure in doubt gives nothing ([script](verification/key-only-count.py)).
+
+A second AI agent, which had not made this reading, then compared all 866 words with the images, with the list of words open. It found 851 the same. Its 15 other places are the three old holes; *auoh* (now a hole); four spellings now corrected (*wier*, *vornemblich*, *Lipstad*, *Lipstat*); *Compagnie* without the -n at a torn edge; and six words with one letter of the clerk's blotted or oddly shaped (*anhero*, *Quartieren*, *Ihr*, *überzukommen*, *Werck*, *es*), where the figure above gives the letter by the key. Independent AI check; no person has compared the readings with the scans. [Word trace](verification/word-audit.tsv) · [Page record](readings/editorial-pages.tsv)
 
 ## Transcription doubts
 
@@ -35,23 +54,25 @@ Counting the current marked editorial prose gives **295/307**, **164/166** and *
 - 236 (0004 line 17, 0010 line 20, 0016 line 6) - read: the clerk's *Commendanten*, *Commendant* and *Com̄endant*; checked: image, decode, transcription; key 92 gives *Commando*.
 - 206/706 (0011 line 11) - read: preserve the frozen readers' 706 and mark the first digit doubtful in the apparatus; checked: image, decode, transcription; the gloss is *Capitain*. The intended value is probably 206, which is clear on 0023 line 2. Key 92 identifies 706 as *Musterplatz*.
 - 861/862 (0014 line 3) - read: 861 *Regiment*; checked: image, decode, transcription; dotted 1 and the distinct 862/863 *reich* fit the consensus.
-- 904/905 and XX (0003, 0005, 0010, 0017 and other leaves) - read: repeated *Ruden*, opening [?Ruden], and XX [?Werlen]; checked: image, decode, transcription; prior gloss guesses include Büren, Minden and Warburg. On 0017 line 14 *Brackel* is cancelled around the insertion 904, retained in the figures and excluded from the prose count.
-- Dotted hook and dotted loop (0016 line 7 and 0021 line 12) - read: *Lippstad* and *Lippstat*; checked: image, decode, transcription; both signs have the Lippstadt key row. The B-like sign on 0020 line 7 is separate and is glossed *Cosfelt*.
+- 904/905 and XX (0003, 0005, 0010, 0017 and other leaves) - read: *Ruden* at every place, the first one included, and XX *Werlen*; checked: image, decode, transcription; both words stand in the list of key 92 (904/905 and yy/xx). Earlier guesses at the gloss were Büren, Minden and Warburg. On 0017 line 14 *Brackel* is cancelled around the insertion 904, retained in the figures and excluded from the prose count.
+- Dotted hook and dotted loop (0016 line 7 and 0021 line 12) - read: *Lipstad* and *Lipstat*; checked: image, decode, transcription; both signs have the Lippstadt key row. The B-like sign on 0020 line 7 is separate and is glossed *Cosfelt*.
 - 312/3?2 (0020 line 16) - read: *Dorsten*; checked: image, decode, transcription; the clerk's gloss and 313 later on the page support the word.
-- 790 and 798 (0022 lines 3 and 17) - read: [?Pferdt] and *Pferdt*; checked: image, decode, transcription; the digits differ. Key 92 has a doubtful *Pf…dt* reading for 790 and *Pommern* for 798.
-- 850 (0022 line 1) - read: [?Rath]; checked: image, decode, transcription; the phrase supports “advice”. *rasst*, *rast* and a *raht*-type reading have been proposed for the key row.
-- 882 (0020 line 20) - read: [?ruhort]; checked: image, decode, transcription; the clerk's form is uncertain while the key's row reads *ruhort*. The modern place remains tentative.
-- 974 (0020 line 15 and 0023 line 2) - read: [?Stücke] and *Stück-Capitain*; checked: image, decode, transcription; the compound and clear 206 support the artillery sense. The first gloss's final spelling is open.
+- 790 and 798 (0022 lines 3 and 17) - read: *Pferdt* both times; checked: image, decode, transcription; 790 is *Pferdt* in the word list (read *Pfundt* before), 798 is *Pommern*, so the second is a slip of the encipherer that the clerk put right.
+- 850 (0022 line 1) - read: *Rath*; checked: image, decode, transcription; the list has *Rahtt* (read *rasst* before).
+- 882 (0020 line 20) - read: *Rehnen*; checked: image, decode, transcription; the list has *Reihne*, between *Reuther* and *Reinberg*. The place is Rheine, which lies with Ahaus and Ottenstein in the same part of the Münsterland. The earlier *ruhort* / Ruhrort was a misreading of the list.
+- 974 (0020 line 15 and 0023 line 2) - read: *Stück* and *Stück-Capitain*; checked: image, decode, transcription; no -e on the leaf.
+- 22 for c (0008 line 1) - read: [?auch]; checked: image, decode, transcription; the clerk wrote *auoh*, as the figure gives.
 
-Further editorial doubts include *Acht*, *Breilen*, *Prolz*, *bleibt* and *seilents*. The word trace ties them to the earlier collation and any affected small groups. A fresh image check is still open for these words. The strike and margin marks with no active cipher text remain in the apparatus.
+The rows of key 92 that were read again are in [this list](keys/key92-rows-reread.tsv); the frozen first reading is kept unchanged.
 
 The [locus table](verification/disputes.tsv) gives image references and competing witness values.
 
 ## Remaining gaps
 
-- Doubtful words and place readings marked in the three texts - blocker: workable; recheck the listed loci and keep both witness readings.
-- Exact relationship of the two keys to the packet and disputed or unlisted word codes - blocker: open-codes; some clerk's words differ when the digits are certain.
-- Attribution, recipient, date and relationship between the texts - blocker: workable; the wrapper and military context leave individual identities and dates open.
+- *Acht* (0005 line 9): the last letter is torn off with the edge of the leaf; *ach* and the 4 of the last figure are left - blocker: illegible; a copy of the order would settle it.
+- *auch* (0008 line 1), *welchen* (0015 line 4), *thun* (0021 line 15): the encipherer wrote a wrong figure or left one out, and the clerk copied what stood there (*auoh*, *wechen*, *lhun*). The words are plain from the sentence but not given - blocker: illegible; nothing more stands on the leaf.
+- Writer, recipients, dates of the single texts and the order in which they were sent: not stated in the texts - blocker: needs-physical-access; the covering letters or the clerk's registers in the Marburg archive would show them. This does not touch the reading.
+- How the two key sheets belong together: the letters are those of key 23, the words those of key 92 - blocker: no-key-material; the sheet the clerk used is not in the images of the volume seen so far.
 
 ## Escalation
 
@@ -60,11 +81,14 @@ The [locus table](verification/disputes.tsv) gives image references and competin
 - [x] clear-pages — used the interlinear decipherment and checked the text boundaries and wrapper against the prior descriptions.
 - [x] known-keys — compared both surviving key witnesses and recorded mismatches.
 - [x] print — earlier project checks used Historic Ciphers Portal, DECODE and Antal and Mírka's 2022 treatment. No earlier modern full edition of these orders was located.
-- [ ] key-rebuild — further code and sign values remain open.
-- [ ] retry — the doubtful glosses have a locus list for another review.
+- [x] key-rebuild — every figure and code of the three texts has a value from one of the two sheets or from the clerk; six rows of key 92 read again on 1 January 2027.
+- [x] retry — all 33 doubtful words looked at again on the full-size images on 1 January 2027; 30 settled.
+- [x] print (1 January 2027) — searches for the Paderborn exchange, the razing of Rüthen and the Lippstadt commandant Prolz found the local history named above and no edition of the orders. The articles of the *Westfälische Zeitschrift* on the Hessians in Westphalia could not be opened (the site did not answer).
 
 ## Credits and verification
 
 The unnamed period clerk supplied the historical reading. The period key makers supplied the two tables. The Hessisches Staatsarchiv Marburg supplies the images. Historic Ciphers Portal identifies the key records and DECODE the three image groups. Eugen Antal and Jakub Mírka reproduced the opening leaf of key 92 in 2022. The earlier local study and cold check of 12 December 2026 used Claude Opus 5.5 and blind helper readings for the opening pages and the key 23 checks. The 19 further images were independently transcribed in pairs by image readers A–J using Sol high. Sol high researchers also matched and independently transcribed key 92, collated the text and rechecked doubtful loci. Andrew Beling's contribution is the transcription, linkage and presentation of the period reading. The present integration used those filed readings and repeated the text calculations. It carries no independent maintainer review.
 
-From the target folder, run `python3 -IB verification/replay.py --legacy` and `python3 -IB verification/word-audit.py`. The old timestamp receipts remain with the original local study. The archived protocols, inputs, scripts and result text are included. The target is text-only.
+Since then the maintainers' review of 20 December 2026 (an AI agent's) graded the readings A, A and B, and AI agents for Andrew Beling took a second look on 1 January 2027.
+
+From the target folder, run `python3 -IB verification/replay.py --legacy` , `python3 -IB verification/word-audit.py` and `python3 -IB verification/key-only-count.py`. The old timestamp receipts remain with the original local study. The archived protocols, inputs, scripts and result text are included. The target is text-only.

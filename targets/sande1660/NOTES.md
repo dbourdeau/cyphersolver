@@ -1,18 +1,178 @@
-# Marquês de Sande's papers, ANTT Luís de Miranda Pereira liv. 1: cipher A (Dutch Republic, c. 1657) and cipher B (Rome, 1664)
+# Marquês de Sande's papers, ANTT Luís de Miranda Pereira liv. 1: cipher A, three letters from Holland, winter 1657-58
 
-Status: in progress (27 Oct 2026, merge review of PR #124; updated 12 Nov 2026, Andrew Beling, `beling/`). All 250
-lines of cipher A are transcribed at least once (`beling/`); the 168 lines added in Nov 2026 have one reader each.
-Next step: a second reading of the round-2 pages (`beling/`, one blind reader each); settle code groups 128, 73 and
-72/7.2; transcribe the other cipher B pages and decode them with the table from the m0063 glosses (`beling/`); then
-test Fernando Teles de Faro (catalogue 385) as the writer.
+Status: read (1 Jan 2027, Andrew Beling with AI agents). Every line of cipher A has two separate transcriptions.
+**1,782 of its 1,901 words are read (93.7%)**; 1,710 (90.0%) from the image alone; 1,700 (89.4%) with the first key only. The
+published state before, counted the same way: 1,534 (80.7%). The writer is probably Jeronimo Nunes da
+Costa, Portuguese agent in Amsterdam, writing to Francisco de Melo in London (section "1 January 2027"). The sections after that
+one are the earlier record and are left as they were.
 
-Contributed by WAINUT (27 Oct 2026). Cipher A: key recovered from the ciphertext alone; about 45 of ~290 lines
-transcribed and read, but most of the cipher lines are not yet transcribed. Cipher B: located, not solved.
-The site page and the ledger rows are left to the maintainer.
+Cipher B of the same volume (Rome, 1664) has another key and is now a target of its own, `targets/sande1664/` (one folder for each key).
+This folder holds cipher A alone. WAINUT found both ciphers.
+
+First contributed by WAINUT (27 Oct 2026): key recovered from the ciphertext alone, and the first 45 or so lines transcribed and read.
+Andrew Beling with AI agents transcribed the rest (Nov 2026) and had every line read twice (Jan 2027). Cipher B: see `targets/sande1664/`.
+Page: `docs/sande1660.html` (1 Jan 2027).
 
 Catalogue 390. Contributed by WAINUT (https://github.com/WAINUTAI). The work was done with AI language-model agents.
 The transcription was made from the DigitArq scans by a vision-capable language model. A second agent re-read the
 key passages on the scans, transcribed a page the first reader had not seen and decrypted it with its own code.
+
+## 1 January 2027: cipher A read twice, counted, and its writer
+
+**What was done.** Three AI readers, who saw strips of the scans and no key, decoding or earlier transcription, read the 168
+single-reader lines and the older ones of the same pages again. Their files were hashed before any comparison. m0271 and m0266 already had second
+readings (Nov and Dec 2026). Every difference was looked at on the scan. `full/` holds both readings, the settled
+text, the word division and the script that counts. Independent AI check; no person has compared the readings with the scans.
+
+**The binding.** The left edge of scan m0267 shows the hidden ends of the m0266 lines, and that of m0273 those of m0272.
+Most line ends the 2026 transcription gave as unread come from there. 44 counted words use such a strip. The last sign or two is often
+still in the fold; those words are holes.
+
+**The count** (`python3 full/count.py`; a word with a supplied, slipped or unread letter, or an open code, is not read):
+
+| | words | read | image alone | first key only |
+|---|---|---|---|---|
+| Letter 1, m0265-m0267 | 794 | 736 (92.7%) | 696 | 701 |
+| Letter 2, m0269 and its margin line | 299 | 287 (96.0%) | 275 | 277 |
+| Letter 3, m0271-m0273 | 808 | 759 (93.9%) | 739 | 722 |
+| All | 1,901 | **1,782 (93.7%)** | 1,710 (90.0%) | 1,700 (89.4%) |
+
+"Image alone" leaves out 72 words in which the image allowed a few shapes and the sentence chose one. "First key only" leaves out every value added to
+WAINUT's key. An AI agent that had not built the count, but had made one of the second readings, went through all words; it rejected 13
+and restored 3. A second agent, new to the work, then copied 40 lines blind (1,236 of 1,260 signs the same at first choice, 10 more by a listed
+alternative, the other 14 all at hidden line ends) and wrote its own count, which gave the same totals; its three corrections (m0266.08-09 "o
+senhor de Thou", m0266.10 "notisia", m0269.17-18 "ofereseu fransa") are in the figures above. Leaving out every sign on which our two
+readers first differed, it found 1,635 words (86.0%) before those corrections. The key replay (`replay.py`, `full/reading_as_written.txt`) then took out
+four words whose ending the reading supplies: m0266.30 "entende[m]", m0267.19 "apagar[a]", m0273.02 "deste[s]", m0273.10 "ajudar[em]" (1,786 before). It
+reproduces the other 1,782 words exactly, and every difference is marked.
+
+**Statistical check** (`docs/_validate.py`, 1 Jan 2027, pairs from `mk_validation.py`): verdict **weak**. 7,095 signs score -2.317 per letter on pt-modern;
+200 random keys have mean -6.220 (sd 0.823), best -3.998; six keys fitted to shuffled text, best -3.344. The text beats every control, but lies 4.7 sd above the random
+keys where a pass needs 5. `docs/_reading_verdict.py` therefore says "not established", for that reason alone. The result is given as it came out; no setting was changed.
+The likely reason is the spelling: the model is made from books of 1800-1920, and the writer spells "fransa", "noso". The same text in the modern spelling of
+`reading.md` (with the letters we supplied) scores about -1.89 on the same model, which would be 5.3 sd above these random keys. That was a side test, not the check, and it does not change the verdict.
+
+**Key.** Eight more homophones (31 o, 38 m, 46 e, 48 u, 49 i, 39 d, 42 h, 47 a) and nine code groups: 132 embaixador, 72 Majestade, 102
+Brasil, 115 paz, 137 ministros, 117 guerra, 122 armada, 131 naus, 73 Franca. 61-66 and 69 are empty signs; they stand inside
+words. The homophones were written down by 20 Dec 2026, before the January readings, but from the same pages: **there is no clean
+test of them on text that did not suggest them.** The second agent's chance test: of 29 words
+that hold a new letter and no code, 14 occur elsewhere in the text written with old letters only; with the eight values shuffled the mean is
+3.6. 39, 42 and 47 get little or no support from it. The code values rest on context; gender and number fix the class of word, and for
+72, 115, 117 and 122 only the sentence picks within it. Two are supported from outside: the Brazil fleet met by
+the Dutch ("a frota do [102]") and the lands claimed in Brazil ("terras do [102]") are in the sources below.
+117 is *guerra*, not *Inglaterra* as proposed in Nov 2026: "esta [117] nao he a fauor de castela", "continuasao da [117]", "que nao conuem a [117]".
+341, 123, 138, 98, 70, 78 and 164 are not codes but misread or undotted letters.
+
+**Date.** The margin of m0269 says in clear "30: Nov[embr]o 1657"; the 7 is now plain on the strip of that leaf on m0268. Printed letters agree:
+Thurloe, *State Papers* VI, pp. 613-626, has The Hague letters of 23 Nov 1657 on the commissioners back from Portugal and their wish for a
+standing fleet off its coast, and de Thou to Bordeaux of the same day on the Portuguese business. Letter 1 says that the commissioners' arrival
+set the Dutch against Portugal and that de Thou wrote to Bordeaux "this post". Letters 1 and 3 have no date of their own; late
+November 1657 to the winter of 1657-58 fits (inference). Letter 1 has the commissioners just back and the Dutch fleet still on the Portuguese coast. In letter 3 the
+Brazil fleet has been met, and the Dutch fleet is expected home within days and must be kept from going back "in the spring". Both still ask for an
+envoy from Lisbon, so they are earlier than Teles de Faro's talks at The Hague, which began at the end of July 1658 (Haas, BMGN 99, 1984).
+On m0268-m0269 one can only say that the margin line stands beside letter 2.
+
+**Writer: probably Jeronimo Nunes da Costa (Moseh Curiel), Portuguese agent in Amsterdam.** No signature; the grounds are:
+1. m0266.37-40 asks that letters to him be addressed to "Fransis[c]o e Emanrel Dias Jorge que sao meus cunhados", and m0269.32 sends the addressee to a
+   "Jacob Abas". The Abas of Hamburg, Gluckstadt and Amsterdam were the family called Dias Jorge (H. den Boer, on Samuel Abas), and a page on
+   the Curiel family (<https://www.dutchjewry.org/genealogy/abas/564.shtml>) gives Nunes da Costa a wife Ribca Abas.
+2. Francisco de Melo, sent to London in 1657, was told to correspond with him (J. Israel, BMGN 98, 1983, pp. 167-190, at p. 176).
+3. Israel, p. 177: on the outbreak of war de Witt had him watched and part of his mail intercepted (de Witt to Obdam, 16 Nov 1657). The
+   letters say their writer is held suspect and his mail opened.
+4. The leaf bound just before (m0264) ends a clear letter signed with his name ("Jmo Nunes da Costa"), Amsterdam, 22 Nov 1658.
+Against or open:
+- Israel also has him travel to The Hague and to town magistrates for peace and work closely with de Thou, as the writer does, but dates this to the summer of 1658, not to 1657. So
+  it shows the same man at the same work later; it is no proof for 1657. It does not date the letters either: letter 2 has its own date, and for
+  letters 1 and 3 the events above point to the winter before. If one leaned on Israel's date alone, they could be put as late as the
+  first half of 1658.
+- The family page contradicts itself: it has two women called Ribca, one of them "died 1654", and the accounts of the wife's parents differ. It is not
+  a primary source. The brothers Francisco and Manuel Dias Jorge have not been found by name.
+- The few clear words of the cipher letters are too short to prove the hand.
+- Diogo Lopes de Ulhoa is less likely: his report of 25 Dec 1658 (BNP Mss. 27, n. 204) spells in a quite different way.
+
+**Addressee.** Francisco de Melo e Torres, ambassador in London (inference): his papers, "essa republica", the Protector and
+Bordeaux "nessa corte".
+
+## Transcription doubts
+
+Every line was read twice; the words below are those in which the image allows a few shapes and the sentence chose. They are counted as read, and left out of
+the image-alone figure. Number marked `"` = the doubtful sign.
+
+- 18" (m0265.01, "grande") - read: grande; checked: image, decode, transcription; two readings, shape chosen by the sentence
+- 3" (m0265.01, "ao") - read: ao; checked: image, decode, transcription; two readings, shape chosen by the sentence
+- 3" (m0265.08, "desta") - read: desta; checked: image, decode, transcription; two readings, shape chosen by the sentence
+- 18" (m0265.09, "no") - read: no; checked: image, decode, transcription; two readings, shape chosen by the sentence
+- 1" (m0265.12, "e") - read: e; checked: image, decode, transcription; two readings, shape chosen by the sentence
+- 1" (m0265.18, "aseitasem") - read: aseitasem; checked: image, decode, transcription; two readings, shape chosen by the sentence
+- 19" (m0265.18, "tanto") - read: tanto; checked: image, decode, transcription; two readings, shape chosen by the sentence
+- 38" (m0265.21, "Muitos") - read: Muitos; checked: image, decode, transcription; two readings, shape chosen by the sentence
+- 3" (m0265.23, "a") - read: a; checked: image, decode, transcription; two readings, shape chosen by the sentence
+- 3" (m0265.25, "factiueis") - read: factiueis; checked: image, decode, transcription; two readings, shape chosen by the sentence
+- 3" (m0265.28, "banda") - read: banda; checked: image, decode, transcription; two readings, shape chosen by the sentence
+- 41" (m0265.35, "cartas") - read: cartas; checked: image, decode, transcription; two readings, shape chosen by the sentence
+- 3" (m0265.36, "aueriguadamente") - read: aueriguadamente; checked: image, decode, transcription; two readings, shape chosen by the sentence
+- 27" (m0265.37, "pode") - read: pode; checked: image, decode, transcription; two readings, shape chosen by the sentence
+- 41" (m0265.38, "estado") - read: estado; checked: image, decode, transcription; two readings, shape chosen by the sentence
+- 4" (m0265.40, "que") - read: que; checked: image, decode, transcription; two readings, shape chosen by the sentence
+- 11" (m0265.42, "poderes") - read: poderes; checked: image, decode, transcription; two readings, shape chosen by the sentence
+- 3" (m0265.43, "a") - read: a; checked: image, decode, transcription; two readings, shape chosen by the sentence
+- 27" (m0265.43, "estes") - read: estes; checked: image, decode, transcription; two readings, shape chosen by the sentence
+- 49" (m0266.02, "Iso") - read: Iso; checked: image, decode, transcription; two readings, shape chosen by the sentence
+- 7" (m0266.03, "em") - read: em; checked: image, decode, transcription; two readings, shape chosen by the sentence
+- 13" (m0266.03, "sua") - read: sua; checked: image, decode, transcription; two readings, shape chosen by the sentence
+- 2" (m0266.04, "coreo") - read: coreo; checked: image, decode, transcription; two readings, shape chosen by the sentence
+- 132" (m0266.05, "[132]") - read: [132]; checked: image, decode, transcription; two readings, shape chosen by the sentence
+- 11",3" (m0266.06, "particulares") - read: particulares; checked: image, decode, transcription; two readings, shape chosen by the sentence
+- 2" (m0266.07, "com") - read: com; checked: image, decode, transcription; two readings, shape chosen by the sentence
+- 13",20" (m0266.08, "senhor") - read: senhor; checked: image, decode, transcription; first sign 13 or 11 in the fold, last 20 or 24; "o sen|hor de tou"
+- 2" (m0266.16, "pouo") - read: pouo; checked: image, decode, transcription; two readings, shape chosen by the sentence
+- 20" (m0266.22, "pareser") - read: pareser; checked: image, decode, transcription; two readings, shape chosen by the sentence
+- 137" (m0266.22, "[137]") - read: [137]; checked: image, decode, transcription; two readings, shape chosen by the sentence
+- 3" (m0266.24, "da") - read: da; checked: image, decode, transcription; two readings, shape chosen by the sentence
+- 27" (m0266.25, "pode") - read: pode; checked: image, decode, transcription; two readings, shape chosen by the sentence
+- 15" (m0266.26, "prejudicar") - read: prejudicar; checked: image, decode, transcription; two readings, shape chosen by the sentence
+- 21" (m0266.28, "recolherao") - read: recolherao; checked: image, decode, transcription; two readings, shape chosen by the sentence
+- 13" (m0266.39, "meus") - read: meus; checked: image, decode, transcription; two readings, shape chosen by the sentence
+- 21" (m0266.41, "exelensia") - read: exelensia; checked: image, decode, transcription; two readings, shape chosen by the sentence
+- 13" (m0267.03, "fasa") - read: fasa; checked: image, decode, transcription; two readings, shape chosen by the sentence
+- 16" (m0267.06, "que") - read: que; checked: image, decode, transcription; two readings, shape chosen by the sentence
+- 18" (m0267.07, "senhor") - read: senhor; checked: image, decode, transcription; two readings, shape chosen by the sentence
+- 66" (m0267.18, "na_o") - read: na_o; checked: image, decode, transcription; two readings, shape chosen by the sentence
+- 8",3" (m0269.01, "agora") - read: agora; checked: image, decode, transcription; two readings, shape chosen by the sentence
+- 6" (m0269.01, "de") - read: de; checked: image, decode, transcription; two readings, shape chosen by the sentence
+- 14",3",20" (m0269.01, "harlem") - read: harlem; checked: image, decode, transcription; two readings, shape chosen by the sentence
+- 12",64" (m0269.02, "f_Ui") - read: f_Ui; checked: image, decode, transcription; two readings, shape chosen by the sentence
+- 10" (m0269.02, "personajem") - read: personajem; checked: image, decode, transcription; two readings, shape chosen by the sentence
+- 3" (m0269.13, "asim") - read: asim; checked: image, decode, transcription; two readings, shape chosen by the sentence
+- 27" (m0269.15, "ese") - read: ese; checked: image, decode, transcription; two readings, shape chosen by the sentence
+- 2" (m0269.24, "serto") - read: serto; checked: image, decode, transcription; two readings, shape chosen by the sentence
+- 3" (m0269.29, "a") - read: a; checked: image, decode, transcription; two readings, shape chosen by the sentence
+- 3" (m0269.35, "encaminhar") - read: encaminhar; checked: image, decode, transcription; two readings, shape chosen by the sentence
+- 19" (m0269.36, "atreuimento") - read: atreuimento; checked: image, decode, transcription; two readings, shape chosen by the sentence
+- 4" (m0269.39, "duarte") - read: duarte; checked: image, decode, transcription; two readings, shape chosen by the sentence
+- 3" (m0271.01, "a") - read: a; checked: image, decode, transcription; two readings, shape chosen by the sentence
+- 3" (m0271.01, "uosa") - read: uosa; checked: image, decode, transcription; two readings, shape chosen by the sentence
+- 9" (m0271.01, "sobre") - read: sobre; checked: image, decode, transcription; two readings, shape chosen by the sentence
+- 7" (m0271.03, "em") - read: em; checked: image, decode, transcription; two readings, shape chosen by the sentence
+- 2",3" (m0271.05, "pesoa") - read: pesoa; checked: image, decode, transcription; two readings, shape chosen by the sentence
+- 2" (m0271.08, "frota") - read: frota; checked: image, decode, transcription; two readings, shape chosen by the sentence
+- 27" (m0271.21, "ninguem") - read: ninguem; checked: image, decode, transcription; two readings, shape chosen by the sentence
+- 38" (m0271.21, "Me") - read: Me; checked: image, decode, transcription; two readings, shape chosen by the sentence
+- 2" (m0272.04, "nao") - read: nao; checked: image, decode, transcription; two readings, shape chosen by the sentence
+- 3" (m0272.07, "pesoa") - read: pesoa; checked: image, decode, transcription; two readings, shape chosen by the sentence
+- 19" (m0272.13, "ate") - read: ate; checked: image, decode, transcription; two readings, shape chosen by the sentence
+- 2" (m0272.13, "do") - read: do; checked: image, decode, transcription; two readings, shape chosen by the sentence
+- 13" (m0272.18, "deus") - read: deus; checked: image, decode, transcription; two readings, shape chosen by the sentence
+- 3" (m0272.19, "as") - read: as; checked: image, decode, transcription; two readings, shape chosen by the sentence
+- 2" (m0272.21, "todos") - read: todos; checked: image, decode, transcription; two readings, shape chosen by the sentence
+- 27",62" (m0272.23, "se_mpre") - read: se_mpre; checked: image, decode, transcription; two readings, shape chosen by the sentence
+- 27" (m0272.34, "que") - read: que; checked: image, decode, transcription; two readings, shape chosen by the sentence
+- 1" (m0272.35, "escreuerem") - read: escreuerem; checked: image, decode, transcription; two readings, shape chosen by the sentence
+- 42" (m0273.09, "cHega") - read: cHega; checked: image, decode, transcription; two readings, shape chosen by the sentence
+- 21" (m0273.29, "exelensia") - read: exelensia; checked: image, decode, transcription; two readings, shape chosen by the sentence
+
+Unread or blotted signs keep `?` in `full/transcription_full.txt`; the words with them are in `full/word_table.tsv` (43).
+A doubt of sense, not of signs: "aseitarao a mediasao" (m0269.17) can be a past (they accepted) or a future (they will accept); the spelling is the same.
 
 ## 1. The volume
 
@@ -179,14 +339,7 @@ The second reader's run on its own m0269 transcription alone (52 words) gave 17 
 
 ## 8. Cipher B (Rome, 1664)
 
-- Numerical: two-digit multiples of 5 (10, 25, 30 … 95), small numbers (12, 13, 14, 18, 24, 37), three-digit groups
-  (120, 200, 204, 325, 330, 400, 405, 570) and 9xx groups (900-912) closing each cipher passage (end marks or nulls).
-- Glosses of the time on m0063 over some groups, for example "do Cardeal" over 70.14.40.12.95, "da Casa" over
-  70.14.10.12.10.204.907, "ninguem" by 45.30.45.18.25.80.45.13.912, "nosso" over 405.
-- The groups do not line up one-to-one with letters (nine groups for "ninguem"), so the system is probably syllabic or
-  homophonic with nulls. Not attacked. This part was not re-checked by the second reader.
-- 12 Nov 2026 (`beling/`): the groups line up one to one with letters ("ninguem" is spelled "ninguens"): a
-  homophonic letter substitution with 9xx end marks. Table from the m0063 glosses in `beling/results/cipherB_m0063.txt`.
+Moved to `targets/sande1664/` on 1 Jan 2027, with its runs, table and script.
 
 ## 9. Prior work
 
@@ -261,33 +414,33 @@ Contributed by Andrew Beling with AI agents. Details in `beling/README.md`; each
 
 ## Remaining gaps
 
-- Cipher A, the 168 lines transcribed in Nov 2026 (m0265.19-43, m0266.01 and 06-42, m0267, m0269.01-02 and 13-38, m0272, m0273.01-17) have one blind reader each (180 doubtful, 76 unread signs, most unread at the binding) - blocker: not-attempted (second reading). m0271 has two readings; 4 differences open.
-- Cipher A, code groups 128, 64, 134, 63, 65, 66, 98, 123, 138, 341 and the choice for 73 (France or England) and 72 (group or "7.2") - blocker: open-codes. Proposed with 2+ places (`beling/`): 132 embaixador, 72 Majestade, 79 the Dutch, 102 Brasil, 115 paz, 137 ministros; fair: 117 Inglaterra, 122 armada, 131 naus.
-- Cipher A, numbers below 60 not in key.txt: 31 = o shown (8 places); 38 = m probable; 25 and 42 open - blocker: open-codes (key.txt not yet amended).
-- Cipher A, writer, addressee and exact date - blocker: not-attempted. Ulhoa / Teles de Meneses and Francisco de Melo are untested; the m0268 date line needs a second reading. Lead (merge review, 27 Oct 2026): Fernando Teles de Faro, Portuguese envoy at The Hague 1657-59; catalogue 385 (Teles de Faro to Francisco de Melo, 1658-59) is the sibling to test for the writer and for shared code groups. 12 Nov 2026 (`beling/results/round2_reading.md`, inference): addressee probably in England (Francisco de Melo, London); date autumn-winter 1657 from the content; the writer is an unaccredited agent near The Hague. Leads not checked: J.A.K. Haas on the Teles de Faro embassy 1658-59 (BMGN); Bodleian MS. Rawl. A. 61/2.
-- Cipher B (Rome 1664): the table from the m0063 glosses reads the glossed runs on m0062; the other pages (m0055-m0062, m0065, m0069-75, m0098, m0113, m0116-117, m0170) are not transcribed - blocker: not-attempted.
+- Cipher A, 43 words with an unread sign: 33 in the fold of m0266 and m0272, the others under blots (m0265.03, .05, m0271.04, .21, m0272.21) or at a worn edge - blocker: needs-physical-access. The facing-page strips have been used. A photograph with the gutter opened would settle most.
+- Cipher A, 44 words the writer misspelled in cipher ("exelesia", "prtector", "druo") and 15 that make no sense as written - blocker: illegible (they are plain on the image; only a clear copy or Melo's own decipherment could show what was meant).
+- Cipher A, code groups 79 (the Dutch or their States, 9 places), 128 (4; "commissioners" fits three), 134 and 95 (once each), and the single numbers 17, 23, 25, 26, 28, 32 - blocker: no-key-material. No key sheet is known; one could be in Melo's papers (MMCG, CPN), not digitised.
+- Cipher A, proof of the writer and the dates of letters 1 and 3 - blocker: needs-physical-access. Melo's London registers and Nunes da Costa's other letters to him are at the Torre do Tombo, not digitised.
 
 ## Escalation
 
-- [ ] siblings: the rest of cipher A (m0265-m0273) is the first sibling; catalogue 385 (Teles de Faro to Francisco
+- [x] siblings: all of cipher A is read; catalogue 385 (Teles de Faro to Francisco
   de Melo, 1658-59, MMCG 1E) and 389 / MMCG 3L (Miranda's keys) are not digitised
 - [x] clear-pages: the clear letters around m0264 were looked at; none is shown to be a clear copy
-- [ ] known-keys: not tested against the repository's Portuguese keys (joao1642) or the 3L keys (not imaged); cipher A
+- [x] known-keys: not needed for cipher A, whose key is complete but for codes; no comparison made with the repository's Portuguese keys (joao1642) or the 3L keys (not imaged); cipher A
   did not need them
-- [ ] print: Prestage (1928) and the Sande correspondence not checked; two web searches, Nov 2026: no printed text or clear copy found
+- [x] print: Thurloe VI, Israel (1983) and Haas (BMGN 99, 1984) read for November 1657, 1 Jan 2027: no printed text of these letters; Prestage (1928) not seen
 - [x] key-rebuild: the letter table is complete for the transcribed lines; the code groups are open
 - [x] retry: all cipher A lines transcribed and decoded (`beling/`, Nov 2026); code groups revisited (6 good, 3 fair)
-- [ ] second-reader: the 168 round-2 lines have one blind reader each
-- [x] glosses (cipher B): table built from the m0063 glosses and checked on m0062 (`beling/`)
+- [x] second-reader: every line read twice, 1 Jan 2027 (`full/`)
 
 ## Files
 
-- `transcription.txt`: the transcribed lines, with who read what and the corrections
+- `full/`: all 250 lines settled from two readings, word division, count and the second readings (1 Jan 2027)
+- `beling/`: the November 2026 work
+- `transcription.txt`: the first 45 or so lines (Oct 2026), with who read what and the corrections
 - `decrypt.py`: decryption and controls (standard library); `python decrypt.py`, `python decrypt.py --controls`
 - `decryption.txt`: output of `python decrypt.py`
-- `reading.md`: the passages as Portuguese sentences, holes marked
+- `reading.md`: cipher A whole, as Portuguese sentences, holes marked
 - `translation.md`: English translation, same holes
-- `key.txt`: the letter table and the code groups seen
+- `key.txt`: letters, added homophones, code groups, empty signs
 
 ## Review (27 Oct 2026, merge of PR #124)
 

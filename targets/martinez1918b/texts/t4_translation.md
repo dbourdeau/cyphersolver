@@ -1,0 +1,3 @@
+# 10 [September 1918], no. 91, Col. J. G. Escobar, Parral, to Gen. Eugenio Martínez, Chihuahua
+
+I pass on to you the report that Captain Gabino Sandoval, head of the Defence of Olivos, makes, dated yesterday and received today: "I have received your order no. 76 of the seventh, in which you tell me to come to that place with the men of this Defence. In answer to it I tell you that at this moment I am leaving for Santa Cruz de Herrera to help General Bernabé González, who has asked for it urgently and who has been fighting the enemy since one yesterday afternoon." I have the honour to pass this on to you for your information.

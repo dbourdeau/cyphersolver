@@ -6,7 +6,7 @@ the Soviet side can press Norway for better terms.
 
 | Dispatch | Visible groups | Letters | Sure body words | Holes |
 |---|---:|---:|---:|---:|
-| [25 March, no. 643](https://cyphersolver.com/solve/7098.html) | 178 | 430 of 462 positions | 41/69 | 28 |
+| [25 March, no. 643](https://cyphersolver.com/solve/7098.html) | 178 | 430 of 462 positions | 38/69 | 28 |
 | [20 March, S25](https://cyphersolver.com/solve/669.html) | 98 | 226 of 275 positions | 18/47 | 29 |
 
 The two intercepts have different openings and dates. They share the same
@@ -49,7 +49,8 @@ nominative *признание*. Either ending is doubtful.
 
 [Extent](extent.tsv) counts all 116 estimated prose words, including short
 words and the unassigned 96. Each supplied, repaired or doubtful word counts
-as one hole. The 59 sure words give 50.9%. Service signals become paragraph
+as one hole. The 56 sure words give 48.3%. The headline counts 7098 alone,
+38 of 69 (55.1%): S25 (18 of 47) is decoded, not read. Service signals become paragraph
 breaks in the readings. The first possible stop 67 stands alone after
 *основе*. The second stays attached to the uncertain abbreviation *норпра*.
 The shared comparator counts 115 words and reports 96 separately as a code

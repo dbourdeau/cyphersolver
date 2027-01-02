@@ -1,0 +1,38 @@
+# Key of the Colombian government cipher, as applied to the two dispatches of 1824 (cipher sign -> plain letter).
+# No value was taken from the 1824 dispatches. Where each comes from:
+#   C = the decipherment printed with Gual's letter of 19 Feb 1822 (crib_1822.txt)
+#   K = "Clave secreta de correspondencia entre el Libertador y el General Santander", Memorias del General O'Leary,
+#       tomo III, p. 538 (also Archivo Santander XVI p. 132)
+#   R = targets/revenga1822/key.txt, recovered there from ciphertext alone (WAINUT, 27 Oct 2026)
+# q = i rests on C alone: the printed Clave has g for plain i, and revenga1822 reads its sign as g (187 times; a
+# handwritten q and g are close). The Clave also has u for plain s and ll for plain z; C and R have ll = s.
+# ll is one sign; lll is read as ll + l, as in revenga1822. a, with or without accent, is the word space.
+# g: revenga1822 observed plain z written with g, its sign of plain i, in four words (second_pass/z_sign_test.md). Here
+# it is left open, because these prints write plain i as q, and g stands in only two words, of which z fits one. k and w do not occur.
+cipher	plain	source
+a	 	C K R
+b	u	C K R
+c	ll	R
+d	m	C K R
+e	n	C K R
+f	ñ	C R
+g		open (i in K and R; z observed four times in R; the 1822 and 1824 prints have q for i)
+h	y	C K R
+i	x	K R
+j	v	R
+l	t	C K R
+ll	s	C R
+m	r	C K R
+n	q	K R
+ñ	l	C K R
+o	p	C K R
+p	o	C K R
+q	i	C
+r	h	R
+s	g	C K R
+t	e	C K R
+u	f	R
+v	a	C K R
+x	b	C R
+y	c	C K R
+z	d	C K R

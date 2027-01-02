@@ -24,7 +24,7 @@ ROWS = list(csv.DictReader((l for l in open(HERE / 'codebook.tsv', encoding='utf
 BOOK = {(int(r['page']), int(r['row'])): r for r in ROWS}
 # groups whose book entry does not fit the sentence: kept as the key gives them in decryption.txt, holes in the reading
 # (the same page and row can fit in one telegram and not in another, so the list is by group; reasons in NOTES.md)
-DOUBT = {'07164', '22331', '13260', '11574', '22727', '16737', '07631', '16416', '33927', '31817', '20389',
+DOUBT = {'07164', '22331', '13260', '11574', '22727', '16737', '07631', '16416', '33927',
          '09230', '21485', '21441'}
 
 
@@ -66,7 +66,7 @@ for line in open(HERE / 'transcription.txt', encoding='utf-8'):
             return clean(e)
         return f'[?{clean(e) if e else "..."}]'
     rd = re.sub(r'(\d{5})\??(?: \[=([^\]]*)\])?', sub, text)
-    rd = rd.replace('hin ton', 'Hinton').replace('Hinton ton', 'Hinton')   # two syllable groups, one name
+    rd = rd.replace('hin ton', 'Hinton').replace('Hinton ton', 'Hinton').replace('rei D ', 'Reid ')   # two syllable groups, one name
     out_read.append(f'{img}:{rd}')
 
 if '--check' in sys.argv:

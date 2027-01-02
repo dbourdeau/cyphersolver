@@ -12,14 +12,14 @@ Alongside McNeill's published code, Bunker Hill & Sullivan Mining & Concentratin
 
 Across the digitized MG 367 correspondence, **16 private addenda codewords** carry explicit contemporary handwritten glosses/key entries:
 
-| Private codeword | Contemporary gloss / meaning | Period witness (Univ. of Idaho MG 367) | Used in #5468–#5472? |
+| Private codeword | Contemporary gloss / meaning | Period witness (Univ. of Idaho MG 367) | Used in #5468–#5472 or bunkerhill246? |
 |---|---|---|---|
 | `Abash` | Beale (Charles W. Beale, attorney) | Pencil gloss directly above `Abash` on `bunkerhill92` (#5469) | **Yes (#5469, #5470)** — in `key.tsv` |
 | `Balac` | Empire State-Idaho M. & D. Co. | Handwritten key list `bunkerhill13` | **Yes (#5471)** — in `key.tsv` |
 | `Debir` | Last Chance Mining Co. | Pencil decipherment on `bunkerhill122`; pencil correction above `billor` on `bunkerhill72` (#5468) | **Yes (#5468)** — in `key.tsv` |
 | `Albert` | Boise City | Ink gloss on `bunkerhill267` | Sibling only |
 | `Alexanders` | F. W. Bradley | Pencil gloss on `bunkerhill282` | Sibling only |
-| `Auranus` | Detective Pinkerton | Pencil gloss on `bunkerhill200` | Sibling only |
+| `Auranus` | Detective Pinkerton | Pencil gloss on `bunkerhill200` | **Yes (bunkerhill246)** — in `key.tsv` |
 | `Bedaiah` | for the week ending — I estimate the surplus at | Handwritten key sheet `bunkerhill225` | Sibling only |
 | `Borith` | Frisco Mine | Pencil gloss on `bunkerhill270` | Sibling only |
 | `Caleb` | Governor of Idaho | Ink gloss on `bunkerhill267` | Sibling only |

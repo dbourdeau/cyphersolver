@@ -1,7 +1,24 @@
 # Wilkinson ('Agent 13') ↔ Spanish governors of Louisiana, c. 1789-1806 (catalogue 761)
 
 Status: attempted, open (relabelled 7 Dec 2026 from "in progress": not being worked)
-Outcome so far: attempted, open: dictionaries unidentified, decoder 58.8% on the held-out excerpt (14 Dec 2026); blocked on the LoC/AGI scans of leg. 2374.
+Outcome so far: attempted, open: one dictionary identified by Adrian Rollett (Entick 1784, 2 Dec 2026), the others unidentified; decoder 58.8% on the held-out excerpt (14 Dec 2026); blocked on the LoC/AGI scans of leg. 2374.
+
+## One of the dictionaries is identified: Entick, London 1784 (added 2 Jan 2027, issue #6078)
+
+Adrian Rollett, with Claude, identified one of the dictionaries on 2 December 2026: John Entick, *The New Spelling Dictionary*,
+revised by William Crakelt, London 1784 (Google Books 1V1iAAAAcAAJ). Report and data: https://github.com/acrollet/wilkinson-ciphers (CC BY 4.0). Passed on
+by Andrew Aymeloglu. The number after the page counts **headwords** from the top of the column, not printed lines.
+
+- It fits the known values of LoC 2880-2882: 70 of 80 codes agree in page, column and entry, 6 more in the other column (his count).
+  Our own run of his OCR key against `dict_refs_from_wordbank.tsv` (fuzzy match): 56 of 230 pairs, against 18 on average and 24 at
+  most in 100 runs with random entry numbers. The file mixes at least two books. In his key p. 163 col. 1 has *glorious* as entry 26
+  and *glory* as entry 28, the anchor used below.
+- It opens LoC p. 1598 (19 May 1792): see `targets/wilkinson1792/`.
+- It does not read LoC 1614-1618, which are also labelled 1096 (his result, not checked here). So "1096" is at least two books.
+- **Errors of the tests below.** No 1784 copy was among the scans. We counted printed lines, and ruled the whole family out because
+  the rows reach 40 while a column has 38 lines. The only row-40 code is 103.[40]= *chamber*, which cannot be this book (100.[38]= is
+  *designed*), and some columns of the 1784 book have 39 or 40 headwords.
+- The 1078 book (pages to about 764) is still unidentified.
 
 ## Document
 
@@ -21,6 +38,8 @@ se han encontrado las imágenes" for all three: none is digitised there.
 Chu, Valenti and Knight, "Solving historical dictionary codes with a neural language model",
 EMNLP Findings 2020 (arXiv 2010.04746). Data at https://github.com/c2huc2hu/wilkinson (commit
 5ecdb089, Oct 2020; no licence file, so their transcriptions are linked here, not copied).
+One exception since 2 Jan 2027: the twelve lines of LoC p. 1598 in `targets/wilkinson1792/`, taken from Adrian Rollett's token list and quoted with
+the names of their makers.
 They recovered 75.1% of word tokens on the held-out excerpt LoC 3044-3045. They did not identify
 the dictionary and did not attack the 1096 system. Their inventory (`data.txt`) lists about 73
 unsolved pages and 27 pages with decipherments that they had not banked yet (corrected 7 Dec 2026 from 28, per their `data.txt`).
@@ -68,7 +87,7 @@ the page for each anchor word and counts the anchors that land within ±1 page a
   - 1800: p. 167, col. 2, rows 4/6.
 
   Every one of these editions has 38 lines per column, while the cipher's rows reach 40. The scanned Entick
-  editions 1772-1800 are therefore ruled out. The 1096 book is an Entick-sized spelling dictionary
+  editions 1772-1800 are therefore ruled out (wrong for 1784, which was not among them: see the top of this file). The 1096 book is an Entick-sized spelling dictionary
   with 40-line columns. Next candidates: Entick editions after 1800 (reset), Perry's *Royal Standard* (OCR
   test inconclusive), Walker's and Sheridan's abridgements, and the American spelling dictionaries (Alexander,
   Webster's *Compendious* 1806). Check each by eye at glory (p. 163) before any OCR scoring.

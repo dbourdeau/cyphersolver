@@ -316,16 +316,7 @@
       "what": "Nowik summarizes the brigade tasks through Glukhoi Tok. His note 173 cites the outgoing telegram of 30 May. The raw receptions are dated 29 May. No matching Russian text appeared in the excerpts checked.",
       "result": "worked"
     },
-    {
-      "date": "2026-12-13",
-      "kind": "verification",
-      "technique": [
-        "statistical test",
-        "language-model scoring"
-      ],
-      "what": "Statistical validation (docs/_validate.py): 2005 tokens, 59 types, ru-stomoniakov1921 order 4: reading -3.228 per letter; random keys -6.055 (z 13.9); key annealed onto shuffled ciphertext best -4.361 (mean -4.397, z 45.5); annealer on the real text -3.875. Verdict: pass.",
-      "result": "worked"
-    },
+    {"date": "2027-01-02", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 2006 tokens, 59 types, ru-stomoniakov1921 order 4: reading -3.228 per letter; random keys -6.055 (z 13.9); key annealed onto shuffled ciphertext best -4.366 (mean -4.407, z 33.1); annealer on the real text -3.903. Verdict: pass.", "result": "worked"},
     {
       "date": "2026-12-15",
       "kind": "verification",
@@ -346,36 +337,7 @@
     }
   ],
   "outcome": {
-    "validation": {
-      "date": "2026-12-13",
-      "model": "ru-stomoniakov1921",
-      "file": "validation.tsv",
-      "tokens": 2005,
-      "types": 59,
-      "tokens_per_type": 33.98,
-      "score": -3.228,
-      "nulls": {
-        "random keys": {
-          "n": 200,
-          "mean": -6.055,
-          "sd": 0.204,
-          "max": -5.433,
-          "z": 13.9,
-          "p": 0.005
-        },
-        "shuffled refit": {
-          "n": 6,
-          "mean": -4.397,
-          "sd": 0.026,
-          "max": -4.361,
-          "z": 45.5,
-          "p": 0.1429
-        }
-      },
-      "power": -3.875,
-      "verdict": "pass",
-      "notes": "claimed per-occurrence score -3.228; polyphony 0.0; 178 unread tokens left out; annealer on the real text from random keys reached -3.875"
-    },
+    "validation": {"date": "2027-01-02", "model": "ru-stomoniakov1921", "file": "validation.tsv", "tokens": 2006, "types": 59, "tokens_per_type": 34.0, "score": -3.228, "nulls": {"random keys": {"n": 200, "mean": -6.055, "sd": 0.204, "max": -5.435, "z": 13.9, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -4.407, "sd": 0.036, "max": -4.366, "z": 33.1, "p": 0.1429}}, "power": -3.903, "verdict": "pass", "notes": "claimed per-occurrence score -3.228; polyphony 0.0; 177 unread tokens left out; annealer on the real text from random keys reached -3.903"},
     "class": "read in part",
     "method": "key recovered based on adjacent plaintext",
     "parts": [
@@ -406,11 +368,7 @@
       "key.tsv"
     ],
     "provenance": "contributed",
-    "verification": [
-      "historical consistency",
-      "contemporary decipherment",
-      "statistical test"
-    ],
+    "verification": ["historical consistency", "contemporary decipherment", "statistical test"],
     "credits": [
       {
         "who": "vandergalien",

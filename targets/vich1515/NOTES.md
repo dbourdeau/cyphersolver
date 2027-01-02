@@ -34,7 +34,7 @@ PARES: AHN Estado 8715 N.73, id 12751418 (4 images). Images are not committed; t
 `n73_transcription.txt` (124 lines, 3,177 tokens, 197 distinct) and `n73_freq.txt`. Mostly three-letter code
 groups (`sin` 151, `sud` 97, `no` 93, `zre` 89, `xed` 68) with a smaller set of signs (`X` 171, `TH` 170, `PHI` 163,
 `RH` 151). Its clear text: docket "a 26 de octubre 1515", opening "videlicet iterum", ending "en Pedrezuela a xxvj
-de otubre de dxv". No deciphered sibling: N.74 of 1519 is Charles I's and a third system.
+de otubre de dxv". No deciphered sibling: N.74 of 1519 is Charles I's and a third system (`targets/vich1519`).
 
 **The system (Brackx).** Homophonic letter signs, 37 types including 8 letter-pair signs (`PHI` = s, `RH` = e, `TH`
 = o, `O` and `Z` = a, `RS` = u, `KH` and `BO` = i ...), mixed with three-letter code groups that stand for whole

@@ -3,6 +3,8 @@
 Status: already known in clear. The Ministry deciphered these telegrams in 1878, with gaps, and its clear texts are in the file. New here: 149 values of the
 code, tested on a held-out telegram (43 of 46; **the test was not fully blind**, see "Test"), and an explanation of a word that the clerk could not read. No person has checked the images or the readings.
 
+1 January 2027: 8 more telegrams (exp. XI/481.4/12099, tomo I; 7 read, 1 read in part), in the section "Eight more telegrams, June to August 1878". The Ministry's clerks read most of them at the time. With the earlier texts of the folder: 961 of 1004 cipher words (95.7%).
+
 30 December 2026: `9922-54` set to read by the rule of issue #4889 (words given by a clear copy of the same message count). 102 of 104 cipher words, 96 by the key alone.
 
 Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.4/9922, on Memórica México
@@ -95,6 +97,15 @@ because the open words are spread over many sentences.
 - `5066` (9922-51, 9922-54) - read: 5066 in both sendings; the clear says *salió*, whose place would be near 5566, after 5557 *rumbo*
 - `231` or `241` (9922-51 / 9922-54) - read: 231 and 241; 231 *er* fits *esfuerzo*, whose last syllable is missing
 - `1694` (9922-51, 9922-54) - read: 1694; one decipherment gives *decímetro*, the other *decir*
+- `28` or `128`, in `298 28 252` (12099-1 p. 55) - read: 28; checked: image, decode, transcription; a pencil stroke stands close before the 2; a later copyist could not exclude 128, which is *o* in the key; it belongs to *o*, which the clear copy gives
+- `252` or `352`, in `28 252 76` (12099-1 p. 55) - read: 252; checked: image, decode, transcription; the first figure altered to 2 in a later pencil; it belongs to *disenteria*
+- `261` or `267`, in `254 261 114` (12099-1 pp. 113-114) - read: 261; checked: image, decode, transcription; no hook of a 7 is seen; it belongs to *depredaciones*, which the clear copy gives
+- `4482` or `4492`, in `2916 4482 15cs` (12099-1 pp. 113-114) - read: 4482; checked: image, decode, transcription; the third figure is a heavy 8 over another figure; it belongs to *paso*
+- `70` or `170`, in `70 263` (12099-1 p. 150) - read: 70; checked: image, decode, transcription; a blot stands before the 7; it belongs to *sucesos*
+- `1cs` or `11cs`, in `4683 1cs` (12099-1 p. 173) - read: 1cs; checked: image, decode, transcription; the tail of a j runs between the figures; it belongs to *puede*, which the clear copy gives
+- `13` or `15`, in `4048 13 5614` (12099-1 p. 173) - read: 13; checked: image, decode, transcription; a stroke from the line above touches the top; the clear copy has "y"; it belongs to *y*
+- `261` or `251`, in `155 261 110` (12099-1 p. 227) - read: 261; checked: image, decode, transcription; a tail from the line above runs into the middle figure; it belongs to *Palacios*
+- `4450` or `4453`, in `4450 5669` (12099-1 p. 256) - read: 4450; checked: image, decode, transcription; the last figure has a small hook; it belongs to *para*
 
 ## Other telegrams in this code (issue #3559, Vincent Johansson with Google Gemini, MIT licence)
 
@@ -104,6 +115,62 @@ Three telegrams of exp. XI/481.4/9920 (catalogue 11484), compared with the scan 
 - **PDF p. 36**, Luis Mier y Terán, 26 May 1878: *Recibido su telégrama en cifras 5870. 27cs. 1586. 93. 257. 124. 251. 147 (or 177). 182. 252*. Correction of 26 Dec 2026 (issue #4237): the syllables of Treviño's numbering do not apply; in Mier y Terán's own numbering 93 257 124 251 177 182 252 is *extrictamente* ([ogazon1877](../ogazon1877/NOTES.md)).
 - **PDF p. 39**, J. Alonso Flores, 29 May 1878. Its decipherment of the time is on p. 38: *He redoblado la vigilancia y tomado providencias para evitar cualquiera trastorno aunque no temo pronunciamiento arriba. No hay novedad.* It gives 5172 redoblar, 6563 vigilancia, 6160 tomar, 4930 providencia, 4410 para, 2508 evitar, 1551 cualquiera, 6271 trastorno, 6038 temer. Five of these stand a few places too low for the word list here (4410 *para* before 4422 *pagar*, 4930 *providencia* before 4934 *proporcionar*, 5172 before 5200 *recurso*, 2508 before 2513 *esta*, 1551 before 1554 *coronel*), so Flores may have used another setting of the list. The values are not in key.tsv.
 
+## Eight more telegrams, June to August 1878
+
+Added on 1 January 2027 from AHSEDENA exp. XI/481.4/12099, tomo I. [Reading](reading_12099.md) · [English](translation_12099.md) · [transcription](transcription_12099.txt) · [word by word](words_12099.tsv) · [check](decode_12099.py) · [new values](key_additions_12099.tsv)
+
+**Who read them first:** the clerks of the Ministry of War, in 1878, whose clear texts are in the same file (none was seen for p. 150). These are not independent solutions. Key: the Ministry's decipherments of 1878; Brice Dudout, with AI agents (key.tsv); tox5tox5 (issues #5240, #5249, #5660 and #5671); and the word table of targets/ogazon1877 by Joshua Farrow (issues #4237 and #4252), in which 20 numbers used here had already been computed. What is new here is the match of the telegrams with the key, two copies of the cipher, the word-by-word count, and the places named below.
+
+| page | from | place, date | received | clear text of the time | numbers | cipher words | from the key | from the clear text | holes | state |
+|---|---|---|---|---|---|---|---|---|---|---|
+| [12099-1 p. 55](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_12099_1.pdf#page=55) | Gen. Gerónimo Treviño | Monterrey, June 1878 | about 24 June, 11.30 | pp. 56-57, with a gap | 124 | 79 | 42 | 32 | 5 | read |
+| [12099-1 pp. 113-114](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_12099_1.pdf#page=113) | Gen. Gerónimo Treviño | Monterrey, 4 July 1878 | 5 July, 6.20 p.m. | p. 115 | 107 | 69 | 40 | 27 | 2 | read |
+| [12099-1 p. 123](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_12099_1.pdf#page=123) | Gen. Gerónimo Treviño | Monterrey, 6 July 1878 | the same day, 9.45 p.m. | p. 122, which breaks off before the end | 56 | 31 | 23 | 6 | 2 | read |
+| [12099-1 p. 150](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_12099_1.pdf#page=150) | Gen. Gerónimo Treviño | Saltillo, 14 July 1878 | 15 July, 12.15 a.m. | none seen; both words come from the key | 8 | 2 | 2 | 0 | 0 | read |
+| [12099-1 p. 156](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_12099_1.pdf#page=156) | Gen. Gerónimo Treviño | Saltillo, 15 July 1878 | 16 July, 11.30 | an attempt at the foot; the Ministry noted that it is "not well understood" | 16 | 12 | 5 | 4 | 3 | read in part |
+| [12099-1 p. 173](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_12099_1.pdf#page=173) | Gen. Gerónimo Treviño | Saltillo, 16 July 1878 | 17 July, 5.30 p.m. | p. 174, with gaps; it breaks off before the end | 96 | 84 | 52 | 25 | 7 | read |
+| [12099-1 p. 227](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_12099_1.pdf#page=227) | Gen. Gerónimo Treviño, passed on by Carlos Díez Gutiérrez | San Luis Potosí, August 1878 | 4.20 p.m. | at the foot of the sheet | 8 | 5 | 4 | 1 | 0 | read |
+| [12099-1 p. 256](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_12099_1.pdf#page=256) | Gen. Gerónimo Treviño | Monterrey, 15 August 1878 | 17 August, 10.45 a.m. | p. 257, with a gap | 27 | 27 | 19 | 7 | 1 | read |
+
+Together: 442 numbers, 309 cipher words, 187 from the key as it stood, 102 more from a clear text of the time, 20 holes (289 of 309, 93.5%).
+
+The gap on p. 55, and what is new against the clerks' texts:
+
+- p. 55: the clerk left a gap on p. 56 after *resultado que*, and marked the numbers 9861 and 197 to 83 in red on the cipher sheet. The gap covers 9861 and 287 231 197 269 139 135, which are not read here either, and 111 141 83 (*or me ro*, perhaps *número*), a hole. After the gap the clear copy goes on: *1500 hombres las tres armas pasaron el Bravo en el desierto cuarenta leguas*. Those words count as read from the clear copy. The two unread words may be *fuerza americana* (2861 is *fuerza*, and the second group ends in *mo na*); Treviño's telegram of 24 June 1878 (below, 11891 p. 155) says that the American force has gone back over the river. Still, that is a guess, and who crossed is not read here.
+- p. 123: their copy breaks off at *Esco*. The key gives the end: *Escobedo habría sido capturado*.
+- p. 173: their copy breaks off at *sobre los*; the cipher goes on with Pedro Martínez and Amador.
+
+Words that the clerks wrote otherwise. In these places their word makes no sense, or is their own guess, and ours rests on the sentence only; all are counted as holes:
+
+- p. 55, 5554: the clerk wrote *ruina*, and the key gives *ruina* too. *Coronel* (Nuncio) is our conjecture, because p. 113 has Coronel Nuncio; *coronel* is 1554.
+- pp. 113-114: for 517 qsqs the clerk wrote *El*; for 5587 qsqs first *sabiendas*, struck out, and *revoltosos* above it. *Revoltoso* has its own number, 5504.
+- p. 123, 730 15cs 203 265 203: the clerk wrote *ha hecho*; the numbers give a word in the past and *ha c ha*, so perhaps *dejó hecha*.
+- p. 156: the clerk wrote *invadir materialmente* for 3465 3901, and an abbreviation, perhaps *8vo*, for 23. The Ministry found the telegram hard to understand. *Material* is a guess. Nine of the twelve words are read, but what General Treviño asked for stands in the three holes, so the telegram is called read in part.
+- p. 173, 703 152: the clerk wrote *atenerse lo*; *atenderlo* (*atender* is 702) is ours. At the end the numbers give *porque de otro modo y salvo la situación*, as the clerk has it; the "no" of the English is supplied.
+
+Ten verbs with an ending mark count as read from the clear copy and not from the key, because the key files have no value for the mark (3, 13, 18, 26, 37, 48, 55 and 80 cs), or another one (1cs in *puede*).
+
+On pp. 113, 55 and 173 the sheet has a stop inside four numbers (550.4, 750.4, 448.2, 44.69) that the code has whole (5504 *revoltoso*, 7504 *Texas*, 4482 *pasar*, 4469 *parte*); they are not counted as straight from the key. For p. 150 no clear text was seen; its two words come from the key.
+
+Holes (the word that the sentence asks for, and in brackets what the key gives; or the numbers):
+
+- 12099-1 p. 55: *zo* (?), `9861`, `287 231 197 269 139 135`, *numero* (or me ro), *coronel* (ruina)
+- 12099-1 pp. 113-114: `517 qsqs`, *revoltosos* (? +qsqs)
+- 12099-1 p. 123: *dejo* (? +15cs), *hecha* (ha c ha)
+- 12099-1 p. 156: `3465`, *material* (?), `23`
+- 12099-1 p. 173: *atenderlo* (? lo), `136`, `11cs`, `6141`, `36`, *Palacios* (pa lo ci os), *demas* (?)
+- 12099-1 p. 256: `2660`
+
+Checks:
+
+- The key was run over all the numbers by script (decode_12099.py --check): the counts are in the table. A word with a wrong, missing or extra number is a hole, unless a clear text of the time gives it.
+- An AI agent copied the cipher from the images; a second one copied it again without seeing the first copy, the key or the reading. Over the whole file (34 telegrams) and exp. 9309 they differed in seven places, each looked at again on the enlarged image.
+- A third agent, which had not made the reading, worked out every count of the earlier word list again from the copies and the key files, and compared a sample of its words with the images. The count here is stricter than the one it checked: a word that only the sentence supports is now a hole.
+- A further agent, which had made neither the reading nor these files, copied 13 of the 34 telegrams of the file again, counted from the key files with a script of its own, and compared the words with the clear texts. Its corrections are in the text and the counts above.
+- No person has checked the images or the texts. The printed literature and DECODE were not searched for these telegrams.
+
+Credit: Andrew Beling, with AI agents: the find, the copies, the match with the key, the reading and the translation. The key and the Ministry's clerks: see the top of this section. Images: AHSEDENA, Memórica México (linked, not copied).
+
 ## Remaining gaps
 
 These are gaps of the key. Where the clear of the time gives the word, it counts as read (see "Count").
@@ -111,6 +178,12 @@ These are gaps of the key. Where the clear of the time gives the word, it counts
 - 413 after *proporcione* (9922-61) - blocker: no-key-material; the clerk of 1878 left it out, *algunos* is a guess
 - 78 before *presten*, 17 and 193 in *auxilios*, 4705 where the clerk put *porque*, 5066 - blocker: no-key-material; each needs another telegram in this code
 - 7626 (9922-61) - blocker: no-key-material; the clerk put *Charles*, which is 7826
+- 12099-1 p. 55: 9861; 287 231 197 269 139 135; 111 141 83 (*número*?); 3 before *diarrea*; 5554 (*coronel*?) - blocker: no-key-material; the clerk left a gap for the first three and wrote *zo* and *ruina* for the others; another telegram with these numbers and a clear copy, or the code book, would settle them
+- 12099-1 pp. 113-114: 517 qsqs after *que ocupan* and 5587 qsqs - blocker: no-key-material; the clerk wrote *El*, and *revoltosos* over a struck *sabiendas*
+- 12099-1 p. 123: 730 15cs and 203 265 203 (*dejó hecha*?) - blocker: no-key-material; the clerk wrote *ha hecho*, which the numbers do not give
+- 12099-1 p. 156: 3465, 3901 (*material*?) and 23 - blocker: no-key-material; the clerk wrote *invadir materialmente 8vo* (?); the Ministry noted that the telegram "is not well understood" and asked Treviño to explain it; his answer is not in the file
+- 12099-1 p. 173: 703 152 (*atenderlo*?, the clerk has *atenerse lo*), 136, 11c, 6141 (the key has *titular*, which gives no sense), 36; *Palacios* (101 152 261 110) and 1747 (*demás*?) rest on the sentence - blocker: no-key-material; the clear copy has gaps and breaks off before the end
+- 12099-1 p. 256: 2660, the word before *escolta* - blocker: no-key-material; the clear copy leaves a blank
 
 ## Prior work
 

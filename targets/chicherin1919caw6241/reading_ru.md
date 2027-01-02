@@ -4,7 +4,7 @@
 
 ## Opening · earlier isolated fragments, no connected reading
 
-[Английское] […] [стоп] [обмен] […] [?желательна] […] [?месяц] стоп […] стоп […] стоп […] [стоп] […]
+[Английское] [… 3] [стоп] [обмен] [… 15] [?желательна] [… 12] [?месяц] стоп [… 16] стоп [… 26] стоп [… 8] [стоп] […]
 
 ## Opening · radio fragment (cells 566–675)
 
@@ -28,7 +28,7 @@
 
 ## Second continuation · partial reading
 
-[…] [?и] […] [?живших] в […] […] Стоп. Фильмы […] […] […]
+[… 6] [?и] […] [?живших] в […] […] Стоп. Фильмы […] […] […]
 
 [Стоп.] [Через] [?финскую] [границу] [продовольствие] [медикаменты] [разрешим.] [?Стоп.]
 
@@ -46,4 +46,4 @@
 
 > The number words in the English passage are fragments. No hour can be read securely. The person behind the inquiry and the route after Murman remain unidentified.
 
-> Clear routing and service text are normalized here from the overlapping copies. The cipher passages follow in transmission order. Brackets mark supplied or corrected words, [?word] a doubtful interpretation. Each […] within the cipher counts as one estimated hole of unknown word extent. [Alignment](alignment.tsv) gives cell lengths, exact wire spellings and the supplied letters. Word breaks, punctuation, capitalization, ordinary Cyrillic spelling and soft signs are editorial. Spelled stops count. The name separator x stays in the alignment.
+> Clear routing and service text are normalized here from the overlapping copies. The cipher passages follow in transmission order. Brackets mark supplied or corrected words, [?word] a doubtful interpretation. Each [… N] gives an estimated unread word count for a multi-word gap of 20 or more cells (rounded from cell length / 6.26, the mean cell length of the 203 segmented words; sizing these seven gaps moves the whole-dispatch count from 114/237 to 114/316, 36.1%, decoded, not read); each bare […] covers 1–16 cells and counts as one unread word (extent unknown where words run together). [Alignment](alignment.tsv) gives cell lengths, exact wire spellings and the supplied letters. Word breaks, punctuation, capitalization, ordinary Cyrillic spelling and soft signs are editorial. Spelled stops count. The name separator x stays in the alignment.

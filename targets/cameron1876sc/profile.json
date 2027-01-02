@@ -18,7 +18,7 @@
     "location": [
      "none"
     ],
-    "source": "No clear copy on M473 roll 94; not found in Walter Allen (1888), South Carolina in 1876 Congressional testimony on Internet Archive, or web searches. House Ex. Doc. 30 (44th Cong. 2nd Sess., 1877) not checked (borrow-only)."
+    "source": "No clear copy on M473 roll 94; not found in Walter Allen (1888), South Carolina in 1876 Congressional testimony on Internet Archive, House Ex. Doc. 30 (44th Cong. 2nd sess., 1877; pp. 31-33 viewed, the rest by text search), Holden's report of 1879 (House Misc. Doc. 31, 45th Cong. 3rd sess., part 4; Addendum D viewed, the rest by text search), or web searches."
    },
    "length": {
     "tokens": 95,
@@ -53,8 +53,8 @@
     "location": [
      "printed edition"
     ],
-    "partial": true,
-    "source": "Quoted nearly verbatim in the Bellefonte Centre Democrat (27 Feb 1879, p. 4) from the Potter Committee investigation, omitting the final three words ('See Pattersons despatches'); no clear copy on mss219560409 p. 73."
+    "partial": false,
+    "source": "Printed with cipher text and key in Prof. Edward S. Holden's report of 21 Feb 1879, House Misc. Doc. 31, 45th Cong. 3rd sess., part 4, no. 264, p. 367. Found after our reading, not used."
    },
    "length": {
     "tokens": 135,
@@ -87,10 +87,10 @@
    "cleartext_in_document": "none",
    "plaintext": {
     "location": [
-     "none"
+     "printed edition"
     ],
     "partial": false,
-    "source": "No clear copy on mss219560409 p. 75; not found verbatim in Tribune Cipher Dispatches (1879), Walter Allen (1888), or web/newspaper searches (full Potter Committee House Mis. Doc. 31, 1879 not searchable in full online)."
+    "source": "Printed with cipher text and key in Prof. Edward S. Holden's report of 21 Feb 1879, House Misc. Doc. 31, 45th Cong. 3rd sess., part 4, no. 267, p. 368. Found after our reading, not used."
    },
    "length": {
     "tokens": 51,
@@ -123,10 +123,10 @@
    "cleartext_in_document": "none",
    "plaintext": {
     "location": [
-     "none"
+     "printed edition"
     ],
-    "partial": false,
-    "source": "No clear copy on mss219560409 p. 76; not found verbatim in Tribune Cipher Dispatches (1879), Walter Allen (1888), or web/newspaper searches (full Potter Committee House Mis. Doc. 31, 1879 not searchable in full online)."
+    "partial": true,
+    "source": "Printed with cipher text and key in Prof. Edward S. Holden's report of 21 Feb 1879, House Misc. Doc. 31, 45th Cong. 3rd sess., part 4, no. 265, pp. 367-368; his reading of the last two sentences is faulty ('Any sore ? eag Ruger is tirid'). Found after our reading, not used."
    },
    "length": {
     "tokens": 72,
@@ -159,10 +159,10 @@
    "cleartext_in_document": "none",
    "plaintext": {
     "location": [
-     "none"
+     "printed edition"
     ],
     "partial": false,
-    "source": "No clear copy on mss219560409 p. 77; not found verbatim in Tribune Cipher Dispatches (1879), Walter Allen (1888), or web/newspaper searches (full Potter Committee House Mis. Doc. 31, 1879 not searchable in full online)."
+    "source": "Printed with cipher text and key in Prof. Edward S. Holden's report of 21 Feb 1879, House Misc. Doc. 31, 45th Cong. 3rd sess., part 4, no. 266, p. 368. Found after our reading, not used."
    },
    "length": {
     "tokens": 21,
@@ -177,13 +177,49 @@
     "image_quality": "good",
     "notes": "Two separate visual transcriptions from 1-bit B&W horizontal strips (second reader blind; addition_2026-12-31/work/readers.tsv). 100% agreement across all 5 words and 21 letters."
    }
+  },
+  {
+   "id": "chamberlain-1876-12-05-patterson",
+   "read": "read",
+   "shelfmark": "Library of Congress, Manuscript Division, James A. Garfield Papers, Series 17, Subseries 17K, mss219560409, p. 93",
+   "date": "5 Dec 1876",
+   "year": 1876,
+   "country": "United States",
+   "route": "Columbia, South Carolina -> Washington, D.C.",
+   "places": {
+    "from": "Columbia, South Carolina",
+    "to": "Washington, D.C."
+   },
+   "language": "English",
+   "pages": 1,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "printed edition"
+    ],
+    "partial": false,
+    "source": "Printed with cipher text and key in Prof. Edward S. Holden's report of 21 Feb 1879, House Misc. Doc. 31, 45th Cong. 3rd sess., part 4, no. 268, p. 368. Found after our reading, not used."
+   },
+   "length": {
+    "tokens": 76,
+    "distinct": 19,
+    "unit": "letters",
+    "measured": true,
+    "file": "addition_2027-01-01/transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "LOC IIIF scan mss21956_167:0106 (5078x1856 px)",
+    "image_quality": "good",
+    "notes": "Two separate transcriptions from enlarged line strips (second reader blind; addition_2027-01-01/work/readers.tsv), and a further blind check, agree on 19 words and 76 letters, the operator's '76 Paid'. Two letters struck out by the writer are not counted."
+   }
   }
  ],
  "system": {
   "types": [
    "monoalphabetic"
   ],
-  "summary": "Simple monoalphabetic substitution on the 26-letter English alphabet using a two-column key card (24 of 26 pairs attested; forward Col A -> Col B on 25 Nov and 1 Dec pp. 73, 75, 77; exact inverse Col B -> Col A on 1 Dec p. 76), with word divisions and sentence punctuation preserved.",
+  "summary": "Simple monoalphabetic substitution on the 26-letter English alphabet using a two-column key card (24 of 26 pairs attested; forward Col A -> Col B on 25 Nov and 1 Dec pp. 73, 75, 77 and 5 Dec p. 93; exact inverse Col B -> Col A on 1 Dec p. 76), with word divisions and sentence punctuation preserved.",
   "symbol_kind": "letters",
   "distinct_symbols": 24,
   "diacritics": {
@@ -205,9 +241,9 @@
  },
  "conditions": {
   "prior_solution": {
-   "exists": "no",
-   "where": "Gov. Chamberlain's office in Columbia deciphered the 25 Nov telegram in November 1876, but no clear copy is filed on M473 roll 94 and no printed clear text was found. For the 1 Dec 1876 addition (mss219560409 pp. 73, 75-77), a 27 Feb 1879 printing of p. 73 from the Potter Committee proceedings was found in the Bellefonte Centre Democrat (p. 4) only after reading (not used); no verbatim prior printing of pp. 75, 76, or 77 was found.",
-   "found": "not found",
+   "exists": "in print",
+   "where": "The five Chamberlain telegrams (mss219560409 pp. 73, 75, 76, 77, 93) are printed with cipher text, keys C and D and readings in Prof. Edward S. Holden's report of 21 Feb 1879, House Misc. Doc. 31, 45th Cong. 3rd sess., part 4, pp. 330 and 367-368, nos. 264-268; p. 76 only in part. For Cameron's telegram of 25 Nov 1876 no earlier reading was found.",
+   "found": "after reading",
    "used": false
   },
   "inputs": [
@@ -221,14 +257,16 @@
    "control.py",
    "addition_2026-12-31/decode.py",
    "addition_2026-12-31/derive_key.py",
-   "addition_2026-12-31/control.py"
+   "addition_2026-12-31/control.py",
+   "addition_2027-01-01/decode.py",
+   "addition_2027-01-01/control.py"
   ],
   "models": [
    "AI agents"
   ],
-  "sessions": 2,
+  "sessions": 3,
   "first_date": "2026-12-29",
-  "last_date": "2026-12-31"
+  "last_date": "2027-01-01"
  },
  "solution": [
   {
@@ -322,6 +360,27 @@
    ],
    "what": "Statistical validation (docs/_validate.py) on the 207 forward tokens of addition_2026-12-31/validation.tsv (23 types, en-modern order 4): reading -2.224 per letter; random keys -7.658 (z 8.7); key annealed onto shuffled ciphertext best -4.079 (mean -4.334, z 15.3); annealer on the real text -3.655. Verdict: pass.",
    "result": "worked"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "transcription",
+   "what": "Two separate transcriptions of LOC mss219560409 p. 93 (second reader blind), recorded in addition_2027-01-01/work/readers.tsv; 76 letters, equal to the operator's 76 Paid.",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "hypothesis",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Applied addition_2026-12-31/key.tsv forward and unchanged to p. 93: 19 of 19 words, 76 of 76 letters; control.py -1.6900 nats/char against -5.8666 for the best of 1,000 random alphabets (z = 9.40).",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "literature search",
+   "what": "Found all five Chamberlain telegrams deciphered in Prof. Edward S. Holden's report of 21 Feb 1879, House Misc. Doc. 31, 45th Cong. 3rd sess., part 4 (nos. 264-268); corrected the earlier statement that no prior reading of pp. 75-77 was found. Checked Holden's Addendum D and House Ex. Doc. 30 (1877) for the 25 Nov 1876 telegram: not printed in either.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -363,8 +422,8 @@
    "addition_2026-12-31/key.tsv"
   ],
   "method": "key recovered from ciphertext-only",
-  "method_basis": "21-letter monoalphabetic substitution recovered directly from the 95 enciphered letters on NARA M473 roll 94 frame 0753 (25 Nov 1876) without external key or plaintext, then applied to four 1 Dec 1876 Chamberlain telegrams (LOC Garfield Papers mss219560409 pp. 73, 75, 77 forward; p. 76 exact inverse Col B -> Col A), expanding the table to 24 of 26 attested pairs (i->v, w->q, m->j newly attested) and confirming all 24 pairs blind via joint bijection search in addition_2026-12-31/derive_key.py.",
-  "key_evidence": "All 24 attested pairs match across 76 cipher words (374 ink letters) with zero table conflicts across both forward and inverse directions; 25 Nov control.py scores -1.8828 nats/char (z = 9.55, 0/1000 random beats), 1 Dec joint addition_2026-12-31/control.py scores -1.9200 nats/char (z = 14.50, 0/1000 random beats), and docs/_validate.py passes on both the 95 tokens of 25 Nov (z = 7.3 random, z = 4.3 shuffled) and the 207 forward tokens of 1 Dec (z = 8.7 random, z = 15.3 shuffled).",
+  "method_basis": "21-letter monoalphabetic substitution recovered directly from the 95 enciphered letters on NARA M473 roll 94 frame 0753 (25 Nov 1876) without external key or plaintext, then applied to four 1 Dec 1876 Chamberlain telegrams (LOC Garfield Papers mss219560409 pp. 73, 75, 77 forward; p. 76 exact inverse Col B -> Col A), expanding the table to 24 of 26 attested pairs (i->v, w->q, m->j newly attested) and confirming all 24 pairs blind via joint bijection search in addition_2026-12-31/derive_key.py. The 5 Dec 1876 telegram (p. 93) was read with the resulting key, forward and unchanged. For the 25 Nov telegram no earlier reading was found; the five Chamberlain telegrams of 1 and 5 Dec had been deciphered and printed by Prof. Edward S. Holden in 1879, which was found after the reading and not used.",
+  "key_evidence": "All 24 attested pairs match across 95 cipher words (450 ink letters) with zero table conflicts across both forward and inverse directions; 25 Nov control.py scores -1.8828 nats/char (z = 9.55, 0/1000 random beats), 1 Dec joint addition_2026-12-31/control.py scores -1.9200 nats/char (z = 14.50, 0/1000 random beats), and docs/_validate.py passes on both the 95 tokens of 25 Nov (z = 7.3 random, z = 4.3 shuffled) and the 207 forward tokens of 1 Dec (z = 8.7 random, z = 15.3 shuffled). The 5 Dec telegram was read with the key unchanged (addition_2027-01-01/control.py: -1.6900 nats/char, z = 9.40, 0/1000).",
   "contribution": [
    "transcription",
    "key recovered",
@@ -376,10 +435,10 @@
    "statistical test",
    "key confirms"
   ],
-  "fraction_read": 0.947,
+  "fraction_read": 0.958,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "transcription.txt, work/readers.tsv, addition_2026-12-31/transcription.txt, addition_2026-12-31/work/readers.tsv, and docs/_replay.py: 72 of 76 cipher words (0.947; 19/20 on 25 Nov + 53/56 on 1 Dec) and 371 of 374 ink cipher letters (0.992; 95/95 on 25 Nov with 1 omitted letter in YSA, plus 276/279 on 1 Dec) decoded mechanically with zero smoothing after settling blind-listed image alternatives (W03 {O,C}->C and W15 {E,F}->F on 25 Nov; p. 76 lgsvfre pos 6 {r,v}->r on 1 Dec), counting all 4 in-ink clerk slips as holes (W14 YSA. on 25 Nov; p. 73 ocvu -> fotr -> [four]; p. 76 yrddn -> hurrd -> [hurry] and qclk -> weag -> [weak]); 69 of 76 words (0.908) and 368 of 374 ink letters (0.984) from blind first-choice shapes alone. Every individual text meets the read bar (1 Dec p. 76 via the short-text floor: 2 holes in 15 words).",
+  "fraction_read_source": "transcription.txt, addition_2026-12-31/ and addition_2027-01-01/ (transcription.txt, work/readers.tsv) and docs/_replay.py: 91 of 95 cipher words (0.958; 19/20 on 25 Nov, 53/56 on 1 Dec, 19/19 on 5 Dec) and 447 of 450 ink cipher letters (0.993) decoded mechanically with zero smoothing, counting all 4 in-ink clerk slips as holes (YSA. on 25 Nov; ocvu, yrddn, qclk on 1 Dec); 88 of 95 words (0.926) and 444 of 450 letters (0.987) from blind first-choice shapes alone. Every text meets the read bar.",
   "gaps": [
    {
     "item": "Single-letter clerk omission in W14 (YSA. -> WEL. -> [well])",
@@ -394,7 +453,7 @@
    {
     "item": "Two unattested alphabet pairs (Col B {j, q} <-> Col A {x, z})",
     "blocker": "too-short",
-    "detail": "Neither pair occurs across the 25 Nov and 1 Dec 1876 telegrams (24 of 26 pairs now attested); another message in the same key is needed to settle them."
+    "detail": "Neither pair occurs in the 25 Nov, 1 Dec and 5 Dec 1876 telegrams (24 of 26 pairs attested); another message in the same key is needed to settle them."
    },
    {
     "item": "Clerk scribal slip on p. 73 (ocvu -> fotr -> [four])",
@@ -417,11 +476,11 @@
    {
     "who": "contemporary",
     "role": "prior solution",
-    "date": "1879-02-27",
+    "date": "1879-02-21",
     "published": true,
-    "covers": "chamberlain-1876-12-01-cameron (p. 73)",
-    "source": "Bellefonte Centre Democrat, 27 February 1879, p. 4 (Potter Committee proceedings)",
-    "note": "Printed a clear reading of p. 73 ('situation alarming Hayes vote will be lost unless help comes within twenty-four hours have Mackey sustained nothing else will save...') and summarized companion dispatches as 'calling for help and urging hurry'."
+    "covers": "the five Chamberlain telegrams of 1 and 5 Dec 1876",
+    "source": "House Misc. Doc. 31, 45th Cong. 3rd sess., part 4, pp. 330, 367-368, nos. 264-268 (Google Books eq6KsqQxR20C)",
+    "note": "Prof. Edward S. Holden, U.S. Navy, deciphered all five for the Potter Committee and printed cipher, keys C and D and readings (no. 265 only in part). Quoted in the Bellefonte Centre Democrat, 27 Feb 1879, p. 4."
    },
    {
     "who": "ajbeling",
@@ -429,6 +488,13 @@
     "date": "2026-12-31",
     "covers": "chamberlain-1876-12-01-cameron and chamberlain-1876-12-01-patterson-1/2/3 (LOC Garfield Papers mss219560409 pp. 73, 75-77)",
     "note": "Andrew Beling, with AI agents: located mss219560409 pp. 73-77 in the Garfield Papers, double-transcribed all four telegrams (second blind), linked them to targets/cameron1876sc, extended the key from 21 to 24 pairs (i->v, w->q, m->j), identified the inverse-column encipherment on p. 76, and verified all readings with controls (addition_2026-12-31/)."
+   },
+   {
+    "who": "ajbeling",
+    "role": "transcription",
+    "date": "2027-01-01",
+    "covers": "chamberlain-1876-12-05-patterson (p. 93)",
+    "note": "Andrew Beling, with AI agents: transcribed p. 93 twice (second blind), read it with the existing key, and found the 1879 print of all five telegrams."
    }
   ],
   "texts": [
@@ -504,6 +570,19 @@
     "cipher_words": 5,
     "holes": 0,
     "summary": "Gov. Chamberlain sends a brief five-word acknowledgment to Senator Patterson: 'Thanks. Hurry up. All right.'"
+   },
+   {
+    "doc": "chamberlain-1876-12-05-patterson", "reading_review": {"grade": "A", "by": "PR review of #6075 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2027-01-02", "note": "Read whole: five plain English sentences, 19 of 19 cipher words from the key with nothing supplied. All 76 letters compared with the Library of Congress scan (p. 93); the operator's count is also 76."},
+    "label": "chamberlain-1876-12-05-patterson: Gov. D. H. Chamberlain to Sen. J. J. Patterson, 5 Dec 1876 (p. 93)",
+    "transcription": "addition_2027-01-01/transcription.txt",
+    "decryption": "addition_2027-01-01/decryption.txt",
+    "reading": "addition_2027-01-01/reading.md",
+    "language": "en",
+    "state": "read",
+    "read_share": 1.0,
+    "cipher_words": 19,
+    "holes": 0,
+    "summary": "Gov. Chamberlain complains to Senator Patterson that Gen. Ruger is 'playing the fool', refers him to a despatch to 'Don', and asks for orders to be sent that night."
    }
   ]
  }

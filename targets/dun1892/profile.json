@@ -1,0 +1,179 @@
+{
+ "schema_version": 1,
+ "target": "dun1892",
+ "title": "Edwin Dun, Tokyo, to Augustine Heard, Seoul, telegram of 11 May 1892, in the State Department cipher of 1876",
+ "documents": [
+  {
+   "id": "1892-05-11",
+   "read": "read",
+   "shelfmark": "NARA RG 84, Records of Foreign Service Posts, Korea; open-port telegram archive (jeonbo.omeka.net), item 250 (no. 186/9)",
+   "date": "11 May 1892",
+   "year": 1892,
+   "country": "Japan",
+   "route": "Tokyo -> Seoul",
+   "places": {
+    "from": "Tokyo",
+    "to": "Seoul"
+   },
+   "language": "English",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment on the archive page was seen."
+   },
+   "length": {
+    "tokens": 3,
+    "distinct": 3,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription_1892-05-11.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://jeonbo.omeka.net/items/show/250",
+    "image_quality": "good",
+    "notes": "Compared with the page image at the review: agrees; the stamp has May 11, 92. The archive's English description gives June (contributor)."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "code"
+  ],
+  "summary": "Code words of the State Department cipher of 1876 (the Red Cipher, J. H. Haswell), each for a phrase. Here the words are sent, in roosevelt1903 and kobe1918 the numbers.",
+  "symbol_kind": "letters",
+  "distinct_symbols": 3,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "word_division": "kept"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "unknown",
+   "where": "No earlier reading was found in this repository or on the archive page; other places were not searched at the review.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "published key",
+   "cleartext context"
+  ],
+  "attack": "published key",
+  "human_role": "Mikael Hammarlind sent the result, made with AI assistance. AI agents checked it against images and wrote it up. No person is known to have checked it for this project.",
+  "tools": [
+   "decode.py (this folder)",
+   "docs/_replay.py"
+  ],
+  "models": [
+   "AI assistants of the contributor, as named in the issues",
+   "AI agent (review for the maintainers)"
+  ],
+  "first_date": "2027-01-02",
+  "last_date": "2027-01-02"
+ },
+ "solution": [
+  {
+   "date": "2027-01-02",
+   "kind": "key from source",
+   "what": "Contributor: the three code words found in the State Department cipher of 1876 (NARA T1171).",
+   "result": "worked",
+   "technique": [
+    "key matching"
+   ]
+  },
+  {
+   "date": "2027-01-02",
+   "kind": "verification",
+   "what": "Review: image of the telegram and the three pages of the code book opened (T1171 roll 1, images 0374, 0465, 0297); all three values are right.",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-02",
+   "kind": "reading",
+   "what": "Reading written; decode.py --check and docs/_replay.py: 3 of 3 code words.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read",
+  "key": "recovered",
+  "method": "read after matching with key from external sources",
+  "method_basis": "The code book of the sender's own service was matched to the telegram. The same book is the key of roosevelt1903 and kobe1918.",
+  "key_evidence": "NARA T1171 roll 1 (id 417267710): Mandrake 37768, Races 46759, Fructures 30082, all seen on the page images.",
+  "key_file": [
+   "key.tsv"
+  ],
+  "contribution": [
+   "transcription"
+  ],
+  "fraction_read": 1.0,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "3 of 3 code words (decode.py --check).",
+  "verification": [
+   "key confirms"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "hammarlind",
+    "role": "new cipher with solution",
+    "date": "2027-01-02",
+    "note": "Found, transcribed and deciphered (AI-assisted research and verification).",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/6094"
+   },
+   {
+    "who": "haswell",
+    "role": "key or decipherment used",
+    "note": "Cipher of the Department of State, 1876.",
+    "source": "https://catalog.archives.gov/id/417267710"
+   },
+   {
+    "who": "jeonbo",
+    "role": "pointer",
+    "note": "Scan of the telegram.",
+    "source": "https://jeonbo.omeka.net/items/show/250"
+   }
+  ],
+  "gaps": [],
+  "texts": [
+   {
+    "doc": "1892-05-11",
+    "label": "Dun to Heard, 11 May 1892",
+    "transcription": "transcription_1892-05-11.txt",
+    "decryption": "decryption_1892-05-11.txt",
+    "reading": "reading_1892-05-11.md",
+    "language": "en",
+    "state": "read",
+    "cipher_words": 3,
+    "holes": 0,
+    "read_share": 1.0,
+    "cipher_markup": "⟦⟧",
+    "summary": "A letter of 2 April is about the fisheries of Quelpart. Only Greathouse is to be told.",
+    "note": "3 of 3 code words, among six clear ones.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #6094 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2027-01-02",
+     "note": "Two plain sentences, all words printed in the book."
+    }
+   }
+  ]
+ }
+}

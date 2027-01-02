@@ -1,0 +1,5 @@
+# 27 February 1918, no. 41, Gov. Domingo Arrieta, Durango, to Venustiano Carranza
+
+⟦ ⟧ cipher, { } word with a letter supplied or corrected (a hole in the count), [..] not read. Spelling as sent.
+
+Tiene conocimiento este Gobierno que procedente Estado ⟦Chihuahua⟧ {han} llegado nuevas ⟦partidas villistas⟧ que se han ⟦unido⟧ a las que con ⟦anterioridad⟧ se habian ⟦internado⟧ {esta} entidad. Por telegramas remitidos por autoridades de ⟦Guatimape San Juan Rio Muleros⟧ y ⟦Suchil⟧ estoy informado que ⟦doscientos villistas⟧ se ⟦acercan⟧ a esta capital por via ⟦Tepehuanes⟧ que 250 se ⟦acercan por via⟧ Cañitas y 500 al ⟦mando de⟧ diversos ⟦cabecillas amagan San⟧ Juan ⟦del Rio⟧ que esta casi ⟦desguarnecido⟧ no seria ⟦remoto⟧ que esos quinientos ⟦se unieran con⟧ los cuatrocientos cincuenta que se ⟦dirigen esta plaza⟧ esta ciudad esta ⟦desguarnecida⟧ tambien y casi en las ⟦goteras⟧ poblacion ⟦merodean⟧ diversas ⟦gavillas⟧ lo que me honro en comunicar a usted suplicandole se sirva ordenar ⟦eficaz y pronta persecucion⟧ esas ⟦partidas⟧ que ya son ⟦numerosas⟧.

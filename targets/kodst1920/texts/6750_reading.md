@@ -2,7 +2,7 @@
 
 ## Reading
 
-[Depesza] [z] […u] z [25-go] 1 [donosi] że Rada […a] [zawiadomiła] […je] [...] rumuńskiego, [że] [...] międzysojusznicza komisja do spraw [rumun…] […ła] […ę], [iż] w przyszłośći [Besarabji] […a] [...] Rumunji, […a] najwyższa jednak [...] […u] do […ygnięcia] […i] tej […i]
+[Depesza] [z] […u] z [25-go] 1 [donosi] że Rada […a] [zawiadomiła] […je] [...] rumuńskiego, że [...] międzysojusznicza komisja do spraw [rumun…] […ła] […ę], [iż] w przyszłośći [Besarabji] […a] [...] Rumunji, […a] najwyższa jednak [...] […u] do […ygnięcia] […i] tej […i]
 
 ## Source of this reading
 

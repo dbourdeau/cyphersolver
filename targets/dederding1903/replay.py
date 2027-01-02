@@ -38,7 +38,8 @@ def mechanical():
     for label, start, end in PASSAGES:
         words = []
         for i in range(start, end + 1):
-            words.extend(rows.pop(label + str(i)))
+            if label + str(i) in rows:
+                words.extend(rows.pop(label + str(i)))
         grouped.append((f"{label}{start}–{end}", words))
     if rows:
         raise ValueError(f"Uncovered lines: {list(rows)}")

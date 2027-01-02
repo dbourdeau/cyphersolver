@@ -35,7 +35,7 @@ Full reading in `reading.md`, decode in `decryption.txt` (`decode.py` from `key.
 The countries made their proposals; nine articles were resolved. Following the Ministry's instructions the delegates
 proposed three (opium dens banned in the settlements; sale of morphine-laced opium pills banned there; joint penal
 statutes against smuggling morphine and syringes); all were accepted. The conference ends tomorrow. The American
-president Brent gave his full help and is now on his way to Peking: please receive him with appreciation. Fuller report to follow.
+chairman of the commission, Bishop Brent, gave his full help and is now on his way to Peking: please receive him with appreciation. Fuller report to follow.
 
 ## Steps (9 Dec 2026)
 

@@ -67,8 +67,8 @@ def reading() -> dict[str, str]:
     return {label: " ".join(sp.split()) for (label, _), sp in zip(runs, spans)}
 
 
-# Telegrams added on 1 January 2027: transcription_<id>.txt (clear words in [ ]) against reading_<id>.md.
-ADDED = {"76-2-p191": ["key.tsv"], "77-1-p073": ["key.tsv"]}
+# Telegrams added in January 2027: transcription_<id>.txt (clear words in [ ]) against reading_<id>.md.
+ADDED = {"76-2-p191": ["key.tsv"], "77-1-p073": ["key.tsv"], "71-p014": ["key.tsv"]}
 
 
 def _added():

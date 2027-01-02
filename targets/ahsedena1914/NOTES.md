@@ -1,12 +1,13 @@
-# ahsedena1914: Mexican Army telegrams in four shifted alphabets, six telegrams, 1915-1920
+# ahsedena1914: Mexican Army telegrams in four shifted alphabets, fourteen telegrams, 1914-1920
 
 Status: read in part; every gap is blocked from outside.
 
 Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
+All fourteen telegrams: **555 of 612 cipher words (90.7%)**. Six were here before (119 of 127); eight were added on 2 January 2027 (436 of 485), each read by itself.
 
 Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, series XI/481.5.
 A shared folder for telegrams that use the same kind of table, each with a key file of its own.
-A key that reads several telegrams gets a folder of its own. The keys of the five telegrams added on 25 December 2026 read no other telegram found so far.
+A key that reads several telegrams gets a folder of its own. The keys of the five telegrams added on 25 December 2026 read no other telegram found so far. Of the eight added on 2 January 2027, D Q U H, V M Q F and E L Q P are known from other telegrams that are not in this repository as texts; if those are taken in, the key gets its own folder.
 Diéguez to Estrada, 22 June 1916 (73-p047), was here until 27 December 2026. Its key reads a second telegram, so both are now in [dieguez1916](../dieguez1916/NOTES.md).
 In the table, – is a row that no number of the telegram uses. File names begin with the volume and the PDF page. Scans are linked, not copied.
 
@@ -18,17 +19,36 @@ In the table, – is a row that no number of the telegram uses. File names begin
 | XI/481.5/78, PDF p. 206 | 13 August 1919 | Diéguez, Ciudad Jiménez, to González, Ciudad Juárez | M K F I | 142 | 23 | 22 | [reading](texts/78-p206_reading.md), [English](texts/78-p206_translation.md), [key](keys/78-p206.tsv) |
 | XI/481.5/320, part 1, PDF p. 132 | 30 November 1919 | Vargas, Veracruz, to the President, Mexico City | N N F J | 167 | 33 | 32 | [reading](texts/320_1-p132_reading.md), [English](texts/320_1-p132_translation.md), [key](keys/320_1-p132.tsv) |
 | XI/481.5/193 bis (file 193_2), PDF p. 6 | 7 February 1920 | Viniegra, Mexico City, to Esquivel, Tepic | K J Q L | 108 | 19 | 17 | [reading](texts/193_2-p006_reading.md), [English](texts/193_2-p006_translation.md), [key](keys/193_2-p006.tsv) |
+| XI/481.5/120, PDF p. 8 | 6 March 1916 | Gen. I. L. Pesqueira, War Department, to Col. José Siurob, Guanajuato | A Y A – | 116 | 26 | 23 | [reading](texts/120-p008_reading.md), [English](texts/120-p008_translation.md), [scan](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_5_120.pdf#page=8), [key](keys/120-p008.tsv) |
+| XI/481.5/128, part 2, PDF p. 188 | 29 December 1914 | Alfredo Robles Domínguez, Acapulco, to Venustiano Carranza | A A K A | 148 | 24 | 24 | [reading](texts/128_2-p188_reading.md), [English](texts/128_2-p188_translation.md), [scan](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_5_128_2.pdf#page=188), [key](keys/128_2-p188.tsv) |
+| XI/481.5/111, PDF p. 162 | 16 August 1917, no. 361 | Gen. P. Quiroga, Torreón, to Gen. Joaquín Amaro | L R N D | 119 | 20 | 19 | [reading](texts/111-p162_reading.md), [English](texts/111-p162_translation.md), [scan](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_5_111.pdf#page=162), [key](keys/111-p162.tsv) |
+| XI/481.5/34, part 1, PDF p. 267 | 8 December 1917, no. 34 | Gustavo Espinosa Mireles, Saltillo, to Venustiano Carranza | H N T Z | 330 | 60 | 58 | [reading](texts/34_1-p267_reading.md), [English](texts/34_1-p267_translation.md), [scan](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_5_34_1.pdf#page=267), [key](keys/34_1-p267.tsv) |
+| XI/481.5/132, PDF p. 48 | 26 March 1918, no. 77 | Manuel Aguirre Berlanga, Secretary of the Interior, Chapala, to Venustiano Carranza | C N I H | 261 | 40 | 32 | [reading](texts/132-p048_reading.md), [English](texts/132-p048_translation.md), [scan](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_5_132.pdf#page=48), [key](keys/132-p048.tsv) |
+| XI/481.5/156, part 1, PDF p. 245 | 14 September 1920, no. 185 | Maj. Alfonso Reyes, Sayula, to Gen. E. Estrada | D Q U H | 102 | 18 | 14 | [reading](texts/156_1-p245_reading.md), [English](texts/156_1-p245_translation.md), [scan](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_5_156_1.pdf#page=245), [key](keys/156_1-p245.tsv) |
+| XI/481.5/71, PDF pp. 21-23, 26-27 | 14 September [1918] | Gen. Pedro Favela, Agua Caliente, by way of Parral, to Gen. Eugenio Martínez, Chihuahua | V M Q F | 1130 | 243 | 224 | [reading](texts/71-p021_reading.md), [English](texts/71-p021_translation.md), [scan](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_5_71.pdf#page=21), [key](keys/71-p021.tsv) |
+| XI/481.5/164, PDF pp. 17-19 | 28 February 1918, no. 18 | Gov. Agustín Millán, Toluca, to Venustiano Carranza | E L Q P | 294 | 54 | 42 | [reading](texts/164-p017_reading.md), [English](texts/164-p017_translation.md), [scan](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_5_164.pdf#page=17), [key](keys/164-p017.tsv) |
 
-# All six telegrams: gaps and escalation
+# All telegrams: gaps and escalation
 
 ## Remaining gaps
-All six telegrams of the folder. In 155-p090 every word is sure.
+All telegrams of the folder. In 155-p090 and 128_2-p188 every word is sure.
 - 316_1-p081, {villistas} and {urge} - blocker: no-key-material; one number gives s for l, and the groups for *rg* stand twice; a slip of the time cannot be settled from the key
 - 316_1-p081, the cut word *gobi*, the end and the signature - blocker: needs-physical-access; the sheet ends there and the next page of the volume is another document
 - cantidad (118-p065), quien (78-p206), Tlacotalpan (320_1-p132), Mausser and mil (193_2-p006) - blocker: no-key-material; one letter each; the figures on the sheets are clear and do not give the word
-- rows not determined: the fourth of 118-p065 and 155-p090 - blocker: no-key-material; the texts have no number of that row, so the readings do not depend on them
+- Bernardino, San, armas (120-p008) - blocker: no-key-material; the numbers as copied do not give the word
+- encuentrase (111-p162) - blocker: no-key-material; the numbers as copied do not give the word
+- Ramos, conocimiento (34_1-p267) - blocker: no-key-material; the numbers as copied do not give the word
+- Gobernadores, Chihuahua, Congreso, pidiendoles, Mariscal, militar, Lic, girar (132-p048) - blocker: no-key-material; the numbers as copied do not give the word
+- Gertrudis, Viejo, hombres, cerro (156_1-p245) - blocker: no-key-material; the numbers as copied do not give the word
+- ayer, bandolero, Villa, del, tres, mencionado, alturas, lo, si, guiarlos, primeras, mañana, que, yo, el, bastante, trajeron, segui, atacando (71-p021) - blocker: no-key-material; the numbers as copied do not give the word
+- despojaron, vendedores, sus, saqueo, desenfrenado, originando, esto, comercio, cerraran, habitantes, jefatura, de (164-p017) - blocker: no-key-material; the numbers as copied do not give the word
+- rows not determined: the fourth of 118-p065, 155-p090 and 120-p008 - blocker: no-key-material; the texts have no number of that row, so the readings do not depend on them
 
 ## Escalation
+The lines are about the six older telegrams, unless they say otherwise.
+- [x] siblings, the eight of 2 January 2027 - the keys were compared by program with every key file under targets/: none is the same. E L Q P is the key noted in research/hunt_2026-12-23/mexico4/held.json for a telegram of Millán of 24 February 1917. By the contributor’s statement D Q U H is no. 464 of Bernardo Montalvo’s index (Zenodo), and V M Q F and E L Q P are in it too; this was not checked
+- [x] clear-pages, the eight of 2 January 2027 - seven have a clear text of the time in the file (see below); none is known for 120-p008, where only pp. 7 and 8 were looked at
+- [ ] print, the eight of 2 January 2027 - not searched
 - [x] siblings - the key of 316_1-p081 also fits the telegram of Col. A. Barranco, Tuxpan, to Gen. A. Millán, 21 January 1916 (XI/481.5/317, vol. 1, PDF pp. 129-130), which has pencil letters with its numbers: 193 of 195 letters agree (Brice Dudout, 29 Dec 2026, [contributor_dudout_2912](contributor_dudout_2912/NOTES.md)). It is not entered here as a text. The five added on 25 Dec 2026: each key was tried on the 311 telegrams in four shifted alphabets of the Zenodo record 10.5281/zenodo.25595075, and none reads another; 155-p090 shares its first letter, Y, with a telegram of 4 January 1915 (XI/481.5/97, vol. 1, PDF p. 32), whose second row does not fit E. Left out because their keys read other telegrams: 77_1, PDF pp. 132 and 234 (key of murguia1917), and 156_2, PDF p. 20 (same key as PDF p. 23). On 26 Dec 2026, after 156_2 p. 20 had been read, a typed clear copy of it was found among the papers of the War Ministry (XI/481.5/321, vol. 1, PDF p. 216): of the 27 cipher words compared, 25 are the same and in two the copy has another form (*solicito*, *solo* for *solicita*, *solamente*). It tests that key, not the keys of this folder
 - [x] clear-pages - 316_1-p081: the letters under the lines were copied and compared, the next page is another document; the five added: according to the Zenodo record, no clear copy on the neighbouring pages (118, 78), in the whole volume (155), or found in the volume (193, 320). On 26 Dec 2026 the texts of 118-p065, 155-p090, 78-p206 and 193_2-p006 were also searched for by program in the OCR text of other volumes of the series; no clear copy was found
 - [x] known-keys - same table as carranza1915 and aguilar1915, other starting letters
@@ -243,3 +263,91 @@ Bernardo Montalvo (0xmontalvo), issue #3298: found the telegrams, transcriptions
 ## The reply on p. 144 (issue #5922, 1 January 2027)
 
 The telegram of 25 January on p. 144 (317 vol. 1) answers the one on p. 143: *Enterado posiciones que ocupa enemigo*. Pointed out by tox5tox5. The state of the reading does not change.
+
+# The eight telegrams added on 2 January 2027 (issue #6128)
+
+Eight telegrams, each in a table of its own, 436 of 485 cipher words sure. The contributor found the starting letters from the numbers alone, by a climb on Spanish letter sequences, and then used the clear copies as a check. We did not repeat the search. We built each table from its four letters, applied it to the numbers and counted every word again.
+
+**120-p008.** 6 March 1916, Gen. I. L. Pesqueira, War Department, to Col. José Siurob, Guanajuato; XI/481.5/120, PDF p. 8. A pardoned bandit, Bernardino Rico, “El Zurdo”, has risen again and stores arms in caverns of a hacienda near Salvatierra. No clear text is known: the contributor looked at pp. 7 and 8, not at the whole volume. PDF p. 7, the end of a letter in clear, speaks of the same caverns. All numbers were compared with the scan by eye by an AI agent in the review: no difference seen. Open: Bernardino, San, armas. Starting letters A Y A –; the four rows are used by 75, 34, 7 and 0 numbers.
+
+**128_2-p188.** 29 December 1914, Alfredo Robles Domínguez, Acapulco, to Venustiano Carranza; XI/481.5/128, part 2, PDF p. 188. Jesús Carranza has named him chief of the Division of the South; Acapulco is left with forty men and no ammunition. A typed clear copy stands on PDF p. 187. No open word. Starting letters A A K A; the four rows are used by 60, 30, 31 and 27 numbers.
+
+**111-p162.** 16 August 1917, no. 361, Gen. P. Quiroga, Torreón, to Gen. Joaquín Amaro; XI/481.5/111, PDF p. 162. Villa is at La Cadena and means to advance on Mapimí; Amaro should warn his garrisons. A typed clear copy stands on PDF p. 163, and the first numbers have letters over them. Open: encuentrase. Starting letters L R N D; the four rows are used by 33, 47, 34 and 5 numbers.
+
+**34_1-p267.** 8 December 1917, no. 34, Gustavo Espinosa Mireles, Saltillo, to Venustiano Carranza; XI/481.5/34, part 1, PDF p. 267. Luis Gutiérrez got off the train at Carneros, and armed men rode out at night; he asks for a chief of known standing, if possible Matías Ramos. A typed clear copy stands on PDF p. 266. The sheet has “que=fe” in clear; the clear copy has “QUEFE (quien)”. Open: Ramos, conocimiento. Starting letters H N T Z; the four rows are used by 160, 133, 28 and 9 numbers.
+
+**132-p048.** 26 March 1918, no. 77, Manuel Aguirre Berlanga, Secretary of the Interior, Chapala, to Venustiano Carranza; XI/481.5/132, PDF p. 48. Guerrero’s Congress asks the governors to press for the release of Mariscal; he wants a circular saying that Mariscal committed a military offence. A typed clear copy stands on PDF p. 47. Two clear words differ from the clear copy: *transcribenos* and *comision*, where the copy has *transcribieron* and *comunicación*. Open: Gobernadores, Chihuahua, Congreso, pidiendoles, Mariscal, militar, Lic, girar. Starting letters C N I H; the four rows are used by 70, 102, 55 and 34 numbers.
+
+**156_1-p245.** 14 September 1920, no. 185, Maj. Alfonso Reyes, Sayula, to Gen. E. Estrada; XI/481.5/156, part 1, PDF p. 245. Zamora passed with seven men three days ago and is on a hill with caves near Rancho Viejo. A typed clear copy stands on PDF p. 244. The numbers give *Zamora*, where the clear copy has *pasó ahora*. A telegram of the same day on p. 246 speaks of the gang “lately led by Pedro Zamora” (the contributor’s note). Open: Gertrudis, Viejo, hombres, cerro. Starting letters D Q U H; the four rows are used by 46, 45, 11 and 0 numbers.
+
+**71-p021.** 14 September [1918], Gen. Pedro Favela, Agua Caliente, by way of Parral, to Gen. Eugenio Martínez, Chihuahua; XI/481.5/71, PDF pp. 21-23, 26-27. Favela has Villa shut in the canyon of Pichague with five hundred men and asks for six hundred infantry to fall on the enemy’s rear on the seventeenth. A typed clear copy stands on PDF p. 20, and letters are written over the numbers. The copy leaves out *ayer*. PDF p. 21 was opened in the review and compared in part. Open: ayer, bandolero, Villa, del, tres, mencionado, alturas, lo, si, guiarlos, primeras, mañana, que, yo, el, bastante, trajeron, segui, atacando. Starting letters V M Q F; the four rows are used by 520, 332, 131 and 147 numbers.
+
+**164-p017.** 28 February 1918, no. 18, Gov. Agustín Millán, Toluca, to Venustiano Carranza; XI/481.5/164, PDF pp. 17-19. Soldiers of the garrison robbed the market sellers of Toluca, and a rumour of looting shut the shops; he asks again for funds. A typed clear copy stands on PDF p. 16. The sheet begins with the words “Clave disco”. The words *de hacienda* were sent twice; a ring in pencil goes round the second *hacienda*. They are counted once. PDF p. 18 was opened in the review and compared in part. Open: despojaron, vendedores, sus, saqueo, desenfrenado, originando, esto, comercio, cerraran, habitantes, jefatura, de. Starting letters E L Q P; the four rows are used by 71, 96, 78 and 49 numbers.
+
+## Limits
+- The numbers, the readings and the English are tox5tox5’s, made with an AI model ([issue #6128](https://github.com/dbourdeau/cyphersolver/issues/6128)). Here the key was applied again by program and every word was counted again (`verification/words_6128.tsv`). A word is *sure* only when every sign gives its letter with the key; a clear text of the time does not fill a hole here. No person has checked these texts.
+- Compared with the scan by an AI agent: 120-p008 whole; 71-p021 and 164-p017 in part. The other five sheets and the clear copies were not opened here.
+- 71-p021: the sheet gives the day and the month; the year 1918 is an inference, supported by Escobar’s telegrams of the same days ([martinez1918b](../martinez1918b/NOTES.md)).
+- The contributor’s counts differ in three: 156_1-p245 has 14 of 18 words (theirs 13), 71-p021 has 224 of 243 (theirs 227 of 245; *atacando* comes out with one letter too many), 164-p017 has 42 of 54 (theirs 41; *de hacienda*, sent twice, is counted once).
+
+## Transcription doubts
+- none: the contributor marked no sign as doubtful. 120-p008, 71-p021, 164-p017: the sheet was compared in the review, as far as the notes above say. The other sheets were not opened here, so no sign of them was checked against the image.
+
+The slips are marked as holes in the reading:
+
+| Telegram | Word | The key gives |
+|---|---|---|
+| 120-p008 | *Bernardino* | bernadino |
+| 120-p008 | *San* | stn |
+| 120-p008 | *armas* | asmas |
+| 111-p162 | *encuentrase* | enmuentrase |
+| 34_1-p267 | *Ramos* | ramas |
+| 34_1-p267 | *conocimiento* | conocimianto |
+| 132-p048 | *Gobernadores* | gybernadores |
+| 132-p048 | *Chihuahua* | chifuahua |
+| 132-p048 | *Congreso* | cnxgeso |
+| 132-p048 | *pidiendoles* | pidiendolks |
+| 132-p048 | *Mariscal* | marircal |
+| 132-p048 | *militar* | militgr |
+| 132-p048 | *Lic* | lhy |
+| 132-p048 | *girar* | dirar |
+| 156_1-p245 | *Gertrudis* | gertrujis |
+| 156_1-p245 | *Viejo* | viejr |
+| 156_1-p245 | *hombres* | hosbres |
+| 156_1-p245 | *cerro* | zerso |
+| 71-p021 | *ayer* | ayew |
+| 71-p021 | *bandolero* | bandolerl |
+| 71-p021 | *Villa* | vllla |
+| 71-p021 | *del* | def |
+| 71-p021 | *tres* | trek |
+| 71-p021 | *mencionado* | mencnorado |
+| 71-p021 | *alturas* | alkuras |
+| 71-p021 | *lo* | oo |
+| 71-p021 | *si* | sa |
+| 71-p021 | *guiarlos* | guiaroos |
+| 71-p021 | *primeras* | primvras |
+| 71-p021 | *mañana* | maoana |
+| 71-p021 | *que* | rue |
+| 71-p021 | *yo* | yf |
+| 71-p021 | *el* | eo |
+| 71-p021 | *bastante* | bastaite |
+| 71-p021 | *trajeron* | trajeroe |
+| 71-p021 | *segui* | hgui |
+| 71-p021 | *atacando* | atacandoo |
+| 164-p017 | *despojaron* | despojarod |
+| 164-p017 | *vendedores* | vemdedores |
+| 164-p017 | *sus* | sts |
+| 164-p017 | *saqueo* | sakueo |
+| 164-p017 | *desenfrenado* | detenfrenado |
+| 164-p017 | *originando* | originanqo |
+| 164-p017 | *esto* | esuo |
+| 164-p017 | *comercio* | cocercio |
+| 164-p017 | *cerraran* | azrraran |
+| 164-p017 | *habitantes* | habitadtes |
+| 164-p017 | *jefatura* | jefaturj |
+| 164-p017 | *de* | fc |
+
+## Credit
+The eight telegrams: tox5tox5, [issue #6128](https://github.com/dbourdeau/cyphersolver/issues/6128), with Claude (Anthropic): transcription, readings and translations.
+
+By the contributor’s statement the keys D Q U H, V M Q F and E L Q P stood in Bernardo Montalvo’s index before. Daniel Bourdeau’s sweep of 23 December 2026 had noted E L Q P from a telegram of 1917.

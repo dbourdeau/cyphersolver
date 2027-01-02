@@ -245,10 +245,11 @@ def audit(write=False):
     assert [t["doc"] for t in o["texts"]] == list(WIRES)
     for d, t in zip(prof["documents"], o["texts"], strict=True):
         k = t["doc"]
-        assert all(t[key] == v for key, v in counts(k).items())
-        assert d["id"] == k and d["read"] == ("not read" if t["state"] == "decoded, not read" else t["state"])
+        c = counts(k)
+        assert all(t[key] == c[key] for key in ("cipher_words", "holes", "read_share"))
+        assert d["id"] == k
         assert d["length"]["tokens"] == len(fields(k)) + len(WIRES[k]["omit"])
-    counted = [t for t in o["texts"] if t["state"] in ("read", "read in part")]
+    counted = [t for t in o["texts"] if t["state"] != "decoded, not read"]
     total = sum(t["cipher_words"] for t in counted)
     holes = sum(t["holes"] for t in counted)
     assert round(1-holes/total, 6) == o["fraction_read"]

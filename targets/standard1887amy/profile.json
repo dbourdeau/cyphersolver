@@ -1,0 +1,196 @@
+{
+ "schema_version": 1,
+ "target": "standard1887amy",
+ "title": "Personal notice signed AMY in The Standard (London), 11 November 1887",
+ "documents": [
+  {
+   "id": "1887-11-11",
+   "read": "read",
+   "shelfmark": "The Standard (London), Friday 11 November 1887, no. 19,761, p. 1, col. 2 (Newspapers.com image 409709309)",
+   "year": 1887,
+   "date": "11 November 1887",
+   "country": "United Kingdom",
+   "route": "personal notice (AMY)",
+   "language": "English",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment printed with the notice or found elsewhere."
+   },
+   "length": {
+    "tokens": 65,
+    "distinct": 20,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription_1887-11-11.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Newspapers.com scan, image 409709309 (3875 x 5313 px; sources.tsv)",
+    "image_quality": "good",
+    "notes": "Two AI copies, the second blind; they agree in every letter. Letters with more than one possible shape are listed in work/readers.tsv."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "Caesar shift: every plain letter is moved one letter forward. Word division, capitals and punctuation are kept; some words stand in clear.",
+  "symbol_kind": "letters",
+  "distinct_symbols": 20,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "word_division": "kept",
+  "doubled_letters": "written twice"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "Searched this repository's targets, catalogue and pull requests and the web for the cipher words and the deciphered phrases on 1 January 2027; no earlier reading found. The neighbouring issues of the newspaper were not searched for further notices. Not compared: J. Palmer (Tony Gaffney), The Agony Column Codes & Ciphers (2005), which prints many solved Victorian newspaper notices.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Andrew Beling set the task and evidence rules and provided Newspapers.com access. AI agents found the notices, copied them from the scans (the second copy blind), recovered the key and ran the checks. No person has compared the letters with the scan.",
+  "tools": [
+   "Newspapers.com Publisher Extra",
+   "derive_key.py (this folder)",
+   "decode.py (this folder)",
+   "control.py (this folder)",
+   "docs/_replay.py",
+   "docs/_validate.py"
+  ],
+  "models": [
+   "AI agents (search, first transcription, blind second transcription, ciphertext-only key recovery, reading and verification)"
+  ],
+  "first_date": "2026-12-29",
+  "last_date": "2027-01-01"
+ },
+ "solution": [
+  {
+   "date": "2026-12-30",
+   "kind": "literature search",
+   "what": "Full-text search of Newspapers.com for shifted English words in personal columns found the notice.",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "transcription",
+   "what": "Two AI copies from the archived scans, the second blind; no difference between them (work/readers.tsv).",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "hypothesis",
+   "what": "Search of all 25 shifts and 26 reversed alphabets on the cipher letters alone: shift_+25 at -1.8382 per letter, next revslide_23 at -6.5036 (derive_key.py).",
+   "result": "worked",
+   "technique": [
+    "exhaustive search",
+    "language-model scoring"
+   ]
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "verification",
+   "what": "15 of 15 cipher words exact; 0 unmarked differences (decode.py --check, docs/_replay.py --check). 5000 random keys: z 7.71, p 0.0002 (control.py). docs/_validate.py: too short.",
+   "result": "worked",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ]
+  }
+ ],
+ "outcome": {
+  "class": "read",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "Exhaustive search over all shifts and reversed alphabets on the cipher letters alone, scored with the en-modern letter model.",
+  "key_evidence": "15 of 15 cipher words decode exactly to connected English.",
+  "key_file": [
+   "key.tsv"
+  ],
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 1.0,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "15 of 15 cipher words exact under the key (decode.py --check, docs/_replay.py --check); 11 of 15 from the image alone.",
+  "verification": [
+   "key confirms",
+   "statistical test"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "ajbeling",
+    "role": "new cipher with solution",
+    "date": "2027-01-01",
+    "note": "Andrew Beling, with AI agents: found the notices, blind-checked copy, key from the ciphertext alone, reading and checks.",
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/6088"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "6 cipher letters that do not occur",
+    "blocker": "no-key-material",
+    "detail": "Their values follow from the one shift rule."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "1887-11-11",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #6088 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2027-01-02",
+     "note": "Read whole: a love notice in three plain sentences. 15 of 15 words come from the key."
+    },
+    "label": "The Standard, 11 November 1887 (AMY)",
+    "transcription": "transcription_1887-11-11.txt",
+    "decryption": "decryption_1887-11-11.txt",
+    "reading": "reading_1887-11-11.md",
+    "language": "en",
+    "state": "read",
+    "read_share": 1.0,
+    "cipher_words": 15,
+    "holes": 0,
+    "floor_used": false,
+    "clear_markup": "{}",
+    "summary": "AMY tells a darling that they are the world, that to see them is life, and that the present is only a miserable existence.",
+    "note": "15 of 15 cipher words exact under the key (100.0%); 11 of 15 if only words fixed by the image alone are counted."
+   }
+  ],
+  "validation": {
+   "date": "2027-01-01",
+   "model": "en-modern",
+   "file": "validation.tsv",
+   "tokens": 65,
+   "types": 20,
+   "tokens_per_type": 3.25,
+   "score": -1.838,
+   "nulls": {},
+   "verdict": "too short",
+   "notes": "claimed per-occurrence score -1.838; polyphony 0.0; 0 unread tokens left out"
+  }
+ }
+}

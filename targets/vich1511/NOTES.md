@@ -56,7 +56,7 @@ PARES search "Vich cifrada" lists the ciphered letters in the Vich family archiv
 | **8715 N.57** | **1512-06-05** | 12751402 | cipher only — **read here** (Burgos) |
 | **8715 N.60** | **1512-09-01** | 12751405 | cipher only — **read here** (Logroño) |
 | 8715 N.73 | 1515-10-26 | 12751418 | cipher only — **different key, not read**; own entry `targets/vich1515/` (Pedrezuela) |
-| 8715 N.74 | 1519-01-30 | 12751419 | Charles I, cipher + decipherment, another system |
+| 8715 N.74 | 1519-01-30 | 12751419 | Charles I, cipher + decipherment, another system (key rebuilt 2 Jan 2027: `targets/vich1519`) |
 | 8715 N.79 | "1500" | 12751424 | "Clave de cifra": a plain letter→sign table, not the key to any of these |
 
 **Caveat on prior work.** The Barón de Terrateig, *Política en Italia del Rey Católico 1507–1516.

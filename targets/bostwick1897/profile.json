@@ -1,0 +1,179 @@
+{
+ "schema_version": 1,
+ "target": "bostwick1897",
+ "title": "Bostwick, Chemulpo, to Horace N. Allen, Seoul, telegram of 13 October 1897, in the ABC Code, 4th edition",
+ "documents": [
+  {
+   "id": "1897-10-13",
+   "read": "read",
+   "shelfmark": "NARA RG 84, Records of Foreign Service Posts, Korea; open-port telegram archive (jeonbo.omeka.net), item 296 (Imperial Government Telegraphs no. 60)",
+   "date": "13 October 1897",
+   "year": 1897,
+   "country": "Korea",
+   "route": "Chemulpo -> Seoul",
+   "places": {
+    "from": "Chemulpo",
+    "to": "Seoul"
+   },
+   "language": "English",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment on the archive page was seen."
+   },
+   "length": {
+    "tokens": 4,
+    "distinct": 4,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription_1897-10-13.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://jeonbo.omeka.net/items/show/296",
+    "image_quality": "good",
+    "notes": "Compared with the page image at the review: agrees, year 97. The archive's Korean text has 1893."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "code"
+  ],
+  "summary": "Words of the A B C Universal Commercial Electric Telegraphic Code, 4th edition (1881), each for a phrase.",
+  "symbol_kind": "letters",
+  "distinct_symbols": 4,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "word_division": "kept"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "unknown",
+   "where": "No earlier reading was found in this repository or on the archive page; other places were not searched at the review.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "published key",
+   "cleartext context"
+  ],
+  "attack": "published key",
+  "human_role": "Mikael Hammarlind sent the result, made with AI assistance. AI agents checked it against images and wrote it up. No person is known to have checked it for this project.",
+  "tools": [
+   "decode.py (this folder)",
+   "docs/_replay.py"
+  ],
+  "models": [
+   "AI assistants of the contributor, as named in the issues",
+   "AI agent (review for the maintainers)"
+  ],
+  "first_date": "2027-01-02",
+  "last_date": "2027-01-02"
+ },
+ "solution": [
+  {
+   "date": "2027-01-02",
+   "kind": "key from source",
+   "what": "Contributor: the four code words matched to the ABC Code, 4th edition; the mining code of 1891 did not have them all.",
+   "result": "worked",
+   "technique": [
+    "key matching"
+   ]
+  },
+  {
+   "date": "2027-01-02",
+   "kind": "verification",
+   "what": "Review: image of the telegram opened; Roofless and Codling seen on page images of the book, Gladsome in its scanned text. Torch is there at 14398, but the scanned text splits it from its value.",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-02",
+   "kind": "reading",
+   "what": "Reading written; decode.py --check and docs/_replay.py: 4 of 4 code words.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read",
+  "key": "recovered",
+  "method": "read after matching with key from external sources",
+  "method_basis": "A printed commercial code book was matched to the telegram.",
+  "key_evidence": "ABC Code, 4th edition, 1881 (archive.org abcuniversalco00clau), nos. 06588, 12090, 03243, 14398.",
+  "key_file": [
+   "key.tsv"
+  ],
+  "contribution": [
+   "transcription"
+  ],
+  "fraction_read": 1.0,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "4 of 4 code words (decode.py --check).",
+  "verification": [
+   "key confirms"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "hammarlind",
+    "role": "new cipher with solution",
+    "date": "2027-01-02",
+    "note": "Found, transcribed and deciphered (with ChatGPT/Smilla).",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/6093"
+   },
+   {
+    "who": "clauson-thue",
+    "role": "key or decipherment used",
+    "note": "The A B C Universal Commercial Electric Telegraphic Code, 4th edition, London 1881.",
+    "source": "https://archive.org/details/abcuniversalco00clau"
+   },
+   {
+    "who": "jeonbo",
+    "role": "pointer",
+    "note": "Scan of the telegram.",
+    "source": "https://jeonbo.omeka.net/items/show/296"
+   }
+  ],
+  "gaps": [],
+  "texts": [
+   {
+    "doc": "1897-10-13",
+    "label": "Bostwick to Allen, 13 October 1897",
+    "transcription": "transcription_1897-10-13.txt",
+    "decryption": "decryption_1897-10-13.txt",
+    "reading": "reading_1897-10-13.md",
+    "language": "en",
+    "state": "read",
+    "cipher_words": 4,
+    "holes": 0,
+    "read_share": 1.0,
+    "cipher_markup": "⟦⟧",
+    "summary": "Carley has gone to Kwongwha, will be back the next day, and can come late.",
+    "note": "4 of 4 code words. \"He\" is one of two printed choices (he, they).",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #6093 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2027-01-02",
+     "note": "Three short, plain sentences about Carley's journey."
+    }
+   }
+  ]
+ }
+}

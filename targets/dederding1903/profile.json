@@ -20,18 +20,18 @@
         "partial": true
       },
       "length": {
-        "tokens": 771,
+        "tokens": 772,
         "unit": "symbols",
         "measured": true,
         "file": "validation.tsv",
-        "distinct": 24
+        "distinct": 23
       },
       "transcription": {
         "by": "llm from images",
         "source": "https://api.hcportal.eu/media/3150/cpc_1903-03-26_DE_Neunkirchen_DE_Neunkirchen__pic.jpg",
         "image_quality": "fair"
       },
-      "read": "read in part"
+      "read": "read"
     }
   ],
   "system": {
@@ -74,11 +74,12 @@
       "published reading"
     ],
     "attack": "published key",
-    "human_role": "OpenAI GPT-6.3 Astra copied the six panels using JOPPA5’s published digit key and read paired upper marks as umlauts on this card. Anthropic Claude Opus 5.5 saw that reading before checking B4–7, parts of A and C, and D on the image and reapplying the table. OpenAI Codex prepared the files and checked the readings against the scans. No person collated the signs for this submission.",
+    "human_role": "OpenAI GPT-6.3 Astra copied the six panels using JOPPA5’s published digit key and read paired upper marks as umlauts on this card. Anthropic Claude Opus 5.5 saw that reading before checking B4–7, parts of A and C, and D on the image and reapplying the table. OpenAI Codex prepared the files and checked the readings against the scans. Two Google Gemini models re-checked the full-resolution scan, subtracted the portal watermark (using the address-side scan) over column A, and reviewed this revision. No person has checked the reading.",
     "models": [
       "OpenAI GPT-6.3 Astra",
       "Anthropic Claude Opus 5.5",
-      "OpenAI Codex"
+      "OpenAI Codex",
+      "Google Gemini"
     ]
   },
   "solution": [
@@ -98,48 +99,54 @@
       "result": "partial"
     },
     {
-      "date": "2026-12-12",
+      "date": "2027-01-02",
       "kind": "verification",
       "technique": [
         "statistical test",
         "language-model scoring"
       ],
-      "what": "Statistical validation (docs/_validate.py): 763 tokens, 23 types, de-modern order 4: reading -1.919 per letter; random keys -6.862 (z 10.5); key annealed onto shuffled ciphertext best -4.662 (mean -4.748, z 32.4); annealer on the real text -2.774. Verdict: pass.",
+      "what": "Statistical validation (docs/_validate.py): 763 tokens, 23 types, de-modern order 4: reading -1.856 per letter; random keys -6.865 (z 10.4); key annealed onto shuffled ciphertext best -4.636 (mean -4.767, z 26.6); annealer on the real text -1.856. Verdict: pass.",
       "result": "worked"
+    },
+    {
+      "date": "2027-01-02",
+      "kind": "transcription",
+      "what": "Re-checked the card scan and subtracted the portal watermark (using the address-side scan) over column A while keeping the 24-sign key unchanged. Confirmed double-1 strokes in geliebter, Liebling, lieb and liebenden, 3130,8318 in gegangen, 0,9,2,4 in auch, and 52,4 and 852,48,7, in C9; corrected A7 denken and C5 Glücke; removed empty row A17; and withdrew A2 wegen (21318 lacks a high stroke). Strict count moves from 133 to 140 of 178 words (38 holes); the card remains partial because gaps remain in sixteen of twenty sentences.",
+      "result": "partial"
     }
   ],
   "outcome": {
     "validation": {
-      "date": "2026-12-12",
+      "date": "2027-01-02",
       "model": "de-modern",
       "file": "validation.tsv",
       "tokens": 763,
       "types": 23,
       "tokens_per_type": 33.17,
-      "score": -1.919,
+      "score": -1.856,
       "nulls": {
         "random keys": {
           "n": 200,
-          "mean": -6.862,
-          "sd": 0.471,
-          "max": -5.531,
-          "z": 10.5,
+          "mean": -6.865,
+          "sd": 0.483,
+          "max": -5.475,
+          "z": 10.4,
           "p": 0.005
         },
         "shuffled refit": {
           "n": 6,
-          "mean": -4.748,
-          "sd": 0.087,
-          "max": -4.662,
-          "z": 32.4,
+          "mean": -4.767,
+          "sd": 0.11,
+          "max": -4.636,
+          "z": 26.6,
           "p": 0.1429
         }
       },
-      "power": -2.774,
+      "power": -1.856,
       "verdict": "pass",
-      "notes": "claimed per-occurrence score -1.919; polyphony 0.0; 8 unread tokens left out; annealer on the real text from random keys reached -2.774"
+      "notes": "claimed per-occurrence score -1.856; polyphony 0.0; 9 unread tokens left out; annealer on the real text from random keys reached -1.856"
     },
-    "class": "read in part",
+    "class": "read",
     "method": "read with known key",
     "method_basis": "Read with known key. Applied JOPPA5’s unchanged digit assignments to the end of B4, B5–7, A and C–F. Interpreted double upper marks on a, o and u as umlauts. B5 confirms the reading of the marked zero in B4.",
     "key": "recovered",
@@ -171,27 +178,27 @@
     "key_file": "key.tsv",
     "gaps": [
       {
-        "item": "B1–3, B7 and A1–12",
+        "item": "B1, B7, A1, A5–7, A12 and C5–8 (12 words)",
         "blocker": "illegible",
-        "detail": "Fine ticks merge at the edge and with the next row. The opening blot and the missing strokes in AUSSETZEN and BÖSE need a clearer view."
+        "detail": "Fine ticks merge with printed borders, adjacent rows or retraced strokes in inn[i]g, Herzensaug[ust], ausset[ze]n, schre[ibst], [böse] [sein] [oder], [hätte], [s]chreibe, süs[s]en, ha[st] and ka[nn]."
       },
       {
-        "item": "A14–17, A22–23 and C9",
-        "blocker": "illegible",
-        "detail": "The flower print, watermark and narrow edge leave gaps. No other copy supplies the missing text."
-      },
-      {
-        "item": "A19–21 and D1–5",
+        "item": "A14–16, A19–23, C2, D1, D4–5, E3 and F2 (18 words)",
         "blocker": "needs-physical-access",
-        "detail": "Pale ticks affect the name in both places and parts of the closing. A view of the original could distinguish the low stroke after 6."
+        "detail": "Printed flowers, the portal watermark and narrow edges obscure strokes around Abend/morgen, zufri[ed]en, Ma[r]ia, Ha[st], A22–23, C2, Herzlic[h]en, d[e]i[n] Ma[r]i[a], all[ei]n and F2."
       },
       {
-        "item": "A25, C5–8, E3 and F2",
+        "item": "B2–4, A2, A25, C5, C9 and D1 (6 words)",
         "blocker": "too-short",
-        "detail": "FORBEIST, SAGET and EITUNDALS have no matching parallel. The incomplete groups and isolated ticks allow more than one repair."
+        "detail": "The card writes das ([dass]), 1?0,7,8, ([?Hast]), fegen ([?wegen]), 0,?4 ([ah?]), 296,1,157,8, ([forbeist?]), saget, 08, ([…]) and kus (Ku[ss]) with no second copy."
+      },
+      {
+        "item": "A25 [?von] and D2 [?von] (2 words)",
+        "blocker": "open-codes",
+        "detail": "Both positions write 1'98 with a high stroke on 1, left unassigned in key.tsv without an opened image of HCP 1346."
       }
     ],
-    "fraction_read": 0.7471910112359551,
+    "fraction_read": 0.786517,
     "fraction_read_method": "measured",
     "fraction_read_unit": "words",
     "fraction_read_source": "reading.md, counted by replay.py in continuous words. Every word with a bracket is a hole.",
@@ -204,11 +211,11 @@
         "reading": "reading.md",
         "translation": "translation.md",
         "language": "de",
-        "state": "read in part",
+        "state": "read",
         "summary": "The writer asks August whether he caught cold, suggests skipping one Saturday meeting and asks him to write back. The apparent signature Ma[r]ia rests on a faint tick. The message is German, which resolves the catalogue’s language question.",
-        "read_share": 0.7471910112359551,
+        "read_share": 0.786517,
         "cipher_words": 178,
-        "holes": 45,
+        "holes": 38,
         "reading_review": {
           "grade": "B",
           "by": "PR review of #2067 (AI agent, for the maintainers); not a person",

@@ -1,0 +1,165 @@
+{
+ "schema_version": 1,
+ "target": "psrslip1907",
+ "title": "Six-line slip in fraction cipher, Socialist Revolutionary Party, c. 1907 (catalogue 11852)",
+ "documents": [
+  {
+   "id": "slip",
+   "shelfmark": "IISG Amsterdam, ARCH01038, inv. 743, image 116",
+   "date": "undated, c. 1907",
+   "year": 1907,
+   "country": "Russia",
+   "route": "unknown",
+   "language": "unknown",
+   "pages": 1,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment known."
+   },
+   "length": {
+    "tokens": 38,
+    "distinct": 36,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://hdl.handle.net/10622/ARCH01038.743",
+    "image_quality": "unknown",
+    "notes": "Copied by the contributor's model. Group 36 is 16/5 here and 16/3 in the vetting note of catalogue 11852 (21 Dec 2026); not settled."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "unknown"
+  ],
+  "summary": "Fractions, numerators 2-35, denominators 1-18; probably a book or keyword cipher, not established.",
+  "symbol_kind": "digits",
+  "distinct_symbols": 36,
+  "digit_groups": {
+   "width": "fractions",
+   "separation": "spaces"
+  },
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": "unknown"
+  },
+  "nomenclator": {
+   "present": "unknown"
+  },
+  "nulls": {
+   "present": "unknown"
+  },
+  "word_division": "unknown",
+  "key_order": "unknown"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "None found in the catalogue's vetting.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "obtim directed the work.",
+  "tools": [
+   "test_keys.py"
+  ],
+  "models": [
+   "DeepSeek V4.1 Flash (OpenCode)"
+  ],
+  "first_date": "2027-01-01",
+  "last_date": "2027-01-02"
+ },
+ "solution": [
+  {
+   "date": "2027-01-01",
+   "kind": "transcription",
+   "what": "Contributor: 38 fractions copied from the IISG scan; only 9/1 and 29/2 stand twice.",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "hypothesis",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Contributor: 9/1 taken as page 10; Znanie XIII p. 10 and Morozov p. 10 (1st and 2nd edition), every line start, both orders.",
+   "result": "failed"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "sibling key",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Contributor: 14 typed key pages of catalogue 11846/11847 and the keyword cipher of 11850 (psrfinland1907) tried on the slip. No script or output for these runs was sent.",
+   "result": "failed"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "control",
+   "technique": [
+    "hill climbing"
+   ],
+   "what": "Contributor: free-keyword annealing gives no words, and does not recover a real sentence of the same length either, so the test says nothing about the design.",
+   "result": "failed"
+  },
+  {
+   "date": "2027-01-02",
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Review: 38 groups and 36 different fractions counted again; test_keys.py run again on the three typed pages (the output file of the pull request had damaged Cyrillic and was made again): no Russian text.",
+   "result": "failed"
+  }
+ ],
+ "outcome": {
+  "class": "not read",
+  "key": "none",
+  "method": "not solved",
+  "method_basis": "No key found; 38 groups are too few for a ciphertext-only attack.",
+  "contribution": [
+   "transcription"
+  ],
+  "verification": [
+   "none"
+  ],
+  "fraction_read": 0,
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "obtim",
+    "role": "transcription",
+    "date": "2027-01-02",
+    "note": "Transcription and key tests, with OpenCode (DeepSeek V4.1 Flash). CC BY 4.0.",
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/6119"
+   },
+   {
+    "who": "bourdeau",
+    "role": "new cipher",
+    "date": "2026-12-21",
+    "note": "Catalogue entry 11852."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "the whole slip",
+    "blocker": "no-key-material",
+    "detail": "Keys known from the folder do not fit; the slip has 38 groups."
+   }
+  ],
+  "notes": "No image in the repository."
+ }
+}

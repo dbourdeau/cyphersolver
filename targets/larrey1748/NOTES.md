@@ -1,6 +1,6 @@
 # De Larrey in Paris and the griffier Fagel, 1748 to 1750: twenty-eight letters in one numbered code
 
-Status: read in part (state left to the maintainers). All 28 letters now pass the 95% read bar: 27 pass by the code book alone, and 13 March 1749 reaches 221 of 222 (0.995; 206 of 222, 0.928, by the code book alone) with the contemporary office clear copy of the same letter (see "Recount of 30 December 2026"). All 28 letters together: 4,310 of 4,370 cipher words (0.986), 4,295 of 4,370 (0.983) by the code book alone.
+Status: read (state set by the maintainers, 2 January 2027, by the 75% bar). All 28 letters also pass the older 95% bar: 27 pass by the code book alone, and 13 March 1749 reaches 221 of 222 (0.995; 206 of 222, 0.928, by the code book alone) with the contemporary office clear copy of the same letter (see "Recount of 30 December 2026"). All 28 letters together: 4,310 of 4,370 cipher words (0.986), 4,295 of 4,370 (0.983) by the code book alone.
 **27 of the 28 were already read at the time**: a clear text of each lies in the same archive. **For the letter of 4 and 5 March 1750 no clear text is known, as far as we have looked.**
 It was very probably deciphered too when it came in, since Fagel answered its contents on 20 March 1750.
 The code book survives (Nationaal Archief 1.10.29 inv. 1241), and all the readings here are made from it.
@@ -41,6 +41,9 @@ The code book survives (Nationaal Archief 1.10.29 inv. 1241), and all the readin
 
 **A 29th text, counted apart.** The States General sent Marselis and De Larrey a resolution in the same code on 6 October 1749. It is in [`resolution_1749oct06/`](resolution_1749oct06/NOTES.md) (Brice Dudout, #4174).
 The book gives 229 of its 232 cipher words (0.987). Its text is known from a clear copy of the time. The figures for "all 28" on this page do not include it.
+
+**Five more texts, counted apart.** Three resolutions of 1749 and one of 1750 for De Larrey (that of 27 February also for Marselis), and a slip of his own of 16 February 1749, are in [`resolutions_1749_1750/`](resolutions_1749_1750/NOTES.md). The book gives 881 of their 904 cipher words (0.975).
+All five were known in clear at the time, and we knew the clear texts before the decode. They are not in "all 28" either.
 
 **The letter of 4 and 5 March 1750.** Russia was threatening Sweden, and a new war in the North seemed near. At Versailles the Swedish envoy, Baron Scheffer, took De Larrey aside. He defended his court, read him the papers exchanged with the Russian envoy Panin, and named a way out:
 Sweden would give the strongest assurance that she would neither disturb the peace nor change her form of government, France and Russia's allies would guarantee it, Russia would declare herself satisfied, and the troops would leave Finland. De Larrey believed that the French ministers knew of this talk.
@@ -232,6 +235,7 @@ Nationaal Archief, The Hague, 1.10.29 (Fagel papers): [inv. 3983](https://www.na
 - **The office of the griffier at the time**: 27 letters, as shown above. The `*_clear_copy.txt` files have these texts. They are not decipherments of ours.
 - **The letter of 4 and 5 March 1750**: very probably deciphered at the time, because it was answered. No decipherment and no print is known to us.
 - **The resolution of 6 October 1749**: the States General kept a clear copy in their secret register (1.01.02 inv. 4705, scan 412). Brice Dudout (#4174) rebuilt part of the code from it, before the book was known to him.
+- **The slip and the four resolutions in `resolutions_1749_1750/`**: the office of the States General had all five in clear (1.01.02 inv. 4402, 4412 and 4413).
 
 ## What was checked
 
@@ -252,6 +256,7 @@ Nationaal Archief, The Hague, 1.10.29 (Fagel papers): [inv. 3983](https://www.na
 - 5 words in the washed first lines of the same letter, where the number stands without a mark (*vijfde*, *te*, *vreede*, *Muscovien*, *het*) - blocker: illegible; whether the marks were washed off or never written cannot be seen on the scan
 - a clear copy of that letter - blocker: needs-physical-access; the papers where it could still lie are not scanned: De Larrey's own drafts for 1746 to 1755 (1.01.50 inv. 1955), the Paris legation (1.02.14 inv. 6, 17 and 37), 1.10.29 inv. 1369 and 1549, and the letters to the Prince in the Royal House Archive
 - 43 words with a slip of the writer (1 in 13 March 1749 where the clear copy has *Graaf* for *Hertog*, plus 42 across the other letters, not recounted here because each already passes 95% by the book alone) - blocker: open-codes; the numbers are plain on the images and the book is legible there
+- 23 words of the five texts in `resolutions_1749_1750/` where the clerk left out a mark or wrote a wrong number - blocker: needs-physical-access; the numbers are plain, and only the sheets that De Larrey received could show more
 - 3 words of the resolution of 6 October 1749 where the numbers give something else (498 *capaciteit* for '498 *met*, *gebande*, *wijnaa*) - blocker: open-codes; the numbers are plain on the image
 
 Not gaps: 15 of the 16 slip words of 13 March 1749, which stand at their exact places in the contemporary office clear copy (`clear_words_2026-12-30.tsv`).

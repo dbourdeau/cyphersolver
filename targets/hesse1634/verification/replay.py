@@ -19,7 +19,7 @@ HEADINGS = {"a": "I", "b": "II", "c": "III"}
 PARAGRAPH_STARTS = {
     "a": ("Derowegen", "Wie man aber", "Wir werden den", "Die Reuterey in Ruden"),
     "b": ("Ihr müst es aber", "Die Reuterey aus Ruden"),
-    "c": ("Wir haben albereit", "[?Demnach]", "Es kan anders", "Wir [?hilten]",
+    "c": ("Wir haben albereit", "Demnach", "Es kan anders", "Wir hilten",
           "Mit der Zeit", "Im übrigen", "Wan die Compagnien", "Das Kolbisch"),
 }
 WORD = re.compile(r"\[\?[^\]]+\]|[^\W\d_]+(?:-[^\W\d_]+)*")

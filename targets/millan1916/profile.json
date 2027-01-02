@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "5758",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "FAPECFT, Archivo Fernando Torreblanca, Fondo Álvaro Obregón, inventory 79, fols. 17–23, UNM item 505.",
    "date": "1916-05-08",
    "year": 1916,
@@ -34,7 +34,8 @@
    "transcription": {
     "by": "llm from images",
     "source": "https://econtent.unm.edu/digital/api/collection/fapecft/id/505/download#page=17",
-    "notes": "Seven consecutively numbered handwritten sheets. Faded purple ink, watermark and some uncertain cursive readings; not uniformly crisp."
+    "notes": "Seven consecutively numbered handwritten sheets. Faded purple ink, watermark and some uncertain cursive readings; six cursive digit misreads on fols. 19–22 (r4.6 09->00, r6.16 45->15, r7.5 39->29, r8.2 11->41, r9.6 37->34, r10.12 67->69) corrected from native-resolution scans, four agreeing with George Lasry's reading in ww1ciphers_lasry.md.",
+    "corrections": 6
    }
   },
   {
@@ -146,7 +147,7 @@
    "Anthropic Claude (checks against the images, regrouping by key, hole counts)"
   ],
   "first_date": "2026-12-11",
-  "last_date": "2026-12-11"
+  "last_date": "2027-01-01"
  },
  "solution": [
   {
@@ -202,13 +203,13 @@
    "result": "worked"
   },
   {
-   "date": "2026-12-11",
+   "date": "2027-01-01",
    "kind": "verification",
    "technique": [
     "statistical test",
     "language-model scoring"
    ],
-   "what": "Statistical validation (docs/_validate.py): 454 tokens, 75 types, es-modern order 4: reading -2.828 per letter; random keys -7.307 (z 11.5); key annealed onto shuffled ciphertext best -3.603 (mean -3.707, z 14.5); annealer on the real text -3.078. Verdict: pass.",
+   "what": "Statistical validation (docs/_validate.py): 454 tokens, 76 types, es-modern order 4: reading -2.729 per letter; random keys -7.295 (z 11.6); key annealed onto shuffled ciphertext best -3.52 (mean -3.616, z 12.2); annealer on the real text -3.182. Verdict: pass.",
    "result": "worked"
   },
   {
@@ -226,58 +227,69 @@
    "what": "George Lasry's requests of 31 December 2026 (research/ww1ciphers_lasry_2026-12-31/requests.md): 1 record(s) of this target copied into ww1ciphers_lasry.md with their credit lines and measured against our own decryption where we have one.",
    "result": "worked"
   },
-  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class stays read in part. No word was read or counted again.", "result": "partial"}
+  {
+   "date": "2027-01-01",
+   "kind": "verification",
+   "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class stays read in part. No word was read or counted again.",
+   "result": "partial"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "transcription",
+   "what": "Rechecked all 20 open words of 5758 against native-resolution scans of UNM 505 ff. 17–23. Corrected six handwritten digit misreads (r4.6 09->00, r6.16 45->15, r7.5 39->29, r8.2 11->41, r9.6 37->34, r10.12 67->69), closing Fermín Carpio (+2), ciento (+1), Xochimilco (+1), Sta. (+1), Xochimilco (+1) and hombres (+1). Kept cienteutle unsplit (56 cipher words unchanged) and kept sn (×2) and p bracketed. 5758 rises from 36/56 (64.3%) to 43/56 (76.8%; 42/56 = 75.0% even without Sta.); folder rises from 60/85 (70.6%) to 67/85 (78.8%).",
+   "result": "worked"
+  }
  ],
  "outcome": {
   "validation": {
-   "date": "2026-12-11",
+   "date": "2027-01-01",
    "model": "es-modern",
    "file": "validation.tsv",
    "tokens": 454,
-   "types": 75,
-   "tokens_per_type": 6.05,
-   "score": -2.828,
+   "types": 76,
+   "tokens_per_type": 5.97,
+   "score": -2.729,
    "nulls": {
     "random keys": {
      "n": 200,
-     "mean": -7.307,
-     "sd": 0.389,
-     "max": -5.984,
-     "z": 11.5,
+     "mean": -7.295,
+     "sd": 0.393,
+     "max": -6.181,
+     "z": 11.6,
      "p": 0.005
     },
     "shuffled refit": {
      "n": 6,
-     "mean": -3.707,
-     "sd": 0.061,
-     "max": -3.603,
-     "z": 14.5,
+     "mean": -3.616,
+     "sd": 0.073,
+     "max": -3.52,
+     "z": 12.2,
      "p": 0.1429
     }
    },
-   "power": -3.078,
+   "power": -3.182,
    "verdict": "pass",
-   "notes": "claimed per-occurrence score -2.828; polyphony 0.0; 3 unread tokens left out; annealer on the real text from random keys reached -3.078"
+   "notes": "claimed per-occurrence score -2.729; polyphony 0.0; 3 unread tokens left out; annealer on the real text from random keys reached -3.182"
   },
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
-  "method_basis": "Fitted to 5758 ff.17–20 and held out on ff.21–23 (155 signs, 0 of 199 shuffles; margin 48.5 nats). The two separate telegrams 5762 and 5763 each returned ZFLH in training-only exhaustive fits (22 and 1 nats ahead of the next row starts) and each reserve scored 0 of 199 shuffles. 00 is the 100th sign.",
+  "method_basis": "Fitted to 5758 ff.17–20 and held out on ff.21–23 (155 signs, where none of 199 shuffles scored as high). The two separate telegrams 5762 and 5763 each returned ZFLH first in training-only exhaustive fits, and none of 199 shuffles matched the key on either reserve. 00 is the 100th sign.",
   "key_file": "key.tsv",
   "contribution": [
    "transcription",
    "key recovered"
   ],
-  "fraction_read": 0.7059,
+  "fraction_read": 0.7882,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "60 of 85 cipher words read, 25 holes, counted per telegram from the word audits by replay.py (each word once; a bracketed word is a hole). Losses of unknown extent are listed in NOTES.md and not counted.",
+  "fraction_read_source": "67 of 85 cipher words read, 18 holes (43/56, 17/21 and 7/8), counted per telegram from the word audits by replay.py (each word once; a bracketed word is a hole). Losses of unknown extent are listed in NOTES.md and not counted.",
   "verification": [
    "key confirms",
    "matched control",
    "statistical test"
   ],
-  "key_evidence": "Fitted to 5758 ff.17–20 and held out on ff.21–23 (155 signs, 0 of 199 shuffles; margin 48.5 nats). The two separate telegrams 5762 and 5763 each returned ZFLH in training-only exhaustive fits (22 and 1 nats ahead of the next row starts) and each reserve scored 0 of 199 shuffles. 00 is the 100th sign.",
+  "key_evidence": "Fitted to 5758 ff.17–20 and held out on ff.21–23 (155 signs, where none of 199 shuffles scored as high). The two separate telegrams 5762 and 5763 each returned ZFLH first in training-only exhaustive fits, and none of 199 shuffles matched the key on either reserve. 00 is the 100th sign.",
   "provenance": "contributed",
   "credits": [
    {
@@ -299,7 +311,7 @@
    {
     "doc": "5758",
     "label": "5758 · Agustín Millán → Álvaro Obregón · 1916-05-08",
-    "state": "read in part",
+    "state": "read",
     "language": "es",
     "transcription": "telegrams/5758/transcription.txt",
     "decryption": "telegrams/5758/decryption.tsv",
@@ -309,16 +321,16 @@
     "reading_review": {
      "grade": "B",
      "by": "PR review of #1861 (AI agent, for the maintainers); not a person",
-     "date": "2026-12-11",
+     "date": "2027-01-02",
      "reader_kind": "model",
      "independent": true,
-     "note": "Place names and one unidentified name open; coherent where read."
+     "note": "Read again at PR #6070 with the corrected figures (43 of 56): coherent sentences, the holes are scattered names and numbers; one place name is not identified. The six corrected figures were compared with the scan."
     },
-    "summary": "Millán disputes assertions by General Pablo [González] about the garrisons. He cites his own six-day inspection, names another officer [surname uncertain], and gives detachments including Topilejo with 150 men and Milpa Alta with [150]. A further list includes San Gregorio, San Mateo Xalpa and [Xochimilco]; several labels and numbers have damaged letters. He says he recently reinforced a detachment with a hundred men [of Supremos Poderes]. He reports a demand for further men at Topilejo and says he lacks them. The held-out sheets continue the same handwritten dispatch.",
+    "summary": "Millán disputes General Pablo [González]'s assertions about the Federal District garrisons, citing his own six-day inspection and naming General Fermín Carpio as responsible for the zone. He lists detachments at Topilejo (150 men), Milpa Alta (150), [San] Gregorio (50), [San] Mateo Xalpa ([50]), Xochimilco (40), Santa Cruz (25), and [Nativitas] ([25]), adds that he reinforced Xochimilco with 100 men of the Supremos [Poderes], and says he lacks the four hundred men demanded for Topilejo.",
     "cipher_words": 56,
-    "holes": 20,
-    "read_share": 0.6429,
-    "note": "36 of 56 cipher words read; 20 holes, each listed with its blocker in NOTES.md. Counted by replay.py."
+    "holes": 13,
+    "read_share": 0.7679,
+    "note": "43 of 56 cipher words read; 13 holes, each listed with its blocker in NOTES.md. Counted by replay.py after six handwritten digit corrections on fols. 19–22 (42 of 56 = 75.0% even without Sta.)."
    },
    {
     "doc": "5762",
@@ -372,7 +384,7 @@
   ],
   "gaps": [
    {
-    "item": "5758: co, gonzalef (González), f (F…), +erminharpio (…ermín Carpio?), ciexto (ciento), sn (San), sn (San), cimcuent (cincuent…), +a (…a), xocrimilco (Xochimilco), sja (Sta.?), nativhtas (Nativitas), veinjicinco (veinticinco), xochipilc (Xochimilc…), +o (…o), homzres (hombres), dc (de), pnderes (Poderes), gonialez (González), cualks (cuales)",
+    "item": "5758: co, gonzalef (González), sn (San), sn (San), cimcuent (cincuent…), +a (…a), nativhtas (Nativitas), veinjicinco (veinticinco), dc (de), pnderes (Poderes), gonialez (González), cualks (cuales)",
     "blocker": "needs-physical-access",
     "detail": "slip with no parallel: every sign is legible and the table gives a wrong letter; only another copy of the telegram (the other office’s copy, not among these scans) could show whose slip it is"
    },

@@ -1,8 +1,8 @@
-# guerra1911: the Mexican War Ministry to the 2nd Military Zone, Chihuahua, with four reports from Chihuahua, fifteen telegrams in the syllabary "clave 2", December 1910 to June 1911
+# guerra1911: the Mexican War Ministry to the 2nd Military Zone, Chihuahua, with five reports from Chihuahua, sixteen telegrams in the syllabary "clave 2", December 1910 to June 1911
 
 Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.5/60, 61, 62, 65 and 67. Not catalogue entries. The scans are linked, not copied.
 
-**Read.** 679 of 703 cipher words are sure (96.6 %), in fifteen telegrams with one key. Each telegram passes the bar by itself.
+**Read.** 703 of 729 cipher words are sure (96.4 %), in sixteen telegrams with one key. Each telegram passes the bar by itself.
 
 | | Telegram | Groups | Cipher words | Sure | Restored or not read | Texts |
 |---|---|---|---|---|---|---|
@@ -21,6 +21,7 @@ Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Op
 | t13 | 19 December 1910, no. 846 (draft), Gen. Juan A. Hernández, Chihuahua, to the Secretary of War, Mexico City, XI/481.5/60, part 3, PDF p. 105 | 89 | 29 | 29 | 0 | [reading](texts/t13_reading.md), [English](texts/t13_translation.md), [scan](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_5_60_3.pdf#page=105) |
 | t14 | 29 May 1911, Gen. Lauro Villar, Chihuahua, to the Secretary of War, Mexico City, XI/481.5/65, part 2, PDF p. 166 (carbon copy, p. 163) | 358 | 115 | 106 | 9 | [reading](texts/t14_reading.md), [English](texts/t14_translation.md), [scan](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_5_65_2.pdf#page=166) |
 | t15 | 20 December 1910, no. 871, Gen. Juan A. Hernández, Chihuahua, to the Secretary of War, Mexico City, XI/481.5/60, part 3, PDF p. 135 | 50 | 15 | 15 | 0 | [reading](texts/t15_reading.md), [English](texts/t15_translation.md), [scan](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_5_60_3.pdf#page=135) |
+| t16 | 14 December 1910, no. 763, Gen. Juan A. Hernández, Chihuahua, to the Secretary of War, Mexico City, XI/481.5/60, part 2, PDF p. 22 | 80 | 26 | 24 | 2 | [reading](texts/t16_reading.md), [English](texts/t16_translation.md), [scan](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_5_60_2.pdf#page=22) |
 
 t10 and t11 were added on 25 Dec 2026, with four changes to the key (see Key). The output of the key for t1 to t9 is the same before and after them.
 
@@ -130,12 +131,21 @@ One more report of General Hernández on the same days, read in full.
 
 The numbers, the readings and the English are tox5tox5’s, made with an AI model. Here the key was applied again by program, every word was counted again (`verification/words_5914.tsv`) and accents, capitals and punctuation were added to the Spanish. A word is *sure* when every number gives its letter with the key, or when a clear text of the time of the same message gives the word. No person has checked these texts.
 
+## Added on 2 January 2027 (issue #6129)
+
+A report of 14 December 1910, four days before the fight at Mal Paso. The same text went to President Díaz in the other key: it is t27 of [diaz1911](../diaz1911/NOTES.md).
+
+**t16.** 14 December 1910, no. 763, Gen. Juan A. Hernández, Chihuahua, to the Secretary of War, Mexico City; XI/481.5/60, part 2, PDF p. 22. The same report on Pedro Gómez, Baca and Herrera that went to President Díaz in the other key. The draft in clear stands above the numbers. Open: persecucion, perseguirlos.
+
+The numbers, the readings and the English are tox5tox5’s, made with an AI model ([issue #6129](https://github.com/dbourdeau/cyphersolver/issues/6129)). Here the key was applied again by program and every word was counted again (`verification/words_6129.tsv`). A word is *sure* only when every sign gives its letter with the key; a clear text of the time does not fill a hole here. No person has checked these texts.
+
 ## Limits
 - **No person has checked t10 and t11.** Their groups were read, compared with the scan and read again blind by AI models only. The next point is about t1 to t9.
 - The groups were read from the scans and compared with them by AI models. The author compared every group of t3 with the scan and changed none; this was not a blind reading. He looked over t1, t2, t4, t5, t6, t7, t8, t9 beside the scans, and read one doubtful group (49 in t4); that was not a comparison of every group. No other person has checked the transcriptions or the readings.
 - 24 numbers have no value, and some values rest on context only (column *support* of key.tsv).
 - Other telegrams in this key (61 part 3 p. 162, 62 part 1 p. 157, 67 part 1 p. 95) are read with more gaps and are not here.
 - t12 to t15 (added 1 January 2027): the numbers were copied by the contributor with an AI model and no person has checked them. Only t14 was compared with the scan here (all numbers, no difference).
+- t16 (added 2 January 2027): the numbers were copied by the contributor with an AI model and no person has checked them. The sheet was not opened here.
 
 ## Remaining gaps
 - bocas and defender (t2), Fomento (t4), como (t5), parece and medicinas (t6), anteriores and no (t8) - blocker: no-key-material; one group each does not give the syllable the sense wants. In t5 and t6 a first figure 1 seems to have been lost (49 for 149, 29 for 129)
@@ -143,6 +153,7 @@ The numbers, the readings and the English are tox5tox5’s, made with an AI mode
 - 120 100 (t5, before *dando*) - blocker: no-key-material; they give *naro*, which makes no sense
 - Alesio and Navarro (t10), Escudero, Mexicali and Batallón (t11) - blocker: no-key-material; in *Escudero* the group for de is missing, and in the others one group does not give the syllable the sense wants
 - podrá, no, sin and six not read (t14) - blocker: no-key-material; the numbers as copied do not give the word
+- persecucion, perseguirlos (t16) - blocker: no-key-material; the numbers as copied do not give the word
 
 ## Escalation
 - [x] siblings - three more telegrams in this key are read with more gaps (see Limits)
@@ -161,3 +172,5 @@ Bernardo Montalvo (0xmontalvo), issue #3298: found the telegrams, transcription,
 t12, t13, t14: tox5tox5, [issue #5913](https://github.com/dbourdeau/cyphersolver/issues/5913), with Claude (Anthropic), CC BY 4.0: transcription, readings and translations. The leads were on the lists of Daniel Bourdeau’s sweeps of December 2026. t12 and t13 have a clear text of the time.
 
 t15: tox5tox5, [issue #5914](https://github.com/dbourdeau/cyphersolver/issues/5914), with Claude (Anthropic), CC BY 4.0: transcription, readings and translations. Bernardo Montalvo read t15 first (Zenodo, https://doi.org/10.5281/zenodo.25734115, no. 012), and the key is his.
+
+t16: tox5tox5, [issue #6129](https://github.com/dbourdeau/cyphersolver/issues/6129), with Claude (Anthropic): transcription, readings and translations. The draft in clear stands above the numbers. The key is Bernardo Montalvo’s.

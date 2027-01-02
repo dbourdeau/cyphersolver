@@ -1,0 +1,192 @@
+{
+ "schema_version": 1,
+ "target": "lanterne1902affine",
+ "title": "4.13.23. in Le Supplément (La Lanterne), 27 December 1902",
+ "documents": [
+  {
+   "id": "1902-12-27",
+   "read": "read",
+   "shelfmark": "BnF, Le Supplément (La Lanterne, Paris), 27 December 1902, p. 4, Petite Correspondance, headed 4.13.23. (bpt6k75083286)",
+   "date": "27 December 1902",
+   "year": 1902,
+   "country": "France",
+   "language": "French",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 100,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://gallica.bnf.fr/ark:/12148/bpt6k75083286/f4.item",
+    "image_quality": "good",
+    "notes": "Verified letter-by-letter at 4x zoom against the native BnF Gallica IIIF scan (bpt6k75083286/f4)."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "25-letter French-alphabet affine cipher C = A[(3*P + 3) mod 25] (omitting w) over French spelling (word division kept).",
+  "symbol_kind": "letters",
+  "distinct_symbols": 20,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "partly alphabetical",
+  "word_division": "kept"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "found": "not found",
+   "used": false,
+   "where": "No earlier reading found in this repository, on Didier Müller's Le Figaro list, in GitHub issues/PRs, or on the web. Previously logged as an unread OCR row (original_id = 10460) in research/audit_2026-12-13_french_shifts/review.tsv."
+  },
+  "attack": "ciphertext-only",
+  "inputs": [
+   "images",
+   "transcription",
+   "cleartext context"
+  ],
+  "human_role": "João Costa directed the scan verification, ciphertext-only key recovery, statistical controls, and packaging with Antigravity.",
+  "models": [
+   "Antigravity"
+  ],
+  "first_date": "2027-01-02",
+  "last_date": "2027-01-02"
+ },
+ "solution": [
+  {
+   "date": "2027-01-02",
+   "kind": "solver",
+   "what": "Recovered the 25-letter French-alphabet affine cipher C = A[(3*P + 3) mod 25] (omitting w) from ciphertext-only and visually verified every letter at 4x zoom against the native BnF Gallica IIIF scan (bpt6k75083286/f4).",
+   "result": "worked",
+   "technique": [
+    "language-model scoring"
+   ]
+  },
+  {
+   "date": "2027-01-02",
+   "kind": "verification",
+   "what": "Deterministic replay (check.py, docs/_replay.py --check: 17/20 exact words = 85.0%, 97/100 exact letters = 97.0%, 3 marked single-letter slips, 0 unmarked diffs) and statistical controls (control.py: Ctrl 1 z=+10.91, 0/2000; Ctrl 2 z=+11.60, 0/25 on fr-modern.o5.sp).",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "25-letter French-alphabet affine cipher C = A[(3*P + 3) mod 25] decodes 97 of 100 ciphertext letters (17 of 20 cipher words, 85.0%) verbatim into connected French with three isolated single-letter compositor slips.",
+  "key_file": [
+   "key.json"
+  ],
+  "contribution": [
+   "key recovered",
+   "transcription"
+  ],
+  "fraction_read": 0.85,
+  "fraction_read_unit": "words",
+  "fraction_read_method": "measured",
+  "fraction_read_source": "17 of 20 cipher words exact (97 of 100 letters exact, 3 marked single-letter slips, 0 unmarked diffs).",
+  "verification": [
+   "statistical test",
+   "matched control"
+  ],
+  "validation": {
+   "date": "2027-01-02",
+   "model": "fr-modern.o4.ns / fr-modern.o5.sp",
+   "file": "transcription.txt",
+   "tokens": 100,
+   "types": 20,
+   "tokens_per_type": 5.0,
+   "score": -2.6399,
+   "nulls": {
+    "random_key_o4_ns": {
+     "n": 2000,
+     "mean": -8.0354,
+     "sd": 0.6915,
+     "z": 7.8,
+     "p": 0.0
+    },
+    "random_key_o5_sp": {
+     "n": 2000,
+     "mean": -9.3329,
+     "sd": 0.6331,
+     "z": 10.91,
+     "p": 0.0
+    },
+    "matched_gibberish_sa_o5_sp": {
+     "n": 25,
+     "mean": -5.5618,
+     "sd": 0.27,
+     "max": -4.9952,
+     "z": 11.6,
+     "p": 0.0
+    }
+   },
+   "verdict": "pass",
+   "notes": "25-letter affine cipher (3*P + 3 mod 25) over 100 ciphertext letters (17/20 exact words, 97/100 exact letters, 0 unmarked diffs); Ctrl 1 (2000 random keys) o4.ns z=+7.80 (0/2000), o5.sp z=+10.91 (0/2000); Ctrl 2 (25 matched synthetic gibberish SA on o5.sp) z=+11.60 (0/25)."
+  },
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "joaocpst-code",
+    "role": "new cipher with solution",
+    "date": "2027-01-02",
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/6086",
+    "note": "4x BnF scan verification, ciphertext-only key recovery, reading, translation, and statistical controls, with Antigravity; CC BY 4.0 (data/docs) / MIT (scripts)."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "qcprnedh (vienuras), cdch (iais), gdkhp (batse)",
+    "blocker": "illegible",
+    "detail": "three isolated single-letter compositor slips"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "1902-12-27",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #6086 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2027-01-02",
+     "note": "Read whole: a memory, a whistle at the window on Friday at five, a meeting. 17 of 20 words come from the key. The sense is clear in the first half; \"champ juillet\" and \"crains crampon\" are not certain."
+    },
+    "label": "27 December 1902",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "state": "read",
+    "language": "fr",
+    "cipher_words": 20,
+    "holes": 3,
+    "read_share": 0.85,
+    "clear_markup": "{}",
+    "summary": "Affectionate rendezvous note recalling the 18th and 22nd, planning to whistle at the window Friday at 5 o'clock, and warning of a nuisance (crampon)."
+   }
+  ],
+  "first_break": true
+ }
+}

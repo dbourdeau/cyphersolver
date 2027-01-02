@@ -234,10 +234,10 @@
       "historical consistency",
       "statistical test"
     ],
-    "fraction_read": 0.637168,
+    "fraction_read": 0.60177,
     "fraction_read_method": "measured",
     "fraction_read_unit": "words",
-    "fraction_read_source": "words.tsv and replay.py: 72 of 113 cipher words match strict modern spelling verbatim from key.tsv (41 holes; 79 of 113 when и/й and е/э are folded and literal 2pl indicative воздерживаетесь is counted; 63 of 113 strict without the two radio-fade pairing shifts).",
+    "fraction_read_source": "words.tsv and replay.py: 68 of 113 cipher words match strict modern spelling verbatim from key.tsv (45 holes; 75 of 113 when и/й and е/э are folded and literal 2pl indicative воздерживаетесь is counted; 60 of 113 strict without the two radio-fade pairing shifts).",
     "provenance": "contributed",
     "credits": [
       {
@@ -277,11 +277,11 @@
         "language": "ru",
         "state": "read in part",
         "cipher_words": 113,
-        "holes": 41,
-        "read_share": 0.637168,
+        "holes": 45,
+        "read_share": 0.60177,
         "floor_used": false,
         "summary": "Lev Karakhan reprimands Tashkent after dispatch no. 372 arrived simultaneously in clear and in cipher under the same numbers and signatures, declares the cipher \"Fatma\" completely compromised, orders ciphers to be set solely by Moscow, rejects Tashkent's keys as unreliable, and reports that Rosenberg will bring new ciphers and instructions for Tashkent and Surits.",
-        "note": "72 of 113 words strict spelling exact (63.7%; 41 holes). 79 of 113 hold when и/й and е/э are taken as one sign (counting literal 2pl indicative воздерживаетесь); 63 of 113 strict remain without the two radio-fade pairing shifts. Two adjacent groups 00591 68225 remain unswapped in decryption.txt."
+        "note": "68 of 113 words strict spelling exact (60.2%; 45 holes). 75 of 113 hold when и/й and е/э are taken as one sign (counting literal 2pl indicative воздерживаетесь); 60 of 113 strict remain without the two radio-fade pairing shifts. Two adjacent groups 00591 68225 remain unswapped in decryption.txt."
       }
     ],
     "gaps": [

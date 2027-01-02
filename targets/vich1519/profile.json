@@ -1,0 +1,239 @@
+{
+ "schema_version": 1,
+ "target": "vich1519",
+ "title": "Charles I to Jerónimo de Vich, Lleida, 30 January 1519 (AHN Estado 8715 N.74)",
+ "documents": [
+  {
+   "id": "n74",
+   "read": "read",
+   "shelfmark": "Archivo Histórico Nacional, Estado, 8715, N.74 (PARES 12751419), images 1-3",
+   "date": "30 January 1519",
+   "year": 1519,
+   "country": "Spain",
+   "route": "Charles I -> Jerónimo de Vich, ambassador in Rome",
+   "places": {
+    "from": "Lleida",
+    "to": "Rome"
+   },
+   "language": "Spanish",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "A clear text of the time in the same record, images 5-7; perhaps the draft.",
+    "partial": true
+   },
+   "length": {
+    "tokens": 832,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/12751419",
+    "image_quality": "unknown",
+    "notes": "One copy by Claude for Carlos Ortega in the PARES viewer. Image 3 was copied after the key was fixed and before image 7 was opened. No person and no maintainer has compared it with the images."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic",
+   "nomenclator"
+  ],
+  "summary": "Signs for letters, several for the common ones; a stroke above adds n; groups of three letters for words, in alphabetical stretches, some used as syllables.",
+  "symbol_kind": "letters and symbols",
+  "distinct_symbols": 115,
+  "diacritics": {
+   "used": true
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "kinds": [
+    "common words",
+    "titles",
+    "places"
+   ]
+  },
+  "nulls": {
+   "present": "unknown"
+  },
+  "key_order": "alphabetical",
+  "word_division": "none"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "where": "Clear text of the time in the same record, images 5-7.",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "images"
+  ],
+  "attack": "archive decipherment",
+  "human_role": "Carlos Ortega directed the work.",
+  "models": [
+   "Claude (Anthropic)"
+  ],
+  "tools": [
+   "the contributor's Python scripts"
+  ],
+  "first_date": "2027-01-02",
+  "last_date": "2027-01-02"
+ },
+ "solution": [
+  {
+   "date": "2027-01-02",
+   "kind": "transcription",
+   "what": "Cipher of images 1-2 and the clear text of images 5-6 copied in the PARES viewer; image 3 and image 7 set aside.",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-02",
+   "kind": "key from source",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Table of 106 signs and groups, 93 with a value, from images 1-2 against images 5-6; fixed before the held-out part was copied.",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-02",
+   "kind": "verification",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Image 3 deciphered with the fixed table: 223 of 229 letters as in the clear text of image 7 (97.4%); best of 1,000 shuffles 123.",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-02",
+   "kind": "verification",
+   "what": "Maintainers: recount with a script of our own; the held-out figure is the same. 265 of 302 cipher words or open places whole.",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-02",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Statistical validation (docs/_validate.py): 802 tokens, 93 types, es-golden-age-nospace order 4: reading -1.969 per letter; random keys -3.832 (z 6.9); key annealed onto shuffled ciphertext best -2.389 (mean -2.413, z 23.4); annealer on the real text -2.09. Verdict: pass.",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-02",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "docs/_validate.py, es-golden-age-nospace: reading -1.969 per letter; random keys -3.226 at best; shuffled refit -2.389 at best. Verdict: pass.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "validation": {
+   "date": "2027-01-02",
+   "model": "es-golden-age-nospace",
+   "file": "validation.tsv",
+   "tokens": 802,
+   "types": 93,
+   "tokens_per_type": 8.62,
+   "score": -1.969,
+   "nulls": {
+    "random keys": {
+     "n": 200,
+     "mean": -3.832,
+     "sd": 0.27,
+     "max": -3.226,
+     "z": 6.9,
+     "p": 0.005
+    },
+    "shuffled refit": {
+     "n": 6,
+     "mean": -2.413,
+     "sd": 0.019,
+     "max": -2.389,
+     "z": 23.4,
+     "p": 0.1429
+    }
+   },
+   "power": -2.09,
+   "verdict": "pass",
+   "notes": "claimed per-occurrence score -1.969; polyphony 0.0; 30 unread tokens left out; annealer on the real text from random keys reached -2.09"
+  },
+  "class": "read",
+  "key": "partial",
+  "method": "key recovered based on adjacent plaintext",
+  "method_basis": "Key built from the clear text of the time in the same record, on images 1-2, and tested on image 3.",
+  "first_break": false,
+  "key_evidence": "Held-out image 3: 223 of 229 letters agree with the clear text.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 0.877,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "265 of 302 cipher words or open places in reading.md (replay.py): a word with a supplied letter or a sign without a value is a hole.",
+  "gaps": [
+   {
+    "item": "30 cipher signs without a value",
+    "blocker": "open-codes",
+    "detail": "Most occur once, where the clear text drops the passage or words it differently."
+   },
+   {
+    "item": "10 words with a letter left out or not clear",
+    "blocker": "illegible",
+    "detail": "The scan can settle whether the sign is there; not opened in the review."
+   }
+  ],
+  "verification": [
+   "contemporary decipherment",
+   "statistical test"
+  ],
+  "provenance": "contributed",
+  "key_file": "key.tsv",
+  "notes": "A clear text of the time exists; the cipher says more than it (a dispensation, the investiture, a cardinal's hat, the indult of Toledo).",
+  "credits": [
+   {
+    "who": "coforfe",
+    "role": "new cipher with solution",
+    "date": "2027-01-02",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/6113",
+    "note": "found the letter with its clear text; transcription, key and held-out test, with Claude (Anthropic). Texts CC BY 4.0."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "n74",
+    "label": "Charles I to Jerónimo de Vich, 30 January 1519",
+    "language": "es",
+    "state": "read",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "cipher_words": 302,
+    "holes": 37,
+    "read_share": 0.877,
+    "summary": "The Emperor is very ill. If he dies, Vich is to ask the Pope to write to the legate and the nuncio in Germany so that they help Charles's election; Carbonel must be sent off; all that was agreed with the electors has been done.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #6113 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2027-01-02",
+     "note": "Whole coherent Spanish that joins the clear text; 265 of 302 cipher words or open places from the key, a clear text of the time, and a held-out page that agrees. Images not compared."
+    }
+   }
+  ]
+ }
+}

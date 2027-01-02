@@ -42,7 +42,7 @@
    "id": "doc03",
    "read": "read",
    "shelfmark": "Torre do Tombo, José Luciano de Castro papers, PT/TT/JLC/005/00083, telegram 3, images m0008-m0010",
-   "date": "19 FEV 1905",
+   "date": "15 FEV 1905",
    "year": 1905,
    "country": "Portugal",
    "route": "Funchal -> Lisbon",
@@ -656,7 +656,8 @@
    "what": "The maintainers identified the printed book and the page rule; Claude looked up the 49 open page-rows on Google Books and checked the rule on 76 groups with known entries.",
    "result": "worked"
   },
-  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 3 texts now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 3 texts now read; class read in part -> read. No word was read or counted again.", "result": "worked"},
+  {"date": "2027-01-02", "kind": "verification", "what": "Issue #6071 (diogovalada), an independent reading with the same book and shifts: five corrections, each confirmed on the scans m0008, m0009, m0010, m0022 and m0042. 303 -> 305 groups; telegram 16 whole.", "result": "worked"}
  ],
  "outcome": {
   "validation": {"date": "2026-12-31", "verdict": "not applicable", "notes": "a printed code book read at page and row; the letter n-gram test does not apply to code groups"},
@@ -686,15 +687,22 @@
     "role": "new cipher",
     "note": "found in his Torre do Tombo sweep with Google Gemini; Gemini's transcription checked and the code book looked up by Anthropic Claude; the book and its page rule identified by the maintainers' review",
     "date": "2026-12-30"
+   },
+   {
+    "who": "diogovalada",
+    "role": "verification",
+    "date": "2027-01-02",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/6071",
+    "note": "independent reading of the seven telegrams with groups that no clerk deciphered; corrected the Minister of Finance, Catanho, Fevereiro and the date of telegram 3; read Reid and chantage"
    }
   ],
   "key_file": "codebook.tsv",
   "key_evidence": "The printed code book: every group gives a page and a row by one rule (verify.py); where a clerk decoded the group the book entry agrees (codebook.tsv).",
   "gaps": [
    {
-    "item": "m0019: a [Chamejante] [ta] [Forneci] (07161 22331 13260)",
+    "item": "m0019: chan, ta, Forneci (07164 22331 13260)",
     "blocker": "workable",
-    "detail": "Book entries that make no sense here (a name in syllables?); a misread figure is likely."
+    "detail": "Probably chan-ta-ge, blackmail: ge is 13620, two figures changed places (issue #6071). Open, because a number has to be corrected."
    },
    {
     "item": "m0016: 21485 Seguimento",
@@ -710,11 +718,6 @@
     "item": "m0026 11574 22727, m0029 16737 07631, m0039 16416 33927, m0040 28138, m0024 09230",
     "blocker": "workable",
     "detail": "Groups no clerk decoded whose book entries (syllables ep, to, dão; Marselhez, çol, Baccarat, Mente) do not fit: misread figures or names spelled in syllables."
-   },
-   {
-    "item": "m0042: 31817 20389, 25773",
-    "blocker": "workable",
-    "detail": "rei, D, Tem importancia: perhaps a name or title (El-Rei D...), not settled."
    }
   ],
   "texts": [
@@ -733,8 +736,8 @@
     "summary": "Deputy Pereira asks that the clerk of Ponta do Sol under prosecution not be moved: they want the post for a friend who has done them great services."
    },
    {
-    "doc": "doc03", "reading_review": {"grade": "A", "by": "PR review of #5569 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-31", "note": "Read whole: coherent Portuguese; clerk's words and two groups from the printed book. 14 of 14 cipher groups read, 0 holes. Scan not compared."},
-    "label": "Telegram 3 (m0008-m0010), 19 FEV 1905, to Exmo Presidente do Conselho",
+    "doc": "doc03", "reading_review": {"grade": "A", "by": "PR review of #5569 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-31", "note": "Read whole: coherent Portuguese; clerk's words and three groups from the printed book. 14 of 14 cipher groups read, 0 holes. Scan not compared."},
+    "label": "Telegram 3 (m0008-m0010), 15 FEV 1905, to Exmo Presidente do Conselho",
     "transcription": "transcription.txt",
     "decryption": "decryption.txt",
     "reading": "reading.md",
@@ -744,7 +747,7 @@
     "read_share": 1.0,
     "cipher_words": 14,
     "holes": 0,
-    "summary": "The Governor asks the Prime Minister to press the Minister of the Kingdom to grant the Encarnação convent to the Bishop for the seminary."
+    "summary": "The Governor asks the Prime Minister to press the Minister of Finance to grant the Encarnação convent to the Bishop for the seminary."
    },
    {
     "doc": "doc04", "reading_review": {"grade": "A", "by": "PR review of #5569 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-31", "note": "Read whole: coherent Portuguese; all from the printed book, same matter as telegram 5. 14 of 15 cipher groups read, 1 hole. Scan not compared."},
@@ -904,7 +907,7 @@
     "summary": "Asks for Caetano Barbeito's appointment as court accountant, and an extension of the tax deadline because of the wine crisis."
    },
    {
-    "doc": "doc16", "reading_review": {"grade": "B", "by": "PR review of #5569 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-31", "note": "Read whole: coherent Portuguese; from the printed book; the person spoken to is open. 7 of 9 cipher groups read, 2 holes. Scan not compared."},
+    "doc": "doc16", "reading_review": {"grade": "A", "by": "PR review of #6071 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2027-01-02", "note": "Read whole: coherent Portuguese; one whole sentence, all from the printed book. 9 of 9 cipher groups read, 0 holes. Scan m0042 compared."},
     "label": "Telegram 16 (m0042), 28 FEV 1906, to Exmo Ministro dos Estrangeiros",
     "transcription": "transcription.txt",
     "decryption": "decryption.txt",
@@ -912,10 +915,10 @@
     "translation": "translation.md",
     "language": "pt",
     "state": "read",
-    "read_share": 0.778,
+    "read_share": 1.0,
     "cipher_words": 9,
-    "holes": 2,
-    "summary": "To the Foreign Minister: Pereira spoke to [...]; the answer is due tomorrow and probably unfavourable."
+    "holes": 0,
+    "summary": "To the Foreign Minister: Pereira spoke to Reid; the answer is due the day after tomorrow and probably unfavourable."
    },
    {
     "doc": "doc17", "reading_review": {"grade": "A", "by": "PR review of #5569 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-31", "note": "Read whole: coherent Portuguese; clerk's words and one group from the printed book. 21 of 21 cipher groups read, 0 holes. Scan not compared."},
@@ -947,9 +950,9 @@
    }
   ],
   "notes": "No image in the repository; the DigitArq scans are linked.",
-  "fraction_read": 0.956,
+  "fraction_read": 0.962,
   "fraction_read_method": "measured",
   "fraction_read_unit": "tokens",
-  "fraction_read_source": "verify.py: 303 of 317 code groups read (234 with the clerk's decode, 69 from the printed book); 14 holes."
+  "fraction_read_source": "verify.py: 305 of 317 code groups read (233 with the clerk's decode, 72 from the printed book); 12 holes."
  }
 }

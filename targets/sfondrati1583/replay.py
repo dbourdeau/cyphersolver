@@ -6,13 +6,13 @@ import importlib.util
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
-SUBS = ['items_5493', 'doria1585']
+SUBS = ['items_5493', 'items_7_9_15', 'doria1585']
 DIVIDED = False
 _s = importlib.util.spec_from_file_location('replay_olivares1585', HERE / 'olivares1585' / 'replay.py')
 _sub = importlib.util.module_from_spec(_s)
 _s.loader.exec_module(_sub)
 POLYPHONY = dict(_sub.POLYPHONY)
-SOURCES = {'key items_5493': 'items_5493/key.tsv', 'transcription items_5493': 'items_5493/transcription.txt', 'reading items_5493': 'items_5493/reading.md', 'key doria1585': 'doria1585/key.tsv', 'transcription doria1585': 'doria1585/transcription.txt', 'reading doria1585': 'doria1585/reading.md'}
+SOURCES = {'key items_5493': 'items_5493/key.tsv', 'transcription items_5493': 'items_5493/transcription.txt', 'reading items_5493': 'items_5493/reading.md', 'key doria1585': 'doria1585/key.tsv', 'transcription doria1585': 'doria1585/transcription.txt', 'reading doria1585': 'doria1585/reading.md', 'key items_7_9_15': 'items_7_9_15/key.tsv', 'transcription items_7_9_15': 'items_7_9_15/transcription.txt', 'reading items_7_9_15': 'items_7_9_15/reading.md'}
 SOURCES.update({k + ' olivares1585': ', '.join('olivares1585/' + x for x in v.split(', ')) for k, v in _sub.SOURCES.items()})
 
 

@@ -1,0 +1,352 @@
+{
+ "schema_version": 1,
+ "target": "meserve1900",
+ "title": "Harry F. Meserve, Unsan, to the American Legation in Seoul (\"Mining Seoul\"), three telegrams of 20 September, 1 and 2 October 1900, in the mining code of Moreing and Neal",
+ "documents": [
+  {
+   "id": "1900-09-20",
+   "read": "read",
+   "shelfmark": "NARA RG 84, Records of Foreign Service Posts, Korea; open-port telegram archive (jeonbo.omeka.net), item 387 (Imperial Korean Telegraphs no. 91)",
+   "date": "20 September 1900",
+   "year": 1900,
+   "country": "Korea",
+   "route": "Unsan -> Seoul",
+   "places": {
+    "from": "Unsan",
+    "to": "Seoul"
+   },
+   "language": "English",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment on the archive page was seen."
+   },
+   "length": {
+    "tokens": 8,
+    "distinct": 8,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription_1900-09-20.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://jeonbo.omeka.net/items/show/387",
+    "image_quality": "good",
+    "notes": "Compared with the page image at the review: agrees. The form is marked \"Repetition\"."
+   }
+  },
+  {
+   "id": "1900-10-01",
+   "read": "read",
+   "shelfmark": "NARA RG 84, Records of Foreign Service Posts, Korea; open-port telegram archive (jeonbo.omeka.net), item 35 (Imperial Korean Telegraphs no. 7)",
+   "date": "1 October 1900",
+   "year": 1900,
+   "country": "Korea",
+   "route": "Unsan -> Seoul",
+   "places": {
+    "from": "Unsan",
+    "to": "Seoul"
+   },
+   "language": "English",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment on the archive page was seen."
+   },
+   "length": {
+    "tokens": 24,
+    "distinct": 19,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription_1900-10-01.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://jeonbo.omeka.net/items/show/35",
+    "image_quality": "good",
+    "notes": "Compared with the page image at the review: agrees. sealegh and rancidety stand so on the form."
+   }
+  },
+  {
+   "id": "1900-10-02",
+   "read": "read",
+   "shelfmark": "NARA RG 84, Records of Foreign Service Posts, Korea; open-port telegram archive (jeonbo.omeka.net), item 36 (Imperial Korean Telegraphs no. 11)",
+   "date": "2 October 1900",
+   "year": 1900,
+   "country": "Korea",
+   "route": "Unsan -> Seoul",
+   "places": {
+    "from": "Unsan",
+    "to": "Seoul"
+   },
+   "language": "English",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "Second image of item 36: a typed sheet headed \"Translation.\" with the whole message."
+   },
+   "length": {
+    "tokens": 35,
+    "distinct": 34,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription_1900-10-02.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://jeonbo.omeka.net/items/show/36",
+    "image_quality": "good",
+    "notes": "Compared with the page image at the review: refreshful, not refreshfully as the contributor has it, and hipjaint."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "code"
+  ],
+  "summary": "Words of Moreing and Neal, The New General and Mining Telegraph Code (1891), each for a word or a phrase, in a text that is partly clear. Four blank words of the book's MESSAGE table (yapocks, yawning, yeanling, yeast) stand for persons and offices.",
+  "symbol_kind": "letters",
+  "distinct_symbols": 59,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": true
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "word_division": "kept"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "partial",
+   "where": "Item 36 has a typed decipherment of the time on its second image. For items 387 and 35 no earlier reading was found in this repository or on the archive page; other places were not searched at the review. Item 18 (26 September 1900) has a typed clear copy and is used as evidence for three names.",
+   "found": "during attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "published key",
+   "known plaintext",
+   "cleartext context"
+  ],
+  "attack": "published key",
+  "human_role": "Mikael Hammarlind sent the result, made with AI assistance. AI agents checked it against images and wrote it up. No person is known to have checked it for this project.",
+  "tools": [
+   "decode.py (this folder)",
+   "docs/_replay.py"
+  ],
+  "models": [
+   "AI assistants of the contributor, as named in the issues",
+   "AI agent (review for the maintainers)"
+  ],
+  "first_date": "2027-01-02",
+  "last_date": "2027-01-02"
+ },
+ "solution": [
+  {
+   "date": "2027-01-02",
+   "kind": "key from source",
+   "what": "Contributor: code words of item 387 matched to Moreing and Neal (1891); the book of 1888 fits worse (contributor's statement).",
+   "result": "worked",
+   "technique": [
+    "key matching"
+   ]
+  },
+  {
+   "date": "2027-01-02",
+   "kind": "crib",
+   "what": "Contributor: three private names (yapocks, yawning, yeanling) taken from item 18, a telegram of 26 September 1900 with its typed clear copy.",
+   "result": "worked",
+   "technique": [
+    "plaintext matching"
+   ]
+  },
+  {
+   "date": "2027-01-02",
+   "kind": "verification",
+   "what": "Review: images of items 387, 35, 36 and 18 opened; values looked up in the scanned text and on page images of the book. Item 36 has a second image with a typed translation of 1900, which the contributor had missed. It gives yeast = Hunt and confirms amblen, disentails and hipjaint.",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-02",
+   "kind": "reading",
+   "what": "Three readings written; decode.py --check and docs/_replay.py: 64 of 67 code words.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read",
+  "key": "recovered",
+  "method": "read after matching with key from external sources",
+  "method_basis": "A printed commercial code book was found to fit the telegrams. Three private names come from a telegram with a clear copy, one from the typed decipherment of item 36. The telegram of 2 October was already deciphered in 1900 (see parts).",
+  "key_evidence": "Moreing and Neal 1891 (archive.org newgeneralmining00morerich); typed clear copy of 26 September 1900 (jeonbo item 18, second image); typed translation of 2 October 1900 (item 36, second image).",
+  "key_file": [
+   "key.tsv"
+  ],
+  "contribution": [
+   "transcription"
+  ],
+  "fraction_read": 0.9552,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "64 of 67 code words in the three telegrams (decode.py --check).",
+  "verification": [
+   "contemporary decipherment",
+   "key confirms"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "hammarlind",
+    "role": "new cipher with solution",
+    "date": "2027-01-02",
+    "note": "Telegram of 20 September 1900: found, transcribed and deciphered (Mikael Hammarlind, AI-assisted research with Smilla (OpenAI)).",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/6089"
+   },
+   {
+    "who": "hammarlind",
+    "role": "new cipher with solution",
+    "date": "2027-01-02",
+    "note": "Telegram of 1 October 1900: found, transcribed and deciphered (AI-assisted research with Smilla (OpenAI)).",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/6090"
+   },
+   {
+    "who": "hammarlind",
+    "role": "new cipher with solution",
+    "date": "2027-01-02",
+    "note": "Telegram of 2 October 1900: transcription and check against the code book (with Muse (Meta AI)); DOI 10.5281/zenodo.25897343, CC BY 4.0.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/6134"
+   },
+   {
+    "who": "moreing-neal",
+    "role": "key or decipherment used",
+    "note": "The New General and Mining Telegraph Code, London 1891.",
+    "source": "https://archive.org/details/newgeneralmining00morerich"
+   },
+   {
+    "who": "contemporary",
+    "role": "prior solution",
+    "note": "Typed decipherment of the telegram of 2 October 1900, and typed clear copy of that of 26 September 1900, which gives three names. The typists are not named.",
+    "source": "https://jeonbo.omeka.net/items/show/36"
+   },
+   {
+    "who": "jeonbo",
+    "role": "pointer",
+    "note": "Scans of the telegrams.",
+    "source": "https://jeonbo.omeka.net/items/show/36"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "sealegh and rancidety (1 October)",
+    "blocker": "no-key-material",
+    "detail": "Corrected to Sealegs and Rancidity from the code book alone; no clear copy of this telegram is known here."
+   },
+   {
+    "item": "innpeepers (2 October)",
+    "blocker": "no-key-material",
+    "detail": "Not in the code book. Probably the clear word innkeepers; the typist of 1900 wrote \"confiscation in dwelling houses\"."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "1900-09-20",
+    "label": "Meserve to the Legation, Unsan, 20 September 1900",
+    "transcription": "transcription_1900-09-20.txt",
+    "decryption": "decryption_1900-09-20.txt",
+    "reading": "reading_1900-09-20.md",
+    "language": "en",
+    "state": "read",
+    "cipher_words": 8,
+    "holes": 0,
+    "read_share": 1.0,
+    "cipher_markup": "⟦⟧",
+    "summary": "C. A. Alm, a worker at the company's mill, has died of typhoid fever.",
+    "note": "8 of 8 code words as printed in the book.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #6089 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2027-01-02",
+     "note": "One clear sentence, every code word printed in the book as written."
+    }
+   },
+   {
+    "doc": "1900-10-01",
+    "label": "Meserve to the Legation, Unsan, 1 October 1900",
+    "transcription": "transcription_1900-10-01.txt",
+    "decryption": "decryption_1900-10-01.txt",
+    "reading": "reading_1900-10-01.md",
+    "language": "en",
+    "state": "read",
+    "cipher_words": 24,
+    "holes": 2,
+    "read_share": 0.9167,
+    "cipher_markup": "⟦⟧",
+    "summary": "Meserve has seen the governor of Yen Ben. The Koosung magistrate has taken the four men to his district, to examine them and report.",
+    "note": "22 of 24 code words; two words are corrected from the book alone and are open.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #6090 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2027-01-02",
+     "note": "Four coherent sentences about the arrest of the four men; two corrected words."
+    }
+   },
+   {
+    "doc": "1900-10-02",
+    "label": "Meserve to the Legation, Unsan, 2 October 1900",
+    "transcription": "transcription_1900-10-02.txt",
+    "decryption": "decryption_1900-10-02.txt",
+    "reading": "reading_1900-10-02.md",
+    "language": "en",
+    "state": "read",
+    "cipher_words": 35,
+    "holes": 1,
+    "read_share": 0.9714,
+    "cipher_markup": "⟦⟧",
+    "summary": "After the murder of Bland, Meserve asks for an edict against the sale of whiskey on the mining concession, with heavy penalties.",
+    "note": "34 of 35 code words. Already deciphered in 1900: the typed translation is on the same archive page.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #6134 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2027-01-02",
+     "note": "Coherent, and the same as the typed decipherment of 1900 apart from one word."
+    },
+    "contemporary": "contemporary_1900-10-02.txt"
+   }
+  ],
+  "parts": [
+   {
+    "label": "Telegrams of 20 September and 1 October 1900",
+    "records": "items 387, 35",
+    "method": "read after matching with key from external sources",
+    "extent": "complete",
+    "basis": "Printed code book matched; names from a telegram with a clear copy. 30 of 32 code words."
+   },
+   {
+    "label": "Telegram of 2 October 1900",
+    "records": "item 36",
+    "method": "read from existing decipherment",
+    "extent": "complete",
+    "basis": "A typed translation of 1900 is the second image of the item. The code book gives the same text independently. 34 of 35 code words."
+   }
+  ]
+ }
+}

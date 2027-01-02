@@ -1,0 +1,3 @@
+# 28 February 1918, no. 18, Gov. Agustín Millán, Toluca, to Venustiano Carranza
+
+Allow me to confirm my telegram of yesterday, and to report to you the following facts, which may well be put down to the circumstances I set out in that message. Yesterday at midday some soldiers of the garrison here robbed several sellers in the public markets of their goods. An alarming rumour went about that the garrison itself had given itself up to unbridled looting; this made almost all the business houses shut their doors, and most of the inhabitants went home. This makes me insist to you, with all respect, that if possible the treasury office be supplied with funds.

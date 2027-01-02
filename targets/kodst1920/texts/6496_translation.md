@@ -4,4 +4,4 @@ Translation of 6496_reading.md (catalogue 6496, disp. 31889, 30 Jul 1920). Squar
 
 ## Translation
 
-[…] z […]ski[m] (with or from […]ski: z takes both senses, and the case ending is supplied) has [so far] not arrived. Answer our no. […] [15] […]/2: [when] […]n (an unread unit, then the letter n, which ends the text)
+[…] z […]ski[m] (with or from […]ski: z takes both senses, and the case ending is supplied) has [so far] not arrived. Answer our no. […] [15] […]/2: when […]n (an unread unit, then the letter n, which ends the text)

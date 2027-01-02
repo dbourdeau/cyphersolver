@@ -122,7 +122,7 @@
     "closed": "Cipher B (Rome 1664) carries contemporary interlinear glosses over some numeric groups on m0062 and m0063, a partial decipherment on the leaf; cipher A is read by this project's key (targets/sande1660), not prior art. Session may keep cipher B open for the unglossed numbers."
    },
    "restored_from": "removed_2026-11-02 #390",
-   "open": "Cipher B, numeric passages in Portuguese letters; located, not attacked (targets/sande1660). Cipher A is a separate key, recovered here and tracked in that target.",
+   "open": "Cipher B, numeric passages in Portuguese letters; glossed runs read, most not transcribed (targets/sande1664). Cipher A is a separate key, recovered here and tracked in that target.",
    "needs": "The extent of cipher B: only m0063 was viewed, and the neighbouring leaves are listed as probable. The keys of catalogue 388 and 384 are not digitised."
   },
   {
@@ -39621,7 +39621,7 @@
   },
   {
    "id": 2330,
-   "counted": true,
+   "counted": false,
    "year": 1554,
    "date": "May-June 1554",
    "title": "Three unattributed figure-cipher pieces of May-June 1554 (Mediceo 426-427: \"Informazioni\", \"Biglietto\", \"Lettera in cifra\"), bare",
@@ -39710,7 +39710,7 @@
     "verdict": "partly_read",
     "closed": "426 c. 160 has its contemporary decipherment at c. 159 (a draft decoding seen on the image, and inventory vol. VI filza 426 n. 14: 'A c. 159 decodifica di c. 160'). 427 c. 48 and c. 237 stay bare and could be re-filed together as their own lead, with 427 cc. 37-38 (lead 2325) as a probable key source."
    },
-   "outcome": "attempted, open: 427 c. 48r read in part (91 of 101 cipher words on the contributor's marks) and 427 c. 237r decoded, not read, in the babbi1555 figure cipher with added values not yet tested, targets/babbi1555/lead2330 (Jason Alan Merchant, issue #1650); 426 c. 160 not attempted"
+   "outcome": "worked (2 Jan 2027): 427 c. 48r deciphered, 91 of 101 words, and c. 237r decoded, not read, in targets/babbi1555; 426 c. 160 is in the Pavia key (targets/pavia1548)"
   },
   {
    "id": 2334,
@@ -39963,7 +39963,7 @@
   },
   {
    "id": 2347,
-   "counted": true,
+   "counted": false,
    "year": 1555,
    "date": "[May 1551] - [Apr 1555]",
    "title": "Francesco Babbi's cipher avvisi from Ferrara, 1551-1555: three full pages of figures, bare; a decipherment of his system exists",
@@ -40064,7 +40064,8 @@
     "duplicates": "known.py on 'Babbi', the three shelfmarks and 'Francesco Babbi': only this lead and its sweep files; no catalogue entry, other lead or target.",
     "verdict": "partly_read",
     "closed": "444 c. 127 has its contemporary decipherment on the slip c. 126 filed in front of it (decipherer's hand, no salutation or signature, Ferrara news addressed to 'V. Ecc.a'; judged from form, hand and length against the 445 cc. 367/368 pair, not group by group). 402 A c. 675 and 445 c. 386 stay bare and could be re-filed as their own lead, with 444 cc. 126/127 and 445 cc. 367/368 as key material."
-   }
+   },
+   "outcome": "deciphered in part (targets/babbi1555, 2 Jan 2027): 445 c. 386r 106 of 116 words, 402 A c. 675r 167 of 175; 444 c. 127r was deciphered at the time (c. 126r)"
   },
   {
    "id": 2349,
@@ -94880,7 +94881,7 @@
   },
   {
    "id": 13194,
-   "counted": true,
+   "counted": false,
    "title": "Cipher letter written on a linen cloth, Simancas MPD,44,58 (from Estado, legajo 2851)",
    "year": 1588,
    "date": "between 1588 and 1621 (archive)",
@@ -94937,7 +94938,53 @@
    "access": "online",
    "why": "A cipher letter on cloth is a rare object; it was shown in the exhibition on secret services and cipher writing in the Spanish Monarchy.",
    "score_note": "Two copies of six lines agree at only 60% of the signs, so a better image comes first.",
-   "verify": "The searches marked as not done in the vetting block, the key check, and a sharper image."
+   "verify": "The searches marked as not done in the vetting block, the key check, and a sharper image.",
+   "outcome": "solved (targets/telasimancas1588, 2 Jan 2027): key recovered from the ciphertext alone by Dragynrain (issue #6117), 266 of 314 words"
+  },
+  {
+   "id": 13196,
+   "counted": true,
+   "year": 1814,
+   "date": "1814-05-26",
+   "title": "Letter from Bermuda to Viscount Melville with enclosures: a dispatch in cipher, and a copy of Robert Barclay's letter of 1 Apr 1814 'the original of which was in cipher'",
+   "correspondents": "[writer at Bermuda, probably Vice-Admiral Sir Alexander Cochrane; signature not yet seen] -> Robert Saunders Dundas, 2nd Viscount Melville (First Lord of the Admiralty)",
+   "place": "Bermuda",
+   "language": "English",
+   "region": "Americas",
+   "period": "1801-1900",
+   "shelfmark": "Lilly Library, War of 1812 mss., 1776-1879, item InU-Li-VAC1213_aspace_VAC1213-01508",
+   "folio_note": "Enclosures per catalogue: duplicate letter 27 May 1814 (6 p.); extract from a confidential friend to Sir [Alexander?] Cochrane (2 p.); 'a dispatch in cipher' (1 p.); Robert Barclay's letter of 1 Apr 1814 (3 p.), 'the original of which was in cipher'",
+   "cls": "B",
+   "status": "lead: digitised (23 images); the covering letter is in clear; the 1 p. cipher dispatch not yet seen",
+   "why": "British naval intelligence from Bermuda in the last year of the War of 1812; the Barclay copy is a possible clear text for a cipher system that the cipher dispatch may also use",
+   "importance": 3,
+   "solvability": 2,
+   "difficulty": 4,
+   "score_note": "Scored by the maintainers from the catalogue description; the cipher page has not been seen",
+   "verify": "Open the rest of the 23 images (from image 6 on) to find the 1 p. cipher dispatch and the Barclay copy; then check TNA ADM 1 / NMM for the same dispatch",
+   "links": [
+    {
+     "label": "Finding aid, item VAC1213-01508",
+     "href": "https://archives.iu.edu/catalog/InU-Li-VAC1213_aspace_VAC1213-01508"
+    },
+    {
+     "label": "Scans, 23 images",
+     "href": "https://digitalcollections.iu.edu/concern/archival_materials/r207v756g"
+    },
+    {
+     "label": "IIIF manifest",
+     "href": "https://digitalcollections.iu.edu/concern/archival_materials/r207v756g/manifest"
+    }
+   ],
+   "seen": "catalogue",
+   "seen_note": "images 1-5 of 23, 2027-01-02: a typed cover note (the letter discusses 'the political effects of the blockade; the raid on New London, Connecticut; and spy money') and the covering letter, in clear, which opens 'I enclose your Lordship a Despatch in Cypher'. The image server (iiif.uits.iu.edu) then stopped answering; one retry later also failed, so images 6-23 were not seen",
+   "source": "archives.iu.edu (Gemini search, Claude check)",
+   "prior_art": "none found in catalogue.json, research/leads.json, RESULTS.md or targets/ (searched Cochrane, Melville, VAC1213, 'War of 1812 mss.'; Barclay hits are Jefferson's Barclay, unrelated). Printed editions and Cryptiana not searched",
+   "needs_archive_scan": "no",
+   "access_note": "digitised: IIIF manifest with 23 canvases on digitalcollections.iu.edu; images from iiif.uits.iu.edu",
+   "decode_ids": [],
+   "ark": "",
+   "scored": "sweep"
   }
  ]
 }

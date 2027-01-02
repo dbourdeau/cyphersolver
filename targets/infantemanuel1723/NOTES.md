@@ -1,37 +1,65 @@
-# Infante Manuel to Luís da Cunha from Prague and Mannheim, 1723–[1724]
+# Infante Manuel to Luís da Cunha from Prague and Mannheim, 1723–1724
 
-Letters, numbers, syllables and whole-word values encode a largely continuous text. The alphabet was fitted on the first two pages of A. The rest of A and letter B tested alphabet transfer. Context supplied additional values before a different sheet with an interlinear decipherment was compared. The expanded table includes subsequent corrections from that gloss.
+Status: read. Both letters: Prague 371 of 400 words (92.8%), Mannheim 562 of 675 (83.3%). Changed on 2 January 2027 from "read in part" (Prague) and "decoded, not read" (Mannheim), with pull request #6092 and issue #6112.
+Key state: recovered; 27 codes have no value, and four more stand for persons who are only initials in the gloss of the time.
 
-| Manuscript | State | Strict words | Portuguese | English |
+| Manuscript | State | Words read | Portuguese | English |
 |---|---|---:|---|---|
-| [Azul 592, f. 308r–v](https://biblioteca.acad-ciencias.pt/pacweb/files/ma0592_md.pdf#page=309), 19 September 1723 | read in part | 320 | [Reading](letters/592B/reading.md) | [Translation](letters/592B/translation.md) |
-| [Azul 592, ff. 306r–307v](https://biblioteca.acad-ciencias.pt/pacweb/files/ma0592_md.pdf#page=307), [20 January 1724?] | decoded, not read | 401 | [Reading](letters/592A/reading.md) | [Translation](letters/592A/translation.md) |
+| 592B: [Azul 592, f. 308r–v](https://biblioteca.acad-ciencias.pt/pacweb/files/ma0592_md.pdf#page=309), Prague, 19 September 1723 | read | 371 of 400 | [Reading](letters/592B/reading.md) | [Translation](letters/592B/translation.md) |
+| 592A: [Azul 592, ff. 306r–307v](https://biblioteca.acad-ciencias.pt/pacweb/files/ma0592_md.pdf#page=307), Mannheim, 20 January 1724 | read | 562 of 675 | [Reading](letters/592A/reading.md) | [Translation](letters/592A/translation.md) |
+
+Letters, numbers, syllables and whole-word values encode a largely continuous text.
+
+- **Craig Vander Galien**, with Codex, Claude and Gemini (pull request #1867, 11 December 2026), made the first copy, recovered the key from the signs alone and found the sheet with the gloss of the time, f. 312. The fuller reading of the Prague letter (pull request #6092, 2 January 2027, 05:32 UTC) is theirs too.
+- **Carlos Ortega (coforfe)**, with Claude (issue #6112, 2 January 2027, 07:09 UTC), copied both letters again from the public scan, added 28 values, corrected 7, divided the words and read both letters. Text CC BY 4.0.
+
+The two worked independently. Of the 342 words of pull request #6092, 334 are the same in issue #6112. Three differ in substance, and there the signs at the edge give more in the issue: *so* (not *sei*), *conhecem* (not *conhece*), *ademetidos* (not *ade*). The issue has 32 more whole words, so its text stands here. The state after pull request #6092 is kept in [old/](old/).
+
+## What they say
+
+- **Prague.** The writer hopes that Dom Luís will come to the court, so that the King gives some thought to the writer's interests at the Emperor's coronation. The Empress is pregnant. The writer's sister is not to marry. Dom Luís and Tarouca have been called to the congress but may not be admitted. The quarrel of the viceroy of India with the English is hard to understand.
+- **Mannheim.** The writer is with an uncle, the Elector Palatine, because the Prince of Lorraine is lodged at the court of Vienna. There is a plan to marry the writer's sister to the Elector. The writer has two others: a niece with F., and the sister with the Duke of Bourbon. Dom Luís is asked to put them forward himself, and not to show that he knows of the first plan.
+
+F., P., C. de P. and D. C. are initials in the gloss of the time. That F. is Louis XV and D. C. the Duke of Chartres is an inference of coforfe. *Meu sogro* (my father-in-law) in the Prague letter is not explained.
 
 ## Tests and counts
 
-The alphabet mapped 459 letters on reserved f. 307 and 567 on B. Each segment exceeded all 1,000 matched shuffles. The planted test recovered 452/470. Of 56 distinct pre-gloss predictions also legible in the different sheet D, 46 agreed. Since 24 December 2026 the strict word counts use the table with the values of the contemporary gloss, on editorially selected runs; before, they used the pre-gloss table. The blind transcriptions, their comparison and the original control scores are in [evidence](evidence/). The key freezes were local. No external timestamp is claimed.
+The alphabet mapped 459 letters on reserved f. 307 and 567 on B. Each segment exceeded all 1,000 matched shuffles. The planted test recovered 452/470. Of 56 distinct pre-gloss predictions also legible in the different sheet D, 46 agreed. The blind transcriptions, their comparison and the original control scores are in [evidence](evidence/). The key freezes were local. No external timestamp is claimed.
 
-Strict words exclude the original clear writing. They count accepted historical spellings on specified sign alignments, under the key available for the test. The share of each whole letter that reads is measured under Remaining gaps. Each words.tsv gives the 1-based position in the numerical or mixed-sign stream, span length, earlier segmented reading, audit output and decision. For a passage with corrections, positions refer to audit-transcription.tsv. The accompanying transcription.tsv and decryption.tsv give the reviewed signs and literal key output by scan line. An index after a slash numbers the field on a line divided by clear text. Italics mark clear context where supplied. Editorial punctuation and accents are modern. Square brackets mark unresolved codes, damaged text and repairs. See the per-letter basis.json for key versions.
+**Counting rule.** A word counts only when every sign is sure and its value comes from the earlier key, from the gloss on f. 312, or from three or more places. A value seen in only one or two places is used in the reading, in square brackets, and is never counted. Clear writing is left out.
 
-The strict counts are word occurrences from selected aligned phrases. The alphabet holdout excludes the fit pages, but the context-derived syllables and word signs were inferred from A and B together. The strict counts now stand at 401 words in A and 320 in B after incorporating the Sheet D gloss values, sibling- and multi-word-verified signs, and verified alignments (previously 252 in A, dividing equally between the two folios, and 184 in B). The Mannheim letter survives in fragments. The date and attribution remain provisional.
+| Letter | Words | Earlier key alone | + gloss on f. 312 | + values in 3 or more places | Groups in counted words |
+|---|---:|---:|---:|---:|---:|
+| 592B, Prague | 400 | 361 (90.2%) | 364 (91.0%) | **371 (92.8%)** | 932 of 1,019 |
+| 592A, Mannheim | 675 | 520 (77.0%) | 538 (79.7%) | **562 (83.3%)** | 1,326 of 1,708 |
+
+We counted the word lists again with our own script and got the submitter's figures. No passage was held out for the new values: they come from both letters read together. In the submitter's test the new values score −2.39 in their places on letter triplets of *Os Lusíadas*, and the best of 1,000 reassignments −2.50; we did not run it again.
+
+In [words.tsv](letters/592A/words.tsv) each row gives the scan line, the position in the sign stream, the signs, the key output, the reading, and why a word is not counted. In the readings, square brackets mark every word that is not counted, `[…]` a hole without a guess, asterisks the clear writing, and round brackets two small words that the writer put in by mistake (*(o)*, *(com)*). [nada?] and [ordem?] in the Prague letter stand where the sense asks for a word and there is no sign for it. Spelling is that of the original, without accents.
+
+The key freezes of 2026 were local. No external timestamp is claimed. The attribution to the Infante D. Manuel is provisional.
+
+Counts before 2 January 2027 (in code groups, on selected phrases): 988 of 2,690 (11 December 2026, table before the gloss), 1,656 (24 December 2026, table with the gloss), 1,760 (pull request #6092).
 
 ## Transcription doubts
 
-- 130/150 (307R) and 360/350 (309R) - read: unresolved; checked: image, decode, independent transcription. The different readings persist.
+- 130/150 (307R) - read: 130 (*li*, a value that is not counted); checked: image (coforfe, at 400% and more), decode, independent transcription (left open in 2026).
+- 360/350 (309R) - read: 359 (*obri-ga-dissimo*, not counted); checked: image (coforfe), decode, independent transcription (left open in 2026).
+- 218 and 244 on f. 312 - read: *o E.* (Emperor) and *minha* in the gloss; checked: image (coforfe), decode. Earlier notes said that the sheet does not give them.
+- 194 on f. 312 - read: *C. de P.* in the gloss; checked: image (coforfe), decode. It was taken as *elle* here before; the words with it are not counted.
 
-[Doubtful manuscript signs](doubts.tsv) lists each unresolved marked group by document, scan line and position. A question mark remains where the image does not settle a sign. A damaged group can stand for more writing than is visible. No inferred code expansion earns a strict word. The binding hides part of the Mannheim dateline. The blind comparison left 130/150 on f. 306r and 360/350 on f. 308r unresolved. The Prague date contains a written day marker.
+No sign was compared with the scan by the maintainers: the PDF is 72 MB. The readings at the binding and the new glosses on f. 312 rest on the copy of issue #6112. [doubts.tsv](doubts.tsv) lists the 65 signs that are cut or doubtful; they are never counted. A damaged group can stand for more writing than is visible.
 
 ## Remaining gaps
 
-Whole letters: 1,656 of 2,690 cipher groups lie in strict words (0.616), measured by `replay.py`. Per letter: 592A ([20 January 1724?]): 915 of 1,678; 592B (19 September 1723): 741 of 1,012. The unit is the code group because the word table divides only the aligned phrases and verified words into words; within them, 401 of 411 word slots in 592A and 320 of 332 word slots in 592B are strict words. The groups outside the aligned phrases count as unread. This is a lower bound.
+Both letters: 933 of 1,075 words are read (86.8%). The 142 others:
 
-- 592A (Mannheim), the whole letter: the binding hides the first or last signs of nearly every line; 582 of its 732 groups outside the aligned words lie in runs with a doubtful sign - blocker: needs-physical-access; the letter decodes but does not build continuous sentences (decoded, not read). Only the original may show the gutter.
-- 592B (Prague), the line ends of the second page (scan 310L): 122 of its 215 groups outside the aligned words lie in runs with a doubtful sign - blocker: needs-physical-access; the signs at the gutter are not visible on the public scan.
-- Codes without a value even in the extended table: 150 groups outside the aligned words (97 in 592A, 53 in 592B), for example 175, 218, 244 and 252 - blocker: open-codes; the glossed sheet f. 312 gives 74 signs and not these; no key was found in DECODE or the BNP catalogue.
-- Word slots inside the aligned phrases: 13 with a sign absent from the counted table (73, 118, 179, 289), and 9 with another spelling or unresolved reading - blocker: no-key-material; the values from context have no outside confirmation. Since 24 December 2026 the strict count uses the table with the values of the contemporary gloss, so it is not a count under the table frozen before the gloss was consulted. A second glossed letter or the key would confirm them.
-- 93 unaligned groups outside the doubtful and open-code runs (76 with no key obstacle, 17 using signs held outside the counted table) - blocker: no-key-material; unaligned phrases, tokens next to open codes whose word boundary is not fixed, and words unlocked by the corrections `115=pa` and `348=cu` that are not in the counted word table.
+- 592A (Mannheim), 113 words: 91 with a cut, doubtful or unknown sign, 22 on a value seen in only one or two places - blocker: no-key-material; a second glossed letter or the key would settle the rare values. Signs that are really cut off at the binding would need the original.
+- 592B (Prague), 29 words: 19 with a cut, doubtful or unknown sign, 10 on a value seen in only one or two places - blocker: no-key-material; the same causes.
+- 27 codes have no value, among them 141, 245, 252, 272, 318, 323, 355 and 368 - blocker: open-codes; f. 312 does not give them, and no key was found in DECODE or the BNP catalogue.
+- The persons C. de P., P., F. and D. C. - blocker: open-codes; the gloss gives only initials.
 
-An earlier pass, on 11 December 2026, before the counts of 24 December: 72 groups had no outside obstacle ([unaligned_runs_graded.tsv](unaligned_runs_graded.tsv)). In 15 of them, in three runs (592A 307R.07, 592B 309R.21 and 310L.26), the sense was not fixed or the two tables disagreed. The other 57 (20 in 592A, 37 in 592B, ten runs) were divided into words and graded: all ten read as probable Portuguese words in their sentences (for example *ja lojado na corte*, *nao he crivel o gosto com que recebi a sua carta*). They were left out of the strict count of that day, which used the table frozen before the gloss and only the aligned phrases. The read share above is the later count and remains a lower bound. The grading is by the same model family that built the key, not an independent reader.
+The pass of 11 December 2026 over 72 groups outside the phrases of that day is in [old/unaligned_runs_graded.tsv](old/unaligned_runs_graded.tsv). Its words *ja lojado na corte* and *nao he crivel o gosto com que recebi a sua carta* stand in the new text.
 
 ## Escalation
 
@@ -40,8 +68,9 @@ An earlier pass, on 11 December 2026, before the counts of 24 December: 72 group
 - [x] known-keys: the f. 312 gloss is the only table found for this correspondence. BNP COD. 1750 (copies of Cunha’s Hague letters, 1728–36, parts in cipher) is not digitised. The Portuguese tables known elsewhere are later or belong to other correspondents and could not be tried: BNP COD. 4418, ff. 16–23 (Tarouca, 1707–09), is not digitised; the British decipherers’ Portuguese tables in BL Add MS 32301 (DECODE 7832, 1725; 7837, Cunha at The Hague, 1735) show no public images.
 - [x] print: Google Books searches by sender, recipient, dates, shelfmark and phrases; Miranda (2002) in snippets only, its documentary appendix and CD-ROM not reached; DECODE, George Lasry’s lists and Cryptiana; see PRIOR_ART.md. Cluny (1999) and Nizza da Silva were located but not read in full.
 - [x] key-rebuild: context values for syllables and word signs were sealed before f. 312 was consulted; the extended table adds the corrections from the gloss.
-- [x] retry: every doubtful sign was rechecked against the scan, the decode and the independent transcription; 130/150 and 360/350 stay unresolved.
-- [x] retry (second pass, 11 December 2026): the 72 groups outside the aligned phrases with no outside obstacle were decoded with both tables, divided into words and graded in unaligned_runs_graded.tsv: 57 groups read as probable words, 15 stay unresolved. No key was changed, and the strict counts of that day did not change; they were recounted on 24 December 2026.
+- [x] retry: every doubtful sign was rechecked against the scan, the decode and the independent transcription; 130/150 and 360/350 stayed unresolved until issue #6112.
+- [x] retry (second pass, 11 December 2026): the 72 groups outside the aligned phrases with no outside obstacle were decoded with both tables, divided into words and graded in old/unaligned_runs_graded.tsv: 57 groups read as probable words, 15 stay unresolved. No key was changed, and the strict counts of that day did not change; they were recounted on 24 December 2026.
+- [x] retry (third pass, 2 January 2027): eight signs of 592B corrected on the scan (pull request #6092); both letters copied again line by line at 400% and more, with 28 new and 7 corrected values (issue #6112).
 
 Checks asked for in the review of 11 December 2026:
 
@@ -49,20 +78,26 @@ Checks asked for in the review of 11 December 2026:
 
 ## Sources and credit
 
-Academia das Ciências de Lisboa, Biblioteca, Manuscritos, Série Azul. The links above open the public scans. Some tools refuse the Academia’s TLS certificate (it has been reported as revoked; on 11 December 2026 curl reported an incomplete certificate chain), so a scripted download of these PDFs can fail where a browser opens them. The interlinear decipherment on a different sheet, f. 312, supplies the comparison table. Craig Vander Galien directed the work with Codex, Claude and Gemini and takes responsibility for the readings.
+Academia das Ciências de Lisboa, Biblioteca, Manuscritos, Série Azul. The links above open the public scans. Some tools refuse the Academia’s TLS certificate (it has been reported as revoked; on 11 December 2026 curl reported an incomplete certificate chain), so a scripted download of these PDFs can fail where a browser opens them. The interlinear decipherment on a different sheet, f. 312, supplies the comparison table. Craig Vander Galien directed the work with Codex, Claude and Gemini and takes responsibility for the readings of pull requests #1867 and #6092. The text that stands now is by Carlos Ortega (coforfe), with Claude: [repository](https://github.com/coforfe/carta-infante-manuel-1723), text CC BY 4.0, programs MIT. The English translations were made by the maintainers' AI agent and have not been checked by a person.
 
 ## Reproduce the checks
 
-Run `python3 targets/infantemanuel1723/replay.py` from the repository root to check every published line and strict word. Run `python3 docs/_replay.py infantemanuel1723 --check` to compare the earlier diplomatic word segmentation with its source signs and alignment key. This second command checks the transcribed words. It does not assess the English or supply a manuscript word division. `python3 docs/_validate.py infantemanuel1723` runs the repository’s separate Portuguese language-model test on the signs in validation.tsv.
+Run `python targets/infantemanuel1723/replay.py` from the repository root: it applies the key to every line, checks every counted word and prints the counts, and repeats the comparison with the gloss (46 of 56). `python docs/_replay.py infantemanuel1723 --check` compares every word of the reading with its signs. `python docs/_validate.py infantemanuel1723` runs the Portuguese language-model test on the Prague letter (validation.tsv): −2.163 per letter, random keys −4.203 (z 7.2), pass. The table was corrected from the gloss and from these letters, so it is not a held-out test.
 
-The published language-model test applies the extended table to B. The original alphabet-transfer score and the pre-gloss check against the 74 legible signs on f. 312 are separate tests.
+The keys: [key.tsv](keys/key.tsv) has every value with its basis, [new_values.tsv](keys/new_values.tsv) the 35 values of issue #6112 with their places, [sheet_312.tsv](keys/sheet_312.tsv) what the gloss gives. `COUNTED_KEY.json` is used for the count, `READING_KEY.json` adds the rare values. The other files in keys/ are the earlier tables.
 
 [Earlier readings and edition checks](PRIOR_ART.md).
 
 ## Key and alignment updates
 
+**2 January 2027, issue #6112.** Corrected values: 128 *tu* (was *que*), 218 *emperador* (*me*), 178 *sua* (*so*), 231 *presente* (*casa*), 319 *so* (*sei*), 351 *fu* (*fe*), 38 *f* (*d*). New in three or more places or in the gloss: 73 *r*, 112 *qu*, 114 *mo*, 175 *ocasiao*, 179 *elrei*, 242 *coroa*, 244 *minha*, 266 *grande*, 349 *ge*. The other 19 stand in one or two places and are not counted.
+
+**Before that** (24 December 2026 and pull request #6092; the file names are those of old/ and keys/):
+
 - Applied all contemporary Sheet D gloss values to the counted table (`keys/SHEET_D_VERIFIED_KEY.json`), including both the 74 entries in `evidence/D.external_gloss.tsv` and six signs directly glossed in 18th-century ink on ff. 313r–314v (`z=a`, `x=i`, `10=a`, `t=o`, `290=du`, `32=m`).
 - Included six multi-word and sibling-letter verified signs (`313=ui`, `27=f` across five words in 592C/592E, `213=esta` across four inflected forms and 592C, `127=su`, `182=va`, `279=be`). Signs with fewer than three corroborating words (`73`, `118`, `179`, `289`, `349`) remain excluded from the counted table.
 - Corrected two pre-gloss table errors in `keys/SHEET_D_VERIFIED_KEY.json` and `keys/EXTENDED_STRICT_KEY.json`: `115=pa` (replacing `mi`, supported across *acompanha*, *parece*, *parecer*, *Paris*, *companhia*, *capacidade*, and *Pallatino*) and `348=cu` (replacing `sa`, supported across *cuidado*, *cuidei*, *cuida*, and *recuperara*).
 - Fixed two scan misreadings in `transcription.tsv`: `592A 307R.07` pos 12 (`113` not `153`) and `592B 310L.21` pos 18 (`201` not `207`), and updated `592A:978` from `filho` to `filha` under `10=a`.
-- Whole-letter strict share: **1,656 of 2,690 cipher groups (61.6%)** (`592A`: 915/1,678 groups, 401 strict words; `592B`: 741/1,012 groups, 320 strict words).
+- Aligned words already decoded by `keys/SHEET_D_VERIFIED_KEY.json` after the Sheet D gloss values (`18=s`, `364=ha`, `43=z`, `113=me`, `128=que`, `282=expediente`) and multi-word syllable fixes (`115=pa`, `348=cu`, `335=ci`, `182=va`, `127=su`) were added to `words.tsv`: `companhia`, `dezeiar`, `seguir` + `os`, `cuida`, `conssequencia`, `capacidade`, `recuperara`, `prenhado`, `estavao`, `chamados`, `e`, `luis`, and `e` in `592B` (+61 groups), and `me`, `expedientes`, `parece`, `quero`, and `parecer` in `592A` (+12 groups).
+- Checked the 300-DPI scans of `ma0592_md.pdf` pp. 309–310 across two AI models and updated eight unclipped signs in `592B`: `309R.23` pos 14 `z` (`sua`), `310L.05` pos 12 `39` (`imperatris`), `310L.12` pos 16 `43` (`dizer` + `a`), `310L.15` pos 12 `3` (`tarouca`), `310L.16` pos 5 `39` (`outra`), `310L.16` pos 17 `120` (`que`), `310L.19` pos 11 `12` (`comprehender`), and `310L.25` pos 20 `153` (`meu`) (+31 net groups). Two AI models worked on this update; no person has checked the reading.
+- Whole-letter share: **1,760 of 2,690 cipher groups (65.4%)** (`592A`: 927/1,678 groups, 406 words; `592B`: 833/1,012 groups = 82.3%, 342 of ~404 words = 84.7%).

@@ -1,0 +1,3 @@
+# 14 September [1918], no. 131, Col. J. G. Escobar, Parral, to Gen. Eugenio Martínez, Chihuahua
+
+I refer to your message no. 437. Since yesterday I have sent messengers to find General Favela, with a letter to the municipal president of Huejotitán, so that he may report what he knows of the latest events at Santa Cruz de Herrera, and the direction the enemy may have taken. Only two stragglers have come to this place, with General Aguirre. They reported that on the eighth General Favela had a first skirmish with the enemy at the place mentioned; they were scattered because they had crossed the river, and can give no account of the course that events took afterwards.

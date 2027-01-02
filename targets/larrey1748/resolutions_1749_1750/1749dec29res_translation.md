@@ -1,0 +1,12 @@
+# States General to De Larrey, 29 December 1749: English translation of the parts in cipher
+# Words in brackets in 1749dec29res_reading.md are translated from the clear text of the time.
+
+[in cipher] But that no exact instruction on this ought to be given to Mr de Larrey, since one could then fall again into long delays, by which apparently little advantage would be gained if the Court of France does not at once show itself inclined to satisfy the State on this point; and that one can insist on it all the less strongly because France, if it makes good the value of the metal and the leakage and pays the costs of casting besides, would in effect be giving the State new artillery in place of artillery that was partly old and defective.
+
+[in cipher] Further, that Mr de Larrey shall be written to that Their High Mightinesses trust him not to fail to do his best to obtain a suitable compensation for the above costs of casting; that the Marquis de Puisieux declared himself favourable to it long ago, according to what Mr de Larrey wrote about it on 20 February last to the griffier Fagel and also to General van Burmania; but that Their High Mightinesses nevertheless authorise him to give up that addition if he cannot obtain it with a good grace, provided that the above sums already settled are paid promptly.
+
+That Their High Mightinesses will be content for the payment to him to be made either in money or in bills of exchange.
+
+That in the first case he shall remit the sums he receives, to the best profit of the country, to the receiver-general of the Union, van Hogendorp, in bills on the good houses at Amsterdam or Rotterdam, sending the bills directly to the said receiver-general and at the same time informing the Council of State.
+
+That in the last case he shall require that the bills be drawn on the houses of Pels or Clifford at Amsterdam, payable to the said receiver-general, and see to it that the rate of exchange is set in a reasonable way. If this is done, Their High Mightinesses think that this way of payment would be the most advantageous for the State and the easiest for Mr de Larrey. In this case, when he gives his receipt, he shall take the precaution of stating in it what bills he has received, and in particular that the Republic will be satisfied only after the bills have been paid. He shall send these bills, in the same way as before, to the said receiver-general and at the same time inform the Council of State.

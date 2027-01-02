@@ -4,6 +4,7 @@
     python3 targets/macdonald1890_caron/replay.py           # this file: hashes, key arithmetic, decryption, word counts
 
 The telegram probably of 21 July 1890 from Sir John A. Macdonald to Sir Adolphe Caron has one clear sentence and eleven code words.
+The telegram of 1 March 1891 from Victor Chateauvert to Macdonald has two clear sentences and four code words.
 A code word is one word of Slater's Telegraphic Code; key.tsv gives, for each word as it stands on the document, the
 Slater word, its printed number, the private number and the plain word printed at code number - private number. The
 cipher marks word division (one code word, one plain word), so DIVIDED is True. Only the message body is replayed:
@@ -13,7 +14,8 @@ import os, re, sys, json, hashlib
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 # (doc tag, label, first and last body line of the transcription, 1-based, comment lines not counted)
-DOCS = [('caron', 'Macdonald to Caron, probably 21 July 1890', (3, 6))]
+DOCS = [('caron', 'Macdonald to Caron, probably 21 July 1890', (3, 6)),
+        ('chateauvert', 'Chateauvert to Macdonald, 1 March 1891', (3, 4))]
 DIVIDED = True
 POLYPHONY = {}
 SOURCES = {'key': 'key.tsv', 'transcription': ', '.join(f'transcription_{d}.txt' for d, _, _ in DOCS),
@@ -98,7 +100,7 @@ def key_output(doc):
     """The transcription with every code word replaced by the key's plain word in capitals, line by line."""
     by = {}
     for li, t, row in tokens(doc):
-        by.setdefault(li, []).append(row['plain_word'].upper() if row else t)
+        by.setdefault(li, []).append(t if not row else '[?' + row['plain_word'].upper() + ']' if row['read'] == 'corrected' else row['plain_word'].upper())
     return [' '.join(by.get(li, [])) or '(the line holds only the end of a word begun on the line above)'
             for li in range(1, len(lines(doc)) + 1)]
 
@@ -126,11 +128,15 @@ if __name__ == '__main__':
         ncode = sum(1 for _, _, row in tokens(doc) if row)
         t = next(x for x in prof['outcome']['texts'] if x['reading'] == f'reading_{doc}.md')
         c4 = (w, h) == (t['cipher_words'], t['holes']) and round((w - h) / w, 3) == t['read_share'] and w == ncode
-        c4 &= t["read_share"] == prof["outcome"]["fraction_read"]
         marks = [word.startswith('[') for word in reading()[label].split()]
-        c4 &= marks == [r["read"] == "doubtful" for _, _, r in tokens(doc) if r]
+        c4 &= marks == [r["read"] in ("doubtful", "corrected") for _, _, r in tokens(doc) if r]
         ok &= c4
         print(f"4. {doc}: {ncode} code words in the transcription; reading: {w} cipher words, {h} holes, read share "
               f"{(w - h) / w:.3f} (profile: {t['cipher_words']}, {t['holes']}, {t['read_share']}):", 'ok' if c4 else 'DIFFERS')
+    tw = [counts(doc) for doc, _, _ in DOCS]
+    share = round(sum(w - h for w, h in tw) / sum(w for w, _ in tw), 3)
+    c5 = share == prof['outcome']['fraction_read']
+    ok &= c5
+    print(f"5. all: {sum(w - h for w, h in tw)} of {sum(w for w, _ in tw)} cipher words, {share} (profile: {prof['outcome']['fraction_read']}):", 'ok' if c5 else 'DIFFERS')
     print('result:', 'ok' if ok else 'DIFFERS')
     raise SystemExit(0 if ok else 1)

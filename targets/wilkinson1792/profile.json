@@ -1,0 +1,192 @@
+{
+ "schema_version": 1,
+ "target": "wilkinson1792",
+ "title": "James Wilkinson's circle to the governor of Louisiana, 19 May 1792, in Entick's dictionary of 1784 (LoC p. 1598)",
+ "documents": [
+  {
+   "id": "loc1598",
+   "shelfmark": "Library of Congress, Manuscript Division, reproduction p. 1598 of AGI Papeles de Cuba leg. 2374",
+   "date": "19 May 1792 (month by a changed number)",
+   "year": 1792,
+   "country": "unknown",
+   "route": "unknown",
+   "language": "English",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "Listed as unsolved by Chu, Valenti and Knight (2020)."
+   },
+   "length": {
+    "tokens": 109,
+    "distinct": 82,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "published",
+    "source": "Chu, Valenti, Knight 2020 (github c2huc2hu/wilkinson, data/unsolved/unsolved.ciphers.1096), taken from Adrian Rollett's token list (github acrollet/wilkinson-ciphers, data/loc1598_tokens.tsv)",
+    "corrections": 14,
+    "image_quality": "unknown",
+    "notes": "No image seen by anyone who worked on the reading. 14 numbers were changed or supplied by sense; all count as holes."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "code"
+  ],
+  "summary": "Page, column and headword number in John Entick's New Spelling Dictionary, London 1784, with a numbered table of common words; a few words in clear.",
+  "symbol_kind": "digits and symbols",
+  "distinct_symbols": 82,
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": true,
+   "entries": "unknown",
+   "kinds": [
+    "common words",
+    "names"
+   ],
+   "unread_groups": 3
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "word_division": "kept",
+  "doubled_letters": "unknown",
+  "diacritics": {
+   "used": true,
+   "note": "One or two bars after the entry number mark the column."
+  },
+  "sibling_key": "Same book in LoC 2880-2882 (contemporary decipherment). The rest of the Wilkinson letters use other books: targets/wilkinson1789."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "online",
+   "where": "Adrian Rollett, 2 Dec 2026, https://github.com/acrollet/wilkinson-ciphers",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "transcription",
+   "published key",
+   "published reading"
+  ],
+  "attack": "none",
+  "human_role": "Adrian Rollett directed the work; Andrew Aymeloglu passed it on (issue #6078).",
+  "tools": [
+   "python"
+  ],
+  "models": [
+   "Claude (Rollett's work)",
+   "claude-opus-5-6 (review)"
+  ],
+  "first_date": "2026-12-02",
+  "last_date": "2027-01-02"
+ },
+ "solution": [
+  {
+   "date": "2026-12-02",
+   "kind": "sibling key",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Rollett: known values of LoC 2880-2882 compared with Entick printings page by page; London 1784 fits, 70 of 80 codes exactly. Then LoC 1598 looked up in it.",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-02",
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Review: token list counted again, 84 of 109 words whole by the strict count. His OCR key agrees with 56 of 230 known pairs of wilkinson1789 (fuzzy match); random entry numbers give 18 on average, 24 at most in 100 runs. No page of the dictionary was opened.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read",
+  "key": "recovered",
+  "method": "read from existing decipherment",
+  "method_basis": "Adrian Rollett identified the book and published the reading before it came here; we counted it again.",
+  "first_break": false,
+  "key_evidence": "Entick 1784 gives 70 of 80 known words of LoC 2880-2882, which carry a contemporary decipherment.",
+  "contribution": [
+   "none"
+  ],
+  "verification": [
+   "key confirms"
+  ],
+  "fraction_read": 0.7706,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "words.tsv: 84 of 109",
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "rollett",
+    "role": "solution",
+    "date": "2026-12-02",
+    "note": "Identified the dictionary and read the letter, with Claude. CC BY 4.0.",
+    "source": "https://github.com/acrollet/wilkinson-ciphers",
+    "published": true
+   },
+   {
+    "who": "chuvalentiknight",
+    "role": "transcription",
+    "note": "Transcription of LoC p. 1598 (twelve lines, quoted with credit, not under our licence) and the wordbanks.",
+    "source": "https://github.com/c2huc2hu/wilkinson",
+    "published": true
+   },
+   {
+    "who": "aymeloglu",
+    "role": "pointer",
+    "date": "2027-01-02",
+    "note": "Issue #6078: passed on Rollett's find.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/6078"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "14 changed numbers, [797], [1225] in line 8 and the missing column mark",
+    "blocker": "needs-physical-access",
+    "detail": "Needs an image of LoC p. 1598 / AGI Cuba leg. 2374; neither is online."
+   },
+   {
+    "item": "Table words 88, 53 and one unread number; five guessed table words",
+    "blocker": "no-key-material",
+    "detail": "No known pair gives them."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "loc1598",
+    "label": "LoC p. 1598, 19 May 1792",
+    "state": "read",
+    "language": "en",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "cipher_words": 109,
+    "holes": 25,
+    "read_share": 0.7706,
+    "summary": "The writer has received a letter of 1 February. His position demands caution, so he cannot answer by this messenger, but he promises a satisfactory answer and his fidelity.",
+    "note": "84 of 109 words by the strict count; no image seen.",
+    "reading_review": {
+     "grade": "B",
+     "by": "review of issue #6078 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2027-01-02",
+     "note": "Read from start to end. It builds connected English sentences; 25 holes are scattered, most of them in the first and middle lines. The changed numbers were not checked on an image."
+    }
+   }
+  ],
+  "notes": "Writer and addressee are not named in the text; Rollett takes them to be Wilkinson and Carondelet."
+ }
+}

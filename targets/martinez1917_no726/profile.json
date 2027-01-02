@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "target": "martinez1917_no726",
- "title": "General Eugenio Martínez, Chihuahua, to General José C. Murguía, Ojinaga, telegram no. 726, 30 December 1917",
+ "title": "General Eugenio Martínez, Chihuahua, and General José C. Murguía, 1917 and 1918: telegram no. 726 of 30 December 1917 and three more in the same key",
  "documents": [
   {
    "id": "t1",
@@ -104,6 +104,40 @@
     "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_5_77_1.pdf#page=73",
     "notes": "Copied by tox5tox5 with an AI model."
    }
+  },
+  {
+   "id": "71-p014",
+   "read": "read",
+   "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.5/71, PDF pp. 14-15",
+   "date": "30 [December 1917?]",
+   "year": 1917,
+   "country": "Mexico",
+   "places": {
+    "from": "Ojinaga",
+    "to": "Chihuahua"
+   },
+   "language": "Spanish",
+   "pages": 2,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "interlinear"
+    ],
+    "source": "Letters are written over the numbers.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 141,
+    "distinct": 35,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription_71-p014.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_5_71.pdf#page=14",
+    "notes": "Copied by tox5tox5 with an AI model."
+   }
   }
  ],
  "system": {
@@ -148,7 +182,7 @@
    "Gemini"
   ],
   "first_date": "2026-12-28",
-  "last_date": "2026-12-28"
+  "last_date": "2027-01-02"
  },
  "solution": [
   {
@@ -182,6 +216,12 @@
    "kind": "reading",
    "what": "2 telegrams added from issue #5911 (tox5tox5) with the known key: 34 of 36 cipher words. The key was applied again by program and the words counted again.",
    "result": "worked"
+  },
+  {
+   "date": "2027-01-02",
+   "kind": "reading",
+   "what": "1 telegram added from issue #6128 (tox5tox5) with the known key: 26 of 28 cipher words. The key was applied again by program and the words counted again.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -193,7 +233,7 @@
    "transcription",
    "key recovered"
   ],
-  "fraction_read": 0.879,
+  "fraction_read": 0.894,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
   "verification": [
@@ -239,6 +279,13 @@
     "date": "2027-01-01",
     "note": "Read the telegram of 22 May 1918 first.",
     "source": "https://doi.org/10.5281/zenodo.25734115"
+   },
+   {
+    "who": "tox5tox5",
+    "role": "new cipher with solution",
+    "date": "2027-01-02",
+    "note": "The telegram of 30 [December 1917?]: transcription, reading and translation. With Claude (Anthropic).",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/6128"
    }
   ],
   "texts": [
@@ -309,11 +356,35 @@
     "floor_used": false,
     "cipher_markup": "⟦⟧",
     "summary": "Villa might have been surrounded at Chorreras, had the command known of the movement in time."
+   },
+   {
+    "doc": "71-p014",
+    "label": "Telegram, 30 [December 1917?], XI/481.5/71, PDF pp. 14-15",
+    "transcription": "transcription_71-p014.txt",
+    "decryption": "decryption_71-p014.txt",
+    "reading": "reading_71-p014.md",
+    "translation": "translation_71-p014.md",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #6128 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2027-01-02",
+     "note": "26 of 28 cipher words. The sense is clear; two slips. The key was applied again by program to the contributor’s signs. The sheet was not compared with the transcription by this reader. No person has checked it."
+    },
+    "language": "es",
+    "state": "read",
+    "read_share": 0.929,
+    "cipher_words": 28,
+    "holes": 2,
+    "floor_used": false,
+    "cipher_markup": "⟦⟧",
+    "summary": "The telegraph line lacks forty kilometres, and the American guard fired on ours yesterday at five.",
+    "note": "Letters are written over the numbers."
    }
   ],
   "key_file": "key.tsv",
   "notes": "No image in the repository; linked to Memórica México scan.",
-  "fraction_read_source": "58 of 66 cipher words in three telegrams: every letter from key.tsv and the transcription (24 of 30, 18 of 18 and 16 of 18).",
+  "fraction_read_source": "84 of 94 cipher words in four telegrams: every letter from key.tsv and the transcription (24 of 30, 18 of 18, 16 of 18 and 26 of 28).",
   "first_break": false,
   "gaps": [
    {
@@ -323,6 +394,11 @@
    },
    {
     "item": "agradeceré, movimiento (22 May 1918, no. 776)",
+    "blocker": "no-key-material",
+    "detail": "The signs as copied do not give the word; most are slips of the sender or doubtful figures."
+   },
+   {
+    "item": "algunos, americanos (71-p014)",
     "blocker": "no-key-material",
     "detail": "The signs as copied do not give the word; most are slips of the sender or doubtful figures."
    }

@@ -2,7 +2,7 @@
 
 Decoded by **Viktor Kvant** (ORCID `0009-0005-3886-6007`, **Tydverk**).
 
-The [current review count](NOTES.md) is **48/59**. The [July and August source comparison](august_witnesses.md) documents the two spelling corrections confirmed against period texts. The table below preserves the original contributor’s codebook replay.
+The [current review count](NOTES.md) is **48/59**. The [July and August source comparison](august_witnesses.md) documents the two spelling corrections confirmed against period texts. A sixth telegram, `bunkerhill246` of 2 May 1899 (Mikael Hammarlind, issue #6083), was added on 2 January 2027 and brings the folder to **49/60**; `key.tsv` has had 50 rows since then. The table below preserves the original contributor’s codebook replay.
 
 ## Summary
 
@@ -40,5 +40,6 @@ Across the four fully resolved targets (`#5468`, `#5469`, `#5471`, `#5472`), **4
 - `blind_pass1_reader_a.txt`, `blind_pass1_reader_b.txt`
 - `alignment_5468.tsv` .. `alignment_5472.tsv`, `alignment_5472_sister268.tsv`
 - `reading_5468.md` .. `reading_5472.md`
+- `alignment_246.tsv`, `transcription_246.txt`, `decryption_246.txt`, `reading_246.md` — telegram of 2 May 1899 (issue #6083)
 - `verify_replay.py`
 - `verification/` — four DigiCert RFC 3161 frozen holdout manifests and results (`v1`–`v4`)

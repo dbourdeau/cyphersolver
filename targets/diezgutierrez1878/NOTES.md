@@ -2,6 +2,8 @@
 
 Status: read in part (T1 13 July 1878: read, 279/279 groups mapped, 49/51 cipher words exact = 96.1%, one-letter slips in *unión* and *capturó*; T2 12 July 1878: read in part, 82/82 groups mapped, 14/16 cipher words exact = 87.5%, with 1 single-code slip and 1 five-group trailing telegraph corruption; T3 31 July 1878: read, 92/92 groups, 19/19 cipher words).
 
+1 January 2027: 6 more telegrams (exp. XI/481.4/12099, tomo I; 6 read), in the section "Six more telegrams, May to August 1878". The Ministry's clerks read most of them at the time.
+
 ## 1. Source documents
 
 All three documents are in AHSEDENA `exp. XI/481.4/9920` (1878 Nuevo León / Lerdo–Escobedo uprising file, `9920.pdf`):
@@ -53,6 +55,41 @@ Two independent blind AI vision passes transcribed all three pages (`pp. 56–58
 - `35` (`p. 56`, line 5, inside `33 36 35 5 8 36`) - read: u (clerk slip `unuion` for *unión*); checked: image, decode, transcription; ink clearly reads `35.` between `36.` and `5.`.
 - `9` (`p. 58`, line 3, inside `54 22 27 42 13 9 54 22`) - read: i (clerk slip `zaragiza` for *Zaragoza*); checked: image, decode, transcription; ink clearly shows uncrossed `9.` identical to `9.` in `movimiento` on line 2.
 - `27 35 31 17 20` (`p. 58`, line 6, end of cipher run) - read: rutdj (garbled, probably *rumbo*); checked: image, decode, transcription; every digit is crisp in a 200 DPI crop of `p. 58`, confirming the corruption entered in telegraph transmission or encoding rather than modern reading.
+- `5` or `0` or `6`, in `39 5 31` (12099-1 p. 19) - read: 5; checked: image, decode, transcription; overwritten; it belongs to *positivos*, which the clear copy gives
+- `80` or `30`, in `12 80 22` (12099-1 p. 179) - read: 80; checked: image, decode, transcription; the top loop is closed on the left, the bottom open; it belongs to *tomare*, which the clear copy gives
+- `39` or `37`, in `24 39 25` (12099-1 p. 188) - read: 39; checked: image, decode, transcription; the loop of the last figure is narrow; it belongs to *es*
+- `44` or `14` or `94`, in `13 44 36` (12099-1 pp. 233-234) - read: 44; checked: image, decode, transcription; a spot of ink or damage on the first figure; it belongs to *general*, which the clear copy gives
+
+## Six more telegrams, May to August 1878
+
+Added on 1 January 2027 from AHSEDENA exp. XI/481.4/12099, tomo I. [Reading](reading_12099.md) · [English](translation_12099.md) · [transcription](transcription_12099.txt) · [word by word](words_12099.tsv) · [check](decode_12099.py)
+
+**Who read them first:** the clerks of the Ministry of War, in 1878, whose clear texts are in the same file. These are not independent solutions. Key: Viktor Kvant (PR #3105), with AI assistance, from General Altamirano's telegram in the same file. What is new here is the match of the telegrams with the key, two copies of the cipher, the word-by-word count, and the places named below.
+
+| page | from | place, date | received | clear text of the time | numbers | cipher words | from the key | from the clear text | holes | state |
+|---|---|---|---|---|---|---|---|---|---|---|
+| [12099-1 p. 19](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_12099_1.pdf#page=19) | Carlos Díez Gutiérrez | San Luis Potosí, 4 May 1878 | not noted | at the foot of the sheet | 26 | 4 | 3 | 1 | 0 | read |
+| [12099-1 p. 179](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_12099_1.pdf#page=179) | Carlos Díez Gutiérrez | San Luis Potosí, 19 July 1878 | 10 a.m. | p. 181 | 55 | 10 | 7 | 3 | 0 | read |
+| [12099-1 p. 188](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_12099_1.pdf#page=188) | Carlos Díez Gutiérrez | San Luis Potosí, 22 July 1878 | 6.10 p.m. | at the foot of the sheet | 24 | 5 | 5 | 0 | 0 | read |
+| [12099-1 p. 191](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_12099_1.pdf#page=191) | Carlos Díez Gutiérrez | San Luis Potosí, 23 July 1878 | 8 p.m. | p. 190 | 55 | 9 | 5 | 4 | 0 | read |
+| [12099-1 pp. 224-225](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_12099_1.pdf#page=224) | Carlos Díez Gutiérrez, passing on Gen. Treviño of 30 July | San Luis Potosí, August 1878 | 7 August | p. 226 | 224 | 49 | 40 | 9 | 0 | read |
+| [12099-1 pp. 233-234](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_12099_1.pdf#page=233) | Gen. J. Altamirano | San Luis Potosí, 10 August 1878 | 4.50 p.m. | p. 235 | 388 | 70 | 62 | 8 | 0 | read |
+
+Together: 772 numbers, 147 cipher words, 122 from the key as it stood, 25 more from a clear text of the time, 0 holes (147 of 147, 100.0%).
+
+New against the clerks' texts: on p. 224 they wrote that Naranjo should take Escobedo to the capital *para guardarlo*, "to hold him"; the key gives *por agua, para lo que se hace necesario venga á Bagdad un buque*: by sea, from the port of Bagdad. On p. 191 they wrote *300*; the cipher spells the number.
+
+The telegram of 10 August (pp. 233-234) is General Altamirano's. His telegram of 8 August (exp. 9920 p. 69), with its clear text, gave the key.
+
+Checks:
+
+- The key was run over all the numbers by script (decode_12099.py --check): the counts are in the table. A word with a wrong, missing or extra number is a hole, unless a clear text of the time gives it.
+- An AI agent copied the cipher from the images; a second one copied it again without seeing the first copy, the key or the reading. Over the whole file (34 telegrams) and exp. 9309 they differed in seven places, each looked at again on the enlarged image.
+- A third agent, which had not made the reading, worked out every count of the earlier word list again from the copies and the key files, and compared a sample of its words with the images. The count here is stricter than the one it checked: a word that only the sentence supports is now a hole.
+- A further agent, which had made neither the reading nor these files, copied 13 of the 34 telegrams of the file again, counted from the key files with a script of its own, and compared the words with the clear texts. Its corrections are in the text and the counts above.
+- No person has checked the images or the texts. The printed literature and DECODE were not searched for these telegrams.
+
+Credit: Andrew Beling, with AI agents: the find, the copies, the match with the key, the reading and the translation. The key and the Ministry's clerks: see the top of this section. Images: AHSEDENA, Memórica México (linked, not copied).
 
 ## Remaining gaps
 

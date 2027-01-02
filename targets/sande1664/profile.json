@@ -1,0 +1,194 @@
+{
+ "schema_version": 1,
+ "target": "sande1664",
+ "title": "Marquês de Sande's papers (ANTT, Luís de Miranda Pereira, liv. 1): cipher B, two Portuguese letters from Rome, 1664, partly in a homophonic number cipher (table from glosses of the time; most runs not transcribed)",
+ "documents": [
+  {
+   "id": "B",
+   "read": "not read",
+   "shelfmark": "ANTT, Luís de Miranda Pereira, liv. 1 (PT/TT/LMP/0001), DigitArq scans m0059-m0063",
+   "date": "m0063: 'Roma em 21 de Janeiro de 1664'",
+   "year": 1664,
+   "country": "Portugal",
+   "route": "Rome -> unknown",
+   "language": "Portuguese",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "interlinear",
+     "margin"
+    ],
+    "source": "Interlinear and marginal glosses of the time on m0063 over some groups ('do Cardeal', 'da Casa', 'ninguem', 'nosso' ...).",
+    "partial": true
+   },
+   "length": {
+    "tokens": 133,
+    "distinct": 30,
+    "unit": "symbols",
+    "measured": true,
+    "file": "m0063_runs.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "image_quality": "fair",
+    "notes": "Only m0063 (ten runs) and six glossed runs of m0062, one AI reader, Nov 2026. The other runs of m0059-m0062 are not in this folder. No person has compared the readings with the scans."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic"
+  ],
+  "summary": "Two- and three-digit numbers for letters, several for most letters; groups of 9xx stand at the ends of runs and are not letters. Cipher runs stand inside clear Portuguese. Some persons are shown by drawn signs.",
+  "symbol_kind": "digits and symbols",
+  "digit_groups": {
+   "width": "1-3",
+   "separation": "dots"
+  },
+  "distinct_symbols": 60,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": "unknown"
+  },
+  "nulls": {
+   "present": true
+  },
+  "key_order": "random",
+  "word_division": "none",
+  "doubled_letters": "written once",
+  "notes": "Counts are of the runs in m0063_runs.txt and m0062_runs.txt, 9xx groups left out. 9xx groups may be end marks or nulls."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "partial",
+   "where": "A reader of the period wrote the plain words over or beside most runs on m0063 and some on m0062. No other decipherment known.",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "cleartext context",
+   "known plaintext"
+  ],
+  "attack": "known plaintext",
+  "human_role": "WAINUT set the task (catalogue 390) and the rules; the AI agents found the cipher pages in the 592 scans, transcribed, recovered the key, read and verified. No target-specific human intervention.",
+  "tools": [
+   "DigitArq scans",
+   "table.py (standard library)"
+  ],
+  "models": [
+   "AI language-model agents (WAINUT); a vision-capable language model for the transcription"
+  ],
+  "sessions": 3,
+  "first_date": "2026-10-27",
+  "last_date": "2027-01-01"
+ },
+ "solution": [
+  {
+   "date": "2026-10-27",
+   "kind": "access",
+   "what": "Fetched the DigitArq file list (592 scans) of PT/TT/LMP/0001 and viewed every scan as thumbnail sheets. Cipher found on m0265-m0273 (cipher A), m0059-m0063 and neighbours (cipher B, Rome 1664) and m0170 (cipher B tokens). m0580 is French clear text in a phonetic spelling, not a cipher.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-10-27",
+   "kind": "hypothesis",
+   "technique": [
+    "repeat/pattern analysis"
+   ],
+   "what": "Cipher B (Rome 1664): numerical, two-digit multiples of 5, small numbers, three-digit groups and 9xx groups closing each passage; glosses of the time over some groups on m0063. The groups do not line up one-to-one with the glossed letters (nine groups for 'ninguem'). Not attacked.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-11-12",
+   "kind": "key from source",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Cipher B: every run on m0063 read with its gloss; aligned one group per letter they give a homophonic substitution table (26 groups, 18 letters, 9xx end marks, no conflicts; table.txt). Leave-one-out 47/47 known groups right; six glossed runs on m0062 read afterwards: 48 of 53 groups in the table, all 48 agree with the glosses. (Andrew Beling, beling/)",
+   "result": "partial"
+  },
+  {
+   "date": "2026-11-14",
+   "kind": "verification",
+   "what": "Full-texts audit: cipher B (document B) listed in outcome.texts with the run transcriptions of m0063 and m0062 and the gloss table and decode already in beling/ (table.txt), state not prose (glossed names and phrases). No file changed; the other cipher B pages remain untranscribed.",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "reading",
+   "what": "Given its own folder, apart from cipher A (targets/sande1660). 60 = t taken from the m0062 glosses 'penetrar' and 'protector' and checked on the unglossed run R1, which then reads 'ministros'. 21 of the 25 words in the transcribed runs are read; the whole of cipher B is not, since most runs are not transcribed.",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "class": "not read",
+  "key": "partial",
+  "method": "key recovered based on adjacent plaintext",
+  "method_basis": "The letter table comes from plain words written over the cipher on m0063 by a reader of the period.",
+  "contribution": [
+   "key recovered"
+  ],
+  "first_break": false,
+  "fraction_read_method": "estimated",
+  "fraction_read_source": "21 of the 25 words in the 16 transcribed runs are read with the table (words.tsv). Those runs hold 133 letter groups; a provisional look at m0059-m0061 finds over 400 more, so they are at most about a quarter of cipher B. 0.19 is an estimate for the whole, not a count.",
+  "fraction_read": 0.19,
+  "verification": [
+   "contemporary decipherment"
+  ],
+  "provenance": "mixed",
+  "credits": [
+   {
+    "who": "lccompany",
+    "role": "new cipher",
+    "note": "cipher B located in the 592 scans of LMP liv. 1; its glosses noted",
+    "date": "2026-10-27"
+   },
+   {
+    "who": "ajbeling",
+    "role": "solution",
+    "note": "glossed runs transcribed; letter table from the m0063 glosses, checked on m0062",
+    "date": "2026-11-12"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "most runs of m0059-m0062",
+    "blocker": "workable",
+    "detail": "not transcribed here; the table should read much of them"
+   },
+   {
+    "item": "values of 65, 200, 33, 160, 250, 280 and others; the drawn signs",
+    "blocker": "open-codes",
+    "detail": "no key sheet; 65 and 200 stand in 'clausura' only"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "B",
+    "label": "Cipher B, Rome 1664: the sixteen transcribed runs of m0063 and m0062",
+    "transcription": [
+     "m0063_runs.txt",
+     "m0062_runs.txt"
+    ],
+    "decryption": "table.txt",
+    "language": "pt",
+    "state": "not prose",
+    "summary": "Short enciphered words and phrases inside clear Portuguese letters from Rome, each with a gloss of the time: do Papa, do Cardeal, ninguem, enemigo, nosso, publico, filho de hum ferreiro, protector. No connected text.",
+    "note": "Single words and short phrases, most with the plain word written over them by a reader of the period. 21 of 25 words read (words.tsv).",
+    "cipher_words": 25,
+    "holes": 4
+   }
+  ],
+  "key_file": [
+   "key.txt"
+  ],
+  "notes": "Found by WAINUT (Oct 2026) with cipher A, which has another key and is targets/sande1660. Table by Andrew Beling with AI agents (Nov 2026).",
+  "key_evidence": "The m0063 table gives 48 of the 53 groups of six glossed runs on m0062, read after it was made, and all 48 agree with the glosses."
+ }
+}

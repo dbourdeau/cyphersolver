@@ -1,0 +1,256 @@
+{
+ "schema_version": 1,
+ "target": "colombia1824",
+ "title": "Gual on Haiti (21 July 1824) and Heres on Bolívar's army before Ayacucho (15 October 1824): cipher passages printed undeciphered in O'Leary's Memorias XXII, matched with the key printed in tomo III",
+ "documents": [
+  {
+   "id": "gual-1824-07-21",
+   "read": "read in part",
+   "shelfmark": "Memorias del General O'Leary, tomo XXII (Caracas, 1884), no. 1387, p. 407 (Internet Archive memorias-de-oleary-tomo-xxii, n409)",
+   "date": "21 July 1824",
+   "year": 1824,
+   "country": "Colombia",
+   "route": "Pedro Gual, Bogotá -> Secretary General of the Liberator, Peru",
+   "places": {
+    "from": "Bogota",
+    "to": "Peru"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment printed or found. Two clear letters of the same affair use the same phrases (NOTES.md)."
+   },
+   "length": {
+    "tokens": 142,
+    "distinct": 24,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://archive.org/download/memorias-de-oleary-tomo-xxii/page/n409.jpg",
+    "image_quality": "good",
+    "corrections": 0,
+    "notes": "Two independent copies from the page images; they differ in two letters of Heres, settled on the image. Counts take ll as one sign and include the word space."
+   }
+  },
+  {
+   "id": "heres-1824-10-15",
+   "read": "read in part",
+   "shelfmark": "Memorias del General O'Leary, tomo XXII (Caracas, 1884), no. 1538, pp. 519-520 (Internet Archive memorias-de-oleary-tomo-xxii, n521-n522); manuscript copybook: Archivo del Libertador, Sección O'Leary, tomo 37, ff. 191r-192r (not seen)",
+   "date": "15 October 1824",
+   "year": 1824,
+   "country": "Colombia",
+   "route": "Tomás de Heres, Huamanga -> Secretary of War of Colombia, Bogotá",
+   "places": {
+    "from": "Huamanga",
+    "to": "Bogota"
+   },
+   "language": "Spanish",
+   "pages": 2,
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "None. The Archivo del Libertador (document 9836) prints the cipher and says its editors did not find the key."
+   },
+   "length": {
+    "tokens": 310,
+    "distinct": 23,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://archive.org/download/memorias-de-oleary-tomo-xxii/page/n521.jpg",
+    "image_quality": "good",
+    "corrections": 2,
+    "notes": "Two independent copies from the page images; they differ in two letters of Heres, settled on the image. Counts take ll as one sign and include the word space."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "One letter for one letter in lowercase letters, ll one sign; the letter a, with or without accent, is the word space. The same cipher as targets/revenga1822.",
+  "symbol_kind": "letters",
+  "distinct_symbols": 26,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "partly alphabetical",
+  "word_division": "separator symbol"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "found": "not found",
+   "used": false,
+   "where": "O'Leary's volumes, Archivo Santander, Lecuna (five volumes), Blanco-Azpurúa (two volumes), Archivo del Libertador online (document 9836 prints the cipher undeciphered), Gutiérrez Ardila 2011, web, this repository. Not seen: Verna 1970, the manuscripts."
+  },
+  "inputs": [
+   "images",
+   "published key",
+   "sibling key",
+   "crib",
+   "cleartext context"
+  ],
+  "attack": "published key",
+  "human_role": "Andrew Beling chose the field of search and runs the agents. AI agents searched, transcribed, matched the key, read, counted and wrote up. No person has checked the transcription or the reading.",
+  "models": [
+   "AI agents (large language models) run by Andrew Beling"
+  ],
+  "tools": [
+   "Python 3"
+  ],
+  "first_date": "2027-01-01",
+  "last_date": "2027-01-01"
+ },
+ "solution": [
+  {
+   "date": "2027-01-01",
+   "kind": "literature search",
+   "what": "Texts of O'Leary's Memorias searched by script for letter runs that are not Spanish; the three passages in this cipher and the printed Clave (tomo III p. 538) found.",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "transcription",
+   "what": "First copy from the page images, hashed; second copy by a helper without key or reading. Two letters differ, settled on the image.",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "key from source",
+   "technique": [
+    "key matching"
+   ],
+   "what": "The printed Clave, the decipherment printed with Gual's letter of 19 February 1822 and the table of targets/revenga1822 are one cipher and read both dispatches. No value was taken from the dispatches.",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "control",
+   "technique": [
+    "simulated annealing",
+    "statistical test"
+   ],
+   "what": "Made after the key was known: a search without the key on these passages alone agrees with it on 19 of 24 signs, 92.6% of the text (-2.844 per 4-gram; shuffled text at best -4.112).",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "reading",
+   "technique": [
+    "contextual inference"
+   ],
+   "what": "79 cipher words, 41 given in full by the key (0.519); 38 have a wrong, missing or supplied letter in the text as printed and are marked as holes.",
+   "result": "partial"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "verification",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Found after the decode, in clear: Gual's letter of 19 July 1824 (desconfianza o rivalidades), Santamaría's of 12 January 1825, which nearly repeats this dispatch, and Heres to Sucre of 6 October 1824 (acantonar el ejército durante la estacion de las aguas).",
+   "result": "worked"
+  },
+  {"date": "2027-01-02", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 389 tokens, 24 types, es-golden-age-nospace order 4: reading -3.035 per letter; random keys -6.108 (z 7.3); key annealed onto shuffled ciphertext best -3.67 (mean -3.758, z 11.3); annealer on the real text -2.64. Verdict: pass.", "result": "worked"}
+ ],
+ "outcome": {"validation": {"date": "2027-01-02", "model": "es-golden-age-nospace", "file": "validation.tsv", "tokens": 389, "types": 24, "tokens_per_type": 16.21, "score": -3.035, "nulls": {"random keys": {"n": 200, "mean": -6.108, "sd": 0.42, "max": -4.727, "z": 7.3, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -3.758, "sd": 0.064, "max": -3.67, "z": 11.3, "p": 0.1429}}, "power": -2.64, "verdict": "pass", "notes": "claimed per-occurrence score -3.035; polyphony 0.0; 2 unread tokens left out; annealer on the real text from random keys reached -2.64"}, 
+  "class": "read in part",
+  "key": "recovered",
+  "method": "read after matching with key from external sources",
+  "first_break": false,
+  "method_basis": "Read with the Clave printed in O'Leary III p. 538, completed from the decipherment printed in 1822's letter and from targets/revenga1822; neither was tied to these dispatches.",
+  "key_evidence": "The key comes wholly from outside these texts: a key printed in the same series, a passage of 1822 printed with its decipherment, and the table recovered from ciphertext alone in targets/revenga1822.",
+  "contribution": [
+   "transcription"
+  ],
+  "verification": ["key confirms", "matched control", "statistical test", "historical consistency"],
+  "fraction_read": 0.519,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "reading.md counted by replay.py: 79 cipher words, 38 holes.",
+  "key_file": "key.tsv",
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "ajbeling",
+    "role": "new cipher with solution",
+    "note": "Andrew Beling, with AI agents: the two dispatches found in print, transcription, key match, reading and translation",
+    "date": "2027-01-01"
+   },
+   {
+    "who": "lccompany",
+    "role": "key or decipherment used",
+    "note": "the cipher's table recovered in targets/revenga1822; it supplies four values the printed key and the 1822 passage lack",
+    "date": "2026-10-27"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "Gual: 10 words with a wrong or supplied letter in the print",
+    "blocker": "needs-physical-access",
+    "detail": "The original (O'Leary papers, Caracas) or Gual's register (Bogotá) would settle them."
+   },
+   {
+    "item": "Heres: 28 words with a wrong, missing or supplied letter in the print",
+    "blocker": "needs-physical-access",
+    "detail": "The dispatch as received, which should be in Bogotá, would settle them. The copybook (Archivo del Libertador, Sección O'Leary, tomo 37, ff. 191r-192r) may have the same wrong letters: the edition that cites it has the same 337."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "gual-1824-07-21", "reading_review": {"grade": "B", "by": "PR review of #6097 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2027-01-02", "note": "Read whole: Haiti is not recognised but should not be offended. Coherent with the clear text around it; 15 of 25 words come from the key as printed, the rest have a corrected letter."},
+    "label": "Gual, 21 July 1824",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "reading_section": "Gual",
+    "translation": "translation.md",
+    "summary": "Colombia's foreign secretary tells Bolívar's staff why the Haitian envoy's offer of alliance is being put off: no power recognises Haiti, but it should not be offended.",
+    "language": "es",
+    "state": "read in part",
+    "cipher_markup": "«»",
+    "cipher_words": 25,
+    "holes": 10,
+    "read_share": 0.6
+   },
+   {
+    "doc": "heres-1824-10-15", "reading_review": {"grade": "B", "by": "PR review of #6097 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2027-01-02", "note": "Read whole: the strength of Bolívar’s army before Ayacucho. Coherent with the clear text around it, but 28 of 54 words have a corrected or supplied letter; 26 come from the key."},
+    "label": "Heres, 15 October 1824",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "reading_section": "Heres",
+    "translation": "translation.md",
+    "summary": "Eight weeks before Ayacucho, Bolívar's secretary reports seven thousand men (a corrected word), five thousand of them Colombians, in quarters by the Apurímac, and the hope that the royalist general Olañeta will change sides.",
+    "language": "es",
+    "state": "read in part",
+    "cipher_markup": "«»",
+    "cipher_words": 54,
+    "holes": 28,
+    "read_share": 0.481
+   }
+  ]
+ }
+}

@@ -2,4 +2,4 @@
 
 ## Reading
 
-Załącznik do [naszego?] Nr-u 3842/2 (szyfr „St 3”) będzie wysłany [oficerskim?] [kurjerem?] dnia 14 lutego
+Załącznik do [naszego?] Nr-u 3842/2 (szyfr „St 3”) będzie wysłany [oficerskim?] kurjerem dnia 14 lutego

@@ -1,10 +1,15 @@
 # babbi1555: Francesco Babbi's figure cipher, Ferrara to Cosimo I, 1551-55 (lead 2347)
 
-Status: in progress (not read). Key partly recovered from the decipherments of the time (445 cc. 367/368, 444 cc. 126/127) and
+Status: read in part, open avenues. Since 1 Jan 2027 the two bare pages read as sentences: 445 c. 386, 106 of 116 words (91.4%), and
+402 A c. 675, 167 of 175 (95.4%), with the round-4 key in `round4/`. **Most of the key values that made this possible were first published by Jason Alan Merchant** (issue #1650, 10 Dec 2026,
+`lead2330/`): with the round-2 table and those values alone, on the corrected copies, 266 of the 291 words read; the values added here bring it to 273. Merchant published no reading of these two pages. Gabbrielli's table of 1865 (DECODE R6095), seen only afterwards, agrees with 43 of the 48 values and fills nine open signs: with it 284 of the 291 words read (97.6%). The two counts are kept apart. Of the two leaves of lead 2330 (Jason Alan Merchant), 427 c. 48r is read and
+c. 237r is decoded, not read. The three counted texts together: 364 of 392 words (92.9%). Page: https://cyphersolver.com/babbi1555.html. Start with `round4/NOTES_round4.md`; the sections below, written on 28 Nov and 10 Dec 2026, describe rounds 1 and 2
+and keep their own counts (75 of 120 and 109 of 175 words). Independent AI check; no person has compared the readings with the scans.
+
+Rounds 1 and 2: key partly recovered from the decipherments of the time (445 cc. 367/368, 444 cc. 126/127) and
 tested twice under plans frozen and stamped by FreeTSA before each run. The first test passed its rule only thinly.
 The second test's rule was chosen after round 1's result had been seen, and it uses a different measure (slip
-similarity); under it the second test passed clearly. The two bare pages, 445 c. 386 and 402 A c. 675, decode into
-Italian phrases with holes in most lines: decoded, not read.
+similarity); under it the second test passed clearly. With those tables the bare pages gave phrases with holes in most lines.
 
 AI agents (Claude Opus 5.5) did all of this work on 28 Nov 2026. One lead agent, three helper agents and one
 independent AI reviewer of ours (below) worked between about 17:00 and 20:10 UTC; the packaging agent's marking pass
@@ -265,19 +270,16 @@ Remaining gaps and next steps for these files are listed under Remaining gaps an
 
 ## Remaining gaps
 
-- 445 c. 386 and 402 A c. 675: the holes in `reading/` (45 and 66 words) - blocker: needs-physical-access; the two pairs
-  give no value for several symbols (77, 87, 7. and one doubtful pair on 675; 77 and 27 on 386) and leave word signs ("non", "per") out of the
-  table; the key register that would settle them (ASF, Cifrari, "Chiavi delle cifre del Carteggio di Cosimo I", F. III) is not online and needs a visit or an order. The "Babbi KEY_v2" named in catalogue 2564 is untried (see Untried).
-- 402 A c. 675: 14 places still open in the settled transcription - blocker: illegible; dark page, spread ink, no
-  other image.
+- 445 c. 386: 4 words of 116 (10 with our key alone) - blocker: illegible; two first figures of lines are hidden in the binding (L10, L11) and two words are written with a letter missing or wrong (L11, L13).
+- 402 A c. 675: 3 words of 175 (8 with our key alone) - blocker: illegible; two blots (end of L14, L15), and 17 with one dot at the very end, which is in no table.
+- The nine signs that only Gabbrielli's table of 1865 fills (DECODE R6095) - blocker: no-key-material; the table may be rebuilt from these letters. A period key is not known to us.
 - 402 A c. 675: the date - blocker: no-key-material; rests on two decoded phrases, no outside source found.
-- lead 2330, 427 c. 48r: open signs 3^6, 7^3, 69, and 52 and 72 (doubtful), and the words that rest on values outside the
-  frozen table - blocker: workable; a third frozen round with 67 = quel, 18 = q and the 281r values, tested on a glossed page
-  not used to build it, would settle the added values. The ASF register (Cifrari, F. III) is not online.
-- lead 2330, 427 c. 237r: 37 holes of 163 words, 24 of them one-figure restorations against the decode - blocker: workable;
-  the Gemini transcription is checked on the image for seven lines only, by the contributor; the PAD images are public, and
-  only this session's network refused the archive host.
-- lead 2330: 426 c. 160 (decipherment of the time at c. 159) - blocker: not-attempted.
+- lead 2330, 427 c. 48r: 4 words of 101 (Gabbrielli's table fills 36^, 72^ twice, 73^ and 69, our key 52) - blocker: workable; four words with a letter wrong in the transcription, to be looked at on the image.
+- lead 2330, 427 c. 237r: 37 holes of 163 words on the count of 10 Dec; 62 of 157 when every restored letter is a hole, 57 with Gabbrielli's table (`round4/recount_427_237r.py`, `with_gabbrielli.py`) - blocker: workable;
+  the transcription is checked on the image for seven lines only, by the contributor. The figures need copying again with the dots and with 4, 9 and 15 kept apart
+  (`round4/NOTES_round4.md`); only the image is missing (PAD id 579478); the archive's image server did not answer on 1 Jan 2027.
+
+426 c. 160, also named in lead 2330, is not in Babbi's key: the Pavia table reads it (note of 12 Dec 2026 on the lead, PR #2087, targets/pavia1548).
 
 ## Escalation
 
@@ -285,13 +287,12 @@ Remaining gaps and next steps for these files are listed under Remaining gaps an
   674 and 676 are by other writers (lead 2347 vetting).
 - [x] clear-pages: 444 c. 126 is the slip of c. 127 (lead vetting, confirmed by the test); 445 cc. 385 and 387 are
   Babbi's covering letter, clear.
-- [ ] known-keys: not tried. The ASF Cifrari register F. III is not online; the "Babbi KEY_v2" named in catalogue
-  2564 is not in the repository.
-- [ ] print: no edition found in the lead's search; not searched again.
-- [x] key-rebuild: round 2 extended the table with the 127/126 pair (one new symbol). The values 18 = q, "non" and
-  "per" are seen but not tested.
-- [ ] retry: not done. A third frozen plan with 18 = q, "non" and "per", tested on a page not yet used, would be the
-  next step; there is no unused glossed page left in the filze checked.
+- [x] known-keys: Gabbrielli's table of 1865 for Babbi (DECODE R6095, twin R6062) compared on 1 Jan 2027, after the readings: 43 of 48 values agree (`round4/NOTES_round4.md`). No period key is known to us. The "Babbi KEY_v2" named in catalogue
+  2564 is not in the repository. The Pagni, Nucci, Serristori and Pavia keys of the same filze were compared: none shares this table.
+- [x] print: no edition of Babbi's letters found in the lead's search, nor in two web searches of 2 Jan 2027. The printed correspondence of Dominique du Gabre, the King's treasurer at Ferrara from 1552 (A. Vitalis, *Correspondance politique*), may name the same money; it was not opened.
+- [x] key-rebuild: round 4 (1 Jan 2027) reads the three glossed pages again with the dots and the true figures; checked against the published
+  alignment of 456 c. 281r, which did not build it (241 of 249 signs agree, none disagree).
+- [x] retry: both bare pages copied again blind and decoded with the round-4 key.
 
 ## Untried
 
@@ -300,25 +301,27 @@ Remaining gaps and next steps for these files are listed under Remaining gaps an
 - The small brown-ink notes in the right margin of the 402 A c. 675 image ("Ca", "80", "850", "2272" and others). They
   may be on another sheet showing past the edge. Nobody has looked at them.
 - 402 A c. 845, the Babbi insert sent "via il Sarto" named in the lead's `verify` field (not on the PAD carte 845-846).
-- The ASF key register, Cifrari, F. III (not online).
+- The ASF register Cifrari, F. III (not online, not seen; we do not know whether it holds period keys or later tables).
 - The "Babbi KEY_v2" named in catalogue 2564 (not in the repository).
 - 444 c. 113v and the rest of filze 444-445 beyond the carte listed above.
 
 ## Transcription doubts
 
-- 402 A c. 675, 14 places (`[a/b]` and `[?]` in `freeze/transcripts/S_402A_675.txt`) - read: open; checked: image (helper
-  C), decode; dark page with spread ink. The independent check drew 20 figures (seed 1551) and agreed on 20, three of
+- 445 c. 386 and 402 A c. 675, round 4: every figure marked `?` in `round4/transcription_*.txt` - read: the option given; checked: image (enlarged, by two agents), decode, blind copy; `round4/blind/` lists the other shapes the ink allows. Words that depend on one are marked `context` in `round4/words_*.tsv`.
+- 675 L11, the figure after 3 (8 or 0) - read: 8, "non"; checked: image, decode, blind copy (0); 8 is likelier on the image, not certain.
+- 675 L14 end and L15, blots - read: open; checked: image, decode, blind copy; "tempo" by the sense, the next figure not readable.
+- 675 L18 end, 17^ - read: open; checked: image, decode; one dot only, so not written as the other nulls are.
+
+The entries below are those of rounds 1 and 2.
+
+- 402 A c. 675, 14 places (`[a/b]` and `[?]` in `freeze/transcripts/S_402A_675.txt`) - read: open; checked: image (helper C), decode; dark page with spread ink. The independent check drew 20 figures (seed 1551) and agreed on 20, three of
   them only medium sure (L05 token 35, L18 tokens 3 and 27).
 - 445 c. 386, 6 places - read: open; checked: image (helper C), decode; the independent check drew 20 figures (seed
   1555), 20 agree.
-- 445 c. 368, 3 places; 444 c. 127, 6; 444 c. 113, 5 - read: open; checked: image (helper C), transcription (A and B).
-- The shapes `y` and `u` - read: kept as labels, not digits; checked: image (helper C), both transcriptions; see
-  `S_GLYPHS.md`.
-- Dots: several attachments on 675 (L02, L04, L08, L17) were judged from blurred crops; a dot above the 1 before the
-  dotted 7 on L02 is taken as the 1's own i-dot.
-- lead 2330, 427 c. 48r and c. 237r - read: Gemini's settled transcriptions (48r Pass 1 blind, Pass 2 after decoding);
-  checked: image for 48r L04 and 237r L01, L06, L08, L10, L11, L18, L19, by the contributor only; not checked here (archive
-  host refused by this session's network). Open on 237r: one extra sign in "Se?bastiano", the "-nare" vowel, the blotted 24
+- 445 c. 368, 3 places; 444 c. 127, 6; 444 c. 113, 5 - read: open; checked: image (helper C), decode, transcription (A and B).
+- The shapes `y` and `u` - read: kept as labels, not digits; checked: image (helper C), decode, both transcriptions; see `S_GLYPHS.md`. Round 4 takes them as figures.
+- Dots: several attachments on 675 (L02, L04, L08, L17) - read: as in the settled copy; checked: image (blurred crops), decode; a dot above the 1 before the dotted 7 on L02 is taken as the 1's own i-dot.
+- lead 2330, 427 c. 48r and c. 237r - read: the contributor's settled transcriptions (48r Pass 1 blind, Pass 2 after decoding); checked: image (48r L04 and 237r L01, L06, L08, L10, L11, L18, L19, by the contributor only), decode; not checked here (the archive's server did not answer). Open on 237r: one extra sign in "Se?bastiano", the "-nare" vowel, the blotted 24
   of "fore?sterie" and "Lodeua", the opening of L19.
 
 ## Checks
@@ -329,13 +332,17 @@ Remaining gaps and next steps for these files are listed under Remaining gaps an
   outputs are byte-identical to the stored ones. With `--tsa-certs <folder>` (FreeTSA's `cacert.pem` and `tsa.crt`,
   from https://freetsa.org) it also checks both tokens: "Verification: OK" four times, stamp times 18:25:47 and
   19:36:28 UTC.
-- `docs/_validate.py` was not run: the readings are decoded, not read, and the held-out tests above are the checks.
+- `replay.py` (`python docs/_replay.py babbi1555`) applies `round4/key.tsv` to the two pages of round 4, without Gabbrielli's table; 427 c. 48r is not replayed.
+- `docs/_validate.py babbi1555` (2 Jan 2027, `validation.tsv`: the two pages of round 4 with our key alone): pass. The reading scores -1.916 per letter; 200 random keys reach at most -3.180, keys refitted to shuffled text at most -2.817.
+- `docs/_validate.py` was not run in rounds 1 and 2: the readings are decoded, not read, and the held-out tests above are the checks.
 - `docs/_check_reading.py babbi1555` (28 Nov 2026, after the cold-check fixes): `reading/reading_445_386.md`
   "marginal", score 0.585 (31 of 53 sentences), holes 0.172; `reading/reading_402A_675.md` "not a reading", score 0.321 (17 of 53 sentences), holes 0.281; both decodes "not a reading"; every text is
   "decoded, not read".
 
 ## Files
 
+- `round4/gabbrielli_r6095.tsv`, `round4/with_gabbrielli.py`: our transcription of Gabbrielli's table, and the comparison and second count.
+- `round4/`: key, settled and blind copies, unedited decryptions, word tables, readings, `round4.py` (rebuilds and compares them, counts, tests), notes.
 - `freeze/`: the work folder's frozen files at the paths their manifests name (paths relative to `freeze/`), plus the
   outputs of each run: `babbi/` (round 1: protocol, manifest, FreeTSA query and reply, hand alignment, table, slip
   126 reading, test output, decodes, first readings), `babbi/round2/` (round 2: protocol, manifest, FreeTSA query and

@@ -1,0 +1,167 @@
+{
+  "schema_version": 1,
+  "target": "seguin1917",
+  "title": "G. M. Seguín, Consul General at El Paso, to General F. Murguía, 8 November 1917 (AHSEDENA, exp. XI/481.5/76, part 4, p. 353): a letter cipher of pairs",
+  "documents": [
+    {
+      "id": "76_4-p353",
+      "read": "read",
+      "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.5/76, part 4, PDF p. 353",
+      "date": "8 November 1917, no. 6",
+      "year": 1917,
+      "country": "Mexico",
+      "places": {
+        "from": "El Paso",
+        "to": "unknown"
+      },
+      "language": "Spanish",
+      "pages": 1,
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "partial": false
+      },
+      "length": {
+        "tokens": 81,
+        "distinct": 18,
+        "unit": "letters",
+        "measured": true,
+        "file": "transcriptions/76_4-p353.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_5_76_4.pdf#page=353",
+        "notes": "Copied by tox5tox5 with an AI model."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "monoalphabetic"
+    ],
+    "summary": "One letter for one letter, in groups of five; the letters go in pairs (a-t, b-r, f-o, g-m, u-y ...).",
+    "symbol_kind": "letters",
+    "word_division": "none",
+    "distinct_symbols": 18,
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "random"
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "unknown",
+      "where": "No clear text on the sheet or on p. 354; not found in this repository or, by the contributor, in Montalvo’s general index. DECODE and print were not searched.",
+      "found": "not found",
+      "used": false
+    },
+    "inputs": [
+      "images"
+    ],
+    "attack": "ciphertext-only",
+    "tools": [
+      "hill climb on Spanish four-letter sequences (the contributor’s)"
+    ],
+    "human_role": "tox5tox5 directed the work; no person has checked the signs or the readings.",
+    "models": [
+      "unknown"
+    ],
+    "first_date": "2027-01-02",
+    "last_date": "2027-01-02"
+  },
+  "solution": [
+    {
+      "date": "2027-01-02",
+      "kind": "solver",
+      "technique": [
+        "hill climbing",
+        "language-model scoring"
+      ],
+      "what": "Simple substitution solved from 81 letters by the contributor; best score -4.30, best of 21 shuffled texts -4.88. Cipher o changed from p to f by the pairs and the sense.",
+      "result": "worked"
+    },
+    {
+      "date": "2027-01-02",
+      "kind": "reading",
+      "what": "11 of 13 cipher words. The key was applied again by program to the contributor’s signs and the words counted again.",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "class": "read",
+    "key": "recovered",
+    "method": "key recovered from ciphertext-only",
+    "method_basis": "Hill climb on the 81 letters alone; the letters turned out to go in pairs, which the program was not asked for.",
+    "contribution": [
+      "none"
+    ],
+    "fraction_read": 0.846,
+    "fraction_read_method": "measured",
+    "fraction_read_unit": "words",
+    "fraction_read_source": "11 of 13 cipher words, every letter from the key and the transcription.",
+    "verification": [
+      "statistical test"
+    ],
+    "validation": {
+      "date": "2027-01-02",
+      "verdict": "pass",
+      "notes": "The contributor’s check, not docs/_validate.py: best score -4.30, best of 21 shuffled texts -4.88. Not repeated here."
+    },
+    "provenance": "contributed",
+    "credits": [
+      {
+        "who": "tox5tox5",
+        "role": "new cipher with solution",
+        "date": "2027-01-02",
+        "note": "Transcription, key, reading and translation. With Claude (Anthropic).",
+        "source": "https://github.com/dbourdeau/cyphersolver/issues/6124"
+      }
+    ],
+    "gaps": [
+      {
+        "item": "mañana, norte (76_4-p353)",
+        "blocker": "no-key-material",
+        "detail": "The signs as copied do not give the word; most are slips of the sender or doubtful figures."
+      }
+    ],
+    "texts": [
+      {
+        "doc": "76_4-p353",
+        "label": "Telegram, 8 November 1917, no. 6, XI/481.5/76, part 4, PDF p. 353",
+        "transcription": "transcriptions/76_4-p353.txt",
+        "decryption": "texts/76_4-p353_decryption.txt",
+        "reading": "texts/76_4-p353_reading.md",
+        "translation": "texts/76_4-p353_translation.md",
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #6124 (AI agent, for the maintainers); not a person",
+          "reader_kind": "model",
+          "date": "2027-01-02",
+          "note": "11 of 13 cipher words. The sense is clear; mañana and norte have one wrong letter each. The key was applied again by program to the contributor’s signs. The sheet was not compared with the transcription by this reader. No person has checked it."
+        },
+        "language": "es",
+        "state": "read",
+        "read_share": 0.846,
+        "cipher_words": 13,
+        "holes": 2,
+        "floor_used": false,
+        "cipher_markup": "⟦⟧",
+        "summary": "The vice-consul at Presidio, Texas, reports that the enemy went off to the north this morning, and that Colonel Figueroa will go out to fight them.",
+        "note": "No clear text is known: the contributor looked at the sheet and at p. 354, not at the rest of the volume."
+      }
+    ],
+    "key_file": "key.tsv",
+    "notes": "No image in the repository. The scans are linked."
+  }
+}

@@ -1,0 +1,323 @@
+{
+ "schema_version": 1,
+ "target": "battier1686/schonenberg1693_1703",
+ "title": "The States General to Schonenberg, 1693, 1700 and 1703: three enciphered orders in the Battier code",
+ "documents": [
+  {
+   "id": "1693-08-13",
+   "read": "read",
+   "shelfmark": "Nationaal Archief, The Hague, 1.01.02 (States General), inv. 4065, scan 206 right",
+   "date": "13 August 1693",
+   "year": 1693,
+   "country": "Dutch Republic",
+   "route": "The Hague -> Madrid",
+   "places": {
+    "from": "The Hague",
+    "to": "Madrid"
+   },
+   "language": "Dutch",
+   "pages": 1,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "Register of secret resolutions, inv. 4600 scans 478-479, named in our report of 25 December 2026, before this work. Full clear draft, same volume as the cipher, scans 210-211, found after the reading was hashed (our own record).",
+    "partial": false
+   },
+   "length": {
+    "tokens": 299,
+    "distinct": 112,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription_1693.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Nationaal Archief scans (not reproduced)",
+    "image_quality": "good",
+    "notes": "Copied by shape before the key was looked up; second independent copy agrees in 297 of 299 groups."
+   }
+  },
+  {
+   "id": "1700-12-22",
+   "read": "read",
+   "shelfmark": "Nationaal Archief, The Hague, 1.01.02 (States General), inv. 4103, scan 228 right",
+   "date": "22 December 1700",
+   "year": 1700,
+   "country": "Dutch Republic",
+   "route": "The Hague -> Madrid",
+   "places": {
+    "from": "The Hague",
+    "to": "Madrid"
+   },
+   "language": "Dutch",
+   "pages": 1,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "interlinear"
+    ],
+    "source": "Clear draft under the numbers; also scans 226-227 and 229.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 516,
+    "distinct": 215,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription_1700.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Nationaal Archief scans (not reproduced)",
+    "image_quality": "good",
+    "notes": "Clear words in view. Second independent copy differs in seven places, settled on the image."
+   }
+  },
+  {
+   "id": "1703-05-17",
+   "read": "read",
+   "shelfmark": "Nationaal Archief, The Hague, 1.01.02 (States General), inv. 4123, scan 118 right",
+   "date": "17 May 1703",
+   "year": 1703,
+   "country": "Dutch Republic",
+   "route": "The Hague -> Portugal",
+   "places": {
+    "from": "The Hague",
+    "to": "Portugal"
+   },
+   "language": "Dutch",
+   "pages": 1,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "margin"
+    ],
+    "source": "Clear minute beside the numbers; register copy inv. 4614 scan 293.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 129,
+    "distinct": 95,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription_1703.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Nationaal Archief scans (not reproduced)",
+    "image_quality": "good",
+    "notes": "Clear words in view. Second independent copy agrees in all 129 groups."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic",
+   "nomenclator"
+  ],
+  "summary": "Dutch code book: numbers 2-98 are letters with several numbers each, single letters are vowels, other numbers are words of an alphabetical book; a mark on the number tells which of 16 lists it belongs to.",
+  "symbol_kind": "digits and letters",
+  "distinct_symbols": 226,
+  "digit_groups": {
+   "separation": "commas"
+  },
+  "diacritics": {
+   "used": true
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "kinds": [
+    "common words",
+    "phrases"
+   ]
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "partly alphabetical",
+  "word_division": "partial"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "where": "Clear drafts, minute and register copies of the time in the same archive: inv. 4065 scans 210-211 and 4600 scans 478-479 (1693); 4103 scans 226-229 (1700); 4123 scan 118 and 4614 scan 293 (1703). For 1700 and 1703 the clear words were in view when the numbers were copied. The register texts for 1693 and 1703 were named in our report of 25 December 2026. Only the full draft of 1693 was found after the reading.",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "known plaintext",
+   "key from archive"
+  ],
+  "attack": "key from archive",
+  "first_date": "2027-01-01",
+  "last_date": "2027-01-01",
+  "human_role": "Andrew Beling directed the search. AI agents found the pages, copied them, applied the code book, compared the result with the clear texts and made the independent check. No person has compared the readings with the scans.",
+  "models": [
+   "AI agents (model not named)"
+  ]
+ },
+ "solution": [
+  {
+   "date": "2027-01-01",
+   "kind": "sibling key",
+   "what": "Letter table of inv. 1209 scored on 5,226 dense pages of the archive's machine text, 60 shuffled tables each: four pages stand out, these three and the page of schonenberg1691.",
+   "result": "worked",
+   "technique": [
+    "key matching",
+    "statistical test"
+   ]
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "transcription",
+   "what": "Three pages copied from the images and hashed; second independent copy by an agent given only the images.",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "key from source",
+   "what": "Word values read on the scans of inv. 1209 (103 for these letters) or taken from battier1686.",
+   "result": "worked",
+   "technique": [
+    "key matching"
+   ]
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "verification",
+   "what": "Compared with the clear texts of the time: same text but for the differences in corrections.tsv.",
+   "result": "worked",
+   "technique": [
+    "plaintext matching"
+   ]
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "control",
+   "what": "Share of decoded letters in runs of 3 or more shared with the clear text: 0.920, 0.944, 0.960; best of 200 shuffled keys 0.173, 0.173, 0.213.",
+   "result": "worked",
+   "technique": [
+    "statistical test"
+   ]
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "verification",
+   "what": "Independent check of 1 January 2027, by another AI agent that did not build this package: a new blind copy of all three pages (548 groups), 102 entries of key.tsv and the letter table read again on the photographs of the book, and the count made again. No key entry was wrong; 521 of 535 holds.",
+   "result": "worked",
+   "technique": [
+    "key matching"
+   ]
+  }
+ ],
+ "outcome": {
+  "class": "already solved",
+  "key": "recovered",
+  "method": "read after matching with key from external sources",
+  "method_basis": "The surviving code book NA 1.10.29 inv. 1209, already used for Battier and for Schonenberg in 1691, gives the words. The office of the States General had all three in clear at the time, and these clear texts were known to us before this work, except the full draft of 1693.",
+  "contribution": [
+   "transcription",
+   "sender or date identified"
+  ],
+  "fraction_read": 0.9738,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "count.py: 521 of 535 words with the code book; 14 put right from the clear texts are not counted. 499 (0.933) without words that rest on a doubtful sign. An independent AI check confirms 521; no person has compared the readings with the scans.",
+  "verification": [
+   "independent clear copy",
+   "key confirms",
+   "matched control"
+  ],
+  "provenance": "contributed",
+  "key_file": "key.tsv",
+  "credits": [
+   {
+    "who": "contemporary",
+    "role": "prior solution",
+    "note": "Office of the States General: drafts, minute and register copy in clear",
+    "date": "1693-1703"
+   },
+   {
+    "who": "ajbeling",
+    "role": "solution",
+    "note": "Andrew Beling, with AI agents: pages found, key matched, transcribed, read and compared",
+    "date": "2027-01-01"
+   },
+   {
+    "who": "feyseel",
+    "role": "key or decipherment used",
+    "note": "First used the code book inv. 1209, in targets/battier1686",
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/22"
+   },
+   {
+    "who": "kubafracek",
+    "role": "key or decipherment used",
+    "note": "Showed that Schonenberg used the same book (schonenberg1691)",
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/5976"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "1693-08-13", "reading_review": {"grade": "A", "by": "PR review of #6076 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2027-01-02", "note": "Read whole, with the English: connected Dutch; 150 of 155 words come from the code book of the time. The five others are put right from the clear draft and marked."},
+    "label": "Letter of 1693",
+    "transcription": "transcription_1693.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading_1693.md",
+    "translation": "translation.md",
+    "language": "nl",
+    "state": "read",
+    "cipher_words": 155,
+    "holes": 5,
+    "read_share": 0.9677,
+    "summary": "The French fleet may lie in wait for the silver fleet: press the court of Spain to warn it, or send vessels yourself."
+   },
+   {
+    "doc": "1700-12-22", "reading_review": {"grade": "A", "by": "PR review of #6076 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2027-01-02", "note": "Read whole, with the English: connected Dutch; 281 of 290 words come from the code book of the time. One long sentence of an official order; nine words are put right from the clear text and marked."},
+    "label": "Letter of 1700",
+    "transcription": "transcription_1700.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading_1700.md",
+    "translation": "translation.md",
+    "language": "nl",
+    "state": "read",
+    "cipher_words": 290,
+    "holes": 9,
+    "read_share": 0.969,
+    "summary": "After the death of Charles II: find out secretly who governs in Madrid and whether a new alliance with England and the Republic is possible."
+   },
+   {
+    "doc": "1703-05-17", "reading_review": {"grade": "A", "by": "PR review of #6076 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2027-01-02", "note": "Read whole, with the English: connected Dutch; 90 of 90 words come from the code book of the time. All numbers compared with the scan (inv. 4123 scan 118)."},
+    "label": "Letter of 1703",
+    "transcription": "transcription_1703.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading_1703.md",
+    "translation": "translation.md",
+    "language": "nl",
+    "state": "read",
+    "cipher_words": 90,
+    "holes": 0,
+    "read_share": 1.0,
+    "summary": "On the treaty with Portugal: send the drafts, keep the talks going, do not sign, and keep this order secret."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "1693 L09: words left out by the clerk (by hae Spaigne for bij het hof van Spaigne)",
+    "blocker": "needs-physical-access",
+    "detail": "The clerk's omission is plain on the image and the book is complete; only the letter as received in Madrid could show whether it was sent like this. It was not found."
+   },
+   {
+    "item": "11 other words with a slip of the clerk",
+    "blocker": "needs-physical-access",
+    "detail": "The numbers are plain and the book has them; what was meant is known from the clear texts (corrections.tsv). Only the letters as received could show more."
+   }
+  ],
+  "first_break": false
+ }
+}

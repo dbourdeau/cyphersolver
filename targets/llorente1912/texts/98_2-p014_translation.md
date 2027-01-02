@@ -1,0 +1,3 @@
+# 21 November [1912], Llorente, El Paso, by way of Ciudad Juárez, to the President
+
+Today I am telling General Trucy the following: "As telegraph communication between Juárez and Chihuahua is cut, I have the honour to inform you, in the name of General Trucy, that Palomas was taken today at two thirty p.m. by rebels, three hundred in number, under the command of Salazar, Roque Gómez and Cano. On our side there were seven dead and eight or ten wounded, among these last Major Correa. The rebels had fourteen, counting dead and wounded. The American authorities of Columbus, New Mexico, let the wounded of both sides cross the boundary line, among them the major just named. I report this to you with sorrow."

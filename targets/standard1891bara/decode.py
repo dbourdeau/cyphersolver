@@ -9,7 +9,7 @@ import re
 import sys
 
 H = pathlib.Path(__file__).resolve().parent
-DATES = ("1891-05-16", "1891-09-22", "1891-09-26")
+DATES = ("1891-05-16", "1891-09-22", "1891-09-26", "1892-09-10")
 KEY = dict(l.split("\t")[:2] for l in (H / "key.tsv").read_text(encoding="utf-8").splitlines()[1:] if l)
 CLEAR_RE = re.compile(r"\{[^}]*\}")
 WORD_RE = re.compile(r"[A-Za-z\[\]]+")

@@ -933,6 +933,78 @@
     "image_quality": "good",
     "notes": "Copied from the image by the contributor's agent. Not compared with the scan in the review. No person has checked it."
    }
+  },
+  {
+   "id": "12099-1 p. 6",
+   "read": "read",
+   "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.4/12099, tomo I, PDF p. 6",
+   "date": "1878-03-09",
+   "year": 1878,
+   "country": "Mexico",
+   "route": "Monterrey -> Mexico City",
+   "places": {
+    "from": "Monterrey",
+    "to": "Mexico City"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "Clear text of the time: p. 7.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 138,
+    "distinct": 44,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription_12099.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_12099_1.pdf#page=6",
+    "image_quality": "good",
+    "notes": "Copied from the image by an AI agent and copied again by a second one that saw only the images. No person has checked it."
+   }
+  },
+  {
+   "id": "12099-1 p. 14",
+   "read": "read",
+   "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.4/12099, tomo I, PDF p. 14",
+   "date": "1878-04-30",
+   "year": 1878,
+   "country": "Mexico",
+   "route": "Monterrey -> Mexico City",
+   "places": {
+    "from": "Monterrey",
+    "to": "Mexico City"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "Clear text of the time: p. 15.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 149,
+    "distinct": 39,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription_12099.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_12099_1.pdf#page=14",
+    "image_quality": "good",
+    "notes": "Copied from the image by an AI agent and copied again by a second one that saw only the images. No person has checked it."
+   }
   }
  ],
  "system": {
@@ -1059,6 +1131,12 @@
    "kind": "verification",
    "what": "13 more telegram(s) (issue #5906) run through the key by script: 556 of 680 cipher words straight from the key, 114 more from the clear texts of the time, 10 holes.",
    "result": "worked"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "reading",
+   "what": "2 more telegrams (exp. XI/481.4/12099, tomo I) matched with the key of this folder and run through it by script: 34 of 49 cipher words straight from the key as it stood, 15 more from the clear texts of the time, 0 holes.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -1164,6 +1242,20 @@
     "who": "contemporary",
     "role": "key or decipherment used",
     "note": "Clear copies and decipherments of the time in the files, for 9919 pp. 4-5; 9922 pp. 3-4; 9919 p. 9; 9922 pp. 19-20; 9919 pp. 21-22; 9919 p. 18; 9919 pp. 32-33; 9922 pp. 28-29; 9922 p. 31; 9922 pp. 35-36; 9922 pp. 42-43; 9922 pp. 48-49."
+   },
+   {
+    "who": "ajbeling",
+    "role": "new cipher with solution",
+    "date": "2027-01-01",
+    "note": "2 telegrams of exp. XI/481.4/12099, tomo I: the find, the copies, the match with the key, the reading. With AI agents.",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_12099_1.pdf#page=6"
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "date": "1878",
+    "note": "The clear texts of the Ministry of War in exp. XI/481.4/12099, tomo I.",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_12099_1.pdf#page=6"
    }
   ],
   "gaps": [
@@ -1199,10 +1291,10 @@
    }
   ],
   "notes": "No image in the repository; the scans are linked.",
-  "fraction_read": 0.9547,
+  "fraction_read": 0.9567,
   "fraction_read_unit": "words",
   "fraction_read_method": "measured",
-  "fraction_read_source": "312 of 349 cipher words: 111 of 134 in the first four telegrams, 132 of 145 in the 7 of issue #5240, 69 of 70 in the one of issue #5525 (words given by a clear copy of the same telegram count). For the first four a strict count: words that the key gives with no wrong, missing or extra number. | With the telegrams added on 31 December 2026 (decode_5676.py --check: 8 of 8 cipher words): 320 of 357. | With the telegrams added on 1 January 2027 (decode_5906.py --check: 670 of 680 cipher words): 990 of 1037.",
+  "fraction_read_source": "312 of 349 cipher words: 111 of 134 in the first four telegrams, 132 of 145 in the 7 of issue #5240, 69 of 70 in the one of issue #5525 (words given by a clear copy of the same telegram count). For the first four a strict count: words that the key gives with no wrong, missing or extra number. | With the telegrams added on 31 December 2026 (decode_5676.py --check: 8 of 8 cipher words): 320 of 357. | With the telegrams added on 1 January 2027 (decode_5906.py --check: 670 of 680 cipher words): 990 of 1037. | With the telegrams of exp. XI/481.4/12099, tomo I added on 1 January 2027 (decode_12099.py --check: 49 of 49 cipher words): 1039 of 1086.",
   "key_file": [
    "key.tsv",
    "key_5676.tsv",
@@ -1810,6 +1902,40 @@
      "date": "2027-01-01",
      "note": "Read in Spanish, clear and cipher together: whole sentences. Not compared with the scan in the review. No person has checked it."
     }
+   },
+   {
+    "doc": "12099-1 p. 6", "reading_review": {"grade": "A", "by": "PR review of #6087 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2027-01-02", "note": "Read whole against the key output and the word table: 21 of 21 cipher words by the strict count, some of them from the clerk’s clear text. Coherent Spanish sentences."},
+    "label": "9 March 1878, Treviño: a movement of the Lerdistas",
+    "state": "read",
+    "language": "es",
+    "transcription": "transcription_12099.txt",
+    "decryption": "decryption_12099.txt",
+    "reading": "reading_12099.md",
+    "reading_section": "## 9 March 1878, Treviño: a movement of the Lerdistas",
+    "cipher_markup": "**",
+    "translation": "translation_12099.md",
+    "summary": "Orders are out to put down any movement of the Lerdistas; the want of pay does much harm.",
+    "cipher_words": 21,
+    "holes": 0,
+    "read_share": 1.0,
+    "note": "14 of 21 cipher words straight from the key, 7 more from the clear text of the time, 0 holes."
+   },
+   {
+    "doc": "12099-1 p. 14", "reading_review": {"grade": "A", "by": "PR review of #6087 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2027-01-02", "note": "Read whole against the key output and the word table: 28 of 28 cipher words by the strict count, some of them from the clerk’s clear text. Coherent Spanish sentences."},
+    "label": "30 April 1878, Naranjo: Escobedo in hiding at Laredo, Texas",
+    "state": "read",
+    "language": "es",
+    "transcription": "transcription_12099.txt",
+    "decryption": "decryption_12099.txt",
+    "reading": "reading_12099.md",
+    "reading_section": "## 30 April 1878, Naranjo: Escobedo in hiding at Laredo, Texas",
+    "cipher_markup": "**",
+    "translation": "translation_12099.md",
+    "summary": "Columns stand ready at Linares and Matehuala; Escobedo is in hiding at Laredo, Texas, and is watched.",
+    "cipher_words": 28,
+    "holes": 0,
+    "read_share": 1.0,
+    "note": "20 of 28 cipher words straight from the key, 8 more from the clear text of the time, 0 holes."
    }
   ]
  }

@@ -1,0 +1,224 @@
+{
+ "schema_version": 1,
+ "target": "standard1899tt",
+ "title": "Personal notice signed T. T. in The Standard (London), 11 April 1899",
+ "documents": [
+  {
+   "id": "1899-04-11",
+   "read": "read",
+   "shelfmark": "The Standard (London), Tuesday 11 April 1899, no. 23,334, p. 1, col. 2 (Newspapers.com image 409591860)",
+   "year": 1899,
+   "date": "11 April 1899",
+   "country": "United Kingdom",
+   "route": "personal notice (T. T.)",
+   "language": "English",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment printed with the notice or found elsewhere."
+   },
+   "length": {
+    "tokens": 88,
+    "distinct": 23,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription_1899-04-11.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Newspapers.com scan, image 409591860 (3953 x 5370 px; sources.tsv)",
+    "image_quality": "good",
+    "notes": "Two AI copies, the second blind; they agree in every letter. Letters with more than one possible shape are listed in work/readers.tsv."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "Caesar shift: every plain letter is moved four letters back. Word division, capitals and punctuation are kept; some words stand in clear.",
+  "symbol_kind": "letters",
+  "distinct_symbols": 23,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "word_division": "kept",
+  "doubled_letters": "written twice"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "Searched this repository's targets, catalogue and pull requests and the web for the cipher words and the deciphered phrases on 1 January 2027; no earlier reading found. The neighbouring issues of the newspaper were not searched for further notices. Not compared: J. Palmer (Tony Gaffney), The Agony Column Codes & Ciphers (2005), which prints many solved Victorian newspaper notices.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Andrew Beling set the task and evidence rules and provided Newspapers.com access. AI agents found the notices, copied them from the scans (the second copy blind), recovered the key and ran the checks. No person has compared the letters with the scan.",
+  "tools": [
+   "Newspapers.com Publisher Extra",
+   "derive_key.py (this folder)",
+   "decode.py (this folder)",
+   "control.py (this folder)",
+   "docs/_replay.py",
+   "docs/_validate.py"
+  ],
+  "models": [
+   "AI agents (search, first transcription, blind second transcription, ciphertext-only key recovery, reading and verification)"
+  ],
+  "first_date": "2026-12-29",
+  "last_date": "2027-01-01"
+ },
+ "solution": [
+  {
+   "date": "2026-12-30",
+   "kind": "literature search",
+   "what": "Full-text search of Newspapers.com for shifted English words in personal columns found the notice.",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "transcription",
+   "what": "Two AI copies from the archived scans, the second blind; no difference between them (work/readers.tsv).",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "hypothesis",
+   "what": "Search of all 25 shifts and 26 reversed alphabets on the cipher letters alone: shift_+4 at -2.5235 per letter, next revslide_18 at -6.8097 (derive_key.py).",
+   "result": "worked",
+   "technique": [
+    "exhaustive search",
+    "language-model scoring"
+   ]
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "verification",
+   "what": "20 of 23 cipher words exact; 0 unmarked differences (decode.py --check, docs/_replay.py --check). 5000 random keys: z 7.92, p 0.0002 (control.py). docs/_validate.py: pass.",
+   "result": "worked",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ]
+  }
+ ],
+ "outcome": {
+  "class": "read",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "Exhaustive search over all shifts and reversed alphabets on the cipher letters alone, scored with the en-modern letter model.",
+  "key_evidence": "20 of 23 cipher words decode exactly to connected English.",
+  "key_file": [
+   "key.tsv"
+  ],
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 0.8696,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "20 of 23 cipher words exact under the key (decode.py --check, docs/_replay.py --check); 10 of 23 from the image alone.",
+  "verification": [
+   "key confirms",
+   "statistical test"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "ajbeling",
+    "role": "new cipher with solution",
+    "date": "2027-01-01",
+    "note": "Andrew Beling, with AI agents: found the notices, blind-checked copy, key from the ciphertext alone, reading and checks.",
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/6088"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "lne (key: pri) and Owga (key: Sake), two words whose sense is not clear",
+    "blocker": "too-short",
+    "detail": "Both were checked on the enlarged scan. A repeat of the notice, or another notice by T. T., would settle them."
+   },
+   {
+    "item": "ukz, one wrong letter in the print",
+    "blocker": "too-short",
+    "detail": "The intended word (you) is plain from the sense; a second printing would settle it."
+   },
+   {
+    "item": "3 cipher letters that do not occur",
+    "blocker": "no-key-material",
+    "detail": "Their values follow from the one shift rule."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "1899-04-11",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #6088 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2027-01-02",
+     "note": "Read whole: something posted has not arrived; ask the postman. 20 of 23 words come from the key; \"pri\" and \"Sake\" make no sense and are holes."
+    },
+    "label": "The Standard, 11 April 1899 (T. T.)",
+    "transcription": "transcription_1899-04-11.txt",
+    "decryption": "decryption_1899-04-11.txt",
+    "reading": "reading_1899-04-11.md",
+    "language": "en",
+    "state": "read",
+    "read_share": 0.8696,
+    "cipher_words": 23,
+    "holes": 3,
+    "floor_used": false,
+    "clear_markup": "{}",
+    "summary": "A long letter posted to the addressee's house has gone astray: T. T. asks who has it, asks how to write, and says to question the postman.",
+    "note": "20 of 23 cipher words exact under the key (87.0%); 10 of 23 if only words fixed by the image alone are counted."
+   }
+  ],
+  "validation": {
+   "date": "2027-01-01",
+   "model": "en-modern",
+   "file": "validation.tsv",
+   "tokens": 88,
+   "types": 23,
+   "tokens_per_type": 3.83,
+   "score": -2.523,
+   "nulls": {
+    "random keys": {
+     "n": 200,
+     "mean": -7.797,
+     "sd": 0.68,
+     "max": -5.677,
+     "z": 7.8,
+     "p": 0.005
+    },
+    "shuffled refit": {
+     "n": 6,
+     "mean": -3.745,
+     "sd": 0.189,
+     "max": -3.51,
+     "z": 6.5,
+     "p": 0.1429
+    }
+   },
+   "power": -3.431,
+   "verdict": "pass",
+   "notes": "claimed per-occurrence score -2.523; polyphony 0.0; 0 unread tokens left out"
+  }
+ }
+}

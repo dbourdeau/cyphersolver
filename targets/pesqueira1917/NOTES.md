@@ -1,82 +1,61 @@
-# Pesqueira to Carranza, 27 April 1917 · catalogue 4202
+# Pesqueira to Carranza, 27 April 1914 · catalogue 4202
 
-Status: read in part. Sheet 2 reads as running Spanish with one unread stretch: 18 of 25 cipher words. The closing report says that someone will ask to retire or be relieved on arrival. The name is probable.
+Status: read in part. Both sheets of the telegram read as running Spanish: 46 of 64 cipher words across the whole telegram (71.9%, 18 holes: 25 of 39 cipher words on sheet 1 and 21 of 25 on sheet 2). The Museo Soumaya magazine caption prints the year as 1917, whereas the handwritten header on sheet 1, the place of receipt in Chihuahua, and the events reported in the cipher text establish the date as 27 April 1914.
 
-> … ⟦lo [rodea] lo hace [ver]⟧ como [¿una?] ⟦[amenaza]⟧ la [¿gente?] para esta ⟦[…] para⟧ la que tiene ⟦tremenda [mala] [voluntad] ya se ha exteriorizado⟧ bastante este Estado ⟦de cosas⟧. Me manifiesta ⟦[?Villa] que llegando a esa pedirá su retiro⟧.
+> He tenido varias ⟦largas [entrevistas] con [Villa] y saco en limpio⟧ que está muy ⟦[alterado]; entre otros⟧ motivos ⟦[se] queja de [que] [usted] sostiene a Chao por encima de él⟧, que [¿quiso?] ⟦[dividirlo] su gente [mandando] cinco [mil]⟧ hombres con ⟦Pablo [González]⟧, y por último el ⟦[telegrama] [que] se [le]⟧ envió relativo a sus ⟦[declaraciones] lo ha excitado⟧ mucho. La gente que ⟦lo rodea lo hace [ver]⟧ como [¿una?] ⟦[amenaza]⟧ la [¿gente?] para esta ⟦[…] para⟧ la que tiene ⟦tremenda [mala] voluntad ya se ha exteriorizado⟧ bastante este Estado ⟦de cosas⟧. Me manifiesta ⟦Villa que llegando a esa pedirá su retiro⟧.
 
-The subject of *pedirá* is implicit. The passage gives no basis for identifying this person with Francisco Villa, naming a destination, or inferring a negotiated withdrawal.
+## Witness and date (27 April 1914, printed as 1917 by Museo Soumaya)
 
-## Witness
+The [Museo Soumaya magazine facsimile](https://www.museosoumaya.org/multimedia/2004/2004-12Diciembre/2004-12Diciembre.pdf#page=2) (December 2004, PDF pp. 2–3, printed pp. 1–2) reproduces both sheets of one signed Telégrafos Nacionales form (Modelo C-2): sheet 1 on PDF p. 2 and sheet 2 (marked with a circled 2) on PDF p. 3. The magazine cites the Centro de Estudios de Historia de México, CONDUMEX, Fondo MXV, *Miscelánea de noticias*, and captions the document 27 April 1917. Three things show that the date is **27 April 1914**:
 
-The [Museo Soumaya facsimile](https://www.museosoumaya.org/multimedia/2004/2004-12Diciembre/2004-12Diciembre.pdf#page=3) (December 2004, pp. 2–3) shows one signed Telégrafos Nacionales form with a circled 2. The museum identifies Roberto V. Pesqueira Morales, Venustiano Carranza, Ciudad Juárez to Chihuahua and the date, shortly before Carranza took office under the new constitution. It cites the Centro de Estudios de Historia de México, CONDUMEX, Fondo MXV, *Miscelánea de noticias*. I could not locate the original online. The photograph used here matches the embedded spread in the public PDF pixel for pixel. Image reuse rights have not been established. No image is included.
+1. **The year on sheet 1.** The form prints `191` and the clerk adds the last figure by hand. It is written in two strokes like the `4` of `4.20` in the box just below, and unlike the `7` of `27` on the same line. The heading reads `Núm. 26 De Juarez el 27 de Ab 1914`.
+2. **The place.** The form says `Recibido en Chih` and is addressed to `V. Carranza`. Carranza's office wrote from Chihuahua in April 1914 (Fabela's telegram of 14 April, [*Foreign Relations of the United States, 1914*, document 1388, p. 806](https://history.state.gov/historicaldocuments/frus1914/d1388)).
+3. **The content.** Sheet 1 says that somebody complains of support for *Chao* over himself. Carranza had named Manuel Chao governor of Chihuahua to hold Villa back, and Villa took it as a slight (Pedro Siller Vázquez, ["A cien años del primer gobernador constitucionalista de Chihuahua"](https://erevistas.uacj.mx/ojs/index.php/cuadfront/article/download/1823/1604), *Cuadernos Fronterizos*). That this is the Chao of the telegram, and that the man who complains is Villa, is our inference: the name Villa is an open word on sheet 1 and is read on sheet 2.
 
-[Transcription](transcription.txt) and [mechanical decryption](decryption.txt) have the same physical lines. Within ⟦ ⟧ each pair yields one letter, a question mark flags a doubtful pair, an underscore stands for an unread digit or its missing output, and a slash represents a pen stroke. In [Spanish](reading.md) and [English](translation.md) the brackets ⟦ ⟧ mark the cipher. Punctuation, accents and most word breaks are editorial. The fragment quoted from the unpictured opening has no secure word ending. It is outside the reproduced form and carries no credit.
+[Transcription](transcription.txt) and [mechanical decryption](decryption.txt) preserve the physical lines of both sheets. Within `⟦ ⟧` each two-digit pair yields one letter, `?` before a pair flags a faint reading retained on sheet 2, `_` marks an unread digit, and `/` marks a pen stroke or dash on the sheet. In [Spanish](reading.md) and [English](translation.md) square brackets mark every open word.
 
 ## Recovery and checks
 
-[fit.py](fit.py) scores all four cyclic shifts of A–Z jointly. The rows start at 01, 27, 53 and 79. [key.tsv](key.tsv) extends the rule through 99. No 00 occurs. I marks inferred cells, M the doubtful last row. No archival key or parallel decipherment was used.
+[fit.py](fit.py) scores all 456,976 four-row cyclic shifts of A–Z (`01–26`, `27–52`, `53–78`, `79–99`) on the first four runs of sheet 2 using Spanish bigram counts from eight readings in `carranza1916`, `castro1916` and `trevino1916`, ranking `EMCA` first and `EMCK` third on sheet 2's upper runs alone (where only `83` and `98` sample row 4).
 
-For each adjacent pair of figures in the first four runs (lines 1–8), the score adds the log of the corresponding within-word bigram count plus 0.5. Counts come from the eight Spanish reading files in [carranza1916](../carranza1916/), [castro1916](../castro1916/) and [trevino1916](../trevino1916/). The search skips pairs touching missing figures. Both before and after the image recheck, EMCA comes first among 456,976 tables and EMCK third. Only 83, 98 and 98 sample the last row above. Replacing A with K gives 83 → O and 98 → D there and changes the lower 80 from B to L. The name changes from VILBA to VILLA. This inference uses the lower text. All 26 settings of row four give the same nine other words.
+[sheet1_fit.py](sheet1_fit.py) repeats the exhaustive 456,976-key search and fourth-row test on the 171 undoubted figure pairs of sheet 1 alone, with zero input from sheet 2. On sheet 1 alone, `EMCK` ranks first out of all 456,976 tables. Across all 26 fourth-row shifts (`EMCA`–`EMCZ`) scored with the `es-modern` order-4 character model on sheet 1's undoubted pairs, `K` ranks first and none of 1,000 within-run shuffled texts reaches its score under the best of the 26 shifts. Six letters of row 4 stand on undoubted two-digit figures on sheet 1: `82 → N` (*cinco*), `83 → O` (*cinco*, *Pablo*, and `[mandando]`), `87 → S` (*sostiene*), `88 → T` (the slip `dividirto` for `[dividirlo]`), `98 → D` (`[declaraciones]`), and `99 → E` (*queja*, *gente*, `[le]`). Because each row is a cyclic shift of A–Z, these undoubted occurrences fix row 4 = `K` (`79 = K` through `99 = E`), upgrading row 4 in [key.tsv](key.tsv) from provisional grade `M` to inferred grade `I` and confirming `83 = O`, `98 = D`, and `80 = L` (*rodea*, *voluntad*, *Villa*) on sheet 2.
 
-This is a retrospective comparison. All the images and excerpts were available together. There was no registered freeze or independent reference plaintext. The following checks show the sensitivity to the transcription. The test scores mechanical output, including the unread upper passages, and cannot decide a doubtful digit.
+The transcription of sheet 1 was made by a model that had not opened the key, the folder or the magazine caption; it read `26` and `1914` in the heading. An earlier copy, made by another model that knew the key, is not used here. Both are AI models working for the same contributor, so this is not an outside check.
 
-| Input to docs/_validate.py | Treatment of the five pairs in line 2 | Result |
+| Input to docs/_validate.py | Scope | Result |
 |---|---|---|
-| [conjectures.tsv](conjectures.tsv) | First-pass guesses, cipher runs concatenated | weak |
-| [runs.tsv](runs.tsv) | Same guesses with breaks for interspersed clear | fail |
-| [validation.tsv](validation.tsv) | Image recheck, five incomplete pairs left in place, cipher runs concatenated | pass |
-| [runs_rechecked.tsv](runs_rechecked.tsv) | Same recheck with breaks for interspersed clear | pass |
+| [conjectures.tsv](conjectures.tsv) | Sheet 2 first-pass guesses, cipher runs concatenated | weak |
+| [runs.tsv](runs.tsv) | Sheet 2 first-pass guesses, breaks at clear text | fail |
+| [runs_rechecked.tsv](runs_rechecked.tsv) | Sheet 2 recheck, breaks at clear text | pass |
+| [validation.tsv](validation.tsv) | Complete telegram (sheets 1 and 2, 300 pairs, 19 incomplete pairs left as `?`) | pass |
 
-Treating every doubtful sign as completely unread instead left too little continuous text for the test. The final transcription retains every legible pair including doubtful ones. Of 115 positions, 110 have a provisional or better value. The printed excerpt alone would give a different result at the start of the fifth run.
-
-From the repository root run `python targets/pesqueira1917/fit.py`, `python targets/pesqueira1917/replay.py`, `python docs/_replay.py pesqueira1917 --check` and `python docs/_validate.py pesqueira1917`. To repeat a comparison add `--pairs targets/pesqueira1917/runs.tsv` or the other filename. The Spanish model is es-modern.
-
-## Word division of the upper runs (write-up, 15 December 2026)
-
-The mechanical output of lines 1-8 was divided into words at the write-up (Claude). The earlier reading had left the four upper runs unread although parts of the output spell words. No new digit was read from the scan, which was not reopened.
-
-- Run 1: LORODEALOHACEVE_ = *lo rodea lo hace ve[r]*. R needs the last pair to be 14 (one digit, 4, survives).
-- Run 2: AM____A = *[amenaza]*. The surviving second digits _5 _8 _7 _0 agree with 45, 28, 77 and 40 (E, N, A, Z). Conjecture, not counted.
-- Run 3: CONURTHA PARA. Only *para* is taken; the first eight groups stay unread.
-- Run 4: TREMENDAYALAVOLUNTADYASEHAEXTERIORIZADO = *tremenda [mala] voluntad ya se ha exteriorizado*. *Mala* needs the faint ?39 (Y) to be a group for M. *Ya se ha exteriorizado* joins the clear *bastante este Estado* and the next cipher words *de cosas*.
-
-*Lo rodea* uses 83 and 98 from the fourth row, which gives O and D only with K, the value proposed from the name. The D of *voluntad* is the 98 of line 6, also from that row. Since the row (grade M in key.tsv) was chosen from context, *rodea* and *voluntad* are counted as holes. Several counted upper words also rest on faint digits.
+`sheet1_fit.py` needs the Spanish text `es-gutenberg` (fetch it with `python -m lang.corpora es-gutenberg`). From the repository root run `python targets/pesqueira1917/sheet1_fit.py`, `python targets/pesqueira1917/replay.py`, `python docs/_replay.py pesqueira1917 --check`, and `python docs/_validate.py pesqueira1917`. Running `python targets/pesqueira1917/fit.py` also requires sibling folders `carranza1916`, `castro1916`, and `trevino1916`.
 
 ## Word count
 
-The six cipher runs span lines 1-2, 2-3, 3-4, 4-8, 9-10 and 10-14. [replay.py](replay.py) measures 18 of 25 cipher words (72.0%). The holes are *[rodea]* and *[voluntad]* (grade-M fourth row), *[ver]*, *[amenaza]*, the unread stretch of run 3 (**extent unknown**, counted as one), *[mala]* and the probable name. Clear text is excluded. Before the word division of 15 December the count was 9 of 27.
+Sheets 1 and 2 form one continuous telegram (`La gente que` at the bottom of sheet 1 continues directly into `⟦lo rodea ...⟧` at the top of sheet 2) and are counted together:
 
-## Transcription doubts
-
-Checked the form enlarged without overlays. Line numbers start at the first line of handwriting below the printed fields.
-
-- 32, 83, 98, 52, 04 (line 1) - read: ?32 ?83 ?98, ?52 and ?04, checked: image, decode. Light strokes and ticks over the line. The two high figures affect the choice of fourth row.
-- 18, 45 and final pair before Como (line 2) - read: ?18 ?45 _4, checked: image, decode. The third pair was first taken for 32. Enlargement suggests a terminal 4 with crossing strokes. Neither 34 nor 44 is secure. No final letter supplied.
-- 09 and following four figures (line 2) - read: ?09 _5 _8 _7 _0, checked: image, decode. The descending stroke supports 9. Ticks, the printed rule and pale strokes make the leading digits of the next pairs unsafe. The initial guesses 75 38 37 40 give YXWZ. No contextual replacements.
-- 23, 11, 32, 70 (line 3) and 48, 41 (line 4) - read: ?23, ?11, ?32, ?70, ?48, ?41, checked: image, decode. The left edge is dark and the thin strokes cross the ruling. The third run still gives CONURTHAPARA.
-- 09, 39, 62, 28 (line 5), 98 (line 6) and 59 (line 7) - read: ?09, ?39, ?62, ?28, ?98, ?59, checked: image, decode. Faint pencil and a tick over 59. The words the upper letters spell were admitted to the reading on 15 December; supplied or changed letters are bracketed there.
-- 44 and 15 (line 9), 69 (line 10) - read: 44 55 25 11 15 77 69, checked: image, decode, transcription. The first two forms match each other and the 4s in line 13. The last 15 is visible before the line break. The loop of 9 is faint but both printed excerpts support 69. See [the collation](PRIOR_ART.md).
-- 80 (line 11) - read: 80, checked: image, decode. The two loops and round zero are visible. Its letter depends on the weak row, so the name remains marked.
-- 28 44 (line 12) and 49 (line 14) - read: 28 44 and 49, checked: image, decode. Dark left edge. The 8 and paired 4s agree with the shapes elsewhere. The descending 9 differs from the last 2 in the following pair.
-- Clear words (lines 2, 3 and 17) - read: [¿una?], [¿gente?], [¿de?], checked: image, decode, transcription. These remain uncertain. The museum omits the possible de in the closing formula.
+- **Sheet 1 (runs R1–R7, 185 pairs):** **25 of 39 cipher words read (64.1%, 14 holes)**. Four words carry clear period digit slips on the sheet (`[se]` = `VE`, `[dividirlo]` = `DIVIDIRTO`, `[mandando]` = `MANDAVDO`, `[González]` with `29 = O`), one has an unread glare pair (`[entrevistas]`), and nine contain a digit blurred by the magazine halftone or an overlapping deciphering check mark (`[Villa]`, `[alterado]`, `[que]` in line 6, `[usted]`, `[mil]`, `[telegrama]`, `[que]` in line 13, `[le]`, `[declaraciones]`).
+- **Sheet 2 (runs R8–R13, 115 pairs):** **21 of 25 cipher words read (84.0%, 4 holes: `[ver]`, `[amenaza]`, `[…]` in R10, `[mala]`)**, with *rodea*, *voluntad*, and *Villa* confirmed by row 4 = `K`.
+- **Whole telegram (runs R1–R13, 300 pairs):** **46 of 64 cipher words read (71.9%, 18 holes)**. Because 71.9% is below the 75% read threshold, the telegram remains **read in part**.
 
 ## Remaining gaps
 
-- *ver* and *amenaza*, lines 1-3 - blocker: illegible. One digit of the last pair in run 1 and four in run 2 are lost in the reproduction.
-- Run 3, first eight groups, lines 3-4 - blocker: illegible. CONURTHA from faint digits; no division makes sense.
-- *mala*, line 5 - blocker: illegible. A faint group transcribed ?39 would have to stand for M.
-- Name, lines 10-11 - blocker: too-short. The fourth row is sampled at four places only (83 and 98 in line 1, 98 in line 6, 80 in the name).
-- Opening of the message - blocker: needs-physical-access. Sheet 1 is not reproduced or located online.
+Every open word (14 on sheet 1 and 4 on sheet 2) is listed with its signs, mechanical decode, and blocker in [gaps.tsv](gaps.tsv):
+
+- **Period digit slips on sheet 1 (`[se]`, `[dividirlo]`, `[mandando]`, `[González]`):** The surviving figures on sheet 1 clearly decode to `VE`, `DIVIDIRTO`, `MANDAVDO`, and `GONZAL_Z` (`29 = O`); no sending copy is known.
+- **Halftone and check-mark losses on sheet 1 (`[entrevistas]`, `[Villa]`, `[alterado]`, `[que]` L6, `[usted]`, `[mil]`, `[telegrama]`, `[que]` L13, `[le]`, `[declaraciones]`):** One or two digits in each word are washed out by glare, broken by the magazine halftone screen, or crossed by contemporary pencil check marks; the original manuscript in CEHM Fondo MXV is not digitized online.
+- **Halftone losses and faint figures on sheet 2 (`[ver]`, `[amenaza]`, `[…]` `CONURTHA`, `[mala]`):** Five digits in `[ver]` and `[amenaza]` are lost in the magazine print, eight faint pairs across the printed rule yield `CONURTHA`, and `?39` yields `Y` where `[mala]` needs `M`; the CEHM original is not digitized online.
 
 ## Escalation
 
-- [x] siblings - Checked CEHM index entries, the Carranza sweep and the other dated Mexican targets. The physical neighbours remain unavailable. No identified sibling clear.
-- [x] clear-pages - Checked the adjacent magazine text and the February 2017 version. Both print numbers where the cipher occurs.
-- [x] known-keys - Compared the numerical settings from 1915, 1916 and PR #1883. None gives the closing clause. The catalogue supplies no key in the volume.
-- [x] print - Checked Spanish publications, index searches and the limits recorded in [PRIOR_ART.md](PRIOR_ART.md).
-- [x] key-rebuild - Enumerated the shifts and compared every fourth row. No extra code assignments introduced.
-- [x] retry - Rechecked the physical lines, reran the search and applied the table to every group. On 15 December the upper output was divided into words (18 of 25 after the two words resting on the fourth row were marked).
+- [x] siblings - Checked CEHM online catalogue cards (1914 and 1917), Fondo XXI and Fondo MXV searches, and dated Mexican cipher targets. The physical neighbours in Fondo MXV remain undigitized.
+- [x] clear-pages - Checked the accompanying December 2004 Museo Soumaya article (pp. 1–3) and the February 2017 reprint (p. 68). Both state that the cipher content was unknown.
+- [x] known-keys - Compared the numerical tables from 1914–1920 in other Mexican targets and Prizmic's 2026 CEHM study (1885–1886, 1912–1913, and 1915 weekday tables). None matches `EMCK`.
+- [x] print - Checked Spanish historical indexes and the searches recorded in [PRIOR_ART.md](PRIOR_ART.md).
+- [x] key-rebuild - Confirmed all four row shifts (`EMCK`) independently from sheet 1's undoubted pairs.
+- [x] retry - Transcribed and collated both sheets from native PDF images (`pdfimages -png`). Closing the remaining halftone holes requires consulting the physical sheet in CEHM Fondo MXV.
 
 ## Credit and AI disclosure
 
-Craig Vander Galien directed the work. Google Gemini proposed the transcription, shifts and reading. OpenAI Codex performed the internal review, image recheck, replay, translation and preparation. No outside verification or human sign check is claimed. Credit CEHM and Museo Soumaya for the witness, Daniel Bourdeau with Codex for the catalogue record, Prabal Gupta for the [1915 family](../carranza1915/), and impossiblebearclaw and Craig Vander Galien for the 1916 comparison readings.
+Craig Vander Galien directed the work. Google Gemini and Anthropic Claude assisted with transcription, shift recovery, internal review, replay, and translation; OpenAI Codex assisted with the earlier sheet 2 review and packaging. All model checks are internal reviews; no outside verification or human sign check is claimed. Credit CEHM-Carso and Museo Soumaya for the published facsimile, Daniel Bourdeau with Codex for catalogue record 4202, Prabal Gupta for the 1915 comparison family (`carranza1915`), and impossiblebearclaw and Craig Vander Galien for the 1916 comparison readings.

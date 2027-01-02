@@ -4,7 +4,7 @@ Lecture d’après le déchiffrement contemporain du f. 86. Les doubles crochets
 
 ## Reading
 
-⟦[…] Mais⟧ votre ⟦[avocat]⟧ ne pourra-t’il pas ⟦jetter en avant comme de lui⟧ qu’il existe ⟦entre la [?Louisiane] et le [?Mexique] un territoire⟧ immense, qu’il serait peut-être ⟦de la politique de l’Espagne de céder⟧ et même de ⟦donner à un[e] puissance [européenne]⟧ dont elle n’aurait ⟦rien à craindre ? La France se présent[e] [?alors] […] [?très] [?naturellement]. Il est [vraisemblable] (pourra et devra ajouter votre défenseur) que tant que cette grande puissance vivra en parfait[e] harmonie avec les États-Unis elle se refusera à tout [avantage] qui [?pourroit] [donner] [quelqu’ombrage] à la république. Mais peut-on se flatter qu’elle⟧ tiendra ⟦la même conduite si [?non] [?seulement] on lui [donne] de l’humeur, mais si on refuse de la mettre en possession d’un [droit] légitime et réellement [incontestable] […]⟧
+⟦[…] Mais⟧ votre ⟦[avocat]⟧ ne pourra-t’il pas ⟦jetter en avant comme de lui⟧ qu’il existe ⟦entre la [?Louisiane] et le [?Mexique] un territoire⟧ immense, qu’il serait peut-être ⟦de la politique de l’Espagne de [céder]⟧ et même de ⟦donner à un[e] puissance [européenne]⟧ dont elle n’aurait ⟦rien à craindre ? La [France] se présent[e] [?alors] […] [?très] [?naturellement]. Il est [vraisemblable] ([pourra] et devra ajouter votre défenseur) que tant que cette grande puissance vivra en parfait[e] harmonie avec les États-Unis elle se refusera à tout [avantage] qui [?pourroit] [donner] [quelqu’ombrage] à la république. Mais peut-on se flatter qu’elle⟧ tiendra ⟦la même conduite si [?non] [?seulement] on lui [donne] de l’humeur, mais si on refuse de la mettre en possession d’un [droit] légitime et [réellement] [incontestable] […]⟧
 
 ## Notes
 

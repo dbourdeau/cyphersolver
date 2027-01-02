@@ -1,0 +1,3 @@
+# 26 March 1918, no. 77, Manuel Aguirre Berlanga, Secretary of the Interior, Chapala, to Venustiano Carranza
+
+I learned today that the Governors of Chihuahua and Sinaloa are passing on to the Department of the Interior a communication that the local Congress of Guerrero addressed to them, in which it holds that the sovereignty of that State has been injured and asks them to use their influence for the release of Mariscal. I think it prudent to send a circular to the Governors, stating that Mariscal, who came under the War Department and commanded forces, committed a military offence. I beg you to tell me whether Licenciado Machorro may send out a circular in the sense indicated, or whether I should send it.

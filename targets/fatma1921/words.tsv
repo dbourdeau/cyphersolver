@@ -75,7 +75,7 @@ index	start_pair	end_pair	in_heldout	raw_pairs	key_output	reading	is_word	exact_
 65	410	416	0	42 18 45 39 55 80 92	считрем	считаем	1	0	0	55=р for 65=а (1-digit slip)
 66	417	423	0	88 46 90 61 46 53 92	ответом	ответом	1	1	1	
 67	424	425	0	12 88	по	по	1	1	1	
-68	426	433	0	63 21 75 80 81 64 90 67	существу	существу	1	1	1	
+68	426	433	0	63 21 75 80 81 64 90 67	существу	существу	1	0	0	single-occurrence or hand-set key sign bracketed
 69	434	435	0	83 08	на	на	1	1	1	
 70	436	438	0	95 24 66	наш	наш	1	1	1	
 71	439	444	0	04 08 38 72 00 42	дапрос	запрос	1	0	0	04=д for 06=з (1-digit slip)
@@ -95,7 +95,7 @@ index	start_pair	end_pair	in_heldout	raw_pairs	key_output	reading	is_word	exact_
 82	518	532	0	90 15 06 04 54 72 26 27 02 33 54 29 61 63 50	воздерживаетесь	воздерживаетесь	1	1	0	valid 2pl pres. on sheet (context: imp. воздерживайтесь)
 83	533	534	0	53 64	от	от	1	1	1	
 84	535	546	0	21 63 39 33 56 41 60 59 54 83 14 84	установления	установления	1	1	1	
-85	547	551	0	34 24 48 45 05	каких	каких	1	1	1	
+85	547	551	0	34 24 48 45 05	каких	каких	1	0	0	single-occurrence or hand-set key sign bracketed
 86	552	553	0	76 46	бт	бы	1	0	0	46=т for 36=ы (1-digit slip)
 87	554	555	0	49 00	яо	то	1	0	0	49=я for 39=т (1-digit slip)
 88	556	557	0	31 14	ни	ни	1	1	1	
@@ -105,7 +105,7 @@ index	start_pair	end_pair	in_heldout	raw_pairs	key_output	reading	is_word	exact_
 91	569	571	1	60 42 61	все	все	1	1	1	
 92	572	581	1	12 30 14 23 59 33 31 95 36 80	присланные	присланные	1	1	1	
 93	582	585	1	44 33 66 45	баши	ваши	1	0	0	44=б for в
-94	586	590	1	34 59 52 18 01	ключи	ключи	1	1	1	
+94	586	590	1	34 59 52 18 01	ключи	ключи	1	0	0	single-occurrence or hand-set key sign bracketed
 95	591	596	1	34 30 24 14 56 54	краине	крайне	1	1	0	cipher folds и/й
 96	597	607	1	31 61 31 64 50 80 26 56 40 05 91	нентьежндха	ненадежны	1	0	0	p. 14 L12 swapped groups 00591<->68225 + 50=ь for 40=д, 64 for 65 (left unswapped in output)
 -	608	608	1	68	№	.	0	0	0	68=№ from unswapped 00591 68225 (swapping gives 82=.)
@@ -126,4 +126,4 @@ index	start_pair	end_pair	in_heldout	raw_pairs	key_output	reading	is_word	exact_
 110	677	684	1	12 00 40 30 44 56 36 20	подрбные	подробные	1	0	0	omitted о
 111	685	694	1	14 31 23 29 72 67 10 32 14 26	инструкциж	инструкции	1	0	0	26=ж for 27=и (1-digit slip)
 112	695	702	1	12 72 27 60 61 06 13 07	привезет	привезет	1	1	1	
-113	703	711	1	72 00 06 96 31 17 20 30 11	розенберг	розенберг	1	1	1	Marcel Rosenberg
+113	703	711	1	72 00 06 96 31 17 20 30 11	розенберг	розенберг	1	0	0	Marcel Rosenberg; single-occurrence or hand-set key sign bracketed

@@ -2,7 +2,7 @@
 
 ## Reading
 
-Na [tamtejszy] raport z [dnia] 14/1 1920 w [sprawie] [wyjazdu] rumuńskiego oficera łącznikowego [do] [...] określić [dalecel] i charakter [tegoż], poczem będą [wysłane] instrukcje, obecnie oficerem [łącznikowym] [w] [...] jest [major] [Cont…inescu]. O jego [wy…] [...] [...] wiadomości.
+Na [tamtejszy] raport z [dnia] 14/1 1920 w [sprawie] wyjazdu rumuńskiego oficera łącznikowego [do] [...] określić [dalecel] i charakter [tegoż], poczem będą [wysłane] instrukcje, obecnie oficerem [łącznikowym] [w] [...] jest [major] [Cont…inescu]. O jego [wy…] [...] [...] wiadomości.
 
 ## Source of this reading
 

@@ -1,0 +1,3 @@
+# 29 December 1914, Alfredo Robles Domínguez, Acapulco, to Venustiano Carranza
+
+General Jesús Carranza arrived on the twenty-seventh. I conferred with him, and he gave me, in your name, an appointment as chief of the Division of the South, which will be formed with all the chiefs of Guerrero except General Morales y Molina. I have thought it well to set up a censorship of telegrams. I inform you that the force that was staying here, Morales y Molina's, the only protection of this port, has orders to leave for Chilpancingo, which cuts the garrison down to forty men, twelve of them armed, and without ammunition. We urgently need arms, ammunition and money; of men there are more than enough.

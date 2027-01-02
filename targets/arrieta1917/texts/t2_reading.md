@@ -1,0 +1,5 @@
+# 9 February 1918, no. 60, Gov. Domingo Arrieta, Durango, to Venustiano Carranza
+
+⟦ ⟧ cipher, { } word with a letter supplied or corrected (a hole in the count), [..] not read. Spelling as sent.
+
+En virtud acuerdos verbales que ⟦tuve en⟧ Mexico ⟦con usted y con el C⟧. Subsecretario de Guerra y M ⟦concedioseme⟧ que General ⟦Miguel Aguirre y las⟧ fuerzas que son a sus ordenes ⟦quedaran⟧ este Estado ⟦dependiendo del⟧ Gobierno mi cargo ⟦y pagandoles⟧ sus ⟦haberes erario⟧ federal. Como ya el ejecutivo esta entidad esta ⟦organizando⟧ algunas ⟦fuerzas rurales⟧ propias, no son ya muy necesarios ⟦servicios General Aguirre⟧ por lo que si usted lo tiene a bien podrá ya ⟦revocar autorizacion concedida⟧ al Gobierno mi cargo para tener ⟦bajo⟧ su {dependencia} citado ⟦Aguirre y⟧ sus fuerzas. Por ahora solo son necesarios ⟦servicios⟧ {del} coronel ⟦Teodoro Arreola y del⟧ mayor Francisco Marmolejo ⟦y de las⟧ fuerzas que son a sus inmediatas ordenes por lo que ⟦respecto a⟧ {ellos} ⟦seguire⟧ usando de la autorizacion que se ⟦me tiene concedida⟧ para tenerlos ⟦bajo mi dependencia⟧.

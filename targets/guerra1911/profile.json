@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "target": "guerra1911",
- "title": "Mexican War Ministry to the commander of the 2nd Zone, Chihuahua, with four of its replies, fifteen telegrams, December 1910 to June 1911 (AHSEDENA, exp. XI/481.5/60, 61, 62, 65 and 67): syllabary of 160 numbers (\"clave 2\"), read",
+ "title": "Mexican War Ministry to the commander of the 2nd Zone, Chihuahua, with five of its reports, sixteen telegrams, December 1910 to June 1911 (AHSEDENA, exp. XI/481.5/60, 61, 62, 65 and 67): syllabary of 160 numbers (\"clave 2\"), read",
  "documents": [
   {
    "id": "t1",
@@ -523,6 +523,40 @@
     "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_5_60_3.pdf#page=135",
     "notes": "Copied by tox5tox5 with an AI model."
    }
+  },
+  {
+   "id": "t16",
+   "read": "read",
+   "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.5/60, part 2, PDF p. 22",
+   "date": "14 December 1910, no. 763",
+   "year": 1910,
+   "country": "Mexico",
+   "places": {
+    "from": "Chihuahua",
+    "to": "Mexico City"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "interlinear"
+    ],
+    "source": "The draft in clear stands above the numbers.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 80,
+    "distinct": 48,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcriptions/t16.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_5_60_2.pdf#page=22",
+    "notes": "Copied by tox5tox5 with an AI model."
+   }
   }
  ],
  "system": {
@@ -566,7 +600,7 @@
    "Claude Fable 5.2 and Claude Opus 5.6, run by Bernardo Montalvo"
   ],
   "first_date": "2026-12-23",
-  "last_date": "2026-12-26"
+  "last_date": "2027-01-02"
  },
  "solution": [
   {
@@ -633,6 +667,12 @@
    "kind": "verification",
    "what": "15 = u accepted as a second value (five sheets with a text of the time): una in t11 now counts as sure, 444 of 459 words in t1 to t11.",
    "result": "worked"
+  },
+  {
+   "date": "2027-01-02",
+   "kind": "reading",
+   "what": "1 telegram added from issue #6129 (tox5tox5) with the known key: 24 of 26 cipher words. The key was applied again by program and the words counted again.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -643,10 +683,10 @@
   "contribution": [
    "none"
   ],
-  "fraction_read": 0.966,
+  "fraction_read": 0.964,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "679 of 703 cipher words in fifteen telegrams: every letter from the key as written, or the word given by a clear text of the time of the same message.",
+  "fraction_read_source": "703 of 729 cipher words in sixteen telegrams: every letter from the key as written, or, in t12 to t15, the word given by a clear text of the time of the same message.",
   "verification": [
    "key confirms"
   ],
@@ -689,6 +729,13 @@
     "role": "pointer",
     "date": "2027-01-01",
     "note": "The leads in the sweeps of 23 and 27 December 2026."
+   },
+   {
+    "who": "tox5tox5",
+    "role": "new cipher with solution",
+    "date": "2027-01-02",
+    "note": "One telegram (t16): transcription, readings and translations. With Claude (Anthropic).",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/6129"
    }
   ],
   "gaps": [
@@ -716,6 +763,11 @@
     "item": "podrá, no, sin and six not read (t14)",
     "blocker": "no-key-material",
     "detail": "The numbers as copied do not give the word; most are slips of the sender or doubtful figures."
+   },
+   {
+    "item": "persecucion, perseguirlos (t16)",
+    "blocker": "no-key-material",
+    "detail": "The signs as copied do not give the word; most are slips of the sender or doubtful figures."
    }
   ],
   "texts": [
@@ -1063,6 +1115,30 @@
     "floor_used": false,
     "cipher_markup": "⟦⟧",
     "summary": "General Navarro is besieged and should not go back to Bustillos; a commander of initiative should be sent to him."
+   },
+   {
+    "doc": "t16",
+    "label": "Telegram, 14 December 1910, no. 763, XI/481.5/60, part 2, PDF p. 22",
+    "transcription": "transcriptions/t16.txt",
+    "decryption": "texts/t16_decryption.txt",
+    "reading": "texts/t16_reading.md",
+    "translation": "texts/t16_translation.md",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #6129 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2027-01-02",
+     "note": "24 of 26 cipher words. Connected Spanish that joins the clear words; two slips. The key was applied again by program to the contributor’s signs. The sheet was not compared with the transcription by this reader. No person has checked it."
+    },
+    "language": "es",
+    "state": "read",
+    "read_share": 0.923,
+    "cipher_words": 26,
+    "holes": 2,
+    "floor_used": false,
+    "cipher_markup": "⟦⟧",
+    "summary": "The same report on Pedro Gómez, Baca and Herrera that went to President Díaz in the other key.",
+    "note": "The draft in clear stands above the numbers."
    }
   ],
   "key_file": "key.tsv",

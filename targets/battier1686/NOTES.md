@@ -70,6 +70,10 @@ control is not in the repository. Adopted from them: the 2 Jan 1687 letter has i
   NA 1.01.02 inv. 4048 scan 131; KubaFracek, PR #5976; page found by Brice Dudout). It has its own folder and profile,
   [schonenberg1691](schonenberg1691/NOTES.md), and is not in the counts of this folder. 29 of its 57 word values also stand
   in `key/dict`, and all 29 agree; the other 28 are new and were not checked on the scans of the book.
+- It also enciphers three orders of the States General to Schonenberg of 13 August 1693, 22 December 1700 and 17 May 1703 (NA 1.01.02
+  inv. 4065 scan 206, 4103 scan 228, 4123 scan 118; Andrew Beling, with AI agents). Folder, profile and count (521 of 535 words) are
+  apart, in [schonenberg1693_1703](schonenberg1693_1703/NOTES.md). The clear texts of all three were known beforehand. In `key/dict`
+  the number 8:857 stands as "offe"; the book has *ofte* (scan 45). It was left as it is here.
 - Manuscript images: Nationaal Archief, **CC0**. The site lead is inv. 401, scan 108, right page.
 
 No edition was found; the letters are not in DECODE.

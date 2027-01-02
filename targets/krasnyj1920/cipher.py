@@ -15,7 +15,7 @@ def check(rows, n, literal):
     text,relay=[''.join(v for m,_,_,_,v in rows if m==name) for name in ('edition','Hughes_8_initial')]
     assert len(text)==len(relay)==171 and text.count('?')==7
     assert text[66:69]=='нрч' and text[120:123]=='ьзп'
-    assert len(literal)==26
+    assert len(literal)==30
     pos=0
     tail=[]
     same=[]
@@ -26,6 +26,6 @@ def check(rows, n, literal):
         if relay[pos:pos+len(w)]==w:
             same.append(w)
         pos+=len(w)
-    assert len(tail)==len(same)==11
+    assert len(tail)==len(same)==12
     print('Groups 38–57 on manuscript:',*tail)
     print('Identical on initial relay transcription:',*same)

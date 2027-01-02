@@ -2,7 +2,7 @@
 
 ## Translation
 
-[General] […]wski asks to be [informed] whether a mission from General Wrangel is […] for Poland. If so, then [its] [departure] […], since peace may be concluded in the next few [days] and the [whole] plan will then not be able [to come] [about]. Send the reply without delay into […] hands, through […]ki [major].
+[General] […]wski asks to be [informed] whether a mission from General Wrangel is […] for Poland. If so, then [its] departure […], since peace may be concluded in the next few [days] and the [whole] plan will then not be able [to come] [about]. Send the reply without delay into […] hands, through […]ki [major].
 
 George Lasry's translation of his full text (https://www.ww1ciphers.com/m/1514). It also renders words that stand in square brackets, as unconfirmed, in the Polish.
 
