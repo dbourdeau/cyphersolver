@@ -1,0 +1,32 @@
+{
+ "kind": "map",
+ "explanation": "25-letter French monoalphabetic shift (+8 mod 25, omitting w) across two personal notices headed 18 juin. in La Dépêche tunisienne (Tunis, 4 November 1897 and 12 March 1898). Plaintext alphabet abcdefghijklmnopqrstuvxyz (25 letters, no w) maps to ciphertext ijklmnopqrstuvxyzabcdefgh (decrypting via -8 mod 25). Standard 26-letter Caesar shift fails across the wrap-around boundary because w is omitted.",
+ "key": {
+  "a": "r",
+  "b": "s",
+  "c": "t",
+  "d": "u",
+  "e": "v",
+  "f": "x",
+  "g": "y",
+  "h": "z",
+  "i": "a",
+  "j": "b",
+  "k": "c",
+  "l": "d",
+  "m": "e",
+  "n": "f",
+  "o": "g",
+  "p": "h",
+  "q": "i",
+  "r": "j",
+  "s": "k",
+  "t": "l",
+  "u": "m",
+  "v": "n",
+  "w": "w",
+  "x": "o",
+  "y": "p",
+  "z": "q"
+ }
+}
