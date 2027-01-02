@@ -175,10 +175,10 @@
  },
  "conditions": {
   "prior_solution": {
-   "exists": "no",
-   "found": "not found",
+   "exists": "online",
+   "found": "after reading",
    "used": false,
-   "where": "The ministry made this text in 1873 but no clear text of it is in the file; nothing was found in this repository or in web searches on 26 Dec 2026. DECODE was not searched."
+   "where": "Mark Vladimir Prizmic published three of the four telegrams on Zenodo on 29 Dec 2026: 9309 pp. 5-6 (https://doi.org/10.5281/zenodo.25754596) and 10907 pp. 6-7 and 23-29 (https://doi.org/10.5281/zenodo.25750149). Found on 2 Jan 2027, after the readings of 1 Jan 2027. For 10908 p. 4, the first text of this folder (26 Dec 2026), nothing earlier was found in this repository, on the web or on Zenodo; first_break refers to it and to the key. DECODE was not searched."
   },
   "inputs": [
    "images",
@@ -244,8 +244,14 @@
   {
    "date": "2027-01-01",
    "kind": "reading",
-   "what": "1 more telegram (exp. XI/481.4/9309) matched with the key of this folder and run through it by script: 39 of 77 cipher words straight from the key as it stood, 23 more from the clear texts of the time, 15 holes.",
+   "what": "1 more telegram (exp. XI/481.4/9309) matched with the key of this folder and run through it by script: 39 of 78 cipher words straight from the key as it stood, 23 more from the clear texts of the time, 16 holes.",
    "result": "partial"
+  },
+  {
+   "date": "2027-01-02",
+   "kind": "verification",
+   "what": "Zenodo searched: M. V. Prizmic had published three of the four telegrams on 29 Dec 2026. His reading of 9309 compared with ours place by place: the guess of the name withdrawn, 154 counted as a word of its own.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -277,10 +283,10 @@
    "key recovered",
    "key extended or corrected"
   ],
-  "fraction_read": 0.8261,
+  "fraction_read": 0.8235,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "decode.py --check: 5 of 5 cipher words, since 121 = fuerza is proved. | With the telegrams added on 1 January 2027 (decode_5893.py --check: 199 of 240 cipher words): 204 of 245. | With the telegram of exp. XI/481.4/9309 added on 1 January 2027 (decode_9309.py --check: 62 of 77 cipher words): 266 of 322.",
+  "fraction_read_source": "decode.py --check: 5 of 5 cipher words, since 121 = fuerza is proved. | With the telegrams added on 1 January 2027 (decode_5893.py --check: 199 of 240 cipher words): 204 of 245. | With the telegram of exp. XI/481.4/9309 added on 1 January 2027 (decode_9309.py --check: 62 of 78 cipher words): 266 of 323.",
   "verification": [
    "key confirms",
    "historical consistency"
@@ -320,10 +326,24 @@
     "note": "Clear copies and decipherments of the time in the files, for 10907 pp. 6-7."
    },
    {
+    "who": "prizmic",
+    "role": "prior solution",
+    "date": "2026-12-29",
+    "note": "Published the telegram of 5 September 1872 (9309 pp. 5-6) first; licenciado and su (154) are divided and read after him.",
+    "source": "https://doi.org/10.5281/zenodo.25754596"
+   },
+   {
+    "who": "prizmic",
+    "role": "prior solution",
+    "date": "2026-12-29",
+    "note": "Published the telegrams of 31 December 1872 and 7 January 1873 (10907) first.",
+    "source": "https://doi.org/10.5281/zenodo.25750149"
+   },
+   {
     "who": "ajbeling",
-    "role": "new cipher with solution",
+    "role": "solution",
     "date": "2027-01-01",
-    "note": "1 telegram of exp. XI/481.4/9309: the find, the copies, the match with the key, the reading. With AI agents.",
+    "note": "1 telegram of exp. XI/481.4/9309: a separate reading made after Prizmic's publication and without sight of it, with two copies of the cipher and the count. With AI agents.",
     "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_9309.pdf#page=5"
    },
    {
@@ -424,10 +444,10 @@
     "cipher_markup": "**",
     "translation": "translation_9309.md",
     "summary": "He calls Governor Victoriano Cepeda the chief obstacle to peace in Coahuila and asks leave to remove him.",
-    "cipher_words": 77,
-    "holes": 15,
-    "read_share": 0.805,
-    "note": "39 of 77 cipher words straight from the key, 23 more from the clear text of the time, 15 holes."
+    "cipher_words": 78,
+    "holes": 16,
+    "read_share": 0.795,
+    "note": "39 of 78 cipher words straight from the key, 23 more from the clear text of the time, 16 holes. First published by M. V. Prizmic, 29 Dec 2026."
    }
   ]
  }

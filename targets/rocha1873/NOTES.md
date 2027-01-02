@@ -2,7 +2,7 @@
 
 Status: read in part. Three telegrams: two read, one (7 January 1873) read in part. The first, which gave the folder its name, was read by Andrew Beling, with AI agents, 26 Dec 2026: **5 of 5 cipher words**. Its fifth word, the number 121 = *fuerza*, was inferred then and is proved since 1 January 2027 by another telegram. The key comes from a telegram that the ministry deciphered at the time. No person has checked the images.
 
-1 January 2027: 1 more telegram (exp. XI/481.4/9309; 1 read), in the section "General Rocha against the governor of Coahuila, 5 September 1872". The Ministry's clerks read most of it at the time. With the earlier texts of the folder: 266 of 322 cipher words (82.6%).
+1 January 2027: 1 more telegram (exp. XI/481.4/9309; 1 read), in the section "General Rocha against the governor of Coahuila, 5 September 1872". The Ministry's clerks read most of it at the time. Mark Vladimir Prizmic published a reading of it first, on 29 December 2026. With the earlier texts of the folder: 266 of 323 cipher words (82.4%).
 
 1 January 2027: 2 more telegrams (issue #5893; 1 read, 1 read in part), in the section "Two more telegrams of General Rocha, 31 December 1872 and 7 January 1873". All 3 texts of the folder: 2 read, 1 read in part; 204 of 245 cipher words (83.3%).
 
@@ -66,7 +66,7 @@ The copy received at Veracruz was copied by one AI agent. Benítez's draft on p.
 
 Added on 1 January 2027 from issue #5893 (tox5tox5, with Claude, CC BY 4.0). [Reading](reading_5893.md) · [English](translation_5893.md) · [transcription](transcription_5893.txt) · [word by word](words_5893.tsv) · [check](decode_5893.py) · [new signs](key_5893.tsv)
 
-The first has two clear copies of the time. It gives most of the table, and it confirms 121 = *fuerza*, which was inferred before. The second, to the President, has no clear text. The values that only its own sentence supports (131, 133, 161, 171, 186, 254, 290) are probable: they are not in the key file, and their words are holes. 150 is *lo* here and *los* in the older list; both may be right. 86 = *su* and 87 = *b* stand once each. The sentence on the money in the town (numbers 201 and 252) is not understood, and the English there is only a guess. The alarm is the one of [garcia1873](../garcia1873/NOTES.md), 2 January 1873. We found no earlier reading of the second telegram.
+The first has two clear copies of the time. It gives most of the table, and it confirms 121 = *fuerza*, which was inferred before. The second, to the President, has no clear text. The values that only its own sentence supports (131, 133, 161, 171, 186, 254, 290) are probable: they are not in the key file, and their words are holes. 150 is *lo* here and *los* in the older list; both may be right. 86 = *su* and 87 = *b* stand once each. The sentence on the money in the town (numbers 201 and 252) is not understood, and the English there is only a guess. The alarm is the one of [garcia1873](../garcia1873/NOTES.md), 2 January 1873. **Both were published before this section:** Mark Vladimir Prizmic, *Twenty-two cipher telegrams of the Mexican War Ministry, 1868-1880*, Zenodo, 29 December 2026 (https://doi.org/10.5281/zenodo.25750149; version 3 of the same day, https://doi.org/10.5281/zenodo.25753562). Until 2 January 2027 these notes said that no earlier reading of the second telegram had been found; that was wrong, because Zenodo had not been searched. He also uses the key of olvera1876 and reads places that are open here, among them 98 *en*, 201 *pero*, 252 *sí*, 254 *su* and, as very likely, 53 as 253 *se* with a figure lost; he leaves 355 and 371 open. His values are not taken over here, and the counts below are unchanged.
 
 | page | from, to | place, date | clear text of the time | signs | cipher words | from the key | from the clear text | holes | state |
 |---|---|---|---|---|---|---|---|---|---|
@@ -84,7 +84,7 @@ Checks:
 
 - The key was run over all the signs by script (decode_5893.py --check): the counts are in the table. A word with a wrong, missing or supplied letter is a hole, unless a clear text of the time gives it.
 - The scans were not compared in the review; the transcription is the contributor's.
-- No person has checked the images or the texts. The printed literature and DECODE were not searched for these telegrams.
+- No person has checked the images or the texts. Zenodo was searched on 2 January 2027 (Prizmic, above). The printed literature and DECODE were not searched for these telegrams.
 
 Credit: tox5tox5, with Claude (Anthropic) (issue #5893): the copies, the readings and the translations. Images: AHSEDENA, Memórica México (linked, not copied).
 
@@ -92,21 +92,30 @@ Credit: tox5tox5, with Claude (Anthropic) (issue #5893): the copies, the reading
 
 Added on 1 January 2027 from AHSEDENA exp. XI/481.4/9309. [Reading](reading_9309.md) · [English](translation_9309.md) · [transcription](transcription_9309.txt) · [word by word](words_9309.tsv) · [check](decode_9309.py) · [new values](key_9309.tsv)
 
-**Who read them first:** the clerks of the Ministry of War, in 1872, whose clear texts are in the same file. These are not independent solutions. Key: Andrew Beling, with AI agents (26 December 2026), from a telegram deciphered at the time; tox5tox5 added to it (issue #5893). What is new here is the match of the telegram with the key, two copies of the cipher, the word-by-word count, and the places named below.
+**Who read it first:** the clerks of the Ministry of War, in 1872, whose clear text, with gaps, is in the same file. **Who published it first:** Mark Vladimir Prizmic, *"We are at odds and cannot go on like this"*, Zenodo, 29 December 2026 (https://doi.org/10.5281/zenodo.25754596). Our agents made the reading below on 1 January 2027 without sight of his paper and compared it on 2 January. So this is a second, separate reading, and not an independent solution. Key: Andrew Beling, with AI agents (26 December 2026), from a telegram deciphered at the time; tox5tox5 added to it (issue #5893). What this section adds is two copies of the cipher, the word-by-word count and the check script.
 
 | page | from | place, date | received | clear text of the time | numbers | cipher words | from the key | from the clear text | holes | state |
 |---|---|---|---|---|---|---|---|---|---|---|
-| [9309 pp. 5-6](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_9309.pdf#page=5) | Gen. Sóstenes Rocha | Saltillo, 5 September 1872 | 9 September | pp. 2-3, the Ministry's draft, with gaps and garbled places | 297 | 77 | 39 | 23 | 15 | read |
+| [9309 pp. 5-6](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_9309.pdf#page=5) | Gen. Sóstenes Rocha | Saltillo, 5 September 1872 | 9 September | pp. 2-3, the Ministry's draft, with gaps and garbled places | 297 | 78 | 39 | 23 | 16 | read |
 
-Together: 297 numbers, 77 cipher words, 39 from the key as it stood, 23 more from a clear text of the time, 15 holes (62 of 77, 80.5%).
+Together: 297 numbers, 78 cipher words, 39 from the key as it stood, 23 more from a clear text of the time, 16 holes (62 of 78, 79.5%).
 
-The Ministry's draft is garbled where the numbers have slips (*rvostu todo gejero*, *al nicenci conferencia d óph*, *no go ahora emosegsirasi*). The clerk also gave values to five numbers that have none in our key: 78 *dice* (*acojen á nch dice*), 81 *diga* (*que diga esta jsll* and *digame pone*), 99 *esta*, 98 *ll* and 68 *conferencia*. They make no sense in these sentences, so the words stay open and the values are not in the key file. New against it: *los que se acojen á ...*, *estorbos de todo género*, *no podemos seguir así*, *licenciado* and perhaps *López*. All rest on the sentence and not on a text of the time, so they are counted as holes.
+The Ministry's draft is garbled where the numbers have slips (*rvostu todo gejero*, *al nicenci conferencia d óph*, *no go ahora emosegsirasi*). The clerk also gave values to five numbers that have none in our key: 78 *dice* (*acojen á nch dice*), 81 *diga* (*que diga esta jsll* and *digame pone*), 99 *esta*, 98 *ll* and 68 *conferencia*. They make no sense in these sentences, so the words stay open and the values are not in the key file. Words that go beyond the draft: *los que se acojen á ...*, *estorbos de todo género*, *no podemos seguir así*, *licenciado*. They rest on the sentence and not on a text of the time, so they are counted as holes. Prizmic published them first.
 
-This is the earliest telegram in the key: four months before those of December 1872 and January 1873.
+**The two readings compared (2 January 2027).** They agree nearly throughout, and both leave open `14 25 78`, `81 99 19 8 98`, the second `81` and the name of the murdered man. The differences:
+
+- *licenciado*: he takes `24 10` (*do*) to it. That is better than our first division, which gave these signs to the next word and guessed *López*. The guess is withdrawn: only `12 20 1` (p, h, z) is left of the name.
+- `154` before *irreconciliable*: a word number of its own (the draft has *logrado*). He reads it as 254 *su* with a wrong figure: "es su irreconciliable enemigo". Taken over as a hole with his word; it makes one more cipher word and one more hole.
+- *aprisiona*: he reads *aprisionando*. The signs allow both.
+- `282` after *pugn*: he reads 28 2, *a* and *y*: "en pugna y no podemos". Likely; here it stays inside *pugna*.
+- `35 35`: he takes it for one three-figure place number with a figure lost (353 or 355), because the place names stand in alphabetical order from 350. Both readings give *Coahuila*.
+- He takes 78, 81 and 68 from the ministry's copy as *dice*, *diga* and *conferencia*. We do not.
+
+It is four months earlier than those of December 1872 and January 1873.
 
 Holes (the word that the sentence asks for, and in brackets what the key gives; or the numbers):
 
-- 9309 pp. 5-6: *y* (t), *aprisiona* (aprisind), *a* (d), *los* (lor), *que* (gr), `14 25 78`, `81`, `99 19 8 98`, *licenciado* (nicemci?), *Lopez* (dophz), `81`, *de* (tu), *genero* (gejero), *podemos* (go?cmos), *seguir* (egsir)
+- 9309 pp. 5-6: *y* (t), *aprisiona* (aprisind), *a* (d), *los* (lor), *que* (gr), `14 25 78`, `81`, `99 19 8 98`, *licenciado* (nicemci?do), `12 20 1`, `81`, *de* (tu), *genero* (gejero), *podemos* (go?cmos), *seguir* (egsir), *su* (`154`)
 
 Checks:
 
@@ -114,25 +123,25 @@ Checks:
 - An AI agent copied the cipher from the images; a second one copied it again without seeing the first copy, the key or the reading. Together with exp. 12099 they differed in seven places, each looked at again on the enlarged image.
 - A third agent, which had not made the reading, checked the earlier word list and its count. The count here is stricter than the one it checked: a word that only the sentence supports is now a hole.
 - A further agent, which had made neither the reading nor these files, copied the cipher again, counted from the key files with a script of its own, and compared the words with the clear texts. Its corrections are in the text and the counts above.
-- No person has checked the images or the texts. The printed literature and DECODE were not searched for this telegram.
+- No person has checked the images or the texts. Zenodo was searched on 2 January 2027 (Prizmic, above). The printed literature and DECODE were not searched for this telegram.
 
-Credit: Andrew Beling, with AI agents: the find, the copies, the match with the key, the reading and the translation. The key and the Ministry's clerks: see the top of this section. Images: AHSEDENA, Memórica México (linked, not copied).
+Credit: Mark Vladimir Prizmic: first published reading (29 December 2026). Andrew Beling, with AI agents: a separate reading with its copies, count and translation. The key and the Ministry's clerks: see the top of this section. Images: AHSEDENA, Memórica México (linked, not copied).
 
 ## Remaining gaps
 
 - 10907 pp. 23-29: 38 of 107 cipher words: not sure or not read. Blocker: open-codes; word numbers that only this sentence supports, and words with a slip; no clear text of the time was found.
-- 9309 pp. 5-6: 14 25 78; 81 (twice); 99 19 8 98 - blocker: no-key-material; 78, 81, 98 and 99 have no value in our key, and the draft of the time has *nch dice*, *diga* and *esta jsll*, which make no sense there; another telegram of General Rocha with a clear copy, or his key sheet, would settle them
-- 9309 pp. 5-6: eleven words with slips that only the sentence supports (list above) - blocker: no-key-material; the draft of the time does not give them
+- 9309 pp. 5-6: 14 25 78; 81 (twice); 99 19 8 98 - blocker: no-key-material; 78, 81, 98 and 99 have no value in our key, and the draft of the time has *nch dice*, *diga* and *esta jsll*, which make no sense there. The same code in [olvera1876](../olvera1876/NOTES.md) has 99 *está*, and Prizmic reads 98 as *en* in the telegram of 7 January 1873; "está [19 8] en" still gives no sense, and his reading leaves the place open too; another telegram of General Rocha with a clear copy, or his key sheet, would settle them
+- 9309 pp. 5-6: eleven words with slips that only the sentence supports (list above), and the name in `12 20 1` - blocker: no-key-material; the draft of the time does not give them
 
 ## Escalation
 
 - [x] siblings: all pages of 10908 and 11019 looked at.
 - [x] clear-pages: no clear text of this version in 10908.
 - [x] known-keys: [garcia1873](../garcia1873/NOTES.md), [corona1873](../corona1873/NOTES.md) and [corona1871](../corona1871/NOTES.md) are other tables.
-- [x] print: web searches only.
+- [x] print: web searches, and Zenodo on 2 January 2027: two papers of M. V. Prizmic, named in their sections.
 - [x] key-rebuild: rebuilt from a clear text of the time.
 - [x] retry: 121 bracketed by the alphabetical word list, then confirmed by 10907 pp. 6-11.
 
 ## Credit
 
-Andrew Beling, with AI agents. The key rests on the Ministry of War's clear copy of Rocha's telegram of 28 March 1874 (11019 p. 5).
+Andrew Beling, with AI agents. The key rests on the Ministry of War's clear copy of Rocha's telegram of 28 March 1874 (11019 p. 5). Mark Vladimir Prizmic published the telegrams of 5 September 1872, 31 December 1872 and 7 January 1873 first (Zenodo, 29 December 2026).

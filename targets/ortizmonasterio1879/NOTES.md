@@ -1,7 +1,7 @@
 # ortizmonasterio1879: José Ortiz Monasterio, Mazatlán, to the Minister of War, 12 August 1879
 
 Status: already solved. 76 of 76 cipher words (100.0%): 48 straight from the key, 28 from a clear text of the time; 0 holes.
-Found by tox5tox5 (issue #5688, December 2026). Method: key recovered based on adjacent plaintext.
+Published first by Mark Vladimir Prizmic (Zenodo, 29 December 2026, https://doi.org/10.5281/zenodo.25750149, no. 19 of twenty-two telegrams). Found separately by tox5tox5 (issue #5688, 31 December 2026). Method: key recovered based on adjacent plaintext.
 Catalogue: none.
 
 1 January 2027: 1 more telegram (exp. XI/481.4/12066; 1 read), in the section "Monasterio against the customs administrator, 6 April 1880". The Ministry's clerks read most of it at the time. With the earlier texts of the folder: 99 of 103 cipher words (96.1%).
