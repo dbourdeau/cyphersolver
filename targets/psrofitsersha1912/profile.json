@@ -1,0 +1,344 @@
+{
+ "schema_version": 1,
+ "target": "psrofitsersha1912",
+ "title": "Four addresses in letters of the Socialist Revolutionaries, 1912-1913, in a book cipher on a story by F. D. Kryukov (IISG, ARCH01038, inv. 264)",
+ "documents": [
+  {
+   "id": "iisg264-a",
+   "read": "read in part",
+   "shelfmark": "Amsterdam, International Institute of Social History, Partija Socialistov-Revoljucionerov Archives, ARCH01038, inv. 264, images 96 and 97",
+   "date": "9 December [1912]",
+   "year": 1912,
+   "country": "Russia",
+   "route": "a correspondent whose signature is not legible",
+   "language": "Russian",
+   "cleartext_in_document": "mostly clear",
+   "pages": 2,
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No solution on the sheet.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 24,
+    "distinct": 23,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "IISG images, copied once by Claude for Aliaksei Karatynski",
+    "image_quality": "fair",
+    "notes": "One copy of the numbers only; the clear text was not copied. No person has checked the figures."
+   }
+  },
+  {
+   "id": "iisg264-b",
+   "read": "read",
+   "shelfmark": "Amsterdam, International Institute of Social History, Partija Socialistov-Revoljucionerov Archives, ARCH01038, inv. 264, images 98 and 99",
+   "date": "16 December [1912]",
+   "year": 1912,
+   "country": "Russia",
+   "route": "a correspondent signing \"Ivan\"",
+   "language": "Russian",
+   "cleartext_in_document": "mostly clear",
+   "pages": 2,
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "The word Псковская is in the notes made from the sheet; whether the writer or the recipient put it there is not known.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 9,
+    "distinct": 9,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "IISG images, copied once by Claude for Aliaksei Karatynski",
+    "image_quality": "fair",
+    "notes": "One copy of the numbers only; the clear text was not copied. No person has checked the figures."
+   }
+  },
+  {
+   "id": "iisg264-c",
+   "read": "read",
+   "shelfmark": "Amsterdam, International Institute of Social History, Partija Socialistov-Revoljucionerov Archives, ARCH01038, inv. 264, images 103 and 104",
+   "date": "12 January 1913",
+   "year": 1913,
+   "country": "Russia",
+   "route": "a correspondent in the party -> \"Ivan\"",
+   "language": "Russian",
+   "cleartext_in_document": "mostly clear",
+   "pages": 2,
+   "plaintext": {
+    "location": [
+     "interlinear"
+    ],
+    "source": "The recipient's letters under the numbers.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 30,
+    "distinct": 29,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "IISG images, copied once by Claude for Aliaksei Karatynski",
+    "image_quality": "fair",
+    "notes": "One copy of the numbers only; the clear text was not copied. No person has checked the figures."
+   }
+  },
+  {
+   "id": "iisg264-d",
+   "read": "read",
+   "shelfmark": "Amsterdam, International Institute of Social History, Partija Socialistov-Revoljucionerov Archives, ARCH01038, inv. 264, images 24 and 25",
+   "date": "24 March [1913]",
+   "year": 1913,
+   "country": "Russia",
+   "route": "a correspondent signing \"Tikhon\"",
+   "language": "Russian",
+   "cleartext_in_document": "mostly clear",
+   "pages": 2,
+   "plaintext": {
+    "location": [
+     "interlinear"
+    ],
+    "source": "The recipient's letters over the numbers.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 29,
+    "distinct": 28,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "IISG images, copied once by Claude for Aliaksei Karatynski",
+    "image_quality": "fair",
+    "notes": "One copy of the numbers only; the clear text was not copied. No person has checked the figures."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic"
+  ],
+  "summary": "A book cipher: each letter is a fraction, line over letter, on one page of a story in the magazine Russkoe bogatstvo, 1912, no. 5; the page is the day of the month.",
+  "symbol_kind": "digits",
+  "digit_groups": {
+   "width": "line/letter fractions",
+   "separation": "spaces"
+  },
+  "distinct_symbols": 89,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "not applicable",
+  "word_division": "partial",
+  "notes": "distinct_symbols counts a fraction once per page."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "partial",
+   "where": "The recipients' letters on the sheets of c and d. No solution of a and b and no publication was found (web and this repository, 1-2 January 2027).",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "known plaintext"
+  ],
+  "attack": "known plaintext",
+  "human_role": "Aliaksei Karatynski directed the work and sent it. No person has compared the figures with the scans or checked the reading.",
+  "tools": [
+   "decode.py (this folder)",
+   "control.py (this folder)"
+  ],
+  "models": [
+   "Claude Opus 5.6 (claude-opus-5-6)"
+  ],
+  "first_date": "2027-01-01",
+  "last_date": "2027-01-02"
+ },
+ "solution": [
+  {
+   "date": "2027-01-02",
+   "kind": "crib",
+   "technique": [
+    "plaintext matching",
+    "exhaustive search"
+   ],
+   "what": "The recipient's letters over the numbers of d, set at line and place, slid over the Russian Wikisource with free line breaks: Kryukov's Ofitsersha gives 29 of 29 letters, the next text 26.",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-02",
+   "kind": "key from source",
+   "technique": [
+    "key matching"
+   ],
+   "what": "The printed page in Russkoe bogatstvo 1912 no. 5 with its own line breaks: page 24 gives 29 of 29 letters of d, page 12 30 of 30 letters of c. The page is the day of the month.",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-02",
+   "kind": "prediction",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Pages 9 and 16 for the letters of 9 and 16 December, which have no recipient's letters: a street and a house number in a, seven of nine letters of Псковская in b, the other two at figures already marked as doubtful.",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-02",
+   "kind": "control",
+   "technique": [
+    "exhaustive search",
+    "language-model scoring"
+   ],
+   "what": "control.py: each passage on the 32 pages of the story with shifted first lines and both orders. On other pages at most 6 of 30 (c), 6 of 29 (d) and 3 of 9 letters (b); a scores -1.19 against -1.41 for the best other trial.",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-02",
+   "kind": "sibling key",
+   "technique": [
+    "exhaustive search",
+    "language-model scoring"
+   ],
+   "what": "The other enciphered letters copied from inv. 264, 262 and 179 tried on every page of this issue and of about 260 other magazine volumes; no fit.",
+   "result": "failed"
+  }
+ ],
+ "outcome": {
+  "validation": {
+   "date": "2027-01-02",
+   "verdict": "not applicable",
+   "notes": "Line and letter on a printed page: the key is a text and not a table of signs, so it cannot be shuffled sign by sign. The contributor's controls are in control.py and NOTES.md, Checks."
+  },
+  "class": "read",
+  "key": "recovered",
+  "method": "key recovered based on adjacent plaintext",
+  "method_basis": "The key book was found from the recipients' letters over the numbers of two letters of the same file; it then read two letters without such help.",
+  "key_evidence": "The printed pages give all 59 letters written by the recipients, and the page number is the day of the month in all four letters.",
+  "key_file": "key_pages.txt",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "verification": [
+   "key confirms",
+   "contemporary decipherment",
+   "matched control"
+  ],
+  "provenance": "contributed",
+  "fraction_read": 0.833,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "15 of 18 enciphered words (words.tsv); the other three are parts of one name whose letters are certain and whose division is not.",
+  "credits": [
+   {
+    "who": "astronomer-alkor",
+    "role": "new cipher with solution",
+    "date": "2027-01-02",
+    "note": "The four passages, the key book, transcription, reading and translation, with Claude."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "a: how the letters after the house number divide into title, first name and surname",
+    "blocker": "workable",
+    "detail": "The scan and the clear part of the letter may settle it; the image server did not answer on 2 January 2027."
+   },
+   {
+    "item": "The clear text of the four letters and two doubtful figures of b",
+    "blocker": "workable",
+    "detail": "To be copied when the image server answers."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "iisg264-a",
+    "label": "9 December [1912] (inv. 264, images 96-97)",
+    "transcription": "transcription.txt",
+    "decryption": "decryption_shown.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "ru",
+    "state": "read in part",
+    "cipher_markup": "**",
+    "read_share": 0.4,
+    "cipher_words": 5,
+    "holes": 3,
+    "summary": "An address: Alleinaya Street 20, and a name."
+   },
+   {
+    "doc": "iisg264-b",
+    "label": "16 December [1912] (inv. 264, images 98-99)",
+    "transcription": "transcription.txt",
+    "decryption": "decryption_shown.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "ru",
+    "state": "read",
+    "cipher_markup": "**",
+    "read_share": 1.0,
+    "cipher_words": 1,
+    "holes": 0,
+    "summary": "One word, the street name Pskovskaya."
+   },
+   {
+    "doc": "iisg264-c",
+    "label": "12 January 1913 (inv. 264, images 103-104)",
+    "transcription": "transcription.txt",
+    "decryption": "decryption_shown.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "ru",
+    "state": "read",
+    "cipher_markup": "**",
+    "read_share": 1.0,
+    "cipher_words": 6,
+    "holes": 0,
+    "summary": "An address: a shop on the Great Market, and a name."
+   },
+   {
+    "doc": "iisg264-d",
+    "label": "24 March [1913] (inv. 264, images 24-25)",
+    "transcription": "transcription.txt",
+    "decryption": "decryption_shown.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "ru",
+    "state": "read",
+    "cipher_markup": "**",
+    "read_share": 1.0,
+    "cipher_words": 6,
+    "holes": 0,
+    "summary": "An address: Shirokaya Street 34, and a name."
+   }
+  ]
+ }
+}
