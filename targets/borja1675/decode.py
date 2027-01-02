@@ -7,7 +7,7 @@ KEY = {}
 for r in (H / 'key.tsv').read_text(encoding='utf-8').splitlines()[1:]:
     s, v, kind, _ = r.split('\t')
     KEY[s] = (v, kind)
-DOCS = ['1676-bergeyck', '1675-02-28', '1675-07-03', '1675-08-14', '1678-06-15']
+DOCS = ['1676-bergeyck', '1675-02-28', '1675-07-03', '1675-08-14', '1675-08-28', '1675-09-11', '1678-06-15']
 
 
 def value(sign):
