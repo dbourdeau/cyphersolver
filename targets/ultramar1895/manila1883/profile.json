@@ -1,0 +1,355 @@
+{
+ "schema_version": 1,
+ "target": "ultramar1895/manila1883",
+ "title": "Three telegrams between Madrid and Manila, 1883, in the code book of ultramar1895",
+ "documents": [
+  {
+   "id": "1883-02-12",
+   "read": "read in part",
+   "shelfmark": "National Archives of the Philippines, FamilySearch film 007921436, item 1, image 25 (repeat of one passage: image 24)",
+   "date": "12 February 1883",
+   "year": 1883,
+   "country": "Spain",
+   "route": "Madrid -> Manila",
+   "places": {
+    "from": "Madrid",
+    "to": "Manila"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "None found. The answer of 16 February (images 27-30) has a clear draft and repeats several of the words."
+   },
+   "length": {
+    "tokens": 35,
+    "distinct": 29,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "FamilySearch viewer (free account); not reproduced",
+    "image_quality": "fair",
+    "notes": "Two AI copies, the second without the key or the reading; doubtful figures in readers.tsv. No person has checked them."
+   }
+  },
+  {
+   "id": "1883-02-01",
+   "read": "read in part",
+   "shelfmark": "National Archives of the Philippines, FamilySearch film 007921436, item 1, images 82, 83 and 84",
+   "date": "1 February 1883",
+   "year": 1883,
+   "country": "Spain",
+   "route": "Manila -> Madrid",
+   "places": {
+    "from": "Manila",
+    "to": "Madrid"
+   },
+   "language": "Spanish",
+   "pages": 3,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "None of this telegram. A report in clear in the same file (Aparri, 31 January 1883, image 84) explains it."
+   },
+   "length": {
+    "tokens": 91,
+    "distinct": 75,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "FamilySearch viewer (free account); not reproduced",
+    "image_quality": "good",
+    "notes": "Two AI copies, the second without the key or the reading; doubtful figures in readers.tsv. No person has checked them."
+   }
+  },
+  {
+   "id": "1883-07-14",
+   "read": "read in part",
+   "shelfmark": "National Archives of the Philippines, FamilySearch film 007921436, item 1, images 111 and 112",
+   "date": "14 July 1883",
+   "year": 1883,
+   "country": "Spain",
+   "route": "Madrid -> Manila",
+   "places": {
+    "from": "Madrid",
+    "to": "Manila"
+   },
+   "language": "Spanish",
+   "pages": 2,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "interlinear"
+    ],
+    "source": "Words written over the groups of 18 words at the time. None for the other 29. The decrees that it sums up are in the Gaceta de Madrid, 13 July 1883, p. 69.",
+    "partial": true
+   },
+   "length": {
+    "tokens": 75,
+    "distinct": 62,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "FamilySearch viewer (free account); not reproduced",
+    "image_quality": "fair",
+    "notes": "Two AI copies, the second without the key or the reading; doubtful figures in readers.tsv. No person has checked them."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "code"
+  ],
+  "summary": "The book of ultramar1895 with the numbers of 1883: four-digit groups in alphabetical order, starting near 8200 and running past 9999 to about 5900. Groups stand for words, syllables, endings, points and numerals, between words in clear.",
+  "symbol_kind": "digits",
+  "digit_groups": {
+   "width": "4",
+   "separation": "mixed"
+  },
+  "distinct_symbols": 149,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": true,
+   "kinds": [
+    "syllables",
+    "word parts",
+    "common words",
+    "names"
+   ]
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "word_division": "partial"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "partial",
+   "where": "18 words of the telegram of 14 July 1883 are written over its groups (images 111-112). For its other words and for the two telegrams of February no decipherment was found: not in the file, not in this repository, its issues and pull requests, not in Galende Díaz 2000, not on the web (searched to 2 January 2027).",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "known plaintext",
+   "sibling key",
+   "published key"
+  ],
+  "attack": "known plaintext",
+  "human_role": "Andrew Beling set the task and the evidence rules. AI agents found the telegrams, copied the numbers (the second copy blind), built the key from the telegrams with clear texts, read the three telegrams and ran the checks. No person has compared the numbers with the scans.",
+  "tools": [
+   "decode.py (this folder)",
+   "control.py (this folder)",
+   "docs/_replay.py"
+  ],
+  "models": [
+   "AI agents (search, two transcriptions, reading and checks)"
+  ],
+  "first_date": "2026-12-26",
+  "last_date": "2027-01-02"
+ },
+ "solution": [
+  {
+   "date": "2026-12-26",
+   "kind": "transcription",
+   "what": "The telegrams of January to August 1883 copied from the viewer.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "key from source",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Telegrams of January, February and August 1883 set against their clear texts of the time.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "sibling key",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Same book as ultramar1895 with other numbers: 1895 = 1883 + 480 from 8200 to 9519, otherwise + 2400.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "reading",
+   "technique": [
+    "contextual inference"
+   ],
+   "what": "No. 237: 18 of 26 words fixed, three more in the stem only, five inferred.",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-02",
+   "kind": "reading",
+   "technique": [
+    "contextual inference",
+    "key-structure hypothesis"
+   ],
+   "what": "1 February and the first half of the July telegram read by alphabetical place and sentence, with hacienda from Galende. Written down before the event and the decree were looked up; one line on the Aparri report in our own notes had been seen before.",
+   "result": "partial"
+  },
+  {
+   "date": "2027-01-02",
+   "kind": "verification",
+   "what": "Second copy of the numbers and the clear texts by a reader without key or reading. One slip of the first copy corrected (2850, not 2890); 1079 for 4079 in the July telegram.",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-02",
+   "kind": "prediction",
+   "what": "36 inferred values listed for a test on other telegrams: 0 confirmed, 0 contradicted, 32 stand nowhere else, 4 agree with clear texts that we already had (stamped_values.tsv).",
+   "result": "partial"
+  },
+  {
+   "date": "2027-01-02",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "191 of 199 fixed values stand in one alphabetical run. 38 of 40 values inferred from the sentence stand in their place; the same words dealt at random 2,000 times: mean 1.3, most 6 (control.py). The words were chosen with the alphabet in view, so this shows that they fit, not that they were predicted.",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-02",
+   "kind": "literature search",
+   "what": "Decrees of 12 July 1883 in the Gaceta de Madrid of 13 July, p. 69: they suggest six more words of the July telegram, not counted. A local history of Isabela (web page) gave the surname (as Rocabruno) before the Aparri report was read; the report explains the telegram of 1 February.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "partial",
+  "method": "key recovered based on adjacent plaintext",
+  "method_basis": "The values come from other telegrams of 1883 in the same file whose clear texts of the time survive, from ultramar1895 and from one entry printed by Galende Díaz. The rest is inferred from the alphabetical order and the sentence, and is not counted.",
+  "key_evidence": "191 of 199 fixed values stand in one alphabetical run. The inferred words fit between them (38 of 40), but they were chosen with the alphabet in view, so that is not a test of them.",
+  "key_file": [
+   "key.tsv"
+  ],
+  "contribution": [
+   "transcription",
+   "key extended or corrected"
+  ],
+  "fraction_read": 0.5515,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "decode.py: 75 of 136 cipher words (18 of 26, 31 of 63, 26 of 47); 69 of 136 from the image alone. 18 of the 75 were deciphered over the groups in 1883. 14 more words have a fixed stem and an ending from the sentence; they are not counted.",
+  "verification": [
+   "key confirms",
+   "historical consistency"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "dudout",
+    "role": "key or decipherment used",
+    "date": "2026-12-26",
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/4226",
+    "note": "ultramar1895: the first 32 groups of this book, and its alphabetical order."
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "date": "1883",
+    "note": "Clear drafts and decipherments of the time in the same file, and the words written over the July telegram.",
+    "published": false
+   },
+   {
+    "who": "ajbeling",
+    "role": "new cipher with solution",
+    "date": "2027-01-02",
+    "note": "Andrew Beling, with AI agents: found the three telegrams, built the key of 1883, reading, translation and checks."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "8911 and 8476 (1 February)",
+    "blocker": "no-key-material",
+    "detail": "They stand in no telegram with a clear text that we found. The code book, or the copy deciphered at Madrid, would settle them."
+   },
+   {
+    "item": "1271 (14 July)",
+    "blocker": "no-key-material",
+    "detail": "Galende has enero for this number, but the sentence is not clear with it."
+   },
+   {
+    "item": "42 inferred words, 14 endings, puedo, and the surname Rocabruna",
+    "blocker": "no-key-material",
+    "detail": "The surname comes from a local history of Isabela (web page) and then from the Aparri report, not from the code. The rest needs the code book or another telegram with a clear text and the same number. Galende cites the book in the Archivo General Militar, Madrid, Ultramar 5321.10 and others; no images of it were found online."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "1883-02-12",
+    "label": "No. 237, 12 February 1883",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "es",
+    "state": "read in part",
+    "read_share": 0.6923,
+    "cipher_words": 26,
+    "holes": 8,
+    "floor_used": false,
+    "cipher_markup": "⟦⟧",
+    "summary": "Fixed: V.E. is authorised to hand over the command, and the Marqués de Campo has a just claim that concerns V.E. and the official steamers. Inferred: the government authorises, and the claim is about his passage."
+   },
+   {
+    "doc": "1883-02-01",
+    "label": "1 February 1883",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "es",
+    "state": "read in part",
+    "read_share": 0.4921,
+    "cipher_words": 63,
+    "holes": 32,
+    "floor_used": false,
+    "cipher_markup": "⟦⟧",
+    "summary": "Fixed: an officer is sent out urgently after a report about an estate, in which one Enrique and two Spaniards occur; a request concerns the command that he has. Inferred: he is to keep it; igorrotes attacked the Tabacalera estate Santa Isabela and killed them. A report in clear from Aparri tells of such an attack."
+   },
+   {
+    "doc": "1883-07-14",
+    "label": "No. 298, 14 July 1883",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "es",
+    "state": "read in part",
+    "read_share": 0.5532,
+    "cipher_words": 47,
+    "holes": 21,
+    "floor_used": false,
+    "cipher_markup": "⟦⟧",
+    "summary": "Fixed: who is exempt, and a provincial tax of a peso and a half. Inferred: personal service cut to fifteen days, as the printed decrees of 12 July 1883 say."
+   }
+  ]
+ }
+}
