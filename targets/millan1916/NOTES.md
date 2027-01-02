@@ -1,24 +1,26 @@
 # Agustín Millán and Obregón’s headquarters: three telegrams in the ZFLH table, May 1916
 
-**Read in part.** 3 telegrams of the Millán line, all in one four-row table, ZFLH. 60 of 85 cipher words are read (70.6%); the 25 holes are listed with their blockers under Remaining gaps.
+**Read.** 3 telegrams of the Millán line, all in one four-row table, ZFLH. 67 of 85 cipher words are read (78.8%); the 18 remaining holes are listed with their blockers under Remaining gaps.
 
-30 December 2026: telegram 5763 set to read by the short-text floor of README Conventions (at most two holes in a text of under 40 cipher words). 7 of 8 words. 5758 and 5762 stay read in part.
+30 December 2026: telegram 5763 set to read by the short-text floor of README Conventions (at most two holes in a text of under 40 cipher words). 7 of 8 words.
+
+1 January 2027: six handwritten digit misreads on 5758 fols. 19–22 corrected from native-resolution scans, raising 5758 from 36 of 56 (64.3%) to 43 of 56 (76.8%; 42 of 56 = 75.0% even without `Sta.`) and the folder from 60 of 85 (70.6%) to 67 of 85 (78.8%). Four of the six corrected figures (`r6.16=15`, `r7.5=29`, `r8.2=41`, `r9.6=34`) agree with George Lasry's December 2026 revision in [ww1ciphers_lasry.md](ww1ciphers_lasry.md) and are credited to Lasry; the other two (`r4.6=00` in *Carpio*, `r10.12=69` in *hombres*) are new scan corrections. All three telegrams pass the 75% threshold.
 
 | Telegram | Date | From → to | Cipher words | Holes | Read | English |
 |---|---|---|---:|---:|---:|---|
-| [5758](telegrams/5758/reading.md) | 1916-05-08 | Agustín Millán → Álvaro Obregón | 56 | 20 | 64.3% | [English](telegrams/5758/translation.md) |
+| [5758](telegrams/5758/reading.md) | 1916-05-08 | Agustín Millán → Álvaro Obregón | 56 | 13 | 76.8% | [English](telegrams/5758/translation.md) |
 | [5762](telegrams/5762/reading.md) | 1916-05-08 | Álvaro Obregón → Agustín Millán | 21 | 4 | 81.0% | [English](telegrams/5762/translation.md) |
 | [5763](telegrams/5763/reading.md) | 1916-05-08 | Francisco R. Serrano → Jesús M. Garza | 8 | 1 | 87.5% | [English](telegrams/5763/translation.md) |
 
 ## What the telegrams say
 
-- **5758** (1916-05-08, Agustín Millán → Álvaro Obregón). Millán disputes assertions by General Pablo [González] about the garrisons. He cites his own six-day inspection, names another officer [surname uncertain], and gives detachments including Topilejo with 150 men and Milpa Alta with [150]. A further list includes San Gregorio, San Mateo Xalpa and [Xochimilco]; several labels and numbers have damaged letters. He says he recently reinforced a detachment with a hundred men [of Supremos Poderes]. He reports a demand for further men at Topilejo and says he lacks them. The held-out sheets continue the same handwritten dispatch.
+- **5758** (1916-05-08, Agustín Millán → Álvaro Obregón). Millán disputes assertions by General Pablo [González] about the garrisons. He cites his own six-day inspection, names General Fermín Carpio as responsible for the zone, and gives detachments including Topilejo with 150 men and Milpa Alta with 150. A further list includes [San] Gregorio, [San] Mateo Xalpa, Xochimilco, and Santa Cruz; several labels and numbers have damaged letters. He says he recently reinforced a detachment with a hundred men [of Supremos Poderes]. He reports a demand for further men at Topilejo and says he lacks them. The held-out sheets continue the same handwritten dispatch.
 - **5762** (1916-05-08, Álvaro Obregón → Agustín Millán). Obregón recalls orders for a garrison at Topilejo and other places in the Federal District. He says González reports the positions are still ungarrisoned and wants them occupied urgently. The cipher gives the danger of an enemy attack, apparently on the columns' rear. The left margin damages the final part. The closing clear instruction explicitly names the Serrano–Sáenz key and directs Millán to Colonel Garza at Hotel Isabel.
 - **5763** (1916-05-08, Francisco R. Serrano → Jesús M. Garza). Serrano tells Garza they are leaving at night. He adds that things look bad, using the idiom color de hormiga. The two letters between the clear Es and noche are defective, so the exact time expression is uncertain. The heading names the Serrano–Sáenz key.
 
 ## The key
 
-The four rows begin at signs 01, 27, 53 and 79 and count forward through A–Z, with wraparound, from the letters Z F L H. Fitted to 5758 ff.17–20 and held out on ff.21–23 (155 signs, 0 of 199 shuffles; margin 48.5 nats). The two separate telegrams 5762 and 5763 each returned ZFLH in training-only exhaustive fits (22 and 1 nats ahead of the next row starts) and each reserve scored 0 of 199 shuffles. 00 is the 100th sign.
+The four rows begin at signs 01, 27, 53 and 79 and count forward through A–Z, with wraparound, from the letters Z F L H. Fitted to 5758 ff.17–20 and held out on ff.21–23 (155 signs, where none of 199 shuffled texts scored as high). Exhaustive training-only fits on the separate telegrams 5762 and 5763 also selected ZFLH first, and none of 199 shuffles matched the key on either reserve. 00 is the 100th sign.
 
 Method: key recovered from ciphertext-only. The [key](key.tsv) lists all 100 signs; [controls](CONTROLS.md) gives the held-out and planted tests.
 
@@ -38,7 +40,7 @@ The originals are in the Fondo Álvaro Obregón of the Fideicomiso Archivos Plut
 
 ## Remaining gaps
 
-- 5758: co, gonzalef (González), f (F…), +erminharpio (…ermín Carpio?), ciexto (ciento), sn (San), sn (San), cimcuent (cincuent…), +a (…a), xocrimilco (Xochimilco), sja (Sta.?), nativhtas (Nativitas), veinjicinco (veinticinco), xochipilc (Xochimilc…), +o (…o), homzres (hombres), dc (de), pnderes (Poderes), gonialez (González), cualks (cuales) - blocker: needs-physical-access; slip with no parallel: every sign is legible and the table gives a wrong letter; only another copy of the telegram (the other office’s copy, not among these scans) could show whose slip it is
+- 5758: co, gonzalef (González), sn (San), sn (San), cimcuent (cincuent…), +a (…a), nativhtas (Nativitas), veinjicinco (veinticinco), dc (de), pnderes (Poderes), gonialez (González), cualks (cuales) - blocker: needs-physical-access; slip with no parallel: every sign is legible and the table gives a wrong letter; only another copy of the telegram (the other office’s copy, not among these scans) could show whose slip it is
 - 5758: p - blocker: illegible; letters lost where the paper is torn, punched or cut on the only copy
 - 5758: cienteutle - blocker: no-key-material; the letters are the table’s output but the name is not identified
 - 5762: pi?e (pide), ?e (de), ?etaguardia (retaguardia) - blocker: illegible; a damaged, faint, overtyped or doubtful sign on the only scan; listed under Transcription doubts where the digit itself is in doubt
@@ -56,6 +58,12 @@ The originals are in the Fondo Álvaro Obregón of the Fideicomiso Archivos Plut
 
 ## Transcription doubts
 
+- r4.6 (5758, f.19, line 1) — read: 00 (c, Fermín Carpio) in place of 09; checked: image, decode; two closed ovals with no descending tail, matching 00 on line 6 of the same page. Obregón's 9 May summary (UNM 506 p. 47) names General Fermín Carpio in clear. `frozen/transcriptions/5758.txt` keeps the original signs.
+- r6.16 (5758, f.20, line 2) (agrees with George Lasry, [ww1ciphers_lasry.md](ww1ciphers_lasry.md)) — read: 15 (n, ciento) in place of 45; checked: image, decode; single diagonal stroke of 1 (matching 15 on line 3), no crossbar of 4 (contrast 41 at start of line 2).
+- r7.5 (5758, f.21, line 1) (agrees with George Lasry, [ww1ciphers_lasry.md](ww1ciphers_lasry.md)) — read: 29 (h, Xochimilco) in place of 39; checked: image, decode; curved top loop and flat horizontal base of 2 (matching 25 on the same line), not 3.
+- r8.2 (5758, f.21, line 2) (agrees with George Lasry, [ww1ciphers_lasry.md](ww1ciphers_lasry.md)) — read: 41 (t, Sta.) in place of 11; checked: image, decode; sharp angular 4 with horizontal bar and vertical stem (matching 45 on line 8 and 48 on line 4). Abbreviation kept literal (`Sta.`, like `Sr.` and `Gral.`).
+- r9.6 (5758, f.21, line 8) (agrees with George Lasry, [ww1ciphers_lasry.md](ww1ciphers_lasry.md)) — read: 34 (m, Xochimilco) in place of 37; checked: image, decode; angular L-corner and vertical stem of 4 (matching 45 at start of the same line; contrast barred 7 in adjacent 76 and 70).
+- r10.12 (5758, f.22, line 2) — read: 69 (b, hombres) in place of 67; checked: image, decode; closed oval loop at top of 9 (matching 09 at start of the same line).
 - ?? (5762, run 2, sign 4) — read: ?; checked: image, decode; the sign remains unresolved.
 - ?1 (5762, run 3, sign 20) — read: ?; checked: image, decode; the sign remains unresolved.
 - ?? (5762, run 4, sign 16) — read: ?; checked: image, decode; the sign remains unresolved.
@@ -77,7 +85,7 @@ The control scripts need NumPy and the three Project Gutenberg files listed in [
 
 ## Credit and AI disclosure
 
-Readings, translations and transcriptions by Craig Vander Galien, made with AI tools under his direction: OpenAI Codex (sign transcription, key fitting, readings and translations), Anthropic Claude (checks against the images, the regrouping by key, the hole counts). Responsibility for the readings rests with Craig Vander Galien.
+Four figure readings on 5758 fols. 20–21 (`r6.16=15`, `r7.5=29`, `r8.2=41`, `r9.6=34`) agree with George Lasry's December 2026 revision recorded in [ww1ciphers_lasry.md](ww1ciphers_lasry.md) and are credited to Lasry. Readings, translations and transcriptions by Craig Vander Galien, made with AI tools under his direction: OpenAI Codex (sign transcription, key fitting, readings and translations), Anthropic Claude (checks against the images, the regrouping by key, the hole counts). Responsibility for the readings rests with Craig Vander Galien.
 
 ## Write-up notes (11 Dec 2026)
 
@@ -90,4 +98,4 @@ Readings, translations and transcriptions by Craig Vander Galien, made with AI t
 
 His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2026-12-31/measure.py`.
 
-- [Agustín Millán, Mexico City, to Álvaro Obregón, Ciudad Juárez, 8 May 1916](https://www.ww1ciphers.com/m/4525) (his count: 68 of 68 (deciphered)). 82% of his words stand without brackets; our key on our transcription gives 71% letter for letter. The folder has a stricter count of its own (a word on a rare, probable or corrected cell is a hole), which its replay holds the profile to. State kept (read in part).
+- [Agustín Millán, Mexico City, to Álvaro Obregón, Ciudad Juárez, 8 May 1916](https://www.ww1ciphers.com/m/4525) (his count: 68 of 68 (deciphered)). 82% of his words stand without brackets; our key on our transcription gives 71% letter for letter. The folder has a stricter count of its own (a word on a rare, probable or corrected cell is a hole), which its replay holds the profile to. State kept (read in part) on 31 December 2026.
