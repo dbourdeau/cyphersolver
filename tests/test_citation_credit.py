@@ -26,7 +26,7 @@ class CitationCredit(unittest.TestCase):
 
     def test_grouped_transcription_credit(self):
         page, markup = self.render("wilkinson1789")
-        names = ["Christopher Chu", "Raphael Valenti", "Kevin Knight", "Daniel Bourdeau"]
+        names = ["Christopher Chu", "Raphael Valenti", "Kevin Knight", "Adrian Rollett", "Daniel Bourdeau"]
         self.assertEqual(site.cite_authors(page), names)
         self.assertIn("author = {" + " and ".join(names) + "}", markup)
 
