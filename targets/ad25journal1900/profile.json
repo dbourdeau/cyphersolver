@@ -1,0 +1,181 @@
+{
+  "schema_version": 1,
+  "target": "ad25journal1900",
+  "title": "A. D. 25. (J. Lecomte) in Le Journal, 12 September 1900",
+  "documents": [
+    {
+      "id": "1900-09-12",
+      "read": "read",
+      "shelfmark": "BnF JOD-220, Le Journal (Paris), Wednesday 12 September 1900, p. 6, Petite Correspondance, headed A. D. 25. (bpt6k76232624)",
+      "date": "12 September 1900",
+      "year": 1900,
+      "country": "France",
+      "language": "French",
+      "pages": 1,
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "none"
+        ]
+      },
+      "length": {
+        "tokens": 126,
+        "distinct": 20,
+        "unit": "letters",
+        "measured": true,
+        "file": "transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://gallica.bnf.fr/ark:/12148/bpt6k76232624/f6.item",
+        "image_quality": "good",
+        "notes": "Verified letter-by-letter against the native BnF Gallica IIIF scan (bpt6k76232624/f6)."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "monoalphabetic"
+    ],
+    "summary": "20-letter observed 1-to-1 monoalphabetic substitution based on the 26-letter Caesar shift P = (C + 6) mod 26 with systematic e -> i (c/e cursive swap; c -> k unused).",
+    "symbol_kind": "letters",
+    "distinct_symbols": 20,
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "alphabetical",
+    "word_division": "kept"
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "no",
+      "found": "not found",
+      "used": false,
+      "where": "Absent from targets/, catalogue.json, and research/audit_2026-12-13_french_shifts/review.tsv. Maximum key overlap across all existing targets/*/key.json entries is 4 letters (banjournal1901)."
+    },
+    "attack": "ciphertext-only",
+    "inputs": [
+      "images",
+      "transcription",
+      "cleartext context"
+    ],
+    "human_role": "João Costa directed the archival discovery, native scan verification, ciphertext-only key recovery, statistical controls, and packaging with Antigravity.",
+    "models": [
+      "Antigravity"
+    ],
+    "first_date": "2027-01-02",
+    "last_date": "2027-01-02"
+  },
+  "solution": [
+    {
+      "date": "2027-01-02",
+      "kind": "solver",
+      "what": "Recovered the monoalphabetic substitution (26-letter shift P = (C + 6) mod 26 with systematic e -> i) from ciphertext-only via simulated annealing over frozen fr-modern.o4.ns, and verified the transcription visually against the native BnF Gallica IIIF scan.",
+      "result": "worked",
+      "technique": [
+        "simulated annealing",
+        "language-model scoring"
+      ]
+    },
+    {
+      "date": "2027-01-02",
+      "kind": "verification",
+      "what": "Deterministic replay (check.py, replay.py: 25/32 exact cipher words, 78.1%; 117/126 exact units, 92.9%; 0 unmarked diffs) and statistical controls (control.py: Ctrl 1 z=+6.70 on fr-modern.o4.ns and z=+8.98 on fr-modern.o5.sp, 0/2000 beats; Ctrl 2 z=+12.06, 0/25 beats on fr-modern.o5.sp).",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "class": "read",
+    "key": "recovered",
+    "method": "key recovered from ciphertext-only",
+    "method_basis": "Single 1-to-1 monoalphabetic substitution (shift P = (C + 6) mod 26 with systematic e -> i) recovered from ciphertext-only reads 25 of 32 cipher words exact (78.1%) and 117 of 126 cipher letters exact (92.9%), with 7 marked typesetter/sender slips.",
+    "key_file": [
+      "key.json"
+    ],
+    "contribution": [
+      "key recovered",
+      "transcription"
+    ],
+    "fraction_read": 0.781,
+    "fraction_read_unit": "words",
+    "fraction_read_method": "measured",
+    "fraction_read_source": "25 of 32 cipher words exact (78.1%); 117 of 126 cipher letters exact (92.9%); 7 marked slips, 0 unmarked diffs.",
+    "verification": [
+      "statistical test",
+      "matched control",
+      "key confirms"
+    ],
+    "validation": {
+      "date": "2027-01-02",
+      "model": "fr-modern.o4.ns / fr-modern.o5.sp",
+      "file": "transcription.txt",
+      "tokens": 126,
+      "types": 20,
+      "tokens_per_type": 6.3,
+      "score": -3.0036,
+      "nulls": {
+        "random_key_o4_ns": {
+          "n": 2000,
+          "mean": -8.0976,
+          "sd": 0.7607,
+          "z": 6.7,
+          "p": 0.0
+        },
+        "random_key_o5_sp": {
+          "n": 2000,
+          "mean": -9.0222,
+          "sd": 0.6735,
+          "z": 8.98,
+          "p": 0.0
+        },
+        "matched_gibberish_sa_o5_sp": {
+          "n": 25,
+          "mean": -5.0692,
+          "sd": 0.1737,
+          "max": -4.7145,
+          "z": 12.06,
+          "p": 0.0
+        }
+      },
+      "verdict": "pass",
+      "notes": "20-letter monoalphabetic substitution (26-letter Caesar shift P = (C + 6) mod 26 with systematic e -> i) over 126 ciphertext letters (25/32 exact cipher words, 78.1%; 117/126 exact letters, 92.9%); real score o4.ns=-3.0036, o5.sp=-2.9741. Ctrl 1 (2000 random keys): o4.ns z=+6.70 (0/2000), o5.sp z=+8.98 (0/2000). Ctrl 2 (25 matched synthetic gibberish ciphertexts via SA on o5.sp): z=+12.06 (0/25)."
+    },
+    "first_break": true,
+    "credits": [
+      {
+        "who": "joaocpst-code",
+        "role": "new cipher with solution",
+        "date": "2027-01-02",
+        "note": "Archival discovery, native BnF scan verification, ciphertext-only key recovery, reading, translation, and statistical controls, with Antigravity; CC BY 4.0 (data/docs) / MIT (scripts)."
+      }
+    ],
+    "provenance": "contributed",
+    "gaps": [],
+    "texts": [
+      {
+        "doc": "1900-09-12",
+        "label": "12 September 1900",
+        "transcription": "transcription.txt",
+        "decryption": "decryption.txt",
+        "reading": "reading.md",
+        "translation": "translation.md",
+        "state": "read",
+        "language": "fr",
+        "cipher_words": 32,
+        "holes": 0,
+        "read_share": 0.781,
+        "clear_markup": "{}",
+        "summary": "Reports that F. handed over business interests to another agent, claims 275, notes no news from A. and that the house is not rented, and asks to write to J. Lecomte, poste restante, Bureau 00 30."
+      }
+    ]
+  }
+}
