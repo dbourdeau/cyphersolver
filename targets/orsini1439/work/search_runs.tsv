@@ -1,0 +1,14 @@
+# search.cpp, settings in NOTES.md. Higher (less negative) is better. Shuffles: the same signs in random order, same search.
+input	language model	starts	best score	result
+the signs (search_input.txt)	with Orsini's clear letters	128	-307.35	the reading
+the signs (search_input.txt)	without them	128	-310.29	the reading
+the signs, best result that is not the reading	with	128	-323.19	no sense
+the signs, best result that is not the reading	without	128	-317.61	no sense
+shuffled signs 1	with	96	-330.37	no sense
+shuffled signs 2	with	96	-324.30	no sense
+shuffled signs 3	with	96	-327.65	no sense
+shuffled signs 4	with	96	-328.63	no sense
+shuffled signs 5	with	32	-325.47	no sense
+shuffled signs 6	with	32	-329.31	no sense
+shuffled signs 7	with	32	-325.04	no sense
+shuffled signs 8	with	32	-327.80	no sense

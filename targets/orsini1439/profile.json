@@ -1,0 +1,266 @@
+{
+ "schema_version": 1,
+ "target": "orsini1439",
+ "title": "Pietro Giampaolo Orsini to Cosimo de' Medici, Meldola, 8 July 1439: cipher postscript (catalogue 2948)",
+ "documents": [
+  {
+   "id": "1439-07-08",
+   "shelfmark": "Archivio di Stato di Firenze, Mediceo avanti il Principato, filza XI, doc. 298",
+   "date": "1439-07-08",
+   "year": 1439,
+   "country": "Italian states",
+   "route": "Meldola to Florence",
+   "language": "Italian",
+   "pages": 1,
+   "read": "read",
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No gloss or clear copy; only the words around the cipher are in clear."
+   },
+   "length": {
+    "tokens": 107,
+    "distinct": 39,
+    "unit": "symbols",
+    "measured": true,
+    "file": "validation.tsv"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "ASF image, 1272 x 850, saved by hand from the public viewer",
+    "image_quality": "fair",
+    "notes": "Two AI copies, the second blind: 105 of 107 places agree. A second reader then checked every sign and corrected one."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic"
+  ],
+  "summary": "Invented signs, two or three for several letters, single signs for con, per and ss, and signs without value, mostly where cipher meets clear writing.",
+  "symbol_kind": "symbols",
+  "distinct_symbols": 39,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": "unknown"
+  },
+  "nulls": {
+   "present": true
+  },
+  "key_order": "random",
+  "word_division": "none",
+  "sibling_key": "none found"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "found": "not found",
+   "used": false,
+   "where": "This repository, our Zenodo lists, DataCite and three web searches; see NOTES.md."
+  },
+  "inputs": [
+   "images",
+   "cleartext context"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Andrew Beling set the task and the evidence rules and saved the images. AI agents copied the signs (the second copy blind), recovered the key and ran the checks. No person has compared the signs with the scan.",
+  "tools": [
+   "search.cpp (this folder)",
+   "decode.py (this folder)",
+   "docs/_replay.py",
+   "docs/_validate.py"
+  ],
+  "models": [
+   "AI agents (two transcriptions, key recovery, reading, second reading)"
+  ],
+  "first_date": "2027-01-02",
+  "last_date": "2027-01-02"
+ },
+ "solution": [
+  {
+   "date": "2027-01-02",
+   "kind": "transcription",
+   "what": "Two copies of the 107 signs, the second by a reader without key or language: 105 places agree.",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-02",
+   "kind": "sibling key",
+   "what": "The Gonzaga key of 1439 (gonzaga1439) applied directly: no sense.",
+   "result": "ruled out",
+   "technique": [
+    "key matching"
+   ]
+  },
+  {
+   "date": "2027-01-02",
+   "kind": "solver",
+   "what": "Annealing with a letter model alone, with and without null and multi-letter signs: nothing clearly above shuffled signs.",
+   "result": "failed",
+   "technique": [
+    "simulated annealing",
+    "language-model scoring"
+   ]
+  },
+  {
+   "date": "2027-01-02",
+   "kind": "solver",
+   "what": "The same with a model of words and word pairs added (search.cpp): most of the text in 2 of 128 starts, with the division signs taken as one. The same search failed on five other lists of the signs (416 starts).",
+   "result": "worked",
+   "technique": [
+    "simulated annealing",
+    "language-model scoring"
+   ]
+  },
+  {
+   "date": "2027-01-02",
+   "kind": "reading",
+   "what": "Nine signs set by hand from the sentence; key and reading then hashed.",
+   "result": "worked",
+   "technique": [
+    "contextual inference",
+    "manual reconstruction"
+   ]
+  },
+  {
+   "date": "2027-01-02",
+   "kind": "control",
+   "what": "Same search on eight shuffled copies: at most -324.3, against -307.4 for the reading and -323.2 for any other result on the signs. Without Orsini's own letters in the model: -310.3, next best -317.6.",
+   "result": "worked",
+   "technique": [
+    "statistical test"
+   ]
+  },
+  {
+   "date": "2027-01-02",
+   "kind": "verification",
+   "what": "A second reader with image and key, but not our text, arrived at the same words and corrected one sign.",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-02",
+   "kind": "verification",
+   "what": "A second agent had the signs copied blind (two places at the edges differ) and ran its own solver without a crib. It got the same text in 6 of 1,200 starts (best -302.7; 12 shuffled copies at best -311.9), with the same values for II, C, k, D and 8. A letter model alone did not find it. Of 30 made-up messages of the same size, 25 came out right in at least 70% of their signs, and once a wrong but fluent text won. Its word model was built largely from our texts, so it is not fully independent.",
+   "result": "worked",
+   "technique": [
+    "simulated annealing",
+    "language-model scoring",
+    "statistical test"
+   ]
+  },
+  {
+   "date": "2027-01-02",
+   "kind": "literature search",
+   "what": "This repository, Zenodo lists, DataCite (two searches, no records; a control worked), three web searches: no earlier reading.",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-02",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Statistical validation (docs/_validate.py): 104 tokens, 36 types, it-cinquecento order 4: reading -2.272 per letter; random keys -3.885 (z 5.5); key annealed onto shuffled ciphertext best -2.261 (mean -2.363, z 1.7); annealer on the real text -2.355. Verdict: weak.",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "validation": {
+   "date": "2027-01-02",
+   "model": "it-cinquecento",
+   "file": "validation.tsv",
+   "tokens": 104,
+   "types": 36,
+   "tokens_per_type": 2.89,
+   "score": -2.272,
+   "nulls": {
+    "random keys": {
+     "n": 200,
+     "mean": -3.885,
+     "sd": 0.295,
+     "max": -3.144,
+     "z": 5.5,
+     "p": 0.005
+    },
+    "shuffled refit": {
+     "n": 6,
+     "mean": -2.363,
+     "sd": 0.054,
+     "max": -2.261,
+     "z": 1.7,
+     "p": 0.2857
+    }
+   },
+   "power": -2.355,
+   "verdict": "weak",
+   "notes": "claimed per-occurrence score -2.272; polyphony 0.0; 3 unread tokens left out; annealer on the real text from random keys reached -2.355"
+  },
+  "class": "read",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "Annealing on the signs with letter and word models of old Italian, no crib; nine signs, several of them seen once, were then set by hand from the sentence. The clear words around the cipher had been seen but were not given to the search.",
+  "first_break": true,
+  "key_evidence": "The search finds the same text with and without Orsini's own letters in the model, and nothing comparable in shuffled signs. The sentences fit the clear words around them.",
+  "key_file": [
+   "key.tsv"
+  ],
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 0.9,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "27 of 30 cipher words exact under the key (decode.py --check). 23 are forced by the signs (77%); four are probable (per twice, voglete, grossi). Not counted: two single signs and h[ave]rli. The signs taken as nulls are not proved; if the three groups at the edges were words the count would be 27 of 33.",
+  "verification": [
+   "historical consistency"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "ajbeling",
+    "role": "solution",
+    "date": "2027-01-02",
+    "note": "Andrew Beling, with AI agents: transcription, key from the ciphertext alone, reading and translation."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "The two signs after homini d'arme del, each seen once",
+    "blocker": "no-key-material",
+    "detail": "Another letter in this cipher or the key sheet would settle them."
+   },
+   {
+    "item": "The last sign of line 2, in h[ave]rli",
+    "blocker": "no-key-material",
+    "detail": "The same, or the original sheet."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "1439-07-08",
+    "label": "Orsini to Cosimo de' Medici, 8 July 1439, postscript",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.txt",
+    "translation": "translation.md",
+    "language": "it",
+    "state": "read",
+    "read_share": 0.9,
+    "cipher_words": 30,
+    "holes": 3,
+    "floor_used": false,
+    "summary": "Orsini is negotiating to have many men-at-arms of great condottieri. He asks Cosimo whether he should see to getting them, and whether they are for Cosimo or for himself. One of his men, back from the Kingdom, reports on 300 of Micheletto's infantry or on Micheletto himself: not yet set out.",
+    "note": "27 of 30 cipher words exact under the key (decode.py --check). 23 are forced by the signs (77%); four are probable (per twice, voglete, grossi). Not counted: two single signs and h[ave]rli. The signs taken as nulls are not proved; if the three groups at the edges were words the count would be 27 of 33."
+   }
+  ]
+ }
+}
