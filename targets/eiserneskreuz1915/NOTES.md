@@ -2,7 +2,7 @@
 
 **Status: no write-up** (maintainer decision, 17 December 2026). Readings of all three messages are published on ww1ciphers.com: 3131 by Vincent Johansson, 3133 and 3134 by Mark Allan (December 2026), with the same key and the same raw output as ours. Under the project's rule a reading already published elsewhere is classed **read from existing decipherment** and gets no page of its own (the Perwich precedent). Our free key search of 15 December 2026 was independent and stays recorded below and in the profile; publication by others came first or alongside (the pages give a month, not a day), so no priority is claimed. Mark Allan and Vincent Johansson are credited as prior solutions.
 
-Extent, unchanged: read in part. 3133 opens with a remark about the weather. 3131 appears to report aircraft and submarines. The two readings give **11 of 23** estimated words or groups exactly and **20 of 23** with nine marked repairs. **3134 is decoded, not read.** Its possible time is excluded from both totals.
+Extent, unchanged: read in part. 3133 opens with a remark about the weather. 3131 appears to report aircraft and submarines. 3131, the one counted reading, gives **7 of 12** estimated words or groups exactly (58.3%, 5 holes); **3133** (4 of 11) and **3134** (3 of 14) are **decoded, not read** and left out of the headline figure (3133 and 3131 together gave 11 of 23 exact and 20 of 23 with nine marked repairs).
 
 On 16 December 2026 Daniel Bourdeau pointed out [Vincent Johansson’s modern decryption of 3131](PRIOR_ART.md), dated December 2026. We had already recovered the single-pass order with the two R ranks exchanged. We list 3131 as **read from existing decipherment**. The date on the page does not settle priority.
 

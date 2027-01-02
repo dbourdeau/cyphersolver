@@ -455,10 +455,10 @@
       "statistical test"
     ],
     "provenance": "contributed",
-    "fraction_read": 0.974407,
+    "fraction_read": 0.949485,
     "fraction_read_unit": "words",
     "fraction_read_method": "measured",
-    "fraction_read_source": "recount.py --check (30 Dec 2026, PR #4889 rule): 1,561 of 1,602 cipher words (97.44%, 41 holes) across the seven texts with the six contemporary Florentine chancery slips (texts/{263,643,136,160,502,505}/slip.txt; clear_words_2026-12-30.tsv): 1,234 of 1,602 (77.03%, 368 holes) by the key alone (texts/*/words.tsv, primary values of key.tsv) plus 327 inline slip words (unslipped 287 stays 16 of 23). Each space-delimited word between double brackets in reading_it.txt counts once. MdP 426 c. 122 (281 of 338 by the key alone, mdp426_122/, 1 Jan 2027) is not in these figures.",
+    "fraction_read_source": "1,842 of 1,940 cipher words (94.95%, 98 holes) across all eight counted documents: 1,561 of 1,602 (97.44%, 41 holes; 1,234 of 1,602 by the key alone plus 327 inline slip words, unslipped 287 at 16 of 23) across the seven earlier texts with the six contemporary Florentine chancery slips (recount.py --check, 30 Dec 2026, PR #4889 rule; texts/{263,643,136,160,502,505}/slip.txt; clear_words_2026-12-30.tsv), plus 281 of 338 (83.14%, 57 holes, key alone) on MdP 426 c. 122 (mdp426_122/, 1 Jan 2027). Each space-delimited word between double brackets in reading_it.txt counts once.",
     "key_file": [
       "key.tsv",
       "mdp426_122/key.tsv"

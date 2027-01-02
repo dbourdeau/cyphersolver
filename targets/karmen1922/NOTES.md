@@ -1,6 +1,6 @@
 # Karmen, Black Sea Fleet, February–May 1922
 
-Status: read in part. 92 of 135 cipher words, strict count of 2 January 2027 (44 of 137 in the first edition). 142 and 248 are read; 196, 170, 334 and 329 are read in part; 233 is decoded, not read.
+Status: read in part. 84 of 116 cipher words across the six counted bodies (72.4%; 92 of 135 across all seven including 233), strict count of 2 January 2027 (44 of 137 in the first edition). 142 and 248 are read; 196, 170, 334 and 329 are read in part; 233 is decoded, not read.
 
 Key state: complete (29 pairs; padding 00 and above 29).
 
@@ -57,6 +57,7 @@ Tarruck Wheeler, with Claude, sent a fuller text of all seven radios with the sa
 | 329 | 17 of 29 | 59% | read in part |
 | 248 | 11 of 12 | 92% | read |
 | 233 | 8 of 19 | 42% | decoded, not read: no whole sentence |
+| counted (6) | 84 of 116 | 72% | excludes 233 (decoded, not read) |
 | all | 92 of 135 | 68% | |
 
 **Two copies of 142.** A is part 3 p. 71, B is part 2 pp. 18–19. The groups of four words, as the contributor gives them:

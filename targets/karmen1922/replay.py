@@ -138,7 +138,12 @@ def audit(write=False):
         total+=count
         right+=exact
     output('words.tsv','\n'.join(words)+'\n',write)
-    if not write:assert round(right/total,6)==o['fraction_read']
+    if not write:
+        assert (right,total)==(92,135)
+        counted=[t for t in o['texts'] if t.get('state')!='decoded, not read']
+        cw=sum(t['cipher_words'] for t in counted)
+        rd=sum(t['cipher_words']-t['holes'] for t in counted)
+        assert round(rd/cw,6)==o['fraction_read']
     print(f'All transmissions {right}/{total} estimated words. {total-right} holes.')
 
 # docs/_replay strips Cyrillic. Use an injective two-letter transport avoiding

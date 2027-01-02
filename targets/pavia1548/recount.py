@@ -134,7 +134,10 @@ def main():
 
     prof = json.loads((HERE / "profile.json").read_text(encoding="utf-8"))
     out = prof["outcome"]
-    assert abs(out["fraction_read"] - with_clear / total) < 1e-6, out["fraction_read"]
+    counted = [t for t in out["texts"] if t.get("state", "read") != "decoded, not read"]
+    all_cw = sum(t["cipher_words"] for t in counted)
+    all_rd = sum(t["cipher_words"] - t["holes"] for t in counted)
+    assert abs(out["fraction_read"] - all_rd / all_cw) < 1e-6, out["fraction_read"]
     assert "1234" in out["fraction_read_source"] or "1,234" in out["fraction_read_source"], (
         "profile.json fraction_read_source must retain the key-alone count"
     )
