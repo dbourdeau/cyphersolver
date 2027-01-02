@@ -24,7 +24,8 @@ studies most likely to hold one have not been seen, so none is called new.
 | 7 Strings of single letters | 685 rows in 156 books sampled: alphabets, organ and geometry letters, Bible quotations cut to first letters. Only Troyes 2471 stands out |
 | 7 Dots, acrostics | top 60 dotted rows are music, calendars, alphabets. Acrostics: 79 real rows hold a common name or word against 65 in shuffled controls; the clear ones are author or dedication acrostics, not ciphers |
 | 7 Single coded words | `wordscan.py` finished on all 33 files: nothing new. The longer vowel+1 words and every page with 3 or more coded words were looked at in machine text. They are books already on our list (Latin 7299A, 7497, 13090, 14167, 7161, Phill. 1689, Troyes 1182) or misreadings and Roman numerals. The other keys give about as many pages as the wrong control keys, or read as plain Latin and French with misread vowels |
-| 7 Syllable reversal, number ciphers | not written |
+| 7 Syllables in reverse order | `sylscan.py`, `rank_syl.py` finished on all 33 files: nothing found. 12 lines hold three or more turned words, against 14 for the control (letters turned inside each syllable). Passages of six lines with four or more: 49 against 40. The ones read in context are badly misread pages or ordinary text. Planted lines (`recall_syl.py`): six turned lines show four or more words in 87%, 76% and 51% of cases with 0%, 5% and 10% of letters misread. One turned line, or one word, is mostly missed |
+| 7 Number ciphers | `numscan.py`, `rank_num.py` finished on all 33 files: nothing new. Runs of six or more numbers (figures, Roman numerals, ordinals) were turned into letters with six alphabets: 12,320 runs, 1,738 after calendars and counting are taken out, 83 above the margin. All 83 were looked at in the list and 19 pages in context: calendars, chronicle and lunar tables, indexes, accounts. Two are real and long known, Bede's example *caute age* (3 1 20 19 5 1 7 5, in De temporum ratione) in Valenciennes 174 f. 45v and Oxford, St John's College 17 f. 67r, found without being looked for. Planted texts pass the filter and the margin in 75% of cases at 12 numbers and 98% at 40 (63% and 94% with one number in ten misread); at 8 numbers about half. Not covered: numbers mixed with words, one number for a whole word, keys with several numbers for a letter |
 | Recall test with planted ciphers | run on page images, see below. Not run in text alone |
 
 Real keys do not beat the wrong control keys overall (books with an excess of 2 or more: real 133, control 288). The finds came
@@ -78,7 +79,7 @@ decipher. Known cases stand at the top (Latin 7299A, 7497, 6943, 16505, 15105, F
 No earlier reading of the first four was found; the specialist literature on them has not been seen.
 Write-ups: `targets/saintomer1413` and `targets/vowelnotes` (Arras, Troyes, Le Puy, Latin 10600, Latin 16505).
 
-**Next (not started):** words with their syllables in reverse order, and number ciphers. Use `rank_runs.py` for anything longer than one line.
+**Done since:** reversed syllables and number ciphers, both with nothing new (table above). Use `rank_runs.py` for anything longer than one line.
 Images: IRHT does not want bots, so open its pages singly in a browser; BnF's openapi.bnf.fr caps an image at 1,500 px high.
 
 Digits for vowels (1,577 rows): 1-5 read as a e i o u gives 16 common words, wrong orders 17 on average; nothing. The 18 acrostic pages: the
