@@ -1,0 +1,25 @@
+cipher	plain	basis
+a	a	vowels stay
+b	-	does not occur
+c	b	next letter of the alphabet
+d	c	next letter of the alphabet
+e	e|d	vowels stay; d moves on to e
+f	-	does not occur
+g	f	next letter of the alphabet
+h	g	next letter of the alphabet
+i	i|h	vowels stay; h moves on to i
+j	i	the word I, alone or in I've, is treated as a consonant
+l	k	next letter of the alphabet
+m	l	next letter of the alphabet
+n	m	next letter of the alphabet
+o	o|n	vowels stay; n moves on to o
+p	-	does not occur
+q	p	next letter of the alphabet
+s	r	next letter of the alphabet
+t	s	next letter of the alphabet
+u	t|u	t moves on to u; in two words (trust, absurd) u stays
+v	u	u is moved on in you and utterly
+w	v	next letter of the alphabet
+x	w	next letter of the alphabet
+y	y	at the end of a word y stays
+z	y	at the head of a word y moves on
