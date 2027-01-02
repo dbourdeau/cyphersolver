@@ -16,6 +16,36 @@ New here: the corrected copies of both pages (the figures 4, 9 and 15 told apart
 images; the values danari (58), Re (77^), Imperatore (87) and Monsignor (28^), which add the last 7 words, and qua (70^, 71^), Venetia (97^) and Mirandola (31), which these two
 pages do not use; the finding that 53^, 68 and 69 without their usual dot are other signs; both readings, the translations and the counts.
 
+## Gabbrielli's table of 1865, seen after the readings were posted
+P. D. Gabbrielli's "Alfabeti delle Cifre del Carteggio Universale di Cosimo I" (ASF, 1865) has a table headed "Babbi Francesco", 1555, filze 444 and 445 (DECODE R6095), and a twin headed "Anonimo"
+with Babbi's name as a guess (R6062). `gabbrielli_r6095.tsv` is our transcription; `with_gabbrielli.py` makes the comparison and the second count. Our key and both readings were finished before it was seen.
+
+**It confirms the key, but does not prove it.** Of the 48 signs in `key.tsv` 43 have the same value. The volume does not say where its tables come from; this one may have been rebuilt from these same letters,
+or copied from a period key. So it is not counted as an independent witness, and **the two counts are kept apart**:
+
+| page | words | our key, as posted | with Gabbrielli's table | the same, image alone |
+|---|---|---|---|---|
+| 445 c. 386 | 116 | 106 (91.4%) | 112 (96.6%) | 106 |
+| 402 A c. 675 | 175 | 167 (95.4%) | 172 (98.3%) | 140 |
+| both | 291 | 273 (93.8%) | 284 (97.6%) | 246 (84.5%) |
+
+**The five differences**, decided by the decipherments of the time and the sentence. None changes a count.
+- 9 with a dot below = b: the table writes 9 without a dot. The dot is plain on the leaves (habbi, buona), and a figure alone must have one. We keep the dot.
+- 24 = l: the table has only 14 = l, and 24 = Arcivescovo. Every "24" stands inside a word with l, so the value is sure; the sign is most likely a joined 14. Value kept.
+- 31 = Mirandola: the table has 31 with a dot above for Mirandola and 31 for Alemanni. The words of the time over 444 c. 113 say "alla Mirandola"; no dot is to be seen on that figure. The word is right there; as a rule the
+  dotted form is the better one, and the writer probably left the dot out.
+- 71 with a dot above = qua: doubtful, not to be relied on (it stays in `key.tsv` only so that the posted count can be rebuilt). The table has Que, and qua only for 70. On 444 c. 127 L01 ("tornato qua") the second figure is a small open shape that could be a 0. Not used on the two pages.
+- 77 with a dot above = Re: the table has Re di Francia, and Re for 75. The slip has "servitio del Re" and the King of France suits the sense on both pages. Both fit; the readings keep "Re".
+
+**The open signs.** 51^ Papa, 53^ Perchè, 69^ Quanto, 69 Francesi, 90^ Siena, 68 Francia, 44 Cardinale, 82^ Signore, 91 Italia. Our posted guesses papa, quanto, Franzesi, Siena, Francia and cardinale agree; **Senesi for 91 was
+wrong**: it is Italia ("queste cose de Italia"). 69^ on c. 386 L08 is an unsure figure. For 44
+there is also a word of the time: cardinale over 456 c. 281r, on Jason Alan Merchant's published alignment, which likewise has 75 Re, 76 regina and 51 corte as in the table (that alignment records no dots above). 17 with one dot at the end of c. 675 is not in the table (17 with two dots is a null).
+**444 c. 127 L09** is explained: 54 with a dot is Poi, so the page says "poi che" where the slip has "per che".
+
+**Lead 2330**, on Jason Alan Merchant's transcriptions, no image opened. 427 c. 48r: our key gives 52 = capitano, and the table fills 36^ Marchese, 72^ Qui (twice), 73^ Quando and 69 Francesi: 97 of 101 words instead of 91 ("la lettera
+del Marchese per quel capitano Gabriello", "et non qui", "del Lodrone, e qui", "quando seruiua Francesi"). 427 c. 237r: the table fills 75 Fortezza ("preso in fortezza"), 73^ Quando, 72^ Qui, 31^ Mirandola and 53^ Perchè:
+100 of 157 words (63.7%) instead of 95 on the strict count. It stays decoded, not read: what is left is mostly wrong figures, and needs the image.
+
 ## What was wrong
 The rounds of 28 Nov 2026 used labels for written shapes (`y`, `u`, 9, 4) and dropped the dots above. Set against the three pages
 with decipherments of the time, the images show:
@@ -54,8 +84,7 @@ On c. 675 the same changes cancel out at 175.
 values: c. 386 -3.060 (best shuffled -3.260), c. 675 -3.090 (best -3.270). Both pass. The model is small (about 3,000 letters) and the margin is narrow; with 3-grams, not planned, it is
 wider (-2.734 against -3.553, and -3.055 against -3.588). This shows that the letters are right as a set, not each word sign.
 
-**A point against the key that is not resolved.** On 444 c. 127 L09 the slip has "per che" and the page clearly shows 54 with a dot above, then 42. "Per" is 52^ in six other places, and 54 without a dot is
-Duca. Either 54^ is a second sign for "per" or the writer slipped. It is not in the key; 54^ does not occur on the two bare pages.
+**444 c. 127 L09.** The slip has "per che" and the page clearly shows 54 with a dot above, then 42. This was open when the readings were posted; see Gabbrielli's table above (54^ Poi: "poi che").
 
 ## How it was copied
 A helper who saw neither key nor reading copied both pages from line images (`blind/`, 652 and 857 figures, 31 and 66 unsure places). The settled copies
@@ -65,10 +94,8 @@ decode, so it is a comparison and not a second blind copy. A third agent, which 
 386 L06, first figure, 1 or 2 (now `?`; "essere" needs 20). It reached the same counts with its own script.
 
 ## Signs still open
-51^ (twice, "la creatione del nuouo [51^]", papa by the sense), 69 (386, 675; also 427 c. 48r: "seruiua [69]"; Franzesi by the sense), 69^ (quanto?), 90^ and 91 (Siena, Senesi?),
-68 (Francia?), 82^ (no guess: a title or name after "questo", not Duca, which is 54), 44 (cardinale on 281r), 53^, 17^ at the very end of 675. None is used in the count. A table for Babbi may be in
-Gabbrielli's volume of 1865 (DECODE R6052-R6101); its images need a sign-in and were not seen. It may be rebuilt from the letters, so it could help with these signs but would not by itself prove them.
-Whether the period key itself (ASF Cifrari) survives is not known to us.
+With our key alone: 51^ (twice), 53^, 69 (twice), 69^, 90^, 68, 91, 44, 82^ and 17^. With Gabbrielli's table only 17^, at the very end of c. 675. What no key can give: two first figures hidden in the binding and two words written with a letter
+missing or wrong (c. 386 L10, L11, L13), and two blots (c. 675 L14, L15).
 
 ## 427 c. 237r (lead 2330)
 No image of this leaf is on our disk, and the archive's image server did not answer on 1 Jan 2027, so it was not copied again. `recount_427_237r.py` runs the round-4 key over Merchant's transcription:

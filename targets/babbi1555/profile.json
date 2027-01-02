@@ -269,7 +269,7 @@
  "conditions": {
   "prior_solution": {
    "exists": "partial",
-   "where": "Decipherments of the time on separate slips for two other pages (445 c. 367r, 444 c. 126r) and interlinear words on 444 c. 113r; none for 445 c. 386 or 402 A c. 675. Catalogue entry 2564 mentions a 'Babbi KEY_v2' held by the maintainers' project (12 Nov 2026), not in the repository and not seen here; learned of only in the upstream recheck of about 22:45 UTC, after both tests.",
+   "where": "Decipherments of the time on separate slips for two other pages (445 c. 367r, 444 c. 126r) and interlinear words on 444 c. 113r; none for 445 c. 386 or 402 A c. 675. Catalogue entry 2564 mentions a 'Babbi KEY_v2' held by the maintainers' project (12 Nov 2026), not in the repository and not seen here; learned of only in the upstream recheck of about 22:45 UTC, after both tests. P. D. Gabbrielli's table of 1865 for Babbi (ASF; DECODE R6095, R6062) was seen only after the readings of 1 Jan 2027.",
    "found": "before attempt",
    "used": true
   },
@@ -419,6 +419,12 @@
    ],
    "what": "Both pages decoded with the round-4 table and read: 106 of 116 and 167 of 175 words (image alone 101 and 135; 105 and 161 with Jason Alan Merchant's published values and the round-2 table alone). Words recounted by an agent that did not build the work. No person has checked them.",
    "result": "worked"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "verification",
+   "what": "Gabbrielli's table of 1865 for Babbi (DECODE R6095, twin R6062) compared after the readings were posted: 43 of 48 values agree, 5 differ or lack a dot, none changes a count. It fills nine open signs (112 of 116 and 172 of 175 words with it). A confirmation, not a proof: the table may be rebuilt from the letters.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -441,7 +447,7 @@
   "verification": [
    "contemporary decipherment"
   ],
-  "notes": "Strict count by words (round4/round4.py): 445 c. 386 106 of 116, 402 A c. 675 167 of 175; image alone 101 and 135; with the round-2 table and the values Jason Alan Merchant published on 10 Dec 2026 alone 105 and 161; with the round-2 table alone 76 and 119. With lead 2330's leaves on their recorded counts (91 of 101, 126 of 163, not counted again) 490 of 555 words; with 237r on the stricter recount (95 of 157) 459 of 549. Class read in part because 427 c. 237r is decoded, not read. codes_open counts the signs without a value on the two bare pages and 427 c. 48r. Probable dating, not a catalogue correction: 402 A c. 675 most likely of 1553-55, so probably misfiled under May 1551 (medium confidence). No person has checked any of it.",
+  "notes": "Strict count by words (round4/round4.py): 445 c. 386 106 of 116, 402 A c. 675 167 of 175; image alone 101 and 135; with the round-2 table and the values Jason Alan Merchant published on 10 Dec 2026 alone 105 and 161; with the round-2 table alone 76 and 119. With lead 2330's leaves on their recorded counts (91 of 101, 126 of 163, not counted again) 490 of 555 words; with 237r on the stricter recount (95 of 157) 459 of 549. Class read in part because 427 c. 237r is decoded, not read. With Gabbrielli's table of 1865 (DECODE R6095), seen after the readings: 112 of 116 and 172 of 175 (round4/with_gabbrielli.py); all shares recorded here are without it. codes_open counts the signs without a value in our key on the two bare pages and 427 c. 48r; with the table only 17^ is left. Probable dating, not a catalogue correction: 402 A c. 675 most likely of 1553-55, so probably misfiled under May 1551 (medium confidence). No person has checked any of it.",
   "texts": [
    {
     "doc": "445_386",
@@ -454,9 +460,9 @@
     "cipher_words": 116,
     "holes": 10,
     "read_share": 0.914,
-    "summary": "Babbi corrects his report of the day before: Ercole II d'Este is not pleased but deeply displeased by the election of the new [pope] (probably Marcellus II, elected 9 April 1555). He had wanted his brother (probably Cardinal Ippolito d'Este) or someone who would follow the King's wishes, and has heard that Cosimo had a large part in the choice.",
-    "note": "Ten holes of 116 words. Glosses after a question mark inside brackets are guesses and count as holes. The sense of 'si e racapitulato' and 'senza alcun respetto' is not certain.",
-    "translation": "Notwithstanding what I wrote yesterday of the pleasure this Duke had felt at the creation of the new [51^: ?pope], let Your Excellency believe quite the contrary, and that he has had the greatest displeasure in the world. [53^] besides that it has been gone over again that his brother ought to be it in any case, or another who would go along with the wishes of the King, without any scruple, it displeases him all the more [69^: ?in that] he has heard that this one was created with much participation of Your Excellency, and that you [?there] are to have great influence with him, and he himself none, having no familiarity with him. And I see that since the creation of the [51^: ?pope] he holds the affairs of [90^: ?Siena] as [?desperate], for [69: ?the French], which weigh upon him to the very soul."
+    "summary": "Babbi corrects his report of the day before: Ercole II d'Este is not pleased but deeply displeased by the election of the new {Pope} (probably Marcellus II, elected 9 April 1555). He had wanted his brother (probably Cardinal Ippolito d'Este) or someone who would follow the King's wishes, and has heard that Cosimo had a large part in the choice.",
+    "note": "Our key alone: 106 of 116 words; the counts in this entry are those. With Gabbrielli's table of 1865 (DECODE R6095), whose words stand in braces: 112 of 116. The sense of 'si e racapitulato' and 'senza alcun respetto' is not certain.",
+    "translation": "Notwithstanding what I wrote yesterday of the pleasure this Duke had felt at the creation of the new {Pope}, let Your Excellency believe quite the contrary, and that he has had the greatest displeasure in the world. {Because} besides that it has been gone over again that his brother ought to be it in any case, or another who would go along with the wishes of the King, without any scruple, it displeases him all the more {the more} he has heard that this one was created with much participation of Your Excellency, and that you [?there] are to have great influence with him, and he himself none, having no familiarity with him. And I see that since the creation of the {Pope} he holds the affairs of {Siena} as [?desperate], for {the French}, which weigh upon him to the very soul."
    },
    {
     "doc": "402A_675",
@@ -469,9 +475,9 @@
     "cipher_words": 175,
     "holes": 8,
     "read_share": 0.954,
-    "summary": "Babbi passes on what 'il Sala' told a friend in secret: that this Duke (Ercole II d'Este) has three times helped the King (probably of France), in all with 150,000 scudi, in affairs that would otherwise have been lost, 50,000 of them for the Corsican enterprise, and that he is consulted daily by the [?cardinal] and by Monsignor de Termes; he warns Cosimo that helping the Emperor would be reported everywhere. Most likely of 1553-55, misfiled under May 1551.",
-    "note": "Eight holes of 175 words. Words in brackets after a question mark are guesses and count as holes. 'This man' (costui) and the person who advises are taken to be the Duke; the text could also mean il Sala.",
-    "translation": "Il Sala, as I wrote, came back from [68: ?France]; he has told a friend of his in secret that this Duke has on three occasions served the King with a hundred and fifty thousand scudi for these affairs of [91: ?the Sienese], which would have been lost had it not been for this money, nor would the enterprise of Corsica have been undertaken, for which the Duke paid out fifty thousand scudi. And it is a good while since I noticed that this man was serving with money, but he does his business so cautiously that a man like me cannot so easily watch for it or guess it. He does not for all that fail to show that this ambition of [69: ?the French] does not displease him, but I know for certain that he nowadays advises on everything, and neither the [44: ?cardinal] nor Monsignor de Termes moves a step without his counsel. If Your Excellency did such a thing, or at this [?time] served [?] the Emperor, to whom you have many obligations of money or otherwise, and it came to the notice of this [82^], he would not fail to give notice of it everywhere that he thought he could harm you."
+    "summary": "Babbi passes on what 'il Sala' told a friend in secret: that this Duke (Ercole II d'Este) has three times helped the King (of France, by Gabbrielli's table), in all with 150,000 scudi, in affairs that would otherwise have been lost, 50,000 of them for the Corsican enterprise, and that he is consulted daily by the {cardinal} and by Monsignor de Termes; he warns Cosimo that helping the Emperor would be reported everywhere. Most likely of 1553-55, misfiled under May 1551.",
+    "note": "Our key alone: 167 of 175 words; the counts in this entry are those. With Gabbrielli's table of 1865 (DECODE R6095), whose words stand in braces: 172 of 175. 'This man' (costui) and the person who advises are taken to be the Duke; the text could also mean il Sala.",
+    "translation": "Il Sala, as I wrote, came back from {France}; he has told a friend of his in secret that this Duke has on three occasions served the King with a hundred and fifty thousand scudi for these affairs of {Italy}, which would have been lost had it not been for this money, nor would the enterprise of Corsica have been undertaken, for which the Duke paid out fifty thousand scudi. And it is a good while since I noticed that this man was serving with money, but he does his business so cautiously that a man like me cannot so easily watch for it or guess it. He does not for all that fail to show that this ambition of {the French} does not displease him, but I know for certain that he nowadays advises on everything, and neither the {cardinal} nor Monsignor de Termes moves a step without his counsel. If Your Excellency did such a thing, or at this [?time] served [?] the Emperor, to whom you have many obligations of money or otherwise, and it came to the notice of this {lord}, he would not fail to give notice of it everywhere that he thought he could harm you."
    },
    {
     "doc": "427_48",
@@ -492,7 +498,7 @@
      "date": "2026-12-10",
      "note": "Read as sentences against the decode re-derived here from the Pass-2 cut; the reading follows the decode except at its ten marked holes. 91 read of 101 total cipher words on the contributor's marks; about 50% if every word resting on a sign outside the frozen round-2 table is counted as a hole. Transcription and added values not checked on the image."
     },
-    "note": "Jason Alan Merchant (issue #1650), with Gemini and Claude. Decoded with the round-2 table plus untested values (18, 30, 40, 11, 22, 50 from his 456 c. 281r alignment, 9u = o) and word signs (38 non, 52 per, 53 come, 67 quel, 68 quale, 72 qua, 84 Duca, 93 con, y3 il, 23 et)."
+    "note": "Jason Alan Merchant (issue #1650), with Gemini and Claude. Decoded with the round-2 table plus untested values (18, 30, 40, 11, 22, 50 from his 456 c. 281r alignment, 9u = o) and word signs (38 non, 52 per, 53 come, 67 quel, 68 quale, 72 qua, 84 Duca, 93 con, y3 il, 23 et). 1 Jan 2027: round 4 and Gabbrielli's table fill 52 capitano, 36^ Marchese, 72^ Qui (twice), 73^ Quando and 69 Francesi: 97 of 101 words. The entry keeps the count of 10 Dec."
    },
    {
     "doc": "427_237",
@@ -506,10 +512,13 @@
     "holes": 37,
     "read_share": 0.773,
     "summary": "Intelligence from Ferrara: spies set by this Duke, the restitution of something he held in this state, Sebastiano dal Bagnio, Vergilio dalla Riva, couriers three times a day to the bishop of Lodève (phrases; many restorations).",
-    "note": "Jason Alan Merchant (issue #1650). Counted here on his line-by-line reading: 37 holes of 163 words, 24 of them one-figure restorations or doubts; he gives about 90%. The raw decode needs many one-figure emendations. Recounted on 1 Jan 2027 with the round-4 key and every restored letter a hole: 95 of 157 (round4/recount_427_237r.py); the entry keeps the count of 10 Dec."
+    "note": "Jason Alan Merchant (issue #1650). Counted here on his line-by-line reading: 37 holes of 163 words, 24 of them one-figure restorations or doubts; he gives about 90%. The raw decode needs many one-figure emendations. Recounted on 1 Jan 2027 with the round-4 key and every restored letter a hole: 95 of 157 (round4/recount_427_237r.py); the entry keeps the count of 10 Dec. With Gabbrielli's table 100 of 157."
    }
   ],
-  "key_file": "round4/key.tsv",
+  "key_file": [
+   "round4/key.tsv",
+   "round4/gabbrielli_r6095.tsv"
+  ],
   "credits": [
    {
     "who": "ajbeling",
@@ -564,18 +573,35 @@
     "role": "transcription",
     "note": "Jason Alan Merchant, with Google Gemini: 427 cc. 48r and 237r, and the 456 c. 281r alignment",
     "date": "2026-12-10"
+   },
+   {
+    "who": "gabbrielli",
+    "role": "key or decipherment used",
+    "note": "Pietro Domenico Gabbrielli, Alfabeti delle Cifre del Carteggio Universale di Cosimo I (ASF, 1865), table 'Babbi Francesco': fills nine signs, counted apart",
+    "date": "1865"
+   },
+   {
+    "who": "decode",
+    "role": "pointer",
+    "note": "DECODE, records R6095 and R6062 (photographs of the table); transcription shared with DECODE's permission, Beáta Megyesi, 10 Dec 2026",
+    "date": "2027-01-01"
    }
   ],
   "gaps": [
    {
-    "item": "445 c. 386: 10 words (51^ twice, 53^, 69^, 69, 90^, two figures in the binding, two words with a letter missing or wrong)",
-    "blocker": "workable",
-    "detail": "Two figures are hidden in the binding (no other image). A table for Babbi may be in Gabbrielli's volume of 1865 (DECODE R6052-R6101; R6070 and R6062 by their dates); its images need a sign-in and were not seen. It may be rebuilt from the letters, so it could help with the open signs but would not by itself prove them. Whether the period key (ASF Cifrari) survives is not known to us."
+    "item": "445 c. 386: 4 words (10 with our key alone)",
+    "blocker": "illegible",
+    "detail": "Two first figures of lines hidden in the binding; two words written with a letter missing or wrong. No other image."
    },
    {
-    "item": "402 A c. 675: 8 words (68, 69, 91, 44, 82^, closing 17^, two blots)",
-    "blocker": "workable",
-    "detail": "The same table of 1865 could help (DECODE sign-in, not seen); the blots have no other image."
+    "item": "402 A c. 675: 3 words (8 with our key alone)",
+    "blocker": "illegible",
+    "detail": "Two blots, and 17 with one dot at the very end, which is in no table. No other image."
+   },
+   {
+    "item": "The nine signs filled only from Gabbrielli's table of 1865",
+    "blocker": "no-key-material",
+    "detail": "The table may be rebuilt from these letters; no period key is known to us."
    },
    {
     "item": "402 A c. 675: the date",
@@ -583,11 +609,11 @@
     "detail": "Corsica, the King's war and Monsignor de Termes point to 1553-55; no outside source found."
    },
    {
-    "item": "lead 2330, 427 c. 237r: 37 holes of 163 words; 427 c. 48r: open signs 3^6, 7^3, 69, 72",
+    "item": "lead 2330: 427 c. 237r, 57 to 62 holes of 157 words on the strict count; 427 c. 48r, four words with a wrong letter",
     "blocker": "workable",
-    "detail": "c. 237r: only the image is missing (ASF PAD id 579478; the server did not answer on 1 Jan 2027, no copy held). Merchant's transcription under the round-4 key gives 95 of 157 words when every restored letter is a hole. The same table of 1865 could help with the open signs."
+    "detail": "Only the images are missing (ASF PAD ids 579478 and 579100; the server did not answer on 1 Jan 2027, no copy held). c. 237r gives 95 of 157 words with our key and 100 with Gabbrielli's table on Merchant's transcription."
    }
   ],
-  "key_evidence": "Every value in round4/key.tsv stands under a word of the time on 444 c. 127, 445 c. 368 or 444 c. 113, not on the pages read; 241 of 249 signs of the alignment of 456 c. 281r agree and none disagree."
+  "key_evidence": "Every value in round4/key.tsv stands under a word of the time on 444 c. 127, 445 c. 368 or 444 c. 113, not on the pages read; 241 of 249 signs of the alignment of 456 c. 281r agree and none disagree. Gabbrielli's table of 1865 (DECODE R6095), seen after the readings, has the same value for 43 of 48 signs; it may itself be rebuilt from these letters."
  }
 }
