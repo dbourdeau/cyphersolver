@@ -9,7 +9,7 @@ Uses ONLY genuinely external repository language resources (zero target-derived 
 Controls run (fixed seed 17970618, N = 2000 random trials):
   1. Layer 3 (1797 2-column homophonic spelling table, inv. 252 scan 0348):
      Permutes the 24 alphabet letters across the 24 homophone pairs (5/15 .. 39/79) across all
-     37 resolved spelled tokens in the four dispatches, scoring both the spelled runs alone and
+     38 resolved spelled tokens in the four dispatches, scoring both the spelled runs alone and
      the spelled words embedded in their French lines under 'fr-1600-letters'.
   2. Layer 4 (French grammar/function shorthand symbols, inv. 252 scan 0348):
      Permutes the attested shorthand symbols across their French function-word values inside all

@@ -4,8 +4,8 @@
 
 18 June [1797]
 
-I add to my letter of yesterday that the courier who left yesterday went immediately to fetch a physician in Paris for the King of Prussia [Frederick William II], who will no longer concern himself with affairs of state; and Prince Henry [of Prussia] arrived yesterday and stayed two hours with the King of Prussia [to] persuade him not to depart. The Crown Prince [future Frederick William III] was then closeted for two hours with Prince Henry, [who] is renewing his pleas today to the King of Prussia.
+I add to my letter of yesterday that the courier who left yesterday [also] [went] to fetch a physician in Paris for the King of Prussia [Frederick William II], who will [no longer] concern himself with affairs of state; and Prince Henry [of Prussia] arrived yesterday and stayed two hours with the King of Prussia to persuade him not to depart. The Crown Prince [future Frederick William III] was then closeted for two hours with Prince Henry, who is renewing his pleas today to the King of Prussia.
 
 I was warned that this would be the right moment to strike a good blow. But how to get [Antoine Bernard] Caillard moving, who always claims to have the affair in hand and always makes impenetrable mysteries of it? We must try nonetheless, as soon as we learn something certain upon the return of Lord Elgin's [courier].
 
-The audience of the Turk [Ottoman envoy Ali Aziz Efendi] [lasted] only a few minutes. The King of Prussia is almost [completely?] feeble and could not [summon / sustain] him. [He] has a continual discharge of semen. Prince Henry wants the physician to co[m]e here, and not to Pyrmont.
+The audience of the Turk [Ottoman envoy Ali Aziz Efendi] lasted only a few minutes. The King of Prussia is almost [completely?] feeble and could not [summon / sustain] him. He has a continual discharge of semen. Prince Henry wants the physician to co[m]e here, and not to Pyrmont.
