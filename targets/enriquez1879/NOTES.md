@@ -4,6 +4,8 @@ Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Op
 
 **Read.** The telegrams of 22 and 23 April have no clear copy. The four others, of 14 April to 5 August, have one of the time in the file and were added on 27 December 2026 (below): 66 of 71 cipher words straight from the key, 5 more with a slip that the copies settle.
 
+All twenty-one telegrams together: 330 of 333 cipher words (99.1%), 304 from the key and 26 with the clear copies.
+
 22 and 23 April: short-text floor. 28 of 31 cipher words are sure (90 %). Each document has fewer than 40 cipher words and at most 2 holes (holes: t1 2 of 10, t2 1 of 21), so each counts as read under README Conventions of 19 November 2026. The holes stay as listed below; no word is newly read.
 
 [22 April, PDF p. 24 (held out)](texts/t1_reading.md) ([English](texts/t1_translation.md), [scan](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_9925.pdf#page=24)) · [23 April, PDF p. 25 (used to build the key)](texts/t2_reading.md) ([English](texts/t2_translation.md), [scan](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_9925.pdf#page=25))

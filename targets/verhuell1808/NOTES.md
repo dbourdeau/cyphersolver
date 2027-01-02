@@ -1,6 +1,8 @@
 # verhuell1808: part of the Madrid code of the Dutch envoys, 1807-1809, from six letters with clear copies; a seventh, N° 37 of 28 April 1808, decoded in part, not read
 
-Status: **six letters already solved at the time; N° 37 decoded in part, not read.** The envoy C.A. Ver Huell and his successor H. van Zuylen van Nijevelt wrote these letters from Madrid to the foreign minister of the Kingdom of Holland. Six have the foreign office's clear copy beside them and give 367 signs of the code. N° 37 has no clear copy. **46 of its 91 signs** have a value fixed by the other letters. That gives 31 whole words out of about 50 to 65 (48 to 62%; the total depends on how the rest is read), but no coherent sentence. Andrew Beling, with AI agents, 2 January 2027. No person has compared the copies with the scans.
+Status: no write-up: six of the seven letters were known in clear in their own time (class **already solved**), and N° 37 is decoded in part, not read. So there is no new reading to show, and no page; recorded in the ledgers on 2 January 2027.
+
+State of the work: **six letters already solved at the time; N° 37 decoded in part, not read.** The envoy C.A. Ver Huell and his successor H. van Zuylen van Nijevelt wrote these letters from Madrid to the foreign minister of the Kingdom of Holland. Six have the foreign office's clear copy beside them and give 367 signs of the code. N° 37 has no clear copy. **46 of its 91 signs** have a value fixed by the other letters. That gives 31 whole words out of about 50 to 65 (48 to 62%; the total depends on how the rest is read), but no coherent sentence. Andrew Beling, with AI agents, 2 January 2027. No person has compared the copies with the scans.
 
 [French](reading.md) · [English](translation.md) · [cipher](transcription.txt) · [second copy](transcription_second.txt) · [clear copies](contemporary.txt) · [key](key.tsv) · [N° 37 sign by sign](N37_signs.tsv) · [proposed values](key_proposed_N37.tsv) · [alignment](alignment.tsv) · [output of the key](decryption.txt) · [counts](checks.py)
 
@@ -68,6 +70,12 @@ French words and syllables, numbers from 1 to about 967, each plain or with a ba
 ## Who read N° 37 before?
 
 Very probably the ministry. Its register (inv. 20, scan 0469L, N° 1371-1372) says that duplicates of N° 36 and 37 had come in with N° 39 and had been communicated to the King. N° 39 is entered on 15 May 1808 as N° 1270 (scans 0435-0436). No decipherment was found; that there was one is our inference. No earlier reading was found in this repository, the Zenodo and DataCite lists, the web, or Colenbrander's *Gedenkstukken* V (index and word search; the pages were not read through). Not seen: T. Landheer, *Oranje of Napoleon?* (2007), the biography of Ver Huell.
+
+## Transcription doubts
+
+- The two copies agree on all 656 signs; no place is named as doubtful.
+- The maintainers compared the 91 numbers of N° 37 with the scan (inv. 330, scan 264) and found no difference. They did not compare the scans of the six other letters.
+- Which places were looked at again after the values were known is not stated; the contributor was asked on 2 January 2027.
 
 ## Remaining gaps
 

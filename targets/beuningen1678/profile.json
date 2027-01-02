@@ -253,10 +253,10 @@
  ],
  "outcome": {
   "class": "read",
-  "fraction_read": 0.9884,
+  "fraction_read": 0.9932,
   "fraction_read_unit": "words",
   "fraction_read_method": "measured",
-  "fraction_read_source": "171 of 173 cipher words: 81 of 83 (15 Feb), 51 of 51 (16 Apr) and 39 of 39 (19 Apr), with six words that a clerk wrote over the numbers of the letters Fagel received (issue #4889). By the code book alone (0.9538): decode.py and april1678/decode.py: 165 of 173 cipher groups given whole by the code book (81/83 Feb 15, 48/51 Apr 16, 36/39 Apr 19). The resolution of 20 July 1677 (119 words, added 2 January 2027) is not counted here: its words stand in clear beside its numbers.",
+  "fraction_read_source": "290 of 292 cipher words in four texts. Three letters, 171 of 173 cipher words: 81 of 83 (15 Feb), 51 of 51 (16 Apr) and 39 of 39 (19 Apr), with six words that a clerk wrote over the numbers of the letters Fagel received (issue #4889). By the code book alone (0.9538): decode.py and april1678/decode.py: 165 of 173 cipher groups given whole by the code book (81/83 Feb 15, 48/51 Apr 16, 36/39 Apr 19). The resolution of 20 July 1677 (added 2 January 2027): 119 of 119, all in clear beside the numbers; the code book gives 116 of them.",
   "key": "recovered",
   "key_file": "key.tsv",
   "method": "read after matching with key from external sources",
@@ -345,7 +345,14 @@
     "summary": "Van Beuningen tells Wallenstein and Borgomanero that the Governor of the Spanish Netherlands has consented to peace below treaty terms, while the French ambassador claims Spain will yield Valenciennes, Tournai, and Condé."
    },
    {
-    "doc": "1677-07-20", "reading_review": {"grade": "A", "by": "PR review of #6189 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2027-01-02", "note": "Coherent Dutch resolution; the clear draft stands beside it. 119 cipher words, 0 holes."},
+    "doc": "1677-07-20",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #6189 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2027-01-02",
+     "note": "Coherent Dutch resolution; the clear draft stands beside it. 119 cipher words, 0 holes."
+    },
     "transcription": "july1677/transcription.txt",
     "decryption": "july1677/decryption.txt",
     "reading": "july1677/reading.md",

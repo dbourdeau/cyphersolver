@@ -1,4 +1,4 @@
-"""Adapter for docs/_replay.py: the disk, the table of sheet M 17 and the table of 1888 applied to transcription.txt, against the cipher
+"""Adapter for docs/_replay.py: the disk applied to transcription.txt, against the cipher
 passages of reading.md. The cipher runs on without word division, so words are counted over the reading."""
 import re
 import sys

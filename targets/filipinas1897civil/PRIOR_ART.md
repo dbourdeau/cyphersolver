@@ -1,4 +1,4 @@
-# Prior art: 22 telegrams of Spanish governors in the Philippines, 1888-1898
+# Prior art: 22 telegrams of Spanish governors in the Philippines, 1888-1898 (19 on the disk, 2 in `nuevaecija1888/`, 1 in `clave17/`)
 
 **No earlier reading was found for 14 of them; the other eight were solved by the office.** That is a statement about what was searched. The offices of the time had the keys.
 

@@ -1,6 +1,8 @@
 # calmette1753: two letters of Bosc de la Calmette, Dutch minister in Lisbon, 6 March and 28 August 1753, with passages in cipher
 
-Status: already solved. The writer's own register has both letters in clear. New here are the match of the numbers with his code book of 1752, and the reading of the numbers themselves: 416 of 513 cipher words (81.1%) come out of the code book from the numbers as they are written, 247 of 302 (81.8%) in the letter of March and 169 of 211 (80.1%) in that of August. The March passage was read with the code book alone and fixed by a checksum before its clear text was found; that text is the test of the reading.
+Status: no write-up: both letters were known in clear in their own time (class **already solved**), so there is no page; recorded in the ledgers on 2 January 2027.
+
+State of the work: already solved. The writer's own register has both letters in clear. New here are the match of the numbers with his code book of 1752, and the reading of the numbers themselves: 416 of 513 cipher words (81.1%) come out of the code book from the numbers as they are written, 247 of 302 (81.8%) in the letter of March and 169 of 211 (80.1%) in that of August. The March passage was read with the code book alone and fixed by a checksum before its clear text was found; that text is the test of the reading.
 
 [reading](reading.md) · [English translation](translation.md) · [clear part of the letter of March as sent](clear_part_march.txt) · [clear text of the whole letter of March, register](clear_text_march.txt) · [clear text of the letter of August](clear_text.txt) · [transcription](transcription.txt) · [decryption](decryption.txt) · [key](key.tsv) · [slips](slips.tsv) · [comparison](comparison.txt)
 

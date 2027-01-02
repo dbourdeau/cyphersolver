@@ -1,6 +1,8 @@
 # Two cipher keys for the Governor of the Philippines, 1844 and 1848, and two royal orders in the older one
 
-Status: **already solved** at the time: a decipherment, without date or name, stands in the margin of both orders. Added here: both key sheets (five cells of the newer one doubtful), the figures of the two orders and a check that the key gives the text, 28 of 29 cipher words (96.6%).
+Status: no write-up: both orders were deciphered in their own time (class **already solved**), so there is no page; recorded in the ledgers on 2 January 2027.
+
+State of the work: **already solved** at the time: a decipherment, without date or name, stands in the margin of both orders. Added here: both key sheets (five cells of the newer one doubtful), the figures of the two orders and a check that the key gives the text, 28 of 29 cipher words (96.6%).
 
 National Archives of the Philippines, on FamilySearch film 007929342, item 2 (catalogued there as notarial records of Manila; these are government papers). The pages were read in the FamilySearch viewer, which needs a free account. No image is included.
 
@@ -31,6 +33,14 @@ Key A applied to the figures gives the margin text. Order 1 has three slips in t
 A second AI reader copied both key sheets, both signed orders and the duplicates without knowing the text. Independent AI check; no person has compared the readings with the scans.
 
 Searched for an earlier treatment: this repository with its issues and pull requests, and lists of Zenodo records (2 January 2027). Nothing found.
+
+## Transcription doubts
+
+- *las* in order 1: 1/5 or 4/5 on the signed copy; taken: 4/5, as on the duplicate.
+- *peligro* in order 2, third sign: 22, 28 or 29, blotted on the signed copy; the duplicate has 29, which is not in key A; taken: 22, the *l* of the sheet.
+- The other ten places with more than one shape are in [readers.tsv](readers.tsv), with the reading of both copies and what was taken.
+
+The maintainers compared no image: the film needs an account.
 
 ## Remaining gaps
 

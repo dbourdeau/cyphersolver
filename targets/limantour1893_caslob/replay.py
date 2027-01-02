@@ -1,4 +1,4 @@
-"""Key replay for limantour1893_caslob (catalogue #12927 + companion Libro1.18).
+"""Key replay for limantour1893_caslob (catalogue #12927, #10821, #10822, #11422 and the companion Libro1.18).
 Applies key.tsv (ABC Telegraphic Code, 4th ed., 1881, with name-indicated serial shift)
 to transcription/limantour1893_caslob.txt and compares against decryption/limantour1893_caslob.txt.
 """
@@ -47,7 +47,7 @@ def mechanical():
         words = []
         for ln in lines:
             for tok in ln.split():
-                clean = tok.strip('.,;:')
+                clean = tok.strip('.,;:\u2014')
                 k = (doc, clean)
                 if k in keys:
                     val = keys[k]

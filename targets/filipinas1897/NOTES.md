@@ -128,6 +128,8 @@ Every telegram was copied twice: once by the agent who worked on the key, before
 
 **Error rate.** At the end another agent of ours, who had not worked on the key, copied twelve telegrams blind, 1,551 numbers. 23 of them (1.5%) differ from ours. 18 stood at places that we had marked doubtful. The other five (0.3%) were not marked: nos. 3, 88 and 234 of f8780_im273, nos. 21 and 33 of f8780_im269. We looked at them again on the pictures, kept our number, which the checker also had as a possible shape, and marked all five. The same agent wrote its own program from the description in these notes: it decodes all 98 telegrams as `decryption.txt` has them. The writers of the telegrams made few mistakes: 145 of the 8,596 numbers that belong to words (1.7%) do not give the letter of the word, by a slip of the sender, the telegraph or our copy.
 
+**Lines added late.** The last two lines of f5800_im334, two lines of f8780_im289 (image 293), the second page of f0170_im437 (image 438) and three numbers of f8780_im297 were first copied once only. The checker copied them blind as well. The copies agree except in two numbers of f8780_im289, which are marked, and one of f0170_im437, where the checker was right (16, not 15). On the first page of f0170_im437 we also corrected no. 19 (71, not 11). The dark right edge of image 293 stays unreadable.
+
 ## Transcription doubts
 
 311 numbers are doubtful on the picture or were decided between the two copies. They stand in `doubts.tsv` with the other possible shapes, here in brackets.
@@ -195,8 +197,6 @@ Every telegram was copied twice: once by the agent who worked on the key, before
 - no. 38 32 (30,38); no. 49 36 (35); no. 56 7; no. 102 51 (57); no. 113 87; no. 114 70; no. 115 99 (f8780_im297) - read: as given; checked: image, blind second copy, decode
 - no. 35 83 (f6695_im483) - read: as given; checked: image, blind second copy, decode
 - no. 8 51 (?1); no. 9 28 (23); no. 20 87; no. 98 90 (10) (f5800_im334) - read: as given; checked: image, blind second copy, decode
-
-**Lines added late.** The last two lines of f5800_im334, two lines of f8780_im289 (image 293), the second page of f0170_im437 (image 438) and three numbers of f8780_im297 were first copied once only. The checker copied them blind as well. The copies agree except in two numbers of f8780_im289, which are marked, and one of f0170_im437, where the checker was right (16, not 15). On the first page of f0170_im437 we also corrected no. 19 (71, not 11). The dark right edge of image 293 stays unreadable.
 
 ## Limits
 

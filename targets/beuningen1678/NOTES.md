@@ -2,7 +2,7 @@
 
 Status: read (since 30 December 2026; the letter of February was read on 25 December 2026). 171 of 173 cipher words with the clerk's words over the numbers (98.8%). By the code book alone 165 of 173 cipher words over three letters (95.4%): 81 of 83 in the letter of February, 48 of 51 and 36 of 39 in the two of April; read after matching with key from external sources: the code book survives in the Fagel family archive.
 
-2 January 2027: added, a resolution of 20 July 1677 **to** Van Beuningen whose words stand in clear beside the numbers: 119 words, 116 by the code book alone. It is not in the counts above ([section below](#a-resolution-of-20-july-1677-to-van-beuningen-added-2-january-2027-ajbeling-with-ai-agents)).
+2 January 2027: added, a resolution of 20 July 1677 **to** Van Beuningen whose words stand in clear beside the numbers: 119 words, 116 by the code book alone. With it the folder has 290 of 292 cipher words (99.3%); the counts above are those of the three letters ([section below](#a-resolution-of-20-july-1677-to-van-beuningen-added-2-january-2027-ajbeling-with-ai-agents)).
 
 30 December 2026: the letters of 16 and 19 April set to read by the rule of issue #4889 (words written over the cipher at the time count).
 

@@ -1,6 +1,8 @@
 # meyer1797: 23 cipher letters of the Batavian ministers in Paris, Meyer and (once) Blauw, April 1796 to November 1797
 
-Status: read, all 3,497 words, **from the clear copies of the time**. No first reading is claimed. New here: the code itself, rebuilt from the letters. Andrew Beling, with AI agents, 1-2 January 2027. Independent AI check of all 23 letters, in three parts (N° 2 to 12 of 1797; ten more; N° 1 of 1796). No person has compared the readings with the scans.
+Status: no write-up: the texts were known in clear in their own time (class **already solved**), so there is no page; recorded in the ledgers on 2 January 2027.
+
+State of the work: read, all 3,497 words, **from the clear copies of the time**. No first reading is claimed. New here: the code itself, rebuilt from the letters. Andrew Beling, with AI agents, 1-2 January 2027. Independent AI check of all 23 letters, in three parts (N° 2 to 12 of 1797; ten more; N° 1 of 1796). No person has compared the readings with the scans.
 
 **How good is the key?** By itself it gives 3,247 words (92.9%). That figure only measures how well the key fits the letters it was made from. The fair figure is for a letter that the key has not seen: **2,229 of 3,497 words (63.7%)**, each letter left out in turn.
 
@@ -118,6 +120,12 @@ A second agent, which had not built the key, checked N° 2 to 12 of 1797; anothe
 - **Values that N° 1 of 1796 brought in or changed** are marked by their places (96N1) in [key.tsv](key.tsv): 152 signs are known from this letter only. It also changed 82 older rows, such as 839x and 813o, now *wy*, before *wein*.
 - **92 words are spelled otherwise in the clear copies than in the cipher**, as [reading_by_key.md](reading_by_key.md) has them: *zich* for *zig*, *acht* for *agt*, *echter* for *egter*, *gebracht* for *gebragt*. Where the cipher has *U*, the clear copies of N° 2 and 3 of 1796 write *Ulieden*. In N° 1 of 1796 some thirty more differ (*vermenen*, *vermeenen*; *magt*, *macht*), and words that the cipher runs together stand apart. All these count as read. 24 of the 92 are among the 326 words of the test above.
 - At the cut edge of four pages a word is completed in [ ].
+
+## Transcription doubts
+
+- The two copies agree on 4,652 of 4,656 signs. The other four were looked at again, as said under "Weak points", but these notes do not name them; the contributor was asked to on 2 January 2027.
+- Sign 48 in N° 5 of 1797, 145': the mark is doubtful; its value, *kort*, holds.
+- The maintainers compared the first three cipher lines (30 signs) of N° 5 of 7 November 1796 with the scan and found no difference. They compared no other scan.
 
 ## Not found, and not searched
 

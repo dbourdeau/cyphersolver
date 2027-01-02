@@ -1,6 +1,6 @@
-# gronsveld1753: five letters of the Count of Gronsveld, Dutch envoy at Berlin, 1753 to 1756, in the code of gronsvelt1754
+# gronsvelt1754/gronsveld1753: five letters of the Count of Gronsveld, Dutch envoy at Berlin, 1753 to 1756, in the code of gronsvelt1754
 
-Status: already solved by the office in The Hague, whose clear texts lie beside all five letters; here decoded, not read. Values that do not come from a letter's own clear text give 86 of the 319 cipher words (27.0%). With the whole rebuilt key it is 300 (94.0%), which is a fit. The code is the one found by Brice Dudout in [gronsvelt1754](../gronsvelt1754/NOTES.md) (the States General to Gronsveld, 28 May 1754). New here: three more letter tables of that code, the numbers that call them, and 391 values.
+Status: already solved by the office in The Hague, whose clear texts lie beside all five letters; here decoded, not read. Values that do not come from a letter's own clear text give 86 of the 319 cipher words (27.0%). With the whole rebuilt key it is 300 (94.0%), which is a fit. The code is the one found by Brice Dudout in [gronsvelt1754](../NOTES.md) (the States General to Gronsveld, 28 May 1754). New here: three more letter tables of that code, the numbers that call them, and 391 values. The folder stood at `targets/gronsveld1753` when it was submitted (PR #6191, Andrew Beling); the maintainers moved it here on 2 January 2027, because one key has one entry. The sealed files in `unseen/` keep the old name. The class in `profile.json` is "not read": our checker does not let a folder in which every text is decoded, not read, be classed "already solved".
 
 | letter | subject | files |
 |---|---|---|
@@ -113,7 +113,7 @@ With the clear copy of May 1754 open we first read 31 218 211 205 190 196 as *He
 
 The other came first. Before the clear copy of 3 April was read, its numbers were tried against 452 key files, that of gronsvelt1754 among them, and the result was written down: "neither letter table fits" (of 1747 and 1754). For 1754 that was wrong. His key is partial and the letter changes tables twice, so a score over the whole letter was at the level of chance. We saw the match only after the clear copy was open.
 
-[gronsveld1747](../gronsveld1747/NOTES.md) is another code of the same man. Its letter table agrees with none of those used on 3 April (0 of 32, 0 of 66 and 1 of 48 signs).
+[gronsveld1747](../../gronsveld1747/NOTES.md) is another code of the same man. Its letter table agrees with none of those used on 3 April (0 of 32, 0 of 66 and 1 of 48 signs).
 
 ## Who read it before
 

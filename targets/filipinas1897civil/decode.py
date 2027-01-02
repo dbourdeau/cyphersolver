@@ -6,13 +6,10 @@
 disk   38 numbers stand in a ring in the order 1, 2 ... 21, 38, 37 ... 22. A second ring carries the letters; its steps
        from the letter a are in key_disk.tsv. Heading "Clave 23": the number 23 stands three steps before the letter a.
        Heading "Clave Q en 22": the letter Q stands over the number 22.
-M17    key_m17.tsv, one letter for every number.
-1888   key_1888.tsv, letters for the telegram of 8 March 1888; for that of 7 March every letter moves on four places in
-       the alphabet a b c d e f g h i j k l ll m n ñ o p q r s t u v x y z."""
+The telegram headed "M en 17" (clave17) and the two of 1888 (nuevaecija1888) have other keys and their own sub-folders."""
 import pathlib, re, sys
 H = pathlib.Path(__file__).resolve().parent
 RING = list(range(1, 22)) + list(range(38, 21, -1))
-AL88 = ['a', 'b', 'c', 'd', 'e', 'f', 'g', 'h', 'i', 'j', 'k', 'l', 'll', 'm', 'n', 'ñ', 'o', 'p', 'q', 'r', 's', 't', 'u', 'v', 'x', 'y', 'z']
 
 
 def tsv(f): return [l.split('\t') for l in (H / f).read_text(encoding='utf8').splitlines()[1:]]
@@ -20,8 +17,6 @@ def tsv(f): return [l.split('\t') for l in (H / f).read_text(encoding='utf8').sp
 
 STEP = {int(a): b for a, b, *_ in tsv('key_disk.tsv')}
 POS = {n: i for i, n in enumerate(RING)}
-M17 = {int(a): b for a, b, *_ in tsv('key_m17.tsv')}
-K88 = {int(a): b for a, b, *_ in tsv('key_1888.tsv')}
 
 
 def start(heading):
@@ -41,7 +36,7 @@ def telegrams():
     for b in re.split(r'^## ', (H / 'transcription.txt').read_text(encoding='utf8'), flags=re.M)[1:]:
         head, body = b.split('\n', 1)
         i, key, t = [x.strip() for x in head.split('|')[:3]]
-        out.append((i, key, t, start(key) if t == 'disk' else 4 if '7 March' in head else 0, body.strip()))
+        out.append((i, key, t, start(key), body.strip()))
     return out
 
 
@@ -50,9 +45,7 @@ def runs(body): return [r for r in (re.findall(r'\d+\??', p) for p in re.split(r
 
 def value(t, s, g):
     n = int(g.rstrip('?'))
-    if t == 'disk': return STEP.get((POS[n] - s) % 38) if n in POS else None
-    if t == 'M17': return M17.get(n)
-    return AL88[(AL88.index(K88[n]) + s) % 27] if n in K88 else None
+    return STEP.get((POS[n] - s) % 38) if n in POS else None
 
 
 if __name__ == '__main__':

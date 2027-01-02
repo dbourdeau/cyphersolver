@@ -1,6 +1,8 @@
 # zuno1924: Governor Zuno of Jalisco, with Presidents Obregón and Calles, 1924 and 1925
 
-Status: read. 138 of 138 cipher words (100.0%): 124 straight from the key, 14 with a slip that the clear text of the time puts right. Andrew Beling, with AI agents, 1-2 January 2027. **All three texts were known in the office at the time**: typed clear copies and a clear draft in the same files, PDF pp. 17-19 (1924) and pp. 7, 10-11 (1925), and pencil letters over no. 273. No first reading is claimed. Two copies of the cipher were made, the second without sight of the first, the key or any reading. Independent AI check; no person has compared the readings with the scans.
+Status: no write-up: the texts were known in clear in their own time (class **already solved**), so there is no page; recorded in the ledgers on 2 January 2027.
+
+State of the work: read. 138 of 138 cipher words (100.0%): 124 straight from the key, 14 with a slip that the clear text of the time puts right. Andrew Beling, with AI agents, 1-2 January 2027. **All three texts were known in the office at the time**: typed clear copies and a clear draft in the same files, PDF pp. 17-19 (1924) and pp. 7, 10-11 (1925), and pencil letters over no. 273. No first reading is claimed. Two copies of the cipher were made, the second without sight of the first, the key or any reading. Independent AI check; no person has compared the readings with the scans.
 
 [Reading](reading.md) · [English](translation.md) · [clear text of the time](contemporary.txt) · [output of the key](decryption.txt) · [key](key.tsv) · [word by word](words.tsv) · [copy](transcription.txt) · [second copy](transcription_second.txt) · [doubtful shapes](doubts.tsv)
 
@@ -68,6 +70,10 @@ August 1924: record hq37vq84x of El Colegio de México (https://repositorio.colm
 The other telegrams of August 1924 are in other keys, each in its own folder: [ferreira1924](../ferreira1924/NOTES.md) (San Diego), [dillon1924](../dillon1924/NOTES.md) (London), [carrillo1924](../carrillo1924/NOTES.md) (London, second key), [obregon1924-calles](../obregon1924-calles/NOTES.md) (Hamburg), [gualgarcia1924](../gualgarcia1924/NOTES.md) (Mérida).
 
 Searched on 1 and 2 January 2027, in this repository (targets, catalogue, leads, pull requests and issues) and in the Zenodo papers on Mexican ciphers: no reading of these telegrams. This repository's hunt of 23 December 2026 came first to the files: its list of telegrams held back because a clear copy lies beside them (`research/hunt_2026-12-23/mexico/held.json`) names the record of August 1924, with "Dillon in London", and its README names p. 5 of the record of November 1925 as flagged but not opened. It gives no reading or key for these telegrams.
+
+## Transcription doubts
+
+50 signs have more than one possible shape. Each is in [doubts.tsv](doubts.tsv) with the shapes that the two copies allow, the one taken and why; 3 were settled by the sense. Whether these places were looked at again on the image after the key was known is not stated by the contributor. The maintainers compared no scan: El Colegio de México is not fetched, by rule.
 
 ## Remaining gaps
 

@@ -1,6 +1,6 @@
 # nevers1593_gesvres — Forensic Notes (catalogue #13195)
 
-**Outcome:** `read in part` — **matched to an external published key** (`NeversTurenne.png`, reconstructed by Satoshi Tomokiyo on *Cryptiana* from `BnF fr. 3633, no. 3, f. 3`), **not** any key in `BnF fr. 3995`.
+**Status:** read in part, 40 of 86 signs (46.5%) — **matched to an external published key** (`NeversTurenne.png`, reconstructed by Satoshi Tomokiyo on *Cryptiana* from `BnF fr. 3633, no. 3, f. 3`), **not** any key in `BnF fr. 3995`.
 
 ## Provenance & clear context
 
@@ -61,3 +61,37 @@ Written on **21 August 1593** — **six days before Pierre Barrière (*dit La Ba
 The systematic breakages inside Islands 3–5 (`d1`, `φ`, `φ+`, `3`, `Σ`, `χ`, `A_hook`, `G`, `R`, `L`, `h_dot`) point either to homophone/nomenclator divergence between `fr. 3633` and `fr. 3985` or to rare-glyph ambiguity in `NeversTurenne.png`. Priority follow-up:
 1. Locate a second digitized witness of the **Turenne–Nevers** cipher (`BnF fr. 3612–3634`, `fr. 3974–3994`, or printed editions of `fr. 3633`).
 2. Compare against *Extraict du procez criminel fait à Pierre Barrière dit La Barre* (1593) and *Mémoires de Nevers* vol. 2 (`Gallica bpt6k64451005`, August 1593).
+
+## English
+
+`translation.md`; the reading with its gaps is in `reading.md`. Both were added by the maintainers on 2 January 2027.
+
+## Remaining gaps
+
+- Four runs of the third passage, 27 signs (nos. 30-39, 51-53, 56-62, 80-86) — blocker: no-key-material; the signs are missing in the published table or give no French word. They hold what the man called La Bare is and has done.
+- The two names, Brancaléon (7 of 10 signs) and d'Obespine (6 of 8) — blocker: no-key-material; four signs (`d1`, `phi`, `L`, `h_dot`) have no sure value, and `V` gives *e* where *c* is wanted.
+- Sign 16, an ink blot in *chate[.]uneuf* — blocker: illegible; *a* fits.
+
+## Escalation
+
+- [x] siblings: the contributor names no other letter in this cipher besides the one from which the table was made (BnF fr. 3633, no. 3).
+- [x] clear-pages: the letter itself is in clear; no decipherment on the sheet.
+- [x] known-keys: all 76 keys of BnF fr. 3995 tried by the contributor, none fits; Satoshi Tomokiyo's Turenne-Nevers table does.
+- [x] print: *Mémoires de Nevers*, part 2, table of contents and pp. 387-389 seen in our catalogue work, no letter of this date; the *Extraict du procez* of Barrière not searched.
+- [x] key-rebuild: word searches by the contributor for the open runs gave nothing.
+- [x] retry: the contributor tried every open run again, also with single signs left free, against a list of 43,816 French words, and found nothing. Still to do by hand: a second look at the letter in fr. 3633 and at the rare signs on f. 89v (the BnF has asked us to stop fetching its images).
+
+## Transcription doubts
+
+"Image" means the contributor's look at the Gallica scan. The maintainers compared no sign with the image.
+
+- no. 4 and 83 `d1` - read: open; checked: image (contributor), decode; *n* wanted in Brancaléon.
+- no. 9 `phi` - read: open; checked: image (contributor), decode; no crossbar; *o* wanted.
+- no. 16, blot - read: open; checked: image (contributor), decode; *a* wanted.
+- no. 24 `L` - read: open; checked: image (contributor), decode; a null in the table, but it stands where a *b* is wanted.
+- no. 27 `h_dot` - read: open; checked: image (contributor), decode; *p* with a dot above in the table.
+- nos. 30 and 33 `diam`, `star4` - read: open; checked: image (contributor), decode; nulls in the table, not confirmed here.
+- nos. 38 and 60 `R` - read: open; checked: image (contributor), decode; *i* or *u*.
+- no. 62 `phi+` - read: open; checked: image (contributor), decode; *g* in the table gives no word.
+- nos. 32, 52, 53 `A_hook`, `Sigma`, `chi` - read: open; checked: image (contributor), decode; not in the table.
+- nos. 37, 81 and 85 `G`, `6`, `3` - read: open; checked: image (contributor), decode; they stand only in runs that are not read.

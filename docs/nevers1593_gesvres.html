@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>He calls himself La Bare: a postscript of the Duke of Nevers, 21 August 1593</title>
+<meta name="description" content="A man has news for the King, and the Duke of Nevers puts it in cipher. Six days later a man from Orl&eacute;ans called La Barre was arrested at Melun.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- site:nav -->
+<section class="hero">
+  <div class="cipherstrip" translate="no">S o u 7 ) + A &nbsp; y O &nbsp; d2 &nbsp;&hellip;&nbsp; a A &nbsp; X + o w ) 8 &nbsp; V s t<br>l a &nbsp; b a r e &nbsp; i l &nbsp; a &nbsp;&hellip;&nbsp; d e &nbsp; o r l e a n &nbsp; e s t</div>
+  <p class="kicker">Nevers &#8594; the King&#8217;s secretaries &#183; invented signs &#183; 21 August 1593 &#183; matched with a published key</p>
+  <h1>He calls himself La Bare: a postscript of the Duke of Nevers, 21 August 1593</h1>
+  <p class="sub">Four lines under a letter to the secretary Gesvres. About half of the cipher is deciphered.</p>
+  <p class="meta">Daniel Bourdeau</p>
+</section>
+<main>
+<div class="callout glance">
+<p class="gl-top"><strong>At a glance</strong><span class="gl-res">Deciphered in part: 47% &#183; 40 of 86 signs</span></p>
+<dl>
+<dt>The letter</dt><dd>The Duke of Nevers to &ldquo;Mr de Gievre&rdquo;, taken as the secretary of state Gesvres, from Nevers, 21 August 1593. The letter is in clear; the postscript has three passages in cipher.</dd>
+<dt>Where</dt><dd>BnF, Fran&ccedil;ais 3985, no. 53, f. 89v; our catalogue no. 13195.</dd>
+<dt>The cipher</dt><dd>86 signs of 49 kinds: letters, figures and invented signs. A letter can have several signs.</dd>
+<dt>How the key was found</dt><dd>Satoshi Tomokiyo had rebuilt the cipher of Turenne and Nevers from another letter and published the table. The contributor saw that it fits here.</dd>
+<dt>How much</dt><dd>40 signs stand in words that make sense. Eleven words are whole and sure. Three names are not settled, and four runs with 27 signs are not read.</dd>
+<dt>Credit</dt><dd>Key: Satoshi Tomokiyo. This postscript: Feng-Yi (Hamilton) Wang (<a href="https://github.com/dbourdeau/cyphersolver/pull/6202" rel="noopener">pull request #6202</a>).</dd>
+</dl>
+</div>
+
+<h2 id="text"><span class="num">01</span> What can be read</h2>
+<figure class="creveal" data-src="reveal/nevers1593_gesvres.json"></figure>
+<p>The words in italics are in clear. [&hellip;] is a run of signs that is not read:</p>
+<blockquote lang="fr" translate="no"><p><i>Ung nomme</i> [Brancaleon?] <i>me vient de dire qu&#8217;il est a</i> [Ch&acirc;teauneuf d&#8217;Aubespine?] <i>et qu&#8217;il a apris a</i> [&hellip;] de orlean est [&hellip;] de [&hellip;] et se nome la bare il a [&hellip;] <i>il ma assure voir le Roy bientost et luy f[aire] au long le discours car Je p[ars] demain matin dicy</i></p></blockquote>
+<blockquote><p>A man named [Brancaleon?] has just told me that he is with [Ch&acirc;teauneuf d&#8217;Aubespine?], and that he has learnt at [&hellip;] of Orl&eacute;ans, is [&hellip;] of [&hellip;], and calls himself La Bare; he has [&hellip;]. He assured me that he would see the King soon and tell him the matter at length, for I leave here tomorrow morning.</p></blockquote>
+<p>The names are proposals. Of <i>Brancaleon</i> the key gives 7 of 10 letters; of the second name, after <i>chateauneuf</i>, 6 of 8.</p>
+
+<h2 id="who"><span class="num">02</span> Who was La Bare?</h2>
+<p>On 27 August 1593, six days after this letter, Pierre Barri&egrave;re was arrested at Melun. He came from Orl&eacute;ans, was called La Barre, and had planned to kill King Henri IV. The name, the town and the date fit, so the man of the postscript is very probably Barri&egrave;re.</p>
+<p>But the plot itself is not in the words that we can read. What the man &ldquo;is&rdquo; and what he &ldquo;has&rdquo; stand in the open runs.</p>
+
+<h2 id="key"><span class="num">03</span> The key</h2>
+<p>The Duke of Nevers left a whole volume of keys, BnF Fran&ccedil;ais 3995. The contributor tried all 76, and none fits. Tomokiyo&rsquo;s table comes from a letter in another volume, Fran&ccedil;ais 3633. With it, <i>de orlean est</i> and <i>et se nome la bare il a</i> come out letter by letter, and that leaves no doubt.</p>
+<p>In the contributor&rsquo;s test the table gave better French than each of 5,000 shuffled tables. We did not run that test again.</p>
+
+<h2 id="open"><span class="num">04</span> What is open, and what was not checked</h2>
+<ul>
+<li><b>Four runs</b> of 10, 3, 7 and 7 signs. Some of their signs are not in the table. Others give letters that make no French word, so a value or a sign may be wrong.</li>
+<li><b>Rare signs.</b> Many signs stand only once. Each doubtful one is listed in the notes.</li>
+<li><b>An ink blot</b> covers one letter of <i>chateauneuf</i>.</li>
+<li>The count is in signs. How many words the open runs hold is not known, so we can give no share in words.</li>
+<li>We compared the main values with Tomokiyo&rsquo;s table and counted again. We did not open the manuscript image. No person has checked the signs or the reading.</li>
+</ul>
+<p>Another letter in the same cipher would help most.</p>
+
+<h2 id="sources">Sources</h2>
+<ul>
+<li>BnF, Manuscrits, Fran&ccedil;ais 3985, no. 53, f. 89v: <a href="https://gallica.bnf.fr/ark:/12148/btv1b90606498/f179.item" rel="noopener">Gallica, view 179</a>.</li>
+<li>Satoshi Tomokiyo, Turenne&ndash;Nevers cipher, from BnF Fran&ccedil;ais 3633, no. 3; he also lists this postscript among those with no known decipherment: <a href="https://cryptiana.web.fc2.com/code/league.htm" rel="noopener">Cryptiana, League ciphers</a>.</li>
+<li>Feng-Yi (Hamilton) Wang, <a href="https://github.com/dbourdeau/cyphersolver/pull/6202" rel="noopener">pull request #6202</a>, January 2027.</li>
+</ul>
+<p class="muted">Signs, key, output of the key, reading, English and notes: <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/nevers1593_gesvres"><code translate="no">targets/nevers1593_gesvres</code></a>.</p>
+</main>
+<!-- site:footer -->
+</body>
+</html>

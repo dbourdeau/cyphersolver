@@ -2,6 +2,10 @@
 
 Status: in progress. Partial key rebuilt from the draft; **the whole message was already in clear** in the same volume, so nothing unknown is read here. Not written up yet (no site page).
 
+## Five more letters in this code
+
+Five letters of Gronsveld from Berlin, 1753 to 1756, in the sub-folder [gronsveld1753](gronsveld1753/NOTES.md) (Andrew Beling, PR #6191), use this code and add three more letter tables. The office in The Hague deciphered all five at the time. Without the clear texts the key gives 86 of 319 words, so they are decoded, not read.
+
 ## The document
 
 Nationaal Archief, The Hague, 1.01.02 (States General), inv. 4430, secret minutes of 28 May 1754 ("Min: sec: Not: 28 Mey .1754."). The subject is the trade on the Meuse and the toll office of the Prussians at Well. The destination (Count Gronsvelt, "Heer Grave van Gronsvelt") is inferred from the text; it is not read on the page.

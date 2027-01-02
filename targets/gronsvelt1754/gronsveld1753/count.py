@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Counts for gronsveld1753. python3 count.py [--check]
+"""Counts for gronsvelt1754/gronsveld1753. python3 count.py [--check]
 
 A cipher word is one spelled word or one number of the word lists. For each letter:
   others    words that the values of the OTHER letters (and the key of gronsvelt1754) give, all signs of the word; this is the count
@@ -27,7 +27,7 @@ def rows():
 
 
 def key1754():
-    text = (HERE.parent / 'gronsvelt1754' / 'key.tsv').read_text(encoding='utf-8').splitlines()
+    text = (HERE.parent / 'key.tsv').read_text(encoding='utf-8').splitlines()
     return {r['group']: r['value'] for r in csv.DictReader([x for x in text if x[0] != '#'], delimiter='\t') if r['group'].isdigit()}
 
 

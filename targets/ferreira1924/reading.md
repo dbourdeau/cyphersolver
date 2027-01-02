@@ -1,6 +1,6 @@
 # Reading. { } = in clear on the page; [ ] = the key does not give every letter of the word (words.tsv)
 
-Initials in square brackets stand for private men named in the telegrams; the unedited output of the key is in decryption.txt.
+Initials in square brackets stand for private men named in the telegrams; the output of the key, with their names cut in the same way, is in decryption.txt.
 
 ## no. 393
 

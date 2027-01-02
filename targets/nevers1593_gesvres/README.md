@@ -26,6 +26,7 @@
 
 - `transcription/nevers1593_gesvres.txt` — 86-token (49-type) diplomatic transcription of `f. 89v`
 - `decryption/nevers1593_gesvres.txt` — unedited mechanical decryption via confirmed `key.tsv` entries
+- `reading.md`, `translation.md` — the reading with its gaps, and English (added by the maintainers)
 - `key.tsv` — 49-glyph table anchored to `NeversTurenne.png` (`BnF fr. 3633, no. 3, f. 3`)
 - `replay.py` — reproducible key replay (`docs/_replay.py --check`)
 - `control.py` — official `lang/lm.py` (`fr-1600-letters`, order 4, no spaces) permutation control

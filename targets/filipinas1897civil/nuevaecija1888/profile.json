@@ -1,0 +1,245 @@
+{
+ "schema_version": 1,
+ "target": "filipinas1897civil/nuevaecija1888",
+ "title": "Civil governor of Nueva Ecija to the Governor General, Manila, two telegrams, 7 and 8 March 1888: a table of two-figure numbers, one read",
+ "documents": [
+  {
+   "id": "f8662_im964",
+   "read": "not read",
+   "shelfmark": "National Archives of the Philippines, Manila, Spanish documents, Deportados; microfilm 1504261, FamilySearch image group 007638662, images 963-964",
+   "date": "7 March 1888",
+   "year": 1888,
+   "country": "Philippines",
+   "route": "San Isidro -> Manila",
+   "places": {
+    "from": "San Isidro",
+    "to": "Manila"
+   },
+   "language": "Spanish",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "Clear copy of the office, images 965-966."
+   },
+   "length": {
+    "tokens": 172,
+    "distinct": 47,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "FamilySearch image group 007638662, image 963-964",
+    "image_quality": "fair",
+    "notes": "Copied twice by AI agents, the second time blind; differences settled on enlarged views. 8 numbers marked doubtful. Read in the FamilySearch viewer, free account; no image is included. No person has compared it with the scan."
+   }
+  },
+  {
+   "id": "f8662_im962",
+   "read": "read",
+   "shelfmark": "National Archives of the Philippines, Manila, Spanish documents, Deportados; microfilm 1504261, FamilySearch image group 007638662, image 962",
+   "date": "8 March 1888",
+   "year": 1888,
+   "country": "Philippines",
+   "route": "San Isidro -> Manila",
+   "places": {
+    "from": "San Isidro",
+    "to": "Manila"
+   },
+   "language": "Spanish",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 194,
+    "distinct": 46,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "FamilySearch image group 007638662, image 962",
+    "image_quality": "fair",
+    "notes": "Copied twice by AI agents, the second time blind; differences settled on enlarged views. 2 numbers marked doubtful. Read in the FamilySearch viewer, free account; no image is included. No person has compared it with the scan."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic"
+  ],
+  "summary": "Two-figure numbers, several for a letter. The telegram of 7 March uses the table of 8 March with every letter moved on four places.",
+  "symbol_kind": "digits",
+  "digit_groups": {
+   "width": "1-2",
+   "separation": "mixed"
+  },
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "partly alphabetical",
+  "word_division": "none",
+  "distinct_symbols": 69
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "partial",
+   "found": "before attempt",
+   "used": false,
+   "where": "The telegram of 7 March was solved by the office (clear copy, images 965-966). For that of 8 March: No earlier reading found in the books, articles, records and repository files listed in PRIOR_ART.md. Not seen: Paterno 1910, Corpuz, Wionzek, Aycart, García Carmona 1894, an article on Capiz in Kasarinlan. DECODE, HCPortal and the military archives in Spain not searched."
+  },
+  "inputs": [
+   "images",
+   "cleartext context"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Andrew Beling set the task and the rules. AI agents found the papers, transcribed them, recovered the keys, tested them and wrote the folder. No person has checked the images or the readings.",
+  "tools": [
+   "decode.py",
+   "FamilySearch full-text search and page viewer"
+  ],
+  "models": [
+   "AI agents (model not named)"
+  ],
+  "first_date": "2027-01-02",
+  "last_date": "2027-01-02"
+ },
+ "solution": [
+  {
+   "date": "2027-01-02",
+   "kind": "transcription",
+   "what": "Two copies by AI agents, the second blind; differences settled on enlarged views or left doubtful.",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-02",
+   "kind": "solver",
+   "what": "The table found from the telegram of 8 March 1888, by eye, from the cipher alone.",
+   "result": "worked",
+   "technique": [
+    "manual reconstruction"
+   ]
+  },
+  {
+   "date": "2027-01-02",
+   "kind": "solver",
+   "technique": [
+    "key-structure hypothesis"
+   ],
+   "what": "Telegram of 7 March 1888: the table of the next day moved four places; many numbers have no value from it, and no word is whole.",
+   "result": "partial"
+  },
+  {
+   "date": "2027-01-02",
+   "kind": "verification",
+   "what": "Maintainers: taken out of filipinas1897civil into a folder of its own, because it has its own key. Numbers, key, reading and counts unchanged.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "The table was found from the numbers of the telegram of 8 March alone.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "verification": [
+   "historical consistency"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "ajbeling",
+    "role": "new cipher with solution",
+    "date": "2027-01-02",
+    "note": "Andrew Beling, with AI agents: found the telegrams; transcription, keys, readings and translations. Submitted as part of filipinas1897civil (PR #6169)."
+   },
+   {
+    "who": "contemporary",
+    "role": "prior solution",
+    "date": "1888",
+    "note": "Clerks of the Governor General's office, Manila: clear copy of the telegram of 7 March 1888."
+   }
+  ],
+  "key_file": "key.tsv",
+  "gaps": [
+   {
+    "item": "f8662_im962: 4 words with a letter that the numbers do not give",
+    "blocker": "no-key-material",
+    "detail": "slips, or numbers without a value"
+   },
+   {
+    "item": "f8662_im964: numbers without a value",
+    "blocker": "too-short",
+    "detail": "one telegram only uses the table in this position; its clear copy is known"
+   }
+  ],
+  "fraction_read": 0.4,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "24 of 60 cipher words in two telegrams exact from the numbers as written with the key file: 24 of 28 on 8 March, 0 of 32 on 7 March.",
+  "texts": [
+   {
+    "doc": "f8662_im964",
+    "label": "civil governor of Nueva Ecija, San Isidro to Manila, 7 March 1888",
+    "state": "decoded, not read",
+    "language": "es",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "reading_section": "## f8662_im964 · 7 March 1888 · San Isidro to Manila",
+    "translation": "translation.md",
+    "summary": "An anonymous threat in Tagalog and Ilocano against the towns of San Quintín and Tayug.",
+    "cipher_words": 32,
+    "holes": 32,
+    "read_share": 0.0,
+    "floor_used": false,
+    "cipher_markup": "⟦⟧",
+    "note": "0 of 32 cipher words exact from the key; 0 without a doubtful number. Solved by the office: clear copy of the office, images 965-966."
+   },
+   {
+    "doc": "f8662_im962",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #6169 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2027-01-02",
+     "note": "Plain Spanish telegram; cipher and clear words make one text. 28 cipher words, 4 holes."
+    },
+    "label": "civil governor of Nueva Ecija, San Isidro to Manila, 8 March 1888",
+    "state": "read",
+    "language": "es",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "reading_section": "## f8662_im962 · 8 March 1888 · San Isidro to Manila",
+    "translation": "translation.md",
+    "summary": "Steps taken at Tayug and San Quintín; he thinks that the threats are meant to extort money, and leaves for the place.",
+    "cipher_words": 28,
+    "holes": 4,
+    "read_share": 0.857,
+    "floor_used": false,
+    "cipher_markup": "⟦⟧",
+    "note": "24 of 28 cipher words exact from the key; 24 without a doubtful number."
+   }
+  ]
+ }
+}

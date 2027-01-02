@@ -1,4 +1,4 @@
-"""Standalone non-circular structural control for limantour1893_caslob_sisters (#10821, #10822, #11422).
+"""Standalone non-circular structural control for limantour1893_caslob (#10821, #10822, #11422).
 
 Zero circularity:
 - Reads no target prose, no decoded text, and no financial/target vocabulary.
@@ -9,8 +9,8 @@ Zero circularity:
 - Optionally accepts a path to abc4_exact_page.tsv as argv[1] to rebuild the vector live.
 
 Usage:
-  python control.py
-  python control.py path/to/abc4_exact_page.tsv
+  python control_sisters.py
+  python control_sisters.py path/to/abc4_exact_page.tsv
 """
 import base64
 import csv

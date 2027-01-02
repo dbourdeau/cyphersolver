@@ -36,16 +36,29 @@ def runs():
     return {t: [r for r in R if r] for t, R in out.items()}
 
 
+# Private men named in the telegrams: (text, run, first sign) -> number of signs. Of these words only the first letter is
+# written to decryption.txt and words.tsv (the rest as dots), so that the files do not name them (2 January 2027).
+PRIVATE = {('no. 393', 1, 0): 8, ('no. 393', 1, 8): 7, ('no. 393', 3, 0): 4, ('no. 393', 9, 2): 7, ('SP.F.1007', 3, 12): 7,
+           ('no. 18', 1, 0): 8, ('no. 18', 3, 0): 7, ('no. 18', 9, 38): 8}
+
+
+def mask(t, n, s):
+    """s = output of the key for run n of text t, one letter for each sign."""
+    for (a, b, i), k in PRIVATE.items():
+        if (a, b) == (t, n): s = s[:i + 1] + '.' * (k - 1) + s[i + k:]
+    return s
+
+
 def value(K, t, i, c):
     w = WORDS[t]
     return K.get((w, str(i % 5 + 1) if ('yes' == 'yes') else '-', c))
 
 
 def output():
-    K = key(); o = ['# Output of the key, not corrected. One line for each run of cipher between clear words. ? = no value.']
+    K = key(); o = ['# Output of the key, not corrected. One line for each run of cipher between clear words. ? = no value. Names of private men: first letter and dots.']
     for t, R in runs().items():
         o.append('# == ' + t)
-        o += [''.join({None: '?', '': ''}.get(v, v) for v in (value(K, t, i, c) for i, c in enumerate(r))) for r in R]
+        o += [mask(t, n, ''.join({None: '?', '': ''}.get(v, v) for v in (value(K, t, i, c) for i, c in enumerate(r)))) for n, r in enumerate(R, 1)]
     return '\n'.join(o) + '\n'
 
 
@@ -73,9 +86,12 @@ if __name__ == '__main__':
             i = 0
             for w in Y:
                 u = w['cipher'].split(); o = ''.join({None: '?'}.get(v, v) for v in (value(K, t, i + j, c) for j, c in enumerate(u))); i += len(u)
+                private = (t, n, i - len(u)) in PRIVATE
+                if private: o = o[0] + '.' * (len(u) - 1)
                 assert o == w['key output'], (t, w, o)
                 if w['status'] == 'filler': continue
                 d = next(D[t]); assert fold(d) == fold(w['reading']), (t, d, w)
+                if private: continue   # an initial in the reading; the status was set before the names were shortened
                 assert (o == fold(d)) == (w['status'] == 'key') == ('[' not in d), (t, d, w)
         assert next(D[t], None) is None, (t, 'reading.md has more words')
     for t in list(R) + (['all'] if len(R) > 1 else []):

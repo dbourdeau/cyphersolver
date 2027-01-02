@@ -1,6 +1,6 @@
-# limantour1893_caslob (catalogue #12927 + companion Libro1.18)
+# limantour1893_caslob (catalogue #12927, #10821, #10822, #11422 and the companion Libro1.18)
 
-**Status:** `read` (read with a printed code book; the shifts were recovered from the cipher alone; **31/37** code tokens = **83.8%** decoded verbatim from *The ABC Universal Commercial Electric Telegraphic Code*, 4th edition, 1881, using per-cable Christian-name serial-shift indicators; 6 tokens remain open due to private French supplement words absent from the 1881 book and one anomalous payee code).
+**Status:** read with a printed code book; the shifts were recovered from the cipher alone. **55 of 65** code words (84.6%) in five cables. Ten stay open: `cendre` (4), `montagne` (2), `chantage` and `calomnie`, French words of a private supplement that are not in the book of 1881, the name or word `Constants`, and the payee code `citation`, which gives no sense. The joined-up English is in `reading.md`.
 
 ## System
 
@@ -28,13 +28,29 @@ Plain English words and figures are interspersed unenciphered. Words missing fro
 
 *(10/13 code tokens = 76.9% decoded; 3 open holes: `cendre` x2, `citation` x1 whose `+50` shift `03154 Clergy = "South coast"` is anomalous and likely a private payee override or clerk slip. The three sterling-table entries decode strictly descending to **`£100,000 + £90,000 + £3,000 + £312 = £193,312`**.)*
 
+## The three sister cables (PR #6201)
+
+### `#10821` — `Libro2.420` (12 August 1893, `Henry` = `-100`)
+> **[Action.]** **[cendre: open]** **[It does not appear]** to me a breach at most **[Think.]** **[Matter(s).]** may be **[Subject to]** diverse **[View.]** notwithstanding would be **[Inclined.]** friendly **[Interfere.]** between you and **[cendre: open]** were I— previously **[Advised.]** about probabilities constant **[Accept.]** government's **[View.]** transmitted by Noetz[lin] **[30th day of July]**.
+
+*(Independent confirmation: `wardens` = pluralized `15055 Warden` -> `14955 Voiceless = View.` occurs twice; `cendre` appears twice unchanged under both `Charles = +50` and `Henry = -100`, confirming a fixed private supplement name/firm.)*
+
+### `#10822` — `Libro2.426` (14 August 1893, `Alfred` = `+90`)
+> **[Your telegram to hand]** and will **[WAIT.]** **[Constants: open]** **[View.]** warn you **[Only.]** am strongly solicited on all sides **[Make.]** **[Announce.]** **[Payment in full]** sixes initiative Camacho **[Will.]** confer with you.
+
+*(Clerk transposition `viceregent` = `14898 Vicegerent` + 90 = `14988 WABBLE = WAIT.`; pluralized `verminates` = `14865 Verminate` + 90 = `14955 Voiceless = View.`, sharing the exact destination serial `14955` with `#10821`'s `wardens`. `sixes` is plain English financial slang for Mexico's 6% external gold bonds; `initiative` is plain English.)*
+
+### `#11422` — `Libro6.412` (1 February 1894, `Charles` = `+50`)
+> **[Have private information]** from **[calomnie: open]** confirming unlikelihood American government to **[Take.]** initiative may we **[Expect.]** **[Something.]** from Germany
+
+*(Same indicator `Charles = +50` as `Libro1.18` of 28 June 1893; `initiative` is plain English.)*
+
 ## Files
 
-- `transcription/limantour1893_caslob.txt` — diplomatic transcription of `Libro1.3` and `Libro1.18`
+- `transcription/limantour1893_caslob.txt` — diplomatic transcription of the five cables
 - `decryption/limantour1893_caslob.txt` — unedited mechanical decryption via `key.tsv`
-- `key.tsv` — complete ABC 4th ed. (1881) serial mapping with Archive.org leaf/page citations
-- `replay.py` — reproducible key replay (`docs/_replay.py`)
-- `control.py` — non-circular structural headword-length control test (`PASS`)
-- `NOTES.md` — full forensic notes, scan hashes, visual verification table, and sister cables
-- `profile.json` — machine-readable target profile (`0 unknown`)
-- `SHA256SUMS.txt` — file checksums
+- `reading.md` — joined-up English of each cable, open words in brackets
+- `key.tsv` — the ABC Code entries used, with Archive.org leaf and page
+- `replay.py` — key replay (`docs/_replay.py`)
+- `control.py` (PR #6197) and `control_sisters.py` (PR #6201) — the headword-length controls
+- `NOTES.md`, `profile.json`, `SHA256SUMS.txt`

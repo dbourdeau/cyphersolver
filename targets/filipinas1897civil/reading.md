@@ -2,14 +2,6 @@
 
 Clear text as on the form. ⟦ ⟧ = deciphered passage; [ ] inside it = letter that the key does not give as written; [..] = a word not read; [...] = the page breaks off or the rest was not seen. Accents, capitals and some stops are ours. The heading with the key is left out.
 
-## f8662_im964 · 7 March 1888 · San Isidro to Manila
-
-En este momento digo Gobernador Pangasinan lo que sigue. El Gobernadorcillo San Quintin me trascribe ⟦[c]a[r]t[a] [anón]i[ma]⟧ que ⟦d[i]ce⟧ que preparen ⟦v[o]s[o]t[ro]s⟧ la ⟦v[id]a⟧ en este pueblo de San Quintin porque ⟦e[n] [e]s[t]e [m]es [a]⟧ de llegar la ⟦t[ro]p[a]⟧ que ⟦v[i]e[ne]⟧ de ⟦C[a]gay[an]⟧ todos ⟦[a] c[a]ball[o]⟧ pues debeis de ⟦s[ab]e[r]⟧ que ⟦[Ca]da[n]g⟧ es ⟦h[om]b[r]e⟧ de ⟦B[a]ya[mban]g⟧ y si no hay ⟦vei[n]te [mil]⟧ vuestra ⟦v[i]d[a]⟧ que casa tiene ⟦que[mar]⟧. Dicha ⟦a[m]e[na]z[a]⟧ esa extensiva al pueblo de ⟦T[ay]ug⟧ esa provincia y se ⟦hall[a] [r]ed[a]ctad[a]⟧ Tagalo e ilocano. Lo comunico a V.S. para su conocimiento y para que ⟦gua[r]dia c[i]v[il] p[u]est[o]⟧ mas inmediato se ⟦p[on]g[a]⟧ de ⟦a[c]ue[rdo]⟧ con el de Umingan y ejerzan la debida ⟦v[i]gi[lanc]i[a]⟧. Y lo participo a V.E. quedando en salir para dicho punto si recibiese alguna nueva noticia alarmante relativa al particular.
-
-## f8662_im962 · 8 March 1888 · San Isidro to Manila
-
-Recibido telegrama cifrado V.E. Adoptadas ⟦u[r]gentes medidas necesarias precaución supongo no haber motivo alarma⟧ y ⟦tratarse⟧ de ⟦a[m]enazas para exigir⟧ respetable ⟦cantidad metálico⟧ a pueblos ⟦Tayug⟧ y ⟦San Quintín⟧. Comunicare a V.E. ⟦noticias personalmente ad[q]uiera⟧ pues ⟦salgo⟧ para dicho ⟦pueblo⟧ a cuyo ⟦e[f]ecto⟧ me ⟦pongo⟧ de ⟦acuerdo⟧ con ⟦gobernador Pangasinan⟧.
-
 ## f8662_im932 · 2 April 1896 · Ilagan to Manila
 
 Recibido anoche telegrama de V.E. respecto á asaltos perpetrados por Calingas tengo la honra de manifestar á V.E. que los autores de varios asaltos asecinatos cometidos en la Jurisdiccion de Cabagan por algunos Calingas hace dos meses fueron detenidos y puestos á disposicion del juzgado y se encuentran en la carcel publica de esta Cabecera; otro Calinga que intento matar á unos cristianos del termino de Angadanan en febrero ultimo, fué muerto por la Guardia Civil, porque hizo armas contra un guardia hiriendole en la pierna; respecto á los autores de los crimenes cometidos en Santa Ysabel ultimamente, Colonia situada en este termino Municipal, se les persigue por la Guardia Civil activamente, pero como se trata de una rancheria en masa la de Gitbual, muy numerosa y con intereses encontrados con la mencionada Colonia, y no de desmanes aislados como los referidos mas arriba, ruego V.E. me ⟦autorice para organizar una ba[t]ida en regla y escarmentar⟧ de una ⟦vez⟧ á esa ⟦tribu⟧ que realmente tienen en alarma continua á los Colonos de Santa Ysabel, dandome las instrucciones que estime conveniente
@@ -65,10 +57,6 @@ Aun cuando se ⟦ejerce constante vijilancia en la costa⟧ en vista ⟦telegram
 ## f6208_im182 · 27 August 1897 · Manila to San Juan del Monte
 
 Teniendo noticia de que en ⟦Santolan existe pequeña partida⟧ que tiene ⟦a[t]emoriza[d]os⟧ trabajadores prevenga Comdte Caicedo visite aquel punto y ⟦refuerze⟧ provisionalmente destacamento si datos que reciba le hacen considerarlo conveniente, dándome cuenta de lo que practique.
-
-## f6208_im188 · 28 August 1897 · Manila to Batangas
-
-⟦Invite⟧ hasta ⟦dos mil pesos⟧ en ⟦cartas pago Caja Depósitos⟧ que den hasta con ⟦un diez por ciento⟧ de ⟦bonificación⟧ en su ⟦valor⟧ y mas ⟦baratas⟧ si las hay. En mi carta que lleva vapor Germana doy detalles. Esto hay que hacerlo ⟦antes⟧ doce ⟦septiembre⟧. Cuanto antes ⟦mejor⟧ pues ⟦van a subir⟧. Los ⟦cartas⟧ de ⟦pago⟧ no se ⟦admiten⟧ mas que ⟦en Manila⟧ aun despues de consultar con ⟦Intendente⟧.
 
 ## f9361_im664 · 18 October 1897 · Manila to Cavite
 
