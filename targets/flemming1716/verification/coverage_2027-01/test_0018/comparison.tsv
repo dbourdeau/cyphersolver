@@ -1,0 +1,43 @@
+run	read from the cipher, frozen	guess for a code, frozen	clear copy, files 0039R-0041L	result
+1	[l]a cour du <le Czar>	-	la cour Czarienne	same
+2	<la cour de Prusse>	-	la cour de Pr.	same
+3	wes[t]phal	-	de Westphal	same
+4	[343]	343 = Dannemarc	la cour de Dan.	343: code not in the key; gives Danemark
+5	à [425]	425 = Copenhague	à Copenh.	425: code not in the key; gives Copenhague
+6	sa cour	-	sa cour	same
+7	[132]	132 = le Roi de Pologne / nôtre cour (Saxony-Poland)	de la notre	132: code not in the key
+8	[344]	344 = le Roi de Dannemarc	le Roy de Dan:	344: code not in the key; gives le Roi de Danemark
+9	au [344]	344 = le Roi de Dannemarc	a S. M. D.	344 again
+10	à [425]	425 = Copenhague	a Copenhague	425 again
+11	la cour de [344]	344 = le Roi de Dannemarc	a la cour de Dan.	344 again
+12	à celle du <le Czar>	-	a celle du Cz.	same
+13	[344]	344 = le Roi de Dannemarc	S. M. D.	344 again
+14	au [344]	344 = le Roi de Dannemarc	au Roi de Dan:	344 again
+15	nos maitres	-	nos maitres	same
+16	plessen	-	Mr. de Plessen	same
+17	[284]	284 = Schaffirow (a minister of the Czar)	Mr. Schaphiroff	284: code not in the key; gives Schaphiroff
+18	[240]	240 = le Roi d'Angleterre (George I, Hanover)	Le Roi d'Angl.	240: le Roi d'Angleterre in key v4
+19	[445]	445 = Hannovre	Mr. le C. de Nostiz	445: code not in the key; gives le Comte de Nostiz
+20	heusch	-	Mr. Heusch	same
+21	<Pologne>	-	pol.	same
+22	de nos alliés	-	de nos alliez	same (alliés)
+23	robethon	-	Mr. Robethon	same
+24	[240]	240 = le Roi d'Angleterre (George I, Hanover)	S. M.	240 again
+25	à <la cour de Prusse>	-	a la cour de Prusse	same
+26	heusch	-	Mr. Heusch	same
+27	<le Czar>	-	le Cz.	same
+28	galowkin	-	au C. Gollowkin	same (Galowkin)
+29	berlin	-	icÿ	Berlin: the writer is there; the two papers word it differently
+30	qu'enfin <le Roi de Prusse> ne fît	-	qu'enfin le Roi de Pr. ne fit	same
+31	plus serieuses sur	-	plus serieuses sur	same
+32	de <Pologne>	-	de pol.	same
+33	du <le Czar>	-	a la cour Czarienne	same
+34	territoire de [424]	424 = Dantzig	du territoire de Danzig	territoire de same; 424: Dantzig in key v4
+35	galoviin [?]	-	le C gollowkin	same with 48 = k (key v4)
+36	<le Roi de Prusse>	-	la cour de Pr.	cipher: le Roi de Prusse; the two papers word it differently
+37	<le Roi de Prusse>	-	la dite cour	cipher: le Roi de Prusse; the two papers word it differently
+38	<Kniphausen>	-	Mr. de Kniph.	same
+39	<le Czar>	-	la cour Czarienne	cipher: le Czar; the two papers word it differently
+40	de <Pologne>	-	de pol.	same
+41	<le Roi de Prusse>	-	le Roi de Pr.	same
+42	heusch	-	Mr. Heusch	same
