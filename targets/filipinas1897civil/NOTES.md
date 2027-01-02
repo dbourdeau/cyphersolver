@@ -1,6 +1,6 @@
 # filipinas1897civil: 22 telegrams of Spanish governors in the Philippines, 1888 and 1896 to 1898
 
-Status: read (Andrew Beling, with AI agents, 2 January 2027). 19 telegrams are read, two in part, and one is decoded but not read.
+Status: read in part (Andrew Beling, with AI agents, 2 January 2027). 19 telegrams are read, two in part, and one is decoded but not read.
 
 **What is new and what is not.** 14 of the 22 telegrams have no clear text of the time that we could find (287 cipher words, 261 exact, 90.9%): f8662_im962, f8662_im926, f8662_im927, f8662_im929, f0170_im162, f0170_im185, f6208_im177, f6208_im182, f6208_im188, f9361_im664, f9361_im687, f9361_im692, f8780_im034, f6695_im564. **The other eight were already solved by the office**: letters over the numbers, or a clear copy beside them. For these we add the key and the exact wording of the numbers, not unknown news. All eight were compared with our text word by word. The clear copy contradicts one word: in f8662_im940 the numbers give *pudieran*, the clerk wrote *pudiera*. It is not counted.
 

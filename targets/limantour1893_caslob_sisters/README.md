@@ -1,6 +1,6 @@
 # limantour1893_caslob_sisters (catalogue #10821, #10822, #11422)
 
-**Status:** `read in part` (**24/28** code tokens = **85.7%** decoded verbatim from *The ABC Universal Commercial Electric Telegraphic Code*, 4th edition, 1881, using per-cable Christian-name serial-shift indicators; 4 open tokens across 3 entries: `cendre` x2, `Constants` x1, `calomnie` x1).
+**Status:** `read` (**24/28** code tokens = **85.7%** decoded verbatim from *The ABC Universal Commercial Electric Telegraphic Code*, 4th edition, 1881, using per-cable Christian-name serial-shift indicators; 4 open tokens across 3 entries: `cendre` x2, `Constants` x1, `calomnie` x1).
 
 Sister package to `limantour1893_caslob` (`#12927` `Libro1.3` + companion `Libro1.18`), covering the three previously unclaimed Limantour -> `"Caslob"` (Sir Ernest Cassel, London) copybook cables in CEHM-Carso Fondo CDLIV.
 

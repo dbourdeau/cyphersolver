@@ -5,7 +5,7 @@
   "documents": [
     {
       "id": "Libro2.420",
-      "read": "read in part",
+      "read": "read",
       "shelfmark": "CEHM-Carso, Mexico City, Fondo CDLIV, CDLIV.Copiadores.Ministro-I.1.Libro2.420",
       "date": "12 Aug 1893",
       "year": 1893,
@@ -36,7 +36,7 @@
     },
     {
       "id": "Libro2.426",
-      "read": "read in part",
+      "read": "read",
       "shelfmark": "CEHM-Carso, Mexico City, Fondo CDLIV, CDLIV.Copiadores.Ministro-I.1.Libro2.426",
       "date": "14 Aug 1893",
       "year": 1893,
@@ -67,7 +67,7 @@
     },
     {
       "id": "Libro6.412",
-      "read": "read in part",
+      "read": "read",
       "shelfmark": "CEHM-Carso, Mexico City, Fondo CDLIV, CDLIV.Copiadores.Ministro-I.2.Libro6.412",
       "date": "1 Feb 1894",
       "year": 1894,
@@ -189,10 +189,10 @@
     }
   ],
   "outcome": {
-    "class": "read in part",
+    "class": "read",
     "key": "partial",
-    "method": "key recovered from ciphertext-only",
-    "method_basis": "Under the ABC 4th ed. (1881) name-indicated serial-shift system established on limantour1893_caslob (PR #6197), recovered two new shifts (Henry = -100 on #10821; Alfred = +90 on #10822) and reused Charles = +50 from Libro1.18 on #11422.",
+    "method": "read after matching with key from external sources",
+    "method_basis": "The code book is a printed one, the ABC Code, 4th ed. (1881). Under the ABC 4th ed. (1881) name-indicated serial-shift system established on limantour1893_caslob (PR #6197), recovered two new shifts (Henry = -100 on #10821; Alfred = +90 on #10822) and reused Charles = +50 from Libro1.18 on #11422.",
     "key_evidence": "All three cables rank #1 among all valid shifts on the blind raw-OCR 1-word headword test (Z=+7.51, +7.58, +5.38), independent double-pluralization of 14955 View. (wardens in #10821 and verminates in #10822), and 30th day of July date on a 12 August 1893 cable.",
     "contribution": [
       "transcription",
@@ -241,10 +241,10 @@
     "key_file": "key.tsv",
     "texts": [
       {
-        "doc": "Libro2.420",
+        "doc": "Libro2.420", "reading_review": {"grade": "B", "by": "PR review of #6201 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2027-01-02", "note": "The sense can be followed; the private word cendre and the loose grammar leave doubt. 14 cipher words, 2 holes."},
         "transcription": "transcription/limantour1893_caslob_sisters.txt",
         "decryption": "decryption/limantour1893_caslob_sisters.txt",
-        "state": "read in part",
+        "state": "read",
         "language": "en",
         "cipher_words": 14,
         "holes": 2,
@@ -252,10 +252,10 @@
         "summary": "12 August 1893 cable from Limantour to Ernest Cassel ('Caslob') regarding action with [cendre], diverse views, friendly interference, and accepting government's views transmitted by Noetzlin on 30 July."
       },
       {
-        "doc": "Libro2.426",
+        "doc": "Libro2.426", "reading_review": {"grade": "B", "by": "PR review of #6201 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2027-01-02", "note": "Clear in the main; \"make announce payment in full sixes initiative\" is stiff. 9 cipher words, 1 holes."},
         "transcription": "transcription/limantour1893_caslob_sisters.txt",
         "decryption": "decryption/limantour1893_caslob_sisters.txt",
-        "state": "read in part",
+        "state": "read",
         "language": "en",
         "cipher_words": 9,
         "holes": 1,
@@ -263,10 +263,10 @@
         "summary": "14 August 1893 cable acknowledging Cassel's telegram, waiting for [Constant's] view(s), warning of pressure on all sides to announce payment in full of Mexico's 6% bonds ('sixes'), and saying Camacho will confer with Cassel."
       },
       {
-        "doc": "Libro6.412",
+        "doc": "Libro6.412", "reading_review": {"grade": "A", "by": "PR review of #6201 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2027-01-02", "note": "Good English; only the source of the news stays open. 5 cipher words, 1 holes."},
         "transcription": "transcription/limantour1893_caslob_sisters.txt",
         "decryption": "decryption/limantour1893_caslob_sisters.txt",
-        "state": "read in part",
+        "state": "read",
         "language": "en",
         "cipher_words": 5,
         "holes": 1,

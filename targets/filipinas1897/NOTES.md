@@ -1,6 +1,6 @@
 # filipinas1897: 76 telegrams of the Spanish army and Civil Guard in the Philippines, August 1897 to April 1898
 
-Status: read (Andrew Beling, with AI agents, 2 January 2027). 73 telegrams are read and three are read in part.
+Status: read in part (Andrew Beling, with AI agents, 2 January 2027). 73 telegrams are read and three are read in part.
 
 **What is new.** We found no clear text of the time for any of the 76 telegrams, neither on the forms nor on the images around them (the table of films says which images were seen). Together with the sister folder [filipinas1897civil](../filipinas1897civil/NOTES.md), 90 of the 98 telegrams have none (1,772 cipher words, 1,623 exact, 91.6%). They are all 76 of this folder (the table `telegrams.tsv` lists them) and 14 of the other: f8662_im962, f8662_im926, f8662_im927, f8662_im929, f0170_im162, f0170_im185, f6208_im177, f6208_im182, f6208_im188, f9361_im664, f9361_im687, f9361_im692, f8780_im034, f6695_im564. The offices that received them had the key and read them at the time. We found no earlier reading in the books that we could search ([PRIOR_ART.md](PRIOR_ART.md)).
 

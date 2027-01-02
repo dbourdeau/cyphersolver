@@ -54,7 +54,7 @@ Evaluated directly against Cyphersolver's official **`fr-1600-letters`** period 
 
 ## Historical identification (Pierre Barrière plot)
 
-Written on **21 August 1593** — **six days before Pierre Barrière (*dit La Barre*, natif d'Orléans) was arrested at Melun on 27 August 1593** — this postscript reports the assassination plot against Henri IV relayed to Nevers by **Brancaléon** (agent associated with **Guillaume de L'Aubespine, baron de Châteauneuf**, and Queen Dowager Louise de Vaudémont).
+Written on **21 August 1593** — **six days before Pierre Barrière (*dit La Barre*, natif d'Orléans) was arrested at Melun on 27 August 1593** — this postscript names a man of Orléans who calls himself La Barre, very probably the same man. The plot itself is not in the words read so far. The informant is perhaps **Brancaléon** (agent associated with **Guillaume de L'Aubespine, baron de Châteauneuf**, and Queen Dowager Louise de Vaudémont).
 
 ## Next steps to close the 4 islands
 

@@ -4,7 +4,7 @@
 
 - **Source:** `BnF, Manuscrits, Français 3985, no. 53, f. 89v` (Gallica `btv1b90606498`, view 179), Duke of Nevers → M. de Gesvres (`Mr de Gievre`; endorsed *a mrs de Sancy, de Revol et de Gievre*), **Nevers, 21 August 1593**.
 - **Strict legible confirmed reading:** **40/86 tokens (46.5%)** inside coherent French words (`chate_uneuf`, `de orlean est`, `de`, `et se nome la bare`, `il a`). With inferred ink blot `#16 = a`: **41/86 (47.7%)**; adding unconfirmed table-nulls `diam` (`#30`) and `star4` (`#33`): **43/86 (50.0%)**.
-- **Historical discovery:** Written **six days before Pierre Barrière's arrest at Melun (27 August 1593)**, the postscript warns of the **Pierre Barrière (*dit La Barre*, natif d'Orléans)** assassination plot against Henri IV, relayed to Nevers by **Brancaléon** (associated with **Guillaume de L'Aubespine, baron de Châteauneuf**).
+- **Historical discovery:** Written **six days before Pierre Barrière's arrest at Melun (27 August 1593)**, the postscript names a man of Orléans who calls himself **La Barre**. He is very probably **Pierre Barrière** (*dit La Barre*, natif d'Orléans), who planned to kill Henri IV. The plot itself is not in the words read so far. The names **Brancaléon** and **Châteauneuf d'Aubespine** are proposals: some of their signs are not settled.
 
 ## Reading (with clear framing)
 

@@ -108,7 +108,7 @@
     {
       "date": "2027-01-02",
       "kind": "verification",
-      "what": "Verified historical identity of the 21 August 1593 postscript: Pierre Barriere (dit La Barre, d'Orleans) assassination plot against Henri IV, reported 6 days before his arrest at Melun (27 August 1593) by Brancaleon (associated with the Baron de Chateauneuf).",
+      "what": "Proposed identity of the man 'de orlean' who 'se nome la bare': Pierre Barriere (dit La Barre, of Orleans), arrested at Melun on 27 August 1593, six days after this letter. Inference from the name, the town and the date; the plot is not in the words read.",
       "result": "worked"
     },
     {
@@ -153,7 +153,7 @@
       {
         "who": "agp1p7",
         "role": "solution",
-        "note": "Identified Turenne-Nevers key match on BnF fr. 3985 f. 89v, transcribed 86 tokens, documented Barriere plot (21 Aug 1593), and verified via fr-1600-letters control",
+        "note": "Identified Turenne-Nevers key match on BnF fr. 3985 f. 89v, transcribed 86 tokens, proposed Pierre Barriere as the man called La Bare (21 Aug 1593), and verified via fr-1600-letters control",
         "date": "2027-01-02"
       }
     ],
@@ -172,7 +172,7 @@
     "key_file": "key.tsv",
     "texts": [
       {
-        "doc": "f89v_postscript",
+        "doc": "f89v_postscript", "reading_review": {"grade": "B", "by": "PR review of #6202 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2027-01-02", "note": "Read in part: sentences stand, but open words leave gaps. 86 cipher words, 46 holes."},
         "transcription": "transcription/nevers1593_gesvres.txt",
         "decryption": "decryption/nevers1593_gesvres.txt",
         "state": "read in part",
@@ -180,7 +180,7 @@
         "cipher_words": 86,
         "holes": 46,
         "read_share": 0.4651,
-        "summary": "21 August 1593 postscript reporting the Pierre Barriere (dit La Barre, d'Orleans) assassination plot against Henri IV, relayed via Brancaleon and Baron de Chateauneuf six days before Barriere's arrest at Melun (27 Aug 1593)."
+        "summary": "Postscript of 21 August 1593: an informant, perhaps Brancaleon, has learnt of a man of Orleans who calls himself La Bare, very probably Pierre Barriere, arrested at Melun six days later. What the man intends is not read."
       }
     ],
     "notes": "Strict legible confirmed letter count is 40/86 (46.5%), reported conservatively; 41/86 (47.7%) with inferred blot=a, 43/86 (50.0%) adding table-nulls diam and star4. Second witness of Turenne-Nevers (BnF fr. 3633, no. 3, f. 3 or sibling) needed to resolve the four Passage-3 islands."

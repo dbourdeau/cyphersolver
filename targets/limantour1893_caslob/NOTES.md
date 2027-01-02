@@ -1,6 +1,6 @@
 # limantour1893_caslob — Forensic Notes (catalogue #12927 + companion Libro1.18)
 
-**Outcome:** `read in part` — key recovered from ciphertext-only (**31/37** code tokens = **83.8%** exact ABC 4th ed. 1881 decode across `Libro1.3` and `Libro1.18`, excluding opening shift indicators; **33/39** = **84.6%** including `Edwin` and `Charles`).
+**Outcome:** `read` — read with a printed code book (ABC, 4th ed.); the shifts were recovered from the cipher alone (**31/37** code tokens = **83.8%** exact ABC 4th ed. 1881 decode across `Libro1.3` and `Libro1.18`, excluding opening shift indicators; **33/39** = **84.6%** including `Edwin` and `Charles`).
 
 ## Archival provenance & scan hashes
 

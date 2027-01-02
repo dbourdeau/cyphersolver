@@ -1,6 +1,6 @@
 # limantour1893_caslob_sisters — Forensic Notes (catalogue #10821, #10822, #11422)
 
-**Outcome:** `read in part` — **24/28** code tokens (**85.7%**) decoded verbatim from *The ABC Universal Commercial Electric Telegraphic Code*, 4th ed. (1881), excluding 3 opening Christian-name shift indicators (`Henry`, `Alfred`, `Charles`).
+**Outcome:** `read` — **24/28** code tokens (**85.7%**) decoded verbatim from *The ABC Universal Commercial Electric Telegraphic Code*, 4th ed. (1881), excluding 3 opening Christian-name shift indicators (`Henry`, `Alfred`, `Charles`).
 
 ## Prior-art & collision audit (live 2027-01-02)
 

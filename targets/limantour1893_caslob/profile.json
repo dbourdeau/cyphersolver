@@ -5,7 +5,7 @@
   "documents": [
     {
       "id": "Libro1.3",
-      "read": "read in part",
+      "read": "read",
       "shelfmark": "CEHM-Carso, Mexico City, Fondo CDLIV, CDLIV.Copiadores.Ministro-I.1.Libro1.3",
       "date": "27 Jun 1893",
       "year": 1893,
@@ -36,7 +36,7 @@
     },
     {
       "id": "Libro1.18",
-      "read": "read in part",
+      "read": "read",
       "shelfmark": "CEHM-Carso, Mexico City, Fondo CDLIV, CDLIV.Copiadores.Ministro-I.1.Libro1.18",
       "date": "28 Jun 1893",
       "year": 1893,
@@ -168,10 +168,10 @@
     }
   ],
   "outcome": {
-    "class": "read in part",
+    "class": "read",
     "key": "partial",
-    "method": "key recovered from ciphertext-only",
-    "method_basis": "Recovered Christian-name serial shifts on ABC 4th ed. (1881) directly from ciphertext-only exhaustive shift sweeps; replicated Charles = +50 on 1 Feb 1894 Libro6.412, Henry = -100 on 12 Aug 1893 Libro2.420, and Alfred = +90 on 14 Aug 1893 Libro2.426.",
+    "method": "read after matching with key from external sources",
+    "method_basis": "The code book is a printed one, the ABC Code, 4th ed. (1881). Recovered Christian-name serial shifts on ABC 4th ed. (1881) directly from ciphertext-only exhaustive shift sweeps; replicated Charles = +50 on 1 Feb 1894 Libro6.412, Henry = -100 on 12 Aug 1893 Libro2.420, and Alfred = +90 on 14 Aug 1893 Libro2.426.",
     "key_evidence": "Sterling-table arithmetic sum (£100,000 + £90,000 + £3,000 + £312 = £193,312) on Libro1.18, June 20/30 dates on a 28 June cable, and blind standalone headword-length Z=+12.35 (Libro1.3), Z=+6.70 (Libro2.420), Z=+4.08 (Libro2.426), Z=+5.38 (Libro6.412).",
     "contribution": [
       "transcription",
@@ -215,10 +215,10 @@
     "key_file": "key.tsv",
     "texts": [
       {
-        "doc": "Libro1.3",
+        "doc": "Libro1.3", "reading_review": {"grade": "A", "by": "PR review of #6197 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2027-01-02", "note": "Good English telegram; three private words stay open. 24 cipher words, 3 holes."},
         "transcription": "transcription/limantour1893_caslob.txt",
         "decryption": "decryption/limantour1893_caslob.txt",
-        "state": "read in part",
+        "state": "read",
         "language": "en",
         "cipher_words": 24,
         "holes": 3,
@@ -226,10 +226,10 @@
         "summary": "27 June 1893 cable from Limantour to Ernest Cassel ('Caslob') on export duty on silver after India closed its mints (26 June 1893), Asia's annual demand, and influence on their settlement agreement."
       },
       {
-        "doc": "Libro1.18",
+        "doc": "Libro1.18", "reading_review": {"grade": "B", "by": "PR review of #6197 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2027-01-02", "note": "A clear payment order of £193,312 for 30 June, but the payee and the bank stay open. 13 cipher words, 3 holes."},
         "transcription": "transcription/limantour1893_caslob.txt",
         "decryption": "decryption/limantour1893_caslob.txt",
-        "state": "read in part",
+        "state": "read",
         "language": "en",
         "cipher_words": 13,
         "holes": 3,

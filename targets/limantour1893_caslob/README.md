@@ -1,6 +1,6 @@
 # limantour1893_caslob (catalogue #12927 + companion Libro1.18)
 
-**Status:** `read in part` (key recovered from ciphertext-only; **31/37** code tokens = **83.8%** decoded verbatim from *The ABC Universal Commercial Electric Telegraphic Code*, 4th edition, 1881, using per-cable Christian-name serial-shift indicators; 6 tokens remain open due to private French supplement words absent from the 1881 book and one anomalous payee code).
+**Status:** `read` (read with a printed code book; the shifts were recovered from the cipher alone; **31/37** code tokens = **83.8%** decoded verbatim from *The ABC Universal Commercial Electric Telegraphic Code*, 4th edition, 1881, using per-cable Christian-name serial-shift indicators; 6 tokens remain open due to private French supplement words absent from the 1881 book and one anomalous payee code).
 
 ## System
 
