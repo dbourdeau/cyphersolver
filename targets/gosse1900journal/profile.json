@@ -1,0 +1,181 @@
+{
+  "schema_version": 1,
+  "target": "gosse1900journal",
+  "title": "Gosse 1 Fugao. in Le Journal, 25 August 1900",
+  "documents": [
+    {
+      "id": "1900-08-25",
+      "read": "read",
+      "shelfmark": "BnF JOD-220, Le Journal (Paris), Saturday 25 August 1900, p. 8, Petite Correspondance, headed Gosse 1 Fugao. (bpt6k76232446)",
+      "date": "25 August 1900",
+      "year": 1900,
+      "country": "France",
+      "language": "French",
+      "pages": 1,
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "none"
+        ]
+      },
+      "length": {
+        "tokens": 52,
+        "distinct": 16,
+        "unit": "letters",
+        "measured": true,
+        "file": "transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://gallica.bnf.fr/ark:/12148/bpt6k76232446/f8.item",
+        "image_quality": "good",
+        "notes": "Verified letter-by-letter against the native BnF Gallica IIIF scan (bpt6k76232446/f8)."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "monoalphabetic"
+    ],
+    "summary": "Custom non-shift 16-letter 1-to-1 monoalphabetic substitution (a:a, b:v, c:i, g:t, h:r, i:o, k:u, m:p, o:d, p:n, q:s, s:f, t:m, u:e, v:b, x:x; word division kept).",
+    "symbol_kind": "letters",
+    "distinct_symbols": 16,
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "random",
+    "word_division": "kept"
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "no",
+      "found": "not found",
+      "used": false,
+      "where": "Absent from targets/ and catalogue.json. Previously logged as an unread OCR row (original_id = 10535) in research/audit_2026-12-13_french_shifts/review.tsv where the automated shift pass (sign=-1, offset=24) produced gibberish. Maximum key overlap across all existing targets/*/key.json entries is 2 letters (albert1897tunis)."
+    },
+    "attack": "ciphertext-only",
+    "inputs": [
+      "images",
+      "transcription",
+      "cleartext context"
+    ],
+    "human_role": "João Costa directed the archival discovery, native scan verification, ciphertext-only key recovery, statistical controls, and packaging with Antigravity.",
+    "models": [
+      "Antigravity"
+    ],
+    "first_date": "2027-01-02",
+    "last_date": "2027-01-02"
+  },
+  "solution": [
+    {
+      "date": "2027-01-02",
+      "kind": "solver",
+      "what": "Recovered the custom non-shift 16-letter monoalphabetic substitution from ciphertext-only via simulated annealing over frozen fr-modern.o4.ns, and verified the transcription visually against the native BnF Gallica IIIF scan.",
+      "result": "worked",
+      "technique": [
+        "simulated annealing",
+        "language-model scoring"
+      ]
+    },
+    {
+      "date": "2027-01-02",
+      "kind": "verification",
+      "what": "Deterministic replay (check.py, replay.py: 10/13 exact cipher words, 76.9%; 50/52 exact units, 96.2%; 0 unmarked diffs) and statistical controls (control.py: Ctrl 1 z=+6.69 on fr-modern.o4.ns and z=+8.51 on fr-modern.o5.sp, 0/2000 beats; Ctrl 2 z=+7.16, 0/25 beats on fr-modern.o5.sp).",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "class": "read",
+    "key": "recovered",
+    "method": "key recovered from ciphertext-only",
+    "method_basis": "Custom non-shift 16-letter 1-to-1 monoalphabetic substitution recovered from ciphertext-only reads 10 of 13 cipher words exact (76.9%) and 50 of 52 cipher letters exact (96.2%), with 3 marked single-letter slips.",
+    "key_file": [
+      "key.json"
+    ],
+    "contribution": [
+      "key recovered",
+      "transcription"
+    ],
+    "fraction_read": 0.769,
+    "fraction_read_unit": "words",
+    "fraction_read_method": "measured",
+    "fraction_read_source": "10 of 13 cipher words exact (76.9%); 50 of 52 cipher letters exact (96.2%); 3 marked slips, 0 unmarked diffs.",
+    "verification": [
+      "statistical test",
+      "matched control",
+      "key confirms"
+    ],
+    "validation": {
+      "date": "2027-01-02",
+      "model": "fr-modern.o4.ns / fr-modern.o5.sp",
+      "file": "transcription.txt",
+      "tokens": 52,
+      "types": 16,
+      "tokens_per_type": 3.25,
+      "score": -2.0811,
+      "nulls": {
+        "random_key_o4_ns": {
+          "n": 2000,
+          "mean": -8.1507,
+          "sd": 0.9077,
+          "z": 6.69,
+          "p": 0.0
+        },
+        "random_key_o5_sp": {
+          "n": 2000,
+          "mean": -9.1548,
+          "sd": 0.874,
+          "z": 8.51,
+          "p": 0.0
+        },
+        "matched_gibberish_sa_o5_sp": {
+          "n": 25,
+          "mean": -3.7471,
+          "sd": 0.2841,
+          "max": -3.0614,
+          "z": 7.16,
+          "p": 0.0
+        }
+      },
+      "verdict": "pass",
+      "notes": "Custom non-shift 16-letter monoalphabetic substitution over 52 ciphertext letters (10/13 exact cipher words, 76.9%; 50/52 exact units, 96.2%); real score o4.ns=-2.0811, o5.sp=-1.7139. Ctrl 1 (2000 random keys): o4.ns z=+6.69 (0/2000), o5.sp z=+8.51 (0/2000). Ctrl 2 (25 matched synthetic gibberish ciphertexts via SA on o5.sp): z=+7.16 (0/25)."
+    },
+    "provenance": "contributed",
+    "credits": [
+      {
+        "who": "joaocpst-code",
+        "role": "new cipher with solution",
+        "date": "2027-01-02",
+        "note": "Archival discovery, native BnF scan verification, ciphertext-only key recovery, reading, translation, and statistical controls, with Antigravity; CC BY 4.0 (data/docs) / MIT (scripts)."
+      }
+    ],
+    "gaps": [],
+    "texts": [
+      {
+        "doc": "1900-08-25",
+        "label": "25 August 1900",
+        "transcription": "transcription.txt",
+        "decryption": "decryption.txt",
+        "reading": "reading.md",
+        "translation": "translation.md",
+        "state": "read",
+        "language": "fr",
+        "cipher_words": 13,
+        "holes": 0,
+        "read_share": 0.769,
+        "clear_markup": "{}",
+        "summary": "Short romantic personal notice asking the recipient to open their arms and take their loving lover, mad with desire, signed Viens L."
+      }
+    ],
+    "first_break": true
+  }
+}
