@@ -103,18 +103,21 @@ and a question mark records doubt. The output uses `×` for cancellations and `?
 unknowns. Each output file has one item per input slot. Short strings such as `eh`
 label shapes in the handwriting. They do not quote plaintext letters.
 
-- April has 41 questioned positions. The edges at 571L01, 04 and 05 run into the gutter.
-  The short 571L06 could be a catchword. Both occurrences of `304` at the 573R23–24
-  boundary remain in place. A small raised curl may distinguish several `os` forms.
-- August has 25 questioned positions, including one apparent cancellation. The table
-  leaves 82 active groups unknown. The insert sometimes abbreviates or paraphrases the
-  message. A mismatch can arise from either transcription or from the proposed key.
+April has 41 questioned positions. The edges at 571L01, 04 and 05 run into the gutter.
+The short 571L06 could be a catchword. Both occurrences of `304` at the 573R23–24
+boundary remain in place. A small raised curl may distinguish several `os` forms.
+
+August has 25 questioned positions, including one apparent cancellation. The table
+leaves 82 active groups unknown. The insert sometimes abbreviates or paraphrases the
+message. A mismatch can arise from either transcription or from the proposed key.
+
 - `[ao?]` (573R02.13) - read: *sa*, active; checked: image, decode, insert; not struck, `pa sa`, insert *passa* (choices.tsv, 25 Dec 2026).
 - `zt` (0782R08.4) - read: struck; checked: image, decode, insert; 31 with a bar through it, insert *conferencias* (choices.tsv).
 - `eb?` (574L18.6) - read: left open; checked: image, decode, insert; the image does not settle it.
 - `ahf?` (573R01.19) - read: no value; checked: image, decode; looks like two signs, *da* and a cut *s*.
-- The image review used enlargements. Attributions of cancellations and divisions of
-  compound signs remain provisional. No independent human sign check is claimed.
+
+The image review used enlargements. Attributions of cancellations and divisions of
+compound signs remain provisional. No independent human sign check is claimed.
 
 ## An original key sheet compared, 29 December 2026
 
