@@ -10,7 +10,7 @@ import sys
 
 H = pathlib.Path(__file__).resolve().parent
 ROOT = H.parents[1]
-DATES = ("1891-05-16", "1891-09-22", "1891-09-26")
+DATES = ("1891-05-16", "1891-09-22", "1891-09-26", "1892-09-10")
 AL26 = "abcdefghijklmnopqrstuvwxyz"
 CLEAR_RE = re.compile(r"\{[^}]*\}")
 WORD_RE = re.compile(r"[A-Za-z]+")

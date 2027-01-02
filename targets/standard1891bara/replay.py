@@ -6,8 +6,8 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 DIVIDED = True
 SOURCES = {
     "key": "key.tsv",
-    "transcription": "transcription_1891-05-16.txt, transcription_1891-09-22.txt, transcription_1891-09-26.txt",
-    "reading": "reading_1891-05-16.md, reading_1891-09-22.md, reading_1891-09-26.md",
+    "transcription": "transcription_1891-05-16.txt, transcription_1891-09-22.txt, transcription_1891-09-26.txt, transcription_1892-09-10.txt",
+    "reading": "reading_1891-05-16.md, reading_1891-09-22.md, reading_1891-09-26.md, reading_1892-09-10.md",
 }
 
 _spec = importlib.util.spec_from_file_location("standard1891bara_decode", os.path.join(HERE, "decode.py"))
