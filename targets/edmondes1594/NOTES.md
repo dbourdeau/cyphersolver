@@ -183,7 +183,7 @@ Kept apart: what the clear text says, what the cipher adds, and what is inferenc
   confirmed or contradicted by a parallel text.
   How it was read: from the copy saved on site at the Library of Congress on 14 November 2026 in State Papers Online,
   by AI agents in two independent passes. No person has checked it. The images are licensed and are not included here.
-- **Later.** No later reading of this cipher found in: HMC Salisbury IV (the letter itself; index), V, XIII and XIV
+- **Later, in print.** No reading of this cipher found in: HMC Salisbury IV (the letter itself; index), V, XIII and XIV
   (Internet Archive texts); Birch, *Memoirs of the Reign of Queen Elizabeth* (1754); Birch, *Historical View of the
   Negotiations* (1749; checked upstream in Sept 2026); G. G. Butler, *The Edmondes Papers* (Roxburghe Club, 1913), which
   prints Edmondes's letters of 4, 20 and 30 June and 23 July 1594 but none of 9 July; Tomokiyo, *Cryptiana*
@@ -192,8 +192,11 @@ Kept apart: what the clear text says, what the cipher adds, and what is inferenc
   1593 - December 1594, ed. R. B. Wernham, 1989) was read in part (the list entries for these letters and pp. 236-246,
   from pages saved at the Library of Congress on 14 November 2026; by an AI agent, not checked by a person): it does
   not summarize this letter. Its Brittany section was not seen.
-- **What we add:** the reading of the cipher as the Cecil Papers text prints it, and its key (the base shift and the
-  extra equivalents). This is a solution from the cipher alone; no decipherment or clear copy of this letter is known.
+- **Published before us:** Mark Vladimir Prizmic, *A Caesar shift with substitutes for the vowels*, Zenodo, 26 October 2026 (https://doi.org/10.5281/zenodo.23670796). He
+  gives the same system, a Caesar shift of seven with substitutes, and reads about 97% of the cipher by his count. Our
+  work is of 14 November 2026, as far as our notes show without sight of his paper. We found it only on 2 January 2027: our search had not covered Zenodo.
+- **What we add:** a second, separate solution from the cipher alone, as the Cecil Papers text prints it, with its
+  tests. No decipherment or clear copy of the time is known.
 
 ## 7. Corrections from the independent check (14 Nov 2026), applied here
 

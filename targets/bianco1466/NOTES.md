@@ -44,7 +44,12 @@ The sections below are the record of the work before this reading; the frozen te
     double letters by e-t forms; short words by p-forms; 75 syllables ab-ux written as a, e, c, x and t with marks; a nomenclator of
     about 70 names (Duke of Bourbon, Duke of Nemours, Duke of Brittany, the Bastard of Burgundy, the Bailli of Lyon, the Duchess of
     Savoy, Genoa, Savona, Florentines and so on).
-- **Who read them before.** The letter: Mazzatinti's inventory (1887) calls it "in cifre"; catalogue 1321 (vetted 4 Nov 2026) found no
+- **Who read them before.** Published first by fofr, *Deciphering Giovanni Bianco's 1466 Lyon cipher*, Zenodo, 17 November 2026
+  (https://doi.org/10.5281/zenodo.24317359): all 18 cipher lines, with the key of the same date, 31 August 1465, in Tranchedino's register at
+  Vienna (ÖNB Cod. 2398, f. 47r). Our pairing with the Cremona key is of 12 December 2026, as far as our notes show
+  without sight of that paper.
+  We found it only on 2 January 2027: our search had not covered Zenodo.
+  The letter: Mazzatinti's inventory (1887) calls it "in cifre"; catalogue 1321 (vetted 4 Nov 2026) found no
   decipherment. Not checked: Mandrot, *Dépêches des ambassadeurs milanais en France sous Louis XI et François Sforza* IV
   (1465-1466; 1923), and Vincent Ilardi (ed.), *Dispatches with Related Documents of Milanese Ambassadors in France* III
   (11 March - 29 June 1466; tr. Frank J. Fata, DeKalb 1981). Ilardi III covers the date of this letter, so a printed text or

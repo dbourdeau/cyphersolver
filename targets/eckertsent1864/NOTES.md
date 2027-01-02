@@ -177,10 +177,26 @@ Five values of No. 1 do not come straight from its key file:
 - Wolf, Scout: the book's word is altered in red; the ledger uses wolf and wolves for scouts.
 - Tulip, Period: the book gives Open. Tulip is the full stop of No. 2, and three other No. 1 telegrams use it so (items 8969, 8970, 9034, in the volunteers' text).
 
+## Who read them before us
+
+**At least 45 of the 59 were public before this folder (22 December 2026).** The folder did not say so until 2 January 2027, when they were compared by ledger image, date and wording.
+
+| who | when | telegrams |
+|---|---|---|
+| cipher-lab ([NoAutopilot/cipher-lab](https://github.com/NoAutopilot/cipher-lab), `ciphers/eckert-1864`) | by 10 October 2026 | 26: T01, T04, T05, T06, T08, T19, T20, T21, T22, T23, T24, T25, T27, T28, T29, T32, T34, T35, T36, T37, T38, T39, T42, T43, T44, T45 |
+| undeciphered.ca ([prabal-rje/undeciphered-canada](https://github.com/prabal-rje/undeciphered-canada)) | 24 November 2026 | 14: T02, T07, T08, T10, T15, T30, T40, T41, T46, T47, T48, T49, T50, T58 |
+| Drew Carlson, *War Department sent-cipher ledgers, 1862-1866*, Zenodo | 11 December 2026 (https://doi.org/10.5281/zenodo.25096062), 14 December 2026 (https://doi.org/10.5281/zenodo.25178391) | 8: T07, T08, T09, T13, T16, T17, T54, T59 |
+
+For Carlson, T09 rests only on his description of the orders of 5 November. T08 stands in all three lists and T07 in two. Not every page of undeciphered.ca was opened, so 45 is a lower bound. cipher-lab gives the gist of T18 only; it is not counted. Carlson's version 1.2 also has the complete vocabulary of Book No. 5.
+
+No earlier reading found for T03, T11, T12, T14, T18, T26, T31, T33, T51, T52, T53, T55, T56, T57 (T03 is in clear).
+
 ## In print or not
 
 The coded and the decoded wording of all 59 was searched by script in 277 scan texts on disk: 210 of the army Official Records, 51 of the navy, and 16 other books, among them Bates and volumes I, IV and VII of Lincoln's *Collected Works*. Names were searched as well.
-The names of T01-T17 were also searched in Pitman, L. C. Baker's *History of the United States Secret Service*, Nettie Mudd's *Life* and Dana's *Recollections*; T01 in OR I/36/1 and I/36/3; T20 and T39 in Butler's *Correspondence*, vols. 4 and 5. None of the 59 was found.
+The names of T01-T17 were also searched in Pitman, L. C. Baker's *History of the United States Secret Service*, Nettie Mudd's *Life* and Dana's *Recollections*; T01 in OR I/36/1 and I/36/3; T20 and T39 in Butler's *Correspondence*, vols. 4 and 5. None of the 59 was found word for word.
+
+Found since, on 2 January 2027. Part of T07 is in print: Brigadier General Cook passed the Illinois part of the order on to Colonel Sweet at Chicago on 6 November 1864 (OR I/39/3, p. 678; noted by cipher-lab and by Carlson). The print has the names as *Morrison Maurice* alias *Samuel Ober* and *Thomas Sevia* alias *Oliver Ditson*. For T41, OR II/7, p. 1132, prints another order of Dana's of the same night, 11.30 p.m., to John Odell, to arrest *Beverly* Tucker; so that is very likely the Tucker of T41.
 
 About 50 other telegrams of a shortlist were dropped because the Official Records or other books print them. Their print agrees with the values of the books, so they serve as proofs of the key. This is a match by wording, not word for word.
 

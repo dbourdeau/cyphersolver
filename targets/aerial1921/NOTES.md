@@ -4,6 +4,8 @@ Status: read (Andrew Beling, with AI agents, 14 Dec 2026). 14 of 14 words come o
 
 ## Who read it before
 
+**Published first by Drew Carlson, *Police and army ciphers of the Irish War of Independence, 1920-1921*, version 1.0, Zenodo, 11 December 2026 (https://doi.org/10.5281/zenodo.25100937)**, who reads this telegram (keyword MICHAEL). Our first version is of 14 December 2026, a few days later and, as far as our notes show, without sight of his paper: a second, separate solution. We found it only on 2 January 2027: our search had not covered Zenodo.
+
 No reading is in the file. The Intelligence Officer of the 2nd Southern Division, I.R.A., typed it into his despatch No. 132 to G.H.Q. of 29 Oct 1921 among "messages [that] have been intercepted"; the other messages in that paragraph are in clear and this one is given only in cipher. He adds: "Of course you have already received them from the several Bdes.", so G.H.Q. may have read it from another copy; we have not found one. The rest of the file (IE-MA-CP-05-02-01, 110 pages) was searched by machine-read text for a reading or the keyword, without result. It is not in this repository (catalogue, targets, issues and pull requests searched 14 Dec 2026). The only other police ciphers of this period here are `targets/gowna1920` (Larry Beck; Brandon Murphy) and, in a separate pull request of ours, `nenagh1921` (16 May 1921, keyword PASTURE).
 
 ## Document

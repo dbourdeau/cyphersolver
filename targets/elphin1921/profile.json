@@ -95,9 +95,9 @@
  },
  "conditions": {
   "prior_solution": {
-   "exists": "no",
-   "where": "The O/C North Roscommon Brigade could not read them (15 Aug 1921, IE-MA-CP-04-36 p. 27); no G.H.Q. reply found. Not in the repository (catalogue, targets, issues, pull requests, 22 Dec 2026).",
-   "found": "not found",
+   "exists": "online",
+   "where": "Drew Carlson published the reading (ATHLONE) on Zenodo on 11 Dec 2026 (https://doi.org/10.5281/zenodo.25100937), before our first version of 22 Dec 2026; found on 2 Jan 2027.",
+   "found": "after reading",
    "used": false
   },
   "inputs": [
@@ -242,7 +242,7 @@
   "fraction_read": 0.7,
   "fraction_read_method": "measured",
   "fraction_read_source": "14/20 words come out of key.tsv unchanged (E1 9/13, E2 5/7); docs/_replay.py: 84/90 letters exact, 6 marked; the twelve dummy letters are not text.",
-  "first_break": true,
+  "first_break": false,
   "verification": [
    "matched control",
    "key confirms",
@@ -267,8 +267,15 @@
   ],
   "credits": [
    {
+    "who": "carlson",
+    "role": "prior solution",
+    "date": "2026-12-11",
+    "note": "Published the reading first (Strokestown and Elphin, 11 August 1921, two telegrams, keyword ATHLONE), version 1.0 of 11 Dec 2026.",
+    "source": "https://doi.org/10.5281/zenodo.25100937"
+   },
+   {
     "who": "ajbeling",
-    "role": "new cipher with solution",
+    "role": "solution",
     "note": "with AI agents: found in the Collins Papers, transcribed, tested (missed, 14 Dec 2026), keyword ATHLONE found on a second look (22 Dec 2026), read in part",
     "date": "2026-12-22",
     "source": "pull request (this folder)"
