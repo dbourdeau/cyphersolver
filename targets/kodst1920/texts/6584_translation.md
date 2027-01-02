@@ -4,4 +4,4 @@ Translation of 6584_reading.md (catalogue 6584, disp. 39478, 4 Sep 1920). Square
 
 ## Translation
 
-In the [coming] [days] […]uje […] […] […]ie […] with […] […][m] from Gdańsk, about which immediately give […][ć] [by telegraph] to […]. [Notify] the Latvian and Polish authorities in Li., pitid[…]cz[…] without a [Latvian] visa, prepare liskiej […] litres […] for the […] flight to Riga […] […] necessity of […][ania]. In G[…] D[…] waits for a telegram […]ny […] to Gdańsk. “[…]s gut” ([…] good) or “[einige] Tage […][en]” (a [few] days […][en]) if he is to stop l[…] […].
+In the [coming] [days] […]uje […] […] […]ie […] with […] […][m] from Gdańsk, about which immediately give […][ć] [by telegraph] to […]. [Notify] the Latvian and Polish authorities in Li., pitid[…]cz[…] without a [Latvian] visa, prepare [liskiej] […] litres […] for the […] flight to Riga […] […] necessity of […][ania]. In G[…] D[…] waits for a telegram […]ny […] to Gdańsk. “[…]s gut” ([…] good) or “[einige] Tage […][en]” (a [few] days […][en]) if he is to stop l[…] […].

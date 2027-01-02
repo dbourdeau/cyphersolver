@@ -2,8 +2,9 @@
 """Count the cipher words of kodst1920 twice: by the key alone across all 212 telegrams
 (texts/*_reading.md, using the same counting rule as replay.py, unchanged) and with the
 outgoing transmission drafts (koncepty) on disk for seven telegrams (texts/*_draft.txt,
-listed in clear_words_2026-12-30.tsv). Verify every counted word in its context on disk
-and compare both counts against profile.json.
+listed in clear_words_2026-12-30.tsv). Verify every counted word in its context on disk,
+verify 40% sentence-building states against sentences_20270102.tsv, and compare counts
+against profile.json.
 
 Run from the repository root or this folder:
     python3 targets/kodst1920/recount.py
@@ -83,7 +84,7 @@ def main():
                     draft_holes[f"{doc}:{idx}"] = tok
 
     key_read = key_total - key_holes_total
-    assert (key_read, key_total, key_holes_total) == (4515, 8483, 3968), (key_read, key_total, key_holes_total)
+    assert (key_read, key_total, key_holes_total) == (4495, 8472, 3977), (key_read, key_total, key_holes_total)
     assert len(draft_holes) == 35, len(draft_holes)
 
     cw_rows = read_tsv(HERE / "clear_words_2026-12-30.tsv")
@@ -126,7 +127,7 @@ def main():
     total_added = sum(added_by_doc.values())
     with_clear = key_read + total_added
     holes_left = key_total - with_clear
-    assert (total_added, with_clear, holes_left) == (27, 4542, 3941), (total_added, with_clear, holes_left)
+    assert (total_added, with_clear, holes_left) == (27, 4522, 3950), (total_added, with_clear, holes_left)
 
     print(
         f"kodst1920: by the key alone {key_read}/{key_total} ({key_read/key_total:.4f}, {key_holes_total} holes); "
@@ -138,16 +139,40 @@ def main():
         wc = kr + added_by_doc[doc]
         print(f"  {doc}: key alone {kr}/{w} ({kr/w:.3f}) -> with draft {wc}/{w} ({wc/w:.3f}), +{added_by_doc[doc]}, open {w - wc}")
 
+    sent_rows = {}
+    with open(HERE / "sentences_20270102.tsv", encoding="utf-8") as sf:
+        for sr in csv.DictReader(sf, delimiter="\t"):
+            assert sr["telegram"] not in sent_rows, f"Duplicate {sr['telegram']} in sentences_20270102.tsv"
+            assert sr["verdict"] in ("yes", "in part", "no"), sr
+            assert sr["reason"].strip(), sr
+            sent_rows[sr["telegram"]] = sr
+    assert len(sent_rows) == 137, len(sent_rows)
+    verdict_counts = {v: sum(1 for r in sent_rows.values() if r["verdict"] == v) for v in ("yes", "in part", "no")}
+    assert verdict_counts == {"yes": 1, "in part": 37, "no": 99}, verdict_counts
+
     rd_w = rd_h = rd_kh = rd_n = dnr_n = 0
     for doc, (w, kh) in key_per_doc.items():
         add = added_by_doc.get(doc, 0)
         nh = kh - add
+        sh = round((w - nh) / w, 3)
         t = texts[doc]
         assert (t["cipher_words"], t["holes"]) == (w, nh), (doc, t["cipher_words"], t["holes"], w, nh)
-        assert abs(t["read_share"] - round((w - nh) / w, 3)) <= 0.0005, (doc, t["read_share"], (w - nh) / w)
-        if (w - nh) / w < 0.60 or doc in ("6264", "6398", "6651", "7009", "6666", "6830"):  # these pass 60% but build no sentences (review of PR #5513; the last three by us)
+        assert abs(t["read_share"] - sh) <= 0.0005, (doc, t["read_share"], (w - nh) / w)
+        if doc in sent_rows:
+            assert abs(float(sent_rows[doc]["share"]) - sh) <= 0.0005, (doc, sent_rows[doc]["share"], sh)
+        if (w - nh) / w < 0.40:
             assert t["state"] == "decoded, not read", (doc, t["state"], (w - nh) / w)
             dnr_n += 1
+        elif doc in sent_rows:
+            if sent_rows[doc]["verdict"] == "yes":
+                assert t["state"] == "read in part", (doc, t["state"], sent_rows[doc])
+                rd_n += 1
+                rd_w += w
+                rd_h += nh
+                rd_kh += kh
+            else:
+                assert t["state"] == "decoded, not read", (doc, t["state"], sent_rows[doc])
+                dnr_n += 1
         else:
             assert t["state"] in ("read", "read in part"), (doc, t["state"], (w - nh) / w)
             rd_n += 1
@@ -155,20 +180,20 @@ def main():
             rd_h += nh
             rd_kh += kh
 
-    assert (rd_n, dnr_n) == (55, 157), (rd_n, dnr_n)
-    assert (rd_w - rd_kh, rd_w - rd_h, rd_w, rd_h) == (1340, 1367, 1968, 601), (rd_w - rd_kh, rd_w - rd_h, rd_w, rd_h)
+    assert (rd_n, dnr_n) == (56, 156), (rd_n, dnr_n)
+    assert (rd_w - rd_kh, rd_w - rd_h, rd_w, rd_h) == (1372, 1399, 2031, 632), (rd_w - rd_kh, rd_w - rd_h, rd_w, rd_h)
     print(
-        f"  counted (>=60%, {rd_n} texts): key alone {rd_w - rd_kh}/{rd_w} ({(rd_w - rd_kh)/rd_w:.4f}) -> "
+        f"  counted (>=40% & builds sentences, {rd_n} texts): key alone {rd_w - rd_kh}/{rd_w} ({(rd_w - rd_kh)/rd_w:.4f}) -> "
         f"with drafts {rd_w - rd_h}/{rd_w} ({(rd_w - rd_h)/rd_w:.4f}, {rd_h} holes); "
-        f"excluded (<60%, or no sentences: 6264, 6398, 6651, 7009 and 6666; {dnr_n} texts): decoded, not read"
+        f"excluded (<40% or no whole sentences, {dnr_n} texts): decoded, not read"
     )
     assert out["fraction_read"] == round((rd_w - rd_h) / rd_w, 3), out["fraction_read"]
-    assert "4,515" in out["fraction_read_source"], (
-        "profile.json fraction_read_source must retain key-alone count"
+    assert "1,399 of 2,031" in out["fraction_read_source"] and "4,495 of 8,472" in out["fraction_read_source"], (
+        "profile.json fraction_read_source must report updated counted and key-alone totals"
     )
 
     if "--check" in sys.argv:
-        print("OK: clear_words_2026-12-30.tsv and profile.json agree with texts/*_draft.txt on disk")
+        print("OK: clear_words_2026-12-30.tsv, sentences_20270102.tsv and profile.json agree on disk")
 
 
 if __name__ == "__main__":

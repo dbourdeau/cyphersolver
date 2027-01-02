@@ -2,4 +2,4 @@
 
 ## Reading
 
-Urguje się o […] odpowiedź na tut. nr […] […]. [26] [20] […]/2 [co do] nrów, [liczeb…] i dyslokacji oddziałów Wrangla i bolszewików na fron[cie] krymsk[im] i kaukazkiem. Podać również wiadomości o transportach z Kaukazu na front polsk[i]. Zasadnicze wiadomości poda[ć] [natychmiast] przez radjo, szczegóły raportem
+Urguje się o […] odpowiedź na tut. nr […] […]. [26] [20] […]/2 [co] [do] nrów, [liczeb…] i dyslokacji oddziałów Wrangla i bolszewików na fron[cie] krymsk[im] i kaukazkiem. Podać również wiadomości o transportach z Kaukazu na front polsk[i]. Zasadnicze wiadomości poda[ć] [natychmiast] przez radjo, szczegóły raportem

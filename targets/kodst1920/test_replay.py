@@ -57,5 +57,42 @@ class PartTests(unittest.TestCase):
         self.assertEqual(replay.count('⟨Licentia⟩ // ⟨[Fa]mosus⟩'), (2, 1))
 
 
+class FolderTotalsAndSentencesTests(unittest.TestCase):
+    def test_folder_counts_and_40pct_sentence_table(self):
+        import json
+        prof = json.loads(replay._read('profile.json'))
+        texts = {t['doc']: t for t in prof['outcome']['texts']}
+        self.assertEqual(len(texts), 212)
+        self.assertEqual(replay.key()['3549'], 'ską')
+
+        sent = {r['telegram']: r for r in replay._tsv('sentences_20270102.tsv')}
+        self.assertEqual(len(sent), 137)
+        yes_docs = {d for d, r in sent.items() if r['verdict'] == 'yes'}
+        self.assertEqual(yes_docs, {'6560'})
+
+        draft_added = {}
+        for r in replay._tsv('clear_words_2026-12-30.tsv'):
+            if r.get('decision') == 'counted':
+                d = r['place'].split(':', 1)[0]
+                draft_added[d] = draft_added.get(d, 0) + 1
+
+        tw = tkh = th = rw = rkh = rh = rn = 0
+        for doc in replay.DOCS:
+            body = replay.reading_text(doc)
+            for tok in body.split():
+                if ']' in tok:
+                    self.assertIn('[', tok, f'{doc}: unbalanced closing bracket in {tok!r}')
+            w, kh = replay.count(body)
+            h = kh - draft_added.get(doc, 0)
+            tw += w; tkh += kh; th += h
+            if texts[doc]['state'] in ('read', 'read in part'):
+                rn += 1; rw += w; rkh += kh; rh += h
+
+        self.assertEqual((rn, 212 - rn), (56, 156))
+        self.assertEqual((rw - rkh, rw - rh, rw, rh), (1372, 1399, 2031, 632))
+        self.assertEqual((tw - tkh, tw - th, tw, tkh, th), (4495, 4522, 8472, 3977, 3950))
+        self.assertEqual(prof['outcome']['fraction_read'], 0.689)
+
+
 if __name__ == '__main__':
     unittest.main()

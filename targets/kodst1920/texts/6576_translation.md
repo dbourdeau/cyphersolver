@@ -4,4 +4,4 @@ Translation of 6576_reading.md (catalogue 6576, disp. 38963, 2 Sep 1920). Square
 
 ## Translation
 
-In [Reval] is staying […] […]rn, an officer […]i with a Polish[…] […][port]. He assign[ed] […] […] considerable […] and press […] of Supreme Command[…]. His [passport] […] on 15 September. It is [necessary] to influ[ence] […] the time limit […] […] Poland. […]tache […] […] from Warsaw dae […] […] […]wi an instruction about […]ing Polish[…] […] ata[…] in Rev[al] news. Destro[y] the [telegram] […].
+In [Reval] is staying […] […]rn, an officer […]i with a Polish[…] […][port]. He assign[ed] […] […] considerable […] and press […] of Supreme Command[…]. His [passport] […] on 15 September. It is [necessary] to influ[ence] […] the time limit […] […] Poland. […]tache […] […] from Warsaw [dae] […] […] […]wi an instruction about […]ing Polish[…] […] ata[…] in Rev[al] news. Destro[y] the [telegram] […].

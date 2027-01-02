@@ -7325,10 +7325,10 @@
    "transcription",
    "key recovered"
   ],
-  "fraction_read": 0.695,
+  "fraction_read": 0.689,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "recount.py --check (2 Jan 2027): 1,367 of 1,968 cipher words (69.5%, 601 holes) across the 55 telegrams at or above 60% that build sentences (1,340 of 1,968 by the key and the confirmed values of George Lasry alone, plus 27 words verified against outgoing drafts). The other 157 hold 3,175 of 6,515 (48.7%, 3,340 holes) and are marked decoded, not read. All 212 sheets: 4,515 of 8,483 (53.2%, 3,968 holes) by the key and those values, 4,542 of 8,483 (53.5%) with the drafts. Before George Lasry's fuller readings of 23 telegrams were adopted (George Lasry's requests of 31 December 2026 (research/ww1ciphers_lasry_2026-12-31/requests.md)): recount.py --check (30 Dec 2026, PR #4889 rule, >=60% reading total): 1,167 of 1,665 cipher words (70.1%, 498 holes) across the 46 telegrams at or above 60% that build sentences (1,139 of 1,665 = 68.4%, 526 holes by the key alone, plus 28 outgoing-draft-verified words across texts/{6731,6730,6806,6655,7020}_draft.txt in clear_words_2026-12-30.tsv: 6731 +1 to 9/9, 6730 +2 to 13/13, 6806 +13 to 35/35, 6655 +9 to 30/30, 7020 +3 to 16/19; 6841 unchanged). The other 166 (163 under 60%, including 6559 at 26/45 = 57.8% and 6732 at 3/7 = 42.9%; and 6264, 6398 and 6651, which pass 60% but build no sentences) hold 3,266 of 6,832 cipher words (47.8%, 3,566 holes), are marked decoded, not read, and are excluded from the reading total. Across all 212 sheets combined: 4,405 of 8,497 (51.8%, 4,092 holes) by the key alone and 4,433 of 8,497 (52.2%, 4,064 holes) with outgoing drafts.",
+  "fraction_read_source": "recount.py --check (2 Jan 2027, 40% sentence-building bar, sentences_20270102.tsv): 1,399 of 2,031 cipher words (68.9%, 632 holes) across the 56 telegrams at or above 40% that build sentences (1,372 of 2,031 by the key and the confirmed values of George Lasry alone, plus 27 words verified against outgoing drafts; adds 6560 at 36/64). The other 156 hold 3,123 of 6,441 (48.5%, 3,318 holes) and are marked decoded, not read. All 212 sheets: 4,495 of 8,472 (53.1%, 3,977 holes) by the key and those values, 4,522 of 8,472 (53.4%, 3,950 holes) with the drafts. Before George Lasry's fuller readings of 23 telegrams were adopted (George Lasry's requests of 31 December 2026 (research/ww1ciphers_lasry_2026-12-31/requests.md)): recount.py --check (30 Dec 2026, PR #4889 rule, >=60% reading total): 1,167 of 1,665 cipher words (70.1%, 498 holes) across the 46 telegrams at or above 60% that build sentences (1,139 of 1,665 = 68.4%, 526 holes by the key alone, plus 28 outgoing-draft-verified words across texts/{6731,6730,6806,6655,7020}_draft.txt in clear_words_2026-12-30.tsv: 6731 +1 to 9/9, 6730 +2 to 13/13, 6806 +13 to 35/35, 6655 +9 to 30/30, 7020 +3 to 16/19; 6841 unchanged). The other 166 (163 under 60%, including 6559 at 26/45 = 57.8% and 6732 at 3/7 = 42.9%; and 6264, 6398 and 6651, which pass 60% but build no sentences) hold 3,266 of 6,832 cipher words (47.8%, 3,566 holes), are marked decoded, not read, and are excluded from the reading total. Across all 212 sheets combined: 4,405 of 8,497 (51.8%, 4,092 holes) by the key alone and 4,433 of 8,497 (52.2%, 4,064 holes) with outgoing drafts.",
   "verification": [
    "matched control",
    "key confirms",
@@ -8230,8 +8230,8 @@
     "translation": "texts/7021_translation.md",
     "summary": "Report at once: the [strength] and composition of Wrangel's forces [conducting] the offensive, and of the reserves with their disposition. The Bolshevik forces [on] the [Crimean] [front] by [strength] and numbers of units. The [Bolshevik] forces [present] now in the Caucasus according to the [data] [in hand]. … No draft; read with the recovered key alone.",
     "cipher_words": 54,
-    "holes": 11,
-    "read_share": 0.796,
+    "holes": 12,
+    "read_share": 0.778,
     "note": "Basis: no plaintext of its own; read with the recovered key alone. Lab reading first read by GPT-6.3 Astra (Codex lane), revised by Claude Fable 5.2 (southern lane); cross-provider review by OpenAI GPT-6.2 Sol (Codex): vetted (\"The request for Wrangel's strength and Bolshevik troop information survives replay.\"). Words on open, grade C or disputed units and supplied letters are bracketed."
    },
    {
@@ -8801,8 +8801,8 @@
     "translation": "texts/6579_translation.md",
     "summary": "Bolshevik [sources] report an [advance] on [Perekop] and a [raid] of the 2nd cavalry [Red] army on Melito[p]ol. […] and […] the state of things [on] Wrangel's [front], giving [his] intentions. Give the Bolshevik groupings […] Crimean […]. … No draft; read with the recovered key alone.",
     "cipher_words": 47,
-    "holes": 17,
-    "read_share": 0.638,
+    "holes": 18,
+    "read_share": 0.617,
     "note": "Basis: no plaintext of its own; read with the recovered key alone. Lab reading first read by GPT-6.3 Astra (Codex lane), revised by Claude Fable 5.2 (southern lane); cross-provider review by OpenAI GPT-6.2 Sol (Codex): vetted (\"The English marks the supplied letter in Melitopol and keeps wskiej unparsed.\"). Words on open, grade C or disputed units and supplied letters are bracketed."
    },
    {
@@ -8834,9 +8834,9 @@
     "reading": "texts/6802_reading.md",
     "translation": "texts/6802_translation.md",
     "summary": "The Supreme Command has information [that] on 2 February […]y from […]ci na 2 […] […]ki with [German] [officers] and pod[…]ami, […] […]mi to [Russia]. Reports of the transport of [German] officers and soldiers to [Russia] keep [recurring]. Investigate whether… No draft; read with the recovered key alone.",
-    "cipher_words": 47,
+    "cipher_words": 46,
     "holes": 19,
-    "read_share": 0.596,
+    "read_share": 0.587,
     "note": "Basis: no plaintext of its own; read with the recovered key alone. Lab reading read by Claude Fable 5.2 (Baltic lane); cross-provider review by OpenAI GPT-6.2 Sol (Codex): vetted (\"English marks both the ship narrative and the second dispatch’s damaged request as partial.\"). Words on open, grade C or disputed units and supplied letters are bracketed."
    },
    {
@@ -9022,8 +9022,8 @@
     "translation": "texts/6846_translation.md",
     "summary": "[Commission] […] […] […] [inter-Allied] in […] gives assurances that [Polish] [troops] in [Siberia] will be […]on[…] together with the [Allies]. The [Red] Cross [of Geneva] […] […]ie […]cia [się] [repatriation] of these troops. No draft; read with the recovered key alone.",
     "cipher_words": 28,
-    "holes": 18,
-    "read_share": 0.357,
+    "holes": 17,
+    "read_share": 0.393,
     "note": "Basis: no plaintext of its own; read with the recovered key alone. Lab reading read by GPT-6.3 Astra (Codex lane); cross-provider review by Claude Opus 5.5: vetted (\"connected assurance clause from A/B units; scan, key, brackets, counts and English check out\"). Words on open, grade C or disputed units and supplied letters are bracketed. Unit 7868 (czerwon, grade B) is used in the reading: czerwon-ony gives [czerwony], bracketed because the units give one syllable too many."
    },
    {
@@ -9129,7 +9129,7 @@
    {
     "doc": "6560",
     "label": "6560 · disp. 37904 · Warsaw → Bucharest, 22 Aug 1920",
-    "state": "decoded, not read",
+    "state": "read in part",
     "language": "pl",
     "transcription": [
      "texts/6560_sheet.txt"
@@ -9391,8 +9391,8 @@
     "translation": "texts/7166_translation.md",
     "summary": "An answer is urged, […], to our no. […] […]. [26] [20] […]/2 [about] the numbers, [strength] and dislocation of the units of Wrangel and of the Bolsheviks on the Crimean and the Caucasian front. Give also news of transports from the Caucasus to the Polish front. The main news is to be given [at once] by radio, the details by report No draft; read with the recovered key alone.",
     "cipher_words": 46,
-    "holes": 13,
-    "read_share": 0.717,
+    "holes": 14,
+    "read_share": 0.696,
     "note": "Basis: no plaintext of its own; read with the recovered key alone. Lab reading first read by GPT-6.3 Astra (Codex lane), revised by Claude Fable 5.2 (southern lane); cross-provider review by OpenAI GPT-6.2 Sol (Codex): \"vetted: The wording now distinguishes radio transmission of the main news from details by report.\". Words on open, grade C or disputed units and supplied letters are bracketed."
    },
    {
@@ -9626,8 +9626,8 @@
     "translation": "texts/6393_translation.md",
     "summary": "A Polish press officer, […]colm […]laren […], aged […], is leaving Warsaw for [Riga], sent by Captain […] […]la. […] […]ka no. N. C, […] […]. Polish visa no. [24…79]. […]ony not […]. No draft; read with the recovered key alone.",
     "cipher_words": 32,
-    "holes": 15,
-    "read_share": 0.531,
+    "holes": 16,
+    "read_share": 0.5,
     "note": "Basis: no plaintext of its own; read with the recovered key alone. Lab reading read by GPT-6.3 Astra (Codex lane, test A); cross-provider review by Claude Opus 5.5: \"vetted: Transcription repaired (above). *[Mal]colm [Mc]laren* is now *[…]colm […]laren* in both languages. \"Polish visa\" and \"[…]ka no. N. C\" are carried, and so is \"[…]ony not […]\" for the new *nie*.\". Words on open, grade C or disputed units and supplied letters are bracketed."
    },
    {
@@ -9871,8 +9871,8 @@
     "translation": "texts/6308_translation.md",
     "summary": "According to reports [received], [Latvians] […]ą […] [10] thousand troops in the area of […], transports […] through [Możejki]. Ukrainian [delegates] […] […]ka Tle and […] […] are concluding a convention with Latvia in [Riga]. The Lithuanians are trying to […]g[…] Ło[…] to an action […] [Żeligow…]. Please verify these reports immediately and [report]. No draft; read with the recovered key alone.",
     "cipher_words": 46,
-    "holes": 22,
-    "read_share": 0.522,
+    "holes": 23,
+    "read_share": 0.5,
     "note": "Basis: no plaintext of its own; read with the recovered key alone. Lab reading read by GPT-6.3 Astra (Codex lane, test A); cross-provider review by Claude Opus 5.5: \"vetted: *Ło[…]* is carried (\"to […]g[…] Ło[…] to an action\"), and \"Latvi[…]\" shows the open ending of *Łoty[…]*. Phase 6: 8259 *mo* (B) opens *Możejki* in both languages. The disputed 9588 stays inside a bracket.\". Words on open, grade C or disputed units and supplied letters are bracketed."
    },
    {
@@ -9938,9 +9938,9 @@
     "reading": "texts/6390_reading.md",
     "translation": "texts/6390_translation.md",
     "summary": "Lieutenant […irnb…m] remains, ni h pol [m] has […]. […]ta […] in […] from the B.W. fund. Relations with Engel[…]tem […]o pod[…] […] especially in the event of the [transfer] of the Polish–Bolshevik [negotiations] to [Riga]. […] […]a […] not […ować] the [settlement] of […]i of Wilno through fede[ration] […] Lit[huania] with Pol[and]. No draft; read with the recovered key alone.",
-    "cipher_words": 47,
+    "cipher_words": 44,
     "holes": 24,
-    "read_share": 0.489,
+    "read_share": 0.455,
     "note": "Basis: no plaintext of its own; read with the recovered key alone. Lab reading read by GPT-6.3 Astra (Codex lane, test A); cross-provider review by Claude Opus 5.5: \"vetted: No phase 5b/6 place. R5 fixes made: \"not […]ować the settlement\" keeps the negation, and \"through fede[ration] […] Lit[huania] with Pol[and]\" carries the fragments. The Cribs record the chronology problem (talks already in Riga on 29 October 1920). 4946 stays C and bracketed, as [pertraktacj]i / [negotiations].\". Words on open, grade C or disputed units and supplied letters are bracketed."
    },
    {
@@ -10006,9 +10006,9 @@
     "reading": "texts/6429_reading.md",
     "translation": "texts/6429_translation.md",
     "summary": "Supplementing Supreme Command telegram no. 20[…]/kol. 3, [i.e.] and in reply to telegram no. 42 dated […] […] […]. […] in connection with the […] of troops […] for the arrival of […]a […]entjew in Warsaw and the […]zenie of his […] […]ku on the spot. […]e costs […]y in[…] not […]me ski will be [covered] by Supreme Command. … No draft; read with the recovered key alone.",
-    "cipher_words": 75,
+    "cipher_words": 74,
     "holes": 33,
-    "read_share": 0.56,
+    "read_share": 0.554,
     "note": "Basis: no plaintext of its own; read with the recovered key alone. Lab reading read by GPT-6.3 Astra (Codex lane, test A); cross-provider review by Claude Opus 5.5: \"vetted: \"in connection with the […] of troops\", \"cipher [section]\" (*[sekcji] szyfrowej*, 3562 C still bracketed) and \"/kol. 3\" are carried.\". Words on open, grade C or disputed units and supplied letters are bracketed."
    },
    {
@@ -10234,8 +10234,8 @@
     "translation": "texts/6323_translation.md",
     "summary": "In reply to no. […] […]. Start[ing] on 2 November, in accordance with […] peace[…], the presence on [Polish] [territory] of […] whose [aim] is [armed] struggle against the [Bolsheviks] is […] […]ed. The matter has […]nie […]i here concerning the […] representatives of Wrangel, […] a group of officers przyjechał[…][ć] at […] cannot here. … No draft; read with the recovered key alone.",
     "cipher_words": 78,
-    "holes": 35,
-    "read_share": 0.551,
+    "holes": 34,
+    "read_share": 0.564,
     "note": "Basis: no plaintext of its own; read with the recovered key alone. Lab reading read by GPT-6.3 Astra (Codex lane, test A); cross-provider review by Claude Opus 5.5: \"candidate: R5 fixes made: \"arrived[…] at […] […] cannot here\", \"Officer […] W.\", \"a Ukrain[ian] visa\", \"is […] […]ed\" and \"armed struggle\" (*walkę zbrojną*). Phase 6: 5545 *zbro* (B) opened as *zbrojną*, \"armed\" unbracketed; 3554 (21, C) stays a hole. **Fix:** the phase 5 English adds an unmarked noun. *mających za […] walkę zbrojną* has an unread unit where \"aim\" stands, so write \"whose [aim] is armed struggle\", or \"having […] armed struggle\". Also, the read *ma* before *rzecz* (\"[…]ony ma rzecz\") has no counterpart in \"The matter …\". Carry it, as \"has\" or as the literal *ma*. (the required fixes of the review applied exactly as written)\". Words on open, grade C or disputed units and supplied letters are bracketed."
    },
    {
@@ -10284,9 +10284,9 @@
     "reading": "texts/6307_reading.md",
     "translation": "texts/6307_translation.md",
     "summary": "According to […] reports, […] Latvian […] near […] is the [result] of the Latvian–Lithuanian agreement […] that […] […]mu. The Lat[vians] […] the occupation of […], […] and […]skiej by […] thousand troops […] […] […]. The Lithuanians [inform] the Lat[vian] staff […] […]ie on the basis of [z…onych] [data]. It is necessary without delay [to deny] most[…] […j] […] […] about […] Polish intentions […]ł. … No draft; read with the recovered key alone.",
-    "cipher_words": 74,
-    "holes": 42,
-    "read_share": 0.432,
+    "cipher_words": 73,
+    "holes": 44,
+    "read_share": 0.397,
     "note": "Basis: no plaintext of its own; read with the recovered key alone. Lab reading read by GPT-6.3 Astra (Codex lane, fifth pass); cross-provider review by Claude Opus 5.5: \"vetted: -\". Words on open, grade C or disputed units and supplied letters are bracketed."
    },
    {
@@ -10377,8 +10377,8 @@
     "translation": "texts/6447_translation.md",
     "summary": "[…]tem […owym] […ch] military [plans] […] […] will be from 20 [October] […] […]t Pol[…]n. The purchasing mission is holding back […] [mil…ch]. [Notify] the authorit[ies] [there]. No draft; read with the recovered key alone.",
     "cipher_words": 21,
-    "holes": 14,
-    "read_share": 0.333,
+    "holes": 15,
+    "read_share": 0.286,
     "note": "Basis: no plaintext of its own; read with the recovered key alone. Lab reading read by GPT-6.3 Astra (Codex lane, fifth pass); cross-provider review by Claude Opus 5.5: \"vetted: -\". Words on open, grade C or disputed units and supplied letters are bracketed."
    },
    {
@@ -10496,8 +10496,8 @@
     "translation": "texts/6687_translation.md",
     "summary": "The enemy began to retreat on the [whole] [front…m]. [We took] Grodno from the north. […]a […]wski in […] […m] [raid] reached […]un[…] Lid[a]. No draft; read with the recovered key alone.",
     "cipher_words": 19,
-    "holes": 10,
-    "read_share": 0.474,
+    "holes": 11,
+    "read_share": 0.421,
     "note": "Basis: no plaintext of its own; read with the recovered key alone. Lab reading read by GPT-6.3 Astra (Codex lane, fifth pass); cross-provider review by Claude Opus 5.5: \"vetted: -\". Words on open, grade C or disputed units and supplied letters are bracketed."
    },
    {
@@ -10656,9 +10656,9 @@
     "reading": "texts/6417_reading.md",
     "translation": "texts/6417_translation.md",
     "summary": "In reply to [your] no. […] […]/[…]. In the matter, [as] in […] the Bolsheviks […] […] a protest in Minsk. […]e […] not […]e. After […]ing the [data] (licz[…]) […][ch], [they] will likewise […] be communica[ted]. Jor[…]nski w [officially] [gave] [notice] of the […]ji of Bolshevik forces to the […] front … No matching draft found. Read with the recovered key.",
-    "cipher_words": 93,
+    "cipher_words": 92,
     "holes": 52,
-    "read_share": 0.441,
+    "read_share": 0.435,
     "note": "Basis: no plaintext of its own; read with the recovered key alone. Lab reading GPT-6.3 Astra; cross-provider review by Claude Opus 5.5: \"vetted\". Words on open, grade C or disputed units and supplied letters are bracketed."
    },
    {
@@ -10707,9 +10707,9 @@
     "reading": "texts/6550_reading.md",
     "translation": "texts/6550_translation.md",
     "summary": "The [Kuban] Cossack cavalry regiment, 38 officers, […]0 [other ranks] and 252 […], [left] on [16]/[…] [as] the [12th] and […] transport of Bre[dow]’s men to [the port]. Transport no. […] […][46], train [56]0 w. Commander esk […]ty […]ga[…]. No matching draft found. Read with the recovered key.",
-    "cipher_words": 30,
+    "cipher_words": 29,
     "holes": 17,
-    "read_share": 0.433,
+    "read_share": 0.414,
     "note": "Basis: no plaintext of its own; read with the recovered key alone. Lab reading GPT-6.3 Astra; cross-provider review by Claude Opus 5.5: \"vetted\". Words on open, grade C or disputed units and supplied letters are bracketed."
    },
    {
@@ -10725,8 +10725,8 @@
     "translation": "texts/6576_translation.md",
     "summary": "In [Reval] is staying […] […]rn, an officer […]i with a Polish[…] […][port]. He assign[ed] […] […] considerable […] and press […] of Supreme Command[…]. His [passport] […] on 15 September. It is [necessary] to influ[ence] […] the time limit […] […] Poland. […]tache […] […] from Warsaw dae […] […] […]wi an instruction about […]ing Polish[…] […] ata[…] in Rev[al] news. Destro[y] the [telegram] […]. No matching draft found. Read with the recovered key.",
     "cipher_words": 52,
-    "holes": 35,
-    "read_share": 0.327,
+    "holes": 36,
+    "read_share": 0.308,
     "note": "Basis: no plaintext of its own; read with the recovered key alone. Lab reading GPT-6.3 Astra; cross-provider review by Claude Opus 5.5: \"vetted\". Words on open, grade C or disputed units and supplied letters are bracketed."
    },
    {
@@ -10783,8 +10783,8 @@
     "translation": "texts/6584_translation.md",
     "summary": "In the [coming] [days] […]uje […] […] […]ie […] with […] […][m] from Gdańsk, about which immediately give […][ć] [by telegraph] to […]. [Notify] the Latvian and Polish authorities in Li., pitid[…]cz[…] without a [Latvian] visa, prepare liskiej […] litres […] for the […] flight to Riga […] […] necessity of […][ania]. In G[…] D[…] waits for a telegram […]ny […] to Gdańsk … No matching draft found. Read with the recovered key.",
     "cipher_words": 66,
-    "holes": 31,
-    "read_share": 0.53,
+    "holes": 32,
+    "read_share": 0.515,
     "note": "Basis: no plaintext of its own; read with the recovered key alone. Lab reading GPT-6.3 Astra; cross-provider review by Claude Opus 5.5: \"vetted\". Words on open, grade C or disputed units and supplied letters are bracketed."
    },
    {
@@ -10868,8 +10868,8 @@
     "translation": "texts/6685_translation.md",
     "summary": "Verify the […]ną […] report […] [that] Colonel Wo[…]l [arrived] from Reval at […] for the […]cia […] […] […] of the general staff […]ski, with the [aim] of […]ia […] with Pol[and]. No matching draft found. Read with the recovered key.",
     "cipher_words": 25,
-    "holes": 15,
-    "read_share": 0.4,
+    "holes": 16,
+    "read_share": 0.36,
     "note": "Basis: no plaintext of its own; read with the recovered key alone. Lab reading GPT-6.3 Astra; cross-provider review by Claude Opus 5.5: \"vetted\". Words on open, grade C or disputed units and supplied letters are bracketed."
    },
    {
@@ -11007,9 +11007,9 @@
     "reading": "texts/6681_reading.md",
     "translation": "texts/6681_translation.md",
     "summary": "For Wittek. According to the [available] [data], in the [area] of Minsk the 2nd Bolshevik Army is to be [s][…][ana] with a strength of about […] thousand men, on the line […] Pskov – […] […]i – […] […] Army with a strength of about […] thousand men. From a […]iego source, the 30th Bolshevik Division",
-    "cipher_words": 106,
+    "cipher_words": 105,
     "holes": 33,
-    "read_share": 0.689,
+    "read_share": 0.686,
     "note": "Basis: no plaintext of its own; read with the recovered key alone. Lab reading GPT-6.3 Astra; cross-provider review by Claude Opus 5.5: \"vetted\". Words on open, grade C or disputed units and supplied letters are bracketed."
    },
    {
@@ -11076,8 +11076,8 @@
     "translation": "texts/6289_translation.md",
     "summary": "According to the press Wrangel is withdraw[ing] up to […] thousand soldiers. From Polish [sources], W.’s […] will be quarter[ed] in […] and Greece, the main […] on [Lem][…][ie], […] may be used […] by […]s for […] in the Caucasus … No matching draft found. Read with the recovered key.",
     "cipher_words": 192,
-    "holes": 87,
-    "read_share": 0.547,
+    "holes": 86,
+    "read_share": 0.552,
     "note": "Basis: no plaintext of its own; read with the recovered key alone. Lab reading GPT-6.3 Astra; cross-provider review by Claude Opus 5.5: \"vetted\". Words on open, grade C or disputed units and supplied letters are bracketed."
    },
    {
@@ -11351,9 +11351,9 @@
     "reading": "texts/6371_reading.md",
     "translation": "texts/6371_translation.md",
     "summary": "[…] […]i […]u p pa from Szczecin is to be transported away[…] to […]u. Factories […]tiłowskie […] […] […] […]om [1/4] […]i. French [source]. […] […]. No draft; read with the recovered key alone.",
-    "cipher_words": 24,
+    "cipher_words": 22,
     "holes": 15,
-    "read_share": 0.375,
+    "read_share": 0.318,
     "note": "Basis: no plaintext of its own; read with the recovered key alone. Lab reading read by GPT-6.3 Astra (Codex lane, sixth pass); cross-provider review by Claude Opus 5.5: \"candidate: Transcription: body group 33 reads 78330 on the scan (78?30), unit 41 = 4355 źródło (B): print \"Źródło francuskie\" in Polish and English (\"Source: French\"), recount; phase 8 fill 9567 (Fabryki […]tiłowskie) (the required fixes of the review applied exactly as written)\". Words on open, grade C or disputed units and supplied letters are bracketed."
    }
   ],
@@ -11913,9 +11913,9 @@
     "detail": "Units with no value: 3690, 4121, 4361, 4563, 8210, 8902, 9212; grade C here: 0634 (tam). Bracketed here although the reviewed lab reading prints them (unit graded C in this key, or a letter the key output does not give): [tam]."
    },
    {
-    "item": "7019 [Generał], […]u, […], [maja], [wyjechał], […]owania, [go]",
+    "item": "7019 [Generał], […]u, […], [wyjechał], […]owania, [go]",
     "blocker": "no-key-material",
-    "detail": "Units with no value: 0293, 0895, 1223, 1588, 2166, 2211, 2287, 5207, 6716, 7207, 7395, 8626, 9191, 9255, 9803; grade C here: 4497 (generał), 9869 (go). Bracketed here although the reviewed lab reading prints them (unit graded C in this key, or a letter the key output does not give): [Generał], [maja], [wyjechał], [go]."
+    "detail": "Units with no value: 0293, 0895, 1223, 1588, 2166, 2211, 2287, 5207, 6716, 7207, 7395, 8626, 9191, 9255, 9803; grade C here: 4497 (generał), 9869 (go). Bracketed here although the reviewed lab reading prints them (unit graded C in this key, or a letter the key output does not give): [Generał], [wyjechał], [go]."
    },
    {
     "item": "7170 […], komunikow[…]uje, [byłych], [niemieckich], […enia], arm[ji]",
@@ -12085,7 +12085,7 @@
    {
     "item": "6323 […], Po[czyn]ając, […ami], pokoj[…], [zbrojną], [bolszewikami], [terytorjum], [polskim], […]ony, […]nie, […]i, […]ych, …",
     "blocker": "no-key-material",
-    "detail": "Units with no value: 0001, 0429, 0438, 0562, 0797, 1443, 2982, 3069, 3209, 3330, 3549, 3553, 3554, 3829, 3977, 4876, 5153, 5695, 6365, 6412, 7091, 7161, 7449, 7464, 7814, 7865, 7949, 8094, 8227; grade C here: 0684 (m), 1923 (znajd), 3779 (j), 5750 (ami), 9667 (m). Bracketed here although the reviewed lab reading prints them (unit graded C in this key, or a letter the key output does not give): […ami], [zbrojną], [bolszewikami], [terytorjum], [polskim], [znajduje], [ukraińskim]."
+    "detail": "Units with no value: 0001, 0429, 0438, 0562, 0797, 1443, 2982, 3069, 3209, 3330, 3553, 3554, 3829, 3977, 4876, 5153, 5695, 6365, 6412, 7091, 7161, 7449, 7464, 7814, 7865, 7949, 8094, 8227; grade C here: 0684 (m), 1923 (znajd), 3779 (j), 5750 (ami), 9667 (m). Bracketed here although the reviewed lab reading prints them (unit graded C in this key, or a letter the key output does not give): […ami], [zbrojną], [bolszewikami], [terytorjum], [polskim], [znajduje], [ukraińskim]."
    },
    {
     "item": "6360 [przekazania], De[lau]nay, [Belleville], […u…ne], […], L[…], [lokomotyw], [zdatnych], […]u, [dostarczonych], [Byłoby], [potrzebnych], …",
@@ -12208,7 +12208,7 @@
     "detail": "Units with no value: 0355, 0942, 1290, 1681, 2041, 3151, 3957, 4208, 4696, 5193, 5771, 6991, 7493, 7845, 8358, 9171, 9707, 9721; grade C here: 0383 (zawiadomi), 7872 (besarab), 8370 (iż), 8771 (sa). Bracketed here although the reviewed lab reading prints them (unit graded C in this key, or a letter the key output does not give): [zawiadomiła], [iż], […ygnięcia], [25-go]."
    },
    {
-    "item": "6846 [Komisja], […], między[sojusznic]za, polsk[ie], wojsk[a], [Syberji], aljan[tam]i, […]on[…], [czerwony], gen[e]wski, […]ie, […]cia, …",
+    "item": "6846 […], między[sojusznic]za, polsk[ie], wojsk[a], [Syberji], aljan[tam]i, […]on[…], [czerwony], gen[e]wski, […]ie, […]cia, …",
     "blocker": "no-key-material",
     "detail": "Units with no value: 0208, 0557, 0891, 2334, 2338, 4477, 5087, 5193, 7079, 7417, 8393, 9273. Bracketed here although the reviewed lab reading prints them (unit graded C in this key, or a letter the key output does not give): [się]. Unit 7868 (czerwon, grade B) is used in the reading: czerwon-ony gives [czerwony], bracketed because the units give one syllable too many."
    },
@@ -12395,7 +12395,7 @@
    {
     "item": "6660 [iż], […], […]a, [Petlury], […]nie, […]ości, [udzielenie], rząd[…], [ukraińskemu], pomoc[y], [bolszewikami], spraw[ę], …",
     "blocker": "no-key-material",
-    "detail": "Illegible digits at units 40, 62, 71, 72, 99; units with no value: 0012, 0827, 1354, 1688, 2166, 2376, 2410, 2825, 2930, 3549, 4174, 4666, 4780, 4850, 5087, 5389, 5410, 7418, 7807, 8417, 8441, 9114, 9684; grade C or valued differently by the tables: 0067 (lu), 0978 (się), 0996 (nowo), 1923 (znajd), 2003 (poselstwo), 2215 (ch), 3109 (im), 4497 (generał), 5750 (ami), 6688 (dur), 7827 (ch), 7910 (enie), 8370 (iż), 9869 (go)."
+    "detail": "Illegible digits at units 40, 62, 71, 72, 99; units with no value: 0012, 0827, 1354, 1688, 2166, 2376, 2410, 2825, 2930, 4174, 4666, 4780, 4850, 5087, 5389, 5410, 7418, 7807, 8417, 8441, 9114, 9684; grade C or valued differently by the tables: 0067 (lu), 0978 (się), 0996 (nowo), 1923 (znajd), 2003 (poselstwo), 2215 (ch), 3109 (im), 4497 (generał), 5750 (ami), 6688 (dur), 7827 (ch), 7910 (enie), 8370 (iż), 9869 (go)."
    },
    {
     "item": "6681 [posiadanych], [danych], [r]e[j]onie, [s][…][ana], […], […]i, […]iego, r[e]organizacji, […]u, […]ej, [Rosji], […]e, …",
@@ -12418,7 +12418,7 @@
     "detail": "Units with no value: 0182, 0895, 1443, 1820, 2049, 2218, 2460, 2635, 2676, 3228, 3286, 4129, 4199, 5056, 5993, 7541, 7766, 9269; grade C or valued differently by the tables: 3779 (j), 4497 (generał), 5569 (trzyma), 7047 (prędzej), 9641 (berl), 9659 (j)."
    },
    {
-    "item": "6289 cof[…], […], [źródeł], rozlok[…], […]·, [Lem][…][ie], […]ie, […]ów, operac[j]i, [donosi], […]em, [Ryga]·, …",
+    "item": "6289 cof[…], […], rozlok[…], […]·, [Lem][…][ie], […]ie, […]ów, operac[j]i, [donosi], […]em, [Ryga]·, …",
     "blocker": "no-key-material",
     "detail": "Illegible digits at units 49, 282; units with no value: 0226, 0933, 0950, 1507, 1820, 1853, 2074, 2108, 2272, 2284, 2372, 2585, 2701, 2729, 2889, 3031, 3094, 3110, 3112, 3307, 3490, 3618, 4188, 4323, 4372, 4681, 4711, 4923, 4965, 5269, 5389, 5551, 5631, 5753, 5771, 5814, 5944, 6187, 7082, 7311, 7772, 7778, 7791, 8049, 8125, 8241, 8263, 8396, 8586, 8640, 8905, 9001, 9199, 9366, 9381, 9462, 9528, 9612, 9843; grade C or valued differently by the tables: 0634 (tam), 0684 (m), 0778 (oile), 0896 (oświadcz), 2215 (ch), 3102 (6), 3109 (im), 3197 (em), 4550 (ę), 5652 (ch), 6277 (co), 6640 (ryga), 7479 (czas), 9351 (piln), 9473 (następując), 9659 (j), 9926 (linji)."
    },
