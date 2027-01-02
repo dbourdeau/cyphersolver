@@ -4,6 +4,8 @@ Status: already solved. 76 of 76 cipher words (100.0%): 48 straight from the key
 Found by tox5tox5 (issue #5688, December 2026). Method: key recovered based on adjacent plaintext.
 Catalogue: none.
 
+1 January 2027: 1 more telegram (exp. XI/481.4/12066; 1 read), in the section "Monasterio against the customs administrator, 6 April 1880". The Ministry's clerks read most of it at the time. With the earlier texts of the folder: 99 of 103 cipher words (96.1%).
+
 The War Ministry deciphered the telegram. This folder adds the key and the copy.
 
 [Reading](reading.md) · [English](translation.md) · [transcription](transcription.txt) · [key](key.tsv) · [word by word](words.tsv) · [check](decode.py) · [replay](replay.py)
@@ -74,10 +76,42 @@ The statistical test of the repository (docs/_validate.py, letters of the key al
 ## Transcription doubts
 
 - none settled by guess: the sheets are clerks' copies and the contributor's transcription is kept as posted. Where the signs do not give the word, the word is in the list above, as a hole or as settled by a clear text of the time. No separate search for doubtful signs on the scans was made; "What was checked" says which sheets were compared.
+- none in the telegram of 1880 (exp. 12066): the two copies agree in all 187 numbers
+
+## Monasterio against the customs administrator, 6 April 1880
+
+Added on 1 January 2027 from AHSEDENA exp. XI/481.4/12066. [Reading](reading_12066.md) · [English](translation_12066.md) · [transcription](transcription_12066.txt) · [word by word](words_12066.tsv) · [check](decode_12066.py) · [new values](key_12066.tsv)
+
+**Who read them first:** the clerks of the Ministry of War, in 1880, whose clear texts are in the same file. These are not independent solutions. Key: tox5tox5 (issue #5688), from the Ministry's clear text. What is new here is the match of the telegram with the key, two copies of the cipher, the word-by-word count, and the places named below.
+
+| page | from | place, date | received | clear text of the time | numbers | cipher words | from the key | from the clear text | holes | state |
+|---|---|---|---|---|---|---|---|---|---|---|
+| [12066 pp. 97-98](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_12066.pdf#page=97) | J. O. (or J. D.) Monasterio | Mazatlán, 6 April 1880 | 9 April (sent on from Zacatecas, 8 April) | p. 99 | 187 | 27 | 8 | 15 | 4 | read |
+
+Together: 187 numbers, 27 cipher words, 8 from the key as it stood, 15 more from a clear text of the time, 4 holes (23 of 27, 85.2%).
+
+The sender signs J. O. or J. D. Monasterio; the clerk copied J. D. The key is the one José Ortiz Monasterio used at Mazatlán in August 1879, so it is probably the same officer.
+
+New against the clerk's text: he wrote *sobre este particular*, "on this matter". The numbers give *inco?veniencia ce este m?eado*, so *la inconveniencia de este empleado*, the unsuitability of this employee. That rests on the sentence, so the three words are counted as holes.
+
+Holes (the word that the sentence asks for, and in brackets what the key gives; or the numbers):
+
+- 12066 pp. 97-98: `36 43 36 51 26 88`, *inconveniencia* (inco?veniencia), *de* (ce), *empleado* (m?eado)
+
+Checks:
+
+- The key was run over all the numbers by script (decode_12066.py --check): the counts are in the table. A word with a wrong, missing or extra number is a hole, unless a clear text of the time gives it.
+- An AI agent copied the cipher from the images; a second one copied it again without seeing the first copy, the key or the reading. All 187 numbers agree.
+- A third agent, which had not made the reading, checked the earlier word list and its count, with the images. The count here is stricter than the one it checked: a word that only the sentence supports is now a hole.
+- A further agent, which had made neither the reading nor these files, copied the cipher again, counted from the key files with a script of its own, and compared the words with the clear texts. Its corrections are in the text and the counts above.
+- No person has checked the images or the texts. The printed literature and DECODE were not searched for this telegram.
+
+Credit: Andrew Beling, with AI agents: the find, the copies, the match with the key, the reading and the translation. The key and the Ministry's clerks: see the top of this section. Images: AHSEDENA, Memórica México (linked, not copied).
 
 ## Remaining gaps
 
-- none
+- 12066 pp. 97-98: 36 43 36 51 26 88 (*cucnco*) before *de*, perhaps *cuanto pue-de* - blocker: no-key-material; the Ministry wrote *y está*, which the numbers do not give
+- 12066 pp. 97-98: *inconveniencia*, *de* and *empleado* - blocker: no-key-material; slips, and the Ministry's text paraphrases the place
 
 ## Escalation
 

@@ -2,6 +2,8 @@
 
 Status: read in part, open avenues. Five telegrams of 1877 were added on 28 Dec 2026 and are read (section below). The six of 1878: 187 of 215 cipher words read (87.0%, strict count of 24 Dec 2026; no counted telegram under 60%). The Canales telegrams of exp. 9925 were tried on 24 Dec 2026 (rerun): all are of 1879 and in another number table, so none is a sibling in this key and none is the rectified telegram of 13 July 1878.
 
+1 January 2027: 8 more telegrams (exp. XI/481.4/12099, tomo I; 7 read, 1 read in part), in the section "Eight more telegrams, April to July 1878". The Ministry's clerks read most of them at the time. With the earlier texts of the folder: 455 of 493 cipher words (92.3%).
+
 Six cipher telegrams of General Servando Canales are decoded with
 every slip marked: by the key alone 177 of 215 cipher words sure (82.3%), 34 probable, 4 holes. Two of the six have a decipherment of the
 time in the same file (14 June and 21 June). The pre-registered held-out test **failed its absolute bar** (0.811 < 0.85)
@@ -202,6 +204,47 @@ Words with a slip (in brackets what the numbers give):
 
 The numbers and the clear copies were not compared with the scans in the review. No person has checked them.
 
+## Eight more telegrams, April to July 1878
+
+Added on 1 January 2027 from AHSEDENA exp. XI/481.4/12099, tomo I. [Reading](reading_12099.md) · [English](translation_12099.md) · [transcription](transcription_12099.txt) · [word by word](words_12099.tsv) · [check](decode_12099.py)
+
+**Who read them first:** the clerks of the Ministry of War, in 1878, whose clear texts are in the same file (except for p. 145). These are not independent solutions. Key: Brice Dudout, with AI agents (PR #3082), from a decipherment of the time. What is new here is the match of the telegrams with the key, two copies of the cipher, the word-by-word count, and the places named below.
+
+| page | from | place, date | received | clear text of the time | numbers | cipher words | from the key | from the clear text | holes | state |
+|---|---|---|---|---|---|---|---|---|---|---|
+| [12099-1 p. 8](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_12099_1.pdf#page=8) | Gen. Servando Canales | Mier, April 1878 | 8 April | p. 10 | 48 | 10 | 5 | 4 | 1 | read |
+| [12099-1 p. 39](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_12099_1.pdf#page=39) | Gen. Servando Canales | Matamoros, May 1878 | 29 May | p. 38, which begins in the middle of the text | 233 | 52 | 36 | 15 | 1 | read |
+| [12099-1 p. 58](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_12099_1.pdf#page=58) | Gen. Servando Canales | Matamoros, June 1878 | 22 June, 10.25 a.m. | on the sheet | 41 | 8 | 5 | 3 | 0 | read |
+| [12099-1 p. 63](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_12099_1.pdf#page=63) | Gen. Servando Canales | Matamoros, June 1878 | 23 June | p. 62 | 193 | 38 | 33 | 5 | 0 | read |
+| [12099-1 p. 128](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_12099_1.pdf#page=128) | Gen. Servando Canales | Matamoros, 5 July 1878 | 6 July, 10.15 p.m. | p. 127 | 117 | 29 | 26 | 3 | 0 | read |
+| [12099-1 p. 145](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_12099_1.pdf#page=145) | Gen. R. Cuéllar | Magueyes, 7 July 1878 | 13 July (by way of Matehuala, 12 July) | none in the file; the draft of the answer is on p. 146 | 125 | 23 | 17 | 0 | 6 | read in part |
+| [12099-1 p. 151](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_12099_1.pdf#page=151) | Gen. Servando Canales | Matamoros, 9 July 1878 | 15 July, 11.30 a.m. | p. 149 | 118 | 22 | 20 | 2 | 0 | read |
+| [12099-1 p. 164](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_12099_1.pdf#page=164) | Gen. Servando Canales | Matamoros, 9 July 1878 | 17 July, 6.30 p.m. | p. 163 | 65 | 15 | 10 | 5 | 0 | read |
+
+Together: 940 numbers, 197 cipher words, 152 from the key as it stood, 37 more from a clear text of the time, 8 holes (189 of 197, 95.9%).
+
+New against the clerks' texts:
+
+- p. 145, General Cuéllar, 7 July: no clear copy is in the file, only the draft of the answer (p. 146). General Cuéllar used this key too: two later telegrams of his are in `pairs_9920.txt`. 17 of its 23 cipher words come from the key; the six others have slips or are not settled, so it is read in part.
+- p. 151: the clerk wrote *poco después de medio, pocas habían salido*; the key gives *poco después de medio día habían salido*.
+- p. 128: the clerk wrote *de este lado*; the key gives *por el otro lado*, the Texan side.
+
+Holes (the word that the sentence asks for, and in brackets what the key gives; or the numbers):
+
+- 12099-1 p. 8: *por* (poao)
+- 12099-1 p. 39: *aun* (au)
+- 12099-1 p. 145: *para* (par?a), *proveerme* (poberma), *fondos* (fooados), *guarnicion* (ruarnicion), *hago* (jago), *exigencias* (exigencoas)
+
+Checks:
+
+- The key was run over all the numbers by script (decode_12099.py --check): the counts are in the table. A word with a wrong, missing or extra number is a hole, unless a clear text of the time gives it.
+- An AI agent copied the cipher from the images; a second one copied it again without seeing the first copy, the key or the reading. Over the whole file (34 telegrams) and exp. 9309 they differed in seven places, each looked at again on the enlarged image.
+- A third agent, which had not made the reading, worked out every count of the earlier word list again from the copies and the key files, and compared a sample of its words with the images. The count here is stricter than the one it checked: a word that only the sentence supports is now a hole.
+- A further agent, which had made neither the reading nor these files, copied 13 of the 34 telegrams of the file again, counted from the key files with a script of its own, and compared the words with the clear texts. Its corrections are in the text and the counts above.
+- No person has checked the images or the texts. The printed literature and DECODE were not searched for these telegrams.
+
+Credit: Andrew Beling, with AI agents: the find, the copies, the match with the key, the reading and the translation. The key and the Ministry's clerks: see the top of this section. Images: AHSEDENA, Memórica México (linked, not copied).
+
 ## Remaining gaps
 
 - Four runs, "edocoaoln" (A), "oti" and "64 5 7" (S14), "uae" (S29) - blocker: workable; the figures are as written on the scan, so
@@ -212,6 +255,8 @@ The numbers and the clear copies were not compared with the scans in the review.
   than the 10 the whole target may have at 95% (205 of 215). What would close it: the rectified telegram the ministry
   asked for on 22 July 1878, or Canales's draft. It is not in exp. 9921 or exp. 9925; another file of the series
   XI/481.4 for July-August 1878 may hold it (not searched: the series has no item-level index online that was found).
+- 12099-1 p. 145: 6 of 23 words (*para*, *proveerme*, *fondos*, *guarnición*, *hago*, *exigencias*) - blocker: no-key-material; slips of the sender or the telegraph, and no clear copy is in the file
+- 12099-1 p. 8: 50 3 5 2 (*poao*, for *por*?), and p. 39: 5 4 (*au*, for *aún*?) - blocker: no-key-material; the clear copies have other words there
 
 ## Escalation
 
@@ -256,6 +301,12 @@ With memoricamexico.gob.mx now reachable: exp. 9921 downloaded again (SHA-256 a2
 - 401 (p. 29, *fuerzas*) - read: 401; checked: image, decode, clear text of the time; a slip for 41.
 - 64 (p. 14) - read: 64; checked: image, decode; confirmed as written, outside the table.
 - 98 (p. 13) and 68 (p. 42) - read: 98 and 68; checked: image, decode; confirmed by a person on the review sheet.
+- `32` or `82` or `02`, in `5 32 2` (12099-1 p. 8) - read: 32; checked: image, decode, transcription; squeezed in, the lower loop of the first figure closed; it belongs to *paso*
+- `28` or `38`, in `9 28 4` (12099-1 p. 39) - read: 28; checked: image, decode, transcription; the first figure is retouched; it belongs to *que*, which the clear copy gives
+- `18` or `186`, in `18 6` (12099-1 p. 39) - read: 18; checked: image, decode, transcription; whether a stop stands between 18 and 6; the two copies differ; by the image alone it stays open; it belongs to *demandan*, which the clear copy gives
+- `28` or `285`, in `28 5 30` (12099-1 p. 128) - read: 28; checked: image, decode, transcription; the stop between 28 and 5 is faint; it belongs to *para*
+- `17` or `11`, in `2 17 1` (12099-1 p. 145) - read: 17; checked: image, decode, transcription; a tail from the line above runs through the figure; it belongs to *con*
+- `26` or `20`, in `8 26 9` (12099-1 p. 164) - read: 26; checked: image, decode, transcription; the loop of the 6 is filled with ink; it belongs to *enemigo*
 
 ## Maintainer decisions, 24 Dec 2026
 

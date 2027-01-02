@@ -4,6 +4,8 @@ Status: read. Three telegrams of Canales with 76 enciphered words, one of Genera
 Method: key recovered based on adjacent plaintext.
 Catalogue: none (found in the file of `targets/mierteran1879`).
 
+1 January 2027: 2 more telegrams (exp. XI/481.4/12099, tomo I; 2 read), in the section "Two telegrams of August 1878 in the same key". The Ministry's clerks read most of them at the time. With the earlier texts of the folder: 438 of 446 cipher words (98.2%).
+
 31 December 2026: 1 more telegram (issue #5679; 1 read), in the section "One more telegram of General Cuéllar, April 1882".
 
 Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Operaciones Militares, exp. XI/481.4/9925, on Memórica México: [PDF](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_9925.pdf), 59 pages. No reuse licence was found, so no image is here.
@@ -102,6 +104,10 @@ The two April telegrams were deciphered at the War Ministry. None found for that
 - 45 after "de este me" (p. 34) - read: 45 55 64, "mes, se"; checked: image, decode
 - "15" after 15 in "el dia 15" (p. 34) - read: the number 15 in clear; checked: image, decode (the group before it gives *dia*), copy (p. 35)
 - "33" after "del dia" (p. 34) - read: 33 in clear, 31 in the copy; checked: image, decode (the group before it gives *dia*), copy (p. 36)
+- `76` or `70`, in `77 76 47` (12099-1 p. 244) - read: 76; checked: image, decode, transcription; the tail of a y runs into the second figure; the two copies differ; by the image alone it stays open; it belongs to *reforzado*, which the clear copy gives
+- `32` in `63 32 87` (12099-1 p. 244) - read: 32; checked: image, decode, transcription; the second figure is blotted or corrected; it belongs to *escondido*
+- `49` or `47`, in `25 49 35` (12099-1 p. 258) - read: 49; checked: image, decode, transcription; the top of the second figure was hidden on the screen of one copyist; it belongs to *esta*
+- `74` in `34 74 29` (12099-1 p. 258) - read: 74; checked: image, decode, transcription; a dark mark stands between the two figures; it belongs to *cuarenta*
 
 ## One more telegram of General Cuéllar, April 1882 (issue #5679)
 
@@ -127,9 +133,41 @@ Checks:
 
 Credit: tox5tox5, with Claude (Anthropic) (issue #5679): the copies, the readings and the translations. Images: AHSEDENA, Memórica México (linked, not copied).
 
+## Two telegrams of August 1878 in the same key
+
+Added on 1 January 2027 from AHSEDENA exp. XI/481.4/12099, tomo I. [Reading](reading_12099.md) · [English](translation_12099.md) · [transcription](transcription_12099.txt) · [word by word](words_12099.tsv) · [check](decode_12099.py) · [new values](key_12099.tsv)
+
+**Who read them first:** the clerks of the Ministry of War, in 1878, whose clear texts are in the same file. These are not independent solutions. Key: Pablo Martínez Bernal (issue #3534), from decipherments of the time; tox5tox5 added to it (issue #5249). What is new here is the match of the telegrams with the key, two copies of the cipher, the word-by-word count, and the places named below.
+
+| page | from | place, date | received | clear text of the time | numbers | cipher words | from the key | from the clear text | holes | state |
+|---|---|---|---|---|---|---|---|---|---|---|
+| [12099-1 p. 244](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_12099_1.pdf#page=244) | Gen. Servando Canales | Matamoros, 8 August 1878 | 4.20 p.m. | p. 246, the end only | 62 | 12 | 8 | 3 | 1 | read |
+| [12099-1 p. 258](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_12099_1.pdf#page=258) | Gen. Servando Canales | Matamoros, 14 August 1878 | 16 August, 7 p.m. | p. 259, with a gap | 225 | 50 | 24 | 21 | 5 | read |
+
+Together: 287 numbers, 62 cipher words, 32 from the key as it stood, 24 more from a clear text of the time, 6 holes (56 of 62, 90.3%).
+
+The clerks read both, but for a gap after *casa de un vecino* (p. 258), which is open here too. On p. 244 the clerk wrote *salga*; the numbers give *saldna*, so *saldrá* was perhaps meant: a hole in the count. These are the earliest telegrams of the folder in this key.
+
+Holes (the word that the sentence asks for, and in brackets what the key gives; or the numbers):
+
+- 12099-1 p. 244: *saldra* (saldna)
+- 12099-1 p. 258: `40 35 34 78 64 78 14 15 27 65 85 41 65 32 86 14`
+
+Checks:
+
+- The key was run over all the numbers by script (decode_12099.py --check): the counts are in the table. A word with a wrong, missing or extra number is a hole, unless a clear text of the time gives it.
+- An AI agent copied the cipher from the images; a second one copied it again without seeing the first copy, the key or the reading. Over the whole file (34 telegrams) and exp. 9309 they differed in seven places, each looked at again on the enlarged image.
+- A third agent, which had not made the reading, worked out every count of the earlier word list again from the copies and the key files, and compared a sample of its words with the images. The count here is stricter than the one it checked: a word that only the sentence supports is now a hole.
+- A further agent, which had made neither the reading nor these files, copied 13 of the 34 telegrams of the file again, counted from the key files with a script of its own, and compared the words with the clear texts. Its corrections are in the text and the counts above.
+- No person has checked the images or the texts. The printed literature and DECODE were not searched for these telegrams.
+
+Credit: Andrew Beling, with AI agents: the find, the copies, the match with the key, the reading and the translation. The key and the Ministry's clerks: see the top of this section. Images: AHSEDENA, Memórica México (linked, not copied).
+
 ## Remaining gaps
 
 - 88 87 84 (p. 33) - blocker: open-codes; the table gives ll, o, n; the copy has "alarmantes"
+- 12099-1 p. 258: 40 35 34 78 64 78 14 15 27 65 85 41 65 32 86 14 (*yaellelleazak?adre*), about five words after *casa de un vecino* - blocker: no-key-material; the Ministry left a blank; the sending draft, or the letter of the same day that Canales mentions, would settle it
+- 12099-1 p. 244: 45 35 79 32 84 65 (*saldna*, for *saldrá*?) - blocker: no-key-material; the clear copy has *salga*
 
 ## Escalation
 
