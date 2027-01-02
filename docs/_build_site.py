@@ -295,7 +295,7 @@ def ww1_line(nums, label=''):
             + ', '.join(f'<a href="https://www.ww1ciphers.com/m/{n}">m/{n}</a>' for n in nums) + '</p>')
 def ww1_rest(f, shown=()):
     left = {d: n for d, n in WW1_LINKS.get(f, {}).items() if d not in shown}
-    lines = [ww1_line(n, html.escape(d) if d else 'This target') for d, n in left.items()]
+    lines = [ww1_line(n, html.escape(d) if d else 'Messages of this target') for d, n in left.items()]
     if len(lines) > 12: return [f'<details class="ftext"><summary>{len(lines)} more messages on The WWI Cipher Repository</summary>' + ''.join(lines) + '</details>']
     return lines
 def texts_html(page):
@@ -2027,7 +2027,7 @@ def process(path):
         s = re.sub(r'<!-- cards:start -->.*?<!-- cards:end -->', lambda m: cards, s, flags=re.S)
     # the button under the hero that goes straight to the text
     s = re.sub(r'\n?<p class="readjump">.*?</p><!-- /readjump -->', '', s, flags=re.S)
-    jump = readjump_html(page, lr, tb) if page else ''
+    jump = readjump_html(page, lr, tb if 'id="texts"' in tb else '') if page else ''
     if jump and '<section class="hero">' in s:
         s = re.sub(r'(<section class="hero">.*?</h1>(?:\s*<div class="parties">.*?</div><!-- /parties -->)?)', lambda m: m.group(1) + '\n' + jump, s, count=1, flags=re.S)
     # Keep research invitations separate from the dated text of the write-up.
