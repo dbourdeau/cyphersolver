@@ -179,14 +179,16 @@ def audit(write=False):
     emit(D/'words.tsv', ledger)
     emit(D/'validation.tsv', val)
     unread = {r['doc'] for r in json.loads(read(D/'profile.json'))['outcome']['texts'] if r.get('state')=='decoded, not read'}
-    a,b,l = map(sum,zip(*totals.values()))
-    a -= sum(totals[i][0] for i in unread)
-    b -= sum(totals[i][1] for i in unread)
+    all_a,all_b,l = map(sum,zip(*totals.values()))
+    assert (all_a,all_b) == (100, 236)
+    a = all_a - sum(totals[i][0] for i in unread)
+    b = all_b - sum(totals[i][1] for i in unread)
     print('Whole edition',a,'/',b,'holes',b-a)
     if not write:
         o = json.loads(read(D/'profile.json'))['outcome']
         assert [r['doc'] for r in o['texts']] == ids
-        assert round(a/b,6)==o['fraction_read']
+        expected = round(a/b,6) if b else round(all_a/all_b,6)
+        assert o['fraction_read'] == expected
         for r in o['texts']:
             u,v,_ = totals[r['doc']]
             assert (v,v-u,round(u/v,6))==(r['cipher_words'],r['holes'],r['read_share'])

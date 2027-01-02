@@ -168,10 +168,10 @@
       "transcription",
       "key recovered"
     ],
-    "fraction_read": 0.34,
+    "fraction_read": 0.303571,
     "fraction_read_unit": "words",
     "fraction_read_method": "measured",
-    "fraction_read_source": "words.tsv gives 17 strict occurrences in 50 estimated cipher words in 9219 (read in part). With 663-2-p15 (0 of 6, marked decoded, not read): 17 of 56. No clear heading, punctuation group or duplicate.",
+    "fraction_read_source": "No document is counted as read (both 9219, 17 of 50, and 663-2-p15, 0 of 6, are decoded, not read). Across all decoded documents combined, words.tsv gives 17 strict occurrences in 56 estimated cipher words (30.4%). No clear heading, punctuation group or duplicate.",
     "key_file": "key.json",
     "key_evidence": "Ciphertext-only 10-row recovery on unmodified Blind Pass 1 of 9219 alone (controls.py) and fixed-table transfer to blind holdout 663-2-p15 (scores.py, transfer.json).",
     "verification": [

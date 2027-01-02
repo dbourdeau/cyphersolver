@@ -265,10 +265,10 @@
         }
       }
     ],
-    "fraction_read": 0.347222,
+    "fraction_read": 0.358491,
     "fraction_read_unit": "words",
     "fraction_read_method": "measured",
-    "fraction_read_source": "25 literal tokens in 72 estimated cipher words of message A in words.tsv, including its damaged ending. Message B is decoded, not read, and is not counted. Clear fields and duplicates excluded.",
+    "fraction_read_source": "No document is counted as read (both message A, 25 of 72, and message B, 13 of 34, are decoded, not read). Across both messages combined, words.tsv gives 38 literal tokens in 106 estimated cipher words (35.8%), including message A's damaged ending. Clear fields and duplicates excluded.",
     "validation": {
       "date": "2026-12-14",
       "model": "ru-caw",

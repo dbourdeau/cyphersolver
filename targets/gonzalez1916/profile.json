@@ -371,10 +371,10 @@
    "transcription",
    "key recovered"
   ],
-  "fraction_read": 0.8865,
+  "fraction_read": 0.8986,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "125 of 141 cipher words over 5 telegrams: 30/30 in 5760 (13 of them confirmed by the second encipherment; 17/30 are the key output verbatim), 94/108 in 5772, 5524 and 5766, merged on 15 Dec 2026, and 1/3 in 5893, added on 18 Dec 2026 (word audits, replay.py; a bracketed word is a hole). Losses of unknown extent are listed in NOTES.md and not counted.",
+  "fraction_read_source": "124 of 138 cipher words over 4 counted telegrams (89.9%): 30/30 in 5760 (13 of them confirmed by the second encipherment; 17/30 are the key output verbatim) and 94/108 in 5772, 5524 and 5766, merged on 15 Dec 2026 (word audits, replay.py; a bracketed word is a hole). 5893 (1/3, added on 18 Dec 2026) is decoded, not read, and left out (125/141 across all five). Losses of unknown extent are listed in NOTES.md and not counted.",
   "verification": ["matched control", "statistical test"],
   "validation": {"date": "2026-12-24", "model": "es-modern", "file": "validation.tsv", "tokens": 749, "types": 72, "tokens_per_type": 10.4, "score": -2.377, "nulls": {"random keys": {"n": 200, "mean": -7.041, "sd": 0.357, "max": -5.99, "z": 13.1, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -3.79, "sd": 0.041, "max": -3.735, "z": 34.2, "p": 0.1429}}, "power": -2.665, "verdict": "pass", "notes": "claimed per-occurrence score -2.377; polyphony 0.0; 2 unread tokens left out; annealer on the real text from random keys reached -2.665"},
   "provenance": "contributed",

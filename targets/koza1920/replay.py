@@ -115,7 +115,10 @@ def audit(write=False):
         for t in o['texts']:
             a,b = counts[t['doc']]
             assert (b,b-a,round(a/b,6)) == (t['cipher_words'],t['holes'],t['read_share'])
-        a,b = map(sum,zip(*counts.values()))
+        all_a,all_b = map(sum,zip(*counts.values()))
+        assert (all_a,all_b) == (44,85)
+        counted = [counts[t['doc']] for t in o['texts'] if t.get('state') != 'decoded, not read']
+        a,b = map(sum,zip(*counted)) if counted else (all_a,all_b)
         assert round(a/b,6) == o['fraction_read']
         for row in read(D/'SHA256SUMS.txt').splitlines():
             digest, name = row.split('  ',1)

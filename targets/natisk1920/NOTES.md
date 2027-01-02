@@ -7,17 +7,17 @@ Pairs of digits represent Russian letters. The operator regrouped the stream int
 | Catalogue | Date | Correspondents | Cipher words read | State | Contents |
 |---|---|---|---:|---|---|
 | 6978 | 2 Aug 1920 | Vilumson, 3rd Cavalry Corps → Fourth Army command | 17 of 38 | read in part | The corps is in a critical position: ammunition is used up, the mobile artillery supply column cannot keep up, and repeated requests to the army went unanswered. |
-| 6980 | 14–15 Jul 1920 | 12th Army chief of staff Seda[chev], 8 NQ → TVUE | 16 of 61 | read in part | The writer tells Golikov to pursue the enemy toward Kovel and asks where the 71st Brigade is. |
-| 6991 | 16–17 Jul 1920 | 8 NQ → 5 LS, personal names unknown | 43 of 117 | read in part | The staff is to leave equipment in Olevsk to keep contact with army headquarters, then leave for Sarny on 17 July and arrive by midnight on 18 July. |
-| 7078 | 31 Jul 1920 | Radio chief and military commissar, 8 NQ → TOV | 7 of 18 | read in part | Radio station number six [one] six has opened at Kolki. |
+| 6980 | 14–15 Jul 1920 | 12th Army chief of staff Seda[chev], 8 NQ → TVUE | 16 of 61 | decoded, not read | The writer tells Golikov to pursue the enemy toward Kovel and asks where the 71st Brigade is. |
+| 6991 | 16–17 Jul 1920 | 8 NQ → 5 LS, personal names unknown | 43 of 117 | decoded, not read | The staff is to leave equipment in Olevsk to keep contact with army headquarters, then leave for Sarny on 17 July and arrive by midnight on 18 July. |
+| 7078 | 31 Jul 1920 | Radio chief and military commissar, 8 NQ → TOV | 7 of 18 | decoded, not read | Radio station number six [one] six has opened at Kolki. |
 | 6993 | 17–18 Jul 1920 | 8 NQ → 7 OV, relayed from Lwów | 6 of 25 | decoded, not read | A river crossing by the 19th Brigade of the 7th Division under machine-gun fire; most of the text is supplied. |
 | 7000 | 2–3 Aug 1920 | 1 OZ → 3 RU, political chief of the Western Front | 6 of 68 | decoded, not read | A request for political staff for the corps tribunal and special department; most of the text is supplied. |
 | 7001 | 11–12 Aug 1920 | 3rd Cavalry Corps, commissar Paverman, 1 TK → 3 LN | 27 of 83 | decoded, not read | Paverman's report on the 15th Division on 11 August; the exact words are mostly numbers and do not build sentences on their own. |
 | 7077 | 3 Jul 1920 | 6th Division, Keppen and Chernov → chief of staff, 3rd Army | 16 of 23 | read in part | The army order reached the division staff at four o'clock on 3 July (shift 1). |
-| 6979 | 5 Jul 1920 | Soviet field stations 7 OG 9 IZ 7 GZ AE 2 WL → Seventh Army relay 303 (Wilno) | 10 of 42 | read in part | An operational report: units crossed the Berezina by ten o'clock and continue the advance on a village (shift 3; frozen table only, the contributor's eight cells not counted). |
+| 6979 | 5 Jul 1920 | Soviet field stations 7 OG 9 IZ 7 GZ AE 2 WL → Seventh Army relay 303 (Wilno) | 10 of 42 | decoded, not read | An operational report: units crossed the Berezina by ten o'clock and continue the advance on a village (shift 3; frozen table only, the contributor's eight cells not counted). |
 | 6999 | 10–11 Aug 1920 | 1 TK → 6 UR | 19 of 31 | read in part | The new cipher "Revolution" has not arrived; the sender asks for it and will then send off the cipher "Natisk" (shift 1; rows 3–5 glossed in 1920). |
 
-In the seven counted telegrams, 128 of 330 cipher words are read (38.8%); the four of the first submission are unchanged (83 of 234). Each exact word of the unglossed pair streams (`strict_words.tsv`, and `word_spans.tsv` for 6978) is one read word; the other pair letters count as one hole per L letters in each run, rounded, where L is the mean length of the telegram's exact words. The glossed opening of 6980, the glossed frame of 6978 and the glossed rows 3–5 of 6999 are read from the contemporary decipherment and left out. 6993, 7000 and 7001 are decoded, not read, and are not counted. `replay.py` measures these figures and checks them against profile.json.
+In the three counted telegrams (6978, 6999, 7077), 52 of 92 cipher words are read (56.5%); across all ten telegrams, 167 of 506. Each exact word of the unglossed pair streams (`strict_words.tsv`, and `word_spans.tsv` for 6978) is one read word; the other pair letters count as one hole per L letters in each run, rounded, where L is the mean length of the telegram's exact words. The glossed opening of 6980, the glossed frame of 6978 and the glossed rows 3–5 of 6999 are read from the contemporary decipherment and left out. Seven telegrams (6980, 6991, 6993, 7000, 7001, 7078 and 6979) are decoded, not read, and are not counted. `replay.py` measures these figures and checks them against profile.json.
 
 The annotated pair correspondences are transcribed from pp. 72–74 of CAW I.301.8.670/2. The replay derives the table from these annotations before testing it on 6980. [WBH source](https://web.archive.org/web/20200704021115id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_670_2.pdf#page=72).
 
@@ -51,7 +51,7 @@ reports; the review did not open that page. The texts of 6979, 6980, 6991, 6993,
 `python targets/natisk1920/fuller_2026-12-30/check.py` finds 175 of their 351 words in the key output as printed (6980 28 of 56,
 its glossed opening included; 6991 64 of 106; 6993 15 of 38; 7000 9 of 39; 7001 36 of 61; 6979 11 of 32; 6999 12 of 19).
 
-These figures are counted on the printed texts and are not comparable with the 128 of 330 above, which `replay.py`
+These figures are counted on the printed texts and are not comparable with the 52 of 92 counted (167 of 506 overall) above, which `replay.py`
 counts with the frozen table. That figure, the frozen table and the class stay as they are. In 6980 the earlier guess
 Костополь is dropped: the figures give Городок and Стобыхва. The contributor's own count by the folder's rule (221 of
 497 over all ten telegrams) was not reproduced.

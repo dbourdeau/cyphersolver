@@ -3,7 +3,7 @@
 Status: **read in part**
 Key state: recovered
 
-32 of 39 cipher words come whole from the key (82.1%) over nine passages. The passages of 1664, 1665 and April and July 1666 were added on 30 December 2026 (issue #5391).
+32 of 38 cipher words come whole from the key (84.2%) over eight counted passages; beuningen9jul1666 (0 of 1, decoded, not read) is left out (32 of 39 across all nine). The passages of 1664, 1665 and April and July 1666 were added on 30 December 2026 (issue #5391).
 
 Contributed by warrofua (issue #3756; CC BY 4.0 by the statement in issues #3719 and #3726, 25 Dec 2026), Craig Vander Galien (supplement of 25 December) and Tarruck Wheeler (issue #5391, CC BY 4.0).
 
