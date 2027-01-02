@@ -1,0 +1,184 @@
+{
+ "schema_version": 1,
+ "target": "nantes1900journal",
+ "title": "S.— (Nantes / X. Madel.) in Le Journal, 20 October 1900",
+ "documents": [
+  {
+   "id": "1900-10-20",
+   "read": "read",
+   "shelfmark": "BnF JOD-220, Le Journal (Paris), Saturday 20 October 1900 (Neuvième Année, N° 2942), p. 8, Petite Correspondance, headed S.— (bpt6k7623300c)",
+   "date": "20 October 1900",
+   "year": 1900,
+   "country": "France",
+   "language": "French",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 69,
+    "distinct": 18,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://gallica.bnf.fr/ark:/12148/bpt6k7623300c/f8.item",
+    "image_quality": "good",
+    "notes": "Verified letter-by-letter at native and 2x zoom against the BnF Gallica IIIF scan (bpt6k7623300c f8; exact date Saturday 20 October 1900, N° 2942 verified on f1). One line-end hyphen rejoined (egsq-xhs -> egsqxhs)."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "18-letter 1-to-1 monoalphabetic substitution following the 25-letter French alphabet shift C = A[(P + 14) mod 25] over A = abcdefghijklmnopqrstuvxyz (w omitted; word division kept).",
+  "symbol_kind": "letters",
+  "distinct_symbols": 18,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "word_division": "kept"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "found": "not found",
+   "used": false,
+   "where": "No earlier reading found in this repository (0 targets with >=10 overlapping key letters), in catalogue.json, or in open/closed GitHub issues and pull requests. Previously logged as an unread OCR row (original_id = 9775) in research/audit_2026-12-13_french_shifts/review.tsv where the automated pass tested sign=-1, offset=18 and produced gibberish."
+  },
+  "attack": "ciphertext-only",
+  "inputs": [
+   "images",
+   "transcription",
+   "cleartext context"
+  ],
+  "human_role": "João Costa directed the native scan verification, ciphertext-only key recovery (using local Qwen 4 35B), statistical controls, and packaging with Antigravity.",
+  "models": [
+   "Qwen 4 35B",
+   "Antigravity"
+  ],
+  "first_date": "2027-01-02",
+  "last_date": "2027-01-02"
+ },
+ "solution": [
+  {
+   "date": "2027-01-02",
+   "kind": "solver",
+   "what": "Recovered the 25-letter French shift C = A[(P + 14) mod 25] (w omitted) from ciphertext-only using local Qwen 4 35B with frozen fr-modern.o4.ns language-model scoring, and verified the transcription visually against the native BnF Gallica IIIF scan.",
+   "result": "worked",
+   "technique": [
+    "language-model scoring",
+    "key-structure hypothesis"
+   ]
+  },
+  {
+   "date": "2027-01-02",
+   "kind": "verification",
+   "what": "Deterministic replay (check.py, replay.py: 16/16 exact cipher words, 100.0%; 69/69 exact units, 0 unmarked diffs) and statistical controls (control.py: Ctrl 1 z=+7.03 on fr-modern.o4.ns and z=+9.81 on fr-modern.o5.sp, 0/2000 beats; Ctrl 2 z=+10.68, 0/25 beats on fr-modern.o5.sp).",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "Single 18-letter 1-to-1 monoalphabetic substitution (25-letter French alphabet shift +14 mod 25, w omitted) recovered from ciphertext-only reads 16 of 16 cipher words (100.0%; 69 ciphertext letters) with zero misprints.",
+  "key_file": [
+   "key.json"
+  ],
+  "contribution": [
+   "key recovered",
+   "transcription"
+  ],
+  "fraction_read": 1.0,
+  "fraction_read_unit": "words",
+  "fraction_read_method": "measured",
+  "fraction_read_source": "16 of 16 cipher words exact (100.0%; 69 of 69 cipher letters exact; two standard trailing abbreviations touj(ours) and Madel(eine)).",
+  "verification": [
+   "statistical test",
+   "matched control",
+   "key confirms"
+  ],
+  "validation": {
+   "date": "2027-01-02",
+   "model": "fr-modern.o4.ns / fr-modern.o5.sp",
+   "file": "transcription.txt",
+   "tokens": 69,
+   "types": 18,
+   "tokens_per_type": 3.83,
+   "score": -2.4627,
+   "nulls": {
+    "random_key_o4_ns": {
+     "n": 2000,
+     "mean": -8.1209,
+     "sd": 0.8044,
+     "z": 7.03,
+     "p": 0.0
+    },
+    "random_key_o5_sp": {
+     "n": 2000,
+     "mean": -9.1356,
+     "sd": 0.7025,
+     "z": 9.81,
+     "p": 0.0
+    },
+    "matched_gibberish_sa_o5_sp": {
+     "n": 25,
+     "mean": -4.292,
+     "sd": 0.1917,
+     "max": -3.9583,
+     "z": 10.68,
+     "p": 0.0
+    }
+   },
+   "verdict": "pass",
+   "notes": "18-letter 25-letter French shift (+14 mod 25, w omitted) over 69 ciphertext letters (16/16 exact cipher words, 100.0%); real score o4.ns=-2.4627, o5.sp=-2.2447. Ctrl 1 (2000 random keys): o4.ns z=+7.03 (0/2000), o5.sp z=+9.81 (0/2000). Ctrl 2 (25 matched synthetic gibberish ciphertexts via SA on o5.sp): z=+10.68 (0/25)."
+  },
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "joaocpst-code",
+    "role": "new cipher with solution",
+    "date": "2027-01-02",
+    "source": "https://github.com/joaocpst-code",
+    "note": "Native BnF scan verification, ciphertext-only key recovery (local Qwen 4 35B), reading, translation, and statistical controls, with Antigravity; CC BY 4.0 (data/docs) / MIT (scripts)."
+   }
+  ],
+  "gaps": [],
+  "texts": [
+   {
+    "doc": "1900-10-20",
+    "label": "20 October 1900",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.txt",
+    "state": "read",
+    "language": "fr",
+    "cipher_words": 16,
+    "holes": 0,
+    "read_share": 1.0,
+    "floor_used": true,
+    "clear_markup": "{}",
+    "summary": "Reports being in Nantes with M., always thinking of the recipient, asks them to write with a specific date, says they suffer from having no news, and signs X. Madel[eine]."
+   }
+  ],
+  "first_break": true
+ }
+}
