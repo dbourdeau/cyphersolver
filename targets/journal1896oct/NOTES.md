@@ -6,9 +6,9 @@ Key state: recovered
 Not in the catalogue. Previously listed as two unread OCR rows (`original_id = 10326` and `10445`) in `research/audit_2026-12-13_french_shifts/review.tsv`. *Le Journal* (Paris), *Petite Correspondance*, BnF JOD-220. No archival scan is redistributed here.
 
 - Saturday 3 October 1896 (Cinquième Année, N° 1467), p. 4, headed `LL.`, [bpt6k7618966g](https://gallica.bnf.fr/ark:/12148/bpt6k7618966g/f4.item): 74 ciphertext letters (16 distinct symbols), 16 of 17 cipher words exact (94.1%, 1 printed misprint *dsalgxzg* -> *couierte* for *couverte*), read.
-- Saturday 24 October 1896 (Cinquième Année, N° 1488), p. 6, headed `LL. —`, [bpt6k7618987n](https://gallica.bnf.fr/ark:/12148/bpt6k7618987n/f6.item): 114 ciphertext letters (18 distinct symbols), 24 of 26 cipher words exact (92.3%, 2 printed misprints *pqzxg* -> *lmtre* for *lettre*, *tpas* -> *pluo* for *plus*), read.
+- Saturday 24 October 1896 (Cinquième Année, N° 1488), p. 6, headed `LL. —`, [bpt6k7618987n](https://gallica.bnf.fr/ark:/12148/bpt6k7618987n/f6.item): 114 ciphertext letters (18 distinct symbols), 22 of 26 cipher words (84.6%; *bone* and *pairai* lack a letter, and 2 printed misprints *pqzxg* -> *lmtre* for *lettre*, *tpas* -> *pluo* for *plus*), read.
 
-Together 40 of 43 cipher words read verbatim from the recovered key (93.0%, 188 ciphertext letters), 3 marked 1-letter misprints, 0 unmarked diffs. Method: key recovered from ciphertext-only (`first_break: true`).
+Together 38 of 43 cipher words read (88.4%, 188 ciphertext letters). Strict count of the review: a word with a wrong, missing or supplied letter inside it is a hole. Method: key recovered from ciphertext-only (`first_break: true`).
 
 ## Found before
 

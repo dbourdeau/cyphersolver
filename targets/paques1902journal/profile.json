@@ -97,7 +97,7 @@
   "class": "read",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
-  "method_basis": "Single 19-letter 1-to-1 non-Caesar monoalphabetic bijection recovered from the 25 January 1902 notice alone reads 44 of 50 cipher words verbatim (201 of 205 mapped ciphertext letters, 98.0%) into connected standard French with 0 unread holes and a real Paris address (67 rue Laugier).",
+  "method_basis": "Single 19-letter 1-to-1 non-Caesar monoalphabetic bijection recovered from the 25 January 1902 notice alone reads 42 of 50 cipher words as printed (201 of 205 mapped ciphertext letters, 98.0%) into connected standard French with 0 unread holes and a real Paris address (67 rue Laugier).",
   "key_file": [
    "key.json"
   ],
@@ -105,10 +105,10 @@
    "key recovered",
    "transcription"
   ],
-  "fraction_read": 0.88,
+  "fraction_read": 0.84,
   "fraction_read_unit": "words",
   "fraction_read_method": "measured",
-  "fraction_read_source": "44 of 50 cipher words exact (42 strict verbatim + 2 standard abbreviations dép(a)rt, List(o)n; 6 marked compositor-slip words; 201 of 205 mapped letters exact, 0 silent diffs, 0 unread holes) in transcription.txt and reading.md.",
+  "fraction_read_source": "42 of 50 cipher words; 8 holes: 6 words with printed slips, and deprt and Listn, where a letter inside the word is supplied. 201 of 205 mapped letters exact.",
   "verification": [
    "statistical test",
    "matched control",
@@ -162,7 +162,7 @@
   "gaps": [],
   "texts": [
    {
-    "doc": "1902-01-25",
+    "doc": "1902-01-25", "reading_review": {"grade": "A", "by": "PR review of #6050 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2027-01-02", "note": "Read whole: connected French, she did not come, write to my name at 67 rue Laugier; 42 of 50 words, holes are single wrong or missing letters."},
     "label": "25 January 1902",
     "transcription": "transcription.txt",
     "decryption": "decryption.txt",
@@ -171,8 +171,8 @@
     "state": "read",
     "language": "fr",
     "cipher_words": 50,
-    "holes": 6,
-    "read_share": 0.88,
+    "holes": 8,
+    "read_share": 0.84,
     "clear_markup": "{}",
     "summary": "The writer says he learned of the departure the day before yesterday through Liston, had an appointment with her that evening which she missed, will see her as soon as possible, asks his correspondent to write all intentions and ideas to 67 rue Laugier (Paris, 17th arr.), and closes with words of courage and devotion. A cleartext follow-up notice headed Pâques 1902. appears immediately below on the same page."
    }

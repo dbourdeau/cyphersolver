@@ -5,14 +5,14 @@ Key state: recovered
 
 Not in the catalogue. Previously held as unsolved in `research/audit_2026-12-13_french_shifts/review.tsv` (original IDs `10507`, `10473`). *La Dépêche tunisienne* (Tunis), *Petite Correspondance*, BnF Gallica. No archival scan is redistributed here.
 
-- 4 November 1897, p. 4, [bpt6k579439v](https://gallica.bnf.fr/ark:/12148/bpt6k579439v/f4.item): 68 of 71 cipher words exact (3 marked typesetting slips), read
-- 12 March 1898, p. 4, [bpt6k5795272](https://gallica.bnf.fr/ark:/12148/bpt6k5795272/f4.item): 118 of 120 cipher words exact (2 marked typesetting slips), read
+- 4 November 1897, p. 4, [bpt6k579439v](https://gallica.bnf.fr/ark:/12148/bpt6k579439v/f4.item): 73 of 76 cipher words (3 marked typesetting slips), read
+- 12 March 1898, p. 4, [bpt6k5795272](https://gallica.bnf.fr/ark:/12148/bpt6k5795272/f4.item): 112 of 115 cipher words (2 marked typesetting slips, and *va s* for *vais*), read
 
-186 of 191 cipher words read verbatim from the recovered key (97.4%), 0 unmarked diffs. Method: key recovered from ciphertext-only (`first_break: true`).
+185 of 191 cipher words read (96.9%). Strict count of the review: a word with a wrong, missing or supplied letter inside it is a hole. Method: key recovered from ciphertext-only.
 
 ## Found before
 
-No earlier reading was found in this repository, in open GitHub issues/PRs, or on the web. Both notices failed the December 2026 26-letter shift audit in `research/audit_2026-12-13_french_shifts/review.tsv` because the cipher omits `w` (shifting mod 25 rather than mod 26). This series (`18 juin.` / *Bonjour mignon*) is entirely distinct in key and correspondent from the `5x + 4` affine *La Dépêche tunisienne* series documented in `research/audit_2026-12-13_french_shifts/substitutions.tsv`. Five additional sibling notices in the same `18 juin.` series appear in `review.tsv` (`10462`, `10472`, `10478`, `10493`, `10500`).
+This project's review of French newspaper notices (13 December 2026, PR #2206) lists both notices with a shift and near-readable machine text, so the step was known there; it has no reading. No other earlier reading was found. Neither notice came out clean in that 26-letter shift audit in `research/audit_2026-12-13_french_shifts/review.tsv` because the cipher omits `w` (shifting mod 25 rather than mod 26). This series (`18 juin.` / *Bonjour mignon*) is entirely distinct in key and correspondent from the `5x + 4` affine *La Dépêche tunisienne* series documented in `research/audit_2026-12-13_french_shifts/substitutions.tsv`. Five additional sibling notices in the same `18 juin.` series appear in `review.tsv` (`10462`, `10472`, `10478`, `10493`, `10500`).
 
 ## The key
 

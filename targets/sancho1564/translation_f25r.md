@@ -9,6 +9,6 @@ He of [?Losora] `(inferred: Charles, comte de Luxe)` married a daughter of the L
 
 In [?efecto] I fear that Julián has been the cause of once again stirring up *(imprimir)* against me all those opinions, although in truth he could not have done so except only to [?de] avenge himself so greatly upon us with his [... 2] I have not deserved it of them. May God be praised for everything and grant [?cro] `(inferred: Your Lordship)` what you most desire in my affair.
 
-[...] of June [1564 (probable)], [...] and devoted servant of [?cra] `(inferred: Your Lordship)`, who kisses your hands,
+[...] of June [... 2] and devoted servant of [?cra] `(inferred: Your Lordship)`, who kisses your hands,
 
 Sancho.

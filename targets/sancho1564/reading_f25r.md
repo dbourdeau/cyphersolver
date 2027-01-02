@@ -9,6 +9,6 @@ El de [?Losora] casó con una hija del señor de Lanssac y le trae en dote quare
 
 En [?efecto] temo que el Julián aya seydo causa de inprimir otro contra mí todas aquellas opin[i]ones, ahunque con verdad él no lo avía podido haz[er] sino eso por [?de] tanto vengarse de [n]os con sus [... 2] yo no lo aya merecido dellos. Dios sea loado de todo y dé a [?cro] lo que más desea de mi causa.
 
-[...] de junio [1564], [...] y afficionado serbidor de [?cra], que sus manos vesa,
+[...] de junio [... 2] y afficionado serbidor de [?cra], que sus manos vesa,
 
 Sancho.

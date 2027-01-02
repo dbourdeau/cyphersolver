@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "1900-10-27",
-   "read": "read",
+   "read": "read in part",
    "shelfmark": "BnF JOD-220, Le Journal (Paris), 27 October 1900, p. 8, Petite Correspondance (bpt6k76233078)",
    "date": "27 October 1900",
    "year": 1900,
@@ -123,10 +123,10 @@
   }
  ],
  "outcome": {
-  "class": "read",
+  "class": "read in part",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
-  "method_basis": "Single 25-letter Caesar shift (+6, omitting w) recovered from ciphertext-only across two notices (155 enciphered letters, 21 distinct symbols occurring) decodes both into connected telegraphic French (24/31 exact reading words, 77.4%; 149/155 exact letters, 96.1%; 0 unmarked diffs).",
+  "method_basis": "Single 25-letter Caesar shift (+6, omitting w) recovered from ciphertext-only across two notices (155 enciphered letters, 21 distinct symbols occurring) decodes both into connected telegraphic French (25 of 32 words by the strict count; 149 of 155 letters exact).",
   "key_file": [
    "key.json"
   ],
@@ -134,10 +134,10 @@
    "key recovered",
    "transcription"
   ],
-  "fraction_read": 0.9613,
-  "fraction_read_unit": "tokens",
+  "fraction_read": 0.7812,
+  "fraction_read_unit": "words",
   "fraction_read_method": "measured",
-  "fraction_read_source": "149 of 155 enciphered letters exact (96.1%; 24 of 31 reading words exact, 77.4%; 7 marked compositor/writer slips, 0 unmarked diffs).",
+  "fraction_read_source": "25 of 32 words: 11 of 15 and 14 of 17; 7 holes, all printed slips. 149 of 155 letters exact.",
   "verification": [
    "key confirms",
    "statistical test"
@@ -149,6 +149,13 @@
   },
   "provenance": "contributed",
   "credits": [
+   {
+    "who": "bourdeau",
+    "role": "prior solution",
+    "date": "2026-12-13",
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/2206",
+    "note": "The project's review of French newspaper notices: shift and near-readable machine text (rows 10022 and 10203 of research/audit_2026-12-13_french_shifts/review.tsv)."
+   },
    {
     "who": "joaocpst-code",
     "role": "new cipher with solution",
@@ -167,21 +174,21 @@
   ],
   "texts": [
    {
-    "doc": "1900-10-27",
+    "doc": "1900-10-27", "reading_review": {"grade": "B", "by": "PR review of #6058 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2027-01-02", "note": "Two clear sentences (glad you are better, when can you write), but 4 of 15 words have a wrong or missing letter; 11 of 15 words, read in part."},
     "label": "27 October 1900 (G.P.)",
     "transcription": "transcription.txt",
     "decryption": "decryption.txt",
     "reading": "reading.md",
     "translation": "translation.md",
-    "state": "read",
+    "state": "read in part",
     "language": "fr",
-    "cipher_words": 14,
+    "cipher_words": 15,
     "holes": 4,
-    "read_share": 0.7143,
+    "read_share": 0.7333,
     "summary": "Happy to hear you are better, darling; asks when you can write and sends kisses."
    },
    {
-    "doc": "1901-02-23",
+    "doc": "1901-02-23", "reading_review": {"grade": "A", "by": "PR review of #6058 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2027-01-02", "note": "Read whole: clear short French, why no news, nothing at the poste restante; 14 of 17 words."},
     "label": "23 February 1901 (P. G.)",
     "transcription": "transcription.txt",
     "decryption": "decryption.txt",
@@ -195,6 +202,6 @@
     "summary": "Asks why darling sends no news despite frequent visits to poste restante; sends warm kisses anyway."
    }
   ],
-  "first_break": true
+  "first_break": false
  }
 }

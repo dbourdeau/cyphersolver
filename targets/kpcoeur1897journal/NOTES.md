@@ -5,13 +5,13 @@ Key state: recovered
 
 Not in the catalogue. *Le Journal* (Paris), *Petite Correspondance*, BnF JOD-220. No archival scan is redistributed here.
 
-- 13 February 1897, p. 6, [bpt6k76176434](https://gallica.bnf.fr/ark:/12148/bpt6k76176434/f6.item): 173 of 187 reading words exact (92.5%; 732 of 747 enciphered letters exact, 98.0%), 14 marked compositor/writer slips, 0 unmarked diffs, read.
+- 13 February 1897, p. 6, [bpt6k76176434](https://gallica.bnf.fr/ark:/12148/bpt6k76176434/f6.item): 171 of 187 words (91.4%; 732 of 747 letters exact), 16 holes, read. Strict count of the review: a word with a wrong, missing or supplied letter inside it is a hole.
 
-Method: key recovered from ciphertext-only (`first_break: true`).
+Method: key recovered from ciphertext-only.
 
 ## Found before
 
-No earlier reading was found in this repository, on Didier Müller's *Le Figaro* list, in open GitHub issues/PRs, or on the web.
+This project's review of French newspaper notices (13 December 2026, PR #2206, row 10335) lists the notice with a shift and near-readable machine text, so the step was known there; it has no reading. No other earlier reading was found.
 
 ## The key
 
@@ -55,7 +55,7 @@ In addition, two boundary letter-doublings (`xlzavuulb` -> `personnet` before `t
 
 ## Escalation
 
-- [x] siblings: single long notice (747 enciphered letters) headed `K. P. —` in *Le Journal*, 13 February 1897.
+- [x] siblings: a second notice with the same key is in the machine text of the project's review, 27 February 1897 (bpt6k76176575, row 10244: *si tu savais ma Fanny comme j'ai hâte*). It is not copied from the page yet.
 - [n/a] clear-pages: no clear copy is known.
 - [x] known-keys: checked against all French newspaper keys in `targets/` and `research/`.
 - [x] print: checked `targets/`, `catalogue.json`, `research/`, Müller's *Le Figaro* list, open GitHub issues/PRs, and web search.

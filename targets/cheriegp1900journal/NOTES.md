@@ -1,18 +1,18 @@
 # cheriegp1900journal: Le Journal personal notices headed G.P. and P. G. (chérie), October 1900 and February 1901 (two notices)
 
-Status: **read**
+Status: **read in part**
 Key state: recovered
 
 Not in the catalogue. *Le Journal* (Paris), *Petite Correspondance*, BnF JOD-220. No archival scan is redistributed here.
 
-- 27 October 1900, p. 8, headed `G.P.`, [bpt6k76233078](https://gallica.bnf.fr/ark:/12148/bpt6k76233078/f8.item): 10 of 14 reading words exact (74 of 77 letters exact, 96.1%), 4 marked slips, read.
-- 23 February 1901, p. 8, headed `P. G.`, [bpt6k76287239](https://gallica.bnf.fr/ark:/12148/bpt6k76287239/f8.item): 14 of 17 reading words exact (75 of 78 letters exact, 96.2%), 3 marked slips, read.
+- 27 October 1900, p. 8, headed `G.P.`, [bpt6k76233078](https://gallica.bnf.fr/ark:/12148/bpt6k76233078/f8.item): 11 of 15 words (73.3%; 74 of 77 letters exact), 4 printed slips, read in part: the bar is 75% of the words.
+- 23 February 1901, p. 8, headed `P. G.`, [bpt6k76287239](https://gallica.bnf.fr/ark:/12148/bpt6k76287239/f8.item): 14 of 17 words (82.4%; 75 of 78 letters exact), 3 printed slips, read.
 
-24 of 31 reading words read verbatim from the recovered key (77.4%; 149 of 155 enciphered letters exact, 96.1%), 0 unmarked diffs. Method: key recovered from ciphertext-only (`first_break: true`).
+25 of 32 words read (78.1%; 149 of 155 letters exact). Strict count of the review: a word with a wrong, missing or supplied letter inside it is a hole. Method: key recovered from ciphertext-only.
 
 ## Found before
 
-No earlier reading was found in this repository, on Didier Müller's *Le Figaro* list, in open GitHub issues/PRs, or on the web.
+This project's review of French newspaper notices (13 December 2026, PR #2206, rows 10022 and 10203) lists both notices with a shift and near-readable machine text, so the step was known there; it has no reading. No other earlier reading was found.
 
 ## The key
 
@@ -41,9 +41,13 @@ Both notices were visually verified at 2x zoom against the native BnF Gallica II
 - 27 October 1900 (`G.P.`): `zgcuoq` -> `savoik` (`savoi[r]`, `q` for `y`); `sokd` -> `miex` (`mie[u]x`, omitted `b`); `vbgtj` -> `puand` (`[q]uand`, `v` for `x`, cf. `xbgtj` = `quand` in the second notice); `ayosk` -> `trime` (`t'[a]ime`, `y` for `g`).
 - 23 February 1901 (`P. G.`): `cgog` -> `vaia` (`vai[s]`, `g` for `z`); `zubs` -> `soum` (`sou[v](ent)`, `s` for `c`); `skst` -> `memn` (`mêm[e]`, `t` for `k`). Telegraphic abbreviations `pourq(uoi)`, `nouv(elles)`, `sou[v](ent)`, `resta(nte)`, and `touj(ours)` are completed in parentheses in `reading.md`.
 
+## Remaining gaps
+
+- seven words with one wrong or missing letter (*savoik*, *miex*, *puand*, *trime*, *vaia*, *soum*, *memn*) - blocker: illegible; the slips are on the sheet, and each notice is printed once.
+
 ## Escalation
 
-- [x] siblings: both `G.P.` / `P. G.` notices using the shift +6 key across October 1900 and February 1901 are read together.
+- [x] siblings: the machine text of the project's review has eight more notices that this key reads and that seem to carry the same heading: 9 June, 30 June, 28 July, 25 August, 6 October and 13 October 1900, 1 January and 28 February 1901 (rows 10010, 10313, 9857, 10056, 9886, 10325, 9768, 10195). They are not copied from the page yet.
 - [n/a] clear-pages: no clear copy is known.
 - [x] known-keys: checked against all French newspaper keys in `targets/` and `research/`.
 - [x] print: checked `targets/`, `catalogue.json`, `research/`, Müller's *Le Figaro* list, open GitHub issues/PRs, and web search.

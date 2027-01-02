@@ -77,7 +77,7 @@
    "id": "f23r",
    "read": "read",
    "shelfmark": "Madrid, BNE, MSS/20212/61/7, f. 23r (bdh0000186690)",
-   "date": "June 1564 (probable)",
+   "date": "1564 (probable; copy, month not fixed)",
    "year": 1564,
    "country": "France",
    "route": "Gascony -> Spain",
@@ -173,6 +173,7 @@
  "conditions": {
   "prior_solution": {
    "exists": "no",
+   "where": "None found in this repository, in the record of catalogue entry 1270, or in a short web search (1 January 2027). No edition was opened.",
    "found": "not found"
   },
   "inputs": [
@@ -257,7 +258,6 @@
   "key": "recovered",
   "key_file": "key.tsv",
   "method": "key recovered from ciphertext-only",
-  "first_break": true,
   "contribution": [
    "transcription",
    "key recovered",
@@ -279,6 +279,11 @@
    "notes": "Reproducible via python3 -I shuffle_control.py (repo Golden Age Spanish corpora es-quijote.txt + es-vasto-memorias.txt, 2,809,099 chars, 2,000 trials, seed=20261230): f. 22r z=+21.37, f. 22v z=+18.69, f. 23r z=+21.05, f. 25r z=+22.41, combined z=+23.51; 0/2,000 exceedances on all five tests. build.py verifies 2 blind + 5 transcription SHA-256 hashes and decodes 5,624 glyphs with 0 unmapped tokens."
   },
   "gaps": [
+   {
+    "item": "Endorsement on f. 23v (about three short cipher lines)",
+    "blocker": "workable",
+    "detail": "Only -enbre is read, provisionally; not in the word count."
+   },
    {
     "item": "Wax-seal tears on f. 25r (12 glyphs)",
     "blocker": "illegible",
@@ -304,12 +309,12 @@
    {
     "who": "smadrigalb",
     "role": "solution",
-    "note": "Sergio Madrigal Bermudez (https://github.com/smadrigalb), with Antigravity / Gemini: virgin key recovery, probable June 1564 redating from converging French Wars of Religion prosopography, blind and 150-dpi zoomed transcriptions, bracketed readings, English translations, and reproducible 2,000-shuffle controls (CC BY 4.0 / MIT)."
+    "note": "Sergio Madrigal Bermudez (https://github.com/smadrigalb), with Antigravity / Gemini: key recovery from the ciphertext, probable date June 1564 from converging French Wars of Religion prosopography, blind and 150-dpi zoomed transcriptions, bracketed readings, English translations, and reproducible 2,000-shuffle controls (CC BY 4.0 / MIT)."
    }
   ],
   "texts": [
    {
-    "doc": "f22r",
+    "doc": "f22r", "reading_review": {"grade": "B", "by": "PR review of #5900 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2027-01-02", "note": "Read in part: some clear sentences (the writer is ill in bed; he does not trust Agramont) between broken passages; 263 of 388 words."},
     "label": "Folio 22r (L01-L38, 150 dpi, strictly x <= 1148)",
     "transcription": "transcription_f22r.txt",
     "decryption": "decryption_f22r.txt",
@@ -323,7 +328,7 @@
     "summary": "Personal letter written while confined to bed, citing rivals (emulos), intelligence contacts in Spain, Antoine I de Gramont (Agramont), and withheld trust over his lands."
    },
    {
-    "doc": "f22v",
+    "doc": "f22v", "reading_review": {"grade": "B", "by": "PR review of #5900 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2027-01-02", "note": "Read in part: clear passages on Bouillon, Paris and Agramont in Bearn between broken lines; 216 of 370 words."},
     "label": "Folio 22v (L01-L38, 150 dpi, complete)",
     "transcription": "transcription_f22v.txt",
     "decryption": "decryption_f22v.txt",
@@ -337,7 +342,7 @@
     "summary": "Reports on 8 May events, Antoine I de Gramont moving through Bearn with companies, Henri-Robert de La Marck (Duc de Bouillon) resuming his Normandy government office ('de lo de la religion'), a count and monsieur going to Paris, Louis I (Prince de Conde), and legal proceedings, using embedded codewords cro/cra and bre/bro."
    },
    {
-    "doc": "f23r",
+    "doc": "f23r", "reading_review": {"grade": "B", "by": "PR review of #5900 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2027-01-02", "note": "Connected Spanish on sending Diego de Salamanca in person, with scattered holes; 325 of 383 words."},
     "label": "Folio 23r (L01-L37, complete)",
     "transcription": "transcription_f23r.txt",
     "decryption": "decryption_f23r.txt",
@@ -351,8 +356,8 @@
     "summary": "Enclosed/copied dispatch arguing that Diego de Salamanca should carry the message orally to Aguerre and San Jorge for Alonso rather than risking written letters being discovered."
    },
    {
-    "doc": "f25r",
-    "label": "Folio 25r (L01-L27, probable June 1564, signed Sancho)",
+    "doc": "f25r", "reading_review": {"grade": "B", "by": "PR review of #5900 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2027-01-02", "note": "Connected Spanish news from Bordeaux, with holes at the damaged places; 221 of 260 words."},
+    "label": "Folio 25r (L01-L27, June, probably 1564, signed Sancho)",
     "transcription": "transcription_f25r.txt",
     "decryption": "decryption_f25r.txt",
     "reading": "reading_f25r.md",

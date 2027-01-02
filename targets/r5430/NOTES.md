@@ -4,6 +4,8 @@ Status: read (1 Jan 2027). 270 of 298 cipher words (90.6%) are exactly what the 
 
 Contributed by [Andrew Aymeloglu](https://github.com/aaymeloglu) with Claude Opus 5.6.
 
+**Earlier partial reading.** Prabal Gupta published a key for R5425 to R5430, recovered from the ciphertext alone, with a partial reading of this letter in short passages ([branicki-1757, `sforza-1597`](https://github.com/prabal-rje/branicki-1757/tree/main/sforza-1597), 13 November 2026; sign rows 19 November). The review of PR #6054 found it and compared the two: of the 1,100 letters that his decode shows for R5430, 916 stand in the same order in the decryption here; his decodes of the other five letters, cut to the same length, give ratios of 0.06 to 0.18 against 0.71. This is the first continuous reading, not the first break.
+
 ## The letter
 
 Archivio di Stato di Milano, Carteggio Visconteo-Sforzesco, cart. 1597 no. 130; [DECODE R5430](https://de-crypt.org/decrypt-web/RecordsView/5430) (image with a login). Catalogue 2399, sign family A. Twenty-two lines, all in cipher, without word division. No writer, reader or year.
@@ -71,7 +73,7 @@ These are guesses and are not counted.
 
 ## Escalation
 
-- [x] siblings: R5425 to R5429 (the rest of catalogue 2399) appear to be in the same signs and have not been tried with this key. They may fix the open name signs.
+- [ ] siblings: R5425 to R5429 (the rest of catalogue 2399) are in the same key by Prabal Gupta's tests, and he has published sign rows of them. They have not been tried with this key. They may fix the open name signs.
 - [x] clear-pages: the letter has no clear text, and no decipherment is known.
 - [x] known-keys: by the notes of catalogue 2399 no key sheet in cart. 1597 uses these signs. The register in Cremona, Albertoni 97 (DECODE R2853), was not compared.
 - [x] print: the text was searched in Mandrot's *Dépêches* (vols. 1 to 3), Gingins-la-Sarra's *Dépêches* (two vols.), Schlecht, Google Books and the Internet Archive, and not found. The *Calendar of State Papers, Milan* was not searched.

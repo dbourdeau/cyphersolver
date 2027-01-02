@@ -127,7 +127,7 @@
   "class": "read",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
-  "method_basis": "Single 19-letter 1-to-1 monoalphabetic bijection (consonants-then-vowels over the 25-letter French alphabet without w) recovered from the two October 1896 notices together reads 40 of 43 cipher words verbatim (93.0%; 188 ciphertext letters across two issues) with three 1-letter printed misprints.",
+  "method_basis": "Single 19-letter 1-to-1 monoalphabetic bijection (consonants-then-vowels over the 25-letter French alphabet without w) recovered from the two October 1896 notices together reads 38 of 43 cipher words (88.4%; 188 ciphertext letters across two issues) with three 1-letter printed misprints.",
   "key_file": [
    "key.json"
   ],
@@ -135,10 +135,10 @@
    "key recovered",
    "transcription"
   ],
-  "fraction_read": 0.9302,
+  "fraction_read": 0.8837,
   "fraction_read_unit": "words",
   "fraction_read_method": "measured",
-  "fraction_read_source": "40 of 43 cipher words in the counted texts (reading.md, 3 marked 1-letter misprints: couierte, lmtre, pluo).",
+  "fraction_read_source": "38 of 43 cipher words: 16 of 17 and 22 of 26; 5 holes: couierte, lmtre and pluo (printed slips), bone and pairai (a letter inside the word is supplied).",
   "verification": [
    "statistical test",
    "matched control",
@@ -208,7 +208,7 @@
   ],
   "texts": [
    {
-    "doc": "1896-10-03",
+    "doc": "1896-10-03", "reading_review": {"grade": "A", "by": "PR review of #6056 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2027-01-02", "note": "Read whole: short clear French, thanks for a letter, misses the other person; 16 of 17 words."},
     "label": "3 October 1896",
     "transcription": "transcription.txt",
     "decryption": "decryption.txt",
@@ -224,7 +224,7 @@
     "summary": "Acknowledges a letter, asks the recipient to write soon, sends a flower covered with kisses, and says they miss them (addressing or signing Yly)."
    },
    {
-    "doc": "1896-10-24",
+    "doc": "1896-10-24", "reading_review": {"grade": "B", "by": "PR review of #6056 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2027-01-02", "note": "Connected but clipped French spelled by ear: lost a bet, the parents are coming; \"mai mai souvent\" is not fully clear; 22 of 26 words."},
     "label": "24 October 1896",
     "transcription": "transcription.txt",
     "decryption": "decryption.txt",
@@ -233,8 +233,8 @@
     "state": "read",
     "language": "fr",
     "cipher_words": 26,
-    "holes": 2,
-    "read_share": 0.9231,
+    "holes": 4,
+    "read_share": 0.8462,
     "floor_used": true,
     "clear_markup": "{}",
     "summary": "Thanks for a good letter, mentions leaving boarding-school, jokes about losing a bet and paying interest, asks whether the recipient's parents are coming (to warn Yly), and sends heartfelt embraces."

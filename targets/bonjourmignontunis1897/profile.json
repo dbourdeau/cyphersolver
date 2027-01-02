@@ -132,10 +132,10 @@
    "key recovered",
    "transcription"
   ],
-  "fraction_read": 0.9738,
+  "fraction_read": 0.9686,
   "fraction_read_unit": "words",
   "fraction_read_method": "measured",
-  "fraction_read_source": "186 of 191 cipher words verbatim in reading.md (5 marked printer/sender slips, 0 unmarked diffs).",
+  "fraction_read_source": "185 of 191 cipher words: 73 of 76 and 112 of 115; 6 holes: 5 printed slips, and va s (vais), where a letter is supplied.",
   "verification": [
    "key confirms"
   ],
@@ -146,6 +146,13 @@
   },
   "provenance": "contributed",
   "credits": [
+   {
+    "who": "bourdeau",
+    "role": "prior solution",
+    "date": "2026-12-13",
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/2206",
+    "note": "The project's review of French newspaper notices: shift and near-readable machine text (rows 10507 and 10473 of research/audit_2026-12-13_french_shifts/review.tsv)."
+   },
    {
     "who": "joaocpst-code",
     "role": "new cipher with solution",
@@ -168,7 +175,7 @@
   ],
   "texts": [
    {
-    "doc": "1897-11-04",
+    "doc": "1897-11-04", "reading_review": {"grade": "A", "by": "PR review of #6055 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2027-01-02", "note": "Read whole: connected French, he stays eight days and misses the other person; 73 of 76 words."},
     "label": "4 November 1897",
     "transcription": "transcription.txt",
     "decryption": "decryption.txt",
@@ -176,13 +183,13 @@
     "translation": "translation.md",
     "state": "read",
     "language": "fr",
-    "cipher_words": 71,
+    "cipher_words": 76,
     "holes": 3,
-    "read_share": 0.9577,
+    "read_share": 0.9605,
     "summary": "Promises an eight-day stay while announcing only two; declares devotion and gives Tunis poste restante initials R. I. E."
    },
    {
-    "doc": "1898-03-12",
+    "doc": "1898-03-12", "reading_review": {"grade": "A", "by": "PR review of #6055 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2027-01-02", "note": "Read whole: connected French, thanks for a letter, wants a photograph, mentions Sfax; 112 of 115 words."},
     "label": "12 March 1898",
     "transcription": "transcription.txt",
     "decryption": "decryption.txt",
@@ -190,12 +197,12 @@
     "translation": "translation.md",
     "state": "read",
     "language": "fr",
-    "cipher_words": 120,
-    "holes": 2,
-    "read_share": 0.9833,
+    "cipher_words": 115,
+    "holes": 3,
+    "read_share": 0.9739,
     "summary": "Thanks for letter, asks for a photograph, laments returning to Sfax, and asks for frequent letters on arrival."
    }
   ],
-  "first_break": true
+  "first_break": false
  }
 }

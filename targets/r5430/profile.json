@@ -62,12 +62,7 @@
   "word_division": "none"
  },
  "conditions": {
-  "prior_solution": {
-   "exists": "no",
-   "where": "Searched on 1 January 2027: this repository, printed Milanese dispatches (Mandrot, Gingins-la-Sarra), Schlecht 1903, Google Books and the Internet Archive.",
-   "found": "not found",
-   "used": false
-  },
+  "prior_solution": {"exists": "partial", "where": "Prabal Gupta (prabal-rje), github.com/prabal-rje/branicki-1757, folder sforza-1597, 13 November 2026 (sign rows 19 November): one key from the ciphertext alone for R5425 to R5430 and a partial reading of R5430 in short passages; this repository's targets/sforza1597/NOTES.md (12 November 2026) mentions a sealed read of the six. Found by the review of PR #6054. Printed Milanese dispatches (Mandrot, Gingins-la-Sarra), Schlecht 1903, Google Books and the Internet Archive: nothing.", "found": "after reading", "used": false},
   "inputs": [
    "images"
   ],
@@ -124,7 +119,7 @@
  ],
  "outcome": {"validation": {"date": "2027-01-01", "model": "it-cinquecento", "file": "validation.tsv", "tokens": 1250, "types": 50, "tokens_per_type": 25.0, "score": -2.088, "nulls": {"random keys": {"n": 200, "mean": -4.688, "sd": 0.398, "max": -3.642, "z": 6.5, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -2.908, "sd": 0.013, "max": -2.892, "z": 65.3, "p": 0.1429}}, "power": -2.249, "verdict": "pass", "notes": "claimed per-occurrence score -2.088; polyphony 0.0; 27 unread tokens left out; annealer on the real text from random keys reached -2.249"}, 
   "class": "read",
-  "first_break": true,
+  "first_break": false,
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
   "method_basis": "Solved from the signs of this one letter, without a key sheet.",
@@ -149,7 +144,7 @@
     "date": "2027-01-01",
     "note": "Andrew Aymeloglu, with Claude Opus 5.6: transcription, key, reading and translation.",
     "source": "https://github.com/aaymeloglu"
-   }
+   }, {"who": "prabal", "role": "prior solution", "date": "2026-11-13", "note": "Key for R5425 to R5430 from the ciphertext alone and a partial reading of R5430, published before this one. The two were compared in the review only.", "source": "https://github.com/prabal-rje/branicki-1757/tree/main/sforza-1597"}
   ],
   "gaps": [
    {
@@ -180,7 +175,7 @@
   },
   "texts": [
    {
-    "doc": "r5430",
+    "doc": "r5430", "reading_review": {"grade": "A", "by": "PR review of #6054 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2027-01-02", "note": "Read whole: coherent Italian with Latin clauses; 270 of 298 cipher words, 23 of the 28 holes are signs for names. An earlier decode by another person from his own copy and key gives the same text."},
     "label": "Prospero da Camogli leaves for Constance and Berne, 22 April",
     "transcription": "transcription_r5430.txt",
     "decryption": "decryption_r5430.txt",

@@ -152,7 +152,7 @@
   "class": "read",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
-  "method_basis": "Single 25-letter French-alphabet shift (-7 mod 25, omitting w) recovered from the three L. V. 350. notices together decodes 55 of 57 cipher words verbatim (96.5%, 211/215 letters = 98.1%) into connected telegraphic French signed Moumi.",
+  "method_basis": "Single 25-letter French-alphabet shift (-7 mod 25, omitting w) recovered from the three L. V. 350. notices together decodes 54 of 60 words by the strict count (212 of 215 letters) into connected telegraphic French signed Moumi.",
   "key_file": [
    "key.json"
   ],
@@ -160,10 +160,10 @@
    "key recovered",
    "transcription"
   ],
-  "fraction_read": 0.9649,
+  "fraction_read": 0.9,
   "fraction_read_unit": "words",
   "fraction_read_method": "measured",
-  "fraction_read_source": "55 of 57 cipher words exact (22/22 on 1900-12-24, 16/16 on 1901-01-18, 17/19 on 1901-10-11; 0 unmarked diffs).",
+  "fraction_read_source": "54 of 60 words: 21 of 23, 16 of 17 and 17 of 20; 6 holes: moummi, verez, tristeses, pardz, Mi and ay.",
   "verification": [
    "statistical test",
    "matched control"
@@ -206,6 +206,20 @@
   "provenance": "contributed",
   "credits": [
    {
+    "who": "bourdeau",
+    "role": "prior solution",
+    "date": "2026-12-13",
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/2206",
+    "note": "The project's review of French newspaper notices: shift and near-readable machine text (rows 10433, 10021 and 10280 of research/audit_2026-12-13_french_shifts/review.tsv)."
+   },
+   {
+    "who": "bryceadams",
+    "role": "prior solution",
+    "date": "2026-12-29",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4886",
+    "note": "The key, from two other notices with the heading L. V. 350. (2 May 1900 and 3 February 1902); also in issue #4932. With Antigravity (Gemini)."
+   },
+   {
     "who": "joaocpst-code",
     "role": "new cipher with solution",
     "date": "2027-01-01",
@@ -222,7 +236,7 @@
   ],
   "texts": [
    {
-    "doc": "1900-12-24",
+    "doc": "1900-12-24", "reading_review": {"grade": "A", "by": "PR review of #6059 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2027-01-02", "note": "Read whole: clear clipped French, suffered so much, will see you later; 21 of 23 words."},
     "label": "24 December 1900",
     "transcription": "transcription.txt",
     "decryption": "decryption.txt",
@@ -230,14 +244,14 @@
     "translation": "translation.md",
     "state": "read",
     "language": "fr",
-    "cipher_words": 22,
-    "holes": 0,
-    "read_share": 1.0,
+    "cipher_words": 23,
+    "holes": 2,
+    "read_share": 0.913,
     "clear_markup": "{}",
     "summary": "Moumi thanks their correspondent for a letter, expresses happiness after suffering, mentions a long letter written Monday, and sends ardent kisses."
    },
    {
-    "doc": "1901-01-18",
+    "doc": "1901-01-18", "reading_review": {"grade": "B", "by": "PR review of #6059 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2027-01-02", "note": "Clear clipped French with many initials (all my thoughts are yours); 16 of 17 words."},
     "label": "18 January 1901",
     "transcription": "transcription.txt",
     "decryption": "decryption.txt",
@@ -245,14 +259,14 @@
     "translation": "translation.md",
     "state": "read",
     "language": "fr",
-    "cipher_words": 16,
-    "holes": 0,
-    "read_share": 1.0,
+    "cipher_words": 17,
+    "holes": 1,
+    "read_share": 0.9412,
     "clear_markup": "{}",
     "summary": "All thoughts, sadnesses, madness, and desires belong to Moumi; everything comes from adored Jane/Jan."
    },
    {
-    "doc": "1901-10-11",
+    "doc": "1901-10-11", "reading_review": {"grade": "B", "by": "PR review of #6059 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2027-01-02", "note": "Sense is clear (forgive the bitterness, sincere friendship), but many words are single initials and two are open; 17 of 20 words."},
     "label": "11 October 1901",
     "transcription": "transcription.txt",
     "decryption": "decryption.txt",
@@ -260,13 +274,13 @@
     "translation": "translation.md",
     "state": "read",
     "language": "fr",
-    "cipher_words": 19,
-    "holes": 2,
-    "read_share": 0.8947,
+    "cipher_words": 20,
+    "holes": 3,
+    "read_share": 0.85,
     "clear_markup": "{}",
     "summary": "Thanks for a letter, asks forgiveness for a bitter letter, and affirms sincere friendship, esteem, and love."
    }
   ],
-  "first_break": true
+  "first_break": false
  }
 }

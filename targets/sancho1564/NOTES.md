@@ -1,12 +1,12 @@
 # Gascon / Spanish Intelligence Dispatch Signed "Sancho", Probable June 1564 (BNE MSS/20212/61/7, Catalogue #1270, Letter 7)
 
-Status: **read in part** overall (`f. 23r` and `f. 25r` are **read**; `f. 22r` and `f. 22v` are **read in part** under the **1 January 2027** rule: `read` from 75% sure words, `read in part` from 40%). Virgin key fully recovered (`key.tsv`, 24 single-letter tokens -> 22 Castilian letters), verified independently on all four cipher folios via reproducible `shuffle_control.py` (`0 / 2,000` exceedances each, combined `z = +23.51`).
+Status: **read in part** overall (`f. 23r` and `f. 25r` are **read**; `f. 22r` and `f. 22v` are **read in part** under the **1 January 2027** rule: `read` from 75% sure words, `read in part` from 40%). Key recovered from the ciphertext alone (`key.tsv`, 24 single-letter tokens -> 22 Castilian letters), verified independently on all four cipher folios via reproducible `shuffle_control.py` (`0 / 2,000` exceedances each, combined `z = +23.51`).
 
 Contributor: **Sergio Madrigal Bermúdez** ([`smadrigalb`](https://github.com/smadrigalb)), with **Antigravity / Gemini** (Google DeepMind).
 
 ---
 
-## Archival Source & Probable June 1564 Redating (Misfiled in BNE `MSS/20212/61`)
+## Archival Source & Probable Date June 1564 (filed with the Juan Manuel letters, BNE `MSS/20212/61`)
 
 - **Repository:** Biblioteca Nacional de España (BNE), `MSS/20212/61/7` (`bdh0000186690`, [BNE Digital viewer](https://bnedigital.bne.es/bd/card?oid=0000186690)), catalogued as Letter 7 inside the Don Juan Manuel dossier (catalogue `#1270`, 1496–1522). Renamed to `targets/sancho1564/` after the letter's signature **Sancho** rather than Don Juan Manuel.
 - **Pages covered:** `f. 22r` (38 lines, strictly cropped `x <= 1148` at 150 dpi), `f. 22v` (38 lines), `f. 23r` (37 lines), `f. 25r` (27 lines, from right half of `Carta-7-3.jpg`), plus the `f. 23v` endorsement.
@@ -16,6 +16,7 @@ Contributor: **Sergio Madrigal Bermúdez** ([`smadrigalb`](https://github.com/sm
   3. **Monluc, Burie, Candale, and Pons in Bordeaux (`f. 25r L07–L12`):** *Blaise de Monluc* (1500–1577), *Charles de Coucis, seigneur de Burie* (royal lieutenant in Guyenne, d. **1565**; likely `[?Barri]`), *François de Foix, count of Candale*, and knights of the Order converging in Bordeaux in **summer 1564**.
   4. **Antoine I de Gramont in Béarn & Louis I de Condé (`f. 22r`, `f. 22v`):** *Antoine I de Gramont* (appointed lieutenant-general in Béarn in March 1563, rival of the Catholic Luxe house) and *Louis I de Bourbon, Prince de Condé* (1530–1569), leader of *«los de la religión»* (Huguenots). Neither the title *Prince de Condé* (1546) nor *Duc de Bouillon* (1552) nor French Protestantism existed in 1499.
 - **Note on the `f. 23v` endorsement digits:** Four cursive digits stand at the bottom of the endorsement. Digit 1 is a clear `1`; digits 2–3 are compressed and paleographically **ambiguous on their own** (which explains why the letter was grouped into the 1496–1522 Juan Manuel dossier); digit 4 shows an **open-top diagonal descender** typical of a 16th-century cursive `4` (not a closed `9`).
+- **Open point on the date of `f. 23r`:** the endorsement on `f. 23v` seems to have a month ending in *-enbre* (September to December). `f. 23r` is a copy of another letter, so June is the date of `f. 25r` only; the date of the copied letter is not fixed.
 - **Relation to other `MSS/20212/61` letters:** Letter 7 uses a **third distinct cipher system**, unrelated to Lasry's 1496–1497 `esp318no95` key (Letters 1–2) or Kolosova's 1521 Cifra 2 key (Letter 5).
 
 ---
@@ -25,7 +26,7 @@ Contributor: **Sergio Madrigal Bermúdez** ([`smadrigalb`](https://github.com/sm
 - **`f. 22r` (38 lines, `x <= 1148` at 150 dpi):** Personal letter written from bed explaining a delay in replying, citing *la voluntad de Dios*, *mis émulos*, *particulares praticos y inteligencias*, *el señor de Agramont*, refusing to place trust in him (*no le tengo dado en mis tierras la conffian[ça]*), and warning about *todos aquellos que entren*.
 - **`f. 22v` (38 lines, 150 dpi):** Mentions *ocho de mayo*, *el de Gramont / Agramont*, *difficul[t]ad*, *por la qual carta `[?cro]` podrá entender la voluntad della*, *me mandan*, **Henri-Robert de La Marck, Duc de Bouillon** resuming his Normandy government office (*a deboción de lo de la religión*, *por mandado de `[?bre]`*), a count and monsieur going to Paris (*y no por negocios de `[?bre]`*), movement *por toda Bearne* with *conpa[ñí]as*, **Louis I, Prince de Condé**, *e[x]ército de la canpa[ñ]ía*, and *los processos*.
 - **`f. 23r` (37 lines):** Enclosed/copied dispatch opening *«Illustríssimo señor, yo recebi las carta[s]…»*, concerning whether to send **Diego de Salamanca** as trusted oral courier (*el lebador del dicho despacho y que de s[u] boca diga…*) to **Aguerre**, **San Jorge**, and **Alonsso**, rather than committing sensitive instructions to writing (*por temor que las cosas viniessen a desc[u]brir[se]*).
-- **`f. 25r` (27 lines, 150 dpi):** Reports prisoners kept apart without seeing or speaking to each other, an expected meeting in **Bordeaux** (*Bordeos*) of **Candala**, **Pontz**, **Monluc**, and **[?Barri]** (*Burie*), a marriage to a daughter of **Lanssac** (*Claude de Saint-Gelais*) with **40,000 *libras tornesas*** dowry (wedding in August in *Burdeos*), *el de `[?Losora]` / `[?lo]` `[?Sosa]`* (*Luxe*), **Julián** spreading *opin[i]ones* against the sender, closing in **June [1564 (probable)]**, signed **Sancho**.
+- **`f. 25r` (27 lines, 150 dpi):** Reports prisoners kept apart without seeing or speaking to each other, an expected meeting in **Bordeaux** (*Bordeos*) of **Candala**, **Pontz**, **Monluc**, and **[?Barri]** (*Burie*), a marriage to a daughter of **Lanssac** (*Claude de Saint-Gelais*) with **40,000 *libras tornesas*** dowry (wedding in August in *Burdeos*), *el de `[?Losora]` / `[?lo]` `[?Sosa]`* (*Luxe*), **Julián** spreading *opin[i]ones* against the sender, closing in **June** (the year is not readable in the text), signed **Sancho**.
 
 ---
 
@@ -80,12 +81,29 @@ A **24-token, 22-letter Castilian monoalphabetic substitution** with positional 
 
 ---
 
+## Prior readings
+
+None found in the places checked by the maintainers on 1 January 2027: this repository (targets, catalogue, research), the record of catalogue entry 1270, and a short web search for the names in the letter. No edition and no study of the Spanish agents in Gascony was opened.
+
 ## Remaining gaps
+
+- **Endorsement on `f. 23v` (about three short cipher lines)** — blocker: `workable`; only *-enbre* is read, provisionally. It is not in the word count.
 
 - **Wax-seal losses and damaged edges on `f. 25r`** (12 `[?]` glyphs across `L02–L06`, `L20`, `L23–L24`, `L26`) — blocker: `illegible`; physical damage on the original sheet.
 - **Ink blots, burn hole, and edge clip on `f. 23r L36–L37` (2 glyphs), `f. 22v L16` (1 glyph), `f. 22r L23` (1 glyph), and `f. 22r L38` (`gram[?]`, 1 glyph)** — blocker: `illegible`; physical stains/burn hole and margin clip.
 - **Dense cursive ligatures and show-through bleed on `f. 22r` (67.8% sure words) and `f. 22v` (58.4% sure words)** — blocker: `workable`; the BNE Digital scans are online (`bdh0000186690`), so further paleographic passes may recover additional words currently marked `[...]` / `[... N]` or `[?...]`.
 - **Embedded 3-letter cipher codewords (`cro`/`cra` 9×, `bre`/`bro` 4×, `mot` 3×) and unidentified proper names (`badere`, `bubllarir`, `f. 25r L07`)** — blocker: `open-codes`; contextual senses are noted provisionally in translations until confirmed by a surviving key sheet or clear-text parallel.
+
+---
+
+## Escalation
+
+- [x] siblings — letters 1, 2 and 5 of `MSS/20212/61` use other ciphers; no cipher was seen on the inspected pages of letters 3, 4 and 6.
+- [ ] clear-pages — `f. 23v` carries some small letters above the signs (*d e*, *e*, *r*) that agree with the key; the rest of the endorsement is not read.
+- [x] known-keys — the keys held here for Spanish letters of 1545-1580 are of other types (syllabaries, or other sign sets).
+- [ ] print — no edition opened.
+- [x] key-rebuild — all 24 signs have a value.
+- [ ] retry — the unread groups of `f. 22r` and `f. 22v` need another look at the scans.
 
 ---
 

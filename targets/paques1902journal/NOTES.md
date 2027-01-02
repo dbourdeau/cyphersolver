@@ -5,7 +5,7 @@ Key state: recovered
 
 Not in the catalogue. Previously listed as an unread OCR row (`original_id = 10101`) in `research/audit_2026-12-13_french_shifts/review.tsv`. *Le Journal* (Paris), *Petite Correspondance*, BnF Gallica. No archival scan is redistributed here.
 
-- Saturday 25 January 1902 (Onzième année, N° 3404), p. 8, headed `Pâques 1902.`, [bpt6k7626586h](https://gallica.bnf.fr/ark:/12148/bpt6k7626586h/f8.item): 208 printed ciphertext letters (205 mapped by the 19-letter bijection, 3 unmapped typo-only occurrences of `r` and `y`), 44 of 50 cipher tokens exact (88.0%, including 2 standard telegraphic abbreviations; 42/50 strict verbatim = 84.0%; 201 of 205 mapped letters exact = 98.0%; 6 marked compositor-slip words; 0 silent diffs; 0 unread holes): read.
+- Saturday 25 January 1902 (Onzième année, N° 3404), p. 8, headed `Pâques 1902.`, [bpt6k7626586h](https://gallica.bnf.fr/ark:/12148/bpt6k7626586h/f8.item): 208 printed ciphertext letters (205 mapped by the 19-letter bijection, 3 unmapped typo-only occurrences of `r` and `y`), 42 of 50 cipher words (84.0%; *deprt* and *Listn* count as holes, because a letter inside the word is supplied; 201 of 205 mapped letters exact = 98.0%; 6 marked compositor-slip words; 0 silent diffs; 0 unread holes): read.
 
 Method: key recovered from ciphertext-only (`first_break: true`).
 
@@ -26,7 +26,7 @@ Seven plaintext letters (`b, f, j, k, q, w, y`) do not occur verbatim in the not
 
 ## Why the key is right
 
-- **Exact 1-to-1 bijection over 208 letters with verifiable real-world context:** One 19-letter non-Caesar monoalphabetic bijection decodes 201 of 205 mapped ciphertext letters (98.0%) and 44 of 50 cipher words into connected, idiomatic French including a real Parisian address (`soixante-sept rue Laugier`, Paris 17e arrondissement) and a matching cleartext follow-up notice printed immediately underneath in the same column (`Pâques 1902. Jnal n'a pu insérer hier Ecris. Inquiet`).
+- **Exact 1-to-1 bijection over 208 letters with verifiable real-world context:** One 19-letter non-Caesar monoalphabetic bijection decodes 201 of 205 mapped ciphertext letters (98.0%) and 42 of 50 cipher words into connected, idiomatic French including a real Parisian address (`soixante-sept rue Laugier`, Paris 17e arrondissement) and a matching cleartext follow-up notice printed immediately underneath in the same column (`Pâques 1902. Jnal n'a pu insérer hier Ecris. Inquiet`).
 - **Control 1 (2,000 random 19-letter bijections on frozen repo French LMs via `control.py`):**
   - `fr-modern.o4.ns`: real = `-2.5006`, random = `-8.0816 ± 0.7409`, `z = +7.53`, `0/2,000` beats.
   - `fr-modern.o5.sp`: real = `-2.2997`, random = `-9.1650 ± 0.6651`, `z = +10.32`, `0/2,000` beats.

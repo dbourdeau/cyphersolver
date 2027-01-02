@@ -97,7 +97,7 @@
   "class": "read",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
-  "method_basis": "Single 25-letter Caesar shift (+7, omitting w) recovered from ciphertext-only decodes the 747-letter notice into connected French (173/187 exact reading words, 92.5%; 732/747 exact letters, 98.0%; 14 marked compositor/writer slips, 0 unmarked diffs).",
+  "method_basis": "Single 25-letter Caesar shift (+7, omitting w) recovered from ciphertext-only decodes the 747-letter notice into connected French (171 of 187 words by the strict count; 732 of 747 letters exact).",
   "key_file": [
    "key.json"
   ],
@@ -105,10 +105,10 @@
    "key recovered",
    "transcription"
   ],
-  "fraction_read": 0.9251,
+  "fraction_read": 0.9144,
   "fraction_read_unit": "words",
   "fraction_read_method": "measured",
-  "fraction_read_source": "173 of 187 reading words in the cipher passage exact (reading.md; 14 marked compositor/writer slips, 0 unmarked diffs; 732 of 747 letters exact, 98.0%).",
+  "fraction_read_source": "171 of 187 words; 16 holes, all in square brackets in reading.md. 732 of 747 letters exact.",
   "verification": [
    "key confirms",
    "statistical test"
@@ -120,6 +120,13 @@
   },
   "provenance": "contributed",
   "credits": [
+   {
+    "who": "bourdeau",
+    "role": "prior solution",
+    "date": "2026-12-13",
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/2206",
+    "note": "The project's review of French newspaper notices: shift and near-readable machine text (rows 10335 of research/audit_2026-12-13_french_shifts/review.tsv)."
+   },
    {
     "who": "joaocpst-code",
     "role": "new cipher with solution",
@@ -138,7 +145,7 @@
   ],
   "texts": [
    {
-    "doc": "1897-02-13",
+    "doc": "1897-02-13", "reading_review": {"grade": "A", "by": "PR review of #6057 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2027-01-02", "note": "Read whole: a long connected love letter; 171 of 187 words, holes are single wrong letters."},
     "label": "13 February 1897",
     "transcription": "transcription.txt",
     "decryption": "decryption.txt",
@@ -147,11 +154,11 @@
     "state": "read",
     "language": "fr",
     "cipher_words": 187,
-    "holes": 14,
-    "read_share": 0.9251,
+    "holes": 16,
+    "read_share": 0.9144,
     "summary": "Passionate love notice acknowledging 41 and 42, reproaching the addressee for speaking of leaving at the slightest storm, and swearing lifelong devotion."
    }
   ],
-  "first_break": true
+  "first_break": false
  }
 }
