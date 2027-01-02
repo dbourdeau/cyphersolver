@@ -163,6 +163,10 @@ Brice Dudout, with Claude agents, had both pieces transcribed again by a model r
 
 - [gustavomadero_oct1911_beling/](gustavomadero_oct1911_beling/NOTES.md): CMXV.22.2160.3-3 (Gustavo A. Madero to Federico González Garza, 26 October 1911): deciphered at the time in pencil over the cipher; sheet v19 gives 6 of its 8 cipher words. Not in the counts above. It confirms the ninth column of the sheet, headed e. By Andrew Beling, with AI agents (PR #5152).
 
+## Added on 2 January 2027
+
+- [valades_1911_beling/](valades_1911_beling/NOTES.md): five telegrams of June and September 1911 in sheet v19, known from print only (J. C. Valadés). 8 June: read in part, 3 of 5 cipher words exact with the sheet. 17 September (0 of 3) and Madero's answer of 18 September (1 of 5): decoded, not read. No. 10 of 18 September and 21 September: already solved by the decipherments printed in the book, which agree with the ninth column of the sheet, headed e. Not in the counts above. By Andrew Beling, with AI agents.
+
 ## Remaining gaps
 
 - 7103: four faulty pairs left after the image check (elecciones, ejecutivo, tres, legal), the missing letter of expedirase, iniciativa (the sheet gives o) - blocker: workable; the letters are as typed on the image, so only another
