@@ -13,7 +13,7 @@ import sys
 import unicodedata
 
 H = pathlib.Path(__file__).resolve().parent
-DOCS = ["r5430"]
+DOCS = ["r5425", "r5426", "r5427", "r5428", "r5429", "r5430"]
 LETTERS_STAND = False   # a letter that is not in the key stands for itself
 FIRST_SIGN_DUMMY = False   # the first sign of every word means nothing
 REPEAT_SIGN = ''   # this sign repeats the letter before it
