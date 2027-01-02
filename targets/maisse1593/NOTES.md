@@ -1,6 +1,10 @@
-# Henri IV to Maisse (Venice), 8 February and 27 April 1593, in Maisse's Cipher (1592-1593) — BnF fr. 16093 ff. 406, 410
+# Henri IV to Maisse (Venice), 29 January to 27 April 1593, in Maisse's Cipher (1592-1593) — BnF fr. 16093 ff. 398, 401, 406, 410
 
-Status: in progress. Partial, 0.930 of the cipher (25 Dec 2026, settled signs in the main files, last section; 0.908 on 12 Nov 2026): both cipher blocks transcribed sign by sign (6,238 signs, Andrew Beling, `beling/`) and decrypted with a key rebuilt from the clear Brienne 13 copies of the same letters; it gave 0.908 of the decrypted letters as the copy's letters (the strict figure, under the 95% of the cipher that gives sense), 0.894 on 84 lines held out from the rebuild. Tomokiyo's own key failed the same kind of test (0.818 against 0.85, round 1). Method: key recovered from external plaintext (the copy). A second blind reading of the cipher lines was made on 24 Dec 2026. Next step: the places still open.
+Status: already solved; key recovered from the copy. **Who read it before us:** all four letters were put into clear at the time, and a clerk copied them in full into Brienne 13 (BnF NAF 6984 fol. 156r-159v, 171r-173v and 193v-196r). The letter of 29 January 1593 (f. 398) has also been in print since 1846 (Berger de Xivrey, *Lettres missives* III, pp. 719-722). Arya Sanketbhai Patel found the copies of ff. 406 and 410 (PR #7), WAINUT transcribed most of them (PR #106), and Satoshi Tomokiyo had published the key from other letters. So nothing unknown is read here. What is new is the key as extended, every leaf transcribed sign by sign (two encipherments each of the February and April letters), the letter of 31 January in full, and the places where the King's own words differ from the copy.
+
+**Count.** The key gives every letter of 3,140 of 3,336 cipher words (94.1%) in the four letters: 29 Jan 1593, 750 of 840 (89.3%); 31 Jan 1593, 522 of 556 (93.9%); 8 Feb 1593, 697 of 734 (95.0%); 27/28 Apr 1593, 1,171 of 1,206 (97.1%). The words counted are those on the leaves, not those of the copy, and all four letters are counted in the same way. Without the values read off the copies for these same lines it is 3,041 (91.2%): 1,781 of 1,940 in the February and April letters, which stand on two leaves each (one leaf alone gives 85.2% or 87.3%), and 1,260 of 1,396 in the January letters, which stand on one. Method: key recovered from external plaintext. The 196 holes are listed under Remaining gaps. Independent AI check of all four letters; no person has compared the readings with the scans.
+
+Before this (25 Dec 2026): partial, 0.930 of the letters of the first leaves equal to the copy's letters, no word count (0.908 on 12 Nov 2026).
 
 History: 22 Oct 2026 reading audit, both letters decoded, not read (no text in the repository). 27 Oct 2026 (WAINUT): the Brienne copies transcribed except fol. 173r and most of fol. 194v, Tomokiyo's key applied to six stretches (128 signs), read in part.
 
@@ -12,22 +16,32 @@ Split on 14 Oct 2026 from `maisse1592` under the one-key rule (George Lasry, 14 
 entry (catalogue 17) joined four leaves of fr. 16093 that Tomokiyo assigns to two different ciphers. ff. 370 and 373
 (November 1592) are in Maisse's Cipher (1592), a numerical cipher, which is a different cipher, with its own page
 ([`targets/maisse1592/`](../maisse1592/), docs/maisse1592.html). This folder keeps **ff. 406 and 410** in
-**Maisse's Cipher (1592-1593)**, with their twins f. 404 (partial interlinear decipherment) and f. 412. The full
+**Maisse's Cipher (1592-1593)**, with their twins f. 404 and f. 412. The full
 working record of the catalogue item (folio and canvas maps, the pièce-number route, the scripts) stays in
 `../maisse1592/NOTES.md`; the fetch scripts (`fetch.py`, `fetchr.py`, `fetchb.py`) and the git-ignored images are there.
 Tomokiyo's key image for this cipher is `src/henryiv_Maisse2.png` (moved here).
 
 This entry was contributed (Arya Sanketbhai Patel, PR #7) as part of maisse1592.
 
+## How the cipher works
+
+Each letter of the alphabet has several signs, some of them figures (27 is *e*, 10 is *s*), some letter-like shapes, and the clerk took a different one each time. Common words and some names have one sign of their own: *vous*, *que*, *comme*, *le grand duc*, *le roy d'Espagne*. There are no spaces. The letters of February and April were written twice and sent by two roads, each time with freshly chosen signs. So where a word of these is blotted or wrong on one leaf, it is usually right on the other. Of the two January letters one leaf each is known.
+
+## What was happening
+
+Early in 1593 Henri IV was still a Protestant king fighting the Catholic League, which held Paris and had called an assembly there to choose another king. Maisse was his ambassador in Venice, the first Italian state to recognise him. The February letter tells him of Pisany's mission to Italy, of help for Lesdiguières in Piedmont, and of a plan to starve Paris by paying the garrisons around it for a year. The April letter is about the Pope, who had not yet received the King's envoys; about Lancosme, the ambassador in Constantinople who had gone over to the League and had been carried off from there; about money for Piedmont; and about the talks with the Paris assembly that were to open within days. Three months later the King became a Catholic.
+
 ## The leaves
 
 | target | date on the original | pièce | Brienne 13 (NAF 6984) | canvas / page | confirmed by |
 |---|---|---|---|---|---|
+| **f. 398r-399r** (canvases 449-450) | Chartres, 29 Jan 1593 | 244 | fol. **156r** | 161 right | heading *"Coppie de lettre du Roy du vingt neuf Janvier, Audict sieur de Maisse de Chartres receue le xiii.e mars"*; the clear opening is identical; printed in *Lettres missives* III, pp. 719-722 |
+| **f. 401r** (canvas 452) | Chartres, 31 Jan 1593 | 245 bis | fol. **158r** | 163 right | heading *"Autre coppie de lettre du Roy du dernier Janvier 1593 audict sieur, de Chartres"*, received on 18 March; the deciphered text and the clear close agree |
 | **f. 406** (canvas 457) | Chartres, 8 Feb 1593 | 247 | fol. **171r** | 176 right | heading *"Coppie de lettre du Roy audict sieur de Maisse de Chartres le huictiesme febvrier 1593, receue le viii.e d'Avril"*; preamble identical |
 | **f. 410** (canvas 461) | Mantes, 27 Apr 1593 | 251 | fol. **193v** | 199 left | heading *"Mante le vingt huictiesme Avril 1593, receue le vingt douxiesme May"* |
 
 Twins: **f. 404** (canvas 455) is the same despatch of 8 Feb 1593 as f. 406, sent by the other route ("double voye"),
-with a partial interlinear decipherment; Brienne 13 copies the letter once, at fol. 171r, under pièce 247. **f. 412**
+Brienne 13 copies the letter once, at fol. 171r, under pièce 247. Tomokiyo lists f. 404 as partly deciphered between the lines. We see no such writing over the cipher of ff. 404r, 404v and 405r on the Gallica images (1 January 2027, two looks by different agents). In the left margin of f. 404r, beside the ten cipher words inside the clear text, stand two or three small words, cut by the binding and not read; he may mean those. **f. 412**
 is the duplicate of f. 410 (Tomokiyo). The four leaves of catalogue 17 are four despatches in two ciphers; f. 404 is
 not one of the four (corrected 22 Sept 2026 in the maisse1592 notes).
 
@@ -43,18 +57,16 @@ text of f. 404 itself, which is why Tomokiyo finds the same cipher in the Savary
 
 ## What the letters say
 
-- **f. 406 / f. 404** (8 Feb 1593, Chartres). The King has answered every despatch and docketed the dates so Maisse can
-  tell what is lost; the Spanish insolence and the Pope; Pisany and Cardinal Gondi should not leave Rome; their going
-  would be of importance, and their entry among those of the League could breed division.
+- **ff. 398r-399r** (29 Jan 1593, Chartres). In clear: the King is getting ready to meet the army that has entered France again under Count Charles of Mansfeld. In cipher: Mayenne's assembly at Paris was opened three days ago; his declaration against the King; the Pope's refusal to hear the embassy of the King's Catholics; the King's letters patent and the counter-summons of his Catholic lords; what Maisse is to say of it in Venice; why no parlement was to act against the Pope's bull, and why the King will touch neither that nor the benefices before Pisany's embassy has an outcome; help for Lesdiguières.
+- **f. 401r** (31 Jan 1593, Chartres). All in cipher: Venice had promised to help Lesdiguières in Piedmont against the duke of Savoy once he had made a good start; Maisse is to press for it, and the letter goes by one of Lesdiguières' own men. If he is driven back, the duke will be bolder, and his father-in-law, the King of Spain, will use him against his neighbours.
+- **f. 406 / f. 404** (8 Feb 1593, Chartres). In clear: the King has answered every despatch and noted its date, and has written to the Grand Seigneur. In cipher: Rome and Pisany's arrival in Italy; the war in Piedmont and Lesdiguières; Gondi at Nancy with a passport; the King's journey to Tours and Saumur; a fund to keep the garrisons round Paris for a year; the duc de Mayenne gone to meet the foreign army while the Paris assembly waits. (Until 1 January 2027 this line described the end of Maisse's own letter of 10 April; WAINUT had pointed that out, finding 1 below.)
 - **f. 410** (27/28 Apr 1593, Mantes). Acknowledges Maisse's letters of 20 Feb, 7 and 23 Mar; the duc de Nevers held
   one courier in Champagne; warm assurance that Maisse's absence will cost him nothing in the King's favour; and that
   experience has proved Maisse's long-standing judgement of "les affaires de Rome" right.
 
 ## What is not done
 
-Both cipher blocks are transcribed sign by sign (one blind reader per part) and decrypted (`beling/`). A second
-reading of the cipher lines was made on 24 Dec 2026. Not done: the twins f. 404 and f. 412 (duplicates) are not transcribed past WAINUT's lines;
-the doubtful signs listed under Remaining gaps.
+No person has compared the readings with the scans.
 
 ## Log
 
@@ -120,18 +132,78 @@ the doubtful signs listed under Remaining gaps.
 - `validation.tsv` (written here from `key/key_full.tsv` plus the overrides applied to the 6,238 signs) and `python docs/_validate.py maisse1593 --write`: reading score -2.119 against random keys -4.660 (max -3.775, z 7.1) and the shuffled-text refit -2.835: verdict pass. The key was fitted to these same signs, so this shows that the letters read as French, not that the key is held-out.
 - Overlap: no other target holds ff. 406 or 410; `mayenne1586*` and `matignon1586*` are different ciphers.
 
+## The word count of 1 January 2027 (Andrew Beling, `beling/twins/`)
+
+The four leaves ff. 404r-405r and 412r-413r were read sign by sign by three AI readers who had only the sign catalogue, before any key was applied. They are a complete second encipherment of both cipher blocks. Two tests were written down first:
+
+- **The second leaves, key unchanged** (key of 25 December 2026): 0.936 of the letters are the copy's letters (ff. 404-405 0.929, ff. 412-413 0.940), against at most 0.361 for 200 keys with shuffled values. Pass (0.85 and a margin of 0.3 were asked). The text is the one the key was built on; the enciphering and the leaves are not.
+- **Another letter, f. 398r** (Chartres, 29 January 1593). Its text is in print (*Lettres missives* III, pp. 719-722, as the maisse1592 notes say); nobody who made the key or the test had opened it, and the plan wrongly took it as unknown: -4.149 per letter under the French model of 1600, against -4.829 for the best of 200 shuffled keys; with the new values frozen beforehand -4.099 against -4.495. Pass. It reads as French: *grand fondement des asseurances qui luy sont donnees de Rome*. Tomokiyo notes a partial decipherment between the lines of this leaf; a few pale letters stand over its fifth cipher line. The reader wrote down none, but the leaf is not wholly without help.
+
+| | 8 Feb 1593 | 27/28 Apr 1593 | both |
+|---|---|---|---|
+| words in cipher, on the leaves | 734 | 1,206 | 1,940 |
+| **read** | **697 (95.0%)** | **1,171 (97.1%)** | **1,868 (96.3%)** |
+| of these, exactly the copy's word | 621 | 1,011 | 1,632 |
+| the clerk's own spelling or abbreviation | 60 | 103 | 163 |
+| another word or form than the copy, given in full | 16 | 57 | 73 |
+| holes | 37 | 35 | 72 |
+| read by the same rule, first leaf alone | 598 (81.5%) | 1,054 (87.4%) | 1,652 (85.2%) |
+| same rule, second leaf alone | 601 (81.9%) | 1,092 (90.5%) | 1,693 (87.3%) |
+| same rule, either leaf, without the values of 1 January 2027 taken from the copy | 661 (90.1%) | 1,120 (92.9%) | 1,781 (91.8%) |
+| same rule, either leaf, without any value or sign name of 1 January 2027 | 655 (89.2%) | 1,115 (92.5%) | 1,770 (91.2%) |
+
+A word is read when one leaf gives every letter of it by the key; one letter missing on both leaves makes a hole. Until the evening of 2 January the words of the copy were counted (1,851 of 1,922); now it is the words of the leaves: where these have other words, ours are counted (`own_wording.tsv`, `leaf_words.tsv`). Two places where the plural *s* of *leur[s]* is missing on both leaves are holes now. The script, the tables and how a second agent checked them are in [`beling/twins/`](beling/twins/README.md). The running text with the holes in brackets is in `beling/reading_f406.md` and `reading_f410.md`.
+
+The ten words *pour le regard des presens que vous y aurez faict*, which stand in cipher inside the clear part (f. 406r l. 13 the first five, f. 404r all ten), are counted with the February letter. An earlier reading had *du pape* there; the copy too has *des pñs*.
+
+**New in the key** (19 signs under 25 names, `beling/twins/key_added.tsv`; three of them are printed by Tomokiyo for the same shape, 16 are taken from the copy): word signs for *comme*, *fort*, *mais*, *aussi*, *beaucoup*, *donner*, *dict*, *leur*, *fault*, *Italie*, *le grand duc*, *le pape*, *le roy d'Espagne*, *duc du Mayne*, *Espagnols*, and signs for *u*, *tt*, *ee*, *nn*. Five of them (the values of `Gam`, `ck`, `lam`, `part`, `L`) also stand where they should on f. 398r.
+
+**What the leaves settle where the copy was doubtful.** Fol. 172v l. 24: *j'ay besoing d'en faire ung a Tours* (a journey; the copyist left a gap). Fol. 193v l. 24: one *estes*; the copyist wrote it twice. Fol. 194v l. 24: *qui a grandement merité de leur roy et de la cause qu'il soustient*. The *ambar* of fol. 194v is *l'Ambert* (Lambert), whose arrival at Venice both leaves and the copy give in clear (*de Lambert*); he was taken for the ambassador before. Fol. 195v: "Gien-ne" is *Geneve*, spelled out letter by letter on both leaves. The sign `1` is *o*. `4` is not settled: the key keeps Tomokiyo's *q*, but none of its 12 places gives *q*, and most want *a* (see `beling/twins/README.md`). `a~` alone is *aduis* at a few places.
+
+**Where the King's text differs from the copy**, 42 places are listed at the end of the two reading files. The ones that change the sense: *leur en donnera* (not *luy envoiera*), *secours* (not *services*), *les exciter* (not *assister*), *seigneurs catholiques* (not *seigneurs*), *possible que Dieu pourra amener*.
+
+## The two January letters (2 January 2027, Andrew Beling, `beling/january/`)
+
+ff. 398r-399r (94 cipher lines, 3,303 signs) and f. 401r (36 lines and one added above the line, 1,957 signs) were read sign by sign by three AI readers with the sign catalogue only, every line twice. The key of the later letters was not changed. We then wrote our own reading of both letters, froze it (`beling/january/FREEZE.txt`), and only after that opened the edition and Brienne 13. Our reading and the copies agree almost word for word.
+
+| | 29 Jan 1593 | 31 Jan 1593 | both |
+|---|---|---|---|
+| words in cipher, on the leaf | 840 | 556 | 1,396 |
+| key of the later letters alone, on the blind copies as written | 617 (73.5%) | 453 (81.5%) | 1,070 (76.6%) |
+| with shapes looked at again, nulls and values worked out before the copy was opened | 748 (89.0%) | 512 (92.1%) | 1,260 (90.3%) |
+| **read**, with the values taken from the copy | **750 (89.3%)** | **522 (93.9%)** | **1,272 (91.1%)** |
+| exactly the copy's word / own spelling / other wording | 623 / 77 / 50 | 423 / 55 / 44 | 1,046 / 132 / 94 |
+| holes | 90 | 34 | 124 |
+
+Each letter stands on one leaf, so a word is read when one of the two blind copies of that leaf gives every letter of it. New signs: *o*, *u*, *g*, *celluy*, *assez*, *le duc de Savoye*. The clerk of f. 401r writes for *p* what Tomokiyo lists under *q*. On f. 399r ll. 4-6 meaningless signs are strewn between the letters, and a reader of the time struck out about 10 of these 40 signs, all figures, and put no letter over the rest. So the cipher has nulls. The values *duc du Mayne*, *le pape*, *leur*, *dict*, *donner*, *aussi*, *mais* and *fort*, which had been taken from the copies of the later letters, fit here in a text they were not taken from.
+
+Where the leaves differ from the copy in sense: f. 398r, the duke's declaration came out *avant* the opening (copy *apres*); f. 398v, his own people *n'ont encores* the poison of Spain in their hearts (the manuscript copy drops the *not*; the print of 1846 has it); f. 401r, a clause the copy lacks, *qu'il ne fault douter qui n'en face son faict propre* (of the duke's father-in-law), and *pierr[e]s*, stones to be turned (the clerk left out an *e*, so the word counts as a hole), where the copy has *prieres*.
+
+**Check (2 January 2027).** Another AI agent had 21 lines read blind by two helpers: 931 signs, 4 unlike both earlier copies, none against the settled text. Its own script, over the words of the leaf, gives 1,275 of 1,393 (91.5%). Ours gives 1,272 of 1,396. The difference is six places. F. 399r l. 2: we count the *n'* of *l'on n'ait veu* (read). Ff. 398v ll. 14 and 35: where the binding has taken signs we keep the copy's *De laquelle* and *a faute* as holes, and the checker has *quelle* (read) and *faulte*. F. 401r ll. 3, 10 and 15: *comme*, *es* and *m'est* are whole on the leaf, but make no sense as they stand, so we count them as holes.
+
+## Transcription doubts
+
+- `6b`, `s5`, `II`, `H`, `tri` and other names that covered two shapes - read: split by shape in `beling/twins/shape_splits.tsv`; checked: image, decode, transcription; a second agent confirmed 83 of 86 places and three were withdrawn.
+- `mm` at 406v.28, 411r.33 and 413r.23 - read: three plain minims, not the tied form for *my*; checked: image, decode, transcription.
+- `yu` / `y` at 410v.17 and 412v.6 (*roy*) - read: v-headed, y, at 410v.17; cannot be told at 412v.6, where the edge cuts the sign; checked: image, decode, transcription; the word rests on the first leaf.
+- `qq` (*Sa Saincteté*, 410r.20) and `oo~` (*le roy d'Espagne*, 410v.21 and 412v.10) - read: as given; checked: image, decode, transcription; too few places to confirm.
+- `LL` (404r.25) - read: no value; checked: image, decode, transcription; the word is counted as a hole.
+
 ## Remaining gaps
 
-- 55 places of the cipher transcription stay open after two readings (marked `?`; `beling/transcription/changes_2026-12-25.tsv`) - blocker: workable
-- signs not settled: `a~` alone, `1`, `4` - blocker: illegible; the `y` sign was separated into two signs on 24 Dec 2026
-- three copy readings open (fol. 172v l. 24, 193v l. 24, 194v l. 24); "Gien-ne" (fol. 195v) not identified - blocker: illegible
+- 90 words of the letter of 29 January and 34 of that of 31 January that the leaf does not give in full (in brackets in the reading files; each with both blind copies in `beling/results/january_words.tsv`) - blocker: illegible. On ff. 398v and 399r most of them stand in the binding, where the photograph loses one or more signs at the end or the beginning of each line; on ff. 398r and 401r the clerk left out or mistook a letter. The copy gives every word. A photograph of the opened volume would settle the first kind. No second encipherment of either letter is known: Tomokiyo lists none.
+- 72 words that neither leaf gives in full (37 in the February letter, 35 in the April letter; in brackets in the reading files, each with both readings in `beling/results/two_witness_words.tsv`). Most lack one letter, where both leaves are blotted or the clerk slipped; the copy gives the word - blocker: illegible. Each was looked at on all three witnesses. A sharper photograph of the leaves would settle some.
+- Three signs rest on one or two places (`qq`, `oo~`, `LL`), and two in the January letters on one (*assez*, *le duc de Savoye*) - blocker: no-key-material. The office's own key sheet is not known.
 
 ## Escalation
 
-- [x] siblings: f. 404 (twin of f. 406, partial interlinear) and f. 412 (twin of f. 410) identified
+- [x] siblings: f. 404 (twin of f. 406) and f. 412 (twin of f. 410) identified
 - [x] clear-pages: Brienne 13 fol. 171r and 193v located
 - [x] known-keys: Tomokiyo's key for this cipher (src/henryiv_Maisse2.png) applied unchanged to six stretches (128 signs) of ff. 404, 406, 410 on 27 Oct 2026; it matches the copies on all six, at 0.79 to 1.00 of signs per stretch (wainut/decode_check.py). The rest of the cipher is not yet transcribed; 11-12 Nov 2026 tested on both whole blocks (`beling/`)
 - [x] print: Berger de Xivrey used to locate the copies
+- [x] siblings (1-2 January 2027): ff. 404-405 and 412-413 read in full as second witnesses; ff. 398r-399r and 401r read in full
+- [x] clear-pages (2 January 2027): Brienne 13 fol. 156r-159v, the copies of both January letters, transcribed
+- [x] print (1-2 January 2027): f. 398 is printed in *Lettres missives* III, pp. 719-722; no printed text of the other three found in that volume or by web search; supplement VIII has neither January letter; supplement IX, searched in its machine-read text, prints none of the four
 - [n/a] key-rebuild: the key exists (Tomokiyo); corrected and extended from the leaves (`beling/key/key_full.tsv`, 12 Nov 2026)
 - [x] retry: 11-12 Nov 2026, both blocks transcribed; Tomokiyo's key 0.818 (fail); rebuilt key 0.894 on held-out lines (pass)
 
