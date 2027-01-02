@@ -77,7 +77,7 @@ The method label follows this account for the petition: key recovered from ciphe
 
 ## Prior work
 
-- The printed inventory of the library (vol. VII, Mss/2413 no. 23) says that on 1 July 1676 (f. 73) Borja sent a cipher letter of the baron of Bergeyck. The petition is perhaps that enclosure; not checked.
+- The printed inventory of the library (vol. VII, Mss/2413 no. 23) says that on 1 July 1676 (f. 73) Borja sent a cipher letter of the baron of Bergeyck. The petition is that enclosure by the clear copy of Bergeyck’s letter of the same day (ff. 107v-108r): he sends a copy of the memorial given to the King and says that he asked Borja to put it in cipher. Reported by Carlos Ortega (issue #6033, 1 January 2027), not seen here. Bergeyck’s own letters are in another cipher: [bergeyck1676](../bergeyck1676/NOTES.md).
 - A note on the back of the petition says that it was deciphered on 16 July 1676. That text has not been found.
 - Brice Dudout found the correspondence (lead 2253, issue #254; Borja's letters are lead 3983). Muthana03 listed the four letters by folio, as letters with no translation named, on 19 December 2026 ([note](../../research/vetting_2026-12-19_Muthana03/notes/3983.md)).
 - The contributor found no earlier reading of these five documents.

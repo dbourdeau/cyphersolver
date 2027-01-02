@@ -14503,7 +14503,7 @@
     "R657": {
      "decode_status": "Partially decrypted",
      "proposed": "Partially decrypted",
-     "note": "Codebreaker's worksheets in the two-figure nomenclator whose key is R725 (bare/barred/ticked groups); not yet decoded with it. The key's vocabulary (Marques Inichiosa, C. Barberino) dates the file to 1623-24, not 1558/1625.",
+     "note": "Codebreaker's worksheets in the two-figure nomenclator whose key is R725 (bare/barred/ticked groups); not yet decoded with it. Images P3, P5 and P7 also hold lines of the three-figure code of R722 (reported by Mikael Hammarlind, issue #6018; five sequences agree with the worksheets of R722). The key's vocabulary (Marques Inichiosa, C. Barberino) dates the file to 1623-24, not 1558/1625.",
      "reading": null,
      "reading_not_needed": true,
      "sent": false,
@@ -20674,6 +20674,20 @@
     "cipher_type": "homophonic substitution"
    },
    "records": {
+    "R5416": {
+     "decode_status": "N/A",
+     "proposed": "Decrypted",
+     "note": "Deciphered with the key recovered from R5562 (cart. 1598), unchanged: 146 of 166 words; Italian, Sarzana, April, no year; on messer Ludovico and Tomasino. Same key as R5456, R5562, R5572, R5573, R5575-R5577 and R5586. Files: targets/sarzana1477/transcription_R5416.txt, reading_R5416.md.",
+     "sent": false,
+     "consent": "HOLD: transcription and reading by Mikael Hammarlind (issue #6061); not cleared with him for DECODE."
+    },
+    "R5456": {
+     "decode_status": "N/A",
+     "proposed": "Decrypted",
+     "note": "Deciphered with the key recovered from R5562 (cart. 1598), unchanged: 128 of 139 words; Italian, Sarzana, 11 September, no year. Same key as R5416, R5562, R5572, R5573, R5575-R5577 and R5586. Files: targets/sarzana1477/transcription_R5456.txt, reading_R5456.md.",
+     "sent": false,
+     "consent": "HOLD: transcription and reading by Mikael Hammarlind (issue #6045); not cleared with him for DECODE."
+    },
     "R5562": {
      "decode_status": "N/A",
      "proposed": "Partially decrypted",
@@ -22914,7 +22928,7 @@
    "skip": "Not a DECODE record: 212 telegrams of the Polish General Staff in CAW-WBH I.301.8.640 and 652 (WBH PDF scans; catalogue 6258-7172, no decode_ids); no DECODE record to correct. Not written up yet (Status: in progress, 18 Dec 2026). Hold: Craig Vander Galien has not been asked about DECODE use of his transcriptions, key and readings."
   },
   "genova1580": {
-   "skip": "No DECODE record is named in the notes. The public records searched on 23 Dec 2026 show none of AGS Estado leg. 1410 (12 of the 20 Simancas rows listed could be seen); the repository index has none for EST,LEG,1416,225; for the other letters DECODE was not searched. Rights by part (folders joined on 31 Dec 2026): perez1578 CLEARED by Brice Dudout for DECODE (issue #3450, 23 Dec 2026): transcription, key and reading may go, no images; credit \"Brice Dudout, with Claude agents\", and state how far the result is checked. idiaquez1577 HOLD: contributed transcriptions and readings (WAINUT, PR #510; Brice Dudout, PRs #593, #3286 and #5544), do not send until both contributors agree. alcanices1580 HOLD: do not send until the contributor agrees (Carlos Ortega, issue #4779; CC BY 4.0). farnese1580: Carlos Ortega, issue #5445, texts CC BY 4.0. Mendoza 1580: Brice Dudout (PR #3986); 1580 to 1582, the other letters: Andrew Aymeloglu (PRs #5570, #5770 and #5817, CC0). idiaquez1577/doria1581 HOLD: Brice Dudout (PR #5695), do not send until he agrees.",
+   "skip": "No DECODE record is named in the notes. The public records searched on 23 Dec 2026 show none of AGS Estado leg. 1410 (12 of the 20 Simancas rows listed could be seen); the repository index has none for EST,LEG,1416,225; for the other letters DECODE was not searched. Rights by part (folders joined on 31 Dec 2026): perez1578 CLEARED by Brice Dudout for DECODE (issue #3450, 23 Dec 2026): transcription, key and reading may go, no images; credit \"Brice Dudout, with Claude agents\", and state how far the result is checked. idiaquez1577 HOLD: contributed transcriptions and readings (WAINUT, PR #510; Brice Dudout, PRs #593, #3286 and #5544), do not send until both contributors agree. alcanices1580 HOLD: do not send until the contributor agrees (Carlos Ortega, issue #4779; CC BY 4.0). farnese1580: Carlos Ortega, issue #5445, texts CC BY 4.0. Mendoza 1580: Brice Dudout (PR #3986); 1580 to 1582, the other letters: Andrew Aymeloglu (PRs #5570, #5770, #5817 and #6041, CC0). vargasmexia1578 HOLD: KubaFracek (PR #6038), do not send until they agree. idiaquez1577/doria1581 HOLD: Brice Dudout (PR #5695), do not send until he agrees.",
    "writeup": "https://cyphersolver.com/genova1580.html"
   },
   "gonzaga1439": {
@@ -25717,6 +25731,72 @@
   "schomberg1573": {
    "writeup": "https://cyphersolver.com/schomberg1573.html",
    "skip": "No DECODE record is named in the notes, and DECODE was not searched. HOLD: do not send until the contributor agrees (#5972, Alex4DB)."
+  },
+  "porta1712": {
+   "writeup": "https://cyphersolver.com/porta1712.html",
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched. HOLD: do not send until the contributor agrees."
+  },
+  "r5430": {
+   "writeup": "https://cyphersolver.com/r5430.html",
+   "skip": "Record R5430 (ASMi cart. 1597 no. 130): deciphered, 270 of 298 words; 22 April, probably 1479. The transcription and reading in targets/r5430/ are not sent yet. HOLD: do not send until the contributor agrees (#6054, aaymeloglu)."
+  },
+  "belz1709": {
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched. HOLD: do not send until the contributor agrees (#6034, KubaFracek)."
+  },
+  "caraffe1557": {
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched. HOLD: do not send until the contributor agrees (#6029, KubaFracek)."
+  },
+  "breukelman1796": {
+   "writeup": "https://cyphersolver.com/breukelman1796.html",
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched. HOLD: do not send until the contributor agrees."
+  },
+  "desturler1797": {
+   "writeup": "https://cyphersolver.com/desturler1797b.html",
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched. HOLD: do not send until the contributor agrees."
+  },
+  "sancho1564": {
+   "writeup": "https://cyphersolver.com/sancho1564.html",
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched. HOLD: do not send until the contributor agrees."
+  },
+  "colonna1522": {
+   "writeup": "https://cyphersolver.com/colonna1522.html",
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched. HOLD: do not send until the contributor agrees."
+  },
+  "desmottes1679": {
+   "writeup": "https://cyphersolver.com/desmottes1679.html",
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched. HOLD: do not send until the contributor agrees."
+  },
+  "trinidad1897": {
+   "writeup": "https://cyphersolver.com/trinidad1897.html",
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched. HOLD: do not send until the contributor agrees (#6019, coforfe)."
+  },
+  "timesfrankenstein1870": {
+   "writeup": "https://cyphersolver.com/timesfrankenstein1870.html",
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched. HOLD: do not send until the contributor agrees (#6066, lessoteric)."
+  },
+  "bergeyck1676": {
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched. HOLD: do not send until the contributor agrees (#6033, coforfe)."
+  },
+  "albert1897tunis": {
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched. HOLD: do not send until the contributor agrees (#6049, joaocpst-code)."
+  },
+  "bonjourmignontunis1897": {
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched. HOLD: do not send until the contributor agrees (#6055, joaocpst-code)."
+  },
+  "cheriegp1900journal": {
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched. HOLD: do not send until the contributor agrees (#6058, joaocpst-code)."
+  },
+  "journal1896oct": {
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched. HOLD: do not send until the contributor agrees (#6056, joaocpst-code)."
+  },
+  "kpcoeur1897journal": {
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched. HOLD: do not send until the contributor agrees (#6057, joaocpst-code)."
+  },
+  "lv350journal1900": {
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched. HOLD: do not send until the contributor agrees (#6059, joaocpst-code)."
+  },
+  "paques1902journal": {
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched. HOLD: do not send until the contributor agrees (#6050, joaocpst-code)."
   }
  }
 }

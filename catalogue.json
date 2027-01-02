@@ -20479,8 +20479,8 @@
    "language": "Spanish",
    "region": "Italy",
    "period": "1560-1589",
-   "shelfmark": "AGS, EST,LEG,1401-1432 (Génova): EST,LEG,1401,41; EST,LEG,1401,53; EST,LEG,1401,54; EST,LEG,1401,225; EST,LEG,1405,119; EST,LEG,1408,159; EST,LEG,1410,115; EST,LEG,1414,8; EST,LEG,1414,15; EST,LEG,1414,39; EST,LEG,1414,98; EST,LEG,1414,100; EST,LEG,1416,11; EST,LEG,1416,20; EST,LEG,1416,171; EST,LEG,1416,172; EST,LEG,1418,2; EST,LEG,1418,6; EST,LEG,1418,9; EST,LEG,1418,10; EST,LEG,1418,124; EST,LEG,1418,125; EST,LEG,1419,5; EST,LEG,1419,7; EST,LEG,1430,169; EST,LEG,1430,170",
-   "folio_note": "26 items; images online",
+   "shelfmark": "AGS, EST,LEG,1401-1432 (Génova): EST,LEG,1401,41; EST,LEG,1401,53; EST,LEG,1401,54; EST,LEG,1401,225; EST,LEG,1405,119; EST,LEG,1408,159; EST,LEG,1410,115; EST,LEG,1414,8; EST,LEG,1414,15; EST,LEG,1414,39; EST,LEG,1414,98; EST,LEG,1414,100; EST,LEG,1416,20; EST,LEG,1416,171; EST,LEG,1416,172; EST,LEG,1418,2; EST,LEG,1418,6; EST,LEG,1418,9; EST,LEG,1418,10; EST,LEG,1418,124; EST,LEG,1418,125; EST,LEG,1419,5; EST,LEG,1419,7; EST,LEG,1430,169; EST,LEG,1430,170",
+   "folio_note": "25 items; images online",
    "cls": "C",
    "status": "PARES hits (27 Oct 2026, \"carta cifrada\"/\"cifrada\"; EST,LEG,1401,54, 1416,11 and 1416,79 also \"no descifrada\"). Pairs of \"Carta cifrada\" and \"Duplicado de carta cifrada\" of the same letter are common (e.g. 1414, 1416). PARES full-text search matches words, not the phrase, so a term hit is a pointer; the hit-list title says the letter is in cipher, not whether a decipherment is filed with it. Sibling of the Binasco 1592 row already here (EST,LEG,1424,79). EST,LEG,1394,247 (PARES 3576569, García de Toledo to Philip II, 16 July 1565), found in the sweep, is targets/toledo1565/, already solved, and was taken out of this row at the merge review (27 Oct 2026); its key (two-digit homophonic, 12-43) is the first to try on the García de Toledo items here. known.py missed it because the repo writes \"AGS Estado leg. 1394 no. 247\", not \"EST,LEG,1394,247\"; re-run with \"leg. 1401/1405/1408/1410/1413/1414/1416/1418/1419/1430/1432\": no other hits for the remaining legajos (checked 27 Oct 2026). EST,LEG,1410,115 (Idiáquez and Mendoza, 24 Nov 1577) is deciphered in part: 640 of 703 words, 91.0%, with the 1577 Genoa key (targets/genova1580/idiaquez1577/, 23 Dec 2026); the other items stay open. EST,LEG,1432,169 (Vivas, 8 November 1603) was taken out on 23 Dec 2026: its clear copy of the time is EST,LEG,1432,61 (targets/vivas1603). That table (Tomokiyo's Cp.39) is a held key to try on the Genoa items of about 1595 to 1604; 1430,169 and 1430,170 are deciphered in part with it (395 of 523 words; targets/vivas1603, PR #3297, in progress). 26 Dec 2026: EST,LEG,1413,183 read with Cp.30 (targets/genova1580); its duplicate is 1413,184. EST,LEG,1418,9, 1418,10 and 1418,14 deciphered in part with Cg.12 (targets/genova1418). EST,LEG,1418,15 (other dispatch of 1418,14) deciphered in part with Cg.12 (targets/genova1418). The other items stay open. 30 Dec 2026: EST,LEG,1401,225 (Oviedo, 2 June 1571) read, key recovered from the ciphertext (targets/oviedo1571, issue #5468, 158 of 161 words); its decipherment of 1571 is EST,LEG,1401,137. Letters of Oviedo of 13 May, 1 July and 6 July 1571 (EST,LEG,1401,121, 142 and 154) are in the same cipher with the decipherment in the margin. The table is a key to try on 1401,41, 1401,53 and 1401,54. The other items stay open. 1 January 2027: AGS EST,LEG,1408,159 read (gandia1575/mendoza1576); 1405,119 read (zuniga1575/idiaquez1575); 1419,5 and 1419,7 are in sfondrati1583. Carlos Ortega. The other items stay open.",
    "why": "The densest cipher run in the sweep (about 80 items, 1571-1587 mostly): duplicates of the same letter give depth, and the series spans the 1570s-80s Italian cipher changes (see the key leads).",
@@ -20660,7 +20660,7 @@
     "by": "claude frame check p02"
    },
    "repository": "ags",
-   "outcome": "attempted, open: read in part (targets/oviedo1571, targets/genova1580/idiaquez1577, targets/genova1580, targets/sfondrati1583). 31 Dec 2026: nineteen letters of 1581 are read with Cp.30 (targets/genova1580/mendoza1581, Andrew Aymeloglu, PR #5570) and taken out of the list: EST,LEG,1414, nos. 4, 16, 22, 26, 32, 38, 40, 46, 49, 54, 67, 85, 93, 99, 107, 153, 161, 163 and 242. Nos. 8, 15, 39, 98 and 100 stay in the list but are other copies of nos. 4, 16, 38, 99 and 93, so their text is known. Later the same day fifty-six more texts of Mendoza of 1580 to 1582 were read with Cp.30 (targets/genova1580, mendoza1580, mendoza1581 and mendoza1582; Andrew Aymeloglu, PRs #5570, #5770 and #5817). Twelve of them were in the list and are taken out: EST,LEG,1413, nos. 172, 173, 235 and 239; EST,LEG,1416, nos. 17, 18, 22, 58, 62, 79, 80 and 81. No. 11 of 1416 was tried and is under 95%; of no. 20 there is no clean copy; both stay in the list. EST,LEG,1416,171 and 172 (Pedro de Mendoza, 1582) are read in part with Cg.12: 407 of 506 words (targets/sfondrati1583/genova1582_171_172, Brice Dudout, PR #5643). They stay in the list. EST,LEG,1419,5 was tested only (PR #5665): Cg.12 came nearest of six keys, but the test was not passed. For the items of 1416 of October to December 1582 Cg.12 is the first key to try; for earlier items, Cp.30."
+   "outcome": "attempted, open: read in part (targets/oviedo1571, targets/genova1580/idiaquez1577, targets/genova1580, targets/sfondrati1583). 31 Dec 2026: nineteen letters of 1581 are read with Cp.30 (targets/genova1580/mendoza1581, Andrew Aymeloglu, PR #5570) and taken out of the list: EST,LEG,1414, nos. 4, 16, 22, 26, 32, 38, 40, 46, 49, 54, 67, 85, 93, 99, 107, 153, 161, 163 and 242. Nos. 8, 15, 39, 98 and 100 stay in the list but are other copies of nos. 4, 16, 38, 99 and 93, so their text is known. Later the same day fifty-six more texts of Mendoza of 1580 to 1582 were read with Cp.30 (targets/genova1580, mendoza1580, mendoza1581 and mendoza1582; Andrew Aymeloglu, PRs #5570, #5770 and #5817). Twelve of them were in the list and are taken out: EST,LEG,1413, nos. 172, 173, 235 and 239; EST,LEG,1416, nos. 17, 18, 22, 58, 62, 79, 80 and 81. No. 11 of 1416 is read too (202 of 218 words, PR #6041) and is taken out on 2 January 2027; of no. 20 there is no clean copy; it stays in the list. EST,LEG,1416,171 and 172 (Pedro de Mendoza, 1582) are read in part with Cg.12: 407 of 506 words (targets/sfondrati1583/genova1582_171_172, Brice Dudout, PR #5643). They stay in the list. EST,LEG,1419,5 was tested only (PR #5665): Cg.12 came nearest of six keys, but the test was not passed. For the items of 1416 of October to December 1582 Cg.12 is the first key to try; for earlier items, Cp.30."
   },
   {
    "id": 756,
@@ -23938,7 +23938,7 @@
    "access": "online",
    "access_note": "online (set 4 Nov 2026 from vetting.seen, scan: https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/3954500 (FRIAS,C.128,D.17, images 1, 2, 5 v)",
    "repository": "ahnob",
-   "outcome": "Read, 1 January 2027: 4,333 of 4,675 cipher words (targets/villena1516, PR #5899, Álvaro Lozano Murciego). Written at Brussels, 31 March to 22 April 1516, not 1475-1479."
+   "outcome": "Read, 1 January 2027: 4,336 of 4,677 cipher words (targets/villena1516, PR #5899 and #6065, Álvaro Lozano Murciego). Written at Brussels, 31 March to 22 April 1516, not 1475-1479."
   },
   {
    "id": 846,
@@ -24279,9 +24279,9 @@
     "duplicates": "known.py 'Cardona': catalogue 854 and 1041 (Cardona 1513, a different set of letters). No duplicate of these four letters.",
     "verdict": "open"
    },
-   "outcome": "attempted, open",
-   "known": "Key recovered ciphertext-only (4 Nov 2026, targets/cardona1517/, PR #264 by Michael Brackx, issue #262): sign alphabet recovered without a crib and the frequent code groups read; confirmed by two names (Borghese Petrucci 1517, Giampaolo Baglioni beheaded June 1520). About 75% of plaintext letters read as sense, about half the sentences without a hole: decoded, not read. Letter /1 is dated 5 Oct 1517 on the page (the record says 5 Mar); /2 and /3 are wholly in clear; no decipherment or key on any leaf.",
-   "open": "Letter /1 blocks A, B, C and letter /4 block D: 22 code types without a value and 12 doubtful, mostly single occurrences; the candidate key BRAH 9/15 ff. 1-6 (Galende Diaz 1994, DECODE R9815-R9820, restricted images) was not compared and needs DECODE access. Not on DECODE (no record for these letters).",
+   "outcome": "Read, 2 January 2027: 762 of 827 cipher words (targets/cardona1517). Key recovered from the ciphertext alone by Michael Brackx (issue #262, PR #264, 4 November 2026); corrected, and the four passages read, by Carlos Ortega (issue #6046).",
+   "known": "Key and reading in targets/cardona1517: 762 of 827 cipher words in four passages (letter /1, blocks A, B, C; letter /4, block D). Signs for letters and word groups in alphabetical order. Letter /1 is dated 5 Oct 1517 on the page (the record says 5 Mar); /2 and /3 are wholly in clear; no decipherment or key on any leaf.",
+   "open": "8 of 131 word groups have no value, among them the surname of a Francisco at law with the duchess of Terranova. The key book BRAH 9/15 ff. 1-6 (DECODE R9815-R9820, restricted images) was not compared. Not on DECODE.",
    "repository": "bne"
   },
   {
@@ -38989,14 +38989,14 @@
    "region": "Spain",
    "period": "1497-1559",
    "shelfmark": "Madrid, Biblioteca Nacional de España, MSS/20212/61/1-7 (Gayangos); BDH bdh0000186690",
-   "folio_note": "seven letters 1496-1522, 'parcialmente cifradas'",
+   "folio_note": "seven letters 1496-1522, 'parcialmente cifradas' Letter 7 (ff. 22-25) is not by Juan Manuel; it is probably of 1564 (targets/sancho1564).",
    "cls": "B",
-   "status": "Letters 1 and 2 (Genoa, 1496) are partially decoded in targets/juanmanuel1496. Letters 5 and 7 use two further systems and remain open. No cipher was seen on the inspected pages of letters 3, 4 and 6.",
+   "status": "Letters 1 and 2 (Genoa, 1496) are partially decoded in targets/juanmanuel1496. Letters 5 and 7 use two further systems. Letter 7 (signed Sancho, June, probably 1564) is deciphered in part in targets/sancho1564 (1,025 of 1,401 words, 2 Jan 2027). Letter 5 is matched with a published key and deciphered in part in targets/juanmanuel1521; that work is not finished. No cipher was seen on the inspected pages of letters 3, 4 and 6.",
    "why": "The two 1496 Genoa letters document Lasry’s no. 95 system. The collection also preserves two further cipher systems.",
    "importance": 4,
    "solvability": 3,
    "difficulty": 3,
-   "verify": "Examine the separate systems of letters 5 and 7. For letters 3, 4 and 6, the observation covers only the pages inspected.",
+   "verify": "Finish letter 5 (targets/juanmanuel1521). For letter 7, read the cipher lines on the back, f. 23v. For letters 3, 4 and 6, the observation covers only the pages inspected.",
    "links": [
     {
      "label": "BDH viewer",
@@ -62980,13 +62980,7 @@
     ]
    },
    "repository": "agi",
-   "outcome": "read in part (targets/sosa1554): letters 2-5 3,913 of 4,056 cipher words (WAINUT's key corrected by Carlos Ortega, issue #5486, 30 Dec 2026); letter 1 decoded, not read, its text known from Panama 29",
-   "reserved": {
-    "by": "Álvaro Lozano Murciego",
-    "since": "2027-01-01",
-    "until": "2027-01-15",
-    "kind": "claim"
-   }
+   "outcome": "Read, 2 January 2027: all five letters, 4,529 of 4,589 cipher words (targets/sosa1554). Letter 1 494 of 504 (Álvaro Lozano Murciego, PR #6064); letters 2-5 4,035 of 4,085. Key by WAINUT from the clear copy of letter 1, corrected by Carlos Ortega (issue #5486)."
   },
   {
    "id": 2205,
@@ -70723,14 +70717,14 @@
    "counted": true,
    "year": 1450,
    "date": "15th century (DECODE gives the placeholder 1450)",
-   "title": "Sforza chancery letters in cipher, ASMi Carteggio Sforzesco cart. 1597, sign family A (6 records)",
+   "title": "Sforza chancery letters in cipher, ASMi Carteggio Sforzesco cart. 1597, sign family A (5 records)",
    "correspondents": "unknown (Sforza ambassadors and agents → the Duke of Milan, to be identified from addresses)",
    "place": "unknown",
    "language": "Italian",
    "region": "Italy",
    "period": "15th century",
-   "shelfmark": "Archivio di Stato di Milano, Carteggio Visconteo-Sforzesco, cart. 1597 (Chiavi e cifrari), nos. 125, 126, 127, 128, 129, 130 (DECODE R5425, R5426, R5427, R5428, R5429, R5430)",
-   "folio_note": "Sign hand: dense full-page letters in one cursive Greek-looking hand (signs W, a barred divide, x, a lambda, 7), no word division, 12-20 lines each. Whole letters in cipher; R5430 (cart. 130) repeats one 8-sign string four times, a name or title; R5425 and R5426 are the densest. UPDATE 7 Nov 2026: with the sensitive sign detector (targets/sforza1597/signreader.py) the six letters R5425-R5430 (about 13,500 signs, all one alphabet: page similarity 0.80-0.95) give a CTTS Italian score 1.64 times the shuffled signs (no signal with the first reader) and 6.1% of the decryption in 5+ letter words (shuffled 1.9%); key refinement does not help (11.2% to 10.2%). Signal present, not read.",
+   "shelfmark": "Archivio di Stato di Milano, Carteggio Visconteo-Sforzesco, cart. 1597 (Chiavi e cifrari), nos. 125, 126, 127, 128, 129 (DECODE R5425, R5426, R5427, R5428, R5429)",
+   "folio_note": "Sign hand: dense full-page letters in one cursive Greek-looking hand (signs W, a barred divide, x, a lambda, 7), no word division, 12-20 lines each. Whole letters in cipher; R5430 (cart. 130) repeats one 8-sign string four times, a name or title; R5425 and R5426 are the densest. UPDATE 7 Nov 2026: with the sensitive sign detector (targets/sforza1597/signreader.py) the six letters R5425-R5430 (about 13,500 signs, all one alphabet: page similarity 0.80-0.95) give a CTTS Italian score 1.64 times the shuffled signs (no signal with the first reader) and 6.1% of the decryption in 5+ letter words (shuffled 1.9%); key refinement does not help (11.2% to 10.2%). Signal present, not read. R5430 left this entry on 2 Jan 2027 (targets/r5430, deciphered).",
    "cls": "A",
    "status": "Split from catalogue 1310 on 6 Nov 2026 (targets/sforza1597/): the 59 cart. 1597 cipher records are not one cipher. Grouped here by sign hand on the full-page DECODE PDFs; the groups are a proxy for keys, not proven keys, and may split further once a key sheet is matched. DECODE: status N/A, no metadata, no decipherment on the leaves.",
    "why": "A large body of unread 15th-century Milanese diplomatic ciphers filed with the keys that should read them.",
@@ -70738,7 +70732,7 @@
    "solvability": 4,
    "difficulty": 3,
    "score_note": "Scored from full-page PDFs of every record in the family, viewed 6 Nov 2026 (targets/sforza1597/)",
-   "verify": "Transcribe R5430 (about 400 signs) and run a homophonic solver; compare with the cart. 1597 key sheets (all 114 viewed at contact-sheet scale: none uses these signs). Sibling pool: catalogue 1311 (cart. 1598 and 1591).",
+   "verify": "Transcribe R5425 to R5429 and read them with the key of R5430 (targets/r5430; Prabal Gupta published sign rows and one key for R5425 to R5430 in November 2026). Earlier test: compared with the cart. 1597 key sheets (all 114 viewed at contact-sheet scale: none uses these signs). Sibling pool: catalogue 1311 (cart. 1598 and 1591).",
    "links": [
     {
      "label": "DECODE R5425",
@@ -70765,8 +70759,7 @@
     5426,
     5427,
     5428,
-    5429,
-    5430
+    5429
    ],
    "needs_archive_scan": "no",
    "access_note": "scans on DECODE (free login)",
@@ -70795,7 +70788,10 @@
     "key_in_volume": "cart. 1597 nos. 1-114 and 169-171 (DECODE R5301-R5414, R5469-R5471); all viewed, none matched or tested against these letters yet."
    },
    "repository": "asmi",
-   "scored": "vetted"
+   "scored": "vetted",
+   "known": "R5430, the sixth letter of the family, is deciphered (targets/r5430, PR #6054, Andrew Aymeloglu, 270 of 298 words). Prabal Gupta published one key for R5425 to R5430 from the ciphertext alone, with sign rows, in November 2026 (github.com/prabal-rje/branicki-1757, folder sforza-1597). By his tests the five letters here are in that key.",
+   "open": "Readings in sentences of R5425 to R5429. Put the key of targets/r5430 on his sign rows first; the letters may also settle its ten name signs.",
+   "as_of": "2027-01-02"
   },
   {
    "id": 2400,
@@ -71030,7 +71026,8 @@
     "key_in_volume": "cart. 1597 nos. 1-114 and 169-171 (DECODE R5301-R5414, R5469-R5471); all viewed, none matched or tested against these letters yet."
    },
    "repository": "asmi",
-   "scored": "vetted"
+   "scored": "vetted",
+   "outcome": "Read, 2 January 2027: R5416 (146 of 166 words) and R5456 (128 of 139) are in the key of catalogue 2629 and are in targets/sarzana1477 (issues #6061 and #6045, Mikael Hammarlind; earlier keys and partial readings by Prabal Gupta). R5419, the third record of the first version of this entry, has its own key (targets/r5419, read). Merged into 2629."
   },
   {
    "id": 2403,
@@ -82993,7 +82990,7 @@
    "solvability": 3,
    "difficulty": 3,
    "score_note": "Scored from the index wording (15 Nov 2026, wave 10); no leaf seen",
-   "verify": "Ask the RAH (Madrid) for images of the volume's cipher letters; check whether the filed decipherment leaves give a key.",
+   "verify": "Ask the RAH (Madrid) for images of the volume's cipher letters; check whether the filed decipherment leaves give a key. Then try the key of targets/colonna1522 (24 Dec 1522).",
    "links": [
     {
      "href": "https://www.artxibo.euskadi.eus/webartxi00-container/es/ad53aArchivoHistoricoWar/badator/maintSimple?locale=es",
@@ -83029,7 +83026,7 @@
       "result": "2 index-open letters checked; those calendared are excluded (see folio_note)"
      }
     ],
-    "key_check": "No key known; the filed decipherments of the same sender's other letters are the plaintext pairs. Not tested.",
+    "key_check": "No key known; the filed decipherments of the same sender's other letters are the plaintext pairs. Not tested. Candidate since 2 Jan 2027: the key of targets/colonna1522 (Colonna to Charles V, 24 Dec 1522, BNE MSS/20210/36/3; Carlos Ortega, issue #6042), from the same writer less than three weeks earlier. Not tested, because these letters are not online.",
     "duplicates": "known.py 'Colonna', 'A-27' (15 Nov 2026): only this lead and its wave 10/11 sweep records; the catalogue's Lannoy, Adrian VI and Salazar y Castro A-7/A-10 entries are different letters, and the targets lannoy1527, sanchez1522, soria1523 are other senders.",
     "verdict": "open"
    },
@@ -197330,7 +197327,7 @@
    "shelfmark": "AHNOB TORENO,C.7,D.1, PARES 4036120, forms 90, service no. 39",
    "folio_note": "Gallery image 47, archive-stamped forms 90, service no. 39. Four-digit commandant cipher with 48 groups and a separate signed form. The collection description dates the bundle to 1896. Dated originals in this run say 1897.",
    "cls": "B",
-   "status": "The original was visually checked. No exact decipherment was located.",
+   "status": "Deciphered by Carlos Ortega (issue #6019), targets/trinidad1897: 16 of 16 cipher words. Key \"Clave comandantes militares\", two figures for a letter, recovered from the ciphertext.",
    "why": "The digitized wire preserves secret traffic sent to the Spanish authorities in Havana during Cuba’s War of Independence.",
    "importance": 3,
    "solvability": 3,
@@ -197379,7 +197376,8 @@
    },
    "ark": "",
    "scored": "vetted",
-   "repository": "ahnob"
+   "repository": "ahnob",
+   "outcome": "solved: key recovered from ciphertext-only, 16 of 16 cipher words (targets/trinidad1897, 2 Jan 2027)"
   },
   {
    "id": 5339,
@@ -197395,7 +197393,7 @@
    "shelfmark": "AHNOB TORENO,C.7,D.1, PARES 4036120, forms 91, service no. 27",
    "folio_note": "Gallery image 48, archive-stamped forms 91, service no. 27. A separate signed wire giving a clear reference to Guáimaro. Distinct date and opening groups from the other Trinidad signals. The collection description dates the bundle to 1896. Dated originals in this run say 1897.",
    "cls": "B",
-   "status": "The original was visually checked. No exact decipherment was located.",
+   "status": "Deciphered by Carlos Ortega (issue #6019), targets/trinidad1897: 7 of 7 cipher words. Key \"Clave comandantes militares\", two figures for a letter, recovered from the ciphertext.",
    "why": "The digitized wire preserves secret traffic sent to the Spanish authorities in Havana during Cuba’s War of Independence.",
    "importance": 3,
    "solvability": 3,
@@ -197444,7 +197442,8 @@
    },
    "ark": "",
    "scored": "vetted",
-   "repository": "ahnob"
+   "repository": "ahnob",
+   "outcome": "solved: key recovered from ciphertext-only, 7 of 7 cipher words (targets/trinidad1897, 2 Jan 2027)"
   },
   {
    "id": 5340,
@@ -197460,7 +197459,7 @@
    "shelfmark": "AHNOB TORENO,C.7,D.1, PARES 4036120, forms 92, service no. 2",
    "folio_note": "Gallery image 48, archive-stamped forms 92, service no. 2. January 18 receipt header gives January 17 as dispatch day. Four-digit groups and the clear phrase about General Villas distinguish this communication. The collection description dates the bundle to 1896. Dated originals in this run say 1897.",
    "cls": "B",
-   "status": "The original was visually checked. No exact decipherment was located.",
+   "status": "Deciphered by Carlos Ortega (issue #6019), targets/trinidad1897: 12 of 12 cipher words. Key \"Clave comandantes militares\", two figures for a letter, recovered from the ciphertext.",
    "why": "The digitized wire preserves secret traffic sent to the Spanish authorities in Havana during Cuba’s War of Independence.",
    "importance": 3,
    "solvability": 3,
@@ -197509,7 +197508,8 @@
    },
    "ark": "",
    "scored": "vetted",
-   "repository": "ahnob"
+   "repository": "ahnob",
+   "outcome": "solved: key recovered from ciphertext-only, 12 of 12 cipher words (targets/trinidad1897, 2 Jan 2027)"
   },
   {
    "id": 5345,
@@ -201047,7 +201047,7 @@
    "shelfmark": "AHNOB TORENO,C.7,D.2, PARES 4036122, forms 166, service no. 9",
    "folio_note": "PARES gallery image 100, stamped forms 166, service no. 9. One official outgoing form of the International Ocean Telegraph Company. A sequence of nine groups follows the request for information and precedes clear mention of Regimiento Alfonso 13.",
    "cls": "B",
-   "status": "The original was visually checked. No exact decipherment was located.",
+   "status": "Deciphered by Carlos Ortega (issue #6019), targets/trinidad1897: 4 of 4 cipher words; the nine groups are 1741 4715 7012 5523 1154 7333 3731 8168 1200. Key \"Clave comandantes militares\", two figures for a letter, recovered from the ciphertext.",
    "why": "The digitized wire preserves secret traffic sent to the Spanish authorities in Havana during Cuba’s War of Independence.",
    "importance": 3,
    "solvability": 3,
@@ -201096,7 +201096,8 @@
    },
    "ark": "",
    "scored": "vetted",
-   "repository": "ahnob"
+   "repository": "ahnob",
+   "outcome": "solved: key recovered from ciphertext-only, 4 of 4 cipher words (targets/trinidad1897, 2 Jan 2027)"
   },
   {
    "id": 5423,
@@ -530834,7 +530835,13 @@
     ]
    },
    "hunt_lane": "movements",
-   "repository": "iisg"
+   "repository": "iisg",
+   "reserved": {
+    "by": "obtim",
+    "since": "2027-01-01",
+    "until": "2027-01-15",
+    "kind": "claim"
+   }
   },
   {
    "id": 11853,
