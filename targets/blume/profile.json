@@ -106,17 +106,23 @@
    "lag scan (lagscan.py)",
    "double-transposition annealer (dt/dt.exe)",
    "IDP divide-and-conquer with exhaustive second key (dt/Idp2.cs)",
-   "Spanish quadgram model",
-   "planted controls"
+   "CUDA exhaustive second-key IDP kernels (exhaust2, exhaust2b, exhaust2_mix)",
+   "CUDA fixed-K2 first-key quadgram annealer (dt_k1)",
+   "CPU transposition family solvers (Redefence, Myszkowski, Turning Grille, Nihilist, AMSCO)",
+   "Spanish and Romance n-gram language models",
+   "planted controls and power calibration"
   ],
   "models": [
    "claude-opus-5",
    "claude-fable-5-1",
-   "claude-opus-5-5"
+   "claude-opus-5-5",
+   "gemini-4-neon",
+   "qwen-local (OpenCode)",
+   "crux-alpha"
   ],
-  "sessions": 4,
+  "sessions": 5,
   "first_date": "2026-09-15",
-  "last_date": "2026-09-30"
+  "last_date": "2027-01-02"
  },
  "solution": [
   {
@@ -241,6 +247,69 @@
    ],
    "what": "Richard Bean (issue #37): an unsourced claim in NOTES that the system was a German Doppelwürfel with two 15-25-letter key phrases removed. The two telegrams share 9 distinct 4-grams against 2.0 expected from 200 shuffles (max 10), 2 5-grams against 0.12 and one 6-gram, APMOEP: a modest excess, recorded as an open lead against double transposition.",
    "result": "partial"
+  },
+  {
+   "date": "2027-01-02",
+   "kind": "control",
+   "technique": [
+    "statistical test",
+    "exhaustive search"
+   ],
+   "what": "Cell-by-cell IDP power calibration (40 Spanish plants per cell, w1 = 15..41, w2 = 12..13): power is 0.95-1.00 up to w1 = 34 and drops to 0.625-0.850 at w1 = 37-41 for ordinary n = 615 and n = 610 plants; for extra-group plants (610-letter plant + 5 random letters scored at 615), power is 0.000 in all 18 sampled cells, showing earlier n = 615 searches were blind if a 5-letter group sits outside the transposition.",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-02",
+   "kind": "solver",
+   "technique": [
+    "exhaustive search",
+    "language-model scoring"
+   ],
+   "what": "CUDA exhaustive second-key IDP sweeps across 5 GPUs: forward double columnar (MODE 0) on n = 615 (w2 = 12-13, w1 = 2-41) and n = 610 without REFLX (w2 = 2-13, w1 = 2-41); MODE 2 (columns-then-rows) on 615/610/605 (w2 = 2-13, w1 = 2-61); MODE 0 on 605 and 600 (groups 1,3,5 deleted, w2 = 2-12); MODE 3 (rows-then-columns) on 610 (w2 = 2-12) and 615 (w2 = 11-12); and MODE 0 in Italian, French, Portuguese and Latin on 615/610 (w2 = 2-11). All planted controls passed rank 0; over 7,300 cells swept with no plant-like score.",
+   "result": "ruled out"
+  },
+  {
+   "date": "2027-01-02",
+   "kind": "solver",
+   "technique": [
+    "simulated annealing",
+    "language-model scoring"
+   ],
+   "what": "GPU fixed-K2 first-key quadgram annealing (dt_k1.cu, 100k x 2 budget) on 893 TOP-5 K2 candidates at w1 = 28-41 (798 at n = 610, 95 at n = 615): best perq -5.425 (n = 610) and -5.460 (n = 615), zero hits above -4.90. Control big41 passes 100% exact at 2M x 1 (-4.087) and scores -4.371 (without exact K1 recovery) at 100k x 2, so this records no plant-like score among the TOP-5 K2 sets.",
+   "result": "failed"
+  },
+  {
+   "date": "2027-01-02",
+   "kind": "solver",
+   "technique": [
+    "exhaustive search",
+    "simulated annealing",
+    "language-model scoring"
+   ],
+   "what": "CPU exclusions validated on planted Spanish controls: multi-language diagonal scans (es, it, fr, pt, la, ca), polyalphabetic (p = 2-30), monoalphabetic + reversed columnar (d = 1-300), boustrophedon and disrupted single columnar (w <= 25), Keyed Redefence (r = 3-15), Myszkowski with ties (w = 6-16), joint T1+T2 Turning Grille (6x6-14x14) and Nihilist (5x5-12x12), AMSCO (w = 5-15, both phases), 273 inverse lane/parity pre-transforms, indicator-group trim lag scans (0-4 groups), and periodic null deletions (k = 2-12). All noise.",
+   "result": "ruled out"
+  },
+  {
+   "date": "2027-01-02",
+   "kind": "statistics",
+   "technique": [
+    "statistical test",
+    "repeat/pattern analysis",
+    "frequency analysis"
+   ],
+   "what": "Multiple-testing statistical audit: shared strings between T1 and T2 are real (p = 0.0017 for >=9 4-grams, p = 0.0077 for 6-gram APMOEP) but confined to T2[0:12] = NOCUOAPMOEPM (removing T2[0:12] leaves 4 shared 4-grams, p = 0.15); an exploratory mod-4 vowel wave in T1[56:272] drops to p ~ 0.09 (27/300) when searching moduli 2-12 across window sizes 104/156/208; commercial codebooks are ruled out by IC 0.0695-0.071, O = 11.2%, and 0 W in 775 letters.",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-02",
+   "kind": "solver",
+   "technique": [
+    "exhaustive search",
+    "simulated annealing",
+    "language-model scoring"
+   ],
+   "what": "Final GPU boundary and concatenation sweep (11,949 unique cells across 5 GPUs, MAXN = 800): group 113 (RBEEP, red-stroked on telegram1.jpg) deleted (610 and 605), T1||T2 and T2||T1 concatenations (775 and 765 without REF groups) in MODE 0/3 (w2 = 2-12, w1 = 2-41) and MODE 2 (w2 = 2-13, w1 = 2-61), plus T2 head trims (T2[10:], T2[12:], T2[10:-5], w2 = 2-10, w1 = 2-30). All 4 planted controls passed rank 0 (207.0-346.8); real scores at 20x11 were -7.6..+38.3 (MODE 0/3) and -250.6..-183.4 (MODE 2), and dt_k1/SA triage of outliers gave perq <= -5.51 (noise). GPU brute force concluded.",
+   "result": "ruled out"
   }
  ],
  "outcome": {
@@ -255,11 +324,12 @@
   "verification": [
    "none"
   ],
-  "notes": "Open: double columnar with two long keys. The second telegram (160 letters) is in hand since 30 Sept 2026; a joint attack on both is in progress.",
+  "notes": "Open: double columnar with w2 >= 14 (non-dictionary keys) or an untested non-standard transposition/null scheme. Exhaustive GPU searches through w2 = 13 (n = 615/610, MODE 0/2), w2 = 12 (MODE 0/3, RBEEP deletion, 775/765 concatenations), Romance languages, and major classical transposition families yielded no hit; further progress depends on archival leads (2020 Heinzmann et al. report, sibling BAR E4320B files, 1937 Salamanca telegram registers at AGM Avila).",
   "credits": [
     {"who": "bean", "role": "transcription", "note": "GitHub issue 14: three letters of telegram 1 corrected (L misread as I), with SHA-256 checks", "date": "2026-09-30", "source": "https://github.com/dbourdeau/cyphersolver/issues/14"},
     {"who": "bean", "role": "pointer", "note": "pointed to the full image of the second telegram in Schmeh's post", "date": "2026-09-30", "source": "https://github.com/dbourdeau/cyphersolver/issues/14"},
-    {"who": "bean", "role": "pointer", "note": "issue #37: unsourced Doppelwürfel claim removed; repeated strings shared by the two telegrams", "date": "2026-10-15", "source": "https://github.com/dbourdeau/cyphersolver/issues/37"}
+    {"who": "bean", "role": "pointer", "note": "issue #37: unsourced Doppelwürfel claim removed; repeated strings shared by the two telegrams", "date": "2026-10-15", "source": "https://github.com/dbourdeau/cyphersolver/issues/37"},
+    {"who": "elloza", "role": "pointer", "note": "GPU/CPU transposition exclusions (w2 <= 13, length/boundary/concatenation variants, Romance models), power calibration, and multiple-testing statistical audit", "date": "2027-01-02"}
   ]
  }
 }
