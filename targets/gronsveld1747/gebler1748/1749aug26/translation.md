@@ -1,0 +1,6 @@
+# Gebler, secretary of the Dutch legation at Berlin, 26 August 1749: English translation of the pages with numbers
+# In [square brackets]: words not counted as read; they are given from the office's sheet of the time. "..." = the page begins or breaks off here.
+
+... namely that the King declared the thing at table not long ago. The Ministers of Saxony, of the Courts of Vienna and of St Petersburg have assured me positively ...
+
+They say here in one another's ear that there is a kind of revolt in Prussian [Lithuania], where the peasants have gathered to the [number] of some thousands in inaccessible places, refusing to pay the taxes. I have the honour to be with a very deep respect ...

@@ -1,0 +1,4 @@
+# Gebler, secretary of the Dutch legation at Berlin, 19 April 1749: English translation of the pages with numbers
+# In [square brackets]: words not counted as read; they are given from the office's sheet of the time. "..." = the page begins or breaks off here.
+
+... of this week; whether it has been lifted since, is what I do not know. They want to make [us] believe that these ships are meant only to fetch oats from Prussia, which however is not at all likely, the dearness of this commodity not being great enough that there was need to interrupt on this account all the commerce of several sea ports. So that here we are still in the same uncertainty about the true designs of the Court. It is said that the King, who has always seemed uneasy and gloomy since the [beginning] of these troubles, [is] at present in the [best] humour in the world, which our politicians take for a good sign.

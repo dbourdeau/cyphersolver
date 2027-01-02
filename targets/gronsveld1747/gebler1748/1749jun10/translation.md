@@ -1,0 +1,6 @@
+# Gebler, secretary of the Dutch legation at Berlin, 10 June 1749: English translation of the pages with numbers
+# In [square brackets]: words not counted as read; they are given from the office's sheet of the time. "..." = the page begins or breaks off here.
+
+Mr de Gross has received orders from his Court to watch with particular attention over the proceedings of the Polish lords who might come here, because they claim to have good information in Russia that this Court is working underhand to make itself a party in [Poland], and that it foments there with all its power the intestine [quarrels] and divisions, in order to fish in troubled water at the first [favourable] occasion. They are so strongly persuaded in Russia of the [truth] of all these circumstances that [they] have given [notice] of it to the Courts of Dresden and of Vienna; and indeed the appearances of Polish lords have for some time been becoming frequent enough for the matter to deserve some attention.
+
+... Breslau. [It] is still very uncertain whether the King will be able to come to the city this week, since his Majesty, having lately wanted to try taking the air, was the worse for it. All that the foreign gazettes have spread about the disgrace and the exile of Mr de Maupertuis is absolutely ...
