@@ -133,7 +133,8 @@ whole corrected copies; `key/construction_overrides.tsv` adds judged values wher
   Dieu amenera"; l. 1 "ne les laisser prendre" against "ne laisser prendre"; f. 406v l. 31 "que font ceulx qui"
   against "qu'ont ceux qui". The copy is not a word-for-word transcript of this cipher.
 - The short run on f. 406r l. 13 decrypts "pour que e regard des presens" [V output]; with `q~` (l) for the doubtful
-  `que` it is "pour le regard des presens" [I], where the copy has "pour le regard du pape".
+  `que` it is "pour le regard des presens" [I], where the copy had been read "pour le regard du pape". (1 Jan 2027: the copy has
+  "des pñs", that is "des presens"; f. 404r has the same words. See `twins/short_run.tsv`.)
 
 ## 8. Open
 
