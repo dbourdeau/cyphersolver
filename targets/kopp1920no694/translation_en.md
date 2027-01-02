@@ -8,7 +8,7 @@ Literal English translation aligned to `reading_ru.md`. Brackets mirror every re
 
 ## Cipher body
 
-[?Cont. of number] [?six] [?nine] three. Stop. Various orders and payments on previous [obligations]: [?twenty] [million] marks. Stop. In total: [one hundred] [?twelve] [million] marks. Stop. And in [all], [one hundred] [?seventy]-two million marks [is required] immediately. Stop. From the [?fifty] [?million] marks transferred but not yet received, ninety million must [be] covered for Eiduk's [purchases]. Stop. I ask you [to issue instructions] in the most [?urgent] [order] for the [dispatch] [to me] of a [sum] [sufficient] for covering previous and new [obligations]. [?Stop]. Delay will disorganize work and will place [me] [?in] a [?critical] [?position].
+[?Cont. of number] [?six] [?nine] three. Stop. Various orders and payments on previous [obligations]: [?twenty] [million] marks. Stop. In total: [one hundred] [?twelve] million marks. Stop. And in [all], [one hundred] [?seventy]-two million marks [is required] immediately. Stop. From the [?fifty] [?million] marks transferred but not yet received, ninety million must [be] covered for Eiduk's [purchases]. Stop. I ask you [to issue instructions] in the most [?urgent] [order] for the dispatch [to me] of a [sum] [sufficient] for covering previous and new [obligations]. [?Stop]. Delay will disorganize work and will place [me] [?in] a [?critical] [?position].
 
 ## Clear closing
 

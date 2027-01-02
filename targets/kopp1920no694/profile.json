@@ -63,7 +63,7 @@
   },
   "conditions": {
     "first_date": "2026-12-27",
-    "last_date": "2026-12-28",
+    "last_date": "2027-01-02",
     "human_role": "Craig Vander Galien directed the work and takes responsibility for the submission. No person has checked this reading yet.",
     "models": [
       "Google Gemini 4 Neon",
@@ -115,7 +115,7 @@
     {
       "date": "2026-12-28",
       "kind": "reading",
-      "what": "Built full 484-cell alignment, Russian reading, and English translation: 47/77 strict exact words (61.0%, 30 holes, 0 unread stretches), counting shcst ([?шесть]) strictly as a hole and keeping damaged numeral dvenoa?atg ([?двенадцать]) marked with '?'.",
+      "what": "Built full 484-cell alignment, Russian reading, and English translation: 49/77 strict exact words (63.6%, 28 holes, 0 unread stretches), counting shcst ([?шесть]) strictly as a hole and keeping damaged numeral dvenoa?atg ([?двенадцать]) marked with '?'.",
       "result": "partial"
     }
   ],
@@ -124,15 +124,15 @@
     "key": "recovered",
     "method": "read after matching with key from external sources",
     "method_basis": "Indicator 10484 pointed to Andrew Beling's published 24-column SALAMBO Key 10 (targets/kopp1920/supplement-771-772/data/772.key), applied unchanged with 1 '?' padding 4-letter group e?ssm.",
-    "key_evidence": "Published column order from targets/kopp1920/supplement-771-772/data/772.key (also confirmed on targets/kopp1920no565) applied unchanged: z=+16.71 vs 2,000 random orders (0/2,000) and 0/276 better swaps on the held-out Russian Wikipedia 4-gram model; z=+8.08 vs 5,000 random orders (0/5,000) on the external 58-bigram control.",
+    "key_evidence": "Published column order from targets/kopp1920/supplement-771-772/data/772.key (also confirmed on targets/kopp1920no565) applied unchanged: z=+16.71 vs 2,000 random orders (0/2,000) and 0/276 better swaps on the held-out Russian Wikipedia 4-gram model; z=+8.11 vs 5,000 random orders (0/5,000) on the external 58-bigram control.",
     "key_file": "key.json",
     "contribution": [
       "transcription"
     ],
-    "fraction_read": 0.61039,
+    "fraction_read": 0.636364,
     "fraction_read_unit": "words",
     "fraction_read_method": "measured",
-    "fraction_read_source": "alignment.tsv via replay.py measure(): 47 of 77 cipher words exact (61.0%), 30 single-word repairs, 0 unread stretches (x separators excluded, shcst counted strictly as a hole).",
+    "fraction_read_source": "alignment.tsv via replay.py measure(): 49 of 77 cipher words exact (63.6%), 28 single-word repairs, 0 unread stretches (x separators excluded, shcst counted strictly as a hole).",
     "verification": [
       "matched control",
       "statistical test",
@@ -147,7 +147,7 @@
     "provenance": "contributed",
     "gaps": [
       {
-        "item": "30 single-copy repaired words (including damaged numeral dvenoa?atg -> [?двенадцать] and shcst -> [?шесть]) and 1 missing letter in 4-letter group essm",
+        "item": "28 single-copy repaired words (including damaged numeral dvenoa?atg -> [?двенадцать] and shcst -> [?шесть]) and 1 missing letter in 4-letter group essm",
         "blocker": "illegible",
         "detail": "Verified on the sole surviving Torun 5062 copy."
       },
@@ -205,10 +205,10 @@
         "clear_markup": ">",
         "state": "read in part",
         "cipher_words": 77,
-        "holes": 30,
-        "read_share": 0.61039,
+        "holes": 28,
+        "read_share": 0.636364,
         "summary": "Continuation of Berlin no. 693: Kopp reports 20 million marks in orders and prior obligations (subtotal [112?] million marks, 172 million marks needed immediately), states that from 50 million marks transferred but not yet received 90 million must cover Eiduk's purchases, requests urgent funds, and warns delay will disorganize work and put him in a critical position.",
-        "note": "47 of 77 cipher words exact by measure() under unchanged Key 10 (x separators excluded, shcst counted strictly as a hole)."
+        "note": "49 of 77 cipher words exact by measure() under unchanged Key 10 (x separators excluded, shcst counted strictly as a hole)."
       }
     ]
   }

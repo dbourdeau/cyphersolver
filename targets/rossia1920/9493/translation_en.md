@@ -10,7 +10,7 @@
 
 And [Krasin?] [indicates that our foreign trade] in the [near] future will [not?] [be based] on [barter], but on [purchases] for [paper?] money, for gold […]
 
-At [a more distant] [stage?] we shall [put] our [raw materials on the market], [trying to sell] them [as] [profitably?] [as possible] for [foreign currency]. [Stop.]
+At [a more distant] [stage?] we shall [put on the market] our raw materials, [trying to sell] them [as] [profitably?] [as possible] for [foreign currency]. [Stop.]
 
 The form of [exchanging] goods for [goods] is rejected [by us]. [Stop.]
 

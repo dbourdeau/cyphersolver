@@ -121,7 +121,7 @@ def render(i, counts):
                 kind = 'service'
                 shown = {'тчк':'.','нр':'№','зпт':','}[raw]
             elif len(raw) < 3:
-                kind, shown = 'short', proposed
+                kind, shown = 'short', '{'+proposed.rstrip('.,?')+'}'+proposed[len(raw):]
             else:
                 assert all(len(x)==4 and x.isdigit() for x in fields) and '?' not in raw
                 kind = 'strict' if low >= 2 else 'rare'

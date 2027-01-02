@@ -31,7 +31,7 @@ Catalogue items 9472, 9473, 9477, 9485, 9488, 9493, 9496, 9497, 9498, 9502, 9504
 | [9498](https://web.archive.org/web/20200703175031id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_653_3.pdf#page=40) | 02-23 | 392 · 12855 | Georgy Chicherin → Maxim Litvinov | 83 of 141 |
 | [9497](https://web.archive.org/web/20200703175031id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_653_3.pdf#page=39) | 02-23 | 393 · 44667 | Georgy Chicherin → Maxim Litvinov | 91 of 109 |
 | [9472](https://web.archive.org/web/20200703175031id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_653_3.pdf#page=28) | 02-23 | 384 · [7]0378 | Georgy Chicherin → Maxim Litvinov | 36 of 60 |
-| [9493](https://web.archive.org/web/20200703175031id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_653_3.pdf#page=31) | 02-26 | 432 · 56600 | Georgy Chicherin → Maxim Litvinov | 36 of 98 |
+| [9493](https://web.archive.org/web/20200703175031id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_653_3.pdf#page=31) | 02-26 | 432 · 56600 | Georgy Chicherin → Maxim Litvinov | 37 of 98 |
 | [9485](https://web.archive.org/web/20200703175031id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_653_3.pdf#page=62) | 02-29 | 464 · 48494 | Georgy Chicherin → Maxim Litvinov | 49 of 80 |
 | [9505](https://web.archive.org/web/20200703175031id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_653_3.pdf#page=76) | 03-02 | 486 · 24928 | Georgy Chicherin → Maxim Litvinov | 73 of 144 |
 | [9504](https://web.archive.org/web/20200703175031id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_653_3.pdf#page=95) | 03-06 | 530 · 8969 | Georgy Chicherin → Maxim Litvinov | 26 of 143 |
@@ -64,7 +64,7 @@ In all, **2,025 of 3,371 cipher words** are read across the 27 counted editions 
 
 - **10618** · [Russian](10618/reading_ru.md) · [English](10618/translation_en.md) · [witness](10618/witness.md). Chicherin appears to advise against a [Swedish] Red Cross evacuation plan. The proposed rejection needs one changed letter. Only Passage 1 is proposed as new, with 39 of 81 words exact. The full count includes the published decision on Centrosoyuz and the continuation notice.
 
-- **9493 · dispatch 432** · [Russian](9493/reading_ru.md) · [English](9493/translation_en.md) · [witness](9493/witness.md) · [alignment](9493/alignment.tsv). The earlier prediction that foreign trade will [not?] be based on barter has a conjectural negative. The later sentence reads “The form of exchanging goods for goods is rejected [by us].” The verb *otricaetsia* is exact. The station 10 manuscript gives 36 exact, 50 corrected and 12 unread or doubtful words.
+- **9493 · dispatch 432** · [Russian](9493/reading_ru.md) · [English](9493/translation_en.md) · [witness](9493/witness.md) · [alignment](9493/alignment.tsv). The earlier prediction that foreign trade will [not?] be based on barter has a conjectural negative. The later sentence reads “The form of exchanging goods for goods is rejected [by us].” The verb *otricaetsia* is exact. The station 10 manuscript gives 37 exact, 49 corrected and 12 unread or doubtful words.
 
 - **9504 · dispatch 530** · [Russian](9504/reading_ru.md) · [English](9504/translation_en.md) · [witness](9504/witness.md) · [alignment](9504/alignment.tsv). Chicherin reports a Ukrainian Soviet appeal to the Entente about Petliura’s Directory. The wire attributes allegations of pogroms to the Ukrainian government. The number before “thousand” is unread. The 26 exact, 93 corrected and 24 unread or doubtful words come from one station 6 typescript.
 
