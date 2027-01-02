@@ -1,5 +1,7 @@
 # Secret article for the Polish plenipotentiaries to the Porte, 30 June 1712 (Czartoryski 2734 IV, p. 709)
 
+Status: read (1 Jan 2027; page `docs/porta1712.html`). 53 of 53 cipher words.
+
 **State:** read. One page in Latin, partly in clear, partly in figures. All 323 figures have a value and every one of the 53 cipher words reads. The key was recovered from the figures alone.
 
 Where: Kraków, Czartoryski Library, Rkps 2734 IV, p. 709, no. 170 in the volume. Scans on [Polona](https://polona.pl/item-view/b36a0134-0a1f-4fa2-9fe9-5997d3c6c9c1), public domain. The same page was photographed twice: canvas 711 with the paper of the seal folded up over the last lines, canvas 712 with it laid down (counting from 0 in the IIIF manifest).
@@ -32,6 +34,8 @@ The order rests on our own record.
 
 - `solve.py`, mean log-probability per letter: recovered key -2.16; table no. 172, third row, as a frozen key -6.05; the same attack on eight shuffled copies of the figures, best of two starts each, -3.95 at best.
 - `docs/_validate.py`: verdict pass. Reading -2.105, random keys -4.96 at best (200), keys refitted to shuffled text -3.48 at best (6); the solver from random starts on the real text reaches the same -2.105 and no more.
+- `python docs/_replay.py porta1712 --check`: reproduces, 53 of 53 words (`replay.py` added by the maintainers, 2 Jan 2027).
+- Review of PR #6027 (an AI agent, for the maintainers): `decode.py` and `solve.py` run again with the same result; the key compared with the other key tables of this repository, no match. The figures were not compared with the scan.
 - `decode.py` checks that `reading.md` has exactly the letters of the unedited decode, in order. Nothing was corrected.
 - `docs/_check_reading.py` labels `reading.md` "not a reading". Its Latin word list (37,769 forms) lacks 32 of the 84 words of the page, nine of them written in clear (magnifici, plenipotentiarii twice, efficaciori, felicius, suscipiet, informare, intermittent, r). The list was not changed. In a wider count, 51 of the 53 cipher words occur in the Gutenberg Latin corpus or in the OCR of the 103 source volumes; the other two are "porthae", which the open instruction has in clear, and "qualinam".
 - Rare figures: 24 (x) occurs once, in "dextre"; 11 (b) and 18 (q) twice; 27 (f) three times. The words fix them.
@@ -45,9 +49,12 @@ Signed by Gwilhelm Robertson, canon of Poznań (so read) and secretary, "ad mand
 
 ## Transcription doubts
 
-- 12 (l. 5, start of "porthae") - read: 12; checked: image; the 2 is overwritten. The same word is written 12 8 4 26 1 7 twice more.
-- 2 (l. 15, in "tractatum") - read: 2; checked: image; faint.
-- 8 (l. 18, in "propositionem") - read: 8; checked: image; retouched with a thicker pen.
+- 12 (l. 5, start of "porthae") - read: 12; checked: image, decode; the 2 is overwritten. The same word is written 12 8 4 26 1 7 twice more.
+- 2 (l. 15, in "tractatum") - read: 2; checked: image, decode; faint.
+- 8 (l. 18, in "propositionem") - read: 8; checked: image, decode; retouched with a thicker pen.
+
+## Spelling and sense
+
 - portha, othomanica, proiecti, hancce: written so.
 - colligatis eius: "his allies". Grammar allows the King of Poland or the King of Sweden; the sense asks for the King of Poland.
 
@@ -62,7 +69,7 @@ None in the cipher.
 
 ## Files
 
-`transcription.txt`; `key.tsv`; `decode.py` (writes `decryption.txt` and `validation.tsv`; `--check` compares); `solve.py` (attack and controls; builds or needs the `la` model); `reading.md`; `translation.md`; `passes/`. No image is kept here.
+`transcription.txt`; `key.tsv`; `decode.py` (writes `decryption.txt` and `validation.tsv`; `--check` compares); `solve.py` (attack and controls; builds or needs the `la` model); `replay.py`; `reading.md`; `translation.md`; `passes/`. No image is kept here.
 
 ## Credit
 

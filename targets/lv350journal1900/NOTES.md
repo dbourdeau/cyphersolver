@@ -35,7 +35,8 @@ Cipher: s t u v x y z a b c d e f g h i j k l m n o p q r
 
 ## Remaining gaps
 
-- `Mi` (`Tp`) and `ay.` (`hf.`) in 11 October 1901 — blocker: short two-letter abbreviations or printed slips whose exact expansion (`Mi` / `af.`) is inferred from context.
+- `Mi` (`Tp`) and `ay.` (`hf.`) in 11 October 1901 - blocker: too-short; two-letter abbreviations or printed slips, guessed from the context (`Mi` / `af.`).
+- *moummi*, *verez*, *tristeses* and *pardz* - blocker: illegible; a letter inside the word is wrong, extra or left out on the sheet.
 
 ## Escalation
 
@@ -48,4 +49,6 @@ Cipher: s t u v x y z a b c d e f g h i j k l m n o p q r
 
 ## Credit
 
-- João Costa (`joaocpst-code`, https://github.com/joaocpst-code), Independent Researcher, with Antigravity: BnF scan verification, ciphertext-only key recovery, readings, translations, replay/control scripts (CC BY 4.0 for data/docs; MIT for scripts).
+- João Costa (`joaocpst-code`, https://github.com/joaocpst-code), Independent Researcher, with Antigravity: BnF scan verification, ciphertext-only key recovery, readings, translations, replay/control scripts (CC BY 4.0 for data/docs; MIT for scripts); pull request #6059.
+- Bryce Adams (https://bryce.se), with Antigravity (Gemini): found the key first, in two other notices with this heading (issues #4886 and #4932).
+- The project's review of 13 December 2026 (PR #2206): the shift and the machine text.

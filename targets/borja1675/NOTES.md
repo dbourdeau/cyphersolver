@@ -1,6 +1,6 @@
 # Francisco de Borja's cipher, 1675-1678: six letters to the Duke of Villahermosa and the petition of the baron of Bergeyck (BNE Mss/2410, 2413, 2414)
 
-Status: read. Seven documents, each over 75% of the cipher words: 5,540 of 6,253 together (88.6%). The two added on 2 January 2027 wait for a review.
+Status: read. Seven documents, each over 75% of the cipher words: 5,540 of 6,253 together (88.6%).
 Key state: recovered; seven code names (121, 123, 125, 132, 158, 166, M) and N have no value.
 
 | Document | BNE | Words read | Share | State | Issue |
@@ -9,8 +9,8 @@ Key state: recovered; seven code names (121, 123, 125, 132, 158, 166, M) and N h
 | Borja to Villahermosa, 27 and 28 February 1675 | Mss/2414 ff. 93r-96r | 677 of 751 | 90.1% | read | #5929 |
 | Borja to Villahermosa, 3 July 1675 | Mss/2410 ff. 308r-313r | 941 of 1,058 | 88.9% | read | #5926 |
 | Borja to Villahermosa, 14 August 1675 | Mss/2410 ff. 245r-249r | 734 of 803 | 91.4% | read | #5924 |
-| Borja to Villahermosa, 28 August 1675 | Mss/2410 ff. 171r-174r | 389 of 435 | 89.4% | to be reviewed | #254 |
-| Borja to Villahermosa, 11 September 1675 | Mss/2410 ff. 129r-135r | 1,032 of 1,172 | 88.1% | to be reviewed | #254 |
+| Borja to Villahermosa, 28 August 1675 | Mss/2410 ff. 171r-174r | 389 of 435 | 89.4% | read | #6051 |
+| Borja to Villahermosa, 11 September 1675 | Mss/2410 ff. 129r-135r | 1,032 of 1,172 | 88.1% | read | #6051 |
 | Borja to Villahermosa, 15 June 1678 | Mss/2413 ff. 423r-427v | 745 of 880 | 84.7% | read | #5935 |
 
 [Signs](transcription/) · [key](key.tsv) · [script and count](decode.py) · [key output](decryption/) · [Spanish](reading/) · [English](translation/)
@@ -114,6 +114,6 @@ Next: Borja's letter of 20 December 1673 (Mss/2409 ff. 1-3) can be tried with th
 
 ## Provenance and licence
 
-The letters of 28 August and 11 September 1675 (copies, readings, translations): Brice Dudout with Claude, issue #254, CC BY 4.0. All the rest:
+The letters of 28 August and 11 September 1675 (copies, readings, translations): Brice Dudout with Claude, pull request #6051 (issue #254), CC BY 4.0. All the rest:
 
 Transcriptions, table, readings, translations and notes: Carlos Ortega (coforfe) with Claude, issues #5897, #5924, #5926, #5929 and #5935, CC BY 4.0 (https://github.com/coforfe/carta-bergeyck-1676, https://github.com/coforfe/cartas-borja-1675). Brackets in the readings, the script and the counts: maintainers. Documents: Biblioteca Nacional de España, seen by the contributor in the library's viewer; no image is reproduced.

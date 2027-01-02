@@ -5,7 +5,7 @@
   "documents": [
     {
       "id": "142",
-      "read": "not read",
+      "read": "read",
       "shelfmark": "Warsaw, CAW-WBH I.301.8.665, PDF part.page 3.71, 2.18–19 • 142, received 14 April and Second Army relay 647 of 9 April",
       "date": "8 April 1922",
       "year": 1922,
@@ -63,7 +63,7 @@
     },
     {
       "id": "170",
-      "read": "not read",
+      "read": "read in part",
       "shelfmark": "Warsaw, CAW-WBH I.301.8.665, PDF part.page 3.84 • Sulina, part of no. 170",
       "date": "12 April 1922",
       "year": 1922,
@@ -125,7 +125,7 @@
     },
     {
       "id": "329",
-      "read": "not read",
+      "read": "read in part",
       "shelfmark": "Warsaw, CAW-WBH I.301.8.665, PDF part.page 3.72, 3.73 • 329, Sevastopol, forwarded 2 March",
       "date": "28 February 1922",
       "year": 1922,
@@ -154,7 +154,7 @@
     },
     {
       "id": "248",
-      "read": "not read",
+      "read": "read",
       "shelfmark": "Warsaw, CAW-WBH I.301.8.665, PDF part.page 2.28, 2.20 • 248 / 36/op and 580 / 32/op",
       "date": "7 February 1922 (forwarded 8 February)",
       "year": 1922,
@@ -250,7 +250,8 @@
     "human_role": "Craig Vander Galien reviewed this reading.",
     "models": [
       "OpenAI Codex",
-      "Google Gemini"
+      "Google Gemini",
+      "Claude (Anthropic), run by Tarruck Wheeler"
     ]
   },
   "solution": [
@@ -293,6 +294,15 @@
       "kind": "literature search",
       "what": "George Lasry's requests of 31 December 2026 (research/ww1ciphers_lasry_2026-12-31/requests.md): 7 record(s) of this target copied into ww1ciphers_lasry.md with their credit lines and measured against our own decryption where we have one.",
       "result": "worked"
+    },
+    {
+      "date": "2027-01-01",
+      "kind": "reading",
+      "technique": [
+        "key matching"
+      ],
+      "what": "Tarruck Wheeler's fuller text (issue 5833), compared with George Lasry's earlier readings: the same key, the two receptions of 142 and of 248 joined group by group, all seven radios counted again by the strict rule: 92 of 135 words. 142 and 248 pass the bar of 75%, 196, 334, 170 and 329 that of 40%; 233 has 8 of 19 and no whole sentence.",
+      "result": "partial"
     }
   ],
   "outcome": {
@@ -324,6 +334,14 @@
         "covers": "ww1ciphers readings, requests of 31 Dec 2026",
         "source": "https://www.ww1ciphers.com/m/2966",
         "note": "First or fuller readings on the WWI Cipher Repository of 7 message(s): Moroz, Station FIV, to Polonsky, Batum, 5 February 1922 (https://www.ww1ciphers.com/m/2966): \"Handwritten Russian annotations; partial reading by Craig Vander Galien ([Cyphersolver karmen1922], 14 December 2026); completed by George Lasry, December 2026\"; CAW-WBH, I.301.8.665/2, p. 28, 7 February 1922 (https://www.ww1ciphers.com/m/15213): \"Modern decryption by Craig Vander Galien ([Cyphersolver karmen1922]), December 2026; completed by George Lasry, December 2026\"; CAW-WBH, I.301.8.665/3, p. 72, 28 February 1922 (https://www.ww1ciphers.com/m/15225): \"Modern decryption by Craig Vander Galien ([Cyphersolver karmen1922]), December 2026; completed by George Lasry, December 2026\"; Station BAT to Station REG, 8 April 1922 (https://www.ww1ciphers.com/m/15224): \"Modern decryption by Craig Vander Galien ([Cyphersolver karmen1922], 14 December 2026); completed by George Lasry, December 2026\"; Novorossiysk to Kelle, Black Sea Fleet, Sevastopol, 11 April 1922 (https://www.ww1ciphers.com/m/2977): \"Partial modern decryption by Craig Vander Galien ([Cyphersolver karmen1922], 14 December 2026); completed by George Lasry, December 2026\"; Station FIK to Station REG, 12 April 1922 (https://www.ww1ciphers.com/m/2978): \"Partial modern decryption by Craig Vander Galien ([Cyphersolver karmen1922], 14 December 2026); completed by George Lasry, December 2026\"; Batum to Kelle, Black Sea Fleet, Sevastopol, 13 May 1922 (https://www.ww1ciphers.com/m/2976): \"Partial modern decryption by Craig Vander Galien ([Cyphersolver karmen1922], 14 December 2026); completed by George Lasry, December 2026\". Copied into ww1ciphers_lasry.md; our counts are not raised by them unless a document says so."
+      },
+      {
+        "who": "tarruckwheeler",
+        "role": "solution",
+        "date": "2027-01-01",
+        "covers": "count, table of the two copies of 142, proposal for one word of 329",
+        "note": "Fuller text of all seven radios with the published key, with Claude, after George Lasry's fuller readings of 27 and 28 December 2026. New: the strict count, the groups of 142 by copy, and авансом in 329 as a proposal.",
+        "source": "https://github.com/dbourdeau/cyphersolver/issues/5833"
       }
     ],
     "texts": [
@@ -331,17 +349,24 @@
         "doc": "142",
         "label": "142 · 142, received 14 April and Second Army relay 647 of 9 April",
         "language": "ru",
-        "state": "decoded, not read",
+        "state": "read",
         "transcription": "texts/142/tape.txt",
         "decryption": "texts/142/decode.tsv",
         "reading": "texts/142/ru.txt",
         "translation": "texts/142/en.txt",
         "clear_markup": "⟨⟩",
-        "summary": "A steamer and press material, followed by a request for a visit and a feared transfer. The proposed post is conjectural.",
-        "cipher_words": 24,
-        "holes": 17,
-        "read_share": 0.291667,
-        "note": "One estimate over the surviving cipher body. [?…] marks an uncertain or excluded word. See words.tsv."
+        "summary": "Press sent by the steamer Ignatii Sergeev; the recipient must come, because the sender is to be moved to an office post.",
+        "cipher_words": 23,
+        "holes": 3,
+        "read_share": 0.869565,
+        "note": "Strict count of 2 January 2027: one wrong or missing figure makes a hole. [?…] marks a hole. See words.tsv.",
+        "reading_review": {
+          "grade": "A",
+          "by": "PR review of #5833 (AI agent, for the maintainers); not a person",
+          "reader_kind": "model",
+          "date": "2027-01-02",
+          "note": "Whole sentences; three words have a wrong figure or are a broken name."
+        }
       },
       {
         "doc": "196",
@@ -353,33 +378,41 @@
         "reading": "texts/196/ru.txt",
         "translation": "texts/196/en.txt",
         "clear_markup": "⟨⟩",
-        "summary": "A complaint about interference with work, a request for a direct conversation and a wish for a visit.",
+        "summary": "A complaint about interference with work, a request to speak with the head of the special section by direct wire and a wish for a visit.",
         "cipher_words": 27,
-        "holes": 13,
-        "read_share": 0.518519,
-        "note": "One estimate over the surviving cipher body. [?…] marks an uncertain or excluded word. See words.tsv.",
+        "holes": 7,
+        "read_share": 0.740741,
+        "note": "Strict count of 2 January 2027: one wrong or missing figure makes a hole. [?…] marks a hole. See words.tsv.",
         "reading_review": {
           "grade": "B",
-          "by": "PR review of #2288 (AI agent, for the maintainers); not a person",
-          "date": "2026-12-14",
-          "note": "replay, _replay.py --check, reserve.py and ru_validate.py reproduce 44/137 words; scans not opened by the reviewer."
+          "by": "PR review of #5833 (AI agent, for the maintainers); not a person",
+          "reader_kind": "model",
+          "date": "2027-01-02",
+          "note": "Whole sentences in Russian; seven words have a wrong or missing figure."
         }
       },
       {
         "doc": "170",
         "label": "170 · Sulina, part of no. 170",
         "language": "ru",
-        "state": "decoded, not read",
+        "state": "read in part",
         "transcription": "texts/170/tape.txt",
         "decryption": "texts/170/decode.tsv",
         "reading": "texts/170/ru.txt",
         "translation": "texts/170/en.txt",
         "clear_markup": "⟨⟩",
-        "summary": "A Sulina fragment mentioning the press and an engineer. Both ends are uncertain.",
+        "summary": "A Sulina fragment: press sent by the steamer Ilyich through the engineer. Both ends are uncertain.",
         "cipher_words": 9,
-        "holes": 6,
-        "read_share": 0.333333,
-        "note": "One estimate over the surviving cipher body. [?…] marks an uncertain or excluded word. See words.tsv."
+        "holes": 4,
+        "read_share": 0.555556,
+        "note": "Strict count of 2 January 2027: one wrong or missing figure makes a hole. [?…] marks a hole. See words.tsv.",
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #5833 (AI agent, for the maintainers); not a person",
+          "reader_kind": "model",
+          "date": "2027-01-02",
+          "note": "A fragment; the sense holds, four words are damaged."
+        }
       },
       {
         "doc": "334",
@@ -391,49 +424,64 @@
         "reading": "texts/334/ru.txt",
         "translation": "texts/334/en.txt",
         "clear_markup": "⟨⟩",
-        "summary": "An urgent request for an answer about the prospects and timing of a visit. The personal name is conjectural.",
-        "cipher_words": 17,
-        "holes": 9,
-        "read_share": 0.470588,
-        "note": "One estimate over the surviving cipher body. [?…] marks an uncertain or excluded word. See words.tsv.",
+        "summary": "An urgent request for an answer about the prospects and timing of a visit. The first name needs repair.",
+        "cipher_words": 16,
+        "holes": 5,
+        "read_share": 0.6875,
+        "note": "Strict count of 2 January 2027: one wrong or missing figure makes a hole. [?…] marks a hole. See words.tsv.",
         "reading_review": {
           "grade": "B",
-          "by": "PR review of #2288 (AI agent, for the maintainers); not a person",
-          "date": "2026-12-14",
-          "note": "replay, _replay.py --check, reserve.py and ru_validate.py reproduce 44/137 words; scans not opened by the reviewer."
+          "by": "PR review of #5833 (AI agent, for the maintainers); not a person",
+          "reader_kind": "model",
+          "date": "2027-01-02",
+          "note": "Two whole sentences; five words have a wrong figure."
         }
       },
       {
         "doc": "329",
         "label": "329 · 329, Sevastopol, forwarded 2 March",
         "language": "ru",
-        "state": "decoded, not read",
+        "state": "read in part",
         "transcription": "texts/329/tape.txt",
         "decryption": "texts/329/decode.tsv",
         "reading": "texts/329/ru.txt",
         "translation": "texts/329/en.txt",
         "clear_markup": "⟨⟩",
-        "summary": "Possible exchange of gold for lire, followed by references to contraband and literature. The instructions are damaged.",
+        "summary": "Gold to be exchanged for lire at the market or bank rate; contraband and literature for the recruits. Twelve words are damaged.",
         "cipher_words": 29,
-        "holes": 24,
-        "read_share": 0.172414,
-        "note": "One estimate over the surviving cipher body. [?…] marks an uncertain or excluded word. See words.tsv."
+        "holes": 12,
+        "read_share": 0.586207,
+        "note": "Strict count of 2 January 2027: one wrong or missing figure makes a hole. [?…] marks a hole. See words.tsv.",
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #5833 (AI agent, for the maintainers); not a person",
+          "reader_kind": "model",
+          "date": "2027-01-02",
+          "note": "The sense holds, but twelve words are damaged and one passage is lost to interference."
+        }
       },
       {
         "doc": "248",
         "label": "248 · 248 / 36/op and 580 / 32/op",
         "language": "ru",
-        "state": "decoded, not read",
+        "state": "read",
         "transcription": "texts/248/tape.txt",
         "decryption": "texts/248/decode.tsv",
         "reading": "texts/248/ru.txt",
         "translation": "texts/248/en.txt",
         "clear_markup": "⟨⟩",
-        "summary": "A possible crossing involving Constantinople and another port. The sender awaits a reply by radio.",
+        "summary": "The ways of crossing to Constantinople and the port of Varna are to be found out. The sender awaits a reply by radio.",
         "cipher_words": 12,
-        "holes": 8,
-        "read_share": 0.333333,
-        "note": "One estimate over the surviving cipher body. [?…] marks an uncertain or excluded word. See words.tsv."
+        "holes": 1,
+        "read_share": 0.916667,
+        "note": "Strict count of 2 January 2027: one wrong or missing figure makes a hole. [?…] marks a hole. See words.tsv.",
+        "reading_review": {
+          "grade": "A",
+          "by": "PR review of #5833 (AI agent, for the maintainers); not a person",
+          "reader_kind": "model",
+          "date": "2027-01-02",
+          "note": "Whole sentences; only Constantinople lacks its end."
+        }
       },
       {
         "doc": "233",
@@ -447,15 +495,15 @@
         "clear_markup": "⟨⟩",
         "summary": "Scrap gold and a possible payment. Neither the amount nor the proposed intelligence context is secure.",
         "cipher_words": 19,
-        "holes": 16,
-        "read_share": 0.157895,
-        "note": "One estimate over the surviving cipher body. [?…] marks an uncertain or excluded word. See words.tsv."
+        "holes": 11,
+        "read_share": 0.421053,
+        "note": "Strict count of 2 January 2027: one wrong or missing figure makes a hole. [?…] marks a hole. See words.tsv."
       }
     ],
-    "fraction_read": 0.321168,
+    "fraction_read": 0.681481,
     "fraction_read_unit": "words",
     "fraction_read_method": "measured",
-    "fraction_read_source": "44 literal of 137 estimated cipher words across all bodies including decodes. See words.tsv. Copies, clear routing, service words and padding do not count.",
+    "fraction_read_source": "92 of 135 cipher words across all seven bodies, strict: a word with one wrong or missing figure is a hole. See words.tsv. Copies, clear routing, service words and padding do not count. First edition: 44 of 137.",
     "validation": {
       "date": "2026-12-14",
       "model": "ru-caw",
@@ -488,24 +536,34 @@
     },
     "gaps": [
       {
-        "item": "142 and 170, initial damage, interference, job and names",
+        "item": "142: необходим, должность and the name Неч..",
         "blocker": "illegible",
-        "detail": "neither the other reception nor the fragment supplies clean digits throughout."
+        "detail": "both receptions have a wrong figure or interference there."
       },
       {
-        "item": "196 and 334, titles, verb, name, visit and damaged tails",
+        "item": "196 and 334: twelve words, among them таможней, прямому, Борис, радио",
         "blocker": "illegible",
-        "detail": "corrupt or doubtful digits in the words concerned; same-reception copies cannot repair them."
+        "detail": "corrupt or doubtful figures; same-reception copies cannot repair them."
       },
       {
-        "item": "329, worn digits, crossed repeat and QRM",
+        "item": "170: the first two words, the name and the end",
+        "blocker": "illegible",
+        "detail": "a fragment in weak typescript, no second copy."
+      },
+      {
+        "item": "329: twelve words and the passage lost to interference",
         "blocker": "illegible",
         "detail": "the two readings of the same impression still disagree."
       },
       {
-        "item": "248 and 233, place, payment and service details",
-        "blocker": "too-short",
-        "detail": "the variants and the few clear words do not fix the names or amounts."
+        "item": "248: the end of Константинополь",
+        "blocker": "illegible",
+        "detail": "both receptions stop at константинопл."
+      },
+      {
+        "item": "233: the opening, the amount, the service word and the payment",
+        "blocker": "illegible",
+        "detail": "both relays have the same faults."
       }
     ]
   }

@@ -1,5 +1,7 @@
 # Breukelman's 1796 London Invisible-Ink Dispatches (`NL-HaNA 2.01.08 inv. 343`)
 
+Status: **read** (1,467 of 1,509 cipher words, 97.2%; page `docs/breukelman1796.html`).
+
 Six secret Dutch intelligence dispatches sent from London in November 1796 by the Batavian Republic agent Breukelman (writing under the cover names **Vanprooijen**, **Van Mansum**, and **Gerrit Neef**) to his handler (**de Lucht**) at the Committee of Foreign Affairs in The Hague, all preserved in Nationaal Archief, The Hague, `NL-HaNA 2.01.08` (Buitenlandse Zaken 1795–1813), `inv. 343`:
 
 1. **Letter N° 1** (`1 November 1796`, scan `0236` recto, 1 page): 10-line enciphered report interleaved with 18 lines of plain Dutch sympathetic ink on his 48-hour crossing and detention at Gravesend under British Aliens Act passport controls.
@@ -117,9 +119,9 @@ Counted from the image alone, without help from the sentence, the figure is 1,45
 - `✶` / `⚹` (`N01_L09`, `N03_49`, `N05_33`, `N06_43`, `NC_05`; `N03_58`, `N06_24`, `N06_34`, `NC_58`) - read: `hij` / `zij`; checked: image, decode, transcription; the eight-point star and the hatched star of two crossed pairs are two signs when set side by side. The eight-point star takes `hij` in all 18 places, the hatched one `zij` in all five (`N04_16` as well).
 - `⚹` / `#` (`N04_16`) - read: `zij`; checked: image, decode, transcription; the sign has two crossbars, as `⚹` has elsewhere, while `#` = `te` has one; the sentence (`zij dien Joseph in wijnig daagen ... verwagten`) has room for `zij` and not for `te`.
 - `♇` (`N06_32`) - read: `het`; checked: image, decode, transcription; with `Afgehouden` the sentence runs as written: `verzeekert de Lucht, het Z. en zijn vrinden reeds van een & ander Onderneeming heeft Afgehouden` (the threatened landing has already kept them from it).
-- `+` / `†` - two drawings of one cross, both `e`; they are counted as two of the 47 signs and could be one.
-- `846.10` (`N04_26`) - read: `Verzékerd`; checked: image, transcription, dictionary; the last digit is overwritten and could be `846.12` `Verzekeren`; `men verzekert` is meant either way.
-- `Geslagt` (`N06_60`) - read: `Geslagt`; checked: image, dictionary; `262.2.1` is clear on the scan and is the right entry, but its sense in `in deese zijne Geslagt Post` is not.
+- `+` / `†` - read: `e` / `e`; checked: image, decode; two drawings of one cross, both `e`; they are counted as two of the 47 signs and could be one.
+- `846.10` (`N04_26`) - read: `Verzékerd`; checked: image, decode, transcription, dictionary; the last digit is overwritten and could be `846.12` `Verzekeren`; `men verzekert` is meant either way.
+- `Geslagt` (`N06_60`) - read: `Geslagt`; checked: image, decode, dictionary; `262.2.1` is clear on the scan and is the right entry, but its sense in `in deese zijne Geslagt Post` is not.
 - `8×` / `γ` (`N03_05`, `N04_26`, `N05_15`, `NC_20`, `NC_40`; `N03_49`, `N04_14`) - read: `men` / `hoort`; checked: image, decode, transcription; `N04_14` has the two signs next to each other (`hoort men niets`), and `N03_49` gives `het geen hij van die clant hoort`.
 - `♆` / `ψ` (`N03_01`, `N03_05`, `N03_24`, `N04_18`, `N06_40`, `N06_59`, `NC_08`, `NC_45`) - read: `zal` in these eight places, `naar` elsewhere; checked: image, decode, transcription; `ψ` is rounded with a bar, `♆` pointed without one.
 - `⅌` (`N05_35`, `N06_22`, `NC_57`) - read: `wij`; checked: image, decode, transcription; the `♇` shape with a slash through the foot.

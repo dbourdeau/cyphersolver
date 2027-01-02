@@ -84,10 +84,10 @@
  },
  "conditions": {
   "prior_solution": {
-   "exists": "no",
-   "found": "not found",
+   "exists": "partial",
+   "found": "after reading",
    "used": false,
-   "where": "No earlier reading found in this repository, in open GitHub issues/PRs, or on the web. Held as unsolved in research/audit_2026-12-13_french_shifts/review.tsv (original IDs 10507, 10473); distinct from the La Dépêche tunisienne 5x+4 affine series in substitutions.tsv."
+   "where": "The project's review of French newspaper notices: shift and near-readable machine text (rows 10507 and 10473 of research/audit_2026-12-13_french_shifts/review.tsv). No reading there. The contributor says the work was done from the ciphertext alone."
   },
   "attack": "ciphertext-only",
   "inputs": [
@@ -116,7 +116,7 @@
   {
    "date": "2027-01-01",
    "kind": "verification",
-   "what": "Deterministic replay (check.py, docs/_replay.py --check: 186/191 exact words, 5 marked printer slips, 0 unmarked diffs) and statistical controls (control.py: Ctrl 1 z=+12.30, 0/2000; Ctrl 2 z=+84.84, 0/25 on fr-modern.o5.sp).",
+   "what": "Deterministic replay (check.py, docs/_replay.py --check: 186/191 exact words, 5 marked printer slips, 0 unmarked diffs) and statistical controls (control.py: Ctrl 1 z=+12.30, 0/2000; Ctrl 2 z=+84.84, 0/25 on fr-modern.o5.sp). These are the contributor's counts; the strict count of the review (2 January 2027) is 185 of 191 words.",
    "result": "worked"
   }
  ],
@@ -124,7 +124,7 @@
   "class": "read",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
-  "method_basis": "Single 25-letter (no w) shift +8 monoalphabetic key across two La Dépêche tunisienne notices (908 ciphertext letters, 191 cipher words) decodes 186 of 191 cipher words verbatim (97.4%, 0 unmarked diffs).",
+  "method_basis": "Single 25-letter (no w) shift +8 monoalphabetic key across two La Dépêche tunisienne notices (908 ciphertext letters, 191 cipher words) decodes 185 of 191 cipher words (96.9%, 0 unmarked diffs).",
   "key_file": [
    "key.json"
   ],
@@ -142,7 +142,7 @@
   "validation": {
    "date": "2027-01-01",
    "verdict": "pass",
-   "notes": "Joint 25-letter (no w) shift +8 key over 908 ciphertext letters (186/191 exact cipher words, 0 unmarked diffs); Ctrl 1 (2000 random keys) z=+12.30 (0/2000) on fr-modern.o5.sp and z=+8.92 (0/2000) on fr-modern.o4.ns; Ctrl 2 (25 matched gibberish ciphertexts via SA) z=+84.84 (0/25) on fr-modern.o5.sp."
+   "notes": "Joint 25-letter (no w) shift +8 key over 908 ciphertext letters (185/191 cipher words, 0 unmarked diffs); Ctrl 1 (2000 random keys) z=+12.30 (0/2000) on fr-modern.o5.sp and z=+8.92 (0/2000) on fr-modern.o4.ns; Ctrl 2 (25 matched gibberish ciphertexts via SA) z=+84.84 (0/25) on fr-modern.o5.sp."
   },
   "provenance": "contributed",
   "credits": [
@@ -157,7 +157,7 @@
     "who": "joaocpst-code",
     "role": "new cipher with solution",
     "date": "2027-01-01",
-    "source": "https://github.com/joaocpst-code",
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/6055",
     "note": "João Costa, Independent Researcher, with Antigravity (Gemini Neon): 2x BnF scan verification, ciphertext-only key recovery, readings, translations, and statistical controls; CC BY 4.0 (data/docs) / MIT (scripts)."
    }
   ],
@@ -168,14 +168,21 @@
     "detail": "three 1-2 letter typesetting slips in 4 November 1897"
    },
    {
-    "item": "*zdm'zdmb* (que'ques for quelques), *bxdémvc* (souéent for souvent)",
+    "item": "*zdm'zdmb* (que'ques for quelques), *bxdémvc* (souéent for souvent), *ei b* (va s for vais)",
     "blocker": "illegible",
-    "detail": "two 1-letter typesetting slips in 12 March 1898"
+    "detail": "three words with a wrong or missing letter in 12 March 1898"
    }
   ],
   "texts": [
    {
-    "doc": "1897-11-04", "reading_review": {"grade": "A", "by": "PR review of #6055 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2027-01-02", "note": "Read whole: connected French, he stays eight days and misses the other person; 73 of 76 words."},
+    "doc": "1897-11-04",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #6055 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2027-01-02",
+     "note": "Read whole: connected French, he stays eight days and misses the other person; 73 of 76 words."
+    },
     "label": "4 November 1897",
     "transcription": "transcription.txt",
     "decryption": "decryption.txt",
@@ -189,7 +196,14 @@
     "summary": "Promises an eight-day stay while announcing only two; declares devotion and gives Tunis poste restante initials R. I. E."
    },
    {
-    "doc": "1898-03-12", "reading_review": {"grade": "A", "by": "PR review of #6055 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2027-01-02", "note": "Read whole: connected French, thanks for a letter, wants a photograph, mentions Sfax; 112 of 115 words."},
+    "doc": "1898-03-12",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #6055 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2027-01-02",
+     "note": "Read whole: connected French, thanks for a letter, wants a photograph, mentions Sfax; 112 of 115 words."
+    },
     "label": "12 March 1898",
     "transcription": "transcription.txt",
     "decryption": "decryption.txt",

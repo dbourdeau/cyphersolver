@@ -173,7 +173,7 @@
  "conditions": {
   "prior_solution": {
    "exists": "no",
-   "where": "None found in this repository, in the record of catalogue entry 1270, or in a short web search (1 January 2027). No edition was opened.",
+   "where": "None found in this repository, in the record of catalogue entry 1270, in short web searches (1 and 2 January 2027) or in S. Brunet, Obradoiro de Historia Moderna 16 (2007), 143-160. Of printed documents only the letters of Monluc (ed. Ruble, vols. 4 and 5) were searched, by full text: nothing.",
    "found": "not found"
   },
   "inputs": [
@@ -251,6 +251,12 @@
    ],
    "what": "Added reproducible stdlib-only shuffle_control.py running 2,000-trial letters-only permuted-key 4-gram controls against repo corpora lang/corpora/es-quijote.txt and es-vasto-memorias.txt (2,809,099 chars, seed=20261230): f. 22r z=+21.37, f. 22v z=+18.69, f. 23r z=+21.05, f. 25r z=+22.41, combined all-4 z=+23.51; 0/2,000 exceedances on every test (PASS, p <= 0.0005).",
    "result": "worked"
+  },
+  {
+   "date": "2027-01-02",
+   "kind": "verification",
+   "what": "Key replay added (replay.py): the key gives every letter of the readings outside the marked holes. Four more web searches and one study (Brunet 2007): no earlier reading found.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -309,12 +315,20 @@
    {
     "who": "smadrigalb",
     "role": "solution",
-    "note": "Sergio Madrigal Bermudez (https://github.com/smadrigalb), with Antigravity / Gemini: key recovery from the ciphertext, probable date June 1564 from converging French Wars of Religion prosopography, blind and 150-dpi zoomed transcriptions, bracketed readings, English translations, and reproducible 2,000-shuffle controls (CC BY 4.0 / MIT)."
+    "note": "Sergio Madrigal Bermudez (https://github.com/smadrigalb), with Antigravity / Gemini: key recovery from the ciphertext, probable date June 1564 from converging French Wars of Religion prosopography, blind and 150-dpi zoomed transcriptions, bracketed readings, English translations, and reproducible 2,000-shuffle controls (CC BY 4.0 / MIT).",
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/5900"
    }
   ],
   "texts": [
    {
-    "doc": "f22r", "reading_review": {"grade": "B", "by": "PR review of #5900 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2027-01-02", "note": "Read in part: some clear sentences (the writer is ill in bed; he does not trust Agramont) between broken passages; 263 of 388 words."},
+    "doc": "f22r",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #5900 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2027-01-02",
+     "note": "Read in part: some clear sentences (the writer is ill in bed; he does not trust Agramont) between broken passages; 263 of 388 words."
+    },
     "label": "Folio 22r (L01-L38, 150 dpi, strictly x <= 1148)",
     "transcription": "transcription_f22r.txt",
     "decryption": "decryption_f22r.txt",
@@ -328,7 +342,14 @@
     "summary": "Personal letter written while confined to bed, citing rivals (emulos), intelligence contacts in Spain, Antoine I de Gramont (Agramont), and withheld trust over his lands."
    },
    {
-    "doc": "f22v", "reading_review": {"grade": "B", "by": "PR review of #5900 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2027-01-02", "note": "Read in part: clear passages on Bouillon, Paris and Agramont in Bearn between broken lines; 216 of 370 words."},
+    "doc": "f22v",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #5900 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2027-01-02",
+     "note": "Read in part: clear passages on Bouillon, Paris and Agramont in Bearn between broken lines; 216 of 370 words."
+    },
     "label": "Folio 22v (L01-L38, 150 dpi, complete)",
     "transcription": "transcription_f22v.txt",
     "decryption": "decryption_f22v.txt",
@@ -342,7 +363,14 @@
     "summary": "Reports on 8 May events, Antoine I de Gramont moving through Bearn with companies, Henri-Robert de La Marck (Duc de Bouillon) resuming his Normandy government office ('de lo de la religion'), a count and monsieur going to Paris, Louis I (Prince de Conde), and legal proceedings, using embedded codewords cro/cra and bre/bro."
    },
    {
-    "doc": "f23r", "reading_review": {"grade": "B", "by": "PR review of #5900 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2027-01-02", "note": "Connected Spanish on sending Diego de Salamanca in person, with scattered holes; 325 of 383 words."},
+    "doc": "f23r",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #5900 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2027-01-02",
+     "note": "Connected Spanish on sending Diego de Salamanca in person, with scattered holes; 325 of 383 words."
+    },
     "label": "Folio 23r (L01-L37, complete)",
     "transcription": "transcription_f23r.txt",
     "decryption": "decryption_f23r.txt",
@@ -356,7 +384,14 @@
     "summary": "Enclosed/copied dispatch arguing that Diego de Salamanca should carry the message orally to Aguerre and San Jorge for Alonso rather than risking written letters being discovered."
    },
    {
-    "doc": "f25r", "reading_review": {"grade": "B", "by": "PR review of #5900 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2027-01-02", "note": "Connected Spanish news from Bordeaux, with holes at the damaged places; 221 of 260 words."},
+    "doc": "f25r",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #5900 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2027-01-02",
+     "note": "Connected Spanish news from Bordeaux, with holes at the damaged places; 221 of 260 words."
+    },
     "label": "Folio 25r (L01-L27, June, probably 1564, signed Sancho)",
     "transcription": "transcription_f25r.txt",
     "decryption": "decryption_f25r.txt",
@@ -369,6 +404,7 @@
     "holes": 39,
     "summary": "Reports prisoners held apart, an expected Bordeaux meeting of Candale, Pontz, Monluc, and Burie (barri), a 1564 Lanssac marriage (Claude de Saint-Gelais and Charles de Luxe) with 40,000 livres tournois dowry, and Julian spreading opinions against Sancho."
    }
-  ]
+  ],
+  "key_evidence": "In the endorsement on f. 23v another hand of the time wrote small letters above some signs (d e twice, e twice, r once). They agree with the key, which was recovered without them. The endorsement is not part of the text counted here."
  }
 }

@@ -300,6 +300,10 @@ place. The rule was written and hashed before the answers. Controls 6 of 6; the 
 - Not counted: two words with one digit off the sheet in all four copies, *intentaran* (3.05-3.06, 55 for 54) and *para*
   (3.14, 46 for 48). They may fall under the README rule of 14 Nov 2026; that is for the maintainers. With them 575/598.
 
+## Seven more key sheets in the same papers (issue #6047, 1 January 2027; lead only)
+
+Carlos Ortega (coforfe) lists seven key sheets in AHNOB SANTA CRUZ C.57: D.132 (1640), D.141, D.142 (May 1635), D.172, D.179, D.184 and D.185. They are private ciphers of the marquis with his family and the Duke of Tursi, not the King's cipher of this folder. Note: D.179 of C.57 is not the D.179 letter of this folder. None is transcribed. Table: `research/key_sheets_spain_2027-01-01/README.md`.
+
 ## Remaining gaps
 - D.179, 56 holes (`vandergalien/D179/holes.md`): 24 where the two readers differ on a sign, 15 clerk's slips, 15 signs not settled by the image (ink, tears, a repair flap), 2 other - blocker: open-codes / illegible, scattered; six are one digit from the sheet and could be ruled on the images.
 - D.194: *al* before *todavia*, *embiado* (`L g lo Zi g no`) - blocker: open-codes; scattered.

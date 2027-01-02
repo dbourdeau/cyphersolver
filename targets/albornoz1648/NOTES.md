@@ -52,6 +52,8 @@ Two ciphers occur in the digitised pieces of no. 747 (only four of its 69 shelfm
   **K2 was still in use in London in 1650**: it is table A of the letters of Alonso de Cárdenas to the Duke of the Infantado, September to
   4 November 1650 ([cardenas1650](../cardenas1650/NOTES.md)). Carlos Ortega rebuilt that table from the decipherments of the time without
   knowing K2 (issue #4794, 28 Dec 2026); 81 of 91 shared signs have the same value. `cardenas1650/key_A.tsv` has word signs that K2 lacks.
+  The secretary of the embassy in Genoa used it too, on 18 March 1650 ([laura1650](../cardenas1650/laura1650/NOTES.md), Carlos Ortega,
+  issue #6037): with table A that makes Rome, London and Genoa.
 - **K2b** (`key_K2b_additions.tsv`): the values added on the 1648 letter after the freeze, each with its evidence.
 
 Departure from the protocol written before computing: it specified a word-level score; the validation used a

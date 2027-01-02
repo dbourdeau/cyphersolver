@@ -1,0 +1,354 @@
+{
+ "schema_version": 1,
+ "target": "timesfrankenstein1870",
+ "title": "The FRANKENSTEIN notices in The Times (London), April to June 1870 (Clay nos. 1734, 1735, 1739, 1747)",
+ "documents": [
+  {
+   "id": "1734",
+   "read": "read",
+   "shelfmark": "The Times (London), personal column, as printed in Alice Clay, The Agony Column of the \"Times\" 1800-1870 (London, 1881), no. 1734",
+   "date": "8 and 9 April 1870",
+   "year": 1870,
+   "country": "United Kingdom",
+   "route": "personal notice",
+   "places": {
+    "from": "London",
+    "to": "unknown"
+   },
+   "language": "English",
+   "pages": 1,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "printed edition"
+    ],
+    "partial": false
+   },
+   "length": {
+    "tokens": 206,
+    "distinct": 26,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "published",
+    "source": "Alice Clay 1881, Project Gutenberg ebook 54658",
+    "image_quality": "no images",
+    "notes": "Compared letter for letter with the Gutenberg text in the review. The newspaper was not seen."
+   }
+  },
+  {
+   "id": "1735",
+   "read": "read",
+   "shelfmark": "The Times (London), personal column, as printed in Alice Clay, The Agony Column of the \"Times\" 1800-1870 (London, 1881), no. 1735",
+   "date": "25 April 1870",
+   "year": 1870,
+   "country": "United Kingdom",
+   "route": "personal notice",
+   "places": {
+    "from": "London",
+    "to": "unknown"
+   },
+   "language": "English",
+   "pages": 1,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false
+   },
+   "length": {
+    "tokens": 174,
+    "distinct": 25,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "published",
+    "source": "Alice Clay 1881, Project Gutenberg ebook 54658",
+    "image_quality": "no images",
+    "notes": "Compared letter for letter with the Gutenberg text in the review. The newspaper was not seen."
+   }
+  },
+  {
+   "id": "1739",
+   "read": "read",
+   "shelfmark": "The Times (London), personal column, as printed in Alice Clay, The Agony Column of the \"Times\" 1800-1870 (London, 1881), no. 1739",
+   "date": "10 May 1870",
+   "year": 1870,
+   "country": "United Kingdom",
+   "route": "personal notice",
+   "places": {
+    "from": "London",
+    "to": "unknown"
+   },
+   "language": "English",
+   "pages": 1,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false
+   },
+   "length": {
+    "tokens": 158,
+    "distinct": 25,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "published",
+    "source": "Alice Clay 1881, Project Gutenberg ebook 54658",
+    "image_quality": "no images",
+    "notes": "Compared letter for letter with the Gutenberg text in the review. The newspaper was not seen."
+   }
+  },
+  {
+   "id": "1747",
+   "read": "read",
+   "shelfmark": "The Times (London), personal column, as printed in Alice Clay, The Agony Column of the \"Times\" 1800-1870 (London, 1881), no. 1747",
+   "date": "28 June 1870",
+   "year": 1870,
+   "country": "United Kingdom",
+   "route": "personal notice",
+   "places": {
+    "from": "London",
+    "to": "unknown"
+   },
+   "language": "English",
+   "pages": 1,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false
+   },
+   "length": {
+    "tokens": 92,
+    "distinct": 25,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "published",
+    "source": "Alice Clay 1881, Project Gutenberg ebook 54658",
+    "image_quality": "no images",
+    "notes": "Compared letter for letter with the Gutenberg text in the review. The newspaper was not seen."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "polyalphabetic"
+  ],
+  "summary": "Each letter is moved forward 3, 2, 1, 3, 2, 1 ... places (a Vigenère of period 3, key DCB). Spaces do not count; each notice starts again.",
+  "symbol_kind": "letters",
+  "word_division": "kept",
+  "distinct_symbols": 26,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "keyword-derived"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "partial",
+   "where": "Alice Clay printed the text of No. 1734 in the introduction to The Agony Column of the \"Times\" (1881), without the key, and named 1735, 1739 and 1747 as the same disguise. No reading of these three found; J. Palmer, The Agony Column Codes & Ciphers (2005), was not checked.",
+   "found": "before attempt",
+   "used": false
+  },
+  "inputs": [
+   "transcription"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Andrew Sabo directed the work. No person has re-counted the letters.",
+  "tools": [
+   "Python scripts"
+  ],
+  "models": [
+   "Claude (Anthropic), run by Andrew Sabo"
+  ],
+  "first_date": "2026-12-23",
+  "last_date": "2026-12-26"
+ },
+ "solution": [
+  {
+   "date": "2026-12-23",
+   "kind": "solver",
+   "technique": [
+    "automated search (unspecified)"
+   ],
+   "what": "A machine pass over the McGill corpus 'Ciphers of The Times' found that the shifts 3, 2, 1 read the notices in the machine-read text.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "reading",
+   "technique": [
+    "key matching"
+   ],
+   "what": "The four readings completed from the text printed by Clay. 622 of 630 letters fit the key; in No. 1734 the count starts again at two words.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "control",
+   "technique": [
+    "frequency analysis"
+   ],
+   "what": "All shifts for each of the three places scored by English letter frequency: 3, 2 and 1 win (contributor).",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-02",
+   "kind": "verification",
+   "technique": [
+    "key matching",
+    "frequency analysis"
+   ],
+   "what": "Maintainers' review: the texts equal Clay's print at Project Gutenberg; own script gives the same readings, 142 of 150 words and 622 of 630 letters, and letter frequency alone gives 3, 2, 1, each at least 100 log units ahead of the next shift.",
+   "result": "worked"
+  },
+  {"date": "2027-01-01", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 630 tokens, 69 types, en-modern order 4: reading -2.41 per letter; random keys -7.556 (z 14.6); key annealed onto shuffled ciphertext best -4.201 (mean -4.283, z 24.1); annealer on the real text -3.491. Verdict: pass.", "result": "worked"}
+ ],
+ "outcome": {"validation": {"date": "2027-01-01", "model": "en-modern", "file": "validation.tsv", "tokens": 630, "types": 69, "tokens_per_type": 9.13, "score": -2.41, "nulls": {"random keys": {"n": 200, "mean": -7.556, "sd": 0.353, "max": -6.616, "z": 14.6, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -4.283, "sd": 0.078, "max": -4.201, "z": 24.1, "p": 0.1429}}, "power": -3.491, "verdict": "pass", "notes": "claimed per-occurrence score -2.41; polyphony 0.0; 3 unread tokens left out; annealer on the real text from random keys reached -3.491"}, 
+  "class": "read",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "Letter frequency alone chooses the shifts 3, 2, 1 out of 17,576. Clay's text of No. 1734 was known to the contributor but was not needed for the key.",
+  "first_break": false,
+  "contribution": [
+   "key recovered"
+  ],
+  "fraction_read": 0.947,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "142 of 150 words by the key alone (python targets/timesfrankenstein1870/replay.py); a word with one wrong letter is a hole. 622 of 630 letters.",
+  "verification": ["key confirms", "statistical test", "independent clear copy"],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "sabo",
+    "role": "new cipher with solution",
+    "note": "Key of the series, readings of Nos. 1735, 1739 and 1747, check of No. 1734, with Claude; CC BY 4.0, code MIT.",
+    "date": "2027-01-01",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/6066"
+   },
+   {
+    "who": "clay",
+    "role": "prior solution",
+    "note": "Printed the text of No. 1734 in 1881, and the cipher texts of all four.",
+    "date": "1881",
+    "source": "https://www.gutenberg.org/ebooks/54658"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "one letter each in seizure, signature, me, will, give (1734), well, diary (1735), sheet (1747)",
+    "blocker": "illegible",
+    "detail": "Slips of the sender, the printer or Clay's copy. The page of The Times would show which; it was not seen."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "1734",
+    "label": "No. 1734, 8 and 9 April 1870",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "language": "en",
+    "state": "read",
+    "cipher_words": 51,
+    "holes": 5,
+    "read_share": 0.902,
+    "summary": "Yes to all questions; be careful even in German; leave out the signature W; a letter is safe here; put plenty of love in your letters.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #6066 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2027-01-02",
+     "note": "Plain connected English. 5 words with one wrong letter."
+    }
+   },
+   {
+    "doc": "1735",
+    "label": "No. 1735, 25 April 1870",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "language": "en",
+    "state": "read",
+    "cipher_words": 40,
+    "holes": 2,
+    "read_share": 0.95,
+    "summary": "Letter received; Caroline is settled, Sarah comes in May; thirty sheets of the diary are ready.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #6066 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2027-01-02",
+     "note": "Plain connected English. 2 words with one wrong letter."
+    }
+   },
+   {
+    "doc": "1739",
+    "label": "No. 1739, 10 May 1870",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "language": "en",
+    "state": "read",
+    "cipher_words": 33,
+    "holes": 0,
+    "read_share": 1.0,
+    "summary": "Do not try for public correspondence; four sheets of the diary were left out; the next cipher comes under Trubner.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #6066 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2027-01-02",
+     "note": "Plain connected English. No hole."
+    }
+   },
+   {
+    "doc": "1747",
+    "label": "No. 1747, 28 June 1870",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "language": "en",
+    "state": "read",
+    "cipher_words": 26,
+    "holes": 1,
+    "read_share": 0.962,
+    "summary": "Headed TRUBNER: answers one and two; was there a half sheet with the diary? The envelope burst.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #6066 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2027-01-02",
+     "note": "Plain connected English. 1 word with one wrong letter."
+    }
+   }
+  ],
+  "key_file": "key.tsv",
+  "key_evidence": "One rule of three shifts reads four notices; 622 of 630 letters fit.",
+  "notes": "Corpus used to find the key: McGill University Library, 'Ciphers of The Times'. No image in the repository."
+ }
+}

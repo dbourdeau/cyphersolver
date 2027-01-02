@@ -424,7 +424,7 @@
   "first_break": false,
   "key": "recovered",
   "codes_open": {
-   "open": 6,
+   "open": 8,
    "total": 147
   },
   "method": "key recovered from ciphertext-only",
@@ -473,7 +473,7 @@
     "role": "transcription",
     "note": "The letters of 28 August and 11 September 1675, copied, read and translated with Claude and the published key.",
     "date": "2027-01-02",
-    "source": "https://github.com/dbourdeau/cyphersolver/issues/254"
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/6051"
    },
    {
     "who": "muthana03",
@@ -600,7 +600,7 @@
     }
    },
    {
-    "doc": "1675-08-28",
+    "doc": "1675-08-28", "reading_review": {"grade": "A", "by": "PR review of #6051 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2027-01-02", "note": "Read from start to end: a connected letter on Demotes, the governorships, the money, Orange and the armada. 389 of 435 cipher words recounted with decode.py; the holes are short and mostly at line ends; one word (esfor...issima) and code names 121, 125, D and N stay open."},
     "label": "Borja to the Duke of Villahermosa, 28 August 1675",
     "transcription": "transcription/1675-08-28.txt",
     "decryption": "decryption/1675-08-28.txt",
@@ -615,7 +615,7 @@
     "summary": "The ministers in Madrid hold a man called Demotes to be French, and Borja advises the duke to help him only with much caution. They distrust the Dutch and the prince of Orange and fear that his not acting is treason. Borja presses several ministers for the money for Flanders."
    },
    {
-    "doc": "1675-09-11",
+    "doc": "1675-09-11", "reading_review": {"grade": "A", "by": "PR review of #6051 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2027-01-02", "note": "Read from start to end: a long connected report on the million from the town, the new maestre de campo general, Ruiter and Puigcerda. 1,032 of 1,172 cipher words recounted with decode.py; three places stay open in sense (idolo, se...mil, paguistas) and five code names have no value."},
     "label": "Borja to the Duke of Villahermosa, 11 September 1675",
     "transcription": "transcription/1675-09-11.txt",
     "decryption": "decryption/1675-09-11.txt",

@@ -37,6 +37,7 @@ High-zoom blue-ink/red-channel audit (3x-6x) confirmed four corrections:
    - Next 12 tokens on Line 4 (`31 42 39 22 23 13 49 26 07 22 14 21`) are all strictly `<= 49` (`(49/98)^12 = 1/4096 = 0.000244`).
    - Extends the Half-1 (`01..49`) run from `26` to **`38` consecutive tokens** (`toks[7:45]`, `05..49`; `p = 0.00000` uniform, `p = 0.0004` shuffled `p. 46`), with **`44/45` opening tokens `<= 49`** (interrupted only by `96` at index 6: `27.96.13.31`).
    - **Plain-text file:** All 105 corrected two-digit codes (`74` + inline clear `punto` + `31`, `53` distinct), the diplomatic header/closing, and the raw 5-digit handwritten groups are stored in **`transcription_11465_p46.txt`** (cross-asserted by `reproduce_controls.py`).
+   - **Line L6 of part 2, corrected by the maintainers at the merge of PR #6024 (2 January 2027):** the posted groups `38511 - 76315 - 60742 - 63263 - 97604 - 90599 - 2` had 31 digits; one `3` after `45843` was lost and the groups moved by one place. The 105 codes and the count of 67 digits need `33851 - 17631 - 56074 - 26326 - 39760 - 49059 - 92`. Inferred from the file, not from the scan: the contributor is asked to look at the sheet. The 105 codes do not change.
    - *Secondary even-index comparison (`k = 104`, `960712[8]203926`, L4->L5 wrap):* `max_run49 = 26`, `p1_IC = 0.01740`, `joint_IC = 0.01342`, `cr45 = 0.01455`, `crP2 = 0.01439`, `9` repeated bigrams (adds `14.88`).
 
 ## 3. Structural Diagnostics (`p. 45` & `k = 65/66` Joint `N = 262`)

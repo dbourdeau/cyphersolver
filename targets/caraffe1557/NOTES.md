@@ -50,7 +50,11 @@ The order rests on our own record. Changes against the hashed file, all made aft
 
 `control.py` learns values by script from f. 35r alone (hashed signs, copy of the same passages) and applies them unchanged to f. 35v. 289 of the 311 signs there have a learned value; 279 letters match the period copy in order (the copy has 322). 2,000 shuffles of the same values give 93.8 on average and 146 at best. Limits: f. 35v had been read by hand before the test was written; f and l are one sign in the hashed file; 42 of 61 learned values equal `key.tsv`, and most of the others are word signs or rare signs that the script splits wrongly.
 
-`docs/_validate.py`: pass (-1.990 per letter; random keys at best -4.409).
+`docs/_validate.py`: pass (-1.962 per letter; random keys at best -4.248).
+
+`python docs/_replay.py caraffe1557 --check`: reproduces (`replay.py` added by the maintainers, 2 Jan 2027). Two signs without a value are left out there, so it counts 169 words, not 171.
+
+Review of PR #6029 (an AI agent, for the maintainers): `decode.py` and `control.py` run again with the same result; the reading compared with the clear copy of f. 39, the same text. The signs were not compared with the images.
 
 ## Transcription doubts
 
@@ -80,7 +84,7 @@ The order rests on our own record. Changes against the hashed file, all made aft
 
 ## Files
 
-`transcription.txt`, `key.tsv`, `words.txt` (word limits), `decode.py` (writes `decryption.txt`, `words.tsv`, `validation.tsv`; `--check` compares), `clear_copy_f39.txt`, `reading.md`, `translation.md`, `control.py`, `passes/`, `PRIOR_ART.md`.
+`transcription.txt`, `key.tsv`, `words.txt` (word limits), `decode.py` (writes `decryption.txt`, `words.tsv`, `validation.tsv`; `--check` compares), `clear_copy_f39.txt`, `reading.md`, `translation.md`, `control.py`, `replay.py`, `passes/`, `PRIOR_ART.md`.
 
 ## Credit
 

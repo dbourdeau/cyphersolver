@@ -43,7 +43,7 @@ Both notices were visually verified at 2x zoom against the native BnF Gallica II
 
 ## Remaining gaps
 
-- seven words with one wrong or missing letter (*savoik*, *miex*, *puand*, *trime*, *vaia*, *soum*, *memn*) - blocker: illegible; the slips are on the sheet, and each notice is printed once.
+- Seven words with one wrong or missing letter (*savoik*, *miex*, *puand*, *trime*, *vaia*, *soum*, *memn*) - blocker: illegible; the slips are on the sheet, and each notice is printed once.
 
 ## Escalation
 
@@ -56,4 +56,5 @@ Both notices were visually verified at 2x zoom against the native BnF Gallica II
 
 ## Credit
 
-- João Costa (`joaocpst-code`, https://github.com/joaocpst-code), Independent Researcher, with Antigravity: discovery, 2x BnF scan verification, ciphertext-only key recovery, readings, translations, and replay/control scripts (CC BY 4.0 for data/docs; MIT for scripts).
+- João Costa (`joaocpst-code`, https://github.com/joaocpst-code), Independent Researcher, with Antigravity: discovery, 2x BnF scan verification, ciphertext-only key recovery, readings, translations, and replay/control scripts (CC BY 4.0 for data/docs; MIT for scripts); pull request #6058.
+- The project's review of 13 December 2026 (PR #2206): the shift and the machine text.

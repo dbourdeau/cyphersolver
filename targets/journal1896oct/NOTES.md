@@ -27,7 +27,7 @@ All 19 occurring ciphertext letters follow this exact rule without exception, in
 
 ## Why the key is right
 
-- **Joint deterministic key across both notices:** One 19-letter 1-to-1 bijection (following the 25-letter consonants-then-vowels rule across 188 ciphertext letters and 43 words, with 15 symbols shared between both notices) decodes 40 of 43 cipher words verbatim (93.0%) into connected phonetic French, including the repeated name/initials *Yly* (*opo*) in both issues.
+- **Joint deterministic key across both notices:** One 19-letter 1-to-1 bijection (following the 25-letter consonants-then-vowels rule across 188 ciphertext letters and 43 words, with 15 symbols shared between both notices) decodes 38 of 43 cipher words (88.4%) into connected phonetic French, including the repeated name/initials *Yly* (*opo*) in both issues.
 - **Control 1 (2,000 random 19-letter bijections on frozen repo French LMs via `control.py`):**
   - `fr-modern.o4.ns`: real = `-2.7158`, random = `-8.0895 ± 0.7681`, `z = +7.00`, `0/2,000` beats.
   - `fr-modern.o5.sp`: real = `-2.7089`, random = `-9.2568 ± 0.7121`, `z = +9.20`, `0/2,000` beats.
@@ -46,8 +46,10 @@ Both notices were visually verified at native resolution against the BnF Gallica
 
 ## Remaining gaps
 
-- *dsalgxzg* (*couierte* for *couverte*) in 3 October 1896 — printed 1-letter misprint.
-- *pqzxg* (*lmtre* for *lettre*) and *tpas* (*pluo* for *plus*) in 24 October 1896 — printed 1-letter misprints.
+- *dsalgxzg* (*couierte* for *couverte*) in 3 October 1896 - blocker: illegible; a wrong letter on the sheet, printed once.
+- *pqzxg* (*lmtre* for *lettre*) and *tpas* (*pluo* for *plus*) in 24 October 1896 - blocker: illegible; wrong letters on the sheet, printed once.
+- *bone* and *pairai* in 24 October 1896 - blocker: illegible; the writer left out a letter inside the word.
+- *mai mai souvent* and the name *Yly* come straight from the key, but their sense is not fully clear - blocker: too-short.
 
 ## Escalation
 
@@ -56,8 +58,8 @@ Both notices were visually verified at native resolution against the BnF Gallica
 - [x] known-keys: checked against all `key.json` files in `targets/` (0 overlaps >= 7/16).
 - [x] print: checked `targets/`, `research/`, Müller's *Le Figaro* list, open GitHub PRs/issues, and web search (0 collisions).
 - [x] key-rebuild: all 19 occurring ciphertext letters are bijectively determined and match the 25-letter consonants-then-vowels rule.
-- [n/a] retry: nothing is open.
+- [x] retry: the misprinted words were looked at again on the scan; they stand as printed.
 
 ## Credit
 
-- João Costa (`joaocpst-code`, https://github.com/joaocpst-code), Independent Researcher, with Antigravity: native BnF scan verification, ciphertext-only key recovery, readings, translations, and replay/control scripts (CC BY 4.0 for data/docs; MIT for scripts).
+- João Costa (`joaocpst-code`, https://github.com/joaocpst-code), Independent Researcher, with Antigravity: native BnF scan verification, ciphertext-only key recovery, readings, translations, and replay/control scripts (CC BY 4.0 for data/docs; MIT for scripts); pull request #6056.

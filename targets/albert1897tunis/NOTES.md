@@ -58,7 +58,7 @@ These four earlier issues are not included in this target because their page sca
 
 ## Escalation
 
-- [x] siblings: checked neighboring *La Dépêche tunisienne* rows in `research/audit_2026-12-13_french_shifts/review.tsv`; four earlier July 1897 issues using this same key are listed above for future scan verification.
+- [x] siblings: checked neighboring *La Dépêche tunisienne* rows in `research/audit_2026-12-13_french_shifts/review.tsv`; four earlier July 1897 issues using this same key are listed above for future scan verification. The review of 2 January 2027 checked that all four read with this key in the machine text.
 - [n/a] clear-pages: no clear copy is known.
 - [x] known-keys: checked against all `key.json` files in `targets/` (0 overlaps >= 7/21).
 - [x] print: checked `targets/`, `research/`, Müller's *Le Figaro* list, and open GitHub PRs/issues (0 collisions).
@@ -67,4 +67,4 @@ These four earlier issues are not included in this target because their page sca
 
 ## Credit
 
-- João Costa (`joaocpst-code`, https://github.com/joaocpst-code), Independent Researcher, with Antigravity: 4x BnF scan verification, ciphertext-only key recovery, reading, translation, and replay/control scripts (CC BY 4.0 for data/docs; MIT for scripts).
+- João Costa (`joaocpst-code`, https://github.com/joaocpst-code), Independent Researcher, with Antigravity: 4x BnF scan verification, ciphertext-only key recovery, reading, translation, and replay/control scripts (CC BY 4.0 for data/docs; MIT for scripts); pull request #6049.

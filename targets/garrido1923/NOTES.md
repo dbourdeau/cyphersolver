@@ -1,4 +1,6 @@
-Status: partial (unclaimed CM_CFCE_0020_2939 p. 5 decoded via sibling Clave Calles from pp. 21-24 / p. 29 DESCIFRADO; 9/15 = 0.600 cipher words exact, 94/101 replay units aligned, 93/101 positional)
+Status: read in part. Telegram of 22 December 1923 (pp. 21-24): read, 102 of 121 cipher words (84.3%). Telegram of 13 December 1923 (p. 5): read in part, 9 of 15 (60%). Together 111 of 136 (81.6%).
+
+Detail: (unclaimed CM_CFCE_0020_2939 p. 5 decoded via sibling Clave Calles from pp. 21-24 / p. 29 DESCIFRADO; 9/15 = 0.600 cipher words exact, 94/101 replay units aligned, 93/101 positional)
 
 This enciphered **13 December 1923** telegram (`292`) was sent from Mexico D.F. by **Gen. Plutarco Elias Calles** to **Lic. Tomas Garrido Canabal** (Governor of Tabasco, Villahermosa) shortly after the outbreak of the Adolfo de la Huerta rebellion. Calles assures Garrido that the Veracruz region will be pacified within ten days because Guadalupe Sanchez's rebellion is not serious. No decipherment exists on file for `p. 5`, but a longer sibling dispatch **`pp. 21-24`** (`22 Dec 1923`, duplicate copy **`pp. 25-28`**) in the same folder carries a typed **`DESCIFRADO`** on **`p. 29`** confirming the 4-row `M = 26` **`Clave Calles`** table (`O-Y-Y-Y` `[14, 24, 24, 24]`). The **full 669-token text of `pp. 21-24`** (dual-pass verified against duplicate `pp. 25-28`), `key_oyyy.tsv`, `decryption_pp21_24.txt`, `reading_pp21_24.md`, `translation_pp21_24.md`, and verbatim `contemporary_p29.txt` are now bundled as document **`pp21_24`** (replacing the partial 8-line excerpt `sibling_pp21_24_alignment.tsv`). On `p. 5`, Rows 1-3 remain fixed (`O-Y-Y`), while Row 4 (`79-100`) steps through three shifts (`Y` `+24` -> `Z` `+25` -> `A` `+0`), alongside two single-code slips (`28=z` for `29=a`, `58=d` for `55=a`). Under fixed `O-Y-Y-A`, `9/15` (`0.600`) cipher words are exact (`94/101` units aligned by replay, `93/101` positional), so the target is honestly classed **`read in part`**. Because the 101-token `p. 5` sample alone was `underdetermined`, adding the full 669-token `pp. 21-24` dispatch upgrades combined `docs/_validate.py` (`770` tokens, `83` types, `polyphony 0.014`) to **`verdict: pass`** (`-2.640` vs shuffled refit `-3.665`, `z = 19.9`).
 
@@ -32,7 +34,7 @@ Local `cyphersolver` and live GitHub API confirm `CM_CFCE_0020_2939` is unclaime
 
 `docs/_validate.py` (`770` tokens combined `p5 + pp21_24`, `83` types, `9.28` tokens/type, `polyphony 0.014`): **`verdict: pass`** (reading `-2.640` vs random keys `-7.114`, `z = 9.9`, and **shuffled refit `-3.665`, max `-3.611`, `z = 19.9`**; `p5` alone at 101 tokens had been `underdetermined`).
 
-`docs/_check_reading.py garrido1923` output:
+`docs/_check_reading.py garrido1923` output (of an earlier version of the checker; the states are those of the status line):
 
 ```
 marginal       0.6  3/5 sentences  holes 0.103  es unspaced  tr=y  decryption.txt  [read in part]
@@ -54,6 +56,8 @@ Added in `followup11` (superseding the partial 8-line `sibling_pp21_24_alignment
 ## Remaining gaps
 
 - 6 emended words in `p. 5` (`pue[d]o`, `asegur[ar]le`, `den[t]ro`, `[di]ez`, `qued[a]ra`, `guad[a]lupe`) - blocker: needs-physical-access; Row 4 steps `Y (+24)` (`S1[3..12]`) -> `Z (+25)` (`S1[18..22]`) -> `A (+0)` (`S1[37]..S2[39]`) plus two 1-code slips (`28` for `29`, `58` for `55`); original draft or key sheet needed to confirm.
+
+- 19 emended words in `pp. 21-24` (listed in section 4) - blocker: needs-physical-access; the second copy has the same slips, so only the sender's draft would settle them.
 
 ## Transcription doubts
 

@@ -89,7 +89,7 @@
   {
    "date": "2027-01-01",
    "kind": "verification",
-   "what": "Deterministic replay (check.py, replay.py: 44/50 exact cipher tokens including 2 standard abbreviations, 201/205 mapped letters exact = 98.0%, 0 silent diffs, 0 unread holes) and statistical controls (control.py: Ctrl 1 z=+7.53 on fr-modern.o4.ns and z=+10.32 on fr-modern.o5.sp, 0/2000 beats; Ctrl 2 z=+23.44, 0/25 beats on fr-modern.o5.sp).",
+   "what": "Deterministic replay (check.py, replay.py: 44/50 exact cipher tokens including 2 standard abbreviations, 201/205 mapped letters exact = 98.0%, 0 silent diffs, 0 unread holes) and statistical controls (control.py: Ctrl 1 z=+7.53 on fr-modern.o4.ns and z=+10.32 on fr-modern.o5.sp, 0/2000 beats; Ctrl 2 z=+23.44, 0/25 beats on fr-modern.o5.sp). These are the contributor's counts; the strict count of the review (2 January 2027) is 42 of 50 words.",
    "result": "worked"
   }
  ],
@@ -147,7 +147,7 @@
     }
    },
    "verdict": "pass",
-   "notes": "19-letter 1-to-1 bijection over 208 printed ciphertext letters (205 mapped, 3 typo-only letters r/y; 44/50 cipher words exact, 6 marked compositor slips, 0 silent diffs); real score o4.ns=-2.5006, o5.sp=-2.2997. Ctrl 1 (2000 random keys): o4.ns z=+7.53 (0/2000), o5.sp z=+10.32 (0/2000). Ctrl 2 (25 matched synthetic gibberish ciphertexts via SA on o5.sp): z=+23.44 (0/25)."
+   "notes": "19-letter 1-to-1 bijection over 208 printed ciphertext letters (205 mapped, 3 typo-only letters r/y; 42/50 cipher words, 6 marked compositor slips, 0 silent diffs); real score o4.ns=-2.5006, o5.sp=-2.2997. Ctrl 1 (2000 random keys): o4.ns z=+7.53 (0/2000), o5.sp z=+10.32 (0/2000). Ctrl 2 (25 matched synthetic gibberish ciphertexts via SA on o5.sp): z=+23.44 (0/25)."
   },
   "provenance": "contributed",
   "credits": [
@@ -155,14 +155,27 @@
     "who": "joaocpst-code",
     "role": "new cipher with solution",
     "date": "2027-01-01",
-    "source": "https://github.com/joaocpst-code",
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/6050",
     "note": "4x BnF scan verification, ciphertext-only key recovery, reading, translation, and statistical controls, with Antigravity; CC BY 4.0 (data/docs) / MIT (scripts)."
    }
   ],
-  "gaps": [],
+  "gaps": [
+   {
+    "item": "*red*, *r'mgf*, *nyfmjden*, *mthn*, *nvfmvfnzg*, *bzvsnevbm*, *jmadf*, *Tngfv*",
+    "blocker": "illegible",
+    "detail": "eight words with a wrong or missing letter on the sheet; printed once"
+   }
+  ],
   "texts": [
    {
-    "doc": "1902-01-25", "reading_review": {"grade": "A", "by": "PR review of #6050 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2027-01-02", "note": "Read whole: connected French, she did not come, write to my name at 67 rue Laugier; 42 of 50 words, holes are single wrong or missing letters."},
+    "doc": "1902-01-25",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #6050 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2027-01-02",
+     "note": "Read whole: connected French, she did not come, write to my name at 67 rue Laugier; 42 of 50 words, holes are single wrong or missing letters."
+    },
     "label": "25 January 1902",
     "transcription": "transcription.txt",
     "decryption": "decryption.txt",

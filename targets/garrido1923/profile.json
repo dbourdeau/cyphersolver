@@ -157,7 +157,16 @@
       "what": "Verified mechanical replay via docs/_replay.py --check (0 unmarked, 0 dropped), statistical validation via docs/_validate.py, and readability via docs/_check_reading.py.",
       "result": "worked"
     },
-    {"date": "2027-01-01", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 770 tokens, 83 types, es-modern order 4: reading -2.64 per letter; random keys -7.114 (z 9.9); key annealed onto shuffled ciphertext best -3.611 (mean -3.665, z 19.9); annealer on the real text -3.024. Verdict: pass.", "result": "worked"},
+    {
+      "date": "2027-01-01",
+      "kind": "verification",
+      "technique": [
+        "statistical test",
+        "language-model scoring"
+      ],
+      "what": "Statistical validation (docs/_validate.py): 770 tokens, 83 types, es-modern order 4: reading -2.64 per letter; random keys -7.114 (z 9.9); key annealed onto shuffled ciphertext best -3.611 (mean -3.665, z 19.9); annealer on the real text -3.024. Verdict: pass.",
+      "result": "worked"
+    },
     {
       "date": "2027-01-01",
       "kind": "transcription",
@@ -166,7 +175,36 @@
     }
   ],
   "outcome": {
-    "validation": {"date": "2027-01-01", "model": "es-modern", "file": "validation.tsv", "tokens": 770, "types": 83, "tokens_per_type": 9.28, "score": -2.64, "nulls": {"random keys": {"n": 200, "mean": -7.114, "sd": 0.453, "max": -5.997, "z": 9.9, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -3.665, "sd": 0.051, "max": -3.611, "z": 19.9, "p": 0.1429}}, "power": -3.024, "verdict": "pass", "notes": "claimed per-occurrence score -2.64; polyphony 0.014; 0 unread tokens left out; annealer on the real text from random keys reached -3.024"},
+    "validation": {
+      "date": "2027-01-01",
+      "model": "es-modern",
+      "file": "validation.tsv",
+      "tokens": 770,
+      "types": 83,
+      "tokens_per_type": 9.28,
+      "score": -2.64,
+      "nulls": {
+        "random keys": {
+          "n": 200,
+          "mean": -7.114,
+          "sd": 0.453,
+          "max": -5.997,
+          "z": 9.9,
+          "p": 0.005
+        },
+        "shuffled refit": {
+          "n": 6,
+          "mean": -3.665,
+          "sd": 0.051,
+          "max": -3.611,
+          "z": 19.9,
+          "p": 0.1429
+        }
+      },
+      "power": -3.024,
+      "verdict": "pass",
+      "notes": "claimed per-occurrence score -2.64; polyphony 0.014; 0 unread tokens left out; annealer on the real text from random keys reached -3.024"
+    },
     "class": "read in part",
     "key": "recovered",
     "method": "key recovered based on adjacent plaintext",
@@ -177,10 +215,14 @@
       "key recovered",
       "sender or date identified"
     ],
-    "fraction_read": 0.6,
+    "fraction_read": 0.816,
     "fraction_read_method": "measured",
-    "fraction_read_source": "replay.py: 9 of 15 cipher words exact (0.600); 94 of 101 units aligned by replay (93 of 101 positional)",
-    "verification": ["contemporary decipherment", "key confirms", "statistical test"],
+    "fraction_read_source": "replay.py: 111 of 136 cipher words exact over both telegrams: 102 of 121 in pp21_24 (0.843) and 9 of 15 in p5 (0.600)",
+    "verification": [
+      "contemporary decipherment",
+      "key confirms",
+      "statistical test"
+    ],
     "provenance": "contributed",
     "credits": [
       {
@@ -199,6 +241,11 @@
         "item": "6 emended words in p. 5 (pue[d]o, asegur[ar]le, den[t]ro, [di]ez, qued[a]ra, guad[a]lupe)",
         "blocker": "needs-physical-access",
         "detail": "Row 4 steps through three shifts on p. 5: S1[3..12] Y (+24; 84=d, 81=a, 98=r), S1[18..22] Z (+25; 99=t, 83=d, 88=i), and S1[37]..S2[39] A (+0; 10/10 exact), plus two 1-code slips outside Row 4 (28=z for 29=a in qued[a]ra; 58=d for 55=a in guad[a]lupe). The original draft or key sheet in FAPECFT or Tabasco archives is needed to confirm the mid-message shift progression."
+      },
+      {
+        "item": "19 emended words in pp. 21-24",
+        "blocker": "needs-physical-access",
+        "detail": "One or two wrong or missing letters each; the second copy (pp. 25-28) has the same slips, as the contributor reports. Only the sender's draft would settle them."
       }
     ],
     "texts": [
@@ -221,7 +268,14 @@
         "clear_markup": "{}"
       },
       {
-        "doc": "pp21_24", "reading_review": {"grade": "B", "by": "PR review of #6036 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2027-01-02", "note": "Read the whole decryption: connected Spanish, 102 of 121 cipher words exact; 19 need one or two letters changed. It agrees in substance with the typed decipherment of 1923 (contemporary_p29.txt). Scans not seen."},
+        "doc": "pp21_24",
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #6036 (AI agent, for the maintainers); not a person",
+          "reader_kind": "model",
+          "date": "2027-01-02",
+          "note": "Read the whole decryption: connected Spanish, 102 of 121 cipher words exact; 19 need one or two letters changed. It agrees in substance with the typed decipherment of 1923 (contemporary_p29.txt). Scans not seen."
+        },
         "label": "22 December 1923: Garrido Canabal to Calles (pp. 21-24)",
         "transcription": "transcription_pp21_24.txt",
         "decryption": "decryption_pp21_24.txt",

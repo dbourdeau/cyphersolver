@@ -2,7 +2,7 @@
 (forty-four), mendoza1582 (twenty-six), idiaquez1577 (Sfondrato and Padilla 1581, Doria 1577), farnese1580 and
 doria1578_1581 (Philip II to Doria 1578, Doria 1581). Every label begins with the name of its folder.
 Not replayed here: Mendoza's letter of 27 November 1580, no. 183 (scripts/build.py, COUNTS.txt), the ambassadors' letter 1410,115 (idiaquez1577/scripts/check_marks.py and
-idiaquez1577/dudout/images_3_6/scripts/count.py), Pérez (perez1578) and Alcañices (alcanices1580/decode.py --check)."""
+idiaquez1577/dudout/images_3_6/scripts/count.py), Pérez (perez1578), Alcañices (alcanices1580/decode.py --check) and the letter to Vargas Mexía (vargasmexia1578/decode.py --check)."""
 import importlib.util
 from pathlib import Path
 

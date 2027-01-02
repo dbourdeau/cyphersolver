@@ -26,7 +26,7 @@ Cipher: h i j k l m n o p q r s t u v x y z a b c d e f g
 
 ## Why the key is right
 
-- **Continuous coherent French across 747 letters:** A single 25-letter Caesar shift (+7, omitting `w`) decodes 173 of 187 reading words verbatim (92.5%) and 732 of 747 enciphered letters verbatim (98.0%) into an impassioned French love letter.
+- **Continuous coherent French across 747 letters:** A single 25-letter Caesar shift (+7, omitting `w`) decodes 171 of 187 words (91.4%) and 732 of 747 enciphered letters verbatim (98.0%) into an impassioned French love letter.
 - **Control 1 (2,000 random 25-letter bijections on frozen repo French LMs):**
   - `fr-modern.o4.ns`: real = `-2.0507`, `z = +8.74`, `0/2,000` beats.
   - `fr-modern.o5.sp`: real = `-1.9755`, `z = +10.79`, `0/2,000` beats.
@@ -35,7 +35,7 @@ Cipher: h i j k l m n o p q r s t u v x y z a b c d e f g
 
 ## Scan verification and printed slips
 
-The entire 19-line notice was visually verified at 2x zoom against the native BnF Gallica IIIF scan (`bpt6k76176434/f6`). All 14 marked words in `reading.md` reflect genuine printed compositor or writer slips visible in the newspaper type:
+The entire 19-line notice was visually verified at 2x zoom against the native BnF Gallica IIIF scan (`bpt6k76176434/f6`). Fourteen of the 16 marked words in `reading.md` are printed slips of the compositor or the writer, visible in the newspaper type:
 
 - `alczlce` -> `seureux` (`[h]eureux`, `a` for `o`)
 - `xhz` -> `par` (`pa[s]`, `z` for `a`)
@@ -53,6 +53,11 @@ The entire 19-line notice was visually verified at 2x zoom against the native Bn
 
 In addition, two boundary letter-doublings (`xlzavuulb` -> `personnet` before `tvu` = `mon`, and `mvcklbbvp` -> `foudettoi` for `fou de toi`) are bracketed in `reading.md`. `mhpisla` (`faibles`, writer's `-s` on singular) and `thpa` (`mais`, "your 'but'", or possibly a slip for `mari`) are decoded verbatim by the key and kept unemended in `reading.md`. A stray period is printed after `h` (`lb h. sh` -> `et à. la`).
 
+## Remaining gaps
+
+- 16 words with a wrong, missing or extra letter, all in square brackets in `reading.md` - blocker: illegible; the slips are on the sheet, and the notice is printed once.
+- *ton mais m'est bien indifférent* (`thpa`): *mari* (husband) is likely meant, but the key gives *mais* - blocker: too-short; one word.
+
 ## Escalation
 
 - [x] siblings: a second notice with the same key is in the machine text of the project's review, 27 February 1897 (bpt6k76176575, row 10244: *si tu savais ma Fanny comme j'ai hâte*). It is not copied from the page yet.
@@ -64,4 +69,5 @@ In addition, two boundary letter-doublings (`xlzavuulb` -> `personnet` before `t
 
 ## Credit
 
-- João Costa (`joaocpst-code`, https://github.com/joaocpst-code), Independent Researcher, with Antigravity: discovery, 2x BnF scan verification, ciphertext-only key recovery, reading, translation, and replay/control scripts (CC BY 4.0 for data/docs; MIT for scripts).
+- João Costa (`joaocpst-code`, https://github.com/joaocpst-code), Independent Researcher, with Antigravity: discovery, 2x BnF scan verification, ciphertext-only key recovery, reading, translation, and replay/control scripts (CC BY 4.0 for data/docs; MIT for scripts); pull request #6057.
+- The project's review of 13 December 2026 (PR #2206): the shift and the machine text.

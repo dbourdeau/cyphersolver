@@ -74,6 +74,7 @@ No person has checked the signs or the reading. A reader of old Spanish should l
 | ff. 7–10, Cifra general | R9821 (Galende app. 1, `../esp318/keys/`) | different alphabet |
 | ff. 1–6 Cifra del visorrey, f. 15 (Muros, Latin cover names), f. 17 (Latin-letter substitution with syllable names), f. 18 (Don Juan Manuel), ff. 19–25 | R9815–R9820, R9823 p1, R9825–R9832, R9486 | different sign sets |
 | Escrivà ciphers no. 1 and no. 2 | Parisi 2004 pp. 70–73 | shares π, Λ, ∝, ∞, ⧺ as shapes, but read with alphabet 2 the postscript gives nonsense (z would be the commonest letter); Parisi tried both |
+| ACA Sástago 193, no. 113 (DECODE R10184, a key) | R10184 | not tried, and not expected to fit: Parisi 2004, p. 59 n. 7, after R. Conde y Delgado de Molina (Saitabi 28, 1978, pp. 25–31), says that it is the key of the archbishop of Zaragoza's letters with the court of Charles I, not that of the Escrivà letters (pointed out by Mikael Hammarlind, issue #6026). DECODE dates it 1520 and names Ferdinand II as sender; he died in January 1516, so the sender is wrong |
 | RAH 9/7–9/8 letters (Ferriz 1475, Leonor 1476, Carrillo, Claver 1500) | R9483–R9485, R9591 | different systems |
 
 ## Transcription

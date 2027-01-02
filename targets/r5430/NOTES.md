@@ -1,6 +1,6 @@
 # Prospero da Camogli leaves for Constance and Berne, 22 April, probably 1479 (ASMi, cart. 1597 no. 130; DECODE R5430)
 
-Status: read (1 Jan 2027). 270 of 298 cipher words (90.6%) are exactly what the key gives; 1,277 cipher signs. Key state: recovered from this letter alone for 50 letter signs; ten signs for names and titles are open, and so is one rare sign.
+Status: read (1 Jan 2027; page `docs/r5430.html`). 270 of 298 cipher words (90.6%) are exactly what the key gives; 1,277 cipher signs. Key state: recovered from this letter alone for 50 letter signs; ten signs for names and titles are open, and so is one rare sign.
 
 Contributed by [Andrew Aymeloglu](https://github.com/aaymeloglu) with Claude Opus 5.6.
 

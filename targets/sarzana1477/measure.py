@@ -23,6 +23,7 @@ sys.path.insert(0, str(HERE.parents[1] / "docs"))
 import _replay as R  # noqa: E402
 
 NULLS = {"6", "10"}
+LOST = {"R5456": 1}   # a word that is one sign without a value: compare() leaves it out, it is a hole here
 
 
 def body(letter):
@@ -46,7 +47,7 @@ def main():
         words = [[(x, "" if x in NULLS else key.get(x))] for x in toks]
         text = body(letter)
         rows, W, _, _ = R.compare(letter, words, text, {}, False)
-        n = sum(v for k, v in W.items() if k not in ("no-value", "added"))
+        n = sum(v for k, v in W.items() if k not in ("no-value", "added")) + LOST.get(letter, 0)
         flagged = sum(1 for r in rows if r[4] not in ("i/y", "added", "no-value") and ("{" in r[3] or "}" in r[3]))
         b = braced(text)
         read = W["exact"] + W["i/y"] - (len(b) - flagged)

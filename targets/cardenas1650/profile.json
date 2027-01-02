@@ -1294,6 +1294,74 @@
         "image_quality": "good",
         "notes": "Copied before the clear copy was opened, with the table in view. One AI reader (Claude, for the contributor), in the PARES viewer. No person has compared it with the image."
       }
+    },
+    {
+      "id": "ags_est_3605_103",
+      "read": "read",
+      "shelfmark": "Simancas, Archivo General, EST,LEG,3605,103 (PARES 3679283)",
+      "date": "18 March 1650",
+      "year": 1650,
+      "country": "Italy",
+      "route": "Genoa -> Madrid",
+      "places": {
+        "from": "Genoa",
+        "to": "Madrid"
+      },
+      "language": "Spanish",
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "separate folio"
+        ],
+        "source": "EST,LEG,3605,102: clear copy of the time in the same bundle."
+      },
+      "length": {
+        "tokens": 348,
+        "distinct": 108,
+        "unit": "symbols",
+        "measured": true,
+        "file": "laura1650/transcription_103.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3679283",
+        "image_quality": "good",
+        "notes": "Copied by shape before any value was given (contributor); corrected after a second look. One AI reader in the PARES viewer."
+      }
+    },
+    {
+      "id": "ags_est_3605_107",
+      "read": "not read",
+      "shelfmark": "Simancas, Archivo General, EST,LEG,3605,107 (PARES 3679325)",
+      "date": "18 March 1650",
+      "year": 1650,
+      "country": "Italy",
+      "route": "Genoa -> Madrid",
+      "places": {
+        "from": "Genoa",
+        "to": "Madrid"
+      },
+      "language": "Spanish",
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "separate folio"
+        ],
+        "source": "EST,LEG,3605,106: clear copy of the time, not opened."
+      },
+      "length": {
+        "tokens": 270,
+        "distinct": 101,
+        "unit": "symbols",
+        "measured": true,
+        "file": "laura1650/transcription_107.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3679325",
+        "image_quality": "good",
+        "notes": "As no. 103."
+      }
     }
   ],
   "system": {
@@ -1433,6 +1501,15 @@
       ],
       "what": "EST,LEG,3637,33 and 39 (issue #5963) are in table B: 113 of 176 and 321 of 451 words with the table as it stood, 167 and 438 with 39 added sign forms. On letters 11-37 the same values take the places without a value from 423 to 238 of 15,400.",
       "result": "worked"
+    },
+    {
+      "date": "2027-01-01",
+      "kind": "sibling key",
+      "technique": [
+        "key matching"
+      ],
+      "what": "AGS EST,LEG,3605,103 and 107 (issue #6037, Carlos Ortega) are in table A. Review: table A alone gives 78 of the 169 words of no. 103 in its clear copy 102, the table made from that text 163. No. 107 decodes as Spanish, but its clear copy 106 was not compared.",
+      "result": "worked"
     }
   ],
   "outcome": {
@@ -1457,7 +1534,7 @@
     "fraction_read": 0.979,
     "fraction_read_method": "measured",
     "fraction_read_unit": "words",
-    "fraction_read_source": "10,472 of 10,692 words: decode.py --check, 9867 of the 10,065 words of the decipherments of the time without a doubt in the copy; caracena1650/words.tsv, 605 of 627 words of two letters of 1650-1651 given by the key and the clear copies.",
+    "fraction_read_source": "10,472 of 10,692 words: decode.py --check, 9867 of the 10,065 words of the decipherments of the time without a doubt in the copy; caracena1650/words.tsv, 605 of 627 words of two letters of 1650-1651 given by the key and the clear copies. The two letters of laura1650 are not in this sum.",
     "validation": {
       "date": "2026-12-28",
       "verdict": "not applicable",
@@ -1499,6 +1576,14 @@
         "source": "https://github.com/dbourdeau/cyphersolver/blob/main/targets/genes1643/NOTES.md",
         "note": "Brice Dudout had listed the two cipher letters with their clear copies.",
         "covers": "EST,LEG,3637,33 and 39"
+      },
+      {
+        "who": "coforfe",
+        "role": "transcription",
+        "date": "2027-01-01",
+        "source": "https://github.com/dbourdeau/cyphersolver/issues/6037",
+        "note": "Carlos Ortega, with Claude: two letters of Diego de Laura in table A, transcribed; values for signs that table A leaves open (CC BY 4.0).",
+        "covers": "EST,LEG,3605,103 and 107"
       }
     ],
     "gaps": [
@@ -1516,6 +1601,11 @@
         "item": "no translation of letters 6, 7, 19, 23-31, 34 and 35",
         "blocker": "workable",
         "detail": "all but letter 23 are now above 95% of words sure"
+      },
+      {
+        "item": "EST,LEG,3605,107 against its clear copy 106",
+        "blocker": "workable",
+        "detail": "laura1650/: a real test of the table made from no. 103."
       }
     ],
     "texts": [
@@ -2256,6 +2346,37 @@
           "date": "2027-01-01",
           "note": "Agrees with the clear copy of the time."
         }
+      },
+      {
+        "doc": "ags_est_3605_103",
+        "label": "Diego de Laura to Pedro Coloma, Genoa, 18 March 1650 (EST,LEG,3605,103)",
+        "language": "es",
+        "transcription": "laura1650/transcription_103.txt",
+        "decryption": "laura1650/decryption_103.txt",
+        "contemporary": "laura1650/clear_102.txt",
+        "state": "read",
+        "translation": "laura1650/translation.md",
+        "cipher_words": 169,
+        "holes": 6,
+        "read_share": 0.9645,
+        "summary": "The governor of Milan asks Genoa to arrest the killers of a soldier of Tortona; he does not write himself, because of the form of address that the Republic claims.",
+        "note": "Read from the clear copy of the time (3605,102), from which the table was made. The six words differ only in spelling. Not counted in the share of this target.",
+        "reading_review": {
+          "grade": "A",
+          "by": "builder of the write-up (AI agent, for the maintainers), not a separate reviewer; not a person",
+          "reader_kind": "model",
+          "date": "2027-01-02",
+          "note": "I read the output of the key beside the clear copy of the time: the same text, connected Spanish."
+        }
+      },
+      {
+        "doc": "ags_est_3605_107",
+        "label": "Diego de Laura to Pedro Coloma, Genoa, 18 March 1650 (EST,LEG,3605,107)",
+        "language": "es",
+        "transcription": "laura1650/transcription_107.txt",
+        "decryption": "laura1650/decryption_107.txt",
+        "state": "decoded, not read",
+        "note": "The clear copy of the time, EST,LEG,3605,106, was not opened."
       }
     ]
   }

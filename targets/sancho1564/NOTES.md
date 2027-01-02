@@ -1,10 +1,9 @@
 # Gascon / Spanish Intelligence Dispatch Signed "Sancho", Probable June 1564 (BNE MSS/20212/61/7, Catalogue #1270, Letter 7)
 
-Status: **read in part** overall (`f. 23r` and `f. 25r` are **read**; `f. 22r` and `f. 22v` are **read in part** under the **1 January 2027** rule: `read` from 75% sure words, `read in part` from 40%). Key recovered from the ciphertext alone (`key.tsv`, 24 single-letter tokens -> 22 Castilian letters), verified independently on all four cipher folios via reproducible `shuffle_control.py` (`0 / 2,000` exceedances each, combined `z = +23.51`).
+Status: **read in part, open avenues** (1,025 of 1,401 words, 73.2%; page `docs/sancho1564.html`) (`f. 23r` and `f. 25r` are **read**; `f. 22r` and `f. 22v` are **read in part** under the **1 January 2027** rule: `read` from 75% sure words, `read in part` from 40%). Key recovered from the ciphertext alone (`key.tsv`, 24 single-letter tokens -> 22 Castilian letters), verified independently on all four cipher folios via reproducible `shuffle_control.py` (`0 / 2,000` exceedances each, combined `z = +23.51`).
 
 Contributor: **Sergio Madrigal Bermúdez** ([`smadrigalb`](https://github.com/smadrigalb)), with **Antigravity / Gemini** (Google DeepMind).
 
----
 
 ## Archival Source & Probable Date June 1564 (filed with the Juan Manuel letters, BNE `MSS/20212/61`)
 
@@ -19,7 +18,6 @@ Contributor: **Sergio Madrigal Bermúdez** ([`smadrigalb`](https://github.com/sm
 - **Open point on the date of `f. 23r`:** the endorsement on `f. 23v` seems to have a month ending in *-enbre* (September to December). `f. 23r` is a copy of another letter, so June is the date of `f. 25r` only; the date of the copied letter is not fixed.
 - **Relation to other `MSS/20212/61` letters:** Letter 7 uses a **third distinct cipher system**, unrelated to Lasry's 1496–1497 `esp318no95` key (Letters 1–2) or Kolosova's 1521 Cifra 2 key (Letter 5).
 
----
 
 ## Content Summary Across All Four Folios
 
@@ -28,7 +26,6 @@ Contributor: **Sergio Madrigal Bermúdez** ([`smadrigalb`](https://github.com/sm
 - **`f. 23r` (37 lines):** Enclosed/copied dispatch opening *«Illustríssimo señor, yo recebi las carta[s]…»*, concerning whether to send **Diego de Salamanca** as trusted oral courier (*el lebador del dicho despacho y que de s[u] boca diga…*) to **Aguerre**, **San Jorge**, and **Alonsso**, rather than committing sensitive instructions to writing (*por temor que las cosas viniessen a desc[u]brir[se]*).
 - **`f. 25r` (27 lines, 150 dpi):** Reports prisoners kept apart without seeing or speaking to each other, an expected meeting in **Bordeaux** (*Bordeos*) of **Candala**, **Pontz**, **Monluc**, and **[?Barri]** (*Burie*), a marriage to a daughter of **Lanssac** (*Claude de Saint-Gelais*) with **40,000 *libras tornesas*** dowry (wedding in August in *Burdeos*), *el de `[?Losora]` / `[?lo]` `[?Sosa]`* (*Luxe*), **Julián** spreading *opin[i]ones* against the sender, closing in **June** (the year is not readable in the text), signed **Sancho**.
 
----
 
 ## Cipher System & Key (`key.tsv`)
 
@@ -41,7 +38,6 @@ A **24-token, 22-letter Castilian monoalphabetic substitution** with positional 
 - **Independent contemporary corroboration (`f. 23v` endorsement):** Faint gray contemporary clerk glosses mark `d e` above `dj Z` (twice), `e` above `Z` (twice), and `r` above the `g`-shaped variant of `rc` in `Z H3 pl rc Z` (`-enbre`).
 - **Strict right-edge crop on `f. 22r` & 150-dpi JPG upgrade:** Initial work used the 120-dpi BNE PDF (`1018×1462` px); final polish upgraded to native 150-dpi JPG scans (`1272×1827`, `2439×1819`, `2392×1840`, **+56% pixels / ~1.9× JPEG data**). `f. 22r` is strictly cropped to `x <= 1148` (`-2.3°` deskewed) to exclude the protruding `f. 23r` folio `23` margin; `f. 22v` is linearly deskewed per line.
 
----
 
 ## Verification, Sure-Word Counts (1 Jan 2027 Rule) & Reproducibility
 
@@ -62,7 +58,6 @@ A **24-token, 22-letter Castilian monoalphabetic substitution** with positional 
 
 *Note: On raw whitespace-delimited counts before `v2_score.py` tokenisation, `f. 23r` has `329/390` sure words (84.4%) and `f. 25r` has `223/263` (84.8%), both comfortably above the 75% `read` bar.*
 
----
 
 ## Transcription doubts
 
@@ -72,40 +67,37 @@ A **24-token, 22-letter Castilian monoalphabetic substitution** with positional 
 - `P` cursive double-bowl vs `B` (`□`) (`f. 23r L01, L17, L23, L35`) - read: `P = u`, `B = o`; checked: image, decode; `f. 23r` alternates flat-top `π` and tight cursive `5u`/`5□` for `u`, resolving `yo` (`L01`), `ellebador` / `boca` (`L17`), `laboqua` (`L23`), and `lo` (`L35`).
 - `pentra` (`f. 22v L05`, before `ffirma`) - read: `nn Z H3 ts rc W` = `pentra` verbatim; checked: image (150 dpi, 10× zoom), decode; marked `[?pentra]` as a hole in `reading_f22v.md`.
 - `cro`/`cra` (9×), `bre`/`bro` (4×), `mot` (3×) - read: verbatim 3-letter tokens; checked: image (150 dpi), decode; embedded cipher codewords marked `[?cro]`, `[?cra]`, `[?bre]`, `[?bro]`, `[?mot]` in readings.
-- `f. 22v L16` (`ela[?]`) - read: left open as `?`; checked: image (150 dpi); solid dark rectangular ink blot obscures final glyph.
-- `f. 22r L23` (`ten[?]o`) & `L38` (`gram[?]`) - read: left open as `?`; checked: image (150 dpi raw 8× crop); physical burn/stain hole before clear final `B` (`□`) on `L23`, right-edge margin clip at `x = 1148` on `L38`.
-- `f. 23r L36–L37` ink blot (`intencian[?]`, `p[?]d`) - read: left open as `?`; checked: image; heavy dark ink blot and vertical drip obscure single glyphs.
-- `f. 25r` wax-seal tears (12 glyphs) - read: left open as `[?]`; checked: image; physical paper/seal loss.
-- `f. 23v` endorsement year (`1564`) - read: compatible with `1564` (clear `1`, tight ambiguous digits 2–3, open-top 16th-c. cursive `4`); checked: image (150 dpi), secondary historiography (probable June 1564 date).
-- Proper names `badere`, `bubllarir`, `barri`, `losora`/`lo sosa` (`f. 25r L07, L10, L13, L18`) - read: marked `[?...]` in `reading_f25r.md`; checked: image, historical context (`[?Barri]` likely *Burie*, d. 1565; `[?Losora]`/`[?lo] [?Sosa]` likely *Charles de Luxe*, m. Claude de Lansac 1564).
+- `f. 22v L16` (`ela[?]`) - read: left open as `?`; checked: image (150 dpi), decode (`ela?`, the next word gives no help); solid dark rectangular ink blot obscures final glyph.
+- `f. 22r L23` (`ten[?]o`) & `L38` (`gram[?]`) - read: left open as `?`; checked: image (150 dpi raw 8× crop), decode; physical burn/stain hole before clear final `B` (`□`) on `L23`, right-edge margin clip at `x = 1148` on `L38`.
+- `f. 23r L36–L37` ink blot (`intencian[?]`, `p[?]d`) - read: left open as `?`; checked: image, decode; heavy dark ink blot and vertical drip obscure single glyphs.
+- `f. 25r` wax-seal tears (12 glyphs) - read: left open as `[?]`; checked: image, decode; physical paper/seal loss.
+- `f. 23v` endorsement year (`1564`) - read: compatible with `1564` (clear `1`, tight ambiguous digits 2–3, open-top 16th-c. cursive `4`); checked: image (150 dpi), decode (does not apply: the digits are in clear), secondary historiography (probable June 1564 date).
+- Proper names `badere`, `bubllarir`, `barri`, `losora`/`lo sosa` (`f. 25r L07, L10, L13, L18`) - read: marked `[?...]` in `reading_f25r.md`; checked: image, decode, historical context (`[?Barri]` likely *Burie*, d. 1565; `[?Losora]`/`[?lo] [?Sosa]` likely *Charles de Luxe*, m. Claude de Lansac 1564).
 
----
 
 ## Prior readings
 
-None found in the places checked by the maintainers on 1 January 2027: this repository (targets, catalogue, research), the record of catalogue entry 1270, and a short web search for the names in the letter. No edition and no study of the Spanish agents in Gascony was opened.
+None found in the places checked by the maintainers on 1 January 2027: this repository (targets, catalogue, research), the record of catalogue entry 1270, and a short web search for the names in the letter. On 2 January 2027 four more web searches for the names and the shelfmark gave nothing. One study was searched for the names: S. Brunet, "¡Algo de español en las entrañas!", *Obradoiro de Historia Moderna* 16 (2007), 143-160; it does not mention this letter, Sancho, Diego de Salamanca or Aguerre. Of printed documents only the letters of Monluc (ed. Ruble, vols. 4 and 5) were searched, by full text: nothing. Still to look at: *Negociaciones con Francia* (Archivo Documental Español), the letters of Francés de Álava (ed. P. and J. Rodríguez, 1991), and J.-M. Ribera on the French ambassadors to Philip II.
 
 ## Remaining gaps
 
-- **Endorsement on `f. 23v` (about three short cipher lines)** — blocker: `workable`; only *-enbre* is read, provisionally. It is not in the word count.
+- **Endorsement on `f. 23v` (about three short cipher lines)** — blocker: workable; only *-enbre* is read, provisionally. It is not in the word count.
 
-- **Wax-seal losses and damaged edges on `f. 25r`** (12 `[?]` glyphs across `L02–L06`, `L20`, `L23–L24`, `L26`) — blocker: `illegible`; physical damage on the original sheet.
-- **Ink blots, burn hole, and edge clip on `f. 23r L36–L37` (2 glyphs), `f. 22v L16` (1 glyph), `f. 22r L23` (1 glyph), and `f. 22r L38` (`gram[?]`, 1 glyph)** — blocker: `illegible`; physical stains/burn hole and margin clip.
-- **Dense cursive ligatures and show-through bleed on `f. 22r` (67.8% sure words) and `f. 22v` (58.4% sure words)** — blocker: `workable`; the BNE Digital scans are online (`bdh0000186690`), so further paleographic passes may recover additional words currently marked `[...]` / `[... N]` or `[?...]`.
-- **Embedded 3-letter cipher codewords (`cro`/`cra` 9×, `bre`/`bro` 4×, `mot` 3×) and unidentified proper names (`badere`, `bubllarir`, `f. 25r L07`)** — blocker: `open-codes`; contextual senses are noted provisionally in translations until confirmed by a surviving key sheet or clear-text parallel.
+- **Wax-seal losses and damaged edges on `f. 25r`** (12 `[?]` glyphs across `L02–L06`, `L20`, `L23–L24`, `L26`) — blocker: illegible; physical damage on the original sheet.
+- **Ink blots, burn hole, and edge clip on `f. 23r L36–L37` (2 glyphs), `f. 22v L16` (1 glyph), `f. 22r L23` (1 glyph), and `f. 22r L38` (`gram[?]`, 1 glyph)** — blocker: illegible; physical stains/burn hole and margin clip.
+- **Dense cursive ligatures and show-through bleed on `f. 22r` (67.8% sure words) and `f. 22v` (58.4% sure words)** — blocker: workable; the BNE Digital scans are online (`bdh0000186690`), so further paleographic passes may recover additional words currently marked `[...]` / `[... N]` or `[?...]`.
+- **Embedded 3-letter cipher codewords (`cro`/`cra` 9×, `bre`/`bro` 4×, `mot` 3×) and unidentified proper names (`badere`, `bubllarir`, `f. 25r L07`)** — blocker: open-codes; contextual senses are noted provisionally in translations until confirmed by a surviving key sheet or clear-text parallel.
 
----
 
 ## Escalation
 
 - [x] siblings — letters 1, 2 and 5 of `MSS/20212/61` use other ciphers; no cipher was seen on the inspected pages of letters 3, 4 and 6.
-- [ ] clear-pages — `f. 23v` carries some small letters above the signs (*d e*, *e*, *r*) that agree with the key; the rest of the endorsement is not read.
+- [x] clear-pages — ff. 22r to 23v and f. 25r, as the contributor saw them, have no clear text and no decipherment; nothing is noted here on ff. 24r, 24v and 25v, and the images were not opened in our review. `f. 23v` carries some small letters above the signs (*d e*, *e*, *r*) that agree with the key; the rest of the endorsement is not read.
 - [x] known-keys — the keys held here for Spanish letters of 1545-1580 are of other types (syllabaries, or other sign sets).
-- [ ] print — no edition opened.
+- [x] print — web searches, one study (Brunet 2007) and one edition of the time and place, the letters of Monluc (Ruble, *Commentaires et lettres de Blaise de Monluc*, vols. 4 and 5, full text at archive.org, searched for Sancho, Luxe, Julián, Diego de Salamanca and Burdeos): nothing found. Not exhaustive; the editions still to be checked are under "Prior readings".
 - [x] key-rebuild — all 24 signs have a value.
 - [ ] retry — the unread groups of `f. 22r` and `f. 22v` need another look at the scans.
 
----
 
 ## Image Conditions of Use, Attribution & Licensing
 

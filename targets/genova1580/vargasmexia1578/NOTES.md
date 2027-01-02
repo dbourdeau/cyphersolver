@@ -1,6 +1,6 @@
 # Philip II to Juan de Vargas Mexía, El Pardo, 4 August 1578 (BnF Espagnol 132 no. 37, f. 79r-80r)
 
-Status: no write-up. Read with the published key of Philip II's general cipher (Cp.30), 1 January 2027.
+Read with the published key of Philip II's general cipher (Cp.30), 1 January 2027. Part of the entry `targets/genova1580`: the profile in force is `../profile.json`, the first one is kept as `profile_PR6038.json`; page https://cyphersolver.com/genova1580.html.
 
 **State:** read. 1,108 cipher signs, 1,106 with a value; 616 cipher words, 585 of them sure (0.950). **The key is not ours.** It was printed by Mariano Alcocer in 1921 and tied to this volume by Satoshi Tomokiyo in 2020. New here: the text of this letter, for which we found no earlier reading.
 

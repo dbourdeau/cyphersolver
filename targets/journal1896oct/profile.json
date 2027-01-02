@@ -119,7 +119,7 @@
   {
    "date": "2027-01-01",
    "kind": "verification",
-   "what": "Deterministic replay (check.py, replay.py: 40/43 exact cipher words, 3 marked misprints, 0 unmarked diffs) and statistical controls (control.py: Ctrl 1 z=+7.00 on fr-modern.o4.ns and z=+9.20 on fr-modern.o5.sp, 0/2000 beats; Ctrl 2 z=+15.43, 0/25 beats on fr-modern.o5.sp).",
+   "what": "Deterministic replay (check.py, replay.py: 40/43 exact cipher words, 3 marked misprints, 0 unmarked diffs) and statistical controls (control.py: Ctrl 1 z=+7.00 on fr-modern.o4.ns and z=+9.20 on fr-modern.o5.sp, 0/2000 beats; Ctrl 2 z=+15.43, 0/25 beats on fr-modern.o5.sp). These are the contributor's counts; the strict count of the review (2 January 2027) is 38 of 43 words.",
    "result": "worked"
   }
  ],
@@ -177,7 +177,7 @@
     }
    },
    "verdict": "pass",
-   "notes": "Joint 19-letter bijection over 188 ciphertext letters (40/43 exact cipher words, 3 marked 1-letter misprints); real score o4.ns=-2.7158, o5.sp=-2.7089. Ctrl 1 (2000 random keys): o4.ns z=+7.00 (0/2000), o5.sp z=+9.20 (0/2000). Ctrl 2 (25 matched synthetic gibberish ciphertexts via SA on o5.sp): z=+15.43 (0/25)."
+   "notes": "Joint 19-letter bijection over 188 ciphertext letters (38/43 cipher words, 3 marked 1-letter misprints); real score o4.ns=-2.7158, o5.sp=-2.7089. Ctrl 1 (2000 random keys): o4.ns z=+7.00 (0/2000), o5.sp z=+9.20 (0/2000). Ctrl 2 (25 matched synthetic gibberish ciphertexts via SA on o5.sp): z=+15.43 (0/25)."
   },
   "provenance": "contributed",
   "credits": [
@@ -185,7 +185,7 @@
     "who": "joaocpst-code",
     "role": "new cipher with solution",
     "date": "2027-01-01",
-    "source": "https://github.com/joaocpst-code",
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/6056",
     "note": "Native BnF scan verification, ciphertext-only key recovery, readings, translations, and statistical controls, with Antigravity; CC BY 4.0 (data/docs) / MIT (scripts)."
    }
   ],
@@ -204,11 +204,23 @@
     "item": "*tpas* (pluo for plus)",
     "blocker": "illegible",
     "detail": "printed s (o) for y (s) in the 24 October 1896 notice"
+   },
+   {
+    "item": "bone, pairai",
+    "blocker": "illegible",
+    "detail": "the writer left out a letter inside the word (24 October 1896)"
    }
   ],
   "texts": [
    {
-    "doc": "1896-10-03", "reading_review": {"grade": "A", "by": "PR review of #6056 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2027-01-02", "note": "Read whole: short clear French, thanks for a letter, misses the other person; 16 of 17 words."},
+    "doc": "1896-10-03",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #6056 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2027-01-02",
+     "note": "Read whole: short clear French, thanks for a letter, misses the other person; 16 of 17 words."
+    },
     "label": "3 October 1896",
     "transcription": "transcription.txt",
     "decryption": "decryption.txt",
@@ -224,7 +236,14 @@
     "summary": "Acknowledges a letter, asks the recipient to write soon, sends a flower covered with kisses, and says they miss them (addressing or signing Yly)."
    },
    {
-    "doc": "1896-10-24", "reading_review": {"grade": "B", "by": "PR review of #6056 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2027-01-02", "note": "Connected but clipped French spelled by ear: lost a bet, the parents are coming; \"mai mai souvent\" is not fully clear; 22 of 26 words."},
+    "doc": "1896-10-24",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #6056 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2027-01-02",
+     "note": "Connected but clipped French spelled by ear: lost a bet, the parents are coming; \"mai mai souvent\" is not fully clear; 22 of 26 words."
+    },
     "label": "24 October 1896",
     "transcription": "transcription.txt",
     "decryption": "decryption.txt",

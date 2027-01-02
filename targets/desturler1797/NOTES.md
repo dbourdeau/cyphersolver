@@ -2,6 +2,8 @@
 
 **Status:** Already solved in period (faint contemporary pencil interlinear glosses by a 1797 Hague Foreign Affairs clerk, visible on native-3000px scans). This package locates and transcribes the surviving 1796 physical key booklet in Nationaal Archief `2.01.08 inv. 252` (scans `0344`–`0347`, `0352`–`0353`), provides a diplomatic double-transcribed edition and deterministic replay of Dispatch `N° 92` (`inv. 253`, scans `0420R`–`0421L`, 22 April 1797; `35/37 = 94.6%` resolved mechanically, `31/37 = 83.8%` from the `inv. 252` booklet alone; the two holes are `Carlovingien`, a cover word not in the booklet, and `poulardes 340`, a number slip for `440 Louis`), and supplies an English translation.
 
+**Write-up:** one section on the page of his later cipher, `docs/desturler1797b.html`; no page of its own, because the letter was read in 1797. The key is not that of `desturler1797b`: here three values a letter and a booklet of 1796, there two values a letter, other name numbers and a printed dictionary. The review compared both; they stay two entries.
+
 **Human role:** No person has compared the transcriptions or readings with the scans.
 
 ---
@@ -93,4 +95,5 @@ De Sturler's report gives a sharp insider dossier on Berlin's ruling circle:
 
 - **`Carlovingien` (`L05`, *"fournitures de Baudrier Carlovingien"*; 1 word) — blocker: no-key-material.** Not in the surviving booklet and not glossed by the clerk. It may stand for *French*, since `Caroline` is France. A later version of the table or a second use in his letters would settle it.
 - **`poulardes 340` (`L15`), counted as a hole:** read `[Louis]` from the cover word (`440. Louis — Poulardes`) and the clerk gloss; the number on the page is a slip for `440`. Nothing further to settle.
+- **More letters in this key:** on the right of scan `0421` another letter shows through the paper. It has numbers and, it seems, `l'abbé Malachias` (197 in this booklet). Not followed up: the rest of `inv. 253` is not searched for this key.
 - **`367` (`Marmontel 367`, `367`; 3 occurrences) — blocker: outside source.** The slot is blank in the surviving booklet (`inv. 252`, scan `0346`); *Prince Royal* comes from the 1797 clerk's gloss on all three lines. Reading it from a key sheet would need an updated copy of the table, for example in Samuel Egbert Croiset's undigitized 1796 cipher portfolio (`NL-HaNA 2.21.045 inv. 21`, reading room only).

@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "target": "toimoijournal1901",
- "title": "Toi and Moi in Le Journal, 15 February 1901 (consonants moved, vowels kept)",
+ "title": "Toi and Moi in Le Journal, February to August 1901 (consonants moved, vowels kept)",
  "documents": [
   {
    "id": "1901-02-15",
@@ -29,6 +29,93 @@
     "source": "https://gallica.bnf.fr/ark:/12148/bpt6k7628715r/f6.item",
     "image_quality": "fair",
     "notes": "Contributor's agent. The notice was compared with the BnF scan by an AI agent: no difference. No person has checked it."
+   }
+  },
+  {
+   "id": "1901-03-02",
+   "read": "read",
+   "shelfmark": "BnF JOD-220, Le Journal (Paris), 2 March 1901, p. 8, Petite Correspondance (bpt6k7628730f)",
+   "date": "2 March 1901",
+   "year": 1901,
+   "country": "France",
+   "language": "French",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "Unread row 9893 of this project's list of 13 December 2026 (PR #2206). Read by joaocpst-code, PR #6053."
+   },
+   "length": {
+    "tokens": 99,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://gallica.bnf.fr/ark:/12148/bpt6k7628730f/f8.item",
+    "image_quality": "good",
+    "notes": "Contributor's copy, checked by them against the BnF scan. The review compared it with the project's machine text: 98 of 99 letters the same. No person of the project has checked it."
+   }
+  },
+  {
+   "id": "1901-06-20",
+   "read": "read",
+   "shelfmark": "BnF JOD-220, Le Journal (Paris), 20 June 1901, p. 6, Petite Correspondance (bpt6k76288405)",
+   "date": "20 June 1901",
+   "year": 1901,
+   "country": "France",
+   "language": "French",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "Unread row 9878 of this project's list of 13 December 2026 (PR #2206). Read by joaocpst-code, PR #6053."
+   },
+   "length": {
+    "tokens": 98,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://gallica.bnf.fr/ark:/12148/bpt6k76288405/f6.item",
+    "image_quality": "good",
+    "notes": "Contributor's copy, checked by them against the BnF scan. The review compared it with the project's machine text: 98 of 98 letters the same. No person of the project has checked it."
+   }
+  },
+  {
+   "id": "1901-08-14",
+   "read": "read",
+   "shelfmark": "BnF JOD-220, Le Journal (Paris), 14 August 1901, p. 6, Petite Correspondance (bpt6k7624159m)",
+   "date": "14 August 1901",
+   "year": 1901,
+   "country": "France",
+   "language": "French",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "Unread row 10303 of this project's list of 13 December 2026 (PR #2206). Read by joaocpst-code, PR #6053."
+   },
+   "length": {
+    "tokens": 66,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://gallica.bnf.fr/ark:/12148/bpt6k7624159m/f6.item",
+    "image_quality": "good",
+    "notes": "Contributor's copy, checked by them against the BnF scan. The review compared it with the project's machine text: 66 of 66 letters the same. No person of the project has checked it."
    }
   }
  ],
@@ -72,7 +159,7 @@
    "Gemini (Google), through Antigravity"
   ],
   "first_date": "2026-12-28",
-  "last_date": "2026-12-29"
+  "last_date": "2027-01-02"
  },
  "solution": [
   {
@@ -91,13 +178,24 @@
    "what": "Key run by script: 38 of 46 cipher words. The notice was compared with the BnF scan by an AI agent: no difference.",
    "result": "worked"
   },
-  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
+  {
+   "date": "2027-01-01",
+   "kind": "verification",
+   "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-02",
+   "kind": "verification",
+   "what": "Three notices of March, June and August 1901 by joaocpst-code (PR #6053) moved here from a folder of their own: same key, same pair. 59 of 64 cipher words; the review's own solver, without the key, gave the same value for all 263 letters.",
+   "result": "worked"
+  }
  ],
  "outcome": {
   "class": "read",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
-  "method_basis": "Each consonant is written as the one before it; the vowels stay. The rule has no free part and reads the whole notice. The writer spells by ear, so many words lack a letter.",
+  "method_basis": "Each consonant is written as the one before it; the vowels stay. The rule has no free part and reads all four notices. The writer spells by ear, so many words lack a letter.",
   "key_file": [
    "key.json"
   ],
@@ -105,17 +203,17 @@
    "key recovered",
    "transcription"
   ],
-  "fraction_read": 0.8261,
+  "fraction_read": 0.8818,
   "fraction_read_unit": "words",
   "fraction_read_method": "measured",
-  "fraction_read_source": "38 of 46 cipher words in the counted texts (reading.md, holes in square brackets).",
+  "fraction_read_source": "97 of 110 cipher words in the counted texts (reading.md, holes in square brackets): 38 of 46, 24 of 26, 21 of 22, 14 of 16.",
   "verification": [
    "key confirms"
   ],
   "validation": {
    "date": "2026-12-29",
    "verdict": "not applicable",
-   "notes": "The rule has no free part and reads the whole notice. The writer spells by ear, so many words lack a letter."
+   "notes": "The rule has no free part and reads all four notices. The writer spells by ear, so many words lack a letter."
   },
   "provenance": "contributed",
   "credits": [
@@ -125,11 +223,19 @@
     "date": "2026-12-28",
     "source": "https://github.com/dbourdeau/cyphersolver/issues/4972",
     "note": "Copy of the notices, key, readings and translations, with Antigravity (Gemini); CC BY 4.0."
+   },
+   {
+    "who": "joaocpst-code",
+    "role": "solution",
+    "date": "2027-01-01",
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/6053",
+    "covers": "the notices of 2 March, 20 June and 14 August 1901",
+    "note": "João Costa, with Antigravity (Gemini Neon): copies, the key found again from the ciphertext alone, readings and translations; CC BY 4.0 (data), MIT (scripts). Bryce Adams had posted the key before."
    }
   ],
   "gaps": [
    {
-    "item": "*letre*, *posibl*, *samdi*, *pase*, *feha*, *gruande*",
+    "item": "*letre*, *posibl*, *samdi*, *pase*, *feha*, *gruande*, *done*, *ecrui*, *letr*, *Soufer*",
     "blocker": "illegible",
     "detail": "letters missing or wrong inside the word, by the writer or the printer; words cut at the end are counted as the key gives them"
    }
@@ -155,6 +261,69 @@
      "note": "38 of 46 cipher words from the key; the notice makes connected French sentences. No person has checked it."
     },
     "summary": "He will pass under her window on Saturday."
+   },
+   {
+    "doc": "1901-03-02",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #6053 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2027-01-02",
+     "note": "Read whole: French spelled by ear, he was ill and asks for a meeting next week; 24 of 26 words."
+    },
+    "label": "2 March 1901",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "state": "read",
+    "language": "fr",
+    "cipher_words": 26,
+    "holes": 2,
+    "read_share": 0.9231,
+    "summary": "He was ill and asks her to come out one day between 4 and 9 March."
+   },
+   {
+    "doc": "1901-06-20",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #6053 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2027-01-02",
+     "note": "Read whole: French spelled by ear, he has moved to 44 rue des Moines and asks why she is silent; 21 of 22 words."
+    },
+    "label": "20 June 1901",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "state": "read",
+    "language": "fr",
+    "cipher_words": 22,
+    "holes": 1,
+    "read_share": 0.9545,
+    "summary": "He has moved to 44 rue des Moines and asks why she is silent."
+   },
+   {
+    "doc": "1901-08-14",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #6053 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2027-01-02",
+     "note": "Read whole: French spelled by ear, letter received, operation on the foot; 14 of 16 words."
+    },
+    "label": "14 August 1901",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "state": "read",
+    "language": "fr",
+    "cipher_words": 16,
+    "holes": 2,
+    "read_share": 0.875,
+    "summary": "Letter and card received; he has had an operation on his foot."
    }
   ],
   "first_break": true

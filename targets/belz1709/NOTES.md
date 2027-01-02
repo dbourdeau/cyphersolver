@@ -1,5 +1,7 @@
 # Augustus II to the palatine of Belz, Dresden, 2 January 1709 (Czartoryski 2734 IV, no. 161)
 
+Status: no write-up. Deciphered at the time: the clear text stands between the lines, so this is no new reading. The folder keeps the transcription, the rebuilt key and the translation (1 Jan 2027).
+
 **State:** read, and **it was deciphered at the time**: a second hand wrote the clear text between the lines, over every cipher passage. This is not a first decipherment. New here: a transcription of the figures, the key rebuilt from that decipherment with counts, corrections to it, and an English translation. 158 figures (83 different); 67 of 69 cipher words are sure.
 
 Where: Kraków, Czartoryski Library, Rkps 2734 IV, no. 161, pp. 663-664. Scans on [Polona](https://polona.pl/item-view/b36a0134-0a1f-4fa2-9fe9-5997d3c6c9c1), public domain, canvases 665 and 666 (counting from 0 in the IIIF manifest).
@@ -52,6 +54,8 @@ SHA-256 of `transcription.txt` before the web searches: `00b145007b648db7dee51cd
 - The reading rests on the decipherment of the time. Many groups occur once, so for them the key only repeats what the decipherer wrote.
 - `check_key.py` tests two things the decipherment could not build in. Order: 3 of 1,653 pairs of syllable values are out of alphabetical order; the best of 20,000 random deals has 553. Letters: all 10 pairs of figures 25 apart have the same letter; random deals reach 5 at most. The doubtful values of 204, 228 and 258 are included; the first two were chosen with the order in view.
 - `docs/_validate.py`, model fr-1600-letters: verdict pass. Reading -1.950; best of 200 random keys -2.997; keys refitted to shuffled text -2.025 at best (6). With 1.9 figures per value this margin is small, and the test alone would not establish the key.
+- `python docs/_replay.py belz1709 --check`: reproduces. All 69 cipher words are what the key gives; two of them rest on doubtful values, so 67 are counted (`replay.py` added by the maintainers, 2 Jan 2027).
+- Review of PR #6034 (an AI agent, for the maintainers): the scripts run again with the same result; the six differences from the text between the lines confirmed; no other folder holds this key. The figures were not compared with the scan.
 - No other letter in this key was found, so the key has not been tested on a second text.
 
 ## Transcription doubts
@@ -69,7 +73,7 @@ No other letter in three-figure groups was found in 2734 IV, apart from the piec
 
 ## Files
 
-`transcription.txt`; `period_decipherment.txt` (the text between the lines, own spelling); `key.tsv`; `decode.py` (writes `decryption.txt` and `validation.tsv`; `--check` compares); `check_key.py`; `reading.md`; `translation.md`. No image is kept here.
+`transcription.txt`; `period_decipherment.txt` (the text between the lines, own spelling); `key.tsv`; `decode.py` (writes `decryption.txt` and `validation.tsv`; `--check` compares); `check_key.py`; `replay.py`; `reading.md`; `translation.md`. No image is kept here.
 
 ## Credit
 

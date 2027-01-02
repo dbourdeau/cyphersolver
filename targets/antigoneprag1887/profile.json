@@ -91,7 +91,7 @@
   ],
   "summary": "Only the vowels are numbers: A 3, U 5, E 6, I 7, O 8.",
   "symbol_kind": "digits and letters",
-  "distinct_symbols": 21,
+  "distinct_symbols": 20,
   "diacritics": {
    "used": false
   },
@@ -142,6 +142,12 @@
    "kind": "verification",
    "what": "Key run by script and words counted again in the review; 35 of 41 words. 0 of 3 notice(s) compared with the page image.",
    "result": "worked"
+  },
+  {
+   "date": "2027-01-02",
+   "kind": "verification",
+   "what": "Issue #6067 (Mikael Hammarlind, page readings with Muse): the two notices with open words compared with the ANNO scans. 20 February 1887: r5h618s corrected to r5h6l8s, ruhelos read; 36 of 41 words (35). The other five open words are misprints. The scans were not seen in this review.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -156,10 +162,10 @@
    "key recovered",
    "transcription"
   ],
-  "fraction_read": 0.8537,
+  "fraction_read": 0.878,
   "fraction_read_unit": "words",
   "fraction_read_method": "measured",
-  "fraction_read_source": "35 of 41 cipher words in the counted texts (reading.md, holes in square brackets).",
+  "fraction_read_source": "36 of 41 cipher words in the counted texts (reading.md, holes in square brackets).",
   "verification": [
    "historical consistency"
   ],
@@ -176,18 +182,20 @@
     "date": "2026-12-30",
     "source": "https://github.com/dbourdeau/cyphersolver/issues/5522",
     "note": "Transcription, key, reading and translation, with Antigravity (Gemini); CC BY 4.0 (issue #5522)."
+   },
+   {
+    "who": "hammarlind",
+    "role": "verification",
+    "date": "2027-01-01",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/6067",
+    "note": "The six open words compared with the ANNO scans: one transcription error corrected (ruhelos), five misprints (page readings with Muse, Meta AI)"
    }
   ],
   "gaps": [
    {
-    "item": "20 February 1887: ruhe[l]os",
-    "blocker": "illegible",
-    "detail": "wrong, missing or worn signs; the notice was printed once, so nothing can prove the correction"
-   },
-   {
     "item": "4 April 1887: Go[tt]eswi[lle]n, ge[h]t, Wa[h]rheit, erw[a]rte, Nachrich[t]",
     "blocker": "illegible",
-    "detail": "wrong, missing or worn signs; the notice was printed once, so nothing can prove the correction"
+    "detail": "misprint: the scan has the same signs (Mikael Hammarlind, issue #6067); the notice was printed once, so nothing can prove the correction"
    }
   ],
   "texts": [
@@ -201,15 +209,14 @@
     "state": "read",
     "language": "de",
     "cipher_words": 10,
-    "holes": 1,
-    "read_share": 0.9,
-    "floor_used": true,
+    "holes": 0,
+    "read_share": 1.0,
     "reading_review": {
      "grade": "A",
      "by": "PR review of #5522 (AI agent, for the maintainers); not a person",
      "reader_kind": "model",
      "date": "2026-12-30",
-     "note": "9 of 10 cipher words from the key; connected German sentences. No person has checked it."
+     "note": "10 of 10 cipher words from the key (9 until the scan check of issue #6067 gave the l of ruhelos); connected German sentences."
     },
     "summary": "No rest; please write."
    },

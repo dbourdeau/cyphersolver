@@ -587,7 +587,7 @@
     "records": "R5416 p. 1, R5419 p. 1, R5456 p. 1",
     "method": "key recovered from ciphertext-only",
     "extent": "none",
-    "basis": "Three pages decoded with keys that prabal-rje recovered from the ciphertext alone, one key table for each page; no key sheet or clear text checks them. Decoded, not read: no word division, no reading in sentences."
+    "basis": "Three pages decoded with keys that prabal-rje recovered from the ciphertext alone, one key table for each page. The decodes here have no word division. All three letters are read since in other folders: R5419 in targets/r5419 (1 Jan 2027), R5416 and R5456 in targets/sarzana1477 (2 Jan 2027), whose key is the key of both."
    },
    {
     "label": "Family J, catalogue 2408 (contributed by prabal-rje, pull request 825)",
@@ -729,6 +729,13 @@
     "date": "2026-12-18",
     "source": "https://github.com/dbourdeau/cyphersolver/issues/2688",
     "note": "Family B (catalogue 2400): R5466 working key, rows, counted segmentation and sign table (decoded in part, 82 of 110 words, not counted as read); R5420 first pass and reverted replay (hypothetical); R5441 transcription. With OpenAI Codex; one AI-assisted reader."
+   },
+   {
+    "who": "hammarlind",
+    "role": "pointer",
+    "date": "2027-01-01",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/6020",
+    "note": "R5461: repeated four-sign group; the keys of Gradi and Gazo do not read it"
    }
   ],
   "texts": [
@@ -756,7 +763,7 @@
     ],
     "state": "decoded, not read",
     "language": "it",
-    "note": "Decoded, not read; cipher words not counted (the decode has no word division). Catalogue 2402, sign family D. Decoded by prabal-rje (pull request 825) with a key he recovered from the ciphertext alone; key table outside_prabal-rje_2026-11-19/key/R5416_p1_key.tsv; his frozen read is kept apart in the same folder; record page outside_prabal-rje_2026-11-19/r5416.md."
+    "note": "Read since in targets/sarzana1477 (2 Jan 2027, 146 of 166 cipher words). This decode: decoded, not read; cipher words not counted (the decode has no word division). Catalogue 2402, sign family D. Decoded by prabal-rje (pull request 825) with a key he recovered from the ciphertext alone; key table outside_prabal-rje_2026-11-19/key/R5416_p1_key.tsv; his frozen read is kept apart in the same folder; record page outside_prabal-rje_2026-11-19/r5416.md."
    },
    {
     "doc": "R5419",
@@ -769,7 +776,7 @@
     ],
     "state": "decoded, not read",
     "language": "it",
-    "note": "Decoded, not read; cipher words not counted (the decode has no word division). Catalogue 2402, sign family D. Decoded by prabal-rje (pull request 825) with a key he recovered from the ciphertext alone; key table outside_prabal-rje_2026-11-19/key/R5419_p1_key.tsv; his frozen read is kept apart in the same folder; record page outside_prabal-rje_2026-11-19/r5419.md."
+    "note": "Read since in targets/r5419 (1 Jan 2027, 204 of 223 cipher words). This decode: decoded, not read; cipher words not counted (the decode has no word division). Catalogue 2402, sign family D. Decoded by prabal-rje (pull request 825) with a key he recovered from the ciphertext alone; key table outside_prabal-rje_2026-11-19/key/R5419_p1_key.tsv; his frozen read is kept apart in the same folder; record page outside_prabal-rje_2026-11-19/r5419.md."
    },
    {
     "doc": "R5421",
@@ -936,7 +943,7 @@
     ],
     "state": "decoded, not read",
     "language": "it",
-    "note": "Decoded, not read; cipher words not counted (the decode has no word division). Catalogue 2402, sign family D. Decoded by prabal-rje (pull request 825) with a key he recovered from the ciphertext alone; key table outside_prabal-rje_2026-11-19/key/R5456_p1_key.tsv; his frozen read is kept apart in the same folder; record page outside_prabal-rje_2026-11-19/r5456.md."
+    "note": "Read since in targets/sarzana1477 (2 Jan 2027, 128 of 139 cipher words). This decode: decoded, not read; cipher words not counted (the decode has no word division). Catalogue 2402, sign family D. Decoded by prabal-rje (pull request 825) with a key he recovered from the ciphertext alone; key table outside_prabal-rje_2026-11-19/key/R5456_p1_key.tsv; his frozen read is kept apart in the same folder; record page outside_prabal-rje_2026-11-19/r5456.md."
    },
    {
     "doc": "R5464",
@@ -1017,7 +1024,7 @@
     "blocker": "workable"
    },
    {
-    "item": "the box's other letters (R5415, R5416, R5419, R5421, R5432, R5439, R5445, R5453, R5456 decoded, not read; the rest unread)",
+    "item": "the box's other letters (R5415, R5421, R5432, R5439, R5445, R5453 decoded, not read; R5416, R5419, R5430, R5456 read in their own folders; the rest unread)",
     "blocker": "workable"
    },
    {

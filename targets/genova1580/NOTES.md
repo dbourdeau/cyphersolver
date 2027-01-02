@@ -1,7 +1,7 @@
-# genova1580: Philip II's cipher Cp.30, 106 letters of 1577-1582 to and from Genoa, Turin, Milan, Namur, Rome, Mons and Madrid
+# genova1580: Philip II's cipher Cp.30, 106 letters of 1577-1582 to and from Genoa, Turin, Milan, Namur, Rome, Mons, Madrid and Paris
 
-Status: **read**, with open avenues. 27,078 of 28,127 cipher words (96.3 %) in 103 letters read with the key, each counted once; the lowest are Mendoza’s 1413,125 (86.6 %), Pérez and 1413,164 (88.6 %).
-The folder holds 112 cipher letters; six of them are second copies of a letter that is here too. With all copies the count is 28,290 of 29,381 (96.3 %).
+Status: **read**, with open avenues. 27,663 of 28,743 cipher words (96.2 %) in 104 letters read with the key, each counted once; the lowest are Mendoza’s 1413,125 (86.6 %), Pérez and 1413,164 (88.6 %).
+The folder holds 113 cipher texts: 106 letters with a text here, six second copies, and Don John's letter of 6 August 1577, which is only listed. With all copies the count is 28,875 of 29,997 (96.3 %).
 Method: read with known key; for the letter of Alcañices, key recovered based on adjacent plaintext (`outcome.parts`).
 
 Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.
@@ -18,6 +18,7 @@ One key, one entry. Since 31 December 2026 this folder holds the others, each a 
 | `farnese1580/` | `targets/farnese1580` | [notes](farnese1580/NOTES.md) |
 | `alcanices1580/` | `targets/alcanices1580` | [notes](alcanices1580/NOTES.md) |
 | `doria1578_1581/`: Philip II to Doria 1578, Doria to Philip II 1581 | new on 1 January 2027 (issues #5930 and #5936) | section "Two letters of 1578 and 1581" below |
+| `vargasmexia1578/`: Philip II to his ambassador in Paris, 4 August 1578 | new on 1 January 2027 (PR #6038) | [notes](vargasmexia1578/NOTES.md) |
 
 Their profiles are kept as they stood in `profile_before_merge.json` (`mendoza1581/profile_PR5570.json`); the profile in force is `profile.json` here. No transcription, reading or count was changed by the move, nor when the fifty-six letters of PRs #5570, #5770 and #5817 were joined (sums before and after: 10,893 of 11,259, then 23,439 of 24,228 with all copies).
 Frozen protocols, rule files and older research notes in this repository still name the folders by their former address.
@@ -34,6 +35,7 @@ Frozen protocols, rule files and older research notes in this repository still n
 | 24 Nov 1577 | Juan de Idiáquez and Pedro de Mendoza, Genoa, to Philip II | Estado 1410,115 | 650 of 703 | 92.5% | the key | WAINUT, PR #510 (images 1-2); Brice Dudout, PRs #3286 and #4559 (images 3-6, two sign rules) | `idiaquez1577` |
 | 19 Aug 1578 | Antonio Pérez, Madrid, to Don John | RAH 2/Ms Caja 8 no. 4 | 62 of 70 | 88.6% | the key; eight more words are probable | Brice Dudout, PR #3242 | `perez1578` |
 | 12 Jan 1578 | Philip II, Madrid, to Juan Andrea Doria | Estado 1411,238 | 332 of 333 | 99.7% | the key; the clear draft is Estado 1411,237, not compared | Carlos Ortega, issue #5930 | `doria1578_1581` |
+| 4 Aug 1578 | Philip II, El Pardo, to Juan de Vargas Mexía, Paris | BnF Espagnol 132 no. 37, f. 79r-80r | 585 of 616 | 95.0% | the key; no clear copy is in the volume | KubaFracek, PR #6038 | `vargasmexia1578` |
 | 11 January 1580 | Pedro de Mendoza, Genoa, to Philip II | Estado 1413,108 | 278 of 295 | 94.2% | the key | Andrew Aymeloglu, PR #6041 | `mendoza1580` |
 | 17 January 1580 | Pedro de Mendoza, Genoa, to Philip II | Estado 1413,110 | 163 of 173 | 94.2% | the key | Andrew Aymeloglu, PR #6041 | `mendoza1580` |
 | 9 February 1580 | Pedro de Mendoza, Genoa, to Philip II | Estado 1413,117 | 142 of 149 | 95.3% | the key | Andrew Aymeloglu, PR #5817 | `mendoza1580` |
@@ -139,10 +141,10 @@ Frozen protocols, rule files and older research notes in this repository still n
 | 6 June 1582 | Pedro de Mendoza, Genoa, to Philip II | Estado 1416,88 | 11 of 11 | 100.0% | the key | Andrew Aymeloglu, PR #5770 | `mendoza1582` |
 | 17 June 1582 | Pedro de Mendoza, Genoa, to Philip II | Estado 1416,91 | 256 of 262 | 97.7% | the key | Andrew Aymeloglu, PR #5770 | `mendoza1582` |
 
-Sums, all copies: Mendoza 24,055 of 24,986 (1580 no. 183 382 of 389, `mendoza1580` 5,523 of 5,798, `mendoza1581` 12,230 of 12,615, `mendoza1582` 5,920 of 6,184); `idiaquez1577` 2,269 of 2,372 (without Don John); Pérez 62 of 70; Farnese 860 of 898; `doria1578_1581` 1,044 of 1,055; together **28,290 of 29,381**.
-**Each letter counted once.** Six of Mendoza's letters are here in two copies, enciphered separately: 1416,17 and 18; 1416,79 and 80; 1416,81 and 84 (only the end of 84 is in cipher); 1413,172 and 173; 1413,185 and 187; 1414,177 and 1413,237. Without the second copy of each (1,212 of 1,254 words) the figure is **27,078 of 28,127**, 96.3 % as well.
-Don John's letter of 7 August and the letter of Alcañices rest on decipherments of the time and are left out of these figures; with them and with all copies `outcome.texts` adds up to 28,787 of 29,899.
-Until 1 January 2027, before the two letters of `doria1578_1581`, these figures were 23,439 of 24,228, 22,227 of 22,974 and 23,936 of 24,746; with those two letters, and before the twenty-three letters of Mendoza of PR #6041 (3,807 of 4,098), 24,483 of 25,283, 23,271 of 24,029 and 24,980 of 25,801.
+Sums, all copies: Mendoza 24,055 of 24,986 (1580 no. 183 382 of 389, `mendoza1580` 5,523 of 5,798, `mendoza1581` 12,230 of 12,615, `mendoza1582` 5,920 of 6,184); `idiaquez1577` 2,269 of 2,372 (without Don John); Pérez 62 of 70; Farnese 860 of 898; `doria1578_1581` 1,044 of 1,055; `vargasmexia1578` 585 of 616; together **28,875 of 29,997**.
+**Each letter counted once.** Six of Mendoza's letters are here in two copies, enciphered separately: 1416,17 and 18; 1416,79 and 80; 1416,81 and 84 (only the end of 84 is in cipher); 1413,172 and 173; 1413,185 and 187; 1414,177 and 1413,237. Without the second copy of each (1,212 of 1,254 words) the figure is **27,663 of 28,743**, 96.2 %.
+Don John's letter of 7 August and the letter of Alcañices rest on decipherments of the time and are left out of these figures; with them and with all copies `outcome.texts` adds up to 29,372 of 30,515.
+Until 1 January 2027, before the two letters of `doria1578_1581`, these figures were 23,439 of 24,228, 22,227 of 22,974 and 23,936 of 24,746; with those two letters, and before the twenty-three letters of Mendoza of PR #6041 (3,807 of 4,098), 24,483 of 25,283, 23,271 of 24,029 and 24,980 of 25,801; before the letter to Vargas Mexía of PR #6038 (585 of 616), 28,290 of 29,381, 27,078 of 28,127 and 28,787 of 29,899.
 Two letters of Doria, of 1 and 5 August 1581 (Estado 1415, 43 and 44; `idiaquez1577/doria1581`, Brice Dudout, PR #5695), are not in the table: they were deciphered at the time, and the folder tests a table on them but gives no reading of its own.
 
 **1414,177 and 1413,237.** The same letter: the words agree but for a few small ones, the signs were chosen separately. The images settle the year: 1580. 1413,192, the original, and 1413,237, marked as the duplicate, are both dated 23 December 1580, and the clerks noted on the back that they were received at Elvas in January and in February 1581. 1414,177, marked as the triplicate, has 1581 in the same place. That is a slip, since the letter had arrived by then; the copy was perhaps written out in January. 1413,192 has the decipherment; its text agrees with both copies in sense throughout.
@@ -157,6 +159,10 @@ Folder `doria1578_1581/`. Both were copied in the PARES viewer and read by Carlo
 - **Estado 1415,77** ([PARES 3644398](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3644398)), Doria to Philip II, Genoa, 6 October 1581: the duplicate in cipher. 712 of 722 words. The decipherment of the time is Estado 1415,75 (`clear_1415_75.txt`), and 76 is the original in cipher (both [PARES 3644391](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3644391)). The contributor opened it after the reading was closed; 693 of 722 words agree. So this is not a first reading.
 - Key values: `key_additions.tsv`. All but one were in the folder already (Brice Dudout, Andrew Aymeloglu, Carlos Ortega); `51` *año* is new.
 
+## The letter to Paris, 1578
+
+Folder `vargasmexia1578/`, BnF Espagnol 132 no. 37, f. 79r-80r, 1,108 signs. Philip II answers eleven letters of his ambassador at the French court, Juan de Vargas Mexía, on the Duke of Alençon's march into the Netherlands. KubaFracek read it with the whole table of Cp.30 as Mariano Alcocer printed it in 1921 (`key.tsv`) and two added code words (`key_added.tsv`: 115 *tanto* from Brice Dudout's table, 107 *su Santidad*, inferred). Satoshi Tomokiyo had tied the key to this volume in 2020. The copy was made before any decode, but the copyist had seen the table. We ran `decode.py --check` and `control.py` again and read the whole text; the image was not compared, and the outside lists named in `PRIOR_ART.md` were not checked again. We found no earlier reading.
+
 ## The key
 Cipher Cp.30 of Philip II, as printed by S. Tomokiyo (Cryptiana, "Spanish Ciphers during the Reign of Philip II", after Devos), with his table of the same cipher from the letter of Juan de Borgia (1579). `key_frozen.tsv` is that table, copied before any image of the letter of 1580 was opened, with three additions:
 - the code words of `idiaquez1577/key.tsv` (the same embassy, 1577); only 145 with a cross, V.Md., occurs here;
@@ -170,7 +176,7 @@ How it works: a number or a letter is a consonant; a mark after it is the vowel 
 **Added from the letters of 1582** (`mendoza1582/key-additions.tsv`): 44 more signs. Many are sure, because no. 18 spells out words that no. 17, the same letter, writes with codes: 59 *armada*, 69 *bastimento*, 23 crossed *portugués*, `cul` *empresa*, `pum` with a bar *municiones*, `yim` *orden*. The twenty-eight other letters of 1580 added nothing. **Added on 1 January 2027**: twenty values from nos. 89, 115, 167, 168 and 240 of 1581, in `mendoza1581/key-additions.tsv`.
 **The end of the key.** In no. 73, of 18 May 1582, Mendoza writes that he has the new general cipher. No. 91, of 17 June, is still in Cp.30; no. 98, of 30 June, is in another cipher (Andrew Aymeloglu, `mendoza1582/NOTES.md`).
 
-Where the parts of the key are: `key.tsv`, `mendoza1581/key-additions.tsv` and `mendoza1582/key-additions.tsv` (letters of Mendoza); `idiaquez1577/key.tsv`, frozen as `key_frozen.tsv`, and `idiaquez1577/doria1577/key.tsv` (the same Genoa table, completed); `idiaquez1577/sfondrato1581/key.tsv`; `perez1578/key.tsv` (K_P2, the Genoa table with the values of Pérez); `farnese1580/key.tsv` and `alcanices1580/key.tsv` (whole written forms). `idiaquez1577/doria1581/` has code words from two letters of Doria of 1581, some in no other table. They were not joined in one file: each is the key its count was made with.
+Where the parts of the key are: `key.tsv`, `mendoza1581/key-additions.tsv` and `mendoza1582/key-additions.tsv` (letters of Mendoza); `idiaquez1577/key.tsv`, frozen as `key_frozen.tsv`, and `idiaquez1577/doria1577/key.tsv` (the same Genoa table, completed); `idiaquez1577/sfondrato1581/key.tsv`; `perez1578/key.tsv` (K_P2, the Genoa table with the values of Pérez); `farnese1580/key.tsv` and `alcanices1580/key.tsv` (whole written forms); `vargasmexia1578/key.tsv` (the whole table as Alcocer printed it in 1921). `idiaquez1577/doria1581/` has code words from two letters of Doria of 1581, some in no other table. They were not joined in one file: each is the key its count was made with.
 
 ## One key: the evidence
 
@@ -205,6 +211,7 @@ Checked on 31 December 2026 by script over all transcriptions of this folder. Th
 
 - Not settled. If `ful` is *español*, the two words in `farnese1580/reading.md` are wrong and must count as holes: 858 of 898 (95.5 %), still read. The files of Farnese's letter are unchanged; the image and the contributor should be asked first.
 - Two of Farnese's open codes may be explained in the same way. `zol` stands between *hombre* (`xul`) and *información* (`zul`), next to *infantes* (`zil`): *infantería* fits, "quedando nosotros sin [infantería]". `quum`, "tracta con ... Oranges [quum] estrechamente", may be `quam`, *muy*, miscopied. `pum` with a bar is *municiones* in 1416,18. Not counted.
+- **The whole printed table, 1 January 2027.** KubaFracek copied the table that Alcocer printed in 1921 (`vargasmexia1578/key.tsv`, 441 code words). We looked these words up in his copy, not in the print. It has 22 crossed *Portugal*, 72 crossed *Rey de Portugal*, 66 crossed *Rey*, 70 crossed *Rey de Francia*, 133 crossed *verdad*, 143 crossed *voluntad*, 88 crossed *señoría*, `ful` *español*, `zol` *infantería*, `quum` *napolitano*, `pum` *munición*, `sum` *novedad*, `dil` *engaño*, `ti` *duque de Florencia*, `di` *compañero*, `xal` *hereje*. So the alphabetical order had pointed the right way for 66, 143, `ful` and `zol`; 72 is a code of its own and need not be a slip; `quum` is not *muy*. None of this has been tried on the letters, and no count was changed: that is the next step (Open avenues 7).
 
 ## Letter of 27 November 1580: document
 - Archivo General de Simancas, Estado, leg. 1413, no. 183 (PARES 3666002): "Carta de Pedro de Mendoza, embajador en Génova, a Felipe II, rey de España". Three written pages and the end of a fourth; 45 lines wholly or partly in cipher, in four blocks between clear paragraphs. No. 184 (PARES 6691484) is the duplicate; not seen.
@@ -283,6 +290,8 @@ The tests of the other letters are in their folders: `mendoza1580/NOTES.md`, `me
 - Farnese 1580: 7 words: the codes quum, pum, sum, zol and dil, and the words cree and go - blocker: open-codes; each code stands once; none is in the published table
 - Alcañices 1580: 19 groups without a value - blocker: no-key-material
 - Alcañices 1580: six words of the decipherment of the time - blocker: illegible
+- Vargas Mexía 1578: 22 words at the line ends of f. 79v - blocker: needs-physical-access; hidden in the binding.
+- Vargas Mexía 1578: nine other words: 107 and 143 crossed, and seven with a slip or a missing mark - blocker: open-codes; 107 crossed is probably su Santidad; 143 crossed is voluntad in the table, and the sentence wants vuestras (144).
 
 ## Escalation
 - [x] siblings: the letters in this key are joined here, among them the twenty-three of Mendoza that had been left out because they were under 95 % (PR #6041). Not tried: the duplicate 1413,184; most other items of catalogue 745 and 754, for which Cp.30 is the first key to try up to June 1582.
@@ -299,6 +308,7 @@ The tests of the other letters are in their folders: `mendoza1580/NOTES.md`, `me
 4. Look at `ful` (4.13, 5.02), `zol`, `quum` and 70 crossed on the images of Farnese's letter and at 72 crossed on f. 36-39 of BNE MSS/18181.
 5. The weakest of Mendoza's letters, 1413,125 (blotted) and 1413,136 and 164: a sharper image may fill holes.
 6. Try Cp.30 on the other letters of catalogue 745 and 754 of about 1577 to June 1582.
+7. Run the whole printed table (`vargasmexia1578/key.tsv`) over the holes of all letters. It gives a word for most of the codes listed as open above.
 
 ## Letter of 27 November 1580: people and places
 As the letter names them; identifications not checked against other sources: Count Claudio de Landi, holder of Bardi and Compiano; the Duke of Parma; the "Duke of Florence" and "gran duque", one and the same in the letter; "Anselmo", who held strongholds at Saluzzo.
@@ -308,5 +318,6 @@ As the letter names them; identifications not checked against other sources: Cou
 - Brice Dudout, with Claude agents: the Genoa table of 1577 and K_P2; Mendoza 1580 (PR #3986); Pérez (29 October 2026, PR #3242); Don John (PR #593); images 3-6 of 1410,115 and the rule tests (PRs #3286, #4559); Doria (PR #5544); test of five code words (PR #5655); Doria 1581, two letters compared with their decipherments (PR #5695).
 - Andrew Aymeloglu, with Claude: thirty-nine letters of 1581 (PR #5570), eighteen of 1582 (PR #5770), eighteen of 1580 (PR #5817) and twenty-three more of the three years (PR #6041); CC0.
 - Carlos Ortega (coforfe), with Claude: Alcañices (issue #4779), Farnese (issue #5445), Sfondrato and Padilla (issue #5492), code words corrected (issue #5632); CC BY 4.0.
+- KubaFracek, with Claude, directed by Jakub Frackiewicz: Philip II to Vargas Mexía, 4 August 1578 (PR #6038), with the table printed by Mariano Alcocer (*Revista de Archivos, Bibliotecas y Museos* 42, 1921, pp. 628-640).
 - WAINUT (lccompany), with AI agents: images 1-2 of 1410,115 (PR #510).
 - No person has checked the transcriptions or the readings.

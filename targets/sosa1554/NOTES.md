@@ -4,7 +4,7 @@ Work by WAINUT (lccompany), 12 Nov 2026, with AI language-model agents viewing t
 checked the text. An independent AI language-model agent reviewed the work blind on 12 Nov 2026 (see "Independent
 review"); the changes made after it are listed there.
 
-Status: **read** (state proposed with issue #6017; the review sets it). The five letters and the account of the Council of War of summer 1555: 5,133 of 5,199 cipher words (98.7%, strict count, 1 Jan 2027): letter 1 494 of 504, letters 2-5 4,035 of 4,085, the account 604 of 610 (`guerra1555/`, catalogue 7043, PR #5943).
+Status: **read** (letter 1: issue #6017, reviewed at PR #6064, 2 Jan 2027). The five letters and the account of the Council of War of summer 1555: 5,133 of 5,199 cipher words (98.7%, strict count, 1 Jan 2027): letter 1 494 of 504, letters 2-5 4,035 of 4,085, the account 604 of 610 (`guerra1555/`, catalogue 7043, PR #5943).
 Letter 1 was **decoded, not read** until 1 Jan 2027, when it was copied again from its two cipher copies (Álvaro Lozano Murciego, issue #6017). The key was first rebuilt by WAINUT from the clear copy and validated on held-out paragraphs.
 Letters 2-5 are the work of Carlos Ortega (coforfe, issue #5486); see "Letters 2-5" below. What stays open is torn or hidden on the paper, or a slip of the clerk.
 

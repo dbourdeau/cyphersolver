@@ -112,10 +112,10 @@
  },
  "conditions": {
   "prior_solution": {
-   "exists": "no",
-   "found": "not found",
+   "exists": "partial",
+   "found": "after reading",
    "used": false,
-   "where": "No earlier reading found in this repository, on Didier Müller's Le Figaro list, in GitHub issues/PRs, or on the web. Previously logged as unread rows (10433, 10021, 10280) in research/audit_2026-12-13_french_shifts/review.tsv."
+   "where": "The project's review of French newspaper notices: shift and near-readable machine text (rows 10433, 10021 and 10280 of research/audit_2026-12-13_french_shifts/review.tsv). No reading there. Bryce Adams posted the key on 29 December 2026 from two other notices with this heading (issues #4886 and #4932). The contributor says the work was done from the ciphertext alone."
   },
   "attack": "ciphertext-only",
   "inputs": [
@@ -144,7 +144,7 @@
   {
    "date": "2027-01-01",
    "kind": "verification",
-   "what": "Deterministic replay (check.py, docs/_replay.py --check: 55/57 exact words = 96.5%, 211/215 exact letters = 98.1%, 0 unmarked diffs) and statistical controls (control.py: Ctrl 1 z=+10.54, 0/2000; Ctrl 2 z=+17.84, 0/25 on fr-modern.o5.sp).",
+   "what": "Deterministic replay (check.py, docs/_replay.py --check: 55/57 exact words = 96.5%, 211/215 exact letters = 98.1%, 0 unmarked diffs) and statistical controls (control.py: Ctrl 1 z=+10.54, 0/2000; Ctrl 2 z=+17.84, 0/25 on fr-modern.o5.sp). These are the contributor's counts; the strict count of the review (2 January 2027) is 54 of 60 words.",
    "result": "worked"
   }
  ],
@@ -201,7 +201,7 @@
     }
    },
    "verdict": "pass",
-   "notes": "25-letter French-alphabet shift (-7 mod 25, omitting w) over 215 ciphertext letters (55/57 exact cipher words, 0 unmarked diffs); Ctrl 1 (2000 random keys) o4.ns z=+7.16 (0/2000), o5.sp z=+10.54 (0/2000); Ctrl 2 (25 matched synthetic gibberish SA on o5.sp) z=+17.84 (0/25)."
+   "notes": "25-letter French-alphabet shift (-7 mod 25, omitting w) over 215 ciphertext letters (54/60 words, 0 unmarked diffs); Ctrl 1 (2000 random keys) o4.ns z=+7.16 (0/2000), o5.sp z=+10.54 (0/2000); Ctrl 2 (25 matched synthetic gibberish SA on o5.sp) z=+17.84 (0/25)."
   },
   "provenance": "contributed",
   "credits": [
@@ -223,7 +223,7 @@
     "who": "joaocpst-code",
     "role": "new cipher with solution",
     "date": "2027-01-01",
-    "source": "https://github.com/joaocpst-code",
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/6059",
     "note": "BnF scan verification, ciphertext-only key recovery, readings, translations, and statistical controls, with Antigravity; CC BY 4.0 (data/docs) / MIT (scripts)."
    }
   ],
@@ -232,11 +232,23 @@
     "item": "Mi (Tp) and ay. (hf.) in 1901-10-11",
     "blocker": "illegible",
     "detail": "two-letter abbreviations or printed slips inferred as [Mi] and [af.] from context"
+   },
+   {
+    "item": "moummi, verez, tristeses, pardz",
+    "blocker": "illegible",
+    "detail": "a letter inside the word is wrong, extra or left out"
    }
   ],
   "texts": [
    {
-    "doc": "1900-12-24", "reading_review": {"grade": "A", "by": "PR review of #6059 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2027-01-02", "note": "Read whole: clear clipped French, suffered so much, will see you later; 21 of 23 words."},
+    "doc": "1900-12-24",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #6059 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2027-01-02",
+     "note": "Read whole: clear clipped French, suffered so much, will see you later; 21 of 23 words."
+    },
     "label": "24 December 1900",
     "transcription": "transcription.txt",
     "decryption": "decryption.txt",
@@ -251,7 +263,14 @@
     "summary": "Moumi thanks their correspondent for a letter, expresses happiness after suffering, mentions a long letter written Monday, and sends ardent kisses."
    },
    {
-    "doc": "1901-01-18", "reading_review": {"grade": "B", "by": "PR review of #6059 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2027-01-02", "note": "Clear clipped French with many initials (all my thoughts are yours); 16 of 17 words."},
+    "doc": "1901-01-18",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #6059 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2027-01-02",
+     "note": "Clear clipped French with many initials (all my thoughts are yours); 16 of 17 words."
+    },
     "label": "18 January 1901",
     "transcription": "transcription.txt",
     "decryption": "decryption.txt",
@@ -266,7 +285,14 @@
     "summary": "All thoughts, sadnesses, madness, and desires belong to Moumi; everything comes from adored Jane/Jan."
    },
    {
-    "doc": "1901-10-11", "reading_review": {"grade": "B", "by": "PR review of #6059 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2027-01-02", "note": "Sense is clear (forgive the bitterness, sincere friendship), but many words are single initials and two are open; 17 of 20 words."},
+    "doc": "1901-10-11",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #6059 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2027-01-02",
+     "note": "Sense is clear (forgive the bitterness, sincere friendship), but many words are single initials and two are open; 17 of 20 words."
+    },
     "label": "11 October 1901",
     "transcription": "transcription.txt",
     "decryption": "decryption.txt",

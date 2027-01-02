@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "target": "genova1580",
- "title": "Philip II’s cipher Cp.30: 106 letters of 1577-1582 to and from Genoa, Turin, Milan, Namur, Rome, Mons and Madrid (AGS Estado 1410, 1411 and 1413 to 1416; RAH 2/Ms Caja 8 no. 4; BNE MSS/18181)",
+ "title": "Philip II’s cipher Cp.30: 106 letters of 1577-1582 to and from Genoa, Turin, Milan, Namur, Rome, Mons, Madrid and Paris (AGS Estado 1410, 1411 and 1413 to 1416; RAH 2/Ms Caja 8 no. 4; BNE MSS/18181; BnF Espagnol 132)",
  "documents": [
   {
    "id": "ags_est_1410_115",
@@ -3899,6 +3899,36 @@
     "corrections": 0,
     "notes": "One AI reader (Claude, for the contributor) who knew the table; cancelled signs are not counted. No person has compared it with the image."
    }
+  },
+  {
+   "id": "bnf-esp132-79",
+   "read": "read",
+   "shelfmark": "BnF, MS Espagnol 132, no. 37, f. 79r-80r (Gallica btv1b10032556x f76-f77)",
+   "date": "4 August 1578",
+   "year": 1578,
+   "country": "Spain",
+   "route": "El Pardo -> Paris",
+   "language": "Spanish",
+   "pages": 3,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No clear copy in the volume",
+    "partial": false
+   },
+   "length": {
+    "tokens": 1108,
+    "distinct": 267,
+    "unit": "mixed",
+    "file": "vargasmexia1578/transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "BnF openapi IIIF, full resolution",
+    "image_quality": "good"
+   }
   }
  ],
  "system": {
@@ -4583,6 +4613,15 @@
    ],
    "what": "[Mendoza] Twenty-three more letters of 1580 to 1582 (ten of Estado 1413, five of 1414, eight of 1416), read with the others on 30 and 31 December 2026 and left out then because they were under 95%: 3,807 of 4,098 cipher words, the lowest no. 125 of 1413 with 342 of 395. Twenty key values that the five of 1414 needed were added to mendoza1581/key-additions.tsv; no earlier decryption changed. Transcribed, frozen and reviewed with the letters already here.",
    "result": "worked"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "sibling key",
+   "technique": [
+    "key matching"
+   ],
+   "what": "[Philip II to Vargas Mexía, 4 August 1578] BnF Espagnol 132, f. 79r-80r, read by KubaFracek with the table printed by Alcocer in 1921 (pull request #6038): 585 of 616 cipher words. The signs were copied and the table was fixed before the first decode; the copyist had seen the table. Printed key -1.961 per letter, best of 1,000 shuffled keys -3.330 (vargasmexia1578/control.py, run again in the review). The first record of this letter is vargasmexia1578/profile_PR6038.json.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -4595,10 +4634,10 @@
    "key extended or corrected",
    "key recovered"
   ],
-  "fraction_read": 0.9627,
+  "fraction_read": 0.9624,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "27,078 of 28,127 cipher words, clear words not counted and each letter counted once. All cipher copies: 28,290 of 29,381, of which six second copies (1413, nos. 173, 187 and 237; 1416, nos. 18, 80 and 84) have 1,212 of 1,254. Mendoza 24,055 of 24,986: 382 of 389 in no. 183 of 1580 (scripts/build.py), 5,523 of 5,798 in twenty-eight other letters of 1580, 12,230 of 12,615 in forty-four of 1581 and 5,920 of 6,184 in twenty-six of 1582 (decode.py count in each folder). idiaquez1577 2,269 of 2,372 (1410,115: 650 of 703; Sfondrato and Padilla 906 of 947; Doria 713 of 722); Pérez 62 of 70; Farnese 860 of 898; doria1578_1581 1,044 of 1,055 (decode.py). Two texts that rest on a decipherment of the time are left out of this figure: Don John, 7 August 1577 (95 of 110 by the key) and Alcañices (402 of 408 words legible in the old decipherment; 298 by the key alone). With them outcome.texts adds up to 28,787 of 29,899.",
+  "fraction_read_source": "27,663 of 28,743 cipher words, clear words not counted and each letter counted once. All cipher copies: 28,875 of 29,997, of which six second copies (1413, nos. 173, 187 and 237; 1416, nos. 18, 80 and 84) have 1,212 of 1,254. Mendoza 24,055 of 24,986: 382 of 389 in no. 183 of 1580 (scripts/build.py), 5,523 of 5,798 in twenty-eight other letters of 1580, 12,230 of 12,615 in forty-four of 1581 and 5,920 of 6,184 in twenty-six of 1582 (decode.py count in each folder). idiaquez1577 2,269 of 2,372 (1410,115: 650 of 703; Sfondrato and Padilla 906 of 947; Doria 713 of 722); Pérez 62 of 70; Farnese 860 of 898; doria1578_1581 1,044 of 1,055 (decode.py); vargasmexia1578 585 of 616 (decode.py). Two texts that rest on a decipherment of the time are left out of this figure: Don John, 7 August 1577 (95 of 110 by the key) and Alcañices (402 of 408 words legible in the old decipherment; 298 by the key alone). With them outcome.texts adds up to 29,372 of 30,515.",
   "verification": [
    "matched control",
    "contemporary decipherment",
@@ -4619,9 +4658,11 @@
    "perez1578/key.tsv",
    "farnese1580/key.tsv",
    "alcanices1580/key.tsv",
-   "doria1578_1581/key_additions.tsv"
+   "doria1578_1581/key_additions.tsv",
+   "vargasmexia1578/key.tsv",
+   "vargasmexia1578/key_added.tsv"
   ],
-  "key_evidence": "heldout_result.txt: above 400 shuffled keys on 30 lines not used to choose the key. Letters of 1581: clerks’ decipherments of 42 of the 44 letters, opened after the readings, agree with them. Letters of 1582: clerks’ decipherments of 24 of the 26 and a clerk’s summary of the other two, opened after the readings, agree with them. Twenty-eight other letters of 1580: clerks’ decipherments of twenty-six, read after the transcriptions had been frozen, agree with them. Genoa table of 1577: The key was made on other letters of 1577 (cipher and period decipherment pairs of AGS Estado 1410) and frozen before this letter was decrypted. On the fresh pair 1410,135 / 1410,110 the Genoa table, with additions made on 1410,77 (idiaquez1577/donjuan/key_frozen.json), gives 80.2% of 106 words and 89.2% of 437 characters, against at most 18.9% and 47.8% for 200 controls. Pérez: the table with his values gives 81.3% of the words of a fresh pair (1410,65-66), against at most 16.5% for 200 controls. Farnese: The frozen Cp.30 table of genova1580 gives the syllables unchanged; the plot is told in the same way in print from other letters. Alcañices: A key from three paragraphs gives 0.595 of the letters of the fourth, shuffled parts 0.165 (contributor). 19 of 175 groups have no value. Doria 1581 (1415,77): 693 of 722 words agree with the decipherment of the time, opened after the reading (contributor). Philip II 1578 (1411,238): the repository's key gives the text with one word open.",
+  "key_evidence": "heldout_result.txt: above 400 shuffled keys on 30 lines not used to choose the key. Letters of 1581: clerks’ decipherments of 42 of the 44 letters, opened after the readings, agree with them. Letters of 1582: clerks’ decipherments of 24 of the 26 and a clerk’s summary of the other two, opened after the readings, agree with them. Twenty-eight other letters of 1580: clerks’ decipherments of twenty-six, read after the transcriptions had been frozen, agree with them. Genoa table of 1577: The key was made on other letters of 1577 (cipher and period decipherment pairs of AGS Estado 1410) and frozen before this letter was decrypted. On the fresh pair 1410,135 / 1410,110 the Genoa table, with additions made on 1410,77 (idiaquez1577/donjuan/key_frozen.json), gives 80.2% of 106 words and 89.2% of 437 characters, against at most 18.9% and 47.8% for 200 controls. Pérez: the table with his values gives 81.3% of the words of a fresh pair (1410,65-66), against at most 16.5% for 200 controls. Farnese: The frozen Cp.30 table of genova1580 gives the syllables unchanged; the plot is told in the same way in print from other letters. Alcañices: A key from three paragraphs gives 0.595 of the letters of the fourth, shuffled parts 0.165 (contributor). 19 of 175 groups have no value. Doria 1581 (1415,77): 693 of 722 words agree with the decipherment of the time, opened after the reading (contributor). Philip II 1578 (1411,238): the repository's key gives the text with one word open. Philip II to Vargas Mexía 1578: the printed table scores -1.961 per letter, the best of 1,000 shuffled keys -3.330.",
   "gaps": [
    {
     "item": "Mendoza 1580, no. 183: Code 88 with a cross above (p2_05)",
@@ -4765,6 +4806,16 @@
     "item": "Doria 1578_1581: eleven words (vos in 1411,238; ten in 1415,77) with a doubtful sign or a slip",
     "blocker": "needs-physical-access",
     "detail": "The draft 1411,237 and the original 1415,76 would settle most of them."
+   },
+   {
+    "item": "Vargas Mexía 1578: 22 words at the line ends of f. 79v",
+    "blocker": "needs-physical-access",
+    "detail": "Hidden in the binding."
+   },
+   {
+    "item": "Vargas Mexía 1578: nine other words: 107 and 143 crossed, and seven with a slip or a missing mark",
+    "blocker": "open-codes",
+    "detail": "107 crossed is probably su Santidad; 143 crossed is voluntad in the table, and the sentence wants vuestras (144)."
    }
   ],
   "credits": [
@@ -4961,6 +5012,36 @@
     "date": "1581",
     "note": "Decipherment of Doria's letter of 6 October 1581, AGS Estado 1415,75; clear draft of the King's letter of 12 January 1578, 1411,237.",
     "covers": "Philip II to Doria 1578; Doria 1581"
+   },
+   {
+    "who": "kubafracek",
+    "role": "solution",
+    "date": "2027-01-01",
+    "note": "Reading of this letter with the published key, with Claude (Anthropic) through Claude Code. The key is not ours.",
+    "covers": "Philip II to Vargas Mexía 1578",
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/6038"
+   },
+   {
+    "who": "kubafracek",
+    "role": "transcription",
+    "date": "2027-01-01",
+    "note": "Transcription, decode and translation, with Claude (Anthropic) through Claude Code.",
+    "covers": "Philip II to Vargas Mexía 1578",
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/6038"
+   },
+   {
+    "who": "tomokiyo",
+    "role": "identification",
+    "note": "Tied the key to Espagnol 132 in 2020.",
+    "source": "cryptiana spanish3D.htm",
+    "covers": "Philip II to Vargas Mexía 1578"
+   },
+   {
+    "who": "dudout",
+    "role": "key or decipherment used",
+    "note": "Value of crossed 115, tanto.",
+    "source": "targets/genova1580/idiaquez1577/doria1577/key.tsv",
+    "covers": "Philip II to Vargas Mexía 1578"
    }
   ],
   "texts": [
@@ -7387,6 +7468,28 @@
     "cipher_words": 722,
     "holes": 10,
     "read_share": 0.9861
+   },
+   {
+    "doc": "bnf-esp132-79",
+    "label": "Philip II to Vargas Mexía, 4 August 1578, BnF Espagnol 132 f. 79",
+    "language": "es",
+    "transcription": "vargasmexia1578/transcription.txt",
+    "decryption": "vargasmexia1578/decryption.txt",
+    "reading": "vargasmexia1578/reading.md",
+    "translation": "vargasmexia1578/translation.md",
+    "state": "read",
+    "cipher_markup": "«»",
+    "cipher_words": 616,
+    "holes": 31,
+    "read_share": 0.95,
+    "summary": "Philip II tells his ambassador in Paris about Saint-Gouard's audience on the Duke of Alençon's entry into the Netherlands. He asks him to press the French court for deeds and to watch ships bound for the Indies.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #6038 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2027-01-01",
+     "note": "Read whole: coherent Spanish with the printed key Cp.30; 585 of 616 cipher words, 22 of the 31 holes at the binding."
+    }
    }
   ],
   "parts": [

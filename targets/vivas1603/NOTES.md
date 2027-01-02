@@ -7,8 +7,9 @@ Status: in progress (23 December 2026). One letter is already solved, two are re
 | Vivas, 1432,169 | already solved at the time: the chancery's decipherment is 1432,61 | - |
 | Binasco, 1430,169 | read in part | 291 of 379 words (76.8%) |
 | Binasco, 1430,170 | read in part | 104 of 144 words (72.2%) |
+| Binasco, 1430,55 and 59 (1599), one passage each | already solved at the time: the decipherments are 1430,56 and 60 | - |
 
-The two Binasco letters together: 395 of 523 words (75.5%), under the 80% floor for a finished partial reading. 93 values proposed from context are marked as such in `key.tsv` and do not enter this count; two tests of them were not conclusive, and 81 have never been tested. Everything on these two letters is in `binasco1600/` (`binasco1600/NOTES.md`). Two letters of Philip III to the Count of Fuentes, October 1602, in the same cipher and solved at the time, are in `fuentes1602/`: they test the key again (pass) and check 20 of the proposed values, 15 of them for the first time. The rest of this file is about the Vivas letter and the key.
+The two Binasco letters together: 395 of 523 words (75.5%), under the 80% floor for a finished partial reading. 93 values proposed from context are marked as such in `key.tsv` and do not enter this count; two tests of them were not conclusive, and 81 have never been tested. Everything on these two letters is in `binasco1600/` (`binasco1600/NOTES.md`). Two letters of Philip III to the Count of Fuentes, October 1602, in the same cipher and solved at the time, are in `fuentes1602/`: they test the key again (pass) and check 20 of the proposed values, 15 of them for the first time. Two passages of the Count of Binasco of October and November 1599, also solved at the time, are in `binasco1599/` (Carlos Ortega, issue #6062, 2 January 2027): the key passes again (210 of 215 letters of the second are in its decipherment in the same order), two more proposed values are right, and 25 new values are in a file of their own there. The rest of this file is about the Vivas letter and the key.
 
 ## The Vivas letter
 
@@ -75,4 +76,4 @@ The error was found by a check of ten lines drawn at random, made against the im
 
 ## Files
 
-`cipher.txt`, `clear_learn.txt`, `clear_test.txt`: transcriptions. `learn.py` then `learn2.py`: alignment (the second, with length priors, is the one used; the key was then settled by hand). `score.py`: the measure, reading `key_src.txt`. `published_cp39.txt`: the published values, typed for comparison. `key.tsv`: the key, with a status for each value. `binasco1600/`: the two letters of 1600.
+`cipher.txt`, `clear_learn.txt`, `clear_test.txt`: transcriptions. `learn.py` then `learn2.py`: alignment (the second, with length priors, is the one used; the key was then settled by hand). `score.py`: the measure, reading `key_src.txt`. `published_cp39.txt`: the published values, typed for comparison. `key.tsv`: the key, with a status for each value. `binasco1600/`: the two letters of 1600. `binasco1599/`: the two passages of 1599.

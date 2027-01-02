@@ -86,10 +86,10 @@
  },
  "conditions": {
   "prior_solution": {
-   "exists": "no",
-   "found": "not found",
+   "exists": "partial",
+   "found": "after reading",
    "used": false,
-   "where": "No earlier reading found in this repository, on Didier Müller's Le Figaro list, in open GitHub issues/PRs, or on the web."
+   "where": "The project's review of French newspaper notices: shift and near-readable machine text (rows 10022 and 10203 of research/audit_2026-12-13_french_shifts/review.tsv). No reading there. The contributor says the work was done from the ciphertext alone."
   },
   "attack": "ciphertext-only",
   "inputs": [
@@ -118,7 +118,7 @@
   {
    "date": "2027-01-01",
    "kind": "verification",
-   "what": "Deterministic replay (check.py, docs/_replay.py --check: 24/31 exact reading words, 77.4%; 149/155 exact letters, 96.1%; 0 unmarked diffs) and statistical controls (control.py: Ctrl 1 z=+10.70, 0/2000; Ctrl 2 z=+14.81, 0/25 on fr-modern.o5.sp).",
+   "what": "Deterministic replay (check.py, docs/_replay.py --check: 24/31 exact reading words, 77.4%; 149/155 exact letters, 96.1%; 0 unmarked diffs) and statistical controls (control.py: Ctrl 1 z=+10.70, 0/2000; Ctrl 2 z=+14.81, 0/25 on fr-modern.o5.sp). These are the contributor's counts; the strict count of the review (2 January 2027) is 25 of 32 words.",
    "result": "worked"
   }
  ],
@@ -145,7 +145,7 @@
   "validation": {
    "date": "2027-01-01",
    "verdict": "pass",
-   "notes": "Joint 25-letter Caesar shift (+6, omitting w) over 155 ciphertext letters across two notices (24/31 exact reading words, 149/155 exact letters); Ctrl 1 (2000 random keys) z=+10.70 (0/2000) on fr-modern.o5.sp and z=+7.88 (0/2000) on fr-modern.o4.ns; Ctrl 2 (25 matched gibberish ciphertexts via SA) z=+14.81 (0/25) on fr-modern.o5.sp."
+   "notes": "Joint 25-letter Caesar shift (+6, omitting w) over 155 ciphertext letters across two notices (25/32 words, 149/155 exact letters); Ctrl 1 (2000 random keys) z=+10.70 (0/2000) on fr-modern.o5.sp and z=+7.88 (0/2000) on fr-modern.o4.ns; Ctrl 2 (25 matched gibberish ciphertexts via SA) z=+14.81 (0/25) on fr-modern.o5.sp."
   },
   "provenance": "contributed",
   "credits": [
@@ -160,9 +160,8 @@
     "who": "joaocpst-code",
     "role": "new cipher with solution",
     "date": "2027-01-01",
-    "source": "https://github.com/joaocpst-code",
-    "note": "Discovery, 2x BnF scan verification, ciphertext-only key recovery, readings, translations, and statistical controls, with Antigravity; CC BY 4.0 (data/docs) / MIT (scripts).",
-    "published": true
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/6058",
+    "note": "Discovery, 2x BnF scan verification, ciphertext-only key recovery, readings, translations, and statistical controls, with Antigravity; CC BY 4.0 (data/docs) / MIT (scripts)."
    }
   ],
   "gaps": [
@@ -174,7 +173,14 @@
   ],
   "texts": [
    {
-    "doc": "1900-10-27", "reading_review": {"grade": "B", "by": "PR review of #6058 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2027-01-02", "note": "Two clear sentences (glad you are better, when can you write), but 4 of 15 words have a wrong or missing letter; 11 of 15 words, read in part."},
+    "doc": "1900-10-27",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #6058 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2027-01-02",
+     "note": "Two clear sentences (glad you are better, when can you write), but 4 of 15 words have a wrong or missing letter; 11 of 15 words, read in part."
+    },
     "label": "27 October 1900 (G.P.)",
     "transcription": "transcription.txt",
     "decryption": "decryption.txt",
@@ -188,7 +194,14 @@
     "summary": "Happy to hear you are better, darling; asks when you can write and sends kisses."
    },
    {
-    "doc": "1901-02-23", "reading_review": {"grade": "A", "by": "PR review of #6058 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2027-01-02", "note": "Read whole: clear short French, why no news, nothing at the poste restante; 14 of 17 words."},
+    "doc": "1901-02-23",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #6058 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2027-01-02",
+     "note": "Read whole: clear short French, why no news, nothing at the poste restante; 14 of 17 words."
+    },
     "label": "23 February 1901 (P. G.)",
     "transcription": "transcription.txt",
     "decryption": "decryption.txt",

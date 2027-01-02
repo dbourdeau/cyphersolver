@@ -133,6 +133,14 @@ The full list is `verification/print_2026-12-22/print_vs_key.tsv`.
 - F. H. Schubert, *Ludwig Camerarius 1573-1651* (1955), was not seen.
 - targets/camerarius1630 (Camerarius to Gustavus Adolphus) uses another system.
 
+## A letter of October 1626 in the same table (issue #6012, 1 January 2027; note only, no value or count changed)
+
+Camerarius to the Swedish chancellor, 1 October 1626 (*Kal. Octobris stilo loci*). Copy: BNE Mss/2358, ff. 164r-165v (the numbers are on f. 164v). Printed with the meaning of most numbers in *Ludovici Camerarii ... Epistolae nuper post pugnam maritimam in Suedica navi captae* (1627), p. 10 ([BSB bsb11298520, image 18](https://www.digitale-sammlungen.de/en/view/bsb11298520?page=18)). Found by Carlos Ortega (coforfe) with Claude. It settles the lead held in `research/hunt_2026-12-22/inventories/held.json`.
+
+- The three glossed runs agree with `key.tsv`: *consilirio* (the numbers leave out the *a* of *Consiliario*), *estin*, *aula*.
+- The fourth run has no meaning printed over it: 16 81 48 75 32 70 1 41 73 5 88 62 93 = *virtenbergici*, so "qui est in aula Virtenbergici" (who is at the Württemberg court). With it 16 = *v*, a number that the edition of 1881 does not use, has one witness, from the word and not from a gloss.
+- The review read page 10 of the print on the library's image and decoded all 32 numbers. The Madrid copy was not opened in the review; the contributor saw 30 numbers in it, with 20 for 10 and 18 for 13.
+
 ## Transcription doubts
 - 85 numbers lost (page edges, gutters, blots) or not legible (R5056 p. 3, R5058 p. 5, R5062 p. 6, R5068 p. 1 are out of focus) - read: ?; checked: image (two readers), decode, print; the number used is the print's, named run by run in `runs.tsv`.
 - 25 places in legible numbers where the photograph seems to show another number than the print - read: the copy's number; checked: image, decode, print; e.g. R5055 run 12, third number 44, print 14 (*rex*: copy right); R5053 run 28, third number 57, print 77 (*Saxonia*: print right). Some stand on blurred pages and may still be misreadings (marked "~"); all are in the note column of `runs.tsv`.

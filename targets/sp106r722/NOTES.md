@@ -106,6 +106,23 @@ Re-reading all 48 lines of `R722` directly against `IMG_R722_I4122_P1`–`I4124_
 - `R684 p. 2` (`I4025`) is the missing final page (`278–599`) of `R667`'s four-column grid (`200–577`). Combined (`hatai/r667_r684_counts.tsv`), they give **138 active codes / 631 bare occurrences** across `R722` and a second, unimaged letter in the same cipher (`φ`, indexed alongside `R722` on `R703 p. 2` for lines `1..26+`).
 - **22 verbatim fragments of `φ` (103 bare tokens)** were extracted from `R684 p. 1`, `R720 p. 2`, `R661 p. 2`, and `R656 p. 1` (`hatai/phi_fragments.txt`). Combining `R722` bare segments with `φ` (481 bare tokens, 113 types, 405 pairs) raises the bigram repeat Z-score from `+6.06` to **`+8.72`** (exceeding `R664`'s `+8.30`), with 4 shared bigrams across the two letters (`245 244`, `293 536`, `297 275`, `367 293`).
 
+### 3a. More of the second letter on R657 (issue #6018, Mikael Hammarlind, 1 Jan 2027)
+DECODE R657 (images P3, P5, P7), until now filed with [`sp106r725`](../sp106r725/NOTES.md) only, has lines of this code numbered 45 to 70. Five
+sequences that he gives were compared with `hatai/phi_fragments.txt` (base numbers, marks left out) and agree:
+
+| R657 | phi | groups | R657 line minus phi line |
+|---|---|---|---|
+| P5 l. 45 | l. 1 | 367 293 247 393 297 | 44 |
+| P5 l. 45 | l. 2 | 320 493 427 495 377 | 43 |
+| P5 l. 53 | l. 9 | 297 293 217 | 44 |
+| P7 l. 65 | l. 21 | 369 232 347 378 232 | 44 |
+| P7 l. 68 | l. 24 | 526 293 536 540 | 44 |
+
+R703 p. 2 counts the lines of R722 to 44 and then phi from 1, so the codebreaker may have numbered both texts through on R657. That
+is an inference. By his count the R657 fragments hold 144 different three-group sequences, 123 of them neither in phi nor in R722;
+not checked here, because the fragments are not posted. With them phi would be much longer than the 103 groups above, and the solver
+of section 5 should be run again. R657 is not among the eleven records re-examined on 31 December.
+
 ### 4. Partial key extensions and refutations (`hatai/partial_key.tsv`)
 - **Confirmed by clear junction in `φ`**: `φ l.15` (`R684 p. 1`) reads `459 445 211 210 244 <il>` = *... vi-ve-ra il* (*viverà il*), confirming `209–213 = va–vu` and `244 = ra`.
 - **Newly extracted from `R667 pp. 1, 3`**: `444–447 = ta, te, ti, to` and `544–547 = tra, tre, tri, tro` (aligned at `+200/+300` with `244–248 = ra–ru`; `444–447 = ta–to` beats the earlier `R701 p. 3` guess `444 = ti, 445 = to` by `+23.0` PT points), `249–250 = ma, me`, `515–519 = stra–stru`, `520–524 = sc-/scia-`, `525 = il`, `526 = in`, `404 = e`, `313 = con`, `314 = non`, and `283 = to` (L01–02 `510 283` = *sta-to*, rank 1/66 in `serr_n4`). Leave-one-block-out validation on 26-letter Serristori 1554 4-grams confirms `510–514 = sta–stu` (rank 1/24), `231–235 = sa–su` (rank 2/24), `244–248 = ra–ru` (rank 4/24), `375–379 = da–du` (rank 5/24), and `366–370 = la–lu` (rank 9/24).

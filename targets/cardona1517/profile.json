@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "MSS/20210/11/1",
-   "read": "not read",
+   "read": "read",
    "shelfmark": "Madrid, BNE, MSS/20210/11/1 (BNE Digital bdh0000173169)",
    "date": "5 Oct 1517",
    "year": 1517,
@@ -17,24 +17,24 @@
     "location": [
      "none"
     ],
-    "source": "No decipherment on the pages; no edition or study found (BNE record cites none; web search 4 Nov 2026)."
+    "source": "No decipherment on the pages; no edition or study found (BNE record cites none; web search 4 Nov 2026; the contributor of 1 Jan 2027 found none either)."
    },
    "length": {
-    "tokens": 1260,
+    "tokens": 1279,
     "unit": "mixed",
     "measured": true,
-    "file": "transcription/a_transcription.txt"
+    "file": "transcription"
    },
    "transcription": {
     "by": "llm from images",
-    "source": "BNE Digital bdh0000173169, PDF images (about 1,070 px per page)",
-    "image_quality": "fair",
-    "notes": "Labels checked on the images for the frequent confusions; frame marks counted."
+    "source": "BNE Digital bdh0000173169, viewer, openings about 6,200 px wide",
+    "image_quality": "good",
+    "notes": "Second copy, 1 January 2027, by an AI reader that knew the key of November 2026 (issue #6046). The first copy, from images of about 1,070 px per page, is in old/transcription. The review compared the two copies but did not open the images. Length without the line labels; ornaments and one blot are counted; 1517 is the files a, b and c."
    }
   },
   {
    "id": "MSS/20210/11/4",
-   "read": "not read",
+   "read": "read",
    "shelfmark": "Madrid, BNE, MSS/20210/11/4 (BNE Digital bdh0000173169)",
    "date": "18 Jun 1520",
    "year": 1520,
@@ -46,19 +46,19 @@
     "location": [
      "none"
     ],
-    "source": "No decipherment on the pages; no edition or study found (BNE record cites none; web search 4 Nov 2026)."
+    "source": "No decipherment on the pages; no edition or study found (BNE record cites none; web search 4 Nov 2026; the contributor of 1 Jan 2027 found none either)."
    },
    "length": {
-    "tokens": 403,
+    "tokens": 409,
     "unit": "mixed",
     "measured": true,
-    "file": "transcription/d_transcription.txt"
+    "file": "transcription/d.txt"
    },
    "transcription": {
     "by": "llm from images",
-    "source": "BNE Digital bdh0000173169, PDF images (about 1,070 px per page)",
-    "image_quality": "fair",
-    "notes": "Labels checked on the images for the frequent confusions; frame marks counted."
+    "source": "BNE Digital bdh0000173169, viewer, openings about 6,200 px wide",
+    "image_quality": "good",
+    "notes": "Second copy, 1 January 2027, by an AI reader that knew the key of November 2026 (issue #6046). The first copy, from images of about 1,070 px per page, is in old/transcription. The review compared the two copies but did not open the images. Length without the line labels; ornaments and one blot are counted."
    }
   }
  ],
@@ -66,9 +66,9 @@
   "types": [
    "nomenclator"
   ],
-  "summary": "Aragonese chancery nomenclator of the family of Lannoy's Naples cipher (Kolosova 2017): homophonic letter signs (about 60 in use, some for letter pairs; capital E = rr) and three-letter CVC code groups (initials f g m n p r s t z) for whole words. The initial and final letter of a group fix the first letter of its word. One table for 1517 and 1520.",
+  "summary": "Aragonese chancery nomenclator of the family of Lannoy's Naples cipher (Kolosova 2017): homophonic letter signs (52 in use, 45 of them firm, one for rr and one for ll), five ornaments with no value at the ends of the passages, and groups of two or three letters for whole words. The groups follow the alphabet: the first letter of a group gives the stretch (r a-b, s c-d, t d-f, p f-h, f i-n, g n-p, m p-r, n s-t, z u-y) and the last letter the order inside it. One table for 1517 and 1520.",
   "symbol_kind": "letters and symbols",
-  "distinct_symbols": 191,
+  "distinct_symbols": 190,
   "diacritics": "unknown",
   "homophones": {
    "used": true
@@ -83,13 +83,13 @@
    ]
   },
   "nulls": {
-   "present": "unknown"
+   "present": true
   },
-  "key_order": "partly alphabetical",
+  "key_order": "alphabetical",
   "word_division": "none",
   "doubled_letters": "unknown",
   "sibling_key": "Not the 1511-12 or 1515 Vich tables (vich1511, vich1515); not Lannoy's 1522-27 table (Kolosova 2017). Candidate: BRAH 9/15 ff. 1-6 'Cifra del visorrey' (DECODE R9815-R9820), not compared (restricted images).",
-  "notes": "Each cipher piece opens and closes with frame marks (ratio, D, P#, =, S°). 1,663 tokens: 706 code-group tokens (115 types), 957 sign tokens (76 types)."
+  "notes": "1,688 signs: 737 groups (131 types), 907 letter signs, 43 ornaments, one blot. 57 of the 73 group types of 1520 are also in the letter of 1517."
  },
  "conditions": {
   "prior_solution": {
@@ -100,7 +100,7 @@
    "images"
   ],
   "attack": "ciphertext-only",
-  "human_role": "Michael Brackx chose the target and the leads to pursue, solved the BNE and Google Books CAPTCHAs, downloaded the Kolosova thesis, and asked for the controls; the joint annealer is his (vich1515).",
+  "human_role": "Michael Brackx chose the target and the leads to pursue, solved the BNE and Google Books CAPTCHAs, downloaded the Kolosova thesis, and asked for the controls; the joint annealer is his (vich1515). Carlos Ortega (issue #6046) did the second copy, the corrected key and the reading with an AI model (Claude).",
   "tools": [
    "scripts/wsa5.c, scripts/real5.py (joint annealer with class rule)",
    "scripts/build_lm_chancery.py",
@@ -109,9 +109,9 @@
   "models": [
    "claude-opus-5-5"
   ],
-  "sessions": 2,
+  "sessions": "unknown",
   "first_date": "2026-11-04",
-  "last_date": "2026-11-05"
+  "last_date": "2027-01-01"
  },
  "solution": [
   {
@@ -185,42 +185,91 @@
    "what": "Rounds 2-5 (firm values fixed, rest re-annealed) alternating with reading by context; E/EO/ε/o+ settled on the images; Borghese Petrucci (1517) and Giampaolo Baglioni (1520) confirm the key.",
    "result": "partial"
   },
-  {"date": "2026-11-04", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 1517 tokens, 132 types, es-golden-age order 4: reading -1.956 per letter; random keys -3.403 (z 8.9); key annealed onto shuffled ciphertext best -2.366 (mean -2.402, z 17.7); annealer on the real text -2.199. Verdict: pass.", "result": "worked"}
+  {
+   "date": "2026-11-04",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Statistical test of the first key: 1517 tokens, 132 types, es-golden-age order 4: reading -1.956 per letter; random keys -3.403 (z 8.9); key annealed onto shuffled ciphertext best -2.366 (mean -2.402, z 17.7); annealer on the real text -2.199. Verdict: pass.",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "transcription",
+   "what": "All 80 lines copied again from the viewer at about 6,200 px per opening (Carlos Ortega with Claude, issue #6046), knowing the first key. Pairs that had been one are kept apart: tum and tun, tox and top, tex and tep, roq and roj.",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "reading",
+   "technique": [
+    "contextual inference"
+   ],
+   "what": "Key corrected from the new copy: five marks are ornaments, T is y, x with two bars is v, and the commonest groups change their sense (zok vuestra alteza, zen fus vuestra magestad, gao papa). The groups turned out to follow the alphabet; two values (nag, gnd) were changed on seeing this. All four blocks read.",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-02",
+   "kind": "verification",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Review of issue #6046 with its own script: the first letter of a group explains 0.987 of the initials of 81 firm groups (nag and gnd left out); best of 2,000 shuffles 0.338. Words counted again: 762 of 827 whole, against 772 by the contributor.",
+   "result": "worked"
+  },
+  {"date": "2027-01-01", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 1627 tokens, 133 types, es-golden-age order 4: reading -1.897 per letter; random keys -3.23 (z 9.8); key annealed onto shuffled ciphertext best -2.389 (mean -2.399, z 55.6); annealer on the real text -2.213. Verdict: pass.", "result": "worked"}
  ],
- "outcome": {"validation": {"date": "2026-11-04", "model": "es-golden-age", "file": "validation.tsv", "tokens": 1517, "types": 132, "tokens_per_type": 11.49, "score": -1.956, "nulls": {"random keys": {"n": 200, "mean": -3.403, "sd": 0.162, "max": -3.049, "z": 8.9, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -2.402, "sd": 0.025, "max": -2.366, "z": 17.7, "p": 0.1429}}, "power": -2.199, "verdict": "pass", "notes": "claimed per-occurrence score -1.956; polyphony 0.0; 119 unread tokens left out; annealer on the real text from random keys reached -2.199"}, 
+ "outcome": {"validation": {"date": "2027-01-01", "model": "es-golden-age", "file": "validation.tsv", "tokens": 1627, "types": 133, "tokens_per_type": 12.23, "score": -1.897, "nulls": {"random keys": {"n": 200, "mean": -3.23, "sd": 0.136, "max": -2.898, "z": 9.8, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -2.399, "sd": 0.009, "max": -2.389, "z": 55.6, "p": 0.1429}}, "power": -2.213, "verdict": "pass", "notes": "claimed per-occurrence score -1.897; polyphony 0.0; 61 unread tokens left out; annealer on the real text from random keys reached -2.213"}, 
   "method": "key recovered from ciphertext-only",
-  "method_basis": "Sign alphabet recovered without a crib by the joint annealer of vich1515 extended with Lannoy's class rule and whole-word code options; code groups by a chancery model and context; a final context pass overruled two unanimous sign values (A ll, ll e). Confirmed by two historical names (Borghese Petrucci, Giampaolo Baglioni). No external plaintext used.",
+  "method_basis": "The key was first recovered by Michael Brackx from the signs alone, with a joint annealer, the class rule of Lannoy's key and whole-word options (November 2026). Carlos Ortega corrected it from a new copy of the same signs and from the sense, on 1 January 2027. No clear text or outside key was used. The alphabetical order of the groups confirms it.",
   "contribution": [
+   "transcription",
    "key recovered",
-   "decipherment with ambiguous key"
+   "key extended or corrected"
   ],
-  "class": "not read",
-  "key": "partial",
+  "class": "read",
+  "key": "recovered",
   "verification": ["matched control", "historical consistency", "statistical test"],
   "gaps": [
    {
-    "item": "22 code types without a value and 12 doubtful (most once or twice; commonest open: gie 3 tokens; probably names: 'las cosas de nac y feg'; doubtful gnd 'mes' reads in neither context)",
-    "blocker": "no-key-material",
-    "detail": "BRAH 9/15 ff. 1-6 (DECODE R9815-R9820) is the candidate key; its images need DECODE access"
+    "item": "Ten words with no value: the groups nuf (3 times), fel (twice), ter, fuy, per, ric, nir, zuc; the surname of Francisco in D01 is one of them",
+    "blocker": "open-codes",
+    "detail": "Each stands in one to three places and the sentence allows more than one word."
    },
    {
-    "item": "rare signs = c# 7+ S ^L# (1-7 tokens); o+ possibly two shapes",
-    "blocker": "needs-physical-access",
-    "detail": "1,070 px images; small signs hard to separate"
+    "item": "50 words that rest on a group or sign used once, or on the sense (one of them, suyos in C25, has a supplied letter)",
+    "blocker": "open-codes",
+    "detail": "Most fit the alphabetical order of the key, but no second place tests them."
    },
    {
-    "item": "garbled runs A09, C18, D07; fax read esto (C16) or cardenales (D03, A11)",
-    "blocker": "needs-physical-access",
-    "detail": "the published scan (about 1,070 px) is the largest available; recheck on a better image from the BNE"
+    "item": "Five corrected words: por (C05), ocusosos (C08), va (C16), huuo (C18, a blot), acabado (D11)",
+    "blocker": "illegible",
+    "detail": "Slips of the clerk, or a blot; looked at by the contributor at about 6,200 px per opening."
    }
   ],
-  "notes": "Status report #262 and update; decoded, not read: long passages read but most sentences have holes.",
+  "notes": "Was \"decoded, not read\" from 4 November 2026 to 2 January 2027, with a key that took vuestra magestad for el papa and vuestra alteza for los. The first version is in old/.",
   "credits": [
    {
     "who": "brackx",
     "role": "solution",
-    "note": "transcription, key recovered ciphertext-only (with Claude Code / Claude Opus 5.5), reading by context",
-   "source": "https://github.com/dbourdeau/cyphersolver/issues/262 and pull request #264"
+    "note": "first transcription and first key, recovered from the ciphertext alone (with Claude Code / Claude Opus 5.5)",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/262 and pull request #264"
+   },
+   {
+    "who": "coforfe",
+    "role": "key corrected",
+    "date": "2027-01-01",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/6046",
+    "note": "with Claude"
+   },
+   {
+    "who": "coforfe",
+    "role": "solution",
+    "date": "2027-01-01",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/6046",
+    "note": "new copy of all signs; all four passages read, with Claude. Text CC BY 4.0."
    }
   ],
   "provenance": "contributed",
@@ -228,51 +277,101 @@
    {
     "doc": "MSS/20210/11/1",
     "label": "block A, 5 Oct 1517 (22 lines)",
-    "transcription": "transcription/a_transcription.txt",
-    "decryption": "decryption/decode.txt",
-    "reading": "decryption/reading.md",
-    "translation": "decryption/reading.md",
+    "transcription": "transcription/a.txt",
+    "decryption": "decryption/a.txt",
+    "reading": "reading/a.md",
+    "translation": "translation/a.md",
     "language": "es",
-    "state": "decoded, not read",
-    "summary": "Troops and Rome: news reported from Rome, Gaeta, the cost and the discharge of fifty men (lances?)."
+    "state": "read",
+    "read_share": 0.8844,
+    "cipher_words": 225,
+    "holes": 26,
+    "floor_used": false,
+    "summary": "Papers of the queen; what to do if Count Pedro Navarro comes into a port of the kingdom; Gaeta, and fifty men dismissed.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #6046 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2027-01-02",
+     "note": "Connected Spanish, 26 scattered gaps. No person has checked it."
+    }
    },
    {
     "doc": "MSS/20210/11/1",
     "label": "block B, 5 Oct 1517 (11 lines)",
-    "transcription": "transcription/b_transcription.txt",
-    "decryption": "decryption/decode.txt",
-    "reading": "decryption/reading.md",
-    "translation": "decryption/reading.md",
+    "transcription": "transcription/b.txt",
+    "decryption": "decryption/b.txt",
+    "reading": "reading/b.md",
+    "translation": "translation/b.md",
     "language": "es",
-    "state": "decoded, not read",
-    "summary": "The troops cannot be kept or paid; the impossibility of it; a prison emptied."
+    "state": "read",
+    "read_share": 0.9505,
+    "cipher_words": 101,
+    "holes": 5,
+    "floor_used": false,
+    "summary": "The pope has got rid of unpaid infantry by sending it into the kingdom of Naples; Cardona asks how he is to pay it.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #6046 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2027-01-02",
+     "note": "Connected Spanish, 5 gaps; it runs on from the clear text at B01 and B04. No person has checked it."
+    }
    },
    {
     "doc": "MSS/20210/11/1",
     "label": "block C, 5 Oct 1517 (28 lines)",
-    "transcription": "transcription/c_transcription.txt",
-    "decryption": "decryption/decode.txt",
-    "reading": "decryption/reading.md",
-    "translation": "decryption/reading.md",
+    "transcription": "transcription/c.txt",
+    "decryption": "decryption/c.txt",
+    "reading": "reading/c.md",
+    "translation": "translation/c.md",
     "language": "es",
-    "state": "decoded, not read",
-    "summary": "No money to keep the infantry; the Pope; Borghese Petrucci, brother of the executed cardinal, wishes to live and die under the Pope's protection."
+    "state": "read",
+    "read_share": 0.9327,
+    "cipher_words": 297,
+    "holes": 20,
+    "floor_used": false,
+    "summary": "How to keep the infantry and give it something to do; Borghese Petrucci of Siena wishes to live and die under the protection of the king.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #6046 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2027-01-02",
+     "note": "Connected Spanish, 20 gaps; it runs on from the clear text at C01. No person has checked it."
+    }
    },
    {
     "doc": "MSS/20210/11/4",
     "label": "block D, 18 Jun 1520 (19 lines)",
-    "transcription": "transcription/d_transcription.txt",
-    "decryption": "decryption/decode.txt",
-    "reading": "decryption/reading.md",
-    "translation": "decryption/reading.md",
+    "transcription": "transcription/d.txt",
+    "decryption": "decryption/d.txt",
+    "reading": "reading/d.md",
+    "translation": "translation/d.md",
     "language": "es",
-    "state": "decoded, not read",
-    "summary": "Proceedings and sentence in Rome after the beheading of Giampaolo Baglioni ('[Io]han Paulo Ballón'); a Neapolitan parlamento; the pay."
+    "state": "read",
+    "read_share": 0.9314,
+    "cipher_words": 204,
+    "holes": 14,
+    "floor_used": false,
+    "summary": "A lawsuit with the duchess of Terranova; a dispute in the Abruzzi; the son of Giampaolo Baglioni, whose father was beheaded, wants to go to the king.",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #6046 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2027-01-02",
+     "note": "Connected Spanish, but some sentences break at names and nouns that are not read (D01-D06). No person has checked it."
+    }
    }
   ],
-  "key_file": "key/key.tsv",
-  "fraction_read": 0.75,
+  "key_file": "key.tsv",
+  "fraction_read": 0.921,
   "fraction_read_method": "measured",
-  "fraction_read_source": "decryption/reading.md (draft 4) against decryption/decode.txt: 2,162 letters read as sense (doubtful words and holes excluded) of about 2,890 plaintext letters (decoded letters plus unread code tokens at about 5 letters); docs/_check_reading.py clean sentence share 0.486."
+  "fraction_read_source": "words.txt, counted by scripts/count.py: 762 of 827 cipher words (A 199 of 225, B 96 of 101, C 277 of 297, D 190 of 204). \"Vuestra alteza\", one group, is two words.",
+  "fraction_read_unit": "words",
+  "codes_open": {
+   "open": 8,
+   "total": 131,
+   "tokens_open": 11
+  }
  }
 }

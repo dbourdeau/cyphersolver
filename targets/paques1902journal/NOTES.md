@@ -56,7 +56,8 @@ Two additional tokens (`jmadf` -> `deprt` = `dép(a)rt`, `Tngfv` -> `Listn` = `L
 
 ## Remaining gaps
 
-- none: every word is read; the 6 compositor-slip words are marked in square brackets in `reading.md`.
+- *red*, *r'mgf*, *nyfmjden*, *mthn.*, *nvfmvfnzg*, *bzvsnevbm.* - blocker: illegible; wrong or missing letters on the sheet, printed once. They are in square brackets in `reading.md`.
+- *jmadf* (*deprt* for *départ*) and *Tngfv* (*Listn*, perhaps the name *Liston*) - blocker: illegible; a letter inside the word is left out.
 
 ## Escalation
 
@@ -65,8 +66,8 @@ Two additional tokens (`jmadf` -> `deprt` = `dép(a)rt`, `Tngfv` -> `Listn` = `L
 - [x] known-keys: checked against all 116 `targets/*/key.json` files in this repository (maximum overlap 5/19).
 - [x] print: checked `targets/`, `research/`, Müller's *Le Figaro* list, and GitHub PRs/issues on `dbourdeau/cyphersolver` (0 collisions).
 - [x] key-rebuild: all 19 occurring ciphertext letters of the bijection are uniquely determined.
-- [n/a] retry: nothing is open.
+- [x] retry: the misprinted words were looked at again on the scan at four times enlargement; they stand as printed.
 
 ## Credit
 
-- João Costa (`joaocpst-code`, https://github.com/joaocpst-code), Independent Researcher, with Antigravity: 4x BnF scan verification, ciphertext-only key recovery, reading, translation, and replay/control scripts (CC BY 4.0 for data/docs; MIT for scripts).
+- João Costa (`joaocpst-code`, https://github.com/joaocpst-code), Independent Researcher, with Antigravity: 4x BnF scan verification, ciphertext-only key recovery, reading, translation, and replay/control scripts (CC BY 4.0 for data/docs; MIT for scripts); pull request #6050.

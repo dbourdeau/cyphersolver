@@ -57,10 +57,10 @@
  },
  "conditions": {
   "prior_solution": {
-   "exists": "no",
-   "found": "not found",
+   "exists": "partial",
+   "found": "after reading",
    "used": false,
-   "where": "No earlier reading found in this repository, on Didier Müller's Le Figaro list, in open GitHub issues/PRs, or on the web."
+   "where": "The project's review of French newspaper notices: shift and near-readable machine text (rows 10335 of research/audit_2026-12-13_french_shifts/review.tsv). No reading there. The contributor says the work was done from the ciphertext alone."
   },
   "attack": "ciphertext-only",
   "inputs": [
@@ -89,7 +89,7 @@
   {
    "date": "2027-01-01",
    "kind": "verification",
-   "what": "Deterministic replay (check.py, docs/_replay.py --check: 173/187 exact reading words, 92.5%; 732/747 exact letters, 98.0%; 0 unmarked diffs) and statistical controls (control.py: Ctrl 1 z=+10.79, 0/2000; Ctrl 2 z=+44.69, 0/25 on fr-modern.o5.sp).",
+   "what": "Deterministic replay (check.py, docs/_replay.py --check: 173/187 exact reading words, 92.5%; 732/747 exact letters, 98.0%; 0 unmarked diffs) and statistical controls (control.py: Ctrl 1 z=+10.79, 0/2000; Ctrl 2 z=+44.69, 0/25 on fr-modern.o5.sp). These are the contributor's counts; the strict count of the review (2 January 2027) is 171 of 187 words.",
    "result": "worked"
   }
  ],
@@ -116,7 +116,7 @@
   "validation": {
    "date": "2027-01-01",
    "verdict": "pass",
-   "notes": "25-letter Caesar shift (+7, omitting w) over 747 ciphertext letters (173/187 exact reading words, 732/747 exact letters); Ctrl 1 (2000 random keys) z=+10.79 (0/2000) on fr-modern.o5.sp and z=+8.74 (0/2000) on fr-modern.o4.ns; Ctrl 2 (25 matched gibberish ciphertexts via SA) z=+44.69 (0/25) on fr-modern.o5.sp."
+   "notes": "25-letter Caesar shift (+7, omitting w) over 747 ciphertext letters (171/187 words, 732/747 exact letters); Ctrl 1 (2000 random keys) z=+10.79 (0/2000) on fr-modern.o5.sp and z=+8.74 (0/2000) on fr-modern.o4.ns; Ctrl 2 (25 matched gibberish ciphertexts via SA) z=+44.69 (0/25) on fr-modern.o5.sp."
   },
   "provenance": "contributed",
   "credits": [
@@ -131,21 +131,27 @@
     "who": "joaocpst-code",
     "role": "new cipher with solution",
     "date": "2027-01-01",
-    "source": "https://github.com/joaocpst-code",
-    "note": "Discovery, 2x BnF scan verification, ciphertext-only key recovery, reading, translation, and statistical controls, with Antigravity; CC BY 4.0 (data/docs) / MIT (scripts).",
-    "published": true
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/6057",
+    "note": "Discovery, 2x BnF scan verification, ciphertext-only key recovery, reading, translation, and statistical controls, with Antigravity; CC BY 4.0 (data/docs) / MIT (scripts)."
    }
   ],
   "gaps": [
    {
-    "item": "14 marked compositor/writer slips (e.g. alczlce -> seureux, xhz -> par, unenciphered de, inverted u/n in pnlexspjhisl, uzlmmlz, ivznl)",
+    "item": "16 marked compositor/writer slips (e.g. alczlce -> seureux, xhz -> par, unenciphered de, inverted u/n in pnlexspjhisl, uzlmmlz, ivznl)",
     "blocker": "illegible",
     "detail": "minor single-letter typesetter/writer errors in the printed notice, all marked in square brackets in reading.md"
    }
   ],
   "texts": [
    {
-    "doc": "1897-02-13", "reading_review": {"grade": "A", "by": "PR review of #6057 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2027-01-02", "note": "Read whole: a long connected love letter; 171 of 187 words, holes are single wrong letters."},
+    "doc": "1897-02-13",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #6057 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2027-01-02",
+     "note": "Read whole: a long connected love letter; 171 of 187 words, holes are single wrong letters."
+    },
     "label": "13 February 1897",
     "transcription": "transcription.txt",
     "decryption": "decryption.txt",
