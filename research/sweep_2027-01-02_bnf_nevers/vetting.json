@@ -1,0 +1,44 @@
+{
+ "12927": {
+  "date": "2027-01-02",
+  "by": "Daniel Bourdeau, with Claude Opus 5.6 (sweep of 2 Jan 2027)",
+  "seen": {
+   "kind": "scan",
+   "where": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/CDLIV/Copiadores/Ministro-I/1/Libro1/3/CDLIV.Copiadores.Ministro-I.1.Libro1.3.0001.jpg",
+   "extent": "One page, 27 June 1893, 11 lines. A second cable to the same address, 28 June 1893, is Libro1.18 (four lines), also seen.",
+   "cipher": "Code words inside plain English: 'Edwin jabler to Camacho and reuters amethyst idioticon will timidity ... embalm on fervour montagne and wetshod chantage session next slipshod ... anatomist'. No decipherment on the page. The 28 June page: 'Charles accablant cherub second contexture signed jocose ... pospongano 312 Lbs. joker next', also bare."
+  },
+  "prior_art": {
+   "decode": "DECODE search for 'Limantour' on 2 Jan 2027: no records found.",
+   "tomokiyo": "No Limantour or Caslob in the repository's copies of Cryptiana pages (unsolved.htm and the French series); his site was not reopened for this cable.",
+   "lasry": "Earlier passes over his GL.htm list recorded no Limantour item (catalogue 11422, 11956). Not reopened for this cable.",
+   "edition": "No printed edition of the 1893 letter-book is known to the project; Limantour's memoirs were not opened.",
+   "literature": "Web search of 2 Jan 2027 for Caslob, Cassel, Limantour and June 1893: nothing on the cable or its code."
+  },
+  "key_check": "targets/limantour1893 finds 6 of 22 code words in Miller's code of 1882 and calls it a separate code from the Frankfurt one. None of 14 words tried (idioticon, amethyst, montagne, saffron, embalm, wetshod, chantage, slipshod, anatomist, pedagogue, sprained, jabler, timidity, shrinker) is in the tables of targets/nunez1899 or the limantour targets. The ABC Code, 4th edition, holds 11 of 12 rarer words of the 28 June cable, but its phrases make no sense taken literally (hunt of 21 Dec 2026); it was not tried on the 27 June words.",
+  "key_held": "None known to fit. ABC Code, 4th edition (archive.org abcuniversalco00clau), is the first book to test, with a shift.",
+  "duplicates": "known.py on 'Libro1.3' and 'idioticon': only this lead and mentions in targets/limantour1893. Catalogue 10821, 10822 and 11422 are other cables to Caslob (August 1893, February 1894); a shared code is not shown. Copybook pages 2 and 4 are unrelated clear letters of the same day.",
+  "searches": [
+   {
+    "query": "\"Caslob\" London cable address Ernest Cassel Limantour Camacho June 1893 telegram code",
+    "result": "Newspaper cable columns of 1893; nothing on this cable"
+   },
+   {
+    "query": "DECODE: Limantour",
+    "result": "No records found"
+   },
+   {
+    "query": "known.py \"Libro1.3\" \"idioticon\"; word search of 14 code words in targets/nunez1899 and targets/limantour*",
+    "result": "Only this lead; no code word in the tables"
+   },
+   {
+    "query": "CEHM Libro1.2, Libro1.4, and Libro1.259 pages 1 and 3 (Limantour to Camacho, 10 July 1893)",
+    "result": "No clear copy of the cable. The 10 July letter discusses the Cassel negotiations; its other five pages were not read"
+   }
+  ],
+  "verdict": "open"
+ },
+ "12918": {
+  "unvetted": "DCXXI.5.528.1 (Amaya to Rosas, 3 July 1922) bears a pencil note that its translation is attached at the end ('véase traducción al final adjunta'), so it was deciphered at the time; the sheet itself is not online (page 2 gives 404). The other five letters of this lead were not opened on 2 Jan 2027. Next: split the row, and open those five at full size."
+ }
+}
