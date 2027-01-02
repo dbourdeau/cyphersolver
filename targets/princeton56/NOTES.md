@@ -34,6 +34,7 @@ A chant of the Ethiopian communion service. The record of d'Abbadie 96, f. 151r-
   runs of 5 or more 27 / 0 / 0.0, 5; of 4 or more 47 / 0 / 0.6, 9; of 3 or more 65 / 9 / 6.5, 24.
 - Runs of two prove little: 85 / 49 / 45, 62. So the 87 signs of `alignment.tsv`, which include pairs and single letters placed by hand, are a proposal, not a measured reading.
 - `align.py` (30 Dec 2026), the measured count: pieces of 3 or more signs, each allowed one letter of the chant left out and one shape slip from a fixed list (ሐ for ሠ, ስ for ክ, both seen in the transcription doubts below). Reversed 74 of 103, as written 27, 200 shuffles mean 23.5 and highest 41. Pieces of 4 or more: 60 / 0 / 4.1, highest 16. Pieces of 2 or more: 99 / 72 / 76.7, highest 90, so pairs are not counted. The rules let a piece match at a wrong place in the chant (b2 ውስቲ is ቀው + ክቲሁ, found at ውስተ); the shuffles have the same freedom. Output in `align_out.txt`.
+- `once.py` (2 Jan 2027), a stricter question: can the chant be laid out ONCE by the pieces, with no sign and no letter of the chant used twice? Best arrangement found by integer programming (2 or more signs a piece, one slip from the same list, each piece costs one sign). Reversed: 79 of 103 signs in 25 pieces, 61 of them in pieces of 3 or more; 15 of the 26 words of the chant complete. 200 shuffles: at most 57 signs, 22 in pieces of 3 or more, and 7 words; as written 51, 9 and 6 (`once_out.txt`). So the passage is this chant once through, in pieces. The pairs inside the 79 are still partly chance; the measured count stays 74.
 - Prior art: the library's description; two web searches (29 Dec 2026), which gave only the library records; nothing on this passage. The records of nos. 56 and 42 in the Beta maṣāḥǝft data do not mention backward writing.
 
 ## The order of the pieces
@@ -42,6 +43,8 @@ Taken together, the pieces cover the chant about once (some letters twice: ይ�
 
 The chant falls into short pieces, as if copied from a narrow column: ራዊተ መላእ | ክቲሁ ለመድ | ሐኔ ዓለም ይ | ቀውሙ ቅድ | ሜሁ ወይኬ | ልልዎ መላእ | ክት ዘእሳት መ | ንጦላዕቱ ለመ | ድሐኔ ዓለም | ... Several lines of the passage hold the end of one such piece and the beginning of another
 (b2 = ክቲሁ ለመድ + ቀው; a1 = ዓለም ይ + ሜሁ ወ; c2 = ይኬ + ዘእሳት መ; d1 = ክት + ንጦላዕቱ ለመ; d2 = ድሐኔ ዓለም + ሥጋሁ). No rule found yet that gives the order.
+
+2 Jan 2027: inside a line the piece on the LEFT of the page is often the earlier one by about a row of the chant: a1 ዓለም ይ before ሜሁ ወ, c1 ድሐኔ before ልልዎ መላ, c2 ይኬ before ዘእሳት መ, d2 ድሐኔ ዓለም before ሥጋሁ, d3 በእንተ before ቅዱስ, d5 ብጻሕ ቅድ before ንባእ. Six such pairs and none the other way; 3 of 200 shuffles do as well (`once.py`). Suggestive, not proved.
 
 ## The page that follows
 

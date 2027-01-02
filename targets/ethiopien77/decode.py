@@ -15,8 +15,8 @@ for l in lines:
     if not l: continue
     text+=l[:-1] if l.endswith('-') else l+' '
 toks=re.findall(r'[^\s፡፤።]+|[፤።]',text)
-# a name-like token that is not in the list (ሳ-ሜድ, perhaps ላሜድ or ሳምኬት miswritten) stays in its group as unknown
-UNK={'ሳሜድ'}
+# a name-like token that is not in the list would stay in its group as unknown (none since ሳሜድ was corrected to ላሜድ, 2 Jan 2027)
+UNK=set()
 groups=[];cur=[]
 for t in toks:
     t2=re.sub(r'[\[\]\(\)\?]','',t)
