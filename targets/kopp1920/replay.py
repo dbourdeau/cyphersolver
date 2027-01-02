@@ -81,7 +81,7 @@ def check_6645():
         rng.shuffle(perm)
         null.append(score(model.dec_col(ciphertext,perm)))
     observed=score(literal)
-    assert observed>max(null) and (count,len(lexical))==(46,97)
+    assert observed>max(null) and (count,len(lexical))==(47,97)
     print(f'{count}/{len(lexical)} strict lexical words; {len(ciphertext)} letters round-trip')
     print(f'LP4 {observed:.5f}; best of 2000 wrong keys {max(null):.5f}; z={(observed-np.mean(null))/np.std(null):.2f}')
     controls=json.loads((TARGET/'evidence/search-controls.json').read_text())

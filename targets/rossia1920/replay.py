@@ -1154,7 +1154,7 @@ def run_followup():
             assert grid[283:290] == '??budet'
             assert grid[452:493] == 'formaobme?atovarovnato?arynaoiotricaetsia'
             audit = rows(HERE / ident / 'alignment.tsv')
-            assert [sum(r['status'] == s for r in audit) for s in ('exact', 'corrected', 'unread')] == [36, 50, 12]
+            assert [sum(r['status'] == s for r in audit) for s in ('exact', 'corrected', 'unread')] == [37, 49, 12]
             assert sum(len(r['raw']) for r in audit if r['status'] == 'unread') == 74
             assert [r['reading'] for r in audit if r['start'] == '283'] == ['[?не]']
         if ident == '9504':

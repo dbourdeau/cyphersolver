@@ -1434,10 +1434,10 @@
    "transcription",
    "key recovered"
   ],
-  "fraction_read": 0.9059,
+  "fraction_read": 0.9065,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "1676 of 1850 cipher words over 37 telegrams: 179/194 in 5527 and 5653 (docs/_replay.py word count), 1491/1647 in the 34 telegrams merged on 15 Dec 2026 and 6/9 in 5785 (merged 17 Dec 2026 from PR #1893) (word audits, replay.py; a bracketed word is a hole). Losses of unknown extent are listed in NOTES.md and not counted.",
+  "fraction_read_source": "1677 of 1850 cipher words over 37 telegrams: 179/194 in 5527 and 5653 (docs/_replay.py word count), 1492/1647 in the 34 telegrams merged on 15 Dec 2026 and 6/9 in 5785 (merged 17 Dec 2026 from PR #1893) (word audits, replay.py; a bracketed word is a hole). Losses of unknown extent are listed in NOTES.md and not counted.",
   "verification": ["matched control", "statistical test"],
   "validation": {"date": "2026-12-17", "model": "es-modern", "file": "validation.tsv", "tokens": 9515, "types": 98, "tokens_per_type": 97.09, "score": -2.186, "nulls": {"random keys": {"n": 200, "mean": -7.929, "sd": 0.362, "max": -7.043, "z": 15.9, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -4.55, "sd": 0.016, "max": -4.534, "z": 144.5, "p": 0.1429}}, "power": -3.069, "verdict": "pass", "notes": "claimed per-occurrence score -2.259; polyphony 0.0; 36 unread tokens left out; annealer on the real text from random keys reached -3.069"},
   "provenance": "contributed",
@@ -2267,10 +2267,10 @@
     "reading": "telegrams/5970/reading.md",
     "translation": "telegrams/5970/translation.md",
     "cipher_markup": "⟦⟧",
-    "summary": "A Chapultepec telegram (the signature is cut off) reports that the enemy landed arms, ammunition and equipment near Acapulco, that Salgado expects more supplies to attack the port, and that the war transports Jesús Carranza and Pacífico have been ordered to patrol the coast from Manzanillo to Salina Cruz.",
+    "summary": "A Chapultepec telegram (the signature is cut off) reports that the enemy landed arms, ammunition and equipment near Acapulco, that Salgado expects more supplies to attack the port, and that the transports Guerrero, Jesús Carranza and Pacífico have been ordered to patrol the coast from Manzanillo to Salina Cruz.",
     "cipher_words": 63,
-    "holes": 18,
-    "read_share": 0.7143,
+    "holes": 17,
+    "read_share": 0.7302,
     "reading_review": {
      "grade": "A",
      "by": "Claude (write-up review)",
@@ -2621,7 +2621,7 @@
     "detail": "slip with no parallel: every sign is legible and the table gives a wrong letter; only another copy of the telegram (the other office’s copy, not among these scans) could show whose slip it is"
    },
    {
-    "item": "5970: tengk (tengo), conocipiento (conocimiento), enemiuo (enemigo), armamjntt (armamento), prisionemok (Prisioneros), ctmbates (combates), pmrtrechos (pertrechos), pestrechos (pertrechos), qye (que), transortes (transportes), guerrero (guerreros), jesvs (Jesús), caruanza (Carranza), sblgan (salgan), estricha (estricta), vigllancia (vigilancia)",
+    "item": "5970: tengk (tengo), conocipiento (conocimiento), enemiuo (enemigo), armamjntt (armamento), prisionemok (Prisioneros), ctmbates (combates), pmrtrechos (pertrechos), pestrechos (pertrechos), qye (que), transortes (transportes), jesvs (Jesús), caruanza (Carranza), sblgan (salgan), estricha (estricta), vigllancia (vigilancia)",
     "blocker": "needs-physical-access",
     "detail": "slip with no parallel: every sign is legible and the table gives a wrong letter; only another copy of the telegram (the other office’s copy, not among these scans) could show whose slip it is"
    },

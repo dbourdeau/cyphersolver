@@ -1,8 +1,8 @@
 # Recount of pavia1548 (Bishop of Pavia correspondence with Cosimo I, 1548-1554; seven documents) under PR #4889 / #4993.
 # Contemporary Florentine chancery decipherment slips on disk: texts/{263,643,136,160,502,505}/slip.txt
 # (ASF MdP 393 c. 262r, 399 cc. 642r-v, 424 c. 135r, 426 cc. 159r-v, 501r, 504r). MdP 391 c. 287r has no legible slip.
-# Key alone (words.tsv class=exact, primary values of key.tsv): 1,238 of 1,602 cipher words (77.3%, 364 holes).
-# With the six chancery slips (reviewed): 1,559 of 1,602 cipher words (97.3%, 43 holes): +321 counted across the six slipped
+# Key alone (words.tsv class=exact, primary values of key.tsv): 1,248 of 1,602 cipher words (77.9%, 354 holes).
+# With the six chancery slips (reviewed): 1,559 of 1,602 cipher words (97.3%, 43 holes): +311 counted across the six slipped
 # letters (263: 57/59, 643: 356/362, 136: 399/407, 160: 436/447, 502: 74/76, 505: 221/228); unslipped 287 stays 16/23 (7 holes).
 # Kept open (43): 7 on unslipped 287 plus 36 on the six slipped letters (all interlinear clerk insertions <...> and unmarked
 # caret insertions 160:293 and 136:163, all (?) uncertain slip words, all wording/preposition/number variants, 643:78 il from misread 37,
@@ -22,7 +22,6 @@ place	cipher_word	key_output	clear_word	source_line	context	decision	reason
 263:1	[Se]	{?}e	se	texts/263/slip.txt:3	r01 se <V. E.(?)> si sconciassi in accommodare il S.r di tutta la somma che li ha chiesto	counted	exact match inline on slip r01 (checked on local ASF scan, seed 1229 #40)
 263:2	[?V.E.]	e	<V. E.(?)>	texts/263/slip.txt:3	r01 se <V. E.(?)> si sconciassi in accommodare il S.r di tutta la somma che li ha chiesto	open	withheld: uncertain (?) clerk interlinear insertion on slip r01
 263:10	[tutta]	{?}utta	tutta	texts/263/slip.txt:3	r01 se <V. E.(?)> si sconciassi in accommodare il S.r di tutta la somma che li ha chiesto	counted	exact match inline on slip r01
-263:18	[fare]	far	fare	texts/263/slip.txt:4	r02 potra fare come ha fatto il Duca di Ferrara, et li Lucchesi, che l'hanno	counted	exact match inline on slip r02
 263:23	[Duca]	Duca (69, tentative B code)	Duca	texts/263/slip.txt:4	r02 potra fare come ha fatto il Duca di Ferrara, et li Lucchesi, che l'hanno	counted	exact match inline on slip r02
 263:29	[che]	mze	che	texts/263/slip.txt:4	r02 potra fare come ha fatto il Duca di Ferrara, et li Lucchesi, che l'hanno	counted	exact match inline on slip r02 (checked on local ASF scan, seed 1229 #39)
 263:30	[l'hanno]	nno	l'hanno	texts/263/slip.txt:4	r02 potra fare come ha fatto il Duca di Ferrara, et li Lucchesi, che l'hanno	counted	exact match inline on slip r02
@@ -59,7 +58,6 @@ place	cipher_word	key_output	clear_word	source_line	context	decision	reason
 643:157	[dechiarava]	dechiarau	dichiaraua	texts/643/slip.txt:16	r14 dichiaraua a s(ua) m(aes)ta p(er) nemico suo perpetuo et pieno di ambitione	counted	abbreviation/spelling variant inline on slip r14
 643:167	[ambitione],	ambitione	ambitione	texts/643/slip.txt:16	r14 dichiaraua a s(ua) m(aes)ta p(er) nemico suo perpetuo et pieno di ambitione	counted	exact match inline on slip r14
 643:168	[conoscendosi]	cnoscendosi	conoscendosi	texts/643/slip.txt:17	r15 conoscendosi ch(e) egli tiraua a tenere co(n) il papa p(er) particular	counted	exact match inline on slip r15
-643:173	[tenere]	tener	tenere	texts/643/slip.txt:17	r15 conoscendosi ch(e) egli tiraua a tenere co(n) il papa p(er) particular	counted	exact match inline on slip r15
 643:174	[con]	o	co(n)	texts/643/slip.txt:17	r15 conoscendosi ch(e) egli tiraua a tenere co(n) il papa p(er) particular	counted	abbreviation/spelling variant inline on slip r15
 643:181	[divenne]	dis{2?}mi	divenir	texts/643/slip.txt:18	r16 suo et divenir chiaro ch(e) S. M.ta p(er) q(uest)o porco haveva fatta la	open	withheld: slip r16 has different wording (divenir)
 643:189	[fatta]	faa	fatta	texts/643/slip.txt:18	r16 suo et divenir chiaro ch(e) S. M.ta p(er) q(uest)o porco haveva fatta la	counted	exact match inline on slip r16
@@ -156,13 +154,11 @@ place	cipher_word	key_output	clear_word	source_line	context	decision	reason
 136:283	[che]	(added by reading)	che	texts/136/slip.txt:22	r20 il Car(dina)le Farnese che era in Avignone vadia alla Corte, et la negotii, et Dio sa con che prete-	counted	exact match inline on slip r20
 136:284	[era]	ura	era	texts/136/slip.txt:22	r20 il Car(dina)le Farnese che era in Avignone vadia alla Corte, et la negotii, et Dio sa con che prete-	counted	exact match inline on slip r20
 136:286	[Avignione],	auigniona	Avignone	texts/136/slip.txt:22	r20 il Car(dina)le Farnese che era in Avignone vadia alla Corte, et la negotii, et Dio sa con che prete-	counted	abbreviation/spelling variant inline on slip r20 (checked on local ASF scan, seed 1229 #05)
-136:287	[vadia]	uadi	vadia	texts/136/slip.txt:22	r20 il Car(dina)le Farnese che era in Avignone vadia alla Corte, et la negotii, et Dio sa con che prete-	counted	exact match inline on slip r20
 136:288	[alla]	a{4}	alla	texts/136/slip.txt:22	r20 il Car(dina)le Farnese che era in Avignone vadia alla Corte, et la negotii, et Dio sa con che prete-	counted	exact match inline on slip r20
 136:293	[et]	i	et	texts/136/slip.txt:22	r20 il Car(dina)le Farnese che era in Avignone vadia alla Corte, et la negotii, et Dio sa con che prete-	counted	exact match inline on slip r20
 136:296	[con]	o	con	texts/136/slip.txt:22	r20 il Car(dina)le Farnese che era in Avignone vadia alla Corte, et la negotii, et Dio sa con che prete-	counted	exact match inline on slip r20
 136:299	[Pensa]	a{2}sa	pensa	texts/136/slip.txt:23	r21 sto pensa ancora che Giuliano habbia dar conto del parentado co(n) promesse et farli	counted	exact match inline on slip r21
 136:300	[ancora]	ancore	ancora	texts/136/slip.txt:23	r21 sto pensa ancora che Giuliano habbia dar conto del parentado co(n) promesse et farli	counted	exact match inline on slip r21
-136:303	[habbia]	habbi	habbia	texts/136/slip.txt:23	r21 sto pensa ancora che Giuliano habbia dar conto del parentado co(n) promesse et farli	counted	exact match inline on slip r21 (checked on local ASF scan, seed 1229 #36)
 136:307	[del]	de	del	texts/136/slip.txt:23	r21 sto pensa ancora che Giuliano habbia dar conto del parentado co(n) promesse et farli	counted	exact match inline on slip r21
 136:308	[parentado]	arentado	parentado	texts/136/slip.txt:23	r21 sto pensa ancora che Giuliano habbia dar conto del parentado co(n) promesse et farli	counted	exact match inline on slip r21
 136:309	[con]	{?}{31}e	co(n)	texts/136/slip.txt:23	r21 sto pensa ancora che Giuliano habbia dar conto del parentado co(n) promesse et farli	counted	abbreviation/spelling variant inline on slip r21
@@ -246,10 +242,8 @@ place	cipher_word	key_output	clear_word	source_line	context	decision	reason
 160:222	[prudenza].	prudanza	prudentia	texts/160/slip.txt:25	v01 l'occhio [del. ?] alli casi [del. ?] suoi conla solita prudentia et	counted	abbreviation/spelling variant inline on slip v01
 160:229	[pratichi]	pratiche	pratichi	texts/160/slip.txt:26	v02 se li pare ch(e) io pratichi di ponere in questo luogo il figluolo	counted	exact match inline on slip v02 (checked on local ASF scan, seed 1229 #25)
 160:235	[il]	{4?}l	il	texts/160/slip.txt:26	v02 se li pare ch(e) io pratichi di ponere in questo luogo il figluolo	counted	exact match inline on slip v02
-160:241	[quale]	qual	qual	texts/160/slip.txt:27	v03 del sig(nor) Cammillo Colonna il qual e uno ardito giouane	counted	abbreviation/spelling variant inline on slip v03
 160:244	[ardito]	godito	ardito	texts/160/slip.txt:27	v03 del sig(nor) Cammillo Colonna il qual e uno ardito giouane	counted	exact match inline on slip v03
 160:246	[di]	ii	di	texts/160/slip.txt:28	v04 di grande espettatt(ion)e et ualore [del. me ne] me ne die auiso doi di	counted	exact match inline on slip v04
-160:248	[aspettazione]	espettazione	espettatt(ion)e	texts/160/slip.txt:28	v04 di grande espettatt(ion)e et ualore [del. me ne] me ne die auiso doi di	counted	abbreviation/spelling variant inline on slip v04
 160:264	[ambasciatore]	ambasciatort	Ambasatore	texts/160/slip.txt:29	v05 fa m(esse)r Camillo segretario d(e)l suo Ambasatore qui ch(e) non	counted	abbreviation/spelling variant inline on slip v05
 160:267	[non]	d	non	texts/160/slip.txt:29	v05 fa m(esse)r Camillo segretario d(e)l suo Ambasatore qui ch(e) non	counted	exact match inline on slip v05
 160:269	[l'armata],	larmatt	l’Armata	texts/160/slip.txt:30	v06 venendo l’Armata [del. per ch] <come> si diceva [del. vorra] <voler> abreviare questa	counted	exact match inline on slip v06 (checked on local ASF scan, seed 1229 #02)
@@ -267,7 +261,6 @@ place	cipher_word	key_output	clear_word	source_line	context	decision	reason
 160:313	[ogni]	i	ogni	texts/160/slip.txt:34	v10 si fanno li magazzini di ogni cosa, Cauando tutto quello	counted	exact match inline on slip v10
 160:321	[dello]	del{4}	dello	texts/160/slip.txt:35	v11 ch(e) [del. fanno habbino fa] fa bisogno [del. ch(e)] dello stato ecc(lesiasti)co:	counted	exact match inline on slip v11
 160:327	[subministra]	subminira	subministra	texts/160/slip.txt:36	v12 et poi si subministra a Siena quello ch(e) bisogna[del. s] di mano i(n) mano	counted	exact match inline on slip v12
-160:332	[bisogna]	bisognia	bisogna	texts/160/slip.txt:36	v12 et poi si subministra a Siena quello ch(e) bisogna[del. s] di mano i(n) mano	counted	exact match inline on slip v12
 160:336	[mano]	manq	mano	texts/160/slip.txt:36	v12 et poi si subministra a Siena quello ch(e) bisogna[del. s] di mano i(n) mano	counted	exact match inline on slip v12
 160:337	[senza]	sen	senza	texts/160/slip.txt:37	v13 senza ch(e) li sia uietato d'alcuno et p(er)cio ch(e) ad ta(n)te querele	counted	exact match inline on slip v13
 160:338	[che]	{3}	ch(e)	texts/160/slip.txt:37	v13 senza ch(e) li sia uietato d'alcuno et p(er)cio ch(e) ad ta(n)te querele	counted	abbreviation/spelling variant inline on slip v13
@@ -304,7 +297,6 @@ place	cipher_word	key_output	clear_word	source_line	context	decision	reason
 160:440	[guardia]	guar	guardia	texts/160/slip.txt:45	v21 p(er) la guardia di Roma Idio sa q(ue)llo ch(e) sara,	counted	exact match inline on slip v21 (checked on local ASF scan, seed 1229 #19)
 160:441	[di]	d{2}	di	texts/160/slip.txt:45	v21 p(er) la guardia di Roma Idio sa q(ue)llo ch(e) sara,	counted	exact match inline on slip v21
 160:443	[Idio]	iddo	Idio	texts/160/slip.txt:45	v21 p(er) la guardia di Roma Idio sa q(ue)llo ch(e) sara,	counted	exact match inline on slip v21
-160:447	[sarà].	sarra	sara,	texts/160/slip.txt:45	v21 p(er) la guardia di Roma Idio sa q(ue)llo ch(e) sara,	counted	exact match inline on slip v21
 502:1	[Il]	l	Il	texts/502/slip.txt:3	r01 [edge] Il S. Camillo Vitelli et di gratia no(n) mostri haverla da me ch(e) no(n) potrei	counted	exact match inline on slip r01
 502:8	[non]	d	no(n)	texts/502/slip.txt:3	r01 [edge] Il S. Camillo Vitelli et di gratia no(n) mostri haverla da me ch(e) no(n) potrei	counted	abbreviation/spelling variant inline on slip r01
 502:14	[non]	d	no(n)	texts/502/slip.txt:3	r01 [edge] Il S. Camillo Vitelli et di gratia no(n) mostri haverla da me ch(e) no(n) potrei	counted	abbreviation/spelling variant inline on slip r01
@@ -340,12 +332,10 @@ place	cipher_word	key_output	clear_word	source_line	context	decision	reason
 505:47	[questa]	questo	q(uest)a	texts/505/slip.txt:6	r04 luoghi, e stato q(uest)a sera da me a licentiarsi poi l'huomo del S.re Camillo	counted	abbreviation/spelling variant inline on slip r04
 505:52	[licentiarsi]	lecentiarsi	licentiarsi	texts/505/slip.txt:6	r04 luoghi, e stato q(uest)a sera da me a licentiarsi poi l'huomo del S.re Camillo	counted	exact match inline on slip r04
 505:53	[l'homo]	dlhomo	l'huomo	texts/505/slip.txt:6	r04 luoghi, e stato q(uest)a sera da me a licentiarsi poi l'huomo del S.re Camillo	counted	abbreviation/spelling variant inline on slip r04
-505:60	[havuto]	hauto	havuto	texts/505/slip.txt:7	r05 Vitelli, quale ha havuto oltr(e) il quartiero delle cento Cavalli che già	counted	exact match inline on slip r05
 505:68	[già]	g{?}/ia	già	texts/505/slip.txt:7	r05 Vitelli, quale ha havuto oltr(e) il quartiero delle cento Cavalli che già	counted	exact match inline on slip r05
 505:74	[ambasciadore]	ambasciado	Amb(asciato)re	texts/505/slip.txt:8	r06 l’ho avisata, seicento scudi dallo Amb(asciato)re Franzese p(er) sei cento fanti, con	counted	abbreviation/spelling variant inline on slip r06 (checked on local ASF scan, seed 1229 #20)
 505:75	[francese]	rep	Franzese	texts/505/slip.txt:8	r06 l’ho avisata, seicento scudi dallo Amb(asciato)re Franzese p(er) sei cento fanti, con	counted	abbreviation/spelling variant inline on slip r06
 505:79	[con]	o	con	texts/505/slip.txt:8	r06 l’ho avisata, seicento scudi dallo Amb(asciato)re Franzese p(er) sei cento fanti, con	counted	exact match inline on slip r06
-505:95	[genti]	gente	genti	texts/505/slip.txt:10	r08 tutte le genti spedite di qui di pauolo orsino et altri che sarano da quattro	counted	exact match inline on slip r08
 505:117	[stato]	sfato	stato	texts/505/slip.txt:11	r09 mila fanti et una parte credo s’adunera nel stato farnese et Piti-	counted	exact match inline on slip r09
 505:121	[?Ha]	ia	<ha(?)>	texts/505/slip.txt:12	r10 gliano [del. gia(?)] <ha(?)> ancor detto se li mandano cavalli ch(e) [del. li] mandi nel Vene-	open	withheld: uncertain (?) clerk interlinear insertion on slip r10
 505:126	[mandano]	mancap{?}	mandano	texts/505/slip.txt:12	r10 gliano [del. gia(?)] <ha(?)> ancor detto se li mandano cavalli ch(e) [del. li] mandi nel Vene-	counted	exact match inline on slip r10

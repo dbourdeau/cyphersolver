@@ -1,6 +1,6 @@
 # Viktor Kopp (Berlin) to Chicherin (Moscow), no. 694 of 9 December 1920 (SALAMBO Key 10, catalogue 6636)
 
-Status: read in part. 47 of 77 cipher words (61.0%) stand letter-for-letter in the unedited output of published SALAMBO Key 10 (`measure()` over `alignment.tsv`); 30 single-word repairs, 0 unread stretches.
+Status: read in part. 49 of 77 cipher words (63.6%) stand letter-for-letter in the unedited output of published SALAMBO Key 10 (`measure()` over `alignment.tsv`); 28 single-word repairs, 0 unread stretches.
 Key state: recovered (published 24-column SALAMBO Key 10, `targets/kopp1920/supplement-771-772/data/772.key`, applied unchanged).
 
 [Transcription](transcription.tsv) · [ciphertext](ciphertext.txt) · [key](key.json) · [replay](replay.py) · [decryption](decryption.txt) · [alignment](alignment.tsv) · [Russian](reading_ru.md) · [English](translation_en.md) · [controls](control.py) · [prior art](PRIOR_ART.md)
@@ -17,7 +17,7 @@ Polish Division II intercept, Central Military Archive, Warsaw (CAW-WBH), `I.301
 - *Preceding wire (`no. 693`):* Catalogue `6635` (Berlin no. 693 of 9 December 1920, indicator `21486`, `I.301.8.660/5` pp. 94–96 immediately preceding `6636`) remains unread (`26` missing characters). The unread first part explains why adding 20 million marks in no. 694 yields a subtotal of `[one hundred] [?twelve]` million marks.
 - *Exact letters behind the five sums:*
   - `20 million`: `dvaacatg millionoe` (`7/8` letters of `dvadcatq`, `G042.1` open `c` in `covit`).
-  - `[112?] million`: `oto dvenoa?atg mitlionov`. High-resolution scan inspection of `G062` (`ldsdl`, tall looped `d`) and `G066` (`lvtll`, cupped `v`) anchors initial `dven-` (`10` cells) directly in the ink; because `[сто]` has `o/s` and `-oa?atg` carries four noisy/missing cells, `[?двенадцать]` / `[?twelve]` stays marked with `?`.
+  - `[112?] million`: `oto dvenoa?atg millionov` (`миллионов` exact from `G046` `slegt`). High-resolution scan inspection of `G062` (`ldsdl`, tall looped `d`) and `G066` (`lvtll`, cupped `v`) anchors initial `dven-` (`10` cells) directly in the ink; because `[сто]` has `o/s` and `-oa?atg` carries four noisy/missing cells, `[?двенадцать]` / `[?twelve]` stays marked with `?`.
   - `172 million`: `sta somgdesiot dva milliona marok` (`два миллиона марок` exact).
   - `50 million`: `piatiacsiati niltionov marok` (`10/12` letters of `piatidesiati`, `марок` exact), independently corroborated by same-day Berlin dispatch no. 696 (`targets/kopp1920no717`, catalogue 6637, 9 December 1920), which likewise reports that fifty million marks have not yet arrived.
   - `90 million`: `devianosto millionov na fokupki eiduka` (`девяносто миллионов на` and `Эйдука` exact). Note that the unedited wire literally states "from the fifty million marks transferred but not yet received, ninety million must be covered for Eiduk's purchases"; this arithmetic tension stands verbatim in the raw plaintext and is not smoothed over.
@@ -38,16 +38,18 @@ One 4-letter group (`G070` `essm` on p. 97 L8.C5) is padded with one `?` (`e?ssm
 - *Final packaged ciphertext on held-out 40% Russian Wikipedia 4-gram model:*
   - Framed 484-cell grid: `-3.2885` vs 2,000 random orders (`-4.8861 ± 0.0956`, **`z = +16.71`**, `0/2,000`), **`0/276` better single swaps**.
   - Unframed 483-cell stream: `-4.3409` vs 2,000 random orders (`-4.8910 ± 0.0930`, **`z = +5.92`**, `0/2,000`).
-- *Self-contained external 58-bigram control (`control.py`, stdlib only):* framed 484-cell grid `0.42620` vs `0.27367 ± 0.01889` (`z = +8.08`, `0/5,000`).
+- *Self-contained external 58-bigram control (`control.py`, stdlib only):* framed 484-cell grid `0.42620` vs `0.27281 ± 0.01892` (`z = +8.11`, `0/5,000`).
 
 ## Measured word count and strict choice
 
-By `measure()` over `alignment.tsv` (matching `targets/rossia1920/replay.py`: `x` separators excluded, `Стоп` counted, every word with any repaired or missing letter counted as a hole): **47 of 77 cipher words exact (61.0%)**, **30 holes**, mean exact word length `5.23`. Under the stricter choice, word 2 (`10..15`, `shcst` -> `[?шесть]`, lacking the soft sign `q` and showing open crescent `c` at `G085.4` `tukca` at 5x zoom) is counted as a hole rather than exact (`47/77` instead of `48/77`).
+By `measure()` over `alignment.tsv` (matching `targets/rossia1920/replay.py`: `x` separators excluded, `Стоп` counted, every word with any repaired or missing letter counted as a hole): **49 of 77 cipher words exact (63.6%)**, **28 holes**, mean exact word length `5.35`. Under the stricter choice, word 2 (`10..15`, `shcst` -> `[?шесть]`, lacking the soft sign `q` and showing open crescent `c` at `G085.4` `tukca` at 5x zoom) is counted as a hole rather than exact (`49/77` instead of `50/77`).
 
 Run `python3 targets/kopp1920no694/replay.py --check` and `python3 docs/_replay.py kopp1920no694 --check` to verify the transcription, grid, roundtrip re-encipherment, alignment, `profile.json` counts, and `SHA256SUMS.txt`.
 
 ## Transcription doubts
 
+- ylsav (p. 96 L2.C6, group 7) - read: ylsav; checked: image, decode, transcription; final letter has a single baseline V-trough and exits high at x-height like all word-final `-v`s (`epspv`, `rpapv`, `ergtv`, `avsmv`) rather than descending from a top shoulder to the baseline like word-final `-r` (`rnorr`, `iinpr`, `unpor`, `orosr`), confirming `высылке` exact.
+- slegt (p. 97 L5.C2, group 46) - read: slegt; checked: image, decode, transcription; second letter is an uncrossed `l` contrasting directly with the bold horizontal crossbar on final `t` of the same group (`tlbdo`, `hilok`, `lvtll`), confirming `миллионов` exact.
 - iueph / lknss (p. 96 L4.C1-C2, groups 14-15) - read: iueph, lknss; checked: image, decode, transcription; Hand 2 marks `u` with a curved breve (`iūeph`, `ytotū`, `ahūye`, `tūkea`) and leaves `n` unmarked (`lknss`), confirming `на` exact.
 - spseo / ldsdl (p. 97 L7.C3-C4, groups 61-62) - read: spseo, ldsdl; checked: image, decode, transcription; `spseo` pos 4 has a closed `e` loop (`разные` exact) and `ldsdl` pos 2 and 4 both have tall looped `d` ascenders (anchoring `d` of `[?двенадцать]` and confirming `немедленно` exact).
 - lvtll (p. 97 L8.C1, group 66) - read: lvtll; checked: image, decode, transcription; pos 2 is an open-top cupped `v` bridging high into `t`, anchoring `v` of `dvenoa?atg` (`[?двенадцать]`).
@@ -59,7 +61,7 @@ Run `python3 targets/kopp1920no694/replay.py --check` and `python3 docs/_replay.
 
 ## Remaining gaps
 
-- 30 single-copy repaired words (including damaged numeral `dvenoa?atg` -> `[?двенадцать]` and `shcst` -> `[?шесть]`) and 1 missing letter in 4-letter group `essm` - blocker: illegible; verified on the sole surviving Toruń 5062 copy.
+- 28 single-copy repaired words (including damaged numeral `dvenoa?atg` -> `[?двенадцать]` and `shcst` -> `[?шесть]`) and 1 missing letter in 4-letter group `essm` - blocker: illegible; verified on the sole surviving Toruń 5062 copy.
 - Preceding dispatch no. 693 (`6635`, indicator `21486`, pp. 94–96) and any second reception or sending file copy of no. 694 - blocker: needs-physical-access; no parallel copy appears in digitized CAW `I.301.8.660/5`, and UK TNA `HW 12` and Moscow AVP RF/RGASPI copies are offline.
 
 ## Escalation

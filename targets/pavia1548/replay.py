@@ -151,7 +151,7 @@ def check():
         print(doc,len(words)-holes,len(words),holes)
     assert 'g{?}\n505r.09\tia' in read(ROOT/'texts/505/decode.txt')
     assert '68\tgià\t3\t3\tpartial' in read(ROOT/'texts/505/words.tsv')
-    assert (sure,total)==(1238,1602)
+    assert (sure,total)==(1248,1602)
     import importlib.util
     for mod_name,rel_py in [('pavia_recount','recount.py'),('pavia_122','mdp426_122/decode.py')]:
         spec=importlib.util.spec_from_file_location(mod_name,ROOT/rel_py)
