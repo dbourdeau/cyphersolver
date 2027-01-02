@@ -9,7 +9,7 @@ Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thre
 - **Archive:** Academy of Athens, Research Centre for the Study of Modern Greek History (KEINE), Rizos Rangavis Family Archive (`Αρχείο Οικογένειας Ρίζου Ραγκαβή`, `2. 27 ΑΡ/Αλ1`), Folder 32-02 (`Φάκ. 32: Έγγραφα 1874–1880`):
   - **Item `180517`** (`0051–0055`, 5 pp.): Letter No. 1, dated Grocka (`Tlqrha` = `Grozca`), 9/21 April 1876 (`https://digitallibrary.academyofathens.gr/archive/item/180517`). Uses `key_s16.tsv`.
   - **Item `180532`** (`0058–0065`, 8 pp.): Letter No. 2, dated Grocka (`Grozca`), 16/28 April 1876, carrying the shift indicator `2r : a` below the place name (`https://digitallibrary.academyofathens.gr/archive/item/180532`). Uses `key_s9.tsv`.
-  - **Item `180548`** (`0072–0074`, 3 pp.): Letter No. 3, dated Grocka, 24 April / 9 May 1876 (`https://digitallibrary.academyofathens.gr/archive/item/180548`). Uses `key_s16.tsv`.
+  - **Item `180548`** (`0072–0074`, 3 pp.): Letter No. 3, dated Grocka, 27 April / 9 May 1876 (`https://digitallibrary.academyofathens.gr/archive/item/180548`). Uses `key_s16.tsv`.
   - **Item `180569`** (`0080–0082`, 3 pp.): Letter No. 4, dated Grocka (`I2qe3cro` = `Grozca`), 6/18 May 1876, signed `Gabriel` (`https://digitallibrary.academyofathens.gr/archive/item/180569`). Uses `key_s19.tsv`.
 - **Image rights:** Public open-access PDFs downloaded from `digitallibrary.academyofathens.gr` for research; no images or PDFs are committed in this folder.
 
@@ -54,7 +54,7 @@ In March 1876, during the Great Eastern Crisis on the eve of the Serbo-Ottoman W
 
 - **Letter No. 1 (`180517`, 9/21 April 1876):** Reports his return to Belgrade on 30 March, his briefing to Prince Milan Obrenović and the Serbian government on the Athens committee and Greek leaders (Ornstein, Byzantios, Coroneos, Olivier, Madame Boulgaris), Serbian army mobilization and frontier supply movements, distrust of the Greek consul in Belgrade ("New-York"), and the insistence that Athens wait for Belgrade's signal.
 - **Letter No. 2 (`180532`, 16/28 April 1876):** Alarmed by a telegram suggesting imminent Greek action, urges strict synchronization, recalls the precedent of the Cretan insurrection (*la guerre de Candie*, 1866–1869), reports artillery deployment, munitions, field ovens, war-loan negotiations, and a four-to-six-week readiness window, promises funds for uprisings in the Greek border provinces once Serbia is ready, and warns that the upcoming Berlin meeting of the Three Emperors' League could authorize an Austro-Hungarian military occupation of the insurgent provinces and Serbia.
-- **Letter No. 3 (`180548`, 24 April / 9 May 1876):** Reports the Serbian change of ministry (the Ristić "action" cabinet), explains that he has broken off official cooperation with the new ministers out of personal distrust while continuing private correspondence, and gives his direct postal address in the left margin (*Garachanine, Grocka près Belgrade, Serbie*).
+- **Letter No. 3 (`180548`, 27 April / 9 May 1876):** Reports the Serbian change of ministry (the Ristić "action" cabinet), explains that he has broken off official cooperation with the new ministers out of personal distrust while continuing private correspondence, and gives his direct postal address in the left margin (*Garachanine, Grocka près Belgrade, Serbie*).
 - **Letter No. 4 (`180569`, 6/18 May 1876, signed `Gabriel`):** Notes forwarding letters to "the colonel" and Nasco (in Pesth), apologizes for the arduous decipherment of earlier letters, reports that Serbian military preparations and field provisioning are nearly finished, notes that the Berlin Conference will weigh heavily on Belgrade's course, and confirms that his successor will soon take up contact with Athens ("Marseille").
 
 ## Prior work
@@ -70,11 +70,15 @@ No earlier reading was found in the Academy of Athens digital repository, DECODE
   - `180548` (`key_s16.tsv`): **93 / 99 (93.9%)** verbatim exact, **6 holes** (6 writer slips); state `read in part`.
   - `180569` (`key_s19.tsv`): **28 / 33 (84.8%)** verbatim exact (`i`/`j` folded), **5 holes** (2 off-table `r3`, `o3` + 3 writer slips); state `read in part`.
   - **Combined:** **533 / 582 (91.6%)** verbatim exact across 3,367 cipher tokens, **49 holes**; target class `read in part` (key `recovered`).
-  - Three non-standard French spellings enciphered verbatim (`agrées` for *agréées* in `180517`, `remmettre` and `parallysé` in `180532`) are printed as enciphered (consistent with the writer's clear-text orthography such as *innaccessible*, *apperçus*, *executales*, *chosie*); counting those three as holes as well would give 204/222 (91.9%) on `180517` and 205/228 (89.9%) on `180532` (combined 527/582 = 90.5%), leaving every document's state unchanged.
+  - Three non-standard French spellings enciphered verbatim (`agrées` for *agréées* in `180517`, `remmettre` and `parallysé` in `180532`) are printed as enciphered (consistent with the writer's clear-text orthography such as *innaccessible*, *apperçus*, *chosie*); counting those three as holes as well would give 204/222 (91.9%) on `180517` and 205/228 (89.9%) on `180532` (combined 527/582 = 90.5%), leaving every document's state unchanged.
 - **Mechanical decode check (`python3 decode.py --check`):** Verifies all three key files are exact cyclic shifts (16, 9, 19) of `LEXICOGRAPHIE STRATÉGIQUE` and match all four `decryption_<doc>.txt` files byte-for-byte.
 - **Matched control (`python3 control.py`):** Tests all 24 shifts of `LEXICOGRAPHIE STRATÉGIQUE` and 2,000 random 24-symbol keys against the repository's French lexicon (4+ letter words): `180517` hits 123/163 (75.5%) at Shift 16 vs best other shift 3 and random max 9; `180532` hits 131/169 (77.5%) at Shift 9 vs best other shift 6 and random max 12; `180548` hits 54/67 (80.6%) at Shift 16 vs best other shift 2 and random max 6; `180569` hits 17/28 (60.7%) at Shift 19 vs best other shift 1 and random max 2.
 - **Key replay (`docs/_replay.py garachanine1876 --check`):** Passes with 0 unmarked differences across all 4 letters (48 marked words + 1 unread word = 49 holes).
 - **Statistical validation (`docs/_validate.py garachanine1876 --write`):** Run against `fr-modern` over shift-prefixed tokens across all four letters (recorded in `profile.json`).
+
+## Correction of 2 January 2027: one date and a few plain words
+
+An AI reader who had not seen our text copied the plain French of the four letters again from the scans. The old-style date of Letter No. 3 is 27 April, not 24 April: the writer's 7 is the same as in *76*, a later pencil note on the page has *27/9*, and 27 April old style was 9 May new style. Plain words corrected: *executables* (not *executales*), *m'acquitte*, *stats quo* (as written), and *vous reclamez*, where *en* is struck out. The cipher signs and the count are the same. No person has compared the text with the scans.
 
 ## Remaining gaps
 

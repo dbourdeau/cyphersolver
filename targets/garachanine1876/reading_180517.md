@@ -17,7 +17,7 @@ Pour ce qui concerne Anne, je puis vous affirmer dès à présent que si elle h�
 
 En passant par Pesth, j'ai cherché Nasco et je n'ai pas eu le bonheur de l'y rencontrer, il en était — m'a t-on dit — absent en ce moment-là et je n'ai pas pu faire usage de l'Echantillon que vous m'aviez remis pour lui; je l'ai détruit comme inutile.
 
-Quoique je ne sache rien officiellement, je crois pouvoir vous prédire, que quand le moment sera venu de commencer la lutte New-York fera tout ce qui sera nécessaire, pour faire partir et reussir le marché des populations méridionales. Les conditions que vous m'avez données sont parfaitement executales, seulement il faudra savoir attendre, comme je l'ai dit plus haut le moment, afin de partir simultanément.
+Quoique je ne sache rien officiellement, je crois pouvoir vous prédire, que quand le moment sera venu de commencer la lutte New-York fera tout ce qui sera nécessaire, pour faire partir et reussir le marché des populations méridionales. Les conditions que vous m'avez données sont parfaitement executables, seulement il faudra savoir attendre, comme je l'ai dit plus haut le moment, afin de partir simultanément.
 
 Il y a une circonstance qui fait craindre la possibilité de voir notre action commune trahie et le secret éventé c'est votre consul à New-York. Cet homme a eu le secret mérite d'éveiller une méfiance générale dans toutes les régions sociales à Belgrade. Ceci est d'autant plus à considerer, que l'on aura souvent besoin de se servir de son entremise. Je vous signale cette circonstance, afin de vous prevenir d'en user avec la plus grande circonspection possible.
 

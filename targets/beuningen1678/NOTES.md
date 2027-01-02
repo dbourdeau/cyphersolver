@@ -122,3 +122,7 @@ At the six places where the code book gives another word, the clerk wrote the wo
 - **Correction.** The section of 29 December says that no contemporary decipherment of either letter was found. There is one.
 - **How it was done.** The list of the six holes and the rule for filling them were written and hashed before the pages were read closely; the words the sense asks for were
   already known from this file, so this is not a blind test. AI agents read the glosses on the scans; no person has checked them. No image is copied here.
+
+## Correction of 2 January 2027: clear text of the two letters of April
+
+An AI reader who had not seen our text copied the clear Dutch of both letters again from the register (`inv. 8590`, scans 0023R-0024R and 0037L-0038R). `april1678/1678-04-19_reading.md` began in the middle of the letter and left out 25 lines of clear text that stand before it on scan 0037; they are now given in both languages. Wrong words: *emineren* is *elimineren* on the page; *deze conduite* is *deze ver..... conduite*, where the copyist himself put dots; *geroepen ben* at the end of the first letter: *ben* is not on the scans. *Bourquemaine* is *Bourguemaine*, and *de* was missing before *Secrete besoignes*. The dates, the cipher numbers and the counts are the same. No person has compared the text with the scans. The letter of February was not part of this check.

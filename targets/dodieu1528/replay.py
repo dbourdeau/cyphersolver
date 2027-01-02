@@ -18,7 +18,7 @@ SOURCES = {
 
 # Contiguous cipher passages mapped to line IDs in the two transcriptions
 PASSAGES = [
-    # Letter 1: 26 July 1528 (ff. 49r-50r)
+    # Letter 1: 27 July 1528 (ff. 49r-50r)
     ("L1-P01", "transcription_1528jul26.txt", ["49r-01", "49r-02a"]),
     ("L1-P02", "transcription_1528jul26.txt", ["49r-02b", "49r-03", "49r-04", "49r-05", "49r-06", "49r-07a"]),
     ("L1-P03", "transcription_1528jul26.txt", ["49r-07b", "49r-08", "49r-09", "49r-10", "49r-11", "49r-12"]),
