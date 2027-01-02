@@ -353,3 +353,9 @@ Listed for Wang Kan's telegram only (added 8 Dec 2026). The earlier telegrams' d
 - `n` (20 May stream, word 63 `echinashit`, group 115 當) - read: hole (the reading needs u); checked: image, decode, transcription; both copies transcribed n; on the image of both copies the letter could be n or u (8 Dec 2026, AI check). Unresolved: counted as unread until a person looks.
 - `n` (20 May stream, word 83 `tauhenotae`, group 151 由) - read: hole (the reading needs u); checked: image, decode, transcription; both copies transcribed n; n or u on the image (8 Dec 2026, AI check). Unresolved: counted as unread until a person looks.
 - the other 47 spelling-dependent groups of the 20 May stream - read: 11 as written (second copy or image), 36 holes; checked: image of both copies, decode, transcription (8 Dec 2026, AI check); verdict and evidence per group in `mcheck_2026-12-08.csv`.
+
+## Readings on ww1ciphers.com, from George Lasry's requests of 2 January 2027
+
+His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2027-01-02/measure27.py`.
+
+- [Military Affairs Council, Zhaoqing, to Huang Xing, Tokyo, 20 May 1916](https://www.ww1ciphers.com/m/4062). 96% of the words of his text stand without brackets. Our own key on our own transcription gives 6% letter for letter. State kept.

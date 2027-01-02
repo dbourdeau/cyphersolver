@@ -44,3 +44,9 @@ A first reader segmented the projection into the word ledger `evidence/reading.t
 ## Credit
 
 Andrew Beling (ajbeling), with AI agents: transcription (12 Dec 2026), key recovery, reading and translation (20 Dec 2026). Daniel Bourdeau and Cyphersolver catalogued the Warsaw SALAMBO traffic. The Polish radio intelligence clerks of Division II made the intercept copies. The two-digit key-family reading of the indicator follows the families shown by our earlier transfers (41, 46, 36) and by Feng-Yi Wang (agp1p7) in pull requests #2767-#2781. Model checks: Claude Opus 5.5 (fit, first reading and a separate blind second reading); the 12 Dec transcription by GPT-6.2 Sol. Craig Vander Galien and collaborators read other Kopp wires (pull request #1890), and tttzqw's Stomoniakov work supplied the solver precedent and transliteration model. Dokumenty vneshnei politiki SSSR vol. III (Moscow, 1959) supplied the language model and was searched for this text. Letter review (20 Dec 2026): Claude Opus 5.5 as builder and three separate blind Claude Opus 5.5 readers (two letter readers and one descender-form reader).
+
+## Readings on ww1ciphers.com, from George Lasry's requests of 2 January 2027
+
+His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2027-01-02/measure27.py`.
+
+- [Chicherin, Moscow, to Kopp, Berlin, 8 December 1920](https://www.ww1ciphers.com/m/2741). 43% of the words of his text stand without brackets. Our own key on our own transcription gives 27% letter for letter. State kept.

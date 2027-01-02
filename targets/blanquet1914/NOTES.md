@@ -103,3 +103,9 @@ The script is `../tellez1913/keytest_2026-11-22/keytest.py`; it names the key fi
 - [x] print: Narváez 2015, 2025 and the 2019 book (chapters VII-XI and index) checked; no reading.
 - [n/a] key-rebuild: the key is a printed period sheet; values are not to be fitted to this telegram.
 - [n/a] retry: the unread words need the illegible groups; a better image or a person's reading of the sheets is the next step.
+
+## Readings on ww1ciphers.com, from George Lasry's requests of 2 January 2027
+
+His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2027-01-02/measure27.py`.
+
+- [Mexico City to Zacatecas, 19 May 1914](https://www.ww1ciphers.com/m/3939). 54% of the words of his text stand without brackets. Our own key on our own transcription gives 54% letter for letter. State kept: his record covers another part of the document, or cuts it differently.

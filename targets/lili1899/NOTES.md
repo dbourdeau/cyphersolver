@@ -141,3 +141,9 @@ The five notices of PRs #6052 and #6060 were copied from the BnF scans by joaocp
 ## Credit
 
 João Costa (joaocpst-code, https://github.com/joaocpst-code), Independent Researcher, with Antigravity: the five notices of 9 May, 2 June, 9 June and 23 June (two) 1900: copies, key from the ciphertext alone, readings and translations (PRs #6052 and #6060; CC BY 4.0 for data, MIT for scripts). chikchikchak, with an AI agent (Claude Code, Claude Opus 5.6): month rule, link, copies, readings, translations. Bryce Adams (https://bryce.se), with Antigravity (Gemini): the first reading of four notices and the list of the catalogue numbers. The project's review of 13 December 2026: shifts and machine text. An AI agent did this work on the contributor's behalf; no person has checked it. Text CC BY 4.0, code MIT.
+
+## Readings on ww1ciphers.com, from George Lasry's requests of 2 January 2027
+
+His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2027-01-02/measure27.py`.
+
+- [Li to Ro, notice 28, Le Journal, 31 January 1900](https://www.ww1ciphers.com/m/16407). 100% of the words of his text stand without brackets. Our own key on our own transcription gives 35% letter for letter. State kept: no higher state by our count.

@@ -162,3 +162,10 @@ rest on context, not on a code list: a reader who wants the share without them h
 - `decode.py`, `decode_out.txt`: independent decoder and its output (grid table; #371 table beside it)
 - `word_codes_2026-12-01.tsv`: the accepted word codes 99, 60, 80 (1 Dec 2026); `decode.py --count <it>` -> `count_out.txt`
 - `texts/<JACAR>_reading.md`, `_en.md`, `texts/key.md`
+
+## Readings on ww1ciphers.com, from George Lasry's requests of 2 January 2027
+
+His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2027-01-02/measure27.py`.
+
+- [Major-General Tamura, Army General Staff, Tokyo, to Major-General Fukushima, Peking, 2 March 1901](https://www.ww1ciphers.com/m/3889). 100% of the words of his text stand without brackets. Not measured against our own text: there is none of this message, or it does not align. State kept.
+- [Major-General Tamura, Army General Staff, Tokyo, to Major-General Fukushima, Peking, 8 March 1901](https://www.ww1ciphers.com/m/3890). 100% of the words of his text stand without brackets. Not measured against our own text: there is none of this message, or it does not align. State kept.

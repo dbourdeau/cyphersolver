@@ -1067,7 +1067,18 @@
       "what": "Applied the frozen 95-cell decoder without refitting to the 3 texts kept aside while the table was found (6928 at 19/19 exact Cyrillic words, 6936 at z=+8.48, 6769) and to 8 newly transcribed December 1920-January 1921 wires (6641-6643, 6674, 11227, 11229, 11230, 12097-5073); fixed {06=3, 10=6, 32=5, 73=8, 98=4} across all 120 permutations; replicated 4 wires blind from raw scans and prose rule in an internal second-model audit; reverted all post-key figure edits; and verified whole-text Russian 4-gram validation and matched-freedom FREE-K controls.",
       "result": "worked"
     },
-    {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 2 texts now read; class stays read in part. No word was read or counted again.", "result": "partial"}
+    {
+      "date": "2027-01-01",
+      "kind": "verification",
+      "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 2 texts now read; class stays read in part. No word was read or counted again.",
+      "result": "partial"
+    },
+    {
+      "date": "2027-01-02",
+      "kind": "literature search",
+      "what": "George Lasry's requests of 2 January 2027 (research/ww1ciphers_lasry_2027-01-02/requests.md): 20 record(s) of this target copied into ww1ciphers_lasry.md with their credit lines and measured against our own decryption where we have one.",
+      "result": "worked"
+    }
   ],
   "outcome": {
     "class": "read in part",
@@ -1143,6 +1154,14 @@
         "role": "pointer",
         "source": "https://cyphersolver.com/catalogue.html",
         "note": "Catalogued and linked the CAW-WBH I.301.8.660 parts 5-8 SOBOL intercept scans."
+      },
+      {
+        "who": "lasry",
+        "role": "solution",
+        "date": "2026-12",
+        "covers": "ww1ciphers readings, requests of 2 Jan 2027",
+        "source": "https://www.ww1ciphers.com/m/2734",
+        "note": "Fuller readings on the WWI Cipher Repository of 16 message(s): m/2734: Modern decryption by Craig Vander Galien, December 2026; readings improved by George Lasry, January 2027; m/2782: Modern decryption by Craig Vander Galien and George Lasry, December 2026; m/2786: Modern decryption by Craig Vander Galien, December 2026; readings improved by George Lasry, January 2027; m/2787: Modern decryption by Craig Vander Galien, December 2026; readings improved by George Lasry, January 2027; m/2788: Modern decryption by Craig Vander Galien, December 2026; readings improved by George Lasry, January 2027; m/2790: Modern decryption by Craig Vander Galien, December 2026; readings improved by George Lasry, January 2027; m/2791: Modern decryption by Craig Vander Galien, December 2026; readings improved by George Lasry, January 2027; m/2793: Modern decryption by Craig Vander Galien, December 2026; readings improved by George Lasry, January 2027; m/2794: Modern decryption by Craig Vander Galien, December 2026; readings improved by George Lasry, January 2027; m/2795: Modern decryption by Craig Vander Galien, December 2026; readings improved by George Lasry, January 2027; m/15400: Modern decryption by Craig Vander Galien, December 2026; readings improved by George Lasry, January 2027; m/15464: Modern decryption by Craig Vander Galien, December 2026; readings improved by George Lasry, January 2027; and further ones. Copied into ww1ciphers_lasry.md; our counts are not raised by them unless a document says so."
       }
     ],
     "texts": [
@@ -1163,7 +1182,14 @@
         "note": "Split: holdout_r2; 0 phase flip(s). Second copy collated in texts/6674/copy_b.txt (cited in brackets only, excluded from strict word count). Marked decoded, not read because unbounded Vit8 shuffled control scores 12/200 under the 100-cell table (16/200 under the 95-cell frozen table), though K=0 0-flip controls score 0/200."
       },
       {
-        "doc": "6642", "reading_review": {"grade": "B", "by": "PR review of #5370 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-30", "note": "The whole text was read: the first ten tons are pledged for locomotives, transfer 11 million or allow the rest out of Reval. Clear sense; 29 of 40 words exact, one stretch lost."},
+        "doc": "6642",
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #5370 (AI agent, for the maintainers); not a person",
+          "reader_kind": "model",
+          "date": "2026-12-30",
+          "note": "The whole text was read: the first ten tons are pledged for locomotives, transfer 11 million or allow the rest out of Reval. Clear sense; 29 of 40 words exact, one stretch lost."
+        },
         "label": "6642 · CAW-WBH I.301.8.660, part 5, PDF pp. 112-114 (upper), folios 672-674, Torun 5228, radiogram 7276 (relay 207) · 1920-12-13",
         "language": "ru",
         "state": "read in part",
@@ -1195,7 +1221,14 @@
         "note": "Split: holdout_r2; 2 phase flip(s) before slot(s) 230, 236; 1 physically omitted slot(s) on primary sheet."
       },
       {
-        "doc": "6643", "reading_review": {"grade": "A", "by": "PR review of #5370 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-30", "note": "The whole text was read: a correction to the last sentence of no. 7276. 15 of 18 words exact; a decoder written for this review from the stated rule gives the same text."},
+        "doc": "6643",
+        "reading_review": {
+          "grade": "A",
+          "by": "PR review of #5370 (AI agent, for the maintainers); not a person",
+          "reader_kind": "model",
+          "date": "2026-12-30",
+          "note": "The whole text was read: a correction to the last sentence of no. 7276. 15 of 18 words exact; a decoder written for this review from the stated rule gives the same text."
+        },
         "label": "6643 · CAW-WBH I.301.8.660, part 5, PDF pp. 114 (lower)-115, folios 674-675, Torun 5229, radiogram 7289 (relay 208) · 1920-12-15",
         "language": "ru",
         "state": "read",
@@ -1227,7 +1260,14 @@
         "note": "Split: holdout_r2; 0 phase flip(s)."
       },
       {
-        "doc": "6641", "reading_review": {"grade": "A", "by": "PR review of #5370 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-30", "note": "The whole text was read: Krasin agreed to send ten more tons from Reval to Stockholm for a loan of 48 million. Complete sentences, 39 of 46 words exact; a decoder written for this review gives the same text."},
+        "doc": "6641",
+        "reading_review": {
+          "grade": "A",
+          "by": "PR review of #5370 (AI agent, for the maintainers); not a person",
+          "reader_kind": "model",
+          "date": "2026-12-30",
+          "note": "The whole text was read: Krasin agreed to send ten more tons from Reval to Stockholm for a loan of 48 million. Complete sentences, 39 of 46 words exact; a decoder written for this review gives the same text."
+        },
         "label": "6641 · CAW-WBH I.301.8.660, part 5, PDF pp. 109-110, folios 669-670, Torun 5384, radiogram 7301 (relay 266) · 1920-12-17",
         "language": "ru",
         "state": "read",
@@ -1243,7 +1283,14 @@
         "note": "Split: holdout_r2; 0 phase flip(s)."
       },
       {
-        "doc": "11229", "reading_review": {"grade": "B", "by": "PR review of #5370 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-30", "note": "The whole text was read up to the lost third sheet: a credit of 9 million kronor and the fall in the price of gold. Clear sense; 24 of 38 words exact."},
+        "doc": "11229",
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #5370 (AI agent, for the maintainers); not a person",
+          "reader_kind": "model",
+          "date": "2026-12-30",
+          "note": "The whole text was read up to the lost third sheet: a credit of 9 million kronor and the fall in the price of gold. Clear sense; 24 of 38 words exact."
+        },
         "label": "11229 · CAW-WBH I.301.8.660, part 5, PDF pp. 125-126, Torun 5378, relay 314 (sheets 1-2 of 3; sheet 3 missing in volume) · 1920-12-22",
         "language": "ru",
         "state": "read in part",
@@ -1259,7 +1306,14 @@
         "note": "Split: holdout_r2; 0 phase flip(s)."
       },
       {
-        "doc": "11227", "reading_review": {"grade": "B", "by": "PR review of #5370 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-30", "note": "The whole text was read: the Swedish firms, the concern and the terms of payment for the railway orders. Clear sense; 88 of 137 words exact."},
+        "doc": "11227",
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #5370 (AI agent, for the maintainers); not a person",
+          "reader_kind": "model",
+          "date": "2026-12-30",
+          "note": "The whole text was read: the Swedish firms, the concern and the terms of payment for the railway orders. Clear sense; 88 of 137 words exact."
+        },
         "label": "11227 · CAW-WBH I.301.8.660, part 7, PDF pp. 97-102, folios 937-942, Torun 0016, radiogram 3 · 1920-12-31",
         "language": "ru",
         "state": "read in part",
@@ -1275,7 +1329,14 @@
         "note": "Split: holdout_r2; 2 phase flip(s) before slot(s) 335, 417; 2 physically omitted slot(s) on primary sheet."
       },
       {
-        "doc": "6772", "reading_review": {"grade": "B", "by": "PR review of #5370 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-30", "note": "The whole text was read: two short telegrams of Lezhava passed on. Clear sense; 15 of 24 words exact."},
+        "doc": "6772",
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #5370 (AI agent, for the maintainers); not a person",
+          "reader_kind": "model",
+          "date": "2026-12-30",
+          "note": "The whole text was read: two short telegrams of Lezhava passed on. Clear sense; 15 of 24 words exact."
+        },
         "label": "6772 · CAW-WBH I.301.8.660, part 7, PDF pp. 129-130, radiogram 417 (relay 27) · 1921-01-08",
         "language": "ru",
         "state": "read in part",
@@ -1307,7 +1368,14 @@
         "note": "Split: train_r1; 2 phase flip(s) before slot(s) 28, 78; trailing half-group 00-pad stripped."
       },
       {
-        "doc": "6774", "reading_review": {"grade": "B", "by": "PR review of #5370 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-30", "note": "The whole text was read: an order for 640 tons of sheet zinc with sizes and price. Clear sense; 32 of 50 words exact."},
+        "doc": "6774",
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #5370 (AI agent, for the maintainers); not a person",
+          "reader_kind": "model",
+          "date": "2026-12-30",
+          "note": "The whole text was read: an order for 640 tons of sheet zinc with sizes and price. Clear sense; 32 of 50 words exact."
+        },
         "label": "6774 · CAW-WBH I.301.8.660, part 7, PDF pp. 123-125 (typed copy at pp. 133-134), radiogram 572 (relay 37) · 1921-01-11",
         "language": "ru",
         "state": "read in part",
@@ -1355,7 +1423,14 @@
         "note": "Split: train_r1; 0 phase flip(s)."
       },
       {
-        "doc": "6927", "reading_review": {"grade": "B", "by": "PR review of #5370 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-30", "note": "The whole text was read: which telegrams did not arrive, and no. 15 cannot be deciphered. Clear sense; 22 of 32 words exact."},
+        "doc": "6927",
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #5370 (AI agent, for the maintainers); not a person",
+          "reader_kind": "model",
+          "date": "2026-12-30",
+          "note": "The whole text was read: which telegrams did not arrive, and no. 15 cannot be deciphered. Clear sense; 22 of 32 words exact."
+        },
         "label": "6927 · CAW-WBH I.301.8.660, part 8, PDF pp. 4 and 8, Torun 651, radiogram 1384 (relay 98) · 1921-01-23",
         "language": "ru",
         "state": "read in part",
@@ -1371,7 +1446,14 @@
         "note": "Split: train_r1; 0 phase flip(s)."
       },
       {
-        "doc": "6928", "reading_review": {"grade": "A", "by": "PR review of #5370 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-30", "note": "Every word was read: 648 boxes of coin hold 30,008 kg of pure gold and 3,000.8 kg of alloy. A decoder written for this review gives the same text without a gap."},
+        "doc": "6928",
+        "reading_review": {
+          "grade": "A",
+          "by": "PR review of #5370 (AI agent, for the maintainers); not a person",
+          "reader_kind": "model",
+          "date": "2026-12-30",
+          "note": "Every word was read: 648 boxes of coin hold 30,008 kg of pure gold and 3,000.8 kg of alloy. A decoder written for this review gives the same text without a gap."
+        },
         "label": "6928 · CAW-WBH I.301.8.660, part 8, PDF p. 5 (lower message), radiogram 30 (relay 57) · 1921-01-24",
         "language": "ru",
         "state": "read",
@@ -1403,7 +1485,14 @@
         "note": "Split: train_r1; 0 phase flip(s)."
       },
       {
-        "doc": "6777", "reading_review": {"grade": "B", "by": "PR review of #5370 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-30", "note": "The whole text was read: Krasin refuses any more credit before the large agreement; a note of the cipher department. Clear sense; 59 of 81 words exact."},
+        "doc": "6777",
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #5370 (AI agent, for the maintainers); not a person",
+          "reader_kind": "model",
+          "date": "2026-12-30",
+          "note": "The whole text was read: Krasin refuses any more credit before the large agreement; a note of the cipher department. Clear sense; 59 of 81 words exact."
+        },
         "label": "6777 · CAW-WBH I.301.8.660, part 7, PDF pp. 135-136 (upstream Lwow typed copy at part 8, PDF pp. 9-10), radiogram 3476 (relay 189) · 1921-02-10",
         "language": "ru",
         "state": "read in part",
@@ -1451,7 +1540,14 @@
         "note": "Split: train_r1; 3 phase flip(s) before slot(s) 10, 39, 73."
       },
       {
-        "doc": "6771", "reading_review": {"grade": "B", "by": "PR review of #5370 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-30", "note": "The whole text was read: Voikov on petrol to be delivered at Novorossiysk and tank wagons from the German side. Clear sense; 53 of 82 words exact."},
+        "doc": "6771",
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #5370 (AI agent, for the maintainers); not a person",
+          "reader_kind": "model",
+          "date": "2026-12-30",
+          "note": "The whole text was read: Voikov on petrol to be delivered at Novorossiysk and tank wagons from the German side. Clear sense; 53 of 82 words exact."
+        },
         "label": "6771 · CAW-WBH I.301.8.660, part 7, PDF pp. 112-114 and Hughes tape pp. 137-140 + part 8 p. 1, radiogram 3668 (relay 212) · 1921-02-12",
         "language": "ru",
         "state": "read in part",
@@ -1467,7 +1563,14 @@
         "note": "Split: train_r1; 6 phase flip(s) before slot(s) 160, 176, 219, 245, 264, 269; 3 physically omitted slot(s) on primary sheet. Second copy collated in texts/6771/copy_b.txt (cited in brackets only, excluded from strict word count)."
       },
       {
-        "doc": "12097-3669", "reading_review": {"grade": "B", "by": "PR review of #5370 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-30", "note": "The kept part of the text was read: ask for offers, terms and prices and tell Moscow. 10 of 14 words exact; the beginning is missing on the sheet."},
+        "doc": "12097-3669",
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #5370 (AI agent, for the maintainers); not a person",
+          "reader_kind": "model",
+          "date": "2026-12-30",
+          "note": "The kept part of the text was read: ask for offers, terms and prices and tell Moscow. 10 of 14 words exact; the beginning is missing on the sheet."
+        },
         "label": "12097-3669 · CAW-WBH I.301.8.660, part 7, PDF pp. 111-112 (upper), radiogram 3669, Lwow 246 (catalogue 12097, message 5) · 1921-02-12",
         "language": "ru",
         "state": "read in part",
@@ -1515,7 +1618,14 @@
         "note": "Split: train_r1; 0 phase flip(s). Second copy collated in texts/6930/copy_b.txt (cited in brackets only, excluded from strict word count)."
       },
       {
-        "doc": "12097-281", "reading_review": {"grade": "B", "by": "PR review of #5370 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-30", "note": "The whole text was read: contact Krasin about the sale of gold; wheel tyres and tubes. Clear sense; 35 of 47 words exact."},
+        "doc": "12097-281",
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #5370 (AI agent, for the maintainers); not a person",
+          "reader_kind": "model",
+          "date": "2026-12-30",
+          "note": "The whole text was read: contact Krasin about the sale of gold; wheel tyres and tubes. Clear sense; 35 of 47 words exact."
+        },
         "label": "12097-281 · CAW-WBH I.301.8.660, part 7, PDF p. 117 (Hughes relay copy at pp. 115-116), relay 281 (125 of 186 groups; catalogue 12097, message 1) · 1921-02-24",
         "language": "ru",
         "state": "read in part",
@@ -1547,7 +1657,14 @@
         "note": "Split: train_r1; 4 phase flip(s) before slot(s) 63, 138, 151, 159; 18 physically omitted slot(s) on primary sheet; trailing half-group 00-pad stripped. Second copy collated in texts/6937/copy_b.txt (cited in brackets only, excluded from strict word count)."
       },
       {
-        "doc": "6936", "reading_review": {"grade": "B", "by": "PR review of #5370 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-30", "note": "The whole text was read: ask a Swedish plough maker to lower the price. Clear sense; 32 of 44 words exact."},
+        "doc": "6936",
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #5370 (AI agent, for the maintainers); not a person",
+          "reader_kind": "model",
+          "date": "2026-12-30",
+          "note": "The whole text was read: ask a Swedish plough maker to lower the price. Clear sense; 32 of 44 words exact."
+        },
         "label": "6936 · CAW-WBH I.301.8.660, part 8, PDF pp. 27-28 (Hughes/carbon copies at pp. 15-16 and 31-34), Pluton IV Zysnarski, radiogram 432/s (relay 383) · 1921-03-05",
         "language": "ru",
         "state": "read in part",

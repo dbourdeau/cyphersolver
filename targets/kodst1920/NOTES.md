@@ -2097,3 +2097,13 @@ The requests for his other Kod St I telegrams that raised nothing by this count,
 ## More messages from George Lasry's requests of 31 December 2026
 
 The 181 Kod St I telegrams of that list that neither this folder nor its sibling holds are in [targets/kodst1920c](../kodst1920c/NOTES.md), in George Lasry's reading, with every value compared with `targets/kodst1920/key.tsv`. They are not counted here.
+
+## Readings on ww1ciphers.com, from George Lasry's requests of 2 January 2027
+
+His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2027-01-02/measure27.py`.
+
+- [Warsaw to Paris, 5 November 1920 (No. 50948)](https://www.ww1ciphers.com/m/1417). 61% of the words of his text stand without brackets. Our own key on our own transcription gives 61% letter for letter. State kept.
+- [Warsaw to Bucharest, 29 October 1920 (No. 50322)](https://www.ww1ciphers.com/m/1549). 43% of the words of his text stand without brackets. Our own key on our own transcription gives 43% letter for letter. State kept.
+- [Warsaw to Paris, 6 October 1920 (No. 38570)](https://www.ww1ciphers.com/m/1575). 56% of the words of his text stand without brackets. Our own key on our own transcription gives 33% letter for letter. State kept.
+- [Warsaw to Helsinki, 19 August 1920 (No. 36671)](https://www.ww1ciphers.com/m/1804). 43% of the words of his text stand without brackets. Our own key on our own transcription gives 43% letter for letter. State kept.
+- [Warsaw to Tallinn, 25 September 1920 (No. 42791)](https://www.ww1ciphers.com/m/1944). 71% of the words of his text stand without brackets. Our own key on our own transcription gives 71% letter for letter. State kept.

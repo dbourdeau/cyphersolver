@@ -26,3 +26,9 @@ Applying the frozen 26-column SALAMBO Family 21 transposition order from `target
 - [x] known-keys: matched indicator `21356` to Family 21 (`targets/salambo1920no546/key.json`, `21997`) and resolved the `(6, 19)` tail pair.
 - [x] siblings: verified 0 collisions for `#6900` / `21356` across `origin/main` and GitHub PRs.
 - [n/a] clear-pages: no clear companion sheet in the intercept file.
+
+## Readings on ww1ciphers.com, from George Lasry's requests of 2 January 2027
+
+His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2027-01-02/measure27.py`.
+
+- [Viktor Kopp, Berlin, to Georgy Chicherin, Moscow, 18 November 1920](https://www.ww1ciphers.com/m/15320). 73% of the words of his text stand without brackets. Not measured against our own text: there is none of this message, or it does not align. State kept.

@@ -47,3 +47,9 @@ The interview is printed (Lenin, *Collected Works*, vol. 30, answers of 18 Febru
 ## Credit
 
 minimumnz with Claude: both transcriptions, matching of the order, reading (issue #4604, CC BY 4.0; the page images are not covered). The order of 6217: targets/rossia1920 (Craig Vander Galien). Brice Dudout: the check against the Boston American. Daniel Bourdeau: catalogue 9490.
+
+## Readings on ww1ciphers.com, from George Lasry's requests of 2 January 2027
+
+His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2027-01-02/measure27.py`.
+
+- [Georgy Chicherin to Maxim Litvinov, Copenhagen, 23 February 1920](https://www.ww1ciphers.com/m/15546). 97% of the words of his text stand without brackets. Our own key on our own transcription gives 49% letter for letter. State kept: no more sure words than ours.

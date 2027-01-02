@@ -161,3 +161,9 @@ telegrams belong with `../hernandez1911/` and the Clave G.A. ones with `../mccar
 His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2026-12-31/measure.py`.
 
 - [Elisa, Mexico City, to Federico González Garza, El Paso, 20 May 1911](https://www.ww1ciphers.com/m/3356) (his count: 2 of 2 (deciphered)). Not held here before. His reading, copied; it is not replayed here, not a document of profile.json and not in our counts.
+
+## Readings on ww1ciphers.com, from George Lasry's requests of 2 January 2027
+
+His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2027-01-02/measure27.py`.
+
+- [Elisa, Mexico City, to Federico González Garza, El Paso, 20 May 1911](https://www.ww1ciphers.com/m/3356). 100% of the words of his text stand without brackets. Our own key on our own transcription gives 12% letter for letter. State kept.

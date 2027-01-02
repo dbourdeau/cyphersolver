@@ -44,3 +44,9 @@ The count: 26 of 117 words as received (22.2%), 82 corrected, 9 unread. Many wor
 ## Credit
 
 Bryce Adams with Antigravity (Gemini): transcription, SALAMBO key 80, width 21, reading and translation (issue #4806, CC BY 4.0). Daniel Bourdeau: catalogue 6633.
+
+## Readings on ww1ciphers.com, from George Lasry's requests of 2 January 2027
+
+His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2027-01-02/measure27.py`.
+
+- [Berlin to Chicherin, Moscow, 8 December 1920](https://www.ww1ciphers.com/m/2724). 22% of the words of his text stand without brackets. Our own key on our own transcription gives 22% letter for letter. State kept.

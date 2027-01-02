@@ -210,15 +210,87 @@
    "what": "Searched Cyphersolver PRs and issues, DECODE (10,106 records), Cryptiana and Lasry's list, Zenodo, GitHub, Google Books and the Libro Rojo for this telegram; only PR #1893 has it (PRIOR_ART.md).",
    "result": "worked"
   },
-  {"date": "2026-12-24", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 2166 tokens, 26 types, es-modern order 4: reading -2.327 per letter; random keys -7.963 (z 8.4); key annealed onto shuffled ciphertext best -4.692 (mean -4.74, z 58.6); annealer on the real text -2.327. Verdict: pass.", "result": "worked"},
-   {"date": "2026-12-12", "kind": "verification", "what": "Write-up check: no crop of the scans is published (UNM item 505 is CC BY-NC-ND 4.0, rights FAPECFT; the no-derivatives term does not clearly allow a cropped figure, and the scan was not downloaded for the write-up); the page shows the transcription, the key and a letter-by-letter reveal of f. 82-83 decoded from transcription.txt. Fabela XII and Narvaez (2019) still not seen.", "result": "worked"},
-  {"date": "2026-12-10", "kind": "crib", "technique": ["crib testing"], "what": "akmathes (PR #1893): eight contextual cribs on 5765 f. 79 (segundo lugar, compliquen cada vez más, frontera, organizadas en Estados Unidos ...) gave twelve reciprocal pairs (24 letters), transferred to ff. 80-81, to 5754 and to 5782; 0 of 1,000 shuffles as high on each held-out part, plants recovered.", "result": "worked"},
-  {"date": "2026-12-17", "kind": "reading", "what": "5754 and 5765 integrated from PR #1893 (head 93691b94c) into telegrams/: transcriptions, readings and translations by akmathes, replayed under key.tsv (j/k included). The literals equal akmathes's at every sign except three where his table had no j or k; 5765's two [J]efe become exact. 5754: 32 of 38 cipher words; 5765: 127 of 166.", "result": "partial"},
-  {"date": "2026-12-17", "kind": "verification", "what": "Reading review of 5754 and 5765 by an AI agent for the maintainers: both read as Spanish sentences with their clear frames and graded B; replay.py and docs/_replay.py --check pass; scans not opened.", "result": "worked"},
-  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 2 texts now read; class stays read in part. No word was read or counted again.", "result": "partial"}
+  {
+   "date": "2026-12-24",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Statistical validation (docs/_validate.py): 2166 tokens, 26 types, es-modern order 4: reading -2.327 per letter; random keys -7.963 (z 8.4); key annealed onto shuffled ciphertext best -4.692 (mean -4.74, z 58.6); annealer on the real text -2.327. Verdict: pass.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-12",
+   "kind": "verification",
+   "what": "Write-up check: no crop of the scans is published (UNM item 505 is CC BY-NC-ND 4.0, rights FAPECFT; the no-derivatives term does not clearly allow a cropped figure, and the scan was not downloaded for the write-up); the page shows the transcription, the key and a letter-by-letter reveal of f. 82-83 decoded from transcription.txt. Fabela XII and Narvaez (2019) still not seen.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "crib",
+   "technique": [
+    "crib testing"
+   ],
+   "what": "akmathes (PR #1893): eight contextual cribs on 5765 f. 79 (segundo lugar, compliquen cada vez más, frontera, organizadas en Estados Unidos ...) gave twelve reciprocal pairs (24 letters), transferred to ff. 80-81, to 5754 and to 5782; 0 of 1,000 shuffles as high on each held-out part, plants recovered.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-17",
+   "kind": "reading",
+   "what": "5754 and 5765 integrated from PR #1893 (head 93691b94c) into telegrams/: transcriptions, readings and translations by akmathes, replayed under key.tsv (j/k included). The literals equal akmathes's at every sign except three where his table had no j or k; 5765's two [J]efe become exact. 5754: 32 of 38 cipher words; 5765: 127 of 166.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-17",
+   "kind": "verification",
+   "what": "Reading review of 5754 and 5765 by an AI agent for the maintainers: both read as Spanish sentences with their clear frames and graded B; replay.py and docs/_replay.py --check pass; scans not opened.",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "verification",
+   "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 2 texts now read; class stays read in part. No word was read or counted again.",
+   "result": "partial"
+  },
+  {
+   "date": "2027-01-02",
+   "kind": "literature search",
+   "what": "George Lasry's requests of 2 January 2027 (research/ww1ciphers_lasry_2027-01-02/requests.md): 1 record(s) of this target copied into ww1ciphers_lasry.md with their credit lines and measured against our own decryption where we have one.",
+   "result": "worked"
+  }
  ],
  "outcome": {
-  "validation": {"date": "2026-12-24", "model": "es-modern", "file": "validation.tsv", "tokens": 2166, "types": 26, "tokens_per_type": 83.31, "score": -2.327, "nulls": {"random keys": {"n": 200, "mean": -7.963, "sd": 0.671, "max": -5.568, "z": 8.4, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -4.74, "sd": 0.041, "max": -4.692, "z": 58.6, "p": 0.1429}}, "power": -2.327, "verdict": "pass", "notes": "claimed per-occurrence score -2.327; polyphony 0.0; 60 unread tokens left out; annealer on the real text from random keys reached -2.327"},
+  "validation": {
+   "date": "2026-12-24",
+   "model": "es-modern",
+   "file": "validation.tsv",
+   "tokens": 2166,
+   "types": 26,
+   "tokens_per_type": 83.31,
+   "score": -2.327,
+   "nulls": {
+    "random keys": {
+     "n": 200,
+     "mean": -7.963,
+     "sd": 0.671,
+     "max": -5.568,
+     "z": 8.4,
+     "p": 0.005
+    },
+    "shuffled refit": {
+     "n": 6,
+     "mean": -4.74,
+     "sd": 0.041,
+     "max": -4.692,
+     "z": 58.6,
+     "p": 0.1429
+    }
+   },
+   "power": -2.327,
+   "verdict": "pass",
+   "notes": "claimed per-occurrence score -2.327; polyphony 0.0; 60 unread tokens left out; annealer on the real text from random keys reached -2.327"
+  },
   "class": "read in part",
   "key": "recovered",
   "method": "key recovered based on adjacent plaintext",
@@ -232,7 +304,11 @@
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
   "fraction_read_source": "339 of 433 cipher words over three telegrams, counted by replay.py: 5782 168 of 229 (reading.md cipher spans, each word with a replaced, supplied or left-out letter a hole), 5754 33 of 38 and 5765 138 of 166 (telegrams/<id>/reading.md cipher spans, a word touched by a bracket a hole, [...] not counted); the clear words are not counted.",
-  "verification": ["key confirms", "matched control", "statistical test"],
+  "verification": [
+   "key confirms",
+   "matched control",
+   "statistical test"
+  ],
   "provenance": "contributed",
   "credits": [
    {
@@ -255,6 +331,14 @@
     "date": "2026-12-11",
     "note": "the Cabrera–Amador reciprocal key (24 letters) and the first decoding of 5782, PR #1893 and issue #1885",
     "source": "https://github.com/dbourdeau/cyphersolver/pull/1893"
+   },
+   {
+    "who": "lasry",
+    "role": "solution",
+    "date": "2026-12",
+    "covers": "ww1ciphers readings, requests of 2 Jan 2027",
+    "source": "https://www.ww1ciphers.com/m/4530",
+    "note": "Fuller readings on the WWI Cipher Repository of 1 message(s): m/4530: Modern decryption by Allen Matheson, December 2026; reading revised by George Lasry, December 2026. Copied into ww1ciphers_lasry.md; our counts are not raised by them unless a document says so."
    }
   ],
   "texts": [
@@ -273,12 +357,12 @@
     "holes": 61,
     "read_share": 0.7336,
     "reading_review": {
-      "grade": "B",
-      "by": "PR review of #1959 (AI agent, for the maintainers); not a person",
-      "date": "2026-12-12",
-      "reader_kind": "model",
-      "independent": true,
-      "note": "Read reading.md and translation.md as Spanish and English sentences: coherent throughout; holes are single-letter repairs or supplied letters (30 of 49 sentences clean); word division, accents and punctuation are editorial. Checked against the transcription and key by replay.py (168/229). Scan not opened by the reviewer."
+     "grade": "B",
+     "by": "PR review of #1959 (AI agent, for the maintainers); not a person",
+     "date": "2026-12-12",
+     "reader_kind": "model",
+     "independent": true,
+     "note": "Read reading.md and translation.md as Spanish and English sentences: coherent throughout; holes are single-letter repairs or supplied letters (30 of 49 sentences clean); word division, accents and punctuation are editorial. Checked against the transcription and key by replay.py (168/229). Scan not opened by the reviewer."
     },
     "note": "168 of 229 cipher words read exactly; 61 words carry a replaced, supplied or left-out letter (30 slipped and 44 illegible signs, 4 letters missing from the sheet, one letter left out), all marked in the reading and listed in slips.tsv; counted by replay.py. Seven exact words (jefe 6, mensaje 1) rest on the pair j/k added here."
    },

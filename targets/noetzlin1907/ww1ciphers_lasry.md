@@ -99,3 +99,49 @@ Subscription for the whole 29,500,000 announced for Tuesday 28 July at 89 ¼ %; 
 
 1. Telegram 17. Supplementary reading by tox5tox5.
 2. paumier is ¼ %: in the percentage section it stands before pauperisme (⅜ %) and paupiere (½ %).
+
+<!-- requests of 2027-01-02 -->
+
+# From his requests of 2 January 2027
+
+Copied from George Lasry's requests of 2 January 2027 (research/ww1ciphers_lasry_2027-01-02/requests.md). Each record below is as ww1ciphers.com publishes it; the
+reading is by the person named in its credit line, and the page there is the authority. Counts are his.
+
+## /m/4241: José Yves Limantour to Édouard Noetzlin, 25 September 1900
+
+- Record: https://www.ww1ciphers.com/m/4241
+- Date: 25 September 1900
+- From → to: José Yves Limantour → Édouard Noetzlin (Paris)
+- Archive reference: Centro de Estudios de Historia de México (CEHM-Carso), Fondo CDLIV (Colección José Y. Limantour), CDLIV.2a.1900.8.17322 (catalogue 10764) ([archive image](https://visor.cehm.org.mx/assets/docx/fondos/jzd/CDLIV/2a/1900/8/17322/CDLIV.2a.1900.8.17322.0001.jpg))
+- Key: Noetzlin–Limantour word code
+- Credit: Partial decoding by Vincent Johansson (21 December 2026); completed by George Lasry, December 2026.
+- State there: deciphered
+- Groups (cipher = reading): Foliaces=personnes grillees=intéressées aiguille=affaire petrissent=paraissent argile=bien declorees=disposées fulminique=pour ceinture.=entente Boulingrin=il conviendrait magdaleon=vous debrutiez=désigniez halali=représentant fulminique=pour
+- Reading: Personnes intéressées, affaire dynamite paraissent bien disposées pour entente. Il conviendrait [que] vous désigniez représentant pour discuter avec eux
+- Translation: The interested parties in the dynamite affair appear well disposed toward an agreement. It would be advisable for you to designate a representative to discuss with them
+
+## /m/4242: José Yves Limantour to Édouard Noetzlin, 15 December 1903
+
+- Record: https://www.ww1ciphers.com/m/4242
+- Date: 15 December 1903
+- From → to: José Yves Limantour → Édouard Noetzlin (Paris)
+- Archive reference: Centro de Estudios de Historia de México (CEHM-Carso), Fondo CDLIV (Colección José Y. Limantour), CDLIV.2a.1903.11.129 (catalogue 10773) ([archive image](https://visor.cehm.org.mx/assets/docx/fondos/jzd/CDLIV/2a/1903/11/129/CDLIV.2a.1903.11.129.0001.jpg))
+- Key: Noetzlin–Limantour word code
+- Credit: Partial decoding by Vincent Johansson (21 December 2026); further reading by George Lasry, December 2026.
+- State there: deciphered
+- Groups (cipher = reading): Verdissez=Veuillez accoler=acheter beable=pour compte à demi rancidite=actions Banque Nationale du Mexique Absalon=Limantour
+- Reading: Veuillez vous acheter pour compte à demi actions Banque Nationale du Mexique. Limantour
+- Translation: Please buy for joint account shares of the Banco Nacional de México. Limantour
+
+## /m/4243: José Yves Limantour to Édouard Noetzlin, 17 December 1903
+
+- Record: https://www.ww1ciphers.com/m/4243
+- Date: 17 December 1903
+- From → to: José Yves Limantour → Édouard Noetzlin (Paris)
+- Archive reference: Centro de Estudios de Historia de México (CEHM-Carso), Fondo CDLIV (Colección José Y. Limantour), CDLIV.2a.1903.11.130 (catalogue 10774) ([archive image](https://visor.cehm.org.mx/assets/docx/fondos/jzd/CDLIV/2a/1903/11/130/CDLIV.2a.1903.11.130.0001.jpg))
+- Key: Noetzlin–Limantour word code
+- Credit: Partial decoding by Vincent Johansson (21 December 2026); clear text of the time found by Brice Dudout, 23 December 2026.
+- State there: deciphered
+- Groups (cipher = reading): Espingole=motif feerie=opération caparacon=dividende Clane=crois duram=limite ganelon=prix ours=650 cerveau=et gerbage=quantité ovine=1,000 Tissez=Télégraphiez decagez=désirez empan.=marge
+- Reading: Motif opération élévation dividende. Crois limite prix ne doit dépasser que peu 650 et quantité 1,000. Télégraphiez si désirez marge
+- Translation: Reason for the operation: increase of the dividend. I believe the price limit should exceed 650 only slightly, and the quantity 1,000. Telegraph if you wish a margin

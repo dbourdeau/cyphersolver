@@ -43,3 +43,9 @@ The freeze called `AGENTAMI` an exact anchor. The literal projection reads `AOGE
 ## Attribution
 
 Daniel Bourdeau’s catalogue identified and vetted the dispatch. The Warsaw archive preserves the Polish intercept copy. **GPT-6.2 Sol (high)** transcribed the two sheets, independently read the supplied projection, investigated historical comparators and replayed the evidence. **GPT-6.3 Astra (high)** coordinated the work and ran the column searches and original controls. Andrew Beling directed the work with AI agents. [Related work and credits](PRIOR_ART.md)
+
+## Readings on ww1ciphers.com, from George Lasry's requests of 2 January 2027
+
+His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2027-01-02/measure27.py`.
+
+- [Georgy Chicherin to Viktor Kopp, 2 November 1920](https://www.ww1ciphers.com/m/15306). 50% of the words of his text stand without brackets. Our own key on our own transcription gives 31% letter for letter. State kept.

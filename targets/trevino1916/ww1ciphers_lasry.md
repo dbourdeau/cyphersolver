@@ -1,0 +1,21 @@
+# George Lasry's readings on the WWI Cipher Repository: trevino1916
+
+<!-- requests of 2027-01-02 -->
+
+# From his requests of 2 January 2027
+
+Copied from George Lasry's requests of 2 January 2027 (research/ww1ciphers_lasry_2027-01-02/requests.md). Each record below is as ww1ciphers.com publishes it; the
+reading is by the person named in its credit line, and the page there is the authority. Counts are his.
+
+## /m/4533: Jacinto B. Treviño, Torreón, to Álvaro Obregón, Ciudad Juárez, 10 May 1916
+
+- Record: https://www.ww1ciphers.com/m/4533
+- Date: 10 May 1916
+- From → to: Gral. J. B. Treviño, Cuartel General, Torreón → Gral. Alvaro Obregón, Srio. de G. y M., Ciudad Juárez
+- Archive reference: FAPECFT, Archivo Fernando Torreblanca, Fondo Álvaro Obregón, inventory 81. UNM item 507, PDF pp. 19–20. Cyphersolver no. 5773 begins here. The next telegram begins on p. 21 ([archive image](https://econtent.unm.edu/digital/api/collection/fapecft/id/507/download#page=19))
+- Key: Ciphers of the Mexican generals: four alphabets of numbers, key letters R B H D
+- Credit: Modern decryption by Craig Vander Galien, December 2026; reading revised by George Lasry, December 2026.
+- State there: deciphered
+- Groups (cipher = reading): [page=[page 1,=1, f.=f. 19]=19] 14.02.03.24.08.21.18.02.45.40.=estoylisto 12.60.23.28.30.39.03.01.10.43.14.23.12.17.18.33.04.10.53.46.=concentrarenchihuahu 03.14.01.22.34.23.40.13.30.DIEZ=terminode DIEZ 22.18.21.24.12.17.40.=milocho [..].03.60.02.=[…]tos 24.12.17.40.22.18.=ochomi 21.28.04.10.03.01.60.74=lcuatroc 34.14.23.45.90.44.TRECE=ientos TRECE 45.=t 01.14.12.18.30.39.03.60.44.04.59.40.=recientosuno 10.01.45.18.21.37.14.43.34=artilleri 52=a 72.22.14.03.01.52.37.57.10.13,40.01.52.02.=ametralladoras 02.18.23.13.14.19.10.01.29.30.44.16.04.10.43.39.14.28.34.75.40.44.21.=sindejardesguarnecidosl 60.44.76.64.65.72.79.90.94.12.14.TAMAULIPAS,=osestadosce TAMAULIPAS [page=[page 2,=2, f.=f. 20]=20] 16.04.10.01.23.14.74.84.75.52..=guarnecida 12.40.23.03.10.01.44.14.12.60.59.30.21.CONTIGENTE=contarseconel CONTIGENTE [...]7.40.44.01.30.11.76.57.13.30.94=[…]osrebeldes 22.18.37.26.=milq [...]4.34.59.54.76.23.03.90.94=[…]inientos 21.10.22.40.05.18.=lamovi 21.34.09.52.12.18.60.23=lizacion 25.10.01.72.57.=paral 84.51.10.63.03.90.13.60=izartodo 45.43.14.23.14.44=trenes 22=m 18.21.34.45.10.63.30.02=ilitares 15=f 14.01.43.40.12.10.63.93.18.21.30.01.52=errocarrilera
+- Reading: Enterado su mensaje cifrado ayer. **Estoy listo**; [pu]edo **concentrar en Chihuahu(a)** […]en el **término de** diez días **mil ocho**[cien]**tos** sesenta y ocho hombres infantería, **ocho mil cuatrocientos** trece de caballería y **trecientos uno** de **artillería** y **ametralladoras**, haciendo un total de diez mil quinientos ochenta y dos hombres. Esta cifra se entiende **sin dejar desguarnecidos los estados (d)e** Tamaulipas, Nuevo León [y] Coahuila, débilmente **guarnecida** región lagunera. [A]demás puede **contarse con el** contingente de [l]**os rebeldes**, que son alrededor de **mil q**[u]**inientos** hombres. Para efectuar **la movilización** de que se trata es necesario **paralizar todo** movimiento de **trenes** extraños a los movimientos **militares** en la gran división **ferrocarrilera** del Norte. Espero instrucciones a la mayor brevedad posible. Atentamente. El Gral. en Jefe, J. B. Treviño
+- Translation: Your cipher message of yesterday received. **I am ready**; [I c]an **concentrate in Chihuahua** within **the space of** ten days **one thousand eight hundred** and sixty-eight men of infantry, **eight thousand four hundred** and thirteen of cavalry and **three hundred and one** of **artillery** and **machine guns**, making a total of ten thousand five hundred and eighty-two men. This figure is understood **without leaving ungarrisoned the states of** Tamaulipas, Nuevo León and Coahuila, the Laguna region being weakly **garrisoned**. In addition, one can **count on the** contingent of **the rebels**, who number about **one thousand five hundred** men. To carry out **the mobilization** in question it is necessary **to stop all** movement of **trains** other than **military** movements on the great Northern **railway** division. I await instructions as soon as possible. Respectfully. The General in Chief, J. B. Treviño

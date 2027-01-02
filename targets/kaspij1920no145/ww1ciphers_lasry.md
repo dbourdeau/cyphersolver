@@ -157,3 +157,22 @@ Communications Directorate of the Caspian naval forces. Radio contact from the f
 **Notes on the record**
 
 1. Feng-Yi Wang published a reading on Cyphersolver in December 2026 (kaspij1920no145).
+
+<!-- requests of 2027-01-02 -->
+
+# From his requests of 2 January 2027
+
+Copied from George Lasry's requests of 2 January 2027 (research/ww1ciphers_lasry_2027-01-02/requests.md). Each record below is as ww1ciphers.com publishes it; the
+reading is by the person named in its credit line, and the page there is the authority. Counts are his.
+
+## /m/15218: CAW-WBH, I.301.8.665/2, p. 125, 17 December 1920
+
+- Record: https://www.ww1ciphers.com/m/15218
+- Date: 17 December 1920
+- Archive reference: Warsaw, CAW-WBH, I.301.8.665, part 2, PDF p. 125 (second reception: part 3 pp. 135-136) ([archive image](https://web.archive.org/web/20200704052004id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_665_2.pdf#page=125))
+- Key: Soviet KASPIJ cipher (1920–1921)
+- Credit: Modern decryption by Feng-Yi Wang, 25 December 2026, with the Kaspij table of Craig Vander Galien; revised by George Lasry, December 2026.
+- State there: deciphered
+- Groups (cipher = reading): 77193=у п [р] 18574=с в 47336=я [з] ь 56699=к а 85191=с п м 59372=о [р] 71993=р а [д] 24093=и о 85744=с в я 72365=з ь 85195=с п е 97174=р в 93829=о г о 31993=п о 19592=п е т 25099=н а 31399=д ц а 92293=т о 82935=г о е 93154=д [е] 66981=к [а] [б] 27147=р я 24207=[ф] х в 49378=о л 93.33=о [г] д 18254=[а] [ф] 20744=х в я 72266=т к 89142=[а] ф х 02513=[м] [о] 8.667=[с] к [в] 69440=[а] и 74789=в л а 93140=д и 1407.=м и [р] 93227=о т л 84008=и ч 50931=н о ф 41599=[х] а 71209=р х а 95082=н г 59786=е л ь 58566=с к 14200=ф х ч 85977=е у 12405=т и н 08560=с [к] 24207=[ф] х у 71499=ф а 14207=ф х в 49371=о р 22997=т а л 85966=е к 85495=с я н 03171=д р 92748=о в с 56614=к ф 20119=х б а 96678=к [у] 992..=а т 27815=[у] м 72938=[р] о с 52293=т о 729..=[в] о 35072=н [у] 66405=к и [е] 88486=[в] [с] 592..=— — [л] 85950=е н 85661=с к п 95922=е т 71938=р о г 27199=р а 31209=д х о 37193=р о 48931=ш о ф 42093=х о 71591=р е м 51177=б у 71128=р [г] с 55974=е в 99852=а с т 29319=о п 23785=[о] л [ь] 55040=н и 66937=к о л 89959=а е 74773=в у д 19314=о ф 87592=[л] е т 27493=в о 71402=р и т 25278=[е] л 6552.=ь [н] [о] 31420=ф х 50440=н [а] ч 87193=р [а] 31409=д и о 37493=в о 78405=л и н 05939=е ц 78935=[в] о е 95066=н к 93154=о м я 71178=б л 13508=[о] н с 56650=к [и]
+- Reading: Уп[р]свя[з]ь Каспмо[р]. Ра[д]иосвязь с первого по петнадцатого е д[е]к[а][б]ря: Воло[г]д[а], Вятк[а], [Мос]к[ва] и Владими[р] — отлично; Архангельск, Чеутинс[к], Уфа, Ворт Алексяндровск, Бак[у], [Б]ат[у]м, [Р]осто[в]-[на-Д]он[у], Ки[ев], [Смол]енск, Петроград — хорошо; Орембур[г], Севастоп[о]л[ь], Николаев — удофлетворит[е]ль[но]. Нач[а]л р[а]дио Волинец, [в]оенком Ябл[о]нск[и]
+- Translation: Communications Directorate of the Caspian naval forces. Radio contact from the first to the fifteenth of December: Vologda, Vyatka, Moscow and Vladimir excellent; Arkhangelsk, Chelyabinsk, Ufa, Fort Aleksandrovsk, Baku, Batum, Rostov-on-Don, Kiev, Smolensk, Petrograd good; Orenburg, Sevastopol, Nikolaev satisfactory. Chief of radio Volinets, military commissar Yablonsky

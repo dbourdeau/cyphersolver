@@ -60,3 +60,9 @@ Jacob Houtrouw (writing as Jake Tschakka), with Claude Opus 5.6 and 5.5: key, re
 December 2026, CC BY 4.0). The project’s second reader: the two transcriptions. Daniel Bourdeau and Cyphersolver:
 catalogue entry. The radio operators of Division II made the intercept. The scans belong
 to the archive and are not licensed with this folder.
+
+## Readings on ww1ciphers.com, from George Lasry's requests of 2 January 2027
+
+His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2027-01-02/measure27.py`.
+
+- [Viktor Kopp to Georgy Chicherin, 14 December 1920](https://www.ww1ciphers.com/m/15171). 32% of the words of his text stand without brackets. Our own key on our own transcription gives 32% letter for letter. State kept.

@@ -64,3 +64,13 @@ None found. The catalogue search of 22 December 2026 found no reading; a web sea
 ## Credit
 
 Vincent Johansson (OrjanLax345), with Google Gemini, issue #4181 (MIT licence): transcription, key and reading. Daniel Bourdeau: catalogue entries 12174 and 12175. Johansson chose the target and looked over the results; Gemini did the transcription, the key and the scripts. Edition, count and control in this folder: review with Claude. CAW-WBH: the scans, not licensed with this folder. No person has checked the reading, and the review did not compare the figures with the scans.
+
+## Readings on ww1ciphers.com, from George Lasry's requests of 2 January 2027
+
+His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2027-01-02/measure27.py`.
+
+- [Station reg to Kharkov, 17 February 1922](https://www.ww1ciphers.com/m/2975). 60% of the words of his text stand without brackets. Our own key on our own transcription gives 60% letter for letter. State kept: the document has no text of its own in our profile.
+
+## Date of no. 300 (2 January 2027)
+
+George Lasry (R0493) asks for 17 February 1922: the heading reads "17/2 1525", sent 17 February at 15.25. The catalogue entry (12174) has the text dated Sevastopol 15 February and sent on 17-18 February. Both are given now; the scan was not looked at again.

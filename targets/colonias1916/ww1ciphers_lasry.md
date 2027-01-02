@@ -1736,3 +1736,439 @@ rogo informar 19210 36588 2372
 **English translation**
 
 No. 329. **[…] bank […]** 391[…] to **pay** **[…]** **[…]** one thousand eight hundred and twenty-five escudos **[…]** seventy-three days **[…]** one hundred and fifty thousand escudos **paid** by Your Excellency on 27 July, two thousand five hundred escudos 6[…] thirty days **[…]** five hundred thousand escudos **paid** by Your Excellency on the thirteenth of September, three thousand one hundred escudos **[…]** sixty days **[…]** three hundred thousand escudos **paid** by Your Excellency on the twentieth of January. I ask you to state whether **I may** **pay** the **war** **expenses**. Official in charge of the government.
+
+<!-- requests of 2027-01-02 -->
+
+# From his requests of 2 January 2027
+
+Copied from George Lasry's requests of 2 January 2027 (research/ww1ciphers_lasry_2027-01-02/requests.md). Each record below is as ww1ciphers.com publishes it; the
+reading is by the person named in its credit line, and the page there is the authority. Counts are his.
+
+## /m/7199: Governor, Nova Goa, to António José de Almeida, Minister of the Colonies, Lisbon, 1916
+
+- Record: https://www.ww1ciphers.com/m/7199
+- Date: 1916
+- From → to: Governador (signature only, attributed by the museum to the governor of Nova Goa) → António José de Almeida [Minister of the Colonies], Lisbon (per catalogue; no address on the sheet)
+- Archive reference: Museu da Presidência da República, Lisbon, Arquivo António José de Almeida, PT/MPR/AAJA/CX243/0027, item 128255, image 1 ([archive image](https://www.arquivo.museu.presidencia.pt/details?id=128255))
+- Key: Portuguese colonial ministry code: page label, then line, labels until July 1916
+- Credit: Modern decryption by cclodty, with the key of Jacob Houtrouw, December 2026; further readings by George Lasry, December 2026.
+- State there: deciphered
+- Groups (cipher = reading): 21594=funcionários 10644=nomeados 10763=operar 36158=não 10655=norte 35664=Nyassa 38108=colher 42715=liberdade 21564=transporte 7895=trabalhar 27592=estradas 4940=são 40982=bons 43860=desembarque
+- Reading: […] obtive precisas, mas caso necessidade obterei, para a que já tenho **funcionários nomeados**. Conviria esclarecer intenções V.Ex.ª **operar** ou **não** **norte Nyassa** para **colher** **liberdade** **transporte**, **trabalhar estradas** essa região. Elementos pedidos seus 354, 360 aguardo respostas, podendo já afirmar **são bons desembarque** Tungue, Majapa, Mocímboa. Governador
+- Translation: […] I obtained the necessary ones, but if need be I shall obtain them; for that I already have **officials** **appointed**. It would be well to make clear whether Your Excellency intends to **operate** or **not** in the **north** of **Nyassa**, so as to **get** **freedom** of **transport** and **to work** on the **roads** in that region. As to the details asked for in your telegrams 354 and 360, I am waiting for replies, but I can already say that Tungue, Majapa and Mocímboa **are** **good** for **landing**. Governor
+
+## /m/7201: Lourenço Marques to Ministry of the Colonies, Lisbon, 7 April 1916
+
+- Record: https://www.ww1ciphers.com/m/7201
+- Date: 7 April 1916
+- From → to: Lourenço Marques (no signature on the two sheets) → Ultramar [Ministry of the Colonies], Lisboa (the museum: the Minister of the Colonies)
+- Archive reference: Museu da Presidência da República, Lisbon, Arquivo António José de Almeida, PT/MPR/AAJA/CX243/0034, item 128300, images 1 and 2 ([archive image](https://www.arquivo.museu.presidencia.pt/details?id=128300))
+- Key: Portuguese colonial ministry code: page label, then line, labels until July 1916
+- Credit: Modern decryption by cclodty, with the key of Jacob Houtrouw, December 2026; further readings by George Lasry, December 2026.
+- State there: deciphered
+- Groups (cipher = reading): 7935=general 10655=Northey 5931=telegrama 14755=dois pontos 43774=cooperação 35441=forças 10247=portuguesas 28641=? 12311=data 45816=vós 17843=mencionada 42759=linha 36174=Neu 42537=Lan- 9867=-gen- 39553=-burg 13442=Bismarcks- 39553=-burg 12791=então 98170=combinar 7818?=avançar 7066=para 10655=norte 43941=tropas 10247=portuguesas 12088=região 19653=suas 10760=operações 6124=via 8298=Son- 9683=-gea 7066=para 42599=Ma- 6360=-hen- 0863=-ge 46218=maio 2431=transcrição 40551=adquirir 13046=gado 5[...]=preciso 17868=mercado [...]=? 18700=agora 1718=apenas 40541=adquirir 17602=63 36948=muares 293[...]=? 40551=adquirir 1579=metrópole 5440=diminuição 6007=expedição 32416=afirm- 14704=-am 2562=faixa 21559=fronteira 1050=alemã 1243=tsé 1243=tsé 40551=adquirir 2330=? 1845=possível 19838=encomend- 14705=-ei 7066=para 5806[...]=União 7066=para 43069=actuais 6006?=expedição 7060[...]=para 6007=expedição 43060=aquisição 18738=aí 26079=comprado 43254=aqui 8522=peço dizer 100[...]=número 10925=características 7066=para 3455=obter 5953=tempo 45211=neutra 35226=situação 41949=financeira 43060=aquisição 19807=encargos 25949=província
+- Reading: **General Northey** transmite seguinte **telegrama**: "A **cooperação** de **forças portuguesas** será em **[…]** extremely useful. Julgo na **data** por **vós mencionada** estar na **linha Neu Langenburg**-**Bismarcksburg** e poder **então combinar** **avançar** **para norte**. Preferiria contudo que as **tropas portuguesas** atualmente na **região** começassem **suas operações** **via Songea** **para Mahenge** em **maio**." Fim **transcrição**. Estou procurando **adquirir gado** **preciso**, mas grande dificuldade, pois **mercado** está muito **[…]**. **Agora apenas** conseguir **adquirir 63 muares** **[…]** convenha procurar **adquirir** **metrópole** ou ar[gentina] […] número, pois **diminuição** na **expedição** deve ser grande, visto especialistas **afirmam** **faixa fronteira alemã** ser **tsé** e **tsé**, e portanto continuo procurando **adquirir** **[…] possível**. **Encomendei para União** camiões **para atuais expedição**, mas creio **para** **expedição** será mais fácil **aquisição aí**. C[aso] tenha **comprado aqui**, **peço dizer** telegraficamente **número** e **características** **para** tentar **obter** a **tempo**. **neutra** meu 441, pois **situação financeira** difi[culta] […] fortes **aquisição** e **encargos província**. […]
+- Translation: **General Northey** sends the following **telegram**: "The **co-operation** of **Portuguese forces** will be, in **[…]**, extremely useful. On the **date** **mentioned** by **you** I expect to be on the **line** **Neu Langenburg**-**Bismarcksburg**, and **then** to be able to **arrange** an **advance** **to the north**. I should prefer, however, that the **Portuguese troops** now in the **region** began **their operations** **by way of Songea** **towards Mahenge** in **May**." End of the **transcript**. I am trying to **obtain** the **needed** **cattle**, but with great difficulty, for the **market** is very **[…]**. **For the moment** I manage to **get** **only 63 mules** **[…]**. It may be advisable to try to **buy** in **the home country** or Ar[gentina] […] number, for the **reduction** in the **expedition** must be great, since specialists **state** that the **German border strip** is **tsetse** country; and so I go on trying to **obtain** **[…] possible**. **I have ordered** lorries from the **Union** **for** the **present expedition**, but I believe that **for** the **expedition** it will be easier to **buy them** **over there**. In c[ase] you have **bought** **here**, **please wire** the **number** and **characteristics**, so that I can try to **get** them in **time**. **neutral** my telegram 441, for the **financial situation** makes difficult […] heavy **purchases** and **charges** on the **province**. […]
+
+## /m/7220: Governor Abel Fontoura da Costa, São Vicente, Cape Verde, to Minister of the Colonies, Lisbon, 31 May 1916
+
+- Record: https://www.ww1ciphers.com/m/7220
+- Date: 31 May 1916
+- From → to: Governador [Abel Fontoura da Costa, governor of Cape Verde, per catalogue], S. Vicente [Cabo Verde] → Ministro [das] Colonias, Lisboa
+- Archive reference: Museu da Presidência da República, Lisbon, Arquivo António José de Almeida, PT/MPR/AAJA/CX229/0057, item 168282, images 1 and 2 ([archive image](https://www.arquivo.museu.presidencia.pt/details?id=168282))
+- Key: Portuguese colonial ministry code: page label, then line, labels until July 1916
+- Credit: Modern decryption by cclodty, with the key of Jacob Houtrouw, December 2026; further readings by George Lasry, December 2026.
+- State there: deciphered
+- Groups (cipher = reading): 15280=canhoneira 13411=Beira 36168=nem 1658=poderá 41973=fiscalizar 10638=noite 19059=canal 5424=diligência 7383=ronda 29580=pelos 40372=navios de guerra 34755=ingleses 14975=almirante 5110=quer 10711=oficiais 8019=submeter- 14719=-iam 5424=diligência 40378=necessária 40371=navios 10611=neutros 5712=dentro 18724=águas 3282=dizer 8268=se 10524=há 6242=inconveniente 12310=dar 42721=licença 17450=esclarecimento 5823=urgente
+- Reading: Urgente. **Canhoneira Beira** **nem** sempre **poderá fiscalizar noite canal**. **Diligência ronda** feita **pelos** **navios de guerra ingleses**. **almirante** **quer** seus **oficiais** **submeteriam** **diligência necessária** **navios neutros dentro águas** territoriais. Peço V.Ex.ª **dizer** **se há inconveniente dar licença**. Agradeço **esclarecimento** **urgente**. Governador
+- Translation: Urgent. The **gunboat** **Beira** will **not** always **be able** to **watch** the **channel** at **night**. The **search** on **patrol** is made **by** the **English** **warships**. The **admiral** **wants it**: his **officers** **would submit** **neutral** **ships** to the **necessary** **search** **inside** territorial **waters**. Please **say** whether there is any **objection** to **giving** **permission**. I should be grateful for an **urgent** **explanation**. Governor
+
+## /m/7222: Governor Carlos da Maia, Macau, to Minister of the Colonies, Lisbon, 18 June 1916
+
+- Record: https://www.ww1ciphers.com/m/7222
+- Date: 18 June 1916
+- From → to: Governador [Carlos da Maia, governor of Macau, per catalogue], Macau → Ministro [das] Colonias, Lisboa
+- Archive reference: Museu da Presidência da República, Lisbon, Arquivo António José de Almeida, PT/MPR/AAJA/CX229/0067, item 168292, images 1 and 2 ([archive image](https://www.arquivo.museu.presidencia.pt/details?id=168292))
+- Key: Portuguese colonial ministry code: page label, then line, labels until July 1916
+- Credit: Modern decryption by cclodty, with the key of Jacob Houtrouw, December 2026; further readings by George Lasry, December 2026.
+- State there: deciphered
+- Groups (cipher = reading): 14911=alfândega 36534=chinesa 18354=ter 1790=apreendido 12502=Xangai 17671=132 19005=caixas 15622=concessionário 10768=ópio 21714=Macau 8123=México 13666=que 17825=melaço 3105=lugar 10768=ópio 38554=cozido 41765=embarque 4990=foram 41972=fiscalizados 10902=capitania 16782=superintendência 4365=grave 5883=valor 16785=superior 42839=? 3873=contos 12310=dar 4534=quantia 15622=concessionário 7066=para 3879=contrabando 10768=ópio 37292=acordo 9642=Londres 6043=exportação 9259=secretaria 4898=levantar 7144=auto 43165=ouvir 16783=superintendente 15622=concessionário 7803=testemunhas 7144=auto 4390?=tribunal 41281=cópia 9511=V.Ex.ª 5931=telegrama 5427=diligências 43243=apuradas 4279=verdade 2553=facto 2007=responsabilidade 10902=capitania 16782=superintendência
+- Reading: **Alfândega chinesa** participou **ter apreendido Xangai 132 caixas** **concessionário ópio Macau** enviara **México**, **que** continham **melaço** **lugar** de **ópio cozido**. Empacotamento, **embarque** **foram** **fiscalizados capitania superintendência**. Assunto **grave**; **valor superior** **[…]** **contos**, podendo **dar quantia** **concessionário** reservou **para contrabando ópio acordo Londres** destinou **exportação**. Mandei **secretaria levantar auto**, **ouvir superintendente**, **concessionário**, **testemunhas**; remeti **auto tribunal**, envio **cópia V.Ex.ª**. Participarei **telegrama diligências apuradas** sobre **verdade facto** e **responsabilidade capitania superintendência**. Governador
+- Translation: The **Chinese** **customs** report that they **have** **seized** at **Shanghai** **132** **cases** which the **opium** **concessionaire** of **Macau** had sent to **Mexico** and **which** held **molasses** **instead** of **prepared** **opium**. The packing and the **loading** **had been** **supervised** by the **harbour office** and the **superintendency**. The matter is **grave**: the **value** is **above** **[…]** **contos**, and it may **give** the **sum** which the **concessionaire** kept back **for** **smuggling** the **opium** that the **London** **agreement** set aside for **export**. I have had the **secretariat** **draw up** a **report** and **hear** the **superintendent**, the **concessionaire** and **witnesses**; I have passed the **report** to the **court** and am sending **you** a **copy**. I shall **telegraph** what the **inquiries** **establish** about the **truth** of the **affair** and the **responsibility** of the **harbour office** and the **superintendency**. Governor
+
+## /m/7223: Secretary-General, Macau, to Minister of the Colonies, Lisbon, 28 November 1916
+
+- Record: https://www.ww1ciphers.com/m/7223
+- Date: 28 November 1916
+- From → to: Secretario Geral, Macao [Macau] (register: Secretary-General of Macau) → M.[inistro] Colonias, L.x [Lisboa] (register: António José de Almeida in Lisbon)
+- Archive reference: Museu da Presidência da República, Lisbon, Arquivo António José de Almeida, PT/MPR/AAJA/CX229/0073, item 168298, images 1–2 ([archive image](https://www.arquivo.museu.presidencia.pt/details?id=168298))
+- Key: Portuguese colonial ministry code: page label, then line, labels from July 1916; the last two figures are subtracted from 99 and swapped to give the line
+- Credit: Modern decryption by cclodty, with the key of Jacob Houtrouw, December 2026; further readings by George Lasry, December 2026.
+- State there: deciphered
+- Groups (cipher = reading): 16892=actualmente 31390=soldados 6506=europeus 31390=soldados 43264=indianos [...]01=existentes 6506=europeus 43264=indianos 39143=pedem 2589?=regresso total=tempo 45647=período 9213?=serviço 60968=estando 60531=reforçada 61098=guarnição 3156=chinesa 39883=próximo 13758=Macau 38775=inconveniente 1221=? 13758=Macau 4571=Taipa 3134=Coloane 21092=sem 61098=guarnição 2586=militar 46030=indicação 5898=S.Ex.ª 43538=governador 18214=não 25751=requisitar 45640=pessoal 2586=militar 19500=proposta 25787=repartição 1208=autorizado 5888=V.Ex.ª 27549=passado 19700=conforme 20921=decreto 9446=salvo ordem em contrário 25751=requisitar 43274=Índia 24531=contratar 43264=indianos 1453=completar 2807=réis 6207=pré 43554=gratificação $1000=fardamento 42340=ração 43558=governador geral 4327[...]=Índia 13983=aceitáveis 2372=despesa 9500?=disponibilidades 25498=capítulo 7240=orçamento
+- Reading: Faltam **actualmente** 228 **soldados europeus**, 29 **soldados indianos**, havendo dos **existentes** 35 **europeus**, 21 **indianos** que **pedem regresso** porque terminaram muito **tempo período serviço**. **Estando** muito **reforçada guarnição chinesa próximo Macau**, julgando **inconveniente** ter **[…] Macau**, **Taipa**, **Coloane sem guarnição militar**, **indicação** recebi **S.Ex.ª governador** de **não requisitar pessoal militar**, vou, sob **proposta repartição autorizado** telegrama **V.Ex.ª** treze março **passado**, **conforme decreto** três dezembro 1873, **salvo ordem em contrário**, **requisitar Índia contratar indianos completar** efectivos com 75 **réis pré**, 50 **gratificação**, 20 **fardamento**, 190 **ração**, condições propostas em 1915 a **governador geral Índia**, que as julga agora **aceitáveis**. **Despesa** cabe **disponibilidades capítulo** quinto **orçamento**. Secretário Geral
+- Translation: We are **now** short of 228 **European** and 29 **Indian soldiers**, and of those **present** 35 **Europeans** and 21 **Indians ask** to **go home** because they ended their **term** of **service** long ago. The **Chinese garrison close** to **Macau** having **been** much **strengthened**, I hold it **unwise** to have **[…] Macau**, **Taipa** and **Coloane without** a **military garrison**. The **direction** I received from **His Excellency** the **governor** is **not** to **ask** for **military personnel**. I shall therefore, on the **proposal** of the **department**, **authorised** by **Your Excellency’s** telegram of 13 March **last** and **in keeping with** the **decree** of 3 December 1873, **unless ordered otherwise**, **ask India** to **engage Indians** to bring the force **up to strength**, at 75 **réis pay**, 50 **allowance**, 20 **clothing** and 190 **rations**. These terms were proposed in 1915 to the **governor-general** of **India**, who now finds them **acceptable**. The **cost** can be met from the **funds available** in **chapter** five of the **budget**. Secretary General
+
+## /m/7228: Governor, São Vicente, Cape Verde, to Minister of the Colonies, Lisbon, 14 August 1916
+
+- Record: https://www.ww1ciphers.com/m/7228
+- Date: 14 August 1916
+- From → to: Governador (Abel Fontoura da Costa, governor of Cape Verde, per catalogue), St Vincent CV → Ministro Colonias, Lisboa
+- Archive reference: Museu da Presidência da República, Lisbon, Arquivo António José de Almeida, PT/MPR/AAJA/CX229/0097, item 168322, image 1 ([archive image](https://www.arquivo.museu.presidencia.pt/details?id=168322))
+- Key: Portuguese colonial ministry code: page label, then line, labels from July 1916; the last two figures are subtracted from 99 and swapped to give the line
+- Credit: Modern decryption by cclodty, with the key of Jacob Houtrouw, December 2026; further readings by George Lasry, December 2026.
+- State there: deciphered
+- Groups (cipher = reading): 9456=referência seu telegrama 9448=cônsul inglês 60509=recusa 13888=visar 31905=passaporte 9468=cônsul alemão 21092=sem 1220?=ordem 18914=ou 42601=garantir 31925=passagem 6134=17
+- Reading: Urgente. **Referência seu telegrama** 953: **cônsul inglês recusa visar passaporte** ex-**cônsul alemão sem ordem** livre governo, **ou** querendo **garantir** livre **passagem** mesmo. Paquete larga **17**. Governador
+- Translation: Urgent. **With reference to your telegram** 953: the **English consul refuses** to **visa** the **passport** of the former **German consul without** an **order** from the government (“livre governo”), **or** its being willing to **guarantee** free **passage** for him. The mail steamer leaves on the **17th**. Governor
+
+## /m/7236: Officer in charge of the government, Lourenço Marques, to Ministry of the Colonies, Lisbon, 4 April 1917
+
+- Record: https://www.ww1ciphers.com/m/7236
+- Date: 4 April 1917
+- From → to: Encarregado Governo, L. Marques [Lourenço Marques, Mozambique] (register: official in charge at Lourenço Marques) → Ultramar, Lisboa (register: Ministry of the Colonies)
+- Archive reference: Museu da Presidência da República, Lisbon, Arquivo António José de Almeida, PT/MPR/AAJA/CX230/0027, item 168380, image 1 ([archive image](https://www.arquivo.museu.presidencia.pt/details?id=168380))
+- Key: Portuguese colonial ministry code: page label, then line, labels from July 1916; the last two figures are subtracted from 99 and swapped to give the line
+- Credit: Modern decryption by cclodty, with the key of Jacob Houtrouw, December 2026; further readings by George Lasry, December 2026.
+- State there: deciphered
+- Groups (cipher = reading): 24907=substituir 36718=pedido 6806=300 24562=contos 16450=crédito 7286=ouro 1516=equivalente 43708=libras 5244=obter 31596=igual 38413=mercado 5843=exausto 7286=ouro 4496=Fazenda 4344=dívida 2372=despesa 61088=guerra 18516=ascende 24562=contos 1481=compreend- 60186=-endo 43708=libras 4365=distritos 43743=liquidada 9421=? 24562=contos
+- Reading: Aditamento meu 480, peço V. Ex.ª **substituir** meu **pedido 300 contos** para mês abril por **crédito ouro equivalente libras**, visto impossibilidade **obter igual mercado**, **exausto** encaixe **ouro Fazenda**. **Dívida** paga **despesa guerra** referida três abril **ascende** 612 **contos**, **compreendendo** 140.000 **libras**, e paga **distritos** mas não **liquidada** **[…]** 370 **contos**. Encarregado Governo
+- Translation: Further to my telegram 480, I ask Your Excellency to **replace** my **request** for **300 contos** for the month of April by a **gold credit** of **equivalent** value in **pounds**, because the **same** cannot be **had** on the **market** and the **gold** reserve of the **Treasury** is **exhausted**. The **debt** paid for **war expenses** up to 3 April **comes to** 612 **contos**, **including** 140,000 **pounds**; and what has been paid in the **districts** but not yet **settled** is **[…]** 370 **contos**. Acting governor
+
+## /m/7237: Governor, São Tomé, to Minister of the Colonies, Lisbon, 14 December 1916
+
+- Record: https://www.ww1ciphers.com/m/7237
+- Date: 14 December 1916
+- From → to: Governador, S. Thomé [São Tomé e Príncipe] (register: Governor of São Tomé e Príncipe) → Ministro Colonias, Lisboa (register: Ministry of the Colonies)
+- Archive reference: Museu da Presidência da República, Lisbon, Arquivo António José de Almeida, PT/MPR/AAJA/CX230/0031, item 168384, images 1–2 ([archive image](https://www.arquivo.museu.presidencia.pt/details?id=168384))
+- Key: Portuguese colonial ministry code: page label, then line, labels from July 1916; the last two figures are subtracted from 99 and swapped to give the line
+- Credit: Modern decryption by cclodty, with the key of Jacob Houtrouw, December 2026; further readings by George Lasry, December 2026.
+- State there: deciphered
+- Groups (cipher = reading): 25810=re- 4780=verificações 20588=alfândega 36865=escala 5077=entre 7288=oficiais 6031=termos 37038=administrador 31730=circunscrição 25810=re- 4750=verificar 45940=? 5745=prejuízo 36865=escala 6031=termos 2384?=despacho 60505=referido
+- Reading: **Reverificações alfândega** são actualmente feitas por **escala entre oficiais**, **termos** proposto meu telegrama 158 aprovado V.Ex.ª. Rogo informação se **administrador** **circunscrição** deve ou não **reverificar** quando **[…]** com **prejuízo escala** mencionada, **termos despacho referido** ofício 115, 3 outubro último. Governador
+- Translation: Customs **re-examinations** are at present done by the **officers** **in turn** **among** themselves, **as** proposed in my telegram 158 and approved by you. Please tell me whether or not the **administrator** of the **district** should do the **re-examination** when **[…]** **to the detriment** of the **roster** mentioned, under the **terms** of the **despatch** **referred to** in letter 115 of 3 October last. Governor
+
+## /m/7245: Officer in charge of the government, Lourenço Marques, to Ministry of the Colonies, Lisbon, 12 January 1917
+
+- Record: https://www.ww1ciphers.com/m/7245
+- Date: 12 January 1917
+- From → to: Encarregado Governo, L.ço Marques [official in charge of the government, Lourenço Marques, Mozambique] → Ultramar Lisboa [Ministry of the Colonies, Lisbon]
+- Archive reference: Museu da Presidência da República, Lisbon, Arquivo António José de Almeida, PT/MPR/AAJA/CX230/0061, item 168413, image 1 ([archive image](https://www.arquivo.museu.presidencia.pt/details?id=168413))
+- Key: Portuguese colonial ministry code: page label, then line, labels from July 1916; the last two figures are subtracted from 99 and swapped to give the line
+- Credit: Modern decryption by cclodty, with the key of Jacob Houtrouw, December 2026; further readings by George Lasry, December 2026.
+- State there: deciphered
+- Groups (cipher = reading): 6183=22 38160=dezembro 39453=Mossamedes 2064=Cabo 6718=Tigres 21081=sim
+- Reading: 77. Referência 1667: embarcou **22 dezembro** vapor **Mossâmedes**, toca **Cabo**, **Tigres**. Referência 1669: é muito provável que **sim**. Encarregado Governo
+- Translation: No. 77. With reference to 1667: embarked on **22 December** on the steamer **Mossâmedes**, calling at the **Cape** and **Tigres**. With reference to 1669: very probably **yes**. Acting governor
+
+## /m/7251: Governor Abel Fontoura da Costa, São Vicente, Cape Verde, to Minister of the Colonies, Lisbon, 1 December 1916
+
+- Record: https://www.ww1ciphers.com/m/7251
+- Date: 1 December 1916
+- From → to: Governador [Abel Fontoura da Costa, governor of Cape Verde, per catalogue], S. Vicente, Cabo Verde → Ministro [das] Colonias, Lisboa
+- Archive reference: Museu da Presidência da República, Lisbon, Arquivo António José de Almeida, PT/MPR/AAJA/CX230/0080, item 168432, image 1 ([archive image](https://www.arquivo.museu.presidencia.pt/details?id=168432))
+- Key: Portuguese colonial ministry code: page label, then line, labels from July 1916; the last two figures are subtracted from 99 and swapped to give the line
+- Credit: Modern decryption by cclodty, with the key of Jacob Houtrouw, December 2026; further readings by George Lasry, December 2026.
+- State there: deciphered
+- Groups (cipher = reading): 5629=enviar 16762=praças 13247=brigada 60524=reforçar 45155=marinha 25467=carabinas 45155=marinha 9813=munições 45640=pessoal 19874=espingardas
+- Reading: 169. Peço V. Ex.ª **enviar** quinze **praças** primeira **brigada** para **reforçar** destacamento **marinha**, quarenta **carabinas marinha** com **munições**, além **pessoal** para projectar. Igualmente satisfazer urgência pedido dezanove março **espingardas** K. Governador
+- Translation: No. 169. I ask Your Excellency to **send** fifteen **men** of the first **brigade** to **reinforce** the **naval** detachment, forty **naval carbines** with **ammunition**, besides **personnel** for the projector. Likewise to meet urgently the request of nineteenth March for **rifles** K. Governor
+
+## /m/7253: Governor-General, Luanda, to Minister of the Colonies, Lisbon, 18 December 1916
+
+- Record: https://www.ww1ciphers.com/m/7253
+- Date: 18 December 1916
+- From → to: Governador Geral, Loanda [Luanda, Angola] (register: Governor-general of Angola) → Ministro Colonias, Lisboa (register: Ministry of the Colonies)
+- Archive reference: Museu da Presidência da República, Lisbon, Arquivo António José de Almeida, PT/MPR/AAJA/CX230/0085, item 168437, image 1 ([archive image](https://www.arquivo.museu.presidencia.pt/details?id=168437))
+- Key: Portuguese colonial ministry code: page label, then line, labels from July 1916; the last two figures are subtracted from 99 and swapped to give the line
+- Credit: Modern decryption by cclodty, with the key of Jacob Houtrouw, December 2026; further readings by George Lasry, December 2026.
+- State there: deciphered
+- Groups (cipher = reading): 31337=situação 9254=séria 38463=-mente 13642=agravada 25093=ameaç- 60176=-ada 8513=reacção 9538=difícil 20957=debelar 20157=porá 45677=perigo 8001=segurança 7320=ordem 29067=indispensável 2872=remessa 25006=300 24502=contos 2591=minha 19500=proposta 6251=procedimento 20167=pôr 6031=termo 31091=falsa 31337=situação
+- Reading: 886. **Situação** descrita ofício 18 novembro e ofícios anteriores, 23 de 31 de julho, 652 de 19 setembro, **seriamente agravada**, **ameaçada reacção** que será **difícil debelar** e **porá perigo segurança ordem** província. **Indispensável** imediatamente **remessa 300 contos**, sem descurar **minha proposta** último ofício ou **procedimento** equivalente para **pôr termo falsa situação**. Governador Geral
+- Translation: No. 886. The **situation** described in the letter of 18 November and the earlier letters, no. 23 of 31 July and no. 652 of 19 September, has become **seriously worse**, is **threatened** by a **reaction** that will be **hard** to **put down** and **will endanger** the **security** and **order** of the province. A **remittance** of **300 contos** is **indispensable** at once, without losing sight of **my proposal** in the last letter, or of some equivalent **step**, so as to **put** an **end** to this **false situation**. Governor General
+
+## /m/7282: Governor, Macau, to Minister of the Colonies, Lisbon, 7 July 1916
+
+- Record: https://www.ww1ciphers.com/m/7282
+- Date: 7 July 1916
+- From → to: Governador (governor of Macau, per catalogue), Macau → Ministro Colonias, Lisbon (catalogue: António José de Almeida)
+- Archive reference: Museu da Presidência da República, Lisbon, Arquivo António José de Almeida, PT/MPR/AAJA/CX232/0032, item 168621, image 1 ([archive image](https://www.arquivo.museu.presidencia.pt/details?id=168621))
+- Key: Portuguese colonial ministry code: page label, then line, labels until July 1916
+- Credit: Modern decryption by cclodty, with the key of Jacob Houtrouw, December 2026; further readings by George Lasry, December 2026.
+- State there: deciphered
+- Groups (cipher = reading): 5163=peço 36953=muito 6491?=interesse 4121?=autorizar 2834=ir 9633=Lisboa 15674=conferenciar 9511?=V.Ex.ª 35244=sobre 36964=múltiplos 16977=importantes 10807=assuntos 40515=administração 38141=colónia 25912=prosseguir 3421=obras 1838=porto
+- Reading: **Peço muito interesse** **autorizar ir Lisboa conferenciar V.Ex.ª sobre múltiplos importantes assuntos administração colónia** e **prosseguir obras porto**. Governador
+- Translation: **I beg you very much**, as a matter of **interest**, **to authorise** me **to go** to **Lisbon** **to confer** with **Your Excellency** **on** **many important matters** of the **administration** of the **colony** and on **going on** with the **harbour** **works**. Governor
+
+## /m/7292: Governor, São Vicente, Cape Verde, to Minister of the Colonies, Lisbon, 14 July 1916
+
+- Record: https://www.ww1ciphers.com/m/7292
+- Date: 14 July 1916
+- From → to: Governador (governor of Cape Verde), São Vicente, Cabo Verde → Ministro Colonias, Lisbon
+- Archive reference: Museu da Presidência da República, Lisbon, Arquivo António José de Almeida, PT/MPR/AAJA/CX232/0062, item 168651, image 1 ([archive image](https://www.arquivo.museu.presidencia.pt/details?id=168651))
+- Key: Portuguese colonial ministry code: page label, then line, labels from July 1916; the last two figures are the line
+- Credit: Modern decryption by cclodty, with the key of Jacob Houtrouw, December 2026; further readings by George Lasry, December 2026.
+- State there: deciphered
+- Groups (cipher = reading): 18258=não 39135=quis 36511=pagar 8014?=saque 28220=meu 43520=governo 43719=libras 39641=mandar 36511=pagar
+- Reading: Urgente. Acabo saber Macau **não quis pagar saque meu governo** quatro mil duzentas **libras**, feito harmonia ofício 163, quatorze, de 18 janeiro sexta repartição. Peço V. Ex.ª **mandar pagar**. Governador
+- Translation: Urgent. I have just learnt that Macau did **not want** to **pay** a **draft** of **my government** for four thousand two hundred **pounds**, drawn in accordance with letter 163, 14, of 18 January from the sixth department. I ask Your Excellency to **order** it to be **paid**. Governor
+
+## /m/7303: Governor-General, Luanda, to Minister of the Colonies, Lisbon, 26 July 1916
+
+- Record: https://www.ww1ciphers.com/m/7303
+- Date: 26 July 1916
+- From → to: Governador Geral (Pedro Massano de Amorim, Governor-General of Angola, per catalogue), Loanda → Ministro Colonias, Lisbon
+- Archive reference: Museu da Presidência da República, Lisbon, Arquivo António José de Almeida, PT/MPR/AAJA/CX232/0095, item 168684, image 1 ([archive image](https://www.arquivo.museu.presidencia.pt/details?id=168684))
+- Key: Portuguese colonial ministry code: page label, then line, labels until July 1916
+- Credit: Modern decryption by cclodty, with the key of Jacob Houtrouw, December 2026; further readings by George Lasry, December 2026.
+- State there: deciphered
+- Groups (cipher = reading): 25727=artigo 4856=lei 43712=contrariada 9605=La- 15955=provisoriamente 34707=Huíla 39819=irregularidades 6468=inteligência 43237=aptidão 41725=dele 7066=para 3739=rápida 9539=execução 3968=serviço 15856=saída 9605=La- 13425=Benguela 5822=urgência 6181=vinda 4310=governador 18931=Freire 26020=comunic- 14710=-arei 15684=confidencialmente
+- Reading: 680. Referência telegrama 869, **artigo lei** citada não foi **contrariada**. **La-** mandado serviço **provisoriamente Huíla** regulamentar **irregularidades** encontrei ali. Ordem dada diz: conto **inteligência aptidão dele para rápida execução serviço**, deve ainda informar. **Saída La-** agora **Benguela** necessária por motivos determinaram **urgência vinda governador Freire** e outras **comunicarei confidencialmente**. Governador Geral
+- Translation: No. 680. With reference to telegram 869: the **article** of the **law** cited was not **infringed**. **La-** was sent on duty to **Huíla for the time being**, to regulate **irregularities** found there. The order given says: I count on **his intelligence** and **ability for** the **quick execution** of the **service**; he must also report. The **departure** of **La-** now for **Benguela** is necessary for the reasons that made the **coming** of **governor Freire urgent**, and for others that **I shall report in confidence**. Governor General
+
+## /m/7311: Governor-General, Luanda, to Minister of the Colonies, Lisbon, 5 January 1917
+
+- Record: https://www.ww1ciphers.com/m/7311
+- Date: 5 January 1917
+- From → to: Governador Geral, Loanda [Luanda, Angola] (register: Pedro Massano de Amorim, governor of Angola) → Ministro Colonias Lisboa [Ministry of the Colonies, Lisbon]
+- Archive reference: Museu da Presidência da República, Lisbon, Arquivo António José de Almeida, PT/MPR/AAJA/CX233/0049, item 168745, images 1–3 ([archive image](https://www.arquivo.museu.presidencia.pt/details?id=168745))
+- Key: Portuguese colonial ministry code: page label, then line, labels from July 1916; the last two figures are subtracted from 99 and swapped to give the line
+- Credit: Modern decryption by cclodty, with the key of Jacob Houtrouw, December 2026; further readings by George Lasry, December 2026.
+- State there: deciphered
+- Groups (cipher = reading): 45214=nossas 2896=reiteradas 24128=instâncias 4909=residente 43244=inglês 5702=comandante 7047=Baixo 3170=Cunene 5023=enviada 24885=força 18419=expedicionária 37038=administrador 39847=protectorado 42839=Mandume 24885=força 38150=dia 6125=8 18987=On- 24291=-don- 9639=-gua 60289=ordenado 5702=comandante 7047=Baixo 3170=Cunene 8937=intervir 45214=nossas 16285=tropas 7293=operações 25181=polícia 6050=território 19625=português 43597=governo 8839?=União 45214=nossas 16285=tropas 18214=não 6050=território 39847=protectorado 36718=pedido 9825=movimento 16285=tropas 25304=fronteira 3170=Cunene 43229=Huíla 42698=fundos 5023=enviados 5716=coloc- 60159=-am 39805=província 367?12=pior 31337=situações
+- Reading: 13. Consequência **nossas reiteradas instâncias**, **residente inglês** informou **comandante Baixo Cunene** que vai ser **enviada força expedicionária** pelo **administrador protectorado** contra **Mandume** e **força** esperada **dia 8 Ondongua**. Conquanto tenha **ordenado** a **comandante Baixo Cunene** para não **intervir** com **nossas tropas** senão para **operações polícia** dentro **território português**, e seja desejo **governo União** que **nossas tropas não** entrem **território protectorado** salvo **pedido**, serão indispensáveis **movimento tropas** aquém **fronteira**. **Cunene** e **Huíla** exaustos **fundos**, que se não forem **enviados colocam província pior** das **situações**. Insto com mais este motivo rápida solução meu telegrama 886. Governador Geral
+- Translation: No. 13. As a result of **our repeated requests**, the **British resident** has informed the **commander** of the **Lower Cunene** that an **expeditionary force** is to be **sent** by the **administrator** of the **Protectorate** against **Mandume**, and that the **force** is expected on the **8th** at **Ondongua**. Although I have **ordered** the **commander** of the **Lower Cunene** not to **take action** with **our troops** except for **police operations** inside **Portuguese territory**, and although the **government** of the **Union** wishes **our troops not** to enter the **territory** of the **Protectorate** unless **asked**, **movements** of **troops** on this side of the **frontier** will be indispensable. **Cunene** and **Huíla** have run out of **funds**; if these are not **sent**, the **province** will be **put** in the **worst** of **situations**. With this further reason I press for a quick settlement of my telegram 886. Governor General
+
+## /m/7315: Governor, São Vicente, Cape Verde, to Minister of the Colonies, Lisbon, 28 October 1916
+
+- Record: https://www.ww1ciphers.com/m/7315
+- Date: 28 October 1916
+- From → to: Governador (Abel Fontoura da Costa, governor of Cape Verde, per catalogue), S. Vicente C. Verde → Ministro Colonias, Lisboa
+- Archive reference: Museu da Presidência da República, Lisbon, Arquivo António José de Almeida, PT/MPR/AAJA/CX233/0057, item 168753, images 1 and 2 ([archive image](https://www.arquivo.museu.presidencia.pt/details?id=168753))
+- Key: Portuguese colonial ministry code: page label, then line, labels from July 1916; the last two figures are subtracted from 99 and swapped to give the line
+- Credit: Modern decryption by cclodty, with the key of Jacob Houtrouw, December 2026; further readings by George Lasry, December 2026.
+- State there: deciphered
+- Groups (cipher = reading): 14091=confidencial, reservado e urgente 43960=consta 13899=vir- 60189=-á 43575=grande 38188=destacamento 45155=marinhagem 31239=defesa 7366=S. Vicente 7993?=rog- 60199=-o 39642=mandem 45155=marinhagem 7608=somente 45640=pessoal 39123=pedi 18297=meu 6086=telegrama 45696=permanência 45216=noite 31732=cidade 60696=de 45165=marinheiros 5155=prejudica zero?=ordem 43543=grave 4624=rixa 45165=marinheiros 16768=populares 16957=há 38150=dias 45165=marinheiro 18544=assassinado 25181=polícia 16768=populares 25181=polícias 45165=marinheiros 31658=fica- 60186=-ndo 25987=hospital 7412=ferido 39855=providências 35786=têm 2952?=evitado 2395?=desordens 38281=vindo 45165=marinheiros 6215=prev- 60199=-ejo 25736=repetição 45667=perigosa 6201=presença 19811=esquadra 43244=inglesa
+- Reading: Urgente. **Confidencial, reservado e urgente**. **Consta** **virá** primeiro transporte **grande destacamento marinhagem defesa S. Vicente**. **Rogo** **mandem** de **marinhagem somente pessoal** **pedi meu telegrama** 135. **Permanência noite cidade de marinheiros prejudica ordem**, visto muito **grave rixa marinheiros** e **populares**, tendo **há dias** **marinheiro assassinado** um **polícia** e **populares** **polícias** caçado **marinheiros**, **ficando** um **hospital ferido**. **Providências** tomadas **têm** **evitado** novas **desordens**. **Vindo** agora **marinheiros** habitar cidade, **prevejo** **repetição** assaz **perigosa** **presença** **esquadra inglesa**. Governador
+- Translation: Urgent. **Confidential, reserved and urgent**. **It is said** that a **large detachment** of **sailors** for the **defence** of **São Vicente** **is to come** by the first transport. **I ask** that of **sailors** **only** the **men** **I requested** in **my telegram** 135 **be sent**. The **stay** of **sailors** in the **town** at **night** **harms** **order**, for there has been a very **serious brawl** between **sailors** and **townspeople**: some **days** ago a **sailor** **murdered** a **policeman**, and **townspeople** and **policemen** hunted **sailors**, one **being left** in **hospital** **wounded**. The **measures** taken **have** **prevented** new **disorders**. If **sailors** now **come** to live in the town, **I foresee** a **repetition**, quite **dangerous** **in the presence of** the **English** **squadron**. Governor
+
+## /m/7320: Governor, São Tomé, to Minister of the Colonies, Lisbon, 8 November 1916
+
+- Record: https://www.ww1ciphers.com/m/7320
+- Date: 8 November 1916
+- From → to: Governador (Rafael dos Santos Oliveira, governor of São Tomé e Príncipe, per catalogue), S. Thomé → Ministro Colonias, Lisboa
+- Archive reference: Museu da Presidência da República, Lisbon, Arquivo António José de Almeida, PT/MPR/AAJA/CX233/0090, item 168786, image 1 ([archive image](https://www.arquivo.museu.presidencia.pt/details?id=168786))
+- Key: Portuguese colonial ministry code: page label, then line, labels from July 1916; the last two figures are subtracted from 99 and swapped to give the line
+- Credit: Modern decryption by cclodty, with the key of Jacob Houtrouw, December 2026; further readings by George Lasry, December 2026.
+- State there: deciphered
+- Groups (cipher = reading): 9456=referência seu telegrama 25958=ontem 7198=infor- 60199=-mo 38133=determinado 6086=telegrama 60349=junho 18214=não 45187=marcar 17019=eleição 21092=sem 24558=consultar 43597=governo 2558=meu 6086=telegrama 60349=julho 19500=proposta 27689=agosto 42?74=? 9242=setembro 21092=sem 4995=resposta 1066=até 2760=dia 27699=agora 60389=julgo 18527=artigo 8481=código 17068=eleitoral 8502=realizar 7220=ordem 18434=expressa
+- Reading: Urgente. **Referência seu telegrama ontem**, **informo** V.Ex.ª ter sido **determinado telegrama** 28 **junho** 1915 **não marcar** dia **eleição sem consultar governo**. **Meu telegrama** 20 **julho** 1915, **proposta** fixação data para **agosto** **[…]** **setembro**, **sem resposta até** **dia** hoje. **Agora julgo** termos **artigo** 172 **código eleitoral** só poderem **realizar**-se **ordem expressa** V.Ex.ª Governador
+- Translation: Urgent. **With reference to your telegram** of **yesterday**, **I inform** you that a **telegram** of 28 **June** 1915 **ordered** that **no** day be **fixed** for the **election** **without consulting** the **government**. **My telegram** of 20 **July** 1915, which **proposed** fixing a date for **August** **[…]** **September**, has had **no answer** **to** this **day**. **I now consider** that under **article** 172 of the **electoral** **code** the elections can **be held** only by your **express** **order**. Governor
+
+## /m/7341: Governor-General, Luanda, to Minister of the Colonies, Lisbon, 11 January 1917
+
+- Record: https://www.ww1ciphers.com/m/7341
+- Date: 11 January 1917
+- From → to: Governador Geral, Loanda [Luanda, Angola] (register: Pedro Massano de Amorim, governor of Angola) → Ministro Colonias Lisboa [Ministry of the Colonies, Lisbon]
+- Archive reference: Museu da Presidência da República, Lisbon, Arquivo António José de Almeida, PT/MPR/AAJA/CX234/0033, item 168858, images 1–2 ([archive image](https://www.arquivo.museu.presidencia.pt/details?id=168858))
+- Key: Portuguese colonial ministry code: page label, then line, labels from July 1916; the last two figures are subtracted from 99 and swapped to give the line
+- Credit: Modern decryption by cclodty, with the key of Jacob Houtrouw, December 2026; further readings by George Lasry, December 2026.
+- State there: deciphered
+- Groups (cipher = reading): 25440=caso 5888=V.Ex.ª 18214=não 38123=determinar 24948=contrário 18214=não 39872=publico 16776=portaria 8031?=termos 42312=quinta 8299=a 6923=-li- 18243=-ne- 8299=-a 36862=parágrafo 42326=quarto 18527=artigo 6163=24 20931=decreto 6022?=orgânico 16457=correio 6046=telégrafo 39772=enquanto 36794=pendem 8970=investigações 60545=referentes 9554=director 16457=correio 9554=director 6046=telégrafo 25833=que 19363=implic- 60159=-am 6250=procedimento 9533=disciplinar 9238=senão 60224=outros
+- Reading: 22. **Caso V. Ex.ª não determinar contrário**, **não publico portaria termos quinta alínea parágrafo quarto artigo 24 decreto orgânico correio telégrafo enquanto pendem investigações**s **referentes**s **director correio**, **director telégrafo**, **que implicam procedimento disciplinar**, **senão outros**. Governador Geral
+- Translation: No. 22. **Unless Your Excellency decides otherwise**, I shall **not publish** the **ordinance** under the **fifth item** of **paragraph four** of **article 24** of the **organic decree** on **posts** and **telegraphs while inquiries are pending** **about** the **director** of **posts** and the **director** of **telegraphs**, **which involve disciplinary proceedings**, **if not others**. Governor General
+
+## /m/7343: Officer in charge of the government, Lourenço Marques, Mozambique, to Ministry of the Colonies, Lisbon, 24 March 1917
+
+- Record: https://www.ww1ciphers.com/m/7343
+- Date: 24 March 1917
+- From → to: Encarregado Governo, Lourenço Marques [Mozambique] (register: official in charge at Lourenço Marques) → Ultramar, Lisboa (register: Ministry of the Colonies)
+- Archive reference: Museu da Presidência da República, Lisbon, Arquivo António José de Almeida, PT/MPR/AAJA/CX234/0038, item 168863, image 1 ([archive image](https://www.arquivo.museu.presidencia.pt/details?id=168863))
+- Key: Portuguese colonial ministry code: page label, then line, labels from July 1916; the last two figures are subtracted from 99 and swapped to give the line
+- Credit: Modern decryption by cclodty, with the key of Jacob Houtrouw, December 2026; further readings by George Lasry, December 2026.
+- State there: deciphered
+- Groups (cipher = reading): [...]5113=preparação 7240=orçamento 43558=governador geral 31265=deix- 60129=-ou 5806=execução 4749=várias 39855=providências 60948=estar 19582=pronto 3581=antes 60379=julho 38470=mesmo 7240=orçamento 38292=vigorar 6195=1 60379=julho 7396=us- 60186=-ando 43558=governador geral 25192=poderes 20931=decreto
+- Reading: 450. Transmiti geral matéria ofício cinco janeiro, chegado aqui 19 corrente, sobre **preparação orçamento**. Devo informar **governador geral deixou** em **execução várias providências** para **estar pronto antes julho**, mediante seu exame, **mesmo orçamento** para **vigorar 1 julho**, **usando governador geral poderes decreto** 31 março. Encarregado Governo
+- Translation: No. 450. I have passed on to the general … the substance of the letter of 5 January, which reached here on the 19th of this month, about the **preparation** of the **budget**. I must report that the **governor general left several measures** under **way** so that the **said budget**, after examination, should **be ready before July** and **come into force** on **1 July**, the **governor general making use** of the **powers** of the **decree** of 31 March. Acting governor
+
+## /m/7354: Officer in charge of the government, Lourenço Marques, Mozambique, to Ministry of the Colonies, Lisbon, 13 April 1917
+
+- Record: https://www.ww1ciphers.com/m/7354
+- Date: 13 April 1917
+- From → to: Encarregado Governo, Lourenço Marques [Mozambique] (register: official in charge at Lourenço Marques) → Ultramar, Lisboa (register: Ministry of the Colonies)
+- Archive reference: Museu da Presidência da República, Lisbon, Arquivo António José de Almeida, PT/MPR/AAJA/CX234/0106, item 168930, image 1 ([archive image](https://www.arquivo.museu.presidencia.pt/details?id=168930))
+- Key: Portuguese colonial ministry code: page label, then line, labels from July 1916; the last two figures are subtracted from 99 and swapped to give the line
+- Credit: Modern decryption by cclodty, with the key of Jacob Houtrouw, December 2026; further readings by George Lasry, December 2026.
+- State there: deciphered
+- Groups (cipher = reading): 31337=situação 61440=Zambézia 7129=informações 38257=via 6375=Rodésia 42853=Niassa 43244=inglês 38484=menor 31383=sobressalto 39855=providências 2586=militares 37026=adoptadas 60515=referente 3052=Chemba 19780=confirmada 43568=governador do distrito 6739=Tete
+- Reading: **Situação Zambézia** mantém-se sem alteração. **Informações** vindas **via Rodésia** e **Niassa inglês** denotam contudo **menor sobressalto**, o que atribuo já terem começado fazer efeito **providências militares adoptadas**. Notícia **referente Chemba** ainda não **confirmada governador do distrito Tete**. Encarregado Governo
+- Translation: The **situation** in **Zambezia** is unchanged. **News** that has come **by way of** **Rhodesia** and **British Nyasaland** shows, however, **less alarm**, which I put down to the **military measures** **taken** having already begun to have effect. The news **about** **Chemba** has not yet been **confirmed** by the **governor of the district** of **Tete**. Acting Governor
+
+## /m/7356: Officer in charge of the government, Lourenço Marques, to Ministry of the Colonies, Lisbon, 1917
+
+- Record: https://www.ww1ciphers.com/m/7356
+- Date: 1917
+- From → to: Encarregado Governo, L. Marques [official in charge of the government, Lourenço Marques, Mozambique] (register: Lourenço Marques) → Ultramar Lisboa [Ministry of the Colonies, Lisbon]
+- Archive reference: Museu da Presidência da República, Lisbon, Arquivo António José de Almeida, PT/MPR/AAJA/CX234/0116, item 168940, image 1 ([archive image](https://www.arquivo.museu.presidencia.pt/details?id=168940))
+- Key: Portuguese colonial ministry code: page label, then line, labels from July 1916; the last two figures are subtracted from 99 and swapped to give the line
+- Credit: Modern decryption by cclodty, with the key of Jacob Houtrouw, December 2026; further readings by George Lasry, December 2026.
+- State there: deciphered
+- Groups (cipher = reading): 4187=auctorisação 18465=exportação 6736=Transval 2517=milho 18377=impróprio 18465=exportação 19087=longo 31471=curso 2517=milho 39849=próprio 18465=exportação 19087=longo 31471=curso
+- Reading: 454. Aditamento meus 177, 320: peço **autorizar exportação Transval**, outros pontos, **milho impróprio** **exportação longo curso**. Quanto a **milho próprio** para **exportação longo curso**, peço V.Ex.ª solução; poderia ser regulada segundo proposta meu 320 ou mediante autorizações especiais para cada caso. Encarregado Governo
+- Translation: No. 454. Further to my telegrams 177 and 320, I ask for **authorisation** to **export** to the **Transvaal** and other places the **maize** that is **unfit** for **export** over **long sea routes**. As for **maize** that is **fit** for **export** over **long sea routes**, I ask Your Excellency for a decision; the matter could be settled as proposed in my telegram 320, or by a special permit for each case. Acting Governor
+
+## /m/7362: Officer in charge of the government, Lourenço Marques, to Ministry of the Colonies, Lisbon, 22 May 1916
+
+- Record: https://www.ww1ciphers.com/m/7362
+- Date: 22 May 1916
+- From → to: Encarregado [do] Governo [official in charge of the government], Lourenço Marques → Ultramar [Ministry of the Colonies], Lisboa; "para Pinto Bastos"
+- Archive reference: Museu da Presidência da República, Lisbon, Arquivo António José de Almeida, PT/MPR/AAJA/CX235/0015, item 168962, image 1 ([archive image](https://www.arquivo.museu.presidencia.pt/details?id=168962))
+- Key: Portuguese colonial ministry code: page label, then line, labels until July 1916
+- Credit: Modern decryption by cclodty, with the key of Jacob Houtrouw, December 2026; further readings by George Lasry, December 2026.
+- State there: deciphered
+- Groups (cipher = reading): 35419=fogueiros 4603=machinistas 6298=indicados 36158=não 7500=disponíveis 13620=por 41228=repatriados 8515=cônsul inglês 42010=substitutos
+- Reading: Para Pinto Bastos: **fogueiros** **maquinistas** **indicados** meu telegrama 629 **não disponíveis** já **por** terem sido **repatriados** **cônsul inglês**. Urgente vinda **substitutos**. Encarregado Governo
+- Translation: For Pinto Bastos: the **stokers** and **engineers** **named** in my telegram 629 are **no** longer **available**, **because** they have been **sent home** by the **British consul**. It is urgent that **substitutes** should come. Acting Governor
+
+## /m/7364: Secretary-General, Macau, to Minister of the Colonies, Lisbon, 6 March 1917
+
+- Record: https://www.ww1ciphers.com/m/7364
+- Date: 6 March 1917
+- From → to: Secretario Geral, Macau (register: Secretary-General of Macau) → Ministro Colonias, Lisboa (register: to António José de Almeida in Lisbon)
+- Archive reference: Museu da Presidência da República, Lisbon, Arquivo António José de Almeida, PT/MPR/AAJA/CX235/0019, item 168966, image 1 ([archive image](https://www.arquivo.museu.presidencia.pt/details?id=168966))
+- Key: Portuguese colonial ministry code: page label, then line, labels from July 1916; the last two figures are subtracted from 99 and swapped to give the line
+- Credit: Modern decryption by cclodty, with the key of Jacob Houtrouw, December 2026; further readings by George Lasry, December 2026.
+- State there: deciphered
+- Groups (cipher = reading): 60362=lâminas 26021=amostras 25190=pólvora 24391=canhoneira 4224=manchas 20962=decomposição 25491=cartuchos 35593=papel 24596=contacto 60498=desconhecido 4914=resultado 24391=canhoneira 25629=perante 1469=comissão 18596=artilharia 1773=naval
+- Reading: Algumas **lâminas amostras pólvora** BM 5 **canhoneira** apresentam **manchas decomposição**, outras **cartuchos** avermelham **papel** tornesol **contacto**. **Desconhecido resultado** análises após 1915. **Canhoneira perante comissão artilharia naval**. Secretário-Geral
+- Translation: Some **strips** of the **samples** of BM 5 **powder** of the **gunboat** show **stains** of **decomposition**; others, from **cartridges**, redden litmus **paper** on **contact**. The **result** of the analyses after 1915 is **not known**. The **gunboat** is **before** the **naval** **artillery** **commission**. Secretary General
+
+## /m/14945: Governor-General Pedro Massano de Amorim, Luanda, to Ministry of the Colonies, Lisbon, 10 April 1917
+
+- Record: https://www.ww1ciphers.com/m/14945
+- Date: 10 April 1917
+- From → to: Governador Geral [Pedro Massano de Amorim, governor-general of Angola, per catalogue], Luanda → Colonias, Lisboa
+- Archive reference: Museu da Presidência da República, Lisbon, Arquivo António José de Almeida, PT/MPR/AAJA/CX230/0108, item 168460, image 1 ([archive image](https://www.arquivo.museu.presidencia.pt/details?id=168460))
+- Key: Portuguese colonial ministry code: page label, then line, labels from July 1916; the last two figures are subtracted from 99 and swapped to give the line
+- Credit: Modern decryption by cclodty, with the key of Jacob Houtrouw, December 2026; further readings by George Lasry, December 2026.
+- State there: deciphered
+- Groups (cipher = reading): 36718=pedido 7469=farinha 18519=arroz 36246=sacos 1049=açúcar 13209=branco 25453=carregamento 1049=açúcar 2509=metrópole
+- Reading: Referência 2084, acho conveniente satisfação **pedido** transporte **farinha**, **arroz**, **sacos** **açúcar** **branco**, **carregamento** aqui **açúcar** para **metrópole**. Governador Geral
+- Translation: With reference to your 2084, I think it advisable to grant the **request** for transport of **flour**, **rice**, **sacks** of **white** **sugar**, with **loading** here of **sugar** for **Portugal**. Governor General
+
+## /m/14946: Governor-General, Quionga, to Ministry of the Colonies, Lisbon, 23 May 1916
+
+- Record: https://www.ww1ciphers.com/m/14946
+- Date: 23 May 1916
+- From → to: Governador Geral [governor-general of Mozambique], Quionga → Ultramar, Lisboa (Ministry of the Colonies)
+- Archive reference: Museu da Presidência da República, Lisbon, Arquivo António José de Almeida, PT/MPR/AAJA/CX231/0066, item 168532, image 1 ([archive image](https://www.arquivo.museu.presidencia.pt/details?id=168532))
+- Key: Portuguese colonial ministry code: page label, then line, labels until July 1916
+- Credit: Modern decryption by cclodty, with the key of Jacob Houtrouw, December 2026; further readings by George Lasry, December 2026.
+- State there: deciphered
+- Groups (cipher = reading): 1880=prata 1050=alemã 43937=trocar 1880=prata 10247=portuguesa 8523=peço informar 1880=prata 43673=cobre 37158=não 47260=aceitam 14530=moeda
+- Reading: Requisito urgência serviço expedição tenente administração militar César Martins Freitas, está Moçâmedes. Peço V. Ex.ª dar providências urgentes fim completar efetivos batalhão esta expedição conforme indicações meu telegrama. Expedição tem seu poder 14 contos **prata** **alemã**, pode enviar metrópole para **trocar** **prata** **portuguesa**? **Peço informar** possibilidade operação, sendo urgente mandar **prata** **cobre**, pois indígenas Quionga **não** **aceitam** outra **moeda**. Governador Geral, Quionga
+- Translation: I urgently request, for service with the expedition, Lieutenant César Martins Freitas of the military administration, who is at Moçâmedes. Please take urgent steps to bring the battalion of this expedition up to strength, as set out in my telegram. The expedition holds 14 contos in **German** **silver**: can it send them to the home country to be **changed** for **Portuguese** **silver**? **Please let me know** whether this can be done. It is urgent to send **silver** and **copper**, because the natives of Quionga **do not** **accept** any other **coin**. Governor-General, Quionga
+
+## /m/14947: Governor-General Álvaro Xavier de Castro, Quionga, to Ministry of the Colonies, Lisbon, 21 May 1916
+
+- Record: https://www.ww1ciphers.com/m/14947
+- Date: 21 May 1916
+- From → to: Governador Geral [Álvaro Xavier de Castro, governor-general of Mozambique, per catalogue], Quionga → Ultramar, Lisboa (Ministry of the Colonies)
+- Archive reference: Museu da Presidência da República, Lisbon, Arquivo António José de Almeida, PT/MPR/AAJA/CX231/0098, item 168564, image 1 ([archive image](https://www.arquivo.museu.presidencia.pt/details?id=168564))
+- Key: Portuguese colonial ministry code: page label, then line, labels until July 1916
+- Credit: Modern decryption by cclodty, with the key of Jacob Houtrouw, December 2026.
+- State there: deciphered
+- Groups (cipher = reading): 9803=fim 36119=mês 32688=percorrer 1856=postos 21559=fronteira 7066=para 35888=Rovuma
+- Reading: Cheguei ontem Palma, estou hoje Quionga, região muito cultivada. Enviarei relatório sobre minhas impressões logo volte Lourenço Marques, porventura farei **fim** **mês**. Aproveito dias estada **percorrer** **postos** **fronteira** **para** **Rovuma**. Não esquecer comunicar dia partida expedição. Governador Geral
+- Translation: I arrived at Palma yesterday and am today at Quionga, a well cultivated region. I will send a report on my impressions as soon as I am back in Lourenço Marques, perhaps at the **end** of the **month**. I am using the days of my stay to **visit** the **frontier** **posts** **towards** the **Rovuma**. Do not forget to tell me the day on which the expedition leaves. Governor-General
+
+## /m/14948: Governor Rafael dos Santos Oliveira, São Tomé, to Minister of the Colonies, Lisbon, 1 January 1917
+
+- Record: https://www.ww1ciphers.com/m/14948
+- Date: 1 January 1917
+- From → to: Governador [Rafael dos Santos Oliveira, governor of São Tomé e Príncipe, per catalogue], São Tomé → Ministro Colonias, Lisboa
+- Archive reference: Museu da Presidência da República, Lisbon, Arquivo António José de Almeida, PT/MPR/AAJA/CX234/0115, item 168939, image 1 ([archive image](https://www.arquivo.museu.presidencia.pt/details?id=168939))
+- Key: Portuguese colonial ministry code: page label, then line, labels from July 1916; the last two figures are subtracted from 99 and swapped to give the line
+- Credit: Modern decryption by cclodty, with the key of Jacob Houtrouw, December 2026; further readings by George Lasry, December 2026.
+- State there: deciphered
+- Groups (cipher = reading): 1029=assunto 45786=tem 18288=me 38402=merecido 4292=maneira 16787=porém 31071=falta 39253=transporte 19317=impedir 60129=-ara 25726=repatriação 60405=desejar 38930=-ia 1029=assunto 18797=submetido 7257=ofício 3797=África 45180=máxima 19057=lotação
+- Reading: **Assunto** telegrama V. Ex.ª 1627 **tem**-**me** **merecido** especial **maneira**, **porém** **falta** meio **transporte** **impedira** **repatriação** como **desejaria**. **Assunto** está **submetido** **ofício** 89, 19 agosto último. **África** levou **máxima** **lotação** disponível. Governador
+- Translation: The **matter** of your telegram 1627 **has** **deserved** **my** attention in a special **way**, **but** the **lack** of means of **transport** **had prevented** **repatriation** as **I should wish**. The **matter** is **submitted** in **letter** 89 of 19 August last. The **África** took the **greatest** number she had **room** for. Governor
+
+## /m/7390: Governor-General, Lourenço Marques, to Ministry of the Colonies, Lisbon, 26 January 1917
+
+- Record: https://www.ww1ciphers.com/m/7390
+- Date: 26 January 1917
+- From → to: Governador Geral, L. Marques [Lourenço Marques, Mozambique] (register: Governor of Mozambique) → Ultramar, Lisboa (register: Ministry of the Colonies)
+- Archive reference: Museu da Presidência da República, Lisbon, Arquivo António José de Almeida, PT/MPR/AAJA/CX236/0002, item 169073, images 1–4 ([archive image](https://www.arquivo.museu.presidencia.pt/details?id=169073))
+- Key: Portuguese colonial ministry code: page label, then line, labels from July 1916; the last two figures are subtracted from 99 and swapped to give the line
+- Credit: Modern decryption by George Lasry, December 2026, with the key of Jacob Houtrouw and code values of cclodty.
+- State there: partial
+- Groups (cipher = reading): 1658=? 1126=? 9426=? 3581=antes 4277=mais 1777?=? 24866=? 42753=lembrar 2594=minha 16856=? 18402=? 25192=poderes 19732=? 20931=decreto 6192=31 45117=março 16766=? 3922=? 7257=officio 27805=? 5439=? 16848=? 3253=? 19363=implicar 2574=? 16766=? 3502=? 16754=posterior 27834=? 16848=? 38797=? 2594=minha 7223=opinião 37048=administração 39805=província 31574=? 7257=officio 18214=não 9005=ser 19751=confidencialmente 25350=funccionarios 26007=amanhã 39872=publico 13824=? 2594?=minha 13934=acção 37008=? 43913=? 13908=? 25192=poderes 19733=? 2553?=ministro 2554=ministério 60186=-ando, -endo 2594=minha 4197=auctorização 20752=? 31337=situação 1463=? 1355=sustentavel 39868=? 19781=? 25988=? 19722=? 9593=direitos 43128=? 2929=? 16848=? 19322=importantes 24583=? 7257=officio 21060=so 9005=ser 5429=? 7140=? 42357=quando 6049=? 19322=importantes 38429=medidas 36819=? 8718=? 60504=? 20558=? 31930=? 9090=foram 19562=? 31641=? 6256=? 24843=? 9423=? 38412=? 42367=qualquer 5206?=? 24133=? 43947=conhecimentos 16848=? 7267=? 27641=? 24865=? 39804=? 7223=opinião 24864=? 19790=? 8978=? 25192=poderes 6192=31 45117=março 19790=? 8978=? 43957=? 21060=so 27699=agora 3243=? 31574=? 7257=officio 16401=? 60186=-ando, -endo 31337=situação 19372=? 20993=? 9312=? 19301=impossível 2?4?582=continuar 31337=situação 36848=? 60814=?
+- Reading: 145. Recebi ofício números **[…] […]** nove novembro passado terceira repartição **[…]**. **Antes mais […] […] lembrar** V. Ex.ª que meu telegrama 537 desoito dezembro […] **minha […]** sobre **[…] poderes […] decreto 31 março** não obtendo resposta. **[…] […] ofício […]** mas **[…] […] […] implicar […]** muitas outras **[…] […] posterior […]** sendo fácil **[…]** absolutamente **[…] minha opinião** sobre **administração província** neste **[…]**. Porém circunstância **ofício não ser confidencialmente** deu já **funcionários amanhã** para **público […] minha ação […]** foi **[…] […] poderes […] ministro** o que **ministério -ando** toda **minha autorização […] situação […]** in**sustentável**. **[…] […]** com que V. Ex.ª me tem **[…] […] direitos […] […]** facto **[…]** tão **importantes** como **[…] ofício só ser […]** a propósito duma **[…] quando […]** tão **importantes medidas** como **[…] […] […] […] […]** etc. **foram** já **[…]** anteriormente com mais **[…] […] […]** regimentos **[…]** sem **[…] qualquer […]** V. Ex.ª […] […] V. Ex.ª não teve **[…] conhecimentos […] […]** e todo seu **[…]** e **[…] […]** urgente **opinião […]** V. Ex.ª ou seja **[…] […]** tenho dado **poderes 31 março** ou seja **[…] […] […] só agora** neste **[…] […]** por **ofício** referido **[…] -ando situação […] […] […]** V. Ex.ª pois **impossível continuar situação […]** ou que **[…]** Governador Geral
+- Translation: 145. I received letters numbers **[…] […]** of 9 November last, third department **[…]**. **Before** **more** **[…] […]** to **remind** Your Excellency that my telegram 537 of the eighteenth of December […] **my** **[…]** about **[…]** **powers** **[…]** **decree** of **31** **March**, obtaining no answer. **[…] […]** **letter** **[…]** but **[…] […] […]** **imply** **[…]** many other **[…] […]** **later** **[…]** it being easy **[…]** absolutely **[…]** **my** **opinion** on the **administration** of the **province** in this **[…]**. However, the circumstance that the **letter** was **not** **confidential** has already given **officials** **tomorrow** to the **public** **[…]** **my** **action** **[…]** was **[…] […]** **powers** **[…]** **minister**, which the **ministry** **[…]** all **my** **authorisation** **[…]** un**sustainable** **situation** **[…]**. **[…] […]** with which Your Excellency has **[…]** me **[…]** **rights** **[…] […]** fact **[…]** as **important** as **[…]** **letter** **only** **to be** **[…]** concerning a **[…] when […]** as **important** **measures** as **[…] […] […] […] […]** etc. **were** already **[…]** previously with more **[…] […] […]** regiments **[…]** without **[…]** **any** **[…]** Your Excellency […] […] Your Excellency had no **[…]** **knowledge** **[…] […]** and all your **[…]** and **[…] […]** urgent **opinion** **[…]** Your Excellency, that is **[…] […]** I have given **powers** of **31** **March**, that is **[…] […] […]** **only** **now** in this **[…] […]** by the said **letter** **[…]** **situation** **[…] […] […]** Your Excellency, for it is **impossible** for the **situation** to **continue** **[…]** or that **[…]**. Governor-General
+
+## /m/7392: Governor, Nova Goa, to Minister of the Colonies, Lisbon, 18 October 1916
+
+- Record: https://www.ww1ciphers.com/m/7392
+- Date: 18 October 1916
+- From → to: Governador (Francisco Manuel Couceiro da Costa, governor of Portuguese India, per catalogue), Novagoa → Ministro Colonias, Lisboa
+- Archive reference: Museu da Presidência da República, Lisbon, Arquivo António José de Almeida, PT/MPR/AAJA/CX236/0011, item 169082, images 1 to 3 ([archive image](https://www.arquivo.museu.presidencia.pt/details?id=169082))
+- Key: Portuguese colonial ministry code: page label, then line, labels from July 1916; the last two figures are subtracted from 99 and swapped to give the line
+- Credit: Modern decryption by George Lasry, December 2026, with the key of Jacob Houtrouw and code values of cclodty.
+- State there: partial
+- Groups (cipher = reading): 4091=? 43867=recebidos 13638=affirmar 13970=accordos 43597=governo 13826=? 31841=descarga 61454=Bombaim 8301=vapor, vapores 19028=? 19796=? 29073=? 9528=difficuldades 43597=governo 19714=condições 8051=seguir 1782=navio 36245=sacrificar 9593=direitos 24180=interesse 1956=? 6297=prestígio 36761=? 2979=estrangeiros 45200=nunca 1481=compreender 24945=? 31841=descarga 61454=Bombaim 8301=vapor, vapores 5145=prejuízo 60447=descredito 16716=porto 39404=Mormugão 31841=descarga 2454=aqui 18563=? 60969=? 46085=? 13568=? 1782=navio 31831=? 19582=prompto 1703=navegar 7678=solução 19411=? 2942=evitar 31230=demora 1423=? 38417=? 60456=? 36249=? 25388=? 19625=portuguez 31265=deixar 9266=? 4248=? 31337=situação 45827=? 8512=? 13970=accordos 4230=manter 7220=ordem 36234=saida 1782=navio 9550=? 20998=dar 31473=? 19719=conceder 9312?=? 55860=?
+- Reading: Ministro Colonias, Lisboa. **[…]** Referência telegrama 1275 agora **recebidos**. Posso **afirmar** V. Ex.ª que **acordos** com **governo […]** para **descarga Bombaim vapores** daoa […] e India **[…]** estar **[…]** continua sendo […] relativo **[…] dificuldades** levantadas mesmo **governo**. Nestas **condições** fan **seguir** aqueles **navio** equivale **sacrificar** todos nossos **direitos** e **interesse […]** todo nosso **prestígio […]** nacionaes e **estrangeiros**. **Nunca** predecompreender **[…] descarga Bombaim vapores** representados com grave **prejuízo** e **descrédito porto Mormugão** e insisti sempre **descarga** fosse **aqui** feita, podendo **[…]** que se **[…]** atendida **[…]** já **[…] navio** estariam **[…]** e **pronto navegar**, sendo ainda agora esta **solução** […] **[…] evitar** maiores **demora**s e **[…]**. Espero **[…]** V. Ex.ª **[…]** minha **[…] […]** mas como **portuguez** não, não posso **deixar […]** me profundamente **[…]** com semelhante **situação**. Se porém V. Ex.ª **[…]** não estar **[…] acordos** entender necessário **manter ordem saída navio** s constante segunda parte referido telegrama 1275, rogo **[…]** me **dar** lhe **[…]** dignando-se **conceder** me **[…] […]** Governador
+- Translation: Minister of the Colonies, Lisbon. **[…]** With reference to telegram 1275 now **received**. I can **assure** Your Excellency that **agreements** with the **government […]** for the **unloading** at **Bombay** of the **steamers** […] and India **[…]** be **[…]** remains […] regarding **[…] difficulties** raised by the same **government**. In these **conditions** […] to let those **ships** **proceed** amounts to **sacrificing** all our **rights** and **interest […]** all our **prestige […]** nationals and **foreigners**. **Never** […] **understand […]** the **unloading** at **Bombay** of the **steamers** represented with grave **harm** and **discredit** to the **port** of **Mormugão**, and I always insisted that the **unloading** be done **here**, so that **[…]** if **[…]** had been met **[…]** by now **[…] ships** would be **[…]** and **ready to sail**, this **solution** […] **[…]** even now still **avoiding** greater **delay**s and **[…]**. I hope **[…]** Your Excellency **[…]** my **[…] […]** but as a **Portuguese** no, I cannot **help […]** myself deeply **[…]** with such a **situation**. If however Your Excellency **[…]** not be **[…] agreements** think it necessary **to maintain** the **order** for the **departure** of the **ships** given in the second part of the said telegram 1275, I ask **[…]** to **give** me, **[…]** deigning to **grant** me **[…] […]** Governor
+
+## /m/7395: Nova Goa to Secretary-General of the Colonies, Lisbon, 10 January 1917
+
+- Record: https://www.ww1ciphers.com/m/7395
+- Date: 10 January 1917
+- From → to: Novagoa [Nova Goa, Portuguese India]; signature not on this sheet (register: Secretary-General) → Secret. geral Colonias L[isboa] [Secretary-General of the Colonies, Lisbon]
+- Archive reference: Museu da Presidência da República, Lisbon, Arquivo António José de Almeida, PT/MPR/AAJA/CX236/0023, item 169094, image 1 ([archive image](https://www.arquivo.museu.presidencia.pt/details?id=169094))
+- Key: Portuguese colonial ministry code: page label, then line, labels until July 1916
+- Credit: Modern decryption by George Lasry, December 2026, with the key of Jacob Houtrouw and code values of cclodty.
+- State there: partial
+- Groups (cipher = reading): 15684=confidencialmente 8533=referencia meu telegramma 3812=consul 10983=casa 10683=nova 27557=este 4320?=governo 41282=requisição 1561=ministerio publico 4520=? 8037=? 2506=extradicção 18929=? 8168=? 9976?=? 6948?=? 32609=? 27557=este 12364=? 7120=auctorização 34755=inglez 37897=processado 37862=? 17276=? 39598=? 17230=? 6147=? 8952=perseguição 40788=políticas 9261=? 3524=? 3812=consul 15697=conflicto 18747=? 4310=governador 34752=Índia 3812=consul 38540=?
+- Reading: Secret.[…] geral Colónias. L[…] **Confidencialmente**. **Referência meu telegrama** 15 novembro relativo **cônsul**. **Casa nova** tendo **este governo** a **requisição ministério público** actuação **[…] […] extradição […] […] […] […] […]** e tendo-se **este […]** pesante **autorização inglês** incumbido **processado […] […] […] […] […] perseguição políticas** com **[…] […] cônsul** motivo **conflito** deste com um **[…] governador Índia** mesmo **cônsul** além **[…]**
+- Translation: Secret.[…] general, Colonies. L[…] **Confidential.** **With reference to my telegram** of 15 November about the **consul**. **New** **house** having **this** **government** to **requisition** **public prosecutor’s office** action **[…] […]** **extradition** **[…] […] […] […] […]** and having **this** **[…]** heavy **authorisation** **Englishman** charged **prosecuted** **[…] […] […] […] […]** **political** **persecution** with **[…] […]** **consul** on account of the **conflict** of this one with a **[…]** **governor** of **India** same **consul** besides **[…]**
+
+## /m/7400: Governor, Nova Goa, Portuguese India, to Minister of the Colonies, Lisbon, 30 November 1916
+
+- Record: https://www.ww1ciphers.com/m/7400
+- Date: 30 November 1916
+- From → to: Governador, Nova Goa [Portuguese India] (register: Francisco Manuel Couceiro da Costa, governor of Portuguese India) → Ministro Colonias, Lisboa (register: Ministry of the Colonies)
+- Archive reference: Museu da Presidência da República, Lisbon, Arquivo António José de Almeida, PT/MPR/AAJA/CX236/0047, item 169118, image 1 ([archive image](https://www.arquivo.museu.presidencia.pt/details?id=169118))
+- Key: Portuguese colonial ministry code: page label, then line, labels from July 1916; the last two figures are subtracted from 99 and swapped to give the line
+- Credit: Modern decryption by George Lasry, December 2026, with the key of Jacob Houtrouw and code values of cclodty.
+- State there: deciphered
+- Groups (cipher = reading): 7555=? 8051=seguir 61454=Bombaim 19144=Pangim 38676=Damão 43294=Índia
+- Reading: Referencia telegrama V. Ex.ª 1476, que **[…]** dei hontem ordens precisas para poderem **seguir Bombaim** vapores **Pangim**, **Damão** e **Índia**. Governador
+- Translation: With reference to Your Excellency’s telegram 1476, **[…]** I gave the necessary orders yesterday so that the steamers **Pangim**, **Damão** and **Índia** can **proceed** to **Bombay**. Governor
+
+## /m/7428: Governor-General, Lourenço Marques, Mozambique, to Ministry of the Colonies, Lisbon, 23 January 1917
+
+- Record: https://www.ww1ciphers.com/m/7428
+- Date: 23 January 1917
+- From → to: Governador Geral, Lourenço Marques [Mozambique] (register: Governor of Mozambique) → Ultramar, Lisboa (register: Ministry of the Colonies)
+- Archive reference: Museu da Presidência da República, Lisbon, Arquivo António José de Almeida, PT/MPR/AAJA/CX221/0027, item 57474, image 1 ([archive image](https://www.arquivo.museu.presidencia.pt/details?id=57474))
+- Key: Portuguese colonial ministry code: page label, then line, labels from July 1916; the last two figures are subtracted from 99 and swapped to give the line
+- Credit: Modern decryption by George Lasry, December 2026, with the key of Jacob Houtrouw and code values of cclodty.
+- State there: partial
+- Groups (cipher = reading): 32029=encargos 5192=preparar 42635=gado 18429=expedição 8080=seguro 42621=? 45629=? 60229=organico 18429=expedição 6249=? 6260=proceder 42720=levantamento 39201=? 6104=20 1466=companhia 29049=indígena 20988=data 17043=embarque 42358=quadro 45152=material 1602=? 24280=? 20517=? 3507=? 42357=quando 60928=? 2454=aqui 25761=requisitado
+- Reading: Ultramar, Lisboa. 138. Agradeço V. Ex.ª ter tomado **encargos preparar gado expedição**, sendo **seguro […]** sua **[…] orgânico**. Assunto **expedição** tratado meus 52, 53, 90, 115, 123 dirigidos **[…]**. Para **proceder levantamento […] 20 companhia indígena**, urgente saber **data embarque quadro material** referido meu 52 especificado **[…]**. Careço saber também com urgência se **[…]** 5 **quando […] aqui** automóveis **requisitado**. Governador-Geral
+- Translation: Overseas, Lisbon. 138. I thank Your Excellency for having taken on the **charges** of **preparing** the **cattle** of the **expedition**, it being **safe […]** your **[…] organic**. The matter of the **expedition** was dealt with in my 52, 53, 90, 115 and 123 addressed **[…]**. In order to **proceed raising […] 20 native company**, I urgently need to know the **date** of **embarkation** of the **cadre** and **material** referred to in my 52, specified **[…]**. I also need to know urgently whether **[…]** 5 **when […] here** the **requisitioned** motor cars. Governor-General
+
+## /m/7433: Governor-General, Lourenço Marques, Mozambique, to Ministry of the Colonies, Lisbon, 26 January 1917
+
+- Record: https://www.ww1ciphers.com/m/7433
+- Date: 26 January 1917
+- From → to: Governador Geral, Lourenço Marques [Mozambique] (register: Governor of Mozambique) → Ultramar, Lisboa (register: Ministry of the Colonies)
+- Archive reference: Museu da Presidência da República, Lisbon, Arquivo António José de Almeida, PT/MPR/AAJA/CX221/0046, item 57493, images 1–9 ([archive image](https://www.arquivo.museu.presidencia.pt/details?id=57493))
+- Key: Portuguese colonial ministry code: page label, then line, labels from July 1916; the last two figures are subtracted from 99 and swapped to give the line
+- Credit: Modern decryption by George Lasry, December 2026, with the key of Jacob Houtrouw and code values of cclodty.
+- State there: partial
+- Groups (cipher = reading): 6579=? 13752=Marinha 25771=requisição [...]=? 60144=dois pontos 1446?=? 29099=? 29052=infantaria 6175=3 4267=major 6115=9 25469=capitão 39805=província 6013=tenente 19503=? 6151=45 7614=subalterno 6104=20 8047=? 4605=? 8027=sargento 25002=? 6293=primeiro 14212=? 6174=13 24959=? 16449=? 8185=3000 19874=espingardas 39401=? 1466=companhia 29049=indígena 18419=expedicionário 36857=? 8311=? 18214=não 16862=? 4569?=? 8309=unidade 9813=munições 1515=? 25491=cartuchos 39401=? 8185=3000 6806=300 36839=? 29049=indígena 6103=30 6145=6 7288=official 8195=2000 45135=? 8106=1000 6003=tenente-coronel 2539=metralhadora 2524=? 39703=? 32096=? 18214=não 24?882=fornecer 39172=? 39805=província 25491=cartuchos 2539=metralhadora 18429=expedição 3246=general 5389=? 20560=? 60144=dois pontos 9421=? 25469=capitão 7614=subalterno 5467=estado maior 25469=capitão 45918=? 25469=capitão 7614=subalterno 18596=artilharia 25469=capitão 7624=? 37048=administração 2586=militar 7614=subalterno 2586=militar 7288=official 42358=quadro 4184=auxiliar 18596=artilharia 8027=sargento 6293=primeiro 13212=cabo [...]=? 7451?=? 60154=; 45640=pessoal 6165=4 5478=estação 60154=; 19801=esquadrão 8756=cavallaria 3606=300 45640=pessoal 16257=? 19798=? 37061=aero- 25194=plano 60144=dois pontos 6165=4 5478=estação 8185=3000 19874=espingardas 39401=? 16506=300 25467=carabinas 25006=300 25105=? 2539=metralhadora 36759=peça 8145=7000 6806=300 43506=granadas 7037=bala, balas 1506=? 25491=cartuchos 2539=metralhadora 16285=tropas 36839=? 45152=material 42988=? 42713=? 19375=? 61020=homens 25700=? 2839=? 31000=fardamento 4196=? 6106=? 25700=? 2839=? 42997=? 4196=? 6106=? 3608=? 1889=? 8294=? 3605=? 21039=? 37061=aero- 25194=plano 45813=? 60332=? 27461=? 45230=numero 39290=trazendo 2439=? 6047=? 16285=tropas 36957=? 1443=? 9540=? 8185=3000 39401=? 16506=300 25467=carabinas 25006=300 25105=? 36759=peça 13899=vir 2539=metralhadora 1702=necessidade 1907=? 38281=vinda 42358=quadro 45152=material 1466=companhia 29049=indígena 13513=? 13899=vir 19801=esquadrão 8755=cavalleiros 7030=bateria 2539=metralhadora 45918=? 8016=saúde 37048=administração 2586=militar 24586=? 16892=actualmente 18429=expedição 7070=batalhão 13899=vir 6806=300 36839=? 18214=não 13899=vir 42635=gado 36955=educar 8339=União 45640=pessoal 9421=? 9213=serviço 2905=? 31552=? 16285=tropas 4114=avançar 5143=? 5769=? 31705=chegar 9213=serviço 45640=pessoal 39805=província 45640=pessoal 36533=para 1466=companhia 29049=indígena 13899=vir 1469=comissão 31068=? 61088=guerra 5785=colónia 45640=pessoal 45152=material 1466=companhia 29049=indígena 13899=vir 8125?=9000 42172=? 5113=preparação 24885=força 9528=difficuldades 27616=ahi 9095=são 43575=grandes 9095=são 24174=?
+- Reading: Ultramar, Lisboa. 146. Para **[…] Marinha**, fim evitar confusões, depreendo telegrama 1732 V. Ex.ª minhas **requisição […]** substituídas seguinte: para **[…] infantaria 3 major 9 capitão** ficando além destes **província tenente** Jonet, Nobre Madeira, Dimas Silveira, Paulo Rego, Arez e Perestrelo Conceição já **[…] 45 subalterno 20 […] sargento […] primeiro […] 13 […] 3000 espingardas […]** pois **companhia indígena expedicionário** já têm este **[…]** Garcia **[…] não** só **[…] unidade munições**, **[…] cartuchos […] 3000, 300 […]** para **indígena 30** cantinas para **6 oficial 2000 […] 1000** cantis, **tenente-coronel**, **metralhadora** que **[…]** talvez possa **[…]** visto **[…] não fornecer** as **[…] província** como diz ofício 1729 esse ministério oito dezembro e 1575 **[…] cartuchos** para **metralhadora**. **Expedição** igual a **general […]** com seguintes **[…]**: **[…]** quatro **capitão**, **subalterno** serviço **estado maior** um **capitão […]** um **capitão** e um **subalterno artilharia**, três **capitão** e oito **[…] administração militar**, dois **subalterno** secretariado **militar**, um **oficial quadro auxiliar artilharia**, sete **sargento**s quatro **primeiro cabo […]; pessoal 4 estação** TSF; um **esquadrão cavalaria 300**. Chauffeurs, oito mecânicos, seis vulcanizadores, quatro serralheiros, quatro ajudantes serralheiro, quatro ferreiros, seis carpinteiros, cinco pintores, cinco casquilheiros, **pessoal […]** e **[…]** três **aeroplanos** e projetor. Material: **4 estação** TSF, **3000 espingardas […] 300 carabinas 300 […]** oito **metralhadora**, oito **peça** tr 7 c, **7000, 300 granadas** com **balas […] cartuchos** para **metralhadora** trazendo as **tropas […] material […]** um cobertor por **homens […] fardamento […]** trinta **[…]** cinquenta **[…]** camiões **[…]** ou **[…]** três **aeroplanos** com **[…]** cujo **número trazendo** deixo **[…]**. Caso **tropas** tragam **[…]** as últimas **3000 […] 300 carabinas 300 […]** oito **peça** tr7c, convindo contudo **vir** as oito **metralhadora**. Visto **necessidade […] vinda quadro material companhia indígena […]** pode **vir** já **esquadrão cavaleiros bateria metralhadora** serviço **[…] saúde administração militar** que serão já **[…] atualmente expedição** bem como **batalhão** 29, para quem deve **vir** os **300 […]** não lhe foram entregues a tempo. Mais económico **não vir gado** visto possibilidade **educar União**. **Pessoal** para **[…]** referência 1732 V. Ex.ª **[…]** principalmente **serviço […]** tem de ser bem **[…]** fim **tropas** poderem **avançar** sem **[…]** de maior acerca **[…]** lhe **chegar** tempo útil. **Serviço** será completado ainda com **pessoal província**. Lembro **pessoal para companhia indígena** deve **vir comissão […]** só durante **guerra colónia**. **Pessoal material companhia indígena** deve **vir** consignado **9000**. Peço V. Ex.ª **[…]** boa **preparação força**, pois **dificuldades** que **aí são grandes são** aqui **[…]**. Governador-Geral
+- Translation: Overseas, Lisbon. 146. For **[…]** the **Navy**, in order to avoid confusion, I gather from Your Excellency's telegram 1732 that my **requisition**s **[…]** are replaced as follows: for **[…] infantry 3 major 9 captain**, there remaining besides these of the **province lieutenant** Jonet, Nobre Madeira, Dimas Silveira, Paulo Rego, Arez and Perestrelo Conceição already **[…] 45 subaltern 20 […] sergeant […] first […] 13 […] 3000 rifles […]** since the **native expeditionary company** already have this **[…]** Garcia **[…] not** only **[…] unit ammunition**, **[…] cartridges […] 3000, 300 […]** for **native 30** canteens for **6 officer 2000 […] 1000** water bottles, **lieutenant colonel**, **machine gun** which **[…]** perhaps may **[…]** since **[…] not** to **supply** the **[…] province** as stated in that ministry's letter 1729 of eight December and 1575 **[…] cartridges** for **machine gun**. **Expedition** equal to **general […]** with the following **[…]**: **[…]** four **captain**, **subaltern** service **general staff** one **captain […]** one **captain** and one **artillery subaltern**, three **captain** and eight **[…] military administration**, two **subaltern** **military** secretariat, one **officer** of the **auxiliary artillery cadre**, seven **sergeant**s four **first corporal […]; personnel 4** wireless **station**; one **squadron** of **cavalry 300**. Drivers, eight mechanics, six vulcanisers, four fitters, four fitter's mates, four blacksmiths, six carpenters, five painters, five farriers, **personnel […]** and **[…]** three **aeroplanes** and searchlight. Material: **4** wireless **stations**, **3000 rifles […] 300 carbines 300 […]** eight **machine guns**, eight **guns** tr 7 c, **7000, 300 shells** with **bullets […] cartridges** for **machine gun**, the **troops** bringing **[…] material […]** one blanket per **men […] uniforms […]** thirty **[…]** fifty **[…]** lorries **[…]** or **[…]** three **aeroplanes** with **[…]** whose **number bringing** I leave **[…]**. If the **troops** bring **[…]** the last **3000 […] 300 carbines 300 […]** eight **guns** tr7c, the eight **machine guns** should nevertheless **come**. Given the **need […]** for the **coming** of **cadre, material, native company […]** can **come** already **squadron** of **cavalrymen, battery, machine guns**, service **[…] health, military administration** which will already be **[…] at present expedition** as well as **battalion** 29, for whom the **300 […]** must **come**; they were not delivered to it in time. It is more economical that **cattle** do **not come**, given the possibility of **training** in the **Union**. **Personnel** for **[…]** reference 1732 Your Excellency **[…]** chiefly **service […]** has to be well **[…]** so that the **troops** can **advance** without greater **[…]** about **[…]** to **reach** it in good time. The **service** will further be completed with **personnel** of the **province**. I point out that **personnel** for the **native company** must **come** on a **commission […]** only for the **war** in the **colony**. **Personnel** and **material** of the **native company** must **come** consigned **9000**. I ask Your Excellency **[…]** good **preparation** of the **force**, for the **difficulties** that **there are great are** here **[…]**. Governor-General

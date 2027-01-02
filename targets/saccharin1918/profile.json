@@ -101,7 +101,18 @@
    "what": "Blind second transcription by the same model: 108 of 119 words the same; differences settled on the shape of the letters.",
    "result": "worked"
   },
-  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
+  {
+   "date": "2027-01-01",
+   "kind": "verification",
+   "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class read in part -> read. No word was read or counted again.",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-02",
+   "kind": "literature search",
+   "what": "George Lasry's requests of 2 January 2027 (research/ww1ciphers_lasry_2027-01-02/requests.md): 1 record(s) of this target copied into ww1ciphers_lasry.md with their credit lines and measured against our own decryption where we have one.",
+   "result": "worked"
+  }
  ],
  "outcome": {
   "class": "read",
@@ -148,7 +159,13 @@
   "texts": [
    {
     "doc": "8-9",
-    "reading_review": {"grade": "B", "by": "PR review of #3169 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-22", "note": "Read the German as sentences against the decryption and the English: a connected business letter. 99 of 119 words sure; probable words marked, one word open (Korbeziin). The page image was opened: the salutation, the body lines compared and the signature agree with the transcription."},
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #3169 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-22",
+     "note": "Read the German as sentences against the decryption and the English: a connected business letter. 99 of 119 words sure; probable words marked, one word open (Korbeziin). The page image was opened: the salutation, the body lines compared and the signature agree with the transcription."
+    },
     "label": "Letter of Emil Fellmann, Basel",
     "transcription": "transcription.txt",
     "decryption": "decryption.txt",

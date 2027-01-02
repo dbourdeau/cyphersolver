@@ -88,3 +88,9 @@ Jacob Houtrouw (writing as Jake Tschakka), with Claude Opus 5.6 and 5.5: key, re
 December 2026, CC BY 4.0). The project’s second reader: the two transcriptions. Daniel Bourdeau and Cyphersolver:
 catalogue entries. Bryce Adams with Antigravity (Gemini): catalogue 6717 and 6890 (issues #4814 and #4812, CC BY 4.0). Andrew Beling, with AI agents, published the same order first, for `chicherin1920no7950` (20 December 2026). The radio operators of Division II made the intercept. The scans belong
 to the archive and are not licensed with this folder.
+
+## Readings on ww1ciphers.com, from George Lasry's requests of 2 January 2027
+
+His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2027-01-02/measure27.py`.
+
+- [Viktor Kopp, Berlin, to Georgy Chicherin, Moscow, 15 December 1920](https://www.ww1ciphers.com/m/15631). 94% of the words of his text stand without brackets. Our own key on our own transcription gives 22% letter for letter. State kept.

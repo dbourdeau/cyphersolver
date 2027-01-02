@@ -87,6 +87,12 @@
       "technique": [
         "statistical test"
       ]
+    },
+    {
+      "date": "2027-01-02",
+      "kind": "literature search",
+      "what": "George Lasry's requests of 2 January 2027 (research/ww1ciphers_lasry_2027-01-02/requests.md): 1 record(s) of this target copied into ww1ciphers_lasry.md with their credit lines and measured against our own decryption where we have one.",
+      "result": "worked"
     }
   ],
   "conditions": {
@@ -152,7 +158,13 @@
         "read_share": 0.625,
         "cipher_words": 16,
         "holes": 6,
-        "reading_review": {"grade": "B", "by": "PR review of #3184 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-23", "note": "One coherent private sentence (do not believe it, I am calm and devout, often visit the monastery and pray to God). 10 of 16 words literal; the six bracketed words carry one-digit slips or the lost opening. The regular alphabetical grid supports the table beyond this short text."},
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #3184 (AI agent, for the maintainers); not a person",
+          "reader_kind": "model",
+          "date": "2026-12-23",
+          "note": "One coherent private sentence (do not believe it, I am calm and devout, often visit the monastery and pray to God). 10 of 16 words literal; the six bracketed words carry one-digit slips or the lost opening. The regular alphabetical grid supports the table beyond this short text."
+        },
         "summary": "Decipherment of a 42-group four-digit Russian radiogram copied by Corporal Andrzejewski at Polish Station 6 on 9 December 1920: pairs of digits encode Russian letters on a 9-column coordinate grid (11-19 = а-и, 21-29 = к-т, 31-39 = у-щ,ы,ю, 00 = ь)."
       }
     ],

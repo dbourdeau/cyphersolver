@@ -1,0 +1,21 @@
+# George Lasry's readings on the WWI Cipher Repository: perekop1921
+
+<!-- requests of 2027-01-02 -->
+
+# From his requests of 2 January 2027
+
+Copied from George Lasry's requests of 2 January 2027 (research/ww1ciphers_lasry_2027-01-02/requests.md). Each record below is as ww1ciphers.com publishes it; the
+reading is by the person named in its credit line, and the page there is the authority. Counts are his.
+
+## /m/2809: Riga to Moscow, Joffe to Chicherin, No. 761, 4 February 1921
+
+- Record: https://www.ww1ciphers.com/m/2809
+- Date: 4 February 1921
+- From → to: Adolf Joffe, Riga → Georgy Chicherin, Moscow
+- Archive reference: CAW-WBH, I.301.8.663, part 1, PDF p. 21 ([archive image](https://web.archive.org/web/20200703151708id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_663_1.pdf#page=21))
+- Key: Soviet PEREKOP cipher, marked “Перекопъ”, transposition of 26 columns
+- Credit: Modern decryption by Craig Vander Galien, December 2026; source reference by tttzqw; also credited: Daniel Bourdeau.
+- State there: deciphered
+- Groups (cipher = reading): медве=дляма рдвев=ркомз еафот=драва усьхи=хоеиа неррм=шкохв пийтп=рачпе итчиа=льзую патих=щиисо очоко=трудн ласск=иковм илккр=ирной иаосч=делег дденр=ащиих иивок=георг гмчиг=ийвла ееясо=димир оустр=овичф ехмди=ридхв обзис=ырази масоз=лжела еипам=ниепе ажмюа=рееха ивутв=тьвхр квсем=озсию юкуту=хнапо уымад=стояи иихрч=муюра иемйо=ботут ижочщ=чкени сбвад=меетз илчор=асобо рувык=йдвад ваахе=уатьт локяб=ригод хтода=апрак ниемд=тикиз беарк=птбыл юносч=всвоэ нибев=время асхыз=враче еояаы=бныии емттс=испек ггвль=тером акзеф=хкамч тотом=атско инедч=йховл етщси=астиа окгаи=вовре йепзт=иявой номув=иыиач тлели=альмл мента=комхт леиха=рапез усррз=ундск зррив=огехе омфиа=еакпу схроз=мктат юмпак=чкара чеыла=зреше оссаа=миема дхвог=выезд рсндв=вхрос тихап=сиюхх отолх=фридх упзви=может иеяоп=получ стхтс=итьиб закхр=озане веснр=горуч ьлчаб=аютоя авоеу=товао риучс=ищлка бармр=кзапо ооури=литич херчо=ескич ааеуо=сстио гоире=гочел ьнишкв=овека лоаиы=сочув влмхь=ствую клаез=щогох зыоов=собвл антои=астих иаото=тчксс бквто=общит разуз=есогл щщдхт=асиыл рраок=иечоп мотию=ринят ежхдз=ьмасл седгл=ужбув неаей=хнарк лкзчи=смздр обыкв=авхиб еаяпй=охфри оеюал=духвс топрх=лучае гичст=выезд оохшо=амеоб угрьт=хоиим ьэхяд=овыда шхасв=тьпод илдво=ьемны линиж=езасч аткбх=етхна ьпдищ=ркомз чвлсы=драза мчате=хначт аииар=онужн саево=овоше вихан=согла чоа=сие
+- Reading: Изъ Риги М.Д. 267 5/II 10-15 Тов. Чичерину. Перекопъ одинъ ноль пять восемь стопъ Для наркомздрава х [С]е[м]ашко х Врач пользующи[й] сотрудников мирной делега[ц]ии х Георгий Владимирович Фрид х выразил желание переехать в х Ро[с]сию х на постоян[н]ую работу тчк Он имеет за собой двад[ц]ать три года практики зпт был в свое время врачебны[м] и[н]спектором х Камчатской х о[б]ласти а во вре[м]я вой[н]ы начальн[и]ком х Трапезундского х [эв]акпункта тчк [а] разрешение на выезд в х Россию х х Фрид х может получить ибо за него ручают[с]я това[р]ищ[и] как за политически ч[е]стного человека сочувствующ[е]го х со[в]власти х тчк С[о]общите соглас[н]ы ли е[г]о принять на службу в х Нарк[о]мздрав х ибо х Фриду х в случае выезда необходимо выдать подьемные за счет х Наркомздрава х на что нужно в[а]ше согласие 50558 Іоффе 4/II 1921 года № 761
+- Translation: From Riga, M.D. 267, 5/II, 10.15. To Comrade Chicherin. Perekop one zero five eight stop. For the People's Commissariat of Health, [Semashko]. The doctor [attending] the staff of the peace [delegation], Georgy Vladimirovich Frid, has expressed the wish to move to [Russia] for [permanent] work. Stop. He has [twenty]-three years of practice behind him, was at one time [medical] [inspector] of the Kamchatka [region], and [during] the [war] [head] of the Trebizond [evacuation point]. Stop. [As for] permission to leave for Russia, Frid can obtain it, since [comrades] [vouch] for him as a politically [honest] man [sympathetic] to [Soviet power]. Stop. [Report] whether you [agree] to take [him] into service in the [People's Commissariat of Health], since in case of departure Frid must be paid a relocation allowance at the expense of the People's Commissariat of Health, for which [your] consent is needed. 50558 Joffe. 4/II 1921, no. 761

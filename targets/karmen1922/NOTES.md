@@ -142,3 +142,9 @@ His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with thei
 - [Novorossiysk to Kelle, Black Sea Fleet, Sevastopol, 11 April 1922](https://www.ww1ciphers.com/m/2977) (his count: 64 of 67 (deciphered)). 100% of his words stand without brackets; our key on our transcription gives 74% letter for letter. This folder counts words in its own words.tsv, where a word on a rare or probable cell is a hole, and its replay holds the profile to that count. State kept.
 - [Station FIK to Station REG, 12 April 1922](https://www.ww1ciphers.com/m/2978) (his count: 20 of 21 (deciphered)). 80% of his words stand without brackets; our key on our transcription gives 70% letter for letter. This folder counts words in its own words.tsv, where a word on a rare or probable cell is a hole, and its replay holds the profile to that count. State kept.
 - [Batum to Kelle, Black Sea Fleet, Sevastopol, 13 May 1922](https://www.ww1ciphers.com/m/2976) (his count: 41 of 43 (deciphered)). 100% of his words stand without brackets; our key on our transcription gives 69% letter for letter. This folder counts words in its own words.tsv, where a word on a rare or probable cell is a hole, and its replay holds the profile to that count. State kept.
+
+## Readings on ww1ciphers.com, from George Lasry's requests of 2 January 2027
+
+His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2027-01-02/measure27.py`.
+
+- [CAW-WBH, I.301.8.665/3, p. 72, 28 February 1922](https://www.ww1ciphers.com/m/15225). 87% of the words of his text stand without brackets. Our own key on our own transcription gives 57% letter for letter. State kept: no higher state by our count.

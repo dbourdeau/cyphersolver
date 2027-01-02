@@ -582,3 +582,9 @@ His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with thei
 - [Kopp, Berlin, to Moscow, 21 April 1921](https://www.ww1ciphers.com/m/2700) (his count: partially deciphered). 52% of his words stand without brackets; our key on our transcription gives 52% letter for letter. Under the 60% of sure words that "read in part" needs. State kept (decoded, not read).
 - [Yuri Lutovinov, Berlin, to Georgy Chicherin, Moscow, 16 June 1921](https://www.ww1ciphers.com/m/15621) (his count: partially deciphered). 18% of his words stand without brackets; our key on our transcription gives 16% letter for letter. Under the 60% of sure words that "read in part" needs. State kept (decoded, not read).
 - [Viktor Kopp, Berlin, to Georgy Chicherin, Moscow, 4 July 1921](https://www.ww1ciphers.com/m/2628) (his count: deciphered). Not held here before. His reading, copied; it is not replayed here, not a document of profile.json and not in our counts.
+
+## Readings on ww1ciphers.com, from George Lasry's requests of 2 January 2027
+
+His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2027-01-02/measure27.py`.
+
+- [Berlin to Moscow, 9 May 1921](https://www.ww1ciphers.com/m/15142). 47% of the words of his text stand without brackets. Our own key on our own transcription gives 40% letter for letter. State kept: no more sure words than ours.

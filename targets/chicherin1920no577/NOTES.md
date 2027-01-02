@@ -34,3 +34,9 @@ Georgy Chicherin in Moscow to Maxim Litvinov in Copenhagen (Polish Field Station
 - [x] key-rebuild: Verified `ROSSIA Key 15 (17 cols, 136 cells)` with dual 5,000-trial random permutation controls (`0/5,000` exceedances) on a disjoint Russian corpus.
 - [x] retry: Re-inspected 2.2x page renders for missing lines, Hughes tape gaps, and repeated groups, achieving `0.0%` unmarked differences on `docs/_replay.py --check`.
 - [ ] physical: Companion Polish Cipher Bureau translation/gloss files (`I.301.8.655/1-3`, `I.301.8.632`) and outgoing NKID file copies remain unconsulted offline.
+
+## Readings on ww1ciphers.com, from George Lasry's requests of 2 January 2027
+
+His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2027-01-02/measure27.py`.
+
+- [CAW-WBH, I.301.8.653/4, p. 12, 8 March 1920](https://www.ww1ciphers.com/m/15029). 18% of the words of his text stand without brackets. Our own key on our own transcription gives 18% letter for letter. State kept.

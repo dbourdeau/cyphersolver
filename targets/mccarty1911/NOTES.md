@@ -153,3 +153,9 @@ Holes (what the card gives):
 the library gave no file. No person has checked them.
 
 Gap, blocker needs-physical-access: the holes of Ms.M/T.1869. A clear copy or the sender's form would settle them.
+
+## Readings on ww1ciphers.com, from George Lasry's requests of 2 January 2027
+
+His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2027-01-02/measure27.py`.
+
+- [Francisco I. Madero to Dr Francisco Vázquez Gómez, 29 May 1911](https://www.ww1ciphers.com/m/4223). 83% of the words of his text stand without brackets. Our own key on our own transcription gives 83% letter for letter. State kept: the document has no text of its own in our profile.

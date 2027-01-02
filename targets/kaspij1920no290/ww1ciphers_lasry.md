@@ -202,3 +202,23 @@ Baku, chief of communications, copy to the Baryatinsky. Azkhk […] […] I am s
 **Notes on the record**
 
 1. Monitored at Rowne, end 04.30, 6th Army station 28/11 14.30.
+
+<!-- requests of 2027-01-02 -->
+
+# From his requests of 2 January 2027
+
+Copied from George Lasry's requests of 2 January 2027 (research/ww1ciphers_lasry_2027-01-02/requests.md). Each record below is as ww1ciphers.com publishes it; the
+reading is by the person named in its credit line, and the page there is the authority. Counts are his.
+
+## /m/2963: Station ava to Baku, chief of communications, 28 November 1920
+
+- Record: https://www.ww1ciphers.com/m/2963
+- Date: 28 November 1920, 3.20 a.m.
+- From → to: ava (radio indicator, chief of communications and commissar per decipherment) → Baku, chief of communications, copy ship Baryatinsky
+- Archive reference: CAW-WBH, I.301.8.665, part 2, PDF p. 10 (and p. 11, Polish translation on p. 9) ([archive image](https://web.archive.org/web/20200704052004id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_665_2.pdf#page=10))
+- Key: KASPIJ cipher
+- Credit: Modern decryption by Feng-Yi Wang, 25 December 2026, with the Kaspij table of Craig Vander Galien; revised by George Lasry, December 2026.
+- State there: deciphered
+- Groups (cipher = reading): 2861=? 28/11=? 10=? 20=? 2811=? 0320=? 61358=? 1388=? 73625=? 000=? 11996=б а к 67750=у н 99087=а ч — 57447=в я 23206=з х к 69319=о п 20471=х я б 19971=а р 47224=я т — 15080=н — 66142=к ф х 09923=а з 20663=х к — 66665=к ь 14086=ф ч к 64866=ш к 48119=ш п 71472=р я т 22050=х н 85664=с к и 04050=и н 99234=а з и 01593=м о 74667=в к у 79322=о т 19719=п р а 97478=в л 47771=я у б 19966=а к 77142=у ф х 07177=р у 19749=п в о 33193=д о 15853=м с д 15978=е л 99509=а н о 37190=р — 85199=с п о 37147=р я 33595=ж е н 04059=и е 66486=к ш к 63214=— ф 77227=у т р 15940=е и 31509=д н а 99322=о т 09719=п р а 9746=в 77119=у б а 97147=р я 32405=— и н 08566=с к 99829=а г о 31199=б а 66771=к у ф 42050=х н 99088=а ч 11]=? 57447=в я 23206=з х к 64893=ш о 22111=т б ф 40848=ч ш 15597=м е л 85974=е в 66931=к о м 52085=х с 85997=с а р 16640=к и 85784=с л я 76693=к о 72142=— ф х 00000=. . 33=? 42=? 0430=? 290=?
+- Reading: Баку нач[с]вяз[и] коп[и]я Барят[и]н[с]к фх азхк […] фч […] [Ба]рят[и]нский на зимовку отправляю Баку фх рупводом сделано р[а]споряжение […] фут рейд на отпра[вк]у Баря[т]инскаго Баку фх […] отб фч Шмелев, ком[и]ссар Кисляко[в] фх
+- Translation: Baku, chief of communications, copy to the Baryatinsky. Azkhk […] […] I am sending the Baryatinsky to Baku for the winter; the water transport directorate has given the order […] foot roadstead for sending the Baryatinsky to Baku. […] Shmelev, commissar Kislyakov

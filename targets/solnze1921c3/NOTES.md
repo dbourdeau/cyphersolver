@@ -160,3 +160,9 @@ His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with thei
 
 - [Brodovsky, Berlin, to Chicherin, Moscow, 15 February 1921](https://www.ww1ciphers.com/m/2824) (his count: deciphered). 81% of his words stand without brackets; our key on our transcription gives 80% letter for letter. This folder counts words in its own words.tsv, where a word on a rare or probable cell is a hole, and its replay holds the profile to that count. State kept.
 - [Brodovsky, Berlin, to Chicherin, Moscow, 18 February 1921](https://www.ww1ciphers.com/m/2822) (his count: deciphered). 83% of his words stand without brackets; our key on our transcription gives 83% letter for letter. This folder counts words in its own words.tsv, where a word on a rare or probable cell is a hole, and its replay holds the profile to that count. State kept.
+
+## Readings on ww1ciphers.com, from George Lasry's requests of 2 January 2027
+
+His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2027-01-02/measure27.py`.
+
+- [CAW-WBH, I.301.8.663/1, p. 139, 11 February 1921](https://www.ww1ciphers.com/m/15197). 75% of the words of his text stand without brackets. Our own key on our own transcription gives 40% letter for letter. State kept: his record covers another part of the document, or cuts it differently.

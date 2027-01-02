@@ -18,7 +18,7 @@ CEHM-Carso, Fondo DCXXI (Archivo de Félix Díaz). Mostly clear text, with names
 | [DCXXI.6.605.1](https://visor.cehm.org.mx/assets/docx/fondos/jzd/DCXXI/6/605/1/DCXXI.6.605.1.0001.jpg) | 20 September, Mexico [year not on the page] | unsigned on page 1 -> "muy querido y fino amigo" | 5 of 5 | read in part |
 | [DCXXI.6.609.1](https://visor.cehm.org.mx/assets/docx/fondos/jzd/DCXXI/6/609/1/DCXXI.6.609.1.0001.jpg) | 23 September [year not on the page] | "E." -> "81" (the Chief) | 12 of 13 | read in part |
 | [DCXXI.7.669.1](https://visor.cehm.org.mx/assets/docx/fondos/jzd/DCXXI/7/669/1/DCXXI.7.669.1.0001.jpg) | 18 November [year not on the page] | "E." -> "W" | 2 of 2 | read |
-| [DCXXI.7.697.1](https://visor.cehm.org.mx/assets/docx/fondos/jzd/DCXXI/7/697/1/DCXXI.7.697.1.0001.jpg) | 16 December [year not on the page] | unsigned on page 1 -> "81" (the Chief) | 5 of 5 | read in part |
+| [DCXXI.7.697.1](https://visor.cehm.org.mx/assets/docx/fondos/jzd/DCXXI/7/697/1/DCXXI.7.697.1.0001.jpg) | 15 December [1922] | unsigned on page 1 -> "81" (the Chief) | 5 of 5 | read in part |
 | [DCXXI.7.698.1](https://visor.cehm.org.mx/assets/docx/fondos/jzd/DCXXI/7/698/1/DCXXI.7.698.1.0001.jpg) | 17 December [year not on the page] | "E." -> "W." | 21 of 21 | read |
 | [DCXXI.7.720.2](https://visor.cehm.org.mx/assets/docx/fondos/jzd/DCXXI/7/720/2/DCXXI.7.720.2.0001.jpg) | [undated; it speaks of April 1921 as past] | "Chema" -> "Chema" | 9 of 10 | read in part |
 
@@ -65,3 +65,7 @@ Notes of the time on the page give the clear of many or all cipher words (not se
 
 ## Images
 CEHM's public viewer. The page says "Todos los derechos reservados". The scans are linked, not copied.
+
+## Date corrected (2 January 2027)
+
+DCXXI.7.697.1 is dated 15 December [1922], not "16 December [year not on the page]": the letter is headed "Diciembre 15." (George Lasry, R0494; not compared with the scan here).

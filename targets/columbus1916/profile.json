@@ -236,6 +236,12 @@
    "kind": "reading",
    "what": "After the tests: p. 13 alone gives the same four positions as p. 12; p. 22-23 alone gives three of four rings; table of clave 43 merged with #4703 and values added from T1 (70 codes) reaches 0.594 on T1, best control 0.310. Words read by the sense: T1 25 of 25, T2 33 of 33, T3 24 of 24 (exact: 16, 29, 23).",
    "result": "partial"
+  },
+  {
+   "date": "2027-01-02",
+   "kind": "verification",
+   "what": "Credits corrected at George Lasry's request of 2 January 2027 (R0001, R0002, R0003, R0004, R0005): Brice Dudout is credited with the solution of documents T0 to T3 (transcription, key and readings); Bernardo Montalvo is credited as an earlier solver of T3 (12 March 1916).",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -271,8 +277,16 @@
     "note": "Table of clave 43 in targets/lopezmanzano1916 (PR #4703, exp. XI/481.5/317), compared with ours: 36 of 41 shared codes agree."
    },
    {
+    "who": "montalvo",
+    "role": "solution",
+    "date": "2026-12",
+    "covers": "t3",
+    "source": "https://zenodo.org/records/25595075",
+    "note": "Reading of the telegram of 12 March 1916 in \"Mexican cipher telegrams\", version 4, December 2026."
+   },
+   {
     "who": "dudout",
-    "role": "transcription",
+    "role": "solution",
     "date": "2026-12-28",
     "note": "Transcription, key and tests, with Claude agents."
    }

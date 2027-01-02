@@ -108,3 +108,10 @@ Source files: UNM FAPECFT item 5824 PDF (79 pages, SHA-256 `92f637f678650aa6a92e
 ## Credit order (31 December 2026)
 
 George Lasry read no. 382 first: his reading is on ww1ciphers.com since 28 December 2026 (https://www.ww1ciphers.com/m/4558), a day before Andrew Beling's here. (request R002 in `research/ww1ciphers_lasry_2026-12-31/`)
+
+## Readings on ww1ciphers.com, from George Lasry's requests of 2 January 2027
+
+His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2027-01-02/measure27.py`.
+
+- [Manuel Vargas, New York, to Álvaro Obregón, Mexico City, 14 March 1921](https://www.ww1ciphers.com/m/4569). 95% of the words of his text stand without brackets. Our own key on our own transcription gives 95% letter for letter. State kept: no higher state by our count.
+- [Ignacio P. Gaxiola, New York, to Fernando Torreblanca, Mexico City, 2 April 1921](https://www.ww1ciphers.com/m/4570). 86% of the words of his text stand without brackets. Our own key on our own transcription gives 86% letter for letter. State kept: no higher state by our count.

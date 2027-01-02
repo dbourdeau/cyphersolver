@@ -34,3 +34,9 @@ Status: read in part (`10 / 16 = 62.50%` exact cipher words on `docs/_replay.py 
 - [x] key-rebuild: Verified every multi-occurrence pair across independent Russian words; kept single-occurrence extensions `41=я` and `42=й` marked `inferred` in `key.tsv` and bracketed in `reading.md`.
 - [x] retry: Re-inspected the 2.0x scan of `I.301.8.665/4` p. 61 for the five ±1 wireless reception slips (`slychac srednio` noted by the operator) and verified `0.0%` unmarked differences on `docs/_replay.py --check`.
 - [ ] physical: Companion Polish Cipher Bureau translation/gloss files (`I.301.8.655/1-3`, `I.301.8.632`) and physical archive inspection remain unconsulted offline.
+
+## Readings on ww1ciphers.com, from George Lasry's requests of 2 January 2027
+
+His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2027-01-02/measure27.py`.
+
+- [CAW-WBH, I.301.8.665/4, p. 61, 9 December 1920](https://www.ww1ciphers.com/m/15230). 62% of the words of his text stand without brackets. Our own key on our own transcription gives 62% letter for letter. State kept: no higher state by our count.

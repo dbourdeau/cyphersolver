@@ -183,3 +183,10 @@ in m0020; the readings were not re-marked from them.
 - `groups.py`: every group with its gloss and flag, strip line by strip line, and the controls; `groups_output.txt`
 - `code_values.tsv`: the 261 values with occurrences, telegrams, flags and notes
 - `related_clear.md`: the clear telegram of 9 Nov 1909 (m0003-m0004)
+
+## Readings on ww1ciphers.com, from George Lasry's requests of 2 January 2027
+
+His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2027-01-02/measure27.py`.
+
+- [Sidónio Pais, Portuguese minister, Berlin, to Gonçalo de Vasconcellos, in charge of the Portuguese consulate, Hamburg, 28 February 1916](https://www.ww1ciphers.com/m/7443). Not held here before. His reading, copied; it is not replayed here, not a document of profile.json and not in our counts.
+- [Sidónio Pais, Portuguese minister, Berlin, to Gonçalo de Vasconcellos, in charge of the Portuguese consulate general, Hamburg, 29 February 1916](https://www.ww1ciphers.com/m/7444). Not held here before. His reading, copied; it is not replayed here, not a document of profile.json and not in our counts.

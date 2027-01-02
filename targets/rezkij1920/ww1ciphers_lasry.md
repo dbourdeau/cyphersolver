@@ -1,0 +1,21 @@
+# George Lasry's readings on the WWI Cipher Repository: rezkij1920
+
+<!-- requests of 2027-01-02 -->
+
+# From his requests of 2 January 2027
+
+Copied from George Lasry's requests of 2 January 2027 (research/ww1ciphers_lasry_2027-01-02/requests.md). Each record below is as ww1ciphers.com publishes it; the
+reading is by the person named in its credit line, and the page there is the authority. Counts are his.
+
+## /m/15681: CAW-WBH, I.301.8.665/1, p. 40, 17 November 1920
+
+- Record: https://www.ww1ciphers.com/m/15681
+- Date: 17 November 1920
+- From → to: ? → Station ukr
+- Archive reference: Warsaw, CAW-WBH, NDWP Division II, I.301.8.665, part 1, PDF 40,41,42, no. 351 ([archive image](https://web.archive.org/web/20200704022234id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_665_1.pdf#page=40))
+- Key: Red Army key-word ciphers, key word РЕЗКИЙ (in clear at the end: pezkij)
+- Credit: Modern decryption by Bryce Adams, December 2026; read independently by George Lasry, December 2026.
+- State there: deciphered
+- Groups (cipher = reading): 15052=? 04675=? …=? 189426=а д 320499=с ы 403410=к о 064573=п и 347472=я с 257486=о ц 180347=р а …=? 051570=а д 184331=а р …=? 285654=м ш …=? 288475=е с …=? 299528=б у 214441=х е 036615=р с 259536=о н 16=? 11=? nok=? 265412=д о 236555=щ к 359526=ш у 290589=е м 323600=с ч 114473=о р 187474=а с 068557=п о 311418=л о 062581=ж е 374431=н и 135473=и р 187421=а д 138556=и о 320597=с т 051680=а н 324432=ц и 136695=и к 16/11=? 20=? 334=? 205412=п о 166585=л е 357594=ш т 048477=а р 429516=м ш 150619=е с 443380=т ь 074583=х е 077474=х р 118677=о н 489=? 35591=? 045564=а д 287586=е м 064643=п я 437484=т ц 114563=о д 277534=и н 307=? 356343=ш а 127576=д и 420467=в л 051740=а т 355518=ш ш 179698=с к 254432=о и 114593=о б 287344=е а 038727=р м 351538=я н 183691=ц к …=? 278435=и и 159488=б а 402349=к а 013333=р …=? 448=? 357594=ш т 046565=а д 279576=и в 120569=о д 283530=и н 068647=п я 441288=т … 046615=а с 400347=к а 241680=н н 344531=я н 115714=о в 023333=а 355592=ш т 046565=а д 279575=и в 069648=п я 442389=т ь 123712=д в 186363=а п 117696=о к 180417=р о 281620=в с 394414=к о 123333=е 513=? 355592=ш т 046555=а о 269446=д е 170529=л ь 383410=н о 134693=и к 187574=а в 158577=б и 391348=г а 132031=д … 428445=м е 179838=р … 262539=о н 043512=а х 256353=о ж 127586=д е 380437=н и …=? 211680=я н 243571=щ в 265714=з в 288475=е с 299678=т н 262=? 439=? 514=? 355592=ш т 046565=а д 17973=? 114563=о д …=? 277533=и н 307586=л м 310457=л б 051620=а с 173333=ы …=? …=? 375442=н е 116735=о т 419446=в е 300559=б к 433390=м щ 044563=а д 277414=и о 178737=с т 191538=а н 159140=б … 113333=и 385=? 276363=и п 117606=о л 380497=н ы 291560=е з 434471=т с 225734=у т 318595=с т 279578=и в 292589=е м 063472=п р 256573=о в 117606=о л 200607=ж ч 121580=о и 314571=с в 205701=я з 278475=и с 279588=и м 272449=д е 233572=ь в 346563=я з 047566=а д 290337=е р 061580=ж и 415349=в а 316735=ю т 319506=с я tpoka=? pezkij=? bok=? n=? 190/1=? 8117=? 405342=з а 286615=е ю 399346=к а 040489=р а 273340=д а 034723=р м 357344=ш а 17736=? 231438=ь и 172521=л ь 275532=и н 274473=и с 277424=и д 178697=с к 191558=а к 042481=р а 265472=д с 646563=… з …=? 280557=и к 121720=о в 405342=з а 216575=х в 249336=ф р 120719=о в 193460=а л 164563=л д 207344=п а 298697=т к 093333=о kwit=?
+- Reading: […] радарм шесть, Херсон. Доношу место расположения радиостанций к 16/11 20: полештарм шесть — Херсон; штадив пять один [и] латышской — обе Армянский базар; штадив один пять — Аскания-Нова; штадив пять два — Покровское; штаб отдельной кавбригады — местонахождение неизвестно; штадив один — Челбасы. По неответу радиостанций и полным отсутствием проволочной связи сведения задерживаются. За[в]радарм шесть Ильин […]зиков. Зашифровал Лопатко
+- Translation: […] radio of the 6th Army, Kherson. I report the positions of the radio stations as of 16 November 1920: field staff of the 6th Army – Kherson; staffs of the 51st and the Latvian Divisions – both Armyansky Bazar; staff of the 15th Division – Askania-Nova; staff of the 52nd Division – Pokrovskoe; staff of the separate cavalry brigade – whereabouts unknown; staff of the 1st Division – Chelbasy. Because the radio stations do not answer and wire communication is entirely lacking, the reports are delayed. Head of radio of the 6th Army Ilyin, […]zikov. Enciphered by Lopatko

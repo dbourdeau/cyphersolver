@@ -1,0 +1,7 @@
+# 6699: Chicherin, Moscow, to Kopp, Berlin, 4 November 1920, in English
+
+The newspaper Dos idishe folk of the thirtieth of July reports Pinsker’s conversation with you. You said that [Poalei Zion] […] the Jewish bourgeoisie is for us the greatest danger in our struggle against counter-revolution, that the Russian merchants have gone to the countryside and the speculators are all Jews, that even the pogroms have not led the Jewish bourgeoisie to come over to our side, and that Russian Jewry is doomed to disappear. Stop. You did not mention at all the Jewish communist movement led by the Jewish sections of the Party. Stop. A number of the statements, especially the last, will undoubtedly be used by the bourgeois press against us. Stop. We propose that you deny in the press especially the last paragraph. Stop. You have a cipher clerk, Zhibeiko. Radek says he considers her personally honest, but she is not a member of the Party. It is inadmissible to entrust ciphering to such persons. We propose that you take on in her place the wife of Iokhel; she did ciphering here. Stop. In general, for posts requiring full trust, take on Communists. Paragraph. The weak activity of the French fleet during our capture of Perekop and Genichesk is strange. Do you have any information explaining this?
+
+## Source
+
+https://www.ww1ciphers.com/m/2751. The translation is of his full text; it also renders words that stand in [ ] in our copy.

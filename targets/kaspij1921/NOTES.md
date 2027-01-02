@@ -57,3 +57,9 @@ Run `python targets/kaspij1921/replay.py` for the Russian text and count, and `p
 ## Credit and AI disclosure
 
 Craig Vander Galien is responsible for this reading. Google Gemini and OpenAI Codex transcribed and decoded the wire and reviewed the work internally. Daniel Bourdeau catalogued it. Credit the Polish intercept staff and Cipher Bureau for the record and key, CAW-WBH and the Internet Archive for the scans, Wikipedia contributors and tttzqw / Gemini 4 Carbon for the Stomoniakov Russian sample, and the Kurgan, Rewolucja and NATISK contributors for the validation adapter.
+
+## Readings on ww1ciphers.com, from George Lasry's requests of 2 January 2027
+
+His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2027-01-02/measure27.py`.
+
+- [Station BAK to Station AKA, 8 July 1921](https://www.ww1ciphers.com/m/15219). 62% of the words of his text stand without brackets. Our own key on our own transcription gives 62% letter for letter. State kept: no higher state by our count.

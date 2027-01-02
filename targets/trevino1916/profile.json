@@ -226,12 +226,75 @@
    "what": "Regrouped the telegrams of PRs #1861 and #1883 by key (one table per folder), as the maintainers asked; classified every bracketed word as a slip, a damaged sign, lost letters or a variant and recorded its blocker; counted cipher words and holes per telegram with replay.py.",
    "result": "worked"
   },
-  {"date": "2026-12-11", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 573 tokens, 68 types, es-modern order 4: reading -2.429 per letter; random keys -6.823 (z 9.8); key annealed onto shuffled ciphertext best -3.37 (mean -3.459, z 18.1); annealer on the real text -2.759. Verdict: pass.", "result": "worked"},
-  {"date": "2026-12-11", "kind": "verification", "what": "Write-up check (11 Dec 2026): read the UNM collection record cited in NOTES (item 504, fetched by script): rights stay with FAPECFT and the digital surrogates are licensed CC BY-NC-ND 4.0, so no crop of the scans was published; compared the contributor's hole count (81 of 96 words) with the repository replay (86 of 97 words exact, 567 of 573 groups); built the page's decoding figure from key.tsv and the word audit of 5775.", "result": "worked"},
-  {"date": "2026-12-15", "kind": "verification", "what": "Second-reader comparison of all five telegrams with the images and a one-by-one look at the 15 holes of 5773, 5776 and 5778 (Brice Dudout, a maintainer, with Claude drafting, issue 2455); doubtful digits put to a human reader on shape plates (controls right). Not strictly blind: replay.tsv and the decryption were read first. Applied: 5776 group 1 of guarnecidos 46 -> 16 (transcription.txt, decryption.tsv, reading, translation, validation.tsv, telegrams.tsv, profile counts; frozen/ untouched): 82/96 (85.4%). Not applied: cuatrocientos and trafico (overtyped digits, plate answers), 5 probables not counted. replay.py and docs/_replay.py --check pass.", "result": "worked", "technique": ["other"]},
-  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 3 texts now read; class read in part -> read. No word was read or counted again.", "result": "worked"}
+  {
+   "date": "2026-12-11",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Statistical validation (docs/_validate.py): 573 tokens, 68 types, es-modern order 4: reading -2.429 per letter; random keys -6.823 (z 9.8); key annealed onto shuffled ciphertext best -3.37 (mean -3.459, z 18.1); annealer on the real text -2.759. Verdict: pass.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "verification",
+   "what": "Write-up check (11 Dec 2026): read the UNM collection record cited in NOTES (item 504, fetched by script): rights stay with FAPECFT and the digital surrogates are licensed CC BY-NC-ND 4.0, so no crop of the scans was published; compared the contributor's hole count (81 of 96 words) with the repository replay (86 of 97 words exact, 567 of 573 groups); built the page's decoding figure from key.tsv and the word audit of 5775.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-15",
+   "kind": "verification",
+   "what": "Second-reader comparison of all five telegrams with the images and a one-by-one look at the 15 holes of 5773, 5776 and 5778 (Brice Dudout, a maintainer, with Claude drafting, issue 2455); doubtful digits put to a human reader on shape plates (controls right). Not strictly blind: replay.tsv and the decryption were read first. Applied: 5776 group 1 of guarnecidos 46 -> 16 (transcription.txt, decryption.tsv, reading, translation, validation.tsv, telegrams.tsv, profile counts; frozen/ untouched): 82/96 (85.4%). Not applied: cuatrocientos and trafico (overtyped digits, plate answers), 5 probables not counted. replay.py and docs/_replay.py --check pass.",
+   "result": "worked",
+   "technique": [
+    "other"
+   ]
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "verification",
+   "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 3 texts now read; class read in part -> read. No word was read or counted again.",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-02",
+   "kind": "literature search",
+   "what": "George Lasry's requests of 2 January 2027 (research/ww1ciphers_lasry_2027-01-02/requests.md): 1 record(s) of this target copied into ww1ciphers_lasry.md with their credit lines and measured against our own decryption where we have one.",
+   "result": "worked"
+  }
  ],
- "outcome": {"validation": {"date": "2026-12-11", "model": "es-modern", "file": "validation.tsv", "tokens": 573, "types": 68, "tokens_per_type": 8.43, "score": -2.429, "nulls": {"random keys": {"n": 200, "mean": -6.823, "sd": 0.449, "max": -5.572, "z": 9.8, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -3.459, "sd": 0.057, "max": -3.37, "z": 18.1, "p": 0.1429}}, "power": -2.759, "verdict": "pass", "notes": "claimed per-occurrence score -2.429; polyphony 0.0; 5 unread tokens left out; annealer on the real text from random keys reached -2.759"}, 
+ "outcome": {
+  "validation": {
+   "date": "2026-12-11",
+   "model": "es-modern",
+   "file": "validation.tsv",
+   "tokens": 573,
+   "types": 68,
+   "tokens_per_type": 8.43,
+   "score": -2.429,
+   "nulls": {
+    "random keys": {
+     "n": 200,
+     "mean": -6.823,
+     "sd": 0.449,
+     "max": -5.572,
+     "z": 9.8,
+     "p": 0.005
+    },
+    "shuffled refit": {
+     "n": 6,
+     "mean": -3.459,
+     "sd": 0.057,
+     "max": -3.37,
+     "z": 18.1,
+     "p": 0.1429
+    }
+   },
+   "power": -2.759,
+   "verdict": "pass",
+   "notes": "claimed per-occurrence score -2.429; polyphony 0.0; 5 unread tokens left out; annealer on the real text from random keys reached -2.759"
+  },
   "class": "read",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
@@ -245,7 +308,11 @@
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
   "fraction_read_source": "82 of 96 cipher words read, 14 holes, counted per telegram from the word audits by replay.py (each word once; a bracketed word is a hole). Losses of unknown extent are listed in NOTES.md and not counted.",
-  "verification": ["key confirms", "matched control", "statistical test"],
+  "verification": [
+   "key confirms",
+   "matched control",
+   "statistical test"
+  ],
   "key_evidence": "Fitted to 5773 and held out on 5775, 5776, 5778 and 5779 (334 signs; margin 45.8 nats; 0 of 199 shuffles for three reserves and 1 of 199 for 5779, 30 signs). 00 has no value.",
   "provenance": "contributed",
   "credits": [
@@ -255,8 +322,28 @@
     "date": "2026-12-11",
     "note": "Craig Vander Galien directed the AI-assisted transcriptions, readings and translations."
    },
-   {"who": "dudout", "role": "verification", "note": "Transcription comparison and decode with the published key; doubtful digits put to a human reader on shape plates with control questions (Claude for Brice Dudout). Not strictly blind: the reader had read replay.tsv and the decryption before looking at the images of 5773, 5776 and 5778.", "date": "2026-12-15", "source": "https://github.com/dbourdeau/cyphersolver/issues/2455"},
-    {"who": "dudout", "role": "transcription", "note": "Corrected one transcribed group in 5776, 'guarnecidos': 46 to 16, chosen on a human shape plate with control questions (Claude for Brice Dudout).", "date": "2026-12-15", "source": "https://github.com/dbourdeau/cyphersolver/issues/2455"}
+   {
+    "who": "dudout",
+    "role": "verification",
+    "note": "Transcription comparison and decode with the published key; doubtful digits put to a human reader on shape plates with control questions (Claude for Brice Dudout). Not strictly blind: the reader had read replay.tsv and the decryption before looking at the images of 5773, 5776 and 5778.",
+    "date": "2026-12-15",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/2455"
+   },
+   {
+    "who": "dudout",
+    "role": "transcription",
+    "note": "Corrected one transcribed group in 5776, 'guarnecidos': 46 to 16, chosen on a human shape plate with control questions (Claude for Brice Dudout).",
+    "date": "2026-12-15",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/2455"
+   },
+   {
+    "who": "lasry",
+    "role": "solution",
+    "date": "2026-12",
+    "covers": "ww1ciphers readings, requests of 2 Jan 2027",
+    "source": "https://www.ww1ciphers.com/m/4533",
+    "note": "Fuller readings on the WWI Cipher Repository of 1 message(s): m/4533: Modern decryption by Craig Vander Galien, December 2026; reading revised by George Lasry, December 2026. Copied into ww1ciphers_lasry.md; our counts are not raised by them unless a document says so."
+   }
   ],
   "texts": [
    {

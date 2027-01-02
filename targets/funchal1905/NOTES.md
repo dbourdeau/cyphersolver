@@ -135,3 +135,7 @@ An independent reading of the seven telegrams with groups that no clerk decipher
 
 The reading *chan-ta-ge* in telegram 6 is from the same issue. Not checked: the book pages, the other scans, and the printed works that the
 issue cites on the sugar question.
+
+## Credit order (2 January 2027)
+
+At George Lasry's request (R0007, R0008, R0009, R0010 of `research/ww1ciphers_lasry_2027-01-02/requests.md`): George Lasry is credited with the modern decryption of doc04, doc05, doc06 and doc16 in December 2026, before William L. L. Williams V read further groups of them from the printed code book.

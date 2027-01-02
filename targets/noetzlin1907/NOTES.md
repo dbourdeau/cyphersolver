@@ -108,3 +108,11 @@ Checked against key_1908.tsv, telegrams_1904/key_1904.tsv and telegrams_1904/lis
 His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2026-12-31/measure.py`.
 
 - [Noetzlin to Limantour, No. 17, 23 July 1908 (CEHM, image 297)](https://www.ww1ciphers.com/m/3226) (his count: 17 of 17 (deciphered)). The French clear text is complete in his reading (18 words, tox5tox5 and George Lasry). It is copied; the class of the target is about its other pieces too and is kept.
+
+## Readings on ww1ciphers.com, from George Lasry's requests of 2 January 2027
+
+His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2027-01-02/measure27.py`.
+
+- [José Yves Limantour to Édouard Noetzlin, 25 September 1900](https://www.ww1ciphers.com/m/4241). 95% of the words of his text stand without brackets. Not measured against our own text: there is none of this message, or it does not align. State kept.
+- [José Yves Limantour to Édouard Noetzlin, 15 December 1903](https://www.ww1ciphers.com/m/4242). 100% of the words of his text stand without brackets. Not measured against our own text: there is none of this message, or it does not align. State kept.
+- [José Yves Limantour to Édouard Noetzlin, 17 December 1903](https://www.ww1ciphers.com/m/4243). 100% of the words of his text stand without brackets. Not measured against our own text: there is none of this message, or it does not align. State kept.

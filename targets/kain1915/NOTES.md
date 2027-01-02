@@ -170,3 +170,9 @@ and was not used.
 - No further escalation was run in this pass: the Russian decipherment, the India Office and General Staff copies of the
   figures and the Russian papers were not searched. The NAI images were not opened again, and no crop of page 68 is
   published because the reuse terms of Abhilekh Patal images were not checked.
+
+## Readings on ww1ciphers.com, from George Lasry's requests of 2 January 2027
+
+His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2027-01-02/measure27.py`.
+
+- [Kain (Qaen) to Isfahan, July 1915](https://www.ww1ciphers.com/m/4075). 78% of the words of his text stand without brackets. Our own key on our own transcription gives 78% letter for letter. State kept: the folder counts sure words by its own rule, agreed by two readers.

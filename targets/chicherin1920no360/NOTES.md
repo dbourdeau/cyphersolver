@@ -55,3 +55,10 @@ The shared masked four-gram trainer and C++17 fitter are the same as in the SALA
 His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2026-12-31/measure.py`.
 
 - [Viktor Kopp to Georgy Chicherin, 10 December 1920](https://www.ww1ciphers.com/m/15305) (his count: 72 of 72 (deciphered)). 96% of his words stand without brackets; our key on our transcription gives 48% letter for letter. The rest depends on corrections or values we do not have from our own copy. State kept (decoded, not read).
+
+## Readings on ww1ciphers.com, from George Lasry's requests of 2 January 2027
+
+His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2027-01-02/measure27.py`.
+
+- [Viktor Kopp to Georgy Chicherin, 10 December 1920](https://www.ww1ciphers.com/m/15305). State raised from "decoded, not read" to "read in part": our own key gives 26 of the 54 words letter for letter ([ww1ciphers_6692.md](ww1ciphers_6692.md)).
+- [Georgy Chicherin, Moscow, to Viktor Kopp, Berlin, 20 November 1920](https://www.ww1ciphers.com/m/15321). 46% of the words of his text stand without brackets. Our own key on our own transcription gives 45% letter for letter. State kept: too many brackets in his own text to follow it.

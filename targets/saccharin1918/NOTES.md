@@ -64,3 +64,9 @@ Andrew Beling (GitHub ajbeling) deciphered the letter separately and posted it o
 Claude Opus 5.6 agents run by Brice Dudout. First reader: AI agent. Second, blind reader: AI agent of the same model (see Second reading).
 
 Run: `python3 decode.py transcription.txt key.tsv`
+
+## Readings on ww1ciphers.com, from George Lasry's requests of 2 January 2027
+
+His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2027-01-02/measure27.py`.
+
+- [Dresden, Forum Polizeigeschichte Sachsen, inv. 8-9, before the end of 1918](https://www.ww1ciphers.com/m/4366). 98% of the words of his text stand without brackets. Our own key on our own transcription gives 72% letter for letter. State kept: no higher state by our count.

@@ -103,3 +103,7 @@ The hashes were kept locally, with no outside time stamp. `posthoc.py` writes it
 - [x] clear-pages: T0 gloss pp. 5-7 used for the key; T2 repeats T0
 - [x] known-keys: the table of #4703 tried as it stands (0.342 on T1)
 - [ ] try the disk on other Mexican telegrams open in two figures
+
+## Credit order (2 January 2027)
+
+At George Lasry's request (R0001, R0002, R0003, R0004, R0005 of `research/ww1ciphers_lasry_2027-01-02/requests.md`): Brice Dudout is credited with the solution of documents T0 to T3 (transcription, key and readings); Bernardo Montalvo is credited as an earlier solver of T3 (12 March 1916).

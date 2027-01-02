@@ -1,6 +1,6 @@
 # Kopp’s SALAMBO dispatch 409
 
-Status: in progress. Dispatch 409 and folio 838 are decoded, not read. SALAMBO 36171 (catalogue 9201, dispatch 9018) is read in part: 21 of 26 words as received (80.8%), the rest one letter away.
+Status: in progress. Dispatch 409 is read in part since 2 January 2027 (25 of the 43 words of George Lasry's text stand on our own key); folio 838 is decoded, not read. SALAMBO 36171 (catalogue 9201, dispatch 9018) is read in part: 21 of 26 words as received (80.8%), the rest one letter away.
 
 The provisional reading reports a notice from Solomon about a transfer of ten million German marks in Kopp’s name, then asks for a weekly transfer of ten million, probably marks. The last clause probably refers to forty million previously requested for purchases already made. It appears to exclude the earlier request from the proposed weekly amount. Some letters underlying that distinction remain uncertain. [Literal output](decryption.txt) · [Russian reading](reading-ru.md) · [English translation](translation.md)
 
@@ -61,3 +61,9 @@ The Polish receiving staff made the surviving intercept. Daniel Bourdeau’s cat
 His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2026-12-31/measure.py`.
 
 - [Kopp, Berlin, to Chicherin, Moscow, 29 October 1920](https://www.ww1ciphers.com/m/2744) (his count: deciphered). 63% of his words stand without brackets; our key on our transcription gives 58% letter for letter. The rest depends on corrections or values we do not have from our own copy. State kept (decoded, not read).
+
+## Readings on ww1ciphers.com, from George Lasry's requests of 2 January 2027
+
+His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2027-01-02/measure27.py`.
+
+- [Kopp, Berlin, to Chicherin, Moscow, 29 October 1920](https://www.ww1ciphers.com/m/2744). State raised from "decoded, not read" to "read in part": our own key gives 25 of the 43 words letter for letter ([ww1ciphers_6893.md](ww1ciphers_6893.md)).

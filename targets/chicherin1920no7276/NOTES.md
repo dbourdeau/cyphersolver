@@ -49,3 +49,9 @@ GPT-6.2 Sol (high) handled transcription, independent reading and evidence check
 His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2026-12-31/measure.py`.
 
 - [Georgy Chicherin to Viktor Kopp, 1 November 1920](https://www.ww1ciphers.com/m/15307) (his count: deciphered). 35% of his words stand without brackets; our key on our transcription gives 30% letter for letter. Under the 60% of sure words that "read in part" needs. State kept (decoded, not read).
+
+## Readings on ww1ciphers.com, from George Lasry's requests of 2 January 2027
+
+His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2027-01-02/measure27.py`.
+
+- [Georgy Chicherin to Viktor Kopp, 1 November 1920](https://www.ww1ciphers.com/m/15307). 35% of the words of his text stand without brackets. Our own key on our own transcription gives 30% letter for letter. State kept.

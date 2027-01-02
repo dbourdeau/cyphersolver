@@ -2419,7 +2419,7 @@
     },
     {
       "id": "6726",
-      "read": "not read",
+      "read": "read in part",
       "shelfmark": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.652, part 1, PDF p. 15 (No. 48/V-20, disp. 48/V-20)",
       "date": "1920-01-19",
       "year": 1920,
@@ -2861,7 +2861,7 @@
     },
     {
       "id": "6790",
-      "read": "not read",
+      "read": "read in part",
       "shelfmark": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.652, part 2, PDF pp. 5-6 (Ew/4 No. 3893/II, disp. 3893/II)",
       "date": "1920-02-12",
       "year": 1920,
@@ -3918,7 +3918,18 @@
       "what": "Adopted George Lasry's fuller readings of 25 telegrams (George Lasry's requests of 31 December 2026 (research/ww1ciphers_lasry_2026-12-31/requests.md)). A word counts only when each of its letters comes from key.tsv or from a value that also stands in a second telegram; the rest is bracketed.",
       "result": "worked"
     },
-    {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 2 texts now read; class stays read in part. No word was read or counted again.", "result": "partial"}
+    {
+      "date": "2027-01-01",
+      "kind": "verification",
+      "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 2 texts now read; class stays read in part. No word was read or counted again.",
+      "result": "partial"
+    },
+    {
+      "date": "2027-01-02",
+      "kind": "literature search",
+      "what": "George Lasry's requests of 2 January 2027 (research/ww1ciphers_lasry_2027-01-02/requests.md): 7 record(s) of this target copied into ww1ciphers_lasry.md with their credit lines and measured against our own decryption where we have one.",
+      "result": "worked"
+    }
   ],
   "outcome": {
     "class": "read in part",
@@ -3945,10 +3956,10 @@
       "verdict": "pass",
       "notes": "Passed docs/_check_profile.py, docs/_replay.py --check (0.0% unmarked across all 113 dispatches), targets/kodst1920b/replay.py self-check, and per-dispatch dual 5,000-trial disjoint Polish lexicon controls (0/5,000 exceedances)."
     },
-    "fraction_read": 0.573,
+    "fraction_read": 0.576,
     "fraction_read_unit": "words",
     "fraction_read_method": "measured",
-    "fraction_read_source": "Measured by targets/kodst1920b/replay.py count() (31 Dec 2026): 3,903 of 6,816 words exact (57.3%), 2,913 holes across 113 dispatches, after George Lasry's fuller readings of 25 dispatches were adopted (George Lasry's requests of 31 December 2026 (research/ww1ciphers_lasry_2026-12-31/requests.md)). Values counted: key.tsv grades A and B, and the values of lasry_verification.tsv marked key or consistency, in their own dispatch only. Before: 3696 of 6906 (53.5%).",
+    "fraction_read_source": "3,937 of 6,830 words stand (2,893 holes), outcome.texts, 2 January 2027.",
     "texts": [
       {
         "doc": "6256",
@@ -5497,13 +5508,27 @@
           "texts/6726_sheet.txt"
         ],
         "decryption": "texts/6726_decryption.txt",
-        "reading": "texts/6726_reading.md",
-        "translation": "texts/6726_translation.md",
+        "reading": [
+          "ww1ciphers_6726.md",
+          "texts/6726_reading.md"
+        ],
+        "translation": [
+          "ww1ciphers_6726_en.md",
+          "texts/6726_translation.md"
+        ],
         "language": "Polish",
-        "state": "decoded, not read",
-        "read_share": 0.45,
-        "cipher_words": 40,
-        "holes": 22
+        "state": "read in part",
+        "read_share": 0.732,
+        "cipher_words": 41,
+        "holes": 11,
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #6203 (AI agent, for the maintainers); not a person",
+          "reader_kind": "model",
+          "independent": false,
+          "date": "2027-01-02",
+          "note": "Connected sentences, broken at the bracketed words, which are holes, not readings."
+        }
       },
       {
         "doc": "6727",
@@ -5773,13 +5798,27 @@
           "texts/6790_sheet.txt"
         ],
         "decryption": "texts/6790_decryption.txt",
-        "reading": "texts/6790_reading.md",
-        "translation": "texts/6790_translation.md",
+        "reading": [
+          "ww1ciphers_6790.md",
+          "texts/6790_reading.md"
+        ],
+        "translation": [
+          "ww1ciphers_6790_en.md",
+          "texts/6790_translation.md"
+        ],
         "language": "Polish",
-        "state": "decoded, not read",
-        "read_share": 0.463,
-        "cipher_words": 54,
-        "holes": 29
+        "state": "read in part",
+        "read_share": 0.701,
+        "cipher_words": 67,
+        "holes": 20,
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #6203 (AI agent, for the maintainers); not a person",
+          "reader_kind": "model",
+          "independent": false,
+          "date": "2027-01-02",
+          "note": "Connected sentences, broken at the bracketed words, which are holes, not readings."
+        }
       },
       {
         "doc": "6791",
@@ -6346,7 +6385,7 @@
     ],
     "gaps": [
       {
-        "item": "2913 words with unvalued 4-digit Kod St I codebook units, Grade-C/disputed entries, or supplied Polish inflections across 113 dispatches",
+        "item": "2893 words with unvalued 4-digit Kod St I codebook units, Grade-C/disputed entries, or supplied Polish inflections across 113 dispatches",
         "blocker": "no-key-material",
         "detail": "Original 1919-1920 Polish General Staff Kod St I codebook is not known to survive; only Grade A and Grade B entries of targets/kodst1920/key.tsv are treated as confirmed."
       }
@@ -6396,6 +6435,14 @@
         "covers": "fuller readings of 25 telegrams, list of 31 Dec 2026",
         "source": "https://www.ww1ciphers.com/code/polish-kod-st-i-1920",
         "note": "Further code values and fuller readings of 6498, 6565, 6734, 6741, 6727, 6755, 6793, 6803, 6848, 6438, 7028, 7059, 7062, 6586, 6507, 6513, 6552, 6561, 6582, 6664, 6667, 6383, 6256, 6422, 6421 on ww1ciphers.com, adopted here at his request (George Lasry's requests of 31 December 2026 (research/ww1ciphers_lasry_2026-12-31/requests.md)); each value is in lasry_verification.tsv."
+      },
+      {
+        "who": "lasry",
+        "role": "solution",
+        "date": "2026-12",
+        "covers": "ww1ciphers readings, requests of 2 Jan 2027",
+        "source": "https://www.ww1ciphers.com/m/1409",
+        "note": "Fuller readings on the WWI Cipher Repository of 7 message(s): m/1409: Modern decryption by Feng-Yi Wang, December 2026, with the code table of Craig Vander Galien; additional code values by George Lasry, December 2026; m/1453: Modern decryption by Feng-Yi Wang, December 2026, with the code table of Craig Vander Galien; additional code values by George Lasry, December 2026; m/1567: Modern decryption by Feng-Yi Wang, December 2026, with the code table of Craig Vander Galien; additional code values by George Lasry, December 2026; m/1707: Modern decryption by Feng-Yi Wang, December 2026, with the code table of Craig Vander Galien; additional code values by George Lasry, December 2026; m/2120: Modern decryption by Feng-Yi Wang, December 2026, with the code values of Craig Vander Galien; additional code values by George Lasry, December 2026; m/2195: Modern decryption by Feng-Yi Wang, December 2026, with the code table of Craig Vander Galien; additional code values by George Lasry, December 2026; m/2237: Modern decryption by Feng-Yi Wang, December 2026, with the code table of Craig Vander Galien; additional code values by George Lasry, December 2026. Copied into ww1ciphers_lasry.md; our counts are not raised by them unless a document says so."
       }
     ]
   }

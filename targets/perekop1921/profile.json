@@ -147,6 +147,12 @@
       "kind": "transcription",
       "what": "Re-inspected the native 2492 × 1722 PDF scan crops against clear controls and appended three confirmed cell corrections (6.2, 65.3, 78.2) to corrections.tsv while keeping 15.4, 19.4, 36.4 and 77.3 bracketed and frozen/ untouched, raising exact words from 62 to 64 of 88; corroborated Dr Georgy Vladimirovich Frid as Kamchatka Regional Medical Inspector in Imperial Russian Address-Calendars (1914, 1916).",
       "result": "partial"
+    },
+    {
+      "date": "2027-01-02",
+      "kind": "literature search",
+      "what": "George Lasry's requests of 2 January 2027 (research/ww1ciphers_lasry_2027-01-02/requests.md): 1 record(s) of this target copied into ww1ciphers_lasry.md with their credit lines and measured against our own decryption where we have one.",
+      "result": "worked"
     }
   ],
   "outcome": {
@@ -188,12 +194,12 @@
       {
         "doc": "6784",
         "reading_review": {
-         "grade": "B",
-         "by": "PR review of #1981 (AI agent, for the maintainers); not a person",
-         "date": "2026-12-12",
-         "reader_kind": "model",
-         "independent": true,
-         "note": "Read decryption.txt and reading_ru.md as Russian: continuous, grammatical sentences (Joffe asks for the Health Commissariat whether the delegation's doctor Frid may be taken into service, with his Kamchatka and Trebizond posts, the permit and the relocation allowance) that join the clear header and the clear closing. Re-applied key.json to the 558 letters and got decryption.txt exactly. B, not A: 25 of 88 words carry a bracketed letter (reception errors, 12 of 29 the Morse pairs и/н, и/м, о/с; ц, э are absent from the wire), so holes fall in every sentence. Scan not seen."
+          "grade": "B",
+          "by": "PR review of #1981 (AI agent, for the maintainers); not a person",
+          "date": "2026-12-12",
+          "reader_kind": "model",
+          "independent": true,
+          "note": "Read decryption.txt and reading_ru.md as Russian: continuous, grammatical sentences (Joffe asks for the Health Commissariat whether the delegation's doctor Frid may be taken into service, with his Kamchatka and Trebizond posts, the permit and the relocation allowance) that join the clear header and the clear closing. Re-applied key.json to the 558 letters and got decryption.txt exactly. B, not A: 25 of 88 words carry a bracketed letter (reception errors, 12 of 29 the Morse pairs и/н, и/м, о/с; ц, э are absent from the wire), so holes fall in every sentence. Scan not seen."
         },
         "label": "Catalogue 6784 · 1921-02-04 · Adolf Joffe, Riga → Georgy Chicherin, Moscow",
         "state": "read in part",

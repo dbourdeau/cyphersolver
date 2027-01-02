@@ -71,3 +71,9 @@ Verified for the maintainer before merging PR #561 (Brice Dudout). The PR carrie
 ## 14 Nov 2026 full-texts audit
 
 `outcome.texts` had one entry labelled "K1 to K5" but with `doc` set to `kobe-k1` only, so K2 to K5 showed as documents without texts. `transcription.txt`, `decryption.txt` and `reading.md` hold all five telegrams; `doc` now lists the five ids. No text file changed, no count changed.
+
+## Readings on ww1ciphers.com, from George Lasry's requests of 2 January 2027
+
+His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2027-01-02/measure27.py`.
+
+- [Department of State to Kobe, correction received 9 February 1918](https://www.ww1ciphers.com/m/15285). 100% of the words of his text stand without brackets. Our own key on our own transcription gives 86% letter for letter. State kept: no higher state by our count.

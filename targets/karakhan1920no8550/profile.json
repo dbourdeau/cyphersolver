@@ -5,7 +5,7 @@
   "documents": [
     {
       "id": "6862",
-      "read": "not read",
+      "read": "read in part",
       "shelfmark": "Central Military Archive of the Military Historical Bureau, Warsaw, Polish High Command Division II, I.301.8.660 part 6, f. 811, PDF p. 111",
       "date": "12 November 1920",
       "year": 1920,
@@ -114,10 +114,16 @@
       "kind": "reading",
       "result": "partial",
       "what": "A provisional bilingual reading preserves the uncertainty over the addressee of the payment, the opening and the person in Holland."
+    },
+    {
+      "date": "2027-01-02",
+      "kind": "literature search",
+      "what": "George Lasry's requests of 2 January 2027 (research/ww1ciphers_lasry_2027-01-02/requests.md): 1 record(s) of this target copied into ww1ciphers_lasry.md with their credit lines and measured against our own decryption where we have one.",
+      "result": "worked"
     }
   ],
   "outcome": {
-    "class": "not read",
+    "class": "read in part",
     "key": "partial",
     "method": "key recovered from ciphertext-only",
     "method_basis": "The provisional rank was fitted to 250 ciphertext positions without a body crib. The reading is subject to review.",
@@ -162,6 +168,14 @@
         "note": "With AI agents, recovered a provisional column order from ciphertext and supplied a marked bilingual reading.",
         "covers": "provisional order for dispatch 8550",
         "source": "RECOVERY.md"
+      },
+      {
+        "who": "lasry",
+        "role": "solution",
+        "date": "2026-12",
+        "covers": "ww1ciphers readings, requests of 2 Jan 2027",
+        "source": "https://www.ww1ciphers.com/m/2747",
+        "note": "Fuller readings on the WWI Cipher Repository of 1 message(s): m/2747: Modern decryption by Andrew Beling, December 2026; completed by George Lasry, December 2026. Copied into ww1ciphers_lasry.md; our counts are not raised by them unless a document says so."
       }
     ],
     "gaps": [
@@ -181,16 +195,35 @@
         "doc": "6862",
         "label": "Davos payment, Karakhan dispatch 8550",
         "language": "ru",
-        "state": "decoded, not read",
+        "state": "read in part",
         "transcription": "ciphertext.txt",
         "decryption": "decryption.txt",
-        "reading": "reading-ru.md",
-        "translation": "translation.md",
-        "cipher_words": 42,
-        "holes": 20,
+        "reading": [
+          "ww1ciphers_6862.md",
+          "reading-ru.md"
+        ],
+        "translation": [
+          "ww1ciphers_6862_en.md",
+          "translation.md"
+        ],
+        "cipher_words": 43,
+        "holes": 16,
         "summary": "The writer asks whether a payment was sent to a woman in Davos and urges prompt action if it was not.",
-        "note": "22 exact and 20 open editorial spans on the first projection. Separator and STOP spans are excluded. No repairs are counted as exact."
+        "note": "22 exact and 20 open editorial spans on the first projection. Separator and STOP spans are excluded. No repairs are counted as exact.",
+        "read_share": 0.628,
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #6203 (AI agent, for the maintainers); not a person",
+          "reader_kind": "model",
+          "independent": false,
+          "date": "2027-01-02",
+          "note": "Connected sentences, broken at the bracketed words, which are holes, not readings."
+        }
       }
-    ]
+    ],
+    "fraction_read": 0.628,
+    "fraction_read_unit": "words",
+    "fraction_read_method": "measured",
+    "fraction_read_source": "27 of 43 words of ww1ciphers_6862.md stand without brackets (George Lasry's requests of 2 January 2027 (research/ww1ciphers_lasry_2027-01-02/requests.md))."
   }
 }

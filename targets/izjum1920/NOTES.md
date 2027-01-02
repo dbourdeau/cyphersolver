@@ -58,3 +58,9 @@ is not in them): ИЗЮМ ranks first (-2.799; mean -4.13, sd 0.185, z = 7.2; ne
 Tarruck Wheeler (issue #5387, CC BY 4.0 for the transcription, reading and translation): keyword, transcription and
 reading, with Claude (Anthropic). The Polish cipher bureau of 1920: additives and the table rule. CAW-WBH: the scan
 (not licensed with this folder).
+
+## Readings on ww1ciphers.com, from George Lasry's requests of 2 January 2027
+
+His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2027-01-02/measure27.py`.
+
+- [CAW-WBH, I.301.8.664/2, p. 25, 2 December 1920](https://www.ww1ciphers.com/m/2901). 78% of the words of his text stand without brackets. Our own key on our own transcription gives 43% letter for letter. State kept: no more sure words than ours.

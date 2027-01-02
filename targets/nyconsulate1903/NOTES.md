@@ -72,3 +72,9 @@ The old cipher "Shifr Morskago Ministerstva No. 4.383" appears on frame 0863. Th
 A human reader of frame 0842 for the eight groups without an agreed gloss; entry 1147 at full resolution; a copy of page 1 of the key book (codes 0000-0149); further letters of the consulates in Key No. 394.
 
 Prepared with Claude agents.
+
+## Readings on ww1ciphers.com, from George Lasry's requests of 2 January 2027
+
+His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2027-01-02/measure27.py`.
+
+- [Russian Ministry of Foreign Affairs, St Petersburg, to consul general, New York, 16 July 1903](https://www.ww1ciphers.com/m/4289). 100% of the words of his text stand without brackets. Our own key on our own transcription gives 11% letter for letter. State kept.

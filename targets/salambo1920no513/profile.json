@@ -104,7 +104,18 @@
       "what": "Applied frozen 26-column SALAMBO Family 21 order from targets/salambo1920no546/key.json unchanged, resolving the previously interchangeable tail pair (6, 19) and passing 5,000-trial non-circular Russian bigram control.",
       "result": "worked"
     },
-    {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now decoded, not read; class read in part -> not read. No word was read or counted again.", "result": "partial"}
+    {
+      "date": "2027-01-01",
+      "kind": "verification",
+      "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now decoded, not read; class read in part -> not read. No word was read or counted again.",
+      "result": "partial"
+    },
+    {
+      "date": "2027-01-02",
+      "kind": "literature search",
+      "what": "George Lasry's requests of 2 January 2027 (research/ww1ciphers_lasry_2027-01-02/requests.md): 1 record(s) of this target copied into ww1ciphers_lasry.md with their credit lines and measured against our own decryption where we have one.",
+      "result": "worked"
+    }
   ],
   "outcome": {
     "class": "not read",
@@ -157,16 +168,35 @@
         "note": "11 of 39 cipher words exact with zero repairs; 23 bracket-marked single/two-letter Morse or clerk repairs; 5 doubtful spans; 2 x-markers excluded.",
         "language": "ru",
         "translation": "translation.md",
-        "reading_review": {"grade": "B", "by": "PR review of #3828 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-25", "note": "The request to buy monotype paper for one or two months, with a sum of one hundred to two hundred and fifty thousand marks, builds connected Russian. The names of the representatives and the last sentence do not. 23 of 39 words need a repaired letter."}
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #3828 (AI agent, for the maintainers); not a person",
+          "reader_kind": "model",
+          "date": "2026-12-25",
+          "note": "The request to buy monotype paper for one or two months, with a sum of one hundred to two hundred and fifty thousand marks, builds connected Russian. The names of the representatives and the last sentence do not. 23 of 39 words need a repaired letter."
+        }
       }
     ],
     "credits": [
-      {"who": "vandergalien", "role": "key or decipherment used", "date": "2026-12-13", "note": "Recovered the 26-column order used here, for targets/salambo1920no546; two columns were left open there."},
+      {
+        "who": "vandergalien",
+        "role": "key or decipherment used",
+        "date": "2026-12-13",
+        "note": "Recovered the 26-column order used here, for targets/salambo1920no546; two columns were left open there."
+      },
       {
         "who": "agp1p7",
         "role": "solution",
         "date": "2026-12-25",
         "note": "Transcribed Cat. 6900, applied frozen SALAMBO Family 21 key (resolving tail pair 6/19), and verified with AI assistance (Gemini)."
+      },
+      {
+        "who": "lasry",
+        "role": "solution",
+        "date": "2026-12",
+        "covers": "ww1ciphers readings, requests of 2 Jan 2027",
+        "source": "https://www.ww1ciphers.com/m/15320",
+        "note": "Fuller readings on the WWI Cipher Repository of 1 message(s): m/15320: Partial modern decryption by Feng-Yi Wang, December 2026, with the key of Craig Vander Galien; further passages read by George Lasry, January 2027. Copied into ww1ciphers_lasry.md; our counts are not raised by them unless a document says so."
       }
     ]
   }

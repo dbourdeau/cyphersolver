@@ -59,3 +59,13 @@ Gathered from the section above and the escalation list (maintainer edit, 18 Dec
 His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2026-12-31/measure.py`.
 
 - [Kopp to Chicherin, Moscow, 28 October 1920](https://www.ww1ciphers.com/m/2742) (his count: deciphered). 54% of his words stand without brackets; our key on our transcription gives 50% letter for letter. Under the 60% of sure words that "read in part" needs. State kept (decoded, not read).
+
+## Readings on ww1ciphers.com, from George Lasry's requests of 2 January 2027
+
+His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2027-01-02/measure27.py`.
+
+- [Kopp to Chicherin, Moscow, 28 October 1920](https://www.ww1ciphers.com/m/2742). 54% of the words of his text stand without brackets. Our own key on our own transcription gives 50% letter for letter. State kept: too many brackets in his own text to follow it.
+
+## Credit order (2 January 2027)
+
+At George Lasry's request (R0011 of `research/ww1ciphers_lasry_2027-01-02/requests.md`): Vincent Johansson is credited with a solution of 26 December 2026: the third copy of the dispatch and its reading (issue #4291).

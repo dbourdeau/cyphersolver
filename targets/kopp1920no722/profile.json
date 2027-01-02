@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
   "target": "kopp1920no722",
-  "title": "Viktor Kopp (relaying Pawe\u0142 \u0141api\u0144ski) to Georgy Chicherin, SALAMBO radiogram 722 of 11 December 1920 (Catalogue 6813)",
+  "title": "Viktor Kopp (relaying Paweł Łapiński) to Georgy Chicherin, SALAMBO radiogram 722 of 11 December 1920 (Catalogue 6813)",
   "documents": [
     {
       "id": "6813",
       "read": "not read",
       "date": "1920-12-11",
       "year": 1920,
-      "shelfmark": "CAW-WBH, NDWP Division II, I.301.8.660, part 6, PDF pp. 53 and 40 (Toru\u0144 docket 5141, Berlin relay 174 w 140)",
+      "shelfmark": "CAW-WBH, NDWP Division II, I.301.8.660, part 6, PDF pp. 53 and 40 (Toruń docket 5141, Berlin relay 174 w 140)",
       "country": "Soviet Russia",
       "route": "Viktor Kopp (Berlin) -> Georgy Chicherin (Moscow)",
       "places": {
@@ -91,7 +91,7 @@
     {
       "date": "2026-12-25",
       "kind": "transcription",
-      "what": "Collated Toru\u0144 docket 5141 (PDF pp. 53 and 40; excluding unrelated docket 5441 on p. 39) and transcribed 617 cells matching indicator 93617.",
+      "what": "Collated Toruń docket 5141 (PDF pp. 53 and 40; excluding unrelated docket 5441 on p. 39) and transcribed 617 cells matching indicator 93617.",
       "result": "worked"
     },
     {
@@ -110,7 +110,18 @@
       "what": "Re-checked p. 53 at 250 DPI after maintainer review (#3848): restored literal 4-letter epmt and 5-letter eqnae (plus scan group boundaries through sqvre?) in ciphertext.txt, moved the 2-group slip normalization (epmt -> epmt?, eqnae -> eqae) explicitly into replay.py and control.py, and re-ran replay and control (z = +11.47, 0/5000).",
       "result": "worked"
     },
-    {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now decoded, not read; class read in part -> not read. No word was read or counted again.", "result": "partial"}
+    {
+      "date": "2027-01-01",
+      "kind": "verification",
+      "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now decoded, not read; class read in part -> not read. No word was read or counted again.",
+      "result": "partial"
+    },
+    {
+      "date": "2027-01-02",
+      "kind": "literature search",
+      "what": "George Lasry's requests of 2 January 2027 (research/ww1ciphers_lasry_2027-01-02/requests.md): 1 record(s) of this target copied into ww1ciphers_lasry.md with their credit lines and measured against our own decryption where we have one.",
+      "result": "worked"
+    }
   ],
   "outcome": {
     "class": "not read",
@@ -159,7 +170,13 @@
         "note": "Counted in the maintainer review from alignment.tsv: 22 words exact, 30 corrected, 11 unread spans, each span counted as one hole; x-markers excluded.",
         "language": "ru",
         "translation": "translation.md",
-        "reading_review": {"grade": "B", "by": "PR review of #3848 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-25", "note": "The sentences on peace by 1 January, Sapieha's journey, the Little Entente and the American loan build connected Russian. Almost half of the words need a corrected letter, and 11 spans between them are unread."}
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #3848 (AI agent, for the maintainers); not a person",
+          "reader_kind": "model",
+          "date": "2026-12-25",
+          "note": "The sentences on peace by 1 January, Sapieha's journey, the Little Entente and the American loan build connected Russian. Almost half of the words need a corrected letter, and 11 spans between them are unread."
+        }
       }
     ],
     "fraction_read": 0.349206,

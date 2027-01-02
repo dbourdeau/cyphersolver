@@ -545,3 +545,16 @@ His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with thei
 
 - [CAW-WBH, I.301.8.653/3, p. 74, 1 March 1920](https://www.ww1ciphers.com/m/15019) (his count: 101 of 101 (deciphered)). 72% of his words stand without brackets; our key on our transcription gives 64% letter for letter. State kept (read in part).
 - [Georgy Chicherin to Maxim Litvinov, Copenhagen, 19 April 1920](https://www.ww1ciphers.com/m/15535) (his count: deciphered). 37% of his words stand without brackets; our key on our transcription gives 37% letter for letter. Under the 60% of sure words that "read in part" needs. State kept (decoded, not read).
+
+## Readings on ww1ciphers.com, from George Lasry's requests of 2 January 2027
+
+His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2027-01-02/measure27.py`.
+
+- [Chicherin, Moscow, to Copenhagen, 18 February 1920](https://www.ww1ciphers.com/m/2304). 67% of the words of his text stand without brackets. Our own key on our own transcription gives 32% letter for letter. State kept.
+- [Chicherin, Moscow, to Litvinoff, Copenhagen, 29 February 1920](https://www.ww1ciphers.com/m/2305). 32% of the words of his text stand without brackets. Our own key on our own transcription gives 30% letter for letter. State kept.
+- [CAW-WBH, I.301.8.653/1, p. 54, 23 February 1920](https://www.ww1ciphers.com/m/15002). 57% of the words of his text stand without brackets. Our own key on our own transcription gives 22% letter for letter. State kept.
+- [CAW-WBH, I.301.8.653/3, p. 17, 20 February 1920](https://www.ww1ciphers.com/m/15013). 36% of the words of his text stand without brackets. Our own key on our own transcription gives 34% letter for letter. State kept.
+- [CAW-WBH, I.301.8.653/3, p. 31, 26 February 1920](https://www.ww1ciphers.com/m/15014). 58% of the words of his text stand without brackets. Our own key on our own transcription gives 24% letter for letter. State kept.
+- [CAW-WBH, I.301.8.653/3, p. 87, 7 March 1920](https://www.ww1ciphers.com/m/15022). 59% of the words of his text stand without brackets. Our own key on our own transcription gives 21% letter for letter. State kept.
+- [CAW-WBH, I.301.8.653/3, p. 95, 6 March 1920](https://www.ww1ciphers.com/m/15023). 50% of the words of his text stand without brackets. Our own key on our own transcription gives 13% letter for letter. State kept.
+- [CAW-WBH, I.301.8.653/2, p. 33, 20 February 1920](https://www.ww1ciphers.com/m/15360). 65% of the words of his text stand without brackets. Our own key on our own transcription gives 38% letter for letter. State kept: no higher state by our count.

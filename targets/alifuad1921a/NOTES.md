@@ -90,3 +90,9 @@ On 28 December 2026, after blind scan collation against yrasool's transcription,
 ## AI disclosure
 
 This work was done with AI models under Craig Vander Galien's direction; he is responsible for it. Initial transcription, key recovery, and readings used Anthropic Claude and Google Gemini models; blind scan collation against yrasool's CC BY 4.0 transcription, questioned-value testing, prior-art searches, and target packaging used Google Gemini 4 Neon, followed by an adversarial internal review and blind re-reading on Google Gemini 4 Carbon. All reviews to date are internal project reviews; no reader of Ottoman Turkish outside the project has checked the readings. Human review: none so far.
+
+## Readings on ww1ciphers.com, from George Lasry's requests of 2 January 2027
+
+His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2027-01-02/measure27.py`.
+
+- [CAW-WBH, I.301.8.658/1, p. 54, 24 March 1921](https://www.ww1ciphers.com/m/15584). 42% of the words of his text stand without brackets. Not measured against our own text: there is none of this message, or it does not align. State kept.

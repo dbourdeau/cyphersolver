@@ -93,3 +93,14 @@ Checked by Claude (Opus 5.5) for the maintainers, from the PR files and the edit
   SHA-256 digests); the documentary parallels cited for 4438 and 4441 (pp. 1761-62, 1817-20, 1841-42).
 - The related letter of 15 December 1910 to Sara Pérez (issue #1678) is a different cipher (the 2331 and 1323 cycles
   give no reading; its letters split into two position classes) and is filed as a lead, not here.
+
+## Readings on ww1ciphers.com, from George Lasry's requests of 2 January 2027
+
+His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2027-01-02/measure27.py`.
+
+- [Archivo de Don Francisco I. Madero, SHCP, caja 18, f. 328, 4438b, 25 May 1910](https://www.ww1ciphers.com/m/4206). 100% of the words of his text stand without brackets. Our own key on our own transcription gives 100% letter for letter. State kept: the printed letters differ from the output of the key in the bracketed words.
+- [Archivo de Don Francisco I. Madero, SHCP, caja 18, f. 492, 4441, 20 June 1910](https://www.ww1ciphers.com/m/4209). 100% of the words of his text stand without brackets. Our own key on our own transcription gives 100% letter for letter. State kept: the printed letters differ from the output of the key in the bracketed words.
+
+## Credit order (2 January 2027)
+
+At George Lasry's request (R0012 of `research/ww1ciphers_lasry_2027-01-02/requests.md`): the letter of 15 December 1910 (catalogue 7281) was read by Tarruck Wheeler, and independently by George Lasry, in December 2026 with the card of the "clave de Dallas"; minimumnz identified the letter. The entry is closed.

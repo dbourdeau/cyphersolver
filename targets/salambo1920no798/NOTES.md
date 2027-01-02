@@ -47,3 +47,9 @@ His reading of 6721 (m/15310) was checked word by word against the Key 93 output
   letters the key does not give or crosses lost cells.
 - **Counts.** Unchanged at 12/70 (0.171429). The state stays "decoded, not read" and the class "not read".
 - **Files.** [lasry_verification.tsv](lasry_verification.tsv) and [lasry_verification.md](lasry_verification.md).
+
+## Readings on ww1ciphers.com, from George Lasry's requests of 2 January 2027
+
+His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2027-01-02/measure27.py`.
+
+- [Viktor Kopp to Georgy Chicherin, 20 December 1920](https://www.ww1ciphers.com/m/15310). 65% of the words of his text stand without brackets. Our own key on our own transcription gives 7% letter for letter. State kept.

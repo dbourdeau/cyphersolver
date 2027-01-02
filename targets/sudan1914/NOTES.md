@@ -95,3 +95,9 @@ reading counts only two as certain because the division and interpretation
 of HOWELLS are open. The two dictionary words remain holes in both counts.
 The [optional search](source/README.md) reproduces the ranking and shuffle
 tables when supplied with the three original external inputs.
+
+## Readings on ww1ciphers.com, from George Lasry's requests of 2 January 2027
+
+His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2027-01-02/measure27.py`.
+
+- [Malisudan, Khartoum, to Ferasudan, Cairo, 26 February 1914](https://www.ww1ciphers.com/m/4404). 100% of the words of his text stand without brackets. Our own key on our own transcription gives 100% letter for letter. State kept: his record covers another part of the document, or cuts it differently.

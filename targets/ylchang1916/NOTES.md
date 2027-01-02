@@ -154,3 +154,9 @@ README rule of 19 Nov 2026 (owner's decision): a document of fewer than 40 ciphe
 - 0160a: 40 codes, 5 holes -> stays read in part (40 or more)
 
 The class stays **read in part**.
+
+## Readings on ww1ciphers.com, from George Lasry's requests of 2 January 2027
+
+His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2027-01-02/measure27.py`.
+
+- [Shanghai to Yichang, Tokyo, 2 June 1916](https://www.ww1ciphers.com/m/5646). 100% of the words of his text stand without brackets. Not measured against our own text: there is none of this message, or it does not align. State kept.

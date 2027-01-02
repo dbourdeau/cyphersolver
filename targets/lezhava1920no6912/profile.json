@@ -5,18 +5,32 @@
   "documents": [
     {
       "id": "6910",
-      "read": "not read",
+      "read": "read in part",
       "shelfmark": "Central Military Archive of the Military Historical Bureau, Warsaw, Polish High Command Division II, I.301.8.660 part 6, f. 831 lower, PDF p. 131",
       "date": "26 October 1920",
       "year": 1920,
       "country": "Soviet Russia",
       "route": "Georgy Chicherin, Moscow to Viktor Kopp, Berlin, as catalogued; the cipher body names Lezhava and Solomon and gives number 396",
-      "places": {"from": "Moscow", "to": "Berlin"},
+      "places": {
+        "from": "Moscow",
+        "to": "Berlin"
+      },
       "language": "Russian in Latin transliteration",
       "pages": 1,
       "cleartext_in_document": "separate passages",
-      "plaintext": {"location": ["none"], "source": "The clear service numbers, date and closing surname surround the cipher body."},
-      "length": {"tokens": 127, "distinct": 22, "unit": "letters", "measured": true, "file": "ciphertext.txt"},
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "The clear service numbers, date and closing surname surround the cipher body."
+      },
+      "length": {
+        "tokens": 127,
+        "distinct": 22,
+        "unit": "letters",
+        "measured": true,
+        "file": "ciphertext.txt"
+      },
       "transcription": {
         "by": "llm from images",
         "source": "https://web.archive.org/web/20200704131729id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_6.pdf#page=131",
@@ -26,14 +40,24 @@
     }
   ],
   "system": {
-    "types": ["transposition"],
+    "types": [
+      "transposition"
+    ],
     "summary": "A provisional 13-column transposition on 127 visible letters or a conditional 128-position layout.",
     "symbol_kind": "letters",
     "distinct_symbols": 22,
-    "diacritics": {"used": false},
-    "homophones": {"used": false},
-    "nomenclator": {"present": false},
-    "nulls": {"present": "unknown"},
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": "unknown"
+    },
     "key_order": "not applicable",
     "word_division": "partial"
   },
@@ -41,27 +65,76 @@
     "first_date": "2026-12-12",
     "last_date": "2026-12-12",
     "human_role": "Andrew Beling directed the source work, key recovery and provisional edition with AI agents.",
-    "models": ["Sol high"],
+    "models": [
+      "Sol high"
+    ],
     "attack": "ciphertext-only",
-    "inputs": ["images", "transcription", "cleartext context"],
-    "prior_solution": {"exists": "unknown", "found": "not found", "used": false},
-    "tools": ["Ragged-column simulated annealing", "Four-gram score for historical Russian transliteration", "Fixed-order positional replay"]
+    "inputs": [
+      "images",
+      "transcription",
+      "cleartext context"
+    ],
+    "prior_solution": {
+      "exists": "unknown",
+      "found": "not found",
+      "used": false
+    },
+    "tools": [
+      "Ragged-column simulated annealing",
+      "Four-gram score for historical Russian transliteration",
+      "Fixed-order positional replay"
+    ]
   },
   "solution": [
-    {"date": "2026-12-12", "kind": "transcription", "what": "Freeze all 127 visible letters in the lower panel and preserve the two short groups.", "result": "worked"},
-    {"date": "2026-12-12", "kind": "solver", "technique": ["simulated annealing", "language-model scoring"], "what": "Screen widths 11–30 and obtain related candidate width-13 orders for the literal and normalized layouts.", "result": "worked"},
-    {"date": "2026-12-12", "kind": "control", "what": "Refit 19 literal and 39 normalized same-width shuffles and audit all 128 possible insertion offsets at the fixed normalized order.", "result": "worked"},
-    {"date": "2026-12-12", "kind": "reading", "what": "Freeze the normalized projection reading and compare supported names, internal number and open KAS fragment against the literal layout.", "result": "partial"}
+    {
+      "date": "2026-12-12",
+      "kind": "transcription",
+      "what": "Freeze all 127 visible letters in the lower panel and preserve the two short groups.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "solver",
+      "technique": [
+        "simulated annealing",
+        "language-model scoring"
+      ],
+      "what": "Screen widths 11–30 and obtain related candidate width-13 orders for the literal and normalized layouts.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "control",
+      "what": "Refit 19 literal and 39 normalized same-width shuffles and audit all 128 possible insertion offsets at the fixed normalized order.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "reading",
+      "what": "Freeze the normalized projection reading and compare supported names, internal number and open KAS fragment against the literal layout.",
+      "result": "partial"
+    },
+    {
+      "date": "2027-01-02",
+      "kind": "literature search",
+      "what": "George Lasry's requests of 2 January 2027 (research/ww1ciphers_lasry_2027-01-02/requests.md): 1 record(s) of this target copied into ww1ciphers_lasry.md with their credit lines and measured against our own decryption where we have one.",
+      "result": "worked"
+    }
   ],
   "outcome": {
-    "class": "not read",
+    "class": "read in part",
     "key": "partial",
     "method": "key recovered from ciphertext-only",
     "method_basis": "The order was fitted to the cipher letters using a historical transliteration score. An alternate length incorporates a single unknown; the service digits may suggest the length but supply no body wording.",
     "key_file": "key.json",
     "key_evidence": "Both preserved orders round-trip. At selected width 13, both manuscript layouts outscore all of their matched shuffled refits. The separately tested layouts reuse the same source glyphs. The normalized mask has no corresponding visible glyph.",
-    "contribution": ["transcription", "key recovered"],
-    "verification": ["matched control"],
+    "contribution": [
+      "transcription",
+      "key recovered"
+    ],
+    "verification": [
+      "matched control"
+    ],
     "validation": {
       "date": "2026-12-12",
       "verdict": "weak",
@@ -73,28 +146,93 @@
     },
     "provenance": "contributed",
     "credits": [
-      {"who": "bourdeau", "role": "identification", "date": "2026-12-08", "note": "Identified the exact dispatch and its lower-panel boundary in the Warsaw intercept.", "source": "https://cyphersolver.com/solve/6910.html"},
-      {"who": "ajbeling", "role": "transcription", "date": "2026-12-12", "note": "With AI agents, produced the 127-letter transcription and documented the short groups.", "source": "evidence/literal-groups.tsv"},
-      {"who": "ajbeling", "role": "solution", "date": "2026-12-12", "note": "With AI agents, recovered and tested the provisional width-13 order for this dispatch. Credit concerns key recovery.", "source": "RECOVERY.md"}
+      {
+        "who": "bourdeau",
+        "role": "identification",
+        "date": "2026-12-08",
+        "note": "Identified the exact dispatch and its lower-panel boundary in the Warsaw intercept.",
+        "source": "https://cyphersolver.com/solve/6910.html"
+      },
+      {
+        "who": "ajbeling",
+        "role": "transcription",
+        "date": "2026-12-12",
+        "note": "With AI agents, produced the 127-letter transcription and documented the short groups.",
+        "source": "evidence/literal-groups.tsv"
+      },
+      {
+        "who": "ajbeling",
+        "role": "solution",
+        "date": "2026-12-12",
+        "note": "With AI agents, recovered and tested the provisional width-13 order for this dispatch. Credit concerns key recovery.",
+        "source": "RECOVERY.md"
+      },
+      {
+        "who": "lasry",
+        "role": "solution",
+        "date": "2026-12",
+        "covers": "ww1ciphers readings, requests of 2 Jan 2027",
+        "source": "https://www.ww1ciphers.com/m/2754",
+        "note": "Fuller readings on the WWI Cipher Repository of 1 message(s): m/2754: Modern decryption by Andrew Beling, December 2026, with George Lasry, December 2026. Copied into ww1ciphers_lasry.md; our counts are not raised by them unless a document says so."
+      }
     ],
     "gaps": [
-      {"item": "The object KAS and type of support", "blocker": "workable", "detail": "Both orders give KAS with no attested expansion. The financial interpretation and three stray letters remain open."},
-      {"item": "Length and missing position", "blocker": "workable", "detail": "The 128th position and its location are inferred from the model. The literal source has 127 visible letters."},
-      {"item": "People and provenance", "blocker": "workable", "detail": "Solomon’s identity, the administrative function of 396 and the location of an independent clear copy remain open."}
+      {
+        "item": "The object KAS and type of support",
+        "blocker": "workable",
+        "detail": "Both orders give KAS with no attested expansion. The financial interpretation and three stray letters remain open."
+      },
+      {
+        "item": "Length and missing position",
+        "blocker": "workable",
+        "detail": "The 128th position and its location are inferred from the model. The literal source has 127 visible letters."
+      },
+      {
+        "item": "People and provenance",
+        "blocker": "workable",
+        "detail": "Solomon’s identity, the administrative function of 396 and the location of an independent clear copy remain open."
+      }
     ],
     "texts": [
       {
         "doc": "6910",
         "label": "Lezhava’s message in SALAMBO dispatch 6912",
         "language": "ru",
-        "state": "decoded, not read",
-        "transcription": ["ciphertext.txt", "evidence/normalized-wire.txt"],
-        "decryption": ["evidence/literal-projection.txt", "decryption.txt"],
-        "reading": "reading-ru.md",
-        "translation": "translation.md",
+        "state": "read in part",
+        "transcription": [
+          "ciphertext.txt",
+          "evidence/normalized-wire.txt"
+        ],
+        "decryption": [
+          "evidence/literal-projection.txt",
+          "decryption.txt"
+        ],
+        "reading": [
+          "ww1ciphers_6910.md",
+          "reading-ru.md"
+        ],
+        "translation": [
+          "ww1ciphers_6910_en.md",
+          "translation.md"
+        ],
         "summary": "Both fits name Solomon and Lezhava and give body number 396. The normalized fit supports a statement about sending special support. The object KAS remains open.",
-        "note": "The frozen segmentation has 17 exact occurrences on the normalized stream, with 11 shared by both. These counts include protocol and give no whole-text read share."
+        "note": "The frozen segmentation has 17 exact occurrences on the normalized stream, with 11 shared by both. These counts include protocol and give no whole-text read share.",
+        "cipher_words": 20,
+        "holes": 3,
+        "read_share": 0.85,
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #6203 (AI agent, for the maintainers); not a person",
+          "reader_kind": "model",
+          "independent": false,
+          "date": "2027-01-02",
+          "note": "Connected sentences, but the order is provisional and the words that say who is supported and with what are open; kept at read in part for that reason although 17 of 20 words stand, STOP and the spelled number included."
+        }
       }
-    ]
+    ],
+    "fraction_read": 0.85,
+    "fraction_read_unit": "words",
+    "fraction_read_method": "measured",
+    "fraction_read_source": "17 of 20 words of ww1ciphers_6910.md stand without brackets (George Lasry's requests of 2 January 2027 (research/ww1ciphers_lasry_2027-01-02/requests.md))."
   }
 }

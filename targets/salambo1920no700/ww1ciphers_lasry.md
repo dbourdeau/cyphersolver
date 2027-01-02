@@ -172,3 +172,23 @@ In view of […] I urgently request permission for the entry […] for work in t
 **Notes on the record**
 
 1. The indicator 79595 gives key 79 and 595 letters. The copy has 585 letters; one group is missing after the group situs and one after the group eivos, counted as unread. Russian written in Latin letters: q or g stands for the soft sign, j for ж, c for ц, ch for ч, h for х, y for ы, w for ю, ia for я; x marks the start and end of names and stops. The decoding rows give the decrypted text in reading order, cut into as many pieces as there are groups; the transposition does not keep the letters of one group together.
+
+<!-- requests of 2027-01-02 -->
+
+# From his requests of 2 January 2027
+
+Copied from George Lasry's requests of 2 January 2027 (research/ww1ciphers_lasry_2027-01-02/requests.md). Each record below is as ww1ciphers.com publishes it; the
+reading is by the person named in its credit line, and the page there is the authority. Counts are his.
+
+## /m/15303: Viktor Kopp, Berlin, to Georgy Chicherin, Moscow, 9 December 1920
+
+- Record: https://www.ww1ciphers.com/m/15303
+- Date: 9 December 1920
+- From → to: Viktor Kopp, Soviet mission in Berlin → Georgy Chicherin, Soviet People’s Commissariat for Foreign Affairs, Moscow
+- Archive reference: Warsaw, CAW-WBH, NDWP Division II, I.301.8.660, part 5, PDF pp. 98-99 (Torun 5064, fols. 658-659) ([archive image](https://web.archive.org/web/20200703135346id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_5.pdf#page=98))
+- Key: Columnar transposition of Russian in Latin letters (SALAMBO), key 79: 25 columns, 595 letters (25 × 23 + 20), read-out order 7 13 12 4 18 19 24 20 10 22 21 5 14 17 1 0 8 9 11 15 23 6 2 16 3
+- Credit: Modern decryption by Feng-Yi Wang, December 2026, with the key of Andrew Beling.
+- State there: deciphered
+- Groups (cipher = reading): oozxu=vvidu axovo=goozi iiaka=aoiie iobop=o…loj pmuui=neuii esvoa=orahat sksvo=eoxue ndaum=uselg itxir=…lqoe olois=xuast oiktu=oiate siaaa=lzuop vkpon=rosku oikpk=…azpe truat=skitz zuuta=viezd kovco=uxrds uetzk=oivodl sseng=iakab loqza=otxvx teirr=uause lvlds=uskou puylo=koxit kupsk=etesb jopke=oeiee xppoo=reuxo reakl=alpde kiike=tamux arexi=vexli stxir=nurxve kgrsx=vtiux xsinh=iereu iovol=ssobo vonee=ipoda asloe=vkidl odkut=iaruo ieite=okovs vutes=kihri aepso=rpetr droie=ogoad xszti=skimvd belan=eieis sxudu=toppr ukoon=ookus aruus=roihu ulkot=ogoot paoma=vetav soexs=ueobl bbidt=odiuo kioie=sliot kuier=vetit vyrdk=zxuao gteds=scauvr xirig=kospx eposr=abzec aaoly=prisi zanae=skan… lkoxm=ioxle situs=uiuex luiio=muvio pkoll=ogaui aievo=zovd… ipbux=oizda zeuad=telgs duuux=tvorus livro=skikt vxevd=eka…i aiibu=seski voiik=kkuig papat=osger tvotz=uanii vexio=xpu…o olamt=tuple geue?=uokne itiao=ibata zxurs=miuob liodt=zom…vu tsuin=aukii uxirm=tehui vixfi=kizap uodkp=oxled ekevz=nilgo iikio=dyite llgao=puiek ablou=eskoi rouee=billi vetuk=otuki oexzd=dliera insyo=to…pi ooogu=kslpo diuoh=rgani oecio=xivau iovgk=okvvo vispu=sviav siait=isyep euvos=mansk opegu=iiiuu keuts=keuym ibego=iotpo elueo=sezapv uumot=osypr rgsum=osbuu pipea=atrab iaxia=liasg iiure=naimi ldhoz=axoko vosbk=ppaxp eivos=redse ltxbr=vat…l poaoi=gnaux stuoi=buotl aubai=kuilse kdhae=skogo aevis=ot…el uteir=axufl gaisk=doroo isgle=skikx
+- Reading: Ввиду […] настоятельно про[ш]у ра[з]ре[ш]ит[ь] въезд […] для [р]абот в Нансенском [к]о[м]итете […] [Б]ерлину […] и для [м]о[с]ковских [и] петрог[р]адских […] стоп. Про[ш]у сро[ч]ного ответа. [Н]е[о]б[х]одимо […] ответить […]. Абзац. Пр[и]п[и]ска […] Ленин[у]: [мн]о[ю] организован[о] издател[ь]ство русских те[хн]и[ч]еских [кн]иг […] Германии […] [о]бзо[р] [н]ауки и те[х][н]ики за последние годы и те[хн]и[ч]еской би[б]лиот[е]ки для […] организ[ов]а[н]о […] герман[с]ки[ми] […] запросы просьбу [н]а[п]ра[в]лят[ь] на имя Коппа. Председател[ь] нау[чн]о-те[хн]и[ч]еского [от]дела Н. Ф[е]доро[в]ски[й]
+- Translation: In view of […] I urgently request permission for the entry […] for work in the Nansen committee […] to Berlin […] and for the Moscow and Petrograd […]. Stop. I request an urgent reply. It is necessary […] to reply […]. Paragraph. Postscript […] to Lenin: I have organised a publishing house for Russian technical books […] Germany […] a survey of science and technology over recent years and a technical library for […] organised […] German […]; please address inquiries to Kopp. Chairman of the Scientific and Technical Department, N. Fedorovsky

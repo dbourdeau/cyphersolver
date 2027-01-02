@@ -480,7 +480,18 @@
    "what": "Issue #4586 (cclodty with Claude): five telegrams copied again and read with the key and the merged values of PR #4461: 8567 14 of 15, 8568 26 of 31 (25 since the same day: 敕 counts as a hole), 8570 133 of 163, 8571 54 of 80, 8573 15 of 26 characters sure. 頒 corrected to 7463; 預 is probably 7462 (the figure is faint, a hole), not 7467. Values from context stay holes; a blind reader chose the same character in 27 of 27 places of 8570 and 17 of 19 of 8571.",
    "result": "partial"
   },
-  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 3 texts now read; class stays read in part. No word was read or counted again.", "result": "partial"}
+  {
+   "date": "2027-01-01",
+   "kind": "verification",
+   "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 3 texts now read; class stays read in part. No word was read or counted again.",
+   "result": "partial"
+  },
+  {
+   "date": "2027-01-02",
+   "kind": "literature search",
+   "what": "George Lasry's requests of 2 January 2027 (research/ww1ciphers_lasry_2027-01-02/requests.md): 2 record(s) of this target copied into ww1ciphers_lasry.md with their credit lines and measured against our own decryption where we have one.",
+   "result": "worked"
+  }
  ],
  "outcome": {
   "class": "read in part",
@@ -539,7 +550,13 @@
     "label": "Telegram 8567",
     "transcription": "cclodty/five-2812/transcription-8567.txt",
     "decryption": "cclodty/five-2812/decryption-8567.txt",
-    "reading_review": {"grade": "A", "by": "PR review of #4588 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-28", "note": "Complete; the printed clear text agrees. One hole (first figure of the code not legible)."},
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4588 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-28",
+     "note": "Complete; the printed clear text agrees. One hole (first figure of the code not legible)."
+    },
     "reading": "cclodty/five-2812/reading-8567.md",
     "language": "zh",
     "state": "read",
@@ -559,7 +576,13 @@
     "label": "Telegram 8568",
     "transcription": "cclodty/five-2812/transcription-8568.txt",
     "decryption": "cclodty/five-2812/decryption-8568.txt",
-    "reading_review": {"grade": "B", "by": "PR review of #4588 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-28", "note": "Complete sentences that agree with the printed clear text; 6 of 31 characters are holes. Ten characters of 8567 and 8568 have no witness but the print of the same telegram."},
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #4588 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-28",
+     "note": "Complete sentences that agree with the printed clear text; 6 of 31 characters are holes. Ten characters of 8567 and 8568 have no witness but the print of the same telegram."
+    },
     "reading": "cclodty/five-2812/reading-8568.md",
     "language": "zh",
     "state": "read",
@@ -603,7 +626,13 @@
     "label": "Telegram 8570, The Hague, 19 October 1909 (signing of the 1907 conventions)",
     "transcription": "cclodty/five-2812/transcription-8570.txt",
     "decryption": "cclodty/five-2812/decryption-8570.txt",
-    "reading_review": {"grade": "B", "by": "PR review of #4588 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-28", "note": "Connected official Chinese from end to end: the term for signature, accession by note, three ratifications, Article 93. 30 of 163 characters are holes, many in the names of the conventions."},
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #4588 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-28",
+     "note": "Connected official Chinese from end to end: the term for signature, accession by note, three ratifications, Article 93. 30 of 163 characters are holes, many in the names of the conventions."
+    },
     "reading": "cclodty/five-2812/reading-8570.md",
     "translation": "cclodty/five-2812/translation-8570.md",
     "language": "zh",
@@ -793,6 +822,14 @@
     "date": "2027-01-02",
     "note": "Items 100 and 103 of 晚清國際會議檔案, vol. 2: the Ministry of Justice sent its official on (May 1907).",
     "source": "https://github.com/dbourdeau/cyphersolver/pull/6141"
+   },
+   {
+    "who": "lasry",
+    "role": "solution",
+    "date": "2026-12",
+    "covers": "ww1ciphers readings, requests of 2 Jan 2027",
+    "source": "https://www.ww1ciphers.com/m/4201",
+    "note": "Fuller readings on the WWI Cipher Repository of 2 message(s): m/4201: Partial modern decryption by Brice Dudout, 14 December 2026; fuller reading by cclodty (28 December 2026); further readings by George Lasry, December 2026; earlier work by Daniel Bourdeau, Andrew Beling and Craig Vander Galien; verification by Jason Yao; corrections by Luxia and Vincent Johansson; m/4202: Partial modern decryption by Brice Dudout, 14 December 2026; fuller reading by cclodty (28 December 2026); further readings by George Lasry, December 2026; earlier work by Daniel Bourdeau, Andrew Beling and Craig Vander Galien; verification by Jason Yao; corrections by Luxia and Vincent Johansson. Copied into ww1ciphers_lasry.md; our counts are not raised by them unless a document says so."
    }
   ],
   "key_evidence": "Fourteen parallel clear texts (clear copy and telegraph form of one Hong telegram each, vol. 2 items 74, 106, 119, 120, 137, vol. 5 item 21; issue #2596, checked on the images; and eight more of issue #4387), the docket of 8572, the Sa Yintu 2199 and Paris 7157 parallels, and the pre-registered test T1 of the strict table (p = 0.001).",

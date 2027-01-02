@@ -262,3 +262,10 @@ Ms.M/T.1850 were not compared (the library gave no file); Ms.M/T.1388 and Ms.M/T
 A short web search found no print. The printed letters of Madero for 1911 were not seen. No person has checked the sheets.
 
 Gaps, blocker needs-physical-access: the holes above. The slips stand on the only sheets known; a sender's form or a clear copy would settle them.
+
+## Readings on ww1ciphers.com, from George Lasry's requests of 2 January 2027
+
+His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2027-01-02/measure27.py`.
+
+- [F. Werther to A. Wagner, Hotel Sheldon, El Paso, 24 May 1911](https://www.ww1ciphers.com/m/4211). 100% of the words of his text stand without brackets. Our own key on our own transcription gives 13% letter for letter. State kept.
+- [Dr. A. Durán Tinoco, Puebla, to William Olliphant, El Paso, 24 May 1911](https://www.ww1ciphers.com/m/15727). 100% of the words of his text stand without brackets. Our own key on our own transcription gives 33% letter for letter. State kept.

@@ -74,3 +74,9 @@ Both readings were checked word by word against the output of key 02 on our tran
   - Verified: 0.
 - **Counts.** Unchanged: fraction_read 0.637931, class "read in part", 6886 "read in part", 6716 "decoded, not read".
 - **Files.** [lasry_verification.tsv](lasry_verification.tsv) and [lasry_verification.md](lasry_verification.md).
+
+## Readings on ww1ciphers.com, from George Lasry's requests of 2 January 2027
+
+His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2027-01-02/measure27.py`.
+
+- [Georgy Chicherin, Moscow, to Viktor Kopp, Berlin, 31 October 1920](https://www.ww1ciphers.com/m/15629). 40% of the words of his text stand without brackets. Our own key on our own transcription gives 22% letter for letter. State kept.

@@ -62,3 +62,9 @@ minimumnz, with Claude Opus 5.6: match of the key, transcription, reading and tr
 2026, CC BY 4.0). Andrew Beling, with AI agents: the column order (`kopp1920no627`). Daniel Bourdeau and Cyphersolver:
 catalogue entry. The radio operators of Division II made the intercept. The scans belong to the archive and are not
 licensed with this folder.
+
+## Readings on ww1ciphers.com, from George Lasry's requests of 2 January 2027
+
+His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2027-01-02/measure27.py`.
+
+- [Moscow to Kopp, Berlin, 29 November 1920](https://www.ww1ciphers.com/m/2723). 26% of the words of his text stand without brackets. Our own key on our own transcription gives 24% letter for letter. State kept.

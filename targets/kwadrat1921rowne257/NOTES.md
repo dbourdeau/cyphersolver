@@ -1,6 +1,6 @@
 # kwadrat1921rowne257: 5th Rifle Division Staff to Kiev Military District (RAK), 25 November 1921: Kwadrat Operational Radiogram (Równe K2 Intercept 257) reporting brigade pursuit movements near Golubovichi, Torovsk, and Bominki on 18 October (CAW-WBH I.301.8.665/1 pp. 32-33, catalogue 8526)
 
-Status: decoded, not read (`33 / 86 = 38.4%` exact words under published `targets/kwadrat1921/key.tsv` unchanged, `0.0%` unmarked differences).
+Status: in progress. Read in part since 2 January 2027: 41 of the 84 words of George Lasry's text stand on our own key ([ww1ciphers_cat8526.md](ww1ciphers_cat8526.md)). Before: decoded, not read (`33 / 86 = 38.4%` exact words under published `targets/kwadrat1921/key.tsv` unchanged, `0.0%` unmarked differences).
 
 ## 1. Archival Witness and Cipher System
 
@@ -38,3 +38,9 @@ Status: decoded, not read (`33 / 86 = 38.4%` exact words under published `target
 - [x] key-rebuild: Kept the published `kwadrat1921` key unchanged; additional values (`13`, `55`, `62`, `63`) are withheld pending a separate evidence-backed proposal to `targets/kwadrat1921/`.
 - [x] retry: Re-verified all 218 groups against the published table with `0.0%` unmarked differences on `docs/_replay.py --check`.
 - [ ] physical: Companion Polish Cipher Bureau worksheets or outgoing Soviet 5th Rifle Division copies remain unconsulted offline.
+
+## Readings on ww1ciphers.com, from George Lasry's requests of 2 January 2027
+
+His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2027-01-02/measure27.py`.
+
+- [CAW-WBH, I.301.8.665/1, p. 32, 25 November 1921](https://www.ww1ciphers.com/m/15208). State raised from "decoded, not read" to "read in part": our own key gives 41 of the 84 words letter for letter ([ww1ciphers_cat8526.md](ww1ciphers_cat8526.md)).

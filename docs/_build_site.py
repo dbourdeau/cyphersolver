@@ -288,13 +288,25 @@ FOLDER_PAGE = {f: p for p in PAGES for f in p['folders']}
 import _texts as TX
 REPO_BLOB = 'https://github.com/dbourdeau/cyphersolver/blob/main/'
 TEXT_INLINE_MAX = 16000          # bytes: shorter files are shown on the page, longer ones linked
+# The same messages on George Lasry's WWI Cipher Repository (his requests of 2 January 2027): {folder: {document id: [numbers]}}
+WW1_LINKS = json.loads((HERE / '_ww1_links.json').read_text(encoding='utf-8'))['targets']
+def ww1_line(nums, label=''):
+    return ('<p class="ftext ww1-rec">' + (label + ': ' if label else '') + 'on <a href="https://www.ww1ciphers.com/">The WWI Cipher Repository</a> (George Lasry): '
+            + ', '.join(f'<a href="https://www.ww1ciphers.com/m/{n}">m/{n}</a>' for n in nums) + '</p>')
+def ww1_rest(f, shown=()):
+    left = {d: n for d, n in WW1_LINKS.get(f, {}).items() if d not in shown}
+    lines = [ww1_line(n, html.escape(d) if d else 'Messages of this target') for d, n in left.items()]
+    if len(lines) > 12: return [f'<details class="ftext"><summary>{len(lines)} more messages on The WWI Cipher Repository</summary>' + ''.join(lines) + '</details>']
+    return lines
 def texts_html(page):
     paths = M.profile_paths()
-    out = []
+    out, extra = [], []
     for f in page.get('folders') or []:
         prof = PROFILES.get(f) or {}
         o = prof.get('outcome') or {}
-        if not o.get('texts') and not o.get('key_file'): continue
+        if not o.get('texts') and not o.get('key_file'):
+            extra += ww1_rest(f); continue
+        shown = set()
         base = paths[f].parent
         rel = base.resolve().relative_to(HERE.resolve().parent).as_posix()
         docs = {d.get('id'): d for d in prof.get('documents') or []}
@@ -327,6 +339,9 @@ def texts_html(page):
                    'not prose': ' <span class="st found">not prose</span>'}.get(state, '')
             out.append(f'<h3>{head}{tag}</h3>')
             if t.get('summary'): out.append(f'<p>{html.escape(t["summary"])}</p>')
+            nums = sorted({n for i in ids for n in WW1_LINKS.get(f, {}).get(i, [])} if not shown.issuperset(ids) else ())
+            if nums: out.append(ww1_line(nums))
+            shown.update(ids)
             if state == 'read in part':
                 rs = t.get('read_share')
                 out.append('<p class="muted">Builds coherent sentences, but ' + ('its word share is at or above the 75% read bar, and it stays read in part for another reason stated on this page' if isinstance(t.get('read_share'), (int, float)) and t['read_share'] >= TX.READ_BAR else 'under the read bar of 75% of words read as sense')
@@ -342,10 +357,12 @@ def texts_html(page):
         keys = TX.listify(o.get('key_file'))
         if keys:
             out.append('<p class="ftext">Key: ' + ', '.join(f'<a href="{link(k)}">{html.escape(pathlib.PurePosixPath(str(k)).name)}</a>' for k in keys) + '</p>')
-    if not out: return ''
+        out += ww1_rest(f, shown)
+    if extra: extra = ['<h2 id="ww1ciphers">On The WWI Cipher Repository</h2>'] + extra
+    if not out: return '<!-- texts:start -->\n' + '\n'.join(extra) + '\n<!-- texts:end -->\n' if extra else ''
     return ('<!-- texts:start -->\n<h2 id="texts">Full texts</h2>\n<p>The transcription and the decryption of every document on '
             'this page, so that the reading can be used and checked. Short files are shown here; all are in the repository.</p>\n'
-            + '\n'.join(out) + '\n<!-- texts:end -->\n')
+            + '\n'.join(out + extra) + '\n<!-- texts:end -->\n')
 
 # George Lasry's report (24 Oct 2026): "Make sure the decryption and translation are on the relevant page, immediately
 # visible, and not buried under a link ... Same for the reconstructed key. ... the closer the page to the format in the
@@ -1940,7 +1957,7 @@ def process(path):
     if tb:
         m = re.search(r'<!-- replay:start -->|<h2 id="sources"', s)
         s = s[:m.start()] + tb + s[m.start():] if m else s.replace('</main>', tb + '</main>', 1)
-        s = re.sub(r'(<nav class="toc"[^>]*>.*?)(<a href="#sources">|</nav>)',
+        if 'id="texts"' in tb: s = re.sub(r'(<nav class="toc"[^>]*>.*?)(<a href="#sources">|</nav>)',
                    lambda m: m.group(1) + '<a href="#texts">Full texts</a>' + m.group(2), s, count=1, flags=re.S)
     # "How it was solved": the replay of the profile's solution steps, before the sources
     s = re.sub(r'<!-- replay:start -->.*?<!-- replay:end -->\n?', '', s, flags=re.S)
@@ -2010,7 +2027,7 @@ def process(path):
         s = re.sub(r'<!-- cards:start -->.*?<!-- cards:end -->', lambda m: cards, s, flags=re.S)
     # the button under the hero that goes straight to the text
     s = re.sub(r'\n?<p class="readjump">.*?</p><!-- /readjump -->', '', s, flags=re.S)
-    jump = readjump_html(page, lr, tb) if page else ''
+    jump = readjump_html(page, lr, tb if 'id="texts"' in tb else '') if page else ''
     if jump and '<section class="hero">' in s:
         s = re.sub(r'(<section class="hero">.*?</h1>(?:\s*<div class="parties">.*?</div><!-- /parties -->)?)', lambda m: m.group(1) + '\n' + jump, s, count=1, flags=re.S)
     # Keep research invitations separate from the dated text of the write-up.

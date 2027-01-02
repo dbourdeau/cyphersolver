@@ -870,3 +870,22 @@ zi berlin nr 256 w 97 19 3pm – tschitscherin moskau – funkspruch nr 1321 v. 
 
 1. The cipher is SOLNZE, [table no. 3](https://www.ww1ciphers.com/code/soviet-solnze-3) (first letters of the rows ЗОРИНГАЛЕЦ). The last two figures of each group give row and column of the table; the first two figures are not used. Letters in square brackets are supplied: the group 3797 gives м where о с stand in the text. The first five letters (щпулз) and the last five letters (утбкк) stand outside the text. The cipher writes и for й.
 2. Radio no. 1321.
+
+<!-- requests of 2027-01-02 -->
+
+# From his requests of 2 January 2027
+
+Copied from George Lasry's requests of 2 January 2027 (research/ww1ciphers_lasry_2027-01-02/requests.md). Each record below is as ww1ciphers.com publishes it; the
+reading is by the person named in its credit line, and the page there is the authority. Counts are his.
+
+## /m/15197: CAW-WBH, I.301.8.663/1, p. 139, 11 February 1921
+
+- Record: https://www.ww1ciphers.com/m/15197
+- Date: 11 February 1921
+- Archive reference: Warsaw, CAW-WBH, I.301.8.663/1 p. 139 (cat #6920) ([archive image](https://web.archive.org/web/20200703151708id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_663_1.pdf#page=139))
+- Key: SOLNZE table no. 3 (1921)
+- Credit: Modern decryption by Craig Vander Galien, December 2026.
+- State there: deciphered
+- Groups (cipher = reading): 4472=б 3617=о 1829=ц 1638=ч 1452=о 2813=к 5473=в 1909=а 5215=м 2308=я 9673=в 3878=з 1625=т 1887=с 8408=я 8772=б 6791=е 4381=л 7614=л 1671=а 6666=и 4809=а 7186=р 2915=м 0471=а 6398=н 5075=д 5503=ш 7057=у 0897=м 1471=а 7660=н 1873=в 6006=ы 1362=д 4871=а 2194=и 3025=т 3776=е 8166=и 3444=м 9518=п 0708=я 4156=т 8305=ь 4875=д 9691=е 6387=с 4508=я 3025=т 2288=т 9006=ы 8324=с 1808=я 8220=ч 6369=м 1571=а 1054=р 0799=о 2167=к 2879=и 0175=д 7146=о 6449=с 8388=т 1381=л 9688=т 1605=ь 7156=т 2591=е 1975=д 2773=в 4609=а 3785=п 4871=а 3024=с 1022=п 0699=о 1793=з 8533=т 6724=с 9442=к 7352=о 4388=т 4699=о 8119=р 4606=ы 3869=м 0412=и 4621=о 4616=н 2394=и 1444=м 9046=о 0161=г 4243=л 1512=и 1672=б 1806=ы 2832=с 7031=р 4152=о 3763=е 6059=х 8271=а 0425=т 4505=ь 1373=в 2807=ю 3761=г 5184=о 9324=с 4814=л 7271=а 7473=в 1541=и 6607=ю 3225=т 5246=о 4320=ч 2042=к 3209=а 7372=б 9191=е 8417=о 9422=п 4871=а 3800=б 1889=у 8862=д 5676=е 1440=т 1785=п 2876=е 5186=р 1476=е 1873=в 1763=е 7962=д 9076=е 1551=н 1617=о 8262=д 9412=и 9751=н 1815=м 1412=и 1681=л 2912=и 1417=о 8851=н 9015=м 7371=а 1686=р 6817=о 1942=к 1940=т 3502=ч 1942=к 9400=б 7186=р 9586=р 6778=з 6612=и 5651=н 1816=н 1486=р 1417=о 1562=д 1812=и 1151=н 2917=о 1475=д 4579=и 6751=н 7873=в 9517=о 9787=с 1076=е 0515=м 4846=о 5566=и 7814=л 2118=п 4455=с 1699=о 3399=о 33=т
+- Reading: ⟨1921-02-13 · Toruń 1035 · Z msp do poz · 04 godz. 20 min. przez Heidrich · odpis, - [Boniewicz] · nr 80 w 155 11 - brodowski berlin luetzowufer 1 nr 793 -⟩ […] К вам [явятся] [Белла] и [Арманд] Шуман. Выдаите им пятьдесят тысяч марок и [достаньте] два [паспорта], с которыми они могли бы [проехать] в Югославию. [точка]. […] Будет переведен один [миллион] марок. [Берзин]. № один один [восемь]. […] ⟨11 februar 1921 nr 3566 ar⟩
+- Translation: ⟨1921-02-13 · Toruń 1035 · Z msp do poz · 04 godz. 20 min. przez Heidrich · odpis, - [Boniewicz] · nr 80 w 155 11 - brodowski berlin luetzowufer 1 nr 793 -⟩ […] [Bella] and [Armand] Shuman [will come] to you. Give them fifty thousand marks and [obtain] two [passports] with which they could [travel] to Yugoslavia. [Stop]. […] One [million] marks will be transferred. [Berzin]. No. one one [eight]. […] ⟨11 februar 1921 nr 3566 ar⟩

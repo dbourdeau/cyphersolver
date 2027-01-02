@@ -22,3 +22,9 @@ Positions 30 and 162 illustrate why both readings matter. Taking R at the first 
 ## Attribution
 
 Polish intercept staff made the copy. Daniel Bourdeau’s catalogue records the wire and its prior-art check, which found no exact plaintext. Andrew Beling directed the work with AI agents. GPT-6.3 Astra (high) coordinated the work, transcribed the first tape and recovered the proposed order. GPT-6.2 Sol (high) supplied the separate image transcription, collation and language review. The [model inputs](recovery/source-hashes.txt) include tttzqw’s Stomoniakov work with Gemini 4 Carbon, Craig Vander Galien’s editions of dispatches 6208, 6644 and 6645 and the other credited radiogram readings. They supplied language evidence. No clear copy of this message was used.
+
+## Readings on ww1ciphers.com, from George Lasry's requests of 2 January 2027
+
+His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2027-01-02/measure27.py`.
+
+- [Karakhan, Moscow, to Kopp, Berlin, 12 November 1920](https://www.ww1ciphers.com/m/2747). State raised from "decoded, not read" to "read in part": our own key gives 27 of the 43 words letter for letter ([ww1ciphers_6862.md](ww1ciphers_6862.md)).

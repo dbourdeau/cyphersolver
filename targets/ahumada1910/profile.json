@@ -373,6 +373,12 @@
    ],
    "what": "Mechanical replay (docs/_replay.py ahumada1910 --check) and decode.py --check reproduce all eight readings with 0.0% unmarked differences: 151 of 152 cipher words straight from key.tsv (99.3%, 1 marked ink-slip hole: 93=ma for mo in 'movimiento' on Folio 4646) and 689 of 690 cipher groups exact (99.9%).",
    "result": "worked"
+  },
+  {
+   "date": "2027-01-02",
+   "kind": "literature search",
+   "what": "George Lasry's requests of 2 January 2027 (research/ww1ciphers_lasry_2027-01-02/requests.md): 1 record(s) of this target copied into ww1ciphers_lasry.md with their credit lines and measured against our own decryption where we have one.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -423,12 +429,27 @@
     "role": "prior solution",
     "date": "1910",
     "note": "Contemporary clear office drafts and archival cards in the Archivo Porfirio Díaz reflected in UDLAP SACE online Contenido plaintexts."
+   },
+   {
+    "who": "lasry",
+    "role": "solution",
+    "date": "2026-12",
+    "covers": "ww1ciphers readings, requests of 2 Jan 2027",
+    "source": "https://www.ww1ciphers.com/m/16066",
+    "note": "Fuller readings on the WWI Cipher Repository of 1 message(s): m/16066: Modern decryption by George Lasry, December 2026, with the table rebuilt by Andrew Beling from contemporary pencil decipherments. Copied into ww1ciphers_lasry.md; our counts are not raised by them unless a document says so."
    }
   ],
   "notes": "No image in the repository; scans are linked to UDLAP SACE.",
   "texts": [
    {
-    "doc": "2442", "reading_review": {"grade": "A", "by": "PR review of #5221 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-30", "note": "Read the whole decryption as Spanish sentences: 38 of 38 cipher words exact. The text makes whole sentences."},
+    "doc": "2442",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5221 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-30",
+     "note": "Read the whole decryption as Spanish sentences: 38 of 38 cipher words exact. The text makes whole sentences."
+    },
     "label": "14 July 1910: President Porfirio Díaz to Gov. Col. Miguel Ahumada (Folios 2442–2442a)",
     "state": "read",
     "language": "es",
@@ -444,7 +465,14 @@
     "floor_used": false
    },
    {
-    "doc": "3230", "reading_review": {"grade": "A", "by": "PR review of #5221 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-30", "note": "Read the whole decryption as Spanish sentences: 47 of 47 cipher words exact. The text makes whole sentences."},
+    "doc": "3230",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5221 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-30",
+     "note": "Read the whole decryption as Spanish sentences: 47 of 47 cipher words exact. The text makes whole sentences."
+    },
     "label": "30 August 1910: President Porfirio Díaz to Gov. Col. Miguel Ahumada (Folios 3230–3230a)",
     "state": "read",
     "language": "es",
@@ -460,7 +488,14 @@
     "floor_used": false
    },
    {
-    "doc": "3945", "reading_review": {"grade": "A", "by": "PR review of #5221 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-30", "note": "Read the whole decryption as Spanish sentences: 8 of 8 cipher words exact. The text makes whole sentences."},
+    "doc": "3945",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5221 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-30",
+     "note": "Read the whole decryption as Spanish sentences: 8 of 8 cipher words exact. The text makes whole sentences."
+    },
     "label": "15 October 1910: President Porfirio Díaz to Gov. Col. Miguel Ahumada (Folio 3945)",
     "state": "read",
     "language": "es",
@@ -476,7 +511,14 @@
     "floor_used": false
    },
    {
-    "doc": "4127", "reading_review": {"grade": "A", "by": "PR review of #5221 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-30", "note": "Read the whole decryption as Spanish sentences: 32 of 32 cipher words exact. The text makes whole sentences."},
+    "doc": "4127",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5221 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-30",
+     "note": "Read the whole decryption as Spanish sentences: 32 of 32 cipher words exact. The text makes whole sentences."
+    },
     "label": "27 October 1910: President Porfirio Díaz to Gov. Col. Miguel Ahumada (Folio 4127)",
     "state": "read",
     "language": "es",
@@ -492,7 +534,14 @@
     "floor_used": false
    },
    {
-    "doc": "4402", "reading_review": {"grade": "A", "by": "PR review of #5221 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-30", "note": "Read the whole decryption as Spanish sentences: 10 of 10 cipher words exact. The text makes whole sentences."},
+    "doc": "4402",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5221 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-30",
+     "note": "Read the whole decryption as Spanish sentences: 10 of 10 cipher words exact. The text makes whole sentences."
+    },
     "label": "14 November 1910: President Porfirio Díaz to Gov. Col. Miguel Ahumada (Folio 4402)",
     "state": "read",
     "language": "es",
@@ -508,7 +557,14 @@
     "floor_used": false
    },
    {
-    "doc": "4548", "reading_review": {"grade": "A", "by": "PR review of #5221 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-30", "note": "Read the whole decryption as Spanish sentences: 3 of 3 cipher words exact. The text makes whole sentences."},
+    "doc": "4548",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5221 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-30",
+     "note": "Read the whole decryption as Spanish sentences: 3 of 3 cipher words exact. The text makes whole sentences."
+    },
     "label": "19 November 1910: President Porfirio Díaz to Gov. Col. Miguel Ahumada (Folio 4548)",
     "state": "read",
     "language": "es",
@@ -524,7 +580,14 @@
     "floor_used": false
    },
    {
-    "doc": "4646", "reading_review": {"grade": "A", "by": "PR review of #5221 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-30", "note": "Read the whole decryption as Spanish sentences: 4 of 5 cipher words exact. The text makes whole sentences."},
+    "doc": "4646",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5221 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-30",
+     "note": "Read the whole decryption as Spanish sentences: 4 of 5 cipher words exact. The text makes whole sentences."
+    },
     "label": "20 November 1910: President Porfirio Díaz to Gov. Col. Miguel Ahumada (Folio 4646)",
     "state": "read",
     "language": "es",
@@ -540,7 +603,14 @@
     "floor_used": true
    },
    {
-    "doc": "4964", "reading_review": {"grade": "A", "by": "PR review of #5221 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-30", "note": "Read the whole decryption as Spanish sentences: 9 of 9 cipher words exact. The text makes whole sentences."},
+    "doc": "4964",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5221 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-30",
+     "note": "Read the whole decryption as Spanish sentences: 9 of 9 cipher words exact. The text makes whole sentences."
+    },
     "label": "24 November 1910: President Porfirio Díaz to Gov. Col. Miguel Ahumada (Folio 4964)",
     "state": "read",
     "language": "es",

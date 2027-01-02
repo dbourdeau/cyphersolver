@@ -103,7 +103,18 @@
       "what": "Verified all five scan-check items against 300-dpi enlargements of p. 104: corrected row 4 to 273202 ('таквых', eliminating open code 28), row 5 to 270108 ('организуетсе'), and row 9 to 071608 ('распоряжений' letter for letter); restored verbatim operator slips 683005 and 0060329 in transcription.txt and bracketed [беженцев] and [руководством] in reading.md; reported strict exact count 8/22 (36.4%) excluding bracketed [Юдину] (9/22 = 40.9% on docs/_replay.py --check, 146/153 = 95.4% exact units, 0.0% unmarked).",
       "result": "worked"
     },
-    {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now decoded, not read; class read in part -> not read. No word was read or counted again.", "result": "partial"}
+    {
+      "date": "2027-01-01",
+      "kind": "verification",
+      "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now decoded, not read; class read in part -> not read. No word was read or counted again.",
+      "result": "partial"
+    },
+    {
+      "date": "2027-01-02",
+      "kind": "literature search",
+      "what": "George Lasry's requests of 2 January 2027 (research/ww1ciphers_lasry_2027-01-02/requests.md): 1 record(s) of this target copied into ww1ciphers_lasry.md with their credit lines and measured against our own decryption where we have one.",
+      "result": "worked"
+    }
   ],
   "conditions": {
     "prior_solution": {
@@ -165,7 +176,13 @@
         "translation": "translation.md",
         "language": "Russian",
         "state": "decoded, not read",
-        "reading_review": {"grade": "B", "by": "PR review of #3367 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-23", "note": "Read as Russian against the decode: '... комиссии военнопленных ввиду наплыва таковых организуется совместно с исполкомом комиссия регистрации пленных и беженцев Крыма ... руководством отдела жду распоряжений'. Connected sentences of the closing of a longer message; the 12 bracketed words are single-letter reception slips or dropped letters corrected from the sense, and the opening is lost."},
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #3367 (AI agent, for the maintainers); not a person",
+          "reader_kind": "model",
+          "date": "2026-12-23",
+          "note": "Read as Russian against the decode: '... комиссии военнопленных ввиду наплыва таковых организуется совместно с исполкомом комиссия регистрации пленных и беженцев Крыма ... руководством отдела жду распоряжений'. Connected sentences of the closing of a longer message; the 12 bracketed words are single-letter reception slips or dropped letters corrected from the sense, and the opening is lost."
+        },
         "read_share": 0.3636,
         "cipher_words": 22,
         "holes": 14,

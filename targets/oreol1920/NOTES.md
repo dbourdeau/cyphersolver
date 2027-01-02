@@ -179,3 +179,12 @@ His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with thei
 - [Station 9ZT to Station 8UC, 20 May 1920](https://www.ww1ciphers.com/m/4290) (his count: 39 of 39 (deciphered)). 64% of his words stand without brackets; our key on our transcription gives 43% letter for letter. The rest depends on corrections or values we do not have from our own copy. State kept (read in part).
 - [Station OCA to Stations 5DC, 9ZL and 3TN, 29 May 1920](https://www.ww1ciphers.com/m/15233) (his count: 281 of 284 (deciphered)). 63% of his words stand without brackets; our key on our transcription gives 52% letter for letter. The rest depends on corrections or values we do not have from our own copy. State kept (decoded, not read).
 - [CAW-WBH, I.301.8.666/2, p. 129, 29 May 1920](https://www.ww1ciphers.com/m/15234) (his count: 68 of 68 (deciphered)). Not measured: our decryption file and his text do not align word for word. Already read in part.
+
+## Readings on ww1ciphers.com, from George Lasry's requests of 2 January 2027
+
+His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2027-01-02/measure27.py`.
+
+- [CAW-WBH, I.301.8.666/2, p. 37, 30 May 1920](https://www.ww1ciphers.com/m/15231). 79% of the words of his text stand without brackets. Our own key on our own transcription gives 41% letter for letter. State kept: the reading rests on repaired figures, and the page does not count these messages.
+- [CAW-WBH, I.301.8.666/2, p. 112, 30 May 1920](https://www.ww1ciphers.com/m/15232). 66% of the words of his text stand without brackets. Our own key on our own transcription gives 61% letter for letter. State kept: the reading rests on repaired figures, and the page does not count these messages.
+- [Station OCA to Stations 5DC, 9ZL and 3TN, 29 May 1920](https://www.ww1ciphers.com/m/15233). 63% of the words of his text stand without brackets. Our own key on our own transcription gives 52% letter for letter. State kept: the reading rests on repaired figures, and the page does not count these messages.
+- [CAW-WBH, I.301.8.666/2, p. 129, 29 May 1920](https://www.ww1ciphers.com/m/15234). 66% of the words of his text stand without brackets. Our own key on our own transcription gives 30% letter for letter. State kept.

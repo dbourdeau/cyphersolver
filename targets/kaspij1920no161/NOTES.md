@@ -40,3 +40,9 @@ Status: decoded, not read (`6 / 11 = 54.5%` exact words under published `targets
 His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2026-12-31/measure.py`.
 
 - [CAW-WBH, I.301.8.665/2, p. 64, 30 December 1920](https://www.ww1ciphers.com/m/15214) (his count: 28 of 28 (deciphered)). 100% of his words stand without brackets; our key on our transcription gives 60% letter for letter. The folder has a stricter count of its own (a word on a rare, probable or corrected cell is a hole), which its replay holds the profile to. State kept (decoded, not read).
+
+## Readings on ww1ciphers.com, from George Lasry's requests of 2 January 2027
+
+His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2027-01-02/measure27.py`.
+
+- [CAW-WBH, I.301.8.665/2, p. 64, 30 December 1920](https://www.ww1ciphers.com/m/15214). 100% of the words of his text stand without brackets. Our own key on our own transcription gives 60% letter for letter. State kept: no more sure words than ours.

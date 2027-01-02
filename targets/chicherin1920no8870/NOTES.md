@@ -2,7 +2,7 @@
 
 Status: in progress
 
-The Warsaw intercept preserves **984 letters in 197 written groups**. A provisional 33-column order yields an editorial reading in which Chicherin discusses the press report of Kopp’s interview with Pinsker, requests a public refutation, turns to cipher personnel and asks about French naval activity. The profile records the text as `decoded, not read`. [Article](WRITEUP.md) · [Literal output](decryption.txt) · [Russian reading](reading-ru.md) · [English translation](translation.md)
+The Warsaw intercept preserves **984 letters in 197 written groups**. A provisional 33-column order yields an editorial reading in which Chicherin discusses the press report of Kopp’s interview with Pinsker, requests a public refutation, turns to cipher personnel and asks about French naval activity. The profile records the text as `decoded, not read` (read in part since 2 January 2027, with the fuller text in `ww1ciphers_6699.md`). [Article](WRITEUP.md) · [Literal output](decryption.txt) · [Russian reading](reading-ru.md) · [English translation](translation.md)
 
 ## Witness and transcription doubts
 
@@ -29,3 +29,9 @@ GPT-6.2 Sol (high) made the transcription and projection-first editorial reading
 His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2026-12-31/measure.py`.
 
 - [Chicherin, Moscow, to Kopp, Berlin, 4 November 1920](https://www.ww1ciphers.com/m/2751) (his count: deciphered). 74% of his words stand without brackets; our key on our transcription gives 56% letter for letter. The rest depends on corrections or values we do not have from our own copy. State kept (decoded, not read).
+
+## Readings on ww1ciphers.com, from George Lasry's requests of 2 January 2027
+
+His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2027-01-02/measure27.py`.
+
+- [Chicherin, Moscow, to Kopp, Berlin, 4 November 1920](https://www.ww1ciphers.com/m/2751). State raised from "decoded, not read" to "read in part": our own key gives 83 of the 147 words letter for letter ([ww1ciphers_6699.md](ww1ciphers_6699.md)).

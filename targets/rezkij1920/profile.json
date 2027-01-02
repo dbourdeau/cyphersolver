@@ -119,9 +119,54 @@
    "what": "The review rebuilt the table from the rule and decoded every group: same letters as in the issue.",
    "result": "worked"
   },
-  {"date": "2026-12-30", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 369 tokens, 29 types, ru-stomoniakov-wiki order 4: reading -3.199 per letter; random keys -6.353 (z 9.3); key annealed onto shuffled ciphertext best -4.259 (mean -4.359, z 15.7); annealer on the real text -3.898. Verdict: pass.", "result": "worked"}
+  {
+   "date": "2026-12-30",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Statistical validation (docs/_validate.py): 369 tokens, 29 types, ru-stomoniakov-wiki order 4: reading -3.199 per letter; random keys -6.353 (z 9.3); key annealed onto shuffled ciphertext best -4.259 (mean -4.359, z 15.7); annealer on the real text -3.898. Verdict: pass.",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-02",
+   "kind": "literature search",
+   "what": "George Lasry's requests of 2 January 2027 (research/ww1ciphers_lasry_2027-01-02/requests.md): 1 record(s) of this target copied into ww1ciphers_lasry.md with their credit lines and measured against our own decryption where we have one.",
+   "result": "worked"
+  }
  ],
- "outcome": {"validation": {"date": "2026-12-30", "model": "ru-stomoniakov-wiki", "file": "validation.tsv", "tokens": 369, "types": 29, "tokens_per_type": 12.72, "score": -3.199, "nulls": {"random keys": {"n": 200, "mean": -6.353, "sd": 0.338, "max": -5.457, "z": 9.3, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -4.359, "sd": 0.074, "max": -4.259, "z": 15.7, "p": 0.1429}}, "power": -3.898, "verdict": "pass", "notes": "claimed per-occurrence score -3.199; polyphony 0.0; 7 unread tokens left out; annealer on the real text from random keys reached -3.898"}, 
+ "outcome": {
+  "validation": {
+   "date": "2026-12-30",
+   "model": "ru-stomoniakov-wiki",
+   "file": "validation.tsv",
+   "tokens": 369,
+   "types": 29,
+   "tokens_per_type": 12.72,
+   "score": -3.199,
+   "nulls": {
+    "random keys": {
+     "n": 200,
+     "mean": -6.353,
+     "sd": 0.338,
+     "max": -5.457,
+     "z": 9.3,
+     "p": 0.005
+    },
+    "shuffled refit": {
+     "n": 6,
+     "mean": -4.359,
+     "sd": 0.074,
+     "max": -4.259,
+     "z": 15.7,
+     "p": 0.1429
+    }
+   },
+   "power": -3.898,
+   "verdict": "pass",
+   "notes": "claimed per-occurrence score -3.199; polyphony 0.0; 7 unread tokens left out; annealer on the real text from random keys reached -3.898"
+  },
   "class": "read in part",
   "key": "recovered",
   "key_file": "key.json",
@@ -131,7 +176,11 @@
    "key recovered",
    "transcription"
   ],
-  "verification": ["key confirms", "matched control", "statistical test"],
+  "verification": [
+   "key confirms",
+   "matched control",
+   "statistical test"
+  ],
   "provenance": "contributed",
   "credits": [
    {
@@ -152,6 +201,14 @@
     "role": "new cipher",
     "date": "2026-12-13",
     "note": "Catalogue entry 9537."
+   },
+   {
+    "who": "lasry",
+    "role": "solution",
+    "date": "2026-12",
+    "covers": "ww1ciphers readings, requests of 2 Jan 2027",
+    "source": "https://www.ww1ciphers.com/m/15681",
+    "note": "Fuller readings on the WWI Cipher Repository of 1 message(s): m/15681: Modern decryption by Bryce Adams, December 2026; read independently by George Lasry, December 2026. Copied into ww1ciphers_lasry.md; our counts are not raised by them unless a document says so."
    }
   ],
   "texts": [

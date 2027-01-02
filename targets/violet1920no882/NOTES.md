@@ -41,3 +41,9 @@ The archive reinspection and independent reading were conducted by Sol at high e
 - [ ] Test the key and loss placement against an independent witness. Compare unworked receptions or archival decrypts if identified.
 
 Run `python3 -I replay.py` from the dossier folder. It reproduces 16 stored outputs byte for byte, checks the insertion and exclusion map, reconstructs the 494-position fit, and verifies the estimated 23/71 count against the profile. [Rerun the search and shuffled refits](search/REPLAY.md). With `--output DIR` it writes fresh copies of the derived files. [Alphabetic output](literal-latin.txt) · [Literal Cyrillic](literal-ru.txt) · [Edited Russian](reading-ru.md) · [English](translation-en.md)
+
+## Readings on ww1ciphers.com, from George Lasry's requests of 2 January 2027
+
+His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2027-01-02/measure27.py`.
+
+- [Kopp, Berlin, to Chicherin, Moscow, 30 December 1920](https://www.ww1ciphers.com/m/2760). 32% of the words of his text stand without brackets. Our own key on our own transcription gives 32% letter for letter. State kept.

@@ -865,3 +865,22 @@ tow kelle moroz karmen 110614 020400 070217 08020 061302 2200075
 **English translation**
 
 Boris Mikhailovich asks for an immediate and definite reply by radio: can he count on it, and when is your urgent arrival to be expected?
+
+<!-- requests of 2027-01-02 -->
+
+# From his requests of 2 January 2027
+
+Copied from George Lasry's requests of 2 January 2027 (research/ww1ciphers_lasry_2027-01-02/requests.md). Each record below is as ww1ciphers.com publishes it; the
+reading is by the person named in its credit line, and the page there is the authority. Counts are his.
+
+## /m/15225: CAW-WBH, I.301.8.665/3, p. 72, 28 February 1922
+
+- Record: https://www.ww1ciphers.com/m/15225
+- Date: 28 February 1922
+- Archive reference: Warsaw, CAW-WBH, I.301.8.665, PDF part.page 3.72, 3.73 • 329, Sevastopol, forwarded 2 March ([archive image](https://web.archive.org/web/20200703170113id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_665_3.pdf#page=72))
+- Key: KARMEN cipher
+- Credit: Modern decryption by Craig Vander Galien, December 2026; completed by George Lasry, December 2026.
+- State there: deciphered
+- Groups (cipher = reading): 061107=о б м 142327=[…] н я 021024=и т е 010609=з о л 010609=з о л 061006=о т о 180832=ш а — 090219=л и р 288275=ы — — 030675=п о — 051219=к у р 041275=с у — 112823=б ы н 050839=к а — 022824=и ы е 240919=е [е] р 280210=[ж] и т 093275=[е] — — 102205=т ч к 282401=ы е з 082802=а ы и 070802=м а и 100904=т л с 112405=б е к 241019=е т р 020410=и с т 020506=и к о 027532=и — — 0103?0=з п т 087532=а — — 018021=з — д 031024=п т е 190204=р и с 061828=о ш ы 130812=в а у 102432=т е — 010813=з а в 941911=— р б 061808=о ш а 232817=н ы х 031210=п у т 240775=е м — 042827=с ы я 100227=т и я 050610=к о т 190811=р а б 082821=а ы д 283275=ы — — 180724=ш м е 041024=с т е 042275=с ч — 090210=л и т 241908=е р а 101219=т у р 060244=о и — 210813=д а в 08020=а й — |=— 092331=т е — 182803=ш ы п 060923=о л н 242302=е н и 274439=я — — 190811=р а б 061018=о т […] 082824=а ы е 081808=а ш а 2034061=щ — о […] 073958=м — — 102205=т ч к
+- Reading: Обменяйте золото [н]а лиры по курсу банка и не [д]ержите. Не занимайтесь беллетристикой, а заинтересовывайте завербованных путем снятия контрабанды вместе с литературой, давайте выполнения работ[…], а не ава[…]
+- Translation: Exchange the gold [for] liras at the bank rate, and do not hold it. Do not engage in belles-lettres, but interest the recruits by the taking of contraband together with the literature, give the carrying out of the work […], and not […]

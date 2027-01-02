@@ -175,3 +175,9 @@ cell trained). After his reading, S06 *демумиквадации* is divided 
 rest of his fuller reading is single-letter emendation, bracketed restoration, or (9048 at nine slots, and 9175 from
 the pp. 121-123 copy) his own transcription where it differs from ours. 9048 stays 22/49, 9175 20/45 and V02 2/19.
 S06 stays decoded, not read. fraction_read is unchanged at 205/492 (0.416667), and the class stays read in part.
+
+## Readings on ww1ciphers.com, from George Lasry's requests of 2 January 2027
+
+His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2027-01-02/measure27.py`.
+
+- [Berlin to Moscow, 23 June 1921](https://www.ww1ciphers.com/m/15104). 76% of the words of his text stand without brackets. Our own key on our own transcription gives 37% letter for letter. State kept: no higher state by our count.

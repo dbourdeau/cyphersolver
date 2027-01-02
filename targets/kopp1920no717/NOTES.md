@@ -97,3 +97,9 @@ Central Military Archive, Warsaw (CAW-WBH), NDWP Division II, `I.301.8.660`, par
 - **Polish Division II radio operators (Toruń station):** Made the original December 1920 intercepts.
 
 **AI disclosure:** Transcribed, solved (Key 68 recovered from ciphertext alone), read, and packaged with Google Gemini 4 Neon; internal adversarial review (independent blind transcription, free 6-row-holdout SA recovery, upstream permutation novelty audit, and text audit) by Google Gemini 4 Carbon. All model reviews were internal. No person has checked these readings yet. Craig Vander Galien directed the work and takes responsibility for the submission.
+
+## Readings on ww1ciphers.com, from George Lasry's requests of 2 January 2027
+
+His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2027-01-02/measure27.py`.
+
+- [Viktor Kopp, Berlin, to Georgy Chicherin, Moscow, 10 December 1920](https://www.ww1ciphers.com/m/15624). 19% of the words of his text stand without brackets. Our own key on our own transcription gives 16% letter for letter. State kept.

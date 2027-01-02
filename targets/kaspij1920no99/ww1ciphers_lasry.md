@@ -80,3 +80,22 @@ reading is by the person named in its credit line, and the page there is the aut
 **Notes on the record**
 
 1. Feng-Yi Wang published a reading on Cyphersolver in December 2026 (kaspij1920no99).
+
+<!-- requests of 2027-01-02 -->
+
+# From his requests of 2 January 2027
+
+Copied from George Lasry's requests of 2 January 2027 (research/ww1ciphers_lasry_2027-01-02/requests.md). Each record below is as ww1ciphers.com publishes it; the
+reading is by the person named in its credit line, and the page there is the authority. Counts are his.
+
+## /m/15222: CAW-WBH, I.301.8.665/3, p. 34, 15 December 1920
+
+- Record: https://www.ww1ciphers.com/m/15222
+- Date: 15 December 1920
+- Archive reference: Warsaw, CAW-WBH, NDWP Division II, I.301.8.665, part 3, PDF p. 34 ([archive image](https://web.archive.org/web/20200703170113id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_665_3.pdf#page=34))
+- Key: Soviet KASPIJ cipher (1920–1921)
+- Credit: Modern decryption by Feng-Yi Wang, 23 December 2026, with the Kaspij table of Craig Vander Galien; revised by George Lasry, December 2026.
+- State there: deciphered
+- Groups (cipher = reading): 66221=к т ф 47055=— — 99717=а р у 78578=с л 33114=ж б и 08591=с [д] 93932=о о т 26671=к р 40224=и т и 04750=я н 93648=о — г 23940=ц и 40505=и н е 91971=п р 59318=е д с 52299=т а 74784=в л я 75922=е т 85477=с я в 42315=з м 33504=ж н и 01514=м ф 20719=х р о 35950=е н 66931=к о м 58277=г у 71655=р ь е 97485=в с 66974=к — и 07199=р а 31409=д и о 31199=б а 20224=х т и 05000=н .
+- Reading: Кт ф[…]ару сл[у]жби с[вязи] [д]о открития но[в]гции не представляется в[о]зм[о]жним. [В]оенком гурьевск[и]и радио Бахтин
+- Translation: … of the communications service until the opening of navigation is not possible. Military commissar of Guryev, radio Bakhtin

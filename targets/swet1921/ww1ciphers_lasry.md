@@ -674,3 +674,23 @@ For Lezhava, copy to Stomonyakov. According to reliable information that we have
 1. Upper message. The first group is short. An overstrike follows 03505 and a cancellation precedes 35452. The Polish service line above the second telegram separately gives the same relay time.
 2. Read with the Russian table and transposition order 011 (26 columns) of Craig Vander Galien; both indicators give order 011 and length 450, and the 98 groups give exactly 450 figures. David Oranchak decoded the same text with this order on 21 December 2026 from another copy, numbered 599, on I.301.8.660/2, PDF pp. 38–39 (Cyphersolver catalogue no. 9001; [his page](https://doranchak.github.io/misc-crypto-mysteries/cyphersolver-6254-radiogram/#swetopen)); this copy gives the text with fewer garbles. The Russian text shown was set from the output of the key, December 2026. Square brackets mark words with a wrong letter in the output of the key; […] marks words that are not read.
 3. Polish relay 6 July at 09.42.
+
+<!-- requests of 2027-01-02 -->
+
+# From his requests of 2 January 2027
+
+Copied from George Lasry's requests of 2 January 2027 (research/ww1ciphers_lasry_2027-01-02/requests.md). Each record below is as ww1ciphers.com publishes it; the
+reading is by the person named in its credit line, and the page there is the authority. Counts are his.
+
+## /m/15142: Berlin to Moscow, 9 May 1921
+
+- Record: https://www.ww1ciphers.com/m/15142
+- Date: 9 May 1921
+- From → to: Berlin → Moscow
+- Archive reference: Warsaw, CAW-WBH, I.301.8.660/4 p. 121 · CAW I.301.8.660/4 p. 122, PDF p. 121 ([archive image](https://web.archive.org/web/20200704084659id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_4.pdf#page=121))
+- Key: Soviet SWET cipher, Russian table, transposition order 089 (22 columns)
+- Credit: Partial modern decryption by Craig Vander Galien, December 2026.
+- State there: deciphered
+- Groups (cipher = reading): 48602=— 77193=на[…] 1198?=шно 83949=мер 75094=од 99955=ин 91021=восе 11913=мь 11568=[…]ва 7??12=отсе 26673=аь 73011=мостма 65873=я. 85426=манда 03533=та[…] 70195=менмы 13?8?=ника 94806=когоне 76822=т. 45090=проба 18461=[…]вы 13142=сла[…] 5?359=чеко 275?9=вои[…] 74261=про 47252=шура 40702=[…]по 85?30=ряд 95?23=нить 90964=сяч[…] 5?000=быв 93252=мавода 18434=те[…] 68439=[…]пра 87005=ви[…] 13?38=нонапи 07139=сана 06530=[…]яф 9899?=мили 61993=я[…]ст 02418=еф 08?8?=ан[…]ра ?????=[…]ма 8665?=нбдо 71414=дов 03694=??? 63290=ибо 74912=такг 65242=ласи 33180=тмо[…] 83533=[…]с 38596=брт 88928=.б 73537=рода[…] 91148=?? 69289=ипр 15?54=ипи 03616=скад 91159=л[…] 5?289=карах 11949=ани 26100=рекопи 3?5??=яин 59330=[…]вече 37353=ка. 97261=инду 21639=сы 13541=??? 27484=хан 2821?=и[…]на 94394=лини 11211=гун 04363=тау 67069=еха 13027=лив 44199=моск 88411=в[…] 10957=через 95?90=[…]ве 90468=[…]чет ?????=вер 24021=того[…] 90567=а[…] 50229=агне 9427?=сс 72119=мидле 62414=ипо 71523=маас 63548=пор 35397=туб 10563=ир 39010=[…]веп 25279=чато 5?810=пад 10160=ия 16560=[…]капо 83348=— 83348=уе 50079=хали 12560=тем 06900=жеп[…] 15399=ком 13295=сеуь 5??42=мого 63131=ебро 3194?=дол 41448=скии 46776=— 65459=— 80000=?
+- Reading: ⟨Берлин → Москва · № 352 · 9 мая 1921 · SWET⟩ На [ваш] номер один восемь [два] от [седьмого] мая. Мандата [у] [меня] никакого нет. [Просьба] [выслать] […] прошу [распорядиться], [чтобы] в [мандате] [была] [правильно] написана [моя] [фамилия]. Стефан [Братман-Бродовский], ибо так гласит [мой] [паспорт]. [Бродовский]. Приписка [для] [Карахана], копия [ИНО] [ВЧК]. [Индусы] [Лухани] [и] Налини [Гупта] уехали в [Москву] через […] четвертого [мая]. Агнес Смидлей [по] [паспорту] […] Чатопадия […] уехали тем же [путем] [седьмого]. [Бродовский]
+- Translation: ⟨Berlin → Moscow · No. 352 · 9 May 1921 · SWET⟩ In reply to [your] no. 18[2 of 7] May. I have no mandate [with me]. [Please send] […] [and arrange for my surname to be written correctly on the mandate]. Stefan [Bratman-Brodowski], for so reads [my passport]. [Brodowski]. Postscript [for Karakhan], copy [to the Cheka foreign department]. The Indians [Luhani and] Nalini [Gupta] left for [Moscow] via […] on 4 [May]. [Agnes Smedley, under the passport name] […] [Chattopadhyaya] […] left by the same [route on the seventh. Brodowski]

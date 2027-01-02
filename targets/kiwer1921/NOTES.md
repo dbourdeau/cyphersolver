@@ -88,3 +88,9 @@ Craig Vander Galien. Sources include the Polish intercept staff and Cipher Burea
 Google Gemini transcribed the wire, fitted the key and proposed readings. OpenAI Codex checked the images, key and controls and prepared the edition, replay and submission. All model reviews were internal.
 
 Human review: Craig Vander Galien reviewed this reading.
+
+## Readings on ww1ciphers.com, from George Lasry's requests of 2 January 2027
+
+His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2027-01-02/measure27.py`.
+
+- [CAW-WBH, I.301.8.665/1, p. 53, 27–28 March 1921](https://www.ww1ciphers.com/m/15210). 88% of the words of his text stand without brackets. Our own key on our own transcription gives 40% letter for letter. State kept: the document has no text of its own in our profile.

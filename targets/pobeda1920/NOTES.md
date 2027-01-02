@@ -56,3 +56,9 @@ is not in them): ПОБЕДА ranks first (-2.647; mean -4.158, sd 0.22, z = 6.9
 Tarruck Wheeler (issue #5364, CC BY 4.0 for the transcription, reading and translation): keyword, transcription and
 reading, with Claude (Anthropic). The Polish cipher bureau of 1920: additives and the table rule. CAW-WBH: the scan
 (not licensed with this folder).
+
+## Readings on ww1ciphers.com, from George Lasry's requests of 2 January 2027
+
+His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2027-01-02/measure27.py`.
+
+- [CAW-WBH, I.301.8.664/2, p. 32, 5 December 1920](https://www.ww1ciphers.com/m/2904). 75% of the words of his text stand without brackets. Our own key on our own transcription gives 67% letter for letter. State kept: no more sure words than ours.
