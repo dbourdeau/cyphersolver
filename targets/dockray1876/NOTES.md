@@ -1,6 +1,6 @@
 # dockray1876: Florida Republican cipher telegrams (Tallahassee to Jacksonville, 20-21 November 1876)
 
-Status: read (19 of 19 cipher words, 100.0%, and 94 of 94 cipher letters, 100.0%, decoded mechanically with zero smoothing and zero holes; 16 of 19 cipher words, 84.2%, and 91 of 94 cipher letters, 96.8%, from the blind second reader's first-choice shapes alone before settling three faint single-letter strokes from their blind allowed-shape sets under the separately established key; all three texts meet the repository read bar).
+Status: already solved (Prof. Edward S. Holden deciphered all three telegrams in 1879 and the House printed cipher, key and readings; see Prior art). Our own reading is a later, independent one, made from the cipher text alone without knowledge of Holden: 19 of 19 cipher words (100.0%) and 94 of 94 cipher letters (100.0%) decoded mechanically with no smoothing and no holes; 16 of 19 cipher words, 84.2%, and 91 of 94 cipher letters, 96.8%, from the blind second reader's first-choice shapes alone before settling three faint single-letter strokes from their blind allowed-shape sets under the separately established key. All three texts meet the repository read bar.
 
 ## The documents
 
@@ -61,7 +61,19 @@ Two separate visual transcriptions were made from 1-bit black-and-white horizont
 
 ## Prior art
 
-Checked Whitelaw Reid's *The Cipher Dispatches* (New-York Tribune Extra No. 44, Jan. 1879; full OCR checked locally: 0 hits for `Dockray`, `Higgins`, `Vermont`, `Timothy`, `Meek`, `Bisbee`, or any of these three messages; the *Tribune* published Democratic dispatches rather than Republican ones), upstream `dbourdeau/cyphersolver` targets, open PRs, issues, external cipher repositories, and web/newspaper archives for `"both Judges Supreme Court"`, `"Vermont will return tonight"`, `"Cooper with Meek"`, and `"Dockray"`/`"Higgins"`/`"Bisbee"`. No prior reading was found; we welcome corrections if an earlier reading is known.
+**Corrected 1 January 2027: these telegrams were read before, in 1879.** Our earlier statement that no prior reading was found was wrong. Prof. Edward S. Holden, U.S. Navy, deciphered all three from the cipher text for the Potter Committee. His report of 21 February 1879 prints them with their key and readings (House Misc. Doc. No. 31, 45th Congress, 3rd session, part 4: Key A, pp. 329-330; telegrams nos. 274, 275 and 276, p. 369; Google Books `eq6KsqQxR20C`). He says that he obtained the key from two messages of sixteen cipher words in twenty minutes. His Key A gives all 26 letters, four of them marked as doubtful (`f`, `g`, `q`, `x`), and has the same four blocks as ours.
+
+Our key was recovered from the cipher text alone, without knowledge of this print. It is an independent second solution, not the first (`first_break: false`). The print was missed because we had searched only Reid's *The Cipher Dispatches* (New-York Tribune Extra No. 44, January 1879), which does not have these telegrams, this repository and the web, and had not opened the committee volume.
+
+Holden's readings against ours, word by word:
+
+| Page | Holden's no. | Holden prints | Ours | Which the image supports |
+|---|---|---|---|---|
+| p. 60 | 276 | `to-night` | `tonight` | The same word, `gvubtag`; spelling only. |
+| p. 71 | 274 | no difference | | |
+| p. 72 | 275 | `mee(k?)` | `Meek` | Ours. The last letter of `Frrd` is a clear `d`, and `d = k` follows from the block rule, which Holden's own Key A also gives. He only marks the letter as doubtful. |
+
+All other words are the same.
 
 ## Provenance and licence
 

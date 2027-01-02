@@ -20,10 +20,10 @@
    "cleartext_in_document": "none",
    "plaintext": {
     "location": [
-     "none"
+     "printed edition"
     ],
     "partial": false,
-    "source": "No clear copy on mss219560408 p. 60; 0 hits in New-York Tribune Cipher Dispatches (1879) and web/newspaper searches."
+    "source": "Printed with cipher text and key in Prof. Edward S. Holden's report of 21 Feb 1879, House Misc. Doc. 31, 45th Cong. 3rd sess., part 4, no. 276, p. 369. Found after our reading, not used."
    },
    "length": {
     "tokens": 17,
@@ -56,10 +56,10 @@
    "cleartext_in_document": "none",
    "plaintext": {
     "location": [
-     "none"
+     "printed edition"
     ],
     "partial": false,
-    "source": "No clear copy on mss219560408 p. 71; 0 hits in New-York Tribune Cipher Dispatches (1879) and web/newspaper searches."
+    "source": "Printed with cipher text and key in Prof. Edward S. Holden's report of 21 Feb 1879, House Misc. Doc. 31, 45th Cong. 3rd sess., part 4, no. 274, p. 369. Found after our reading, not used."
    },
    "length": {
     "tokens": 51,
@@ -92,10 +92,10 @@
    "cleartext_in_document": "none",
    "plaintext": {
     "location": [
-     "none"
+     "printed edition"
     ],
     "partial": false,
-    "source": "No clear copy on mss219560408 p. 72; 0 hits in New-York Tribune Cipher Dispatches (1879) and web/newspaper searches."
+    "source": "Printed with cipher text and key in Prof. Edward S. Holden's report of 21 Feb 1879, House Misc. Doc. 31, 45th Cong. 3rd sess., part 4, no. 275, p. 369. Found after our reading, not used."
    },
    "length": {
     "tokens": 26,
@@ -138,7 +138,10 @@
  },
  "conditions": {
   "prior_solution": {
-   "exists": "no"
+   "exists": "in print",
+   "where": "Prof. Edward S. Holden's report of 21 Feb 1879, House Misc. Doc. 31, 45th Cong. 3rd sess., part 4: Key A, pp. 329-330; nos. 274-276, p. 369.",
+   "found": "after reading",
+   "used": false
   },
   "inputs": [
    "images"
@@ -157,7 +160,7 @@
   ],
   "sessions": 1,
   "first_date": "2026-12-31",
-  "last_date": "2026-12-31"
+  "last_date": "2027-01-01"
  },
  "solution": [
   {
@@ -201,6 +204,12 @@
    "kind": "literature search",
    "what": "Checked New-York Tribune Cipher Dispatches (1879), upstream targets, open PRs, issues, external cipher repositories, and web/newspaper archives for Dockray, Higgins, Bisbee, Meek, and the decoded phrases: 0 prior readings found.",
    "result": "worked"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "literature search",
+   "what": "Found all three telegrams, their key and readings in Prof. Edward S. Holden's report of 21 Feb 1879, House Misc. Doc. 31, 45th Cong. 3rd sess., part 4; the earlier statement that no prior reading was found is corrected.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -235,12 +244,12 @@
    "notes": "94 forward cipher tokens across pp. 60, 71, and 72 (22 types, 0 unread, 0.0 polyphony); reading -1.999 vs random keys -7.352 (z = 8.6) and shuffled refit -3.672 (z = 21.2). Matched controls in control.py (order=4, spaces=True) score -1.5683 (z = 10.84, 0/1000 random beats, 25/25 Caesar beats)."
   },
   "provenance": "contributed",
-  "class": "read",
+  "class": "already solved",
   "key": "recovered",
-  "first_break": true,
+  "first_break": false,
   "key_file": "key.tsv",
   "method": "key recovered from ciphertext-only",
-  "method_basis": "Recovered all 22 attested monoalphabetic pairs directly from the 94 cipher letters across pp. 60, 71, and 72 using en-modern character language-model optimization (derive_key.py --check: 22/22 blind match, -1.5683 nats/char), revealing a regular four-block split-alphabet bijection with zero conflicts across all 19 enciphered words.",
+  "method_basis": "Solved and printed by Prof. Edward S. Holden in 1879; this is an independent second solution, made without knowledge of his. Recovered all 22 attested monoalphabetic pairs directly from the 94 cipher letters across pp. 60, 71, and 72 using en-modern character language-model optimization (derive_key.py --check: 22/22 blind match, -1.5683 nats/char), revealing a regular four-block split-alphabet bijection with zero conflicts across all 19 enciphered words.",
   "key_evidence": "All 22 attested pairs conform strictly to the four-block split-alphabet rule across 19 cipher words (94 letters) with zero conflicts; derive_key.py recovers 22/22 blind (-1.5683 nats/char); control.py beats 25/25 Caesar shifts and 1,000/1,000 random bijections (z = 10.84); docs/_validate.py passes (z = 8.6 random keys, z = 21.2 shuffled refit).",
   "contribution": [
    "transcription",
@@ -269,6 +278,14 @@
    }
   ],
   "credits": [
+   {
+    "who": "contemporary",
+    "role": "prior solution",
+    "date": "1879-02-21",
+    "published": true,
+    "source": "House Misc. Doc. 31, 45th Cong. 3rd sess., part 4, pp. 329-330, 369, nos. 274-276 (Google Books eq6KsqQxR20C)",
+    "note": "Prof. Edward S. Holden, U.S. Navy, recovered the key from the cipher text and read all three telegrams for the Potter Committee."
+   },
    {
     "who": "ajbeling",
     "role": "solution",
