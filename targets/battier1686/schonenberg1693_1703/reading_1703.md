@@ -1,0 +1,3 @@
+# The States General to Schonenberg in Portugal, 17 May 1703: the enciphered part
+
+...verscheijden saken syn, daar over tusschen de Keijser, Engelandt ende den Staat meerder geconcerteert dient te werden, al voorens soodanigh project syn executie sal kunnen hebben, dat derhalven hy heer Schoonenberg de projecten soo verre als die gebraght syn aen haar Ho: Mo: sal oversenden ende ondertusschen de negotiatie soecken aan de handt te houden, sonder de tractaaten te teijkenen voor naarder ordre van haar Ho: Mo:, maar dat hy ten uijtterste sal secreteren dat hy dese ordre ontfangen {heeft} om niet te tekenen tot haere Ho: Mo: naarder resolutie.
