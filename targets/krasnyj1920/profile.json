@@ -71,7 +71,7 @@
       "cleartext context",
       "key from archive"
     ],
-    "human_role": "Craig Vander Galien reviewed this reading.",
+    "human_role": "OpenAI Codex matched the key and prepared the initial transcription, reading and replay. Two Google Gemini models re-checked the scans, compared the 655/4 worksheets and reviewed this revision. No person has checked the reading.",
     "models": [
       "OpenAI Codex",
       "Google Gemini"
@@ -110,6 +110,12 @@
       "date": "2026-12-14",
       "kind": "reading",
       "what": "Rechecked doubtful digits on the scans. The ledger excludes uncertain names, expansions and repairs.",
+      "result": "partial"
+    },
+    {
+      "date": "2027-01-02",
+      "kind": "reading",
+      "what": "Re-checked groups 1–3, 15–16, 23, 29 and 46 on CAW 664/4 pp. 127–128 (zero digit or key changes) and compared Polish Cipher Bureau worksheets in CAW I.301.8.655/4 (PDF p. 52 for час. and нр before 370/449/408; PDF p. 87 for conjunction и between spelled serials). Unbracketed час, нр and both и (26 to 30 of 38 words, 8 holes), keeping [?Скарадарм] open because ска- has no documented expansion and keeping the text partial because three of four sentences still carry gaps.",
       "result": "partial"
     }
   ],
@@ -155,8 +161,8 @@
         "clear_markup": "⟨⟩",
         "summary": "A radio communications report gives a time and a list of numbers. Their function and two damaged intervals remain open.",
         "cipher_words": 38,
-        "holes": 12,
-        "read_share": 0.684211,
+        "holes": 8,
+        "read_share": 0.789474,
         "note": "Estimated word boundaries. Each doubtful, supplied or excluded word counts as one hole. See words.tsv.",
         "reading_review": {
           "grade": "B",
@@ -168,10 +174,10 @@
         }
       }
     ],
-    "fraction_read": 0.684211,
+    "fraction_read": 0.789474,
     "fraction_read_unit": "words",
     "fraction_read_method": "measured",
-    "fraction_read_source": "26 strict words of 38 estimated cipher words in words.tsv. No credit for clear text, punctuation, variants or supplied words.",
+    "fraction_read_source": "30 strict words of 38 estimated cipher words in words.tsv. No credit for clear text, punctuation, variants or supplied words.",
     "validation": {
       "date": "2026-12-14",
       "model": "ru-caw",
@@ -204,9 +210,9 @@
     },
     "gaps": [
       {
-        "item": "Address, time and number labels",
+        "item": "Opening address, omitted prepositions and date slip",
         "blocker": "too-short",
-        "detail": "The abbreviated forms and isolated figures lack a parallel expanding them."
+        "detail": "The prefix ска- in [?Скарадарм] lacks a documented expansion; supplied [?по] and [?на] and the slip одрн ([?один]) have no independent second reception."
       },
       {
         "item": "Groups 24 and 36–37",
