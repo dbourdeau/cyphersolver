@@ -1,0 +1,82 @@
+[
+ {
+  "year": 1593,
+  "date": "21 August 1593",
+  "title": "Duke of Nevers → M. de Gesvres ('Gievre'), cipher postscript, Nevers, 21 August 1593",
+  "correspondents": "Louis de Gonzague, duke of Nevers → 'Mr de Gievre', taken here as Louis Potier de Gesvres, secretary of state (copy)",
+  "place": "Nevers",
+  "language": "French",
+  "region": "France",
+  "period": "1589-1598",
+  "shelfmark": "BnF, Manuscrits, Français 3985, no. 53, f. 89v",
+  "folio_note": "Gallica view 179. Postscript of four lines with three cipher passages, about 80 signs by eye. Clear words around them: 'Dug nommé [cipher] m'est venu dire qu'il est a [cipher] et qu'il a apris a [cipher] et m'a assuré de voir le Roy bientost' (first reading of the clear text, unchecked).",
+  "cls": "C",
+  "status": "Undeciphered according to Tomokiyo; seen on the image 2 Jan 2027, no decipherment on it. The BnF inventory lists the letter without mentioning cipher.",
+  "why": "Written as Nevers prepared his embassy to Rome for Henry IV's absolution: an informant, named in cipher, who is to see the King.",
+  "importance": 3,
+  "solvability": 2,
+  "difficulty": 4,
+  "score_note": "Scored from the image in sweep_2027-01-02_bnf_nevers. Short text with many different signs.",
+  "verify": "Transcribe the signs, then try the other symbol keys of fr. 3995 (nos. 39, 43, 48, 49, 51, 52). Look for more letters to Gesvres in the same signs (fr. 3985 f. 177, fr. 3986 no. 48 show none at contact-sheet size).",
+  "links": [
+   {
+    "label": "Gallica, view 179",
+    "href": "https://gallica.bnf.fr/ark:/12148/btv1b90606498/f179.item"
+   },
+   {
+    "label": "IIIF image, f. 89v",
+    "href": "https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b90606498/f179/full/max/0/default.jpg"
+   },
+   {
+    "label": "Tomokiyo, Cryptiana, League ciphers",
+    "href": "https://cryptiana.web.fc2.com/code/league.htm"
+   }
+  ],
+  "seen": "image",
+  "source": "BnF Nevers papers sweep (Jan 2027)",
+  "prior_art": "open (checked 2 Jan 2027: DECODE, Tomokiyo, Lasry, Mémoires de Nevers part 2, web)",
+  "needs_archive_scan": "no",
+  "access_note": "Open on Gallica.",
+  "ark": "btv1b90606498",
+  "repository": "bnf",
+  "vetting": {
+   "date": "2027-01-02",
+   "by": "Daniel Bourdeau, with Claude Opus 5.6 (sweep of 2 Jan 2027)",
+   "seen": {
+    "kind": "scan",
+    "where": "BnF Français 3985, f. 89v, Gallica btv1b90606498 view 179 (IIIF crops of the passage at about 1,100 px for 1,700-1,800 px of the scan). The letter begins on f. 89r, view 178.",
+    "extent": "Three passages, about 80 signs by eye (not a transcription), in the four-line postscript under the date, Nevers, 21 August 1593.",
+    "cipher": "Invented signs, letters and a few figures, one sign at a time: triangles up and down, barred circles, a doubled X, pi, 7, 8. Clear French stands between the passages. Nothing is written above or beside the signs, and the next leaf (f. 90r, view 180) is another letter, to the King."
+   },
+   "prior_art": {
+    "decode": "DECODE searched on 2 Jan 2027: '3985' gives only record 3985 (Kew, another item); 'Nevers' gives 43 records, of which the first 20 were read and none is fr. 3985. The other 23 were not opened.",
+    "tomokiyo": "Cryptiana league.htm (copy in research/gallica_siblings/src) lists this letter, fr. 3985 no. 53 (fol. 89), as 'Some portions in cipher (undeciphered)' and shows the passage as a picture (BnFfr3985f89.png). His nevers.htm assigns no key of fr. 3995 to it. The live pages were not reopened.",
+    "lasry": "Desenclos and Lasry, HistoCrypt 2024, reads one other letter to Nevers (fr. 3620, 12 September 1592, digits). Two web searches found no work of Lasry on this letter.",
+    "edition": "Mémoires de Nevers, 1665, part 2 (Gallica bpt6k64451005): the table of contents (views 14-19) and pp. 387-389 were read on the image. The letters to 'M. de Gévre, Secretaire d'Estat' that start on those pages are others (two dated 15 and 29 January). No letter of 21 August 1593 is listed. Part 1 was not opened.",
+    "literature": "Web searches of 2 Jan 2027 on Nevers, Gesvres, August 1593 and cipher found no reading or printing of this letter."
+   },
+   "key_check": "Two keys were compared by eye. No. 60 (Court cipher, used in the letter to Revol on f. 88 of the same day): the sign set on f. 89v is visibly different. No. 36 (fr. 3995 ff. 66-67, January 1591, which names M. de Gesvres among its users): the values of the signs that could be matched in the first word (g, f, m, i) give no French word. Neither is a full decoding test, and the other symbol keys of fr. 3995 (nos. 39, 43, 48, 49, 51, 52) were not tried.",
+   "key_held": "Key no. 60 in targets/revol1593 and key no. 36 on Gallica (btv1b525085665 view 134), compared by eye only; no key known to fit.",
+   "duplicates": "known.py on 'fr. 3985', 'Gesvres' and 'Gievre' and a search of catalogue.json, leads.json, targets and research: the letter is named only as a next step in research/hunt_2026-12-23/bnf_whole. No open issue or pull request on Nevers covers it (#3021 is a key transcription).",
+   "searches": [
+    {
+     "query": "duc de Nevers Potier de Gesvres lettre chiffrée 21 août 1593 Français 3985 déchiffrement",
+     "result": "HistoCrypt 2024 paper on fr. 3620 and Cryptiana blog posts on other Nevers letters; nothing on f. 89"
+    },
+    {
+     "query": "Lasry Tomokiyo cipher Duke of Nevers Gesvres 1593 symbol cipher deciphered HistoCrypt Cryptologia",
+     "result": "Same paper and unrelated HistoCrypt papers; nothing on this letter"
+    },
+    {
+     "query": "Mémoires de Nevers 1665 Gomberville lettre à Gesvres août 1593 Nevers Revol chiffre",
+     "result": "Library records of the edition only; the edition itself was then opened on Gallica"
+    },
+    {
+     "query": "DECODE: 3985; Nevers",
+     "result": "No fr. 3985 record in the results read"
+    }
+   ],
+   "verdict": "open"
+  }
+ }
+]

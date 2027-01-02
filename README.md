@@ -18,7 +18,7 @@ reading was reached, which sources the model saw, and what remains uncertain.
 ## Results
 
 <!-- glance:start -->
-**2,469** entries report a full or partial reading; in 72 more the key was obtained but the text does not read. The site has **2,092** [write-ups](https://cyphersolver.com/writeups.html) and **7,693** [open targets](https://cyphersolver.com/catalogue.html).
+**2,469** entries report a full or partial reading; in 72 more the key was obtained but the text does not read. The site has **2,092** [write-ups](https://cyphersolver.com/writeups.html) and **7,695** [open targets](https://cyphersolver.com/catalogue.html).
 
 | Outcome | Entries | Complete | Partial | Key only |
 |---|---:|---:|---:|---:|

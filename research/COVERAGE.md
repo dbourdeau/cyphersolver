@@ -717,3 +717,8 @@ Thirty-five folders over about eight hours, oldest material first. Library books
 - **Syriac** (`syriac`, 1 row; the printed riddle seen, 1372/73 proposed for the date) and **Samaritan** (`samaritan`, 1 row): Barb. or. 1 and Vat. sam. 2 seen whole. **Left:** the Halle Samaritan database (its server answers with another site's certificate), and an ultraviolet photograph of St Petersburg roll 17.
 - **Chanceries before c. 1410** (`chanceries14`, 0): 166 volumes of printed registers and journals; every cipher found has its key. **Left:** Bock 1934 (John XXII); six archive letters drafted, not sent.
 - **India** (`india`, 0): key tables and one unread lead (2903) tested without result; the end of the writing in 62 Bodleian books. 44 scans of the Poona (BORI) catalogues searched; two scribes' notes written backwards, one turned round here. **Left:** the same search on other catalogues that print colophons.
+
+## BnF Nevers papers, by image (2 Jan 2027, `sweep_2027-01-02_bnf_nevers`)
+
+- **Seen:** about 200 views of fr. 3985 and 3986 (League papers, August to October 1593), looking for cipher the BnF inventory does not mention; samples of fr. 16125 and 16117 (glossed wherever opened). One new entry (13195, fr. 3985 f. 89v) and one older lead promoted (12927).
+- **Left:** the other views of fr. 3985 and 3986; the same check on fr. 3984 and 3987-3991; fr. 16125 from view 215; fr. 16114 and 16115. Exact views in the sweep README.
