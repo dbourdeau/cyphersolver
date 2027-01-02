@@ -107,3 +107,27 @@ clear ones are names or titles in plain letters.
 
 Printed coded glosses as a second test: 4,533 candidate words from Steinmeyer and Sievers (OCR of volumes II, IV and two scans not
 identified by volume) looked up in all books dated to 1300 gave two real hits, NAL 241 and St Gallen 552 (both known). Too few for a rate.
+
+## Seven more ways of searching the text (1-2 January 2027)
+
+All on the CoMMA text of all 32,763 books, no images. Each search was run beside controls (wrong keys, wrong orders) and tried on planted
+passages. **No unread cipher was found.** Scripts are in `scripts/`, the full output stays outside the repo (`comma_data/seven/`).
+Only the top of each list was read, so "nothing" means nothing among the best-scoring rows.
+
+| search | scripts | result | planted passages found again |
+|---|---|---|---|
+| 1. Scribes saying a text is hidden | `announce.py`, `rank_announce.py` | about 3,000 passages, likeliest types read; no unread cipher | not measured |
+| 2. Stock phrases in cipher, misreadings allowed | `cribs.py`, `rank_cribs.py`, `recall_cribs.py` | 21,098 rows; real keys no better than wrong ones (top scores 11 against 8). Known ciphers came back | 6-8 letters 74 / 41 / 19 / 6% at 0 / 15 / 30 / 45% misread; 12-30 letters 96 / 92 / 62 / 26% |
+| 3. Dots for vowels, or vowels left out | `wordmaps.py`, `bare2.py` | dots: 729 real, 475 control, only abbreviations. No vowels: 19 rows, one known cipher (Francais 571), the rest bad machine text | dots 7 / 18 / 68% for 3 / 6 / 12 words; no vowels not measured |
+| 4. Any simple substitution, 3 or more odd lines | `anykey.py` | 109,059 passages; about 115 of the best read; lists, print misread, Hebrew in Latin letters, grammar | 12 lines 64-93% clean, 29-71% at 10% misread, 14-36% at 20%; 3 lines 43% clean, 10-31%, 0-8% (14 passages a test, so rough) |
+| 5. Greek letters or runes misread as Latin ones | `wordmaps.py`, `recall_maps.py` | no better than controls; n for u, Middle English, Occitan, and a hand read throughout as *cc* for *a* (Latin 5048, 10308) | 3 / 6 / 12 words: Greek capitals 15 / 55 / 75%, small Greek 8 / 25 / 53%, runes 5 / 27 / 62% |
+| 6. Other orders of words and lines, swapped letters | `orders.py`, `rank_orders.py`, `wordmaps.py` | fewer rows for reversed words than for controls; lines upwards gives rhymed verse, countdowns and genealogies | swapped pairs 32 / 63 / 85% for 3 / 6 / 12 words; word order not tested at the final cut-off, and weak at the one tested |
+| 7. Numbers mixed with words, several numbers a letter | `nums2.py` | first version found nothing among words and its recall was poor, so it was loosened and run again: 28 rows of mixed numbers, 42 long runs; star tables, gospel tables, place lists, accounts, countdowns | numbers among words at score 5: 18 / 42 / 73% for 6 / 10 / 16 numbers |
+
+Limits: machine text that is badly wrong hides a cipher from all of these. Latin 13360 f. 93r, a known one, was missed by search 3 because its
+line is not in the CoMMA text in usable form. Passages of one or two lines in an unknown key are out of reach of search 4.
+
+Seen on the way (machine text only, images not looked at; page numbers are image views, not folios): Latin 14283 view 86, a donor's name in the letters of the verses; Troyes 729 and
+Sainte-Genevieve 79, the author's name in the chapter initials; Latin 6752 view 93, advice on making one's own memory signs; NAL 634 views 192-193,
+secret alphabets in a Lull text; Toulouse 2884 view 30, rhymes that read backwards. Francais 2967 view 73 (Calais, 16th century) ends *nous vous
+escripvons le demourant en chiffre*: the cipher part is not in the text, and the letter is not in our records.
