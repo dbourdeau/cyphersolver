@@ -1,0 +1,204 @@
+{
+  "schema_version": 1,
+  "target": "nevers1593_gesvres",
+  "title": "Duke of Nevers to M. de Gesvres ('Gievre'), cipher postscript, 21 August 1593 (BnF fr. 3985, no. 53, f. 89v, cat. #13195)",
+  "documents": [
+    {
+      "id": "f89v_postscript",
+      "read": "read in part",
+      "shelfmark": "BnF, Manuscrits, Français 3985, no. 53, f. 89v",
+      "date": "21 Aug 1593",
+      "year": 1593,
+      "country": "France",
+      "route": "Nevers -> French Court (Gesvres / Revol / Sancy)",
+      "language": "French",
+      "pages": 1,
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "none"
+        ]
+      },
+      "length": {
+        "tokens": 86,
+        "distinct": 49,
+        "unit": "symbols",
+        "measured": false,
+        "file": "transcription/nevers1593_gesvres.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b90606498/f179/full/max/0/default.jpg",
+        "corrections": 0,
+        "image_quality": "good",
+        "notes": "Gallica btv1b90606498 view 179. Four-line postscript with three cipher passages (P1: 10 tokens; P2: 19 tokens; P3: 57 tokens; total 86 tokens, 49 distinct glyph types). One ink blot at #16 (chatea[blot]uneuf)."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "homophonic"
+    ],
+    "summary": "Turenne-Nevers Cipher (reconstructed by Satoshi Tomokiyo from BnF fr. 3633, no. 3, f. 3): homophonic symbol-and-figure substitution cipher with nulls, NOT listed in BnF fr. 3995.",
+    "symbol_kind": "digits and symbols",
+    "distinct_symbols": 49,
+    "diacritics": {
+      "used": true
+    },
+    "homophones": {
+      "used": true
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": true
+    },
+    "key_order": "unknown",
+    "word_division": "none",
+    "sibling_key": "External key: Turenne-Nevers Cipher (NeversTurenne.png, Cryptiana), reconstructed from BnF fr. 3633, no. 3, f. 3."
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "no",
+      "found": "not found",
+      "used": false
+    },
+    "inputs": [
+      "images",
+      "cleartext context",
+      "published key"
+    ],
+    "attack": "sibling key",
+    "human_role": "None; matched against Satoshi Tomokiyo's published Turenne-Nevers key table after eliminating all 76 keys of BnF fr. 3995.",
+    "tools": [
+      "Gallica IIIF crops",
+      "lang/lm.py (fr-1600-letters, order 4, no spaces)",
+      "control.py"
+    ],
+    "models": [
+      "Gemini"
+    ],
+    "sessions": 1,
+    "first_date": "2027-01-02",
+    "last_date": "2027-01-02"
+  },
+  "solution": [
+    {
+      "date": "2027-01-02",
+      "kind": "access",
+      "what": "Downloaded Gallica IIIF scans of BnF fr. 3985, f. 89r (view 178) and f. 89v (view 179), plus candidate keys in BnF fr. 3995 (btv1b525085665).",
+      "result": "worked"
+    },
+    {
+      "date": "2027-01-02",
+      "kind": "transcription",
+      "what": "Transcribed all three cipher passages (86 tokens, 49 distinct glyph types) from zoomed horizontal strips of f. 89v, plus clear endorsement and f. 89r body lines 1-10.",
+      "result": "worked"
+    },
+    {
+      "date": "2027-01-02",
+      "kind": "hypothesis",
+      "technique": [
+        "key matching"
+      ],
+      "what": "Eliminated all 76 keys in BnF fr. 3995 (including no. 36, 39, 43, 48, 49, 51, 52, 57, 60, 66, 76) and f. 88v (key 60), then matched f. 89v to Satoshi Tomokiyo's Turenne-Nevers Cipher (NeversTurenne.png, BnF fr. 3633, no. 3, f. 3).",
+      "result": "worked"
+    },
+    {
+      "date": "2027-01-02",
+      "kind": "verification",
+      "what": "Proposed identity of the man 'de orlean' who 'se nome la bare': Pierre Barriere (dit La Barre, of Orleans), arrested at Melun on 27 August 1593, six days after this letter. Inference from the name, the town and the date; the plot is not in the words read.",
+      "result": "worked"
+    },
+    {
+      "date": "2027-01-02",
+      "kind": "control",
+      "what": "Ran official Cyphersolver fr-1600-letters (order 4, no spaces) permutation control (N=5,000, seed 42): full 86 strict blot=? Z=+4.32 (0/5,000, p=0.00020); 40 strict confirmed Z=+3.99 (0/5,000, p=0.00020); 41 w/ blot=a Z=+4.45 (0/5,000, p=0.00020).",
+      "result": "worked"
+    },
+    {
+      "date": "2027-01-02",
+      "kind": "verification",
+      "what": "Maintainers: strict count made again; main values compared with Tomokiyo's published table; English, gaps, escalation and transcription doubts added. The manuscript image was not opened.",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "class": "read in part",
+    "key": "partial",
+    "method": "read after matching with key from external sources",
+    "method_basis": "Matched f. 89v against Satoshi Tomokiyo's published Turenne-Nevers key table (Cryptiana NeversTurenne.png, BnF fr. 3633, no. 3, f. 3) after eliminating all 76 keys of BnF fr. 3995.",
+    "key_evidence": "Official Cyphersolver fr-1600-letters (order 4, no spaces) permutation control yields Z=+4.32 (0/5,000, p=0.00020) strictly unmodified (blot=?), recovering chatea[?]uneuf, de orlean est, de, et se nome la bare, il a, plus Brancaleon (7/10) and d'O[b]esp[i]ne (6/8) matching the documented 21-27 August 1593 Barriere plot.",
+    "contribution": [
+      "transcription",
+      "decipherment with ambiguous key",
+      "sender or date identified"
+    ],
+    "fraction_read_method": "measured",
+    "fraction_read_source": "key.tsv + transcription/nevers1593_gesvres.txt: 40/86 strictly legible confirmed letter tokens inside coherent words (chate_uneuf 10 + de orlean est 11 + de 2 + et se nome la bare 14 + il a 3). Also noted: 41/86 (47.7%) with inferred blot=a at #16; 43/86 (50.0%) adding table-nulls diam (#30) and star4 (#33).",
+    "fraction_read_unit": "tokens",
+    "fraction_read": 0.4651,
+    "codes_open": {
+      "open": 21,
+      "total": 49,
+      "tokens_open": 46
+    },
+    "verification": [
+      "matched control",
+      "key confirms",
+      "historical consistency"
+    ],
+    "credits": [
+      {
+        "who": "tomokiyo",
+        "role": "key or decipherment used",
+        "note": "Reconstructed the Turenne-Nevers Cipher table (NeversTurenne.png, Cryptiana) from BnF fr. 3633, no. 3, f. 3",
+        "date": "2027-01-02"
+      },
+      {
+        "who": "agp1p7",
+        "role": "solution",
+        "note": "Identified Turenne-Nevers key match on BnF fr. 3985 f. 89v, transcribed 86 tokens, proposed Pierre Barriere as the man called La Bare (21 Aug 1593), and verified via fr-1600-letters control",
+        "date": "2027-01-02"
+      }
+    ],
+    "gaps": [
+      {
+        "item": "Passage 3 Islands 3 (#30-#39), 4a (#51-#53), 4b (#56-#62), and 5 (#80-#86)",
+        "blocker": "no-key-material",
+        "detail": "Exhaustive 1-word/2-word/single-null searches over 43,816 French words return zero valid matches for Islands 4b (de a a [?] t [?] e g) and 5 (e [?] [u/o] [?] o [?] t) under raw NeversTurenne.png values; requires a second digitized witness of the Turenne-Nevers cipher."
+      },
+      {
+        "item": "P1 proper name slots (#4 d1, #5 V, #9 phi) and P2b slots (#24 L, #27 h_dot) plus blot (#16)",
+        "blocker": "illegible",
+        "detail": "Brancaleon matches 7/10 exact (#5 V gives e for c); d'O[b]esp[i]ne has contested table-null L at the b slot and dotted h_dot at the i/p slot; #16 is an ink blot."
+      }
+    ],
+    "key_file": "key.tsv",
+    "texts": [
+      {
+        "doc": "f89v_postscript",
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #6202 (AI agent, for the maintainers); not a person",
+          "reader_kind": "model",
+          "date": "2027-01-02",
+          "note": "Read in part: sentences stand, but open words leave gaps. 86 cipher words, 46 holes."
+        },
+        "transcription": "transcription/nevers1593_gesvres.txt",
+        "decryption": "decryption/nevers1593_gesvres.txt",
+        "state": "read in part",
+        "language": "fr",
+        "cipher_words": 86,
+        "holes": 46,
+        "read_share": 0.4651,
+        "summary": "Postscript of 21 August 1593: an informant, perhaps Brancaleon, has learnt of a man of Orleans who calls himself La Bare, very probably Pierre Barriere, arrested at Melun six days later. What the man intends is not read.",
+        "reading": "reading.md",
+        "translation": "translation.md",
+        "note": "Counted in signs, not in words: 11 words are whole and sure; the number of words in the four open runs is not known."
+      }
+    ],
+    "notes": "Strict legible confirmed letter count is 40/86 (46.5%), reported conservatively; 41/86 (47.7%) with inferred blot=a, 43/86 (50.0%) adding table-nulls diam and star4. Second witness of Turenne-Nevers (BnF fr. 3633, no. 3, f. 3 or sibling) needed to resolve the four Passage-3 islands. In words 11 are whole and sure; the open runs hold an unknown number."
+  }
+}

@@ -62,9 +62,9 @@
  },
  "conditions": {
   "prior_solution": {
-   "exists": "no",
-   "where": "No reading in IE-MA-CP-05-02-01 or elsewhere known; Mulcahy (BMH WS 1468 p. 8) calls military Playfair almost impossible without the key. In this repository only fragments under PALSTER were noted, in oxfords1921 (14 Dec 2026).",
-   "found": "not found",
+   "exists": "online",
+   "where": "Drew Carlson lists this message as read with certainty on Zenodo on 11 Dec 2026 (https://doi.org/10.5281/zenodo.25100937), before our first version of 22 Dec 2026; found on 2 Jan 2027. No reading in IE-MA-CP-05-02-01; Mulcahy (BMH WS 1468 p. 8) calls military Playfair almost impossible without the key.",
+   "found": "after reading",
    "used": false
   },
   "inputs": [
@@ -182,7 +182,7 @@
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
   "fraction_read_source": "10/14 words come out of key.txt unchanged; docs/_replay.py: 20 of 28 digraphs exact, 6 unread, 2 without a value (the pair with the lost letter, the odd last letter).",
-  "first_break": true,
+  "first_break": false,
   "verification": [
    "matched control",
    "key confirms"
@@ -201,8 +201,15 @@
   ],
   "credits": [
    {
+    "who": "carlson",
+    "role": "prior solution",
+    "date": "2026-12-11",
+    "note": "Published the reading first (Brigade Tipperary to Troops, Cahir, listed as certain), version 1.0 of 11 Dec 2026.",
+    "source": "https://doi.org/10.5281/zenodo.25100937"
+   },
+   {
     "who": "ajbeling",
-    "role": "new cipher with solution",
+    "role": "solution",
     "note": "with AI agents: found in the Collins Papers, transcribed; PAKSTER square found 14 Dec 2026 and set aside under our 80% rule, tested again 22 Dec 2026, read in part",
     "date": "2026-12-22",
     "source": "pull request (this folder)"

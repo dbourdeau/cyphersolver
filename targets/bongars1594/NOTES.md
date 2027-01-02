@@ -1,9 +1,11 @@
-# Jacques Bongars (J. d. b.) to an unnamed royal envoy, Nuremberg, 15 February 1594 O.S.
+# Jacques Bongars to an unnamed royal envoy, Nuremberg, 15 February 1594 O.S.
+
+> **Correction of 2 January 2027.** The plain French around the cipher, as first published here (PR #5341), had wrong words in it, and the mistake was ours. In one place two cipher signs had been taken for the plain word "des". See "Correction of 2 January 2027" below.
 
 **Shelfmark:** Bibliothèque nationale de France, Département des Manuscrits, Français 7131, ff. 583r–583v (Gallica `ark:/12148/btv1b10509420g`, canvases 1176–1177).
 **Key witnesses:** Original contemporary key sheet in the same volume, BnF Français 7131, f. 245r (canvas 503; Cryptiana "Bongars collection" no. 17) and its cleaned contemporary copy on f. 247r (canvas 507; Cryptiana no. 18).
-**Dateline and signature (f. 583v):** *"De Nurenberg ce 15 de fevrier 1594 St. v. / Vostre tres obligé et obeissant serviteur, J. d. b."* (**Jacques de Bongars**, retained autograph draft/copy with two minor plain-French self-corrections: `vouloit` above crossed-out `devoit` on f. 583r L20 and `ra` above `porter` on f. 583v L7).
-**Result:** **Read** — **141 of 144 cipher words (97.9%, 3 holes)** on the strict count (144/147 units exact = **98.0%**, 0 unmarked diffs in `docs/_replay.py`). Three marked words count as holes: declared key-sheet polyphony `[le Roy]` (`60` on f. 583r L11) and two scribal slips (`cle[r]ge` on f. 583r L15 and `[et]` for `te` on f. 583r L37). *(Secondary note: all **144 of 144 words (100.0%) are understood** in context.)*
+**Dateline and signature (f. 583v):** *"De Nurenberg ce 15 de fevrier 1594 St. v. / Vostre tres obligé et obeissant serviteur"*, signed with a monogram that reads J B d B or B d B (**Jacques Bongars**). The leaf has several corrections by the writer: `ap` struck before `porteroit`, `vouloit` above struck `devoit`, `po^r` struck before `en esperance` (f. 583r), `ra` above `porter`, and a struck start before `venez` (f. 583v).
+**Result:** **Read** — **142 of 145 cipher words (97.9%, 3 holes)** on the strict count (146/149 units exact = **98.0%**, 0 unmarked diffs in `docs/_replay.py`). Three marked words count as holes: declared key-sheet polyphony `[le Roy]` (`60` on f. 583r L11) and two scribal slips (`cle[r]ge` on f. 583r L15 and `[et]` for `te` on f. 583r L37). *(Secondary note: all **145 of 145 words (100.0%) are understood** in context.)*
 
 ## How the cipher works
 
@@ -30,7 +32,7 @@ Reading: ce qu'il tient de l'eueche de Strasbourg
 
 In February 1594 (Old Style; 25 February 1594 N.S. — two days before Henry IV's coronation at Chartres), the **Strasbourg Bishops' War** (*Guerre des Évêques*, 1592–1604) was locked in a diplomatic stalemate between the Catholic claimant **Cardinal Charles of Lorraine** (`th`, backed by his father **Duke Charles III of Lorraine**, `lm`) and the Protestant **Administrator of Strasbourg, Johann Georg of Brandenburg** (`pv`, grandson of Elector Johann Georg of Brandenburg, `ms`).
 
-Writing in haste from Nuremberg before heading to Frankfurt, Henry IV's resident agent in Germany **Jacques Bongars** (`J. d. b.`) reports a proposed financial buyout brokered through **Christoph von Waldenfels** (`eq`, councillor to Brandenburg-Ansbach):
+Writing in haste from Nuremberg before heading to Frankfurt, Henry IV's resident agent in Germany **Jacques Bongars** reports a proposed financial buyout brokered through **Christoph von Waldenfels** (`eq`, councillor to Brandenburg-Ansbach):
 
 - **The buyout proposal:** Elector Johann Georg of Brandenburg (`ms`) refuses war but will contribute money to Henry IV (`41`, `60`) if the King can induce Duke Charles III of Lorraine (`lm`) to cede his Strasbourg bishopric holdings to the Protestant Administrator (`pv`). Margrave **Georg Friedrich of Brandenburg-Ansbach** (`bx`) offers 200,000 florins from his house and promises to raise another 200,000 florins from the Elector Palatine (`gm`, Friedrich IV), Duke Friedrich I of Württemberg (`po`), Margrave Ernst Friedrich of Baden-Durlach (`ot`), and the city of Strasbourg (`=91`) — 400,000 florins payable over two years.
 - **Bongars's skepticism:** Bongars warns that 400,000 florins is far too small to profit Henry IV or compensate Cardinal Charles of Lorraine (`th`), and doubts Duke Charles III will settle without the consent of the Pope (`ct`), Emperor Rudolf II (`cr`), and the local clergy (`cle[r]ge`).
@@ -46,21 +48,43 @@ Writing in haste from Nuremberg before heading to Frankfurt, Henry IV's resident
 
 ## Verification and blind second-reader check
 
-- **Blind second reader (`work/readers.tsv`):** A second agent transcribed all 37 enciphered manuscript lines (147 cipher tokens) across ff. 583r–583v blind on seven 1-bit PNG strips (`<= 33 KB` each) with no access to `ff. 245r/247r`, `key.tsv`, or any reading. It confirmed zero interlinear decipherment glosses, confirmed the Nuremberg dateline (*"De Nurenberg ce 15 de fevrier 1594 St. v."*) and monogram signature (`J. d. b.`), and achieved **136/147 (92.5%) unambiguous single-shape blind agreement** and **147/147 (100.0%) agreement within its explicit multi-shape candidate lists**. Two blind catches were adopted into the settled transcription:
+- **Blind second reader (`work/readers.tsv`):** A second agent transcribed all 37 enciphered manuscript lines (147 cipher tokens) across ff. 583r–583v blind on seven 1-bit PNG strips (`<= 33 KB` each) with no access to `ff. 245r/247r`, `key.tsv`, or any reading. It saw no interlinear decipherment and confirmed the Nuremberg dateline. It achieved **136/147 (92.5%) unambiguous single-shape blind agreement** and **147/147 (100.0%) agreement within its explicit multi-shape candidate lists**. Two blind catches were adopted into the settled transcription:
   1. `583r-37`: `po ly cd gm` — Bongars transposed `ly` (*t*) and `cd` (*e*), writing `te` where `et` was meant between *Duc de Wirtenberg* and *Electeur Palatin*;
   2. `583v-01`: `21` (rather than `cq`) for *r* in `guerre` (`=53 21 =45`), matching `583r-18`.
-- **Mechanical replay (`docs/_replay.py bongars1594 --check`):** **141/144 cipher words exact verbatim (97.9%)**, **3 marked holes** (`[le Roy]` for key-sheet polyphonous `60`, scribal omission `cle[r]ge`, scribal transposition `[et]` for `te`), **0 unmarked differences**; on units, **144/147 exact (98.0%)**.
+- **Later correction:** neither this reader nor we had noticed `cd 25` on f. 583r line 15: both had taken it for the plain word *des*. It was found on 2 January 2027, so these agreement figures cover 147 of the 149 signs.
+- **Mechanical replay (`docs/_replay.py bongars1594 --check`):** **142/145 cipher words exact verbatim (97.9%)**, **3 marked holes** (`[le Roy]` for key-sheet polyphonous `60`, scribal omission `cle[r]ge`, scribal transposition `[et]` for `te`), **0 unmarked differences**; on units, **146/149 exact (98.0%)**.
 - **Statistical validation:**
-  - `control.py` (`fr-1600-letters`, order 4, N = 2,000 length-preserving permutations, scoring `60` uniformly at its primary value `di`): real `-2.2125` vs null mean `-2.5965` (sd `0.0748`, max `-2.3729`, **z = +5.13**, `0/2000` exceed).
-  - `docs/_validate.py bongars1594` (`fr-1600-letters`, 147 tokens, 60 types, 2.45 tokens/type): real `-2.235` vs random keys `-2.591` (**z = +4.4**, p = 0.005); shuffled refit is **verdict: `underdetermined`** (z = -2.3) because 60 distinct sign types appear across only 147 tokens (2.45 tokens/type) with 15 multi-word nomenclator phrases, allowing a free refit to reassign long strings. The solution rests directly on the surviving contemporary key sheets ff. 245r and 247r together with the `z = +5.13` length-preserving permutation control.
+  - `control.py` (`fr-1600-letters`, order 4, N = 2,000 length-preserving permutations, scoring `60` uniformly at its primary value `di`): real `-2.2081` vs null mean `-2.6020` (sd `0.0754`, max `-2.3729`, **z = +5.22**, `0/2000` exceed).
+  - `docs/_validate.py bongars1594` (`fr-1600-letters`, 149 tokens, 60 types, 2.48 tokens/type): real `-2.231` vs random keys `-2.597` (**z = +4.5**, p = 0.005); shuffled refit is **verdict: `underdetermined`** (z = -1.2) because 60 distinct sign types appear across only 149 tokens (2.48 tokens/type) with 15 multi-word nomenclator phrases, allowing a free refit to reassign long strings. The solution rests directly on the surviving contemporary key sheets ff. 245r and 247r together with the `z = +5.22` length-preserving permutation control.
 
 ## Transcription doubts
 
 - **583r-11 (`60` after cancelled ink blot):** On the cleaned key sheet f. 247r, figure `60` is listed both as syllabary *di* and as an alternate code for *Le Roy* (`Le Roy — 41. 60.`). After `"apporteroit peu de profit a"` and a cancelled blot, the ink shows `60` (blind reader listed `=60/60/=50/50`) — read: `[le Roy]`; checked: image, decode, transcription.
-- **583r-15 (`18 =50 17 cd` = `clege`):** The four signs decode mechanically to `c-le-g-e` (omitting *r* in *clergé* — `"du Pape, de l'Empereur, des cle[r]ge du pays"`), with overline on `=50` noted as `=50/50` by the blind reader and confirmed on enlarged crop — read: `cle[r]ge`; checked: image, decode, transcription.
+- **583r-15 (`cd 25` = `et`):** these two signs stand close together and look like the word *des*; enlarged, they are the sign `cd` (*e*) and the figure `25` (*t*), as at the other places where these signs occur. The line reads *"du Pape, de l'Empereur et cle[r]ge du pays"*. Taken first for plain *des* — read: `et`; checked: image, decode, transcription.
+- **583r-15 (`18 =50 17 cd` = `clege`):** The four signs decode mechanically to `c-le-g-e` (omitting *r* in *clergé*), with overline on `=50` noted as `=50/50` by the blind reader and confirmed on enlarged crop — read: `cle[r]ge`; checked: image, decode, transcription.
 - **583r-37 (`ly cd` = `te`):** Blind reader caught that Bongars wrote `ly` (*t*) before `cd` (*e*) between `po` (*Duc de Wirtenberg*) and `gm` (*Electeur Palatin*), a one-letter transposition for *et* — read: `[et]`; checked: image, decode, transcription.
-- **583r-12 (`ny` before `les offres`):** Visually resembles `29` (*n*) on the low-level strip (flagged by the blind reader), but enlarged crop confirms plain French `ny` matching the parallel `ny` four words later (`"n'egaloit ny les offres de Waldenfels ny la recompanse"`) — read: `ny` (plain French); checked: image, decode, transcription.
+- **583r-12 (`ny` before `les offres`):** Visually resembles `29` (*n*) on the low-level strip (flagged by the blind reader), but enlarged crop confirms plain French `ny` matching the `ny` four words later (`"n'egaloit ny les offres de Waldenfels ny la recompense"`) — read: `ny` (plain French); checked: image, decode, transcription.
+
+## Correction of 2 January 2027
+
+**What was wrong.** The plain French around the cipher, as published here on 31 December 2026 (PR #5341), had not been copied from the page with care: some words were written from the sense, without a mark. Our check at the time covered the cipher signs; the clear text was not compared with the page. The mistake was ours.
+
+**How it was corrected.** A reader who had not seen our text copied both pages from enlarged images, and each difference was settled on the image. This is an independent AI check; no person has compared the readings with the scans.
+
+**How much.** Of about 620 clear words, 13 places differ: 6 in spelling only, 7 with a wrong word, none with a whole phrase that is not on the page.
+
+| Leaf | Published | On the page |
+|---|---|---|
+| 583r | apporteroit | porteroit (*ap* struck out) |
+| 583r | des (as plain French) | the cipher signs `cd 25` = et |
+| 583r | tandis que nous negotieriez | tandis que vous negotieriez |
+| 583r | pour hausser leurs sommes | pour hausser ladite somme |
+| 583v | la bourse commence a me cesser | la bourse commence a me serrer |
+| 583v | si davanture vous veniez | si davanture vous venez |
+| 583v | J. d. b. | monogram J B d B or B d B |
+
+**What it touched.** One wrong clear word touched the cipher: two cipher signs had been left out of the transcription because they were taken for the word *des*. They are now in `transcription.txt`, and the count goes from 141 of 144 words to **142 of 145** (97.9% both times). No cipher value was chosen from a wrong clear word.
 
 ## Remaining gaps
 
-- Recipient identity (unnamed on f. 583r–v) - blocker: needs-physical-access; folio 583r–v is Bongars's retained draft or copy with no address leaf; the recipient is addressed only as *"Monsieur"* and expected at Nancy or in Lorraine during the February 1594 negotiations with Duke Charles III of Lorraine. On the strict count, 141 of 144 cipher words (97.9%) match verbatim with 3 marked holes (`[le Roy]`, `cle[r]ge`, `[et]`), and all 144 of 144 words are understood.
+- Recipient identity (unnamed on f. 583r–v) - blocker: needs-physical-access; folio 583r–v is Bongars's retained draft or copy with no address leaf; the recipient is addressed only as *"Monsieur"* and expected at Nancy or in Lorraine during the February 1594 negotiations with Duke Charles III of Lorraine. On the strict count, 142 of 145 cipher words (97.9%) match verbatim with 3 marked holes (`[le Roy]`, `cle[r]ge`, `[et]`), and all 145 of 145 words are understood.

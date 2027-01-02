@@ -1,0 +1,175 @@
+{
+ "schema_version": 1,
+ "target": "montgomery1887",
+ "title": "Charles H. Montgomery to his wife, Anniston, Alabama, January 1887: a farewell in a reversed alphabet, exhibit in a divorce suit",
+ "documents": [
+  {
+   "id": "exhibit-a",
+   "read": "read",
+   "shelfmark": "Calhoun County, Alabama, Court Records 1835-1901, Montgomery v. Montgomery (in chancery), Exhibit A; FamilySearch, image 837 of 1,544",
+   "date": "28 Jan 1887 (day and year not quite clear)",
+   "year": 1887,
+   "country": "United States",
+   "route": "Charles H. Montgomery -> Key Montgomery",
+   "places": {
+    "from": "Anniston",
+    "to": "unknown"
+   },
+   "language": "English",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "Calhoun County, Alabama, Court Records 1835-1901 (FamilySearch), image 838 of 1,544: \"Translation\"; the key is in pencil on image 837.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 129,
+    "distinct": 20,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "FamilySearch image, enlarged",
+    "image_quality": "good",
+    "notes": "Copied by a reader who had not been given the key or the translation; compared with the translation afterwards."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "The alphabet reversed: a is written z, b is written y.",
+  "symbol_kind": "letters",
+  "distinct_symbols": 20,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "word_division": "kept"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "where": "Calhoun County, Alabama, Court Records 1835-1901 (FamilySearch), image 838 of 1,544: \"Translation\"; the key is in pencil on image 837.",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "known plaintext",
+   "key from archive"
+  ],
+  "attack": "key from archive",
+  "human_role": "Andrew Beling directed the search of court records; AI agents found the sheet, copied and counted it. No person has compared the letters with the image.",
+  "tools": [
+   "decode.py",
+   "replay.py"
+  ],
+  "models": [
+   "AI agents (model not named)"
+  ],
+  "sessions": 3,
+  "first_date": "2026-12-26",
+  "last_date": "2027-01-02"
+ },
+ "solution": [
+  {
+   "date": "2026-12-26",
+   "kind": "access",
+   "what": "Andrew Beling, with AI agents: found by a full-text search of court records for the words \"written in cipher\"; the key, the translation and the evidence lie in the same file.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "transcription",
+   "what": "Andrew Beling, with AI agents: copied from the image by a reader without the key or the translation.",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-02",
+   "kind": "reading",
+   "what": "Andrew Beling, with AI agents: key applied by script: 28 of 31 words exact, three words with one wrong letter each, seen on the image as slips of the writer.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "already solved",
+  "key": "recovered",
+  "method": "read from existing decipherment",
+  "method_basis": "The key and a translation of the whole text are in the court file (images 837 and 838), and the evidence of October 1888 describes the cipher.",
+  "contribution": [
+   "transcription"
+  ],
+  "first_break": false,
+  "fraction_read": 0.903,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "decode.py: 28 of 31 cipher words exact from the key; three words have one wrong letter each (slips of the writer) and count as holes. 22 of 31 without the words that have a doubtful letter.",
+  "verification": [
+   "contemporary decipherment",
+   "key confirms"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "contemporary",
+    "role": "prior solution",
+    "date": "1888",
+    "note": "Key and translation in the court file, by October 1888."
+   },
+   {
+    "who": "ajbeling",
+    "role": "new cipher",
+    "date": "2026-12-26",
+    "note": "Andrew Beling, with AI agents: found in the court records."
+   },
+   {
+    "who": "ajbeling",
+    "role": "transcription",
+    "date": "2026-12-26",
+    "note": "Andrew Beling, with AI agents."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "One wrong letter in each of three words (my, promise, Farewell)",
+    "blocker": "needs-physical-access",
+    "detail": "Slips of the writer, clear on the image; the translation in the file has the right words."
+   }
+  ],
+  "key_file": [
+   "key.tsv"
+  ],
+  "texts": [
+   {
+    "doc": "exhibit-a", "reading_review": {"grade": "A", "by": "PR review of #6187 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2027-01-02", "note": "Read whole. Clear connected English; 28 of 31 words, three slips of the writer."},
+    "label": "Charles H. Montgomery to his wife, January 1887",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "language": "en",
+    "state": "read",
+    "read_share": 0.903,
+    "cipher_words": 31,
+    "holes": 3,
+    "summary": "He tells his wife that he is free from the Tyrant (the morphine habit, as she said in court) by his own treatment, that his fortune is assured and his promise kept, and says farewell for ever.",
+    "note": "28 of 31 words exact; three slips of the writer are marked."
+   }
+  ]
+ }
+}

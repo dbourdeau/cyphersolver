@@ -2,6 +2,7 @@
 
 Status: read. 16 of 17 words as the key gives them; the other has one letter too many (floor for short texts).
 Key state: complete. Playfair, keyword HALCYON, found by Andrew Beling for [oxfords1921](../oxfords1921/NOTES.md).
+Published first by Drew Carlson, with the same key (Zenodo, 11 December 2026, https://doi.org/10.5281/zenodo.25100937); found here on 2 January 2027. Andrew Sabo's reading (issue #4332, 26 December 2026) is a later, separate one.
 
 Military Archives (Ireland), Collins Papers, IE/MA/CP/5/2/1 (c), [PDF p. 100](https://www.militaryarchives.ie/uploads/MAC-002/IE_MA_CP_05_02_01.pdf#page=100). 95 letters in 19 groups, spelled for the telephone ("G for George"). Not in the catalogue. The scan is linked, not copied.
 

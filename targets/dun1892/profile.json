@@ -1,8 +1,43 @@
 {
  "schema_version": 1,
  "target": "dun1892",
- "title": "Edwin Dun, Tokyo, to Augustine Heard, Seoul, telegram of 11 May 1892, in the State Department cipher of 1876",
+ "title": "Edwin Dun, Tokyo, to Augustine Heard, Seoul, telegrams of 1 April and 11 May 1892, in the State Department cipher of 1876",
  "documents": [
+  {
+   "id": "1892-04-01",
+   "read": "read",
+   "shelfmark": "NARA RG 84, Records of Foreign Service Posts, Korea; open-port telegram archive (jeonbo.omeka.net), item 245 (Royal Corean Telegraphs no. 65/1)",
+   "date": "1 April 1892",
+   "year": 1892,
+   "country": "Korea",
+   "route": "Tokyo -> Seoul",
+   "places": {
+    "from": "Tokyo",
+    "to": "Seoul"
+   },
+   "language": "English",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment on the archive page was seen."
+   },
+   "length": {
+    "tokens": 5,
+    "distinct": 5,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription_1892-04-01.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://jeonbo.omeka.net/items/show/245",
+    "image_quality": "good",
+    "notes": "Compared with the image at the review: agrees."
+   }
+  },
   {
    "id": "1892-05-11",
    "read": "read",
@@ -45,7 +80,7 @@
   ],
   "summary": "Code words of the State Department cipher of 1876 (the Red Cipher, J. H. Haswell), each for a phrase. Here the words are sent, in roosevelt1903 and kobe1918 the numbers.",
   "symbol_kind": "letters",
-  "distinct_symbols": 3,
+  "distinct_symbols": 8,
   "diacritics": {
    "used": false
   },
@@ -107,6 +142,12 @@
    "kind": "reading",
    "what": "Reading written; decode.py --check and docs/_replay.py: 3 of 3 code words.",
    "result": "worked"
+  },
+  {
+   "date": "2027-01-02",
+   "kind": "reading",
+   "what": "Telegram of 1 April 1892 (contributor): four of five code words in the same book; sortrays left open. Review: Portrays (44879, Progressing, image 0446) is one letter away and completes the sentence; kept as a hole.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -114,22 +155,29 @@
   "key": "recovered",
   "method": "read after matching with key from external sources",
   "method_basis": "The code book of the sender's own service was matched to the telegram. The same book is the key of roosevelt1903 and kobe1918.",
-  "key_evidence": "NARA T1171 roll 1 (id 417267710): Mandrake 37768, Races 46759, Fructures 30082, all seen on the page images.",
+  "key_evidence": "NARA T1171 roll 1 (id 417267710): Mandrake 37768, Races 46759, Fructures 30082, all seen on the page images. Needer 40654, Rewardless 48632, Rebaters 47152, Fizzle 28962 (contributor, from page images); Portrays 44879 seen at the review.",
   "key_file": [
    "key.tsv"
   ],
   "contribution": [
    "transcription"
   ],
-  "fraction_read": 1.0,
+  "fraction_read": 0.875,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "3 of 3 code words (decode.py --check).",
+  "fraction_read_source": "7 of 8 code words in the two telegrams (decode.py --check).",
   "verification": [
    "key confirms"
   ],
   "provenance": "contributed",
   "credits": [
+   {
+    "who": "hammarlind",
+    "role": "new cipher with solution",
+    "date": "2027-01-02",
+    "note": "Telegram of 1 April 1892: found, transcribed and deciphered except one word (with Muse (Meta AI)); DOI 10.5281/zenodo.25900726, CC BY 4.0.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/6156"
+   },
    {
     "who": "hammarlind",
     "role": "new cipher with solution",
@@ -150,8 +198,36 @@
     "source": "https://jeonbo.omeka.net/items/show/250"
    }
   ],
-  "gaps": [],
+  "gaps": [
+   {
+    "item": "sortrays (1 April)",
+    "blocker": "no-key-material",
+    "detail": "Corrected to Portrays, Progressing, from the code book alone; no clear copy of this telegram is known here."
+   }
+  ],
   "texts": [
+   {
+    "doc": "1892-04-01",
+    "label": "Dun to Heard, Tokyo, 1 April 1892",
+    "transcription": "transcription_1892-04-01.txt",
+    "decryption": "decryption_1892-04-01.txt",
+    "reading": "reading_1892-04-01.md",
+    "language": "en",
+    "state": "read",
+    "cipher_words": 5,
+    "holes": 1,
+    "read_share": 0.8,
+    "cipher_markup": "⟦⟧",
+    "summary": "The negotiations are going well; a report is expected in three weeks.",
+    "note": "4 of 5 code words; one word is corrected from the book alone and is open.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #6156 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2027-01-02",
+     "note": "Two clear sentences; one corrected word."
+    }
+   },
    {
     "doc": "1892-05-11",
     "label": "Dun to Heard, 11 May 1892",

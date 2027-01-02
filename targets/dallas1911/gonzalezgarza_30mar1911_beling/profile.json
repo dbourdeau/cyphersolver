@@ -1,0 +1,176 @@
+{
+ "schema_version": 1,
+ "target": "dallas1911/gonzalezgarza_30mar1911_beling",
+ "title": "Federico González Garza to Francisco I. Madero, El Paso, 30 March 1911, in the clave de Dallas",
+ "documents": [
+  {
+   "id": "mar30",
+   "read": "read",
+   "shelfmark": "Mexico City, CEHM-Carso, CMXV.15.1440.1 (record 8973), page 3 of 5",
+   "date": "30-31 March 1911",
+   "year": 1911,
+   "country": "Mexico",
+   "route": "El Paso -> Chihuahua",
+   "places": {
+    "from": "El Paso, Texas",
+    "to": "Chihuahua"
+   },
+   "language": "Spanish",
+   "pages": 5,
+   "cleartext_in_document": "mostly clear",
+   "length": {
+    "tokens": 74,
+    "distinct": 43,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/CMXV/15/1440/1/CMXV.15.1440.1.0003.jpg",
+    "image_quality": "good",
+    "notes": "Copied twice by AI readers, the second without the first copy. No person has checked it."
+   },
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment known.",
+    "partial": false
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic"
+  ],
+  "symbol_kind": "letters",
+  "distinct_symbols": 81,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "word_division": "partial",
+  "summary": "Each letter is a pair: one of three letters for the row (h/y/ñ, j/p/v, l/q/t), then the letter of the column; three pairs for each letter. Key card \"P.\" of CMXV.16.1557.1, scan 4.",
+  "key_order": "random"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "found": "not found",
+   "used": false,
+   "where": "Printed by José C. Valadés, La Revolución y los Revolucionarios, t. 2 (INEHRM, 2014), pp. 186-187, with the cipher left as it is, apart from a footnote that gives the name Viljoen."
+  },
+  "inputs": [
+   "images",
+   "published key",
+   "cleartext context"
+  ],
+  "attack": "published key",
+  "human_role": "Andrew Beling set the task and the evidence rules. AI agents found the text, copied it twice and applied the key. No person has compared the readings with the images.",
+  "tools": [
+   "decode.py (this folder)",
+   "docs/_replay.py"
+  ],
+  "models": [
+   "AI agents (search, two transcriptions and check)"
+  ],
+  "first_date": "2026-12-29",
+  "last_date": "2027-01-02"
+ },
+ "solution": [
+  {
+   "date": "2027-01-02",
+   "kind": "transcription",
+   "what": "The cipher strings and the clear text round them copied twice.",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-02",
+   "kind": "key from source",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Key card \"P.\" gives 10 of 12 words.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "key": "not applicable",
+  "first_break": false,
+  "key_file": [
+   "key.tsv"
+  ],
+  "contribution": [
+   "transcription"
+  ],
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "seldomphooey",
+    "role": "key or decipherment used",
+    "date": "2026-11-13",
+    "source": "targets/dallas1911",
+    "note": "First rebuilt the key from CMXV.14.1395.1 (issue #520)."
+   },
+   {
+    "who": "dudout",
+    "role": "key or decipherment used",
+    "date": "2026-11-13",
+    "source": "targets/dallas1911",
+    "note": "Pointed out the period key card (issue #520)."
+   },
+   {
+    "who": "ajbeling",
+    "role": "new cipher",
+    "date": "2027-01-02",
+    "note": "Andrew Beling, with AI agents: found the letter in the archive, transcription, reading and translation."
+   }
+  ],
+  "class": "read",
+  "method": "read after matching with key from external sources",
+  "method_basis": "The period key card, not connected with this letter before, was applied unchanged.",
+  "key_evidence": "72 of 74 pairs and 10 of 12 words come out exactly.",
+  "fraction_read": 0.8333,
+  "fraction_read_source": "decode.py: 10 of 12 cipher words exact; the same from the image alone.",
+  "verification": [
+   "key confirms",
+   "historical consistency"
+  ],
+  "gaps": [
+   {
+    "item": "jardín and público, one letter each",
+    "blocker": "needs-physical-access",
+    "detail": "The carbon is clear and has hu for d and he for l. The top copy sent to Madero would show whether the slips were corrected."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "mar30", "reading_review": {"grade": "A", "by": "PR review of #6176 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2027-01-02", "note": "All words fit their clear sentences; two have one supplied letter each. 12 cipher words, 2 holes."},
+    "label": "30 March 1911",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "es",
+    "state": "read",
+    "read_share": 0.8333,
+    "cipher_words": 12,
+    "holes": 2,
+    "floor_used": false,
+    "cipher_markup": "⟦⟧",
+    "summary": "He recommends the Boer general B. F. Viljoen, who knows little Spanish; about 200 men will leave for Ojinaga, with the cannon that citizens of El Paso carried off from a public garden."
+   }
+  ]
+ }
+}

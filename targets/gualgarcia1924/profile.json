@@ -1,0 +1,248 @@
+{
+ "schema_version": 1,
+ "target": "gualgarcia1924",
+ "title": "A. Gual García, Mérida, to President Obregón, 28 August 1924: \"Clave Presidencia con Gobernación\"",
+ "documents": [
+  {
+   "id": "28 Aug 1924",
+   "read": "read",
+   "shelfmark": "El Colegio de México, Biblioteca Daniel Cosío Villegas, Fondo Fernando Torreblanca, 2.10 Telegramas, MX CM_FCE 0009_2_2.10_0795_2_2, PDF p. 20 (clear copies pp. 21-22)",
+   "date": "28 August 1924",
+   "year": 1924,
+   "country": "Mexico",
+   "route": "A. Gual García, Secretary General of Yucatán acting as Governor, Mérida -> Gral. Álvaro Obregón, President",
+   "places": {
+    "from": "Mérida",
+    "to": "Mexico City"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "Two typed clear copies of the President's staff, PDF pp. 21-22."
+   },
+   "length": {
+    "tokens": 90,
+    "distinct": 34,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://repositorio.colmex.mx/concern/archival_documents/hq37vq84x",
+    "image_quality": "good",
+    "notes": "Two copies, the second without sight of the first, the key or a reading (transcription_second.txt, doubts.tsv)."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic"
+  ],
+  "summary": "Number disk: 01-26, 27-52, 53-78 and 79-00 each carry the alphabet A-Z, shifted so that 01 = O, 27 = T, 53 = R, 79 = U. Clear words stand between the cipher passages.",
+  "symbol_kind": "digits",
+  "distinct_symbols": 34,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "partly alphabetical",
+  "word_division": "none",
+  "digit_groups": {
+   "width": "2",
+   "separation": "dots"
+  }
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "found": "before attempt",
+   "used": true,
+   "where": "Typed clear copies of the time in the same file, PDF pp. 21-22. On 27 December 2026 another session of this project had opened the whole August 1924 file, the clear copies included (not posted). It noted the heading, the sender and where the clear copies are, and made no key. The session that solved the telegram, on 1-2 January 2027, had read those notes. It opened the clear copies only after it had frozen the first three bands."
+  },
+  "inputs": [
+   "images",
+   "cleartext context"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Andrew Beling set the task and the rules. An AI agent downloaded the file in his own browser, with his leave. AI agents copied the telegrams, found the keys, tested them and wrote the folder. No person has compared the readings with the scans.",
+  "tools": [
+   "targets/gualgarcia1924/decode.py",
+   "docs/_replay.py",
+   "docs/_validate.py",
+   "targets/gualgarcia1924/solve.py"
+  ],
+  "models": [
+   "claude-opus-5-6"
+  ],
+  "first_date": "2027-01-01",
+  "last_date": "2027-01-02"
+ },
+ "solution": [
+  {
+   "date": "2026-12-27",
+   "kind": "access",
+   "what": "An AI agent downloaded the August 1924 PDF in Andrew Beling's own Chrome browser, with his permission.",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "transcription",
+   "what": "Two copies of the 90 numbers: no difference.",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "solver",
+   "what": "solve.py: all 26^4 settings. Best -2.283 (14, 19, 17, 20), best of 20 shuffles -3.668. The fourth shift is not settled by the numbers.",
+   "result": "worked",
+   "technique": [
+    "exhaustive search",
+    "language-model scoring"
+   ]
+  },
+  {
+   "date": "2027-01-02",
+   "kind": "verification",
+   "what": "Bands 1-3 frozen, band 4 left blank; then the clear copies on pp. 21-22 opened: same text. Band 4 set from embarcación.",
+   "result": "worked",
+   "technique": [
+    "plaintext matching"
+   ]
+  },
+  {
+   "date": "2027-01-02",
+   "kind": "reading",
+   "what": "decode.py --check: 12 of 15 cipher words straight from the key, 15 of 15 with the clear text of the time.",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-02",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Statistical validation (docs/_validate.py): 90 tokens, 34 types, es-modern order 4: reading -2.189 per letter; random keys -5.317 (z 6.5); key annealed onto shuffled ciphertext best -2.338 (mean -2.439, z 3.1); annealer on the real text -2.163. Verdict: pass.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "already solved",
+  "key": "recovered",
+  "first_break": false,
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "The shifts of the first three bands come from the 90 numbers alone (solve.py) and were frozen before the clear copies were opened. The numbers do not settle the fourth band, which is used twice only (85, 86): the frozen key left it blank. It was set afterwards, with the clear copies open.",
+  "key_file": "key.tsv",
+  "key_evidence": "Best setting -2.283, best of 20 shuffles -3.668. The three frozen bands give 11 of the 15 words letter for letter; the clear copies have the same text.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 1.0,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "decode.py --check: 15 of 15 cipher words, 12 of them straight from the key and 3 with a slip that the clear text of the time shows. With only the shapes the first copy preferred: 12 of 15. Key words that hold no doubtful shape: 12.",
+  "verification": [
+   "contemporary decipherment",
+   "key confirms",
+   "statistical test"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "ajbeling",
+    "role": "new cipher with solution",
+    "date": "2027-01-02",
+    "note": "Andrew Beling, with AI agents: found the file, two copies, key, tests, reading, translation."
+   },
+   {
+    "who": "contemporary",
+    "role": "prior solution",
+    "date": "1924",
+    "note": "Typed clear copies of the time in the same file, PDF pp. 21-22."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "The letters that differ from the key",
+    "blocker": "needs-physical-access",
+    "detail": "They are typed so on the only known copy. The sending form, or the sender's own copy, would show whose slip each one is. Neither was found in the files seen."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "28 Aug 1924", "reading_review": {"grade": "A", "by": "PR review of #6177 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2027-01-02", "note": "Plain Spanish telegram; cipher and clear words make one text, and a clear text of the time agrees. 15 cipher words, 0 holes."},
+    "label": "28 Aug 1924, 28 August 1924",
+    "state": "read",
+    "language": "es",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "contemporary": "contemporary.txt",
+    "summary": "Governor Iturralde sailed yesterday for Mexico City to deal with State business with the President; he had not gone before for want of a ship.",
+    "cipher_words": 15,
+    "holes": 0,
+    "read_share": 1.0,
+    "clear_markup": "{}",
+    "note": "Known in clear at the time. 12 of 15 words straight from the key, 3 more with a slip that the clear text of the time shows."
+   }
+  ],
+  "notes": "No first reading is claimed. No image in the repository; the scan is linked.",
+  "parts": [
+   {
+    "label": "bands 1-3 (01-78)",
+    "method": "key recovered from ciphertext-only",
+    "extent": "complete"
+   },
+   {
+    "label": "band 4 (79-00), two numbers",
+    "method": "key recovered based on adjacent plaintext",
+    "extent": "complete"
+   }
+  ],
+  "validation": {
+   "date": "2027-01-02",
+   "model": "es-modern",
+   "file": "validation.tsv",
+   "tokens": 90,
+   "types": 34,
+   "tokens_per_type": 2.65,
+   "score": -2.189,
+   "nulls": {
+    "random keys": {
+     "n": 200,
+     "mean": -5.317,
+     "sd": 0.478,
+     "max": -4.119,
+     "z": 6.5,
+     "p": 0.005
+    },
+    "shuffled refit": {
+     "n": 6,
+     "mean": -2.439,
+     "sd": 0.081,
+     "max": -2.338,
+     "z": 3.1,
+     "p": 0.1429
+    }
+   },
+   "power": -2.163,
+   "verdict": "pass",
+   "notes": "claimed per-occurrence score -2.022; polyphony 0.022; 0 unread tokens left out; annealer on the real text from random keys reached -2.163"
+  }
+ }
+}

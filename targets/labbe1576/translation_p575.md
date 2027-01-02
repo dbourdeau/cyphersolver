@@ -6,6 +6,6 @@
 
 *(p. 576)*
 
-purse **of the lord of [...]c, who stands beside the Emperor as [Sokollu] Mehmed Pasha stands beside the Turk. An agent of the Fuggers** told me that his masters have resolved **not to disburse another single denier for Spain**. It had been said that **the Emperor** had already **appointed those whom he wished to send to the said Electors** for the matters above, but nothing more has been spoken of it since **the departure of the Ambassador for Prague**; rather it is said that **this affair of Flanders will be referred to the Diet of the Empire**.
+mouth **of the lord of [...]c, who stands beside the Emperor as [Sokollu] Mehmed Pasha stands beside the Turk. An agent of the Fuggers** told me that his masters have resolved **not to disburse another single denier for Spain**. It had been said that **the Emperor** had already **appointed those whom he wished to send to the said Electors** for the matters above, but nothing more has been spoken of it since **the departure of the Ambassador for Prague**; rather it is said that **this affair of Flanders will be referred to the Diet of the Empire**.
 
-I have been told that **Spain** has written **complaining of Schwendi concerning the affairs of Flanders, and that the Emperor's excuses had been accepted regarding the said affairs**.
+I have been told that **Spain** has written here **complaining of Schwendi concerning the affairs of Flanders, and that the Emperor's excuses had been accepted regarding the said affairs**.

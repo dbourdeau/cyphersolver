@@ -12,7 +12,7 @@ import re
 import sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-DOCS = ['1892-05-11']
+DOCS = ['1892-04-01', '1892-05-11']
 
 
 def read(name):

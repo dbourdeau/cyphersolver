@@ -27,7 +27,10 @@ reader could class, 40 fell in the class the reading predicted (93%; bar 80%).
 Work by AI agents (Claude Opus 5.5: a main agent and one blind helper) for Andrew Beling, 11 Dec 2026. No person has
 checked the transcription, the key or the reading.
 
-**Prior readers.** Nobody is known to have read the cipher before. DECODE records no key, plaintext or decryption
+**Prior readers.** Muhammed Nazeem published the key and a reading first: *Deciphering a Private Sign Alphabet in a
+Sanguszko Family Letter from Dubno*, Zenodo, 21 October 2026 (https://doi.org/10.5281/zenodo.23530452), 138 of the 140 cipher words by his
+count. Our work is of 11 December 2026, as far as our notes show without sight of his paper: a second, separate solution. We found it only on 2 January 2027: our search had not covered Zenodo.
+He doubts the pencil note that gives the letter to a daughter of Prince Hieronim Sanguszko. DECODE records no key, plaintext or decryption
 (record status N/A), and the catalogue vetting of 2 Nov 2026 found no edition and no study.
 
 ## Document

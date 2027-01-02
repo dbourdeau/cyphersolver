@@ -1,0 +1,212 @@
+{
+ "schema_version": 1,
+ "target": "katfia1908",
+ "title": "Telegram on the Katfia rebels, Khartoum to Cairo, 26 September 1908 (Durham, HIL/64/214)",
+ "documents": [
+  {
+   "id": "HIL-64-214",
+   "read": "read",
+   "shelfmark": "Durham University Library, Abbas Hilmi II papers, HIL/64/214 (telegram no. 1054)",
+   "year": 1908,
+   "date": "26 September 1908",
+   "country": "Anglo-Egyptian Sudan",
+   "route": "Khartoum (signed Kanuni) -> Mulki, Cairo",
+   "places": {
+    "from": "Khartoum",
+    "to": "Cairo"
+   },
+   "language": "English",
+   "pages": 1,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "Copy of the telegram in clear, HIL/64/62 and 61 (clear_62.txt)."
+   },
+   "length": {
+    "tokens": 235,
+    "distinct": 24,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://iiif.durham.ac.uk/manifests/trifle/32150/t2/mk/s6/t2mks65hc530/canvas/t2twp988v34s",
+    "image_quality": "good",
+    "notes": "Blind copy of 2 January 2027 by a reader who saw only strips of the cipher lines; compared with three earlier blind copies."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "One letter for one letter; reciprocal alphabet made by folding the row FLAMINGO + unused letters (I and J as one); words run together and cut into groups of five.",
+  "symbol_kind": "letters",
+  "distinct_symbols": 24,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": true
+  },
+  "key_order": "keyword-derived",
+  "word_division": "none"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "where": "Copy in clear in the same file, HIL/64/62 and 61; paired with the cipher by this repository's Durham sweep of November 2026.",
+   "found": "before attempt",
+   "used": false
+  },
+  "inputs": [
+   "images"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Andrew Beling set the task and the evidence rules. AI agents copied the telegram, solved it and ran the checks. No person has compared the letters with the scan.",
+  "tools": [
+   "solve.py (this folder)",
+   "word_key.py (this folder)",
+   "decode.py (this folder)",
+   "docs/_replay.py",
+   "docs/_validate.py"
+  ],
+  "models": [
+   "AI agents (transcription, solution, reading and checks)"
+  ],
+  "first_date": "2026-12-12",
+  "last_date": "2027-01-02"
+ },
+ "solution": [
+  {
+   "date": "2026-12-12",
+   "kind": "hypothesis",
+   "what": "19 values of a separate alphabet from the clear copy laid beside the cipher.",
+   "result": "worked",
+   "technique": [
+    "plaintext matching"
+   ]
+  },
+  {
+   "date": "2026-12-13",
+   "kind": "hypothesis",
+   "what": "FLAMINGO as the keyword of the alphabet made with the clear copy (noted in sudan1914/source).",
+   "result": "worked",
+   "technique": [
+    "key-structure hypothesis"
+   ]
+  },
+  {
+   "date": "2027-01-02",
+   "kind": "transcription",
+   "what": "New blind copy from strips of the cipher lines.",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-02",
+   "kind": "hypothesis",
+   "what": "One-to-one alphabet found by annealing from the letters alone (solve.py): -2.50 per letter, from 8 of 16 starts.",
+   "result": "worked",
+   "technique": [
+    "simulated annealing",
+    "language-model scoring"
+   ]
+  },
+  {
+   "date": "2027-01-02",
+   "kind": "control",
+   "what": "The same letters shuffled reach -3.98 per letter at best in 16 starts.",
+   "result": "worked",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ]
+  },
+  {"date": "2027-01-02", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 192 tokens, 22 types, en-modern order 4: reading -2.114 per letter; random keys -7.37 (z 8.7); key annealed onto shuffled ciphertext best -3.938 (mean -4.087, z 17.0); annealer on the real text -3.357. Verdict: pass.", "result": "worked"},
+  {
+   "date": "2027-01-02",
+   "kind": "hypothesis",
+   "what": "227,485 words tried as keyword on the cipher letters alone (word_key.py): FLAMINGO -2.57 per letter, the next -4.65.",
+   "result": "worked",
+   "technique": [
+    "exhaustive search",
+    "language-model scoring"
+   ]
+  }
+ ],
+ "outcome": {
+  "class": "already solved",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "solve.py and word_key.py use only the cipher letters and an English letter model: a free search gives 19 of 24 letters, and FLAMINGO is first of 227,485 words tried as the keyword. The clear copy was known to us but is not used by either.",
+  "key_evidence": "FLAMINGO scores -2.57 per letter, the next word -4.65. The text agrees with the clear copy of the time.",
+  "key_file": [
+   "key.tsv"
+  ],
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 0.8776,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "43 of 49 cipher words exact (decode.py --check); 38 (77.6%) without a doubtful letter.",
+  "verification": ["key confirms", "contemporary decipherment", "matched control", "statistical test"],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "ajbeling",
+    "role": "solution",
+    "date": "2027-01-02",
+    "note": "Andrew Beling, with AI agents: blind copy, solution from the ciphertext alone, reading and checks."
+   },
+   {
+    "who": "bourdeau",
+    "role": "new cipher",
+    "date": "2026-11-15",
+    "note": "Durham sweep (research/sweep_2026-11-15_wave16_durham): found the telegram and paired it with its clear copy."
+   },
+   {
+    "who": "dudout",
+    "role": "transcription",
+    "date": "2026-11-27",
+    "note": "Brice Dudout, with AI agents: two blind copies, and the finding that the key of 1908-09 does not fit this telegram.",
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/1025"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "the second cipher sheet",
+    "blocker": "no-key-material",
+    "detail": "The sheet is full and unsigned and the clear copy goes on; the Durham sweep did not find a second sheet in HIL/64 or 65."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "HIL-64-214", "reading_review": {"grade": "A", "by": "PR review of #6185 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2027-01-02", "note": "Read whole. Clear connected English; 43 of 49 words."},
+    "label": "HIL/64/214, 26 September 1908",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "language": "en",
+    "state": "read",
+    "read_share": 0.8776,
+    "cipher_words": 49,
+    "holes": 6,
+    "floor_used": false,
+    "summary": "Two of the five rebels not sentenced to death are slaves and will be recommended to mercy; the court will meet again on the five, but will not recommend mercy for the two sentenced to death, who were also charged with murders.",
+    "note": "43 of 49 cipher words exact (decode.py --check); 38 (77.6%) without a doubtful letter."
+   }
+  ],
+  "validation": {"date": "2027-01-02", "model": "en-modern", "file": "validation.tsv", "tokens": 192, "types": 22, "tokens_per_type": 8.73, "score": -2.114, "nulls": {"random keys": {"n": 200, "mean": -7.37, "sd": 0.605, "max": -5.973, "z": 8.7, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -4.087, "sd": 0.116, "max": -3.938, "z": 17.0, "p": 0.1429}}, "power": -3.357, "verdict": "pass", "notes": "claimed per-occurrence score -2.114; polyphony 0.0; 41 unread tokens left out; annealer on the real text from random keys reached -3.357"}
+ }
+}

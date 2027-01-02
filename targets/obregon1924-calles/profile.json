@@ -1,0 +1,250 @@
+{
+ "schema_version": 1,
+ "target": "obregon1924-calles",
+ "title": "President Obregón to General Calles in Hamburg, 23 August 1924: \"C.P. Combinada\"",
+ "documents": [
+  {
+   "id": "23 Aug 1924",
+   "read": "read",
+   "shelfmark": "El Colegio de México, Biblioteca Daniel Cosío Villegas, Fondo Fernando Torreblanca, 2.10 Telegramas, MX CM_FCE 0009_2_2.10_0795_2_2, PDF pp. 9-10 (clear draft p. 8, SP.F.1286)",
+   "date": "23 August 1924",
+   "year": 1924,
+   "country": "Mexico",
+   "route": "Gral. Álvaro Obregón, Chapultepec -> Gral. P. Elías Calles, care of the Mexican Consulate, Hamburg",
+   "places": {
+    "from": "Mexico City",
+    "to": "Hamburg"
+   },
+   "language": "Spanish",
+   "pages": 2,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "Typed draft in clear, SP.F.1286, PDF p. 8, with the words to be enciphered underlined in pencil."
+   },
+   "length": {
+    "tokens": 445,
+    "distinct": 76,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://repositorio.colmex.mx/concern/archival_documents/hq37vq84x",
+    "image_quality": "poor",
+    "notes": "Two copies, the second without sight of the first, the key or a reading (transcription_second.txt, doubts.tsv)."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic"
+  ],
+  "summary": "Two-figure numbers in four bands. 01-26 is A-Z shifted (01 = C), 53-78 is A-Z shifted (53 = N), 80-99 is a third, shorter row, and the 26 numbers 27-52 are blanks put between words.",
+  "symbol_kind": "digits",
+  "distinct_symbols": 76,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": true
+  },
+  "key_order": "partly alphabetical",
+  "word_division": "partial",
+  "digit_groups": {
+   "width": "2",
+   "separation": "mixed"
+  }
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "found": "before attempt",
+   "used": false,
+   "where": "The sender's own clear draft in the same file, PDF p. 8. On 27 December 2026 another session of this project had opened the whole August 1924 file, the clear copies included (not posted). It noted the heading, \"two-digit numbers\" and the place of the clear draft, and made no key. The session that solved the telegram, on 1-2 January 2027, had read those notes. It opened the draft only after it had frozen the key."
+  },
+  "inputs": [
+   "images",
+   "cleartext context"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Andrew Beling set the task and the rules. An AI agent downloaded the file in his own browser, with his leave. AI agents copied the telegrams, found the keys, tested them and wrote the folder. No person has compared the readings with the scans.",
+  "tools": [
+   "targets/obregon1924-calles/decode.py",
+   "docs/_replay.py",
+   "docs/_validate.py",
+   "targets/obregon1924-calles/solve.py"
+  ],
+  "models": [
+   "claude-opus-5-6"
+  ],
+  "first_date": "2027-01-01",
+  "last_date": "2027-01-02"
+ },
+ "solution": [
+  {
+   "date": "2026-12-27",
+   "kind": "access",
+   "what": "An AI agent downloaded the August 1924 PDF in Andrew Beling's own Chrome browser, with his permission.",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "transcription",
+   "what": "Two copies of the 445 numbers: 9 preferred figures differ; 102 places doubtful in one copy or both (doubts.tsv).",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "solver",
+   "what": "solve.py: all 676 settings of the bands 01-26 and 53-78. Best -2.451 (2, 13), next -3.907, best of 20 shuffles -3.802.",
+   "result": "worked",
+   "technique": [
+    "exhaustive search",
+    "language-model scoring"
+   ]
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "reading",
+   "what": "27-52 recognised as blanks between words; ten numbers of 80-99 filled in from the sense.",
+   "result": "worked",
+   "technique": [
+    "contextual inference"
+   ]
+  },
+  {
+   "date": "2027-01-02",
+   "kind": "verification",
+   "what": "Key frozen, then the clear draft on p. 8 opened: same text.",
+   "result": "worked",
+   "technique": [
+    "plaintext matching"
+   ]
+  },
+  {
+   "date": "2027-01-02",
+   "kind": "reading",
+   "what": "decode.py --check: 66 of 74 cipher words straight from the key, 74 of 74 with the clear text of the time.",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-02",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Statistical validation (docs/_validate.py): 444 tokens, 76 types, es-modern order 4: reading -2.422 per letter; random keys -6.573 (z 8.3); key annealed onto shuffled ciphertext best -3.111 (mean -3.189, z 12.9); annealer on the real text -2.402. Verdict: pass.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "already solved",
+  "key": "recovered",
+  "first_break": false,
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "The numbers alone gave the two rows 01-26 and 53-78, that is 52 of the 100 values. The sense gave the rest: 27-52 were seen to be blanks between words, and ten numbers of the row 80-99 took their letters from the words around them. The key was then frozen, before the clear draft on p. 8 was opened.",
+  "key_file": "key.tsv",
+  "key_evidence": "Best of the 676 settings of the two letter bands -2.451, the next -3.907, best of 20 shuffles -3.802. 41 of the 66 words that come out need only the two rows found from the numbers; 25 also need the row filled in from the sense. The clear draft gives the same text.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 1.0,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "decode.py --check: 74 of 74 cipher words, 66 of them straight from the key and 8 with a slip that the clear text of the time shows. With only the shapes the first copy preferred: 63 of 74. Key words that hold no doubtful shape: 25.",
+  "verification": [
+   "independent clear copy",
+   "key confirms",
+   "statistical test"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "ajbeling",
+    "role": "new cipher with solution",
+    "date": "2027-01-02",
+    "note": "Andrew Beling, with AI agents: found the file, two copies, key, tests, reading, translation."
+   },
+   {
+    "who": "contemporary",
+    "role": "prior solution",
+    "date": "1924",
+    "note": "The sender's own clear draft in the same file, PDF p. 8."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "The letters that differ from the key",
+    "blocker": "needs-physical-access",
+    "detail": "They are typed so on the only known copy. The sending form, or the sender's own copy, would show whose slip each one is. Neither was found in the files seen."
+   },
+   {
+    "item": "The values of 79, 81, 85-88, 90-93, 96 and 00",
+    "blocker": "no-key-material",
+    "detail": "These numbers are not used in the only telegram known in this key. Another telegram headed \"C.P. Combinada\" would show them."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "23 Aug 1924", "reading_review": {"grade": "A", "by": "PR review of #6177 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2027-01-02", "note": "Plain Spanish telegram; cipher and clear words make one text, and a clear text of the time agrees. 74 cipher words, 0 holes."},
+    "label": "23 Aug 1924, 23 August 1924",
+    "state": "read",
+    "language": "es",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "contemporary": "contemporary.txt",
+    "summary": "Obregón passes on a message of Dr Dillon, who has seen French and Spanish statesmen and returns to London to put himself at the orders of Calles. He adds his own answer to Dillon.",
+    "cipher_words": 74,
+    "holes": 0,
+    "read_share": 1.0,
+    "clear_markup": "{}",
+    "note": "Known in clear at the time. 66 of 74 words straight from the key, 8 more with a slip that the clear text of the time shows."
+   }
+  ],
+  "notes": "No first reading is claimed. No image in the repository; the scan is linked.",
+  "validation": {
+   "date": "2027-01-02",
+   "model": "es-modern",
+   "file": "validation.tsv",
+   "tokens": 444,
+   "types": 76,
+   "tokens_per_type": 5.84,
+   "score": -2.422,
+   "nulls": {
+    "random keys": {
+     "n": 200,
+     "mean": -6.573,
+     "sd": 0.5,
+     "max": -5.278,
+     "z": 8.3,
+     "p": 0.005
+    },
+    "shuffled refit": {
+     "n": 6,
+     "mean": -3.189,
+     "sd": 0.06,
+     "max": -3.111,
+     "z": 12.9,
+     "p": 0.1429
+    }
+   },
+   "power": -2.402,
+   "verdict": "pass",
+   "notes": "claimed per-occurrence score -2.268; polyphony 0.014; 1 unread tokens left out; annealer on the real text from random keys reached -2.402"
+  }
+ }
+}

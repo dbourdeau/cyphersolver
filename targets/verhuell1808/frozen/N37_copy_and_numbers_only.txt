@@ -1,0 +1,54 @@
+# Blind copy of page.jpg only. C.A. Ver Huell, No 37, Madrid 28 April 1808. "-" after a number = bar over it.
+# Clear: "No 37." / "Madrid den 28 April 1808." / "1372. Exh: 25 Mei. 1808." (receiving office) / "HoogEdelGestrengen Heer." / signed "C:A:VerHuell"
+549 31 721- 445 780- 492 277 28-
+640 242 499- 455- 353 283- 564 690-
+947 294- 583- 720- 775 467 706 323-
+202- 308 624- 736- 577- 628- 710- 537-
+87- 130 550- 88- 951 475 46 346-
+583- 386- 490 659 25 555- 346 792
+820 187 1 552- 270 183 129- 216-
+233- 285 703 216 725 242 220- 823
+246 774- 421 486- 98 518 478- 584-
+468- 294- 340 271- 720- 407- 537- 277-
+368 156- 546- 310 302- 649- 662- 540
+410 549 351
+# Doubtful or odd places (none makes me prefer another figure):
+# line 1, sign 2 "31", sign 3 "721-", line 10 sign 4 "271-", line 12 sign 3 "351": last figure is a 1 with heavy head and foot, a little like a z or 2; same shape as in 421 and 216, and his 2 is different. Read 1.
+# line 6, sign 5 "25": a heavy blot-like stop beside a fainter one; a stray dot, figures clear.
+# line 7, sign 3: a single "1" with a stop, no figure lost before or after it. Certain on the image, but odd as a sign.
+# line 11, sign 4 "310": the 0 is inked over (a correction?); another figure may lie under it. 0 is the best reading; this is the one figure I would call doubtful.
+# line 12, sign 1 "410": the 1 has a dot-like tick above it; not taken as a bar.
+# line 9, signs 3-4: the bar stands over 486, not over 421.
+# bars cover one or two figures of a number, never clearly all three; the length is taken as having no meaning.
+# The same number with and without a bar: 277 / 277-, 346 / 346-, 216 / 216-. Checked again on the enlarged strips.
+NUMBERS ONLY: Ver Huell No 37, Madrid 28 April 1808. Source: page.jpg alone. Counts and tests: analyse.py (20,000 shuffles unless said).
+
+RESULT. No word of the letter can be read from these numbers alone. What follows describes the code; it is not a reading.
+
+1. Counts. 91 signs in 12 lines; 46 barred, 45 plain. Values 1 to 951. 85 different signs if the bar counts, 82 if it does not.
+2. Repeats, each twice, none three times: 549 (signs 1, 90), 242 (10, 62), 294- (18, 74), 583- (19, 41), 720- (20, 77), 537- (32, 79).
+   With and without bar: 277, 346, 216. No pair of neighbouring signs comes back, so there is no repeated phrase to work from.
+   294- .. 720- comes twice within three places (18, 20; 74, 77). A pair repeated within six places turns up in 62% of 5,000 shuffles: chance.
+3. Very flat. My own 91-word test texts on the same news (written for this, one number per word) give 65 equal pairs in French and
+   100 in Dutch (88 words), with "de" 6 and 12 times. The letter has 6 (9 if the bar is ignored) and nothing more than twice.
+   So it is NOT a plain "one number for each word" code with the small words written out. Either common words and syllables have
+   several numbers each, or small words were left out, or a second step changes the numbers. In a rough word model (Zipf), texts
+   as flat as this are 0.1% with one number per common word, 11% with three, 25% with four, 45% with six. Model, not proof.
+4. Size. From the repeats the book behaves like about 680 equally used signs (95% range 310 to 1,860). The top number 951 suggests
+   numbers up to about 1,000, perhaps twice that if the bar makes a second series. The true size cannot be fixed from one letter.
+5. The bar. Half the signs have it. It is not tied to size on average (p 0.59) or to runs (48 like neighbours, 44 expected, p 0.26).
+   The five highest numbers (792, 820, 823, 947, 951) are all plain; barred ones stop at 780 (p 0.03, but noticed after looking, so a
+   hint only). Three numbers occur both ways, so the bar probably changes the meaning (a second column or series) and is not
+   decoration; but it could also mark a homophone, an ending or a null. Not decidable here.
+6. Order. Neighbours are no closer in value than chance (within 10, 25, 50: p 0.91, 0.79, 0.72): no sign of spelling inside small
+   blocks. Last digits are even enough (chi2 9.1 on 9 degrees). Whether the book is alphabetical cannot be seen from the numbers.
+7. Language. Date line ("den"), address ("HoogEdelGestrengen Heer") and the office note are Dutch, so Dutch is the better bet for the
+   text. That comes from the clear words only; the numbers fit French just as well, and a French code book is possible.
+8. Short words or endings. The nine repeated values are the natural candidates, 720-, 294-, 537-, 583-, 549 and 242 first; but two uses
+   each is no evidence of function. 549 near both start and end, and the single "1", are curiosities, not clues.
+9. How much would be needed. An unordered book of 1,000 entries holds about 8,500 bits; at some 4 to 5 spare bits per sign (assumed)
+   that is about 2,000 signs, 20 letters like this. Even a strictly alphabetical book gives only 408 bits of order here (345 if the
+   bar is a second series), against roughly 500 to 640 bits of freedom in 91 words. Many different sensible letters would fit.
+10. GUESS AT THE CONTENT, from history and not from any number: Murat in command in Madrid, the royal family gone or going to
+   Bayonne, the temper of the people, fear of an outbreak. I cannot attach one sign to one word, and I did not try to fit one.
+WHAT WOULD SETTLE IT: the code book, a deciphered letter in the same code, or many more letters in it with some clear text.

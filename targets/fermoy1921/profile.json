@@ -65,9 +65,9 @@
   "first_date": "2026-12-26",
   "last_date": "2026-12-26",
   "prior_solution": {
-   "exists": "no",
-   "found": "not found",
-   "where": "The I.R.A. notes on the sheet say that it was not read. Contributor: repository files and one web search.",
+   "exists": "online",
+   "found": "after reading",
+   "where": "Drew Carlson published this message with the key HALCYON on Zenodo on 11 Dec 2026 (https://doi.org/10.5281/zenodo.25100937); found on 2 Jan 2027. The I.R.A. notes on the sheet say that it was not read. Contributor: repository files and one web search.",
    "used": false
   },
   "inputs": [
@@ -141,8 +141,15 @@
   "provenance": "contributed",
   "credits": [
    {
+    "who": "carlson",
+    "role": "prior solution",
+    "date": "2026-12-11",
+    "note": "Published this message with the key HALCYON first.",
+    "source": "https://doi.org/10.5281/zenodo.25100937"
+   },
+   {
     "who": "sabo",
-    "role": "new cipher with solution",
+    "role": "solution",
     "note": "Finding, transcription, reading and control, with Claude; text CC BY 4.0, code MIT.",
     "date": "2026-12-26",
     "source": "https://github.com/dbourdeau/cyphersolver/issues/4332"

@@ -1,7 +1,7 @@
-# Reading of item 180548 (Letter No. 3, 24 April / 9 May 1876; Shift 16, key_s16.tsv)
+# Reading of item 180548 (Letter No. 3, 27 April / 9 May 1876; Shift 16, key_s16.tsv)
 # Clear text is plain; cipher passages are decoded; every corrected/supplied writer slip is bracketed [...] and counted as a hole.
 
-No 3   Grocka 24 Avr. / 9 Mai 76.
+No 3   Grocka 27 Avr. / 9 Mai 76.
 
 Bien cher Monsieur.
 

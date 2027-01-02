@@ -1,6 +1,10 @@
-# Bertram Philip Sigismund Albrecht graaf van Gronsveld, Dutch envoy at Berlin, October-December 1747: six dispatches in a reconstructed three-series numerical code
+# Bertram Philip Sigismund Albrecht graaf van Gronsveld, Dutch envoy at Berlin, October 1747 to July 1748: nineteen letters in a reconstructed three-series numerical code
 
-Status: already solved (contemporary office clear copies survive in the same folder; the 1747 cipher key itself was absent and the values used across these six letters are reconstructed here from the ciphertexts and clear copies, with split-key cross-dispatch and alphabetical permutation controls).
+Status: already solved (the offices of the time deciphered the letters, and their sheets survive; the key itself is lost and was rebuilt here from the six letters of 1747).
+
+**The letters of 1748 (added 2 January 2027).** Eleven letters and two names in clear letters, of January to July 1748, use the same code: 5,959 numbers. They lie in two places: the Fagel papers, 1.10.29 [inv. 3994](https://www.nationaalarchief.nl/onderzoeken/archief/1.10.29/invnr/3994), and the secret letters of the States General, 1.01.02 [inv. 6687](https://www.nationaalarchief.nl/onderzoeken/archief/1.01.02/invnr/6687). The key made from the letters of 1747, unchanged, gives 2,007 of their 2,311 cipher words (86.8%). All eleven letters had been deciphered by the office at the time; the settled copy of the numbers and what the key gives for it were time-stamped before we opened the office's sheet. The stamps prove those two files and their date; they do not prove the division into words, nor that a sheet was still closed. See "The letters of 1748" below.
+
+What follows first is the work on the six letters of 1747.
 
 **Result.** Count van Gronsveld-Diepenbroick-Impel served as Envoy Extraordinary of the Dutch Republic to Frederick II of Prussia at Berlin during the closing year of the War of the Austrian Succession. Nationaal Archief, The Hague, 1.10.29 (Fagel papers), [inv. 3940](https://www.nationaalarchief.nl/onderzoeken/archief/1.10.29/invnr/3940) holds six enciphered dispatches and postscripts from Berlin to Griffier Hendrik Fagel between 28 October and 28 December 1747 (19 enciphered pages, 4,301 code groups), together with contemporary clear copies made in Fagel's office. Because the original 1747 key sheet does not accompany the folder, we reconstructed the 464 key values used by these six letters (`key.tsv`), ran an initial blind split-key test before opening four held-out clear copies, later re-audited all 19 cipher pages at 3600-px IIIF resolution — including a full blind second copy of the numbers alone across all 15 remaining pages without the key or clear text (`work/blind_second_copy_3600px.txt`), scripted token-by-token comparison against the files, and scan verification of every difference (`work/readers.tsv`) — and verified every reading mechanically (`decode.py --check`, `count.py --check`, and `replay.py`).
 
@@ -16,9 +20,71 @@ Status: already solved (contemporary office clear copies survive in the same fol
 
 Every word containing a clerk slip, omitted letter, omitted caret, extraneous caret, wrong whole-word number, or unvalued code (`slips.tsv`) is bracketed in `*_reading.md` and counted strictly as a hole in `count.py`. On `docs/_replay.py`, all six dispatches reproduce with zero silent departures and zero dropped words.
 
+## The letters of 1748
+
+| letter | scans with cipher | signs (with a value) | words read, 1747 key alone | with other 1748 letters | what it says |
+|---|---|---:|---:|---:|---|
+| 2 January, No. 1 | 3994: 2R to 5R | 1327 (1294) | 402 of 447 (89.9%) | 417 | French and Prussian plans for the spring: Maastricht first, then Stevensweert; Gronsveld would speak with the King in the name of all the allies |
+| 9 January | 3994: 9R | 88 (83) | 29 of 38 (76.3%) | 30 | General Walrave is sent to Stettin to see to the harbour and the fort at the mouth of the Oder |
+| 13 January | 3994: 12R, 13L, 15R | 424 (413) | 156 of 171 (91.2%) | 160 | The King's health slackens the preparations; ships for trade are being built |
+| 19 January, No. 4 | 3994: 17R to 19R | 886 (852) | 334 of 382 (87.4%) | 353 | Two reasons why sending a British plenipotentiary could succeed; a certain La Cueva, who calls himself a nephew of Maupertuis, looks like a French emissary |
+| 29 January, No. 6 | 6687: 272R | 7 (7) | 2 of 2 | 2 | One name in a clear French letter: la Cueva (see 19 January) |
+| 10 February | 6687: 265R | 170 (162) | 54 of 62 (87.1%) | 55 | The King has sent Grumbkow to Weimar and Gotha to get the troops the late Duke of Weimar left |
+| 2 March | 6687: 259R, 260L | 532 (516) | 153 of 177 (86.4%) | 161 | A Dutch soldier, Hermannus Wesendonck, carried off by a Prussian captain in the land of Cleves and sent to Glatz; his wife comes to Gronsveld |
+| 16 April | 3994: 34R to 36L | 453 (429) | 194 of 225 (86.2%) | 206 | The military show is a comedy; only Prussian ships can sail for Spain and France, and passports for them are sold |
+| 23 April | 6687: 276L, 276R, 277L | 518 (497) | 187 of 215 (87.0%) | 196 | The Sea Powers should act on Prussia only together with Russia |
+| 25 June | 6687: 282L, 284R | 236 (231) | 85 of 95 (89.5%) | 87 | The regiments at Berlin must make their field equipage ready and call back the men on leave |
+| 29 June | 6687: 285R, 286L, 288R | 524 (500) | 161 of 201 (80.1%) | 173 | Three Hungarian officers in Prussian pay; where Prussia might strike |
+| undated, to an unnamed recipient (for the Stadtholder) | 3994: 37R to 39L | 788 (750) | 249 of 295 (84.4%) | 256 | Talks with Mardefeld on Ammon, on Waldeck's march and on the three points of his instruction |
+| 7 July | 3994: 75R | 6 (6) | 1 of 1 | 1 | One name in a clear French letter: Andrié |
+| **together** | | **5959 (5740)** | **2007 of 2311 (86.8%)** | **2097 (90.7%)** | |
+
+`count.py` makes the first count; `count_second.py` makes the second, which also uses values found in *other* letters of 1748 (`new_values_1748.tsv`). A value from a letter's own office sheet is never counted for that letter. The second figure is given beside the first and decides nothing. Three places are barred by hand because the value goes against the office's sheet: `^465` on 2 March (260L.03), `^543` in the undated letter, and the last `^240` of 23 April.
+
+**What the test was.** The key of 1747, the scoring program and the rules were fixed and time-stamped at 11:50:49 GMT on 2 January 2027 (`test1748/frozen/MANIFEST.sha256`, `.tsr`), and again at 12:55:50 GMT for the letters in inv. 6687 (`MANIFEST2.sha256`). Then, letter by letter: two readers copied the numbers without a key or a clear text; the differences were settled on the image, without the key; the copy and the output of the key were hashed and stamped (`test1748/frozen/settled/SEAL_*`); only then was the office's sheet opened, and the output was scored against it once.
+
+| letter | stamped (GMT) | fit with the office's sheet | best of 500 shuffled keys |
+|---|---|---:|---:|
+| 13 January | 12:12:28 | 0.856 | 0.424 |
+| 19 January | 12:19:04 | 0.851 | 0.513 |
+| undated | 12:21:52 | 0.806 | 0.378 |
+| 16 April | 12:24:01 | 0.670 | 0.417 |
+| 2 January | 12:28:39 | 0.840 | 0.365 |
+| 9 January | 12:28:40 | 0.663 | 0.115 |
+| 23 April | 13:06:20 | 0.682 whole sheet, 0.810 cipher part | 0.366, 0.414 |
+| 25 June | 13:06:20 | 0.575 whole sheet, 0.769 cipher part | 0.343, 0.279 |
+| 29 June | 13:06:21 | 0.693 whole sheet, 0.747 cipher part | 0.375, 0.351 |
+| 10 February | 13:33:36 | 0.540 whole sheet, 0.629 cipher part | 0.215, 0.236 |
+| 2 March | 13:33:36 | 0.771 whole sheet, 0.791 cipher part | 0.240, 0.230 |
+
+The fit is the cosine of four-letter groups. It is lower for the letters in inv. 6687 and for 16 April because the office's sheet there holds the whole letter, its clear passages too. Against the cipher part only, 16 April gives 0.763 (shuffled keys at most 0.397); that figure was made afterwards, to explain the 0.670.
+
+**What had been seen before.** Small views of scans 1 to 11 of inv. 3994, with lines of the office's sheets for 2 and 9 January, had been looked at before the first stamp. Lines of the sheets of 23 April and 25 June could partly be made out in small views before the second stamp. These four letters are therefore no clean test; the other seven are: 13 and 19 January, 10 February, 2 March, 16 April, 29 June and the undated letter. The letters of 10 February and 2 March were found last; of their sheets only the headings had been seen. `test1748/SEEN.md` gives the order of everything.
+
+**Word division** follows a rule written down before the letters after 13 January were read (`test1748/frozen/divide/RULE.md`). A second reader divided all eleven letters by it from the output of the key alone; their division is the one counted.
+
+**Every counted word against the office's sheets.** Of the words the key gave, 31 were taken back because the office has another word there or none (for example *bevestigen*, where the office has *bezigtigen*). Of the 2,007 words still counted, 2,004 are in the eleven letters and three are the two names (*la Cueva* is two words). Of the 2,004, the office confirms 1,994, apart from spelling and endings; 10 say the same thing in other words (*Sijne Koninglijke Majesteit* for *den Koning van Pruissen* and for *het Hof van Pruissen*, *leveren* for *geeven*, *elk andere* for *malkanderen*). One word still counted goes beyond the written rule for spelling, *pruijssis* for *Pruissisch* on 2 March; without it the count is 2,006. Eight words of 16 April had been filled in from the other letters of 1748 before its sheet was found; all eight are right. For the two names, the office wrote "La Cueva" above the numbers of 29 January; for Andrié there is no sheet.
+
+**Files of the test.** The rule file of the second stamp, `freeze2/RULES.md` (SHA-256 8d017e9fcee2f69b5f43f3c65f9bf81778fad4e1c44061f00144256c1c61a6ab in `MANIFEST2.sha256`), is left out; its SHA-256 stands here, and its rules are these. Two blind copies, settled on the image without the key; then the 1747 key unchanged, scored once against 500 shuffled keys, passed when it is above every one; values from the letters in inv. 3994 only as a second figure. `test1748/rules_gronsveld1753/` holds the two rule files of the sealed tests in `gronsvelt1754/gronsveld1753` (submitted as `gronsveld1753`), Gronsveld's letters of 1753 to 1756; they are not used here and are kept with this test because they belong to the same series of tests.
+
+**New values.** The office's sheets and the numbers left open give 144 numbers a value the key of 1747 lacks or has wrong (`new_values_1748.tsv`). They are kept out of `key.tsv`. Of these, 30 stand in two letters or more and mean the same each time. The 93 that belong to the alphabetical list stand in its order in 96.3% of the pairs with the words of 1747 (1000 shuffles: at most 74.9%; `order_1748.py`). Out of place are ^75, ^278, ^313, ^671, ^731 and ^732.
+
+- `^191`: `key.tsv` has *van den*. In 1748 it stands six times, in each place the office has *des* or the sentence takes it, and it lies between `^190` *der* and `^192` *des*. The value of 1747 looks wrong. `key.tsv` was left as it was sealed, so these words are not counted.
+- `^408`: `key.tsv` has *is*; on 29 June the office has *kan*, which suits its place in the alphabet better.
+- `^778`: `key.tsv` has *geenen*; on 2 March the office has *maenden*, next to `^777` *Maent*.
+- `^543` is *Prins* on 10 February. It fits the undated letter too (39L.02: the King "een Prins van ongemeen doorzigt zijnde", a prince of uncommon insight), where the office wrote only "de Koning van Pruissen van ongemeen doorzigt zijnde". There *een* stays uncounted, because the office does not have it.
+- A plain number and the same number with a roof are two different codes: `239` *Gotha*, `^239` *eenig*; `201` *Hanover*, `^201` *denzelven*; `465` *den Capitein*, `^465` *min*.
+- `^481`: *mijne*, but *mij* in three places.
+- `179` is *t*: open in 1747, it stands for *t* in the undated letter too.
+- A long flat bar over a number (`¯146` *Jaren*, `¯147` *Jaren*, `¯166` *drie*) is a mark of its own, not the roof.
+
+**Where the letter and the office's sheet differ.** On 29 June the letter has *swanger* (pregnant) spelled out, the King's mind being "pregnant" with a design; the office wrote *zwaer* (heavy). On 2 March the numbers give *U Wel Edele Gestrenge* (`^693`) where the office has *van*, and *aldaar* (`^55`) where it has *alwaer*; after "den brief in" the writer seems to have left a word out. On 25 June the office put *(groot)* in round brackets; no number answers to it. On 19 January the numbers give `606` for Spain in *Spagnard*, on 16 April `656` for *Spagne*; both are as written on the image.
+
+**Folder order.** In inv. 3994 the scans are not always in reading order, and the sheet that belongs to a letter can lie before it: 16R and 17L belong to the letter that begins on 17R. The office's sheet for 16 April is not in inv. 3994 but in the States General's papers (6687, 273R to 274R), received on 26 April 1748; the secret resolution of that day names the letter (1.01.02 inv. 4392, scan 166, read there only in the archive's machine text). All other pages of inv. 3994 were read line by line by two readers: no other cipher.
+
 ## How the cipher works
 
-The 1747 Berlin cipher is a numerical homophonic nomenclator in three distinct series (distinct from the later 1754 States General key of `gronsveld1754`). `key.tsv` records only the 464 code values attested across these six letters; the full size of the original 1747 key sheet is not known because the key sheet itself does not survive in `inv. 3940`.
+The 1747 Berlin cipher is a numerical homophonic nomenclator in three distinct series (distinct from the later 1754 States General key of `gronsvelt1754`). `key.tsv` records only the 464 code values attested across these six letters; the full size of the original 1747 key sheet is not known because the key sheet itself does not survive in `inv. 3940`.
 
 | series | notation | entries in `key.tsv` | structure |
 |---|---|---:|---|
@@ -75,6 +141,8 @@ Bertram Philip Sigismund Albrecht graaf van Gronsveld-Diepenbroick-Impel (1715-1
 
 ## Source
 
+The letters of 1748: 1.10.29 inv. 3994 (88 scans) and 1.01.02 inv. 6687 (512 scans), both open scans without sign-in; no images are included. Every scan used is in `sources.tsv`. For 1747:
+
 Nationaal Archief, The Hague, 1.10.29 (Fagel papers), [inv. 3940](https://www.nationaalarchief.nl/onderzoeken/archief/1.10.29/invnr/3940), scans 0001-0045 (open public-domain scans; no images are included here). The exact Nationaal Archief IIIF image URL (`.../full/3600,/0/default.jpg` for all 17 cipher scans and `.../full/1600,/0/default.jpg` for clear-only scans), pixel dimensions, and SHA-256 hash of every downloaded file are recorded in `sources.tsv` and `SHA256SUMS.txt`.
 
 | document | cipher scans (reading order) | contemporary clear copy scans |
@@ -91,6 +159,9 @@ Inv. 3940 also contains a clear letter of 11 November 1747 (scans 0015R-0016R) a
 ## Who deciphered it before
 
 - **The office of Griffier Hendrik Fagel (1747):** contemporary clear copies of all six dispatches survive in `inv. 3940` and are transcribed in `*_clear_copy.txt`.
+- **The same office and that of the States General (1748):** their sheets for the eleven letters of 1748 are in inv. 3994 and in 1.01.02 inv. 6687, and are copied in `1748*_clear_copy.txt`.
+- **Jacob Houtrouw** (writing as Jake Tschakka) worked in 1.01.02 inv. 6685 to 6687 before us for the letters of L. van Marteville (`marteville1742`, issue #5846, 31 December 2026); his pieces in inv. 6687 are scans 90, 177 and 178. They are in another code and are not touched here.
+- For the letters of 1748, no print was found in two web searches aimed at the *Archives de la maison d'Orange-Nassau*, 4th series, and the *Politische Correspondenz*, vol. 6. Neither book was gone through.
 - No printed edition of these six dispatches or reconstruction of the 1747 key was found in a short web search.
 
 ## Transcription doubts
@@ -125,6 +196,8 @@ Four doubtful readings flagged in review remain open between two plausible shape
 - ^344 or ^374 (22L.12, token 10, 1747dec19) - read: ^344; checked: image, decode, transcription; the middle digit shows a triangular crossbar resembling 4 in the blind 3600-px copy (work/blind_second_copy_3600px.txt, P09.12) and zoomed crop, whereas ^374 (ik) fits wil ik in the decode and contemporary clear copy; kept ^344 (hier) as a bracketed slip (wil [ik]) in slips.tsv.
 - ^400 or ^410 (22L.17, token 1, 1747dec19) - read: ^400; checked: image, decode, transcription; the middle digit forms a narrow closed oval resembling 0 in the blind 3600-px copy (work/blind_second_copy_3600px.txt, P09.17) and zoomed crop, though a tight 1 (^410) is also possible; both sit in the alphabetical Konde slot between ^398 klaar and ^415 kunnen; kept ^400 in key.tsv and noted ^410 as the alternative.
 
+The doubtful numbers of 1748 stand in the header of each `1748*_transcription.txt`, with the other shapes the image allows. One number was changed after the stamp: 3R.12 of 2 January, where a figure is written over another. The sealed copy has `^178`; the office's *daerom* sent us back to the image, which also allows `^173`. It is now `^173`, and the word is not counted.
+
 ## What was checked
 
 - All 19 enciphered pages were transcribed and audited on `3600`-px Nationaal Archief IIIF scans (all 17 cipher scans downloaded at `3600,` px; URLs, dimensions, and SHA-256 hashes in `sources.tsv` and `SHA256SUMS.txt`).
@@ -134,6 +207,10 @@ Four doubtful readings flagged in review remain open between two plausible shape
 
 ## Remaining gaps
 
-- 6 unvalued single-occurrence codes (`^88` on 18L.15 for *als voor*, `179` on 42L.12 for *t* in *zedert*, `291` on 41R.15 for *Weenen*, unmarked `312` on 15L.05 for *hebbe* beside `^311 hebbe`, `^567` on 42R.10 for *zo*, and extraneous-caret `^18` on 25R.05 for `18 = n`) - blocker: open-codes; none can be confirmed without the original 1747 key sheet.
+- 1748: 304 cipher words not read by the key of 1747 alone, in brackets in the `1748*_reading.md` files - blocker: open-codes. For nearly all of them the office's sheet gives the word; the clear text is complete in `1748*_clear_copy.txt`. Another letter in the same code, or the code book, would confirm the single values.
+- 3 August 1748: the office's sheet is in 1.01.02 inv. 6687 (293R, 294L; received 13 August), but the letter in numbers was not found. Looked through for it: all 88 scans of inv. 3994, and inv. 6687 from scan 200 to the end (scan 512), the latter in small views - blocker: needs-physical-access.
+- An undated office sheet about Count von Podewils in inv. 3994 (84R to 86R) has no letter in numbers beside it either - blocker: needs-physical-access.
+- The ordinary letters from Prussia to the States General (1.01.02 inv. 6431 to 6434) are not scanned; whether they hold more is not known - blocker: needs-physical-access.
+- 1747: 6 unvalued single-occurrence codes (`^88` on 18L.15 for *als voor*, `179` on 42L.12 for *t* in *zedert*, `291` on 41R.15 for *Weenen*, unmarked `312` on 15L.05 for *hebbe* beside `^311 hebbe`, `^567` on 42R.10 for *zo*, and extraneous-caret `^18` on 25R.05 for `18 = n`) - blocker: open-codes; none can be confirmed without the original 1747 key sheet.
 - 6 caret-series codes written without a caret on 8 open tokens (`455` three times on 17R.12, 18L.05, 29L.10; `206` on 14R.05; `236` on 31R.07; `337` on 28R.17; `388` on 42R.04; `396` on 42L.01), plus 3 caret-series codes written without carets that collide with letter codes (`2` on 18L.07, `64` on 22L.10, `85` on 28R.10) and 34 other bracketed words affected by encipherer slips, omitted letters, or wrong whole-word numbers (52 bracketed words total, catalogued across 48 rows in `slips.tsv`) - blocker: open-codes; the written figures are plain on the 3600-px scans (with 4 doubtful signs noted above), so the intended wording comes from context and the contemporary clear copies.
 - Undated contemporary clear copy concerning Count von Podewils on scans 0033R-0034L of inv. 3940 - blocker: needs-physical-access; no enciphered sheet accompanies this clear copy in the scanned folder.

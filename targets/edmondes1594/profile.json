@@ -88,9 +88,9 @@
  },
  "conditions": {
   "prior_solution": {
-   "exists": "no",
-   "where": "None known. The National Archives SP 78/33 ff. 345-348, 'Edmondes to Burghley, and copy' (9 July 1594), is a different letter of the same day, in clear, with its clerk's copy (read from the copy saved on site at the Library of Congress on 14 November 2026 in State Papers Online, by AI agents in two independent passes; no person has checked it; licensed images not included); no decipherment of 1594 is known. No printed or modern reading of this cipher text found (HMC Salisbury IV, V, XIII, XIV; Birch, Memoirs 1754; Butler, The Edmondes Papers 1913; Tomokiyo, Cryptiana; DECODE). The List and Analysis of State Papers, Foreign Series, Elizabeth I, vol. 5 (list and pp. 236-246) was read and does not summarize this letter; its Brittany section was not seen.",
-   "found": "not found",
+   "exists": "online",
+   "where": "Mark Vladimir Prizmic published the key and a reading of this letter on Zenodo on 26 Oct 2026 (https://doi.org/10.5281/zenodo.23670796), before our work of 14 Nov 2026; found on 2 Jan 2027.",
+   "found": "after reading",
    "used": false
   },
   "inputs": [
@@ -228,6 +228,7 @@
   "provenance": "contributed",
   "class": "not read",
   "key": "partial",
+  "first_break": false,
   "method": "key recovered from ciphertext-only",
   "method_basis": "The shift-set key was recovered from the printed cipher letters alone, with a 1590s English letter model; no decipherment, clear copy or outside key was used, and none is known: SP 78/33 ff. 345-348 is a different letter of the same day, in clear, with its clerk's copy.",
   "contribution": [
@@ -237,7 +238,6 @@
   ],
   "verification": [
    "matched control",
-   "independent verification",
    "historical consistency"
   ],
   "fraction_read": 0.388,
@@ -278,8 +278,15 @@
   },
   "credits": [
    {
+    "who": "prizmic",
+    "role": "prior solution",
+    "date": "2026-10-26",
+    "note": "Published the key (a Caesar shift of seven with substitutes) and a reading, about 97% by his count, first.",
+    "source": "https://doi.org/10.5281/zenodo.23670796"
+   },
+   {
     "who": "ajbeling",
-    "role": "new cipher with solution",
+    "role": "solution",
     "note": "Andrew Beling, with AI agents: lead, transcription from the print, key recovered from the cipher alone, held-out test, reading; a second agent's independent solution and check.",
     "date": "2026-11-14"
    }

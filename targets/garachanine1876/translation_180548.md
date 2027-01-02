@@ -1,6 +1,6 @@
-# English translation of item 180548 (Letter No. 3, 24 April / 9 May 1876)
+# English translation of item 180548 (Letter No. 3, 27 April / 9 May 1876)
 
-No. 3. Grocka, 24 April / 9 May 1876.
+No. 3. Grocka, 27 April / 9 May 1876.
 
 My dear Sir,
 

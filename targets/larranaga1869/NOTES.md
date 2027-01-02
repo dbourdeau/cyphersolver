@@ -2,6 +2,8 @@
 
 Status: **read in part, open avenues** (153 of 173 cipher words = 88.4% exact; 20 words have a corrected, supplied or extra letter (`replay.json` counts 17, without `ca[f]ballos`, `rest[h]stablecer` and the stray `[teue]`); 872 of 879 cipher tokens have a value; 5,000-trial Spanish trigram permutation control: `Z = +8.53`, `0/5000`).
 
+Published first: Mark Vladimir Prizmic put three telegrams of this folder (9867 pp. 134-136, pp. 248-249 and p. 166) on Zenodo on 29 December 2026 (*Twenty-two cipher telegrams of the Mexican War Ministry, 1868-1880*, nos. 1-3, https://doi.org/10.5281/zenodo.25750149). They came here on 1 January 2027; his paper was found on 2 January.
+
 1 January 2027: 5 more telegrams (issues #5896, #5903 and #5905; 5 read), in the section "Five more telegrams in this key, 1867 to 1871". All 8 texts of the folder: 8 read; 461 of 481 cipher words (95.8%).
 
 Class since 1 Jan 2027: **read (at least 75% of the cipher words)**, by the thresholds of README Conventions; the counts are unchanged. Lines that cite the 95% bar are older.

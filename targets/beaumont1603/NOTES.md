@@ -1,5 +1,7 @@
 # Christophe de Harlay, comte de Beaumont to Jacques Bongars, London, 8 February 1603
 
+> **Correction of 2 January 2027.** One word of the plain French around the cipher, as first published here (PR #5341), was not what stands on the page, and a date was given as sure that is doubtful. See "Correction of 2 January 2027" below. The cipher count has not changed.
+
 **Shelfmark:** Bibliothèque nationale de France, Département des Manuscrits, Français 7131, f. 256r–v (Gallica `ark:/12148/btv1b10509420g`, canvases 523–524).
 **Key witness:** Original contemporary key sheet in the same volume, BnF Français 7131, f. 243r (canvas 499; Cryptiana "Bongars collection" no. 16).
 **Address (f. 256v):** *"A Monsieur / Monsieur de Bongars / A Francfort"*.
@@ -64,6 +66,18 @@ In the clear-text closing, Beaumont adds that English operations in Ireland are 
 - **L13 (`esco[n]duict`):** Between `st` (*o*) and `pi3` (*du*), the ink shows `x_b` (*s*) where `til` (*n*) was intended — read: `esco[n]duict`; checked: image, decode, transcription.
 - **L16 (`esp[e]rances`):** The clerk wrote `phi 3 21 4k b til la_x 18` (*esprances*, omitting the second *e*) — read: `esp[e]rances`; checked: image, decode, transcription.
 
+- **Clear date of the letter from Strasbourg (f. 256r line 2):** `[v^er / 6^er] de Janvier`: one figure, a dot and two raised letters. The figure has the same shape as the looped *V* of *Vous* in this line, and could also be a *6*. The raised letters look like *er*, which fits neither *5e* nor *6e*; *er* would fit *premier*, but the figure is not a 1. The day stays open, the 5th or the 6th.
+
+## Correction of 2 January 2027
+
+**What was wrong.** The plain French around the cipher, as published here on 31 December 2026 (PR #5341), had not been compared with the page; our check at the time covered the cipher signs. This is the letter of the group with the fewest mistakes, but the same fault: *"la flotte Comme Je vous ay escript"* was written where the page has *"la flotte dont Je vous ay escript"*. The mistake was ours.
+
+**How it was corrected.** A reader who had not seen our text copied the page from enlarged images, and each difference was settled on the image. This is an independent AI check; no person has compared the readings with the scans.
+
+**How much.** Of about 160 clear words, 5 places differ: 3 in spelling only, 1 wrong word (*Comme* for *dont*), and 1 date given as sure that is doubtful (*6e* of January; the figure may be a v, and the raised letters look like *er*). There is no phrase that is not on the page.
+
+**What it touched.** Nothing in the cipher: no value, no word division, no count (86 of 91).
+
 ## Remaining gaps
 
 - Line 12 ink erasure (`?BLOT`, ~2–3 signs inside `son beaufrere en t[..]y et la a la paix`) - blocker: needs-physical-access; a heavy horizontal ink strikethrough in the original manuscript obliterates roughly two to three cipher signs between `8_l` (*t*) and `apx` (*y*), requiring multispectral imaging, physical inspection of BnF Français 7131, f. 256r, or a retained minute of Beaumont's dispatch.
@@ -72,7 +86,7 @@ In the clear-text closing, Beaumont adds that English operations in Ireland are 
 ## Escalation
 
 - [x] siblings: checked neighbouring folios and key sheets in BnF Français 7131 (including f. 243r key sheet no. 16 and Bongars letters in the same volume)
-- [x] clear-pages: checked f. 256r and f. 256v (address leaf) for any contemporary interlinear or separate decipherment; none is present
+- [x] clear-pages: checked f. 256r and f. 256v (address leaf) for a contemporary decipherment; the only trace is three small letters, *p*[*a*] *r o*, above the signs `43 v2 9` at the start of the cipher (f. 256r line 4), which are the key's own values *p r o* in *promect*; nobody had gone further on this leaf
 - [x] known-keys: applied the original contemporary key sheet BnF Français 7131, f. 243r (Cryptiana no. 16), which accounts for every sign on f. 256r
 - [x] print: checked Satoshi Tomokiyo (*Cryptiana*, `bongars.htm`), Desenclos & Vial (2014), and Léon Anquez, *Henri IV et l'Allemagne* (1887); no full printed decipherment found
 - [x] key-rebuild: all 76 non-blotted sign types are directly attested on f. 243r; remaining holes are scribal slips and one obliterated ink blot, not missing key entries

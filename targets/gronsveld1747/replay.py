@@ -1,4 +1,4 @@
-"""Adapter for docs/_replay.py for gronsveld1747 (NL-HaNA 1.10.29 inv. 3940).
+"""Adapter for docs/_replay.py for gronsveld1747 (NL-HaNA 1.10.29 inv. 3940 and 3994).
 
 The cipher does not mark word division (DIVIDED = False). Plain numbers 1-200
 encode letters and digraphs (en, ij); caret numbers ^2-^733 (plus underlined
@@ -22,6 +22,19 @@ DOCS = [
     "1747dec23",
     "1747dec26",
     "1747dec28",
+    "1748jan02",
+    "1748jan09",
+    "1748jan13",
+    "1748jan19",
+    "1748jan29",
+    "1748feb10",
+    "1748mar02",
+    "1748apr16",
+    "1748apr23",
+    "1748jun25",
+    "1748jun29",
+    "1748undated",
+    "1748jul07",
 ]
 
 DIVIDED = False
@@ -32,7 +45,9 @@ SOURCES = {
     "reading": [f"{d}_reading.md" for d in DOCS],
 }
 
-TOKEN_RE = re.compile(r"\{[^}]+\}|[_^]?\d+")
+INWORD = {"1748jan19": ("per", "is", "missa"), "1748apr16": ("e",)}
+
+TOKEN_RE = re.compile(r"\{[^}]+\}|[_^¯]?\d+")
 
 
 def _load_key():
@@ -57,7 +72,8 @@ def mechanical():
             for tok in TOKEN_RE.findall(body):
                 if tok.startswith("{") and tok.endswith("}"):
                     clear = tok[1:-1].strip()
-                    if clear:
+                    # In the 1748 letters clear text stands outside ⟦ ⟧, except pieces inside a cipher word
+                    if clear and (doc_id.startswith("1747") or clear in INWORD.get(doc_id, ())):
                         words.append([(None, clear)])
                 else:
                     val = key.get(tok, None)

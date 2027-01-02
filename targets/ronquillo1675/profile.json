@@ -313,6 +313,12 @@
    "kind": "control",
    "what": "An original key sheet (AGR Brussels, SEG 2560; private images) transcribed twice by AI agents for Brice Dudout and compared with the system A keys: 110 of 138 shared signs agree with the 4028 key (79.7%), 74 of 100 with key.tsv; the bar of 80% fixed in advance was not met, the best other sheet of the bundle has 3 of 86 (PR #5012). Not applied to the letters.",
    "result": "partial"
+  },
+  {
+   "date": "2027-01-02",
+   "kind": "reading",
+   "what": "Letter of 6 April 1675 counted again by Craig Vander Galien (issue #6149) on the frozen transcription: a value counts only if it stands at two or more sure places in the letters of 9 March and 21 June or on the Brussels sheet. Nine words lowered, 38 raised; two words that had been taken off twice came back and one unread word was added. 451 of 611 became 482 of 612 (78.8%); the three letters 2,810 of 3,214 (87.4%). Held at read in part: no look-alike signs compared with the image, the held-out tests missed their bars, the clear copy (images 92-97) not compared. No image was opened.",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -324,10 +330,10 @@
   ],
   "class": "read in part",
   "key": "partial",
-  "fraction_read": 0.865,
+  "fraction_read": 0.874,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "Three letters, cipher words only, sure words only (8 Dec 2026): 6 April 1675 451 of 611 (review recount of 7 Dec 2026); 9 March 1675 1,807 of 2,018 (contributor_vandergalien_4027/count.json, sure_only); 21 June 1675 521 of 584 (contributor_vandergalien_4028/count.json, sure_only). 2,779 of 3,213 = 0.865. Before: 0.738 (6 April alone).",
+  "fraction_read_source": "Three letters, cipher words only, sure words only (2 Jan 2027): 6 April 1675 482 of 612 (issue #6149 and review); 9 March 1675 1,807 of 2,018 (contributor_vandergalien_4027/count.json, sure_only); 21 June 1675 521 of 584 (contributor_vandergalien_4028/count.json, sure_only). 2,810 of 3,214 = 0.874. Before: 2,779 of 3,213 = 0.865.",
   "codes_open": {
    "open": 33,
    "total": 143,
@@ -348,7 +354,7 @@
     "detail": "High-resolution images from the AHN are needed to separate the doubtful sign pairs; then a third pre-registered test on images 90-91 or on the letter of 9 March 1675."
    },
    {
-    "item": "33 codes of the 6 April letter with no value (116, im, J, 60_, c_, 121, 122, 129 ...)",
+    "item": "codes of the 6 April letter with no accepted value (116, J, c_, xe, uu_, Bc, Ho, 71, 20_, of ...)",
     "blocker": "open-codes",
     "detail": "18 values are proposed from context in key_additions.tsv; none is adopted in key.tsv."
    },
@@ -383,6 +389,13 @@
     "note": "letters of 9 March 1675 (catalogue 4027, issue #1479) and 21 June 1675 (catalogue 4028, issue #1480): System A key rebuilt from five deciphered siblings, transcriptions, partial readings and English translations (editions github.com/CraigVG/ronquillo-1675-4027-cipher and -4028-cipher)",
     "source": "https://github.com/dbourdeau/cyphersolver/issues/1479",
     "date": "2026-12-08"
+   },
+   {
+    "who": "vandergalien",
+    "role": "solution",
+    "date": "2027-01-02",
+    "note": "letter of 6 April 1675 counted again with the values of the two later letters and the Brussels sheet: 38 words raised, nine lowered",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/6149"
    }
   ],
   "provenance": "contributed",
@@ -399,11 +412,11 @@
     "translation": "reading_1675-04-06_img88-89_en.md",
     "language": "es",
     "state": "read in part",
-    "read_share": 0.738,
-    "cipher_words": 611,
-    "holes": 160,
+    "read_share": 0.788,
+    "cipher_words": 612,
+    "holes": 130,
     "summary": "Ronquillo answers on the rumoured repudiation of the Queen by Charles II of England; fears the campaign will be lost in delays; sets out a second plan sent to The Hague: the troops of Celle and of the Westphalian circle joined to the Duke of [?Lorraine] for a diversion through Champagne, and 10 to 11 thousand allied men for the Duke of Villahermosa.",
-    "note": "read_share is by words: sure words only; [?word] and the 27 words supplied from key_additions.tsv (19_, uy, 20_, of, L, 76) count as holes (review recount, 7 Dec 2026).",
+    "note": "read_share is by words: sure words only (recount of 2 Jan 2027, issue #6149). Above 75%, held at read in part: no look-alike signs compared with the image, two held-out tests missed, clear copy on images 92-97 not compared.",
     "reading_review": {
      "grade": "B",
      "by": "Claude (Fable 5.2, session of 7 Dec 2026, the session that wrote the reading), for Brice Dudout",

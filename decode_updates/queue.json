@@ -9690,11 +9690,11 @@
    "records": {
     "R9660": {
      "decode_status": "Non-decrypted",
-     "proposed": "Partially decrypted",
-     "note": "Sessa to Charles V, 'En Sesa a xx de hebrero de 1523' (RAH 9/27 ff. 141-147). Cipher is the Sessa-Charles V nomenclator of 1523-25; about 57% of the cipher read with it; about 150 code groups still open.",
+     "proposed": "Decrypted",
+     "note": "Sessa to Charles V, 'En Sesa a xx de hebrero de 1523' (RAH 9/27 ff. 141-147). Cipher is the Sessa-Charles V nomenclator of 1523-25. Deciphered by Mikael Hammarlind (cyphersolver issue #5901): 1,702 of 1,990 cipher words. Transcription of ff. 141v-146v by Brice Dudout. HOLD: do not send this part until the contributor agrees.",
      "reading": [
       {
-       "file": "targets/sessa1523/reading_r9660.txt"
+       "file": "targets/sessa1523/R9660_reading.md"
       }
      ],
      "sent": false
@@ -25837,7 +25837,7 @@
   },
   "dun1892": {
    "writeup": "https://cyphersolver.com/koreatelegrams1892.html",
-   "skip": "No DECODE record is named in the notes, and DECODE was not searched. HOLD: do not send until the contributor agrees (#6094, Mikael Hammarlind)."
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched. HOLD: do not send until the contributor agrees (#6094, #6156, Mikael Hammarlind)."
   },
   "escudero1911": {
    "writeup": "https://cyphersolver.com/ahsedena1914.html",
@@ -25855,7 +25855,7 @@
   },
   "meserve1900": {
    "writeup": "https://cyphersolver.com/koreatelegrams1892.html",
-   "skip": "No DECODE record is named in the notes, and DECODE was not searched. HOLD: do not send until the contributor agrees (#6089, #6090, #6134, Mikael Hammarlind)."
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched. HOLD: do not send until the contributor agrees (#6089, #6090, #6134, #6144, #6152, #6154, #6160, #6163, #6198, Mikael Hammarlind)."
   },
   "monluc1573": {
    "writeup": "https://cyphersolver.com/monluc1573.html",
@@ -25927,6 +25927,104 @@
   },
   "bunkerhill1899": {
    "skip": "No DECODE record is named in the notes, and DECODE was not searched. HOLD: do not send until the contributor agrees (#6083, mikaelhammarlind)."
+  },
+  "alvarotti1547": {
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched. HOLD: do not send until the contributor agrees (#6183, Andrew Beling)."
+  },
+  "benessa1530": {
+   "writeup": "https://cyphersolver.com/benessa1530.html",
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched. HOLD: do not send until the contributor agrees (#6182, Andrew Beling)."
+  },
+  "brienne1700": {
+   "writeup": "https://cyphersolver.com/brienne1700.html",
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched. HOLD: do not send until the contributor agrees (#6153, Mikael Hammarlind)."
+  },
+  "calmette1753": {
+   "skip": "DECODE has the code book (record 2836), not these letters. HOLD: do not send until the contributor agrees (#6190, Andrew Beling)."
+  },
+  "carrillo1924": {
+   "skip": "The contributor’s search of DECODE, if any, is not stated; not searched again by us. HOLD: do not send until the contributor agrees (#6177, Andrew Beling)."
+  },
+  "claveria1848": {
+   "skip": "The contributor’s search of DECODE, if any, is not stated; not searched again by us. HOLD: do not send until the contributor agrees (#6186, Andrew Beling)."
+  },
+  "dillon1924": {
+   "skip": "The contributor’s search of DECODE, if any, is not stated; not searched again by us. HOLD: do not send until the contributor agrees (#6177, Andrew Beling)."
+  },
+  "esneval1586": {
+   "writeup": "https://cyphersolver.com/esneval1586.html",
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched. HOLD: do not send until the contributor agrees (#6140, Alex4DB)."
+  },
+  "ferreira1924": {
+   "skip": "The contributor’s search of DECODE, if any, is not stated; not searched again by us. HOLD: do not send until the contributor agrees (#6177, Andrew Beling)."
+  },
+  "filipinas1897": {
+   "writeup": "https://cyphersolver.com/filipinas1897.html",
+   "skip": "Not in DECODE as far as the contributor knows (DECODE was not searched). HOLD: do not send until the contributor agrees (#6169, Andrew Beling)."
+  },
+  "filipinas1897civil": {
+   "writeup": "https://cyphersolver.com/filipinas1897.html",
+   "skip": "Not in DECODE as far as the contributor knows (DECODE was not searched). HOLD: do not send until the contributor agrees (#6169, Andrew Beling)."
+  },
+  "gualgarcia1924": {
+   "skip": "The contributor’s search of DECODE, if any, is not stated; not searched again by us. HOLD: do not send until the contributor agrees (#6177, Andrew Beling)."
+  },
+  "iturralde1925": {
+   "skip": "The contributor’s search of DECODE, if any, is not stated; not searched again by us. HOLD: do not send until the contributor agrees (#6177, Andrew Beling)."
+  },
+  "karolyi1705": {
+   "writeup": "https://cyphersolver.com/karolyi1705.html",
+   "skip": "No DECODE record: the contributor found none. HOLD: do not send until the contributor agrees (#6206, Gábor Gyurák)."
+  },
+  "katfia1908": {
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched. HOLD: do not send until the contributor agrees (#6185, Andrew Beling)."
+  },
+  "kiautschaupostcard1899": {
+   "writeup": "https://cyphersolver.com/kiautschaupostcard1899.html",
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched. HOLD: do not send until the contributor agrees (#6168, Andrew Beling)."
+  },
+  "limantour1893_caslob": {
+   "writeup": "https://cyphersolver.com/limantour1893_caslob.html",
+   "skip": "CEHM-Carso telegrams; no DECODE record is known (not searched in this round). HOLD: do not send until the contributor agrees (#6197, #6201, Feng-Yi (Hamilton) Wang)."
+  },
+  "macdonald1891_galt": {
+   "writeup": "https://cyphersolver.com/macdonald1891_galt.html",
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched. HOLD: do not send until the contributor agrees (#6158, Mikael Hammarlind)."
+  },
+  "malpilspostcard1917": {
+   "writeup": "https://cyphersolver.com/malpilspostcard1917.html",
+   "skip": "DECODE was not searched for this card. HOLD: do not send until the contributor agrees (#6171, Andrew Beling)."
+  },
+  "meyer1797": {
+   "skip": "The contributor’s search of DECODE, if any, is not stated; not searched again by us. HOLD: do not send until the contributor agrees (#6188, Andrew Beling)."
+  },
+  "monluc1573b": {
+   "writeup": "https://cyphersolver.com/monluc1573.html",
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched. HOLD: do not send until the contributor agrees (#6139, Alex4DB)."
+  },
+  "montgomery1887": {
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched. HOLD: do not send until the contributor agrees (#6187, ajbeling)."
+  },
+  "nevers1593_gesvres": {
+   "writeup": "https://cyphersolver.com/nevers1593_gesvres.html",
+   "skip": "No DECODE record of BnF fr. 3985 found (2 Jan 2027: 23 of 43 records for \"Nevers\" not opened). HOLD: do not send until the contributor agrees (#6202, Feng-Yi (Hamilton) Wang)."
+  },
+  "obregon1924-calles": {
+   "skip": "The contributor’s search of DECODE, if any, is not stated; not searched again by us. HOLD: do not send until the contributor agrees (#6177, Andrew Beling)."
+  },
+  "orsini1439": {
+   "writeup": "https://cyphersolver.com/orsini1439.html",
+   "skip": "DECODE has no record of this series (checked by the project in November 2026). HOLD: do not send until the contributor agrees (#6170, Andrew Beling)."
+  },
+  "standard1891spiney": {
+   "writeup": "https://cyphersolver.com/standard1891spiney.html",
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched. HOLD: do not send until the contributor agrees (#6172, ajbeling)."
+  },
+  "verhuell1808": {
+   "skip": "The contributor’s search of DECODE, if any, is not stated; not searched again by us. HOLD: do not send until the contributor agrees (#6193, Andrew Beling)."
+  },
+  "zuno1924": {
+   "skip": "The contributor’s search of DECODE, if any, is not stated; not searched again by us. HOLD: do not send until the contributor agrees (#6177, Andrew Beling)."
   }
  }
 }

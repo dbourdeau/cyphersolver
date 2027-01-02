@@ -1,0 +1,184 @@
+{
+ "schema_version": 1,
+ "target": "standard1891spiney",
+ "title": "Personal notice headed UOUIE TQIOEY.— in The Standard (London), 20 June 1891",
+ "documents": [
+  {
+   "id": "1891-06-20",
+   "read": "read",
+   "shelfmark": "The Standard (London), Saturday 20 June 1891, p. 1, col. 2 (personal column, headed UOUIE TQIOEY.—; Newspapers.com image 409757709)",
+   "year": 1891,
+   "date": "20 June 1891",
+   "country": "United Kingdom",
+   "route": "personal notice (To the Spiney)",
+   "language": "English",
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment printed with the notice or found elsewhere."
+   },
+   "length": {
+    "tokens": 211,
+    "distinct": 22,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Newspapers.com scan, image 409757709 (3945 x 4591 px; sources.tsv)",
+    "image_quality": "poor",
+    "notes": "Two AI copies, the second blind. Three letters can be c or e on the scan; they are listed in NOTES.md."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "polyphonic"
+  ],
+  "summary": "Vowels stay; every other letter is written as the next letter of the alphabet, so e, i, o and u each have two values. I is moved on to j, and u to v in two words.",
+  "symbol_kind": "letters",
+  "distinct_symbols": 22,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "word_division": "kept"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "Searched on 2 January 2027: this repository (folders, issues, pull requests), the list of cipher papers on Zenodo, the web, and F. E. Hulme, Cryptography (1898). Not compared: J. Palmer (Tony Gaffney), The Agony Column Codes & Ciphers (2005).",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Andrew Beling set the task and the evidence rules and provided access to Newspapers.com. AI agents found the notice, copied it (the second copy blind), found the key from the ciphertext and ran the checks. No person has compared the letters with the scan.",
+  "tools": [
+   "derive_key.py (this folder)",
+   "decode.py (this folder)",
+   "docs/_replay.py"
+  ],
+  "models": [
+   "AI agents (search, two transcriptions, key, reading and checks)"
+  ],
+  "first_date": "2026-12-29",
+  "last_date": "2027-01-02"
+ },
+ "solution": [
+  {
+   "date": "2026-12-29",
+   "kind": "hypothesis",
+   "what": "Vowels unchanged and consonants moved on by one, seen from the ciphertext.",
+   "result": "worked",
+   "technique": [
+    "language-model scoring"
+   ]
+  },
+  {
+   "date": "2027-01-02",
+   "kind": "transcription",
+   "what": "Careful copy from the scan, and a blind second copy by another AI reader; they differ only in letters that can be c or e.",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-02",
+   "kind": "hypothesis",
+   "what": "75 rules scored alike from the ciphertext alone (derive_key.py): this rule -2.35 per letter, the next best -4.63.",
+   "result": "worked",
+   "technique": [
+    "exhaustive search",
+    "language-model scoring"
+   ]
+  },
+  {
+   "date": "2027-01-02",
+   "kind": "control",
+   "what": "200 random consonant keys with the same freedom between two values: best -4.26, mean -5.34; the rule -2.35 (z 7.0).",
+   "result": "worked",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ]
+  }
+ ],
+ "outcome": {
+  "class": "read",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "The rule was found from the ciphertext alone, by scoring 75 simple rules with an English letter model (derive_key.py).",
+  "key_evidence": "One simple rule turns the notice into connected English: 45 of 54 words exact as printed, with three c/e letters taken as e. Random keys with the same freedom do not come near.",
+  "key_file": [
+   "key.tsv"
+  ],
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 0.8333,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "45 of 54 cipher words exact (decode.py --check), with three letters that can be c or e taken as e; 42 of 54 (77.8%) without those three words. Without the cut word mes——m, whose full form is a guess: 44 (81.5%) and 41 (75.9%).",
+  "verification": [
+   "key confirms",
+   "matched control"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "ajbeling",
+    "role": "new cipher with solution",
+    "date": "2027-01-02",
+    "note": "Andrew Beling, with AI agents: found the notice, blind-checked copy, key from the ciphertext alone, reading and checks."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "Rm, me, tedoeu",
+    "blocker": "needs-physical-access",
+    "detail": "Broken or wrong letters in the print as scanned. A better copy of the page might settle them."
+   },
+   {
+    "item": "coou, so (twice), tmihuetu, das, naux",
+    "blocker": "no-key-material",
+    "detail": "Clear on the page; slips. The advertiser's own manuscript would show what was meant."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "1891-06-20", "reading_review": {"grade": "A", "by": "PR review of #6172 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2027-01-02", "note": "Read whole. Clear connected English; 45 of 54 words, 9 holes."},
+    "label": "The Standard, 20 June 1891 (To the Spiney)",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "language": "en",
+    "state": "read",
+    "read_share": 0.8333,
+    "cipher_words": 54,
+    "holes": 9,
+    "floor_used": false,
+    "summary": "The writer asks the Spiney to come and talk, asks that no one try what is probably mesmerism, offers friendship, says that the past is forgotten, and can keep a secret.",
+    "note": "45 of 54 cipher words exact (decode.py --check), with three letters that can be c or e taken as e; 42 of 54 (77.8%) without those three words. Without the cut word mes——m, whose full form is a guess: 44 (81.5%) and 41 (75.9%)."
+   }
+  ],
+  "validation": {
+   "date": "2027-01-02",
+   "verdict": "not applicable",
+   "notes": "Polyphonic key: four letters have two values. derive_key.py --control is the test used instead."
+  }
+ }
+}

@@ -1,0 +1,20 @@
+"""Adapter for docs/_replay.py: key.tsv on transcription.txt against the words between ⟦ ⟧ in reading.md."""
+import os, re, sys
+HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, HERE)
+import decode
+DIVIDED = True
+POLYPHONY = {}
+SOURCES = {'key': 'key.tsv', 'transcription': 'transcription.txt', 'reading': 'reading.md'}
+
+
+def mechanical():
+    return [(d, [[(n, v) for n, _, v, _ in x] for kind, x in items if kind == 'word']) for d, _, items in decode.docs()]
+
+
+def reading():
+    out = {}
+    with open(os.path.join(HERE, 'reading.md'), encoding='utf-8') as f:
+        for block in f.read().split('\n## ')[1:]:
+            out[block.split()[0]] = ' '.join(re.findall(r'⟦(.*?)⟧', block))
+    return out

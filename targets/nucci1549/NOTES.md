@@ -400,7 +400,9 @@ Material of the same series that was not compared, so the gaps above are not "no
 - 413 cc. 626-627: a different figure cipher (figure 1 is 23% and 2 is 15% of all figures there, against 12% and
   6% on 395 c. 130; a peek decode of 626r line 1 gave nonsense, `nucci_round3/peek_626r_L01.txt`). Their
   transcriptions are in `nucci_round3/transcripts/` only because the round-3 manifest hashes them. They are not
-  part of this target and have no entry in the profile. 413 c. 628 may be their decipherment; not tested.
+  part of this target and have no entry in the profile. On 2 January 2027 they became the target
+  [alvarotti1547](../alvarotti1547/NOTES.md) (Andrew Beling, PR #6183): two encipherments of one text, a summary of letters of the
+  Ferrarese ambassador Alvarotti, in a key of their own. 413 c. 628 has the same text in clear.
 - the inventory's other Nucci letter to Pagni, 413 cc. 614-615 (9 Feb 1553), named in the lead's vetting: not opened.
 - other bare figure pieces of the same years whose catalogue entries ask for a comparison with the Nucci table,
   none compared: lead 2330 (Mediceo 426 cc. 159-160, 427 c. 48, 427 c. 237, May-June 1554), catalogue 2328

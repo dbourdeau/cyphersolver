@@ -28,7 +28,7 @@ Every row is scored from a catalogue description; no image was opened.
 
 ## Key leads (bare keys, not rows)
 
-MNL OL P 396 nos. 379 (cipher key, 4 July 1704), 11345 (keys for the Rákóczi ciphers), 10543 (decipherment keys, 4 fols.);
+MNL OL P 396 nos. 379 (listed as a cipher key of 4 July 1704; corrected 2 Jan 2027: it is a message, not a key, issue #6207), 11345 (keys for the Rákóczi ciphers), 10543 (decipherment keys, 4 fols.);
 X 1554 (R 117), Vetter Antal's cipher key and a decipherment fragment, 1848-50; DF 293290 (Giovanni Francesco Oliva and Guidoantonio
 Arcimboldi, cipher key, 27 Feb 1488, addressed to Matthias Corvinus); AAV Segr. Stato Germania vols. 221-222 (1695-1700), deciphered
 nuncio reports (key route for vol. 219 and the Vienna nunciature).

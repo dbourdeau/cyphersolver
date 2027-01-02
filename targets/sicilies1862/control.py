@@ -58,4 +58,4 @@ for k,xs in test:
 observed=sum(score(xs,k) for k,xs in test)
 null=[sum(best(shuffled(xs)) for k,xs in test) for _ in range(250)]
 print('Original pooled score, maximum, ties or better, trials:',observed,max(null),sum(v>=observed for v in null),len(null))
-assert sum(v>=observed for v in null)==2
+assert sum(v>=observed for v in null)==0

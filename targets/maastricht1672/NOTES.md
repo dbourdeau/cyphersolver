@@ -32,6 +32,10 @@ Concrete example (scan 0628L, lines 12–14, setting **`T`** = index 18):
 
 Dated at Zutphen on 9/19 May 1672 — at the outbreak of the *Rampjaar* (Disaster Year) as Louis XIV's army moved toward the Meuse and Rhine — the States General's Deputies in the Field instruct the Deputies inside Maastricht that they have authority to withdraw forty companies of foot (the regiments of Kirkpatrick, Heeswijk, Zuylestein, and Hofwegen, ten companies each) if the French King leads his army past Maastricht toward Holland or Brabant, and will negotiate with the Spanish Netherlands governor, Count Monterey, for their safe passage. All details come directly from scans 0627–0628.
 
+## Correction of 2 January 2027
+
+`reading_nl.md` and `translation_en.md` began with the example in cipher and did not say that the first half of the letter was left out. That half, all in clear, is the criticism described above; it is now given in full, copied from scan 0627 (right) by an AI reader who had not seen our text, and compared with the second copy on scan 0339 (left). The covering letter on scan 0627 (left), Zutphen, 19 May 1672, signed by H. van Gockinga, says that the words were set beside the cipher to spare the reader trouble; it is not given here. No word of the clear text published before was wrong; the cipher numbers and the count are the same. No person has compared the text with the scans.
+
 ## Checks and reproduction
 
 - `python3 targets/maastricht1672/derive_key.py` fits the wheel on the final `T`-setting phrase (*op de securiteyt*, 14 letters) and tests zero-parameter generalization across all 15 earlier disk settings: **143 of 145 letters (98.6%)** match the marginal clear text, versus a mean of **9.5%** (maximum **17.2%**) across 500 shuffled wheels.

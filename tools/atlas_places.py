@@ -9,6 +9,7 @@ for every target whose letters are not drawn by hand, so the atlas follows the p
     python tools/atlas_places.py              # sync docs/atlas.json now
 """
 import json, re, sys, pathlib
+from datetime import date
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 ATLAS = ROOT / 'docs' / 'atlas.json'
@@ -211,6 +212,7 @@ NEW_PLACES = {
     'Oaxaca': [17.0732, -96.7266],  # castro1916: Castro at Oaxaca
     'Durango': [24.0277, -104.6532],  # gonzalez1916: the governor's telegram No. 8 to Obregón, 8 May 1916
     'Quebec': [46.81, -71.21],  # carleton1782
+    'Vancouver': [49.261111, -123.113889],  # vancouver1916, Canadian Geographical Names Database JBRIK
     'Sorel': [46.04, -73.11],  # carleton1782 (Haldimand, 16 Mar 1782)
     'Tacubaya': [19.402, -99.187], 'Amecameca': [19.124, -98.766], 'El Oro': [19.801, -100.131], 'Chalco': [19.262, -98.897],  # especial1918
     'Sabinas Hidalgo': [26.505, -100.182],  # hernandez1891
@@ -257,19 +259,48 @@ def ends_of(d, names):
     return (a, b) if a and b and a != b else (None, None)
 
 
+_MONTH = (r'(?:jan(?:uary)?|feb(?:ruary)?|mar(?:ch)?|apr(?:il)?|may|jun(?:e)?|jul(?:y)?|'
+          r'aug(?:ust)?|sep(?:t(?:ember)?)?|oct(?:ober)?|nov(?:ember)?|dec(?:ember)?)\b\.?')
+_DATED = re.compile(
+    rf'\b(?:(\d{{1,2}})\s+({_MONTH})|({_MONTH})(?:\s+(\d{{1,2}})\b)?)(?:,?\s+(\d{{4}})\b)?'
+)
+
+
+def _day_position(y, month, day):
+    """Use the recorded civil date for ordering, without converting calendar styles."""
+    try:
+        elapsed = (date(y, month, day) - date(y, 1, 1)).days
+    except ValueError:
+        return y + 0.5
+    # Two decimal places can round the last day into the following year.
+    return round(y + elapsed / date(y, 12, 31).timetuple().tm_yday, 4)
+
+
 def year_of(doc):
     y = doc.get('year')
     if not isinstance(y, int): return None
-    d = str(doc.get('date') or '').lower()
-    m = re.search(r'(\d{1,2})\s+([a-z]{3})', d) or re.search(r'([a-z]{3})[a-z]*\.?\s+(\d{1,2})', d)
-    mon = day = None
-    for g in (m.groups() if m else ()):
-        if g.isdigit(): day = int(g)
-        elif g[:3] in MONTHS: mon = MONTHS[g[:3]]
-    if not mon:
-        for k, v in MONTHS.items():
-            if re.search(r'\b' + k, d): mon = v; break
-    return round(y + ((mon or 6) - 1) / 12 + ((day or 15) - 1) / 365, 2) if mon else y + 0.5
+    d = str(doc.get('date') or '').strip().lower()
+    iso = re.match(r'(\d{4})-(\d{2})-(\d{2})\b', d)
+    if iso:
+        year, month, day = map(int, iso.groups())
+        if year == y:
+            return _day_position(y, month, day)
+    # Keep the start of a range unless the profile year selects a later date
+    # (e.g. a December dispatch received in January). A single Old Style date
+    # may use a different year from the profile: keep its recorded month and day.
+    dates = _DATED.findall(d)
+    if dates:
+        day1, month1, month2, day2, _ = next(
+            (m for m in dates if not m[4] or int(m[4]) == y), dates[0])
+        return _day_position(y, MONTHS[(month1 or month2)[:3]], int(day1 or day2 or 15))
+    # Older catalogue entries use spellings such as "28 Novembris".
+    m = re.search(r'\b(\d{1,2})\s+([a-z]{3})', d)
+    if m and m[2] in MONTHS:
+        return _day_position(y, MONTHS[m[2]], int(m[1]))
+    for prefix, month in MONTHS.items():
+        if re.search(r'\b' + prefix, d):
+            return _day_position(y, month, 15)
+    return y + 0.5
 
 
 def profiles():

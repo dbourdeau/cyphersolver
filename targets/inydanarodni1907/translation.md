@@ -1,5 +1,17 @@
 # English translation
 
+## 7 May 1907
+
+[D.] or [j.], always. Please send from Náchod [r. bal., perhaps a registered parcel], address Miss Marie Veřichová, Prague, Rudolf Embankment, Teachers' Institute. [..] m[y] answer, [be] well.
+
+## 21 May 1907
+
+Jaroměř. Josef Tichý, collect it. [..] my d[ear], a meeting is impossible now. [Be] happy.
+
+## 25 May 1907
+
+Sent from elsewhere to Pillerová, Prague, Kampa thirty-three. [Prv.] is ill.
+
 ## 1 June 1907
 
 Two letters, my Alois. Mark: Josef Tichý, Jaroměř. My postcard went from Jaroměř. Pillerová, Kampa thirty-three.
@@ -27,3 +39,7 @@ When you get the letter, answer to the newspaper office, Jos. Tichý. Write to m
 ## 27 July 1907
 
 Beloved, not one letter. Fetch it. Send to Miss Pilerová, thirty-three. I am crushed.
+
+## 28 July 1907
+
+Wednesday noon from Skalice, Slatiňany. Write [in] Národní listy which line from Hradec, where you will get on with [your] mother. [Kat.] in second class, a scarf from the window. Write to me, Jan Novák, "Politika".

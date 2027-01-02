@@ -1,0 +1,166 @@
+{
+ "schema_version": 1,
+ "target": "filipinas1897civil/clave17",
+ "title": "To the civil governor of Batangas, 28 August 1897, one telegram headed \"M en 17\", read",
+ "documents": [
+  {
+   "id": "f6208_im188",
+   "read": "read",
+   "shelfmark": "National Archives of the Philippines, Manila, Spanish documents, Correos; microfilm 1680999 items 1-2, FamilySearch image group 007926208, images 188-189",
+   "date": "28 August 1897",
+   "year": 1897,
+   "country": "Philippines",
+   "route": "Manila -> Batangas",
+   "places": {
+    "from": "Manila",
+    "to": "Batangas"
+   },
+   "language": "Spanish",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 143,
+    "distinct": 21,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "FamilySearch image group 007926208, image 188-189",
+    "image_quality": "fair",
+    "notes": "Copied twice by AI agents, the second time blind; differences settled on enlarged views. 2 numbers marked doubtful. Read in the FamilySearch viewer, free account; no image is included. No person has compared it with the scan."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "Numbers 1 to 28, one for each letter; 24 is u and v. Telling words in cipher, the rest in clear.",
+  "symbol_kind": "digits",
+  "digit_groups": {
+   "width": "1-2",
+   "separation": "mixed"
+  },
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "partly alphabetical",
+  "word_division": "none",
+  "distinct_symbols": 21
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "found": "not found",
+   "used": false,
+   "where": "No earlier reading found in the books, articles, records and repository files listed in PRIOR_ART.md. Not seen: Paterno 1910, Corpuz, Wionzek, Aycart, García Carmona 1894, an article on Capiz in Kasarinlan. DECODE, HCPortal and the military archives in Spain not searched."
+  },
+  "inputs": [
+   "images",
+   "cleartext context"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Andrew Beling set the task and the rules. AI agents found the papers, transcribed them, recovered the keys, tested them and wrote the folder. No person has checked the images or the readings.",
+  "tools": [
+   "decode.py",
+   "FamilySearch full-text search and page viewer"
+  ],
+  "models": [
+   "AI agents (model not named)"
+  ],
+  "first_date": "2027-01-02",
+  "last_date": "2027-01-02"
+ },
+ "solution": [
+  {
+   "date": "2027-01-02",
+   "kind": "transcription",
+   "what": "Two copies by AI agents, the second blind; differences settled on enlarged views or left doubtful.",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-02",
+   "kind": "solver",
+   "what": "The table found from the numbers of the telegram; it does not fit the ring of 38 numbers of filipinas1897civil, by eye, from the cipher alone.",
+   "result": "worked",
+   "technique": [
+    "manual reconstruction"
+   ]
+  },
+  {
+   "date": "2027-01-02",
+   "kind": "verification",
+   "what": "Maintainers: taken out of filipinas1897civil into a folder of its own, because it has its own key. Numbers, key, reading and counts unchanged.",
+   "result": "worked"
+  },
+  {"date": "2027-01-02", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 143 tokens, 21 types, es-modern order 4: reading -2.33 per letter; random keys -6.529 (z 6.8); key annealed onto shuffled ciphertext best -3.414 (mean -3.531, z 9.3); annealer on the real text -2.654. Verdict: pass.", "result": "worked"}
+ ],
+ "outcome": {"validation": {"date": "2027-01-02", "model": "es-modern", "file": "validation.tsv", "tokens": 143, "types": 21, "tokens_per_type": 6.81, "score": -2.33, "nulls": {"random keys": {"n": 200, "mean": -6.529, "sd": 0.62, "max": -4.751, "z": 6.8, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -3.531, "sd": 0.129, "max": -3.414, "z": 9.3, "p": 0.1429}}, "power": -2.654, "verdict": "pass", "notes": "claimed per-occurrence score -2.33; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -2.654"}, 
+  "class": "read",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "The table was found from the numbers of this one telegram.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "verification": ["historical consistency", "statistical test"],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "ajbeling",
+    "role": "new cipher with solution",
+    "date": "2027-01-02",
+    "note": "Andrew Beling, with AI agents: found the telegrams; transcription, keys, readings and translations. Submitted as part of filipinas1897civil (PR #6169)."
+   }
+  ],
+  "key_file": "key.tsv",
+  "gaps": [],
+  "fraction_read": 1.0,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "27 of 27 cipher words exact from the numbers as written with the key file; 25 without a doubtful number.",
+  "texts": [
+   {
+    "doc": "f6208_im188",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #6169 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2027-01-02",
+     "note": "Plain Spanish telegram; cipher and clear words make one text. 27 cipher words, 0 holes."
+    },
+    "label": "sender not named, Manila to Batangas, 28 August 1897",
+    "state": "read",
+    "language": "es",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "reading_section": "## f6208_im188 · 28 August 1897 · Manila to Batangas",
+    "translation": "translation.md",
+    "summary": "Put up to two thousand pesos into letters of payment of the Caja de Depósitos, now at ten per cent: a private deal by official cipher.",
+    "cipher_words": 27,
+    "holes": 0,
+    "read_share": 1.0,
+    "floor_used": false,
+    "cipher_markup": "⟦⟧",
+    "note": "27 of 27 cipher words exact from the key; 25 without a doubtful number."
+   }
+  ]
+ }
+}

@@ -1,6 +1,25 @@
 # Siena, Concistoro 2308 fasc. 2 no. 14 (DECODE R4802): Sienese envoys to the Priori, before 1439
 
-Status: in progress (not read: L01-L26 decoded, not read, verify v8 23 Oct 2026). Earlier: key recovered from the ciphertext alone; 876 of 1,495 cipher tokens (58.6%) in words read as sense, 29.2% more in doubtful words.
+Status: read in part: 232 of 343 cipher words (67.6%) from the image and the key alone (third reading, 2 January 2027). 34 more words (266, 77.6%) rest on a doubtful sign settled by the sentence. The entries below dated 2026 are the history; their figures and "not separable" are superseded.
+
+## Third reading, 2 January 2027
+
+The key is the one this repository recovered from the signs alone on 24 September 2026. What is new is the reading.
+
+- **Image.** DECODE R4802 at its full size (4000 x 2248), contrast levelled, each line cut into enlarged strips. Not in the repository.
+- **Two copies.** `transcripts/no14_v3_copyA.txt` lists every shape the ink allows for a doubtful sign; its maker knew the 2026 key and reading. `transcripts/no14_v3_copyB.txt` was made from the strips and a chart of sign shapes, with no key, language or reading. 1,379 of 1,517 aligned positions agree outright and 25 more share a listed alternative.
+- **The look-alike classes separate.** In nearly all places (copy B keeps both options in 13) the copies tell the curved 9 (a) from the loop on a stem (i) and the barred q (i), and the plain b (c) from the b with a loop (l). The 2026 notes called these inseparable.
+- **Key.** `key14_v3.txt`. Three values are new or changed: small r = b, bar with a dot = e (was f), cross = i (was a). They came from this same text and were not fixed before a test, so they have no independent proof. `test_new_values.py` puts every letter in each place: for the bar with a dot the letter model prefers e; for the cross it puts e just ahead of i, and *noi* and *salvi* decide for i; for the small r it puts b only fifth, and the value rests on whole words (*debito, brieve, liberacione, Bologna, Bindoto*). Without the three values the counts are 220 (64.1%) and 251 (73.2%).
+- **Count.** `count_v3.py` applies the key to `transcripts/no14_v3_words.tsv`. A word cut by a line end is counted once, with the worse status of its halves. S 232 words, every sign clear. D 34, a doubtful sign with its possible shapes listed, settled by the sentence. L 15, a lost sign supplied. O 28, a letter the writer left out or miswrote. U 20 unread. K 12 code signs. C 2 in ordinary script. Only S is in `fraction_read`. `check_reading_v3.py` confirms that the running text and the table agree word for word.
+- **Check.** Independent AI check; no person has compared the readings with the scans. The checker went through the word table on the image and lowered the clear words; a second cold check of text, English and page lowered them again, to the figures above.
+- **Sentence score.** `docs/_check_reading.py` gives 6 of 28 clean sentences (0.21), for which its label is "not a reading". It counts as holes old Sienese spellings that its word list lacks (*conpangia, inpresa, aferma, guera, liberacione, umilemente*). On explicit gaps and queried words alone it is 16 of 28 (0.57). "Read in part" is our judgement from the text of lines 5 to 13 and 16 to 23; lines 1 to 4 have gaps, and lines 14, 15 and 24 to 26 do not hold together. A reader should confirm the class.
+
+**What changed in the content.**
+- Place and month: the subscription reads *i(n) Bolo(n)ga, d-* [sign] *marco*. The signs give *bologa*: the first five letters are clear, the last is faded at the torn edge, and the *n* has no mark. The last word is taken as the month, *março*, because it follows the place, *d-* and one unread sign; the signs alone could also spell the name Marco, as the 2026 notes had it. The earlier "Rome?" came from *roma* in a note the writer added about a sign, and the signatory "Marco" goes with the month. The envoys leave "on the 10th, tomorrow morning", so the day may be 9 March; the sign before *marco* is not read.
+- <7H> is in the field at Forlì (*a ca(m)po a furli*, every sign clear), not at Naples, and an agreement is hoped for.
+- "The three powers" was a misreading of *le v(os)tre potencie*, "your powers".
+- Letters can be sent to Nicolò di Bindotto.
+- The year is still open. It is before the end of 1438 (issue #6010, Mikael Hammarlind). A March with an army before Forlì and Sienese envoys at Bologna is a new test for it; no source was found here that settles it.
 
 22 Oct 2026, reading audit (George Lasry's test: can sentences be built and translated?): **read in part, lines
 L01-L06 only** (424 of about 1,500 tokens, 28%): the envoys arrived safe and are ready to follow the Signoria's
@@ -76,11 +95,11 @@ read**; no line of the letter reads: class **not read**, method not solved (the 
 target is in progress.
 
 ## Remaining gaps
-- L07-L26 decoded, not read (unread runs and queried words in nearly every line; reading audit 22 Oct 2026; b34 partial reading 0.048 / 0.143) - blocker: illegible; small signs at the DECODE resolution, look-alike classes Q/Q4, 8/TH, P/PHI not separable
-- L01-L06 decoded, not read (v8 23 Oct 2026: 0.0 clean sentences, hole rate 0.289) - blocker: illegible; doubtful words rest on look-alike sign classes Q/Q4, 8/TH, P/PHI
-- L08-L26 not re-compared sign by sign with the image in b34 (the Sept second pass did) - blocker: not-attempted
-- code signs <7H>, <Z7>, (420), <13> - blocker: no-key-material; no key sheet in this system in the busta
-- doubtful and unread words (about 40% of 1,495 tokens) and the codes <7H>, <Z7>, (420) - blocker: illegible; small signs at the DECODE resolution, mostly the first lines, lines 13-15 and the subscription; the key itself is recovered
+- unread words lost to stains, holes and blots: the ends of lines 3 to 5 and 14, one word each in lines 16 (*..ciera*) and 19 (*.ara*), part of line 24 - blocker: illegible; two copies at the full size of the DECODE image; a sharper photograph of the right edge, from Siena, would be needed
+- unread groups that are clear on the image but not understood, probably abbreviations: in lines 1, 7, 13, 15, 17, 18, 25 and 26 - blocker: no-key-material; each occurs once or twice, too little to value from the text (20 unread in all with the item above)
+- 15 words with a lost sign and 28 with a letter left out or miswritten by the writer, supplied in the reading and not counted - blocker: illegible; holes, blots and the writer's own slips
+- code signs <7H>, <Z7>, (420), <13> and three single signs in the note of line 24 (12 places) - blocker: no-key-material; no key sheet in this system in the busta
+- the year, the day in March and the senders' names - blocker: needs-physical-access; not in the text read; Concistoro 2406, 2407 and 2410-2412 in Siena are the places to look (issue #6010)
 
 ## Escalation
 - [x] siblings: the whole busta opened (keys R4746-R4789, letters R4790-R4814, R1858); no other piece in this key
@@ -91,3 +110,4 @@ target is in progress.
 - [x] retry: 23 Oct 2026 (b34) R4802 re-fetched, L07-L26 written out and scored, L07 compared on the image
 - [x] retry: re-read sign by sign on the images with the extended key (two passes); doubtful words regraded in the reading files
 - [x] retry (23 Oct 2026, v8): L01-L06 running text scored on explicit holes (0.0); decoded, not read
+- [x] retry (2 January 2027): whole page recopied twice at full size, three sign values settled, every word graded; read in part

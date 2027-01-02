@@ -14,8 +14,9 @@
 // run before "seguro fracaso" yields "NOSOTDSDPHTY" from the present reading.
 // Clear archival punctuation/context identifies the disputed bank contract.
 //
-// 6744 p22: the raw GDNERAL, UIAJE, VIW, QUEMAMA are apparent copying or
-// reception slips. The direction "vía La Quemada" also occurs in p29 in the
+// 6744 p22: QUEMAMA stands in the telegram itself (01 where 10 is needed).
+// GDNERAL, UIAJE and VIW were slips of the first copy made for this replay;
+// the page has 12, 18 and 13 (corrected 2 January 2027). The direction "vía La Quemada" also occurs in p29 in the
 // next day's separate plain dispatch. p37 and coordinated p27 give Abitia's
 // illness and arrangements for his journey.
 // 6249 pp30–35 / No.474: examples are taken across all six parts.
@@ -241,24 +242,24 @@ const samples = [
     "page": 22,
     "key": "enrique",
     "location": "after finalmente",
-    "cipher": "07 16 10 24 12 08 10 20 11 01 09 17 08 13 27 24 23 16 02",
-    "expected": "HADECIDIDOELGDNERAL"
+    "cipher": "07 16 10 24 12 08 10 20 11 01 09 17 08 12 27 24 23 16 02",
+    "expected": "HADECIDIDOELGENERAL"
   },
   {
     "id": 6744,
     "page": 22,
     "key": "enrique",
     "location": "after guion",
-    "cipher": "22 22 19 20 14 07 09 09 14 05 05 24 01 13 25",
-    "expected": "SUUIAJESALIENDO"
+    "cipher": "22 22 18 20 14 07 09 09 14 05 05 24 01 13 25",
+    "expected": "SUVIAJESALIENDO"
   },
   {
     "id": 6744,
     "page": 22,
     "key": "enrique",
     "location": "after mañana domingo",
-    "cipher": "19 08 17 17 14 26 19 24 02 16 01 01",
-    "expected": "VIWLAQUEMAMA"
+    "cipher": "19 08 13 17 14 26 19 24 02 16 01 01",
+    "expected": "VIALAQUEMAMA"
   },
   {
     "id": 6744,
@@ -616,3 +617,36 @@ for (const [id, page, ciphertext, expected] of centauroSamples) {
   console.log(`${url} CENTAURO → ${recovered}`);
 }
 console.log(`${centauroSamples.length} literal CENTAURO spans verified.`);
+
+// Sister keys on the same square, 1927-29 (added 2 January 2027; telegrams in
+// telegrams_1927-29.md). Same rule with another key word: plaintext number =
+// key letter - number + 1. JITO is used the other way: number + key letter - 1.
+// The key words come from the clear texts of the time in the same files.
+const sisterSamples = [
+  ["PERSA", "3f4627664", "1-2", "24 17 07 20 15 14 17 17 05 15 25 24 16 16 10 17 03 11 05 15", "TOMANDOCONSIDERACION"],
+  ["PERSA", "3f4627664", "1-2", "04 24 06 14 07 04 05 17 05 15 24 01 27 27 01 15 24 04 07", "NINGUNACONTESTACION"],
+  ["ADUX", "5h73pz270", "8-9", "26 16 09 06 20 01 18 07 01 23 09 22 20 02 22 22 13 04 06 14 01 05 22 07", "CONSIDERAINDICADOAPLAZAR"],
+  ["ADUX", "5h73pz270", "8-9", "09 27 08 10 10 15 04 21 09 23 19 21 15 11 18 09 07 01 14 21 10 04", "SEÑORPRESIDENTEPUDIERA"],
+  ["PINO", "5h73pz270", "17", "17 23 26 14 10 05 22 16 06 01 26 13 13 05 22 23 17 07 14 27 09 16 14 05 26 15 02 15 02 09 22 01 04 21 23 16 11 18 14 05 17 25 19 16 26 21 26 15 26 05 08 01 04", "ANOCHESALIODEESTACAPITALRUMBOASONORAGRALALVAROOBREGON"],
+  ["PINO", "5h73pz270", "17", "17 25 25 16 25 09 23 27 02 18 05 22 26 01 22 13 09 07 12 08 02 23", "ALPASARPORJURISDICCION"],
+  ["ROCA", "5h73pz270", "18", "27 12 03 25 15 15 22 25 19 04 26 15 26 12 14 10 04 23 26 22 11 13 15 08 01 12 17 24 06 26 09 24 24 08 03 19 19", "SEADEBIDAMENTEPROTEGIDOTRENENQUEVIAJA"],
+  ["GOLA", "5h73pz270", "19", "07 03 24 26 27 12 20 01 23 08 24 25 03 12 20 08 07 14 12 12 26 23 12 17 16 22 27 27 19 16 20 13 21 01 21 01 01 25 12 17 07 05 17 01 16 01 24 27 16 12 06 13 21", "ANOCHESALIODEESTACAPITALRUMBOASONORAGRALALVAROOBREGON"],
+  ["GOLA", "5h73pz270", "19", "15 12 12 25 03 15 04 25 07 04 08 15 14 12 23 10 19 23 08 22 26 13 24 08 16 12 26 24 21 26 18 24 12 08 12 19 07", "SEADEBIDAMENTEPROTEGIDOTRENENQUEVIAJA"],
+  ["LETRA", "5h73pz270", "20", "12 19 06 17 21 08 13 21 08 20 24 02 17 15 09 19 05 19 19 12 04 12 21 08 10 18 20 20 04 01 20 17 08 04 10 12 26 03 19 17 12 21 26 19 10 24 17 20 01 24 06 17 08", "ANOCHESALIODEESTACAPITALRUMBOASONORAGRALALVAROOBREGON"],
+  ["LETRA", "5h73pz270", "20", "20 01 21 16 24 11 24 18 19 16 08 19 01 15 12 21 17 01 15 22 04 02 06 26 10 08 19 17 06 11 18 01 26 11 01 03 05", "SEADEBIDAMENTEPROTEGIDOTRENENQUEVIAJA"],
+  ["JITO", "rx913r916", "12-13", "21 08 21 06 10 20", "CONTRA"],
+  ["JITO", "rx913r916", "12-13", "03 01 10 17 05 22 16 13 22 08", "LICENCIADO"]
+];
+for (const [word, record, pages, cipher, expected] of sisterSamples) {
+  const recovered = cipher.split(" ").map((number, index) => {
+    const k = alphabet.indexOf(word[index % word.length]);
+    const n = Number(number);
+    return alphabet[(word === "JITO" ? k + n - 1 : k - n + 1 + 27) % 27];
+  }).join("");
+  const url = `https://repositorio.colmex.mx/concern/archival_documents/${record}`;
+  if (recovered !== expected) {
+    throw new Error(`${url} p. ${pages} ${word}: expected ${expected}; got ${recovered}`);
+  }
+  console.log(`${url} p. ${pages} ${word} → ${recovered}`);
+}
+console.log(`${sisterSamples.length} literal spans in seven sister keys verified.`);

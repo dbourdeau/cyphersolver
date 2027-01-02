@@ -2,6 +2,8 @@
 
 Status: read (since 30 December 2026; the letter of February was read on 25 December 2026). 171 of 173 cipher words with the clerk's words over the numbers (98.8%). By the code book alone 165 of 173 cipher words over three letters (95.4%): 81 of 83 in the letter of February, 48 of 51 and 36 of 39 in the two of April; read after matching with key from external sources: the code book survives in the Fagel family archive.
 
+2 January 2027: added, a resolution of 20 July 1677 **to** Van Beuningen whose words stand in clear beside the numbers: 119 words, 116 by the code book alone. With it the folder has 290 of 292 cipher words (99.3%); the counts above are those of the three letters ([section below](#a-resolution-of-20-july-1677-to-van-beuningen-added-2-january-2027-ajbeling-with-ai-agents)).
+
 30 December 2026: the letters of 16 and 19 April set to read by the rule of issue #4889 (words written over the cipher at the time count).
 
 Nationaal Archief, The Hague, NL-HaNA 3.01.18 (Fagel) inv. 251, scan 0048, right side: a small sheet laid on a letter of 25 February; its back, with the docket, is on scan 0050, left. In the writer's own hand, Dutch, half in clear and half in code: 129 numbers. Contributed by Jacob Houtrouw (writing as Jake Tschakka), with Claude Opus 5.6, issue #3900, 25 December 2026, CC BY 4.0.
@@ -46,7 +48,7 @@ The Portuguese ambassador has talked with him about peace: the King of France wa
 
 - 5/15 February, line 2, d 561: the book has *verhoogd* (raised); the sense asks for d 861, the King of France - blocker: no-key-material; a slip of the writer.
 - 5/15 February, line 3, 8 22 80 72 62: the book gives *kondi*; the sense asks for *konde* (26 for 62) - blocker: no-key-material; a slip of the writer.
-- None in the two letters of April: the six words the code book does not give stand in clear on the letters that Fagel received (last section, 30 December 2026).
+- None in the two letters of April: the six words the code book does not give stand in clear on the letters that Fagel received (section of 30 December 2026).
 
 ## Escalation
 
@@ -58,6 +60,35 @@ The Portuguese ambassador has talked with him about peace: the King of France wa
 - [x] retry: the two slips compared with the book.
 
 No image is copied here.
+
+## A resolution of 20 July 1677 to Van Beuningen (added 2 January 2027, ajbeling with AI agents)
+
+Status: already solved: the words were written on the same page at the time. No first reading is claimed. New here: the page, its numbers, the comparison with the code book and a date. **The code book was in use by 20 July 1677.** In Feyseel Nur's survey of Van Beuningen's letters ([inv_notes.txt](../beuningen1676/evidence/inv_notes.txt)) the older code still stands on 7 May 1677 and numbers of the new kind first appear on 14/24 August. The book was found and matched to Van Beuningen's letters by Jacob Houtrouw (issue #3900); this section only applies it.
+
+Nationaal Archief, NL-HaNA 1.01.02 (Staten-Generaal) inv. 3967, scans 0069 (right) and 0070 (left): draft of the secret resolution of Tuesday 20 July 1677, answering Van Beuningen's letter from Westminster of the 13th. The clerk underlined what was to go in cipher and set the numbers beside it in the margin: 177 numbers and one line of 16 letters, 119 words. The register copy, inv. 4583 scan 0335, has the whole text in clear.
+
+**What it says.** Charles II has told Van Beuningen that he has sent for Sir William Temple and means to send him to the Prince of Orange about the peace. The States General are very glad: Temple is well disposed to the Republic, and they judge nobody better or fitter for the mission. Van Beuningen is to strengthen the King in this, and to prevent that anyone else, or anyone besides Temple, is given the task. ([Dutch](july1677/reading.md), [English](july1677/translation.md))
+
+**Numbers against words** (`python3 july1677/decode.py`, every word in [july1677/decryption.txt](july1677/decryption.txt)):
+
+| | words |
+|---|---:|
+| cipher words, all known from the draft | 119 |
+| with a value in `key.tsv` and `april1678/key_additions.tsv` as they stood | 53, of which 52 agree with the draft |
+| with the 44 words and the letter alphabet now looked up in the code book (`july1677/key_additions.tsv`) | 119, of which **116 agree (97.5%)** |
+
+"Agree" means the same word; the spelling differs often (*aan*, *aen*), and where the draft abbreviates, its first letters must fit. The three others:
+
+- 69R.17, `c i l i t` gives *bener*, the draft has *beter*: the clerk wrote l (N) for p (T). The l is clear.
+- 69R.19, `164` is *in*, the draft has *nyet* (184 in the book): one figure wrong. The 6 is clear.
+- 69R.10, `159` *Hooght.*, the draft has *hooghgem.* (157 in the book). The last figure is written over another and both of our copies read 9; 7 is possible.
+
+**A second cipher in the same book.** Line 69R.17 is in letters: *l o i k e l p / c i l i t / l u d f*. On the loose sheet of the book (scan 5R) a small letter stands under each capital, above the numbers for it: A = e, B = c, C = d, and so on. With that row the line gives *niemant bener noch* (*niemant beter noch* in the draft). The three letters read so far use only the numbers.
+
+**How it was done.** The numbers were copied from the margin and read with the book, and both were written down and hashed on our own machine, before the words of the draft were read word by word; the page had been seen at small size. A second AI agent copied the numbers from cut-outs of the margin: 177 of 177 the same ([july1677/transcription_second.txt](july1677/transcription_second.txt)). In the line of letters the second copy has n where we read u (*l u d f*) and doubts one c and two of the vowels; the hook over the letter, which this hand sets on its u, and the sense speak for u. No person has compared them with the scans. Searched on 2 January 2027 for an earlier reading: this repository, its issues and pull requests; nothing. Printed editions were not searched.
+
+**Remaining gaps.** None in the text. Whether the three slips stood in the letter that was sent cannot be seen from the draft.
+
 ## Two dispatches of April 1678 (added 29 December 2026, ajbeling with AI agents)
 
 Nationaal Archief **NL-HaNA 1.01.02 (Staten-Generaal) inv. 8590** holds two further bare, unglossed dispatches of Coenraad van Beuningen from Westminster to Grand Pensionary Gaspar Fagel in this same code book (**1.10.29 inv. 1208**), copied into the States General's England correspondence register without interlinear decipherments or accompanying clear copies:
@@ -122,3 +153,7 @@ At the six places where the code book gives another word, the clerk wrote the wo
 - **Correction.** The section of 29 December says that no contemporary decipherment of either letter was found. There is one.
 - **How it was done.** The list of the six holes and the rule for filling them were written and hashed before the pages were read closely; the words the sense asks for were
   already known from this file, so this is not a blind test. AI agents read the glosses on the scans; no person has checked them. No image is copied here.
+
+## Correction of 2 January 2027: clear text of the two letters of April
+
+An AI reader who had not seen our text copied the clear Dutch of both letters again from the register (`inv. 8590`, scans 0023R-0024R and 0037L-0038R). `april1678/1678-04-19_reading.md` began in the middle of the letter and left out 25 lines of clear text that stand before it on scan 0037; they are now given in both languages. Wrong words: *emineren* is *elimineren* on the page; *deze conduite* is *deze ver..... conduite*, where the copyist himself put dots; *geroepen ben* at the end of the first letter: *ben* is not on the scans. *Bourquemaine* is *Bourguemaine*, and *de* was missing before *Secrete besoignes*. The dates, the cipher numbers and the counts are the same. No person has compared the text with the scans. The letter of February was not part of this check.

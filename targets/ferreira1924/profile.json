@@ -1,0 +1,377 @@
+{
+ "schema_version": 1,
+ "target": "ferreira1924",
+ "title": "Consul J. M. Ferreira, San Diego, and President Obregón: three telegrams of August 1924, five alphabets in turn (code words FOPURA, FULIRO, RUFILA)",
+ "documents": [
+  {
+   "id": "no. 393",
+   "read": "read",
+   "shelfmark": "El Colegio de México, Biblioteca Daniel Cosío Villegas, Fondo Fernando Torreblanca, 2.10 Telegramas, MX CM_FCE 0009_2_2.10_0795_2_2, PDF pp. 1-2 (clear copy p. 3)",
+   "date": "15 August 1924",
+   "year": 1924,
+   "country": "Mexico",
+   "route": "Consul Ferreira, San Diego -> Gral. Álvaro Obregón, President",
+   "places": {
+    "from": "San Diego",
+    "to": "Mexico City"
+   },
+   "language": "Spanish",
+   "pages": 2,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "Typed clear copy of the President's staff, PDF p. 3."
+   },
+   "length": {
+    "tokens": 410,
+    "distinct": 26,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://repositorio.colmex.mx/concern/archival_documents/hq37vq84x",
+    "image_quality": "good",
+    "notes": "Two copies, the second without sight of the first, the key or a reading (transcription_second.txt, doubts.tsv)."
+   }
+  },
+  {
+   "id": "SP.F.1007",
+   "read": "read",
+   "shelfmark": "El Colegio de México, Biblioteca Daniel Cosío Villegas, Fondo Fernando Torreblanca, 2.10 Telegramas, MX CM_FCE 0009_2_2.10_0795_2_2, PDF p. 4 (clear draft p. 5)",
+   "date": "16 August 1924",
+   "year": 1924,
+   "country": "Mexico",
+   "route": "Gral. Álvaro Obregón -> Consul Ferreira, San Diego",
+   "places": {
+    "from": "Mexico City",
+    "to": "San Diego"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "Typed clear draft, PDF p. 5."
+   },
+   "length": {
+    "tokens": 54,
+    "distinct": 21,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://repositorio.colmex.mx/concern/archival_documents/hq37vq84x",
+    "image_quality": "fair",
+    "notes": "Two copies, the second without sight of the first, the key or a reading (transcription_second.txt, doubts.tsv)."
+   }
+  },
+  {
+   "id": "no. 18",
+   "read": "read",
+   "shelfmark": "El Colegio de México, Biblioteca Daniel Cosío Villegas, Fondo Fernando Torreblanca, 2.10 Telegramas, MX CM_FCE 0009_2_2.10_0795_2_2, PDF pp. 23-24 (clear copies pp. 25-27)",
+   "date": "30 August 1924",
+   "year": 1924,
+   "country": "Mexico",
+   "route": "Consul Ferreira, San Diego -> Gral. Álvaro Obregón, President",
+   "places": {
+    "from": "San Diego",
+    "to": "Mexico City"
+   },
+   "language": "Spanish",
+   "pages": 2,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "Typed clear copies of the President's staff, PDF pp. 25-27."
+   },
+   "length": {
+    "tokens": 399,
+    "distinct": 26,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://repositorio.colmex.mx/concern/archival_documents/hq37vq84x",
+    "image_quality": "good",
+    "notes": "Two copies, the second without sight of the first, the key or a reading (transcription_second.txt, doubts.tsv)."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "polyalphabetic"
+  ],
+  "summary": "Five mixed alphabets used in turn, one for each letter; the turn begins again after every word in clear. A code word at the end (FOPURA, FULIRO, RUFILA) says which five. Three of the five alphabets of FULIRO are also in FOPURA, in another order.",
+  "symbol_kind": "letters",
+  "distinct_symbols": 26,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "random",
+  "word_division": "none"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "found": "before attempt",
+   "used": true,
+   "where": "Typed clear copies and a clear draft in the same file, PDF pp. 3, 5, 25-27. On 27 December 2026 another session of this project had opened the whole August 1924 file, the clear copies included (not posted). It had rebuilt twelve alphabets of these three telegrams, in part, from the clear copies. The session that worked on them again, on 1-2 January 2027, had read its notes. So it knew that five mixed alphabets take turns, that a code word chooses them, and that three alphabets of FOPURA come back in FULIRO. It had not opened the rebuilt alphabets or the clear copies when it froze its own; after that it used the clear copies to complete them."
+  },
+  "inputs": [
+   "images",
+   "cleartext context",
+   "known plaintext"
+  ],
+  "attack": "known plaintext",
+  "human_role": "Andrew Beling set the task and the rules. An AI agent downloaded the file in his own browser, with his leave. AI agents copied the telegrams, found the keys, tested them and wrote the folder. No person has compared the readings with the scans.",
+  "tools": [
+   "targets/ferreira1924/decode.py",
+   "docs/_replay.py",
+   "docs/_validate.py",
+   "targets/ferreira1924/solver/poly.cpp"
+  ],
+  "models": [
+   "claude-opus-5-6"
+  ],
+  "first_date": "2027-01-01",
+  "last_date": "2027-01-02"
+ },
+ "solution": [
+  {
+   "date": "2026-12-27",
+   "kind": "access",
+   "what": "An AI agent downloaded the August 1924 PDF in Andrew Beling's own Chrome browser, with his permission.",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "transcription",
+   "what": "Two copies of the three telegrams: no difference in no. 393 and no. 18 among preferred letters; broken type on p. 4, where three do.",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "solver",
+   "what": "No. 18 from the cipher letters alone: five alphabets, 320 of 399 letters right.",
+   "result": "worked",
+   "technique": [
+    "simulated annealing",
+    "frequency analysis"
+   ]
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "solver",
+   "what": "No. 393 with the clear words as context: 306 of 410 letters right; with words guessed from that output fixed by hand, 356 of 410.",
+   "result": "worked",
+   "technique": [
+    "simulated annealing"
+   ]
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "sibling key",
+   "what": "SP.F.1007: all 30,240 ordered choices of five among the ten alphabets; three fit, two stay open.",
+   "result": "partial",
+   "technique": [
+    "exhaustive search"
+   ]
+  },
+  {
+   "date": "2027-01-02",
+   "kind": "key from source",
+   "what": "Alphabets frozen, then completed from the clear copies of the time (pp. 3, 5, 25-27).",
+   "result": "worked",
+   "technique": [
+    "plaintext matching"
+   ]
+  },
+  {
+   "date": "2027-01-02",
+   "kind": "reading",
+   "what": "decode.py --check: 119 of 135 cipher words straight from the key, 134 of 135 with the clear text of the time.",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-02",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Statistical validation (docs/_validate.py): 863 tokens, 225 types, es-modern order 4: reading -2.429 per letter; random keys -6.44 (z 16.6); key annealed onto shuffled ciphertext best -3.139 (mean -3.184, z 29.6); annealer on the real text -2.703. Verdict: pass.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "already solved",
+  "key": "recovered",
+  "first_break": false,
+  "method": "key recovered based on adjacent plaintext",
+  "method_basis": "The alphabets are completed from the clear copies of the time. Before that, no. 393 and no. 18 had been broken in part without them (with the clear words of the telegram as context for no. 393): no. 18 from its letters alone to 320 of 399 letters; no. 393 to 306 of 410 by the search, then to 356 after words guessed in that output had been fixed by hand. Only 16 of 60 and 32 of 67 words were whole at that point. An earlier session of ours had already rebuilt twelve alphabets in part from the clear copies; its notes, not its tables, had been read. SP.F.1007 is too short for that: three of its alphabets were recognised as those of FOPURA, the other two come from the clear draft.",
+  "key_file": "key.tsv",
+  "key_evidence": "Frozen alphabets against the clear copies: 356 of 410 letters (no. 393), 320 of 399 (no. 18). 83 of 135 words use only values also seen in another word. Three alphabets of FULIRO are the third, fourth and first of FOPURA, with one clash (04.05, R where the alphabet needs B; the second copy allows B).",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 0.993,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "decode.py --check: 134 of 135 cipher words, 119 of them straight from the key and 15 with a slip that the clear text of the time shows. With only the shapes the first copy preferred: 119 of 135. Key words that hold no doubtful shape: 101.",
+  "verification": [
+   "contemporary decipherment",
+   "key confirms",
+   "statistical test"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "ajbeling",
+    "role": "new cipher with solution",
+    "date": "2027-01-02",
+    "note": "Andrew Beling, with AI agents: found the file, two copies, key, tests, reading, translation."
+   },
+   {
+    "who": "contemporary",
+    "role": "prior solution",
+    "date": "1924",
+    "note": "Typed clear copies and a clear draft in the same file, PDF pp. 3, 5, 25-27."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "The letters that differ from the key",
+    "blocker": "needs-physical-access",
+    "detail": "They are typed so on the only known copy. The sending form, or the sender's own copy, would show whose slip each one is. Neither was found in the files seen."
+   },
+   {
+    "item": "How a code word selects its five alphabets, and the letters not used in these telegrams",
+    "blocker": "no-key-material",
+    "detail": "The key sheet of the consulate or another telegram with one of these code words would settle it."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "no. 393", "reading_review": {"grade": "A", "by": "PR review of #6177 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2027-01-02", "note": "Plain Spanish telegram; cipher and clear words make one text, and a clear text of the time agrees. 67 cipher words, 0 holes."},
+    "label": "no. 393, 15 August 1924",
+    "state": "read",
+    "language": "es",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "contemporary": "contemporary.txt",
+    "summary": "Ferreira passes on two messages of G., who reports a shipment of war material from San Francisco and British Columbia and asks for a thousand dollars so that he can go with it.",
+    "cipher_words": 67,
+    "holes": 0,
+    "read_share": 1.0,
+    "clear_markup": "{}",
+    "note": "Known in clear at the time. 55 of 67 words straight from the key, 12 more with a slip that the clear text of the time shows."
+   },
+   {
+    "doc": "SP.F.1007", "reading_review": {"grade": "A", "by": "PR review of #6177 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2027-01-02", "note": "Plain Spanish telegram; cipher and clear words make one text, and a clear text of the time agrees. 8 cipher words, 0 holes."},
+    "label": "SP.F.1007, 16 August 1924",
+    "state": "read",
+    "language": "es",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "contemporary": "contemporary.txt",
+    "summary": "Obregón answers that in a few days they will be able to make sure of P.'s sincerity.",
+    "cipher_words": 8,
+    "holes": 0,
+    "read_share": 1.0,
+    "clear_markup": "{}",
+    "note": "Known in clear at the time. 8 of 8 words straight from the key, 0 more with a slip that the clear text of the time shows."
+   },
+   {
+    "doc": "no. 18", "reading_review": {"grade": "A", "by": "PR review of #6177 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2027-01-02", "note": "Plain Spanish telegram; cipher and clear words make one text, and a clear text of the time agrees. 60 cipher words, 1 holes."},
+    "label": "no. 18, 30 August 1924",
+    "state": "read",
+    "language": "es",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "contemporary": "contemporary.txt",
+    "summary": "Ferreira passes on G.'s message from Vancouver: no ships found, but he advises watching the coast of Jalisco; the consul is checking whether G. acts in good faith.",
+    "cipher_words": 60,
+    "holes": 1,
+    "read_share": 0.983,
+    "clear_markup": "{}",
+    "note": "Known in clear at the time. 56 of 60 words straight from the key, 3 more with a slip that the clear text of the time shows."
+   }
+  ],
+  "notes": "No first reading is claimed. No image in the repository; the scan is linked.",
+  "parts": [
+   {
+    "label": "no. 393, first break: alphabets from the cipher letters, 87% of the letters, with guessed words fixed by hand",
+    "method": "key recovered from ciphertext-only",
+    "extent": "partial"
+   },
+   {
+    "label": "no. 18, first break: alphabets from the cipher letters, 80% of the letters",
+    "method": "key recovered from ciphertext-only",
+    "extent": "partial"
+   },
+   {
+    "label": "all three telegrams, completion of the alphabets",
+    "method": "key recovered based on adjacent plaintext",
+    "extent": "complete"
+   }
+  ],
+  "validation": {
+   "date": "2027-01-02",
+   "model": "es-modern",
+   "file": "validation.tsv",
+   "tokens": 863,
+   "types": 225,
+   "tokens_per_type": 3.84,
+   "score": -2.429,
+   "nulls": {
+    "random keys": {
+     "n": 200,
+     "mean": -6.44,
+     "sd": 0.241,
+     "max": -5.857,
+     "z": 16.6,
+     "p": 0.005
+    },
+    "shuffled refit": {
+     "n": 6,
+     "mean": -3.184,
+     "sd": 0.026,
+     "max": -3.139,
+     "z": 29.6,
+     "p": 0.1429
+    }
+   },
+   "power": -2.703,
+   "verdict": "pass",
+   "notes": "claimed per-occurrence score -2.317; polyphony 0.021; 0 unread tokens left out; annealer on the real text from random keys reached -2.703"
+  }
+ }
+}

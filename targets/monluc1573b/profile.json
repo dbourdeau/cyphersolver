@@ -1,0 +1,175 @@
+{
+ "schema_version": 1,
+ "target": "monluc1573b",
+ "title": "Jean de Monluc, bishop of Valence, to Charles IX, Leipzig, July 1573 (BnF fr. 4735, ff. 209-210)",
+ "documents": [
+  {
+   "id": "fr4735-f209-king",
+   "read": "read",
+   "shelfmark": "BnF, Français 4735, ff. 209r-210r, cipher on ff. 209v and 210r (Gallica btv1b9060724s)",
+   "date": "July 1573",
+   "year": 1573,
+   "country": "France",
+   "route": "Leipzig -> Charles IX",
+   "places": {
+    "from": "Leipzig",
+    "to": "France"
+   },
+   "language": "French",
+   "pages": 3,
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "margin",
+     "separate paragraph"
+    ],
+    "partial": true,
+    "source": "Decipherment of the time in the margin of f. 209v and below the cipher on f. 210r (contributor)."
+   },
+   "length": {
+    "tokens": 784,
+    "distinct": 21,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Gallica images, btv1b9060724s",
+    "image_quality": "unknown",
+    "notes": "Copied sign by sign by the contributor, with Claude Opus 5.6. Counted by replay.py. The review did not open the images."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "The alphabet of 23 letters (no j, v, w) written backwards: a is z, e is t. It works both ways. No nulls, no second signs, no code words.",
+  "symbol_kind": "letters",
+  "distinct_symbols": 21,
+  "diacritics": {
+   "used": "unknown"
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "word_division": "unknown",
+  "sibling_key": "Not the key of Monluc's letters of February and April 1573 (targets/monluc1573)."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "where": "Decipherment of the time in the margin and below the cipher. S. Tomokiyo published the key and lists f. 209. No print was found by the contributor (Noailles III).",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "published key",
+   "cleartext context"
+  ],
+  "attack": "published key",
+  "human_role": "unknown",
+  "tools": [
+   "Python scripts"
+  ],
+  "models": [
+   "Claude Opus 5.6 (the contributor's credit line)"
+  ],
+  "first_date": "2027-01-02",
+  "last_date": "2027-01-02"
+ },
+ "solution": [
+  {
+   "date": "2027-01-02",
+   "kind": "key from source",
+   "technique": [
+    "key matching"
+   ],
+   "what": "S. Tomokiyo's Monluc's Cipher 2 applied by Alex4DB (issue #6139). The key is the alphabet written backwards; this settles g (written r) and x (written c), which Tomokiyo had in brackets.",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-02",
+   "kind": "verification",
+   "what": "The review wrote the alphabet backwards and ran it on all 784 signs: the posted raw text comes out exactly. r = g has 4 uses, c = x has 2. Strict count: 197 of 199 cipher words.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read",
+  "key": "recovered",
+  "method": "read with known key",
+  "method_basis": "S. Tomokiyo's published key (Monluc's Cipher 2) applied to every sign; it is the alphabet written backwards.",
+  "key_evidence": "Every one of the 784 signs follows the rule.",
+  "contribution": [
+   "transcription",
+   "key extended or corrected"
+  ],
+  "first_break": false,
+  "provenance": "contributed",
+  "verification": [
+   "key confirms",
+   "contemporary decipherment",
+   "historical consistency"
+  ],
+  "fraction_read": 0.9899,
+  "fraction_read_unit": "words",
+  "fraction_read_method": "measured",
+  "fraction_read_source": "counts.tsv (replay.py): 197 of 199 cipher words; 2 holes.",
+  "key_file": "key.tsv",
+  "credits": [
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "Decipherment of the time in the margin and below the cipher."
+   },
+   {
+    "who": "tomokiyo",
+    "role": "key or decipherment used",
+    "source": "https://cryptiana.web.fc2.com/code/henryiii.htm",
+    "note": "Made the key (Monluc's Cipher 2) and lists the letter.",
+    "published": true
+   },
+   {
+    "who": "alex4db",
+    "role": "solution",
+    "date": "2027-01-02",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/6139",
+    "note": "Alex4DB, with Claude Opus 5.6: transcription, the rule of the key, whole text and translation."
+   }
+  ],
+  "gaps": [],
+  "texts": [
+   {
+    "doc": "fr4735-f209-king",
+    "label": "Monluc to Charles IX, Leipzig, July 1573, ff. 209r-210r",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.txt",
+    "translation": "translation.txt",
+    "language": "French",
+    "state": "read",
+    "read_share": 0.9899,
+    "cipher_words": 199,
+    "holes": 2,
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #6139 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2027-01-02",
+     "note": "Clear sentences that join the clear text."
+    },
+    "summary": "Monluc has left Poland. In cipher: which great families he does not trust, who watches them for him, and that the demands for money drove him out."
+   }
+  ]
+ }
+}

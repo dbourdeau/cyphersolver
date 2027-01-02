@@ -57,9 +57,9 @@
  },
  "conditions": {
   "prior_solution": {
-   "exists": "unknown",
-   "where": "No reading in IE-MA-CP-05-02-01; the I/O says G.H.Q. may have had the same intercepts from the brigades, and no other copy was found. Not in the repository (14 Dec 2026).",
-   "found": "not found",
+   "exists": "online",
+   "where": "Drew Carlson published the reading (MICHAEL) on Zenodo on 11 Dec 2026 (https://doi.org/10.5281/zenodo.25100937), before our first version of 14 Dec 2026; found on 2 Jan 2027.",
+   "found": "after reading",
    "used": false
   },
   "inputs": [
@@ -155,7 +155,7 @@
   "fraction_read": 1.0,
   "fraction_read_method": "measured",
   "fraction_read_source": "14/14 words (62/62 body letters) come out of key.tsv uncorrected (docs/_replay.py); two carry slips (aeraial, fity: the first probably the encipherer's, the second perhaps the copyist's), printed as written; the six dummy letters (brg, brg) are not text.",
-  "first_break": true,
+  "first_break": false,
   "verification": [
    "matched control",
    "key confirms",
@@ -176,8 +176,15 @@
   ],
   "credits": [
    {
+    "who": "carlson",
+    "role": "prior solution",
+    "date": "2026-12-11",
+    "note": "Published the reading first (the wire of 28 October 1921 on an aerial, keyword MICHAEL), version 1.0 of 11 Dec 2026.",
+    "source": "https://doi.org/10.5281/zenodo.25100937"
+   },
+   {
     "who": "ajbeling",
-    "role": "new cipher with solution",
+    "role": "solution",
     "note": "with AI agents: found in the Collins Papers, transcribed twice (once blind), keyword MICHAEL found by a frozen dictionary search, read",
     "date": "2026-12-14",
     "source": "pull request (this folder)"

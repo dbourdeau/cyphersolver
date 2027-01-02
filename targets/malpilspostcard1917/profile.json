@@ -1,0 +1,182 @@
+{
+ "schema_version": 1,
+ "target": "malpilspostcard1917",
+ "title": "Latvian cipher postcard to Lemburg (Mālpils), Livonia, June 1917",
+ "documents": [
+  {
+   "id": "1917-06-08",
+   "read": "read in part",
+   "shelfmark": "Šiauliai Aušros Museum, F20-AP3-B2-L321 (LIMIS 884832725)",
+   "date": "1917-06-08",
+   "year": 1917,
+   "country": "Russian Empire",
+   "route": "field post to Lemburg, Livonia",
+   "language": "Latvian",
+   "pages": 1,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "interlinear"
+    ],
+    "source": "Pencil letters by an unknown earlier reader over about 25 cipher letters, with a value for every changed letter that occurs; they give seven words outright. The address is in clear."
+   },
+   "length": {
+    "tokens": 100,
+    "distinct": 16,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://www.limis.lt/api/media/image/884832725/884832743/false",
+    "image_quality": "fair",
+    "notes": "Two AI copies, the second blind; differences in work/readers.tsv. The paper is torn in two places and some ink is pale."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "Four pairs of letters change places (a-g, d-e, i-r, l-o); all other letters stand for themselves; words divided.",
+  "symbol_kind": "letters",
+  "distinct_symbols": 16,
+  "diacritics": {
+   "used": true
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "not applicable",
+  "word_division": "kept",
+  "doubled_letters": "dd for ee, the older spelling of ie"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "partial",
+   "found": "before attempt",
+   "used": true,
+   "where": "Pencil letters on the card itself (work/pencil.tsv). No published reading found; see PRIOR_ART.md."
+  },
+  "inputs": [
+   "images",
+   "known plaintext"
+  ],
+  "attack": "known plaintext",
+  "human_role": "Andrew Beling set the task and the evidence rules. AI agents found the card, copied it (the second copy blind), worked out the key and ran the checks. No person has compared the letters with the scan.",
+  "tools": [
+   "derive_key.py (this folder)",
+   "decode.py (this folder)",
+   "docs/_replay.py"
+  ],
+  "models": [
+   "AI agents (two transcriptions, key, reading)"
+  ],
+  "first_date": "2027-01-02",
+  "last_date": "2027-01-02"
+ },
+ "solution": [
+  {
+   "date": "2027-01-02",
+   "kind": "hypothesis",
+   "what": "The pencil letters give a for g, e for d, l for o, d for e, i for r and r for i; taken as four letter pairs that change places and applied to all the ink.",
+   "result": "worked",
+   "technique": [
+    "key-structure hypothesis",
+    "contextual inference"
+   ]
+  },
+  {
+   "date": "2027-01-02",
+   "kind": "transcription",
+   "what": "Second copy by a reader who had only the images. It corrected three readings of the ink; the key stayed the same.",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-02",
+   "kind": "control",
+   "what": "derive_key.py on the ink alone, doubtful words included: the best set of letter swaps is the same four pairs. An independent search on 13 words fixed a-g, d-e and l-o but not i-r. Score -2.155 per letter; 20 shuffled texts reach at most -3.470.",
+   "result": "worked",
+   "technique": [
+    "hill climbing",
+    "statistical test",
+    "language-model scoring"
+   ]
+  },
+  {
+   "date": "2027-01-02",
+   "kind": "literature search",
+   "what": "Museum record, Europeana, DataCite, this repository and the web: no published reading.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {"validation": {"date": "2027-01-02", "verdict": "not applicable", "notes": "No Latvian letter model in lang/; the folder's own test (derive_key.py) compares the key with 20 shuffled texts."}, 
+  "class": "read in part",
+  "key": "recovered",
+  "method": "key recovered based on adjacent plaintext",
+  "method_basis": "The pencil letters over the ink give all six changed letters that occur, and seven of the 14 words outright. A search on the ink alone fixes a-g, d-e and l-o; the pair i-r needs the doubtful words or the pencil.",
+  "first_break": "unpublished prior",
+  "key_evidence": "A search on the ink alone fixes a-g, d-e and l-o, and i-r when the doubtful words are included; the pencil letters agree with the key in all places but one.",
+  "key_file": [
+   "key.tsv"
+  ],
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 0.7368,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "14 of 19 cipher words exact under the key (decode.py --check). Image alone: 6 of 19, counting only words whose letters both copies name alike by first choice.",
+  "verification": [
+   "contemporary decipherment",
+   "statistical test"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "An unknown reader, who wrote plain letters in pencil over about 25 cipher letters on the card; date not known."
+   },
+   {
+    "who": "ajbeling",
+    "role": "new cipher with solution",
+    "date": "2027-01-02",
+    "note": "Andrew Beling, with AI agents: found the card in the museum's catalogue; transcription with a blind second copy, key, reading and translation."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "Five words: Sv[ei]ka, kree[vi]nee[m], the lone sign before mīlibu, [...]tle, strēln[ee]ks",
+    "blocker": "needs-physical-access",
+    "detail": "The museum's largest public scan was used. Torn paper is lost; the pale signs and the sign under the smudge might show on the card under another light."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "1917-06-08", "reading_review": {"grade": "B", "by": "PR review of #6171 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2027-01-02", "note": "Read whole. Teasing lines in Latvian in the old spelling that make sense; 14 of 19 words, and the end is broken by holes. No Latvian speaker has read it."},
+    "label": "Latvian cipher postcard to Lemburg (Mālpils), Livonia, 8 June 1917",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.txt",
+    "translation": "translation.md",
+    "language": "lv",
+    "state": "read in part",
+    "read_share": 0.7368,
+    "cipher_words": 19,
+    "holes": 5,
+    "floor_used": false,
+    "summary": "A soldier teases a young woman: Latvian maidens are in such a hurry to taste love with the Russian [lads] (torn word).",
+    "note": "14 of 19 cipher words exact under the key (decode.py --check). Image alone: 6 of 19, counting only words whose letters both copies name alike by first choice."
+   }
+  ]
+ }
+}

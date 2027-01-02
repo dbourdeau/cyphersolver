@@ -97,7 +97,7 @@
  "conditions": {
   "prior_solution": {
    "exists": "in archive",
-   "where": "Clear copy in the file. The printed literature and DECODE were not searched further.",
+   "where": "Clear copy in the file. Mark Vladimir Prizmic published the telegram of 12 August 1879 (10890 pp. 58-59) on Zenodo on 29 Dec 2026 (https://doi.org/10.5281/zenodo.25750149, no. 19), before issue #5688; found on 2 Jan 2027. The telegram of 1880 (12066) is not in his papers. The printed literature and DECODE were not searched further.",
    "found": "before attempt",
    "used": true
   },
@@ -205,6 +205,13 @@
   "fraction_read_source": "decode.py --check: 76 of 76 cipher words; 48 straight from the key, 28 more from clear texts of the time, 0 holes. | With the telegram of exp. XI/481.4/12066 added on 1 January 2027 (decode_12066.py --check: 23 of 27 cipher words): 99 of 103.",
   "provenance": "contributed",
   "credits": [
+   {
+    "who": "prizmic",
+    "role": "prior solution",
+    "date": "2026-12-29",
+    "note": "Published the telegram of 12 August 1879 (10890 pp. 58-59) first, as no. 19 of twenty-two.",
+    "source": "https://doi.org/10.5281/zenodo.25750149"
+   },
    {
     "who": "tox5tox5",
     "role": "solution",

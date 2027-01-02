@@ -1,0 +1,234 @@
+{
+ "schema_version": 1,
+ "target": "claveria1848",
+ "title": "Two cipher keys for the Governor of the Philippines, 1844 and 1848, and two royal orders in the older one",
+ "documents": [
+  {
+   "id": "order1",
+   "read": "read",
+   "shelfmark": "National Archives of the Philippines, FamilySearch film 007929342, item 2, images 389 and 390",
+   "date": "15 November 1848",
+   "year": 1848,
+   "country": "Spain",
+   "route": "Madrid -> Manila",
+   "places": {
+    "from": "Madrid",
+    "to": "Manila"
+   },
+   "language": "Spanish",
+   "pages": 2,
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "margin"
+    ],
+    "source": "Decipherment of the time in the margin of the signed copy.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 43,
+    "distinct": 18,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "FamilySearch viewer (free account); not reproduced",
+    "image_quality": "fair",
+    "notes": "Two AI copies of the signed orders and the duplicates, the second without the text; doubtful figures in readers.tsv. No person has checked them."
+   }
+  },
+  {
+   "id": "order2",
+   "read": "read",
+   "shelfmark": "National Archives of the Philippines, FamilySearch film 007929342, item 2, images 391, 393 and 394",
+   "date": "15 November 1848",
+   "year": 1848,
+   "country": "Spain",
+   "route": "Madrid -> Manila",
+   "places": {
+    "from": "Madrid",
+    "to": "Manila"
+   },
+   "language": "Spanish",
+   "pages": 2,
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "margin"
+    ],
+    "source": "Decipherment of the time in the margin of the signed copy.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 77,
+    "distinct": 23,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "FamilySearch viewer (free account); not reproduced",
+    "image_quality": "fair",
+    "notes": "Two AI copies of the signed orders and the duplicates, the second without the text; doubtful figures in readers.tsv. No person has checked them."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic",
+   "nomenclator"
+  ],
+  "summary": "Key A: one number for each of 24 letters and fractions for 24 short words. Key B (December 1848, no letter known): three numbers for each vowel, one for each consonant, two-figure numbers for titles, short words and endings.",
+  "symbol_kind": "digits",
+  "digit_groups": {
+   "width": "1-3",
+   "separation": "dots"
+  },
+  "distinct_symbols": 25,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": true,
+   "kinds": [
+    "common words"
+   ]
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "random",
+  "word_division": "none"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "where": "Margins of the two signed orders (images 389 and 391); the key is on image 397.",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "key from archive",
+   "known plaintext"
+  ],
+  "attack": "key from archive",
+  "human_role": "Andrew Beling set the task and the evidence rules. AI agents found the papers, copied the keys and the figures (a second copy blind) and applied the key. No person has compared them with the scans.",
+  "tools": [
+   "decode.py (this folder)",
+   "docs/_replay.py"
+  ],
+  "models": [
+   "AI agents (search, two transcriptions and check)"
+  ],
+  "first_date": "2026-12-26",
+  "last_date": "2027-01-02"
+ },
+ "solution": [
+  {
+   "date": "2026-12-26",
+   "kind": "transcription",
+   "what": "Both key sheets and both orders copied from the viewer.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "key from source",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Key A gives the margin text of both orders.",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-02",
+   "kind": "verification",
+   "what": "Second copy of both keys, the signed orders and the duplicates by a reader without the text. The duplicate has mejor in full, where the signed copy leaves the o out.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "already solved",
+  "first_break": false,
+  "key": "recovered",
+  "method": "read with known key",
+  "method_basis": "The key sheet is in the same file, and a decipherment of the time is in the margin.",
+  "key_evidence": "Key A gives 28 of 29 words of the margin text exactly; the other word differs by one n.",
+  "key_file": [
+   "key.tsv"
+  ],
+  "contribution": [
+   "transcription"
+  ],
+  "fraction_read": 0.9655,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "decode.py: 28 of 29 cipher words; 23 without a doubtful figure.",
+  "verification": [
+   "contemporary decipherment",
+   "key confirms"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "contemporary",
+    "role": "prior solution",
+    "note": "Decipherment in the margins of the two orders.",
+    "published": false
+   },
+   {
+    "who": "ajbeling",
+    "role": "new cipher",
+    "date": "2027-01-02",
+    "note": "Andrew Beling, with AI agents: found the two keys and the orders, transcription, check and translation."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "key B: j, z and three endings",
+    "blocker": "illegible",
+    "detail": "Partly covered by ink from the back of the leaf. Best shapes j 475, z 105, -dad 44, -arse 45, -arle 42, marked doubtful in key.tsv with the other shapes. A cleaner copy of the sheet, or a letter in this key with its text, would settle them."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "order1", "reading_review": {"grade": "A", "by": "PR review of #6186 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2027-01-02", "note": "Plain Spanish sentence; the decipherment in the margin agrees. 12 cipher words, 0 holes."},
+    "label": "No. 13, 15 November 1848",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "es",
+    "state": "read",
+    "read_share": 1.0,
+    "cipher_words": 12,
+    "holes": 0,
+    "floor_used": false,
+    "cipher_markup": "⟦⟧",
+    "summary": "The governor is to take the measures that the best and most glorious defence of the islands advises."
+   },
+   {
+    "doc": "order2", "reading_review": {"grade": "A", "by": "PR review of #6186 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2027-01-02", "note": "Plain Spanish sentence; the decipherment in the margin agrees. 17 cipher words, 1 holes."},
+    "label": "15 November 1848, militias",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "es",
+    "state": "read",
+    "read_share": 0.9412,
+    "cipher_words": 17,
+    "holes": 1,
+    "floor_used": false,
+    "cipher_markup": "⟦⟧",
+    "summary": "He may raise militias, free corps or any other force if he foresees an immediate danger."
+   }
+  ]
+ }
+}

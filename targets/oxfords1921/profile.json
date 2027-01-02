@@ -94,9 +94,9 @@
  },
  "conditions": {
   "prior_solution": {
-   "exists": "no",
-   "where": "No reading in IE-MA-CP-05-02-01 or elsewhere known; Mulcahy (BMH WS 1468 p. 8) calls military Playfair almost impossible without the key. Not in the repository (14 Dec 2026).",
-   "found": "not found",
+   "exists": "online",
+   "where": "Drew Carlson published the reading (HALCYON) on Zenodo on 11 Dec 2026 (https://doi.org/10.5281/zenodo.25100937), before our first version of 14 Dec 2026; found on 2 Jan 2027.",
+   "found": "after reading",
    "used": false
   },
   "inputs": [
@@ -173,7 +173,7 @@
   "fraction_read": 0.821,
   "fraction_read_method": "measured",
   "fraction_read_source": "23/28 words come out of key.txt unchanged (O1 15/18 with the place-name decrypting as Kilenfaule, the encipherer's spelling of Killenaule; holes rebels, who, likely; O2 8/10: 'you get' share one restored pair); docs/_replay.py: 58/62 digraphs exact, 4 marked, 1 open unit.",
-  "first_break": true,
+  "first_break": false,
   "verification": [
    "matched control",
    "key confirms",
@@ -193,8 +193,15 @@
   ],
   "credits": [
    {
+    "who": "carlson",
+    "role": "prior solution",
+    "date": "2026-12-11",
+    "note": "Published the reading first (the two messages to the Oxfords, keyword HALCYON), version 1.0 of 11 Dec 2026.",
+    "source": "https://doi.org/10.5281/zenodo.25100937"
+   },
+   {
     "who": "ajbeling",
-    "role": "new cipher with solution",
+    "role": "solution",
     "note": "with AI agents: found in the Collins Papers, transcribed twice (once blind), Playfair key HALCYON recovered by a frozen dictionary search and by keyword-free annealing, read in part",
     "date": "2026-12-14",
     "source": "pull request (this folder)"

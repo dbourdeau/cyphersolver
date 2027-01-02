@@ -1,0 +1,5 @@
+# Reading. { } = in clear on the page; [ ] = the key does not give every letter of the word (words.tsv)
+
+## 2 Nov 1925
+
+{Honrome manifestarle ayer le comuniqué haberse verificado elecciones sin novedad todo Estado, explicandole incidentes ocurridos esta capital  punto Autoridades judiciales y procurador Ge neral Justicia trabajan activamente respecto incidentes expresados para fines de justicia punto.- Continua el orden en todo el Estado y esta Capital manifestandole} [con] pena que Ancona Albertos y [Miguel] Cantón {encuentranse} local [Centro] Cantonista con grupo individuos armados {los mismos que} cometieron [atropellos] y fueron causa incidentes ocurridos pero como general Ortega se ha puesto de parte de ellos he creído prudente para evitar fricciones pues ha demostrado parcialidad en sus actos comunicárselo a Ud. {punto considero que} terminadas [elecciones] no tiene razón {ni se explica} la existencia de ese grupo de individuos que tienen armas {punto suplico a Vd. se sirva} dictar las órdenes que estime convenientes para evitar fricciones con Jefatura Operaciones {Afectuosamente.- El Gobernador Cont. del}

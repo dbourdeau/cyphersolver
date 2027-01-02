@@ -53,3 +53,7 @@ On 4 April 1580, Cardinal Tolomeo Gallio (Cardinal of Como, Secretary of State t
 
 - Two ink-corrosion holes on L11 (`gener[a]`, `scand[a]lo`) — blocker: `illegible`; physical loss in the manuscript paper (both letters confirmed by `c. 5r`).
 - Two encipherer/clerk quirks (`L06 senuito` for `seguito`, `L07 quantota` for `quanto`) — blocker: `no-key-material`; unambiguous on the scan (both settled by `c. 5r`).
+
+## Plain text checked again, 2 January 2027
+
+An AI reader who had not seen our text copied the plain Italian of c. 7r again. Two spellings are changed in `reading.md`, `transcription.txt` and `decryption.txt`: *cura de lo* (was *di lo*) and *che se ne sente* (was *si ne*). Both are probable, not certain: in this hand a final *e* is often written like an *i* (*volte*, *simile* on the same page). The clerk's decipherment on c. 5r has *dello* and *se ne*. The sense is the same. Nothing else changed.

@@ -102,9 +102,14 @@ file). They are separate entries: other archives or files, other correspondents,
 - sender and addressee, and "Yaoshikinan" of the record title - blocker: needs-physical-access; the telegram names neither; pp. 3-5 and 7 of the file and the Kalimpong duplicate may help, and they are behind the same login
 - prior art in Chinese printed document collections (a Chinese text of this telegram) - blocker: needs-physical-access; printed volumes, none opened by the contributor, at verification or here; one web search on the Chinese phrases at verification found nothing
 
-Context to check, not a gap of the reading: historians date Yuan Shikai's order restoring the title to 28 Oct 1912; this
-telegram, received by 3 Oct, already says 早經允准 "long since approved". (The date of the order is from the contributor's
-notes and was not checked here.)
+## Date of the mandate
+
+Eric Teichman, [*Travels of a Consular Officer in Eastern Tibet* (1922), pp. 17–18](https://upload.wikimedia.org/wikipedia/commons/0/0d/Travels_of_a_consular_officer_in_eastern_Tibet_-_together_with_a_history_of_the_relations_between_China%2C_Tibet_and_India_%28IA_travelsofconsula00teicrich%29.pdf#page=53),
+dates the presidential mandate restoring the title to **28 October 1912** and identifies the Government Gazette
+as the source of his translation. The [Chinese transcription](https://zh.wikisource.org/wiki/中華民國臨時大總統令復封西藏達賴喇嘛名號)
+gives the same date and cites 政府公報 no. 181 of **29 October** for publication.
+The telegram had arrived by **3 October**. Its 早經允准 ("long since approved") shows that approval was
+already being reported by then. The date of any earlier internal decision remains unknown.
 
 ## Escalation
 

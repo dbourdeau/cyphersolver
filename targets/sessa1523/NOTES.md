@@ -1,6 +1,8 @@
 # Duke of Sessa → Charles V, February–April 1523 — RAH Salazar A-27 (9/27), DECODE R9660–R9666
 
-Status: in progress (16 Nov 2026: R9660 ff. 141v-146v were re-read sign by sign on 12 Nov 2026, below, except three lines that were not re-checked; see Remaining gaps). Read in part: R9665 16 of 17 cipher words (0.941, 16 Nov 2026); R9660 decoded, not read. (The 23 Oct status, "R9665 read in full; R9660 ~57% read", is superseded.)
+Status: read (2 Jan 2027). R9660, 20 February 1523: 1,702 of 1,990 cipher words (85.5%), by Mikael Hammarlind (issue #5901), with the key of sessa1524; grade B. R9665, 26 April: 16 of 17 (94.1%). R9661-R9664 were deciphered at the time and are in Bergenroth; they are not transcribed here. R9666 is clear.
+
+Older notes below say that R9660 is "decoded, not read". That was so until 1 January 2027; the section "R9660 read, 2 January 2027" has the present state.
 
 22 Oct 2026, reading audit (George Lasry's test: can sentences be built and translated?): **R9665's three cipher
 runs read** (two confirmed by the contemporary glosses). **R9660 is decoded, not read**: open groups and spelled
@@ -83,9 +85,10 @@ Cardinals Volterra, Monte and Iacobacci; Soderini (Volterra) making war on the M
 favour; Siena after Petrucci's death (Francesco and Fabio Petrucci); the Datario, the bishopric of Tortosa; Rimini settled.
 
 ## Remaining gaps
-- R9660 decoded, not read (about 2,050 cipher tokens; after b34 a hole about every fifth word; only f. 141r's first cipher paragraph builds sentences) - blocker: no-key-material; about 100 code groups (472 occurrences) unattested in any deciphered Sessa page, the code not alphabetical; about 25 of them have a value since 1 Jan 2027 (`gloss_values_5898.tsv`), and the letter has to be counted again with them
+- R9660: 98 words or places with an open code group or unread, 49 doubtful words, and 129 places where groups with a key value have no word in the text - blocker: open-codes; `R9660_interlinear.txt` shows each place
+- R9660 f. 143v lines 1-3: the signs are transcribed, no reading yet (12 groups) - blocker: open-codes
 - R9660 decipherment (of this duplicate or of the first copy), if it survives - blocker: needs-physical-access; RAH volume 9/27, not imaged (seven DECODE records only; RAH Biblioteca Digital refuses automated access)
-- R9660 spelled runs that do not form words as transcribed, ff. 141v-146v: re-read sign by sign on 12 Nov 2026 (below); spelled runs without sense and 25 doubtful signs remain, and lines 143v l. 16, 145v l. 11 and 146r l. 8 were not re-checked - blocker: not-attempted; those three lines
+- R9660 doubtful signs: which signs *xan* and *xar* stand for on ff. 145r and 145v, and lines 143v l. 16, 145v l. 11 and 146r l. 8, which the re-read of 12 Nov 2026 did not check - blocker: illegible; not settled from the posts, the DECODE image has to be opened
 - R9661-R9664 cipher text re-read (CSP 534, 540, 541, 544) - blocker: needs-physical-access; read at the time and calendared by Bergenroth; the full decipherments are those same unimaged leaves
 - groups open in the sessa1524 key (vo, per, hay) - blocker: needs-physical-access; inherited, no attestation in any decipherment on DECODE
 
@@ -98,10 +101,12 @@ favour; Siena after Petrucci's death (Francesco and Fabio Petrucci); the Datario
 - [x] retry: both halves of R9660 re-read with the pass-15 key; remaining groups have single or context-poor occurrences
 - [x] retry: 23 Oct 2026 (b34) pass 16/17/b23 values applied to R9660, f. 141r paragraph re-checked at full size and built into sentences; rest kept decoded, not read
 
+- [x] retry: 1 and 2 January 2027, the whole letter read with key KS4 of sessa1524 and the values of `gloss_values_5898.tsv` (Mikael Hammarlind)
+
 Outcome class: an audit on 21 Sept 2026 set this target to "already solved" because the court deciphered these
 letters at the time. That applies to R9661-R9664 and to R9665's short runs, but not to R9660: it has no decipherment
 bound with it and is not in Bergenroth. Its reading here (section 5, ~57%) is this project's own, so the class
-stays "read in part".
+stays "read in part". (2 January 2027: both letters are above the bar of 75%, so the class is "read".)
 
 ## Sign-by-sign re-read of R9660 ff. 141v-146v, 12 Nov 2026 (Brice Dudout)
 
@@ -165,3 +170,38 @@ bula es declarado contra Francia", "[?los] al de Ancona", "Su Santidad mejoro ay
 
 The target stays read in part. Every sign of R9665 has a value from the key or the gloss; the doubtful word is
 under a partly covered gloss on the leaf (reading_r9665.txt). Remaining gaps and Escalation are unchanged.
+
+## R9660 read, 2 January 2027 (Mikael Hammarlind, issue #5901)
+
+Mikael Hammarlind, with Claude, read the whole letter and posted it as connected Spanish ([issue #5901](https://github.com/dbourdeau/cyphersolver/issues/5901)). Transcription: Brice Dudout (ff. 141v-146v) and this folder (f. 141r). Key: KS4 of sessa1524, with the values from R9787, R9836 and R9841 and some from perez1526.
+
+| file | what |
+|---|---|
+| `R9660_reading.md` | the letter, cipher in ⟦ ⟧, holes marked; *kor* = menos put in from his later correction |
+| `R9660_en.md` | English, made at the review from his Spanish |
+| `R9660_interlinear.txt` | his line file: signs with values, rebuilt for the review by automatic alignment |
+| `hammarlind/` | his key table, his list of differences from Dudout, his word count |
+| `count_r9660.py` | our word count |
+
+**Count.** The text has 1,849 cipher words, of which 1,702 are sure. Two kinds of gaps are not marked in it: 192 groups with a key value, at 129 places, that have no word in the text, and the 12 groups of f. 143v lines 1-3. Each place or group is one hole: **1,702 of 1,990 = 85.5%**. His own count is 1,710 of 1,850 (92.4%). The review first gave 1,705 (85.7%); with both halves of a split bracket such as [van ler] taken as holes it is 1,702.
+
+**Key test at the review.** Of 2,619 groups with a KS4 value that are sure and aligned, 2,351 agree with the key and 128 more differ only in spelling (94.7%). The other 140 were not gone through one by one.
+
+**Not the same as `dudout/`.** The counts there (73.4% sure, 78.7% with probable words) are of an earlier decode with another test; they stay as they are.
+
+**Changed against section 5.** In his text *yim* is arçobispo (the Archbishop of Bari, not the Duke), from R9840 compared with R9841; his key table calls it tentative and in conflict with KS4 (duque). *gam* is quanto, not como.
+
+**Not checked.** The DECODE images; the values from R9787, R9836 and R9841 against those records; about 11 words whose value rests on the sense alone (*leh* muerte, *3im* aun, *fih* respondi-, *sat* determina-). Ff. 144r and 147r are almost wholly clear and are not in the reading. The letter has no decipherment of its time that is known, and is not in CSP Spain 2; the first copy has not been found.
+
+## Transcription doubts
+
+No image was opened for this section. "Image" means the contributor's own look at the DECODE image, as he reports it; the full list is in `hammarlind/differences_vs_dudout.md`.
+
+- *kor* (141r) - read: menos; checked: image (not at the review), decode; the contributor's later correction, "Al menos, con la certeza".
+- *gez* or *qeg* (142r.17) - read: qeg, enbaxador; checked: image (contributor), decode, transcription; Dudout has gez.
+- *lax* or *gib* (142r.7) - read: gib; checked: image (contributor), decode, transcription; he does not say which group of Dudout it replaces.
+- *boz* or *hoz* (145v.7) - read: hoz, prometi-; checked: image (contributor), decode, transcription; Dudout has boz.
+- *bop* or *vop* (146r.14) - read: vop, Columna; checked: image (contributor), decode, transcription; Dudout has bop.
+- *lym* or *hin* (146v.2) - read: hin, poco; checked: image (contributor), decode, transcription; Dudout has lym.
+- *xan*, *xar* (145r.7, 145v.18, 145v.22) - read: buen, camino; checked: image (not settled), decode, transcription; Dudout has ꝛan ꝛan at 145v.22 and no such sign at the other two places; the contributor cannot settle it. Open.
+- f. 143v lines 1-3 - read: no reading; checked: image (not opened), decode, transcription; 12 groups, open.

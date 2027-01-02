@@ -51,7 +51,7 @@ def mechanical():
 
 # Tentative word boundaries inside sized holes, never counted as firm.
 GAPS = {'8926A': '[die?] [iden?]', '8926E': '[hout?] [twe?] [an?]',
-            '8929C': '[meinunen?] […] [rne?]', '8929E': '[sulen?] [d?]och [seasswyn?] [erholden?] [kende?]'}
+            '8929C': '[…] [rne?]', '8929E': '[seasswyn?] [erholden?] [kende?]'}
 
 def reading():
     result = {}
