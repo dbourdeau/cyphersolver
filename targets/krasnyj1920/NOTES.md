@@ -16,11 +16,11 @@ The [Hughes copy on 665/1 p.8](https://web.archive.org/web/20200704022234id_/htt
 
 Subtract 164320 on odd groups and 023461 on even ones, modulo one million. Split the result into three pairs. Group 2 gives 125288 − 023461 = 101827, hence рад. The intact fields here give the same pairs with separate subtraction modulo 100. Digitwise subtraction fails. The edition assigns 164 of 171 slots. Two damaged fields cost six slots, and one pair in group 37 falls outside 01–29. Keep the phase across both damaged fields.
 
-The strict count is **26 of 38 estimated words**, with 12 holes. Nineteen words are numerals and two are тире. The other five are радиосвязь, состоянию, ноября, начрадио and Замков. The sequence around the date includes `одрн один ноября две`. The apparent first один needs repair. I leave the final две as written and do not supply missing year digits. The first three-digit number might be 449. The following 470, 370 and 408 read as spelled digits. No inference about the operational significance of a dash or the following в is counted.
+The strict count is **30 of 38 estimated words**, with eight holes (78.9%). Nineteen words are numerals and two are тире. Five are радиосвязь, состоянию, ноября, начрадио and Замков, and four are the intact forms час, нр and both conjunctions и, each produced letter for letter by the key and attested in contemporary Polish Cipher Bureau worksheets in CAW I.301.8.655/4: PDF p. 52 (2 December 1920, Pluton nr 8) writes `десять час.` and `нр` before the same serials `три семь ноль` (370), `четыре четыре девять` (449) and `четыре ноль восемь` (408), and PDF p. 87 (21 November 1920) writes `и` joining spelled three-digit serials. The opening `[?Скарадарм]` (`ска рад арм` on 655/4 p. 52; compare `скарадарм` in 657/4 pp. 55–62) stays bracketed because no source expands the prefix `ска-`. Because three of the four sentences still contain holes and nineteen of the thirty words are single digits, the dispatch remains partial. The sequence around the date includes `одрн один ноября две`. The apparent first один needs repair. I leave the final две as written and do not supply missing year digits. The first three-digit number might be 449. The following 470, 370 and 408 appear as spelled digits. No inference about the operational significance of a dash or the following в is counted.
 
 ## What supports the reading
 
-The initial transcription of the Hughes relay supplied groups 1–37 for comparing arithmetic, starting phase and packing. The ending was set aside locally. The entire handwritten version was read later. Of the 26 strict words in the manuscript, 15 precede the cut and eleven fall in groups 38–57, namely девять, семь, три, семь, ноль, четыре, ноль, восемь, тире, начрадио and замков. A different set of eleven matches the initial relay transcription at identical positions. The reader can reproduce both lists. The ending 435240 105273 176331 reads дио зам ков on both impressions.
+The initial transcription of the Hughes relay supplied groups 1–37 for comparing arithmetic, starting phase and packing. The ending was set aside locally. The entire handwritten version was transcribed later. Of the 30 strict words in the manuscript, 18 precede the cut and twelve fall in groups 38–57, namely девять, семь, три, семь, ноль, и, четыре, ноль, восемь, тире, начрадио and замков. A different set of twelve matches the initial relay transcription at identical positions. The reader can reproduce both lists. The ending 435240 105273 176331 reads дио зам ков on both impressions.
 
 The Bureau's Polish translation of an earlier exchange, [655/2 p.51](https://web.archive.org/web/20200703145351id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_655_2.pdf#page=51), names Zamkow, commander of radio station 39, writing to the Sixteenth Army radio chief. Compare Nowik, p.1171, discussed in [PRIOR_ART.md](PRIOR_ART.md). This corroborates the name, role and network. It leaves personal identity and the November list open.
 
@@ -29,6 +29,7 @@ The Bureau's Polish translation of an earlier exchange, [655/2 p.51](https://web
 ## Transcription doubts
 
 - 5ad, 98 (pp.127–128) - read: 5ad uncertain and terminal 98, checked: image, decode, transcription. The relay suggests 5al and 88. These fields stay outside the 57 groups.
+- Groups 1–3, 15–16, 29 and 46 (pp.127–128) - read: 424438 125288 345332, 346438 285488, 395729 and 115585, checked: image, decode, transcription. All digits match the manuscript cleanly.
 - 415341 and 305148 (p.127, groups 23 and 41) - read: 415341 and 305148, checked: image, decode, transcription. The enlarged row supports a 5 in the first and an unbarred 1 in the second. They give нрч and ьзп. The initial readings 413341 and 305748 gave е?ч and ььп.
 - 265?78 and 18?971 (p.127, groups 24 and 36) - read: preserve both dots as unknown digits, checked: image, decode, transcription. The second damaged group ends in 1. The relay prints 26578 and 18971. Both fields remain masked.
 - 394329 (p.127, group 37) - read: 394329, checked: image, decode, transcription. Both impressions give т?и. The middle pair 00 has no assigned letter.
@@ -36,18 +37,18 @@ The Bureau's Polish translation of an earlier exchange, [655/2 p.51](https://web
 
 ## Remaining gaps
 
-- Address, time and number labels - blocker: too-short. The formula, repeated one, isolated two and service abbreviations have no full parallel.
+- Opening address, omitted prepositions and date slip - blocker: too-short. The prefix `ска-` in `[?Скарадарм]` lacks an expansion, and supplied `[?по]`, `[?на]` and `одрн` (`[?один]`) have no second reception.
 - Groups 24 and 36–37 - blocker: illegible. The holes occur on the original as well as the shortened relay, and 00 leaves the next word incomplete.
 - Final dash and isolated в - blocker: too-short. No continuation or explanatory text fixes the meaning.
 
 ## Escalation
 
-- [x] siblings — compared the complete reception and relay, group by group, and searched adjacent volumes for another copy.
-- [x] clear-pages — checked the next worksheet and translations in 655 and 632. The worksheet concerns five-digit traffic.
-- [x] known-keys — checked 631/1–5 for a named key and compared the Bureau's additive conventions.
-- [x] print — searched Russian and Polish literature, including the October Zamkow references.
-- [x] key-rebuild — generated every value from the clear word and compared whole, pair and digit subtraction.
-- [x] retry — repeated the projection on the enlarged manuscript and both tape readings. The missing digits remain open.
+- [x] siblings - compared the complete reception and relay, group by group, and searched adjacent volumes for another copy.
+- [x] clear-pages - checked the next worksheet and translations in 655 and 632. The worksheet concerns five-digit traffic.
+- [x] known-keys - checked 631/1–5 for a named key and compared the Bureau's additive conventions.
+- [x] print - searched Russian and Polish literature, including the October Zamkow references.
+- [x] key-rebuild - generated every value from the clear word and compared whole, pair and digit subtraction.
+- [x] retry - repeated the projection on the enlarged manuscript and both tape readings. The missing digits remain open.
 
 ## Checking the edition
 
@@ -59,4 +60,4 @@ For the comparison, take distinct letters in order from Russian words of 4–15 
 
 ## Credit and AI disclosure
 
-Craig Vander Galien reviewed this reading. OpenAI Codex matched the key and prepared the transcription, reading and replay. Google Gemini checked the scans and tested the result. All model reviews were internal. Credit the Polish intercept staff and Cipher Bureau for the records and key material, CAW-WBH and the Internet Archive for access, Grzegorz Nowik for the historical references, Maksym Sniezhko for the related MAJKOP, Zvezda II and Zurnal work, Wikipedia contributors and tttzqw with Gemini 4 Carbon for the Stomoniakov corpus, and the Rewolucja, NATISK and Karmen contributors for the Russian validator and replay methods.
+OpenAI Codex matched the key and prepared the initial transcription, reading and replay. Two Google Gemini models re-checked the scans, compared the 655/4 worksheets and reviewed this revision. No person has checked the reading. Credit the Polish intercept staff and Cipher Bureau for the records and key material, CAW-WBH and the Internet Archive for access, Grzegorz Nowik for the historical references, Maksym Sniezhko for the related MAJKOP, Zvezda II and Zurnal work, Wikipedia contributors and tttzqw with Gemini 4 Carbon for the Stomoniakov corpus, and the Rewolucja, NATISK and Karmen contributors for the Russian validator and replay methods.
