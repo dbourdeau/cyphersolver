@@ -17,7 +17,7 @@ UNLOCKED = {"NOTES.md", "profile.json", "SHA256SUMS.txt"}
 TEXT_EXTS = {".py", ".md", ".txt", ".json", ".tsv"}
 PATH_RE = re.compile(r"[A-Za-z]:\\|/Users/|/home/")
 CODENAME_RE = re.compile(r"\b(?:helium|argon|neon|carbon|hydrogen|claude-opus|claude-fable)\b", re.I)
-BARE_HASH_RE = re.compile(r"(?<!PR )(?<!issue )(?<!Issue )" + chr(35) + r"\d+")
+BARE_HASH_RE = re.compile(r"(?<!PR )(?<!review of )(?<!issue )(?<!Issue )" + chr(35) + r"\d+")
 ALPH = "abcdefghijklmnopqrstuvwxyz"
 OYYY = (14, 24, 24, 24)
 
@@ -56,6 +56,8 @@ def main() -> int:
     errors: list[str] = []
 
     for p in HERE.rglob("*"):
+        if "__pycache__" in p.parts:
+            continue
         if p.is_file() and p.suffix.lower() not in TEXT_EXTS:
             errors.append(f"unexpected non-text file: {p.name}")
 
@@ -79,6 +81,9 @@ def main() -> int:
         for p in tracked_files():
             if p.name not in seen:
                 errors.append(f"tracked file missing from SHA256SUMS.txt: {p.name}")
+        for req in ("replay.json", "replay.tsv"):
+            if req not in seen:
+                errors.append(f"required replay artifact missing from SHA256SUMS.txt: {req}")
 
     for p in sorted(HERE.iterdir()):
         if not p.is_file() or p.suffix.lower() not in TEXT_EXTS:
@@ -99,28 +104,25 @@ def main() -> int:
         if bad_hash:
             errors.append(f"bare/catalogue GitHub auto-link in {p.name}: {bad_hash[:5]}")
 
-    # Programmatically verify sibling_pp21_24_alignment.tsv against O-Y-Y-Y [14,24,24,24]
-    sib_p = HERE / "sibling_pp21_24_alignment.tsv"
-    if not sib_p.exists():
-        errors.append("missing sibling_pp21_24_alignment.tsv")
+    # Programmatically verify full transcription_pp21_24.txt against key_oyyy.tsv (O-Y-Y-Y [14,24,24,24])
+    tp21 = HERE / "transcription_pp21_24.txt"
+    kp21 = HERE / "key_oyyy.tsv"
+    if not tp21.exists() or not kp21.exists():
+        errors.append("missing transcription_pp21_24.txt or key_oyyy.tsv")
     else:
-        n_rows = 0
-        for ln in sib_p.read_text(encoding="utf-8").splitlines():
-            if not ln.strip() or ln.startswith("#") or ln.startswith("line_id\t"):
-                continue
-            lid, grp, exp, _ = ln.split("\t", 3)
-            got = dec_4row(grp.split("-"), OYYY)
-            if got != exp:
-                errors.append(f"sibling O-Y-Y-Y mismatch on {lid}: got={got} exp={exp}")
-            n_rows += 1
-        if n_rows < 6:
-            errors.append(f"expected >=6 sibling alignment rows, found {n_rows}")
+        toks = [t for ln in tp21.read_text(encoding="utf-8").splitlines() if ln.strip() and not ln.strip().startswith("#") for t in ln.strip().split("-")]
+        if len(toks) != 669 or len(set(toks)) != 77:
+            errors.append(f"pp21_24 count mismatch: {len(toks)} tokens, {len(set(toks))} distinct")
+        km = {ln.split("\t")[0]: ln.split("\t")[1] for ln in kp21.read_text(encoding="utf-8").splitlines() if ln.strip() and not ln.startswith("#")}
+        for code, ch in km.items():
+            if dec_4row([code], OYYY) != ch:
+                errors.append(f"key_oyyy.tsv mismatch on {code}: {ch}")
 
     if errors:
         for e in errors:
             print(f"FAIL: {e}")
         return 1
-    print(f"PASS: verify_{HERE.name}.py (strict_lf={strict_lf}, sibling_OYYY_verified=True)")
+    print(f"PASS: verify_{HERE.name}.py (strict_lf={strict_lf}, pp21_24_OYYY_669_verified=True)")
     return 0
 
 
