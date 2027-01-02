@@ -1,0 +1,189 @@
+{
+ "schema_version": 1,
+ "target": "barclay1813",
+ "title": "Thomas Barclay, Harlem, New York, to Sir George Prevost, 20 May 1813 (not in the catalogue): the coded postscript on prisoners of war",
+ "documents": [
+  {
+   "id": "barclay1813",
+   "read": "read",
+   "shelfmark": "Library and Archives Canada, RG 8 I, British military records, \"C\" series, vol. 689, pp. 62-63 (FamilySearch film 008308832, images 1291-1292)",
+   "date": "20 May 1813",
+   "year": 1813,
+   "country": "Canada",
+   "route": "Harlem, New York -> Canada",
+   "language": "English",
+   "pages": 2,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 221,
+    "distinct": 110,
+    "unit": "code groups",
+    "file": "transcription.txt",
+    "measured": true
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSRV-2W7Q-T",
+    "image_quality": "good",
+    "notes": "Two copies, the second by an agent that saw only the images (transcription_copy2.txt): all groups agree, three figures left open. 206 groups as written, 221 numbers."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "code"
+  ],
+  "summary": "Printed telegraph vocabulary, Quebec, 1 April 1809: an alphabetical list of about 3,500 words, 26 to 3562, each with its derived forms; by hand, letters 1-25 and working signs (650 = take the second word of the next number, 808 the third, 1122 the fourth, 1555 the fifth).",
+  "symbol_kind": "digits",
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": true
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "word_division": "kept",
+  "distinct_symbols": 110,
+  "diacritics": {
+   "used": false
+  }
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "found": "not found",
+   "used": false,
+   "where": "No words over the numbers and no clear version with the letter; not in Rives 1894, Cruikshank or Wood. See PRIOR_ART.md."
+  },
+  "inputs": [
+   "images",
+   "key from archive"
+  ],
+  "attack": "key from archive",
+  "human_role": "Andrew Beling set the task and its rules. AI agents found the letter and the code book, copied both, read and wrote. No person has checked the numbers or the reading against the images.",
+  "tools": [
+   "Python (replay.py, control.py, check_support.py)"
+  ],
+  "models": [
+   "AI agents (model not named)"
+  ],
+  "first_date": "2027-01-01",
+  "last_date": "2027-01-02"
+ },
+ "solution": [
+  {
+   "date": "2027-01-01",
+   "kind": "access",
+   "technique": [
+    "other"
+   ],
+   "what": "Full-text search of the Canadian military records for pairs of code numbers; the bare page found in C series vol. 689.",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "hypothesis",
+   "technique": [
+    "repeat/pattern analysis"
+   ],
+   "what": "Attempt written down before the code book was read, with a few glosses of vol. 1712 already seen: kind of code and some common words, no text.",
+   "result": "partial"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "key from source",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Code book headed \"Colonel Barclay's\" found in C series vol. 1712 and read from the images; the letter decoded with it.",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "verification",
+   "technique": [
+    "other"
+   ],
+   "what": "Second copies of the numbers and of the code book entries by an agent that saw only the images: no difference in any value used.",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Entries dealt to the numbers at random 2,000 times (control.py); 41 values compared with two printed letters in the same code, 7 with a third (check_support.py).",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "validation": {
+   "date": "2027-01-01",
+   "model": "none",
+   "file": "decryption.txt",
+   "tokens": 165,
+   "verdict": "not applicable",
+   "notes": "Read with the surviving code book; see NOTES.md, Checks"
+  },
+  "class": "read",
+  "key": "recovered",
+  "method": "read after matching with key from external sources",
+  "method_basis": "The letter does not name its code; the book was found in another volume of the same series, headed by hand \"Colonel Barclay's\", and fits. Not a solution from the cipher text.",
+  "key_evidence": "The surviving code book. 38 of 41 of its values agree with the words printed over the same numbers in Barclay's letters of 20 July and 31 August 1813, and 6 of 7 in that of 25 September (check_support.py; the differences are explained in NOTES.md).",
+  "verification": [
+   "key confirms",
+   "historical consistency",
+   "matched control"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "ajbeling",
+    "role": "new cipher with solution",
+    "date": "2027-01-01",
+    "note": "Andrew Beling, with AI agents: the letter and its code book found and matched, both copied, the text read."
+   }
+  ],
+  "contribution": [
+   "transcription"
+  ],
+  "key_file": "key.tsv",
+  "fraction_read": 0.994,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "164 of 165 cipher words given whole by key.tsv (replay.py); 162 without the two words whose numbers have a blotted figure.",
+  "gaps": [
+   {
+    "item": "62.3, 808 2399",
+    "blocker": "needs-physical-access",
+    "detail": "A working sign stands where prisoners (2339) is meant; only Barclay's own copy could show what he wrote."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "barclay1813",
+    "label": "Thomas Barclay to Sir George Prevost, Harlem, 20 May 1813, the coded postscript",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "en",
+    "state": "read",
+    "cipher_words": 165,
+    "holes": 1,
+    "read_share": 0.994,
+    "summary": "Barclay tells Prevost that British prisoners of war are being enticed into the American service, asks him to let no American go home on parole, and warns that the American government has sent goods to win over the Indians friendly to the King.",
+    "note": "1 hole in 165 cipher words."
+   }
+  ]
+ }
+}
