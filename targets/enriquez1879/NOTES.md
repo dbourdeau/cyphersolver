@@ -1,6 +1,6 @@
-# enriquez1879: General J. Enríquez, Puebla, to the Minister of War, April 1879 to October 1880; the same key with General Cerda and Governor Méndez to August 1882
+# enriquez1879: General J. Enríquez, Puebla, to the Minister of War, January 1879 to October 1880; the same key with General Cerda and Governor Méndez to August 1882
 
-Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.4/9925 (catalogue 11487), four telegrams of exp. 11850, and four of exps. 11772, 11851 and 11852. The scans are linked, not copied.
+Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.4/9925 (catalogue 11487), four telegrams of exp. 11850, four of exps. 11772, 11851 and 11852, and eleven of exp. 12146. The scans are linked, not copied.
 
 **Read.** The telegrams of 22 and 23 April have no clear copy. The four others, of 14 April to 5 August, have one of the time in the file and were added on 27 December 2026 (below): 66 of 71 cipher words straight from the key, 5 more with a slip that the copies settle.
 
@@ -67,6 +67,56 @@ Differences from the copies: 11772 p. 92 leaves out *hoy*. 11852 p. 157 has *Jua
 - 11852 p. 36: Not compared with the scan in the review.
 - 11852 pp. 155-156: Compared with the scan in the review by an AI agent: no difference in the numbers.
 
+## Eleven telegrams of exp. 12146, January 1879 to May 1880
+
+Added on 2 January 2027. [Reading](reading_12146.md) · [English](translation_12146.md) · [numbers](transcription_12146.txt) · [word by word](words_12146.tsv) · [check](decode_12146.py) · [control](control_12146.py)
+
+**Who read them first:** the Ministry of War, at the time. Every one has its clear text in the file, on the same sheet or beside it. The key is that of this folder (Brice Dudout, PR #3207). No modern copy or reading was found on 2 January 2027 (this repository with its issues and pull requests, the titles and abstracts of Mark Vladimir Prizmic's papers on Zenodo, and the DataCite index).
+
+| page | sender | place, date | clear copy | numbers | cipher words | from the key | from the clear copy | not settled |
+|---|---|---|---|---|---|---|---|---|
+| [12146 p. 5](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_12146.pdf#page=5) | Gen. J. Enríquez | Puebla, 1879-01-09 | p. 6 | 180 | 40 | 37 | 3 | 0 |
+| [12146 p. 8](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_12146.pdf#page=8) | Gen. J. Enríquez | Puebla, 1879-01-27 | on the sheet | 15 | 4 | 4 | 0 | 0 |
+| [12146 p. 24](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_12146.pdf#page=24) | Gen. Bibiano Hernández | Puebla, 1879-05-09 | on the sheet | 28 | 5 | 5 | 0 | 0 |
+| [12146 p. 26](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_12146.pdf#page=26) | Gen. J. Enríquez | Puebla, 1879-06-10 | p. 25 | 65 | 14 | 12 | 2 | 0 |
+| [12146 p. 27](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_12146.pdf#page=27) | Gen. J. Enríquez | Puebla, 1879-07-05 | p. 28 | 46 | 10 | 10 | 0 | 0 |
+| [12146 p. 52](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_12146.pdf#page=52) | Gen. A. Pradillo | Orizaba, 1879-08-17 | p. 53 | 41 | 7 | 7 | 0 | 0 |
+| [12146 p. 62](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_12146.pdf#page=62) | Gen. J. Enríquez | Orizaba, 1879-09-03 | p. 63 | 81 | 16 | 15 | 1 | 0 |
+| [12146 p. 67](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_12146.pdf#page=67) | Gen. J. Enríquez | Orizaba, 1879-09-07 | p. 68 | 88 | 18 | 15 | 3 | 0 |
+| [12146 p. 78](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_12146.pdf#page=78) | Gen. J. Enríquez | Puebla, 1879-09-12 | p. 79 | 46 | 9 | 7 | 2 | 0 |
+| [12146 p. 139](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_12146.pdf#page=139) | Gen. J. Enríquez | Puebla, 1880-04-05 | p. 140 | 40 | 10 | 10 | 0 | 0 |
+| [12146 p. 144](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_12146.pdf#page=144) | Gen. J. Enríquez | Puebla, 1880-05-01 | p. 145 | 62 | 14 | 13 | 1 | 0 |
+| all | | | | 692 | 147 | 135 | 12 | 0 |
+
+135 of 147 cipher words (91.8%) come straight from the key. The clear copies give the other 12: ten have a slip in the numbers, and two (*destacamentos* and *Cordova*, p. 67) are for the most part not in the cipher at all.
+
+They carry the key back from April to 9 January 1879. In the first, Lieutenant Colonel Noriega of the First Cavalry has found an anonymous warning on his balcony that his men mean to mutiny over their pay. Those of 3 and 7 September are about moving the Division of the East from Orizaba. The others ask for leave to come to the capital or report a departure. General Bibiano Hernández and General A. Pradillo use the key as well.
+
+**Three numbers that are not letters: 60, 80 and 90.** They are not in `key.tsv` and stand four times in these telegrams. On p. 67 the clear copy has *Para marchar ¿retiro destacamentos de Córdova y Coscomatepec?*, and the cipher has 60 after *marchar* and 90 after *Coscomatepec*. On p. 26 the copy has *y conviene que vaya. ¿Lo permite Ud.?*, with 80 after *vaya* and 80 at the end. So they are very probably question marks, opening and closing, three numbers for one sign as with most letters. A plain stop is less likely: where the copies have a stop, a colon or a semicolon inside a run of cipher (pp. 5, 62 and 78), the cipher has no number. But four places are few, p. 26 alone would not decide it, no other telegram of this folder has these numbers, and the second agent (below), which had not seen the copies, took them for stops. They are not counted as words.
+
+Words with a slip (in brackets what the numbers give):
+
+- 12146 p. 5: *balcon* (balco), *sueldo* (s?eldo), *un* (uo)
+- 12146 p. 26: *general* (oeneral), *conviene* (comviepe)
+- 12146 p. 62: *puntos* (ppuntos)
+- 12146 p. 78: *un* (en), *necesito* (necesbto)
+- 12146 p. 144: *capital* (capitab)
+- 12146 p. 67: *el* (al)
+
+On p. 67 the cipher has *dest* and then *ova*; the numbers for *-acamentos de Cord-* are missing, so the telegraph seems to have dropped a line.
+
+Differences from the copies: p. 62 has *dificultaria*, "would be difficult", where the copy has *dificulta via*; p. 144 has *hablarle*, the copy *hablar*; p. 26 has *esta* in clear, the copy *esa*; p. 62 *las* in clear, the copy *los*. Spellings of the cipher kept: *buelbas*, *sublebar*, *presisa*, *Enrriquez*; the copies have *vuelbas*, *sublevar*, *precisa*, *Enriquez*.
+
+Checks:
+
+- An AI agent copied the telegrams with the key and the clear copies known to it. A second one copied them again from images of the cipher alone, and knew neither: of 692 numbers one differed (p. 24, 27 or 47, both *h*; 47 is taken).
+- That second agent then solved all eleven from its own copy, from the ciphertext and the words in clear on the sheets, without key or clear copies; only *dest-ova* on p. 67 it did not understand. On p. 78 letters written on the back show through in reverse; it reports that it saw them and did not use them. It gave a letter to 66 numbers; 65 are in `key.tsv`, and all 65 agree. The last is 69, which it marked as a guess. Its key was written down before it was compared.
+- Control (control_12146.py): 99 words of three letters or more; key.tsv gives 90; 10000 shuffled keys: mean 0.001, best 1.
+- A third agent, which had made neither copies nor reading, compared all numbers with the images and counted again with its own script: the same counts.
+- No person has checked the images or the texts.
+
+Credit: Andrew Beling, with AI agents: the find, the copies, the readings, the translations and the values of 60, 80 and 90. Images: AHSEDENA, Memórica México (linked, not copied).
+
 ## Key
 Units 2, 4, 6, 8, 1, 3, 5, 7, 9, 0 stand for a to j when the tens figure is 2, 3 or 4, for k, l, ll, m, n, ñ, o, p, q, r when it is 1, 5 or 7, and for s, t, u, v, x, y, z when it is 6, 8 or 9. Full list in [key.tsv](key.tsv).
 
@@ -95,6 +145,9 @@ The minister's draft answer on p. 24, in clear, orders that the force about to l
 ## Transcription doubts
 - `4`, `6` (t1) - read: single figures; checked: image, decode
 - the words in braces in the readings: *lista*, *verificado* - read: as on the form; checked: image, decode
+- **12146 p. 24, `47`** (*h* in *marcho*) - read: 47; checked: image, decode; 27 is possible, and is *h* too.
+- **12146 p. 62, `41`** (*e* in *mejor*) - read: 41; checked: image, decode, clear copy p. 63; the second figure is blotted, 42 or 44 are possible by the image.
+- **12146 p. 144, `64`** (*t* in *permita*) - read: 64; checked: image, decode, clear copy p. 145; the 4 is written over.
 
 ## Remaining gaps
 - lista (t1), verificado (t2) - blocker: no-key-material; the figures on the form do not give the letter; the sender's draft is not in the file
