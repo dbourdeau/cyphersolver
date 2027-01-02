@@ -319,7 +319,7 @@
     "distinct_symbols": 139,
     "diacritics": {
       "used": true,
-      "note": "Three diacritic series (+ cross above, _ overbar, and superscript letters/prime ' /^e /^o) appear on 48/426 R722 groups (40 types) and are catalogued on R667 p. 2 and R703 p. 2; bigram Z-score and repeated overbarred runs in companion letter phi rule out + and _ as nulls."
+      "note": "Three diacritic series (+ cross above, _ overbar, and superscript letters/prime ' /^e /^o) appear on 48/426 R722 groups (40 types) and are catalogued on R667 p. 2 and R703 p. 2; 8 numbers never appear bare, and repeated overbarred runs in companion letter phi plus a small bigram Z-score drop suggest + and _ are probably not nulls."
     },
     "homophones": {
       "used": true
@@ -499,7 +499,7 @@
         "statistical test",
         "repeat/pattern analysis"
       ],
-      "what": "Joint R722 + phi bare corpus (481 tokens, 113 types, 405 pairs) raises bigram repeat Z-score from +6.06 to +8.72 (4 shared bigrams across letters). Deleting + tokens lowers Z (+5.85 vs +6.06) and phi l.16/20 repeats consecutive overbarred runs, ruling out + and _ as nulls. Occupancy autocorrelation over 136 active grid codes is elevated at lags 1-4 (1.25-1.39x) and drops to 1.05x at lag 5.",
+      "what": "Joint R722 + phi bare corpus (481 tokens, 113 types, 405 pairs) raises bigram repeat Z-score from +6.06 to +8.72 (4 shared bigrams across letters). Deleting + tokens slightly lowers Z (+5.85 vs +6.06, a small difference and not a formal test), 8 numbers never appear bare, and phi l.16/20 repeats consecutive overbarred runs, suggesting + and _ are probably not nulls. Occupancy autocorrelation over 136 active grid codes is elevated at lags 1-4 (1.25-1.39x) and drops to 1.05x at lag 5.",
       "result": "worked"
     },
     {
@@ -561,7 +561,7 @@
     "verification": [
       "none"
     ],
-    "notes": "Split on 14 Oct 2026 from sp106box10. Re-examined 31 Dec 2026 across all 11 full-resolution DECODE records: R722 re-transcribed with three diacritic series (+, _, '/^x; 426 groups, 36 fixes), complete 200-599 frequency grid (631 tokens across R667 + R684 p. 2) and 22 verbatim fragments of companion letter phi extracted, partial key extended and audited (hatai/partial_key.tsv), and Parallel Tempering + fair controls confirmed genuine signal (+24.1 pts) but no global convergence without the remaining text of phi or archival clear copies.",
+    "notes": "Split on 14 Oct 2026 from sp106box10. Re-examined 31 Dec 2026 across all 11 full-resolution DECODE records: R722 re-transcribed with three diacritic series (+, _, '/^x; 426 groups; 17 group-level corrections [7 restored, 10 misread], 6 clear-text passage corrections, and 48 diacritic annotations), complete 200-599 frequency grid (631 tokens across R667 + R684 p. 2) and 22 verbatim fragments of companion letter phi extracted, partial key extended and audited (hatai/partial_key.tsv), and Parallel Tempering + fair controls confirmed genuine signal (+24.1 pts) but no global convergence without the remaining text of phi or archival clear copies.",
     "fraction_read": 0,
     "fraction_read_method": "measured",
     "fraction_read_source": "hatai/r722_diacritics.txt: 426 code groups (112 numbers, 139 kinds with their marks), none read as sense beyond the values fixed by the clear text",
@@ -591,7 +591,7 @@
       {
         "who": "hatai",
         "role": "transcription",
-        "note": "31 Dec 2026 full-resolution diacritic re-transcription of R722 (36 fixes), complete 200-599 R667+R684 grid, 22 companion-letter phi fragments, partial key audit/refutations, and audited Parallel Tempering negative result (with Gemini/Antigravity)"
+        "note": "31 Dec 2026 full-resolution diacritic re-transcription of R722 (17 group-level corrections, 6 clear-text passage corrections, 48 diacritic annotations), complete 200-599 R667+R684 grid, 22 companion-letter phi fragments, partial key audit/refutations, and audited Parallel Tempering negative result (with Gemini/Antigravity)"
       },
       {
         "who": "hammarlind",
