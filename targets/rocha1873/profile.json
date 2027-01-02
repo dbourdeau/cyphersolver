@@ -108,6 +108,42 @@
     "image_quality": "good",
     "notes": "Copied from the image by the contributor's agent. Not compared with the scan in the review. No person has checked it."
    }
+  },
+  {
+   "id": "9309 pp. 5-6",
+   "read": "read",
+   "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.4/9309, PDF pp. 5-6",
+   "date": "1872-09-05",
+   "year": 1872,
+   "country": "Mexico",
+   "route": "Saltillo -> Mexico City",
+   "places": {
+    "from": "Saltillo",
+    "to": "Mexico City"
+   },
+   "language": "Spanish",
+   "pages": 2,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "Clear text of the time: pp. 2-3, the Ministry's draft, with gaps and garbled places.",
+    "partial": true
+   },
+   "length": {
+    "tokens": 297,
+    "distinct": 52,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription_9309.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_9309.pdf#page=5",
+    "image_quality": "good",
+    "notes": "Copied from the image by an AI agent and copied again by a second one that saw only the images. No person has checked it."
+   }
   }
  ],
  "system": {
@@ -204,6 +240,12 @@
    "kind": "verification",
    "what": "2 more telegram(s) (issue #5893) run through the key by script: 181 of 240 cipher words straight from the key, 18 more from the clear texts of the time, 41 holes.",
    "result": "worked"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "reading",
+   "what": "1 more telegram (exp. XI/481.4/9309) matched with the key of this folder and run through it by script: 39 of 77 cipher words straight from the key as it stood, 23 more from the clear texts of the time, 15 holes.",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -226,17 +268,19 @@
   "method_basis": "Key rebuilt from General Sóstenes Rocha's telegram of 28 March 1874 with the ministry's own clear copy (AHSEDENA 11019 pp. 3-5).",
   "key_file": [
    "key_rocha.tsv",
-   "key_5893.tsv"
+   "key_5893.tsv",
+   "key_9309.tsv"
   ],
   "key_evidence": "The governor's own version of the same text (targets/garcia1873), decoded with an unrelated key from another telegram, gives the same four words. 253 = se is glossed by a clerk on 11019 p. 3.",
   "contribution": [
    "transcription",
-   "key recovered"
+   "key recovered",
+   "key extended or corrected"
   ],
-  "fraction_read": 0.8327,
+  "fraction_read": 0.8261,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "decode.py --check: 5 of 5 cipher words, since 121 = fuerza is proved. | With the telegrams added on 1 January 2027 (decode_5893.py --check: 199 of 240 cipher words): 204 of 245.",
+  "fraction_read_source": "decode.py --check: 5 of 5 cipher words, since 121 = fuerza is proved. | With the telegrams added on 1 January 2027 (decode_5893.py --check: 199 of 240 cipher words): 204 of 245. | With the telegram of exp. XI/481.4/9309 added on 1 January 2027 (decode_9309.py --check: 62 of 77 cipher words): 266 of 322.",
   "verification": [
    "key confirms",
    "historical consistency"
@@ -274,6 +318,20 @@
     "who": "contemporary",
     "role": "key or decipherment used",
     "note": "Clear copies and decipherments of the time in the files, for 10907 pp. 6-7."
+   },
+   {
+    "who": "ajbeling",
+    "role": "new cipher with solution",
+    "date": "2027-01-01",
+    "note": "1 telegram of exp. XI/481.4/9309: the find, the copies, the match with the key, the reading. With AI agents.",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_9309.pdf#page=5"
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "date": "1872",
+    "note": "The clear texts of the Ministry of War in exp. XI/481.4/9309.",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_9309.pdf#page=5"
    }
   ],
   "gaps": [
@@ -353,6 +411,23 @@
      "date": "2027-01-01",
      "note": "Read in Spanish, clear and cipher together: the sense is clear, with gaps or doubtful words. Not compared with the scan in the review. No person has checked it."
     }
+   },
+   {
+    "doc": "9309 pp. 5-6",
+    "label": "5 September 1872, Rocha: against Governor Cepeda of Coahuila",
+    "state": "read",
+    "language": "es",
+    "transcription": "transcription_9309.txt",
+    "decryption": "decryption_9309.txt",
+    "reading": "reading_9309.md",
+    "reading_section": "## 5 September 1872, Rocha: against Governor Cepeda of Coahuila",
+    "cipher_markup": "**",
+    "translation": "translation_9309.md",
+    "summary": "He calls Governor Victoriano Cepeda the chief obstacle to peace in Coahuila and asks leave to remove him.",
+    "cipher_words": 77,
+    "holes": 15,
+    "read_share": 0.805,
+    "note": "39 of 77 cipher words straight from the key, 23 more from the clear text of the time, 15 holes."
    }
   ]
  }

@@ -2,6 +2,8 @@
 
 Status: read in part. Three telegrams: two read, one (7 January 1873) read in part. The first, which gave the folder its name, was read by Andrew Beling, with AI agents, 26 Dec 2026: **5 of 5 cipher words**. Its fifth word, the number 121 = *fuerza*, was inferred then and is proved since 1 January 2027 by another telegram. The key comes from a telegram that the ministry deciphered at the time. No person has checked the images.
 
+1 January 2027: 1 more telegram (exp. XI/481.4/9309; 1 read), in the section "General Rocha against the governor of Coahuila, 5 September 1872". The Ministry's clerks read most of it at the time. With the earlier texts of the folder: 266 of 322 cipher words (82.6%).
+
 1 January 2027: 2 more telegrams (issue #5893; 1 read, 1 read in part), in the section "Two more telegrams of General Rocha, 31 December 1872 and 7 January 1873". All 3 texts of the folder: 2 read, 1 read in part; 204 of 245 cipher words (83.3%).
 
 The same message in the governor's own cipher is in **[garcia1873](../garcia1873/NOTES.md)**: one folder per key.
@@ -55,6 +57,10 @@ The copy received at Veracruz was copied by one AI agent. Benítez's draft on p.
 ## Transcription doubts
 
 - none: every number is plain on both sheets, and the draft and the copy received agree.
+- `12` or `13`, in `76 12 28 23 16` (9309 pp. 5-6) - read: 12; checked: image, decode, transcription; the second figure stands at the edge of the page; it belongs to *pacificacion*, which the clear copy gives
+- `22` or `23`, in `13 22 6 26` (9309 pp. 5-6) - read: 22; checked: image, decode, transcription; the second figure is overwritten in heavy ink; it belongs to *persigue*
+- `282` or `252` or `232`, in `14 282 181` (9309 pp. 5-6) - read: 282; checked: image, decode, transcription; the middle figure is narrow with a heavy top; it belongs to *pugna*, which the clear copy gives
+- `110` or `1 10` or `160`, in `14 110 76` (9309 pp. 5-6) - read: 110; checked: image, decode, transcription; a gap after the first 1, the middle 1 joined to the 0; it belongs to *estado*
 
 ## Two more telegrams of General Rocha, 31 December 1872 and 7 January 1873 (issue #5893)
 
@@ -82,9 +88,41 @@ Checks:
 
 Credit: tox5tox5, with Claude (Anthropic) (issue #5893): the copies, the readings and the translations. Images: AHSEDENA, Memórica México (linked, not copied).
 
+## General Rocha against the governor of Coahuila, 5 September 1872
+
+Added on 1 January 2027 from AHSEDENA exp. XI/481.4/9309. [Reading](reading_9309.md) · [English](translation_9309.md) · [transcription](transcription_9309.txt) · [word by word](words_9309.tsv) · [check](decode_9309.py) · [new values](key_9309.tsv)
+
+**Who read them first:** the clerks of the Ministry of War, in 1872, whose clear texts are in the same file. These are not independent solutions. Key: Andrew Beling, with AI agents (26 December 2026), from a telegram deciphered at the time; tox5tox5 added to it (issue #5893). What is new here is the match of the telegram with the key, two copies of the cipher, the word-by-word count, and the places named below.
+
+| page | from | place, date | received | clear text of the time | numbers | cipher words | from the key | from the clear text | holes | state |
+|---|---|---|---|---|---|---|---|---|---|---|
+| [9309 pp. 5-6](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_9309.pdf#page=5) | Gen. Sóstenes Rocha | Saltillo, 5 September 1872 | 9 September | pp. 2-3, the Ministry's draft, with gaps and garbled places | 297 | 77 | 39 | 23 | 15 | read |
+
+Together: 297 numbers, 77 cipher words, 39 from the key as it stood, 23 more from a clear text of the time, 15 holes (62 of 77, 80.5%).
+
+The Ministry's draft is garbled where the numbers have slips (*rvostu todo gejero*, *al nicenci conferencia d óph*, *no go ahora emosegsirasi*). The clerk also gave values to five numbers that have none in our key: 78 *dice* (*acojen á nch dice*), 81 *diga* (*que diga esta jsll* and *digame pone*), 99 *esta*, 98 *ll* and 68 *conferencia*. They make no sense in these sentences, so the words stay open and the values are not in the key file. New against it: *los que se acojen á ...*, *estorbos de todo género*, *no podemos seguir así*, *licenciado* and perhaps *López*. All rest on the sentence and not on a text of the time, so they are counted as holes.
+
+This is the earliest telegram in the key: four months before those of December 1872 and January 1873.
+
+Holes (the word that the sentence asks for, and in brackets what the key gives; or the numbers):
+
+- 9309 pp. 5-6: *y* (t), *aprisiona* (aprisind), *a* (d), *los* (lor), *que* (gr), `14 25 78`, `81`, `99 19 8 98`, *licenciado* (nicemci?), *Lopez* (dophz), `81`, *de* (tu), *genero* (gejero), *podemos* (go?cmos), *seguir* (egsir)
+
+Checks:
+
+- The key was run over all the numbers by script (decode_9309.py --check): the counts are in the table. A word with a wrong, missing or extra number is a hole, unless a clear text of the time gives it.
+- An AI agent copied the cipher from the images; a second one copied it again without seeing the first copy, the key or the reading. Together with exp. 12099 they differed in seven places, each looked at again on the enlarged image.
+- A third agent, which had not made the reading, checked the earlier word list and its count. The count here is stricter than the one it checked: a word that only the sentence supports is now a hole.
+- A further agent, which had made neither the reading nor these files, copied the cipher again, counted from the key files with a script of its own, and compared the words with the clear texts. Its corrections are in the text and the counts above.
+- No person has checked the images or the texts. The printed literature and DECODE were not searched for this telegram.
+
+Credit: Andrew Beling, with AI agents: the find, the copies, the match with the key, the reading and the translation. The key and the Ministry's clerks: see the top of this section. Images: AHSEDENA, Memórica México (linked, not copied).
+
 ## Remaining gaps
 
 - 10907 pp. 23-29: 38 of 107 cipher words: not sure or not read. Blocker: open-codes; word numbers that only this sentence supports, and words with a slip; no clear text of the time was found.
+- 9309 pp. 5-6: 14 25 78; 81 (twice); 99 19 8 98 - blocker: no-key-material; 78, 81, 98 and 99 have no value in our key, and the draft of the time has *nch dice*, *diga* and *esta jsll*, which make no sense there; another telegram of General Rocha with a clear copy, or his key sheet, would settle them
+- 9309 pp. 5-6: eleven words with slips that only the sentence supports (list above) - blocker: no-key-material; the draft of the time does not give them
 
 ## Escalation
 

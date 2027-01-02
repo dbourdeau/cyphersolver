@@ -2,6 +2,8 @@
 
 Status: read in part. 79 of 98 cipher words are sure over the two copies (81 %). The key passed a held-out test. No person has checked the images or the reading.
 
+1 January 2027: 8 more telegrams (exp. XI/481.4/12099, tomo I; 7 read, 1 not read), in the section "Seven more telegrams, June and July 1878, and one that nobody has read". The Ministry's clerks read most of them at the time. With the earlier texts of the folder: 409 of 444 cipher words (92.1%).
+
 1 January 2027: 9 more telegrams (issue #5908; 9 read), in the section "Nine more telegrams, May to July 1878". All 16 texts of the folder: 15 read, 1 read in part; 318 of 347 cipher words (91.6%).
 
 AHSEDENA, Fondo Operaciones Militares, exp. XI/481.4/9923, on Memórica México. The scans are linked, not copied. The Memórica record of file 9923 gives the
@@ -46,6 +48,8 @@ The sweep note says that no decipherment is filed for this telegram of 5 July. T
 - `27` or `37`, line 14 (f1) - read: 27; checked: image, decode, transcription; gives *si[e]ra*
 - `33` or `53`, line 8 (f2) - read: 33, under a tear; checked: image, decode, transcription; the first copy has 33
 - `47` or `57`, line 5 (f2) - read: 47, corrected on the sheet; checked: image, decode, transcription
+- `19` or `59`, in `35 47 19` (12099-1 p. 159) - read: 19; checked: image, decode, transcription; the 1 has a bar like that of a 5, perhaps corrected; it belongs to *moverse*, which the clear copy gives
+- `19` or `17`, in `35 19 45 19 47` (12099-1 p. 169) - read: 19; checked: image, decode, transcription; the second figure is overwritten; it belongs to *andres*, which the clear copy gives
 
 ## Nine more telegrams, May to July 1878 (issue #5908)
 
@@ -91,10 +95,51 @@ Checks:
 
 Credit: tox5tox5, with Claude (Anthropic) (issue #5908): the copies, the readings and the translations. Images: AHSEDENA, Memórica México (linked, not copied).
 
+## Seven more telegrams, June and July 1878, and one that nobody has read
+
+Added on 1 January 2027 from AHSEDENA exp. XI/481.4/12099, tomo I. [Reading](reading_12099.md) · [English](translation_12099.md) · [transcription](transcription_12099.txt) · [word by word](words_12099.tsv) · [check](decode_12099.py)
+
+**Who read them first:** the clerks of the Ministry of War, in 1878, whose clear texts are in the same file (except for p. 184, which they could not read). These are not independent solutions. Key: the rule was seen by Daniel Bourdeau, the key written by Brice Dudout, with AI agents, from a clear text of the time; tox5tox5 added to it (issue #5908). What is new here is the match of the telegrams with the key, two copies of the cipher, the word-by-word count, and the places named below.
+
+| page | from | place, date | received | clear text of the time | numbers | cipher words | from the key | from the clear text | holes | state |
+|---|---|---|---|---|---|---|---|---|---|---|
+| [12099-1 p. 69](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_12099_1.pdf#page=69) | Gen. Hipólito Charles | Saltillo, about 25 June 1878 | not noted | on the sheet | 45 | 6 | 6 | 0 | 0 | read |
+| [12099-1 p. 73](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_12099_1.pdf#page=73) | Gen. Hipólito Charles | Saltillo, June 1878 | 27 June, 10.30 a.m. | p. 72 | 39 | 8 | 6 | 2 | 0 | read |
+| [12099-1 p. 119](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_12099_1.pdf#page=119) | Gen. Hipólito Charles | Saltillo, 5 July 1878 | 11.20 a.m. (5 or 6 July) | p. 118, with a gap | 98 | 16 | 12 | 3 | 1 | read |
+| [12099-1 p. 159](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_12099_1.pdf#page=159) | Gen. Hipólito Charles | Saltillo, 14 July 1878 | 15 July, 12.15 a.m. | p. 158 | 54 | 11 | 3 | 7 | 1 | read |
+| [12099-1 p. 160](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_12099_1.pdf#page=160) | Gen. Hipólito Charles | Saltillo, 15 or 16 July 1878 | 17 July, 9.37 a.m. | on the sheet | 52 | 9 | 6 | 3 | 0 | read |
+| [12099-1 p. 169](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_12099_1.pdf#page=169) | Gen. Hipólito Charles | Saltillo, 17 July 1878 | 6 p.m. | p. 167 | 155 | 28 | 20 | 8 | 0 | read |
+| [12099-1 p. 178](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_12099_1.pdf#page=178) | Gen. Hipólito Charles | Saltillo, 19 July 1878 | 20 July, afternoon | on the sheet | 63 | 15 | 10 | 5 | 0 | read |
+| [12099-1 p. 184](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_12099_1.pdf#page=184) | Gen. Hipólito Charles | Saltillo, 20 July 1878 | 3.55 p.m. | none; the Ministry noted that, "except the underlined figures, the others are not of the key" | 19 | 4 | 0 | 0 | 4 | decoded, not read |
+
+Together: 525 numbers, 97 cipher words, 63 from the key as it stood, 28 more from a clear text of the time, 6 holes (91 of 97, 93.8%).
+
+New against the clerks' texts: on p. 159 they wrote *una fuerza de Amador*; the numbers give *uanzada*, so *avanzada* (an outpost), counted as a hole because only the sentence supports it. On p. 119 they left a blank for a place-name before *Coahuila*; the numbers give *ereso* (perhaps *Progreso*).
+
+**Not read: p. 184.** Charles to the Minister, Saltillo, 20 July 1878: 19 numbers between words in clear, `27 75 44 93 52 25 95 27 45 52 24 25 34 20 29 76 45 27 90`. The key of this folder gives nothing (`i????h?ir??h??j?ri?`), and none of twelve other keys of 1876-1879 in this repository gives sense (those of trevino1878, trevino1878b, canales1878, canales1879, diezgutierrez1878, diezgutierrez1878b, naranjo1877, cuellar1877, cuellar1879, martinez1878, tolentino1878 and altamirano1876). The Ministry noted that, except for the underlined figures, they "are not of the key". It counts here as four words not read, the least that 19 letters are likely to be; the true number is unknown.
+
+Holes (the word that the sentence asks for, and in brackets what the key gives; or the numbers):
+
+- 12099-1 p. 119: `19 45 19 47 39`
+- 12099-1 p. 159: *avanzada* (uanzada)
+
+Checks:
+
+- The key was run over all the numbers by script (decode_12099.py --check): the counts are in the table. A word with a wrong, missing or extra number is a hole, unless a clear text of the time gives it.
+- An AI agent copied the cipher from the images; a second one copied it again without seeing the first copy, the key or the reading. Over the whole file (34 telegrams) and exp. 9309 they differed in seven places, each looked at again on the enlarged image.
+- A third agent, which had not made the reading, worked out every count of the earlier word list again from the copies and the key files, and compared a sample of its words with the images. The count here is stricter than the one it checked: a word that only the sentence supports is now a hole.
+- A further agent, which had made neither the reading nor these files, copied 13 of the 34 telegrams of the file again, counted from the key files with a script of its own, and compared the words with the clear texts. Its corrections are in the text and the counts above.
+- No person has checked the images or the texts. The printed literature and DECODE were not searched for these telegrams.
+
+Credit: Andrew Beling, with AI agents: the find, the copies, the match with the key, the reading and the translation. The key and the Ministry's clerks: see the top of this section. Images: AHSEDENA, Memórica México (linked, not copied).
+
 ## Remaining gaps
 
 - the two underlined passages - blocker: no-key-material; the slip is in the text sent from Saltillo
 - the other words in [?...] - blocker: no-key-material; one wrong or missing number on the form
+- 12099-1 p. 184: all 19 numbers - blocker: no-key-material; none of thirteen keys of 1876-1879 in this repository fits, and 19 numbers are too few to find a key from; the answer of the Ministry, or a second telegram in the same key, would settle it
+- 12099-1 p. 119: 19 45 19 47 39 (*ereso*, a place in Coahuila, perhaps *Progreso*) - blocker: no-key-material; the Ministry left a blank
+- 12099-1 p. 159: 51 11 35 59 11 17 11 (*uanzada*, for *avanzada*) - blocker: no-key-material; the clear copy has *fuerza*
 
 ## Escalation
 
