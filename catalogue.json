@@ -482390,8 +482390,8 @@
    "importance": 2,
    "solvability": 2,
    "difficulty": 4,
-   "status": "Open as far as checked. The slip was read on the scan; the title of the file says most of its slips are in code, but most of the pages opened are clear Hebrew.",
-   "why": "A field report of the Irgun's intelligence service with the name and address of a person reported on in letter cipher.",
+   "status": "Read by Mark Vladimir Prizmic, 26 December 2026; not our decipherment.",
+   "why": "A field report of the Irgun's intelligence service with a name and address in letter cipher, apparently the agent's own.",
    "score_note": "About 35 letters, in clear Hebrew frames such as \"street\" and \"house\", are too few to solve alone. More slips in the same system would be needed.",
    "verify": "Go through the images not opened for more enciphered slips, and compare the Etzel cipher instruction booklet in the same archive (NLI 997009630114305171, 98 images online).",
    "source": "National Library of Israel catalogue and viewer, system no. 997009630253105171, opened in Chrome. Route note: the library answered 403 to the script; the record was then read in Chrome.",
@@ -482403,6 +482403,10 @@
     {
      "label": "Etzel booklet on codes and secret writing, 98 images",
      "href": "https://www.nli.org.il/en/archives/NNL_ARCHIVE_AL997009630114305171/NLI"
+    },
+    {
+     "label": "Prizmic 2026, reading and key",
+     "href": "https://zenodo.org/records/25671125"
     }
    ],
    "access": "online",
@@ -482418,7 +482422,7 @@
      "kind": "scan",
      "where": "NLI viewer, typed slip dated 28.7.47 near the start of the file",
      "extent": "About 14 of the 43 images opened, most of them clear Hebrew",
-     "cipher": "Typed Hebrew letters that make no words inside clear Hebrew, e.g. \"רח' אקע, בית דנעוא\" (street ..., house ...). The scan is coarse and single letters are uncertain"
+     "cipher": "Typed Hebrew letters that make no words inside clear Hebrew, e.g. \"רח' אקע, בית דנעגא\" (street ..., house ...). The scan is coarse and single letters are uncertain"
     },
     "prior_art": {
      "decode": "No \"Irgun\" or \"Etzel\" item in the repository's DECODE batches; live DECODE not checked",
@@ -482446,7 +482450,11 @@
    },
    "hunt_lane": "commonwealth_asia",
    "repository": "jabotinsky",
-   "reserved": "Unsolved Hebrew: left for George Lasry, do not solve here (Daniel Bourdeau, 31 Dec 2026)."
+   "outcome": "read elsewhere: Mark Vladimir Prizmic, 26 December 2026, Zenodo 10.5281/zenodo.25671125",
+   "known": "Read in full by Mark Vladimir Prizmic (\"Names and address in code: an enciphered Etzel intelligence slip of 28 July 1947, read with its key\", Zenodo, 26 Dec 2026). One fixed Hebrew alphabet; letters 4, 8, ... of each word are dummies. The key comes from a clear pencil list in the same file (PDF p. 26). The nine cipher words: שרה כהן; פנחס כהן; רח' יפת, בית שבתי מוכתר, נחלת אחים. The key also reads 34 words on five other pages. Checked here on 2 Jan 2027: all 43 words come out as printed, and the slip's letters match the scan.",
+   "open": "Three or four words on p. 19, one or two on pp. 16 and 20, and faint or altered names on pp. 13, 18 and 25 of the same file, as Prizmic lists them.",
+   "as_of": "2027-01-02",
+   "vetting_note": "The vetting of 21 Dec 2026 (open) predates the reading. Corrected 2 Jan 2027: the cipher word is דנעגא, not דנעוא."
   },
   {
    "id": 11462,
