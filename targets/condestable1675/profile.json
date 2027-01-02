@@ -1055,6 +1055,34 @@
           "none"
         ]
       }
+    },
+    {
+      "year": 1674,
+      "country": "Spain",
+      "route": "unknown sender -> Duke of Villahermosa (inferred)",
+      "language": "Spanish",
+      "cleartext_in_document": "none",
+      "id": "2409n045",
+      "read": "read",
+      "shelfmark": "Biblioteca Nacional de España, Mss/2409 no. 45, f. 66r-v",
+      "date": "autumn 1674 (inferred)",
+      "length": {
+        "tokens": 455,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcription/2409n045_cipher.tsv"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://bnedigital.bne.es/bd/es/viewer?id=b24aab54-49de-4e16-b3f0-ee2107c099f9&page=70",
+        "image_quality": "good",
+        "notes": "Copied once by a model from the library's viewer (contributor, issue #6030); the key was known when doubtful signs were looked at again."
+      },
+      "plaintext": {
+        "location": [
+          "none"
+        ]
+      }
     }
   ],
   "system": {
@@ -1533,6 +1561,15 @@
       ],
       "what": "Maintainers' review of the Mendieta letters: key v9d applied by our own script gives the stated output; 232 of 289, 350 of 420 and 353 of 423 words.",
       "result": "worked"
+    },
+    {
+      "date": "2027-01-02",
+      "kind": "verification",
+      "technique": [
+        "key matching"
+      ],
+      "what": "Maintainers' review of the unsigned sheet Mss/2409 f. 66: key v9d, unchanged, applied by our own script gives the contributor's reading in all 33 lines; 169 of 193 words.",
+      "result": "worked"
     }
   ],
   "outcome": {
@@ -1577,8 +1614,8 @@
     ],
     "fraction_read_method": "measured",
     "fraction_read_unit": "words",
-    "fraction_read_source": "1 Jan 2027: 6,167 of 6,716 words over sixteen letters with no text of the time: the thirteen of the Constable (5,232 of 5,584) and three of José de Mendieta (935 of 1,132). 26 Dec 2026, late: key v9d, unchanged: 5,232 of 5,584 (0.937) from the image and the key alone; seven of the thirteen letters at 95% or more. 11 Sep 1675 is 865 of 911 (0.9495) and 13 Feb 1675 235 of 250 (0.940); with doubtful signs settled by the sentence as well, 872 of 911 (0.957) and 244 of 250 (0.976). Without the four values that rest on sense alone: 5,208 (0.933). NOTES.md, fifth follow-up. Before that: 26 Dec 2026, night: key v9d (verification/key_v9d.tsv, verification/KEY_V9D.md) = key v9c with twenty-one values changed or added (three look-alike signs split in two, a repeat sign, code words the alignment had cut short), and every f looked at (verification/FBAR.md): 5,232 of 5,583 (0.937). Seven of the thirteen letters at 95% or more. The letter of 2 Jan 1675, in two copies, has 750 of 774 words (0.969) read in at least one copy. Without the five values that rest on sense alone: 5,193 of 5,583 (0.930). scripts/count_all.py, scripts/combine_copies.py. Before that: 26 Dec 2026, last: key v9c (verification/key_v9c.tsv, verification/KEY_V9C.md) = key v9b with three ornamental signs as blanks and 68 = ol: 5,068 of 5,703 (0.889); the letter of 28 Feb 1675 (Mss/2414 no. 34) 265 of 273 (0.971) from the image alone, 269 with context: read; the 1672 letter 114 of 118 (0.966) with quanto counted once and as a hole. scripts/count_all.py. Before that: 26 Dec 2026, later: key v9b (verification/key_v9b.tsv) = key v9a with the barred f as a sign of its own, i (verification/FBAR.md), and no value for 150: 5,059 of 5,728 (0.883); the 1672 letter (Mss/2409 no. 123) 114 of 119 (0.958) with quanto counted once and as a hole: read. scripts/count_all.py. Before that: 26 Dec 2026: key v9a (verification/key_v9a.tsv) = key v9 with two values changed: 109 = S.M.Cesárea, from the translations of the time of 25 Oct 1673 (f. 118r) and 30 Jan 1676 (Mss/2411 138L), and 108 = S.M., aligned with \"su magestad\" in the key v9 training (22 times directly, once in a misaligned stretch): 5,045 of 5,728 (0.881); the 1672 letter (Mss/2409 no. 123) 114 of 120 by the judge, 113 of 119 (0.9496) with quanto counted once: read in part. scripts/count_all.py. Before: scripts/count_all.py (22 Dec 2026, eighth Villahermosa round): one definition for every counted letter, the bare cipher letters read by the key alone: 5,027 strict words of 5,728 (0.878) over thirteen letters (1672-1676), every bare cipher letter of the Constable to Villahermosa that we located. Each word judged by scripts/judge.py against key v9 (verification/key_v9.tsv): a word is strict only where the key values of its groups spell it; every other word and every unread stretch is a hole. Strict count (22 Dec 2026): every group of a judged line belongs to a word, so a word whose group was dropped at a line edge is a hole, and a word broken across a line end is judged with the groups on both sides of it. Key v9, built from every passage of this cipher deciphered at the time that we hold (1673-1677), passed held-out C12 on the 13 Jan 1677 letter (char 0.9071, best of 200 shuffled controls 0.2194, z 23.03); key v8 passed C11 (0.8688). Shown separately and not in this figure: the letters read from their translations of the time (11 Sep, 9 Oct 1675; 25 Oct 1673 and its postscript; 9 May 1674), whose words rest on those translations. Earlier: 5,023/5,728 with the judge before the strict count; 4,936/5,728 with key v8; 1,552/1,772 over four letters (key v8, first recount); 1,543/1,770 by hand (21 Dec, key v7).",
-    "fraction_read": 0.918,
+    "fraction_read_source": "2 Jan 2027: 6,336 of 6,909 words over seventeen letters with no text of the time: the thirteen of the Constable (5,232 of 5,584), three of José de Mendieta (935 of 1,132) and an unsigned sheet of autumn 1674 (169 of 193). Before that: 1 Jan 2027: 6,167 of 6,716 words over sixteen letters with no text of the time: the thirteen of the Constable (5,232 of 5,584) and three of José de Mendieta (935 of 1,132). 26 Dec 2026, late: key v9d, unchanged: 5,232 of 5,584 (0.937) from the image and the key alone; seven of the thirteen letters at 95% or more. 11 Sep 1675 is 865 of 911 (0.9495) and 13 Feb 1675 235 of 250 (0.940); with doubtful signs settled by the sentence as well, 872 of 911 (0.957) and 244 of 250 (0.976). Without the four values that rest on sense alone: 5,208 (0.933). NOTES.md, fifth follow-up. Before that: 26 Dec 2026, night: key v9d (verification/key_v9d.tsv, verification/KEY_V9D.md) = key v9c with twenty-one values changed or added (three look-alike signs split in two, a repeat sign, code words the alignment had cut short), and every f looked at (verification/FBAR.md): 5,232 of 5,583 (0.937). Seven of the thirteen letters at 95% or more. The letter of 2 Jan 1675, in two copies, has 750 of 774 words (0.969) read in at least one copy. Without the five values that rest on sense alone: 5,193 of 5,583 (0.930). scripts/count_all.py, scripts/combine_copies.py. Before that: 26 Dec 2026, last: key v9c (verification/key_v9c.tsv, verification/KEY_V9C.md) = key v9b with three ornamental signs as blanks and 68 = ol: 5,068 of 5,703 (0.889); the letter of 28 Feb 1675 (Mss/2414 no. 34) 265 of 273 (0.971) from the image alone, 269 with context: read; the 1672 letter 114 of 118 (0.966) with quanto counted once and as a hole. scripts/count_all.py. Before that: 26 Dec 2026, later: key v9b (verification/key_v9b.tsv) = key v9a with the barred f as a sign of its own, i (verification/FBAR.md), and no value for 150: 5,059 of 5,728 (0.883); the 1672 letter (Mss/2409 no. 123) 114 of 119 (0.958) with quanto counted once and as a hole: read. scripts/count_all.py. Before that: 26 Dec 2026: key v9a (verification/key_v9a.tsv) = key v9 with two values changed: 109 = S.M.Cesárea, from the translations of the time of 25 Oct 1673 (f. 118r) and 30 Jan 1676 (Mss/2411 138L), and 108 = S.M., aligned with \"su magestad\" in the key v9 training (22 times directly, once in a misaligned stretch): 5,045 of 5,728 (0.881); the 1672 letter (Mss/2409 no. 123) 114 of 120 by the judge, 113 of 119 (0.9496) with quanto counted once: read in part. scripts/count_all.py. Before: scripts/count_all.py (22 Dec 2026, eighth Villahermosa round): one definition for every counted letter, the bare cipher letters read by the key alone: 5,027 strict words of 5,728 (0.878) over thirteen letters (1672-1676), every bare cipher letter of the Constable to Villahermosa that we located. Each word judged by scripts/judge.py against key v9 (verification/key_v9.tsv): a word is strict only where the key values of its groups spell it; every other word and every unread stretch is a hole. Strict count (22 Dec 2026): every group of a judged line belongs to a word, so a word whose group was dropped at a line edge is a hole, and a word broken across a line end is judged with the groups on both sides of it. Key v9, built from every passage of this cipher deciphered at the time that we hold (1673-1677), passed held-out C12 on the 13 Jan 1677 letter (char 0.9071, best of 200 shuffled controls 0.2194, z 23.03); key v8 passed C11 (0.8688). Shown separately and not in this figure: the letters read from their translations of the time (11 Sep, 9 Oct 1675; 25 Oct 1673 and its postscript; 9 May 1674), whose words rest on those translations. Earlier: 5,023/5,728 with the judge before the strict count; 4,936/5,728 with key v8; 1,552/1,772 over four letters (key v8, first recount); 1,543/1,770 by hand (21 Dec, key v7).",
+    "fraction_read": 0.917,
     "codes_open": {
       "open": "unknown",
       "total": "unknown",
@@ -1642,6 +1679,14 @@
         "date": "2027-01-01",
         "source": "issues #5925 and #5939",
         "covers": "the letters of 8 May 1675, 4 July 1675 and 15 April 1676"
+      },
+      {
+        "who": "coforfe",
+        "role": "new cipher with solution",
+        "note": "Carlos Ortega, with Claude: found, copied and read the unsigned sheet Mss/2409 f. 66 with Andrew Beling's key v9d; CC BY 4.0.",
+        "date": "2027-01-01",
+        "source": "issue #6030",
+        "covers": "the sheet of autumn 1674"
       }
     ],
     "gaps": [
@@ -2256,6 +2301,29 @@
           "reader_kind": "model",
           "date": "2027-01-01",
           "note": "The business is clear; ff. 139v and 140v have gaps in most lines. S.E. (six times) is s + V.E."
+        }
+      },
+      {
+        "doc": "2409n045",
+        "label": "Unsigned sheet on the siege of Oudenaarde, autumn 1674 (Mss/2409 f. 66r-v) (key v9d)",
+        "transcription": "transcription/2409n045_cipher.tsv",
+        "decryption": "decryption/2409n045_keyv9d.txt",
+        "reading": "reading/2409n045_reading_keyv9d.txt",
+        "translation": "translation/2409n045.md",
+        "language": "es",
+        "state": "read",
+        "read_share": 0.876,
+        "cipher_words": 193,
+        "holes": 24,
+        "floor_used": false,
+        "summary": "The writer thinks the siege of Oudenaarde was badly chosen and would have gone for Cambrai or Saint-Omer. A man who is not named will soon leave his post.",
+        "note": "No text of the time known. Key v9d unchanged. Sender, addressee and date are inferred.",
+        "reading_review": {
+          "grade": "A",
+          "by": "PR review of #6030 (AI agent, for the maintainers); not a person",
+          "reader_kind": "model",
+          "date": "2027-01-02",
+          "note": "Both paragraphs are connected and fit 1674; 169 of 193 words recounted line by line against the key. Two phrases (paraine, mahinian) do not make a word."
         }
       }
     ],

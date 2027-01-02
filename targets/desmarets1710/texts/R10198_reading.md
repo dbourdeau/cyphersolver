@@ -1,4 +1,4 @@
-<!-- Reading of DECODE R10198 (Claude Opus 5.5, 23 Oct 2026): reading.txt (the 471 code groups read with Tomokiyo's table reconstructed from this letter, word division and punctuation by hand) with its markup simplified: a group read "[94=ce]" is given as its value (ce); a group not in the table with no value is [nnn]; a value inferred and marked "?" is [?value]; letters supplied around a group are kept in [ ] ([l'esper]ance, [con]duire). Spelling as decoded. The closing is in clear. -->
+<!-- Reading of DECODE R10198 (Claude Opus 5.5, 23 Oct 2026): reading.txt (the 471 code groups read with Tomokiyo's table reconstructed from this letter, word division and punctuation by hand) with its markup simplified: a group read "[94=ce]" is given as its value (ce); a group not in the table with no value is [nnn]; a value inferred and marked "?" is [?value]; letters supplied around a group are kept in [ ] ([l'esper]ance, [con]duire). 2 Jan 2027: "conclura" is read whole after the correction of group 396 (219 -> 249 = con, issue #6028). Spelling as decoded. The closing is in clear. -->
 
 # DECODE R10198: Desmarets, Marly, 4 June 1710
 
@@ -14,7 +14,7 @@ assez estendu, et on ne s'y tiendra pas absolument, si vous pouvez venir a bout 
 eclaircissements sur les demandes ulterieures: on veut la paix, on la veut sure, mais on veut encores menager l'honneur
 du gouvernement. Enfin, pourvu que les demandes ulterieures n'aillent pas a des demembrements entiers, et qu'on les borne
 a peu de chose au dela des preliminaires, on s'y portera. Le p[?]n qu'on vous [559] envoie est un chemin pour [con]duire
-a un traite. Il ne se [con]clura pas sans bien des explications et des conferences, mais voila au moins un relachement
+a un traite. Il ne se conclura pas sans bien des explications et des conferences, mais voila au moins un relachement
 qui peut produire la paix, ce qui n'aur[oit] pas este selon toutes les apparences si l'on estoit demeure fermes dans les
 premieres resolutions.
 

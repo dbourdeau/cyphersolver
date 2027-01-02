@@ -24,6 +24,11 @@ R725 is catalogued as a key record and was not part of the original list of seve
 last intercept, in the same hand. No intercept in this system has been identified among the imaged records: R657's
 pages are working sheets with lines of code partly decrypted.
 
+**2 Jan 2027 (issue #6018, Mikael Hammarlind): R657 also holds the three-figure code of R722.** He reports 32 provisional
+fragments (240 groups with repeats) at line numbers 45-70 on images P3, P5 and P7. Five that he gives agree, number for number, with
+fragments of the second letter (phi) in [`sp106r722`](../sp106r722/NOTES.md). So R657 is not only a worksheet of this two-figure
+system. The images were not opened in this review; which of its nine pages belong to which system is open.
+
 ## The cipher, as the contemporary codebreaker set it out (R725 p. 3)
 
 R725 p. 3 is the codebreaker's fair summary, in four headed columns:

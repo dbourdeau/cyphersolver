@@ -740,6 +740,26 @@ the report of Pizzighettone's surrender. See the comparison for the
 disagreement about when the news arrived and the tentative letter
 joins. The original translations and benchmarks remain unchanged.
 
+## Five code words shown by R9613's decipherment, 2 January 2027 (issue #6013)
+
+Mikael Hammarlind set R9614 (`dudout/R9614_forms_reading.txt`) beside the decipherment of the time (`R9613_decifrado_f206.txt`).
+Checked here word by word; each code faces one clear word:
+
+| code | value | R9614 | R9613 | proposed before by sense | in R9633 |
+|---|---|---|---|---|---|
+| `fec` | tengo | 209v.13 *pero <fec> creydo* | l. 65-66 *yo tengo*; the clear copy then goes on with other words | `dudout/R9612_en.md`, `R9638_en.md` | 5v.22, 5v.23, 7v.04 |
+| `sud` | gran | 209r.23 *un <sud> postigo*, 210r.12 *en <sud> manera* | l. 53, 86 | `r9610/corfu.md`, `R9639_en.md` | 4r.13 |
+| `gog` | siempre | 209v.06 *hauia <gog> ayudado* | l. 60 | `r9610/titles.tsv`, `R9638_en.md` | 7v.10 |
+| `muc` | opinion | 209v.13 *tienen esta <muc>* | l. 65 | `r9610/banisio.md`, `R9633_en.md` | 6r.26, 7r.02 |
+| `sod` | govierno | 210r.16 *gente del <sod>* | l. 89 | `dudout/R9610_reading.md` (Brice Dudout) | 6v.03 |
+
+- `fec` also stands at the place of *tengo* in R9641, f. 174r ll. 3-4, *todo esto tengo dado aviso* (`R9641_reading.md`).
+- The old objection to `muc` (*nada* at 209r.04) is gone: both later copies of R9614 by sign form have `nuc` there, not `muc`.
+- `sod`: *Señoria* had also been proposed; the decipherment of the time has *govierno*.
+- The eight places in R9633 make sense with these values (*no tengo duda*, *cosa de gran momento*, *de mi opinion*). They would take
+  it from 1,559 to 1,567 of 1,734 words (90.4%). **Not entered**: `key_codes.tsv` and all counts are unchanged, because the same codes
+  stand in many other letters and would have to be counted together, with `nuc`, `toc`, `no` and `zub` (`dudout/count-3012/README.md`).
+
 ## Corfu and the June parallels, 13 December 2026
 
 [Evidence and translation](r9610/corfu.md) by minimumnz with OpenAI Codex GPT-6.

@@ -1,0 +1,7 @@
+# Reading (French)
+
+# By João Costa (joaocpst-code) with Antigravity, CC BY 4.0. Accents, apostrophes, word spacing and stops are supplied.
+# {Braces} = printed in clear. [Letters] = not what the key gives (compositor or writer slips in the printed notice).
+# Notes: "de" after "j'avais peur" is printed in clear French rather than enciphered (kl); "faibles" (mhpisla) and "mais" (thpa) are decoded verbatim by the key.
+
+1897-02-13	{K. P. —} Reçu {41, 42}, je suis [h]eureux d'y voir que ton cœur n'a pa[s] varié, ce dont j'avais peur [de] ton long silence i[n]explicable. Je suis follement amoureux de toute ta personn[e] mon il e[s]t venu se [g]reffer sur cette idolâtrie une tendr[e]sse douce et un dévouement sans bor[n]e [p]our tout ce qui e[s]t toi. Je veux ton bonheur et j'en suis victime puisque je t'ai fait partir pour cela. Je te veux pr[è]s de moi et ne veux pas voir ta défaillance en me parlant que tu voulais me quitter. Mon cœur en a été tr[o]ublé et mon esprit aussi, car tu manquais à ton serme[n]t. Je constate combien tu es faibles devant les épreuves. Tu m'adores, dis-tu, tu m'as juré de ne jamais me quitter quoi qu'il arrive, et à. la moindre tempête tu me parles de me quitter. C'est mal et tu m'as fait beaucoup de peine. Ton mais m'est bien indifférent : c'est toi qui est à moi, c'est toi que j'idolâtre et qui ne me quittera qu'à ma mort. Je dévore tes lèvres et je te presse sur mon pauvre cœur qui es[t] fou de [t]oi.

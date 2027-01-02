@@ -3,47 +3,112 @@
  "sources": {
   "key letters2-5": "letters2-5/key.tsv",
   "transcription letters2-5": "letters2-5/transcription.txt",
-  "reading letters2-5": "letters2-5/reading.md"
+  "reading letters2-5": "letters2-5/reading.md",
+  "key letter1": "letter1/key.tsv",
+  "transcription letter1": "letter1/transcription_a.txt",
+  "reading letter1": "letter1/reading.md"
  },
  "word_basis": "words of the reading in the cipher passages",
  "words": {
-  "exact": 3913,
-  "i/y": 0,
+  "exact": 4517,
+  "i/y": 21,
   "polyphony": 0,
-  "marked": 142,
+  "marked": 56,
   "silent": 0,
   "dropped": 0,
   "unread": 0,
   "no-value": 0,
-  "added": 0,
-  "counted": 4055,
-  "exact_pct": 96.5,
-  "exact_iy_pct": 96.5,
-  "exact_iy_polyphony_pct": 96.5,
+  "added": 1,
+  "counted": 4594,
+  "exact_pct": 98.3,
+  "exact_iy_pct": 98.8,
+  "exact_iy_polyphony_pct": 98.8,
   "unmarked_pct": 0.0
  },
  "units": {
-  "exact": 13473,
-  "i/y": 0,
+  "exact": 14804,
+  "i/y": 21,
   "polyphony": 0,
-  "marked": 0,
+  "marked": 5,
   "silent": 0,
   "dropped": 0,
   "unread": 0,
   "no-value": 0,
   "added": 0,
-  "counted": 13473,
-  "exact_pct": 100.0,
+  "counted": 14830,
+  "exact_pct": 99.8,
   "exact_iy_pct": 100.0,
   "exact_iy_polyphony_pct": 100.0,
   "unmarked_pct": 0.0
  },
  "lines_without_reading": [],
  "reading_lines_without_transcription": [],
- "declared_polyphony": {},
- "values_read_per_sign": {},
- "most_values_on_one_sign": 1,
- "values_read_per_sign_3_times_or_more": {},
- "most_values_on_one_sign_3_times_or_more": 1,
+ "declared_polyphony": {
+  "de": [
+   "rr"
+  ]
+ },
+ "values_read_per_sign": {
+  "np": {
+   "a": 28,
+   "s": 1
+  },
+  "a": {
+   "b": 75,
+   "c": 11
+  },
+  "ap": {
+   "o": 30,
+   "a": 1
+  },
+  "r": {
+   "c": 242,
+   "d": 4
+  },
+  "R": {
+   "r": 366,
+   "n": 74
+  },
+  "7": {
+   "i": 426,
+   "y": 21
+  },
+  "H": {
+   "h": 15,
+   "p": 4
+  },
+  "L": {
+   "l": 219,
+   "m": 7
+  }
+ },
+ "most_values_on_one_sign": 2,
+ "values_read_per_sign_3_times_or_more": {
+  "a": {
+   "b": 75,
+   "c": 11
+  },
+  "r": {
+   "c": 242,
+   "d": 4
+  },
+  "R": {
+   "r": 366,
+   "n": 74
+  },
+  "7": {
+   "i": 426,
+   "y": 21
+  },
+  "H": {
+   "h": 15,
+   "p": 4
+  },
+  "L": {
+   "l": 219,
+   "m": 7
+  }
+ },
+ "most_values_on_one_sign_3_times_or_more": 2,
  "folding": "case, accents, punctuation dropped; u=v, i=j; i/y counted apart"
 }

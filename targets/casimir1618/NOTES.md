@@ -111,7 +111,7 @@ William L. L. Williams V, with Google Gemini, recovered the key from the ciphert
 `cipher_027_v2.txt` unchanged with Claude (`replay.py`, `key.json`, `decryption.txt`; reading and translation in
 `reading.md`).
 
-- System: one-for-one substitution, 20 letter signs (S01 d, S02 e, S03 n, S05 l, S06 z, S07 t, S09 i/j, S10 u/v,
+- System: one-for-one substitution, 20 letter signs (S01 d, S02 e, S03 n, S05 l, S06 s (z until 2 Jan 2027), S07 t, S09 i/j, S10 u/v,
   S12 b, S13 h, S14 p, S15 k, S16 o, S18 c, S19 g, S20 w, S21 a, S22 r, S23 s, S29 m); 7 nulls (S04, S08, S11, S17,
   S25, S26, S27; 37 tokens, 14.3%), mostly at word ends but not a strict word divider; the two word signs of sheet
   028 (S28 staten, S32 soldaat). The earlier anneals failed because they gave the nulls letter values.
@@ -120,7 +120,7 @@ William L. L. Williams V, with Google Gemini, recovered the key from the ciphert
   voor maio nit [verdick is]").
 - Contents: hold out until the end of June; wet weather keeps the field unusable; the States' troops not ready
   before May; the reinforcement asked for is put off. Run-up to the siege of Groningen, 1594.
-- S06, S14, S25 and S29 occur once each; their values are fixed by context only.
+- S14, S25 and S29 occur once each; their values are fixed by context only. S06, also met once, is a tall form of S23 (s).
 - Not checked against the scan by a person (until the check of 14 Dec below). Prior solution: no published
   decipherment found (this file's escalation list, DECODE, HistoCrypt proceedings).
 
@@ -131,14 +131,14 @@ Prabal Gupta (prabal-rje) posted a key and a reading of all nine runs in issue #
 word dividers came from the cipher runs alone and only the two word signs from sheet 028). His key gives the same 19
 letter values as `key.json` (a S21, b S12, c S18, d S01, e S02, g S19, h S13, i S09, k S15, l S05, m S29, n S03, o S16,
 p S14, r S22, s S23, t S07, u/v S10, w S20), the same nulls (his six "word dividers" S04, S08, S11, S17, S26, S27, with
-S25 taken as S17) and the same two word signs. He read the one-off S06 as s (*lesten*), `key.json` has z (*lezten*);
+S25 taken as S17) and the same two word signs. He read the one-off S06 as s (*lesten*), which is adopted since 2 Jan 2027 (issue #6014); `key.json` had z (*lezten*);
 he left run 6 `abvr` open, which the scan check settled as *deur*. Decided 17 Dec 2026 (maintainer): he is credited as
 an independent earlier solution; his method is not verified here, so the method label stays that of the replay of
 issue #2213. His four sign proposals:
 
 - run 2 token 13 S21 -> S01 (*weders*): confirmed by the scan check of 14 Dec.
 - run 3 group 2, two S16, not three (*voor*): confirmed by the scan check of 14 Dec.
-- run 1 token 7 S06 -> S23 (*lesten* for *lezten*): not checked (Remaining gaps).
+- run 1 token 7 S06 -> S23 (*lesten* for *lezten*): adopted 2 Jan 2027 (issue #6014, Transcription doubts).
 - run 2 token 29 S25 -> S17 (one null for another): not checked (Remaining gaps).
 
 ## Scan check of the three doubtful words (14 Dec 2026, contributed)
@@ -165,14 +165,14 @@ the reading is still wanted.
 - S30 - read: not a sign (top stroke of the S21 before it), deleted; checked: image, decode; the run reads without it.
 - Run 2 `weaers` (S20 S02 S21 S02 S22 S23) - read: S01 (14 Dec 2026, was S21); checked: image (blind human check against S01 and S21 specimens from the same page), decode: *weders*.
 - Run 3 `uooor` (S10 S16 S16 S16 S22) - read: two S16 (14 Dec 2026, was three; a crop duplicate); checked: image (blind count), decode: *voor*.
-- S06 (run 1, token 7) - read: S06 = z (*lezten*); checked: image (round 12 review, 17 Dec 2026, AI agent, not blind: the sign between *le* and *ten* is a tall open curve with a two-bowled 3 at its head, while the S23 of *deser* (run 4) and *seer* (run 2) is the same curve with a smaller closed bowl), decode; prabal-rje (issue #1927) reads it as S23 (s, *lesten*). The two shapes are close and the image does not settle them; both give the same word. Kept as S06, open. Its place on scan 027 (asked in issue #4443): third line of the letter's text (*gern dat ghij biss ...*), the seventh cipher sign after *biss*, between *le* and *ten*. S23 to compare: the first sign of the line *sal konnen*, and the third sign after *mij dat* (*deser*). A person is asked to look.
+- S06 (run 1, token 7) - read: s (*lesten*), a tall form of S23; z (*lezten*) until 2 Jan 2027; checked: image, decode; image: David Scheers, a person, asked in issue #4443 to look at it, answered in #6014 (s, beside the s of *deser*, run 4; he knew the two candidates); the review of 2 Jan 2027, an AI agent, not blind, on the published crop of runs 1 to 3: the same long curve open to the right with a small 3 at its head as the S23 of *weders*, *so*, *salt* and *kriegsvolck*, only with a straighter tail; decode: the writer has s everywhere else for z (*seer, so, sal, solden*). prabal-rje proposed it first (issue #1927, 11 Dec 2026). The round 12 look of 17 Dec 2026 had left it open. The label S06 is kept in the transcription; only its value changed. Place on scan 027: third line of the letter's text (*gern dat ghij biss ...*), the seventh cipher sign after *biss*.
 - S25 (run 2, token 29) - read: S25, a null; checked: image (round 12 review, 17 Dec 2026, AI agent, not blind: the sign after *dat* is a wavy omega with a hooked tail, as `signs_027.md` describes S25, not the looped e of S17), decode; prabal-rje (issue #1927) reads it as S17, also a null. No effect on the reading.
 - Run 6 positions 23-24 (`abur`) - read: S01 S02 (14 Dec 2026, was S21 S12; the recheck's S02 -> S12 reverted); checked: image (blind human check against S01/S21 and S02/S12 specimens), decode: *deur* (door, through), replacing the conjecture *aver*.
 
 ## Remaining gaps
 No cipher word is unread after the scan check of 14 Dec 2026 (47 of 47; the three doubtful words were settled on the image, see Transcription doubts). The reading review of PR #2378 (grade A, an AI agent, not a person) is the second reader; a person has not reviewed it.
 
-- run 1 token 7 S06 (z in `key.json`, *lezten*; s in prabal-rje's report, *lesten*) and run 2 token 29 S25 (a null; S17 in his report) - blocker: workable; looked at on scan 027 on 17 Dec 2026 (round 12 review, not blind): S25 matches the S25 shape, S06 against S23 is not settled; a blind A/B check would settle S06; only S06 changes the reading, and both forms are the same word.
+- run 2 token 29 S25 (a null; S17 in prabal-rje's report, also a null) - blocker: workable; looked at on scan 027 on 17 Dec 2026 (round 12 review, not blind): it has the S25 shape. No effect on the reading. (S06 was settled as s on 2 Jan 2027.)
 - the recipient and a clear copy - blocker: no-key-material; the key or a clear copy may be in KHA A22-278 (1594 outgoing letters) or the A22 geheimschrift files (A22-51, -191, -195), none scanned (needs-physical-access), or in Tresoar 323 inv. 5592.52 (catalogue 2713, not digitised).
 
 ## Escalation
@@ -183,5 +183,7 @@ No cipher word is unread after the scan check of 14 Dec 2026 (47 of 47; the thre
 - [x] key-rebuild: free anneals (nl-1600 -2.29, fr-1600-letters -2.31, de-modern -2.77) and 777 crib placements (best -3.13): nothing readable.
 - [x] retry: with the recovered key every run reread; the three doubtful words retried on the scan (14 Dec 2026), S06 and S25 looked at on the scan (17 Dec 2026).
 
-## Validation (17 Dec 2026)
+## Validation (2 Jan 2027, with S06 = s)
+Run again after the change of S06: reading -2.075 per letter, random keys -5.956 (z 6.3), key annealed onto shuffled ciphertext best -3.319 (z 17.3), annealer power -3.226. Verdict: pass. The run of 17 December 2026 had z there:
+
 `docs/_validate.py` on `validation.tsv` (the key applied to `cipher_027_v3.txt`; clear text and gaps left unread), model nl-1600: 258 tokens, 29 types; reading -2.156 per letter, random keys -6.159 (z 6.3), key annealed onto shuffled ciphertext best -3.291 (z 14.7), annealer power -2.66. Verdict: pass. A 47-word text, so the test is weak in absolute terms; the clear text around every run is the stronger check.

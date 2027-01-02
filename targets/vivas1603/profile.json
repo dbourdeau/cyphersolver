@@ -172,6 +172,72 @@
     "image_quality": "good",
     "notes": "Two transcriptions by two AI agents, the second without key or text; they agree wherever both read a number. No person checked the signs."
    }
+  },
+  {
+   "id": "1430-55",
+   "read": "read",
+   "shelfmark": "AGS EST,LEG,1430,55 (PARES 3662586)",
+   "date": "25 October 1599",
+   "year": 1599,
+   "country": "Italy",
+   "route": "Count of Binasco, Spanish ambassador in Genoa -> Philip III",
+   "places": {
+    "from": "Genoa",
+    "to": "unknown"
+   },
+   "language": "Spanish",
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "Decipherment of the time, EST,LEG,1430,56 (PARES 3662589)"
+   },
+   "length": {
+    "tokens": 135,
+    "unit": "code groups",
+    "measured": true,
+    "file": "binasco1599/transcription_55.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "PARES, seen in the viewer by the contributor",
+    "image_quality": "fair",
+    "notes": "One AI transcription; four signs looked at again with the key in hand. No person checked the signs."
+   }
+  },
+  {
+   "id": "1430-59",
+   "read": "read",
+   "shelfmark": "AGS EST,LEG,1430,59 (PARES 3662598)",
+   "date": "17 November 1599",
+   "year": 1599,
+   "country": "Italy",
+   "route": "Count of Binasco, Spanish ambassador in Genoa -> Philip III",
+   "places": {
+    "from": "Genoa",
+    "to": "unknown"
+   },
+   "language": "Spanish",
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "Decipherment of the time, EST,LEG,1430,60 (PARES 3662600)"
+   },
+   "length": {
+    "tokens": 118,
+    "unit": "code groups",
+    "measured": true,
+    "file": "binasco1599/transcription_59.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "PARES, seen in the viewer by the contributor",
+    "image_quality": "fair",
+    "notes": "One AI transcription, made before no. 60 was opened (contributor). Eight of the seventeen lines are struck out and cannot be read."
+   }
   }
  ],
  "system": {
@@ -277,7 +343,16 @@
    "what": "Fuentes 1602: the 388 values plus 58 learned on no. 18, tested once on no. 12: similarity 0.714, coverage 0.790, best of 200 shuffled keys 0.292. Bars 0.60, 0.70 and +0.20 set beforehand.",
    "result": "worked"
   },
-  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class stays already solved. No word was read or counted again.", "result": "partial"}
+  {"date": "2027-01-01", "kind": "verification", "what": "Thresholds of 1 Jan 2027 applied to the recorded counts (75% read, 40% read in part, after George Lasry; the bar was 95%): 1 text now read; class stays already solved. No word was read or counted again.", "result": "partial"},
+  {
+   "date": "2027-01-01",
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Two passages of Binasco of 1599 with their decipherments of the time (issue #6062, Carlos Ortega; binasco1599/). Counted again in the review with key.tsv unchanged: no. 55, 283 of 292 letters in the same order in no. 56; no. 59, held out, 210 of 215 in no. 60. Two values marked proposed (554 po, 851 ze) tested for the first time; 25 new values kept in binasco1599/key_additions.tsv. The counts of 1430,169 and 170 do not change.",
+   "result": "worked"
+  }
  ],
  "outcome": {
   "class": "already solved",
@@ -356,6 +431,19 @@
     "role": "transcription",
     "note": "two letters to Fuentes of October 1602 transcribed with their clear leaves; 79 values added to key.tsv, 34 of them already in the published tables",
     "date": "2026-12-23"
+   },
+   {
+    "who": "coforfe",
+    "role": "transcription",
+    "note": "Carlos Ortega, with Claude: two passages of Binasco, October and November 1599, transcribed with their decipherments; the key tested; 25 new values (CC BY 4.0)",
+    "date": "2027-01-01",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/6062"
+   },
+   {
+    "who": "contemporary",
+    "role": "prior solution",
+    "note": "decipherments AGS EST,LEG,1430,56 and 60; names unknown",
+    "date": "1599"
    }
   ],
   "gaps": [
@@ -408,6 +496,13 @@
     "method": "key recovered based on adjacent plaintext",
     "extent": "complete",
     "basis": "Texts from the clear leaves of the time. Key tested on the letter of 8 October: fuentes1602/MEASURE-n12.txt."
+   },
+   {
+    "label": "Count of Binasco, Oct and Nov 1599, two passages",
+    "records": "AGS EST,LEG,1430,55 and 59",
+    "method": "read from existing decipherment",
+    "extent": "complete",
+    "basis": "Text from the decipherments of the time, 1430,56 and 60. They test the key: 283 of 292 and 210 of 215 letters. Eight lines of no. 59 are struck out."
    }
   ],
   "texts": [

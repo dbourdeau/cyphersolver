@@ -1,6 +1,6 @@
 # Edition with modern punctuation
 
-Carlos Ortega (coforfe), with Claude; issue #5486, CC BY 4.0. No person has checked it. Square brackets are the contributor's. The strict count uses reading.md, not this file.
+Carlos Ortega (coforfe), with Claude; issue #5486, CC BY 4.0. No person has checked it. Words corrected on 1 January 2027 by Álvaro Lozano Murciego (elloza), with Claude Opus 5.6, after every uncertain word was looked at again on the photographs: corrections.tsv. Square brackets are the contributor's. The strict count uses reading.md, not this file.
 
 Spelling of the letters; accents, punctuation and u/v, i/j are ours.
 
@@ -12,7 +12,7 @@ Spelling of the letters; accents, punctuation and u/v, i/j are ours.
 >
 > En la dicha nao han venido doze mil y setecientos y tantos pesos; también están en esta casa; que es de los veinte y cinco mil pesos que Antonio Corço troxo de Nueva España a la Habana.
 >
-> *Tierra Firme.* En la nao de Alonso Pérez [Gran]illo [1], que es venida a Portugal la plata y oro della, viene de Tierra Firme veinte y cinco mil pesos.
+> *Tierra Firme.* En la nao de Alonso Pérez Grillos [1], que es venida a Portugal la plata y oro della, viene de Tierra Firme veinte y cinco mil pesos.
 >
 > *Nueva España.* En la dicha nao vienen otros doze mil y trezientos pesos, que es el cumplimiento a los veinte y cinco mil pesos que troxo el Corço de la Nueva España.
 >
@@ -36,13 +36,13 @@ Spelling of the letters; accents, punctuation and u/v, i/j are ours.
 >
 > *Tierra Firme.* En la nao de Diego Bernal, que hasta agora no es venida, vienen de Tierra Firme otros veinte y cinco mil pesos.
 >
-> *Tierra Firme.* En la nao de Diego García, que hasta agora no es venida y se tiene por cierto que arribó a San Juan o Santo Domi[n]go, vienen de Tierra Firme otros veinte y cinco mil pesos.
+> *Tierra Firme.* En la nao de Diego García, que hasta agora no es venida y se tiene por cierto que arribó a San Juan o Santo Domingo, vienen de Tierra Firme otros veinte y cinco mil pesos.
 >
 > *Tierra Firme.* En la nao de Juan García, que se perdió en la mar, venían de Tierra Firme veinte y cinco mil pesos, que se perdieron allí.
 >
 > Que es fecha en Sevilla, a diez de hebrero de mil y quinientos y cinquenta y cinco años.
 
-[1] En el papel, «tillos» o «cillos». Creemos que es la nao de Alonso Pérez Granillo, que sale con su nombre en la carta 5 (inferido).
+[1] Así en el papel, con el signo de *gr*. Es la nao de Alonso Pérez Granillo, que sale con ese nombre en la carta 5 (inferido).
 [2] En el papel, «en la dicha Habana». El sentido pide «nao» (inferido).
 
 *Dorso (imagen 8), en cifra y tachado:* «Relación de los navíos de la flota y de lo que trae cada uno». *Encima, en claro:* «Relación delos nauios dela flota y delo q̃ trae cada uno».
@@ -75,13 +75,13 @@ Spelling of the letters; accents, punctuation and u/v, i/j are ours.
 >
 > El governador de Tierra Firme escrivió a los oficiales de Sevilla una carta cuya copia va con ésta, por la qual entenderá V. M. cómo quedava lo de allí y lo del Perú.
 >
-> **[Lo que sigue no está en el papel de Simancas.]** Lo que los oficiales de Sevilla escrivieron quando comenzó a llegar esta armada, que venían en ella para V. M. quinientos mil pesos, se ha resomido en lo que va en esta relación. Y por no haver con qué cunplirse con los Fúcares y Esquetes lo que les estava librado, como se hizo (?) quando se escrivió a V. M., havrá harto trabajo en proveerse los ciento y cinquenta mil ducados del canbio que mandó que se le enbiasen, porque se havían de tomar sobre esta consinación de las Indias, y agora no havrá quien los dé por quedar todavía tan ocupada.
+> **[Lo que sigue no está en el papel de Simancas.]** Lo que los oficiales de Sevilla escrivieron quando comenzó a llegar esta armada, que venían en ella para V. M. quinientos mil pesos, se ha resumido en lo que va en esta relación. Y por no haver con qué cunplirse con los Fúcares y Esquetes lo que les estava librado, como se pensó quando se escrivió a V. M., havrá harto trabajo en proveerse los ciento y cinquenta mil ducados del canbio que mandó que se le enbiasen, porque se havían de tomar sobre esta consinación de las Indias, y agora no havrá quien los dé por quedar todavía tan ocupada.
 
 [3] Aquí el secretario se saltó una línea. El claro de Simancas dice: «tomó otros 25.000 pesos **que truxo allí una nao de la Nueva España, y más otros 25.000 pesos** que había traído una caravela de Honduras». Sin esa línea la suma no daba 325.000.
-[4] En el papel parece «sumas»; el claro dice «suyas».
+[4] El papel dice «suyas», como el claro.
 [5] Los Schetz, banqueros de Amberes (inferido).
 
-*Dorso (imagen 12), en cifra:* «Relación de lo que trae la flota y de lo que sob[re ello] se ha proveydo».
+*Dorso (imagen 12), en cifra:* «Relación de lo que trae la flota y de lo que sobre[llo] se ha proveydo».
 
 ## Carta 4. Para qué se tomó el dinero (imágenes 13 a 15)
 
@@ -91,14 +91,14 @@ Spelling of the letters; accents, punctuation and u/v, i/j are ours.
 |:---|:---:|
 | Las partidas de los depósitos que se tomaron prestados por mandado de V. M. y se han de bolver | 8.467.189 mrs |
 | Para el visorrey del Perú, para el despacho de su viaje | 6.000.000 mrs |
-| Para acabar de pagar la gente del armada de don Alonso Pejón (?) serán menester, poco más o menos | 2.000 ducados |
+| Para acabar de pagar la gente del armada de don Alonso Pexón serán menester, poco más o menos | 2.000 ducados |
 | Para acabar de pagar la gente del armada que traya frey Juan de Mendirichaga | 560.000 mrs |
-| Para las doze naos de don Alonso Pejón (?), que están fenesciendo sus cuentas, creemos que serán menester para pagar lo que se deve a unas con otras | 4.500.000 mrs |
+| Para las doze naos de don Alonso Pexón, que están fenesciendo sus cuentas, creemos que serán menester para pagar lo que se deve a unas con otras | 4.500.000 mrs |
 | Para las quatro naos de Mendirichaga, lo mismo | 1.500.000 mrs |
-| Para enbiar a Málaga, de lo primero que se labrare, a Diego [de] Caçalla [6] | 7.500.000 mrs |
-| Para pagar los situados de la casa que están por cumplir y pagar del año pasado, y para el tercio primero deste año | 750.000 mrs |
+| Para enbiar a Málaga, de lo primero que se labrare, a Diego Caçalla [6] | 7.500.000 mrs |
+| Para pagar los situados de la casa que faltan por cumplir y pagar del año pasado, y para el tercio primero deste año | 750.000 mrs |
 | Para correos y otros gastos de la casa deste año, hasta, poco más o menos | 2.000 ducados |
-| Para acabar de despachar el armada del Río de la Plata, que están por comprar algunos bastimentos y otras cosas que han de [lle]var, poco más o menos | 4.000 ducados |
+| Para acabar de despachar el armada del Río de la Plata, que faltan por comprar algunos bastimentos y otras cosas que han de llevar, poco más o menos | 4.000 ducados |
 | Para la armada de Santo Domingo, que han de ser tres naos y dos pataches que han de yr proveydas por un año, y para socorros y bastimentos, poco más o menos | 27.000 ducados |
 | Lo que se ha de dar a don Álvaro de Baçán quando viniere aquí no lo podemos saber, porque ha [de] ser conforme a su asiento [7] | sin cifra |
 | Lo que será menester proveer a don Luys de Carvajal tanpoco sabemos lo que se le ha de dar, porque esta armada tenemos entendido que no verná acá [8] | sin cifra |
@@ -113,10 +113,10 @@ Spelling of the letters; accents, punctuation and u/v, i/j are ours.
 > Juan Vázques de Molina
 
 [6] Al margen: «Esta partida es la primera que han de proveer, porque es para cumplimiento de la paga de las fronteras de África».
-[7] Al margen, con el principio de cada renglón cortado: «[Es]to paresció al [conse]jo (?) de la guerra que [ser]ían menester [diez] mil ducados».
+[7] Al margen, con el principio de cada renglón cortado: «[Es]to paresció al [con]sejo de la guerra que [ser]ían menester [diez] mil ducados».
 [8] Al margen, también cortado: «[…] otros diez [mil] ducados». Con estas dos notas la suma da exacta: 54.902.189. El primer «diez» no se ve: sale de la suma (inferido).
 
-*Dorso (imagen 16), en cifra:* «Lo que se mandó tomar a los oficiales de lo [que] trae la flota, y para qué cosas».
+*Dorso (imagen 16), en cifra:* «Lo que se mandó tomar a los oficiales de lo que trae la flota, y para qué cosas».
 
 ## Carta 5. Lo de los pasajeros y particulares (imágenes 17 a 26)
 
@@ -157,7 +157,7 @@ Spelling of the letters; accents, punctuation and u/v, i/j are ours.
 | 17.28 | Francisco Sánchez, en nombre de Martín Díaz y Francisco Díaz | Juan de Medina de Villavicencio | 241 pesos |
 | 18.01 | Francisco Sánchez | Para sí mismo, «de encomienda» (?) | 100 pesos |
 | 18.02 |  | Juan de Cázeres, pasajero, para sí mismo | 1.700 pesos, en oro |
-| 18.03 | Tesorero don Francisco de Alellia (?), pasajero |  | 340 marcos de plata |
+| 18.03 | Tesorero don Francisco de Alegría, pasajero |  | 340 marcos de plata |
 
 ### En la nao de Diego de Lepe, que aportó a Portugal
 
@@ -172,16 +172,16 @@ Spelling of the letters; accents, punctuation and u/v, i/j are ours.
 | 18.13 | Bienes de Juan Díez Cavallero, difunto |  | 418 pesos |
 | 18.14 | Bienes de Pedro de Arballo, difunto |  | 215 pesos |
 | 18.16 | Bienes de Antonio de Sotelo, difunto |  | 1.621 pesos |
-| 18.18 | Martín Ruiz de Marchena | El licenciado de la Barrera, el licenciado Álvarez y Pero García de Xerez | 2.449 pesos |
+| 18.18 | Martín Ruiz de Marchena | El licenciado de la Barreda (Barrera en 22.10), el licenciado Álvarez y Pero García de Xerez | 2.449 pesos |
 | 18.20 | Bienes de Juan de Ocaña, difunto |  | 1.983 pesos |
 | 18.21 | Bienes de ciertos difuntos del Perú |  | 1.306 pesos |
 | 18.22 | Bienes de ciertos difuntos |  | 278 pesos |
 | 18.24 | Bienes de Hernán Pérez de Córdova, difunto |  | 727 pesos |
-| 18.26 | Alonso de Caçalla | Francisco Lomelín o Polo Centurión | 1.032 pesos |
+| 18.26 | Alonso de Caçalla | Francisco Lomelín o Polo Cinturión | 1.032 pesos |
 | 19.02 |  | Pero Gonçález de Salamanca, pasajero | 3.992 pesos |
 | 19.04 |  | El mismo y, en su ausencia, Gaspar de Salamanca o Gaspar de Quintanadueñas | 2.014 pesos |
-| 19.06 | Bienes de Juan Díaz Albañir (?), difunto |  | 393 pesos |
-| 19.08 | Bienes de Hernando de [apellido dudoso: ¿Mucue…?], difunto |  | 139 pesos |
+| 19.06 | Bienes de Juan Díaz, albañir, difunto |  | 393 pesos |
+| 19.08 | Bienes de Hernando de Muruena, difunto |  | 139 pesos |
 | 19.09 | Gonçalo de Palma | Juan de Palma | 400 pesos |
 | 19.11 | Gonçalo López | Diego de Yllescas | 166 pesos |
 | 19.12 | Gonçalo López | Diego de Yllescas | 226 pesos |
@@ -206,7 +206,7 @@ Spelling of the letters; accents, punctuation and u/v, i/j are ours.
 | 20.19 | Bienes de Juan Morón, difunto |  | 500 pesos |
 | 20.21 | Benito Díaz Bolaño | El licenciado Mansilla | 626 pesos |
 | 20.22 |  | Antonio Marcos | 532 pesos |
-| 20.25 | Francisco de Alellia (?) | Hernando Alonso, procurador de la audiencia real de Granada | 110 marcos de plata |
+| 20.25 | Francisco de Alegrías | Hernando Alonso, procurador de la audiencia real de Granada | 110 marcos de plata |
 | 21.02 | Bienes de Pero Sánchez, difunto |  | 232 pesos |
 | 21.06 | Alonso Serrano, pasajero que venía en la nao de Diego Bernal y en el golfo se pasó a esta | Tiene el maestre once barras de plata «que valdrán» esa suma | 3.030 pesos |
 
@@ -226,7 +226,7 @@ Spelling of the letters; accents, punctuation and u/v, i/j are ours.
 | Lugar | De | Para | Cantidad |
 |:---:|:---|:---|:---:|
 | 21.15 | Juan Fernández de Rebolledo, por bienes de Sanjuán del Espino, difunto |  | 203 pesos |
-| 21.17 | El mismo, por bienes de Francisco Noldero (?), clérigo, difunto |  | 296 pesos |
+| 21.17 | El mismo, por bienes de Francisco Moldero, clérigo, difunto |  | 296 pesos |
 | 21.19 | El mismo, por bienes de Antonio de Paniagua, difunto |  | 152 pesos |
 | 21.21 | Pero Martín | Para sí mismo | 254 pesos |
 | 21.24 | Juan Fernández de Rebolledo, por bienes de Antonio de Sotelo, difunto |  | 1.457 pesos |
@@ -242,10 +242,10 @@ Spelling of the letters; accents, punctuation and u/v, i/j are ours.
 | 22.21 | Bienes de Simón Hernández, difunto |  | 187 pesos |
 | 22.23 | Gaspar Ramos | Don Alonso de Montemayor | 759 pesos |
 | 22.24 | Gaspar Pérez | Beatriz Hernández | 500 pesos |
-| 22.26 | Gutierre de Butillo (?) | Juan de Olivares, procurador | 200 pesos |
+| 22.26 | Gutierre de Butillo | Juan de Olivares, procurador | 200 pesos |
 | 23.02 | Juan de Montilla | Costança de Aguilar | 804 pesos, en oro |
-| 23.04 | El doctor Maldonado | Doña Costança Franco | 153 marcos de plata |
-| 23.06 | Don Francisco de Alellia (?) | Hernando Alonso | 108 marcos de plata |
+| 23.04 | El dotor Maldonado | Doña Costança Franco | 153 marcos de plata |
+| 23.06 | Don Francisco de Alegría | Hernando Alonso | 108 marcos de plata |
 
 ### En la nao de Martín García, que aportó a Portugal
 
@@ -256,7 +256,7 @@ Spelling of the letters; accents, punctuation and u/v, i/j are ours.
 | 23.11 | Rodrigo de Ávila | Diego Méndez, María Váez e Ylaria Váez, herederos de Baltasar Váez, difunto | 2.009 pesos |
 | 23.13 | Rodrigo de Ávila | Los dichos herederos | 1.448 pesos |
 | 23.15 | Rodrigo de Ávila | Ysabel López, [suegra] de Simón Jusarte, difunto | 970 pesos |
-| 23.17 | Enrique Garcés | El licenciado Zamora | 991 pesos |
+| 23.17 | Enrique Garcés | El licenciado Çamora | 991 pesos |
 | 23.19 | Hernán López, pasajero | Para sí mismo | 1.505 pesos |
 | 23.21 | Hernán López, pasajero | Para sí mismo, o Francisco Núñez Pérez, o Alonso de Yllescas | 370 pesos |
 | 23.22 | Bienes de Agustín de Olivares, difunto |  | 1.000 pesos |
@@ -281,10 +281,10 @@ Spelling of the letters; accents, punctuation and u/v, i/j are ours.
 
 > En la carta que escrivieron los oficiales de Sevilla quando enbiaron la dicha relación, que es hecha a diez y seis de março deste año de mil y quinientos y cinquenta y cinco, vienen tres capítulos del tenor siguiente:
 >
-> Las relaciones de lo que viene en estos navíos para pasageros y particulares que está en esta casa enbiamos con ésta. Y de los dos navíos que primero llegaron va puesto las partidas que estavan por dar al tienpo que recibimos la cédula de V. M., porque las demás ya estavan dadas, como lo escrivimos con el correo pasado. Y la relación del registro de Juan Díaz Matamoros (?) no se enbía porque no ay en la casa ninguna partida de pasagero ni particular desta nao, a causa de haverse entendido este detenimiento que havemos hecho de las partidas de particulares y pasageros.
+> Las relaciones de lo que viene en estos navíos para pasageros y particulares que está en esta casa enbiamos con ésta. Y de los dos navíos que primero llegaron va puesto las partidas que estavan por dar al tienpo que recibimos la cédula de V. M., porque las demás ya estavan dadas, como lo escrivimos con el correo pasado. Y la relación del registro de Juan Díaz Matamoros no se enbía porque no ay en la casa ninguna partida de pasagero ni particular desta nao, a causa de haverse entendido este detenimiento que havemos hecho de las partidas de particulares y pasageros.
 >
-> Todos los pasageros que en Portugal se hallaron de las naos que aportaron [a] aquel reyno se quedaron allí con su oro y plata, porque supieron que metiéndolo en esta casa no se les havía de dar; y algunos n[os] han dicho que se fueron a sus tierras con lo que trayan, porque, como lo tenían en [su] poder y no venían a cargo de los maestres, no se lo pudieron estorvar. Y porque nos han dicho que algunos pasageros están en esta ciudad y no han venido a esta casa con su oro y plata, hemos dicho al fiscal que procure de saber dónde están y haga la diligencia que convenga para traer el oro que traen a la casa.
+> Todos los pasageros que en Portugal se hallaron de las naos que aportaron a aquel reyno se quedaron allí con su oro y plata, porque supieron que metiéndolo en esta casa no se les havía de dar; y algunos n[os] han dicho que se fueron a sus tierras con lo que trayan, porque, como lo tenían en [su] poder y no venían a cargo de los maestres, no se lo pudieron estorvar. Y porque nos han dicho que algunos pasageros están en esta ciudad y no han venido a esta casa con su oro y plata, hemos dicho al fiscal que procure de saber dónde están y haga la diligencia que convenga para traer el oro que traen a la casa.
 >
-> La relación de lo que viene por registrar en estos navíos, de vivos ni de ahogados, no la enbiamos porque hasta agora no sabemos de ninguna partida que venga desta manera; quando lo supiéremos enbiaremos relación dello a V. M. Lo que viene para los ahogados, as[í] registrado como por registrar, no enbiamos relación dello a V. M., porque lo que se va sacando de la nao que se perdió en la costa de Zahara se va trayendo a esta casa, y hasta acabarse de sacar y traer no se puede ver lo que es de ahogados ni de vivos, ni lo que viene registrado ni por registrar, porque agora todo lo tenemos en horro (?), de la manera que lo van trayendo; y en acabándose de traer se hará la relación y se enbiará a V. M.
+> La relación de lo que viene por registrar en estos navíos, de vivos ni de ahogados, no la enbiamos porque hasta agora no sabemos de ninguna partida que venga desta manera; quando lo supiéremos enbiaremos relación dello a V. M. Lo que viene para los ahogados, así registrado como por registrar, no enbiamos relación dello a V. M., porque lo que se va sacando de la nao que se perdió en la costa de Zahara se va trayendo a esta casa, y hasta acabarse de sacar y traer no se puede ver lo que es de ahogados ni de vivos, ni lo que viene registrado ni por registrar, porque agora todo lo tenemos en horrio (?), de la manera que lo van trayendo; y en acabándose de traer se hará la relación y se enbiará a V. M.
 
 *Dorso (imagen 28), en cifra:* «Lo que vino en esta flota de las Indias de particulares y pasageros».

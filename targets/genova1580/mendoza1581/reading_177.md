@@ -1,4 +1,4 @@
-# Pedro de Mendoza to Philip II, Genoa, 23 December 1581 (AGS, EST,LEG,1414, no. 177): reading, Spanish
+# Pedro de Mendoza to Philip II, Genoa, 23 December 1580, dated 1581 on this copy by a slip (AGS, EST,LEG,1414, no. 177): reading, Spanish
 
 {clear text}, read loosely or summarised, and not counted. [word] = a hole: the key gives something else there (words_177.txt), and the word is the one the sense or the clerk's decipherment wants. The spelling is the cipher's; punctuation, capitals, accents, v, j, ç and ñ are added.
 

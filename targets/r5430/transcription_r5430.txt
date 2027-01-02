@@ -1,0 +1,325 @@
+# DECODE R5430: ASMi, Carteggio Visconteo-Sforzesco, cart. 1597 no. 130. Sign names are explained in key.tsv.
+# Copied from the DECODE image (https://de-crypt.org/decrypt-web/RecordsView/5430); the image is not redistributed.
+# The manuscript rows, as copied before the key was known (the hook before row 1 left out):
+#   L01 AR d 7 n <flag> o DU q e q LL 6 v Bx 7 v p x 7 q SL a M d o t k p L2 a 8 z k S3 div d sbar v t g n 5 g d W plus f d h3 q 6 amp d SL b n g p M d <bars> t L2 n h z d g
+#   L02 a SL M q _ 6 A leaf plus S3 q x b p amp q v d div M d v q n div o p div x b t curl b n d q g M q L2 t leaf div R q v div d x q o p div M a S3 n AR o v n 7 x leaf e d o p
+#   L03 curl y q x g n k o DU q L2 6 AR g d b a d f div k n sbar W n a M n plus S3 d 88 d W t LL 5 g a leaf div S3 curl d t hash3 5 M leaf d h3 q o p x q x z 6 Bx g q
+#   L04 5 div M d g a M d W <ohash> o p k 6 x 6 M leaf o q 6 g DU p o 7 v q g 6 SL z p W S3 div g d b Bx k 8 q x d v n AR amp f v o a k q x 6 AR n d t W
+#   L05 y n div q M q w 6 o d 7 leaf g d v q n div y v d div g leaf d q g 7 6 v o DU q 88 d S3 x d g a A leaf sbar SL t div M n LL leaf k 6 q g d o q v w q
+#   L06 7 d SL a W 6 o p div g SL d <flag> W q h S3 d W q DU d A q W leaf w q SL d g a M n v q d W <Aloop> <qwave> o p sbar div a x o q div M a n p <Rcap> x f d t 7
+#   L07 z M plus S3 d k 7 v n k q leaf e 7 v q LL n p div 6 x S3 d W q div g f p u h3 n t g q d M S3 n x d v q Bx W S3 p x b SL a d k w 5 AR n d g a v q
+#   L08 o DU q d 7 v q LL p <Aloop> S3 a u W n M d v q h f q x g leaf p w n q o b T2 d W M n o g a k q LL 6 v 7 v p x amp 6 SL a div d curl o leaf 8 DU q W d S n
+#   L09 z leaf h3 d o n p q 8 DU q W M n o g a k q LL 6 v 7 v PJ x amp 6 SL a DU d M leaf o b PJ d W <bars> o DU q W <Aloop> q leaf div AR b d R n h3 q 6 b o DU q
+#   L10 e d Mlong div p curl 5 q2 q div A 6 o a x d o DU 6 7 v PJ k q b d T2 g q e o DU q W M leaf o g a k q LL 6 v amp SL a AR 7 6 v PJ DU d x a W n
+#   L11 o n g d b p <bars> o DU 6 S3 p W q LL 6 M d SL h3 q x S3 q n div x q sbar div q d <rings> div p g d div b a 7 q v div p o 6 SL 8x d <zeta> 8 DU q 7 q v sbar S3 d M d
+#   L12 u div t v q M n o g n <rings> h3 leaf h S3 d W n <Aloop> o q v 8 DU d o p div a k div q x S3 w g n W q d v g leaf y n g n a t y p v 4 5 M q A q div 5 v
+#   L13 g n SL d v x q h3 leaf d AR q 6 b DU a o y d o g a S3 q M 6 v d <flag> q W M leaf o g p k q LL 6 v 7 SL a AR amp Bx v PJ div a div d M k n q2 leaf
+#   L14 d A 7 v 6 x 6 div g n d e 7 v q y d g leaf <Aloop> q b n div h S3 q x g a <flag> div p curl SL q e a v q g f v AR 6 A S3 q h3 p o n g q SL y n q v n
+#   L15 o z v q b T2 div AR f 7 q SL DU p DU d z g a x q o SL 6 b d e q div g 6 d M S3 n x a o DU q x leaf e q div 5 A n u v t div g v d k q 6 b sbar v d div
+#   L16 M leaf LL n k q 7 SL d g n o DU q amp 6 v y d SL q 8 88 q <zeta> AR n x 7 d v g leaf M d W t o a div y q M q v d g n a div 6 <Ldot> q b <square> 7 q v amp p g q
+#   L17 v q o d x b n sbar d v q W f div a d 7 v q LL p t W d W g v _ 7 q v a k d M q o g a h S3 q L2 d 7 q v x a div d o DU q S3 p u W
+#   L18 n d g q 6 LL q v 6 o a div x g d div b leaf q b DU d z q v _ n div e q k a v n d o DU q S3 n v g f x f div leaf b d y a v g n a v q x b
+#   L19 n 7 x d M n x amp q v x d t W 7 v q x 6 div g 6 div p 8 q d W g v a M q n e 7 p SL g d div b leaf 5 amp v q u p <flag> e 6 DU d w n
+#   L20 amp 6 SL d S q o a div e d div M 5 g PJ AR o v n 7 b d sbar SL q g hash2 v d 7 g leaf e M n q S3 n o q x n e d AR q o S3 div M d t 7
+#   L21 v n h3 leaf x M q W e n a 7 d v g n v q A n plus z d 7 SL q sbar a <flag> e n z a sbar W n d M z n x d v q 7 q v W q amp v n
+#   L22 e q h3 q q2 6 v Bx
+# One cipher word per line, one sign per token; "_" = damaged sign; <name> = a sign that stands for a word or name.
+
+AR d 7 n
+<flag>
+o DU q
+e q LL 6 v Bx
+7 v p x 7 q SL a
+M d
+o t k p L2 a
+8 z k
+S3 div d
+sbar v t g n 5
+g d W
+plus f d h3 q
+6
+amp d SL b n g p
+M d
+<bars>
+t
+L2 n
+h z d g a SL M q _ 6
+A leaf
+plus S3 q x b p
+amp q v
+d div M d v q
+n div
+o p div x b t curl b n d
+q g
+M q
+L2 t
+leaf div
+R q v div d
+x q o p div M a
+S3 n
+AR o v n 7 x leaf
+e d
+o p curl y q x g n k
+o DU q
+L2 6
+AR g d b a
+d
+f div
+k n sbar W n a
+M n
+plus S3 d
+88 d
+W t LL 5 g a
+leaf div
+S3 curl d
+t hash3 5 M leaf d
+h3 q
+o p x q
+x z 6
+Bx g
+q
+5 div M d g a
+M d W
+<ohash>
+o p k 6
+x 6
+M leaf o q
+6 g
+DU p o
+7 v q g 6 SL
+z p W S3 div g d b Bx k
+8 q x d v n AR
+amp f v
+o a k q
+x 6
+AR n d
+t W
+y n div q
+M q w 6
+o d 7 leaf g d v q
+n div
+y v d div g leaf d
+q g
+7 6 v o DU q
+88 d
+S3 x d g a
+A leaf
+sbar SL t div M n LL leaf k 6
+q g
+d o q v w q
+7 d SL a W 6
+o p div g SL d
+<flag>
+W q
+h S3 d W q
+DU d
+A q W leaf w q SL d g a
+M n v q
+d W
+<Aloop>
+<qwave>
+o p sbar div a x o q div M a
+n p
+<Rcap>
+x f d
+t 7 z M
+plus S3 d k
+7 v n k q
+leaf e 7 v q LL n p div 6 x
+S3 d W q div g
+f p u h3 n t g q
+d M S3 n x d v q
+Bx W
+S3 p x b SL a
+d k w 5 AR n d g a v q
+o DU q
+d 7 v q LL p
+<Aloop>
+S3 a u W n
+M d v q
+h f q x g leaf
+p w n q o b T2
+d W
+M n o g a
+k q LL 6 v
+7 v p x amp 6 SL a
+div d curl o leaf
+8 DU q
+W d S n z leaf
+h3 d
+o n p q
+8 DU q W
+M n o g a
+k q LL 6 v
+7 v PJ x amp 6 SL a
+DU d
+M leaf o b PJ
+d W
+<bars>
+o DU q
+W
+<Aloop>
+q
+leaf div AR b d R n h3 q
+6 b
+o DU q
+e d Mlong
+div p curl
+5 q2 q div A 6
+o a x d
+o DU 6
+7 v PJ k q b d
+T2 g q e
+o DU q W
+M leaf o g a
+k q LL 6 v
+amp SL a AR 7 6 v PJ
+DU d
+x a W n o n g d b p
+<bars>
+o DU 6
+S3 p W q LL 6
+M d SL
+h3 q
+x S3 q
+n div x q sbar div q
+d
+<rings>
+div p
+g d div b a
+7 q v
+div p o 6 SL 8x
+d
+<zeta>
+8 DU q
+7 q v
+sbar S3 d M d u div t v q
+M n o g n
+<rings>
+h3 leaf
+h S3 d W n
+<Aloop>
+o q v 8 DU d
+o p div
+a k div q
+x S3 w g n W q
+d v g leaf y n g n a
+t
+y p v 4 5
+M q
+A q div 5 v
+g n SL d v x q h3 leaf
+d
+AR q
+6 b
+DU a o
+y d o g a
+S3 q M 6 v d
+<flag>
+q W
+M leaf o g p
+k q LL 6 v
+7 SL a AR amp Bx v PJ
+div a div
+d M k n q2 leaf
+d A
+7 v 6 x 6 div g n d e
+7 v q y d g leaf
+<Aloop>
+q b
+n div
+h S3 q x g a
+<flag>
+div p curl
+SL q e a v q g f v
+AR 6 A
+S3 q h3 p o n g q SL
+y n q v n
+o z v q b
+T2 div AR f 7 q SL
+DU p
+DU d z g a
+x q o SL 6 b d e q div g 6
+d M S3 n x a
+o DU q
+x leaf
+e q div 5
+A n
+u v t div
+g v d k q
+6 b
+sbar v d div M leaf LL n k q
+7 SL d g n o DU q
+amp 6 v
+y d SL q
+8 88 q
+<zeta>
+AR n
+x 7 d v g leaf
+M d
+W t
+o a div y q M q v d g n a div 6
+<Ldot>
+q b
+<square>
+7 q v
+amp p g q v q
+o d x b n sbar d v q
+W f div a
+d 7 v q LL p
+t
+W d W g v _
+7 q v a
+k d
+M q o g a
+h S3 q L2 d
+7 q v x a div d
+o DU q
+S3 p u W n d g q
+6 LL q v 6
+o a div x g d div b leaf
+q b
+DU d z q v _
+n div
+e q k a v n d
+o DU q
+S3 n v g f x
+f div leaf b d
+y a v g n a v
+q x b
+n 7 x d
+M n x amp q v x d
+t W
+7 v q x 6 div g 6
+div p
+8 q
+d W g v a
+M q
+n e 7 p SL g d div b leaf 5
+amp v q u p
+<flag>
+e 6
+DU d w n
+amp 6 SL
+d S q o a div e d div M 5 g PJ
+AR o v n 7 b d
+sbar SL q g hash2
+v d 7 g leaf e
+M n q
+S3 n o q x n e d
+AR q o S3 div M d
+t 7 v n h3 leaf x
+M q W
+e n a
+7 d v g n v q
+A n
+plus z d
+7 SL q sbar a
+<flag>
+e n
+z a sbar W n
+d M z n x d v q
+7 q v
+W q
+amp v n e q
+h3 q q2 6 v Bx

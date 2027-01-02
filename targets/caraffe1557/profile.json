@@ -1,0 +1,242 @@
+{
+ "schema_version": 1,
+ "target": "caraffe1557",
+ "title": "Memoir in cipher from Rome, spring 1557, on Cardinal Carafa, Guise and the Siena marriage plan (BnF fr. 3147 f. 35)",
+ "documents": [
+  {
+   "id": "f35",
+   "read": "read",
+   "shelfmark": "BnF, MS Français 3147, no. 15, f. 35r-v (Gallica btv1b90602650 f36-f37); period clear copy f. 39r-v (f40-f41)",
+   "date": "undated; spring 1557 from the contents",
+   "year": 1557,
+   "country": "France",
+   "route": "Rome -> unnamed French lord",
+   "language": "French",
+   "pages": 2,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "Period decipherment of all cipher passages, fr. 3147 f. 39r-v",
+    "partial": false
+   },
+   "length": {
+    "tokens": 639,
+    "distinct": 79,
+    "unit": "mixed"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "BnF openapi IIIF, full resolution",
+    "image_quality": "good"
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic",
+   "nomenclator"
+  ],
+  "summary": "Letters by one to four signs each, signs for common words and a few names, six nulls, and ordinary words in clear as cover names.",
+  "symbol_kind": "digits and symbols",
+  "distinct_symbols": 79,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "kinds": [
+    "names",
+    "titles",
+    "common words"
+   ]
+  },
+  "nulls": {
+   "present": true,
+   "count": 6
+  },
+  "word_division": "none",
+  "key_order": "unknown"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "online",
+   "where": "Period clear copy, fr. 3147 f. 39r-v; George Lasry's key of 2023, printed by Satoshi Tomokiyo, cryptiana.web.fc2.com/code/GL.htm",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "cleartext context",
+   "known plaintext"
+  ],
+  "attack": "archive decipherment",
+  "human_role": "Jakub Frackiewicz directed the work.",
+  "models": [
+   "Claude (Anthropic) through Claude Code"
+  ],
+  "tools": [
+   "decode.py",
+   "control.py"
+  ],
+  "first_date": "2027-01-01",
+  "last_date": "2027-01-01"
+ },
+ "solution": [
+  {
+   "date": "2027-01-01",
+   "kind": "transcription",
+   "what": "f. 35r-v transcribed by shape and hashed before the period copy was read in full; the copy's first lines had been seen shrunken (NOTES.md).",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "key from source",
+   "what": "Sign values worked out from the period clear copy f. 39r-v, then compared with Lasry's published key: five word signs he leaves open are filled, two values differ (que, et).",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "reading",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Key applied by decode.py; 157 of 171 cipher words sure.",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "control.py: values learned by script from f. 35r only and applied to f. 35v match 279 letters of the period copy (322 long) in order; 2,000 shuffled keys give 93.8 on average, 146 at best.",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "literature search",
+   "what": "Cryptiana pages, project search and one web search: no printed text or translation found. Ribier (1666) not paged through.",
+   "result": "partial"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Statistical validation (docs/_validate.py): 627 tokens, 70 types, fr-1600-letters order 4: reading -1.962 per letter; random keys -5.087 (z 9.6); key annealed onto shuffled ciphertext best -2.893 (mean -2.959, z 23.5); annealer on the real text -2.156. Verdict: pass.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "validation": {
+   "date": "2027-01-01",
+   "model": "fr-1600-letters",
+   "file": "validation.tsv",
+   "tokens": 627,
+   "types": 70,
+   "tokens_per_type": 8.96,
+   "score": -1.962,
+   "nulls": {
+    "random keys": {
+     "n": 200,
+     "mean": -5.087,
+     "sd": 0.326,
+     "max": -4.248,
+     "z": 9.6,
+     "p": 0.005
+    },
+    "shuffled refit": {
+     "n": 6,
+     "mean": -2.959,
+     "sd": 0.043,
+     "max": -2.893,
+     "z": 23.5,
+     "p": 0.1429
+    }
+   },
+   "power": -2.156,
+   "verdict": "pass",
+   "notes": "claimed per-occurrence score -1.962; polyphony 0.0; 12 unread tokens left out; annealer on the real text from random keys reached -2.156"
+  },
+  "class": "read",
+  "key": "recovered",
+  "method": "read from existing decipherment",
+  "method_basis": "Period clear copy on f. 39r-v of the same volume; key checked against George Lasry's published key.",
+  "first_break": false,
+  "contribution": [
+   "transcription"
+  ],
+  "fraction_read": 0.918,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "words.tsv: 157 of 171 cipher words sure.",
+  "verification": [
+   "key confirms",
+   "matched control",
+   "statistical test"
+  ],
+  "provenance": "mixed",
+  "key_file": "key.tsv",
+  "notes": "Not the first solution: deciphered at the time (f. 39) and broken again by George Lasry in 2023.",
+  "gaps": [
+   {
+    "item": "signs at the binding edge of f. 35v and two blots",
+    "blocker": "needs-physical-access",
+    "detail": "v7, v11, v13, v18 line ends; v12, v16 blots"
+   },
+   {
+    "item": "two signs, r9 and v7",
+    "blocker": "no-key-material",
+    "detail": "one use each"
+   }
+  ],
+  "credits": [
+   {
+    "who": "kubafracek",
+    "role": "transcription",
+    "date": "2027-01-01",
+    "note": "Transcription of f. 35 and f. 39, comparison, reading and translation, with Claude (Anthropic) through Claude Code."
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "Clear copy of the cipher passages, fr. 3147 f. 39r-v."
+   },
+   {
+    "who": "lasry",
+    "role": "prior solution",
+    "note": "Broke the cipher in 2023; key printed on Cryptiana.",
+    "source": "cryptiana GL.htm"
+   },
+   {
+    "who": "tomokiyo",
+    "role": "pointer",
+    "note": "Published the key and listed the letter.",
+    "source": "cryptiana GL.htm, henryii.htm"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "f35", "reading_review": {"grade": "A", "by": "PR review of #6029 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2027-01-02", "note": "Read whole: coherent French, and it follows the clear copy of the time on f. 39; 157 of 171 cipher words, the 14 others marked."},
+    "label": "Memoir in cipher, Rome, spring 1557, BnF fr. 3147 f. 35",
+    "language": "fr",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "state": "read",
+    "cipher_words": 171,
+    "holes": 14,
+    "read_share": 0.918,
+    "summary": "A Frenchman in Rome reports a secret offer to King Philip: a marriage between the Carafa and Florence houses in return for Siena. He adds what Avanson is said to have promised Cardinal Carafa in France."
+   }
+  ]
+ }
+}

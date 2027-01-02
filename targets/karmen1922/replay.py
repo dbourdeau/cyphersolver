@@ -51,7 +51,7 @@ def build(n):
     return seq,'\n'.join(rows)+'\n'
 
 def output(path,content,write):
-    if write:(D/path).write_text(content,encoding='utf-8')
+    if write:(D/path).write_text(content,encoding='utf-8',newline='\n')
     else:assert read(path)==content,path
 
 def projections(write=False):
@@ -68,16 +68,27 @@ def projections(write=False):
             rows.append('break\t?')
     output('validation.tsv','\n'.join(rows)+'\n',write)
 
-# One token per estimated word. raw=proposal marks a hole, including names,
+# One token per estimated word. A bare word stands as the key gives it.
+# raw~word is read too: the two agree once capitals, hard or soft i, the soft
+# sign and doubled letters are set aside (see spelling). raw=proposal marks a
+# hole: a word with a wrong or missing figure, or not read, including names,
 # doubtful boundaries and entire words supplied by the editor. ! marks service
 # matter or padding. An underscore on the left consumes no cipher.
+def spelling(s):
+    """What the sender leaves out: capitals, the short i, the soft sign, doubled letters."""
+    s=s.lower().replace('й','и').replace('ь','')
+    return ''.join(c for i,c in enumerate(s) if not i or c!=s[i-1])
+
 def divide(n):
     result=[]
     for line in read(f'texts/{n}/division.txt').splitlines():
         for token in line.split():
-            word,sep,proposal=token.partition('=')
+            word,sep,proposal=token.partition('~' if '~' in token else '=')
             src=word.removeprefix('!').replace('_','')
             if word.startswith('!'):kind='service'
+            elif '~' in token:
+                assert spelling(src)==spelling(proposal),(n,token)
+                kind='literal'
             elif sep:kind='hole'
             else:kind='literal'
             result.append((src,kind,proposal))
@@ -106,9 +117,9 @@ def audit(write=False):
             if status!='service':
                 count+=1
                 if status=='literal':
-                    assert src.isalpha() and plain[start-1:end]==src,(n,src,start,end)
+                    assert src.isalpha() and compact(plain[start-1:end])==src,(n,src,start,end)
                     exact+=1
-            shown=src if status=='literal' else ('[?'+proposal+']' if proposal else '[…]')
+            shown=(proposal or src) if status=='literal' else ('[?'+proposal+']' if proposal else '[…]')
             if status=='service':shown=proposal
             if shown:text.append(shown)
             words.append(f'{n}\t{start}\t{end}\t{status}\t{src or "-"}\t{shown or "-"}')

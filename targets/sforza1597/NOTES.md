@@ -239,7 +239,7 @@ Checked here with own scripts on the files and our tokens (`ctts/r54xx_best/toke
 
 ## 20 Nov 2026: PR #825 integrated (10 pages of 9 records, keys and decodes; prabal-rje)
 Files: `outside_prabal-rje_2026-11-19/` (rows, key tables, decodes, frozen reads, record pages, `check.md`), the contributor's files unchanged. His nested `profile.json` is folded into `profile.json` here and removed from the folder (no checker reads a nested profile; git history keeps his, commit 5b535700b6): 9 documents, 6 parts (one per catalogue entry, and one for R5421 and R5432, which have none), 9 texts, his two credits (transcription, solution), his three steps and one step for our review; provenance "mixed"; the profile title now names the nine records.
-Everything is decoded, not read: no word division, no reading in sentences, cipher words not counted. Keys he recovered from the ciphertext alone: family C (2401) R5415; D (2402) R5416, R5419, R5456; J (2408) R5439; E1 (2403) R5445; I (2407) R5453 pp. 1-2; no entry: R5421, R5432.
+Everything is decoded, not read: no word division, no reading in sentences, cipher words not counted. Keys he recovered from the ciphertext alone: family C (2401) R5415; D (2402) R5416, R5419, R5456 (all three read since, see the note of 2 Jan 2027 below); J (2408) R5439; E1 (2403) R5445; I (2407) R5453 pp. 1-2; no entry: R5421, R5432.
 Checked here with own scripts: each key table applied to its rows gives his decode on every line of the 10 pages; the "Agree" figures of his `check.md` recount exactly (5,925 of 6,590); the cartella numbers equal `list1597.json`; the document lengths are `_check_profile.py --measure --drop-first` on his rows (7,902 signs, 97 of which he does not read).
 R5445 p. 1 (225 signs, 44 labels): key not confirmed (first review: his key scores below a hill-climb on the shuffled signs; not run again here). Its key table takes its values from his frozen read (21 labels valued, 23 not), so its 100% agreement holds by construction. By his statement that read gives the firm letters of the decode with his key of R5516, R5519 and R5522 (cart. 1598, catalogue 2634); his public page of 19 Nov (commit b1b2f51) says the same and its rows equal the frozen read here; the folder holds that key in other labels only, so the link rests on his record.
 R5421 and R5432: our split of 6 Nov calls them clear leaves; his rows give 1,397 and 1,443 cipher signs. The images were not looked at again.
@@ -248,6 +248,8 @@ The write-up page (`docs/sforza1597.html`) covers R5464; it now names the contri
 
 ## Contributed readings (PR #928, merged 24 Nov 2026)
 24 Nov 2026: PR #928 (prabal-rje) added strictly aligned Italian readings with English translations of R5416, R5439, R5453 and R5456 (`outside_prabal-rje_2026-11-19/readings/`), on his keys from the ciphertext of 19 Nov (family D: R5416, R5456; J: R5439; I: R5453 pp. 1-2). Our review recounted them with its own aligner against `key/*_decode.txt`: R5439 145 words, 122 sure, 23 holes; R5453 158, 131, 27; R5416 166, 131, 35; R5456 136, 98, 38 (482 of 605 in all), no unmarked departure; with each bare [...] sized from the decode (an estimate) 122 of 157, 131 of 167, 131 of 167 and 98 of 139. All four read as coherent Italian sentences (the reviewer's grade B for each; a model's reading, the rows not checked against the DECODE images). `profile.json` is not yet updated: the four texts stay "decoded, not read" and the class, method and parts are unchanged, because the readings stand on three keys (D, I, J; catalogue 2402, 2407, 2408), and whether to fold them as parts of this box-level target or split each family into a target of its own is an owner decision under the one-key rule, to be taken with the two keys of `targets/sforza1598` (PR #929).
+
+2 Jan 2027: **R5416 and R5456 are read and have moved to `targets/sarzana1477`**. Mikael Hammarlind (issues #6045 and #6061) read them with the Sarzana key `keyB2.json`, unchanged: 146 of 166 and 128 of 139 cipher words. Family D (catalogue 2402) is therefore the key of catalogue 2629, without R5419, which has its own key (`targets/r5419`, read, 1 Jan 2027). R5430 of family A (catalogue 2399) is read in `targets/r5430` (PR #6054, 270 of 298 words). The decodes of these letters in this folder are Prabal Gupta's earlier work and stay here under his name.
 
 ## 12 Dec 2026. Parallel manuscript text on R5391
 
@@ -384,7 +386,7 @@ His files, unchanged (MIT): `outside_KubaFracek_2026-12-17/r5464/` (commit 47801
 - the sign before *Quanto* (1.46; the sheet gives z, no sense) and a faint stroke in 1.02, left out - blocker: illegible; two marks with no readable value on the DECODE image
 - the 10 marked places (*[l<h]a*, *h[a<l]rà* and eight supplied letters; *[r]eferire* under a hole) - blocker: illegible; the clerk's slips and a hole, the cipher has no other sign there
 - sign list by one AI-assisted reader who knew the earlier text (four rows corrected and re-checked by him) - blocker: workable; a blind second transcription of a sample of rows on the DECODE image
-- the box's other letters (R5415, R5416, R5419, R5421, R5432, R5439, R5445, R5453, R5456 decoded, not read; the rest unread) - blocker: workable; each key family is owed its own entry and reading
+- the box's other letters (R5415, R5421, R5432, R5439, R5445, R5453 decoded, not read; R5416, R5419, R5430 and R5456 are read in their own folders, `sarzana1477`, `r5419` and `r5430`; the rest unread) - blocker: workable; each key family is owed its own entry and reading
 - the printed volumes not opened (*Dispacci sforzeschi da Napoli* II, ed. Senatore, 4 July 1458 - 30 Dec 1459; Cerioni 1970; Federico's published letters): an edition or calendar of R5464, or a dispatch that dates it - blocker: needs-physical-access; not online in full (web search of 17 Dec 2026 found none of them)
 
 ## Escalation (R5464)
@@ -454,3 +456,15 @@ Jakub Frąckiewicz (with OpenAI Codex, GPT-6; no independent human reading), fil
 
 ## 30 Dec 2026: R5450, R5455 and R5458 read in part (PR #5430)
 roiponn, files in `outside_roiponn_2026-12-30/`. Keys recovered from the ciphertext alone. Counts as strict exact words: R5450 104 of 110 (94.5%), R5455 131 of 149 (87.9%), R5458 49 of 70 (70.0%). R5455 and R5458 share one key; no other letter of the box is known to use it. In the summary of R5458, "in disguise", "trumpeter" and "Valdesturlo" rest on words counted as holes. The scans were not compared by the reviewer; no person has checked the readings.
+
+## 2 Jan 2027: R5461 (catalogue 2405), key tests by Mikael Hammarlind, no reading (issues #5439 and #6020)
+
+His reports, not checked on the image (DECODE needs a login) and with no transcription posted:
+- Two transcriptions that do not agree: 150 signs in 51 forms (Muse, 30-31 Dec 2026) and 133 groups in 55 forms (30 Dec 2026, SHA-256
+  `487c29c85d516bc328508006f5f6fcb1dc6d25c4a13dcf7c5add3637bd1242bb`; not a blind reading).
+- The same four signs in a row stand at l. 2, signs 8-11, and l. 3, signs 22-25 (loop-y, triangle, barred h, crossed A). Five repeated
+  three-sign groups; 2,000 shuffles within the lines gave three at most (p = 1/2001). So the repeats are not chance. No value follows.
+- The Gazo key of 13 January 1461 does not read it (19 of 150 signs have a value). The Gradi key of 22 November 1458 (R2853 P97, the key
+  of R5460) gives 21 of 133 groups by shape and no text.
+- By eye no other record of catalogue 2405 has the four-sign group. That does not exclude a shared key.
+Next: one agreed sign list, posted as a file, then the key sheets of Albertoni 97 with geometric signs.

@@ -467,3 +467,13 @@ Jakub Frąckiewicz (with an AI assistant), files in `outside_KubaFracek_2026-12-
 - Caveat: with four splits reversed (Xs->X, Mf->M, nn->n, mc->n) *posono* and *promeso* no longer come out (`sensitivity_replay.txt`); they depend on the split alphabet. No null is secure.
 - Open: a reading in sentences, and a sign inventory without the contextual splits (X/Xs, M/Mf, n/nn, p/pv) - blocker: workable.
 - DECODE: the transcriptions are held until he agrees (asked on #2689); status stays non-decrypted.
+
+## 2 Jan 2027: family H, the sign `oo` at line ends and the label `#` (issue #6023, Mikael Hammarlind)
+
+- `oo` (two loops joined by a stroke) stands three times: R5551 l. 1, first sign; l. 3, last sign (42); R5561 l. 5, last sign (53). All three are
+  at a line end or line start. Recounted here on the family_H rows: 403 signs and 20 line ends, 214 signs and 10 line ends; the chance of
+  this is 0.00011, and `oo` is the only label met in both letters, three times or more in all, that does so. The sign was picked after looking, so the
+  figure is a hint only: a mark or null at the line end is possible, no value is given.
+- `#` in R5561 (four places) is, by his look at the image, three different signs: crossed X (l. 3 sign 4, l. 6 sign 12), a stroke through several
+  uprights (l. 3 sign 30), an overwritten blot (l. 5 sign 24). Not seen in this review. The label should be split before the next solver run.
+- No key value, transcription or count changed. R5551 and R5561 stay decoded, not read.

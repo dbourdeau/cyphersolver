@@ -21,7 +21,7 @@
     "partial": false
    },
    "length": {
-    "tokens": 6105,
+    "tokens": 6108,
     "distinct": 621,
     "unit": "mixed",
     "measured": true,
@@ -31,7 +31,7 @@
     "by": "llm from images",
     "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/3954500",
     "image_quality": "poor",
-    "notes": "Counted by decode.py: 5,678 cover words (519 different) and 427 graphic signs (about 102 shapes) in 75 runs, both copies of the repeated passage included; 4,867 cover words and 416 signs without the second copy. 337 words in clear are not counted. _check_profile.py --measure gives a larger number, because it also counts labels, dots, comments and the words in clear. The images of PARES are small (about 1,000 x 1,685 pixels for a page) and are linked, not copied."
+    "notes": "Counted by decode.py: 5,681 cover words (520 different) and 427 graphic signs (about 102 shapes) in 75 runs, both copies of the repeated passage included; 4,869 cover words and 416 signs without the second copy. 336 words in clear are not counted. _check_profile.py --measure gives a larger number, because it also counts labels, dots, comments and the words in clear. The images of PARES are small (about 1,000 x 1,685 pixels for a page) and are linked, not copied."
    }
   }
  ],
@@ -53,7 +53,7 @@
   },
   "nomenclator": {
    "present": true,
-   "entries": 519,
+   "entries": 520,
    "kinds": [
     "common words",
     "names",
@@ -93,9 +93,10 @@
   "models": [
    "claude-opus-5-6",
    "claude-fable-5-2",
-   "gpt-6.3-astra"
+   "gpt-6.3-astra",
+   "Qwen (local model, through OpenCode; version not recorded): programming of the key replay that was tried"
   ],
-  "sessions": 5,
+  "sessions": 6,
   "first_date": "2026-12-31",
   "last_date": "2027-01-01"
  },
@@ -338,6 +339,61 @@
    "kind": "sibling key",
    "what": "PARES opened in a browser on 1 January 2027, records only. FRIAS,C.128 holds D.1 to D.19 (D.12 and D.13 gave no record, and D.20 to D.38 none either): apart from this letter they are of 1407 to 1452, or undated and of that time. The Villena series of private letters (71 records), letters with the royal house (51) and the undetermined series (13) name no other letter in cipher, and no other letter of a García to them. No second letter in this code is known.",
    "result": "failed"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "verification",
+   "what": "The four passages that the maintainers named at the merge of PR #5899 (2L.11-22, 3L.5-12, 3R.1-5, 4R.1-8): every cover compared again, enlarged, with clear examples of the same cover. No cover of the first copy changed.",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "transcription",
+   "what": "4L.17, second copy: a struck word and the ending SR after xaffo had been left out. The second copy too has sin que vea primero al Emperador.",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "literature search",
+   "what": "The phrases of these passages looked for in the texts behind the word model: andavan en hablas con la Princesa stands in a letter of Fuensalida (Brussels, 22 November 1500), and deservidores at 64 places.",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "hypothesis",
+   "technique": ["key-structure hypothesis"],
+   "what": "Another word looked for from the order of the initials and the sentence for the covers that still block these passages (josepe, hitze, juan_gꝭ, datuu, ?coꝭ). None fits well enough.",
+   "result": "failed"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "reading",
+   "what": "puede at 2L.12 and escriben at 3L.7; hablas (3L.5) and deservidores (4R.3) without a mark; two sentences cut in another way.",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "literature search",
+   "what": "The advice of 3R.1-5, that Chièvres take one of the greatest offices of Castile, compared with what came later: he was contador mayor from 1517 (Wikipedia, opened after the reading was made; not checked in a printed work).",
+   "result": "partial"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "verification",
+   "what": "Key replay (docs/_replay.py) tried, with an adapter by Qwen (local model). It has no class for a listed form of another length, so 227 words stay as unmarked differences and the adapter is not kept. Its list was compared with forms.tsv and the page: all 131 rows stand at their place, and two words given as clear text hold a cover.",
+   "result": "partial"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "reading",
+   "what": "galga (1.19) is a cover and not diga in clear: now doubtful. adelicado (4R.31) is a in clear and the cover delicado, dos. 4,336 of 4,677 words.",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "transcription",
+   "what": "Letters of seven words in clear mended on the enlarged page (1.35, 2L.35, 3L.4, 3R.24, 3R.25, 4L.57, 4R.22); eight more slips of the writer in words in clear listed in NOTES.md. The two copies of the repeated passage now agree in 846 signs (scripts/copies.py).",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -383,13 +439,13 @@
   ],
   "codes_open": {
    "open": 43,
-   "total": 519,
+   "total": 520,
    "tokens_open": 53
   },
   "fraction_read": 0.927,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "reading.txt: 4333 of 4675 cipher words (research/reading_audit program and scripts/marks.py); words in clear (*...*) left out; every doubtful, supplied or lost word, every word with a letter supplied and every cover with no value is a hole. The second copy of the repeated passage is not counted.",
+  "fraction_read_source": "reading.txt: 4336 of 4677 cipher words (research/reading_audit program and scripts/marks.py); words in clear (*...*) left out; every doubtful, supplied or lost word, every word with a letter supplied and every cover with no value is a hole. The second copy of the repeated passage is not counted.",
   "verification": [
    "matched control",
    "historical consistency"
@@ -418,9 +474,9 @@
     "detail": "the sentence allows more than one word, and no second letter in this code is known"
    },
    {
-    "item": "112 covers with a probable value, the sign doubts and the words that do not suit their sentence, 195 words",
+    "item": "113 covers with a probable value, the sign doubts and the words that do not suit their sentence, 194 words",
     "blocker": "open-codes",
-    "detail": "104 of these covers stand on one place"
+    "detail": "105 of these covers stand on one place"
    },
    {
     "item": "27 words supplied, 37 with letters supplied",
@@ -454,16 +510,16 @@
     "language": "es",
     "state": "read",
     "read_share": 0.927,
-    "cipher_words": 4675,
-    "holes": 342,
+    "cipher_words": 4677,
+    "holes": 341,
     "clear_markup": "*",
     "floor_used": false,
     "summary": "A Castilian at the court of the young Charles in Brussels tells his patrons how things stand after the death of King Ferdinand: the late king's ambassador keeps his place, Chièvres rules the king, Pero Vélez de Guevara challenges the ambassador, Palermo has risen against the viceroy, and France claims Naples. He advises them to win Cardinal Cisneros and to write to the king, to Chièvres and to the Emperor.",
-    "reading_review": {"grade": "B", "by": "PR review of #5899 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2027-01-01", "note": "Read whole: connected Castilian with names and events of 1516; about ten short passages give no sense. 4,333 of 4,675 words (92.7%), recounted with the scripts."}
+    "reading_review": {"grade": "B", "by": "PR review of #5899 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2027-01-01", "note": "Read whole: connected Castilian with names and events of 1516; some short passages give no sense. 4,336 of 4,677 words (92.7%); recounted again at PR #6065."}
    }
   ],
   "key_file": "key.json",
   "key_evidence": "The order of the list, found after the values that it tests: 162 of 207 fixed values have the commonest initial of their class (47 ± 3 at random), and 54 of 97 values that were only probable then fit the table (7 ± 3 at random). Events read in the draft and found only afterwards in other sources: the revolt of Palermo and the viceroy's flight, doctor Guevara and the ambassador of Milan sent to Sicily, the ambassador back from England, Valdés with the Emperor's ambassador, the right to Naples put before judges. No held-out page, key or second letter is known, so the maintainers must judge whether this is enough.",
-  "notes": "109 words under the 95 % bar. If the 75 sure values that stand on one place were holes the share would be 91.1 %; if the 128 words printed in another form than the entry of the key (forms.tsv) were holes, 89.9 %. Three of the 75 graphic runs are doubtful, not read or not identified. The reviews are by models; no person has checked the work. The credit of the person who sends this folder (role: solution) is for the maintainers to add, with the name given in the pull request."
+  "notes": "108 words under the 95 % bar. If the 75 sure values that stand on one place were holes the share would be 91.1 %; if the 131 words printed in another form than the entry of the key (forms.tsv) were holes, 89.9 %. Three of the 75 graphic runs are doubtful, not read or not identified. The reviews are by models; no person has checked the work. The credit of the person who sends this folder (role: solution) is for the maintainers to add, with the name given in the pull request."
  }
 }

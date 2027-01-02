@@ -277,6 +277,12 @@
    "kind": "verification",
    "what": "Key run by script and words counted again in the review; 103 of 107 words. 0 of 8 notice(s) compared with the page image.",
    "result": "worked"
+  },
+  {
+   "date": "2027-01-02",
+   "kind": "verification",
+   "what": "Issue #6067 (Mikael Hammarlind, page readings with Muse): the three notices with open words compared with the ANNO scans. All four open words are misprints; the transcription and the count (103 of 107) stand. The scans were not seen in this review.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -311,23 +317,30 @@
     "date": "2026-12-30",
     "source": "https://github.com/dbourdeau/cyphersolver/issues/5531",
     "note": "Transcription, key, reading and translation, with Antigravity (Gemini); CC BY 4.0 (issue #5531)."
+   },
+   {
+    "who": "hammarlind",
+    "role": "verification",
+    "date": "2027-01-01",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/6067",
+    "note": "The four open words compared with the ANNO scans: all misprints, transcription right (page readings with Muse, Meta AI)"
    }
   ],
   "gaps": [
    {
     "item": "23 February 1890: Br[i]ef, Dei[n]e",
     "blocker": "illegible",
-    "detail": "wrong, missing or worn signs; the notice was printed once, so nothing can prove the correction"
+    "detail": "misprint: the scan has the same signs (Mikael Hammarlind, issue #6067); the notice was printed once, so nothing can prove the correction"
    },
    {
     "item": "2 March 1890: erw[a]rte",
     "blocker": "illegible",
-    "detail": "wrong, missing or worn signs; the notice was printed once, so nothing can prove the correction"
+    "detail": "misprint: the scan has the same signs (Mikael Hammarlind, issue #6067); the notice was printed once, so nothing can prove the correction"
    },
    {
     "item": "11 March 1890: fa[h]re",
     "blocker": "illegible",
-    "detail": "wrong, missing or worn signs; the notice was printed once, so nothing can prove the correction"
+    "detail": "misprint: the scan has the same signs (Mikael Hammarlind, issue #6067); the notice was printed once, so nothing can prove the correction"
    }
   ],
   "texts": [

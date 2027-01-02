@@ -7,7 +7,7 @@ Corpus (all 1520s chancery Spanish):
 - Danvila, Memorial historico espanol 37 (Comunidades letters of 1520-21), targets/adrian1521/danvila/mhe37.txt;
 - Soria's own deciphered letters of 1523 and 1527 (targets/soria1523/R94*_reading.md, targets/soria1527/*) x10;
 - the clear passages of this letter (../transcription/clear.txt, if present) x10.
-Same smoothing as targets/cardona1517/scripts/build_lm_chancery.py.
+Same smoothing as targets/cardona1517/old/scripts/build_lm_chancery.py.
 
 Usage: python build_lm.py   (from this folder)
 """

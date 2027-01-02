@@ -1,0 +1,38 @@
+# BNE MSS/20212/61/7 — f. 23v endorsement (from strips/f23v_endorsement_wide_3x.png and f23v_endorsement_6x.png)
+# Separated into (a) clear script, (b) cipher tokens & decoded Spanish, (c) faint gray contemporary clerk glosses.
+#
+# Line 1:
+#   clear:  copia de la
+#   cipher: D B B rc ? W   (provisional: carta / con ...) -> wait: check faint glosses below
+#   gloss:  (above right of L1 / L2: faint gray "d e" twice)
+#
+# Line 2:
+#   cipher: B Z | sv nn B H3 D xx B | dj Z pl Z H3   (or: [o] [e] | [s] [p] [i] [n] [c] [h] [o] | [d] [e] [b] [e] [n] / [d] [e] [t] [e] [n])
+#   gloss:  faint gray "d e" above dj Z, "t" / "e" / "c" above middle glyphs
+#
+# Line 3:
+#   cipher: [mm/l] oi D qq H3 dj Z [rc] Z | ph B rc l ph
+#   gloss:  faint gray "e" above Z, "d e" above dj Z
+#
+# Line 4:
+#   cipher: Z H3 pl rc Z     -> decoded: "-enbre" (setienbre / novienbre / decienbre!)
+#   gloss:  faint gray "e" above Z, "r" above rc (g-variant), "e" above Z -> INDEPENDENT CORROBORATION OF Z=e, rc=r!
+#   clear:  para [Z?] [W?]
+#
+# Line 5:
+#   cipher: [? ? ?] (flourish)
+#   clear:  1564 (probable; supported by the persons named in the letter: Duc de Bouillon restored to Normandy governorship
+#           June 1564; 1564 marriage of Claude de Saint-Gelais de Lansac & Charles de Luxe; Monluc, Burie
+#           [d. 1565], Candale & Pons in Bordeaux summer 1564; Antoine I de Gramont in Bearn & Louis I de Conde.
+#           Paleographically, digit 1 is '1', digits 2-3 are tight/ambiguous on their own, and digit 4 shows
+#           the open-top diagonal descender of a 16th-c. cursive '4' — which may explain why the letter is filed with letters of 1496-1522.)
+#
+# Summary of independent contemporary clerk-gloss corroboration:
+#   dj Z  glossed "d e" (twice) -> confirms dj=d, Z=e
+#   Z     glossed "e"   (twice) -> confirms Z=e
+#   rc    glossed "r"   (once, on "-enbre") -> confirms rc=r (g-shaped variant used in endorsement)
+date_clear: 1564
+date_note: Four cursive digits on f. 23v are compatible with 1564 (clear '1', tight ambiguous digits 2-3, open-top 16th-c. cursive '4'). The date June 1564 is probable, not proven; it rests on four historical references (Bouillon/Normandy, Lanssac-Luxe marriage, Monluc-Burie-Candale-Pons in Bordeaux, Gramont in Bearn & Conde).
+clear_opening: copia de la
+clear_recipient_intro: para
+cipher_month_fragment: Z H3 pl rc Z -> enbre (-enbre)

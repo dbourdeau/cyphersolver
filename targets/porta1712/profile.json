@@ -1,0 +1,163 @@
+{
+ "schema_version": 1,
+ "target": "porta1712",
+ "title": "Secret article for the Polish plenipotentiaries to the Ottoman Porte, 30 June 1712 (Czartoryski 2734 IV, p. 709)",
+ "documents": [
+  {
+   "id": "p709",
+   "read": "read",
+   "shelfmark": "Kraków, Czartoryski Library, Rkps 2734 IV, p. 709, no. 170 (Polona b36a0134-0a1f-4fa2-9fe9-5997d3c6c9c1, canvas 712)",
+   "date": "30 June 1712 (date of the instruction it belongs to)",
+   "year": 1712,
+   "country": "Poland",
+   "route": "Dresden -> plenipotentiaries to the Ottoman Porte",
+   "language": "Latin",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "none found; the volume's old list calls the article not deciphered",
+    "partial": false
+   },
+   "length": {
+    "tokens": 323,
+    "distinct": 20,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Polona IIIF",
+    "image_quality": "good"
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "One letter per figure, 20 figures between 1 and 27, dots after every figure, whole words left in clear.",
+  "symbol_kind": "digits",
+  "digit_groups": {
+   "width": "1-2",
+   "separation": "dots"
+  },
+  "distinct_symbols": 20,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false,
+   "count": 0
+  },
+  "key_order": "random",
+  "word_division": "none"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "old contents list of the volume, no. 170: 'niedeszyfrowany'",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Jakub Frackiewicz directed the work.",
+  "models": [
+   "Claude (Anthropic) through Claude Code"
+  ],
+  "tools": [
+   "solve.py",
+   "decode.py"
+  ],
+  "first_date": "2027-01-01",
+  "last_date": "2027-01-01"
+ },
+ "solution": [
+  {
+   "date": "2027-01-01",
+   "kind": "sibling key",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Cipher table no. 172 of the same volume (1712), pale third row 1-34, applied as a frozen key: -6.05 per letter, no Latin.",
+   "result": "ruled out"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "solver",
+   "technique": [
+    "hill climbing",
+    "language-model scoring"
+   ],
+   "what": "solve.py: no crib, clear words not used, Latin letter model order 4. One of 8 random starts reaches the full key at -2.16 per letter; same attack on 8 shuffled copies -3.95 at best.",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "verification",
+   "what": "After the reading was hashed, the instruction in clear (pp. 697-706) was read: it numbers the reasons against the King of Sweden's transit through Poland, which the cipher refers to.",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "literature search",
+   "what": "Two web searches and a phrase search in the OCR of 103 printed source volumes: no printed text or decipherment found. Literature on the 1712-1714 negotiations not read through.",
+   "result": "partial"
+  },
+  {"date": "2027-01-01", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 323 tokens, 20 types, la order 4: reading -2.105 per letter; random keys -5.982 (z 8.5); key annealed onto shuffled ciphertext best -3.478 (mean -3.593, z 15.0); annealer on the real text -2.105. Verdict: pass.", "result": "worked"}
+ ],
+ "outcome": {"validation": {"date": "2027-01-01", "model": "la", "file": "validation.tsv", "tokens": 323, "types": 20, "tokens_per_type": 16.15, "score": -2.105, "nulls": {"random keys": {"n": 200, "mean": -5.982, "sd": 0.458, "max": -4.962, "z": 8.5, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -3.593, "sd": 0.099, "max": -3.478, "z": 15.0, "p": 0.1429}}, "power": -2.105, "verdict": "pass", "notes": "claimed per-occurrence score -2.105; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -2.105"}, 
+  "class": "read",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "Hill climbing on a Latin letter model, no crib.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 1.0,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "53 of 53 cipher words; decode.py checks that reading.md has exactly the letters of the decode.",
+  "verification": ["matched control", "statistical test"],
+  "provenance": "contributed",
+  "key_file": "key.tsv",
+  "notes": "Whether this is the first decipherment is not claimed: none was found.",
+  "credits": [
+   {
+    "who": "kubafracek",
+    "role": "solution",
+    "date": "2027-01-01",
+    "note": "Found the document; transcription, key, reading and translation, with Claude (Anthropic) through Claude Code."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "p709", "reading_review": {"grade": "A", "by": "PR review of #6027 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2027-01-02", "note": "Read whole: continuous Latin that joins the words left in clear on both sides; 53 of 53 cipher words, nothing supplied. The key came from the figures alone and the solver was run again in the review with the same result."},
+    "label": "Articulus Secretus, Dresden, 30 June 1712",
+    "language": "la",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "state": "read",
+    "cipher_words": 53,
+    "holes": 0,
+    "read_share": 1.0,
+    "summary": "If the reasons against the King of Sweden's passage through Poland do not satisfy the Porte, the Polish plenipotentiaries are to suggest, as their own idea, that the Porte should oblige him to make peace with Augustus II, the Republic and the allies, and to report how it is received."
+   }
+  ]
+ }
+}

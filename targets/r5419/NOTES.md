@@ -6,7 +6,7 @@ Key by prabal-rje from the ciphertext alone ([pull request #825](https://github.
 
 ## The letter
 
-Archivio di Stato di Milano, Carteggio Visconteo-Sforzesco, cart. 1597 no. 119, pencil 107; [DECODE R5419](https://de-crypt.org/decrypt-web/RecordsView/5419) (images with a login). One leaf: 22 lines of cipher with the signature on the front, a fragment of the address on the back. It was one of three records under catalogue no. 2402 (R5416, R5419, R5456). It now has its own folder, because its key is its own; the other two stay.
+Archivio di Stato di Milano, Carteggio Visconteo-Sforzesco, cart. 1597 no. 119, pencil 107; [DECODE R5419](https://de-crypt.org/decrypt-web/RecordsView/5419) (images with a login). One leaf: 22 lines of cipher with the signature on the front, a fragment of the address on the back. It was one of three records under catalogue no. 2402 (R5416, R5419, R5456). It now has its own folder, because its key is its own. The other two, R5416 and R5456, share the key of `targets/sarzana1477` and moved there on 2 January 2027.
 
 | Text | Date | Cipher words | As the key gives | Holes | State | Grade |
 |---|---|---|---|---|---|---|
@@ -49,7 +49,7 @@ The letter gives none. Torriglia and Montoggio were castles of the Fieschi. The 
 
 ## Escalation
 
-- [x] siblings: R5416 and R5456, the other two records of catalogue 2402, are in other keys.
+- [x] siblings: R5416 and R5456, the other two records of catalogue 2402, are in another key, that of `targets/sarzana1477`.
 - [x] clear-pages: only the heading, the number 29 and a fragment of the address are in clear.
 - [x] known-keys: the contributor compared R5303, R5343-R5346 and R5386: no match. The other key sheets of the box have not been compared again.
 - [x] print: the contributor found no reading on the web.

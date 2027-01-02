@@ -1,0 +1,7 @@
+# Pedro de Mendoza to Philip II, Genoa, 23 April 1580 (AGS, EST,LEG,1413, no. 136): English translation
+
+{clear text}, read loosely or summarised. [word] = a hole in the Spanish, given here by the sense or the clerk's decipherment.
+
+{They tell me from Milan, by letters of the 20th of this month, of the death of the Marquis of Ayamonte, which comes at a bad juncture,} [and he will be] [greatly] missed in Your Majesty's service on this occasion. All the more so if they have to look [for] money, as the Grand [Duke], they say, will not give what he has been asked for to [relieve] the men who are coming [from] Flanders. I understand that these come somewhat unruly, [and] will find the men who are ordinarily in [that] state not very content, because [sixteen] or [twenty] pays are owed to them. So it is to be feared that some disorder will follow, if it is not remedied from there, or if they do not [manage] well in satisfying them and in keeping these men [spread out] in their lodgings until they are to embark. For [without a general] they will lose the respect they [usually] have, and great harm would come of it to that poor state, which is so spent and in need.
+
+They write [also] that the Grand Duke offers no more than four [galleys], and two of these are in Sicily. If the [men] have to wait for them, their embarkation will be delayed, to the small [service] of Your Majesty and even less profit of the state.

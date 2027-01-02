@@ -331,10 +331,22 @@
    "kind": "verification",
    "what": "Key run by script and words counted again in the review; 138 of 146 words. 0 of 10 notice(s) compared with the page image.",
    "result": "worked"
+  },
+  {
+   "date": "2027-01-02",
+   "kind": "verification",
+   "what": "Issue #6067 (Mikael Hammarlind, page readings with Muse): the six notices with open words compared with the ANNO scans. All eight open words are misprints; the transcription and the count (138 of 146) stand. The scans were not seen in this review.",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-02",
+   "kind": "verification",
+   "what": "Rule of 1 January 2027 applied (read from 75% of the words in connected sentences; the bar was 95%): 138 of 146 words, 94.5%, all ten notices connected German sentences; class read in part -> read. No word was read or counted again.",
+   "result": "worked"
   }
  ],
  "outcome": {
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
   "method_basis": "Key found on the notices alone. The same 29 values give connected German in ten notices. Three slips point back to the first table: twice 6 for F and once 12 for H, which are the values of [miramont1890a](../miramont1890a/).",
@@ -365,38 +377,45 @@
     "date": "2026-12-30",
     "source": "https://github.com/dbourdeau/cyphersolver/issues/5532",
     "note": "Transcription, key, reading and translation, with Antigravity (Gemini); CC BY 4.0 (issue #5532)."
+   },
+   {
+    "who": "hammarlind",
+    "role": "verification",
+    "date": "2027-01-01",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/6067",
+    "note": "The eight open words compared with the ANNO scans: all misprints, transcription right (page readings with Muse, Meta AI)"
    }
   ],
   "gaps": [
    {
     "item": "25 March 1890, no. 9702: [g]efahren, n[a]ch",
     "blocker": "illegible",
-    "detail": "wrong, missing or worn signs; the notice was printed once, so nothing can prove the correction"
+    "detail": "misprint: the scan has the same signs (Mikael Hammarlind, issue #6067); the notice was printed once, so nothing can prove the correction"
    },
    {
     "item": "25 March 1890, no. 9707: P[ra]g",
     "blocker": "illegible",
-    "detail": "wrong, missing or worn signs; the notice was printed once, so nothing can prove the correction"
+    "detail": "misprint: the scan has the same signs (Mikael Hammarlind, issue #6067); the notice was printed once, so nothing can prove the correction"
    },
    {
     "item": "8 April 1890: M[i]twoch, [H]ause",
     "blocker": "illegible",
-    "detail": "wrong, missing or worn signs; the notice was printed once, so nothing can prove the correction"
+    "detail": "misprint: the scan has the same signs (Mikael Hammarlind, issue #6067); the notice was printed once, so nothing can prove the correction"
    },
    {
     "item": "13 April 1890: beantwort[e]",
     "blocker": "illegible",
-    "detail": "wrong, missing or worn signs; the notice was printed once, so nothing can prove the correction"
+    "detail": "misprint: the scan has the same signs (Mikael Hammarlind, issue #6067); the notice was printed once, so nothing can prove the correction"
    },
    {
     "item": "17 April 1890: Brie[f]e",
     "blocker": "illegible",
-    "detail": "wrong, missing or worn signs; the notice was printed once, so nothing can prove the correction"
+    "detail": "misprint: the scan has the same signs (Mikael Hammarlind, issue #6067); the notice was printed once, so nothing can prove the correction"
    },
    {
     "item": "6 September 1890: Brie[f]",
     "blocker": "illegible",
-    "detail": "wrong, missing or worn signs; the notice was printed once, so nothing can prove the correction"
+    "detail": "misprint: the scan has the same signs (Mikael Hammarlind, issue #6067); the notice was printed once, so nothing can prove the correction"
    }
   ],
   "texts": [

@@ -243,38 +243,44 @@
       "kind": "verification",
       "what": "Round 12 review: replay (docs/_replay.py) 47 of 47 cipher words, 46 exact and the doubled word sign (soldaten) marked, so 100% read at the read bar; the reading review of PR #2378 (grade A, AI agent, independent of the author) already exists. Class set to read. S06 (run 1) and S25 (run 2) looked at on scan 027 (not blind): S25 matches its own shape; S06 against S23 not settled.",
       "result": "worked"
+    },
+    {
+      "date": "2027-01-02",
+      "kind": "verification",
+      "what": "Issue #6014 (David Scheers): S06 in run 1 is s, not z (lesten), as prabal-rje had proposed on 11 Dec 2026 (issue #1927). Compared on the published crop of runs 1 to 3 (AI agent, not blind): a tall form of S23. Only the value of S06 in key.json changed; 258 signs, 29 types and 47 of 47 words as before. His remark that the numbers of the other lines are wrong is not borne out: the s of those lines is S23 (15 places) and the key reads it as s.",
+      "result": "worked"
     }
   ],
   "outcome": {
     "validation": {
-      "date": "2026-12-17",
+      "date": "2027-01-02",
       "model": "nl-1600",
       "file": "validation.tsv",
       "tokens": 258,
       "types": 29,
       "tokens_per_type": 8.9,
-      "score": -2.156,
+      "score": -2.075,
       "nulls": {
         "random keys": {
           "n": 200,
-          "mean": -6.159,
-          "sd": 0.634,
-          "max": -4.433,
+          "mean": -5.956,
+          "sd": 0.617,
+          "max": -4.355,
           "z": 6.3,
           "p": 0.005
         },
         "shuffled refit": {
           "n": 6,
-          "mean": -3.379,
-          "sd": 0.083,
-          "max": -3.291,
-          "z": 14.7,
+          "mean": -3.408,
+          "sd": 0.077,
+          "max": -3.319,
+          "z": 17.3,
           "p": 0.1429
         }
       },
-      "power": -2.66,
+      "power": -3.226,
       "verdict": "pass",
-      "notes": "claimed per-occurrence score -2.156; polyphony 0.0; 27 unread tokens left out; annealer on the real text from random keys reached -2.66"
+      "notes": "claimed per-occurrence score -2.075; polyphony 0.0; 27 unread tokens left out; annealer on the real text from random keys reached -3.226; run again with S06 = s"
     },
     "method": "key recovered from ciphertext-only",
     "method_basis": "Key recovered from the ciphertext alone (issue #2213): nulls identified, then a one-for-one substitution fitted; the reading joins the clear text of the letter at every run.",
@@ -296,9 +302,9 @@
     "notes": "Key contributed by William L. L. Williams V with Google Gemini (issue #2213, 13 Dec 2026) and replayed on the project's transcription unchanged; the three doubtful words were settled on scan 027 by a one-reader blind check on 14 Dec 2026. The same key and reading had been reported earlier, independently, by Prabal Gupta (issue #1927, 11 Dec 2026), whose solver is withheld until his preprint.",
     "gaps": [
       {
-        "item": "run 1 token 7 S06 (z in key.json: lezten; s in issue #1927: lesten) and run 2 token 29 S25 (a null; S17 in issue #1927)",
+        "item": "run 2 token 29 S25 (a null; S17 in issue #1927, also a null)",
         "blocker": "workable",
-        "detail": "Two sign proposals of prabal-rje (11 Dec 2026). Looked at on scan 027 on 17 Dec 2026 by the round 12 review (AI agent, not blind): S25 has the S25 shape (wavy omega with a tail), S06 against S23 is not settled by the image. A blind A/B check would settle S06. Only S06 changes the reading (lezten / lesten, both the same word); S25 and S17 are both nulls."
+        "detail": "Looked at on scan 027 on 17 Dec 2026 by the round 12 review (AI agent, not blind): it has the S25 shape (wavy omega with a tail). No effect on the reading. The other proposal, S06 as s (lesten), was adopted on 2 Jan 2027 (issue #6014)."
       },
       {
         "item": "recipient and context",
@@ -326,6 +332,13 @@
         "date": "2026-12-11",
         "note": "issue #1927: the same key (19 letters, the nulls, the two word signs of sheet 028) and a reading of all nine runs, reported independently 49 hours before issue #2213, with four sign proposals, two of them confirmed on the scan (weders, voor); reported as ciphertext-only, method not verified here (solver withheld until his preprint)",
         "source": "https://github.com/dbourdeau/cyphersolver/issues/1927"
+      },
+      {
+        "who": "scheers",
+        "role": "verification",
+        "date": "2027-01-01",
+        "note": "issue #6014: the sign S06 in run 1 compared with the s of deser in run 4; lesten for lezten",
+        "source": "https://github.com/dbourdeau/cyphersolver/issues/6014"
       }
     ],
     "key_file": "key.json",

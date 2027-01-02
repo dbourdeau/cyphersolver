@@ -1,12 +1,12 @@
 {
  "schema_version": 1,
  "target": "sosa1554",
- "title": "Tierra Firme, 1554-1555: five cipher letters in AGI Indiferente 737 N.171 (catalogue 2192): key from the clear copy of letter 1, corrected and completed; letters 2 to 5 read, letter 1 decoded, not read; with the account of the Council of War of summer 1555 in the same key (AGS GYM,LEG,19, f. 118, catalogue 7043), read",
+ "title": "Tierra Firme, 1554-1555: five cipher letters in AGI Indiferente 737 N.171 (catalogue 2192): key from the clear copy of letter 1, corrected and completed; letters 1 to 5 read; with the account of the Council of War of summer 1555 in the same key (AGS GYM,LEG,19, f. 118, catalogue 7043), read",
  "documents": [
   {
    "id": "ind737_letter1",
-   "read": "not read",
-   "shelfmark": "Archivo General de Indias, Indiferente General 737, N.171, images 1-2 (PARES 300401)",
+   "read": "read",
+   "shelfmark": "Archivo General de Indias, Indiferente General 737, N.171, images 1-2 (PARES 300401); second cipher copy: Archivo General de Indias, Panama 29, R.6, N.23, images 8-9 (PARES 381859)",
    "date": "4 July 1554 (from the clear copy)",
    "year": 1554,
    "country": "Panama",
@@ -22,20 +22,20 @@
     "location": [
      "separate collection"
     ],
-    "source": "Clear copy of the same letter in AGI Panama 29 R.6 N.23 (PARES 381859), images 1-2, named in the PARES description of Indiferente 737 N.171 (transcribed in clear_panama29_R6_N23.txt). The same file holds a second clear copy (image 5) and a second cipher copy (images 8-9); neither was used."
+    "source": "Clear copy of the same letter in AGI Panama 29 R.6 N.23 (PARES 381859), images 1-2, named in the PARES description of Indiferente 737 N.171 (transcribed in clear_panama29_R6_N23.txt). The same file holds a second clear copy (image 5) and a second cipher copy (images 8-9); both were used on 1 Jan 2027."
    },
    "length": {
-    "tokens": 1651,
-    "distinct": 76,
+    "tokens": 1292,
+    "distinct": 115,
     "unit": "symbols",
     "measured": true,
-    "file": "transcription_ind737_letter1.txt"
+    "file": "letter1/transcription_a.txt"
    },
    "transcription": {
     "by": "llm from images",
     "source": "PARES JPEGs at 864 px (the largest served)",
     "image_quality": "fair",
-    "notes": "Pass 1 of all 41 lines from half-line crops at 2.5x, made before the key; pass 2 of the held-out lines 1.29-2.06 from fresh crops at 2.8-3x (line starts of image 2 not re-read), differences settled on the image. Dots above and below are often hard to see at this size. Length: 1651 sign tokens, each sign with its marks one token, the word gaps and the paragraph marks + / // not counted (docs/_check_profile.py --measure counts 2097 with the word gaps); distinct counts each sign-and-mark combination separately; 7 tokens are unidentified. An independent blind spot-check of 4 lines agreed on roughly 85% of base shapes; the differences are listed in NOTES.md, Remaining gaps, and are not settled."
+    "notes": "Both cipher copies copied anew on 1 Jan 2027 by an AI reader that knew the key and had the clear text. Length from letter1/COUNT.txt: 1292 signs, 115 different. docs/_check_profile.py --measure on letter1/transcription_a.txt counts 1333 tokens and 123 distinct, so COUNT.txt is used here. First transcription (12 Nov 2026): Pass 1 of all 41 lines from half-line crops at 2.5x, made before the key; pass 2 of the held-out lines 1.29-2.06 from fresh crops at 2.8-3x (line starts of image 2 not re-read), differences settled on the image. Dots above and below are often hard to see at this size. Length: 1651 sign tokens, each sign with its marks one token, the word gaps and the paragraph marks + / // not counted (docs/_check_profile.py --measure counts 2097 with the word gaps); distinct counts each sign-and-mark combination separately; 7 tokens are unidentified. An independent blind spot-check of 4 lines agreed on roughly 85% of base shapes; the differences are listed in NOTES.md, Remaining gaps, and are not settled."
    }
   },
   {
@@ -54,8 +54,8 @@
     ]
    },
    "length": {
-    "tokens": 1581,
-    "distinct": 85,
+    "tokens": 1584,
+    "distinct": 86,
     "unit": "symbols",
     "measured": true,
     "file": "letters2-5/transcription.txt"
@@ -64,7 +64,7 @@
     "by": "llm from images",
     "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/300401",
     "image_quality": "fair",
-    "notes": "One AI reader copied the signs, knowing the key; three other AI readers copied images 14, 20 and 23 from shape names alone, for the test. Not compared with the photographs in the review: PARES refused the request (403)."
+    "notes": "One AI reader copied the signs, knowing the key; three other AI readers copied images 14, 20 and 23 from shape names alone, for the test. Every doubtful word was looked at again on the photographs on 1 Jan 2027 (letters2-5/corrections.tsv)."
    },
    "route": "Seville -> the court (addressee not named)"
   },
@@ -85,8 +85,8 @@
     "source": "Draft in clear of most of letter 3: Archivo General de Simancas, CCA,DIV,40,67 6 (PARES 2203706). Found by the contributor after the reading was saved. It lacks the last paragraph."
    },
    "length": {
-    "tokens": 2819,
-    "distinct": 109,
+    "tokens": 2821,
+    "distinct": 108,
     "unit": "symbols",
     "measured": true,
     "file": "letters2-5/transcription.txt"
@@ -95,7 +95,7 @@
     "by": "llm from images",
     "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/300401",
     "image_quality": "fair",
-    "notes": "One AI reader copied the signs, knowing the key; three other AI readers copied images 14, 20 and 23 from shape names alone, for the test. Not compared with the photographs in the review: PARES refused the request (403)."
+    "notes": "One AI reader copied the signs, knowing the key; three other AI readers copied images 14, 20 and 23 from shape names alone, for the test. Every doubtful word was looked at again on the photographs on 1 Jan 2027 (letters2-5/corrections.tsv)."
    },
    "route": "Valladolid -> the Emperor (inferred)"
   },
@@ -115,8 +115,8 @@
     ]
    },
    "length": {
-    "tokens": 2146,
-    "distinct": 105,
+    "tokens": 2213,
+    "distinct": 107,
     "unit": "symbols",
     "measured": true,
     "file": "letters2-5/transcription.txt"
@@ -125,7 +125,7 @@
     "by": "llm from images",
     "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/300401",
     "image_quality": "fair",
-    "notes": "One AI reader copied the signs, knowing the key; three other AI readers copied images 14, 20 and 23 from shape names alone, for the test. Not compared with the photographs in the review: PARES refused the request (403)."
+    "notes": "One AI reader copied the signs, knowing the key; three other AI readers copied images 14, 20 and 23 from shape names alone, for the test. Every doubtful word was looked at again on the photographs on 1 Jan 2027 (letters2-5/corrections.tsv)."
    },
    "route": "Valladolid (addressee not named)"
   },
@@ -145,8 +145,8 @@
     ]
    },
    "length": {
-    "tokens": 7074,
-    "distinct": 125,
+    "tokens": 7085,
+    "distinct": 122,
     "unit": "symbols",
     "measured": true,
     "file": "letters2-5/transcription.txt"
@@ -155,7 +155,7 @@
     "by": "llm from images",
     "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/300401",
     "image_quality": "fair",
-    "notes": "One AI reader copied the signs, knowing the key; three other AI readers copied images 14, 20 and 23 from shape names alone, for the test. Not compared with the photographs in the review: PARES refused the request (403)."
+    "notes": "One AI reader copied the signs, knowing the key; three other AI readers copied images 14, 20 and 23 from shape names alone, for the test. Every doubtful word was looked at again on the photographs on 1 Jan 2027 (letters2-5/corrections.tsv)."
    },
    "route": "Seville / Valladolid -> the Emperor or the court (addressee not named)"
   },
@@ -196,7 +196,7 @@
   "types": [
    "homophonic"
   ],
-  "summary": "Letter substitution in Latin-looking signs, with some signs for pairs of consonants and a few for words, word gaps kept. A consonant sign takes a dot above for a following a and a dot below for a following e; other vowels have their own signs (e = s, i = a free dot, o = B/ah, u = o/w/3h, a = nh/g). D with a dot, above or below, is que. A few homophones (n = m/N, c = x/r, l = L/1). Numbers are written out in words. Two dots above cancel a sign (corrected on letters 2-5, 2026-12-30).",
+  "summary": "Letter substitution in Latin-looking signs, with some signs for pairs of consonants and a few for words, word gaps kept. A consonant sign takes a dot above for a following a and a dot below for a following e; other vowels have their own signs (e = s, i = a free dot, o = B/ah, u = o/w/3h, a = nh/g). D with a dot, above or below, is que. A few homophones (n = m/N, c = x/r, l = L/1). Numbers are written out in words. Two dots above or below cancel a sign together with its mark (corrected on letters 2-5, 2026-12-30).",
   "symbol_kind": "symbols",
   "distinct_symbols": 34,
   "diacritics": {
@@ -232,17 +232,19 @@
    "known plaintext"
   ],
   "attack": "known plaintext",
-  "human_role": "WAINUT set the task (catalogue 2192) and the rules; AI language-model agents transcribed, built and froze the key, decrypted and checked. No target-specific human intervention. No human palaeographer checked the text. Letters 2-5: Carlos Ortega directed the work; no person has checked the readings.",
+  "human_role": "WAINUT set the task (catalogue 2192) and the rules; AI language-model agents transcribed, built and froze the key, decrypted and checked. No target-specific human intervention. No human palaeographer checked the text. Letters 2-5: Carlos Ortega directed the work; no person has checked the readings. Letter 1 again and the doubtful words of letters 2-5 (1 Jan 2027): Álvaro Lozano Murciego directed the work; no person has checked the readings.",
   "tools": [
    "PARES images of Indiferente 737 N.171 and Panama 29 R.6 N.23 at 864 px",
    "scripts in this folder (mechanical decryption, letter alignment and held-out score, marked reading and mark check)"
   ],
   "models": [
    "AI language-model agents (WAINUT), viewing the images",
-   "Claude"
+   "Claude",
+   "Claude Opus 5.6",
+   "Qwen (local model, through OpenCode; version not recorded): programming of the check by machine and of this update"
   ],
   "first_date": "2026-11-12",
-  "last_date": "2026-12-30"
+  "last_date": "2027-01-01"
  },
  "solution": [
   {
@@ -444,10 +446,136 @@
    ],
    "what": "Account of summer 1555 (PR #5943): The finished key was compared with the one of sosa1554, letters 2-5: the same cipher. In the 353 words that stand in both, 579 of 599 signs (96.7 %) meet their usual partner (controls/SIBLING.txt). It settled the cancelled sign at 3.11 and the word sign V. M.; no other value changed.",
    "result": "worked"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "access",
+   "what": "Issue #6017: Opened PARES 381859 images 8-9 and 5 and the 18 images of letters 2-5 at 864 px, the largest size served. One reload was enough after empty images when the session expired.",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "transcription",
+   "what": "Issue #6017: A local language model (Qwen) naming the shapes of letter 1 from pictures was about half right. It was not used.",
+   "result": "failed"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "transcription",
+   "what": "Issue #6017: Letter 1 copied anew sign by sign from the two cipher copies, from enlarged strips, with the shape list of guerra1555/. The reader knew the key and had the clear text.",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "sibling key",
+   "what": "Issue #6017: The key of guerra1555/ over both copies: 46 of 54 values are in it. Seven new values and one other value for a word sign were added.",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "reading",
+   "what": "Issue #6017: Letter 1, strict count: copy A 494 of 504 words, copy B 486 of 506, and each word is given by clear signs in at least one copy. Spanish text and English translation written.",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "control",
+   "what": "Issue #6017: Clear-copy check: copy A 97.8% of the letters of the first clear copy and 97.0% of the second, copy B 96.3% and 95.5%, best of 1,000 shuffled keys 48.2%. Not a blind test.",
+   "result": "worked",
+   "technique": [
+    "plaintext matching"
+   ]
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "control",
+   "what": "Issue #6017: docs/_validate.py on copy A: pass, -2.038 per letter; random keys -4.265; keys fitted to shuffled text -2.777, best -2.747. The negative control does not pass, as it should.",
+   "result": "worked",
+   "technique": [
+    "statistical test"
+   ]
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "verification",
+   "what": "Issue #6017: The 143 doubtful words of letters 2-5 looked at one by one on enlarged photographs: 93 settled, 45 open, and the other 5 are words of the margin notes of page 14, which were copied again. New key rules for DR, X and gr.",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "verification",
+   "what": "Issue #6017: The 18 pages of letters 2-5 looked over for cipher text not copied: only the margin notes of pages 13 and 14. Page 13 was already in Carlos Ortega's note 6, and was missing only from the transcription and the count.",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "control",
+   "what": "Issue #6017: Each sign compared with the most similar pictures of other signs: 72 to 83% the same name. Too weak to find errors of the copy.",
+   "result": "failed",
+   "technique": [
+    "other"
+   ]
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "control",
+   "what": "Issue #6017: A small neural network, trained for each page on the other pages: 75 to 88% the same sign and mark as the copy in letters 2-5; on letter 1, trained on letters 2-5 only, 84.9% (copy A) and 81.5% (copy B).",
+   "result": "worked",
+   "technique": [
+    "statistical test"
+   ]
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "verification",
+   "what": "Issue #6017: The 44 places in letters 2-5 where the network was sure and differed from the copy, looked at on the photographs: ten errors of the copy, corrected.",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "control",
+   "what": "Issue #6017: The network trained again after every sign had been cut anew where it stood out best, with the copy in hand (programmed by Qwen): 89 to 94% in letters 2-5, 91.3% (copy A), 88.6% (copy B). A little too high, because the cut was chosen to suit the copy.",
+   "result": "worked",
+   "technique": [
+    "statistical test"
+   ]
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "verification",
+   "what": "Issue #6017: 116 disagreements of the second network in letters 2-5 looked at on the photographs: two more errors of the copy, 11.14 resumido (not resomido) and 19.22 defunto (not difunto).",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "control",
+   "what": "Issue #6017: 1,350 wrong signs planted in the copy of letters 2-5, in three runs (by Qwen): 77% stood in the part of the list that had been looked at, 98% showed as some disagreement.",
+   "result": "worked",
+   "technique": [
+    "other"
+   ]
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "transcription",
+   "what": "Issue #6017: A blind second copy of letter 1 and of pages of letters 2-5 by Gemini agents, with the shape list and without the key: the four tasks ended for lack of quota before they copied anything.",
+   "result": "failed"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "verification",
+   "what": "Issue #6017: The backs of letters 2 to 5 (images 8, 12, 16, 28): flota, cada uno and que trae are sure, and the torn end of image 12 is sobrello, one word. With them 96 of the 143 words are settled and 42 stay open.",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "verification",
+   "what": "Issue #6017: replay.py now covers letter 1 (copy A) as well: docs/_replay.py sosa1554 --check reproduces both readings, with every difference marked.",
+   "result": "worked"
   }
  ],
  "outcome": {
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
   "method": "key recovered based on plaintext from external sources",
   "method_basis": "Key built from paragraphs 1-2 of letter 1 (Indiferente 737 N.171) against the contemporary clear copy of the same letter filed in another bundle (Panama 29 R.6 N.23), frozen, and tested on held-out paragraphs 3-4 and on the heading. Letters 2-5: the same key, corrected (two dots cancel a sign) and completed from the letters themselves.",
@@ -474,7 +602,7 @@
    {
     "who": "lccompany",
     "role": "solution",
-    "note": "key rebuilt from letter 1 and its clear copy, frozen and tested on held-out paragraphs; letter 1 decoded, not read",
+    "note": "key rebuilt from letter 1 and its clear copy, frozen and tested on held-out paragraphs; letter 1 decoded",
     "date": "2026-11-12"
    },
    {
@@ -525,21 +653,33 @@
     "source": "https://github.com/dbourdeau/cyphersolver/pull/5943",
     "note": "Transcription, key, reading and translation, with Claude (AI).",
     "covers": "the account of summer 1555 (catalogue 7043)"
+   },
+   {
+    "who": "elloza",
+    "role": "solution",
+    "date": "2027-01-01",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/6017",
+    "covers": "letter 1",
+    "note": "letter 1 copied again from its two cipher copies and read; the doubtful words of letters 2-5 looked at again (letters2-5/corrections.tsv), with Claude"
    }
   ],
   "texts": [
    {
-    "doc": "ind737_letter1",
+    "doc": "ind737_letter1", "reading_review": {"grade": "A", "by": "PR review of #6064 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2027-01-02", "note": "Read whole: connected Spanish from the heading to the signature. 494 of 504 cipher words by clear signs in copy A (98.0%); the other cipher copy gives the other ten. The reader knew the key and had the clear text. No person has checked it."},
     "label": "Letter 1, Indiferente 737 N.171 images 1-2, 4 July 1554",
-    "transcription": "transcription_ind737_letter1.txt",
-    "decryption": "decryption_ind737_letter1.txt",
-    "reading": "reading_ind737_letter1.md",
-    "translation": "translation_ind737_letter1.md",
-    "contemporary": "clear_panama29_R6_N23.txt",
+    "transcription": "letter1/transcription_a.txt",
+    "decryption": "letter1/decryption_a.txt",
+    "reading": "letter1/reading.md",
+    "translation": "letter1/translation.md",
+    "contemporary": "letter1/clear1.txt",
     "language": "es",
-    "state": "decoded, not read",
-    "summary": "The content is known from the clear copy: news of the Peru risings of Francisco Hernández (presumably Hernández Girón), a plot against the governor at Nombre de Dios that ended in executions, the merchants of the fleet who bought too dear, news of sixteen French ships, the general Cosme Rodríguez Farfán's haste to sail, and the money sent for the king. The cipher adds the key and its validation, not new content.",
-    "note": "Words 409: 161 verbatim from the signs, 248 gloss-only (the mechanical output departs from the copy and the form in the reading is the copy's; many differ by one letter or a shifted word boundary). The mechanical text is recognisable Spanish but has broken words in every sentence: docs/_check_reading.py gives 0 clean sentences (40 auto-detected, hole rate 0.599; forced to Spanish, 37 sentences, hole rate 0.611). The translation is of the clear copy."
+    "state": "read",
+    "summary": "The content is known from the clear copy: news of the Peru risings of Francisco Hernández (presumably Hernández Girón), a plot against the governor at Nombre de Dios that ended in executions, the merchants of the fleet who bought too dear, news of sixteen French ships, the general Cosme Rodríguez Farfán's haste to sail, and the money sent for the king. The cipher has its own wording in a few places, and nothing of substance is new.",
+    "cipher_words": 504,
+    "holes": 10,
+    "read_share": 0.9802,
+    "floor_used": false,
+    "note": "504 cipher words, 494 by clear signs in copy A (Indiferente 737) and 486 of 506 in copy B (Panama 29); each word is given by clear signs in at least one of the two. The reader knew the key and had the clear text."
    },
    {
     "doc": "letter2",
@@ -550,9 +690,9 @@
     "translation": "letters2-5/translation.md",
     "state": "read",
     "language": "es",
-    "cipher_words": 515,
-    "holes": 23,
-    "read_share": 0.9553,
+    "cipher_words": 516,
+    "holes": 14,
+    "read_share": 0.9729,
     "floor_used": false,
     "reading_review": {
      "grade": "A",
@@ -573,8 +713,8 @@
     "state": "read",
     "language": "es",
     "cipher_words": 895,
-    "holes": 15,
-    "read_share": 0.9832,
+    "holes": 6,
+    "read_share": 0.9933,
     "floor_used": false,
     "reading_review": {
      "grade": "A",
@@ -594,9 +734,9 @@
     "translation": "letters2-5/translation.md",
     "state": "read",
     "language": "es",
-    "cipher_words": 659,
-    "holes": 43,
-    "read_share": 0.9347,
+    "cipher_words": 685,
+    "holes": 12,
+    "read_share": 0.9825,
     "floor_used": false,
     "reading_review": {
      "grade": "A",
@@ -616,9 +756,9 @@
     "translation": "letters2-5/translation.md",
     "state": "read",
     "language": "es",
-    "cipher_words": 1987,
-    "holes": 62,
-    "read_share": 0.9688,
+    "cipher_words": 1989,
+    "holes": 18,
+    "read_share": 0.991,
     "floor_used": false,
     "reading_review": {
      "grade": "A",
@@ -657,56 +797,47 @@
   "key_file": [
    "key_frozen.tsv",
    "letters2-5/key.tsv",
-   "guerra1555/key.tsv"
+   "guerra1555/key.tsv",
+   "letter1/key.tsv"
   ],
   "gaps": [
    {
-    "item": "Sign readings at 864 px (dots above and below, o against s, N against m)",
-    "blocker": "illegible",
-    "detail": "About a quarter of the letters fail, mostly from sign readings, not the key. The blind reviewer read lines 1.06, 1.21 and 2.07 differently in places (listed in NOTES.md); both readings are kept open. Lines 1.01-1.28 and 2.07-2.10 had one pass only."
-   },
-   {
-    "item": "Second cipher copy of letter 1 (Panama 29 R.6 N.23, images 8-9)",
-    "blocker": "workable",
-    "detail": "Not compared; the cheapest way to settle the doubtful dots of letter 1."
-   },
-   {
-    "item": "Letter 1 with the corrected key",
-    "blocker": "workable",
-    "detail": "The new signs and the rule for two dots were tried in the review without a gain; the signs of letter 1 have to be copied again with the shape list of letters 2-5."
-   },
-   {
-    "item": "Letters 2-5: 80 words with a slip, a cut margin or a doubtful surname",
-    "blocker": "workable",
-    "detail": "The places are in letters2-5/words.tsv; the largest group is the margin of letter 4, cut off on the paper."
-   },
-   {
-    "item": "Letters 2-5: 63 words on a sign copied with doubt",
-    "blocker": "illegible",
-    "detail": "Every letter fits, but the shape is doubtful at the 864 px that PARES serves."
-   },
-   {
-    "item": "Lohmann Villena, Cifras y claves indianas (1954)",
+    "item": "Letters 2-5: 31 words at a torn edge or in the fold of the paper (letter 2 13, letter 3 4, letter 4 10, letter 5 4)",
     "blocker": "needs-physical-access",
-    "detail": "Not seen; may print this key or a related one."
+    "detail": "The lost signs are not on the photographs. Most of these words can be guessed from the sentence, and the guess is marked."
+   },
+   {
+    "item": "Letters 2-5: 8 words with a mark or a stroke that is not clear at 864 px, the largest size served (10.07, 10.24, 13.18, 13.m2, 17.28, 19.15, 24.27, 25.22)",
+    "blocker": "illegible",
+    "detail": "The other signs of each word are clear."
+   },
+   {
+    "item": "Letters 2-5: the surname Segrira, 24.10",
+    "blocker": "needs-physical-access",
+    "detail": "The signs are clear, and the registers of the fleet may have the man."
+   },
+   {
+    "item": "Lohmann Villena, \"Cifras y claves indianas\" (1954)",
+    "blocker": "needs-physical-access",
+    "detail": "May print this key or a related one."
    }
   ],
-  "fraction_read": 0.9681,
+  "fraction_read": 0.9873,
   "fraction_read_unit": "words",
   "fraction_read_method": "measured",
-  "fraction_read_source": "4,517 of 4,666 cipher words. Letters 2-5: 3,913 of 4,056 (letters2-5/words.tsv, written by decode.py count). The account of summer 1555: 604 of 610 (guerra1555/words.tsv; five words with a vowel doubled by the reader are holes). Letter 1 (161 of 409 words) is decoded, not read, and is not in this figure.",
-  "key_evidence": "The key was built on the clear copy of letter 1 and tested on held-out paragraphs. Corrected on letters 2 and 3, it was closed and tested on three pages set aside; most of letter 3 agrees with a draft in clear found afterwards in Simancas. The key was found a second time, from the margin notes of another paper (guerra1555): 579 of 599 signs agree.",
+  "fraction_read_source": "5,133 of 5,199 cipher words. Letter 1: 494 of 504, copy A (letter1/words.tsv). Letters 2-5: 4,035 of 4,085 (letters2-5/words.tsv). The account of summer 1555: 604 of 610 (guerra1555/words.tsv; five words with a vowel doubled by the reader are holes).",
+  "key_evidence": "The key was built on the clear copy of letter 1 and tested on held-out paragraphs. Corrected on letters 2 and 3, it was closed and tested on three pages set aside; most of letter 3 agrees with a draft in clear found afterwards in Simancas. The key was found a second time, from the margin notes of another paper (guerra1555): 579 of 599 signs agree. The same key reads letter 1 from two cipher copies, 97.8% of the letters of the clear copy.",
   "first_break": true,
   "validation": {
-   "date": "2026-12-30",
+   "date": "2027-01-01",
    "verdict": "pass",
-   "notes": "Letter 1: held-out paragraphs, 76.1% of the letters of the copy. Letters 2-5: the contributor’s closed table on three pages set aside, -2.312 per letter against -2.507 for the best of 1,000 shuffled tables (his record, not run again here); most of letter 3 agrees with a clear draft found afterwards."
+   "notes": "Letter 1, copy A (docs/_validate.py, 1 Jan 2027): pass, -2.038 per letter; random keys -4.265; keys fitted to shuffled text -2.777, best -2.747. Letter 1, first transcription: held-out paragraphs, 76.1% of the letters of the copy. Letters 2-5: the contributor’s closed table on three pages set aside, -2.312 per letter against -2.507 for the best of 1,000 shuffled tables (his record, not run again here); most of letter 3 agrees with a clear draft found afterwards."
   },
   "parts": [
    {
     "label": "Letters 1-5, 1554-1555",
     "method": "key recovered based on plaintext from external sources",
-    "extent": "partial"
+    "extent": "complete"
    },
    {
     "label": "Account of the Council of War, summer 1555",

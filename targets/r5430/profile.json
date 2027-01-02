@@ -1,0 +1,194 @@
+{
+ "schema_version": 1,
+ "target": "r5430",
+ "title": "Prospero da Camogli leaves for Constance and Berne, 22 April, probably 1479 (ASMi, cart. 1597 no. 130; DECODE R5430)",
+ "documents": [
+  {
+   "id": "r5430",
+   "read": "read",
+   "shelfmark": "Archivio di Stato di Milano, Carteggio Visconteo-Sforzesco, cart. 1597 no. 130; DECODE R5430",
+   "year": 1479,
+   "date": "22 April, no year; probably 1479",
+   "country": "unknown",
+   "route": "unnamed agent, probably at the emperor's court, to an unnamed lord",
+   "language": "Italian",
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment with the text."
+   },
+   "length": {
+    "tokens": 1277,
+    "distinct": 61,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription_r5430.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://de-crypt.org/decrypt-web/RecordsView/5430",
+    "image_quality": "fair",
+    "notes": "Two AI agents copied the page separately from the DECODE image before a key was known: 1,271 of 1,278 positions agree. The differences were settled on the enlarged image with the text known. No person has compared the signs with the image."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic",
+   "nomenclator"
+  ],
+  "summary": "One to four signs for each letter, one sign for tt, and ten signs for names and titles. No word division.",
+  "symbol_kind": "symbols",
+  "distinct_symbols": 61,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "kinds": [
+    "names",
+    "titles"
+   ]
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "unknown",
+  "word_division": "none"
+ },
+ "conditions": {
+  "prior_solution": {"exists": "partial", "where": "Prabal Gupta (prabal-rje), github.com/prabal-rje/branicki-1757, folder sforza-1597, 13 November 2026 (sign rows 19 November): one key from the ciphertext alone for R5425 to R5430 and a partial reading of R5430 in short passages; this repository's targets/sforza1597/NOTES.md (12 November 2026) mentions a sealed read of the six. Found by the review of PR #6054. Printed Milanese dispatches (Mandrot, Gingins-la-Sarra), Schlecht 1903, Google Books and the Internet Archive: nothing.", "found": "after reading", "used": false},
+  "inputs": [
+   "images"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Andrew Aymeloglu set the task and approved the submission; AI agents copied, solved and translated.",
+  "tools": [
+   "cipherkit homophonic solver (contributor's repository, aaymeloglu/unsolved-ciphers)",
+   "decode.py (this folder)",
+   "docs/_replay.py",
+   "docs/_validate.py"
+  ],
+  "models": [
+   "Claude Opus 5.6",
+   "Gemini 4 Neon (review before submission)"
+  ],
+  "first_date": "2027-01-01",
+  "last_date": "2027-01-01"
+ },
+ "solution": [
+  {
+   "date": "2027-01-01",
+   "kind": "transcription",
+   "what": "Two separate copies from the image before any key: 1,271 of 1,278 positions agree.",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "solver",
+   "what": "Homophonic solver with an Italian letter model on the signs without word division: 151.5, against 56.6 to 58.4 for the same signs in five shuffled orders. The second copy alone gave the same text.",
+   "result": "worked",
+   "technique": [
+    "simulated annealing"
+   ]
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "hypothesis",
+   "what": "Values of about ten rare signs taken from the words around them.",
+   "result": "worked",
+   "technique": [
+    "contextual inference"
+   ]
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "verification",
+   "what": "Key solved from one half of the letter and applied to the other: 583 of 602 and 597 of 639 signs right.",
+   "result": "worked",
+   "technique": [
+    "statistical test"
+   ]
+  },
+  {"date": "2027-01-01", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 1250 tokens, 50 types, it-cinquecento order 4: reading -2.088 per letter; random keys -4.688 (z 6.5); key annealed onto shuffled ciphertext best -2.892 (mean -2.908, z 65.3); annealer on the real text -2.249. Verdict: pass.", "result": "worked"}
+ ],
+ "outcome": {"validation": {"date": "2027-01-01", "model": "it-cinquecento", "file": "validation.tsv", "tokens": 1250, "types": 50, "tokens_per_type": 25.0, "score": -2.088, "nulls": {"random keys": {"n": 200, "mean": -4.688, "sd": 0.398, "max": -3.642, "z": 6.5, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -2.908, "sd": 0.013, "max": -2.892, "z": 65.3, "p": 0.1429}}, "power": -2.249, "verdict": "pass", "notes": "claimed per-occurrence score -2.088; polyphony 0.0; 27 unread tokens left out; annealer on the real text from random keys reached -2.249"}, 
+  "class": "read",
+  "first_break": false,
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "Solved from the signs of this one letter, without a key sheet.",
+  "key_evidence": "Continuous Italian and Latin over 22 lines, a proverb, and a diplomat known from other sources who was not put in. Each half of the letter gives nearly the same key.",
+  "key_file": [
+   "key.tsv"
+  ],
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 0.906,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "270 of 298 cipher words (decode.py --check).",
+  "verification": ["key confirms", "statistical test"],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "aymeloglu",
+    "role": "solution",
+    "date": "2027-01-01",
+    "note": "Andrew Aymeloglu, with Claude Opus 5.6: transcription, key, reading and translation.",
+    "source": "https://github.com/aaymeloglu"
+   }, {"who": "prabal", "role": "prior solution", "date": "2026-11-13", "note": "Key for R5425 to R5430 from the ciphertext alone and a partial reading of R5430, published before this one. The two were compared in the review only.", "source": "https://github.com/prabal-rje/branicki-1757/tree/main/sforza-1597"}
+  ],
+  "gaps": [
+   {
+    "item": "ten signs for names and titles (23 places)",
+    "blocker": "no-key-material",
+    "detail": "no key sheet with these signs is known"
+   },
+   {
+    "item": "quatorde[c]e, l'altr[o], haver[e]",
+    "blocker": "illegible",
+    "detail": "a blot, a hole in the paper and a struck sign"
+   },
+   {
+    "item": "denar[i]",
+    "blocker": "illegible",
+    "detail": "the writer left out the last letter"
+   },
+   {
+    "item": "Gret[z]",
+    "blocker": "too-short",
+    "detail": "the last sign stands only here"
+   }
+  ],
+  "codes_open": {
+   "open": 10,
+   "total": 10,
+   "tokens_open": 23
+  },
+  "texts": [
+   {
+    "doc": "r5430", "reading_review": {"grade": "A", "by": "PR review of #6054 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2027-01-02", "note": "Read whole: coherent Italian with Latin clauses; 270 of 298 cipher words, 23 of the 28 holes are signs for names. An earlier decode by another person from his own copy and key gives the same text."},
+    "label": "Prospero da Camogli leaves for Constance and Berne, 22 April",
+    "transcription": "transcription_r5430.txt",
+    "decryption": "decryption_r5430.txt",
+    "reading": "reading_r5430.md",
+    "translation": "translation_r5430.md",
+    "language": "it",
+    "state": "read",
+    "read_share": 0.906,
+    "cipher_words": 298,
+    "holes": 28,
+    "summary": "Prospero da Camogli has left for Constance and Berne against the emperor's will and is expected in France. The ambassador there should discredit him before he arrives. A plan is afoot to split a league and punish its members one by one.",
+    "note": "270 of 298 cipher words as the key gives them."
+   }
+  ]
+ }
+}

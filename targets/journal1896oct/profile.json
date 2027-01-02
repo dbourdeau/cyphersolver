@@ -1,0 +1,264 @@
+{
+ "schema_version": 1,
+ "target": "journal1896oct",
+ "title": "LL. in Le Journal, October 1896 (two notices)",
+ "documents": [
+  {
+   "id": "1896-10-03",
+   "read": "read",
+   "shelfmark": "BnF JOD-220, Le Journal (Paris), Saturday 3 October 1896 (Cinquième Année, N° 1467), p. 4, Petite Correspondance, headed LL. (bpt6k7618966g)",
+   "date": "3 October 1896",
+   "year": 1896,
+   "country": "France",
+   "language": "French",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 74,
+    "distinct": 16,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://gallica.bnf.fr/ark:/12148/bpt6k7618966g/f4.item",
+    "image_quality": "good",
+    "notes": "Verified letter-by-letter at native resolution against the BnF Gallica IIIF scan (bpt6k7618966g f4; exact date Saturday 3 October 1896, N° 1467 verified on f1)."
+   }
+  },
+  {
+   "id": "1896-10-24",
+   "read": "read",
+   "shelfmark": "BnF JOD-220, Le Journal (Paris), Saturday 24 October 1896 (Cinquième Année, N° 1488), p. 6, Petite Correspondance, headed LL. (bpt6k7618987n)",
+   "date": "24 October 1896",
+   "year": 1896,
+   "country": "France",
+   "language": "French",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 114,
+    "distinct": 18,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://gallica.bnf.fr/ark:/12148/bpt6k7618987n/f6.item",
+    "image_quality": "good",
+    "notes": "Verified letter-by-letter at native resolution against the BnF Gallica IIIF scan (bpt6k7618987n f6; exact date Saturday 24 October 1896, N° 1488 verified on f1)."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "19-letter 1-to-1 monoalphabetic substitution following the deterministic 25-letter French consonants-then-vowels order (no w) over phonetic French spelling (word division kept).",
+  "symbol_kind": "letters",
+  "distinct_symbols": 19,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "partly alphabetical",
+  "word_division": "kept"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "found": "not found",
+   "used": false,
+   "where": "No earlier reading found in this repository, on Didier Müller's Le Figaro list, in open GitHub issues/PRs, or on the web. Previously logged as two unread OCR rows (original_id = 10326 and 10445) in research/audit_2026-12-13_french_shifts/review.tsv."
+  },
+  "attack": "ciphertext-only",
+  "inputs": [
+   "images",
+   "transcription",
+   "cleartext context"
+  ],
+  "human_role": "João Costa directed the scan verification, ciphertext-only key recovery, statistical controls, and packaging with Antigravity.",
+  "models": [
+   "Antigravity"
+  ],
+  "first_date": "2027-01-01",
+  "last_date": "2027-01-01"
+ },
+ "solution": [
+  {
+   "date": "2027-01-01",
+   "kind": "solver",
+   "what": "Recovered the shared 19-letter 1-to-1 monoalphabetic bijection (25-letter French consonants-then-vowels table, no w) from ciphertext-only using simulated annealing on fr-modern.o5.sp and verified both notices at native resolution against the BnF Gallica IIIF scans.",
+   "result": "worked",
+   "technique": [
+    "simulated annealing",
+    "language-model scoring",
+    "key-structure hypothesis"
+   ]
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "verification",
+   "what": "Deterministic replay (check.py, replay.py: 40/43 exact cipher words, 3 marked misprints, 0 unmarked diffs) and statistical controls (control.py: Ctrl 1 z=+7.00 on fr-modern.o4.ns and z=+9.20 on fr-modern.o5.sp, 0/2000 beats; Ctrl 2 z=+15.43, 0/25 beats on fr-modern.o5.sp). These are the contributor's counts; the strict count of the review (2 January 2027) is 38 of 43 words.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "Single 19-letter 1-to-1 monoalphabetic bijection (consonants-then-vowels over the 25-letter French alphabet without w) recovered from the two October 1896 notices together reads 38 of 43 cipher words (88.4%; 188 ciphertext letters across two issues) with three 1-letter printed misprints.",
+  "key_file": [
+   "key.json"
+  ],
+  "contribution": [
+   "key recovered",
+   "transcription"
+  ],
+  "fraction_read": 0.8837,
+  "fraction_read_unit": "words",
+  "fraction_read_method": "measured",
+  "fraction_read_source": "38 of 43 cipher words: 16 of 17 and 22 of 26; 5 holes: couierte, lmtre and pluo (printed slips), bone and pairai (a letter inside the word is supplied).",
+  "verification": [
+   "statistical test",
+   "matched control",
+   "key confirms"
+  ],
+  "validation": {
+   "date": "2027-01-01",
+   "model": "fr-modern.o4.ns / fr-modern.o5.sp",
+   "file": "transcription.txt",
+   "tokens": 188,
+   "types": 19,
+   "tokens_per_type": 9.89,
+   "score": -2.7158,
+   "nulls": {
+    "random_key_o4_ns": {
+     "n": 2000,
+     "mean": -8.0895,
+     "sd": 0.7681,
+     "z": 7.0,
+     "p": 0.0
+    },
+    "random_key_o5_sp": {
+     "n": 2000,
+     "mean": -9.2568,
+     "sd": 0.7121,
+     "z": 9.2,
+     "p": 0.0
+    },
+    "matched_gibberish_sa_o5_sp": {
+     "n": 25,
+     "mean": -5.5343,
+     "sd": 0.1831,
+     "max": -5.1782,
+     "z": 15.43,
+     "p": 0.0
+    }
+   },
+   "verdict": "pass",
+   "notes": "Joint 19-letter bijection over 188 ciphertext letters (38/43 cipher words, 3 marked 1-letter misprints); real score o4.ns=-2.7158, o5.sp=-2.7089. Ctrl 1 (2000 random keys): o4.ns z=+7.00 (0/2000), o5.sp z=+9.20 (0/2000). Ctrl 2 (25 matched synthetic gibberish ciphertexts via SA on o5.sp): z=+15.43 (0/25)."
+  },
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "joaocpst-code",
+    "role": "new cipher with solution",
+    "date": "2027-01-01",
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/6056",
+    "note": "Native BnF scan verification, ciphertext-only key recovery, readings, translations, and statistical controls, with Antigravity; CC BY 4.0 (data/docs) / MIT (scripts)."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "*dsalgxzg* (couierte for couverte)",
+    "blocker": "illegible",
+    "detail": "printed l (i) for e (v) in the 3 October 1896 notice"
+   },
+   {
+    "item": "*pqzxg* (lmtre for lettre)",
+    "blocker": "illegible",
+    "detail": "printed q (m) for g (e) in the 24 October 1896 notice"
+   },
+   {
+    "item": "*tpas* (pluo for plus)",
+    "blocker": "illegible",
+    "detail": "printed s (o) for y (s) in the 24 October 1896 notice"
+   },
+   {
+    "item": "bone, pairai",
+    "blocker": "illegible",
+    "detail": "the writer left out a letter inside the word (24 October 1896)"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "1896-10-03",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #6056 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2027-01-02",
+     "note": "Read whole: short clear French, thanks for a letter, misses the other person; 16 of 17 words."
+    },
+    "label": "3 October 1896",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "state": "read",
+    "language": "fr",
+    "cipher_words": 17,
+    "holes": 1,
+    "read_share": 0.9412,
+    "floor_used": true,
+    "clear_markup": "{}",
+    "summary": "Acknowledges a letter, asks the recipient to write soon, sends a flower covered with kisses, and says they miss them (addressing or signing Yly)."
+   },
+   {
+    "doc": "1896-10-24",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #6056 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2027-01-02",
+     "note": "Connected but clipped French spelled by ear: lost a bet, the parents are coming; \"mai mai souvent\" is not fully clear; 22 of 26 words."
+    },
+    "label": "24 October 1896",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "state": "read",
+    "language": "fr",
+    "cipher_words": 26,
+    "holes": 4,
+    "read_share": 0.8462,
+    "floor_used": true,
+    "clear_markup": "{}",
+    "summary": "Thanks for a good letter, mentions leaving boarding-school, jokes about losing a bet and paying interest, asks whether the recipient's parents are coming (to warn Yly), and sends heartfelt embraces."
+   }
+  ],
+  "first_break": true
+ }
+}

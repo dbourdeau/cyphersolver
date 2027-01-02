@@ -1,0 +1,245 @@
+{
+ "schema_version": 1,
+ "target": "genova1580/vargasmexia1578",
+ "title": "Philip II to Juan de Vargas Mexía, El Pardo, 4 August 1578 (BnF Espagnol 132 f. 79)",
+ "documents": [
+  {
+   "id": "f79",
+   "read": "read",
+   "shelfmark": "BnF, MS Espagnol 132, no. 37, f. 79r-80r (Gallica btv1b10032556x f76-f77)",
+   "date": "4 August 1578",
+   "year": 1578,
+   "country": "Spain",
+   "route": "El Pardo -> Paris",
+   "language": "Spanish",
+   "pages": 3,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No clear copy in the volume",
+    "partial": false
+   },
+   "length": {
+    "tokens": 1108,
+    "distinct": 267,
+    "unit": "mixed"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "BnF openapi IIIF, full resolution",
+    "image_quality": "good"
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic",
+   "nomenclator"
+  ],
+  "summary": "Philip II's general cipher Cp.30: consonant signs with vowel marks after and consonant marks above, and a nomenclature of numbers, crossed numbers and short cursive words.",
+  "symbol_kind": "digits and letters",
+  "distinct_symbols": 267,
+  "diacritics": {
+   "used": true
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "kinds": [
+    "syllables",
+    "common words",
+    "names",
+    "places",
+    "titles"
+   ]
+  },
+  "nulls": {
+   "present": true,
+   "count": 1
+  },
+  "word_division": "none",
+  "key_order": "alphabetical"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "online",
+   "where": "Key only: Alcocer 1921, pp. 634-640; Tomokiyo, Cryptiana spanish3D.htm. No reading of this letter found.",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "published key"
+  ],
+  "attack": "published key",
+  "human_role": "Jakub Frackiewicz directed the work.",
+  "models": [
+   "Claude (Anthropic) through Claude Code"
+  ],
+  "tools": [
+   "decode.py",
+   "control.py"
+  ],
+  "first_date": "2027-01-01",
+  "last_date": "2027-01-01"
+ },
+ "solution": [
+  {
+   "date": "2027-01-01",
+   "kind": "transcription",
+   "what": "f. 79r-80r transcribed by shape and hashed before any decoding; the letter table had been seen before. Later changes listed in NOTES.md.",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "key from source",
+   "what": "Alcocer's printed table copied in full and hashed before the first decode; four crossed numbers from published readings, 115 from Brice Dudout's table, 107 inferred.",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "reading",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Key applied by decode.py: 1,106 of 1,108 signs have a value, 585 of 616 cipher words sure.",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "control.py: printed key -1.961 per letter; 1,000 shuffled keys -4.238 on average, -3.330 at best.",
+   "result": "worked"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "literature search",
+   "what": "Lists of readings of the volume, CSP Simancas II, Teulet I-IV and one web search: no reading or print of this letter. Teulet V not found openly readable.",
+   "result": "partial"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Statistical validation (docs/_validate.py): 1106 tokens, 265 types, es-golden-age-nospace order 4: reading -1.961 per letter; random keys -3.282 (z 11.0); key annealed onto shuffled ciphertext best -2.284 (mean -2.295, z 22.5); annealer on the real text -2.232. Verdict: pass.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "validation": {
+   "date": "2027-01-01",
+   "model": "es-golden-age-nospace",
+   "file": "validation.tsv",
+   "tokens": 1106,
+   "types": 265,
+   "tokens_per_type": 4.17,
+   "score": -1.961,
+   "nulls": {
+    "random keys": {
+     "n": 200,
+     "mean": -3.282,
+     "sd": 0.12,
+     "max": -2.951,
+     "z": 11.0,
+     "p": 0.005
+    },
+    "shuffled refit": {
+     "n": 6,
+     "mean": -2.295,
+     "sd": 0.015,
+     "max": -2.284,
+     "z": 22.5,
+     "p": 0.1429
+    }
+   },
+   "power": -2.232,
+   "verdict": "pass",
+   "notes": "claimed per-occurrence score -1.961; polyphony 0.0; 2 unread tokens left out; annealer on the real text from random keys reached -2.232"
+  },
+  "class": "read",
+  "key": "recovered",
+  "method": "read with known key",
+  "method_basis": "Key printed by Alcocer in 1921 and tied to this volume by Satoshi Tomokiyo in 2020.",
+  "first_break": false,
+  "contribution": [
+   "transcription"
+  ],
+  "fraction_read": 0.95,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "words.tsv: 585 of 616 cipher words sure.",
+  "verification": [
+   "key confirms",
+   "matched control",
+   "statistical test"
+  ],
+  "provenance": "contributed",
+  "key_file": "key.tsv",
+  "notes": "Same key as targets/genova1580. Key printed by Mariano Alcocer (1921); values of crossed 108 and 118 and the suggestion for 107 from cabinet-noir (el-descifrador). Neither has an id in contributors.json. The text of this letter was not found anywhere else.",
+  "gaps": [
+   {
+    "item": "line ends of f. 79v",
+    "blocker": "needs-physical-access",
+    "detail": "hidden in the binding; about twenty words completed from the sense"
+   },
+   {
+    "item": "crossed 107 and 143",
+    "blocker": "open-codes",
+    "detail": "107 su Santidad inferred; 143 probably a slip for 144 vuestro"
+   }
+  ],
+  "credits": [
+   {
+    "who": "kubafracek",
+    "role": "solution",
+    "date": "2027-01-01",
+    "note": "Reading of this letter with the published key, with Claude (Anthropic) through Claude Code. The key is not ours."
+   },
+   {
+    "who": "kubafracek",
+    "role": "transcription",
+    "date": "2027-01-01",
+    "note": "Transcription, decode and translation, with Claude (Anthropic) through Claude Code."
+   },
+   {
+    "who": "tomokiyo",
+    "role": "identification",
+    "note": "Tied the key to Espagnol 132 in 2020.",
+    "source": "cryptiana spanish3D.htm"
+   },
+   {
+    "who": "dudout",
+    "role": "key or decipherment used",
+    "note": "Value of crossed 115, tanto.",
+    "source": "targets/genova1580/idiaquez1577/doria1577/key.tsv"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "f79", "reading_review": {"grade": "A", "by": "PR review of #6038 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2027-01-02", "note": "Read whole: coherent Spanish with the printed key Cp.30; 585 of 616 cipher words, 22 of the 31 holes at the binding."},
+    "label": "Philip II to Vargas Mexía, 4 August 1578, BnF Espagnol 132 f. 79",
+    "language": "es",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "state": "read",
+    "cipher_markup": "«»",
+    "cipher_words": 616,
+    "holes": 31,
+    "read_share": 0.95,
+    "summary": "Philip II tells his ambassador in Paris about Saint-Gouard's audience on the Duke of Alençon's entry into the Netherlands. He asks him to press the French court for deeds and to watch ships bound for the Indies."
+   }
+  ]
+ }
+}
