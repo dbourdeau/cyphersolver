@@ -9,8 +9,8 @@ Mexican Finance Minister **José Yves Limantour** cabled London financier **Sir 
 | Indicator | Serial shift | Verified cables | Non-circular control (`control.py`) |
 | --- | ---: | --- | --- |
 | `Edwin` | `-200` | `Libro1.3` (27 June 1893, `#12927`) | 17/21 1-word headwords, **Z = +12.35**, rank **1/13,638**, *p* = 7.33e-5 |
-| `Charles` | `+50` | `Libro1.18` (28 June 1893, companion); `Libro6.412` (1 Feb 1894, `#11422`) | `L1.18`: 2/7 raw OCR (Z = +2.26; mw Z = +2.11, *p* = 0.0122) + exact `£100,000 + £90,000 + £3,000 + £312 = £193,312` sterling table; `L6.412`: 3/5, **Z = +4.64**, rank **4/14,990** (*p* = 3.40e-3) |
-| `Henry` | `-100` | `Libro2.420` (12 Aug 1893, `#10821`, sister cable) | 5/10 1-word headwords, **Z = +5.40**, rank **1/14,496**, *p* = 2.07e-4 |
+| `Charles` | `+50` | `Libro1.18` (28 June 1893, companion); `Libro6.412` (1 Feb 1894, `#11422`) | `L1.18`: 2/7 raw OCR (Z = +2.26; mw Z = +2.11, *p* = 0.0122) + exact `£100,000 + £90,000 + £3,000 + £312 = £193,312` sterling table; `L6.412`: 3/4, **Z = +5.38**, rank **1/15,092** (*p* = 1.33e-3) |
+| `Henry` | `-100` | `Libro2.420` (12 Aug 1893, `#10821`, sister cable) | 6/10 1-word headwords, **Z = +6.70**, rank **1/14,496**, *p* = 6.90e-5 |
 | `Alfred` | `+90` | `Libro2.426` (14 Aug 1893, `#10822`, sister cable) | 2/3 anchors, **Z = +4.08**, rank **5/15,201** (*p* = 0.0143) |
 
 Plain English words and figures are interspersed unenciphered. Words missing from the 1881 4th edition (`montagne`, `chantage`, `cendre`) belong to a small fixed private supplement (e.g., `cendre` appears twice under `Charles = +50` and twice under `Henry = -100` as a counterparty name/firm).

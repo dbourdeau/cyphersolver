@@ -107,7 +107,7 @@ Note on `session` (line `05`) and `settlement` (line `11`): both are **plain Eng
 ## Corroborating sister cables (out-of-sample replication)
 
 - **`Libro2.420` (12 August 1893, `#10821`) — `Henry` = `-100`:**
-  - `accrue` (`00258->00158 Absolution` = `Accept.`), `adventurer` (`00465->00365`), `alecost` (`00680->00580 Agistant` = `Advised.`, visually verified on leaf 40), `anthem` (`01048->00948 Anemone` = `It does not appear`), `militated` (`08707->08607 Meeting` = `Matter(s).`), `sunlit` (`13901->13801 Styptique` = `Subject to`), `incursion` (`07244->07144 Implorer` = `Inclined.`), `jaspear` (`07576->07476 Intrigue` = `Interfere.`), `tithable` (`14351->14251 Theistic` = `Think.`), `lacerating` (`07730->07630 Jouvenceau` = `30th day of July`).
+  - `adventurer` (`00464->00364 Addendum` = `Action.`), `accrue` (`00258->00158 Absolution` = `Accept.`), `alecost` (`00680->00580 Agistant` = `Advised.`, visually verified on leaf 40), `anthem` (`01048->00948 Anemone` = `It does not appear`), `militated` (`08707->08607 Meeting` = `Matter(s).`), `sunlit` (`13901->13801 Styptique` = `Subject to`), `incursion` (`07244->07144 Implorer` = `Inclined.`), `jaspear` (`07576->07476 Intrigue` = `Interfere.`), `tithable` (`14351->14251 Theistic` = `Think.`), `lacerating` (`07730->07630 Jouvenceau` = `30th day of July`).
   - `cendre` appears twice (`between you and cendre`), confirming it is a **fixed unshifted private supplement word** for a counterparty/bank.
 - **`Libro2.426` (14 August 1893, `#10822`) — `Alfred` = `+90`:**
   - `verminates` (`14865->14955 Voiceless` = `View.`, independent double-pluralization matching `#10821`'s `15055 wardens - 100 = 14955 View.`), `paroxysm` (`10181->10271 Patter` = `"Payment in full"`, visually verified on p. 204 where `10180 Parotid` precedes `10181 Paroxysm`), and manuscript `viceregent` (clerk transposition of `14898 Vicegerent` + 90 = `14988 WAIT.`).
@@ -120,9 +120,9 @@ Note on `session` (line `05`) and `settlement` (line `11`): both are **plain Eng
 
 - `Libro1.3` (`Edwin = -200`, `n=21/21`, `13,638` valid shifts): **17/21** 1-word headwords vs null `1.44 ± 1.26` (**Z = +12.35**, rank **1/13,638**, *p* = `7.332e-05`); mean `1.43` words vs null `4.65 ± 0.52` (**Z = +6.13**, *p* = `7.332e-05`).
 - `Libro1.18` (`Charles = +50`, `n=7/8` main-table raw OCR, `14,813` valid shifts; `4849 Disposal.` unparsed in raw `djvu.xml`): **2/7** vs null `0.48 ± 0.67` (Z = `+2.26`, rank `138/14,813`, *p* = `7.979e-02`); mean `2.86` vs null `4.64 ± 0.85` (Z = `+2.11`, *p* = `1.215e-02`). Independently confirmed by the exact Sterling-table sum (`£193,312`) and `Charles = +50` on `Libro6.412`.
-- `Libro2.420` (`Henry = -100`, `n=10/10`, `14,496` valid shifts): **5/10** vs null `0.69 ± 0.80` (**Z = +5.40**, rank **1/14,496**, *p* = `2.070e-04`); mean `2.00` vs null `4.64 ± 0.70` (**Z = +3.79**, *p* = `6.898e-05`).
+- `Libro2.420` (`Henry = -100`, `n=10/10`, `14,496` valid shifts): **6/10** vs null `0.69 ± 0.79` (**Z = +6.70**, rank **1/14,496**, *p* = `6.898e-05`); mean `1.80` words vs null `4.64 ± 0.69` (**Z = +4.09**, *p* = `6.898e-05`).
 - `Libro2.426` (`Alfred = +90`, `n=3/3` anchors, `15,201` valid shifts): **2/3** vs null `0.21 ± 0.44` (**Z = +4.08**, rank **5/15,201**, *p* = `1.434e-02`); mean `1.67` vs null `4.64 ± 1.27` (Z = `+2.33`, *p* = `4.868e-03`).
-- `Libro6.412` (`Charles = +50`, `n=5/5`, `14,990` valid shifts): **3/5** vs null `0.34 ± 0.57` (**Z = +4.64**, rank **4/14,990**, *p* = `3.402e-03`); mean `3.20` vs null `4.64 ± 0.98` (Z = `+1.47`, *p* = `7.445e-02`).
+- `Libro6.412` (`Charles = +50`, `n=4/4`, `15,092` valid shifts): **3/4** vs null `0.27 ± 0.51` (**Z = +5.38**, rank **1/15,092**, *p* = `1.325e-03`); mean `1.50` vs null `4.64 ± 1.10` (Z = `+2.86`, *p* = `4.638e-04`).
 
 ## Archival corroboration & historical context
 
